@@ -1,0 +1,14 @@
+[Unit]
+Description=Self-improve daily digest — append the arm's numbers and open questions (§9.7)
+Documentation=file://%h/codes/trading/docs/self-improve-11_1.md
+After=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/codes/trading
+# Deterministic rather than model-driven: the digest is a summary of the state
+# file and the multiplicity ledger, so it must not depend on a model's mood.
+ExecStart=/bin/bash -lc '.venv/bin/python scripts/self_improve_step.py --digest >> experiments/_driver/digest.log 2>&1'
+
+[Install]
+WantedBy=default.target

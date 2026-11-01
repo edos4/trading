@@ -1,0 +1,194 @@
+# Self-improve findings
+
+Record for the campaign in `docs/self-improve-11_1.md`. **A rejected arm is a
+result.** This file is the decision log: every arm that ran, its numbers, and
+the accept/reject call with its rationale. The analyzer appends an arm's
+numbers automatically (`<!-- arm:... -->` markers keep it idempotent); humans
+write the decisions.
+
+Status: **campaign not started.** No arm has run. Nothing below is a finding.
+
+---
+
+## 0. Pre-campaign baseline (measured 2026-11-01, not quoted from memory)
+
+Read from the operator's live US ledger (`data/cache/paper_account.json`,
+read-only) via `PaperAccount.closed_snapshot()` + `trade_r_multiple()`:
+
+| Metric | Value |
+|---|---|
+| Closed trades | 9 (0 open) |
+| Realized cash | −$3,542.31 on $100,000 |
+| Winners | 1 (NOW, `take_profit`, +$2,646.84) |
+| Losers | 8, all `stop_loss`, all exactly `r = −1.00` |
+| Sum R | −4.64 |
+| Mean R | −0.516 (sd 1.369, 95% CI −1.56 … +0.54) |
+| Risk per trade | $611–$799 |
+| Mean hold | 12.2 bars |
+
+These three facts frame every arm:
+
+- **F1** Eight of nine exits are `r = −1.00` to the cent — the 8% stop ceiling
+  binds, so pattern-level win rates from that book measure the cap.
+- **F2** Removing NOW leaves −$6,189 / −8.00R: at n=9 one trade is the sign.
+- **F3** sd ≈ 1.37R ⇒ 59 trades for 80% power at 0.5R, 92 at 0.4R, 163 at
+  0.3R, 367 at 0.2R. One 2,000-name year cannot settle a small edge.
+- **F4** `pnl` in the export is per-share dollars; only `pnl × qty` is money.
+  The calibration gate reconciles `Σ(r × risk) − fees == Δcash` before any
+  finding is emitted.
+
+This section is context, not a verdict: the live book is the true
+out-of-sample and is never tuned on.
+
+---
+
+## 1. Arm records
+
+Appended by the `analyze` step, one section per arm, each carrying: the
+calibration gate, n, mean/median R with 95% CI, net mean R after fees, dollars,
+exit mix, hold in bars, the MDE, attribution, gate economics, bucket tables
+with BH-controlled q-values, and the simulator's reproduction count.
+
+| Arm | Window | Universe | Rules | Status |
+|---|---|---|---|---|
+| A0 | 2025-11-03 → 2026-10-30 | 2,000 (ADV ≥ $20M) | shipped defaults | pending |
+| A0L | same | same | `pattern_only`, no volume gate | pending |
+| A0-500 | same | 500 | shipped defaults | pending |
+| A0-7k | same | 7,900 | shipped defaults | pending |
+| A0-12y | 2014-11-01 → 2026-10-30 | 2,000 | shipped defaults | pending |
+| PH-1y | same as A0 | 244 (whole PH board) | PH profile (long-only) | pending |
+| A1…An | same as A0L | same (pinned) | one knob changed from A0L | not yet registered |
+
+Escalation rule: if **A0L closes fewer than 100 trades**, `A0-12y` is mandatory
+before any strategy change is proposed. A quiet book is a reason to buy sample,
+never a reason to loosen the detector.
+
+Universe bias that every record states in one sentence: findings are
+conditional on *liquid-today names* — delisted names are absent (survivorship)
+and recently-liquid names are visible before they were tradeable (look-ahead in
+the universe, not in the signal).
+
+---
+
+## 2. Accept / reject log
+
+Format for each decision (the driver writes the numeric part, a human writes
+the decision):
+
+| Arm | Hypothesis | Decision | Holdout sign | Split-half sign | Effect vs MDE | Commit |
+|---|---|---|---|---|---|---|
+| — | — | — | — | — | — | — |
+
+Rules the log enforces (§7.2.6):
+
+- accept only if the holdout agrees in sign, both split halves agree, the
+  result is not carried by ≤2 names, and the effect exceeds the arm's MDE;
+- a rejected arm is recorded with its numbers, not deleted;
+- no pattern is dropped or promoted below n = 30, and no family is judged
+  without Benjamini–Hochberg control.
+
+---
+
+## 3. Mechanical vs fitted
+
+Only the first class ships without out-of-sample support (§2.5).
+
+| Class | Examples | Requires |
+|---|---|---|
+| Mechanical / invariant | stop inside half an ATR is inside the noise; give-back is a fraction of R, never of price; trail direction per side | code review + unit tests |
+| Fitted | specific k, specific trail multiple, specific ATR band | holdout + ≥5/6 purged folds + MDE gate |
+
+---
+
+## 4. Multiplicity ledger and the null test
+
+`experiments/multiplicity_ledger.jsonl` records **every** arm ever run,
+including abandoned ones: arm, event, hypothesis, knob files, config hash,
+engine hash, n, mean R, MDE, decision. `scripts/self_improve_run.sh status`
+prints the current search size k.
+
+The winner is judged against a **best-of-k null**: the whole search re-run on
+block-bootstrapped or date-shuffled bars, 1,000 times, recording the
+distribution of the best arm's mean R. The real winner must clear its 95th
+percentile. An uncounted arm is an uncorrected look, and the ledger — not
+anyone's memory — is the record.
+
+Bias floor to quote before reading any delta:
+
+| n (trades/arm) | se | k=8 | k=100 | k=1000 |
+|---|---|---|---|---|
+| 40 (1 year) | 0.216R | +0.44R | +0.65R | +0.80R |
+| 175 (4 years) | 0.104R | +0.21R | +0.31R | +0.44R |
+| 400 (12 years) | 0.069R | +0.14R | +0.21R | +0.25R |
+
+---
+
+## 5. Termination record (§12)
+
+Appended by the campaign's `report` step when the stop rule fires. The stop
+rule is information-based: the campaign stops when the next arm cannot clear
+the null that k arms create — not when the tokens run out.
+
+Named stop conditions:
+
+1. **Null test fails** — the best arm's mean R is inside the 95th percentile of
+   the best-of-k null. Nothing was found; report k and the null.
+2. **No mechanical lever remains** — everything left is a fitted parameter. Ship
+   nothing further; write the unresolved list with the n each would need.
+3. **Data exhausted** — 12-year daily, hourly, PH and point-in-time universes
+   all examined.
+4. **Live-book kill switch** — the live book's rolling 20-trade mean R falls
+   below its pre-campaign baseline by more than the CI on two consecutive
+   evaluations ⇒ revert the last accepted change.
+5. **6 weeks wall clock** — operational guard only.
+
+Unresolved list: every hypothesis whose required n exceeds the sample it
+received is listed here rather than shipped as a change.
+
+---
+
+## 6. Claims we will not make
+
+- "The strategy works" from a positive total with n < 100.
+- "Pattern X is broken" from < 30 trades of pattern X.
+- "Removing the gate helped" without both the dollars and the R.
+- "The trail is fine" while quoting only winners.
+- Anything about intraday fills, borrow, or PH thin-name fills.
+
+---
+
+## 7. How to run one arm (short runbook)
+
+```sh
+cd ~/codes/trading
+# 0. one-time: the web service must write an arm ledger, not the operator's (U0)
+#    restart it with TRADING_PAPER_LEDGER_DIR=$PWD/experiments/ledgers
+scripts/self_improve_run.sh prepare   --arm A0L    # config + pinned universe
+scripts/self_improve_run.sh preflight --arm A0L    # backups, DB freshness, flat book, ledger gate
+scripts/self_improve_run.sh launch    --arm A0L    # reset the arm ledger, pin, census, POST start
+# poll until done (or let the driver's poll step do it):
+scripts/self_improve_run.sh poll      --arm A0L    # 20 min with no progress ⇒ STALLED.txt + port freed
+scripts/self_improve_run.sh collect   --arm A0L    # export + census + ledger, hashed
+.venv/bin/python scripts/self_improve_analyze.py --arm A0L \
+    --export experiments/A0L/export.json \
+    --signals experiments/A0L/signals_stream.jsonl \
+    --bars experiments/_bars --out experiments/A0L --fetch-bars --allow-db
+# accept/reject -> decisions -> docs/self-improve-findings.md
+```
+
+Guardrails a change must clear before the driver commits it:
+
+1. `preflight` refused a non-flat book, the operator's ledger, or stale bars;
+2. `experiments/config/<arm>.json` declares the only files the edit may touch
+   (`knobs` + `files`), and `git status` shows nothing else;
+3. the driver diffed the coder's edit against §7.1 and recorded it
+   (`.venv/bin/python scripts/self_improve_step.py --review`);
+4. a human wrote `experiments/<arm>/decision.json`;
+5. no attribution trailer, and the driver never pushes.
+
+The daily digest (`--digest`, or `self-improve-daily-digest.timer`) appends the
+day's numbers and open questions to §2/§5 of this file.
+
+The whole loop is also driven one step at a time by
+`scripts/self_improve_step.py` (or the `self-improve-step.timer`); the state
+lives in `experiments/campaign_state.json` and is resumable.

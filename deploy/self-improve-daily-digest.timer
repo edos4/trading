@@ -1,0 +1,10 @@
+[Unit]
+Description=Self-improve daily digest at 21:00 local (§9.7)
+
+[Timer]
+OnCalendar=*-*-* 21:00:00
+Persistent=true
+RandomizedDelaySec=120
+
+[Install]
+WantedBy=timers.target

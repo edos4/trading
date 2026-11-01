@@ -1,0 +1,13 @@
+[Unit]
+Description=Self-improve campaign tick (every 2 hours, docs/self-improve-11_1.md §9.7)
+
+[Timer]
+# 00:00, 02:00, 04:00, … local time.
+OnCalendar=*-*-* 00/2:00:00
+# Catch up after a reboot or a missed tick instead of skipping the step.
+Persistent=true
+# Never start the tick in the same minute as the previous one.
+RandomizedDelaySec=300
+
+[Install]
+WantedBy=timers.target

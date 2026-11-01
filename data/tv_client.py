@@ -305,6 +305,24 @@ SYMBOL_EXCHANGE_OVERRIDES: dict[str, str] = {
 _SYMBOLS_CACHE_DIR = Path("data/cache")
 _SYMBOLS_CACHE_TTL_SECONDS = 6 * 3600
 
+
+def _symbols_cache_path(
+    n: int,
+    screener: str,
+    rank: str,
+    *,
+    min_value: float | None = None,
+    exchange: str | None = None,
+) -> Path:
+    """Cache file name for one screener query (one source of truth)."""
+    tag = f"{screener}_{rank}_{n}"
+    if exchange:
+        tag += f"_{exchange}"
+    if min_value:
+        tag += f"_adv{int(min_value)}"
+    return _SYMBOLS_CACHE_DIR / f"symbols_{tag}.json"
+
+
 # TradingView's `value` column is None for every PSE row. Peso turnover lives
 # in `Value.Traded`; 10-day ADV ≈ close * average_volume_10d_calc.
 _PH_TRADED_COL = "Value.Traded"
@@ -561,12 +579,7 @@ class TVClient:
             return TVClient.fetch_universe_cached(n, market, ttl_seconds=ttl_seconds)
 
         rank = order_by or ("value" if screener == "philippines" else "market_cap_basic")
-        tag = f"{screener}_{rank}_{n}"
-        if exchange:
-            tag += f"_{exchange}"
-        if min_value:
-            tag += f"_adv{int(min_value)}"
-        path = _SYMBOLS_CACHE_DIR / f"symbols_{tag}.json"
+        path = _symbols_cache_path(n, screener, rank, min_value=min_value, exchange=exchange)
         if path.exists():
             age = time.time() - path.stat().st_mtime
             if age < ttl_seconds:
@@ -582,6 +595,24 @@ class TVClient:
             _SYMBOLS_CACHE_DIR.mkdir(parents=True, exist_ok=True)
             path.write_text(json.dumps(rows), encoding="utf-8")
         return rows
+
+    @staticmethod
+    def universe_cache_path(n: int, market: str | None = None, *, min_value: float | None = None) -> Path:
+        """The cache file ``fetch_universe_cached`` reads for this book and size.
+
+        A campaign arm copies its pinned list here (with a fresh mtime) so a
+        baseline and a variant see the same universe.
+        """
+        from core.market import get_market
+
+        profile = get_market(market)
+        return _symbols_cache_path(
+            n if n else profile.default_n_symbols,
+            profile.tv_screener,
+            profile.universe_order,
+            min_value=profile.min_adv if min_value is None else min_value,
+            exchange=profile.tv_exchange if profile.id == "ph" else None,
+        )
 
     @staticmethod
     def fetch_universe_cached(
