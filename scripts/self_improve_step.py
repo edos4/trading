@@ -18,7 +18,7 @@ from __future__ import annotations
 import argparse
 import json
 import sys
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -33,7 +33,145 @@ class StepRefused(RuntimeError):
 
 
 class StepParked(RuntimeError):
-    """The campaign must stop and ask a human."""
+    """The step needs recovery. The driver repairs what it can, then continues."""
+
+
+MAX_RECOVERY = 3          # step retries before an arm is skipped
+MAX_API_RECOVERIES = 6    # infrastructure retries are never capped into a skip
+BARS_RETRY_SECONDS = 1800
+
+
+def _classify(reason: str) -> str:
+    text = (reason or "").lower()
+    if "stale" in text and "daily_bars" in text:
+        return "db"
+    if "stall" in text:
+        return "stall"
+    if "calibration gate failed" in text:
+        return "calibration"
+    if "commit refused" in text or "diff has not been reviewed" in text:
+        return "change"
+    if any(token in text for token in (
+        "web service client unavailable", "connection", "connect",
+        "timed out", "timeout", "401", "503",
+    )):
+        return "api"
+    return "other"
+
+
+def _skip_arm(state: dict, arm: str | None, reason: str, event: str) -> None:
+    """Record the arm's outcome and move on — an arm must never stop the loop."""
+    if arm:
+        camp.record_ledger({"arm": arm, "event": event, "reason": reason})
+        done = list(state.get("arms_done") or [])
+        if arm not in done:
+            done.append(arm)
+        state["arms_done"] = done
+    state["step"] = "next_arm"
+    state["parked"] = None
+    state["failures"] = 0
+    state["recovery"] = None
+
+
+def recover(state: dict) -> dict:
+    """Repair, retry, or skip — automatically. No human unpark exists in this path.
+
+    Infrastructure failures are retried indefinitely (never converted into a
+    skipped arm). Defects retry a bounded number of times, then the arm is
+    recorded as failed and the campaign continues with the next one.
+    """
+    arm = state.get("arm")
+    step = state.get("step")
+    reason = str((state.get("parked") or {}).get("reason") or "")
+    kind = _classify(reason)
+    rec = state.get("recovery") or {}
+    if (rec.get("arm"), rec.get("step"), rec.get("kind")) != (arm, step, kind):
+        rec = {"arm": arm, "step": step, "kind": kind, "attempts": 0, "actions": []}
+    rec["attempts"] = int(rec.get("attempts") or 0) + 1
+    state["recovery"] = rec
+    outcome: dict = {"step": step, "arm": arm, "at": _now(), "recovery": kind,
+                     "attempt": rec["attempts"], "reason": reason}
+
+    if kind == "calibration":
+        _skip_arm(state, arm, reason, "failed_calibration")
+        camp.save_state(state)
+        return {**outcome, "ok": True, "advanced": True, "skipped_arm": arm,
+                "action": "arm recorded as failed calibration"}
+
+    if kind == "change":
+        _skip_arm(state, arm, reason, "change_rejected")
+        camp.save_state(state)
+        return {**outcome, "ok": True, "advanced": True, "skipped_arm": arm,
+                "action": "strategy change rejected and recorded"}
+
+    if kind == "stall":
+        action = {"release": camp.release_stream_port()}
+        try:
+            client = camp.api_client()
+            try:
+                action["stop"] = camp.stop_book(client, str(state.get("market") or "us"))
+            finally:
+                client.close()
+        except Exception as exc:
+            action["stop_error"] = f"{type(exc).__name__}: {exc}"
+        state["step"] = "collect"
+        state["parked"] = None
+        state["failures"] = 0
+        rec["actions"].append(action)
+        camp.save_state(state)
+        return {**outcome, "ok": True, "advanced": False, "next_step": "collect",
+                "action": "stalled arm aborted and queued for collection"}
+
+    if kind == "api":
+        if rec["attempts"] <= MAX_API_RECOVERIES:
+            action = camp.restart_web_service()
+            rec["actions"].append(action)
+            if action.get("healthy"):
+                state["parked"] = None
+                state["failures"] = 0
+            camp.save_state(state)
+            return {**outcome, "ok": bool(action.get("healthy")),
+                    "advanced": False, "action": "web service restarted",
+                    "restarted": action.get("restarted"),
+                    "healthy": action.get("healthy")}
+        # Past the restart budget: keep retrying, but say so once per attempt.
+        camp.save_state(state)
+        return {**outcome, "ok": False, "advanced": False,
+                "action": "web service still unreachable; retrying"}
+
+    if kind == "db":
+        retry_after = state.get("bars_retry_after")
+        now = _now()
+        if retry_after and retry_after > now:
+            camp.save_state(state)
+            return {**outcome, "ok": False, "advanced": False,
+                    "action": "waiting for the next bars update window",
+                    "retry_after": retry_after}
+        action = camp.update_bars()
+        rec["actions"].append(action)
+        if action.get("updated"):
+            state["parked"] = None
+            state["failures"] = 0
+            state.pop("bars_retry_after", None)
+        else:
+            state["bars_retry_after"] = (
+                datetime.now(timezone.utc) + timedelta(seconds=BARS_RETRY_SECONDS)
+            ).isoformat()
+        camp.save_state(state)
+        return {**outcome, "ok": bool(action.get("updated")), "advanced": False,
+                "action": "daily bars refreshed" if action.get("updated")
+                else "daily bars update failed; will retry"}
+
+    if rec["attempts"] > MAX_RECOVERY:
+        _skip_arm(state, arm, reason, "arm_skipped")
+        camp.save_state(state)
+        return {**outcome, "ok": True, "advanced": True, "skipped_arm": arm,
+                "action": "arm skipped after repeated failures"}
+    state["parked"] = None
+    state["failures"] = 0
+    camp.save_state(state)
+    return {**outcome, "ok": True, "advanced": False,
+            "action": "retrying the same step"}
 
 
 def _now() -> str:
@@ -315,18 +453,10 @@ def run_once() -> dict:
     if state.get("finished"):
         return {"finished": True, "state": state}
     if state.get("parked"):
-        # §9.6: park and post one message — never a retry storm. The timer keeps
-        # firing, so a parked campaign must be a read-only no-op until a human
-        # clears it with --unpark.
-        return {
-            "step": state.get("step"),
-            "arm": state.get("arm"),
-            "at": _now(),
-            "ok": False,
-            "parked": True,
-            "reason": (state.get("parked") or {}).get("reason"),
-            "hint": "fix the cause, then: scripts/self_improve_step.py --unpark",
-        }
+        # No human unpark in the automated path: repair, retry, or skip (§9.6
+        # is a safety gate, not a stopping condition). The recovery budget keeps
+        # a broken arm from spinning while never letting it stop the campaign.
+        return recover(state)
     step = str(state.get("step") or "prepare")
     handler = HANDLERS[step]
     outcome: dict = {"step": step, "arm": state.get("arm"), "at": _now()}

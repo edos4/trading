@@ -793,6 +793,57 @@ def collected_complete(arm: str) -> dict:
 
 
 # ── stall detector (§9.5) ───────────────────────────────────────────────────
+WEB_UNIT_ENV = "SELF_IMPROVE_WEB_UNIT"
+
+
+def restart_web_service(*, wait_seconds: int = 90) -> dict:
+    """Bring the book-owning service back without a human.
+
+    A dead web service stops every arm (no status, no start), so the driver
+    repairs the one dependency it can: the unit. Bounded wait, recorded reason.
+    """
+    unit = os.environ.get(WEB_UNIT_ENV, "trading-web.service")
+    try:
+        proc = subprocess.run(
+            ["systemctl", "--user", "restart", unit],
+            capture_output=True, text=True, timeout=120,
+        )
+    except (FileNotFoundError, subprocess.TimeoutExpired) as exc:
+        return {"unit": unit, "restarted": False, "reason": str(exc)}
+    if proc.returncode != 0:
+        return {"unit": unit, "restarted": False,
+                "reason": (proc.stderr or proc.stdout).strip()[:300]}
+    import httpx
+
+    deadline = time.time() + wait_seconds
+    while time.time() < deadline:
+        try:
+            if httpx.get("http://127.0.0.1:8080/health", timeout=2.0).status_code == 200:
+                return {"unit": unit, "restarted": True, "healthy": True}
+        except Exception:
+            time.sleep(1.0)
+    return {"unit": unit, "restarted": True, "healthy": False}
+
+
+def update_bars(*, timeout: int = 3600) -> dict:
+    """Refresh daily bars when the freshness gate refuses the window (§5.4)."""
+    python = ROOT / ".venv" / "bin" / "python"
+    if not python.exists():
+        return {"updated": False, "reason": "venv python missing"}
+    try:
+        proc = subprocess.run(
+            [str(python), "main.py", "--update-db"],
+            cwd=str(ROOT), capture_output=True, text=True, timeout=timeout,
+        )
+    except subprocess.TimeoutExpired:
+        return {"updated": False, "reason": f"update-db exceeded {timeout}s"}
+    return {
+        "updated": proc.returncode == 0,
+        "returncode": proc.returncode,
+        "tail": (proc.stdout or "").strip().splitlines()[-1:] or [""],
+    }
+
+
 def release_stream_port() -> dict:
     """Kill whatever holds the paper stream port (stall abort, §9.6)."""
     try:

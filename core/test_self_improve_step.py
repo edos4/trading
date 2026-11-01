@@ -201,17 +201,95 @@ def test_analyze_without_an_export_is_refused_not_faked(sandbox, step_module):
     assert camp.load_state()["failures"] == 1
 
 
-def test_a_parked_campaign_does_not_retry(sandbox, step_module):
+def test_a_parked_arm_is_repaired_and_retried_without_a_human(sandbox, step_module):
     camp.ensure_arm_config("A0L")
     state = camp.new_state(["A0L"])
     state["step"] = "analyze"
     camp.save_state(state)
     camp.park(state, "boom")
     outcome = step_module.run_once()
-    assert outcome["parked"] is True
-    assert outcome["hint"].endswith("--unpark")
-    # The failure counter must not move: the timer fires every 2 minutes.
-    assert camp.load_state()["failures"] == 0
+    assert outcome["recovery"] == "other"
+    assert outcome["advanced"] is False
+    reloaded = camp.load_state()
+    assert reloaded["parked"] is None          # the next tick can run the step
+    assert reloaded["step"] == "analyze"
+    assert reloaded["recovery"]["attempts"] == 1
+
+
+def test_a_broken_arm_is_skipped_after_the_recovery_budget(sandbox, step_module):
+    camp.ensure_arm_config("A0L")
+    state = camp.new_state(["A0L", "A0"])
+    state["step"] = "analyze"
+    camp.save_state(state)
+    for _ in range(step_module.MAX_RECOVERY + 1):
+        state = camp.load_state()
+        camp.park(state, "boom")
+        outcome = step_module.run_once()
+    assert outcome["skipped_arm"] == "A0L"
+    assert outcome["advanced"] is True
+    reloaded = camp.load_state()
+    assert "A0L" in reloaded["arms_done"]
+    assert reloaded["step"] == "next_arm"
+    assert any(row.get("event") == "arm_skipped" for row in camp.ledger_entries())
+
+
+def test_a_calibration_failure_skips_the_arm_and_continues(sandbox, step_module):
+    camp.ensure_arm_config("A0L")
+    state = camp.new_state(["A0L", "A0"])
+    state["step"] = "analyze"
+    camp.save_state(state)
+    camp.park(state, "calibration gate failed for A0L: residual 12.00 — findings withheld")
+    outcome = step_module.run_once()
+    assert outcome["skipped_arm"] == "A0L"
+    reloaded = camp.load_state()
+    assert reloaded["step"] == "next_arm"
+    assert any(row.get("event") == "failed_calibration" for row in camp.ledger_entries())
+
+
+def test_a_stalled_arm_aborts_collects_and_moves_on(sandbox, step_module, monkeypatch):
+    from core import self_improve_campaign as camp_mod
+
+    camp.ensure_arm_config("A0L")
+    state = camp.new_state(["A0L"])
+    state["step"] = "poll"
+    camp.save_state(state)
+    camp.park(state, "arm stalled: no closed_count/sim_days movement for 20 minutes")
+    monkeypatch.setattr(camp_mod, "release_stream_port", lambda: {"released": True})
+    monkeypatch.setattr(camp_mod, "api_client", lambda: (_ for _ in ()).throw(OSError("down")))
+    outcome = step_module.run_once()
+    assert outcome["recovery"] == "stall"
+    assert camp.load_state()["step"] == "collect"
+
+
+def test_an_unreachable_service_is_restarted_not_skipped(sandbox, step_module, monkeypatch):
+    from core import self_improve_campaign as camp_mod
+
+    camp.ensure_arm_config("A0L")
+    state = camp.new_state(["A0L"])
+    state["step"] = "preflight"
+    camp.save_state(state)
+    camp.park(state, "web service client unavailable: connection refused")
+    monkeypatch.setattr(
+        camp_mod, "restart_web_service",
+        lambda **k: {"restarted": True, "healthy": True, "unit": "trading-web.service"},
+    )
+    outcome = step_module.run_once()
+    assert outcome["recovery"] == "api"
+    assert outcome["healthy"] is True
+    reloaded = camp.load_state()
+    assert reloaded["parked"] is None
+    assert "A0L" not in (reloaded["arms_done"] or [])
+
+
+def test_a_refused_change_is_recorded_and_skipped(sandbox, step_module):
+    camp.ensure_arm_config("A0L")
+    state = camp.new_state(["A0L"])
+    state["step"] = "commit"
+    camp.save_state(state)
+    camp.park(state, "commit refused: working tree holds files outside the arm's declared knob set")
+    outcome = step_module.run_once()
+    assert outcome["skipped_arm"] == "A0L"
+    assert any(row.get("event") == "change_rejected" for row in camp.ledger_entries())
 
 
 def test_unpark_clears_the_park_and_the_counter(sandbox, step_module, monkeypatch):

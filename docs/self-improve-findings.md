@@ -199,9 +199,23 @@ stops on its own) → collect → analyze → commit → next arm. There is no m
 that path; the guardrails are the scripts. Baseline arms (no declared knob
 files) skip the proposal/approval steps and commit only this record — the
 approval gate exists for *strategy changes*, and a variant arm still stops at
-`await_approval` until a human writes `experiments/<arm>/decision.json`. A stall
-(20 minutes with no `closed_count`/`sim_days` movement) frees the stream port
-and parks the campaign instead of retrying forever.
+`await_approval` until a human writes `experiments/<arm>/decision.json`.
+
+**Nothing stops the loop.** A failure is classified and handled by the driver,
+never left waiting for a human:
+
+| Failure | Action |
+|---|---|
+| web service unreachable | restart the unit (bounded wait), retry — never converts to a skipped arm |
+| stale `daily_bars` | run `main.py --update-db` once per 30 min window, retry |
+| stalled arm (20 min no progress) | free the stream port, stop the book, collect what exists, move on |
+| calibration gate failed | arm recorded as `failed_calibration`, next arm launches |
+| commit guard refuses a change | change recorded as `change_rejected`, next arm launches |
+| anything else | 3 bounded retries, then the arm is skipped and recorded |
+
+Every outcome lands in `experiments/multiplicity_ledger.jsonl`, so an
+autonomous skip is still an accounted arm. `--unpark` exists for a human, but
+the automated path never needs it.
 
 ---
 

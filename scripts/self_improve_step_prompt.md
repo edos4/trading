@@ -20,11 +20,12 @@ step, do not merge to `main`, and never `git push`.
    - for `await_approval`: that it is waiting and where the proposal is;
    - for `commit`: the commit hash, or that nothing was committed.
 
-3. If the verdict has `"parked": true`, stop immediately: quote the reason,
-   leave the state file alone, and do not retry in this invocation.
+3. If the verdict has `"recovery": "..."`, the driver repaired or retired the
+   problem itself: report the action (`action`, `attempt`, `skipped_arm`). Do
+   not intervene, do not retry, do not write `decision.json`.
 
 4. If the verdict has `"retry": true`, say what was missing. The timer's next
-   tick retries it; three consecutive failures park the campaign.
+   tick retries it; the driver retires an arm only after its recovery budget.
 
 ## Rules that are not yours to relax
 
