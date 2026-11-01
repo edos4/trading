@@ -551,3 +551,117 @@ Folds (sign must hold in ≥5 of 6):
 ### §8 Simulator calibration
 
 - reproduced 2/2 trades (calibrated: yes)
+
+<!-- arm:A0-500:23426429457e -->
+
+# Arm A0-500 — US analysis
+
+Generated 2026-11-01T22:52:34.758994+00:00
+Engine hashes: —
+Ledger: /home/engine-33ai/codes/trading/experiments/ledgers/paper_account.json
+
+> every finding is conditional on 'liquid-today names': the pinned universe came from today's screener, so delisted names are absent (survivorship) and recent liquidity is visible before it existed (look-ahead in the universe, not in the signal)
+
+## §6.0 Calibration gate
+
+- passed: **yes**
+- Σ(r × risk) = 0.00, fees = 0.00, Δcash = 0.00, residual = 0.00 (tolerance 0.02)
+- per-trade hurdle: —R (median stop —)
+
+## §6.1 Metrics and exit mix
+
+| metric | value |
+|---|---|
+| n | 0 |
+| win% | — |
+| profit factor | — |
+| mean R | — (sd —) |
+| 95% CI | — … — |
+| net mean R (after fees) | — |
+| sum R | — |
+| dollars | 0.00 |
+| hold (bars, median) | — |
+
+Exit mix: `{}`
+
+## §6.2 Uniformity fingerprint
+
+- 0 trades at |r + 1| < 0.001; 0 losers with 0 distinct exit values
+- loser exits are not uniform in R
+
+## §6.5 Direction without the stop (MFE)
+
+| window | n | median R | ≥1R | ≥2R | ≥1R then lost |
+|---|---|---|---|---|---|
+| mfe_5b | 0 | — | 0 | 0 | 0 |
+| mfe_10b | 0 | — | 0 | 0 | 0 |
+| mfe_20b | 0 | — | 0 | 0 | 0 |
+
+Reading: no bars — direction not measured
+
+## §6.6 Winner give-back
+
+- trail —R arm / —R give-back ⇒ first trail stop at —R
+- mean give-back: winners —R, stops —R, max —R
+
+## §6.7 Fill vs signal price
+
+- median gap — of price = —× the stop (n=0); 0 gaps beyond one stop
+
+## §6.8 Attribution
+
+- no closed trades: the book is empty for this arm
+- total 0.00, residual 0.00 over n=0 (mean R —)
+
+## §6.9 Gate economics
+
+- stream rows 8: 0 accepted, 8 rejected
+- by gate: `{"dii": 6, "min_price": 1, "volume": 1}`
+- DII: by side `{"SELL": 3, "BUY": 3}`, median rejected bulls 77.50, directions `{"SELL/above-band": 3, "BUY/above-band": 3}`
+- simulator is not calibrated against this arm (no per-trade r reproduction): cohort means are not emitted
+
+## §6.10 Bucket tables (BH-controlled)
+
+### pattern
+
+| bucket | n | mean R | net mean R | win% | 95% CI | q | resolvable |
+|---|---|---|---|---|---|---|---|
+
+### side
+
+| bucket | n | mean R | net mean R | win% | 95% CI | q | resolvable |
+|---|---|---|---|---|---|---|---|
+
+### price
+
+| bucket | n | mean R | net mean R | win% | 95% CI | q | resolvable |
+|---|---|---|---|---|---|---|---|
+
+### atr
+
+| bucket | n | mean R | net mean R | win% | 95% CI | q | resolvable |
+|---|---|---|---|---|---|---|---|
+
+### adv
+
+| bucket | n | mean R | net mean R | win% | 95% CI | q | resolvable |
+|---|---|---|---|---|---|---|---|
+
+Policy: no pattern is dropped or promoted below n=30, and every p-value is BH-controlled across its own family; bucket before thresholding
+
+## §6.11 Power statement
+
+- n is too small to state a minimum detectable effect
+- n needed: `{"0.5R": null, "0.4R": null, "0.3R": null, "0.2R": null}`
+
+## §6.12 Claims we will not make
+
+- "The strategy works" from a positive total with n < 100.
+- "Pattern X is broken" from < 30 trades of pattern X.
+- "Removing the gate helped" without both the dollars and the R.
+- "The trail is fine" while quoting only winners.
+- Anything about intraday fills, borrow, or PH thin-name fills.
+
+### §8 Simulator calibration
+
+- reproduced 0/0 trades (calibrated: no)
