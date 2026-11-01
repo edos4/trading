@@ -774,8 +774,17 @@ def collect_artifacts(client, config: dict) -> dict:
 
 
 def artifacts_complete(arm: str) -> dict:
+    """D5: an arm is done when its export, census, report and request all exist."""
     directory = arm_dir(arm)
     required = ("export.json", "signals_stream.jsonl", "report.json", "request.json")
+    missing = [name for name in required if not (directory / name).exists()]
+    return {"complete": not missing, "missing": missing}
+
+
+def collected_complete(arm: str) -> dict:
+    """What the *collect* step produces; the report arrives in the analyze step."""
+    directory = arm_dir(arm)
+    required = ("export.json", "signals_stream.jsonl", "request.json")
     missing = [name for name in required if not (directory / name).exists()]
     return {"complete": not missing, "missing": missing}
 
@@ -1013,7 +1022,7 @@ def poll(config: dict, *, client) -> dict:
 def collect(config: dict, *, client, force: bool = False) -> dict:
     arm = str(config["arm"])
     market = str(config["market"])
-    if artifacts_complete(arm)["complete"] and not force:
+    if collected_complete(arm)["complete"] and not force:
         return {"arm": arm, "already_collected": True,
                 "artifacts_complete": True}
     stop = stop_book(client, market)

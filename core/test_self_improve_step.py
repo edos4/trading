@@ -167,6 +167,11 @@ def test_commit_requires_the_driver_diff_review(sandbox, step_module, monkeypatc
 
     monkeypatch.setattr(camp, "git", fake_git)
     camp.record_review("A0L", ["patterns_v2/signals.py"])
+    # A parked campaign is a no-op until a human clears it (§9.6).
+    state = camp.load_state()
+    state["parked"] = None
+    state["failures"] = 0
+    camp.save_state(state)
     outcome = step_module.run_once()
     assert not outcome.get("parked")
     assert outcome["detail"]["committed"] is True
@@ -185,6 +190,41 @@ def test_analyze_without_an_export_is_refused_not_faked(sandbox, step_module):
     assert outcome["ok"] is False
     assert "export.json" in outcome["reason"]
     assert camp.load_state()["failures"] == 1
+
+
+def test_a_parked_campaign_does_not_retry(sandbox, step_module):
+    camp.ensure_arm_config("A0L")
+    state = camp.new_state(["A0L"])
+    state["step"] = "analyze"
+    camp.save_state(state)
+    camp.park(state, "boom")
+    outcome = step_module.run_once()
+    assert outcome["parked"] is True
+    assert outcome["hint"].endswith("--unpark")
+    # The failure counter must not move: the timer fires every 2 minutes.
+    assert camp.load_state()["failures"] == 0
+
+
+def test_unpark_clears_the_park_and_the_counter(sandbox, step_module, monkeypatch):
+    state = camp.new_state(["A0L"])
+    state["failures"] = 7
+    camp.save_state(state)
+    camp.park(state, "boom")
+    monkeypatch.setattr(sys, "argv", ["self_improve_step.py", "--unpark"])
+    assert step_module.main() == 0
+    reloaded = camp.load_state()
+    assert reloaded["parked"] is None and reloaded["failures"] == 0
+
+
+def test_collect_does_not_wait_for_a_report_it_cannot_produce(sandbox):
+    arm_dir = camp.arm_dir("A0L")
+    arm_dir.mkdir(parents=True, exist_ok=True)
+    (arm_dir / "export.json").write_text("{}", encoding="utf-8")
+    (arm_dir / "signals_stream.jsonl").write_text("", encoding="utf-8")
+    camp.save_arm_request("A0L", {"arm": "A0L"})
+    assert camp.collected_complete("A0L")["complete"] is True
+    # ...but the D5 record is still incomplete until analyze writes the report.
+    assert camp.artifacts_complete("A0L")["missing"] == ["report.json"]
 
 
 def test_three_consecutive_failures_park_the_campaign(sandbox, step_module):

@@ -314,6 +314,19 @@ def run_once() -> dict:
     state = camp.load_state()
     if state.get("finished"):
         return {"finished": True, "state": state}
+    if state.get("parked"):
+        # §9.6: park and post one message — never a retry storm. The timer keeps
+        # firing, so a parked campaign must be a read-only no-op until a human
+        # clears it with --unpark.
+        return {
+            "step": state.get("step"),
+            "arm": state.get("arm"),
+            "at": _now(),
+            "ok": False,
+            "parked": True,
+            "reason": (state.get("parked") or {}).get("reason"),
+            "hint": "fix the cause, then: scripts/self_improve_step.py --unpark",
+        }
     step = str(state.get("step") or "prepare")
     handler = HANDLERS[step]
     outcome: dict = {"step": step, "arm": state.get("arm"), "at": _now()}
@@ -368,10 +381,22 @@ def main(argv: list[str] | None = None) -> int:
                         help="record that the driver diffed the coder's edit against §7.1")
     parser.add_argument("--step", default=None,
                         help="run one named step regardless of the state machine")
+    parser.add_argument("--unpark", action="store_true",
+                        help="clear a parked campaign after fixing its cause")
     args = parser.parse_args(argv)
 
     if args.status:
         print(json.dumps(camp.load_state(), indent=2, default=str))
+        return 0
+
+    if args.unpark:
+        state = camp.load_state()
+        previous = state.get("parked")
+        state["parked"] = None
+        state["failures"] = 0
+        camp.save_state(state)
+        print(json.dumps({"unparked": previous, "step": state.get("step"),
+                          "arm": state.get("arm")}, indent=2, default=str))
         return 0
 
     if args.digest:
