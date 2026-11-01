@@ -395,7 +395,8 @@ def main(argv: list[str] | None = None) -> int:
         camp.save_state(state)
 
     outcome = run_once()
-    print(json.dumps(outcome, indent=2, default=str))
+    # One JSON object per line, so a tick log is machine-readable end to end.
+    print(json.dumps(outcome, separators=(",", ":"), default=str))
     if outcome.get("parked") or outcome.get("finished"):
         return 2
     return 0
