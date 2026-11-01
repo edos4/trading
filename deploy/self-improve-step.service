@@ -1,5 +1,5 @@
 [Unit]
-Description=Self-improve campaign driver — advance one step (docs/self-improve-11_1.md §9.4)
+Description=Self-improve campaign driver — advance one step (docs/self-improve-11_1.md §9.5)
 Documentation=file://%h/codes/trading/docs/self-improve-11_1.md
 After=network-online.target
 Wants=network-online.target
@@ -7,15 +7,18 @@ Wants=network-online.target
 [Service]
 Type=oneshot
 WorkingDirectory=%h/codes/trading
-# The CLI must be on the *login* PATH: nvm/volta shims live there, not in the
-# service's default PATH. A missing CLI is a loud failure, never a silent skip.
-ExecStart=/bin/bash -lc 'mkdir -p experiments/_driver; command -v commandcode >/dev/null || { echo "commandcode not on PATH" >&2; exit 127; }; commandcode -p "$(cat scripts/self_improve_step_prompt.md)" --yolo --continue --skip-onboarding --output-format json --max-turns 80 >> "experiments/_driver/step-$(date +%%Y%%m%%dT%%H%%M).ndjson"'
-# Atomicity: the timer fires every 2h, and Restart=always would otherwise
-# re-run a fast step (e.g. poll) in a hot loop. RestartSec keeps the campaign
-# moving continuously without hammering the web service.
-Restart=always
-RestartSec=120
-TimeoutStartSec=3h
+# Deterministic step runner: every guardrail (flat book, ledger override, pinned
+# universe, stall abort, declared knob set, diff review, approval gate) already
+# lives in scripts/self_improve_step.py and core/self_improve_campaign.py, so
+# the loop needs no model to advance. Code edits are still dispatched to the
+# `trading-coder` sub-agent by hand and still need a human decision.json.
+#
+# The plan's §9.4 shape is the same step driven by Command Code, kept here for
+# when a narrative report is wanted:
+#   commandcode -p "$(cat scripts/self_improve_step_prompt.md)" --yolo \
+#     --continue --skip-onboarding --output-format json --max-turns 80
+ExecStart=/bin/bash -lc 'mkdir -p experiments/_driver; .venv/bin/python scripts/self_improve_step.py >> "experiments/_driver/step-$(date +%%Y%%m%%d).ndjson"'
+TimeoutStartSec=15min
 
 [Install]
 WantedBy=default.target

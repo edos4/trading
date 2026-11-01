@@ -1,13 +1,17 @@
 [Unit]
-Description=Self-improve campaign tick (every 2 hours, docs/self-improve-11_1.md §9.7)
+Description=Self-improve campaign tick (one step every 2 minutes, docs/self-improve-11_1.md §9.5)
 
 [Timer]
-# 00:00, 02:00, 04:00, … local time.
-OnCalendar=*-*-* 00/2:00:00
-# Catch up after a reboot or a missed tick instead of skipping the step.
-Persistent=true
-# Never start the tick in the same minute as the previous one.
-RandomizedDelaySec=300
+# One step per tick. The steps are cheap and idempotent: `poll` is a single
+# status read, `launch` a single POST. This cadence is what makes the 20-minute
+# stall detector meaningful; §9.7's 2-hour cadence was sized for an LLM driver,
+# which the deterministic runner does not need.
+# Wall-clock, every 2 minutes: OnUnitInactiveSec is only scheduled after the
+# unit has been deactivated and can sit hours out on a fresh timer.
+OnCalendar=*-*-* *:0/2:00
+AccuracySec=15s
+# A missed tick (host asleep, unit running long) must not queue up a burst.
+Persistent=false
 
 [Install]
 WantedBy=timers.target

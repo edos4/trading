@@ -60,6 +60,28 @@ def test_config_digest_changes_with_the_knobs(sandbox):
     assert camp.config_sha256(config) != before
 
 
+def test_baseline_arms_skip_the_approval_gate(sandbox):
+    camp.ensure_arm_config("A0L")
+    state = camp.new_state(["A0L"])
+    state["step"] = "propose"
+    camp.skip_inapplicable(state)
+    assert state["step"] == "commit"
+    assert state["skipped"][0]["arm"] == "A0L"
+
+    state["step"] = "await_approval"
+    camp.skip_inapplicable(state)
+    assert state["step"] == "commit"
+
+
+def test_a_variant_arm_still_waits_for_a_human(sandbox):
+    camp.create_variant("A1", knobs={"signals.STOP_PCT_CEIL": 0.12},
+                        files=["patterns_v2/signals.py"], hypothesis="H1")
+    state = camp.new_state(["A1"])
+    state["step"] = "await_approval"
+    camp.skip_inapplicable(state)
+    assert state["step"] == "await_approval"
+
+
 # ── state machine ───────────────────────────────────────────────────────────
 def test_variants_extend_a_baseline_within_one_knob(sandbox):
     config = camp.create_variant(

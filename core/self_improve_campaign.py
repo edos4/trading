@@ -279,8 +279,38 @@ def advance(state: dict) -> dict:
 
 
 def park(state: dict, reason: str) -> dict:
-    state["parked"] = {"at": datetime.now(timezone.utc).isoformat(), "reason": reason}
+    state["parked"] = {"at": _now(), "reason": reason}
     save_state(state)
+    return state
+
+
+def has_change(config: dict) -> bool:
+    """A strategy change is declared by its knob files, not by its prose."""
+    return bool(config.get("files") or config.get("knobs"))
+
+
+def skip_inapplicable(state: dict) -> dict:
+    """Baseline arms have nothing to propose or approve; do not wait on a human.
+
+    The approval gate exists to keep a *strategy change* from being accepted by
+    the machine that proposed it. An arm that changes no file cannot reach it,
+    so propose/await_approval collapse into the commit step. Without this the
+    campaign would stall after the first baseline arm — the opposite of
+    automated.
+    """
+    arm = state.get("arm")
+    if not arm or state.get("step") not in ("propose", "await_approval"):
+        return state
+    try:
+        config = ensure_arm_config(str(arm))
+    except KeyError:
+        return state
+    if not has_change(config):
+        state["step"] = "commit"
+        state.setdefault("skipped", []).append(
+            {"at": _now(), "arm": arm, "step": "propose/await_approval",
+             "reason": "baseline arm: no strategy change to approve"}
+        )
     return state
 
 

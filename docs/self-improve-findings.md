@@ -193,6 +193,16 @@ The whole loop is also driven one step at a time by
 `scripts/self_improve_step.py` (or the `self-improve-step.timer`); the state
 lives in `experiments/campaign_state.json` and is resumable.
 
+**Automated mode.** `self-improve-step.timer` runs the deterministic step
+runner every 2 minutes: prepare → preflight → launch → poll (until the book
+stops on its own) → collect → analyze → commit → next arm. There is no model in
+that path; the guardrails are the scripts. Baseline arms (no declared knob
+files) skip the proposal/approval steps and commit only this record — the
+approval gate exists for *strategy changes*, and a variant arm still stops at
+`await_approval` until a human writes `experiments/<arm>/decision.json`. A stall
+(20 minutes with no `closed_count`/`sim_days` movement) frees the stream port
+and parks the campaign instead of retrying forever.
+
 ---
 
 ## 8. Known gaps before the first arm

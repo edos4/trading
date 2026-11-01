@@ -212,16 +212,31 @@ def step_commit(state: dict) -> dict:
     decision = camp.read_decision(arm) or {}
     approved = str(decision.get("decision") or "") == "approve"
     declared = [str(path) for path in (config.get("files") or [])]
+    findings = "docs/self-improve-findings.md"
 
     if not approved:
-        camp.record_ledger({
-            "arm": arm,
-            "event": "no_change",
-            "hypothesis": config.get("hypothesis"),
-            "decision": decision.get("decision") or "none",
-        })
+        # Baseline arms change no strategy file, but their numbers must reach
+        # the record (D6), so the findings document is committed on its own.
+        dirty = set(camp.git_dirty_paths())
+        if not dirty:
+            camp.record_ledger({"arm": arm, "event": "no_change",
+                                "hypothesis": config.get("hypothesis"),
+                                "decision": decision.get("decision") or "none"})
+            return {"advanced": True,
+                    "detail": {"committed": False, "reason": "no approved change"}}
+        if dirty - {findings}:
+            raise StepParked(
+                "commit refused: an unapproved arm has files outside the record: "
+                f"{sorted(dirty - {findings})}"
+            )
+        camp.git("add", "--", findings)
+        camp.git("commit", "-m", f"chore(self-improve): record {arm} results")
+        head = camp.git("rev-parse", "HEAD")
+        camp.record_ledger({"arm": arm, "event": "committed", "commit": head,
+                            "files": [findings], "knobs": {}})
         return {"advanced": True,
-                "detail": {"committed": False, "reason": "no approved change"}}
+                "detail": {"committed": True, "commit": head, "files": [findings],
+                           "kind": "record-only"}}
 
     offenders = camp.commit_scope_problem(
         config, allow_paths=["docs/self-improve-findings.md"],
@@ -309,6 +324,7 @@ def run_once() -> dict:
         outcome.update(ok=True, advanced=result["advanced"], detail=result["detail"])
         if result["advanced"]:
             camp.advance(state)
+            camp.skip_inapplicable(state)
         camp.save_state(state)
         outcome["next_step"] = state.get("step")
         outcome["next_arm"] = state.get("arm")

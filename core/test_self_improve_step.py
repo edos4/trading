@@ -90,15 +90,50 @@ def test_commit_parks_when_the_tree_holds_undeclared_files(sandbox, step_module,
     assert camp.load_state()["parked"]
 
 
-def test_commit_with_no_approved_change_is_a_recorded_no_op(sandbox, step_module):
+def test_commit_with_no_approved_change_is_a_recorded_no_op(sandbox, step_module, monkeypatch):
     camp.ensure_arm_config("A0L")
     state = camp.new_state(["A0L"])
     state["step"] = "commit"
     camp.save_state(state)
+    monkeypatch.setattr(camp, "git_dirty_paths", lambda: [])
     outcome = step_module.run_once()
     assert outcome["advanced"] is True
     assert outcome["detail"]["committed"] is False
     assert any(row.get("event") == "no_change" for row in camp.ledger_entries())
+
+
+def test_baseline_arm_commits_its_record_without_an_approval(sandbox, step_module, monkeypatch):
+    camp.ensure_arm_config("A0L")
+    state = camp.new_state(["A0L"])
+    state["step"] = "commit"
+    camp.save_state(state)
+    calls: list[tuple] = []
+
+    def fake_git(*args):
+        calls.append(args)
+        return "beef" if args[0] == "rev-parse" else ""
+
+    monkeypatch.setattr(camp, "git", fake_git)
+    monkeypatch.setattr(camp, "git_dirty_paths", lambda: ["docs/self-improve-findings.md"])
+    outcome = step_module.run_once()
+    assert outcome["detail"]["committed"] is True
+    assert outcome["detail"]["kind"] == "record-only"
+    assert "docs/self-improve-findings.md" in calls[0]
+    assert "record A0L" in " ".join(calls[1])
+
+
+def test_unapproved_arm_cannot_sweep_code_into_the_record(sandbox, step_module, monkeypatch):
+    camp.ensure_arm_config("A0L")
+    state = camp.new_state(["A0L"])
+    state["step"] = "commit"
+    camp.save_state(state)
+    monkeypatch.setattr(
+        camp, "git_dirty_paths",
+        lambda: ["docs/self-improve-findings.md", "patterns_v2/signals.py"],
+    )
+    outcome = step_module.run_once()
+    assert outcome["parked"] is True
+    assert "outside the record" in outcome["reason"]
 
 
 def test_commit_requires_the_driver_diff_review(sandbox, step_module, monkeypatch):
