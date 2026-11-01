@@ -393,3 +393,161 @@ Folds (sign must hold in ≥5 of 6):
 
 - reproduced 11/11 trades (calibrated: yes)
 
+<!-- arm:A0:135b58733243 -->
+
+# Arm A0 — US analysis
+
+Generated 2026-11-01T22:16:58.811042+00:00
+Engine hashes: eecb5d16351cad5c8034a5e85f024040d0b6218bc43e69cf0ebd50f3efcc01df
+Ledger: /home/engine-33ai/codes/trading/experiments/ledgers/paper_account.json
+
+> every finding is conditional on 'liquid-today names': the pinned universe came from today's screener, so delisted names are absent (survivorship) and recent liquidity is visible before it existed (look-ahead in the universe, not in the signal)
+
+## §6.0 Calibration gate
+
+- passed: **yes**
+- Σ(r × risk) = -1522.26, fees = 39.99, Δcash = -1562.25, residual = 0.01 (tolerance 0.03)
+- per-trade hurdle: 0.03R (median stop 0.08)
+
+## §6.1 Metrics and exit mix
+
+| metric | value |
+|---|---|
+| n | 2 |
+| win% | 0.0 |
+| profit factor | 0.00 |
+| mean R | -1.00 (sd 0.00) |
+| 95% CI | -1.00 … -1.00 |
+| net mean R (after fees) | -1.03 |
+| sum R | -2.00 |
+| dollars | -1562.25 |
+| hold (bars, median) | 8.5 |
+
+Exit mix: `{"stop_loss": 2}`
+
+## §6.2 Uniformity fingerprint
+
+- 2 trades at |r + 1| < 0.001; 2 losers with 2 distinct exit values
+- 2/2 losers filled at exactly -1.00R — the stop cap, not the pattern, is the binding constraint; per-pattern win rates below measure the cap
+
+## §6.3 Stop realism vs ATR14
+
+- stop/ATR ratio min 0.85 / median 1.18 / max 1.50 (n=2)
+- inside one ATR: 1 (50.0%); inside half an ATR: 0
+
+## §6.4 Entry-bar adverse excursion
+
+- median 0.04 of price, max 0.06
+- 0 fills had the stop inside the entry bar (placement defect, not a pattern failure)
+
+## §6.5 Direction without the stop (MFE)
+
+| window | n | median R | ≥1R | ≥2R | ≥1R then lost |
+|---|---|---|---|---|---|
+| mfe_5b | 2 | 0.27 | 1 | 0 | 1 |
+| mfe_10b | 2 | 1.36 | 2 | 0 | 2 |
+| mfe_20b | 2 | 1.77 | 2 | 1 | 2 |
+
+Reading: 2/2 trades reached >= 1R without the stop: entries are fine and any defect is in the exit engine
+
+## §6.6 Winner give-back
+
+- trail 2.00R arm / 2.00R give-back ⇒ first trail stop at 0.00R
+- mean give-back: winners —R, stops 1.17R, max 2.01R
+
+## §6.7 Fill vs signal price
+
+- median gap 0.01 of price = 0.18× the stop (n=2); 0 gaps beyond one stop
+
+## §6.8 Attribution
+
+- IE is 53% of |P&L|; lead with the residual (n=1, -742.04)
+- total -1562.25, residual -742.04 over n=1 (mean R -1.00)
+
+## §6.9 Gate economics
+
+- stream rows 52: 2 accepted, 48 rejected
+- by gate: `{"volume": 9, "dii": 32, "min_price": 7}`
+- DII: by side `{"SELL": 14, "BUY": 18}`, median rejected bulls 67.95, directions `{"SELL/below-band": 4, "SELL/above-band": 10, "BUY/below-band": 3, "BUY/above-band": 15}`
+- accepted cohort: n=2, mean R -1.00, sd 0.00, sum -2.00, skipped `{}`
+- rejected cohort: n=46, mean R -0.20, sd 1.92, sum -9.41, skipped `{"still open at the end of the bars": 2}`
+- verdict: the gate shows no demonstrated selection edge at this n — it costs sample size; quote both dollars and R before advising removal
+
+## §6.10 Bucket tables (BH-controlled)
+
+### pattern
+
+| bucket | n | mean R | net mean R | win% | 95% CI | q | resolvable |
+|---|---|---|---|---|---|---|---|
+| descending_channel | 1 | -1.00 | -1.03 | 0.0 | [—, —] | — | no |
+| double_bottom | 1 | -1.00 | -1.03 | 0.0 | [—, —] | — | no |
+
+### side
+
+| bucket | n | mean R | net mean R | win% | 95% CI | q | resolvable |
+|---|---|---|---|---|---|---|---|
+| BUY | 1 | -1.00 | -1.03 | 0.0 | [—, —] | — | no |
+| SELL | 1 | -1.00 | -1.03 | 0.0 | [—, —] | — | no |
+
+### price
+
+| bucket | n | mean R | net mean R | win% | 95% CI | q | resolvable |
+|---|---|---|---|---|---|---|---|
+| 10-20 | 1 | -1.00 | -1.03 | 0.0 | [—, —] | — | no |
+| 50-100 | 1 | -1.00 | -1.03 | 0.0 | [—, —] | — | no |
+
+### atr
+
+| bucket | n | mean R | net mean R | win% | 95% CI | q | resolvable |
+|---|---|---|---|---|---|---|---|
+| 0.04-0.06 | 1 | -1.00 | -1.03 | 0.0 | [—, —] | — | no |
+| 0.06-0.1 | 1 | -1.00 | -1.03 | 0.0 | [—, —] | — | no |
+
+### adv
+
+| bucket | n | mean R | net mean R | win% | 95% CI | q | resolvable |
+|---|---|---|---|---|---|---|---|
+| 2e+07-5e+07 | 2 | -1.00 | -1.03 | 0.0 | [-1.00, -1.00] | — | no |
+
+Policy: no pattern is dropped or promoted below n=30, and every p-value is BH-controlled across its own family; bucket before thresholding
+
+## §6.11 Power statement
+
+- n is too small to state a minimum detectable effect
+- n needed: `{"0.5R": null, "0.4R": null, "0.3R": null, "0.2R": null}`
+
+## §4.2 Validation signs
+
+| split | n | mean R | sign |
+|---|---|---|---|
+| odd sessions | 1 | -1.00 | - |
+| even sessions | 1 | -1.00 | - |
+| first half | 1 | -1.00 | - |
+| second half | 1 | -1.00 | - |
+| holdout 2026-08-01+ | 0 | — | n/a |
+
+Folds (sign must hold in ≥5 of 6):
+
+| fold | from | to | n | mean R | sign |
+|---|---|---|---|---|---|
+| 1 | 2026-05-18 | 2026-05-21 | 1 | -1.00 | - |
+| 2 | 2026-05-21 | 2026-05-25 | 0 | — | n/a |
+| 3 | 2026-05-25 | 2026-05-29 | 0 | — | n/a |
+| 4 | 2026-05-29 | 2026-06-02 | 0 | — | n/a |
+| 5 | 2026-06-02 | 2026-06-06 | 0 | — | n/a |
+| 6 | 2026-06-06 | 2026-06-10 | 1 | -1.00 | - |
+
+- split-half agree: yes; fold agreement 2/6 (rule met: no)
+- per-fold means from one run are not a purged walk-forward: the folds must be re-run to carry the acceptance gate
+
+## §6.12 Claims we will not make
+
+- "The strategy works" from a positive total with n < 100.
+- "Pattern X is broken" from < 30 trades of pattern X.
+- "Removing the gate helped" without both the dollars and the R.
+- "The trail is fine" while quoting only winners.
+- Anything about intraday fills, borrow, or PH thin-name fills.
+
+### §8 Simulator calibration
+
+- reproduced 2/2 trades (calibrated: yes)
