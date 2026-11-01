@@ -189,6 +189,44 @@ def _protective_stop(stop, action: str, price: float) -> bool:
     return False
 
 
+def rejection_gate(reason: str) -> str:
+    """Bucket one rejection reason into the gate that produced it."""
+    reason_lower = str(reason or "").lower()
+    if reason_lower.startswith("execution r:r rejection"):
+        return "execution_rr"
+    if "dii" in reason_lower:
+        return "dii"
+    if "portfolio full" in reason_lower:
+        return "max_positions"
+    if "gross exposure cap" in reason_lower:
+        return "gross_exposure"
+    if "insufficient cash" in reason_lower:
+        return "cash"
+    if "lot rounding" in reason_lower:
+        return "lot_rounding"
+    if "session " in reason_lower:
+        return "session"
+    if "collect-first" in reason_lower:
+        return "collect_first"
+    if "confidence" in reason_lower:
+        return "confidence"
+    if "share-price" in reason_lower or "share price" in reason_lower:
+        return "min_price"
+    if "regime" in reason_lower or "sma200" in reason_lower:
+        return "regime"
+    if "cooldown" in reason_lower:
+        return "cooldown"
+    if "long-only" in reason_lower:
+        return "long_only"
+    if "volume" in reason_lower:
+        return "volume"
+    if "vision" in reason_lower:
+        return "vision"
+    if "risk gate" in reason_lower:
+        return "risk"
+    return "other"
+
+
 class MarketScanner:
     def __init__(
         self,
@@ -492,39 +530,7 @@ class MarketScanner:
             log.exception(f"Signal log | failed to persist {self._market} row")
 
         if status == "rejected":
-            reason_lower = reason.lower()
-            if reason_lower.startswith("execution r:r rejection"):
-                gate = "execution_rr"
-            elif "portfolio full" in reason_lower:
-                gate = "max_positions"
-            elif "gross exposure cap" in reason_lower:
-                gate = "gross_exposure"
-            elif "insufficient cash" in reason_lower:
-                gate = "cash"
-            elif "lot rounding" in reason_lower:
-                gate = "lot_rounding"
-            elif "session " in reason_lower:
-                gate = "session"
-            elif "collect-first" in reason_lower:
-                gate = "collect_first"
-            elif "confidence" in reason_lower:
-                gate = "confidence"
-            elif "share-price" in reason_lower or "share price" in reason_lower:
-                gate = "min_price"
-            elif "regime" in reason_lower or "sma200" in reason_lower:
-                gate = "regime"
-            elif "cooldown" in reason_lower:
-                gate = "cooldown"
-            elif "long-only" in reason_lower:
-                gate = "long_only"
-            elif "volume" in reason_lower:
-                gate = "volume"
-            elif "vision" in reason_lower:
-                gate = "vision"
-            elif "risk gate" in reason_lower:
-                gate = "risk"
-            else:
-                gate = "other"
+            gate = rejection_gate(reason)
             stats = getattr(self, "stats", None)
             if not isinstance(stats, dict):
                 return
