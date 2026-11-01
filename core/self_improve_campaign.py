@@ -878,9 +878,16 @@ def preflight(config: dict, *, client=None, check_db: bool = True) -> dict:
     result: dict = {"arm": arm, "at": _now(), "backups": backup_operator_state()}
     if check_db:
         try:
+            import contextlib
+            import io
+
             from data.check import run_check
 
-            rc = run_check(market=market)
+            # run_check prints a full table; the tick log is line-delimited
+            # JSON, so keep its chatter out of it.
+            report = io.StringIO()
+            with contextlib.redirect_stdout(report):
+                rc = run_check(market=market)
             result["db_check"] = {"market": market, "returncode": rc}
             if rc != 0:
                 result.update(
