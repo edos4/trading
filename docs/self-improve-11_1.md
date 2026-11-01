@@ -150,19 +150,22 @@ Measured environment facts that constrain the setup:
 | **A0** | 2025-11-03 → 2026-10-30 | 2,000 (ADV ≥ $20M) | shipped defaults (`volume_gate` on, `pattern_only` off) | production-equivalent baseline |
 | **A0L** | same | same | `pattern_only=true`, `volume_gate=false` | isolate pattern + exit engine (no confidence/regime filters) |
 | **A1…An** | same | same (pinned) | one knob changed from A0L | the hypotheses in §11 C |
-| **A0-4y** | 2022-11-01 → 2026-10-30 | same | shipped defaults | sample-size escalation + regime coverage |
+| **A0-12y** | 2014-11-01 → 2026-10-30 | point-in-time (8.5k → 16k/yr) | shipped defaults | sample-size escalation + regime coverage (§12.1) |
 | **A0-7k** | same as A0 | 7,900 (all quoted) | shipped defaults | universe sensitivity; cost of liquidity |
 | **A0-500** | same as A0 | 500 | shipped defaults | concentration check (does the result survive fewer names?) |
 | **PH-1y** | same | 244 (whole PH board) | PH profile (long-only) | separate book, separate currency; never pooled with US |
 
-Escalation rule: if **A0L closes < 100 trades**, `A0-4y` is mandatory before *any* strategy
-change is proposed. A quiet book is not a reason to loosen the detector — it is a reason to
-buy more sample.
+Escalation rule: if **A0L closes < 100 trades**, `A0-12y` is mandatory before *any* strategy
+change is proposed — it takes MDE from 0.62R to ~0.19R. A quiet book is not a reason to loosen the
+detector; it is a reason to buy more sample. (Where the trades come from is a compute question;
+§12 is about the information half of it.)
 
 ### 4.2 Out-of-sample discipline
 
-- **Holdout**: 2026-08-01 → 2026-10-30 (the last 3 months of the window) is scored but never
-  used to choose a knob. A change selected on the first 9 months must show the same sign there.
+- **Primary validation is purged walk-forward, not one holdout** (§12.3): 6 folds across the
+  window, embargo ≥ the longest hold, sign must hold in ≥5 of 6.
+- **Holdout**: 2026-08-01 → 2026-10-30 is the final confirmation only, never used to choose a
+  knob.
 - **Split-half**: odd vs even sessions, and first-half vs second-half, must agree in sign. A
   result that lives entirely in one half is a finding about one half.
 - **The live forward book** (the real, wall-clock paper ledger) is the only true out-of-sample
@@ -598,57 +601,93 @@ editorialize a small sample into a conclusion, and it does not present an uncali
 | D5 | Baseline arm record | `experiments/A0L/` (+ `A0`) | export + signals + report + engine hash recorded |
 | D6 | Findings | `docs/self-improve-findings.md` | per-arm table, accept/reject log, mechanical-vs-fitted split |
 | D7 | Shipped change (if any) | `main` | holdout + split-half agree, suite green in a clean worktree, human approved |
-| D8 | Termination record | `docs/self-improve-findings.md` | §12 budget spent; MDE at close, and the unresolved list with the n each would need |
+| D8 | Termination record | `docs/self-improve-findings.md` | §12 criterion met; k (search size), null distribution, DSR at close, unresolved list |
 
 A campaign with **zero** accepted changes and a well-supported "no measurable edge at n=NN" is a
 successful campaign. That outcome is more valuable than a knob that improved a total.
 
 ---
 
-## 12. Termination policy — when the self-improvement itself stops
+## 12. Termination policy — the limit is information, not compute
 
-"All arms are done" is an *effort* budget, not a reason: a loop that keeps proposing knobs will
-always find one that looks better in sample. The loop therefore stops on a **statistical
-budget**, whichever binds first.
+This campaign may run on a local model, so arm-running and analysis are effectively free. That
+removes the *effort* cap and changes nothing about the *information* cap. Three quantities stay
+finite no matter how much compute is available: **independent trades**, **alpha**, and **unique
+out-of-sample sessions**. Free compute can be spent on all three — it buys samples, folds, and
+null distributions, never extra trades from the same window.
 
-1. **Alpha budget.** Eight pre-registered hypotheses (H1–H8), one arm each, one look each. No
-   hypothesis may be added after its family's results are seen; a genuinely new idea starts a
-   *new* campaign with a fresh holdout and its own budget. The accepted change must clear
-   Benjamini–Hochberg at q=0.05 across the family — eight tests at α=0.05 yield ~0.4 expected
-   false positives, so an unadjusted "best arm" is not evidence.
-2. **Holdout budget.** The 2026-08 → 2026-10 holdout may be scored **twice for the whole
-   campaign**, and never for selection. After that it is spent; only the live forward book can
-   validate anything further.
-3. **Detectability floor.** Kill a hypothesis when the effect it predicts is smaller than the MDE
-   of the sample you are willing to buy (sd 1.37R):
+### 12.1 What free compute legitimately buys (spend it here)
 
-   | Trades in the arm | MDE |
-   |---|---|
-   | 40 — 1 year, 2,000 names | **0.62R** |
-   | 100 | 0.39R |
-   | 175 — 4 years, 2,000 names | 0.29R |
-   | 400 — 4 years, broad universe | 0.19R |
+1. **A point-in-time universe** — kills the survivorship bias §4.3 admits to. Build the symbol
+   list per rebalance from trailing ADV *in `daily_bars`*, not from today's screener. The data
+   supports it: 8,499 symbols with ≥200 bars in 2014, rising to 16,132 in 2026.
+2. **A 12-year window** (2014-11 → 2026-10) instead of one year — the only legitimate way to
+   buy trades, and it spans 2015–16 chop, 2020 crash, 2022 bear, 2023–26 recovery.
+3. **A second, independent sample**: `hourly_bars` (2022-10-24 → 2026-10-30, 13,733 symbols,
+   37.4M bars). Daily bars cannot resolve whether a stop or a target was touched first inside a
+   session; hourly bars can. That is a different experiment, not a bigger one.
+4. **Many out-of-sample folds** instead of one 3-month holdout (§12.3).
+5. **A real null distribution** — 1,000 synthetic campaigns on block-bootstrapped returns (§12.2).
 
-   Economic floor for a code change: **+0.20R net of fees** (the round trip is 0.025R at an 8%
-   stop, so 0.20R is ~8× costs). Consequence, stated plainly: at n≈40 per arm the campaign can
-   only resolve *large* effects. Anything subtler is reported as unresolved, not chased.
-4. **Structural stop.** When the only remaining levers are fitted parameters (a specific k, a
-   specific trail multiple) rather than mechanical invariants, stop. Fitted choices need
-   out-of-sample evidence a replay cannot supply; they ship only behind a default-off flag, with
-   the live book as the judge.
-5. **Data horizon.** 2022-11 → 2026-10 is the maximum lookback — earlier US microstructure and
-   the thin PH history make a longer window a different experiment. Hard cap: **16 runs**
-   (8 arms × 2 windows).
-6. **Wall-clock cap.** Three weeks. Whatever is unresolved at the cap is reported as unresolved,
-   with the n it would need.
-7. **Live-book kill switch.** If the live forward book's rolling 20-trade mean R falls below its
-   pre-campaign baseline by more than the CI, on two consecutive evaluations, the last accepted
-   change is reverted: acceptance is provisional until the out-of-sample book agrees.
+### 12.2 What it cannot buy — and why unbounded arms is *worse*
 
-**The one-line rule:** it stops when the next experiment can no longer change a decision — when
-the remaining hypotheses cannot produce an effect larger than the affordable sample can detect,
-or when the alpha budget is spent. Zero accepted changes plus a well-powered "no measurable edge"
-is a completed campaign, not a failed one.
+Each arm's mean R has standard error `se = sd/√n`. Selecting the best of k arms biases the
+winner's estimate upward by roughly `se · √(2 ln k)`:
+
+| n (trades/arm) | se | k=8 | k=100 | k=1000 |
+|---|---|---|---|---|
+| 40 (1 year) | 0.216R | **+0.44R** | +0.65R | +0.80R |
+| 175 (4 years) | 0.104R | +0.21R | +0.31R | +0.38R |
+| 400 (12 years) | 0.069R | +0.14R | +0.21R | +0.25R |
+
+Compare with the MDE at n=40, **0.62R**. At a one-year arm, the bias from searching *eight* arms
+already rivals the effect size the arm can detect; searching a thousand guarantees a "winner"
+from pure noise. **Free compute makes overfitting cheaper faster than it makes discovery easier.**
+
+So: no hard k cap (the cap was a compute rule and compute is free now), but no unpenalised
+winner either. Every candidate is judged against the **best-of-k null**, and the reported winner
+carries a **Deflated Sharpe Ratio** — the standard correction for "I searched k times":
+
+- Build the null empirically: re-run the entire search (same arms, same gates, same detector)
+  over block-bootstrapped or date-shuffled bars, 1,000 times, and record the distribution of the
+  *best* arm's mean R in each synthetic campaign. The real winner must clear its 95th percentile.
+- The **multiplicity ledger** is what makes this computable: every arm ever run, including
+  abandoned ones, with its hypothesis and result. An uncounted arm is an uncorrected look, and
+  the ledger — not the model's memory — is the record.
+
+### 12.3 Validation: purged walk-forward, not a single holdout
+
+One 3-month holdout is 60 sessions of information — a fixed quantity that free compute cannot
+enlarge. Use **purged K-fold** instead: 6 folds across the 12-year window, each with an embargo of
+at least the longest hold (e.g. 60 sessions) so a trade straddling a boundary cannot leak into the
+next fold. That yields 6 non-overlapping OOS windows from the same data. Each fold is smaller, so
+quote per-fold n and require the sign to hold in **≥5 of 6 folds** — a stricter, not looser, bar
+than "passed the holdout". The live forward book remains the only true out-of-sample and the final
+arbiter (kill switch, §12.4.4).
+
+### 12.4 The stop rule (information-based, whichever binds first)
+
+1. **Null test fails.** The best arm's mean R sits inside the 95th percentile of the best-of-k
+   null ⇒ nothing was found. Report the search size k and the null, and stop.
+2. **No mechanical lever remains.** Everything left is a fitted parameter whose OOS requirement
+   exceeds what the data can supply. Ship nothing further; write the unresolved list with the n
+   each would need.
+3. **Data exhausted.** Every partition examined — 12-year daily, hourly, PH, point-in-time
+   universe variants. There is no unexamined sample left to buy.
+4. **Live-book kill switch.** If the live book's rolling 20-trade mean R falls below its
+   pre-campaign baseline by more than the CI on two consecutive evaluations, revert the last
+   accepted change.
+5. **6 weeks wall clock** — an operational guard only, so the campaign does not become the
+   program.
+
+**The one-line rule:** it stops when the next arm cannot clear the null that k arms create. Not
+when the tokens run out — when the information does.
+
+> Practical note for a locally-hosted agent model: nothing above depends on the model's
+> discipline. The calibration gate, the multiplicity ledger, and the null test must live in
+> `scripts/self_improve_*.py` as code that fails closed. A long campaign driven by a 30B-class
+> model will drift from the protocol at some point; the scripts are the safeguard, not the
+> prompt.
 
 ---
 
