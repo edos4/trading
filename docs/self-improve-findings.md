@@ -229,7 +229,7 @@ the folds must be re-run to carry the acceptance gate.
 
 # Arm A0L — US analysis
 
-Generated 2026-11-01T21:29:44.421854+00:00
+Generated 2026-11-01T21:31:41.969088+00:00
 Engine hashes: eecb5d16351cad5c8034a5e85f024040d0b6218bc43e69cf0ebd50f3efcc01df
 Ledger: /home/engine-33ai/codes/trading/experiments/ledgers/paper_account.json
 
@@ -301,7 +301,9 @@ Reading: 6/11 trades reached >= 1R without the stop: entries are fine and any de
 - stream rows 61: 11 accepted, 39 rejected
 - by gate: `{"dii": 32, "min_price": 7}`
 - DII: by side `{"SELL": 14, "BUY": 18}`, median rejected bulls 67.95, directions `{"SELL/below-band": 4, "SELL/above-band": 10, "BUY/below-band": 3, "BUY/above-band": 15}`
-- simulator is not calibrated against this arm (no per-trade r reproduction): cohort means are not emitted
+- accepted cohort: n=11, mean R -0.80, sd 2.45, sum -8.75, skipped `{}`
+- rejected cohort: n=0, mean R —, sd —, sum —, skipped `{"unfilled_or_unresolved": 39}`
+- verdict: insufficient replayed rows in one cohort
 
 ## §6.10 Bucket tables (BH-controlled)
 
@@ -389,5 +391,5 @@ Folds (sign must hold in ≥5 of 6):
 
 ### §8 Simulator calibration
 
-- reproduced 0/0 trades (calibrated: no)
-- error: TypeError: TradeSignal.__init__() got an unexpected keyword argument 'execution_model'
+- reproduced 11/11 trades (calibrated: yes)
+

@@ -232,6 +232,17 @@ def test_findings_append_is_deduplicated_by_content(sandbox):
     assert path.read_text(encoding="utf-8") == first
 
 
+def test_findings_refresh_replaces_the_arm_section_in_place(sandbox):
+    report = {"arm": "A0L", "calibration": {"passed": True}, "metrics": {"n": 1}}
+    camp.append_findings("A0L", report, body="old numbers")
+    camp.append_findings("A0", report, body="another arm")
+    camp.refresh_findings("A0L", report, body="new numbers")
+    text = camp.FINDINGS_PATH.read_text(encoding="utf-8")
+    assert "new numbers" in text and "old numbers" not in text
+    assert "another arm" in text          # later sections survive
+    assert text.count("<!-- arm:A0L:") == 1
+
+
 def test_termination_record_lists_k_and_every_arm(sandbox):
     camp.record_ledger({"arm": "A0L", "event": "analyzed", "calibration_passed": True,
                         "n": 40, "mean_r": -0.1, "mde_r": 0.62, "hypothesis": "H1"})

@@ -1176,6 +1176,34 @@ def append_findings(arm: str, report: dict, *, body: str | None = None) -> Path:
     return FINDINGS_PATH
 
 
+def refresh_findings(arm: str, report: dict, *, body: str | None = None) -> Path:
+    """Replace one arm's section in place after a re-analysis.
+
+    Appending a second section would leave two contradictory records; the
+    newest analysis wins, and everything after the section (later arms,
+    digests) is preserved.
+    """
+    from core.self_improve_analysis import render_markdown
+
+    if not FINDINGS_PATH.exists():
+        return append_findings(arm, report, body=body)
+    text = FINDINGS_PATH.read_text(encoding="utf-8")
+    start = text.find(f"<!-- arm:{arm}:")
+    if start == -1:
+        return append_findings(arm, report, body=body)
+    nxt = text.find("<!--", start + 1)
+    end = nxt if nxt != -1 else len(text)
+    digest = json_sha256({"arm": arm, "calibration": report.get("calibration"),
+                          "metrics": report.get("metrics")})
+    section = (
+        f"{findings_marker(arm, digest)}\n\n"
+        + (body or render_markdown(report)).strip()
+        + "\n\n"
+    )
+    FINDINGS_PATH.write_text(text[:start] + section + text[end:], encoding="utf-8")
+    return FINDINGS_PATH
+
+
 def append_termination(state: dict, *, reason: str = "") -> Path:
     """§12: k, what was found, and every question the sample cannot settle."""
     entries = ledger_entries()
