@@ -277,6 +277,44 @@ def test_preflight_refuses_stale_bars(sandbox, monkeypatch):
     assert "stale" in result["reason"]
 
 
+def test_pid_alive_rejects_a_pid_that_is_not_our_follower(sandbox):
+    import os
+
+    assert camp._pid_alive(None) is False
+    assert camp._pid_alive(2 ** 31 - 1) is False
+    # The test process is alive but is not a tail reader.
+    assert camp._pid_alive(os.getpid()) is False
+
+
+def test_dead_census_is_restarted_not_trusted(sandbox, monkeypatch):
+    camp.arm_dir("A0L").mkdir(parents=True, exist_ok=True)
+    camp.save_arm_request("A0L", {
+        "signal_follower": {"pid": 999999, "target": str(camp.arm_dir("A0L") / "signals_stream.jsonl")},
+    })
+    monkeypatch.setattr(camp, "_pid_alive", lambda *a, **k: False)
+    monkeypatch.setattr(
+        camp, "start_signal_follower",
+        lambda arm, market="us": {"pid": 123, "target": "x", "unit": "u", "restarted": True},
+    )
+    info = camp.ensure_signal_follower("A0L")
+    assert info["pid"] == 123 and info["alive"] is True
+
+
+def test_a_live_unit_is_reused(sandbox, monkeypatch):
+    target = camp.arm_dir("A0L") / "signals_stream.jsonl"
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_text("", encoding="utf-8")
+    camp.save_arm_request("A0L", {
+        "signal_follower": {"unit": "self-improve-census-a0l", "target": str(target)},
+    })
+    monkeypatch.setattr(camp, "_unit_active", lambda unit: True)
+    monkeypatch.setattr(
+        camp, "start_signal_follower",
+        lambda *a, **k: pytest.fail("a live unit must not be restarted"),
+    )
+    assert camp.ensure_signal_follower("A0L")["alive"] is True
+
+
 def test_poll_marks_done_when_the_book_stops(sandbox):
     config = camp.ensure_arm_config("A0L")
     book = {"running": False, "open_count": 0, "closed_count": 40,

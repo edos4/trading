@@ -545,8 +545,67 @@ def restore_operator_state(stamp: str) -> dict[str, str]:
 
 
 # ── signal census (§5.7) ────────────────────────────────────────────────────
+def _pid_alive(pid: int | None, *, expect: str | None = None) -> bool:
+    """Alive *and* still the process we think it is.
+
+    ``os.kill(pid, 0)`` also succeeds for zombies and for a recycled pid, which
+    would leave the census silently dead while the request record claims a
+    follower. Inspect the process's own command line instead.
+    """
+    if not pid:
+        return False
+    try:
+        raw = Path(f"/proc/{int(pid)}/cmdline").read_bytes()
+    except (OSError, ValueError, TypeError):
+        return False
+    if not raw:
+        return False
+    cmdline = raw.replace(b"\0", b" ").decode("utf-8", "ignore")
+    if "tail" not in cmdline or "-F" not in cmdline:
+        return False
+    return expect is None or expect in cmdline
+
+
+def _census_unit(arm: str) -> str:
+    return f"self-improve-census-{str(arm).lower().replace('_', '-')}"
+
+
+def _unit_active(unit: str) -> bool:
+    try:
+        proc = subprocess.run(
+            ["systemctl", "--user", "is-active", "--quiet", unit],
+            capture_output=True, text=True, timeout=10,
+        )
+    except (FileNotFoundError, subprocess.TimeoutExpired):
+        return False
+    return proc.returncode == 0
+
+
+def _unit_main_pid(unit: str) -> int | None:
+    try:
+        proc = subprocess.run(
+            ["systemctl", "--user", "show", "-p", "MainPID", "--value", unit],
+            capture_output=True, text=True, timeout=10,
+        )
+    except (FileNotFoundError, subprocess.TimeoutExpired):
+        return None
+    try:
+        pid = int(proc.stdout.strip() or 0)
+    except ValueError:
+        return None
+    return pid or None
+
+
 def start_signal_follower(arm: str, market: str = "us") -> dict:
-    """Stream the self-compacting signal log for the arm's whole lifetime."""
+    """Stream the self-compacting signal log for the arm's whole lifetime.
+
+    A follower tied to the launching shell dies with it, and the early
+    rejections — the whole point of the census — are gone before the arm ends.
+    Prefer a transient systemd unit (survives any shell, restarts are visible
+    in the journal); fall back to a detached process where systemd is absent.
+    """
+    import shutil as _shutil
+
     from core.signal_log_store import signal_log_path
 
     source = signal_log_path(market)
@@ -554,14 +613,55 @@ def start_signal_follower(arm: str, market: str = "us") -> dict:
     source.touch(exist_ok=True)
     target = arm_dir(arm) / "signals_stream.jsonl"
     target.parent.mkdir(parents=True, exist_ok=True)
+
+    if _shutil.which("systemd-run") and _shutil.which("systemctl"):
+        unit = _census_unit(arm)
+        subprocess.run(
+            ["systemctl", "--user", "reset-failed", unit],
+            capture_output=True, text=True, timeout=15,
+        )
+        proc = subprocess.run(
+            [
+                "systemd-run", "--user", "--unit", unit, "--collect",
+                f"--property=StandardOutput=append:{target}",
+                "--property=StandardError=null",
+                "tail", "-n", "+1", "-F", str(source),
+            ],
+            cwd=str(ROOT), capture_output=True, text=True, timeout=30,
+        )
+        if proc.returncode == 0:
+            return {
+                "pid": _unit_main_pid(unit),
+                "unit": unit,
+                "source": str(source),
+                "target": str(target),
+            }
+
     handle = target.open("a", encoding="utf-8")
     process = subprocess.Popen(
         ["tail", "-n", "+1", "-F", str(source)],
         cwd=str(ROOT),
         stdout=handle,
         stderr=subprocess.DEVNULL,
+        start_new_session=True,
     )
+    handle.close()
     return {"pid": process.pid, "source": str(source), "target": str(target)}
+
+
+def ensure_signal_follower(arm: str, market: str = "us") -> dict:
+    """Reuse a live follower; restart it if it died (self-healing census)."""
+    info = (load_arm_request(arm) or {}).get("signal_follower") or {}
+    target = str(info.get("target") or "")
+    if target and Path(target).exists():
+        unit = info.get("unit")
+        if unit and _unit_active(str(unit)):
+            return {**info, "alive": True}
+        if not unit and _pid_alive(info.get("pid"), expect=target):
+            return {**info, "alive": True}
+    fresh = start_signal_follower(arm, market)
+    fresh["alive"] = True
+    return fresh
 
 
 # ── arm artifacts ───────────────────────────────────────────────────────────
@@ -842,6 +942,10 @@ def poll(config: dict, *, client) -> dict:
     arm = str(config["arm"])
     market = str(config["market"])
     request = load_arm_request(arm) or {}
+    # The census must outlive every shell that starts it: re-attach if it died.
+    follower = ensure_signal_follower(arm, market)
+    if follower != (request.get("signal_follower") or {}):
+        request["signal_follower"] = follower
     summary = book_summary(client, market)
     signature = progress_signature(summary)
     history = request.setdefault("progress", [])
