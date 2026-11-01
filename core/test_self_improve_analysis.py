@@ -314,6 +314,20 @@ def test_validation_without_dates_is_unavailable_not_guessed():
     assert step_validation({"closed_trades": [trade]})["available"] is False
 
 
+def test_a_quiet_book_analyses_and_renders(tmp_path):
+    """Zero trades is a result (§4.1), not a crash."""
+    book = _book([])
+    provider = BarsProvider(tmp_path / "empty", market="us")
+    report = build_report(_export(book), arm="A0-500", provider=provider, simulate=False)
+    assert report["calibration"]["passed"] is True
+    assert report["metrics"]["n"] == 0
+    assert "no closed trades" in report["attribution"]["statement"]
+    assert report["validation"]["available"] is False
+    markdown = render_markdown(report)
+    assert "no closed trades" in markdown
+    json.dumps(report, default=str)
+
+
 def test_report_json_is_serializable_and_complete(tmp_path):
     book = _book([_trade("AAA"), _trade("BBB", exit_price=121.0, reason="take_profit")])
     report = build_report(_export(book), arm="A0L", simulate=False)

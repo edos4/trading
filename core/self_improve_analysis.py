@@ -728,7 +728,20 @@ def step_attribution(book: dict) -> dict:
     total = sum(abs(row["pnl"]) for row in rows)
     total_dollars = sum(row["pnl"] for row in rows)
     if not rows:
-        return {"n": 0, "top_trade": None, "share_of_abs_pnl": None}
+        # A book with no trades is a result (§4.1: a quiet book buys sample
+        # size, it does not licence loosening the detector). It must analyse.
+        return {
+            "n": 0,
+            "total_dollars": 0.0,
+            "top_trade": None,
+            "share_of_abs_pnl": None,
+            "single_trade_dominates": False,
+            "residual_dollars": 0.0,
+            "residual_n": 0,
+            "residual_mean_r": None,
+            "residual_sum_r": None,
+            "statement": "no closed trades: the book is empty for this arm",
+        }
     rows.sort(key=lambda row: -abs(row["pnl"]))
     top = rows[0]
     share = abs(top["pnl"]) / total if total else None
@@ -1179,7 +1192,7 @@ def render_markdown(report: dict) -> str:
     lines += [
         "## §6.8 Attribution",
         "",
-        f"- {at['statement']}",
+        f"- {at.get('statement')}",
         f"- total {_fmt(at.get('total_dollars'))}, residual "
         f"{_fmt(at.get('residual_dollars'))} over n={at.get('residual_n')} "
         f"(mean R {_fmt(at.get('residual_mean_r'))})",
