@@ -52,6 +52,7 @@ from core.engine_defaults import ENGINE
 from core.market import format_money, get_market
 from core.paper_trader import (
     PaperAccount,
+    account_path,
     days_held,
     r_multiple,
     resolve_stream_start,
@@ -216,8 +217,8 @@ async def run_paper(
     os.makedirs("charts", exist_ok=True)
 
     profile = get_market(market)
-    if reset and profile.paper_account_path.exists():
-        profile.paper_account_path.unlink()
+    if reset and account_path(profile.id).exists():
+        account_path(profile.id).unlink()
         log.info(f"Paper | {profile.id} account reset")
     if reset:
         from core.signal_log_store import reset_signal_log

@@ -172,6 +172,7 @@ def _book_export(snap: dict[str, Any]) -> dict[str, Any]:
         "duration_days": snap.get("duration_days"),
         "laya": snap.get("laya"),
         "cash": _round(snap.get("cash"), 2),
+        "initial_capital": _round(snap.get("initial_capital"), 2),
         "equity": _round(snap.get("equity"), 2),
         "open_count": snap.get("open_count"),
         "closed_count": snap.get("closed_count"),
@@ -183,6 +184,7 @@ def _book_export(snap: dict[str, Any]) -> dict[str, Any]:
         "order_events": snap.get("order_events", []),
         "scan_stats": _scan_stats(snap.get("scan_stats")),
         "scan_timing": snap.get("scan_timing"),
+        "ledger_path": snap.get("ledger_path"),
         "signal_logs": [_signal_row(s) for s in (snap.get("signal_logs") or [])],
         "open_positions": [_open_row(p) for p in (snap.get("positions") or [])],
         "closed_trades": [_closed_row(t) for t in (snap.get("closed") or [])],
@@ -198,6 +200,7 @@ def snapshot_from_paper_account(
 ) -> dict[str, Any]:
     """PaperBook-shaped snapshot so CLI dumps reuse the same export schema."""
     from core.paper_trader import (
+        account_path,
         bars_held,
         days_held,
         position_status,
@@ -309,6 +312,7 @@ def snapshot_from_paper_account(
                              "decision_date": s.signal_bar_timestamp.isoformat()} for s in account.pending_entries],
         "order_events": list(account.order_events),
         "cash": snap["cash"],
+        "initial_capital": snap["initial_capital"],
         "equity": equity,
         "open_count": len(snap["positions"]),
         "closed_count": len(snap["closed"]),
@@ -316,6 +320,7 @@ def snapshot_from_paper_account(
         "scan_stats": scan_stats,
         # Cumulative across every run of this book (persisted on the account).
         "scan_timing": account.scan_clock(),
+        "ledger_path": str(account_path(account.market)),
         "signal_logs": [
             {**row, "market": row.get("market") or profile.id}
             for row in reversed(load_signal_log(profile.id))

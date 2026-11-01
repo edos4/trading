@@ -36,6 +36,7 @@ from core.market import (
 )
 from core.paper_trader import (
     PaperAccount,
+    account_path,
     days_held,
     sim_days_held,
     bars_held,
@@ -398,6 +399,7 @@ class PaperBook:
             "order_events": list(account.order_events),
             "duration_days": getattr(self, "duration_days", None),
             "cash": snap["cash"],
+            "initial_capital": snap["initial_capital"],
             "equity": equity,
             "open_count": len(snap["positions"]),
             "closed_count": len(snap["closed"]),
@@ -434,6 +436,11 @@ class PaperBook:
                 "volume_gate": settings.volume_gate_enabled,
                 "n_symbols": profile.default_n_symbols,
             },
+            # Which file this book is actually writing. A campaign arm points
+            # TRADING_PAPER_LEDGER_DIR at experiments/ so the operator's
+            # ledger is never opened, reset, or overwritten.
+            "ledger_path": str(account_path(profile.id)),
+            "ledger_override": bool(os.environ.get("TRADING_PAPER_LEDGER_DIR", "").strip()),
         })
 
     def _equity_chart_b64(self, account: PaperAccount) -> Optional[str]:

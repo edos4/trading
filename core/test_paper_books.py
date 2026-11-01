@@ -797,7 +797,15 @@ def test_run_settings_indicators_only_wins_over_pattern_flags():
 
 def test_snapshot_reports_the_persisted_scan_clock_without_a_scanner():
     """A stopped/restarted desk still shows the book's total scan time."""
-    with patch("core.paper_books.PaperAccount.save"):
+    from core.paper_trader import PaperAccount
+
+    def _fresh(*_args, **kwargs):
+        # Never read the operator's live ledger: its persisted scan clock is
+        # exactly the state this test is about to write.
+        return PaperAccount(market=kwargs.get("market") or "us")
+
+    with patch("core.paper_books.PaperAccount.save"), \
+            patch("core.paper_books.PaperAccount.load", side_effect=_fresh):
         mgr = PaperBookManager()
         book = mgr.books["us"]
         book.account.record_scan(7.5)

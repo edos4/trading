@@ -14,6 +14,7 @@ from __future__ import annotations
 
 import json
 import math
+import os
 import threading
 from dataclasses import asdict, replace
 from datetime import datetime, timezone
@@ -47,6 +48,20 @@ from patterns.base_pattern import TradeSignal
 from utils.logger import log
 
 DEFAULT_ACCOUNT_PATH = Path("data/cache/paper_account.json")
+
+# A campaign arm may run the web service on its own ledger so the operator's
+# book is never reset or overwritten. Same file name, different directory.
+LEDGER_DIR_ENV = "TRADING_PAPER_LEDGER_DIR"
+
+
+def account_path(market: str | None = None) -> Path:
+    """Ledger file for one book. The env override moves it; default unchanged."""
+    profile = get_market(market)
+    base = (os.environ.get(LEDGER_DIR_ENV) or "").strip()
+    if not base:
+        return profile.paper_account_path
+    return Path(base).expanduser() / profile.paper_account_path.name
+
 
 def _max_open_per_symbol(pattern_name: str) -> int | None:
     # Legacy signals lack a rule snapshot. Consult catalog metadata, never source files.
@@ -1143,7 +1158,7 @@ class PaperAccount:
                 "closed": [_trade_to_dict(t) for t in self.closed],
                 "equity_curve": list(self.equity_curve),
             }
-            p = Path(path) if path is not None else get_market(self.market).paper_account_path
+            p = Path(path) if path is not None else account_path(self.market)
             p.parent.mkdir(parents=True, exist_ok=True)
             from core.pattern_edit_store import atomic_write
             atomic_write(p, json.dumps(payload, indent=2).encode())
@@ -1151,7 +1166,7 @@ class PaperAccount:
     @classmethod
     def load(cls, path: str | Path | None = None, *, market: str | None = None) -> "PaperAccount":
         profile = get_market(market)
-        p = Path(path) if path is not None else profile.paper_account_path
+        p = Path(path) if path is not None else account_path(profile.id)
         acct = cls(market=profile.id)
         if not p.exists():
             return acct
