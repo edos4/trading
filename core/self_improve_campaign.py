@@ -352,7 +352,10 @@ def git(*args: str) -> str:
     )
     if result.returncode != 0:
         raise RuntimeError(f"git {' '.join(args)} failed: {result.stderr.strip()}")
-    return result.stdout.strip()
+    # rstrip only: `git status --porcelain` lines start with the two status
+    # columns, and stripping the first line's leading space shifts every path
+    # by one character (" M docs/x" -> "M docs/x" -> slice gives "ocs/x").
+    return result.stdout.rstrip("\n")
 
 
 def git_head() -> str:

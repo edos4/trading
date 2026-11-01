@@ -184,6 +184,13 @@ def test_ledger_records_every_arm_including_abandoned_ones(sandbox):
 
 
 # ── commit guardrail ───────────────────────────────────────────────────────
+def test_dirty_paths_keep_the_first_column_intact(sandbox, monkeypatch):
+    monkeypatch.setattr(
+        camp, "git", lambda *a: " M docs/self-improve-findings.md\n?? core/new.py\n",
+    )
+    assert camp.git_dirty_paths() == ["docs/self-improve-findings.md", "core/new.py"]
+
+
 def test_commit_scope_flags_undeclared_dirty_files(sandbox, monkeypatch):
     config = camp.ensure_arm_config("A0L")
     config["files"] = ["patterns_v2/signals.py"]
