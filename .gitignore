@@ -26,6 +26,9 @@ data/trading_bot.db
 data/barcache/
 data/barcache_flag/
 
+# self-improve campaign run data (exports, ledgers, signal logs); reports live in docs/
+experiments/
+
 # offline backtest run artifacts
 backtest_*_[0-9]*.json
 backtest_*_[0-9]*.txt
