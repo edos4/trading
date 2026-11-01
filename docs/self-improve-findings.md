@@ -224,3 +224,170 @@ needs the scanner re-run inside the loop, not artifacts of this tooling:
 Both are pre-registered as gaps so no report can quietly claim them. The
 per-fold table in each arm record is a sign check, not a purged walk-forward;
 the folds must be re-run to carry the acceptance gate.
+
+<!-- arm:A0L:c90de5cc1221 -->
+
+# Arm A0L — US analysis
+
+Generated 2026-11-01T21:29:44.421854+00:00
+Engine hashes: eecb5d16351cad5c8034a5e85f024040d0b6218bc43e69cf0ebd50f3efcc01df
+Ledger: /home/engine-33ai/codes/trading/experiments/ledgers/paper_account.json
+
+> every finding is conditional on 'liquid-today names': the pinned universe came from today's screener, so delisted names are absent (survivorship) and recent liquidity is visible before it existed (look-ahead in the universe, not in the signal)
+
+## §6.0 Calibration gate
+
+- passed: **yes**
+- Σ(r × risk) = -7018.81, fees = 215.35, Δcash = -7234.10, residual = -0.05 (tolerance 0.12)
+- per-trade hurdle: 0.03R (median stop 0.06)
+
+## §6.1 Metrics and exit mix
+
+| metric | value |
+|---|---|
+| n | 11 |
+| win% | 18.2 |
+| profit factor | 0.23 |
+| mean R | -0.80 (sd 2.45) |
+| 95% CI | -2.44 … 0.85 |
+| net mean R (after fees) | -0.83 |
+| sum R | -8.75 |
+| dollars | -7234.10 |
+| hold (bars, median) | 9.0 |
+
+Exit mix: `{"stop_loss": 9, "take_profit": 2}`
+
+## §6.2 Uniformity fingerprint
+
+- 8 trades at |r + 1| < 0.001; 9 losers with 7 distinct exit values
+- loser exits are not uniform in R
+
+## §6.3 Stop realism vs ATR14
+
+- stop/ATR ratio min 0.85 / median 1.50 / max 1.68 (n=11)
+- inside one ATR: 1 (9.1%); inside half an ATR: 0
+
+## §6.4 Entry-bar adverse excursion
+
+- median 0.02 of price, max 0.06
+- 0 fills had the stop inside the entry bar (placement defect, not a pattern failure)
+
+## §6.5 Direction without the stop (MFE)
+
+| window | n | median R | ≥1R | ≥2R | ≥1R then lost |
+|---|---|---|---|---|---|
+| mfe_5b | 11 | 0.90 | 5 | 0 | 3 |
+| mfe_10b | 11 | 1.05 | 6 | 0 | 4 |
+| mfe_20b | 11 | 1.32 | 8 | 3 | 6 |
+
+Reading: 6/11 trades reached >= 1R without the stop: entries are fine and any defect is in the exit engine
+
+## §6.6 Winner give-back
+
+- trail 2.00R arm / 2.00R give-back ⇒ first trail stop at 0.00R
+- mean give-back: winners 0.00R, stops 1.96R, max 6.39R
+
+## §6.7 Fill vs signal price
+
+- median gap 0.00 of price = 0.07× the stop (n=11); 0 gaps beyond one stop
+
+## §6.8 Attribution
+
+- EFOR is 35% of |P&L|; lead with the residual (n=10, -3192.82)
+- total -7234.10, residual -3192.82 over n=10 (mean R -0.22)
+
+## §6.9 Gate economics
+
+- stream rows 61: 11 accepted, 39 rejected
+- by gate: `{"dii": 32, "min_price": 7}`
+- DII: by side `{"SELL": 14, "BUY": 18}`, median rejected bulls 67.95, directions `{"SELL/below-band": 4, "SELL/above-band": 10, "BUY/below-band": 3, "BUY/above-band": 15}`
+- simulator is not calibrated against this arm (no per-trade r reproduction): cohort means are not emitted
+
+## §6.10 Bucket tables (BH-controlled)
+
+### pattern
+
+| bucket | n | mean R | net mean R | win% | 95% CI | q | resolvable |
+|---|---|---|---|---|---|---|---|
+| double_bottom | 4 | -2.38 | -2.41 | 0.0 | [-6.77, 2.01] | 0.366 | no |
+| double_top | 4 | 0.04 | 0.01 | 25.0 | [-3.28, 3.36] | 0.970 | no |
+| descending_channel | 2 | 0.80 | 0.75 | 50.0 | [-22.04, 23.64] | — | no |
+| falling_wedge | 1 | -1.00 | -1.04 | 0.0 | [—, —] | — | no |
+
+### side
+
+| bucket | n | mean R | net mean R | win% | 95% CI | q | resolvable |
+|---|---|---|---|---|---|---|---|
+| BUY | 6 | -1.32 | -1.36 | 16.7 | [-4.39, 1.75] | 0.638 | no |
+| SELL | 5 | -0.17 | -0.20 | 20.0 | [-2.48, 2.15] | 0.852 | no |
+
+### price
+
+| bucket | n | mean R | net mean R | win% | 95% CI | q | resolvable |
+|---|---|---|---|---|---|---|---|
+| 10-20 | 6 | -0.40 | -0.44 | 16.7 | [-1.94, 1.14] | 0.533 | no |
+| 100+ | 2 | 1.09 | 1.04 | 50.0 | [-25.42, 27.59] | — | no |
+| 20-50 | 2 | -3.76 | -3.79 | 0.0 | [-38.79, 31.27] | — | no |
+| 50-100 | 1 | -1.00 | -1.03 | 0.0 | [—, —] | — | no |
+
+### atr
+
+| bucket | n | mean R | net mean R | win% | 95% CI | q | resolvable |
+|---|---|---|---|---|---|---|---|
+| 0.02-0.04 | 4 | 0.04 | 0.00 | 25.0 | [-3.28, 3.36] | 0.970 | no |
+| 0.04-0.06 | 4 | -2.38 | -2.41 | 0.0 | [-6.77, 2.01] | 0.366 | no |
+| 0.06-0.1 | 2 | -1.00 | -1.03 | 0.0 | [-1.00, -1.00] | — | no |
+| 0-0.02 | 1 | 2.60 | 2.53 | 100.0 | [—, —] | — | no |
+
+### adv
+
+| bucket | n | mean R | net mean R | win% | 95% CI | q | resolvable |
+|---|---|---|---|---|---|---|---|
+| 2e+07-5e+07 | 5 | -1.27 | -1.30 | 20.0 | [-5.54, 3.01] | 0.884 | no |
+| 0-1e+07 | 3 | 0.20 | 0.15 | 33.3 | [-4.96, 5.35] | 0.884 | no |
+| 5e+07-2e+08 | 2 | -1.00 | -1.04 | 0.0 | [-1.00, -1.00] | — | no |
+| 2e+08+ | 1 | -1.00 | -1.04 | 0.0 | [—, —] | — | no |
+
+Policy: no pattern is dropped or promoted below n=30, and every p-value is BH-controlled across its own family; bucket before thresholding
+
+## §6.11 Power statement
+
+- at n=11, sd=2.45R the smallest detectable effect is 2.27R; anything smaller is unresolved at this n
+- n needed: `{"0.5R": 189, "0.4R": 296, "0.3R": 525, "0.2R": 1182}`
+
+## §4.2 Validation signs
+
+| split | n | mean R | sign |
+|---|---|---|---|
+| odd sessions | 5 | -0.17 | - |
+| even sessions | 6 | -1.32 | - |
+| first half | 5 | -0.55 | - |
+| second half | 6 | -1.00 | - |
+| holdout 2026-08-01+ | 1 | -1.00 | - |
+
+Folds (sign must hold in ≥5 of 6):
+
+| fold | from | to | n | mean R | sign |
+|---|---|---|---|---|---|
+| 1 | 2025-12-01 | 2026-01-19 | 3 | 1.59 | + |
+| 2 | 2026-01-19 | 2026-03-10 | 1 | -1.00 | - |
+| 3 | 2026-03-10 | 2026-04-28 | 1 | -6.51 | - |
+| 4 | 2026-04-28 | 2026-06-17 | 5 | -1.00 | - |
+| 5 | 2026-06-17 | 2026-08-05 | 0 | — | n/a |
+| 6 | 2026-08-05 | 2026-09-24 | 1 | -1.00 | - |
+
+- split-half agree: yes; fold agreement 4/6 (rule met: no)
+- per-fold means from one run are not a purged walk-forward: the folds must be re-run to carry the acceptance gate
+
+## §6.12 Claims we will not make
+
+- "The strategy works" from a positive total with n < 100.
+- "Pattern X is broken" from < 30 trades of pattern X.
+- "Removing the gate helped" without both the dollars and the R.
+- "The trail is fine" while quoting only winners.
+- Anything about intraday fills, borrow, or PH thin-name fills.
+
+### §8 Simulator calibration
+
+- reproduced 0/0 trades (calibrated: no)
+- error: TypeError: TradeSignal.__init__() got an unexpected keyword argument 'execution_model'
