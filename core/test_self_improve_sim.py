@@ -85,6 +85,14 @@ def test_calibration_requires_exact_r_and_reason(provider):
     assert calibrate(broken, provider)["calibrated"] is False
 
 
+def test_calibration_tolerates_export_price_rounding(provider):
+    near = _row(r=-1.0 + 2e-5)
+    assert calibrate({"market": "us", "closed_trades": [near]}, provider)["calibrated"] is True
+
+    off = _row(r=-0.98)
+    assert calibrate({"market": "us", "closed_trades": [off]}, provider)["calibrated"] is False
+
+
 def test_calibration_reports_missing_bars_instead_of_guessing(provider):
     book = {"market": "us", "closed_trades": [_row(symbol="ZZZ")]}
     result = calibrate(book, provider)
@@ -106,6 +114,14 @@ def test_rule_overrides_drive_the_variant(provider):
                     overrides={"trailing_activation_pct": 3.0, "trailing_stop_pct": 1.0})
     assert wide.exit_reason == "stop_loss"
     assert wide.r == pytest.approx(-1.0)
+
+
+def test_signal_from_rules_ignores_rule_keys_the_signal_does_not_own():
+    rules = _rules()
+    rules["execution_model"] = "causal-v1"
+    signal = signal_from_rules({**_row(), "requested_rules": rules})
+    assert signal.stop_loss == 90.0
+    assert signal.requested_rules["execution_model"] == "causal-v1"
 
 
 def test_signal_from_rules_refuses_an_empty_snapshot():

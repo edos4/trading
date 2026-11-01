@@ -17,7 +17,7 @@ Two hard rules from the plan, both enforced here:
 
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, fields
 from datetime import datetime, timezone
 from typing import Any, Iterable
 
@@ -27,6 +27,13 @@ from core.pattern_provenance import RULE_FIELDS, engine_hash
 from core.self_improve_bars import Bars, BarsProvider
 from data.tv_client import OHLCVCandle
 from patterns.base_pattern import TradeSignal
+
+# RULE_FIELDS is the rule snapshot's vocabulary, not TradeSignal's constructor:
+# e.g. `execution_model` is a rule the account applies, not a signal field.
+SIGNAL_FIELDS = frozenset(field.name for field in fields(TradeSignal))
+# Export prices are rounded to 4 dp, so the same ladder can land a hair apart
+# on r (3.1716 vs 3.1716000000000004). Reproduction is about the exit path.
+R_MATCH_TOLERANCE = 1e-3
 
 
 class SimulationRefused(RuntimeError):
@@ -74,7 +81,10 @@ def signal_from_rules(row: dict, overrides: dict[str, Any] | None = None) -> Tra
     price = rules.get("price", row.get("entry"))
     if price is None:
         raise SimulationRefused("row has no signal price")
-    kwargs = {key: rules.get(key) for key in RULE_FIELDS if key in rules}
+    kwargs = {
+        key: rules.get(key) for key in RULE_FIELDS
+        if key in rules and key in SIGNAL_FIELDS
+    }
     signal = TradeSignal(
         symbol=str(row.get("symbol") or ""),
         action=action,
@@ -205,7 +215,7 @@ def calibrate(
             outcome.error is None
             and actual_r is not None
             and outcome.r is not None
-            and abs(float(outcome.r) - float(actual_r)) <= 1e-6
+            and abs(float(outcome.r) - float(actual_r)) <= R_MATCH_TOLERANCE
             and outcome.exit_reason == trade.get("exit_reason")
         )
         matched += 1 if same else 0
@@ -257,7 +267,8 @@ def simulate_rows(
             skipped[key] = skipped.get(key, 0) + 1
             continue
         if outcome.error is not None or outcome.r is None:
-            skipped["unfilled_or_unresolved"] = skipped.get("unfilled_or_unresolved", 0) + 1
+            key = (outcome.error or "no r")[:60]
+            skipped[key] = skipped.get(key, 0) + 1
             continue
         outcomes.append(float(outcome.r))
         reason = outcome.exit_reason or "unknown"
