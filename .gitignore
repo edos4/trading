@@ -18,6 +18,8 @@ logs/stocks_history_updated.txt.tmp
 logs/hourly-bars.lock
 logs/hourly_bars_updated.txt
 logs/hourly_bars_updated.txt.tmp
+logs/hourly_bars_finalized.txt
+logs/hourly_bars_finalized.txt.tmp
 .env
 patterns_detected.md
 docs/hourly_bars_progress.md

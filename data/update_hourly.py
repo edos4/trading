@@ -28,6 +28,9 @@ Schema:
       PK (symbol, ts); bar_date derived from ts in America/New_York.
 
 Stamp: logs/hourly_bars_updated.txt holds the last US session ingested.
+Finalized: logs/hourly_bars_finalized.txt holds the last session that got the
+one-shot completeness pass (see `run_update`), so a session interrupted — or
+started while the scheduler was down — is refetched in full exactly once.
 """
 
 from __future__ import annotations
@@ -48,6 +51,7 @@ from utils.logger import log
 
 _REPO_ROOT = Path(__file__).resolve().parent.parent
 _HOURLY_STAMP_NAME = "hourly_bars_updated.txt"
+_FINALIZED_STAMP_NAME = "hourly_bars_finalized.txt"
 _FETCH_WORKERS = max(1, settings.hourly_fetch_workers)
 _BATCH_SIZE = max(1, settings.hourly_fetch_batch_size)
 _NY_TZ = ZoneInfo("America/New_York")
@@ -109,6 +113,26 @@ def _write_stamp(day: date) -> None:
     tmp.replace(path)
 
 
+def _read_finalized() -> date | None:
+    """Session that already had its completeness pass."""
+    path = _REPO_ROOT / "logs" / _FINALIZED_STAMP_NAME
+    if not path.is_file():
+        return None
+    try:
+        text = path.read_text(encoding="utf-8").strip()
+        return date.fromisoformat(text.split()[0])
+    except (ValueError, OSError):
+        return None
+
+
+def _write_finalized(day: date) -> None:
+    path = _REPO_ROOT / "logs" / _FINALIZED_STAMP_NAME
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_name(path.name + ".tmp")
+    tmp.write_text(f"{day.isoformat()}\n", encoding="utf-8")
+    tmp.replace(path)
+
+
 def _default_start_date() -> str:
     """Backfill window for symbols with no hourly bars yet (4 years)."""
     stamp = _read_stamp()
@@ -151,6 +175,29 @@ def _symbol_start(sym: dict, default_start: str) -> str:
         return default_start
     last_bar_date = db.bar_date_from_ts(last_ts, market="us")
     return (last_bar_date - timedelta(days=1)).isoformat()
+
+
+def _is_stale(
+    last_bar_date: date,
+    last_ts: int,
+    *,
+    target_session: date,
+    expected_open: int,
+    tail_window: bool,
+    needs_finalize: bool,
+) -> bool:
+    """Whether one symbol needs a fetch for the target session.
+
+    A symbol behind the session always does. One already on the session is
+    fetched while the session is still open (`tail_window`) and while the
+    one-shot finalize pass for a past session has not run yet — the latter is
+    what repairs a day whose ticks were cut short.
+    """
+    if last_bar_date > target_session:
+        return False
+    if last_bar_date < target_session:
+        return True
+    return needs_finalize or (tail_window and last_ts < expected_open)
 
 
 def _alpaca_symbol(symbol: str, assets: dict[str, str]) -> str | None:
@@ -337,6 +384,16 @@ def run_update(*, fetch_limit: int | None = None) -> None:
         # it until local midnight so an intraday run cannot leave the day
         # permanently partial.
         tail_window = now_utc.astimezone(_NY_TZ).date() == target_session
+        # Once the session's date has passed, a run that was interrupted (or
+        # never happened) can no longer be repaired by `tail_window`, so the
+        # first pass after it gets a one-shot refetch of the whole session.
+        # Without this, a machine that is off for the session's last hours
+        # leaves the day permanently short: the next run only treats symbols
+        # whose newest bar is *before* the session as stale.
+        finalized = _read_finalized()
+        needs_finalize = (
+            not tail_window and (finalized is None or finalized < target_session)
+        )
         default_start = _default_start_date()
 
         # Stale = no hourly bars yet, the newest stored bar is before the
@@ -356,11 +413,16 @@ def run_update(*, fetch_limit: int | None = None) -> None:
                 start = default_start
             else:
                 last_bar_date = db.bar_date_from_ts(last_ts, market="us")
-                if last_bar_date > target_session:
+                if not _is_stale(
+                    last_bar_date,
+                    last_ts,
+                    target_session=target_session,
+                    expected_open=expected_open,
+                    tail_window=tail_window,
+                    needs_finalize=needs_finalize,
+                ):
                     continue
                 if last_bar_date == target_session:
-                    if not (tail_window and last_ts < expected_open):
-                        continue
                     tail_fill += 1
                 else:
                     gap_fill += 1
@@ -388,10 +450,13 @@ def run_update(*, fetch_limit: int | None = None) -> None:
             f"update_hourly | {gap_fill} symbol(s) behind an earlier session, "
             f"{tail_fill} catching up {target_session}, "
             f"{stale_count - gap_fill - tail_fill} start empty"
+            + (" | finalize pass" if needs_finalize else "")
         )
         if not pending:
             log.info("update_hourly | nothing Alpaca can serve is stale")
             _write_stamp(target_session)
+            if needs_finalize:
+                _write_finalized(target_session)
             return
 
         if fetch_limit:
@@ -502,6 +567,11 @@ def run_update(*, fetch_limit: int | None = None) -> None:
         if fetch_limit is None and error_count == 0:
             _write_stamp(target_session)
             log.info(f"update_hourly | wrote stamp {target_session}")
+            if needs_finalize:
+                _write_finalized(target_session)
+                log.info(
+                    f"update_hourly | finalized session {target_session}"
+                )
         else:
             log.info("update_hourly | stamp not advanced (partial or failed run)")
 

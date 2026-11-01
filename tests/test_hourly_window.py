@@ -27,6 +27,7 @@ from data.update_hourly import (
     _DATA_DELAY,
     _FIRST_BAR_HOUR,
     _expected_last_open,
+    _is_stale,
     _session_end,
     _target_session,
 )
@@ -138,3 +139,44 @@ def test_first_bar_hour_matches_extended_open() -> None:
     end = _session_end(TUESDAY.date(), now)
     newest = datetime.fromtimestamp(_expected_last_open(TUESDAY.date(), end), NY)
     assert newest.hour == _FIRST_BAR_HOUR
+
+
+def _ts(day: datetime, hour: int) -> int:
+    return int(_at(day, hour).timestamp())
+
+
+@pytest.mark.parametrize(
+    "last_bar, last_hour, tail_window, needs_finalize, expected",
+    [
+        # Behind the target session → gap fill.
+        (MONDAY.date(), 19, False, False, True),
+        # Ahead of it (that session is already stored) → never refetch.
+        (datetime(2026, 10, 31).date(), 19, False, False, False),
+        # Session still open: poll until the newest readable bar is stored.
+        (FRIDAY.date(), 8, True, False, True),
+        (FRIDAY.date(), 19, True, False, False),
+        # Session already over, finalize pass pending: refetch the whole
+        # session even though the intraday window has closed. This is the
+        # 2026-10-30 regression — a day that stopped at 08:00 ET because the
+        # run after the close skipped every symbol that already had a bar.
+        (FRIDAY.date(), 8, False, True, True),
+        (FRIDAY.date(), 19, False, True, True),
+        # After the finalize pass the session is left alone.
+        (FRIDAY.date(), 8, False, False, False),
+        (FRIDAY.date(), 19, False, False, False),
+    ],
+)
+def test_staleness_rule(
+    last_bar, last_hour, tail_window, needs_finalize, expected
+) -> None:
+    assert (
+        _is_stale(
+            last_bar,
+            _ts(FRIDAY, last_hour),
+            target_session=FRIDAY.date(),
+            expected_open=_ts(FRIDAY, 19),
+            tail_window=tail_window,
+            needs_finalize=needs_finalize,
+        )
+        is expected
+    )
