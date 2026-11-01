@@ -228,22 +228,40 @@ All core files have been implemented and verified:
 
 ### Schedule
 
-A weekday crontab block (`stocks_history-hourly-bars`) runs the updater hourly
-at **:20 past the hour, 05:20–21:20 ET** — through pre-market (from 04:00),
-the regular session, extended hours (to 20:00) and a 21:20 safety tick:
+A crontab block (`stocks_history-hourly-bars`) runs the updater at **:20 past
+every hour, every day**:
 
 ```cron
 # --- stocks_history-hourly-bars BEGIN ---
 TZ=America/New_York
-20 5-21 * * 1-5 flock -n -E 0 .../logs/hourly-bars.lock sh -c '... python main.py --update-hourly >> .../logs/hourly_bars_alpaca.log 2>&1'
+20 * * * * flock -n -E 0 .../logs/hourly-bars.lock sh -c '... python main.py --update-hourly >> .../logs/hourly_bars_alpaca.log 2>&1'
 # --- stocks_history-hourly-bars END ---
 ```
 
+**The schedule is deliberately not expressed in ET.** Debian cron evaluates
+crontab entries in the host timezone and does not use a crontab `TZ=` line for
+scheduling (`CRON_TZ` is a cronie extension) — that line only sets the job's
+environment, so the logs below are stamped in ET. On a host whose local
+timezone is Asia/Manila, the old `20 5-21 * * 1-5` window actually fired
+16:20–08:20 ET and on host weekdays, which skipped the whole US Friday
+session: the regular hours fall on host Friday night/Saturday.
+
 The updater targets the **current session** once its first bar is readable
-(≥ 05:15 ET) and the last closed session otherwise, so intraday ticks write
-today's bars and the 21:20 tick completes the day. `flock` keeps a slow pass
-from overlapping the next tick, and because each pass re-reads per-symbol
-coverage from `hourly_bars`, a missed tick is simply caught up by the next one.
+(≥ 05:15 ET) and the last closed session otherwise, so ticks during the
+session write today's bars and the ones after the close complete the day.
+`flock` keeps a slow pass from overlapping the next tick.
+
+**Finalize pass.** Once the target session's New York date has passed, the
+first run does a one-shot completeness refetch of that whole session for every
+US symbol (tracked in `logs/hourly_bars_finalized.txt`) before returning to
+normal incremental behaviour. That repairs a session whose intraday ticks were
+missed — machine off, a long backfill holding the lock, a crashed run — which
+the per-symbol "newest bar is before the session" rule cannot see.
+
+Because each pass re-reads per-symbol coverage from `hourly_bars`, a missed
+tick is caught up by the next one, and an interrupted session is completed by
+its finalize pass.
+
 
 ### Request window (free-plan limits)
 
@@ -264,7 +282,8 @@ candle is a wrong input rather than a fresher one — and since only closed bars
 are ever fetched, `ON CONFLICT DO NOTHING` can never freeze a partial row. That
 also keeps every pre-existing (Polygon-era) row authoritative. A missed tick
 self-heals: missing bars are simply absent from the table, so the next pass
-inserts them, and the intraday target is re-derived from the clock each run.
+inserts them, the intraday target is re-derived from the clock each run, and a
+session whose ticks were cut short gets the finalize pass above.
 
 
 ### What to expect
@@ -275,7 +294,8 @@ inserts them, and the intraday target is re-derived from the clock each run.
 - **OTC (~6.6k) and non-Alpaca tickers (~2.2k)** are skipped and logged; the
   Basic plan has no OTC feed.
 - **Stamp tracking**: `logs/hourly_bars_updated.txt` (advanced only on a full,
-  error-free pass).
+  error-free pass) and `logs/hourly_bars_finalized.txt` (the last session that
+  got its one-shot completeness pass).
 - **PH symbols skipped**: Alpaca covers US equities only.
 
 ### Rate limiting
