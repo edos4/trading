@@ -1,8 +1,11 @@
 # Self-Improve v11.1 — one-year paper campaign, forensic analysis, closed-loop tuning
 
-Status: **proposed**. Branch: `self-improve`. Owner: Hermes (agent-managed loop, human-gated
-changes). Scope: US book primary, PH secondary. Target: replace opinion about this
-strategy with a measured, reproducible, pre-registered experiment record.
+Status: **proposed**. Branch: `self-improve`. Driver: **Command Code** (`commandcode --yolo`) —
+it plans each step, runs the scripts, reads the reports, reviews diffs and commits. Coder:
+**qwen3.8** on the local llama.cpp server, dispatched by Command Code as a model-pinned
+sub-agent. A human approves every strategy change. Scope: US book primary, PH secondary.
+Target: replace opinion about this strategy with a measured, reproducible, pre-registered
+experiment record.
 
 ---
 
@@ -13,8 +16,9 @@ Run the **real paper engine** over **12 months of historical sessions** (2025-11
 the export with a fixed 9-step diagnostic that is allowed to say "no edge". Then change
 **one knob per arm**, re-run the **identical** window, and keep a change only if it survives
 (i) a calibration gate, (ii) an out-of-sample holdout that selection never touched, and
-(iii) a split-half check. Hermes drives the loop; a human approves every code change before
-it is committed.
+(iii) a split-half check. Command Code in `--yolo` mode drives the loop and writes each step's
+plan; the code edits themselves are dispatched to a `qwen3.8` sub-agent served by llama.cpp on
+loopback (§9). A human approves every code change before it is committed.
 
 Three things this plan refuses to do, because they are how paper-trading studies lie:
 
@@ -60,12 +64,15 @@ sd ≈ 1.37R. Trades needed for 80% power: **59 for a 0.5R edge, 92 for 0.4R, 16
 *large* effect. This is why §4 extends the window backwards and why §6 forbids per-pattern
 verdicts on small cells.
 
-**F4 — The ledger's `pnl` field is not dollars.** Summing `trade.pnl` across the nine trades
-gives **+$8.04**; realized cash says **−$3,542.31**. `BacktestTrade.pnl` is an R-unit number
-and the export multiplies it by `qty` *after* computing `r = r_multiple(t, exit)`
-(`utils/trade_export.py:262-278`). Any analysis script that reads `trade.pnl` as money
-inverts the sign of the book. The analyzer must reconcile `Σ(r × risk) − fees == Δcash` before
-it is allowed to produce a finding (the **calibration gate**, §6.0).
+**F4 — The ledger's `pnl` field is per-share, not per-trade dollars.** Summing `trade.pnl` across
+the nine trades gives **+$8.04**; realized cash says **−$3,542.31**. `BacktestTrade.pnl` is
+*per-share dollars after transaction cost* (`core/backtester.py:73`), so summing it over positions
+of unequal `qty` is a meaningless number of the wrong units — neither the book's dollars nor its R.
+Only `pnl × qty` (what the export writes at `utils/trade_export.py:262-278`) is money. The
+analyzer must reconcile `Σ(r × risk) − fees == Δcash` before it is allowed to produce a finding
+(the **calibration gate**, §6.0). That identity was checked against this ledger and holds exactly:
+`Σ(r × risk) = −$3,361.78`, `Δcash = −$3,542.31`, residual **$180.52** = the round-trip cost
+(9 × $10,000 × 0.001 × 2). The gate is satisfiable; a future arm that fails it has a real defect.
 
 Reproduce the baseline table (this is the seed of `scripts/self_improve_analyze.py`):
 
@@ -100,7 +107,7 @@ one maps to a check in §6 or §7.
 2. **Risk first.** Every trade states its risk in R before entry; no position is opened whose
    worst-case gap (prior close → open) exceeds 2R without acknowledging it. Dollar risk must
    be *equal per trade*, or explicitly declared otherwise (`risk_pct`, see §7 U2).
-3. **One decision per trade, made before the outcome.** Pre-registered hypotheses (§11 C) with
+3. **One decision per trade, made before the outcome.** Pre-registered hypotheses (Appendix A) with
    predicted sign and kill criteria. No hypothesis invented after seeing the losing trades.
 4. **The sample dictates the claim.** Quote n, sd, CI, and the minimum detectable effect with
    every verdict. "No evidence" is a result and must be written as one.
@@ -125,7 +132,7 @@ one maps to a check in §6 or §7.
 | Export | `GET /api/paper/export?market=us` → `utils/trade_export.build_paper_trade_export` | same schema as the UI Export button and `--export-trades-log` |
 | Realized fills without touching the book | fresh in-memory `PaperAccount` + `queue_position` → `fill_pending` → `on_bar` | how a variant is tested without a second 1-year run (§8) |
 | Detector-level statistics | `patterns_v2.patterns.detect(h,l,c)` (full history) and `patterns_v2.signals.detect_trade_signals(..., latest_bar_only=False)` | the scanner only ever asks for the latest bar |
-| Gate forensics | `logs/paper_signals_<market>.jsonl` (every detected signal with `status`/`reason`) | must be copied to scratch **before** any pytest run — the suite has truncated this file to 0 bytes before |
+| Gate forensics | `logs/paper_signals_<market>.jsonl` (every detected signal with `status`/`reason`) | **self-compacting**: `core/signal_log_store.py` rewrites the file to its last 1000 rows once it passes 2000 (`SIGNAL_LOG_MAX=1000`), so an arm-wide census must be streamed out *during* the run (§5.7). Copy to scratch before any pytest run — tests that call `reset_signal_log()` truncate it in place |
 | Visual audit | `ChartRenderer.render(...)`; web Replay tab via `POST /api/replay/upload` | charts the *actual* bar path of each trade |
 | Cross-check | `BacktestService` / `StreamReplay` presets | note: replay applies **no DII gate** — never compare a replay number to a paper number on this gate |
 | Provenance | `core/pattern_provenance` (`engine_sha256`, `row_payload`), `/pattern_versions/` | every closed trade carries the exact code hash it ran under |
@@ -133,7 +140,7 @@ one maps to a check in §6 or §7.
 Measured environment facts that constrain the setup:
 
 - `daily_bars`: 1972-06-01 → **2026-10-30**, 17,998 symbols, 4.35M rows in the target window.
-- `data/barcache/stream_tapes/us` is **stale** (ends 2024-06-28, 3.2 GB). It is *not* the source
+- `data/barcache/stream_tapes/us` is **stale** (newest tape `Z_1689552000_*.json`, 2023-07-17; 3.2 GB). It is *not* the source
   for the stream server, so it does not block a 2025-11 → 2026-10 replay; the stream server
   reads `daily_bars`/history API. Do not rebuild it for this campaign.
 - Sessions in the target window: **261** distinct `bar_date` (US-symbol filter: 258; PH: 244).
@@ -149,7 +156,7 @@ Measured environment facts that constrain the setup:
 |---|---|---|---|---|
 | **A0** | 2025-11-03 → 2026-10-30 | 2,000 (ADV ≥ $20M) | shipped defaults (`volume_gate` on, `pattern_only` off) | production-equivalent baseline |
 | **A0L** | same | same | `pattern_only=true`, `volume_gate=false` | isolate pattern + exit engine (no confidence/regime filters) |
-| **A1…An** | same | same (pinned) | one knob changed from A0L | the hypotheses in §11 C |
+| **A1…An** | same | same (pinned) | one knob changed from A0L | the hypotheses in Appendix A |
 | **A0-12y** | 2014-11-01 → 2026-10-30 | point-in-time (8.5k → 16k/yr) | shipped defaults | sample-size escalation + regime coverage (§12.1) |
 | **A0-7k** | same as A0 | 7,900 (all quoted) | shipped defaults | universe sensitivity; cost of liquidity |
 | **A0-500** | same as A0 | 500 | shipped defaults | concentration check (does the result survive fewer names?) |
@@ -217,6 +224,16 @@ mkdir -p experiments/_operator_state experiments/_bars
 ```
 
 Commit the plan before running anything so the campaign's rules are dated.
+
+Wire the harness once (§9.2, D0) and prove both halves answer before any arm runs:
+
+```sh
+cd ~/codes/trading
+systemctl --user is-active llama-server.service                  # expect: active
+curl -s http://127.0.0.1:1919/v1/models | grep -o '"id":"[^"]*"' # expect: "id":"qwen3.8"
+commandcode --list-models | grep qwen3.8                         # expect: llama/qwen3.8
+commandcode -p "reply with the word ok" -m llama/qwen3.8 --yolo   # expect: ok
+```
 
 ### 5.2 Preconditions / flat-book gate
 
@@ -310,8 +327,21 @@ curl -s -u "$WEB_UI_USERNAME:$WEB_UI_PASSWORD" 'http://localhost:8080/api/paper/
 ```
 
 Expected cost: **≈45–75 min per 1-year arm at 2,000 names** (analysis-bound: ~10 s/scan after
-the detector tuning), ~4–6 h for `A0-4y`, plus one preload of the universe. Record the measured
+the detector tuning), ~4–6 h for `A0-12y`, plus one preload of the universe. Record the measured
 wall clock in the arm's `request.json`; do not trust this estimate afterwards.
+
+**Collect the signal log continuously — do not scoop it at the end.** `append_signal_log` compacts
+the file to its **last 1000 rows** every time it passes 2000 (`core/signal_log_store.py`,
+`SIGNAL_LOG_MAX=1000`). A 1-year arm over 2,000 names emits thousands of signals, so by the time it
+finishes the early rejections — the entire population §6.9 asks about — are gone. Attach a follower
+for the arm's lifetime and record its PID in the arm's `request.json`:
+
+```sh
+tail -n +1 -F logs/paper_signals_us.jsonl | tee experiments/$ARM/signals_stream.jsonl >/dev/null &
+```
+
+(Raising `SIGNAL_LOG_MAX` instead is a code change: treat it as a knob with its own arm and tests,
+not as an ad-hoc edit.)
 
 When `duration_days` is reached (or the tapes run out) the book stops itself. Then:
 
@@ -321,8 +351,10 @@ ARM=A0L
 mkdir -p experiments/$ARM
 curl -s -u "$WEB_UI_USERNAME:$WEB_UI_PASSWORD" 'http://localhost:8080/api/paper/export?market=us' \
   > experiments/$ARM/export.json
-cp logs/paper_signals_us.jsonl experiments/$ARM/signals_us.jsonl
+cp logs/paper_signals_us.jsonl experiments/$ARM/signals_us.jsonl   # last-1000 tail only
 cp data/cache/paper_account.json experiments/$ARM/ledger_us.json
+# the census is signals_stream.jsonl (collected live); export.json's signal_logs is the same
+# last-1000 tail and must never be used to compute a window-wide rejection rate
 ss -ltnp | grep 8765 || echo "stream server down (good)"
 .venv/bin/python -c "import json;d=json.load(open('experiments/$ARM/export.json'));b=[x for x in d['books'] if x['market']=='us'][0];print(b['closed_count'], b.get('scan_stats'))"
 ```
@@ -376,8 +408,10 @@ Reconcile the export against the money:
 ### 6.1 Metrics and exit mix
 
 n, win%, PF, mean/median R with sd and 95% CI (t critical, df = n−1), `exit_reason_breakdown`,
-hold in **bars** (not `days_held` — paper trades never populate `days_held`, so `summary`'s
-`Avg hold: 0.0d` is a reporting bug, not a finding).
+hold in **bars** — `days_held` *is* populated, but from the wall clock
+(`core/paper_trader.py:143` measures `entry_date`→`exit_date`), so a year of sessions replayed in
+an hour reports ≈0.04 days and `summary`'s `Avg hold: 0.0d` is an artifact of compressed replay,
+not a finding. `hold_bars` is the sim-session count.
 
 ### 6.2 Uniformity fingerprint
 
@@ -427,7 +461,8 @@ would have changed it: position size, or an entry blackout.
 
 ### 6.9 Gate economics (free — no re-run)
 
-From the signal log's rejected rows, replay the **rejected and accepted cohorts under one
+From the **live-collected** signal stream (§5.7 — not `export.json`'s rolling 1000-row tail),
+replay the **rejected and accepted cohorts under one
 identical rule set** (same stop, same trail, same max hold, same target policy). Report both
 means and both n. A gate with no demonstrated selection edge costs sample size. Classify DII
 rejections by side and breach direction (above-band vs below-band) and quote median rejected
@@ -483,7 +518,7 @@ think it did).
 ### 7.2 Sequence for a change
 
 1. Arm report (A0L) exists, calibration gate passed, holdout scored.
-2. Hypothesis chosen from §11 C (or a new one, pre-registered before the arm runs).
+2. Hypothesis chosen from Appendix A (or a new one, pre-registered before the arm runs).
 3. Land the change as its own commit on `self-improve` — constant, docstring rationale, and the
    re-pinned tests *in the same commit*.
 4. Re-pin tests that assert literals to assert *relationships* (`TRAIL_GIVEBACK_R * cap`), not
@@ -495,8 +530,11 @@ think it did).
    names; and the effect exceeds the arm's MDE.
 7. Write the accept/reject decision with its numbers into `docs/self-improve-findings.md`,
    including the rejected arms (a rejected arm is a result).
-8. Ship to `main` only after a human approves, via a clean-worktree run of the test suite
-   (`scripts/verify_in_clean_worktree.sh`) so inherited failures are not mistaken for new ones.
+8. Ship to `main` only after a human approves, verified from a clean worktree so inherited
+   failures are not mistaken for new ones:
+   `git worktree add /tmp/verify-$$ main && (cd /tmp/verify-$$ && .venv/bin/pytest -m "not slow")`.
+   (`scripts/verify_in_clean_worktree.sh` does **not** exist in the repo — it is deliverable D9
+   below, not a precondition. Until it is written, run the two commands by hand.)
 
 ### 7.3 Implementation notes (gotchas that will otherwise cost a day)
 
@@ -544,9 +582,128 @@ hours per week instead of hours per question.
 
 ---
 
-## 9. Hermes manages the loop
+## 9. The harness: Command Code drives, qwen3.8 codes
 
-### 9.1 State machine (one step per invocation, resumable)
+The loop has exactly two agents and one rule: **the model that decides is not the model that
+types.** Command Code plans each step, runs the scripts, reads the reports and owns git; the code
+edits are dispatched to a local 27B model on llama.cpp. Nothing here depends on either model's
+discipline — the gates live in `scripts/self_improve_*.py` (§12).
+
+### 9.1 Roles
+
+| Role | Runs | Model | Authority |
+|---|---|---|---|
+| Driver / planner | `commandcode --yolo` (interactive), or `commandcode -p … --yolo` from a timer | a Command Code model (`/model`) — **not** the local one | launches arms, runs the analyzer, writes `PROPOSAL.md`, commits, never merges to `main` |
+| Coder | Command Code sub-agent `trading-coder` (`.commandcode/agents/trading-coder.md`) | **pinned** `llama/qwen3.8` (llama.cpp) | edits the files named in the proposal; never runs the campaign scripts; never commits |
+| Analyzer | `scripts/self_improve_analyze.py` | none | emits findings only if §6.0 passes |
+| Human | chat | — | approves every strategy change |
+
+Why the planner is not the local model: the planner's job is judgement about sample sizes, nulls
+and confounds — exactly what a 27B quantised model loses first — and it runs rarely, so its cost is
+irrelevant. The coder's job is mechanical edits, which is what a small local model is good at, and
+it runs constantly. Keeping them in different weights also stops the coder from quietly
+re-interpreting the protocol: it only sees the task the planner hands it.
+
+### 9.2 One-time harness setup (measured 2026-11-01, not assumed)
+
+- llama.cpp serves Qwen3.8-27B Q3_K_L at `http://127.0.0.1:1919/v1` (user unit
+  `llama-server.service`, already running; `GET /v1/models` returns the id **`qwen3.8`**;
+  `n_ctx = 65536`, 27.3B params, 14.5 GB on the RTX 5080). Q8_0 is also on disk but does not fit.
+- Command Code is **not yet wired to it** — `~/.commandcode/providers.json` does not exist. Add it
+  once. This file is user-level (a project cannot declare providers) and is not committed. Write
+  `~/.commandcode/providers.json`:
+
+```json
+{
+  "provider": {
+    "llama": {
+      "name": "llama.cpp (Qwen3.8-27B)",
+      "baseURL": "http://127.0.0.1:1919/v1",
+      "apiKey": false,
+      "models": {
+        "qwen3.8": { "name": "Qwen3.8 27B Q3_K_L", "contextWindow": 65536, "maxOutput": 8192 }
+      }
+    }
+  }
+}
+```
+
+Verify before trusting it: `commandcode --list-models` lists the provider as
+`llama.cpp (Qwen3.8-27B) (byok)` with model id **`llama/qwen3.8`**, and
+`commandcode -p "reply with the word ok" -m llama/qwen3.8 --yolo` answers. Verified on this box
+2026-11-01: a headless run read `patterns_v2/signals.py` and answered in **17.6 s**, and a
+dispatched `trading-coder` sub-agent ran `grep` + `read_file` and answered in **24.7 s**.
+
+The model catalog is resolved at **session start**: after writing `providers.json`, start a new
+session. An already-running session rejects an agent pinned to `llama/qwen3.8` with
+*"configured with an unknown model"* even though `--list-models` shows it. That failure is loud,
+which is the behaviour we want — it must never silently fall back to a cloud model.
+
+Throughput, measured on this box, sets the cadence: **49 tok/s decode** at short context, ~1,000
+tok/s prefill at a 10k prompt, and the operator's own notes record **4.5–8.5 tok/s at deep
+context**. Redesigning a 2,000-line file is minutes, not seconds — dispatch the coder per file, not
+per arm. `qwen3.8` also emits `reasoning_content` before `content`, so a sub-task that exhausts
+`maxOutput` mid-reasoning returns an **empty** edit: verify the diff landed instead of trusting a
+"done" reply.
+
+### 9.3 Coder agent file (project-local)
+
+`.commandcode/agents/trading-coder.md` — the planner dispatches to it by name, and the `model` pin
+means it always runs local regardless of the session's `/model`. Note: `.gitignore:43` ignores
+`.commandcode/`, so this file is **project-local, not committed** — the block below is its
+canonical copy (recreate it from here on a new machine, or `git add -f` it if you decide to share
+the harness):
+
+```markdown
+---
+name: "trading-coder"
+description: "Implements one approved knob change in the trading bot: edits the named files only, follows the plan's knob table, never commits. Use for any code edit in the self-improve campaign."
+tools: "read_file, grep, glob, edit_file, write_file"
+model: "llama/qwen3.8"
+---
+
+You implement exactly the change described in the task, in this repo only.
+
+- One knob per change. Touch only the files the task names; if the fix seems to need another file,
+  stop and say so instead of editing it.
+- Never edit `core/backtester.py` or `core/execution.py` (they change `engine_sha256` and raise on
+  the next bar if positions are open); never edit `config.py`, `.env`, `data/`, `pattern_versions/`.
+- Keep the pattern's structural stop intact; execution caps belong in `_effective_stop`.
+- Re-pin tests that assert literals to assert relationships, in the same edit.
+- Do not run pytest, do not run the campaign scripts, do not run git.
+- Reply with the files changed and the exact constants before → after.
+```
+
+### 9.4 Driving one step
+
+Interactive, one agent, no permission prompts:
+
+```sh
+cd ~/codes/trading
+commandcode --yolo
+```
+
+then `/loop 2h advance exactly one step of docs/self-improve-11_1.md §9.5`.
+
+Unattended, one step per timer tick. `--yolo` is **required** — `--permission-mode yolo` does not
+lift headless mode's write/shell block, and a run without it silently fails to edit:
+
+```sh
+cd ~/codes/trading
+mkdir -p experiments/_driver
+commandcode -p "$(cat scripts/self_improve_step_prompt.md)" \
+  --yolo --continue --skip-onboarding \
+  --output-format json --max-turns 80 \
+  >> experiments/_driver/step-$(date +%Y%m%dT%H%M).ndjson
+```
+
+`--continue` chains the headless session so each tick inherits the campaign context. The NDJSON's
+final line carries `subtype` (`success` / `error` / `max_turns`), `durationMs` and `usage` — record
+those in the state file rather than eyeballing a log. Exit code 8 is the turn cap, not a failure.
+Run this from a user unit (`self-improve-step.service` + `.timer`, `Restart=always`), not a shell
+loop that dies with the terminal.
+
+### 9.5 State machine (one step per invocation, resumable)
 
 `experiments/campaign_state.json`:
 
@@ -561,28 +718,32 @@ commit → next_arm → report`. `poll` never blocks: it reads `/api/paper/statu
 20 minutes, it declares the arm **stalled** and writes a diagnostic (stream server down? API
 timeout? no new sessions?) rather than silently waiting.
 
-### 9.2 Cadence
-
-| Job | When | What |
-|---|---|---|
-| `self-improve-step` | every 2 h | advance one step of §9.1 |
-| `self-improve-daily-digest` | 21:00 local | post the arm's numbers + open questions to the Discord thread |
-| live forward book | business as usual | untouched; the true OOS |
-
-Hermes-side guardrails the step script must enforce, in code (not in prose):
+### 9.6 Guardrails — enforced in the step script, not in the prompt
 
 - refuse to launch if either book is non-flat, or the stream port is occupied by another market;
 - refuse to commit if `git status --porcelain` shows files outside the arm's declared knob set;
-- refuse to publish: never `git push`;
+- refuse to commit a coder edit the driver has not diffed against §7.1. The coder is a 27B model;
+  a plausible-looking extra change is its characteristic failure;
+- never `git push`;
 - hard abort the arm after N hours of no `sim_days` progress, and kill the stream server;
-- after 3 consecutive failed steps, park the campaign and post one message — no retry storms;
+- after 3 consecutive failed steps (`subtype != success`), park the campaign and post one message —
+  no retry storms;
 - every artifact path is under `experiments/<arm>/`; nothing writes to `data/` except the pinned
   universe-cache copy (§4.3);
 - approval gate: a `propose` step writes `experiments/<arm>/PROPOSAL.md` (hypothesis, diff,
-  predicted sign, kill rule) and waits for a human "approve" in chat. Hermes never self-approves
-  a strategy change.
+  predicted sign, kill rule) and waits for a human "approve" in chat. The driver never
+  self-approves a strategy change;
+- commits carry no agent attribution — no `Co-Authored-By`, no "generated with" footer.
 
-### 9.3 What Hermes reports (and does not)
+### 9.7 Cadence
+
+| Job | When | What |
+|---|---|---|
+| `self-improve-step.timer` | every 2 h | headless `commandcode -p … --yolo`, advance one step of §9.5 |
+| `self-improve-daily-digest` | 21:00 local | one driver step that appends the arm's numbers and open questions to `docs/self-improve-findings.md` |
+| live forward book | business as usual | untouched; the true OOS |
+
+### 9.8 What the driver reports (and does not)
 
 Reports: arm completion, calibration-gate pass/fail, metric table with CIs, MDE, holdout sign,
 split-half sign, attribution, and the accept/reject decision with its rationale. It does not
@@ -594,24 +755,52 @@ editorialize a small sample into a conclusion, and it does not present an uncali
 
 | # | Deliverable | Where | Done when |
 |---|---|---|---|
+| D0 | Harness wiring | `~/.commandcode/providers.json` (user-level) + `.commandcode/agents/trading-coder.md` (both gitignored; canonical copies in §9.2/§9.3) | `commandcode --list-models` lists `llama/qwen3.8`; the coder agent dispatches on its pinned model and edits one file |
 | D1 | This plan, committed on `self-improve` | `docs/self-improve-11_1.md` | committed before the first arm |
 | D2 | Arm runner | `scripts/self_improve_run.sh` | launches/collects one arm from `experiments/config/<arm>.json`, idempotent |
 | D3 | Analyzer | `scripts/self_improve_analyze.py` | §6 steps 0–11 all emitted; fails closed on calibration |
-| D4 | Campaign driver | `scripts/self_improve_step.py` | resumable state machine, guardrails in code |
-| D5 | Baseline arm record | `experiments/A0L/` (+ `A0`) | export + signals + report + engine hash recorded |
+| D4 | Campaign driver | `scripts/self_improve_step.py` + `scripts/self_improve_step_prompt.md` + `self-improve-step.{service,timer}` | resumable state machine, guardrails in code, one step per headless `commandcode -p … --yolo` invocation |
+| D5 | Baseline arm record | `experiments/A0L/` (+ `A0`) | export + `signals_stream.jsonl` + report + engine hash recorded |
 | D6 | Findings | `docs/self-improve-findings.md` | per-arm table, accept/reject log, mechanical-vs-fitted split |
 | D7 | Shipped change (if any) | `main` | holdout + split-half agree, suite green in a clean worktree, human approved |
 | D8 | Termination record | `docs/self-improve-findings.md` | §12 criterion met; k (search size), null distribution, DSR at close, unresolved list |
+| D9 | Clean-worktree verifier | `scripts/verify_in_clean_worktree.sh` | throwaway worktree, `pytest -m "not slow"`, separates inherited from new failures |
 
 A campaign with **zero** accepted changes and a well-supported "no measurable edge at n=NN" is a
 successful campaign. That outcome is more valuable than a knob that improved a total.
 
 ---
 
+## 11. Risks, and how this plan fails
+
+| Risk | Mitigation |
+|---|---|
+| Survivorship / today's-liquid universe | stated in every report; `A0-7k` and `A0-500` bracket it |
+| One regime | `A0-12y` spans 2015–16 chop, 2020 crash, 2022 bear → 2023–26 recovery; per-year tables |
+| Overfitting across arms | pre-registration + holdout + split-half + MDE gate; rejected arms published |
+| Detector non-determinism (~few units drift per run) | re-run both arms before reading a small P&L gap; report the drift |
+| Stream/API failure mid-arm | stall detector, resume via `resolve_stream_start` (`sim_now` resumes the ledger), never restart-from-scratch silently |
+| Signal log self-compacts to 1000 rows; tests truncate it | live follower collects the census (§5.7); copy to `experiments/` before any pytest run |
+| Operator book destroyed by reset | §5.3 backups, and U0 ledger override preferred |
+| Quiet book read as "broken strategy" | escalation rule (§4.1): buy sample, never loosen detection to manufacture signals |
+| Confusing replay with paper | `StreamReplay` has **no DII gate**; never compare a preset number to a paper number |
+| **Coder edits outside the declared knob** | diff gate in the step script (§9.6); the coder agent has no git and no shell, and only file-scoped tools |
+| **Coder returns an empty edit** (reasoning exhausted `maxOutput`) | the driver verifies the diff instead of trusting "done"; `subtype`/`usage` go into the state file |
+| **Headless driver silently cannot write** (`--permission-mode yolo` ≠ `--yolo`) | the step script asserts `subtype == success` **and** a changed file; the invocation passes `--yolo` |
+| Provider added mid-session (catalog resolved at startup) | restart the CLI after editing `providers.json`; a pin to an unknown model fails loudly instead of falling back to a cloud model |
+| Two agents with `--yolo` on a live repo | coder is file-scoped; driver refuses commits outside the knob set and never pushes; a human approves every strategy change |
+
+**How this fails without anyone noticing:** an arm is compared to a baseline captured under a
+different universe, a different `engine_sha256`, or a stale export. Guard: every comparison
+asserts equal `engine_sha256` (except the arm that intentionally changed it), equal pinned
+universe hash, and equal `settings.stream_start`/`duration_days` before printing a delta.
+
+---
+
 ## 12. Termination policy — the limit is information, not compute
 
-This campaign may run on a local model, so arm-running and analysis are effectively free. That
-removes the *effort* cap and changes nothing about the *information* cap. Three quantities stay
+This campaign's code edits run on a local model, so arm-running and analysis are effectively free.
+That removes the *effort* cap and changes nothing about the *information* cap. Three quantities stay
 finite no matter how much compute is available: **independent trades**, **alpha**, and **unique
 out-of-sample sessions**. Free compute can be spent on all three — it buys samples, folds, and
 null distributions, never extra trades from the same window.
@@ -683,32 +872,12 @@ arbiter (kill switch, §12.4.4).
 **The one-line rule:** it stops when the next arm cannot clear the null that k arms create. Not
 when the tokens run out — when the information does.
 
-> Practical note for a locally-hosted agent model: nothing above depends on the model's
-> discipline. The calibration gate, the multiplicity ledger, and the null test must live in
-> `scripts/self_improve_*.py` as code that fails closed. A long campaign driven by a 30B-class
-> model will drift from the protocol at some point; the scripts are the safeguard, not the
-> prompt.
-
----
-
-## 11. Risks, and how this plan fails
-
-| Risk | Mitigation |
-|---|---|
-| Survivorship / today's-liquid universe | stated in every report; `A0-7k` and `A0-500` bracket it |
-| One regime | `A0-4y` spans 2022 bear → 2023–26 recovery; per-year tables |
-| Overfitting across arms | pre-registration + holdout + split-half + MDE gate; rejected arms published |
-| Detector non-determinism (~few units drift per run) | re-run both arms before reading a small P&L gap; report the drift |
-| Stream/API failure mid-arm | stall detector, resume via `resolve_stream_start` (`sim_now` resumes the ledger), never restart-from-scratch silently |
-| `pytest` truncates `logs/paper_signals_*.jsonl` | snapshot to `experiments/` before any test run |
-| Operator book destroyed by reset | §5.3 backups, and U0 ledger override preferred |
-| Quiet book read as "broken strategy" | escalation rule (§4.1): buy sample, never loosen detection to manufacture signals |
-| Confusing replay with paper | `StreamReplay` has **no DII gate**; never compare a preset number to a paper number |
-
-**How this fails without anyone noticing:** an arm is compared to a baseline captured under a
-different universe, a different `engine_sha256`, or a stale export. Guard: every comparison
-asserts equal `engine_sha256` (except the arm that intentionally changed it), equal pinned
-universe hash, and equal `settings.stream_start`/`duration_days` before printing a delta.
+> Practical note on the harness: nothing above depends on either model's discipline. The
+> calibration gate, the multiplicity ledger, and the null test live in `scripts/self_improve_*.py`
+> as code that fails closed, because the §9 split relocates the drift risk rather than removing it:
+> the driver can rationalise a weak arm, and a 27B coder will eventually produce a plausible edit
+> nobody asked for. Hence the diff gate, the pinned knob set and the human approval — the scripts
+> and the diff are the safeguard, not the prompt.
 
 ---
 
@@ -735,17 +904,19 @@ account_model, pending_entries, order_events, scan_stats, scan_timing, signal_lo
 open_positions, closed_trades`.
 
 `closed_trades[]`: `symbol, action, pattern, qty, entry, exit, stop, target, pnl (DOLLARS),
-pnl_pct, r (computed at export), hold_days (always 0 for paper — ignore), hold_bars,
-exit_reason, decision_date, opened/closed (wall clock), sim_opened/sim_closed (bar timestamps),
-requested_rules/resolved_rules (incl. `engine_sha256`), time_exit_bars_*, daily_marks,
-laya_assessment, chart_annotations`.
+pnl_pct, r (computed at export), hold_days (wall-clock days — meaningless in a compressed replay,
+ignore), hold_bars, exit_reason, decision_date, opened/closed (wall clock), sim_opened/sim_closed
+(bar timestamps), requested_rules/resolved_rules (incl. `engine_sha256`), time_exit_bars_*,
+daily_marks, laya_assessment, chart_annotations`.
 
 `daily_marks[]`: `date, sim_bar, close, unrl_pct, mtm, r, value, status, bars, stop, target` —
 one row per session held; the last mark's `close` **is** the exit fill, which reveals which stop
 actually fired.
 
-`signal_logs[]`: **only the most recent scan session** is retained (all `ts` within minutes).
-Never compute a window-wide rejection rate from it — use the arm's `signals_us.jsonl`.
+`signal_logs[]`: the **last 1000 rows** of `logs/paper_signals_<market>.jsonl`
+(`core/signal_log_store.py`, `SIGNAL_LOG_MAX`) — a rolling tail, not "the most recent scan
+session". Never compute a window-wide rejection rate from it; use the arm's live-collected
+`signals_stream.jsonl` (§5.7).
 
 Trust `closed_trades` + `daily_marks` over `open_positions` (which can be stale/empty).
 
@@ -757,7 +928,8 @@ git switch self-improve && git log --oneline -1
 .venv/bin/python -V
 .venv/bin/python main.py --check-db --check-db-market us
 ss -ltnp | grep -E '8765|8080' || true
-systemctl --user is-active trading-web.service
+systemctl --user is-active trading-web.service llama-server.service
+# harness (§9.2 / D0): providers.json → llama/qwen3.8, then `commandcode --list-models | grep qwen3.8`
 # backups (§5.3)  →  flat-book gate (§5.2)  →  universe pin (§4.3)
 # baseline A0 → A0L  → analyzer (§6)  → findings (§10 D6)
 ```
