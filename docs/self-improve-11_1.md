@@ -598,9 +598,57 @@ editorialize a small sample into a conclusion, and it does not present an uncali
 | D5 | Baseline arm record | `experiments/A0L/` (+ `A0`) | export + signals + report + engine hash recorded |
 | D6 | Findings | `docs/self-improve-findings.md` | per-arm table, accept/reject log, mechanical-vs-fitted split |
 | D7 | Shipped change (if any) | `main` | holdout + split-half agree, suite green in a clean worktree, human approved |
+| D8 | Termination record | `docs/self-improve-findings.md` | §12 budget spent; MDE at close, and the unresolved list with the n each would need |
 
 A campaign with **zero** accepted changes and a well-supported "no measurable edge at n=NN" is a
 successful campaign. That outcome is more valuable than a knob that improved a total.
+
+---
+
+## 12. Termination policy — when the self-improvement itself stops
+
+"All arms are done" is an *effort* budget, not a reason: a loop that keeps proposing knobs will
+always find one that looks better in sample. The loop therefore stops on a **statistical
+budget**, whichever binds first.
+
+1. **Alpha budget.** Eight pre-registered hypotheses (H1–H8), one arm each, one look each. No
+   hypothesis may be added after its family's results are seen; a genuinely new idea starts a
+   *new* campaign with a fresh holdout and its own budget. The accepted change must clear
+   Benjamini–Hochberg at q=0.05 across the family — eight tests at α=0.05 yield ~0.4 expected
+   false positives, so an unadjusted "best arm" is not evidence.
+2. **Holdout budget.** The 2026-08 → 2026-10 holdout may be scored **twice for the whole
+   campaign**, and never for selection. After that it is spent; only the live forward book can
+   validate anything further.
+3. **Detectability floor.** Kill a hypothesis when the effect it predicts is smaller than the MDE
+   of the sample you are willing to buy (sd 1.37R):
+
+   | Trades in the arm | MDE |
+   |---|---|
+   | 40 — 1 year, 2,000 names | **0.62R** |
+   | 100 | 0.39R |
+   | 175 — 4 years, 2,000 names | 0.29R |
+   | 400 — 4 years, broad universe | 0.19R |
+
+   Economic floor for a code change: **+0.20R net of fees** (the round trip is 0.025R at an 8%
+   stop, so 0.20R is ~8× costs). Consequence, stated plainly: at n≈40 per arm the campaign can
+   only resolve *large* effects. Anything subtler is reported as unresolved, not chased.
+4. **Structural stop.** When the only remaining levers are fitted parameters (a specific k, a
+   specific trail multiple) rather than mechanical invariants, stop. Fitted choices need
+   out-of-sample evidence a replay cannot supply; they ship only behind a default-off flag, with
+   the live book as the judge.
+5. **Data horizon.** 2022-11 → 2026-10 is the maximum lookback — earlier US microstructure and
+   the thin PH history make a longer window a different experiment. Hard cap: **16 runs**
+   (8 arms × 2 windows).
+6. **Wall-clock cap.** Three weeks. Whatever is unresolved at the cap is reported as unresolved,
+   with the n it would need.
+7. **Live-book kill switch.** If the live forward book's rolling 20-trade mean R falls below its
+   pre-campaign baseline by more than the CI, on two consecutive evaluations, the last accepted
+   change is reverted: acceptance is provisional until the out-of-sample book agrees.
+
+**The one-line rule:** it stops when the next experiment can no longer change a decision — when
+the remaining hypotheses cannot produce an effect larger than the affordable sample can detect,
+or when the alpha budget is spent. Zero accepted changes plus a well-powered "no measurable edge"
+is a completed campaign, not a failed one.
 
 ---
 
