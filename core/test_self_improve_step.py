@@ -122,18 +122,27 @@ def test_baseline_arm_commits_its_record_without_an_approval(sandbox, step_modul
     assert "record A0L" in " ".join(calls[1])
 
 
-def test_unapproved_arm_cannot_sweep_code_into_the_record(sandbox, step_module, monkeypatch):
+def test_record_commit_is_path_scoped_and_leaves_other_work_alone(sandbox, step_module, monkeypatch):
     camp.ensure_arm_config("A0L")
     state = camp.new_state(["A0L"])
     state["step"] = "commit"
     camp.save_state(state)
+    calls: list[tuple] = []
+
+    def fake_git(*args):
+        calls.append(args)
+        return "beef" if args[0] == "rev-parse" else ""
+
+    monkeypatch.setattr(camp, "git", fake_git)
     monkeypatch.setattr(
         camp, "git_dirty_paths",
-        lambda: ["docs/self-improve-findings.md", "patterns_v2/signals.py"],
+        lambda: ["docs/self-improve-findings.md", "data/update_hourly.py"],
     )
     outcome = step_module.run_once()
-    assert outcome["parked"] is True
-    assert "outside the record" in outcome["reason"]
+    assert outcome["detail"]["committed"] is True
+    assert outcome["detail"]["files"] == ["docs/self-improve-findings.md"]
+    assert outcome["detail"]["untouched"] == ["data/update_hourly.py"]
+    assert calls[0] == ("add", "--", "docs/self-improve-findings.md")
 
 
 def test_commit_requires_the_driver_diff_review(sandbox, step_module, monkeypatch):

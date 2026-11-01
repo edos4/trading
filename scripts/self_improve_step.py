@@ -216,27 +216,27 @@ def step_commit(state: dict) -> dict:
 
     if not approved:
         # Baseline arms change no strategy file, but their numbers must reach
-        # the record (D6), so the findings document is committed on its own.
+        # the record (D6). This commit is path-scoped to the record: unrelated
+        # work in the tree is never staged, so it cannot leak into it.
         dirty = set(camp.git_dirty_paths())
-        if not dirty:
+        if findings not in dirty:
             camp.record_ledger({"arm": arm, "event": "no_change",
                                 "hypothesis": config.get("hypothesis"),
-                                "decision": decision.get("decision") or "none"})
+                                "decision": decision.get("decision") or "none",
+                                "untouched": sorted(dirty)})
             return {"advanced": True,
-                    "detail": {"committed": False, "reason": "no approved change"}}
-        if dirty - {findings}:
-            raise StepParked(
-                "commit refused: an unapproved arm has files outside the record: "
-                f"{sorted(dirty - {findings})}"
-            )
+                    "detail": {"committed": False, "reason": "no approved change",
+                               "untouched": sorted(dirty)}}
         camp.git("add", "--", findings)
         camp.git("commit", "-m", f"chore(self-improve): record {arm} results")
         head = camp.git("rev-parse", "HEAD")
+        untouched = sorted(dirty - {findings})
         camp.record_ledger({"arm": arm, "event": "committed", "commit": head,
-                            "files": [findings], "knobs": {}})
+                            "files": [findings], "knobs": {},
+                            "untouched": untouched})
         return {"advanced": True,
                 "detail": {"committed": True, "commit": head, "files": [findings],
-                           "kind": "record-only"}}
+                           "kind": "record-only", "untouched": untouched}}
 
     offenders = camp.commit_scope_problem(
         config, allow_paths=["docs/self-improve-findings.md"],
