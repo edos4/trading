@@ -265,6 +265,23 @@ def test_trade_reconstruction_matches_the_engine_r():
     assert trade_r_multiple(trade, trade.exit_price) == pytest.approx(row["r"])
 
 
+def test_export_price_rounding_is_not_reported_as_field_map_drift():
+    row = _trade("AAA")
+    # 4 dp price rounding moves r by ~1e-4; that is not a mapping defect.
+    row["r"] = row["r"] + 2e-4
+    book = _book([row])
+    report = build_report(_export(book), arm="A0L", simulate=False)
+    assert report["metrics"]["export_r_drift"] == []
+
+
+def test_a_genuine_r_mismatch_is_flagged():
+    row = _trade("AAA")
+    row["r"] = -0.5   # cash still reconciles; the field map does not
+    book = _book([row])
+    report = build_report(_export(book), arm="A0L", simulate=False)
+    assert report["metrics"]["export_r_drift"][0]["symbol"] == "AAA"
+
+
 def test_validation_reports_split_half_folds_and_holdout():
     from core.self_improve_analysis import step_validation
 

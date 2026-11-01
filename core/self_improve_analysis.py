@@ -39,6 +39,9 @@ from core.self_improve_sim import calibrate, simulate_rows
 POWER = 0.80
 MDE_Z = 0.84  # the plan's §6.11 constant: MDE = (t + 0.84) * sd / sqrt(n)
 MIN_CELL = 30  # §6.10: no pattern promoted or dropped below this n
+# The export rounds prices/qty to 4 dp, so a correctly mapped trade can still
+# differ from its recomputed r by ~1e-4 on a $10 name. Flag only real drift.
+R_DRIFT_TOLERANCE = 1e-3
 
 
 class CalibrationFailure(RuntimeError):
@@ -307,7 +310,7 @@ def step_metrics(book: dict) -> dict:
         hurdle = _fee_r(row, trade)
         net_rs.append(r - (hurdle or 0.0))
         exported = _num(row.get("r"))
-        if exported is not None and abs(exported - r) > 1e-6:
+        if exported is not None and abs(exported - r) > R_DRIFT_TOLERANCE:
             drift.append({"symbol": trade.symbol, "export_r": exported, "recomputed_r": r})
 
     wins = [r for r in rs if r > 0]
@@ -347,27 +350,29 @@ def step_metrics(book: dict) -> dict:
 # ── §6.2 uniformity fingerprint ─────────────────────────────────────────────
 def step_uniformity(book: dict) -> dict:
     rows = book.get("closed_trades") or []
-    pcts = [
-        round(float(row.get("pnl_pct") or 0.0), 3)
-        for row in rows
-        if (_num(row.get("r")) or 0.0) < 0
-    ]
+    losers = [row for row in rows if (_num(row.get("r")) or 0.0) < 0]
+    pcts = [round(float(row.get("pnl_pct") or 0.0), 3) for row in losers]
     at_minus_one = [
         row for row in rows
         if (_num(row.get("r")) is not None and abs(float(row["r"]) + 1.0) < 0.001)
     ]
     distinct = len(set(pcts))
+    # R is the fee-free quantity: every loser filling at the cap is exactly
+    # -1.00R even though round-trip fees make pnl_pct differ slightly. The
+    # cap fingerprint therefore keys on R, with pnl_pct reported alongside.
+    binds = bool(losers) and len(at_minus_one) == len(losers)
     return {
-        "losers": len(pcts),
+        "losers": len(losers),
         "distinct_loser_pnl_pct": distinct,
         "single_exit_value": pcts[0] if (pcts and distinct == 1) else None,
         "trades_at_minus_one_r": len(at_minus_one),
-        "binds_cap": bool(pcts) and distinct == 1,
+        "binds_cap": binds,
         "statement": (
-            "uniform loser exit — the stop cap, not the pattern, is the binding "
-            "constraint; per-pattern win rates below measure the cap"
-            if pcts and distinct == 1
-            else "loser exits are not uniform"
+            f"{len(at_minus_one)}/{len(losers)} losers filled at exactly -1.00R — the "
+            "stop cap, not the pattern, is the binding constraint; per-pattern win "
+            "rates below measure the cap"
+            if binds
+            else "loser exits are not uniform in R"
         ),
     }
 
