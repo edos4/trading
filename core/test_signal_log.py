@@ -68,6 +68,22 @@ class SignalLogTests(unittest.TestCase):
         self.assertEqual(len(rows), 2)
         self.assertEqual(rows[1]["symbol"], "MSFT")
 
+    def test_every_log_row_carries_the_rule_snapshot(self) -> None:
+        """A gate rejection is never queued, so it must log its own geometry.
+
+        Without it the rejected cohort of §6.9 cannot be replayed under the
+        accepted cohort's rules, and the gate's cost stays unmeasured.
+        """
+        scanner = self._scanner()
+        scanner._append_signal_log(
+            _sig(), status="rejected", reason="confidence 0.10 < min 0.60",
+        )
+        rules = scanner.signal_log_snapshot()[0]["requested_rules"]
+        self.assertEqual(rules["stop_loss"], 95.0)
+        self.assertEqual(rules["take_profit"], 110.0)
+        self.assertEqual(rules["price"], 100.0)
+        self.assertTrue(rules["engine_sha256"])
+
     def test_file_survives_memory_clear_until_reset(self) -> None:
         scanner = self._scanner()
         scanner._append_signal_log(_sig(), status="accepted", reason="ok")

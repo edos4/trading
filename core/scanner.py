@@ -522,6 +522,13 @@ class MarketScanner:
             "chart_annotations": deepcopy(signal.chart_annotations),
             **__import__("core.pattern_provenance", fromlist=["payload"]).payload(signal),
         }
+        if not entry.get("requested_rules"):
+            # A gate rejection happens before the signal is ever queued, so it
+            # would otherwise log no geometry at all — and the rejected cohort
+            # could never be replayed under the accepted cohort's rules (§6.9).
+            from core.pattern_provenance import rules
+
+            entry["requested_rules"] = rules(signal, entry_mode="decision-close")
         with self._signal_log_lock:
             self._signal_log.append(entry)
         try:
