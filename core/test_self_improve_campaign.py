@@ -61,6 +61,28 @@ def test_config_digest_changes_with_the_knobs(sandbox):
 
 
 # ── state machine ───────────────────────────────────────────────────────────
+def test_variants_extend_a_baseline_within_one_knob(sandbox):
+    config = camp.create_variant(
+        "A1", base="A0L",
+        knobs={"signals.STOP_PCT_CEIL": 0.12},
+        files=["patterns_v2/signals.py"],
+        hypothesis="H1", prediction="net mean R improves", kill_rule="fails holdout",
+    )
+    assert config["arm"] == "A1" and config["base_arm"] == "A0L"
+    assert config["request"] == camp.ensure_arm_config("A0L")["request"]
+    assert config["universe"] == camp.ensure_arm_config("A0L")["universe"]
+    assert config["knobs"] == {"signals.STOP_PCT_CEIL": 0.12}
+    assert (camp.CONFIG_DIR / "A1.json").exists()
+
+
+def test_a_variant_cannot_reuse_a_baseline_id_or_an_existing_config(sandbox):
+    with pytest.raises(ValueError, match="baseline arm"):
+        camp.create_variant("A0L")
+    camp.create_variant("A1")
+    with pytest.raises(ValueError, match="already exists"):
+        camp.create_variant("A1")
+
+
 def test_advance_walks_steps_then_rotates_the_arm(sandbox):
     state = camp.new_state(["A0L", "A0-500"])
     assert state["step"] == "prepare" and state["arm"] == "A0L"

@@ -128,6 +128,30 @@ def cmd_configs(args) -> int:
     return 0
 
 
+def cmd_variant(args) -> int:
+    knobs = {}
+    for item in args.knob or []:
+        if "=" not in item:
+            _print({"ok": False, "reason": f"--knob must be KEY=VALUE, got {item!r}"})
+            return 2
+        key, value = item.split("=", 1)
+        knobs[key.strip()] = value.strip()
+    config = camp.create_variant(
+        args.arm,
+        base=args.base,
+        knobs=knobs,
+        files=args.file or [],
+        hypothesis=args.hypothesis or "",
+        purpose=args.purpose or "",
+        prediction=args.prediction or "",
+        kill_rule=args.kill_rule or "",
+    )
+    _print({"arm": config["arm"], "base_arm": config.get("base_arm"),
+            "knobs": config["knobs"], "files": config["files"],
+            "config": str(camp.CONFIG_DIR / f"{config['arm']}.json")})
+    return 0
+
+
 def cmd_restore(args) -> int:
     if not args.stamp:
         _print({"ok": False,
@@ -142,7 +166,8 @@ def cmd_restore(args) -> int:
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("command", choices=(
-        "prepare", "preflight", "launch", "poll", "collect", "status", "configs", "restore",
+        "prepare", "preflight", "launch", "poll", "collect", "status", "configs",
+        "variant", "restore",
     ))
     parser.add_argument("--arm", default="A0L")
     parser.add_argument("--force", action="store_true")
@@ -151,6 +176,15 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--no-fetch", action="store_true",
                         help="never fetch a universe pin; fail if it is missing")
     parser.add_argument("--stamp", default=None)
+    parser.add_argument("--base", default="A0L", help="variant: baseline arm")
+    parser.add_argument("--knob", action="append", default=None,
+                        help="variant: KEY=VALUE (repeatable)")
+    parser.add_argument("--file", action="append", default=None,
+                        help="variant: file the edit may touch (repeatable)")
+    parser.add_argument("--hypothesis", default="", help="variant: hypothesis id/text")
+    parser.add_argument("--purpose", default="", help="variant: what it isolates")
+    parser.add_argument("--prediction", default="", help="variant: predicted sign")
+    parser.add_argument("--kill-rule", dest="kill_rule", default="", help="variant: kill rule")
     args = parser.parse_args(argv)
 
     handlers = {
@@ -161,6 +195,7 @@ def main(argv: list[str] | None = None) -> int:
         "collect": cmd_collect,
         "status": cmd_status,
         "configs": cmd_configs,
+        "variant": cmd_variant,
         "restore": cmd_restore,
     }
     try:

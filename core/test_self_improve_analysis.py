@@ -265,6 +265,38 @@ def test_trade_reconstruction_matches_the_engine_r():
     assert trade_r_multiple(trade, trade.exit_price) == pytest.approx(row["r"])
 
 
+def test_validation_reports_split_half_folds_and_holdout():
+    from core.self_improve_analysis import step_validation
+
+    trades = [
+        _trade("AAA", decision="2026-01-05", exit_price=92.0),
+        _trade("BBB", decision="2026-02-05", exit_price=121.0, reason="take_profit"),
+        _trade("CCC", decision="2026-03-05", exit_price=92.0),
+        _trade("DDD", decision="2026-04-05", exit_price=121.0, reason="take_profit"),
+        _trade("EEE", decision="2026-08-05", exit_price=92.0),
+        _trade("FFF", decision="2026-10-05", exit_price=121.0, reason="take_profit"),
+    ]
+    result = step_validation({"closed_trades": trades})
+    assert result["available"] is True
+    assert result["window"] == {"first": "2026-01-05", "last": "2026-10-05"}
+    total = result["odd_sessions"]["n"] + result["even_sessions"]["n"]
+    assert total == 6
+    assert result["first_half"]["n"] + result["second_half"]["n"] == 6
+    assert result["holdout"]["n"] == 2
+    assert len(result["folds"]) == 6
+    assert result["fold_sign_agreement"].endswith("/6")
+    assert "purged walk-forward" in result["caveat"]
+
+
+def test_validation_without_dates_is_unavailable_not_guessed():
+    from core.self_improve_analysis import step_validation
+
+    trade = _trade("AAA")
+    trade.pop("decision_date")
+    trade.pop("sim_opened")
+    assert step_validation({"closed_trades": [trade]})["available"] is False
+
+
 def test_report_json_is_serializable_and_complete(tmp_path):
     book = _book([_trade("AAA"), _trade("BBB", exit_price=121.0, reason="take_profit")])
     report = build_report(_export(book), arm="A0L", simulate=False)

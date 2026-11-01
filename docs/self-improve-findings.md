@@ -57,7 +57,7 @@ with BH-controlled q-values, and the simulator's reproduction count.
 | A0-7k | same | 7,900 | shipped defaults | pending |
 | A0-12y | 2014-11-01 → 2026-10-30 | 2,000 | shipped defaults | pending |
 | PH-1y | same as A0 | 244 (whole PH board) | PH profile (long-only) | pending |
-| A1…An | same as A0L | same (pinned) | one knob changed from A0L | not yet registered |
+| A1…An | same as A0L | same (pinned) | one knob changed from A0L | register with `scripts/self_improve_run.sh variant --arm A1 --knob KEY=VALUE --file PATH` |
 
 Escalation rule: if **A0L closes fewer than 100 trades**, `A0-12y` is mandatory
 before any strategy change is proposed. A quiet book is a reason to buy sample,
@@ -192,3 +192,25 @@ day's numbers and open questions to §2/§5 of this file.
 The whole loop is also driven one step at a time by
 `scripts/self_improve_step.py` (or the `self-improve-step.timer`); the state
 lives in `experiments/campaign_state.json` and is resumable.
+
+---
+
+## 8. Known gaps before the first arm
+
+Two §12 instruments are **not implemented yet**. They are research work that
+needs the scanner re-run inside the loop, not artifacts of this tooling:
+
+1. **Point-in-time universe (§12.1.1).** `A0-12y` currently pins *today's*
+   liquid 2,000, so its 2014–2026 run still carries the survivorship bias
+   described in §1. Per-rebalance symbol lists built from trailing ADV in
+   `daily_bars` require a scanner that accepts a changing universe; until then
+   the 12-year arm answers a different question than the one asked.
+2. **Empirical best-of-k null (§12.2).** The multiplicity ledger records k and
+   `scripts/self_improve_run.sh status` prints it, but the null distribution of
+   the *best* arm's mean R (1,000 block-bootstrapped or date-shuffled
+   campaigns, detector and gates re-run) is not produced yet. Until it is,
+   the DSR correction cannot be computed and §12.4.1 cannot fire on evidence.
+
+Both are pre-registered as gaps so no report can quietly claim them. The
+per-fold table in each arm record is a sign check, not a purged walk-forward;
+the folds must be re-run to carry the acceptance gate.

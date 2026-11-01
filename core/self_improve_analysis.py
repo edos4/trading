@@ -372,6 +372,109 @@ def step_uniformity(book: dict) -> dict:
     }
 
 
+# ── §4.2 validation: split-half, folds, holdout ─────────────────────────────
+HOLDOUT_START = "2026-08-01"
+FOLDS = 6
+
+
+def _trade_days(book: dict) -> dict[int, str]:
+    days: dict[int, str] = {}
+    for index, row in enumerate(book.get("closed_trades") or []):
+        stamp = str(row.get("decision_date") or row.get("sim_opened") or "")[:10]
+        if stamp:
+            days[index] = stamp
+    return days
+
+
+def _sign(value: float | None) -> str:
+    if value is None:
+        return "n/a"
+    return "+" if value > 0 else ("-" if value < 0 else "0")
+
+
+def _mean_r(values: list[float]) -> float | None:
+    return _r4(_mean(values))
+
+
+def step_validation(book: dict) -> dict:
+    """Split-half, per-fold and holdout signs — the acceptance gate's inputs.
+
+    A result that lives entirely in one half is a finding about one half. The
+    purged walk-forward itself needs re-runs per fold; this reports the signs
+    those runs will be checked against, from the one arm that exists.
+    """
+    rows = book.get("closed_trades") or []
+    rs = [_num(row.get("r")) for row in rows]
+    days = _trade_days(book)
+    indexed = [(i, rs[i], days.get(i)) for i in range(len(rows))]
+    dated = [item for item in indexed if item[2]]
+
+    if not dated:
+        return {"available": False,
+                "reason": "no decision dates in the export; sign checks cannot be run"}
+
+    dated.sort(key=lambda item: (item[2], item[0]))
+    ordinal_of_day: dict[str, int] = {}
+    for day in sorted({item[2] for item in dated}):
+        ordinal_of_day[day] = len(ordinal_of_day)
+
+    odd = [r for _i, r, day in dated if ordinal_of_day[day] % 2 == 1]
+    even = [r for _i, r, day in dated if ordinal_of_day[day] % 2 == 0]
+    half = len(dated) // 2
+    first = [item[1] for item in dated[:half]]
+    second = [item[1] for item in dated[half:]]
+
+    start, end = dated[0][2], dated[-1][2]
+    span = datetime.fromisoformat(end) - datetime.fromisoformat(start)
+    folds = []
+    for k in range(FOLDS):
+        lo = (datetime.fromisoformat(start) + span * (k / FOLDS)).date().isoformat()
+        hi = (datetime.fromisoformat(start) + span * ((k + 1) / FOLDS)).date().isoformat()
+        values = [
+            r for _i, r, day in dated
+            if lo <= day < hi or (k == FOLDS - 1 and day == hi)
+        ]
+        folds.append({
+            "fold": k + 1,
+            "from": lo,
+            "to": hi,
+            "n": len(values),
+            "mean_r": _mean_r(values),
+            "sign": _sign(_mean_r(values)),
+        })
+
+    holdout = [r for _i, r, day in dated if day >= HOLDOUT_START]
+    signs = [fold["sign"] for fold in folds if fold["sign"] in ("+", "-")]
+    dominant = max(("+", "-"), key=lambda s: signs.count(s)) if signs else None
+    agree = signs.count(dominant) if dominant else 0
+
+    return {
+        "available": True,
+        "window": {"first": start, "last": end},
+        "odd_sessions": {"n": len(odd), "mean_r": _mean_r(odd), "sign": _sign(_mean_r(odd))},
+        "even_sessions": {"n": len(even), "mean_r": _mean_r(even), "sign": _sign(_mean_r(even))},
+        "first_half": {"n": len(first), "mean_r": _mean_r(first), "sign": _sign(_mean_r(first))},
+        "second_half": {"n": len(second), "mean_r": _mean_r(second), "sign": _sign(_mean_r(second))},
+        "folds": folds,
+        "fold_sign_agreement": f"{agree}/{FOLDS}",
+        "holdout": {
+            "from": HOLDOUT_START,
+            "n": len(holdout),
+            "mean_r": _mean_r(holdout),
+            "sign": _sign(_mean_r(holdout)),
+        },
+        "split_half_agree": (
+            _sign(_mean_r(odd)) == _sign(_mean_r(even))
+            and _sign(_mean_r(first)) == _sign(_mean_r(second))
+        ),
+        "fold_rule_met": agree >= 5,
+        "caveat": (
+            "per-fold means from one run are not a purged walk-forward: the folds "
+            "must be re-run to carry the acceptance gate"
+        ),
+    }
+
+
 # ── bars-dependent steps ────────────────────────────────────────────────────
 def _decision_idx(trade_row: dict, bars: Bars) -> int | None:
     return bars.index_on_or_before(
@@ -907,6 +1010,7 @@ def build_report(
     report["fill_geometry"] = step_fill_geometry(book)
     report["attribution"] = step_attribution(book)
     report["power"] = step_power(book)
+    report["validation"] = step_validation(book)
 
     if provider is not None:
         report["stop_realism"] = step_stop_realism(book, provider)
@@ -1121,6 +1225,44 @@ def render_markdown(report: dict) -> str:
         f"- {power['statement']}",
         f"- n needed: `{json.dumps(power['n_needed'])}`",
         "",
+    ]
+    validation = report.get("validation") or {}
+    if validation.get("available"):
+        lines += [
+            "## §4.2 Validation signs",
+            "",
+            "| split | n | mean R | sign |",
+            "|---|---|---|---|",
+            f"| odd sessions | {validation['odd_sessions']['n']} | "
+            f"{_fmt(validation['odd_sessions']['mean_r'])} | {validation['odd_sessions']['sign']} |",
+            f"| even sessions | {validation['even_sessions']['n']} | "
+            f"{_fmt(validation['even_sessions']['mean_r'])} | {validation['even_sessions']['sign']} |",
+            f"| first half | {validation['first_half']['n']} | "
+            f"{_fmt(validation['first_half']['mean_r'])} | {validation['first_half']['sign']} |",
+            f"| second half | {validation['second_half']['n']} | "
+            f"{_fmt(validation['second_half']['mean_r'])} | {validation['second_half']['sign']} |",
+            f"| holdout {validation['holdout']['from']}+ | {validation['holdout']['n']} | "
+            f"{_fmt(validation['holdout']['mean_r'])} | {validation['holdout']['sign']} |",
+            "",
+            "Folds (sign must hold in ≥5 of 6):",
+            "",
+            "| fold | from | to | n | mean R | sign |",
+            "|---|---|---|---|---|---|",
+        ]
+        for fold in validation["folds"]:
+            lines.append(
+                f"| {fold['fold']} | {fold['from']} | {fold['to']} | {fold['n']} "
+                f"| {_fmt(fold['mean_r'])} | {fold['sign']} |"
+            )
+        lines += [
+            "",
+            f"- split-half agree: {_fmt(validation['split_half_agree'])}; "
+            f"fold agreement {validation['fold_sign_agreement']} "
+            f"(rule met: {_fmt(validation['fold_rule_met'])})",
+            f"- {validation['caveat']}",
+            "",
+        ]
+    lines += [
         "## §6.12 Claims we will not make",
         "",
     ]

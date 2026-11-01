@@ -184,6 +184,42 @@ def write_default_configs() -> list[Path]:
     return paths
 
 
+def create_variant(
+    arm: str,
+    *,
+    base: str = "A0L",
+    knobs: dict[str, Any] | None = None,
+    files: list[str] | None = None,
+    hypothesis: str = "",
+    purpose: str = "",
+    prediction: str = "",
+    kill_rule: str = "",
+) -> dict:
+    """Register A1…An: one knob changed from a baseline, same window/universe."""
+    if arm in ARM_REGISTRY:
+        raise ValueError(f"{arm} is a baseline arm; variants need their own id")
+    path = CONFIG_DIR / f"{arm}.json"
+    if path.exists():
+        raise ValueError(f"{path} already exists")
+    base_config = ensure_arm_config(base)
+    config = json.loads(json.dumps(base_config))
+    config.update({
+        "arm": arm,
+        "base_arm": base,
+        "purpose": purpose or f"one knob changed from {base}",
+        "hypothesis": hypothesis,
+        "prediction": prediction,
+        "kill_rule": kill_rule,
+        "knobs": dict(knobs or {}),
+        "files": list(files or []),
+    })
+    # The universe stays the base arm's pin: a variant must not change the
+    # population it is being compared on.
+    CONFIG_DIR.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(config, indent=2), encoding="utf-8")
+    return config
+
+
 def config_sha256(config: dict) -> str:
     return hashlib.sha256(
         json.dumps(config, sort_keys=True, default=str).encode()
