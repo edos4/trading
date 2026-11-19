@@ -20,7 +20,7 @@ def sources() -> tuple[dict, ...]:
     for entry in entries:
         for name,digest in (("writeup","writeup_sha256"),("plan","plan_sha256")):
             if hashlib.sha256(entry[name].encode()).hexdigest() != entry[digest]:
-                raise ValueError("Experiment source manifest integrity check failed")
+                raise ValueError(f"Experiment source {entry['id']} failed the {name} integrity check")
     return tuple(entries)
 
 

@@ -270,10 +270,10 @@ Implement in the order below. Each numbered step is a place to pause. Mark an im
 
 | Field | Current value |
 | --- | --- |
-| Last verified step | Verify 4. Workspace actions passed authentication and ownership checks. Switching 406 → 167 ignored the late 406 read. Saved runs showed frozen source pins before opening the current workspace. |
-| Next step | 5a — assemble and persist the exact context and manifest for one coding request. |
-| Work to resume | Branch `kronos-3`. Phases 1–3 are `f072c97`, `af7c07c` and `21d39b2`. Phase 4 is in the commit containing this handoff, `experiment-adjustments: expose folder workspaces`. Reuse `ExperimentService.checked_source`, `ExperimentStore.branch_messages` and the executable contract. |
-| Verification evidence | Phase 1 through Phase 4 commands and results are recorded below. |
+| Last verified step | Verify 5. Frozen requests retained exact source and parent bytes for 406, an imported rule source and a blocked source. Tests checked branches, omissions, failed diagnostics and explicitly requested run summaries. |
+| Next step | 6a — connect the server-side OpenAI coding key and submit the frozen context through the Responses API. |
+| Work to resume | Branch `kronos-3`. Phases 1–4 are `f072c97`, `af7c07c`, `21d39b2` and `ba6b567`. Phase 5 is in the commit containing this handoff, `experiment-adjustments: freeze coding request context`. Use `freeze_context` and `ExperimentStore.coding_input`. |
+| Verification evidence | Phase 1 through Phase 5 commands and results are recorded below. |
 | Target-host checks | Isolated fixture attempted locally and blocked by unavailable writable delegated cgroup v2. Rerun on the configured target host. Coding model access (phase 6) and writable Git checkout and identity (phase 10) are pending. |
 
 At a pause, update this table with the last verified step, the next concrete action, the branch and commit or uncommitted files, and the exact test command and result. Record any partial work, failing check or unavailable host capability. On resume, inspect the working tree and the named files, rerun the last relevant check, then continue from the first unfinished step. A target-host check can stay pending while work on other capabilities proceeds. Use temporary stores, synthetic bars, mock provider responses and a disposable Git repository for local checks.
@@ -316,9 +316,11 @@ At a pause, update this table with the last verified step, the next concrete act
 
 ### Phase 5 — Freeze the exact context for one coding request
 
-- [ ] **5a.** Build the server-side context assembler in `core/experiments/` against the phase 1 parent, phase 2 contract and phase 3 source. Produce the labeled file contents, read-only excerpts, instruction, relevant messages and optional diagnostic defined in section 3. Persist the immutable input and its manifest so Redo can reuse them.
-- [ ] **5b.** Implement input budgeting and integrity checks before provider dispatch. Surface the specific missing or oversized required item and record optional omissions. Resolve diagnostics and requested run summaries by source and revision.
-- [ ] **Verify 5.** Inspect the assembled input for 406, a generated URL and a notes-only source. Assert exact parent file contents, both documents, the applicable contract and the literal OR for 406. Use distinct text in another folder and sibling draft to prove isolation. Change the head and catalog after assembly and confirm the frozen input still has its original hashes. Phase 6 repeats these assertions at the HTTP boundary.
+- [x] **5a.** Build the server-side context assembler in `core/experiments/` against the phase 1 parent, phase 2 contract and phase 3 source. Produce the labeled file contents, read-only excerpts, instruction, relevant messages and optional diagnostic defined in section 3. Persist the immutable input and its manifest so Redo can reuse them.
+- [x] **5b.** Implement input budgeting and integrity checks before provider dispatch. Surface the specific missing or oversized required item and record optional omissions. Resolve diagnostics and requested run summaries by source and revision.
+- [x] **Verify 5.** Inspect the assembled input for 406, a generated URL and a notes-only source. Assert exact parent file contents, both documents, the applicable contract and the literal OR for 406. Use distinct text in another folder and sibling draft to prove isolation. Change the head and catalog after assembly and confirm the frozen input still has its original hashes. Phase 6 repeats these assertions at the HTTP boundary.
+
+- `.venv/bin/pytest -q core/test_experiment_coding_context.py core/test_experiment_imports.py core/test_experiments.py` reported 124 passed. `git diff --check` passed.
 
 ### Phase 6 — Connect the provider and account for each request
 
