@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% block title %}Experiments — Trading Bot{% endblock %}
 {% block content %}
-<link rel="stylesheet" href="/static/experiments.css?v=6" />
+<link rel="stylesheet" href="/static/experiments.css?v=7" />
 <section class="exp-heading">
   <div><p class="exp-eyebrow">Historical research</p><h1>Experiments</h1>
     <p class="muted">One batch, a separate result for every source folder.</p></div>
@@ -122,6 +122,28 @@
         </div>
         <div id="exp-workspace-review" class="exp-workspace-review" hidden>
           <p id="exp-workspace-revision" class="muted small"></p>
+          <div class="exp-workspace-card">
+            <p id="exp-coding-connection" class="muted small" aria-live="polite"></p>
+            <div class="toolbar exp-workspace-actions">
+              <button id="exp-coding-check" type="button" class="btn">Check OpenAI connection</button>
+              <a id="exp-coding-billing" class="btn" href="https://platform.openai.com/settings/organization/billing/overview" target="_blank" rel="noopener">Open billing</a>
+            </div>
+            <p id="exp-coding-spend" class="muted small"></p>
+            <p id="exp-coding-balance" class="muted small">Balance unavailable</p>
+            <details><summary>Record a manual credit snapshot</summary>
+              <div class="toolbar exp-workspace-actions"><label>Prepaid credits (USD)<input id="exp-coding-credit" type="number" min="0" max="100000000" step="0.01" /></label>
+              <button id="exp-coding-snapshot" type="button" class="btn">Save snapshot</button></div>
+            </details>
+          </div>
+          <label for="exp-coding-prompt">Describe what you want to change
+            <textarea id="exp-coding-prompt" rows="5" maxlength="12000" disabled></textarea>
+          </label>
+          <div class="toolbar exp-workspace-actions">
+            <button id="exp-coding-generate" type="button" class="btn primary" disabled>Generate change</button>
+            <button id="exp-coding-fix" type="button" class="btn" hidden disabled>Fix with AI</button>
+          </div>
+          <div id="exp-coding-jobs" class="exp-workspace-conversation" aria-label="Coding requests" aria-live="polite"></div>
+          <p id="exp-workspace-validation" class="muted small" aria-live="polite"></p>
           <div id="exp-workspace-conversation" class="exp-workspace-conversation" aria-label="Revision conversation"></div>
           <div class="exp-workspace-card"><strong>Notes</strong><pre id="exp-workspace-notes"></pre></div>
           <details class="exp-workspace-card"><summary>Changed files and diff</summary><div id="exp-workspace-diff"></div></details>
@@ -143,5 +165,5 @@
 <script>window.TB_PAGE = "experiments";</script>
 <script src="/static/vendor/lightweight-charts.standalone.production.js"></script>
 <script src="/static/tv_chart.js?v=27"></script>
-<script src="/static/experiments.js?v=9"></script>
+<script src="/static/experiments.js?v=10"></script>
 {% endblock %}

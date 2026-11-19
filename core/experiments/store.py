@@ -129,6 +129,13 @@ class ExperimentStore:
                     id INTEGER PRIMARY KEY CHECK(id=1), salt TEXT NOT NULL);
                 CREATE TABLE IF NOT EXISTS experiment_coding_credit_snapshots (
                     account TEXT PRIMARY KEY, amount_usd REAL NOT NULL, recorded REAL NOT NULL);
+                CREATE TABLE IF NOT EXISTS experiment_coding_jobs (
+                    id TEXT PRIMARY KEY, source_id TEXT NOT NULL, input_id TEXT NOT NULL,
+                    state TEXT NOT NULL, attempt INTEGER NOT NULL, lease_until REAL NOT NULL,
+                    created REAL NOT NULL, updated REAL NOT NULL, candidate_id TEXT,
+                    selected INTEGER NOT NULL DEFAULT 0, error TEXT);
+                CREATE INDEX IF NOT EXISTS experiment_coding_jobs_source
+                    ON experiment_coding_jobs(source_id, created DESC);
                     """)
                     self._initialized = True
             yield con
@@ -165,8 +172,9 @@ class ExperimentStore:
     @staticmethod
     def _insert_revision(con: sqlite3.Connection, source_id: str, parent_id: str | None,
                          bundle: RevisionBundle, pins: SourcePins, *, model: str | None = None,
-                         messages: Sequence[RevisionMessageInput] = ()) -> ExperimentRevision:
-        revision = ExperimentRevision(source_id=source_id, revision_id=uuid.uuid4().hex,
+                         messages: Sequence[RevisionMessageInput] = (),
+                         revision_id: str | None = None) -> ExperimentRevision:
+        revision = ExperimentRevision(source_id=source_id, revision_id=revision_id or uuid.uuid4().hex,
                                       parent_id=parent_id, bundle=bundle, pins=pins,
                                       created_at=time.time(), model=model)
         con.execute("""INSERT INTO experiment_revisions
@@ -227,12 +235,15 @@ class ExperimentStore:
     def save_strategy_validation(self, report: dict) -> None:
         with self.connect() as con:
             con.execute("BEGIN IMMEDIATE")
-            revision = self._revision(con, report["source_id"], report["revision_id"])
-            if revision.bundle_hash != report["bundle_hash"]:
-                raise Conflict("Validation belongs to a different revision bundle")
-            con.execute("""INSERT INTO experiment_strategy_validation VALUES(?,?,?,?)
-                ON CONFLICT(source_id, revision_id) DO UPDATE SET report=excluded.report""",
-                        (revision.source_id, revision.revision_id, revision.bundle_hash, packed(report)))
+            self._save_strategy_validation(con, report)
+
+    def _save_strategy_validation(self, con: sqlite3.Connection, report: dict) -> None:
+        revision = self._revision(con, report["source_id"], report["revision_id"])
+        if revision.bundle_hash != report["bundle_hash"]:
+            raise Conflict("Validation belongs to a different revision bundle")
+        con.execute("""INSERT INTO experiment_strategy_validation VALUES(?,?,?,?)
+            ON CONFLICT(source_id, revision_id) DO UPDATE SET report=excluded.report""",
+                    (revision.source_id, revision.revision_id, revision.bundle_hash, packed(report)))
 
     def strategy_validation(self, source_id: str, revision_id: str) -> dict | None:
         with self.connect() as con:
@@ -276,13 +287,17 @@ class ExperimentStore:
         """Keep every complete candidate and select it only if its parent is still current."""
         with self.connect() as con:
             con.execute("BEGIN IMMEDIATE")
-            parent = self._revision(con, expected.source_id, expected.revision_id)
-            candidate = self._insert_revision(con, parent.source_id, parent.revision_id,
-                                              bundle, parent.pins, model=model, messages=messages)
-            updated = con.execute("""UPDATE experiment_workspaces SET draft_id=?
-                WHERE source_id=? AND draft_id=?""",
-                                  (candidate.revision_id, parent.source_id, parent.revision_id))
-            return candidate, updated.rowcount == 1
+            return self._publish_candidate(con, expected, bundle, model=model, messages=messages)
+
+    def _publish_candidate(self, con: sqlite3.Connection, expected: ExpectedParent, bundle: RevisionBundle, *,
+                           model: str | None = None, messages: Sequence[RevisionMessageInput] = (),
+                           revision_id: str | None = None) -> tuple[ExperimentRevision, bool]:
+        parent = self._revision(con, expected.source_id, expected.revision_id)
+        candidate = self._insert_revision(con, parent.source_id, parent.revision_id, bundle, parent.pins,
+                                          model=model, messages=messages, revision_id=revision_id)
+        updated = con.execute("""UPDATE experiment_workspaces SET draft_id=?
+            WHERE source_id=? AND draft_id=?""", (candidate.revision_id, parent.source_id, parent.revision_id))
+        return candidate, updated.rowcount == 1
 
     def _current_workspace(self, con: sqlite3.Connection, expected: ExpectedParent) -> ExperimentWorkspace:
         workspace = self._workspace(con, expected.source_id)
@@ -310,6 +325,14 @@ class ExperimentStore:
             workspace = self._current_workspace(con, expected)
             con.execute("UPDATE experiment_workspaces SET draft_id=baseline_id WHERE source_id=?",
                         (workspace.source_id,))
+            return self._workspace(con, workspace.source_id)
+
+    def select_candidate(self, expected: ExpectedParent, revision_id: str) -> ExperimentWorkspace:
+        with self.connect() as con:
+            con.execute("BEGIN IMMEDIATE")
+            workspace = self._current_workspace(con, expected)
+            self._revision(con, workspace.source_id, revision_id)
+            con.execute("UPDATE experiment_workspaces SET draft_id=? WHERE source_id=?", (revision_id, workspace.source_id))
             return self._workspace(con, workspace.source_id)
 
     def restore_revision(self, expected: ExpectedParent, checkpoint_id: str) -> ExperimentRevision:

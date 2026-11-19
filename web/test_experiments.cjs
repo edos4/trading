@@ -41,8 +41,10 @@ const calls = [];
 const importJobs = [];
 let deferred, pendingWorkspace, poll, failPost = false, keyCounter = 0;
 const positionRows = [];
-const workspace = id => ({source_id:id,draft_id:`draft-${id}`,baseline_id:`seed-${id}`,
-  checkpoints:[{revision_id:`seed-${id}`,name:'Source seed'}],draft:{revision_id:`draft-${id}`,parent_id:`seed-${id}`,
+const codingJobs = [];
+const draftIds = new Map();
+const workspace = id => ({source_id:id,draft_id:draftIds.get(id) || `draft-${id}`,baseline_id:`seed-${id}`,
+  checkpoints:[{revision_id:`seed-${id}`,name:'Source seed'}],draft:{revision_id:draftIds.get(id) || `draft-${id}`,parent_id:`seed-${id}`,
     files:{'notes.md':`Draft for ${id}`},messages:[{role:'user',content:'<script>strategy</script>'}],diff:{'notes.md':'+Draft'}}});
 async function api(url, options={}) {
   calls.push({url,options});
@@ -71,6 +73,15 @@ async function api(url, options={}) {
     const id=url.split('/').at(-2);
     if(pendingWorkspace?.id===id) return pendingWorkspace.promise;
     return workspace(id);
+  }
+  if(url.endsWith('/workspace/jobs')) {
+    const id=url.split('/').at(-3);
+    if(options.method==='POST') {
+      const job={id:'coding-one',source_id:id,state:'queued',attempt:1};
+      codingJobs.push(job); return {...job};
+    }
+    return {jobs:codingJobs.filter(job=>job.source_id===id).map(job=>({...job})),
+      account:{model:'gpt-6.2-sol',state:'configured',masked_key:'••••1234',balance:{state:'unavailable'}}};
   }
   if(url.startsWith('/api/experiments/sources/')) {
     const id=url.split('/').at(-1);
@@ -156,6 +167,18 @@ vm.runInNewContext(fs.readFileSync(__dirname+'/static/experiments.js','utf8'),co
   assert.equal(calls.length,beforeDisabledClick);
   get('exp-run-scope').value='selected'; get('exp-run-scope').events.change();
   assert.equal(get('exp-workspace-save').disabled,false);
+  assert.equal(get('exp-coding-generate').disabled,false);
+  get('exp-coding-prompt').value='Change this trigger';
+  await get('exp-coding-prompt').events.input();
+  await get('exp-coding-generate').events.click();
+  const submitted = calls.find(call=>call.url.endsWith('/workspace/jobs') && call.options.method==='POST');
+  assert.deepEqual(JSON.parse(submitted.options.body),{revision_id:'draft-167-stochastic',instruction:'Change this trigger',fix:false});
+  assert.equal(get('exp-coding-prompt').value,'');
+  Object.assign(codingJobs[0], {state:'completed', selected:1, candidate_id:'generated-167'});
+  draftIds.set('167-stochastic','generated-167');
+  await poll(); await flush();
+  assert.match(get('exp-workspace-revision').textContent,/generated-167/);
+  assert.ok(descendants(get('exp-coding-jobs')).some(el=>el.textContent==='Redo'));
   get('exp-run-scope').value='all'; get('exp-run-scope').events.change();
   await folder('406-ema').events.click();
   assert.equal(get('exp-workspace-notes').textContent,'Draft for 406-ema');
@@ -169,11 +192,11 @@ vm.runInNewContext(fs.readFileSync(__dirname+'/static/experiments.js','utf8'),co
   failPost=true;
   await get('exp-form').events.submit({preventDefault(){}}); await flush();
   await get('exp-form').events.submit({preventDefault(){}}); await flush();
-  const posts=calls.filter(call=>call.options.method==='POST');
+  const posts=calls.filter(call=>call.url==='/api/experiments/runs' && call.options.method==='POST');
   assert.equal(posts.length,2);
   assert.equal(JSON.parse(posts[0].options.body).idempotency_key,JSON.parse(posts[1].options.body).idempotency_key);
   assert.equal(keyCounter,1);
-  const posted=JSON.parse(calls.find(call=>call.options.method==='POST').options.body);
+  const posted=JSON.parse(posts[0].options.body);
   assert.deepEqual(posted.symbols,['SPY','AAPL']); assert.equal(posted.market,'us');
   assert.equal(posted.start_date,'2020-01-01'); assert.equal(posted.end_date,'2021-01-01');
   assert.equal(posted.slippage_pct,.0005); assert.equal(posted.txn_cost_pct,null);

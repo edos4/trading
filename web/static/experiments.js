@@ -7,6 +7,7 @@
     epoch: 0, tableEpoch: 0, pollBusy: false, rows: [], loadedMore: false, submitting: false,
     pendingSubmission: null, folderSignature: null, doc: "writeup",
     workspace: null, workspaceEpoch: 0, workspaceBusy: false, workspaceError: null, workspaceOpened: false,
+    coding: {jobs: [], account: null, busy: false, check: null}, codingPrompts: new Map(),
     imports: [], importSelected: null, importDetail: null, importEpoch: 0, importBusy: false, importing: false};
   const label = value => String(value || "").replaceAll("-", " ");
   const clock = () => typeof window.__experimentClock === "function" ? window.__experimentClock() : new Date();
@@ -388,8 +389,95 @@
       const block = node("div"); block.append(node("strong", file), node("pre", patch || "Empty file")); return block;
     });
     $("exp-workspace-diff").replaceChildren(...(changes.length ? changes : [node("p", "No changes from the parent.", "muted")]));
+    renderCoding();
   }
-  async function workspaceRequest(action, payload) {
+  const jobActive = job => ["queued", "running"].includes(job.state);
+  function spend(value) {
+    return value == null ? "Usage unknown" : `~$${Number(value).toFixed(value > 0 && value < .01 ? 4 : 2)}`;
+  }
+  function renderCoding() {
+    const coding = state.coding, account = coding.account, validation = state.workspace?.draft.validation;
+    const editable = canEditWorkspace() && !coding.busy;
+    const permitted = account?.state === "configured";
+    $("exp-coding-prompt").disabled = !editable;
+    $("exp-coding-generate").disabled = !editable || !permitted;
+    $("exp-coding-fix").hidden = validation?.status !== "invalid";
+    $("exp-coding-fix").disabled = !editable || !permitted;
+    $("exp-workspace-validation").textContent = validation ? `${label(validation.status)}${validation.diagnostic ? ` · ${validation.diagnostic}` : ""}` : "";
+    $("exp-coding-check").disabled = coding.busy;
+    $("exp-coding-snapshot").disabled = coding.busy || !permitted;
+    if (account) {
+      $("exp-coding-connection").textContent = `${account.model} · ${coding.check?.message ||
+        (permitted ? `Key ${account.masked_key} configured` : "Configure an OpenAI key in Settings")}`;
+      $("exp-coding-spend").textContent = [account.last && `Last request ${spend(account.last.estimated_usd)}`,
+        account.folder && `Folder ${spend(account.folder.estimated_usd)}${account.folder.partial ? " (partial)" : ""}`,
+        account.app && `App ${spend(account.app.estimated_usd)}${account.app.partial ? " (partial)" : ""}`].filter(Boolean).join(" · ");
+      const balance = account.balance;
+      $("exp-coding-balance").textContent = balance?.state === "estimated" ?
+        `Estimated credits ${spend(balance.estimated_usd)}${balance.low ? " · Low credits" : ""}${balance.partial ? " · Partial usage" : ""}. Manual snapshot ${new Date(balance.recorded_at * 1000).toLocaleString()}. Other apps, expiry and account changes can affect actual credits.` : "Balance unavailable";
+    }
+    $("exp-coding-jobs").replaceChildren(...coding.jobs.map(job => {
+      const card = node("div", null, "exp-workspace-card");
+      card.append(node("strong", `${label(job.state)} · Attempt ${job.attempt}`));
+      if (job.error) card.append(node("p", job.error));
+      const tools = node("div", null, "toolbar exp-workspace-actions");
+      const actions = jobActive(job) ? [["cancel", "Cancel"]] : job.state === "completed" ? [["redo", "Redo"]] : [["retry", "Retry"]];
+      if (job.candidate_id && job.candidate_id !== state.workspace.draft_id) actions.push(["select", "Select candidate"]);
+      for (const [action, title] of actions) {
+        const button = node("button", title, "btn"); button.type = "button";
+        button.disabled = !editable;
+        button.addEventListener("click", () => action === "select"
+          ? workspaceRequest("select", {revision_id:state.workspace.draft_id, candidate_id:job.candidate_id})
+          : codingAction(`jobs/${encodeURIComponent(job.id)}/${action}`));
+        tools.append(button);
+      }
+      card.append(tools); return card;
+    }));
+  }
+  async function refreshCoding() {
+    if (state.tab !== "adjustments" || !state.workspace || state.coding.busy) return;
+    const coding = state.coding, old = new Map(coding.jobs.map(job => [job.id, job.state]));
+    coding.busy = true; renderCoding();
+    try {
+      const result = await api(workspacePath() + "/jobs");
+      if (state.coding !== coding) return;
+      coding.jobs = result.jobs || []; coding.account = result.account;
+      if (coding.jobs.some(job => job.state === "completed" && job.selected && old.get(job.id) !== "completed"
+          && job.candidate_id !== state.workspace?.draft_id)) await workspaceRequest(undefined, undefined, false);
+    } catch (error) {
+      if (state.coding === coding) state.workspaceError = error.message || String(error);
+    } finally {
+      if (state.coding === coding) { coding.busy = false; renderWorkspace(); }
+    }
+  }
+  async function codingAction(action, payload) {
+    const folderBound = !action.startsWith("/");
+    if (!state.workspace || state.coding.busy || (folderBound && !canEditWorkspace())) return;
+    const coding = state.coding;
+    const endpoint = folderBound ? workspacePath() + "/" + action : "/api/experiments/coding" + action;
+    coding.busy = true; state.workspaceError = null; renderWorkspace();
+    try {
+      const result = await api(endpoint, {method:"POST", body:payload ? JSON.stringify(payload) : undefined});
+      if (state.coding !== coding) return;
+      if (action === "/check") coding.check = result;
+      else if (action === "/credit-snapshot") $("exp-coding-credit").value = "";
+      else if (action === "jobs") {
+        state.codingPrompts.delete(state.selected);
+        $("exp-coding-prompt").value = "";
+      }
+    } catch (error) {
+      if (state.coding === coding) state.workspaceError = error.message || String(error);
+    } finally {
+      if (state.coding === coding) { coding.busy = false; renderWorkspace(); }
+    }
+    if (state.coding === coding) await refreshCoding();
+  }
+  function generateChange(fix) {
+    const instruction = $("exp-coding-prompt").value.trim() || (fix ? "Fix the selected draft's validation issue." : "");
+    if (!instruction) { state.workspaceError = "Describe a change before generating it."; renderWorkspace(); return; }
+    return codingAction("jobs", {revision_id:state.workspace.draft_id, instruction, fix});
+  }
+  async function workspaceRequest(action, payload, loadCoding = true) {
     if (state.workspaceBusy) return;
     if (!state.sources.some(source => source.id === state.selected)) { renderWorkspace(); return; }
     if (state.batch && !state.workspaceOpened) { renderWorkspace(); return; }
@@ -404,6 +492,7 @@
     } finally {
       if (state.workspaceEpoch === epoch) { state.workspaceBusy = false; renderWorkspace(); }
     }
+    if (loadCoding && state.workspaceEpoch === epoch) await refreshCoding();
   }
   function workspaceAction(action) {
     if (!canEditWorkspace()) return;
@@ -418,6 +507,10 @@
   }
   function showTab(name) {
     state.tab = name;
+    const url = new URL(window.location.href);
+    if (name === "adjustments") url.searchParams.set("tab", "adjustments");
+    else url.searchParams.delete("tab");
+    window.history.replaceState(null, "", url);
     ++state.tableEpoch;
     document.querySelectorAll("[data-exp-tab]").forEach(el => {
       const on = el.dataset.expTab === name;
@@ -437,6 +530,11 @@
     const epoch = ++state.epoch; ++state.tableEpoch;
     ++state.workspaceEpoch;
     state.workspace = null; state.workspaceBusy = false; state.workspaceError = null; state.workspaceOpened = false;
+    state.coding = {jobs: [], account: null, busy: false, check: null};
+    $("exp-coding-prompt").value = state.codingPrompts.get(id) || "";
+    $("exp-coding-connection").textContent = "";
+    $("exp-coding-spend").textContent = "";
+    $("exp-coding-balance").textContent = "Balance unavailable";
     renderFolders(); message(null);
     if (state.tab === "adjustments") renderWorkspace();
     try {
@@ -699,6 +797,17 @@
   });
   document.querySelectorAll("[data-exp-tab]").forEach(button => button.addEventListener("click", () => showTab(button.dataset.expTab)));
   $("exp-workspace-open").addEventListener("click", () => { state.workspaceOpened = true; return workspaceRequest(); });
+  $("exp-coding-prompt").addEventListener("input", () => state.codingPrompts.set(state.selected, $("exp-coding-prompt").value));
+  $("exp-coding-generate").addEventListener("click", () => generateChange(false));
+  $("exp-coding-fix").addEventListener("click", () => generateChange(true));
+  $("exp-coding-check").addEventListener("click", () => codingAction("/check"));
+  $("exp-coding-snapshot").addEventListener("click", () => {
+    const raw = $("exp-coding-credit").value, amount = Number(raw);
+    if (!raw || !Number.isFinite(amount) || amount < 0 || amount > 100000000) {
+      state.workspaceError = "Enter a valid USD credit amount."; renderWorkspace(); return;
+    }
+    return codingAction("/credit-snapshot", {amount_usd:amount});
+  });
   for (const action of ["save", "discard", "restore"]) {
     $("exp-workspace-" + action).addEventListener("click", () => workspaceAction(action));
   }
@@ -859,9 +968,11 @@
       if(active || (saved && batches.some(b=>b.id===saved))) await openBatch(active?.id || saved);
       else if(state.selected) await selectSource(state.selected);
       else if(state.sources.length) await selectSource(state.sources.find(s=>availability(s)==="ready")?.id || state.sources[0].id);
+      if (params.get("tab") === "adjustments") await showTab("adjustments");
       try { await loadImports(); if(state.imports.length) await selectImport(state.imports[0].id); }
       catch(error) { importError(error); }
     } catch(error) { message(error); }
   }
-  init(); const timer=setInterval(()=>Promise.all([poll(),pollImports()]),2000); window.addEventListener("pagehide",()=>clearInterval(timer));
+  init(); const timer=setInterval(()=>Promise.all([poll(),pollImports(),
+    state.coding.jobs.some(jobActive) ? refreshCoding() : null]),2000); window.addEventListener("pagehide",()=>clearInterval(timer));
 })();

@@ -36,6 +36,7 @@ class ExperimentService:
         self._threads: dict[str, threading.Thread] = {}
         self._lock = threading.Lock()
         self._imports = None
+        self._coding = None
 
     @property
     def imports(self):
@@ -44,6 +45,14 @@ class ExperimentService:
                 from core.experiments.imports import SourceImportService
                 self._imports = SourceImportService(self.store)
             return self._imports
+
+    @property
+    def coding(self):
+        with self._lock:
+            if self._coding is None:
+                from core.experiments.coding_jobs import CodingJobs
+                self._coding = CodingJobs(self)
+            return self._coding
 
     def catalog(self) -> list[dict]:
         return catalog(self.imports.jobs.sources())
@@ -93,6 +102,7 @@ class ExperimentService:
                                  for line in lines)
         return {**revision.model_dump(exclude={"bundle"}), "bundle_hash": revision.bundle_hash,
                 "format": revision.bundle.format, "files": files, "diff": diff,
+                "validation": self.store.strategy_validation(source_id, revision_id),
                 "messages": [item.model_dump() for item in self.store.branch_messages(source_id, revision_id)]}
 
     def source(self, source_id: str) -> dict:

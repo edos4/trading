@@ -4,11 +4,13 @@ from __future__ import annotations
 import asyncio
 import json
 from datetime import date, timedelta
+from typing import Literal
 
 from fastapi import Depends, HTTPException, Query, Request
 from fastapi.responses import FileResponse, HTMLResponse, JSONResponse, StreamingResponse
 from pydantic import BaseModel, ConfigDict, Field, ValidationError
 
+from core.experiments.coding_context import MAX_INSTRUCTION_CHARS, RunReference
 from core.experiments.coding_usage import CodingUsage
 from core.experiments.contracts import BatchRequest, CheckpointName, ExpectedParent, RevisionId
 from core.experiments.service import get_service
@@ -37,6 +39,16 @@ class SaveRevision(WorkspaceAction):
 
 class RestoreRevision(WorkspaceAction):
     checkpoint_id: RevisionId
+
+
+class SelectCandidate(WorkspaceAction):
+    candidate_id: RevisionId
+
+
+class CodingRequest(WorkspaceAction):
+    instruction: str = Field(min_length=1, max_length=MAX_INSTRUCTION_CHARS)
+    fix: bool = False
+    run: RunReference | None = None
 
 
 class CreditSnapshot(BaseModel):
@@ -150,6 +162,44 @@ def register_experiment_routes(app, templates, ctx) -> None:
             if source_id:
                 service.checked_source(source_id)
             return CodingUsage(service.store).summary(source_id)
+        except Exception as exc:
+            return _failure(exc)
+
+    @app.post("/api/experiments/sources/{source_id}/workspace/select")
+    def api_workspace_select(source_id: str, body: SelectCandidate, _user: str = Depends(require_login)):
+        try:
+            service = get_service()
+            service.checked_source(source_id)
+            service.store.select_candidate(ExpectedParent(source_id=source_id, revision_id=body.revision_id), body.candidate_id)
+            return service.workspace_detail(source_id)
+        except Exception as exc:
+            return _failure(exc)
+
+    @app.get("/api/experiments/sources/{source_id}/workspace/jobs")
+    def api_coding_jobs(source_id: str, _user: str = Depends(require_login)):
+        try:
+            service = get_service()
+            service.checked_source(source_id)
+            return {"jobs": service.coding.listing(source_id), "account": CodingUsage(service.store).summary(source_id)}
+        except Exception as exc:
+            return _failure(exc)
+
+    @app.post("/api/experiments/sources/{source_id}/workspace/jobs", status_code=202)
+    def api_coding_generate(source_id: str, body: CodingRequest, _user: str = Depends(require_login)):
+        try:
+            expected = ExpectedParent(source_id=source_id, revision_id=body.revision_id)
+            return get_service().coding.submit(expected, body.instruction, fix=body.fix, run=body.run)
+        except Exception as exc:
+            return _failure(exc)
+
+    @app.post("/api/experiments/sources/{source_id}/workspace/jobs/{job_id}/{action}")
+    def api_coding_job_action(source_id: str, job_id: RevisionId, action: Literal["redo", "retry", "cancel"],
+                              _user: str = Depends(require_login)):
+        try:
+            service = get_service()
+            service.checked_source(source_id)
+            commands = {"redo": service.coding.redo, "retry": service.coding.retry, "cancel": service.coding.cancel}
+            return commands[action](source_id, job_id)
         except Exception as exc:
             return _failure(exc)
 
