@@ -141,6 +141,7 @@
           <div class="toolbar exp-workspace-actions">
             <button id="exp-coding-generate" type="button" class="btn primary" disabled>Generate change</button>
             <button id="exp-coding-fix" type="button" class="btn" hidden disabled>Fix with AI</button>
+            <label id="exp-coding-run-label" hidden>Include saved run summary<select id="exp-coding-run"><option value="">No run summary</option></select></label>
           </div>
           <div id="exp-coding-jobs" class="exp-workspace-conversation" aria-label="Coding requests" aria-live="polite"></div>
           <p id="exp-workspace-validation" class="muted small" aria-live="polite"></p>
@@ -156,6 +157,13 @@
             <button id="exp-workspace-restore" class="btn" type="button" disabled>Restore revision</button>
           </div>
         </div>
+        <section id="exp-comparison" class="exp-workspace-card" hidden>
+          <h3>Revision backtest</h3>
+          <p id="exp-comparison-status" class="muted small" role="status"></p>
+          <div id="exp-comparison-links" class="toolbar exp-workspace-actions"></div>
+          <button id="exp-comparison-start" class="btn" type="button" disabled>Replay saved baseline</button>
+          <div id="exp-comparison-results"></div>
+        </section>
       </section>
     </div>
   </section>
@@ -166,5 +174,5 @@
 <script>window.TB_PAGE = "experiments";</script>
 <script src="/static/vendor/lightweight-charts.standalone.production.js"></script>
 <script src="/static/tv_chart.js?v=27"></script>
-<script src="/static/experiments.js?v=11"></script>
+<script src="/static/experiments.js?v=12"></script>
 {% endblock %}
