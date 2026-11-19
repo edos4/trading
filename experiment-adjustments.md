@@ -270,10 +270,10 @@ Implement in the order below. Each numbered step is a place to pause. Mark an im
 
 | Field | Current value |
 | --- | --- |
-| Last verified step | Verify 2. Checked candidate output, tested prefix invariance and exercised unavailable isolation. The pattern validator regressions passed against disposable PostgreSQL. |
-| Next step | 3a — join the full published record to its checked catalog entry and materialize URL and notes-only seeds with source pins. |
-| Work to resume | Branch `kronos-3`. Phase 1 is `f072c97`. Phase 2 is in the commit containing this handoff, `experiment-adjustments: validate isolated strategy candidates`. Its contract is in `core/experiments/strategy_validation.py`. |
-| Verification evidence | The Phase 1 and Phase 2 commands and results are recorded below. |
+| Last verified step | Verify 3. All 22 reviewed archive seeds match native signals, exits, evidence and warmups on a tape with triggers. Generated and reused URL seeds, notes-only folders and review pin mismatches passed. |
+| Next step | 4a — expose authenticated folder workspace and revision actions, with ownership checks and trusted diffs. |
+| Work to resume | Branch `kronos-3`. Phase 1 is `f072c97`. Phase 2 is `af7c07c`. Phase 3 is in the commit containing this handoff, `experiment-adjustments: seed workspaces from checked sources`. Start with `ExperimentService.open_workspace` and `core/experiments/seeds.py`. |
+| Verification evidence | Phase 1 through Phase 3 commands and results are recorded below. |
 | Target-host checks | Isolated fixture attempted locally and blocked by unavailable writable delegated cgroup v2. Rerun on the configured target host. Coding model access (phase 6) and writable Git checkout and identity (phase 10) are pending. |
 
 At a pause, update this table with the last verified step, the next concrete action, the branch and commit or uncommitted files, and the exact test command and result. Record any partial work, failing check or unavailable host capability. On resume, inspect the working tree and the named files, rerun the last relevant check, then continue from the first unfinished step. A target-host check can stay pending while work on other capabilities proceeds. Use temporary stores, synthetic bars, mock provider responses and a disposable Git repository for local checks.
@@ -300,9 +300,11 @@ At a pause, update this table with the last verified step, the next concrete act
 
 ### Phase 3 — Build reproducible seeds from the catalog
 
-- [ ] **3a.** In `core/experiments/service.py`, resolve the full source and checked catalog entry by published source ID. Seed a URL import from verified `rule_spec`, a reused URL from its original archive entry, and blocked/non-trading sources from their recorded gaps. Pin the writeup and plan hashes to the seed.
-- [ ] **3b.** Materialize the reviewed archive seeds against `adapters.py` and `reviewed_sources.json`. Start with 406, then cover 040’s SPY policy and each research family. Keep separate source identities for 120 and 167. Carry the trusted policy reference and per-variant warmups into each seed.
-- [ ] **Verify 3.** Parameterize seed coverage over the runnable catalog and compare unedited signals, exits and evidence with the native adapter or compiled rules on fixtures that trigger each family. Load archived prose with the ignored archive absent. Verify that opening 032 or 331 makes zero history calls and that mismatched pins block executable seeds. Extend `core/test_experiments.py` and `core/test_experiment_imports.py`.
+- [x] **3a.** In `core/experiments/service.py`, resolve the full source and checked catalog entry by published source ID. Seed a URL import from verified `rule_spec`, a reused URL from its original archive entry, and blocked/non-trading sources from their recorded gaps. Pin the writeup and plan hashes to the seed.
+- [x] **3b.** Materialize the reviewed archive seeds against `adapters.py` and `reviewed_sources.json`. Start with 406, then cover 040’s SPY policy and each research family. Keep separate source identities for 120 and 167. Carry the trusted policy reference and per-variant warmups into each seed.
+- [x] **Verify 3.** Parameterize seed coverage over the runnable catalog and compare unedited signals, exits and evidence with the native adapter or compiled rules on fixtures that trigger each family. Load archived prose with the ignored archive absent. Verify that opening 032 or 331 makes zero history calls and that mismatched pins block executable seeds. Extend `core/test_experiments.py` and `core/test_experiment_imports.py`.
+
+- `.venv/bin/pytest -q core/test_experiments.py core/test_experiment_imports.py core/test_experiment_strategy_validation.py` reported 134 passed. The parity fixtures exercised the worker harness with reviewed code and a runner double. The reused URL and blocked source tests used a temporary archive root with no media. `git diff --check` passed.
 
 ### Phase 4 — Open, review and restore a folder workspace
 

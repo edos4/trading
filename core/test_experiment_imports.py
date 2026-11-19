@@ -160,6 +160,20 @@ def test_generated_source_survives_restart_deduplicates_and_runs_only_selected(t
     source = service.source(job["source_id"])
     assert len(service.catalog()) == 450
     assert next(s for s in service.catalog() if s["id"] == source["id"])["availability"] == "ready"
+    workspace = service.open_workspace(job["source_id"])
+    seed = store.revision(workspace.source_id, workspace.draft_id)
+    stored_spec = json.loads(seed.bundle.rules_json)
+    assert rules.spec_hash(stored_spec) == source["rule_spec_sha256"]
+    assert seed.pins.execution_policy == rules.VERSION
+    assert seed.pins.writeup_sha256 == source["writeup_sha256"]
+    assert seed.pins.plan_sha256 == source["plan_sha256"]
+    expected, = rules.variants(source["rule_spec"], pd.DataFrame(bars()))
+    actual, = rules.variants(stored_spec, pd.DataFrame(bars()))
+    assert np.any(expected.entry) and np.any(expected.exit)
+    assert actual.name == expected.name and actual.warmup == expected.warmup
+    np.testing.assert_array_equal(actual.entry, expected.entry)
+    np.testing.assert_array_equal(actual.exit, expected.exit)
+    assert actual.evidence(20) == expected.evidence(20)
     request = BatchRequest(start_date="2021-06-01", end_date="2021-11-30", source_ids=[source["id"]],
                            position_notional=1000, idempotency_key="generated-one")
     batch = service.submit(request, background=False)
@@ -260,6 +274,19 @@ def test_generated_document_and_rule_tampering_blocks_catalog(tmp_path):
     assert catalog((changed,))[-1]["availability"] == "blocked"
     changed = {**source, "adapter_version":"a-different-compiler"}
     assert catalog((changed,))[-1]["availability"] == "blocked"
+
+
+def test_reused_url_opens_the_archive_workspace_without_local_media(tmp_path, monkeypatch):
+    monkeypatch.setattr("core.experiments.imports.ROOT", tmp_path)
+    service = ExperimentService(ExperimentStore(tmp_path))
+    record = next(entry for entry in service.catalog() if entry["number"] == 406)
+    initial = service.open_workspace(record["id"])
+    job = service.imports.submit("https://www.facebook.com/share/r/1HHCmscLAJ/", background=False)
+    assert job["state"] == "completed" and job["source_id"] == record["id"]
+    assert service.open_workspace(job["source_id"]) == initial
+    assert len(service.catalog()) == 449
+    with pytest.raises(KeyError):
+        service.open_workspace(job["id"])
 
 
 def test_artifact_paths_cannot_escape_import_directory(tmp_path):
