@@ -270,10 +270,10 @@ Implement in the order below. Each numbered step is a place to pause. Mark an im
 
 | Field | Current value |
 | --- | --- |
-| Last verified step | Verify 7. Mock-provider jobs survived reload, accepted explicit retries, fenced cancelled and expired workers, retained competing siblings and reused exact Redo and Fix context. |
-| Next step | 8a — add the immutable revision reference to `BatchRequest` and pin the validated revision in the batch manifest. |
-| Work to resume | Branch `kronos-3`. Phases 1–6 are `f072c97`, `af7c07c`, `21d39b2`, `ba6b567`, `47a3ab8` and `57c0278`. Phase 7 is in the commit containing this handoff, `experiment-adjustments: generate recoverable folder drafts`. Start with `coding_jobs.py` and the stored strategy validation report. |
-| Verification evidence | Phase 1 through Phase 7 commands and results are recorded below. |
+| Last verified step | Verify 8. Frozen revisions matched native fills, exits, controls and P&L on the sequential and spawned paths. Eligibility, holdout invariance and legacy manifests passed. |
+| Next step | 9a — replay saved baselines from the completed candidate batch’s frozen inputs and check comparability. |
+| Work to resume | Branch `kronos-3`. Phases 1–7 are `f072c97`, `af7c07c`, `21d39b2`, `ba6b567`, `47a3ab8`, `57c0278` and `a719ae4`. Phase 8 is in the commit containing this handoff, `experiment-adjustments: backtest pinned strategy revisions`. Start with `ExperimentService.execute`, `revision_replay.py` and the dataset digests. |
+| Verification evidence | Phase 1 through Phase 8 commands and results are recorded below. |
 | Target-host checks | Isolated fixture blocked locally by unavailable writable delegated cgroup v2. Live coding model check pending because `OPENAI_API_KEY` is missing locally. Check writable Git checkout and identity in Phase 10. |
 
 At a pause, update this table with the last verified step, the next concrete action, the branch and commit or uncommitted files, and the exact test command and result. Record any partial work, failing check or unavailable host capability. On resume, inspect the working tree and the named files, rerun the last relevant check, then continue from the first unfinished step. A target-host check can stay pending while work on other capabilities proceeds. Use temporary stores, synthetic bars, mock provider responses and a disposable Git repository for local checks.
@@ -342,9 +342,12 @@ At a pause, update this table with the last verified step, the next concrete act
 
 ### Phase 8 — Backtest the exact revision in both execution paths
 
-- [ ] **8a.** Add the optional revision reference to `BatchRequest`. In `ExperimentService.submit`, verify source ownership, validation hash, policy and eligibility. Freeze the bundle in the manifest and bind the revision to idempotency. Wire **Backtest draft** to `POST /api/experiments/runs` with one matching source ID.
-- [ ] **8b.** Pass the frozen bundle through sequential scanning, `scan_worker.scan_symbol` and recursive holdout replay in `replay.py`. Keep training inputs cut at the split. Record the revision with the folder result and expose it in historical detail.
-- [ ] **Verify 8.** Run identical synthetic inputs with one worker and with the pool. Compare unedited seed fills, exits, controls and P&L to native results for 406, 040 and the research policies. Check 431 borrow eligibility, PH restrictions, training invariance after holdout mutation, an old manifest and a request without a revision. Run `.venv/bin/pytest -q core/test_experiments.py core/test_experiments_audit.py web/test_experiments_api.py`.
+- [x] **8a.** Add the optional revision reference to `BatchRequest`. In `ExperimentService.submit`, verify source ownership, validation hash, policy and eligibility. Freeze the bundle in the manifest and bind the revision to idempotency. Wire **Backtest draft** to `POST /api/experiments/runs` with one matching source ID.
+- [x] **8b.** Pass the frozen bundle through sequential scanning, `scan_worker.scan_symbol` and recursive holdout replay in `replay.py`. Keep training inputs cut at the split. Record the revision with the folder result and expose it in historical detail.
+- [x] **Verify 8.** Run identical synthetic inputs with one worker and with the pool. Compare unedited seed fills, exits, controls and P&L to native results for 406, 040 and the research policies. Check 431 borrow eligibility, PH restrictions, training invariance after holdout mutation, an old manifest and a request without a revision. Run `.venv/bin/pytest -q core/test_experiments.py core/test_experiments_audit.py web/test_experiments_api.py`.
+
+- `timeout 60s .venv/bin/pytest -q core/test_experiments.py core/test_experiments_audit.py web/test_experiments_api.py core/test_experiment_revision_replay.py core/test_experiment_coding_context.py` reported 124 passed with local socket access. The process-pool tests spawned workers and used a runner double that executes only the checked-in seed fixture.
+- `.venv/bin/pytest -q core/test_experiment_revision_replay.py core/test_experiments_audit.py` reported 28 passed after pinning the normalization and replay cutoffs to the same completed-session clock reading. `node web/test_experiments.cjs` and `git diff --check` passed.
 
 ### Phase 9 — Compare revisions on frozen inputs
 

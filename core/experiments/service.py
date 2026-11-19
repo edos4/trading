@@ -17,13 +17,15 @@ from pathlib import Path
 from datetime import date, timedelta
 
 from core.experiments.catalog import catalog, source_by_id, sources
-from core.experiments.contracts import BatchRequest, ExperimentWorkspace
-from core.experiments.history import frame, is_session, normalize_bars, raw_symbol, resolve_universe
+from core.experiments.contracts import BatchRequest, ExperimentWorkspace, RevisionReference
+from core.experiments.history import evaluable_session, frame, is_session, normalize_bars, raw_symbol, resolve_universe
 from core.experiments.replay import Cancelled, DailyTape, replay
+from core.experiments.revision_replay import format_contract
 from core.experiments.scan_worker import prepare_history, scan_symbol
 from core.experiments.seeds import workspace_seed
-from core.experiments.store import ExperimentStore
-from core.market import get_market
+from core.experiments.store import Conflict, ExperimentStore
+from core.experiments.strategy_validation import parse_rules, revision_scope, validate_strategy, validation_tape
+from core.market import get_market, last_closed_session_date
 from utils.logger import log
 
 
@@ -139,6 +141,60 @@ class ExperimentService:
             raise KeyError("No saved video for this folder")
         return path
 
+    def _freeze_revision(self, source: dict, reference: RevisionReference, request: BatchRequest) -> dict:
+        if source["id"] != reference.source_id:
+            raise ValueError("Selected revision belongs to a different experiment folder")
+        revision = self.store.revision(source["id"], reference.revision_id)
+        if reference.bundle_hash != revision.bundle_hash:
+            raise Conflict("Selected revision hash changed. Reload the workspace.")
+        policy, sides, blocker = revision_scope(source, revision)
+        if blocker:
+            raise ValueError(blocker)
+        contract = format_contract(revision.bundle.format)
+        if contract is None:
+            raise ValueError("A notes-only revision has no runnable strategy")
+        markets = source.get("markets") if revision.pins.execution_policy else ["us", "ph"]
+        symbols = (source.get("symbols") or []) if revision.pins.execution_policy else []
+        requires_borrow = bool(source.get("requires_borrow")) if revision.pins.execution_policy else False
+        if revision.bundle.rules_json is not None:
+            spec = parse_rules(revision.bundle.rules_json)
+            markets = [market for market in markets if market in spec.markets]
+            if spec.symbols:
+                symbols = [symbol for symbol in symbols if symbol in spec.symbols] if symbols else spec.symbols
+                if not symbols:
+                    raise ValueError("The revision's symbols do not overlap its approved source universe")
+            requires_borrow = requires_borrow or all(variant.side == "short" for variant in spec.variants)
+        if request.market not in markets:
+            raise ValueError("This revision's source universe is unsupported in the selected market")
+        if request.market == "ph" and requires_borrow:
+            raise ValueError("The PH book is long-only")
+        if requires_borrow and request.short_policy != "assume-borrow":
+            raise ValueError("Short-only study requires the assumed-borrow research setting")
+        if symbols and request.symbols and not set(symbols).intersection(request.symbols):
+            raise ValueError("The requested symbols exclude every symbol supported by this revision")
+        validation = self.store.strategy_validation(revision.source_id, revision.revision_id)
+        if validation is None or validation["status"] == "unavailable":
+            validation = validate_strategy(revision, validation_tape(), allowed_sides=sides, policy=policy).model_dump()
+            self.store.save_strategy_validation(validation)
+        if (validation["status"] != "ready" or validation["bundle_hash"] != revision.bundle_hash
+                or validation.get("contract_version") != contract or validation.get("execution_policy") != policy):
+            raise ValueError(validation.get("diagnostic") or "The exact revision must pass validation before backtesting")
+        if revision.bundle.format == "python":
+            from core.pattern_edit_worker import CandidateRunner, SandboxUnavailable
+
+            try:
+                CandidateRunner().available()
+            except SandboxUnavailable as exc:
+                raise ValueError(str(exc)) from exc
+        frozen = {**revision.model_dump(exclude={"bundle"}), "bundle_hash": revision.bundle_hash,
+                  "format": revision.bundle.format, "contract_version": contract, "policy_id": policy,
+                  "allowed_sides": sorted(sides), "files": {name: text.decode() for name, text in revision.bundle.files.items()}}
+        tested = source.get("tested_label") if revision.pins.execution_policy else "Derived daily OHLCV research"
+        return {**source, "availability": "ready", "source_availability": source["availability"],
+                "source_blocker": source.get("blocker"), "blocker": None, "kind": "trades",
+                "markets": markets, "symbols": symbols, "requires_borrow": requires_borrow,
+                "policy_id": policy, "tested_label": f"User revision · {tested}", "revision": frozen}
+
     def submit(self, request: BatchRequest, *, background: bool = True) -> dict:
         manifest = []
         additional = self.imports.jobs.sources()
@@ -150,12 +206,18 @@ class ExperimentService:
             if request.source_ids and entry["id"] not in request.source_ids:
                 continue
             entry = {**originals[entry["id"]], **entry}
+            if request.revision is not None:
+                manifest.append(self._freeze_revision(entry, request.revision, request))
+                continue
             if entry["availability"] == "ready" and request.market not in entry["markets"]:
                 entry = {**entry, "availability": "blocked", "blocker": "Source universe/contract is unsupported in this market"}
             if entry.get("requires_borrow") and request.market == "us" and request.short_policy == "exclude":
                 entry = {**entry, "availability": "blocked", "blocker": "Short-only study requires the assumed-borrow research setting"}
             manifest.append(entry)
-        batch_id, created = self.store.create(request.model_dump(mode="json"), manifest)
+        payload = request.model_dump(mode="json")
+        if request.revision is None:
+            payload.pop("revision")
+        batch_id, created = self.store.create(payload, manifest)
         if created:
             if background:
                 thread = threading.Thread(target=self.execute, args=(batch_id,),
@@ -215,6 +277,10 @@ class ExperimentService:
             batch = self.store.batch(batch_id, manifest=True)
             request = BatchRequest.model_validate(batch["request"])
             active = [s for s in batch["manifest"] if s["availability"] == "ready"]
+            closed_through = last_closed_session_date(request.market)
+            progress["effective_last_session"] = evaluable_session(request.market, request.end_date,
+                                                                     closed_through=closed_through).isoformat()
+            progress["history_closed_through"] = closed_through.isoformat()
             progress["trial_families"] = sorted({s["family_id"] for s in active if s.get("family_id")})
             progress["evaluation"] = {"holdout_start": str(request.holdout_start) if request.holdout_start else None,
                                       "metric": "net P&L per variant", "selection": "all trials retained",
@@ -288,6 +354,8 @@ class ExperimentService:
 
     def _scan_sequential(self, batch_id: str, request: BatchRequest, active: list[dict], symbols: list[str],
                          summaries: dict, failures: set[str], dataset_hash, progress: dict) -> None:
+        effective_session = date.fromisoformat(progress["effective_last_session"])
+        closed_through = date.fromisoformat(progress["history_closed_through"])
         for index, symbol in enumerate(symbols):
             if self.store.cancelled(batch_id):
                 raise Cancelled()
@@ -297,7 +365,7 @@ class ExperimentService:
                 raw = self.loader(symbol, request.market, request.end_date)
                 issues = []
                 try:
-                    rows = normalize_bars(raw, request.market, request.end_date, issues=issues)
+                    rows = normalize_bars(raw, request.market, request.end_date, closed_through=closed_through, issues=issues)
                 finally:
                     if issues:
                         self.store.save_quarantine(batch_id, symbol, issues)
@@ -335,7 +403,8 @@ class ExperimentService:
                         summary["coverage"]["outside_source_universe"] += 1
                     else:
                         result = replay(source["number"], symbol, df, request, tape=tape,
-                                        specification=source.get("rule_spec"),
+                                        specification=source.get("rule_spec"), revision=source.get("revision"),
+                                        effective_session=effective_session,
                                         cancel=lambda: self.store.cancelled(batch_id))
                         self.store.save_result(batch_id, source_id, symbol, result)
                         _merge(summary, result)
@@ -356,9 +425,10 @@ class ExperimentService:
         """Replay symbols on a process pool and merge them in list order."""
         pool_size = min(self.workers, len(symbols))
         worker_load = self.loader is raw_symbol
+        closed_through = date.fromisoformat(progress["history_closed_through"])
         log.info(f"Experiments | scanning {len(symbols)} symbols on {pool_size} workers")
         compact = [{"id": source["id"], "number": source["number"], "symbols": source.get("symbols"),
-                    "rule_spec": source.get("rule_spec")}
+                    "rule_spec": source.get("rule_spec"), "revision": source.get("revision")}
                    for source in active]
         request_payload = request.model_dump(mode="json")
         ready: dict[int, dict] = {}
@@ -387,11 +457,13 @@ class ExperimentService:
                     cursor += 1
                     progress.update(stage="loading", current_symbol=symbol, inflight=len(inflight) + 1)
                     job = {"symbol": symbol, "request": request_payload, "sources": compact,
-                           "store_root": str(self.store.root), "batch_id": batch_id, "load": worker_load}
+                           "store_root": str(self.store.root), "batch_id": batch_id, "load": worker_load,
+                           "effective_session": progress["effective_last_session"],
+                           "history_closed_through": progress["history_closed_through"]}
                     if worker_load:
                         submit(job, {"index": index, "symbol": symbol})
                         continue
-                    prepared = prepare_history(self.loader, symbol, request.market, request.end_date)
+                    prepared = prepare_history(self.loader, symbol, request.market, request.end_date, closed_through=closed_through)
                     if prepared["error"] is not None or self.store.cancelled(batch_id):
                         ready[index] = {"symbol": symbol, "parent_rows": prepared["rows"], "outcome": {
                             "issues": prepared["issues"], "error": prepared["error"],
@@ -567,7 +639,8 @@ def _history_exception(name: str, text: str) -> Exception:
 def _engine_hash() -> str:
     digest = hashlib.sha256()
     root = Path(__file__).resolve().parents[2]
-    paths = [*Path(__file__).parent.glob("*.py"), root / "core/market.py", root / "indicators/_math.py"]
+    paths = [*Path(__file__).parent.glob("*.py"), root / "core/market.py", root / "core/pattern_edit_worker.py",
+             root / "indicators/_math.py"]
     for package in ("numpy", "pandas"):
         digest.update(f"{package}={version(package)}".encode())
     for path in sorted(paths):

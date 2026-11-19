@@ -348,7 +348,7 @@
     const workspace = state.workspace;
     $("exp-workspace-frozen").hidden = !saved;
     if (saved) {
-      const revision = saved.revision?.revision_id || "Source adapter";
+      const revision = saved.revision ? `Revision ${saved.revision.revision_id} · Bundle ${saved.revision.bundle_hash}` : "Source adapter";
       $("exp-workspace-frozen-pins").textContent = `${revision} · Writeup ${saved.writeup_sha256 || "—"} · Plan ${saved.plan_sha256 || "—"}`;
     }
     $("exp-workspace-open").hidden = !saved || Boolean(workspace);
@@ -365,6 +365,8 @@
     $("exp-workspace-discard").disabled = !editable || workspace.draft_id === workspace.baseline_id;
     $("exp-workspace-checkpoint").disabled = !editable;
     $("exp-workspace-restore").disabled = !editable || !workspace.checkpoints.length;
+    $("exp-workspace-backtest").disabled = !editable || state.submitting || Boolean(state.batch && !terminal(state.batch.state))
+      || workspace.draft.format === "notes-only" || ["invalid", "ineligible"].includes(workspace.draft.validation?.status);
     if (!workspace) return;
     const draft = workspace.draft;
     const checkpoint = workspace.checkpoints.find(item => item.revision_id === workspace.baseline_id);
@@ -734,11 +736,12 @@
       if (terminal(batch.state)) await savedBatches();
     } catch(error) { message(error); } finally { state.pollBusy=false; }
   }
-  $("exp-form").addEventListener("submit", async event => {
-    event.preventDefault(); if(state.submitting || (state.batch && !terminal(state.batch.state))) return;
+  async function startExperiment(revision = null) {
+    if(state.submitting || (state.batch && !terminal(state.batch.state))) return;
     message(null);
     if($("exp-start").value > $("exp-end").value) { message("Start date must be on or before end date."); return; }
     state.submitting=true; $("exp-run").disabled=true;
+    if (revision) renderWorkspace();
     try {
       const symbols = $("exp-symbols").value.split(/[\s,]+/).filter(Boolean);
       const draft = {market:$("exp-market").value, start_date:$("exp-start").value, end_date:$("exp-end").value,
@@ -752,6 +755,7 @@
         if (!state.selected) throw new Error("Choose an experiment first.");
         draft.source_ids = [state.selected];
       }
+      if (revision) draft.revision = revision;
       const signature=JSON.stringify(draft);
       if(state.pendingSubmission?.signature !== signature) {
         const key=crypto.randomUUID ? crypto.randomUUID() : Array.from(crypto.getRandomValues(new Uint8Array(16)),n=>n.toString(16).padStart(2,"0")).join("");
@@ -761,7 +765,13 @@
       state.batch = await api("/api/experiments/runs", {method:"POST", body:JSON.stringify(payload)});
       state.pendingSubmission=null;
       renderBatch(); await savedBatches(); if(state.selected) await selectSource(state.selected);
-    } catch(error) { message(error); } finally { state.submitting=false; $("exp-run").disabled=Boolean(state.batch && !terminal(state.batch.state)); }
+    } catch(error) { message(error); } finally {
+      state.submitting=false; $("exp-run").disabled=Boolean(state.batch && !terminal(state.batch.state));
+      if (state.tab === "adjustments") renderWorkspace();
+    }
+  }
+  $("exp-form").addEventListener("submit", event => {
+    event.preventDefault(); return startExperiment();
   });
   $("exp-cancel").addEventListener("click", async () => {
     if(!state.batch) return;
@@ -797,6 +807,11 @@
   });
   document.querySelectorAll("[data-exp-tab]").forEach(button => button.addEventListener("click", () => showTab(button.dataset.expTab)));
   $("exp-workspace-open").addEventListener("click", () => { state.workspaceOpened = true; return workspaceRequest(); });
+  $("exp-workspace-backtest").addEventListener("click", () => {
+    if (!canEditWorkspace() || $("exp-workspace-backtest").disabled) return;
+    const draft = state.workspace.draft;
+    return startExperiment({source_id:state.selected, revision_id:draft.revision_id, bundle_hash:draft.bundle_hash});
+  });
   $("exp-coding-prompt").addEventListener("input", () => state.codingPrompts.set(state.selected, $("exp-coding-prompt").value));
   $("exp-coding-generate").addEventListener("click", () => generateChange(false));
   $("exp-coding-fix").addEventListener("click", () => generateChange(true));

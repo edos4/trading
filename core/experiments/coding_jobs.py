@@ -6,13 +6,11 @@ import time
 import uuid
 from typing import TYPE_CHECKING
 
-from core.experiments.adapters import FITNESS
 from core.experiments.coding_context import RunReference, freeze_context
 from core.experiments.coding_usage import CodingUsage
 from core.experiments.contracts import ExpectedParent, ExperimentRevision, RevisionMessageInput
-from core.experiments.rules import VERSION as RULES_POLICY
 from core.experiments.store import Conflict
-from core.experiments.strategy_validation import validate_strategy, validation_tape
+from core.experiments.strategy_validation import revision_scope, validate_strategy, validation_tape
 from core.pattern_edit_worker import Cancelled
 from utils.logger import log
 
@@ -21,7 +19,6 @@ if TYPE_CHECKING:
 
 
 LEASE = 90.0
-FIXED_PYTHON_POLICY = "daily-python-fixed-v1"
 ACTIVE = {"queued", "running"}
 RETRYABLE = {"failed", "interrupted", "cancelled"}
 
@@ -145,28 +142,10 @@ class CodingJobs:
 
     def _validate(self, candidate: ExperimentRevision, questions: tuple[str, ...], cancelled: threading.Event) -> dict:
         current = self.service.checked_source(candidate.source_id)
-        policy = candidate.pins.execution_policy
-        blocker = None
-        if any(candidate.pins.model_dump()[f"{doc}_sha256"] != current.get(f"{doc}_sha256")
-               for doc in ("writeup", "plan")):
-            blocker = "Source documents changed after the coding context was frozen."
-        if policy and (current.get("availability") != "ready" or policy != current.get("policy_id")):
-            blocker = "The reviewed runtime policy is no longer available."
+        policy, sides, blocker = revision_scope(current, candidate)
         if questions:
             blocker = blocker or "Resolve the strategy's open questions before backtesting."
-        nontrading = current["number"] in FITNESS or "does not supply a trading experiment" in (current.get("blocker") or "")
-        if nontrading and candidate.bundle.format != "notes-only":
-            raise ValueError("Non-trading folders accept notes only")
-        if candidate.bundle.rules_json is not None and policy in {"spy-breakout-v3", "research-hold20-v3"}:
-            blocker = "This reviewed replay policy requires strategy.py signal output."
-        if not policy and candidate.bundle.format != "notes-only":
-            policy = RULES_POLICY if candidate.bundle.rules_json is not None else FIXED_PYTHON_POLICY
-        sides = {-1, 1}
-        if current["number"] in {40, 406}:
-            sides = {1}
-        elif current.get("requires_borrow"):
-            sides = {-1}
-        return validate_strategy(candidate, validation_tape(), allowed_sides=frozenset(sides),
+        return validate_strategy(candidate, validation_tape(), allowed_sides=sides,
                                  blocker=blocker, policy=policy, cancel=cancelled).model_dump()
 
     def execute(self, source_id: str, job_id: str, attempt: int) -> None:

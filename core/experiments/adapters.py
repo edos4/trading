@@ -214,7 +214,15 @@ def book(name: str, warmup: int, entries, evidence: Callable[[int], dict]) -> Va
     """Fixed-notional research book. The 20-session exit is not a source rule."""
     signed = np.asarray(entries, dtype=int)
     return Variant(name, warmup, signed, np.zeros(len(signed), dtype=bool), evidence,
-                   kind="trades", policy={"hold_bars": RESEARCH_HOLD_BARS, "research_execution": True})
+                   kind="trades", policy=research_policy())
+
+
+def research_policy() -> dict:
+    return {"hold_bars": RESEARCH_HOLD_BARS, "research_execution": True}
+
+
+def spy_policy(atr: np.ndarray) -> dict:
+    return {"finite_account": True, "risk_fraction": 0.005, "trail_atr": 2.5, "atr": atr}
 
 
 def signed_cross(up: np.ndarray, down: np.ndarray) -> np.ndarray:
@@ -317,8 +325,7 @@ def variants(number: int, df: pd.DataFrame) -> list[Variant]:
         return [Variant("spy-breakout", 21, (close > upper).astype(int), close < lower,
                         lambda i: {"prior_20_high": float(upper[i]), "prior_10_low": float(lower[i]),
                                    "atr14": float(atr[i])}, kind="trades",
-                        policy={"finite_account": True, "risk_fraction": 0.005,
-                                "trail_atr": 2.5, "atr": atr})]
+                        policy=spy_policy(atr))]
     if number == 406:
         out = []
         for fast, slow, or_panel in [(10, 50, False), (8, 21, False), (20, 50, False), (10, 50, True)]:

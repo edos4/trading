@@ -89,8 +89,8 @@ def _checked_document(source: dict, name: str, expected: str, path: str) -> _Ite
 def _replay_reference() -> str:
     source = inspect.getsource(replay.replay)
     start = source.index("    common_warmup =")
-    variant_call = "        _variant(symbol, df, request, variant, output, cancel, tape)"
-    return source[start:source.index(variant_call, start) + len(variant_call)]
+    until_controls = source.index("        if variant.policy.get(\"research_execution\")", start)
+    return source[start:until_controls].rstrip()
 
 
 def _execution_reference(policy: str) -> str:

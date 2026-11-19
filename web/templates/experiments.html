@@ -148,8 +148,9 @@
           <div class="exp-workspace-card"><strong>Notes</strong><pre id="exp-workspace-notes"></pre></div>
           <details class="exp-workspace-card"><summary>Changed files and diff</summary><div id="exp-workspace-diff"></div></details>
           <div class="toolbar exp-workspace-actions">
+            <button id="exp-workspace-backtest" class="btn primary" type="button" disabled>Backtest draft</button>
             <label>Revision name<input id="exp-workspace-name" maxlength="120" /></label>
-            <button id="exp-workspace-save" class="btn primary" type="button" disabled>Save revision</button>
+            <button id="exp-workspace-save" class="btn" type="button" disabled>Save revision</button>
             <button id="exp-workspace-discard" class="btn" type="button" disabled>Discard draft</button>
             <label>Saved checkpoint<select id="exp-workspace-checkpoint"></select></label>
             <button id="exp-workspace-restore" class="btn" type="button" disabled>Restore revision</button>
@@ -165,5 +166,5 @@
 <script>window.TB_PAGE = "experiments";</script>
 <script src="/static/vendor/lightweight-charts.standalone.production.js"></script>
 <script src="/static/tv_chart.js?v=27"></script>
-<script src="/static/experiments.js?v=10"></script>
+<script src="/static/experiments.js?v=11"></script>
 {% endblock %}
