@@ -224,6 +224,10 @@ def freeze_context(service: ExperimentService, expected: ExpectedParent, instruc
             required.append(_Item("Open evidence question", "source/evidence-gap", omissions[-1]))
 
     input_text, items = _assemble(required, optional, omissions)
+    from config import settings
+    secret = settings.openai_api_key.strip()
+    if secret and secret in input_text:
+        raise ValueError("Remove the OpenAI credential from the coding input before generating")
     payload = {"expected": expected.model_dump(), "bundle_hash": parent.bundle_hash,
                "instructions": SYSTEM_INSTRUCTIONS, "input": input_text,
                "max_output_tokens": MAX_OUTPUT_TOKENS, "instruction": instruction,

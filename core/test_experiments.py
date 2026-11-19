@@ -559,6 +559,8 @@ def test_notes_only_seeds_use_catalog_and_never_access_history(tmp_path, monkeyp
         assert phrase in seed.bundle.notes_md
         if number == 32:
             assert b"clearly named partial or proxy study" in seed.bundle.notes_md
+            assert b"contract-pricing inputs" in seed.bundle.notes_md
+            assert b"the clip does not resolve their relationship" in seed.bundle.notes_md
 
 
 def test_review_pin_mismatch_creates_no_executable_seed(tmp_path, monkeypatch):

@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% block title %}Experiments — Trading Bot{% endblock %}
 {% block content %}
-<link rel="stylesheet" href="/static/experiments.css?v=7" />
+<link rel="stylesheet" href="/static/experiments.css?v=8" />
 <section class="exp-heading">
   <div><p class="exp-eyebrow">Historical research</p><h1>Experiments</h1>
     <p class="muted">One batch, a separate result for every source folder.</p></div>
@@ -155,7 +155,15 @@
             <button id="exp-workspace-discard" class="btn" type="button" disabled>Discard draft</button>
             <label>Saved checkpoint<select id="exp-workspace-checkpoint"></select></label>
             <button id="exp-workspace-restore" class="btn" type="button" disabled>Restore revision</button>
+            <button id="exp-commit-preview" class="btn" type="button" disabled>Preview commit</button>
           </div>
+          <p id="exp-commit-status" class="muted small" role="status"></p>
+          <section id="exp-commit-review" class="exp-workspace-card" hidden>
+            <p id="exp-commit-provenance" class="muted small"></p>
+            <div id="exp-commit-diff"></div>
+            <label>Commit message<textarea id="exp-commit-message" rows="3" maxlength="4000"></textarea></label>
+            <button id="exp-commit-confirm" class="btn primary" type="button" disabled>Commit saved revision</button>
+          </section>
         </div>
         <section id="exp-comparison" class="exp-workspace-card" hidden>
           <h3>Revision backtest</h3>
@@ -174,5 +182,5 @@
 <script>window.TB_PAGE = "experiments";</script>
 <script src="/static/vendor/lightweight-charts.standalone.production.js"></script>
 <script src="/static/tv_chart.js?v=27"></script>
-<script src="/static/experiments.js?v=12"></script>
+<script src="/static/experiments.js?v=13"></script>
 {% endblock %}

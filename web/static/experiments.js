@@ -9,6 +9,7 @@
     workspace: null, workspaceEpoch: 0, workspaceBusy: false, workspaceError: null, workspaceOpened: false,
     coding: {jobs: [], account: null, busy: false, check: null}, codingPrompts: new Map(),
     comparison: {busy: false, data: null, error: null, pendingKey: null},
+    gitCapability: null, commit: {busy: false, preview: null, error: null},
     imports: [], importSelected: null, importDetail: null, importEpoch: 0, importBusy: false, importing: false};
   const label = value => String(value || "").replaceAll("-", " ");
   const clock = () => typeof window.__experimentClock === "function" ? window.__experimentClock() : new Date();
@@ -369,6 +370,7 @@
     $("exp-workspace-backtest").disabled = !editable || state.submitting || Boolean(state.batch && !terminal(state.batch.state))
       || workspace.draft.format === "notes-only" || ["invalid", "ineligible"].includes(workspace.draft.validation?.status);
     renderComparison();
+    renderCommit();
     if (!workspace) return;
     const draft = workspace.draft;
     const checkpoint = workspace.checkpoints.find(item => item.revision_id === workspace.baseline_id);
@@ -394,6 +396,57 @@
     });
     $("exp-workspace-diff").replaceChildren(...(changes.length ? changes : [node("p", "No changes from the parent.", "muted")]));
     renderCoding();
+  }
+  function renderCommit() {
+    const commit = state.commit, workspace = state.workspace, capability = state.gitCapability;
+    const preview = commit.preview?.revision_id === workspace?.baseline_id ? commit.preview : null;
+    const sha = preview?.sha || workspace?.commit_sha;
+    const ready = canEditWorkspace() && capability?.available && workspace?.commit_available && !commit.busy && !sha;
+    $("exp-commit-preview").disabled = !ready;
+    $("exp-commit-review").hidden = !preview || Boolean(sha);
+    $("exp-commit-confirm").disabled = !ready || !preview;
+    $("exp-commit-confirm").textContent = preview?.state === "recovery" ? "Resume commit" : "Commit saved revision";
+    $("exp-commit-status").textContent = commit.error || (sha ? `Committed ${sha}` : commit.busy ? "Checking the Git export…" :
+      !capability?.available ? capability?.message || "" : !workspace?.commit_available ? "Save a validated revision with a completed backtest to enable commit." : "");
+    if (!preview || sha) return;
+    const coverage = Object.entries(preview.backtest.coverage || {}).map(([key, value]) => `${label(key.replaceAll("_", "-"))} ${value}`).join(" · ");
+    $("exp-commit-provenance").textContent = `Branch ${preview.branch} · Revision ${preview.revision_id} · Run ${preview.backtest.batch_id} · Closed trades ${preview.backtest.closed_trades}${coverage ? ` · ${coverage}` : ""}`;
+    $("exp-commit-diff").replaceChildren(...Object.entries(preview.diff).map(([file, patch]) => {
+      const block = node("div"); block.append(node("strong", file), node("pre", patch)); return block;
+    }));
+    const message = $("exp-commit-message");
+    if (message.dataset.token !== preview.preview_token) {
+      message.dataset.token = preview.preview_token;
+      message.value = preview.message;
+    }
+    message.disabled = preview.state === "recovery" || !ready;
+  }
+  async function loadGitCapability() {
+    if (state.gitCapability) return;
+    try { state.gitCapability = await api("/api/experiments/commit-capability"); }
+    catch (error) { state.gitCapability = {available:false, message:error.message || String(error)}; }
+    renderCommit();
+  }
+  async function commitAction(confirm = false) {
+    if ($(confirm ? "exp-commit-confirm" : "exp-commit-preview").disabled) return;
+    const commit = state.commit, revision = state.workspace.baseline_id;
+    const root = `${workspacePath()}/revisions/${encodeURIComponent(revision)}`;
+    commit.busy = true; commit.error = null; renderCommit();
+    try {
+      if (confirm) {
+        const preview = commit.preview;
+        const body = {preview_token:preview.preview_token, run_id:preview.backtest.batch_id, message:$("exp-commit-message").value};
+        const result = await api(root + "/commit", {method:"POST",body:JSON.stringify(body)});
+        if (state.commit === commit) commit.preview = {...preview, ...result};
+      } else {
+        const preview = await api(root + "/commit-preview");
+        if (state.commit === commit) commit.preview = preview;
+      }
+    } catch (error) {
+      if (state.commit === commit) commit.error = error.message || String(error);
+    } finally {
+      if (state.commit === commit) { commit.busy = false; renderCommit(); }
+    }
   }
   function comparisonTarget() {
     return state.detail?.source.revision && state.batch ? state.batch.id : state.workspace?.latest_run?.batch_id;
@@ -602,6 +655,7 @@
     }
     if (loadCoding && state.workspaceEpoch === epoch) await refreshCoding();
     if (state.workspaceEpoch === epoch) await refreshComparison();
+    if (state.workspaceEpoch === epoch) await loadGitCapability();
   }
   function workspaceAction(action) {
     if (!canEditWorkspace()) return;
@@ -641,6 +695,7 @@
     state.workspace = null; state.workspaceBusy = false; state.workspaceError = null; state.workspaceOpened = false;
     state.coding = {jobs: [], account: null, busy: false, check: null};
     state.comparison = {busy:false, data:null, error:null, pendingKey:null};
+    state.commit = {busy:false, preview:null, error:null};
     $("exp-coding-prompt").value = state.codingPrompts.get(id) || "";
     $("exp-coding-connection").textContent = "";
     $("exp-coding-spend").textContent = "";
@@ -922,6 +977,8 @@
   $("exp-comparison-start").addEventListener("click", () => {
     if (!$("exp-comparison-start").disabled) return refreshComparison(true);
   });
+  $("exp-commit-preview").addEventListener("click", () => commitAction());
+  $("exp-commit-confirm").addEventListener("click", () => commitAction(true));
   $("exp-workspace-backtest").addEventListener("click", () => {
     if (!canEditWorkspace() || $("exp-workspace-backtest").disabled) return;
     const draft = state.workspace.draft;
