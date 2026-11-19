@@ -232,6 +232,14 @@ plan revisions. Rebuilding a changed source bundle blocks that adapter until
 its implementation, tests and pins are reviewed together; it cannot silently
 reinterpret an existing strategy.
 
+## Strategy coding connection
+
+Set `OPENAI_API_KEY` in the server environment or enter it under **Settings → Experiment adjustments**. Use a project key with access to `gpt-6.2-sol`. The **Check OpenAI connection** action checks model access with that key. The existing video analysis settings control URL imports separately.
+
+The coding provider sends one Responses API request per attempt. `EXPERIMENTS_CODING_TIMEOUT_SECONDS` controls its timeout. Standard short-context rates default to the published input, cached input, 30-minute cache write and output rates. Adjust the four rate fields in Settings if pricing changes. Each request keeps the rates used for its estimate. [GPT-6.2 Sol pricing](https://developers.openai.com/api/docs/models/gpt-6.2-sol)
+
+Record a manual USD credit snapshot after checking OpenAI billing. The app deducts subsequent recorded spend for the current credential and shows the snapshot date. A newly configured key needs its own snapshot. Other applications, credit expiration, account adjustments and requests with unknown usage can change the actual prepaid balance. The app displays **Balance unavailable** until a manual snapshot is recorded. [OpenAI billing](https://platform.openai.com/settings/organization/billing/overview)
+
 ## Adding a source adapter
 
 Resolve that folder's gaps first. Register its reviewed definition and causal

@@ -4,9 +4,11 @@ from __future__ import annotations
 import json
 from unittest.mock import patch
 
+import httpx
 import pytest
 from fastapi.testclient import TestClient
 
+from ai.providers.experiment_coding import MODEL, CodingProvider, CodingRates
 from core.experiments.catalog import catalog
 from core.experiments.contracts import BatchRequest, ExpectedParent, RevisionBundle, RevisionMessageInput
 from core.experiments.service import ExperimentService
@@ -121,6 +123,33 @@ def test_workspace_actions_are_authenticated_and_source_scoped(app_client):
     assert client.get(root).json()["draft_id"] == restored["draft_id"]
     discarded = client.post(f"{root}/discard", json={"revision_id": restored["draft_id"]}).json()
     assert discarded["draft_id"] == saved["draft_id"]
+
+
+def test_coding_account_is_authenticated_and_manual_balance_is_labeled(app_client):
+    client, app, _ = app_client
+    anonymous = TestClient(app)
+    root = "/api/experiments/coding"
+    assert anonymous.get(root).status_code == 401
+    assert anonymous.post(f"{root}/check").status_code == 401
+    assert anonymous.post(f"{root}/credit-snapshot", json={"amount_usd": 4}).status_code == 401
+    calls = []
+
+    def handle(request):
+        calls.append(request)
+        return httpx.Response(200, json={"id": MODEL})
+
+    api_key = "mock-private-key-9876"
+    provider = CodingProvider(api_key, 5, CodingRates(), transport=httpx.MockTransport(handle))
+    with patch("ai.providers.experiment_coding.CodingProvider.configured", return_value=provider):
+        overview = client.get(root)
+        assert overview.json()["balance"]["state"] == "unavailable"
+        assert overview.json()["masked_key"].endswith("9876") and api_key not in overview.text
+        assert calls == []
+        assert client.post(f"{root}/check").json()["state"] == "connected"
+        assert len(calls) == 1
+        snapshot = client.post(f"{root}/credit-snapshot", json={"amount_usd": 4}).json()["balance"]
+        assert snapshot["source"] == "manual" and snapshot["recorded_at"] and snapshot["estimated_usd"] == 4
+        assert len(calls) == 1
 
 
 def test_folder_drilldown_pagination_export_and_frozen_chart(app_client):

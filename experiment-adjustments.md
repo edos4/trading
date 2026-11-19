@@ -270,11 +270,11 @@ Implement in the order below. Each numbered step is a place to pause. Mark an im
 
 | Field | Current value |
 | --- | --- |
-| Last verified step | Verify 5. Frozen requests retained exact source and parent bytes for 406, an imported rule source and a blocked source. Tests checked branches, omissions, failed diagnostics and explicitly requested run summaries. |
-| Next step | 6a — connect the server-side OpenAI coding key and submit the frozen context through the Responses API. |
-| Work to resume | Branch `kronos-3`. Phases 1–4 are `f072c97`, `af7c07c`, `21d39b2` and `ba6b567`. Phase 5 is in the commit containing this handoff, `experiment-adjustments: freeze coding request context`. Use `freeze_context` and `ExperimentStore.coding_input`. |
-| Verification evidence | Phase 1 through Phase 5 commands and results are recorded below. |
-| Target-host checks | Isolated fixture attempted locally and blocked by unavailable writable delegated cgroup v2. Rerun on the configured target host. Coding model access (phase 6) and writable Git checkout and identity (phase 10) are pending. |
+| Last verified step | Verify 6. Mock Responses requests carried the frozen input and produced one attempt per event. Tested masking, credit exhaustion, cached usage, partial totals and dated manual balances. |
+| Next step | 7a — add source-scoped coding jobs with leases, cancellation, explicit retry and atomic candidate publication. |
+| Work to resume | Branch `kronos-3`. Phases 1–5 are `f072c97`, `af7c07c`, `21d39b2`, `ba6b567` and `47a3ab8`. Phase 6 is in the commit containing this handoff, `experiment-adjustments: connect coding provider and account for usage`. Reuse `CodingUsage.generate`, the frozen context and `ExperimentStore.publish_candidate`. |
+| Verification evidence | Phase 1 through Phase 6 commands and results are recorded below. |
+| Target-host checks | Isolated fixture blocked locally by unavailable writable delegated cgroup v2. Live coding model check pending because `OPENAI_API_KEY` is missing locally. Check writable Git checkout and identity in Phase 10. |
 
 At a pause, update this table with the last verified step, the next concrete action, the branch and commit or uncommitted files, and the exact test command and result. Record any partial work, failing check or unavailable host capability. On resume, inspect the working tree and the named files, rerun the last relevant check, then continue from the first unfinished step. A target-host check can stay pending while work on other capabilities proceeds. Use temporary stores, synthetic bars, mock provider responses and a disposable Git repository for local checks.
 
@@ -324,9 +324,13 @@ At a pause, update this table with the last verified step, the next concrete act
 
 ### Phase 6 — Connect the provider and account for each request
 
-- [ ] **6a.** Add the coding key to `config.py` and to `SECRET_FIELDS`, `GROUPS` and `INFO` in `web/settings_store.py`. Add a dedicated Responses API provider under `ai/providers/` using `httpx`, the configured timeout and the model in section 3. Send the phase 5 input once and validate the structured file response against the allowlist.
-- [ ] **6b.** Add the connection check, error mapping and usage records from section 4. Persist request ID, model, outcome, token counts and rates used. Aggregate request, folder and app estimates. Implement dated manual credit snapshots, partial totals and the billing link.
-- [ ] **Verify 6.** Capture the serialized request for each phase 5 fixture with `httpx.MockTransport`. Assert the selected files and instruction reach the HTTP body. Check one HTTP call on an ambiguous timeout, zero calls for invalid context, masked settings, malformed output, rate limit, exhausted credit, cached usage and unknown usage. Run `.venv/bin/pytest -q web/test_settings_api.py core/test_experiment_imports.py` plus the coding-provider tests. Record the deliberate live connection check when the operator account is configured.
+- [x] **6a.** Add the coding key to `config.py` and to `SECRET_FIELDS`, `GROUPS` and `INFO` in `web/settings_store.py`. Add a dedicated Responses API provider under `ai/providers/` using `httpx`, the configured timeout and the model in section 3. Send the phase 5 input once and validate the structured file response against the allowlist.
+- [x] **6b.** Add the connection check, error mapping and usage records from section 4. Persist request ID, model, outcome, token counts and rates used. Aggregate request, folder and app estimates. Implement dated manual credit snapshots, partial totals and the billing link.
+- [x] **Verify 6.** Capture the serialized request for each phase 5 fixture with `httpx.MockTransport`. Assert the selected files and instruction reach the HTTP body. Check one HTTP call on an ambiguous timeout, zero calls for invalid context, masked settings, malformed output, rate limit, exhausted credit, cached usage and unknown usage. Run `.venv/bin/pytest -q web/test_settings_api.py core/test_experiment_imports.py` plus the coding-provider tests. Record the deliberate live connection check when the operator account is configured.
+
+- `.venv/bin/pytest -q core/test_experiment_coding_provider.py core/test_experiment_coding_context.py core/test_experiment_imports.py` reported 54 passed.
+- `timeout 60s .venv/bin/pytest -q web/test_settings_api.py web/test_experiments_api.py` reported 25 passed with local socket access. `node web/test_experiments.cjs` and `git diff --check` passed.
+- Local configuration reported `missing_key`. The deliberate connection route used MockTransport. Live access to `gpt-6.2-sol` still needs the operator account. [OpenAI model and rates](https://developers.openai.com/api/docs/models/gpt-6.2-sol)
 
 ### Phase 7 — Generate a recoverable draft from the web page
 

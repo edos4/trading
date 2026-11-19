@@ -27,6 +27,7 @@ class WebSettingsApiTests(unittest.TestCase):
             "TV_EXCHANGE=NASDAQ\n"
             "SCAN_INTERVAL_SECONDS=3600\n"
             "ALPACA_API_KEY=super-secret-key\n"
+            "OPENAI_API_KEY=mock-openai-private-value\n"
             "WEB_UI_USERNAME=admin\n"
             "WEB_UI_PASSWORD=correct-horse\n"
             "WEB_UI_SECRET_KEY=test-secret-key\n",
@@ -39,6 +40,7 @@ class WebSettingsApiTests(unittest.TestCase):
             tv_exchange="NASDAQ",
             scan_interval_seconds=3600,
             alpaca_api_key="super-secret-key",
+            openai_api_key="mock-openai-private-value",
             web_ui_username="admin",
             web_ui_password="correct-horse",
             web_ui_secret_key="test-secret-key",
@@ -109,6 +111,7 @@ class WebSettingsApiTests(unittest.TestCase):
         self.assertEqual(response.status_code, 200)
         data = response.json()
         self.assertNotIn("super-secret-key", response.text)
+        self.assertNotIn("mock-openai-private-value", response.text)
 
         fields = {
             field["name"]: field
@@ -119,6 +122,9 @@ class WebSettingsApiTests(unittest.TestCase):
         self.assertEqual(fields["alpaca_api_key"]["kind"], "secret")
         self.assertTrue(fields["alpaca_api_key"]["configured"])
         self.assertEqual(fields["alpaca_api_key"]["value"], "")
+        self.assertEqual(fields["openai_api_key"]["kind"], "secret")
+        self.assertTrue(fields["openai_api_key"]["configured"])
+        self.assertEqual(fields["openai_api_key"]["value"], "")
         self.assertEqual(fields["scan_interval_seconds"]["value"], 3600)
         self.assertEqual(fields["trading_mode"]["options"], ["paper", "live"])
 
