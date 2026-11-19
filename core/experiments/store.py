@@ -346,6 +346,11 @@ class ExperimentStore:
             checkpoint = self._revision(con, workspace.source_id, checkpoint_id)
             draft = self._insert_revision(con, checkpoint.source_id, checkpoint.revision_id,
                                           checkpoint.bundle, checkpoint.pins)
+            validation = con.execute("""SELECT report FROM experiment_strategy_validation
+                WHERE source_id=? AND revision_id=?""", (workspace.source_id, checkpoint_id)).fetchone()
+            if validation:
+                report = {**unpacked(validation["report"]), "revision_id": draft.revision_id}
+                self._save_strategy_validation(con, report)
             con.execute("UPDATE experiment_workspaces SET draft_id=? WHERE source_id=?",
                         (draft.revision_id, workspace.source_id))
             return draft

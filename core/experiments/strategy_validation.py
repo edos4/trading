@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import ast
+import hashlib
 import math
 from datetime import date, timedelta
 from pathlib import Path
@@ -10,7 +11,7 @@ from typing import Annotated, Literal, Sequence
 import numpy as np
 from pydantic import BaseModel, ConfigDict, Field, ValidationError
 
-from core.experiments.adapters import Variant
+from core.experiments.adapters import FITNESS, Variant
 from core.experiments.contracts import ExperimentRevision, RevisionId, Sha256, SourceId
 from core.experiments.python_evaluator import ALLOWED_IMPORTS
 from core.experiments.rules import RuleSpecification, VERSION as RULES_VERSION
@@ -19,6 +20,10 @@ from core.pattern_edit_worker import Cancelled, CandidateRunner, SandboxUnavaila
 
 
 PYTHON_VERSION = "daily-python-v1"
+FIXED_PYTHON_POLICY = "daily-python-fixed-v1"
+RESEARCH_POLICY = "research-hold20-v3"
+SPY_POLICY = "spy-breakout-v3"
+EMA_POLICY = "ema-panels-v3"
 DAILY_BAR_FIELDS = ("date", "open", "high", "low", "close", "volume")
 MAX_WARMUP = 5000
 MAX_VARIANTS = 8
@@ -95,7 +100,7 @@ def parse_rules(source: bytes) -> RuleSpecification:
     return RuleSpecification.model_validate_json(source)
 
 
-def _checked_signals(raw: object, bar_count: int, allowed_sides: frozenset[int]) -> list[_Signals]:
+def _checked_signals(raw: object, bar_count: int, allowed_sides: frozenset[int], allow_exits: bool) -> list[_Signals]:
     if not isinstance(raw, list) or not 1 <= len(raw) <= MAX_VARIANTS:
         raise ValueError(f"Strategy must return between 1 and {MAX_VARIANTS} variants")
     result = [_Signals.model_validate(value) for value in raw]
@@ -107,25 +112,27 @@ def _checked_signals(raw: object, bar_count: int, allowed_sides: frozenset[int])
             raise ValueError("Variant entries, exits and evidence must match the daily bar count")
         if set(variant.entry) - {0} - allowed_sides:
             raise ValueError("Variant entry side is outside the approved execution scope")
+        if not allow_exits and any(variant.exit):
+            raise ValueError("This policy requires the trusted timed exit. Return false for every strategy exit.")
     return result
 
 
 def _run_python(source: bytes, datasets: Sequence[list[dict]], runner: CandidateRunner,
-                allowed_sides: frozenset[int], cancel=None) -> list[list[_Signals]]:
+                allowed_sides: frozenset[int], allow_exits: bool, cancel=None) -> list[list[_Signals]]:
     _check_python_source(source)
     files = {"strategy.py": source, _EVALUATOR_FILE: Path(__file__).with_name("python_evaluator.py").read_bytes()}
     replies = []
     for rows in datasets:
         request = {"bars": [{key: row[key] for key in DAILY_BAR_FIELDS} for row in rows]}
         raw = runner.run(files, request, cancel, evaluator="experiment")
-        replies.append(_checked_signals(raw, len(rows), allowed_sides))
+        replies.append(_checked_signals(raw, len(rows), allowed_sides, allow_exits))
     return replies
 
 
 def python_variants(source: bytes, rows: list[dict], *, runner: CandidateRunner | None = None,
-                    allowed_sides: frozenset[int] = _SHORT_LONG, cancel=None) -> list[Variant]:
+                    allowed_sides: frozenset[int] = _SHORT_LONG, allow_exits: bool = True, cancel=None) -> list[Variant]:
     """Translate checked arrays only. Callers attach server-owned policies."""
-    signals, = _run_python(source, [rows], runner or CandidateRunner(), allowed_sides, cancel)
+    signals, = _run_python(source, [rows], runner or CandidateRunner(), allowed_sides, allow_exits, cancel)
     return [Variant(v.name, v.warmup, np.array(v.entry, dtype=int), np.array(v.exit, dtype=bool),
                     v.evidence.__getitem__, kind="trades") for v in signals]
 
@@ -162,7 +169,7 @@ def validate_strategy(revision: ExperimentRevision, rows: list[dict], *, split: 
             changed = [{**row, **{key: row[key] * 1.5 for key in DAILY_BAR_FIELDS if key != "date"}}
                        for row in rows[split:]]
             prefix, full, perturbed = _run_python(bundle.strategy_py, [rows[:split], rows, rows[:split] + changed],
-                                                  runner or CandidateRunner(), allowed_sides, cancel)
+                                                  runner or CandidateRunner(), allowed_sides, policy != RESEARCH_POLICY, cancel)
             _check_prefix(full, prefix, split)
             _check_prefix(full, perturbed, split)
     except SandboxUnavailable as exc:
@@ -186,3 +193,27 @@ def validation_tape() -> list[dict]:
         rows.append({"date": (start + timedelta(days=i)).isoformat(), "open": close + (.25 if i % 2 else -.25),
                      "high": close + .8, "low": close - .8, "close": close, "volume": 10000 + i % 31})
     return rows
+
+
+def revision_scope(source: dict, revision: ExperimentRevision) -> tuple[str | None, frozenset[int], str | None]:
+    pins = revision.pins
+    policy = pins.execution_policy
+    blocker = None
+    for document, expected in (("writeup", pins.writeup_sha256), ("plan", pins.plan_sha256)):
+        body = source.get(document)
+        if not isinstance(body, str) or expected != source.get(f"{document}_sha256") or hashlib.sha256(body.encode()).hexdigest() != expected:
+            blocker = "Source documents changed after this revision was pinned."
+    if policy and (source.get("availability") != "ready" or policy != source.get("policy_id")
+                   or pins.adapter_version != source.get("adapter_version")):
+        blocker = "The reviewed runtime policy is no longer available."
+    nontrading = source["number"] in FITNESS or "does not supply a trading experiment" in (source.get("blocker") or "")
+    if nontrading and revision.bundle.format != "notes-only":
+        blocker = "Non-trading folders accept notes only."
+    if revision.bundle.rules_json is not None and policy in {SPY_POLICY, RESEARCH_POLICY}:
+        blocker = "This reviewed replay policy requires strategy.py signal output."
+    if not policy and revision.bundle.format != "notes-only":
+        policy = RULES_VERSION if revision.bundle.rules_json is not None else FIXED_PYTHON_POLICY
+    sides = frozenset({1}) if policy in {SPY_POLICY, EMA_POLICY} else _SHORT_LONG
+    if pins.execution_policy and source.get("requires_borrow"):
+        sides = frozenset({-1})
+    return policy, sides, blocker

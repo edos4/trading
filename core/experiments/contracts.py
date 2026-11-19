@@ -113,6 +113,10 @@ class ExpectedParent(BaseModel):
     revision_id: RevisionId
 
 
+class RevisionReference(ExpectedParent):
+    bundle_hash: Sha256
+
+
 class RevisionMessageInput(BaseModel):
     model_config = ConfigDict(extra="forbid", frozen=True)
 
@@ -140,6 +144,7 @@ class BatchRequest(BaseModel):
     n_symbols: int | None = Field(None, ge=5, le=20000)
     symbols: list[str] = Field(default_factory=list, max_length=20000)
     source_ids: list[str] = Field(default_factory=list, max_length=2000)
+    revision: RevisionReference | None = None
     initial_capital: float = Field(100000, gt=0, le=1e12)
     position_notional: float = Field(10000, gt=0, le=1e10)
     txn_cost_pct: float | None = Field(None, ge=0, lt=0.1)
@@ -168,5 +173,7 @@ class BatchRequest(BaseModel):
         self.symbols = cleaned
         if any(not s or len(s) > 160 for s in self.source_ids):
             raise ValueError("Invalid source selection")
+        if self.revision is not None and self.source_ids != [self.revision.source_id]:
+            raise ValueError("A revision backtest requires exactly one matching selected source")
         self.source_ids = list(dict.fromkeys(self.source_ids))
         return self
