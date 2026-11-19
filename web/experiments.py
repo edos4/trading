@@ -9,7 +9,7 @@ from fastapi import Depends, HTTPException, Query, Request
 from fastapi.responses import FileResponse, HTMLResponse, JSONResponse, StreamingResponse
 from pydantic import BaseModel, ConfigDict, Field, ValidationError
 
-from core.experiments.contracts import BatchRequest
+from core.experiments.contracts import BatchRequest, CheckpointName, ExpectedParent, RevisionId
 from core.experiments.service import get_service
 from core.experiments.store import Conflict
 from core.market import default_market, get_market
@@ -23,6 +23,19 @@ KINDS = {"signals", "trades", "positions", "outcomes", "logs"}
 class URLRequest(BaseModel):
     model_config = ConfigDict(extra="forbid")
     url: str = Field(min_length=8, max_length=2048)
+
+
+class WorkspaceAction(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    revision_id: RevisionId
+
+
+class SaveRevision(WorkspaceAction):
+    name: CheckpointName
+
+
+class RestoreRevision(WorkspaceAction):
+    checkpoint_id: RevisionId
 
 
 def _failure(exc: Exception) -> JSONResponse:
@@ -75,6 +88,52 @@ def register_experiment_routes(app, templates, ctx) -> None:
             media = {".mp4": "video/mp4", ".webm": "video/webm", ".mkv": "video/x-matroska"}
             return FileResponse(path, filename=path.name, media_type=media.get(path.suffix, "application/octet-stream"),
                                 content_disposition_type="inline")
+        except Exception as exc:
+            return _failure(exc)
+
+    @app.get("/api/experiments/sources/{source_id}/workspace")
+    def api_workspace(source_id: str, _user: str = Depends(require_login)):
+        try:
+            return get_service().workspace_detail(source_id)
+        except Exception as exc:
+            return _failure(exc)
+
+    @app.get("/api/experiments/sources/{source_id}/workspace/revisions/{revision_id}")
+    def api_workspace_revision(source_id: str, revision_id: RevisionId, _user: str = Depends(require_login)):
+        try:
+            service = get_service()
+            service.checked_source(source_id)
+            return service.workspace_revision(source_id, revision_id)
+        except Exception as exc:
+            return _failure(exc)
+
+    @app.post("/api/experiments/sources/{source_id}/workspace/save")
+    def api_workspace_save(source_id: str, body: SaveRevision, _user: str = Depends(require_login)):
+        try:
+            service = get_service()
+            service.checked_source(source_id)
+            service.store.save_revision(ExpectedParent(source_id=source_id, revision_id=body.revision_id), body.name)
+            return service.workspace_detail(source_id)
+        except Exception as exc:
+            return _failure(exc)
+
+    @app.post("/api/experiments/sources/{source_id}/workspace/discard")
+    def api_workspace_discard(source_id: str, body: WorkspaceAction, _user: str = Depends(require_login)):
+        try:
+            service = get_service()
+            service.checked_source(source_id)
+            service.store.discard_draft(ExpectedParent(source_id=source_id, revision_id=body.revision_id))
+            return service.workspace_detail(source_id)
+        except Exception as exc:
+            return _failure(exc)
+
+    @app.post("/api/experiments/sources/{source_id}/workspace/restore")
+    def api_workspace_restore(source_id: str, body: RestoreRevision, _user: str = Depends(require_login)):
+        try:
+            service = get_service()
+            service.checked_source(source_id)
+            service.store.restore_revision(ExpectedParent(source_id=source_id, revision_id=body.revision_id), body.checkpoint_id)
+            return service.workspace_detail(source_id)
         except Exception as exc:
             return _failure(exc)
 

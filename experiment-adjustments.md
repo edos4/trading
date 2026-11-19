@@ -270,10 +270,10 @@ Implement in the order below. Each numbered step is a place to pause. Mark an im
 
 | Field | Current value |
 | --- | --- |
-| Last verified step | Verify 3. All 22 reviewed archive seeds match native signals, exits, evidence and warmups on a tape with triggers. Generated and reused URL seeds, notes-only folders and review pin mismatches passed. |
-| Next step | 4a — expose authenticated folder workspace and revision actions, with ownership checks and trusted diffs. |
-| Work to resume | Branch `kronos-3`. Phase 1 is `f072c97`. Phase 2 is `af7c07c`. Phase 3 is in the commit containing this handoff, `experiment-adjustments: seed workspaces from checked sources`. Start with `ExperimentService.open_workspace` and `core/experiments/seeds.py`. |
-| Verification evidence | Phase 1 through Phase 3 commands and results are recorded below. |
+| Last verified step | Verify 4. Workspace actions passed authentication and ownership checks. Switching 406 → 167 ignored the late 406 read. Saved runs showed frozen source pins before opening the current workspace. |
+| Next step | 5a — assemble and persist the exact context and manifest for one coding request. |
+| Work to resume | Branch `kronos-3`. Phases 1–3 are `f072c97`, `af7c07c` and `21d39b2`. Phase 4 is in the commit containing this handoff, `experiment-adjustments: expose folder workspaces`. Reuse `ExperimentService.checked_source`, `ExperimentStore.branch_messages` and the executable contract. |
+| Verification evidence | Phase 1 through Phase 4 commands and results are recorded below. |
 | Target-host checks | Isolated fixture attempted locally and blocked by unavailable writable delegated cgroup v2. Rerun on the configured target host. Coding model access (phase 6) and writable Git checkout and identity (phase 10) are pending. |
 
 At a pause, update this table with the last verified step, the next concrete action, the branch and commit or uncommitted files, and the exact test command and result. Record any partial work, failing check or unavailable host capability. On resume, inspect the working tree and the named files, rerun the last relevant check, then continue from the first unfinished step. A target-host check can stay pending while work on other capabilities proceeds. Use temporary stores, synthetic bars, mock provider responses and a disposable Git repository for local checks.
@@ -308,9 +308,11 @@ At a pause, update this table with the last verified step, the next concrete act
 
 ### Phase 4 — Open, review and restore a folder workspace
 
-- [ ] **4a.** Extend `register_experiment_routes` in `web/experiments.py` with authenticated workspace read, revision detail, save, discard and restore actions under the selected source. Check ownership on every revision lookup and compute the diff against its parent on the server.
-- [ ] **4b.** Add **Adjustments** beside **Source & plan** in `web/templates/experiments.html`. Extend `showTab`, `selectSource` and `renderRunScope` in `web/static/experiments.js`, with styling in `experiments.css`. Show source, parent, notes, conversation and diff. Enable each action as its backend lands.
-- [ ] **Verify 4.** Use seeded candidates to save, discard, restore and reload. Switch 406 → 167 while the first response is pending. Check the selected folder, **All folders** behavior, authentication and rejected cross-folder revision IDs. Run `.venv/bin/pytest -q web/test_experiments_api.py` and `node web/test_experiments.cjs`.
+- [x] **4a.** Extend `register_experiment_routes` in `web/experiments.py` with authenticated workspace read, revision detail, save, discard and restore actions under the selected source. Check ownership on every revision lookup and compute the diff against its parent on the server.
+- [x] **4b.** Add **Adjustments** beside **Source & plan** in `web/templates/experiments.html`. Extend `showTab`, `selectSource` and `renderRunScope` in `web/static/experiments.js`, with styling in `experiments.css`. Show source, parent, notes, conversation and diff. Enable each action as its backend lands.
+- [x] **Verify 4.** Use seeded candidates to save, discard, restore and reload. Switch 406 → 167 while the first response is pending. Check the selected folder, **All folders** behavior, authentication and rejected cross-folder revision IDs. Run `.venv/bin/pytest -q web/test_experiments_api.py` and `node web/test_experiments.cjs`.
+
+- `timeout 60s .venv/bin/pytest -q web/test_experiments_api.py` reported 9 passed with local socket access. `node web/test_experiments.cjs` and `git diff --check` passed.
 
 ### Phase 5 — Freeze the exact context for one coding request
 

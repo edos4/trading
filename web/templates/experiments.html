@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% block title %}Experiments — Trading Bot{% endblock %}
 {% block content %}
-<link rel="stylesheet" href="/static/experiments.css?v=5" />
+<link rel="stylesheet" href="/static/experiments.css?v=6" />
 <section class="exp-heading">
   <div><p class="exp-eyebrow">Historical research</p><h1>Experiments</h1>
     <p class="muted">One batch, a separate result for every source folder.</p></div>
@@ -62,7 +62,7 @@
     <div id="exp-folders" class="exp-folder-list"></div>
   </aside>
   <section class="panel exp-detail" aria-label="Selected folder">
-    <div id="exp-empty" class="exp-empty"><span>↗</span><h2>Open an experiment</h2><p class="muted">Choose a source folder to see its rules, readiness and run results.</p></div>
+    <div id="exp-empty" class="exp-empty"><span>↗</span><h2>Open an experiment</h2><p class="muted">Select a folder to edit its strategy.</p></div>
     <div id="exp-selected" hidden>
       <div class="exp-detail-header"><div><p id="exp-folder-id" class="exp-eyebrow"></p><h2 id="exp-title"></h2></div><div class="exp-detail-actions"><button id="exp-watch" class="btn" type="button" hidden>Watch source</button><span id="exp-folder-state" class="exp-badge"></span></div></div>
       <p id="exp-scope" class="muted"></p><p id="exp-blocker" class="exp-blocker" hidden></p>
@@ -78,6 +78,7 @@
         <button class="tab" data-exp-tab="outcomes" role="tab" aria-controls="exp-table-wrap" aria-selected="false">Event outcomes</button>
         <button class="tab" data-exp-tab="logs" role="tab" aria-controls="exp-table-wrap" aria-selected="false">Logs</button>
         <button class="tab" data-exp-tab="source" role="tab" aria-controls="exp-source-text" aria-selected="false" title="Watch the source video and read the writeup or integration plan">Source & plan</button>
+        <button class="tab" data-exp-tab="adjustments" role="tab" aria-controls="exp-adjustments" aria-selected="false" id="exp-adjustments-tab">Adjustments</button>
       </div>
       <div id="exp-table-wrap" role="tabpanel"><p id="exp-table-note" class="muted small"></p><div class="table-wrap"><table id="exp-table"><thead></thead><tbody></tbody></table></div><button id="exp-more" class="btn" hidden>Load more rows</button></div>
       <section id="exp-performance" role="tabpanel" hidden><p class="muted small">Each variant is a separate comparison. Independent fixed-notional results do not enforce finite portfolio cash.</p><div id="exp-metrics"></div><label>Chart measure<select id="exp-chart-measure"><option value="performance">Performance</option><option value="drawdown">Drawdown (currency)</option><option value="gross_exposure">Gross exposure</option><option value="net_exposure">Net exposure</option></select></label><canvas id="exp-equity" height="260" aria-label="Equity curves for the selected experiment" role="img"></canvas><details><summary>Equity data</summary><pre id="exp-equity-data"></pre></details></section>
@@ -112,6 +113,27 @@
         </div>
         <p id="exp-provenance" class="muted small"></p>
       </section>
+      <section id="exp-adjustments" role="tabpanel" aria-labelledby="exp-adjustments-tab" hidden>
+        <p id="exp-workspace-status" class="muted small" role="status"></p>
+        <p id="exp-workspace-error" class="exp-error" role="alert" hidden></p>
+        <div id="exp-workspace-frozen" class="exp-workspace-card" hidden>
+          <strong>Saved run source</strong><p id="exp-workspace-frozen-pins" class="muted small"></p>
+          <button id="exp-workspace-open" class="btn" type="button">Open current workspace</button>
+        </div>
+        <div id="exp-workspace-review" class="exp-workspace-review" hidden>
+          <p id="exp-workspace-revision" class="muted small"></p>
+          <div id="exp-workspace-conversation" class="exp-workspace-conversation" aria-label="Revision conversation"></div>
+          <div class="exp-workspace-card"><strong>Notes</strong><pre id="exp-workspace-notes"></pre></div>
+          <details class="exp-workspace-card"><summary>Changed files and diff</summary><div id="exp-workspace-diff"></div></details>
+          <div class="toolbar exp-workspace-actions">
+            <label>Revision name<input id="exp-workspace-name" maxlength="120" /></label>
+            <button id="exp-workspace-save" class="btn primary" type="button" disabled>Save revision</button>
+            <button id="exp-workspace-discard" class="btn" type="button" disabled>Discard draft</button>
+            <label>Saved checkpoint<select id="exp-workspace-checkpoint"></select></label>
+            <button id="exp-workspace-restore" class="btn" type="button" disabled>Restore revision</button>
+          </div>
+        </div>
+      </section>
     </div>
   </section>
 </div>
@@ -121,5 +143,5 @@
 <script>window.TB_PAGE = "experiments";</script>
 <script src="/static/vendor/lightweight-charts.standalone.production.js"></script>
 <script src="/static/tv_chart.js?v=27"></script>
-<script src="/static/experiments.js?v=8"></script>
+<script src="/static/experiments.js?v=9"></script>
 {% endblock %}

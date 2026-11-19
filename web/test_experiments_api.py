@@ -8,7 +8,7 @@ import pytest
 from fastapi.testclient import TestClient
 
 from core.experiments.catalog import catalog
-from core.experiments.contracts import BatchRequest
+from core.experiments.contracts import BatchRequest, ExpectedParent, RevisionBundle, RevisionMessageInput
 from core.experiments.service import ExperimentService
 from core.experiments.store import ExperimentStore
 from core.test_experiments import bars
@@ -74,6 +74,53 @@ def test_start_validation_and_unknown_ids(app_client):
     assert client.post("/api/experiments/runs",content="{broken",headers={"content-type":"application/json"}).status_code == 400
     assert client.get("/api/experiments/runs/no-such-run").status_code == 404
     assert client.get("/api/experiments/sources/no-such-source").status_code == 404
+
+
+def test_workspace_actions_are_authenticated_and_source_scoped(app_client):
+    client, app, service = app_client
+    source_id = next(s["id"] for s in catalog() if s["number"] == 406)
+    other = next(s["id"] for s in catalog() if s["number"] == 167)
+    root = f"/api/experiments/sources/{source_id}/workspace"
+    other_root = f"/api/experiments/sources/{other}/workspace"
+    anonymous = TestClient(app)
+    assert anonymous.get(root).status_code == 401
+    assert client.get("/api/experiments/sources/missing/workspace").status_code == 404
+
+    workspace = client.get(root).json()
+    seed = workspace["draft_id"]
+    first = ExpectedParent(source_id=source_id, revision_id=seed)
+    candidate, _ = service.store.publish_candidate(
+        first, RevisionBundle.from_files({"notes.md": b"Changed rules\n"}),
+        messages=[RevisionMessageInput(role="user", content="Change the rules.")],
+    )
+    sibling, _ = service.store.publish_candidate(first, RevisionBundle.from_files({"notes.md": b"Sibling"}),
+                                                messages=[RevisionMessageInput(role="user", content="Sibling only")])
+    body = {"revision_id": candidate.revision_id}
+    for action, payload in (("save", {**body, "name": "First save"}), ("discard", body),
+                            ("restore", {**body, "checkpoint_id": seed})):
+        assert anonymous.post(f"{root}/{action}", json=payload).status_code == 401
+    assert anonymous.get(f"{root}/revisions/{candidate.revision_id}").status_code == 401
+
+    detail = client.get(root).json()["draft"]
+    assert detail["parent_id"] == seed
+    assert detail["files"]["notes.md"] == "Changed rules\n"
+    assert "+Changed rules" in detail["diff"]["notes.md"]
+    assert "+++ /dev/null" in detail["diff"]["strategy.py"]
+    assert [message["content"] for message in detail["messages"]] == ["Change the rules."]
+    assert client.get(f"{root}/revisions/{sibling.revision_id}").json()["revision_id"] == sibling.revision_id
+    other_workspace = client.get(other_root).json()
+    assert client.get(f"{other_root}/revisions/{candidate.revision_id}").status_code == 404
+    assert client.post(f"{root}/restore", json={**body, "checkpoint_id": other_workspace["draft_id"]}).status_code == 404
+    assert client.post(f"{root}/save", json={"revision_id": seed, "name": "Stale"}).status_code == 409
+
+    saved = client.post(f"{root}/save", json={**body, "name": "First save"}).json()
+    assert saved["baseline_id"] == saved["draft_id"] == candidate.revision_id
+    restored = client.post(f"{root}/restore", json={**body, "checkpoint_id": seed}).json()
+    assert restored["draft_id"] != seed and restored["draft"]["parent_id"] == seed
+    assert restored["baseline_id"] == candidate.revision_id and restored["draft"]["messages"] == []
+    assert client.get(root).json()["draft_id"] == restored["draft_id"]
+    discarded = client.post(f"{root}/discard", json={"revision_id": restored["draft_id"]}).json()
+    assert discarded["draft_id"] == saved["draft_id"]
 
 
 def test_folder_drilldown_pagination_export_and_frozen_chart(app_client):

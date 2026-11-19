@@ -7,6 +7,7 @@ import os
 import threading
 from concurrent.futures import FIRST_COMPLETED, ProcessPoolExecutor, wait
 from concurrent.futures.process import BrokenProcessPool
+from difflib import unified_diff
 from importlib.metadata import version
 from urllib.parse import quote
 
@@ -65,6 +66,34 @@ class ExperimentService:
         except KeyError:
             bundle, pins = workspace_seed(source)
             return self.store.initialize_workspace(source_id, bundle, pins)
+
+    def workspace_detail(self, source_id: str) -> dict:
+        workspace = self.open_workspace(source_id)
+        checkpoints = self.store.checkpoints(source_id)
+        return {**workspace.model_dump(), "draft": self.workspace_revision(source_id, workspace.draft_id),
+                "checkpoints": [{"revision_id": revision_id, "name": name}
+                                for revision_id, name in checkpoints.items()]}
+
+    def workspace_revision(self, source_id: str, revision_id: str) -> dict:
+        revision = self.store.revision(source_id, revision_id)
+        files = {name: content.decode() for name, content in revision.bundle.files.items()}
+        before = {}
+        if revision.parent_id:
+            parent = self.store.revision(source_id, revision.parent_id)
+            before = {name: content.decode() for name, content in parent.bundle.files.items()}
+        diff = {}
+        for name in sorted(before.keys() | files.keys()):
+            if before.get(name) == files.get(name):
+                continue
+            lines = unified_diff(before.get(name, "").splitlines(keepends=True),
+                                 files.get(name, "").splitlines(keepends=True),
+                                 fromfile=f"a/{name}" if name in before else "/dev/null",
+                                 tofile=f"b/{name}" if name in files else "/dev/null")
+            diff[name] = "".join(line if line.endswith("\n") else line + "\n\\ No newline at end of file\n"
+                                 for line in lines)
+        return {**revision.model_dump(exclude={"bundle"}), "bundle_hash": revision.bundle_hash,
+                "format": revision.bundle.format, "files": files, "diff": diff,
+                "messages": [item.model_dump() for item in self.store.branch_messages(source_id, revision_id)]}
 
     def source(self, source_id: str) -> dict:
         found = self._source_record(source_id)
