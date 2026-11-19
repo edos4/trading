@@ -31,6 +31,7 @@ _MESSAGES = {
     "rejected": "OpenAI rejected the coding request.",
     "incomplete": "OpenAI stopped before returning a complete strategy change.",
     "malformed": "OpenAI returned an invalid or oversized strategy change.",
+    "credential_in_input": "Remove the OpenAI credential from the coding input before generating.",
 }
 
 
@@ -215,6 +216,8 @@ class CodingProvider:
                 "model": MODEL, "masked_key": self.masked_key}
 
     def generate(self, context: dict, parent: RevisionBundle, *, client_id: str) -> CodingReply:
+        if self._key and any(self._key in context[item] for item in ("input", "instructions")):
+            return CodingReply("credential_in_input", _MESSAGES["credential_in_input"], rates=self.rates)
         payload = {"model": MODEL, "instructions": context["instructions"], "input": context["input"],
                    "max_output_tokens": context["max_output_tokens"], "service_tier": "default", "store": False,
                    "truncation": "disabled", "prompt_cache_options": {"mode": "implicit", "ttl": "30m"},
@@ -230,7 +233,12 @@ class CodingProvider:
             try:
                 parts = [part["text"] for output in body["output"] if output["type"] == "message"
                          for part in output["content"] if part["type"] == "output_text"]
-                change = CodingChange.model_validate_json("".join(parts))
+                text = "".join(parts)
+                if self._key and self._key in text:
+                    raise ValueError("Credential in provider output")
+                change = CodingChange.model_validate_json(text)
+                if self._key and self._key in change.model_dump_json():
+                    raise ValueError("Credential in decoded provider output")
                 return CodingReply("complete", "Strategy change returned", change, change.apply(parent), **options)
             except (ValidationError, ValueError, TypeError, KeyError, UnicodeError, RecursionError):
                 error = "malformed"

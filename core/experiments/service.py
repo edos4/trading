@@ -81,8 +81,12 @@ class ExperimentService:
     def workspace_detail(self, source_id: str) -> dict:
         workspace = self.open_workspace(source_id)
         checkpoints = self.store.checkpoints(source_id)
+        validation = self.store.strategy_validation(source_id, workspace.baseline_id)
+        completed = self.store.completed_revision_runs(source_id, workspace.baseline_id) if validation and validation["status"] == "ready" else []
+        recorded = self.store.revision_commit(source_id, workspace.baseline_id)
         return {**workspace.model_dump(), "draft": self.workspace_revision(source_id, workspace.draft_id),
                 "latest_run": self.store.latest_revision_run(source_id),
+                "commit_available": bool(completed or recorded), "commit_sha": recorded.get("sha") if recorded else None,
                 "checkpoints": [{"revision_id": revision_id, "name": name}
                                 for revision_id, name in checkpoints.items()]}
 

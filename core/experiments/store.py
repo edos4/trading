@@ -138,6 +138,9 @@ class ExperimentStore:
                 CREATE TABLE IF NOT EXISTS experiment_revision_runs (
                     source_id TEXT NOT NULL, revision_id TEXT NOT NULL, batch_id TEXT NOT NULL,
                     PRIMARY KEY(source_id, revision_id, batch_id));
+                CREATE TABLE IF NOT EXISTS experiment_revision_commits (
+                    source_id TEXT NOT NULL, revision_id TEXT NOT NULL, payload BLOB NOT NULL,
+                    PRIMARY KEY(source_id, revision_id));
                 CREATE TABLE IF NOT EXISTS experiment_coding_jobs (
                     id TEXT PRIMARY KEY, source_id TEXT NOT NULL, input_id TEXT NOT NULL,
                     state TEXT NOT NULL, attempt INTEGER NOT NULL, lease_until REAL NOT NULL,
@@ -429,6 +432,27 @@ class ExperimentStore:
                 JOIN batches b ON b.id=r.batch_id LEFT JOIN experiment_comparisons c ON c.baseline_batch=b.id
                 WHERE r.source_id=? AND c.baseline_batch IS NULL ORDER BY b.created DESC LIMIT 1""", (source_id,)).fetchone()
             return dict(row) if row else None
+
+    def completed_revision_runs(self, source_id: str, revision_id: str) -> list[str]:
+        with self.connect() as con:
+            rows = con.execute("""SELECT b.id FROM experiment_revision_runs r JOIN batches b ON b.id=r.batch_id
+                JOIN runs run ON run.batch=b.id AND run.source=r.source_id
+                WHERE r.source_id=? AND r.revision_id=? AND b.cancel=0
+                    AND b.state IN ('completed','completed-with-blockers') AND run.state='completed'
+                ORDER BY b.created DESC""", (source_id, revision_id))
+            return [row["id"] for row in rows]
+
+    def revision_commit(self, source_id: str, revision_id: str) -> dict | None:
+        with self.connect() as con:
+            row = con.execute("SELECT payload FROM experiment_revision_commits WHERE source_id=? AND revision_id=?",
+                              (source_id, revision_id)).fetchone()
+            return unpacked(row["payload"]) if row else None
+
+    def save_revision_commit(self, source_id: str, revision_id: str, record: dict) -> None:
+        with self.connect() as con:
+            con.execute("""INSERT INTO experiment_revision_commits VALUES(?,?,?)
+                ON CONFLICT(source_id,revision_id) DO UPDATE SET payload=excluded.payload""",
+                        (source_id, revision_id, packed(record)))
 
     def batch(self, batch_id: str, *, manifest: bool = False) -> dict:
         with self.connect() as con:
