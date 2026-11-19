@@ -2,6 +2,8 @@
 from __future__ import annotations
 
 import json
+import threading
+import time
 from unittest.mock import patch
 
 import httpx
@@ -14,6 +16,7 @@ from core.experiments.contracts import BatchRequest, ExpectedParent, RevisionBun
 from core.experiments.service import ExperimentService
 from core.experiments.store import ExperimentStore
 from core.test_experiments import bars
+from core.test_experiment_coding_provider import completion
 
 
 @pytest.fixture
@@ -150,6 +153,106 @@ def test_coding_account_is_authenticated_and_manual_balance_is_labeled(app_clien
         snapshot = client.post(f"{root}/credit-snapshot", json={"amount_usd": 4}).json()["balance"]
         assert snapshot["source"] == "manual" and snapshot["recorded_at"] and snapshot["estimated_usd"] == 4
         assert len(calls) == 1
+
+
+def _wait_for_job(client, url, identity, expected):
+    deadline = time.monotonic() + 10
+    while time.monotonic() < deadline:
+        result = client.get(url).json()
+        match = next(job for job in result["jobs"] if job["id"] == identity)
+        if match["state"] == expected:
+            return match
+        time.sleep(.025)
+    pytest.fail(f"Coding job did not become {expected}: {match}")
+
+
+def test_coding_api_reloads_preserves_siblings_and_redoes_frozen_input(app_client):
+    client, _, service = app_client
+    source_id = next(s["id"] for s in catalog() if s["number"] == 406)
+    root = f"/api/experiments/sources/{source_id}/workspace"
+    jobs = root + "/jobs"
+    seed = client.get(root).json()["draft_id"]
+    waiting = threading.Event()
+    release = threading.Event()
+    inputs = []
+
+    def handle(request):
+        payload = json.loads(request.content)
+        inputs.append(payload["input"])
+        if len(inputs) == 1:
+            waiting.set()
+            assert release.wait(8)
+        return httpx.Response(200, json=completion(content=f"Candidate after {len(inputs)} calls"))
+
+    provider = CodingProvider("mock-coding-key", 5, CodingRates(), transport=httpx.MockTransport(handle))
+    with patch("ai.providers.experiment_coding.CodingProvider.configured", return_value=provider):
+        try:
+            first = client.post(jobs, json={"revision_id": seed, "instruction": "First edit"}).json()
+            assert waiting.wait(5)
+            reopened = ExperimentService(ExperimentStore(service.store.root))
+            assert reopened.coding.get(source_id, first["id"])["state"] == "running"
+            second = client.post(jobs, json={"revision_id": seed, "instruction": "Second edit"}).json()
+            second = _wait_for_job(client, jobs, second["id"], "completed")
+            assert second["selected"] == 1
+        finally:
+            release.set()
+        first = _wait_for_job(client, jobs, first["id"], "completed")
+        assert first["selected"] == 0
+        assert client.get(root).json()["draft_id"] == second["candidate_id"]
+        chosen = client.post(root + "/select", json={"revision_id": second["candidate_id"],
+                                                     "candidate_id": first["candidate_id"]}).json()
+        assert chosen["draft"]["messages"][0]["content"] == "First edit"
+        assert chosen["draft_id"] == first["candidate_id"]
+        redone = client.post(f"{jobs}/{first['id']}/redo").json()
+        redone = _wait_for_job(client, jobs, redone["id"], "completed")
+        assert redone["selected"] == 0 and inputs[0] == inputs[2] and inputs[0] != inputs[1]
+        assert len(inputs) == 3
+
+
+def test_coding_api_fences_expired_and_cancelled_attempts_and_fixes_exact_draft(app_client):
+    client, _, service = app_client
+    source_id = next(s["id"] for s in catalog() if s["number"] == 32)
+    root = f"/api/experiments/sources/{source_id}/workspace"
+    jobs = root + "/jobs"
+    seed = client.get(root).json()["draft_id"]
+    started = [threading.Event(), threading.Event()]
+    release = [threading.Event(), threading.Event()]
+    inputs = []
+
+    def handle(request):
+        index = len(inputs)
+        inputs.append(json.loads(request.content)["input"])
+        if index < len(started):
+            started[index].set()
+            assert release[index].wait(8)
+        if index == 2:
+            return httpx.Response(200, json=completion(path="rules.json", content="{"))
+        return httpx.Response(200, json=completion())
+
+    provider = CodingProvider("mock-coding-key", 5, CodingRates(), transport=httpx.MockTransport(handle))
+    with patch("ai.providers.experiment_coding.CodingProvider.configured", return_value=provider):
+        try:
+            job = client.post(jobs, json={"revision_id": seed, "instruction": "Define a daily proxy"}).json()
+            assert started[0].wait(5)
+            with service.store.connect() as con:
+                con.execute("UPDATE experiment_coding_jobs SET lease_until=0 WHERE id=?", (job["id"],))
+            _wait_for_job(client, jobs, job["id"], "interrupted")
+            assert client.post(f"{jobs}/{job['id']}/retry").json()["attempt"] == 2
+            assert started[1].wait(5)
+            assert client.post(f"{jobs}/{job['id']}/cancel").json()["state"] == "cancelled"
+            assert client.get(root).json()["draft_id"] == seed
+            assert client.post(f"{jobs}/{job['id']}/retry").json()["attempt"] == 3
+            done = _wait_for_job(client, jobs, job["id"], "completed")
+        finally:
+            for event in release:
+                event.set()
+        invalid = client.get(root).json()["draft"]
+        assert invalid["revision_id"] == done["candidate_id"] and invalid["validation"]["status"] == "invalid"
+        assert inputs[0] == inputs[1] == inputs[2]
+        fixed = client.post(jobs, json={"revision_id": done["candidate_id"], "instruction": "Repair the JSON", "fix": True}).json()
+        _wait_for_job(client, jobs, fixed["id"], "completed")
+        assert invalid["validation"]["diagnostic"] in inputs[3]
+        assert "Repair the JSON" in inputs[3] and len(inputs) == 4
 
 
 def test_folder_drilldown_pagination_export_and_frozen_chart(app_client):

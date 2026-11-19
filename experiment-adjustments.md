@@ -270,10 +270,10 @@ Implement in the order below. Each numbered step is a place to pause. Mark an im
 
 | Field | Current value |
 | --- | --- |
-| Last verified step | Verify 6. Mock Responses requests carried the frozen input and produced one attempt per event. Tested masking, credit exhaustion, cached usage, partial totals and dated manual balances. |
-| Next step | 7a — add source-scoped coding jobs with leases, cancellation, explicit retry and atomic candidate publication. |
-| Work to resume | Branch `kronos-3`. Phases 1–5 are `f072c97`, `af7c07c`, `21d39b2`, `ba6b567` and `47a3ab8`. Phase 6 is in the commit containing this handoff, `experiment-adjustments: connect coding provider and account for usage`. Reuse `CodingUsage.generate`, the frozen context and `ExperimentStore.publish_candidate`. |
-| Verification evidence | Phase 1 through Phase 6 commands and results are recorded below. |
+| Last verified step | Verify 7. Mock-provider jobs survived reload, accepted explicit retries, fenced cancelled and expired workers, retained competing siblings and reused exact Redo and Fix context. |
+| Next step | 8a — add the immutable revision reference to `BatchRequest` and pin the validated revision in the batch manifest. |
+| Work to resume | Branch `kronos-3`. Phases 1–6 are `f072c97`, `af7c07c`, `21d39b2`, `ba6b567`, `47a3ab8` and `57c0278`. Phase 7 is in the commit containing this handoff, `experiment-adjustments: generate recoverable folder drafts`. Start with `coding_jobs.py` and the stored strategy validation report. |
+| Verification evidence | Phase 1 through Phase 7 commands and results are recorded below. |
 | Target-host checks | Isolated fixture blocked locally by unavailable writable delegated cgroup v2. Live coding model check pending because `OPENAI_API_KEY` is missing locally. Check writable Git checkout and identity in Phase 10. |
 
 At a pause, update this table with the last verified step, the next concrete action, the branch and commit or uncommitted files, and the exact test command and result. Record any partial work, failing check or unavailable host capability. On resume, inspect the working tree and the named files, rerun the last relevant check, then continue from the first unfinished step. A target-host check can stay pending while work on other capabilities proceeds. Use temporary stores, synthetic bars, mock provider responses and a disposable Git repository for local checks.
@@ -334,9 +334,11 @@ At a pause, update this table with the last verified step, the next concrete act
 
 ### Phase 7 — Generate a recoverable draft from the web page
 
-- [ ] **7a.** Add source-scoped coding jobs with attempt numbers, leases, cancellation and explicit retry. In one transaction, record the result, messages and candidate against the frozen request. Apply the phase 1 expected-parent check. Use `source_store.py` and `imports.py` as references for recovery.
-- [ ] **7b.** Wire **Generate change**, polling, candidate selection, **Redo** and **Fix with AI** through `web/experiments.py` and `web/static/experiments.js`. Validate the returned bundle through the phase 2 validator and show its diff, status and spend. Redo uses the original input. Fix uses the selected failed candidate and its diagnostic. A follow-up instruction starts from the selected candidate.
-- [ ] **Verify 7.** Drive the API with a mock provider. Reload during generation, expire a lease, cancel a late response, and generate from two tabs with the same parent. Verify one request per action, preserved siblings, explicit retry and the correct diagnostic on Fix. Check the saved draft and messages after reopening the store. Rerun both phase 4 web suites.
+- [x] **7a.** Add source-scoped coding jobs with attempt numbers, leases, cancellation and explicit retry. In one transaction, record the result, messages and candidate against the frozen request. Apply the phase 1 expected-parent check. Use `source_store.py` and `imports.py` as references for recovery.
+- [x] **7b.** Wire **Generate change**, polling, candidate selection, **Redo** and **Fix with AI** through `web/experiments.py` and `web/static/experiments.js`. Validate the returned bundle through the phase 2 validator and show its diff, status and spend. Redo uses the original input. Fix uses the selected failed candidate and its diagnostic. A follow-up instruction starts from the selected candidate.
+- [x] **Verify 7.** Drive the API with a mock provider. Reload during generation, expire a lease, cancel a late response, and generate from two tabs with the same parent. Verify one request per action, preserved siblings, explicit retry and the correct diagnostic on Fix. Check the saved draft and messages after reopening the store. Rerun both phase 4 web suites.
+
+- `timeout 60s .venv/bin/pytest -q web/test_experiments_api.py core/test_experiment_coding_context.py core/test_experiment_coding_provider.py core/test_experiment_strategy_validation.py` reported 40 passed with local socket access. `node web/test_experiments.cjs` and `git diff --check` passed.
 
 ### Phase 8 — Backtest the exact revision in both execution paths
 
