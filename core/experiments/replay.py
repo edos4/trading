@@ -19,6 +19,9 @@ import pandas as pd
 from core.experiments.adapters import Variant, variants
 from core.experiments.contracts import BatchRequest
 from core.experiments.history import evaluable_session, is_session, shift_session
+from core.experiments.revision_replay import revision_variants
+from core.experiments.strategy_validation import SPY_POLICY
+from core.pattern_edit_worker import Cancelled as WorkerCancelled
 from core.market import get_market, pse_execution_price, round_qty_to_lot
 
 
@@ -87,16 +90,22 @@ def _output(symbol: str, length: int) -> dict:
 
 def replay(number: int, symbol: str, df: pd.DataFrame, request: BatchRequest,
            *, cancel: Callable[[], bool] = lambda: False, tape: DailyTape | None = None,
-           specification: dict | None = None) -> dict:
+           specification: dict | None = None, revision: dict | None = None,
+           effective_session: date | None = None) -> dict:
     if request.holdout_start:
         # Independent flat starts. Training decisions, exits and outcome labels all
         # see only the prefix. Holdout indicators may warm on the earlier history.
         training = request.model_copy(update={"end_date":request.holdout_start-timedelta(days=1), "holdout_start":None})
         test = request.model_copy(update={"start_date":request.holdout_start, "holdout_start":None})
-        result = replay(number, symbol, df, training, cancel=cancel, specification=specification)
-        result["holdout"] = replay(number, symbol, df, test, cancel=cancel, tape=tape, specification=specification)
+        training_session = (evaluable_session(request.market, training.end_date, closed_through=effective_session)
+                            if effective_session else None)
+        result = replay(number, symbol, df, training, cancel=cancel, specification=specification,
+                        revision=revision, effective_session=training_session)
+        result["holdout"] = replay(number, symbol, df, test, cancel=cancel, tape=tape, specification=specification,
+                                   revision=revision, effective_session=effective_session)
         return result
-    df = df.loc[df.date <= request.end_date.isoformat()].reset_index(drop=True)
+    last = min(request.end_date, effective_session) if effective_session else request.end_date
+    df = df.loc[df.date <= last.isoformat()].reset_index(drop=True)
     output = _output(symbol, len(df))
     if df.empty:
         output["coverage"]["reason"] = "No history"
@@ -112,14 +121,21 @@ def replay(number: int, symbol: str, df: pd.DataFrame, request: BatchRequest,
         output["logs"].append({"symbol":symbol,"date":first,"status":"outside-date-range",
                                "reason":"No completed bars inside the selected dates"})
         return output
-    if number == 40 and symbol != "SPY":
+    spy_control = revision["policy_id"] == SPY_POLICY if revision is not None else number == 40
+    if spy_control and symbol != "SPY":
         output["coverage"]["reason"] = "Source universe is SPY only"
         return output
     # The history adapter already trims to end_date; keep replay safe for
     # direct callers and future bar-loader implementations as well.
     df = df.iloc[:in_range[-1] + 1].copy()
-    tape = tape or DailyTape.prepare(df, request.market)
-    if specification is not None:
+    if tape is None or len(tape.dates) != len(df):
+        tape = DailyTape.prepare(df, request.market)
+    if revision is not None:
+        try:
+            panels = revision_variants(revision, df, cancel)
+        except WorkerCancelled as exc:
+            raise Cancelled() from exc
+    elif specification is not None:
         from core.experiments.rules import variants as generated_variants
         panels = generated_variants(specification, df)
     else:
@@ -134,11 +150,11 @@ def replay(number: int, symbol: str, df: pd.DataFrame, request: BatchRequest,
             output["logs"].append({"symbol":symbol,"variant":variant.name,"date":first,
                                    "status":"not-ready","reason":f"Requires {variant.warmup + 1} completed bars including warm-up; available {len(df)}"})
             continue
-        _variant(symbol, df, request, variant, output, cancel, tape)
-        if variant.policy.get("research_execution") or number == 40:
+        _variant(symbol, df, request, variant, output, cancel, tape, effective_session=effective_session)
+        if variant.policy.get("research_execution") or spy_control:
             benchmark = output.setdefault("control", _output(symbol, len(df)))
             entries = np.zeros(len(df), dtype=int)
-            if number == 40:
+            if spy_control:
                 entries[max(common_warmup,in_range[0])] = 1
                 policy = {"cash_account": True, "control": True}
             else:
@@ -153,12 +169,12 @@ def replay(number: int, symbol: str, df: pd.DataFrame, request: BatchRequest,
                 policy = {**variant.policy, "control": True}
             comparator = replace(variant, entry=entries, exit=np.zeros(len(df),dtype=bool),
                                  evidence=lambda i: {}, policy=policy)
-            _variant(symbol, df, request, comparator, benchmark, cancel, tape)
+            _variant(symbol, df, request, comparator, benchmark, cancel, tape, effective_session=effective_session)
     return output
 
 
 def _variant(symbol: str, df: pd.DataFrame, request: BatchRequest, variant: Variant,
-             output: dict, cancel: Callable[[], bool], tape: DailyTape) -> None:
+             output: dict, cancel: Callable[[], bool], tape: DailyTape, *, effective_session: date | None = None) -> None:
     slip, notional = request.slippage_pct, request.position_notional
     atr_sized = bool(variant.policy.get("finite_account"))
     finite = atr_sized or bool(variant.policy.get("cash_account"))
@@ -280,7 +296,7 @@ def _variant(symbol: str, df: pd.DataFrame, request: BatchRequest, variant: Vari
         return change * position["qty"] - position["entry_fee"] - borrow_charge(index)
 
     mark_index = None
-    final_session = evaluable_session(market, request.end_date)
+    final_session = effective_session or evaluable_session(market, request.end_date)
     long_only = get_market(request.market).long_only
     start, end = request.start_date.isoformat(), request.end_date.isoformat()
     for i in range(variant.warmup, len(df)):

@@ -9,6 +9,7 @@ from __future__ import annotations
 import multiprocessing as mp
 import os
 import traceback
+from datetime import date
 
 _BLAS = (
     "OMP_NUM_THREADS",
@@ -25,7 +26,7 @@ if mp.parent_process() is not None:
 _stores: dict[str, object] = {}
 
 
-def prepare_history(loader, symbol: str, market: str, end_date) -> dict:
+def prepare_history(loader, symbol: str, market: str, end_date, *, closed_through: date | None = None) -> dict:
     """Normalize one symbol. ``error`` is set instead of raising."""
     from core.experiments.history import normalize_bars
     from core.experiments.replay import Cancelled
@@ -34,7 +35,7 @@ def prepare_history(loader, symbol: str, market: str, end_date) -> dict:
     try:
         raw = loader(symbol, market, end_date)
         try:
-            rows = normalize_bars(raw, market, end_date, issues=issues)
+            rows = normalize_bars(raw, market, end_date, closed_through=closed_through, issues=issues)
         except Cancelled:
             raise
         except Exception as exc:
@@ -72,6 +73,8 @@ def scan_symbol(job: dict) -> dict:
 
     symbol = job["symbol"]
     request = BatchRequest.model_validate(job["request"])
+    effective_session = date.fromisoformat(job["effective_session"]) if job.get("effective_session") else None
+    closed_through = date.fromisoformat(job["history_closed_through"]) if job.get("history_closed_through") else None
     root = job.get("store_root") or ""
     batch_id = job.get("batch_id") or ""
     loaded_here = bool(job.get("load"))
@@ -86,7 +89,7 @@ def scan_symbol(job: dict) -> dict:
     if loaded_here:
         from core.experiments.history import raw_symbol
 
-        prepared = prepare_history(raw_symbol, symbol, request.market, request.end_date)
+        prepared = prepare_history(raw_symbol, symbol, request.market, request.end_date, closed_through=closed_through)
         outcome["issues"] = prepared["issues"]
         if prepared["error"] is not None:
             exc = prepared["error"]
@@ -129,7 +132,7 @@ def scan_symbol(job: dict) -> dict:
         try:
             result = replay(
                 source["number"], symbol, df, request, tape=tape,
-                specification=source.get("rule_spec"),
+                specification=source.get("rule_spec"), revision=source.get("revision"), effective_session=effective_session,
                 cancel=lambda: _cancelled(root, batch_id),
             )
         except Cancelled:

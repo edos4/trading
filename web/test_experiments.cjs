@@ -44,7 +44,7 @@ const positionRows = [];
 const codingJobs = [];
 const draftIds = new Map();
 const workspace = id => ({source_id:id,draft_id:draftIds.get(id) || `draft-${id}`,baseline_id:`seed-${id}`,
-  checkpoints:[{revision_id:`seed-${id}`,name:'Source seed'}],draft:{revision_id:draftIds.get(id) || `draft-${id}`,parent_id:`seed-${id}`,
+  checkpoints:[{revision_id:`seed-${id}`,name:'Source seed'}],draft:{revision_id:draftIds.get(id) || `draft-${id}`,parent_id:`seed-${id}`,bundle_hash:'frozen-hash',
     files:{'notes.md':`Draft for ${id}`},messages:[{role:'user',content:'<script>strategy</script>'}],diff:{'notes.md':'+Draft'}}});
 async function api(url, options={}) {
   calls.push({url,options});
@@ -278,5 +278,11 @@ vm.runInNewContext(fs.readFileSync(__dirname+'/static/experiments.js','utf8'),co
   const selectedPost=calls.filter(c=>c.url==='/api/experiments/runs' && c.options.method==='POST').at(-1);
   assert.deepEqual(JSON.parse(selectedPost.options.body).source_ids,['url-new']);
   assert.deepEqual(folderIds(),['url-new']);
+  await tabs.find(t=>t.dataset.expTab==='adjustments').events.click(); await flush();
+  await get('exp-workspace-open').events.click();
+  assert.equal(get('exp-workspace-backtest').disabled,false);
+  await get('exp-workspace-backtest').events.click(); await flush();
+  const backtest = calls.filter(c=>c.url==='/api/experiments/runs' && c.options.method==='POST').at(-1);
+  assert.deepEqual(JSON.parse(backtest.options.body).revision,{source_id:'url-new',revision_id:'draft-url-new',bundle_hash:'frozen-hash'});
   console.log('Experiments client: archive, URL generation/retry, selected replay, workspace and stale-response checks passed');
 })().catch(error=>{console.error(error);process.exitCode=1;});

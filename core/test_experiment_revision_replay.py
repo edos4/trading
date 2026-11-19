@@ -1,0 +1,141 @@
+"""Exact revision replay through the service and the spawned scan worker."""
+from __future__ import annotations
+
+import json
+from concurrent.futures import ProcessPoolExecutor
+from pathlib import Path
+from tempfile import TemporaryDirectory
+
+import pytest
+
+from core.experiments.contracts import BatchRequest, ExpectedParent, RevisionBundle, RevisionReference
+from core.experiments.history import frame
+from core.experiments.python_evaluator import evaluate
+from core.experiments.replay import replay
+from core.experiments.service import ExperimentService
+from core.experiments.store import Conflict, ExperimentStore, unpacked
+from core.pattern_edit_worker import CandidateRunner
+from core.test_experiment_imports import specification
+from core.test_experiments import reviewed_tape
+
+
+def _reviewed_worker(self, files, request, cancel=None, *, evaluator):
+    assert evaluator == "experiment"
+    assert files["strategy.py"].startswith(b"# Reviewed signal seed")
+    with TemporaryDirectory() as working:
+        root = Path(working)
+        (root / "strategy.py").write_bytes(files["strategy.py"])
+        (root / "request.json").write_text(json.dumps(request))
+        return evaluate(root)
+
+
+def _install_reviewed_worker():
+    CandidateRunner.run = _reviewed_worker
+
+
+def _reference(service, number):
+    source_id = next(item["id"] for item in service.catalog() if item["number"] == number)
+    workspace = service.open_workspace(source_id)
+    seed = service.store.revision(source_id, workspace.draft_id)
+    return RevisionReference(source_id=source_id, revision_id=seed.revision_id, bundle_hash=seed.bundle_hash)
+
+
+def _request(reference, tape, key, *, holdout=None, **overrides):
+    return BatchRequest.model_validate({"start_date": tape[1100]["date"], "end_date": tape[1540]["date"],
+                                        "holdout_start": holdout, "source_ids": [reference.source_id],
+                                        "symbols": ["SPY", "AAPL"], "short_policy": "assume-borrow",
+                                        "idempotency_key": key, **overrides})
+
+
+def _results(store, run_id):
+    with store.connect() as con:
+        return {row["symbol"]: unpacked(row["payload"]) for row in con.execute(
+            "SELECT symbol,payload FROM results WHERE batch=?", (run_id,))}
+
+
+@pytest.mark.parametrize("number", [406, 40, 431, 120])
+def test_reviewed_revision_matches_native_and_spawned_pool(tmp_path, reviewed_tape, monkeypatch, number):
+    monkeypatch.setattr(CandidateRunner, "run", _reviewed_worker)
+    monkeypatch.setattr(CandidateRunner, "available", lambda self: None)
+    monkeypatch.setattr("core.experiments.service.ProcessPoolExecutor", lambda **kwargs: ProcessPoolExecutor(
+        initializer=_install_reviewed_worker, **kwargs))
+    store = ExperimentStore(tmp_path)
+    service = ExperimentService(store, enumerate_symbols=lambda *_: ["SPY", "AAPL"], loader=lambda *_: reviewed_tape)
+    reference = _reference(service, number)
+    original = service.submit(_request(reference, reviewed_tape, "native"), background=False)
+    revision = service.submit(_request(reference, reviewed_tape, "draft", revision=reference), background=False)
+    assert original["state"] == revision["state"] == "completed"
+    native = _results(store, original["id"])
+    assert native == _results(store, revision["id"])
+    assert any(result["trades"] for result in native.values())
+    if number == 40:
+        assert set(native) == {"SPY"} and native["SPY"]["control"]
+        assert native["SPY"]["variants"]["spy-breakout"]["account_model"] == "finite-cash"
+    service.workers = 2
+    pooled = service.submit(_request(reference, reviewed_tape, "pooled", revision=reference), background=False)
+    assert pooled["progress"]["scan_workers"] == 2 and pooled["state"] == "completed"
+    assert native == _results(store, pooled["id"])
+    assert pooled["progress"]["dataset_sha256"] == revision["progress"]["dataset_sha256"]
+    detail = service.detail(revision["id"], reference.source_id)
+    frozen = detail["source"]["revision"]
+    assert frozen["bundle_hash"] == reference.bundle_hash and frozen["revision_id"] == reference.revision_id
+    assert frozen["files"]["strategy.py"] and frozen["pins"]["writeup_sha256"]
+    assert "revision" not in service.detail(original["id"], reference.source_id)["source"]
+
+
+def test_revision_replay_keeps_training_on_its_prefix(tmp_path, reviewed_tape, monkeypatch):
+    monkeypatch.setattr(CandidateRunner, "run", _reviewed_worker)
+    monkeypatch.setattr(CandidateRunner, "available", lambda self: None)
+    service = ExperimentService(ExperimentStore(tmp_path))
+    reference = _reference(service, 406)
+    request = _request(reference, reviewed_tape, "prefix", holdout=reviewed_tape[1320]["date"], revision=reference)
+    source = service._freeze_revision(service.checked_source(reference.source_id), reference, request)["revision"]
+    original = replay(406, "SPY", frame(reviewed_tape), request, revision=source)
+    changed = [dict(row) for row in reviewed_tape]
+    for row in changed[1320:]:
+        row.update({key: row[key] * 2 for key in ("open", "high", "low", "close")})
+    perturbed = replay(406, "SPY", frame(changed), request, revision=source)
+    assert original.pop("holdout") != perturbed.pop("holdout")
+    assert original == perturbed
+
+
+def test_revision_admission_fences_owner_hash_market_and_borrow(tmp_path, reviewed_tape):
+    service = ExperimentService(ExperimentStore(tmp_path), loader=lambda *_: pytest.fail("Admission touched history"))
+    spy, short, blocked = (_reference(service, number) for number in (40, 431, 32))
+    with pytest.raises(ValueError, match="exactly one matching"):
+        _request(spy, reviewed_tape, "scope", revision=short)
+    for reference in (spy, short):
+        with pytest.raises(ValueError, match="unsupported in the selected market"):
+            service.submit(_request(reference, reviewed_tape, "ph", revision=reference, market="ph"), background=False)
+    with pytest.raises(ValueError, match="assumed-borrow"):
+        service.submit(_request(short, reviewed_tape, "borrow", revision=short, short_policy="exclude"), background=False)
+    with pytest.raises(ValueError, match="exclude every symbol"):
+        service.submit(_request(spy, reviewed_tape, "symbol", revision=spy, symbols=["AAPL"]), background=False)
+    with pytest.raises(Conflict, match="hash changed"):
+        service.submit(_request(spy, reviewed_tape, "hash", revision=spy.model_copy(update={"bundle_hash": "0" * 64})))
+    with pytest.raises(KeyError):
+        service.submit(_request(spy, reviewed_tape, "wrong-owner", revision=spy.model_copy(update={"revision_id": short.revision_id})))
+    with pytest.raises(ValueError, match="notes-only"):
+        service.submit(_request(blocked, reviewed_tape, "notes", revision=blocked))
+
+
+def test_derived_rules_run_without_isolation_and_keep_original_blocker(tmp_path, reviewed_tape):
+    service = ExperimentService(ExperimentStore(tmp_path), enumerate_symbols=lambda *_: ["SPY"], loader=lambda *_: reviewed_tape)
+    seed = _reference(service, 32)
+
+    def publish(notes):
+        parent = ExpectedParent(source_id=seed.source_id, revision_id=seed.revision_id)
+        bundle = RevisionBundle.from_files({"notes.md": notes, "rules.json": json.dumps(specification()).encode()})
+        draft, _ = service.store.publish_candidate(parent, bundle)
+        return RevisionReference(source_id=draft.source_id, revision_id=draft.revision_id, bundle_hash=draft.bundle_hash)
+
+    first = publish(b"Derived daily proxy")
+    batch = service.submit(_request(first, reviewed_tape, "derived", revision=first), background=False)
+    assert batch["state"] == "completed" and batch["runs"][0]["summary"]["trade_count"] > 0
+    assert service.checked_source(seed.source_id)["availability"] == "blocked"
+    assert service.detail(batch["id"], seed.source_id)["source"]["source_availability"] == "blocked"
+    assert service.submit(_request(first, reviewed_tape, "derived", revision=first))["id"] == batch["id"]
+    second = publish(b"A distinct revision")
+    with pytest.raises(Conflict, match="different inputs"):
+        service.submit(_request(second, reviewed_tape, "derived", revision=second))
+    assert service.detail(batch["id"], first.source_id)["source"]["revision"]["revision_id"] == first.revision_id
