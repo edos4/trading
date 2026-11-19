@@ -10,8 +10,16 @@ import shutil
 import subprocess
 import tempfile
 import time
+from typing import Literal
 
 from core.pattern_edit_store import EditError, canonical, uid
+
+
+Evaluator = Literal['pattern', 'experiment']
+_EVALUATORS = {
+    'pattern': 'core/pattern_edit_evaluator.py',
+    'experiment': 'core/experiments/python_evaluator.py',
+}
 
 
 class SandboxUnavailable(EditError):
@@ -77,8 +85,12 @@ class CandidateRunner:
             raise SandboxUnavailable('Configured worker Python is missing')
         return root,python
 
-    def run(self, files, request, cancel=None):
+    def run(self, files, request, cancel=None, *, evaluator: Evaluator = 'pattern'):
+        entry_point = _EVALUATORS[evaluator]
         root,python = self.available()
+        env_root = python.parent.parent
+        if evaluator == 'experiment' and Path(__file__).resolve().parents[1].is_relative_to(env_root.resolve()):
+            raise SandboxUnavailable('Use a dedicated worker Python environment to isolate experiment files')
         group = root / ('pattern-edit-'+uid())
         group.mkdir()
         process = None
@@ -100,7 +112,6 @@ class CandidateRunner:
                 (inputs/'request.json').write_bytes(canonical(request))
                 # A trusted bootstrap joins the cgroup BEFORE it execs bwrap.
                 bootstrap = 'import os,sys; open(sys.argv[1],"w").write(str(os.getpid())); os.execvp(sys.argv[2],sys.argv[2:])'
-                env_root = python.parent.parent
                 args = [str(python),'-I','-c',bootstrap,str(group/'cgroup.procs'),
                         'bwrap','--unshare-all','--die-with-parent','--new-session','--clearenv',
                         '--ro-bind','/usr','/usr','--ro-bind','/lib','/lib','--ro-bind','/lib64','/lib64',
@@ -111,7 +122,7 @@ class CandidateRunner:
                         '--setenv','TV_EXCHANGE','NASDAQ','--setenv','OPENBLAS_NUM_THREADS','1',
                         '--setenv','OMP_NUM_THREADS','1','--seccomp',str(seccomp.fileno()),
                         '/usr/bin/prlimit','--cpu=20','--fsize=16777216','--nofile=128',
-                        str(python),'-B','/input/core/pattern_edit_evaluator.py']
+                        str(python),'-B',f'/input/{entry_point}']
                 with tempfile.TemporaryFile() as output, tempfile.TemporaryFile() as errors:
                     process = subprocess.Popen(args, stdout=output, stderr=errors, pass_fds=(seccomp.fileno(),),
                                                env={'PATH':'/usr/bin:/bin'})
