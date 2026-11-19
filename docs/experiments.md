@@ -240,6 +240,24 @@ The coding provider sends one Responses API request per attempt. `EXPERIMENTS_CO
 
 Record a manual USD credit snapshot after checking OpenAI billing. The app deducts subsequent recorded spend for the current credential and shows the snapshot date. A newly configured key needs its own snapshot. Other applications, credit expiration, account adjustments and requests with unknown usage can change the actual prepaid balance. The app displays **Balance unavailable** until a manual snapshot is recorded. [OpenAI billing](https://platform.openai.com/settings/organization/billing/overview)
 
+### Adjust an experiment
+
+Open a folder and choose **Adjustments**. Set **Run scope** to **Selected experiment**. Describe a change and select **Generate change**. The workspace preserves the selected draft, its parent, and the request after reload. Review the conversation, diff and validation outcome. If another tab advanced the draft, use **Select candidate** to inspect the returned sibling. **Redo** uses the original request inputs. **Fix with AI** sends the diagnostic from the exact selected failed draft. For a timed-out or interrupted job, check the current job state and select **Retry** once if another request is needed. An ambiguous timeout can leave usage unknown.
+
+**Backtest draft** uses the dates, universe and execution settings in the batch form. Each result displays its saved revision and bundle hash. **Replay saved baseline** reuses the candidate run’s normalized inputs and records a separate linked baseline run. A difference is available for a matching variant with comparable data, coverage, accounting and engine versions. Saved-run summaries enter a coding request only when selected explicitly in the prompt controls.
+
+**Save revision** names the current draft and sets the comparison baseline. **Discard draft** returns to the saved baseline. **Restore revision** creates a draft from the chosen checkpoint. Older runs and their links retain their revision IDs.
+
+### Verify Python isolation
+
+The Python evaluator uses the Bubblewrap, `prlimit`, libseccomp and delegated cgroup v2 setup shared with the pattern editor. Configure `PATTERN_EDIT_CGROUP_ROOT` and `PATTERN_EDIT_WORKER_PYTHON` for the web process. Install the application’s NumPy and pandas dependencies in that worker environment. Verify a reviewed Python seed with **Backtest draft** on the configured host before relying on Python drafts there. The data-only rule compiler remains available when isolation is unavailable. [Pattern editor sandbox setup](pattern-editor-operations.md)
+
+### Export a saved revision
+
+Run the web process from a writable checkout on a named local branch, with `git`, `user.name` and `user.email` available to its service account. A copied deployment without Git metadata displays the capability error. A saved revision needs passing validation and a completed, uncancelled run under its exact bundle hash. Zero-trade runs qualify when the replay completed.
+
+Select **Preview commit**, inspect the diff, branch, revision, run and coverage, then confirm the message. The export writes the strategy, notes and provenance manifest under `experiment_strategies/<source-id>/`. Resolve any staged Git changes, in-progress Git operation or conflicting edits at those paths before retrying. If the app loses its response after advancing Git, reopen the preview and choose **Resume commit**. The app checks the recorded commit against the branch and completes only the scoped checkout changes. If Git reports a branch or path conflict, inspect `git status` and `git log` in the previewed checkout before retrying. A successful export displays its SHA and records it on that revision.
+
 ## Adding a source adapter
 
 Resolve that folder's gaps first. Register its reviewed definition and causal

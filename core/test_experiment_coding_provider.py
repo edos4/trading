@@ -151,3 +151,18 @@ def test_manual_credit_snapshot_deducts_subsequent_usage_for_same_credential(tmp
     assert status["balance"]["low"] and not status["balance"]["partial"]
     assert status["app"]["estimated_usd"] == pytest.approx(3 * single)
     assert other.summary()["balance"]["state"] == "unavailable"
+
+
+def test_known_credential_is_rejected_before_freezing_or_dispatch(tmp_path):
+    import config
+
+    service = ExperimentService(ExperimentStore(tmp_path))
+    expected = parent(service, 32)
+    settings = config.settings.model_copy(update={"openai_api_key": KEY})
+    with patch("config.settings", settings):
+        with pytest.raises(ValueError, match="Remove the OpenAI credential"):
+            freeze_context(service, expected, f"Accidentally pasted {KEY}")
+    bundle = service.store.revision(expected.source_id, expected.revision_id).bundle
+    guarded = provider(lambda _: pytest.fail("Should reject before sending the credential"))
+    reply = guarded.generate({"input": KEY, "instructions": "Fixture"}, bundle, client_id="no-dispatch")
+    assert reply.status == "credential_in_input" and KEY not in reply.message

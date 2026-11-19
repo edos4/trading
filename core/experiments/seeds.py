@@ -5,6 +5,7 @@ import ast
 import hashlib
 import inspect
 import json
+import re
 from textwrap import dedent, indent
 
 from core.experiments import adapters, rules
@@ -127,6 +128,18 @@ def _proposed_scope(source: dict) -> str:
                  if line.startswith(marker)), "")
 
 
+def _source_gaps(source: dict) -> str:
+    if gaps := source.get("gaps", "").strip():
+        return gaps
+    # The archived writeups used several headings for the same kind of gap.
+    for section in re.split(r"(?m)^## ", source["writeup"])[1:]:
+        heading, _, text = section.partition("\n")
+        if heading.casefold().startswith(("information required", "missing", "unresolved", "unknown")):
+            if text.strip():
+                return text.strip()
+    return ""
+
+
 def workspace_seed(source: dict) -> tuple[RevisionBundle, SourcePins]:
     """Build a workspace from a checked catalog entry with its full source bodies."""
     files = {}
@@ -149,7 +162,7 @@ def workspace_seed(source: dict) -> tuple[RevisionBundle, SourcePins]:
         blocker = source.get("blocker") if documents_ok else "Published source documents failed their integrity checks."
         sections.append(f"## Catalog blocker\n\n{blocker}")
         if documents_ok and source["number"] not in adapters.FITNESS:
-            if gaps := source.get("gaps", "").strip():
+            if gaps := _source_gaps(source):
                 sections.append(f"## Source gaps and open questions\n\n{gaps}")
             if scope := _proposed_scope(source):
                 sections.append(f"## Proposed evaluation scope from the integration plan\n\n{scope}")

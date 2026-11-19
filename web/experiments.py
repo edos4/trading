@@ -13,7 +13,8 @@ from pydantic import BaseModel, ConfigDict, Field, ValidationError
 from core.experiments.coding_context import MAX_INSTRUCTION_CHARS, RunReference
 from core.experiments.coding_usage import CodingUsage
 from core.experiments.comparisons import comparison_detail, start_comparison
-from core.experiments.contracts import BatchRequest, CheckpointName, ExpectedParent, RevisionId
+from core.experiments.contracts import BatchRequest, CheckpointName, ExpectedParent, RevisionId, Sha256
+from core.experiments.git_export import GitExporter
 from core.experiments.service import get_service
 from core.experiments.store import Conflict
 from core.market import default_market, get_market
@@ -61,6 +62,13 @@ class CompareRequest(BaseModel):
     model_config = ConfigDict(extra="forbid")
     baseline_id: RevisionId
     idempotency_key: str = Field(min_length=1, max_length=100)
+
+
+class CommitRevision(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    preview_token: Sha256
+    run_id: RevisionId
+    message: str = Field(min_length=1, max_length=4000)
 
 
 def _failure(exc: Exception) -> JSONResponse:
@@ -129,6 +137,29 @@ def register_experiment_routes(app, templates, ctx) -> None:
             service = get_service()
             service.checked_source(source_id)
             return service.workspace_revision(source_id, revision_id)
+        except Exception as exc:
+            return _failure(exc)
+
+    @app.get("/api/experiments/commit-capability")
+    def api_commit_capability(_user: str = Depends(require_login)):
+        return GitExporter(get_service()).capability()
+
+    @app.get("/api/experiments/sources/{source_id}/workspace/revisions/{revision_id}/commit-preview")
+    def api_commit_preview(source_id: str, revision_id: RevisionId, _user: str = Depends(require_login)):
+        try:
+            service = get_service()
+            service.checked_source(source_id)
+            return GitExporter(service).preview(source_id, revision_id)
+        except Exception as exc:
+            return _failure(exc)
+
+    @app.post("/api/experiments/sources/{source_id}/workspace/revisions/{revision_id}/commit")
+    def api_commit_revision(source_id: str, revision_id: RevisionId, body: CommitRevision,
+                            _user: str = Depends(require_login)):
+        try:
+            service = get_service()
+            service.checked_source(source_id)
+            return GitExporter(service).commit(source_id, revision_id, body.preview_token, body.run_id, body.message)
         except Exception as exc:
             return _failure(exc)
 

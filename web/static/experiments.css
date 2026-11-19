@@ -37,5 +37,5 @@
 .exp-workspace-card summary{cursor:pointer}
 .exp-workspace-actions{display:flex;align-items:end;flex-wrap:wrap;gap:.65rem}
 .exp-workspace-actions select{max-width:100%}
-#exp-coding-prompt{width:100%;resize:vertical;padding:.8rem;font:inherit;background:#121920;color:var(--text);border:1px solid var(--border);border-radius:6px}
+#exp-coding-prompt,#exp-commit-message{width:100%;resize:vertical;padding:.8rem;font:inherit;background:#121920;color:var(--text);border:1px solid var(--border);border-radius:6px}
 #exp-workspace-validation:empty{display:none}
