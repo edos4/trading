@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import hashlib
+import json
 import math
 import sqlite3
 import time
@@ -11,6 +12,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 import pandas as pd
+import numpy as np
 import pytest
 from zoneinfo import ZoneInfo
 from core.experiments.history import is_session
@@ -25,8 +27,10 @@ from core.experiments.history import (
     HistoryUnavailable, available_symbols, frame, load_symbol, normalize_bars, resolve_universe,
 )
 from core.experiments.replay import Cancelled, replay
+from core.experiments.python_evaluator import evaluate
 from core.experiments.service import ExperimentService
 from core.experiments.store import Conflict, ExperimentStore, packed
+from core.experiments.strategy_validation import python_variants
 
 
 def bars(n: int = 700, *, flat: bool = False) -> list[dict]:
@@ -492,6 +496,82 @@ def test_workspace_upgrades_old_store_and_retains_revision_history(tmp_path):
     assert store.workspace(source_id).baseline_id == selected.revision_id
     assert store.discard_draft(ExpectedParent(source_id=source_id, revision_id=restored.revision_id)) == saved
     assert store.revision(source_id, restored.revision_id) == restored
+
+
+@pytest.fixture(scope="module")
+def reviewed_tape():
+    tape = bars(1900)
+    for i, row in enumerate(tape):
+        jump = (i // 75 % 4) * 6
+        close = 100 + i * 0.01 + 22 * math.sin(i / 88) + 1.5 * math.sin(i / 3) + jump
+        row.update(close=close, open=close + (0.25 if i % 2 else -0.25), high=close + 0.8, low=close - 0.8)
+    return tape
+
+
+@pytest.mark.parametrize("number", sorted(SPECS))
+def test_reviewed_seed_matches_every_native_signal_family(tmp_path, reviewed_tape, number):
+    class ReviewedFixtureRunner:
+        def run(self, files, request, cancel=None, *, evaluator):
+            # The archive seed is constructed exclusively from trusted checked-in code.
+            (tmp_path / "strategy.py").write_bytes(files["strategy.py"])
+            (tmp_path / "request.json").write_text(json.dumps(request))
+            return evaluate(tmp_path)
+
+    source = next(entry for entry in catalog() if entry["number"] == number)
+    service = ExperimentService(ExperimentStore(tmp_path))
+    workspace = service.open_workspace(source["id"])
+    seed = service.store.revision(source["id"], workspace.draft_id)
+    assert seed.pins.execution_policy == source["policy_id"]
+    assert seed.pins.family_id == source["family_id"]
+    assert seed.pins.adapter_version == source["adapter_version"]
+    assert seed.pins.writeup_sha256 == source["writeup_sha256"]
+    assert seed.pins.plan_sha256 == source["plan_sha256"]
+    candidate = python_variants(seed.bundle.strategy_py, reviewed_tape, runner=ReviewedFixtureRunner())
+    native = variants(number, frame(reviewed_tape))
+    assert [panel.name for panel in candidate] == [panel.name for panel in native]
+    for panel, reference in zip(candidate, native):
+        assert panel.warmup == reference.warmup
+        assert np.any(reference.entry[reference.warmup:])
+        np.testing.assert_array_equal(panel.entry, reference.entry)
+        np.testing.assert_array_equal(panel.exit, reference.exit)
+        for i in range(len(reviewed_tape)):
+            reading = {key: None if isinstance(value, float) and not math.isfinite(value) else value
+                       for key, value in reference.evidence(i).items()}
+            assert panel.evidence(i) == reading
+    if number == 406:
+        assert b"'OR'" in seed.bundle.strategy_py
+        assert max(v.warmup for v in candidate) == 501
+
+
+def test_notes_only_seeds_use_catalog_and_never_access_history(tmp_path, monkeypatch):
+    def unexpected_history(*args):
+        pytest.fail("Opening a workspace must not load history")
+
+    service = ExperimentService(ExperimentStore(tmp_path), enumerate_symbols=unexpected_history, loader=unexpected_history)
+    monkeypatch.setattr("core.experiments.service.__file__", str(tmp_path / "core/experiments/service.py"))
+    for number, phrase in ((32, b"IV"), (331, b"Non-trading fitness source")):
+        source = next(entry for entry in catalog() if entry["number"] == number)
+        assert service.checked_source(source["id"])["writeup"]
+        workspace = service.open_workspace(source["id"])
+        seed = service.store.revision(source["id"], workspace.draft_id)
+        assert seed.bundle.format == "notes-only"
+        assert seed.pins.execution_policy is None
+        assert phrase in seed.bundle.notes_md
+        if number == 32:
+            assert b"clearly named partial or proxy study" in seed.bundle.notes_md
+
+
+def test_review_pin_mismatch_creates_no_executable_seed(tmp_path, monkeypatch):
+    archive = sources()
+    source = next(entry for entry in archive if entry["number"] == 406)
+    (tmp_path / "reviewed_sources.json").write_text("{}")
+    monkeypatch.setattr("core.experiments.catalog.sources", lambda: archive)
+    monkeypatch.setattr("core.experiments.catalog.MANIFEST", tmp_path / "sources.json")
+    service = ExperimentService(ExperimentStore(tmp_path))
+    workspace = service.open_workspace(source["id"])
+    seed = service.store.revision(source["id"], workspace.draft_id)
+    assert seed.bundle.format == "notes-only" and b"re-review" in seed.bundle.notes_md
+    assert seed.pins.execution_policy is None
 
 
 def test_evidence_pagination_is_complete_and_batch_isolated(tmp_path):

@@ -15,11 +15,12 @@ from collections import defaultdict
 from pathlib import Path
 from datetime import date, timedelta
 
-from core.experiments.catalog import catalog, sources
-from core.experiments.contracts import BatchRequest
+from core.experiments.catalog import catalog, source_by_id, sources
+from core.experiments.contracts import BatchRequest, ExperimentWorkspace
 from core.experiments.history import frame, is_session, normalize_bars, raw_symbol, resolve_universe
 from core.experiments.replay import Cancelled, DailyTape, replay
 from core.experiments.scan_worker import prepare_history, scan_symbol
+from core.experiments.seeds import workspace_seed
 from core.experiments.store import ExperimentStore
 from core.market import get_market
 from utils.logger import log
@@ -47,8 +48,23 @@ class ExperimentService:
         return catalog(self.imports.jobs.sources())
 
     def _source_record(self, source_id: str) -> dict:
-        from core.experiments.catalog import source_by_id
         return source_by_id(source_id, self.imports.jobs.sources())
+
+    def checked_source(self, source_id: str) -> dict:
+        """Join the complete published documents to their checked runtime entry."""
+        additional = self.imports.jobs.sources()
+        source = source_by_id(source_id, additional)
+        checked = next(entry for entry in catalog(additional) if entry["id"] == source_id)
+        return {**source, **checked}
+
+    def open_workspace(self, source_id: str) -> ExperimentWorkspace:
+        """Open a published folder or persist its initial seed without loading history."""
+        source = self.checked_source(source_id)
+        try:
+            return self.store.workspace(source_id)
+        except KeyError:
+            bundle, pins = workspace_seed(source)
+            return self.store.initialize_workspace(source_id, bundle, pins)
 
     def source(self, source_id: str) -> dict:
         found = self._source_record(source_id)
