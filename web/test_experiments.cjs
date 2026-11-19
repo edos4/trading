@@ -22,7 +22,7 @@ const elements = new Map();
 const get = id => { if(!elements.has(id)) elements.set(id,new Element()); return elements.get(id); };
 get('exp-table').parts = {thead:new Element('thead'), tbody:new Element('tbody')};
 get('exp-data-errors').parts = {pre:new Element('pre')};
-const tabs = ['positions','trades','signals','performance','outcomes','logs','source'].map(name => {
+const tabs = ['positions','trades','signals','performance','outcomes','logs','source','adjustments'].map(name => {
   const el = new Element('button'); el.dataset.expTab = name; return el;
 });
 Object.entries({'exp-market':'us','exp-start':'2020-01-01','exp-end':'2021-01-01','exp-capital':'100000',
@@ -30,17 +30,20 @@ Object.entries({'exp-market':'us','exp-start':'2020-01-01','exp-end':'2021-01-01
 const source = (id,number,extra={})=>({id,number,title:`Source ${number}`,availability:'ready',markets:['us','ph'],
   parameters:{},assumptions:[],limitations:[],kind:'trades',writeup:'source text',plan:'plan text',...extra});
 const sources = [source('406-ema',406,{video_url:'/api/experiments/sources/406-ema/video'}),source('442-repaint',442,{availability:'blocked',blocker:'Repainting formula missing'}),
-  source('385-candles',385,{kind:'event-study',title:'<img src=x onerror=alert(1)>'})];
+  source('167-stochastic',167,{kind:'event-study',title:'<img src=x onerror=alert(1)>'})];
 const summary = pnl => ({signal_count:2,trade_count:1,open_count:0,coverage:{evaluated_symbols:1},currency:'USD',
   variants: pnl == null ? {} : {book:{kind:'trades',net_pnl:pnl},other:{kind:'trades',net_pnl:pnl}},equity:{}});
 const batch = {id:'batch-one',state:'completed-with-blockers',request:{market:'us',start_date:'2020-01-01',end_date:'2021-01-01'},
   progress:{total_symbols:1,completed_symbols:1},counts:{completed:2,blocked:1},
   runs:[{source:'406-ema',state:'completed',summary:summary(10)},{source:'442-repaint',state:'blocked',summary:null},
-    {source:'385-candles',state:'completed',summary:summary(40)}]};
+    {source:'167-stochastic',state:'completed',summary:summary(40)}]};
 const calls = [];
 const importJobs = [];
-let deferred, poll, failPost = false, keyCounter = 0;
+let deferred, pendingWorkspace, poll, failPost = false, keyCounter = 0;
 const positionRows = [];
+const workspace = id => ({source_id:id,draft_id:`draft-${id}`,baseline_id:`seed-${id}`,
+  checkpoints:[{revision_id:`seed-${id}`,name:'Source seed'}],draft:{revision_id:`draft-${id}`,parent_id:`seed-${id}`,
+    files:{'notes.md':`Draft for ${id}`},messages:[{role:'user',content:'<script>strategy</script>'}],diff:{'notes.md':'+Draft'}}});
 async function api(url, options={}) {
   calls.push({url,options});
   if(url==='/api/experiments/imports' && !options.method) return {imports:importJobs.map(j=>({...j})),capabilities:{ready:true,message:'Ready'}};
@@ -63,6 +66,11 @@ async function api(url, options={}) {
       return {...batch,id:'selected-run',sources:[selected],runs:[{source:selected.id,state:'completed',summary:summary(5)}]};
     }
     return batch;
+  }
+  if(url.endsWith('/workspace')) {
+    const id=url.split('/').at(-2);
+    if(pendingWorkspace?.id===id) return pendingWorkspace.promise;
+    return workspace(id);
   }
   if(url.startsWith('/api/experiments/sources/')) {
     const id=url.split('/').at(-1);
@@ -95,7 +103,7 @@ vm.runInNewContext(fs.readFileSync(__dirname+'/static/experiments.js','utf8'),co
 (async()=>{
   await flush();
   assert.match(get('exp-catalog-count').textContent,/3 folders · 2 runnable · 1 blocked/);
-  assert.deepEqual(folderIds(),['406-ema','442-repaint','385-candles']);
+  assert.deepEqual(folderIds(),['406-ema','442-repaint','167-stochastic']);
   assert.equal(get('exp-title').textContent,'Source 406');
   assert.equal(get('exp-source-video').hidden,false);
   assert.equal(get('exp-source-video').src,'/api/experiments/sources/406-ema/video');
@@ -122,7 +130,7 @@ vm.runInNewContext(fs.readFileSync(__dirname+'/static/experiments.js','utf8'),co
   assert.equal(get('exp-writeup').hidden,false);
   assert.equal(get('exp-blocker').textContent,'Repainting formula missing');
   assert.equal(get('exp-folder-state').textContent,'blocked');
-  await folder('385-candles').events.click(); await flush();
+  await folder('167-stochastic').events.click(); await flush();
   assert.equal(get('exp-title').textContent,'<img src=x onerror=alert(1)>');
   assert.ok(!descendants(get('exp-selected')).some(el=>el.tag==='img'));
 
@@ -133,6 +141,25 @@ vm.runInNewContext(fs.readFileSync(__dirname+'/static/experiments.js','utf8'),co
   await folder('406-ema').events.click(); await flush();
   resolve(sources[1]); await late; await flush(); deferred=null;
   assert.equal(get('exp-title').textContent,'Source 406');
+
+  pendingWorkspace={id:'406-ema',promise:new Promise(r=>resolve=r)};
+  const lateWorkspace=tabs.find(t=>t.dataset.expTab==='adjustments').events.click();
+  await folder('167-stochastic').events.click(); await flush();
+  resolve(workspace('406-ema')); await lateWorkspace; await flush(); pendingWorkspace=null;
+  assert.equal(get('exp-workspace-notes').textContent,'Draft for 167-stochastic');
+  assert.ok(descendants(get('exp-workspace-conversation')).some(el=>el.textContent==='<script>strategy</script>'));
+  assert.ok(!descendants(get('exp-workspace-conversation')).some(el=>el.tag==='script'));
+  assert.match(get('exp-workspace-status').textContent,/Selected experiment/);
+  assert.equal(get('exp-workspace-save').disabled,true);
+  const beforeDisabledClick=calls.length;
+  await get('exp-workspace-save').events.click();
+  assert.equal(calls.length,beforeDisabledClick);
+  get('exp-run-scope').value='selected'; get('exp-run-scope').events.change();
+  assert.equal(get('exp-workspace-save').disabled,false);
+  get('exp-run-scope').value='all'; get('exp-run-scope').events.change();
+  await folder('406-ema').events.click();
+  assert.equal(get('exp-workspace-notes').textContent,'Draft for 406-ema');
+  await tabs.find(t=>t.dataset.expTab==='positions').events.click();
 
   get('exp-start').value='2022-01-01';
   const before=calls.length;
@@ -152,23 +179,30 @@ vm.runInNewContext(fs.readFileSync(__dirname+'/static/experiments.js','utf8'),co
   assert.equal(posted.slippage_pct,.0005); assert.equal(posted.txn_cost_pct,null);
   assert.ok(!('experiment_id' in posted)); // Start schedules the entire catalog.
   // Folder runs sort by descending Net P&L; unrun folders follow in catalog order.
-  assert.deepEqual(folderIds(),['385-candles','406-ema','442-repaint']);
+  assert.deepEqual(folderIds(),['167-stochastic','406-ema','442-repaint']);
   assert.ok(descendants(folder('406-ema')).some(el=>el.textContent==='Net P&L 10 USD · best of 2: book'));
-  assert.ok(descendants(folder('385-candles')).some(el=>el.textContent==='Net P&L 40 USD · best of 2: book'));
+  assert.ok(descendants(folder('167-stochastic')).some(el=>el.textContent==='Net P&L 40 USD · best of 2: book'));
   assert.ok(!descendants(folder('442-repaint')).some(el=>String(el.textContent).startsWith('Net P&L')));
   assert.ok(descendants(folder('406-ema')).some(el=>el.textContent==='2 variants'));
   batch.state='processing';
   batch.runs[0].summary.variants.duplicate = {...batch.runs[0].summary.variants.book};
   await poll(); await flush();
-  assert.deepEqual(folderIds(),['385-candles','406-ema','442-repaint']);
+  assert.deepEqual(folderIds(),['167-stochastic','406-ema','442-repaint']);
   assert.ok(descendants(folder('406-ema')).some(el=>el.textContent==='3 variants'));
   batch.state='completed-with-blockers';
   await tabs.find(t=>t.dataset.expTab==='signals').events.click(); await flush();
   assert.match(get('exp-table-note').textContent,/1 of 1 rows/);
   assert.ok(calls.some(c=>c.url.includes('/folders/406-ema/records?kind=signals')));
-  await folder('385-candles').events.click(); await flush();
+  await folder('167-stochastic').events.click(); await flush();
   assert.match(get('exp-table-note').textContent,/Event study/);
   assert.equal(get('exp-export').hidden,false);
+  const beforeFrozen=calls.length;
+  await tabs.find(t=>t.dataset.expTab==='adjustments').events.click();
+  assert.equal(calls.length,beforeFrozen);
+  assert.equal(get('exp-workspace-frozen').hidden,false);
+  assert.match(get('exp-workspace-frozen-pins').textContent,/Source adapter.*Writeup.*Plan/);
+  await get('exp-workspace-open').events.click();
+  assert.equal(get('exp-workspace-notes').textContent,'Draft for 167-stochastic');
   // 2026-11-18 02:30 UTC is 21:30 in New York on 2026-11-17, after the cash close.
   context.window.__experimentClock = () => new Date('2026-11-18T02:30:00Z');
   Object.assign(batch.request, {market:'us', end_date:'2026-11-18', slippage_pct:0.0005, txn_cost_pct:null});
@@ -183,7 +217,7 @@ vm.runInNewContext(fs.readFileSync(__dirname+'/static/experiments.js','utf8'),co
   assert.ok(cells.includes('stale; security status unresolved'));
   assert.ok(cells.some(text => text.startsWith('3.5')));
   get('exp-history').value=''; await get('exp-history').events.change(); await flush();
-  assert.deepEqual(folderIds(),['406-ema','442-repaint','385-candles']);
+  assert.deepEqual(folderIds(),['406-ema','442-repaint','167-stochastic']);
   assert.equal(get('exp-progress').value,0);
   assert.equal(get('exp-frozen').hidden,true);
   assert.equal(get('exp-run-id').textContent,'');
@@ -221,5 +255,5 @@ vm.runInNewContext(fs.readFileSync(__dirname+'/static/experiments.js','utf8'),co
   const selectedPost=calls.filter(c=>c.url==='/api/experiments/runs' && c.options.method==='POST').at(-1);
   assert.deepEqual(JSON.parse(selectedPost.options.body).source_ids,['url-new']);
   assert.deepEqual(folderIds(),['url-new']);
-  console.log('Experiments client: archive, URL generation/retry, selected replay, safe text and stale-response checks passed');
+  console.log('Experiments client: archive, URL generation/retry, selected replay, workspace and stale-response checks passed');
 })().catch(error=>{console.error(error);process.exitCode=1;});

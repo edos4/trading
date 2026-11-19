@@ -194,6 +194,18 @@ class ExperimentStore:
                 ORDER BY message_id""", (source_id, revision_id))
             return [RevisionMessage(**dict(row)) for row in rows]
 
+    def branch_messages(self, source_id: str, revision_id: str) -> list[RevisionMessage]:
+        with self.connect() as con:
+            rows = con.execute("""WITH RECURSIVE lineage(revision_id, parent_id) AS (
+                SELECT revision_id, parent_id FROM experiment_revisions WHERE source_id=? AND revision_id=?
+                UNION ALL
+                SELECT r.revision_id, r.parent_id FROM experiment_revisions r
+                    JOIN lineage ON r.revision_id=lineage.parent_id WHERE r.source_id=?
+            ) SELECT message_id, messages.revision_id, role, content
+            FROM experiment_revision_messages messages JOIN lineage USING (revision_id)
+            WHERE messages.source_id=? ORDER BY message_id""", (source_id, revision_id, source_id, source_id))
+            return [RevisionMessage(**dict(row)) for row in rows]
+
     def checkpoints(self, source_id: str) -> dict[str, str]:
         with self.connect() as con:
             self._workspace(con, source_id)

@@ -6,6 +6,7 @@
   const state = {sources: [], catalogSources: [], batch: null, selected: null, detail: null, tab: "positions", next: null,
     epoch: 0, tableEpoch: 0, pollBusy: false, rows: [], loadedMore: false, submitting: false,
     pendingSubmission: null, folderSignature: null, doc: "writeup",
+    workspace: null, workspaceEpoch: 0, workspaceBusy: false, workspaceError: null, workspaceOpened: false,
     imports: [], importSelected: null, importDetail: null, importEpoch: 0, importBusy: false, importing: false};
   const label = value => String(value || "").replaceAll("-", " ");
   const clock = () => typeof window.__experimentClock === "function" ? window.__experimentClock() : new Date();
@@ -227,6 +228,7 @@
     stats(selectedSummary());
     if(run?.state === "blocked") $("exp-coverage").textContent = "Blocked for this run; no simulated trading results were produced.";
     renderPerformance(selectedSummary());
+    if (state.tab === "adjustments") renderWorkspace();
   }
   function formatClock(seconds) {
     const whole = Math.max(0, Math.round(Number(seconds) || 0));
@@ -333,6 +335,87 @@
     showDoc(state.doc);
     if ((state.doc === "plan" && planChanged) || (state.doc !== "plan" && writeChanged)) revealDocMatch();
   }
+  function workspacePath() {
+    return `/api/experiments/sources/${encodeURIComponent(state.selected)}/workspace`;
+  }
+  function canEditWorkspace() {
+    return Boolean(state.workspace?.source_id === state.selected && !state.workspaceBusy && $("exp-run-scope").value === "selected");
+  }
+  function renderWorkspace() {
+    const valid = state.sources.some(source => source.id === state.selected);
+    const saved = state.batch && state.detail?.source;
+    const workspace = state.workspace;
+    $("exp-workspace-frozen").hidden = !saved;
+    if (saved) {
+      const revision = saved.revision?.revision_id || "Source adapter";
+      $("exp-workspace-frozen-pins").textContent = `${revision} · Writeup ${saved.writeup_sha256 || "—"} · Plan ${saved.plan_sha256 || "—"}`;
+    }
+    $("exp-workspace-open").hidden = !saved || Boolean(workspace);
+    $("exp-workspace-open").disabled = state.workspaceBusy;
+    $("exp-workspace-review").hidden = !workspace;
+    $("exp-workspace-status").textContent = !valid ? "Select a folder to edit its strategy." :
+      state.workspaceBusy ? "Loading workspace…" : $("exp-run-scope").value !== "selected" ?
+      "Set Run scope to Selected experiment to edit this workspace." : "";
+    $("exp-workspace-error").hidden = !state.workspaceError;
+    $("exp-workspace-error").textContent = state.workspaceError || "";
+    const editable = canEditWorkspace();
+    $("exp-workspace-name").disabled = !editable;
+    $("exp-workspace-save").disabled = !editable;
+    $("exp-workspace-discard").disabled = !editable || workspace.draft_id === workspace.baseline_id;
+    $("exp-workspace-checkpoint").disabled = !editable;
+    $("exp-workspace-restore").disabled = !editable || !workspace.checkpoints.length;
+    if (!workspace) return;
+    const draft = workspace.draft;
+    const checkpoint = workspace.checkpoints.find(item => item.revision_id === workspace.baseline_id);
+    $("exp-workspace-revision").textContent = `${workspace.source_id} · Draft ${draft.revision_id} · Parent ${draft.parent_id || "Source seed"} · Saved baseline ${checkpoint?.name || "—"}`;
+    const input = $("exp-workspace-name");
+    if (input.dataset.revision !== draft.revision_id) {
+      input.dataset.revision = draft.revision_id;
+      input.value = workspace.checkpoints.find(item => item.revision_id === draft.revision_id)?.name || "";
+    }
+    const select = $("exp-workspace-checkpoint"), selected = select.value;
+    select.replaceChildren(...workspace.checkpoints.map(item => {
+      const option = node("option", item.name); option.value = item.revision_id; return option;
+    }));
+    select.value = workspace.checkpoints.some(item => item.revision_id === selected) ? selected : workspace.baseline_id;
+    $("exp-workspace-notes").textContent = draft.files["notes.md"];
+    $("exp-workspace-conversation").replaceChildren(...draft.messages.map(item => {
+      const block = node("div", null, "exp-workspace-card");
+      block.append(node("strong", item.role === "user" ? "You" : "Assistant"), node("p", item.content));
+      return block;
+    }));
+    const changes = Object.entries(draft.diff).map(([file, patch]) => {
+      const block = node("div"); block.append(node("strong", file), node("pre", patch || "Empty file")); return block;
+    });
+    $("exp-workspace-diff").replaceChildren(...(changes.length ? changes : [node("p", "No changes from the parent.", "muted")]));
+  }
+  async function workspaceRequest(action, payload) {
+    if (state.workspaceBusy) return;
+    if (!state.sources.some(source => source.id === state.selected)) { renderWorkspace(); return; }
+    if (state.batch && !state.workspaceOpened) { renderWorkspace(); return; }
+    const epoch = ++state.workspaceEpoch;
+    const endpoint = workspacePath() + (action ? `/${action}` : "");
+    state.workspaceBusy = true; state.workspaceError = null; renderWorkspace();
+    try {
+      const workspace = await api(endpoint, action ? {method:"POST", body:JSON.stringify(payload)} : undefined);
+      if (state.workspaceEpoch === epoch) state.workspace = workspace;
+    } catch (error) {
+      if (state.workspaceEpoch === epoch) state.workspaceError = error.message || String(error);
+    } finally {
+      if (state.workspaceEpoch === epoch) { state.workspaceBusy = false; renderWorkspace(); }
+    }
+  }
+  function workspaceAction(action) {
+    if (!canEditWorkspace()) return;
+    const payload = {revision_id:state.workspace.draft_id};
+    if (action === "save") {
+      payload.name = $("exp-workspace-name").value.trim();
+      if (!payload.name) { state.workspaceError = "Enter a revision name."; renderWorkspace(); return; }
+    } else if (action === "restore") {
+      payload.checkpoint_id = $("exp-workspace-checkpoint").value;
+    }
+    return workspaceRequest(action, payload);
+  }
   function showTab(name) {
     state.tab = name;
     ++state.tableEpoch;
@@ -344,13 +427,18 @@
     $("exp-table-wrap").hidden = !columns[state.tab];
     $("exp-performance").hidden = state.tab !== "performance";
     $("exp-source-text").hidden = state.tab !== "source";
+    $("exp-adjustments").hidden = state.tab !== "adjustments";
     if (state.tab === "performance") drawEquity(selectedSummary().equity || {});
+    else if (state.tab === "adjustments") return workspaceRequest();
     else return loadRows(false);
   }
   async function selectSource(id) {
     state.selected = id; state.detail = null; state.loadedMore = false;
     const epoch = ++state.epoch; ++state.tableEpoch;
+    ++state.workspaceEpoch;
+    state.workspace = null; state.workspaceBusy = false; state.workspaceError = null; state.workspaceOpened = false;
     renderFolders(); message(null);
+    if (state.tab === "adjustments") renderWorkspace();
     try {
       let detail;
       if (state.batch) detail = await api(path());
@@ -359,7 +447,10 @@
         detail = {source: {...source, ...state.sources.find(s => s.id === id)}, run: null};
       }
       if (epoch !== state.epoch) return;
-      renderDetail(detail); await loadRows(false);
+      renderDetail(detail);
+      if (state.tab === "adjustments") await workspaceRequest();
+      else await loadRows(false);
+      if (epoch !== state.epoch) return;
       const url = new URL(window.location.href);
       url.searchParams.set("folder", id);
       if (state.batch) url.searchParams.set("batch", state.batch.id);
@@ -582,6 +673,7 @@
   $("exp-shorts").addEventListener("change",renderFolders);
   function renderRunScope() {
     $("exp-run").textContent = $("exp-run-scope").value === "selected" ? "Start selected experiment" : "Start all folders";
+    if (state.tab === "adjustments") renderWorkspace();
   }
   $("exp-run-scope").addEventListener("change",renderRunScope);
   $("exp-market").addEventListener("change", () => {
@@ -606,6 +698,10 @@
     } catch(error) { message(error); }
   });
   document.querySelectorAll("[data-exp-tab]").forEach(button => button.addEventListener("click", () => showTab(button.dataset.expTab)));
+  $("exp-workspace-open").addEventListener("click", () => { state.workspaceOpened = true; return workspaceRequest(); });
+  for (const action of ["save", "discard", "restore"]) {
+    $("exp-workspace-" + action).addEventListener("click", () => workspaceAction(action));
+  }
   $("exp-doc-writeup").addEventListener("click", () => { showDoc("writeup"); revealDocMatch(); });
   $("exp-doc-plan").addEventListener("click", () => { showDoc("plan"); revealDocMatch(); });
   $("exp-doc-find").addEventListener("input", () => { if (state.detail) renderDocuments(state.detail.source); });
