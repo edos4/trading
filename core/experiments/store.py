@@ -15,7 +15,14 @@ import uuid
 import zlib
 from contextlib import contextmanager
 from pathlib import Path
-from typing import Iterator
+from typing import Iterator, Sequence
+
+from pydantic import TypeAdapter
+
+from core.experiments.contracts import (
+    CheckpointName, ExpectedParent, ExperimentRevision, ExperimentWorkspace,
+    RevisionBundle, RevisionMessage, RevisionMessageInput, SourceId, SourcePins,
+)
 
 
 TERMINAL = {"completed", "completed-with-blockers", "failed", "cancelled", "interrupted", "blocked"}
@@ -23,7 +30,11 @@ LEASE_SECONDS = 180
 
 
 class Conflict(ValueError):
-    """A second batch or inconsistent idempotency request was submitted."""
+    """The requested experiment operation conflicts with current store state."""
+
+
+_source_id = TypeAdapter(SourceId)
+_checkpoint_name = TypeAdapter(CheckpointName)
 
 
 def packed(value: object) -> bytes:
@@ -83,6 +94,23 @@ class ExperimentStore:
                     PRIMARY KEY(batch,source,kind,day,seq)) WITHOUT ROWID;
                 CREATE INDEX IF NOT EXISTS experiment_evidence_lookup
                     ON evidence(batch,source,kind,seq);
+                CREATE TABLE IF NOT EXISTS experiment_workspaces (
+                    source_id TEXT PRIMARY KEY, draft_id TEXT NOT NULL,
+                    baseline_id TEXT NOT NULL);
+                CREATE TABLE IF NOT EXISTS experiment_revisions (
+                    source_id TEXT NOT NULL, revision_id TEXT NOT NULL,
+                    parent_id TEXT, notes_md BLOB NOT NULL, strategy_py BLOB,
+                    rules_json BLOB, bundle_hash TEXT NOT NULL, pins BLOB NOT NULL,
+                    created_at REAL NOT NULL, model TEXT,
+                    PRIMARY KEY(source_id, revision_id));
+                CREATE TABLE IF NOT EXISTS experiment_checkpoints (
+                    source_id TEXT NOT NULL, revision_id TEXT NOT NULL, name TEXT NOT NULL,
+                    PRIMARY KEY(source_id, revision_id));
+                CREATE TABLE IF NOT EXISTS experiment_revision_messages (
+                    message_id INTEGER PRIMARY KEY, source_id TEXT NOT NULL,
+                    revision_id TEXT NOT NULL, role TEXT NOT NULL, content TEXT NOT NULL);
+                CREATE INDEX IF NOT EXISTS experiment_revision_message_lookup
+                    ON experiment_revision_messages(source_id, revision_id, message_id);
                     """)
                     self._initialized = True
             yield con
@@ -92,6 +120,143 @@ class ExperimentStore:
             raise
         finally:
             con.close()
+
+    @staticmethod
+    def _workspace(con: sqlite3.Connection, source_id: str) -> ExperimentWorkspace:
+        row = con.execute("SELECT * FROM experiment_workspaces WHERE source_id=?", (source_id,)).fetchone()
+        if row is None:
+            raise KeyError("Experiment workspace not found")
+        return ExperimentWorkspace(**dict(row))
+
+    @staticmethod
+    def _revision(con: sqlite3.Connection, source_id: str, revision_id: str) -> ExperimentRevision:
+        row = con.execute("SELECT * FROM experiment_revisions WHERE source_id=? AND revision_id=?",
+                          (source_id, revision_id)).fetchone()
+        if row is None:
+            raise KeyError("Experiment revision not found")
+        fields = dict(row)
+        files = {"notes.md": fields.pop("notes_md"), "strategy.py": fields.pop("strategy_py"),
+                 "rules.json": fields.pop("rules_json")}
+        bundle = RevisionBundle.from_files({name: content for name, content in files.items()
+                                           if content is not None})
+        if bundle.bundle_hash != fields.pop("bundle_hash"):
+            raise ValueError("Stored experiment revision bundle hash does not match its files")
+        fields["pins"] = unpacked(fields["pins"])
+        return ExperimentRevision(bundle=bundle, **fields)
+
+    @staticmethod
+    def _insert_revision(con: sqlite3.Connection, source_id: str, parent_id: str | None,
+                         bundle: RevisionBundle, pins: SourcePins, *, model: str | None = None,
+                         messages: Sequence[RevisionMessageInput] = ()) -> ExperimentRevision:
+        revision = ExperimentRevision(source_id=source_id, revision_id=uuid.uuid4().hex,
+                                      parent_id=parent_id, bundle=bundle, pins=pins,
+                                      created_at=time.time(), model=model)
+        con.execute("""INSERT INTO experiment_revisions
+            (source_id, revision_id, parent_id, notes_md, strategy_py, rules_json,
+             bundle_hash, pins, created_at, model) VALUES (?,?,?,?,?,?,?,?,?,?)""",
+                    (source_id, revision.revision_id, parent_id, bundle.notes_md,
+                     bundle.strategy_py, bundle.rules_json, revision.bundle_hash,
+                     packed(pins.model_dump()), revision.created_at, model))
+        con.executemany("""INSERT INTO experiment_revision_messages
+            (source_id, revision_id, role, content) VALUES (?,?,?,?)""",
+                        [(source_id, revision.revision_id, message.role, message.content)
+                         for message in messages])
+        return revision
+
+    def initialize_workspace(self, source_id: str, bundle: RevisionBundle,
+                             pins: SourcePins) -> ExperimentWorkspace:
+        """Materialize the seed once, including when two browsers open it together."""
+        _source_id.validate_python(source_id)
+        with self.connect() as con:
+            con.execute("BEGIN IMMEDIATE")
+            if con.execute("SELECT 1 FROM experiment_workspaces WHERE source_id=?", (source_id,)).fetchone():
+                return self._workspace(con, source_id)
+            seed = self._insert_revision(con, source_id, None, bundle, pins)
+            con.execute("INSERT INTO experiment_workspaces VALUES(?,?,?)",
+                        (source_id, seed.revision_id, seed.revision_id))
+            con.execute("INSERT INTO experiment_checkpoints VALUES(?,?,?)",
+                        (source_id, seed.revision_id, "Source seed"))
+            return self._workspace(con, source_id)
+
+    def workspace(self, source_id: str) -> ExperimentWorkspace:
+        with self.connect() as con:
+            return self._workspace(con, source_id)
+
+    def revision(self, source_id: str, revision_id: str) -> ExperimentRevision:
+        with self.connect() as con:
+            return self._revision(con, source_id, revision_id)
+
+    def revision_messages(self, source_id: str, revision_id: str) -> list[RevisionMessage]:
+        with self.connect() as con:
+            self._revision(con, source_id, revision_id)
+            rows = con.execute("""SELECT message_id, revision_id, role, content
+                FROM experiment_revision_messages WHERE source_id=? AND revision_id=?
+                ORDER BY message_id""", (source_id, revision_id))
+            return [RevisionMessage(**dict(row)) for row in rows]
+
+    def checkpoints(self, source_id: str) -> dict[str, str]:
+        with self.connect() as con:
+            self._workspace(con, source_id)
+            rows = con.execute("SELECT revision_id,name FROM experiment_checkpoints WHERE source_id=? ORDER BY rowid",
+                               (source_id,))
+            return {row["revision_id"]: row["name"] for row in rows}
+
+    def publish_candidate(self, expected: ExpectedParent, bundle: RevisionBundle, *,
+                          model: str | None = None,
+                          messages: Sequence[RevisionMessageInput] = ()) -> tuple[ExperimentRevision, bool]:
+        """Keep every complete candidate and select it only if its parent is still current."""
+        with self.connect() as con:
+            con.execute("BEGIN IMMEDIATE")
+            parent = self._revision(con, expected.source_id, expected.revision_id)
+            candidate = self._insert_revision(con, parent.source_id, parent.revision_id,
+                                              bundle, parent.pins, model=model, messages=messages)
+            updated = con.execute("""UPDATE experiment_workspaces SET draft_id=?
+                WHERE source_id=? AND draft_id=?""",
+                                  (candidate.revision_id, parent.source_id, parent.revision_id))
+            return candidate, updated.rowcount == 1
+
+    def _current_workspace(self, con: sqlite3.Connection, expected: ExpectedParent) -> ExperimentWorkspace:
+        workspace = self._workspace(con, expected.source_id)
+        if workspace.draft_id != expected.revision_id:
+            raise Conflict("The selected experiment draft changed. Reload the workspace to continue.")
+        return workspace
+
+    def save_revision(self, expected: ExpectedParent, name: str) -> ExperimentWorkspace:
+        """Name the exact selected revision and advance the saved baseline."""
+        name = _checkpoint_name.validate_python(name.strip())
+        with self.connect() as con:
+            con.execute("BEGIN IMMEDIATE")
+            workspace = self._current_workspace(con, expected)
+            con.execute("""INSERT INTO experiment_checkpoints VALUES(?,?,?)
+                ON CONFLICT(source_id, revision_id) DO UPDATE SET name=excluded.name""",
+                        (workspace.source_id, workspace.draft_id, name))
+            con.execute("UPDATE experiment_workspaces SET baseline_id=? WHERE source_id=?",
+                        (workspace.draft_id, workspace.source_id))
+            return self._workspace(con, workspace.source_id)
+
+    def discard_draft(self, expected: ExpectedParent) -> ExperimentWorkspace:
+        """Select the saved baseline while retaining the draft and its history."""
+        with self.connect() as con:
+            con.execute("BEGIN IMMEDIATE")
+            workspace = self._current_workspace(con, expected)
+            con.execute("UPDATE experiment_workspaces SET draft_id=baseline_id WHERE source_id=?",
+                        (workspace.source_id,))
+            return self._workspace(con, workspace.source_id)
+
+    def restore_revision(self, expected: ExpectedParent, checkpoint_id: str) -> ExperimentRevision:
+        """Branch a new draft from an existing checkpoint, keeping the saved baseline."""
+        with self.connect() as con:
+            con.execute("BEGIN IMMEDIATE")
+            workspace = self._current_workspace(con, expected)
+            if not con.execute("SELECT 1 FROM experiment_checkpoints WHERE source_id=? AND revision_id=?",
+                               (workspace.source_id, checkpoint_id)).fetchone():
+                raise KeyError("Saved experiment revision not found")
+            checkpoint = self._revision(con, workspace.source_id, checkpoint_id)
+            draft = self._insert_revision(con, checkpoint.source_id, checkpoint.revision_id,
+                                          checkpoint.bundle, checkpoint.pins)
+            con.execute("UPDATE experiment_workspaces SET draft_id=? WHERE source_id=?",
+                        (draft.revision_id, workspace.source_id))
+            return draft
 
     @staticmethod
     def _recover(con: sqlite3.Connection) -> None:
