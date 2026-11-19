@@ -111,6 +111,12 @@ class ExperimentStore:
                     revision_id TEXT NOT NULL, role TEXT NOT NULL, content TEXT NOT NULL);
                 CREATE INDEX IF NOT EXISTS experiment_revision_message_lookup
                     ON experiment_revision_messages(source_id, revision_id, message_id);
+                CREATE TABLE IF NOT EXISTS experiment_strategy_validation (
+                    source_id TEXT NOT NULL, revision_id TEXT NOT NULL, bundle_hash TEXT NOT NULL,
+                    report BLOB NOT NULL, PRIMARY KEY(source_id, revision_id));
+                CREATE TABLE IF NOT EXISTS experiment_coding_inputs (
+                    source_id TEXT NOT NULL, input_id TEXT NOT NULL, revision_id TEXT NOT NULL,
+                    payload BLOB NOT NULL, sha256 TEXT NOT NULL, PRIMARY KEY(source_id, input_id));
                     """)
                     self._initialized = True
             yield con
@@ -205,6 +211,45 @@ class ExperimentStore:
             FROM experiment_revision_messages messages JOIN lineage USING (revision_id)
             WHERE messages.source_id=? ORDER BY message_id""", (source_id, revision_id, source_id, source_id))
             return [RevisionMessage(**dict(row)) for row in rows]
+
+    def save_strategy_validation(self, report: dict) -> None:
+        with self.connect() as con:
+            con.execute("BEGIN IMMEDIATE")
+            revision = self._revision(con, report["source_id"], report["revision_id"])
+            if revision.bundle_hash != report["bundle_hash"]:
+                raise Conflict("Validation belongs to a different revision bundle")
+            con.execute("""INSERT INTO experiment_strategy_validation VALUES(?,?,?,?)
+                ON CONFLICT(source_id, revision_id) DO UPDATE SET report=excluded.report""",
+                        (revision.source_id, revision.revision_id, revision.bundle_hash, packed(report)))
+
+    def strategy_validation(self, source_id: str, revision_id: str) -> dict | None:
+        with self.connect() as con:
+            row = con.execute("SELECT report FROM experiment_strategy_validation WHERE source_id=? AND revision_id=?",
+                              (source_id, revision_id)).fetchone()
+            return unpacked(row["report"]) if row else None
+
+    def freeze_coding_input(self, expected: ExpectedParent, bundle_hash: str, payload: dict) -> str:
+        data = packed(payload)
+        identity = uuid.uuid4().hex
+        with self.connect() as con:
+            con.execute("BEGIN IMMEDIATE")
+            parent = self._revision(con, expected.source_id, expected.revision_id)
+            if parent.bundle_hash != bundle_hash:
+                raise Conflict("Coding input belongs to a different revision bundle")
+            con.execute("INSERT INTO experiment_coding_inputs VALUES(?,?,?,?,?)",
+                        (parent.source_id, identity, parent.revision_id, data, hashlib.sha256(data).hexdigest()))
+        return identity
+
+    def coding_input(self, source_id: str, input_id: str) -> dict:
+        with self.connect() as con:
+            row = con.execute("SELECT payload,sha256 FROM experiment_coding_inputs WHERE source_id=? AND input_id=?",
+                              (source_id, input_id)).fetchone()
+            if row is None:
+                raise KeyError("Frozen coding input not found")
+            data = row["payload"]
+            if hashlib.sha256(data).hexdigest() != row["sha256"]:
+                raise ValueError("Frozen coding input failed its integrity check")
+            return unpacked(data)
 
     def checkpoints(self, source_id: str) -> dict[str, str]:
         with self.connect() as con:
