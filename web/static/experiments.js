@@ -8,6 +8,7 @@
     pendingSubmission: null, folderSignature: null, doc: "writeup",
     workspace: null, workspaceEpoch: 0, workspaceBusy: false, workspaceError: null, workspaceOpened: false,
     coding: {jobs: [], account: null, busy: false, check: null}, codingPrompts: new Map(),
+    comparison: {busy: false, data: null, error: null, pendingKey: null},
     imports: [], importSelected: null, importDetail: null, importEpoch: 0, importBusy: false, importing: false};
   const label = value => String(value || "").replaceAll("-", " ");
   const clock = () => typeof window.__experimentClock === "function" ? window.__experimentClock() : new Date();
@@ -367,6 +368,7 @@
     $("exp-workspace-restore").disabled = !editable || !workspace.checkpoints.length;
     $("exp-workspace-backtest").disabled = !editable || state.submitting || Boolean(state.batch && !terminal(state.batch.state))
       || workspace.draft.format === "notes-only" || ["invalid", "ineligible"].includes(workspace.draft.validation?.status);
+    renderComparison();
     if (!workspace) return;
     const draft = workspace.draft;
     const checkpoint = workspace.checkpoints.find(item => item.revision_id === workspace.baseline_id);
@@ -392,6 +394,108 @@
     });
     $("exp-workspace-diff").replaceChildren(...(changes.length ? changes : [node("p", "No changes from the parent.", "muted")]));
     renderCoding();
+  }
+  function comparisonTarget() {
+    return state.detail?.source.revision && state.batch ? state.batch.id : state.workspace?.latest_run?.batch_id;
+  }
+  const compareMetrics = [
+    ["net_pnl", "Net P&L"], ["max_drawdown_cash", "Cash drawdown"], ["trade_count", "Closed trades"],
+    ["win_rate", "Win rate"], ["profit_factor", "Profit factor"], ["fees", "Fees"], ["open_count", "Open positions"],
+    ["max_drawdown_pct", "Drawdown (%)"], ["gross_exposure", "Gross exposure"], ["net_exposure", "Net exposure"],
+    ["peak_committed_basis", "Peak committed capital"],
+  ];
+  function compareNumber(value, key, currency) {
+    if (value == null) return "—";
+    if (["trade_count", "open_count"].includes(key)) return number(value, 0);
+    if (key === "win_rate" || key === "max_drawdown_pct") return number(value * (key === "win_rate" ? 100 : 1), 2) + "%";
+    return number(value, 2) + (key !== "profit_factor" && currency ? " " + currency : "");
+  }
+  function renderComparison() {
+    const compare = state.comparison, data = compare.data, target = comparisonTarget();
+    $("exp-comparison").hidden = !target;
+    $("exp-comparison-start").disabled = !data?.can_start || compare.busy || $("exp-run-scope").value !== "selected";
+    $("exp-comparison-start").textContent = data?.selected_baseline_name ? `Replay ${data.selected_baseline_name}` : "Replay saved baseline";
+    const earlier = state.workspace && data?.candidate.revision_id !== state.workspace.draft_id;
+    const include = $("exp-coding-run"), previous = include.value;
+    const choices = data && !earlier && data.candidate.state === "completed" ? data.samples.flatMap(sample =>
+      sample.variants.filter(item => item.candidate).map(item => {
+        const option = node("option", `${label(sample.name)} · ${item.name}`);
+        option.value = JSON.stringify({batch_id:data.candidate.run_id, variant:item.name, sample:sample.name});
+        return option;
+      })) : [];
+    include.replaceChildren(node("option", "No run summary"), ...choices);
+    include.children[0].value = "";
+    include.value = choices.some(item => item.value === previous) ? previous : "";
+    $("exp-coding-run-label").hidden = !choices.length;
+    $("exp-comparison-status").textContent = [compare.error || (compare.busy ? "Loading revision results…" : data?.message),
+      data && earlier ? "These results belong to an earlier revision." : "", data?.candidate.error, data?.baseline?.error].filter(Boolean).join(" ");
+    if (!data) { $("exp-comparison-links").replaceChildren(); $("exp-comparison-results").replaceChildren(); return; }
+    const links = [["Candidate", data.candidate], ["Baseline", data.baseline]].flatMap(([name, run]) => {
+      if (!run) return [];
+      const link = node("a", `Open ${name.toLowerCase()} results`, "btn");
+      link.href = `/experiments?batch=${encodeURIComponent(run.run_id)}&folder=${encodeURIComponent(data.source_id)}`;
+      return [link, node("small", `${name} ${run.revision_id} · Run ${run.run_id}`, "muted")];
+    });
+    $("exp-comparison-links").replaceChildren(...links);
+    const pages = data.samples.map(sample => {
+      const section = node("section", null, "exp-metric-group");
+      const coverage = values => Object.entries(values).map(([key, value]) => `${label(key.replaceAll("_", "-"))} ${value}`).join(" · ");
+      section.append(node("h4", sample.name === "holdout" ? "Reserved holdout" : "Development window"));
+      if (sample.partial) section.append(node("p", "Partial symbol coverage", "muted small"));
+      if (Object.keys(sample.candidate_coverage).length) section.append(node("p", `Candidate · ${coverage(sample.candidate_coverage)}`, "muted small"));
+      if (Object.keys(sample.baseline_coverage).length) section.append(node("p", `Baseline · ${coverage(sample.baseline_coverage)}`, "muted small"));
+      for (const variant of sample.variants) {
+        const table = node("table"), heading = node("tr"), thead = node("thead"), body = node("tbody");
+        for (const column of ["Metric", "Baseline", "Candidate", "Difference"]) heading.append(node("th", column));
+        thead.append(heading);
+        const basis = node("tr");
+        basis.append(node("th", "Accounting basis"), node("td", variant.baseline?.account_model || "—"),
+          node("td", variant.candidate?.account_model || "—"), node("td", "—"));
+        body.append(basis);
+        for (const [key, title] of compareMetrics) {
+          if (variant.baseline?.[key] == null && variant.candidate?.[key] == null) continue;
+          const row = node("tr"); row.append(node("th", title));
+          for (const side of ["baseline", "candidate", "delta"]) row.append(node("td", compareNumber(variant[side]?.[key], key, sample.currency)));
+          body.append(row);
+        }
+        table.append(thead, body);
+        const wrap = node("div", null, "table-wrap"); wrap.append(table);
+        section.append(node("h5", variant.name));
+        if (variant.reason) section.append(node("p", variant.reason, "muted small"));
+        section.append(wrap);
+      }
+      return section;
+    });
+    for (const [label_, run] of [["Candidate", data.candidate], ["Baseline", data.baseline]]) {
+      if (!run || !(run.label || run.assumptions.length || run.limitations.length)) continue;
+      const scope = node("details"), collection = node("ul");
+      for (const line of [run.label, ...run.assumptions, ...run.limitations].filter(Boolean)) collection.append(node("li", line));
+      scope.append(node("summary", `${label_} execution assumptions`), collection); pages.push(scope);
+    }
+    $("exp-comparison-results").replaceChildren(...pages);
+  }
+  async function refreshComparison(start = false) {
+    const target = comparisonTarget(), compare = state.comparison;
+    if (!target || compare.busy || state.tab !== "adjustments") { renderComparison(); return; }
+    const path = `/api/experiments/runs/${encodeURIComponent(target)}/folders/${encodeURIComponent(state.selected)}/comparison`;
+    compare.busy = true; compare.error = null; renderComparison();
+    try {
+      let options;
+      if (start) {
+        const baseline = compare.data.selected_baseline_id, signature = `${target}:${baseline}`;
+        if (compare.pendingKey?.signature !== signature) compare.pendingKey = {signature, key:crypto.randomUUID()};
+        options = {method:"POST", body:JSON.stringify({baseline_id:baseline, idempotency_key:compare.pendingKey.key})};
+      }
+      const data = await api(path, options);
+      if (state.comparison === compare && target === comparisonTarget()) {
+        compare.data = data;
+        if (start) compare.pendingKey = null;
+      }
+    } catch (error) {
+      if (state.comparison === compare) compare.error = error.message || String(error);
+    } finally {
+      if (state.comparison === compare) { compare.busy = false; renderComparison(); }
+    }
   }
   const jobActive = job => ["queued", "running"].includes(job.state);
   function spend(value) {
@@ -477,7 +581,9 @@
   function generateChange(fix) {
     const instruction = $("exp-coding-prompt").value.trim() || (fix ? "Fix the selected draft's validation issue." : "");
     if (!instruction) { state.workspaceError = "Describe a change before generating it."; renderWorkspace(); return; }
-    return codingAction("jobs", {revision_id:state.workspace.draft_id, instruction, fix});
+    const payload = {revision_id:state.workspace.draft_id, instruction, fix};
+    if ($("exp-coding-run").value) payload.run = JSON.parse($("exp-coding-run").value);
+    return codingAction("jobs", payload);
   }
   async function workspaceRequest(action, payload, loadCoding = true) {
     if (state.workspaceBusy) return;
@@ -495,6 +601,7 @@
       if (state.workspaceEpoch === epoch) { state.workspaceBusy = false; renderWorkspace(); }
     }
     if (loadCoding && state.workspaceEpoch === epoch) await refreshCoding();
+    if (state.workspaceEpoch === epoch) await refreshComparison();
   }
   function workspaceAction(action) {
     if (!canEditWorkspace()) return;
@@ -524,7 +631,7 @@
     $("exp-source-text").hidden = state.tab !== "source";
     $("exp-adjustments").hidden = state.tab !== "adjustments";
     if (state.tab === "performance") drawEquity(selectedSummary().equity || {});
-    else if (state.tab === "adjustments") return workspaceRequest();
+    else if (state.tab === "adjustments") return Promise.all([workspaceRequest(), refreshComparison()]);
     else return loadRows(false);
   }
   async function selectSource(id) {
@@ -533,6 +640,7 @@
     ++state.workspaceEpoch;
     state.workspace = null; state.workspaceBusy = false; state.workspaceError = null; state.workspaceOpened = false;
     state.coding = {jobs: [], account: null, busy: false, check: null};
+    state.comparison = {busy:false, data:null, error:null, pendingKey:null};
     $("exp-coding-prompt").value = state.codingPrompts.get(id) || "";
     $("exp-coding-connection").textContent = "";
     $("exp-coding-spend").textContent = "";
@@ -548,7 +656,7 @@
       }
       if (epoch !== state.epoch) return;
       renderDetail(detail);
-      if (state.tab === "adjustments") await workspaceRequest();
+      if (state.tab === "adjustments") await Promise.all([workspaceRequest(), refreshComparison()]);
       else await loadRows(false);
       if (epoch !== state.epoch) return;
       const url = new URL(window.location.href);
@@ -731,7 +839,11 @@
       state.batch = batch; renderBatch();
       if (state.selected) {
         const epoch = state.epoch, detail = await api(path());
-        if(epoch === state.epoch && state.batch.id === batchId) { renderDetail(detail); if(!state.loadedMore) await loadRows(false); }
+        if(epoch === state.epoch && state.batch.id === batchId) {
+          renderDetail(detail);
+          if (state.tab === "adjustments") await refreshComparison();
+          else if(!state.loadedMore) await loadRows(false);
+        }
       }
       if (terminal(batch.state)) await savedBatches();
     } catch(error) { message(error); } finally { state.pollBusy=false; }
@@ -807,6 +919,9 @@
   });
   document.querySelectorAll("[data-exp-tab]").forEach(button => button.addEventListener("click", () => showTab(button.dataset.expTab)));
   $("exp-workspace-open").addEventListener("click", () => { state.workspaceOpened = true; return workspaceRequest(); });
+  $("exp-comparison-start").addEventListener("click", () => {
+    if (!$("exp-comparison-start").disabled) return refreshComparison(true);
+  });
   $("exp-workspace-backtest").addEventListener("click", () => {
     if (!canEditWorkspace() || $("exp-workspace-backtest").disabled) return;
     const draft = state.workspace.draft;
@@ -977,10 +1092,12 @@
       await refreshCatalog(); $("exp-run").disabled=false;
       const batches=await savedBatches(), params=new URLSearchParams(window.location.search);
       state.selected=params.get("folder");
-      let saved=params.get("batch");
+      const requested = params.get("batch");
+      let saved=requested;
       if(!saved) { try { saved=localStorage.getItem("experiments-last-batch"); } catch (_) {} }
       const active=batches.find(b=>!terminal(b.state));
-      if(active || (saved && batches.some(b=>b.id===saved))) await openBatch(active?.id || saved);
+      const explicit = requested && batches.some(b => b.id === requested);
+      if(explicit || active || (saved && batches.some(b=>b.id===saved))) await openBatch(explicit ? requested : active?.id || saved);
       else if(state.selected) await selectSource(state.selected);
       else if(state.sources.length) await selectSource(state.sources.find(s=>availability(s)==="ready")?.id || state.sources[0].id);
       if (params.get("tab") === "adjustments") await showTab("adjustments");
@@ -989,5 +1106,6 @@
     } catch(error) { message(error); }
   }
   init(); const timer=setInterval(()=>Promise.all([poll(),pollImports(),
-    state.coding.jobs.some(jobActive) ? refreshCoding() : null]),2000); window.addEventListener("pagehide",()=>clearInterval(timer));
+    state.coding.jobs.some(jobActive) ? refreshCoding() : null,
+    state.comparison.data?.state === "waiting" ? refreshComparison() : null]),2000); window.addEventListener("pagehide",()=>clearInterval(timer));
 })();

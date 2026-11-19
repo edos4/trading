@@ -129,6 +129,15 @@ class ExperimentStore:
                     id INTEGER PRIMARY KEY CHECK(id=1), salt TEXT NOT NULL);
                 CREATE TABLE IF NOT EXISTS experiment_coding_credit_snapshots (
                     account TEXT PRIMARY KEY, amount_usd REAL NOT NULL, recorded REAL NOT NULL);
+                CREATE TABLE IF NOT EXISTS experiment_comparisons (
+                    candidate_batch TEXT NOT NULL, source_id TEXT NOT NULL,
+                    baseline_batch TEXT PRIMARY KEY, baseline_revision TEXT NOT NULL,
+                    created REAL NOT NULL);
+                CREATE INDEX IF NOT EXISTS experiment_comparison_pair
+                    ON experiment_comparisons(candidate_batch, source_id, created DESC);
+                CREATE TABLE IF NOT EXISTS experiment_revision_runs (
+                    source_id TEXT NOT NULL, revision_id TEXT NOT NULL, batch_id TEXT NOT NULL,
+                    PRIMARY KEY(source_id, revision_id, batch_id));
                 CREATE TABLE IF NOT EXISTS experiment_coding_jobs (
                     id TEXT PRIMARY KEY, source_id TEXT NOT NULL, input_id TEXT NOT NULL,
                     state TEXT NOT NULL, attempt INTEGER NOT NULL, lease_until REAL NOT NULL,
@@ -369,7 +378,7 @@ class ExperimentStore:
                         "AND state IN ('queued','processing')",
                         (state, reason, row["id"]))
 
-    def create(self, request: dict, manifest: list[dict]) -> tuple[str, bool]:
+    def create(self, request: dict, manifest: list[dict], *, comparison: tuple[str, str, str] | None = None) -> tuple[str, bool]:
         digest = hashlib.sha256(packed({k: v for k, v in request.items()
                                        if k != "idempotency_key"})).hexdigest()
         with self.connect() as con:
@@ -380,6 +389,10 @@ class ExperimentStore:
             if old:
                 if old["request_hash"] != digest:
                     raise Conflict("This request key was already used with different inputs")
+                if comparison and not con.execute("""SELECT 1 FROM experiment_comparisons
+                    WHERE baseline_batch=? AND candidate_batch=? AND source_id=? AND baseline_revision=?""",
+                                                  (old["id"], *comparison)).fetchone():
+                    raise Conflict("This request key was already used outside this comparison")
                 return old["id"], False
             if con.execute("SELECT 1 FROM batches WHERE state IN ('queued','loading','processing')").fetchone():
                 raise Conflict("An experiment batch is already running; cancel it or wait for completion")
@@ -395,7 +408,27 @@ class ExperimentStore:
                             (batch_id, source["id"], state,
                              source.get("blocker") if state == "blocked" else None,
                              packed({})))
+                if revision := source.get("revision"):
+                    con.execute("INSERT INTO experiment_revision_runs VALUES(?,?,?)",
+                                (source["id"], revision["revision_id"], batch_id))
+            if comparison:
+                con.execute("""INSERT INTO experiment_comparisons
+                    (candidate_batch,source_id,baseline_revision,baseline_batch,created) VALUES(?,?,?,?,?)""",
+                            (*comparison, batch_id, now))
             return batch_id, True
+
+    def latest_comparison(self, candidate_batch: str, source_id: str) -> dict | None:
+        with self.connect() as con:
+            row = con.execute("""SELECT * FROM experiment_comparisons WHERE candidate_batch=? AND source_id=?
+                ORDER BY created DESC LIMIT 1""", (candidate_batch, source_id)).fetchone()
+            return dict(row) if row else None
+
+    def latest_revision_run(self, source_id: str) -> dict | None:
+        with self.connect() as con:
+            row = con.execute("""SELECT r.batch_id,r.revision_id,b.state FROM experiment_revision_runs r
+                JOIN batches b ON b.id=r.batch_id LEFT JOIN experiment_comparisons c ON c.baseline_batch=b.id
+                WHERE r.source_id=? AND c.baseline_batch IS NULL ORDER BY b.created DESC LIMIT 1""", (source_id,)).fetchone()
+            return dict(row) if row else None
 
     def batch(self, batch_id: str, *, manifest: bool = False) -> dict:
         with self.connect() as con:
@@ -483,6 +516,54 @@ class ExperimentStore:
         with self.connect() as con:
             con.execute("INSERT INTO datasets VALUES(?,?,?,?)", (batch_id, symbol, payload, digest))
         return digest
+
+    def frozen_inputs(self, batch_id: str) -> dict:
+        batch = self.batch(batch_id)
+        progress = batch["progress"]
+        if (batch["state"] not in {"completed", "completed-with-blockers"} or not progress.get("symbols")
+                or not progress.get("effective_last_session") or not progress.get("history_closed_through")
+                or not progress.get("dataset_sha256") or not progress.get("engine_sha256")):
+            raise ValueError("This batch has no complete reproducible input manifest")
+        symbols = progress["symbols"]
+        errors = {error["symbol"]: error["reason"] for error in progress["data_errors"]}
+        with self.connect() as con:
+            digests = {row["symbol"]: row["digest"] for row in con.execute(
+                "SELECT symbol,digest FROM datasets WHERE batch=?", (batch_id,))}
+        if (len(symbols) != len(set(symbols)) or len(errors) != len(progress["data_errors"])
+                or digests.keys() & errors.keys() or digests.keys() | errors.keys() != set(symbols)):
+            raise ValueError("Saved input coverage does not match the resolved symbol universe")
+        manifest = hashlib.sha256()
+        for symbol in symbols:
+            if symbol in digests:
+                manifest.update(f"{symbol}:{digests[symbol]}\n".encode())
+        if manifest.hexdigest() != progress["dataset_sha256"]:
+            raise ValueError("Saved dataset digest does not match the resolved symbol inputs")
+        return {"request": batch["request"], "progress": progress, "digests": digests, "errors": errors}
+
+    def frozen_symbol(self, batch_id: str, symbol: str, expected_digest: str | None) -> tuple[list[dict] | None, list[dict]]:
+        with self.connect() as con:
+            tape = con.execute("SELECT digest,payload FROM datasets WHERE batch=? AND symbol=?", (batch_id, symbol)).fetchone()
+            quarantine = con.execute("SELECT payload FROM quarantine WHERE batch=? AND symbol=?", (batch_id, symbol)).fetchone()
+        rows = None
+        if expected_digest is not None:
+            if tape is None or tape["digest"] != expected_digest or hashlib.sha256(tape["payload"]).hexdigest() != expected_digest:
+                raise ValueError(f"Frozen dataset failed its digest check for {symbol}")
+            rows = unpacked(tape["payload"])
+        elif tape is not None:
+            raise ValueError(f"Unexpected dataset for absent symbol {symbol}")
+        return rows, unpacked(quarantine["payload"]) if quarantine else []
+
+    def variant_coverage(self, batch_id: str, source_id: str, *, holdout: bool = False) -> dict[str, set[str]]:
+        evaluated = {}
+        with self.connect() as con:
+            for row in con.execute("SELECT symbol,payload FROM results WHERE batch=? AND source=?", (batch_id, source_id)):
+                result = unpacked(row["payload"])
+                if holdout:
+                    result = result.get("holdout", {})
+                for name, variant in result.get("variants", {}).items():
+                    if variant.get("status") == "completed":
+                        evaluated.setdefault(name, set()).add(row["symbol"])
+        return evaluated
 
     def save_result(self, batch_id: str, source: str, symbol: str, result: dict) -> None:
         with self.connect() as con:
