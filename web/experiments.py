@@ -9,6 +9,7 @@ from fastapi import Depends, HTTPException, Query, Request
 from fastapi.responses import FileResponse, HTMLResponse, JSONResponse, StreamingResponse
 from pydantic import BaseModel, ConfigDict, Field, ValidationError
 
+from core.experiments.coding_usage import CodingUsage
 from core.experiments.contracts import BatchRequest, CheckpointName, ExpectedParent, RevisionId
 from core.experiments.service import get_service
 from core.experiments.store import Conflict
@@ -36,6 +37,11 @@ class SaveRevision(WorkspaceAction):
 
 class RestoreRevision(WorkspaceAction):
     checkpoint_id: RevisionId
+
+
+class CreditSnapshot(BaseModel):
+    model_config = ConfigDict(extra="forbid", allow_inf_nan=False)
+    amount_usd: float = Field(ge=0, le=1e8)
 
 
 def _failure(exc: Exception) -> JSONResponse:
@@ -134,6 +140,30 @@ def register_experiment_routes(app, templates, ctx) -> None:
             service.checked_source(source_id)
             service.store.restore_revision(ExpectedParent(source_id=source_id, revision_id=body.revision_id), body.checkpoint_id)
             return service.workspace_detail(source_id)
+        except Exception as exc:
+            return _failure(exc)
+
+    @app.get("/api/experiments/coding")
+    def api_coding_summary(source_id: str | None = None, _user: str = Depends(require_login)):
+        try:
+            service = get_service()
+            if source_id:
+                service.checked_source(source_id)
+            return CodingUsage(service.store).summary(source_id)
+        except Exception as exc:
+            return _failure(exc)
+
+    @app.post("/api/experiments/coding/check")
+    def api_coding_check(_user: str = Depends(require_login)):
+        try:
+            return CodingUsage(get_service().store).provider.check()
+        except Exception as exc:
+            return _failure(exc)
+
+    @app.post("/api/experiments/coding/credit-snapshot")
+    def api_coding_credit(body: CreditSnapshot, _user: str = Depends(require_login)):
+        try:
+            return CodingUsage(get_service().store).set_snapshot(body.amount_usd)
         except Exception as exc:
             return _failure(exc)
 

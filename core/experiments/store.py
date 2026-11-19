@@ -117,6 +117,18 @@ class ExperimentStore:
                 CREATE TABLE IF NOT EXISTS experiment_coding_inputs (
                     source_id TEXT NOT NULL, input_id TEXT NOT NULL, revision_id TEXT NOT NULL,
                     payload BLOB NOT NULL, sha256 TEXT NOT NULL, PRIMARY KEY(source_id, input_id));
+                CREATE TABLE IF NOT EXISTS experiment_coding_usage (
+                    event_id TEXT PRIMARY KEY, source_id TEXT NOT NULL, input_id TEXT NOT NULL,
+                    account TEXT NOT NULL, started REAL NOT NULL, ended REAL,
+                    estimated_usd REAL, payload BLOB NOT NULL);
+                CREATE INDEX IF NOT EXISTS experiment_coding_usage_source
+                    ON experiment_coding_usage(source_id, started);
+                CREATE INDEX IF NOT EXISTS experiment_coding_usage_account
+                    ON experiment_coding_usage(account, started);
+                CREATE TABLE IF NOT EXISTS experiment_coding_account_salt (
+                    id INTEGER PRIMARY KEY CHECK(id=1), salt TEXT NOT NULL);
+                CREATE TABLE IF NOT EXISTS experiment_coding_credit_snapshots (
+                    account TEXT PRIMARY KEY, amount_usd REAL NOT NULL, recorded REAL NOT NULL);
                     """)
                     self._initialized = True
             yield con
