@@ -46,6 +46,7 @@ class SettingsError(ValueError):
 
 SECRET_FIELDS: set[str] = {
     "deepseek_api_key",
+    "openai_api_key",
     "tv_sessionid",
     "tv_sessionid_sign",
     "anthropic_api_key",
@@ -193,6 +194,13 @@ GROUPS: list[tuple[str, str, str, list[str]]] = [
         "Video evidence, source writeups and supported daily-rule generation. Uses the selected provider's existing server-side key.",
         ["experiments_store_dir", "experiments_media_python", "experiments_generation_provider", "experiments_generation_model",
          "experiments_generation_timeout_seconds"],
+    ),
+    (
+        "experiment_coding", "Experiment adjustments",
+        "Server-side OpenAI connection and estimated USD rates for GPT-6.2 Sol coding requests.",
+        ["openai_api_key", "experiments_coding_timeout_seconds", "experiments_coding_input_usd_per_million",
+         "experiments_coding_cached_usd_per_million", "experiments_coding_cache_write_usd_per_million",
+         "experiments_coding_output_usd_per_million", "experiments_coding_low_credit_usd"],
     ),
     (
         "vision",
@@ -400,6 +408,13 @@ INFO: dict[str, tuple[str, str]] = {
     "experiments_generation_provider": ("Experiment AI provider", "DeepSeek uses its existing API key and native Flash vision model; Anthropic uses its existing vision key. No silent provider fallback."),
     "experiments_generation_model": ("Experiment analysis model", "Optional vision model override. Blank uses the configured DeepSeek model or Claude's existing vision model."),
     "experiments_generation_timeout_seconds": ("Generation timeout (seconds)", "Deadline for each source-analysis API call; evidence is retained for explicit retry."),
+    "openai_api_key": ("OpenAI API key", "Server-side credential for Experiment Adjustments with gpt-6.2-sol."),
+    "experiments_coding_timeout_seconds": ("Coding request timeout (seconds)", "Timeout for a single strategy coding request."),
+    "experiments_coding_input_usd_per_million": ("Input rate", "Standard USD per million uncached input tokens."),
+    "experiments_coding_cached_usd_per_million": ("Cached input rate", "Standard USD per million cached input tokens."),
+    "experiments_coding_cache_write_usd_per_million": ("Cache write rate", "Standard USD per million tokens written to the 30-minute prompt cache."),
+    "experiments_coding_output_usd_per_million": ("Output rate", "Standard USD per million output tokens, including reasoning."),
+    "experiments_coding_low_credit_usd": ("Low estimated credit threshold", "Warn when the manual credit estimate reaches this USD amount."),
     "vision_confirmation_enabled": ("Enable vision check", "Send a rendered chart to Claude and require CONFIRM before an entry."),
     "vision_min_indicator_confidence": ("Min indicator confidence", "Indicator confidence (0-1) required before the vision check is even attempted."),
     # Notifications

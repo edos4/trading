@@ -45,6 +45,14 @@ class Settings(BaseSettings):
     experiments_generation_provider: Literal["deepseek", "anthropic"] = "deepseek"
     experiments_generation_model: str = ""  # Empty uses the selected provider's model.
     experiments_generation_timeout_seconds: float = Field(300.0, gt=0, le=900)
+    # Separate text-only provider for folder-scoped strategy changes.
+    openai_api_key: str = ""
+    experiments_coding_timeout_seconds: float = Field(120.0, gt=0, le=300)
+    experiments_coding_input_usd_per_million: float = Field(2.0, ge=0, le=10000)
+    experiments_coding_cached_usd_per_million: float = Field(0.10, ge=0, le=10000)
+    experiments_coding_cache_write_usd_per_million: float = Field(2.50, ge=0, le=10000)
+    experiments_coding_output_usd_per_million: float = Field(10.0, ge=0, le=10000)
+    experiments_coding_low_credit_usd: float = Field(5.0, ge=0, le=1e8)
 
     # ── DeepSeek (pattern editing) ────────────────────────────────────────
     # Server-side only; never logged or returned to a client. API model id
