@@ -270,11 +270,11 @@ Implement in the order below. Each numbered step is a place to pause. Mark an im
 
 | Field | Current value |
 | --- | --- |
-| Last verified step | Verify 1. A pre-feature batch reopened, and two concurrent edits from folder 406’s seed persisted byte for byte. Save kept the revision ID, restore created a child, and discard reselected the saved baseline. |
-| Next step | 2a — define the versioned Python entry point, daily-bar fields, import scope and variant output. Route rules through `RuleSpecification`. |
-| Work to resume | Branch `kronos-3`. Phase 1 is in the commit containing this handoff, `experiment-adjustments: persist folder revision history`. Resume from `core/experiments/contracts.py` and `core/experiments/store.py`. |
-| Verification evidence | Phase 1 commands and results are recorded below. |
-| Target-host checks | Pending — isolated Python evaluator (phase 2), coding model access (phase 6), writable Git checkout and identity (phase 10) |
+| Last verified step | Verify 2. Checked candidate output, tested prefix invariance and exercised unavailable isolation. The pattern validator regressions passed against disposable PostgreSQL. |
+| Next step | 3a — join the full published record to its checked catalog entry and materialize URL and notes-only seeds with source pins. |
+| Work to resume | Branch `kronos-3`. Phase 1 is `f072c97`. Phase 2 is in the commit containing this handoff, `experiment-adjustments: validate isolated strategy candidates`. Its contract is in `core/experiments/strategy_validation.py`. |
+| Verification evidence | The Phase 1 and Phase 2 commands and results are recorded below. |
+| Target-host checks | Isolated fixture attempted locally and blocked by unavailable writable delegated cgroup v2. Rerun on the configured target host. Coding model access (phase 6) and writable Git checkout and identity (phase 10) are pending. |
 
 At a pause, update this table with the last verified step, the next concrete action, the branch and commit or uncommitted files, and the exact test command and result. Record any partial work, failing check or unavailable host capability. On resume, inspect the working tree and the named files, rerun the last relevant check, then continue from the first unfinished step. A target-host check can stay pending while work on other capabilities proceeds. Use temporary stores, synthetic bars, mock provider responses and a disposable Git repository for local checks.
 
@@ -290,9 +290,13 @@ At a pause, update this table with the last verified step, the next concrete act
 
 ### Phase 2 — Define and validate the executable contract
 
-- [ ] **2a.** In `core/experiments/`, define the versioned Python entry point, permitted imports, daily-bar fields and variant output described in section 5. Use the same definition for validation and the phase 5 prompt. Route data-only bundles through `rules.RuleSpecification`. Represent notes-only revisions as ineligible for execution.
-- [ ] **2b.** Extend `CandidateRunner` in `core/pattern_edit_worker.py` to select a trusted evaluator. Add the experiment evaluator under `core/experiments/` and preserve the pattern editor’s default. Validate returned variant names, lengths, warmups, sides, exits and finite evidence before constructing a trusted `Variant`. Bind the validation result to the revision and bundle hash.
-- [ ] **Verify 2.** Exercise a valid signal, malformed output, a signal changed by appending future bars, and unavailable isolation. Run `.venv/bin/pytest -q core/test_pattern_edit_validation.py` alongside the new evaluator cases. Run a real isolated fixture on the configured host when available and record the outcome separately from tests using a runner double.
+- [x] **2a.** In `core/experiments/`, define the versioned Python entry point, permitted imports, daily-bar fields and variant output described in section 5. Use the same definition for validation and the phase 5 prompt. Route data-only bundles through `rules.RuleSpecification`. Represent notes-only revisions as ineligible for execution.
+- [x] **2b.** Extend `CandidateRunner` in `core/pattern_edit_worker.py` to select a trusted evaluator. Add the experiment evaluator under `core/experiments/` and preserve the pattern editor’s default. Validate returned variant names, lengths, warmups, sides, exits and finite evidence before constructing a trusted `Variant`. Bind the validation result to the revision and bundle hash.
+- [x] **Verify 2.** Exercise a valid signal, malformed output, a signal changed by appending future bars, and unavailable isolation. Run `.venv/bin/pytest -q core/test_pattern_edit_validation.py` alongside the new evaluator cases. Run a real isolated fixture on the configured host when available and record the outcome separately from tests using a runner double.
+
+- `timeout 60s .venv/bin/pytest -q core/test_pattern_edit_validation.py core/test_experiment_strategy_validation.py` with `PATTERN_EDITOR_TEST_DATABASE_URL` pointing to a temporary PostgreSQL 18 instance reported 23 passed. The experiment tests used a runner double and a separate handwritten fixture for the evaluator harness.
+- `.venv/bin/pytest -q core/test_experiments.py core/test_experiment_strategy_validation.py` reported 70 passed. `git diff --check` passed.
+- `timeout 30s .venv/bin/python -c 'from core.experiments.strategy_validation import validate_strategy; from core.test_experiment_strategy_validation import SOURCE, revision; from core.test_experiments import bars; report = validate_strategy(revision(**{"strategy.py": SOURCE}), bars(20)); print(report.status, report.diagnostic or "")'` reported `unavailable A writable delegated cgroup v2 subtree is required`. The configured local worker stopped before starting the sandbox.
 
 ### Phase 3 — Build reproducible seeds from the catalog
 
