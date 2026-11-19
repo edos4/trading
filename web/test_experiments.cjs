@@ -39,7 +39,7 @@ const batch = {id:'batch-one',state:'completed-with-blockers',request:{market:'u
     {source:'167-stochastic',state:'completed',summary:summary(40)}]};
 const calls = [];
 const importJobs = [];
-let deferred, pendingWorkspace, poll, failPost = false, keyCounter = 0;
+let deferred, pendingWorkspace, poll, failPost = false, keyCounter = 0, frozenRevision = null;
 const positionRows = [];
 const codingJobs = [];
 const draftIds = new Map();
@@ -64,7 +64,9 @@ async function api(url, options={}) {
   if(url==='/api/experiments/runs' && options.method==='POST') {
     if(failPost) { failPost=false; throw new Error('simulated lost response'); }
     if(JSON.parse(options.body).source_ids) {
-      const selected=sources.find(s=>s.id===JSON.parse(options.body).source_ids[0]);
+      const payload=JSON.parse(options.body);
+      const selected=sources.find(s=>s.id===payload.source_ids[0]);
+      frozenRevision=payload.revision || null;
       return {...batch,id:'selected-run',sources:[selected],runs:[{source:selected.id,state:'completed',summary:summary(5)}]};
     }
     return batch;
@@ -93,8 +95,17 @@ async function api(url, options={}) {
     if(url.includes('kind=positions')) return {rows: positionRows, next:null, total:positionRows.length};
     return {rows:[{cursor:1,symbol:'SPY',date:'2020-06-01',variant:'ema-10-50',status:'observed',evidence:{}}],next:null,total:1};
   }
+  if(url.endsWith('/comparison')) {
+    const source_id=url.split('/').at(-2);
+    const run = (run_id, revision_id) => ({run_id,revision_id,state:'completed',assumptions:[],limitations:[]});
+    return {source_id,state:'ready',can_start:true,selected_baseline_id:'seed-url-new',selected_baseline_name:'Saved proxy',
+      candidate:run('selected-run','draft-url-new'),baseline:run('baseline-run','seed-url-new'),
+      samples:[{name:'training',currency:'USD',candidate_coverage:{evaluated_symbols:1},baseline_coverage:{evaluated_symbols:1},partial:true,
+        variants:[{name:'sma-pair',candidate:{net_pnl:5,account_model:'independent-fixed-notional'},
+          baseline:{net_pnl:2,account_model:'independent-fixed-notional'},delta:{net_pnl:3}}]}]};
+  }
   const id=url.split('/folders/')[1];
-  if(id) return {source:sources.find(s=>s.id===id),run:batch.runs.find(s=>s.source===id)};
+  if(id) return {source:{...sources.find(s=>s.id===id),revision:frozenRevision},run:batch.runs.find(s=>s.source===id)};
   return batch;
 }
 const context = {
@@ -284,5 +295,10 @@ vm.runInNewContext(fs.readFileSync(__dirname+'/static/experiments.js','utf8'),co
   await get('exp-workspace-backtest').events.click(); await flush();
   const backtest = calls.filter(c=>c.url==='/api/experiments/runs' && c.options.method==='POST').at(-1);
   assert.deepEqual(JSON.parse(backtest.options.body).revision,{source_id:'url-new',revision_id:'draft-url-new',bundle_hash:'frozen-hash'});
+  assert.ok(descendants(get('exp-comparison-results')).some(el=>el.textContent==='Partial symbol coverage'));
+  assert.ok(descendants(get('exp-comparison-results')).some(el=>el.textContent==='sma-pair'));
+  assert.ok(descendants(get('exp-comparison-links')).some(el=>el.href==='/experiments?batch=baseline-run&folder=url-new'));
+  await get('exp-comparison-start').events.click();
+  assert.equal(JSON.parse(calls.find(c=>c.url.endsWith('/comparison') && c.options.method==='POST').options.body).baseline_id,'seed-url-new');
   console.log('Experiments client: archive, URL generation/retry, selected replay, workspace and stale-response checks passed');
 })().catch(error=>{console.error(error);process.exitCode=1;});

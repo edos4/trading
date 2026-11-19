@@ -12,6 +12,7 @@ from pydantic import BaseModel, ConfigDict, Field, ValidationError
 
 from core.experiments.coding_context import MAX_INSTRUCTION_CHARS, RunReference
 from core.experiments.coding_usage import CodingUsage
+from core.experiments.comparisons import comparison_detail, start_comparison
 from core.experiments.contracts import BatchRequest, CheckpointName, ExpectedParent, RevisionId
 from core.experiments.service import get_service
 from core.experiments.store import Conflict
@@ -54,6 +55,12 @@ class CodingRequest(WorkspaceAction):
 class CreditSnapshot(BaseModel):
     model_config = ConfigDict(extra="forbid", allow_inf_nan=False)
     amount_usd: float = Field(ge=0, le=1e8)
+
+
+class CompareRequest(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    baseline_id: RevisionId
+    idempotency_key: str = Field(min_length=1, max_length=100)
 
 
 def _failure(exc: Exception) -> JSONResponse:
@@ -301,6 +308,20 @@ def register_experiment_routes(app, templates, ctx) -> None:
     async def api_detail(batch_id: str, source_id: str, _user: str = Depends(require_login)):
         try:
             return await asyncio.to_thread(get_service().detail, batch_id, source_id)
+        except Exception as exc:
+            return _failure(exc)
+
+    @app.get("/api/experiments/runs/{batch_id}/folders/{source_id}/comparison")
+    def api_comparison(batch_id: str, source_id: str, _user: str = Depends(require_login)):
+        try:
+            return comparison_detail(get_service(), batch_id, source_id)
+        except Exception as exc:
+            return _failure(exc)
+
+    @app.post("/api/experiments/runs/{batch_id}/folders/{source_id}/comparison", status_code=202)
+    def api_start_comparison(batch_id: str, source_id: str, body: CompareRequest, _user: str = Depends(require_login)):
+        try:
+            return start_comparison(get_service(), batch_id, source_id, body.baseline_id, body.idempotency_key)
         except Exception as exc:
             return _failure(exc)
 

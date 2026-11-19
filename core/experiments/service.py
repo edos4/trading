@@ -82,6 +82,7 @@ class ExperimentService:
         workspace = self.open_workspace(source_id)
         checkpoints = self.store.checkpoints(source_id)
         return {**workspace.model_dump(), "draft": self.workspace_revision(source_id, workspace.draft_id),
+                "latest_run": self.store.latest_revision_run(source_id),
                 "checkpoints": [{"revision_id": revision_id, "name": name}
                                 for revision_id, name in checkpoints.items()]}
 
@@ -219,15 +220,18 @@ class ExperimentService:
             payload.pop("revision")
         batch_id, created = self.store.create(payload, manifest)
         if created:
-            if background:
-                thread = threading.Thread(target=self.execute, args=(batch_id,),
-                                          name=f"experiments-{batch_id[:8]}", daemon=True)
-                with self._lock:
-                    self._threads[batch_id] = thread
-                thread.start()
-            else:
-                self.execute(batch_id)
+            self._launch(batch_id, background=background)
         return self.snapshot(batch_id)
+
+    def _launch(self, batch_id: str, *, background: bool) -> None:
+        if background:
+            thread = threading.Thread(target=self.execute, args=(batch_id,),
+                                      name=f"experiments-{batch_id[:8]}", daemon=True)
+            with self._lock:
+                self._threads[batch_id] = thread
+            thread.start()
+        else:
+            self.execute(batch_id)
 
     def snapshot(self, batch_id: str) -> dict:
         batch = self.store.batch(batch_id, manifest=True)
@@ -277,10 +281,22 @@ class ExperimentService:
             batch = self.store.batch(batch_id, manifest=True)
             request = BatchRequest.model_validate(batch["request"])
             active = [s for s in batch["manifest"] if s["availability"] == "ready"]
-            closed_through = last_closed_session_date(request.market)
-            progress["effective_last_session"] = evaluable_session(request.market, request.end_date,
-                                                                     closed_through=closed_through).isoformat()
-            progress["history_closed_through"] = closed_through.isoformat()
+            frozen_reference = active[0].get("frozen_inputs") if len(active) == 1 else None
+            frozen = self.store.frozen_inputs(frozen_reference["batch_id"]) if frozen_reference else None
+            if frozen:
+                base_progress = frozen["progress"]
+                if (progress["engine_sha256"] != base_progress["engine_sha256"]
+                        or base_progress["dataset_sha256"] != frozen_reference["dataset_sha256"]):
+                    raise ValueError("Frozen comparison inputs or engine version changed")
+                progress.update({key: base_progress[key] for key in ("effective_last_session", "history_closed_through")})
+                progress["frozen_inputs_batch_id"] = frozen_reference["batch_id"]
+                if request.market == "us" and request.txn_cost_pct is None:
+                    request = request.model_copy(update={"txn_cost_pct": base_progress["txn_cost_pct"]})
+            else:
+                closed_through = last_closed_session_date(request.market)
+                progress["effective_last_session"] = evaluable_session(request.market, request.end_date,
+                                                                         closed_through=closed_through).isoformat()
+                progress["history_closed_through"] = closed_through.isoformat()
             progress["trial_families"] = sorted({s["family_id"] for s in active if s.get("family_id")})
             progress["evaluation"] = {"holdout_start": str(request.holdout_start) if request.holdout_start else None,
                                       "metric": "net P&L per variant", "selection": "all trials retained",
@@ -290,7 +306,7 @@ class ExperimentService:
             if not active:
                 self.store.finish(batch_id, "completed-with-blockers")
                 return
-            symbols = self.enumerate_symbols(request.market, request.symbols, request.n_symbols)
+            symbols = frozen["progress"]["symbols"] if frozen else self.enumerate_symbols(request.market, request.symbols, request.n_symbols)
             if not symbols:
                 raise ValueError("No history symbols were available; the batch cannot be evaluated")
             progress.update(total_symbols=len(symbols), symbols=symbols,
@@ -304,13 +320,20 @@ class ExperimentService:
                     "with_history": len(symbols),
                     "order": get_market(request.market).universe_order,
                 }
+            progress["effective_settings"] = {**request.model_dump(mode="json", exclude={"idempotency_key", "source_ids", "revision"}),
+                                               "txn_cost_pct": progress["txn_cost_pct"], "fee_model": progress["fee_model"],
+                                               "effective_last_session": progress["effective_last_session"]}
             summaries = {s["id"]: _empty_summary(s) for s in active}
             failures = set()
             dataset_hash = hashlib.sha256()
             # One symbol stays on this thread. Two or more share a process pool;
             # results are still merged in symbol order.
-            progress["scan_workers"] = min(self.workers, len(symbols)) if self.workers > 1 and len(symbols) > 1 else 1
-            if progress["scan_workers"] > 1:
+            progress["scan_workers"] = min(self.workers, len(symbols)) if not frozen else 1
+            if frozen:
+                self._scan_frozen(batch_id, request, active, summaries, failures, dataset_hash, progress, frozen)
+                if dataset_hash.hexdigest() != frozen_reference["dataset_sha256"]:
+                    raise ValueError("Baseline replay dataset differs from the candidate inputs")
+            elif progress["scan_workers"] > 1:
                 self._scan_parallel(batch_id, request, active, symbols, summaries, failures, dataset_hash, progress)
             else:
                 self._scan_sequential(batch_id, request, active, symbols, summaries, failures, dataset_hash, progress)
@@ -420,6 +443,22 @@ class ExperimentService:
             if not self.store.heartbeat(batch_id, "processing", dict(progress)):
                 raise Cancelled()
 
+    def _scan_frozen(self, batch_id: str, request: BatchRequest, active: list[dict], summaries: dict,
+                     failures: set[str], dataset_hash, progress: dict, frozen: dict) -> None:
+        for index, symbol in enumerate(progress["symbols"]):
+            if self.store.cancelled(batch_id):
+                raise Cancelled()
+            progress["current_symbol"] = symbol
+            rows, issues = self.store.frozen_symbol(progress["frozen_inputs_batch_id"], symbol, frozen["digests"].get(symbol))
+            if rows is None:
+                outcome = {"issues": issues, "frozen_history_error": frozen["errors"][symbol]}
+            else:
+                outcome = scan_symbol({"symbol": symbol, "request": request.model_dump(mode="json"), "sources": active,
+                                       "store_root": str(self.store.root), "batch_id": batch_id, "rows": rows,
+                                       "effective_session": progress["effective_last_session"], "issues": issues})
+            self._record_parallel_symbol(batch_id, request, active, summaries, failures, dataset_hash, progress,
+                                         index=index, symbol=symbol, record={"outcome": outcome, "parent_rows": rows})
+
     def _scan_parallel(self, batch_id: str, request: BatchRequest, active: list[dict], symbols: list[str],
                        summaries: dict, failures: set[str], dataset_hash, progress: dict) -> None:
         """Replay symbols on a process pool and merge them in list order."""
@@ -526,7 +565,8 @@ class ExperimentService:
                                 record: dict) -> None:
         outcome = record["outcome"]
         issues = outcome.get("issues") or []
-        error = outcome.get("error")
+        frozen_error = outcome.get("frozen_history_error")
+        error = outcome.get("error") or frozen_error
         if error is None and outcome.get("error_type"):
             error = _history_exception(outcome["error_type"], outcome.get("error_text") or "")
         cancelled = bool(outcome.get("cancelled"))
@@ -537,7 +577,7 @@ class ExperimentService:
             progress["quarantined_rows"] += len(issues)
         if error is not None:
             log.warning(f"Experiments | history failed for {symbol}: {type(error).__name__}")
-            progress["data_errors"].append({"symbol": symbol, "reason": _data_error(error)})
+            progress["data_errors"].append({"symbol": symbol, "reason": frozen_error or _data_error(error)})
             progress["completed_symbols"] = index + 1
             for source in active:
                 summary = summaries[source["id"]]
@@ -689,11 +729,15 @@ def _merge(summary: dict, result: dict) -> None:
     summary["signal_count"] += sum(v.get("funnel", {}).get("raw", 0) for v in result["variants"].values())
     summary["trade_count"] += len(result["trades"])
     summary["open_count"] += len(result["positions"])
+    open_counts = defaultdict(int)
+    for position in result["positions"]:
+        open_counts[position["variant"]] += 1
     for name, values in result["variants"].items():
         if values["status"] != "completed":
             continue
         total = summary["variants"].setdefault(name, {"status": "completed", "kind": values["kind"],
                                                      "account_model": values["account_model"], "funnel": {}})
+        total["open_count"] = total.get("open_count", 0) + open_counts[name]
         for key, value in values.items():
             if key in {"status", "kind", "account_model", "funnel"}:
                 continue

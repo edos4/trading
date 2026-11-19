@@ -270,10 +270,10 @@ Implement in the order below. Each numbered step is a place to pause. Mark an im
 
 | Field | Current value |
 | --- | --- |
-| Last verified step | Verify 8. Frozen revisions matched native fills, exits, controls and P&L on the sequential and spawned paths. Eligibility, holdout invariance and legacy manifests passed. |
-| Next step | 9a — replay saved baselines from the completed candidate batch’s frozen inputs and check comparability. |
-| Work to resume | Branch `kronos-3`. Phases 1–7 are `f072c97`, `af7c07c`, `21d39b2`, `ba6b567`, `47a3ab8`, `57c0278` and `a719ae4`. Phase 8 is in the commit containing this handoff, `experiment-adjustments: backtest pinned strategy revisions`. Start with `ExperimentService.execute`, `revision_replay.py` and the dataset digests. |
-| Verification evidence | Phase 1 through Phase 8 commands and results are recorded below. |
+| Last verified step | Verify 9. Baselines replayed the candidate’s frozen tape and missing-symbol records with the live loaders disabled. The comparison retained run links, labeled partial coverage and withheld differences for unmatched variants and invalid digests. |
+| Next step | 10a — preview and commit only a saved, validated and completed revision’s allowlisted export. |
+| Work to resume | Branch `kronos-3`. Phases 1–8 are `f072c97`, `af7c07c`, `21d39b2`, `ba6b567`, `47a3ab8`, `57c0278`, `a719ae4` and `6a4a748`. Phase 9 is in the commit containing this handoff, `experiment-adjustments: compare revisions on frozen inputs`. Use `experiment_revision_runs` to link the exact saved revisions to results. |
+| Verification evidence | Phase 1 through Phase 9 commands and results are recorded below. |
 | Target-host checks | Isolated fixture blocked locally by unavailable writable delegated cgroup v2. Live coding model check pending because `OPENAI_API_KEY` is missing locally. Check writable Git checkout and identity in Phase 10. |
 
 At a pause, update this table with the last verified step, the next concrete action, the branch and commit or uncommitted files, and the exact test command and result. Record any partial work, failing check or unavailable host capability. On resume, inspect the working tree and the named files, rerun the last relevant check, then continue from the first unfinished step. A target-host check can stay pending while work on other capabilities proceeds. Use temporary stores, synthetic bars, mock provider responses and a disposable Git repository for local checks.
@@ -351,9 +351,11 @@ At a pause, update this table with the last verified step, the next concrete act
 
 ### Phase 9 — Compare revisions on frozen inputs
 
-- [ ] **9a.** Extend `core/experiments/store.py` and `service.py` to persist and read each completed batch’s rows, warmup, resolved universe, missing-symbol records and effective settings. Rerun the selected baseline against the candidate batch’s frozen inputs and retain both run IDs. Verify dataset digests, coverage, accounting basis and engine/evaluator versions before calculating a delta.
-- [ ] **9b.** In `web/static/experiments.js`, show baseline and candidate by named variant, revision and run ID. Display accounting basis, holdout and coverage, and link each side to its saved results. Explain missing or incomparable baselines.
-- [ ] **Verify 9.** Change the live universe and make the history loader raise after the first run. A baseline replay must still reproduce the saved inputs and result. Check a mismatched digest, a missing variant and partial coverage. Rerun the phase 8 suites and the JS suite.
+- [x] **9a.** Extend `core/experiments/store.py` and `service.py` to persist and read each completed batch’s rows, warmup, resolved universe, missing-symbol records and effective settings. Rerun the selected baseline against the candidate batch’s frozen inputs and retain both run IDs. Verify dataset digests, coverage, accounting basis and engine/evaluator versions before calculating a delta.
+- [x] **9b.** In `web/static/experiments.js`, show baseline and candidate by named variant, revision and run ID. Display accounting basis, holdout and coverage, and link each side to its saved results. Explain missing or incomparable baselines.
+- [x] **Verify 9.** Change the live universe and make the history loader raise after the first run. A baseline replay must still reproduce the saved inputs and result. Check a mismatched digest, a missing variant and partial coverage. Rerun the phase 8 suites and the JS suite.
+
+- `timeout 60s .venv/bin/pytest -q core/test_experiments.py core/test_experiments_audit.py web/test_experiments_api.py core/test_experiment_revision_replay.py core/test_experiment_comparisons.py` reported 123 passed with local socket access. `node web/test_experiments.cjs` and `git diff --check` passed.
 
 ### Phase 10 — Commit a saved revision and verify the full workflow
 
