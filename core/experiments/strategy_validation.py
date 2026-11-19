@@ -2,6 +2,8 @@
 from __future__ import annotations
 
 import ast
+import math
+from datetime import date, timedelta
 from pathlib import Path
 from typing import Annotated, Literal, Sequence
 
@@ -64,6 +66,7 @@ class StrategyValidation(BaseModel):
     contract_version: str | None
     status: Literal["ready", "ineligible", "invalid", "unavailable"]
     diagnostic: str | None = None
+    execution_policy: str | None = None
 
 
 def _check_python_source(source: bytes) -> None:
@@ -138,11 +141,11 @@ def _check_prefix(original: list[_Signals], comparison: list[_Signals], count: i
 
 def validate_strategy(revision: ExperimentRevision, rows: list[dict], *, split: int | None = None,
                       runner: CandidateRunner | None = None, allowed_sides: frozenset[int] = _SHORT_LONG,
-                      blocker: str | None = None, cancel=None) -> StrategyValidation:
+                      blocker: str | None = None, policy: str | None = None, cancel=None) -> StrategyValidation:
     bundle = revision.bundle
     version = {"rules": RULES_VERSION, "python": PYTHON_VERSION, "notes-only": None}[bundle.format]
     report = {"source_id": revision.source_id, "revision_id": revision.revision_id,
-              "bundle_hash": revision.bundle_hash, "contract_version": version}
+              "bundle_hash": revision.bundle_hash, "contract_version": version, "execution_policy": policy}
     if blocker or version is None:
         return StrategyValidation(**report, status="ineligible",
                                   diagnostic=blocker or "This revision contains notes only")
@@ -173,3 +176,13 @@ def validate_strategy(revision: ExperimentRevision, rows: list[dict], *, split: 
     except (EditError, ValueError) as exc:
         return StrategyValidation(**report, status="invalid", diagnostic=str(exc)[:500])
     return StrategyValidation(**report, status="ready")
+
+
+def validation_tape() -> list[dict]:
+    rows = []
+    start = date(2016, 1, 4)
+    for i in range(1700):
+        close = 100 + i * .01 + 22 * math.sin(i / 88) + 1.5 * math.sin(i / 3) + (i // 75 % 4) * 6
+        rows.append({"date": (start + timedelta(days=i)).isoformat(), "open": close + (.25 if i % 2 else -.25),
+                     "high": close + .8, "low": close - .8, "close": close, "volume": 10000 + i % 31})
+    return rows
