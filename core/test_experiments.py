@@ -3,7 +3,9 @@ from __future__ import annotations
 
 import hashlib
 import math
+import sqlite3
 import time
+from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from unittest.mock import patch
@@ -16,13 +18,15 @@ from pydantic import ValidationError
 
 from core.experiments.adapters import SPECS, variants
 from core.experiments.catalog import catalog, sources
-from core.experiments.contracts import BatchRequest
+from core.experiments.contracts import (
+    BatchRequest, ExpectedParent, RevisionBundle, RevisionMessageInput, SourcePins,
+)
 from core.experiments.history import (
     HistoryUnavailable, available_symbols, frame, load_symbol, normalize_bars, resolve_universe,
 )
 from core.experiments.replay import Cancelled, replay
 from core.experiments.service import ExperimentService
-from core.experiments.store import Conflict, ExperimentStore
+from core.experiments.store import Conflict, ExperimentStore, packed
 
 
 def bars(n: int = 700, *, flat: bool = False) -> list[dict]:
@@ -399,6 +403,95 @@ def test_store_idempotency_active_conflicts_and_interruption(tmp_path):
     assert store.batch(batch)["state"] == "interrupted"
     assert store.runs(batch)[0]["state"] == "interrupted"
     assert store.create({**raw,"idempotency_key":"two"},manifest)[1]
+
+
+def test_revision_bundle_preserves_bytes_and_enforces_file_boundary():
+    notes = "\ufeffOriginal notes\r\nCafé  \r\n".encode()
+    strategy = b"# original strategy\r\n"
+    bundle = RevisionBundle.from_files({"notes.md": notes, "strategy.py": strategy})
+    assert bundle.format == "python"
+    assert bundle.files == {"notes.md": notes, "strategy.py": strategy}
+    assert bundle.bundle_hash == RevisionBundle.from_files({"strategy.py": strategy, "notes.md": notes}).bundle_hash
+    assert bundle.bundle_hash != RevisionBundle.from_files({"notes.md": notes, "strategy.py": strategy.rstrip()}).bundle_hash
+    assert RevisionBundle.from_files({"notes.md": notes, "rules.json": b"{}"}).format == "rules"
+    for invalid in (
+        {"../notes.md": notes}, {"engine.py": strategy}, {"strategy.py": strategy},
+        {"notes.md": notes, "strategy.py": strategy, "rules.json": b"{}"},
+        {"notes.md": b"\xff"}, {"notes.md": b" " * (128 * 1024 + 1)},
+    ):
+        with pytest.raises(ValueError):
+            RevisionBundle.from_files(invalid)
+
+
+def test_workspace_upgrades_old_store_and_retains_revision_history(tmp_path):
+    store = ExperimentStore(tmp_path)
+    source_id = "406-qwerty-pi-research-1HHCmscLAJ"
+    other_source = "167-cryptology-1FQHTLNwzH"
+    old_manifest = [{"id": source_id, "availability": "ready"}]
+    old_request = request().model_dump(mode="json")
+    # Create a batch before the workspace tables exist, using the old schema.
+    with sqlite3.connect(store.path) as con:
+        con.execute("""CREATE TABLE batches (
+            id TEXT PRIMARY KEY, request_hash TEXT NOT NULL,
+            idempotency_key TEXT NOT NULL UNIQUE, request BLOB NOT NULL,
+            manifest BLOB NOT NULL, state TEXT NOT NULL, created REAL NOT NULL,
+            updated REAL NOT NULL, lease_until REAL NOT NULL,
+            cancel INTEGER NOT NULL DEFAULT 0, progress BLOB NOT NULL, error TEXT)""")
+        con.execute("INSERT INTO batches VALUES(?,?,?,?,?,?,?,?,?,?,?,?)",
+                    ("old-batch", "old-hash", old_request["idempotency_key"], packed(old_request),
+                     packed(old_manifest), "completed", 1, 2, 0, 0, packed({"stage": "completed"}), None))
+    assert store.batch("old-batch", manifest=True)["manifest"] == old_manifest
+
+    pins = SourcePins(writeup_sha256="a" * 64, plan_sha256="b" * 64, execution_policy="ema-test")
+    seed_bundle = RevisionBundle.from_files({"notes.md": b"Seed\r\n", "strategy.py": b"# OR\r\n"})
+    initial = store.initialize_workspace(source_id, seed_bundle, pins)
+    parent = ExpectedParent(source_id=source_id, revision_id=initial.draft_id)
+    assert store.initialize_workspace(source_id, seed_bundle, pins) == initial
+
+    def edit(text: str):
+        bundle = RevisionBundle.from_files({"notes.md": text.encode(), "strategy.py": b"# AND\r\n"})
+        messages = (RevisionMessageInput(role="user", content=text),
+                    RevisionMessageInput(role="assistant", content="Changed the fourth rule."))
+        return ExperimentStore(tmp_path).publish_candidate(parent, bundle, model="test-model", messages=messages)
+
+    with ThreadPoolExecutor(max_workers=2) as pool:
+        edits = list(pool.map(edit, ("Edit A\r\n", "Edit B\r\n")))
+    assert sum(selected for _, selected in edits) == 1
+    (sibling, _), (selected, _) = sorted(edits, key=lambda item: item[1])
+    assert sibling.parent_id == selected.parent_id == initial.draft_id
+
+    store = ExperimentStore(tmp_path)
+    assert store.batch("old-batch", manifest=True)["manifest"] == old_manifest
+    assert store.workspace(source_id).draft_id == selected.revision_id
+    for candidate, _ in edits:
+        reopened = store.revision(source_id, candidate.revision_id)
+        assert reopened.bundle.files == candidate.bundle.files
+        assert reopened.bundle_hash == candidate.bundle_hash
+        assert reopened.pins == pins and reopened.model == "test-model"
+        messages = store.revision_messages(source_id, reopened.revision_id)
+        assert [message.role for message in messages] == ["user", "assistant"]
+        assert messages[0].content.encode() == reopened.bundle.files["notes.md"]
+
+    store.initialize_workspace(other_source, seed_bundle, pins)
+    with pytest.raises(KeyError):
+        store.revision(other_source, selected.revision_id)
+    with pytest.raises(KeyError):
+        store.revision_messages(other_source, sibling.revision_id)
+    with pytest.raises(Conflict):
+        store.save_revision(parent, "Stale save")
+
+    current = ExpectedParent(source_id=source_id, revision_id=selected.revision_id)
+    saved = store.save_revision(current, "Fourth panel AND")
+    assert saved.baseline_id == saved.draft_id == selected.revision_id
+    assert store.checkpoints(source_id)[selected.revision_id] == "Fourth panel AND"
+    assert store.revision(source_id, saved.baseline_id) == selected
+    restored = store.restore_revision(current, initial.draft_id)
+    assert restored.revision_id != initial.draft_id
+    assert restored.parent_id == initial.draft_id
+    assert restored.bundle.files == seed_bundle.files and restored.bundle_hash == seed_bundle.bundle_hash
+    assert store.workspace(source_id).baseline_id == selected.revision_id
+    assert store.discard_draft(ExpectedParent(source_id=source_id, revision_id=restored.revision_id)) == saved
+    assert store.revision(source_id, restored.revision_id) == restored
 
 
 def test_evidence_pagination_is_complete_and_batch_isolated(tmp_path):
