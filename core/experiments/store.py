@@ -643,6 +643,25 @@ class ExperimentStore:
                 raise KeyError("No frozen history for this symbol")
             return unpacked(row["payload"])
 
+    def exit_decision(self, batch_id: str, source: str, position: dict) -> dict | None:
+        """Find the recorded exit decision for one holding in its frozen sample."""
+        if trigger := position.get("exit_trigger"):
+            return trigger
+        # Most policies save the decision in the symbol's signal tape only.
+        # A variant holds at most one position per symbol at any given time.
+        with self.connect() as con:
+            row = con.execute("SELECT payload FROM results WHERE batch=? AND source=? AND symbol=?",
+                              (batch_id, source, position["symbol"])).fetchone()
+        if row is None:
+            return None
+        sample = unpacked(row["payload"])
+        if position["record_kind"].startswith("holdout-"):
+            sample = sample.get("holdout", {})
+        last_day = position.get("exit_date") or position["date"]
+        return next((event for event in sample.get("signals", [])
+                     if event["status"] == "exit-queued" and event["variant"] == position["variant"]
+                     and position["entry_date"] <= event["date"] <= last_day), None)
+
     def record(self, batch_id: str, source: str, cursor: int) -> dict:
         with self.connect() as con:
             row = con.execute("SELECT payload,kind FROM evidence WHERE batch=? AND source=? AND seq=?",
