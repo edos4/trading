@@ -6,7 +6,7 @@
   const state = {sources: [], catalogSources: [], batch: null, selected: null, detail: null, tab: "positions", next: null,
     epoch: 0, tableEpoch: 0, pollBusy: false, rows: [], loadedMore: false, submitting: false,
     pendingSubmission: null, folderSignature: null, doc: "writeup",
-    workspace: null, workspaceEpoch: 0, workspaceBusy: false, workspaceError: null, workspaceOpened: false,
+    workspace: null, workspaceEpoch: 0, workspaceBusy: false, workspaceError: null,
     coding: {jobs: [], account: null, busy: false, check: null}, codingPrompts: new Map(),
     comparison: {busy: false, data: null, error: null, pendingKey: null},
     gitCapability: null, commit: {busy: false, preview: null, error: null},
@@ -342,7 +342,7 @@
     return `/api/experiments/sources/${encodeURIComponent(state.selected)}/workspace`;
   }
   function canEditWorkspace() {
-    return Boolean(state.workspace?.source_id === state.selected && !state.workspaceBusy && $("exp-run-scope").value === "selected");
+    return Boolean(state.workspace?.source_id === state.selected && !state.workspaceBusy);
   }
   function renderWorkspace() {
     const valid = state.sources.some(source => source.id === state.selected);
@@ -357,8 +357,8 @@
     $("exp-workspace-open").disabled = state.workspaceBusy;
     $("exp-workspace-review").hidden = !workspace;
     $("exp-workspace-status").textContent = !valid ? "Select a folder to edit its strategy." :
-      state.workspaceBusy ? "Loading workspace…" : $("exp-run-scope").value !== "selected" ?
-      "Set Run scope to Selected experiment to edit this workspace." : "";
+      state.workspaceBusy ? "Loading workspace…" : saved && !workspace ?
+      "Open the workspace to edit this folder's strategy." : "";
     $("exp-workspace-error").hidden = !state.workspaceError;
     $("exp-workspace-error").textContent = state.workspaceError || "";
     const editable = canEditWorkspace();
@@ -466,7 +466,7 @@
   function renderComparison() {
     const compare = state.comparison, data = compare.data, target = comparisonTarget();
     $("exp-comparison").hidden = !target;
-    $("exp-comparison-start").disabled = !data?.can_start || compare.busy || $("exp-run-scope").value !== "selected";
+    $("exp-comparison-start").disabled = !data?.can_start || compare.busy;
     $("exp-comparison-start").textContent = data?.selected_baseline_name ? `Replay ${data.selected_baseline_name}` : "Replay saved baseline";
     const earlier = state.workspace && data?.candidate.revision_id !== state.workspace.draft_id;
     const include = $("exp-coding-run"), previous = include.value;
@@ -641,7 +641,6 @@
   async function workspaceRequest(action, payload, loadCoding = true) {
     if (state.workspaceBusy) return;
     if (!state.sources.some(source => source.id === state.selected)) { renderWorkspace(); return; }
-    if (state.batch && !state.workspaceOpened) { renderWorkspace(); return; }
     const epoch = ++state.workspaceEpoch;
     const endpoint = workspacePath() + (action ? `/${action}` : "");
     state.workspaceBusy = true; state.workspaceError = null; renderWorkspace();
@@ -692,7 +691,7 @@
     state.selected = id; state.detail = null; state.loadedMore = false;
     const epoch = ++state.epoch; ++state.tableEpoch;
     ++state.workspaceEpoch;
-    state.workspace = null; state.workspaceBusy = false; state.workspaceError = null; state.workspaceOpened = false;
+    state.workspace = null; state.workspaceBusy = false; state.workspaceError = null;
     state.coding = {jobs: [], account: null, busy: false, check: null};
     state.comparison = {busy:false, data:null, error:null, pendingKey:null};
     state.commit = {busy:false, preview:null, error:null};
@@ -918,7 +917,8 @@
         txn_cost_pct:$("exp-cost").value === "" ? null : Number($("exp-cost").value)/100,
         holdout_start:$("exp-holdout").value || null, short_policy:$("exp-shorts").value || "exclude", borrow_rate:Number($("exp-borrow").value || 3)/100,
         end_policy:$("exp-end-policy").value};
-      if ($("exp-run-scope").value === "selected") {
+      if (revision) draft.source_ids = [revision.source_id];
+      else if ($("exp-run-scope").value === "selected") {
         if (!state.selected) throw new Error("Choose an experiment first.");
         draft.source_ids = [state.selected];
       }
@@ -973,7 +973,7 @@
     } catch(error) { message(error); }
   });
   document.querySelectorAll("[data-exp-tab]").forEach(button => button.addEventListener("click", () => showTab(button.dataset.expTab)));
-  $("exp-workspace-open").addEventListener("click", () => { state.workspaceOpened = true; return workspaceRequest(); });
+  $("exp-workspace-open").addEventListener("click", () => workspaceRequest());
   $("exp-comparison-start").addEventListener("click", () => {
     if (!$("exp-comparison-start").disabled) return refreshComparison(true);
   });

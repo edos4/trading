@@ -377,11 +377,12 @@ def register_experiment_routes(app, templates, ctx) -> None:
             import pandas as pd
             from analysis.chart_renderer import build_trade_viewer_payload
 
-            detail = get_service().detail(batch_id, source_id)
-            evidence = get_service().store.record(batch_id, source_id, record) if record else {}
+            service = get_service()
+            detail = service.detail(batch_id, source_id)
+            evidence = service.store.record(batch_id, source_id, record) if record else {}
             if evidence and evidence.get("symbol") != symbol:
                 raise ValueError("Chart record belongs to a different symbol")
-            rows = get_service().store.chart(batch_id, symbol)
+            rows = service.store.chart(batch_id, symbol)
             if len(rows) < 2:
                 raise ValueError("Not enough frozen bars to chart")
             frame = pd.DataFrame(rows)
@@ -400,17 +401,26 @@ def register_experiment_routes(app, templates, ctx) -> None:
                                                 exit_time=evidence.get("exit_date"))
             candle_dates = {c["time"] for c in payload["candles"]}
             payload["markers"] = []
-            def marker(day, label, color, shape="circle"):
+            trade_record = evidence.get("record_kind", "").removeprefix("holdout-") in {"trades", "positions"}
+
+            def marker(day, label, color, shape="circle", position="aboveBar"):
                 if day in candle_dates:
                     payload["markers"].append({"time": day, "text": label, "color": color,
-                                               "shape": shape, "position": "aboveBar"})
-            if evidence.get("record_kind", "").removeprefix("holdout-") in {"trades", "positions"}:
-                marker(evidence.get("signal_date"), "Decision", "#e3a539")
-                marker(evidence.get("entry_date"), "Filled " + evidence["action"], "#409ded",
-                       "arrowUp" if evidence["action"] == "BUY" else "arrowDown")
-                trigger = evidence.get("exit_trigger", {})
-                marker(trigger.get("date"), trigger.get("reason"), "#ee9955")
-                marker(evidence.get("exit_date"), "Exit fill", "#cd6f7b")
+                                               "shape": shape, "position": position,
+                                               "kind": "trade" if trade_record else "event"})
+
+            if trade_record:
+                entry_side = evidence["action"]
+                exit_side = "SELL" if entry_side == "BUY" else "BUY"
+                trigger = service.store.exit_decision(batch_id, source_id, evidence) or {}
+                for side, decision, fill in (
+                    (entry_side, evidence.get("signal_date"), evidence.get("entry_date")),
+                    (exit_side, trigger.get("date"), evidence.get("exit_date")),
+                ):
+                    buy = side == "BUY"
+                    marker(decision, f"{side} signal", "#e3a539", position="aboveBar" if buy else "belowBar")
+                    marker(fill, f"Filled {side}", "#409ded" if buy else "#e57373",
+                           "arrowUp" if buy else "arrowDown", "belowBar" if buy else "aboveBar")
                 trail = [{"time": p["date"], "value": p["active_stop"]} for p in evidence.get("trail_history", [])
                          if p["date"] in candle_dates]
                 if trail:

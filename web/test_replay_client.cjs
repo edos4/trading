@@ -140,6 +140,7 @@ vm.runInContext(fs.readFileSync('web/static/app.js','utf8'),context);
   assert.equal(drawMounts.at(-1).guidance, undefined); // no rail confirmation claim on a correction-only chart
   const data = {
     candles:['2024-01-02','2024-01-03','2024-01-04'].map(time=>({time,open:10,high:12,low:8,close:10})),
+    markers:[{time:'2024-01-03',text:'Pivot'}, {time:'2024-01-04',kind:'trade',text:'Filled SELL'}],
     rsi14:[{time:'2024-01-04', value:40}],
     segments:[{data:[{time:'2024-01-02',value:11},{time:'2024-01-04',value:11}],style:'--',color:'#ffeb3b',label:'Pattern'}],
     trendlines:['-','--',':'].map((style, index)=>({
@@ -199,6 +200,7 @@ vm.runInContext(fs.readFileSync('web/static/app.js','utf8'),context);
   added = lines.length;
   const draws = drawMounts.length;
   get('replay-chart-host').children.at(-1).children[0].events.click();  // patterns off
+  assert.deepEqual(candleSeries.at(-1).markers, [data.markers[1]]);
   assert.equal(lines.length, added); // no overlay series, no correction layer
   assert.equal(drawMounts.length, draws);
   window.TVChart.unmount();
