@@ -283,11 +283,15 @@ def test_folder_drilldown_pagination_export_and_frozen_chart(app_client):
     assert chart.status_code == 200,chart.text
     assert chart.json()["replay_id"] == batch["id"]
     assert chart.json()["candles"][-1]["time"] <= "2021-11-30"
-    trade=client.get(root+"/records?kind=trades&limit=1").json()["rows"][0]
-    saved_chart=client.get(root+f"/chart?symbol=SPY&record={trade['cursor']}")
+    trade = client.get(root+"/records?kind=trades&limit=1").json()["rows"][0]
+    saved_chart = client.get(root+f"/chart?symbol=SPY&record={trade['cursor']}")
     assert saved_chart.status_code == 200
     assert any(level["title"] == "entry" for level in saved_chart.json()["levels"])
-    assert "Exit fill" in [marker["text"] for marker in saved_chart.json()["markers"]]
+    exit_signal, = [s for s in lines if s["kind"] == "signals" and s["status"] == "exit-queued"
+                    and s["variant"] == trade["variant"] and trade["entry_date"] <= s["date"] < trade["exit_date"]]
+    assert [(m["text"], m["time"], m["shape"]) for m in saved_chart.json()["markers"]] == [
+        ("BUY signal", trade["signal_date"], "circle"), ("Filled BUY", trade["entry_date"], "arrowUp"),
+        ("SELL signal", exit_signal["date"], "circle"), ("Filled SELL", trade["exit_date"], "arrowDown")]
     signal = first["rows"][0]
     chart = client.get(root+f"/chart?symbol=SPY&record={signal['cursor']}").json()
     assert [marker["text"] for marker in chart["markers"]] == [signal["status"].replace("-", " ")]
@@ -320,7 +324,7 @@ def test_cancel_and_conflict_are_http_errors_not_generic_server_failures(app_cli
 def test_holdout_evidence_and_export_are_separate(app_client):
     client, _, service = app_client
     batch = service.submit(BatchRequest(start_date="2020-06-01", end_date="2021-11-30",
-        holdout_start="2021-06-01", idempotency_key="holdout-test"), background=False)
+        holdout_start="2021-06-01", short_policy="assume-borrow", idempotency_key="holdout-test"), background=False)
     src = next(s["id"] for s in catalog() if s["number"] == 120)
     path = f"/api/experiments/runs/{batch['id']}/folders/{src}"
     assert batch["progress"]["evaluation"]["holdout_start"] == "2021-06-01"
@@ -330,6 +334,40 @@ def test_holdout_evidence_and_export_are_separate(app_client):
     assert rows and all(t["signal_date"] >= "2021-06-01" for t in rows)
     exported = [json.loads(line) for line in client.get(path+"/export").text.splitlines()]
     assert sum(row["kind"]=="holdout-trades" for row in exported) == len(rows)
+    short = next(t for t in rows if t["action"] == "SELL")
+    cover, = [s for s in exported if s["kind"] == "holdout-signals" and s["status"] == "exit-queued"
+              and s["variant"] == short["variant"] and short["entry_date"] <= s["date"] < short["exit_date"]]
+    chart = client.get(path+f"/chart?symbol=SPY&record={short['cursor']}").json()
+    assert [(m["text"], m["time"], m["position"]) for m in chart["markers"]] == [
+        ("SELL signal", short["signal_date"], "belowBar"), ("Filled SELL", short["entry_date"], "aboveBar"),
+        ("BUY signal", cover["date"], "aboveBar"), ("Filled BUY", short["exit_date"], "belowBar")]
+
+
+def test_exit_fill_and_decision_are_independent(app_client):
+    client, _, service = app_client
+    store = service.store
+    source = next(s for s in catalog() if s["number"] == 400)
+    request = BatchRequest(start_date="2019-06-03", end_date="2019-06-13", idempotency_key="chart-exits")
+    batch, _ = store.create(request.model_dump(mode="json"), [source])
+    history = bars(9)
+    store.dataset(batch, "SPY", history)
+    days = [bar["date"] for bar in history]
+    holding = {"symbol": "SPY", "action": "BUY", "variant": "research", "signal_date": days[0],
+               "entry_date": days[1], "entry_price": 100}
+    forced = {**holding, "exit_date": days[8], "exit_price": 101, "exit_reason": "end-date-liquidation"}
+    pending = {**holding, "variant": "other", "signal_date": days[4], "entry_date": days[5], "date": days[8]}
+    decision = {"symbol": "SPY", "variant": "other", "status": "exit-queued", "action": "SELL", "date": days[7]}
+    store.save_result(batch, source["id"], "SPY", {
+        "positions": [pending], "trades": [forced], "signals": [{**decision, "date": days[2]}, decision]})
+    root = f"/api/experiments/runs/{batch}/folders/{source['id']}"
+
+    def markers(kind):
+        row, = client.get(root+f"/records?kind={kind}").json()["rows"]
+        chart = client.get(root+f"/chart?symbol=SPY&record={row['cursor']}").json()
+        return [(m["text"], m["time"]) for m in chart["markers"]]
+
+    assert markers("trades") == [("BUY signal", days[0]), ("Filled BUY", days[1]), ("Filled SELL", days[8])]
+    assert markers("positions") == [("BUY signal", days[4]), ("Filled BUY", days[5]), ("SELL signal", days[7])]
 
 
 def test_url_generation_auth_validation_files_and_selected_source(app_client, monkeypatch):

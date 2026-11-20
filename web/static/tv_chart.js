@@ -396,9 +396,10 @@ window.TVChart = (function createTVChart(preferences = {}) {
       priceEl.style.minHeight = "240px";
       el.style.overflowY = "auto";
     }
+    const markers = data.markers || [];
     const toggles = viewToggles(el, {
       patterns: !!((data.segments || []).length || (data.trendlines || []).length
-        || (data.markers || []).length || (data.manual_corrections || []).length || data.pattern),
+        || markers.some(marker => marker.kind !== "trade") || (data.manual_corrections || []).length || data.pattern),
       vwap: !!data.vwap_variants || (data.vwap || []).some(row => Number.isFinite(row.value)),
       rsi: rsi.length > 0,
       dii: !!data.dii,
@@ -470,9 +471,10 @@ window.TVChart = (function createTVChart(preferences = {}) {
         title: level.title,
       });
     }
-    if (view.patterns && (data.markers || []).length) {
-      priceSeries.setMarkers(data.markers.filter(marker => marker.price == null));
-      for (const marker of data.markers.filter(marker => marker.price != null)) {
+    const candleMarkers = markers.filter(marker => marker.price == null && (view.patterns || marker.kind === "trade"));
+    if (candleMarkers.length) priceSeries.setMarkers(candleMarkers);
+    if (view.patterns) {
+      for (const marker of markers.filter(marker => marker.price != null)) {
         const pivot = chart.addLineSeries({
           color: marker.color, lineVisible: false,
           priceLineVisible: false, lastValueVisible: false, crosshairMarkerVisible: false,
