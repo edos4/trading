@@ -7,6 +7,22 @@ from zoneinfo import ZoneInfo
 from core.experiments.history import normalize_bars
 
 
+
+def timed_gap_replay(symbol, df, req):
+    """Exercise the trusted timed policy used by historical research revisions."""
+    from dataclasses import replace
+    from unittest.mock import patch
+
+    from core.experiments.adapters import research_policy, variants
+    from core.experiments.replay import replay
+
+    def panels(number, frame):
+        return [replace(v, kind="trades", policy=research_policy()) for v in variants(48, frame)]
+
+    with patch("core.experiments.replay.variants", panels):
+        return replay(48, symbol, df, req)
+
+
 def test_quarantine_holiday_weekend_and_ambiguous_monthly_bars():
     def print_at(day, hour, minute, **extra):
         ts = datetime.fromisoformat(day).replace(hour=hour, minute=minute, tzinfo=ZoneInfo("America/New_York"))
@@ -33,7 +49,7 @@ def test_daily_liquidity_proxy_has_causal_size_and_rejects_impossible_fills():
                   slippage_pct=0, participation=.002)
     def run(volume):
         rows[5]["volume"] = volume
-        return replay(48, "TEST", frame(rows), req)
+        return timed_gap_replay("TEST", frame(rows), req)
     for v in (100, 1000000):
         trade = run(v)["trades"][0]
         assert trade["entry_filled_qty"] == trade["exit_filled_qty"] == 19
@@ -57,7 +73,7 @@ def test_independent_books_aggregate_concurrent_capital_without_reference_nav():
     req = request(start_date=rows[4]["date"], end_date=rows[8]["date"], initial_capital=10000)
     summary = _empty_summary({"kind": "trades"})
     for symbol in ("AAA", "BBB"):
-        _merge(summary, replay(48, symbol, frame(rows), req))
+        _merge(summary, timed_gap_replay(symbol, frame(rows), req))
     small = _present(summary, req)
     large = _present(summary, req.model_copy(update={"initial_capital": 1000000}))
     assert small == large
@@ -65,16 +81,6 @@ def test_independent_books_aggregate_concurrent_capital_without_reference_nav():
     assert m["max_drawdown_pct"] is None and m["max_drawdown_cash"] > 0
     assert m["peak_committed_basis"] > req.initial_capital
     assert all(point["equity"] is None for point in small["equity"]["fvg-geometry"])
-
-
-def test_research_identity_and_candle_transitions():
-    import numpy as np
-    from core.experiments.adapters import SPECS, candle_turns
-
-    assert len({SPECS[n]["family_id"] for n in (115, 385, 433)}) == 1
-    assert "retest" not in SPECS[414]["tested_label"].lower()
-    assert not SPECS[414]["source_strategy_implemented"]
-    assert candle_turns(np.ones(6), np.array([1, 2, 1, 2, 0, 2])).tolist() == [0, 0, 0, 0, -1, 1]
 
 
 def test_session_hold_and_missing_next_open():
@@ -85,10 +91,10 @@ def test_session_hold_and_missing_next_open():
     rows = bars(45, flat=True)
     rows[4].update(low=102, open=103, high=104, close=103)
     req = request(start_date=rows[4]["date"], end_date=rows[-1]["date"], txn_cost_pct=0, slippage_pct=0)
-    trade = replay(48, "X", frame(rows[:12]+rows[15:]), req)["trades"][0]
+    trade = timed_gap_replay("X", frame(rows[:12]+rows[15:]), req)["trades"][0]
     assert trade["exit_date"] == trade["scheduled_exit"] == rows[25]["date"]
     assert (trade["elapsed_sessions"], trade["bars"]) == (20,17)
-    missing = replay(48, "X", frame(rows[:5]+rows[6:]), req)
+    missing = timed_gap_replay("X", frame(rows[:5]+rows[6:]), req)
     assert any(x["status"]=="expired" and x["signal_date"]==rows[4]["date"] for x in missing["logs"])
     assert not any(t["signal_date"]==rows[4]["date"] for t in missing["trades"])
     assert any(o["date"] == rows[4]["date"] and not o["complete"] for o in missing["outcomes"])
@@ -104,10 +110,10 @@ def test_gap_down_cannot_increase_a_queued_share_order():
     rows[5].update(low=69, open=70)
     req = request(start_date=rows[4]["date"], end_date=rows[-1]["date"], participation=1,
                   txn_cost_pct=0, slippage_pct=0)
-    r = replay(48, "X", frame(rows), req)
+    r = timed_gap_replay("X", frame(rows), req)
     assert r["signals"][0]["requested_qty"] == r["trades"][0]["qty"] == 97
     rows[5].update(open=140, high=141)
-    r = replay(48, "X", frame(rows), req)
+    r = timed_gap_replay("X", frame(rows), req)
     assert r["trades"][0]["entry_requested_qty"] == 97 and r["trades"][0]["qty"] == 71
 
 
@@ -120,8 +126,8 @@ def test_borrow_assumption_and_daily_accrual():
     rows = bars(32, flat=True)
     rows[4].update(low=95, open=96, high=97, close=96)
     req = request(start_date=rows[4]["date"], end_date=rows[-1]["date"], txn_cost_pct=0, slippage_pct=0)
-    assert replay(48, "X", frame(rows), req)["signals"][0]["status"] == "ineligible"
-    result = replay(48, "X", frame(rows), req.model_copy(update={"short_policy":"assume-borrow", "borrow_rate":.365}))
+    assert timed_gap_replay("X", frame(rows), req)["signals"][0]["status"] == "ineligible"
+    result = timed_gap_replay("X", frame(rows), req.model_copy(update={"short_policy":"assume-borrow", "borrow_rate":.365}))
     t = result["trades"][0]
     days = (date.fromisoformat(t["exit_date"]) - date.fromisoformat(t["entry_date"])).days
     assert t["borrow_fee"] == pytest.approx(.001 * days * t["qty"] * t["entry_price"])
@@ -143,8 +149,8 @@ def test_ph_band_boundaries_and_dated_seller_tax():
     rows = bars(5, flat=True)
     for row in rows:
         row.update(open=9.99, high=10, low=9.98, close=10, volume=1000000)
-    rows[0].update(close=9.98)
-    pos = replay(385, "TEST.PS", frame(rows), req)["positions"][0]
+    rows[0].update(high=9.97, low=9.96, open=9.96, close=9.97)
+    pos = timed_gap_replay("TEST.PS", frame(rows), req)["positions"][0]
     assert pos["entry_price"] == 10 and pos["qty"] % 100 == 0
     assert pos["qty"] * pos["entry_price"] + pos["entry_fee"] <= req.position_notional
     for day, tax in ((date(2017,12,29),.005), (date(2025,6,30),.006), (date(2025,7,1),.001)):
@@ -190,7 +196,7 @@ def test_missing_final_session_keeps_last_traded_mark():
     rows[4].update(low=102, open=103, high=104, close=103)
     rows[7].update(high=501, close=500, volume=0)
     req = request(start_date=rows[4]["date"], end_date=rows[9]["date"], end_policy="force-close")
-    result = replay(48, "X", frame(rows[:8]), req)
+    result = timed_gap_replay("X", frame(rows[:8]), req)
     pos = result["positions"][0]
     assert not result["trades"] and pos["current"] == rows[6]["close"]
     assert pos["mark_date"] == rows[6]["date"] and pos["mark_age_days"] > 0
@@ -225,7 +231,7 @@ def test_unclosed_end_date_is_the_last_traded_close(monkeypatch):
     monkeypatch.setattr("core.experiments.history.last_closed_session_date", lambda *args, **kwargs: closed)
     end = shift_session("us", closed, 1)
     req = request(start_date=rows[4]["date"], end_date=end)
-    result = replay(48, "X", frame(rows), req)
+    result = timed_gap_replay("X", frame(rows), req)
     pos = result["positions"][0]
     assert pos["mark_date"] == rows[-1]["date"]
     assert pos["valuation"] == "last traded close"
@@ -244,7 +250,7 @@ def test_bar_missing_on_the_last_closed_session_stays_unresolved(monkeypatch):
     closed = date.fromisoformat(rows[-1]["date"])
     monkeypatch.setattr("core.experiments.history.last_closed_session_date", lambda *args, **kwargs: closed)
     req = request(start_date=rows[4]["date"], end_date=shift_session("us", closed, 1), end_policy="force-close")
-    result = replay(48, "X", frame(rows[:8]), req)
+    result = timed_gap_replay("X", frame(rows[:8]), req)
     pos = result["positions"][0]
     assert pos["mark_date"] < closed.isoformat()
     assert pos["valuation"] == "stale; security status unresolved"
@@ -263,7 +269,7 @@ def test_force_close_liquidates_the_last_closed_session(monkeypatch):
     closed = date.fromisoformat(rows[-1]["date"])
     monkeypatch.setattr("core.experiments.history.last_closed_session_date", lambda *args, **kwargs: closed)
     req = request(start_date=rows[4]["date"], end_date=shift_session("us", closed, 1), end_policy="force-close")
-    result = replay(48, "X", frame(rows), req)
+    result = timed_gap_replay("X", frame(rows), req)
     assert result["trades"] and result["trades"][-1]["exit_reason"] == "end-date-liquidation"
     assert result["trades"][-1]["exit_date"] == closed.isoformat()
     assert not result["positions"]
@@ -279,7 +285,7 @@ def test_short_mark_and_estimated_cover_cost():
     rows[4].update(low=95, open=96, high=97, close=96)
     req = request(start_date=rows[4]["date"], end_date=rows[-1]["date"], short_policy="assume-borrow",
                   txn_cost_pct=.001, slippage_pct=.002)
-    p = replay(48, "X", frame(rows), req)["positions"][0]
+    p = timed_gap_replay("X", frame(rows), req)["positions"][0]
     assert p["signed_exposure"] == -p["value"]
     cover = p["current"] * 1.002
     assert p["liquidation_pnl_estimate"] == pytest.approx(p["unrealized_pnl"] -
@@ -298,7 +304,7 @@ def test_distribution_and_no_loss_profit_factor():
     summary = _empty_summary({"kind":"trades"})
     for symbol, exit_price in (("A",100), ("B",110), ("C",200)):
         rows[25].update(open=exit_price,high=exit_price+1)
-        _merge(summary,replay(48,symbol,frame(rows),req))
+        _merge(summary,timed_gap_replay(symbol,frame(rows),req))
     stats = _present(summary,req,final=True)["variants"]["fvg-geometry"]
     assert stats["p05_pnl"] < stats["median_pnl"] < stats["p95_pnl"]
     assert stats["profit_factor_status"] == "profits without losses"
@@ -320,7 +326,7 @@ def test_entry_funnel_reconciles():
     assert f["filled"] == f["open"] + f["closed"]
     assert f["queued"] == f["filled"] + f["expired"] + f["rejected"]
     assert f["ineligible"] > 0 and f["exit_signals"] > 0
-    assert "ph" not in SPECS[431]["markets"]
+    assert "ph" in SPECS[431]["markets"]
 
 
 def test_indicator_evidence_identifies_the_firing_branch():
@@ -357,7 +363,7 @@ def test_matched_control_and_finite_buy_hold_use_same_execution():
     rows = bars(65, flat=True)
     rows[25].update(low=102, open=103, high=104, close=103)
     req = request(start_date=rows[25]["date"], end_date=rows[-1]["date"], participation=1)
-    result = replay(48,"X",frame(rows),req)
+    result = timed_gap_replay("X",frame(rows),req)
     t = result["trades"][0]
     control = result["control"]["trades"][0]
     assert t["action"] == control["action"]

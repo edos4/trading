@@ -31,7 +31,7 @@ def start_comparison(service: ExperimentService, candidate_id: str, source_id: s
         raise ValueError("The candidate batch did not record effective execution settings")
     reference = RevisionReference(source_id=source_id, revision_id=baseline_id, bundle_hash=baseline.bundle_hash)
     request = BatchRequest.model_validate({**candidate["request"], "source_ids": [source_id],
-                                           "revision": reference.model_dump(), "idempotency_key": idempotency_key})
+                                           "revision": reference.model_dump(), "history_batch_id": None, "idempotency_key": idempotency_key})
     source = service._freeze_revision(service.checked_source(source_id), reference, request)
     source["frozen_inputs"] = {"batch_id": candidate_id, "dataset_sha256": frozen["progress"]["dataset_sha256"]}
     batch_id, created = service.store.create(request.model_dump(mode="json"), [source],

@@ -16,6 +16,7 @@ from collections import defaultdict
 from pathlib import Path
 from datetime import date, timedelta
 
+from core.experiments.adapters import EVENT_POLICY, HISTORICAL_STUDIES, MEASUREMENT_POLICY
 from core.experiments.catalog import catalog, source_by_id, sources
 from core.experiments.contracts import BatchRequest, ExperimentWorkspace, RevisionReference
 from core.experiments.history import evaluable_session, frame, is_session, normalize_bars, raw_symbol, resolve_universe
@@ -73,10 +74,17 @@ class ExperimentService:
         """Open a published folder or persist its initial seed without loading history."""
         source = self.checked_source(source_id)
         try:
-            return self.store.workspace(source_id)
+            workspace = self.store.workspace(source_id)
         except KeyError:
             bundle, pins = workspace_seed(source)
             return self.store.initialize_workspace(source_id, bundle, pins)
+
+        if source.get("adapter_version") in {"experiments-v4", "experiments-v5"} and source["availability"] == "ready":
+            for revision_id in {workspace.draft_id, workspace.baseline_id}:
+                revision = self.store.revision(source_id, revision_id)
+                if revision.pins.adapter_version in {"experiments-v3", "experiments-v4"} and revision.pins.adapter_version != source["adapter_version"]:
+                    return self.store.upgrade_proxy_seed(source_id, *workspace_seed(source))
+        return workspace
 
     def workspace_detail(self, source_id: str) -> dict:
         workspace = self.open_workspace(source_id)
@@ -155,6 +163,19 @@ class ExperimentService:
         policy, sides, blocker = revision_scope(source, revision)
         if blocker:
             raise ValueError(blocker)
+        if policy == "research-hold20-v3" and revision.pins.adapter_version == "experiments-v3":
+            short_only = source["number"] == 431
+            source = {**source, "adapter_version": revision.pins.adapter_version, "kind": "trades",
+                      "family_id": revision.pins.family_id, "policy_id": policy,
+                      "scope": "Historical 20-session research proxy", "tested_label": "Historical 20-session research proxy",
+                      "markets": ["us"] if short_only else ["us", "ph"], "requires_borrow": short_only,
+                      "parameters": {"hold_bars": 20, "outcome_horizons": [20], "outcome_basis": "all eligible triggers"},
+                      "assumptions": ["Fixed notional, next-open fills, scheduled exit after 20 sessions."],
+                      "limitations": ["Historical proxy with its original signal revision."]}
+        if policy in {EVENT_POLICY, MEASUREMENT_POLICY} and source["number"] in HISTORICAL_STUDIES:
+            study = HISTORICAL_STUDIES[source["number"]]
+            source = {**source, **study, "tested_label": study["scope"], "adapter_version": revision.pins.adapter_version,
+                      "policy_id": policy, "measurement_id": revision.pins.family_id, "family_id": revision.pins.family_id}
         contract = format_contract(revision.bundle.format)
         if contract is None:
             raise ValueError("A notes-only revision has no runnable strategy")
@@ -196,7 +217,8 @@ class ExperimentService:
                   "allowed_sides": sorted(sides), "files": {name: text.decode() for name, text in revision.bundle.files.items()}}
         tested = source.get("tested_label") if revision.pins.execution_policy else "Derived daily OHLCV research"
         return {**source, "availability": "ready", "source_availability": source["availability"],
-                "source_blocker": source.get("blocker"), "blocker": None, "kind": "trades",
+                "source_blocker": source.get("blocker"), "blocker": None,
+                "kind": source["kind"] if revision.pins.execution_policy else "trades",
                 "markets": markets, "symbols": symbols, "requires_borrow": requires_borrow,
                 "policy_id": policy, "tested_label": f"User revision · {tested}", "revision": frozen}
 
@@ -220,6 +242,15 @@ class ExperimentService:
                 entry = {**entry, "availability": "blocked", "blocker": "Short-only study requires the assumed-borrow research setting"}
             manifest.append(entry)
         payload = request.model_dump(mode="json")
+        if request.history_batch_id:
+            frozen = self.store.frozen_inputs(request.history_batch_id)
+            if any(frozen["request"].get(k) != payload[k] for k in ("market", "start_date", "end_date", "n_symbols", "symbols")):
+                raise ValueError("Retesting saved history requires the original market, dates and universe")
+            manifest[0]["frozen_inputs"] = {"batch_id": request.history_batch_id,
+                                             "dataset_sha256": frozen["progress"]["dataset_sha256"],
+                                             "retest_engine_sha256": _engine_hash()}
+        else:
+            payload.pop("history_batch_id")
         if request.revision is None:
             payload.pop("revision")
         batch_id, created = self.store.create(payload, manifest)
@@ -289,7 +320,9 @@ class ExperimentService:
             frozen = self.store.frozen_inputs(frozen_reference["batch_id"]) if frozen_reference else None
             if frozen:
                 base_progress = frozen["progress"]
-                if (progress["engine_sha256"] != base_progress["engine_sha256"]
+                expected_engine = (frozen_reference["retest_engine_sha256"] if request.history_batch_id
+                                   else base_progress["engine_sha256"])
+                if (progress["engine_sha256"] != expected_engine
                         or base_progress["dataset_sha256"] != frozen_reference["dataset_sha256"]):
                     raise ValueError("Frozen comparison inputs or engine version changed")
                 progress.update({key: base_progress[key] for key in ("effective_last_session", "history_closed_through")})
