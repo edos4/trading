@@ -276,7 +276,7 @@ def test_spy_risk_sizing_is_cash_capped_and_cost_aware():
 def test_research_books_cover_every_former_event_study():
     sample = frame(bars(1100))
     for number, spec in SPECS.items():
-        if number in {40, 406}:
+        if number in {40, 115, 406}:
             assert spec["kind"] == "trades"
             continue
         assert spec["kind"] == "trades"
@@ -356,7 +356,7 @@ def test_empty_and_out_of_range_history_have_their_own_coverage_buckets(tmp_path
     service = ExperimentService(ExperimentStore(tmp_path),
                                 enumerate_symbols=lambda *_: ["SPY", "EMPTY", "OLD"], loader=loader)
     result = service.submit(request(start_date="2022-10-01", end_date="2023-04-14"), background=False)
-    folder = next(s["id"] for s in catalog() if s["number"] == 115)
+    folder = next(s["id"] for s in catalog() if s["number"] == 385)
     coverage = next(run["summary"]["coverage"] for run in result["runs"] if run["source"] == folder)
     assert coverage == {"evaluated_symbols": 1, "history_failed": 0, "insufficient_history": 0,
                         "outside_source_universe": 0, "no_history": 1, "no_in_range_bars": 1}
@@ -526,6 +526,9 @@ def test_reviewed_seed_matches_every_native_signal_family(tmp_path, reviewed_tap
     assert seed.pins.adapter_version == source["adapter_version"]
     assert seed.pins.writeup_sha256 == source["writeup_sha256"]
     assert seed.pins.plan_sha256 == source["plan_sha256"]
+    if number == 115:
+        from core.test_trade_dna import setup_tape
+        reviewed_tape, _ = setup_tape()
     candidate = python_variants(seed.bundle.strategy_py, reviewed_tape, runner=ReviewedFixtureRunner())
     native = variants(number, frame(reviewed_tape))
     assert [panel.name for panel in candidate] == [panel.name for panel in native]

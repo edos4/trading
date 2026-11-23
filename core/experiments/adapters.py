@@ -1,10 +1,6 @@
 """Reviewed, explicit per-source adapters; missing rules remain blockers.
 
-No keyword-derived trading strategy and no execution of downloaded source
-code. Runnable folders trade a labeled research book when the source never
-froze an order: one fixed-notional position, next-open fill, and a 20-session
-exit. That book is not the video's stop, target, or size. Additional source
-adapters belong in this registry.
+The catalog identifies the daily entry trigger and execution policy for each research strategy.
 """
 from __future__ import annotations
 
@@ -14,15 +10,18 @@ from typing import Callable
 import numpy as np
 import pandas as pd
 
+from core.experiments.trade_dna import trade_dna_setup
 from indicators._math import dema, ema, wilder_atr
 
 VERSION = "experiments-v3"
 RESEARCH_HOLD_BARS = 20
 RESEARCH_NOTE = (
-    "Research trade book: one fixed-notional position, next-open fill, exit after 20 sessions. "
-    "Directional observations keep their side. Neutral components use a fresh cross or a candle-color change. "
-    "This is not the source's unresolved stop, target, or size. PH does not open shorts."
+    "One fixed-notional position per symbol and variant. Enter at the next eligible open "
+    "and schedule an exit after 20 sessions. Short entries require US assumed borrow."
 )
+TRADE_DNA_POLICY = "trade-dna-weekly-daily-v1"
+MEASUREMENT_POLICY = "daily-measurements-v1"
+EVENT_POLICY = "daily-events-v1"
 FITNESS = {331, 350, 374, 412, 418, 429, 432, 439}
 
 
@@ -124,8 +123,6 @@ for _number, _scope, _parameters, _limitations in (
      ["Session VWAP requires intraday data/reset definitions; pullback trading is not implemented."]),
     (110, "Completed prior-day high/low/midpoint references only", {"reference":"previous completed daily bar"},
      ["The intraday midpoint-before-boundary sequence, candle detector and volume baseline remain blocked."]),
-    (115, "Neutral OHLC candle anatomy component only", {"body":"abs(close-open)","wicks":"OHLC shadows"},
-     ["Key-level selection, higher/lower-frame confirmation and engulfing trade execution remain blocked."]),
     (120, "Stochastic 5/3/3 measurements only", {"k_length":5,"k_smoothing":3,"d_smoothing":3},
      ["Trendline anchors, extreme thresholds and bounce/break trading rules remain blocked."]),
     (167, "Stochastic 5/3/3 component of the repost only", {"k_length":5,"k_smoothing":3,"d_smoothing":3},
@@ -138,7 +135,7 @@ for _number, _scope, _parameters, _limitations in (
     (311, "DEMA200 measurements only", {"dema_length":200,"source":"close"},
      ["Supertrend settings and signal-location stop are unresolved; no side-of-DEMA entry filter is invented."]),
     (394, "MACD12/26/9 measurements only", {"fast":12,"slow":26,"signal":9},
-     ["VWAP session inputs, volume/candle thresholds and the combined trade policy remain blocked."]),
+     ["Session VWAP, volume/candle thresholds and the combined trade policy remain unresolved."]),
     (400, "Nine-period SMA context measurements only", {"sma_period":9},
      ["Active-session/volume thresholds, reversal-candle definitions and trading rules remain blocked."]),
     (414, "Bullish EMA9/21 arming-cross observations only", {"fast":9,"slow":21,"outcome_horizons":[5,20]},
@@ -154,6 +151,24 @@ for _number, _scope, _parameters, _limitations in (
         "limitations":_limitations,
     }
 
+SPECS[115] = {
+    "adapter_version": "experiments-v4",
+    "scope": "Trade DNA bearish engulfing at resistance · weekly/daily adaptation",
+    "kind": "trades", "markets": ["us"], "requires_borrow": True,
+    "family_id": "trade-dna-resistance", "policy_id": TRADE_DNA_POLICY,
+    "source_strategy_implemented": False,
+    "tested_label": "Weekly resistance rejection · daily bearish engulfing · short to prior support",
+    "parameters": {"context": "completed weekly swings", "confirmation": "daily close", "level_lookback_weeks": 12, "swing_neighbors": 1, "resistance_tolerance_pct": 1,
+                   "consolidation_bars": 2, "body_mean_bars": 20, "stop_buffer_pct": 0.1, "minimum_reward_risk": 1},
+    "assumptions": [
+        "Use confirmed swings from the preceding 12 completed weeks. Both neighboring weeks must have closed before consolidation starts.",
+        "Require two overlapping daily candles closing within 1% of resistance, a touch of resistance, and a bearish real body engulfing the preceding bullish body and at least the prior 20-body mean.",
+        "Enter at the next session open with assumed borrow. Require at least 1R of room at confirmation and fill.",
+        "Set the stop 0.1% above the higher of resistance and the three-bar setup high. Target the nearest confirmed weekly swing low below the signal close.",
+        "Stop and target activate on entry. Gaps execute at the open, both levels touched executes the stop first, and insufficient exit liquidity retries at the next open."
+    ],
+    "limitations": ["The lesson leaves timeframe pairing, level selection, thresholds and sizing discretionary. These weekly/daily equity rules are a versioned interpretation."],
+}
 # Source folders may share exactly the same tested formula and execution policy.
 RESEARCH_FAMILIES = (
     ((4,), "ema34-slope", "Fresh positive or negative EMA34 close slope"),
@@ -161,7 +176,7 @@ RESEARCH_FAMILIES = (
     ((48, 184), "outer-wick-gap", "Three-bar outer-wick gap, in the gap direction"),
     ((56, 145), "smoothed-z", "Smoothed Z enters ±2 (fade) or exceeds +1 (long trend)"),
     ((110,), "prior-range", "Fresh close above prior high or below prior low"),
-    ((115, 385, 433), "candle-color", "Direction changes between successive non-doji candles"),
+    ((385, 433), "candle-color", "Direction changes between successive non-doji candles"),
     ((120, 167), "stochastic-cross", "Stochastic 5/3/3 K crosses D"),
     ((258, 311), "dema200-cross", "Close crosses DEMA200"),
     ((353,), "ema-alignment", "Fresh bullish EMA20 > EMA50 > EMA100 alignment"),
@@ -169,18 +184,21 @@ RESEARCH_FAMILIES = (
     ((394,), "macd-cross", "MACD12/26 crosses its EMA9 signal"),
     ((400,), "sma9-cross", "Close crosses SMA9"),
     ((414,), "ema9-21-up", "Buy on EMA9 crossing above EMA21"),
-    ((431,), "ema50-200-down", "Short on EMA50 crossing below EMA200"),
+    ((431,), "ema50-200-cross", "Long on EMA50 crossing above EMA200 or short on a cross below"),
 )
+HISTORICAL_STUDIES = {}
 for numbers, family, trigger in RESEARCH_FAMILIES:
     for number in numbers:
         spec = SPECS[number]
-        spec.update(kind="trades", family_id=family, measurement_id=family,
+        HISTORICAL_STUDIES[number] = {**spec, "parameters": dict(spec["parameters"])}
+        spec.update(kind="trades", adapter_version="experiments-v5", family_id=family, measurement_id=family,
                     policy_id="research-hold20-v3", source_strategy_implemented=False,
                     tested_label=f"{trigger} · 20-session research trade")
         spec["parameters"].update(hold_bars=RESEARCH_HOLD_BARS, trigger=trigger,
                                   outcome_horizons=[RESEARCH_HOLD_BARS], outcome_basis="all eligible triggers, gross open-to-open")
-        spec["limitations"].append(RESEARCH_NOTE)
-SPECS[431].update(markets=["us"], requires_borrow=True)
+        spec["scope"] = spec["tested_label"]
+        spec["assumptions"] = [RESEARCH_NOTE]
+        spec["limitations"] = ["The entry trigger and timed exit are daily research assumptions."]
 for number, family in ((40, "spy-breakout"), (406, "ema-panels")):
     SPECS[number].update(family_id=family, policy_id=family + "-v3",
                          tested_label=SPECS[number]["scope"], source_strategy_implemented=True)
@@ -189,7 +207,7 @@ for number, family in ((40, "spy-breakout"), (406, "ema-panels")):
 def definition(number: int) -> dict:
     """Catalog availability is an explicit reviewed registry, not inferred code."""
     if number in SPECS:
-        return {"availability": "ready", "adapter_version": VERSION,
+        return {"availability": "ready", "adapter_version": SPECS[number].get("adapter_version", VERSION),
                 "blocker": None, **SPECS[number]}
     if number in FITNESS:
         blocker = "Non-trading fitness source: no OHLCV experiment or trading rules."
@@ -251,7 +269,11 @@ def variants(number: int, df: pd.DataFrame) -> list[Variant]:
     close = df.close.to_numpy(dtype=float)
     high, low = df.high.to_numpy(dtype=float), df.low.to_numpy(dtype=float)
     empty = np.zeros(len(df), dtype=bool)
-    if number in {115, 385, 433}:
+    if number == 115:
+        entries, readings = trade_dna_setup(df)
+        return [Variant("weekly-resistance-engulfing-short", 20, entries, empty, readings.__getitem__,
+                        kind="trades", policy={"short_bracket": True})]
+    if number in {385, 433}:
         open_ = df.open.to_numpy(dtype=float)
         return [book("candle-anatomy", 0, candle_turns(open_, close),
                      lambda i: {"body": float(abs(close[i] - open_[i])),
@@ -314,7 +336,7 @@ def variants(number: int, df: pd.DataFrame) -> list[Variant]:
     if number in {414,431}:
         fast,slow=(9,21) if number==414 else (50,200)
         a,b=ema(close,fast),ema(close,slow)
-        entries=cross_above(a,b).astype(int) if number==414 else -cross_above(b,a).astype(int)
+        entries=cross_above(a,b).astype(int) if number==414 else signed_cross(cross_above(a,b), cross_above(b,a))
         return [book("arming-cross-only", 5*slow+1, entries,
                      lambda i: {f"ema{fast}": float(a[i]), f"ema{slow}": float(b[i]),
                                 "source_calls_this_an_entry": False, "research_entry": True})]
