@@ -517,7 +517,20 @@ def create_app() -> FastAPI:
         from web import kronos
 
         return render(request, "kronos.html", active="kronos",
-                      kronos_available=kronos.available())
+                      kronos_available=kronos.available(), experiments=kronos.experiments())
+
+    @app.get("/api/kronos/experiments")
+    def api_kronos_experiments(_user: str = Depends(require_login)):
+        from web.kronos import experiments
+        return {"experiments": experiments()}
+
+    @app.get("/api/kronos/experiments/{experiment_id}")
+    def api_kronos_experiment(experiment_id: int, _user: str = Depends(require_login)):
+        from web.kronos import experiment
+        report = experiment(experiment_id, detail=True)
+        if report is None:
+            raise HTTPException(404, detail="No saved Kronos experiment with this ID")
+        return report
 
     @app.post("/api/kronos/predict")
     async def api_kronos_predict(request: Request, _user: str = Depends(require_login)):

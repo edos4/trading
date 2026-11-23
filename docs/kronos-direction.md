@@ -134,3 +134,99 @@ No outcome automatically changes the active production model.
 For the November 7 start, the reserved period is **November 7–December 4, 2026**
 (exclusive end December 5). It is incomplete as of November 12. Development
 results from this implementation must not be described as final accuracy gains.
+
+## Experiment 5 — Kronos directional accuracy
+
+The November 21, 2026 study reuses the saved base and weekly fine-tuned
+forecasts from run `2026-11-07-97eaa18b59e5`. There are 2,918 distinct
+market/symbol/start/horizon windows and 2,836 usable by both models. Every
+variant scores that same intersection. The retained November 12 recalculation
+copy supplies the original evaluation after weekly release pruning. The study
+verifies its SHA-256 against the recorded original, compares the prediction
+fingerprint before and after recalculation and checks every corrected target
+close, anchor date and band against the hash-verified read-only snapshot.
+Causal snapshot reads also supply the unclamped ATR and horizon-matched past
+return, which are absent from the evaluation JSON.
+
+The historical split reserves full target intervals in the final four calendar
+weeks, starting Monday October 12. Every saved target falls in those weeks.
+The early selection cohort is empty. The full-period rankings are descriptive.
+Experiment 5 keeps the ordinary fine-tuned direction for prospective testing.
+
+| Market / horizon | Paired windows | Base accuracy | Fine-tuned accuracy | Inverted fine-tuned | Actual flat | Fine-tuned forecast flat |
+|---|---:|---:|---:|---:|---:|---:|
+| US 1 session | 891 | 34.8% | 37.7% | 38.3% | 66.7% | 37.8% |
+| US 3 sessions | 855 | 38.0% | 38.9% | 37.2% | 54.6% | 26.4% |
+| PH 1 session | 552 | 36.6% | 37.1% | 31.2% | 52.7% | 30.1% |
+| PH 3 sessions | 538 | 34.8% | 34.2% | 28.8% | 35.1% | 13.0% |
+
+The replay CLI writes to an empty output directory. A repeated run verifies
+the deterministic `rows.jsonl` SHA-256 in `verification.json`. The prospective
+files belong to the single registered run. Use a different directory for a replay.
+
+```bash
+.venv/bin/python scripts/kronos_direction_study.py \
+  --rows runs/kronos-flat-recalculation-2026-11-12/rescored-evaluation.json \
+  --output /tmp/kronos-direction-replay --confirm-from 2026-10-12
+```
+
+The same command accepts `--dry-run`. All twenty configurations appear in
+`variants.json`, including the two equivalent production controls. The additive
+band variants shift the saved band by percentage points and clamp again at
+0.25 and 3.0. Multipliers change the coefficient on raw ATR before clamping.
+Both operations affect actual and forecast labels. Forecast bias adds
+percentage points to the predicted return only. Inversion exchanges the two
+directional labels and retains flat. Changed rules carry distinct scoring tags.
+Variant ranking uses balanced accuracy, macro F1 and mean up/down precision
+in that order. The majority-class baseline measures the observed majority of
+that cohort. Persistence uses the preceding one or three stored sessions.
+The Wilson intervals and exact paired McNemar tests are nominal row-level
+statistics with overlapping windows and symbols.
+
+### Forward capture and scoring
+
+The freeze command runs once before the first target opens. It binds the
+rule, symbol list, symbol cap, horizons, implementation fingerprint, tokenizer
+and predictor hashes. Weekly cleanup can remove older releases, so the
+experiment retains a verified copy of the initial checkpoint for pinned CPU
+inference. The prospective universe includes all 50 US and 34 PH symbols in
+the frozen rows, with a cap of 50 per market.
+
+```bash
+study=runs/kronos-direction-study-2026-11-21
+.venv/bin/python scripts/kronos_direction_forward.py freeze --output "$study"
+.venv-kronos/bin/python scripts/kronos_direction_forward.py capture --market ph --output "$study"
+.venv-kronos/bin/python scripts/kronos_direction_forward.py capture --market us --output "$study"
+.venv/bin/python scripts/kronos_direction_forward.py score --output "$study"
+```
+
+Invoke capture after the relevant cash close, when completed bars have reached
+the history database and before the next market open. The operator or existing
+task runner invokes it each session. Capture also refreshes scores. The first
+anchor is November 20 for both markets. The expected target dates are November
+23 for one session and November 23, 24 and 25 for three. US Thanksgiving
+is skipped and November 27 closes at 13:00 ET. Scoring uses the first or third
+*stored exchange session* after the frozen anchor, so a suspended symbol can
+settle later than the expected date. An unavailable anchor or unusable forecast
+gets a row with its reason and contributes only to coverage.
+
+`prospective-predictions.jsonl` records the live fine-tuned model resolved at
+capture. `prospective-pinned.jsonl` records the initial release throughout.
+Each row includes the policy hash, issue time, expected target sessions, run
+ID and both checkpoint hashes. The modes reuse the same draws whenever the
+identities agree. A weekly promotion on or after November 28 can separate
+them. Each capture is locked and append-only. Reruns skip existing keys.
+Past sessions cannot be requested. Settlement writes a separate score snapshot,
+preserving both the issued rows and previously recorded outcomes, and appends
+each newly settled window once to `prospective-outcomes.jsonl`: the actual
+return, actual direction, target close and target session, with the anchor
+close, the frozen band, the policy hash and both modes' predictions and
+identities. That file is append-only and first-observation-wins, so a later
+correction to the stored bars cannot silently rewrite an actual the live test
+has already recorded. The ledger rows themselves are never modified.
+
+The authenticated Kronos tab renders the saved report. The list endpoint is
+`GET /api/kronos/experiments`. Experiment 5's detail endpoint is
+`GET /api/kronos/experiments/5`, including every trial, the frozen policy
+and forward metrics by checkpoint identity. The six-objective verdict and
+three-period comparison are in the run's `summary.md`.

@@ -30,7 +30,7 @@ WorkingDirectory={str(root).replace('%', '%%')}
 Environment=TZ=Asia/Manila
 Environment=PYTHONUNBUFFERED=1
 Environment=KRONOS_DEVICE=cuda
-ExecStart={quoted(root / '.venv-kronos/bin/python')} {quoted(root / 'scripts/kronos_weekly_finetune.py')}
+ExecStart={quoted(root / '.venv-kronos/bin/python')} {quoted(root / 'scripts/kronos_weekly_notify.py')}
 TimeoutStartSec=12h
 KillMode=control-group
 Restart=no

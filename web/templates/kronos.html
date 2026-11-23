@@ -33,6 +33,87 @@
 </section>
 
 <section id="kronos-results"></section>
+
+<section class="panel" id="kronos-experiments">
+  <h2>Experiments</h2>
+  {% for study in experiments %}
+  <h3><a href="/api/kronos/experiments/{{ study.id }}">Experiment {{ study.id }} — {{ study.title }}</a></h3>
+  <p>{{ study.run_date }} · {{ study.verdict }}</p>
+  <table class="data-table">
+    <caption>Retrospective direction accuracy on paired windows</caption>
+    <thead><tr><th>Market / horizon</th><th>Windows</th><th>Base</th><th>Fine-tuned</th><th>Fine-tuned balanced</th><th>Forecast flat</th></tr></thead>
+    <tbody>{% for group, models in study.groups.items() %}
+      <tr><th>{{ group|replace('_', ' ')|upper }}</th><td>{{ models.base.samples }}</td>
+        {% for value in [models.base.accuracy, models.candidate.accuracy, models.candidate.balanced_accuracy, models.candidate.flat_fraction] %}
+        <td>{{ '%.1f%%'|format(100 * value) if value is not none else '—' }}</td>
+        {% endfor %}
+      </tr>{% endfor %}
+    </tbody>
+  </table>
+  {% if study.split_counts.selection == 0 %}
+  <p>The four-week confirmation period covers every saved target. No variant has independent confirmation.</p>
+  {% endif %}
+  {% if study.scored_at %}<p class="muted">Forward leg scored {{ study.scored_at }}{% if study.policy_sha256 %} · frozen policy {{ study.policy_sha256[:12] }}{% endif %}</p>{% endif %}
+  {% for mode, forward in study.prospective.items() %}
+  <p><strong>{{ mode|capitalize }} forward</strong> · {{ forward.rows }} rows · {{ forward.scored }} scored ·
+    {{ forward.unavailable }} unavailable or abstained ·
+    {% if forward.accuracy is none %}Accuracy pending{% else %}{{ '%.1f%%'|format(100 * forward.accuracy) }} accuracy{% endif %}</p>
+  {% if forward.groups %}
+  <table class="data-table">
+    <caption>{{ mode|capitalize }} forward direction accuracy on settled windows, by market / horizon</caption>
+    <thead><tr><th>Market / horizon</th><th>Scored</th><th>Accuracy</th><th>Balanced</th><th>Up/down precision</th><th>Actual flat</th><th>Wilson 95%</th></tr></thead>
+    <tbody>{% for group, m in forward.groups.items() %}
+      <tr><th>{{ group|replace('_', ' ')|upper }}</th><td>{{ m.samples }}</td>
+        {% for value in [m.accuracy, m.balanced_accuracy, m.up_down_precision, m.actual_flat_fraction] %}
+        <td>{{ '%.1f%%'|format(100 * value) if value is not none else '—' }}</td>
+        {% endfor %}
+        <td>{% if m.accuracy_ci95 %}{{ '%.1f%%'|format(100 * m.accuracy_ci95[0]) }}–{{ '%.1f%%'|format(100 * m.accuracy_ci95[1]) }}{% else %}—{% endif %}</td>
+      </tr>{% endfor %}
+    </tbody>
+  </table>
+  {% endif %}
+  {% if forward.by_identity %}
+  <table class="data-table">
+    <caption>{{ mode|capitalize }} forward coverage and accuracy by checkpoint identity</caption>
+    <thead><tr><th>Model identity</th><th>Market / horizon</th><th>Rows</th><th>Scored</th><th>Pending</th><th>Unavailable</th><th>Accuracy</th></tr></thead>
+    <tbody>{% for identity, identity_groups in forward.by_identity.items() %}
+      {% set parts = identity.split('/') %}
+      {% for group, m in identity_groups.items() %}
+      <tr><th title="{{ identity }}">{{ parts[0] }}<span class="muted">/{{ parts[1][:8] if parts|length > 1 else '' }}</span></th>
+        <td>{{ group|replace('_', ' ')|upper }}</td><td>{{ m.rows }}</td>
+        <td>{{ m.samples }}</td><td>{{ m.pending }}</td><td>{{ m.unavailable }}</td>
+        <td>{{ '%.1f%%'|format(100 * m.accuracy) if m.accuracy is not none else '—' }}</td></tr>
+      {% endfor %}
+    {% endfor %}</tbody>
+  </table>
+  {% endif %}
+  {% else %}<p>Awaiting first capture.</p>{% endfor %}
+  {% if study.settled %}
+  <h4>Settled windows (actuals)</h4>
+  <p>The <code>{{ study.outcome_ledger }}</code> ledger holds {{ study.settled_count }} settled
+    window{{ '' if study.settled_count == 1 else 's' }}, each written once and never rewritten.
+    Showing the newest {{ study.settled|length }}, against the live policy's prediction.</p>
+  <table class="data-table">
+    <caption>Predicted versus actual, newest first</caption>
+    <thead><tr><th>As of</th><th>Symbol</th><th>Horizon</th><th>Target session</th><th>Predicted</th><th>Actual</th><th>Result</th></tr></thead>
+    <tbody>{% for r in study.settled %}{% set live = r.predictions.live if r.predictions else none %}
+      <tr><td>{{ r.as_of }}</td>
+        <td>{{ r.symbol }} <span class="muted">{{ r.market|upper }}</span></td>
+        <td>{{ r.horizon_sessions }}d</td>
+        <td>{{ r.target_session }}</td>
+        <td>{% if live %}{{ live.direction }}{% if live.forecast_return is not none %} {{ '%+.2f%%'|format(100 * live.forecast_return) }}{% endif %}{% else %}—{% endif %}</td>
+        <td>{{ r.actual_direction }} {{ '%+.2f%%'|format(100 * r.actual_return) }}</td>
+        <td>{% if live and live.direction == r.actual_direction %}hit{% else %}miss{% endif %}</td>
+      </tr>
+    {% endfor %}</tbody>
+  </table>
+  {% else %}
+  <h4>Settled windows (actuals)</h4>
+  <p>No window has settled yet. Each prediction's actual return and direction is appended once to
+    <code>{{ study.outcome_ledger }}</code> as its target sessions close.</p>
+  {% endif %}
+  {% else %}<p>No saved experiment artifacts on this host.</p>{% endfor %}
+</section>
 {% endblock %}
 {% block scripts %}
 <script src="/static/vendor/lightweight-charts.standalone.production.js"></script>

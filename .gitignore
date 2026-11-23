@@ -18,6 +18,7 @@ logs/bot.log
 logs/db_update.log
 logs/update-db.lock
 logs/kronos-weekly.lock
+logs/kronos-exp5-forward-state.json
 logs/paper_signals_*.jsonl
 logs/stocks_history_updated.txt
 logs/stocks_history_updated.txt.tmp

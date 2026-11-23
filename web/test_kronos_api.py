@@ -73,6 +73,51 @@ class WebKronosApiTests(unittest.TestCase):
         self.assertNotIn('/static/arrow_experiment4.js', page.text)
         self.assertIn('href="/kronos"', self.client.get("/").text)
 
+    def test_experiment_artifacts_render_and_require_login(self) -> None:
+        import json
+        from pathlib import Path
+        from tempfile import TemporaryDirectory
+
+        self.assertEqual(self.client.get("/api/kronos/experiments").status_code, 401)
+        self.assertEqual(self.client.get("/api/kronos/experiments/5").status_code, 401)
+        self._login()
+        metric = dict(samples=10, accuracy=.4, balanced_accuracy=.35, up_down_precision=.3,
+                      actual_flat_fraction=.2, accuracy_ci95=[.2, .6], flat_fraction=.7)
+        settled_metric = dict(metric, samples=6, accuracy=1/3, balanced_accuracy=.4,
+                              up_down_precision=.25, actual_flat_fraction=.5, accuracy_ci95=[.1, .7])
+        record = dict(id=5, title="Kronos directional accuracy", run_date="2026-11-21",
+                      verdict="Keep the production direction rule.", confirm_from="2026-10-12",
+                      split_counts={"selection": 0}, verdicts={},
+                      groups={m: {"ph_1d": metric} for m in ("base", "candidate")})
+        forward = dict(rows=10, scored=6, unavailable=1, pending=3, accuracy=1/3, outcomes={},
+                       groups={"ph_1d": settled_metric},
+                       by_identity={"2026-11-14-9f0af7b54ac0/manifest": {"ph_1d": dict(
+                           rows=10, samples=6, pending=3, unavailable=1, accuracy=1/3)}})
+        outcome = dict(key='["ph","SM.PS","2026-11-20",1]', market="ph", symbol="SM.PS",
+                       as_of="2026-11-20", horizon_sessions=1, target_session="2026-11-23",
+                       actual_return=-.012, actual_direction="down",
+                       predictions={"live": dict(direction="up", forecast_return=.01)})
+        with TemporaryDirectory() as tmp, patch("web.kronos.EXPERIMENT_RUNS", {5: Path(tmp)}):
+            self.assertEqual(self.client.get("/api/kronos/experiments").json()["experiments"], [])
+            for name, value in {"experiment": record, "verification": {}, "baselines": {},
+                                "variants": {"inverse": {}}, "policy": {"rule": "normal"},
+                                "prospective-scores": {"live": forward, "pinned": forward}}.items():
+                (Path(tmp) / f"{name}.json").write_text(json.dumps(value))
+            (Path(tmp) / "prospective-outcomes.jsonl").write_text(json.dumps(outcome) + "\n")
+            index = self.client.get("/api/kronos/experiments").json()["experiments"]
+            self.assertEqual(index[0]["prospective"]["live"]["rows"], 10)
+            self.assertEqual(index[0]["settled_count"], 1)
+            self.assertEqual(index[0]["settled"][0]["symbol"], "SM.PS")
+            self.assertEqual(index[0]["outcome_ledger"], "prospective-outcomes.jsonl")
+            self.assertIn("inverse", self.client.get("/api/kronos/experiments/5").json()["variants"])
+            self.assertEqual(self.client.get("/api/kronos/experiments/9").status_code, 404)
+            page = self.client.get("/kronos").text
+            for text in ("Experiment 5", "40.0%", "10 rows", "33.3% accuracy", "PH 1D",
+                         "Settled windows (actuals)", "SM.PS", "holds 1 settled",
+                         "2026-11-23", "+1.00%", "-1.20%", "miss",
+                         "2026-11-14-9f0af7b54ac0/manifest", "Wilson 95%"):
+                self.assertIn(text, page)
+
     def test_forecast_requires_login(self) -> None:
         r = self.client.post("/api/kronos/forecast", json={"symbols": ["AAPL"], "days": 5})
         self.assertEqual(r.status_code, 401)
