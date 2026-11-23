@@ -11,7 +11,7 @@ Idempotent: the primary key (symbol, ts) makes re-runs no-ops.
 
 Cron (vixie cron ignores CRON_TZ; poll + NY gate — see data/update_cron.py):
     TZ=America/New_York
-    */15 * * * 1-5  flock -n -E 0 logs/update-db.lock sh -c \
+    */15 * * * 1-6  flock -n -E 0 logs/update-db.lock sh -c \
         'cd <repo> && .venv/bin/python -m data.update_cron >> logs/db_update.log 2>&1'
 
 Web start installs that crontab if missing and writes

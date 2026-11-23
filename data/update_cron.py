@@ -1,11 +1,15 @@
-"""Install the weekday stocks_history `--update-db` crontab (after US close).
+"""Install the stocks_history `--update-db` crontab (after US close).
 
 Ubuntu vixie cron (3.0pl1) ignores `CRON_TZ`, so a `30 16 * * 1-5` line on a
 Europe/Berlin VPS fires at 16:30 CEST (10:30 ET), before the cash close.
 
-Instead: poll every 15 minutes weekdays, then `is_due()` gates on America/New_York
-(16:30+, Mon–Fri) and the last-update stamp. Idempotent marked block; flock so a
-long Yahoo pass cannot overlap the next tick.
+Instead: poll every 15 minutes Mon–Sat server-local, then `is_due()` gates on
+America/New_York (16:30+, Mon–Fri) and the last-update stamp. Saturday is in the
+schedule because this host is 13h ahead of ET: Friday's US cash close (16:30 ET)
+lands on Saturday 05:30 Asia/Manila, where a Mon–Fri server-local schedule has no
+tick at all — Friday's session would then stay missing until the next Tuesday
+tick, and the Saturday weekly Kronos job would fail its US freshness gate.
+Idempotent marked block; flock so a long Yahoo pass cannot overlap the next tick.
 """
 
 from __future__ import annotations
@@ -22,7 +26,10 @@ MARKER_BEGIN = "# --- stocks_history-update-db BEGIN ---"
 MARKER_END = "# --- stocks_history-update-db END ---"
 _NY_TZ = ZoneInfo("America/New_York")
 # Wall-clock is NY inside is_due(); */15 is server-local and DST-safe.
-CRON_SCHEDULE = "*/15 * * * 1-5"
+# Saturday is required on an Asia/Manila host: Friday's US close (16:30 ET) is
+# Saturday 05:30 PHT, the only tick that can ingest Friday's session before the
+# Saturday weekly Kronos run. is_due() still rejects NY weekends and pre-close ticks.
+CRON_SCHEDULE = "*/15 * * * 1-6"
 _UNSET = object()
 
 
@@ -87,15 +94,25 @@ def managed_block(app_dir: Path, python: str) -> str:
     )
 
 
-def merge_crontab(existing: str, block: str) -> tuple[str, bool]:
-    """Return (new crontab text, whether it differs from existing)."""
+def merge_crontab(
+    existing: str,
+    block: str,
+    *,
+    marker_begin: str = MARKER_BEGIN,
+    marker_end: str = MARKER_END,
+) -> tuple[str, bool]:
+    """Return (new crontab text, whether it differs from existing).
+
+    `marker_begin`/`marker_end` let other jobs (e.g. the 15m-bars cron) reuse
+    this merge against their own marked block in the same crontab.
+    """
     existing = (existing or "").replace("\r\n", "\n")
     first = existing.strip().splitlines()[0] if existing.strip() else ""
     if first.lower().startswith("no crontab"):
         existing = ""
-    if MARKER_BEGIN in existing and MARKER_END in existing:
-        start = existing.index(MARKER_BEGIN)
-        end = existing.index(MARKER_END) + len(MARKER_END)
+    if marker_begin in existing and marker_end in existing:
+        start = existing.index(marker_begin)
+        end = existing.index(marker_end) + len(marker_end)
         if end < len(existing) and existing[end] == "\n":
             end += 1
         new = existing[:start] + block + existing[end:]
@@ -134,21 +151,21 @@ def ensure_weekday_update_cron(
     app_dir: Path | None = None,
     python: str | None = None,
 ) -> bool:
-    """Create or replace the weekday --update-db cron. True if crontab changed."""
+    """Create or replace the Mon–Sat --update-db cron. True if crontab changed."""
     app_dir = (app_dir or _app_root()).resolve()
     python = python or sys.executable
     block = managed_block(app_dir, python)
     new, changed = merge_crontab(_crontab_list(), block)
     if not changed:
         log.info(
-            "stocks_history | weekday --update-db cron already installed "
-            "(every 15m Mon-Fri; runs after 16:30 America/New_York)"
+            "stocks_history | --update-db cron already installed "
+            "(every 15m Mon-Sat; runs after 16:30 America/New_York)"
         )
         return False
     _crontab_set(new)
     log.info(
-        "stocks_history | installed weekday --update-db cron "
-        f"(every 15m Mon-Fri; runs after 16:30 America/New_York) in {app_dir}"
+        "stocks_history | installed --update-db cron "
+        f"(every 15m Mon-Sat; runs after 16:30 America/New_York) in {app_dir}"
     )
     return True
 
