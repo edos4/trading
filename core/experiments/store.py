@@ -216,6 +216,30 @@ class ExperimentStore:
                         (source_id, seed.revision_id, "Source seed"))
             return self._workspace(con, source_id)
 
+    def upgrade_proxy_seed(self, source_id: str, bundle: RevisionBundle, pins: SourcePins) -> ExperimentWorkspace:
+        """Offer the new source seed once, preserving edited drafts and named baselines."""
+        revision_id = uuid.uuid5(uuid.NAMESPACE_URL, f"{source_id}/{pins.execution_policy}/{bundle.bundle_hash}").hex
+        with self.connect() as con:
+            con.execute("BEGIN IMMEDIATE")
+            if con.execute("SELECT 1 FROM experiment_revisions WHERE source_id=? AND revision_id=?",
+                           (source_id, revision_id)).fetchone():
+                return self._workspace(con, source_id)
+            self._insert_revision(con, source_id, None, bundle, pins, revision_id=revision_id)
+            con.execute("INSERT INTO experiment_checkpoints VALUES(?,?,?)", (source_id, revision_id, "Reviewed source rules"))
+            # Only an untouched system seed can be advanced automatically.
+            workspace = self._workspace(con, source_id)
+            for previous_id in {workspace.draft_id, workspace.baseline_id}:
+                seed = con.execute("""SELECT 1 FROM experiment_checkpoints
+                    WHERE source_id=? AND revision_id=? AND name IN ('Source seed', 'Reviewed source rules')""",
+                                   (source_id, previous_id)).fetchone()
+                previous = self._revision(con, source_id, previous_id)
+                if seed and previous.parent_id is None and previous.pins.adapter_version in {"experiments-v3", "experiments-v4"}:
+                    con.execute("""UPDATE experiment_workspaces SET
+                        draft_id=CASE WHEN draft_id=? THEN ? ELSE draft_id END,
+                        baseline_id=CASE WHEN baseline_id=? THEN ? ELSE baseline_id END WHERE source_id=?""",
+                                (previous_id, revision_id, previous_id, revision_id, source_id))
+            return self._workspace(con, source_id)
+
     def workspace(self, source_id: str) -> ExperimentWorkspace:
         with self.connect() as con:
             return self._workspace(con, source_id)
@@ -643,24 +667,30 @@ class ExperimentStore:
                 raise KeyError("No frozen history for this symbol")
             return unpacked(row["payload"])
 
-    def exit_decision(self, batch_id: str, source: str, position: dict) -> dict | None:
-        """Find the recorded exit decision for one holding in its frozen sample."""
-        if trigger := position.get("exit_trigger"):
-            return trigger
-        # Most policies save the decision in the symbol's signal tape only.
-        # A variant holds at most one position per symbol at any given time.
+    def trade_decisions(self, batch_id: str, source: str, position: dict) -> tuple[dict, dict]:
+        """Recover entry evidence and the exit trigger from the holding's frozen sample."""
+        entry = position.get("evidence") or {}
+        exit_trigger = position.get("exit_trigger") or {}
+        if entry and exit_trigger:
+            return entry, exit_trigger
         with self.connect() as con:
             row = con.execute("SELECT payload FROM results WHERE batch=? AND source=? AND symbol=?",
                               (batch_id, source, position["symbol"])).fetchone()
         if row is None:
-            return None
+            return entry, exit_trigger
         sample = unpacked(row["payload"])
         if position["record_kind"].startswith("holdout-"):
             sample = sample.get("holdout", {})
         last_day = position.get("exit_date") or position["date"]
-        return next((event for event in sample.get("signals", [])
-                     if event["status"] == "exit-queued" and event["variant"] == position["variant"]
-                     and position["entry_date"] <= event["date"] <= last_day), None)
+        for event in sample.get("signals", []):
+            if event["variant"] != position["variant"]:
+                continue
+            if event["status"] == "entry-queued" and event["date"] == position.get("signal_date"):
+                entry = entry or event.get("evidence") or {}
+            if (event["status"] == "exit-queued" and not exit_trigger
+                    and position["entry_date"] <= event["date"] <= last_day):
+                exit_trigger = event
+        return entry, exit_trigger
 
     def record(self, batch_id: str, source: str, cursor: int) -> dict:
         with self.connect() as con:

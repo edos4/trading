@@ -176,6 +176,7 @@ def replay(number: int, symbol: str, df: pd.DataFrame, request: BatchRequest,
 def _variant(symbol: str, df: pd.DataFrame, request: BatchRequest, variant: Variant,
              output: dict, cancel: Callable[[], bool], tape: DailyTape, *, effective_session: date | None = None) -> None:
     slip, notional = request.slippage_pct, request.position_notional
+    short_bracket = bool(variant.policy.get("short_bracket"))
     atr_sized = bool(variant.policy.get("finite_account"))
     finite = atr_sized or bool(variant.policy.get("cash_account"))
     position, pending = None, None
@@ -188,7 +189,7 @@ def _variant(symbol: str, df: pd.DataFrame, request: BatchRequest, variant: Vari
              "fees": 0.0, "turnover": 0.0, "realized_pnl": 0.0, "unrealized_pnl": 0.0,
              "execution_shortfall": 0.0, "stale_exposure": 0.0, "long_pnl": 0.0, "short_pnl": 0.0, "borrow_fees": 0.0, "r_total": 0.0, "r_count": 0,
              "loss_r_0_to_1": 0, "loss_r_1_to_2": 0, "loss_r_over_2": 0,
-             "account_model": "finite-cash" if finite else "independent-fixed-notional"}
+             "account_model": "event-study" if variant.kind == "event-study" else "finite-cash" if finite else "independent-fixed-notional"}
 
     # Daily proxy. Forecast capacity from previously completed sessions only.
     volume, trailing_shares, trailing_value = tape.volume, tape.trailing_shares, tape.trailing_value
@@ -326,7 +327,16 @@ def _variant(symbol: str, df: pd.DataFrame, request: BatchRequest, variant: Vari
                 cost = fee_rate(request, dates[i], buy=not short)
                 budget = request.initial_capital + realized if finite else notional
                 qty = min(pending_qty, math.floor(budget / (price * (1 + cost))))
-                planned_risk, stop = 0.0, None
+                planned_risk, stop, target = 0.0, None, None
+                if short_bracket:
+                    setup = variant.evidence(signal_index)
+                    stop, target = setup.get("stop_loss"), setup.get("take_profit")
+                    if not (short and market == "us"
+                            and type(target) in {int, float} and type(stop) in {int, float}
+                            and math.isfinite(stop) and 0 < target < min(o, price)
+                            and max(o, price) < stop and price - target >= stop - price):
+                        output["logs"].append(event(i, "rejected", direction, reason="Open outside the planned short or below 1R"))
+                        continue
                 if short and finite:
                     output["logs"].append(event(i, "rejected", direction, reason="Short risk model is not defined"))
                     continue
@@ -361,8 +371,10 @@ def _variant(symbol: str, df: pd.DataFrame, request: BatchRequest, variant: Vari
                                 "entry_index": i, "entry_price": price, "qty": qty,
                                 "entry_requested_qty": requested_qty, "entry_filled_qty": qty,
                                 "entry_reference_price": o, "entry_shortfall": abs(price-o)*qty,
-                                "entry_fee": fee, "entry_fee_rate": cost, "stop_loss": stop, "take_profit": None,
+                                "entry_fee": fee, "entry_fee_rate": cost, "stop_loss": stop, "take_profit": target,
                                 "planned_risk": planned_risk, "high_close": price}
+                    if short_bracket:
+                        position.update(evidence=setup, planned_risk=qty * (stop-price))
                     if atr_sized:
                         position.update(initial_stop=stop, initial_risk=planned_risk, trail_history=[])
                     stats["execution_shortfall"] += abs(o-price)*qty
@@ -370,6 +382,21 @@ def _variant(symbol: str, df: pd.DataFrame, request: BatchRequest, variant: Vari
                     stats["turnover"] += price * qty
                     output["logs"].append(event(i, "filled", direction, entry_price=price, qty=qty,
                                                  signal_date=str(df.date.iloc[signal_index])))
+        if short_bracket and position is not None and pending is None:
+            stop, target = position["stop_loss"], position["take_profit"]
+            reason = None
+            if o >= stop or o <= target:
+                fill, reason = o, "resistance-stop" if o >= stop else "support-target"
+            elif df.high.iloc[i] >= stop:
+                fill, reason = stop, "resistance-stop"
+            elif df.low.iloc[i] <= target:
+                fill, reason = target, "support-target"
+            if reason:
+                position["exit_trigger"] = {"date": day, "reason": reason, "reference_price": fill}
+                output["signals"].append(event(i, "exit-queued", 1, reason=reason,
+                                               evidence=position["exit_trigger"]))
+                if not close(i, fill, reason):
+                    pending = ("exit", i, reason)
         if variant.kind == "trades":
             entry_side = int(variant.entry[i])
             if entry_side and volume[i] <= 0:
@@ -421,28 +448,29 @@ def _variant(symbol: str, df: pd.DataFrame, request: BatchRequest, variant: Vari
             direction = int(variant.entry[i])
             stats["signal_count"] += 1
             signal = event(i, "observed", direction, evidence=variant.evidence(i))
-            if variant.policy.get("neutral"):
-                signal["action"] = "OBSERVE"
+            signal["action"] = "OBSERVE" if variant.policy.get("neutral") else "BULLISH" if direction > 0 else "BEARISH"
             output["signals"].append(signal)
             if variant.policy.get("neutral"):
                 continue
             for horizon in (5, 20):
                 # Outcomes are separate evidence and never fed back into the
                 # indicator. A next-open entry and complete horizon are needed.
-                endpoint = i + horizon
-                measured = endpoint < len(df) and str(df.date.iloc[endpoint]) <= end
+                entry_i = tape.indices.get(shift_session(market, dates[i], 1))
+                endpoint = tape.indices.get(shift_session(market, dates[i], horizon))
+                measured = (entry_i is not None and endpoint is not None and endpoint-entry_i+1 == horizon
+                            and bool((volume[entry_i:endpoint+1] > 0).all()))
                 outcome = {**signal, "horizon": horizon, "complete": measured,
                            "return_pct": None, "mae_pct": None, "mfe_pct": None}
                 if measured:
-                    entry = float(df.open.iloc[i + 1])
-                    highs = df.high.iloc[i + 1:endpoint + 1]
-                    lows = df.low.iloc[i + 1:endpoint + 1]
+                    entry = float(df.open.iloc[entry_i])
+                    highs = df.high.iloc[entry_i:endpoint + 1]
+                    lows = df.low.iloc[entry_i:endpoint + 1]
                     changes = [(float(highs.max()) / entry - 1) * 100,
                                (float(lows.min()) / entry - 1) * 100]
                     signed = [direction * value for value in changes]
                     outcome.update(return_pct=direction * (float(df.close.iloc[endpoint]) / entry - 1) * 100,
                                    mae_pct=min(signed), mfe_pct=max(signed),
-                                   entry_date=str(df.date.iloc[i + 1]), outcome_date=str(df.date.iloc[endpoint]))
+                                   entry_date=str(df.date.iloc[entry_i]), outcome_date=str(df.date.iloc[endpoint]))
                 output["outcomes"].append(outcome)
         if variant.kind == "trades":
             if volume[i] > 0:

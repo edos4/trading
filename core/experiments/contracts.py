@@ -137,6 +137,7 @@ class BatchRequest(BaseModel):
     start_date: date
     end_date: date
     holdout_start: date | None = None
+    history_batch_id: RevisionId | None = None
     market: Literal["us", "ph"] = "us"
     # Empty symbols plus a count means the paper book's top liquid names.
     # An explicit symbol list replaces that ranking. Omitted count keeps the
@@ -176,4 +177,6 @@ class BatchRequest(BaseModel):
         if self.revision is not None and self.source_ids != [self.revision.source_id]:
             raise ValueError("A revision backtest requires exactly one matching selected source")
         self.source_ids = list(dict.fromkeys(self.source_ids))
+        if self.history_batch_id and (len(self.source_ids) != 1 or self.revision):
+            raise ValueError("A source retest on frozen history requires one native folder")
         return self

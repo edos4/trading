@@ -118,6 +118,12 @@ def _format_items(source: dict, bundle_format: str, policy: str | None) -> list[
         items.extend(_Item("Reviewed implementation excerpt", key, text)
                      for key, text in reviewed_references(source["number"]).items())
         items.append(_Item("Trusted replay excerpt", "core/experiments/replay.py:replay", _replay_reference()))
+        if policy == adapters.TRADE_DNA_POLICY:
+            execution = inspect.getsource(replay._variant)
+            start = execution.index("        if short_bracket and position")
+            end = execution.index('        if variant.kind == "trades":', start)
+            items.append(_Item("Trusted execution policy excerpt", "core/experiments/replay.py:_variant",
+                               execution[start:end].rstrip()))
         if policy in {"spy-breakout-v3", "research-hold20-v3"}:
             items.append(_Item("Trusted execution policy excerpt", "core/experiments/replay.py:_variant",
                                _execution_reference(policy)))

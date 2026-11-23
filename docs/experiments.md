@@ -135,28 +135,18 @@ Markdown is never executed or converted into guessed trading rules.
 | --- | --- |
 | 040 | Visible SPY daily example: prior-20-session high breakout, prior-10-session low or 2.5 Wilder ATR trail exit, next-open fills, 0.5% equity risk, finite cash, long-only. US only. |
 | 406 | Separate 10/50, 8/21, 20/50 and literal 10/50-cross **OR** price-above-100-EMA panels. Cross-down exits, next-open fills, independent fixed-notional positions. |
-| 048 | Completed three-candle outer-wick FVG geometry. Research book: next-open fill in the gap's direction, fixed notional, exit after 20 sessions. Source stop, retest and invalidation rules remain unresolved. |
-| 056, 145 | Rolling Z-score 50/EMA3 extremes and trend-context, traded as a research book. Momentum-column confirmation and divergence remain blocked. |
-| 353 | Fresh 20>50>100 EMA alignment, traded long as a research book. Pullback entries remain blocked. |
-| 368 | 50/200 SMA crosses and prior-20-session Donchian breaks, each a research book. Opinion grades remain blocked. |
-| 385, 433 | Candle body/wick/range measurements. Research side is a candle-color change. No source order is inferred. |
-| 004 | EMA34 high/close/low channel. Research side is a fresh close-EMA slope sign. Profile and sector branches remain blocked. |
-| 025 | EMA9/20/50 measurements. Research side is an EMA9/20 cross. Session VWAP and pullback trading remain blocked. |
-| 110 | Prior-day high/low/midpoint. Research side is a fresh close through the prior high or low. The intraday model remains blocked. |
-| 115 | Candle-anatomy component. Research side is a candle-color change. The engulfing trade model remains blocked. |
-| 120, 167 | Stochastic 5/3/3. Research side is a K/D cross. These repeat one tutorial. Trendline trading remains blocked. |
-| 184 | The writeup's additional three-candle FVG definition, traded like 048 and distinguished from the video's qualitative account. |
-| 258, 311 | DEMA200 measurements. Research side is a close/DEMA cross. Supertrend and order rules remain blocked. |
-| 394 | MACD12/26/9. Research side is a MACD/signal cross. Session VWAP and the combined trade policy remain blocked. |
-| 400 | SMA9. Research side is a close/SMA cross. Reversal, session and volume rules remain blocked. |
-| 414, 431 | Bullish EMA9/21 or bearish EMA50/200 crosses. The source says these are not entries; the research book trades them anyway. |
+| 115 | Short at the next US session open after daily resistance consolidation and bearish engulfing. The weekly/daily interpretation uses confirmed weekly swings, a stop above the rejection high, and a target at the next lower support. Assumed borrow is required. |
+| 048, 184 | Three-candle outer-wick gap geometry and midpoint. Folder 184 uses the writeup’s additional geometric definition. |
+| 056, 145 | Rolling Z-score extremes and trend context. |
+| 353, 368 | Fresh bullish EMA alignment (353), SMA crosses and prior-range breaks (368). |
+| 414, 431 | EMA arming or context crosses. Retest and structural confirmation remain unresolved. |
+| 004, 025, 110 | EMA34 channel, EMA9/20/50 layout, and previous-day range and midpoint respectively. |
+| 120, 167 | Stochastic 5/3/3 readings from the same tutorial. Trendline anchors and extreme bands remain discretionary. |
+| 258, 311, 394, 400 | DEMA200, MACD12/26/9, or SMA9 as specified in each folder. Additional source filters remain unresolved. |
+| 385, 433 | Daily candle body, wicks, and range. |
 
-This is **22 runnable folder adapters** on US, with **427 source-specific
-blockers**. PH has 21 runnable adapters; the SPY-specific example is blocked
-there. Twenty adapters are research books: the source never froze an order, so
-the run uses one fixed-notional position, a next-open fill, and a 20-session
-exit. That book is **not** a completed implementation of the source's
-underspecified trading strategy.
+Of the 449 archived folders, 427 have catalog blockers. Two implement specified trading rules, 115 trades a documented daily-equity adaptation, and 19 trade indicator-based research rules. These 19 use fixed notional, enter at the next eligible open, and schedule an exit after 20 sessions. Each catalog entry identifies its trigger. Folder 431 buys a bullish EMA50/200 cross and can short a bearish cross when borrow is enabled. The Trade DNA parameters freeze a 12-week lookback, two overlapping consolidation candles closing within 1% of resistance, a daily engulfing body at least as large as the prior 20-body mean, a 0.1% stop buffer, and at least 1R of room at confirmation and fill. A same-bar stop/target ambiguity resolves to the stop. These thresholds and the weekly/daily pairing are research choices.
+
 The UI exposes each adapter's exact scope, parameters, operational assumptions
 and remaining limitations before a run. Unknown/default-only formulas,
 intraday/tick sequences, profiles/footprints, options, external positioning
@@ -193,10 +183,7 @@ do not receive invented stops or targets. Their independent fixed-notional
 accounting does not model finite portfolio cash or exposure; the SPY example
 uses its own finite-cash risk model. Variant capital/results are never pooled.
 
-Research books report trade P&L for that 20-session hold, including fees and
-slippage. A new signal while a position is open is skipped. PH does not open
-shorts. The 5/20 forward-return study is no longer emitted for these folders.
-Outcome values never enter signal generation.
+In historical revisions, neutral studies record measurements and directional event studies report 5- and 20-session outcomes from the next open through the horizon close. Missing sessions and unfinished windows are censored. Historical batches keep their original frozen policy, including the old 20-session proxy and its P&L.
 
 ## Storage and lifecycle
 

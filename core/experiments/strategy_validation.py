@@ -11,7 +11,7 @@ from typing import Annotated, Literal, Sequence
 import numpy as np
 from pydantic import BaseModel, ConfigDict, Field, ValidationError
 
-from core.experiments.adapters import FITNESS, Variant
+from core.experiments.adapters import EVENT_POLICY, FITNESS, MEASUREMENT_POLICY, TRADE_DNA_POLICY, Variant
 from core.experiments.contracts import ExperimentRevision, RevisionId, Sha256, SourceId
 from core.experiments.python_evaluator import ALLOWED_IMPORTS
 from core.experiments.rules import RuleSpecification, VERSION as RULES_VERSION
@@ -113,7 +113,7 @@ def _checked_signals(raw: object, bar_count: int, allowed_sides: frozenset[int],
         if set(variant.entry) - {0} - allowed_sides:
             raise ValueError("Variant entry side is outside the approved execution scope")
         if not allow_exits and any(variant.exit):
-            raise ValueError("This policy requires the trusted timed exit. Return false for every strategy exit.")
+            raise ValueError("This policy owns exit decisions. Return false for every strategy exit.")
     return result
 
 
@@ -169,7 +169,19 @@ def validate_strategy(revision: ExperimentRevision, rows: list[dict], *, split: 
             changed = [{**row, **{key: row[key] * 1.5 for key in DAILY_BAR_FIELDS if key != "date"}}
                        for row in rows[split:]]
             prefix, full, perturbed = _run_python(bundle.strategy_py, [rows[:split], rows, rows[:split] + changed],
-                                                  runner or CandidateRunner(), allowed_sides, policy != RESEARCH_POLICY, cancel)
+                                                  runner or CandidateRunner(), allowed_sides, policy not in {RESEARCH_POLICY, EVENT_POLICY, MEASUREMENT_POLICY, TRADE_DNA_POLICY}, cancel)
+            if policy == TRADE_DNA_POLICY:
+                for variant in full:
+                    for i, side in enumerate(variant.entry):
+                        if not side:
+                            continue
+                        evidence = variant.evidence[i]
+                        stop = evidence.get("stop_loss")
+                        target = evidence.get("take_profit")
+                        resistance = evidence.get("resistance")
+                        if (side != -1 or any(type(v) not in {int, float} for v in (stop, target, resistance))
+                                or not 0 < target < rows[i]["close"] < resistance < stop):
+                            raise ValueError("A Trade DNA short requires valid frozen support, resistance and stop prices")
             _check_prefix(full, prefix, split)
             _check_prefix(full, perturbed, split)
     except SandboxUnavailable as exc:
@@ -203,17 +215,21 @@ def revision_scope(source: dict, revision: ExperimentRevision) -> tuple[str | No
         body = source.get(document)
         if not isinstance(body, str) or expected != source.get(f"{document}_sha256") or hashlib.sha256(body.encode()).hexdigest() != expected:
             blocker = "Source documents changed after this revision was pinned."
-    if policy and (source.get("availability") != "ready" or policy != source.get("policy_id")
+    legacy_proxy = (policy == RESEARCH_POLICY and pins.adapter_version == "experiments-v3"
+                    and source.get("adapter_version") in {"experiments-v4", "experiments-v5"} and source.get("availability") == "ready")
+    legacy_study = (policy in {EVENT_POLICY, MEASUREMENT_POLICY} and pins.adapter_version == "experiments-v4"
+                    and source.get("adapter_version") == "experiments-v5" and source.get("availability") == "ready")
+    if policy and not legacy_study and not legacy_proxy and (source.get("availability") != "ready" or policy != source.get("policy_id")
                    or pins.adapter_version != source.get("adapter_version")):
         blocker = "The reviewed runtime policy is no longer available."
     nontrading = source["number"] in FITNESS or "does not supply a trading experiment" in (source.get("blocker") or "")
     if nontrading and revision.bundle.format != "notes-only":
         blocker = "Non-trading folders accept notes only."
-    if revision.bundle.rules_json is not None and policy in {SPY_POLICY, RESEARCH_POLICY}:
+    if revision.bundle.rules_json is not None and policy in {SPY_POLICY, RESEARCH_POLICY, EVENT_POLICY, MEASUREMENT_POLICY, TRADE_DNA_POLICY}:
         blocker = "This reviewed replay policy requires strategy.py signal output."
     if not policy and revision.bundle.format != "notes-only":
         policy = RULES_VERSION if revision.bundle.rules_json is not None else FIXED_PYTHON_POLICY
     sides = frozenset({1}) if policy in {SPY_POLICY, EMA_POLICY} else _SHORT_LONG
-    if pins.execution_policy and source.get("requires_borrow"):
+    if (legacy_proxy and source["number"] == 431) or (not legacy_proxy and pins.execution_policy and source.get("requires_borrow")):
         sides = frozenset({-1})
     return policy, sides, blocker

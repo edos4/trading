@@ -37,6 +37,10 @@ def revision_variants(frozen: dict, df: pd.DataFrame, cancel: Callable[[], bool]
         policy = adapters.spy_policy(atr)
     elif policy_id == RESEARCH_POLICY:
         policy = adapters.research_policy()
+    elif policy_id == adapters.TRADE_DNA_POLICY:
+        policy = {"short_bracket": True}
+    elif policy_id in {adapters.EVENT_POLICY, adapters.MEASUREMENT_POLICY}:
+        policy = {"neutral": True} if policy_id == adapters.MEASUREMENT_POLICY else {}
     elif policy_id in {EMA_POLICY, rules.VERSION, FIXED_PYTHON_POLICY}:
         policy = {}
     else:
@@ -46,5 +50,6 @@ def revision_variants(frozen: dict, df: pd.DataFrame, cancel: Callable[[], bool]
     if bundle.strategy_py is None:
         raise ValueError("This frozen revision has no executable strategy")
     output = python_variants(bundle.strategy_py, df.to_dict("records"), allowed_sides=frozenset(frozen["allowed_sides"]),
-                             allow_exits=policy_id != RESEARCH_POLICY, cancel=ReplayCancellation(cancel))
-    return [replace(variant, policy=policy) for variant in output]
+                             allow_exits=policy_id in {SPY_POLICY, EMA_POLICY, FIXED_PYTHON_POLICY}, cancel=ReplayCancellation(cancel))
+    kind = "event-study" if policy_id in {adapters.EVENT_POLICY, adapters.MEASUREMENT_POLICY} else "trades"
+    return [replace(variant, kind=kind, policy=policy) for variant in output]

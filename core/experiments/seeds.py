@@ -14,7 +14,7 @@ from indicators import _math
 
 
 _HELPERS = {
-    name: getattr(adapters, name) for name in ("cross_above", "fresh", "signed_cross", "candle_turns")
+    name: getattr(adapters, name) for name in ("cross_above", "fresh", "signed_cross", "candle_turns", "trade_dna_setup")
 } | {
     name: getattr(_math, name) for name in ("ema", "dema", "rma", "true_range", "wilder_atr")
 }
@@ -86,7 +86,7 @@ def reviewed_references(number: int) -> dict[str, str]:
     while used := sorted(pending & _HELPERS.keys()):
         for name in used:
             helper = _HELPERS[name]
-            path = "core/experiments/adapters.py" if helper.__module__ == adapters.__name__ else "indicators/_math.py"
+            path = helper.__module__.replace(".", "/") + ".py"
             label = f"{path}:{name}"
             pending.discard(name)
             if label in references:

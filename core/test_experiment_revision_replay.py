@@ -101,7 +101,7 @@ def test_revision_replay_keeps_training_on_its_prefix(tmp_path, reviewed_tape, m
 
 def test_revision_admission_fences_owner_hash_market_and_borrow(tmp_path, reviewed_tape):
     service = ExperimentService(ExperimentStore(tmp_path), loader=lambda *_: pytest.fail("Admission touched history"))
-    spy, short, blocked = (_reference(service, number) for number in (40, 431, 32))
+    spy, short, blocked = (_reference(service, number) for number in (40, 115, 32))
     with pytest.raises(ValueError, match="exactly one matching"):
         _request(spy, reviewed_tape, "scope", revision=short)
     for reference in (spy, short):
@@ -139,3 +139,22 @@ def test_derived_rules_run_without_isolation_and_keep_original_blocker(tmp_path,
     with pytest.raises(Conflict, match="different inputs"):
         service.submit(_request(second, reviewed_tape, "derived", revision=second))
     assert service.detail(batch["id"], first.source_id)["source"]["revision"]["revision_id"] == first.revision_id
+
+
+@pytest.mark.parametrize("number,policy", [(120, "daily-measurements-v1"), (431, "daily-events-v1")])
+def test_study_workspace_upgrades_to_trades_and_keeps_old_policy(tmp_path, number, policy):
+    from core.experiments.contracts import RevisionBundle, SourcePins
+    from core.experiments.strategy_validation import revision_scope
+
+    service = ExperimentService(ExperimentStore(tmp_path))
+    source = next(s for s in service.catalog() if s["number"] == number)
+    folder = source["id"]
+    pins = SourcePins(writeup_sha256=source["writeup_sha256"], plan_sha256=source["plan_sha256"],
+                      execution_policy=policy, adapter_version="experiments-v4", family_id="old-study")
+    old = service.store.initialize_workspace(folder, RevisionBundle.from_files({"notes.md": b"Original study"}), pins)
+    current = service.open_workspace(folder)
+    assert current.draft_id == current.baseline_id != old.baseline_id
+    assert service.store.revision(folder, current.draft_id).pins.execution_policy == "research-hold20-v3"
+    historical = service.store.revision(folder, old.baseline_id)
+    assert revision_scope(service.checked_source(folder), historical) == (policy, frozenset({-1, 1}), None)
+    assert service.open_workspace(folder) == current
