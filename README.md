@@ -547,6 +547,15 @@ dataset cannot be used for reevaluation.
 For the full lifecycle, evaluation gates, locking, and recovery design, see
 [Weekly Kronos fine-tuning](docs/kronos-weekly-finetune.md).
 
+## Kronos Experiment 5 — directional accuracy
+
+The **Experiments** panel on `/kronos` reports saved US and Philippine results
+for base and fine-tuned Kronos at one and three sessions. Experiment 5 follows
+the retired forecast-history, five-day close, Kronos +2D and Arrow experiments.
+Its dated artifacts contain every band, bias and inversion trial. The forward
+control uses the production ATR band, with separate live and pinned ledgers.
+[Experiment 5 methods, results and operator commands](docs/kronos-direction.md#experiment-5--kronos-directional-accuracy)
+
 ## Symbol Explorer UI
 
 Authenticated browser UI with the same Explorer / Backtest / Paper surfaces (plus
