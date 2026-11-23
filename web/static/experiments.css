@@ -39,3 +39,10 @@
 .exp-workspace-actions select{max-width:100%}
 #exp-coding-prompt,#exp-commit-message{width:100%;resize:vertical;padding:.8rem;font:inherit;background:#121920;color:var(--text);border:1px solid var(--border);border-radius:6px}
 #exp-workspace-validation:empty{display:none}
+#exp-chart-dialog[open]{display:flex;flex-direction:column;box-sizing:border-box;overflow:auto}
+#exp-chart-dialog #exp-chart{flex:1 0 300px;height:auto;min-width:0}
+#exp-chart-status{white-space:pre-line;line-height:1.45;margin:.5rem 0}
+#exp-chart-evidence{margin:0 0 .5rem;font-size:.85rem}
+#exp-chart-evidence summary{cursor:pointer}
+#exp-chart-evidence dl{display:grid;grid-template-columns:max-content 1fr;gap:.25rem 1rem;max-height:8rem;overflow:auto}
+#exp-chart-evidence dd{margin:0;overflow-wrap:anywhere}
