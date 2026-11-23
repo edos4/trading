@@ -26,9 +26,14 @@ logs/stocks_history_updated_ph.txt.tmp
 logs/hourly-bars.lock
 logs/hourly_bars_updated.txt
 logs/hourly_bars_updated.txt.tmp
+logs/bars-15m.lock
+logs/bars_15m.log
+logs/bars_15m_updated.txt
+logs/bars_15m_updated.txt.tmp
 .env
 patterns_detected.md
 docs/hourly_bars_progress.md
+docs/bars_15m_progress.md
 data/trading_bot.db
 # offline research bar-cache snapshots (rebuild with scripts/build_barcache.py)
 data/barcache/

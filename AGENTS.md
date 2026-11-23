@@ -24,7 +24,7 @@ stdio MCP server for AI agents.
 - Web: `python main.py --web` (or `./run_web.sh`); MCP: `./run_mcp.sh`.
 - Scanner: `python main.py --scan`; paper: `--paper`;
   backtest: `--backtest 100`;
-  DB: `--check-db`, `--update-db`, `--update-hourly`.
+  DB: `--check-db`, `--update-db`, `--update-hourly`, `--update-15m`.
 - Test: `.venv/bin/pytest` (all tests); skip slow: `-m "not slow"`.
 
 ## Conventions (observed)
