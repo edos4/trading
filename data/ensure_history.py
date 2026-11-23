@@ -17,6 +17,7 @@ from data import db
 from data.history_stamp import plan_web_freshness, read_stamp, write_stamp
 from data.update import _fetch_symbol, _last_trading_date
 from data.update_cron import ensure_weekday_update_cron
+from data.update_15m_cron import ensure_15m_cron
 from utils.logger import log
 
 _started = False
@@ -170,7 +171,12 @@ def ensure_freshness_and_cron() -> str:
     try:
         ensure_weekday_update_cron()
     except Exception:
-        log.exception("Web UI | failed to ensure weekday --update-db cron")
+        log.exception("Web UI | failed to ensure --update-db cron")
+
+    try:
+        ensure_15m_cron()
+    except Exception:
+        log.exception("Web UI | failed to ensure 15m-bars cron")
 
     last_trading = _last_trading_date()
     stamp = read_stamp()

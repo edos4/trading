@@ -6,6 +6,9 @@ with only the latest 15 minutes restricted. The bars endpoint accepts many
 symbols per request and returns at most 10 000 data points per page, so
 callers batch symbols and follow `next_page_token` until the batch is done.
 
+The bar timeframe is selectable (`1Hour`, `15Min`) through `fetch_bars`; the
+default keeps the hourly pipeline byte-identical.
+
 Unknown tickers are omitted from the response rather than failing the batch.
 
 API docs: https://docs.alpaca.markets/reference/stockbars
@@ -26,6 +29,7 @@ from utils.logger import log
 
 _API_BASE = "https://data.alpaca.markets"
 _TIMEFRAME = "1Hour"
+_TIMEFRAMES = frozenset({"1Hour", "15Min"})
 _PAGE_LIMIT = 10_000
 
 
@@ -173,21 +177,29 @@ class AlpacaClient:
         start: str,
         end: str,
         adjustment: str = "raw",
+        timeframe: str = _TIMEFRAME,
     ) -> dict[str, list[tuple[int, float, float, float, float, int]]]:
-        """Fetch 1-hour bars for `symbols` in [start, end].
+        """Fetch bars for `symbols` in [start, end] at `timeframe`.
 
         Returns ``symbol -> sorted (ts, open, high, low, close, volume) rows``.
         A failed page ends the batch with whatever pages already arrived; the
         caller's resume point (newest stored bar) picks up the rest later.
         Raises AlpacaBadRequest if the API rejects the symbol list, so the
         caller can retry smaller groups without the offending ticker.
+        Raises ValueError for an unsupported `timeframe` (it lands in a query
+        string, so a whitelist beats pass-through).
         """
+        if timeframe not in _TIMEFRAMES:
+            raise ValueError(
+                f"unsupported timeframe {timeframe!r}; "
+                f"expected one of {sorted(_TIMEFRAMES)}"
+            )
         if not symbols:
             return {}
 
         params = {
             "symbols": ",".join(symbols),
-            "timeframe": _TIMEFRAME,
+            "timeframe": timeframe,
             "start": start,
             "end": end,
             "limit": str(_PAGE_LIMIT),
