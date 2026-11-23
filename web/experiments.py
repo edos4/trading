@@ -3,6 +3,8 @@ from __future__ import annotations
 
 import asyncio
 import json
+import math
+import re
 from datetime import date, timedelta
 from typing import Literal
 
@@ -10,6 +12,8 @@ from fastapi import Depends, HTTPException, Query, Request
 from fastapi.responses import FileResponse, HTMLResponse, JSONResponse, StreamingResponse
 from pydantic import BaseModel, ConfigDict, Field, ValidationError
 
+from analysis.experiment_portfolio import cash_portfolios
+from core.experiments import adapters
 from core.experiments.coding_context import MAX_INSTRUCTION_CHARS, RunReference
 from core.experiments.coding_usage import CodingUsage
 from core.experiments.comparisons import comparison_detail, start_comparison
@@ -23,6 +27,35 @@ from utils.logger import log
 
 
 KINDS = {"signals", "trades", "positions", "outcomes", "logs"}
+
+
+def _study_price_lines(source: dict, record: dict, readings: dict | None, frame, visible: set[str]) -> list[dict]:
+    """Draw native price indicators only when their values match the frozen decision."""
+    if source.get("revision") or source.get("number") not in adapters.SPECS or not readings:
+        return []
+    definition = adapters.definition(source["number"])
+    if any(source.get(key) != definition[key] for key in ("policy_id", "adapter_version")):
+        return []
+    keys = [key for key in readings if re.fullmatch(r"(?:d?ema|sma)[0-9]+(?:_(?:high|low|close))?|prior_(?:[0-9]+_)?(?:high|low|midpoint)", key)]
+    if not keys:
+        return []
+    panel = next((v for v in adapters.variants(source["number"], frame) if v.name == record.get("variant")), None)
+    if panel is None:
+        return []
+    dates = frame.index.strftime("%Y-%m-%d")
+    day = record.get("signal_date") or record.get("date")
+    if day not in dates:
+        return []
+    computed = panel.evidence(dates.get_loc(day))
+    if any(readings[key] is None or computed.get(key) is None or
+           not math.isclose(computed[key], readings[key], rel_tol=1e-10, abs_tol=1e-12) for key in keys):
+        return []
+    points = [(d, panel.evidence(i)) for i, d in enumerate(dates) if d in visible and i >= panel.warmup]
+    colors = ("#66bdfa", "#e2af5e", "#b38ae4")
+    return [{"label": key.replace("_", " ").upper(), "color": colors[j % len(colors)], "width": 1,
+             "data": [{"time": d, "value": value[key]} for d, value in points
+                      if value[key] is not None and math.isfinite(value[key])]}
+            for j, key in enumerate(keys)]
 
 
 class URLRequest(BaseModel):
@@ -349,6 +382,26 @@ def register_experiment_routes(app, templates, ctx) -> None:
         except Exception as exc:
             return _failure(exc)
 
+    @app.get("/api/experiments/runs/{batch_id}/folders/{source_id}/cash-portfolios")
+    def api_cash_portfolios(batch_id: str, source_id: str, holdout: bool = False,
+                            _user: str = Depends(require_login)):
+        try:
+            service = get_service()
+            detail = service.detail(batch_id, source_id)
+            if detail["run"]["state"] != "completed":
+                raise Conflict("Cash portfolios require a completed folder")
+            summary = detail["run"]["summary"]
+            if holdout:
+                if "holdout" not in summary:
+                    raise ValueError("This folder has no holdout sample")
+                summary = summary["holdout"]
+            variants = [name for name, v in summary["variants"].items()
+                        if v.get("account_model") == "independent-fixed-notional" and v["kind"] == "trades"]
+            request = BatchRequest.model_validate(detail["request"])
+            return {"variants": cash_portfolios(service.store, batch_id, source_id, variants, request, holdout=holdout)}
+        except Exception as exc:
+            return _failure(exc)
+
     @app.post("/api/experiments/runs/{batch_id}/folders/{source_id}/comparison", status_code=202)
     def api_start_comparison(batch_id: str, source_id: str, body: CompareRequest, _user: str = Depends(require_login)):
         try:
@@ -393,7 +446,8 @@ def register_experiment_routes(app, templates, ctx) -> None:
                                                 session_tz=profile.session_tz, trendlines=False,
                                                 action=None,
                                                 entry=evidence.get("entry_price"),
-                                                stop=None if evidence.get("planned_risk") else evidence.get("stop_loss"), target=evidence.get("take_profit"),
+                                                stop=None if evidence.get("trail_history") else evidence.get("stop_loss"),
+                                                target=evidence.get("take_profit"),
                                                 exit_price=evidence.get("exit_price"),
                                                 exit_reason=evidence.get("exit_reason"),
                                                 current=evidence.get("current"),
@@ -412,13 +466,20 @@ def register_experiment_routes(app, templates, ctx) -> None:
             if trade_record:
                 entry_side = evidence["action"]
                 exit_side = "SELL" if entry_side == "BUY" else "BUY"
-                trigger = service.store.exit_decision(batch_id, source_id, evidence) or {}
-                for side, decision, fill in (
-                    (entry_side, evidence.get("signal_date"), evidence.get("entry_date")),
-                    (exit_side, trigger.get("date"), evidence.get("exit_date")),
+                setup, trigger = service.store.trade_decisions(batch_id, source_id, evidence)
+                if setup.get("resistance") and detail["source"].get("policy_id") == "trade-dna-weekly-daily-v1":
+                    payload["levels"].append({"price": setup["resistance"], "title": "Weekly resistance", "color": "#cf9755"})
+                exit_reason = trigger.get("reason") or evidence.get("exit_reason", "")
+                exit_label = {"resistance-stop": "Stop touched", "support-target": "Support target touched"}.get(exit_reason,
+                             "Scheduled exit" if exit_reason.startswith("hold-") else f"{exit_side} signal")
+                if exit_reason.startswith("hold-") and not trigger and evidence.get("scheduled_exit"):
+                    payload["exit_note"] = f"Exit scheduled for {evidence['scheduled_exit']}. No decision candle was recorded."
+                for side, decision, fill, label in (
+                    (entry_side, evidence.get("signal_date"), evidence.get("entry_date"), f"{entry_side} signal"),
+                    (exit_side, trigger.get("date"), evidence.get("exit_date"), exit_label),
                 ):
                     buy = side == "BUY"
-                    marker(decision, f"{side} signal", "#e3a539", position="aboveBar" if buy else "belowBar")
+                    marker(decision, label, "#e3a539", position="aboveBar" if buy else "belowBar")
                     marker(fill, f"Filled {side}", "#409ded" if buy else "#e57373",
                            "arrowUp" if buy else "arrowDown", "belowBar" if buy else "aboveBar")
                 trail = [{"time": p["date"], "value": p["active_stop"]} for p in evidence.get("trail_history", [])
@@ -429,7 +490,13 @@ def register_experiment_routes(app, templates, ctx) -> None:
                 status = evidence.get("status", "observation")
                 marker(evidence.get("date"), status.replace("-", " "), "#409ded" if status == "filled" else "#e3a539")
             payload["markers"].sort(key=lambda m: m["time"])
-            payload["event_evidence"] = evidence.get("evidence") or evidence.get("exit_trigger")
+            payload["event_evidence"] = setup if trade_record else evidence.get("evidence") or evidence.get("exit_trigger")
+            source = detail["source"]
+            payload["segments"].extend(_study_price_lines(source, evidence, payload["event_evidence"], frame, candle_dates))
+            label = source.get("tested_label") or source.get("scope")
+            if source.get("policy_id") == "research-hold20-v3" and not source.get("revision"):
+                label = f"Historical proxy · {label}"
+            payload["study_label"] = label
             payload["replay_id"] = batch_id
             return payload
         try:

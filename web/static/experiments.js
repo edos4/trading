@@ -105,12 +105,40 @@
   function variantCount(id) {
     return Object.keys(runFor(id)?.summary?.variants || {}).length;
   }
+  function variantWinRate(variant) {
+    if (!variant || variant.kind !== "trades") return null;
+    const trades = Number(variant.trade_count);
+    if (!Number.isFinite(trades) || trades <= 0) return null;
+    if (Number.isFinite(variant.win_rate)) return {value: 100 * variant.win_rate, trades};
+    if (Number.isFinite(variant.wins)) return {value: 100 * variant.wins / trades, trades};
+    return null;
+  }
+  // Pool closed trades across a folder's trade variants. Averaging the variant
+  // percentages would over-weight books that traded less.
+  function folderWinRate(summary) {
+    let wins = 0, trades = 0;
+    for (const variant of Object.values(summary?.variants || {})) {
+      if (variant?.kind !== "trades") continue;
+      const count = Number(variant.trade_count);
+      if (!Number.isFinite(count) || count <= 0) continue;
+      const rate = variantWinRate(variant);
+      // Never divide a count we cannot classify: that would disagree with the
+      // folder's visible Closed trades figure.
+      if (!rate) return null;
+      wins += Number.isFinite(variant.wins) ? variant.wins : rate.value * count / 100;
+      trades += count;
+    }
+    return trades ? {value: 100 * wins / trades, wins, trades} : null;
+  }
   function netPnl(id) {
     const variants = Object.entries(runFor(id)?.summary?.variants || {});
     let best = null;
     for (const [name, variant] of variants) {
       if (!Number.isFinite(variant.net_pnl)) continue;
-      if (!best || variant.net_pnl > best.value) best = {name, value: variant.net_pnl};
+      if (!best || variant.net_pnl > best.value) {
+        best = {name, value: variant.net_pnl,
+          peakBasis: variant.account_model === "independent-fixed-notional" ? variant.peak_committed_basis : null};
+      }
     }
     return best;
   }
@@ -119,14 +147,19 @@
     if (!best) return null;
     const currency = runFor(id)?.summary?.currency;
     const multiple = variantCount(id) > 1;
+    const winRate = folderWinRate(runFor(id)?.summary);
     return "Net P&L " + number(best.value) + (currency ? " " + currency : "") +
+      (best.peakBasis > 0 ? " · " + percent(100 * best.value / best.peakBasis) +
+        " of " + number(best.peakBasis) + " peak concurrent entry cost" : "") +
+      (winRate ? " · " + percent(winRate.value) + " win rate on " +
+        number(winRate.trades, 0) + " closed" : "") +
       (multiple ? " · best of " + variantCount(id) + ": " + best.name : "");
   }
   function renderFolders() {
     const search = $("exp-search").value.toLowerCase();
     const filter = $("exp-filter").value;
     const signature = JSON.stringify([search,filter,state.selected,$("exp-market").value,
-      state.batch?.request.market,state.sources.map(s=>[s.id,runFor(s.id)?.state || availability(s),variantCount(s.id),netPnl(s.id)])]);
+      state.batch?.request.market,state.sources.map(s=>[s.id,runFor(s.id)?.state || availability(s),variantCount(s.id),netPnl(s.id),folderWinRate(runFor(s.id)?.summary)])]);
     if(signature === state.folderSignature) return;
     state.folderSignature = signature;
     const visible = state.sources.filter(source => {
@@ -195,10 +228,14 @@
     renderFolders();
   }
   function stats(summary) {
-    const values = [[state.batch?.progress.tape_version ? "Entry triggers" : "Saved signal records", summary.signal_count], ["Closed trades", summary.trade_count],
+    const winRate = folderWinRate(summary);
+    const values = [[summary.kind === "event-study" ? "Observations" : state.batch?.progress.tape_version ? "Entry triggers" : "Saved signal records", summary.signal_count], ["Closed trades", summary.trade_count],
+      ["Win rate", winRate ? percent(winRate.value) : null, true],
       ["Open positions", summary.open_count], ["Evaluated symbols", summary.coverage?.evaluated_symbols]];
-    $("exp-stats").replaceChildren(...values.map(([title, value]) => {
-      const el = node("div", null, "exp-stat"); el.append(node("span", title), node("strong", value == null ? "—" : number(value, 0))); return el;
+    $("exp-stats").replaceChildren(...values.map(([title, value, formatted]) => {
+      const el = node("div", null, "exp-stat");
+      el.append(node("span", title), node("strong", value == null ? "—" : formatted ? value : number(value, 0)));
+      return el;
     }));
     $("exp-coverage").textContent = summary.coverage ? Object.entries(summary.coverage).map(([key,value]) => `${label(key.replaceAll("_", "-"))}: ${value}`).join(" · ") : "No run results yet.";
   }
@@ -212,7 +249,9 @@
     $("exp-empty").hidden = true; $("exp-selected").hidden = false;
     $("exp-title").textContent = source.title;
     $("exp-folder-id").textContent = source.id;
-    $("exp-scope").textContent = source.tested_label || source.scope || source.overview;
+    const historicalProxy = source.policy_id === "research-hold20-v3" && source.adapter_version === "experiments-v3" && !source.revision;
+    $("exp-scope").textContent = (historicalProxy ? "Historical proxy · " : "") +
+      (source.tested_label || source.scope || source.overview);
     $("exp-folder-state").textContent = label(run?.state || availability(source));
     $("exp-folder-state").dataset.state = run?.state || availability(source);
     const blocker = run?.error || source.blocker || (availability(source) === "blocked" ? "Source universe is unsupported in this market." : "");
@@ -670,7 +709,7 @@
   function showTab(name) {
     state.tab = name;
     const url = new URL(window.location.href);
-    if (name === "adjustments") url.searchParams.set("tab", "adjustments");
+    if (name === "adjustments" || name === "performance") url.searchParams.set("tab", name);
     else url.searchParams.delete("tab");
     window.history.replaceState(null, "", url);
     ++state.tableEpoch;
@@ -683,12 +722,14 @@
     $("exp-performance").hidden = state.tab !== "performance";
     $("exp-source-text").hidden = state.tab !== "source";
     $("exp-adjustments").hidden = state.tab !== "adjustments";
+    refreshCashPortfolios();
     if (state.tab === "performance") drawEquity(selectedSummary().equity || {});
     else if (state.tab === "adjustments") return Promise.all([workspaceRequest(), refreshComparison()]);
     else return loadRows(false);
   }
   async function selectSource(id) {
     state.selected = id; state.detail = null; state.loadedMore = false;
+    refreshCashPortfolios();
     const epoch = ++state.epoch; ++state.tableEpoch;
     ++state.workspaceEpoch;
     state.workspace = null; state.workspaceBusy = false; state.workspaceError = null;
@@ -722,7 +763,7 @@
   }
   const columns = {
     positions: [["Symbol","symbol"],["Variant","variant"],["Side","action"],["Qty","qty"],["Entry","entry_price"],["Mark","current"],["Mark date","mark_date"],["Age (days)","mark_age_days"],["Valuation","valuation"],["Net mark return / entry notional (%)","unrealized_pct"],["Close-mark P&L","unrealized_pnl"],["Est. liquidation P&L","liquidation_pnl_estimate"],["Observed bars","bars"],["Exchange sessions","elapsed_sessions"],["Gross value","value"],["Signed exposure","signed_exposure"],["Stop","stop_loss"],["Target","take_profit"]],
-    trades: [["Symbol","symbol"],["Variant","variant"],["Side","action"],["Entry date","entry_date"],["Exit date","exit_date"],["Qty","qty"],["Entry","entry_price"],["Exit","exit_price"],["P&L","pnl"],["Net return / entry notional (%)","pnl_pct"],["R","r"],["Observed bars","bars"],["Exchange sessions","elapsed_sessions"],["Fees","fees"],["Reason","exit_reason"]],
+    trades: [["Symbol","symbol"],["Variant","variant"],["Entry → Exit","trade_sides"],["Entry date","entry_date"],["Exit date","exit_date"],["Qty","qty"],["Entry","entry_price"],["Exit","exit_price"],["P&L","pnl"],["Net return / entry notional (%)","pnl_pct"],["R","r"],["Observed bars","bars"],["Exchange sessions","elapsed_sessions"],["Fees","fees"],["Reason","exit_reason"]],
     signals: [["Date","date"],["Symbol","symbol"],["Variant","variant"],["Action","action"],["Status","status"],["Reason","reason"],["Evidence","evidence"]],
     outcomes: [["Date","date"],["Symbol","symbol"],["Variant","variant"],["Horizon","horizon"],["Complete","complete"],["Return %","return_pct"],["MAE %","mae_pct"],["MFE %","mfe_pct"]],
     logs: [["Date","date"],["Symbol","symbol"],["Variant","variant"],["Status","status"],["Reason","reason"]],
@@ -740,6 +781,8 @@
         if (key === "symbol") {
           const button = node("button", record.symbol, "exp-row-chart"); button.type = "button";
           button.addEventListener("click", () => showChart(record)); td.append(button);
+        } else if (key === "trade_sides") {
+          td.textContent = record.action === "BUY" ? "BUY → SELL" : record.action === "SELL" ? "SELL → BUY" : "—";
         } else if (key === "evidence") td.textContent = JSON.stringify(record.evidence || {});
         else if (key === "valuation") td.textContent = shownValuation(record);
         else if (key === "liquidation_pnl_estimate") td.textContent = number(shownLiquidation(record));
@@ -775,7 +818,42 @@
       renderTable(result.total);
     } catch (error) { if (epoch === state.tableEpoch) message(error); }
   }
+  let cashRequest = null;
+  async function refreshCashPortfolios() {
+    const section = $("exp-cash-portfolios"), output = $("exp-cash-results");
+    const available = state.tab === "performance" && state.detail?.run?.state === "completed" &&
+      Object.values(selectedSummary().variants || {}).some(v => v.account_model === "independent-fixed-notional" && v.kind === "trades");
+    section.hidden = !available;
+    if (!available) { cashRequest = null; return; }
+    const holdout = Boolean(state.batch.request.holdout_start && $("exp-sample").value === "holdout");
+    const url = path("/cash-portfolios?holdout=" + holdout);
+    if (cashRequest === url) return;
+    cashRequest = url;
+    const currency = selectedSummary().currency || state.batch.progress.currency || "";
+    $("exp-cash-policy").textContent = "Each variant starts with " + number(state.batch.request.initial_capital) + " " + currency +
+      " and reserves " + number(state.batch.request.position_notional) + " per queued BUY at the signal close. " +
+      "Simultaneous orders use alphabetical symbol order. The Trades and Positions tabs show all research fills.";
+    output.replaceChildren(node("p", "Calculating from saved orders…"));
+    try {
+      const data = await api(url);
+      if (url !== cashRequest) return;
+      const table = node("table"), head = node("thead"), heading = node("tr"), body = node("tbody");
+      const fields = [["Ending equity","ending_equity"],["Net P&L","net_pnl"],["Return","return_pct"],
+        ["Realized","realized_pnl"],["Unrealized","unrealized_pnl"],["Cash","ending_cash"],["Open value","open_value"],
+        ["Closed trades","closed"],["Open positions","open"],["Skipped for cash","skipped_cash"],["Reserved, unfilled","unfilled"]];
+      heading.append(node("th", "Variant"), ...fields.map(([title]) => node("th", title)));
+      for (const [name, account] of Object.entries(data.variants)) {
+        const row = node("tr"); row.append(node("th", name));
+        fields.forEach(([,key]) => row.append(node("td", key === "return_pct" ? percent(account[key]) : number(account[key]))));
+        body.append(row);
+      }
+      head.append(heading); table.append(head, body); output.replaceChildren(table);
+    } catch (error) {
+      if (url === cashRequest) { output.replaceChildren(node("p", error.message, "exp-error")); cashRequest = null; }
+    }
+  }
   function renderPerformance(summary) {
+    refreshCashPortfolios();
     const groups = [];
     for (const [name, metrics] of Object.entries(summary.variants || {})) {
       const section = node("div", null, "exp-metric-group");
@@ -850,19 +928,49 @@
       ctx.fillStyle = colors[i % colors.length]; ctx.fillText(name + " · " + (measure === "performance" ? (independent ? "cumulative P&L" : "NAV") : measure.replaceAll("_"," ")),75,15+i*14);
     });
   }
+  let chartRequest = 0;
+  let experimentChart;
+  function chartStatus(record, payload) {
+    const lines = [payload.study_label || "Frozen history"];
+    const fills = [];
+    if (record.signal_date) fills.push(`Signal ${record.signal_date}`);
+    if (record.entry_date) fills.push(`${record.action} ${number(record.entry_price, 4)} on ${record.entry_date}`);
+    if (record.exit_date) fills.push(`${record.action === "SELL" ? "BUY" : "SELL"} ${number(record.exit_price, 4)} on ${record.exit_date} (${label(record.exit_reason)})`);
+    if (fills.length) lines.push(fills.join(" · "));
+    else if (record.date) lines.push([record.date, record.action, label(record.status)].filter(Boolean).join(" · "));
+    if (payload.exit_note) lines.push(payload.exit_note);
+    return lines.join("\n");
+  }
   async function showChart(record) {
+    const request = ++chartRequest;
     const symbol = record.symbol;
     const batch = state.batch.id, folder = state.selected;
     const dialog = $("exp-chart-dialog");
+    experimentChart?.unmount();
+    $("exp-chart").replaceChildren();
+    $("exp-chart-tools").replaceChildren();
     $("exp-chart-title").textContent = `${symbol} · frozen batch history`;
     $("exp-chart-status").textContent = "Loading saved OHLCV…";
+    const evidence = $("exp-chart-evidence");
+    evidence.hidden = true;
+    evidence.open = false;
     dialog.showModal();
     try {
       const payload = await api(path("/chart?symbol=" + encodeURIComponent(symbol) + "&record=" + record.cursor));
-      if (!dialog.open || batch !== state.batch?.id || folder !== state.selected) return;
-      window.TVChart.mount($("exp-chart"), payload, {readOnly:true, toolsEl:$("exp-chart-tools")});
-      $("exp-chart-status").textContent = "Frozen history" + (payload.event_evidence ? " · " + JSON.stringify(payload.event_evidence) : "");
-    } catch(error) { $("exp-chart-status").textContent = error.message; }
+      if (request !== chartRequest || !dialog.open || batch !== state.batch?.id || folder !== state.selected) return;
+      experimentChart ??= window.TVChart.create({viewKey:"experiment-chart-view", defaults:{vwap:false, rsi:false, dii:false}});
+      experimentChart.mount($("exp-chart"), payload, {readOnly:true, toolsEl:$("exp-chart-tools")});
+      $("exp-chart-status").textContent = chartStatus(record, payload);
+      const readings = Object.entries(payload.event_evidence || {});
+      if (readings.length) {
+        evidence.querySelector("dl").replaceChildren(...readings.flatMap(([key, value]) => [
+          node("dt", key.replaceAll("_", " ")),
+          node("dd", typeof value === "number" ? number(value, 5) : value == null ? "—" :
+            typeof value === "object" ? JSON.stringify(value) : value),
+        ]));
+        evidence.hidden = false;
+      }
+    } catch(error) { if (request === chartRequest && dialog.open) $("exp-chart-status").textContent = error.message; }
   }
   async function savedBatches() {
     const result = await api("/api/experiments/runs");
@@ -1035,7 +1143,7 @@
   $("exp-chart-measure").addEventListener("change",()=>drawEquity(selectedSummary().equity || {}));
   $("exp-more").addEventListener("click",()=>loadRows(true));
   $("exp-chart-close").addEventListener("click",()=>$("exp-chart-dialog").close());
-  $("exp-chart-dialog").addEventListener("close",()=>window.TVChart?.unmount());
+  $("exp-chart-dialog").addEventListener("close",()=>{ if (!$("exp-chart-dialog").open) { ++chartRequest; experimentChart?.unmount(); } });
   window.addEventListener("resize",()=>drawEquity(selectedSummary().equity || {}));
 
   const importTerminal = value => ["completed", "blocked", "failed", "interrupted", "cancelled"].includes(value);
@@ -1157,7 +1265,8 @@
       if(explicit || active || (saved && batches.some(b=>b.id===saved))) await openBatch(explicit ? requested : active?.id || saved);
       else if(state.selected) await selectSource(state.selected);
       else if(state.sources.length) await selectSource(state.sources.find(s=>availability(s)==="ready")?.id || state.sources[0].id);
-      if (params.get("tab") === "adjustments") await showTab("adjustments");
+      const tab = params.get("tab");
+      if (tab === "adjustments" || tab === "performance") await showTab(tab);
       try { await loadImports(); if(state.imports.length) await selectImport(state.imports[0].id); }
       catch(error) { importError(error); }
     } catch(error) { message(error); }

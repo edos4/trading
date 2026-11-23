@@ -120,14 +120,41 @@ report their best variant and name it. Unrun, blocked and event-study folders
 keep catalog order below them. That tab plays the folder's saved video, with
 the writeup and integration plan beside it. Click a symbol to open the same
 chart viewer used by Paper, using this batch's frozen data and saved record
-levels. Complete folder evidence is downloadable as JSON Lines once the folder
+levels. The chart shows signal and fill dates, execution prices and the exit
+reason. Expand **Saved signal evidence** to inspect the values recorded at the
+decision. Native price indicators such as EMA pairs and breakout channels
+are drawn when their decision-day readings match the saved evidence. VWAP,
+RSI and DII can be toggled as optional chart overlays.
+Complete folder evidence is downloadable as JSON Lines once the folder
 finishes; failed/cancelled/interrupted folders export their explicitly labeled
 retained partial results.
 
+For independent fixed-notional books the sidebar also shows net P&L as a
+percentage of peak concurrent entry cost measured at session closes. This
+denominator includes the entry fees of positions held at each close.
+
+The folder card and the header **Win rate** pool every closed trade in the
+folder's trade variants (total wins / total closed trades), so a folder with
+several books weights each trade once instead of averaging variant percentages.
+The denominator is the **Closed trades** figure beside it, open positions never
+count, and a folder with no closed trades reports no win rate rather than 0%.
+The Performance tab keeps each variant's own win rate, matching its Trades rows.
+
+**Performance → Cash-limited long portfolio** applies the batch's starting
+cash to each completed fixed-notional variant separately. At each signal
+close it reserves one full position budget per queued BUY, in alphabetical
+symbol order. A skipped order stays skipped. An unfilled order releases its
+reservation at the next session. A filled order uses its saved quantity,
+price and fees, with unused cash available for subsequent decisions. Exit
+proceeds become available for decisions at the exit session's close. Ending
+equity includes cash and the saved marks of accepted open positions.
+Training and holdout each start with fresh cash. The original research
+book supplies the entry opportunities and exits, including its usual
+suppression of additional entries while it holds a symbol.
+
 ## Source fidelity and current coverage
 
-The user-approved policy is to block incomplete strategies and unavailable or
-proprietary inputs, while permitting source-defined indicator/event studies.
+The catalog includes explicit daily research trading rules for 19 indicator-based folders.
 Readiness is an explicit reviewed registry in `core/experiments/adapters.py`;
 Markdown is never executed or converted into guessed trading rules.
 

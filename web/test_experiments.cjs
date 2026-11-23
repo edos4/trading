@@ -12,6 +12,8 @@ class Element {
   addEventListener(name, callback) { this.events[name] = callback; }
   append(...children) { this.children.push(...children); }
   replaceChildren(...children) { this.children = children; }
+  showModal() { this.open = true; }
+  close() { this.open = false; this.events.close?.(); }
   get firstChild() { return this.children[0]; }
   setAttribute(key, value) { this.attributes[key] = value; }
   querySelector(selector) { return this.parts?.[selector]; }
@@ -22,6 +24,7 @@ const elements = new Map();
 const get = id => { if(!elements.has(id)) elements.set(id,new Element()); return elements.get(id); };
 get('exp-table').parts = {thead:new Element('thead'), tbody:new Element('tbody')};
 get('exp-data-errors').parts = {pre:new Element('pre')};
+get('exp-chart-evidence').parts = {dl:new Element('dl')};
 const tabs = ['positions','trades','signals','performance','outcomes','logs','source','adjustments'].map(name => {
   const el = new Element('button'); el.dataset.expTab = name; return el;
 });
@@ -41,6 +44,7 @@ const calls = [];
 const importJobs = [];
 let deferred, pendingWorkspace, poll, failPost = false, keyCounter = 0, frozenRevision = null;
 const positionRows = [];
+const chartResponses = new Map();
 const codingJobs = [];
 const draftIds = new Map();
 const workspace = id => ({source_id:id,draft_id:draftIds.get(id) || `draft-${id}`,baseline_id:`seed-${id}`,
@@ -91,10 +95,16 @@ async function api(url, options={}) {
     return sources.find(s=>s.id===id);
   }
   if(url.endsWith('/cancel')) return {...batch,state:'cancelled',cancel:1};
+  if(url.includes('/chart?')) {
+    const symbol = new URL(url, 'http://localhost').searchParams.get('symbol');
+    return new Promise((resolve, reject) => chartResponses.set(symbol, {resolve, reject}));
+  }
+  if(url.includes('/records?kind=trades')) return {rows:[{symbol:'UNH',action:'BUY',cursor:101},{symbol:'NVDA',action:'SELL',cursor:102}],total:2,next:null};
   if(url.includes('/records?')) {
     if(url.includes('kind=positions')) return {rows: positionRows, next:null, total:positionRows.length};
     return {rows:[{cursor:1,symbol:'SPY',date:'2020-06-01',variant:'ema-10-50',status:'observed',evidence:{}}],next:null,total:1};
   }
+  if(url.includes('/cash-portfolios?')) return {variants:{book:{ending_equity:86500,net_pnl:-13500,return_pct:-13.5}}};
   if(url.endsWith('/comparison')) {
     const source_id=url.split('/').at(-2);
     const run = (run_id, revision_id) => ({run_id,revision_id,state:'completed',assumptions:[],limitations:[]});
@@ -212,17 +222,76 @@ vm.runInNewContext(fs.readFileSync(__dirname+'/static/experiments.js','utf8'),co
   assert.equal(posted.start_date,'2020-01-01'); assert.equal(posted.end_date,'2021-01-01');
   assert.equal(posted.slippage_pct,.0005); assert.equal(posted.txn_cost_pct,null);
   assert.ok(!('experiment_id' in posted)); // Start schedules the entire catalog.
+  await tabs.find(t=>t.dataset.expTab==='trades').events.click(); await flush();
+  const sideIndex=get('exp-table').parts.thead.firstChild.children.findIndex(cell=>cell.textContent==='Entry → Exit');
+  const tradeRows=get('exp-table').parts.tbody.firstChild.children;
+  assert.deepEqual(tradeRows.map(row=>row.children[sideIndex].textContent),['BUY → SELL','SELL → BUY']);
+  const tradeButtons=descendants(get('exp-table').parts.tbody).filter(el=>el.tag==='button');
+  const mounted = [];
+  context.window.TVChart = {create(options){
+    assert.deepEqual({...options.defaults},{vwap:false,rsi:false,dii:false});
+    return {mount(el, data){mounted.push(data.symbol);}, unmount(){}};
+  }};
+  for (const lateFailure of [false, true]) {
+    const firstChart=tradeButtons.find(el=>el.textContent==='UNH').events.click();
+    get('exp-chart-close').events.click();
+    const currentChart=tradeButtons.find(el=>el.textContent==='NVDA').events.click();
+    chartResponses.get('NVDA').resolve({symbol:'NVDA',study_label:'Selected NVDA trade',event_evidence:{resistance:26.11000061}}); await currentChart;
+    if (lateFailure) chartResponses.get('UNH').reject(new Error('Stale error'));
+    else chartResponses.get('UNH').resolve({symbol:'UNH'});
+    await firstChart;
+    assert.match(get('exp-chart-title').textContent,/NVDA/);
+    assert.match(get('exp-chart-status').textContent, /^Selected NVDA trade/);
+    assert.equal(get('exp-chart-evidence').hidden,false);
+    assert.deepEqual(get('exp-chart-evidence').parts.dl.children.map(c=>c.textContent),['resistance','26.11']);
+    get('exp-chart-close').events.click();
+  }
+  assert.deepEqual(mounted,['NVDA','NVDA']);
+
   // Folder runs sort by descending Net P&L; unrun folders follow in catalog order.
   assert.deepEqual(folderIds(),['167-stochastic','406-ema','442-repaint']);
   assert.ok(descendants(folder('406-ema')).some(el=>el.textContent==='Net P&L 10 USD · best of 2: book'));
   assert.ok(descendants(folder('167-stochastic')).some(el=>el.textContent==='Net P&L 40 USD · best of 2: book'));
   assert.ok(!descendants(folder('442-repaint')).some(el=>String(el.textContent).startsWith('Net P&L')));
   assert.ok(descendants(folder('406-ema')).some(el=>el.textContent==='2 variants'));
+  Object.assign(batch.runs[0].summary.variants.book, {account_model:'independent-fixed-notional',peak_committed_basis:80});
   batch.state='processing';
   batch.runs[0].summary.variants.duplicate = {...batch.runs[0].summary.variants.book};
   await poll(); await flush();
   assert.deepEqual(folderIds(),['167-stochastic','406-ema','442-repaint']);
   assert.ok(descendants(folder('406-ema')).some(el=>el.textContent==='3 variants'));
+  assert.ok(descendants(folder('406-ema')).some(el=>String(el.textContent).includes('12.5% of 80 peak concurrent entry cost')));
+  // Win rate uses closed-trade wins over closed-trade count, never an average of
+  // variant percentages. The sidebar reports the named best variant; the stat
+  // grid pools every closed trade in the folder.
+  Object.assign(batch.runs[0].summary.variants.book, {trade_count:4, wins:3, win_rate:0.75});
+  Object.assign(batch.runs[0].summary.variants.other, {trade_count:6, wins:1, win_rate:1/6});
+  Object.assign(batch.runs[0].summary.variants.duplicate, {trade_count:2, wins:2, win_rate:1});
+  batch.runs[0].summary.trade_count = 12;  // same invariant as saved runs: folder count = summed variants
+  await poll(); await flush();
+  assert.ok(descendants(folder('406-ema')).some(el=>String(el.textContent)===
+    'Net P&L 10 USD · 12.5% of 80 peak concurrent entry cost · 50% win rate on 12 closed · best of 3: book'));
+  const statValue = title => descendants(get('exp-stats')).find(el=>el.tag==='div'&&el.children[0]?.textContent===title)?.children[1]?.textContent;
+  assert.equal(statValue('Win rate'),'50%');
+  assert.equal(statValue('Closed trades'),'12');
+  // A folder with no closed trades reports no win rate rather than 0%.
+  Object.assign(batch.runs[0].summary.variants.book, {trade_count:0, wins:0, win_rate:null});
+  Object.assign(batch.runs[0].summary.variants.other, {trade_count:0, wins:0, win_rate:null});
+  Object.assign(batch.runs[0].summary.variants.duplicate, {trade_count:0, wins:0, win_rate:null});
+  await poll(); await flush();
+  assert.equal(statValue('Win rate'),'—');
+  assert.ok(!descendants(folder('406-ema')).some(el=>String(el.textContent).includes('win rate on')));
+  // A closed count we cannot classify suppresses the rate instead of silently
+  // shrinking the denominator below the visible Closed trades figure.
+  Object.assign(batch.runs[0].summary.variants.book, {trade_count:4, wins:undefined, win_rate:undefined});
+  Object.assign(batch.runs[0].summary.variants.other, {trade_count:6, wins:1, win_rate:1/6});
+  await poll(); await flush();
+  assert.equal(statValue('Win rate'),'—');
+  assert.ok(!descendants(folder('406-ema')).some(el=>String(el.textContent).includes('win rate on')));
+  await tabs.find(t=>t.dataset.expTab==='performance').events.click(); await flush();
+  assert.ok(calls.some(call=>call.url.endsWith('/406-ema/cash-portfolios?holdout=false')));
+  assert.equal(get('exp-cash-portfolios').hidden,false);
+  assert.ok(descendants(get('exp-cash-results')).some(el=>el.textContent==='-13.5%'));
   batch.state='completed-with-blockers';
   await tabs.find(t=>t.dataset.expTab==='signals').events.click(); await flush();
   assert.match(get('exp-table-note').textContent,/1 of 1 rows/);
