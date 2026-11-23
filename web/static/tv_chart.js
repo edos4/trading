@@ -35,9 +35,10 @@ window.TVChart = (function createTVChart(preferences = {}) {
    * panes, so hiding a pane and re-mounting the chart are the same operation
    * and the choice sticks for every chart opened afterwards, including after a
    * reload or a jump to another tab. */
-  const view = { patterns: true, vwap: true, rsi: true, dii: true };
+  const viewKey = preferences.viewKey || "chart-view";
+  const view = { patterns: true, vwap: true, rsi: true, dii: true, ...preferences.defaults };
   try {
-    const saved = JSON.parse(localStorage.getItem("chart-view") || "null");
+    const saved = JSON.parse(localStorage.getItem(viewKey) || "null");
     for (const key of Object.keys(view)) {
       if (typeof saved?.[key] === "boolean") view[key] = saved[key];
     }
@@ -250,14 +251,15 @@ window.TVChart = (function createTVChart(preferences = {}) {
     if (!target) return;
     const range = chart ? chart.timeScale().getVisibleLogicalRange() : null;
     view[key] = !view[key];
-    try { localStorage.setItem("chart-view", JSON.stringify(view)); }
+    try { localStorage.setItem(viewKey, JSON.stringify(view)); }
     catch (_) { /* storage unavailable: the choice lasts for this page */ }
     mount(target.el, target.data, target.hooks, range);
   }
 
   function viewToggles(host, available, data) {
     const items = [
-      ["patterns", "Patterns", "Show or hide pattern overlays and corrections", available.patterns],
+      ["patterns", data.study_label ? "Study lines" : "Patterns",
+        data.study_label ? "Show or hide study lines" : "Show or hide pattern overlays and corrections", available.patterns],
       ["vwap", "VWAP", "Show or hide the selected VWAP overlay", available.vwap],
       ["rsi", "RSI", "Show or hide the RSI(14) pane", available.rsi],
       ["dii", "DII", "Show or hide the Directional Imbalance Index pane", available.dii],
@@ -399,7 +401,7 @@ window.TVChart = (function createTVChart(preferences = {}) {
     const markers = data.markers || [];
     const toggles = viewToggles(el, {
       patterns: !!((data.segments || []).length || (data.trendlines || []).length
-        || markers.some(marker => marker.kind !== "trade") || (data.manual_corrections || []).length || data.pattern),
+        || markers.some(marker => marker.kind !== "trade" && marker.kind !== "event") || (data.manual_corrections || []).length || data.pattern),
       vwap: !!data.vwap_variants || (data.vwap || []).some(row => Number.isFinite(row.value)),
       rsi: rsi.length > 0,
       dii: !!data.dii,
@@ -471,7 +473,7 @@ window.TVChart = (function createTVChart(preferences = {}) {
         title: level.title,
       });
     }
-    const candleMarkers = markers.filter(marker => marker.price == null && (view.patterns || marker.kind === "trade"));
+    const candleMarkers = markers.filter(marker => marker.price == null && (view.patterns || marker.kind === "trade" || marker.kind === "event"));
     if (candleMarkers.length) priceSeries.setMarkers(candleMarkers);
     if (view.patterns) {
       for (const marker of markers.filter(marker => marker.price != null)) {
@@ -890,6 +892,6 @@ window.TVChart = (function createTVChart(preferences = {}) {
     return window.confirm('This chart has no stable identity. Discard its corrections?');
   }
   // An export gets its own charts and lifecycle, leaving the modal intact.
-  const create = () => createTVChart({view: {...view}, vwapMode, drafts});
+  const create = (options) => createTVChart(options || {view: {...view}, vwapMode, drafts});
   return { mount, unmount, capture, captureBlob, canClose, vwapSelection, create };
 })();

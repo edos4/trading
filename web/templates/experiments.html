@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% block title %}Experiments — Trading Bot{% endblock %}
 {% block content %}
-<link rel="stylesheet" href="/static/experiments.css?v=8" />
+<link rel="stylesheet" href="/static/experiments.css?v=9" />
 <section class="exp-heading">
   <div><p class="exp-eyebrow">Historical research</p><h1>Experiments</h1>
     <p class="muted">One batch, a separate result for every source folder.</p></div>
@@ -35,7 +35,7 @@
   <details class="exp-options"><summary>Run settings</summary><div class="toolbar">
     <label>Holdout starts (optional)<input id="exp-holdout" type="date" /></label>
     <label title="When filled, the batch runs only these symbols instead of the top-N list.">Specific symbols<input id="exp-symbols" placeholder="AAPL, MSFT or BDO.PS" /></label>
-    <label>Reference capital<input id="exp-capital" type="number" min="1" step="any" value="100000" required /></label>
+    <label>Portfolio starting cash<input id="exp-capital" type="number" min="1" step="any" value="100000" required /></label>
     <label>Position notional<input id="exp-notional" type="number" min="1" step="any" value="10000" required /></label>
     <label>Slippage (%)<input id="exp-slippage" type="number" min="0" max="9.99" step="0.01" value="0.05" required /></label>
     <label>Cost per side (%)<input id="exp-cost" type="number" min="0" max="9.99" step="0.01" placeholder="Market default" /></label>
@@ -81,7 +81,9 @@
         <button class="tab" data-exp-tab="adjustments" role="tab" aria-controls="exp-adjustments" aria-selected="false" id="exp-adjustments-tab">Adjustments</button>
       </div>
       <div id="exp-table-wrap" role="tabpanel"><p id="exp-table-note" class="muted small"></p><div class="table-wrap"><table id="exp-table"><thead></thead><tbody></tbody></table></div><button id="exp-more" class="btn" hidden>Load more rows</button></div>
-      <section id="exp-performance" role="tabpanel" hidden><p class="muted small">Each variant is a separate comparison. Independent fixed-notional results do not enforce finite portfolio cash.</p><div id="exp-metrics"></div><label>Chart measure<select id="exp-chart-measure"><option value="performance">Performance</option><option value="drawdown">Drawdown (currency)</option><option value="gross_exposure">Gross exposure</option><option value="net_exposure">Net exposure</option></select></label><canvas id="exp-equity" height="260" aria-label="Equity curves for the selected experiment" role="img"></canvas><details><summary>Equity data</summary><pre id="exp-equity-data"></pre></details></section>
+      <section id="exp-performance" role="tabpanel" hidden>
+        <section id="exp-cash-portfolios" hidden><h3>Cash-limited long portfolio</h3><p id="exp-cash-policy" class="muted small"></p><div id="exp-cash-results" class="table-wrap" aria-live="polite"></div></section>
+        <h3>Research results</h3><p class="muted small">Each variant has a separate book. Fixed-notional books give each symbol its own entry budget.</p><div id="exp-metrics"></div><label>Chart measure<select id="exp-chart-measure"><option value="performance">Performance</option><option value="drawdown">Drawdown (currency)</option><option value="gross_exposure">Gross exposure</option><option value="net_exposure">Net exposure</option></select></label><canvas id="exp-equity" height="260" aria-label="Equity curves for the selected experiment" role="img"></canvas><details><summary>Equity data</summary><pre id="exp-equity-data"></pre></details></section>
       <section id="exp-source-text" role="tabpanel" hidden>
         <div class="exp-source-layout">
           <figure class="exp-video-stage">
@@ -176,11 +178,16 @@
     </div>
   </section>
 </div>
-<dialog id="exp-chart-dialog"><div class="exp-status-line"><strong id="exp-chart-title">Frozen history</strong><button type="button" class="btn" id="exp-chart-close">Close</button></div><p id="exp-chart-status" class="muted" aria-live="polite"></p><div id="exp-chart-tools"></div><div id="exp-chart" class="tv-chart-host"></div></dialog>
+<dialog id="exp-chart-dialog" aria-labelledby="exp-chart-title">
+  <div class="exp-status-line"><strong id="exp-chart-title">Frozen history</strong><button type="button" class="btn" id="exp-chart-close">Close</button></div>
+  <p id="exp-chart-status" aria-live="polite"></p>
+  <details id="exp-chart-evidence" hidden><summary>Saved signal evidence</summary><dl></dl></details>
+  <div id="exp-chart-tools"></div><div id="exp-chart" class="tv-chart-host"></div>
+</dialog>
 {% endblock %}
 {% block scripts %}
 <script>window.TB_PAGE = "experiments";</script>
 <script src="/static/vendor/lightweight-charts.standalone.production.js"></script>
-<script src="/static/tv_chart.js?v=28"></script>
-<script src="/static/experiments.js?v=14"></script>
+<script src="/static/tv_chart.js?v=29"></script>
+<script src="/static/experiments.js?v=18"></script>
 {% endblock %}
