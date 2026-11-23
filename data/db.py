@@ -15,8 +15,10 @@ Schema:
       PK (symbol, ts); bar_date derived from ts in America/New_York.
   hourly_bars(symbol, ts, bar_date, open, high, low, close, volume)
       PK (symbol, ts); bar_date derived from ts in America/New_York.
+  bars_15m(symbol, ts, bar_date, open, high, low, close, volume)
+      PK (symbol, ts); bar_date derived from ts in America/New_York.
   symbols(symbol, letter, market, source_path, last_bar_ts, row_count,
-      file_mtime, file_size, updated_at, last_hourly_bar_ts)
+      file_mtime, file_size, updated_at, last_hourly_bar_ts, last_15m_bar_ts)
 
 `ts` (Unix seconds) is the bar identity; `bar_date` is reporting-only.
 source_path / file_mtime / file_size are leftover columns (unused).
@@ -66,6 +68,20 @@ CREATE TABLE IF NOT EXISTS hourly_bars (
 
 CREATE INDEX IF NOT EXISTS hourly_bars_bar_date_idx ON hourly_bars (bar_date);
 
+CREATE TABLE IF NOT EXISTS bars_15m (
+    symbol   TEXT NOT NULL,
+    ts       BIGINT NOT NULL,
+    bar_date DATE NOT NULL,
+    open     DOUBLE PRECISION NOT NULL,
+    high     DOUBLE PRECISION NOT NULL,
+    low      DOUBLE PRECISION NOT NULL,
+    close    DOUBLE PRECISION NOT NULL,
+    volume   BIGINT NOT NULL,
+    PRIMARY KEY (symbol, ts)
+);
+
+CREATE INDEX IF NOT EXISTS bars_15m_bar_date_idx ON bars_15m (bar_date);
+
 CREATE TABLE IF NOT EXISTS symbols (
     symbol           TEXT PRIMARY KEY,
     letter           TEXT NOT NULL,
@@ -76,7 +92,8 @@ CREATE TABLE IF NOT EXISTS symbols (
     file_mtime       BIGINT,
     file_size        BIGINT,
     updated_at       TIMESTAMPTZ,
-    last_hourly_bar_ts BIGINT
+    last_hourly_bar_ts BIGINT,
+    last_15m_bar_ts  BIGINT
 );
 """
 
@@ -141,9 +158,16 @@ ON CONFLICT (symbol) DO UPDATE SET
     last_hourly_bar_ts = COALESCE(EXCLUDED.last_hourly_bar_ts, symbols.last_hourly_bar_ts)
 """
 
-# Hourly bars: separate staging to avoid mixing with daily bars.
-_HOURLY_STAGE_SQL = """
-CREATE TEMP TABLE IF NOT EXISTS _stage_hourly (
+# Intraday bars: per-timeframe staging so one connection can stage both
+# granularities without mixing them, and so the hourly path is unchanged.
+_INTRADAY_TABLES = {"1h": "hourly_bars", "15m": "bars_15m"}
+_INTRADAY_LAST_TS_COLUMNS = {
+    "1h": "last_hourly_bar_ts",
+    "15m": "last_15m_bar_ts",
+}
+
+_INTRADAY_STAGE_SQL = """
+CREATE TEMP TABLE IF NOT EXISTS {stage} (
     symbol TEXT,
     ts     BIGINT,
     open   DOUBLE PRECISION,
@@ -154,15 +178,40 @@ CREATE TEMP TABLE IF NOT EXISTS _stage_hourly (
 )
 """
 
-_HOURLY_STAGE_COPY_SQL = "COPY _stage_hourly (symbol, ts, open, high, low, close, volume) FROM STDIN"
+_INTRADAY_STAGE_COPY_SQL = (
+    "COPY {stage} (symbol, ts, open, high, low, close, volume) FROM STDIN"
+)
 
-_HOURLY_STAGE_FLUSH_SQL = """
-INSERT INTO hourly_bars (symbol, ts, bar_date, open, high, low, close, volume)
+_INTRADAY_STAGE_FLUSH_SQL = """
+INSERT INTO {table} (symbol, ts, bar_date, open, high, low, close, volume)
 SELECT symbol, ts, (to_timestamp(ts) AT TIME ZONE %s)::date,
        open, high, low, close, volume
-FROM _stage_hourly
+FROM {stage}
 ON CONFLICT (symbol, ts) DO NOTHING
 """
+
+_INTRADAY_LAST_TS_SQL = """
+UPDATE symbols
+SET {column} = GREATEST(COALESCE({column}, 0), %s),
+    updated_at = now()
+WHERE symbol = %s
+"""
+
+
+def _intraday_table(timeframe: str) -> str:
+    """Whitelisted intraday table name; never format from unchecked input."""
+    try:
+        return _INTRADAY_TABLES[timeframe]
+    except KeyError:
+        raise ValueError(
+            f"unknown timeframe {timeframe!r}; "
+            f"expected one of {sorted(_INTRADAY_TABLES)}"
+        ) from None
+
+
+def _intraday_stage(timeframe: str) -> str:
+    _intraday_table(timeframe)
+    return f"_stage_{timeframe}"
 
 
 def build_dsn() -> str:
@@ -197,16 +246,18 @@ def ensure_schema(conn=None) -> None:
             # Only ALTER when the column is missing: an unconditional ALTER
             # takes ACCESS EXCLUSIVE on symbols and queues behind any open
             # reader (e.g. the daily updater's symbol list), stalling both runs.
-            cur.execute(
-                "SELECT 1 FROM information_schema.columns "
-                "WHERE table_schema = current_schema() "
-                "AND table_name = 'symbols' "
-                "AND column_name = 'last_hourly_bar_ts'"
-            )
-            if cur.fetchone() is None:
+            for column in ("last_hourly_bar_ts", "last_15m_bar_ts"):
                 cur.execute(
-                    "ALTER TABLE symbols ADD COLUMN last_hourly_bar_ts BIGINT"
+                    "SELECT 1 FROM information_schema.columns "
+                    "WHERE table_schema = current_schema() "
+                    "AND table_name = 'symbols' "
+                    "AND column_name = %s",
+                    (column,),
                 )
+                if cur.fetchone() is None:
+                    cur.execute(
+                        f"ALTER TABLE symbols ADD COLUMN {column} BIGINT"
+                    )
         conn.commit()
     finally:
         if own:
@@ -246,39 +297,54 @@ def flush_stage(conn, *, market: str = "us") -> None:
         cur.execute("TRUNCATE _stage")
 
 
-# --- Hourly bar staging (separate from daily) ---
+# --- Intraday bar staging (hourly + 15-minute, separate from daily) ---
 
-def create_hourly_staging(conn) -> None:
+def create_hourly_staging(conn, *, timeframe: str = "1h") -> None:
+    """Create the per-timeframe temp staging table (`_stage_{tf}`)."""
+    stage = _intraday_stage(timeframe)
     with conn.cursor() as cur:
-        cur.execute(_HOURLY_STAGE_SQL)
+        cur.execute(_INTRADAY_STAGE_SQL.format(stage=stage))
 
 
-def copy_hourly_bars(conn, symbol: str, rows: Iterable[tuple]) -> None:
-    """Bulk-load hourly bars into _stage_hourly temp table."""
+def copy_hourly_bars(
+    conn, symbol: str, rows: Iterable[tuple], *, timeframe: str = "1h"
+) -> None:
+    """Bulk-load intraday bars into the `timeframe` staging temp table."""
+    stage = _intraday_stage(timeframe)
     with conn.cursor() as cur:
-        with cur.copy(_HOURLY_STAGE_COPY_SQL) as copy:
+        with cur.copy(_INTRADAY_STAGE_COPY_SQL.format(stage=stage)) as copy:
             for ts, o, h, l, c, v in rows:
                 copy.write_row((symbol, ts, o, h, l, c, v))
 
 
-def flush_hourly_stage(conn, *, market: str = "us") -> int:
-    """Merge staged hourly bars, keeping rows that already exist.
+def flush_hourly_stage(
+    conn, *, market: str = "us", timeframe: str = "1h"
+) -> int:
+    """Merge staged intraday bars, keeping rows that already exist.
 
     Returns the number of newly inserted bars; conflicts are skipped so a
     provider switch (Polygon → Alpaca) never rewrites existing history.
     """
+    table = _intraday_table(timeframe)
+    stage = _intraday_stage(timeframe)
     with conn.cursor() as cur:
-        cur.execute(_HOURLY_STAGE_FLUSH_SQL, (bar_date_tz(market),))
+        cur.execute(
+            _INTRADAY_STAGE_FLUSH_SQL.format(table=table, stage=stage),
+            (bar_date_tz(market),),
+        )
         inserted = cur.rowcount
-        cur.execute("TRUNCATE _stage_hourly")
+        cur.execute(f"TRUNCATE {stage}")
     return inserted
 
 
-def hourly_coverage(conn) -> dict[str, tuple[int, int]]:
-    """symbol -> (first_ts, last_ts) for hourly bars already in the database."""
+def hourly_coverage(
+    conn, *, timeframe: str = "1h"
+) -> dict[str, tuple[int, int]]:
+    """symbol -> (first_ts, last_ts) for stored `timeframe` bars."""
+    table = _intraday_table(timeframe)
     with conn.cursor() as cur:
         cur.execute(
-            "SELECT symbol, min(ts), max(ts) FROM hourly_bars GROUP BY symbol"
+            f"SELECT symbol, min(ts), max(ts) FROM {table} GROUP BY symbol"
         )
         return {
             symbol: (int(first_ts), int(last_ts))
@@ -287,18 +353,16 @@ def hourly_coverage(conn) -> dict[str, tuple[int, int]]:
         }
 
 
-_LAST_HOURLY_TS_SQL = """
-UPDATE symbols
-SET last_hourly_bar_ts = GREATEST(COALESCE(last_hourly_bar_ts, 0), %s),
-    updated_at = now()
-WHERE symbol = %s
-"""
-
-
-def set_last_hourly_bar_ts(conn, symbol: str, ts: int) -> None:
-    """Advance the hourly resume point without touching daily-bar meta."""
+def set_last_hourly_bar_ts(
+    conn, symbol: str, ts: int, *, timeframe: str = "1h"
+) -> None:
+    """Advance the intraday resume point without touching daily-bar meta."""
+    _intraday_table(timeframe)
+    column = _INTRADAY_LAST_TS_COLUMNS[timeframe]
     with conn.cursor() as cur:
-        cur.execute(_LAST_HOURLY_TS_SQL, (ts, symbol))
+        cur.execute(
+            _INTRADAY_LAST_TS_SQL.format(column=column), (ts, symbol)
+        )
 
 
 def upsert_symbol(conn, symbol: str, letter: str, market: str, source_path: str,
@@ -489,8 +553,10 @@ def load_hourly_ohlcv_rows(
     limit: int | None = None,
     *,
     market: str | None = None,
+    timeframe: str = "1h",
 ) -> list[dict[str, Any]]:
-    """Raw hourly bars for the history API. Empty list if DB/symbol missing."""
+    """Raw intraday bars for the history API. Empty list if DB/symbol missing."""
+    table = _intraday_table(timeframe)
     symbol = _history_symbol(symbol, market)
     if not symbol:
         return []
@@ -501,7 +567,7 @@ def load_hourly_ohlcv_rows(
     try:
         sql = (
             "SELECT ts, bar_date, open, high, low, close, volume "
-            "FROM hourly_bars WHERE symbol = %s"
+            f"FROM {table} WHERE symbol = %s"
         )
         params: list[Any] = [symbol]
         if after_ts is not None:
@@ -534,6 +600,19 @@ def load_hourly_ohlcv_rows(
         return []
     finally:
         conn.close()
+
+
+def load_15m_ohlcv_rows(
+    symbol: str,
+    after_ts: int | None = None,
+    limit: int | None = None,
+    *,
+    market: str | None = None,
+) -> list[dict[str, Any]]:
+    """Raw 15-minute bars for the history API. Empty list if DB/symbol missing."""
+    return load_hourly_ohlcv_rows(
+        symbol, after_ts, limit, market=market, timeframe="15m"
+    )
 
 
 def load_symbol_meta(symbol: str, *, market: str | None = None) -> dict[str, Any] | None:

@@ -801,6 +801,19 @@ def _parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         help="With --update-hourly, cap the fetch to the top N stale symbols",
     )
     parser.add_argument(
+        "--update-15m",
+        action="store_true",
+        help="Fetch 15-minute OHLCV bars via Alpaca for all stale US symbols. "
+        "Free Basic plan: 200 req/min, batched and paginated. Unbounded.",
+    )
+    parser.add_argument(
+        "--update-15m-limit",
+        type=int,
+        default=None,
+        metavar="N",
+        help="With --update-15m, cap the fetch to the top N stale symbols",
+    )
+    parser.add_argument(
         "--ingest-pse",
         action="store_true",
         help="Create local stocks_history if needed and load PSE Edge daily "
@@ -870,6 +883,12 @@ async def main(args: argparse.Namespace | None = None) -> None:
         from data.update_hourly import run_update as run_hourly
 
         run_hourly(fetch_limit=args.update_hourly_limit)
+        return
+
+    if args.update_15m:
+        from data.update_15m import run_update as run_15m
+
+        run_15m(fetch_limit=args.update_15m_limit)
         return
 
     if args.ingest_pse:
