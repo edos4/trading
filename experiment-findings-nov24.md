@@ -46,6 +46,8 @@ All 22 local `writeup.md` files match the SHA-256 digests in the shipped catalog
 
 - **368** — Separate SMA cross, Donchian break and volume-confirmed Donchian books. Compare the same 20-session exit, costs and sizing for three predeclared triggers. The volume variant requires breakout-bar volume above the prior 20-session mean. The three books study concrete examples. They cannot validate the eight subjective grades or reproduce a source trading system.
 
+- **431** — Bearish structure break, EMA confirmation and later short pullback entries. Arm the bearish EMA50/200 cross only after a close below a prior ten-session low in the preceding 20 bars. Sell a later red close below EMA50 after a touch. Permit one distinct addition. Each leg uses half the notional budget; both share the original stop above the signal high and EMA200. Exit on a close above the preceding ten-session high or the time cap. The daily structure windows, exposure cap, stop buffer and pullback definition are assumptions. The unnamed curve is omitted.
+
 ## Baselines that implement the written trading rules
 
 | Writeup | What matches | Conditions on the comparison |

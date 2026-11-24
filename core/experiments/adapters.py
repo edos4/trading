@@ -21,6 +21,7 @@ RESEARCH_NOTE = (
     "and schedule an exit after 20 sessions. Short entries require US assumed borrow."
 )
 TRADE_DNA_POLICY = "trade-dna-weekly-daily-v1"
+PYRAMID_POLICY = "bearish-pullback-two-legs-v1"
 SETUP_POLICY = "daily-setup-exits-v1"
 MEASUREMENT_POLICY = "daily-measurements-v1"
 EVENT_POLICY = "daily-events-v1"
@@ -314,6 +315,12 @@ adapt((368,), "ranked-tool-studies",
       "Separate SMA cross, Donchian break and volume-confirmed Donchian books",
       "Compare the same 20-session exit, costs and sizing for three predeclared triggers. The volume variant requires breakout-bar volume above the prior 20-session mean.",
       "The three books study concrete examples. They cannot validate the eight subjective grades or reproduce a source trading system.")
+adapt((431,), "bearish-bos-pullback",
+      "Bearish structure break, EMA confirmation and later short pullback entries",
+      "Arm the bearish EMA50/200 cross only after a close below a prior ten-session low in the preceding 20 bars. Sell a later red close below EMA50 after a touch. Permit one distinct addition. Each leg uses half the notional budget; both share the original stop above the signal high and EMA200. Exit on a close above the preceding ten-session high or the time cap.",
+      "The daily structure windows, exposure cap, stop buffer and pullback definition are assumptions. The unnamed curve is omitted.")
+setup_exits((431,), "two short legs / opposing structure exit")
+SPECS[431].update(policy_id=PYRAMID_POLICY, markets=["us"], requires_borrow=True)
 for number, family in ((40, "spy-breakout"), (406, "ema-panels")):
     SPECS[number].update(family_id=family, policy_id=family + "-v3",
                          tested_label=SPECS[number]["scope"], source_strategy_implemented=True)
@@ -348,6 +355,10 @@ def book(name: str, warmup: int, entries, evidence: Callable[[int], dict]) -> Va
     signed = np.asarray(entries, dtype=int)
     return Variant(name, warmup, signed, np.zeros(len(signed), dtype=bool), evidence,
                    kind="trades", policy=research_policy())
+
+
+def pyramid_policy() -> dict:
+    return {**setup_policy(), "two_short_legs": True}
 
 
 def setup_policy() -> dict:
@@ -529,12 +540,28 @@ def variants(number: int, df: pd.DataFrame) -> list[Variant]:
                      lambda i: {"ema9": float(fast[i]), "ema21": float(slow[i]),
                                 "cross_up": bool(cross[i]), "retest_held": bool(entries[i])})]
     if number == 431:
-        fast,slow=50,200
-        a,b=ema(close,fast),ema(close,slow)
-        entries=signed_cross(cross_above(a,b), cross_above(b,a))
-        return [book("arming-cross-only", 5*slow+1, entries,
-                     lambda i: {f"ema{fast}": float(a[i]), f"ema{slow}": float(b[i]),
-                                "source_calls_this_an_entry": False, "research_entry": True})]
+        fast, slow = ema(close, 50), ema(close, 200)
+        cross = cross_above(slow, fast)
+        prior_low = df.low.shift().rolling(10).min().to_numpy()
+        prior_high = df.high.shift().rolling(10).max().to_numpy()
+        downside = close < prior_low
+        upside = close > prior_high
+        entries = np.zeros(len(df), dtype=int)
+        armed = False
+        for i in range(20, len(df)):
+            if upside[i] or fast[i] >= slow[i]:
+                armed = False
+            elif cross[i]:
+                armed = bool(downside[i-20:i].any())
+            elif armed and high[i] >= fast[i] and close[i] < fast[i] and close[i] < df.open.iat[i]:
+                entries[i] = -1
+        # A later, distinct rejection can add a second half-sized leg.
+        entries = -fresh(entries < 0).astype(int)
+        return [Variant("bearish-structure-pullbacks", 1001, entries, upside,
+                        lambda i: {"ema50": float(fast[i]), "ema200": float(slow[i]),
+                                   "stop_loss": float(max(high[i], slow[i]) * 1.001),
+                                   "opposing_break": bool(upside[i])},
+                        kind="trades", policy=pyramid_policy())]
     if number == 40:
         upper = df.high.rolling(20).max().shift(1).to_numpy()
         lower = df.low.rolling(10).min().shift(1).to_numpy()
