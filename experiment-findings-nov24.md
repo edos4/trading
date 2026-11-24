@@ -38,6 +38,10 @@ All 22 local `writeup.md` files match the SHA-256 digests in the shipped catalog
 
 - **056 / 145** — Separate confirmed Z reversion, persistent trend and pivot-divergence books. Approximate column momentum with the daily change in smoothed Z. Reversion needs turning momentum between 2 and 2.5 in magnitude, exits on a close at zero or the adverse 2.5 boundary. Trend needs three closes above +1, positive momentum and positive prior completed weekly Z. Divergence compares consecutively confirmed one-neighbor swings. Daily/weekly confluence replaces the illustrated intraday periods. Column reconstruction, swing width and the 20-session time cap are research assumptions.
 
+- **258** — Supertrend flip on the aligned side of DEMA200. Choose Wilder ATR10 with 3x bands, require close on the indicated side of DEMA200, and freeze the signal candle extreme as stop. The truncated lesson supplies no complete Supertrend or trade settings. The combined signal is an independent research definition.
+
+- **311** — Supertrend flip with DEMA200 context and signal-candle stop. Use close DEMA200 for context and ATR10/3x Supertrend direction changes as orders. Freeze the signal candle low for longs or high for shorts. The source leaves the script settings and signal-location price unresolved. This adaptation uses the candle extreme and a time cap.
+
 ## Baselines that implement the written trading rules
 
 | Writeup | What matches | Conditions on the comparison |

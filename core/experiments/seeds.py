@@ -16,7 +16,7 @@ from indicators import _math
 _HELPERS = {
     name: getattr(adapters, name) for name in ("cross_above", "fresh", "signed_cross", "candle_turns", "trade_dna_setup")
 } | {
-    name: getattr(_math, name) for name in ("ema", "dema", "rma", "true_range", "wilder_atr")
+    name: getattr(_math, name) for name in ("ema", "dema", "rma", "true_range", "wilder_atr", "supertrend_arrays", "_sma")
 }
 
 _SIGNAL_WRAPPERS = '''\

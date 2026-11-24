@@ -73,6 +73,11 @@ def supertrend(
     ``wilder=True`` is his "Change ATR Calculation Method" checkbox (uses
     ``ta.atr``). ``wilder=False`` uses an SMA of true range.
     """
+    return Supertrend(*supertrend_arrays(high, low, close, period, multiplier, wilder=wilder))
+
+
+def supertrend_arrays(high, low, close, period: int, multiplier: float, *,
+                      wilder: bool = True) -> tuple[np.ndarray, np.ndarray, np.ndarray]:
     high = np.asarray(high, dtype=float)
     low = np.asarray(low, dtype=float)
     close = np.asarray(close, dtype=float)
@@ -105,7 +110,7 @@ def supertrend(
         else:
             trend[i] = prev_trend
     line = np.where(trend > 0, final_up, final_dn)
-    return Supertrend(trend=trend, line=line, atr=atr)
+    return trend, line, atr
 
 
 def flip_action(trend: np.ndarray) -> str | None:
