@@ -253,7 +253,7 @@
     $("exp-empty").hidden = true; $("exp-selected").hidden = false;
     $("exp-title").textContent = source.title;
     $("exp-folder-id").textContent = source.id;
-    const historicalProxy = source.policy_id === "research-hold20-v3" && source.adapter_version === "experiments-v3" && !source.revision;
+    const historicalProxy = source.policy_id === "research-hold20-v3" && ["experiments-v3", "experiments-v5"].includes(source.adapter_version) && !source.revision;
     $("exp-scope").textContent = (historicalProxy ? "Historical proxy · " : "") +
       (source.tested_label || source.scope || source.overview);
     $("exp-folder-state").textContent = label(run?.state || availability(source));

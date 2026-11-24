@@ -49,7 +49,8 @@ SPECS = {
                         "Test the prior stop at the close, then update the trail for the next decision.",
                         "Close exits fill next open; gaps can exceed planned risk.",
                         "Whole shares, finite cash, no leverage; the first eligible date may arm an entry."],
-        "limitations": ["Implements the visible SPY example; external hosted-skill automation is not included."],
+        "limitations": ["Implements the visible SPY example; external hosted-skill automation is not included.",
+                        "The writeup tests 2016–2025 with costs. Dates and execution costs follow the run request."],
     },
     406: {
         "scope": "Four source EMA panels, evaluated as separate long-only accounts",
@@ -226,13 +227,8 @@ for numbers, family, trigger in RESEARCH_FAMILIES:
         spec["limitations"] = [SOURCE_GAPS[number], "The entry trigger and timed exit are daily research assumptions."]
 # Preserve the published v5 definitions for pinned strategy revisions.
 V5_RESEARCH = {number: dict(SPECS[number]) for number in HISTORICAL_STUDIES}
-retest_label = "Bullish EMA9/21 cross, later EMA-zone retest and bullish close above EMA9"
-SPECS[414].update(adapter_version="experiments-v6", family_id="ema9-21-retest",
-                  measurement_id="ema9-21-retest", scope=retest_label,
-                  tested_label=f"{retest_label} · 20-session research trade",
-                  parameters={**SPECS[414]["parameters"], "trigger": retest_label},
-                  assumptions=[RESEARCH_NOTE, "Arm at the completed bullish cross. On a later session require the low inside the current EMA21–EMA9 region and a green close above EMA9. Cancel on a low below EMA21 or loss of alignment. One entry per cross."],
-                  limitations=["The daily hold test, expiry by invalidation, fixed size and timed exit are research choices."])
+
+
 def adapt(numbers: tuple[int, ...], family: str, trigger: str, assumption: str, limitation: str) -> None:
     """Publish a reviewed daily adaptation while retaining the v5 replay metadata."""
     for number in numbers:
@@ -243,6 +239,21 @@ def adapt(numbers: tuple[int, ...], family: str, trigger: str, assumption: str, 
                     assumptions=[RESEARCH_NOTE, assumption], limitations=[limitation])
 
 
+def setup_exits(numbers: tuple[int, ...], description: str) -> None:
+    for number in numbers:
+        spec = SPECS[number]
+        label = spec["parameters"]["trigger"] + " · " + description
+        spec.update(scope=label, tested_label=label, policy_id=SETUP_POLICY)
+        spec["assumptions"] = ["Fixed notional, next-open fills, 20-session maximum hold. "
+                               "Frozen price levels activate on entry. A gap fills at the open and "
+                               "a bar touching both levels takes the stop first.", *spec["assumptions"][1:]]
+
+
+adapt((414,), "ema9-21-retest",
+      "Bullish EMA9/21 cross, later EMA-zone retest and bullish close above EMA9",
+      "Arm at the bullish cross. On a later session require a low inside EMA21–EMA9 and a green close above EMA9. "
+      "Cancel on a low below EMA21 or loss of alignment. One entry per cross.",
+      "The daily hold test, expiry by invalidation, fixed size and timed exit are research choices.")
 adapt((4,), "ema34-channel-break",
       "Fresh close outside the EMA34 channel in the direction of its slope",
       "Trade fresh directional agreement of close, channel slope and price versus the prior 20-session volume-profile peak. Allocate each bar’s volume to typical price in eight equal bins. Require a range at most 2x ATR14.",
@@ -271,16 +282,6 @@ adapt((400,), "sma9-bullish-reversal",
       "Bullish reversal above SMA9 following volume at a local bottom",
       "Use a five-session low on above-prior-20-session mean volume. Confirm a bullish hammer, engulfing body or three-candle morning star on its completed close above SMA9.",
       "The daily volume condition approximates an active session. Candle geometry, exits and size are research choices.")
-def setup_exits(numbers: tuple[int, ...], description: str) -> None:
-    for number in numbers:
-        spec = SPECS[number]
-        label = spec["parameters"]["trigger"] + " · " + description
-        spec.update(scope=label, tested_label=label, policy_id=SETUP_POLICY)
-        spec["assumptions"] = ["Fixed notional, next-open fills, 20-session maximum hold. "
-                               "Frozen price levels activate on entry. A gap fills at the open and "
-                               "a bar touching both levels takes the stop first.", *spec["assumptions"][1:]]
-
-
 adapt((48,), "bull-gap-midpoint-target",
       "Bullish gap midpoint retest with recent-high objective",
       "Freeze the newest bullish outer-wick gap and trailing 20-bar high at formation. Require a later midpoint touch and close above it. Use the first candle low as the stop.",

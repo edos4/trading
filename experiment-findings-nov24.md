@@ -2,9 +2,7 @@
 
 **24 November 2026 · repository revision `02e5bce`**
 
-Of 449 archived folders, 22 have a runnable baseline under at least one combination of market and borrow settings. **Two implement the written trading rules, one implements a discretionary setup with added rules, and 19 trade simplified indicator signals.** The clearest discrepancy is 414. Its writeup explicitly warns against buying the crossover. The baseline buys at the next eligible open after that cross, even if price never retests the averages.
-
-All 22 local `writeup.md` files match the SHA-256 digests in the shipped catalog and its review pins. The differences arise in the trading logic. This review covers the current built-in baselines associated with `indicator-vides`. User-edited revisions, runtime URL imports, historical runs and the 427 blocked baselines fall outside that population. [Catalog and pin checks](core/experiments/catalog.py) · [Page catalog endpoint](web/experiments.py) · [Batch selection](core/experiments/service.py)
+**25 November remediation.** All 19 simplified signals have been revised as runnable, versioned trade adaptations. Each documents its assumptions about the source and execution. Among the 22 runnable folders, 040 and 406 implement the reviewed source signals, and the other 20 are adaptations including 115. US with assumed borrow supports all 22, US with shorts excluded supports 20, and PH supports 19. Both 115 and 431 require US assumed borrow. The scope of 040 remains the visible SPY example with run-specified dates and costs. The four 406 panels and the documented 115 interpretation passed their regression checks.
 
 ## Remediation log
 
@@ -48,7 +46,17 @@ All 22 local `writeup.md` files match the SHA-256 digests in the shipped catalog
 
 - **431** — Bearish structure break, EMA confirmation and later short pullback entries. Arm the bearish EMA50/200 cross only after a close below a prior ten-session low in the preceding 20 bars. Sell a later red close below EMA50 after a touch. Permit one distinct addition. Each leg uses half the notional budget; both share the original stop above the signal high and EMA200. Exit on a close above the preceding ten-session high or the time cap. The daily structure windows, exposure cap, stop buffer and pullback definition are assumptions. The unnamed curve is omitted.
 
-## Baselines that implement the written trading rules
+- Chart labels distinguish current trades from historical proxies and mark the actual additional fill for 431.
+
+**Remediation verification.** All 22 reviewed local writeups still match their catalog digests. The final run passed 218 experiment, Trade DNA and indicator tests, 15 FastAPI integration tests and the experiments JavaScript client suite. Checks covered causal signal timing, native and editable seed parity, next-open execution, bracket collisions, the two-leg cap, and replay of a pinned v5 strategy under its original market and borrow settings. These checks used test fixtures. Historical profitability was outside this review.
+
+## Original audit at `02e5bce`
+
+Of 449 archived folders, 22 have a runnable baseline under at least one combination of market and borrow settings. **Two implement the written trading rules, one implements a discretionary setup with added rules, and 19 trade simplified indicator signals.** The clearest discrepancy is 414. Its writeup explicitly warns against buying the crossover. The baseline buys at the next eligible open after that cross, even if price never retests the averages.
+
+All 22 local `writeup.md` files match the SHA-256 digests in the shipped catalog and its review pins. The differences arise in the trading logic. This review covered the built-in baselines associated with `indicator-vides`. User-edited revisions, runtime URL imports, historical runs and the 427 blocked baselines fall outside that population. [Catalog and pin checks](core/experiments/catalog.py) · [Page catalog endpoint](web/experiments.py) · [Batch selection](core/experiments/service.py)
+
+### Baselines that implement the written trading rules
 
 | Writeup | What matches | Conditions on the comparison |
 | --- | --- | --- |
@@ -57,11 +65,11 @@ All 22 local `writeup.md` files match the SHA-256 digests in the shipped catalog
 
 [Signal implementation](core/experiments/adapters.py) · [Warmup, position sizing, fills, trail and control](core/experiments/replay.py)
 
-## One source-shaped adaptation
+### One source-shaped adaptation
 
 [115 · Trade DNA](indicator-vides/115-trade-dna-18DEMCeztw/writeup.md) preserves the lesson’s sequence of consolidation at resistance, bearish engulfing confirmation, a short with a stop above resistance, and a target at the next support. The adapter selects confirmed weekly swings, requires two overlapping daily candles near resistance and compares the engulfing body to the prior 20-body average. It adds a 0.1% stop buffer and a minimum 1R reward-to-risk test, then seeks a next-open fill. Those choices determine which examples qualify and where they exit. The catalog identifies it as an adaptation. It is runnable only for US equities with assumed borrow. [Setup and level selection](core/experiments/trade_dna.py) · [Bracket execution](core/experiments/replay.py)
 
-## The 19 research-trade baselines
+### The 19 research-trade baselines
 
 Every row below uses fixed notional, enters at the next eligible open, and schedules an exit after 20 exchange sessions. The timed exit is an experiment assumption in all 19. Where the writeup supplies a target or an invalidation, the scheduled exit changes what the reported P&L measures. The 19 folders share 14 signal families. Linked pairs below execute the same signal and holding policy. [Family registry and signal calculations](core/experiments/adapters.py) · [Order replay and exit scheduling](core/experiments/replay.py)
 
@@ -82,7 +90,7 @@ Every row below uses fixed notional, enters at the next eligible open, and sched
 | [414 · Cross, retest and hold](indicator-vides/414-bullsmeet-19WbUd99zf/writeup.md) | Buy the bullish EMA9/21 crossover. | The writeup treats the cross as the cue to start watching. It requires a return to the EMA region and evidence that it holds. The executable rule skips both steps. |
 | [431 · EMA and structure breaks](indicator-vides/431-finshala-with-priya-19dV3R5Xtc/writeup.md) | Trade EMA50/200 crosses in both directions. | The illustrated short uses bearish structure breaks, the cross as confirmation, later pullbacks for entries, and additions until an opposing structure break. The baseline enters on the cross, adds a long branch and suppresses additions while held. |
 
-## What “runnable” means on the page
+### What “runnable” meant on the audited page
 
 The archive count changes with the controls. US with assumed borrow exposes all 22, US with shorts excluded exposes 21, and PH exposes 20. For the remaining two-sided adapters, a folder can be ready while individual short signals are ineligible. The page shows the tested trigger and the “20-session research trade” label. The catalog also flags all 19 proxies and 115 with `source_strategy_implemented=False`. The ready filter checks availability, market and required borrow. It does not check source fidelity. [UI filter and labels](web/static/experiments.js) · [Catalog metadata](core/experiments/adapters.py)
 

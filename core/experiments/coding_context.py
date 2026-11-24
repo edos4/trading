@@ -96,7 +96,7 @@ def _replay_reference() -> str:
 def _execution_reference(policy: str) -> str:
     source = inspect.getsource(replay._variant)
     start = source.index("            exit_signal = bool(variant.exit[i])")
-    exits = source[start:source.index("            if position is not None and entry_side:", start)].rstrip()
+    exits = source[start:source.index("            can_add =", start)].rstrip()
     if policy == "spy-breakout-v3":
         start = source.index("    def decision_quantity(")
         sizing = source[start:source.index("    def borrow_charge(", start)].rstrip()
@@ -118,9 +118,9 @@ def _format_items(source: dict, bundle_format: str, policy: str | None) -> list[
         items.extend(_Item("Reviewed implementation excerpt", key, text)
                      for key, text in reviewed_references(source["number"]).items())
         items.append(_Item("Trusted replay excerpt", "core/experiments/replay.py:replay", _replay_reference()))
-        if policy == adapters.TRADE_DNA_POLICY:
+        if policy in {adapters.TRADE_DNA_POLICY, adapters.SETUP_POLICY, adapters.PYRAMID_POLICY}:
             execution = inspect.getsource(replay._variant)
-            start = execution.index("        if short_bracket and position")
+            start = execution.index("        if (short_bracket or variant.policy.get(")
             end = execution.index('        if variant.kind == "trades":', start)
             items.append(_Item("Trusted execution policy excerpt", "core/experiments/replay.py:_variant",
                                execution[start:end].rstrip()))

@@ -470,7 +470,8 @@ def register_experiment_routes(app, templates, ctx) -> None:
                 if setup.get("resistance") and detail["source"].get("policy_id") == "trade-dna-weekly-daily-v1":
                     payload["levels"].append({"price": setup["resistance"], "title": "Weekly resistance", "color": "#cf9755"})
                 exit_reason = trigger.get("reason") or evidence.get("exit_reason", "")
-                exit_label = {"resistance-stop": "Stop touched", "support-target": "Support target touched"}.get(exit_reason,
+                exit_label = {"resistance-stop": "Stop touched", "support-target": "Support target touched",
+                              "setup-stop": "Setup stop touched", "setup-target": "Setup target touched"}.get(exit_reason,
                              "Scheduled exit" if exit_reason.startswith("hold-") else f"{exit_side} signal")
                 if exit_reason.startswith("hold-") and not trigger and evidence.get("scheduled_exit"):
                     payload["exit_note"] = f"Exit scheduled for {evidence['scheduled_exit']}. No decision candle was recorded."
@@ -482,6 +483,9 @@ def register_experiment_routes(app, templates, ctx) -> None:
                     marker(decision, label, "#e3a539", position="aboveBar" if buy else "belowBar")
                     marker(fill, f"Filled {side}", "#409ded" if buy else "#e57373",
                            "arrowUp" if buy else "arrowDown", "belowBar" if buy else "aboveBar")
+                for leg in evidence.get("legs", [])[1:]:
+                    marker(leg["signal_date"], "Add short signal", "#e3a539")
+                    marker(leg["date"], "Filled additional short", "#e57373", "arrowDown")
                 trail = [{"time": p["date"], "value": p["active_stop"]} for p in evidence.get("trail_history", [])
                          if p["date"] in candle_dates]
                 if trail:
@@ -494,7 +498,7 @@ def register_experiment_routes(app, templates, ctx) -> None:
             source = detail["source"]
             payload["segments"].extend(_study_price_lines(source, evidence, payload["event_evidence"], frame, candle_dates))
             label = source.get("tested_label") or source.get("scope")
-            if source.get("policy_id") == "research-hold20-v3" and not source.get("revision"):
+            if source.get("policy_id") == "research-hold20-v3" and source.get("adapter_version") in {"experiments-v3", "experiments-v5"} and not source.get("revision"):
                 label = f"Historical proxy · {label}"
             payload["study_label"] = label
             payload["replay_id"] = batch_id
