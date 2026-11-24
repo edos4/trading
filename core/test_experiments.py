@@ -542,7 +542,7 @@ def test_reviewed_seed_matches_every_native_signal_family(tmp_path, reviewed_tap
     if number == 115:
         from core.test_trade_dna import setup_tape
         reviewed_tape, _ = setup_tape()
-    if number in {110, 120, 167, 394, 400}:
+    if number in {110, 120, 167, 368, 394, 400}:
         vary_ohlcv(reviewed_tape)
     if number in {385, 433}:
         reviewed_tape[-3].update(open=100, high=101, low=1, close=100.5)
