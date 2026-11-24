@@ -14,6 +14,8 @@ All 22 local `writeup.md` files match the SHA-256 digests in the shipped catalog
 
 - Corrected the audited family count to 14. Five pairs share a signal and holding policy across 19 folders.
 
+- **414** now arms on the bullish crossover and buys only after a later bullish EMA-zone retest holds. A failed retest cancels the watch. The daily hold definition and 20-session exit are labeled assumptions. The new seed is versioned separately from historical crossover trades.
+
 ## Baselines that implement the written trading rules
 
 | Writeup | What matches | Conditions on the comparison |

@@ -16,7 +16,7 @@ from collections import defaultdict
 from pathlib import Path
 from datetime import date, timedelta
 
-from core.experiments.adapters import EVENT_POLICY, HISTORICAL_STUDIES, MEASUREMENT_POLICY
+from core.experiments.adapters import EVENT_POLICY, HISTORICAL_STUDIES, MEASUREMENT_POLICY, V5_RESEARCH
 from core.experiments.catalog import catalog, source_by_id, sources
 from core.experiments.contracts import BatchRequest, ExperimentWorkspace, RevisionReference
 from core.experiments.history import evaluable_session, frame, is_session, normalize_bars, raw_symbol, resolve_universe
@@ -79,10 +79,10 @@ class ExperimentService:
             bundle, pins = workspace_seed(source)
             return self.store.initialize_workspace(source_id, bundle, pins)
 
-        if source.get("adapter_version") in {"experiments-v4", "experiments-v5"} and source["availability"] == "ready":
+        if source.get("adapter_version") in {"experiments-v4", "experiments-v5", "experiments-v6"} and source["availability"] == "ready":
             for revision_id in {workspace.draft_id, workspace.baseline_id}:
                 revision = self.store.revision(source_id, revision_id)
-                if revision.pins.adapter_version in {"experiments-v3", "experiments-v4"} and revision.pins.adapter_version != source["adapter_version"]:
+                if revision.pins.adapter_version in {"experiments-v3", "experiments-v4", "experiments-v5"} and revision.pins.adapter_version != source["adapter_version"]:
                     return self.store.upgrade_proxy_seed(source_id, *workspace_seed(source))
         return workspace
 
@@ -163,6 +163,8 @@ class ExperimentService:
         policy, sides, blocker = revision_scope(source, revision)
         if blocker:
             raise ValueError(blocker)
+        if policy == "research-hold20-v3" and revision.pins.adapter_version == "experiments-v5" and source["number"] in V5_RESEARCH:
+            source = {**source, **V5_RESEARCH[source["number"]]}
         if policy == "research-hold20-v3" and revision.pins.adapter_version == "experiments-v3":
             short_only = source["number"] == 431
             source = {**source, "adapter_version": revision.pins.adapter_version, "kind": "trades",

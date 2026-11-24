@@ -216,10 +216,12 @@ def revision_scope(source: dict, revision: ExperimentRevision) -> tuple[str | No
         if not isinstance(body, str) or expected != source.get(f"{document}_sha256") or hashlib.sha256(body.encode()).hexdigest() != expected:
             blocker = "Source documents changed after this revision was pinned."
     legacy_proxy = (policy == RESEARCH_POLICY and pins.adapter_version == "experiments-v3"
-                    and source.get("adapter_version") in {"experiments-v4", "experiments-v5"} and source.get("availability") == "ready")
+                    and source.get("adapter_version") in {"experiments-v4", "experiments-v5", "experiments-v6"} and source.get("availability") == "ready")
     legacy_study = (policy in {EVENT_POLICY, MEASUREMENT_POLICY} and pins.adapter_version == "experiments-v4"
-                    and source.get("adapter_version") == "experiments-v5" and source.get("availability") == "ready")
-    if policy and not legacy_study and not legacy_proxy and (source.get("availability") != "ready" or policy != source.get("policy_id")
+                    and source.get("adapter_version") in {"experiments-v5", "experiments-v6"} and source.get("availability") == "ready")
+    prior_research = (policy == RESEARCH_POLICY and pins.adapter_version == "experiments-v5"
+                      and source.get("adapter_version") == "experiments-v6" and source.get("availability") == "ready")
+    if policy and not prior_research and not legacy_study and not legacy_proxy and (source.get("availability") != "ready" or policy != source.get("policy_id")
                    or pins.adapter_version != source.get("adapter_version")):
         blocker = "The reviewed runtime policy is no longer available."
     nontrading = source["number"] in FITNESS or "does not supply a trading experiment" in (source.get("blocker") or "")
