@@ -16,7 +16,7 @@ All 22 local `writeup.md` files match the SHA-256 digests in the shipped catalog
 
 - **414** now arms on the bullish crossover and buys only after a later bullish EMA-zone retest holds. A failed retest cancels the watch. The daily hold definition and 20-session exit are labeled assumptions. The new seed is versioned separately from historical crossover trades.
 
-- **004** — Fresh close outside the EMA34 channel in the direction of its slope. Trade the first daily close above the high EMA with a rising close EMA, or below the low EMA with a falling close EMA. This chart-context lesson supplies no orders. Volume-at-price, volatility and sector comparisons are outside this channel experiment.
+- **004** — Fresh close outside the EMA34 channel in the direction of its slope. Trade the first daily close above the high EMA with a rising close EMA, or below the low EMA with a falling close EMA. This chart-context lesson supplies no orders. Participation uses the peak of an eight-bin prior-20-session typical-price volume profile. The signal bar range must be within twice ATR14. Sector-relative context requires additional series.
 
 - **025** — Bullish EMA9/20 pullback and recovery above rolling VWAP. Use the EMA9–20 zone, a close back above EMA9, and a 20-session volume-weighted typical price. EMA50 is displayed as context. Daily OHLCV cannot reproduce session VWAP. The long trigger and holding period are research choices.
 
@@ -32,7 +32,7 @@ All 22 local `writeup.md` files match the SHA-256 digests in the shipped catalog
 
 - **110 exits** now use the confirmed rejection extreme for risk and the frozen box midpoint for the objective. Replay rejects next-open gaps outside the setup and handles stop/target collisions conservatively.
 
-- **048** — Bullish gap midpoint retest with recent-high objective. Freeze the newest bullish outer-wick gap and trailing 20-bar high at formation. Require a later midpoint touch and close above it. Use the first candle low as the stop. Daily close confirmation selects the midpoint alternative. The other illustrated stop, intraday rejection and discretionary sweep/trend grading are outside this adaptation.
+- **048** — Bullish gap midpoint retest with recent-high objective. Freeze the newest bullish outer-wick gap and trailing 20-bar high at formation. Require a later midpoint touch and close above it. Use the first candle low as the stop. Daily close confirmation selects the midpoint alternative. Qualify formation with a recovered five-bar-low sweep in the preceding ten sessions, a close above the prior five highs and rising EMA20 below price. These thresholds, the stop convention and the daily timeframe are research choices.
 
 - **184** — Directional gap midpoint revisit and recovery. Track the most recent outer-wick gap, enter after a later midpoint touch and directed close, and invalidate at the far gap edge. This independently specified entry, invalidation and expiry make the retracement concept testable. Candle gaps cannot verify resting orders.
 
