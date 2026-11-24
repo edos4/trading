@@ -16,6 +16,8 @@ All 22 local `writeup.md` files match the SHA-256 digests in the shipped catalog
 
 - **414** now arms on the bullish crossover and buys only after a later bullish EMA-zone retest holds. A failed retest cancels the watch. The daily hold definition and 20-session exit are labeled assumptions. The new seed is versioned separately from historical crossover trades.
 
+- **004** — Fresh close outside the EMA34 channel in the direction of its slope. Trade the first daily close above the high EMA with a rising close EMA, or below the low EMA with a falling close EMA. This chart-context lesson supplies no orders. Volume-at-price, volatility and sector comparisons are outside this channel experiment.
+
 ## Baselines that implement the written trading rules
 
 | Writeup | What matches | Conditions on the comparison |

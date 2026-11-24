@@ -230,6 +230,20 @@ SPECS[414].update(adapter_version="experiments-v6", family_id="ema9-21-retest",
                   parameters={**SPECS[414]["parameters"], "trigger": retest_label},
                   assumptions=[RESEARCH_NOTE, "Arm at the completed bullish cross. On a later session require the low inside the current EMA21–EMA9 region and a green close above EMA9. Cancel on a low below EMA21 or loss of alignment. One entry per cross."],
                   limitations=["The daily hold test, expiry by invalidation, fixed size and timed exit are research choices."])
+def adapt(numbers: tuple[int, ...], family: str, trigger: str, assumption: str, limitation: str) -> None:
+    """Publish a reviewed daily adaptation while retaining the v5 replay metadata."""
+    for number in numbers:
+        spec = SPECS[number]
+        tested = f"{trigger} · 20-session research trade"
+        spec.update(adapter_version="experiments-v6", family_id=family, measurement_id=family,
+                    scope=tested, tested_label=tested, parameters={**spec["parameters"], "trigger": trigger},
+                    assumptions=[RESEARCH_NOTE, assumption], limitations=[limitation])
+
+
+adapt((4,), "ema34-channel-break",
+      "Fresh close outside the EMA34 channel in the direction of its slope",
+      "Trade the first daily close above the high EMA with a rising close EMA, or below the low EMA with a falling close EMA.",
+      "This chart-context lesson supplies no orders. Volume-at-price, volatility and sector comparisons are outside this channel experiment.")
 for number, family in ((40, "spy-breakout"), (406, "ema-panels")):
     SPECS[number].update(family_id=family, policy_id=family + "-v3",
                          tested_label=SPECS[number]["scope"], source_strategy_implemented=True)
@@ -321,7 +335,10 @@ def variants(number: int, df: pd.DataFrame) -> list[Variant]:
                 values[f"ema34_{name}_slope"] = np.r_[np.nan,np.diff(line)]
             slope = values["ema34_close_slope"]
             finite = np.isfinite(slope)
-            entries = signed_cross(fresh(finite & (slope > 0)), fresh(finite & (slope < 0)))
+            above = close > values["ema34_high"]
+            below = close < values["ema34_low"]
+            entries = signed_cross(fresh(finite & (slope > 0) & above),
+                                   fresh(finite & (slope < 0) & below))
             warm = 171
         elif number == 25:
             values = {f"ema{n}":ema(close,n) for n in (9,20,50)}
