@@ -164,7 +164,7 @@ class ExperimentService:
         if blocker:
             raise ValueError(blocker)
         if policy == "research-hold20-v3" and revision.pins.adapter_version == "experiments-v5" and source["number"] in V5_RESEARCH:
-            source = {**source, **V5_RESEARCH[source["number"]]}
+            source = {**source, "requires_borrow": False, **V5_RESEARCH[source["number"]]}
         if policy == "research-hold20-v3" and revision.pins.adapter_version == "experiments-v3":
             short_only = source["number"] == 431
             source = {**source, "adapter_version": revision.pins.adapter_version, "kind": "trades",
@@ -176,7 +176,7 @@ class ExperimentService:
                       "limitations": ["Historical proxy with its original signal revision."]}
         if policy in {EVENT_POLICY, MEASUREMENT_POLICY} and source["number"] in HISTORICAL_STUDIES:
             study = HISTORICAL_STUDIES[source["number"]]
-            source = {**source, **study, "tested_label": study["scope"], "adapter_version": revision.pins.adapter_version,
+            source = {**source, "requires_borrow": False, **study, "tested_label": study["scope"], "adapter_version": revision.pins.adapter_version,
                       "policy_id": policy, "measurement_id": revision.pins.family_id, "family_id": revision.pins.family_id}
         contract = format_contract(revision.bundle.format)
         if contract is None:

@@ -16,7 +16,7 @@ from core.experiments.service import ExperimentService
 from core.experiments.store import Conflict, ExperimentStore, unpacked
 from core.pattern_edit_worker import CandidateRunner
 from core.test_experiment_imports import specification
-from core.test_experiments import reviewed_tape, vary_ohlcv
+from core.test_experiments import bearish_pullback_tape, reviewed_tape, vary_ohlcv
 
 
 def _reviewed_worker(self, files, request, cancel=None, *, evaluator):
@@ -63,6 +63,8 @@ def test_reviewed_revision_matches_native_and_spawned_pool(tmp_path, reviewed_ta
     service = ExperimentService(store, enumerate_symbols=lambda *_: ["SPY", "AAPL"], loader=lambda *_: reviewed_tape)
     if number == 120:
         vary_ohlcv(reviewed_tape)
+    if number == 431:
+        bearish_pullback_tape(reviewed_tape)
     reference = _reference(service, number)
     original = service.submit(_request(reference, reviewed_tape, "native"), background=False)
     revision = service.submit(_request(reference, reviewed_tape, "draft", revision=reference), background=False)
@@ -70,6 +72,10 @@ def test_reviewed_revision_matches_native_and_spawned_pool(tmp_path, reviewed_ta
     native = _results(store, original["id"])
     assert native == _results(store, revision["id"])
     assert any(result["trades"] for result in native.values())
+    if number == 431:
+        trade = next(t for t in native["SPY"]["trades"] if len(t["legs"]) == 2)
+        assert len(trade["legs"]) == 2 and trade["legs"][0]["index"] < trade["legs"][1]["index"]
+        assert sum(leg["qty"] * leg["price"] + leg["fee"] for leg in trade["legs"]) <= 10000
     if number == 40:
         assert set(native) == {"SPY"} and native["SPY"]["control"]
         assert native["SPY"]["variants"]["spy-breakout"]["account_model"] == "finite-cash"
