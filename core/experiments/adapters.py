@@ -245,8 +245,8 @@ def adapt(numbers: tuple[int, ...], family: str, trigger: str, assumption: str, 
 
 adapt((4,), "ema34-channel-break",
       "Fresh close outside the EMA34 channel in the direction of its slope",
-      "Trade the first daily close above the high EMA with a rising close EMA, or below the low EMA with a falling close EMA.",
-      "This chart-context lesson supplies no orders. Volume-at-price, volatility and sector comparisons are outside this channel experiment.")
+      "Trade fresh directional agreement of close, channel slope and price versus the prior 20-session volume-profile peak. Allocate each bar’s volume to typical price in eight equal bins. Require a range at most 2x ATR14.",
+      "This chart-context lesson supplies no orders. Daily bars approximate volume at price. Sector comparisons require external series.")
 adapt((25,), "ema-pullback-vwap",
       "Bullish EMA9/20 pullback and recovery above rolling VWAP",
       "Use the EMA9–20 zone, a close back above EMA9, and a 20-session volume-weighted typical price. EMA50 is displayed as context.",
@@ -284,7 +284,7 @@ def setup_exits(numbers: tuple[int, ...], description: str) -> None:
 adapt((48,), "bull-gap-midpoint-target",
       "Bullish gap midpoint retest with recent-high objective",
       "Freeze the newest bullish outer-wick gap and trailing 20-bar high at formation. Require a later midpoint touch and close above it. Use the first candle low as the stop.",
-      "Daily close confirmation selects the midpoint alternative. The other illustrated stop, intraday rejection and discretionary sweep/trend grading are outside this adaptation.")
+      "Use a recovered sweep of a five-bar low within ten prior sessions, a close above the prior five highs, and rising EMA20 below price. These quantify discretionary context; the 15-minute entry and alternate stop are separate choices.")
 adapt((184,), "gap-midpoint-recovery",
       "Directional gap midpoint revisit and recovery",
       "Track the most recent outer-wick gap, enter after a later midpoint touch and directed close, and invalidate at the far gap edge.",
@@ -432,8 +432,21 @@ def variants(number: int, df: pd.DataFrame) -> list[Variant]:
             finite = np.isfinite(slope)
             above = close > values["ema34_high"]
             below = close < values["ema34_low"]
-            entries = signed_cross(fresh(finite & (slope > 0) & above),
-                                   fresh(finite & (slope < 0) & below))
+            # Approximate prior participation by assigning each daily bar's volume to its typical price.
+            typical = (high + low + close) / 3
+            volumes = df.volume.to_numpy(dtype=float)
+            control = np.full(len(df), np.nan)
+            for i in range(20, len(df)):
+                window = typical[i-20:i]
+                if volumes[i-20:i].sum() > 0:
+                    weights, edges = np.histogram(window, bins=8, weights=volumes[i-20:i])
+                    peak = int(weights.argmax())
+                    control[i] = (edges[peak] + edges[peak+1]) / 2
+            atr = wilder_atr(high, low, close, 14)
+            orderly = (high - low) <= 2 * atr
+            values.update(profile_control=control, atr14=atr)
+            entries = signed_cross(fresh(finite & (slope > 0) & above & (close > control) & orderly),
+                                   fresh(finite & (slope < 0) & below & (close < control) & orderly))
             warm = 171
         elif number == 25:
             values = {f"ema{n}":ema(close,n) for n in (9,20,50)}
@@ -590,6 +603,11 @@ def variants(number: int, df: pd.DataFrame) -> list[Variant]:
         entries = np.zeros(len(df), dtype=int)
         readings = [{} for _ in range(len(df))]
         active = None
+        if number == 48:
+            floor = df.low.shift().rolling(5).min().to_numpy()
+            swept = (low < floor) & (close > floor)
+            prior_ceiling = df.high.shift().rolling(5).max().to_numpy()
+            trend = ema(close, 20)
         for i in range(2, len(df)):
             if active is not None:
                 side, lower, upper, stop, objective = active
@@ -607,12 +625,17 @@ def variants(number: int, df: pd.DataFrame) -> list[Variant]:
                                        "take_profit": float(objective) if objective is not None else None}
                     active = None
             if low[i] > high[i-2]:
+                if number == 48:
+                    qualifies = (swept[max(0, i-10):i].any() and close[i] > prior_ceiling[i]
+                                 and close[i] > trend[i] > trend[i-1])
+                    if not qualifies:
+                        continue
                 target = max(high[max(0, i-19):i+1]) if number == 48 else None
                 stop = low[i-2] if number == 48 else high[i-2]
                 active = (1, high[i-2], low[i], stop, target)
             elif number == 184 and high[i] < low[i-2]:
                 active = (-1, high[i], low[i-2], low[i-2], None)
-        return [Variant("gap-midpoint-retest", 2, entries, empty, readings.__getitem__,
+        return [Variant("gap-midpoint-retest", 101 if number == 48 else 2, entries, empty, readings.__getitem__,
                         kind="trades", policy=setup_policy())]
     if number in {56, 145}:
         mean = df.close.rolling(50).mean()
