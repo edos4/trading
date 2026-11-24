@@ -322,8 +322,8 @@ def test_entry_funnel_reconciles():
     from core.experiments.adapters import SPECS
 
     req = request()
-    r = replay(120,"TEST",frame(bars()),req)
-    m = r["variants"]["component-measurements"]
+    r = replay(368,"TEST",frame(bars()),req)
+    m = r["variants"]["average-cross-context"]
     f = m["funnel"]
     assert f["raw"] == f["suppressed"] + f["ineligible"] + f["eligible"]
     assert f["filled"] == f["open"] + f["closed"]
@@ -380,12 +380,12 @@ def test_holdout_mutation_leaves_training_evidence_unchanged():
     from core.experiments.history import frame
     from core.experiments.replay import replay
     from core.test_experiments import bars, request
-    rows = bars(150)
-    req = request(start_date=rows[12]["date"], holdout_start=rows[100]["date"], end_date=rows[-1]["date"])
-    first = replay(120,"X",frame(rows),req)
-    for row in rows[100:]:
+    rows = bars(450)
+    req = request(start_date=rows[12]["date"], holdout_start=rows[300]["date"], end_date=rows[-1]["date"])
+    first = replay(368,"X",frame(rows),req)
+    for row in rows[300:]:
         row.update(open=40,low=39,high=41,close=40)
-    second = replay(120,"X",frame(rows),req)
+    second = replay(368,"X",frame(rows),req)
     untouched = first.pop("holdout")
     changed = second.pop("holdout")
     assert first == second and untouched != changed
