@@ -315,7 +315,8 @@ def test_research_hold_realizes_pnl_and_ph_skips_shorts():
     assert not any(row["action"] == "SELL" for row in ph["trades"])
     assert any(row.get("reason") == "PH book is long-only" for row in ph["logs"])
 
-    rows[9].update(open=100.3, high=101, close=100)  # First real color change.
+    rows[9].update(open=99.75, high=100.25, low=96, close=100)  # Lower rejection.
+    rows[10].update(open=100, high=102, low=99.9, close=101)  # Confirm on a later close.
     anatomy = replay(385, "AAPL", frame(rows), req)
     assert anatomy["trades"] and anatomy["trades"][0]["pnl"] is not None
     assert anatomy["variants"]["candle-anatomy"]["kind"] == "trades"
@@ -529,6 +530,9 @@ def test_reviewed_seed_matches_every_native_signal_family(tmp_path, reviewed_tap
     if number == 115:
         from core.test_trade_dna import setup_tape
         reviewed_tape, _ = setup_tape()
+    if number in {385, 433}:
+        reviewed_tape[-3].update(open=100, high=101, low=1, close=100.5)
+        reviewed_tape[-2].update(open=101, high=103, low=100, close=102)
     candidate = python_variants(seed.bundle.strategy_py, reviewed_tape, runner=ReviewedFixtureRunner())
     native = variants(number, frame(reviewed_tape))
     assert [panel.name for panel in candidate] == [panel.name for panel in native]
