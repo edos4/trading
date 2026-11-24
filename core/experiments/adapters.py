@@ -20,6 +20,7 @@ RESEARCH_NOTE = (
     "and schedule an exit after 20 sessions. Short entries require US assumed borrow."
 )
 TRADE_DNA_POLICY = "trade-dna-weekly-daily-v1"
+SETUP_POLICY = "daily-setup-exits-v1"
 MEASUREMENT_POLICY = "daily-measurements-v1"
 EVENT_POLICY = "daily-events-v1"
 FITNESS = {331, 350, 374, 412, 418, 429, 432, 439}
@@ -268,6 +269,17 @@ adapt((400,), "sma9-bullish-reversal",
       "Bullish reversal above SMA9 following volume at a local bottom",
       "Use a five-session low on above-prior-20-session mean volume. Confirm a bullish hammer, engulfing body or three-candle morning star on its completed close above SMA9.",
       "The daily volume condition approximates an active session. Candle geometry, exits and size are research choices.")
+def setup_exits(numbers: tuple[int, ...], description: str) -> None:
+    for number in numbers:
+        spec = SPECS[number]
+        label = spec["parameters"]["trigger"] + " · " + description
+        spec.update(scope=label, tested_label=label, policy_id=SETUP_POLICY)
+        spec["assumptions"] = ["Fixed notional, next-open fills, 20-session maximum hold. "
+                               "Frozen price levels activate on entry. A gap fills at the open and "
+                               "a bar touching both levels takes the stop first.", *spec["assumptions"][1:]]
+
+
+setup_exits((110,), "edge stop / midpoint target")
 for number, family in ((40, "spy-breakout"), (406, "ema-panels")):
     SPECS[number].update(family_id=family, policy_id=family + "-v3",
                          tested_label=SPECS[number]["scope"], source_strategy_implemented=True)
@@ -302,6 +314,10 @@ def book(name: str, warmup: int, entries, evidence: Callable[[int], dict]) -> Va
     signed = np.asarray(entries, dtype=int)
     return Variant(name, warmup, signed, np.zeros(len(signed), dtype=bool), evidence,
                    kind="trades", policy=research_policy())
+
+
+def setup_policy() -> dict:
+    return {"setup_exits": True, "hold_bars": RESEARCH_HOLD_BARS}
 
 
 def research_policy() -> dict:
@@ -402,6 +418,7 @@ def variants(number: int, df: pd.DataFrame) -> list[Variant]:
             bear = (close < o) & (((high - o) >= 2 * body) | ((prior_o < prior_c) & (o >= prior_c) & (close <= prior_o)))
             entries = signed_cross(armed & heavy & bull & (low <= floor) & (close > floor) & (close < (floor+ceiling)/2),
                                    armed & heavy & bear & (high >= ceiling) & (close < ceiling) & (close > (floor+ceiling)/2))
+            values.update(stop_loss=np.where(entries > 0, low, high), take_profit=(floor + ceiling) / 2)
             values.update(setup_floor=floor, setup_ceiling=ceiling, midpoint_visited_prior=armed)
             warm = 21
         elif number in {120,167}:
@@ -450,6 +467,9 @@ def variants(number: int, df: pd.DataFrame) -> list[Variant]:
                 value = float(series[i])
                 reading[key] = value if np.isfinite(value) else None
             return reading
+        if number == 110:
+            return [Variant("box-edge-rejection", warm, entries, empty, measured,
+                            kind="trades", policy=setup_policy())]
         return [book("component-measurements", warm, entries, measured)]
     if number == 414:
         fast, slow = ema(close, 9), ema(close, 21)

@@ -328,6 +328,18 @@ def _variant(symbol: str, df: pd.DataFrame, request: BatchRequest, variant: Vari
                 budget = request.initial_capital + realized if finite else notional
                 qty = min(pending_qty, math.floor(budget / (price * (1 + cost))))
                 planned_risk, stop, target = 0.0, None, None
+                if variant.policy.get("setup_exits"):
+                    setup = variant.evidence(signal_index)
+                    stop, target = setup.get("stop_loss"), setup.get("take_profit")
+                    multiple = setup.get("target_r")
+                    if multiple is not None and type(stop) in {float, int} and type(multiple) in {float, int}:
+                        target = price + multiple * (price - stop)
+                    levels = ((stop, -direction), (target, direction))
+                    if any(level is not None and (type(level) not in {int, float} or not math.isfinite(level)
+                           or level <= 0 or (level-price)*side <= 0 or (level-o)*side <= 0)
+                           for level, side in levels):
+                        output["logs"].append(event(i, "rejected", direction, reason="Open outside setup levels"))
+                        continue
                 if short_bracket:
                     setup = variant.evidence(signal_index)
                     stop, target = setup.get("stop_loss"), setup.get("take_profit")
@@ -373,6 +385,8 @@ def _variant(symbol: str, df: pd.DataFrame, request: BatchRequest, variant: Vari
                                 "entry_reference_price": o, "entry_shortfall": abs(price-o)*qty,
                                 "entry_fee": fee, "entry_fee_rate": cost, "stop_loss": stop, "take_profit": target,
                                 "planned_risk": planned_risk, "high_close": price}
+                    if variant.policy.get("setup_exits"):
+                        position.update(evidence=setup, planned_risk=qty * abs(price-stop) if stop is not None else 0.)
                     if short_bracket:
                         position.update(evidence=setup, planned_risk=qty * (stop-price))
                     if atr_sized:
@@ -382,18 +396,25 @@ def _variant(symbol: str, df: pd.DataFrame, request: BatchRequest, variant: Vari
                     stats["turnover"] += price * qty
                     output["logs"].append(event(i, "filled", direction, entry_price=price, qty=qty,
                                                  signal_date=str(df.date.iloc[signal_index])))
-        if short_bracket and position is not None and pending is None:
+        if (short_bracket or variant.policy.get("setup_exits")) and position is not None and pending is None:
             stop, target = position["stop_loss"], position["take_profit"]
+            side = 1 if position["action"] == "BUY" else -1
+            stop_name = "resistance-stop" if short_bracket else "setup-stop"
+            target_name = "support-target" if short_bracket else "setup-target"
+            adverse = df.low.iloc[i] if side > 0 else df.high.iloc[i]
+            favorable = df.high.iloc[i] if side > 0 else df.low.iloc[i]
             reason = None
-            if o >= stop or o <= target:
-                fill, reason = o, "resistance-stop" if o >= stop else "support-target"
-            elif df.high.iloc[i] >= stop:
-                fill, reason = stop, "resistance-stop"
-            elif df.low.iloc[i] <= target:
-                fill, reason = target, "support-target"
+            if stop is not None and (o-stop)*side <= 0:
+                fill, reason = o, stop_name
+            elif target is not None and (o-target)*side >= 0:
+                fill, reason = o, target_name
+            elif stop is not None and (adverse-stop)*side <= 0:
+                fill, reason = stop, stop_name
+            elif target is not None and (favorable-target)*side >= 0:
+                fill, reason = target, target_name
             if reason:
                 position["exit_trigger"] = {"date": day, "reason": reason, "reference_price": fill}
-                output["signals"].append(event(i, "exit-queued", 1, reason=reason,
+                output["signals"].append(event(i, "exit-queued", -side, reason=reason,
                                                evidence=position["exit_trigger"]))
                 if not close(i, fill, reason):
                     pending = ("exit", i, reason)

@@ -30,6 +30,8 @@ All 22 local `writeup.md` files match the SHA-256 digests in the shipped catalog
 
 - **400** — Bullish reversal above SMA9 following volume at a local bottom. Use a five-session low on above-prior-20-session mean volume. Confirm a bullish hammer, engulfing body or three-candle morning star on its completed close above SMA9. The daily volume condition approximates an active session. Candle geometry, exits and size are research choices.
 
+- **110 exits** now use the confirmed rejection extreme for risk and the frozen box midpoint for the objective. Replay rejects next-open gaps outside the setup and handles stop/target collisions conservatively.
+
 ## Baselines that implement the written trading rules
 
 | Writeup | What matches | Conditions on the comparison |
