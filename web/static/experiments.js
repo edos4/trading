@@ -159,13 +159,17 @@
     const search = $("exp-search").value.toLowerCase();
     const filter = $("exp-filter").value;
     const signature = JSON.stringify([search,filter,state.selected,$("exp-market").value,
-      state.batch?.request.market,state.sources.map(s=>[s.id,runFor(s.id)?.state || availability(s),variantCount(s.id),netPnl(s.id),folderWinRate(runFor(s.id)?.summary)])]);
+      $("exp-shorts").value,state.batch?.request.short_policy,state.batch?.request.market,state.sources.map(s=>[s.id,runFor(s.id)?.state || availability(s),variantCount(s.id),netPnl(s.id),folderWinRate(runFor(s.id)?.summary)])]);
     if(signature === state.folderSignature) return;
     state.folderSignature = signature;
     const visible = state.sources.filter(source => {
       const status = runFor(source.id)?.state || availability(source);
-      return (source.id + " " + source.title).toLowerCase().includes(search) &&
-        (filter === "all" || (filter === "ready" ? availability(source) === "ready" : status === filter));
+      if (!(source.id + " " + source.title).toLowerCase().includes(search)) return false;
+      if (filter === "ready") return availability(source) === "ready";
+      if (filter === "source-rules") {
+        return availability(source) === "ready" && source.source_strategy_implemented === true && !source.revision;
+      }
+      return filter === "all" || status === filter;
     });
     const catalogOrder = new Map(state.sources.map((source, index) => [source.id, index]));
     visible.sort((left, right) => {
