@@ -186,6 +186,28 @@ RESEARCH_FAMILIES = (
     ((414,), "ema9-21-up", "Buy on EMA9 crossing above EMA21"),
     ((431,), "ema50-200-cross", "Long on EMA50 crossing above EMA200 or short on a cross below"),
 )
+SOURCE_GAPS = {
+    4: "The EMA channel supplies context alongside participation, volatility and sector information.",
+    25: "The lesson looks for bullish pullbacks. The crossover omits VWAP, EMA50 and pullback confirmation and adds shorts.",
+    48: "The lesson waits for a gap revisit and illustrates midpoint entry or intraday rejection, a recent-high objective and ambiguous stops.",
+    184: "The three-bar geometry comes from the writeup. Entry and invalidation are unspecified.",
+    56: "Threshold crossings omit momentum, persistence, divergence, higher-timeframe context and the Z-based stop and objective.",
+    145: "The score alone omits momentum, trend persistence, divergence, higher-timeframe context and Z-based exits.",
+    110: "The source sequences an inside open, midpoint visit and candle/volume setup at the edge. A daily breakout can point in the opposite direction.",
+    120: "The bounce needs a trendline touch and exit from an extreme. The breakout needs a structure change and trendline break. Both use structural risk and a 2R target.",
+    167: "This repost shares tutorial 120. The oscillator cross omits the trendline bounce or structural breakout, structural stop and 2R target.",
+    258: "The surviving DEMA lesson ends before Supertrend settings and orders are established.",
+    311: "The lesson uses plotted Supertrend signals and a stop at the signal location. A DEMA cross omits both.",
+    353: "The lesson illustrates pullbacks during established alignment. An alignment change can precede them.",
+    368: "The source ranks indicators and suggests studying a closing range break. It leaves orders, exits and risk open.",
+    385: "The lesson reads wick rejection in context. Candle color changes can occur with no wicks.",
+    433: "The lesson uses wick direction, length and location to interpret control. Candle color alone omits these conditions.",
+    394: "The lesson combines MACD with session VWAP, histogram direction, directional candles and volume.",
+    400: "The lesson illustrates bullish reversal candles above SMA9 with bottom-area volume during an active session. The crossover adds shorts.",
+    414: "The bullish crossover starts the watch. The lesson waits for a return to the EMA region and evidence that it holds.",
+    431: "The short example uses bearish structure breaks, pullbacks, additions and an opposing break for exit. A two-sided EMA cross omits that sequence.",
+}
+
 HISTORICAL_STUDIES = {}
 for numbers, family, trigger in RESEARCH_FAMILIES:
     for number in numbers:
@@ -198,7 +220,7 @@ for numbers, family, trigger in RESEARCH_FAMILIES:
                                   outcome_horizons=[RESEARCH_HOLD_BARS], outcome_basis="all eligible triggers, gross open-to-open")
         spec["scope"] = spec["tested_label"]
         spec["assumptions"] = [RESEARCH_NOTE]
-        spec["limitations"] = ["The entry trigger and timed exit are daily research assumptions."]
+        spec["limitations"] = [SOURCE_GAPS[number], "The entry trigger and timed exit are daily research assumptions."]
 for number, family in ((40, "spy-breakout"), (406, "ema-panels")):
     SPECS[number].update(family_id=family, policy_id=family + "-v3",
                          tested_label=SPECS[number]["scope"], source_strategy_implemented=True)
