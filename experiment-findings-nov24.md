@@ -20,6 +20,8 @@ All 22 local `writeup.md` files match the SHA-256 digests in the shipped catalog
 
 - **025** — Bullish EMA9/20 pullback and recovery above rolling VWAP. Use the EMA9–20 zone, a close back above EMA9, and a 20-session volume-weighted typical price. EMA50 is displayed as context. Daily OHLCV cannot reproduce session VWAP. The long trigger and holding period are research choices.
 
+- **353** — Bullish pullback within established EMA20/50/100 alignment. Require alignment on consecutive closes, a low in the EMA20–50 zone and a green close above EMA20. Distinct pullbacks can trigger within one trend. The zone and confirmation quantify discretionary examples. Exits and sizing are experiment assumptions.
+
 ## Baselines that implement the written trading rules
 
 | Writeup | What matches | Conditions on the comparison |
