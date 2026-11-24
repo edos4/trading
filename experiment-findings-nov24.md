@@ -44,6 +44,8 @@ All 22 local `writeup.md` files match the SHA-256 digests in the shipped catalog
 
 - **120 / 167** — Separate trendline bounce and structural-break trades with 2R objectives. Connect the last two strict two-neighbor pivots known before the session. Use a 0.5% zone. Bounces require K leaving 20/80 and a close back on trend. Breaks require a weakening opposite swing sequence and a closing break. Buffer the structural stop by 0.1% and calculate 2R from the fill. Daily pivot selection, band settings and buffers quantify the discretionary drawing. The repost shares the original strategy.
 
+- **368** — Separate SMA cross, Donchian break and volume-confirmed Donchian books. Compare the same 20-session exit, costs and sizing for three predeclared triggers. The volume variant requires breakout-bar volume above the prior 20-session mean. The three books study concrete examples. They cannot validate the eight subjective grades or reproduce a source trading system.
+
 ## Baselines that implement the written trading rules
 
 | Writeup | What matches | Conditions on the comparison |
