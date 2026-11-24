@@ -87,12 +87,16 @@ lock and log, so it coexists with `--update-db` and `--update-hourly`):
 ```cron
 # --- stocks_history-15m-bars BEGIN ---
 TZ=America/New_York
-*/15 * * * 1-5 flock -n -E 0 <repo>/logs/bars-15m.lock sh -c 'mkdir -p <repo>/logs && cd <repo> && <python> -m data.update_15m_cron >> <repo>/logs/bars_15m.log 2>&1'
+*/15 * * * 1-6 flock -n -E 0 <repo>/logs/bars-15m.lock sh -c 'mkdir -p <repo>/logs && cd <repo> && <python> -m data.update_15m_cron >> <repo>/logs/bars_15m.log 2>&1'
 # --- stocks_history-15m-bars END ---
 ```
 
 vixie cron ignores `CRON_TZ`, so the ET window (04:00–21:00, Mon–Fri) is applied
 by `_is_due()` inside the process rather than as an hour range in the cron line.
+The schedule is Mon–**Sat** server-local because this host is 13h ahead of ET:
+ET Friday's 11:00–21:00 window is Saturday 00:00–10:00 Asia/Manila, where a
+Mon–Fri server-local schedule has no tick at all (the same reason
+`update_cron.py` schedules `1-6`). `_is_due()` still rejects weekend ticks.
 The installer runs at web start via
 `data/ensure_history.py::ensure_freshness_and_cron()` (gated on
 `local_history_backfill_enabled()`, same as the daily cron).

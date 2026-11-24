@@ -2,8 +2,13 @@
 
 Ubuntu vixie cron (3.0pl1) ignores `CRON_TZ`, so an hour range in the cron line
 would fire in server-local time and drift with DST. Instead: poll every 15
-minutes Mon–Fri server-local, then `_is_due()` gates on America/New_York
-(04:00–21:00) inside the Python process.
+minutes Mon–Sat server-local, then `_is_due()` gates on America/New_York
+(04:00–21:00) inside the Python process. Saturday is in the schedule because
+this host is 13h ahead of ET: ET Friday's 11:00–21:00 window is Saturday
+00:00–10:00 Asia/Manila, where a Mon–Fri server-local schedule has no tick at
+all — Friday's US afternoon would stay missing until the next Monday tick
+(same reason `update_cron.py` schedules 1-6). `_is_due()` still rejects any
+tick landing on an ET weekend or outside the ET window.
 
 Idempotent marked block; `flock` so a long backfill cannot overlap the next
 tick. Its own markers/lock/log keep it independent of the `--update-db` and
@@ -28,7 +33,10 @@ MARKER_BEGIN = "# --- stocks_history-15m-bars BEGIN ---"
 MARKER_END = "# --- stocks_history-15m-bars END ---"
 _NY_TZ = ZoneInfo("America/New_York")
 # Server-local schedule (DST-safe); `_is_due()` applies the ET window.
-CRON_SCHEDULE = "*/15 * * * 1-5"
+# Saturday is required on an Asia/Manila host: ET Friday's 11:00-21:00 window is
+# Saturday 00:00-10:00 PHT, where a Mon-Fri server-local schedule has no tick at
+# all. `_is_due()` still rejects ticks that land on an ET weekend.
+CRON_SCHEDULE = "*/15 * * * 1-6"
 # Extended hours: the first complete 15m bar opens 04:00 ET; stop after 21:00.
 _FIRST_DUE_HOUR = 4
 _LAST_DUE_HOUR = 21
@@ -79,7 +87,7 @@ def ensure_15m_cron(
     app_dir: Path | None = None,
     python: str | None = None,
 ) -> bool:
-    """Create or replace the Mon–Fri 15m-bars cron. True if crontab changed."""
+    """Create or replace the Mon–Sat 15m-bars cron. True if crontab changed."""
     app_dir = (app_dir or _app_root()).resolve()
     python = python or sys.executable
     block = managed_block(app_dir, python)
@@ -87,13 +95,13 @@ def ensure_15m_cron(
     if not changed:
         log.info(
             "stocks_history | 15m-bars cron already installed "
-            "(every 15m Mon-Fri 04:00-21:00 America/New_York)"
+            "(every 15m Mon-Sat server-local, due 04:00-21:00 America/New_York)"
         )
         return False
     _crontab_set(new)
     log.info(
         "stocks_history | installed 15m-bars cron "
-        f"(every 15m Mon-Fri 04:00-21:00 America/New_York) in {app_dir}"
+        f"(every 15m Mon-Sat server-local, due 04:00-21:00 America/New_York) in {app_dir}"
     )
     return True
 

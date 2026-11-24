@@ -24,7 +24,7 @@ def test_block_installs_into_empty_crontab():
     assert MARKER_BEGIN in new
     assert MARKER_END in new
     assert "CRON_TZ=" not in new
-    assert "*/15 * * * 1-5" in new
+    assert "*/15 * * * 1-6" in new
     assert "flock -n -E 0" in new
     assert "python -m data.update_15m_cron" in new
 
