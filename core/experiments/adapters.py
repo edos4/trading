@@ -252,6 +252,10 @@ adapt((353,), "aligned-ema-pullback",
       "Bullish pullback within established EMA20/50/100 alignment",
       "Require alignment on consecutive closes, a low in the EMA20–50 zone and a green close above EMA20. Distinct pullbacks can trigger within one trend.",
       "The zone and confirmation quantify discretionary examples. Exits and sizing are experiment assumptions.")
+adapt((385, 433), "confirmed-wick-rejection",
+      "Confirmed wick rejection at a five-session extreme",
+      "Require a dominant wick at least twice the body at a prior five-session extreme, then a next-bar close beyond the rejection candle in the indicated direction.",
+      "The lessons teach descriptive wick readings. The ratios, context window, confirmation and exits are research choices.")
 for number, family in ((40, "spy-breakout"), (406, "ema-panels")):
     SPECS[number].update(family_id=family, policy_id=family + "-v3",
                          tested_label=SPECS[number]["scope"], source_strategy_implemented=True)
@@ -328,12 +332,22 @@ def variants(number: int, df: pd.DataFrame) -> list[Variant]:
                         kind="trades", policy={"short_bracket": True})]
     if number in {385, 433}:
         open_ = df.open.to_numpy(dtype=float)
-        return [book("candle-anatomy", 0, candle_turns(open_, close),
+        body = np.abs(close - open_)
+        upper = high - np.maximum(close, open_)
+        lower = np.minimum(close, open_) - low
+        prior_low = df.low.shift().rolling(5).min().to_numpy()
+        prior_high = df.high.shift().rolling(5).max().to_numpy()
+        bullish = (low <= prior_low) & (lower >= 2 * body) & (lower > upper)
+        bearish = (high >= prior_high) & (upper >= 2 * body) & (upper > lower)
+        entries = signed_cross(np.r_[False, bullish[:-1]] & (close > df.high.shift().to_numpy()),
+                               np.r_[False, bearish[:-1]] & (close < df.low.shift().to_numpy()))
+        return [book("candle-anatomy", 6, entries,
                      lambda i: {"body": float(abs(close[i] - open_[i])),
                                 "upper_wick": float(high[i] - max(close[i], open_[i])),
                                 "lower_wick": float(min(close[i], open_[i]) - low[i]),
                                 "range": float(high[i] - low[i]),
-                                "research_side": "candle-color-change"})]
+                                "prior_rejection_low": bool(i and bullish[i-1]),
+                                "prior_rejection_high": bool(i and bearish[i-1])})]
     if number in {4,25,110,120,167,258,311,394,400}:
         values, entries, warm = {}, np.zeros(len(df), dtype=int), 0
         if number == 4:
