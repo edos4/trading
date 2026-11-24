@@ -32,7 +32,7 @@ Object.entries({'exp-market':'us','exp-start':'2020-01-01','exp-end':'2021-01-01
   'exp-notional':'10000','exp-slippage':'0.05','exp-cost':'','exp-symbols':'','exp-end-policy':'keep-open','exp-filter':'all'}).forEach(([k,v])=>get(k).value=v);
 const source = (id,number,extra={})=>({id,number,title:`Source ${number}`,availability:'ready',markets:['us','ph'],
   parameters:{},assumptions:[],limitations:[],kind:'trades',writeup:'source text',plan:'plan text',...extra});
-const sources = [source('406-ema',406,{video_url:'/api/experiments/sources/406-ema/video'}),source('442-repaint',442,{availability:'blocked',blocker:'Repainting formula missing'}),
+const sources = [source('406-ema',406,{source_strategy_implemented:true,video_url:'/api/experiments/sources/406-ema/video'}),source('442-repaint',442,{availability:'blocked',blocker:'Repainting formula missing'}),
   source('167-stochastic',167,{kind:'event-study',title:'<img src=x onerror=alert(1)>'})];
 const summary = pnl => ({signal_count:2,trade_count:1,open_count:0,coverage:{evaluated_symbols:1},currency:'USD',
   variants: pnl == null ? {} : {book:{kind:'trades',net_pnl:pnl},other:{kind:'trades',net_pnl:pnl}},equity:{}});
@@ -136,6 +136,9 @@ vm.runInNewContext(fs.readFileSync(__dirname+'/static/experiments.js','utf8'),co
   await flush();
   assert.match(get('exp-catalog-count').textContent,/3 folders · 2 runnable · 1 blocked/);
   assert.deepEqual(folderIds(),['406-ema','442-repaint','167-stochastic']);
+  get('exp-filter').value='source-rules'; get('exp-filter').events.change();
+  assert.deepEqual(folderIds(),['406-ema']);
+  get('exp-filter').value='all'; get('exp-filter').events.change();
   assert.equal(get('exp-title').textContent,'Source 406');
   assert.equal(get('exp-source-video').hidden,false);
   assert.equal(get('exp-source-video').src,'/api/experiments/sources/406-ema/video');

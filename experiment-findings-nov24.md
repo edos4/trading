@@ -10,6 +10,8 @@ All 22 local `writeup.md` files match the SHA-256 digests in the shipped catalog
 
 - Restored source-specific limitations in the active detail for all 19 simplified strategies. Each folder describes its material rule discrepancy alongside its execution assumptions. The findings below document the audited revision.
 
+- Added a **Runnable · implements source rules** catalog filter for reviewed built-in baselines. It applies market and borrow eligibility and excludes edited revisions with unverified fidelity. The original Runnable filter still shows all eligible experiments.
+
 ## Baselines that implement the written trading rules
 
 | Writeup | What matches | Conditions on the comparison |
