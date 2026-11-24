@@ -248,6 +248,10 @@ adapt((25,), "ema-pullback-vwap",
       "Bullish EMA9/20 pullback and recovery above rolling VWAP",
       "Use the EMA9–20 zone, a close back above EMA9, and a 20-session volume-weighted typical price. EMA50 is displayed as context.",
       "Daily OHLCV cannot reproduce session VWAP. The long trigger and holding period are research choices.")
+adapt((353,), "aligned-ema-pullback",
+      "Bullish pullback within established EMA20/50/100 alignment",
+      "Require alignment on consecutive closes, a low in the EMA20–50 zone and a green close above EMA20. Distinct pullbacks can trigger within one trend.",
+      "The zone and confirmation quantify discretionary examples. Exits and sizing are experiment assumptions.")
 for number, family in ((40, "spy-breakout"), (406, "ema-panels")):
     SPECS[number].update(family_id=family, policy_id=family + "-v3",
                          tested_label=SPECS[number]["scope"], source_strategy_implemented=True)
@@ -464,7 +468,9 @@ def variants(number: int, df: pd.DataFrame) -> list[Variant]:
                 for name, side in (("z-extremes", extreme), ("z-trend-context", trend))]
     if number == 353:
         a, b, c = (ema(close, n) for n in (20, 50, 100))
-        entries = fresh((a > b) & (b > c)).astype(int)
+        aligned = (a > b) & (b > c)
+        retest = (low <= a) & (low >= b) & (close > a) & (close > df.open.to_numpy())
+        entries = fresh(aligned & np.r_[False, aligned[:-1]] & retest).astype(int)
         return [book("bullish-alignment", 501, entries,
                      lambda i: {"ema20": float(a[i]), "ema50": float(b[i]), "ema100": float(c[i])})]
     if number == 368:
