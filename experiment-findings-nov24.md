@@ -24,6 +24,12 @@ All 22 local `writeup.md` files match the SHA-256 digests in the shipped catalog
 
 - **385 / 433** — Confirmed wick rejection at a five-session extreme. Require a dominant wick at least twice the body at a prior five-session extreme, then a next-bar close beyond the rejection candle in the indicated direction. The lessons teach descriptive wick readings. The ratios, context window, confirmation and exits are research choices.
 
+- **110** — Inside open and midpoint visit followed by a later box-edge rejection. Freeze the preceding daily range. Require the next open inside it and a midpoint visit, then a hammer, shooting star or engulfing rejection at the original edge on the following day with 2x prior 20-day average volume. Spreading the sequence across sessions is a daily adaptation. Daily candles cannot establish the ordering of intraday visits.
+
+- **394** — MACD cross with directional candle, volume and rolling VWAP confirmation. On the cross bar require a same-direction body spanning at least half the range, above-average volume against the prior 20 sessions and price on the indicated side of 20-session volume-weighted typical price. The cross establishes histogram direction. Rolling daily VWAP substitutes for the unspecified intraday anchor. Thresholds and exits are assumptions.
+
+- **400** — Bullish reversal above SMA9 following volume at a local bottom. Use a five-session low on above-prior-20-session mean volume. Confirm a bullish hammer, engulfing body or three-candle morning star on its completed close above SMA9. The daily volume condition approximates an active session. Candle geometry, exits and size are research choices.
+
 ## Baselines that implement the written trading rules
 
 | Writeup | What matches | Conditions on the comparison |

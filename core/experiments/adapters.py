@@ -256,6 +256,18 @@ adapt((385, 433), "confirmed-wick-rejection",
       "Confirmed wick rejection at a five-session extreme",
       "Require a dominant wick at least twice the body at a prior five-session extreme, then a next-bar close beyond the rejection candle in the indicated direction.",
       "The lessons teach descriptive wick readings. The ratios, context window, confirmation and exits are research choices.")
+adapt((110,), "prior-box-midpoint-rejection",
+      "Inside open and midpoint visit followed by a later box-edge rejection",
+      "Freeze the preceding daily range. Require the next open inside it and a midpoint visit, then a hammer, shooting star or engulfing rejection at the original edge on the following day with 2x prior 20-day average volume.",
+      "Spreading the sequence across sessions is a daily adaptation. Daily candles cannot establish the ordering of intraday visits.")
+adapt((394,), "macd-vwap-volume",
+      "MACD cross with directional candle, volume and rolling VWAP confirmation",
+      "On the cross bar require a same-direction body spanning at least half the range, above-average volume against the prior 20 sessions and price on the indicated side of 20-session volume-weighted typical price. The cross establishes histogram direction.",
+      "Rolling daily VWAP substitutes for the unspecified intraday anchor. Thresholds and exits are assumptions.")
+adapt((400,), "sma9-bullish-reversal",
+      "Bullish reversal above SMA9 following volume at a local bottom",
+      "Use a five-session low on above-prior-20-session mean volume. Confirm a bullish hammer, engulfing body or three-candle morning star on its completed close above SMA9.",
+      "The daily volume condition approximates an active session. Candle geometry, exits and size are research choices.")
 for number, family in ((40, "spy-breakout"), (406, "ema-panels")):
     SPECS[number].update(family_id=family, policy_id=family + "-v3",
                          tested_label=SPECS[number]["scope"], source_strategy_implemented=True)
@@ -375,8 +387,23 @@ def variants(number: int, df: pd.DataFrame) -> list[Variant]:
         elif number == 110:
             prior_high,prior_low=df.high.shift(1).to_numpy(),df.low.shift(1).to_numpy()
             values={"prior_high":prior_high,"prior_low":prior_low,"prior_midpoint":(prior_high+prior_low)/2}
-            entries = signed_cross(fresh(close > prior_high), fresh(close < prior_low))
-            warm = 1
+            o = df.open.to_numpy()
+            midpoint = values["prior_midpoint"]
+            inside = (o >= prior_low) & (o <= prior_high)
+            visited = (low <= midpoint) & (high >= midpoint)
+            # Split the sequence across completed sessions so OHLC never implies an intrabar path.
+            armed = np.r_[False, (inside & visited)[:-1]]
+            floor = df.low.shift(2).to_numpy()
+            ceiling = df.high.shift(2).to_numpy()
+            body = np.abs(close - o)
+            heavy = (df.volume >= 2 * df.volume.shift().rolling(20).mean()).to_numpy()
+            prior_o, prior_c = df.open.shift().to_numpy(), df.close.shift().to_numpy()
+            bull = (close > o) & (((o - low) >= 2 * body) | ((prior_o > prior_c) & (o <= prior_c) & (close >= prior_o)))
+            bear = (close < o) & (((high - o) >= 2 * body) | ((prior_o < prior_c) & (o >= prior_c) & (close <= prior_o)))
+            entries = signed_cross(armed & heavy & bull & (low <= floor) & (close > floor) & (close < (floor+ceiling)/2),
+                                   armed & heavy & bear & (high >= ceiling) & (close < ceiling) & (close > (floor+ceiling)/2))
+            values.update(setup_floor=floor, setup_ceiling=ceiling, midpoint_visited_prior=armed)
+            warm = 21
         elif number in {120,167}:
             lowest,highest=df.low.rolling(5).min(),df.high.rolling(5).max()
             k=(100*(df.close-lowest)/(highest-lowest).replace(0,np.nan)).rolling(3).mean()
@@ -393,13 +420,30 @@ def variants(number: int, df: pd.DataFrame) -> list[Variant]:
             line=ema(close,12)-ema(close,26)
             signal=ema(line,9)
             values={"macd":line,"signal":signal,"histogram":line-signal}
-            entries = signed_cross(cross_above(line, signal), cross_above(signal, line))
+            typical = (df.high + df.low + df.close) / 3
+            vwap = (typical * df.volume).rolling(20).sum() / df.volume.rolling(20).sum().replace(0, np.nan)
+            body = close - df.open.to_numpy()
+            volume_mean = df.volume.shift().rolling(20).mean()
+            strong = (np.abs(body) >= 0.5 * (high - low)) & (df.volume > volume_mean).to_numpy()
+            values.update(vwap20=vwap.to_numpy(), body=body, volume_baseline=volume_mean.to_numpy())
+            entries = signed_cross(cross_above(line, signal) & (body > 0) & (close > vwap) & strong,
+                                   cross_above(signal, line) & (body < 0) & (close < vwap) & strong)
             warm=139
         elif number == 400:
             values={"sma9":df.close.rolling(9).mean().to_numpy()}
-            entries = signed_cross(cross_above(close, values["sma9"]),
-                                   cross_above(values["sma9"], close))
-            warm=8
+            o = df.open
+            body = (df.close - o).abs()
+            green = df.close > o
+            hammer = green & ((o - df.low) >= 2 * body) & ((df.high - df.close) <= body)
+            engulf = green & (df.close.shift() < o.shift()) & (o <= df.close.shift()) & (df.close >= o.shift())
+            star = (df.close.shift(2) < o.shift(2)) & (body.shift() < body.shift(2) / 2) & green & (df.close > (o.shift(2) + df.close.shift(2)) / 2) & (df.high.shift() < o.shift(2))
+            bottom = df.low <= df.low.shift().rolling(5).min()
+            active = df.volume > df.volume.shift().rolling(20).mean()
+            bottom_volume = bottom & active
+            pattern = (hammer & bottom_volume) | (engulf & (bottom_volume | bottom_volume.shift(1))) | (star & bottom_volume.shift(1))
+            entries = (pattern & (close > values["sma9"])).to_numpy(dtype=int)
+            values.update(hammer=hammer.to_numpy(), engulfing=engulf.to_numpy(), morning_star=star.to_numpy())
+            warm=21
         def measured(i, values=values):
             reading = {}
             for key, series in values.items():
