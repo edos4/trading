@@ -6,6 +6,10 @@ Of 449 archived folders, 22 have a runnable baseline under at least one combinat
 
 All 22 local `writeup.md` files match the SHA-256 digests in the shipped catalog and its review pins. The differences arise in the trading logic. This review covers the current built-in baselines associated with `indicator-vides`. User-edited revisions, runtime URL imports, historical runs and the 427 blocked baselines fall outside that population. [Catalog and pin checks](core/experiments/catalog.py) · [Page catalog endpoint](web/experiments.py) · [Batch selection](core/experiments/service.py)
 
+## Remediation log
+
+- Restored source-specific limitations in the active detail for all 19 simplified strategies. Each folder describes its material rule discrepancy alongside its execution assumptions. The findings below document the audited revision.
+
 ## Baselines that implement the written trading rules
 
 | Writeup | What matches | Conditions on the comparison |
