@@ -244,6 +244,10 @@ adapt((4,), "ema34-channel-break",
       "Fresh close outside the EMA34 channel in the direction of its slope",
       "Trade the first daily close above the high EMA with a rising close EMA, or below the low EMA with a falling close EMA.",
       "This chart-context lesson supplies no orders. Volume-at-price, volatility and sector comparisons are outside this channel experiment.")
+adapt((25,), "ema-pullback-vwap",
+      "Bullish EMA9/20 pullback and recovery above rolling VWAP",
+      "Use the EMA9–20 zone, a close back above EMA9, and a 20-session volume-weighted typical price. EMA50 is displayed as context.",
+      "Daily OHLCV cannot reproduce session VWAP. The long trigger and holding period are research choices.")
 for number, family in ((40, "spy-breakout"), (406, "ema-panels")):
     SPECS[number].update(family_id=family, policy_id=family + "-v3",
                          tested_label=SPECS[number]["scope"], source_strategy_implemented=True)
@@ -343,8 +347,12 @@ def variants(number: int, df: pd.DataFrame) -> list[Variant]:
         elif number == 25:
             values = {f"ema{n}":ema(close,n) for n in (9,20,50)}
             values["ema9_minus_20"] = values["ema9"]-values["ema20"]
-            entries = signed_cross(cross_above(values["ema9"], values["ema20"]),
-                                   cross_above(values["ema20"], values["ema9"]))
+            typical = (df.high + df.low + df.close) / 3
+            vwap = (typical * df.volume).rolling(20).sum() / df.volume.rolling(20).sum().replace(0, np.nan)
+            values["rolling_vwap20"] = vwap.to_numpy()
+            bias = values["ema9"] > values["ema20"]
+            pullback = (low <= values["ema9"]) & (low >= values["ema20"])
+            entries = fresh(bias & pullback & (close > values["ema9"]) & (close > vwap.to_numpy())).astype(int)
             warm = 251
         elif number == 110:
             prior_high,prior_low=df.high.shift(1).to_numpy(),df.low.shift(1).to_numpy()
