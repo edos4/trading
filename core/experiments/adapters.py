@@ -11,7 +11,7 @@ import numpy as np
 import pandas as pd
 
 from core.experiments.trade_dna import trade_dna_setup
-from indicators._math import dema, ema, wilder_atr
+from indicators._math import dema, ema, supertrend_arrays, wilder_atr
 
 VERSION = "experiments-v3"
 RESEARCH_HOLD_BARS = 20
@@ -295,6 +295,15 @@ adapt((56, 145), "z-momentum-applications",
       "Approximate column momentum with the daily change in smoothed Z. Reversion needs turning momentum between 2 and 2.5 in magnitude, exits on a close at zero or the adverse 2.5 boundary. Trend needs three closes above +1, positive momentum and positive prior completed weekly Z. Divergence compares consecutively confirmed one-neighbor swings.",
       "Daily/weekly confluence replaces the illustrated intraday periods. Column reconstruction, swing width and the 20-session time cap are research assumptions.")
 setup_exits((56, 145), "Z exits / 20-session cap")
+adapt((258,), "dema-supertrend-aligned",
+      "Supertrend flip on the aligned side of DEMA200",
+      "Choose Wilder ATR10 with 3x bands, require close on the indicated side of DEMA200, and freeze the signal candle extreme as stop.",
+      "The truncated lesson supplies no complete Supertrend or trade settings. The combined signal is an independent research definition.")
+adapt((311,), "supertrend-signal-stop",
+      "Supertrend flip with DEMA200 context and signal-candle stop",
+      "Use close DEMA200 for context and ATR10/3x Supertrend direction changes as orders. Freeze the signal candle low for longs or high for shorts.",
+      "The source leaves the script settings and signal-location price unresolved. This adaptation uses the candle extreme and a time cap.")
+setup_exits((258, 311), "signal-candle stop / timed exit")
 for number, family in ((40, "spy-breakout"), (406, "ema-panels")):
     SPECS[number].update(family_id=family, policy_id=family + "-v3",
                          tested_label=SPECS[number]["scope"], source_strategy_implemented=True)
@@ -445,8 +454,12 @@ def variants(number: int, df: pd.DataFrame) -> list[Variant]:
             warm=8
         elif number in {258,311}:
             values={"dema200":dema(close,200)}
-            entries = signed_cross(cross_above(close, values["dema200"]),
-                                   cross_above(values["dema200"], close))
+            trend, line, atr = supertrend_arrays(high, low, close, 10, 3.)
+            flip = np.r_[False, np.diff(trend) != 0]
+            entries = np.where(flip, trend, 0).astype(int)
+            if number == 258:
+                entries = np.where(entries * (close - values["dema200"]) > 0, entries, 0)
+            values.update(supertrend=line, atr10=atr, stop_loss=np.where(entries > 0, low, high))
             warm=1001
         elif number == 394:
             line=ema(close,12)-ema(close,26)
@@ -482,6 +495,9 @@ def variants(number: int, df: pd.DataFrame) -> list[Variant]:
                 value = float(series[i])
                 reading[key] = value if np.isfinite(value) else None
             return reading
+        if number in {258, 311}:
+            return [Variant("supertrend-flip", warm, entries, empty, measured,
+                            kind="trades", policy=setup_policy())]
         if number == 110:
             return [Variant("box-edge-rejection", warm, entries, empty, measured,
                             kind="trades", policy=setup_policy())]
