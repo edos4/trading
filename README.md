@@ -406,6 +406,13 @@ refresh, run:
 .venv/bin/python main.py --update-db
 ```
 
+The `*/15` Mon–Sat cron is what keeps that current. It stops polling a session
+once a pass inserts nothing new rather than when the stamp reaches the session:
+the stamp is the *median* last-bar date, so a throttled provider evening can flip
+it while hundreds of still-fetchable symbols are missing. That per-market
+progress lives in `logs/stocks_history_attempts.json` (see
+`data/update_cron.session_still_filling`).
+
 For a deeper historical gap/source audit and repair, use the maintenance command
 below; it can take substantially longer than the regular daily refresh. Set
 `--start` to the earliest source date you intend to audit. This maintenance
