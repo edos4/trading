@@ -42,6 +42,8 @@ All 22 local `writeup.md` files match the SHA-256 digests in the shipped catalog
 
 - **311** — Supertrend flip with DEMA200 context and signal-candle stop. Use close DEMA200 for context and ATR10/3x Supertrend direction changes as orders. Freeze the signal candle low for longs or high for shorts. The source leaves the script settings and signal-location price unresolved. This adaptation uses the candle extreme and a time cap.
 
+- **120 / 167** — Separate trendline bounce and structural-break trades with 2R objectives. Connect the last two strict two-neighbor pivots known before the session. Use a 0.5% zone. Bounces require K leaving 20/80 and a close back on trend. Breaks require a weakening opposite swing sequence and a closing break. Buffer the structural stop by 0.1% and calculate 2R from the fill. Daily pivot selection, band settings and buffers quantify the discretionary drawing. The repost shares the original strategy.
+
 ## Baselines that implement the written trading rules
 
 | Writeup | What matches | Conditions on the comparison |

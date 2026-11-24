@@ -511,6 +511,16 @@ def reviewed_tape():
     return tape
 
 
+def vary_ohlcv(tape):
+    rng = np.random.default_rng(24)
+    price = 500.
+    for bar in tape:
+        opening = price + rng.normal()
+        price = opening + rng.normal(0, 2)
+        bar.update(open=opening, close=price, high=max(price, opening) + rng.exponential(),
+                   low=min(opening, price) - rng.exponential(), volume=rng.lognormal(10, 1))
+
+
 @pytest.mark.parametrize("number", sorted(SPECS))
 def test_reviewed_seed_matches_every_native_signal_family(tmp_path, reviewed_tape, number):
     class ReviewedFixtureRunner:
@@ -532,14 +542,8 @@ def test_reviewed_seed_matches_every_native_signal_family(tmp_path, reviewed_tap
     if number == 115:
         from core.test_trade_dna import setup_tape
         reviewed_tape, _ = setup_tape()
-    if number in {110, 394, 400}:
-        rng = np.random.default_rng(24)
-        price = 100.
-        for bar in reviewed_tape:
-            opening = price + rng.normal()
-            price = opening + rng.normal(0, 2)
-            bar.update(open=opening, close=price, high=max(price, opening) + rng.exponential(),
-                       low=min(opening, price) - rng.exponential(), volume=rng.lognormal(10, 1))
+    if number in {110, 120, 167, 394, 400}:
+        vary_ohlcv(reviewed_tape)
     if number in {385, 433}:
         reviewed_tape[-3].update(open=100, high=101, low=1, close=100.5)
         reviewed_tape[-2].update(open=101, high=103, low=100, close=102)

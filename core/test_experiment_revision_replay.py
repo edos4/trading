@@ -16,7 +16,7 @@ from core.experiments.service import ExperimentService
 from core.experiments.store import Conflict, ExperimentStore, unpacked
 from core.pattern_edit_worker import CandidateRunner
 from core.test_experiment_imports import specification
-from core.test_experiments import reviewed_tape
+from core.test_experiments import reviewed_tape, vary_ohlcv
 
 
 def _reviewed_worker(self, files, request, cancel=None, *, evaluator):
@@ -61,6 +61,8 @@ def test_reviewed_revision_matches_native_and_spawned_pool(tmp_path, reviewed_ta
         initializer=_install_reviewed_worker, **kwargs))
     store = ExperimentStore(tmp_path)
     service = ExperimentService(store, enumerate_symbols=lambda *_: ["SPY", "AAPL"], loader=lambda *_: reviewed_tape)
+    if number == 120:
+        vary_ohlcv(reviewed_tape)
     reference = _reference(service, number)
     original = service.submit(_request(reference, reviewed_tape, "native"), background=False)
     revision = service.submit(_request(reference, reviewed_tape, "draft", revision=reference), background=False)
@@ -154,7 +156,7 @@ def test_study_workspace_upgrades_to_trades_and_keeps_old_policy(tmp_path, numbe
     old = service.store.initialize_workspace(folder, RevisionBundle.from_files({"notes.md": b"Original study"}), pins)
     current = service.open_workspace(folder)
     assert current.draft_id == current.baseline_id != old.baseline_id
-    assert service.store.revision(folder, current.draft_id).pins.execution_policy == "research-hold20-v3"
+    assert service.store.revision(folder, current.draft_id).pins.execution_policy == service.checked_source(folder)["policy_id"]
     historical = service.store.revision(folder, old.baseline_id)
     assert revision_scope(service.checked_source(folder), historical) == (policy, frozenset({-1, 1}), None)
     assert service.open_workspace(folder) == current
