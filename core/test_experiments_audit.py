@@ -329,7 +329,7 @@ def test_entry_funnel_reconciles():
     assert f["filled"] == f["open"] + f["closed"]
     assert f["queued"] == f["filled"] + f["expired"] + f["rejected"]
     assert f["ineligible"] > 0 and f["exit_signals"] > 0
-    assert "ph" in SPECS[431]["markets"]
+    assert SPECS[431]["requires_borrow"] and SPECS[431]["markets"] == ["us"]
 
 
 def test_indicator_evidence_identifies_the_firing_branch():

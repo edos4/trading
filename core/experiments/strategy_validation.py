@@ -11,7 +11,7 @@ from typing import Annotated, Literal, Sequence
 import numpy as np
 from pydantic import BaseModel, ConfigDict, Field, ValidationError
 
-from core.experiments.adapters import EVENT_POLICY, FITNESS, MEASUREMENT_POLICY, SETUP_POLICY, TRADE_DNA_POLICY, Variant
+from core.experiments.adapters import EVENT_POLICY, FITNESS, MEASUREMENT_POLICY, PYRAMID_POLICY, SETUP_POLICY, TRADE_DNA_POLICY, Variant
 from core.experiments.contracts import ExperimentRevision, RevisionId, Sha256, SourceId
 from core.experiments.python_evaluator import ALLOWED_IMPORTS
 from core.experiments.rules import RuleSpecification, VERSION as RULES_VERSION
@@ -227,11 +227,11 @@ def revision_scope(source: dict, revision: ExperimentRevision) -> tuple[str | No
     nontrading = source["number"] in FITNESS or "does not supply a trading experiment" in (source.get("blocker") or "")
     if nontrading and revision.bundle.format != "notes-only":
         blocker = "Non-trading folders accept notes only."
-    if revision.bundle.rules_json is not None and policy in {SETUP_POLICY, SPY_POLICY, RESEARCH_POLICY, EVENT_POLICY, MEASUREMENT_POLICY, TRADE_DNA_POLICY}:
+    if revision.bundle.rules_json is not None and policy in {PYRAMID_POLICY, SETUP_POLICY, SPY_POLICY, RESEARCH_POLICY, EVENT_POLICY, MEASUREMENT_POLICY, TRADE_DNA_POLICY}:
         blocker = "This reviewed replay policy requires strategy.py signal output."
     if not policy and revision.bundle.format != "notes-only":
         policy = RULES_VERSION if revision.bundle.rules_json is not None else FIXED_PYTHON_POLICY
     sides = frozenset({1}) if policy in {SPY_POLICY, EMA_POLICY} else _SHORT_LONG
-    if (legacy_proxy and source["number"] == 431) or (not legacy_proxy and pins.execution_policy and source.get("requires_borrow")):
+    if (legacy_proxy and source["number"] == 431) or (not (legacy_proxy or legacy_study or prior_research) and pins.execution_policy and source.get("requires_borrow")):
         sides = frozenset({-1})
     return policy, sides, blocker

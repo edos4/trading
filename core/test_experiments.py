@@ -511,6 +511,17 @@ def reviewed_tape():
     return tape
 
 
+def bearish_pullback_tape(tape):
+    from indicators._math import ema
+
+    for i, bar in enumerate(tape):
+        close = 100 + min(i, 1200) / 12 - min(60, max(0, i-1200))
+        bar.update(open=close+.2, low=close-.5, high=close+.5, close=close)
+    line = ema(np.array([bar["close"] for bar in tape]), 50)
+    for i in (1250, 1253, 1256):
+        tape[i]["high"] = line[i] + .1
+
+
 def vary_ohlcv(tape):
     rng = np.random.default_rng(24)
     price = 500.
@@ -544,6 +555,8 @@ def test_reviewed_seed_matches_every_native_signal_family(tmp_path, reviewed_tap
         reviewed_tape, _ = setup_tape()
     if number in {110, 120, 167, 368, 394, 400}:
         vary_ohlcv(reviewed_tape)
+    if number == 431:
+        bearish_pullback_tape(reviewed_tape)
     if number in {385, 433}:
         reviewed_tape[-3].update(open=100, high=101, low=1, close=100.5)
         reviewed_tape[-2].update(open=101, high=103, low=100, close=102)
