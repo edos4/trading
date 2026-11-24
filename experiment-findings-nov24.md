@@ -32,6 +32,10 @@ All 22 local `writeup.md` files match the SHA-256 digests in the shipped catalog
 
 - **110 exits** now use the confirmed rejection extreme for risk and the frozen box midpoint for the objective. Replay rejects next-open gaps outside the setup and handles stop/target collisions conservatively.
 
+- **048** — Bullish gap midpoint retest with recent-high objective. Freeze the newest bullish outer-wick gap and trailing 20-bar high at formation. Require a later midpoint touch and close above it. Use the first candle low as the stop. Daily close confirmation selects the midpoint alternative. The other illustrated stop, intraday rejection and discretionary sweep/trend grading are outside this adaptation.
+
+- **184** — Directional gap midpoint revisit and recovery. Track the most recent outer-wick gap, enter after a later midpoint touch and directed close, and invalidate at the far gap edge. This independently specified entry, invalidation and expiry make the retracement concept testable. Candle gaps cannot verify resting orders.
+
 ## Baselines that implement the written trading rules
 
 | Writeup | What matches | Conditions on the comparison |

@@ -287,11 +287,13 @@ def test_research_books_cover_every_former_event_study():
 
 
 def test_research_hold_realizes_pnl_and_ph_skips_shorts():
+    from core.test_experiments_audit import timed_gap_replay
+
     rows = bars(45, flat=True)
     rows[10].update(open=101, high=102, low=100.6, close=101.2)
     rows[8].update(open=99.0, high=99.5, low=98.9, close=99.2)
     req = request(start_date=rows[0]["date"], end_date=rows[-1]["date"], txn_cost_pct=0, slippage_pct=0)
-    result = replay(48, "AAPL", frame(rows), req)
+    result = timed_gap_replay("AAPL", frame(rows), req)
     assert result["trades"] and result["trades"][0]["action"] == "BUY"
     trade = result["trades"][0]
     assert trade["exit_reason"] == "hold-20"
@@ -303,13 +305,13 @@ def test_research_hold_realizes_pnl_and_ph_skips_shorts():
     short_rows = bars(45, flat=True)
     short_rows[10].update(open=98, high=98.5, low=97, close=97.5)
     short_req = request(short_policy="assume-borrow", borrow_rate=0, start_date=short_rows[0]["date"], end_date=short_rows[-1]["date"], txn_cost_pct=0, slippage_pct=0)
-    short = replay(48, "AAPL", frame(short_rows), short_req)
+    short = timed_gap_replay("AAPL", frame(short_rows), short_req)
     assert short["trades"] and short["trades"][0]["action"] == "SELL"
     sold = short["trades"][0]
     assert sold["exit_reason"] == "hold-20"
     assert sold["pnl"] == pytest.approx((sold["entry_price"] - sold["exit_price"]) * sold["qty"])
 
-    ph = replay(48, "BDO.PS", frame(short_rows), request(
+    ph = timed_gap_replay("BDO.PS", frame(short_rows), request(
         market="ph", start_date=short_rows[0]["date"], end_date=short_rows[-1]["date"],
         position_notional=100000, txn_cost_pct=0, slippage_pct=0))
     assert not any(row["action"] == "SELL" for row in ph["trades"])

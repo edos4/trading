@@ -10,14 +10,17 @@ from core.experiments.history import normalize_bars
 
 def timed_gap_replay(symbol, df, req):
     """Exercise the trusted timed policy used by historical research revisions."""
-    from dataclasses import replace
     from unittest.mock import patch
 
-    from core.experiments.adapters import research_policy, variants
+    import numpy as np
+    from core.experiments.adapters import book
     from core.experiments.replay import replay
 
     def panels(number, frame):
-        return [replace(v, kind="trades", policy=research_policy()) for v in variants(48, frame)]
+        high, low = frame.high.to_numpy(), frame.low.to_numpy()
+        entries = np.zeros(len(frame), dtype=int)
+        entries[2:] = np.where(low[2:] > high[:-2], 1, np.where(high[2:] < low[:-2], -1, 0))
+        return [book("fvg-geometry", 2, entries, lambda i: {})]
 
     with patch("core.experiments.replay.variants", panels):
         return replay(48, symbol, df, req)

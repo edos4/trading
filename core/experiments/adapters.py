@@ -279,6 +279,16 @@ def setup_exits(numbers: tuple[int, ...], description: str) -> None:
                                "a bar touching both levels takes the stop first.", *spec["assumptions"][1:]]
 
 
+adapt((48,), "bull-gap-midpoint-target",
+      "Bullish gap midpoint retest with recent-high objective",
+      "Freeze the newest bullish outer-wick gap and trailing 20-bar high at formation. Require a later midpoint touch and close above it. Use the first candle low as the stop.",
+      "Daily close confirmation selects the midpoint alternative. The other illustrated stop, intraday rejection and discretionary sweep/trend grading are outside this adaptation.")
+adapt((184,), "gap-midpoint-recovery",
+      "Directional gap midpoint revisit and recovery",
+      "Track the most recent outer-wick gap, enter after a later midpoint touch and directed close, and invalidate at the far gap edge.",
+      "This independently specified entry, invalidation and expiry make the retracement concept testable. Candle gaps cannot verify resting orders.")
+setup_exits((48,), "first-candle stop / recent-high target")
+setup_exits((184,), "far-edge stop / timed exit")
 setup_exits((110,), "edge stop / midpoint target")
 for number, family in ((40, "spy-breakout"), (406, "ema-panels")):
     SPECS[number].update(family_id=family, policy_id=family + "-v3",
@@ -520,18 +530,32 @@ def variants(number: int, df: pd.DataFrame) -> list[Variant]:
         return out
     if number in {48, 184}:
         entries = np.zeros(len(df), dtype=int)
-        entries[2:] = np.where(low[2:] > high[:-2], 1,
-                              np.where(high[2:] < low[:-2], -1, 0))
-        def evidence(i):
-            if entries[i] > 0:
-                lower, upper = high[i - 2], low[i]
-            elif entries[i] < 0:
-                lower, upper = high[i], low[i - 2]
-            else:
-                return {"formed_on_third_bar": False}
-            return {"gap_low": float(lower), "gap_high": float(upper),
-                    "midpoint": float((lower + upper) / 2), "formed_on_third_bar": True}
-        return [book("fvg-geometry", 2, entries, evidence)]
+        readings = [{} for _ in range(len(df))]
+        active = None
+        for i in range(2, len(df)):
+            if active is not None:
+                side, lower, upper, stop, objective = active
+                midpoint = (lower + upper) / 2
+                failed = low[i] <= stop if side > 0 else high[i] >= stop
+                touched = low[i] <= midpoint <= high[i]
+                held = close[i] > midpoint if side > 0 else close[i] < midpoint
+                if failed:
+                    active = None
+                elif touched and held:
+                    if objective is None or (objective - close[i]) * side > 0:
+                        entries[i] = side
+                        readings[i] = {"gap_low": float(lower), "gap_high": float(upper),
+                                       "midpoint": float(midpoint), "stop_loss": float(stop),
+                                       "take_profit": float(objective) if objective is not None else None}
+                    active = None
+            if low[i] > high[i-2]:
+                target = max(high[max(0, i-19):i+1]) if number == 48 else None
+                stop = low[i-2] if number == 48 else high[i-2]
+                active = (1, high[i-2], low[i], stop, target)
+            elif number == 184 and high[i] < low[i-2]:
+                active = (-1, high[i], low[i-2], low[i-2], None)
+        return [Variant("gap-midpoint-retest", 2, entries, empty, readings.__getitem__,
+                        kind="trades", policy=setup_policy())]
     if number in {56, 145}:
         mean = df.close.rolling(50).mean()
         dev = df.close.rolling(50).std(ddof=1).replace(0, np.nan)
