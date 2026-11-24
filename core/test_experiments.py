@@ -746,3 +746,23 @@ def test_414_requires_a_later_hold_and_consumes_the_cross():
     assert list(signal.entry.nonzero()[0]) == [114]
     sample.iloc[112, sample.columns.get_loc("low")] = 97.
     assert not variants(414, sample)[0].entry.any()
+
+
+@pytest.mark.parametrize("side", [1, -1])
+def test_setup_levels_use_the_fill_for_2r_and_take_stop_on_ambiguous_bar(side):
+    from core.experiments.adapters import Variant, setup_policy
+
+    rows = bars(35, flat=True)
+    rows[22].update(open=100., close=100., high=104., low=96.)
+    entries = np.zeros(len(rows), dtype=int)
+    entries[21] = side
+    stop = 100. - side
+    panel = Variant("setup", 1, entries, np.zeros(len(rows), dtype=bool),
+                    lambda i: {"stop_loss": stop, "target_r": 2.},
+                    kind="trades", policy=setup_policy())
+    with patch("core.experiments.replay.variants", return_value=[panel]):
+        results = replay(120, "X", frame(rows), request(start_date=rows[0]["date"],
+                         end_date=rows[-1]["date"], short_policy="assume-borrow", slippage_pct=.001, participation=.5))
+    trade, = results["trades"]
+    assert trade["take_profit"] == pytest.approx(trade["entry_price"] + 2 * (trade["entry_price"] - stop))
+    assert trade["exit_date"] == trade["entry_date"] and trade["exit_reason"] == "setup-stop"

@@ -166,3 +166,33 @@ def test_study_workspace_upgrades_to_trades_and_keeps_old_policy(tmp_path, numbe
     historical = service.store.revision(folder, old.baseline_id)
     assert revision_scope(service.checked_source(folder), historical) == (policy, frozenset({-1, 1}), None)
     assert service.open_workspace(folder) == current
+
+
+def test_v5_two_sided_431_remains_runnable_in_ph_after_upgrade(tmp_path, monkeypatch, reviewed_tape):
+    from core.experiments.contracts import SourcePins
+
+    monkeypatch.setattr(CandidateRunner, "run", _reviewed_worker)
+    monkeypatch.setattr(CandidateRunner, "available", lambda self: None)
+    service = ExperimentService(ExperimentStore(tmp_path))
+    folder = next(s["id"] for s in service.catalog() if s["number"] == 431)
+    source = service.checked_source(folder)
+    pins = SourcePins(writeup_sha256=source["writeup_sha256"], plan_sha256=source["plan_sha256"],
+                      adapter_version="experiments-v5", family_id="ema50-200-cross",
+                      execution_policy="research-hold20-v3")
+    strategy = b"""# Reviewed signal seed test fixture.
+def strategy(bars):
+    n = len(bars)
+    return [dict(name="saved", warmup=1, entry=[1]*n, exit=[False]*n, evidence=[{} for _ in bars])]
+"""
+    old = service.store.initialize_workspace(folder, RevisionBundle.from_files(
+        {"strategy.py": strategy, "notes.md": b"Saved v5 seed"}), pins)
+    revision = service.store.revision(folder, old.baseline_id)
+    ref = RevisionReference(source_id=folder, revision_id=revision.revision_id, bundle_hash=revision.bundle_hash)
+    current = service.open_workspace(folder)
+    assert current.baseline_id != old.baseline_id
+    req = _request(ref, reviewed_tape, "old-ph", market="ph", short_policy="exclude", symbols=["BDO"])
+    frozen = service._freeze_revision(source, ref, req)
+    assert frozen["revision"]["files"]["strategy.py"] == strategy.decode()
+    assert frozen["revision"]["allowed_sides"] == [-1, 1]
+    assert frozen["adapter_version"] == "experiments-v5" and not frozen["requires_borrow"]
+    assert frozen["family_id"] == pins.family_id
