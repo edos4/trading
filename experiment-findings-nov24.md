@@ -18,6 +18,8 @@ All 22 local `writeup.md` files match the SHA-256 digests in the shipped catalog
 
 - **004** — Fresh close outside the EMA34 channel in the direction of its slope. Trade the first daily close above the high EMA with a rising close EMA, or below the low EMA with a falling close EMA. This chart-context lesson supplies no orders. Volume-at-price, volatility and sector comparisons are outside this channel experiment.
 
+- **025** — Bullish EMA9/20 pullback and recovery above rolling VWAP. Use the EMA9–20 zone, a close back above EMA9, and a 20-session volume-weighted typical price. EMA50 is displayed as context. Daily OHLCV cannot reproduce session VWAP. The long trigger and holding period are research choices.
+
 ## Baselines that implement the written trading rules
 
 | Writeup | What matches | Conditions on the comparison |
