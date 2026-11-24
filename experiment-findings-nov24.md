@@ -12,6 +12,8 @@ All 22 local `writeup.md` files match the SHA-256 digests in the shipped catalog
 
 - Added a **Runnable · implements source rules** catalog filter for reviewed built-in baselines. It applies market and borrow eligibility and excludes edited revisions with unverified fidelity. The original Runnable filter still shows all eligible experiments.
 
+- Corrected the audited family count to 14. Five pairs share a signal and holding policy across 19 folders.
+
 ## Baselines that implement the written trading rules
 
 | Writeup | What matches | Conditions on the comparison |
@@ -27,7 +29,7 @@ All 22 local `writeup.md` files match the SHA-256 digests in the shipped catalog
 
 ## The 19 research-trade baselines
 
-Every row below uses fixed notional, enters at the next eligible open, and schedules an exit after 20 exchange sessions. The timed exit is an experiment assumption in all 19. Where the writeup supplies a target or an invalidation, the scheduled exit changes what the reported P&L measures. The 19 folders share 15 signal families. Linked pairs below execute the same signal and holding policy. [Family registry and signal calculations](core/experiments/adapters.py) · [Order replay and exit scheduling](core/experiments/replay.py)
+Every row below uses fixed notional, enters at the next eligible open, and schedules an exit after 20 exchange sessions. The timed exit is an experiment assumption in all 19. Where the writeup supplies a target or an invalidation, the scheduled exit changes what the reported P&L measures. The 19 folders share 14 signal families. Linked pairs below execute the same signal and holding policy. [Family registry and signal calculations](core/experiments/adapters.py) · [Order replay and exit scheduling](core/experiments/replay.py)
 
 | Writeup | Entry the baseline actually trades | Material difference from the writeup |
 | --- | --- | --- |
