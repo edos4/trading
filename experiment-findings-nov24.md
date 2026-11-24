@@ -22,6 +22,8 @@ All 22 local `writeup.md` files match the SHA-256 digests in the shipped catalog
 
 - **353** — Bullish pullback within established EMA20/50/100 alignment. Require alignment on consecutive closes, a low in the EMA20–50 zone and a green close above EMA20. Distinct pullbacks can trigger within one trend. The zone and confirmation quantify discretionary examples. Exits and sizing are experiment assumptions.
 
+- **385 / 433** — Confirmed wick rejection at a five-session extreme. Require a dominant wick at least twice the body at a prior five-session extreme, then a next-bar close beyond the rejection candle in the indicated direction. The lessons teach descriptive wick readings. The ratios, context window, confirmation and exits are research choices.
+
 ## Baselines that implement the written trading rules
 
 | Writeup | What matches | Conditions on the comparison |
