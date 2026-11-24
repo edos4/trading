@@ -11,6 +11,7 @@ import numpy as np
 import pandas as pd
 
 from core.experiments.trade_dna import trade_dna_setup
+from core.experiments.trendlines import trendline_setups
 from indicators._math import dema, ema, supertrend_arrays, wilder_atr
 
 VERSION = "experiments-v3"
@@ -304,6 +305,11 @@ adapt((311,), "supertrend-signal-stop",
       "Use close DEMA200 for context and ATR10/3x Supertrend direction changes as orders. Freeze the signal candle low for longs or high for shorts.",
       "The source leaves the script settings and signal-location price unresolved. This adaptation uses the candle extreme and a time cap.")
 setup_exits((258, 311), "signal-candle stop / timed exit")
+adapt((120, 167), "trendline-bounce-break",
+      "Separate trendline bounce and structural-break trades with 2R objectives",
+      "Connect the last two strict two-neighbor pivots known before the session. Use a 0.5% zone. Bounces require K leaving 20/80 and a close back on trend. Breaks require a weakening opposite swing sequence and a closing break. Buffer the structural stop by 0.1% and calculate 2R from the fill.",
+      "Daily pivot selection, band settings and buffers quantify the discretionary drawing. The repost shares the original strategy.")
+setup_exits((120, 167), "structural stop / 2R target")
 for number, family in ((40, "spy-breakout"), (406, "ema-panels")):
     SPECS[number].update(family_id=family, policy_id=family + "-v3",
                          tested_label=SPECS[number]["scope"], source_strategy_implemented=True)
@@ -449,9 +455,9 @@ def variants(number: int, df: pd.DataFrame) -> list[Variant]:
             lowest,highest=df.low.rolling(5).min(),df.high.rolling(5).max()
             k=(100*(df.close-lowest)/(highest-lowest).replace(0,np.nan)).rolling(3).mean()
             values={"k":k.to_numpy(),"d":k.rolling(3).mean().to_numpy()}
-            entries = signed_cross(cross_above(values["k"], values["d"]),
-                                   cross_above(values["d"], values["k"]))
-            warm=8
+            bounce, touches, breakout, breaks = trendline_setups(df, values["k"])
+            return [Variant("trendline-bounce", 8, bounce, empty, touches.__getitem__, kind="trades", policy=setup_policy()),
+                    Variant("trendline-break", 8, breakout, empty, breaks.__getitem__, kind="trades", policy=setup_policy())]
         elif number in {258,311}:
             values={"dema200":dema(close,200)}
             trend, line, atr = supertrend_arrays(high, low, close, 10, 3.)
