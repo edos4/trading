@@ -36,6 +36,8 @@ All 22 local `writeup.md` files match the SHA-256 digests in the shipped catalog
 
 - **184** — Directional gap midpoint revisit and recovery. Track the most recent outer-wick gap, enter after a later midpoint touch and directed close, and invalidate at the far gap edge. This independently specified entry, invalidation and expiry make the retracement concept testable. Candle gaps cannot verify resting orders.
 
+- **056 / 145** — Separate confirmed Z reversion, persistent trend and pivot-divergence books. Approximate column momentum with the daily change in smoothed Z. Reversion needs turning momentum between 2 and 2.5 in magnitude, exits on a close at zero or the adverse 2.5 boundary. Trend needs three closes above +1, positive momentum and positive prior completed weekly Z. Divergence compares consecutively confirmed one-neighbor swings. Daily/weekly confluence replaces the illustrated intraday periods. Column reconstruction, swing width and the 20-session time cap are research assumptions.
+
 ## Baselines that implement the written trading rules
 
 | Writeup | What matches | Conditions on the comparison |

@@ -290,6 +290,11 @@ adapt((184,), "gap-midpoint-recovery",
 setup_exits((48,), "first-candle stop / recent-high target")
 setup_exits((184,), "far-edge stop / timed exit")
 setup_exits((110,), "edge stop / midpoint target")
+adapt((56, 145), "z-momentum-applications",
+      "Separate confirmed Z reversion, persistent trend and pivot-divergence books",
+      "Approximate column momentum with the daily change in smoothed Z. Reversion needs turning momentum between 2 and 2.5 in magnitude, exits on a close at zero or the adverse 2.5 boundary. Trend needs three closes above +1, positive momentum and positive prior completed weekly Z. Divergence compares consecutively confirmed one-neighbor swings.",
+      "Daily/weekly confluence replaces the illustrated intraday periods. Column reconstruction, swing width and the 20-session time cap are research assumptions.")
+setup_exits((56, 145), "Z exits / 20-session cap")
 for number, family in ((40, "spy-breakout"), (406, "ema-panels")):
     SPECS[number].update(family_id=family, policy_id=family + "-v3",
                          tested_label=SPECS[number]["scope"], source_strategy_implemented=True)
@@ -560,14 +565,38 @@ def variants(number: int, df: pd.DataFrame) -> list[Variant]:
         mean = df.close.rolling(50).mean()
         dev = df.close.rolling(50).std(ddof=1).replace(0, np.nan)
         z = ((df.close - mean) / dev).ewm(span=3, adjust=False).mean().where(dev.notna()).to_numpy()
-        extreme = np.where(fresh(z < -2), 1, np.where(fresh(z > 2), -1, 0))
-        trend = np.where(fresh(z > 1), 1, 0)
+        momentum = np.r_[np.nan, np.diff(z)]
+        oversold = (z < -2) & (z > -2.5) & (momentum > 0)
+        overbought = (z > 2) & (z < 2.5) & (momentum < 0)
+        weeks = pd.to_datetime(df.date).dt.to_period("W-FRI")
+        weekly = df.close.groupby(weeks).last()
+        weekly_z = ((weekly - weekly.rolling(50).mean()) / weekly.rolling(50).std().replace(0, np.nan)).ewm(span=3, adjust=False).mean()
+        prior_week = weeks.map(weekly_z.shift()).to_numpy(dtype=float)
+        sustained = (pd.Series(z > 1).rolling(3).sum().to_numpy() == 3)
+        trend = fresh(sustained & (momentum > 0) & (prior_week > 0))
+        divergence = np.zeros(len(df), dtype=int)
+        last_low = last_high = None
+        for i in range(2, len(df)):
+            pivot = i - 1
+            if low[pivot] < min(low[i-2], low[i]):
+                if last_low is not None and low[pivot] < low[last_low] and z[pivot] > z[last_low] and momentum[i] > 0:
+                    divergence[i] = 1
+                last_low = pivot
+            if high[pivot] > max(high[i-2], high[i]):
+                if last_high is not None and high[pivot] > high[last_high] and z[pivot] < z[last_high] and momentum[i] < 0:
+                    divergence[i] = -1
+                last_high = pivot
         def z_evidence(i, branch):
-            value = float(z[i])
-            return {"z": value if np.isfinite(value) else None, "branch": branch,
-                    "prior_z": float(z[i-1]) if i and np.isfinite(z[i-1]) else None, "calibrated_probability": False}
-        return [book(name, 55, side, lambda i, branch=name: z_evidence(i, branch))
-                for name, side in (("z-extremes", extreme), ("z-trend-context", trend))]
+            def reading(series):
+                return float(series[i]) if np.isfinite(series[i]) else None
+            return {"z": reading(z), "momentum": reading(momentum), "prior_week_z": reading(prior_week),
+                    "branch": branch, "calibrated_probability": False}
+        branches = (("z-reversion-long", fresh(oversold).astype(int), (z <= -2.5) | (z >= 0)),
+                    ("z-reversion-short", -fresh(overbought).astype(int), (z >= 2.5) | (z <= 0)),
+                    ("z-trend", trend.astype(int), z <= 1),
+                    ("z-divergence", divergence, empty))
+        return [Variant(name, 55, side, exits, lambda i, branch=name: z_evidence(i, branch),
+                        kind="trades", policy=setup_policy()) for name, side, exits in branches]
     if number == 353:
         a, b, c = (ema(close, n) for n in (20, 50, 100))
         aligned = (a > b) & (b > c)
