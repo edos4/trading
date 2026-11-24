@@ -221,6 +221,15 @@ for numbers, family, trigger in RESEARCH_FAMILIES:
         spec["scope"] = spec["tested_label"]
         spec["assumptions"] = [RESEARCH_NOTE]
         spec["limitations"] = [SOURCE_GAPS[number], "The entry trigger and timed exit are daily research assumptions."]
+# Preserve the published v5 definitions for pinned strategy revisions.
+V5_RESEARCH = {number: dict(SPECS[number]) for number in HISTORICAL_STUDIES}
+retest_label = "Bullish EMA9/21 cross, later EMA-zone retest and bullish close above EMA9"
+SPECS[414].update(adapter_version="experiments-v6", family_id="ema9-21-retest",
+                  measurement_id="ema9-21-retest", scope=retest_label,
+                  tested_label=f"{retest_label} · 20-session research trade",
+                  parameters={**SPECS[414]["parameters"], "trigger": retest_label},
+                  assumptions=[RESEARCH_NOTE, "Arm at the completed bullish cross. On a later session require the low inside the current EMA21–EMA9 region and a green close above EMA9. Cancel on a low below EMA21 or loss of alignment. One entry per cross."],
+                  limitations=["The daily hold test, expiry by invalidation, fixed size and timed exit are research choices."])
 for number, family in ((40, "spy-breakout"), (406, "ema-panels")):
     SPECS[number].update(family_id=family, policy_id=family + "-v3",
                          tested_label=SPECS[number]["scope"], source_strategy_implemented=True)
@@ -355,10 +364,26 @@ def variants(number: int, df: pd.DataFrame) -> list[Variant]:
                 reading[key] = value if np.isfinite(value) else None
             return reading
         return [book("component-measurements", warm, entries, measured)]
-    if number in {414,431}:
-        fast,slow=(9,21) if number==414 else (50,200)
+    if number == 414:
+        fast, slow = ema(close, 9), ema(close, 21)
+        cross = cross_above(fast, slow)
+        entries = np.zeros(len(df), dtype=int)
+        armed = False
+        for i in range(1, len(df)):
+            if cross[i]:
+                armed = True
+            elif fast[i] <= slow[i] or low[i] < slow[i]:
+                armed = False
+            elif armed and low[i] <= fast[i] < close[i] and close[i] > df.open.iat[i]:
+                entries[i] = 1
+                armed = False
+        return [book("cross-retest-hold", 106, entries,
+                     lambda i: {"ema9": float(fast[i]), "ema21": float(slow[i]),
+                                "cross_up": bool(cross[i]), "retest_held": bool(entries[i])})]
+    if number == 431:
+        fast,slow=50,200
         a,b=ema(close,fast),ema(close,slow)
-        entries=cross_above(a,b).astype(int) if number==414 else signed_cross(cross_above(a,b), cross_above(b,a))
+        entries=signed_cross(cross_above(a,b), cross_above(b,a))
         return [book("arming-cross-only", 5*slow+1, entries,
                      lambda i: {f"ema{fast}": float(a[i]), f"ema{slow}": float(b[i]),
                                 "source_calls_this_an_entry": False, "research_entry": True})]

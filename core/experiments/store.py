@@ -233,7 +233,7 @@ class ExperimentStore:
                     WHERE source_id=? AND revision_id=? AND name IN ('Source seed', 'Reviewed source rules')""",
                                    (source_id, previous_id)).fetchone()
                 previous = self._revision(con, source_id, previous_id)
-                if seed and previous.parent_id is None and previous.pins.adapter_version in {"experiments-v3", "experiments-v4"}:
+                if seed and previous.parent_id is None and previous.pins.adapter_version != pins.adapter_version and previous.pins.adapter_version in {"experiments-v3", "experiments-v4", "experiments-v5"}:
                     con.execute("""UPDATE experiment_workspaces SET
                         draft_id=CASE WHEN draft_id=? THEN ? ELSE draft_id END,
                         baseline_id=CASE WHEN baseline_id=? THEN ? ELSE baseline_id END WHERE source_id=?""",

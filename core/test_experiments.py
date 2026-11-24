@@ -696,3 +696,16 @@ def test_worker_loads_and_replays_one_symbol(monkeypatch):
                        "sources": [{"id": "candle", "number": 115, "symbols": None}]})
     assert out["error_type"] is None and out["rows"]
     assert out["results"][0]["result"]["symbol"] == "SPY"
+
+
+def test_414_requires_a_later_hold_and_consumes_the_cross():
+    sample = frame(bars(118, flat=True))
+    sample.loc[:, ["open", "high", "low", "close"]] = [100., 101., 99., 100.]
+    for i in range(110, 118):
+        sample.iloc[i, sample.columns.get_indexer(["open", "high", "low", "close"])] = [108., 111., 107., 110.]
+    sample.iloc[114, sample.columns.get_loc("low")] = 105.
+    signal, = variants(414, sample)
+    assert signal.evidence(110)["cross_up"]
+    assert list(signal.entry.nonzero()[0]) == [114]
+    sample.iloc[112, sample.columns.get_loc("low")] = 97.
+    assert not variants(414, sample)[0].entry.any()
