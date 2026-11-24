@@ -310,6 +310,10 @@ adapt((120, 167), "trendline-bounce-break",
       "Connect the last two strict two-neighbor pivots known before the session. Use a 0.5% zone. Bounces require K leaving 20/80 and a close back on trend. Breaks require a weakening opposite swing sequence and a closing break. Buffer the structural stop by 0.1% and calculate 2R from the fill.",
       "Daily pivot selection, band settings and buffers quantify the discretionary drawing. The repost shares the original strategy.")
 setup_exits((120, 167), "structural stop / 2R target")
+adapt((368,), "ranked-tool-studies",
+      "Separate SMA cross, Donchian break and volume-confirmed Donchian books",
+      "Compare the same 20-session exit, costs and sizing for three predeclared triggers. The volume variant requires breakout-bar volume above the prior 20-session mean.",
+      "The three books study concrete examples. They cannot validate the eight subjective grades or reproduce a source trading system.")
 for number, family in ((40, "spy-breakout"), (406, "ema-panels")):
     SPECS[number].update(family_id=family, policy_id=family + "-v3",
                          tested_label=SPECS[number]["scope"], source_strategy_implemented=True)
@@ -631,7 +635,12 @@ def variants(number: int, df: pd.DataFrame) -> list[Variant]:
         upper = df.high.rolling(20).max().shift(1).to_numpy()
         lower = df.low.rolling(20).min().shift(1).to_numpy()
         entries = np.where(fresh(close > upper), 1, np.where(fresh(close < lower), -1, 0))
-        return [book("average-cross-context", 201,
+        volume_mean = df.volume.shift().rolling(20).mean().to_numpy()
+        volume_confirmed = np.where(df.volume.to_numpy() > volume_mean, entries, 0)
+        return [book("volume-confirmed-donchian", 21, volume_confirmed,
+                     lambda i: {"prior_20_high": float(upper[i]), "prior_20_low": float(lower[i]),
+                                "prior_volume_mean": float(volume_mean[i])}),
+                book("average-cross-context", 201,
                      np.where(cross_above(a, b), 1, np.where(cross_above(b, a), -1, 0)),
                      lambda i: {"sma50": float(a[i]), "sma200": float(b[i])}),
                 book("prior-20-donchian", 21, entries,
