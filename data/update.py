@@ -9,6 +9,13 @@ symbols are fetched, no cap. `--update-db-fetch-limit N` can cap it;
 
 Idempotent: the primary key (symbol, ts) makes re-runs no-ops.
 
+Every fetching pass also updates `logs/stocks_history_attempts.json` (per
+market: the session, how many retry passes it took, and how many bars the last
+pass inserted). `data/update_cron.is_due()` reads it, so a pass that inserted
+nothing is what ends an evening's polling — not the median stamp reaching the
+session, which can happen while a throttled provider still owes us hundreds of
+fetchable symbols.
+
 Cron (vixie cron ignores CRON_TZ; poll + NY gate — see data/update_cron.py):
     TZ=America/New_York
     */15 * * * 1-6  flock -n -E 0 logs/update-db.lock sh -c \
@@ -88,7 +95,9 @@ def _fetch_symbol(conn, symbol: str, market: str, *, fill_all: bool = False) -> 
     return result['inserted_sessions']
 
 
-def _fetch_fallback(conn, symbols, *, fetch_limit: int | None) -> tuple[int, int]:
+def _fetch_fallback(
+    conn, symbols, *, fetch_limit: int | None
+) -> tuple[int, int, dict[str, int]]:
     stale = []
     targets = {market: _target_ts(market) for market in ("us", "ph")}
     for s in symbols:
@@ -101,12 +110,13 @@ def _fetch_fallback(conn, symbols, *, fetch_limit: int | None) -> tuple[int, int
     to_fetch = stale if fetch_limit is None else stale[:fetch_limit]
 
     if not to_fetch:
-        return 0, 0
+        return 0, 0, {}
 
     cap_note = f" (capped to {len(to_fetch)})" if fetch_limit else ""
     log.info(f"update | fetch fallback: {len(to_fetch)} stale symbol(s){cap_note} "
              f"(per-market last close, workers={_FETCH_WORKERS})")
     fetched, new_bars = 0, 0
+    inserted_by_market: dict[str, int] = {}
 
     def _one(sym: dict) -> int:
         own = db.get_conn()
@@ -123,18 +133,21 @@ def _fetch_fallback(conn, symbols, *, fetch_limit: int | None) -> tuple[int, int
 
     workers = max(1, min(_FETCH_WORKERS, len(to_fetch)))
     with ThreadPoolExecutor(max_workers=workers) as pool:
-        futs = {pool.submit(_one, sym): sym["symbol"] for sym in to_fetch}
+        futs = {pool.submit(_one, sym): sym for sym in to_fetch}
         for fut in tqdm(as_completed(futs), total=len(futs), desc="Fetch fallback", unit="symbol"):
+            sym = futs[fut]
             try:
                 n = fut.result()
             except Exception as exc:
-                log.warning(f"update | fetch failed for {futs[fut]}: {exc}")
+                log.warning(f"update | fetch failed for {sym['symbol']}: {exc}")
                 n = 0
             if n:
                 fetched += 1
                 new_bars += n
+                market = (sym.get("market") or "us").lower()
+                inserted_by_market[market] = inserted_by_market.get(market, 0) + n
     conn.commit()
-    return fetched, new_bars
+    return fetched, new_bars, inserted_by_market
 
 
 def run_update(
@@ -154,24 +167,47 @@ def run_update(
             return
 
         n_fetch = fetch_bars = 0
+        inserted_by_market: dict[str, int] = {}
         if fetch:
-            n_fetch, fetch_bars = _fetch_fallback(conn, symbols, fetch_limit=fetch_limit)
+            n_fetch, fetch_bars, inserted_by_market = _fetch_fallback(
+                conn, symbols, fetch_limit=fetch_limit
+            )
 
         log.info(
             f"update | fetch: {n_fetch} symbol(s), {fetch_bars} new bar(s)"
         )
         try:
-            from data.history_stamp import write_stamp
+            from data.history_stamp import record_attempt, write_stamp
 
-            median_us = db.median_last_bar_date(conn, market="us")
-            median_ph = db.median_last_bar_date(conn, market="ph")
-            if median_us is not None:
-                write_stamp(median_us, market="us")
-                log.info(f"update | wrote US last-update stamp {median_us}")
-            if median_ph is not None:
-                write_stamp(median_ph, market="ph")
-                log.info(f"update | wrote PH last-update stamp {median_ph}")
-            if median_us is None and median_ph is None:
+            last = {
+                market: _last_trading_date(market=market)
+                for market in ("us", "ph")
+            }
+            medians = {
+                "us": db.median_last_bar_date(conn, market="us"),
+                "ph": db.median_last_bar_date(conn, market="ph"),
+            }
+            for market, median in medians.items():
+                if median is None:
+                    continue
+                write_stamp(median, market=market)
+                log.info(f"update | wrote {market.upper()} last-update stamp {median}")
+                if not fetch or fetch_limit:
+                    # A no-fetch or capped pass says nothing about provider
+                    # progress, so it must not spend the retry budget the cron
+                    # polls against (that would cancel the evening's retries).
+                    continue
+                state = record_attempt(
+                    last[market],
+                    inserted_by_market.get(market, 0),
+                    covered=median >= last[market],
+                    market=market,
+                )
+                log.info(
+                    f"update | {market} session {state.session}: retry pass "
+                    f"{state.passes}, {state.inserted} bar(s) inserted"
+                )
+            if medians["us"] is None and medians["ph"] is None:
                 median = db.median_last_bar_date(conn)
                 if median is not None:
                     write_stamp(median)

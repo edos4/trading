@@ -7,9 +7,11 @@ from zoneinfo import ZoneInfo
 from data.update_cron import (
     MARKER_BEGIN,
     MARKER_END,
+    MAX_SESSION_RETRY_PASSES,
     is_due,
     managed_block,
     merge_crontab,
+    session_still_filling,
 )
 
 _NY = ZoneInfo("America/New_York")
@@ -115,3 +117,61 @@ def test_is_due_on_manila_saturday_ingests_friday_us_session():
     assert is_due(now=datetime(2026, 11, 21, 21, 0, tzinfo=manila), stamp=date(2026, 11, 19)) is False
     # Manila Sunday is the NY weekend throughout.
     assert is_due(now=datetime(2026, 11, 22, 5, 30, tzinfo=manila), stamp=date(2026, 11, 19)) is False
+
+
+def _ledger(tmp_path, monkeypatch):
+    import data.history_stamp as history_stamp
+
+    monkeypatch.setattr(history_stamp, "attempts_path", lambda: tmp_path / "attempts.json")
+    return history_stamp
+
+
+def test_session_still_filling_needs_progress_and_budget(tmp_path):
+    import data.history_stamp as history_stamp
+
+    path = tmp_path / "attempts.json"
+    session = date(2026, 11, 23)
+    assert session_still_filling(session, "us", path=path) is False  # no ledger yet
+    history_stamp.record_attempt(session, 0, covered=True, market="us", path=path)
+    assert session_still_filling(session, "us", path=path) is False  # inserted nothing
+    history_stamp.record_attempt(session, 1870, covered=True, market="us", path=path)
+    assert session_still_filling(session, "us", path=path) is True
+    for _ in range(MAX_SESSION_RETRY_PASSES):
+        history_stamp.record_attempt(session, 7, covered=True, market="us", path=path)
+    assert session_still_filling(session, "us", path=path) is False  # budget spent
+    # Another market's progress never keeps US polling alive.
+    history_stamp.record_attempt(session, 9, covered=True, market="ph", path=path)
+    assert session_still_filling(session, "us", path=path) is False
+
+
+def test_is_due_keeps_polling_while_the_session_still_fills(tmp_path, monkeypatch):
+    """A throttled evening flips the median stamp to the session while hundreds of
+    fetchable symbols are still missing: polling must continue until a pass
+    inserts nothing, instead of waiting for the next session's window."""
+    history_stamp = _ledger(tmp_path, monkeypatch)
+    session = date(2026, 11, 23)
+    # Before the retry ledger exists, a current stamp still means "done".
+    assert is_due(now=_et(2026, 11, 23, 22, 0), stamp=session) is False
+    history_stamp.record_attempt(session, 1870, covered=True, market="us")
+    assert is_due(now=_et(2026, 11, 23, 22, 0), stamp=session) is True
+    history_stamp.record_attempt(session, 265, covered=True, market="us")
+    assert is_due(now=_et(2026, 11, 23, 22, 30), stamp=session) is True
+    # The pass that inserts nothing is the end of it.
+    history_stamp.record_attempt(session, 0, covered=True, market="us")
+    assert is_due(now=_et(2026, 11, 23, 23, 0), stamp=session) is False
+    # A ledger about an older session can never resurrect a finished one.
+    history_stamp.record_attempt(date(2026, 11, 20), 500, covered=True, market="us")
+    assert is_due(now=_et(2026, 11, 23, 23, 15), stamp=session) is False
+    # ...and the gates still win: no polling before the close or on a weekend.
+    history_stamp.record_attempt(session, 500, covered=True, market="us")
+    assert is_due(now=_et(2026, 11, 23, 10, 0), stamp=session) is False
+    assert is_due(now=_et(2026, 11, 28, 22, 0), stamp=session) is False
+
+
+def test_is_due_retry_budget_is_bounded(tmp_path, monkeypatch):
+    history_stamp = _ledger(tmp_path, monkeypatch)
+    session = date(2026, 11, 23)
+    for _ in range(MAX_SESSION_RETRY_PASSES):
+        history_stamp.record_attempt(session, 3, covered=True, market="us")
+    # Every pass inserted bars, but the budget is spent: no endless all-night poll.
+    assert is_due(now=_et(2026, 11, 23, 23, 0), stamp=session) is False

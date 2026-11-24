@@ -4,7 +4,12 @@ Ubuntu vixie cron (3.0pl1) ignores `CRON_TZ`, so a `30 16 * * 1-5` line on a
 Europe/Berlin VPS fires at 16:30 CEST (10:30 ET), before the cash close.
 
 Instead: poll every 15 minutes Mon–Sat server-local, then `is_due()` gates on
-America/New_York (16:30+, Mon–Fri) and the last-update stamp. Saturday is in the
+America/New_York (16:30+, Mon–Fri) and the last-update stamp. When the stamp
+already reached the newest session, `is_due()` still returns True while
+`session_still_filling()` says the session is gaining bars — the stamp is a
+median, so one throttled provider evening can reach it with hundreds of
+fetchable symbols still missing, and polling has to continue until a pass
+inserts nothing (bounded by MAX_SESSION_RETRY_PASSES). Saturday is in the
 schedule because this host is 13h ahead of ET: Friday's US cash close (16:30 ET)
 lands on Saturday 05:30 Asia/Manila, where a Mon–Fri server-local schedule has no
 tick at all — Friday's session would then stay missing until the next Tuesday
@@ -30,6 +35,9 @@ _NY_TZ = ZoneInfo("America/New_York")
 # Saturday 05:30 PHT, the only tick that can ingest Friday's session before the
 # Saturday weekly Kronos run. is_due() still rejects NY weekends and pre-close ticks.
 CRON_SCHEDULE = "*/15 * * * 1-6"
+# How many passes may re-poll a session the stamp already reached (see
+# `session_still_filling`): each one must have inserted bars to earn the next.
+MAX_SESSION_RETRY_PASSES = 4
 _UNSET = object()
 
 
@@ -73,8 +81,27 @@ def is_due(
         stamp = read_stamp(market=market)
     last = _last_trading_date(now, market)
     if stamp is not None and stamp >= last:
-        return False
+        return session_still_filling(last, market)
     return True
+
+
+def session_still_filling(
+    session: date, market: str = "us", *, path: Path | None = None
+) -> bool:
+    """True while a session the stamp already reached is still gaining bars.
+
+    The stamp is the *median* last-bar date, so a throttled provider evening can
+    flip it to `session` while hundreds of fetchable symbols are still missing.
+    The retry ledger says whether the last pass over `session` still inserted
+    bars — once a pass inserts none, the provider has no more to give and
+    polling stops. Bounded so a pathological trickle cannot poll all night.
+    """
+    from data.history_stamp import read_attempt
+
+    state = read_attempt(market, path=path)
+    if state is None or state.session != session:
+        return False
+    return state.inserted > 0 and state.passes < MAX_SESSION_RETRY_PASSES
 
 
 def managed_block(app_dir: Path, python: str) -> str:
