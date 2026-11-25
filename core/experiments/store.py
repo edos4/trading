@@ -23,6 +23,7 @@ from core.experiments.contracts import (
     CheckpointName, ExpectedParent, ExperimentRevision, ExperimentWorkspace,
     RevisionBundle, RevisionMessage, RevisionMessageInput, SourceId, SourcePins,
 )
+from core.independent_experiments.contracts import FrozenStream, Interval
 
 
 TERMINAL = {"completed", "completed-with-blockers", "failed", "cancelled", "interrupted", "blocked"}
@@ -79,6 +80,10 @@ class ExperimentStore:
                 CREATE TABLE IF NOT EXISTS datasets (
                     batch TEXT NOT NULL, symbol TEXT NOT NULL, payload BLOB NOT NULL,
                     digest TEXT NOT NULL, PRIMARY KEY(batch, symbol));
+                CREATE TABLE IF NOT EXISTS experiment_streams (
+                    batch TEXT NOT NULL REFERENCES batches(id), symbol TEXT NOT NULL,
+                    interval TEXT NOT NULL, payload BLOB NOT NULL, digest TEXT NOT NULL,
+                    PRIMARY KEY(batch, symbol, interval));
                 CREATE TABLE IF NOT EXISTS quarantine (
                     batch TEXT NOT NULL, symbol TEXT NOT NULL, payload BLOB NOT NULL,
                     PRIMARY KEY(batch, symbol));
@@ -564,6 +569,41 @@ class ExperimentStore:
         with self.connect() as con:
             con.execute("INSERT INTO datasets VALUES(?,?,?,?)", (batch_id, symbol, payload, digest))
         return digest
+
+    def save_stream(self, batch_id: str, symbol: str, stream: FrozenStream) -> str:
+        payload = packed(stream.model_dump(mode="json"))
+        digest = stream.digest
+        with self.connect() as con:
+            written = con.execute(
+                "INSERT INTO experiment_streams SELECT id,?,?,?,? FROM batches "
+                "WHERE id=? AND state IN ('loading','processing') AND cancel=0 AND lease_until>? "
+                "ON CONFLICT(batch,symbol,interval) DO NOTHING",
+                (symbol, stream.interval, payload, digest, batch_id, time.time()),
+            ).rowcount
+            if not written:
+                saved = con.execute(
+                    "SELECT digest FROM experiment_streams WHERE batch=? AND symbol=? AND interval=?",
+                    (batch_id, symbol, stream.interval),
+                ).fetchone()
+                if not saved or saved["digest"] != digest:
+                    raise Conflict(f"Cannot save frozen {stream.interval} history for {symbol}")
+        return digest
+
+    def frozen_stream(self, batch_id: str, symbol: str, interval: Interval, *,
+                      expected_digest: str | None = None) -> FrozenStream | None:
+        with self.connect() as con:
+            row = con.execute(
+                "SELECT payload,digest FROM experiment_streams WHERE batch=? AND symbol=? AND interval=?",
+                (batch_id, symbol, interval),
+            ).fetchone()
+        if row is None and expected_digest is None:
+            return None
+        if row is None or (expected_digest is not None and row["digest"] != expected_digest):
+            raise ValueError(f"Missing or changed frozen {interval} digest for {symbol}")
+        stream = FrozenStream.model_validate(unpacked(row["payload"]))
+        if stream.interval != interval or stream.digest != row["digest"]:
+            raise ValueError(f"Frozen {interval} history failed its digest check for {symbol}")
+        return stream
 
     def frozen_inputs(self, batch_id: str) -> dict:
         batch = self.batch(batch_id)
