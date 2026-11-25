@@ -460,12 +460,13 @@ def test_selected_service_uses_the_same_standalone_result(tmp_path, monkeypatch,
     monkeypatch.setattr("core.experiments.replay.variants", forbidden)
     service = ExperimentService(
         store, enumerate_symbols=lambda *_: [inputs.symbol], loader=lambda *_: raw_daily(inputs),
-        stream_loader=lambda symbol, market, intervals, **_: tuple(inputs.stream(interval) for interval in intervals),
-        mixed_workers=1)
+        stream_loader=lambda symbol, market, intervals, **_: tuple(inputs.stream(interval) for interval in intervals))
     request = BatchRequest(start_date=inputs.start_date, end_date=inputs.end_date,
                            source_ids=[key], symbols=[inputs.symbol], idempotency_key="native")
     batch = service.submit(request, background=False)
     assert batch["state"] == "completed"
+    assert batch["progress"]["custom_workers"] == batch["progress"]["scan_workers"] == 1
+    assert batch["progress"]["ordinary_workers"] == 0
     saved = store.result(batch["id"], key, inputs.symbol)
     assert canonical_json(saved) == canonical_json(PROGRAMS[key](inputs, cancelled=lambda: False))
     assert batch["progress"]["stream_digests"][inputs.symbol] == saved["input_digests"]
@@ -502,7 +503,7 @@ def _mixed_tape():
     return early.start_date, box.end_date, streams
 
 
-def _mixed_service(tmp_path, workers, symbols=("SPY",)):
+def _mixed_service(tmp_path, total_threads=20, symbols=("SPY",)):
     from core.experiments.contracts import BatchRequest
     from core.experiments.service import ExperimentService
 
@@ -516,7 +517,7 @@ def _mixed_service(tmp_path, workers, symbols=("SPY",)):
     daily = [dict(bar.model_dump(), date=str(bar.session_date), ts=bar.opened_at, interval="1d")
              for bar in streams["1d"].bars]
     service = ExperimentService(ExperimentStore(tmp_path), enumerate_symbols=lambda *_: list(symbols),
-                                loader=lambda *_: daily, mixed_workers=workers, stream_loader=load)
+                                loader=lambda *_: daily, total_threads=total_threads, stream_loader=load)
     request = BatchRequest(start_date=start, end_date=end, symbols=list(symbols), idempotency_key="mixed")
     return service, request, reads
 
@@ -529,26 +530,29 @@ def test_real_all_folders_threads_overlap_and_save_deterministically(tmp_path, m
     from core.experiments import mixed_scan
     from core.independent_experiments.registry import PROGRAMS
 
-    one, request, reads = _mixed_service(tmp_path / "one", 1)
-    sequential = one.submit(request, background=False)
+    one, request, reads = _mixed_service(tmp_path / "one", total_threads=11)
+    baseline = one.submit(request, background=False)
     assert reads == [("SPY", "us", ("15m", "1d", "1h", "4h"))]
-    assert sequential["state"] == "completed-with-blockers"
-    expected = {s["id"] for s in sequential["sources"] if "native" in s}
+    assert baseline["state"] == "completed-with-blockers"
+    assert baseline["progress"]["custom_workers"] == 6
+    assert baseline["progress"]["ordinary_workers"] == 1
+    expected = {s["id"] for s in baseline["sources"] if "native" in s}
     assert expected == PROGRAMS.keys()
-    assert len(sequential["runs"]) == 449 and len(expected) == 6
-    assert any(r["source"].startswith("442-") and r["state"] == "blocked" for r in sequential["runs"])
+    assert len(baseline["runs"]) == 449 and len(expected) == 6
+    assert any(r["source"].startswith("442-") and r["state"] == "blocked" for r in baseline["runs"])
 
-    barrier = threading.Barrier(3)
-    seen = {}
+    barrier = threading.Barrier(15)
+    native_threads = {}
+    ordinary_threads = []
     counters = Counter()
     ordinary = mixed_scan.replay
+    run_ordinary = mixed_scan.run_ordinary
 
     def wrap_program(identity, run):
         def wrapped(inputs, *, cancelled):
             counters[identity] += 1
-            if identity.startswith(("048-", "056-")):
-                seen[identity] = (os.getpid(), threading.get_ident())
-                barrier.wait(timeout=3)
+            native_threads[identity] = (os.getpid(), threading.get_ident())
+            barrier.wait(timeout=5)
             return run(inputs, cancelled=cancelled)
         return wrapped
 
@@ -557,30 +561,38 @@ def test_real_all_folders_threads_overlap_and_save_deterministically(tmp_path, m
 
     def ordinary_replay(number, *args, **kwargs):
         assert number not in {48, 56, 110, 145, 353, 406}
-        if number == 40:
-            seen["ordinary"] = (os.getpid(), threading.get_ident())
-            barrier.wait(timeout=3)
         return ordinary(number, *args, **kwargs)
 
+    def ordinary_job(*args, **kwargs):
+        ordinary_threads.append((os.getpid(), threading.get_ident()))
+        barrier.wait(timeout=5)
+        return run_ordinary(*args, **kwargs)
+
     monkeypatch.setattr(mixed_scan, "replay", ordinary_replay)
-    six, request, reads = _mixed_service(tmp_path / "six", 6)
-    parallel = six.submit(request, background=False)
-    assert parallel["state"] == sequential["state"]
-    assert set(seen) == {"ordinary", *(identity for identity in expected if identity.startswith(("048-", "056-")))}
-    assert {pid for pid, _ in seen.values()} == {os.getpid()}
-    assert threading.get_ident() not in {thread for _, thread in seen.values()}
-    assert len({thread for _, thread in seen.values()}) == 3
+    monkeypatch.setattr(mixed_scan, "run_ordinary", ordinary_job)
+    monkeypatch.setattr(os, "process_cpu_count", lambda: 20)
+    nine, request, reads = _mixed_service(tmp_path / "nine", total_threads=None)
+    parallel = nine.submit(request, background=False)
+    assert parallel["state"] == baseline["state"]
+    assert set(native_threads) == expected
+    assert len(ordinary_threads) == parallel["progress"]["ordinary_workers"] == 9
+    assert parallel["progress"]["custom_workers"] == 6
+    threads = [*native_threads.values(), *ordinary_threads]
+    assert {pid for pid, _ in threads} == {os.getpid()}
+    assert threading.get_ident() not in {thread for _, thread in threads}
+    assert len(set(threads)) == parallel["progress"]["scan_workers"] == 15
     assert counters == {identity: 1 for identity in expected}
-    assert len(reads) == 1 and parallel["progress"]["peak_outstanding_jobs"] <= 12
+    assert len(reads) == 1 and parallel["progress"]["peak_outstanding_jobs"] <= 30
     for source in parallel["sources"]:
         identity = source["id"]
+        if source["availability"] == "ready":
+            assert list(nine.store.results(parallel["id"], identity)) == list(one.store.results(baseline["id"], identity))
         if identity in expected or identity.startswith("040-"):
-            assert six.store.result(parallel["id"], identity, "SPY") == one.store.result(sequential["id"], identity, "SPY")
-            rows = six.store.evidence(parallel["id"], identity, "signals")["rows"]
-            assert rows == one.store.evidence(sequential["id"], identity, "signals")["rows"]
-    assert parallel["progress"]["dataset_sha256"] == sequential["progress"]["dataset_sha256"]
-    assert parallel["progress"]["stream_digests"] == sequential["progress"]["stream_digests"]
-    assert six.submit(request, background=False)["id"] == parallel["id"]
+            rows = nine.store.evidence(parallel["id"], identity, "signals")["rows"]
+            assert rows == one.store.evidence(baseline["id"], identity, "signals")["rows"]
+    assert parallel["progress"]["dataset_sha256"] == baseline["progress"]["dataset_sha256"]
+    assert parallel["progress"]["stream_digests"] == baseline["progress"]["stream_digests"]
+    assert nine.submit(request, background=False)["id"] == parallel["id"]
     assert counters == {identity: 1 for identity in expected}
 
 
@@ -597,7 +609,7 @@ def test_mixed_failure_and_missing_intervals_are_scoped(tmp_path, monkeypatch):
         return original(inputs, cancelled=cancelled)
 
     monkeypatch.setitem(PROGRAMS, failing, fault)
-    service, request, _ = _mixed_service(tmp_path, 6, symbols=("A", "SPY", "QQQ"))
+    service, request, _ = _mixed_service(tmp_path, symbols=("A", "SPY", "QQQ"))
     original_loader = service.stream_loader
 
     def scoped(symbol, market, intervals, **kwargs):
@@ -634,7 +646,7 @@ def test_mixed_cancellation_fences_a_late_module_and_allows_retry(tmp_path, monk
         return original(inputs, cancelled=lambda: False)
 
     monkeypatch.setitem(PROGRAMS, identity, slow)
-    service, request, _ = _mixed_service(tmp_path, 6)
+    service, request, _ = _mixed_service(tmp_path)
     request = request.model_copy(update={"source_ids": [identity]})
     batch = service.submit(request)
     thread = service._threads[batch["id"]]
@@ -650,26 +662,28 @@ def test_mixed_cancellation_fences_a_late_module_and_allows_retry(tmp_path, monk
     assert retried["state"] == "completed"
 
 
-def test_selected_module_runs_symbols_concurrently(tmp_path, monkeypatch):
-    from threading import Barrier, get_ident
+def test_selected_module_reuses_its_worker_across_symbols(tmp_path, monkeypatch):
+    from threading import get_ident
 
     from core.independent_experiments.registry import PROGRAMS
 
     identity, = [key for key in PROGRAMS if key.startswith("406-")]
     original = PROGRAMS[identity]
-    rendezvous = Barrier(2)
-    see = {}
+    seen = []
 
     def inspect(inputs, *, cancelled):
-        see[inputs.symbol] = get_ident()
-        rendezvous.wait(timeout=3)
+        seen.append((inputs.symbol, get_ident()))
         return original(inputs, cancelled=cancelled)
 
     monkeypatch.setitem(PROGRAMS, identity, inspect)
-    service, request, reads = _mixed_service(tmp_path, 6, symbols=("SPY", "QQQ"))
-    batch = service.submit(request.model_copy(update={"source_ids": [identity]}), background=False)
+    service, request, reads = _mixed_service(tmp_path, symbols=("SPY", "QQQ"))
+    ordinary = next(source["id"] for source in service.catalog() if source["number"] == 40)
+    batch = service.submit(request.model_copy(update={"source_ids": [identity, ordinary]}), background=False)
     assert batch["state"] == "completed"
-    assert set(see) == {"SPY", "QQQ"} and len(set(see.values())) == 2
+    assert batch["progress"]["custom_workers"] == 1
+    assert batch["progress"]["ordinary_workers"] == 14
+    assert [symbol for symbol, _ in seen] == ["SPY", "QQQ"]
+    assert len({thread for _, thread in seen}) == 1 and seen[0][1] != get_ident()
     assert [row[0] for row in reads] == ["SPY", "QQQ"]
     rows = service.store.evidence(batch["id"], identity, "signals", limit=500)["rows"]
     assert [symbol for symbol in dict.fromkeys(row["symbol"] for row in rows)] == ["SPY", "QQQ"]

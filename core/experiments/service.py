@@ -34,14 +34,25 @@ from core.market import get_market, last_closed_session_date
 from utils.logger import log
 
 
+SYSTEM_THREADS = 5
+
+
+def _available_threads() -> int:
+    return os.process_cpu_count() or os.cpu_count() or 1
+
+
+def _ordinary_worker_budget(total_threads: int, custom_workers: int) -> int:
+    return max(1, total_threads - custom_workers - SYSTEM_THREADS)
+
+
 class ExperimentService:
     def __init__(self, store: ExperimentStore, *, enumerate_symbols=None, loader=None, workers: int = 1,
-                 mixed_workers: int = 6, stream_loader=None):
+                 total_threads: int | None = None, stream_loader=None):
         self.store = store
         self.enumerate_symbols = enumerate_symbols or resolve_universe
         self.loader = loader or raw_symbol
         self.workers = max(1, int(workers))
-        self.mixed_workers = max(1, int(mixed_workers))
+        self.total_threads = _available_threads() if total_threads is None else total_threads
         self.stream_loader = stream_loader or load_streams
         self._threads: dict[str, threading.Thread] = {}
         self._lock = threading.Lock()
@@ -383,8 +394,6 @@ class ExperimentService:
             progress["scan_workers"] = min(self.workers, len(symbols)) if not frozen else 1
             native = any(source.get("native") for source in active)
             if native:
-                progress["scan_workers"] = self.mixed_workers
-                progress["scan_mode"] = "mixed-threaded"
                 self._scan_mixed(batch_id, request, active, symbols, summaries, failures, dataset_hash, progress, frozen)
             elif frozen:
                 self._scan_frozen(batch_id, request, active, summaries, failures, dataset_hash, progress, frozen)
@@ -437,9 +446,14 @@ class ExperimentService:
 
     def _scan_mixed(self, batch_id: str, request: BatchRequest, active: list[dict], symbols: list[str],
                     summaries: dict, failures: set[str], dataset_hash, progress: dict, frozen: dict | None) -> None:
+        custom_workers = sum("native" in source for source in active)
+        ordinary_workers = (_ordinary_worker_budget(self.total_threads, custom_workers)
+                            if custom_workers < len(active) else 0)
+        progress.update(scan_mode="mixed-threaded", scan_workers=custom_workers + ordinary_workers,
+                        custom_workers=custom_workers, ordinary_workers=ordinary_workers)
         jobs = mixed_jobs(self.store, batch_id, request, active, symbols, loader=self.loader,
                           stream_loader=self.stream_loader, progress=progress, frozen=frozen,
-                          dataset_hash=dataset_hash, stopped=threading.Event(), workers=self.mixed_workers,
+                          dataset_hash=dataset_hash, stopped=threading.Event(), ordinary_workers=ordinary_workers,
                           failures=failures, native_runner=invoke, data_error=_data_error)
         with closing(jobs):
             for item in jobs:
@@ -757,11 +771,6 @@ def _restore_blas(previous: dict[str, str | None]) -> None:
             os.environ[key] = value
 
 
-def _auto_scan_workers() -> int:
-    """Cap below the machine size. Past this, SQLite writes the results slower than replay."""
-    return max(1, min(16, os.cpu_count() or 1))
-
-
 def _history_exception(name: str, text: str) -> Exception:
     from core.experiments.history import HistoryUnavailable
 
@@ -1018,5 +1027,7 @@ def get_service() -> ExperimentService:
             directory = Path(settings.experiments_store_dir)
             if not directory.is_absolute():
                 directory = Path(__file__).resolve().parents[2] / directory
-            _service = ExperimentService(ExperimentStore(directory), workers=_auto_scan_workers())
+            total_threads = _available_threads()
+            _service = ExperimentService(ExperimentStore(directory), total_threads=total_threads,
+                                         workers=_ordinary_worker_budget(total_threads, 0))
         return _service
