@@ -672,6 +672,9 @@ class ExperimentStore:
                         cursor = con.execute("INSERT INTO evidence(batch,source,kind,symbol,payload) VALUES(?,?,?,?,?)",
                                              (batch_id, source, kind, symbol, packed(row)))
                         day = row.get("exit_date") or row.get("mark_date") or row.get("date") or ""
+                        stamp = row.get("exit_time") or row.get("mark_time") or row.get("timestamp")
+                        if stamp is not None:
+                            day = f"{day}T{stamp + 10_000_000_000:012d}"
                         con.execute("INSERT INTO evidence_dates VALUES(?,?,?,?,?)",
                                     (batch_id, source, kind, day, cursor.lastrowid))
 
@@ -687,12 +690,13 @@ class ExperimentStore:
                          "WHERE d.batch=? AND d.source=? AND d.kind=?")
                 args = [batch_id, source, kind]
                 if after:
-                    prior = self.record(batch_id, source, after)
-                    if prior["record_kind"] != kind:
+                    cursor = con.execute("SELECT day FROM evidence_dates WHERE batch=? AND source=? AND kind=? AND seq=?",
+                                         (batch_id, source, kind, after)).fetchone()
+                    if cursor is None:
+                        self.record(batch_id, source, after)
                         raise ValueError("Cursor belongs to a different table")
-                    day = prior.get("exit_date") or prior.get("mark_date") or prior.get("date") or ""
                     query += " AND (d.day,d.seq)>(?,?)"
-                    args.extend([day, after])
+                    args.extend([cursor["day"], after])
                 if symbol:
                     query += " AND e.symbol=?"
                     args.append(symbol)
@@ -722,6 +726,13 @@ class ExperimentStore:
         if row is None:
             raise KeyError("No saved result for this symbol")
         return unpacked(row["payload"])
+
+    def results(self, batch_id: str, source: str) -> Iterator[dict]:
+        """Read a folder's packed results one symbol at a time."""
+        with self.connect() as con:
+            for row in con.execute("SELECT payload FROM results WHERE batch=? AND source=? ORDER BY symbol",
+                                   (batch_id, source)):
+                yield unpacked(row["payload"])
 
     def trade_decisions(self, batch_id: str, source: str, position: dict) -> tuple[dict, dict]:
         """Recover entry evidence and the exit trigger from the holding's frozen sample."""

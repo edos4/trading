@@ -167,7 +167,8 @@
       if (!(source.id + " " + source.title).toLowerCase().includes(search)) return false;
       if (filter === "ready") return availability(source) === "ready";
       if (filter === "source-rules") {
-        return availability(source) === "ready" && source.source_strategy_implemented === true && !source.revision;
+        const complete = source.native ? source.native.kind === "trades" : source.source_strategy_implemented === true;
+        return availability(source) === "ready" && complete && !source.revision;
       }
       return filter === "all" || status === filter;
     });
@@ -187,7 +188,7 @@
       if (source.native) button.append(node("small", source.native.label, "exp-custom-label"));
       const pnl = pnlText(source.id);
       if (pnl) button.append(node("small", pnl, "exp-pnl"));
-      const tested = state.batch ? runFor(source.id)?.summary?.tested_label : source.tested_label;
+      const tested = state.batch ? runFor(source.id)?.summary?.tested_label : source.native?.scope || source.tested_label;
       if (tested) button.append(node("small", tested));
       const count = variantCount(source.id);
       if (count) button.append(node("small", count + (count === 1 ? " variant" : " variants")));
@@ -242,7 +243,11 @@
       el.append(node("span", title), node("strong", value == null ? "—" : formatted ? value : number(value, 0)));
       return el;
     }));
-    $("exp-coverage").textContent = summary.coverage ? Object.entries(summary.coverage).map(([key,value]) => `${label(key.replaceAll("_", "-"))}: ${value}`).join(" · ") : "No run results yet.";
+    const coverage = Object.entries(summary.coverage || {}).map(([key,value]) => `${label(key.replaceAll("_", "-"))}: ${value}`);
+    for (const [interval, counts] of Object.entries(summary.native_intervals || {})) {
+      coverage.push(`${interval}: ${counts.symbols_with_bars} covered, ${counts.symbols_without_bars} unavailable, ${counts.missing_bars} missing bars`);
+    }
+    $("exp-coverage").textContent = coverage.join(" · ") || "No run results yet.";
   }
   function selectedSummary() {
     const summary = state.detail?.run?.summary || {};
@@ -253,27 +258,42 @@
     const source = detail.source, run = detail.run;
     $("exp-empty").hidden = true; $("exp-selected").hidden = false;
     $("exp-title").textContent = source.title;
-    $("exp-folder-id").textContent = [source.id, source.native?.label].filter(Boolean).join(" · ");
+    $("exp-folder-id").textContent = source.id;
+    $("exp-implementation").textContent = source.native?.label || "";
+    $("exp-implementation").hidden = !source.native;
     const historicalProxy = source.policy_id === "research-hold20-v3" && ["experiments-v3", "experiments-v5"].includes(source.adapter_version) && !source.revision;
     $("exp-scope").textContent = (historicalProxy ? "Historical proxy · " : "") +
-      (source.tested_label || source.scope || source.overview);
+      (source.native?.scope || source.tested_label || source.scope || source.overview);
     $("exp-folder-state").textContent = label(run?.state || availability(source));
     $("exp-folder-state").dataset.state = run?.state || availability(source);
     const blocker = run?.error || source.blocker || (availability(source) === "blocked" ? "Source universe is unsupported in this market." : "");
     $("exp-blocker").textContent = blocker; $("exp-blocker").hidden = !blocker;
-    $("exp-parameters").textContent = JSON.stringify(source.parameters || {}, null, 2);
-    $("exp-assumptions").replaceChildren(...(source.assumptions || []).map(text => node("li", text)));
-    $("exp-limitations").replaceChildren(...(source.limitations || []).map(text => node("li", text)));
+    const nativeParameters = source.native && {timeframes: source.native.requirements, code_version: source.native.version};
+    $("exp-parameters").textContent = JSON.stringify(nativeParameters || source.parameters || {}, null, 2);
+    $("exp-assumptions").replaceChildren(...(source.native?.assumptions || source.assumptions || []).map(text => node("li", text)));
+    $("exp-limitations").replaceChildren(...(source.native?.limitations || source.limitations || []).map(text => node("li", text)));
     renderVideo(source);
     renderDocuments(source);
-    $("exp-provenance").textContent = `Writeup ${source.writeup_sha256} · Plan ${source.plan_sha256} · Adapter ${source.adapter_version || "blocked"}`;
+    const implementation = source.native ? `Code ${source.native.code_sha256} · Video ${source.native.video_sha256}` :
+      `Adapter ${source.adapter_version || "blocked"}`;
+    $("exp-provenance").textContent = `Writeup ${source.writeup_sha256} · Plan ${source.plan_sha256} · ${implementation}`;
     $("exp-export").hidden = !state.batch || !run || !terminal(run.state);
     $("exp-export").textContent = run?.state === "blocked" ? "Export source and blocker" :
       ["failed","cancelled","interrupted"].includes(run?.state) ? "Export retained partial results" : "Export complete results";
     if (state.batch) $("exp-export").href = path("/export");
     $("exp-sample-label").hidden = !state.batch?.request.holdout_start;
     stats(selectedSummary());
-    if(run?.state === "blocked") $("exp-coverage").textContent = "Blocked for this run; no simulated trading results were produced.";
+    if(run?.state === "blocked" && !source.native) $("exp-coverage").textContent = "Blocked for this run; no simulated trading results were produced.";
+    const symbols = selectedSummary().chart_symbols || [];
+    $("exp-native-chart").hidden = !source.native || !symbols.length;
+    const chartSymbol = $("exp-chart-symbol");
+    const previous = chartSymbol.value;
+    chartSymbol.replaceChildren(...symbols.map(symbol => {
+      const option = node("option", symbol);
+      option.value = symbol;
+      return option;
+    }));
+    chartSymbol.value = symbols.includes(previous) ? previous : (symbols[0] || "");
     renderPerformance(selectedSummary());
     if (state.tab === "adjustments") renderWorkspace();
   }
@@ -733,6 +753,7 @@
     else return loadRows(false);
   }
   async function selectSource(id) {
+    if (id !== state.selected && $("exp-chart-dialog").open) $("exp-chart-dialog").close();
     state.selected = id; state.detail = null; state.loadedMore = false;
     refreshCashPortfolios();
     const epoch = ++state.epoch; ++state.tableEpoch;
@@ -774,8 +795,9 @@
     logs: [["Date","date"],["Symbol","symbol"],["Variant","variant"],["Status","status"],["Reason","reason"]],
   };
   function renderTable(total) {
-    const fields = columns[state.tab];
-    if (!fields) return;
+    if (!columns[state.tab]) return;
+    const intraday = state.detail?.source.native?.requirements?.some(interval => interval !== "1d");
+    const fields = columns[state.tab].map(([title, key]) => intraday && key === "date" ? ["Known at", "timestamp"] : [title, key]);
     const heading = node("tr"); fields.forEach(([title]) => heading.append(node("th",title)));
     $("exp-table").querySelector("thead").replaceChildren(heading);
     const fragment = document.createDocumentFragment();
@@ -788,7 +810,8 @@
           button.addEventListener("click", () => showChart(record)); td.append(button);
         } else if (key === "trade_sides") {
           td.textContent = record.action === "BUY" ? "BUY → SELL" : record.action === "SELL" ? "SELL → BUY" : "—";
-        } else if (key === "evidence") td.textContent = JSON.stringify(record.evidence || {});
+        } else if (key === "timestamp") td.textContent = record.timestamp == null ? record.date : marketTimestamp(record.timestamp);
+        else if (key === "evidence") td.textContent = JSON.stringify(record.evidence || {});
         else if (key === "valuation") td.textContent = shownValuation(record);
         else if (key === "liquidation_pnl_estimate") td.textContent = number(shownLiquidation(record));
         else if (typeof record[key] === "boolean") td.textContent = record[key] ? "yes" : "censored";
@@ -806,7 +829,8 @@
       (state.detail?.run?.state === "blocked" ? " · Blocked: see the requirements above." :
         state.tab === "outcomes" && scope === "trades" && !state.detail?.source.parameters?.outcome_basis ? " · This saved policy has no all-trigger outcome study." :
         state.tab === "outcomes" && scope === "trades" ? " · Gross open-to-open moves for all eligible triggers, including overlaps." :
-        scope === "event-study" ? " · Event study: observations and outcomes only; no trading P&L." : " · Click a symbol for the frozen daily chart.");
+        scope === "event-study" ? " · Event study: observations and outcomes only; no trading P&L." :
+        " · Click a symbol for the saved chart.");
     $("exp-more").hidden = state.next == null;
   }
   async function loadRows(more) {
@@ -909,6 +933,11 @@
         }); section.append(dl);
       } groups.push(section);
     }
+    const nativeStudy = state.detail?.source.native?.kind === "event-study";
+    if (nativeStudy && state.detail.source.native.limitations?.length) {
+      groups.push(node("p", state.detail.source.native.limitations.join(" "), "muted small"));
+    }
+    $("exp-equity-controls").hidden = nativeStudy;
     if (!groups.length) groups.push(node("p", "No performance results yet. Blocked folders retain their reason and source plan.", "muted"));
     $("exp-metrics").replaceChildren(...groups);
     $("exp-equity-data").textContent = JSON.stringify(summary.equity || {}, null, 2);
@@ -951,14 +980,19 @@
   }
   let chartRequest = 0;
   let experimentChart;
+  function marketTimestamp(stamp) {
+    const timeZone = state.batch?.request.market === "ph" ? "Asia/Manila" : "America/New_York";
+    return new Intl.DateTimeFormat(undefined, {dateStyle:"medium", timeStyle:"short", timeZone}).format(stamp * 1000);
+  }
   function chartStatus(record, payload) {
-    const lines = [payload.study_label || "Frozen history"];
+    const lines = payload.custom_chart ? [] : [payload.study_label || "Frozen history"];
     const fills = [];
     if (record.signal_date) fills.push(`Signal ${record.signal_date}`);
     if (record.entry_date) fills.push(`${record.action} ${number(record.entry_price, 4)} on ${record.entry_date}`);
     if (record.exit_date) fills.push(`${record.action === "SELL" ? "BUY" : "SELL"} ${number(record.exit_price, 4)} on ${record.exit_date} (${label(record.exit_reason)})`);
     if (fills.length) lines.push(fills.join(" · "));
-    else if (record.date) lines.push([record.date, record.action, label(record.status)].filter(Boolean).join(" · "));
+    else if (record.date) lines.push([record.timestamp && payload.custom_chart?.timeframes.some(i=>i !== "1d") ?
+      marketTimestamp(record.timestamp) : record.date, record.action, label(record.status)].filter(Boolean).join(" · "));
     if (payload.exit_note) lines.push(payload.exit_note);
     return lines.join("\n");
   }
@@ -1182,6 +1216,10 @@
   });
   $("exp-sample").addEventListener("change",async()=>{ if (state.detail) { renderDetail(state.detail); await loadRows(false); } });
   $("exp-chart-measure").addEventListener("change",()=>drawEquity(selectedSummary().equity || {}));
+  $("exp-chart-open").addEventListener("click", () => {
+    const symbol = $("exp-chart-symbol").value;
+    if (symbol) return showChart({symbol, sample: $("exp-sample").value || "training"});
+  });
   $("exp-more").addEventListener("click",()=>loadRows(true));
   $("exp-chart-close").addEventListener("click",()=>$("exp-chart-dialog").close());
   $("exp-chart-dialog").addEventListener("close",()=>{ if (!$("exp-chart-dialog").open) { ++chartRequest; experimentChart?.unmount(); } });

@@ -21,7 +21,7 @@ def result(inputs: RunInputs, source: dict, requirements: tuple[Interval, ...],
            evidence: tuple[dict, ...], assumptions: tuple[str, ...]) -> ExperimentOutput:
     streams = {interval: inputs.stream(interval) for interval in requirements}
     return {
-        "source_id": source["id"], "code_version": source["version"],
+        "source_id": source["id"], "implementation": "custom code", "code_version": source["version"],
         "evidence_version": source["writeup_sha256"], "symbol": inputs.symbol, "sample": inputs.sample,
         "input_digests": {interval: stream.digest for interval, stream in streams.items()},
         "timeframes": [interval for interval, stream in streams.items() if stream.bars],

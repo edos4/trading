@@ -81,8 +81,10 @@ def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput
     if cancelled():
         raise Cancelled()
     output = result(inputs, SOURCE, REQUIREMENTS, EVIDENCE, ASSUMPTIONS)
+    if inputs.effective_daily_end:
+        output["evidence"]["effective_daily_end"] = str(inputs.effective_daily_end)
     stream = inputs.stream("1d")
-    bars = stream.bars
+    bars = tuple(bar for bar in stream.bars if not inputs.effective_daily_end or bar.session_date <= inputs.effective_daily_end)
     if not bars:
         output["coverage"]["reason"] = "No history"
         output["logs"].append({"symbol": inputs.symbol, "date": str(inputs.start_date),
@@ -96,7 +98,8 @@ def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput
     averages = {period: ema(close, period) for period in (8, 10, 20, 21, 50, 100)}
     request = BatchRequest(market=inputs.market, start_date=inputs.start_date, end_date=inputs.end_date,
                            idempotency_key="native-daily-policy", **inputs.execution.model_dump())
-    replay = replay_daily_panels(inputs.symbol, daily, request, _panels(close, averages), cancel=cancelled)
+    replay = replay_daily_panels(inputs.symbol, daily, request, _panels(close, averages), cancel=cancelled,
+                                 closed_through=inputs.effective_daily_end)
     output["coverage"].update(replay["coverage"])
     if not replay["coverage"]["in_range_bars"]:
         output["coverage"]["reason"] = "No bars inside the selected dates"
@@ -118,6 +121,8 @@ def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput
             exit_bar = by_day[record["exit_date"]]
             record["exit_time"] = (exit_bar.closed_at if record["exit_reason"] == "end-date-liquidation"
                                    else exit_bar.opened_at)
+        elif mark_bar := by_day.get(record.get("mark_date")):
+            record["mark_time"] = mark_bar.available_at
         if trigger := record.get("exit_trigger"):
             trigger["first_known_at"] = by_day[trigger["date"]].available_at
     start = next(i for i, bar in enumerate(bars) if inputs.includes(bar))
@@ -144,6 +149,11 @@ def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput
     output["result_kinds"] = ["chart"]
     if any(item["status"] == "completed" for item in output["variants"].values()):
         output["result_kinds"].extend(["signals", "trades", "positions", "performance"])
+        output["performance"] = {
+            name: {"net_pnl": values["realized_pnl"] + values["unrealized_pnl"],
+                   "win_rate": values["wins"] / values["trade_count"] if values["trade_count"] else None}
+            for name, values in output["variants"].items() if values["status"] == "completed"
+        }
     else:
         output["coverage"]["reason"] = f"Requires {WARMUP + 1} completed daily bars including warmup"
         output["logs"].append({"symbol": inputs.symbol, "date": str(inputs.start_date), "status": "not-ready",

@@ -50,6 +50,7 @@ def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput
     output = result(inputs, SOURCE, REQUIREMENTS, EVIDENCE, ASSUMPTIONS)
     interval = "4h" if inputs.preset == "4h" or not inputs.stream("1h").bars else "1h"
     stream = inputs.stream(interval)
+    output["timeframes"] = [interval] if stream.bars else []
     bars = stream.bars
     closes = [bar.close for bar in bars]
     averages = [ema(closes, period).tolist() for period in PERIODS]
