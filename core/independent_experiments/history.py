@@ -7,7 +7,7 @@ from typing import Literal
 from zoneinfo import ZoneInfo
 
 from core.experiments.history import is_session
-from core.independent_experiments.contracts import Bar, FrozenStream, INTERVAL_SECONDS, Market
+from core.independent_experiments.contracts import Bar, FrozenStream, INTERVAL_SECONDS, Interval, Market
 from core.market import get_market
 
 CALENDARS = {"us": "us-cash-v1", "ph": "pse-cash-v1"}
@@ -129,3 +129,18 @@ def read_quarters(symbol: str, market: Market, start: date, end: date, *, now: i
     after = int(datetime.combine(start, time(9, 30), zone).timestamp()) - 1
     rows = load_15m_ohlcv_rows(symbol, after_ts=after, market=market)
     return intraday_stream(rows, start, end, now=now, symbol=symbol)
+
+
+def load_streams(symbol: str, market: Market, intervals: tuple[Interval, ...], *,
+                 rows: list[dict] | None, start: date, end: date, now: int) -> tuple[FrozenStream, ...]:
+    """Load one daily reference and one 15m source for all requested intervals."""
+    streams: dict[Interval, FrozenStream] = {}
+    if "1d" in intervals:
+        streams["1d"] = daily_stream(rows or [], market)
+    if set(intervals) - {"1d"}:
+        quarters = read_quarters(symbol, market, start, end, now=now)
+        streams["15m"] = quarters
+        for interval in ("1h", "4h"):
+            if interval in intervals:
+                streams[interval] = aggregate(quarters, interval, start, end, now=now)
+    return tuple(streams[interval] for interval in intervals)

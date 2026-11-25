@@ -575,3 +575,44 @@ def test_native_ema_chart_reads_saved_program_output(app_client):
         assert client.get(root + "/chart?symbol=SPY").json()["custom_chart"] == saved["custom_chart"]
     exported = client.get(root + "/export")
     assert json.loads(exported.text.splitlines()[0])["source"]["native"]["label"] == "custom code"
+
+
+@pytest.mark.parametrize("explicit_empty", [False, True])
+def test_start_all_forms_include_native_ordinary_and_blocked_rows(app_client, tmp_path, explicit_empty):
+    from core.independent_experiments.registry import PROGRAMS
+    from core.test_independent_experiments import _mixed_service
+
+    client, _, current = app_client
+    service, request, reads = _mixed_service(tmp_path / "fixture", 6)
+    current.loader = service.loader
+    current.stream_loader = service.stream_loader
+    request = request.model_dump(mode="json")
+    if not explicit_empty:
+        request.pop("source_ids")
+    response = client.post("/api/experiments/runs", json=request)
+    assert response.status_code == 202, response.text
+    batch_id = response.json()["id"]
+    url = f"/api/experiments/runs/{batch_id}"
+    deadline = time.monotonic() + 10
+    while time.monotonic() < deadline:
+        batch = client.get(url).json()
+        if batch["state"] not in {"queued", "loading", "processing"}:
+            break
+        time.sleep(0.025)
+    assert batch["state"] == "completed-with-blockers"
+    assert len(reads) == 1
+    manifest = {s["id"]: s for s in batch["sources"]}
+    assert {key for key, s in manifest.items() if s.get("native")} == PROGRAMS.keys()
+    assert len(batch["sources"]) == len(batch["runs"]) == 449
+    by_id = {row["source"]: row for row in batch["runs"]}
+    assert all(row["batch"] == batch_id for row in by_id.values())
+    assert by_id[next(key for key in by_id if key.startswith("040-"))]["state"] == "completed"
+    assert by_id[next(key for key in by_id if key.startswith("442-"))]["state"] == "blocked"
+    for key in PROGRAMS:
+        assert by_id[key]["state"] == "completed"
+        folder = f"{url}/folders/{key}"
+        chart = client.get(folder + "/chart", params={"symbol": "SPY"}).json()["custom_chart"]
+        assert chart["implementation"] == "custom code"
+        assert chart == current.store.result(batch_id, key, "SPY")["custom_chart"]
+        records = client.get(folder + "/records", params={"kind": "signals"}).json()["rows"]
+        assert records and records[0]["first_known_at"]
