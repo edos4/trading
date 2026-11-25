@@ -1,7 +1,7 @@
 """Build the same standalone inputs for each saved service sample."""
 from __future__ import annotations
 
-from datetime import timedelta
+from datetime import date, timedelta
 from typing import Callable
 
 from core.experiments.contracts import BatchRequest
@@ -19,7 +19,8 @@ class PartialInvocation(RuntimeError):
 
 
 def invoke(source: dict, symbol: str, streams: tuple[FrozenStream, ...],
-           request: BatchRequest, *, cancelled: Callable[[], bool]) -> dict:
+           request: BatchRequest, *, cancelled: Callable[[], bool],
+           effective_daily_end: date | None = None) -> dict:
     zone = get_market(request.market).session_tz
     execution = Execution.model_validate(request.model_dump(include=set(Execution.model_fields)))
     run = program(source)
@@ -27,7 +28,8 @@ def invoke(source: dict, symbol: str, streams: tuple[FrozenStream, ...],
     def evaluate(start, end, sample, tape):
         inputs = RunInputs(market=request.market, symbol=symbol, session_tz=zone,
                            calendar=CALENDARS[request.market], start_date=start, end_date=end,
-                           sample=sample, streams=tape, execution=execution)
+                           sample=sample, streams=tape, execution=execution,
+                           effective_daily_end=(effective_daily_end if effective_daily_end and effective_daily_end < end else None))
         return run(inputs, cancelled=cancelled)
 
     if request.holdout_start is None:

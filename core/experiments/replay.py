@@ -89,10 +89,10 @@ def _output(symbol: str, length: int) -> dict:
 
 
 def replay_daily_panels(symbol: str, df: pd.DataFrame, request: BatchRequest,
-                        panels: list[Variant], *, cancel: Callable[[], bool]) -> dict:
+                        panels: list[Variant], *, cancel: Callable[[], bool], closed_through: date | None = None) -> dict:
     """Replay caller-supplied daily decisions under the shared execution policy."""
     output = _output(symbol, len(df))
-    effective = evaluable_session(request.market, request.end_date, closed_through=request.end_date)
+    effective = evaluable_session(request.market, request.end_date, closed_through=closed_through or request.end_date)
     tape = DailyTape.prepare(df, request.market)
     start = request.start_date.isoformat()
     output["coverage"]["in_range_bars"] = int((df.date >= start).sum())

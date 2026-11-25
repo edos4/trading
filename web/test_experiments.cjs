@@ -232,9 +232,11 @@ vm.runInNewContext(fs.readFileSync(__dirname+'/static/experiments.js','utf8'),co
   assert.deepEqual(tradeRows.map(row=>row.children[sideIndex].textContent),['BUY → SELL','SELL → BUY']);
   const tradeButtons=descendants(get('exp-table').parts.tbody).filter(el=>el.tag==='button');
   const mounted = [];
+  const customMounted = [];
   context.window.TVChart = {create(options){
     assert.deepEqual({...options.defaults},{vwap:false,rsi:false,dii:false});
-    return {mount(el, data){mounted.push(data.symbol);}, unmount(){}};
+    return {mount(el, data){mounted.push(data.symbol);},
+      mountCustom(_host, spec, record) { customMounted.push({spec, record}); }, unmount(){}};
   }};
   for (const lateFailure of [false, true]) {
     const firstChart=tradeButtons.find(el=>el.textContent==='UNH').events.click();
@@ -391,6 +393,25 @@ vm.runInNewContext(fs.readFileSync(__dirname+'/static/experiments.js','utf8'),co
   await get('exp-comparison-start').events.click();
   assert.equal(JSON.parse(calls.find(c=>c.url.endsWith('/comparison') && c.options.method==='POST').options.body).baseline_id,'seed-url-new');
   const submitCount = () => calls.filter(c=>c.url==='/api/experiments/runs' && c.options.method==='POST');
+  const savedNative = {label:'custom code', kind:'event-study', scope:'Frozen native fixture',
+    code_sha256:'pinned', requirements:['1h']};
+  sources[0].native = savedNative;
+  batch.runs[0].summary.chart_symbols = ['SPY'];
+  get('exp-run-scope').value='all'; get('exp-run-scope').events.change();
+  await get('exp-form').events.submit({preventDefault(){}});
+  await folder('406-ema').events.click();
+  assert.ok(descendants(folder('406-ema')).some(el=>el.textContent==='custom code'));
+  assert.equal(get('exp-implementation').textContent,'custom code');
+  assert.equal(get('exp-native-chart').hidden,false);
+  const openSaved = get('exp-chart-open').events.click(); await flush();
+  assert.match(calls.at(-1).url, /chart\?symbol=SPY&sample=training$/);
+  const spec = {implementation:'custom code', timeframes:['1h'], sample:'training', panels:[{id:'alignment'}]};
+  chartResponses.get('SPY').resolve({custom_chart:spec, record:{}, coverage:{}});
+  await openSaved;
+  assert.deepEqual(customMounted, [{spec, record:{}}]);
+  assert.match(get('exp-chart-title').textContent,/SPY · 1h · training · custom code/);
+  get('exp-chart-dialog').close();
+  delete sources[0].native;
   get('exp-run-scope').value='custom'; get('exp-run-scope').events.change();
   assert.equal(get('exp-run').disabled,true);
   assert.equal(get('exp-run').textContent,'Custom code unavailable');

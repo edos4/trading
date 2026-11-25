@@ -146,7 +146,8 @@ def mixed_jobs(store: ExperimentStore, batch_id: str, request: BatchRequest, act
 
     def native_job(source, symbol, streams):
         try:
-            return {source["id"]: {"result": native_runner(source, symbol, streams, request, cancelled=stopped.is_set)}}
+            return {source["id"]: {"result": native_runner(source, symbol, streams, request,
+                                                          cancelled=stopped.is_set, effective_daily_end=effective)}}
         except Cancelled:
             raise
         except PartialInvocation as exc:

@@ -60,3 +60,6 @@
 .exp-oscillator-table{position:absolute;z-index:3;top:.35rem;right:8%;width:auto;background:#161b22e8;color:#e2e7eb;font-size:.73rem;font-variant-numeric:tabular-nums;pointer-events:none}
 .exp-oscillator-table th,.exp-oscillator-table td{white-space:nowrap;padding:.18rem .45rem;text-align:right}
 .exp-oscillator-table th:first-child,.exp-oscillator-table td:first-child{text-align:left}
+#exp-native-chart[hidden]{display:none}
+@media(max-width:760px){.exp-detail-toolbar{align-items:start;flex-wrap:wrap}}
+.exp-custom-panel[data-selected=true]{border-color:#518573}

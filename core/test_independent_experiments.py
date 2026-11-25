@@ -673,3 +673,30 @@ def test_selected_module_runs_symbols_concurrently(tmp_path, monkeypatch):
     assert [row[0] for row in reads] == ["SPY", "QQQ"]
     rows = service.store.evidence(batch["id"], identity, "signals", limit=500)["rows"]
     assert [symbol for symbol in dict.fromkeys(row["symbol"] for row in rows)] == ["SPY", "QQQ"]
+
+
+def test_184_keeps_legacy_gap_dispatch_and_workspace(tmp_path):
+    from core.experiments.seeds import reviewed_python
+    from core.experiments.contracts import BatchRequest
+    from core.experiments.service import ExperimentService
+
+    rows = raw_daily(fixture_inputs("406"))[:8]
+    prices = ((98, 100, 97, 99), (99, 110, 99, 108), (108, 111, 104, 107),
+              (107, 108, 101, 103), (104, 107, 102, 106))
+    for row, (opening, hi, lo, close) in zip(rows, prices):
+        row.update(open=opening, high=hi, low=lo, close=close)
+    store = ExperimentStore(tmp_path)
+    service = ExperimentService(store, enumerate_symbols=lambda *_: ["SPY"], loader=lambda *_: rows)
+    source = next(s for s in service.catalog() if s["number"] == 184)
+    assert "native" not in source
+    workspace = service.open_workspace(source["id"])
+    revision = store.revision(source["id"], workspace.baseline_id)
+    assert revision.pins.adapter_version == source["adapter_version"]
+    assert revision.bundle.strategy_py == reviewed_python(184)
+    request = BatchRequest(start_date=rows[0]["date"], end_date=rows[-1]["date"], source_ids=[source["id"]],
+                           idempotency_key="historical-184")
+    batch = service.submit(request, background=False)
+    saved = store.result(batch["id"], source["id"], "SPY")
+    assert any(row["variant"] == "gap-midpoint-retest" and row["status"] == "entry-queued"
+               for row in saved["signals"])
+    assert "custom_chart" not in saved and batch["progress"].get("scan_mode") != "mixed-threaded"

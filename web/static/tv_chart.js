@@ -315,6 +315,7 @@ window.TVChart = (function createTVChart(preferences = {}) {
     const x = stamp => time.timeToCoordinate(stamp);
     const y = price => series.priceToCoordinate(price);
     const width = time.options().barSpacing;
+    const labels = [];
     const rectangle = (left, right, low, high, color, middle, label) => {
       const bottom = y(low), top = y(high);
       if ([left, right, bottom, top].some(value => value == null)) return;
@@ -333,7 +334,13 @@ window.TVChart = (function createTVChart(preferences = {}) {
       }
       if (label) {
         context.fillStyle = color;
-        context.fillText(label, left+5, top-5);
+        const start = Math.max(2, left+5), end = start+context.measureText(label).width;
+        let baseline = top-5;
+        while (labels.some(item => Math.abs(item.y-baseline) < 12 && item.start < end && item.end > start)) {
+          baseline -= 13;
+        }
+        labels.push({start, end, y:baseline});
+        context.fillText(label, start, baseline);
       }
     };
     context.font = "11px sans-serif";
@@ -468,11 +475,13 @@ window.TVChart = (function createTVChart(preferences = {}) {
     grid.className = spec.layout === "poster-grid" ? "exp-custom-chart exp-custom-poster" : "exp-custom-chart";
     el.replaceChildren(grid);
     const charts = [];
+    const selectedTime = record.evidence?.["4h_time"] ?? record.time ?? record.entry_time;
     let moving = false;
     for (const panel of spec.panels) {
       const card = el.ownerDocument.createElement("section");
       card.className = "exp-custom-panel";
       card.dataset.variant = panel.id;
+      card.dataset.selected = String(record.variant === panel.id);
       const heading = el.ownerDocument.createElement("h3");
       heading.textContent = panel.title;
       const legend = el.ownerDocument.createElement("div");
@@ -488,6 +497,8 @@ window.TVChart = (function createTVChart(preferences = {}) {
         autoSize: true,
         layout: {background: {color: panel.palette.background}, textColor: TEXT},
         grid: {vertLines: {color: "#20282a"}, horzLines: {color: "#20282a"}},
+        localization: {timeFormatter: stamp => panel.interval === "1d" ? localDate.format(stamp*1000) :
+          `${localDate.format(stamp*1000)} ${localTime.format(stamp*1000)}`},
         timeScale: {timeVisible: panel.interval !== "1d", secondsVisible: false,
           rightOffset: panel.daily_pairs ? panel.daily_pairs.offset + panel.daily_pairs.width : 0,
           minBarSpacing: 1,
@@ -530,11 +541,21 @@ window.TVChart = (function createTVChart(preferences = {}) {
       const markers = (panel.markers || []).filter(marker => marker.price == null).map(marker => ({
         ...marker, shape: marker.shape === "triangleUp" ? "arrowUp" : marker.shape === "triangleDown" ? "arrowDown" : marker.shape,
       }));
-      if (record.variant === panel.id) {
-        if (record.entry_time) markers.push({time: record.entry_time, shape: "circle", position: "belowBar",
-          color: "#77c9ff", text: "FILLED BUY"});
-        if (record.exit_time && record.exit_reason !== "end-date-liquidation") markers.push({time: record.exit_time,
-          shape: "circle", position: "aboveBar", color: "#ff9da9", text: "FILLED SELL"});
+      if (record.variant === panel.id && (record.entry_time || record.exit_time || record.status === "filled")) {
+        const entry = record.entry_time || record.timestamp;
+        if (entry) markers.push({time: entry, shape: "circle", position: "belowBar", color: "#77c9ff"});
+        if (record.exit_time) {
+          const last = record.exit_reason === "end-date-liquidation" ?
+            bars.findLast(bar => bar.time <= record.exit_time)?.time : record.exit_time;
+          if (last) markers.push({time: last, shape: "circle", position: "aboveBar", color: "#ff9da9"});
+        }
+        for (const [caption, color] of [["Buy fill","#77c9ff"], ["Sell fill","#ff9da9"]]) {
+          if (caption === "Sell fill" && !record.exit_time) continue;
+          const key = el.ownerDocument.createElement("span");
+          key.textContent = caption;
+          key.style.color = color;
+          legend.append(key);
+        }
       }
       price.setMarkers(markers.sort((a, b) => a.time - b.time));
       if (panel.zones || panel.daily_pairs || (panel.markers || []).some(marker => marker.price != null)) {
@@ -542,21 +563,26 @@ window.TVChart = (function createTVChart(preferences = {}) {
       }
       pane.timeScale().fitContent();
       charts.push({pane, series: price, interval: panel.interval,
-        levels: new Map(bars.map(bar => [bar.time, bar.close]))});
-      if (panel.oscillator) charts.push(mountOscillator(card, panel, options, record.time));
+        levels: new Map(bars.map(bar => [bar.time, bar.close])), bars});
+      if (panel.oscillator) charts.push(mountOscillator(card, panel, options, selectedTime));
     }
     for (const current of charts) {
       const follow = event => {
         if (moving) return;
-        current.select?.(event.time || record.time);
+        current.select?.(event.time ?? selectedTime);
         moving = true;
         try {
           for (const target of charts) {
             if (target === current) continue;
-            target.select?.(event.time || record.time);
-            const value = target.levels.get(event.time);
+            let stamp = event.time;
+            if (stamp != null && !target.levels.has(stamp) && target.bars) {
+              const containing = target.bars.findLast(bar => bar.time <= stamp && stamp < bar.first_known_at);
+              stamp = containing?.time;
+            }
+            target.select?.(stamp ?? selectedTime);
+            const value = target.levels.get(stamp);
             if (value == null) target.pane.clearCrosshairPosition();
-            else target.pane.setCrosshairPosition(value, event.time, target.series);
+            else target.pane.setCrosshairPosition(value, stamp, target.series);
           }
         } finally { moving = false; }
       };

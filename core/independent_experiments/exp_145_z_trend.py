@@ -99,7 +99,8 @@ def _trend(inputs: RunInputs, output: ExperimentOutput, primary: list[ZPoint],
         if min(point.z, higher.z) > extreme or max(point.z, higher.z) < -extreme:
             output["signals"].append(observation(
                 inputs, point.bar, "z-confluence", "OBSERVE", "aligned-extremes",
-                {"z_1h": point.z, "z_4h": higher.z, "4h_first_known_at": higher.bar.available_at}))
+                {"z_1h": point.z, "z_4h": higher.z, "4h_time": higher.bar.opened_at,
+                 "4h_first_known_at": higher.bar.available_at}))
     study(output, "z-confluence", eligible, required_bars=PRESETS[inputs.preset].lookback,
           reason="Completed 1h and 4h scores with full lookback are required for confluence")
 

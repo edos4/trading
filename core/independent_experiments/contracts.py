@@ -118,6 +118,7 @@ class RunInputs(FrozenModel):
     calendar: str = Field(min_length=1)
     start_date: date
     end_date: date
+    effective_daily_end: date | None = None
     sample: Sample = "training"
     streams: tuple[FrozenStream, ...]
     execution: Execution = Execution()
@@ -128,6 +129,8 @@ class RunInputs(FrozenModel):
     def validate_run(self) -> RunInputs:
         if self.start_date > self.end_date:
             raise ValueError("Start date must be on or before end date")
+        if self.effective_daily_end and self.effective_daily_end > self.end_date:
+            raise ValueError("Effective daily end must be within the requested history")
         if len(self.streams) != len({stream.interval for stream in self.streams}):
             raise ValueError("Use one frozen stream per interval")
         zone = ZoneInfo(self.session_tz)
@@ -155,6 +158,7 @@ class RunInputs(FrozenModel):
 
 class ExperimentOutput(TypedDict):
     source_id: str
+    implementation: Literal["custom code"]
     code_version: str
     evidence_version: str
     symbol: str
