@@ -781,6 +781,7 @@ def _engine_hash() -> str:
     root = Path(__file__).resolve().parents[2]
     paths = [*Path(__file__).parent.glob("*.py"), *(root / "core/independent_experiments").glob("*.py"),
              root / "core/market.py", root / "core/pattern_edit_worker.py", root / "indicators/_math.py",
+             root / "indicators/__init__.py",
              root / "data/db.py", root / "data/history.py"]
     for package in ("numpy", "pandas", "pydantic"):
         digest.update(f"{package}={version(package)}".encode())

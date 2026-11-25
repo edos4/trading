@@ -358,7 +358,8 @@ window.TVChart = (function createTVChart(preferences = {}) {
         const left = anchor == null ? null : anchor+pair.offset*width;
         const right = left == null ? null : left+pair.width*width;
         const prior = snapshot.previous;
-        rectangle(left, right, prior.low, prior.high, pair.border, (prior.high+prior.low)/2, "");
+        const zone = (panel.zones || []).find(item => item.start <= snapshot.time && snapshot.time <= item.end);
+        rectangle(left, right, prior.low, prior.high, pair.border, snapshot.midpoint ?? zone?.middle, "");
         if (left != null) {
           [prior, snapshot.developing].forEach((bar, index) => {
             const center = left+(index+1)*pair.width*width/3;
@@ -371,7 +372,8 @@ window.TVChart = (function createTVChart(preferences = {}) {
             context.stroke();
             context.fillRect(center-width*1.4, y(Math.max(bar.open,bar.close)),
                              width*2.8, Math.max(1, y(Math.min(bar.open,bar.close))-y(Math.max(bar.open,bar.close))));
-            context.fillText(index ? "Developing" : "Previous", center-width*3, y(bar.high)-7);
+            const label = !index ? "Previous" : snapshot.complete_so_far === false ? "Developing (partial)" : "Developing";
+            context.fillText(label, center-width*3, y(bar.high)-7);
           });
         }
       }
