@@ -794,12 +794,15 @@ def _merge(summary: dict, result: dict) -> None:
     for outcome in result["outcomes"]:
         total = summary["variants"][outcome["variant"]].setdefault("outcomes",{}).setdefault(
             str(outcome["horizon"]), {"complete":0,"censored":0,"positive":0,
-                                      "sum_return_pct":0.0,"sum_mae_pct":0.0,"sum_mfe_pct":0.0})
+                                      "excursion_count":0, "sum_return_pct":0.0,"sum_mae_pct":0.0,"sum_mfe_pct":0.0})
         if outcome["complete"]:
             total["complete"] += 1
             total["positive"] += int(outcome["return_pct"] > 0)
-            for key in ("return_pct","mae_pct","mfe_pct"):
-                total["sum_"+key] += outcome[key]
+            total["sum_return_pct"] += outcome["return_pct"]
+            if outcome["mae_pct"] is not None and outcome["mfe_pct"] is not None:
+                total["excursion_count"] += 1
+                total["sum_mae_pct"] += outcome["mae_pct"]
+                total["sum_mfe_pct"] += outcome["mfe_pct"]
         else:
             total["censored"] += 1
     # Store per-date DELTAS, then take a cumulative sum when presenting. This
@@ -816,7 +819,7 @@ def _merge(summary: dict, result: dict) -> None:
         curve = summary["equity"].setdefault(name, {})
         previous = 0.0
         for day, pnl in sorted(days.items()):
-            curve[day] = curve.get(day, 0.0) + pnl - previous
+            curve[day] = curve.get(day, 0.0) + (pnl - previous)
             previous = pnl
 
 
@@ -835,10 +838,18 @@ def _block_interval(points: list[dict], market: str) -> dict:
             day += timedelta(days=1)
     size = 20
     count = len(changes) // size
-    result = {"block_sessions":size, "complete_blocks":count, "unused_tail":len(changes)%size}
+    result = {"block_sessions":size, "complete_blocks":count, "unused_tail":0}
     if count >= 4:
-        means = np.reshape(changes[:count*size], (count,size)).mean(axis=1)
-        draws = np.random.default_rng(414).choice(means, size=(1000,count)).mean(axis=1)
+        # Circular blocks give every session equal weight, including the tail.
+        n = len(changes)
+        prefix = np.cumsum([0.0, *changes, *changes[:size-1]])
+        rng = np.random.default_rng(414)
+        starts = rng.integers(n, size=(1000, count))
+        totals = (prefix[starts + size] - prefix[starts]).sum(axis=1)
+        if tail := n % size:
+            start = rng.integers(n, size=1000)
+            totals += prefix[start + tail] - prefix[start]
+        draws = totals / n
         result["mean_daily_pnl_95"] = np.quantile(draws,[.025,.975]).tolist()
     return result
 
@@ -853,9 +864,11 @@ def _present(summary: dict, request: BatchRequest, *, final: bool = False) -> di
         if values.get("outcomes"):
             for outcomes in values.get("outcomes",{}).values():
                 count = outcomes["complete"]
-                for key in ("return_pct","mae_pct","mfe_pct"):
-                    outcomes["mean_"+key] = outcomes["sum_"+key]/count if count else None
+                outcomes["mean_return_pct"] = outcomes["sum_return_pct"]/count if count else None
                 outcomes["positive_fraction"] = outcomes["positive"]/count if count else None
+                measured = outcomes["excursion_count"]
+                for key in ("mae_pct","mfe_pct"):
+                    outcomes["mean_"+key] = outcomes["sum_"+key]/measured if measured else None
         if values["kind"] != "trades":
             continue
         if values["gross_loss"]:
@@ -875,7 +888,7 @@ def _present(summary: dict, request: BatchRequest, *, final: bool = False) -> di
                           realized_without_best_three=values["realized_pnl"] - sum(by_symbol[s] for s in best))
         finite = values["account_model"] == "finite-cash"
         base = request.initial_capital if finite else 0.0
-        pnl, peak, max_dd, max_dollars = 0.0, base, 0.0, 0.0
+        pnl = peak_pnl = max_dd = max_dollars = 0.0
         gross = net = basis = peak_basis = 0.0
         points = []
         for day, delta in sorted(view["equity"].get(name, {}).items()):
@@ -886,9 +899,10 @@ def _present(summary: dict, request: BatchRequest, *, final: bool = False) -> di
             basis += change[2]
             peak_basis = max(peak_basis, basis)
             equity = base + pnl
-            peak = max(peak, equity)
-            max_dd = max(max_dd, 100 * (peak - equity) / peak if peak > 0 else 0)
-            drawdown = peak - equity
+            peak_pnl = max(peak_pnl, pnl)
+            drawdown = peak_pnl - pnl
+            if finite:
+                max_dd = max(max_dd, 100 * drawdown / (base + peak_pnl))
             max_dollars = max(max_dollars, drawdown)
             points.append({"date": day, "equity": equity if finite else None, "pnl": pnl,
                            "drawdown": drawdown, "gross_exposure": gross, "net_exposure": net})

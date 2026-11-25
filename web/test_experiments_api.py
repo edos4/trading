@@ -400,6 +400,21 @@ def test_cash_portfolio_reserves_at_decision_and_recycles_only_executed_proceeds
     assert client.get(root, params={"holdout": True}).status_code == 400
 
 
+def test_cash_portfolio_keeps_small_fill_gains_on_a_large_cash_balance():
+    from analysis.experiment_portfolio import _allocate
+
+    request = BatchRequest(start_date="2021-06-01", end_date="2021-06-11", initial_capital=1e12,
+                           position_notional=1, idempotency_key="cash-precision")
+    fill = {"entry_date": "2021-06-02", "qty": 1, "entry_price": .5, "entry_fee": .00001}
+    closed = {**fill, "exit_date": "2021-06-03", "exit_price": .50005, "fees": .00002}
+    opened = {**fill, "current": .50002}
+    account = _allocate([("2021-06-01", "A", closed), ("2021-06-01", "B", opened)], request)
+    assert account["realized_pnl"] == pytest.approx(.00003)
+    assert account["unrealized_pnl"] == pytest.approx(.00001)
+    assert account["net_pnl"] == pytest.approx(.00004)
+    assert account["return_pct"] == pytest.approx(4e-15, abs=1e-25)
+
+
 def test_exit_fill_and_decision_are_independent(app_client):
     client, _, service = app_client
     store = service.store
