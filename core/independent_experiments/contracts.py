@@ -74,12 +74,13 @@ class FrozenStream(FrozenModel):
 
     def through(self, end: date, session_tz: str) -> FrozenStream:
         zone = ZoneInfo(session_tz)
+        prefix = tuple(bar for bar in self.bars if bar.session_date <= end
+                       and datetime.fromtimestamp(bar.available_at, timezone.utc).astimezone(zone).date() <= end)
         return self.model_copy(update={
-            "bars": tuple(bar for bar in self.bars if bar.session_date <= end
-                          and datetime.fromtimestamp(bar.available_at, timezone.utc).astimezone(zone).date() <= end),
-            # Full-snapshot missing counts would disclose future coverage in training.
+            "bars": prefix,
+            # Full-snapshot coverage and failure reasons can depend on holdout bars.
             "missing_bars": 0,
-            "reason": None if self.bars else self.reason,
+            "reason": None if prefix else f"No completed {self.interval} bars through {end}",
         })
 
 
