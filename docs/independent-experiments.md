@@ -141,7 +141,7 @@ DeepSeek v4.1 Flash should update the two tables below **in this document** as i
 
 - [x] P0 · Source review
 - [x] P1 · Standalone contract and data
-- [ ] P2 · 406 end to end
+- [x] P2 · 406 end to end
 - [ ] P3 · Other five programs
 - [ ] P4 · All folders and parallel execution
 - [ ] P5 · Display, persistence and history
@@ -151,7 +151,7 @@ DeepSeek v4.1 Flash should update the two tables below **in this document** as i
 | --- | --- | --- | --- |
 | P0 · Source review | Pin six IDs, video/writeup hashes, native intervals and rule/visual evidence rows. Include alternative versions and missing rules. Capture the current daily behavior for legacy comparison. | Verified | 2026-11-25. [Pinned review, frames, rule ledger and daily baseline](verification/independent-experiments/source-review.md). Verified video bytes and both text pins for all six against `11adbf4`. Daily baseline suites passed 120 tests. Next, implement immutable timestamped inputs and reader. |
 | P1 · Standalone contract and data | Land the input/result types, per-module CLI convention, fixture format and interval-aware frozen reader. Prove round-trip timestamps, session boundaries, multi-frame aggregation, missing input and no network in fixture mode. | Verified | 2026-11-25. `core/independent_experiments/{contracts,cli,history}.py`, `core/experiments/store.py`, and `core/fixtures/independent_experiments/input-v1.json`. Timestamp, warmup, CLI, session and freeze checks are in `core/test_independent_experiments.py`. [History verification](verification/independent-experiments/history.md). Next, implement and wire the 406 program. |
-| P2 · 406 end to end | Implement 406, its four source charts and first native descriptor. Prove CLI/direct/selected-folder parity and a mixed All folders run with ordinary 040. Save the chart comparison. | Pending | Follow P1. Use the OR and grid fixtures. |
+| P2 · 406 end to end | Implement 406, its four source charts and first native descriptor. Prove CLI/direct/selected-folder parity and a mixed All folders run with ordinary 040. Save the chart comparison. | Verified | 2026-11-25. `exp_406_ema_panels.py`, CLI fixture `406.json`, checked registry, shared replay, selected and mixed service paths and authenticated chart. [Verification](verification/independent-experiments/406.md). Next, implement 110. |
 | P3 · Other five programs | Complete one source row at a time, with its own module, positive and near-miss fixtures, CLI/direct parity, chart comparison and source references. Each completed row resumes independently. | Pending | After P2 start 110, then 056, 145, 353 and 048. |
 | P4 · All folders and parallel execution | Register all six, run the real default form flow and one batch with both ordinary and custom sources. Prove overlap, deterministic output, partial coverage, error isolation, cancellation and retry. | Pending | Use the mixed-batch acceptance test in section 3. |
 | P5 · Display, persistence and history | Inspect all six through the normal tabs and chart dialog. Reopen and export a saved run, including one with no trades. Verify an old daily batch, an edited revision, an ordinary-only run and 184. | Pending | Check each source row against its actual rendered chart and export. |
@@ -159,7 +159,7 @@ DeepSeek v4.1 Flash should update the two tables below **in this document** as i
 
 | ID | Evidence and unresolved items | Standalone + fixture | Selected and All folders parity | Render vs. source | Next action |
 | --- | --- | --- | --- | --- | --- |
-| 406 | OR and poster order verified. Interval and fills are conventions. | Pending | Pending | Pending | Build common-warmup EMA replay and grid fixture. |
+| 406 | OR and poster order verified. Interval and fills are conventions. | Verified via `406.json` including an OR-only entry, suppression and a down-cross above EMA100. | Complete domain JSON parity, numeric 406 dispatch forbidden, 040 ran in the same mixed manifest. | [Desktop](verification/independent-experiments/406-desktop.jpg) and [narrow](verification/independent-experiments/406-narrow.jpg) vs. source 0.00s. | Verify again with all six and threaded jobs in P4. |
 | 110 | 25%/2× replay and 35%/1.2× editor separated. Wick sign, stop and 2R pricing documented. | Pending | Pending | Pending | Implement ordered session state and strict volume fixture. |
 | 056 | Own 115.95–117.78s script verified. Pivot timing and priced exits unresolved. | Pending | Pending | Pending | Implement source-specific baseline, presets and observations. |
 | 145 | Own 115.94–117.78s script and 252.95s table verified. Pivot timing and priced exits unresolved. | Pending | Pending | Pending | Implement own baseline and table, then compare numeric features. |

@@ -707,6 +707,14 @@ class ExperimentStore:
                 raise KeyError("No frozen history for this symbol")
             return unpacked(row["payload"])
 
+    def result(self, batch_id: str, source: str, symbol: str) -> dict:
+        with self.connect() as con:
+            row = con.execute("SELECT payload FROM results WHERE batch=? AND source=? AND symbol=?",
+                              (batch_id, source, symbol)).fetchone()
+        if row is None:
+            raise KeyError("No saved result for this symbol")
+        return unpacked(row["payload"])
+
     def trade_decisions(self, batch_id: str, source: str, position: dict) -> tuple[dict, dict]:
         """Recover entry evidence and the exit trigger from the holding's frozen sample."""
         entry = position.get("evidence") or {}

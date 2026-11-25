@@ -90,6 +90,7 @@ class Execution(FrozenModel):
     slippage_pct: float = Field(0.0005, ge=0, lt=0.1)
     end_policy: Literal["keep-open", "force-close"] = "keep-open"
     short_policy: Literal["exclude", "assume-borrow"] = "exclude"
+    participation: float = Field(0.01, gt=0, le=1)
 
 
 class RunInputs(FrozenModel):
@@ -156,8 +157,8 @@ class ExperimentOutput(TypedDict):
     outcomes: list[dict]
     logs: list[dict]
     variants: dict[str, dict]
-    equity: list[dict]
-    exposure: list[dict]
+    equity: dict
+    exposure: dict
     performance: dict | None
 
 

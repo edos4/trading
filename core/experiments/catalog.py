@@ -26,6 +26,7 @@ def sources() -> tuple[dict, ...]:
 
 def catalog(additional: tuple[dict, ...] = ()) -> list[dict]:
     from core.experiments.adapters import definition
+    from core.independent_experiments.registry import checked_descriptor
 
     reviewed = json.loads(MANIFEST.with_name("reviewed_sources.json").read_text())
     output = []
@@ -38,6 +39,8 @@ def catalog(additional: tuple[dict, ...] = ()) -> list[dict]:
             pinned = reviewed.get(str(source["number"]), {})
             if any(pinned.get(name) != source[name] for name in ("writeup_sha256","plan_sha256")):
                 implementation.update(availability="blocked", blocker="Writeup or integration plan changed; re-review the adapter and its source pins before running")
+            elif descriptor := checked_descriptor(source):
+                implementation["native"] = descriptor
         output.append({
             **{key: value for key, value in source.items()
                if key not in {"writeup", "plan"}},

@@ -42,8 +42,17 @@ def app_client(tmp_path):
 
 
 def completed(service):
-    return service.submit(BatchRequest(start_date="2021-06-01",end_date="2021-11-30",
-                                      idempotency_key="http-test"),background=False)
+    return legacy_batch(service, key="http-test")
+
+
+def legacy_batch(service, *, key, holdout=None):
+    request = BatchRequest(start_date="2021-06-01", end_date="2021-11-30", holdout_start=holdout,
+                           idempotency_key=key)
+    manifest = [{key: value for key, value in source.items() if key != "native"} for source in service.catalog()
+                if source["number"] in {406, 442}]
+    batch_id, _ = service.store.create(request.model_dump(mode="json"), manifest)
+    service.execute(batch_id)
+    return service.snapshot(batch_id)
 
 
 def test_page_catalog_and_auth(app_client):
@@ -333,8 +342,7 @@ def test_cancel_and_conflict_are_http_errors_not_generic_server_failures(app_cli
 
 def test_holdout_evidence_and_export_are_separate(app_client):
     client, _, service = app_client
-    batch = service.submit(BatchRequest(start_date="2021-06-01", end_date="2021-11-30",
-        holdout_start="2021-09-01", short_policy="assume-borrow", idempotency_key="holdout-test"), background=False)
+    batch = legacy_batch(service, key="holdout-test", holdout="2021-09-01")
     src = next(s["id"] for s in catalog() if s["number"] == 406)
     path = f"/api/experiments/runs/{batch['id']}/folders/{src}"
     assert batch["progress"]["evaluation"]["holdout_start"] == "2021-09-01"
@@ -541,3 +549,29 @@ def test_trade_dna_chart_preserves_confirmed_levels_and_cover_reason(app_client)
     assert levels["stop"] == pytest.approx(108.2*1.001)
     assert levels["Weekly resistance"] == 108 and levels["target"] == 80
     assert chart["event_evidence"]["consolidation_start"] == history[signal-2]["date"]
+
+
+def test_native_ema_chart_reads_saved_program_output(app_client):
+    from core.independent_experiments import exp_406_ema_panels
+    from core.test_independent_experiments import fixture_inputs, raw_daily
+
+    client, _, service = app_client
+    inputs = fixture_inputs("406")
+    service.loader = lambda *_: raw_daily(inputs)
+    source = exp_406_ema_panels.SOURCE_ID
+    batch = service.submit(BatchRequest(start_date=inputs.start_date, end_date=inputs.end_date,
+                                        source_ids=[source], idempotency_key="native-chart"), background=False)
+    root = f"/api/experiments/runs/{batch['id']}/folders/{source}"
+    saved = service.store.result(batch["id"], source, inputs.symbol)
+    assert client.get(root).json()["source"]["native"]["label"] == "custom code"
+    record, = client.get(root + "/records?kind=trades").json()["rows"]
+    assert record["signal_time"] < record["entry_time"] < record["exit_time"]
+    with patch("data.history.load_daily_bars", side_effect=AssertionError("Chart must use frozen data")):
+        card = client.get(root + f"/chart?symbol=SPY&record={record['cursor']}")
+        assert card.status_code == 200, card.text
+        assert card.json()["custom_chart"] == saved["custom_chart"]
+        assert card.json()["record"] == record | {"record_kind": "trades"}
+        assert card.json()["event_evidence"] == record["evidence"]
+        assert client.get(root + "/chart?symbol=SPY").json()["custom_chart"] == saved["custom_chart"]
+    exported = client.get(root + "/export")
+    assert json.loads(exported.text.splitlines()[0])["source"]["native"]["label"] == "custom code"

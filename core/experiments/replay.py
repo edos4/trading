@@ -88,6 +88,24 @@ def _output(symbol: str, length: int) -> dict:
             "equity": {}, "exposure": {}, "variants": {}, "coverage": {"bars": length}}
 
 
+def replay_daily_panels(symbol: str, df: pd.DataFrame, request: BatchRequest,
+                        panels: list[Variant], *, cancel: Callable[[], bool]) -> dict:
+    """Replay caller-supplied daily decisions under the shared execution policy."""
+    output = _output(symbol, len(df))
+    effective = evaluable_session(request.market, request.end_date, closed_through=request.end_date)
+    tape = DailyTape.prepare(df, request.market)
+    start = request.start_date.isoformat()
+    output["coverage"]["in_range_bars"] = int((df.date >= start).sum())
+    for panel in panels:
+        if cancel():
+            raise Cancelled()
+        if len(df) <= panel.warmup or not output["coverage"]["in_range_bars"]:
+            output["variants"][panel.name] = {"status": "insufficient-history", "required_bars": panel.warmup + 1}
+            continue
+        _variant(symbol, df, request, panel, output, cancel, tape, effective)
+    return output
+
+
 def replay(number: int, symbol: str, df: pd.DataFrame, request: BatchRequest,
            *, cancel: Callable[[], bool] = lambda: False, tape: DailyTape | None = None,
            specification: dict | None = None, revision: dict | None = None,
@@ -411,7 +429,9 @@ def _variant(symbol: str, df: pd.DataFrame, request: BatchRequest, variant: Vari
         o, c = float(df.open.iloc[i]), float(df.close.iloc[i])
         if position and hold and pending is None and dates[i] >= date.fromisoformat(position["scheduled_exit"]):
             pending = ("exit", position["entry_index"], f"hold-{hold}")
-        if pending is not None:
+        if pending is not None and (
+            "available_at" not in df or df["opened_at"].iat[i] >= df["available_at"].iat[pending[1]]
+        ):
             action, signal_index, detail = pending
             pending = None
             if action == "add" and position is not None:
@@ -508,11 +528,13 @@ def _variant(symbol: str, df: pd.DataFrame, request: BatchRequest, variant: Vari
                 if atr_sized:
                     position["exit_trigger"] = {"date": day, "close": c, "active_stop": stop,
                                                 "reason": exit_reason, **variant.evidence(i)}
+                elif variant.policy.get("record_exit_trigger"):
+                    position["exit_trigger"] = {"date": day, "reason": exit_reason, **variant.evidence(i)}
                 pending = ("exit", i, exit_reason)
                 closing = -1 if position["action"] == "BUY" else 1
                 output["signals"].append(event(i, "exit-queued", closing,
                                                reason=exit_reason, evidence=position.get("exit_trigger") or variant.evidence(i)))
-            elif position is None and entry_side:
+            elif position is None and entry_side and pending is None:
                 direction = entry_side
                 stats["signal_count"] += 1
                 evidence = variant.evidence(i)

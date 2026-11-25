@@ -54,7 +54,7 @@ def _results(store, run_id):
 
 
 @pytest.mark.parametrize("number", [406, 40, 431, 120])
-def test_reviewed_revision_matches_native_and_spawned_pool(tmp_path, reviewed_tape, monkeypatch, number):
+def test_reviewed_daily_revision_matches_legacy_and_spawned_pool(tmp_path, reviewed_tape, monkeypatch, number):
     monkeypatch.setattr(CandidateRunner, "run", _reviewed_worker)
     monkeypatch.setattr(CandidateRunner, "available", lambda self: None)
     monkeypatch.setattr("core.experiments.service.ProcessPoolExecutor", lambda **kwargs: ProcessPoolExecutor(
@@ -66,7 +66,11 @@ def test_reviewed_revision_matches_native_and_spawned_pool(tmp_path, reviewed_ta
     if number == 431:
         bearish_pullback_tape(reviewed_tape)
     reference = _reference(service, number)
-    original = service.submit(_request(reference, reviewed_tape, "native"), background=False)
+    daily = service.checked_source(reference.source_id)
+    daily.pop("native", None)
+    original_id, _ = store.create(_request(reference, reviewed_tape, "legacy").model_dump(mode="json"), [daily])
+    service.execute(original_id)
+    original = service.snapshot(original_id)
     revision = service.submit(_request(reference, reviewed_tape, "draft", revision=reference), background=False)
     assert original["state"] == revision["state"] == "completed"
     native = _results(store, original["id"])
@@ -88,6 +92,7 @@ def test_reviewed_revision_matches_native_and_spawned_pool(tmp_path, reviewed_ta
     frozen = detail["source"]["revision"]
     assert frozen["bundle_hash"] == reference.bundle_hash and frozen["revision_id"] == reference.revision_id
     assert frozen["files"]["strategy.py"] and frozen["pins"]["writeup_sha256"]
+    assert "native" not in detail["source"]
     assert "revision" not in service.detail(original["id"], reference.source_id)["source"]
 
 

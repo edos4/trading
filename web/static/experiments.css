@@ -46,3 +46,13 @@
 #exp-chart-evidence summary{cursor:pointer}
 #exp-chart-evidence dl{display:grid;grid-template-columns:max-content 1fr;gap:.25rem 1rem;max-height:8rem;overflow:auto}
 #exp-chart-evidence dd{margin:0;overflow-wrap:anywhere}
+
+.exp-custom-label{color:var(--accent)}
+.exp-custom-chart{display:grid;min-width:0;gap:.75rem;padding-bottom:.5rem}
+.exp-custom-poster{grid-template-columns:repeat(2,minmax(0,1fr))}
+.exp-custom-panel{border:1px solid var(--border);border-radius:8px;min-width:0;overflow:hidden;background:#101719}
+.exp-custom-poster .exp-custom-panel{border-color:#287b43}
+.exp-custom-panel h3{margin:.6rem .75rem .35rem;font-size:.9rem}
+.exp-custom-legend{display:flex;flex-wrap:wrap;gap:.7rem;padding:0 .75rem .45rem;font-size:.78rem}
+.exp-custom-pane{height:270px}
+@media(max-width:690px){.exp-custom-poster{grid-template-columns:1fr}}
