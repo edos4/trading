@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% block title %}Experiments — Trading Bot{% endblock %}
 {% block content %}
-<link rel="stylesheet" href="/static/experiments.css?v=25" />
+<link rel="stylesheet" href="/static/experiments.css?v=26" />
 <section class="exp-heading">
   <div><p class="exp-eyebrow">Historical research</p><h1>Experiments</h1>
     <p class="muted">One batch, a separate result for every source folder.</p></div>
@@ -64,12 +64,15 @@
   <section class="panel exp-detail" aria-label="Selected folder">
     <div id="exp-empty" class="exp-empty"><span>↗</span><h2>Open an experiment</h2><p class="muted">Select a folder to edit its strategy.</p></div>
     <div id="exp-selected" hidden>
-      <div class="exp-detail-header"><div><p id="exp-folder-id" class="exp-eyebrow"></p><h2 id="exp-title"></h2></div><div class="exp-detail-actions"><button id="exp-watch" class="btn" type="button" hidden>Watch source</button><span id="exp-folder-state" class="exp-badge"></span></div></div>
+      <div class="exp-detail-header"><div><p id="exp-folder-id" class="exp-eyebrow"></p><h2 id="exp-title"></h2></div><div class="exp-detail-actions"><button id="exp-watch" class="btn" type="button" hidden>Watch source</button><span id="exp-implementation" class="exp-custom-label small" hidden></span><span id="exp-folder-state" class="exp-badge"></span></div></div>
       <p id="exp-scope" class="muted"></p><p id="exp-blocker" class="exp-blocker" hidden></p>
       <details id="exp-rules"><summary>Parameters, scope and assumptions</summary><pre id="exp-parameters"></pre><ul id="exp-assumptions"></ul><ul id="exp-limitations"></ul></details>
       <label id="exp-sample-label" hidden>Evaluation window<select id="exp-sample"><option value="training">Development window</option><option value="holdout">Reserved holdout</option></select></label>
       <div id="exp-stats" class="exp-stat-grid"></div>
-      <div class="exp-detail-toolbar"><span id="exp-coverage" class="muted small"></span><a id="exp-export" class="btn" hidden>Export complete results</a></div>
+      <div class="exp-detail-toolbar"><span id="exp-coverage" class="muted small"></span><div class="exp-detail-actions">
+        <div id="exp-native-chart" class="exp-detail-actions" hidden><label class="small">Chart symbol <select id="exp-chart-symbol"></select></label><button id="exp-chart-open" class="btn" type="button">Open chart</button></div>
+        <a id="exp-export" class="btn" hidden>Export complete results</a>
+      </div></div>
       <div class="tabs exp-tabs" role="tablist" aria-label="Experiment results">
         <button class="tab active" data-exp-tab="positions" role="tab" aria-controls="exp-table-wrap" aria-selected="true">Positions</button>
         <button class="tab" data-exp-tab="trades" role="tab" aria-controls="exp-table-wrap" aria-selected="false">Trades</button>
@@ -83,7 +86,7 @@
       <div id="exp-table-wrap" role="tabpanel"><p id="exp-table-note" class="muted small"></p><div class="table-wrap"><table id="exp-table"><thead></thead><tbody></tbody></table></div><button id="exp-more" class="btn" hidden>Load more rows</button></div>
       <section id="exp-performance" role="tabpanel" hidden>
         <section id="exp-cash-portfolios" hidden><h3>Cash-limited long portfolio</h3><p id="exp-cash-policy" class="muted small"></p><div id="exp-cash-results" class="table-wrap" aria-live="polite"></div></section>
-        <h3>Research results</h3><p class="muted small">Each variant has a separate book. Fixed-notional books give each symbol its own entry budget.</p><div id="exp-metrics"></div><label>Chart measure<select id="exp-chart-measure"><option value="performance">Performance</option><option value="drawdown">Drawdown (currency)</option><option value="gross_exposure">Gross exposure</option><option value="net_exposure">Net exposure</option></select></label><canvas id="exp-equity" height="260" aria-label="Equity curves for the selected experiment" role="img"></canvas><details><summary>Equity data</summary><pre id="exp-equity-data"></pre></details></section>
+        <h3>Research results</h3><div id="exp-metrics"></div><div id="exp-equity-controls"><p class="muted small">Each variant has a separate book. Fixed-notional books give each symbol its own entry budget.</p><label>Chart measure<select id="exp-chart-measure"><option value="performance">Performance</option><option value="drawdown">Drawdown (currency)</option><option value="gross_exposure">Gross exposure</option><option value="net_exposure">Net exposure</option></select></label><canvas id="exp-equity" height="260" aria-label="Equity curves for the selected experiment" role="img"></canvas><details><summary>Equity data</summary><pre id="exp-equity-data"></pre></details></div></section>
       <section id="exp-source-text" role="tabpanel" hidden>
         <div class="exp-source-layout">
           <figure class="exp-video-stage">
@@ -188,6 +191,6 @@
 {% block scripts %}
 <script>window.TB_PAGE = "experiments";</script>
 <script src="/static/vendor/lightweight-charts.standalone.production.js"></script>
-<script src="/static/tv_chart.js?v=31"></script>
-<script src="/static/experiments.js?v=21"></script>
+<script src="/static/tv_chart.js?v=32"></script>
+<script src="/static/experiments.js?v=22"></script>
 {% endblock %}

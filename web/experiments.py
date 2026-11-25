@@ -439,10 +439,22 @@ def register_experiment_routes(app, templates, ctx) -> None:
             source = detail["source"]
             if source.get("native") and not source.get("revision"):
                 saved = service.store.result(batch_id, source_id, symbol)
-                chosen = ("holdout" if evidence["record_kind"].startswith("holdout-") else "training") if evidence else sample
+                chosen = sample
+                if evidence:
+                    chosen = "holdout" if evidence["record_kind"].startswith("holdout-") else "training"
                 saved = saved.get("holdout", {}) if chosen == "holdout" else saved
                 if not saved:
                     raise KeyError(f"No saved {chosen} result for {symbol}")
+                digests = detail["provenance"].get("stream_digests", {}).get(symbol, {})
+                for interval, digest in digests.items():
+                    if interval not in saved["input_digests"]:
+                        continue
+                    stream = service.store.frozen_stream(batch_id, symbol, interval, expected_digest=digest)
+                    if chosen == "training" and detail["request"].get("holdout_start"):
+                        stream = stream.through(date.fromisoformat(saved["evidence"]["end_date"]),
+                                                saved["evidence"]["session_tz"])
+                    if stream.digest != saved["input_digests"][interval]:
+                        raise ValueError(f"Saved chart input does not match frozen {interval} history for {symbol}")
                 return {"custom_chart": saved["custom_chart"], "coverage": saved["coverage"],
                         "study_label": source["native"]["label"], "replay_id": batch_id,
                         "event_evidence": evidence.get("evidence") or evidence.get("exit_trigger"),
@@ -530,16 +542,25 @@ def register_experiment_routes(app, templates, ctx) -> None:
             return _failure(exc)
 
         def lines():
+            store = get_service().store
             yield json.dumps({"kind": "manifest", **detail}, allow_nan=False) + "\n"
-            for row in get_service().store.quarantined(batch_id):
+            for row in store.quarantined(batch_id):
                 yield json.dumps({"kind": "quarantine", **row}, allow_nan=False) + "\n"
+            if detail["source"].get("native"):
+                record_fields = KINDS | {"holdout"}
+                for saved in store.results(batch_id, source_id):
+                    for output in (saved, saved.get("holdout")):
+                        if output:
+                            result = {field: value for field, value in output.items() if field not in record_fields}
+                            yield json.dumps({"kind": "custom-result", "implementation": "custom code", **result},
+                                             allow_nan=False) + "\n"
             kinds = sorted(KINDS)
             if detail["request"].get("holdout_start"):
                 kinds.extend(["holdout-" + kind for kind in sorted(KINDS)])
             for kind in kinds:
                 after = 0
                 while True:
-                    page = get_service().store.evidence(batch_id, source_id, kind, after=after, limit=500)
+                    page = store.evidence(batch_id, source_id, kind, after=after, limit=500)
                     for row in page["rows"]:
                         yield json.dumps({"kind": kind, **row}, allow_nan=False) + "\n"
                     if page["next"] is None:

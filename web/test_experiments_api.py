@@ -4,6 +4,7 @@ from __future__ import annotations
 import json
 import threading
 import time
+from datetime import date
 from unittest.mock import patch
 
 import httpx
@@ -616,3 +617,78 @@ def test_start_all_forms_include_native_ordinary_and_blocked_rows(app_client, tm
         assert chart == current.store.result(batch_id, key, "SPY")["custom_chart"]
         records = client.get(folder + "/records", params={"kind": "signals"}).json()["rows"]
         assert records and records[0]["first_known_at"]
+
+
+def test_native_indicator_keeps_chart_without_signals_and_exports_frozen_result(app_client, monkeypatch):
+    from core.independent_experiments.exp_353_ema_pullback import SOURCE_ID
+    from core.independent_experiments.registry import DESCRIPTORS, PROGRAMS
+    from core.test_independent_experiments import fixture_inputs
+
+    client, _, service = app_client
+    fixture = fixture_inputs("353")
+    stream = fixture.stream("1h")
+    flat = stream.model_copy(update={"bars": tuple(
+        bar.model_copy(update={"open": 100.0, "close": 100.0, "high": 101.0, "low": 99.0})
+        for bar in stream.bars)})
+    service.loader = lambda *_: []
+    service.stream_loader = lambda _, __, intervals, **kwargs: tuple(
+        flat if interval == "1h" else fixture.stream(interval) for interval in intervals)
+    batch = service.submit(BatchRequest(start_date=fixture.start_date, end_date=fixture.end_date,
+                                        source_ids=[SOURCE_ID], idempotency_key="no-signal"), background=False)
+    root = f"/api/experiments/runs/{batch['id']}/folders/{SOURCE_ID}"
+    saved = service.store.result(batch["id"], SOURCE_ID, "SPY")
+    assert batch["state"] == "completed"
+    assert saved["performance"] is None and saved["trades"] == saved["signals"] == []
+    detail = client.get(root).json()
+    assert detail["run"]["summary"]["chart_symbols"] == ["SPY"]
+    assert detail["source"]["native"]["label"] == "custom code"
+    assert client.get(root + "/records?kind=signals").json()["rows"] == []
+
+    def forbidden(*args, **kwargs):
+        pytest.fail("Reopening a chart must use the saved output")
+
+    monkeypatch.setitem(PROGRAMS, SOURCE_ID, forbidden)
+    monkeypatch.setitem(DESCRIPTORS, SOURCE_ID, {**DESCRIPTORS[SOURCE_ID], "code_sha256": "changed"})
+    service.stream_loader = service.loader = forbidden
+    response = client.get(root + "/chart", params={"symbol": "SPY", "sample": "training"})
+    assert response.status_code == 200, response.text
+    assert response.json()["custom_chart"] == saved["custom_chart"]
+    exported = [json.loads(text) for text in client.get(root + "/export").text.splitlines()]
+    manifest, result = exported
+    assert manifest["source"]["native"]["code_sha256"] == saved["custom_chart"]["code_sha256"]
+    assert result["kind"] == "custom-result" and result["implementation"] == "custom code"
+    assert result["custom_chart"] == saved["custom_chart"]
+    assert result["performance"] is None and result["input_digests"] == saved["input_digests"]
+
+
+def test_native_holdout_record_selects_its_frozen_timestamped_chart(app_client):
+    from core.independent_experiments.exp_056_rolling_z import SOURCE_ID
+    from core.test_independent_experiments import fixture_inputs
+
+    client, _, service = app_client
+    fixture = fixture_inputs("056")
+    split = date.fromisoformat("2025-03-26")
+    service.loader = lambda *_: []
+    service.stream_loader = lambda _, __, intervals, **kwargs: tuple(fixture.stream(i) for i in intervals)
+    batch = service.submit(BatchRequest(start_date=fixture.start_date, end_date=fixture.end_date,
+                                        holdout_start=split, source_ids=[SOURCE_ID], idempotency_key="native-holdout"),
+                           background=False)
+    root = f"/api/experiments/runs/{batch['id']}/folders/{SOURCE_ID}"
+    saved = service.store.result(batch["id"], SOURCE_ID, "SPY")
+    record = client.get(root + "/records?kind=holdout-signals&limit=1&chronological=true").json()
+    cursor = record["rows"][0]["cursor"]
+    assert [row["timestamp"] for row in record["rows"]] == sorted(row["timestamp"] for row in record["rows"])
+    assert record["next"]
+    later = client.get(root + f"/records?kind=holdout-signals&chronological=true&after={record['next']}").json()
+    assert later["rows"][0]["timestamp"] >= record["rows"][0]["timestamp"]
+    assert client.get(root + "/chart?symbol=SPY").json()["custom_chart"] == saved["custom_chart"]
+    response = client.get(root + f"/chart?symbol=SPY&sample=training&record={cursor}")
+    assert response.status_code == 200, response.text
+    assert response.json()["custom_chart"] == saved["holdout"]["custom_chart"]
+    assert client.get(root + f"/chart?symbol=QQQ&record={cursor}").status_code == 400
+    samples = [json.loads(text) for text in client.get(root + "/export").text.splitlines()]
+    exports = [row for row in samples if row["kind"] == "custom-result"]
+    assert [row["sample"] for row in exports] == ["training", "holdout"]
+    for output in exports:
+        expected = saved if output["sample"] == "training" else saved["holdout"]
+        assert output["custom_chart"] == expected["custom_chart"]
