@@ -109,8 +109,8 @@
     if (!variant || variant.kind !== "trades") return null;
     const trades = Number(variant.trade_count);
     if (!Number.isFinite(trades) || trades <= 0) return null;
-    if (Number.isFinite(variant.win_rate)) return {value: 100 * variant.win_rate, trades};
     if (Number.isFinite(variant.wins)) return {value: 100 * variant.wins / trades, trades};
+    if (Number.isFinite(variant.win_rate)) return {value: 100 * variant.win_rate, trades};
     return null;
   }
   // Pool closed trades across a folder's trade variants. Averaging the variant
@@ -881,23 +881,27 @@
             " · peak entry cost " + number(b.peak_committed_basis) + " · fees " + number(b.fees) +
             " · slippage " + number(b.execution_shortfall) : " · unavailable (no supported fill)")));
         }
+        const interval = metrics.uncertainty;
+        const intervalText = interval?.mean_daily_pnl_95?.map(x => number(x)).join(" to ");
         const dl = node("dl");
         [["Account", metrics.account_model],["Currency",summary.currency],["Gross P&L",number(metrics.gross_pnl)],["Net P&L",number(metrics.net_pnl)],["Execution shortfall",number(metrics.execution_shortfall)],
           ["Realized",number(metrics.realized_pnl)],["Unrealized",number(metrics.unrealized_pnl)],
           ["Eligible symbol-days",number(metrics.eligible_symbol_days,0)],["Variant symbols",number(metrics.evaluated_symbols,0)],
           ...Object.entries(metrics.funnel || {}).map(([k,v])=>[label(k.replaceAll("_","-")),number(v,0)]),
-          ["Trades",metrics.trade_count],["Win rate",percent(metrics.win_rate == null ? null : metrics.win_rate * 100)],
+          ["Closed trades",number(metrics.trade_count, 0)],["Win rate",percent(variantWinRate(metrics)?.value)],
           ["Profit factor",metrics.profit_factor == null ? (metrics.profit_factor_status || "—") : number(metrics.profit_factor)],["Max drawdown (currency)",number(metrics.max_drawdown_cash)],
           ...(metrics.account_model === "finite-cash" ? [["Max NAV drawdown",percent(metrics.max_drawdown_pct)]] : []),
           ["Stale gross exposure",number(metrics.stale_exposure)],["Gross exposure",number(metrics.gross_exposure)],["Net exposure",number(metrics.net_exposure)],
           ["Peak concurrent entry cost (close)",number(metrics.peak_committed_basis)],
-          ["95% block interval, mean daily P&L",metrics.uncertainty?.mean_daily_pnl_95?.map(x=>number(x)).join(" to ") || "Requires four 20-session blocks"],
+          ["95% block interval, mean daily P&L",intervalText ?
+            intervalText + (interval.unused_tail ? ` (last ${interval.unused_tail} sessions excluded)` : "") :
+            interval ? "Requires four 20-session blocks" : "—"],
           ["Mean net P&L / close",number(metrics.expectancy)],["Median trade",number(metrics.median_pnl)],
           ["5th / 95th percentile",[number(metrics.p05_pnl),number(metrics.p95_pnl)].join(" / ")],
           ["Top realized contributors",Object.entries(metrics.best_symbols || {}).map(([s,p])=>s+" "+number(p)).join(", ") || "—"],
           ["Worst contributor",Object.entries(metrics.worst_symbol || {}).map(([s,p])=>s+" "+number(p)).join(", ") || "—"],
           ["Realized excluding top three symbols",number(metrics.realized_without_best_three)],["Average R",number(metrics.average_r)],
-          ...(metrics.r_count ? [["Losing trades (≤1R / >1–2R / >2R)",
+          ...(metrics.r_count && metrics.loss_r_0_to_1 != null ? [["Losing trades (≤1R / >1–2R / >2R)",
             [metrics.loss_r_0_to_1, metrics.loss_r_1_to_2, metrics.loss_r_over_2].join(" / ")]] : []),
           ["Long P&L",number(metrics.long_pnl)],["Short P&L",number(metrics.short_pnl)],["Borrow cost",number(metrics.borrow_fees)],["Fees",number(metrics.fees)],["Gross traded value",number(metrics.turnover)]].forEach(([key,value]) => {
           const pair = node("div"); pair.append(node("dt",key),node("dd",value)); dl.append(pair);
@@ -915,21 +919,33 @@
     const width = Math.max(canvas.clientWidth || 600, 300), height = 260;
     canvas.width = width * (window.devicePixelRatio || 1); canvas.height = height * (window.devicePixelRatio || 1);
     ctx.scale(window.devicePixelRatio || 1, window.devicePixelRatio || 1); ctx.clearRect(0,0,width,height);
-    const independent = Object.values(selectedSummary().variants || {}).some(v => v.account_model === "independent-fixed-notional");
+    const variants = selectedSummary().variants || {};
     const measure = $("exp-chart-measure").value || "performance";
-    const ordinate = point => measure === "performance" ? (independent ? point.pnl : point.equity) : point[measure];
-    const all = Object.values(curves).flat().filter(p=>Number.isFinite(ordinate(p)));
+    const series = Object.entries(curves).map(([name, curve]) => {
+      const fixed = variants[name]?.account_model === "independent-fixed-notional";
+      const field = measure === "performance" ? (fixed ? "pnl" : "equity") : measure;
+      const unit = measure === "performance" ? (fixed ? "cumulative P&L" : "NAV") : measure.replaceAll("_"," ");
+      const points = curve.filter(p => Number.isFinite(p[field])).map(p => ({date:p.date, value:p[field]}));
+      return {name, unit, points};
+    }).filter(s => s.points.length);
+    const all = series.flatMap(s => s.points);
     if (!all.length) return;
-    const dates = [...new Set(all.map(p => p.date))].sort(), first = Date.parse(dates[0]), duration = Math.max(1, Date.parse(dates.at(-1)) - first);
-    const lo = all.reduce((v,p)=>Math.min(v,ordinate(p)),Infinity), hi = all.reduce((v,p)=>Math.max(v,ordinate(p)),-Infinity), span = hi-lo || 1;
+    const dates = [...new Set(all.map(p => p.date))].sort(), first = Date.parse(dates[0]), duration = Date.parse(dates.at(-1)) - first;
+    const lo = all.reduce((v,p)=>Math.min(v,p.value),Infinity), hi = all.reduce((v,p)=>Math.max(v,p.value),-Infinity);
+    const x = day => duration ? 65 + (width-80)*(Date.parse(day)-first)/duration : width/2;
+    const y = value => hi > lo ? 20 + (height-55)*(hi-value)/(hi-lo) : height/2;
     ctx.fillStyle = "#8b9aab"; ctx.font = "11px monospace";
-    ctx.fillText(number(hi),0,15); ctx.fillText(number(lo),0,height-20);
-    ctx.fillText(dates[0],60,height-2); ctx.fillText(dates.at(-1),width-95,height-2);
+    ctx.fillText(number(hi),0,y(hi)); if (hi > lo) ctx.fillText(number(lo),0,y(lo));
+    ctx.fillText(dates[0],duration ? 60 : width/2-30,height-2);
+    if (duration) ctx.fillText(dates.at(-1),width-95,height-2);
     const colors = ["#3d8bfd","#3dd68c","#d4a017","#ca95ed"];
-    Object.entries(curves).forEach(([name, points],i) => {
-      ctx.strokeStyle = colors[i % colors.length]; ctx.beginPath();
-      points.filter(p=>Number.isFinite(ordinate(p))).forEach((p,j) => { const x=65+(width-80)*(Date.parse(p.date)-first)/duration, y=20+(height-55)*(hi-ordinate(p))/span; if(j) ctx.lineTo(x,y); else ctx.moveTo(x,y); }); ctx.stroke();
-      ctx.fillStyle = colors[i % colors.length]; ctx.fillText(name + " · " + (measure === "performance" ? (independent ? "cumulative P&L" : "NAV") : measure.replaceAll("_"," ")),75,15+i*14);
+    series.forEach(({name, unit, points}, i) => {
+      ctx.fillStyle = ctx.strokeStyle = colors[i % colors.length];
+      ctx.beginPath();
+      points.forEach((p,j) => { if(j) ctx.lineTo(x(p.date),y(p.value)); else ctx.moveTo(x(p.date),y(p.value)); });
+      ctx.stroke();
+      if (points.length === 1) ctx.fillRect(x(points[0].date)-2,y(points[0].value)-2,4,4);
+      ctx.fillText(name + " · " + unit,75,15+i*14);
     });
   }
   let chartRequest = 0;

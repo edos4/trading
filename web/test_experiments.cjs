@@ -17,7 +17,7 @@ class Element {
   get firstChild() { return this.children[0]; }
   setAttribute(key, value) { this.attributes[key] = value; }
   querySelector(selector) { return this.parts?.[selector]; }
-  getContext() { return {scale(){},clearRect(){},fillText(){},beginPath(){},lineTo(){},moveTo(){},stroke(){}}; }
+  getContext() { return {scale(){},clearRect(){},fillText(){},fillRect(){},beginPath(){},lineTo(){},moveTo(){},stroke(){}}; }
   set innerHTML(_) { throw new Error('Client must not render source text with innerHTML'); }
 }
 const elements = new Map();
@@ -295,6 +295,21 @@ vm.runInNewContext(fs.readFileSync(__dirname+'/static/experiments.js','utf8'),co
   assert.ok(calls.some(call=>call.url.endsWith('/406-ema/cash-portfolios?holdout=false')));
   assert.equal(get('exp-cash-portfolios').hidden,false);
   assert.ok(descendants(get('exp-cash-results')).some(el=>el.textContent==='-13.5%'));
+  // Saved summaries may have counts without a derived rate. Each book owns its curve.
+  const sample = batch.runs[0].summary;
+  Object.assign(sample.variants.book, {wins: 1, trade_count: 4, win_rate: undefined,
+    uncertainty: {mean_daily_pnl_95: [-1, 3], unused_tail: 2}});
+  sample.variants.other.account_model = 'finite-cash';
+  sample.equity = {book:[{date:'2020-06-01',pnl:-2,equity:null}], other:[{date:'2020-06-01',pnl:1,equity:101}]};
+  const labels = [];
+  const ctx = get('exp-equity').getContext();
+  ctx.fillText = text => labels.push(text);
+  get('exp-equity').getContext = () => ctx;
+  await poll(); await flush();
+  const bookMetrics = descendants(get('exp-metrics').children[0]);
+  assert.ok(bookMetrics.some(el => el.textContent === '25%'));
+  assert.ok(bookMetrics.some(el => el.textContent === '-1 to 3 (last 2 sessions excluded)'));
+  for (const label of ['book · cumulative P&L', 'other · NAV', '101', '-2']) assert.ok(labels.includes(label), label);
   batch.state='completed-with-blockers';
   await tabs.find(t=>t.dataset.expTab==='signals').events.click(); await flush();
   assert.match(get('exp-table-note').textContent,/1 of 1 rows/);

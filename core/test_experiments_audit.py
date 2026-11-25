@@ -391,3 +391,182 @@ def test_holdout_mutation_leaves_training_evidence_unchanged():
     assert first == second and untouched != changed
     assert all(t["signal_date"] >= str(req.holdout_start) for t in untouched["trades"])
     assert all(o["outcome_date"] < str(req.holdout_start) for o in first["outcomes"] if o["complete"])
+
+
+def test_performance_reconciles_overlapping_longs_shorts_and_costs(monkeypatch):
+    import numpy as np
+    import pytest
+    from core.experiments.adapters import Variant
+    from core.experiments.history import frame
+    from core.experiments.replay import replay
+    from core.experiments.service import _empty_summary, _merge, _present
+    from core.test_experiments import bars, request
+
+    rows = bars(6, flat=True)
+    for row, opening, closing in zip(rows, [100, 100, 100, 110, 110, 95], [100, 100, 120, 110, 95, 97]):
+        row.update(open=opening, close=closing, high=max(opening, closing), low=min(opening, closing))
+    req = request(start_date=rows[0]["date"], end_date=rows[-1]["date"], position_notional=1050,
+                  txn_cost_pct=.01, slippage_pct=.01, short_policy="assume-borrow", borrow_rate=.365)
+    summary = _empty_summary({"kind": "trades"})
+    for symbol, side, closes in (("A", 1, True), ("B", -1, True), ("C", -1, False)):
+        panel = Variant("book", 0, np.array([side, 0, 0, 0, 0, 0]), np.array([0, 0, closes, 0, 0, 0]),
+                        lambda i: {}, kind="trades")
+        monkeypatch.setattr("core.experiments.replay.variants", lambda *_: [panel])
+        _merge(summary, replay(406, symbol, frame(rows), req))
+    view = _present(summary, req, final=True)
+    stats = view["variants"]["book"]
+    # Ten shares per order. A closes at 108.90, B covers at 111.10,
+    # and C stays short through Monday at 97, six calendar days after entry.
+    expected = dict(realized_pnl=-85.98, unrealized_pnl=4.16, net_pnl=-81.82, gross_pnl=30,
+                    execution_shortfall=52, fees=51.9, borrow_fees=7.92, turnover=5190,
+                    long_pnl=58.01, short_pnl=-139.83, gross_exposure=970, net_exposure=-970,
+                    peak_committed_basis=3019.90, max_drawdown_cash=261.88, evaluated_symbols=3,
+                    eligible_symbol_days=18, trade_count=2, open_count=1, wins=1, win_rate=.5,
+                    profit_factor=58.01/143.99, expectancy=-42.99, median_pnl=-42.99,
+                    p05_pnl=-133.89, p95_pnl=47.91, realized_without_best_three=0)
+    for key, value in expected.items():
+        assert stats[key] == pytest.approx(value), key
+    assert stats["worst_symbol"] == pytest.approx({"B": -143.99})
+    assert stats["average_r"] is None and stats["max_drawdown_pct"] is None
+    points = view["equity"]["book"]
+    assert points[1]["gross_exposure"] == 3000 and points[1]["net_exposure"] == -1000
+    assert points[-1]["pnl"] == pytest.approx(stats["net_pnl"])
+
+
+def test_rejected_open_still_evaluates_close_and_untraded_bar_cannot_trigger_stop(monkeypatch):
+    import numpy as np
+    from core.experiments.adapters import Variant, setup_policy
+    from core.experiments.history import frame
+    from core.experiments.replay import replay
+    from core.test_experiments import bars, request
+
+    rows = bars(6, flat=True)
+    rows[3].update(low=60, volume=0)
+    panel = Variant("setup", 0, np.array([1, 1, 0, 0, 0, 0]), np.zeros(6),
+                    lambda i: {"stop_loss": 110 if i == 0 else 90}, kind="trades", policy=setup_policy())
+    monkeypatch.setattr("core.experiments.replay.variants", lambda *_: [panel])
+    result = replay(120, "X", frame(rows), request(start_date=rows[0]["date"], end_date=rows[-1]["date"]))
+    funnel = result["variants"]["setup"]["funnel"]
+    assert (funnel["raw"], funnel["rejected"], funnel["filled"], funnel["open"]) == (2, 1, 1, 1)
+    assert result["positions"][0]["signal_date"] == rows[1]["date"]
+    assert list(result["equity"]["setup"]) == [row["date"] for row in rows]
+
+
+def test_missing_sessions_accrue_short_borrow_and_keep_the_last_mark():
+    import pytest
+    from core.experiments.history import frame
+    from core.experiments.service import _empty_summary, _merge, _present
+    from core.test_experiments import bars, request
+
+    rows = bars(15, flat=True)
+    rows[4].update(low=95, open=96, high=97, close=96)
+    req = request(start_date=rows[4]["date"], end_date=rows[-1]["date"], short_policy="assume-borrow",
+                  txn_cost_pct=0, slippage_pct=0, borrow_rate=.365)
+    result = timed_gap_replay("X", frame(rows[:6] + rows[8:10]), req)
+    pos, = result["positions"]
+    summary = _empty_summary({"kind": "trades"})
+    _merge(summary, result)
+    view = _present(summary, req)
+    name = pos["variant"]
+    for point in view["equity"][name][1:]:
+        elapsed = (date.fromisoformat(point["date"]) - date.fromisoformat(pos["entry_date"])).days
+        expected = pos["qty"] * (pos["entry_price"] - 100 - .001 * elapsed * pos["entry_price"])
+        assert point["pnl"] == pytest.approx(expected)
+        assert point["net_exposure"] == -100 * pos["qty"]
+    assert [p["date"] for p in view["equity"][name]] == [r["date"] for r in rows[4:]]
+    assert pos["mark_date"] == rows[9]["date"]
+    assert pos["date"] == rows[-1]["date"] and pos["elapsed_sessions"] == 9
+    assert pos["unrealized_pnl"] == pytest.approx(view["equity"][name][-1]["pnl"])
+    assert view["variants"][name]["net_pnl"] == pytest.approx(pos["unrealized_pnl"])
+
+
+def test_outcomes_keep_observable_returns_and_exclude_incomplete_excursions():
+    import pytest
+    from core.experiments.history import frame
+    from core.experiments.service import _empty_summary, _merge, _present
+    from core.test_experiments import bars, request
+
+    rows = bars(26, flat=True)
+    rows[4].update(low=102, open=103, high=104, close=103)
+    rows[25].update(open=110, high=111)
+    req = request(start_date=rows[4]["date"], end_date=rows[-1]["date"])
+    summary = _empty_summary({"kind": "trades"})
+    for symbol, history in (("A", rows), ("B", rows[:10] + rows[11:])):
+        result = timed_gap_replay(symbol, frame(history), req)
+        _merge(summary, result)
+    outcome = _present(summary, req)["variants"]["fvg-geometry"]["outcomes"]["20"]
+    assert outcome["complete"] == 2 and outcome["excursion_count"] == 1
+    assert outcome["mean_return_pct"] == pytest.approx(100 * (110 / 99.8 - 1))
+    assert outcome["mean_mfe_pct"] == pytest.approx(outcome["mean_return_pct"])
+    assert outcome["mean_mae_pct"] == pytest.approx(100 * (98.8 / 99.8 - 1))
+
+
+def test_daily_pnl_interval_includes_the_last_partial_block():
+    from core.experiments.service import _block_interval
+    from core.test_experiments import bars
+
+    points = [{"date": row["date"], "pnl": 0} for row in bars(81)]
+    points[-1]["pnl"] = 8100
+    assert "mean_daily_pnl_95" not in _block_interval(points[:79], "us")
+    interval = _block_interval(points, "us")
+    lo, hi = interval["mean_daily_pnl_95"]
+    assert interval["complete_blocks"] == 4 and interval["unused_tail"] == 0
+    assert lo == 0 and hi >= 100
+
+
+def test_finite_drawdown_preserves_small_losses_and_benchmark_first_traded_close(monkeypatch):
+    import numpy as np
+    import pytest
+    from core.experiments.adapters import Variant
+    from core.experiments.history import frame
+    from core.experiments.replay import replay
+    from core.experiments.service import _empty_summary, _merge, _present
+    from core.test_experiments import bars, request
+
+    rows = bars(3, flat=True)
+    rows[0]["volume"] = 0
+    rows[2].update(open=100, close=100 - .000001)
+    panel = Variant("cash", 0, np.array([0, 1, 0]), np.zeros(3), lambda i: {},
+                    kind="trades", policy={"cash_account": True})
+    monkeypatch.setattr("core.experiments.replay.variants", lambda *_: [panel])
+    req = request(start_date=rows[0]["date"], end_date=rows[-1]["date"],
+                  txn_cost_pct=0, slippage_pct=0, initial_capital=1e12)
+    result = replay(40, "SPY", frame(rows), req)
+    summary = _empty_summary({"kind": "trades"})
+    _merge(summary, result)
+    stats = _present(summary, req)["variants"]["cash"]
+    assert result["control"]["positions"][0]["signal_date"] == rows[1]["date"]
+    assert stats["max_drawdown_cash"] == pytest.approx(.00005)
+    assert stats["max_drawdown_pct"] == pytest.approx(5e-15, abs=1e-22)
+    assert stats["benchmark"]["net_pnl"] == pytest.approx(-.00005)
+    assert stats["benchmark"]["net_difference"] == 0
+
+
+def test_two_leg_short_counts_triggers_and_uses_each_legs_entry_cost(monkeypatch):
+    import numpy as np
+    import pytest
+    from core.experiments.adapters import Variant, pyramid_policy
+    from core.experiments.history import frame
+    from core.experiments.replay import replay
+    from core.experiments.service import _empty_summary, _merge, _present
+    from core.test_experiments import bars, request
+
+    rows = bars(5, flat=True)
+    rows[1]["open"] = 100
+    rows[2].update(open=90, low=89, close=95)
+    rows[4].update(open=130, high=131)
+    panel = Variant("short", 0, np.array([-1, -1, 0, 0, 0]), np.array([0, 0, 0, 1, 0]),
+                    lambda i: {"stop_loss": 120}, kind="trades", policy=pyramid_policy())
+    monkeypatch.setattr("core.experiments.replay.variants", lambda *_: [panel])
+    req = request(start_date=rows[0]["date"], end_date=rows[-1]["date"], position_notional=1000,
+                  txn_cost_pct=0, slippage_pct=0, short_policy="assume-borrow", borrow_rate=.365)
+    summary = _empty_summary({"kind": "trades"})
+    _merge(summary, replay(431, "X", frame(rows), req))
+    stats = _present(summary, req)["variants"]["short"]
+    funnel = stats["funnel"]
+    assert funnel["raw"] == funnel["eligible"] == 2
+    assert funnel["filled"] == funnel["additions_filled"] == funnel["closed"] == 1
+    assert stats["borrow_fees"] == pytest.approx(2.4)
+    assert stats["gross_pnl"] == pytest.approx(-350)
+    assert stats["average_r"] == pytest.approx(-352.4 / 250)
+    assert stats["loss_r_1_to_2"] == 1 and stats["peak_committed_basis"] == 950
