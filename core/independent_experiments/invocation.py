@@ -5,10 +5,17 @@ from datetime import timedelta
 from typing import Callable
 
 from core.experiments.contracts import BatchRequest
+from core.experiments.replay import Cancelled
 from core.independent_experiments.contracts import Execution, FrozenStream, RunInputs
 from core.independent_experiments.history import CALENDARS
 from core.independent_experiments.registry import program
 from core.market import get_market
+
+
+class PartialInvocation(RuntimeError):
+    def __init__(self, output: dict, error: Exception):
+        super().__init__(f"{type(error).__name__}: {error}")
+        self.output = output
 
 
 def invoke(source: dict, symbol: str, streams: tuple[FrozenStream, ...],
@@ -28,4 +35,10 @@ def invoke(source: dict, symbol: str, streams: tuple[FrozenStream, ...],
     training_end = request.holdout_start - timedelta(days=1)
     prefix = tuple(stream.through(training_end, zone) for stream in streams)
     output = evaluate(request.start_date, training_end, "training", prefix)
-    return {**output, "holdout": evaluate(request.holdout_start, request.end_date, "holdout", streams)}
+    try:
+        holdout = evaluate(request.holdout_start, request.end_date, "holdout", streams)
+    except Cancelled:
+        raise
+    except Exception as exc:
+        raise PartialInvocation(output, exc) from exc
+    return {**output, "holdout": holdout}

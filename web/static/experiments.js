@@ -1062,6 +1062,9 @@
       else if ($("exp-run-scope").value === "selected") {
         if (!state.selected) throw new Error("Choose an experiment first.");
         draft.source_ids = [state.selected];
+      } else if ($("exp-run-scope").value === "custom") {
+        draft.source_ids = customSourceIds();
+        if (!draft.source_ids.length) throw new Error("Custom code is unavailable in this catalog.");
       }
       if (revision) draft.revision = revision;
       const signature=JSON.stringify(draft);
@@ -1074,7 +1077,7 @@
       state.pendingSubmission=null;
       renderBatch(); await savedBatches(); if(state.selected) await selectSource(state.selected);
     } catch(error) { message(error); } finally {
-      state.submitting=false; $("exp-run").disabled=Boolean(state.batch && !terminal(state.batch.state));
+      state.submitting=false; renderRunScope();
       if (state.tab === "adjustments") renderWorkspace();
     }
   }
@@ -1087,8 +1090,13 @@
   });
   $("exp-search").addEventListener("input",renderFolders); $("exp-filter").addEventListener("change",renderFolders);
   $("exp-shorts").addEventListener("change",renderFolders);
+  const customSourceIds = () => state.catalogSources.filter(source => source.native?.label === "custom code").map(source => source.id);
   function renderRunScope() {
-    $("exp-run").textContent = $("exp-run-scope").value === "selected" ? "Start selected experiment" : "Start all folders";
+    const scope = $("exp-run-scope").value;
+    const unavailable = scope === "custom" && !customSourceIds().length;
+    $("exp-run").textContent = scope === "selected" ? "Start selected experiment" :
+      scope === "custom" ? unavailable ? "Custom code unavailable" : "Start custom code" : "Start all folders";
+    $("exp-run").disabled = unavailable || state.submitting || Boolean(state.batch && !terminal(state.batch.state));
     if (state.tab === "adjustments") renderWorkspace();
   }
   $("exp-run-scope").addEventListener("change",renderRunScope);

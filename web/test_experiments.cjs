@@ -29,7 +29,8 @@ const tabs = ['positions','trades','signals','performance','outcomes','logs','so
   const el = new Element('button'); el.dataset.expTab = name; return el;
 });
 Object.entries({'exp-market':'us','exp-start':'2020-01-01','exp-end':'2021-01-01','exp-capital':'100000',
-  'exp-notional':'10000','exp-slippage':'0.05','exp-cost':'','exp-symbols':'','exp-end-policy':'keep-open','exp-filter':'all'}).forEach(([k,v])=>get(k).value=v);
+  'exp-notional':'10000','exp-slippage':'0.05','exp-cost':'','exp-symbols':'','exp-end-policy':'keep-open','exp-filter':'all',
+  'exp-run-scope':'all'}).forEach(([k,v])=>get(k).value=v);
 const source = (id,number,extra={})=>({id,number,title:`Source ${number}`,availability:'ready',markets:['us','ph'],
   parameters:{},assumptions:[],limitations:[],kind:'trades',writeup:'source text',plan:'plan text',...extra});
 const sources = [source('406-ema',406,{source_strategy_implemented:true,video_url:'/api/experiments/sources/406-ema/video'}),source('442-repaint',442,{availability:'blocked',blocker:'Repainting formula missing'}),
@@ -224,7 +225,7 @@ vm.runInNewContext(fs.readFileSync(__dirname+'/static/experiments.js','utf8'),co
   assert.deepEqual(posted.symbols,['SPY','AAPL']); assert.equal(posted.market,'us');
   assert.equal(posted.start_date,'2020-01-01'); assert.equal(posted.end_date,'2021-01-01');
   assert.equal(posted.slippage_pct,.0005); assert.equal(posted.txn_cost_pct,null);
-  assert.ok(!('experiment_id' in posted)); // Start schedules the entire catalog.
+  assert.ok(!('experiment_id' in posted) && !('source_ids' in posted));
   await tabs.find(t=>t.dataset.expTab==='trades').events.click(); await flush();
   const sideIndex=get('exp-table').parts.thead.firstChild.children.findIndex(cell=>cell.textContent==='Entry → Exit');
   const tradeRows=get('exp-table').parts.tbody.firstChild.children;
@@ -389,5 +390,24 @@ vm.runInNewContext(fs.readFileSync(__dirname+'/static/experiments.js','utf8'),co
   assert.ok(descendants(get('exp-comparison-links')).some(el=>el.href==='/experiments?batch=baseline-run&folder=url-new'));
   await get('exp-comparison-start').events.click();
   assert.equal(JSON.parse(calls.find(c=>c.url.endsWith('/comparison') && c.options.method==='POST').options.body).baseline_id,'seed-url-new');
+  const submitCount = () => calls.filter(c=>c.url==='/api/experiments/runs' && c.options.method==='POST');
+  get('exp-run-scope').value='custom'; get('exp-run-scope').events.change();
+  assert.equal(get('exp-run').disabled,true);
+  assert.equal(get('exp-run').textContent,'Custom code unavailable');
+  const custom = ['048','056','110','145','353','406'].map(id=>source(id+'-custom',Number(id),{native:{label:'custom code'}}));
+  sources.push(...custom);
+  get('exp-search').value='nonmatching folder'; get('exp-search').events.input();
+  get('exp-run-scope').value='all'; get('exp-run-scope').events.change();
+  assert.equal(get('exp-run').textContent,'Start all folders');
+  let previous=submitCount().length;
+  await get('exp-form').events.submit({preventDefault(){}});
+  assert.equal(submitCount().length,previous+1);
+  assert.ok(!('source_ids' in JSON.parse(submitCount().at(-1).options.body)));
+  get('exp-run-scope').value='custom'; get('exp-run-scope').events.change();
+  assert.equal(get('exp-run').textContent,'Start custom code');
+  previous=submitCount().length;
+  await get('exp-form').events.submit({preventDefault(){}});
+  assert.equal(submitCount().length,previous+1);
+  assert.deepEqual(JSON.parse(submitCount().at(-1).options.body).source_ids,custom.map(item=>item.id));
   console.log('Experiments client: archive, URL generation/retry, selected replay, workspace and stale-response checks passed');
 })().catch(error=>{console.error(error);process.exitCode=1;});
