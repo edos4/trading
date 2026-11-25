@@ -1,0 +1,49 @@
+{
+  "market": "us",
+  "symbol": "SPY",
+  "session_tz": "America/New_York",
+  "calendar": "us-cash-v1",
+  "start_date": "2025-11-26",
+  "end_date": "2025-11-26",
+  "streams": [
+    {"interval": "4h", "bars": [
+      {"opened_at": 1764167400, "closed_at": 1764181800, "available_at": 1764181800, "session_date": "2025-11-26", "open": 98.0, "high": 111.0, "low": 97.0, "close": 101.0, "volume": 240000.0}
+    ]},
+    {"interval": "1h", "bars": [
+      {"opened_at": 1764167400, "closed_at": 1764171000, "available_at": 1764171000, "session_date": "2025-11-26", "open": 98.0, "high": 100.0, "low": 97.0, "close": 98.0, "volume": 60000.0},
+      {"opened_at": 1764171000, "closed_at": 1764174600, "available_at": 1764174600, "session_date": "2025-11-26", "open": 98.0, "high": 110.0, "low": 98.0, "close": 108.0, "volume": 60000.0},
+      {"opened_at": 1764174600, "closed_at": 1764178200, "available_at": 1764178200, "session_date": "2025-11-26", "open": 108.0, "high": 110.0, "low": 104.0, "close": 109.0, "volume": 60000.0},
+      {"opened_at": 1764178200, "closed_at": 1764181800, "available_at": 1764181800, "session_date": "2025-11-26", "open": 109.0, "high": 111.0, "low": 97.0, "close": 101.0, "volume": 60000.0},
+      {"opened_at": 1764181800, "closed_at": 1764185400, "available_at": 1764185400, "session_date": "2025-11-26", "open": 96.0, "high": 98.0, "low": 92.0, "close": 95.0, "volume": 60000.0},
+      {"opened_at": 1764185400, "closed_at": 1764189000, "available_at": 1764189000, "session_date": "2025-11-26", "open": 99.0, "high": 108.0, "low": 98.0, "close": 107.0, "volume": 60000.0}
+    ]},
+    {"interval": "15m", "bars": [
+      {"opened_at": 1764167400, "closed_at": 1764168300, "available_at": 1764168300, "session_date": "2025-11-26", "open": 98.0, "high": 100.0, "low": 97.0, "close": 99.0, "volume": 15000.0},
+      {"opened_at": 1764168300, "closed_at": 1764169200, "available_at": 1764169200, "session_date": "2025-11-26", "open": 99.0, "high": 100.0, "low": 98.0, "close": 98.0, "volume": 15000.0},
+      {"opened_at": 1764169200, "closed_at": 1764170100, "available_at": 1764170100, "session_date": "2025-11-26", "open": 98.0, "high": 100.0, "low": 97.0, "close": 99.0, "volume": 15000.0},
+      {"opened_at": 1764170100, "closed_at": 1764171000, "available_at": 1764171000, "session_date": "2025-11-26", "open": 99.0, "high": 100.0, "low": 97.0, "close": 98.0, "volume": 15000.0},
+      {"opened_at": 1764171000, "closed_at": 1764171900, "available_at": 1764171900, "session_date": "2025-11-26", "open": 98.0, "high": 104.0, "low": 98.0, "close": 103.0, "volume": 15000.0},
+      {"opened_at": 1764171900, "closed_at": 1764172800, "available_at": 1764172800, "session_date": "2025-11-26", "open": 103.0, "high": 107.0, "low": 102.0, "close": 106.0, "volume": 15000.0},
+      {"opened_at": 1764172800, "closed_at": 1764173700, "available_at": 1764173700, "session_date": "2025-11-26", "open": 106.0, "high": 110.0, "low": 105.0, "close": 109.0, "volume": 15000.0},
+      {"opened_at": 1764173700, "closed_at": 1764174600, "available_at": 1764174600, "session_date": "2025-11-26", "open": 109.0, "high": 110.0, "low": 107.0, "close": 108.0, "volume": 15000.0},
+      {"opened_at": 1764174600, "closed_at": 1764175500, "available_at": 1764175500, "session_date": "2025-11-26", "open": 108.0, "high": 109.0, "low": 105.0, "close": 106.0, "volume": 15000.0},
+      {"opened_at": 1764175500, "closed_at": 1764176400, "available_at": 1764176400, "session_date": "2025-11-26", "open": 106.0, "high": 108.0, "low": 104.0, "close": 105.0, "volume": 15000.0},
+      {"opened_at": 1764176400, "closed_at": 1764177300, "available_at": 1764177300, "session_date": "2025-11-26", "open": 105.0, "high": 109.0, "low": 104.0, "close": 108.0, "volume": 15000.0},
+      {"opened_at": 1764177300, "closed_at": 1764178200, "available_at": 1764178200, "session_date": "2025-11-26", "open": 108.0, "high": 110.0, "low": 107.0, "close": 109.0, "volume": 15000.0},
+      {"opened_at": 1764178200, "closed_at": 1764179100, "available_at": 1764179100, "session_date": "2025-11-26", "open": 109.0, "high": 111.0, "low": 104.0, "close": 105.0, "volume": 15000.0},
+      {"opened_at": 1764179100, "closed_at": 1764180000, "available_at": 1764180000, "session_date": "2025-11-26", "open": 105.0, "high": 106.0, "low": 102.0, "close": 103.0, "volume": 15000.0},
+      {"opened_at": 1764180000, "closed_at": 1764180900, "available_at": 1764180900, "session_date": "2025-11-26", "open": 103.0, "high": 104.0, "low": 97.0, "close": 98.0, "volume": 15000.0},
+      {"opened_at": 1764180900, "closed_at": 1764181800, "available_at": 1764181800, "session_date": "2025-11-26", "open": 98.0, "high": 103.0, "low": 97.0, "close": 101.0, "volume": 15000.0},
+      {"opened_at": 1764181800, "closed_at": 1764182700, "available_at": 1764182700, "session_date": "2025-11-26", "open": 96.0, "high": 98.0, "low": 95.0, "close": 95.0, "volume": 15000.0},
+      {"opened_at": 1764182700, "closed_at": 1764183600, "available_at": 1764183600, "session_date": "2025-11-26", "open": 95.0, "high": 96.0, "low": 92.0, "close": 93.0, "volume": 15000.0},
+      {"opened_at": 1764183600, "closed_at": 1764184500, "available_at": 1764184500, "session_date": "2025-11-26", "open": 93.0, "high": 95.0, "low": 92.0, "close": 94.0, "volume": 15000.0},
+      {"opened_at": 1764184500, "closed_at": 1764185400, "available_at": 1764185400, "session_date": "2025-11-26", "open": 94.0, "high": 97.0, "low": 93.0, "close": 95.0, "volume": 15000.0},
+      {"opened_at": 1764185400, "closed_at": 1764186300, "available_at": 1764186300, "session_date": "2025-11-26", "open": 99.0, "high": 103.0, "low": 98.0, "close": 102.0, "volume": 15000.0},
+      {"opened_at": 1764186300, "closed_at": 1764187200, "available_at": 1764187200, "session_date": "2025-11-26", "open": 102.0, "high": 104.0, "low": 101.0, "close": 103.0, "volume": 15000.0},
+      {"opened_at": 1764187200, "closed_at": 1764188100, "available_at": 1764188100, "session_date": "2025-11-26", "open": 103.0, "high": 105.0, "low": 102.0, "close": 104.0, "volume": 15000.0},
+      {"opened_at": 1764188100, "closed_at": 1764189000, "available_at": 1764189000, "session_date": "2025-11-26", "open": 104.0, "high": 108.0, "low": 103.0, "close": 107.0, "volume": 15000.0},
+      {"opened_at": 1764189000, "closed_at": 1764189900, "available_at": 1764189900, "session_date": "2025-11-26", "open": 107.0, "high": 109.0, "low": 106.0, "close": 108.0, "volume": 15000.0},
+      {"opened_at": 1764189900, "closed_at": 1764190800, "available_at": 1764190800, "session_date": "2025-11-26", "open": 108.0, "high": 110.0, "low": 107.0, "close": 109.0, "volume": 15000.0}
+    ]}
+  ]
+}

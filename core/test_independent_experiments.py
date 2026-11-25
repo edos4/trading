@@ -228,3 +228,215 @@ def test_406_last_bar_decision_remains_unfilled_and_warmup_is_explicit():
     assert result["custom_chart"]
     assert not result["signals"] and result["performance"] is None
     assert {variant["status"] for variant in result["variants"].values()} == {"insufficient-history"}
+
+
+def _assert_cli_parity(module, number):
+    import subprocess
+    import sys
+
+    from core.independent_experiments.contracts import canonical_json
+
+    inputs = fixture_inputs(number)
+    expected = canonical_json(module.run(inputs, cancelled=lambda: False))
+    completed = subprocess.run([sys.executable, "-m", module.__name__, "--input", str(FIXTURES / f"{number}.json")],
+                               check=True, text=True, capture_output=True)
+    assert completed.stderr == "" and completed.stdout.strip() == expected
+
+
+def _change_bar(inputs, interval, opened_at, **changes):
+    stream = inputs.stream(interval)
+    bars = tuple(type(bar).model_validate({**bar.model_dump(), **changes})
+                 if bar.opened_at == opened_at else bar for bar in stream.bars)
+    edited = stream.model_copy(update={"bars": bars})
+    return inputs.model_copy(update={"streams": tuple(edited if s.interval == interval else s for s in inputs.streams)})
+
+
+def test_110_session_sequence_and_volume():
+    from core.independent_experiments import exp_110_prior_day_box as program
+
+    inputs = fixture_inputs("110")
+    output = program.run(inputs, cancelled=lambda: False)
+    opening, _ = history.cash_bounds("us", inputs.start_date)
+    first, later = output["signals"]
+    assert [first["time"], later["time"]] == [opening+2700, opening+6300]
+    assert first["action"] == "BEARISH"
+    assert first["evidence"] == {
+        "prior_high": 120.0, "prior_low": 100.0, "midpoint": 110.0, "midpoint_visit_time": opening+1800,
+        "session_open": 112.0, "edge": 115.0, "volume": 191.0, "volume_sma20": 95.05,
+        "patterns": ["bearish-engulfing"], "midpoint_objective": 110.0, "two_r_objective": None,
+        "stop": None, "execution_unavailable": "US assumed borrow is disabled",
+    }
+    assert not output["trades"] and output["performance"] is None
+    panel, = output["custom_chart"]["panels"]
+    assert (panel["daily_pairs"]["offset"], panel["daily_pairs"]["width"]) == (20, 30)
+    assert panel["daily_pairs"]["snapshots"][3]["developing"]["high"] == 116
+    assert panel["daily_pairs"]["snapshots"][8]["developing"]["high"] == 125
+    equality = _change_bar(inputs, "15m", first["time"], volume=190)
+    assert all(row["time"] != first["time"] for row in program.run(equality, cancelled=lambda: False)["signals"])
+    no_midpoint = _change_bar(inputs, "15m", opening+900, low=111)
+    reordered = program.run(no_midpoint, cancelled=lambda: False)
+    assert all(row["time"] != first["time"] for row in reordered["signals"])
+    assert any(row["status"] == "ambiguous" and row["time"] == first["time"] for row in reordered["logs"])
+    for offset in (2700, 3600, 4500, 6300, 7200):
+        no_midpoint = _change_bar(no_midpoint, "15m", opening + offset, low=111)
+    assert not program.run(no_midpoint, cancelled=lambda: False)["signals"]
+    outside_open = _change_bar(inputs, "15m", opening, open=121, high=121)
+    assert not program.run(outside_open, cancelled=lambda: False)["signals"]
+    _assert_cli_parity(program, "110")
+
+
+def test_110_wicks_and_engulfing():
+    from core.independent_experiments import exp_110_prior_day_box as program
+    from core.independent_experiments.contracts import Bar
+
+    baseline = fixture_inputs("110").stream("15m").bars[0].model_dump()
+
+    def bar(open_, high, low, close):
+        return Bar.model_validate(dict(baseline, open=open_, high=high, low=low, close=close))
+
+    assert program._patterns(bar(102, 103, 97, 103), None) == (["hammer"], [])
+    assert program._patterns(bar(102, 103, 100, 103), None) == ([], [])
+    assert program._patterns(bar(103, 108, 102, 102), None) == ([], ["shooting-star"])
+    assert "bullish-engulfing" in program._patterns(bar(102, 104, 101, 104), bar(104, 105, 101, 102))[0]
+    assert "bearish-engulfing" in program._patterns(bar(104, 105, 102, 102), bar(102, 104, 101, 104))[1]
+
+
+def test_056_population_reversion_and_causality():
+    from core.independent_experiments import exp_056_rolling_z as program
+
+    inputs = fixture_inputs("056")
+    output = program.run(inputs, cancelled=lambda: False)
+    rows = output["custom_chart"]["panels"][0]["oscillator"]["table"]["rows"]
+    flat, = [row for row in rows if row["time"] == inputs.stream("4h").bars[49].opened_at]
+    spike, = [row for row in rows if row["time"] == inputs.stream("4h").bars[50].opened_at]
+    assert not rows[0]["ready"]
+    assert flat["ready"] and flat["readings"]["raw_z"] == flat["readings"]["z"] == 0
+    assert spike["readings"]["raw_z"] == pytest.approx(7)
+    assert spike["readings"]["z"] == pytest.approx(3.5)
+    contexts = {r["status"]: r for r in output["signals"]}
+    short = contexts["reversion-short-context"]["evidence"]
+    long = contexts["reversion-long-context"]["evidence"]
+    assert short["z"] > 2 and short["momentum"] < 0
+    assert long["z"] < -2 and long["momentum"] > 0
+    assert not output["trades"] and output["performance"] is None
+    last = inputs.stream("4h").bars[-1]
+    future = _change_bar(inputs, "4h", last.opened_at, close=last.low)
+    updated = program.run(future, cancelled=lambda: False)["custom_chart"]["panels"][0]["oscillator"]["table"]["rows"]
+    assert updated[:-1] == rows[:-1]
+    _assert_cli_parity(program, "056")
+
+
+def test_z_confluence_uses_completed_frames():
+    from core.independent_experiments import exp_056_rolling_z as program
+
+    inputs = fixture_inputs("056")
+    output = program.run(inputs, cancelled=lambda: False)
+    confluence = [row for row in output["signals"] if row["status"] == "aligned-extremes"]
+    assert confluence
+    assert all(row["first_known_at"] >= row["evidence"]["4h_first_known_at"] for row in confluence)
+    first = confluence[0]
+    without = inputs.model_copy(update={"streams": (inputs.stream("1h"),)})
+    assert not any(row["variant"] == "z-confluence" for row in program.run(without, cancelled=lambda: False)["signals"])
+    bar, = [bar for bar in inputs.stream("4h").bars if bar.available_at == first["evidence"]["4h_first_known_at"]]
+    delayed = _change_bar(inputs, "4h", bar.opened_at, available_at=bar.available_at+3600*3)
+    assert all(item["time"] != first["time"] or item["evidence"]["4h_first_known_at"] != bar.available_at
+               for item in program.run(delayed, cancelled=lambda: False)["signals"] if item["variant"] == "z-confluence")
+
+
+def test_z_programs_are_independent(monkeypatch):
+    from core.independent_experiments import exp_056_rolling_z as first, exp_145_z_trend as second
+    from core.independent_experiments.z_math import Settings
+
+    inputs = fixture_inputs("056")
+    one = first.run(inputs, cancelled=lambda: False)
+    two = second.run(fixture_inputs("145"), cancelled=lambda: False)
+    assert one["source_id"] != two["source_id"] and one["evidence_version"] != two["evidence_version"]
+    assert one["evidence"]["video_sha256"] != two["evidence"]["video_sha256"]
+    assert one["signals"] == two["signals"]
+    assert one["custom_chart"]["panels"] == two["custom_chart"]["panels"]
+    assert one["custom_chart"]["frames"] != two["custom_chart"]["frames"]
+    monkeypatch.setattr(second, "PRESETS", {**second.PRESETS, "baseline": Settings(40, 2, 1.8)})
+    changed = second.run(inputs, cancelled=lambda: False)
+    assert changed["custom_chart"]["panels"] != two["custom_chart"]["panels"]
+    assert first.run(inputs, cancelled=lambda: False) == one
+
+
+def test_145_anchored_divergence_and_table():
+    from core.independent_experiments import exp_145_z_trend as program
+    from core.independent_experiments.contracts import PivotPair
+
+    inputs = fixture_inputs("145")
+    first, second = inputs.stream("4h").bars[54:56]
+    anchored = _change_bar(inputs, "4h", second.opened_at, high=first.high+1)
+    pair = PivotPair(kind="highs", first_opened_at=first.opened_at, second_opened_at=second.opened_at,
+                     first_known_at=second.available_at+900)
+    anchored = anchored.model_copy(update={"pivot_pairs": (pair,)})
+    evaluated = program.run(anchored, cancelled=lambda: False)
+    panel, = evaluated["custom_chart"]["panels"]
+    guide, = panel["guides"]
+    assert guide["first_known_at"] == pair.first_known_at
+    assert [p["time"] for p in guide["price"]] == [first.opened_at, second.opened_at]
+    assert guide["price"][1]["value"] > guide["price"][0]["value"]
+    assert guide["z"][1]["value"] < guide["z"][0]["value"]
+    table = panel["oscillator"]["table"]
+    assert table["columns"] == ["Metric", "Value", "Trend", "Change"]
+    row, = [row for row in table["rows"] if row["time"] == second.opened_at]
+    assert row["metrics"][0]["value"] > 0 > row["metrics"][0]["change"]
+    assert row["metrics"][1]["value"] == row["metrics"][0]["change"]
+    assert "frames/24-0252.95s.jpg" in evaluated["custom_chart"]["frames"]
+    _assert_cli_parity(program, "145")
+
+
+def test_353_alignment_chart_and_no_orders():
+    from core.independent_experiments import exp_353_ema_pullback as program
+
+    inputs = fixture_inputs("353")
+    assert program._aligned(3, 2, 1)
+    assert not program._aligned(2, 2, 1) and not program._aligned(3, 1, 1)
+    evaluated = program.run(inputs, cancelled=lambda: False)
+    assert len(evaluated["signals"]) > 3
+    assert not evaluated["trades"] and evaluated["performance"] is None
+    panel, = evaluated["custom_chart"]["panels"]
+    assert panel["palette"] == {"background": "#050505", "up": "#f8de44", "down": "#ffffff"}
+    assert panel["reference_buy_callouts"]["count"] == 3
+    assert not panel.get("markers")
+    assert [series["color"] for series in panel["lines"]] == ["#58f46d", "#dc38e9", "#a0ffff"]
+    first = next(row for row in evaluated["signals"] if row["evidence"]["alignment"])
+    for period, series in zip((20, 50, 100), panel["lines"], strict=True):
+        assert next(row["value"] for row in series["data"] if row["time"] == first["time"]) == pytest.approx(
+            100 + 0.75 * (2 / (period + 1)))
+    _assert_cli_parity(program, "353")
+
+
+def test_048_geometry_and_later_retests():
+    from core.independent_experiments import exp_048_fvg_retest as program
+
+    inputs = fixture_inputs("048")
+    result = program.run(inputs, cancelled=lambda: False)
+    first, second, third = inputs.stream("1h").bars[:3]
+    formation = next(row for row in result["signals"] if row["status"] == "gap-formed")
+    zone = formation["evidence"]
+    assert (zone["gap_low"], zone["gap_high"], zone["midpoint"]) == (100, 104, 102)
+    assert formation["first_known_at"] == third.available_at
+    assert zone["stop_references"] == {"candle_1": 97, "far_gap_edge": 100}
+    assert zone["stop"] is zone["target"] is zone["rejection_rule"] is None
+    assert zone["entry_alternatives"] == ["midpoint-limit", "15m-rejection"]
+    same = third.model_copy(update={"low": first.high})
+    assert not program._gap(first, second, same, "1h")
+    events = [row for row in result["signals"] if row["evidence"]["zone_id"] == zone["zone_id"]]
+    assert [row["status"] for row in events] == ["gap-formed", "zone-touch", "midpoint-touch",
+                                                 "invalidated", "inverse-zone", "inverse-touch"]
+    assert all(row["time"] >= formation["first_known_at"] for row in events[1:])
+    assert any(row["status"] == "gap-formed" and row["action"] == "BEARISH" for row in result["signals"])
+    assert not result["trades"] and not result["positions"] and result["performance"] is None
+    marker = next(mark for panel in result["custom_chart"]["panels"] for mark in panel["markers"] if mark["shape"] == "ring")
+    assert marker["price"] == 102
+    after_formation = inputs.stream("15m").bars[12]
+    timing = inputs.stream("15m").model_copy(update={
+        "bars": (*inputs.stream("15m").bars[:12], after_formation.model_copy(update={"low": 105.0}))})
+    no_touch = inputs.model_copy(update={"streams": (inputs.stream("1h"), timing)})
+    incomplete = program.run(no_touch, cancelled=lambda: False)
+    states = [row["evidence"] for row in incomplete["logs"] if row["status"] == "zone-sample-end"]
+    still_open = next(row for row in states if row["zone_id"] == zone["zone_id"])
+    assert not still_open["zone_touched"] and not still_open["invalidated"]
+    _assert_cli_parity(program, "048")
