@@ -26,6 +26,8 @@ from core.experiments.scan_worker import prepare_history, scan_symbol
 from core.experiments.seeds import workspace_seed
 from core.experiments.store import Conflict, ExperimentStore
 from core.experiments.strategy_validation import parse_rules, revision_scope, validate_strategy, validation_tape
+from core.independent_experiments.history import daily_stream
+from core.independent_experiments.invocation import invoke
 from core.market import get_market, last_closed_session_date
 from utils.logger import log
 
@@ -157,6 +159,7 @@ class ExperimentService:
     def _freeze_revision(self, source: dict, reference: RevisionReference, request: BatchRequest) -> dict:
         if source["id"] != reference.source_id:
             raise ValueError("Selected revision belongs to a different experiment folder")
+        source = {key: value for key, value in source.items() if key != "native"}
         revision = self.store.revision(source["id"], reference.revision_id)
         if reference.bundle_hash != revision.bundle_hash:
             raise Conflict("Selected revision hash changed. Reload the workspace.")
@@ -368,14 +371,15 @@ class ExperimentService:
             # One symbol stays on this thread. Two or more share a process pool;
             # results are still merged in symbol order.
             progress["scan_workers"] = min(self.workers, len(symbols)) if not frozen else 1
-            if frozen:
+            native = any(source.get("native") for source in active)
+            if frozen and not native:
                 self._scan_frozen(batch_id, request, active, summaries, failures, dataset_hash, progress, frozen)
-                if dataset_hash.hexdigest() != frozen_reference["dataset_sha256"]:
-                    raise ValueError("Baseline replay dataset differs from the candidate inputs")
-            elif progress["scan_workers"] > 1:
+            elif progress["scan_workers"] > 1 and not native:
                 self._scan_parallel(batch_id, request, active, symbols, summaries, failures, dataset_hash, progress)
             else:
-                self._scan_sequential(batch_id, request, active, symbols, summaries, failures, dataset_hash, progress)
+                self._scan_sequential(batch_id, request, active, symbols, summaries, failures, dataset_hash, progress, frozen)
+            if frozen and dataset_hash.hexdigest() != frozen_reference["dataset_sha256"]:
+                raise ValueError("Baseline replay dataset differs from the candidate inputs")
             for source in active:
                 source_id = source["id"]
                 if source_id in failures:
@@ -415,7 +419,8 @@ class ExperimentService:
                 self._threads.pop(batch_id, None)
 
     def _scan_sequential(self, batch_id: str, request: BatchRequest, active: list[dict], symbols: list[str],
-                         summaries: dict, failures: set[str], dataset_hash, progress: dict) -> None:
+                         summaries: dict, failures: set[str], dataset_hash, progress: dict,
+                         frozen: dict | None = None) -> None:
         effective_session = date.fromisoformat(progress["effective_last_session"])
         closed_through = date.fromisoformat(progress["history_closed_through"])
         for index, symbol in enumerate(symbols):
@@ -424,10 +429,17 @@ class ExperimentService:
             progress.update(stage="loading", current_symbol=symbol)
             self.store.heartbeat(batch_id, "loading", dict(progress))
             try:
-                raw = self.loader(symbol, request.market, request.end_date)
                 issues = []
                 try:
-                    rows = normalize_bars(raw, request.market, request.end_date, closed_through=closed_through, issues=issues)
+                    if frozen:
+                        rows, issues = self.store.frozen_symbol(
+                            progress["frozen_inputs_batch_id"], symbol, frozen["digests"].get(symbol))
+                        if rows is None:
+                            raise ValueError(frozen["errors"][symbol])
+                    else:
+                        raw = self.loader(symbol, request.market, request.end_date)
+                        rows = normalize_bars(raw, request.market, request.end_date,
+                                              closed_through=closed_through, issues=issues)
                 finally:
                     if issues:
                         self.store.save_quarantine(batch_id, symbol, issues)
@@ -438,11 +450,18 @@ class ExperimentService:
                 dataset_hash.update(f"{symbol}:{digest}\n".encode())
                 df = frame(rows)
                 tape = DailyTape.prepare(df, request.market)
+                streams = ()
+                if any(source.get("native") for source in active):
+                    daily = daily_stream(rows, request.market)
+                    self.store.save_stream(batch_id, symbol, daily)
+                    streams = (daily,)
             except Cancelled:
                 raise
             except Exception as exc:
                 log.warning(f"Experiments | history failed for {symbol}: {type(exc).__name__}")
-                progress["data_errors"].append({"symbol": symbol, "reason": _data_error(exc)})
+                progress["data_errors"].append(
+                    {"symbol": symbol, "reason": frozen["errors"].get(symbol, _data_error(exc))
+                     if frozen else _data_error(exc)})
                 progress["completed_symbols"] = index + 1
                 for source in active:
                     summary = summaries[source["id"]]
@@ -464,10 +483,14 @@ class ExperimentService:
                     if only and symbol not in only:
                         summary["coverage"]["outside_source_universe"] += 1
                     else:
-                        result = replay(source["number"], symbol, df, request, tape=tape,
-                                        specification=source.get("rule_spec"), revision=source.get("revision"),
-                                        effective_session=effective_session,
-                                        cancel=lambda: self.store.cancelled(batch_id))
+                        cancel = lambda: self.store.cancelled(batch_id)
+                        result = (invoke(source, symbol, streams, request, cancelled=cancel)
+                                  if source.get("native") else
+                                  replay(source["number"], symbol, df, request, tape=tape,
+                                         specification=source.get("rule_spec"), revision=source.get("revision"),
+                                         effective_session=effective_session, cancel=cancel))
+                        if cancel():
+                            raise Cancelled()
                         self.store.save_result(batch_id, source_id, symbol, result)
                         _merge(summary, result)
                     self.store.update_run(batch_id, source_id, "processing", index + 1, _present(summary, request))
@@ -718,9 +741,10 @@ def _history_exception(name: str, text: str) -> Exception:
 def _engine_hash() -> str:
     digest = hashlib.sha256()
     root = Path(__file__).resolve().parents[2]
-    paths = [*Path(__file__).parent.glob("*.py"), root / "core/market.py", root / "core/pattern_edit_worker.py",
-             root / "indicators/_math.py"]
-    for package in ("numpy", "pandas"):
+    paths = [*Path(__file__).parent.glob("*.py"), *(root / "core/independent_experiments").glob("*.py"),
+             root / "core/market.py", root / "core/pattern_edit_worker.py", root / "indicators/_math.py",
+             root / "data/db.py", root / "data/history.py"]
+    for package in ("numpy", "pandas", "pydantic"):
         digest.update(f"{package}={version(package)}".encode())
     for path in sorted(paths):
         digest.update(str(path.relative_to(root)).encode())

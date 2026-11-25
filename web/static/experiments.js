@@ -159,7 +159,7 @@
     const search = $("exp-search").value.toLowerCase();
     const filter = $("exp-filter").value;
     const signature = JSON.stringify([search,filter,state.selected,$("exp-market").value,
-      $("exp-shorts").value,state.batch?.request.short_policy,state.batch?.request.market,state.sources.map(s=>[s.id,runFor(s.id)?.state || availability(s),variantCount(s.id),netPnl(s.id),folderWinRate(runFor(s.id)?.summary)])]);
+      $("exp-shorts").value,state.batch?.request.short_policy,state.batch?.request.market,state.sources.map(s=>[s.id,s.native?.label,runFor(s.id)?.state || availability(s),variantCount(s.id),netPnl(s.id),folderWinRate(runFor(s.id)?.summary)])]);
     if(signature === state.folderSignature) return;
     state.folderSignature = signature;
     const visible = state.sources.filter(source => {
@@ -184,6 +184,7 @@
       button.setAttribute("aria-pressed", String(source.id === state.selected));
       button.append(node("strong", source.title), badge(runFor(source.id)?.state || availability(source)),
         node("small", source.id));
+      if (source.native) button.append(node("small", source.native.label, "exp-custom-label"));
       const pnl = pnlText(source.id);
       if (pnl) button.append(node("small", pnl, "exp-pnl"));
       const tested = state.batch ? runFor(source.id)?.summary?.tested_label : source.tested_label;
@@ -252,7 +253,7 @@
     const source = detail.source, run = detail.run;
     $("exp-empty").hidden = true; $("exp-selected").hidden = false;
     $("exp-title").textContent = source.title;
-    $("exp-folder-id").textContent = source.id;
+    $("exp-folder-id").textContent = [source.id, source.native?.label].filter(Boolean).join(" · ");
     const historicalProxy = source.policy_id === "research-hold20-v3" && ["experiments-v3", "experiments-v5"].includes(source.adapter_version) && !source.revision;
     $("exp-scope").textContent = (historicalProxy ? "Historical proxy · " : "") +
       (source.tested_label || source.scope || source.overview);
@@ -976,10 +977,22 @@
     evidence.open = false;
     dialog.showModal();
     try {
-      const payload = await api(path("/chart?symbol=" + encodeURIComponent(symbol) + "&record=" + record.cursor));
+      const query = new URLSearchParams({symbol});
+      if (record.cursor) query.set("record", record.cursor);
+      if (record.sample) query.set("sample", record.sample);
+      const payload = await api(path("/chart?" + query));
       if (request !== chartRequest || !dialog.open || batch !== state.batch?.id || folder !== state.selected) return;
       experimentChart ??= window.TVChart.create({viewKey:"experiment-chart-view", defaults:{vwap:false, rsi:false, dii:false}});
-      experimentChart.mount($("exp-chart"), payload, {readOnly:true, toolsEl:$("exp-chart-tools")});
+      if (payload.custom_chart) {
+        const chart = payload.custom_chart;
+        $("exp-chart-title").textContent = [symbol, chart.timeframes.join(" / "), chart.sample,
+          record.variant, chart.implementation].filter(Boolean).join(" · ");
+        experimentChart.mountCustom($("exp-chart"), chart, payload.record || record);
+      } else if (payload.coverage) {
+        throw new Error(payload.coverage.reason || "Saved chart is unavailable for this sample.");
+      } else {
+        experimentChart.mount($("exp-chart"), payload, {readOnly:true, toolsEl:$("exp-chart-tools")});
+      }
       $("exp-chart-status").textContent = chartStatus(record, payload);
       const readings = Object.entries(payload.event_evidence || {});
       if (readings.length) {

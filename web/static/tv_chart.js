@@ -310,6 +310,80 @@ window.TVChart = (function createTVChart(preferences = {}) {
     return bar;
   }
 
+  function mountCustom(el, spec, record = {}) {
+    unmount();
+    const grid = el.ownerDocument.createElement("div");
+    grid.className = spec.layout === "poster-grid" ? "exp-custom-chart exp-custom-poster" : "exp-custom-chart";
+    el.replaceChildren(grid);
+    const charts = [];
+    let moving = false;
+    for (const panel of spec.panels) {
+      const card = el.ownerDocument.createElement("section");
+      card.className = "exp-custom-panel";
+      card.dataset.variant = panel.id;
+      const heading = el.ownerDocument.createElement("h3");
+      heading.textContent = panel.title;
+      const legend = el.ownerDocument.createElement("div");
+      legend.className = "exp-custom-legend";
+      const host = el.ownerDocument.createElement("div");
+      host.className = "exp-custom-pane";
+      card.append(heading, legend, host);
+      grid.append(card);
+      const pane = LightweightCharts.createChart(host, {
+        autoSize: true,
+        layout: {background: {color: panel.palette.background}, textColor: TEXT},
+        grid: {vertLines: {color: "#20282a"}, horzLines: {color: "#20282a"}},
+        timeScale: {timeVisible: panel.interval !== "1d", secondsVisible: false},
+        crosshair: {mode: LightweightCharts.CrosshairMode.Normal},
+      });
+      const bars = spec.candles[panel.interval] || [];
+      const price = pane.addCandlestickSeries({
+        upColor: panel.palette.up, wickUpColor: panel.palette.up,
+        downColor: panel.palette.down, wickDownColor: panel.palette.down,
+        borderVisible: false, priceLineVisible: false, lastValueVisible: false,
+      });
+      price.setData(bars);
+      for (const item of panel.lines || []) {
+        const key = el.ownerDocument.createElement("span");
+        key.textContent = item.name;
+        key.style.color = item.color;
+        legend.append(key);
+        const series = pane.addLineSeries({
+          color: item.color, lineWidth: 2, title: item.name, priceLineVisible: false, lastValueVisible: false,
+        });
+        series.setData(item.data.map(point => point.value == null ? {time: point.time} : point));
+      }
+      const markers = [...(panel.markers || [])];
+      if (record.variant === panel.id) {
+        if (record.entry_time) markers.push({time: record.entry_time, shape: "circle", position: "belowBar",
+          color: "#77c9ff", text: "FILLED BUY"});
+        if (record.exit_time && record.exit_reason !== "end-date-liquidation") markers.push({time: record.exit_time,
+          shape: "circle", position: "aboveBar", color: "#ff9da9", text: "FILLED SELL"});
+      }
+      price.setMarkers(markers.sort((a, b) => a.time - b.time));
+      pane.timeScale().fitContent();
+      charts.push({pane, series: price, levels: new Map(bars.map(bar => [bar.time, bar.close]))});
+    }
+    for (const current of charts) {
+      const follow = event => {
+        if (moving) return;
+        moving = true;
+        try {
+          for (const target of charts) {
+            if (target === current) continue;
+            const value = target.levels.get(event.time);
+            if (value == null) target.pane.clearCrosshairPosition();
+            else target.pane.setCrosshairPosition(value, event.time, target.series);
+          }
+        } finally { moving = false; }
+      };
+      current.pane.subscribeCrosshairMove(follow);
+      cleanup.push(() => current.pane.unsubscribeCrosshairMove(follow));
+    }
+    if (charts.length > 1) cleanup.push(linkTimeScales(...charts.map(item => item.pane)));
+    cleanup.push(() => charts.forEach(item => item.pane.remove()));
+  }
+
   function mount(el, data, hooks, restoreRange) {
     unmount();
     if (!el || typeof LightweightCharts === "undefined") {
@@ -893,5 +967,5 @@ window.TVChart = (function createTVChart(preferences = {}) {
   }
   // An export gets its own charts and lifecycle, leaving the modal intact.
   const create = (options) => createTVChart(options || {view: {...view}, vwapMode, drafts});
-  return { mount, unmount, capture, captureBlob, canClose, vwapSelection, create };
+  return { mount, mountCustom, unmount, capture, captureBlob, canClose, vwapSelection, create };
 })();

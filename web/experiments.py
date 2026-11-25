@@ -425,6 +425,7 @@ def register_experiment_routes(app, templates, ctx) -> None:
     @app.get("/api/experiments/runs/{batch_id}/folders/{source_id}/chart")
     async def api_chart(batch_id: str, source_id: str, symbol: str,
                         record: int | None = Query(None, ge=1),
+                        sample: Literal["training", "holdout"] = "training",
                         _user: str = Depends(require_login)):
         def build():
             import pandas as pd
@@ -435,6 +436,17 @@ def register_experiment_routes(app, templates, ctx) -> None:
             evidence = service.store.record(batch_id, source_id, record) if record else {}
             if evidence and evidence.get("symbol") != symbol:
                 raise ValueError("Chart record belongs to a different symbol")
+            source = detail["source"]
+            if source.get("native") and not source.get("revision"):
+                saved = service.store.result(batch_id, source_id, symbol)
+                chosen = ("holdout" if evidence["record_kind"].startswith("holdout-") else "training") if evidence else sample
+                saved = saved.get("holdout", {}) if chosen == "holdout" else saved
+                if not saved:
+                    raise KeyError(f"No saved {chosen} result for {symbol}")
+                return {"custom_chart": saved["custom_chart"], "coverage": saved["coverage"],
+                        "study_label": source["native"]["label"], "replay_id": batch_id,
+                        "event_evidence": evidence.get("evidence") or evidence.get("exit_trigger"),
+                        "record": {**evidence, "cursor": record} if evidence else {}}
             rows = service.store.chart(batch_id, symbol)
             if len(rows) < 2:
                 raise ValueError("Not enough frozen bars to chart")
