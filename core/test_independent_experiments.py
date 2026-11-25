@@ -172,9 +172,6 @@ def test_406_poster_and_replay():
 
 
 def test_406_cli_direct_selected_and_all_share_result(tmp_path, monkeypatch):
-    import subprocess
-    import sys
-
     from core.experiments import adapters, replay
     from core.experiments.contracts import BatchRequest
     from core.experiments.service import ExperimentService
@@ -196,10 +193,7 @@ def test_406_cli_direct_selected_and_all_share_result(tmp_path, monkeypatch):
     service = ExperimentService(store, enumerate_symbols=lambda *_: [inputs.symbol], loader=lambda *_: raw_daily(inputs))
     request = BatchRequest(start_date=inputs.start_date, end_date=inputs.end_date, symbols=[inputs.symbol],
                            source_ids=[program.SOURCE_ID], idempotency_key="selected")
-    direct = canonical_json(program.run(inputs, cancelled=lambda: False))
-    command = [sys.executable, "-m", program.__name__, "--input", str(FIXTURES / "406.json")]
-    cli_result = subprocess.run(command, check=True, capture_output=True, text=True)
-    assert cli_result.stderr == "" and cli_result.stdout.strip() == direct
+    direct = _assert_cli_parity(program, "406")
     selected = service.submit(request, background=False)
     assert selected["state"] == "completed"
     assert not ordinary
@@ -231,16 +225,21 @@ def test_406_last_bar_decision_remains_unfilled_and_warmup_is_explicit():
 
 
 def _assert_cli_parity(module, number):
+    import os
     import subprocess
     import sys
+    from tempfile import TemporaryDirectory
 
     from core.independent_experiments.contracts import canonical_json
 
     inputs = fixture_inputs(number)
     expected = canonical_json(module.run(inputs, cancelled=lambda: False))
-    completed = subprocess.run([sys.executable, "-m", module.__name__, "--input", str(FIXTURES / f"{number}.json")],
-                               check=True, text=True, capture_output=True)
+    command = [sys.executable, "-m", module.__name__, "--input", str(FIXTURES / f"{number}.json")]
+    with TemporaryDirectory(prefix="experiment-cli-") as working:
+        completed = subprocess.run(command, check=True, text=True, capture_output=True, cwd=working,
+                                   env={"PATH": os.defpath, "PYTHONPATH": str(FIXTURES.parents[2])})
     assert completed.stderr == "" and completed.stdout.strip() == expected
+    return expected
 
 
 def _change_bar(inputs, interval, opened_at, **changes):
@@ -269,6 +268,7 @@ def test_110_session_sequence_and_volume():
     assert not output["trades"] and output["performance"] is None
     panel, = output["custom_chart"]["panels"]
     assert (panel["daily_pairs"]["offset"], panel["daily_pairs"]["width"]) == (20, 30)
+    assert panel["daily_pairs"]["snapshots"][3]["midpoint"] == 110
     assert panel["daily_pairs"]["snapshots"][3]["developing"]["high"] == 116
     assert panel["daily_pairs"]["snapshots"][8]["developing"]["high"] == 125
     equality = _change_bar(inputs, "15m", first["time"], volume=190)
@@ -700,3 +700,82 @@ def test_184_keeps_legacy_gap_dispatch_and_workspace(tmp_path):
     assert any(row["variant"] == "gap-midpoint-retest" and row["status"] == "entry-queued"
                for row in saved["signals"])
     assert "custom_chart" not in saved and batch["progress"].get("scan_mode") != "mixed-threaded"
+
+
+def test_training_prefix_does_not_disclose_holdout_interval_availability():
+    from core.experiments.catalog import catalog
+    from core.experiments.contracts import BatchRequest
+    from core.independent_experiments.exp_056_rolling_z import SOURCE_ID
+    from core.independent_experiments.invocation import invoke
+
+    fixture = fixture_inputs("056")
+    higher = fixture.stream("4h")
+    no_holdout = FrozenStream(interval="4h", reason="Provider returned no complete bars")
+    source = next(row for row in catalog() if row["id"] == SOURCE_ID)
+    request = BatchRequest(start_date=higher.bars[0].session_date.replace(month=1, day=1),
+                           holdout_start=higher.bars[0].session_date, end_date=fixture.end_date,
+                           idempotency_key="no-holdout-leak")
+    with_bar = invoke(source, fixture.symbol, (higher, fixture.stream("1h")), request, cancelled=lambda: False)
+    without_bar = invoke(source, fixture.symbol, (no_holdout, fixture.stream("1h")), request, cancelled=lambda: False)
+    assert with_bar.pop("holdout") != without_bar.pop("holdout")
+    assert with_bar == without_bar
+    assert with_bar["coverage"]["intervals"]["4h"]["reason"] == "No completed 4h bars through 2025-01-01"
+
+
+def test_048_retains_live_pre_window_zone_origin_bars():
+    from core.independent_experiments.exp_048_fvg_retest import run
+
+    inputs = fixture_inputs("048")
+    after = date(2025, 11, 28)
+    prior_timing = inputs.stream("15m")
+    day = history.intraday_stream(quarters(after), after, after, now=AFTER_SESSIONS, symbol=inputs.symbol)
+    later = tuple(bar.model_copy(update={"open": 110., "high": 111., "low": 109., "close": 110.})
+                  for bar in day.bars)
+    combined = prior_timing.model_copy(update={"bars": (*prior_timing.bars, *later)})
+    window = inputs.model_copy(update={"start_date": after, "end_date": after,
+                                       "streams": (inputs.stream("1h"), combined)})
+    evaluated = run(window, cancelled=lambda: False)
+    chart = evaluated["custom_chart"]
+    states = [row for row in evaluated["logs"] if row["status"] == "zone-sample-end"]
+    assert states and {row["evidence"]["direction"] for row in states} == {"BEARISH"}
+    assert not states[0]["evidence"]["inverse_retested"]
+    assert all(bar["time"] < later[0].opened_at for bar in chart["candles"]["1h"])
+    assert [marker["text"] for marker in chart["panels"][0]["markers"]] == ["1", "2", "3"]
+    assert evaluated["variants"]["fvg-1h"]["status"] == "completed"
+
+
+def test_110_marks_missing_session_bars_and_respects_market_eligibility():
+    from core.independent_experiments.exp_110_prior_day_box import run
+
+    inputs = fixture_inputs("110")
+    intraday = inputs.stream("15m")
+    open_stamp = history.cash_bounds("us", inputs.start_date)[0]
+    incomplete = intraday.model_copy(update={"bars": tuple(
+        bar for bar in intraday.bars if bar.opened_at != open_stamp)})
+    partial = inputs.model_copy(update={"streams": (incomplete, inputs.stream("1d"))})
+    evaluated = run(partial, cancelled=lambda: False)
+    assert not evaluated["signals"]
+    pairs = evaluated["custom_chart"]["panels"][0]["daily_pairs"]["snapshots"]
+    assert not any(row["complete_so_far"] for row in pairs)
+
+    borrowed = inputs.model_copy(update={"execution": inputs.execution.model_copy(update={"short_policy": "assume-borrow"})})
+    admitted = run(borrowed, cancelled=lambda: False)["signals"][0]
+    assert admitted["evidence"]["execution_unavailable"] == "Source stop, size and fill rule are unspecified"
+
+    def ph_bar(bar, *, daily=False):
+        us_open, _ = history.cash_bounds("us", bar.session_date)
+        ph_open, ph_close = history.cash_bounds("ph", bar.session_date)
+        offset = ph_open - us_open
+        closed = ph_close if daily else bar.closed_at + offset
+        return bar.model_copy(update={"opened_at": bar.opened_at + offset, "closed_at": closed, "available_at": closed})
+
+    ph_quarters = tuple(ph_bar(bar) for bar in intraday.bars
+                        if (bar.opened_at - history.cash_bounds("us", bar.session_date)[0]) // 900 in
+                        {*range(10), *range(14, 22)})
+    ph_daily = tuple(ph_bar(bar, daily=True) for bar in inputs.stream("1d").bars)
+    ph = RunInputs(market="ph", symbol="BDO.PS", session_tz="Asia/Manila", calendar="pse-cash-v1",
+                   start_date=inputs.start_date, end_date=inputs.end_date, execution=borrowed.execution,
+                   streams=(FrozenStream(interval="1d", bars=ph_daily), FrozenStream(interval="15m", bars=ph_quarters)))
+    ph_output = run(ph, cancelled=lambda: False)
+    assert ph_output["signals"][0]["evidence"]["execution_unavailable"] == "PH is long-only"
+    assert ph_output["trades"] == []

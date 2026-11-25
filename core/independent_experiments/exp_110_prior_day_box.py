@@ -95,6 +95,7 @@ def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput
     developing = {}
     ready = 0
     previous_reference = None
+    full_session_prefix = False
     for index, bar in enumerate(bars):
         if index % 128 == 0 and cancelled():
             raise Cancelled()
@@ -103,18 +104,21 @@ def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput
             prior = daily.get(shift_session(inputs.market, bar.session_date, -1))
             bounds = cash_bounds(inputs.market, bar.session_date)
             session_open = bar.open if bounds and bar.opened_at == bounds[0] else None
+            full_session_prefix = session_open is not None
             midpoint_bar = None
             developing = {"open": bar.open, "high": bar.high, "low": bar.low, "close": bar.close}
             previous_reference = None
         elif previous is not None:
             developing.update(high=max(developing["high"], bar.high), low=min(developing["low"], bar.low), close=bar.close)
+            full_session_prefix = full_session_prefix and previous.closed_at == bar.opened_at
         adjacent = previous if previous and previous.closed_at == bar.opened_at else None
         previous = bar
         if not inputs.includes(bar):
             continue
         visible.append(bar)
         displayed = {"time": bar.opened_at, "first_known_at": bar.available_at,
-                     "developing": dict(developing), "session_open_known": session_open is not None}
+                     "developing": dict(developing), "session_open_known": session_open is not None,
+                     "complete_so_far": full_session_prefix}
         daily_pairs.append(displayed)
         if prior is None or prior.available_at > bar.opened_at or prior.high <= prior.low:
             continue
@@ -122,6 +126,7 @@ def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput
         midpoint = (low + high) / 2
         quarter = (high - low) / 4
         displayed["previous"] = {name: getattr(prior, name) for name in ("open", "high", "low", "close")}
+        displayed["midpoint"] = midpoint
         displayed["reference_session"] = str(prior.session_date)
         if previous_reference is None:
             previous_reference = {"start": bar.opened_at, "end": bar.opened_at, "low": low,

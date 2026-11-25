@@ -4,11 +4,26 @@ from __future__ import annotations
 
 import importlib
 from pathlib import Path
+from typing import TYPE_CHECKING
 
-from indicators._signal import BaseIndicator
+if TYPE_CHECKING:
+    from indicators._signal import BaseIndicator
+
+__all__ = ["BaseIndicator", "discover"]
+
+
+def __getattr__(name: str):
+    # Math-only callers can import indicators._math without loading the scanner.
+    if name == "BaseIndicator":
+        from indicators._signal import BaseIndicator
+
+        return BaseIndicator
+    raise AttributeError(f"module {__name__!r} has no attribute {name!r}")
 
 
 def discover() -> list[BaseIndicator]:
+    from indicators._signal import BaseIndicator
+
     found: list[BaseIndicator] = []
     for path in sorted(Path(__file__).parent.glob("*.py")):
         if path.name.startswith("_") or path.name.startswith("test"):

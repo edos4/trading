@@ -268,7 +268,8 @@
     $("exp-folder-state").dataset.state = run?.state || availability(source);
     const blocker = run?.error || source.blocker || (availability(source) === "blocked" ? "Source universe is unsupported in this market." : "");
     $("exp-blocker").textContent = blocker; $("exp-blocker").hidden = !blocker;
-    const nativeParameters = source.native && {timeframes: source.native.requirements, code_version: source.native.version};
+    const nativeParameters = source.native && {timeframes: source.native.requirements, code_version: source.native.version,
+      example_instrument: source.native.example_instrument};
     $("exp-parameters").textContent = JSON.stringify(nativeParameters || source.parameters || {}, null, 2);
     $("exp-assumptions").replaceChildren(...(source.native?.assumptions || source.assumptions || []).map(text => node("li", text)));
     $("exp-limitations").replaceChildren(...(source.native?.limitations || source.limitations || []).map(text => node("li", text)));

@@ -91,19 +91,20 @@ def _consecutive(inputs: RunInputs, left: Bar, right: Bar, interval: Interval) -
 
 
 def _track(inputs: RunInputs, output: ExperimentOutput, zone: dict, timing: tuple[Bar, ...],
-           timestamps: list[int], variant: str, cancelled: Callable[[], bool]) -> tuple[list[dict], list[dict]]:
+           timestamps: list[int], variant: str, cancelled: Callable[[], bool]) -> tuple[list[dict], list[dict], bool]:
     lower, upper, midway = zone["gap_low"], zone["gap_high"], zone["midpoint"]
     bull = zone["direction"] == "BULLISH"
     overlays, markers = [], []
     start = bisect_left(timestamps, zone["formed_at"])
     if start == len(timing):
-        return overlays, markers
+        return overlays, markers, False
     first = timing[start]
     original = {"start": first.opened_at, "end": timing[-1].opened_at, "low": lower, "high": upper,
                 "middle": midway, "label": "IMBALANCE" if bull else "BEARISH FVG",
                 "color": PURPLE if bull else RED, "first_known_at": zone["formed_at"]}
     overlays.append(original)
     touched = midpoint_touched = invalidated = inverse_touched = False
+    settled_before_window = False
     for index in range(start, len(timing)):
         bar = timing[index]
         if index % 256 == 0 and cancelled():
@@ -112,6 +113,7 @@ def _track(inputs: RunInputs, output: ExperimentOutput, zone: dict, timing: tupl
         if invalidated:
             if overlap:
                 inverse_touched = True
+                settled_before_window = bar.session_date < inputs.start_date
                 if inputs.includes(bar):
                     output["signals"].append(observation(inputs, bar, variant, "OBSERVE", "inverse-touch", zone))
                     markers.append(marker(bar, "Inverse retest", RED if bull else TEAL,
@@ -137,11 +139,12 @@ def _track(inputs: RunInputs, output: ExperimentOutput, zone: dict, timing: tupl
                 output["signals"].append(observation(inputs, bar, variant, "OBSERVE", "invalidated", zone))
                 output["signals"].append(observation(inputs, bar, variant, "OBSERVE", "inverse-zone", zone))
     final = timing[-1]
-    if inputs.includes(final):
+    tracked_in_window = inputs.includes(final) and not settled_before_window
+    if tracked_in_window:
         output["logs"].append(observation(inputs, final, variant, "OBSERVE", "zone-sample-end",
                                            {**zone, "zone_touched": touched, "midpoint_touched": midpoint_touched,
                                             "invalidated": invalidated, "inverse_retested": inverse_touched}))
-    return overlays, markers
+    return overlays, markers, tracked_in_window
 
 
 def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput:
@@ -171,9 +174,10 @@ def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput
             if not zone:
                 continue
             before = len(output["signals"])
-            overlays, touches = _track(inputs, output, zone, timing, timestamps, name, cancelled)
-            if not in_range and len(output["signals"]) == before:
+            overlays, touches, tracked_in_window = _track(inputs, output, zone, timing, timestamps, name, cancelled)
+            if not in_range and not tracked_in_window and len(output["signals"]) == before:
                 continue
+            eligible += int(not in_range)
             origins.append(first.opened_at)
             for n, bar in enumerate((first, second, third), 1):
                 visible[bar.opened_at] = bar
@@ -198,8 +202,7 @@ def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput
             retest_zones.extend({**item, "label": f"{interval} {item['label']}"} for item in overlays)
             retest_markers.extend(touches)
         reason = inputs.stream(interval).reason or f"Requires three consecutive completed {interval} bars"
-        study(output, name, eligible or sum(row["variant"] == name for row in output["signals"]),
-              reason=reason, required_bars=3)
+        study(output, name, eligible, reason=reason, required_bars=3)
         if visible:
             series[interval] = candles(visible[stamp] for stamp in sorted(visible))
             panels.append({"id": name, "title": f"{interval} formation", "interval": interval,
