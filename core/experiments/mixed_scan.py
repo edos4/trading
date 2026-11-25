@@ -3,6 +3,7 @@ from __future__ import annotations
 
 from collections import deque
 from concurrent.futures import Future, ThreadPoolExecutor, wait
+from contextlib import ExitStack
 from dataclasses import dataclass, field
 from datetime import date, timedelta
 from threading import Event
@@ -54,12 +55,14 @@ def run_ordinary(rows: list[dict], symbol: str, sources: list[dict], request: Ba
 
 def mixed_jobs(store: ExperimentStore, batch_id: str, request: BatchRequest, active: list[dict],
                symbols: list[str], *, loader, stream_loader, progress: dict, frozen: dict | None,
-               dataset_hash, stopped: Event, workers: int, failures: set[str],
+               dataset_hash, stopped: Event, ordinary_workers: int, failures: set[str],
                native_runner, data_error) -> Iterator[SymbolResult]:
     """Load each symbol once. Yield completed symbols in manifest/universe order."""
     from core.independent_experiments.invocation import PartialInvocation
 
-    requirements = tuple(sorted({interval for source in active if source.get("native")
+    native_sources = [source for source in active if "native" in source]
+    ordinary_sources = [source for source in active if "native" not in source]
+    requirements = tuple(sorted({interval for source in native_sources
                                  for interval in source["native"]["requirements"]}))
     effective = date.fromisoformat(progress["effective_last_session"])
     closed = date.fromisoformat(progress["history_closed_through"])
@@ -132,15 +135,16 @@ def mixed_jobs(store: ExperimentStore, batch_id: str, request: BatchRequest, act
                 guard()
                 raise
             item = SymbolResult(index, symbol, error)
-            normal = [source for source in active if "native" not in source and source["id"] not in failures]
-            native = [source for source in active if "native" in source and source["id"] not in failures]
-            placements = [(source, tuple(snapshots[interval] for interval in source["native"]["requirements"]))
+            native = [source for source in native_sources if source["id"] not in failures]
+            ordinary = [source for source in ordinary_sources if source["id"] not in failures]
+            ordinary_jobs = min(ordinary_workers, len(ordinary)) if rows is not None else 0
+            placements = [(source, tuple(snapshots[interval] for interval in source["native"]["requirements"]), [])
                           for source in native]
-            if normal and rows is not None:
-                placements.insert(min(1, len(placements)), (None, rows))
-            for position, (source, payload) in enumerate(placements):
+            # Split ordinary folders so one symbol can use all available workers.
+            placements.extend((None, rows, ordinary[lane::ordinary_jobs]) for lane in range(ordinary_jobs))
+            for position, (source, payload, group) in enumerate(placements):
                 guard()
-                yield item, source, payload, normal, position == len(placements)-1
+                yield item, source, payload, group, position == len(placements)-1
             if not placements:
                 yield item, None, None, [], True
 
@@ -158,22 +162,30 @@ def mixed_jobs(store: ExperimentStore, batch_id: str, request: BatchRequest, act
     waiting: deque[tuple[SymbolResult, Future | None, bool]] = deque()
     specs = iter(queue())
     finished = False
+    max_outstanding = 2 * (len(native_sources) + min(ordinary_workers, len(ordinary_sources) * len(symbols)))
     try:
-        with ThreadPoolExecutor(max_workers=workers, thread_name_prefix="native-experiment") as pool:
+        with ExitStack() as pools:
+            native_pools = {
+                source["id"]: pools.enter_context(ThreadPoolExecutor(
+                    max_workers=1, thread_name_prefix=f"custom-{source['number']:03d}"))
+                for source in native_sources
+            }
+            ordinary_pool = pools.enter_context(ThreadPoolExecutor(
+                max_workers=ordinary_workers, thread_name_prefix="ordinary")) if ordinary_workers else None
             try:
                 while waiting or not finished:
-                    while not finished and len(waiting) < 2 * workers:
+                    while not finished and len(waiting) < max_outstanding:
                         guard()
                         spec = next(specs, None)
                         if spec is None:
                             finished = True
                             break
-                        item, source, payload, normal, last = spec
+                        item, source, payload, group, last = spec
                         if source:
-                            future = pool.submit(native_job, source, item.symbol, payload)
-                        elif payload is not None:
-                            future = pool.submit(run_ordinary, payload, item.symbol, normal, request,
-                                                 effective, stopped.is_set)
+                            future = native_pools[source["id"]].submit(native_job, source, item.symbol, payload)
+                        elif ordinary_pool is not None and group:
+                            future = ordinary_pool.submit(run_ordinary, payload, item.symbol, group, request,
+                                                          effective, stopped.is_set)
                         else:
                             future = None
                         waiting.append((item, future, last))
@@ -182,13 +194,14 @@ def mixed_jobs(store: ExperimentStore, batch_id: str, request: BatchRequest, act
                     progress["peak_outstanding_jobs"] = max(progress.get("peak_outstanding_jobs", 0), len(waiting))
                     if not waiting:
                         break
-                    item, future, last = waiting.popleft()
+                    item, future, last = waiting[0]
                     if future is not None:
                         while not future.done():
                             guard()
                             wait((future,), timeout=0.2)
                         guard()
                         item.records.update(future.result())
+                    waiting.popleft()
                     if last:
                         yield item
             finally:

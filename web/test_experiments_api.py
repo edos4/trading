@@ -584,9 +584,10 @@ def test_start_all_forms_include_native_ordinary_and_blocked_rows(app_client, tm
     from core.test_independent_experiments import _mixed_service
 
     client, _, current = app_client
-    service, request, reads = _mixed_service(tmp_path / "fixture", 6)
+    service, request, reads = _mixed_service(tmp_path / "fixture")
     current.loader = service.loader
     current.stream_loader = service.stream_loader
+    current.total_threads = service.total_threads
     request = request.model_dump(mode="json")
     if not explicit_empty:
         request.pop("source_ids")
@@ -601,6 +602,8 @@ def test_start_all_forms_include_native_ordinary_and_blocked_rows(app_client, tm
             break
         time.sleep(0.025)
     assert batch["state"] == "completed-with-blockers"
+    assert batch["progress"]["custom_workers"] == 6
+    assert batch["progress"]["ordinary_workers"] == 9
     assert len(reads) == 1
     manifest = {s["id"]: s for s in batch["sources"]}
     assert {key for key, s in manifest.items() if s.get("native")} == PROGRAMS.keys()
