@@ -29,7 +29,7 @@
   <label class="exp-n" title="Top liquid symbols for the selected market, same ranking as the paper book. Names without daily history are skipped.">Symbols<input id="exp-n" type="number" min="5" max="20000" step="1" required value="{{ default_n_symbols }}" data-us="{{ us_n_symbols }}" data-ph="{{ ph_n_symbols }}" /></label>
   <label>Start date<input id="exp-start" type="date" required value="{{ start_default }}" /></label>
   <label>End date<input id="exp-end" type="date" required value="{{ end_default }}" /></label>
-  <label>Run scope<select id="exp-run-scope"><option value="all">All folders</option><option value="selected">Selected experiment</option></select></label>
+  <label>Run scope<select id="exp-run-scope"><option value="all">All folders</option><option value="selected">Selected experiment</option><option value="custom">custom code</option></select></label>
   <button id="exp-run" class="btn primary" type="submit" disabled>Start all folders</button>
   <button id="exp-cancel" class="btn" type="button" disabled>Cancel batch</button>
   <details class="exp-options"><summary>Run settings</summary><div class="toolbar">
@@ -189,5 +189,5 @@
 <script>window.TB_PAGE = "experiments";</script>
 <script src="/static/vendor/lightweight-charts.standalone.production.js"></script>
 <script src="/static/tv_chart.js?v=31"></script>
-<script src="/static/experiments.js?v=20"></script>
+<script src="/static/experiments.js?v=21"></script>
 {% endblock %}

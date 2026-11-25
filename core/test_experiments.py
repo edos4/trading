@@ -31,6 +31,8 @@ from core.experiments.python_evaluator import evaluate
 from core.experiments.service import ExperimentService
 from core.experiments.store import Conflict, ExperimentStore, packed
 from core.experiments.strategy_validation import python_variants
+from core.independent_experiments.contracts import FrozenStream
+from core.independent_experiments.history import daily_stream
 
 
 def bars(n: int = 700, *, flat: bool = False) -> list[dict]:
@@ -329,15 +331,22 @@ def test_cancellation_is_checked_inside_replay():
         replay(385,"AAPL",frame(bars()),request(),cancel=lambda:True)
 
 
+def _daily_only_streams(symbol, market, intervals, *, rows, **_):
+    return tuple(daily_stream(rows or [], market) if interval == "1d"
+                 else FrozenStream(interval=interval, reason=f"No {interval} history for {symbol}")
+                 for interval in intervals)
+
+
 def test_complete_batch_runs_every_folder_and_keeps_blockers(tmp_path):
     store = ExperimentStore(tmp_path)
-    service = ExperimentService(store,enumerate_symbols=lambda *_:["SPY"],loader=lambda *_:bars(1200))
+    service = ExperimentService(store, enumerate_symbols=lambda *_: ["SPY"], loader=lambda *_: bars(1200),
+                                stream_loader=_daily_only_streams)
     req=request(start_date="2023-06-01",end_date="2024-04-14",short_policy="assume-borrow")
     result = service.submit(req,background=False)
     assert len(result["runs"]) == 449
     assert result["state"] == "completed-with-blockers"
-    assert result["counts"]["completed"] == len(SPECS) == 22
-    assert result["counts"]["blocked"] == 449-len(SPECS)
+    assert result["counts"]["completed"] == len(SPECS) - 5 == 17
+    assert result["counts"]["blocked"] == 449 - 17
     assert result["progress"]["completed_symbols"] == 1
     folder = next(s["id"] for s in catalog() if s["number"] == 406)
     detail = service.detail(result["id"],folder)
@@ -374,8 +383,8 @@ def test_partial_symbol_history_failure_keeps_the_evaluated_folders(tmp_path):
         if symbol == "BAD":
             raise ValueError("Invalid OHLCV on 2020-01-01")
         return bars(1200)
-    service = ExperimentService(ExperimentStore(tmp_path),
-                                enumerate_symbols=lambda *_: ["SPY", "BAD"], loader=loader)
+    service = ExperimentService(ExperimentStore(tmp_path), enumerate_symbols=lambda *_: ["SPY", "BAD"],
+                                loader=loader, stream_loader=_daily_only_streams)
     result = service.submit(request(start_date="2023-06-01", end_date="2024-04-14",short_policy="assume-borrow"), background=False)
     assert result["state"] == "completed-with-blockers"
     assert result["counts"].get("failed", 0) == 0
@@ -387,10 +396,11 @@ def test_partial_symbol_history_failure_keeps_the_evaluated_folders(tmp_path):
 
 def test_data_failure_is_not_a_successful_zero_trade_batch(tmp_path):
     def fail(*_): raise HistoryUnavailable("transport")
-    service = ExperimentService(ExperimentStore(tmp_path),enumerate_symbols=lambda *_:["SPY"],loader=fail)
+    service = ExperimentService(ExperimentStore(tmp_path), enumerate_symbols=lambda *_: ["SPY"], loader=fail,
+                                stream_loader=_daily_only_streams)
     result = service.submit(request(short_policy="assume-borrow"),background=False)
     assert result["state"] == "failed"
-    assert result["counts"]["failed"] == len(SPECS)
+    assert result["counts"]["failed"] == len(SPECS) - 5
     assert result["progress"]["completed_symbols"] == 1
     assert result["progress"]["data_errors"]
 
@@ -685,9 +695,10 @@ def test_parallel_scan_matches_sequential_results(tmp_path):
         service = ExperimentService(ExperimentStore(path), enumerate_symbols=lambda *_: symbols,
                                     loader=loader, workers=workers)
         rows = bars(220)
+        ordinary = [source["id"] for source in catalog() if not source.get("native")]
         batch = service.submit(request(start_date=rows[20]["date"], end_date=rows[-1]["date"],
                                        holdout_start=rows[120]["date"], short_policy="assume-borrow",
-                                       idempotency_key=key), background=background)
+                                       idempotency_key=key, source_ids=ordinary), background=background)
         if background:
             deadline = time.time() + 90
             while batch["state"] in {"queued", "loading", "processing"}:

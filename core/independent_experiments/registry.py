@@ -1,16 +1,35 @@
-"""Explicit native dispatch. A saved descriptor identifies the checked module."""
+"""Explicit native dispatch from checked, saved descriptors."""
 from __future__ import annotations
 
-from core.independent_experiments import exp_406_ema_panels
+from core.independent_experiments import (
+    exp_048_fvg_retest, exp_056_rolling_z, exp_110_prior_day_box, exp_145_z_trend,
+    exp_353_ema_pullback, exp_406_ema_panels,
+)
 
 PROGRAMS = {
+    exp_048_fvg_retest.SOURCE_ID: exp_048_fvg_retest.run,
+    exp_056_rolling_z.SOURCE_ID: exp_056_rolling_z.run,
+    exp_110_prior_day_box.SOURCE_ID: exp_110_prior_day_box.run,
+    exp_145_z_trend.SOURCE_ID: exp_145_z_trend.run,
+    exp_353_ema_pullback.SOURCE_ID: exp_353_ema_pullback.run,
     exp_406_ema_panels.SOURCE_ID: exp_406_ema_panels.run,
 }
+_DESCRIPTIONS = (
+    (exp_048_fvg_retest, "4h and 1h fair-value gaps with 15m return and inverse observations"),
+    (exp_056_rolling_z, "4h Rolling Z-score, reversion and trend observations with completed 1h context"),
+    (exp_110_prior_day_box, "15m rejection after an earlier visit to the prior-day midpoint"),
+    (exp_145_z_trend, "4h Rolling Z-Score Trend with reversion, trend and completed 1h context"),
+    (exp_353_ema_pullback, "Bullish 20/50/100 EMA alignment on 1h or 4h bars"),
+    (exp_406_ema_panels, "Four long-only EMA books in the source poster’s order"),
+)
 DESCRIPTORS = {
-    exp_406_ema_panels.SOURCE_ID: {
-        **exp_406_ema_panels.SOURCE, "label": "custom code",
-        "requirements": list(exp_406_ema_panels.REQUIREMENTS),
-    },
+    module.SOURCE_ID: {
+        **module.SOURCE, "label": "custom code", "requirements": list(module.REQUIREMENTS),
+        "kind": "trades" if module is exp_406_ema_panels else "event-study",
+        "scope": scope, "assumptions": list(module.ASSUMPTIONS),
+        "limitations": [row["observed"] for row in module.EVIDENCE if row["label"] == "Unresolved"],
+    }
+    for module, scope in _DESCRIPTIONS
 }
 
 

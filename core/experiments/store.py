@@ -653,8 +653,16 @@ class ExperimentStore:
                         evaluated.setdefault(name, set()).add(row["symbol"])
         return evaluated
 
-    def save_result(self, batch_id: str, source: str, symbol: str, result: dict) -> None:
+    def save_result(self, batch_id: str, source: str, symbol: str, result: dict, *, fenced: bool = False) -> None:
         with self.connect() as con:
+            if fenced:
+                con.execute("BEGIN IMMEDIATE")
+                owns_lease = con.execute(
+                    "SELECT 1 FROM batches WHERE id=? AND state IN ('loading','processing') AND cancel=0 AND lease_until>?",
+                    (batch_id, time.time()),
+                ).fetchone()
+                if owns_lease is None:
+                    raise Conflict("Batch stopped before the result could be saved")
             con.execute("INSERT INTO results VALUES(?,?,?,?)", (batch_id, source, symbol, packed(result)))
             for prefix, sample in (("", result), ("holdout-", result.get("holdout", {}))):
                 for kind in ("signals", "trades", "positions", "outcomes", "logs"):
