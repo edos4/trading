@@ -140,7 +140,7 @@ Number the three candles in gold. Draw the purple **IMBALANCE** zone, dashed gol
 DeepSeek v4.1 Flash should update the two tables below **in this document** as it implements the plan. Each row is a resumable unit with a specific exit test. At handoff, record the touched paths and code revision or file digest, exact test command and outcome, fixture/result or screenshot path, any unresolved evidence, and the next concrete action. Keep screenshots used for sign-off in a stable project verification location such as `docs/verification/independent-experiments/`. Use temporary stores for test runs. The initial entries below describe planned work.
 
 - [x] P0 · Source review
-- [ ] P1 · Standalone contract and data
+- [x] P1 · Standalone contract and data
 - [ ] P2 · 406 end to end
 - [ ] P3 · Other five programs
 - [ ] P4 · All folders and parallel execution
@@ -150,7 +150,7 @@ DeepSeek v4.1 Flash should update the two tables below **in this document** as i
 | Phase | Deliverable and completion gate | State | Last evidence / next action |
 | --- | --- | --- | --- |
 | P0 · Source review | Pin six IDs, video/writeup hashes, native intervals and rule/visual evidence rows. Include alternative versions and missing rules. Capture the current daily behavior for legacy comparison. | Verified | 2026-11-25. [Pinned review, frames, rule ledger and daily baseline](verification/independent-experiments/source-review.md). Verified video bytes and both text pins for all six against `11adbf4`. Daily baseline suites passed 120 tests. Next, implement immutable timestamped inputs and reader. |
-| P1 · Standalone contract and data | Land the input/result types, per-module CLI convention, fixture format and interval-aware frozen reader. Prove round-trip timestamps, session boundaries, multi-frame aggregation, missing input and no network in fixture mode. | Pending | Follow P0. Inspect the daily history reader and documented intraday storage. |
+| P1 · Standalone contract and data | Land the input/result types, per-module CLI convention, fixture format and interval-aware frozen reader. Prove round-trip timestamps, session boundaries, multi-frame aggregation, missing input and no network in fixture mode. | Verified | 2026-11-25. `core/independent_experiments/{contracts,cli,history}.py`, `core/experiments/store.py`, and `core/fixtures/independent_experiments/input-v1.json`. Timestamp, warmup, CLI, session and freeze checks are in `core/test_independent_experiments.py`. [History verification](verification/independent-experiments/history.md). Next, implement and wire the 406 program. |
 | P2 · 406 end to end | Implement 406, its four source charts and first native descriptor. Prove CLI/direct/selected-folder parity and a mixed All folders run with ordinary 040. Save the chart comparison. | Pending | Follow P1. Use the OR and grid fixtures. |
 | P3 · Other five programs | Complete one source row at a time, with its own module, positive and near-miss fixtures, CLI/direct parity, chart comparison and source references. Each completed row resumes independently. | Pending | After P2 start 110, then 056, 145, 353 and 048. |
 | P4 · All folders and parallel execution | Register all six, run the real default form flow and one batch with both ordinary and custom sources. Prove overlap, deterministic output, partial coverage, error isolation, cancellation and retry. | Pending | Use the mixed-batch acceptance test in section 3. |

@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "market": "us",
+  "symbol": "SPY",
+  "session_tz": "America/New_York",
+  "calendar": "us-cash-v1",
+  "start_date": "2025-11-28",
+  "end_date": "2025-11-28",
+  "sample": "training",
+  "streams": [
+    {
+      "version": 1,
+      "interval": "15m",
+      "bars": [
+        {"opened_at": 1764340200, "closed_at": 1764341100, "available_at": 1764341100, "session_date": "2025-11-28", "open": 100, "high": 104, "low": 97, "close": 103, "volume": 800}
+      ],
+      "missing_bars": 13
+    },
+    {"version": 1, "interval": "4h", "reason": "No full 4h window in the 3.5-hour early-close session"}
+  ]
+}
