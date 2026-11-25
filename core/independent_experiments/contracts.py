@@ -93,6 +93,21 @@ class Execution(FrozenModel):
     participation: float = Field(0.01, gt=0, le=1)
 
 
+class PivotPair(FrozenModel):
+    """Explicitly supplied, already identified matching price and oscillator pivots."""
+
+    kind: Literal["highs", "lows"]
+    first_opened_at: int
+    second_opened_at: int
+    first_known_at: int
+
+    @model_validator(mode="after")
+    def validate_times(self) -> PivotPair:
+        if not self.first_opened_at < self.second_opened_at < self.first_known_at:
+            raise ValueError("Expected two ordered pivots followed by their confirmation")
+        return self
+
+
 class RunInputs(FrozenModel):
     """One symbol and sample, with pre-window bars included for warmup."""
 
@@ -107,6 +122,7 @@ class RunInputs(FrozenModel):
     streams: tuple[FrozenStream, ...]
     execution: Execution = Execution()
     preset: str = "baseline"
+    pivot_pairs: tuple[PivotPair, ...] = ()
 
     @model_validator(mode="after")
     def validate_run(self) -> RunInputs:

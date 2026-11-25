@@ -62,3 +62,35 @@ def line(name: str, color: str, bars: Iterable[Bar],
     return {"name": name, "color": color, "unit": unit,
             "data": [{"time": bar.opened_at, "value": value}
                      for bar, value in zip(bars, values, strict=True)]}
+
+
+def observation(inputs: RunInputs, bar: Bar, variant: str, action: str, status: str,
+                reading: dict, *, reason: str | None = None) -> dict:
+    record = {"symbol": inputs.symbol, "variant": variant, "date": str(bar.session_date),
+              "time": bar.opened_at, "first_known_at": bar.available_at, "timestamp": bar.available_at,
+              "action": action, "status": status, "evidence": reading}
+    if reason:
+        record["reason"] = reason
+    return record
+
+
+def study(output: ExperimentOutput, name: str, bars: int, *, reason: str | None = None,
+          required_bars: int | None = None) -> None:
+    if not bars:
+        output["variants"][name] = {"status": "insufficient-history", "required_bars": required_bars}
+        if reason:
+            output["logs"].append({"symbol": output["symbol"], "variant": name,
+                                   "date": output["evidence"]["start_date"], "status": "unavailable", "reason": reason})
+        return
+    count = sum(row["variant"] == name for row in output["signals"])
+    output["variants"][name] = {"status": "completed", "kind": "event-study",
+                                "account_model": "event-study", "funnel": {"raw": count},
+                                "signal_count": count, "eligible_symbol_days": bars,
+                                "realized_pnl": None, "unrealized_pnl": None, "fees": None,
+                                "gross_profit": None, "gross_loss": None, "turnover": None}
+
+
+def marker(bar: Bar, text: str, color: str, *, shape: str = "circle",
+           position: str = "aboveBar", price: float | None = None) -> dict:
+    return {"time": bar.opened_at, "first_known_at": bar.available_at, "text": text,
+            "color": color, "shape": shape, "position": position, "price": price}
