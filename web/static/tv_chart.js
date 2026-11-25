@@ -310,6 +310,158 @@ window.TVChart = (function createTVChart(preferences = {}) {
     return bar;
   }
 
+  function paintCustomPrice(context, chart, series, panel, selectedTime) {
+    const time = chart.timeScale();
+    const x = stamp => time.timeToCoordinate(stamp);
+    const y = price => series.priceToCoordinate(price);
+    const width = time.options().barSpacing;
+    const rectangle = (left, right, low, high, color, middle, label) => {
+      const bottom = y(low), top = y(high);
+      if ([left, right, bottom, top].some(value => value == null)) return;
+      context.fillStyle = color + "2b";
+      context.strokeStyle = color;
+      context.setLineDash([]);
+      context.fillRect(left, top, right-left, bottom-top);
+      context.strokeRect(left, top, right-left, bottom-top);
+      if (middle != null) {
+        context.strokeStyle = panel.midpoint_color || color;
+        context.setLineDash(panel.midpoint_style === "dotted" ? [2, 4] : [6, 4]);
+        context.beginPath();
+        context.moveTo(left, y(middle));
+        context.lineTo(right, y(middle));
+        context.stroke();
+      }
+      if (label) {
+        context.fillStyle = color;
+        context.fillText(label, left+5, top-5);
+      }
+    };
+    context.font = "11px sans-serif";
+    for (const zone of panel.zones || []) {
+      const left = x(zone.start), right = x(zone.end);
+      if (left != null && right != null) rectangle(left-width/2, right+width/2, zone.low, zone.high,
+                                                   zone.color, zone.middle, zone.label);
+    }
+    const pair = panel.daily_pairs;
+    if (pair?.snapshots.length) {
+      const rows = pair.snapshots;
+      const snapshot = selectedTime == null ? rows.at(-1) : rows.findLast(item => item.time <= selectedTime);
+      if (snapshot?.previous) {
+        const anchor = x(snapshot.time);
+        const left = anchor == null ? null : anchor+pair.offset*width;
+        const right = left == null ? null : left+pair.width*width;
+        const prior = snapshot.previous;
+        rectangle(left, right, prior.low, prior.high, pair.border, (prior.high+prior.low)/2, "");
+        if (left != null) {
+          [prior, snapshot.developing].forEach((bar, index) => {
+            const center = left+(index+1)*pair.width*width/3;
+            const color = bar.close >= bar.open ? pair.up : pair.down;
+            context.setLineDash([]);
+            context.fillStyle = context.strokeStyle = color;
+            context.beginPath();
+            context.moveTo(center, y(bar.high));
+            context.lineTo(center, y(bar.low));
+            context.stroke();
+            context.fillRect(center-width*1.4, y(Math.max(bar.open,bar.close)),
+                             width*2.8, Math.max(1, y(Math.min(bar.open,bar.close))-y(Math.max(bar.open,bar.close))));
+            context.fillText(index ? "Developing" : "Previous", center-width*3, y(bar.high)-7);
+          });
+        }
+      }
+    }
+    for (const item of panel.markers || []) {
+      const center = x(item.time), level = item.price == null ? null : y(item.price);
+      if (center == null || level == null) continue;
+      context.strokeStyle = context.fillStyle = item.color;
+      context.setLineDash([]);
+      context.beginPath();
+      if (item.shape === "number") {
+        const offset = item.text === "3" ? -13 : 13;
+        context.arc(center, level+offset, 8, 0, 2*Math.PI);
+        context.fill();
+        context.fillStyle = "#161913";
+        context.textAlign = "center";
+        context.fillText(item.text, center, level+offset+4);
+        context.textAlign = "start";
+      } else if (item.shape === "triangleUp" || item.shape === "triangleDown") {
+        const side = item.shape === "triangleUp" ? 1 : -1;
+        context.moveTo(center, level + side*4);
+        context.lineTo(center+5, level+side*12);
+        context.lineTo(center-5, level+side*12);
+        context.fill();
+      } else {
+        context.arc(center, level, item.shape === "ring" ? 7 : 4, 0, 2*Math.PI);
+        context.stroke();
+      }
+      if (item.text && item.shape !== "number") context.fillText(item.text, center+8, level-6);
+    }
+  }
+
+  function mountOscillator(card, panel, scaleOptions, selectedTime) {
+    const osc = panel.oscillator;
+    const host = card.ownerDocument.createElement("div");
+    host.className = "exp-custom-pane exp-oscillator";
+    card.append(host);
+    const table = card.ownerDocument.createElement("table");
+    table.className = "exp-oscillator-table";
+    table.setAttribute("aria-label", "Oscillator readings");
+    const headings = table.createTHead().insertRow();
+    for (const heading of osc.table.columns) {
+      const cell = card.ownerDocument.createElement("th");
+      cell.scope = "col";
+      cell.textContent = heading;
+      headings.append(cell);
+    }
+    const body = table.createTBody();
+    const cells = osc.table.rows.at(-1).metrics.map(metric => {
+      const row = body.insertRow();
+      row.insertCell().textContent = metric.name;
+      return [row.insertCell(), row.insertCell(), row.insertCell()];
+    });
+    host.append(table);
+    const band = osc.bands;
+    const pane = LightweightCharts.createChart(host, scaleOptions);
+    const z = pane.addLineSeries({color: band.positive, lineWidth: 2, priceLineVisible: false, lastValueVisible: false});
+    const columns = pane.addHistogramSeries({color: band.up_column, priceLineVisible: false, lastValueVisible: false});
+    z.setData(osc.line.data.map(row => ({...row, color: row.value >= 0 ? band.positive : band.negative})));
+    columns.setData(osc.histogram.data.map(row => row.value == null ? {time: row.time} :
+      {...row, color: row.value >= 0 ? band.up_column : band.down_column}));
+    for (const guide of panel.guides || []) {
+      pane.addLineSeries({color: "#f1cb70", lineWidth: 2, priceLineVisible: false, lastValueVisible: false})
+        .setData(guide.z);
+    }
+    for (const [price, color] of [[0, band.zero], [band.upper, band.positive], [band.lower, band.negative]]) {
+      z.createPriceLine({price, color, lineStyle: 2, lineWidth: 1, axisLabelVisible: true});
+    }
+    const overlay = (series, paint) => attachPainter(series, paint, "bottom");
+    overlay(z, ({context, mediaSize}) => {
+      const upper = z.priceToCoordinate(band.upper), lower = z.priceToCoordinate(band.lower);
+      if (upper == null || lower == null) return;
+      context.fillStyle = band.positive + "18";
+      context.fillRect(0, 0, mediaSize.width, upper);
+      context.fillStyle = band.negative + "18";
+      context.fillRect(0, lower, mediaSize.width, mediaSize.height-lower);
+    });
+    const readings = new Map(osc.table.rows.map(row => [row.time, row]));
+    const select = time => {
+      const row = readings.get(time) || osc.table.rows.at(-1);
+      row.metrics.forEach((metric, index) => {
+        const sign = value => value == null || value === 0 ? band.zero : value > 0 ? band.positive : band.negative;
+        const value = n => n == null ? "—" : n.toFixed(2);
+        const items = [value(metric.value), metric.value > 0 ? "↑" : metric.value < 0 ? "↓" : "—",
+          (metric.change > 0 ? "+" : "") + value(metric.change)];
+        cells[index].forEach((cell, column) => {
+          cell.style.color = sign(column === 2 ? metric.change : metric.value);
+          cell.textContent = items[column];
+        });
+      });
+    };
+    select(selectedTime);
+    pane.timeScale().fitContent();
+    return {pane, series: z, select, interval: panel.interval,
+      levels: new Map(osc.line.data.map(row => [row.time, row.value]))};
+  }
+
   function mountCustom(el, spec, record = {}) {
     unmount();
     const grid = el.ownerDocument.createElement("div");
@@ -329,20 +481,42 @@ window.TVChart = (function createTVChart(preferences = {}) {
       host.className = "exp-custom-pane";
       card.append(heading, legend, host);
       grid.append(card);
-      const pane = LightweightCharts.createChart(host, {
+      const localDate = new Intl.DateTimeFormat(undefined, {timeZone: spec.session_tz, month:"short", day:"numeric"});
+      const localTime = new Intl.DateTimeFormat(undefined, {
+        timeZone: spec.session_tz, hour:"2-digit", minute:"2-digit", hourCycle:"h23"});
+      const options = {
         autoSize: true,
         layout: {background: {color: panel.palette.background}, textColor: TEXT},
         grid: {vertLines: {color: "#20282a"}, horzLines: {color: "#20282a"}},
-        timeScale: {timeVisible: panel.interval !== "1d", secondsVisible: false},
+        timeScale: {timeVisible: panel.interval !== "1d", secondsVisible: false,
+          rightOffset: panel.daily_pairs ? panel.daily_pairs.offset + panel.daily_pairs.width : 0,
+          minBarSpacing: 1,
+          tickMarkFormatter: (stamp, type) => (type >= 3 && panel.interval !== "1d" ? localTime : localDate).format(stamp*1000)},
         crosshair: {mode: LightweightCharts.CrosshairMode.Normal},
-      });
+      };
+      const pane = LightweightCharts.createChart(host, options);
       const bars = spec.candles[panel.interval] || [];
+      const pair = panel.daily_pairs?.snapshots;
+      const snapshot = pair && (record.time == null ? pair.at(-1) : pair.findLast(item => item.time <= record.time));
+      const overlays = [...(panel.zones || []), snapshot?.previous, snapshot?.developing].filter(Boolean);
+      const low = overlays.reduce((level, item) => Math.min(level, item.low), Infinity);
+      const high = overlays.reduce((level, item) => Math.max(level, item.high), -Infinity);
       const price = pane.addCandlestickSeries({
         upColor: panel.palette.up, wickUpColor: panel.palette.up,
         downColor: panel.palette.down, wickDownColor: panel.palette.down,
         borderVisible: false, priceLineVisible: false, lastValueVisible: false,
+        autoscaleInfoProvider: original => {
+          const info = original();
+          if (!info?.priceRange || !overlays.length) return info;
+          return {...info, priceRange: {minValue: Math.min(low, info.priceRange.minValue),
+                                      maxValue: Math.max(high, info.priceRange.maxValue)}};
+        },
       });
       price.setData(bars);
+      for (const guide of panel.guides || []) {
+        pane.addLineSeries({color: "#f1cb70", lineWidth: 2, priceLineVisible: false, lastValueVisible: false})
+          .setData(guide.price);
+      }
       for (const item of panel.lines || []) {
         const key = el.ownerDocument.createElement("span");
         key.textContent = item.name;
@@ -353,7 +527,9 @@ window.TVChart = (function createTVChart(preferences = {}) {
         });
         series.setData(item.data.map(point => point.value == null ? {time: point.time} : point));
       }
-      const markers = [...(panel.markers || [])];
+      const markers = (panel.markers || []).filter(marker => marker.price == null).map(marker => ({
+        ...marker, shape: marker.shape === "triangleUp" ? "arrowUp" : marker.shape === "triangleDown" ? "arrowDown" : marker.shape,
+      }));
       if (record.variant === panel.id) {
         if (record.entry_time) markers.push({time: record.entry_time, shape: "circle", position: "belowBar",
           color: "#77c9ff", text: "FILLED BUY"});
@@ -361,16 +537,23 @@ window.TVChart = (function createTVChart(preferences = {}) {
           shape: "circle", position: "aboveBar", color: "#ff9da9", text: "FILLED SELL"});
       }
       price.setMarkers(markers.sort((a, b) => a.time - b.time));
+      if (panel.zones || panel.daily_pairs || (panel.markers || []).some(marker => marker.price != null)) {
+        attachPainter(price, ({context}) => paintCustomPrice(context, pane, price, panel, record.time));
+      }
       pane.timeScale().fitContent();
-      charts.push({pane, series: price, levels: new Map(bars.map(bar => [bar.time, bar.close]))});
+      charts.push({pane, series: price, interval: panel.interval,
+        levels: new Map(bars.map(bar => [bar.time, bar.close]))});
+      if (panel.oscillator) charts.push(mountOscillator(card, panel, options, record.time));
     }
     for (const current of charts) {
       const follow = event => {
         if (moving) return;
+        current.select?.(event.time || record.time);
         moving = true;
         try {
           for (const target of charts) {
             if (target === current) continue;
+            target.select?.(event.time || record.time);
             const value = target.levels.get(event.time);
             if (value == null) target.pane.clearCrosshairPosition();
             else target.pane.setCrosshairPosition(value, event.time, target.series);
@@ -380,7 +563,10 @@ window.TVChart = (function createTVChart(preferences = {}) {
       current.pane.subscribeCrosshairMove(follow);
       cleanup.push(() => current.pane.unsubscribeCrosshairMove(follow));
     }
-    if (charts.length > 1) cleanup.push(linkTimeScales(...charts.map(item => item.pane)));
+    for (const interval of new Set(charts.map(item => item.interval))) {
+      const aligned = charts.filter(item => item.interval === interval).map(item => item.pane);
+      if (aligned.length > 1) cleanup.push(linkTimeScales(...aligned));
+    }
     cleanup.push(() => charts.forEach(item => item.pane.remove()));
   }
 
