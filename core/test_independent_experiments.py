@@ -129,3 +129,102 @@ def test_frozen_stream_round_trip_digest_and_write_fence(tmp_path):
     store.cancel(batch)
     with pytest.raises(Conflict, match="Cannot save"):
         store.save_stream(batch, "SPY", FrozenStream(interval="1h"))
+
+
+def fixture_inputs(number: str) -> RunInputs:
+    return RunInputs.model_validate_json((FIXTURES / f"{number}.json").read_bytes())
+
+
+def raw_daily(inputs: RunInputs) -> list[dict]:
+    return [{"ts": bar.opened_at, "date": str(bar.session_date), "interval": "1d", **{
+        key: getattr(bar, key) for key in history.CANDLE_FIELDS
+    }} for bar in inputs.stream("1d").bars]
+
+
+def test_406_poster_and_replay():
+    import numpy as np
+
+    from core.independent_experiments import exp_406_ema_panels as program
+
+    inputs = fixture_inputs("406")
+    output = program.run(inputs, cancelled=lambda: False)
+    result = output["custom_chart"]
+    names = ["ema-10-50", "ema-8-21", "ema-10-50-or-100", "ema-20-50"]
+    assert [panel["id"] for panel in result["panels"]] == names
+    panels = {panel["id"]: panel for panel in result["panels"]}
+    assert [series["name"] for series in panels[names[2]]["lines"]] == ["EMA 10", "EMA 50", "EMA 100"]
+    assert [series["color"] for series in panels[names[2]]["lines"]] == ["#3366ff", "#ffe85d", "#ff244e"]
+    assert program._cross(np.array([1., 2., 2., 3.]), np.array([1., 1., 2., 2.])).tolist() == [False, True, False, True]
+    entry = next(row for row in output["signals"] if row["date"] == str(inputs.start_date))
+    assert entry["variant"] == names[2] and entry["status"] == "entry-queued"
+    assert entry["evidence"]["price_above_100"] and not entry["evidence"]["crossed_up"]
+    first_visible_index = next(i for i, bar in enumerate(inputs.stream("1d").bars) if inputs.includes(bar))
+    first = inputs.stream("1d").bars[first_visible_index]
+    assert panels[names[2]]["lines"][0]["data"][0]["value"] == pytest.approx(130 - 30*(9/11)**3)
+    assert entry["first_known_at"] == first.closed_at
+    assert all(not any(marker["time"] == first.opened_at for marker in panels[name]["markers"])
+               for name in names if name != names[2])
+    closed, = output["trades"]
+    assert closed["signal_time"] == entry["first_known_at"] < closed["entry_time"]
+    assert closed["exit_trigger"]["crossed_down"] and closed["exit_trigger"]["price_above_100"]
+    assert closed["exit_trigger"]["first_known_at"] < closed["exit_time"]
+    assert any(row["variant"] == names[2] and row["status"] == "suppressed" for row in output["signals"])
+
+
+def test_406_cli_direct_selected_and_all_share_result(tmp_path, monkeypatch):
+    import subprocess
+    import sys
+
+    from core.experiments import adapters, replay
+    from core.experiments.contracts import BatchRequest
+    from core.experiments.service import ExperimentService
+    from core.independent_experiments import exp_406_ema_panels as program
+    from core.independent_experiments.contracts import canonical_json
+
+    inputs = fixture_inputs("406")
+    original = replay.variants
+    ordinary = []
+
+    def legacy(number, frame):
+        assert number != 406, "406 must not use numeric dispatch"
+        ordinary.append(number)
+        return original(number, frame)
+
+    monkeypatch.setattr(replay, "variants", legacy)
+    monkeypatch.setattr(adapters, "variants", legacy)
+    store = ExperimentStore(tmp_path)
+    service = ExperimentService(store, enumerate_symbols=lambda *_: [inputs.symbol], loader=lambda *_: raw_daily(inputs))
+    request = BatchRequest(start_date=inputs.start_date, end_date=inputs.end_date, symbols=[inputs.symbol],
+                           source_ids=[program.SOURCE_ID], idempotency_key="selected")
+    direct = canonical_json(program.run(inputs, cancelled=lambda: False))
+    command = [sys.executable, "-m", program.__name__, "--input", str(FIXTURES / "406.json")]
+    cli_result = subprocess.run(command, check=True, capture_output=True, text=True)
+    assert cli_result.stderr == "" and cli_result.stdout.strip() == direct
+    selected = service.submit(request, background=False)
+    assert selected["state"] == "completed"
+    assert not ordinary
+    assert canonical_json(store.result(selected["id"], program.SOURCE_ID, inputs.symbol)) == direct
+    mixed = service.submit(request.model_copy(update={"source_ids": [], "idempotency_key": "mixed"}), background=False)
+    assert mixed["state"] == "completed-with-blockers"
+    assert len([source for source in mixed["sources"] if source["id"] == program.SOURCE_ID]) == 1
+    assert 40 in ordinary
+    assert canonical_json(store.result(mixed["id"], program.SOURCE_ID, inputs.symbol)) == direct
+    assert store.frozen_stream(mixed["id"], inputs.symbol, "1d") == inputs.stream("1d")
+
+
+def test_406_last_bar_decision_remains_unfilled_and_warmup_is_explicit():
+    from core.independent_experiments.exp_406_ema_panels import run
+
+    fixture = fixture_inputs("406")
+    end = fixture.start_date
+    stream = fixture.stream("1d").through(end, fixture.session_tz)
+    prefix = fixture.model_copy(update={"end_date": end, "streams": (stream,)})
+    result = run(prefix, cancelled=lambda: False)
+    assert any(row["status"] == "entry-queued" for row in result["signals"])
+    assert not result["trades"] and not result["positions"]
+    assert any(row["status"] == "unfilled" for row in result["logs"])
+    shallow = stream.model_copy(update={"bars": stream.bars[-20:]})
+    result = run(prefix.model_copy(update={"streams": (shallow,)}), cancelled=lambda: False)
+    assert result["custom_chart"]
+    assert not result["signals"] and result["performance"] is None
+    assert {variant["status"] for variant in result["variants"].values()} == {"insufficient-history"}
