@@ -17,7 +17,7 @@ from core.independent_experiments.output import (
 SOURCE_ID = "110-luxalgo-1GkW5e6otC"
 REQUIREMENTS: tuple[Interval, ...] = ("15m", "1d")
 SOURCE = {
-    "id": SOURCE_ID, "version": "110-prior-day-box-v3", "code_sha256": file_digest(__file__),
+    "id": SOURCE_ID, "version": "110-prior-day-box-v5", "code_sha256": file_digest(__file__),
     "video_sha256": "9f6faeeb9a8816c0c6cf3b02588ce2877a10c976d917f5dc2b4a5d84d567fb9c",
     "writeup_sha256": "f7c9e62cb35acb1be58302be0b54bef6f45d8e369feeecf7319a41718ff78f29",
     "example_instrument": "CME S&P 500 E-mini futures (ES1!, extended hours)",
@@ -63,7 +63,8 @@ ASSUMPTIONS = (
     "Use the exchange cash session for the selected instrument. Prior daily and 15m inputs share it.",
     "An inclusive inside-open and midpoint touch qualify the sequence. A bar spanning both levels cannot establish both events.",
     "Target the prior-day midpoint. Set the stop 0.1% beyond the farther of the range edge and rejection wick.",
-    "Signals require the close on the entry side of the midpoint. Exit any remaining position at the next session open.",
+    "For the 2R alternative, calculate the objective at twice the distance between the actual entry fill and the replay stop, before fees.",
+    "The midpoint branch requires the close on the entry side of the midpoint. Exit any remaining position at the next session open.",
     "An entry order expires at the end of the session that produced its setup.",
     "A bar touching both stop and target after the open resolves at the stop.",
     EXECUTION_ASSUMPTION,
@@ -91,7 +92,7 @@ def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput
     bars = inputs.stream("15m").bars
     daily = {bar.session_date: bar for bar in inputs.stream("1d").bars}
     visible, markers, zones, daily_pairs = [], [], [], []
-    entries = {}
+    entries, two_r_entries = {}, {}
     recent: deque[float] = deque(maxlen=20)
     last_signal = -3
     previous = None
@@ -155,7 +156,8 @@ def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput
                     output["logs"].append(observation(inputs, bar, "box-edge-rejection", "OBSERVE", "ambiguous",
                                                        {"midpoint": midpoint}, reason="First midpoint and edge share one bar"))
             continue
-        if len(recent) != 20 or 20 * bar.volume <= 2 * sum(recent) or index - last_signal < 3:
+        if (midpoint_bar.available_at > bar.opened_at or len(recent) != 20
+                or 20 * bar.volume <= 2 * sum(recent) or index - last_signal < 3):
             continue
         bullish, bearish = _patterns(bar, adjacent)
         bull, bear = bool(bullish_edge and bullish), bool(bearish_edge and bearish)
@@ -180,6 +182,7 @@ def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput
             output["logs"].append(observation(inputs, bar, "box-edge-rejection", "OBSERVE",
                                                "target-already-reached", reading,
                                                reason="Rejection closed at or beyond the midpoint target"))
+        two_r_entries[bar.opened_at] = (direction, {**reading, "take_profit": None, "target_r": 2.0})
         markers.append(marker(bar, "Lower-edge signal" if bull else "Upper-edge signal", BULL if bull else BEAR,
                               shape="triangleUp" if bull else "triangleDown",
                               position="belowBar" if bull else "aboveBar",
@@ -189,11 +192,14 @@ def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput
     if ready:
         panel = trade_panel("box-edge-rejection", bars, entries, bracket=True, hold_sessions=1,
                             entry_same_session=True)
-        replay_intraday(inputs, output, bars, [panel], cancelled=cancelled)
+        two_r = trade_panel("box-edge-rejection-2r", bars, two_r_entries, bracket=True, hold_sessions=1,
+                            entry_same_session=True)
+        replay_intraday(inputs, output, bars, [panel, two_r], cancelled=cancelled)
     if not output["performance"]:
         output["coverage"]["reason"] = reason or "No executable 15m bars in the selected dates"
     if visible:
         panel = {"id": "box-edge-rejection", "title": "Prior-day range reversals", "interval": "15m",
+                 "trade_variants": ["box-edge-rejection", "box-edge-rejection-2r"],
                  "palette": {"background": "#111111", "up": "#eeeeee", "down": "#646571"},
                  "zones": zones, "markers": markers, "midpoint_style": "dotted",
                  "daily_pairs": {"offset": 20, "width": 30, "border": PURPLE, "up": BULL, "down": BEAR,
