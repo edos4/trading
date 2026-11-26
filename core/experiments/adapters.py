@@ -23,8 +23,6 @@ RESEARCH_NOTE = (
 TRADE_DNA_POLICY = "trade-dna-weekly-daily-v1"
 PYRAMID_POLICY = "bearish-pullback-two-legs-v1"
 SETUP_POLICY = "daily-setup-exits-v1"
-MEASUREMENT_POLICY = "daily-measurements-v1"
-EVENT_POLICY = "daily-events-v1"
 FITNESS = {331, 350, 374, 412, 418, 429, 432, 439}
 
 
@@ -35,7 +33,7 @@ class Variant:
     entry: np.ndarray
     exit: np.ndarray
     evidence: Callable[[int], dict]
-    kind: str = "event-study"
+    kind: str = "trades"
     policy: dict = field(default_factory=dict)
 
 
@@ -64,96 +62,32 @@ SPECS = {
         "limitations": ["Each variant is a separate comparison; their capital and P&L are not pooled.",
                         "Finite portfolio cash/exposure constraints are not modeled for these panels."],
     },
-    48: {
-        "scope": "Completed three-candle FVG geometry and midpoint references only",
-        "kind": "event-study", "markets": ["us", "ph"],
-        "parameters": {"outer_bars": 3, "minimum_gap": 0, "outcome_horizons": [5, 20]},
-        "assumptions": ["Daily stock candles; strict outer-wick non-overlap, no extra size filter.",
-                        "Forward returns start at the next observed open and are descriptive outcomes."],
-        "limitations": ["Trade entry, stop/invalidation ambiguities, retest policy and sizing remain blocked.",
-                        "A geometric gap is not evidence of resting orders or guaranteed future filling."],
-    },
-    56: {
-        "scope": "Rolling Z-score extreme and trend-context observations only",
-        "kind": "event-study", "markets": ["us", "ph"],
-        "parameters": {"lookback": 50, "smoothing": 3, "extreme": 2,
-                       "trend_level": 1, "std_ddof": 1, "outcome_horizons": [5, 20]},
-        "assumptions": ["Daily close; sample rolling standard deviation, EMA3 adjust=False.",
-                        "Observe fresh threshold entries; no unverified momentum-column formula is inferred."],
-        "limitations": ["Momentum-color confirmation, divergence pivots, dynamic Z-stop and trading exits remain blocked.",
-                        "Z-score extremes are not calibrated reversal probabilities."],
-    },
-    145: {
-        "scope": "Rolling Z-score baseline; mean-reversion and trend feature studies",
-        "kind": "event-study", "markets": ["us", "ph"],
-        "parameters": {"lookback": 50, "smoothing": 3, "extreme": 2,
-                       "trend_level": 1, "std_ddof": 1, "outcome_horizons": [5, 20]},
-        "assumptions": ["Daily close, sample deviation and EMA3; emit fresh threshold observations only."],
-        "limitations": ["Only the defined score component runs; unspecified momentum, divergence and order policies remain blocked."],
-    },
-    353: {
-        "scope": "20/50/100 EMA alignment observations, without invented pullback entries",
-        "kind": "event-study", "markets": ["us", "ph"],
-        "parameters": {"periods": [20, 50, 100], "outcome_horizons": [5, 20]},
-        "assumptions": ["Daily close EMA seeded at first available close; 501-bar warm-up.",
-                        "Record a fresh bullish 20>50>100 alignment; persistent alignment is not a fresh cross."],
-        "limitations": ["The source's pullback confirmation, stops and exits are unspecified; trading remains blocked."],
-    },
-    368: {
-        "scope": "Source 50/200 averages and prior-20-session Donchian observations",
-        "kind": "event-study", "markets": ["us", "ph"],
-        "parameters": {"averages": [50, 200], "donchian": 20, "outcome_horizons": [5, 20]},
-        "assumptions": ["Simple 50/200 averages as an explicit moving-average convention.",
-                        "Donchian comparison excludes the signal bar and uses a completed closing break."],
-        "limitations": ["The opinion grades and other indicators are not implemented as trade rules; exits are unspecified."],
-    },
 }
 
-for _number in (385, 433):
-    SPECS[_number] = {
-        "scope": "OHLC candle anatomy measurements only; pressure labels are not orders",
-        "kind": "event-study", "markets": ["us", "ph"],
-        "parameters": {"body": "abs(close-open)", "upper_wick": "high-max(open,close)",
-                       "lower_wick": "min(open,close)-low"},
-        "assumptions": ["Measure each completed daily candle without inventing a rejection threshold."],
-        "limitations": ["No support/resistance classifier, entry, exit or forecast direction is inferred.",
-                        "OHLC measurements cannot identify trader intent or future control."],
-    }
-
-for _number, _scope, _parameters, _limitations in (
-    (4, "EMA34 high/close/low channel measurements only", {"ema_period":34,"sources":["high","close","low"]},
-     ["Volume profile, sector data, volatility formulas and trading rules remain blocked."]),
-    (25, "9/20/50 EMA chart-layout measurements only", {"ema_periods":[9,20,50]},
-     ["Session VWAP requires intraday data/reset definitions; pullback trading is not implemented."]),
-    (110, "Completed prior-day high/low/midpoint references only", {"reference":"previous completed daily bar"},
-     ["The intraday midpoint-before-boundary sequence, candle detector and volume baseline remain blocked."]),
-    (120, "Stochastic 5/3/3 measurements only", {"k_length":5,"k_smoothing":3,"d_smoothing":3},
-     ["Trendline anchors, extreme thresholds and bounce/break trading rules remain blocked."]),
-    (167, "Stochastic 5/3/3 component of the repost only", {"k_length":5,"k_smoothing":3,"d_smoothing":3},
-     ["Shared tutorial with source120: not independent evidence. Trendline trading remains blocked."]),
-    (184, "Writeup-defined three-candle FVG geometry only", {"outer_bars":3,"minimum_gap":0,"outcome_horizons":[5,20]},
-     ["The geometry is the writeup's additional research definition, not an exact numerical video rule.",
-      "Resting-order claims, retests, invalidation and trade execution remain unverified/blocked."]),
-    (258, "DEMA200 measurements from the surviving lesson only", {"dema_length":200},
-     ["The truncated Supertrend configuration, all entries and exits remain blocked."]),
-    (311, "DEMA200 measurements only", {"dema_length":200,"source":"close"},
-     ["Supertrend settings and signal-location stop are unresolved; no side-of-DEMA entry filter is invented."]),
-    (394, "MACD12/26/9 measurements only", {"fast":12,"slow":26,"signal":9},
-     ["Session VWAP, volume/candle thresholds and the combined trade policy remain unresolved."]),
-    (400, "Nine-period SMA context measurements only", {"sma_period":9},
-     ["Active-session/volume thresholds, reversal-candle definitions and trading rules remain blocked."]),
-    (414, "Bullish EMA9/21 arming-cross observations only", {"fast":9,"slow":21,"outcome_horizons":[5,20]},
-     ["The crossover is explicitly not an entry. Retest/hold, expiry and risk/exit policies remain blocked."]),
-    (431, "Bearish EMA50/200 context-cross observations only", {"fast":50,"slow":200,"outcome_horizons":[5,20]},
-     ["BOS hierarchy, the unnamed curve, pullback entries, pyramiding and exits remain blocked."]),
-):
-    SPECS[_number] = {
-        "scope":_scope, "kind":"event-study", "markets":["us","ph"], "parameters":_parameters,
-        "assumptions":["Measure the defined component on completed daily stock bars; this does not reproduce an intraday trading sequence.",
-                       "Close source where unspecified; recursive EMA/DEMA seeded at the first available close with five-period-length warm-up.",
-                       "Neutral measurements have no inferred trade or forecast direction."],
-        "limitations":_limitations,
-    }
+# Parameters inherited by the daily trading adaptations and their pinned v5 revisions.
+_DAILY_PARAMETERS = {
+    4: {"ema_period": 34, "sources": ["high", "close", "low"]},
+    25: {"ema_periods": [9, 20, 50]},
+    48: {"outer_bars": 3, "minimum_gap": 0},
+    56: {"lookback": 50, "smoothing": 3, "extreme": 2, "trend_level": 1, "std_ddof": 1},
+    110: {"reference": "previous completed daily bar"},
+    120: {"k_length": 5, "k_smoothing": 3, "d_smoothing": 3},
+    145: {"lookback": 50, "smoothing": 3, "extreme": 2, "trend_level": 1, "std_ddof": 1},
+    167: {"k_length": 5, "k_smoothing": 3, "d_smoothing": 3},
+    184: {"outer_bars": 3, "minimum_gap": 0},
+    258: {"dema_length": 200},
+    311: {"dema_length": 200, "source": "close"},
+    353: {"periods": [20, 50, 100]},
+    368: {"averages": [50, 200], "donchian": 20},
+    385: {"body": "abs(close-open)", "upper_wick": "high-max(open,close)", "lower_wick": "min(open,close)-low"},
+    394: {"fast": 12, "slow": 26, "signal": 9},
+    400: {"sma_period": 9},
+    414: {"fast": 9, "slow": 21},
+    431: {"fast": 50, "slow": 200},
+    433: {"body": "abs(close-open)", "upper_wick": "high-max(open,close)", "lower_wick": "min(open,close)-low"},
+}
+SPECS.update({number: {"markets": ["us", "ph"], "parameters": parameters}
+              for number, parameters in _DAILY_PARAMETERS.items()})
 
 SPECS[115] = {
     "adapter_version": "experiments-v4",
@@ -212,11 +146,9 @@ SOURCE_GAPS = {
     431: "The short example uses bearish structure breaks, pullbacks, additions and an opposing break for exit. A two-sided EMA cross omits that sequence.",
 }
 
-HISTORICAL_STUDIES = {}
 for numbers, family, trigger in RESEARCH_FAMILIES:
     for number in numbers:
         spec = SPECS[number]
-        HISTORICAL_STUDIES[number] = {**spec, "parameters": dict(spec["parameters"])}
         spec.update(kind="trades", adapter_version="experiments-v5", family_id=family, measurement_id=family,
                     policy_id="research-hold20-v3", source_strategy_implemented=False,
                     tested_label=f"{trigger} · 20-session research trade")
@@ -226,7 +158,7 @@ for numbers, family, trigger in RESEARCH_FAMILIES:
         spec["assumptions"] = [RESEARCH_NOTE]
         spec["limitations"] = [SOURCE_GAPS[number], "The entry trigger and timed exit are daily research assumptions."]
 # Preserve the published v5 definitions for pinned strategy revisions.
-V5_RESEARCH = {number: dict(SPECS[number]) for number in HISTORICAL_STUDIES}
+V5_RESEARCH = {number: dict(SPECS[number]) for number in _DAILY_PARAMETERS}
 
 
 def adapt(numbers: tuple[int, ...], family: str, trigger: str, assumption: str, limitation: str) -> None:

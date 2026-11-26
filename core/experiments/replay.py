@@ -88,21 +88,24 @@ def _output(symbol: str, length: int) -> dict:
             "equity": {}, "exposure": {}, "variants": {}, "coverage": {"bars": length}}
 
 
-def replay_daily_panels(symbol: str, df: pd.DataFrame, request: BatchRequest,
-                        panels: list[Variant], *, cancel: Callable[[], bool], closed_through: date | None = None) -> dict:
-    """Replay caller-supplied daily decisions under the shared execution policy."""
-    output = _output(symbol, len(df))
+def replay_panels(symbol: str, df: pd.DataFrame, request: BatchRequest,
+                  panels: list[Variant], *, cancel: Callable[[], bool], closed_through: date | None = None,
+                  intraday: bool = False) -> dict:
+    """Replay caller-supplied decisions on completed daily or intraday bars."""
     effective = evaluable_session(request.market, request.end_date, closed_through=closed_through or request.end_date)
+    df = df.loc[df.date <= effective.isoformat()].reset_index(drop=True)
+    output = _output(symbol, len(df))
     tape = DailyTape.prepare(df, request.market)
     start = request.start_date.isoformat()
-    output["coverage"]["in_range_bars"] = int((df.date >= start).sum())
+    in_range = df.date >= start
+    output["coverage"]["in_range_bars"] = int(in_range.sum())
     for panel in panels:
         if cancel():
             raise Cancelled()
-        if len(df) <= panel.warmup or not output["coverage"]["in_range_bars"]:
+        if not in_range.iloc[panel.warmup:].any():
             output["variants"][panel.name] = {"status": "insufficient-history", "required_bars": panel.warmup + 1}
             continue
-        _variant(symbol, df, request, panel, output, cancel, tape, effective)
+        _variant(symbol, df, request, panel, output, cancel, tape, effective, intraday=intraday)
     return output
 
 
@@ -192,7 +195,8 @@ def replay(number: int, symbol: str, df: pd.DataFrame, request: BatchRequest,
 
 
 def _variant(symbol: str, df: pd.DataFrame, request: BatchRequest, variant: Variant,
-             output: dict, cancel: Callable[[], bool], tape: DailyTape, final_session: date) -> None:
+             output: dict, cancel: Callable[[], bool], tape: DailyTape, final_session: date, *,
+             intraday: bool = False) -> None:
     slip, notional = request.slippage_pct, request.position_notional
     two_legs = bool(variant.policy.get("two_short_legs"))
     if two_legs:
@@ -210,21 +214,26 @@ def _variant(symbol: str, df: pd.DataFrame, request: BatchRequest, variant: Vari
              "fees": 0.0, "turnover": 0.0, "realized_pnl": 0.0, "unrealized_pnl": 0.0,
              "execution_shortfall": 0.0, "stale_exposure": 0.0, "long_pnl": 0.0, "short_pnl": 0.0, "borrow_fees": 0.0, "r_total": 0.0, "r_count": 0,
              "loss_r_0_to_1": 0, "loss_r_1_to_2": 0, "loss_r_over_2": 0,
-             "account_model": "event-study" if variant.kind == "event-study" else "finite-cash" if finite else "independent-fixed-notional"}
+             "account_model": "finite-cash" if finite else "independent-fixed-notional"}
 
-    # Daily proxy. Forecast capacity from previously completed sessions only.
+    # Forecast capacity from previously completed bars only.
     volume, trailing_shares, trailing_value = tape.volume, tape.trailing_shares, tape.trailing_value
     executed = {}
     market = request.market
     dates, calendar = tape.dates, tape.calendar
     hold = int(variant.policy.get("hold_bars") or 0)
+    opened = df["opened_at"].to_numpy() if "opened_at" in df else None
+    available = df["available_at"].to_numpy() if "available_at" in df else None
+    closed = df["closed_at"].to_numpy() if intraday else None
+    prior_counts = np.searchsorted(available, opened, side="right") if intraday else None
 
     def capacity(index: int) -> int:
-        if index == 0:
+        prior = prior_counts[index] if intraday else index
+        if prior == 0:
             return 0
-        prior_close = float(df.close.iloc[index - 1])
-        available = min(trailing_shares[index], trailing_value[index] / prior_close)
-        return max(0, math.floor(available * request.participation) - executed.get(index, 0))
+        prior_close = float(df.close.iloc[prior - 1])
+        known = min(trailing_shares[prior], trailing_value[prior] / prior_close)
+        return max(0, math.floor(known * request.participation) - executed.get(index, 0))
 
     def supported(index: int, qty: int) -> bool:
         # Ex-post impossibility check only. Never tune the quantity to today's volume.
@@ -234,8 +243,14 @@ def _variant(symbol: str, df: pd.DataFrame, request: BatchRequest, variant: Vari
     first_log = len(output["logs"])
 
     def event(index: int, status: str, direction: int = 1, **extra) -> dict:
-        return {"symbol": symbol, "variant": variant.name, "date": str(df.date.iloc[index]),
-                "action": "BUY" if direction > 0 else "SELL", "status": status, **extra}
+        row = {"symbol": symbol, "variant": variant.name, "date": str(df.date.iloc[index]),
+               "action": "BUY" if direction > 0 else "SELL", "status": status, **extra}
+        if intraday:
+            at_open = status in {"filled", "rejected", "expired"}
+            row.update(time=int(opened[index]),
+                       first_known_at=int(opened[index] if at_open else available[index]))
+            row["timestamp"] = row["first_known_at"]
+        return row
 
     def decision_quantity(i: int, direction: int) -> int:
         estimate = float(df.close.iloc[i]) * (1 + slip * direction)
@@ -245,7 +260,7 @@ def _variant(symbol: str, df: pd.DataFrame, request: BatchRequest, variant: Vari
             estimate = pse_execution_price(estimate, buy=buy)
             if estimate is None:
                 return 0
-        cost = fee_rate(request, shift_session(market, dates[i], 1), buy=buy)
+        cost = fee_rate(request, dates[i] if intraday else shift_session(market, dates[i], 1), buy=buy)
         shares = max(0, math.floor(budget / (estimate * (1 + cost))))
         if atr_sized:
             distance = variant.policy["trail_atr"] * float(variant.policy["atr"][i])
@@ -257,10 +272,14 @@ def _variant(symbol: str, df: pd.DataFrame, request: BatchRequest, variant: Vari
     def fill_entry(i: int, signal_index: int, direction: int, o: float) -> None:
         nonlocal position
         day = str(dates[i])
+        signal_ref = {"signal_time": int(available[signal_index])} if intraday else {}
         short = direction < 0
         price = o * (1 - slip) if short else o * (1 + slip)
         if market == "ph":
             price = pse_execution_price(price, buy=not short)
+            if price is None:
+                output["logs"].append(event(i, "rejected", direction, reason="No valid execution tick", **signal_ref))
+                return
         cost = fee_rate(request, dates[i], buy=not short)
         budget = request.initial_capital + realized if finite else notional
         qty = min(pending_qty, math.floor(budget / (price * (1 + cost))))
@@ -275,7 +294,7 @@ def _variant(symbol: str, df: pd.DataFrame, request: BatchRequest, variant: Vari
             if any(level is not None and (type(level) not in {int, float} or not math.isfinite(level)
                    or level <= 0 or (level-price)*side <= 0 or (level-o)*side <= 0)
                    for level, side in levels):
-                output["logs"].append(event(i, "rejected", direction, reason="Open outside setup levels"))
+                output["logs"].append(event(i, "rejected", direction, reason="Open outside setup levels", **signal_ref))
                 return
         if short_bracket:
             setup = variant.evidence(signal_index)
@@ -307,7 +326,8 @@ def _variant(symbol: str, df: pd.DataFrame, request: BatchRequest, variant: Vari
         if not supported(i, qty):
             qty = 0
         if qty < 1:
-            output["logs"].append(event(i, "rejected", direction, reason="Insufficient liquidity or permitted lot", requested_qty=requested_qty, filled_qty=0, reference_price=o))
+            output["logs"].append(event(i, "rejected", direction, reason="Insufficient liquidity or permitted lot",
+                                        requested_qty=requested_qty, filled_qty=0, reference_price=o, **signal_ref))
         else:
             executed[i] = executed.get(i, 0) + qty
             if atr_sized:
@@ -322,6 +342,9 @@ def _variant(symbol: str, df: pd.DataFrame, request: BatchRequest, variant: Vari
                         "entry_reference_price": o, "entry_shortfall": abs(price-o)*qty,
                         "entry_fee": fee, "entry_fee_rate": cost, "stop_loss": stop, "take_profit": target,
                         "planned_risk": planned_risk, "high_close": price}
+            if intraday:
+                position.update(signal_time=int(available[signal_index]), entry_time=int(opened[i]),
+                                evidence=variant.evidence(signal_index))
             if variant.policy.get("setup_exits"):
                 position.update(evidence=setup, planned_risk=qty * abs(price-stop) if stop is not None else 0.)
             if short_bracket:
@@ -346,7 +369,7 @@ def _variant(symbol: str, df: pd.DataFrame, request: BatchRequest, variant: Vari
         elapsed = (as_of - dates[position["entry_index"]]).days
         return position["qty"] * position["entry_price"] * request.borrow_rate * elapsed / 365
 
-    def close(index: int, raw_price: float, reason: str) -> bool:
+    def close(index: int, raw_price: float, reason: str, *, at_close: bool = False) -> bool:
         nonlocal position, realized
         short = position["action"] == "SELL"
         direction = 1 if short else -1
@@ -385,7 +408,7 @@ def _variant(symbol: str, df: pd.DataFrame, request: BatchRequest, variant: Vari
                 stats[bucket] += 1
             stats["r_total"] += realized_r
             stats["r_count"] += 1
-        output["trades"].append({
+        trade = {
             **event(index, "closed"), **position, "exit_date": str(df.date.iloc[index]),
             "exit_price": price, "exit_fee_rate": cost, "exit_reason": reason, "exit_reference_price": raw_price,
             "exit_requested_qty": qty, "exit_filled_qty": qty, "exit_shortfall": abs(price-raw_price)*qty, "fees": position["entry_fee"] + fees,
@@ -393,7 +416,12 @@ def _variant(symbol: str, df: pd.DataFrame, request: BatchRequest, variant: Vari
             "bars": index - position["entry_index"],
             "elapsed_sessions": calendar[dates[index]] - calendar[dates[position["entry_index"]]],
             "r": net / position["planned_risk"] if position.get("planned_risk", 0) > 0 else None,
-        })
+        }
+        if intraday:
+            exit_time = int(closed[index] if at_close else opened[index])
+            trade.update(exit_time=exit_time, timestamp=exit_time,
+                         first_known_at=int(available[index]) if at_close else exit_time)
+        output["trades"].append(trade)
         position = None
         return True
 
@@ -417,7 +445,7 @@ def _variant(symbol: str, df: pd.DataFrame, request: BatchRequest, variant: Vari
             day += timedelta(days=1)
 
     long_only = get_market(request.market).long_only
-    start, end = request.start_date.isoformat(), request.end_date.isoformat()
+    start, end = request.start_date.isoformat(), final_session.isoformat()
     for i in range(variant.warmup, len(df)):
         if i % 128 == 0 and cancel():
             raise Cancelled()
@@ -429,9 +457,7 @@ def _variant(symbol: str, df: pd.DataFrame, request: BatchRequest, variant: Vari
         o, c = float(df.open.iloc[i]), float(df.close.iloc[i])
         if position and hold and pending is None and dates[i] >= date.fromisoformat(position["scheduled_exit"]):
             pending = ("exit", position["entry_index"], f"hold-{hold}")
-        if pending is not None and (
-            "available_at" not in df or df["opened_at"].iat[i] >= df["available_at"].iat[pending[1]]
-        ):
+        if pending is not None and (available is None or opened[i] >= available[pending[1]]):
             action, signal_index, detail = pending
             pending = None
             if action == "add" and position is not None:
@@ -461,9 +487,11 @@ def _variant(symbol: str, df: pd.DataFrame, request: BatchRequest, variant: Vari
                     stats["execution_shortfall"] += abs(price-o)*qty
                     executed[i] = executed.get(i, 0) + qty
                     output["logs"].append(event(i, "addition-filled", -1, qty=qty, entry_price=price))
-            elif action == "entry" and dates[i] != shift_session(market, dates[signal_index], 1):
+            elif (action == "entry" and not (intraday and dates[i] == dates[signal_index])
+                  and dates[i] != shift_session(market, dates[signal_index], 1)):
                 output["logs"].append(event(i, "expired", int(detail), reason="Missing next exchange session",
-                                            signal_date=str(dates[signal_index])))
+                                            signal_date=str(dates[signal_index]),
+                                            **({"signal_time": int(available[signal_index])} if intraday else {})))
             elif action == "exit" and position is not None:
                 if not close(i, o, detail):
                     pending = ("exit", signal_index, detail)
@@ -477,114 +505,94 @@ def _variant(symbol: str, df: pd.DataFrame, request: BatchRequest, variant: Vari
             adverse = df.low.iloc[i] if side > 0 else df.high.iloc[i]
             favorable = df.high.iloc[i] if side > 0 else df.low.iloc[i]
             reason = None
+            at_open = True
             if stop is not None and (o-stop)*side <= 0:
                 fill, reason = o, stop_name
             elif target is not None and (o-target)*side >= 0:
                 fill, reason = o, target_name
             elif stop is not None and (adverse-stop)*side <= 0:
                 fill, reason = stop, stop_name
+                at_open = False
             elif target is not None and (favorable-target)*side >= 0:
                 fill, reason = target, target_name
+                at_open = False
             if reason:
                 position["exit_trigger"] = {"date": day, "reason": reason, "reference_price": fill}
                 output["signals"].append(event(i, "exit-queued", -side, reason=reason,
                                                evidence=position["exit_trigger"]))
-                if not close(i, fill, reason):
+                if intraday:
+                    trigger_time = int(opened[i] if at_open else available[i])
+                    position["exit_trigger"]["first_known_at"] = trigger_time
+                    output["signals"][-1].update(first_known_at=trigger_time, timestamp=trigger_time)
+                if not close(i, fill, reason, at_close=not at_open):
                     pending = ("exit", i, reason)
-        if variant.kind == "trades":
-            entry_side = int(variant.entry[i])
-            if entry_side and volume[i] <= 0:
-                output["signals"].append(event(i, "ineligible", entry_side, reason="No reported signal-day trades",
-                                               evidence=variant.evidence(i)))
-                entry_side = 0
-            exit_signal = volume[i] > 0 and bool(variant.exit[i])
-            exit_reason = "signal-next-open"
-            if position is not None and hold and shift_session(market, dates[i], 1) >= date.fromisoformat(position["scheduled_exit"]):
-                if not exit_signal:
-                    exit_reason = f"hold-{hold}"
-                exit_signal = True
-            if volume[i] > 0 and position is not None and atr_sized and position["action"] == "BUY":
-                stop = position["stop_loss"]
-                trail_breach = c <= stop
-                if exit_signal or trail_breach:
-                    exit_reason = "prior-low-and-trail" if exit_signal and trail_breach else "prior-low" if exit_signal else "atr-trail"
-                exit_signal = exit_signal or trail_breach
-                position["trail_history"].append({"date": day, "active_stop": stop})
-                position["high_close"] = max(position["high_close"], c)
-                atr = float(variant.policy["atr"][i])
-                if math.isfinite(atr):
-                    position["stop_loss"] = max(stop, position["high_close"] - variant.policy["trail_atr"] * atr)
-            can_add = (two_legs and position is not None and entry_side == -1 and len(position["legs"]) == 1
-                       and not exit_signal and pending is None)
-            if can_add:
-                pending_qty = decision_quantity(i, -1)
-                pending = ("add", i, -1)
-                output["signals"].append(event(i, "addition-queued", -1, requested_qty=pending_qty,
-                                               evidence=variant.evidence(i)))
-            elif position is not None and entry_side:
-                output["signals"].append(event(i, "suppressed", int(variant.entry[i]), reason="Position held",
-                                               evidence=variant.evidence(i)))
-            if position is not None and exit_signal and pending is None:
-                if atr_sized:
-                    position["exit_trigger"] = {"date": day, "close": c, "active_stop": stop,
-                                                "reason": exit_reason, **variant.evidence(i)}
-                elif variant.policy.get("record_exit_trigger"):
-                    position["exit_trigger"] = {"date": day, "reason": exit_reason, **variant.evidence(i)}
-                pending = ("exit", i, exit_reason)
-                closing = -1 if position["action"] == "BUY" else 1
-                output["signals"].append(event(i, "exit-queued", closing,
-                                               reason=exit_reason, evidence=position.get("exit_trigger") or variant.evidence(i)))
-            elif position is None and entry_side and pending is None:
-                direction = entry_side
-                stats["signal_count"] += 1
-                evidence = variant.evidence(i)
-                if direction < 0 and (long_only or request.short_policy == "exclude"):
-                    reason = "PH book is long-only" if long_only else "Borrow inventory unavailable"
-                    output["signals"].append(event(i, "ineligible", direction, reason=reason, evidence=evidence))
-                    output["logs"].append(event(i, "ineligible", direction, reason=reason))
-                else:
-                    pending_qty = decision_quantity(i, direction)
-                    output["signals"].append(event(i, "entry-queued", direction, evidence=evidence,
-                                                   requested_qty=pending_qty, decision_price=c))
-                    pending = ("entry", i, direction)
-        elif variant.entry[i] and volume[i] > 0:
-            direction = int(variant.entry[i])
+        entry_side = int(variant.entry[i])
+        if entry_side and volume[i] <= 0:
+            output["signals"].append(event(i, "ineligible", entry_side,
+                                           reason="No reported signal-bar trades" if intraday else "No reported signal-day trades",
+                                           evidence=variant.evidence(i)))
+            entry_side = 0
+        exit_signal = volume[i] > 0 and bool(variant.exit[i])
+        exit_reason = "signal-next-open"
+        if not intraday and position is not None and hold and shift_session(market, dates[i], 1) >= date.fromisoformat(position["scheduled_exit"]):
+            if not exit_signal:
+                exit_reason = f"hold-{hold}"
+            exit_signal = True
+        if volume[i] > 0 and position is not None and atr_sized and position["action"] == "BUY":
+            stop = position["stop_loss"]
+            trail_breach = c <= stop
+            if exit_signal or trail_breach:
+                exit_reason = "prior-low-and-trail" if exit_signal and trail_breach else "prior-low" if exit_signal else "atr-trail"
+            exit_signal = exit_signal or trail_breach
+            position["trail_history"].append({"date": day, "active_stop": stop})
+            position["high_close"] = max(position["high_close"], c)
+            atr = float(variant.policy["atr"][i])
+            if math.isfinite(atr):
+                position["stop_loss"] = max(stop, position["high_close"] - variant.policy["trail_atr"] * atr)
+        can_add = (two_legs and position is not None and entry_side == -1 and len(position["legs"]) == 1
+                   and not exit_signal and pending is None)
+        if can_add:
+            pending_qty = decision_quantity(i, -1)
+            pending = ("add", i, -1)
+            output["signals"].append(event(i, "addition-queued", -1, requested_qty=pending_qty,
+                                           evidence=variant.evidence(i)))
+        elif position is not None and entry_side:
+            output["signals"].append(event(i, "suppressed", int(variant.entry[i]), reason="Position held",
+                                           evidence=variant.evidence(i)))
+        if position is not None and exit_signal and pending is None:
+            if atr_sized:
+                position["exit_trigger"] = {"date": day, "close": c, "active_stop": stop,
+                                            "reason": exit_reason, **variant.evidence(i)}
+            elif variant.policy.get("record_exit_trigger"):
+                position["exit_trigger"] = {"date": day, "reason": exit_reason, **variant.evidence(i)}
+                if intraday:
+                    position["exit_trigger"]["first_known_at"] = int(available[i])
+            pending = ("exit", i, exit_reason)
+            closing = -1 if position["action"] == "BUY" else 1
+            output["signals"].append(event(i, "exit-queued", closing,
+                                           reason=exit_reason, evidence=position.get("exit_trigger") or variant.evidence(i)))
+        elif position is None and entry_side and pending is None:
+            direction = entry_side
             stats["signal_count"] += 1
-            signal = event(i, "observed", direction, evidence=variant.evidence(i))
-            signal["action"] = "OBSERVE" if variant.policy.get("neutral") else "BULLISH" if direction > 0 else "BEARISH"
-            output["signals"].append(signal)
-            if variant.policy.get("neutral"):
-                continue
-            for horizon in (5, 20):
-                # Outcomes are separate evidence and never fed back into the
-                # indicator. A next-open entry and complete horizon are needed.
-                entry_i = tape.indices.get(shift_session(market, dates[i], 1))
-                endpoint = tape.indices.get(shift_session(market, dates[i], horizon))
-                measured = (entry_i is not None and endpoint is not None and endpoint-entry_i+1 == horizon
-                            and bool((volume[entry_i:endpoint+1] > 0).all()))
-                outcome = {**signal, "horizon": horizon, "complete": measured,
-                           "return_pct": None, "mae_pct": None, "mfe_pct": None}
-                if measured:
-                    entry = float(df.open.iloc[entry_i])
-                    highs = df.high.iloc[entry_i:endpoint + 1]
-                    lows = df.low.iloc[entry_i:endpoint + 1]
-                    changes = [(float(highs.max()) / entry - 1) * 100,
-                               (float(lows.min()) / entry - 1) * 100]
-                    signed = [direction * value for value in changes]
-                    outcome.update(return_pct=direction * (float(df.close.iloc[endpoint]) / entry - 1) * 100,
-                                   mae_pct=min(signed), mfe_pct=max(signed),
-                                   entry_date=str(df.date.iloc[entry_i]), outcome_date=str(df.date.iloc[endpoint]))
-                output["outcomes"].append(outcome)
-        if variant.kind == "trades":
-            if volume[i] > 0:
-                mark_index = i
-            mark = float(df.close.iloc[mark_index]) if mark_index is not None else c
-            days[day] = realized + open_pnl(mark, dates[i])
-            gross = position["qty"] * mark if position else 0.0
-            net = -gross if position and position["action"] == "SELL" else gross
-            basis = position["qty"] * position["entry_price"] + position["entry_fee"] if position else 0.0
-            exposure[day] = (gross, net, basis)
-    if hold and not variant.policy.get("control"):
+            evidence = variant.evidence(i)
+            if direction < 0 and (long_only or request.short_policy == "exclude"):
+                reason = "PH book is long-only" if long_only else "Borrow inventory unavailable"
+                output["signals"].append(event(i, "ineligible", direction, reason=reason, evidence=evidence))
+                output["logs"].append(event(i, "ineligible", direction, reason=reason))
+            else:
+                pending_qty = decision_quantity(i, direction)
+                output["signals"].append(event(i, "entry-queued", direction, evidence=evidence,
+                                               requested_qty=pending_qty, decision_price=c))
+                pending = ("entry", i, direction)
+        if volume[i] > 0:
+            mark_index = i
+        mark = float(df.close.iloc[mark_index]) if mark_index is not None else c
+        days[day] = realized + open_pnl(mark, dates[i])
+        gross = position["qty"] * mark if position else 0.0
+        net = -gross if position and position["action"] == "SELL" else gross
+        basis = position["qty"] * position["entry_price"] + position["entry_fee"] if position else 0.0
+        exposure[day] = (gross, net, basis)
+    if hold and not intraday and not variant.policy.get("control"):
         # Separate diagnostic. Forward prices are read only after order replay.
         indices = tape.indices
         for i in range(variant.warmup, len(df)):
@@ -609,57 +617,57 @@ def _variant(symbol: str, df: pd.DataFrame, request: BatchRequest, variant: Vari
                     excursions = [100 * side * (px / entry - 1) for px in extremes]
                     outcome.update(mae_pct=min(excursions), mfe_pct=max(excursions))
             output["outcomes"].append(outcome)
-    if variant.kind == "trades":
-        last = len(df) - 1
-        if position is not None and request.end_policy == "force-close" and dates[last] == final_session:
-            if close(last, float(df.close.iloc[last]), "end-date-liquidation"):
-                days[str(df.date.iloc[last])] = realized
-                exposure[str(df.date.iloc[last])] = (0.0, 0.0, 0.0)
-        if position is not None:
-            current = float(df.close.iloc[mark_index])
-            mark_date = dates[mark_index]
-            stale = mark_date < final_session
-            if stale and request.end_policy == "force-close":
-                output["logs"].append(event(last, "unfilled", reason="No executable final-session close"))
-            accrue_missing_sessions(dates[last], final_session)
-            unrealized = open_pnl(current, final_session)
-            short = position["action"] == "SELL"
-            signed_qty = -position["qty"] if short else position["qty"]
-            estimate = None if stale else liquidation_estimate(
-                request, action=position["action"], qty=position["qty"], current=current,
-                unrealized=unrealized, mark=mark_date)
-            elapsed = calendar[dates[last]] - calendar[dates[position["entry_index"]]]
-            elapsed += sum(is_session(market, dates[last] + timedelta(days=d))
-                           for d in range(1, (final_session - dates[last]).days + 1))
-            output["positions"].append({**position, "signed_exposure": signed_qty * current,
-                                         "liquidation_pnl_estimate": estimate, "date": str(final_session), "current": current,
-                                         "mark_date": str(mark_date), "mark_age_days": (final_session-mark_date).days,
-                                         "valuation": "stale; security status unresolved" if stale else "last traded close",
-                                         "unrealized_pnl": unrealized,
-                                         "unrealized_pct": 100 * unrealized / (position["entry_price"] * position["qty"]),
-                                         "bars": last - position["entry_index"],
-                                         "elapsed_sessions": elapsed,
-                                         "value": current * position["qty"]})
-            stats["stale_exposure"] = current * position["qty"] if stale else 0.0
-            stats["unrealized_pnl"] = unrealized
-            stats["borrow_fees"] += borrow_charge(final_session)
-            stats["short_pnl" if position["action"] == "SELL" else "long_pnl"] += unrealized
-        if dates[last] < final_session:
-            days[final_session.isoformat()] = realized + stats["unrealized_pnl"]
-        if pending:
-            output["logs"].append(event(last, "unfilled", reason="No later eligible bar before end date",
-                                         pending=pending[0]))
-        stats["realized_pnl"] = realized
-        output["equity"][variant.name] = days
-        output["exposure"][variant.name] = exposure
-    else:
-        for key in ("realized_pnl", "unrealized_pnl", "gross_profit", "gross_loss", "fees", "turnover"):
-            stats[key] = None
+    last = len(df) - 1
+    if position is not None and request.end_policy == "force-close" and dates[last] == final_session:
+        if close(last, float(df.close.iloc[last]), "end-date-liquidation", at_close=True):
+            days[str(df.date.iloc[last])] = realized
+            exposure[str(df.date.iloc[last])] = (0.0, 0.0, 0.0)
+    if position is not None:
+        current = float(df.close.iloc[mark_index])
+        mark_date = dates[mark_index]
+        stale = mark_date < final_session
+        if stale and request.end_policy == "force-close":
+            output["logs"].append(event(last, "unfilled", reason="No executable final-session close"))
+        accrue_missing_sessions(dates[last], final_session)
+        unrealized = open_pnl(current, final_session)
+        short = position["action"] == "SELL"
+        signed_qty = -position["qty"] if short else position["qty"]
+        estimate = None if stale else liquidation_estimate(
+            request, action=position["action"], qty=position["qty"], current=current,
+            unrealized=unrealized, mark=mark_date)
+        elapsed = calendar[dates[last]] - calendar[dates[position["entry_index"]]]
+        elapsed += sum(is_session(market, dates[last] + timedelta(days=d))
+                       for d in range(1, (final_session - dates[last]).days + 1))
+        output["positions"].append({**position, "signed_exposure": signed_qty * current,
+                                     "liquidation_pnl_estimate": estimate, "date": str(final_session), "current": current,
+                                     "mark_date": str(mark_date), "mark_age_days": (final_session-mark_date).days,
+                                     "valuation": "stale; security status unresolved" if stale else "last traded close",
+                                     "unrealized_pnl": unrealized,
+                                     "unrealized_pct": 100 * unrealized / (position["entry_price"] * position["qty"]),
+                                     "bars": last - position["entry_index"],
+                                     "elapsed_sessions": elapsed,
+                                     "value": current * position["qty"]})
+        if intraday:
+            output["positions"][-1]["mark_time"] = int(available[mark_index])
+        stats["stale_exposure"] = current * position["qty"] if stale else 0.0
+        stats["unrealized_pnl"] = unrealized
+        stats["borrow_fees"] += borrow_charge(final_session)
+        stats["short_pnl" if position["action"] == "SELL" else "long_pnl"] += unrealized
+    if dates[last] < final_session:
+        days[final_session.isoformat()] = realized + stats["unrealized_pnl"]
+    if pending:
+        output["logs"].append(event(last, "unfilled", reason="No later eligible bar before end date",
+                                     pending=pending[0],
+                                     **({"signal_time": int(available[pending[1]])}
+                                        if intraday and pending[0] == "entry" else {})))
+    stats["realized_pnl"] = realized
+    output["equity"][variant.name] = days
+    output["exposure"][variant.name] = exposure
     signals = Counter(row["status"] for row in output["signals"][first_signal:])
     logs = Counter(row["status"] for row in output["logs"][first_log:])
     end_unfilled = sum(row.get("pending") == "entry" for row in output["logs"][first_log:])
     queued = signals["entry-queued"]
-    eligible = queued + signals["observed"] + signals["addition-queued"]
+    eligible = queued + signals["addition-queued"]
     stats["signal_count"] = eligible + signals["ineligible"] + signals["suppressed"]
     stats["funnel"] = {"raw": stats["signal_count"], "suppressed": signals["suppressed"],
                        "ineligible": signals["ineligible"], "eligible": eligible,
@@ -673,4 +681,7 @@ def _variant(symbol: str, df: pd.DataFrame, request: BatchRequest, variant: Vari
                                + sum(row.get("pending") == "add" for row in output["logs"][first_log:]))
     stats["eligible_symbol_days"] = sum(1 for i in range(variant.warmup,len(dates))
                                         if str(dates[i]) >= start and volume[i] > 0)
+    if intraday:
+        stats["eligible_symbol_days"] = len({dates[i] for i in range(variant.warmup, len(dates))
+                                             if start <= str(dates[i]) <= end and volume[i] > 0})
     output["variants"][variant.name] = stats
