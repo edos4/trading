@@ -8,13 +8,14 @@ from core.experiments.history import shift_session
 from core.experiments.replay import Cancelled
 from core.independent_experiments.cli import main
 from core.independent_experiments.contracts import Bar, ExperimentOutput, INTERVAL_SECONDS, Interval, RunInputs
+from core.independent_experiments.execution import EXECUTION_ASSUMPTION, replay_intraday, trade_panel
 from core.independent_experiments.history import cash_bounds
-from core.independent_experiments.output import candles, chart_spec, evidence_row, file_digest, marker, observation, result, study
+from core.independent_experiments.output import candles, chart_spec, evidence_row, file_digest, marker, observation, result
 
 SOURCE_ID = "048-the-xau-cartel-1E25NS4grY"
 REQUIREMENTS: tuple[Interval, ...] = ("4h", "1h", "15m")
 SOURCE = {
-    "id": SOURCE_ID, "version": "048-fvg-geometry-v1", "code_sha256": file_digest(__file__),
+    "id": SOURCE_ID, "version": "048-fvg-retest-v2", "code_sha256": file_digest(__file__),
     "video_sha256": "85ff8a81454f8105098fe1c133c39d1c23cb7dd0cbe9c8887fb19ec189fdaf4b",
     "writeup_sha256": "37927be228fa5e3501801c29a8775edc3dd77605b5a90909e12c0d9997054ad5",
     "example_instrument": "Gold lesson (illustrated examples)",
@@ -57,7 +58,13 @@ EVIDENCE = (
 ASSUMPTIONS = (
     "Three consecutive completed candles from the declared 4h or 1h stream.",
     "A retest uses a 15m bar opening at or after formation availability.",
-    "A close strictly beyond the far side invalidates the original zone. A later overlap can be an inverse observation."
+    "Enter on the first 15m midpoint touch that closes back in the gap direction before invalidation. "
+    "The bearish branch mirrors the bullish rules and requires assumed borrow.",
+    "Stop 0.1% beyond candle 1's wick. Target the extreme of the last 20 formation bars available at formation. "
+    "Skip a setup if the retest touches the stop or closes at or beyond the target. Exit after at most 20 sessions.",
+    "If a bar confirms multiple zones of the same timeframe, use the most recently formed zone. "
+    "A close beyond the far edge invalidates the setup. Inverse zones remain chart annotations.",
+    EXECUTION_ASSUMPTION,
 )
 
 
@@ -91,7 +98,8 @@ def _consecutive(inputs: RunInputs, left: Bar, right: Bar, interval: Interval) -
 
 
 def _track(inputs: RunInputs, output: ExperimentOutput, zone: dict, timing: tuple[Bar, ...],
-           timestamps: list[int], variant: str, cancelled: Callable[[], bool]) -> tuple[list[dict], list[dict], bool]:
+           timestamps: list[int], variant: str, entries: dict[int, tuple[int, dict]],
+           stop: float, target: float, cancelled: Callable[[], bool]) -> tuple[list[dict], list[dict], bool]:
     lower, upper, midway = zone["gap_low"], zone["gap_high"], zone["midpoint"]
     bull = zone["direction"] == "BULLISH"
     overlays, markers = [], []
@@ -103,7 +111,8 @@ def _track(inputs: RunInputs, output: ExperimentOutput, zone: dict, timing: tupl
                 "middle": midway, "label": "IMBALANCE" if bull else "BEARISH FVG",
                 "color": PURPLE if bull else RED, "first_known_at": zone["formed_at"]}
     overlays.append(original)
-    touched = midpoint_touched = invalidated = inverse_touched = False
+    touched = midpoint_touched = invalidated = inverse_touched = entry_triggered = False
+    side = 1 if bull else -1
     settled_before_window = False
     for index in range(start, len(timing)):
         bar = timing[index]
@@ -115,7 +124,7 @@ def _track(inputs: RunInputs, output: ExperimentOutput, zone: dict, timing: tupl
                 inverse_touched = True
                 settled_before_window = bar.session_date < inputs.start_date
                 if inputs.includes(bar):
-                    output["signals"].append(observation(inputs, bar, variant, "OBSERVE", "inverse-touch", zone))
+                    output["logs"].append(observation(inputs, bar, variant, "OBSERVE", "inverse-touch", zone))
                     markers.append(marker(bar, "Inverse retest", RED if bull else TEAL,
                                           shape="ring", price=lower if bull else upper))
                 break
@@ -123,12 +132,22 @@ def _track(inputs: RunInputs, output: ExperimentOutput, zone: dict, timing: tupl
         if overlap and not touched:
             touched = True
             if inputs.includes(bar):
-                output["signals"].append(observation(inputs, bar, variant, zone["direction"], "zone-touch", zone))
-        if not midpoint_touched and bar.low <= midway <= bar.high:
+                output["logs"].append(observation(inputs, bar, variant, zone["direction"], "zone-touch", zone))
+        touches_midpoint = bar.low <= midway <= bar.high
+        if not midpoint_touched and touches_midpoint:
             midpoint_touched = True
             if inputs.includes(bar):
-                output["signals"].append(observation(inputs, bar, variant, zone["direction"], "midpoint-touch", zone))
+                output["logs"].append(observation(inputs, bar, variant, zone["direction"], "midpoint-touch", zone))
                 markers.append(marker(bar, "50%", GOLD, shape="ring", price=midway))
+        adverse = bar.low if bull else bar.high
+        if (not entry_triggered and touches_midpoint and (bar.close - midway) * side > 0
+                and (adverse - stop) * side > 0 and (target - bar.close) * side > 0):
+            entry_triggered = True
+            if inputs.includes(bar):
+                entries[bar.opened_at] = (side, {
+                    **zone, "stop_loss": stop, "take_profit": target,
+                    "entry_rule": "15m midpoint rejection",
+                })
         if (bull and bar.close < lower) or (not bull and bar.close > upper):
             invalidated = True
             original["end"] = bar.opened_at
@@ -136,8 +155,8 @@ def _track(inputs: RunInputs, output: ExperimentOutput, zone: dict, timing: tupl
                              "label": "INVERSE RESISTANCE" if bull else "INVERSE SUPPORT",
                              "color": RED if bull else TEAL, "first_known_at": bar.available_at})
             if inputs.includes(bar):
-                output["signals"].append(observation(inputs, bar, variant, "OBSERVE", "invalidated", zone))
-                output["signals"].append(observation(inputs, bar, variant, "OBSERVE", "inverse-zone", zone))
+                output["logs"].append(observation(inputs, bar, variant, "OBSERVE", "invalidated", zone))
+                output["logs"].append(observation(inputs, bar, variant, "OBSERVE", "inverse-zone", zone))
     final = timing[-1]
     tracked_in_window = inputs.includes(final) and not settled_before_window
     if tracked_in_window:
@@ -154,6 +173,7 @@ def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput
     timing = inputs.stream("15m").bars
     timestamps = [bar.opened_at for bar in timing]
     panels, series = [], {}
+    trade_panels = []
     palette = {"background": "#080808", "up": TEAL, "down": RED}
     retest_zones, retest_markers = [], []
     origins = [bar.opened_at for bar in timing if inputs.includes(bar)]
@@ -161,6 +181,7 @@ def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput
         bars = inputs.stream(interval).bars
         name = f"fvg-{interval}"
         zones, numbers = [], []
+        entries = {}
         visible = {bar.opened_at: bar for bar in bars if inputs.includes(bar)}
         eligible = 0
         for i, (first, second, third) in enumerate(zip(bars, bars[1:], bars[2:])):
@@ -173,9 +194,14 @@ def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput
             zone = _gap(first, second, third, interval)
             if not zone:
                 continue
-            before = len(output["signals"])
-            overlays, touches, tracked_in_window = _track(inputs, output, zone, timing, timestamps, name, cancelled)
-            if not in_range and not tracked_in_window and len(output["signals"]) == before:
+            recent = bars[max(0, i-17):i+3]
+            bull = zone["direction"] == "BULLISH"
+            stop = first.low * .999 if bull else first.high * 1.001
+            target = max(bar.high for bar in recent) if bull else min(bar.low for bar in recent)
+            before = len(output["logs"])
+            overlays, touches, tracked_in_window = _track(inputs, output, zone, timing, timestamps, name,
+                                                          entries, stop, target, cancelled)
+            if not in_range and not tracked_in_window and len(output["logs"]) == before:
                 continue
             eligible += int(not in_range)
             origins.append(first.opened_at)
@@ -191,7 +217,7 @@ def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput
                           "first_known_at": zone["formed_at"]})
             if in_range:
                 event = observation(inputs, third, name, zone["direction"], "gap-formed", zone)
-                output["signals"].insert(before, event)
+                output["logs"].insert(before, event)
                 if not timing or bisect_left(timestamps, zone["formed_at"]) == len(timing):
                     output["logs"].append(observation(inputs, third, name, "OBSERVE", "retest-unavailable",
                                                        {"zone_id": zone["zone_id"], "affected_interval": "15m"},
@@ -201,25 +227,27 @@ def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput
                                                         "invalidated": None, "inverse_retested": None}))
             retest_zones.extend({**item, "label": f"{interval} {item['label']}"} for item in overlays)
             retest_markers.extend(touches)
-        reason = inputs.stream(interval).reason or f"Requires three consecutive completed {interval} bars"
-        study(output, name, eligible, reason=reason, required_bars=3)
+        if eligible and any(inputs.includes(bar) for bar in timing):
+            trade_panels.append(trade_panel(name, timing, entries, bracket=True, hold_sessions=20))
         if visible:
             series[interval] = candles(visible[stamp] for stamp in sorted(visible))
-            panels.append({"id": name, "title": f"{interval} formation", "interval": interval,
+            panels.append({"id": name, "title": f"{interval} formation", "interval": interval, "trade_variants": [],
                            "palette": palette, "zones": zones, "markers": numbers, "midpoint_color": GOLD})
     if origins and timing:
         beginning = min(origins)
         series["15m"] = candles(bar for bar in timing if bar.opened_at >= beginning)
         panels.append({"id": "fvg-retests", "title": "15m gap returns and inverse zones", "interval": "15m",
+                       "trade_variants": ["fvg-1h", "fvg-4h"],
                        "palette": palette, "zones": retest_zones, "markers": retest_markers, "midpoint_color": GOLD})
     panels.sort(key=lambda panel: len(series[panel["interval"]]) < 3)
     if panels:
         output["custom_chart"] = chart_spec(output, layout="price", frames=FRAMES, series=series, panels=panels)
         output["result_kinds"].append("chart")
-    if any(item["status"] == "completed" for item in output["variants"].values()):
-        output["result_kinds"].extend(["measurements", "signals"])
-    else:
-        output["coverage"]["reason"] = "No qualifying consecutive 4h or 1h formation history"
+    replay_intraday(inputs, output, timing, trade_panels, cancelled=cancelled)
+    if not output["performance"]:
+        output["coverage"]["reason"] = ("No 15m execution bars in the selected dates"
+                                        if not any(inputs.includes(bar) for bar in timing)
+                                        else "No qualifying consecutive 4h or 1h formation history")
     output["signals"].sort(key=lambda row: row["first_known_at"])
     return output
 

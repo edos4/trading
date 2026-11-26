@@ -8,15 +8,16 @@ from core.experiments.history import shift_session
 from core.experiments.replay import Cancelled
 from core.independent_experiments.cli import main
 from core.independent_experiments.contracts import Bar, ExperimentOutput, Interval, RunInputs
+from core.independent_experiments.execution import EXECUTION_ASSUMPTION, replay_intraday, trade_panel
 from core.independent_experiments.history import cash_bounds
 from core.independent_experiments.output import (
-    candles, chart_spec, evidence_row, file_digest, marker, observation, result, study,
+    candles, chart_spec, evidence_row, file_digest, marker, observation, result,
 )
 
 SOURCE_ID = "110-luxalgo-1GkW5e6otC"
 REQUIREMENTS: tuple[Interval, ...] = ("15m", "1d")
 SOURCE = {
-    "id": SOURCE_ID, "version": "110-prior-day-box-v1", "code_sha256": file_digest(__file__),
+    "id": SOURCE_ID, "version": "110-prior-day-box-v2", "code_sha256": file_digest(__file__),
     "video_sha256": "9f6faeeb9a8816c0c6cf3b02588ce2877a10c976d917f5dc2b4a5d84d567fb9c",
     "writeup_sha256": "f7c9e62cb35acb1be58302be0b54bef6f45d8e369feeecf7319a41718ff78f29",
     "example_instrument": "CME S&P 500 E-mini futures (ES1!, extended hours)",
@@ -61,7 +62,10 @@ ASSUMPTIONS = (
     "The displayed 25%/2× settings and narrated session sequence are used together.",
     "Use the exchange cash session for the selected instrument. Prior daily and 15m inputs share it.",
     "An inclusive inside-open and midpoint touch qualify the sequence. A bar spanning both levels cannot establish both events.",
-    "PH short observations can be measured. The PH execution profile is long-only.",
+    "Target the prior-day midpoint. Set the stop 0.1% beyond the farther of the range edge and rejection wick.",
+    "Signals require the close on the entry side of the midpoint. Exit any remaining position at the next session open.",
+    "A bar touching both stop and target after the open resolves at the stop.",
+    EXECUTION_ASSUMPTION,
 )
 
 
@@ -86,6 +90,7 @@ def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput
     bars = inputs.stream("15m").bars
     daily = {bar.session_date: bar for bar in inputs.stream("1d").bars}
     visible, markers, zones, daily_pairs = [], [], [], []
+    entries = {}
     recent: deque[float] = deque(maxlen=20)
     last_signal = -3
     previous = None
@@ -159,25 +164,32 @@ def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput
                                                    {"midpoint": midpoint}, reason="Both directed patterns qualify on one bar"))
             continue
         last_signal = index
-        eligibility = ("PH is long-only" if inputs.market == "ph" else "US assumed borrow is disabled"
-                       if inputs.execution.short_policy == "exclude" else None) if bear else None
-        output["signals"].append(observation(
-            inputs, bar, "box-edge-rejection", "BULLISH" if bull else "BEARISH", "observed",
-            {"prior_high": high, "prior_low": low, "midpoint": midpoint,
-             "midpoint_visit_time": midpoint_bar.available_at, "session_open": session_open,
-             "edge": low + quarter if bull else high - quarter, "volume": bar.volume,
-             "volume_sma20": sum(recent) / 20, "patterns": bullish if bull else bearish,
-             "midpoint_objective": midpoint, "two_r_objective": None, "stop": None,
-             "execution_unavailable": eligibility or "Source stop, size and fill rule are unspecified"}))
+        direction = 1 if bull else -1
+        stop = min(low, bar.low) * .999 if bull else max(high, bar.high) * 1.001
+        reading = {
+            "prior_high": high, "prior_low": low, "midpoint": midpoint,
+            "midpoint_visit_time": midpoint_bar.available_at, "session_open": session_open,
+            "edge": low + quarter if bull else high - quarter, "volume": bar.volume,
+            "volume_sma20": sum(recent) / 20, "patterns": bullish if bull else bearish,
+            "stop_loss": stop, "take_profit": midpoint,
+        }
+        if (midpoint - bar.close) * direction > 0:
+            entries[bar.opened_at] = (direction, reading)
+        else:
+            output["logs"].append(observation(inputs, bar, "box-edge-rejection", "OBSERVE",
+                                               "target-already-reached", reading,
+                                               reason="Rejection closed at or beyond the midpoint target"))
         markers.append(marker(bar, "Lower-edge signal" if bull else "Upper-edge signal", BULL if bull else BEAR,
                               shape="triangleUp" if bull else "triangleDown",
                               position="belowBar" if bull else "aboveBar",
                               price=bar.low if bull else bar.high))
     reason = (inputs.stream("15m").reason if not visible else
               "A completed prior daily bar, session opening bar and 20 volumes are required")
-    study(output, "box-edge-rejection", ready, reason=reason, required_bars=20)
-    if not ready:
-        output["coverage"]["reason"] = reason
+    if ready:
+        panel = trade_panel("box-edge-rejection", bars, entries, bracket=True, hold_sessions=1)
+        replay_intraday(inputs, output, bars, [panel], cancelled=cancelled)
+    if not output["performance"]:
+        output["coverage"]["reason"] = reason or "No executable 15m bars in the selected dates"
     if visible:
         panel = {"id": "box-edge-rejection", "title": "Prior-day range reversals", "interval": "15m",
                  "palette": {"background": "#111111", "up": "#eeeeee", "down": "#646571"},
@@ -187,8 +199,6 @@ def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput
         output["custom_chart"] = chart_spec(output, layout="price", frames=[SCRIPT, SETTINGS, EXAMPLE, LATE_EDITOR],
                                             series={"15m": candles(visible)}, panels=[panel])
         output["result_kinds"].append("chart")
-    if ready:
-        output["result_kinds"].append("signals")
     return output
 
 

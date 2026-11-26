@@ -258,14 +258,15 @@ def test_110_session_sequence_and_volume():
     opening, _ = history.cash_bounds("us", inputs.start_date)
     first, later = output["signals"]
     assert [first["time"], later["time"]] == [opening+2700, opening+6300]
-    assert first["action"] == "BEARISH"
-    assert first["evidence"] == {
+    assert first["action"] == "SELL" and first["status"] == "ineligible"
+    reading = dict(first["evidence"])
+    assert reading.pop("patterns") == ["bearish-engulfing"]
+    assert reading == pytest.approx({
         "prior_high": 120.0, "prior_low": 100.0, "midpoint": 110.0, "midpoint_visit_time": opening+1800,
         "session_open": 112.0, "edge": 115.0, "volume": 191.0, "volume_sma20": 95.05,
-        "patterns": ["bearish-engulfing"], "midpoint_objective": 110.0, "two_r_objective": None,
-        "stop": None, "execution_unavailable": "US assumed borrow is disabled",
-    }
-    assert not output["trades"] and output["performance"] is None
+        "stop_loss": 120.12, "take_profit": 110.0,
+    })
+    assert not output["trades"] and output["performance"]["box-edge-rejection"]["net_pnl"] == 0
     panel, = output["custom_chart"]["panels"]
     assert (panel["daily_pairs"]["offset"], panel["daily_pairs"]["width"]) == (20, 30)
     assert panel["daily_pairs"]["snapshots"][3]["midpoint"] == 110
@@ -313,12 +314,17 @@ def test_056_population_reversion_and_causality():
     assert flat["ready"] and flat["readings"]["raw_z"] == flat["readings"]["z"] == 0
     assert spike["readings"]["raw_z"] == pytest.approx(7)
     assert spike["readings"]["z"] == pytest.approx(3.5)
-    contexts = {r["status"]: r for r in output["signals"]}
-    short = contexts["reversion-short-context"]["evidence"]
-    long = contexts["reversion-long-context"]["evidence"]
+    contexts = {r["variant"]: r for r in output["signals"]}
+    short = contexts["z-reversion-short"]["evidence"]
+    long = contexts["z-reversion-long"]["evidence"]
     assert short["z"] > 2 and short["momentum"] < 0
     assert long["z"] < -2 and long["momentum"] > 0
-    assert not output["trades"] and output["performance"] is None
+    position, = output["positions"]
+    assert position["variant"] == "z-reversion-long" and position["entry_time"] >= position["signal_time"]
+    borrowed = inputs.model_copy(update={"execution": inputs.execution.model_copy(update={"short_policy": "assume-borrow"})})
+    trade, = program.run(borrowed, cancelled=lambda: False)["trades"]
+    assert trade["variant"] == "z-reversion-short" and trade["entry_time"] < trade["exit_time"]
+    assert trade["exit_trigger"]["z"] < 0 and trade["exit_time"] >= trade["exit_trigger"]["first_known_at"]
     last = inputs.stream("4h").bars[-1]
     future = _change_bar(inputs, "4h", last.opened_at, close=last.low)
     updated = program.run(future, cancelled=lambda: False)["custom_chart"]["panels"][0]["oscillator"]["table"]["rows"]
@@ -331,16 +337,16 @@ def test_z_confluence_uses_completed_frames():
 
     inputs = fixture_inputs("056")
     output = program.run(inputs, cancelled=lambda: False)
-    confluence = [row for row in output["signals"] if row["status"] == "aligned-extremes"]
+    confluence = [row for row in output["logs"] if row["status"] == "aligned-extremes"]
     assert confluence
     assert all(row["first_known_at"] >= row["evidence"]["4h_first_known_at"] for row in confluence)
     first = confluence[0]
     without = inputs.model_copy(update={"streams": (inputs.stream("1h"),)})
-    assert not any(row["variant"] == "z-confluence" for row in program.run(without, cancelled=lambda: False)["signals"])
+    assert not any(row["status"] == "aligned-extremes" for row in program.run(without, cancelled=lambda: False)["logs"])
     bar, = [bar for bar in inputs.stream("4h").bars if bar.available_at == first["evidence"]["4h_first_known_at"]]
     delayed = _change_bar(inputs, "4h", bar.opened_at, available_at=bar.available_at+3600*3)
     assert all(item["time"] != first["time"] or item["evidence"]["4h_first_known_at"] != bar.available_at
-               for item in program.run(delayed, cancelled=lambda: False)["signals"] if item["variant"] == "z-confluence")
+               for item in program.run(delayed, cancelled=lambda: False)["logs"] if item["status"] == "aligned-extremes")
 
 
 def test_z_programs_are_independent(monkeypatch):
@@ -387,21 +393,27 @@ def test_145_anchored_divergence_and_table():
     _assert_cli_parity(program, "145")
 
 
-def test_353_alignment_chart_and_no_orders():
+def test_353_alignment_chart_and_pullback_trades():
     from core.independent_experiments import exp_353_ema_pullback as program
 
     inputs = fixture_inputs("353")
     assert program._aligned(3, 2, 1)
     assert not program._aligned(2, 2, 1) and not program._aligned(3, 1, 1)
     evaluated = program.run(inputs, cancelled=lambda: False)
-    assert len(evaluated["signals"]) > 3
-    assert not evaluated["trades"] and evaluated["performance"] is None
+    entry, = evaluated["signals"]
+    position, = evaluated["positions"]
+    assert entry["status"] == "entry-queued" and entry["action"] == "BUY"
+    assert position["entry_time"] >= entry["first_known_at"]
+    assert evaluated["performance"]["bullish-alignment"]["net_pnl"] == position["unrealized_pnl"]
+    liquidation = inputs.model_copy(update={"execution": inputs.execution.model_copy(update={"end_policy": "force-close"})})
+    closed, = program.run(liquidation, cancelled=lambda: False)["trades"]
+    assert closed["exit_reason"] == "end-date-liquidation" and closed["exit_time"] == inputs.stream("1h").bars[-1].closed_at
     panel, = evaluated["custom_chart"]["panels"]
     assert panel["palette"] == {"background": "#050505", "up": "#f8de44", "down": "#ffffff"}
     assert panel["reference_buy_callouts"]["count"] == 3
-    assert not panel.get("markers")
+    assert panel["markers"][0]["time"] == entry["time"]
     assert [series["color"] for series in panel["lines"]] == ["#58f46d", "#dc38e9", "#a0ffff"]
-    first = next(row for row in evaluated["signals"] if row["evidence"]["alignment"])
+    first = next(row for row in panel["alignment"] if row["aligned"])
     for period, series in zip((20, 50, 100), panel["lines"], strict=True):
         assert next(row["value"] for row in series["data"] if row["time"] == first["time"]) == pytest.approx(
             100 + 0.75 * (2 / (period + 1)))
@@ -414,7 +426,7 @@ def test_048_geometry_and_later_retests():
     inputs = fixture_inputs("048")
     result = program.run(inputs, cancelled=lambda: False)
     first, second, third = inputs.stream("1h").bars[:3]
-    formation = next(row for row in result["signals"] if row["status"] == "gap-formed")
+    formation = next(row for row in result["logs"] if row["status"] == "gap-formed")
     zone = formation["evidence"]
     assert (zone["gap_low"], zone["gap_high"], zone["midpoint"]) == (100, 104, 102)
     assert formation["first_known_at"] == third.available_at
@@ -423,12 +435,16 @@ def test_048_geometry_and_later_retests():
     assert zone["entry_alternatives"] == ["midpoint-limit", "15m-rejection"]
     same = third.model_copy(update={"low": first.high})
     assert not program._gap(first, second, same, "1h")
-    events = [row for row in result["signals"] if row["evidence"]["zone_id"] == zone["zone_id"]]
+    events = [row for row in result["logs"] if row.get("evidence", {}).get("zone_id") == zone["zone_id"]
+              and row["status"] != "zone-sample-end"]
     assert [row["status"] for row in events] == ["gap-formed", "zone-touch", "midpoint-touch",
                                                  "invalidated", "inverse-zone", "inverse-touch"]
     assert all(row["time"] >= formation["first_known_at"] for row in events[1:])
-    assert any(row["status"] == "gap-formed" and row["action"] == "BEARISH" for row in result["signals"])
-    assert not result["trades"] and not result["positions"] and result["performance"] is None
+    assert any(row["status"] == "gap-formed" and row["action"] == "BEARISH" for row in result["logs"])
+    trade, = result["trades"]
+    assert trade["evidence"]["zone_id"] == zone["zone_id"]
+    assert trade["signal_time"] == events[2]["first_known_at"] == trade["entry_time"]
+    assert trade["exit_reason"] == "setup-stop" and trade["stop_loss"] == pytest.approx(97 * .999)
     marker = next(mark for panel in result["custom_chart"]["panels"] for mark in panel["markers"] if mark["shape"] == "ring")
     assert marker["price"] == 102
     after_formation = inputs.stream("15m").bars[12]
@@ -476,6 +492,34 @@ def test_selected_service_uses_the_same_standalone_result(tmp_path, monkeypatch,
                             background=False)
     assert retest["state"] == "completed"
     assert store.result(retest["id"], key, inputs.symbol) == saved
+
+
+def test_intraday_cash_portfolio_recycles_fills_from_the_same_symbol_and_session(tmp_path):
+    from analysis.experiment_portfolio import cash_portfolios
+    from core.experiments.contracts import BatchRequest
+    from core.independent_experiments.execution import replay_intraday, trade_panel
+    from core.independent_experiments.exp_048_fvg_retest import SOURCE
+    from core.independent_experiments.output import result
+
+    inputs = fixture_inputs("048")
+    execution = inputs.execution.model_copy(update={"initial_capital": 10000, "position_notional": 10000,
+                                                    "slippage_pct": 0, "txn_cost_pct": 0})
+    inputs = inputs.model_copy(update={"execution": execution})
+    bars = tuple(bar.model_copy(update={"open": price, "high": price + 1, "low": price - 1, "close": price})
+                 for bar, price in zip(inputs.stream("15m").bars[:8], (100, 100, 100, 102, 100, 100, 100, 104), strict=True))
+    name = "same-session"
+    panel = trade_panel(name, bars, {bars[0].opened_at: (1, {}), bars[4].opened_at: (1, {})},
+                        exits={bars[2].opened_at: {}, bars[6].opened_at: {}})
+    output = result(inputs, SOURCE, ("15m",), (), ())
+    replay_intraday(inputs, output, bars, [panel], cancelled=lambda: False)
+    assert len(output["trades"]) == 2 and not output["positions"]
+    store = ExperimentStore(tmp_path)
+    store.save_result("batch", SOURCE["id"], inputs.symbol, output)
+    request = BatchRequest(start_date=inputs.start_date, end_date=inputs.end_date,
+                           idempotency_key="intraday-cash", **execution.model_dump())
+    account = cash_portfolios(store, "batch", SOURCE["id"], [name], request)[name]
+    assert account["closed"] == 2 and account["skipped_cash"] == 0
+    assert account["realized_pnl"] == 600
 
 
 def _mixed_tape():
@@ -773,8 +817,10 @@ def test_110_marks_missing_session_bars_and_respects_market_eligibility():
     assert not any(row["complete_so_far"] for row in pairs)
 
     borrowed = inputs.model_copy(update={"execution": inputs.execution.model_copy(update={"short_policy": "assume-borrow"})})
-    admitted = run(borrowed, cancelled=lambda: False)["signals"][0]
-    assert admitted["evidence"]["execution_unavailable"] == "Source stop, size and fill rule are unspecified"
+    borrowed_output = run(borrowed, cancelled=lambda: False)
+    assert borrowed_output["signals"][0]["status"] == "entry-queued"
+    closed, = borrowed_output["trades"]
+    assert closed["action"] == "SELL" and closed["entry_time"] >= closed["signal_time"]
 
     def ph_bar(bar, *, daily=False):
         us_open, _ = history.cash_bounds("us", bar.session_date)
@@ -791,5 +837,5 @@ def test_110_marks_missing_session_bars_and_respects_market_eligibility():
                    start_date=inputs.start_date, end_date=inputs.end_date, execution=borrowed.execution,
                    streams=(FrozenStream(interval="1d", bars=ph_daily), FrozenStream(interval="15m", bars=ph_quarters)))
     ph_output = run(ph, cancelled=lambda: False)
-    assert ph_output["signals"][0]["evidence"]["execution_unavailable"] == "PH is long-only"
+    assert ph_output["signals"][0]["reason"] == "PH book is long-only"
     assert ph_output["trades"] == []
