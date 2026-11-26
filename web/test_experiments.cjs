@@ -33,7 +33,7 @@ Object.entries({'exp-market':'us','exp-start':'2020-01-01','exp-end':'2021-01-01
   'exp-run-scope':'all'}).forEach(([k,v])=>get(k).value=v);
 const source = (id,number,extra={})=>({id,number,title:`Source ${number}`,availability:'ready',markets:['us','ph'],
   parameters:{},assumptions:[],limitations:[],kind:'trades',writeup:'source text',plan:'plan text',...extra});
-const sources = [source('406-ema',406,{source_strategy_implemented:true,video_url:'/api/experiments/sources/406-ema/video'}),source('442-repaint',442,{availability:'blocked',blocker:'Repainting formula missing'}),
+const sources = [source('406-ema',406,{source_strategy_implemented:true,native:{label:'custom code'},video_url:'/api/experiments/sources/406-ema/video'}),source('442-repaint',442,{availability:'blocked',blocker:'Repainting formula missing'}),
   source('167-stochastic',167,{kind:'event-study',title:'<img src=x onerror=alert(1)>'})];
 const summary = pnl => ({kind:'trades',signal_count:2,trade_count:1,open_count:0,coverage:{evaluated_symbols:1},currency:'USD',
   variants: pnl == null ? {} : {book:{kind:'trades',net_pnl:pnl},other:{kind:'trades',net_pnl:pnl}},equity:{}});
@@ -430,5 +430,13 @@ vm.runInNewContext(fs.readFileSync(__dirname+'/static/experiments.js','utf8'),co
   await get('exp-form').events.submit({preventDefault(){}});
   assert.equal(submitCount().length,previous+1);
   assert.deepEqual(JSON.parse(submitCount().at(-1).options.body).source_ids,custom.map(item=>item.id));
+  sources.push(source('040-adapter',40,{source_strategy_implemented:true}));
+  custom.forEach(item => { item.native.markets = item.number === 406 ? ['us','ph'] : ['us']; });
+  get('exp-history').value=''; await get('exp-history').events.change();
+  get('exp-search').value=''; get('exp-search').events.input();
+  get('exp-filter').value='source-rules'; get('exp-filter').events.change();
+  assert.deepEqual(folderIds(),custom.map(item=>item.id));
+  get('exp-market').value='ph'; get('exp-market').events.change();
+  assert.deepEqual(folderIds(),['406-custom']);
   console.log('Experiments client: archive, URL generation/retry, selected replay, workspace and stale-response checks passed');
 })().catch(error=>{console.error(error);process.exitCode=1;});
