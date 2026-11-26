@@ -746,6 +746,25 @@ def test_worker_loads_and_replays_one_symbol(monkeypatch):
     assert out["results"][0]["result"]["symbol"] == "SPY"
 
 
+@pytest.mark.parametrize("number", [120, 167])
+def test_trendline_breakout_persists_when_stochastic_is_undefined(tmp_path, number):
+    rows = bars(24)
+    for row in rows:
+        row.update(open=99., high=99., low=99., close=99.)
+    rows[2].update(high=115., low=95.)
+    rows[6].update(high=111., low=96.)
+    req = request(start_date=rows[0]["date"], end_date=rows[-1]["date"])
+
+    result = replay(number, "TEST", frame(rows), req)
+    store = ExperimentStore(tmp_path)
+    store.save_result("batch", "source", "TEST", result)
+
+    signals = store.evidence("batch", "source", "signals")["rows"]
+    assert [signal["variant"] for signal in signals] == ["trendline-break", "trendline-break"]
+    assert [signal["date"] for signal in signals] == [rows[19]["date"], rows[20]["date"]]
+    assert all(signal["evidence"]["k"] is None for signal in signals)
+
+
 def test_414_requires_a_later_hold_and_consumes_the_cross():
     sample = frame(bars(118, flat=True))
     sample.loc[:, ["open", "high", "low", "close"]] = [100., 101., 99., 100.]
