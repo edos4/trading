@@ -5,6 +5,7 @@
   const terminal = state => ["completed", "completed-with-blockers", "blocked", "failed", "cancelled", "interrupted"].includes(state);
   const state = {sources: [], catalogSources: [], batch: null, selected: null, detail: null, tab: "positions", next: null,
     epoch: 0, tableEpoch: 0, pollBusy: false, rows: [], loadedMore: false, submitting: false,
+    recordsKey: null, recordsFinal: false,
     pendingSubmission: null, folderSignature: null, doc: "writeup",
     workspace: null, workspaceEpoch: 0, workspaceBusy: false, workspaceError: null,
     coding: {jobs: [], account: null, busy: false, check: null}, codingPrompts: new Map(),
@@ -250,6 +251,9 @@
     const coverage = Object.entries(summary.coverage || {}).map(([key,value]) => `${label(key.replaceAll("_", "-"))}: ${value}`);
     for (const [interval, counts] of Object.entries(summary.native_intervals || {})) {
       coverage.push(`${interval}: ${counts.symbols_with_bars} covered, ${counts.symbols_without_bars} unavailable, ${counts.missing_bars} missing bars`);
+    }
+    for (const [reason, count] of Object.entries(summary.unavailable_reasons || {})) {
+      coverage.push(`${reason} (${count} ${count === 1 ? "symbol" : "symbols"})`);
     }
     $("exp-coverage").textContent = coverage.join(" · ") || "No run results yet.";
   }
@@ -832,7 +836,7 @@
     });
     $("exp-table").querySelector("tbody").replaceChildren(fragment);
     const scope = state.detail?.source.kind;
-    $("exp-table-note").textContent = `${state.rows.length} of ${total || 0} rows` +
+    $("exp-table-note").textContent = `${state.rows.length}${total == null ? "" : " of " + total} rows` +
       (state.detail?.run?.state === "blocked" ? " · Blocked: see the requirements above." :
         state.tab === "outcomes" && scope === "trades" && !state.detail?.source.parameters?.outcome_basis ? " · No trigger outcomes were recorded for this run." :
         state.tab === "outcomes" && scope === "trades" ? " · Gross open-to-open moves for all eligible triggers, including overlaps." :
@@ -840,8 +844,11 @@
         " · Click a symbol for the saved chart.");
     $("exp-more").hidden = state.next == null;
   }
-  async function loadRows(more) {
+  async function loadRows(more, {quiet = false} = {}) {
     if (!columns[state.tab]) return;
+    const key = `${state.batch?.id || ""}|${state.selected || ""}|${state.tab}|${$("exp-sample").value}`;
+    const finished = terminal(state.batch?.state);
+    if (!more && quiet && state.recordsKey === key && (state.recordsFinal || !finished)) return;
     const epoch = ++state.tableEpoch, selectedEpoch = state.epoch;
     if (!more) { state.rows = []; state.next = null; state.loadedMore = false; }
     if (!state.batch || !state.detail?.run) { renderTable(0); return; }
@@ -851,6 +858,7 @@
       if (epoch !== state.tableEpoch || selectedEpoch !== state.epoch) return;
       state.rows = more ? [...state.rows, ...result.rows] : result.rows; state.next = result.next;
       if (more) state.loadedMore = true;
+      else { state.recordsKey = key; state.recordsFinal = finished; }
       renderTable(result.total);
     } catch (error) { if (epoch === state.tableEpoch) message(error); }
   }
@@ -999,6 +1007,7 @@
     else if (record.date) lines.push([record.timestamp && payload.custom_chart?.timeframes.some(i=>i !== "1d") ?
       marketTimestamp(record.timestamp) : record.date, record.action, label(record.status)].filter(Boolean).join(" · "));
     if (payload.exit_note) lines.push(payload.exit_note);
+    if (payload.coverage?.reason && payload.custom_chart) lines.push(payload.coverage.reason);
     return lines.join("\n");
   }
   async function showChart(record) {
@@ -1064,22 +1073,31 @@
     if (!state.sources.some(s => s.id === state.selected)) state.selected = state.sources[0]?.id || null;
     if (state.selected) await selectSource(state.selected);
   }
+  function mergeStatus(status) {
+    const runs = new Map((state.batch.runs || []).map(run => [run.source, run]));
+    (status.runs || []).forEach(run => runs.set(run.source, {...(runs.get(run.source) || {}), ...run}));
+    state.batch = {...state.batch, ...status, runs: [...runs.values()]};
+  }
   async function poll() {
     if (!state.batch || terminal(state.batch.state) || state.pollBusy) return;
     const batchId = state.batch.id; state.pollBusy = true;
     try {
-      const batch = await api("/api/experiments/runs/" + encodeURIComponent(batchId));
+      const status = await api("/api/experiments/runs/" + encodeURIComponent(batchId) + "/status");
       if (state.batch?.id !== batchId) return;
-      state.batch = batch; renderBatch();
+      mergeStatus(status); renderBatch();
       if (state.selected) {
         const epoch = state.epoch, detail = await api(path());
         if(epoch === state.epoch && state.batch.id === batchId) {
           renderDetail(detail);
           if (state.tab === "adjustments") await refreshComparison();
-          else if(!state.loadedMore) await loadRows(false);
+          else if (!state.loadedMore) await loadRows(false, {quiet: true});
         }
       }
-      if (terminal(batch.state)) await savedBatches();
+      if (terminal(status.state)) {
+        await savedBatches();
+        const full = await api("/api/experiments/runs/" + encodeURIComponent(batchId));
+        if (state.batch?.id === batchId) { state.batch = full; renderBatch(); }
+      }
     } catch(error) { message(error); } finally { state.pollBusy=false; }
   }
   async function startExperiment(revision = null) {
@@ -1359,5 +1377,5 @@
   }
   init(); const timer=setInterval(()=>Promise.all([poll(),pollImports(),
     state.coding.jobs.some(jobActive) ? refreshCoding() : null,
-    state.comparison.data?.state === "waiting" ? refreshComparison() : null]),2000); window.addEventListener("pagehide",()=>clearInterval(timer));
+    state.comparison.data?.state === "waiting" ? refreshComparison() : null]),5000); window.addEventListener("pagehide",()=>clearInterval(timer));
 })();
