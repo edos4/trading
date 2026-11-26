@@ -43,29 +43,31 @@ def cash_portfolios(store: ExperimentStore, batch_id: str, source_id: str, varia
 
 
 def _collect_intraday_events(sample: dict, events_by_variant: dict) -> None:
-    fills = {(row["variant"], row["signal_time"]): row
+    fills = {(row["variant"], row.get("entry_bar_time", row["signal_time"])): row
              for row in chain(sample["trades"], sample["positions"])
              if row["variant"] in events_by_variant and row["action"] == "BUY"}
-    failed_at = {(row["variant"], row["signal_time"]): row["timestamp"]
+    failed_at = {(row["variant"], row.get("entry_bar_time", row["signal_time"])): row["timestamp"]
                  for row in sample["logs"] if "signal_time" in row and row["status"] in {"rejected", "expired", "unfilled"}}
     for signal in sample["signals"]:
         name = signal["variant"]
         if name not in events_by_variant or signal["status"] != "entry-queued" or signal["action"] != "BUY":
             continue
         known = signal["first_known_at"]
-        key = (signal["symbol"], known)
+        order_time = signal.get("entry_bar_time", known)
+        key = (signal["symbol"], order_time)
         events = events_by_variant[name]
-        fill = fills.pop((name, known), None)
+        fill = fills.pop((name, order_time), None)
         # At equal timestamps, credit exits determined by the preceding bar,
         # reserve cash for close decisions, then execute orders at the open.
         events.append((known, 1, key, DECISION, None))
         if fill:
-            events.append((fill["entry_time"], 2, key, ENTRY, fill))
+            events.append((max(known, fill["entry_time"]), 2, key, ENTRY, fill))
             if "exit_time" in fill:
-                from_prior_bar = fill["time"] < fill["exit_time"]
+                same_close = fill["time"] == fill.get("entry_bar_time") and fill["entry_time"] == fill["exit_time"]
+                from_prior_bar = fill["time"] < fill["exit_time"] and not same_close
                 events.append((fill["first_known_at"], 0 if from_prior_bar else 3, key, EXIT, fill))
         else:
-            release = failed_at[(name, known)]
+            release = failed_at[(name, order_time)]
             events.append((release, 2, key, ENTRY, None))
     if fills:
         raise ValueError("The saved fills have incomplete entry decision records")
