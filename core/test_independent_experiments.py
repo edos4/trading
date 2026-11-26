@@ -331,6 +331,55 @@ def test_110_wicks_and_engulfing():
     assert "bearish-engulfing" in program._patterns(bar(104, 105, 102, 102), bar(102, 104, 101, 104))[1]
 
 
+def test_110_final_bar_setup_expires_before_the_next_session():
+    from core.experiments.history import shift_session
+    from core.independent_experiments.exp_110_prior_day_box import run
+
+    inputs = fixture_inputs("110")
+    opening, _ = history.cash_bounds("us", inputs.start_date)
+    for offset in (2700, 4500, 6300):
+        inputs = _change_bar(inputs, "15m", opening + offset, volume=90)
+    end = shift_session("us", inputs.start_date, 1)
+    next_open, _ = history.cash_bounds("us", end)
+    stream = inputs.stream("15m")
+    final = stream.bars[-1].model_copy(update={"open": 116., "high": 119., "low": 110.,
+                                              "close": 111., "volume": 200.})
+    next_bar = final.model_copy(update={"session_date": end, "opened_at": next_open,
+                                        "closed_at": next_open + 900, "available_at": next_open + 900,
+                                        "open": 113., "high": 114., "low": 112., "close": 113.})
+    extended = inputs.model_copy(update={"end_date": end,
+        "streams": (stream.model_copy(update={"bars": (*stream.bars[:-1], final, next_bar)}), inputs.stream("1d")),
+        "execution": inputs.execution.model_copy(update={"short_policy": "assume-borrow"})})
+    output = run(extended, cancelled=lambda: False)
+    signal, = output["signals"]
+    assert signal["status"] == "entry-queued" and signal["first_known_at"] == final.closed_at
+    expired, = [row for row in output["logs"] if row["status"] == "expired"]
+    assert expired["signal_time"] == final.closed_at and expired["timestamp"] == next_open
+    assert not output["positions"] and not output["trades"]
+
+
+@pytest.mark.parametrize("mirror", [False, True])
+def test_110_opposite_edges_can_both_fill_to_the_midpoint(mirror):
+    from core.independent_experiments.exp_110_prior_day_box import run
+
+    inputs = fixture_inputs("110")
+    opening, _ = history.cash_bounds("us", inputs.start_date)
+    inputs = _change_bar(inputs, "15m", opening + 6300, volume=90)
+    if mirror:
+        streams = tuple(stream.model_copy(update={"bars": tuple(bar.model_copy(update={
+            "open": 220 - bar.open, "high": 220 - bar.low, "low": 220 - bar.high, "close": 220 - bar.close,
+        }) for bar in stream.bars)}) for stream in inputs.streams)
+        inputs = inputs.model_copy(update={"streams": streams})
+    inputs = inputs.model_copy(update={"execution": inputs.execution.model_copy(update={
+        "short_policy": "assume-borrow", "participation": 0.1, "position_notional": 500,
+    })})
+    output = run(inputs, cancelled=lambda: False)
+    closed, = output["trades"]
+    assert closed["action"] == ("BUY" if mirror else "SELL")
+    assert closed["entry_time"] == opening + 3600
+    assert closed["exit_reason"] == "setup-target" and closed["exit_reference_price"] == 110
+
+
 def test_056_population_reversion_and_causality():
     from core.independent_experiments import exp_056_rolling_z as program
 
