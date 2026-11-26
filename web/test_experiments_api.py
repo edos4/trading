@@ -666,6 +666,33 @@ def test_native_indicator_keeps_chart_without_signals_and_exports_frozen_result(
     assert result["performance"] == saved["performance"] and result["input_digests"] == saved["input_digests"]
 
 
+def test_353_pullback_chart_keeps_the_research_signal_and_fill_timestamps(app_client):
+    from core.independent_experiments.exp_353_ema_pullback import SOURCE_ID
+    from core.test_independent_experiments import _change_bar, fixture_inputs
+
+    client, _, service = app_client
+    inputs = fixture_inputs("353")
+    setup, fill, failure, following = inputs.stream("1h").bars[112:116]
+    inputs = _change_bar(inputs, "1h", failure.opened_at, close=99.9, low=99.4)
+    service.loader = lambda *_: []
+    service.stream_loader = lambda _, __, intervals, **kwargs: tuple(inputs.stream(i) for i in intervals)
+    batch = service.submit(BatchRequest(start_date=inputs.start_date, end_date=inputs.end_date,
+                                        source_ids=[SOURCE_ID], idempotency_key="pullback-chart"), background=False)
+    root = f"/api/experiments/runs/{batch['id']}/folders/{SOURCE_ID}"
+    trade, = client.get(root + "/records?kind=trades").json()["rows"]
+    response = client.get(root + "/chart", params={"symbol": inputs.symbol, "record": trade["cursor"]})
+    assert response.status_code == 200, response.text
+    record = response.json()["record"]
+    assert (record["signal_time"], record["entry_time"], record["exit_time"]) == (
+        setup.available_at, fill.opened_at, following.opened_at,
+    )
+    assert record["exit_trigger"]["close_below_ema50"]
+    panel, = response.json()["custom_chart"]["panels"]
+    buy, = panel["markers"]
+    assert buy["text"] == "Research BUY" and buy["time"] == setup.opened_at
+    assert panel["reference_buy_callouts"]["count"] == 3
+
+
 @pytest.mark.parametrize("number", ["056", "145"])
 def test_native_holdout_record_selects_its_frozen_timestamped_chart(app_client, number):
     from core.independent_experiments.registry import PROGRAMS

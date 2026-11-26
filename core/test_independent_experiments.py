@@ -552,6 +552,8 @@ def test_353_alignment_chart_and_pullback_trades():
     entry, = evaluated["signals"]
     position, = evaluated["positions"]
     assert entry["status"] == "entry-queued" and entry["action"] == "BUY"
+    evidence = entry["evidence"]
+    assert evidence["prior_alignment"] and evidence["ema50"] <= evidence["pullback_low"] <= evidence["ema20"]
     assert position["entry_time"] >= entry["first_known_at"]
     assert evaluated["performance"]["bullish-alignment"]["net_pnl"] == position["unrealized_pnl"]
     liquidation = inputs.model_copy(update={"execution": inputs.execution.model_copy(update={"end_policy": "force-close"})})
@@ -561,12 +563,50 @@ def test_353_alignment_chart_and_pullback_trades():
     assert panel["palette"] == {"background": "#050505", "up": "#f8de44", "down": "#ffffff"}
     assert panel["reference_buy_callouts"]["count"] == 3
     assert panel["markers"][0]["time"] == entry["time"]
+    assert panel["markers"][0]["text"] == "Research BUY"
     assert [series["color"] for series in panel["lines"]] == ["#58f46d", "#dc38e9", "#a0ffff"]
     first = next(row for row in panel["alignment"] if row["aligned"])
     for period, series in zip((20, 50, 100), panel["lines"], strict=True):
         assert next(row["value"] for row in series["data"] if row["time"] == first["time"]) == pytest.approx(
             100 + 0.75 * (2 / (period + 1)))
     _assert_cli_parity(program, "353")
+
+
+def test_353_needs_a_pullback_and_exits_on_a_completed_close_below_ema50():
+    from core.independent_experiments.exp_353_ema_pullback import run
+
+    inputs = fixture_inputs("353")
+    setup, _, failure, following = inputs.stream("1h").bars[112:116]
+    no_touch = _change_bar(inputs, "1h", setup.opened_at, low=setup.open)
+    no_entry = run(no_touch, cancelled=lambda: False)
+    assert all(row["time"] != setup.opened_at for row in no_entry["signals"])
+    assert any(row["aligned"] for row in no_entry["custom_chart"]["panels"][0]["alignment"])
+
+    broken = _change_bar(inputs, "1h", failure.opened_at, close=99.9, low=99.4)
+    closed, = run(broken, cancelled=lambda: False)["trades"]
+    trigger = closed["exit_trigger"]
+    assert trigger["alignment"] and trigger["close_below_ema50"] and trigger["close"] < trigger["ema50"]
+    assert trigger["first_known_at"] == failure.available_at and closed["exit_time"] == following.opened_at
+
+
+def test_353_falls_back_to_complete_4h_bars_when_1h_is_only_warmup():
+    from datetime import timedelta
+
+    from core.independent_experiments.exp_353_ema_pullback import run
+
+    inputs = fixture_inputs("353")
+    four_hour = fixture_inputs("056").stream("4h").through(inputs.end_date, inputs.session_tz)
+    hourly = inputs.stream("1h").through(inputs.start_date - timedelta(days=1), inputs.session_tz)
+    fallback = inputs.model_copy(update={"streams": (hourly, four_hour)})
+    output = run(fallback, cancelled=lambda: False)
+    assert output["evidence"]["chart_interval"] == "4h"
+    assert set(output["custom_chart"]["candles"]) == {"4h"}
+    assert output["coverage"]["intervals"]["1h"]["in_range_bars"] == 0
+    assert output["coverage"]["reason"] == "Requires 100 completed 4h bars"
+    both = inputs.model_copy(update={"streams": (inputs.stream("1h"), four_hour)})
+    assert run(both, cancelled=lambda: False)["evidence"]["chart_interval"] == "1h"
+    explicit = both.model_copy(update={"preset": "4h"})
+    assert run(explicit, cancelled=lambda: False)["custom_chart"] == output["custom_chart"]
 
 
 def test_048_geometry_and_later_retests():
