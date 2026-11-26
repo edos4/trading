@@ -74,22 +74,6 @@ def observation(inputs: RunInputs, bar: Bar, variant: str, action: str, status: 
     return record
 
 
-def study(output: ExperimentOutput, name: str, bars: int, *, reason: str | None = None,
-          required_bars: int | None = None) -> None:
-    if not bars:
-        output["variants"][name] = {"status": "insufficient-history", "required_bars": required_bars}
-        if reason:
-            output["logs"].append({"symbol": output["symbol"], "variant": name,
-                                   "date": output["evidence"]["start_date"], "status": "unavailable", "reason": reason})
-        return
-    count = sum(row["variant"] == name for row in output["signals"])
-    output["variants"][name] = {"status": "completed", "kind": "event-study",
-                                "account_model": "event-study", "funnel": {"raw": count},
-                                "signal_count": count, "eligible_symbol_days": bars,
-                                "realized_pnl": None, "unrealized_pnl": None, "fees": None,
-                                "gross_profit": None, "gross_loss": None, "turnover": None}
-
-
 def marker(bar: Bar, text: str, color: str, *, shape: str = "circle",
            position: str = "aboveBar", price: float | None = None) -> dict:
     return {"time": bar.opened_at, "first_known_at": bar.available_at, "text": text,

@@ -15,17 +15,18 @@ PROGRAMS = {
     exp_406_ema_panels.SOURCE_ID: exp_406_ema_panels.run,
 }
 _DESCRIPTIONS = (
-    (exp_048_fvg_retest, "4h and 1h fair-value gaps with 15m return and inverse observations"),
-    (exp_056_rolling_z, "4h Rolling Z-score, reversion and trend observations with completed 1h context"),
-    (exp_110_prior_day_box, "15m rejection after an earlier visit to the prior-day midpoint"),
-    (exp_145_z_trend, "4h Rolling Z-Score Trend with reversion, trend and completed 1h context"),
-    (exp_353_ema_pullback, "Bullish 20/50/100 EMA alignment on 1h or 4h bars"),
+    (exp_048_fvg_retest, "1h and 4h fair-value gap trades after 15m midpoint rejection"),
+    (exp_056_rolling_z, "4h Rolling Z-score reversion and trend trades"),
+    (exp_110_prior_day_box, "15m prior-day range rejection trades targeting the midpoint"),
+    (exp_145_z_trend, "4h Rolling Z-Score Trend reversion and trend trades"),
+    (exp_353_ema_pullback, "Bullish 20/50/100 EMA pullback trades on 1h or 4h bars"),
     (exp_406_ema_panels, "Four long-only EMA books in the source poster’s order"),
 )
 DESCRIPTORS = {
     module.SOURCE_ID: {
         **module.SOURCE, "label": "custom code", "requirements": list(module.REQUIREMENTS),
-        "kind": "trades" if module is exp_406_ema_panels else "event-study",
+        "kind": "trades",
+        "markets": ["us", "ph"] if module is exp_406_ema_panels else ["us"],
         "scope": scope, "assumptions": list(module.ASSUMPTIONS),
         "limitations": [row["observed"] for row in module.EVIDENCE if row["label"] == "Unresolved"],
     }
