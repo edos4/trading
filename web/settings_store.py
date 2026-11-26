@@ -192,7 +192,8 @@ GROUPS: list[tuple[str, str, str, list[str]]] = [
         "experiments",
         "URL experiments",
         "Video evidence, source writeups and supported daily-rule generation. Uses the selected provider's existing server-side key.",
-        ["experiments_store_dir", "experiments_media_python", "experiments_generation_provider", "experiments_generation_model",
+        ["experiments_store_dir", "experiments_retain_batches", "experiments_media_python",
+         "experiments_generation_provider", "experiments_generation_model",
          "experiments_generation_timeout_seconds"],
     ),
     (
@@ -404,6 +405,7 @@ INFO: dict[str, tuple[str, str]] = {
     # Vision
     "anthropic_api_key": ("Anthropic API key", "Claude key for rendered-chart confirmation and URL experiment analysis. Server-side only."),
     "experiments_store_dir": ("Experiment storage", "Durable experiment runs, generated source folders and saved video evidence. Restart after changing this directory."),
+    "experiments_retain_batches": ("Kept experiment runs", "Finished batches kept on disk; older history is deleted after each run so the store does not grow without bound."),
     "experiments_media_python": ("Video worker Python", "Interpreter in the isolated environment installed from requirements-experiments.txt; relative paths use the repository root."),
     "experiments_generation_provider": ("Experiment AI provider", "DeepSeek uses its existing API key and native Flash vision model; Anthropic uses its existing vision key. No silent provider fallback."),
     "experiments_generation_model": ("Experiment analysis model", "Optional vision model override. Blank uses the configured DeepSeek model or Claude's existing vision model."),

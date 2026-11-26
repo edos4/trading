@@ -8,8 +8,9 @@ from __future__ import annotations
 
 import multiprocessing as mp
 import os
+import time
 import traceback
-from datetime import date
+from datetime import date, timedelta
 
 _BLAS = (
     "OMP_NUM_THREADS",
@@ -61,11 +62,42 @@ def _cancelled(root: str, batch_id: str) -> bool:
     return store.cancelled(batch_id)
 
 
+def native_requirements(sources: list[dict]) -> tuple[str, ...]:
+    return tuple(sorted({interval for source in sources if source.get("native")
+                         for interval in source["native"]["requirements"]}))
+
+
+def load_native_streams(symbol: str, market: str, requirements: tuple[str, ...], *,
+                        rows: list[dict] | None, start: date, end: date, now: int,
+                        loader=None) -> tuple:
+    """Load requested intervals, keeping a reason-only stream when one is unavailable."""
+    from core.independent_experiments.contracts import FrozenStream
+    from core.independent_experiments.history import daily_stream, load_streams
+
+    if not requirements:
+        return ()
+    supplied = {}
+    try:
+        snapshots = (loader or load_streams)(symbol, market, requirements, rows=rows, start=start, end=end, now=now)
+        supplied = {stream.interval: stream for stream in snapshots}
+    except Exception:
+        supplied = {}
+    streams = {}
+    for interval in requirements:
+        stream = supplied.get(interval)
+        if stream is None and interval == "1d":
+            stream = daily_stream(rows or [], market)
+        streams[interval] = stream or FrozenStream(
+            interval=interval, reason=f"No frozen {interval} history for {symbol}")
+    return tuple(streams[interval] for interval in requirements)
+
+
 def scan_symbol(job: dict) -> dict:
     """Replay every ready source for one symbol.
 
-    When ``load`` is true the worker reads history itself. Otherwise the
-    parent passes normalized ``rows`` and keeps them for the frozen dataset.
+    Native folders read the frozen intraday streams passed by the coordinator
+    (or load them here for direct calls). Ordinary folders replay the daily
+    frame. The result is plain data so it can cross a process boundary.
     """
     from core.experiments.contracts import BatchRequest
     from core.experiments.history import frame
@@ -78,6 +110,7 @@ def scan_symbol(job: dict) -> dict:
     root = job.get("store_root") or ""
     batch_id = job.get("batch_id") or ""
     loaded_here = bool(job.get("load"))
+    sources = job["sources"]
     outcome = {
         "issues": list(job.get("issues") or []),
         "rows": None,
@@ -85,11 +118,13 @@ def scan_symbol(job: dict) -> dict:
         "error_text": None,
         "cancelled": False,
         "results": [],
+        "streams": None,
     }
     if loaded_here:
         from core.experiments.history import raw_symbol
 
-        prepared = prepare_history(raw_symbol, symbol, request.market, request.end_date, closed_through=closed_through)
+        prepared = prepare_history(raw_symbol, symbol, request.market, request.end_date,
+                                   closed_through=closed_through)
         outcome["issues"] = prepared["issues"]
         if prepared["error"] is not None:
             exc = prepared["error"]
@@ -108,8 +143,9 @@ def scan_symbol(job: dict) -> dict:
         outcome["cancelled"] = True
         return outcome
     try:
-        df = frame(rows)
-        tape = DailyTape.prepare(df, request.market)
+        ordinary = [source for source in sources if not source.get("native")]
+        df = frame(rows) if ordinary else None
+        tape = DailyTape.prepare(df, request.market) if ordinary else None
     except Cancelled:
         raise
     except Exception as exc:
@@ -118,8 +154,21 @@ def scan_symbol(job: dict) -> dict:
         if not loaded_here:
             outcome["rows"] = None
         return outcome
+    streams = None
+    requirements = native_requirements(sources)
+    if requirements:
+        supplied = job.get("streams")
+        if supplied is not None:
+            from core.independent_experiments.contracts import FrozenStream
+
+            streams = tuple(FrozenStream.model_validate(item) for item in supplied)
+        else:
+            warmup = request.start_date - timedelta(days=min(370, request.start_date.toordinal() - 1))
+            streams = load_native_streams(symbol, request.market, requirements, rows=rows,
+                                          start=warmup, end=request.end_date, now=int(time.time()))
+            outcome["streams"] = [stream.model_dump(mode="json") for stream in streams]
     results = []
-    for source in job["sources"]:
+    for source in sources:
         if _cancelled(root, batch_id):
             outcome["cancelled"] = True
             outcome["results"] = results
@@ -129,19 +178,49 @@ def scan_symbol(job: dict) -> dict:
         if only and symbol not in only:
             results.append({"id": source_id, "skip": True})
             continue
+        if source.get("native"):
+            from core.independent_experiments.invocation import PartialInvocation, invoke
+
+            try:
+                result = invoke(source, symbol, streams, request,
+                                cancelled=lambda: _cancelled(root, batch_id),
+                                effective_daily_end=effective_session)
+            except Cancelled:
+                outcome["cancelled"] = True
+                outcome["results"] = results
+                return outcome
+            except PartialInvocation as exc:
+                results.append({"id": source_id, "result": exc.output, "error": str(exc)})
+                continue
+            except Exception as exc:
+                results.append({"id": source_id, "fail": True, "error": f"{type(exc).__name__}: {exc}",
+                                "trace": traceback.format_exc()})
+                continue
+            if _cancelled(root, batch_id):
+                outcome["cancelled"] = True
+                outcome["results"] = results
+                return outcome
+            results.append({"id": source_id, "result": result})
+            continue
         try:
             result = replay(
                 source["number"], symbol, df, request, tape=tape,
-                specification=source.get("rule_spec"), revision=source.get("revision"), effective_session=effective_session,
+                specification=source.get("rule_spec"), revision=source.get("revision"),
+                effective_session=effective_session,
                 cancel=lambda: _cancelled(root, batch_id),
             )
         except Cancelled:
             outcome["cancelled"] = True
             outcome["results"] = results
             return outcome
-        except Exception:
-            results.append({"id": source_id, "fail": True, "trace": traceback.format_exc()})
+        except Exception as exc:
+            results.append({"id": source_id, "fail": True, "error": f"{type(exc).__name__}: {exc}",
+                            "trace": traceback.format_exc()})
             continue
+        if _cancelled(root, batch_id):
+            outcome["cancelled"] = True
+            outcome["results"] = results
+            return outcome
         results.append({"id": source_id, "result": result})
     outcome["results"] = results
     if not loaded_here:
