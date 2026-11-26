@@ -7,7 +7,7 @@ from typing import Callable
 
 from core.experiments.replay import Cancelled
 from core.independent_experiments.cli import main
-from core.independent_experiments.contracts import ExperimentOutput, Interval, RunInputs
+from core.independent_experiments.contracts import ExperimentOutput, Interval, PivotPair, RunInputs
 from core.independent_experiments.execution import EXECUTION_ASSUMPTION, replay_intraday, trade_panel
 from core.independent_experiments.output import candles, chart_spec, evidence_row, file_digest, observation, result
 from core.independent_experiments.z_math import Settings, ZPoint, divergence_guides, oscillator, rolling_scores
@@ -15,7 +15,7 @@ from core.independent_experiments.z_math import Settings, ZPoint, divergence_gui
 SOURCE_ID = "056-trade-empire-19ovVRNftK"
 REQUIREMENTS: tuple[Interval, ...] = ("4h", "1h")
 SOURCE = {
-    "id": SOURCE_ID, "version": "056-rolling-z-v2", "code_sha256": file_digest(__file__),
+    "id": SOURCE_ID, "version": "056-rolling-z-v3", "code_sha256": file_digest(__file__),
     "video_sha256": "55ae753d464464ccd27507828891b80a04308b156148e1f5f8de62a3a56427bf",
     "writeup_sha256": "b5069b6991f8468514cfb11bd82d82d3121c7020a3d7b9b3d3e44769f0039b98",
     "example_instrument": "EUR/USD (4h)",
@@ -23,6 +23,7 @@ SOURCE = {
 FORMULA = "frames/11-0115.95s.jpg"
 PANE = "frames/07-0073.79s.jpg"
 TABLE = "frames/16-0168.65s.jpg"
+DIVERGENCE = "frames/21-0221.36s.jpg"
 PRESETS = {
     "baseline": Settings(50, 3, 2),
     "major-fx": Settings(60, 3, 1.8),
@@ -37,9 +38,9 @@ EVIDENCE = (
     evidence_row("056.reversion", "Verified", "Application 1: mean reversion",
                  "Short above +2 with negative momentum, long below −2 with positive momentum. Zero first objective and adverse ±2.5 in Z units.",
                  "_reversion", "test_056_population_reversion_and_causality"),
-    evidence_row("056.divergence", "Unresolved", "Applications 2 and 3",
+    evidence_row("056.divergence", "Unresolved", DIVERGENCE + " and Applications 2 and 3",
                  "Lower price lows with higher Z lows are called bearish. Compare corresponding price and Z highs/lows. Pivot selection, confirmation and orders are unspecified.",
-                 "run", "test_056_population_reversion_and_causality"),
+                 "_pivot_pairs", "test_056_divergence_waits_for_pivot_confirmation"),
     evidence_row("056.trend", "Verified", "Applications 2 and 3",
                  "Bullish strength above +1 with positive columns. 1h/4h same-direction extremes are a separate check.",
                  "_trend", "test_z_confluence_uses_completed_frames"),
@@ -64,9 +65,32 @@ ASSUMPTIONS = (
     "Exit a reversion on a 4h close at or past zero or the adverse boundary.",
     "Enter trend longs after at least three closes above +1 Z with rising Z. Exit on a close at or below +1. "
     "Use a 20-session time cap for all three variants.",
-    "Confluence and supplied divergence anchors provide diagnostics.",
+    "Confluence and divergence are diagnostics. Without supplied anchors, compare successive strict price pivots "
+    "against Z on the corresponding bars. Each pivot requires one completed neighboring bar on each side.",
     EXECUTION_ASSUMPTION,
 )
+
+
+def _pivot_pairs(points: list[ZPoint], cancelled: Callable[[], bool]) -> tuple[PivotPair, ...]:
+    pairs = []
+    last_high = last_low = None
+    for index in range(1, len(points) - 1):
+        if index % 128 == 0 and cancelled():
+            raise Cancelled()
+        left, pivot, right = points[index - 1], points[index], points[index + 1]
+        if not pivot.ready:
+            continue
+        if pivot.bar.high > max(left.bar.high, right.bar.high):
+            if last_high is not None:
+                pairs.append(PivotPair(kind="highs", first_opened_at=last_high, second_opened_at=pivot.bar.opened_at,
+                                       first_known_at=right.bar.available_at))
+            last_high = pivot.bar.opened_at
+        if pivot.bar.low < min(left.bar.low, right.bar.low):
+            if last_low is not None:
+                pairs.append(PivotPair(kind="lows", first_opened_at=last_low, second_opened_at=pivot.bar.opened_at,
+                                       first_known_at=right.bar.available_at))
+            last_low = pivot.bar.opened_at
+    return tuple(pairs)
 
 
 def _trade_rules(inputs: RunInputs, output: ExperimentOutput, primary: list[ZPoint],
@@ -94,10 +118,14 @@ def _trade_rules(inputs: RunInputs, output: ExperimentOutput, primary: list[ZPoi
                 short_entries[at] = (-1, {**reading, "objective_z": 0.0, "adverse_z": adverse})
             if qualifies[2] and not previous[2]:
                 trend_entries[at] = (1, {**reading, "bars_above_one": trend_streak})
-            if z >= 0 or z <= -adverse:
-                long_exits[at] = reading
-            if z <= 0 or z >= adverse:
-                short_exits[at] = reading
+            if z >= 0:
+                long_exits[at] = {**reading, "z_exit": "zero-objective", "trigger_z": 0.0}
+            elif z <= -adverse:
+                long_exits[at] = {**reading, "z_exit": "adverse-boundary", "trigger_z": -adverse}
+            if z <= 0:
+                short_exits[at] = {**reading, "z_exit": "zero-objective", "trigger_z": 0.0}
+            elif z >= adverse:
+                short_exits[at] = {**reading, "z_exit": "adverse-boundary", "trigger_z": adverse}
             if z <= 1:
                 trend_exits[at] = reading
         previous = qualifies
@@ -136,7 +164,8 @@ def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput
                               divergence_relationships=["higher price high / lower Z high", "lower price low / higher Z low"])
     primary = rolling_scores(inputs.stream("4h").bars, settings, cancelled)
     hourly = rolling_scores(inputs.stream("1h").bars, settings, cancelled)
-    guides = divergence_guides(inputs, primary)
+    pivot_inputs = inputs if inputs.pivot_pairs else inputs.model_copy(update={"pivot_pairs": _pivot_pairs(primary, cancelled)})
+    guides = divergence_guides(pivot_inputs, primary)
     guide_times = {anchor["time"] for guide in guides for anchor in guide["price"]}
     visible = [point for point in primary if inputs.includes(point.bar) or point.bar.opened_at in guide_times]
     _trade_rules(inputs, output, primary, hourly, settings, cancelled)
@@ -153,7 +182,7 @@ def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput
                  "palette": {"background": "#1a223d", "up": "#52e735", "down": "#db3450"},
                  "trade_variants": ["z-reversion-long", "z-reversion-short", "z-trend"],
                  "oscillator": oscillator(visible, settings.extreme), "guides": guides}
-        output["custom_chart"] = chart_spec(output, layout="oscillator", frames=[PANE, FORMULA, TABLE],
+        output["custom_chart"] = chart_spec(output, layout="oscillator", frames=[PANE, FORMULA, TABLE, DIVERGENCE],
                                             series={"4h": candles(point.bar for point in visible)}, panels=[panel])
         output["result_kinds"].append("chart")
     return output
