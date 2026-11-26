@@ -639,6 +639,40 @@ def test_evidence_pagination_is_complete_and_batch_isolated(tmp_path):
     assert not store.evidence("other","one","signals")["rows"]
 
 
+def test_logs_are_stored_once_and_page_out_of_the_saved_result(tmp_path):
+    store = ExperimentStore(tmp_path)
+    batch,_ = store.create(request().model_dump(mode="json"), [{"id":"one","availability":"ready"}])
+    for symbol in ("AAA","BBB"):
+        store.save_result(batch,"one",symbol,{
+            "signals":[{"symbol":symbol,"date":"2024-01-01"}],
+            "logs":[{"symbol":symbol,"date":"2024-01-01","status":f"l{i}"} for i in range(3)]})
+    with store.connect() as con:
+        assert con.execute("SELECT count(*) FROM evidence WHERE batch=? AND kind='logs'", (batch,)).fetchone()[0] == 0
+    assert len(store.evidence(batch,"one","logs",limit=100)["rows"]) == 6
+    seen, after = [], 0
+    while True:
+        page = store.evidence(batch,"one","logs",after=after,limit=2)
+        seen.extend(row["status"] for row in page["rows"])
+        if page["next"] is None:
+            break
+        after = page["next"]
+    assert seen == ["l0","l1","l2","l0","l1","l2"]
+
+
+def test_prune_keeps_the_newest_batches(tmp_path):
+    store = ExperimentStore(tmp_path)
+    ids = []
+    for index in range(3):
+        batch,_ = store.create(request(idempotency_key=f"keep-{index}").model_dump(mode="json"),
+                               [{"id":"one","availability":"ready"}])
+        store.finish(batch,"completed")
+        ids.append(batch)
+        time.sleep(0.01)
+    assert store.prune(2)["batches"] == 1
+    assert [row["id"] for row in store.listing()] == [ids[2], ids[1]]
+    assert store.runs(ids[2], summaries=False)
+
+
 def test_cancelled_batch_preserves_completed_and_blocked_records(tmp_path):
     store = ExperimentStore(tmp_path)
     def loader(*_):

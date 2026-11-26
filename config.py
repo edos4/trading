@@ -40,6 +40,8 @@ class Settings(BaseSettings):
     backtest_dataset_dir: str = "data/barcache"
     # Independent experiment runs; never writes live Paper books or bar history.
     experiments_store_dir: Path = Path("logs/experiments")
+    # Finished batches kept on disk; older ones are pruned after each run.
+    experiments_retain_batches: int = Field(5, ge=1)
     # URL evidence preparation stays outside the application's Python env.
     experiments_media_python: str = ".venv-experiments/bin/python"
     experiments_generation_provider: Literal["deepseek", "anthropic"] = "deepseek"

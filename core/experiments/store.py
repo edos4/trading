@@ -28,6 +28,13 @@ from core.independent_experiments.contracts import FrozenStream, Interval
 
 TERMINAL = {"completed", "completed-with-blockers", "failed", "cancelled", "interrupted", "blocked"}
 LEASE_SECONDS = 180
+# Logs live once inside the packed result and are extracted on demand. Their
+# paging cursors sit far above real evidence sequence numbers.
+EVIDENCE_KINDS = ("signals", "trades", "positions", "outcomes")
+LOG_CURSOR_BASE = 1_000_000_000_000_000
+LOG_SYMBOL_SPAN = 10_000_000
+PRUNE_CHUNK = 50_000
+PRUNE_PAGE = 500
 
 
 class Conflict(ValueError):
@@ -508,10 +515,95 @@ class ExperimentStore:
             return [{**dict(r), "request": unpacked(r["request"]),
                      "progress": unpacked(r["progress"])} for r in rows]
 
-    def runs(self, batch_id: str) -> list[dict]:
+    def runs(self, batch_id: str, *, summaries: bool = True) -> list[dict]:
         with self.connect() as con:
-            rows = con.execute("SELECT * FROM runs WHERE batch=? ORDER BY source", (batch_id,)).fetchall()
-            return [{**dict(row), "summary": unpacked(row["summary"])} for row in rows]
+            if summaries:
+                rows = con.execute("SELECT * FROM runs WHERE batch=? ORDER BY source", (batch_id,)).fetchall()
+                return [{**dict(row), "summary": unpacked(row["summary"])} for row in rows]
+            rows = con.execute("SELECT source,state,progress,error FROM runs WHERE batch=? ORDER BY source",
+                               (batch_id,)).fetchall()
+            return [dict(row) for row in rows]
+
+    @staticmethod
+    def _pages(con: sqlite3.Connection, sql: str, params: tuple, delete: str) -> int:
+        """Delete in short transactions so a lease heartbeat is never starved."""
+        total = 0
+        while True:
+            rows = con.execute(sql, (*params, PRUNE_PAGE)).fetchall()
+            if not rows:
+                return total
+            keys = [row[0] for row in rows]
+            marks = ",".join("?" for _ in keys)
+            total += max(con.execute(delete.format(marks=marks), (*params, *keys)).rowcount, 0)
+            con.commit()
+
+    def prune(self, keep: int, *, protect: str | None = None) -> dict:
+        """Delete every batch older than the newest ``keep``; ``protect`` is never removed."""
+        with self.connect() as con:
+            ordered = [row["id"] for row in con.execute("SELECT id FROM batches ORDER BY created DESC")]
+            retained = set(ordered[:max(1, keep)])
+            if protect:
+                retained.add(protect)
+            dropped = [batch for batch in ordered if batch not in retained]
+            if not dropped:
+                return {"batches": 0, "rows": 0, "freelist_bytes": 0}
+            page_size = con.execute("PRAGMA page_size").fetchone()[0]
+            rows = 0
+            for batch in dropped:
+                for source, kind in con.execute(
+                        "SELECT source,kind FROM evidence WHERE batch=? GROUP BY source,kind",
+                        (batch,)).fetchall():
+                    lower = -1
+                    while True:
+                        bound = con.execute(
+                            "SELECT seq FROM evidence WHERE batch=? AND source=? AND kind=? AND seq>? "
+                            "ORDER BY seq LIMIT 1 OFFSET ?",
+                            (batch, source, kind, lower, PRUNE_CHUNK - 1)).fetchone()
+                        if bound is None:
+                            rows += max(con.execute(
+                                "DELETE FROM evidence WHERE batch=? AND source=? AND kind=? AND seq>?",
+                                (batch, source, kind, lower)).rowcount, 0)
+                            con.commit()
+                            break
+                        rows += max(con.execute(
+                            "DELETE FROM evidence WHERE batch=? AND source=? AND kind=? AND seq>? AND seq<=?",
+                            (batch, source, kind, lower, bound[0])).rowcount, 0)
+                        lower = bound[0]
+                        con.commit()
+                for source, kind in con.execute(
+                        "SELECT source,kind FROM evidence_dates WHERE batch=? GROUP BY source,kind",
+                        (batch,)).fetchall():
+                    lower = ("", -1)
+                    while True:
+                        bound = con.execute(
+                            "SELECT day,seq FROM evidence_dates WHERE batch=? AND source=? AND kind=? "
+                            "AND (day,seq)>(?,?) ORDER BY day,seq LIMIT 1 OFFSET ?",
+                            (batch, source, kind, lower[0], lower[1], PRUNE_CHUNK - 1)).fetchone()
+                        if bound is None:
+                            rows += max(con.execute(
+                                "DELETE FROM evidence_dates WHERE batch=? AND source=? AND kind=? AND (day,seq)>(?,?)",
+                                (batch, source, kind, lower[0], lower[1])).rowcount, 0)
+                            con.commit()
+                            break
+                        rows += max(con.execute(
+                            "DELETE FROM evidence_dates WHERE batch=? AND source=? AND kind=? "
+                            "AND (day,seq)>(?,?) AND (day,seq)<=(?,?)",
+                            (batch, source, kind, lower[0], lower[1], bound[0], bound[1])).rowcount, 0)
+                        lower = (bound[0], bound[1])
+                        con.commit()
+                for table in ("results", "datasets", "experiment_streams", "quarantine"):
+                    rows += self._pages(con, f"SELECT symbol FROM {table} WHERE batch=? ORDER BY symbol LIMIT ?",
+                                        (batch,), f"DELETE FROM {table} WHERE batch=? AND symbol IN ({{marks}})")
+                rows += max(con.execute("DELETE FROM runs WHERE batch=?", (batch,)).rowcount, 0)
+                rows += max(con.execute("DELETE FROM experiment_revision_runs WHERE batch_id=?",
+                                        (batch,)).rowcount, 0)
+                rows += max(con.execute(
+                    "DELETE FROM experiment_comparisons WHERE baseline_batch=? OR candidate_batch=?",
+                    (batch, batch)).rowcount, 0)
+                rows += max(con.execute("DELETE FROM batches WHERE id=?", (batch,)).rowcount, 0)
+                con.commit()
+            free = con.execute("PRAGMA freelist_count").fetchone()[0]
+            return {"batches": len(dropped), "rows": rows, "freelist_bytes": free * page_size}
 
     def heartbeat(self, batch_id: str, stage: str, progress: dict) -> bool:
         with self.connect() as con:
@@ -664,23 +756,68 @@ class ExperimentStore:
                 if owns_lease is None:
                     raise Conflict("Batch stopped before the result could be saved")
             con.execute("INSERT INTO results VALUES(?,?,?,?)", (batch_id, source, symbol, packed(result)))
+            # One statement per page instead of two per row: evidence rows keep
+            # the caller's order without a round trip for every insert.
+            seq = con.execute("SELECT COALESCE(MAX(seq),0) FROM evidence").fetchone()[0]
+            rows, dates = [], []
             for prefix, sample in (("", result), ("holdout-", result.get("holdout", {}))):
-                for kind in ("signals", "trades", "positions", "outcomes", "logs"):
-                    rows = sample.get(kind, [])
-                    kind = prefix + kind
-                    for row in rows:
-                        cursor = con.execute("INSERT INTO evidence(batch,source,kind,symbol,payload) VALUES(?,?,?,?,?)",
-                                             (batch_id, source, kind, symbol, packed(row)))
+                for kind in EVIDENCE_KINDS:
+                    for row in sample.get(kind, []):
+                        seq += 1
+                        rows.append((seq, batch_id, source, prefix + kind, symbol, packed(row)))
                         day = row.get("exit_date") or row.get("mark_date") or row.get("date") or ""
                         stamp = row.get("exit_time") or row.get("mark_time") or row.get("timestamp")
                         if stamp is not None:
                             day = f"{day}T{stamp + 10_000_000_000:012d}"
-                        con.execute("INSERT INTO evidence_dates VALUES(?,?,?,?,?)",
-                                    (batch_id, source, kind, day, cursor.lastrowid))
+                        dates.append((batch_id, source, prefix + kind, day, seq))
+            if rows:
+                con.executemany(
+                    "INSERT INTO evidence(seq,batch,source,kind,symbol,payload) VALUES(?,?,?,?,?,?)", rows)
+                con.executemany("INSERT INTO evidence_dates VALUES(?,?,?,?,?)", dates)
+
+    @staticmethod
+    def _lazy_logs(con: sqlite3.Connection, batch_id: str, source: str, kind: str, *,
+                   after: int, limit: int, symbol: str | None) -> dict:
+        """Page log records out of the packed results saved for each symbol."""
+        holdout = kind.startswith("holdout-")
+        query, args = "SELECT symbol FROM results WHERE batch=? AND source=?", [batch_id, source]
+        if symbol:
+            query += " AND symbol=?"
+            args.append(symbol)
+        symbols = [row["symbol"] for row in con.execute(query + " ORDER BY symbol", args)]
+        index, skip = 0, 0
+        if after >= LOG_CURSOR_BASE:
+            index, skip = divmod(after - LOG_CURSOR_BASE, LOG_SYMBOL_SPAN)
+            skip += 1
+            if skip >= LOG_SYMBOL_SPAN:
+                index, skip = index + 1, 0
+        rows, last_cursor = [], None
+        for position in range(index, len(symbols)):
+            payload = con.execute(
+                "SELECT payload FROM results WHERE batch=? AND source=? AND symbol=?",
+                (batch_id, source, symbols[position])).fetchone()
+            if payload is None:
+                continue
+            sample = unpacked(payload["payload"])
+            if holdout:
+                sample = sample.get("holdout") or {}
+            logs = sample.get("logs") or []
+            first = skip if position == index else 0
+            for offset, row in enumerate(logs[first:], start=first):
+                if len(rows) == limit:
+                    return {"rows": rows, "next": last_cursor, "total": None}
+                rows.append(row)
+                last_cursor = LOG_CURSOR_BASE + position * LOG_SYMBOL_SPAN + offset
+        return {"rows": rows, "next": None, "total": None}
 
     def evidence(self, batch_id: str, source: str, kind: str, *, after: int = 0,
                  limit: int = 100, symbol: str | None = None, chronological: bool = False) -> dict:
         with self.connect() as con:
+            if kind.removeprefix("holdout-") == "logs":
+                stored = con.execute("SELECT 1 FROM evidence WHERE batch=? AND source=? AND kind=? LIMIT 1",
+                                     (batch_id, source, kind)).fetchone()
+                if stored is None:
+                    return self._lazy_logs(con, batch_id, source, kind, after=after, limit=limit, symbol=symbol)
             clause, params = "batch=? AND source=? AND kind=? AND seq>?", [batch_id, source, kind, after]
             if symbol:
                 clause += " AND symbol=?"

@@ -5,6 +5,7 @@ import hashlib
 import multiprocessing
 import os
 import threading
+import time
 from concurrent.futures import FIRST_COMPLETED, ProcessPoolExecutor, wait
 from concurrent.futures.process import BrokenProcessPool
 from difflib import unified_diff
@@ -13,28 +14,28 @@ from urllib.parse import quote
 
 import numpy as np
 from collections import defaultdict
-from contextlib import closing
 from pathlib import Path
 from datetime import date, timedelta
 
 from core.experiments.adapters import V5_RESEARCH
 from core.experiments.catalog import catalog, source_by_id, sources
 from core.experiments.contracts import BatchRequest, ExperimentWorkspace, RevisionReference
-from core.experiments.history import evaluable_session, frame, is_session, normalize_bars, raw_symbol, resolve_universe
-from core.experiments.mixed_scan import mixed_jobs
-from core.experiments.replay import Cancelled, DailyTape, replay
+from core.experiments.history import evaluable_session, is_session, raw_symbol, resolve_universe
+from core.experiments.replay import Cancelled
 from core.experiments.revision_replay import format_contract
-from core.experiments.scan_worker import prepare_history, scan_symbol
+from core.experiments.scan_worker import load_native_streams, native_requirements, prepare_history, scan_symbol
 from core.experiments.seeds import workspace_seed
 from core.experiments.store import Conflict, ExperimentStore
 from core.experiments.strategy_validation import parse_rules, revision_scope, validate_strategy, validation_tape
 from core.independent_experiments.history import load_streams
-from core.independent_experiments.invocation import invoke
 from core.market import get_market, last_closed_session_date
 from utils.logger import log
 
 
 SYSTEM_THREADS = 5
+# Rewriting every folder summary for every symbol made the single coordinator
+# the throughput ceiling; the UI only needs a cadence.
+SUMMARY_EVERY = 10
 
 
 def _available_threads() -> int:
@@ -55,6 +56,7 @@ class ExperimentService:
         self.total_threads = _available_threads() if total_threads is None else total_threads
         self.stream_loader = stream_loader or load_streams
         self._threads: dict[str, threading.Thread] = {}
+        self._processes: dict[str, multiprocessing.process.BaseProcess] = {}
         self._lock = threading.Lock()
         self._imports = None
         self._coding = None
@@ -282,15 +284,36 @@ class ExperimentService:
             self._launch(batch_id, background=background)
         return self.snapshot(batch_id)
 
+    def _isolated(self) -> bool:
+        """Only the production loaders are safe to reconstruct in a worker process."""
+        return (self.enumerate_symbols is resolve_universe and self.loader is raw_symbol
+                and self.stream_loader is load_streams)
+
     def _launch(self, batch_id: str, *, background: bool) -> None:
-        if background:
-            thread = threading.Thread(target=self.execute, args=(batch_id,),
-                                      name=f"experiments-{batch_id[:8]}", daemon=True)
-            with self._lock:
-                self._threads[batch_id] = thread
-            thread.start()
-        else:
+        if not background:
             self.execute(batch_id)
+            return
+        if self._isolated():
+            process = multiprocessing.get_context("spawn").Process(
+                target=_execute_batch,
+                args=(str(self.store.root), batch_id, self.workers, self.total_threads),
+                name=f"experiments-{batch_id[:8]}")
+            process.start()
+            with self._lock:
+                self._processes[batch_id] = process
+            threading.Thread(target=self._reap, args=(batch_id, process), daemon=True,
+                             name=f"experiments-reap-{batch_id[:8]}").start()
+            return
+        thread = threading.Thread(target=self.execute, args=(batch_id,),
+                                  name=f"experiments-{batch_id[:8]}", daemon=True)
+        with self._lock:
+            self._threads[batch_id] = thread
+        thread.start()
+
+    def _reap(self, batch_id: str, process) -> None:
+        process.join()
+        with self._lock:
+            self._processes.pop(batch_id, None)
 
     def snapshot(self, batch_id: str) -> dict:
         batch = self.store.batch(batch_id, manifest=True)
@@ -302,6 +325,38 @@ class ExperimentService:
             counts[run["state"]] += 1
         batch["counts"] = dict(counts)
         return batch
+
+    def status(self, batch_id: str) -> dict:
+        """Polling payload: lifecycle and counters without manifests or summaries."""
+        batch = self.store.batch(batch_id)
+        runs = self.store.runs(batch_id, summaries=False)
+        counts = defaultdict(int)
+        for run in runs:
+            counts[run["state"]] += 1
+        progress = {key: value for key, value in batch["progress"].items()
+                    if key not in {"symbols", "stream_digests"}}
+        return {"id": batch["id"], "state": batch["state"], "error": batch["error"],
+                "created": batch["created"], "updated": batch["updated"],
+                "progress": progress, "runs": runs, "counts": dict(counts)}
+
+    def _native_streams(self, batch_id: str, symbol: str, rows: list[dict], request: BatchRequest,
+                        requirements: tuple[str, ...], progress: dict) -> list[dict] | None:
+        """Freeze the intraday streams this symbol uses and report their digests."""
+        if not requirements:
+            return None
+        warmup = request.start_date - timedelta(days=min(370, request.start_date.toordinal() - 1))
+        streams = load_native_streams(symbol, request.market, requirements, rows=rows, start=warmup,
+                                      end=request.end_date, now=int(time.time()), loader=self.stream_loader)
+        digests = {}
+        try:
+            for stream in streams:
+                digests[stream.interval] = self.store.save_stream(batch_id, symbol, stream)
+        except Conflict:
+            if self.store.cancelled(batch_id):
+                raise Cancelled() from None
+            raise
+        progress.setdefault("stream_digests", {})[symbol] = digests
+        return [stream.model_dump(mode="json") for stream in streams]
 
     def detail(self, batch_id: str, source_id: str) -> dict:
         batch = self.store.batch(batch_id, manifest=True)
@@ -319,6 +374,7 @@ class ExperimentService:
         # interval; heartbeat the lease independently of that work.
         progress = {"stage": "loading", "completed_symbols": 0, "total_symbols": None,
                     "tape_version": 2, "quarantined_rows": 0, "data_errors": [], "engine_sha256": _engine_hash(),
+                    "stream_digests": {},
                     "universe_membership": "current snapshot; historical membership/delistings unverified",
                     "corporate_actions": "provider adjustments unverified",
                     "price_basis": "provider OHLC for signals and fills; adjustment status unknown",
@@ -329,7 +385,10 @@ class ExperimentService:
             while not stop.wait(15):
                 try:
                     stage = "loading" if progress["stage"] == "loading" else "processing"
-                    if not self.store.heartbeat(batch_id, stage, dict(progress)):
+                    snapshot = {**progress,
+                                "stream_digests": dict(progress.get("stream_digests") or {}),
+                                "data_errors": list(progress.get("data_errors") or [])}
+                    if not self.store.heartbeat(batch_id, stage, snapshot):
                         return
                 except Exception:
                     log.exception("Experiments | heartbeat failed")
@@ -390,10 +449,10 @@ class ExperimentService:
             # One symbol stays on this thread. Two or more share a process pool;
             # results are still merged in symbol order.
             progress["scan_workers"] = min(self.workers, len(symbols)) if not frozen else 1
-            native = any(source.get("native") for source in active)
-            if native:
-                self._scan_mixed(batch_id, request, active, symbols, summaries, failures, dataset_hash, progress, frozen)
-            elif frozen:
+            custom = sum(1 for source in active if source.get("native"))
+            progress.update(scan_mode="single-process" if progress["scan_workers"] == 1 else "process-pool",
+                            custom_workers=custom, ordinary_workers=len(active) - custom)
+            if frozen:
                 self._scan_frozen(batch_id, request, active, summaries, failures, dataset_hash, progress, frozen)
             elif progress["scan_workers"] > 1:
                 self._scan_parallel(batch_id, request, active, symbols, summaries, failures, dataset_hash, progress)
@@ -425,6 +484,17 @@ class ExperimentService:
                 self.store.update_run(batch_id, source_id, state, len(symbols), summary, error)
             states = {r["state"] for r in self.store.runs(batch_id)}
             status = "failed" if "failed" in states else "completed-with-blockers" if "blocked" in states else "completed"
+            progress.update(stage="pruning")
+            self.store.heartbeat(batch_id, "processing", progress)
+            try:
+                from config import settings
+
+                pruned = self.store.prune(settings.experiments_retain_batches, protect=batch_id)
+                if pruned["batches"]:
+                    log.info(f"Experiments | pruned {pruned['batches']} old batches "
+                             f"({pruned['rows']:,} rows, {pruned['freelist_bytes']/1e9:.1f} GB freed)")
+            except Exception:
+                log.exception("Experiments | retention prune failed")
             progress.update(stage="finished", dataset_sha256=dataset_hash.hexdigest())
             if not self.store.heartbeat(batch_id, "processing", progress):
                 raise Cancelled()
@@ -442,132 +512,70 @@ class ExperimentService:
             with self._lock:
                 self._threads.pop(batch_id, None)
 
-    def _scan_mixed(self, batch_id: str, request: BatchRequest, active: list[dict], symbols: list[str],
-                    summaries: dict, failures: set[str], dataset_hash, progress: dict, frozen: dict | None) -> None:
-        custom_workers = sum("native" in source for source in active)
-        ordinary_workers = (_ordinary_worker_budget(self.total_threads, custom_workers)
-                            if custom_workers < len(active) else 0)
-        progress.update(scan_mode="mixed-threaded", scan_workers=custom_workers + ordinary_workers,
-                        custom_workers=custom_workers, ordinary_workers=ordinary_workers)
-        jobs = mixed_jobs(self.store, batch_id, request, active, symbols, loader=self.loader,
-                          stream_loader=self.stream_loader, progress=progress, frozen=frozen,
-                          dataset_hash=dataset_hash, stopped=threading.Event(), ordinary_workers=ordinary_workers,
-                          failures=failures, native_runner=invoke, data_error=_data_error)
-        with closing(jobs):
-            for item in jobs:
-                index = item.index + 1
-                progress.update(stage="processing", current_symbol=item.symbol)
-                for source in active:
-                    identity = source["id"]
-                    if identity in failures:
-                        continue
-                    if self.store.cancelled(batch_id):
-                        raise Cancelled()
-                    record = item.records.get(identity, {})
-                    summary = summaries[identity]
-                    state, error = "processing", record.get("error")
-                    if result := record.get("result"):
-                        try:
-                            self.store.save_result(batch_id, identity, item.symbol, result, fenced=True)
-                        except Conflict:
-                            if self.store.cancelled(batch_id):
-                                raise Cancelled() from None
-                            raise
-                        _merge(summary, result)
-                    if record.get("skip"):
-                        summary["coverage"]["outside_source_universe"] += 1
-                    if item.history_error and ("native" not in source or source["native"]["requirements"] == ["1d"]):
-                        summary["coverage"]["history_failed"] += 1
-                    if error:
-                        failures.add(identity)
-                        state = "failed"
-                    self.store.update_run(batch_id, identity, state, index, _present(summary, request), error)
-                progress.update(completed_symbols=index, dataset_sha256=dataset_hash.hexdigest())
-                if not self.store.heartbeat(batch_id, "processing", dict(progress)):
-                    raise Cancelled()
-
     def _scan_sequential(self, batch_id: str, request: BatchRequest, active: list[dict], symbols: list[str],
                          summaries: dict, failures: set[str], dataset_hash, progress: dict) -> None:
-        effective_session = date.fromisoformat(progress["effective_last_session"])
         closed_through = date.fromisoformat(progress["history_closed_through"])
+        requirements = native_requirements(active)
         for index, symbol in enumerate(symbols):
             if self.store.cancelled(batch_id):
                 raise Cancelled()
             progress.update(stage="loading", current_symbol=symbol)
-            self.store.heartbeat(batch_id, "loading", dict(progress))
-            try:
-                raw = self.loader(symbol, request.market, request.end_date)
-                issues = []
-                try:
-                    rows = normalize_bars(raw, request.market, request.end_date,
-                                          closed_through=closed_through, issues=issues)
-                finally:
-                    if issues:
-                        self.store.save_quarantine(batch_id, symbol, issues)
-                        progress["quarantined_rows"] += len(issues)
-                if self.store.cancelled(batch_id):
-                    raise Cancelled()
-                digest = self.store.dataset(batch_id, symbol, rows)
-                dataset_hash.update(f"{symbol}:{digest}\n".encode())
-                df = frame(rows)
-                tape = DailyTape.prepare(df, request.market)
-            except Cancelled:
-                raise
-            except Exception as exc:
-                log.warning(f"Experiments | history failed for {symbol}: {type(exc).__name__}")
-                progress["data_errors"].append({"symbol": symbol, "reason": _data_error(exc)})
-                progress["completed_symbols"] = index + 1
-                for source in active:
-                    summary = summaries[source["id"]]
-                    summary["coverage"]["history_failed"] += 1
-                    self.store.update_run(batch_id, source["id"], "processing", index + 1,
-                                          _present(summary, request))
-                self.store.heartbeat(batch_id, "loading", dict(progress))
-                continue
-            progress["stage"] = "processing"
-            for source in active:
-                source_id = source["id"]
-                if source_id in failures:
-                    continue
-                summary = summaries[source_id]
-                try:
-                    if self.store.cancelled(batch_id):
-                        raise Cancelled()
-                    only = source.get("symbols")
-                    if only and symbol not in only:
-                        summary["coverage"]["outside_source_universe"] += 1
-                    else:
-                        result = replay(source["number"], symbol, df, request, tape=tape,
-                                        specification=source.get("rule_spec"), revision=source.get("revision"),
-                                        effective_session=effective_session,
-                                        cancel=lambda: self.store.cancelled(batch_id))
-                        self.store.save_result(batch_id, source_id, symbol, result)
-                        _merge(summary, result)
-                    self.store.update_run(batch_id, source_id, "processing", index + 1, _present(summary, request))
-                except Cancelled:
-                    raise
-                except Exception:
-                    log.exception(f"Experiments | adapter failed: {source_id}")
-                    failures.add(source_id)
-                    self.store.update_run(batch_id, source_id, "failed", index + 1,
-                                          _present(summary, request), "Adapter failed; see server logs")
-            progress.update(completed_symbols=index + 1, dataset_sha256=dataset_hash.hexdigest())
-            if not self.store.heartbeat(batch_id, "processing", dict(progress)):
+            prepared = prepare_history(self.loader, symbol, request.market, request.end_date,
+                                       closed_through=closed_through)
+            if prepared["error"] is None and self.store.cancelled(batch_id):
                 raise Cancelled()
+            if prepared["error"] is not None:
+                outcome = {"issues": prepared["issues"], "error": prepared["error"],
+                           "cancelled": False, "results": []}
+            else:
+                progress["stage"] = "processing"
+                job = {"symbol": symbol, "request": request.model_dump(mode="json"), "sources": active,
+                       "store_root": str(self.store.root), "batch_id": batch_id, "load": False,
+                       "rows": prepared["rows"], "issues": prepared["issues"],
+                       "effective_session": progress["effective_last_session"],
+                       "history_closed_through": progress["history_closed_through"]}
+                if requirements:
+                    job["streams"] = self._native_streams(batch_id, symbol, prepared["rows"], request,
+                                                          requirements, progress)
+                outcome = scan_symbol(job)
+            self._record_parallel_symbol(
+                batch_id, request, active, summaries, failures, dataset_hash, progress,
+                index=index, symbol=symbol, record={"outcome": outcome, "parent_rows": prepared["rows"]})
 
     def _scan_frozen(self, batch_id: str, request: BatchRequest, active: list[dict], summaries: dict,
                      failures: set[str], dataset_hash, progress: dict, frozen: dict) -> None:
+        from core.independent_experiments.contracts import FrozenStream
+        from core.independent_experiments.history import daily_stream
+
+        requirements = native_requirements(active)
+        previous = progress["frozen_inputs_batch_id"]
         for index, symbol in enumerate(progress["symbols"]):
             if self.store.cancelled(batch_id):
                 raise Cancelled()
             progress["current_symbol"] = symbol
-            rows, issues = self.store.frozen_symbol(progress["frozen_inputs_batch_id"], symbol, frozen["digests"].get(symbol))
+            rows, issues = self.store.frozen_symbol(previous, symbol, frozen["digests"].get(symbol))
             if rows is None:
                 outcome = {"issues": issues, "frozen_history_error": frozen["errors"][symbol]}
             else:
-                outcome = scan_symbol({"symbol": symbol, "request": request.model_dump(mode="json"), "sources": active,
-                                       "store_root": str(self.store.root), "batch_id": batch_id, "rows": rows,
-                                       "effective_session": progress["effective_last_session"], "issues": issues})
+                job = {"symbol": symbol, "request": request.model_dump(mode="json"), "sources": active,
+                       "store_root": str(self.store.root), "batch_id": batch_id, "rows": rows,
+                       "effective_session": progress["effective_last_session"], "issues": issues}
+                if requirements:
+                    saved = frozen["progress"].get("stream_digests", {}).get(symbol, {})
+                    streams = []
+                    for interval in requirements:
+                        if interval in saved:
+                            streams.append(self.store.frozen_stream(previous, symbol, interval,
+                                                                   expected_digest=saved[interval]))
+                        elif interval == "1d":
+                            streams.append(daily_stream(rows or [], request.market))
+                        else:
+                            streams.append(FrozenStream(interval=interval,
+                                                        reason=f"No frozen {interval} history for {symbol}"))
+                    progress.setdefault("stream_digests", {})[symbol] = {
+                        stream.interval: stream.digest for stream in streams}
+                    job["streams"] = [stream.model_dump(mode="json") for stream in streams]
+                outcome = scan_symbol(job)
             self._record_parallel_symbol(batch_id, request, active, summaries, failures, dataset_hash, progress,
                                          index=index, symbol=symbol, record={"outcome": outcome, "parent_rows": rows})
 
@@ -576,10 +584,13 @@ class ExperimentService:
         """Replay symbols on a process pool and merge them in list order."""
         pool_size = min(self.workers, len(symbols))
         worker_load = self.loader is raw_symbol
+        requirements = native_requirements(active)
+        parent_load = not worker_load or bool(requirements)
         closed_through = date.fromisoformat(progress["history_closed_through"])
         log.info(f"Experiments | scanning {len(symbols)} symbols on {pool_size} workers")
         compact = [{"id": source["id"], "number": source["number"], "symbols": source.get("symbols"),
-                    "rule_spec": source.get("rule_spec"), "revision": source.get("revision")}
+                    "rule_spec": source.get("rule_spec"), "revision": source.get("revision"),
+                    "native": source.get("native")}
                    for source in active]
         request_payload = request.model_dump(mode="json")
         ready: dict[int, dict] = {}
@@ -611,7 +622,7 @@ class ExperimentService:
                            "store_root": str(self.store.root), "batch_id": batch_id, "load": worker_load,
                            "effective_session": progress["effective_last_session"],
                            "history_closed_through": progress["history_closed_through"]}
-                    if worker_load:
+                    if not parent_load:
                         submit(job, {"index": index, "symbol": symbol})
                         continue
                     prepared = prepare_history(self.loader, symbol, request.market, request.end_date, closed_through=closed_through)
@@ -627,6 +638,9 @@ class ExperimentService:
                     job["load"] = False
                     job["rows"] = prepared["rows"]
                     job["issues"] = prepared["issues"]
+                    if requirements:
+                        job["streams"] = self._native_streams(batch_id, symbol, prepared["rows"], request,
+                                                              requirements, progress)
                     submit(job, {"index": index, "symbol": symbol, "parent_rows": prepared["rows"]})
                 progress["current_symbol"] = symbols[next_commit]
                 progress["inflight"] = len(inflight)
@@ -693,6 +707,8 @@ class ExperimentService:
             progress["completed_symbols"] = index + 1
             for source in active:
                 summary = summaries[source["id"]]
+                if "native" in source and source["native"]["requirements"] != ["1d"]:
+                    continue  # intraday folders read their own streams, not this daily frame
                 summary["coverage"]["history_failed"] += 1
                 self.store.update_run(batch_id, source["id"], "processing", index + 1, _present(summary, request))
             self.store.heartbeat(batch_id, "loading", dict(progress))
@@ -705,6 +721,8 @@ class ExperimentService:
         digest = self.store.dataset(batch_id, symbol, rows)
         dataset_hash.update(f"{symbol}:{digest}\n".encode())
         progress["stage"] = "processing"
+        total = progress.get("total_symbols") or 0
+        cadence = (bool(total) and index + 1 >= total) or (index + 1) % SUMMARY_EVERY == 0
         by_id = {item["id"]: item for item in results}
         for source in active:
             source_id = source["id"]
@@ -724,13 +742,19 @@ class ExperimentService:
                     log.error(f"Experiments | adapter failed: {source_id}\n{item.get('trace') or ''}")
                     failures.add(source_id)
                     self.store.update_run(batch_id, source_id, "failed", index + 1, _present(summary, request),
-                                          "Adapter failed; see server logs")
+                                          item.get("error") or "Adapter failed; see server logs")
                     continue
                 else:
                     result = item["result"]
                     self.store.save_result(batch_id, source_id, symbol, result)
                     _merge(summary, result)
-                self.store.update_run(batch_id, source_id, "processing", index + 1, _present(summary, request))
+                    if item.get("error"):
+                        failures.add(source_id)
+                        self.store.update_run(batch_id, source_id, "failed", index + 1,
+                                              _present(summary, request), item["error"])
+                        continue
+                if cadence:
+                    self.store.update_run(batch_id, source_id, "processing", index + 1, _present(summary, request))
             except Cancelled:
                 raise
             except Exception:
@@ -739,7 +763,7 @@ class ExperimentService:
                 self.store.update_run(batch_id, source_id, "failed", index + 1, _present(summary, request),
                                       "Adapter failed; see server logs")
         progress.update(completed_symbols=index + 1, dataset_sha256=dataset_hash.hexdigest())
-        if cancelled or not self.store.heartbeat(batch_id, "processing", dict(progress)):
+        if cancelled or (cadence and not self.store.heartbeat(batch_id, "processing", dict(progress))):
             self._stop_parallel(batch_id, progress)
             raise Cancelled()
 
@@ -1014,6 +1038,12 @@ def _present(summary: dict, request: BatchRequest, *, final: bool = False) -> di
 
 _service = None
 _service_lock = threading.Lock()
+
+
+def _execute_batch(root: str, batch_id: str, workers: int, total_threads: int) -> None:
+    """Run one batch in its own process so replay never shares the API server's GIL."""
+    ExperimentService(ExperimentStore(Path(root)), workers=workers,
+                      total_threads=total_threads).execute(batch_id)
 
 
 def get_service() -> ExperimentService:
