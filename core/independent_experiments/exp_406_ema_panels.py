@@ -17,7 +17,7 @@ from indicators._math import ema
 SOURCE_ID = "406-qwerty-pi-research-1HHCmscLAJ"
 REQUIREMENTS: tuple[Interval, ...] = ("1d",)
 SOURCE = {
-    "id": SOURCE_ID, "version": "406-ema-panels-v2", "code_sha256": file_digest(__file__),
+    "id": SOURCE_ID, "version": "406-ema-panels-v3", "code_sha256": file_digest(__file__),
     "video_sha256": "668bb518c9f1d1e98a075cab3fc36bcfece7cc83b3c6d2e5aef1d3c1dceb1993",
     "writeup_sha256": "723856258dcb727f6069b88a9a6a5df9cc6e0e11208efb818b8a20a0d891b8d1",
     "example_instrument": "Unspecified",
@@ -41,6 +41,7 @@ ASSUMPTIONS = (
     "All four panels use a common 501-bar seed history before accepting decisions.",
     "Independent fixed-notional long-only books. One open position per panel and symbol.",
     "The OR panel may queue a new entry on a later close after its exit fills if price is still above EMA 100.",
+    "Research comparison: require a fresh EMA10/50 up-cross and a close above EMA100, then exit on the same down-cross as the poster book.",
     "Signals known at close availability. Orders fill on a later bar open under the daily execution settings.",
 )
 PANELS = (
@@ -50,6 +51,7 @@ PANELS = (
     ("ema-20-50", (20, 50), ("#ff244e", "#ffe85d")),
 )
 WARMUP = 501
+FILTERED_PANEL = "ema-10-50-and-100"
 
 
 def _cross(fast: np.ndarray, slow: np.ndarray) -> np.ndarray:
@@ -78,6 +80,21 @@ def _panels(close: np.ndarray, averages: dict[int, np.ndarray]) -> list[Variant]
     return panels
 
 
+def _filtered_panel(close: np.ndarray, averages: dict[int, np.ndarray]) -> Variant:
+    fast, slow = averages[10], averages[50]
+    above = _cross(fast, slow)
+    under = _cross(slow, fast)
+    price_above = close > averages[100]
+
+    def readings(index):
+        return {**{f"ema{period}": float(averages[period][index]) for period in (10, 50, 100)},
+                "crossed_up": bool(above[index]), "crossed_down": bool(under[index]),
+                "operator": "AND", "price_above_100": bool(price_above[index])}
+
+    return Variant(FILTERED_PANEL, WARMUP, (above & price_above).astype(int), under,
+                   readings, kind="trades", policy={"record_exit_trigger": True})
+
+
 def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput:
     if cancelled():
         raise Cancelled()
@@ -99,7 +116,8 @@ def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput
     averages = {period: ema(close, period) for period in (8, 10, 20, 21, 50, 100)}
     request = BatchRequest(market=inputs.market, start_date=inputs.start_date, end_date=inputs.end_date,
                            idempotency_key="native-daily-policy", **inputs.execution.model_dump())
-    replay = replay_panels(inputs.symbol, daily, request, _panels(close, averages), cancel=cancelled,
+    replay = replay_panels(inputs.symbol, daily, request,
+                           [*_panels(close, averages), _filtered_panel(close, averages)], cancel=cancelled,
                            closed_through=inputs.effective_daily_end)
     output["coverage"].update(replay["coverage"])
     if not replay["coverage"]["in_range_bars"]:
@@ -141,6 +159,7 @@ def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput
                             "shape": "arrowUp" if entry else "arrowDown",
                             "position": "belowBar" if entry else "aboveBar"})
         panels.append({"id": name, "title": " / ".join(f"EMA {period}" for period in periods),
+                       "trade_variants": [name, FILTERED_PANEL] if len(periods) == 3 else [name],
                        "interval": "1d", "palette": {"background": "#080f0b", "up": "#28e65f", "down": "#ed2749"},
                        "lines": [line(f"EMA {period}", color, visible, averages[period][start:].tolist())
                                  for period, color in zip(periods, colors, strict=True)],

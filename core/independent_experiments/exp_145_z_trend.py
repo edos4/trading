@@ -17,7 +17,7 @@ from core.independent_experiments.z_math import (
 SOURCE_ID = "145-trade-empire-1NmDLGezkV"
 REQUIREMENTS: tuple[Interval, ...] = ("4h", "1h")
 SOURCE = {
-    "id": SOURCE_ID, "version": "145-z-trend-v3", "code_sha256": file_digest(__file__),
+    "id": SOURCE_ID, "version": "145-z-trend-v4", "code_sha256": file_digest(__file__),
     "video_sha256": "0491eef6da2e2495e74b58d753f0745ebf3950d7b4a5031e577ce4275f41c341",
     "writeup_sha256": "9a5b8633527c4d7a71e9904181d4ac897e0fb4591a4a04d4271d9cf7355de1ae",
     "example_instrument": "EUR/USD (4h)",
@@ -153,6 +153,18 @@ def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput
     guide_times = {anchor["time"] for guide in guides for anchor in guide["price"]}
     visible = [point for point in primary if inputs.includes(point.bar) or point.bar.opened_at in guide_times]
     _trade_rules(inputs, output, primary, hourly, settings, cancelled)
+    ready = sum(point.ready and inputs.includes(point.bar) for point in primary)
+    if not ready:
+        output["coverage"]["reason"] = (
+            inputs.stream("4h").reason or
+            f"No 4h close inside the evaluation dates with {settings.lookback} completed bars of history"
+        )
+    elif not output["signals"]:
+        output["coverage"]["reason"] = "No entry qualified on the eligible 4h closes."
+    elif all(signal["status"] == "ineligible" for signal in output["signals"]):
+        output["coverage"]["reason"] = "Only short entries qualified. This run excluded short borrowing."
+    elif not output["trades"] and not output["positions"]:
+        output["coverage"]["reason"] = "An entry signal qualified, but no order filled. See Logs for execution details."
     momentum = {point.bar.opened_at: point.momentum for point in visible if point.bar.opened_at in guide_times}
     for guide in guides:
         guide["momentum_at_pivots"] = [momentum[anchor["time"]] for anchor in guide["price"]]
