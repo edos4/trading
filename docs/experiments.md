@@ -113,11 +113,11 @@ node web/test_experiments.cjs
 Open **Experiments**, select US or PH, supply inclusive start/end session dates
 and click **Start all folders**. A batch creates a separate result record for
 each of the 449 archived writeups. Search or filter folders, then click one to
-view positions, closed trades, signals, performance, event outcomes, logs and
+view positions, closed trades, signals, performance, trigger outcomes, logs and
 **Source & plan**. Completed folders show their variant's **Net P&L** in the
 sidebar and are sorted by it, highest first; folders with multiple variants
-report their best variant and name it. Unrun, blocked and event-study folders
-keep catalog order below them. That tab plays the folder's saved video, with
+report their best variant and name it. Folders without trading metrics keep
+catalog order below them. That tab plays the folder's saved video, with
 the writeup and integration plan beside it. Click a symbol to open the same
 chart viewer used by Paper, using this batch's frozen data and saved record
 levels. The chart shows signal and fill dates, execution prices and the exit
@@ -128,6 +128,13 @@ RSI and DII can be toggled as optional chart overlays.
 Complete folder evidence is downloadable as JSON Lines once the folder
 finishes; failed/cancelled/interrupted folders export their explicitly labeled
 retained partial results.
+
+Each runnable folder uses a trade simulation. A run can finish with zero
+fills if it has no executable entries in the selected window. In US runs,
+048, 056, 110, 145 and 353 use intraday fills and the execution conventions
+listed in their folder details. In PH runs these five use their daily rules
+because the intraday history reader serves US symbols. Earlier batches display
+the results saved under their original rules.
 
 For independent fixed-notional books the sidebar also shows net P&L as a
 percentage of peak concurrent entry cost measured at session closes. This
