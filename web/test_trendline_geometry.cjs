@@ -27,9 +27,11 @@ assert.equal(nativeLine.Dt().Pa(), 'right'); // both actually share the price sc
 nativeChart.S();
 
 class Element {
-  constructor(document) { this.ownerDocument = document; this.style = {}; this.children = []; this.clientHeight = 460; }
+  constructor(document) { this.ownerDocument = document; this.style = {}; this.dataset = {}; this.children = []; this.clientHeight = 460; }
   addEventListener() {}
   appendChild(child) { this.children.push(child); child.parentElement = this; }
+  append(...children) { children.forEach(child => this.appendChild(child)); }
+  replaceChildren(...children) { this.children = []; this.append(...children); }
   get offsetTop() {
     return this.parentElement?.children.slice(0, this.parentElement.children.indexOf(this))
       .reduce((height, child) => height + child.clientHeight, 0) || 0;
@@ -80,6 +82,7 @@ function createChart(el, options) {
   const allSeries = [];
   const rangeListeners = new Map(), sizeListeners = new Set();
   const scale = {
+    options: () => nativeOptions.timeScale,
     fitContent() { publicScale.fitContent(); },
     getVisibleLogicalRange() { const r = timeline.Du(); return r && {from: r.Bs(), to: r.ui()}; },
     setVisibleLogicalRange(range) { publicScale.setVisibleLogicalRange(range); },
@@ -570,4 +573,29 @@ for (const pane of [diiPrice, diiRsi, diiCounts]) {
 }
 assert.equal(diiCounts.crosshairHandlers.size, 0);
 
-console.log('Bundled-library rail geometry, shared pane pixels, correction lines, resize/axis layout, and subscription cleanup passed');
+const touch = 1764179100;
+const fvgBars = [-900, 0, 900].map(offset => ({time: touch + offset, open: 104, high: 106, low: 96, close: 102}));
+window.TVChart.mountCustom(host, {
+  layout: 'price', session_tz: 'America/New_York', candles: {'15m': fvgBars},
+  panels: [{id: 'fvg-retests', title: 'Retest', interval: '15m', show_trade_bracket: true,
+    trade_variants: ['fvg-1h-midpoint-limit'], palette: {background: '#080808', up: '#19f4b4', down: '#ff4961'}}],
+}, {variant: 'fvg-1h-midpoint-limit', action: 'BUY', entry_bar_time: touch,
+  entry_time: touch + 900, exit_time: touch + 900, time: touch, entry_price: 102, stop_loss: 97, take_profit: 110});
+flushLayouts();
+const fvgPrice = charts.at(-1).allSeries[0];
+assert.equal(fvgPrice.markers.find(marker => marker.color === '#77c9ff').time, touch);
+const rectangles = [];
+fvgPrice.primitives[0].paneViews()[0].renderer().draw({useMediaCoordinateSpace(draw) {
+  draw({context: {save() {}, restore() {}, setLineDash() {}, strokeRect() {}, fillText() {},
+    measureText: label => ({width: label.length * 7}),
+    fillRect(left, top, width, height) { rectangles.push({left, top, width, height, color: this.fillStyle}); }}});
+}});
+assert.equal(rectangles.length, 2);
+const [risk, reward] = rectangles;
+assert.equal(risk.color, '#ff49612b');
+assert.equal(reward.color, '#19f4b42b');
+assert.ok(risk.width > 0 && risk.width === reward.width && risk.left === reward.left);
+assert.equal(reward.top + reward.height, risk.top);
+window.TVChart.unmount();
+
+console.log('Bundled-library rail geometry, fill markers, risk and target areas, and pane lifecycle checks passed');

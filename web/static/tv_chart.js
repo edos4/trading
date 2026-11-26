@@ -310,7 +310,7 @@ window.TVChart = (function createTVChart(preferences = {}) {
     return bar;
   }
 
-  function paintCustomPrice(context, chart, series, panel, selectedTime) {
+  function paintCustomPrice(context, chart, series, panel, selectedTime, tradeZones) {
     const time = chart.timeScale();
     const x = stamp => time.timeToCoordinate(stamp);
     const y = price => series.priceToCoordinate(price);
@@ -344,7 +344,7 @@ window.TVChart = (function createTVChart(preferences = {}) {
       }
     };
     context.font = "11px sans-serif";
-    for (const zone of panel.zones || []) {
+    for (const zone of [...(panel.zones || []), ...tradeZones]) {
       const left = x(zone.start), right = x(zone.end);
       if (left != null && right != null) rectangle(left-width/2, right+width/2, zone.low, zone.high,
                                                    zone.color, zone.middle, zone.label);
@@ -477,7 +477,7 @@ window.TVChart = (function createTVChart(preferences = {}) {
     grid.className = spec.layout === "poster-grid" ? "exp-custom-chart exp-custom-poster" : "exp-custom-chart";
     el.replaceChildren(grid);
     const charts = [];
-    const selectedTime = record.evidence?.["4h_time"] ?? record.time ?? record.entry_time;
+    const selectedTime = record.evidence?.["4h_time"] ?? record.time ?? record.entry_bar_time ?? record.entry_time;
     let moving = false;
     for (const panel of spec.panels) {
       const marksTrade = panel.trade_variants ? panel.trade_variants.includes(record.variant) : record.variant === panel.id;
@@ -510,9 +510,16 @@ window.TVChart = (function createTVChart(preferences = {}) {
       };
       const pane = LightweightCharts.createChart(host, options);
       const bars = spec.candles[panel.interval] || [];
+      const entryBar = record.entry_bar_time ?? record.entry_time;
+      const tradeZones = marksTrade && panel.show_trade_bracket && entryBar != null &&
+        [record.entry_price, record.stop_loss, record.take_profit].every(Number.isFinite)
+        ? [[record.stop_loss, "Stop", "#ff4961"], [record.take_profit, "Target", "#19f4b4"]].map(([level, label, color]) => ({
+            start: entryBar, end: record.exit_time ? record.time ?? record.exit_time : bars.at(-1)?.time,
+            low: Math.min(level, record.entry_price), high: Math.max(level, record.entry_price), label, color,
+          })) : [];
       const pair = panel.daily_pairs?.snapshots;
       const snapshot = pair && (record.time == null ? pair.at(-1) : pair.findLast(item => item.time <= record.time));
-      const overlays = [...(panel.zones || []), snapshot?.previous, snapshot?.developing].filter(Boolean);
+      const overlays = [...(panel.zones || []), ...tradeZones, snapshot?.previous, snapshot?.developing].filter(Boolean);
       const low = overlays.reduce((level, item) => Math.min(level, item.low), Infinity);
       const high = overlays.reduce((level, item) => Math.max(level, item.high), -Infinity);
       const price = pane.addCandlestickSeries({
@@ -545,7 +552,7 @@ window.TVChart = (function createTVChart(preferences = {}) {
         ...marker, shape: marker.shape === "triangleUp" ? "arrowUp" : marker.shape === "triangleDown" ? "arrowDown" : marker.shape,
       }));
       if (marksTrade && (record.entry_time || record.exit_time || record.status === "filled")) {
-        const entry = record.entry_time || record.timestamp;
+        const entry = entryBar ?? record.timestamp;
         const short = record.action === "SELL";
         if (entry) markers.push({time: entry, shape: "circle", position: short ? "aboveBar" : "belowBar", color: "#77c9ff"});
         if (record.exit_time) {
@@ -563,8 +570,8 @@ window.TVChart = (function createTVChart(preferences = {}) {
         }
       }
       price.setMarkers(markers.sort((a, b) => a.time - b.time));
-      if (panel.zones || panel.daily_pairs || (panel.markers || []).some(marker => marker.price != null)) {
-        attachPainter(price, ({context}) => paintCustomPrice(context, pane, price, panel, record.time));
+      if (panel.zones || tradeZones.length || panel.daily_pairs || (panel.markers || []).some(marker => marker.price != null)) {
+        attachPainter(price, ({context}) => paintCustomPrice(context, pane, price, panel, record.time, tradeZones));
       }
       pane.timeScale().fitContent();
       charts.push({pane, series: price, interval: panel.interval,

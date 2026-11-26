@@ -666,6 +666,39 @@ def test_native_indicator_keeps_chart_without_signals_and_exports_frozen_result(
     assert result["performance"] == saved["performance"] and result["input_digests"] == saved["input_digests"]
 
 
+def test_048_resting_limit_chart_and_shared_cash_keep_the_touch_bar(app_client):
+    from core.independent_experiments.exp_048_fvg_retest import SOURCE_ID
+    from core.test_independent_experiments import _change_bar, fixture_inputs
+
+    client, _, service = app_client
+    inputs = fixture_inputs("048")
+    first_return, touch = inputs.stream("15m").bars[12:14]
+    inputs = _change_bar(inputs, "15m", first_return.opened_at, low=104.5)
+    inputs = _change_bar(inputs, "15m", touch.opened_at, low=96, close=98, high=111)
+    service.loader = lambda *_: []
+    service.stream_loader = lambda _, __, intervals, **kwargs: tuple(inputs.stream(i) for i in intervals)
+    request = BatchRequest(start_date=inputs.start_date, end_date=inputs.end_date,
+                           source_ids=[SOURCE_ID], idempotency_key="midpoint-limit-chart", participation=0.1)
+    batch = service.submit(request, background=False)
+    root = f"/api/experiments/runs/{batch['id']}/folders/{SOURCE_ID}"
+    trade, = client.get(root + "/records?kind=trades").json()["rows"]
+    assert trade["variant"] == "fvg-1h-midpoint-limit" and trade["exit_reason"] == "setup-stop"
+    assert trade["entry_time"] == trade["exit_time"] == touch.closed_at
+    response = client.get(root + "/chart", params={"symbol": inputs.symbol, "record": trade["cursor"]})
+    assert response.status_code == 200, response.text
+    chart = response.json()
+    assert chart["record"]["entry_bar_time"] == touch.opened_at
+    retests = next(panel for panel in chart["custom_chart"]["panels"] if panel["id"] == "fvg-retests")
+    assert set(retests["trade_variants"]) == {"fvg-1h", "fvg-1h-midpoint-limit"}
+    assert retests["show_trade_bracket"]
+    accounts = client.get(root + "/cash-portfolios")
+    assert accounts.status_code == 200, accounts.text
+    variants = accounts.json()["variants"]
+    assert variants["fvg-1h"]["closed"] == 0
+    limit = variants[trade["variant"]]
+    assert limit["closed"] == 1 and limit["realized_pnl"] == pytest.approx(trade["pnl"])
+
+
 def test_353_pullback_chart_keeps_the_research_signal_and_fill_timestamps(app_client):
     from core.independent_experiments.exp_353_ema_pullback import SOURCE_ID
     from core.test_independent_experiments import _change_bar, fixture_inputs

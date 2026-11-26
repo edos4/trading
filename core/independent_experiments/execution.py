@@ -20,7 +20,8 @@ EXECUTION_ASSUMPTION = (
 
 def trade_panel(name: str, bars: tuple[Bar, ...], entries: dict[int, tuple[int, dict]], *,
                 exits: dict[int, dict] | None = None, warmup: int = 0,
-                bracket: bool = False, hold_sessions: int = 0, entry_same_session: bool = False) -> Variant:
+                bracket: bool = False, hold_sessions: int = 0, entry_same_session: bool = False,
+                limit_entries: bool = False) -> Variant:
     sides = np.zeros(len(bars), dtype=int)
     closing = np.zeros(len(bars), dtype=bool)
     readings = {}
@@ -33,7 +34,7 @@ def trade_panel(name: str, bars: tuple[Bar, ...], entries: dict[int, tuple[int, 
             readings[index] = {**readings.get(index, {}), **exits[bar.opened_at]}
     return Variant(name, warmup, sides, closing, lambda i: readings.get(i, {}), kind="trades",
                    policy={"record_exit_trigger": True, "setup_exits": bracket, "hold_bars": hold_sessions,
-                           "entry_same_session": entry_same_session})
+                           "entry_same_session": entry_same_session, "limit_entries": limit_entries})
 
 
 def replay_intraday(inputs: RunInputs, output: ExperimentOutput, bars: tuple[Bar, ...],

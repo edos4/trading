@@ -2,7 +2,9 @@
 from __future__ import annotations
 
 from bisect import bisect_left
+from datetime import datetime
 from typing import Callable
+from zoneinfo import ZoneInfo
 
 from core.experiments.history import shift_session
 from core.experiments.replay import Cancelled
@@ -15,7 +17,7 @@ from core.independent_experiments.output import candles, chart_spec, evidence_ro
 SOURCE_ID = "048-the-xau-cartel-1E25NS4grY"
 REQUIREMENTS: tuple[Interval, ...] = ("4h", "1h", "15m")
 SOURCE = {
-    "id": SOURCE_ID, "version": "048-fvg-retest-v2", "code_sha256": file_digest(__file__),
+    "id": SOURCE_ID, "version": "048-fvg-retest-v3", "code_sha256": file_digest(__file__),
     "video_sha256": "85ff8a81454f8105098fe1c133c39d1c23cb7dd0cbe9c8887fb19ec189fdaf4b",
     "writeup_sha256": "37927be228fa5e3501801c29a8775edc3dd77605b5a90909e12c0d9997054ad5",
     "example_instrument": "Gold lesson (illustrated examples)",
@@ -42,9 +44,9 @@ EVIDENCE = (
                  "4h or 1h candle formation and 15m timing.",
                  "run", "test_048_geometry_and_later_retests"),
     evidence_row("048.entry.midpoint", "Alternative", ENTRY,
-                 "Midpoint limit shown at 50%.", "_track", "test_048_geometry_and_later_retests"),
+                 "Midpoint limit shown at 50%, executable separately from rejection.", "_track", "test_048_limit_and_rejection_fill_separately"),
     evidence_row("048.entry.rejection", "Alternative", "How to identify and use the demonstrated bullish case",
-                 "15m confirmation after the return.", "_track", "test_048_geometry_and_later_retests"),
+                 "15m confirmation after the return.", "_track", "test_048_limit_and_rejection_fill_separately"),
     evidence_row("048.rejection", "Unresolved", "Additional rules and evaluation",
                  "No numerical rejection or inverse-trade trigger. Geometric observations cannot identify an executable order.",
                  "_track", "test_048_geometry_and_later_retests"),
@@ -58,10 +60,13 @@ EVIDENCE = (
 ASSUMPTIONS = (
     "Three consecutive completed candles from the declared 4h or 1h stream.",
     "A retest uses a 15m bar opening at or after formation availability.",
-    "Enter on the first 15m midpoint touch that closes back in the gap direction before invalidation. "
-    "The bearish branch mirrors the bullish rules and requires assumed borrow.",
+    "Separate books for a resting 50% limit and a 15m rejection. A rejection must close back through the midpoint after reaching it, "
+    "or back beyond the near edge after a shallower return. The bearish branch mirrors the bullish rules and requires assumed borrow.",
+    "The limit book attempts the first executable midpoint return after formation. Fill at an eligible opening price or at the limit. "
+    "A wick-only fill is recorded at the bar close. On that bar a stop can fill, while the target waits for a later bar. "
+    "Shared-cash admission for a limit uses the first observed executable touch.",
     "Stop 0.1% beyond candle 1's wick. Target the extreme of the last 20 formation bars available at formation. "
-    "Skip a setup if the retest touches the stop or closes at or beyond the target. Exit after at most 20 sessions.",
+    "Skip a rejection if its bar touches the stop or closes at or beyond the target. Exit after at most 20 sessions.",
     "If a bar confirms multiple zones of the same timeframe, use the most recently formed zone. "
     "A close beyond the far edge invalidates the setup. Inverse zones remain chart annotations.",
     EXECUTION_ASSUMPTION,
@@ -79,6 +84,8 @@ def _gap(first: Bar, second: Bar, third: Bar, interval: Interval) -> dict | None
             "formed_at": third.available_at, "formation": interval, "timing": "15m",
             "candles": [bar.opened_at for bar in (first, second, third)],
             "gap_low": lower, "gap_high": upper, "midpoint": (lower + upper) / 2,
+            "gap_width": upper - lower, "displacement_body": abs(second.close - second.open),
+            "displacement_range": second.high - second.low,
             "stop_references": {"candle_1": stop, "far_gap_edge": lower if side == "BULLISH" else upper},
             "stop": None, "target": None, "sweep_anchor": None, "structure_break_anchor": None,
             "quality": "Displacement, sweep, break of structure, freshness and trend require defined anchors",
@@ -98,7 +105,7 @@ def _consecutive(inputs: RunInputs, left: Bar, right: Bar, interval: Interval) -
 
 
 def _track(inputs: RunInputs, output: ExperimentOutput, zone: dict, timing: tuple[Bar, ...],
-           timestamps: list[int], variant: str, entries: dict[int, tuple[int, dict]],
+           timestamps: list[int], variant: str, entries: dict[int, tuple[int, dict]], limit_entries: dict[int, tuple[int, dict]],
            stop: float, target: float, cancelled: Callable[[], bool]) -> tuple[list[dict], list[dict], bool]:
     lower, upper, midway = zone["gap_low"], zone["gap_high"], zone["midpoint"]
     bull = zone["direction"] == "BULLISH"
@@ -111,7 +118,7 @@ def _track(inputs: RunInputs, output: ExperimentOutput, zone: dict, timing: tupl
                 "middle": midway, "label": "IMBALANCE" if bull else "BEARISH FVG",
                 "color": PURPLE if bull else RED, "first_known_at": zone["formed_at"]}
     overlays.append(original)
-    touched = midpoint_touched = invalidated = inverse_touched = entry_triggered = False
+    touched = midpoint_touched = invalidated = inverse_touched = entry_triggered = limit_reached = False
     side = 1 if bull else -1
     settled_before_window = False
     for index in range(start, len(timing)):
@@ -126,7 +133,7 @@ def _track(inputs: RunInputs, output: ExperimentOutput, zone: dict, timing: tupl
                 if inputs.includes(bar):
                     output["logs"].append(observation(inputs, bar, variant, "OBSERVE", "inverse-touch", zone))
                     markers.append(marker(bar, "Inverse retest", RED if bull else TEAL,
-                                          shape="ring", price=lower if bull else upper))
+                                          shape="ring", price=min(upper, max(lower, bar.open))))
                 break
             continue
         if overlap and not touched:
@@ -140,13 +147,21 @@ def _track(inputs: RunInputs, output: ExperimentOutput, zone: dict, timing: tupl
                 output["logs"].append(observation(inputs, bar, variant, zone["direction"], "midpoint-touch", zone))
                 markers.append(marker(bar, "50%", GOLD, shape="ring", price=midway))
         adverse = bar.low if bull else bar.high
-        if (not entry_triggered and touches_midpoint and (bar.close - midway) * side > 0
+        if not limit_reached and bar.volume > 0 and (adverse - midway) * side <= 0:
+            limit_reached = True
+            if inputs.includes(bar):
+                order_session = datetime.fromtimestamp(zone["formed_at"], ZoneInfo(inputs.session_tz)).date()
+                limit_entries[bar.opened_at] = (side, {**zone, "stop_loss": stop, "take_profit": target,
+                                                      "entry_rule": "midpoint limit", "limit_price": midway,
+                                                      "armed_at": zone["formed_at"], "order_session": str(order_session)})
+        rejection_level = midway if touches_midpoint else (upper if bull else lower)
+        if (not entry_triggered and bar.volume > 0 and overlap and (bar.close - rejection_level) * side > 0
                 and (adverse - stop) * side > 0 and (target - bar.close) * side > 0):
             entry_triggered = True
             if inputs.includes(bar):
                 entries[bar.opened_at] = (side, {
                     **zone, "stop_loss": stop, "take_profit": target,
-                    "entry_rule": "15m midpoint rejection",
+                    "entry_rule": "15m rejection", "rejection_level": rejection_level,
                 })
         if (bull and bar.close < lower) or (not bull and bar.close > upper):
             invalidated = True
@@ -162,7 +177,8 @@ def _track(inputs: RunInputs, output: ExperimentOutput, zone: dict, timing: tupl
     if tracked_in_window:
         output["logs"].append(observation(inputs, final, variant, "OBSERVE", "zone-sample-end",
                                            {**zone, "zone_touched": touched, "midpoint_touched": midpoint_touched,
-                                            "invalidated": invalidated, "inverse_retested": inverse_touched}))
+                                            "midpoint_limit_reached": limit_reached, "invalidated": invalidated,
+                                            "inverse_retested": inverse_touched}))
     return overlays, markers, tracked_in_window
 
 
@@ -181,7 +197,7 @@ def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput
         bars = inputs.stream(interval).bars
         name = f"fvg-{interval}"
         zones, numbers = [], []
-        entries = {}
+        entries, limit_entries = {}, {}
         visible = {bar.opened_at: bar for bar in bars if inputs.includes(bar)}
         eligible = 0
         for i, (first, second, third) in enumerate(zip(bars, bars[1:], bars[2:])):
@@ -200,7 +216,7 @@ def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput
             target = max(bar.high for bar in recent) if bull else min(bar.low for bar in recent)
             before = len(output["logs"])
             overlays, touches, tracked_in_window = _track(inputs, output, zone, timing, timestamps, name,
-                                                          entries, stop, target, cancelled)
+                                                          entries, limit_entries, stop, target, cancelled)
             if not in_range and not tracked_in_window and len(output["logs"]) == before:
                 continue
             eligible += int(not in_range)
@@ -223,12 +239,14 @@ def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput
                                                        {"zone_id": zone["zone_id"], "affected_interval": "15m"},
                                                        reason=inputs.stream("15m").reason or "No later 15m bars"))
                     output["logs"].append(observation(inputs, third, name, "OBSERVE", "zone-sample-end",
-                                                       {**zone, "zone_touched": None, "midpoint_touched": None,
+                                                       {**zone, "zone_touched": None, "midpoint_touched": None, "midpoint_limit_reached": None,
                                                         "invalidated": None, "inverse_retested": None}))
             retest_zones.extend({**item, "label": f"{interval} {item['label']}"} for item in overlays)
             retest_markers.extend(touches)
         if eligible and any(inputs.includes(bar) for bar in timing):
             trade_panels.append(trade_panel(name, timing, entries, bracket=True, hold_sessions=20))
+            trade_panels.append(trade_panel(f"{name}-midpoint-limit", timing, limit_entries, bracket=True,
+                                            hold_sessions=20, limit_entries=True))
         if visible:
             series[interval] = candles(visible[stamp] for stamp in sorted(visible))
             panels.append({"id": name, "title": f"{interval} formation", "interval": interval, "trade_variants": [],
@@ -237,7 +255,7 @@ def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput
         beginning = min(origins)
         series["15m"] = candles(bar for bar in timing if bar.opened_at >= beginning)
         panels.append({"id": "fvg-retests", "title": "15m gap returns and inverse zones", "interval": "15m",
-                       "trade_variants": ["fvg-1h", "fvg-4h"],
+                       "trade_variants": [panel.name for panel in trade_panels], "show_trade_bracket": True,
                        "palette": palette, "zones": retest_zones, "markers": retest_markers, "midpoint_color": GOLD})
     panels.sort(key=lambda panel: len(series[panel["interval"]]) < 3)
     if panels:
