@@ -8,7 +8,7 @@ import numpy as np
 from core.experiments.adapters import Variant
 from core.experiments.contracts import BatchRequest
 from core.experiments.history import frame
-from core.experiments.replay import Cancelled, replay_daily_panels
+from core.experiments.replay import Cancelled, replay_panels
 from core.independent_experiments.cli import main
 from core.independent_experiments.contracts import ExperimentOutput, Interval, RunInputs
 from core.independent_experiments.output import candles, chart_spec, evidence_row, file_digest, line, result
@@ -98,8 +98,8 @@ def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput
     averages = {period: ema(close, period) for period in (8, 10, 20, 21, 50, 100)}
     request = BatchRequest(market=inputs.market, start_date=inputs.start_date, end_date=inputs.end_date,
                            idempotency_key="native-daily-policy", **inputs.execution.model_dump())
-    replay = replay_daily_panels(inputs.symbol, daily, request, _panels(close, averages), cancel=cancelled,
-                                 closed_through=inputs.effective_daily_end)
+    replay = replay_panels(inputs.symbol, daily, request, _panels(close, averages), cancel=cancelled,
+                           closed_through=inputs.effective_daily_end)
     output["coverage"].update(replay["coverage"])
     if not replay["coverage"]["in_range_bars"]:
         output["coverage"]["reason"] = "No bars inside the selected dates"

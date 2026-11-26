@@ -155,7 +155,7 @@ def test_derived_rules_run_without_isolation_and_keep_original_blocker(tmp_path,
 
 
 @pytest.mark.parametrize("number,policy", [(120, "daily-measurements-v1"), (431, "daily-events-v1")])
-def test_study_workspace_upgrades_to_trades_and_keeps_old_policy(tmp_path, number, policy):
+def test_legacy_workspace_opens_trading_baseline_and_keeps_saved_revision(tmp_path, number, policy):
     from core.experiments.contracts import RevisionBundle, SourcePins
     from core.experiments.strategy_validation import revision_scope
 
@@ -169,7 +169,8 @@ def test_study_workspace_upgrades_to_trades_and_keeps_old_policy(tmp_path, numbe
     assert current.draft_id == current.baseline_id != old.baseline_id
     assert service.store.revision(folder, current.draft_id).pins.execution_policy == service.checked_source(folder)["policy_id"]
     historical = service.store.revision(folder, old.baseline_id)
-    assert revision_scope(service.checked_source(folder), historical) == (policy, frozenset({-1, 1}), None)
+    assert historical.pins.execution_policy == policy
+    assert "predates trade simulation" in revision_scope(service.checked_source(folder), historical)[2]
     assert service.open_workspace(folder) == current
 
 
