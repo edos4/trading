@@ -402,12 +402,77 @@ def test_056_population_reversion_and_causality():
     borrowed = inputs.model_copy(update={"execution": inputs.execution.model_copy(update={"short_policy": "assume-borrow"})})
     trade, = program.run(borrowed, cancelled=lambda: False)["trades"]
     assert trade["variant"] == "z-reversion-short" and trade["entry_time"] < trade["exit_time"]
+    assert trade["exit_trigger"]["z_exit"] == "zero-objective" and trade["exit_trigger"]["trigger_z"] == 0
     assert trade["exit_trigger"]["z"] < 0 and trade["exit_time"] >= trade["exit_trigger"]["first_known_at"]
     last = inputs.stream("4h").bars[-1]
     future = _change_bar(inputs, "4h", last.opened_at, close=last.low)
     updated = program.run(future, cancelled=lambda: False)["custom_chart"]["panels"][0]["oscillator"]["table"]["rows"]
     assert updated[:-1] == rows[:-1]
     _assert_cli_parity(program, "056")
+
+
+def test_056_divergence_waits_for_pivot_confirmation():
+    from core.independent_experiments.exp_056_rolling_z import run
+
+    inputs = fixture_inputs("056")
+    bars = inputs.stream("4h").bars
+    inputs = _change_bar(inputs, "4h", bars[51].opened_at, high=112)
+    inputs = _change_bar(inputs, "4h", bars[54].opened_at, high=113)
+    inputs = _change_bar(inputs, "4h", bars[66].opened_at, low=84)
+    output = run(inputs, cancelled=lambda: False)
+    guides = output["custom_chart"]["panels"][0]["guides"]
+    high = next(guide for guide in guides if guide["kind"] == "highs")
+    low = next(guide for guide in guides if guide["kind"] == "lows")
+    for guide, indices, side in ((high, (51, 54), 1), (low, (63, 66), -1)):
+        first, last = indices
+        assert [anchor["time"] for anchor in guide["price"]] == [bars[first].opened_at, bars[last].opened_at]
+        assert [anchor["time"] for anchor in guide["z"]] == [bars[first].opened_at, bars[last].opened_at]
+        assert side * (guide["price"][1]["value"] - guide["price"][0]["value"]) > 0
+        assert side * (guide["z"][1]["value"] - guide["z"][0]["value"]) < 0
+        assert guide["first_known_at"] == bars[last + 1].available_at
+        assert any(row["action"] == "OBSERVE" and row["evidence"] == guide for row in output["logs"])
+        end = bars[last].session_date
+        prefix = inputs.model_copy(update={"end_date": end,
+            "streams": tuple(stream.through(end, inputs.session_tz) for stream in inputs.streams)})
+        earlier_guides = run(prefix, cancelled=lambda: False)["custom_chart"]["panels"][0]["guides"]
+        assert all(item["price"][-1]["time"] != bars[last].opened_at for item in earlier_guides)
+
+
+def test_056_trend_and_adverse_reversion_exit_use_completed_z():
+    from core.independent_experiments.exp_056_rolling_z import run
+
+    inputs = fixture_inputs("056")
+    bars = inputs.stream("4h").bars
+    trend_tape = _change_bar(inputs, "4h", bars[52].opened_at, close=114, high=115)
+    trend, = [row for row in run(trend_tape, cancelled=lambda: False)["signals"]
+              if row["variant"] == "z-trend" and row["status"] == "entry-queued"]
+    assert trend["evidence"]["bars_above_one"] == 3 and trend["evidence"]["momentum"] > 0
+    assert trend["first_known_at"] == bars[52].available_at
+
+    adverse_tape = _change_bar(inputs, "4h", bars[58].opened_at, close=124, high=125)
+    adverse_tape = adverse_tape.model_copy(update={"execution": inputs.execution.model_copy(update={
+        "short_policy": "assume-borrow",
+    })})
+    stopped, = [trade for trade in run(adverse_tape, cancelled=lambda: False)["trades"]
+                if trade["variant"] == "z-reversion-short"]
+    trigger = stopped["exit_trigger"]
+    assert trigger["z_exit"] == "adverse-boundary" and trigger["z"] >= trigger["trigger_z"] == 2.5
+    assert trigger["first_known_at"] == bars[58].available_at and stopped["exit_time"] == bars[59].opened_at
+
+
+@pytest.mark.parametrize(("preset", "lookback", "extreme"), [
+    ("baseline", 50, 2), ("major-fx", 60, 1.8), ("crypto", 30, 2.5),
+    ("gold", 40, 2), ("spy-qqq", 50, 1.6),
+])
+def test_056_presets_apply_to_the_indicator_and_chart(preset, lookback, extreme):
+    from core.independent_experiments.exp_056_rolling_z import run
+
+    inputs = fixture_inputs("056").model_copy(update={"preset": preset})
+    output = run(inputs, cancelled=lambda: False)
+    assert output["evidence"]["preset"] == preset
+    assert output["evidence"]["settings"] == {"lookback": lookback, "smoothing": 3, "extreme": extreme}
+    bands = output["custom_chart"]["panels"][0]["oscillator"]["bands"]
+    assert (bands["lower"], bands["upper"]) == (-extreme, extreme)
 
 
 def test_z_confluence_uses_completed_frames():
@@ -437,7 +502,7 @@ def test_z_programs_are_independent(monkeypatch):
     assert one["source_id"] != two["source_id"] and one["evidence_version"] != two["evidence_version"]
     assert one["evidence"]["video_sha256"] != two["evidence"]["video_sha256"]
     assert one["signals"] == two["signals"]
-    assert one["custom_chart"]["panels"] == two["custom_chart"]["panels"]
+    assert one["custom_chart"]["panels"][0]["oscillator"] == two["custom_chart"]["panels"][0]["oscillator"]
     assert one["custom_chart"]["frames"] != two["custom_chart"]["frames"]
     monkeypatch.setattr(second, "PRESETS", {**second.PRESETS, "baseline": Settings(40, 2, 1.8)})
     changed = second.run(inputs, cancelled=lambda: False)

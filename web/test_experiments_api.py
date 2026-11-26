@@ -668,10 +668,13 @@ def test_native_indicator_keeps_chart_without_signals_and_exports_frozen_result(
 
 def test_native_holdout_record_selects_its_frozen_timestamped_chart(app_client):
     from core.independent_experiments.exp_056_rolling_z import SOURCE_ID
-    from core.test_independent_experiments import fixture_inputs
+    from core.test_independent_experiments import _change_bar, fixture_inputs
 
     client, _, service = app_client
     fixture = fixture_inputs("056")
+    bars = fixture.stream("4h").bars
+    fixture = _change_bar(fixture, "4h", bars[51].opened_at, high=112)
+    fixture = _change_bar(fixture, "4h", bars[54].opened_at, high=113)
     split = date.fromisoformat("2025-03-26")
     service.loader = lambda *_: []
     service.stream_loader = lambda _, __, intervals, **kwargs: tuple(fixture.stream(i) for i in intervals)
@@ -686,10 +689,14 @@ def test_native_holdout_record_selects_its_frozen_timestamped_chart(app_client):
     assert record["next"]
     later = client.get(root + f"/records?kind=holdout-signals&chronological=true&after={record['next']}").json()
     assert later["rows"][0]["timestamp"] >= record["rows"][0]["timestamp"]
-    assert client.get(root + "/chart?symbol=SPY").json()["custom_chart"] == saved["custom_chart"]
+    training_chart = client.get(root + "/chart?symbol=SPY").json()["custom_chart"]
+    assert training_chart == saved["custom_chart"]
+    guide, = training_chart["panels"][0]["guides"]
+    assert guide["kind"] == "highs" and guide["first_known_at"] == bars[55].available_at
     response = client.get(root + f"/chart?symbol=SPY&sample=training&record={cursor}")
     assert response.status_code == 200, response.text
     assert response.json()["custom_chart"] == saved["holdout"]["custom_chart"]
+    assert guide not in response.json()["custom_chart"]["panels"][0]["guides"]
     assert client.get(root + f"/chart?symbol=QQQ&record={cursor}").status_code == 400
     samples = [json.loads(text) for text in client.get(root + "/export").text.splitlines()]
     exports = [row for row in samples if row["kind"] == "custom-result"]
