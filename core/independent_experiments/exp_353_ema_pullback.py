@@ -13,7 +13,7 @@ from indicators._math import ema
 SOURCE_ID = "353-nemo-fx-pro-1W8y63Jqeg"
 REQUIREMENTS: tuple[Interval, ...] = ("1h", "4h")
 SOURCE = {
-    "id": SOURCE_ID, "version": "353-ema-pullback-v2", "code_sha256": file_digest(__file__),
+    "id": SOURCE_ID, "version": "353-ema-pullback-v3", "code_sha256": file_digest(__file__),
     "video_sha256": "f56173e60538c3fef7924e2db5211649ed11f12ba5b6ac1aa2a413a89cf359e5",
     "writeup_sha256": "13a4d932d60a0a07edd4f48287e3e9d9af8c8f7e70c39b3f0d41dd58a2b4295b",
     "example_instrument": "Unspecified",
@@ -31,13 +31,13 @@ EVIDENCE = (
                  "Pullback trigger, rejection, tolerated penetration, source price, stop, target and sizing unspecified. BUY circles remain in the original source view.",
                  "run", "test_353_alignment_chart_and_pullback_trades"),
     evidence_row("353.price", "Execution convention", "How to use or reproduce it",
-                 "Completed closes seed the EMA curves. The replay buys a qualified pullback and exits on a failed alignment or a close below EMA50.",
+                 "Completed closes seed the EMA curves. A separate research rule queues a long on a qualified pullback and exits on a failed alignment or a close below EMA50.",
                  "run", "test_353_alignment_chart_and_pullback_trades"),
 )
 ASSUMPTIONS = ("Close input, recursive EMA seeded at the first available close.",
-               "Use 1h when available or a complete 4h stream. A 4h preset explicitly chooses the latter.",
-               "After 100 completed bars, require bullish alignment on two consecutive bars. "
-               "The first green candle that touches EMA20, stays above EMA50 and closes above EMA20 queues a long.",
+               "Prefer 1h when it has bars in the selected dates. Fall back to complete 4h bars. The 4h preset chooses 4h explicitly.",
+               "The pullback replay requires 100 completed bars and bullish alignment on two consecutive bars. "
+               "A fresh green candle that touches EMA20 without piercing EMA50 and closes above EMA20 queues a long.",
                "Exit when bullish alignment fails, price closes below EMA50, or after 20 sessions.",
                EXECUTION_ASSUMPTION,
                "The source viewer preserves the original BUY examples.")
@@ -53,8 +53,13 @@ def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput
     if inputs.preset not in {"baseline", "4h"}:
         raise ValueError(f"Unknown 353 preset {inputs.preset}")
     output = result(inputs, SOURCE, REQUIREMENTS, EVIDENCE, ASSUMPTIONS)
-    interval = "4h" if inputs.preset == "4h" or not inputs.stream("1h").bars else "1h"
-    stream = inputs.stream(interval)
+    hourly, four_hour = inputs.stream("1h"), inputs.stream("4h")
+    hourly_in_range = bool(hourly.bars and inputs.includes(hourly.bars[-1]))
+    four_hour_in_range = bool(four_hour.bars and inputs.includes(four_hour.bars[-1]))
+    use_four_hour = inputs.preset == "4h" or not hourly.bars or (four_hour_in_range and not hourly_in_range)
+    stream = four_hour if use_four_hour else hourly
+    interval = stream.interval
+    output["evidence"]["chart_interval"] = interval
     output["timeframes"] = [interval] if stream.bars else []
     bars = stream.bars
     closes = [bar.close for bar in bars]
@@ -77,10 +82,11 @@ def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput
         states.append({"time": bar.opened_at, "first_known_at": bar.available_at, "aligned": aligned})
         reading = {"ema20": fast, "ema50": mid, "ema100": slow, "alignment": aligned}
         if fresh_pullback and count >= 99:
-            entries[bar.opened_at] = (1, reading)
-            markers.append(marker(bar, "BUY setup", "#ffdc57", shape="circle", position="belowBar"))
-        if not aligned or bar.close < mid:
-            exits[bar.opened_at] = reading
+            entries[bar.opened_at] = (1, {**reading, "pullback_low": bar.low, "prior_alignment": True})
+            markers.append(marker(bar, "Research BUY", "#ffdc57", shape="circle", position="belowBar"))
+        below_ema50 = bar.close < mid
+        if not aligned or below_ema50:
+            exits[bar.opened_at] = {**reading, "close": bar.close, "close_below_ema50": below_ema50}
     reason = stream.reason or f"No {interval} bars inside the evaluation dates for {inputs.symbol}"
     trades = trade_panel("bullish-alignment", bars, entries, exits=exits, warmup=99, hold_sessions=20)
     replay_intraday(inputs, output, bars, [trades], cancelled=cancelled)
@@ -95,7 +101,6 @@ def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput
              "alignment": states, "markers": markers, "reference_buy_callouts": {"frame": FRAME, "count": 3}}
     output["custom_chart"] = chart_spec(output, layout="price", frames=[FRAME],
                                         series={interval: candles(visible)}, panels=[panel])
-    output["evidence"]["chart_interval"] = interval
     output["result_kinds"].append("chart")
     return output
 
