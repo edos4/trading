@@ -480,10 +480,11 @@ window.TVChart = (function createTVChart(preferences = {}) {
     const selectedTime = record.evidence?.["4h_time"] ?? record.time ?? record.entry_time;
     let moving = false;
     for (const panel of spec.panels) {
+      const marksTrade = panel.trade_variants ? panel.trade_variants.includes(record.variant) : record.variant === panel.id;
       const card = el.ownerDocument.createElement("section");
       card.className = "exp-custom-panel";
       card.dataset.variant = panel.id;
-      card.dataset.selected = String(record.variant === panel.id);
+      card.dataset.selected = String(record.variant === panel.id || marksTrade);
       const heading = el.ownerDocument.createElement("h3");
       heading.textContent = panel.title;
       const legend = el.ownerDocument.createElement("div");
@@ -543,16 +544,18 @@ window.TVChart = (function createTVChart(preferences = {}) {
       const markers = (panel.markers || []).filter(marker => marker.price == null).map(marker => ({
         ...marker, shape: marker.shape === "triangleUp" ? "arrowUp" : marker.shape === "triangleDown" ? "arrowDown" : marker.shape,
       }));
-      if (record.variant === panel.id && (record.entry_time || record.exit_time || record.status === "filled")) {
+      if (marksTrade && (record.entry_time || record.exit_time || record.status === "filled")) {
         const entry = record.entry_time || record.timestamp;
-        if (entry) markers.push({time: entry, shape: "circle", position: "belowBar", color: "#77c9ff"});
+        const short = record.action === "SELL";
+        if (entry) markers.push({time: entry, shape: "circle", position: short ? "aboveBar" : "belowBar", color: "#77c9ff"});
         if (record.exit_time) {
-          const last = record.exit_reason === "end-date-liquidation" ?
-            bars.findLast(bar => bar.time <= record.exit_time)?.time : record.exit_time;
-          if (last) markers.push({time: last, shape: "circle", position: "aboveBar", color: "#ff9da9"});
+          const last = record.time ?? (record.exit_reason === "end-date-liquidation" ?
+            bars.findLast(bar => bar.time <= record.exit_time)?.time : record.exit_time);
+          if (last) markers.push({time: last, shape: "circle", position: short ? "belowBar" : "aboveBar", color: "#ff9da9"});
         }
-        for (const [caption, color] of [["Buy fill","#77c9ff"], ["Sell fill","#ff9da9"]]) {
-          if (caption === "Sell fill" && !record.exit_time) continue;
+        const fills = [[short ? "Sell fill" : "Buy fill", "#77c9ff"]];
+        if (record.exit_time) fills.push([short ? "Buy fill" : "Sell fill", "#ff9da9"]);
+        for (const [caption, color] of fills) {
           const key = el.ownerDocument.createElement("span");
           key.textContent = caption;
           key.style.color = color;

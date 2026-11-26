@@ -35,7 +35,7 @@ const source = (id,number,extra={})=>({id,number,title:`Source ${number}`,availa
   parameters:{},assumptions:[],limitations:[],kind:'trades',writeup:'source text',plan:'plan text',...extra});
 const sources = [source('406-ema',406,{source_strategy_implemented:true,video_url:'/api/experiments/sources/406-ema/video'}),source('442-repaint',442,{availability:'blocked',blocker:'Repainting formula missing'}),
   source('167-stochastic',167,{kind:'event-study',title:'<img src=x onerror=alert(1)>'})];
-const summary = pnl => ({signal_count:2,trade_count:1,open_count:0,coverage:{evaluated_symbols:1},currency:'USD',
+const summary = pnl => ({kind:'trades',signal_count:2,trade_count:1,open_count:0,coverage:{evaluated_symbols:1},currency:'USD',
   variants: pnl == null ? {} : {book:{kind:'trades',net_pnl:pnl},other:{kind:'trades',net_pnl:pnl}},equity:{}});
 const batch = {id:'batch-one',state:'completed-with-blockers',request:{market:'us',start_date:'2020-01-01',end_date:'2021-01-01'},
   progress:{total_symbols:1,completed_symbols:1},counts:{completed:2,blocked:1},
@@ -318,7 +318,7 @@ vm.runInNewContext(fs.readFileSync(__dirname+'/static/experiments.js','utf8'),co
   assert.match(get('exp-table-note').textContent,/1 of 1 rows/);
   assert.ok(calls.some(c=>c.url.includes('/folders/406-ema/records?kind=signals')));
   await folder('167-stochastic').events.click(); await flush();
-  assert.match(get('exp-table-note').textContent,/Event study/);
+  assert.match(get('exp-table-note').textContent,/predates trade simulation/);
   assert.equal(get('exp-export').hidden,false);
   const beforeFrozen=calls.length;
   await tabs.find(t=>t.dataset.expTab==='adjustments').events.click(); await flush();
@@ -393,7 +393,7 @@ vm.runInNewContext(fs.readFileSync(__dirname+'/static/experiments.js','utf8'),co
   await get('exp-comparison-start').events.click();
   assert.equal(JSON.parse(calls.find(c=>c.url.endsWith('/comparison') && c.options.method==='POST').options.body).baseline_id,'seed-url-new');
   const submitCount = () => calls.filter(c=>c.url==='/api/experiments/runs' && c.options.method==='POST');
-  const savedNative = {label:'custom code', kind:'event-study', scope:'Frozen native fixture',
+  const savedNative = {label:'custom code', kind:'trades', scope:'Frozen native fixture',
     code_sha256:'pinned', requirements:['1h']};
   sources[0].native = savedNative;
   batch.runs[0].summary.chart_symbols = ['SPY'];

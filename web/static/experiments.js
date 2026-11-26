@@ -167,7 +167,7 @@
       if (!(source.id + " " + source.title).toLowerCase().includes(search)) return false;
       if (filter === "ready") return availability(source) === "ready";
       if (filter === "source-rules") {
-        const complete = source.native ? source.native.kind === "trades" : source.source_strategy_implemented === true;
+        const complete = source.source_strategy_implemented === true;
         return availability(source) === "ready" && complete && !source.revision;
       }
       return filter === "all" || status === filter;
@@ -235,7 +235,7 @@
   }
   function stats(summary) {
     const winRate = folderWinRate(summary);
-    const values = [[summary.kind === "event-study" ? "Observations" : state.batch?.progress.tape_version ? "Entry triggers" : "Saved signal records", summary.signal_count], ["Closed trades", summary.trade_count],
+    const values = [[summary.kind === "trades" && state.batch?.progress.tape_version ? "Entry triggers" : "Saved signal records", summary.signal_count], ["Closed trades", summary.trade_count],
       ["Win rate", winRate ? percent(winRate.value) : null, true],
       ["Open positions", summary.open_count], ["Evaluated symbols", summary.coverage?.evaluated_symbols]];
     $("exp-stats").replaceChildren(...values.map(([title, value, formatted]) => {
@@ -798,20 +798,22 @@
   function renderTable(total) {
     if (!columns[state.tab]) return;
     const intraday = state.detail?.source.native?.requirements?.some(interval => interval !== "1d");
-    const fields = columns[state.tab].map(([title, key]) => intraday && key === "date" ? ["Known at", "timestamp"] : [title, key]);
+    const times = {date:["Known at","timestamp"], entry_date:["Entry time","entry_time"],
+      exit_date:["Exit time","exit_time"], mark_date:["Mark time","mark_time"]};
+    const fields = columns[state.tab].map(([title, key]) => intraday && times[key] ? [...times[key], key] : [title, key]);
     const heading = node("tr"); fields.forEach(([title]) => heading.append(node("th",title)));
     $("exp-table").querySelector("thead").replaceChildren(heading);
     const fragment = document.createDocumentFragment();
     state.rows.forEach(record => {
       const row = node("tr");
-      fields.forEach(([, key]) => {
+      fields.forEach(([, key, dateKey]) => {
         const td = node("td");
         if (key === "symbol") {
           const button = node("button", record.symbol, "exp-row-chart"); button.type = "button";
           button.addEventListener("click", () => showChart(record)); td.append(button);
         } else if (key === "trade_sides") {
           td.textContent = record.action === "BUY" ? "BUY → SELL" : record.action === "SELL" ? "SELL → BUY" : "—";
-        } else if (key === "timestamp") td.textContent = record.timestamp == null ? record.date : marketTimestamp(record.timestamp);
+        } else if (dateKey) td.textContent = record[key] == null ? record[dateKey] : marketTimestamp(record[key]);
         else if (key === "evidence") td.textContent = JSON.stringify(record.evidence || {});
         else if (key === "valuation") td.textContent = shownValuation(record);
         else if (key === "liquidation_pnl_estimate") td.textContent = number(shownLiquidation(record));
@@ -828,9 +830,9 @@
     const scope = state.detail?.source.kind;
     $("exp-table-note").textContent = `${state.rows.length} of ${total || 0} rows` +
       (state.detail?.run?.state === "blocked" ? " · Blocked: see the requirements above." :
-        state.tab === "outcomes" && scope === "trades" && !state.detail?.source.parameters?.outcome_basis ? " · This saved policy has no all-trigger outcome study." :
+        state.tab === "outcomes" && scope === "trades" && !state.detail?.source.parameters?.outcome_basis ? " · No trigger outcomes were recorded for this run." :
         state.tab === "outcomes" && scope === "trades" ? " · Gross open-to-open moves for all eligible triggers, including overlaps." :
-        scope === "event-study" ? " · Event study: observations and outcomes only; no trading P&L." :
+        state.detail?.run && scope !== "trades" ? " · This saved run predates trade simulation for this folder." :
         " · Click a symbol for the saved chart.");
     $("exp-more").hidden = state.next == null;
   }
@@ -888,8 +890,8 @@
     for (const [name, metrics] of Object.entries(summary.variants || {})) {
       const section = node("div", null, "exp-metric-group");
       section.append(node("h3", name));
-      if (metrics.kind === "event-study") {
-        section.append(node("p", `${metrics.signal_count} source observations. Trading metrics are unavailable for this event study.`, "muted"));
+      if (metrics.kind !== "trades") {
+        section.append(node("p", `${metrics.signal_count} saved signal records. This run predates trade simulation for this folder.`, "muted"));
         for(const [horizon,outcome] of Object.entries(metrics.outcomes || {})) {
           section.append(node("p", `${horizon} sessions · ${outcome.complete} complete / ${outcome.censored} censored · Mean return ${percent(outcome.mean_return_pct)} · Mean MAE ${percent(outcome.mean_mae_pct)} · Mean MFE ${percent(outcome.mean_mfe_pct)} · Positive outcomes ${percent(outcome.positive_fraction == null ? null : outcome.positive_fraction*100)}`, "muted small"));
         }
@@ -934,11 +936,7 @@
         }); section.append(dl);
       } groups.push(section);
     }
-    const nativeStudy = state.detail?.source.native?.kind === "event-study";
-    if (nativeStudy && state.detail.source.native.limitations?.length) {
-      groups.push(node("p", state.detail.source.native.limitations.join(" "), "muted small"));
-    }
-    $("exp-equity-controls").hidden = nativeStudy;
+    $("exp-equity-controls").hidden = summary.kind !== "trades";
     if (!groups.length) groups.push(node("p", "No performance results yet. Blocked folders retain their reason and source plan.", "muted"));
     $("exp-metrics").replaceChildren(...groups);
     $("exp-equity-data").textContent = JSON.stringify(summary.equity || {}, null, 2);
@@ -988,9 +986,11 @@
   function chartStatus(record, payload) {
     const lines = payload.custom_chart ? [] : [payload.study_label || "Frozen history"];
     const fills = [];
-    if (record.signal_date) fills.push(`Signal ${record.signal_date}`);
-    if (record.entry_date) fills.push(`${record.action} ${number(record.entry_price, 4)} on ${record.entry_date}`);
-    if (record.exit_date) fills.push(`${record.action === "SELL" ? "BUY" : "SELL"} ${number(record.exit_price, 4)} on ${record.exit_date} (${label(record.exit_reason)})`);
+    const intraday = payload.custom_chart?.timeframes.some(interval => interval !== "1d");
+    const at = (day, time) => intraday && time != null ? marketTimestamp(time) : day;
+    if (record.signal_date) fills.push(`Signal ${at(record.signal_date, record.signal_time)}`);
+    if (record.entry_date) fills.push(`${record.action} ${number(record.entry_price, 4)} on ${at(record.entry_date, record.entry_time)}`);
+    if (record.exit_date) fills.push(`${record.action === "SELL" ? "BUY" : "SELL"} ${number(record.exit_price, 4)} on ${at(record.exit_date, record.exit_time)} (${label(record.exit_reason)})`);
     if (fills.length) lines.push(fills.join(" · "));
     else if (record.date) lines.push([record.timestamp && payload.custom_chart?.timeframes.some(i=>i !== "1d") ?
       marketTimestamp(record.timestamp) : record.date, record.action, label(record.status)].filter(Boolean).join(" · "));
@@ -1125,7 +1125,8 @@
   });
   $("exp-search").addEventListener("input",renderFolders); $("exp-filter").addEventListener("change",renderFolders);
   $("exp-shorts").addEventListener("change",renderFolders);
-  const customSourceIds = () => state.catalogSources.filter(source => source.native?.label === "custom code").map(source => source.id);
+  const customSourceIds = () => state.catalogSources.filter(source => source.native?.label === "custom code" &&
+    (!source.native.markets || source.native.markets.includes($("exp-market").value))).map(source => source.id);
   function renderRunScope() {
     const scope = $("exp-run-scope").value;
     const unavailable = scope === "custom" && !customSourceIds().length;
@@ -1139,6 +1140,7 @@
     const ph=$("exp-market").value==="ph"; $("exp-capital").value=ph?"1000000":"100000"; $("exp-notional").value=ph?"100000":"10000";
     const count=$("exp-n");
     if(count.value===count.dataset.us || count.value===count.dataset.ph) count.value=ph?count.dataset.ph:count.dataset.us;
+    renderRunScope();
     if(!state.batch) { renderFolders(); if(state.detail) renderDetail(state.detail); }
   });
   function resetDraft() {
