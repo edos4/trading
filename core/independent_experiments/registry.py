@@ -16,7 +16,7 @@ PROGRAMS = {
 }
 _DESCRIPTIONS = (
     (exp_048_fvg_retest, "1h and 4h fair-value gap trades after 15m midpoint rejection"),
-    (exp_056_rolling_z, "4h Rolling Z-score reversion and trend trades"),
+    (exp_056_rolling_z, "4h Rolling Z-score reversion and trend trades with divergence guides"),
     (exp_110_prior_day_box, "15m prior-day range rejection trades targeting the midpoint"),
     (exp_145_z_trend, "4h Rolling Z-Score Trend reversion and trend trades"),
     (exp_353_ema_pullback, "Bullish 20/50/100 EMA pullback trades on 1h or 4h bars"),
