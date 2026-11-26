@@ -619,7 +619,8 @@ def test_start_all_forms_include_native_ordinary_and_blocked_rows(app_client, tm
         assert chart["implementation"] == "custom code"
         assert chart == current.store.result(batch_id, key, "SPY")["custom_chart"]
         records = client.get(folder + "/records", params={"kind": "signals"}).json()["rows"]
-        assert records and records[0]["first_known_at"]
+        assert by_id[key]["summary"]["kind"] == "trades"
+        assert all(row["first_known_at"] for row in records)
 
 
 def test_native_indicator_keeps_chart_without_signals_and_exports_frozen_result(app_client, monkeypatch):
@@ -641,7 +642,8 @@ def test_native_indicator_keeps_chart_without_signals_and_exports_frozen_result(
     root = f"/api/experiments/runs/{batch['id']}/folders/{SOURCE_ID}"
     saved = service.store.result(batch["id"], SOURCE_ID, "SPY")
     assert batch["state"] == "completed"
-    assert saved["performance"] is None and saved["trades"] == saved["signals"] == []
+    assert saved["performance"] == {"bullish-alignment": {"net_pnl": 0, "win_rate": None}}
+    assert saved["trades"] == saved["signals"] == []
     detail = client.get(root).json()
     assert detail["run"]["summary"]["chart_symbols"] == ["SPY"]
     assert detail["source"]["native"]["label"] == "custom code"
@@ -661,7 +663,7 @@ def test_native_indicator_keeps_chart_without_signals_and_exports_frozen_result(
     assert manifest["source"]["native"]["code_sha256"] == saved["custom_chart"]["code_sha256"]
     assert result["kind"] == "custom-result" and result["implementation"] == "custom code"
     assert result["custom_chart"] == saved["custom_chart"]
-    assert result["performance"] is None and result["input_digests"] == saved["input_digests"]
+    assert result["performance"] == saved["performance"] and result["input_digests"] == saved["input_digests"]
 
 
 def test_native_holdout_record_selects_its_frozen_timestamped_chart(app_client):
