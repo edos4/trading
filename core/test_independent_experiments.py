@@ -169,6 +169,35 @@ def test_406_poster_and_replay():
     assert closed["exit_trigger"]["crossed_down"] and closed["exit_trigger"]["price_above_100"]
     assert closed["exit_trigger"]["first_known_at"] < closed["exit_time"]
     assert any(row["variant"] == names[2] and row["status"] == "suppressed" for row in output["signals"])
+    reentry, = [row for row in output["signals"] if row["variant"] == names[2]
+                and row["status"] == "entry-queued" and row["date"] == closed["exit_date"]]
+    assert reentry["evidence"]["price_above_100"] and not reentry["evidence"]["crossed_up"]
+    assert closed["exit_time"] < reentry["first_known_at"]
+    for fill in [row for row in output["logs"] if row["status"] == "filled"]:
+        assert fill["first_known_at"] == fill["timestamp"] == fill["time"]
+
+
+def test_406_crosses_are_independent_and_or_accepts_cross_below_ema100():
+    import numpy as np
+
+    from core.independent_experiments.exp_406_ema_panels import _panels
+
+    close = np.array([100., 100., 100., 100., 110., 110.])
+    averages = {
+        8: np.array([101., 102., 100., 100., 100., 100.]),
+        10: np.array([101., 102., 102., 100., 100., 100.]),
+        20: np.array([101., 101., 101., 102., 102., 100.]),
+        21: np.full(6, 101.),
+        50: np.full(6, 101.),
+        100: np.full(6, 105.),
+    }
+    assert {panel.name: (np.flatnonzero(panel.entry).tolist(), np.flatnonzero(panel.exit).tolist())
+            for panel in _panels(close, averages)} == {
+        "ema-10-50": ([1], [3]),
+        "ema-8-21": ([1], [2]),
+        "ema-10-50-or-100": ([1, 4, 5], [3]),
+        "ema-20-50": ([3], [5]),
+    }
 
 
 def test_406_cli_direct_selected_and_all_share_result(tmp_path, monkeypatch):
