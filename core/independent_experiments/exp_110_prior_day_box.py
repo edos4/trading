@@ -17,7 +17,7 @@ from core.independent_experiments.output import (
 SOURCE_ID = "110-luxalgo-1GkW5e6otC"
 REQUIREMENTS: tuple[Interval, ...] = ("15m", "1d")
 SOURCE = {
-    "id": SOURCE_ID, "version": "110-prior-day-box-v2", "code_sha256": file_digest(__file__),
+    "id": SOURCE_ID, "version": "110-prior-day-box-v3", "code_sha256": file_digest(__file__),
     "video_sha256": "9f6faeeb9a8816c0c6cf3b02588ce2877a10c976d917f5dc2b4a5d84d567fb9c",
     "writeup_sha256": "f7c9e62cb35acb1be58302be0b54bef6f45d8e369feeecf7319a41718ff78f29",
     "example_instrument": "CME S&P 500 E-mini futures (ES1!, extended hours)",
@@ -64,6 +64,7 @@ ASSUMPTIONS = (
     "An inclusive inside-open and midpoint touch qualify the sequence. A bar spanning both levels cannot establish both events.",
     "Target the prior-day midpoint. Set the stop 0.1% beyond the farther of the range edge and rejection wick.",
     "Signals require the close on the entry side of the midpoint. Exit any remaining position at the next session open.",
+    "An entry order expires at the end of the session that produced its setup.",
     "A bar touching both stop and target after the open resolves at the stop.",
     EXECUTION_ASSUMPTION,
 )
@@ -186,7 +187,8 @@ def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput
     reason = (inputs.stream("15m").reason if not visible else
               "A completed prior daily bar, session opening bar and 20 volumes are required")
     if ready:
-        panel = trade_panel("box-edge-rejection", bars, entries, bracket=True, hold_sessions=1)
+        panel = trade_panel("box-edge-rejection", bars, entries, bracket=True, hold_sessions=1,
+                            entry_same_session=True)
         replay_intraday(inputs, output, bars, [panel], cancelled=cancelled)
     if not output["performance"]:
         output["coverage"]["reason"] = reason or "No executable 15m bars in the selected dates"

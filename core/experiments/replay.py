@@ -487,6 +487,10 @@ def _variant(symbol: str, df: pd.DataFrame, request: BatchRequest, variant: Vari
                     stats["execution_shortfall"] += abs(price-o)*qty
                     executed[i] = executed.get(i, 0) + qty
                     output["logs"].append(event(i, "addition-filled", -1, qty=qty, entry_price=price))
+            elif action == "entry" and variant.policy.get("entry_same_session") and dates[i] != dates[signal_index]:
+                output["logs"].append(event(i, "expired", int(detail), reason="Entry setup expired at session end",
+                                            signal_date=str(dates[signal_index]),
+                                            signal_time=int(available[signal_index])))
             elif (action == "entry" and not (intraday and dates[i] == dates[signal_index])
                   and dates[i] != shift_session(market, dates[signal_index], 1)):
                 output["logs"].append(event(i, "expired", int(detail), reason="Missing next exchange session",
