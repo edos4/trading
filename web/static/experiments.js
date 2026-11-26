@@ -93,6 +93,10 @@
       encodeURIComponent(state.selected) + suffix;
   }
   function runFor(id) { return state.batch?.runs.find(run => run.source === id); }
+  function hasCustomCode(source, market) {
+    return source.native?.label === "custom code" &&
+      (!source.native.markets || source.native.markets.includes(market));
+  }
   function availability(source) {
     const market = state.batch?.request.market || $("exp-market").value;
     const borrow = state.batch?.request.short_policy || $("exp-shorts").value || "exclude";
@@ -158,8 +162,9 @@
   function renderFolders() {
     const search = $("exp-search").value.toLowerCase();
     const filter = $("exp-filter").value;
+    const market = state.batch?.request.market || $("exp-market").value;
     const signature = JSON.stringify([search,filter,state.selected,$("exp-market").value,
-      $("exp-shorts").value,state.batch?.request.short_policy,state.batch?.request.market,state.sources.map(s=>[s.id,s.native?.label,runFor(s.id)?.state || availability(s),variantCount(s.id),netPnl(s.id),folderWinRate(runFor(s.id)?.summary)])]);
+      $("exp-shorts").value,state.batch?.request.short_policy,state.batch?.request.market,state.sources.map(s=>[s.id,s.native?.label,s.native?.markets,Boolean(s.revision),availability(s),runFor(s.id)?.state,variantCount(s.id),netPnl(s.id),folderWinRate(runFor(s.id)?.summary)])]);
     if(signature === state.folderSignature) return;
     state.folderSignature = signature;
     const visible = state.sources.filter(source => {
@@ -167,8 +172,7 @@
       if (!(source.id + " " + source.title).toLowerCase().includes(search)) return false;
       if (filter === "ready") return availability(source) === "ready";
       if (filter === "source-rules") {
-        const complete = source.source_strategy_implemented === true;
-        return availability(source) === "ready" && complete && !source.revision;
+        return availability(source) === "ready" && hasCustomCode(source, market) && !source.revision;
       }
       return filter === "all" || status === filter;
     });
@@ -1125,8 +1129,8 @@
   });
   $("exp-search").addEventListener("input",renderFolders); $("exp-filter").addEventListener("change",renderFolders);
   $("exp-shorts").addEventListener("change",renderFolders);
-  const customSourceIds = () => state.catalogSources.filter(source => source.native?.label === "custom code" &&
-    (!source.native.markets || source.native.markets.includes($("exp-market").value))).map(source => source.id);
+  const customSourceIds = () => state.catalogSources.filter(source =>
+    hasCustomCode(source, $("exp-market").value)).map(source => source.id);
   function renderRunScope() {
     const scope = $("exp-run-scope").value;
     const unavailable = scope === "custom" && !customSourceIds().length;
