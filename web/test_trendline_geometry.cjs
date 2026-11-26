@@ -598,4 +598,25 @@ assert.ok(risk.width > 0 && risk.width === reward.width && risk.left === reward.
 assert.equal(reward.top + reward.height, risk.top);
 window.TVChart.unmount();
 
+const gapA = {zone_id: "1h-first", first_known_at: touch, start: touch - 900, end: touch + 900,
+  low: 96, high: 98, label: "IMBALANCE", color: "#a060df"};
+const gapB = {...gapA, zone_id: "1h-second", first_known_at: touch + 900, low: 104, high: 106};
+const palette = {background: "#080808", up: "#19f4b4", down: "#ff4961"};
+window.TVChart.mountCustom(host, {
+  source_id: "048-the-xau-cartel-1E25NS4grY", layout: "price", session_tz: "America/New_York",
+  candles: {"1h": fvgBars, "15m": fvgBars},
+  panels: [{id: "fvg-1h", title: "Formation", interval: "1h", palette, zones: [gapA, gapB]},
+    {id: "fvg-retests", title: "Retest", interval: "15m", palette, zones: [gapA, gapB]}],
+}, {time: touch + 900, evidence: {zone_id: "1h-first"}});
+flushLayouts();
+assert.equal(host.children[0].children[0].value, "1h-first");
+assert.equal(host.children[0].children[0].children.length, 2);
+let gapRectangles = 0;
+charts.at(-1).allSeries[0].primitives[0].paneViews()[0].renderer().draw({useMediaCoordinateSpace(draw) {
+  draw({context: {save() {}, restore() {}, setLineDash() {}, strokeRect() {}, fillText() {},
+    measureText: label => ({width: label.length * 7}), fillRect() { gapRectangles++; }}});
+}});
+assert.equal(gapRectangles, 1);
+window.TVChart.unmount();
+
 console.log('Bundled-library rail geometry, fill markers, risk and target areas, and pane lifecycle checks passed');

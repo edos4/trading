@@ -29,6 +29,41 @@ from utils.logger import log
 KINDS = {"signals", "trades", "positions", "outcomes", "logs"}
 
 
+def _native_chart(saved: dict, *, show_all_fills: bool) -> dict | None:
+    """Annotate the saved Z-score chart using decisions and fills from its own sample."""
+    chart = saved["custom_chart"]
+    if not chart or chart["layout"] != "oscillator":
+        return chart
+    purposes = {"entry-queued": "entry", "exit-queued": "exit", "ineligible": "blocked"}
+    panels = []
+    for panel in chart["panels"]:
+        variants = set(panel.get("trade_variants", []))
+        markers = list(panel.get("markers", []))
+        for signal in saved["signals"]:
+            purpose = purposes.get(signal["status"])
+            if signal["variant"] not in variants or purpose is None:
+                continue
+            buy = signal["action"] == "BUY"
+            markers.append({"time": signal["time"], "text": f"{'Buy' if buy else 'Sell'} {purpose}",
+                            "color": "#aeb8c8" if purpose == "blocked" else ("#32ffd1" if buy else "#ff6978"),
+                            "shape": "arrowUp" if buy else "arrowDown",
+                            "position": "belowBar" if buy else "aboveBar"})
+        if show_all_fills:
+            for holding in (*saved["trades"], *saved["positions"]):
+                if holding["variant"] not in variants:
+                    continue
+                long = holding["action"] == "BUY"
+                fills = [(holding.get("entry_bar_time", holding["entry_time"]), long)]
+                if "exit_time" in holding:
+                    fills.append((holding["time"], not long))
+                for stamp, buy in fills:
+                    markers.append({"time": stamp, "text": "Buy fill" if buy else "Sell fill",
+                                    "color": "#77c9ff", "shape": "circle",
+                                    "position": "belowBar" if buy else "aboveBar"})
+        panels.append({**panel, "markers": markers})
+    return {**chart, "panels": panels}
+
+
 def _study_price_lines(source: dict, record: dict, readings: dict | None, frame, visible: set[str]) -> list[dict]:
     """Draw native price indicators only when their values match the frozen decision."""
     if source.get("revision") or source.get("number") not in adapters.SPECS or not readings:
@@ -353,6 +388,13 @@ def register_experiment_routes(app, templates, ctx) -> None:
         except Exception as exc:
             return _failure(exc)
 
+    @app.get("/api/experiments/runs/{batch_id}/status")
+    async def api_run_status(batch_id: str, _user: str = Depends(require_login)):
+        try:
+            return await asyncio.to_thread(get_service().status, batch_id)
+        except Exception as exc:
+            return _failure(exc)
+
     @app.get("/api/experiments/runs/{batch_id}")
     async def api_status(batch_id: str, _user: str = Depends(require_login)):
         try:
@@ -455,7 +497,8 @@ def register_experiment_routes(app, templates, ctx) -> None:
                                                 saved["evidence"]["session_tz"])
                     if stream.digest != saved["input_digests"][interval]:
                         raise ValueError(f"Saved chart input does not match frozen {interval} history for {symbol}")
-                return {"custom_chart": saved["custom_chart"], "coverage": saved["coverage"],
+                chart = _native_chart(saved, show_all_fills=not evidence)
+                return {"custom_chart": chart, "coverage": saved["coverage"],
                         "study_label": source["native"]["label"], "replay_id": batch_id,
                         "event_evidence": evidence.get("evidence") or evidence.get("exit_trigger"),
                         "record": {**evidence, "cursor": record} if evidence else {}}

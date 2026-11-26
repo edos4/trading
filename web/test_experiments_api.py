@@ -20,6 +20,12 @@ from core.test_experiments import bars
 from core.test_experiment_coding_provider import completion
 
 
+def _unannotated(chart):
+    """Saved chart without the decision/fill markers the endpoint adds on read."""
+    return {**chart, "panels": [{key: value for key, value in panel.items() if key != "markers"}
+                                for panel in chart["panels"]]}
+
+
 @pytest.fixture
 def app_client(tmp_path):
     service = ExperimentService(ExperimentStore(tmp_path),enumerate_symbols=lambda *_:["SPY"],loader=lambda *_:bars())
@@ -72,7 +78,8 @@ def test_page_catalog_and_auth(app_client):
     assert len(client.get("/api/experiments/catalog").json()["sources"]) == 449
     anonymous = TestClient(app)
     for path in ("/experiments","/api/experiments/catalog","/api/experiments/runs",
-                 "/api/experiments/runs/nope", "/api/experiments/sources/nope",
+                 "/api/experiments/runs/nope", "/api/experiments/runs/nope/status",
+                 "/api/experiments/sources/nope",
                  "/api/experiments/sources/nope/video",
                  "/api/experiments/runs/nope/folders/nope/records",
                  "/api/experiments/runs/nope/folders/nope/chart?symbol=SPY",
@@ -81,6 +88,22 @@ def test_page_catalog_and_auth(app_client):
         assert anonymous.get(path).status_code == 401
     assert anonymous.post("/api/experiments/runs",json={}).status_code == 401
     assert anonymous.post("/api/experiments/runs/nope/cancel").status_code == 401
+
+
+def test_status_endpoint_omits_manifest_summaries_and_request(app_client):
+    client, _, service = app_client
+    batch, _ = service.store.create(
+        {"start_date": "2024-01-01", "end_date": "2024-02-01", "idempotency_key": "status-probe"},
+        [{"id": "one", "availability": "ready"}])
+    response = client.get(f"/api/experiments/runs/{batch}/status")
+    assert response.status_code == 200
+    body = response.json()
+    assert body["id"] == batch and body["state"] == "queued"
+    assert "sources" not in body and "request" not in body and "manifest" not in body
+    assert [run["source"] for run in body["runs"]] == ["one"]
+    assert "summary" not in body["runs"][0]
+    assert body["counts"] == {"queued": 1}
+    assert client.get("/api/experiments/runs/missing/status").status_code == 404
 
 
 def test_start_validation_and_unknown_ids(app_client):
@@ -603,7 +626,8 @@ def test_start_all_forms_include_native_ordinary_and_blocked_rows(app_client, tm
         time.sleep(0.025)
     assert batch["state"] == "completed-with-blockers"
     assert batch["progress"]["custom_workers"] == 6
-    assert batch["progress"]["ordinary_workers"] == 9
+    ready = [s for s in batch["sources"] if s.get("availability") == "ready"]
+    assert batch["progress"]["ordinary_workers"] == len([s for s in ready if not s.get("native")])
     assert len(reads) == 1
     manifest = {s["id"]: s for s in batch["sources"]}
     assert {key for key, s in manifest.items() if s.get("native")} == PROGRAMS.keys()
@@ -617,7 +641,7 @@ def test_start_all_forms_include_native_ordinary_and_blocked_rows(app_client, tm
         folder = f"{url}/folders/{key}"
         chart = client.get(folder + "/chart", params={"symbol": "SPY"}).json()["custom_chart"]
         assert chart["implementation"] == "custom code"
-        assert chart == current.store.result(batch_id, key, "SPY")["custom_chart"]
+        assert _unannotated(chart) == _unannotated(current.store.result(batch_id, key, "SPY")["custom_chart"])
         records = client.get(folder + "/records", params={"kind": "signals"}).json()["rows"]
         assert by_id[key]["summary"]["kind"] == "trades"
         assert all(row["first_known_at"] for row in records)
@@ -642,7 +666,10 @@ def test_native_indicator_keeps_chart_without_signals_and_exports_frozen_result(
     root = f"/api/experiments/runs/{batch['id']}/folders/{SOURCE_ID}"
     saved = service.store.result(batch["id"], SOURCE_ID, "SPY")
     assert batch["state"] == "completed"
-    assert saved["performance"] == {"bullish-alignment": {"net_pnl": 0, "win_rate": None}}
+    assert saved["performance"] == {
+        "bullish-alignment": {"net_pnl": 0, "win_rate": None},
+        "bullish-alignment-ema20-exit": {"net_pnl": 0, "win_rate": None},
+    }
     assert saved["trades"] == saved["signals"] == []
     detail = client.get(root).json()
     assert detail["run"]["summary"]["chart_symbols"] == ["SPY"]
@@ -712,7 +739,8 @@ def test_353_pullback_chart_keeps_the_research_signal_and_fill_timestamps(app_cl
     batch = service.submit(BatchRequest(start_date=inputs.start_date, end_date=inputs.end_date,
                                         source_ids=[SOURCE_ID], idempotency_key="pullback-chart"), background=False)
     root = f"/api/experiments/runs/{batch['id']}/folders/{SOURCE_ID}"
-    trade, = client.get(root + "/records?kind=trades").json()["rows"]
+    trade, = [row for row in client.get(root + "/records?kind=trades").json()["rows"]
+              if row["variant"] == "bullish-alignment"]
     response = client.get(root + "/chart", params={"symbol": inputs.symbol, "record": trade["cursor"]})
     assert response.status_code == 200, response.text
     record = response.json()["record"]
@@ -752,12 +780,12 @@ def test_native_holdout_record_selects_its_frozen_timestamped_chart(app_client, 
     later = client.get(root + f"/records?kind=holdout-signals&chronological=true&after={record['next']}").json()
     assert later["rows"][0]["timestamp"] >= record["rows"][0]["timestamp"]
     training_chart = client.get(root + "/chart?symbol=SPY").json()["custom_chart"]
-    assert training_chart == saved["custom_chart"]
+    assert _unannotated(training_chart) == _unannotated(saved["custom_chart"])
     guide, = training_chart["panels"][0]["guides"]
     assert guide["kind"] == "highs" and guide["first_known_at"] == bars[55].available_at
     response = client.get(root + f"/chart?symbol=SPY&sample=training&record={cursor}")
     assert response.status_code == 200, response.text
-    assert response.json()["custom_chart"] == saved["holdout"]["custom_chart"]
+    assert _unannotated(response.json()["custom_chart"]) == _unannotated(saved["holdout"]["custom_chart"])
     assert guide not in response.json()["custom_chart"]["panels"][0]["guides"]
     assert client.get(root + f"/chart?symbol=QQQ&record={cursor}").status_code == 400
     samples = [json.loads(text) for text in client.get(root + "/export").text.splitlines()]

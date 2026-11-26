@@ -471,15 +471,56 @@ window.TVChart = (function createTVChart(preferences = {}) {
       levels: new Map(osc.line.data.map(row => [row.time, row.value]))};
   }
 
-  function mountCustom(el, spec, record = {}) {
+  function mountCustom(el, spec, record = {}, selectedGap) {
     unmount();
     const grid = el.ownerDocument.createElement("div");
     grid.className = spec.layout === "poster-grid" ? "exp-custom-chart exp-custom-poster" : "exp-custom-chart";
     el.replaceChildren(grid);
     const charts = [];
     const selectedTime = record.evidence?.["4h_time"] ?? record.time ?? record.entry_bar_time ?? record.entry_time;
+    let gap;
+    if (spec.source_id === "048-the-xau-cartel-1E25NS4grY") {
+      const gaps = spec.panels.filter(panel => panel.id !== "fvg-retests").flatMap(panel =>
+        (panel.zones || []).map(zone => ({...zone, interval: panel.interval,
+          key: zone.zone_id ?? `${panel.interval}-${zone.first_known_at}`})));
+      gaps.sort((a, b) => b.first_known_at - a.first_known_at);
+      const evidence = record.evidence || {};
+      gap = gaps.find(item => item.key === selectedGap) ||
+        gaps.find(item => item.key === evidence.zone_id ||
+          (item.first_known_at === evidence.formed_at && item.interval === evidence.formation)) ||
+        gaps.find(item => selectedTime == null || item.first_known_at <= selectedTime) || gaps.at(-1);
+      if (gap) {
+        const label = el.ownerDocument.createElement("label");
+        label.textContent = "Fair value gap ";
+        const select = el.ownerDocument.createElement("select");
+        const format = new Intl.DateTimeFormat(undefined, {
+          timeZone: spec.session_tz, dateStyle: "medium", timeStyle: "short",
+        });
+        for (const item of gaps) {
+          const option = el.ownerDocument.createElement("option");
+          option.value = item.key;
+          option.textContent = `${item.interval} · ${item.label} · ${format.format(item.first_known_at * 1000)}`;
+          select.append(option);
+        }
+        select.value = gap.key;
+        select.addEventListener("change", () => mountCustom(el, spec, {}, select.value));
+        label.append(select);
+        el.replaceChildren(label, grid);
+      }
+    }
     let moving = false;
-    for (const panel of spec.panels) {
+    for (const original of spec.panels) {
+      if (gap && original.interval !== gap.interval && original.id !== "fvg-retests") continue;
+      let panel = original;
+      if (gap) {
+        const retests = original.id === "fvg-retests";
+        const zones = (original.zones || []).filter(zone => zone.zone_id ? zone.zone_id === gap.key :
+          retests ? zone.label.startsWith(gap.interval + " ") && zone.low === gap.low && zone.high === gap.high &&
+            zone.first_known_at >= gap.first_known_at : zone.first_known_at === gap.first_known_at);
+        const markers = (original.markers || []).filter(marker => marker.zone_id ? marker.zone_id === gap.key :
+          !retests && marker.first_known_at === gap.first_known_at);
+        panel = {...original, zones, markers};
+      }
       const marksTrade = panel.trade_variants ? panel.trade_variants.includes(record.variant) : record.variant === panel.id;
       const card = el.ownerDocument.createElement("section");
       card.className = "exp-custom-panel";
@@ -574,6 +615,15 @@ window.TVChart = (function createTVChart(preferences = {}) {
         attachPainter(price, ({context}) => paintCustomPrice(context, pane, price, panel, record.time, tradeZones));
       }
       pane.timeScale().fitContent();
+      if (gap && bars.length) {
+        const focus = panel.id === "fvg-retests" ? selectedTime ?? panel.markers[0]?.time ?? gap.first_known_at : gap.start;
+        const index = bars.findIndex(bar => bar.time >= focus);
+        const center = index < 0 ? bars.length - 1 : index;
+        if (bars.length > 40) pane.timeScale().setVisibleLogicalRange({
+          from: Math.max(0, Math.min(center - 16, bars.length - 40)),
+          to: Math.min(bars.length - 1, Math.max(center + 23, 39)),
+        });
+      }
       charts.push({pane, series: price, interval: panel.interval,
         levels: new Map(bars.map(bar => [bar.time, bar.close])), bars});
       if (panel.oscillator) charts.push(mountOscillator(card, panel, options, selectedTime));
