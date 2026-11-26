@@ -7,7 +7,7 @@ from statistics import fmean, pstdev
 from typing import Callable, Iterable
 
 from core.experiments.replay import Cancelled
-from core.independent_experiments.contracts import Bar, RunInputs
+from core.independent_experiments.contracts import Bar, PivotPair, RunInputs
 from core.independent_experiments.output import line
 
 
@@ -73,6 +73,29 @@ def oscillator(points: list[ZPoint], extreme: float) -> dict:
                                         {"name": "Momentum", "value": point.momentum, "change": point.acceleration}]}
                            for point in points]},
     }
+
+
+def confirmed_price_pivots(points: list[ZPoint], cancelled: Callable[[], bool]) -> tuple[PivotPair, ...]:
+    """Pair strict neighboring price swings at the next completed bar."""
+    pairs = []
+    last_high = last_low = None
+    for index in range(1, len(points) - 1):
+        if index % 128 == 0 and cancelled():
+            raise Cancelled()
+        left, pivot, right = points[index - 1], points[index], points[index + 1]
+        if not pivot.ready:
+            continue
+        if pivot.bar.high > max(left.bar.high, right.bar.high):
+            if last_high is not None:
+                pairs.append(PivotPair(kind="highs", first_opened_at=last_high, second_opened_at=pivot.bar.opened_at,
+                                       first_known_at=right.bar.available_at))
+            last_high = pivot.bar.opened_at
+        if pivot.bar.low < min(left.bar.low, right.bar.low):
+            if last_low is not None:
+                pairs.append(PivotPair(kind="lows", first_opened_at=last_low, second_opened_at=pivot.bar.opened_at,
+                                       first_known_at=right.bar.available_at))
+            last_low = pivot.bar.opened_at
+    return tuple(pairs)
 
 
 def divergence_guides(inputs: RunInputs, points: list[ZPoint]) -> list[dict]:

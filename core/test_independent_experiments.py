@@ -380,10 +380,16 @@ def test_110_opposite_edges_can_both_fill_to_the_midpoint(mirror):
     assert closed["exit_reason"] == "setup-target" and closed["exit_reference_price"] == 110
 
 
-def test_056_population_reversion_and_causality():
-    from core.independent_experiments import exp_056_rolling_z as program
+@pytest.fixture
+def program(number):
+    from core.independent_experiments import exp_056_rolling_z, exp_145_z_trend
 
-    inputs = fixture_inputs("056")
+    return {"056": exp_056_rolling_z, "145": exp_145_z_trend}[number]
+
+
+@pytest.mark.parametrize("number", ["056", "145"])
+def test_z_population_reversion_and_causality(number, program):
+    inputs = fixture_inputs(number)
     output = program.run(inputs, cancelled=lambda: False)
     rows = output["custom_chart"]["panels"][0]["oscillator"]["table"]["rows"]
     flat, = [row for row in rows if row["time"] == inputs.stream("4h").bars[49].opened_at]
@@ -408,13 +414,13 @@ def test_056_population_reversion_and_causality():
     future = _change_bar(inputs, "4h", last.opened_at, close=last.low)
     updated = program.run(future, cancelled=lambda: False)["custom_chart"]["panels"][0]["oscillator"]["table"]["rows"]
     assert updated[:-1] == rows[:-1]
-    _assert_cli_parity(program, "056")
+    _assert_cli_parity(program, number)
 
 
-def test_056_divergence_waits_for_pivot_confirmation():
-    from core.independent_experiments.exp_056_rolling_z import run
-
-    inputs = fixture_inputs("056")
+@pytest.mark.parametrize("number", ["056", "145"])
+def test_z_divergence_waits_for_pivot_confirmation(number, program):
+    run = program.run
+    inputs = fixture_inputs(number)
     bars = inputs.stream("4h").bars
     inputs = _change_bar(inputs, "4h", bars[51].opened_at, high=112)
     inputs = _change_bar(inputs, "4h", bars[54].opened_at, high=113)
@@ -438,10 +444,10 @@ def test_056_divergence_waits_for_pivot_confirmation():
         assert all(item["price"][-1]["time"] != bars[last].opened_at for item in earlier_guides)
 
 
-def test_056_trend_and_adverse_reversion_exit_use_completed_z():
-    from core.independent_experiments.exp_056_rolling_z import run
-
-    inputs = fixture_inputs("056")
+@pytest.mark.parametrize("number", ["056", "145"])
+def test_z_trend_and_adverse_reversion_exit_use_completed_z(number, program):
+    run = program.run
+    inputs = fixture_inputs(number)
     bars = inputs.stream("4h").bars
     trend_tape = _change_bar(inputs, "4h", bars[52].opened_at, close=114, high=115)
     trend, = [row for row in run(trend_tape, cancelled=lambda: False)["signals"]
@@ -464,10 +470,10 @@ def test_056_trend_and_adverse_reversion_exit_use_completed_z():
     ("baseline", 50, 2), ("major-fx", 60, 1.8), ("crypto", 30, 2.5),
     ("gold", 40, 2), ("spy-qqq", 50, 1.6),
 ])
-def test_056_presets_apply_to_the_indicator_and_chart(preset, lookback, extreme):
-    from core.independent_experiments.exp_056_rolling_z import run
-
-    inputs = fixture_inputs("056").model_copy(update={"preset": preset})
+@pytest.mark.parametrize("number", ["056", "145"])
+def test_z_presets_apply_to_the_indicator_and_chart(number, program, preset, lookback, extreme):
+    run = program.run
+    inputs = fixture_inputs(number).model_copy(update={"preset": preset})
     output = run(inputs, cancelled=lambda: False)
     assert output["evidence"]["preset"] == preset
     assert output["evidence"]["settings"] == {"lookback": lookback, "smoothing": 3, "extreme": extreme}
@@ -475,10 +481,9 @@ def test_056_presets_apply_to_the_indicator_and_chart(preset, lookback, extreme)
     assert (bands["lower"], bands["upper"]) == (-extreme, extreme)
 
 
-def test_z_confluence_uses_completed_frames():
-    from core.independent_experiments import exp_056_rolling_z as program
-
-    inputs = fixture_inputs("056")
+@pytest.mark.parametrize("number", ["056", "145"])
+def test_z_confluence_uses_completed_frames(number, program):
+    inputs = fixture_inputs(number)
     output = program.run(inputs, cancelled=lambda: False)
     confluence = [row for row in output["logs"] if row["status"] == "aligned-extremes"]
     assert confluence
@@ -532,6 +537,7 @@ def test_145_anchored_divergence_and_table():
     row, = [row for row in table["rows"] if row["time"] == second.opened_at]
     assert row["metrics"][0]["value"] > 0 > row["metrics"][0]["change"]
     assert row["metrics"][1]["value"] == row["metrics"][0]["change"]
+    assert guide["momentum_at_pivots"][-1] == row["metrics"][1]["value"]
     assert "frames/24-0252.95s.jpg" in evaluated["custom_chart"]["frames"]
     _assert_cli_parity(program, "145")
 
