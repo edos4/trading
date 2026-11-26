@@ -17,7 +17,7 @@ from core.independent_experiments.output import candles, chart_spec, evidence_ro
 SOURCE_ID = "048-the-xau-cartel-1E25NS4grY"
 REQUIREMENTS: tuple[Interval, ...] = ("4h", "1h", "15m")
 SOURCE = {
-    "id": SOURCE_ID, "version": "048-fvg-retest-v3", "code_sha256": file_digest(__file__),
+    "id": SOURCE_ID, "version": "048-fvg-retest-v5", "code_sha256": file_digest(__file__),
     "video_sha256": "85ff8a81454f8105098fe1c133c39d1c23cb7dd0cbe9c8887fb19ec189fdaf4b",
     "writeup_sha256": "37927be228fa5e3501801c29a8775edc3dd77605b5a90909e12c0d9997054ad5",
     "example_instrument": "Gold lesson (illustrated examples)",
@@ -51,7 +51,8 @@ EVIDENCE = (
                  "No numerical rejection or inverse-trade trigger. Geometric observations cannot identify an executable order.",
                  "_track", "test_048_geometry_and_later_retests"),
     evidence_row("048.context", "Unresolved", QUALITY,
-                 "Displacement, break of structure after a sweep, freshness and trend are illustrated. Thresholds, swing anchors, lookbacks and trend definition are open.",
+                 "The source asks for displacement, a sweep followed by a structure break, freshness and trend alignment. "
+                 "The geometry replay does not screen trades by those criteria because the thresholds and anchors are unspecified.",
                  "_gap", "test_048_geometry_and_later_retests"),
     evidence_row("048.stop", "Unresolved", ENTRY + " and video 140.50s",
                  "Detailed stop below candle 1, recap beyond the gap. Buffer and recent-high selection are unspecified. Risk and target boxes require their actual levels.",
@@ -65,7 +66,8 @@ ASSUMPTIONS = (
     "The limit book attempts the first executable midpoint return after formation. Fill at an eligible opening price or at the limit. "
     "A wick-only fill is recorded at the bar close. On that bar a stop can fill, while the target waits for a later bar. "
     "Shared-cash admission for a limit uses the first observed executable touch.",
-    "Stop 0.1% beyond candle 1's wick. Target the extreme of the last 20 formation bars available at formation. "
+    "The replay uses the detailed candle-1 stop reference with a 0.1% buffer. "
+    "For the recent swing objective it uses the extreme of the last 20 formation bars, including candle 3. "
     "Skip a rejection if its bar touches the stop or closes at or beyond the target. Exit after at most 20 sessions.",
     "If a bar confirms multiple zones of the same timeframe, use the most recently formed zone. "
     "A close beyond the far edge invalidates the setup. Inverse zones remain chart annotations.",
@@ -117,6 +119,7 @@ def _track(inputs: RunInputs, output: ExperimentOutput, zone: dict, timing: tupl
     original = {"start": first.opened_at, "end": timing[-1].opened_at, "low": lower, "high": upper,
                 "middle": midway, "label": "IMBALANCE" if bull else "BEARISH FVG",
                 "color": PURPLE if bull else RED, "first_known_at": zone["formed_at"]}
+    original["zone_id"] = zone["zone_id"]
     overlays.append(original)
     touched = midpoint_touched = invalidated = inverse_touched = entry_triggered = limit_reached = False
     side = 1 if bull else -1
@@ -179,6 +182,8 @@ def _track(inputs: RunInputs, output: ExperimentOutput, zone: dict, timing: tupl
                                            {**zone, "zone_touched": touched, "midpoint_touched": midpoint_touched,
                                             "midpoint_limit_reached": limit_reached, "invalidated": invalidated,
                                             "inverse_retested": inverse_touched}))
+    for item in markers:
+        item["zone_id"] = zone["zone_id"]
     return overlays, markers, tracked_in_window
 
 
@@ -224,13 +229,13 @@ def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput
             for n, bar in enumerate((first, second, third), 1):
                 visible[bar.opened_at] = bar
                 label = marker(bar, str(n), GOLD, shape="number", price=bar.low if n < 3 else bar.high)
-                label["first_known_at"] = third.available_at
+                label.update(first_known_at=third.available_at, zone_id=zone["zone_id"])
                 numbers.append(label)
             zones.append({"start": second.opened_at, "end": bars[-1].opened_at, "low": zone["gap_low"],
                           "high": zone["gap_high"], "middle": zone["midpoint"],
                           "label": "IMBALANCE" if zone["direction"] == "BULLISH" else "BEARISH FVG",
                           "color": PURPLE if zone["direction"] == "BULLISH" else RED,
-                          "first_known_at": zone["formed_at"]})
+                          "first_known_at": zone["formed_at"], "zone_id": zone["zone_id"]})
             if in_range:
                 event = observation(inputs, third, name, zone["direction"], "gap-formed", zone)
                 output["logs"].insert(before, event)

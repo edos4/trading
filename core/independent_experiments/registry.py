@@ -17,10 +17,10 @@ PROGRAMS = {
 _DESCRIPTIONS = (
     (exp_048_fvg_retest, "1h and 4h fair-value gaps with separate midpoint-limit and 15m rejection replays"),
     (exp_056_rolling_z, "4h Rolling Z-score reversion and trend trades with divergence guides"),
-    (exp_110_prior_day_box, "15m prior-day range rejection trades targeting the midpoint"),
+    (exp_110_prior_day_box, "15m prior-day range rejection with midpoint and 2R targets"),
     (exp_145_z_trend, "4h Rolling Z-Score Trend reversion and trend trades with divergence guides"),
-    (exp_353_ema_pullback, "Bullish 20/50/100 EMA alignment and pullback replay on 1h or 4h bars"),
-    (exp_406_ema_panels, "Four long-only EMA books in the source poster’s order"),
+    (exp_353_ema_pullback, "Bullish EMA pullbacks on 1h or 4h bars with EMA50 and EMA20 exit comparisons"),
+    (exp_406_ema_panels, "Four long-only EMA books and an EMA100 entry-filter comparison"),
 )
 DESCRIPTORS = {
     module.SOURCE_ID: {

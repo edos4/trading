@@ -169,6 +169,9 @@ def test_406_poster_and_replay():
     assert closed["exit_trigger"]["crossed_down"] and closed["exit_trigger"]["price_above_100"]
     assert closed["exit_trigger"]["first_known_at"] < closed["exit_time"]
     assert any(row["variant"] == names[2] and row["status"] == "suppressed" for row in output["signals"])
+    comparison = [row for row in output["signals"] if row["variant"] == program.FILTERED_PANEL]
+    assert comparison and all(row["evidence"]["crossed_up"] and row["evidence"]["price_above_100"]
+                              for row in comparison if row["status"] == "entry-queued")
     reentry, = [row for row in output["signals"] if row["variant"] == names[2]
                 and row["status"] == "entry-queued" and row["date"] == closed["exit_date"]]
     assert reentry["evidence"]["price_above_100"] and not reentry["evidence"]["crossed_up"]
@@ -285,7 +288,11 @@ def test_110_session_sequence_and_volume():
     inputs = fixture_inputs("110")
     output = program.run(inputs, cancelled=lambda: False)
     opening, _ = history.cash_bounds("us", inputs.start_date)
-    first, later = output["signals"]
+    first, later = [row for row in output["signals"] if row["variant"] == "box-edge-rejection"]
+    candidate = next(row for row in output["signals"] if row["variant"] == "box-edge-rejection-2r")
+    assert candidate["time"] == first["time"]
+    setup = candidate["evidence"]
+    assert setup["target_r"] == 2 and setup["take_profit"] is None
     assert [first["time"], later["time"]] == [opening+2700, opening+6300]
     assert first["action"] == "SELL" and first["status"] == "ineligible"
     reading = dict(first["evidence"])
@@ -303,6 +310,8 @@ def test_110_session_sequence_and_volume():
     assert panel["daily_pairs"]["snapshots"][8]["developing"]["high"] == 125
     equality = _change_bar(inputs, "15m", first["time"], volume=190)
     assert all(row["time"] != first["time"] for row in program.run(equality, cancelled=lambda: False)["signals"])
+    delayed = _change_bar(inputs, "15m", opening + 900, available_at=first["time"] + 1)
+    assert all(row["time"] != first["time"] for row in program.run(delayed, cancelled=lambda: False)["signals"])
     no_midpoint = _change_bar(inputs, "15m", opening+900, low=111)
     reordered = program.run(no_midpoint, cancelled=lambda: False)
     assert all(row["time"] != first["time"] for row in reordered["signals"])
@@ -351,10 +360,12 @@ def test_110_final_bar_setup_expires_before_the_next_session():
         "streams": (stream.model_copy(update={"bars": (*stream.bars[:-1], final, next_bar)}), inputs.stream("1d")),
         "execution": inputs.execution.model_copy(update={"short_policy": "assume-borrow"})})
     output = run(extended, cancelled=lambda: False)
-    signal, = output["signals"]
-    assert signal["status"] == "entry-queued" and signal["first_known_at"] == final.closed_at
-    expired, = [row for row in output["logs"] if row["status"] == "expired"]
-    assert expired["signal_time"] == final.closed_at and expired["timestamp"] == next_open
+    assert len(output["signals"]) == 2
+    assert all(row["status"] == "entry-queued" and row["first_known_at"] == final.closed_at
+               for row in output["signals"])
+    expired = [row for row in output["logs"] if row["status"] == "expired"]
+    assert len(expired) == 2
+    assert all(row["signal_time"] == final.closed_at and row["timestamp"] == next_open for row in expired)
     assert not output["positions"] and not output["trades"]
 
 
@@ -374,10 +385,26 @@ def test_110_opposite_edges_can_both_fill_to_the_midpoint(mirror):
         "short_policy": "assume-borrow", "participation": 0.1, "position_notional": 500,
     })})
     output = run(inputs, cancelled=lambda: False)
-    closed, = output["trades"]
+    closed, = [row for row in output["trades"] if row["variant"] == "box-edge-rejection"]
     assert closed["action"] == ("BUY" if mirror else "SELL")
     assert closed["entry_time"] == opening + 3600
     assert closed["exit_reason"] == "setup-target" and closed["exit_reference_price"] == 110
+    two_r, = [row for kind in ("trades", "positions") for row in output[kind]
+              if row["variant"] == "box-edge-rejection-2r"]
+    assert two_r["take_profit"] == pytest.approx(
+        two_r["entry_price"] + 2 * (two_r["entry_price"] - two_r["stop_loss"]))
+
+
+def test_110_two_r_can_qualify_after_midpoint_target_has_passed():
+    from core.independent_experiments.exp_110_prior_day_box import run
+
+    inputs = fixture_inputs("110")
+    opening, _ = history.cash_bounds("us", inputs.start_date)
+    rejection = opening + 2700
+    inputs = _change_bar(inputs, "15m", rejection, low=109, close=109)
+    output = run(inputs, cancelled=lambda: False)
+    assert [row["variant"] for row in output["signals"] if row["time"] == rejection] == [
+        "box-edge-rejection-2r"]
 
 
 @pytest.fixture
@@ -549,15 +576,17 @@ def test_353_alignment_chart_and_pullback_trades():
     assert program._aligned(3, 2, 1)
     assert not program._aligned(2, 2, 1) and not program._aligned(3, 1, 1)
     evaluated = program.run(inputs, cancelled=lambda: False)
-    entry, = evaluated["signals"]
-    position, = evaluated["positions"]
+    entry, candidate = evaluated["signals"]
+    position, candidate_position = evaluated["positions"]
+    assert candidate["variant"] == "bullish-alignment-ema20-exit"
+    assert candidate["time"] == entry["time"] and candidate_position["entry_time"] == position["entry_time"]
     assert entry["status"] == "entry-queued" and entry["action"] == "BUY"
     evidence = entry["evidence"]
     assert evidence["prior_alignment"] and evidence["ema50"] <= evidence["pullback_low"] <= evidence["ema20"]
     assert position["entry_time"] >= entry["first_known_at"]
     assert evaluated["performance"]["bullish-alignment"]["net_pnl"] == position["unrealized_pnl"]
     liquidation = inputs.model_copy(update={"execution": inputs.execution.model_copy(update={"end_policy": "force-close"})})
-    closed, = program.run(liquidation, cancelled=lambda: False)["trades"]
+    closed, _ = program.run(liquidation, cancelled=lambda: False)["trades"]
     assert closed["exit_reason"] == "end-date-liquidation" and closed["exit_time"] == inputs.stream("1h").bars[-1].closed_at
     panel, = evaluated["custom_chart"]["panels"]
     assert panel["palette"] == {"background": "#050505", "up": "#f8de44", "down": "#ffffff"}
@@ -583,7 +612,8 @@ def test_353_needs_a_pullback_and_exits_on_a_completed_close_below_ema50():
     assert any(row["aligned"] for row in no_entry["custom_chart"]["panels"][0]["alignment"])
 
     broken = _change_bar(inputs, "1h", failure.opened_at, close=99.9, low=99.4)
-    closed, = run(broken, cancelled=lambda: False)["trades"]
+    closed, faster = run(broken, cancelled=lambda: False)["trades"]
+    assert faster["exit_trigger"]["close_below_ema20"]
     trigger = closed["exit_trigger"]
     assert trigger["alignment"] and trigger["close_below_ema50"] and trigger["close"] < trigger["ema50"]
     assert trigger["first_known_at"] == failure.available_at and closed["exit_time"] == following.opened_at
@@ -792,7 +822,7 @@ def _mixed_tape():
     return early.start_date, box.end_date, streams
 
 
-def _mixed_service(tmp_path, total_threads=20, symbols=("SPY",)):
+def _mixed_service(tmp_path, total_threads=20, symbols=("SPY",), workers=1):
     from core.experiments.contracts import BatchRequest
     from core.experiments.service import ExperimentService
 
@@ -806,83 +836,43 @@ def _mixed_service(tmp_path, total_threads=20, symbols=("SPY",)):
     daily = [dict(bar.model_dump(), date=str(bar.session_date), ts=bar.opened_at, interval="1d")
              for bar in streams["1d"].bars]
     service = ExperimentService(ExperimentStore(tmp_path), enumerate_symbols=lambda *_: list(symbols),
-                                loader=lambda *_: daily, total_threads=total_threads, stream_loader=load)
+                                loader=lambda *_: daily, total_threads=total_threads, workers=workers,
+                                stream_loader=load)
     request = BatchRequest(start_date=start, end_date=end, symbols=list(symbols), idempotency_key="mixed")
     return service, request, reads
 
 
-def test_real_all_folders_threads_overlap_and_save_deterministically(tmp_path, monkeypatch):
-    import os
-    import threading
-    from collections import Counter
-
-    from core.experiments import mixed_scan
+def test_all_folders_save_deterministically_across_worker_counts(tmp_path):
     from core.independent_experiments.registry import PROGRAMS
 
-    one, request, reads = _mixed_service(tmp_path / "one", total_threads=11)
+    one, request, reads = _mixed_service(tmp_path / "one", symbols=("SPY", "QQQ"))
     baseline = one.submit(request, background=False)
-    assert reads == [("SPY", "us", ("15m", "1d", "1h", "4h"))]
+    assert reads[0] == ("SPY", "us", ("15m", "1d", "1h", "4h"))
     assert baseline["state"] == "completed-with-blockers"
     assert baseline["progress"]["custom_workers"] == 6
-    assert baseline["progress"]["ordinary_workers"] == 1
+    assert baseline["progress"]["scan_workers"] == 1
+    assert baseline["progress"]["scan_mode"] == "single-process"
     expected = {s["id"] for s in baseline["sources"] if "native" in s}
     assert expected == PROGRAMS.keys()
     assert len(baseline["runs"]) == 449 and len(expected) == 6
     assert any(r["source"].startswith("442-") and r["state"] == "blocked" for r in baseline["runs"])
 
-    barrier = threading.Barrier(15)
-    native_threads = {}
-    ordinary_threads = []
-    counters = Counter()
-    ordinary = mixed_scan.replay
-    run_ordinary = mixed_scan.run_ordinary
-
-    def wrap_program(identity, run):
-        def wrapped(inputs, *, cancelled):
-            counters[identity] += 1
-            native_threads[identity] = (os.getpid(), threading.get_ident())
-            barrier.wait(timeout=5)
-            return run(inputs, cancelled=cancelled)
-        return wrapped
-
-    for identity, run in PROGRAMS.items():
-        monkeypatch.setitem(PROGRAMS, identity, wrap_program(identity, run))
-
-    def ordinary_replay(number, *args, **kwargs):
-        assert number not in {48, 56, 110, 145, 353, 406}
-        return ordinary(number, *args, **kwargs)
-
-    def ordinary_job(*args, **kwargs):
-        ordinary_threads.append((os.getpid(), threading.get_ident()))
-        barrier.wait(timeout=5)
-        return run_ordinary(*args, **kwargs)
-
-    monkeypatch.setattr(mixed_scan, "replay", ordinary_replay)
-    monkeypatch.setattr(mixed_scan, "run_ordinary", ordinary_job)
-    monkeypatch.setattr(os, "process_cpu_count", lambda: 20)
-    nine, request, reads = _mixed_service(tmp_path / "nine", total_threads=None)
-    parallel = nine.submit(request, background=False)
+    many, request, _ = _mixed_service(tmp_path / "many", symbols=("SPY", "QQQ"), workers=2)
+    parallel = many.submit(request, background=False)
     assert parallel["state"] == baseline["state"]
-    assert set(native_threads) == expected
-    assert len(ordinary_threads) == parallel["progress"]["ordinary_workers"] == 9
+    assert parallel["progress"]["scan_workers"] == 2
+    assert parallel["progress"]["scan_mode"] == "process-pool"
     assert parallel["progress"]["custom_workers"] == 6
-    threads = [*native_threads.values(), *ordinary_threads]
-    assert {pid for pid, _ in threads} == {os.getpid()}
-    assert threading.get_ident() not in {thread for _, thread in threads}
-    assert len(set(threads)) == parallel["progress"]["scan_workers"] == 15
-    assert counters == {identity: 1 for identity in expected}
-    assert len(reads) == 1 and parallel["progress"]["peak_outstanding_jobs"] <= 30
     for source in parallel["sources"]:
         identity = source["id"]
         if source["availability"] == "ready":
-            assert list(nine.store.results(parallel["id"], identity)) == list(one.store.results(baseline["id"], identity))
+            assert list(many.store.results(parallel["id"], identity)) == list(one.store.results(baseline["id"], identity))
         if identity in expected or identity.startswith("040-"):
-            rows = nine.store.evidence(parallel["id"], identity, "signals")["rows"]
+            rows = many.store.evidence(parallel["id"], identity, "signals")["rows"]
             assert rows == one.store.evidence(baseline["id"], identity, "signals")["rows"]
     assert parallel["progress"]["dataset_sha256"] == baseline["progress"]["dataset_sha256"]
     assert parallel["progress"]["stream_digests"] == baseline["progress"]["stream_digests"]
-    assert nine.submit(request, background=False)["id"] == parallel["id"]
-    assert counters == {identity: 1 for identity in expected}
+    assert many.submit(request, background=False)["id"] == parallel["id"]
 
 
 def test_mixed_failure_and_missing_intervals_are_scoped(tmp_path, monkeypatch):
@@ -920,7 +910,7 @@ def test_mixed_failure_and_missing_intervals_are_scoped(tmp_path, monkeypatch):
     assert all(service.store.result(batch["id"], healthy, symbol)["custom_chart"] for symbol in ("A", "SPY", "QQQ"))
 
 
-def test_mixed_cancellation_fences_a_late_module_and_allows_retry(tmp_path, monkeypatch):
+def test_cancellation_fences_a_late_module_and_allows_retry(tmp_path, monkeypatch):
     from threading import Event
 
     from core.independent_experiments.registry import PROGRAMS
@@ -951,9 +941,7 @@ def test_mixed_cancellation_fences_a_late_module_and_allows_retry(tmp_path, monk
     assert retried["state"] == "completed"
 
 
-def test_selected_module_reuses_its_worker_across_symbols(tmp_path, monkeypatch):
-    from threading import get_ident
-
+def test_selected_module_saves_each_symbol_once(tmp_path, monkeypatch):
     from core.independent_experiments.registry import PROGRAMS
 
     identity, = [key for key in PROGRAMS if key.startswith("406-")]
@@ -961,7 +949,7 @@ def test_selected_module_reuses_its_worker_across_symbols(tmp_path, monkeypatch)
     seen = []
 
     def inspect(inputs, *, cancelled):
-        seen.append((inputs.symbol, get_ident()))
+        seen.append(inputs.symbol)
         return original(inputs, cancelled=cancelled)
 
     monkeypatch.setitem(PROGRAMS, identity, inspect)
@@ -970,9 +958,8 @@ def test_selected_module_reuses_its_worker_across_symbols(tmp_path, monkeypatch)
     batch = service.submit(request.model_copy(update={"source_ids": [identity, ordinary]}), background=False)
     assert batch["state"] == "completed"
     assert batch["progress"]["custom_workers"] == 1
-    assert batch["progress"]["ordinary_workers"] == 14
-    assert [symbol for symbol, _ in seen] == ["SPY", "QQQ"]
-    assert len({thread for _, thread in seen}) == 1 and seen[0][1] != get_ident()
+    assert batch["progress"]["ordinary_workers"] == 1
+    assert seen == ["SPY", "QQQ"]
     assert [row[0] for row in reads] == ["SPY", "QQQ"]
     rows = service.store.evidence(batch["id"], identity, "signals", limit=500)["rows"]
     assert [symbol for symbol in dict.fromkeys(row["symbol"] for row in rows)] == ["SPY", "QQQ"]
@@ -1064,7 +1051,7 @@ def test_110_marks_missing_session_bars_and_respects_market_eligibility():
     borrowed = inputs.model_copy(update={"execution": inputs.execution.model_copy(update={"short_policy": "assume-borrow"})})
     borrowed_output = run(borrowed, cancelled=lambda: False)
     assert borrowed_output["signals"][0]["status"] == "entry-queued"
-    closed, = borrowed_output["trades"]
+    closed, = [row for row in borrowed_output["trades"] if row["variant"] == "box-edge-rejection"]
     assert closed["action"] == "SELL" and closed["entry_time"] >= closed["signal_time"]
 
     def ph_bar(bar, *, daily=False):

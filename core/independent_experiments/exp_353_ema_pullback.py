@@ -13,7 +13,7 @@ from indicators._math import ema
 SOURCE_ID = "353-nemo-fx-pro-1W8y63Jqeg"
 REQUIREMENTS: tuple[Interval, ...] = ("1h", "4h")
 SOURCE = {
-    "id": SOURCE_ID, "version": "353-ema-pullback-v3", "code_sha256": file_digest(__file__),
+    "id": SOURCE_ID, "version": "353-ema-pullback-v4", "code_sha256": file_digest(__file__),
     "video_sha256": "f56173e60538c3fef7924e2db5211649ed11f12ba5b6ac1aa2a413a89cf359e5",
     "writeup_sha256": "13a4d932d60a0a07edd4f48287e3e9d9af8c8f7e70c39b3f0d41dd58a2b4295b",
     "example_instrument": "Unspecified",
@@ -39,6 +39,7 @@ ASSUMPTIONS = ("Close input, recursive EMA seeded at the first available close."
                "The pullback replay requires 100 completed bars and bullish alignment on two consecutive bars. "
                "A fresh green candle that touches EMA20 without piercing EMA50 and closes above EMA20 queues a long.",
                "Exit when bullish alignment fails, price closes below EMA50, or after 20 sessions.",
+               "Research comparison: keep the pullback entry and 20-session cap. Exit on failed alignment or a close below EMA20.",
                EXECUTION_ASSUMPTION,
                "The source viewer preserves the original BUY examples.")
 
@@ -65,7 +66,7 @@ def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput
     closes = [bar.close for bar in bars]
     averages = [ema(closes, period).tolist() for period in PERIODS]
     states, markers = [], []
-    entries, exits = {}, {}
+    entries, exits, fast_exits = {}, {}, {}
     was_aligned = was_pullback = False
     start = next((i for i, bar in enumerate(bars) if inputs.includes(bar)), len(bars))
     visible = bars[start:]
@@ -87,14 +88,18 @@ def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput
         below_ema50 = bar.close < mid
         if not aligned or below_ema50:
             exits[bar.opened_at] = {**reading, "close": bar.close, "close_below_ema50": below_ema50}
+        if not aligned or bar.close < fast:
+            fast_exits[bar.opened_at] = {**reading, "close": bar.close, "close_below_ema20": bar.close < fast}
     reason = stream.reason or f"No {interval} bars inside the evaluation dates for {inputs.symbol}"
     trades = trade_panel("bullish-alignment", bars, entries, exits=exits, warmup=99, hold_sessions=20)
-    replay_intraday(inputs, output, bars, [trades], cancelled=cancelled)
+    fast_exit = trade_panel("bullish-alignment-ema20-exit", bars, entries, exits=fast_exits, warmup=99, hold_sessions=20)
+    replay_intraday(inputs, output, bars, [trades, fast_exit], cancelled=cancelled)
     if not output["performance"]:
         output["coverage"]["reason"] = reason if not visible else f"Requires 100 completed {interval} bars"
     if not visible:
         return output
     panel = {"id": "bullish-alignment", "title": "EMA 20 / EMA 50 / EMA 100", "interval": interval,
+             "trade_variants": [trades.name, fast_exit.name],
              "palette": {"background": "#050505", "up": "#f8de44", "down": "#ffffff"},
              "lines": [line(f"EMA {period}", color, visible, values[start:])
                        for period, color, values in zip(PERIODS, COLORS, averages, strict=True)],
