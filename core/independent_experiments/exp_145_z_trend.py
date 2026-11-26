@@ -10,12 +10,14 @@ from core.independent_experiments.cli import main
 from core.independent_experiments.contracts import ExperimentOutput, Interval, RunInputs
 from core.independent_experiments.execution import EXECUTION_ASSUMPTION, replay_intraday, trade_panel
 from core.independent_experiments.output import candles, chart_spec, evidence_row, file_digest, observation, result
-from core.independent_experiments.z_math import Settings, ZPoint, divergence_guides, oscillator, rolling_scores
+from core.independent_experiments.z_math import (
+    Settings, ZPoint, confirmed_price_pivots, divergence_guides, oscillator, rolling_scores,
+)
 
 SOURCE_ID = "145-trade-empire-1NmDLGezkV"
 REQUIREMENTS: tuple[Interval, ...] = ("4h", "1h")
 SOURCE = {
-    "id": SOURCE_ID, "version": "145-z-trend-v2", "code_sha256": file_digest(__file__),
+    "id": SOURCE_ID, "version": "145-z-trend-v3", "code_sha256": file_digest(__file__),
     "video_sha256": "0491eef6da2e2495e74b58d753f0745ebf3950d7b4a5031e577ce4275f41c341",
     "writeup_sha256": "9a5b8633527c4d7a71e9904181d4ac897e0fb4591a4a04d4271d9cf7355de1ae",
     "example_instrument": "EUR/USD (4h)",
@@ -24,6 +26,7 @@ FORMULA = "frames/11-0115.94s.jpg"
 PANE = "frames/07-0073.78s.jpg"
 TABLE = "frames/15-0158.09s.jpg"
 TREND_TABLE = "frames/24-0252.95s.jpg"
+DIVERGENCE = "frames/21-0221.33s.jpg"
 PRESETS = {
     "baseline": Settings(50, 3, 2),
     "major-fx": Settings(60, 3, 1.8),
@@ -34,25 +37,25 @@ PRESETS = {
 EVIDENCE = (
     evidence_row("145.formula", "Verified", FORMULA + " and video 117.25–117.78s",
                  "Close SMA, population deviation, zero fallback, EMA3 and first difference.",
-                 "rolling_scores", "test_145_anchored_divergence_and_table"),
+                 "rolling_scores", "test_z_population_reversion_and_causality"),
     evidence_row("145.reversion", "Verified", "How to use or reproduce the lesson, item 2",
                  "Short above +2 with negative momentum, long below −2 with positive momentum. Zero first objective and adverse ±2.5 in Z units.",
-                 "_reversion", "test_145_anchored_divergence_and_table"),
-    evidence_row("145.divergence", "Unresolved", "How to use or reproduce the lesson, items 3–4",
+                 "_trade_rules", "test_z_population_reversion_and_causality"),
+    evidence_row("145.divergence", "Unresolved", DIVERGENCE + " and How to use or reproduce the lesson, item 3",
                  "Lower price lows with higher Z lows are called bearish. Compare corresponding price and Z highs/lows. Pivot selection, confirmation and orders are unspecified.",
-                 "run", "test_145_anchored_divergence_and_table"),
+                 "confirmed_price_pivots", "test_z_divergence_waits_for_pivot_confirmation"),
     evidence_row("145.trend", "Verified", "How to use or reproduce the lesson, items 3–4",
                  "Bullish strength above +1 with positive columns. 1h/4h same-direction extremes are a separate check.",
-                 "_trend", "test_z_confluence_uses_completed_frames"),
+                 "_trade_rules", "test_z_confluence_uses_completed_frames"),
     evidence_row("145.trend.orders", "Unresolved", "How to use or reproduce the lesson, items 3–4",
                  "No number of consecutive readings or position exit is given.",
-                 "_trend", "test_145_anchored_divergence_and_table"),
+                 "_trade_rules", "test_z_trend_and_adverse_reversion_exit_use_completed_z"),
     evidence_row("145.fills", "Unresolved", "How to use or reproduce the lesson, item 2",
                  "Z exits do not define a price or a broker order. Entry fills, conversion to price, timing and sizing are unspecified.",
-                 "run", "test_145_anchored_divergence_and_table"),
+                 "_trade_rules", "test_z_trend_and_adverse_reversion_exit_use_completed_z"),
     evidence_row("145.presets", "Alternative", "Formula and alternative presets",
                  "50/3/±2 baseline, FX 60/3/±1.8, crypto 30/±2.5, gold 40/±2, SPY/QQQ 50/±1.6.",
-                 "PRESETS", "test_z_programs_are_independent"),
+                 "PRESETS", "test_z_presets_apply_to_the_indicator_and_chart"),
     evidence_row("145.panes", "Verified", PANE + ", " + TABLE + " and " + TREND_TABLE,
                  "Price above a synchronized signed Z and momentum pane. The 252.95s table shows positive Z with negative change and negative momentum with positive change.",
                  "oscillator", "test_145_anchored_divergence_and_table"),
@@ -65,7 +68,9 @@ ASSUMPTIONS = (
     "Exit a reversion on a 4h close at or past zero or the adverse boundary.",
     "Enter trend longs after at least three closes above +1 Z with rising Z. Exit on a close at or below +1. "
     "Use a 20-session time cap for all three variants.",
-    "Confluence and supplied divergence anchors provide diagnostics.",
+    "Confluence and divergence are diagnostics. Without supplied anchors, compare successive strict price pivots "
+    "against Z on the corresponding bars. Each pivot requires one completed neighboring bar on each side. "
+    "Momentum at the two price pivots is shown as context.",
     EXECUTION_ASSUMPTION,
 )
 
@@ -95,10 +100,14 @@ def _trade_rules(inputs: RunInputs, output: ExperimentOutput, primary: list[ZPoi
                 short_entries[at] = (-1, {**reading, "objective_z": 0.0, "adverse_z": adverse})
             if qualifies[2] and not previous[2]:
                 trend_entries[at] = (1, {**reading, "bars_above_one": trend_streak})
-            if z >= 0 or z <= -adverse:
-                long_exits[at] = reading
-            if z <= 0 or z >= adverse:
-                short_exits[at] = reading
+            if z >= 0:
+                long_exits[at] = {**reading, "z_exit": "zero-objective", "trigger_z": 0.0}
+            elif z <= -adverse:
+                long_exits[at] = {**reading, "z_exit": "adverse-boundary", "trigger_z": -adverse}
+            if z <= 0:
+                short_exits[at] = {**reading, "z_exit": "zero-objective", "trigger_z": 0.0}
+            elif z >= adverse:
+                short_exits[at] = {**reading, "z_exit": "adverse-boundary", "trigger_z": adverse}
             if z <= 1:
                 trend_exits[at] = reading
         previous = qualifies
@@ -137,11 +146,16 @@ def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput
                               divergence_relationships=["higher price high / lower Z high", "lower price low / higher Z low"])
     primary = rolling_scores(inputs.stream("4h").bars, settings, cancelled)
     hourly = rolling_scores(inputs.stream("1h").bars, settings, cancelled)
-    guides = divergence_guides(inputs, primary)
+    pivot_inputs = inputs if inputs.pivot_pairs else inputs.model_copy(update={
+        "pivot_pairs": confirmed_price_pivots(primary, cancelled),
+    })
+    guides = divergence_guides(pivot_inputs, primary)
     guide_times = {anchor["time"] for guide in guides for anchor in guide["price"]}
     visible = [point for point in primary if inputs.includes(point.bar) or point.bar.opened_at in guide_times]
     _trade_rules(inputs, output, primary, hourly, settings, cancelled)
+    momentum = {point.bar.opened_at: point.momentum for point in visible if point.bar.opened_at in guide_times}
     for guide in guides:
+        guide["momentum_at_pivots"] = [momentum[anchor["time"]] for anchor in guide["price"]]
         output["logs"].append({"symbol": inputs.symbol, "variant": "z-trend",
                                "date": guide["date"], "time": guide["price"][-1]["time"],
                                "first_known_at": guide["first_known_at"], "timestamp": guide["first_known_at"],
@@ -154,7 +168,7 @@ def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput
                  "palette": {"background": "#1a223d", "up": "#52e735", "down": "#db3450"},
                  "trade_variants": ["z-reversion-long", "z-reversion-short", "z-trend"],
                  "oscillator": oscillator(visible, settings.extreme), "guides": guides}
-        output["custom_chart"] = chart_spec(output, layout="oscillator", frames=[PANE, FORMULA, TABLE, TREND_TABLE],
+        output["custom_chart"] = chart_spec(output, layout="oscillator", frames=[PANE, FORMULA, TABLE, DIVERGENCE, TREND_TABLE],
                                             series={"4h": candles(point.bar for point in visible)}, panels=[panel])
         output["result_kinds"].append("chart")
     return output

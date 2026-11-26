@@ -666,12 +666,14 @@ def test_native_indicator_keeps_chart_without_signals_and_exports_frozen_result(
     assert result["performance"] == saved["performance"] and result["input_digests"] == saved["input_digests"]
 
 
-def test_native_holdout_record_selects_its_frozen_timestamped_chart(app_client):
-    from core.independent_experiments.exp_056_rolling_z import SOURCE_ID
+@pytest.mark.parametrize("number", ["056", "145"])
+def test_native_holdout_record_selects_its_frozen_timestamped_chart(app_client, number):
+    from core.independent_experiments.registry import PROGRAMS
     from core.test_independent_experiments import _change_bar, fixture_inputs
 
     client, _, service = app_client
-    fixture = fixture_inputs("056")
+    source_id, = [key for key in PROGRAMS if key.startswith(number + "-")]
+    fixture = fixture_inputs(number)
     bars = fixture.stream("4h").bars
     fixture = _change_bar(fixture, "4h", bars[51].opened_at, high=112)
     fixture = _change_bar(fixture, "4h", bars[54].opened_at, high=113)
@@ -679,10 +681,10 @@ def test_native_holdout_record_selects_its_frozen_timestamped_chart(app_client):
     service.loader = lambda *_: []
     service.stream_loader = lambda _, __, intervals, **kwargs: tuple(fixture.stream(i) for i in intervals)
     batch = service.submit(BatchRequest(start_date=fixture.start_date, end_date=fixture.end_date,
-                                        holdout_start=split, source_ids=[SOURCE_ID], idempotency_key="native-holdout"),
+                                        holdout_start=split, source_ids=[source_id], idempotency_key="native-holdout"),
                            background=False)
-    root = f"/api/experiments/runs/{batch['id']}/folders/{SOURCE_ID}"
-    saved = service.store.result(batch["id"], SOURCE_ID, "SPY")
+    root = f"/api/experiments/runs/{batch['id']}/folders/{source_id}"
+    saved = service.store.result(batch["id"], source_id, "SPY")
     record = client.get(root + "/records?kind=holdout-signals&limit=1&chronological=true").json()
     cursor = record["rows"][0]["cursor"]
     assert [row["timestamp"] for row in record["rows"]] == sorted(row["timestamp"] for row in record["rows"])

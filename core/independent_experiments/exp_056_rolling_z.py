@@ -7,10 +7,12 @@ from typing import Callable
 
 from core.experiments.replay import Cancelled
 from core.independent_experiments.cli import main
-from core.independent_experiments.contracts import ExperimentOutput, Interval, PivotPair, RunInputs
+from core.independent_experiments.contracts import ExperimentOutput, Interval, RunInputs
 from core.independent_experiments.execution import EXECUTION_ASSUMPTION, replay_intraday, trade_panel
 from core.independent_experiments.output import candles, chart_spec, evidence_row, file_digest, observation, result
-from core.independent_experiments.z_math import Settings, ZPoint, divergence_guides, oscillator, rolling_scores
+from core.independent_experiments.z_math import (
+    Settings, ZPoint, confirmed_price_pivots, divergence_guides, oscillator, rolling_scores,
+)
 
 SOURCE_ID = "056-trade-empire-19ovVRNftK"
 REQUIREMENTS: tuple[Interval, ...] = ("4h", "1h")
@@ -34,28 +36,28 @@ PRESETS = {
 EVIDENCE = (
     evidence_row("056.formula", "Verified", FORMULA + " and video 117.25–117.78s",
                  "Close SMA, population deviation, zero fallback, EMA3 and first difference.",
-                 "rolling_scores", "test_056_population_reversion_and_causality"),
+                 "rolling_scores", "test_z_population_reversion_and_causality"),
     evidence_row("056.reversion", "Verified", "Application 1: mean reversion",
                  "Short above +2 with negative momentum, long below −2 with positive momentum. Zero first objective and adverse ±2.5 in Z units.",
-                 "_reversion", "test_056_population_reversion_and_causality"),
+                 "_reversion", "test_z_population_reversion_and_causality"),
     evidence_row("056.divergence", "Unresolved", DIVERGENCE + " and Applications 2 and 3",
                  "Lower price lows with higher Z lows are called bearish. Compare corresponding price and Z highs/lows. Pivot selection, confirmation and orders are unspecified.",
-                 "_pivot_pairs", "test_056_divergence_waits_for_pivot_confirmation"),
+                 "confirmed_price_pivots", "test_z_divergence_waits_for_pivot_confirmation"),
     evidence_row("056.trend", "Verified", "Applications 2 and 3",
                  "Bullish strength above +1 with positive columns. 1h/4h same-direction extremes are a separate check.",
                  "_trend", "test_z_confluence_uses_completed_frames"),
     evidence_row("056.trend.orders", "Unresolved", "Applications 2 and 3",
                  "No number of consecutive readings or position exit is given.",
-                 "_trend", "test_056_population_reversion_and_causality"),
+                 "_trend", "test_z_population_reversion_and_causality"),
     evidence_row("056.fills", "Unresolved", "Application 1: mean reversion",
                  "Z exits do not define a price or a broker order. Entry fills, conversion to price, timing and sizing are unspecified.",
-                 "run", "test_056_population_reversion_and_causality"),
+                 "run", "test_z_population_reversion_and_causality"),
     evidence_row("056.presets", "Alternative", "Baseline and market-specific settings stated",
                  "50/3/±2 baseline, FX 60/3/±1.8, crypto 30/±2.5, gold 40/±2, SPY/QQQ 50/±1.6.",
                  "PRESETS", "test_z_programs_are_independent"),
     evidence_row("056.panes", "Verified", PANE + " and " + TABLE,
                  "Price above a synchronized signed Z and momentum pane. Dashed zero, colored bands and Metric/Value/Trend/Change table.",
-                 "oscillator", "test_056_population_reversion_and_causality"),
+                 "oscillator", "test_z_population_reversion_and_causality"),
 )
 ASSUMPTIONS = (
     "Pine zero fallback seeds EMA before lookback readiness. Signals wait for a populated window.",
@@ -69,28 +71,6 @@ ASSUMPTIONS = (
     "against Z on the corresponding bars. Each pivot requires one completed neighboring bar on each side.",
     EXECUTION_ASSUMPTION,
 )
-
-
-def _pivot_pairs(points: list[ZPoint], cancelled: Callable[[], bool]) -> tuple[PivotPair, ...]:
-    pairs = []
-    last_high = last_low = None
-    for index in range(1, len(points) - 1):
-        if index % 128 == 0 and cancelled():
-            raise Cancelled()
-        left, pivot, right = points[index - 1], points[index], points[index + 1]
-        if not pivot.ready:
-            continue
-        if pivot.bar.high > max(left.bar.high, right.bar.high):
-            if last_high is not None:
-                pairs.append(PivotPair(kind="highs", first_opened_at=last_high, second_opened_at=pivot.bar.opened_at,
-                                       first_known_at=right.bar.available_at))
-            last_high = pivot.bar.opened_at
-        if pivot.bar.low < min(left.bar.low, right.bar.low):
-            if last_low is not None:
-                pairs.append(PivotPair(kind="lows", first_opened_at=last_low, second_opened_at=pivot.bar.opened_at,
-                                       first_known_at=right.bar.available_at))
-            last_low = pivot.bar.opened_at
-    return tuple(pairs)
 
 
 def _trade_rules(inputs: RunInputs, output: ExperimentOutput, primary: list[ZPoint],
@@ -164,7 +144,7 @@ def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput
                               divergence_relationships=["higher price high / lower Z high", "lower price low / higher Z low"])
     primary = rolling_scores(inputs.stream("4h").bars, settings, cancelled)
     hourly = rolling_scores(inputs.stream("1h").bars, settings, cancelled)
-    pivot_inputs = inputs if inputs.pivot_pairs else inputs.model_copy(update={"pivot_pairs": _pivot_pairs(primary, cancelled)})
+    pivot_inputs = inputs if inputs.pivot_pairs else inputs.model_copy(update={"pivot_pairs": confirmed_price_pivots(primary, cancelled)})
     guides = divergence_guides(pivot_inputs, primary)
     guide_times = {anchor["time"] for guide in guides for anchor in guide["price"]}
     visible = [point for point in primary if inputs.includes(point.bar) or point.bar.opened_at in guide_times]
