@@ -17,7 +17,7 @@ from indicators._math import ema
 SOURCE_ID = "406-qwerty-pi-research-1HHCmscLAJ"
 REQUIREMENTS: tuple[Interval, ...] = ("1d",)
 SOURCE = {
-    "id": SOURCE_ID, "version": "406-ema-panels-v1", "code_sha256": file_digest(__file__),
+    "id": SOURCE_ID, "version": "406-ema-panels-v2", "code_sha256": file_digest(__file__),
     "video_sha256": "668bb518c9f1d1e98a075cab3fc36bcfece7cc83b3c6d2e5aef1d3c1dceb1993",
     "writeup_sha256": "723856258dcb727f6069b88a9a6a5df9cc6e0e11208efb818b8a20a0d891b8d1",
     "example_instrument": "Unspecified",
@@ -40,6 +40,7 @@ ASSUMPTIONS = (
     "1d completed closes, recursive EMA seeded at the first available close.",
     "All four panels use a common 501-bar seed history before accepting decisions.",
     "Independent fixed-notional long-only books. One open position per panel and symbol.",
+    "The OR panel may queue a new entry on a later close after its exit fills if price is still above EMA 100.",
     "Signals known at close availability. Orders fill on a later bar open under the daily execution settings.",
 )
 PANELS = (
@@ -109,8 +110,8 @@ def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput
     by_day = {str(bar.session_date): bar for bar in bars}
     for event in [*output["signals"], *output["logs"]]:
         bar = by_day[event["date"]]
-        event.update(time=bar.opened_at, first_known_at=bar.available_at,
-                     timestamp=bar.opened_at if event["status"] == "filled" else bar.available_at)
+        known_at = bar.opened_at if event["status"] in {"filled", "rejected", "expired"} else bar.available_at
+        event.update(time=bar.opened_at, first_known_at=known_at, timestamp=known_at)
     decisions = {(row["variant"], row["date"]): row["evidence"]
                  for row in output["signals"] if row["status"] == "entry-queued"}
     for record in [*output["trades"], *output["positions"]]:
