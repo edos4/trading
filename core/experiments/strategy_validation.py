@@ -11,7 +11,7 @@ from typing import Annotated, Literal, Sequence
 import numpy as np
 from pydantic import BaseModel, ConfigDict, Field, ValidationError
 
-from core.experiments.adapters import EVENT_POLICY, FITNESS, MEASUREMENT_POLICY, PYRAMID_POLICY, SETUP_POLICY, TRADE_DNA_POLICY, Variant
+from core.experiments.adapters import FITNESS, PYRAMID_POLICY, SETUP_POLICY, TRADE_DNA_POLICY, Variant
 from core.experiments.contracts import ExperimentRevision, RevisionId, Sha256, SourceId
 from core.experiments.python_evaluator import ALLOWED_IMPORTS
 from core.experiments.rules import RuleSpecification, VERSION as RULES_VERSION
@@ -169,7 +169,7 @@ def validate_strategy(revision: ExperimentRevision, rows: list[dict], *, split: 
             changed = [{**row, **{key: row[key] * 1.5 for key in DAILY_BAR_FIELDS if key != "date"}}
                        for row in rows[split:]]
             prefix, full, perturbed = _run_python(bundle.strategy_py, [rows[:split], rows, rows[:split] + changed],
-                                                  runner or CandidateRunner(), allowed_sides, policy not in {RESEARCH_POLICY, EVENT_POLICY, MEASUREMENT_POLICY, TRADE_DNA_POLICY}, cancel)
+                                                  runner or CandidateRunner(), allowed_sides, policy not in {RESEARCH_POLICY, TRADE_DNA_POLICY}, cancel)
             if policy == TRADE_DNA_POLICY:
                 for variant in full:
                     for i, side in enumerate(variant.entry):
@@ -217,21 +217,21 @@ def revision_scope(source: dict, revision: ExperimentRevision) -> tuple[str | No
             blocker = "Source documents changed after this revision was pinned."
     legacy_proxy = (policy == RESEARCH_POLICY and pins.adapter_version == "experiments-v3"
                     and source.get("adapter_version") in {"experiments-v4", "experiments-v5", "experiments-v6"} and source.get("availability") == "ready")
-    legacy_study = (policy in {EVENT_POLICY, MEASUREMENT_POLICY} and pins.adapter_version == "experiments-v4"
-                    and source.get("adapter_version") in {"experiments-v5", "experiments-v6"} and source.get("availability") == "ready")
     prior_research = (policy == RESEARCH_POLICY and pins.adapter_version == "experiments-v5"
                       and source.get("adapter_version") == "experiments-v6" and source.get("availability") == "ready")
-    if policy and not prior_research and not legacy_study and not legacy_proxy and (source.get("availability") != "ready" or policy != source.get("policy_id")
+    if policy and not prior_research and not legacy_proxy and (source.get("availability") != "ready" or policy != source.get("policy_id")
                    or pins.adapter_version != source.get("adapter_version")):
         blocker = "The reviewed runtime policy is no longer available."
+    if policy in {"daily-events-v1", "daily-measurements-v1"}:
+        blocker = "This revision predates trade simulation. Select the trading baseline or a trading revision."
     nontrading = source["number"] in FITNESS or "does not supply a trading experiment" in (source.get("blocker") or "")
     if nontrading and revision.bundle.format != "notes-only":
         blocker = "Non-trading folders accept notes only."
-    if revision.bundle.rules_json is not None and policy in {PYRAMID_POLICY, SETUP_POLICY, SPY_POLICY, RESEARCH_POLICY, EVENT_POLICY, MEASUREMENT_POLICY, TRADE_DNA_POLICY}:
+    if revision.bundle.rules_json is not None and policy in {PYRAMID_POLICY, SETUP_POLICY, SPY_POLICY, RESEARCH_POLICY, TRADE_DNA_POLICY}:
         blocker = "This reviewed replay policy requires strategy.py signal output."
     if not policy and revision.bundle.format != "notes-only":
         policy = RULES_VERSION if revision.bundle.rules_json is not None else FIXED_PYTHON_POLICY
     sides = frozenset({1}) if policy in {SPY_POLICY, EMA_POLICY} else _SHORT_LONG
-    if (legacy_proxy and source["number"] == 431) or (not (legacy_proxy or legacy_study or prior_research) and pins.execution_policy and source.get("requires_borrow")):
+    if (legacy_proxy and source["number"] == 431) or (not (legacy_proxy or prior_research) and pins.execution_policy and source.get("requires_borrow")):
         sides = frozenset({-1})
     return policy, sides, blocker

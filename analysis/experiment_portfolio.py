@@ -11,6 +11,8 @@ from core.experiments.contracts import BatchRequest
 from core.experiments.history import shift_session
 from core.experiments.store import ExperimentStore, unpacked
 
+ENTRY, EXIT, DECISION = range(3)
+
 
 def cash_portfolios(store: ExperimentStore, batch_id: str, source_id: str, variants: Iterable[str], request: BatchRequest,
                     *, holdout: bool = False) -> dict[str, dict]:
@@ -18,10 +20,14 @@ def cash_portfolios(store: ExperimentStore, batch_id: str, source_id: str, varia
     orders = {name: [] for name in variants}
     if not orders:
         return {}
+    intraday_events = {name: [] for name in orders}
     with store.connect() as con:
         for row in con.execute("SELECT payload FROM results WHERE batch=? AND source=?", (batch_id, source_id)):
             result = unpacked(row["payload"])
             sample = result.get("holdout", {}) if holdout else result
+            if sample.get("evidence", {}).get("execution_clock") == "intraday":
+                _collect_intraday_events(sample, intraday_events)
+                continue
             fills = {(r["variant"], r["signal_date"]): r
                      for r in chain(sample.get("trades", []), sample.get("positions", []))
                      if r["variant"] in orders and r["action"] == "BUY"}
@@ -32,22 +38,55 @@ def cash_portfolios(store: ExperimentStore, batch_id: str, source_id: str, varia
                     orders[name].append((day, signal["symbol"], fills.pop((name, day), None)))
             if fills:
                 raise ValueError("The saved fills have incomplete entry decision records")
-    return {name: _allocate(entries, request) for name, entries in orders.items()}
+    return {name: _allocate_events(intraday_events[name], request) if intraday_events[name]
+            else _allocate(entries, request) for name, entries in orders.items()}
+
+
+def _collect_intraday_events(sample: dict, events_by_variant: dict) -> None:
+    fills = {(row["variant"], row["signal_time"]): row
+             for row in chain(sample["trades"], sample["positions"])
+             if row["variant"] in events_by_variant and row["action"] == "BUY"}
+    failed_at = {(row["variant"], row["signal_time"]): row["timestamp"]
+                 for row in sample["logs"] if "signal_time" in row and row["status"] in {"rejected", "expired", "unfilled"}}
+    for signal in sample["signals"]:
+        name = signal["variant"]
+        if name not in events_by_variant or signal["status"] != "entry-queued" or signal["action"] != "BUY":
+            continue
+        known = signal["first_known_at"]
+        key = (signal["symbol"], known)
+        events = events_by_variant[name]
+        fill = fills.pop((name, known), None)
+        # At equal timestamps, credit exits determined by the preceding bar,
+        # reserve cash for close decisions, then execute orders at the open.
+        events.append((known, 1, key, DECISION, None))
+        if fill:
+            events.append((fill["entry_time"], 2, key, ENTRY, fill))
+            if "exit_time" in fill:
+                from_prior_bar = fill["time"] < fill["exit_time"]
+                events.append((fill["first_known_at"], 0 if from_prior_bar else 3, key, EXIT, fill))
+        else:
+            release = failed_at[(name, known)]
+            events.append((release, 2, key, ENTRY, None))
+    if fills:
+        raise ValueError("The saved fills have incomplete entry decision records")
 
 
 def _allocate(entries: list, request: BatchRequest) -> dict:
     # Within each session, execute reserved entries, credit actual exits, then
     # allocate at the close in symbol order. Unfilled orders compete for cash too.
-    entry, exit_fill, decision = range(3)
     events = []
     for signal_day, symbol, fill in entries:
         key = (symbol, signal_day)
-        events.append((signal_day, decision, key, None))
+        events.append((signal_day, DECISION, key, DECISION, None))
         fill_day = (fill["entry_date"] if fill else
                     shift_session(request.market, date.fromisoformat(signal_day), 1).isoformat())
-        events.append((fill_day, entry, key, fill))
+        events.append((fill_day, ENTRY, key, ENTRY, fill))
         if fill and fill.get("exit_date"):
-            events.append((fill["exit_date"], exit_fill, key, fill))
+            events.append((fill["exit_date"], EXIT, key, EXIT, fill))
+    return _allocate_events(events, request)
+
+
+def _allocate_events(events: list, request: BatchRequest) -> dict:
     events.sort(key=lambda event: event[:3])
 
     ticket = Decimal(str(request.position_notional))
@@ -59,14 +98,14 @@ def _allocate(entries: list, request: BatchRequest) -> dict:
     held = {}
     realized = Decimal(0)
     closed = skipped = unfilled = 0
-    for _, phase, key, fill in events:
-        if phase == decision:
+    for _, _, key, phase, fill in events:
+        if phase == DECISION:
             if cash < ticket - tolerance:
                 skipped += 1
             else:
                 reserved.add(key)
                 cash -= ticket
-        elif phase == entry and key in reserved:
+        elif phase == ENTRY and key in reserved:
             reserved.remove(key)
             cash += ticket
             if fill is None:
@@ -77,7 +116,7 @@ def _allocate(entries: list, request: BatchRequest) -> dict:
                 raise ValueError("A saved entry costs more than its reserved order budget")
             cash -= cost
             held[key] = (fill, cost)
-        elif phase == exit_fill and key in held:
+        elif phase == EXIT and key in held:
             _, cost = held.pop(key)
             exit_fee = Decimal(str(fill["fees"])) - Decimal(str(fill["entry_fee"]))
             proceeds = fill["qty"] * Decimal(str(fill["exit_price"])) - exit_fee

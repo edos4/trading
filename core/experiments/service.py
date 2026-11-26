@@ -17,7 +17,7 @@ from contextlib import closing
 from pathlib import Path
 from datetime import date, timedelta
 
-from core.experiments.adapters import EVENT_POLICY, HISTORICAL_STUDIES, MEASUREMENT_POLICY, V5_RESEARCH
+from core.experiments.adapters import V5_RESEARCH
 from core.experiments.catalog import catalog, source_by_id, sources
 from core.experiments.contracts import BatchRequest, ExperimentWorkspace, RevisionReference
 from core.experiments.history import evaluable_session, frame, is_session, normalize_bars, raw_symbol, resolve_universe
@@ -193,10 +193,6 @@ class ExperimentService:
                       "parameters": {"hold_bars": 20, "outcome_horizons": [20], "outcome_basis": "all eligible triggers"},
                       "assumptions": ["Fixed notional, next-open fills, scheduled exit after 20 sessions."],
                       "limitations": ["Historical proxy with its original signal revision."]}
-        if policy in {EVENT_POLICY, MEASUREMENT_POLICY} and source["number"] in HISTORICAL_STUDIES:
-            study = HISTORICAL_STUDIES[source["number"]]
-            source = {**source, "requires_borrow": False, **study, "tested_label": study["scope"], "adapter_version": revision.pins.adapter_version,
-                      "policy_id": policy, "measurement_id": revision.pins.family_id, "family_id": revision.pins.family_id}
         contract = format_contract(revision.bundle.format)
         if contract is None:
             raise ValueError("A notes-only revision has no runnable strategy")
@@ -262,10 +258,12 @@ class ExperimentService:
             if entry.get("requires_borrow") and request.market == "us" and request.short_policy == "exclude":
                 entry = {**entry, "availability": "blocked", "blocker": "Short-only study requires the assumed-borrow research setting"}
             if native := entry.get("native"):
-                entry.update(kind=native["kind"], tested_label=native["scope"], scope=native["scope"],
-                             assumptions=native["assumptions"], limitations=native["limitations"],
-                             parameters={"timeframes": native["requirements"], "code_version": native["version"]},
-                             source_strategy_implemented=native["kind"] == "trades")
+                if request.market in native["markets"]:
+                    entry.update(kind="trades", tested_label=native["scope"], scope=native["scope"],
+                                 assumptions=native["assumptions"], limitations=native["limitations"],
+                                 parameters={"timeframes": native["requirements"], "code_version": native["version"]})
+                else:
+                    del entry["native"]
             manifest.append(entry)
         payload = request.model_dump(mode="json")
         if request.history_batch_id:
