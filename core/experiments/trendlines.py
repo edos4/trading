@@ -30,7 +30,9 @@ def trendline_setups(df: pd.DataFrame, k: np.ndarray) -> tuple:
                 continue
             line = values[b] + slope * (i-b)
             margin = abs(line) * .005
-            evidence = {"anchor_a": a, "anchor_b": b, "line": float(line), "k": float(k[i]), "target_r": 2.}
+            # A structural break can occur while the stochastic is undefined.
+            stochastic = float(k[i]) if np.isfinite(k[i]) else None
+            evidence = {"anchor_a": a, "anchor_b": b, "line": float(line), "k": stochastic, "target_r": 2.}
             leaves_band = k[i-1] <= 20 < k[i] if side > 0 else k[i-1] >= 80 > k[i]
             touched = low[i] <= line + margin and high[i] >= line - margin
             if touched and leaves_band and (close[i] - line)*side > 0:
