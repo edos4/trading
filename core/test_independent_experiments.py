@@ -660,6 +660,23 @@ def test_353_needs_a_pullback_and_exits_on_a_completed_close_below_ema50():
     assert trigger["first_known_at"] == failure.available_at and closed["exit_time"] == following.opened_at
 
 
+def test_353_rising_bar_inside_ema_region_requires_an_actual_pullback():
+    from core.independent_experiments.exp_353_ema_pullback import run
+
+    inputs = fixture_inputs("353")
+    prior, setup = inputs.stream("1h").bars[111:113]
+    inputs = _change_bar(inputs, "1h", prior.opened_at, close=100.6)
+    for low, expected_buy in ((100.65, False), (100.6, False), (100.55, True)):
+        sample = _change_bar(inputs, "1h", setup.opened_at, low=low)
+        evaluated = run(sample, cancelled=lambda: False)
+        panel, = evaluated["custom_chart"]["panels"]
+        fast, mid, _ = (next(p["value"] for p in line["data"] if p["time"] == setup.opened_at)
+                        for line in panel["lines"])
+        assert mid <= low <= fast < setup.close
+        assert any(mark["time"] == setup.opened_at for mark in panel["markers"]) == expected_buy
+        assert any(row["time"] == setup.opened_at for row in evaluated["signals"]) == expected_buy
+
+
 def test_353_falls_back_to_complete_4h_bars_when_1h_is_only_warmup():
     from datetime import timedelta
 
