@@ -471,6 +471,46 @@ def test_z_divergence_waits_for_pivot_confirmation(number, program):
         assert all(item["price"][-1]["time"] != bars[last].opened_at for item in earlier_guides)
 
 
+def _assert_optional_momentum_confirmation(inputs, run):
+    bars = inputs.stream("4h").bars
+    inputs = _change_bar(inputs, "4h", bars[51].opened_at, high=112)
+    inputs = _change_bar(inputs, "4h", bars[54].opened_at, high=116, close=114)
+    inputs = _change_bar(inputs, "4h", bars[66].opened_at, low=80, close=85)
+    output = run(inputs, cancelled=lambda: False)
+    panel = output["custom_chart"]["panels"][0]
+    histogram = {point["time"]: point for point in panel["oscillator"]["histogram"]["data"]}
+    for index in (54, 66):
+        guide, = [g for g in panel["guides"] if g["price"][-1]["time"] == bars[index].opened_at]
+        assert guide["momentum"] == [histogram[anchor["time"]] for anchor in guide["price"]]
+        assert guide["momentum_confirms"] is True
+
+    changed = _change_bar(inputs, "4h", bars[54].opened_at, close=110)
+    guides = run(changed, cancelled=lambda: False)["custom_chart"]["panels"][0]["guides"]
+    assert next(g for g in guides if g["kind"] == "highs")["momentum_confirms"] is False
+
+
+def test_056_divergence_records_optional_momentum_confirmation():
+    from core.independent_experiments.exp_056_rolling_z import run
+
+    _assert_optional_momentum_confirmation(fixture_inputs("056"), run)
+
+
+def test_145_divergence_records_optional_momentum_confirmation():
+    from core.independent_experiments.exp_145_z_trend import run
+
+    _assert_optional_momentum_confirmation(fixture_inputs("145"), run)
+
+
+@pytest.mark.parametrize("number", ["056", "145"])
+def test_z_single_green_column_after_decline_does_not_qualify_trend(number, program):
+    run = program.run
+    inputs = fixture_inputs(number)
+    bar = inputs.stream("4h").bars[53]
+    inputs = _change_bar(inputs, "4h", bar.opened_at, close=114, high=115)
+    output = run(inputs, cancelled=lambda: False)
+    assert not any(row["variant"] == "z-trend" for row in output["signals"])
+
+
 @pytest.mark.parametrize("number", ["056", "145"])
 def test_z_trend_and_adverse_reversion_exit_use_completed_z(number, program):
     run = program.run
@@ -555,6 +595,7 @@ def test_145_anchored_divergence_and_table():
     evaluated = program.run(anchored, cancelled=lambda: False)
     panel, = evaluated["custom_chart"]["panels"]
     guide, = panel["guides"]
+    assert guide["divergence"] == "bearish"
     assert guide["first_known_at"] == pair.first_known_at
     assert [p["time"] for p in guide["price"]] == [first.opened_at, second.opened_at]
     assert guide["price"][1]["value"] > guide["price"][0]["value"]

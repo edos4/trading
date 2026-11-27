@@ -17,7 +17,7 @@ from core.independent_experiments.z_math import (
 SOURCE_ID = "056-trade-empire-19ovVRNftK"
 REQUIREMENTS: tuple[Interval, ...] = ("4h", "1h")
 SOURCE = {
-    "id": SOURCE_ID, "version": "056-rolling-z-v4", "code_sha256": file_digest(__file__),
+    "id": SOURCE_ID, "version": "056-rolling-z-v5", "code_sha256": file_digest(__file__),
     "video_sha256": "55ae753d464464ccd27507828891b80a04308b156148e1f5f8de62a3a56427bf",
     "writeup_sha256": "b5069b6991f8468514cfb11bd82d82d3121c7020a3d7b9b3d3e44769f0039b98",
     "example_instrument": "EUR/USD (4h)",
@@ -39,16 +39,19 @@ EVIDENCE = (
                  "rolling_scores", "test_z_population_reversion_and_causality"),
     evidence_row("056.reversion", "Verified", "Application 1: mean reversion",
                  "Short above +2 with negative momentum, long below −2 with positive momentum. Zero first objective and adverse ±2.5 in Z units.",
-                 "_reversion", "test_z_population_reversion_and_causality"),
+                 "_trade_rules", "test_z_population_reversion_and_causality"),
     evidence_row("056.divergence", "Unresolved", DIVERGENCE + " and Applications 2 and 3",
                  "Lower price lows with higher Z lows are called bearish. Compare corresponding price and Z highs/lows. Pivot selection, confirmation and orders are unspecified.",
                  "confirmed_price_pivots", "test_z_divergence_waits_for_pivot_confirmation"),
+    evidence_row("056.divergence.momentum", "Verified", "Video 223–228s and 240–244s",
+                 "Weaker green columns at higher price highs or weaker red columns at lower lows support divergence.",
+                 "divergence_guides", "test_056_divergence_records_optional_momentum_confirmation"),
     evidence_row("056.trend", "Verified", "Applications 2 and 3",
                  "Bullish strength above +1 with positive columns. 1h/4h same-direction extremes are a separate check.",
-                 "_trend", "test_z_confluence_uses_completed_frames"),
+                 "_trade_rules", "test_z_confluence_uses_completed_frames"),
     evidence_row("056.trend.orders", "Unresolved", "Applications 2 and 3",
                  "No number of consecutive readings or position exit is given.",
-                 "_trend", "test_z_population_reversion_and_causality"),
+                 "_trade_rules", "test_z_population_reversion_and_causality"),
     evidence_row("056.fills", "Unresolved", "Application 1: mean reversion",
                  "Z exits do not define a price or a broker order. Entry fills, conversion to price, timing and sizing are unspecified.",
                  "run", "test_z_population_reversion_and_causality"),
@@ -65,10 +68,11 @@ ASSUMPTIONS = (
     "Confluence compares a completed 1h close to the latest 4h reading already available.",
     "Use a fresh turning signal between the selected extreme and the adverse boundary, the greater of 2.5 or the extreme plus 0.5 in absolute Z units. "
     "Exit a reversion on a 4h close at or past zero or the adverse boundary.",
-    "Enter trend longs after at least three closes above +1 Z with rising Z. Exit on a close at or below +1. "
+    "Enter trend longs after at least three consecutive closes each above +1 Z with positive momentum. Exit on a close at or below +1. "
     "Use a 20-session time cap for all three variants.",
     "Confluence and divergence are diagnostics. Without supplied anchors, compare successive strict price pivots "
-    "against Z on the corresponding bars. Each pivot requires one completed neighboring bar on each side.",
+    "against Z on the corresponding bars. Record weaker same-sign momentum columns as optional confirmation. "
+    "Each pivot requires one completed neighboring bar on each side.",
     EXECUTION_ASSUMPTION,
 )
 
@@ -85,10 +89,10 @@ def _trade_rules(inputs: RunInputs, output: ExperimentOutput, primary: list[ZPoi
         if not point.ready:
             continue
         z, momentum = point.z, point.momentum or 0.0
-        trend_streak = trend_streak + 1 if z > 1 else 0
+        trend_streak = trend_streak + 1 if z > 1 and momentum > 0 else 0
         qualifies = (-adverse < z < -settings.extreme and momentum > 0,
                      settings.extreme < z < adverse and momentum < 0,
-                     trend_streak >= 3 and momentum > 0)
+                     trend_streak >= 3)
         if inputs.includes(point.bar):
             at = point.bar.opened_at
             reading = point.readings()
@@ -145,7 +149,7 @@ def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput
     primary = rolling_scores(inputs.stream("4h").bars, settings, cancelled)
     hourly = rolling_scores(inputs.stream("1h").bars, settings, cancelled)
     pivot_inputs = inputs if inputs.pivot_pairs else inputs.model_copy(update={"pivot_pairs": confirmed_price_pivots(primary, cancelled)})
-    guides = divergence_guides(pivot_inputs, primary)
+    guides = divergence_guides(pivot_inputs, primary, include_momentum=True)
     guide_times = {anchor["time"] for guide in guides for anchor in guide["price"]}
     visible = [point for point in primary if inputs.includes(point.bar) or point.bar.opened_at in guide_times]
     _trade_rules(inputs, output, primary, hourly, settings, cancelled)
@@ -162,7 +166,7 @@ def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput
     elif not output["trades"] and not output["positions"]:
         output["coverage"]["reason"] = "An entry signal qualified, but no order filled. See Logs for execution details."
     for guide in guides:
-        output["logs"].append({"symbol": inputs.symbol, "variant": "z-trend",
+        output["logs"].append({"symbol": inputs.symbol, "variant": "z-divergence",
                                "date": guide["date"], "time": guide["price"][-1]["time"],
                                "first_known_at": guide["first_known_at"], "timestamp": guide["first_known_at"],
                                "action": "OBSERVE", "status": "anchored-divergence", "evidence": guide})
