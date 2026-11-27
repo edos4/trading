@@ -13,7 +13,7 @@ from indicators._math import ema
 SOURCE_ID = "353-nemo-fx-pro-1W8y63Jqeg"
 REQUIREMENTS: tuple[Interval, ...] = ("1h", "4h")
 SOURCE = {
-    "id": SOURCE_ID, "version": "353-ema-pullback-v4", "code_sha256": file_digest(__file__),
+    "id": SOURCE_ID, "version": "353-ema-pullback-v5", "code_sha256": file_digest(__file__),
     "video_sha256": "f56173e60538c3fef7924e2db5211649ed11f12ba5b6ac1aa2a413a89cf359e5",
     "writeup_sha256": "13a4d932d60a0a07edd4f48287e3e9d9af8c8f7e70c39b3f0d41dd58a2b4295b",
     "example_instrument": "Unspecified",
@@ -37,7 +37,7 @@ EVIDENCE = (
 ASSUMPTIONS = ("Close input, recursive EMA seeded at the first available close.",
                "Prefer 1h when it has bars in the selected dates. Fall back to complete 4h bars. The 4h preset chooses 4h explicitly.",
                "The pullback replay requires 100 completed bars and bullish alignment on two consecutive bars. "
-               "A fresh green candle that touches EMA20 without piercing EMA50 and closes above EMA20 queues a long.",
+               "A fresh bullish candle must trade below the previous close, reach the EMA20–EMA50 region without piercing EMA50, and close above EMA20.",
                "Exit when bullish alignment fails, price closes below EMA50, or after 20 sessions.",
                "Research comparison: keep the pullback entry and 20-session cap. Exit on failed alignment or a close below EMA20.",
                EXECUTION_ASSUMPTION,
@@ -75,7 +75,8 @@ def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput
             raise Cancelled()
         fast, mid, slow = trio
         aligned = _aligned(fast, mid, slow)
-        pullback = aligned and was_aligned and mid <= bar.low <= fast < bar.close and bar.close > bar.open
+        pullback = (aligned and was_aligned and bar.low < bars[count - 1].close
+                    and mid <= bar.low <= fast < bar.close and bar.close > bar.open)
         fresh_pullback = pullback and not was_pullback
         was_aligned, was_pullback = aligned, pullback
         if count < start:
@@ -83,7 +84,8 @@ def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput
         states.append({"time": bar.opened_at, "first_known_at": bar.available_at, "aligned": aligned})
         reading = {"ema20": fast, "ema50": mid, "ema100": slow, "alignment": aligned}
         if fresh_pullback and count >= 99:
-            entries[bar.opened_at] = (1, {**reading, "pullback_low": bar.low, "prior_alignment": True})
+            entries[bar.opened_at] = (1, {**reading, "pullback_low": bar.low, "prior_close": bars[count - 1].close,
+                                          "prior_alignment": True})
             markers.append(marker(bar, "Research BUY", "#ffdc57", shape="circle", position="belowBar"))
         below_ema50 = bar.close < mid
         if not aligned or below_ema50:
