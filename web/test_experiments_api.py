@@ -726,6 +726,35 @@ def test_048_resting_limit_chart_and_shared_cash_keep_the_touch_bar(app_client):
     assert limit["closed"] == 1 and limit["realized_pnl"] == pytest.approx(trade["pnl"])
 
 
+def test_110_selected_trade_chart_uses_its_replayed_target(app_client):
+    from core.independent_experiments.exp_110_prior_day_box import SOURCE_ID
+    from core.test_independent_experiments import fixture_inputs
+
+    client, _, service = app_client
+    inputs = fixture_inputs("110")
+    service.loader = lambda *_: []
+    service.stream_loader = lambda _, __, intervals, **kwargs: tuple(inputs.stream(i) for i in intervals)
+    request = BatchRequest(start_date=inputs.start_date, end_date=inputs.end_date, source_ids=[SOURCE_ID],
+                           idempotency_key="prior-day-box-chart", short_policy="assume-borrow",
+                           position_notional=500, participation=0.1)
+    batch = service.submit(request, background=False)
+    root = f"/api/experiments/runs/{batch['id']}/folders/{SOURCE_ID}"
+    seen = set()
+    for kind in ("trades", "positions"):
+        for row in client.get(root + "/records", params={"kind": kind}).json()["rows"]:
+            response = client.get(root + "/chart", params={"symbol": row["symbol"], "record": row["cursor"]})
+            assert response.status_code == 200, response.text
+            chart = response.json()
+            panel, = chart["custom_chart"]["panels"]
+            record = chart["record"]
+            variant = record["variant"]
+            assert panel["show_trade_bracket"] and variant in panel["trade_variants"]
+            target = 110 if variant == "box-edge-rejection" else 3 * record["entry_price"] - 2 * record["stop_loss"]
+            assert record["take_profit"] == pytest.approx(target)
+            seen.add(variant)
+    assert seen == {"box-edge-rejection", "box-edge-rejection-2r"}
+
+
 def test_353_pullback_chart_keeps_the_research_signal_and_fill_timestamps(app_client):
     from core.independent_experiments.exp_353_ema_pullback import SOURCE_ID
     from core.test_independent_experiments import _change_bar, fixture_inputs

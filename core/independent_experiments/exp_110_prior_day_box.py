@@ -17,7 +17,7 @@ from core.independent_experiments.output import (
 SOURCE_ID = "110-luxalgo-1GkW5e6otC"
 REQUIREMENTS: tuple[Interval, ...] = ("15m", "1d")
 SOURCE = {
-    "id": SOURCE_ID, "version": "110-prior-day-box-v5", "code_sha256": file_digest(__file__),
+    "id": SOURCE_ID, "version": "110-prior-day-box-v6", "code_sha256": file_digest(__file__),
     "video_sha256": "9f6faeeb9a8816c0c6cf3b02588ce2877a10c976d917f5dc2b4a5d84d567fb9c",
     "writeup_sha256": "f7c9e62cb35acb1be58302be0b54bef6f45d8e369feeecf7319a41718ff78f29",
     "example_instrument": "CME S&P 500 E-mini futures (ES1!, extended hours)",
@@ -200,8 +200,10 @@ def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput
     if visible:
         panel = {"id": "box-edge-rejection", "title": "Prior-day range reversals", "interval": "15m",
                  "trade_variants": ["box-edge-rejection", "box-edge-rejection-2r"],
+                 "show_trade_bracket": True,
                  "palette": {"background": "#111111", "up": "#eeeeee", "down": "#646571"},
                  "zones": zones, "markers": markers, "midpoint_style": "dotted",
+                 "midpoint_color": PURPLE + "80",
                  "daily_pairs": {"offset": 20, "width": 30, "border": PURPLE, "up": BULL, "down": BEAR,
                                  "snapshots": daily_pairs}}
         output["custom_chart"] = chart_spec(output, layout="price", frames=[SCRIPT, SETTINGS, EXAMPLE, LATE_EDITOR],
