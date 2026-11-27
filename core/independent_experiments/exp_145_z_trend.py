@@ -17,7 +17,7 @@ from core.independent_experiments.z_math import (
 SOURCE_ID = "145-trade-empire-1NmDLGezkV"
 REQUIREMENTS: tuple[Interval, ...] = ("4h", "1h")
 SOURCE = {
-    "id": SOURCE_ID, "version": "145-z-trend-v4", "code_sha256": file_digest(__file__),
+    "id": SOURCE_ID, "version": "145-z-trend-v5", "code_sha256": file_digest(__file__),
     "video_sha256": "0491eef6da2e2495e74b58d753f0745ebf3950d7b4a5031e577ce4275f41c341",
     "writeup_sha256": "9a5b8633527c4d7a71e9904181d4ac897e0fb4591a4a04d4271d9cf7355de1ae",
     "example_instrument": "EUR/USD (4h)",
@@ -42,8 +42,11 @@ EVIDENCE = (
                  "Short above +2 with negative momentum, long below −2 with positive momentum. Zero first objective and adverse ±2.5 in Z units.",
                  "_trade_rules", "test_z_population_reversion_and_causality"),
     evidence_row("145.divergence", "Unresolved", DIVERGENCE + " and How to use or reproduce the lesson, item 3",
-                 "Lower price lows with higher Z lows are called bearish. Compare corresponding price and Z highs/lows. Pivot selection, confirmation and orders are unspecified.",
+                 "The narration calls lower price lows with higher Z lows bearish. The writeup identifies that pattern as bullish divergence. Pivot selection, confirmation and orders are unspecified.",
                  "confirmed_price_pivots", "test_z_divergence_waits_for_pivot_confirmation"),
+    evidence_row("145.divergence.momentum", "Verified", "Video 223–228s and 240–244s",
+                 "Weaker green momentum at higher highs or weaker red momentum at lower lows supports divergence.",
+                 "divergence_guides", "test_145_divergence_records_optional_momentum_confirmation"),
     evidence_row("145.trend", "Verified", "How to use or reproduce the lesson, items 3–4",
                  "Bullish strength above +1 with positive columns. 1h/4h same-direction extremes are a separate check.",
                  "_trade_rules", "test_z_confluence_uses_completed_frames"),
@@ -66,11 +69,11 @@ ASSUMPTIONS = (
     "Confluence compares a completed 1h close to the latest 4h reading already available.",
     "Use a fresh turning signal between the selected extreme and the adverse boundary, the greater of 2.5 or the extreme plus 0.5 in absolute Z units. "
     "Exit a reversion on a 4h close at or past zero or the adverse boundary.",
-    "Enter trend longs after at least three closes above +1 Z with rising Z. Exit on a close at or below +1. "
+    "Enter trend longs after three consecutive completed bars each above +1 Z with positive momentum. Exit on a close at or below +1. "
     "Use a 20-session time cap for all three variants.",
     "Confluence and divergence are diagnostics. Without supplied anchors, compare successive strict price pivots "
     "against Z on the corresponding bars. Each pivot requires one completed neighboring bar on each side. "
-    "Momentum at the two price pivots is shown as context.",
+    "Weaker same-sign momentum at the second pivot provides optional confirmation.",
     EXECUTION_ASSUMPTION,
 )
 
@@ -87,10 +90,10 @@ def _trade_rules(inputs: RunInputs, output: ExperimentOutput, primary: list[ZPoi
         if not point.ready:
             continue
         z, momentum = point.z, point.momentum or 0.0
-        trend_streak = trend_streak + 1 if z > 1 else 0
+        trend_streak = trend_streak + 1 if z > 1 and momentum > 0 else 0
         qualifies = (-adverse < z < -settings.extreme and momentum > 0,
                      settings.extreme < z < adverse and momentum < 0,
-                     trend_streak >= 3 and momentum > 0)
+                     trend_streak >= 3)
         if inputs.includes(point.bar):
             at = point.bar.opened_at
             reading = point.readings()
@@ -122,7 +125,7 @@ def _trade_rules(inputs: RunInputs, output: ExperimentOutput, primary: list[ZPoi
         higher = primary[index]
         if min(point.z, higher.z) > settings.extreme or max(point.z, higher.z) < -settings.extreme:
             output["logs"].append(observation(
-                inputs, point.bar, "z-trend", "OBSERVE", "aligned-extremes",
+                inputs, point.bar, "z-confluence", "OBSERVE", "aligned-extremes",
                 {"z_1h": point.z, "z_4h": higher.z, "4h_time": higher.bar.opened_at,
                  "4h_first_known_at": higher.bar.available_at}))
 
@@ -149,7 +152,7 @@ def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput
     pivot_inputs = inputs if inputs.pivot_pairs else inputs.model_copy(update={
         "pivot_pairs": confirmed_price_pivots(primary, cancelled),
     })
-    guides = divergence_guides(pivot_inputs, primary)
+    guides = divergence_guides(pivot_inputs, primary, include_momentum=True)
     guide_times = {anchor["time"] for guide in guides for anchor in guide["price"]}
     visible = [point for point in primary if inputs.includes(point.bar) or point.bar.opened_at in guide_times]
     _trade_rules(inputs, output, primary, hourly, settings, cancelled)
@@ -165,10 +168,10 @@ def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput
         output["coverage"]["reason"] = "Only short entries qualified. This run excluded short borrowing."
     elif not output["trades"] and not output["positions"]:
         output["coverage"]["reason"] = "An entry signal qualified, but no order filled. See Logs for execution details."
-    momentum = {point.bar.opened_at: point.momentum for point in visible if point.bar.opened_at in guide_times}
     for guide in guides:
-        guide["momentum_at_pivots"] = [momentum[anchor["time"]] for anchor in guide["price"]]
-        output["logs"].append({"symbol": inputs.symbol, "variant": "z-trend",
+        guide["divergence"] = "bearish" if guide["kind"] == "highs" else "bullish"
+        guide["momentum_at_pivots"] = [anchor["value"] for anchor in guide["momentum"]]
+        output["logs"].append({"symbol": inputs.symbol, "variant": "z-divergence",
                                "date": guide["date"], "time": guide["price"][-1]["time"],
                                "first_known_at": guide["first_known_at"], "timestamp": guide["first_known_at"],
                                "action": "OBSERVE", "status": "anchored-divergence", "evidence": guide})

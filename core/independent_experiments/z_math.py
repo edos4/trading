@@ -98,7 +98,7 @@ def confirmed_price_pivots(points: list[ZPoint], cancelled: Callable[[], bool]) 
     return tuple(pairs)
 
 
-def divergence_guides(inputs: RunInputs, points: list[ZPoint]) -> list[dict]:
+def divergence_guides(inputs: RunInputs, points: list[ZPoint], *, include_momentum: bool = False) -> list[dict]:
     """Compare supplied pivot anchors with their values at the completed bars."""
     from datetime import datetime
     from zoneinfo import ZoneInfo
@@ -118,9 +118,17 @@ def divergence_guides(inputs: RunInputs, points: list[ZPoint]) -> list[dict]:
         direction = 1 if pair.kind == "highs" else -1
         if direction*price_change <= 0 or direction*z_change >= 0:
             continue
-        guides.append({
+        guide = {
             "kind": pair.kind, "date": str(known_day), "first_known_at": pair.first_known_at,
             "price": [{"time": point.bar.opened_at, "value": getattr(point.bar, price)} for point in (first, second)],
             "z": [{"time": point.bar.opened_at, "value": point.z} for point in (first, second)],
-        })
+        }
+        if include_momentum:
+            guide["momentum"] = [{"time": point.bar.opened_at, "value": point.momentum}
+                                 for point in (first, second)]
+            guide["momentum_confirms"] = (
+                first.momentum is not None and second.momentum is not None
+                and 0 < direction * second.momentum < direction * first.momentum
+            )
+        guides.append(guide)
     return guides
