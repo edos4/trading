@@ -597,6 +597,16 @@ def test_native_ema_chart_reads_saved_program_output(app_client):
         assert card.json()["record"] == record | {"record_kind": "trades"}
         assert card.json()["event_evidence"] == record["evidence"]
         assert client.get(root + "/chart?symbol=SPY").json()["custom_chart"] == saved["custom_chart"]
+    signals = client.get(root + "/records?kind=signals").json()["rows"]
+    comparison = next(row for row in signals if row["variant"] == exp_406_ema_panels.FILTERED_PANEL)
+    chart = client.get(root + f"/chart?symbol=SPY&record={comparison['cursor']}").json()["custom_chart"]
+    panel = chart["panels"][2]
+    assert "Research comparison" in panel["title"] and "AND" in panel["title"]
+    expected = [(row["time"], row["status"]) for row in saved["signals"]
+                if row["variant"] == comparison["variant"] and row["status"] in {"entry-queued", "exit-queued"}]
+    assert [(m["time"], m["text"]) for m in panel["markers"]] == [
+        (time, "ENTRY" if status == "entry-queued" else "EXIT") for time, status in expected]
+    assert panel["markers"] != saved["custom_chart"]["panels"][2]["markers"]
     exported = client.get(root + "/export")
     assert json.loads(exported.text.splitlines()[0])["source"]["native"]["label"] == "custom code"
 

@@ -21,6 +21,7 @@ from core.experiments.contracts import BatchRequest, CheckpointName, ExpectedPar
 from core.experiments.git_export import GitExporter
 from core.experiments.service import get_service
 from core.experiments.store import Conflict
+from core.independent_experiments import exp_406_ema_panels
 from core.market import default_market, get_market
 from web.auth import require_login
 from utils.logger import log
@@ -29,9 +30,17 @@ from utils.logger import log
 KINDS = {"signals", "trades", "positions", "outcomes", "logs"}
 
 
-def _native_chart(saved: dict, *, show_all_fills: bool) -> dict | None:
-    """Annotate the saved Z-score chart using decisions and fills from its own sample."""
+def _native_chart(saved: dict, *, show_all_fills: bool, variant: str | None = None) -> dict | None:
+    """Annotate the saved chart using decisions and fills from its own sample."""
     chart = saved["custom_chart"]
+    if chart and chart["source_id"] == exp_406_ema_panels.SOURCE_ID and variant == exp_406_ema_panels.FILTERED_PANEL:
+        panels = []
+        for panel in chart["panels"]:
+            if variant in panel.get("trade_variants", ()):
+                panel = {**panel, "title": "Research comparison · 10/50 up-cross AND close above EMA 100",
+                         "markers": exp_406_ema_panels.decision_markers(saved["signals"], variant)}
+            panels.append(panel)
+        return {**chart, "panels": panels}
     if not chart or chart["layout"] != "oscillator":
         return chart
     purposes = {"entry-queued": "entry", "exit-queued": "exit", "ineligible": "blocked"}
@@ -497,7 +506,7 @@ def register_experiment_routes(app, templates, ctx) -> None:
                                                 saved["evidence"]["session_tz"])
                     if stream.digest != saved["input_digests"][interval]:
                         raise ValueError(f"Saved chart input does not match frozen {interval} history for {symbol}")
-                chart = _native_chart(saved, show_all_fills=not evidence)
+                chart = _native_chart(saved, show_all_fills=not evidence, variant=evidence.get("variant"))
                 return {"custom_chart": chart, "coverage": saved["coverage"],
                         "study_label": source["native"]["label"], "replay_id": batch_id,
                         "event_evidence": evidence.get("evidence") or evidence.get("exit_trigger"),
