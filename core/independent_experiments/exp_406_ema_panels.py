@@ -95,6 +95,21 @@ def _filtered_panel(close: np.ndarray, averages: dict[int, np.ndarray]) -> Varia
                    readings, kind="trades", policy={"record_exit_trigger": True})
 
 
+def decision_markers(signals: list[dict], variant: str) -> list[dict]:
+    """Build poster arrows from one book’s saved close decisions."""
+    markers = []
+    for row in signals:
+        if row["variant"] != variant or row["status"] not in {"entry-queued", "exit-queued"}:
+            continue
+        entry = row["status"] == "entry-queued"
+        markers.append({"time": row["time"], "first_known_at": row["first_known_at"],
+                        "text": "ENTRY" if entry else "EXIT", "kind": "decision",
+                        "color": "#77ff76" if entry else "#ff7887",
+                        "shape": "arrowUp" if entry else "arrowDown",
+                        "position": "belowBar" if entry else "aboveBar"})
+    return markers
+
+
 def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput:
     if cancelled():
         raise Cancelled()
@@ -148,22 +163,12 @@ def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput
     visible = bars[start:]
     panels = []
     for name, periods, colors in PANELS:
-        markers = []
-        for row in output["signals"]:
-            if row["variant"] != name or row["status"] not in {"entry-queued", "exit-queued"}:
-                continue
-            entry = row["status"] == "entry-queued"
-            markers.append({"time": row["time"], "first_known_at": row["first_known_at"],
-                            "text": "ENTRY" if entry else "EXIT", "kind": "decision",
-                            "color": "#77ff76" if entry else "#ff7887",
-                            "shape": "arrowUp" if entry else "arrowDown",
-                            "position": "belowBar" if entry else "aboveBar"})
         panels.append({"id": name, "title": " / ".join(f"EMA {period}" for period in periods),
                        "trade_variants": [name, FILTERED_PANEL] if len(periods) == 3 else [name],
                        "interval": "1d", "palette": {"background": "#080f0b", "up": "#28e65f", "down": "#ed2749"},
                        "lines": [line(f"EMA {period}", color, visible, averages[period][start:].tolist())
                                  for period, color in zip(periods, colors, strict=True)],
-                       "markers": markers})
+                       "markers": decision_markers(output["signals"], name)})
     output["custom_chart"] = chart_spec(output, layout="poster-grid", frames=[FRAME],
                                         series={"1d": candles(visible)}, panels=panels)
     output["result_kinds"] = ["chart"]
