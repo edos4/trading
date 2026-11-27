@@ -389,10 +389,14 @@ def test_110_opposite_edges_can_both_fill_to_the_midpoint(mirror):
     assert closed["action"] == ("BUY" if mirror else "SELL")
     assert closed["entry_time"] == opening + 3600
     assert closed["exit_reason"] == "setup-target" and closed["exit_reference_price"] == 110
+    panel, = output["custom_chart"]["panels"]
+    assert panel["show_trade_bracket"]
+    assert panel["midpoint_style"] == "dotted" and panel["midpoint_color"] == "#9c27b080"
     two_r, = [row for kind in ("trades", "positions") for row in output[kind]
               if row["variant"] == "box-edge-rejection-2r"]
     assert two_r["take_profit"] == pytest.approx(
         two_r["entry_price"] + 2 * (two_r["entry_price"] - two_r["stop_loss"]))
+    assert set(panel["trade_variants"]) == {closed["variant"], two_r["variant"]}
 
 
 def test_110_two_r_can_qualify_after_midpoint_target_has_passed():
