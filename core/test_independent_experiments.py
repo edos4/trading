@@ -658,6 +658,13 @@ def test_048_geometry_and_later_retests():
               and row["status"] != "zone-sample-end"]
     assert [row["status"] for row in events] == ["gap-formed", "zone-touch", "midpoint-touch",
                                                  "invalidated", "inverse-zone", "inverse-touch"]
+    panels = {panel["id"]: panel for panel in result["custom_chart"]["panels"]}
+    formation_box, = [box for box in panels["fvg-1h"]["zones"] if box["zone_id"] == zone["zone_id"]]
+    active, inverse = [box for box in panels["fvg-retests"]["zones"] if box["zone_id"] == zone["zone_id"]]
+    invalidation = events[3]
+    assert formation_box["end"] == inputs.stream("1h").bars[3].opened_at
+    assert active["end"] == invalidation["time"]
+    assert inverse["start"] == invalidation["first_known_at"] > active["end"]
     assert all(row["time"] >= formation["first_known_at"] for row in events[1:])
     assert any(row["status"] == "gap-formed" and row["action"] == "BEARISH" for row in result["logs"])
     trade, = [row for row in result["trades"] if row["variant"] == "fvg-1h"]
@@ -677,6 +684,25 @@ def test_048_geometry_and_later_retests():
     assert not still_open["zone_touched"] and not still_open["invalidated"] and not still_open["midpoint_limit_reached"]
     assert not incomplete["signals"]
     _assert_cli_parity(program, "048")
+
+
+@pytest.mark.parametrize("bearish", [False, True])
+def test_048_requires_middle_candle_displacement(bearish):
+    from core.independent_experiments.exp_048_fvg_retest import _gap
+
+    first, middle, third = fixture_inputs("048").stream("1h").bars[:3]
+    if bearish:
+        first, third = third, first
+    opening, closing = (108, 98) if bearish else (98, 108)
+    impulse = middle.model_copy(update={"open": opening, "close": closing})
+    assert _gap(first, impulse, third, "1h")
+    assert _gap(first, impulse.model_copy(update={"open": closing, "close": opening}), third, "1h") is None
+
+    # A session can jump over the outer-wick gap without the middle candle traversing it.
+    for low, high in [(97, 103), (101, 110)]:
+        opening, closing = (high, low) if bearish else (low, high)
+        partial = middle.model_copy(update={"low": low, "high": high, "open": opening, "close": closing})
+        assert _gap(first, partial, third, "1h") is None
 
 
 def test_048_limit_and_rejection_fill_separately():
