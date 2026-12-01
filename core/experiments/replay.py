@@ -303,7 +303,7 @@ def _variant(symbol: str, df: pd.DataFrame, request: BatchRequest, variant: Vari
             multiple = setup.get("target_r")
             if multiple is not None and type(stop) in {float, int} and type(multiple) in {float, int}:
                 target = price + multiple * (price - stop)
-            levels = ((stop, -direction), (target, direction))
+            levels = ((stop, -direction), (target, direction), (setup.get("entry_price_boundary"), direction))
             if any(level is not None and (type(level) not in {int, float} or not math.isfinite(level)
                    or level <= 0 or (level-price)*side <= 0 or (level-o)*side <= 0)
                    for level, side in levels):

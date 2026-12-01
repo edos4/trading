@@ -26,7 +26,7 @@ def sources() -> tuple[dict, ...]:
 
 def catalog(additional: tuple[dict, ...] = ()) -> list[dict]:
     from core.experiments.adapters import definition
-    from core.independent_experiments.registry import checked_descriptor
+    from core.independent_experiments.registry import DESCRIPTORS, checked_descriptor
 
     reviewed = json.loads(MANIFEST.with_name("reviewed_sources.json").read_text())
     output = []
@@ -41,6 +41,8 @@ def catalog(additional: tuple[dict, ...] = ()) -> list[dict]:
                 implementation.update(availability="blocked", blocker="Writeup or integration plan changed; re-review the adapter and its source pins before running")
             elif descriptor := checked_descriptor(source):
                 implementation["native"] = descriptor
+            elif source["id"] in DESCRIPTORS:
+                implementation.update(availability="blocked", blocker="Custom code must be reviewed against the current writeup")
         output.append({
             **{key: value for key, value in source.items()
                if key not in {"writeup", "plan"}},

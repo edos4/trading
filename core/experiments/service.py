@@ -255,17 +255,17 @@ class ExperimentService:
             if request.revision is not None:
                 manifest.append(self._freeze_revision(entry, request.revision, request))
                 continue
-            if entry["availability"] == "ready" and request.market not in entry["markets"]:
+            if native := entry.get("native"):
+                entry.update(kind=native["kind"], tested_label=native["scope"], scope=native["scope"],
+                             markets=native["markets"], assumptions=native["assumptions"],
+                             limitations=native["limitations"],
+                             parameters={"timeframes": native["requirements"], "code_version": native["version"]})
+                if request.market not in native["markets"]:
+                    entry.update(availability="blocked", blocker="Custom code is unavailable for the selected market")
+            elif entry["availability"] == "ready" and request.market not in entry["markets"]:
                 entry = {**entry, "availability": "blocked", "blocker": "Source universe/contract is unsupported in this market"}
             if entry.get("requires_borrow") and request.market == "us" and request.short_policy == "exclude":
                 entry = {**entry, "availability": "blocked", "blocker": "Short-only study requires the assumed-borrow research setting"}
-            if native := entry.get("native"):
-                if request.market in native["markets"]:
-                    entry.update(kind="trades", tested_label=native["scope"], scope=native["scope"],
-                                 assumptions=native["assumptions"], limitations=native["limitations"],
-                                 parameters={"timeframes": native["requirements"], "code_version": native["version"]})
-                else:
-                    del entry["native"]
             manifest.append(entry)
         payload = request.model_dump(mode="json")
         if request.history_batch_id:
