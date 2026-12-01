@@ -1,0 +1,19 @@
+{
+  "status": "verified",
+  "reviewed_at": "2026-12-01T14:31:44+08:00",
+  "scope": "Writeup fidelity to the available local video evidence; not strategy validation or integration approval.",
+  "video_sha256": "9f6faeeb9a8816c0c6cf3b02588ce2877a10c976d917f5dc2b4a5d84d567fb9c",
+  "writeup_sha256": "c70287ac838deacb8c1e7a04c2bb06a73eee57f479ea5faf46337586d9c1dabd",
+  "evidence": [
+    "video.mp4",
+    "transcript.txt",
+    "frames/index.json",
+    "frames/contact-sheet.jpg",
+    "video.description",
+    "../../core/independent_experiments/exp_110_prior_day_box.py",
+    "video.en_US.srt",
+    "../../core/independent_experiments/exp_110_daily_range_reversal.pine"
+  ],
+  "method": "fresh chronological frames decoded from the local MP4, full video/audio decode, the page caption, the complete saved transcript, the saved subtitles, the supplied Pine file and this folder’s independent Python implementation",
+  "review_notes": "At 1:32 the written prompt specifies a previous daily candle. Compare the [first editor](frames/19-0100.43s.jpg), [inputs](frames/23-0121.57s.jpg), [short bracket](frames/28-0148.00s.jpg) and [closing editor and chat](frames/33-0174.43s.jpg). The editor changes after the worked trade. The recording does not establish which later revision a viewer would receive."
+}

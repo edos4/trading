@@ -1,0 +1,1193 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:07:00.197926+00:00",
+  "language": "en",
+  "language_probability": 0.9996337890625,
+  "duration": 383.9898125,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.64,
+      "text": "This just took a clean short, entry to target, and it covered almost the entire move on its own,",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.031
+    },
+    {
+      "start": 4.64,
+      "end": 9.36,
+      "text": "one signal. No adjustments needed, entry marks, stop tightened to break even the second it made sense",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.031
+    },
+    {
+      "start": 9.36,
+      "end": 13.92,
+      "text": "to, and all three targets ticked off clean. Stick with me, because I'm going to show you the actual",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.031
+    },
+    {
+      "start": 13.92,
+      "end": 17.6,
+      "text": "number this thing puts on every single sweep before it decides whether to take the trade,",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.031
+    },
+    {
+      "start": 17.6,
+      "end": 20.96,
+      "text": "and near the end, I'll give you the settings tweak for when the market you're watching is",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.031
+    },
+    {
+      "start": 20.96,
+      "end": 24.48,
+      "text": "a lot choppier than this one. Head over to Trading View, click Indicators, and search",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.031
+    },
+    {
+      "start": 24.48,
+      "end": 28.48,
+      "text": "Mirage Liquidity Sweep Pro. Look for the one by Willy Algo Trader. It drops straight onto",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.031
+    },
+    {
+      "start": 28.48,
+      "end": 33.48,
+      "text": "to your chart as an overlay, no separate panel, and it works the same way on gold, on the NASDAQ,",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.088
+    },
+    {
+      "start": 33.48,
+      "end": 34.96,
+      "text": "on most major indices.",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.088
+    },
+    {
+      "start": 34.96,
+      "end": 39.04,
+      "text": "This isn't a gold-only setup, gold's just the clearest example to show you today.",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.088
+    },
+    {
+      "start": 39.04,
+      "end": 43.76,
+      "text": "Most liquidity sweep tools just draw an X, the second a WIC pokes past an old high",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.088
+    },
+    {
+      "start": 43.76,
+      "end": 45.38,
+      "text": "or low, and call it a signal.",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.088
+    },
+    {
+      "start": 45.38,
+      "end": 48.92,
+      "text": "This one doesn't trust a WIC on its own, it actually grades the sweep, zero to",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.088
+    },
+    {
+      "start": 48.92,
+      "end": 51.32,
+      "text": "a hundred, before it lets a trade anywhere near it.",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.088
+    },
+    {
+      "start": 51.32,
+      "end": 54.32,
+      "text": "Look at these dotted lines running along the old highs and lows.",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.088
+    },
+    {
+      "start": 54.32,
+      "end": 58.82,
+      "text": "Those are labeled BSL and SSL, buy side and sell side liquidity.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.047
+    },
+    {
+      "start": 58.82,
+      "end": 62.46,
+      "text": "Every one of those lines is a swing high or low that's never been touched again.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.047
+    },
+    {
+      "start": 62.46,
+      "end": 65.86,
+      "text": "The market tends to get pulled toward those levels because that's where the resting stop",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.047
+    },
+    {
+      "start": 65.86,
+      "end": 66.86,
+      "text": "orders are sitting.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.047
+    },
+    {
+      "start": 66.86,
+      "end": 70.86,
+      "text": "The moment price actually wicks through one of them and then closes back on the other",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.047
+    },
+    {
+      "start": 70.86,
+      "end": 72.14,
+      "text": "side, that's the sweep.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.047
+    },
+    {
+      "start": 72.14,
+      "end": 75.2,
+      "text": "You can see it marked with a small X right on the wick.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.047
+    },
+    {
+      "start": 75.2,
+      "end": 80.48,
+      "text": "Sometimes you'll also see two of those levels connected by a line tagged EQH or EQL.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.047
+    },
+    {
+      "start": 80.48,
+      "end": 84.1,
+      "text": "That's this tool spotting near identical highs or lows sitting close together.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.047
+    },
+    {
+      "start": 84.1,
+      "end": 87.66,
+      "text": "Two levels that close together are basically a magnet because every trader looking at that",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.032
+    },
+    {
+      "start": 87.66,
+      "end": 91.9,
+      "text": "chart sees the same obvious level, which means a lot of stops are stacked in the same place.",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.032
+    },
+    {
+      "start": 91.9,
+      "end": 94.38,
+      "text": "Now here's the part most sweep indicators skip entirely.",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.032
+    },
+    {
+      "start": 94.38,
+      "end": 96.38,
+      "text": "Next to a qualifying sweep, you'll see a number.",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.032
+    },
+    {
+      "start": 96.38,
+      "end": 99.7,
+      "text": "That's a sweep quality score out of 100, and it's the whole reason this tool isn't",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.032
+    },
+    {
+      "start": 99.7,
+      "end": 102.1,
+      "text": "just drawing an X on every random wick.",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.032
+    },
+    {
+      "start": 102.1,
+      "end": 105.22,
+      "text": "Most traders open the settings panel, see a volume filter you can toggle on, and",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.032
+    },
+    {
+      "start": 105.22,
+      "end": 108.14,
+      "text": "assume that's the main thing deciding whether a sweep counts.",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.032
+    },
+    {
+      "start": 108.14,
+      "end": 109.14,
+      "text": "Here's the trap.",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.032
+    },
+    {
+      "start": 109.14,
+      "end": 111.42,
+      "text": "Volume only makes up 15% of that score.",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.032
+    },
+    {
+      "start": 111.42,
+      "end": 115.58,
+      "text": "The two things actually carrying the most weight are how deep the wick pierced past",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 115.58,
+      "end": 119.34,
+      "text": "the level, and how strongly Price reclaimed it afterward, and between them, those two account",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 119.34,
+      "end": 120.54,
+      "text": "for more than half the score.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 120.54,
+      "end": 124.22,
+      "text": "In plain terms, a sharp, aggressive stab through the level that snaps straight back",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 124.22,
+      "end": 128.1,
+      "text": "scores far higher than a lazy wick that barely pokes through, no matter what the volume",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 128.1,
+      "end": 129.1,
+      "text": "is doing.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 129.1,
+      "end": 131.5,
+      "text": "There's a min sweep score setting that filters on this number directly.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 131.5,
+      "end": 135.06,
+      "text": "Raise it, and you get far fewer sweeps, but the ones that do qualify are the sharp",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 135.06,
+      "end": 136.06,
+      "text": "aggressive kind.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 136.06,
+      "end": 139.38,
+      "text": "Lower it, and you'll see more sweeps fire, including some of the weaker, slower",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 139.38,
+      "end": 140.38,
+      "text": "ones.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 140.38,
+      "end": 142.92,
+      "text": "require charge confirmation, and it's on by default.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.052
+    },
+    {
+      "start": 142.92,
+      "end": 145.54,
+      "text": "With it on, a sweep doesn't become a signal by itself.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.052
+    },
+    {
+      "start": 145.54,
+      "end": 147.42,
+      "text": "Price has to actually break a recent bit",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.052
+    },
+    {
+      "start": 147.42,
+      "end": 150.14,
+      "text": "of minor structure afterward before the trade fires.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.052
+    },
+    {
+      "start": 150.14,
+      "end": 152.96,
+      "text": "Turn it off, and the trade fires the instant the sweep happens.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.052
+    },
+    {
+      "start": 152.96,
+      "end": 154.34,
+      "text": "On means you wait a little longer,",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.052
+    },
+    {
+      "start": 154.34,
+      "end": 155.66,
+      "text": "but you're only trading sweeps",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.052
+    },
+    {
+      "start": 155.66,
+      "end": 157.38,
+      "text": "that price has already started confirming.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.052
+    },
+    {
+      "start": 157.38,
+      "end": 159.06,
+      "text": "Off means you're faster into the move,",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.052
+    },
+    {
+      "start": 159.06,
+      "end": 161.22,
+      "text": "but you'll take some sweeps that never actually turn.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.052
+    },
+    {
+      "start": 161.22,
+      "end": 162.86,
+      "text": "So here's what actually has to line up.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.052
+    },
+    {
+      "start": 162.86,
+      "end": 165.18,
+      "text": "First, an unswept high or low",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.052
+    },
+    {
+      "start": 165.18,
+      "end": 167.42,
+      "text": "needs to get swept within your max sweep distance.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.052
+    },
+    {
+      "start": 167.42,
+      "end": 169.46,
+      "text": "So it can't be some ancient level from months ago.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.052
+    },
+    {
+      "start": 169.46,
+      "end": 171.7,
+      "text": "Second, that sweep needs to clear your min sweep score.",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.055
+    },
+    {
+      "start": 171.7,
+      "end": 173.58,
+      "text": "Third, if Chach confirmation is switched on,",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.055
+    },
+    {
+      "start": 173.58,
+      "end": 175.46,
+      "text": "price needs to break the recent miner structure",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.055
+    },
+    {
+      "start": 175.46,
+      "end": 176.66,
+      "text": "within your confirmation window",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.055
+    },
+    {
+      "start": 176.66,
+      "end": 178.42,
+      "text": "or the setup just quietly expires.",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.055
+    },
+    {
+      "start": 178.42,
+      "end": 180.54,
+      "text": "And it only ever opens one trade at a time.",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.055
+    },
+    {
+      "start": 180.54,
+      "end": 182.5,
+      "text": "If price sweeps both sides on the same candle,",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.055
+    },
+    {
+      "start": 182.5,
+      "end": 184.54,
+      "text": "that's treated as a conflict, no clear direction",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.055
+    },
+    {
+      "start": 184.54,
+      "end": 185.58,
+      "text": "and nothing fires at all.",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.055
+    },
+    {
+      "start": 185.58,
+      "end": 186.76,
+      "text": "One thing worth flagging now",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.055
+    },
+    {
+      "start": 186.76,
+      "end": 188.34,
+      "text": "because you'll see it in the trade coming up.",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.055
+    },
+    {
+      "start": 188.34,
+      "end": 189.66,
+      "text": "The higher timeframe bias",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.055
+    },
+    {
+      "start": 189.66,
+      "end": 191.46,
+      "text": "only ever nudges the score a little.",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.055
+    },
+    {
+      "start": 191.46,
+      "end": 193.06,
+      "text": "It doesn't block a trade outright.",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.055
+    },
+    {
+      "start": 193.06,
+      "end": 195.06,
+      "text": "So you can genuinely get a long signal",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.055
+    },
+    {
+      "start": 195.06,
+      "end": 197.3,
+      "text": "while the bias reads bearish and it can still work.",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.055
+    },
+    {
+      "start": 197.3,
+      "end": 198.14,
+      "text": "Keep that in mind",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.055
+    },
+    {
+      "start": 198.14,
+      "end": 201.06,
+      "text": "Because that's exactly what happens in the second trade I'm about to show you.",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.05
+    },
+    {
+      "start": 201.06,
+      "end": 203.7,
+      "text": "So what does all of that actually look like once a trade's live?",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.05
+    },
+    {
+      "start": 203.7,
+      "end": 205.34,
+      "text": "Let's watch it happen, both directions.",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.05
+    },
+    {
+      "start": 205.34,
+      "end": 207.98,
+      "text": "Quick thing before we get into both trades properly.",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.05
+    },
+    {
+      "start": 207.98,
+      "end": 211.54,
+      "text": "Everything I've just shown you about the score and the confirmation only matters if",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.05
+    },
+    {
+      "start": 211.54,
+      "end": 214.58,
+      "text": "you're actually watching the chart the second that sweep completes.",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.05
+    },
+    {
+      "start": 214.58,
+      "end": 217.78,
+      "text": "And realistically, half the time, that's while you're asleep at work, or you've",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.05
+    },
+    {
+      "start": 217.78,
+      "end": 219.46,
+      "text": "just looked away for 10 minutes.",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.05
+    },
+    {
+      "start": 219.46,
+      "end": 222.86,
+      "text": "That's the real gap between understanding a setup and actually being in it.",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.05
+    },
+    {
+      "start": 222.86,
+      "end": 226.74,
+      "text": "So more traders are taking a tested strategy like this one and letting it run automatically",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.05
+    },
+    {
+      "start": 226.74,
+      "end": 228.9,
+      "text": "on their own account or a prop firm challenge.",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.153
+    },
+    {
+      "start": 228.9,
+      "end": 230.5,
+      "text": "So the setup still gets taken",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.153
+    },
+    {
+      "start": 230.5,
+      "end": 231.86,
+      "text": "whether they're watching or not.",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.153
+    },
+    {
+      "start": 231.86,
+      "end": 233.1,
+      "text": "And you get one-on-one guidance",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.153
+    },
+    {
+      "start": 233.1,
+      "end": 234.7,
+      "text": "from X City of London traders",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.153
+    },
+    {
+      "start": 234.7,
+      "end": 236.18,
+      "text": "instead of figuring it out alone.",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.153
+    },
+    {
+      "start": 236.18,
+      "end": 238.26,
+      "text": "If that's you, there's a short video on the site",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.153
+    },
+    {
+      "start": 238.26,
+      "end": 240.18,
+      "text": "that shows exactly how it works.",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.153
+    },
+    {
+      "start": 240.18,
+      "end": 241.26,
+      "text": "The link's in the description.",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.153
+    },
+    {
+      "start": 241.26,
+      "end": 242.26,
+      "text": "Right, back to the charts.",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.153
+    },
+    {
+      "start": 242.26,
+      "end": 243.98,
+      "text": "Back to the short from the start of this video.",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.153
+    },
+    {
+      "start": 243.98,
+      "end": 246.7,
+      "text": "Price pushes up, wicks through a buy side liquidity level",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.153
+    },
+    {
+      "start": 246.7,
+      "end": 247.86,
+      "text": "and closes back below it.",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.153
+    },
+    {
+      "start": 247.86,
+      "end": 248.7,
+      "text": "That's the sweep.",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.153
+    },
+    {
+      "start": 248.7,
+      "end": 250.06,
+      "text": "Score comes back high on this one,",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.153
+    },
+    {
+      "start": 250.06,
+      "end": 251.62,
+      "text": "comfortably above the min sweep score",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.153
+    },
+    {
+      "start": 251.62,
+      "end": 253.06,
+      "text": "and charge confirmation kicks in",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.153
+    },
+    {
+      "start": 253.06,
+      "end": 255.1,
+      "text": "once price breaks the minor structure below.",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.153
+    },
+    {
+      "start": 255.1,
+      "end": 257.7,
+      "text": "That's when the short label actually prints and the trade opens.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 257.7,
+      "end": 260.14,
+      "text": "The stop sits just above the wick that took the liquidity.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 260.14,
+      "end": 261.94,
+      "text": "With a small buffer added on top of that,",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 261.94,
+      "end": 264.26,
+      "text": "so ordinary noise doesn't clip it out early.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 264.26,
+      "end": 266.74,
+      "text": "From there, targets are set as multiples of that risk.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 266.74,
+      "end": 269.3,
+      "text": "First target lands at just over one times the risk.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 269.3,
+      "end": 271.26,
+      "text": "Second at two times, third at three times.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 271.26,
+      "end": 272.98,
+      "text": "Price drops straight into TP1.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 272.98,
+      "end": 275.5,
+      "text": "The moment that touches, the stop jumps down to break even.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 275.5,
+      "end": 278.22,
+      "text": "So from here, this trade genuinely cannot lose money.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 278.22,
+      "end": 279.9,
+      "text": "Worst case, it just closes flat.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 279.9,
+      "end": 282.34,
+      "text": "Then TP2 hits, then TP3.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 282.34,
+      "end": 283.42,
+      "text": "And the trade closes out",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 283.42,
+      "end": 286.48,
+      "text": "having covered the entire drop top to bottom in one signal.",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.051
+    },
+    {
+      "start": 286.48,
+      "end": 288.78,
+      "text": "Now the other direction, because a tool that only shows you",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.051
+    },
+    {
+      "start": 288.78,
+      "end": 291.1,
+      "text": "the winning side of one market isn't proving anything.",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.051
+    },
+    {
+      "start": 291.1,
+      "end": 293.5,
+      "text": "Here, price actually wicks below a sell side level",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.051
+    },
+    {
+      "start": 293.5,
+      "end": 294.9,
+      "text": "and snaps straight back above it.",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.051
+    },
+    {
+      "start": 294.9,
+      "end": 297.66,
+      "text": "Score comes back solid and notice the higher timeframe bias",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.051
+    },
+    {
+      "start": 297.66,
+      "end": 299.38,
+      "text": "on the dashboard is reading bearish",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.051
+    },
+    {
+      "start": 299.38,
+      "end": 300.54,
+      "text": "while this fires long.",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.051
+    },
+    {
+      "start": 300.54,
+      "end": 303.26,
+      "text": "Like I said earlier, that bias only nudges the score.",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.051
+    },
+    {
+      "start": 303.26,
+      "end": 304.3,
+      "text": "It doesn't block the trade",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.051
+    },
+    {
+      "start": 304.3,
+      "end": 306.58,
+      "text": "and this one still qualifies and fires.",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.051
+    },
+    {
+      "start": 306.58,
+      "end": 309.1,
+      "text": "Entry goes in, stop sits just below the wick",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.051
+    },
+    {
+      "start": 309.1,
+      "end": 310.38,
+      "text": "with the same small buffer.",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.051
+    },
+    {
+      "start": 310.38,
+      "end": 311.62,
+      "text": "First targets the closest,",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.051
+    },
+    {
+      "start": 311.62,
+      "end": 313.3,
+      "text": "second and third stack up above it",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.051
+    },
+    {
+      "start": 313.3,
+      "end": 316.18,
+      "text": "at the same one, two, three times risk spacing as before.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.039
+    },
+    {
+      "start": 316.18,
+      "end": 318.72,
+      "text": "TP one hits, stop jumps to break even again,",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.039
+    },
+    {
+      "start": 318.72,
+      "end": 320.2,
+      "text": "so the trades risk free from here.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.039
+    },
+    {
+      "start": 320.2,
+      "end": 321.64,
+      "text": "TP two hits next.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.039
+    },
+    {
+      "start": 321.64,
+      "end": 323.48,
+      "text": "Price does pull back hard after that,",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.039
+    },
+    {
+      "start": 323.48,
+      "end": 326.16,
+      "text": "right down toward where the stop now sits at break even,",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.039
+    },
+    {
+      "start": 326.16,
+      "end": 328.08,
+      "text": "but because that stop already moved up,",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.039
+    },
+    {
+      "start": 328.08,
+      "end": 330.24,
+      "text": "the worst that happens here is a flat exit,",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.039
+    },
+    {
+      "start": 330.24,
+      "end": 331.24,
+      "text": "not a losing one.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.039
+    },
+    {
+      "start": 331.24,
+      "end": 333.12,
+      "text": "That's the whole point of that break even step.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.039
+    },
+    {
+      "start": 333.12,
+      "end": 335.24,
+      "text": "It turns this move failed into,",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.039
+    },
+    {
+      "start": 335.24,
+      "end": 337.44,
+      "text": "this trade just stopped giving anything back.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.039
+    },
+    {
+      "start": 337.44,
+      "end": 339.12,
+      "text": "Before you go, one settings combo.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.039
+    },
+    {
+      "start": 339.12,
+      "end": 341.36,
+      "text": "If you're trading something choppier than what you saw here,",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.039
+    },
+    {
+      "start": 341.36,
+      "end": 344.0,
+      "text": "bump your min sweep score up toward the 65 region.",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.063
+    },
+    {
+      "start": 344.0,
+      "end": 346.26,
+      "text": "That filters out the weaker slower sweeps",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.063
+    },
+    {
+      "start": 346.26,
+      "end": 348.08,
+      "text": "and only leaves you the sharp aggressive ones",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.063
+    },
+    {
+      "start": 348.08,
+      "end": 349.96,
+      "text": "that this tool actually scores highest.",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.063
+    },
+    {
+      "start": 349.96,
+      "end": 351.68,
+      "text": "And leave Chach confirmation switched on",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.063
+    },
+    {
+      "start": 351.68,
+      "end": 353.88,
+      "text": "because in CHOP, waiting for that extra structure break",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.063
+    },
+    {
+      "start": 353.88,
+      "end": 355.36,
+      "text": "is what keeps you out of the fake outs.",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.063
+    },
+    {
+      "start": 355.36,
+      "end": 356.8,
+      "text": "One honest thing to say plainly,",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.063
+    },
+    {
+      "start": 356.8,
+      "end": 358.32,
+      "text": "that win rate on the dashboard",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.063
+    },
+    {
+      "start": 358.32,
+      "end": 360.6,
+      "text": "is genuinely tracking what already happened",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.063
+    },
+    {
+      "start": 360.6,
+      "end": 361.56,
+      "text": "on this specific chart.",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.063
+    },
+    {
+      "start": 361.56,
+      "end": 363.28,
+      "text": "It's not a promise about what happens next,",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.063
+    },
+    {
+      "start": 363.28,
+      "end": 365.48,
+      "text": "markets change and a sweep that scores high today",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.063
+    },
+    {
+      "start": 365.48,
+      "end": 366.52,
+      "text": "can still fail tomorrow.",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.063
+    },
+    {
+      "start": 366.52,
+      "end": 367.72,
+      "text": "This tool grades the setup,",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.063
+    },
+    {
+      "start": 367.72,
+      "end": 368.92,
+      "text": "it doesn't remove the risk.",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.063
+    },
+    {
+      "start": 368.92,
+      "end": 370.6,
+      "text": "If you're serious about trading like this for real,",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.063
+    },
+    {
+      "start": 370.6,
+      "end": 373.96,
+      "text": "With the rules running whether you're at the screen or not, an ex-city of London traders",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 373.96,
+      "end": 376.84,
+      "text": "in your corner, that's exactly what we help traders set up.",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 376.84,
+      "end": 379.8,
+      "text": "There's a short video on the site that walks through how the whole thing works.",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 379.8,
+      "end": 380.8,
+      "text": "The link's right below.",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 380.8,
+      "end": 381.8,
+      "text": "Go and watch it now.",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 381.8,
+      "end": 383.8,
+      "text": "Stay disciplined, keep learning, and I'll see you in the next one.",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.004
+    }
+  ]
+}

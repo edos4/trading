@@ -1,0 +1,507 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "THIS STRATEGY IS SO",
+          "confidence": 0.9614
+        },
+        {
+          "text": "GOOD",
+          "confidence": 0.9635
+        },
+        {
+          "text": "PROP FIRMS WANT IT",
+          "confidence": 0.9627
+        },
+        {
+          "text": "Pita",
+          "confidence": 0.5684
+        },
+        {
+          "text": "BANNED",
+          "confidence": 0.9674
+        },
+        {
+          "text": "Trailing Drawdown",
+          "confidence": 0.9652
+        },
+        {
+          "text": "Consistency Rules",
+          "confidence": 0.9654
+        },
+        {
+          "text": "MAE Limits",
+          "confidence": 0.9571
+        },
+        {
+          "text": "Max Daily Losses",
+          "confidence": 0.9643
+        }
+      ]
+    },
+    {
+      "seconds": 5.5,
+      "frame": "01-0005.50s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.8384
+        },
+        {
+          "text": "|",
+          "confidence": 0.9523
+        },
+        {
+          "text": "|",
+          "confidence": 0.7964
+        },
+        {
+          "text": "Mi.",
+          "confidence": 0.5648
+        },
+        {
+          "text": "Cert",
+          "confidence": 0.936
+        },
+        {
+          "text": "Ce",
+          "confidence": 0.9366
+        },
+        {
+          "text": "ate",
+          "confidence": 0.9649
+        },
+        {
+          "text": "Cody",
+          "confidence": 0.9649
+        }
+      ]
+    },
+    {
+      "seconds": 11.0,
+      "frame": "02-0011.00s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 16.49,
+      "frame": "03-0016.49s.jpg",
+      "lines": [
+        {
+          "text": "a",
+          "confidence": 0.6501
+        },
+        {
+          "text": "alt",
+          "confidence": 0.5759
+        },
+        {
+          "text": ">",
+          "confidence": 0.7203
+        },
+        {
+          "text": "10%",
+          "confidence": 0.9378
+        },
+        {
+          "text": "i",
+          "confidence": 0.6083
+        },
+        {
+          "text": "i",
+          "confidence": 0.5648
+        },
+        {
+          "text": "i I",
+          "confidence": 0.65
+        }
+      ]
+    },
+    {
+      "seconds": 21.99,
+      "frame": "04-0021.99s.jpg",
+      "lines": [
+        {
+          "text": "alt",
+          "confidence": 0.5755
+        },
+        {
+          "text": "5 Pillars of EMT",
+          "confidence": 0.9611
+        }
+      ]
+    },
+    {
+      "seconds": 27.49,
+      "frame": "05-0027.49s.jpg",
+      "lines": [
+        {
+          "text": "Acceleration",
+          "confidence": 0.9635
+        }
+      ]
+    },
+    {
+      "seconds": 32.99,
+      "frame": "06-0032.99s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 38.48,
+      "frame": "07-0038.48s.jpg",
+      "lines": [
+        {
+          "text": "CONFIRMATION",
+          "confidence": 0.956
+        },
+        {
+          "text": "12",
+          "confidence": 0.6649
+        },
+        {
+          "text": "252,",
+          "confidence": 0.6389
+        },
+        {
+          "text": "191",
+          "confidence": 0.8783
+        },
+        {
+          "text": "—",
+          "confidence": 0.5928
+        },
+        {
+          "text": "74",
+          "confidence": 0.7287
+        },
+        {
+          "text": "852",
+          "confidence": 0.6963
+        },
+        {
+          "text": "45201",
+          "confidence": 0.7909
+        },
+        {
+          "text": "2109",
+          "confidence": 0.8949
+        },
+        {
+          "text": "5211",
+          "confidence": 0.8819
+        },
+        {
+          "text": "3692",
+          "confidence": 0.7716
+        },
+        {
+          "text": "6",
+          "confidence": 0.8852
+        },
+        {
+          "text": "21",
+          "confidence": 0.9656
+        },
+        {
+          "text": "196,",
+          "confidence": 0.7796
+        },
+        {
+          "text": "567",
+          "confidence": 0.806
+        },
+        {
+          "text": "34",
+          "confidence": 0.7282
+        },
+        {
+          "text": "56",
+          "confidence": 0.9601
+        },
+        {
+          "text": "83",
+          "confidence": 0.8944
+        },
+        {
+          "text": "1071",
+          "confidence": 0.8821
+        },
+        {
+          "text": "24",
+          "confidence": 0.9464
+        },
+        {
+          "text": "18",
+          "confidence": 0.9296
+        },
+        {
+          "text": "59",
+          "confidence": 0.9087
+        },
+        {
+          "text": "389",
+          "confidence": 0.9326
+        },
+        {
+          "text": "948",
+          "confidence": 0.9647
+        },
+        {
+          "text": "214",
+          "confidence": 0.9591
+        },
+        {
+          "text": "46",
+          "confidence": 0.8749
+        },
+        {
+          "text": "19",
+          "confidence": 0.9466
+        },
+        {
+          "text": "488",
+          "confidence": 0.9512
+        },
+        {
+          "text": "1889",
+          "confidence": 0.9326
+        },
+        {
+          "text": "46",
+          "confidence": 0.704
+        },
+        {
+          "text": "18",
+          "confidence": 0.7825
+        },
+        {
+          "text": "19",
+          "confidence": 0.9147
+        },
+        {
+          "text": "1188",
+          "confidence": 0.9696
+        },
+        {
+          "text": "377",
+          "confidence": 0.7079
+        },
+        {
+          "text": "1065",
+          "confidence": 0.8976
+        },
+        {
+          "text": "404",
+          "confidence": 0.909
+        },
+        {
+          "text": "456",
+          "confidence": 0.9672
+        },
+        {
+          "text": "1303",
+          "confidence": 0.7646
+        },
+        {
+          "text": "12",
+          "confidence": 0.8234
+        },
+        {
+          "text": "31",
+          "confidence": 0.9496
+        },
+        {
+          "text": "464",
+          "confidence": 0.9577
+        },
+        {
+          "text": "284",
+          "confidence": 0.8948
+        },
+        {
+          "text": "446",
+          "confidence": 0.9513
+        },
+        {
+          "text": "22",
+          "confidence": 0.9468
+        },
+        {
+          "text": "213",
+          "confidence": 0.9588
+        },
+        {
+          "text": "44",
+          "confidence": 0.6742
+        },
+        {
+          "text": "7¢@1",
+          "confidence": 0.5524
+        },
+        {
+          "text": "1922",
+          "confidence": 0.9625
+        },
+        {
+          "text": "531",
+          "confidence": 0.9597
+        },
+        {
+          "text": "2557",
+          "confidence": 0.9126
+        },
+        {
+          "text": "430",
+          "confidence": 0.6986
+        },
+        {
+          "text": "pag",
+          "confidence": 0.6707
+        },
+        {
+          "text": "22",
+          "confidence": 0.9216
+        },
+        {
+          "text": "445",
+          "confidence": 0.7987
+        },
+        {
+          "text": "9}",
+          "confidence": 0.6589
+        },
+        {
+          "text": "51",
+          "confidence": 0.9441
+        },
+        {
+          "text": "24",
+          "confidence": 0.8924
+        },
+        {
+          "text": "79",
+          "confidence": 0.9588
+        },
+        {
+          "text": "219",
+          "confidence": 0.9644
+        },
+        {
+          "text": "ae",
+          "confidence": 0.6224
+        },
+        {
+          "text": "$03",
+          "confidence": 0.5803
+        },
+        {
+          "text": "539",
+          "confidence": 0.9515
+        },
+        {
+          "text": "1121",
+          "confidence": 0.9299
+        },
+        {
+          "text": "329)",
+          "confidence": 0.7543
+        },
+        {
+          "text": "2458",
+          "confidence": 0.9486
+        },
+        {
+          "text": "i873",
+          "confidence": 0.6255
+        },
+        {
+          "text": "871",
+          "confidence": 0.8041
+        },
+        {
+          "text": "275:",
+          "confidence": 0.7469
+        },
+        {
+          "text": "15'",
+          "confidence": 0.7938
+        }
+      ]
+    },
+    {
+      "seconds": 43.98,
+      "frame": "08-0043.98s.jpg",
+      "lines": [
+        {
+          "text": "e",
+          "confidence": 0.6937
+        },
+        {
+          "text": "Open 42.00, Qty: 1.333",
+          "confidence": 0.887
+        },
+        {
+          "text": "|",
+          "confidence": 0.7027
+        },
+        {
+          "text": "|",
+          "confidence": 0.8586
+        }
+      ]
+    },
+    {
+      "seconds": 49.48,
+      "frame": "09-0049.48s.jpg",
+      "lines": [
+        {
+          "text": "we",
+          "confidence": 0.6044
+        },
+        {
+          "text": "e",
+          "confidence": 0.6156
+        },
+        {
+          "text": "2.",
+          "confidence": 0.5871
+        },
+        {
+          "text": "|",
+          "confidence": 0.7156
+        },
+        {
+          "text": "|",
+          "confidence": 0.6247
+        }
+      ]
+    },
+    {
+      "seconds": 54.98,
+      "frame": "10-0054.98s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.953
+        }
+      ]
+    },
+    {
+      "seconds": 60.48,
+      "frame": "11-0060.48s.jpg",
+      "lines": [
+        {
+          "text": "ity Sweep",
+          "confidence": 0.9597
+        },
+        {
+          "text": "|",
+          "confidence": 0.7794
+        }
+      ]
+    }
+  ]
+}

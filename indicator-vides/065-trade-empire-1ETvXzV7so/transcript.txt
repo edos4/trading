@@ -1,0 +1,97 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0003.84] You know what's wrong with most buy and sell signals? They give you entry points with no
+[0003.84–0008.16] context about whether there's actual liquidity backing the move. You take the trade and price
+[0008.16–0012.80] just dies. No follow through, no momentum. Just you sitting in a position going nowhere.
+[0012.80–0017.04] And that's exactly why you need to see the most accurate buy and sell indicator I've tried.
+[0017.04–0020.64] This tool doesn't just mark pivot highs and lows, hoping they'll work. It filters
+[0020.64–0024.64] every pivot through a rolling volume profile, only promoting levels where significant trading
+[0024.64–0028.48] actually occurred. What's even more impressive is how it uses delta coloring to show you
+[0028.48–0030.50] net buyer versus seller dominance.
+[0030.50–0034.66] In this video, I'm going to reveal this powerful indicator to you, show you exactly how volume
+[0034.66–0039.14] profile filtering works, and give you a complete strategy with precise long and short entry
+[0039.14–0040.14] rules.
+[0040.14–0041.14] Let's get into it.
+[0041.14–0042.14] Add this special indicator to your chart.
+[0042.14–0044.30] First, head over to trading view and pull up any chart you want.
+[0044.30–0049.50] I'm using the one hour timeframe on EURUSD, but this works on any market, any timeframe.
+[0049.50–0053.02] Click on indicators and type in volume profile plus pivot levels.
+[0053.02–0054.78] Make sure you select the one by chart prime.
+[0054.78–0058.46] Now while traditional pivot tools just mark every swing high and low without checking
+[0058.46–0062.58] if there's any liquidity at those levels, this one builds a rolling volume profile over
+[0062.58–0066.66] your look back window, identifies the point of control, then cross checks every raw pivot
+[0066.66–0068.62] against the profile's volume bins.
+[0068.62–0070.68] Let me show you what makes this indicator special.
+[0070.68–0074.18] On the left side of your chart, you've got a smooth volume profile polyline showing
+[0074.18–0077.18] the distribution of traded volume across price levels.
+[0077.18–0081.70] This calculates exactly where the most trading activity occurred in your look back window.
+[0081.70–0084.90] that profile sits the point of control, marked with a horizontal line.
+[0084.90–0087.30] This is the highest volume price level in the current window.
+[0087.30–0088.94] But here's where it gets really powerful.
+[0088.94–0091.94] You'll notice the profile changes color between teal and maroon.
+[0091.94–0096.08] The indicator tracks up volume, minus down volume across the entire period to compute
+[0096.08–0097.08] net delta.
+[0097.08–0099.90] So when the profile is teal, it means net buyers are in control.
+[0099.90–0102.34] And when it's maroon, it means net sellers are dominating.
+[0102.34–0105.66] Now across your candles, you'll see these horizontal dotted lines, called promoted
+[0105.66–0106.66] pivot levels.
+[0106.66–0108.06] But these aren't just any pivots.
+[0108.06–0112.24] Each one had to pass a volume gate, as it had to land within its volume bin, and meet
+[0112.24–0116.26] or exceed a threshold percentage of point of control volume, and only pivots backed by
+[0116.26–0118.50] real trading activity get promoted to chart levels.
+[0118.50–0121.94] Now, each promoted level carries a compact label, showing two critical numbers.
+[0121.94–0125.66] One, the bin's absolute volume, and two, the percentage of POC volume.
+[0125.66–0129.18] So at a glance, you know exactly how much liquidity is backing each zone.
+[0129.18–0132.70] Most traders struggle because they rely on random signals without a clear system.
+[0132.70–0135.86] That's why we focus on structured strategies and automation, so you can study how these
+[0135.86–0138.60] tools work step by step, without guesswork or emotions.
+[0138.60–0141.98] If you want to learn more and see exactly how these strategies are applied in real market
+[0141.98–0144.06] conditions, click the first link in the description.
+[0144.06–0147.14] Now to get even more accurate signals with this indicator, let's get your settings
+[0147.14–0148.14] right.
+[0148.14–0149.94] Double click on the indicator to access the settings panel.
+[0149.94–0152.78] You'll see the period setting, which controls the look back window for building
+[0152.78–0153.78] the profile.
+[0153.78–0156.74] It's set to 200 by default, and I've found that this works well for most
+[0156.74–0160.26] timeframes as it captures enough data without including stale information.
+[0160.26–0164.90] On lower timeframes like 5 minute, you want to drop it to 150 for more reactive
+[0164.90–0169.94] On higher time frames like daily, you want to bump it to 250 for steadier long term structure.
+[0169.94–0174.50] Next, you've got volume profile resolution, the number of bins between the windows high and low.
+[0174.50–0178.26] It's set to 50 by default, which gives you good detail without overcomplicating the chart.
+[0178.26–0181.14] Higher resolution means finer structure, but slower calculation.
+[0181.14–0182.74] Once that's done, click OK.
+[0182.74–0186.42] Now, let me show you exactly how to trade this indicator with precision.
+[0186.42–0191.06] For perfect long entries, first, confirm bullish bias using the volume profile color.
+[0191.06–0196.34] You want to see teal, which signals net buyers are in control, and confirm the delta is positive
+[0196.34–0200.90] across your look-back window. If the profile is maroon, skip long setups entirely because net
+[0200.90–0204.66] sellers dominate here, which means you'll be fighting the liquidity flow. Next, you want to
+[0204.66–0209.22] identify a promoted pivot low beneath current price. This shows as a dotted horizontal line
+[0209.22–0213.70] extending to the right with a label showing volume and percentage of POC. You want this
+[0213.70–0217.78] percentage to be at least 40% for high conviction setups. Anything lower might not
+[0217.78–0222.02] have enough institutional backing. Now, after identifying the pivot, wait for price to pull away.
+[0222.02–0226.66] This creates the setup for a retest. Once price comes back down and wicks into the pivot level
+[0226.66–0230.58] without closing through it, you've got a clean reaction. This wick shows liquidity defended
+[0230.58–0234.50] the zone. Enter long on the next candle after the rejection wick. Place your stop
+[0234.50–0239.22] loss just below the pivot line. Target 1.5 times your risk or the next promoted pivot
+[0239.22–0245.38] resistance above. For perfect short entries, first, confirm bearish bias with a maroon
+[0245.38–0250.26] profile color. Assign that net sellers are in control. Never take shorts if the profile is teal
+[0250.26–0254.34] as you'd be fighting institutional buying pressure. Next, identify a promoted pivot high
+[0254.34–0259.62] above current price with at least 40% of POC volume backing. Then, wait for price to gap away
+[0259.62–0263.46] upward, creating distance from the level. When price rallies back and wicks into the pivot
+[0263.46–0267.22] without closing above it, that's your bearish rejection signal. Enter short on the next
+[0267.22–0271.54] candle. Place your stop loss just above the pivot line and target 1.5 times your risk.
+[0271.54–0276.10] The beauty of this system is that you're only trading at levels where structure and liquidity overlap.
+[0276.10–0280.34] Before I show you the next strategy, remember this, learning indicators is one thing,
+[0280.34–0283.78] but applying them within a structured process is what really matters.
+[0283.78–0287.86] That's exactly why we've created a place where you can review these strategies,
+[0287.86–0291.14] see live examples and study them in real market conditions.
+[0291.14–0294.66] Just click the first link in the description whenever you're ready to explore further.
+[0294.66–0298.66] Now, different markets require different volume profile settings for the best pivot filtering.
+[0298.66–0303.22] For 4x pairs, set period to 200 and filter percent to 25 to 30 percent.
+[0303.22–0308.26] 4x has consistent volume patterns, so the higher filter threshold keeps only the strongest institutional
+[0308.26–0313.22] levels. For crypto, drop period to 150 for faster adaptation to volatile moves.
+[0313.22–0317.46] Lower filter percent to 15 to 20 percent, because crypto volume is more fragmented across
+[0317.46–0321.46] exchanges. Pay extra attention to promoted pivots that form during high volume periods.
+[0321.46–0326.26] For stocks, use a period of 250 for daily swing trades, 180 for intraday.
+[0326.26–0330.34] Keep the filter percent at the default 20% as stock volume is well distributed.
+[0330.34–0334.34] For gold, set period to 200 but increase filter percent to 35 to 40%.
+[0334.34–0336.18] Thanks for watching and I'll see you in the next one.

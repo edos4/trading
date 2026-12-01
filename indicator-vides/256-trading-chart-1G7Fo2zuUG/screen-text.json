@@ -1,0 +1,477 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "arget",
+          "confidence": 0.9073
+        },
+        {
+          "text": "2/",
+          "confidence": 0.745
+        },
+        {
+          "text": ")2 (1.64%) 2702,",
+          "confidence": 0.8255
+        },
+        {
+          "text": "Amount",
+          "confidence": 0.9577
+        },
+        {
+          "text": "1056.6",
+          "confidence": 0.9476
+        },
+        {
+          "text": ") TRADING",
+          "confidence": 0.8361
+        },
+        {
+          "text": "Cl",
+          "confidence": 0.9222
+        },
+        {
+          "text": "osed P&L:",
+          "confidence": 0.9226
+        },
+        {
+          "text": "Qty: 2.098",
+          "confidence": 0.9644
+        },
+        {
+          "text": "Risk/ Reward Ratio: 0.23",
+          "confidence": 0.9528
+        },
+        {
+          "text": "i",
+          "confidence": 0.6115
+        },
+        {
+          "text": "Stop: 119.15 (7.24%) 11915, Amount: 750",
+          "confidence": 0.9658
+        },
+        {
+          "text": "P (1,445.9",
+          "confidence": 0.9436
+        }
+      ]
+    },
+    {
+      "seconds": 3.33,
+      "frame": "01-0003.33s.jpg",
+      "lines": [
+        {
+          "text": "Target",
+          "confidence": 0.7746
+        },
+        {
+          "text": "27.02 (1.64%) 2702",
+          "confidence": 0.9626
+        },
+        {
+          "text": "Amount",
+          "confidence": 0.953
+        },
+        {
+          "text": "101",
+          "confidence": 0.9693
+        },
+        {
+          "text": "TRADING",
+          "confidence": 0.9643
+        },
+        {
+          "text": "MERE",
+          "confidence": 0.6584
+        },
+        {
+          "text": "Closed P&L: -519.57, Qty: 0.481",
+          "confidence": 0.9121
+        },
+        {
+          "text": "i!",
+          "confidence": 0.6068
+        },
+        {
+          "text": "it",
+          "confidence": 0.6473
+        },
+        {
+          "text": "Risk/ Reward Ratio: 0.05",
+          "confidence": 0.9523
+        },
+        {
+          "text": "1 t",
+          "confidence": 0.627
+        },
+        {
+          "text": "|",
+          "confidence": 0.9015
+        },
+        {
+          "text": "!",
+          "confidence": 0.6441
+        },
+        {
+          "text": "44519",
+          "confidence": 0.7536
+        },
+        {
+          "text": "160%",
+          "confidence": 0.7459
+        },
+        {
+          "text": "mm",
+          "confidence": 0.5787
+        },
+        {
+          "text": "t----",
+          "confidence": 0.6027
+        },
+        {
+          "text": "519.57 (31.58%) 51957, Amount: 750",
+          "confidence": 0.9531
+        }
+      ]
+    },
+    {
+      "seconds": 6.66,
+      "frame": "02-0006.66s.jpg",
+      "lines": [
+        {
+          "text": "Indicators, Metrics & Strategies",
+          "confidence": 0.9468
+        },
+        {
+          "text": "vot Points",
+          "confidence": 0.9648
+        },
+        {
+          "text": "TRADING",
+          "confidence": 0.9637
+        },
+        {
+          "text": "PS",
+          "confidence": 0.8155
+        },
+        {
+          "text": "TECHNICALS",
+          "confidence": 0.9127
+        },
+        {
+          "text": "LY Favorites",
+          "confidence": 0.8681
+        },
+        {
+          "text": "Pivot Points High",
+          "confidence": 0.8986
+        },
+        {
+          "text": "My scripts",
+          "confidence": 0.9619
+        },
+        {
+          "text": "Pivot Points",
+          "confidence": 0.9415
+        },
+        {
+          "text": "Technicals",
+          "confidence": 0.9627
+        },
+        {
+          "text": "Rob Booker - Miss",
+          "confidence": 0.9469
+        },
+        {
+          "text": "dif]",
+          "confidence": 0.6667
+        },
+        {
+          "text": "Financials",
+          "confidence": 0.9638
+        },
+        {
+          "text": "Rob Booker - Intr.",
+          "confidence": 0.9185
+        },
+        {
+          "text": "Community Scripts",
+          "confidence": 0.966
+        },
+        {
+          "text": "COMMUNITY SCRIPTS",
+          "confidence": 0.9625
+        },
+        {
+          "text": "Point Super",
+          "confidence": 0.9637
+        },
+        {
+          "text": "Pivot Point",
+          "confidence": 0.9609
+        },
+        {
+          "text": "Pivet Points High",
+          "confidence": 0.9386
+        },
+        {
+          "text": "Pivot Points [Kris",
+          "confidence": 0.856
+        },
+        {
+          "text": "Pivet Points High",
+          "confidence": 0.9375
+        },
+        {
+          "text": "AND",
+          "confidence": 0.9424
+        },
+        {
+          "text": "Pivot Points CPR",
+          "confidence": 0.9526
+        },
+        {
+          "text": "Point Super",
+          "confidence": 0.9609
+        },
+        {
+          "text": "Pivet Points High",
+          "confidence": 0.9293
+        },
+        {
+          "text": "Pivet Points High",
+          "confidence": 0.8952
+        }
+      ]
+    },
+    {
+      "seconds": 9.99,
+      "frame": "03-0009.99s.jpg",
+      "lines": [
+        {
+          "text": "Inputs",
+          "confidence": 0.9365
+        },
+        {
+          "text": "Style",
+          "confidence": 0.9557
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9629
+        },
+        {
+          "text": "Show Prices",
+          "confidence": 0.9669
+        },
+        {
+          "text": "TRADING",
+          "confidence": 0.9563
+        },
+        {
+          "text": "bels Position",
+          "confidence": 0.941
+        },
+        {
+          "text": "Left",
+          "confidence": 0.9679
+        },
+        {
+          "text": "LEVELS",
+          "confidence": 0.964
+        },
+        {
+          "text": "Line Width",
+          "confidence": 0.9643
+        },
+        {
+          "text": "$1",
+          "confidence": 0.7358
+        },
+        {
+          "text": "$2",
+          "confidence": 0.8918
+        },
+        {
+          "text": "$3",
+          "confidence": 0.9012
+        },
+        {
+          "text": "SESETTING",
+          "confidence": 0.5586
+        },
+        {
+          "text": "Nd",
+          "confidence": 0.7426
+        },
+        {
+          "text": "$5",
+          "confidence": 0.7292
+        },
+        {
+          "text": "+",
+          "confidence": 0.7614
+        },
+        {
+          "text": "Opacity",
+          "confidence": 0.965
+        },
+        {
+          "text": "100%",
+          "confidence": 0.9697
+        }
+      ]
+    },
+    {
+      "seconds": 13.32,
+      "frame": "04-0013.32s.jpg",
+      "lines": [
+        {
+          "text": "Inputs",
+          "confidence": 0.9419
+        },
+        {
+          "text": "Style",
+          "confidence": 0.9634
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9623
+        },
+        {
+          "text": "Show Prices",
+          "confidence": 0.9659
+        },
+        {
+          "text": "TRADING",
+          "confidence": 0.958
+        },
+        {
+          "text": "ls Position",
+          "confidence": 0.9514
+        },
+        {
+          "text": "Left",
+          "confidence": 0.9636
+        },
+        {
+          "text": "LEVELS",
+          "confidence": 0.9654
+        },
+        {
+          "text": "Line Width",
+          "confidence": 0.9645
+        },
+        {
+          "text": "1",
+          "confidence": 0.5958
+        },
+        {
+          "text": "3",
+          "confidence": 0.8723
+        },
+        {
+          "text": "TO",
+          "confidence": 0.9492
+        },
+        {
+          "text": "R4",
+          "confidence": 0.9024
+        },
+        {
+          "text": "5s",
+          "confidence": 0.6766
+        },
+        {
+          "text": "\\ @",
+          "confidence": 0.7503
+        }
+      ]
+    },
+    {
+      "seconds": 16.65,
+      "frame": "05-0016.65s.jpg",
+      "lines": [
+        {
+          "text": "TRADING .",
+          "confidence": 0.9032
+        },
+        {
+          "text": "HERE",
+          "confidence": 0.6769
+        },
+        {
+          "text": "R1 (1,671.81)",
+          "confidence": 0.8458
+        },
+        {
+          "text": "P (1,445.91)",
+          "confidence": 0.9458
+        },
+        {
+          "text": "S1 (1,102.81)",
+          "confidence": 0.8786
+        }
+      ]
+    },
+    {
+      "seconds": 19.99,
+      "frame": "06-0019.99s.jpg",
+      "lines": [
+        {
+          "text": "TRADING .",
+          "confidence": 0.8869
+        },
+        {
+          "text": "HERE",
+          "confidence": 0.7684
+        },
+        {
+          "text": "R1 (1,779.54)",
+          "confidence": 0.7797
+        },
+        {
+          "text": "P",
+          "confidence": 0.93
+        },
+        {
+          "text": "5.73)",
+          "confidence": 0.9597
+        },
+        {
+          "text": "INES",
+          "confidence": 0.888
+        },
+        {
+          "text": "S1 (1,290.85)",
+          "confidence": 0.8671
+        },
+        {
+          "text": "12)",
+          "confidence": 0.8941
+        }
+      ]
+    },
+    {
+      "seconds": 23.32,
+      "frame": "07-0023.32s.jpg",
+      "lines": [
+        {
+          "text": "TRADING",
+          "confidence": 0.9486
+        },
+        {
+          "text": "HERE",
+          "confidence": 0.7684
+        },
+        {
+          "text": "i",
+          "confidence": 0.6348
+        }
+      ]
+    }
+  ]
+}

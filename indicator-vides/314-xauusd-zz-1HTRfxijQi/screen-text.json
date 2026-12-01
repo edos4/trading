@@ -1,0 +1,185 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "1",
+          "confidence": 0.5829
+        },
+        {
+          "text": "|",
+          "confidence": 0.9175
+        },
+        {
+          "text": "mr",
+          "confidence": 0.7354
+        },
+        {
+          "text": "| |",
+          "confidence": 0.8211
+        }
+      ]
+    },
+    {
+      "seconds": 2.7,
+      "frame": "01-0002.70s.jpg",
+      "lines": [
+        {
+          "text": "BOS + LIQUIDITY + FIB",
+          "confidence": 0.9477
+        },
+        {
+          "text": "Range Liquidity",
+          "confidence": 0.9566
+        },
+        {
+          "text": "J",
+          "confidence": 0.6485
+        },
+        {
+          "text": "An",
+          "confidence": 0.5571
+        }
+      ]
+    },
+    {
+      "seconds": 5.4,
+      "frame": "02-0005.40s.jpg",
+      "lines": [
+        {
+          "text": "BOS + LIQUIDITY + FIB",
+          "confidence": 0.9438
+        },
+        {
+          "text": "Range Liquidity",
+          "confidence": 0.9631
+        },
+        {
+          "text": "0.382",
+          "confidence": 0.9374
+        }
+      ]
+    },
+    {
+      "seconds": 8.11,
+      "frame": "03-0008.11s.jpg",
+      "lines": [
+        {
+          "text": "BOS + LIQUIDITY + FIB",
+          "confidence": 0.9423
+        },
+        {
+          "text": "i\"",
+          "confidence": 0.638
+        },
+        {
+          "text": "s ry \"",
+          "confidence": 0.6904
+        },
+        {
+          "text": "J",
+          "confidence": 0.5576
+        },
+        {
+          "text": "Entry Long",
+          "confidence": 0.9645
+        }
+      ]
+    },
+    {
+      "seconds": 10.81,
+      "frame": "04-0010.81s.jpg",
+      "lines": [
+        {
+          "text": "BOS + LIQUIDITY + FIB",
+          "confidence": 0.9434
+        },
+        {
+          "text": "Target",
+          "confidence": 0.9571
+        },
+        {
+          "text": "Range Liquidity",
+          "confidence": 0.8
+        },
+        {
+          "text": "Lint",
+          "confidence": 0.6205
+        },
+        {
+          "text": "|",
+          "confidence": 0.9023
+        },
+        {
+          "text": "Entry Long",
+          "confidence": 0.9651
+        },
+        {
+          "text": "Stop-Loss",
+          "confidence": 0.9677
+        }
+      ]
+    },
+    {
+      "seconds": 13.51,
+      "frame": "05-0013.51s.jpg",
+      "lines": [
+        {
+          "text": "BOS + LIQUIDITY + FIB",
+          "confidence": 0.9462
+        },
+        {
+          "text": "Target",
+          "confidence": 0.9572
+        },
+        {
+          "text": "Range Liquidity",
+          "confidence": 0.962
+        },
+        {
+          "text": "\\ it",
+          "confidence": 0.6854
+        },
+        {
+          "text": "Stop-Loss",
+          "confidence": 0.965
+        }
+      ]
+    },
+    {
+      "seconds": 16.21,
+      "frame": "06-0016.21s.jpg",
+      "lines": [
+        {
+          "text": "BOS + LIQUIDITY + FIB",
+          "confidence": 0.9458
+        },
+        {
+          "text": "Target",
+          "confidence": 0.9592
+        },
+        {
+          "text": "it it",
+          "confidence": 0.5661
+        },
+        {
+          "text": "iquidity",
+          "confidence": 0.9126
+        }
+      ]
+    },
+    {
+      "seconds": 18.92,
+      "frame": "07-0018.92s.jpg",
+      "lines": [
+        {
+          "text": "BOS + LIQUIDITY + FIB",
+          "confidence": 0.944
+        }
+      ]
+    }
+  ]
+}

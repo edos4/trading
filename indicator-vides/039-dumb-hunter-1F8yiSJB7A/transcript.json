@@ -1,0 +1,283 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T12:58:50.014615+00:00",
+  "language": "en",
+  "language_probability": 0.9992889165878296,
+  "duration": 142.5690625,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.52,
+      "text": "This is a trading strategy I used to get a Rolex, a million dollar view, and a cat instead of a",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 5.52,
+      "end": 9.76,
+      "text": "girlfriend. I can do this as fast as I can, but you can watch the live streams and the YouTube",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 9.76,
+      "end": 15.12,
+      "text": "videos to learn all of it for free, absolutely for free. Now this is gold right now and we can see",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 15.12,
+      "end": 19.84,
+      "text": "what the concept is, is every time we attempt to make a new low, which we attempted to via",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 19.84,
+      "end": 26.72,
+      "text": "the WIC, a level being the candle bodies of untested candles, right? You can see we attempted",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 26.72,
+      "end": 30.36,
+      "text": "to make a new low and we failed to close within that level, which means we must target",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.077
+    },
+    {
+      "start": 30.36,
+      "end": 34.68,
+      "text": "the other side, which we did. We attempted to make a new high. And again, we failed.",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.077
+    },
+    {
+      "start": 34.68,
+      "end": 38.0,
+      "text": "So what we do is we come back down to the other side. Once again, you can see that",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.077
+    },
+    {
+      "start": 38.0,
+      "end": 43.58,
+      "text": "holds true once again here, a level or candle body attempts to make a new low and it fails.",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.077
+    },
+    {
+      "start": 43.58,
+      "end": 47.98,
+      "text": "So what do we do? We target a new high before coming back down for a retracement.",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.077
+    },
+    {
+      "start": 47.98,
+      "end": 52.48,
+      "text": "Now then, is there any significant difference between a wick and closures of candles? Well,",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.077
+    },
+    {
+      "start": 52.48,
+      "end": 56.78,
+      "text": "If we close beyond the level, what we will do is retest that level potentially and then",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 56.78,
+      "end": 57.94,
+      "text": "shoot for the new low.",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 57.94,
+      "end": 59.78,
+      "text": "All we have to do now is shoot for the new low.",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 59.78,
+      "end": 64.42,
+      "text": "If the case is we regain this zone and close back within, well that's the exact same thing",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 64.42,
+      "end": 66.46,
+      "text": "as a WIC, it's just much slower.",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 66.46,
+      "end": 70.78,
+      "text": "So what we do is we then target the origin of that move and we would have to be coming",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 70.78,
+      "end": 75.82,
+      "text": "back up here to where we started from before if we close back within here.",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 75.82,
+      "end": 78.42,
+      "text": "Now you might say that's super crazy simple and it is.",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 78.42,
+      "end": 82.56,
+      "text": "There's a little bit more to it, and you want to use different time frames as well.",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 82.56,
+      "end": 87.32,
+      "text": "The higher the time frame, the more significant and more important it's going to be, and the",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 87.32,
+      "end": 89.72,
+      "text": "lower the time frame, the faster it's going to be.",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 89.72,
+      "end": 92.28,
+      "text": "There's also these interesting things I call pass-through levels.",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 92.28,
+      "end": 97.72,
+      "text": "So every single level still exists forever, but as you can see, this is the first pass-through,",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 97.72,
+      "end": 98.72,
+      "text": "right?",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 98.72,
+      "end": 99.72,
+      "text": "And that's the second pass-through.",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 99.72,
+      "end": 102.98,
+      "text": "So every time it passes through data, it becomes weaker and weaker.",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 102.98,
+      "end": 106.92,
+      "text": "This would be the third pass-through, because one, two, three, we get there, but this",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 106.92,
+      "end": 107.92,
+      "text": "was only one.",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 107.92,
+      "end": 112.58,
+      "text": "That's the most significant, but these ones could also be used and you have to use them",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 112.58,
+      "end": 114.34,
+      "text": "with your own due diligence.",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 114.34,
+      "end": 118.0,
+      "text": "So if I wanted to analyze this chart overall, I'm going to go on to the weekly timeframe",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 118.0,
+      "end": 121.12,
+      "text": "when we can see, hey, we actually lost on the weekly.",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 121.12,
+      "end": 122.12,
+      "text": "So what did it do?",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 122.12,
+      "end": 126.68,
+      "text": "Retest the level that we just lost and we're going to is now a pass through level on",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 126.68,
+      "end": 131.22,
+      "text": "the weekly timeframe, but there are daily levels that we were just looking at.",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 131.22,
+      "end": 134.72,
+      "text": "So you can see on the lower timeframe, we are actually bouncing off these daily",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 134.72,
+      "end": 138.92,
+      "text": "levels which happened faster as I said than the larger time frame.",
+      "avg_logprob": -0.244,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 138.92,
+      "end": 142.44,
+      "text": "Follow for more, this works 100% of the time, you just have to get better at it.",
+      "avg_logprob": -0.244,
+      "no_speech_prob": 0.002
+    }
+  ]
+}

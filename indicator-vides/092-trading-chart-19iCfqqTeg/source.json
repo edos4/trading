@@ -1,0 +1,24 @@
+{
+  "index": 92,
+  "creator": "TRADING CHART",
+  "url": "https://www.facebook.com/share/r/19iCfqqTeg/",
+  "group": "8:44 AM (14)",
+  "directory": "092-trading-chart-19iCfqqTeg",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 2,
+  "last_attempt_at": "2026-11-15T13:24:06.250020+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 3842546,
+    "sha256": "fbe1133c2221af0b8e2f224d23fdfa7411d5a436f16f398736acbc7be8e193d8",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:24:10.432108+00:00"
+  },
+  "title": "22K views · 135 reactions | TOP 3 MOST POPULAR BEST INDICATORS IN TRADINGVIEW #StockMarket #USATrading #OptionsTrading #daytrading #intraday #crypto #forex #Priceaction #MarketAnalysis #technicalanalysis #Trader #usareels #forextrading #trading #usa #FBReels #FacebookReels, #ViralVideo #TrendingNow #WatchThis #ReelsDaily, #MustSee, #ViralContent, #Trending | TRADING CHART",
+  "video_id": "1681490400215169",
+  "duration": 24.915,
+  "resolved_url": "https://m.facebook.com/watch/?v=1681490400215169&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.259506+00:00",
+  "review_method": "manual inspection of the full sampled sequence plus supplemental original-resolution frames at 15.8s and 23s; corrupted speech recognition was excluded"
+}

@@ -1,0 +1,123 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Indicators",
+          "confidence": 0.9317
+        },
+        {
+          "text": "| ale",
+          "confidence": 0.8562
+        },
+        {
+          "text": "&",
+          "confidence": 0.8721
+        },
+        {
+          "text": "lin,",
+          "confidence": 0.6944
+        },
+        {
+          "text": "|",
+          "confidence": 0.7519
+        }
+      ]
+    },
+    {
+      "seconds": 2.16,
+      "frame": "01-0002.16s.jpg",
+      "lines": [
+        {
+          "text": "strategies",
+          "confidence": 0.9486
+        },
+        {
+          "text": "FAVORITES",
+          "confidence": 0.9642
+        },
+        {
+          "text": "Momentum [AlgoAlpha] &",
+          "confidence": 0.9147
+        },
+        {
+          "text": "COMMUNITY",
+          "confidence": 0.9605
+        },
+        {
+          "text": "W Momentum Concepts [AlgoAlpha] &",
+          "confidence": 0.9161
+        },
+        {
+          "text": "Market Momentum in Premium & Di...",
+          "confidence": 0.944
+        },
+        {
+          "text": "CandelaCharts - Momentum Conce...",
+          "confidence": 0.924
+        }
+      ]
+    },
+    {
+      "seconds": 4.32,
+      "frame": "02-0004.32s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 6.48,
+      "frame": "03-0006.48s.jpg",
+      "lines": [
+        {
+          "text": "Ov",
+          "confidence": 0.8842
+        }
+      ]
+    },
+    {
+      "seconds": 8.64,
+      "frame": "04-0008.64s.jpg",
+      "lines": [
+        {
+          "text": "CHANGE OF",
+          "confidence": 0.9475
+        },
+        {
+          "text": "1",
+          "confidence": 0.8627
+        },
+        {
+          "text": "|",
+          "confidence": 0.9215
+        }
+      ]
+    },
+    {
+      "seconds": 10.8,
+      "frame": "05-0010.80s.jpg",
+      "lines": [
+        {
+          "text": "CHoCH",
+          "confidence": 0.9218
+        }
+      ]
+    },
+    {
+      "seconds": 12.96,
+      "frame": "06-0012.96s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 15.12,
+      "frame": "07-0015.12s.jpg",
+      "lines": [
+        {
+          "text": "FOLLOW",
+          "confidence": 0.9465
+        }
+      ]
+    }
+  ]
+}

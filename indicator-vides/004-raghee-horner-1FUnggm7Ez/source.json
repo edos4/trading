@@ -1,0 +1,24 @@
+{
+  "index": 4,
+  "creator": "Raghee Horner",
+  "url": "https://www.facebook.com/share/r/1FUnggm7Ez/",
+  "group": "8:33 AM (4)",
+  "directory": "004-raghee-horner-1FUnggm7Ez",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T12:50:49.845285+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 17577032,
+    "sha256": "b2e23bb1003920b8c52490b885a8dd04971d1612a07476047f0be63fec5a80f9",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T12:50:56.423999+00:00"
+  },
+  "title": "16K views · 213 reactions | Skip vs. Use 📈 Follow for more trading strategies and technical analysis breakdowns! 👉 Disclaimer: This content is for educational purposes only and is not financial, investment, or trading advice. Past performance does not guarantee future results, and all trading involves risk. Please do your own research or consult a licensed financial professional before making trading decisions. | Raghee Horner",
+  "video_id": "1130362303296298",
+  "duration": 89.42,
+  "resolved_url": "https://m.facebook.com/watch/?v=1130362303296298&_rdr",
+  "reviewed_at": "2026-11-15T12:57:46.900546+00:00",
+  "review_method": "page description, machine transcript, timestamped sampled frames; manual synthesis"
+}

@@ -1,0 +1,24 @@
+{
+  "index": 1,
+  "creator": "Raghee Horner",
+  "url": "https://www.facebook.com/share/r/19vezVGc8Z/",
+  "group": "8:33 AM (4)",
+  "directory": "001-raghee-horner-19vezVGc8Z",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T12:50:43.651646+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 9900071,
+    "sha256": "c100cc8fc5063be96d3f74a09c74358031abcbbe9d3f17f4bbdd2b8ddea73415",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T12:53:40.426801+00:00"
+  },
+  "title": "46K views · 505 reactions | How To Find Stocks Before They Make Explosive Moves 📈 Follow for more strategies to find stronger stocks and plan better trades! 👉 Disclaimer: This content is for educational purposes only and is not financial, investment, or trading advice. Past performance does not guarantee future results, and all trading involves risk. Please do your own research or consult a licensed financial professional before making trading decisions. | Raghee Horner",
+  "video_id": "39574417442201979",
+  "duration": 54.101,
+  "resolved_url": "https://m.facebook.com/watch/?v=39574417442201979&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.231671+00:00",
+  "review_method": "manual synthesis of complete machine transcript, page metadata, and timestamped sampled frames"
+}

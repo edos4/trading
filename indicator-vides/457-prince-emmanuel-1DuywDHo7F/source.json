@@ -1,0 +1,24 @@
+{
+  "index": 457,
+  "creator": "Prince Emmanuel",
+  "url": "https://www.facebook.com/share/r/1DuywDHo7F/",
+  "group": "9:20 AM (13)",
+  "directory": "457-prince-emmanuel-1DuywDHo7F",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:21:24.976053+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 803762,
+    "sha256": "ec7585ff5f07953fc079caea933e4d1689c404b3a25507647c271d485d23acb5",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:21:29.983940+00:00"
+  },
+  "title": "1.2K views | Prince Emmanuel on Reels",
+  "video_id": "2029355081046877",
+  "duration": 20.627,
+  "resolved_url": "https://m.facebook.com/watch/?v=2029355081046877&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.359118+00:00",
+  "review_method": "manual reading of the complete saved caption and machine transcript, with direct inspection of original sampled frames; visually legible settings take precedence over ASR/OCR"
+}

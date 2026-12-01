@@ -1,0 +1,262 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T12:59:46.979324+00:00",
+  "language": "en",
+  "language_probability": 0.9992509484291077,
+  "duration": 106.0673125,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.08,
+      "text": "Indicators or price action? Price action. All indicators are just lagging information,",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.062
+    },
+    {
+      "start": 4.08,
+      "end": 8.8,
+      "text": "which comes from price action. Futures or forex? Both. They're pretty much the same thing.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.062
+    },
+    {
+      "start": 8.8,
+      "end": 14.16,
+      "text": "One has lots, one has contracts, few little nuances, but we trade both. One minute or",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.062
+    },
+    {
+      "start": 14.16,
+      "end": 19.28,
+      "text": "15 minute chart? 15 minute chart. I prioritize my piece all day long over anxiety, trying",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.062
+    },
+    {
+      "start": 19.28,
+      "end": 24.16,
+      "text": "to trade on a one minute chart. One strategy or five strategies? One strategy. If you get one",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.062
+    },
+    {
+      "start": 24.16,
+      "end": 28.8,
+      "text": "bread and butter strategy and you learn it from different angles, you'll make a ton of money.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.062
+    },
+    {
+      "start": 28.8,
+      "end": 30.8,
+      "text": "Learn entries first or rules first?",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.036
+    },
+    {
+      "start": 30.8,
+      "end": 34.24,
+      "text": "Learn rules first. Learning entries first is like getting a loaded gun.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.036
+    },
+    {
+      "start": 34.24,
+      "end": 37.04,
+      "text": "Yeah, you can jump in, but you also can destroy your account.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.036
+    },
+    {
+      "start": 37.04,
+      "end": 39.68,
+      "text": "If you learn the actual process behind the system,",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.036
+    },
+    {
+      "start": 39.68,
+      "end": 42.88,
+      "text": "you'll make a lot more money long term and avoid all the headaches",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.036
+    },
+    {
+      "start": 42.88,
+      "end": 44.8,
+      "text": "and you won't blow up into your accounts.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.036
+    },
+    {
+      "start": 44.8,
+      "end": 46.56,
+      "text": "Gut feeling or written rules?",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.036
+    },
+    {
+      "start": 46.56,
+      "end": 48.16,
+      "text": "Written rules. You don't want to guess.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.036
+    },
+    {
+      "start": 48.16,
+      "end": 51.04,
+      "text": "Too many people actually blow their accounts and mess up because they're",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.036
+    },
+    {
+      "start": 51.04,
+      "end": 54.08,
+      "text": "always thinking about what they felt or what they thought.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.036
+    },
+    {
+      "start": 54.08,
+      "end": 57.68,
+      "text": "When it's written down, it's yes or no, it's A or B, it's mechanical.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.036
+    },
+    {
+      "start": 57.68,
+      "end": 59.76,
+      "text": "Take profit early or let it hit your target.",
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.115
+    },
+    {
+      "start": 59.76,
+      "end": 62.08,
+      "text": "Let it hit your target and even as a full-time trade-up,",
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.115
+    },
+    {
+      "start": 62.08,
+      "end": 64.4,
+      "text": "I still sometimes take some profit a little bit early.",
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.115
+    },
+    {
+      "start": 64.4,
+      "end": 66.64,
+      "text": "I'm holding from usually bigger risk to awards.",
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.115
+    },
+    {
+      "start": 66.64,
+      "end": 68.4,
+      "text": "I'll see a lot of money floating and I'll take it.",
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.115
+    },
+    {
+      "start": 68.4,
+      "end": 70.72,
+      "text": "But overall, you want to wait to let your target hit.",
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.115
+    },
+    {
+      "start": 70.72,
+      "end": 72.88,
+      "text": "You don't really want to mess up your equity curve",
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.115
+    },
+    {
+      "start": 72.88,
+      "end": 74.88,
+      "text": "and just be taken away unnecessary profits.",
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.115
+    },
+    {
+      "start": 74.88,
+      "end": 76.48,
+      "text": "Prop firm or your own account.",
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.115
+    },
+    {
+      "start": 76.48,
+      "end": 77.68,
+      "text": "100% your own account.",
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.115
+    },
+    {
+      "start": 77.68,
+      "end": 80.08,
+      "text": "You don't have anybody telling you what you can or can't do",
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.115
+    },
+    {
+      "start": 80.08,
+      "end": 81.68,
+      "text": "or how you can or can't trade.",
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.115
+    },
+    {
+      "start": 81.68,
+      "end": 84.72,
+      "text": "This is the full control and it's the real way you trade.",
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.115
+    },
+    {
+      "start": 84.72,
+      "end": 86.64,
+      "text": "Trade all day or one session.",
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.115
+    },
+    {
+      "start": 86.64,
+      "end": 90.72,
+      "text": "one session. You don't want to be trading all day. Find one session, stick to it, and you'll find a",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.064
+    },
+    {
+      "start": 90.72,
+      "end": 95.28,
+      "text": "lot more toxicity. Quit your job or keep it while you learn. Keep it while you learn. A lot of people",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.064
+    },
+    {
+      "start": 95.28,
+      "end": 99.52,
+      "text": "have this fantasy of quitting their job and trade, but when you quit and this is your only income",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.064
+    },
+    {
+      "start": 99.52,
+      "end": 103.92,
+      "text": "source, a lot of stress comes with it. So learn how to trade with your job and then give yourself",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.064
+    },
+    {
+      "start": 103.92,
+      "end": 105.92,
+      "text": "the option to leave when it's the right time.",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.064
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "index": 33,
+  "creator": "ROBOTEdge Academy",
+  "url": "https://www.facebook.com/share/v/14zZzqSv2ia/",
+  "group": "8:38 AM (5)",
+  "directory": "033-robotedge-academy-14zZzqSv2ia",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T12:55:27.309946+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 9136070,
+    "sha256": "85509742ac69b91440ff243638da01a12d7916fc1f9a073d2b7400c2a5df7720",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T12:55:34.436681+00:00"
+  },
+  "title": "453K views · 6.3K reactions | ROBOTEdge Academy on Reels",
+  "video_id": "1838059374315271",
+  "duration": 127.616,
+  "resolved_url": "https://m.facebook.com/watch/?v=1838059374315271&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.241214+00:00",
+  "review_method": "manual interpretation of the complete Spanish machine transcript, supported by saved screen-text observations; product availability was not independently verified"
+}

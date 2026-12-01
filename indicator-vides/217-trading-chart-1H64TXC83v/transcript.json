@@ -1,0 +1,45 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:23:48.052336+00:00",
+  "language": "en",
+  "language_probability": 0.997802197933197,
+  "duration": 23.011,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "Today we will take a look at one of the most profitable chart patterns.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 4.0,
+      "end": 9.0,
+      "text": "The bearish flag is a trading chart pattern that shows a momentum of consolidation of the price.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 9.0,
+      "end": 14.89,
+      "text": "Usually you can expect the price to fall down at the end of the flag.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 14.89,
+      "end": 20.89,
+      "text": "Here I place a short trader right on the end of the pattern and set my target where the pull of the flag starts.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 20.89,
+      "end": 22.89,
+      "text": "And it is a successful trade.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.012
+    }
+  ]
+}

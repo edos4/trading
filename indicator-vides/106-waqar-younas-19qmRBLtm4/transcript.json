@@ -1,0 +1,24 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:07:15.235658+00:00",
+  "language": "en",
+  "language_probability": 0.9972143769264221,
+  "duration": 10.0053125,
+  "segments": [
+    {
+      "start": 1.52,
+      "end": 5.52,
+      "text": "Bullish structure forms higher highs and higher lows.",
+      "avg_logprob": -0.226,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 5.52,
+      "end": 9.52,
+      "text": "Bearish structure forms lower lows and lower highs.",
+      "avg_logprob": -0.226,
+      "no_speech_prob": 0.018
+    }
+  ]
+}

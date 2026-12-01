@@ -1,0 +1,1347 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:08:31.614952+00:00",
+  "language": "en",
+  "language_probability": 0.9991822838783264,
+  "duration": 728.108125,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.8,
+      "text": "If you can't read market structure,",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 1.8,
+      "end": 3.28,
+      "text": "you can't win in trading.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 3.28,
+      "end": 4.72,
+      "text": "It's that simple.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 4.72,
+      "end": 6.8,
+      "text": "This is the first and most important skill",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 6.8,
+      "end": 8.52,
+      "text": "every trader must master,",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 8.52,
+      "end": 10.88,
+      "text": "because it's the real key to consistent success",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 10.88,
+      "end": 12.44,
+      "text": "and profitability.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 12.44,
+      "end": 14.96,
+      "text": "And that's exactly what we're covering today.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 14.96,
+      "end": 16.92,
+      "text": "I'm going to break down four essential hacks",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 16.92,
+      "end": 18.7,
+      "text": "to mastering market structure.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 18.7,
+      "end": 20.96,
+      "text": "The ones most traders completely overlook,",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 20.96,
+      "end": 23.06,
+      "text": "but every new trader must know and apply",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 23.06,
+      "end": 24.94,
+      "text": "when sitting behind the charts.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 24.94,
+      "end": 28.22,
+      "text": "Plus, I'll share advanced market structure mapping tips",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 28.22,
+      "end": 30.1,
+      "text": "that can put you one step ahead of the market",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 30.1,
+      "end": 31.5,
+      "text": "and your competition.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 31.5,
+      "end": 36.39,
+      "text": "So, make sure you watch this video all the way through.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 36.39,
+      "end": 39.59,
+      "text": "Welcome back traders, so let's get started.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 39.59,
+      "end": 41.27,
+      "text": "The first and most important hack",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 41.27,
+      "end": 42.47,
+      "text": "in market structure mapping",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 42.47,
+      "end": 44.93,
+      "text": "is identifying the current price direction.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 44.93,
+      "end": 46.43,
+      "text": "In other words, figuring out",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 46.43,
+      "end": 48.83,
+      "text": "whether the market is trending or consolidating.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 49.95,
+      "end": 52.47,
+      "text": "The market generally moves in two ways.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 52.47,
+      "end": 55.35,
+      "text": "In a trend, either upward or downward,",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 55.35,
+      "end": 56.95,
+      "text": "or in a consolidation phase,",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 56.95,
+      "end": 59.79,
+      "text": "moving sideways and building up liquidity.",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 59.79,
+      "end": 63.07,
+      "text": "Price typically needs to consolidate between trend moves.",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 63.07,
+      "end": 64.71,
+      "text": "Think of it like a continuous cycle",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 64.71,
+      "end": 67.95,
+      "text": "where the market rotates between uptrends, downtrends,",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 67.95,
+      "end": 69.39,
+      "text": "and range-bound phases",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 69.39,
+      "end": 72.73,
+      "text": "that accumulate institutional orders and liquidity.",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 72.73,
+      "end": 76.23,
+      "text": "So the first thing to check when you open a chart is this.",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 76.23,
+      "end": 79.25,
+      "text": "Is the market in an uptrend, a downtrend,",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 79.25,
+      "end": 81.63,
+      "text": "or a sideways consolidation?",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 81.63,
+      "end": 84.75,
+      "text": "Now, let's break down exactly how to determine that.",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 84.75,
+      "end": 91.23,
+      "text": "In an uptrend, price consistently forms higher highs and higher lows.",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.09
+    },
+    {
+      "start": 91.23,
+      "end": 95.43,
+      "text": "This means buyers are in control, steadily pushing the market upward.",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.09
+    },
+    {
+      "start": 95.43,
+      "end": 99.31,
+      "text": "The price typically breaks previous highs while protecting the lows.",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.09
+    },
+    {
+      "start": 99.31,
+      "end": 104.01,
+      "text": "So, during an uptrend, your main focus should be on buying.",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.09
+    },
+    {
+      "start": 104.01,
+      "end": 108.03,
+      "text": "The uptrend remains intact as long as the most recent low holds.",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.09
+    },
+    {
+      "start": 108.03,
+      "end": 112.31,
+      "text": "Once sellers gain momentum and the price breaks below that low, the trend is considered",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.09
+    },
+    {
+      "start": 112.31,
+      "end": 113.31,
+      "text": "broken.",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.09
+    },
+    {
+      "start": 113.31,
+      "end": 117.91,
+      "text": "Well, if price breaks this key low right here, the uptrend could be over.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.058
+    },
+    {
+      "start": 117.91,
+      "end": 121.75,
+      "text": "Now, the exact opposite applies to a downtrend.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.058
+    },
+    {
+      "start": 121.75,
+      "end": 125.99,
+      "text": "In a downtrend, price forms lower lows and lower highs.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.058
+    },
+    {
+      "start": 125.99,
+      "end": 130.81,
+      "text": "This time, sellers are in control, pushing price down by breaking previous lows, while",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.058
+    },
+    {
+      "start": 130.81,
+      "end": 132.81,
+      "text": "holding the highs.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.058
+    },
+    {
+      "start": 132.81,
+      "end": 136.23,
+      "text": "During a downtrend, your focus should be on selling.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.058
+    },
+    {
+      "start": 136.23,
+      "end": 141.03,
+      "text": "The downtrend ends only when buyers regain control, and price finally breaks above",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.058
+    },
+    {
+      "start": 141.03,
+      "end": 143.43,
+      "text": "the most recent high to the upside.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 143.43,
+      "end": 149.59,
+      "text": "Now, you might be wondering, why is identifying the trend direction so important in trading?",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 149.59,
+      "end": 154.15,
+      "text": "Well, there's a reason traders say, the trend is your friend.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 154.15,
+      "end": 158.79,
+      "text": "One of the golden rules in trading is to avoid going against the markets dominant trend.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 158.79,
+      "end": 162.79,
+      "text": "And that's exactly why recognizing the overall trend is crucial.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 162.79,
+      "end": 167.83,
+      "text": "It helps you stay on the right side of the market and avoid unnecessary losses.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 167.83,
+      "end": 172.11,
+      "text": "But what if it's not clear whether the market is trending up or down, that usually means",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 172.11,
+      "end": 179.19,
+      "text": "the price is in a consolidation phase, also known as a ranging or sideways market?",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 179.19,
+      "end": 183.47,
+      "text": "This happens when the market takes a temporary pause to gather liquidity and decide its",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 183.47,
+      "end": 188.97,
+      "text": "next move, either to continue in the same direction or to reverse once the battle between",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 188.97,
+      "end": 191.99,
+      "text": "buyers and sellers reaches a tipping point.",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 191.99,
+      "end": 196.11,
+      "text": "At this point, you could technically buy or sell, but the smarter move is to",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 196.11,
+      "end": 199.31,
+      "text": "to stay out of the market and simply just observe.",
+      "avg_logprob": -0.083,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 199.31,
+      "end": 200.67,
+      "text": "Why?",
+      "avg_logprob": -0.083,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 200.67,
+      "end": 203.19,
+      "text": "Because this is when most manipulations happen,",
+      "avg_logprob": -0.083,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 203.19,
+      "end": 204.55,
+      "text": "and if you're not careful,",
+      "avg_logprob": -0.083,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 204.55,
+      "end": 207.23,
+      "text": "there's a high chance you'll get trapped.",
+      "avg_logprob": -0.083,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 207.23,
+      "end": 208.83,
+      "text": "The second hack on the checklist",
+      "avg_logprob": -0.083,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 208.83,
+      "end": 211.91,
+      "text": "is identifying valid pullbacks on the chart.",
+      "avg_logprob": -0.083,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 211.91,
+      "end": 214.71,
+      "text": "So let's break down exactly how to do that.",
+      "avg_logprob": -0.083,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 214.71,
+      "end": 216.83,
+      "text": "First, you need to be able to recognize",
+      "avg_logprob": -0.083,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 216.83,
+      "end": 219.91,
+      "text": "candlestick-based uptrends and downtrends.",
+      "avg_logprob": -0.083,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 219.91,
+      "end": 221.91,
+      "text": "A candlestick uptrend is identified",
+      "avg_logprob": -0.083,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 221.91,
+      "end": 224.87,
+      "text": "when the price consistently prints bullish candles",
+      "avg_logprob": -0.083,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 224.87,
+      "end": 228.03,
+      "text": "With each one breaking the high of the previous candle,",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 228.03,
+      "end": 231.07,
+      "text": "this pattern shows strong upward momentum.",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 231.07,
+      "end": 232.71,
+      "text": "But there's one more thing.",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 232.71,
+      "end": 235.65,
+      "text": "For a bullish, impulsive move to remain valid,",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 235.65,
+      "end": 238.23,
+      "text": "the lowest point of each candle should be equal to",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 238.23,
+      "end": 240.47,
+      "text": "or higher than the one before it.",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 240.47,
+      "end": 242.87,
+      "text": "This confirms that bearish pressure is limited",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 242.87,
+      "end": 245.75,
+      "text": "and the trend is still strong to the upside.",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 245.75,
+      "end": 249.15,
+      "text": "The exact opposite applies in a bearish scenario.",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 249.15,
+      "end": 251.47,
+      "text": "A candlestick-based downtrend is formed",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 251.47,
+      "end": 254.11,
+      "text": "when the price prints a series of bearish candles",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 254.11,
+      "end": 259.83,
+      "text": "with each one breaking the low of the previous candle, showing strong downward momentum.",
+      "avg_logprob": -0.088,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 259.83,
+      "end": 264.39,
+      "text": "For a single bearish impulsive move to remain valid, the highest point of each candle should",
+      "avg_logprob": -0.088,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 264.39,
+      "end": 267.69,
+      "text": "be equal to or lower than the one before it.",
+      "avg_logprob": -0.088,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 267.69,
+      "end": 274.94,
+      "text": "This indicates that bullish pressure is limited, and the overall trend remains clearly bearish.",
+      "avg_logprob": -0.088,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 274.94,
+      "end": 279.54,
+      "text": "In a bullish scenario, a valid pullback occurs when a candle breaks below the lowest point",
+      "avg_logprob": -0.088,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 279.54,
+      "end": 283.24,
+      "text": "of the previous candle, effectively sweeping its liquidity.",
+      "avg_logprob": -0.088,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 283.24,
+      "end": 288.76,
+      "text": "For example, here, this last red candle dips below the low of the third green candle, confirming",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 288.76,
+      "end": 290.56,
+      "text": "a valid pullback.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 290.56,
+      "end": 295.28,
+      "text": "However, if the price fails to break below the low of the last green candle, then it's",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 295.28,
+      "end": 296.84,
+      "text": "not a valid pullback.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 296.84,
+      "end": 302.12,
+      "text": "Also, remember, the color of the candle doesn't matter when identifying pullbacks,",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 302.12,
+      "end": 304.32,
+      "text": "what matters is the structure.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 304.32,
+      "end": 309.52,
+      "text": "Likewise, in a bearish scenario, a valid pullback forms when the price breaks",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 309.52,
+      "end": 312.52,
+      "text": "above the highest point of the previous candles.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 312.52,
+      "end": 317.48,
+      "text": "Now, let's look at more examples to solidify your understanding of how valid pullbacks",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 317.48,
+      "end": 320.24,
+      "text": "actually form on the chart.",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 320.24,
+      "end": 323.68,
+      "text": "Consider a series of bullish candles, as shown here.",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 323.68,
+      "end": 328.92,
+      "text": "After forming three consecutive bullish candles, the price enters a temporary pause, indicated",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 328.92,
+      "end": 333.24,
+      "text": "by three consecutive bearish candles, before pushing upward again.",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 333.24,
+      "end": 339.64,
+      "text": "Now, as we discussed earlier, in a bullish scenario, a valid pullback must occur only",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 339.64,
+      "end": 344.36,
+      "text": "if the price breaks below the lowest point of the last bullish candle before the bearish pause.",
+      "avg_logprob": -0.058,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 345.16,
+      "end": 350.92,
+      "text": "However, in this case, none of the bearish candles broke the low of that last bullish candle,",
+      "avg_logprob": -0.058,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 350.92,
+      "end": 356.68,
+      "text": "or swept its liquidity. Therefore, this sequence does not qualify as a valid pullback.",
+      "avg_logprob": -0.058,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 357.24,
+      "end": 361.32,
+      "text": "Instead, we classify it as part of a bullish single-impulsive move.",
+      "avg_logprob": -0.058,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 362.2,
+      "end": 365.32,
+      "text": "In a similar example, take a look at the second candle series.",
+      "avg_logprob": -0.058,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 365.32,
+      "end": 371.92,
+      "text": "After forming several strong bullish candles, the market pauses with a single bearish candle.",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.063
+    },
+    {
+      "start": 371.92,
+      "end": 377.04,
+      "text": "But notice, this bearish candle doesn't break the low of any previous candle in the sequence,",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.063
+    },
+    {
+      "start": 377.04,
+      "end": 379.88,
+      "text": "so it doesn't count as a valid pullback either.",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.063
+    },
+    {
+      "start": 379.88,
+      "end": 382.76,
+      "text": "Now, here's where it gets interesting.",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.063
+    },
+    {
+      "start": 382.76,
+      "end": 387.4,
+      "text": "If that bearish candle forms an equal high with the last bullish candle, and the next",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.063
+    },
+    {
+      "start": 387.4,
+      "end": 393.08,
+      "text": "candle breaks below its low sweeping liquidity, then we do have a valid pullback.",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.063
+    },
+    {
+      "start": 393.08,
+      "end": 398.52,
+      "text": "In this case, we've got a bullish impulse wave, a clear correction, and then a solid",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 398.52,
+      "end": 400.72,
+      "text": "bullish continuation move.",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 400.72,
+      "end": 405.68,
+      "text": "Now, the next hack on our list is understanding the different types of price behavior from",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 405.68,
+      "end": 408.64,
+      "text": "the market structure perspective.",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 408.64,
+      "end": 415.8,
+      "text": "Price movement is made up of three main sub-movements, impulse, corrective, and continuation.",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 415.8,
+      "end": 419.4,
+      "text": "And each of these is formed by internal candlestick patterns.",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 419.4,
+      "end": 423.0,
+      "text": "So, let's break each one down.",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 423.0,
+      "end": 429.0,
+      "text": "with impulse moves. Impulse movements are strong directional pushes in the dominant trend. They",
+      "avg_logprob": -0.07,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 429.0,
+      "end": 433.72,
+      "text": "show up when price moves decisively, either pushing fast in a bullish move or dropping",
+      "avg_logprob": -0.07,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 433.72,
+      "end": 438.56,
+      "text": "hard in a bearish one. This phase is usually driven by strong market sentiment and clear",
+      "avg_logprob": -0.07,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 438.56,
+      "end": 444.06,
+      "text": "control by either buyers or sellers. For example, take a look at this bullish series",
+      "avg_logprob": -0.07,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 444.06,
+      "end": 449.16,
+      "text": "of candles. We can see price pushing upward through a series of smaller impulses and",
+      "avg_logprob": -0.07,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 449.16,
+      "end": 454.84,
+      "text": "corrective moves. These form the internal structure of what we consider a single bullish impulse leg.",
+      "avg_logprob": -0.051,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 456.44,
+      "end": 462.44,
+      "text": "Why do we treat it as one unified move? Because along this entire path, price hasn't taken out,",
+      "avg_logprob": -0.051,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 462.44,
+      "end": 466.44,
+      "text": "or even swept, the liquidity beneath any of the previous internal lows.",
+      "avg_logprob": -0.051,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 467.4,
+      "end": 472.44,
+      "text": "That's the key detail that keeps this entire leg classified as a clean, uninterrupted bullish",
+      "avg_logprob": -0.051,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 472.44,
+      "end": 478.04,
+      "text": "impulse. Now from the candlestick perspective, we identify this internal movement as our",
+      "avg_logprob": -0.051,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 478.04,
+      "end": 483.32,
+      "text": "impulse leg. Then comes a valid pullback, confirmed by this red bearish candle that",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.063
+    },
+    {
+      "start": 483.32,
+      "end": 489.0,
+      "text": "breaks and closes below the previous bullish candle. This marks our minor correction.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.063
+    },
+    {
+      "start": 489.0,
+      "end": 493.88,
+      "text": "Next, price forms another bullish impulse, which we refer to as a minor continuation.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.063
+    },
+    {
+      "start": 494.52,
+      "end": 500.12,
+      "text": "We see this pattern repeat consistently. Impulse, correction, continuation.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.063
+    },
+    {
+      "start": 500.76,
+      "end": 505.24,
+      "text": "Until price reaches this swing high, and finally begins a deeper corrective phase.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.063
+    },
+    {
+      "start": 505.24,
+      "end": 511.34,
+      "text": "Now let's move on to the corrective movement. A corrective move is essentially a countertrend",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 511.34,
+      "end": 516.22,
+      "text": "or retracement phase that temporarily goes against the main price direction. We identify",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 516.22,
+      "end": 520.98,
+      "text": "a correction when price breaks below the most recent pullback or internal low, or sweeps",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 520.98,
+      "end": 525.74,
+      "text": "its liquidity using a candle's shadow. In this example we can see three red candles",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 525.74,
+      "end": 530.92,
+      "text": "forming the correction, clearly breaking and sweeping the low of the previous pullback.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 530.92,
+      "end": 535.8,
+      "text": "After that, price resumes its upward movement and eventually breaks above the latest swing",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 535.8,
+      "end": 536.8,
+      "text": "high.",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 536.8,
+      "end": 539.88,
+      "text": "This marks the start of the continuation phase.",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 539.88,
+      "end": 545.16,
+      "text": "However, in this scenario, if price doesn't break the most recent pullback or internal",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 545.16,
+      "end": 551.0,
+      "text": "low and instead continues pushing to the upside, then we don't have a valid corrective movement.",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 551.0,
+      "end": 556.32,
+      "text": "So this price action should be considered a single impulsive move without any correction.",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 556.32,
+      "end": 560.64,
+      "text": "It's important to remember that these principles work across all timeframes and on any price",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 560.64,
+      "end": 562.84,
+      "text": "action-based chart.",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 562.84,
+      "end": 567.36,
+      "text": "Now let's move on to the next and final hack on our checklist, one of the most important",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 567.36,
+      "end": 572.44,
+      "text": "and crucial elements, the market structure shift.",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 572.44,
+      "end": 576.84,
+      "text": "Let's say the higher timeframe market profile is bearish, as price has been forming a",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 576.84,
+      "end": 582.6,
+      "text": "series of lower lows and lower highs, through successive impulse and corrective legs.",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 582.6,
+      "end": 587.4,
+      "text": "Now if we zoom into the most recent retracement or corrective leg on a lower timeframe,",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 587.4,
+      "end": 592.56,
+      "text": "We can see that price begins to form a short-term bullish market structure like this.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 592.56,
+      "end": 598.02,
+      "text": "So, during this retracement leg, what we need to do is wait for price to reach a key higher",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 598.02,
+      "end": 603.66,
+      "text": "timeframe resistance area, or supply zone, and show signs of rejection.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 603.66,
+      "end": 608.22,
+      "text": "This resistance level could be a bearish fair value gap, an order block, a bearish",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 608.22,
+      "end": 611.16,
+      "text": "breaker, or a mitigation block.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 611.16,
+      "end": 614.74,
+      "text": "If the price then breaks below the most recent pullback that formed just before",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 614.74,
+      "end": 619.94,
+      "text": "For the resistance level, it creates a market structure shift on the lower time frame.",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 619.94,
+      "end": 624.6,
+      "text": "This shift signals that the temporary bullish trend is likely ending and that bearish momentum",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 624.6,
+      "end": 625.98,
+      "text": "is returning.",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 625.98,
+      "end": 630.38,
+      "text": "At this point, price is expected to realign with the higher time frame's dominant bearish",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 630.38,
+      "end": 631.66,
+      "text": "trend.",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 631.66,
+      "end": 635.9,
+      "text": "And it's important to note that for a market structure shift to be valid, we need a clear",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 635.9,
+      "end": 640.1,
+      "text": "break and close below the swing low of the most recent pullback.",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 640.1,
+      "end": 644.06,
+      "text": "Just a wick penetration isn't enough, price must close below that level to confirm",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 644.06,
+      "end": 646.14,
+      "text": "the shift.",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.074
+    },
+    {
+      "start": 646.14,
+      "end": 652.22,
+      "text": "Now you might be wondering, how can we tell if this bearish move is a true structure shift,",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.074
+    },
+    {
+      "start": 652.22,
+      "end": 655.98,
+      "text": "and not just a typical bearish correction before the next leg up?",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.074
+    },
+    {
+      "start": 655.98,
+      "end": 660.34,
+      "text": "Well, the key reason we treat this corrective move as a market structure shift is because",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.074
+    },
+    {
+      "start": 660.34,
+      "end": 665.5,
+      "text": "price tapped into an unmitigated resistance level, such as a supply zone, fair value",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.074
+    },
+    {
+      "start": 665.5,
+      "end": 670.58,
+      "text": "gap or breaker, and then reversed sharply from that area.",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.074
+    },
+    {
+      "start": 670.58,
+      "end": 675.84,
+      "text": "It's important to note, not every corrective leg qualifies as a market structure shift.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.038
+    },
+    {
+      "start": 675.84,
+      "end": 680.42,
+      "text": "For it to be valid, the move must originate from a key, unmitigated level on the higher",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.038
+    },
+    {
+      "start": 680.42,
+      "end": 682.06,
+      "text": "time frame.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.038
+    },
+    {
+      "start": 682.06,
+      "end": 685.86,
+      "text": "This is why a deep understanding of market structure is essential.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.038
+    },
+    {
+      "start": 685.86,
+      "end": 690.38,
+      "text": "Without it, you're more likely to misread the chart and take unnecessary losses.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.038
+    },
+    {
+      "start": 690.38,
+      "end": 695.46,
+      "text": "Now, once the bearish market structure is confirmed, and we expect price to move",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.038
+    },
+    {
+      "start": 695.46,
+      "end": 698.96,
+      "text": "lower, the next step is to look for a selling opportunity.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.038
+    },
+    {
+      "start": 698.96,
+      "end": 704.36,
+      "text": "At this point, you'll want to identify a bearish Fair Value Gap, Order Block, or Inversed",
+      "avg_logprob": -0.171,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 704.36,
+      "end": 708.16,
+      "text": "Fair Value Gap, formed within the Structure Shift leg.",
+      "avg_logprob": -0.171,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 708.16,
+      "end": 713.12,
+      "text": "These areas often act as magnetic zones, where price is likely to retrace before continuing",
+      "avg_logprob": -0.171,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 713.12,
+      "end": 714.76,
+      "text": "downward.",
+      "avg_logprob": -0.171,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 714.76,
+      "end": 719.0,
+      "text": "In this case, you'd place a cell limit order and look to target the nearest liquidity",
+      "avg_logprob": -0.171,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 719.0,
+      "end": 723.6,
+      "text": "pool on the current time frame, or aim for higher time frame key levels if you're",
+      "avg_logprob": -0.171,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 723.6,
+      "end": 726.92,
+      "text": "going for a larger move.",
+      "avg_logprob": -0.171,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 726.92,
+      "end": 727.68,
+      "text": "That's it traders.",
+      "avg_logprob": -0.372,
+      "no_speech_prob": 0.052
+    }
+  ]
+}

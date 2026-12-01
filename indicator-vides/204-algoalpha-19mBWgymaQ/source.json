@@ -1,0 +1,24 @@
+{
+  "index": 204,
+  "creator": "AlgoAlpha",
+  "url": "https://www.facebook.com/share/r/19mBWgymaQ/",
+  "group": "9:04 AM (17)",
+  "directory": "204-algoalpha-19mBWgymaQ",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:11:26.301721+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 921583,
+    "sha256": "c3567f06b25067d4bebd6d5d4e1acdfec226963a6e0d3000fec47fb816d2f2cc",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:11:32.095952+00:00"
+  },
+  "title": "168K views · 902 reactions | Try This Free Reversal Indicator | AlgoAlpha",
+  "video_id": "2103278927202208",
+  "duration": 15.447,
+  "resolved_url": "https://m.facebook.com/watch/?v=2103278927202208&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.291142+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text, and saved caption; no useful spoken rule set"
+}

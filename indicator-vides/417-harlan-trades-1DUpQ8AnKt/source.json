@@ -1,0 +1,24 @@
+{
+  "index": 417,
+  "creator": "Harlan Trades",
+  "url": "https://www.facebook.com/share/r/1DUpQ8AnKt/",
+  "group": "9:17 AM (18)",
+  "directory": "417-harlan-trades-1DUpQ8AnKt",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:19:37.410816+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 2205940,
+    "sha256": "6a2c848831cd012564e3d590aa7c0454724e0ff14162750a54c7792749461a95",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:19:48.204848+00:00"
+  },
+  "title": "217K views · 3.7K reactions | Simplest Volume Profile Execution Model #trader #volumetrading #smartmoney | Harlan Trades",
+  "video_id": "946588005150302",
+  "duration": 29.866,
+  "resolved_url": "https://m.facebook.com/watch/?v=946588005150302&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.348171+00:00",
+  "review_method": "manual synthesis of the complete saved transcript and caption with inspection of original chart frames; OCR checked against the images where material"
+}

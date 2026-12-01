@@ -1,0 +1,237 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "New Trader Vs Pro Trader",
+          "confidence": 0.9614
+        },
+        {
+          "text": "|",
+          "confidence": 0.7985
+        },
+        {
+          "text": "/",
+          "confidence": 0.8363
+        },
+        {
+          "text": "|",
+          "confidence": 0.6346
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6537
+        },
+        {
+          "text": "IF YOU CAN'T FIND GOOD",
+          "confidence": 0.9377
+        },
+        {
+          "text": "ENTRIES, WATCH THIS",
+          "confidence": 0.9649
+        }
+      ]
+    },
+    {
+      "seconds": 5.79,
+      "frame": "01-0005.79s.jpg",
+      "lines": [
+        {
+          "text": "New Trader Vs Pro Trader",
+          "confidence": 0.9617
+        },
+        {
+          "text": "New Trader",
+          "confidence": 0.9647
+        },
+        {
+          "text": "A",
+          "confidence": 0.8137
+        }
+      ]
+    },
+    {
+      "seconds": 11.58,
+      "frame": "02-0011.58s.jpg",
+      "lines": [
+        {
+          "text": "New Trader Vs Pro Trader",
+          "confidence": 0.9628
+        },
+        {
+          "text": "New Trader",
+          "confidence": 0.9621
+        },
+        {
+          "text": "Stoploss",
+          "confidence": 0.9146
+        },
+        {
+          "text": "|",
+          "confidence": 0.7879
+        },
+        {
+          "text": "\\",
+          "confidence": 0.885
+        },
+        {
+          "text": "i 7 i",
+          "confidence": 0.6716
+        },
+        {
+          "text": "Takeprofit",
+          "confidence": 0.9266
+        }
+      ]
+    },
+    {
+      "seconds": 17.36,
+      "frame": "03-0017.36s.jpg",
+      "lines": [
+        {
+          "text": "New Trader Vs Pro Trader",
+          "confidence": 0.9627
+        },
+        {
+          "text": "Pro Trader",
+          "confidence": 0.9668
+        },
+        {
+          "text": "H4",
+          "confidence": 0.7059
+        },
+        {
+          "text": "|",
+          "confidence": 0.7875
+        },
+        {
+          "text": "i",
+          "confidence": 0.5985
+        },
+        {
+          "text": "|",
+          "confidence": 0.9639
+        },
+        {
+          "text": "|",
+          "confidence": 0.8624
+        },
+        {
+          "text": "|",
+          "confidence": 0.7701
+        }
+      ]
+    },
+    {
+      "seconds": 23.15,
+      "frame": "04-0023.15s.jpg",
+      "lines": [
+        {
+          "text": "New Trader Vs Pro Trader",
+          "confidence": 0.9653
+        },
+        {
+          "text": "Pro Trader",
+          "confidence": 0.9633
+        },
+        {
+          "text": "H1",
+          "confidence": 0.8786
+        },
+        {
+          "text": "i",
+          "confidence": 0.5546
+        },
+        {
+          "text": "CBTline",
+          "confidence": 0.9086
+        },
+        {
+          "text": "Resistance",
+          "confidence": 0.9647
+        },
+        {
+          "text": "|",
+          "confidence": 0.7595
+        }
+      ]
+    },
+    {
+      "seconds": 28.94,
+      "frame": "05-0028.94s.jpg",
+      "lines": [
+        {
+          "text": "New Trader Vs Pro Trader",
+          "confidence": 0.9644
+        },
+        {
+          "text": "Pro Trader",
+          "confidence": 0.9655
+        },
+        {
+          "text": "|",
+          "confidence": 0.8681
+        }
+      ]
+    },
+    {
+      "seconds": 34.73,
+      "frame": "06-0034.73s.jpg",
+      "lines": [
+        {
+          "text": "New Trader Vs Pro Trader",
+          "confidence": 0.9626
+        },
+        {
+          "text": "Pro Trader",
+          "confidence": 0.9651
+        },
+        {
+          "text": "i",
+          "confidence": 0.5921
+        },
+        {
+          "text": "|",
+          "confidence": 0.8359
+        }
+      ]
+    },
+    {
+      "seconds": 40.52,
+      "frame": "07-0040.52s.jpg",
+      "lines": [
+        {
+          "text": "New Trader Vs Pro Trader",
+          "confidence": 0.9617
+        },
+        {
+          "text": "Pro Trader",
+          "confidence": 0.9648
+        },
+        {
+          "text": "|",
+          "confidence": 0.6127
+        },
+        {
+          "text": "|",
+          "confidence": 0.807
+        },
+        {
+          "text": "1",
+          "confidence": 0.682
+        },
+        {
+          "text": "|",
+          "confidence": 0.8557
+        },
+        {
+          "text": "Is My",
+          "confidence": 0.7601
+        }
+      ]
+    }
+  ]
+}

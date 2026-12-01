@@ -1,0 +1,251 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+MSFT
+MICROSOFT...
+310.65
+Share
+Wk
+ Style
+生Drawings
+Studies
+Patterns
+MSFT 2 Y W [NASDAQ]
+D: 5/1/23
+O: 306.97
+H:311.97
+L:303.4
+C: 310.65
+R: 8.57 TB_AnchoredVWAP (20211122, 730) 273.41
+360
+Hi: 349.67
+340
+320
+310.65
+300
+280
+273.41
+260
+240
+220
+Lo: 213.43
+Volume
+120,776,259
+200
+Oct
+22
+Apr
+23
+Apr
+Drawing set: CLEAN
+ANCHORED VOLUME
+ANTC,
+Intel Corporatio
+
+[5.52s frame 01-0005.52s.jpg]
+MSFT
+MICROSOFT...
+310.65
+Share
+Wk
+ Style
+生Drawings
+Studies
+Patterns
+MSFT 2 Y W [NASDAQ]
+D: 5/1/23
+O: 306.97
+H: 311.97
+L:303.4
+C: 310.65
+R: 8.57 TB_AnchoredVWAP (20211122, 730) 273.41
+360
+Hi: 349.67
+340
+320
+310.65
+300
+280
+273.41
+260
+240
+220
+Lo: 213.43
+Volume
+120,776,259
+200
+Oct
+22
+Apr
+23
+Apr
+Drawing set: CLEAN
+Jul
+TO YOU
+ANTC,
+Intel Corporatio
+
+[11.04s frame 02-0011.04s.jpg]
+64,575.0
+64,550.0
+64,525.0
+64,500.0
+64,4750
+64,450.0
+64,425.0
+64,375.8
+64,350.0
+64,325.0
+64,300.0
+64,275.0
+64,250.0
+64,225.0
+64,200.0
+64,175.0
+64,150.0
+64,125.8
+64,100.0
+64,050.0
+second buy level
+64,025.0
+61,975.0
+64,000.0
+63,950.0
+perfect buy level
+613,025.0
+63,900.0
+63,875.0
+erdensedat
+61,825.0
+63,850.0
+14:00 15:00 18:00
+17:00
+0100
+3:0L 0060 00:80 0020 00:90 00:90 00.30
+THE BULK
+ANTC,
+
+[16.57s frame 03-0016.57s.jpg]
+EVENTS
+Intel C
+
+[22.09s frame 04-0022.09s.jpg]
+0.4%
+40.4
+40.04
+51.9
+51.8+
+53.9
+53.7+
+0-09
+0-0-9
+0.6%
+455K
+110.5
+110.7
+0.6%
+0.1%+
+EARNINGS
+MAJOR NEWS CHART
+FOMC MEETING
+CAPITULATION LOWS
+YOU WANT
+ANTC,1
+Intel Corporatic
+
+[27.61s frame 05-0027.61s.jpg]
+Intraday Candlestick Chart vs. VWAP
+105
+WWAP
+Profitable Zone (Bullish Bias)
+100
+Underwater Zone (Bearish Bias)
+95
+90
+Price ($)
+85
+80
+75
+70
+5
+10
+15
+20
+25
+30
+Time of Day (Trading Periods)
+AVERAGE PRICE
+ANTC,1
+Intel Corporatic
+
+[33.13s frame 06-0033.13s.jpg]
+224.50
+224.00
+223.50
+223.00
+222.50
+122.00
+221.50
+221.00
+220.50
+220.00
+200.50
+278.00
+218.50
+218.00
+207.50
+217.00
+716.00
+215.50
+215.00
+Price above VWAP
+VWAP retest as
+214.50
+214.00
+support is successful
+213.50
+213.00
+212.50
+202.00
+WEIGHTED
+ANTC,
+Intel Corporatic
+
+[38.65s frame 07-0038.65s.jpg]
+FINALLY
+VAINTC, 1
+Intel Corporatio
+
+[44.17s frame 08-0044.17s.jpg]
+CLEQ20
+40.00
++Study
+39.80
+39.60
+39.40
+39.20
+39.00
+38.80
+38.60
+38.40
+38.20
+38.00
+11:00
+12:00
+13:00
+14:00
+15:00
+16:00
+17:00
+18:00
+19:00
+THAT REDEFINE
+ANTC,
+Intel Corporatio
+
+[49.70s frame 09-0049.70s.jpg]
+ARE YOU A TRADER
+MNTC,
+
+[55.22s frame 10-0055.22s.jpg]
+EDUCATION

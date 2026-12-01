@@ -1,0 +1,101 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T12:58:04.420227+00:00",
+  "language": "en",
+  "language_probability": 0.9996389150619507,
+  "duration": 49.967875,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.5,
+      "text": "Delete every indicator on your chart.",
+      "avg_logprob": -0.197,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 2.5,
+      "end": 5.3,
+      "text": "I only use two, every single day.",
+      "avg_logprob": -0.197,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 5.3,
+      "end": 9.5,
+      "text": "Line 1, VWAP, the volume-weighted average price.",
+      "avg_logprob": -0.197,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 9.5,
+      "end": 13.8,
+      "text": "Every candle pulls the line toward it, but only as hard as its volume.",
+      "avg_logprob": -0.197,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 13.8,
+      "end": 17.3,
+      "text": "Price climbs on light volume, VWAP barely moves.",
+      "avg_logprob": -0.197,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 17.3,
+      "end": 21.1,
+      "text": "Same climb on heavy volume, and VWAP chases it up.",
+      "avg_logprob": -0.197,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 21.1,
+      "end": 24.1,
+      "text": "Price over VWAP, buyers are in control.",
+      "avg_logprob": -0.197,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 24.1,
+      "end": 26.0,
+      "text": "Under it, sellers are.",
+      "avg_logprob": -0.197,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 26.0,
+      "end": 30.0,
+      "text": "Line 2. The 9, the 20, and the 50 EMA.",
+      "avg_logprob": -0.161,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 30.0,
+      "end": 34.0,
+      "text": "The 9 is built off the last 9 candles. The newest counting most.",
+      "avg_logprob": -0.161,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 34.0,
+      "end": 38.0,
+      "text": "The 20 looks back 20. The 50 looks back 50.",
+      "avg_logprob": -0.161,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 38.0,
+      "end": 42.0,
+      "text": "9 over 20? Uptrend. That's when you hunt the pullbacks.",
+      "avg_logprob": -0.161,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 42.0,
+      "end": 46.0,
+      "text": "Two lines. That's it. Everything else was just something to stare at.",
+      "avg_logprob": -0.161,
+      "no_speech_prob": 0.003
+    }
+  ]
+}

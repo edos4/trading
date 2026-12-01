@@ -1,0 +1,133 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "QUIDITY",
+          "confidence": 0.918
+        },
+        {
+          "text": "M",
+          "confidence": 0.5951
+        }
+      ]
+    },
+    {
+      "seconds": 3.21,
+      "frame": "01-0003.21s.jpg",
+      "lines": [
+        {
+          "text": "CBTline = Liquidity Sweep + FVG + Fibonacci",
+          "confidence": 0.9479
+        },
+        {
+          "text": "LIN",
+          "confidence": 0.9504
+        },
+        {
+          "text": "& LIQUIDITY",
+          "confidence": 0.9402
+        }
+      ]
+    },
+    {
+      "seconds": 6.42,
+      "frame": "02-0006.42s.jpg",
+      "lines": [
+        {
+          "text": "LINE & LIQUIDITY",
+          "confidence": 0.9422
+        },
+        {
+          "text": "|",
+          "confidence": 0.8846
+        }
+      ]
+    },
+    {
+      "seconds": 9.64,
+      "frame": "03-0009.64s.jpg",
+      "lines": [
+        {
+          "text": "CBTline = Liquidity Sweep +",
+          "confidence": 0.9482
+        },
+        {
+          "text": "QUIDITY",
+          "confidence": 0.9049
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6023
+        }
+      ]
+    },
+    {
+      "seconds": 12.85,
+      "frame": "04-0012.85s.jpg",
+      "lines": [
+        {
+          "text": "CBTline = Liquidity Sweep + FVG + Fibonacci",
+          "confidence": 0.9464
+        },
+        {
+          "text": "QUIDITY",
+          "confidence": 0.9256
+        }
+      ]
+    },
+    {
+      "seconds": 16.06,
+      "frame": "05-0016.06s.jpg",
+      "lines": [
+        {
+          "text": "QUIDITY",
+          "confidence": 0.9031
+        },
+        {
+          "text": "CBTline = Liquidity Sweep + FVG + Fibonacci",
+          "confidence": 0.9473
+        },
+        {
+          "text": "\\",
+          "confidence": 0.8644
+        }
+      ]
+    },
+    {
+      "seconds": 19.27,
+      "frame": "06-0019.27s.jpg",
+      "lines": [
+        {
+          "text": "TRENDLINE &",
+          "confidence": 0.9053
+        },
+        {
+          "text": "i",
+          "confidence": 0.7862
+        },
+        {
+          "text": "|",
+          "confidence": 0.8227
+        },
+        {
+          "text": "overed ene)",
+          "confidence": 0.6656
+        }
+      ]
+    },
+    {
+      "seconds": 22.48,
+      "frame": "07-0022.48s.jpg",
+      "lines": [
+        {
+          "text": "Y",
+          "confidence": 0.8688
+        }
+      ]
+    }
+  ]
+}

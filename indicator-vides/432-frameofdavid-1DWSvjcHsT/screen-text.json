@@ -1,0 +1,881 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "af",
+          "confidence": 0.5689
+        },
+        {
+          "text": "pg",
+          "confidence": 0.5799
+        },
+        {
+          "text": "vt",
+          "confidence": 0.7016
+        },
+        {
+          "text": "ae",
+          "confidence": 0.6369
+        },
+        {
+          "text": "0%",
+          "confidence": 0.6447
+        },
+        {
+          "text": "(2",
+          "confidence": 0.9662
+        },
+        {
+          "text": "A",
+          "confidence": 0.9166
+        },
+        {
+          "text": "WANT M",
+          "confidence": 0.8983
+        },
+        {
+          "text": "ORE STRU",
+          "confidence": 0.9289
+        },
+        {
+          "text": "TURE?",
+          "confidence": 0.896
+        },
+        {
+          "text": "\"PLAN®",
+          "confidence": 0.5954
+        },
+        {
+          "text": "Ss",
+          "confidence": 0.6041
+        },
+        {
+          "text": "EARM",
+          "confidence": 0.92
+        },
+        {
+          "text": "a",
+          "confidence": 0.5521
+        },
+        {
+          "text": "by",
+          "confidence": 0.695
+        },
+        {
+          "text": "ne",
+          "confidence": 0.5757
+        },
+        {
+          "text": "Z",
+          "confidence": 0.6784
+        },
+        {
+          "text": "we",
+          "confidence": 0.7273
+        },
+        {
+          "text": "ve",
+          "confidence": 0.6606
+        },
+        {
+          "text": "nt",
+          "confidence": 0.823
+        },
+        {
+          "text": "ye",
+          "confidence": 0.6476
+        },
+        {
+          "text": "Ps",
+          "confidence": 0.642
+        }
+      ]
+    },
+    {
+      "seconds": 1.7,
+      "frame": "01-0001.70s.jpg",
+      "lines": [
+        {
+          "text": "4",
+          "confidence": 0.6498
+        },
+        {
+          "text": "a",
+          "confidence": 0.5722
+        },
+        {
+          "text": "Aa",
+          "confidence": 0.621
+        },
+        {
+          "text": "ow",
+          "confidence": 0.5539
+        },
+        {
+          "text": "ey",
+          "confidence": 0.5662
+        },
+        {
+          "text": "ae",
+          "confidence": 0.6457
+        },
+        {
+          "text": "Nt",
+          "confidence": 0.6628
+        },
+        {
+          "text": "D",
+          "confidence": 0.6849
+        },
+        {
+          "text": "v=",
+          "confidence": 0.5559
+        },
+        {
+          "text": "(2",
+          "confidence": 0.9654
+        },
+        {
+          "text": "NT M",
+          "confidence": 0.8144
+        },
+        {
+          "text": "ORE STi",
+          "confidence": 0.819
+        },
+        {
+          "text": "TURE",
+          "confidence": 0.9404
+        },
+        {
+          "text": "OMMENT",
+          "confidence": 0.9055
+        },
+        {
+          "text": "Ss",
+          "confidence": 0.6385
+        },
+        {
+          "text": "+ FOREARM",
+          "confidence": 0.9537
+        },
+        {
+          "text": "a",
+          "confidence": 0.7507
+        },
+        {
+          "text": "C",
+          "confidence": 0.5756
+        },
+        {
+          "text": "Qe",
+          "confidence": 0.643
+        },
+        {
+          "text": "WS",
+          "confidence": 0.5644
+        },
+        {
+          "text": "TEX",
+          "confidence": 0.7237
+        },
+        {
+          "text": "as",
+          "confidence": 0.5943
+        },
+        {
+          "text": "8",
+          "confidence": 0.6004
+        },
+        {
+          "text": "48",
+          "confidence": 0.7611
+        }
+      ]
+    },
+    {
+      "seconds": 3.4,
+      "frame": "02-0003.40s.jpg",
+      "lines": [
+        {
+          "text": "=",
+          "confidence": 0.5741
+        },
+        {
+          "text": "wh",
+          "confidence": 0.8212
+        },
+        {
+          "text": "A",
+          "confidence": 0.5681
+        },
+        {
+          "text": "bs",
+          "confidence": 0.5621
+        },
+        {
+          "text": "G",
+          "confidence": 0.7386
+        },
+        {
+          "text": "NT MORE S",
+          "confidence": 0.9346
+        },
+        {
+          "text": "RE",
+          "confidence": 0.9677
+        },
+        {
+          "text": "EOMMENT",
+          "confidence": 0.8139
+        },
+        {
+          "text": "ERVAR",
+          "confidence": 0.8829
+        },
+        {
+          "text": "Ss",
+          "confidence": 0.5899
+        },
+        {
+          "text": "FOREARM",
+          "confidence": 0.9646
+        },
+        {
+          "text": "(4",
+          "confidence": 0.8865
+        },
+        {
+          "text": "Pa",
+          "confidence": 0.5597
+        },
+        {
+          "text": "A",
+          "confidence": 0.5847
+        },
+        {
+          "text": "AR",
+          "confidence": 0.9454
+        },
+        {
+          "text": "er",
+          "confidence": 0.6083
+        },
+        {
+          "text": "|",
+          "confidence": 0.7637
+        },
+        {
+          "text": "Mey,",
+          "confidence": 0.5859
+        },
+        {
+          "text": "H.",
+          "confidence": 0.6608
+        },
+        {
+          "text": "oh",
+          "confidence": 0.7965
+        }
+      ]
+    },
+    {
+      "seconds": 5.09,
+      "frame": "03-0005.09s.jpg",
+      "lines": [
+        {
+          "text": "Al",
+          "confidence": 0.9221
+        },
+        {
+          "text": "Ne",
+          "confidence": 0.5857
+        },
+        {
+          "text": "=a",
+          "confidence": 0.6547
+        },
+        {
+          "text": "ry",
+          "confidence": 0.559
+        },
+        {
+          "text": "D",
+          "confidence": 0.7497
+        },
+        {
+          "text": "(2",
+          "confidence": 0.966
+        },
+        {
+          "text": "T MORE STRUCTURE?",
+          "confidence": 0.9229
+        },
+        {
+          "text": "COMMENT “PLAN",
+          "confidence": 0.8357
+        },
+        {
+          "text": "UILD BIGGER AR",
+          "confidence": 0.8884
+        },
+        {
+          "text": "Ss",
+          "confidence": 0.6664
+        },
+        {
+          "text": "FO",
+          "confidence": 0.6091
+        },
+        {
+          "text": "REARM",
+          "confidence": 0.9125
+        },
+        {
+          "text": "3",
+          "confidence": 0.8403
+        },
+        {
+          "text": "ay",
+          "confidence": 0.6172
+        },
+        {
+          "text": "oy",
+          "confidence": 0.7898
+        },
+        {
+          "text": "Sal",
+          "confidence": 0.5555
+        },
+        {
+          "text": "POH",
+          "confidence": 0.5897
+        },
+        {
+          "text": "*",
+          "confidence": 0.5905
+        },
+        {
+          "text": "a’",
+          "confidence": 0.5987
+        },
+        {
+          "text": "Bie",
+          "confidence": 0.6535
+        },
+        {
+          "text": "n",
+          "confidence": 0.6799
+        },
+        {
+          "text": "hH2y,",
+          "confidence": 0.5932
+        },
+        {
+          "text": "x",
+          "confidence": 0.6241
+        }
+      ]
+    },
+    {
+      "seconds": 6.79,
+      "frame": "04-0006.79s.jpg",
+      "lines": [
+        {
+          "text": "OF",
+          "confidence": 0.6385
+        },
+        {
+          "text": "a",
+          "confidence": 0.631
+        },
+        {
+          "text": "Ai",
+          "confidence": 0.7399
+        },
+        {
+          "text": "Me",
+          "confidence": 0.5973
+        },
+        {
+          "text": "or",
+          "confidence": 0.5942
+        },
+        {
+          "text": "29",
+          "confidence": 0.7978
+        },
+        {
+          "text": "y",
+          "confidence": 0.9299
+        },
+        {
+          "text": "x",
+          "confidence": 0.7695
+        },
+        {
+          "text": "A",
+          "confidence": 0.8832
+        },
+        {
+          "text": "Ay",
+          "confidence": 0.6609
+        },
+        {
+          "text": "aa!",
+          "confidence": 0.5644
+        },
+        {
+          "text": "at",
+          "confidence": 0.6033
+        },
+        {
+          "text": "Mb)",
+          "confidence": 0.5688
+        },
+        {
+          "text": "1)",
+          "confidence": 0.9068
+        },
+        {
+          "text": "(2",
+          "confidence": 0.9656
+        },
+        {
+          "text": "NT MORE",
+          "confidence": 0.964
+        },
+        {
+          "text": "COMMENT PLAN”.",
+          "confidence": 0.7029
+        },
+        {
+          "text": "A",
+          "confidence": 0.9503
+        },
+        {
+          "text": "s",
+          "confidence": 0.6956
+        },
+        {
+          "text": "‘FO",
+          "confidence": 0.7745
+        },
+        {
+          "text": "REARM",
+          "confidence": 0.9215
+        },
+        {
+          "text": "a",
+          "confidence": 0.6646
+        },
+        {
+          "text": "“hg",
+          "confidence": 0.6956
+        },
+        {
+          "text": "=",
+          "confidence": 0.7491
+        },
+        {
+          "text": "aye",
+          "confidence": 0.5933
+        },
+        {
+          "text": "Sy.",
+          "confidence": 0.6167
+        },
+        {
+          "text": "wee",
+          "confidence": 0.6674
+        },
+        {
+          "text": "ve",
+          "confidence": 0.8358
+        },
+        {
+          "text": "le",
+          "confidence": 0.6971
+        },
+        {
+          "text": "=",
+          "confidence": 0.7863
+        },
+        {
+          "text": "a!",
+          "confidence": 0.5555
+        },
+        {
+          "text": "al",
+          "confidence": 0.7011
+        },
+        {
+          "text": "AY",
+          "confidence": 0.5702
+        },
+        {
+          "text": "*",
+          "confidence": 0.8005
+        },
+        {
+          "text": "oh",
+          "confidence": 0.5936
+        },
+        {
+          "text": "A",
+          "confidence": 0.5815
+        }
+      ]
+    },
+    {
+      "seconds": 8.49,
+      "frame": "05-0008.49s.jpg",
+      "lines": [
+        {
+          "text": "Wy",
+          "confidence": 0.7339
+        },
+        {
+          "text": "hae",
+          "confidence": 0.6777
+        },
+        {
+          "text": "Ai",
+          "confidence": 0.7151
+        },
+        {
+          "text": "NK",
+          "confidence": 0.6341
+        },
+        {
+          "text": "x",
+          "confidence": 0.5961
+        },
+        {
+          "text": "ne",
+          "confidence": 0.5517
+        },
+        {
+          "text": "ae",
+          "confidence": 0.5968
+        },
+        {
+          "text": "a!",
+          "confidence": 0.6924
+        },
+        {
+          "text": "ht",
+          "confidence": 0.6947
+        },
+        {
+          "text": "Se",
+          "confidence": 0.5788
+        },
+        {
+          "text": "||",
+          "confidence": 0.8886
+        },
+        {
+          "text": "BSN",
+          "confidence": 0.6267
+        },
+        {
+          "text": "G",
+          "confidence": 0.7664
+        },
+        {
+          "text": "T MORE STRUCTURE",
+          "confidence": 0.909
+        },
+        {
+          "text": "COMMENT \"PLANE!",
+          "confidence": 0.5663
+        },
+        {
+          "text": "EOREARM",
+          "confidence": 0.7187
+        },
+        {
+          "text": "re",
+          "confidence": 0.5751
+        },
+        {
+          "text": "AX.",
+          "confidence": 0.5954
+        },
+        {
+          "text": "oy",
+          "confidence": 0.7225
+        },
+        {
+          "text": "LE",
+          "confidence": 0.5858
+        },
+        {
+          "text": "a",
+          "confidence": 0.724
+        },
+        {
+          "text": "ay",
+          "confidence": 0.7573
+        },
+        {
+          "text": "th",
+          "confidence": 0.561
+        },
+        {
+          "text": "ee",
+          "confidence": 0.5892
+        },
+        {
+          "text": "Micy",
+          "confidence": 0.6863
+        },
+        {
+          "text": "/",
+          "confidence": 0.684
+        }
+      ]
+    },
+    {
+      "seconds": 10.19,
+      "frame": "06-0010.19s.jpg",
+      "lines": [
+        {
+          "text": "irs",
+          "confidence": 0.7266
+        },
+        {
+          "text": "an",
+          "confidence": 0.8477
+        },
+        {
+          "text": "ae",
+          "confidence": 0.6918
+        },
+        {
+          "text": "iss",
+          "confidence": 0.6067
+        },
+        {
+          "text": "aN",
+          "confidence": 0.7036
+        },
+        {
+          "text": "2,",
+          "confidence": 0.5528
+        },
+        {
+          "text": "x",
+          "confidence": 0.6478
+        },
+        {
+          "text": "wg",
+          "confidence": 0.5946
+        },
+        {
+          "text": "NS",
+          "confidence": 0.7038
+        },
+        {
+          "text": "thy",
+          "confidence": 0.5606
+        },
+        {
+          "text": "1)",
+          "confidence": 0.9635
+        },
+        {
+          "text": "(2",
+          "confidence": 0.9667
+        },
+        {
+          "text": "NT MORE",
+          "confidence": 0.9477
+        },
+        {
+          "text": "EOMMENT",
+          "confidence": 0.6547
+        },
+        {
+          "text": "BU",
+          "confidence": 0.962
+        },
+        {
+          "text": "ILD_BI",
+          "confidence": 0.8167
+        },
+        {
+          "text": "ERVAR",
+          "confidence": 0.733
+        },
+        {
+          "text": "Ss",
+          "confidence": 0.6636
+        },
+        {
+          "text": "FO",
+          "confidence": 0.6909
+        },
+        {
+          "text": "REARM",
+          "confidence": 0.9139
+        },
+        {
+          "text": "a",
+          "confidence": 0.7282
+        },
+        {
+          "text": "4",
+          "confidence": 0.9389
+        },
+        {
+          "text": "=",
+          "confidence": 0.6945
+        },
+        {
+          "text": "a",
+          "confidence": 0.5552
+        },
+        {
+          "text": "BAG",
+          "confidence": 0.6644
+        },
+        {
+          "text": "nt",
+          "confidence": 0.7872
+        },
+        {
+          "text": "POH",
+          "confidence": 0.745
+        },
+        {
+          "text": "ae",
+          "confidence": 0.6179
+        },
+        {
+          "text": "re",
+          "confidence": 0.5605
+        },
+        {
+          "text": "A)",
+          "confidence": 0.6077
+        }
+      ]
+    },
+    {
+      "seconds": 11.88,
+      "frame": "07-0011.88s.jpg",
+      "lines": [
+        {
+          "text": "A",
+          "confidence": 0.9599
+        },
+        {
+          "text": "=",
+          "confidence": 0.5892
+        },
+        {
+          "text": "Pye",
+          "confidence": 0.5981
+        },
+        {
+          "text": "a",
+          "confidence": 0.6484
+        },
+        {
+          "text": "=%",
+          "confidence": 0.8131
+        },
+        {
+          "text": "BS",
+          "confidence": 0.7884
+        },
+        {
+          "text": "||",
+          "confidence": 0.7462
+        },
+        {
+          "text": "4s",
+          "confidence": 0.6411
+        },
+        {
+          "text": "J",
+          "confidence": 0.7268
+        },
+        {
+          "text": "‘2",
+          "confidence": 0.8505
+        },
+        {
+          "text": "iT MORE STRUCTU",
+          "confidence": 0.8683
+        },
+        {
+          "text": "RE?",
+          "confidence": 0.966
+        },
+        {
+          "text": "COMMENT",
+          "confidence": 0.9611
+        },
+        {
+          "text": "S =",
+          "confidence": 0.7099
+        },
+        {
+          "text": "EO",
+          "confidence": 0.8439
+        },
+        {
+          "text": "REARM",
+          "confidence": 0.9086
+        },
+        {
+          "text": "3",
+          "confidence": 0.8428
+        },
+        {
+          "text": "we",
+          "confidence": 0.7748
+        },
+        {
+          "text": "=",
+          "confidence": 0.8332
+        },
+        {
+          "text": "oy",
+          "confidence": 0.6656
+        },
+        {
+          "text": "nt",
+          "confidence": 0.6341
+        },
+        {
+          "text": "POH",
+          "confidence": 0.8085
+        },
+        {
+          "text": "GEN",
+          "confidence": 0.5895
+        },
+        {
+          "text": "4",
+          "confidence": 0.5866
+        },
+        {
+          "text": "ty",
+          "confidence": 0.7407
+        },
+        {
+          "text": "ray",
+          "confidence": 0.6669
+        }
+      ]
+    }
+  ]
+}

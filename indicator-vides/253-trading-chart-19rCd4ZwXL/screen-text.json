@@ -1,0 +1,418 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 5.86,
+      "frame": "01-0005.86s.jpg",
+      "lines": [
+        {
+          "text": "ndicators, Metrics & Strategies",
+          "confidence": 0.9345
+        },
+        {
+          "text": "|",
+          "confidence": 0.8932
+        },
+        {
+          "text": "TRADING",
+          "confidence": 0.9416
+        },
+        {
+          "text": "Favorites",
+          "confidence": 0.9643
+        },
+        {
+          "text": "SCRIPT NAME",
+          "confidence": 0.9609
+        },
+        {
+          "text": "O",
+          "confidence": 0.674
+        },
+        {
+          "text": "My scripts",
+          "confidence": 0.9658
+        },
+        {
+          "text": "Technicals",
+          "confidence": 0.9597
+        },
+        {
+          "text": "il",
+          "confidence": 0.687
+        },
+        {
+          "text": "Financials",
+          "confidence": 0.9671
+        },
+        {
+          "text": "Al",
+          "confidence": 0.6019
+        },
+        {
+          "text": "Community Scripts",
+          "confidence": 0.9634
+        },
+        {
+          "text": "Invite-only scripts",
+          "confidence": 0.9404
+        }
+      ]
+    },
+    {
+      "seconds": 11.73,
+      "frame": "02-0011.73s.jpg",
+      "lines": [
+        {
+          "text": "X2",
+          "confidence": 0.7014
+        },
+        {
+          "text": "Supertrend Strategy",
+          "confidence": 0.9387
+        },
+        {
+          "text": "cripts",
+          "confidence": 0.5515
+        },
+        {
+          "text": "ripts",
+          "confidence": 0.9256
+        },
+        {
+          "text": "39879",
+          "confidence": 0.9625
+        },
+        {
+          "text": "SuperTrend",
+          "confidence": 0.8199
+        },
+        {
+          "text": "p KivancOzbilgic",
+          "confidence": 0.788
+        },
+        {
+          "text": "{}",
+          "confidence": 0.9196
+        },
+        {
+          "text": "15270",
+          "confidence": 0.9692
+        },
+        {
+          "text": "STRATEGY",
+          "confidence": 0.9604
+        },
+        {
+          "text": "KivancOzbilgic",
+          "confidence": 0.8992
+        },
+        {
+          "text": "EXPLORER / SCREENER",
+          "confidence": 0.9443
+        },
+        {
+          "text": "11976",
+          "confidence": 0.9688
+        },
+        {
+          "text": "KivancOzbilgic",
+          "confidence": 0.8534
+        },
+        {
+          "text": "Moving Averages",
+          "confidence": 0.9446
+        },
+        {
+          "text": "KivancOzbilgic",
+          "confidence": 0.6723
+        },
+        {
+          "text": "6760",
+          "confidence": 0.9698
+        },
+        {
+          "text": "SuperTrend ATR + RSI",
+          "confidence": 0.8665
+        },
+        {
+          "text": "5304",
+          "confidence": 0.9629
+        },
+        {
+          "text": "Al (Clustering) [LuxAlgo]",
+          "confidence": 0.9187
+        },
+        {
+          "text": "5191",
+          "confidence": 0.9532
+        },
+        {
+          "text": "Supertrend MTF Heikin Ashi",
+          "confidence": 0.9375
+        },
+        {
+          "text": "LonesomeThe...",
+          "confidence": 0.8865
+        },
+        {
+          "text": "4959",
+          "confidence": 0.9592
+        },
+        {
+          "text": "ATD",
+          "confidence": 0.9114
+        },
+        {
+          "text": "ARAR",
+          "confidence": 0.8123
+        },
+        {
+          "text": "i",
+          "confidence": 0.592
+        },
+        {
+          "text": "1",
+          "confidence": 0.5681
+        }
+      ]
+    },
+    {
+      "seconds": 17.59,
+      "frame": "03-0017.59s.jpg",
+      "lines": [
+        {
+          "text": "Supertrend",
+          "confidence": 0.9085
+        },
+        {
+          "text": "Inputs",
+          "confidence": 0.9666
+        },
+        {
+          "text": "Style",
+          "confidence": 0.9557
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9627
+        },
+        {
+          "text": "Indicator Timeframe “Chart",
+          "confidence": 0.868
+        },
+        {
+          "text": "v |",
+          "confidence": 0.8921
+        },
+        {
+          "text": "ATR Period",
+          "confidence": 0.9641
+        },
+        {
+          "text": "21|",
+          "confidence": 0.7679
+        },
+        {
+          "text": "v",
+          "confidence": 0.7922
+        },
+        {
+          "text": "—",
+          "confidence": 0.7814
+        },
+        {
+          "text": "Source",
+          "confidence": 0.9644
+        },
+        {
+          "text": "ATR | 3",
+          "confidence": 0.8345
+        },
+        {
+          "text": "|",
+          "confidence": 0.9126
+        },
+        {
+          "text": "Change ATR Calculation Method ?",
+          "confidence": 0.9538
+        },
+        {
+          "text": "Show Buy/Sell Signals 2",
+          "confidence": 0.8781
+        },
+        {
+          "text": "Highlighter On/Off ?",
+          "confidence": 0.7534
+        },
+        {
+          "text": "&",
+          "confidence": 0.7942
+        },
+        {
+          "text": "|",
+          "confidence": 0.8254
+        }
+      ]
+    },
+    {
+      "seconds": 23.46,
+      "frame": "04-0023.46s.jpg",
+      "lines": [
+        {
+          "text": "Supertrend",
+          "confidence": 0.9282
+        },
+        {
+          "text": "Inputs",
+          "confidence": 0.9615
+        },
+        {
+          "text": "Style",
+          "confidence": 0.9621
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9614
+        },
+        {
+          "text": "v }",
+          "confidence": 0.8087
+        },
+        {
+          "text": "Indicator Timeframe | Chart",
+          "confidence": 0.9506
+        },
+        {
+          "text": "ATR Period",
+          "confidence": 0.965
+        },
+        {
+          "text": "14",
+          "confidence": 0.9675
+        },
+        {
+          "text": "Source",
+          "confidence": 0.9639
+        },
+        {
+          "text": "v |",
+          "confidence": 0.8843
+        },
+        {
+          "text": "ATR Multiplier",
+          "confidence": 0.9627
+        },
+        {
+          "text": "3",
+          "confidence": 0.9679
+        },
+        {
+          "text": "Change ATR Calculation Method ?",
+          "confidence": 0.9287
+        },
+        {
+          "text": "Show Buy/Sell Signals ?",
+          "confidence": 0.9434
+        },
+        {
+          "text": "On/Off ?",
+          "confidence": 0.8766
+        },
+        {
+          "text": "oo",
+          "confidence": 0.5739
+        }
+      ]
+    },
+    {
+      "seconds": 29.32,
+      "frame": "05-0029.32s.jpg",
+      "lines": [
+        {
+          "text": "30s im 2m 3m 4m",
+          "confidence": 0.9017
+        },
+        {
+          "text": "8m 10m 15m 30m 2h 4h D",
+          "confidence": 0.9408
+        },
+        {
+          "text": "5- CME 04407.75 H",
+          "confidence": 0.8096
+        },
+        {
+          "text": "06.75 €4407.50 -0.25 (-0.01%)",
+          "confidence": 0.886
+        },
+        {
+          "text": "00 4407.50",
+          "confidence": 0.9448
+        },
+        {
+          "text": "40 4407.50",
+          "confidence": 0.9268
+        }
+      ]
+    },
+    {
+      "seconds": 35.19,
+      "frame": "06-0035.19s.jpg",
+      "lines": [
+        {
+          "text": "j",
+          "confidence": 0.8148
+        },
+        {
+          "text": "oF",
+          "confidence": 0.6722
+        }
+      ]
+    },
+    {
+      "seconds": 41.05,
+      "frame": "07-0041.05s.jpg",
+      "lines": [
+        {
+          "text": "I",
+          "confidence": 0.5759
+        },
+        {
+          "text": "i\"",
+          "confidence": 0.5764
+        },
+        {
+          "text": "I",
+          "confidence": 0.5534
+        }
+      ]
+    },
+    {
+      "seconds": 46.92,
+      "frame": "08-0046.92s.jpg",
+      "lines": [
+        {
+          "text": "\\",
+          "confidence": 0.9238
+        },
+        {
+          "text": "©",
+          "confidence": 0.6713
+        },
+        {
+          "text": "\\",
+          "confidence": 0.9313
+        },
+        {
+          "text": "\\",
+          "confidence": 0.9301
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0004.72] After testing over 500 different indicators across every market condition, this momentum
+[0004.72–0008.56] based candle coloring system has the highest accuracy I've ever seen.
+[0008.56–0013.80] It uses pivot levels and ATR volatility to determine exact momentum states, then colors
+[0013.80–0018.08] your candles accordingly, green for buy zones, red for sell zones, orange for stay out.
+[0018.08–0021.72] And in this video I'm going to break down exactly how this works and give you the
+[0021.72–0024.44] precision timing strategy that makes it so accurate.
+[0024.44–0025.44] Let's get into it.
+[0025.44–0028.32] To add this indicator to your chart, first head over to Trading View and pull
+[0028.32–0029.52] up any market you want.
+[0029.52–0035.20] I'm using the 15 minute timeframe on GBPJPY, but this works on any market, any timeframe.
+[0035.20–0038.08] Click on indicators and type in step channel momentum trend.
+[0038.08–0039.72] Make sure you select the one by chart prime.
+[0039.72–0042.34] Now this isn't just another trend indicator you're familiar with.
+[0042.34–0046.24] What makes this the most accurate indicator I've seen is its structural midline approach.
+[0046.24–0049.64] Instead of using smooth moving averages that lag, it calculates the midline as
+[0049.64–0053.52] the average of the most recent confirmed pivot high and pivot low, thus creating
+[0053.52–0058.08] a step like horizontal line that only updates when new structural shifts are confirmed,
+[0058.08–0059.08] eliminating lag completely.
+[0059.08–0064.02] And around this structural midline, the indicator builds dynamic ATR-based bands that expand
+[0064.02–0065.50] and contract with volatility.
+[0065.50–0069.50] So when price is above the upper band, candles turn green, indicating strong bullish momentum.
+[0069.50–0073.50] But when price is below the lower band, candles turn red, showing strong bearish momentum.
+[0073.50–0076.90] Now when price is between the bands, candles turn orange, warning you to stay out because
+[0076.90–0078.74] there's no real directional momentum.
+[0078.74–0081.74] It's like having market conditions color coded for instant recognition.
+[0081.74–0085.30] Most traders struggle because they rely on random signals without a clear system.
+[0085.30–0087.94] That's why we focus on structured strategies and automation.
+[0087.94–0092.30] So you can study how these tools work step by step, without guesswork or emotions.
+[0092.30–0095.74] If you want to learn more and see exactly how these strategies are applied in real market
+[0095.74–0097.86] conditions, click the first link in the description.
+[0097.86–0101.62] Now to get the most accurate signals possible with it, let's get your settings right.
+[0101.62–0104.06] Double click on the indicator to access the settings panel.
+[0104.06–0106.62] Set your pivot length to 10 for most time frames.
+[0106.62–0110.42] This controls how the algorithm identifies swing highs and lows for the structural
+[0110.42–0111.42] midline.
+[0111.42–0114.54] Lower values make it more responsive, but can create noise, while higher values
+[0114.54–0116.40] are smoother but slower to react.
+[0116.40–0121.44] For the ATR period, use 200 as this longer period ensures the volatility bands adapt gradually
+[0121.44–0124.58] to market conditions, without being overly sensitive to short term spikes.
+[0124.58–0127.80] For the multiplier, which determines the distance of the momentum bands from the structural
+[0127.80–0130.40] midline, I recommend you set it to 0.6.
+[0130.40–0134.50] Under the Style tab, make sure candle coloring is enabled for the body, wick, and border.
+[0134.50–0137.60] This ensures complete visual clarity when momentum states change.
+[0137.60–0141.44] Finally, enable the momentum state label so you can see momentum up, momentum down,
+[0141.44–0143.52] or range displayed at the current candle.
+[0143.52–0144.92] Once that's done, click OK.
+[0144.92–0147.38] Now let's put it all together into a complete trading system.
+[0147.38–0149.46] For long entries, wait for candles to turn green.
+[0149.46–0153.36] A signal that price has broken above the upper momentum band with confirmed bullish pressure.
+[0153.36–0155.58] But don't enter immediately on the first green candle.
+[0155.58–0159.86] You want to wait for the momentum to sustain for at least 2 to 3 consecutive green candles,
+[0159.86–0162.74] as this confirms the breakout is genuine and not a false signal.
+[0162.74–0165.22] The structural midline acts as your dynamic support level.
+[0165.22–0168.18] In strong uptrends, price rarely closes below this line.
+[0168.18–0171.46] For short entries, wait for sustained red candles showing price below the lower
+[0171.46–0173.54] momentum band with confirmed bearish pressure.
+[0173.54–0177.74] Again, wait for two to three consecutive red candles to confirm the momentum shift.
+[0177.74–0180.74] The beauty of this system is the visual clarity, not guesswork.
+[0180.74–0183.98] Green means buy zone, red means sell zone, orange means stay out.
+[0183.98–0186.38] Now knowing when to enter is just a piece of the puzzle.
+[0186.38–0190.18] You also need to know exactly when to exit and the step channel provides crystal clear
+[0190.18–0191.18] exit signals.
+[0191.18–0195.46] For long positions, watch for the first orange candle after a series of green candles.
+[0195.46–0199.54] This indicates momentum is fading and it's time to take profits or tighten stops.
+[0199.54–0204.10] No, if candles turn red, exit immediately as momentum has shifted against your position.
+[0204.10–0209.10] For short positions, the first orange candle after red momentum signals potential exhaustion
+[0209.10–0210.38] of the bearish move.
+[0210.38–0215.50] Red to orange transitions often mark the end of strong directional moves before ranging
+[0215.50–0216.82] conditions begin.
+[0216.82–0219.38] Before I show you the next strategy, remember this.
+[0219.38–0223.26] Learning indicators is one thing, but applying them within a structured process is what
+[0223.26–0224.26] really matters.
+[0224.26–0228.30] That's exactly why we've created a place where you can review these strategies.
+[0228.30–0232.46] live examples and study them in real market conditions. Just click the first link in the
+[0232.46–0236.46] description whenever you're ready to explore further. Now, different markets require specific
+[0236.46–0241.26] optimizations for maximum visual accuracy. For scalping, 1-5 minute charts. Set pivot
+[0241.26–0246.14] length to 5 and multiplier to 0.4. Scalping requires maximum responsiveness to catch
+[0246.14–0251.42] quick momentum shifts. Keep ATR period at 100 for faster adaptation to intraday volatility.
+[0251.42–0255.74] For swing trading, daily charts. Use pivot length 20 and multiplier 0.8.
+[0255.74–0259.34] swing trading benefits from smoother signals that filter out short-term noise.
+[0259.34–0263.50] Increase ATR period to 300 for more stable momentum bands.
+[0263.50–0267.90] For 4x, set pivot length to 12 and multiplier 0.5 for major pairs.
+[0267.90–0270.70] 4x markets have unique session-based momentum patterns.
+[0270.70–0273.74] For crypto, use pivot length 8 and multiplier 0.3.
+[0273.74–0278.46] Crypto's extreme volatility requires more sensitive settings to catch momentum shifts early.
+[0278.46–0281.66] For stocks, set pivot length 15 and multiplier 0.7.
+[0281.66–0284.46] Stocks trend more consistently, allowing for balanced settings.
+[0284.46–0288.30] The key is matching the sensitivity to your timeframe and market characteristics for optimal
+[0288.30–0290.62] visual feedback. Thanks for watching and I'll see you in the next one.

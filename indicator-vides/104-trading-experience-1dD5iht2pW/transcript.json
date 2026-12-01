@@ -1,0 +1,409 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:07:13.793859+00:00",
+  "language": "en",
+  "language_probability": 0.9983351826667786,
+  "duration": 236.8681875,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.96,
+      "text": "One of the most painful moments in trading is when your analysis is correct, yet the market",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.032
+    },
+    {
+      "start": 4.96,
+      "end": 10.64,
+      "text": "still reverses and hits your stop loss. It feels unfair. It feels like the market knew",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.032
+    },
+    {
+      "start": 10.64,
+      "end": 16.08,
+      "text": "where you were. But here's the truth most traders only realize after repeated losses.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.032
+    },
+    {
+      "start": 16.64,
+      "end": 22.4,
+      "text": "In many cases, it's not that your idea was wrong. It's that your stop loss was placed in",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.032
+    },
+    {
+      "start": 22.4,
+      "end": 26.72,
+      "text": "the wrong place. And that brings us to one of the most important concepts in trading,",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.032
+    },
+    {
+      "start": 26.72,
+      "end": 33.72,
+      "text": "Liquidity hunting, and when you know and master this concept, it will save you from unnecessary losses.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.277
+    },
+    {
+      "start": 33.72,
+      "end": 37.72,
+      "text": "So let's get started. So what exactly is liquidity hunt?",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.277
+    },
+    {
+      "start": 37.72,
+      "end": 45.72,
+      "text": "Liquidity hunt is when the market moves to seek fuel for its next direction by sweeping areas where traders have clustered their stop losses.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.277
+    },
+    {
+      "start": 45.72,
+      "end": 48.72,
+      "text": "Think of the market like a vehicle on a long journey.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.277
+    },
+    {
+      "start": 48.72,
+      "end": 53.72,
+      "text": "When the road is clear, like an expressway, the vehicle moves fast and smoothly.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.277
+    },
+    {
+      "start": 53.72,
+      "end": 59.04,
+      "text": "There are no interruptions, no obstacles, no need to slow down.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.516
+    },
+    {
+      "start": 59.04,
+      "end": 63.28,
+      "text": "Price behaves the same way in clean, unchallenged areas of the chart.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.516
+    },
+    {
+      "start": 63.28,
+      "end": 65.32,
+      "text": "It moves freely and with speed.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.516
+    },
+    {
+      "start": 65.32,
+      "end": 70.72,
+      "text": "But when the vehicle enters a busy road, full of stops, people, intersections, it",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.516
+    },
+    {
+      "start": 70.72,
+      "end": 75.6,
+      "text": "slows down, it pauses, it reacts to activity around it.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.516
+    },
+    {
+      "start": 75.6,
+      "end": 79.36,
+      "text": "In trading, those busy roads are called reaction zones.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.516
+    },
+    {
+      "start": 79.36,
+      "end": 85.16,
+      "text": "These are the areas where the market interacts heavily with orders, liquidity and stop losses.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.078
+    },
+    {
+      "start": 85.16,
+      "end": 91.36,
+      "text": "And these zones often include equal highs and equal lows, supply and demand areas, high",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.078
+    },
+    {
+      "start": 91.36,
+      "end": 94.48,
+      "text": "volume nodes and points of control.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.078
+    },
+    {
+      "start": 94.48,
+      "end": 96.4,
+      "text": "And here is the key insight.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.078
+    },
+    {
+      "start": 96.4,
+      "end": 101.32,
+      "text": "These reaction zones are exactly where liquidity is collected and where most stop losses are",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.078
+    },
+    {
+      "start": 101.32,
+      "end": 102.32,
+      "text": "taken out.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.078
+    },
+    {
+      "start": 102.32,
+      "end": 106.24,
+      "text": "Now, let's bring this closer to real trading behavior.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.078
+    },
+    {
+      "start": 106.24,
+      "end": 110.88,
+      "text": "Many traders see price moving quickly and assume momentum will continue.",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.291
+    },
+    {
+      "start": 110.88,
+      "end": 114.12,
+      "text": "They enter the market in excitement, chasing the move.",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.291
+    },
+    {
+      "start": 114.12,
+      "end": 119.6,
+      "text": "Then they place their stop loss just below the last low or above the last high, thinking",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.291
+    },
+    {
+      "start": 119.6,
+      "end": 121.0,
+      "text": "it is safe.",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.291
+    },
+    {
+      "start": 121.0,
+      "end": 122.52,
+      "text": "But here's the problem.",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.291
+    },
+    {
+      "start": 122.52,
+      "end": 125.92,
+      "text": "That safe-looking level is often not safe at all.",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.291
+    },
+    {
+      "start": 125.92,
+      "end": 126.92,
+      "text": "Why?",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.291
+    },
+    {
+      "start": 126.92,
+      "end": 130.56,
+      "text": "Because that exact area is where many other traders have done the same thing.",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.291
+    },
+    {
+      "start": 130.56,
+      "end": 134.8,
+      "text": "Their stop losses are stacked together below those lows or above those highs.",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.291
+    },
+    {
+      "start": 134.8,
+      "end": 141.68,
+      "text": "the market, that cluster becomes liquidity. So what happens next? Price often pushes into those",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.107
+    },
+    {
+      "start": 141.68,
+      "end": 149.12,
+      "text": "areas, not randomly, but purposefully, sweeps the liquidity, triggers the stop losses, and only then",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.107
+    },
+    {
+      "start": 149.12,
+      "end": 155.28,
+      "text": "moves in the true intended direction. From the outside, it looks like manipulation. But in reality,",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.107
+    },
+    {
+      "start": 155.28,
+      "end": 161.44,
+      "text": "it is just the market doing what it always does, seeking liquidity to fuel movement. This is",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.107
+    },
+    {
+      "start": 161.44,
+      "end": 165.16,
+      "text": "This is why so many traders experience the same frustration.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.218
+    },
+    {
+      "start": 165.16,
+      "end": 169.32,
+      "text": "My analysis was right, but I still got stopped out.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.218
+    },
+    {
+      "start": 169.32,
+      "end": 171.32,
+      "text": "The problem is not the direction.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.218
+    },
+    {
+      "start": 171.32,
+      "end": 173.08,
+      "text": "The problem is positioning.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.218
+    },
+    {
+      "start": 173.08,
+      "end": 175.8,
+      "text": "So how do you avoid becoming liquidity?",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.218
+    },
+    {
+      "start": 175.8,
+      "end": 177.76,
+      "text": "The first step is patience.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.218
+    },
+    {
+      "start": 177.76,
+      "end": 181.08,
+      "text": "Do not enter based on impulse or early momentum.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.218
+    },
+    {
+      "start": 181.08,
+      "end": 183.44,
+      "text": "The second is awareness.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.218
+    },
+    {
+      "start": 183.44,
+      "end": 189.56,
+      "text": "Learn to identify where liquidity is sitting, especially equal highs, equal lows, and",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.218
+    },
+    {
+      "start": 189.56,
+      "end": 193.48,
+      "text": "obvious swing points that attract retail stop losses.",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.049
+    },
+    {
+      "start": 193.48,
+      "end": 199.12,
+      "text": "And most importantly, never place your stop loss directly inside a known liquidity zone.",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.049
+    },
+    {
+      "start": 199.12,
+      "end": 204.6,
+      "text": "Because those zones are not protection, they are targets, instead wait for the market to",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.049
+    },
+    {
+      "start": 204.6,
+      "end": 210.04,
+      "text": "show its intention after the sweep, after the reaction, after the manipulation phase",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.049
+    },
+    {
+      "start": 210.04,
+      "end": 211.6,
+      "text": "is played out.",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.049
+    },
+    {
+      "start": 211.6,
+      "end": 216.4,
+      "text": "Because once liquidity is taken, the real direction often becomes clearer.",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.049
+    },
+    {
+      "start": 216.4,
+      "end": 221.06,
+      "text": "This is just one layer of liquidity hunting, focusing on highs and lows.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.094
+    },
+    {
+      "start": 221.06,
+      "end": 225.54,
+      "text": "But there are other powerful and dangerous liquidity zones, and reaction zones the market",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.094
+    },
+    {
+      "start": 225.54,
+      "end": 227.34,
+      "text": "uses just as often.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.094
+    },
+    {
+      "start": 227.34,
+      "end": 230.92,
+      "text": "And in the next lesson, we will break those down one by one.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.094
+    },
+    {
+      "start": 230.92,
+      "end": 234.86,
+      "text": "If this makes sense to you, follow along and subscribe because part of the videos",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.094
+    },
+    {
+      "start": 234.86,
+      "end": 236.34,
+      "text": "will be only for subscribers.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.094
+    }
+  ]
+}

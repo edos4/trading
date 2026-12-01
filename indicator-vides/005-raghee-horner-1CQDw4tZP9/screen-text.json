@@ -1,0 +1,253 @@
+{
+  "method": "RapidOCR; sampled frames; confidence >= 0.70",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Trading Strategy That",
+          "confidence": 0.9899
+        },
+        {
+          "text": "Makes Me Consistent Profits",
+          "confidence": 0.9983
+        },
+        {
+          "text": "QQ\"",
+          "confidence": 0.7026
+        },
+        {
+          "text": "GOOD",
+          "confidence": 0.802
+        },
+        {
+          "text": "MPLER",
+          "confidence": 0.9996
+        },
+        {
+          "text": "TADING",
+          "confidence": 0.8733
+        }
+      ]
+    },
+    {
+      "seconds": 1.6,
+      "frame": "01-0001.60s.jpg",
+      "lines": [
+        {
+          "text": "Trading Strategy That",
+          "confidence": 0.9986
+        },
+        {
+          "text": "Makes Me Consistent Profits",
+          "confidence": 0.9986
+        },
+        {
+          "text": "GOOD",
+          "confidence": 0.9999
+        },
+        {
+          "text": "MPLER",
+          "confidence": 0.9995
+        },
+        {
+          "text": "MIN",
+          "confidence": 0.8925
+        }
+      ]
+    },
+    {
+      "seconds": 3.2,
+      "frame": "02-0003.20s.jpg",
+      "lines": [
+        {
+          "text": "Trading Strategy That",
+          "confidence": 0.9901
+        },
+        {
+          "text": "Makes Me Consistent Profits",
+          "confidence": 0.9972
+        },
+        {
+          "text": "QQ",
+          "confidence": 0.8756
+        },
+        {
+          "text": "GOOD",
+          "confidence": 0.9999
+        },
+        {
+          "text": "MPLER",
+          "confidence": 0.9998
+        }
+      ]
+    },
+    {
+      "seconds": 4.79,
+      "frame": "03-0004.79s.jpg",
+      "lines": [
+        {
+          "text": "Trading Strategy That",
+          "confidence": 0.9973
+        },
+        {
+          "text": "Makes Me Consistent Profits",
+          "confidence": 0.9839
+        },
+        {
+          "text": "It's called the",
+          "confidence": 0.9993
+        },
+        {
+          "text": "116.5",
+          "confidence": 0.9278
+        },
+        {
+          "text": "QQ",
+          "confidence": 0.9037
+        },
+        {
+          "text": "GOD",
+          "confidence": 0.7896
+        },
+        {
+          "text": "SMPLER",
+          "confidence": 0.994
+        }
+      ]
+    },
+    {
+      "seconds": 6.39,
+      "frame": "04-0006.39s.jpg",
+      "lines": [
+        {
+          "text": "Trading Strategy That",
+          "confidence": 0.9977
+        },
+        {
+          "text": "Makes Me Consistent Profits",
+          "confidence": 0.9994
+        },
+        {
+          "text": "It's called the",
+          "confidence": 0.9992
+        },
+        {
+          "text": "ure re Sr",
+          "confidence": 0.7491
+        },
+        {
+          "text": "GOOD",
+          "confidence": 0.9999
+        },
+        {
+          "text": "SIMPLER",
+          "confidence": 0.9977
+        }
+      ]
+    },
+    {
+      "seconds": 7.99,
+      "frame": "05-0007.99s.jpg",
+      "lines": [
+        {
+          "text": "Trading Strategy That",
+          "confidence": 0.9976
+        },
+        {
+          "text": "Makes Me Consistent Profits",
+          "confidence": 0.9994
+        },
+        {
+          "text": "It's called the",
+          "confidence": 0.999
+        },
+        {
+          "text": "ure re Srr",
+          "confidence": 0.712
+        },
+        {
+          "text": "GD",
+          "confidence": 0.9248
+        },
+        {
+          "text": "SIMPLER",
+          "confidence": 0.9836
+        }
+      ]
+    },
+    {
+      "seconds": 9.59,
+      "frame": "06-0009.59s.jpg",
+      "lines": [
+        {
+          "text": "Trading Strategy That",
+          "confidence": 0.9977
+        },
+        {
+          "text": "Makes Me Consistent Profits",
+          "confidence": 0.9999
+        },
+        {
+          "text": "It's called the",
+          "confidence": 0.9992
+        },
+        {
+          "text": "ure re Sr",
+          "confidence": 0.7401
+        },
+        {
+          "text": "Read The Caption",
+          "confidence": 0.9949
+        },
+        {
+          "text": "GOD",
+          "confidence": 0.8053
+        },
+        {
+          "text": "SIMPLER",
+          "confidence": 0.994
+        },
+        {
+          "text": "TRADIN'G",
+          "confidence": 0.8329
+        }
+      ]
+    },
+    {
+      "seconds": 11.18,
+      "frame": "07-0011.18s.jpg",
+      "lines": [
+        {
+          "text": "Trading Strategy That",
+          "confidence": 0.9829
+        },
+        {
+          "text": "Makes Me Consistent Profits",
+          "confidence": 0.9991
+        },
+        {
+          "text": "It's called the",
+          "confidence": 0.9993
+        },
+        {
+          "text": "ure re Sr",
+          "confidence": 0.7372
+        },
+        {
+          "text": "Read The Caption",
+          "confidence": 0.9943
+        },
+        {
+          "text": "GOOD",
+          "confidence": 0.9998
+        },
+        {
+          "text": "SIMPLER",
+          "confidence": 0.9978
+        }
+      ]
+    }
+  ]
+}

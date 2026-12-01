@@ -1,0 +1,87 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:22:54.082672+00:00",
+  "language": "en",
+  "language_probability": 0.9415593147277832,
+  "duration": 39.5733125,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.92,
+      "text": "This volume profile strategy is too pretty simple, it feels like cheating.",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 3.92,
+      "end": 7.68,
+      "text": "Rule number one, draw a volume profile across yesterday's session.",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 7.68,
+      "end": 10.48,
+      "text": "That box is the previous day value area.",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 10.48,
+      "end": 15.04,
+      "text": "Rule two, today has to open outside that box above or below it.",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 15.04,
+      "end": 17.6,
+      "text": "If today opens inside the box, there is no setup.",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 17.6,
+      "end": 20.0,
+      "text": "Rule number three, say we opened above.",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 20.0,
+      "end": 24.24,
+      "text": "I wait for price to come back down into the box and stay in there.",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 24.24,
+      "end": 27.28,
+      "text": "Once it's accepted inside, I'm looking for a short,",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 27.28,
+      "end": 32.32,
+      "text": "Targeting the other side of the previous day value area stupid simple as you can see",
+      "avg_logprob": -0.175,
+      "no_speech_prob": 0.058
+    },
+    {
+      "start": 32.32,
+      "end": 35.44,
+      "text": "I trade live a lot of setups like these every single day on YouTube",
+      "avg_logprob": -0.175,
+      "no_speech_prob": 0.058
+    },
+    {
+      "start": 35.44,
+      "end": 39.3,
+      "text": "And if you want to trade with me just comment down live, and I send you the link to my channel",
+      "avg_logprob": -0.175,
+      "no_speech_prob": 0.058
+    }
+  ]
+}

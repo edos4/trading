@@ -1,0 +1,17 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:23:14.411933+00:00",
+  "language": "en",
+  "language_probability": 0.9936243295669556,
+  "duration": 23.7554375,
+  "segments": [
+    {
+      "start": 2.83,
+      "end": 18.5,
+      "text": "Liquidity sweep. Order block. Buy. Stop loss. Take profit.",
+      "avg_logprob": -0.358,
+      "no_speech_prob": 0.154
+    }
+  ]
+}

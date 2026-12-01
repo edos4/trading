@@ -1,0 +1,790 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+UNDERSTANDING ORB
+THIS IS HOW
+/GC 1 D 5m D: 4/27/26 2:30 PM O:4698.6 H: 4699 L: 4697.7
+N/A N/A N/A N/A N/A N/A
+MOMOTREND
+PSC: 4,727.2. -0.6%
+4720
+4718
+4716
+4714
+4712
+4710.7
+4710
+4708
+4706
+4704
+4702.2
+TopTier_Secret_Squiggle (80, 20, HIGH GEAR, BOTH, 51, 49, yes, no) 51 49
+100%
+50%
+8:40
+8:45
+8:50
+8:55
+9:00
+9:05
+9:10
+9:15
+9:20
+9:25
+9:30
+9:35
+9:40
+9:45
+9:50
+9:55
+10:00
+10:05
+10:10 10:15 10:20
+no
+%Drawing set:Default
+
+[5.41s frame 01-0005.41s.jpg]
+EASTERN
+/GC 1 D 5m D: 4/27/26 2:30 PM O:4698.6
+N/A N/A N/A N/A N/A N/A
+MOMO
+TRENE
+PSC: 4,727.2.-0.629
+4720
+4718
+4716
+4714
+4712
+4710.7
+4710
+4708
+4706
+4704
+4702.2
+TopTier_Secret_Squiggle (80, 20, HIGH GEAR, BOTH, 51, 49, yes, no) 51 49
+100%
+50%
+8:40
+8:45
+8:50
+8:55
+9:00
+9:05
+9:10
+9:15
+9:20
+9:25
+9:30
+9:35
+9:40
+9:45
+9:50
+9:55
+10:00 10:05 10:10 10:15 10:20
+no
+%Drawing set: Default
+
+[10.83s frame 02-0010.83s.jpg]
+RANGE
+/GC 1 D 5m D: 4/27/26 2:30 PM O:4698.6 H: 4699
+N/A N/A N/A N/A N/A N/A
+MOMO
+TRENI
+4720
+4718
+4716
+4714
+4712
+4710.7
+4710
+4708
+4706
+4704
+4702.2
+TopTier_Secret_Squiggle (80, 20, HIGH GEAR, BOTH, 51, 49, yes, no) 51 49
+100%
+50%
+8:40
+8:45
+8:50
+8:55
+9:00
+9:05
+9:10
+9:15
+9:20
+9:25
+9:30
+9:35
+9:40
+9:45
+9:50
+9:55
+10:00 10:05 10:10 10:15 10:20
+%Drawing set: Default
+
+[16.24s frame 03-0016.24s.jpg]
+NOT PRICE
+/GC 1 D 5m
+4698 L: 4698 C: 4698 R: 0 RH_hpmr_ETFs_Premium (no, yes) N/A N/A N/A N/A N/A N/A
+MOMO
+PSC: 4,727.2.-0.62%
+4720
+4718
+4pm
+三
+4716
+4714
+4712
+4710.7
+4710
+4708
+4706
+4704
+4702.2
+TopTier_Secret_Squiggle (80, 20, HIGH GEAR, BOTH, 51, 49, yes, no) 51 49
+2.5
+100%
+50%
+8:40
+8:45 8:50
+8:55
+9:00
+9:05
+9:10
+9:15
+9:20
+9:25
+9:30
+9:35
+9:40
+9:45
+9:50
+9:55
+10:00 10:05 10:10 10:15 10:20
+
+[21.65s frame 04-0021.65s.jpg]
+ABOVEIT
+/GC 1 D 5m D: 4/27/26 10:00 AM O: 4711.2 H: 4711.3 L: 4706.8 C: 4709.1 R: 4.5 Y: 4704.8 RH_hpmr_ETFs_Premium (no, yes) N/A N/A N/A N/A N/A
+MOMO
+TREND
+PSC: 4.727.2,
+-0.62%
+4720
+4718
+BULLISH SETUPS
+4716
+(ABOVE 4 PM CLOSE)
+4714
+4712
+4710.7
+4 PM CLOSE
+4708
+BEARISH SETUPS
+4706
+(BELOW4 PM CLOSE)
+4704.8
+4704
+4702.2
+TopTier_Secret_Squiggle (80, 20, HIGH GEAR, BOTH, 51, 49, yes, no) 51 49
+2.5
+100%
+50%
+8:40
+8:45
+8:50
+8:55
+00:6
+9:05
+9:10
+9:15
+9:20
+9:25
+9:30
+9:35
+9:40
+9:45
+9:50
+9:55
+1010:000:05
+10:10 10:15 10:20
+Q% Drawing set Default
+
+[27.07s frame 05-0027.07s.jpg]
+NEXT
+
+[32.48s frame 06-0032.48s.jpg]
+WAIT FOR PRICE
+/GC 1 D 5m D: 4/27/26 2:3
+MOMO
+TREND
+PSC: 4,727
+Name:
+Fibonacci Retracements1
+4720
+100.0%
+Left extension:
+On
+Right extension:
+On
+Show coefficients:
+On the left
+4718
+Show price:
+On the left
+4716
+Begin point:
+4714
+Value:
+4717.9
+Date:
+04/27/2026
+09:36:13
+50.0% ($4710.6)
+End point:
+4712
+4710.7
+Value:
+4703.3
+Date:
+04/27/2026
+09:37:59
+4710
+Fibonacci curve properties:
+4708
+Visible
+Coefficient
+Color
+Style
+Width
+12.5% ($4705.1)
+0.125
+0
+4706
+0.0% ($4703.3)
+0.382
+0.5
+3
+4704
+V
+0.618
+0.786
+4702.2
+TopTier_Secret_Squiggle (81
+0.886
+100%
+1.618
+1.272
+50%
+2.618
+n%
+8:40
+8:45
+8:50
+8:55
+5
+10:20
+Reset to factory default
+Save as default
+OK
+Cancel
+Drawing set: Default
+
+[37.89s frame 07-0037.89s.jpg]
+OF
+/GC 1 D 5m D: 4/27/26 2:3
+MOMO
+TREND
+PSC: 4,727
+Name:
+Fibonacci Retracements1
+4720
+100.0%
+Left extension:
+On
+Right extension:
+On
+Show coefficients:
+On the left
+4718
+Show price:
+On the left
+4716
+Begin point:
+4714
+Value:
+4717.9
+Date:
+04/27/2026
+09:36:13
+50.0% ($4710.6)
+End point:
+4712
+4710.7
+Value:
+4703.3
+Date:
+04/27/2026
+09:37:59
+4710
+Fibonacci curve properties:
+4708
+Visible
+Coefficient
+Color
+Style
+Width
+12.5% ($4705.1)
+0.125
+0
+4706
+0.382
+0.0% ($4703.3)
+V
+0.5
+3
+4704
+0.618
+0.786
+4702.2
+TopTier_Secret_Squiggle (81
+0.886
+100%
+1.272
+1.618
+50%
+2.618
+n%
+8:40
+8:45
+8:50
+8:55
+10:20
+Reset to factory default
+Save as default
+OK
+Cancel
+Drawing set: Default
+
+[43.31s frame 08-0043.31s.jpg]
+YOU CAN WAIT
+/GC 1 D 5m D: 4/27/26 2:3
+MOMO
+TREND
+PSC: 4,727
+Name:
+Fibonacci Retracements1
+4720
+100.0%
+Left extension:
+On
+Right extension:
+On
+Show coefficients:
+On the left
+4718
+Show price:
+On the left
+4716
+Begin point:
+4714
+Value:
+4717.9
+Date:
+04/27/2026
+09:36:13
+50.0% ($4710.6)
+End point:
+4712
+4710.7
+Value:
+4703.3
+Date:
+04/27/2026
+09:37:59
+4710
+Fibonacci curve properties:
+4708
+Visible
+Coefficient
+Color
+Style
+Width
+12.5% ($4705.1)
+0.125
+0
+3
+4706
+0.0% ($4703.3)
+V
+0.382
+0.5
+3
+4704
+V
+0.618
+0.786
+4702.2
+TopTier_Secret_Squiggle (8
+0.886
+100%
+1.618
+1.272
+50%
+8:40
+8:45
+8:50
+8:55
+2.618
+10:20
+no
+Reset to factory default
+Save as default
+OK
+Cancel
+Drawing set: Default
+
+[48.72s frame 09-0048.72s.jpg]
+THATMATCH
+/GC 1 D 5m D: 4/27/26 2:35 PM O: 4698 H: 4698.9 L: 4697.2 C: 4697.9 R: 1.7 RH_hpmr_ETFs_Premium (no, yes) N/A N/A N/A N/A N/A N/A
+MOMO
+TREND
+PSC: 4,727.2,-0.62%
+4720
+100.0%
+4718
+4716
+4714
+61.8% ($4712.4)
+4712
+50.0% ($4710.6)
+4710.7
+38.2% ($4708.9)
+4710
+4708
+4706
+0.0% ($4703.3)
+4704
+4702.2
+TopTier_Secret_Squlggle (80, 20, HIGH GEAR, BOTH, 51, 49, yes, no) 5149
+2.5
+100%
+50%
+8:40
+8:45
+8:50
+8:55
+9:00
+9:05
+9:10
+9:15
+9:20
+9:25
+9:30
+9:35
+9:40
+9:45
+9:50
+9:55
+10:00
+10:05
+10:10 10:15 10:20
+no
+Q%Drawing set:Default
+
+[54.14s frame 10-0054.14s.jpg]
+AND WE'RE
+/GC 1 D 5m D: 4/27/26 2:35 PM O: 4698 H: 4698.9 L: 4697.2 C: 4697.9 R: 1.7 RH_hpmr_ETFs_Premium (no, yes) N/A N/A N/A N/A N/A N/A
+MOMO
+TREND
+PSC: 4,727.2, -0.62%
+4720
+100.0%
+4718
+4716
+4714
+61.8% ($4712.4)
+4712
+50.0% ($4710.6)
+4710.7
+38.2% ($4708.9)
+4708
+4706
+0.0% ($4703.3)
+4704
+4702.2
+TopTier_Secret_Squlggle (80, 20, HIGH GEAR, BOTH, 51, 49, yes, no) 51 49
+2.5
+100%
+50%
+8:40
+8:45
+8:50
+8:55
+9:00
+9:05
+9:10
+9:15
+9:20
+9:25
+9:30
+9:35
+9:40
+9:45
+9:50
+9:55
+10:00
+10:05
+10:10 10:15 10:20
+no
+Q%Drawing set:Default
+
+[59.55s frame 11-0059.55s.jpg]
+SESSION CLOSE
+/GC 1 D 5m D: 4/27/26 2:35 PM O: 4698 H: 4698.9 L: 4697.2 C: 4697.9 R: 1.7 RH_hpmr_ETFs_Premium (no, yes) N/A N/A N/A N/A N/A N/A
+MOMO
+TREND
+PSC: 4,727.2,-0.62%
+4720
+100.0%
+4718
+4716
+4714
+61.8% ($4712.4)
+4712
+50.0% ($4710.6)
+4710.7
+38.2% ($4708.9)
+4710
+4708
+4706
+0.0% ($4703.3)
+4704
+4702.2
+TopTier_Secret_Squiggle (80, 20, HIGH GEAR, BOTH, 51, 49, yes, no) 51 49
+2.5
+100%
+50%
+8:40
+8:45
+8:50
+8:55
+9:00
+9:05
+9:10
+9:15
+9:20
+9:25
+9:30
+9:35
+9:40
+9:45
+9:50
+9:55
+10:00
+10:05
+10:10 10:15 10:20
+no
+Q%Drawingset:Default
+
+[64.96s frame 12-0064.96s.jpg]
+RANGE BOUNDARY
+/GC 1 D 5m D: 4/27/26 2:35 PM O:4698 H: 4698.9 L:4697.2C:4697.7 R:1.7
+(no, yes) N/A N/A N/A N/A N/A N/A
+MOMO
+PSC:4,727.2.-0.62%
+4720
+100.0%
+4718
+4716
+4714
+61.8% ($4712.4)
+4712
+50.0% ($4710.6)
+4710.7
+38.2% ($4708.9)
+4708
+4706
+0.0% ($4703.3)
+4702.2
+2.5
+100%
+50%
+8:40
+8:45
+8:50
+8:55
+9:00
+9:05
+9:10
+9:15
+9:20
+9:25
+9:30
+9:35
+9:40
+9:45
+9:50
+9:55
+10:00
+10:05 10:10 10:15 10:20
+no
+%Drawing set: Default
+
+[70.38s frame 13-0070.38s.jpg]
+NOW PREDEFINING
+/GC 1 D 5m D: 4/27/26 2:35 PM O: 4698 H: 4698.9 L: 4697.2 C: 4698.1 R: 1.7 RH_hpmr_ETFs_Premium (no, yes) N/A N/A N/A N/A N/A N/A.
+MOMO
+TREND
+PSC: 4,727.2,-0.62%
+STOP/RISK
+(ABOVE INVALIDATION)
+4715
+61.8% ($4712.4)
+4713.3
+50.0% ($4710.6)
+4710.7
+38.2% ($4708.9)
+4708.8
+ENTRY
+0.0% ($4703.3)
+(PREDEFINED)
+4705
+4702.2
+4700
+4698.1
+4695
+4692
+TARGET
+4690
+(PREDEFINED)
+4686.6
+TopTier_Secret_Squiggle (80, 20, HIGH GEAR, BOTH, 51, 49, yes, no) 51 49
+2.5
+100%
+50%
+9:20
+9:25
+9:30
+9:35
+9:40
+9:45
+9:50
+9:55
+10:00
+10:05
+10:10 10:15
+10:20
+10:25
+10:30
+10:35
+10:40
+10:45 10:50 10:55 11:00
+ %Drawing set: Default
+
+[75.79s frame 14-0075.79s.jpg]
+CLEARING RANGE
+/GC 1 D 5m D: 4/27/26 2:35 PM O: 4698 H: 4698.9 L: 4697.2 C: 4698.1 R: 1.7 RH_hpmr_ETFs_Premium (no, yes) N/A N/A N/A N/A N/A N/A
+MOMO
+TREND
+PSC: 4,727.2, -0.62%
+STOP/RISK
+(ABOVE INVALIDATION)
+4715
+61.8% ($4712.4)
+4713.3
+50.0% ($4710.6)
+4710.7
+38.2% ($4708.9)
+4708.8
+ENTRY
+0.0% ($4703.3)
+(PREDEFINED)
+4705
+4702.2
+4700
+4698.1
+4695
+4692
+TARGET
+4690
+(PREDEFINED)
+4686.6
+TopTier_Secret_Squiggle (80, 20, HIGH GEAR, BOTH, 51, 49, yes, no) 51 49
+2.5
+100%
+50%
+9:20
+9:25
+9:30
+9:35
+9:40
+9:45
+9:50
+9:55
+10:00
+10:05
+10:10 10:15
+10:20
+10:25
+10:30
+10:35
+10:40
+10:45 10:50 10:55 11:00
+ %Drawing set: Default
+
+[81.20s frame 15-0081.20s.jpg]
+YOUR ENTRIES
+/GC 1 D 5m D: 4/27/26 2:35 PM O: 4698 H: 4698.9 L: 4697.2 C: 4698.1 R: 1.7 RH_hpmr_ETFs_Premium (no, yes) N/A N/A N/A N/A N/A N/A
+MOMO
+TREND
+PSC: 4,727.2, -0.62%
+STOP/RISK
+(ABOVEINVALIDATION)
+4715
+61.8% ($4712.4)
+4713.3
+50.0% ($4710.6)
+38.2% ($4708.9)
+4710.7
+4708.8
+ENTRY
+0.0% ($4703.3)
+(PREDEFINED)
+4705
+4702.2
+4700
+4698.1
+4695
+4692
+TARGET
+4690
+(PREDEFINED)
+4686.6
+TopTier_Secret_Squiggle (80, 20, HIGH GEAR, BOTH, 51, 49, yes, no) 51 49
+2.5
+100%
+50%
+9:20
+9:25
+9:30
+9:35
+9:40
+9:45
+9:50
+9:55
+10:00
+10:05
+10:10 10:15
+10:20
+10:25
+10:30
+10:35
+10:40
+10:45 10:50 10:55 11:00
+ %Drawing set: Default
+
+[86.62s frame 16-0086.62s.jpg]
+BREAKDOWNS
+GOOD
+SIMPLER

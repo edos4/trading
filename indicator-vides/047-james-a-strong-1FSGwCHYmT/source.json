@@ -1,0 +1,24 @@
+{
+  "index": 47,
+  "creator": "James A. Strong",
+  "url": "https://www.facebook.com/share/v/1FSGwCHYmT/",
+  "group": "8:40 AM (4)",
+  "directory": "047-james-a-strong-1FSGwCHYmT",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T12:56:46.350303+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 21004280,
+    "sha256": "07c244dfff23d8d836e2741ff6cf0e9df62f9c045d663e4ddcd590a235010947",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T12:57:05.274367+00:00"
+  },
+  "title": "23K views · 494 reactions | Every one of these I learned the hard way, so you don’t have to. 👉 Comment the word MENTORSHIP, if you want help with your trading, and I’ll personally reach out with the details. #daytrading #forextrading #futurestrading #thisorthat #fyp | James A. Strong",
+  "video_id": "1142203178146338",
+  "duration": 106.068,
+  "resolved_url": "https://m.facebook.com/watch/?v=1142203178146338&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.244524+00:00",
+  "review_method": "manual synthesis of the complete machine transcript and saved page description"
+}

@@ -1,0 +1,24 @@
+{
+  "index": 270,
+  "creator": "Nemo Fx Pro",
+  "url": "https://www.facebook.com/share/r/18iVz74TvP/",
+  "group": "9:08 AM (19)",
+  "directory": "270-nemo-fx-pro-18iVz74TvP",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:14:14.109553+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 325737,
+    "sha256": "a7659d0edcf2715bf7796b415dfc932379b179bce61b3243201c2d07f408cdef",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:14:18.462263+00:00"
+  },
+  "title": "4 comments | https://t.me/+YJMCXDj1H91iZWY8 ​Identify high-probability bullish orderblock retests by identifying strong demand zones across different market structures. #NemoFXPro #OrderBlock #TradingAcademy | Nemo Fx Pro",
+  "video_id": "1610702300764645",
+  "duration": 5.038,
+  "resolved_url": "https://m.facebook.com/watch/?v=1610702300764645&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.308575+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

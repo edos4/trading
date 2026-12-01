@@ -1,0 +1,825 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "emarket_crafted",
+          "confidence": 0.9086
+        }
+      ]
+    },
+    {
+      "seconds": 0.85,
+      "frame": "01-0000.85s.jpg",
+      "lines": [
+        {
+          "text": "STRUCTURE AND H&S",
+          "confidence": 0.9547
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9674
+        },
+        {
+          "text": "Trendline retest",
+          "confidence": 0.9459
+        },
+        {
+          "text": "and creation of",
+          "confidence": 0.966
+        },
+        {
+          "text": "High",
+          "confidence": 0.9691
+        },
+        {
+          "text": "HH",
+          "confidence": 0.962
+        },
+        {
+          "text": "new lower high",
+          "confidence": 0.9502
+        },
+        {
+          "text": "'",
+          "confidence": 0.6318
+        },
+        {
+          "text": "RS",
+          "confidence": 0.965
+        },
+        {
+          "text": "LS",
+          "confidence": 0.8738
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9562
+        },
+        {
+          "text": "official trader",
+          "confidence": 0.966
+        },
+        {
+          "text": "yt",
+          "confidence": 0.553
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9627
+        },
+        {
+          "text": "Massive bearish",
+          "confidence": 0.9678
+        },
+        {
+          "text": "unt",
+          "confidence": 0.5556
+        },
+        {
+          "text": "candle that",
+          "confidence": 0.9635
+        },
+        {
+          "text": "war Breakout",
+          "confidence": 0.7623
+        },
+        {
+          "text": "Low",
+          "confidence": 0.9601
+        },
+        {
+          "text": "broke the trendline",
+          "confidence": 0.9673
+        },
+        {
+          "text": "Neckline",
+          "confidence": 0.9623
+        },
+        {
+          "text": "|",
+          "confidence": 0.9426
+        },
+        {
+          "text": "Reversal",
+          "confidence": 0.9636
+        },
+        {
+          "text": "“Head and",
+          "confidence": 0.7938
+        },
+        {
+          "text": "|",
+          "confidence": 0.8825
+        },
+        {
+          "text": "Shoulders",
+          "confidence": 0.9647
+        },
+        {
+          "text": "emarket_crafted",
+          "confidence": 0.9219
+        }
+      ]
+    },
+    {
+      "seconds": 1.69,
+      "frame": "02-0001.69s.jpg",
+      "lines": [
+        {
+          "text": "A Page That Helps You become An",
+          "confidence": 0.8908
+        },
+        {
+          "text": "“EXPERT Analyst",
+          "confidence": 0.8735
+        },
+        {
+          "text": "STRUCTURE AND H&S",
+          "confidence": 0.9442
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9664
+        },
+        {
+          "text": "Trendline retest",
+          "confidence": 0.9419
+        },
+        {
+          "text": "and creation of",
+          "confidence": 0.9664
+        },
+        {
+          "text": "High",
+          "confidence": 0.9691
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9644
+        },
+        {
+          "text": "new lower high",
+          "confidence": 0.9586
+        },
+        {
+          "text": "'",
+          "confidence": 0.5913
+        },
+        {
+          "text": "i",
+          "confidence": 0.5571
+        },
+        {
+          "text": "aft",
+          "confidence": 0.5876
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9616
+        },
+        {
+          "text": "RS",
+          "confidence": 0.9655
+        },
+        {
+          "text": "official trader",
+          "confidence": 0.963
+        },
+        {
+          "text": "Mu",
+          "confidence": 0.652
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9617
+        },
+        {
+          "text": "Massive bearish New low",
+          "confidence": 0.9336
+        },
+        {
+          "text": "|",
+          "confidence": 0.8865
+        },
+        {
+          "text": "candle that",
+          "confidence": 0.9643
+        },
+        {
+          "text": "Breakout",
+          "confidence": 0.9654
+        },
+        {
+          "text": "Low",
+          "confidence": 0.9652
+        },
+        {
+          "text": "broke the trendline",
+          "confidence": 0.9634
+        },
+        {
+          "text": "Neckline",
+          "confidence": 0.9654
+        },
+        {
+          "text": "Reversal",
+          "confidence": 0.9651
+        },
+        {
+          "text": "|",
+          "confidence": 0.8872
+        },
+        {
+          "text": "Shoulders",
+          "confidence": 0.9625
+        },
+        {
+          "text": "Head and",
+          "confidence": 0.9645
+        },
+        {
+          "text": "|",
+          "confidence": 0.8921
+        },
+        {
+          "text": "emarket_crafted",
+          "confidence": 0.8997
+        }
+      ]
+    },
+    {
+      "seconds": 2.54,
+      "frame": "03-0002.54s.jpg",
+      "lines": [
+        {
+          "text": "A Page That Helps You Become An",
+          "confidence": 0.9531
+        },
+        {
+          "text": "“EXPERT Analyst”",
+          "confidence": 0.8908
+        },
+        {
+          "text": "STRUCTURE AND H&S",
+          "confidence": 0.936
+        },
+        {
+          "text": "hl",
+          "confidence": 0.6556
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9667
+        },
+        {
+          "text": "Trendline retest",
+          "confidence": 0.8791
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9644
+        },
+        {
+          "text": "and creation of",
+          "confidence": 0.9665
+        },
+        {
+          "text": "High",
+          "confidence": 0.9693
+        },
+        {
+          "text": "new high",
+          "confidence": 0.8599
+        },
+        {
+          "text": "ty a",
+          "confidence": 0.6852
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9628
+        },
+        {
+          "text": "RS",
+          "confidence": 0.9655
+        },
+        {
+          "text": "LS",
+          "confidence": 0.7214
+        },
+        {
+          "text": "il",
+          "confidence": 0.671
+        },
+        {
+          "text": "Massive bearish New low",
+          "confidence": 0.919
+        },
+        {
+          "text": "candle that",
+          "confidence": 0.9627
+        },
+        {
+          "text": "Breakout",
+          "confidence": 0.9673
+        },
+        {
+          "text": "Low",
+          "confidence": 0.9659
+        },
+        {
+          "text": "broke the trendline",
+          "confidence": 0.9654
+        },
+        {
+          "text": "Neckline",
+          "confidence": 0.9654
+        },
+        {
+          "text": "Reversal",
+          "confidence": 0.9651
+        },
+        {
+          "text": "|",
+          "confidence": 0.9079
+        },
+        {
+          "text": "“Head and",
+          "confidence": 0.8115
+        },
+        {
+          "text": "Shoulders",
+          "confidence": 0.9625
+        },
+        {
+          "text": "|",
+          "confidence": 0.8976
+        },
+        {
+          "text": "emarket_crafted",
+          "confidence": 0.9105
+        }
+      ]
+    },
+    {
+      "seconds": 3.38,
+      "frame": "04-0003.38s.jpg",
+      "lines": [
+        {
+          "text": "A Page That Helps You Become An",
+          "confidence": 0.9603
+        },
+        {
+          "text": "“EXPERT",
+          "confidence": 0.967
+        },
+        {
+          "text": "STRUCTURE AND H&S",
+          "confidence": 0.9303
+        },
+        {
+          "text": "hl",
+          "confidence": 0.5627
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9667
+        },
+        {
+          "text": "Trendline retest",
+          "confidence": 0.8841
+        },
+        {
+          "text": "HH",
+          "confidence": 0.963
+        },
+        {
+          "text": "and creation of",
+          "confidence": 0.9662
+        },
+        {
+          "text": "High",
+          "confidence": 0.969
+        },
+        {
+          "text": "new high",
+          "confidence": 0.8444
+        },
+        {
+          "text": "il",
+          "confidence": 0.5721
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9591
+        },
+        {
+          "text": "RS",
+          "confidence": 0.9655
+        },
+        {
+          "text": "LS",
+          "confidence": 0.7214
+        },
+        {
+          "text": "7",
+          "confidence": 0.6686
+        },
+        {
+          "text": "il",
+          "confidence": 0.6949
+        },
+        {
+          "text": "Massive bearish New low",
+          "confidence": 0.9296
+        },
+        {
+          "text": "broke the trendline",
+          "confidence": 0.9654
+        },
+        {
+          "text": "candle that",
+          "confidence": 0.9647
+        },
+        {
+          "text": "Breakout",
+          "confidence": 0.9669
+        },
+        {
+          "text": "Low",
+          "confidence": 0.9663
+        },
+        {
+          "text": "Neckline",
+          "confidence": 0.9656
+        },
+        {
+          "text": "Reversal",
+          "confidence": 0.9651
+        },
+        {
+          "text": "|",
+          "confidence": 0.898
+        },
+        {
+          "text": "“Head and",
+          "confidence": 0.8126
+        },
+        {
+          "text": "Shoulders",
+          "confidence": 0.9625
+        },
+        {
+          "text": "|",
+          "confidence": 0.8976
+        },
+        {
+          "text": "emarket_crafted",
+          "confidence": 0.9105
+        }
+      ]
+    },
+    {
+      "seconds": 4.23,
+      "frame": "05-0004.23s.jpg",
+      "lines": [
+        {
+          "text": "A Page That Helps You Become A\\n",
+          "confidence": 0.9352
+        },
+        {
+          "text": "“EXPERT Analyst",
+          "confidence": 0.8509
+        },
+        {
+          "text": "STRUCTURE AND H&S",
+          "confidence": 0.9391
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9667
+        },
+        {
+          "text": "Trendline retest",
+          "confidence": 0.945
+        },
+        {
+          "text": "and creation of",
+          "confidence": 0.9646
+        },
+        {
+          "text": "High",
+          "confidence": 0.9696
+        },
+        {
+          "text": "HH",
+          "confidence": 0.964
+        },
+        {
+          "text": "new lower high",
+          "confidence": 0.9612
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9591
+        },
+        {
+          "text": "RS",
+          "confidence": 0.9655
+        },
+        {
+          "text": "official trader",
+          "confidence": 0.9659
+        },
+        {
+          "text": "Mu",
+          "confidence": 0.5824
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9594
+        },
+        {
+          "text": "Massive bearish New low",
+          "confidence": 0.9323
+        },
+        {
+          "text": "|",
+          "confidence": 0.892
+        },
+        {
+          "text": "candle that",
+          "confidence": 0.9647
+        },
+        {
+          "text": "Breakout",
+          "confidence": 0.9669
+        },
+        {
+          "text": "Low",
+          "confidence": 0.9663
+        },
+        {
+          "text": "broke the trendline",
+          "confidence": 0.9654
+        },
+        {
+          "text": "Neckline",
+          "confidence": 0.9656
+        },
+        {
+          "text": "Reversal",
+          "confidence": 0.9651
+        },
+        {
+          "text": "|",
+          "confidence": 0.898
+        },
+        {
+          "text": "Shoulders",
+          "confidence": 0.9625
+        },
+        {
+          "text": "Head and",
+          "confidence": 0.9645
+        },
+        {
+          "text": "|",
+          "confidence": 0.8976
+        },
+        {
+          "text": "emarket_crafted",
+          "confidence": 0.8997
+        }
+      ]
+    },
+    {
+      "seconds": 5.07,
+      "frame": "06-0005.07s.jpg",
+      "lines": [
+        {
+          "text": "STRUCTURE AND H&S",
+          "confidence": 0.9425
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9674
+        },
+        {
+          "text": "il",
+          "confidence": 0.7734
+        },
+        {
+          "text": "Trendline retest",
+          "confidence": 0.9457
+        },
+        {
+          "text": "and creation of",
+          "confidence": 0.9675
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9622
+        },
+        {
+          "text": "new lower high",
+          "confidence": 0.9522
+        },
+        {
+          "text": "High",
+          "confidence": 0.9691
+        },
+        {
+          "text": "i",
+          "confidence": 0.764
+        },
+        {
+          "text": "i",
+          "confidence": 0.8317
+        },
+        {
+          "text": "|",
+          "confidence": 0.9536
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9611
+        },
+        {
+          "text": "official trader",
+          "confidence": 0.9606
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9619
+        },
+        {
+          "text": "Massive bearish New low",
+          "confidence": 0.922
+        },
+        {
+          "text": "|",
+          "confidence": 0.8799
+        },
+        {
+          "text": "candle that",
+          "confidence": 0.962
+        },
+        {
+          "text": "Breakout",
+          "confidence": 0.9673
+        },
+        {
+          "text": "Low",
+          "confidence": 0.9628
+        },
+        {
+          "text": "broke the trendline",
+          "confidence": 0.9668
+        },
+        {
+          "text": "Neckline",
+          "confidence": 0.9662
+        },
+        {
+          "text": "Reversal",
+          "confidence": 0.9592
+        },
+        {
+          "text": "|",
+          "confidence": 0.9362
+        },
+        {
+          "text": "|",
+          "confidence": 0.9374
+        },
+        {
+          "text": "“Head and",
+          "confidence": 0.8258
+        },
+        {
+          "text": "Shoulders",
+          "confidence": 0.9616
+        },
+        {
+          "text": "emarket_crafted",
+          "confidence": 0.9161
+        }
+      ]
+    },
+    {
+      "seconds": 5.92,
+      "frame": "07-0005.92s.jpg",
+      "lines": [
+        {
+          "text": "STRUCTURE AND H&S",
+          "confidence": 0.9355
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9663
+        },
+        {
+          "text": "Trendline retest",
+          "confidence": 0.9464
+        },
+        {
+          "text": "and creation of",
+          "confidence": 0.9673
+        },
+        {
+          "text": "High",
+          "confidence": 0.9691
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9616
+        },
+        {
+          "text": "new lower high",
+          "confidence": 0.9477
+        },
+        {
+          "text": "RS",
+          "confidence": 0.9649
+        },
+        {
+          "text": "LS",
+          "confidence": 0.9602
+        },
+        {
+          "text": "alt?",
+          "confidence": 0.585
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9611
+        },
+        {
+          "text": "i",
+          "confidence": 0.5869
+        },
+        {
+          "text": "official trader",
+          "confidence": 0.9669
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9619
+        },
+        {
+          "text": "Massive bearish",
+          "confidence": 0.9687
+        },
+        {
+          "text": "candle that",
+          "confidence": 0.9621
+        },
+        {
+          "text": "New Breakout",
+          "confidence": 0.9659
+        },
+        {
+          "text": "Low",
+          "confidence": 0.9608
+        },
+        {
+          "text": "broke the trendline",
+          "confidence": 0.9656
+        },
+        {
+          "text": "Neckline",
+          "confidence": 0.966
+        },
+        {
+          "text": "Reversal",
+          "confidence": 0.9664
+        },
+        {
+          "text": "|",
+          "confidence": 0.9402
+        },
+        {
+          "text": "|",
+          "confidence": 0.9387
+        },
+        {
+          "text": "“Head and",
+          "confidence": 0.8238
+        },
+        {
+          "text": "Shoulders",
+          "confidence": 0.9657
+        },
+        {
+          "text": "emarket_crafted",
+          "confidence": 0.9236
+        }
+      ]
+    }
+  ]
+}

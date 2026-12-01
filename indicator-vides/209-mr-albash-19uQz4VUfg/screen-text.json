@@ -1,0 +1,257 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Smart Money Concept",
+          "confidence": 0.9599
+        },
+        {
+          "text": "| Is",
+          "confidence": 0.5774
+        },
+        {
+          "text": "|",
+          "confidence": 0.8469
+        }
+      ]
+    },
+    {
+      "seconds": 4.19,
+      "frame": "01-0004.19s.jpg",
+      "lines": [
+        {
+          "text": "Smart Money Concept",
+          "confidence": 0.9594
+        },
+        {
+          "text": "h",
+          "confidence": 0.8726
+        },
+        {
+          "text": "|",
+          "confidence": 0.8766
+        },
+        {
+          "text": "|",
+          "confidence": 0.7337
+        }
+      ]
+    },
+    {
+      "seconds": 8.39,
+      "frame": "02-0008.39s.jpg",
+      "lines": [
+        {
+          "text": "Smart Money Concept",
+          "confidence": 0.9621
+        },
+        {
+          "text": "h",
+          "confidence": 0.8809
+        },
+        {
+          "text": "|",
+          "confidence": 0.8039
+        },
+        {
+          "text": "|",
+          "confidence": 0.5731
+        }
+      ]
+    },
+    {
+      "seconds": 12.58,
+      "frame": "03-0012.58s.jpg",
+      "lines": [
+        {
+          "text": "Smart Money Concept",
+          "confidence": 0.9619
+        },
+        {
+          "text": "0.618",
+          "confidence": 0.9439
+        },
+        {
+          "text": "|",
+          "confidence": 0.5607
+        },
+        {
+          "text": "|",
+          "confidence": 0.9041
+        },
+        {
+          "text": "iy",
+          "confidence": 0.5983
+        },
+        {
+          "text": "ZON!",
+          "confidence": 0.6393
+        }
+      ]
+    },
+    {
+      "seconds": 16.77,
+      "frame": "04-0016.77s.jpg",
+      "lines": [
+        {
+          "text": "Smart Money Concept",
+          "confidence": 0.9598
+        },
+        {
+          "text": "|",
+          "confidence": 0.8119
+        },
+        {
+          "text": "h",
+          "confidence": 0.8861
+        },
+        {
+          "text": "|",
+          "confidence": 0.5927
+        },
+        {
+          "text": "7",
+          "confidence": 0.7692
+        },
+        {
+          "text": "GOLDEN ZONE - - - -",
+          "confidence": 0.8488
+        }
+      ]
+    },
+    {
+      "seconds": 20.96,
+      "frame": "05-0020.96s.jpg",
+      "lines": [
+        {
+          "text": "Smart Money Concept",
+          "confidence": 0.961
+        },
+        {
+          "text": "h",
+          "confidence": 0.8629
+        },
+        {
+          "text": "7",
+          "confidence": 0.7575
+        },
+        {
+          "text": "GOLDEN ZON!",
+          "confidence": 0.7718
+        },
+        {
+          "text": "h",
+          "confidence": 0.8651
+        }
+      ]
+    },
+    {
+      "seconds": 25.16,
+      "frame": "06-0025.16s.jpg",
+      "lines": [
+        {
+          "text": "Smart Money Concept",
+          "confidence": 0.9587
+        },
+        {
+          "text": "My",
+          "confidence": 0.5843
+        },
+        {
+          "text": "CHOCH ;",
+          "confidence": 0.6556
+        },
+        {
+          "text": "GOLDEN",
+          "confidence": 0.9312
+        },
+        {
+          "text": "STOP - LOSS",
+          "confidence": 0.9441
+        },
+        {
+          "text": "|",
+          "confidence": 0.5842
+        },
+        {
+          "text": "Me",
+          "confidence": 0.7088
+        }
+      ]
+    },
+    {
+      "seconds": 29.35,
+      "frame": "07-0029.35s.jpg",
+      "lines": [
+        {
+          "text": "Smart Money Concept",
+          "confidence": 0.9584
+        },
+        {
+          "text": "—— 1.47.",
+          "confidence": 0.7602
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.7432
+        },
+        {
+          "text": "4.272",
+          "confidence": 0.9343
+        },
+        {
+          "text": "086",
+          "confidence": 0.9074
+        },
+        {
+          "text": "0.618",
+          "confidence": 0.9679
+        },
+        {
+          "text": "0.5",
+          "confidence": 0.9668
+        },
+        {
+          "text": "0.382",
+          "confidence": 0.9463
+        },
+        {
+          "text": "CHOCH",
+          "confidence": 0.9174
+        },
+        {
+          "text": "0.236",
+          "confidence": 0.9482
+        },
+        {
+          "text": "|",
+          "confidence": 0.8156
+        },
+        {
+          "text": "GOLDEN ZONE",
+          "confidence": 0.9677
+        },
+        {
+          "text": "0.618",
+          "confidence": 0.9366
+        },
+        {
+          "text": "STOP - LOSS",
+          "confidence": 0.9437
+        },
+        {
+          "text": "|",
+          "confidence": 0.8871
+        },
+        {
+          "text": "1",
+          "confidence": 0.9656
+        }
+      ]
+    }
+  ]
+}

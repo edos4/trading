@@ -1,0 +1,73 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T12:57:40.447578+00:00",
+  "language": "en",
+  "language_probability": 0.9983395338058472,
+  "duration": 45.2078125,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.96,
+      "text": "Three and a half thousand pips, one window, five days in a row.",
+      "avg_logprob": -0.167,
+      "no_speech_prob": 0.067
+    },
+    {
+      "start": 4.96,
+      "end": 11.28,
+      "text": "Every morning at 5.30 UK time, the volume injection hits gold and it picks a direction.",
+      "avg_logprob": -0.167,
+      "no_speech_prob": 0.067
+    },
+    {
+      "start": 11.28,
+      "end": 14.16,
+      "text": "Monday, 430 pips down.",
+      "avg_logprob": -0.167,
+      "no_speech_prob": 0.067
+    },
+    {
+      "start": 14.16,
+      "end": 18.4,
+      "text": "Tuesday, 1140 pips, biggest move of the week.",
+      "avg_logprob": -0.167,
+      "no_speech_prob": 0.067
+    },
+    {
+      "start": 18.4,
+      "end": 23.36,
+      "text": "Wednesday, 130 up first then 980 straight down.",
+      "avg_logprob": -0.167,
+      "no_speech_prob": 0.067
+    },
+    {
+      "start": 23.36,
+      "end": 26.16,
+      "text": "Thursday, 590 down.",
+      "avg_logprob": -0.167,
+      "no_speech_prob": 0.067
+    },
+    {
+      "start": 26.16,
+      "end": 32.96,
+      "text": "Friday 285 to close the week add it up and that's over three and a half thousand pips",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.037
+    },
+    {
+      "start": 32.96,
+      "end": 38.8,
+      "text": "from the same window every single day you don't guess the direction you wait for the injection",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.037
+    },
+    {
+      "start": 38.8,
+      "end": 45.04,
+      "text": "you let it show its hand and you follow the money want the indicator the link is in my bio",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.037
+    }
+  ]
+}

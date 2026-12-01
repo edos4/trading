@@ -1,0 +1,240 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+The Only TradingView
+Indicator You'll Ever Need
+WHAT IF
+
+[10.10s frame 01-0010.10s.jpg]
+The Only TradingView
+Indicator You’ll Ever Need
+|
+1
+
+[20.21s frame 02-0020.21s.jpg]
+The Only TradingView
+Indicator You'll Ever Need
+‘OPEN-SOURCE SCRIPT
+Updated Jun 9
+Source code
+x
+@ U.S. Dollar - 4h - INDEX 022,957.86 H23,058.16 C23,00
+
+[30.31s frame 03-0030.31s.jpg]
+The Only TradingView
+Indicator You'll Ever Need
+3 minutes
+5 minutes
+15 minutes
+30 minutes
+45 minutes
+1 hour
+
+[40.42s frame 04-0040.42s.jpg]
+The Only TradingView
+Indicator You'll Ever Need
+rics, and strategies
+fluence signal
+Cont
+ce
+Signals
+AlgoAipha
+
+[50.52s frame 05-0050.52s.jpg]
+The Only TradingView
+Indicator You'll Ever Need
+ONE POWERFUL TOOL
+
+[60.63s frame 06-0060.63s.jpg]
+The Only TradingView
+Indicator You'll Ever Need
+if
+|
+
+[70.73s frame 07-0070.73s.jpg]
+The Only TradingView
+Indicator You’ll Ever Need
+
+[80.83s frame 08-0080.83s.jpg]
+The Only TradingView
+Indicator You'll Ever Need
+
+[90.94s frame 09-0090.94s.jpg]
+The Only TradingView
+Indicator You'll Ever Need
+| AAPL] MSFT] GOOGL | NVDA
+15
+of
+iM
+—
+
+[101.04s frame 10-0101.04s.jpg]
+The Only TradingView
+Indicator You'll Ever Need
+STRUCTURED
+STRATEGIES
+strategy rete
+for purposes
+
+[111.15s frame 11-0111.15s.jpg]
+The Only TradingView
+Indicator You'll Ever Need
+ry
+Pe
+FILTER SIDEWA,
+ca
+purposes ony
+
+[121.25s frame 12-0121.25s.jpg]
+The Only TradingView
+Indicator You'll Ever Need
+—
+Inputs
+Style
+Visibility
+Multiplier
+3
+4
+
+[131.36s frame 13-0131.36s.jpg]
+The Only TradingView
+Indicator You'll Ever Need
+Volume Scale
+Volume TP
+Retracement Sensitivity
+
+[141.46s frame 14-0141.46s.jpg]
+The Only TradingView
+Indicator You'll Ever Need
+
+[151.56s frame 15-0151.56s.jpg]
+The Only TradingView
+Indicator You'll Ever Need
+Retracement Sensitivity
+0.5
+Max Level Age
+1000
+Sweep Type
+body
+LJ Allow Rejection
+
+[161.67s frame 16-0161.67s.jpg]
+The Only TradingView
+Indicator You'll Ever Need
+|
+4,
+| My)
+me:
+
+[171.77s frame 17-0171.77s.jpg]
+Indicator You'll Ever Need
+The Only TradingView
+
+[181.88s frame 18-0181.88s.jpg]
+The Only TradingView
+Indicator You'll Ever Need
+%
+=
+
+[191.98s frame 19-0191.98s.jpg]
+The Only TradingView
+Indicator You'll Ever Need
+<
+
+[202.09s frame 20-0202.09s.jpg]
+The Only TradingView
+Indicator You’ll Ever Need
+A
+
+[212.19s frame 21-0212.19s.jpg]
+The Only TradingView
+Indicator You'll Ever Need
+|
+5
+
+[222.29s frame 22-0222.29s.jpg]
+The Only TradingView
+Indicator You'll Ever Need
+i
+il
+
+[232.40s frame 23-0232.40s.jpg]
+The Only TradingView
+Indicator You'll Ever Need
+ol
+|
+t!
+a
+
+[242.50s frame 24-0242.50s.jpg]
+The Only TradingView
+Indicator You'll Ever Need
+hi
+
+[252.61s frame 25-0252.61s.jpg]
+The Only TradingView
+Indicator You'll Ever Need
+
+[262.71s frame 26-0262.71s.jpg]
+The Only TradingView
+Indicator You'll Ever Need
+|
+—
+
+[272.82s frame 27-0272.82s.jpg]
+The Only TradingView
+Indicator You'll Ever Need
+—
+=
+DXY | TSLA | SPY
+set EURUSD GBPUSD
+|
+Ea
+
+[282.92s frame 28-0282.92s.jpg]
+The Only TradingView
+Indicator You'll Ever Need
+1D
+
+[293.02s frame 29-0293.02s.jpg]
+The Only TradingView
+Indicator You'll Ever Need
+ji
+iL
+
+[303.13s frame 30-0303.13s.jpg]
+The Only TradingView
+Indicator You'll Ever Need
+|
+|
+
+[313.23s frame 31-0313.23s.jpg]
+The Only TradingView
+Indicator You’ll Ever Need
+purposes
+can guarentee
+
+[323.34s frame 32-0323.34s.jpg]
+The Only TradingView
+Indicator You’ll Ever Need
+Inputs
+Style
+Visibility
+ATR Length
+Multiplier
+
+[333.44s frame 33-0333.44s.jpg]
+The Only TradingView
+Indicator You'll Ever Need
+zo
+
+[343.55s frame 34-0343.55s.jpg]
+The Only TradingView
+Indicator You'll Ever Need
+
+[353.65s frame 35-0353.65s.jpg]
+The Only TradingView
+Indicator You'll Ever Need
+|
+1
+|

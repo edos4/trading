@@ -1,0 +1,521 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "| Hate Indicator.",
+          "confidence": 0.9389
+        },
+        {
+          "text": "Then | Found This One...",
+          "confidence": 0.9497
+        },
+        {
+          "text": "XAUUSD",
+          "confidence": 0.903
+        },
+        {
+          "text": "©",
+          "confidence": 0.8541
+        },
+        {
+          "text": "5m",
+          "confidence": 0.9567
+        },
+        {
+          "text": "Indi",
+          "confidence": 0.8775
+        },
+        {
+          "text": "Scalper Pro v4.1 [ZynAlgo]",
+          "confidence": 0.938
+        }
+      ]
+    },
+    {
+      "seconds": 1.76,
+      "frame": "01-0001.76s.jpg",
+      "lines": [
+        {
+          "text": "| Hate Indicator.",
+          "confidence": 0.9418
+        },
+        {
+          "text": "Then | Found This One... @@",
+          "confidence": 0.8838
+        },
+        {
+          "text": "XAUUSD",
+          "confidence": 0.8985
+        },
+        {
+          "text": "©",
+          "confidence": 0.5901
+        },
+        {
+          "text": "5m",
+          "confidence": 0.9564
+        },
+        {
+          "text": "4 Indi",
+          "confidence": 0.7001
+        },
+        {
+          "text": "Scalper Pro v4.1 [ZynAlgo] © ©)",
+          "confidence": 0.8865
+        }
+      ]
+    },
+    {
+      "seconds": 3.53,
+      "frame": "02-0003.53s.jpg",
+      "lines": [
+        {
+          "text": "| Hate Indicator",
+          "confidence": 0.8992
+        },
+        {
+          "text": "Then | Found This One...",
+          "confidence": 0.95
+        },
+        {
+          "text": "|",
+          "confidence": 0.9126
+        },
+        {
+          "text": "BL",
+          "confidence": 0.5915
+        },
+        {
+          "text": "|i",
+          "confidence": 0.6003
+        }
+      ]
+    },
+    {
+      "seconds": 5.29,
+      "frame": "03-0005.29s.jpg",
+      "lines": [
+        {
+          "text": "arke",
+          "confidence": 0.9224
+        },
+        {
+          "text": "AD",
+          "confidence": 0.9693
+        },
+        {
+          "text": "RSI",
+          "confidence": 0.9032
+        },
+        {
+          "text": "=",
+          "confidence": 0.94
+        },
+        {
+          "text": "i",
+          "confidence": 0.6016
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.7404
+        },
+        {
+          "text": "| Hate Indicator",
+          "confidence": 0.8908
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.933
+        },
+        {
+          "text": "Then | Found This One...",
+          "confidence": 0.9511
+        },
+        {
+          "text": "Expe",
+          "confidence": 0.9206
+        }
+      ]
+    },
+    {
+      "seconds": 7.06,
+      "frame": "04-0007.06s.jpg",
+      "lines": [
+        {
+          "text": "Scalper Pro v4",
+          "confidence": 0.9434
+        },
+        {
+          "text": "NAS100 15",
+          "confidence": 0.9297
+        },
+        {
+          "text": "READY",
+          "confidence": 0.9661
+        },
+        {
+          "text": "Market",
+          "confidence": 0.9518
+        },
+        {
+          "text": "BULL UP",
+          "confidence": 0.7574
+        },
+        {
+          "text": "ADX",
+          "confidence": 0.9208
+        },
+        {
+          "text": "46.2",
+          "confidence": 0.9415
+        },
+        {
+          "text": "STRONG",
+          "confidence": 0.9619
+        },
+        {
+          "text": "RSI",
+          "confidence": 0.7662
+        },
+        {
+          "text": "58.5",
+          "confidence": 0.8173
+        },
+        {
+          "text": "BULL",
+          "confidence": 0.9411
+        },
+        {
+          "text": "Volume",
+          "confidence": 0.9513
+        },
+        {
+          "text": "BUY",
+          "confidence": 0.9622
+        },
+        {
+          "text": "OK",
+          "confidence": 0.8646
+        },
+        {
+          "text": "20680.3",
+          "confidence": 0.8016
+        },
+        {
+          "text": "| Hate Indi",
+          "confidence": 0.8992
+        },
+        {
+          "text": "20525.4",
+          "confidence": 0.8682
+        },
+        {
+          "text": "20835.",
+          "confidence": 0.8871
+        },
+        {
+          "text": "Then | Found This One.",
+          "confidence": 0.9617
+        },
+        {
+          "text": "an",
+          "confidence": 0.5861
+        },
+        {
+          "text": "Expectancy",
+          "confidence": 0.9558
+        },
+        {
+          "text": "0.86R per trade",
+          "confidence": 0.9026
+        },
+        {
+          "text": "ll",
+          "confidence": 0.8624
+        }
+      ]
+    },
+    {
+      "seconds": 8.82,
+      "frame": "05-0008.82s.jpg",
+      "lines": [
+        {
+          "text": "Scalper Pro v4",
+          "confidence": 0.938
+        },
+        {
+          "text": "NAS100 15 SIDEWAY Range+Flat EMA",
+          "confidence": 0.8629
+        },
+        {
+          "text": "Market",
+          "confidence": 0.9687
+        },
+        {
+          "text": "SIDEWAY",
+          "confidence": 0.9163
+        },
+        {
+          "text": "HTF UP",
+          "confidence": 0.9086
+        },
+        {
+          "text": "AD)",
+          "confidence": 0.8039
+        },
+        {
+          "text": "33.8",
+          "confidence": 0.9424
+        },
+        {
+          "text": "STRONG",
+          "confidence": 0.9623
+        },
+        {
+          "text": "56.1",
+          "confidence": 0.9612
+        },
+        {
+          "text": "BULL",
+          "confidence": 0.9601
+        },
+        {
+          "text": "| Hate Indicator.",
+          "confidence": 0.9201
+        },
+        {
+          "text": "Then | Found This",
+          "confidence": 0.9524
+        },
+        {
+          "text": "0.86R",
+          "confidence": 0.7986
+        },
+        {
+          "text": "per trade",
+          "confidence": 0.965
+        },
+        {
+          "text": "T!",
+          "confidence": 0.6587
+        }
+      ]
+    },
+    {
+      "seconds": 10.59,
+      "frame": "06-0010.59s.jpg",
+      "lines": [
+        {
+          "text": "Scalper Pro v4",
+          "confidence": 0.9371
+        },
+        {
+          "text": "NAS100 15",
+          "confidence": 0.9175
+        },
+        {
+          "text": "READY",
+          "confidence": 0.9658
+        },
+        {
+          "text": "Market",
+          "confidence": 0.9595
+        },
+        {
+          "text": "BULL",
+          "confidence": 0.963
+        },
+        {
+          "text": "HIF UP",
+          "confidence": 0.7697
+        },
+        {
+          "text": "ADX",
+          "confidence": 0.9249
+        },
+        {
+          "text": "56.8",
+          "confidence": 0.9543
+        },
+        {
+          "text": "STRONG",
+          "confidence": 0.9625
+        },
+        {
+          "text": "RSI",
+          "confidence": 0.9496
+        },
+        {
+          "text": "OB",
+          "confidence": 0.8194
+        },
+        {
+          "text": "Volume",
+          "confidence": 0.8832
+        },
+        {
+          "text": "‘tion",
+          "confidence": 0.6228
+        },
+        {
+          "text": "BUY",
+          "confidence": 0.9617
+        },
+        {
+          "text": "OK",
+          "confidence": 0.9363
+        },
+        {
+          "text": "20680.3",
+          "confidence": 0.8109
+        },
+        {
+          "text": "| Hate Indic",
+          "confidence": 0.9112
+        },
+        {
+          "text": "ator.",
+          "confidence": 0.8642
+        },
+        {
+          "text": "20835.",
+          "confidence": 0.9143
+        },
+        {
+          "text": "Then | Found This One.",
+          "confidence": 0.9618
+        },
+        {
+          "text": "an",
+          "confidence": 0.7072
+        },
+        {
+          "text": "0.87R",
+          "confidence": 0.8805
+        },
+        {
+          "text": "Expectancy",
+          "confidence": 0.9636
+        },
+        {
+          "text": "per trade",
+          "confidence": 0.9554
+        },
+        {
+          "text": "as",
+          "confidence": 0.579
+        },
+        {
+          "text": "|!",
+          "confidence": 0.6343
+        },
+        {
+          "text": "i",
+          "confidence": 0.5599
+        },
+        {
+          "text": "it",
+          "confidence": 0.5726
+        },
+        {
+          "text": "|",
+          "confidence": 0.5775
+        }
+      ]
+    },
+    {
+      "seconds": 12.35,
+      "frame": "07-0012.35s.jpg",
+      "lines": [
+        {
+          "text": "Scalper Pro v4",
+          "confidence": 0.9345
+        },
+        {
+          "text": "NAS100 15 SIDEWAY Range+Flat EMA",
+          "confidence": 0.8348
+        },
+        {
+          "text": "ha",
+          "confidence": 0.7146
+        },
+        {
+          "text": "et",
+          "confidence": 0.8746
+        },
+        {
+          "text": "SIDEWAY",
+          "confidence": 0.865
+        },
+        {
+          "text": "HIF UP",
+          "confidence": 0.7552
+        },
+        {
+          "text": "ADX",
+          "confidence": 0.9259
+        },
+        {
+          "text": "19.5",
+          "confidence": 0.9617
+        },
+        {
+          "text": "WEAK",
+          "confidence": 0.9638
+        },
+        {
+          "text": "RSI",
+          "confidence": 0.8168
+        },
+        {
+          "text": "54.7",
+          "confidence": 0.8153
+        },
+        {
+          "text": "BULL",
+          "confidence": 0.9609
+        },
+        {
+          "text": "me",
+          "confidence": 0.9407
+        },
+        {
+          "text": "| Hate:",
+          "confidence": 0.8438
+        },
+        {
+          "text": "=",
+          "confidence": 0.8839
+        },
+        {
+          "text": "Indicator.",
+          "confidence": 0.9396
+        },
+        {
+          "text": "Then | Found This One...",
+          "confidence": 0.954
+        },
+        {
+          "text": "0.89R",
+          "confidence": 0.7996
+        },
+        {
+          "text": "Exp:",
+          "confidence": 0.7135
+        },
+        {
+          "text": "ectancy",
+          "confidence": 0.8308
+        },
+        {
+          "text": "per trade",
+          "confidence": 0.9695
+        }
+      ]
+    }
+  ]
+}

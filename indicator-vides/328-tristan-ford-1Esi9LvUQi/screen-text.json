@@ -1,0 +1,229 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "NEW TRADER VS PRO TRADER",
+          "confidence": 0.9649
+        },
+        {
+          "text": "|",
+          "confidence": 0.8805
+        },
+        {
+          "text": "|",
+          "confidence": 0.9099
+        },
+        {
+          "text": "N",
+          "confidence": 0.8905
+        },
+        {
+          "text": "|",
+          "confidence": 0.8585
+        },
+        {
+          "text": "|",
+          "confidence": 0.6516
+        },
+        {
+          "text": "CAN'T FIND GOOD ENTRIES?",
+          "confidence": 0.9518
+        },
+        {
+          "text": "WATCH THIS",
+          "confidence": 0.8951
+        }
+      ]
+    },
+    {
+      "seconds": 4.32,
+      "frame": "01-0004.32s.jpg",
+      "lines": [
+        {
+          "text": "NEW TRADER VS PRO TRADER",
+          "confidence": 0.9645
+        },
+        {
+          "text": "NEW TRADER",
+          "confidence": 0.9648
+        }
+      ]
+    },
+    {
+      "seconds": 8.63,
+      "frame": "02-0008.63s.jpg",
+      "lines": [
+        {
+          "text": "NEW TRADER VS PRO TRADER",
+          "confidence": 0.9647
+        },
+        {
+          "text": "NEW TRADER",
+          "confidence": 0.9665
+        },
+        {
+          "text": "(|",
+          "confidence": 0.7039
+        },
+        {
+          "text": "I",
+          "confidence": 0.6075
+        },
+        {
+          "text": "|",
+          "confidence": 0.86
+        },
+        {
+          "text": "|",
+          "confidence": 0.7313
+        },
+        {
+          "text": "||",
+          "confidence": 0.6596
+        }
+      ]
+    },
+    {
+      "seconds": 12.95,
+      "frame": "03-0012.95s.jpg",
+      "lines": [
+        {
+          "text": "NEW TRADER VS PRO TRADER",
+          "confidence": 0.963
+        },
+        {
+          "text": "PRO TRADER",
+          "confidence": 0.9628
+        }
+      ]
+    },
+    {
+      "seconds": 17.27,
+      "frame": "04-0017.27s.jpg",
+      "lines": [
+        {
+          "text": "NEW TRADER VS PRO TRADER",
+          "confidence": 0.964
+        },
+        {
+          "text": "PRO TRADER",
+          "confidence": 0.9634
+        }
+      ]
+    },
+    {
+      "seconds": 21.58,
+      "frame": "05-0021.58s.jpg",
+      "lines": [
+        {
+          "text": "NEW TRADER VS PRO TRADER",
+          "confidence": 0.9608
+        },
+        {
+          "text": "PRO TRADER",
+          "confidence": 0.9647
+        },
+        {
+          "text": "NEW FORMED",
+          "confidence": 0.9603
+        },
+        {
+          "text": "DOWNTREND",
+          "confidence": 0.9173
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6389
+        },
+        {
+          "text": "\\",
+          "confidence": 0.8455
+        },
+        {
+          "text": "\\",
+          "confidence": 0.623
+        }
+      ]
+    },
+    {
+      "seconds": 25.9,
+      "frame": "06-0025.90s.jpg",
+      "lines": [
+        {
+          "text": "NEW TRADER VS PRO TRADER",
+          "confidence": 0.9624
+        },
+        {
+          "text": "RO TRADER",
+          "confidence": 0.9344
+        },
+        {
+          "text": "I",
+          "confidence": 0.6195
+        },
+        {
+          "text": "|",
+          "confidence": 0.6761
+        },
+        {
+          "text": "| |",
+          "confidence": 0.7358
+        },
+        {
+          "text": "3",
+          "confidence": 0.9682
+        },
+        {
+          "text": "To Be Honest, This",
+          "confidence": 0.9595
+        },
+        {
+          "text": "Demand Zone Is The",
+          "confidence": 0.9553
+        },
+        {
+          "text": "Only One Providing",
+          "confidence": 0.9626
+        },
+        {
+          "text": "Us With Liquidity,",
+          "confidence": 0.9601
+        },
+        {
+          "text": "And Once The Price",
+          "confidence": 0.9609
+        },
+        {
+          "text": "Reaches This Level,",
+          "confidence": 0.9639
+        },
+        {
+          "text": "It Will Rise.",
+          "confidence": 0.9643
+        }
+      ]
+    },
+    {
+      "seconds": 30.22,
+      "frame": "07-0030.22s.jpg",
+      "lines": [
+        {
+          "text": "NEW TRADER VS PRO TRADER",
+          "confidence": 0.963
+        },
+        {
+          "text": "PRO TRADER",
+          "confidence": 0.965
+        },
+        {
+          "text": "|",
+          "confidence": 0.9579
+        }
+      ]
+    }
+  ]
+}

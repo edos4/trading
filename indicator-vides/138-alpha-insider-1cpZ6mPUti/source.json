@@ -1,0 +1,24 @@
+{
+  "index": 138,
+  "creator": "Alpha Insider",
+  "url": "https://www.facebook.com/share/r/1cpZ6mPUti/",
+  "group": "8:48 AM (13)",
+  "directory": "138-alpha-insider-1cpZ6mPUti",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:09:27.552282+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 30551704,
+    "sha256": "e1e8fca52192e72f1a376518fe4660d6a76337d4541cf6ded8add4ed8cedde42",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:09:38.208497+00:00"
+  },
+  "title": "79K views · 766 reactions | One paste into your AI and it builds the strategy for you. The AlphaInsider Strategy Creator skill works in Claude, GPT or Grok — it grills you with questions, builds the logic, backtests it, then automates the trades. No TradingView alerts, no repainting, no code. Connect a broker, hit Auto Trade, done. 🤖 Comment “VIDEO” and I’ll send you the full step-by-step walkthrough. #tradingbot #algotrading #aitrading | Alpha Insider",
+  "video_id": "1551448756303314",
+  "duration": 70.122,
+  "resolved_url": "https://m.facebook.com/watch/?v=1551448756303314&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.273830+00:00",
+  "review_method": "manual reading of the complete timestamped machine transcript and saved source material"
+}

@@ -1,0 +1,24 @@
+{
+  "index": 52,
+  "creator": "Peteonthebid",
+  "url": "https://www.facebook.com/share/r/1G3a8Pg4br/",
+  "group": "8:41 AM (10)",
+  "directory": "052-peteonthebid-1G3a8Pg4br",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T12:57:15.297634+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 4521497,
+    "sha256": "ac8aa5e262b71420e8666fb816658d545f9bc1cf91e1e5dc9e83fc5c5e677d6d",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T12:57:22.140570+00:00"
+  },
+  "title": "102K views · 1.2K reactions | The four main volume profile shapes and what each one says about who is in control of the market. D shape: balanced market, price rotates inside the range P shape: buyers in control, confirmed when price closes above the middle of the day’s range b shape: sellers in control, confirmed when price closes below the middle of the day’s range Thin profile: price moved too fast for volume to build, one side is in complete control | Peteonthebid",
+  "video_id": "1425855763078489",
+  "duration": 86.169,
+  "resolved_url": "https://m.facebook.com/watch/?v=1425855763078489&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.245943+00:00",
+  "review_method": "manual synthesis of the complete machine transcript, explanatory page caption, and timestamped recognized screen text"
+}

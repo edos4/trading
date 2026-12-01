@@ -1,0 +1,1123 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "BEARISH HARAMI + BOS +",
+          "confidence": 0.9444
+        },
+        {
+          "text": "RETEST",
+          "confidence": 0.9692
+        },
+        {
+          "text": "@",
+          "confidence": 0.9235
+        },
+        {
+          "text": "@TheeasywayTrading",
+          "confidence": 0.9267
+        },
+        {
+          "text": "4,550.00",
+          "confidence": 0.9648
+        },
+        {
+          "text": "4,540.00",
+          "confidence": 0.9556
+        },
+        {
+          "text": "4,530.00",
+          "confidence": 0.9648
+        },
+        {
+          "text": "4,520.00",
+          "confidence": 0.9622
+        },
+        {
+          "text": "4,510.00",
+          "confidence": 0.9597
+        },
+        {
+          "text": "4,500.00",
+          "confidence": 0.9643
+        },
+        {
+          "text": "4,490.00",
+          "confidence": 0.9619
+        },
+        {
+          "text": "4,480.00",
+          "confidence": 0.9584
+        },
+        {
+          "text": "08:00",
+          "confidence": 0.9612
+        },
+        {
+          "text": "09:30",
+          "confidence": 0.9538
+        },
+        {
+          "text": "11:00",
+          "confidence": 0.9519
+        },
+        {
+          "text": "12:30",
+          "confidence": 0.959
+        },
+        {
+          "text": "14:00",
+          "confidence": 0.954
+        },
+        {
+          "text": "SAVE THIS SETUP",
+          "confidence": 0.9629
+        },
+        {
+          "text": "not financial advice - simulated chart",
+          "confidence": 0.9475
+        }
+      ]
+    },
+    {
+      "seconds": 5.64,
+      "frame": "01-0005.64s.jpg",
+      "lines": [
+        {
+          "text": "BEARISH HARAMI + BOS +",
+          "confidence": 0.9421
+        },
+        {
+          "text": "RETEST",
+          "confidence": 0.9684
+        },
+        {
+          "text": "@",
+          "confidence": 0.9238
+        },
+        {
+          "text": "@TheeasywayTrading",
+          "confidence": 0.9277
+        },
+        {
+          "text": "O 4,498.00 H4,504.00 L 4,496.00",
+          "confidence": 0.9226
+        },
+        {
+          "text": "C 4,502.00",
+          "confidence": 0.934
+        },
+        {
+          "text": "4,550.00",
+          "confidence": 0.9632
+        },
+        {
+          "text": "4,540.00",
+          "confidence": 0.9656
+        },
+        {
+          "text": "4,530.00",
+          "confidence": 0.96
+        },
+        {
+          "text": "4,520.00",
+          "confidence": 0.9601
+        },
+        {
+          "text": "©",
+          "confidence": 0.7948
+        },
+        {
+          "text": "4,510.00",
+          "confidence": 0.9564
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9684
+        },
+        {
+          "text": "4,502.00",
+          "confidence": 0.9647
+        }
+      ]
+    },
+    {
+      "seconds": 11.28,
+      "frame": "02-0011.28s.jpg",
+      "lines": [
+        {
+          "text": "BEARISH HARAMI + BOS +",
+          "confidence": 0.9397
+        },
+        {
+          "text": "RETEST",
+          "confidence": 0.9688
+        },
+        {
+          "text": "@",
+          "confidence": 0.9271
+        },
+        {
+          "text": "@TheeasywayTrading",
+          "confidence": 0.9265
+        },
+        {
+          "text": "fe)",
+          "confidence": 0.5687
+        },
+        {
+          "text": "4,550.00",
+          "confidence": 0.9633
+        },
+        {
+          "text": "4,540.00",
+          "confidence": 0.9524
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9681
+        },
+        {
+          "text": "4,530.00",
+          "confidence": 0.9622
+        },
+        {
+          "text": "|",
+          "confidence": 0.9305
+        },
+        {
+          "text": "4,520.00",
+          "confidence": 0.9659
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9664
+        },
+        {
+          "text": "| |",
+          "confidence": 0.8304
+        },
+        {
+          "text": "4,510.00",
+          "confidence": 0.9556
+        },
+        {
+          "text": "|",
+          "confidence": 0.9156
+        },
+        {
+          "text": "4,500.00",
+          "confidence": 0.9656
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9575
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9335
+        },
+        {
+          "text": "4,490.00",
+          "confidence": 0.9593
+        },
+        {
+          "text": "DEMAND ZONE",
+          "confidence": 0.9654
+        },
+        {
+          "text": "4,480.00",
+          "confidence": 0.9528
+        },
+        {
+          "text": "08:00",
+          "confidence": 0.964
+        },
+        {
+          "text": "09:30",
+          "confidence": 0.955
+        },
+        {
+          "text": "11:00",
+          "confidence": 0.9587
+        },
+        {
+          "text": "12:30",
+          "confidence": 0.9587
+        },
+        {
+          "text": "14:00",
+          "confidence": 0.9595
+        },
+        {
+          "text": "SAVE THIS SETUP",
+          "confidence": 0.9624
+        },
+        {
+          "text": "not financial advice - simulated chart",
+          "confidence": 0.9541
+        }
+      ]
+    },
+    {
+      "seconds": 16.92,
+      "frame": "03-0016.92s.jpg",
+      "lines": [
+        {
+          "text": "BEARISH HARAMI + BOS +",
+          "confidence": 0.9348
+        },
+        {
+          "text": "RETEST",
+          "confidence": 0.967
+        },
+        {
+          "text": "@ 15m",
+          "confidence": 0.7664
+        },
+        {
+          "text": "@TheeasywayTrading",
+          "confidence": 0.922
+        },
+        {
+          "text": "O 4,521.00 H 4,535.00 C 4,534.00",
+          "confidence": 0.8848
+        },
+        {
+          "text": "4,550.00",
+          "confidence": 0.9633
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9684
+        },
+        {
+          "text": "4,540.00",
+          "confidence": 0.9562
+        },
+        {
+          "text": "SS SS BSS SO",
+          "confidence": 0.5993
+        },
+        {
+          "text": "RESISTANCE",
+          "confidence": 0.9653
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9676
+        },
+        {
+          "text": "4,530.00",
+          "confidence": 0.9561
+        },
+        {
+          "text": "4,520.00",
+          "confidence": 0.9577
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9679
+        },
+        {
+          "text": "A",
+          "confidence": 0.8066
+        },
+        {
+          "text": "©",
+          "confidence": 0.8029
+        },
+        {
+          "text": "4,510.00",
+          "confidence": 0.9663
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9686
+        },
+        {
+          "text": "HL",
+          "confidence": 0.8938
+        },
+        {
+          "text": "a",
+          "confidence": 0.5552
+        },
+        {
+          "text": "4,500.00",
+          "confidence": 0.963
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9297
+        },
+        {
+          "text": "|",
+          "confidence": 0.9286
+        },
+        {
+          "text": "4,490.00",
+          "confidence": 0.9632
+        },
+        {
+          "text": "DEMAND ZONE",
+          "confidence": 0.9651
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9661
+        },
+        {
+          "text": "4,480.00",
+          "confidence": 0.951
+        },
+        {
+          "text": "L",
+          "confidence": 0.9281
+        },
+        {
+          "text": "08:00",
+          "confidence": 0.9619
+        },
+        {
+          "text": "09:30",
+          "confidence": 0.96
+        },
+        {
+          "text": "11:00",
+          "confidence": 0.956
+        },
+        {
+          "text": "12:30",
+          "confidence": 0.9517
+        },
+        {
+          "text": "14:00",
+          "confidence": 0.9575
+        },
+        {
+          "text": "with a big green",
+          "confidence": 0.8609
+        },
+        {
+          "text": "SAVE THIS SETUP",
+          "confidence": 0.9643
+        },
+        {
+          "text": "not financial advice - simulated chart",
+          "confidence": 0.9523
+        }
+      ]
+    },
+    {
+      "seconds": 22.56,
+      "frame": "04-0022.56s.jpg",
+      "lines": [
+        {
+          "text": "BEARISH HARAMI + BOS +",
+          "confidence": 0.9404
+        },
+        {
+          "text": "RETEST",
+          "confidence": 0.9682
+        },
+        {
+          "text": "@ XAUUSD",
+          "confidence": 0.9221
+        },
+        {
+          "text": "@TheeasywayTrading",
+          "confidence": 0.9284
+        },
+        {
+          "text": "0 4,532.00 L 4,527.00 C 4,528.00",
+          "confidence": 0.917
+        },
+        {
+          "text": "4,550.00",
+          "confidence": 0.9643
+        },
+        {
+          "text": "if",
+          "confidence": 0.7272
+        },
+        {
+          "text": "=",
+          "confidence": 0.8628
+        },
+        {
+          "text": "REARISH",
+          "confidence": 0.9188
+        },
+        {
+          "text": "£",
+          "confidence": 0.5923
+        },
+        {
+          "text": "Al",
+          "confidence": 0.9492
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9676
+        },
+        {
+          "text": "4,540.00",
+          "confidence": 0.9536
+        },
+        {
+          "text": "RESISTANCE",
+          "confidence": 0.965
+        },
+        {
+          "text": "SS SS",
+          "confidence": 0.6844
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9683
+        },
+        {
+          "text": "4,530.00",
+          "confidence": 0.9648
+        },
+        {
+          "text": "4,520.00",
+          "confidence": 0.9584
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9684
+        },
+        {
+          "text": "A",
+          "confidence": 0.6883
+        },
+        {
+          "text": "4,510.00",
+          "confidence": 0.962
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9066
+        },
+        {
+          "text": "Bs",
+          "confidence": 0.584
+        },
+        {
+          "text": "4,500.00",
+          "confidence": 0.9622
+        },
+        {
+          "text": "|",
+          "confidence": 0.8483
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9331
+        },
+        {
+          "text": "4,490.00",
+          "confidence": 0.9572
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9151
+        },
+        {
+          "text": "DEMAND ZONE",
+          "confidence": 0.9632
+        },
+        {
+          "text": "4,480.00",
+          "confidence": 0.9564
+        },
+        {
+          "text": "08:00",
+          "confidence": 0.9643
+        },
+        {
+          "text": "09:30",
+          "confidence": 0.9635
+        },
+        {
+          "text": "11:00",
+          "confidence": 0.9559
+        },
+        {
+          "text": "12:30",
+          "confidence": 0.9617
+        },
+        {
+          "text": "14:00",
+          "confidence": 0.9606
+        },
+        {
+          "text": "SAVE THIS SETUP",
+          "confidence": 0.9659
+        },
+        {
+          "text": "not financial advice - simulated chart",
+          "confidence": 0.9533
+        }
+      ]
+    },
+    {
+      "seconds": 28.2,
+      "frame": "05-0028.20s.jpg",
+      "lines": [
+        {
+          "text": "BEARISH HARAMI + BOS +",
+          "confidence": 0.9412
+        },
+        {
+          "text": "RETEST",
+          "confidence": 0.9693
+        },
+        {
+          "text": "@",
+          "confidence": 0.927
+        },
+        {
+          "text": "@TheeasywayTrading",
+          "confidence": 0.9238
+        },
+        {
+          "text": "0 4,528.00 H 4,529.00 L 4,509.00 C 4,510.00",
+          "confidence": 0.9228
+        },
+        {
+          "text": "4,550.00",
+          "confidence": 0.9614
+        },
+        {
+          "text": "PEA",
+          "confidence": 0.831
+        },
+        {
+          "text": "DEF",
+          "confidence": 0.8752
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9685
+        },
+        {
+          "text": "4,540.00",
+          "confidence": 0.9534
+        },
+        {
+          "text": "RESISTANCE",
+          "confidence": 0.9662
+        },
+        {
+          "text": "SS SS",
+          "confidence": 0.5944
+        },
+        {
+          "text": "SS",
+          "confidence": 0.7855
+        },
+        {
+          "text": "SS SSS SS",
+          "confidence": 0.6635
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9676
+        },
+        {
+          "text": "4,530.00",
+          "confidence": 0.9552
+        },
+        {
+          "text": "4,520.00",
+          "confidence": 0.9616
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9671
+        },
+        {
+          "text": "LAST HIGHER LOW",
+          "confidence": 0.9565
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9688
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9045
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9598
+        },
+        {
+          "text": "4,500.00",
+          "confidence": 0.9634
+        },
+        {
+          "text": "HL",
+          "confidence": 0.937
+        },
+        {
+          "text": "4,490.00",
+          "confidence": 0.9583
+        },
+        {
+          "text": "DEMAND ZONE",
+          "confidence": 0.9663
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9689
+        },
+        {
+          "text": "4,480.00",
+          "confidence": 0.9502
+        },
+        {
+          "text": "08:00",
+          "confidence": 0.9638
+        },
+        {
+          "text": "09:30",
+          "confidence": 0.9601
+        },
+        {
+          "text": "11:00",
+          "confidence": 0.9546
+        },
+        {
+          "text": "12:30",
+          "confidence": 0.9601
+        },
+        {
+          "text": "14:00",
+          "confidence": 0.9561
+        },
+        {
+          "text": "SAVE THIS SETUP",
+          "confidence": 0.9641
+        },
+        {
+          "text": "not financial advice - simulated chart",
+          "confidence": 0.9527
+        }
+      ]
+    },
+    {
+      "seconds": 33.84,
+      "frame": "06-0033.84s.jpg",
+      "lines": [
+        {
+          "text": "BEARISH HARAMI + BOS +",
+          "confidence": 0.9459
+        },
+        {
+          "text": "RETEST",
+          "confidence": 0.968
+        },
+        {
+          "text": "@ XAUUSD",
+          "confidence": 0.9229
+        },
+        {
+          "text": "@TheeasywayTrading",
+          "confidence": 0.9238
+        },
+        {
+          "text": "0 4,519.00 H4,527.00 L 4,518.00 C 4,523.00",
+          "confidence": 0.898
+        },
+        {
+          "text": "4,550.00",
+          "confidence": 0.9603
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9676
+        },
+        {
+          "text": "4,540.00",
+          "confidence": 0.9529
+        },
+        {
+          "text": "RESISTANCE",
+          "confidence": 0.966
+        },
+        {
+          "text": "SS",
+          "confidence": 0.5934
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9673
+        },
+        {
+          "text": "4,523.00",
+          "confidence": 0.9609
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9675
+        },
+        {
+          "text": "Al,",
+          "confidence": 0.8436
+        },
+        {
+          "text": "4,520.00",
+          "confidence": 0.9672
+        },
+        {
+          "text": "|",
+          "confidence": 0.7464
+        },
+        {
+          "text": "4,510.00",
+          "confidence": 0.9604
+        },
+        {
+          "text": "HH | |",
+          "confidence": 0.9167
+        },
+        {
+          "text": "| HL",
+          "confidence": 0.8994
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9568
+        },
+        {
+          "text": "4,500.00",
+          "confidence": 0.9627
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9294
+        },
+        {
+          "text": "Ea",
+          "confidence": 0.6368
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9157
+        },
+        {
+          "text": "Target: 4,490.00 (0.82",
+          "confidence": 0.9683
+        },
+        {
+          "text": "%) 37.0",
+          "confidence": 0.7227
+        },
+        {
+          "text": "DEMAND ZONE",
+          "confidence": 0.9653
+        },
+        {
+          "text": "4,480.00",
+          "confidence": 0.9529
+        },
+        {
+          "text": "08:00",
+          "confidence": 0.9646
+        },
+        {
+          "text": "09:30",
+          "confidence": 0.9613
+        },
+        {
+          "text": "11:00",
+          "confidence": 0.9592
+        },
+        {
+          "text": "12:30",
+          "confidence": 0.9618
+        },
+        {
+          "text": "14:00",
+          "confidence": 0.9601
+        },
+        {
+          "text": "your",
+          "confidence": 0.9344
+        },
+        {
+          "text": "SAVE THIS SETUP",
+          "confidence": 0.9632
+        },
+        {
+          "text": "not financial advice - simulated chart",
+          "confidence": 0.9522
+        }
+      ]
+    },
+    {
+      "seconds": 39.48,
+      "frame": "07-0039.48s.jpg",
+      "lines": [
+        {
+          "text": "BEARISH HARAMI + BOS +",
+          "confidence": 0.9427
+        },
+        {
+          "text": "RETEST",
+          "confidence": 0.9678
+        },
+        {
+          "text": "@ 15m",
+          "confidence": 0.7668
+        },
+        {
+          "text": "@TheeasywayTrading",
+          "confidence": 0.9205
+        },
+        {
+          "text": "O 4,489.00 H 4,489.00 L 4,486.00 C 4,488.23",
+          "confidence": 0.9005
+        },
+        {
+          "text": "4,550.00",
+          "confidence": 0.9668
+        },
+        {
+          "text": "BEARI",
+          "confidence": 0.9236
+        },
+        {
+          "text": "of",
+          "confidence": 0.6629
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9669
+        },
+        {
+          "text": "4,540.00",
+          "confidence": 0.9555
+        },
+        {
+          "text": "RESISTANCE",
+          "confidence": 0.9656
+        },
+        {
+          "text": "RETEST",
+          "confidence": 0.9626
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9678
+        },
+        {
+          "text": "4,530.00",
+          "confidence": 0.9657
+        },
+        {
+          "text": "Ratio:",
+          "confidence": 0.9453
+        },
+        {
+          "text": "4,520.00",
+          "confidence": 0.9626
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9679
+        },
+        {
+          "text": "|",
+          "confidence": 0.9028
+        },
+        {
+          "text": "|",
+          "confidence": 0.7549
+        },
+        {
+          "text": "4,510.00",
+          "confidence": 0.9552
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9681
+        },
+        {
+          "text": "| HL",
+          "confidence": 0.9259
+        },
+        {
+          "text": "il",
+          "confidence": 0.8084
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9642
+        },
+        {
+          "text": "4,500.00",
+          "confidence": 0.9622
+        },
+        {
+          "text": "HL",
+          "confidence": 0.928
+        },
+        {
+          "text": "|",
+          "confidence": 0.7491
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9135
+        },
+        {
+          "text": "DEMAND ZONE",
+          "confidence": 0.9635
+        },
+        {
+          "text": "| Target: (0.82%)",
+          "confidence": 0.9603
+        },
+        {
+          "text": "4,480.00",
+          "confidence": 0.9572
+        },
+        {
+          "text": "08:00",
+          "confidence": 0.9639
+        },
+        {
+          "text": "09:30",
+          "confidence": 0.9577
+        },
+        {
+          "text": "11:00",
+          "confidence": 0.9578
+        },
+        {
+          "text": "12:30",
+          "confidence": 0.9643
+        },
+        {
+          "text": "14:00",
+          "confidence": 0.9598
+        },
+        {
+          "text": "SAVE THIS SETUP",
+          "confidence": 0.9647
+        },
+        {
+          "text": "not financial advice - simulated chart",
+          "confidence": 0.9516
+        }
+      ]
+    },
+    {
+      "seconds": 45.12,
+      "frame": "08-0045.12s.jpg",
+      "lines": [
+        {
+          "text": "BEARISH HARAMI + BOS +",
+          "confidence": 0.9393
+        },
+        {
+          "text": "RETEST",
+          "confidence": 0.9689
+        },
+        {
+          "text": "@ XAUUSD",
+          "confidence": 0.806
+        },
+        {
+          "text": "@TheeasywayTrading",
+          "confidence": 0.9183
+        },
+        {
+          "text": "O 4,489.00 H4,492.00 L 4,486.00 C 4,490.00",
+          "confidence": 0.8741
+        },
+        {
+          "text": "4,550.00",
+          "confidence": 0.9641
+        },
+        {
+          "text": "4,540.00",
+          "confidence": 0.9543
+        },
+        {
+          "text": "4,530.00",
+          "confidence": 0.9629
+        },
+        {
+          "text": "SAVE THIS SETUP",
+          "confidence": 0.9638
+        },
+        {
+          "text": "4,520.00",
+          "confidence": 0.961
+        },
+        {
+          "text": "Candlestick Setup 10/10",
+          "confidence": 0.9598
+        },
+        {
+          "text": "4,510.00",
+          "confidence": 0.9597
+        },
+        {
+          "text": "Bearish Harami",
+          "confidence": 0.9186
+        },
+        {
+          "text": "4,500.00",
+          "confidence": 0.9636
+        },
+        {
+          "text": "Follow @TheeasywayTrading",
+          "confidence": 0.8968
+        },
+        {
+          "text": "4,480.00",
+          "confidence": 0.9565
+        },
+        {
+          "text": "08:00",
+          "confidence": 0.962
+        },
+        {
+          "text": "09:30",
+          "confidence": 0.9603
+        },
+        {
+          "text": "11:00",
+          "confidence": 0.9557
+        },
+        {
+          "text": "12:30",
+          "confidence": 0.9592
+        },
+        {
+          "text": "14:00",
+          "confidence": 0.9573
+        },
+        {
+          "text": "SAVE THIS SETUP",
+          "confidence": 0.9664
+        },
+        {
+          "text": "not financial advice - simulated chart",
+          "confidence": 0.9508
+        }
+      ]
+    }
+  ]
+}

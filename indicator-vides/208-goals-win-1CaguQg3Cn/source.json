@@ -1,0 +1,24 @@
+{
+  "index": 208,
+  "creator": "Goals Win",
+  "url": "https://www.facebook.com/share/r/1CaguQg3Cn/",
+  "group": "9:04 AM (17)",
+  "directory": "208-goals-win-1CaguQg3Cn",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:11:32.665088+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 1328546,
+    "sha256": "73d581b72421e23fb0cc65feb4b0f9d73909e6d5e1ad407977481941dba8c5d1",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:11:45.018430+00:00"
+  },
+  "title": "457 reactions · 48 shares | Trading. #shorts #crypto #forex #trading #patterns | Goals Win",
+  "video_id": "1823429029100319",
+  "duration": 20.618,
+  "resolved_url": "https://m.facebook.com/watch/?v=1823429029100319&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.292170+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text, and saved caption; no useful spoken rule set"
+}

@@ -1,0 +1,24 @@
+{
+  "index": 401,
+  "creator": "Golden-Markets",
+  "url": "https://www.facebook.com/share/r/1CrSTjqDRs/",
+  "group": "9:16 AM (17)",
+  "directory": "401-golden-markets-1CrSTjqDRs",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 2,
+  "last_attempt_at": "2026-11-15T13:24:12.251791+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 3673670,
+    "sha256": "2166f172acc10d2fd88fa4f20aa4aa1a393e8941f7e7bd3464aa05ba4a0f7f52",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:24:16.183898+00:00"
+  },
+  "title": "5.4K views · 315 reactions | We’ve all been there. And these tiny moments matter more than we realise. You knew you shouldn’t be in the trade. Then you saw a little green. So you stayed. And when it works, you feel relieved. But what you actually taught yourself was that breaking your rules is okay if the trade saves you. Being consciously aware of the habit is step 1... #daytradingtips #nzdaytrader #nzdaytrading #learntotrade #tradingmindset | Golden-Markets",
+  "video_id": "1552677916632525",
+  "duration": 77.074,
+  "resolved_url": "https://m.facebook.com/watch/?v=1552677916632525&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.344447+00:00",
+  "review_method": "manual synthesis of the complete saved transcript and caption with inspection of original chart frames; OCR checked against the images where material"
+}

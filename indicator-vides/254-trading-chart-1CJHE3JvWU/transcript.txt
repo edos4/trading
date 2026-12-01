@@ -1,0 +1,8 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.08–0006.00] This strategy is the key for success every trader is missing first go to trading view and add two indicators
+[0006.00–0009.70] The first is UT bought alerts and the second is double EMA
+[0009.70–0015.80] Go to the settings of the UT bought alerts and change the ATR period to 21 and the key value to 1
+[0015.80–0019.32] And go to the double EMA settings and change the length to 21
+[0019.32–0022.48] Now you are gonna have buy and sell signals on your chart
+[0022.48–0027.52] Make sure when you enter you have a signal but also the price is either below or above the EMA
+[0027.52–0029.52] This makes sure for double confirmation

@@ -1,0 +1,119 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 2.0,
+      "frame": "01-0002.00s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 4.0,
+      "frame": "02-0004.00s.jpg",
+      "lines": [
+        {
+          "text": "f",
+          "confidence": 0.7707
+        }
+      ]
+    },
+    {
+      "seconds": 6.01,
+      "frame": "03-0006.01s.jpg",
+      "lines": [
+        {
+          "text": "BUY SIDE",
+          "confidence": 0.9537
+        },
+        {
+          "text": "i",
+          "confidence": 0.7733
+        },
+        {
+          "text": "!",
+          "confidence": 0.5973
+        }
+      ]
+    },
+    {
+      "seconds": 8.01,
+      "frame": "04-0008.01s.jpg",
+      "lines": [
+        {
+          "text": "i",
+          "confidence": 0.5802
+        }
+      ]
+    },
+    {
+      "seconds": 10.01,
+      "frame": "05-0010.01s.jpg",
+      "lines": [
+        {
+          "text": "BUY SIDE LIQUIDITY",
+          "confidence": 0.9549
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6303
+        },
+        {
+          "text": "i",
+          "confidence": 0.8376
+        },
+        {
+          "text": "!",
+          "confidence": 0.6704
+        }
+      ]
+    },
+    {
+      "seconds": 12.01,
+      "frame": "06-0012.01s.jpg",
+      "lines": [
+        {
+          "text": "BUY SIDE LIQUIDITY",
+          "confidence": 0.9549
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6648
+        },
+        {
+          "text": "i",
+          "confidence": 0.8147
+        }
+      ]
+    },
+    {
+      "seconds": 14.02,
+      "frame": "07-0014.02s.jpg",
+      "lines": [
+        {
+          "text": "SIDE LIQUIDITY",
+          "confidence": 0.9191
+        },
+        {
+          "text": "i",
+          "confidence": 0.5807
+        },
+        {
+          "text": "\\",
+          "confidence": 0.5811
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6648
+        },
+        {
+          "text": "|",
+          "confidence": 0.9589
+        }
+      ]
+    }
+  ]
+}

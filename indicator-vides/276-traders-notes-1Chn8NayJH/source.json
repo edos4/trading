@@ -1,0 +1,24 @@
+{
+  "index": 276,
+  "creator": "Traders Notes",
+  "url": "https://www.facebook.com/share/r/1Chn8NayJH/",
+  "group": "9:08 AM (19)",
+  "directory": "276-traders-notes-1Chn8NayJH",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:14:52.032823+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 2224248,
+    "sha256": "117db826bce02da4b8d637f9d8158c331da1be0d1dd7d03e9947db25ee5ea777",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:14:57.585383+00:00"
+  },
+  "title": "12K views · 28K reactions | Watch What Happens Next 👀 #trading #priceaction #tradingview #forex #marketstructure | Traders Notes",
+  "video_id": "920702687141573",
+  "duration": 27.21,
+  "resolved_url": "https://m.facebook.com/watch/?v=920702687141573&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.310232+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

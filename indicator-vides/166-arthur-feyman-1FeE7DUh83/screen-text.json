@@ -1,0 +1,325 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "h",
+          "confidence": 0.7167
+        },
+        {
+          "text": "A",
+          "confidence": 0.5882
+        },
+        {
+          "text": "\\",
+          "confidence": 0.757
+        }
+      ]
+    },
+    {
+      "seconds": 5.8,
+      "frame": "01-0005.80s.jpg",
+      "lines": [
+        {
+          "text": "I}",
+          "confidence": 0.5675
+        },
+        {
+          "text": "il",
+          "confidence": 0.6868
+        },
+        {
+          "text": "|",
+          "confidence": 0.667
+        },
+        {
+          "text": "a",
+          "confidence": 0.8124
+        },
+        {
+          "text": "I",
+          "confidence": 0.7508
+        },
+        {
+          "text": "|",
+          "confidence": 0.7197
+        },
+        {
+          "text": "1G",
+          "confidence": 0.5825
+        }
+      ]
+    },
+    {
+      "seconds": 11.6,
+      "frame": "02-0011.60s.jpg",
+      "lines": [
+        {
+          "text": "°",
+          "confidence": 0.6542
+        },
+        {
+          "text": "|",
+          "confidence": 0.9098
+        },
+        {
+          "text": "|",
+          "confidence": 0.8339
+        },
+        {
+          "text": "i",
+          "confidence": 0.7053
+        },
+        {
+          "text": "(la",
+          "confidence": 0.8061
+        }
+      ]
+    },
+    {
+      "seconds": 17.39,
+      "frame": "03-0017.39s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.963
+        },
+        {
+          "text": "| |",
+          "confidence": 0.9263
+        },
+        {
+          "text": "\\",
+          "confidence": 0.7509
+        },
+        {
+          "text": "|",
+          "confidence": 0.8973
+        }
+      ]
+    },
+    {
+      "seconds": 23.19,
+      "frame": "04-0023.19s.jpg",
+      "lines": [
+        {
+          "text": "li,",
+          "confidence": 0.6624
+        },
+        {
+          "text": "|",
+          "confidence": 0.5822
+        },
+        {
+          "text": "|",
+          "confidence": 0.8978
+        }
+      ]
+    },
+    {
+      "seconds": 28.99,
+      "frame": "05-0028.99s.jpg",
+      "lines": [
+        {
+          "text": "Wal",
+          "confidence": 0.607
+        },
+        {
+          "text": "li,",
+          "confidence": 0.6327
+        }
+      ]
+    },
+    {
+      "seconds": 34.79,
+      "frame": "06-0034.79s.jpg",
+      "lines": [
+        {
+          "text": "Ww GenWealth™ Gold",
+          "confidence": 0.8296
+        },
+        {
+          "text": "® You found the most profitable Gold tradi",
+          "confidence": 0.8451
+        },
+        {
+          "text": "—",
+          "confidence": 0.7925
+        },
+        {
+          "text": "Closed re",
+          "confidence": 0.74
+        },
+        {
+          "text": "you vary",
+          "confidence": 0.8196
+        },
+        {
+          "text": "at",
+          "confidence": 0.7739
+        },
+        {
+          "text": "W",
+          "confidence": 0.61
+        },
+        {
+          "text": "|",
+          "confidence": 0.7237
+        },
+        {
+          "text": "thal",
+          "confidence": 0.5731
+        },
+        {
+          "text": "XAUUSD4",
+          "confidence": 0.7152
+        },
+        {
+          "text": "a",
+          "confidence": 0.6472
+        },
+        {
+          "text": "XAUUSD4",
+          "confidence": 0.5871
+        },
+        {
+          "text": "1",
+          "confidence": 0.6759
+        },
+        {
+          "text": "‘ll",
+          "confidence": 0.6745
+        },
+        {
+          "text": "tha",
+          "confidence": 0.6057
+        },
+        {
+          "text": "XAUUSD4",
+          "confidence": 0.6396
+        },
+        {
+          "text": "1",
+          "confidence": 0.5746
+        },
+        {
+          "text": "|",
+          "confidence": 0.8254
+        },
+        {
+          "text": "Onl",
+          "confidence": 0.7371
+        },
+        {
+          "text": "ail",
+          "confidence": 0.5524
+        },
+        {
+          "text": "ou",
+          "confidence": 0.8732
+        },
+        {
+          "text": "|",
+          "confidence": 0.845
+        },
+        {
+          "text": "\\",
+          "confidence": 0.8154
+        },
+        {
+          "text": "i",
+          "confidence": 0.6373
+        },
+        {
+          "text": "TRA",
+          "confidence": 0.5575
+        },
+        {
+          "text": "aul",
+          "confidence": 0.6223
+        }
+      ]
+    },
+    {
+      "seconds": 40.58,
+      "frame": "07-0040.58s.jpg",
+      "lines": [
+        {
+          "text": "Most relevant v",
+          "confidence": 0.9394
+        },
+        {
+          "text": "Arthur Feyman - 20h - @ Author",
+          "confidence": 0.8079
+        },
+        {
+          "text": "4",
+          "confidence": 0.6333
+        },
+        {
+          "text": "Christians Free Gold",
+          "confidence": 0.9649
+        },
+        {
+          "text": "t.me",
+          "confidence": 0.9166
+        },
+        {
+          "text": "Telegram: Join Group",
+          "confidence": 0.9617
+        },
+        {
+          "text": "Reply",
+          "confidence": 0.9701
+        },
+        {
+          "text": "ob",
+          "confidence": 0.6965
+        },
+        {
+          "text": "| \\",
+          "confidence": 0.7123
+        },
+        {
+          "text": "x",
+          "confidence": 0.7449
+        },
+        {
+          "text": "(|",
+          "confidence": 0.613
+        },
+        {
+          "text": "WA",
+          "confidence": 0.551
+        },
+        {
+          "text": "\\)",
+          "confidence": 0.8083
+        },
+        {
+          "text": "hl",
+          "confidence": 0.6532
+        },
+        {
+          "text": "{5",
+          "confidence": 0.5691
+        },
+        {
+          "text": "pe",
+          "confidence": 0.6535
+        },
+        {
+          "text": "dd",
+          "confidence": 0.5595
+        },
+        {
+          "text": "ul",
+          "confidence": 0.8419
+        }
+      ]
+    }
+  ]
+}

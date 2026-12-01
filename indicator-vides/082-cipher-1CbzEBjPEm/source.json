@@ -1,0 +1,24 @@
+{
+  "index": 82,
+  "creator": "Cipher ィ ۦۦ",
+  "url": "https://www.facebook.com/share/v/1CbzEBjPEm/",
+  "group": "8:44 AM (14)",
+  "directory": "082-cipher-1CbzEBjPEm",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:02:01.917335+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 25113494,
+    "sha256": "9ba6f240910da2261d42543b61dc9419004670fd14c79eeae9ec16c0f4bcead8",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:02:11.911142+00:00"
+  },
+  "title": "71K views · 999 reactions | EMA CROSS STRATEGY #trading #emacross #strategy | Cipher ィ ۦۦ",
+  "video_id": "1589161789647399",
+  "duration": 681.783,
+  "resolved_url": "https://m.facebook.com/watch/?v=1589161789647399&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.256082+00:00",
+  "review_method": "manual reading of the complete machine transcript and timestamped recognized chart text"
+}

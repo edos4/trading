@@ -1,0 +1,10 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0005.32] Here is one rare but very effective trading strategy for beginners to intermediate.
+[0005.32–0007.64] This is a combination between two indicators.
+[0007.64–0010.18] The first is linear regression candles.
+[0010.18–0012.76] Make sure to change the signal smoothing to 7.
+[0012.76–0015.68] The second indicator is the UT bot alerts.
+[0015.68–0019.16] Change the key value to 2 and the ATR period to 1.
+[0019.16–0021.64] Now you have buy and sell signals on your chart.
+[0021.64–0025.60] When entering a short trade, make sure you are in a downtrend market.
+[0025.60–0027.56] your stop loss at a recent swing hop.

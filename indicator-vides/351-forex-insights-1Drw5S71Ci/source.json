@@ -1,0 +1,24 @@
+{
+  "index": 351,
+  "creator": "Forex Insights",
+  "url": "https://www.facebook.com/share/v/1Drw5S71Ci/",
+  "group": "9:13 AM (14)",
+  "directory": "351-forex-insights-1Drw5S71Ci",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:17:20.154801+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 489675,
+    "sha256": "3df7e681fb11d5ea5c549b823effee5de3b8b2fcc8c13eca6c42cdfdd4950820",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:17:24.997368+00:00"
+  },
+  "title": "293K views · 2.7K reactions | Educational & Value-Driven (Best for Saves & Shares) ​Mastering Inducement & Supply Zones 🧠📉 #DXY #DollarIndex #USDIndex #ForexTrading | Forex Insights",
+  "video_id": "4357429844570064",
+  "duration": 5.04,
+  "resolved_url": "https://m.facebook.com/watch/?v=4357429844570064&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.330926+00:00",
+  "review_method": "manual review of the complete saved transcript and caption, original sampled frames and legible chart labels; silent diagrams are read visually rather than inferred from music"
+}

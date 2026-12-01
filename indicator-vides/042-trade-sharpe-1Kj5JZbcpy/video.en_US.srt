@@ -1,0 +1,1319 @@
+1
+00:00:00,000 --> 00:00:02,721
+In this video, I'll reveal a
+powerful liquidity strategy
+
+2
+00:00:02,721 --> 00:00:06,641
+that's able to generate 500 per
+day in profits. The best part,
+
+3
+00:00:06,641 --> 00:00:09,281
+you don't need a large starting
+capital for this to work and
+
+4
+00:00:09,281 --> 00:00:12,561
+it's the exact strategy used by
+professional traders. Yet, I'm
+
+5
+00:00:12,561 --> 00:00:15,601
+breaking it down so simple that
+anyone, even total beginners
+
+6
+00:00:15,601 --> 00:00:18,081
+can follow. So, if you want to
+learn the strategy that
+
+7
+00:00:18,081 --> 00:00:21,281
+professional traders actually
+use, this is it. Now, let's
+
+8
+00:00:21,281 --> 00:00:24,561
+dive in. So, the strategy
+revolves around one key
+
+9
+00:00:24,561 --> 00:00:28,401
+concept, liquidity. But what
+exactly is liquidity? In simple
+
+10
+00:00:28,401 --> 00:00:31,421
+terms, they are a areas where
+pending orders are placed in
+
+11
+00:00:31,421 --> 00:00:34,221
+the market. Let's break this
+down with a practical example.
+
+12
+00:00:34,221 --> 00:00:36,941
+Imagine you're looking at a
+chart and decided to place a
+
+13
+00:00:36,941 --> 00:00:39,581
+buy order at a certain price
+level. What you actually doing
+
+14
+00:00:39,581 --> 00:00:42,861
+here is providing liquidity to
+the market at that price level.
+
+15
+00:00:42,861 --> 00:00:45,581
+You're basically telling the
+market hey I'm willing to buy
+
+16
+00:00:45,581 --> 00:00:48,621
+at this exact price. The same
+principle applies when you
+
+17
+00:00:48,621 --> 00:00:51,021
+place a sell order. You're
+basically telling the market
+
+18
+00:00:51,021 --> 00:00:54,541
+hey I'm willing to sell at this
+exact price. Which also creates
+
+19
+00:00:54,541 --> 00:00:57,661
+liquidity at that level. In
+most markets liquidity is
+
+20
+00:00:57,661 --> 00:01:00,601
+present at every price level.
+Because millions of traders are
+
+21
+00:01:00,601 --> 00:01:03,401
+constantly placing orders at
+different prices. These could
+
+22
+00:01:03,401 --> 00:01:07,481
+be retail traders, big banks or
+financial institutions. So at
+
+23
+00:01:07,481 --> 00:01:10,041
+any price point, there is
+always a market participant
+
+24
+00:01:10,041 --> 00:01:12,521
+willing to buy and there's
+always a market participant
+
+25
+00:01:12,521 --> 00:01:15,161
+willing to sell. That's the
+whole concept of liquidity and
+
+26
+00:01:15,161 --> 00:01:17,881
+it's what makes the markets
+move everyday. However, there
+
+27
+00:01:17,881 --> 00:01:20,601
+are certain price levels where
+there's more liquidity than
+
+28
+00:01:20,601 --> 00:01:23,641
+others. For example, let's say
+there is a support level on a
+
+29
+00:01:23,641 --> 00:01:26,841
+chart where prices bounced off
+twice. As price approaches that
+
+30
+00:01:26,841 --> 00:01:29,781
+level again, what do you think
+most will do when they see this
+
+31
+00:01:29,781 --> 00:01:32,821
+setup. They'll expect another
+bounce. So, they'll enter a
+
+32
+00:01:32,821 --> 00:01:35,461
+long position right at the
+support and place their stop
+
+33
+00:01:35,461 --> 00:01:38,181
+loss just below it. If they are
+more cautious, they might place
+
+34
+00:01:38,181 --> 00:01:40,821
+it further down to avoid
+getting stopped out easily.
+
+35
+00:01:40,821 --> 00:01:42,981
+Now, you've probably
+experienced this before.
+
+36
+00:01:42,981 --> 00:01:45,861
+Instead of bouncing, price
+wicks through the support just
+
+37
+00:01:45,861 --> 00:01:48,741
+enough to trigger the stop loss
+only for it to reverse and come
+
+38
+00:01:48,741 --> 00:01:51,621
+back higher. You're then left
+wondering why the setup failed.
+
+39
+00:01:51,621 --> 00:01:54,421
+The reason this happens is
+because professional traders,
+
+40
+00:01:54,421 --> 00:01:56,981
+the ones with a lot of capital.
+Intentionally target the
+
+41
+00:01:56,981 --> 00:02:00,161
+resting liquidity that support.
+They know that a lot of retail
+
+42
+00:02:00,161 --> 00:02:03,121
+traders are watching the same
+pattern and are placing stop
+
+43
+00:02:03,121 --> 00:02:06,561
+losses in the same zone. This
+creates a lot of liquidity in
+
+44
+00:02:06,561 --> 00:02:09,761
+that area. So by taking those
+stop losses out, they absorb
+
+45
+00:02:09,761 --> 00:02:12,321
+the liquidity needed to fill
+their own long positions.
+
+46
+00:02:12,321 --> 00:02:15,041
+That's why you often see price
+wicking through a T level
+
+47
+00:02:15,041 --> 00:02:18,241
+before reversing. And so, I'm
+going to teach you how to be in
+
+48
+00:02:18,241 --> 00:02:20,881
+the 1 percent of traders who
+takes advantage of this. So you
+
+49
+00:02:20,881 --> 00:02:24,161
+don't end up like the 99% who
+gets stopped out. And just so
+
+50
+00:02:24,161 --> 00:02:27,281
+you know, this strategy works
+best on lower time frames. Like
+
+51
+00:02:27,281 --> 00:02:30,381
+the five to 15 minute chart and
+it can be used on any asset
+
+52
+00:02:30,381 --> 00:02:34,381
+whether it's Forex, Crypto or
+Stocks. Let's begin. So first,
+
+53
+00:02:34,381 --> 00:02:36,701
+to simplify everything, I'm
+going to break down the
+
+54
+00:02:36,701 --> 00:02:39,421
+strategy into four simple steps
+that you can follow. Keep in
+
+55
+00:02:39,421 --> 00:02:41,821
+mind that all of these steps
+are connected to one another.
+
+56
+00:02:41,821 --> 00:02:44,461
+Meaning, if you skip any of
+them, you can't proceed to the
+
+57
+00:02:44,461 --> 00:02:47,581
+next one. So, let's begin. Step
+one is identifying something
+
+58
+00:02:47,581 --> 00:02:51,021
+called a break of structure in
+price. To do this, we first
+
+59
+00:02:51,021 --> 00:02:54,141
+need to understand how trends
+actually form. So, we all know
+
+60
+00:02:54,141 --> 00:02:57,161
+there are two types of trends
+in the market, uptrends and
+
+61
+00:02:57,161 --> 00:02:59,721
+downtrends. Let's take an
+uptrend for example. During an
+
+62
+00:02:59,721 --> 00:03:03,001
+uptrend, the markets rarely
+move straight up. Instead, it
+
+63
+00:03:03,001 --> 00:03:05,481
+moves in a structured way
+forming what's called higher
+
+64
+00:03:05,481 --> 00:03:08,921
+highs and higher lows. On the
+flip side, during a downtrend,
+
+65
+00:03:08,921 --> 00:03:11,561
+the structure you'll find is
+price forming lower highs and
+
+66
+00:03:11,561 --> 00:03:14,681
+lower lows. Now, in an uptrend
+structure, whenever the
+
+67
+00:03:14,681 --> 00:03:18,121
+previous high gets broken and
+price forms a new higher high,
+
+68
+00:03:18,121 --> 00:03:21,161
+that's what we call a break of
+structure. Similarly, in a
+
+69
+00:03:21,161 --> 00:03:23,801
+downtrend, whenever the
+previous low gets broken and
+
+70
+00:03:23,801 --> 00:03:26,821
+price forms a new lower low,
+that's also called a of
+
+71
+00:03:26,821 --> 00:03:29,141
+structure. Now that you have an
+idea of what a break of
+
+72
+00:03:29,141 --> 00:03:32,261
+structure is, let's look at a
+real chart example. In this
+
+73
+00:03:32,261 --> 00:03:35,221
+chart, we can see that price is
+forming higher highs and higher
+
+74
+00:03:35,221 --> 00:03:38,981
+lows indicating an uptrend. To
+find the break of structure, we
+
+75
+00:03:38,981 --> 00:03:42,181
+simply look at the moment price
+broke above the previous highs
+
+76
+00:03:42,181 --> 00:03:45,381
+and formed higher highs which
+is right here. So this becomes
+
+77
+00:03:45,381 --> 00:03:48,021
+our break of structure. Now
+it's important that you wait
+
+78
+00:03:48,021 --> 00:03:51,061
+for a candle to actually close
+above the previous highs for
+
+79
+00:03:51,061 --> 00:03:54,101
+its account as a break of
+structure. So Wix alone don't
+
+80
+00:03:54,101 --> 00:03:57,281
+count. Once a break of
+structure is a we can move on
+
+81
+00:03:57,281 --> 00:03:59,921
+to step two which is
+identifying a supply or demand
+
+82
+00:03:59,921 --> 00:04:03,281
+zone. These are areas where
+large buy or sell orders were
+
+83
+00:04:03,281 --> 00:04:06,081
+placed in the market causing a
+sharp move in price. The
+
+84
+00:04:06,081 --> 00:04:09,041
+easiest way to find these zones
+is to first spot a break of
+
+85
+00:04:09,041 --> 00:04:11,921
+structure. Then look at the
+starting point before the sharp
+
+86
+00:04:11,921 --> 00:04:14,641
+price move which led to that
+break of structure. The area
+
+87
+00:04:14,641 --> 00:04:17,361
+right before the sharp move
+upwards is called the demand
+
+88
+00:04:17,361 --> 00:04:21,121
+zone. Similarly in a downtrend
+the area right before the sharp
+
+89
+00:04:21,121 --> 00:04:23,761
+drop that led to that break of
+structure is called a supply
+
+90
+00:04:23,761 --> 00:04:27,261
+zone. Returning to our original
+example. Since we've already
+
+91
+00:04:27,261 --> 00:04:29,661
+identified a break of
+structure, finding the demand
+
+92
+00:04:29,661 --> 00:04:32,861
+zone becomes easier. We look at
+the area right before the sharp
+
+93
+00:04:32,861 --> 00:04:35,821
+move that led to that break of
+structure. In this case, price
+
+94
+00:04:35,821 --> 00:04:39,021
+begin its sharp move upwards at
+this point. To mark the demand
+
+95
+00:04:39,021 --> 00:04:42,381
+zone, highlight the last candle
+right before that sharp move,
+
+96
+00:04:42,381 --> 00:04:45,741
+use the rectangle tool to draw
+a zone from the candles low to
+
+97
+00:04:45,741 --> 00:04:48,861
+its high. This marked area
+becomes our demand zone. Now
+
+98
+00:04:48,861 --> 00:04:51,821
+that we've identified a demand
+zone, we move on to step three
+
+99
+00:04:51,821 --> 00:04:54,461
+which is finding a liquidity
+level and this is the most
+
+100
+00:04:54,461 --> 00:04:57,641
+important step in the entire
+strategy. To put it simply,
+
+101
+00:04:57,641 --> 00:05:01,001
+liquidity levels are areas
+where a lot of stop loss orders
+
+102
+00:05:01,001 --> 00:05:03,801
+are placed. Examples of
+liquidity levels are double
+
+103
+00:05:03,801 --> 00:05:07,721
+bottoms, triple bottoms or even
+multiple rejections from the
+
+104
+00:05:07,721 --> 00:05:10,921
+same level. The point is when a
+level looks too obvious for a
+
+105
+00:05:10,921 --> 00:05:13,801
+bounce. A lot of traders enter
+long positions there and
+
+106
+00:05:13,801 --> 00:05:16,841
+usually place their stop losses
+just below it. This causes a
+
+107
+00:05:16,841 --> 00:05:19,401
+buildup of liquidity under that
+level which becomes a target
+
+108
+00:05:19,401 --> 00:05:22,601
+for stop hunts. So what we are
+trying to find is any type of
+
+109
+00:05:22,601 --> 00:05:25,461
+liquidity level that's located
+above our demand zone, what
+
+110
+00:05:25,461 --> 00:05:28,341
+usually happens is that price
+will break below that level,
+
+111
+00:05:28,341 --> 00:05:31,301
+sweeps the liquidity below it
+and then bounces off our demand
+
+112
+00:05:31,301 --> 00:05:34,661
+zone. This bounce becomes our
+long opportunity. The same
+
+113
+00:05:34,661 --> 00:05:37,301
+logic applies in a bearish
+structure. What we are looking
+
+114
+00:05:37,301 --> 00:05:40,741
+for is a liquidity level that's
+located below our supply zone.
+
+115
+00:05:40,741 --> 00:05:43,701
+What usually happens is that
+price will break above that
+
+116
+00:05:43,701 --> 00:05:46,581
+level, sweeps the liquidity
+above it and then rejects off
+
+117
+00:05:46,581 --> 00:05:49,381
+the supply zone and that
+rejection becomes our short
+
+118
+00:05:49,381 --> 00:05:52,661
+opportunity. Now, back to our
+original example, since we've
+
+119
+00:05:52,661 --> 00:05:55,201
+already marked our demand zone,
+The next step is to find a
+
+120
+00:05:55,201 --> 00:05:58,481
+liquidity level sitting above
+it and here we can see that
+
+121
+00:05:58,481 --> 00:06:01,441
+price formed a double bottom
+rejecting the same level twice
+
+122
+00:06:01,441 --> 00:06:04,161
+which creates a pool of
+liquidity below that level.
+
+123
+00:06:04,161 --> 00:06:07,281
+Once a liquidity level is
+identified, we move on to the
+
+124
+00:06:07,281 --> 00:06:10,241
+final step which is entering
+the trade. Entering the trade
+
+125
+00:06:10,241 --> 00:06:13,441
+with this strategy is simple.
+We place a limit by order on
+
+126
+00:06:13,441 --> 00:06:16,641
+top of the demand zone. Place a
+stop loss slightly below the
+
+127
+00:06:16,641 --> 00:06:19,441
+zone and set a take profit at
+two times your stop loss
+
+128
+00:06:19,441 --> 00:06:22,481
+distance or if you want to be
+more aggressive, you can target
+
+129
+00:06:22,481 --> 00:06:25,661
+the previous high as your take
+profit. Now, a limit order
+
+130
+00:06:25,661 --> 00:06:28,301
+means you're not entering the
+trade at the current price.
+
+131
+00:06:28,301 --> 00:06:31,261
+Instead, you're entering at
+your desired entry price along
+
+132
+00:06:31,261 --> 00:06:34,301
+with your stop loss and take
+profit targets. This way, you
+
+133
+00:06:34,301 --> 00:06:36,541
+don't have to sit in front of
+your charts all day waiting for
+
+134
+00:06:36,541 --> 00:06:39,501
+the entry. Simply set a limit
+order and let the price move.
+
+135
+00:06:39,501 --> 00:06:42,541
+In this example, price actually
+broke below the liquidity
+
+136
+00:06:42,541 --> 00:06:45,901
+level. Wicks into our entry and
+then reverses back up hitting
+
+137
+00:06:45,901 --> 00:06:49,101
+our take profit target. Now,
+this strategy might seem hard
+
+138
+00:06:49,101 --> 00:06:52,061
+at first as many conditions
+need to come together for it to
+
+139
+00:06:52,061 --> 00:06:55,081
+work but it's really just about
+spotting a few key rules, a
+
+140
+00:06:55,081 --> 00:06:58,521
+liquidity level formed near a
+supply or demand zone. It's no
+
+141
+00:06:58,521 --> 00:07:01,081
+different than trying to spot a
+regular chart pattern. For
+
+142
+00:07:01,081 --> 00:07:04,201
+example, in a triangle pattern,
+you're not trying to find this
+
+143
+00:07:04,201 --> 00:07:07,401
+exact price movement because
+price don't move like this in a
+
+144
+00:07:07,401 --> 00:07:10,281
+real chart. Instead, you're
+focusing on the rules that make
+
+145
+00:07:10,281 --> 00:07:12,841
+up the pattern which in this
+case are the converging trend
+
+146
+00:07:12,841 --> 00:07:15,721
+lines. It's the same with our
+liquidity strategy. Don't try
+
+147
+00:07:15,721 --> 00:07:18,521
+to find this exact price
+movement on a chart. Instead,
+
+148
+00:07:18,521 --> 00:07:20,921
+focus on the key rules that
+make up the pattern, a
+
+149
+00:07:20,921 --> 00:07:24,181
+liquidity level that formed
+supply or demand zone. That's
+
+150
+00:07:24,181 --> 00:07:26,581
+why it's important to
+understand these rules and not
+
+151
+00:07:26,581 --> 00:07:29,141
+just memorizing the price
+sequence. Now let's look at
+
+152
+00:07:29,141 --> 00:07:33,141
+another example. So again the
+first step is to find the break
+
+153
+00:07:33,141 --> 00:07:36,421
+of structure. Looking at this
+overall charge. We can see that
+
+154
+00:07:36,421 --> 00:07:39,541
+price is forming lower highs
+and lower lows. Showing a clear
+
+155
+00:07:39,541 --> 00:07:42,581
+downtrend. And right here we
+can spot a break of structure
+
+156
+00:07:42,581 --> 00:07:46,101
+as price broke below this low
+and formed a new lower low. We
+
+157
+00:07:46,101 --> 00:07:49,381
+can also spot another break of
+structure here as price broke
+
+158
+00:07:49,381 --> 00:07:52,801
+the previous low. Once the
+break of structure identified,
+
+159
+00:07:52,801 --> 00:07:55,601
+we can move on to step two
+which is identifying a supply
+
+160
+00:07:55,601 --> 00:07:58,961
+or demand zone. Since this is a
+downtrend, we'll be looking for
+
+161
+00:07:58,961 --> 00:08:02,161
+a supply zone. To do that, we
+take the most recent break of
+
+162
+00:08:02,161 --> 00:08:04,961
+structure. Then, look at the
+starting point right before the
+
+163
+00:08:04,961 --> 00:08:07,441
+sharp move down that led to
+that break of structure. In
+
+164
+00:08:07,441 --> 00:08:10,881
+this case, it's right here. So,
+we mark our supply zone. Next,
+
+165
+00:08:10,881 --> 00:08:13,601
+we move on to step three which
+is finding a liquidity level
+
+166
+00:08:13,601 --> 00:08:17,521
+below that supply zone. Here,
+we can see multiple risk
+
+167
+00:08:17,521 --> 00:08:20,561
+rejecting this level, making it
+an area of liquidity. This
+
+168
+00:08:20,561 --> 00:08:23,981
+makes it a target for liquidity
+sweep. So we now have a supply
+
+169
+00:08:23,981 --> 00:08:27,021
+level with a liquidity level
+sitting right below it. Making
+
+170
+00:08:27,021 --> 00:08:30,061
+this a valid liquidity pattern.
+Now we can move on to step
+
+171
+00:08:30,061 --> 00:08:33,261
+four. The final step which is
+entering the trade. Since this
+
+172
+00:08:33,261 --> 00:08:36,141
+is a downtrend we're looking to
+short the market meaning we
+
+173
+00:08:36,141 --> 00:08:39,181
+make a profit if price goes
+down. For the entry place a
+
+174
+00:08:39,181 --> 00:08:42,221
+limit short order at the bottom
+of the supply zone. Set a stop
+
+175
+00:08:42,221 --> 00:08:45,421
+loss slightly above it and set
+a take profit target at the
+
+176
+00:08:45,421 --> 00:08:48,701
+previous lows. Then simply let
+the trade run. In this example
+
+177
+00:08:48,701 --> 00:08:51,961
+price sweeps the liquidity
+level hit entry at the supply
+
+178
+00:08:51,961 --> 00:08:55,241
+zone and then rejects downward
+toward our take profit. So this
+
+179
+00:08:55,241 --> 00:08:57,721
+is one of the most powerful
+strategies you can learn and
+
+180
+00:08:57,721 --> 00:09:01,081
+it's the exact same one that
+helped me earn $500 per day
+
+181
+00:09:01,081 --> 00:09:04,681
+just by finding this one setup
+daily on lower time frames like
+
+182
+00:09:04,681 --> 00:09:07,961
+the five or 15 minute chart.
+The best part, it works on any
+
+183
+00:09:07,961 --> 00:09:11,321
+asset. Sometimes I use it on
+Forex, Crypto or the stock
+
+184
+00:09:11,321 --> 00:09:14,361
+market. Now, the liquidity
+setup I just showed you is only
+
+185
+00:09:14,361 --> 00:09:17,161
+the basic version of the
+strategy. There is also a more
+
+186
+00:09:17,161 --> 00:09:20,201
+advanced setup and knowing this
+can help you even more if your
+
+187
+00:09:20,201 --> 00:09:23,861
+goal to achieve $500 per day.
+So let's dive into that right
+
+188
+00:09:23,861 --> 00:09:27,461
+now. The way this setup works
+is first just like in the basic
+
+189
+00:09:27,461 --> 00:09:30,821
+version we start by identifying
+a break of structure. This
+
+190
+00:09:30,821 --> 00:09:34,021
+allows us to mark a supply or
+demand zone by looking at the
+
+191
+00:09:34,021 --> 00:09:36,741
+initial sharp move that led to
+the break. The key difference
+
+192
+00:09:36,741 --> 00:09:40,181
+in this advanced setup lies in
+the liquidity level. Instead of
+
+193
+00:09:40,181 --> 00:09:43,301
+being a typical rejection
+pattern like a double bottom or
+
+194
+00:09:43,301 --> 00:09:46,581
+triple bottom. The liquidity is
+formed by another demand zone
+
+195
+00:09:46,581 --> 00:09:50,161
+instead. Created from a second
+break of structure. However
+
+196
+00:09:50,161 --> 00:09:53,201
+second zone must be a minor
+demand zone. Slightly different
+
+197
+00:09:53,201 --> 00:09:56,801
+from the major zone found below
+it. So how do we know whether a
+
+198
+00:09:56,801 --> 00:09:59,921
+supply or demand zone is
+considered major or minor.
+
+199
+00:09:59,921 --> 00:10:03,441
+Simple, we look at the break of
+structure that formed after. If
+
+200
+00:10:03,441 --> 00:10:06,561
+the break came from a large
+obvious price swing, it's a
+
+201
+00:10:06,561 --> 00:10:10,081
+major zone. If it came from a
+small short term move, it's a
+
+202
+00:10:10,081 --> 00:10:13,361
+minor zone. For this strategy,
+the ideal setup is when we have
+
+203
+00:10:13,361 --> 00:10:16,721
+a minor demand zone sitting
+just above a major demand zone.
+
+204
+00:10:16,721 --> 00:10:19,981
+That minor zone becomes our
+liquidity level and we look to
+
+205
+00:10:19,981 --> 00:10:23,261
+enter a long trade once price
+sweeps the liquidity of that
+
+206
+00:10:23,261 --> 00:10:26,541
+minor zone and bounces off the
+major zone right below it. So
+
+207
+00:10:26,541 --> 00:10:29,741
+let's look at an example. In
+this chart we can see that
+
+208
+00:10:29,741 --> 00:10:33,181
+price is forming higher highs
+and higher lows. Clearly in an
+
+209
+00:10:33,181 --> 00:10:36,541
+uptrend. Right here we see a
+break of structure which means
+
+210
+00:10:36,541 --> 00:10:39,581
+we can draw our demand zone at
+the initial move before that
+
+211
+00:10:39,581 --> 00:10:42,701
+break. Which is right here. Now
+if we look closer we can also
+
+212
+00:10:42,701 --> 00:10:45,901
+spot another break of structure
+just above. Meaning we can draw
+
+213
+00:10:45,901 --> 00:10:49,161
+another demand zone before the
+initial move that led to that
+
+214
+00:10:49,161 --> 00:10:51,881
+break. Since that break came
+from a small price swing, we
+
+215
+00:10:51,881 --> 00:10:54,921
+classify the zone as a minor
+demand zone. Meanwhile, the
+
+216
+00:10:54,921 --> 00:10:57,721
+zone below was formed from a
+large price swing which makes
+
+217
+00:10:57,721 --> 00:11:01,161
+it a major demand zone. So now
+we have our ideal setup, a
+
+218
+00:11:01,161 --> 00:11:04,521
+minor demand zone sitting just
+above a major one, giving us a
+
+219
+00:11:04,521 --> 00:11:08,041
+valid liquidity setup. For the
+entry, we place a limit long
+
+220
+00:11:08,041 --> 00:11:11,001
+order at the top of the major
+demand zone, a stop loss
+
+221
+00:11:11,001 --> 00:11:13,881
+slightly below it and a take
+profit target at the previous
+
+222
+00:11:13,881 --> 00:11:17,721
+highs. In this case, we can see
+that price rejected a few times
+
+223
+00:11:17,721 --> 00:11:20,981
+at the minor zone before
+breaking it. Retested the major
+
+224
+00:11:20,981 --> 00:11:24,021
+demand zone which triggers our
+entry and then bouncing up to
+
+225
+00:11:24,021 --> 00:11:27,621
+hit our take profit. A clean
+and successful trade. So let's
+
+226
+00:11:27,621 --> 00:11:30,341
+look at another example. In
+this chart we can see that
+
+227
+00:11:30,341 --> 00:11:33,621
+prices forming lower highs and
+lower lows. Clearly showing a
+
+228
+00:11:33,621 --> 00:11:36,501
+downtrend structure. There are
+also multiple break of
+
+229
+00:11:36,501 --> 00:11:39,061
+structures that could be
+identified. But will focus on
+
+230
+00:11:39,061 --> 00:11:42,101
+the most recent one which is
+right here. From that break we
+
+231
+00:11:42,101 --> 00:11:45,301
+take the initial move that led
+to it and draw our supply zone.
+
+232
+00:11:45,301 --> 00:11:48,801
+Looking closer we can also spot
+another break structure that
+
+233
+00:11:48,801 --> 00:11:51,441
+came from a smaller price
+swing. This lets us draw a
+
+234
+00:11:51,441 --> 00:11:54,721
+second supply zone and since it
+was formed from a smaller move,
+
+235
+00:11:54,721 --> 00:11:58,401
+we classify it as a minor
+supply zone. In contrast, the
+
+236
+00:11:58,401 --> 00:12:01,281
+zone above was formed from a
+larger price swing which makes
+
+237
+00:12:01,281 --> 00:12:04,721
+it a major supply zone. At this
+point, we now have a minor
+
+238
+00:12:04,721 --> 00:12:08,081
+supply zone sitting just below
+a major supply zone, giving us
+
+239
+00:12:08,081 --> 00:12:11,841
+a valid liquidity setup. So,
+for the entry, we place a limit
+
+240
+00:12:11,841 --> 00:12:15,201
+sell order at the bottom of the
+major supply zone. Set a stop
+
+241
+00:12:15,201 --> 00:12:19,101
+loss slightly above and target
+the pre lows for take profit.
+
+242
+00:12:19,101 --> 00:12:22,381
+As we let the price play out.
+We can see that it showed
+
+243
+00:12:22,381 --> 00:12:25,341
+rejection towards this minor
+supply zone. Further confirming
+
+244
+00:12:25,341 --> 00:12:28,061
+that this is a strong liquidity
+level. Breaks through its
+
+245
+00:12:28,061 --> 00:12:30,701
+sweeping the liquidity hits our
+entry at the major zone. And
+
+246
+00:12:30,701 --> 00:12:33,421
+then drops toward our take
+profit. Another clean and
+
+247
+00:12:33,421 --> 00:12:36,301
+profitable trade. And that was
+a full tutorial on the
+
+248
+00:12:36,301 --> 00:12:40,301
+liquidity strategy that helped
+me make $500 per day. Now if
+
+249
+00:12:40,301 --> 00:12:42,781
+you're serious about trading
+this strategy you'll need a
+
+250
+00:12:42,781 --> 00:12:45,661
+reliable platform that can
+execute these trades fast and
+
+251
+00:12:45,661 --> 00:12:48,521
+accurately. That's why I'm
+partnering with Blowfin, the
+
+252
+00:12:48,521 --> 00:12:51,001
+official Crypto Exchange
+partner for this channel. Right
+
+253
+00:12:51,001 --> 00:12:53,401
+now they're offering an
+exclusive bonus just for my
+
+254
+00:12:53,401 --> 00:12:56,201
+viewers. Depending on how much
+you deposit and trade. You can
+
+255
+00:12:56,201 --> 00:12:59,641
+earn up to $100, 000 in futures
+bonuses when you sign up using
+
+256
+00:12:59,641 --> 00:13:02,281
+my affiliate link. On this
+chart you'll see a full
+
+257
+00:13:02,281 --> 00:13:05,001
+breakdown of the rewards you'll
+unlock by trading on their
+
+258
+00:13:05,001 --> 00:13:08,121
+platform. Just by depositing
+$1000 dollars in reaching the
+
+259
+00:13:08,121 --> 00:13:12,041
+required trade volume. You can
+get a reward of $450 in futures
+
+260
+00:13:12,041 --> 00:13:14,841
+bonus. Blowfin is one of the
+best Crypto exchanges out
+
+261
+00:13:14,841 --> 00:13:18,101
+there. It's user friendly,
+offer lightning fast executions
+
+262
+00:13:18,101 --> 00:13:20,981
+and packed with a wide range of
+trading pairs. So if you want
+
+263
+00:13:20,981 --> 00:13:23,621
+to start trading on one of the
+best crypto platforms available
+
+264
+00:13:23,621 --> 00:13:27,781
+click the link below and sign
+up with

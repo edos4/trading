@@ -1,0 +1,24 @@
+{
+  "index": 436,
+  "creator": "The Alpha Trader",
+  "url": "https://www.facebook.com/share/r/1eqwxMb4Ea/",
+  "group": "9:18 AM (13)",
+  "directory": "436-the-alpha-trader-1eqwxMb4Ea",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:20:26.459613+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 1676040,
+    "sha256": "a48a3ebe3e4bfc780507e999b691e30184cf4f99ae5ffa95023c9a6f2f736d6f",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:20:32.045960+00:00"
+  },
+  "title": "84K views · 505 reactions | Beginner guide for trading #trading #stock #forex #crypto | The Alpha Trader",
+  "video_id": "1755993988685703",
+  "duration": 19.966,
+  "resolved_url": "https://m.facebook.com/watch/?v=1755993988685703&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.353499+00:00",
+  "review_method": "manual reading of the complete saved caption and machine transcript, with direct inspection of original sampled frames; visually legible settings take precedence over ASR/OCR"
+}

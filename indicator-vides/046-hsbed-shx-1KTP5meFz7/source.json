@@ -1,0 +1,24 @@
+{
+  "index": 46,
+  "creator": "Hsbed Shx",
+  "url": "https://www.facebook.com/share/r/1KTP5meFz7/",
+  "group": "8:40 AM (4)",
+  "directory": "046-hsbed-shx-1KTP5meFz7",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T12:56:44.613837+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 748035,
+    "sha256": "1772bfc24762e1cfc3f3f0e4d42d6b18340964435cc15ac1bfc039065a4d68dd",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T12:56:48.827588+00:00"
+  },
+  "title": "1.6K views · 417 reactions | Price in the middle = no trade. Wait for liquidity. Wait for the reaction. Enter with confirmation. Patience is the edge. #tradingcommunity #smc #liquidity #daytrader | Hsbed Shx",
+  "video_id": "2203618547244974",
+  "duration": 44.58,
+  "resolved_url": "https://m.facebook.com/watch/?v=2203618547244974&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.244187+00:00",
+  "review_method": "manual synthesis of the complete machine transcript, page caption, and timestamped recognized screen text"
+}

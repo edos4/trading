@@ -1,0 +1,224 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+af
+pg
+vt
+ae
+0%
+(2
+A
+WANT M
+ORE STRU
+TURE?
+"PLAN®
+Ss
+EARM
+a
+by
+ne
+Z
+we
+ve
+nt
+ye
+Ps
+
+[1.70s frame 01-0001.70s.jpg]
+4
+a
+Aa
+ow
+ey
+ae
+Nt
+D
+v=
+(2
+NT M
+ORE STi
+TURE
+OMMENT
+Ss
++ FOREARM
+a
+C
+Qe
+WS
+TEX
+as
+8
+48
+
+[3.40s frame 02-0003.40s.jpg]
+=
+wh
+A
+bs
+G
+NT MORE S
+RE
+EOMMENT
+ERVAR
+Ss
+FOREARM
+(4
+Pa
+A
+AR
+er
+|
+Mey,
+H.
+oh
+
+[5.09s frame 03-0005.09s.jpg]
+Al
+Ne
+=a
+ry
+D
+(2
+T MORE STRUCTURE?
+COMMENT “PLAN
+UILD BIGGER AR
+Ss
+FO
+REARM
+3
+ay
+oy
+Sal
+POH
+*
+a’
+Bie
+n
+hH2y,
+x
+
+[6.79s frame 04-0006.79s.jpg]
+OF
+a
+Ai
+Me
+or
+29
+y
+x
+A
+Ay
+aa!
+at
+Mb)
+1)
+(2
+NT MORE
+COMMENT PLAN”.
+A
+s
+‘FO
+REARM
+a
+“hg
+=
+aye
+Sy.
+wee
+ve
+le
+=
+a!
+al
+AY
+*
+oh
+A
+
+[8.49s frame 05-0008.49s.jpg]
+Wy
+hae
+Ai
+NK
+x
+ne
+ae
+a!
+ht
+Se
+||
+BSN
+G
+T MORE STRUCTURE
+COMMENT "PLANE!
+EOREARM
+re
+AX.
+oy
+LE
+a
+ay
+th
+ee
+Micy
+/
+
+[10.19s frame 06-0010.19s.jpg]
+irs
+an
+ae
+iss
+aN
+2,
+x
+wg
+NS
+thy
+1)
+(2
+NT MORE
+EOMMENT
+BU
+ILD_BI
+ERVAR
+Ss
+FO
+REARM
+a
+4
+=
+a
+BAG
+nt
+POH
+ae
+re
+A)
+
+[11.88s frame 07-0011.88s.jpg]
+A
+=
+Pye
+a
+=%
+BS
+||
+4s
+J
+‘2
+iT MORE STRUCTU
+RE?
+COMMENT
+S =
+EO
+REARM
+3
+we
+=
+oy
+nt
+POH
+GEN
+4
+ty
+ray

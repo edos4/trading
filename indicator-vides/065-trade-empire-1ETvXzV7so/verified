@@ -1,0 +1,16 @@
+{
+  "status": "verified",
+  "reviewed_at": "2026-11-16T06:37:50.230962+08:00",
+  "scope": "Writeup fidelity to the available local video evidence; not strategy validation or integration approval.",
+  "video_sha256": "70a4e4383a51a54a32e11945e2b4bf753e89fd0c5cb6d6aaee99b3314057aebd",
+  "writeup_sha256": "ab6109ea3d940709e2e63898a3e4ea536683f4169e5a71d90a5dc5612d09203c",
+  "evidence": [
+    "video.mp4",
+    "transcript.txt",
+    "frames/index.json",
+    "frames/contact-sheet.jpg",
+    "video.description"
+  ],
+  "method": "Compared the source-specific writeup with the complete saved speech transcript/caption and directly inspected timestamped video frames. Machine transcription uncertainty and missing strategy rules remain explicit.",
+  "review_notes": "Added the legible pivot Length 10 from the final settings panel; retained the distinction between promoted-bin thresholds and the stricter 40% entry filter."
+}

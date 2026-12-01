@@ -1,0 +1,1341 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "OF",
+          "confidence": 0.9215
+        },
+        {
+          "text": "ENTRY",
+          "confidence": 0.9624
+        },
+        {
+          "text": "ENTRY",
+          "confidence": 0.9649
+        },
+        {
+          "text": "Spider",
+          "confidence": 0.6004
+        },
+        {
+          "text": "ftw",
+          "confidence": 0.6446
+        },
+        {
+          "text": "When 10 EMA",
+          "confidence": 0.9548
+        },
+        {
+          "text": "When 8 EMA",
+          "confidence": 0.9451
+        },
+        {
+          "text": "EMA above",
+          "confidence": 0.8312
+        },
+        {
+          "text": "crosses above il",
+          "confidence": 0.8224
+        },
+        {
+          "text": "i",
+          "confidence": 0.7121
+        },
+        {
+          "text": "i",
+          "confidence": 0.5773
+        },
+        {
+          "text": "EXIT",
+          "confidence": 0.9634
+        },
+        {
+          "text": "EXIT",
+          "confidence": 0.9691
+        },
+        {
+          "text": "I",
+          "confidence": 0.5775
+        },
+        {
+          "text": "il",
+          "confidence": 0.705
+        },
+        {
+          "text": "When 10 EMA",
+          "confidence": 0.8261
+        },
+        {
+          "text": "When 8 EMA",
+          "confidence": 0.9594
+        },
+        {
+          "text": "crosses below",
+          "confidence": 0.968
+        },
+        {
+          "text": "crosses below",
+          "confidence": 0.9677
+        },
+        {
+          "text": "50 EMA",
+          "confidence": 0.5699
+        },
+        {
+          "text": "21EMA",
+          "confidence": 0.9016
+        },
+        {
+          "text": "20 & 50 EMA",
+          "confidence": 0.9446
+        },
+        {
+          "text": "ENTRY",
+          "confidence": 0.9702
+        },
+        {
+          "text": "ENTRY",
+          "confidence": 0.9701
+        },
+        {
+          "text": "When 10 EMA",
+          "confidence": 0.9646
+        },
+        {
+          "text": "When 20 EMA",
+          "confidence": 0.9658
+        },
+        {
+          "text": "50 EMA or",
+          "confidence": 0.942
+        },
+        {
+          "text": "crosses above",
+          "confidence": 0.9569
+        },
+        {
+          "text": "5",
+          "confidence": 0.9529
+        },
+        {
+          "text": "crosses above",
+          "confidence": 0.9598
+        },
+        {
+          "text": "price is trading",
+          "confidence": 0.9027
+        },
+        {
+          "text": "above 100 EMA",
+          "confidence": 0.9632
+        },
+        {
+          "text": "EXIT",
+          "confidence": 0.9675
+        },
+        {
+          "text": "ll",
+          "confidence": 0.6278
+        },
+        {
+          "text": "EXIT",
+          "confidence": 0.9695
+        },
+        {
+          "text": "When 10 EMA",
+          "confidence": 0.9491
+        },
+        {
+          "text": "When 20 EMA",
+          "confidence": 0.9626
+        },
+        {
+          "text": "crosses below",
+          "confidence": 0.968
+        },
+        {
+          "text": "crosses below",
+          "confidence": 0.9665
+        },
+        {
+          "text": "5",
+          "confidence": 0.9611
+        },
+        {
+          "text": "1",
+          "confidence": 0.6564
+        },
+        {
+          "text": "a",
+          "confidence": 0.6103
+        },
+        {
+          "text": "NX",
+          "confidence": 0.6072
+        },
+        {
+          "text": "Y",
+          "confidence": 0.8489
+        }
+      ]
+    },
+    {
+      "seconds": 2.12,
+      "frame": "01-0002.12s.jpg",
+      "lines": [
+        {
+          "text": "AE",
+          "confidence": 0.5856
+        },
+        {
+          "text": "OF E EMA’S",
+          "confidence": 0.8694
+        },
+        {
+          "text": "ENTRY",
+          "confidence": 0.9588
+        },
+        {
+          "text": "ENTRY",
+          "confidence": 0.9615
+        },
+        {
+          "text": "Spider",
+          "confidence": 0.6189
+        },
+        {
+          "text": "When 10 EMA",
+          "confidence": 0.9514
+        },
+        {
+          "text": "When 8 EMA",
+          "confidence": 0.9403
+        },
+        {
+          "text": "4 Software",
+          "confidence": 0.7937
+        },
+        {
+          "text": "above",
+          "confidence": 0.9668
+        },
+        {
+          "text": "21",
+          "confidence": 0.9301
+        },
+        {
+          "text": "crosses above",
+          "confidence": 0.9661
+        },
+        {
+          "text": "I",
+          "confidence": 0.7344
+        },
+        {
+          "text": "in",
+          "confidence": 0.7275
+        },
+        {
+          "text": "EXIT",
+          "confidence": 0.9695
+        },
+        {
+          "text": "EXIT",
+          "confidence": 0.9691
+        },
+        {
+          "text": "When 10 EMA",
+          "confidence": 0.877
+        },
+        {
+          "text": "When 8 EMA",
+          "confidence": 0.9614
+        },
+        {
+          "text": "crosses below",
+          "confidence": 0.9667
+        },
+        {
+          "text": "crosses below",
+          "confidence": 0.9683
+        },
+        {
+          "text": "50 EMA",
+          "confidence": 0.7642
+        },
+        {
+          "text": "21EMA",
+          "confidence": 0.9157
+        },
+        {
+          "text": "ENTRY",
+          "confidence": 0.9701
+        },
+        {
+          "text": "ENTRY",
+          "confidence": 0.9701
+        },
+        {
+          "text": "When 10 EMA",
+          "confidence": 0.9576
+        },
+        {
+          "text": "When 20 EMA",
+          "confidence": 0.9642
+        },
+        {
+          "text": "crosses above",
+          "confidence": 0.9523
+        },
+        {
+          "text": "crosses above",
+          "confidence": 0.9619
+        },
+        {
+          "text": "il",
+          "confidence": 0.6157
+        },
+        {
+          "text": "50 EMA or",
+          "confidence": 0.9479
+        },
+        {
+          "text": "i",
+          "confidence": 0.6221
+        },
+        {
+          "text": "5",
+          "confidence": 0.9546
+        },
+        {
+          "text": "above 100 EMA",
+          "confidence": 0.9632
+        },
+        {
+          "text": "price is trading",
+          "confidence": 0.9381
+        },
+        {
+          "text": "EXIT",
+          "confidence": 0.9663
+        },
+        {
+          "text": "EXIT",
+          "confidence": 0.9696
+        },
+        {
+          "text": "When 10 EMA",
+          "confidence": 0.9533
+        },
+        {
+          "text": "al",
+          "confidence": 0.6772
+        },
+        {
+          "text": "When 20 EMA",
+          "confidence": 0.9619
+        },
+        {
+          "text": "crosses below",
+          "confidence": 0.9672
+        },
+        {
+          "text": "crosses below",
+          "confidence": 0.9686
+        },
+        {
+          "text": "5",
+          "confidence": 0.9578
+        },
+        {
+          "text": "—",
+          "confidence": 0.5629
+        },
+        {
+          "text": "Y",
+          "confidence": 0.848
+        }
+      ]
+    },
+    {
+      "seconds": 4.24,
+      "frame": "02-0004.24s.jpg",
+      "lines": [
+        {
+          "text": "iil!",
+          "confidence": 0.693
+        },
+        {
+          "text": "EMA’S",
+          "confidence": 0.8434
+        },
+        {
+          "text": "ENTRY",
+          "confidence": 0.9667
+        },
+        {
+          "text": "ENTRY",
+          "confidence": 0.9647
+        },
+        {
+          "text": "Spiders",
+          "confidence": 0.6327
+        },
+        {
+          "text": "When 10 EMA",
+          "confidence": 0.9562
+        },
+        {
+          "text": "When 8 EMA",
+          "confidence": 0.9356
+        },
+        {
+          "text": "Software|",
+          "confidence": 0.9061
+        },
+        {
+          "text": "above",
+          "confidence": 0.967
+        },
+        {
+          "text": "21",
+          "confidence": 0.9421
+        },
+        {
+          "text": "crosses above",
+          "confidence": 0.966
+        },
+        {
+          "text": "fis’",
+          "confidence": 0.5833
+        },
+        {
+          "text": "EXIT",
+          "confidence": 0.9685
+        },
+        {
+          "text": "EXIT",
+          "confidence": 0.9689
+        },
+        {
+          "text": "When 10 EMA",
+          "confidence": 0.7482
+        },
+        {
+          "text": "When 8 EMA",
+          "confidence": 0.9608
+        },
+        {
+          "text": "crosses below",
+          "confidence": 0.9677
+        },
+        {
+          "text": "crosses below",
+          "confidence": 0.9689
+        },
+        {
+          "text": "50 EMA",
+          "confidence": 0.826
+        },
+        {
+          "text": "21EMA",
+          "confidence": 0.8782
+        },
+        {
+          "text": "ENTRY",
+          "confidence": 0.9701
+        },
+        {
+          "text": "ENTRY",
+          "confidence": 0.9702
+        },
+        {
+          "text": "When 10 EMA",
+          "confidence": 0.9494
+        },
+        {
+          "text": "When 20 EMA",
+          "confidence": 0.9673
+        },
+        {
+          "text": "crosses above",
+          "confidence": 0.9479
+        },
+        {
+          "text": "50 EMA or",
+          "confidence": 0.9301
+        },
+        {
+          "text": "above 100 EMA",
+          "confidence": 0.9617
+        },
+        {
+          "text": "price is trading",
+          "confidence": 0.8884
+        },
+        {
+          "text": "crosses above i!",
+          "confidence": 0.8861
+        },
+        {
+          "text": "He",
+          "confidence": 0.581
+        },
+        {
+          "text": "1",
+          "confidence": 0.6598
+        },
+        {
+          "text": "EXIT",
+          "confidence": 0.9659
+        },
+        {
+          "text": "EXIT",
+          "confidence": 0.9693
+        },
+        {
+          "text": "When 10 EMA",
+          "confidence": 0.9567
+        },
+        {
+          "text": "ail",
+          "confidence": 0.6097
+        },
+        {
+          "text": "When 20 EMA",
+          "confidence": 0.958
+        },
+        {
+          "text": "crosses below",
+          "confidence": 0.9674
+        },
+        {
+          "text": "crosses below",
+          "confidence": 0.9675
+        },
+        {
+          "text": "5",
+          "confidence": 0.9608
+        },
+        {
+          "text": "Y",
+          "confidence": 0.8647
+        }
+      ]
+    },
+    {
+      "seconds": 6.36,
+      "frame": "03-0006.36s.jpg",
+      "lines": [
+        {
+          "text": "OF",
+          "confidence": 0.932
+        },
+        {
+          "text": "ENTRY",
+          "confidence": 0.9637
+        },
+        {
+          "text": "ENTRY",
+          "confidence": 0.9655
+        },
+        {
+          "text": "Spider",
+          "confidence": 0.6078
+        },
+        {
+          "text": "When 10 EMA",
+          "confidence": 0.9549
+        },
+        {
+          "text": "ol a",
+          "confidence": 0.5779
+        },
+        {
+          "text": "When 8 EMA",
+          "confidence": 0.9445
+        },
+        {
+          "text": "Software|",
+          "confidence": 0.9061
+        },
+        {
+          "text": "above",
+          "confidence": 0.9663
+        },
+        {
+          "text": "21",
+          "confidence": 0.9421
+        },
+        {
+          "text": "crosses above",
+          "confidence": 0.965
+        },
+        {
+          "text": "fis’",
+          "confidence": 0.5812
+        },
+        {
+          "text": "EXIT",
+          "confidence": 0.9686
+        },
+        {
+          "text": "EXIT",
+          "confidence": 0.9689
+        },
+        {
+          "text": "When 10 EMA",
+          "confidence": 0.8167
+        },
+        {
+          "text": "When 8 EMA",
+          "confidence": 0.9597
+        },
+        {
+          "text": "crosses below",
+          "confidence": 0.9687
+        },
+        {
+          "text": "crosses below",
+          "confidence": 0.9669
+        },
+        {
+          "text": "50 EMA",
+          "confidence": 0.6876
+        },
+        {
+          "text": "21EMA",
+          "confidence": 0.8931
+        },
+        {
+          "text": "ENTRY",
+          "confidence": 0.9702
+        },
+        {
+          "text": "ENTRY",
+          "confidence": 0.9701
+        },
+        {
+          "text": "When 10 EMA",
+          "confidence": 0.9573
+        },
+        {
+          "text": "When 20 EMA",
+          "confidence": 0.9673
+        },
+        {
+          "text": "crosses above",
+          "confidence": 0.9521
+        }
+      ]
+    },
+    {
+      "seconds": 8.49,
+      "frame": "04-0008.49s.jpg",
+      "lines": [
+        {
+          "text": "OF",
+          "confidence": 0.932
+        },
+        {
+          "text": "ENTRY",
+          "confidence": 0.9666
+        },
+        {
+          "text": "ENTRY",
+          "confidence": 0.9641
+        },
+        {
+          "text": "Spider",
+          "confidence": 0.6278
+        },
+        {
+          "text": "When 10 EMA",
+          "confidence": 0.959
+        },
+        {
+          "text": "ol",
+          "confidence": 0.582
+        },
+        {
+          "text": "When 8 EMA",
+          "confidence": 0.9457
+        },
+        {
+          "text": "Software|",
+          "confidence": 0.9061
+        },
+        {
+          "text": "above",
+          "confidence": 0.9659
+        },
+        {
+          "text": "21",
+          "confidence": 0.9447
+        },
+        {
+          "text": "crosses above",
+          "confidence": 0.9649
+        },
+        {
+          "text": "fis’",
+          "confidence": 0.5812
+        },
+        {
+          "text": "EXIT",
+          "confidence": 0.9696
+        },
+        {
+          "text": "EXIT",
+          "confidence": 0.9689
+        },
+        {
+          "text": "When 10 EMA",
+          "confidence": 0.8542
+        },
+        {
+          "text": "When 8 EMA",
+          "confidence": 0.9602
+        },
+        {
+          "text": "crosses below",
+          "confidence": 0.9684
+        },
+        {
+          "text": "crosses below",
+          "confidence": 0.9692
+        },
+        {
+          "text": "50 EMA",
+          "confidence": 0.6781
+        },
+        {
+          "text": "21EMA",
+          "confidence": 0.882
+        },
+        {
+          "text": "ENTRY",
+          "confidence": 0.9699
+        },
+        {
+          "text": "ENTRY",
+          "confidence": 0.9702
+        },
+        {
+          "text": "When 10 EMA",
+          "confidence": 0.9554
+        },
+        {
+          "text": "When 20 EMA",
+          "confidence": 0.9653
+        },
+        {
+          "text": "crosses above",
+          "confidence": 0.9517
+        },
+        {
+          "text": "50 EMA or",
+          "confidence": 0.9129
+        },
+        {
+          "text": "i",
+          "confidence": 0.6127
+        },
+        {
+          "text": "above 100 EMA",
+          "confidence": 0.961
+        },
+        {
+          "text": "price is trading",
+          "confidence": 0.893
+        },
+        {
+          "text": "w",
+          "confidence": 0.7935
+        },
+        {
+          "text": "crosses above i!",
+          "confidence": 0.9037
+        },
+        {
+          "text": "He",
+          "confidence": 0.581
+        },
+        {
+          "text": "\\",
+          "confidence": 0.9225
+        },
+        {
+          "text": "1",
+          "confidence": 0.6598
+        },
+        {
+          "text": "EXIT",
+          "confidence": 0.9648
+        },
+        {
+          "text": "EXIT",
+          "confidence": 0.969
+        },
+        {
+          "text": "When 10 EMA",
+          "confidence": 0.96
+        },
+        {
+          "text": "ll",
+          "confidence": 0.5645
+        },
+        {
+          "text": "When 20 EMA",
+          "confidence": 0.9617
+        },
+        {
+          "text": "crosses below",
+          "confidence": 0.9668
+        },
+        {
+          "text": "crosses below",
+          "confidence": 0.9681
+        },
+        {
+          "text": "50 EMA",
+          "confidence": 0.5912
+        },
+        {
+          "text": "5",
+          "confidence": 0.9564
+        },
+        {
+          "text": "|",
+          "confidence": 0.759
+        },
+        {
+          "text": "Y",
+          "confidence": 0.8395
+        }
+      ]
+    },
+    {
+      "seconds": 10.61,
+      "frame": "05-0010.61s.jpg",
+      "lines": [
+        {
+          "text": "OF",
+          "confidence": 0.9502
+        },
+        {
+          "text": "ENTRY",
+          "confidence": 0.9665
+        },
+        {
+          "text": "ENTRY",
+          "confidence": 0.9616
+        },
+        {
+          "text": "Spiders",
+          "confidence": 0.65
+        },
+        {
+          "text": "When 10 EMA",
+          "confidence": 0.9582
+        },
+        {
+          "text": "When 8 EMA",
+          "confidence": 0.9514
+        },
+        {
+          "text": "i} Software|",
+          "confidence": 0.7362
+        },
+        {
+          "text": "cre above",
+          "confidence": 0.9269
+        },
+        {
+          "text": "crosses above",
+          "confidence": 0.9642
+        },
+        {
+          "text": "21",
+          "confidence": 0.9498
+        },
+        {
+          "text": "fis’",
+          "confidence": 0.6215
+        },
+        {
+          "text": "EXIT",
+          "confidence": 0.9696
+        },
+        {
+          "text": "EXIT",
+          "confidence": 0.9685
+        },
+        {
+          "text": "When 10 EMA",
+          "confidence": 0.8608
+        },
+        {
+          "text": "When 8 EMA",
+          "confidence": 0.9596
+        },
+        {
+          "text": "crosses below",
+          "confidence": 0.9682
+        },
+        {
+          "text": "crosses below",
+          "confidence": 0.9672
+        },
+        {
+          "text": "50 EMA",
+          "confidence": 0.6338
+        },
+        {
+          "text": "21EMA",
+          "confidence": 0.9056
+        },
+        {
+          "text": "ENTRY",
+          "confidence": 0.9701
+        },
+        {
+          "text": "ENTRY",
+          "confidence": 0.9701
+        },
+        {
+          "text": "When 10 EMA",
+          "confidence": 0.9631
+        },
+        {
+          "text": "When 20 EMA",
+          "confidence": 0.9656
+        },
+        {
+          "text": "50 EMA or",
+          "confidence": 0.9173
+        },
+        {
+          "text": "crosses above",
+          "confidence": 0.9514
+        },
+        {
+          "text": "price is trading",
+          "confidence": 0.923
+        },
+        {
+          "text": "uf’",
+          "confidence": 0.7362
+        },
+        {
+          "text": "crosses above i",
+          "confidence": 0.9556
+        },
+        {
+          "text": "above 100 EMA",
+          "confidence": 0.9632
+        },
+        {
+          "text": "He",
+          "confidence": 0.581
+        },
+        {
+          "text": "\\",
+          "confidence": 0.9192
+        },
+        {
+          "text": "EXIT",
+          "confidence": 0.9666
+        },
+        {
+          "text": "ll",
+          "confidence": 0.7948
+        },
+        {
+          "text": "EXIT",
+          "confidence": 0.9692
+        },
+        {
+          "text": "When 10 EMA",
+          "confidence": 0.9576
+        },
+        {
+          "text": "When 20 EMA",
+          "confidence": 0.9629
+        },
+        {
+          "text": "crosses below",
+          "confidence": 0.967
+        },
+        {
+          "text": "crosses below",
+          "confidence": 0.9685
+        },
+        {
+          "text": "5",
+          "confidence": 0.9418
+        },
+        {
+          "text": "| Li",
+          "confidence": 0.5593
+        }
+      ]
+    },
+    {
+      "seconds": 12.73,
+      "frame": "06-0012.73s.jpg",
+      "lines": [
+        {
+          "text": "OF",
+          "confidence": 0.932
+        },
+        {
+          "text": "ENTRY",
+          "confidence": 0.9665
+        },
+        {
+          "text": "ENTRY",
+          "confidence": 0.9601
+        },
+        {
+          "text": "When 10 EMA",
+          "confidence": 0.9533
+        },
+        {
+          "text": "When 8 EMA",
+          "confidence": 0.9464
+        },
+        {
+          "text": "Software|",
+          "confidence": 0.8981
+        },
+        {
+          "text": "cre above",
+          "confidence": 0.9261
+        },
+        {
+          "text": "21",
+          "confidence": 0.9425
+        },
+        {
+          "text": "crosses above",
+          "confidence": 0.964
+        },
+        {
+          "text": "fis’",
+          "confidence": 0.5968
+        },
+        {
+          "text": "EXIT",
+          "confidence": 0.9696
+        },
+        {
+          "text": "EXIT",
+          "confidence": 0.9685
+        },
+        {
+          "text": "When 10 EMA",
+          "confidence": 0.8608
+        },
+        {
+          "text": "When 8 EMA",
+          "confidence": 0.9596
+        },
+        {
+          "text": "crosses below",
+          "confidence": 0.9682
+        },
+        {
+          "text": "crosses below",
+          "confidence": 0.9672
+        },
+        {
+          "text": "50 EMA",
+          "confidence": 0.7516
+        },
+        {
+          "text": "21EMA",
+          "confidence": 0.901
+        },
+        {
+          "text": "ENTRY",
+          "confidence": 0.9701
+        },
+        {
+          "text": "ENTRY",
+          "confidence": 0.9701
+        },
+        {
+          "text": "When 10 EMA",
+          "confidence": 0.9588
+        },
+        {
+          "text": "When 20 EMA",
+          "confidence": 0.9633
+        },
+        {
+          "text": "crosses above",
+          "confidence": 0.9525
+        },
+        {
+          "text": "50 EMA or",
+          "confidence": 0.887
+        },
+        {
+          "text": "i",
+          "confidence": 0.6127
+        },
+        {
+          "text": "above 100 EMA",
+          "confidence": 0.9632
+        },
+        {
+          "text": "price is trading",
+          "confidence": 0.8993
+        },
+        {
+          "text": "w",
+          "confidence": 0.78
+        },
+        {
+          "text": "crosses above i'",
+          "confidence": 0.8812
+        },
+        {
+          "text": "He",
+          "confidence": 0.581
+        },
+        {
+          "text": "\\",
+          "confidence": 0.9231
+        },
+        {
+          "text": "1",
+          "confidence": 0.7063
+        },
+        {
+          "text": "EXIT",
+          "confidence": 0.9672
+        },
+        {
+          "text": "EXIT",
+          "confidence": 0.9696
+        },
+        {
+          "text": "When 10 EMA",
+          "confidence": 0.9603
+        },
+        {
+          "text": "When 20 EMA",
+          "confidence": 0.9625
+        },
+        {
+          "text": "crosses below",
+          "confidence": 0.9687
+        },
+        {
+          "text": "crosses below",
+          "confidence": 0.9694
+        },
+        {
+          "text": "50 EMA",
+          "confidence": 0.5639
+        },
+        {
+          "text": "5",
+          "confidence": 0.9584
+        },
+        {
+          "text": "|",
+          "confidence": 0.759
+        },
+        {
+          "text": "Y",
+          "confidence": 0.8652
+        }
+      ]
+    },
+    {
+      "seconds": 14.85,
+      "frame": "07-0014.85s.jpg",
+      "lines": [
+        {
+          "text": "OF",
+          "confidence": 0.932
+        },
+        {
+          "text": "ENTRY",
+          "confidence": 0.9665
+        },
+        {
+          "text": "ENTRY",
+          "confidence": 0.9601
+        },
+        {
+          "text": "When 10 EMA",
+          "confidence": 0.9583
+        },
+        {
+          "text": "ol a",
+          "confidence": 0.5921
+        },
+        {
+          "text": "When 8 EMA",
+          "confidence": 0.9464
+        },
+        {
+          "text": "i} Software|",
+          "confidence": 0.728
+        },
+        {
+          "text": "cre above",
+          "confidence": 0.9264
+        },
+        {
+          "text": "21",
+          "confidence": 0.9425
+        },
+        {
+          "text": "crosses above",
+          "confidence": 0.964
+        },
+        {
+          "text": "fis’",
+          "confidence": 0.5968
+        },
+        {
+          "text": "EXIT",
+          "confidence": 0.9696
+        },
+        {
+          "text": "EXIT",
+          "confidence": 0.9685
+        },
+        {
+          "text": "When 10 EMA",
+          "confidence": 0.8608
+        },
+        {
+          "text": "When 8 EMA",
+          "confidence": 0.9596
+        },
+        {
+          "text": "crosses below",
+          "confidence": 0.9682
+        },
+        {
+          "text": "crosses below",
+          "confidence": 0.9672
+        },
+        {
+          "text": "50 EMA",
+          "confidence": 0.7516
+        },
+        {
+          "text": "21EMA",
+          "confidence": 0.901
+        },
+        {
+          "text": "ENTRY",
+          "confidence": 0.9701
+        },
+        {
+          "text": "ENTRY",
+          "confidence": 0.9701
+        },
+        {
+          "text": "When 10 EMA",
+          "confidence": 0.9588
+        },
+        {
+          "text": "When 20 EMA",
+          "confidence": 0.9633
+        },
+        {
+          "text": "crosses above",
+          "confidence": 0.9525
+        },
+        {
+          "text": "50 EMA or",
+          "confidence": 0.887
+        },
+        {
+          "text": "i",
+          "confidence": 0.6127
+        },
+        {
+          "text": "above 100 EMA",
+          "confidence": 0.9632
+        },
+        {
+          "text": "price is trading",
+          "confidence": 0.8993
+        },
+        {
+          "text": "w",
+          "confidence": 0.78
+        },
+        {
+          "text": "crosses above i'",
+          "confidence": 0.8812
+        },
+        {
+          "text": "He",
+          "confidence": 0.581
+        },
+        {
+          "text": "\\",
+          "confidence": 0.9231
+        },
+        {
+          "text": "1",
+          "confidence": 0.7063
+        },
+        {
+          "text": "EXIT",
+          "confidence": 0.9672
+        },
+        {
+          "text": "EXIT",
+          "confidence": 0.9696
+        },
+        {
+          "text": "When 10 EMA",
+          "confidence": 0.9603
+        },
+        {
+          "text": "When 20 EMA",
+          "confidence": 0.9625
+        },
+        {
+          "text": "crosses below",
+          "confidence": 0.9687
+        },
+        {
+          "text": "crosses below",
+          "confidence": 0.9694
+        },
+        {
+          "text": "50 EMA",
+          "confidence": 0.5639
+        },
+        {
+          "text": "5",
+          "confidence": 0.9584
+        },
+        {
+          "text": "|",
+          "confidence": 0.759
+        },
+        {
+          "text": "Y",
+          "confidence": 0.8652
+        }
+      ]
+    }
+  ]
+}

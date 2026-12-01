@@ -1,0 +1,24 @@
+{
+  "index": 414,
+  "creator": "BullsMeet",
+  "url": "https://www.facebook.com/share/r/19WbUd99zf/",
+  "group": "9:17 AM (18)",
+  "directory": "414-bullsmeet-19WbUd99zf",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:19:30.600919+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 794180,
+    "sha256": "d495cfba4d634a7210409963409b027d056aeccdcffec20dd7383e430d62ec2d",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:19:35.223279+00:00"
+  },
+  "title": "753K views · 5.5K reactions | 9 EMA crossed the 21 EMA - buy here? | BullsMeet",
+  "video_id": "1081597377659501",
+  "duration": 19.0,
+  "resolved_url": "https://m.facebook.com/watch/?v=1081597377659501&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.347648+00:00",
+  "review_method": "manual synthesis of the complete saved transcript and caption with inspection of original chart frames; OCR checked against the images where material"
+}

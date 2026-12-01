@@ -1,0 +1,24 @@
+{
+  "index": 189,
+  "creator": "ZynAlgo",
+  "url": "https://www.facebook.com/share/r/1DR8rJzwdx/",
+  "group": "8:51 AM (14)",
+  "directory": "189-zynalgo-1DR8rJzwdx",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:11:04.955733+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 1227986,
+    "sha256": "4d38f00e809d3652c6b39b7ccfae1efbefe333276a223ec855c60e493120433e",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:11:13.908217+00:00"
+  },
+  "title": "43K views · 265 reactions | You Probably Don’t Need Another Indicator | ZynAlgo",
+  "video_id": "1968306830502244",
+  "duration": 12.533,
+  "resolved_url": "https://m.facebook.com/watch/?v=1968306830502244&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.287467+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text, and saved caption; no useful spoken rule set"
+}

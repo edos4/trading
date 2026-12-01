@@ -1,0 +1,11 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0005.56] Here's an EMA trading strategy that I tested 200 times for trading stocks.
+[0005.56–0009.28] First go to the Indicators tab and then add two exponential moving averages.
+[0009.28–0013.40] You're going to make one a 50 EMA and the other a 100 EMA.
+[0013.40–0017.20] Then type in Supertrend Oscillator and add this one by Lux Algo.
+[0017.20–0018.64] The strategy is simple.
+[0018.64–0023.42] You enter once the two EMAs cross and the Supertrend Oscillator changes in color.
+[0023.42–0027.04] So as an example for betting on a move down in the market you would enter here.
+[0027.04–0030.92] You could exit the short position when the histogram on the supertrend oscillator goes
+[0030.92–0031.92] above 33.
+[0031.92–0035.76] And if you wanted to do a long position, you could just do the exact opposite.

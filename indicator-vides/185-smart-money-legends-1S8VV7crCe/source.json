@@ -1,0 +1,24 @@
+{
+  "index": 185,
+  "creator": "Smart Money Legends",
+  "url": "https://www.facebook.com/share/r/1S8VV7crCe/",
+  "group": "8:51 AM (14)",
+  "directory": "185-smart-money-legends-1S8VV7crCe",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:11:00.239660+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 498557,
+    "sha256": "21ddb07fe324faf566f79de75352a8c1ad8609980fd4c2a96858a8a330909b4f",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:11:11.545483+00:00"
+  },
+  "title": "14 reactions · 3 comments | SMART MONEY ANALYSIS | FREE 💎📊 Build a stronger understanding of liquidity, FVGs, displacement and institutional price movement. 🔥🧠 #SMC #ICT #Trading | Smart Money Legends",
+  "video_id": "1480586010570900",
+  "duration": 23.701,
+  "resolved_url": "https://m.facebook.com/watch/?v=1480586010570900&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.286382+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text, and saved caption; no useful spoken rule set"
+}

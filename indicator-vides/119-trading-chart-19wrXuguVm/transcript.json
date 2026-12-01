@@ -1,0 +1,52 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:13:24.092931+00:00",
+  "language": "en",
+  "language_probability": 0.989474356174469,
+  "duration": 28.6534375,
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 5.68,
+      "text": "This is the best, easiest to use, and most profitable buy and sell indicator ever.",
+      "avg_logprob": -0.181,
+      "no_speech_prob": 0.178
+    },
+    {
+      "start": 5.68,
+      "end": 11.68,
+      "text": "Go to Trading View Indicators tab and add two indicators. First one is Supertrend by Kiven.",
+      "avg_logprob": -0.181,
+      "no_speech_prob": 0.178
+    },
+    {
+      "start": 11.68,
+      "end": 16.96,
+      "text": "Then add Elliott Wave Oscillator by Coriu. Now from here is super easy,",
+      "avg_logprob": -0.181,
+      "no_speech_prob": 0.178
+    },
+    {
+      "start": 16.96,
+      "end": 21.84,
+      "text": "it literally tells you when to buy and sell. But wait, you always have to confirm with the",
+      "avg_logprob": -0.181,
+      "no_speech_prob": 0.178
+    },
+    {
+      "start": 21.84,
+      "end": 26.24,
+      "text": "indicator below before entering a trade. If you're gonna short the indicator gotta be",
+      "avg_logprob": -0.181,
+      "no_speech_prob": 0.178
+    },
+    {
+      "start": 26.24,
+      "end": 30.56,
+      "text": "red if you want to long it has to be",
+      "avg_logprob": -0.406,
+      "no_speech_prob": 0.571
+    }
+  ]
+}

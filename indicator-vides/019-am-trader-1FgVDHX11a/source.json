@@ -1,0 +1,24 @@
+{
+  "index": 19,
+  "creator": "AM Trader",
+  "url": "https://www.facebook.com/share/v/1FgVDHX11a/",
+  "group": "8:36 AM (5)",
+  "directory": "019-am-trader-1FgVDHX11a",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T12:52:43.266255+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 14436409,
+    "sha256": "5f8ca6c9528052aa6ece048c091c6b64f3c4cef2d49712906527d50667f39596",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T12:52:50.853600+00:00"
+  },
+  "title": "ssstik.io 1793183097875",
+  "video_id": "1681084846863002",
+  "duration": 898.705,
+  "resolved_url": "https://m.facebook.com/watch/?v=1681084846863002&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.234825+00:00",
+  "review_method": "manual reading of the complete machine transcript in timestamped sections, supported by recognized screen text; the generic repost caption contains no method-specific detail"
+}

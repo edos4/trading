@@ -1,0 +1,717 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Only Pro Traders",
+          "confidence": 0.963
+        },
+        {
+          "text": "can answer this:",
+          "confidence": 0.9561
+        },
+        {
+          "text": "(Would you here BUY or SELL?)",
+          "confidence": 0.9652
+        },
+        {
+          "text": "Resistance",
+          "confidence": 0.9659
+        },
+        {
+          "text": "1,316.00",
+          "confidence": 0.9591
+        },
+        {
+          "text": "(Lower Highs)",
+          "confidence": 0.9667
+        },
+        {
+          "text": "1,314.00",
+          "confidence": 0.9628
+        },
+        {
+          "text": "1,312.00",
+          "confidence": 0.9657
+        },
+        {
+          "text": "—",
+          "confidence": 0.8424
+        },
+        {
+          "text": "Breakdown",
+          "confidence": 0.9663
+        },
+        {
+          "text": "1,308.00",
+          "confidence": 0.9643
+        },
+        {
+          "text": "(Hi Lows)",
+          "confidence": 0.9658
+        },
+        {
+          "text": "Support",
+          "confidence": 0.966
+        },
+        {
+          "text": "1,306.00",
+          "confidence": 0.9647
+        },
+        {
+          "text": "1,304.00",
+          "confidence": 0.9613
+        },
+        {
+          "text": "1,302.00",
+          "confidence": 0.9639
+        },
+        {
+          "text": "SELL ¥",
+          "confidence": 0.894
+        },
+        {
+          "text": "if it breaks above",
+          "confidence": 0.9642
+        },
+        {
+          "text": "if it breaks below",
+          "confidence": 0.9644
+        },
+        {
+          "text": "the triangle",
+          "confidence": 0.9699
+        },
+        {
+          "text": "the triangle",
+          "confidence": 0.9678
+        },
+        {
+          "text": "@trade_notebook",
+          "confidence": 0.9155
+        }
+      ]
+    },
+    {
+      "seconds": 1.43,
+      "frame": "01-0001.43s.jpg",
+      "lines": [
+        {
+          "text": "Only Pro Traders",
+          "confidence": 0.9635
+        },
+        {
+          "text": "can answer this:",
+          "confidence": 0.958
+        },
+        {
+          "text": "(Would you here BUY or SELL?)",
+          "confidence": 0.9674
+        },
+        {
+          "text": "Resistance",
+          "confidence": 0.9662
+        },
+        {
+          "text": "1,316.00",
+          "confidence": 0.961
+        },
+        {
+          "text": "(Lower Highs)",
+          "confidence": 0.9672
+        },
+        {
+          "text": "1,314.00",
+          "confidence": 0.9672
+        },
+        {
+          "text": "1,312.00",
+          "confidence": 0.9668
+        },
+        {
+          "text": "Breakdown",
+          "confidence": 0.9631
+        },
+        {
+          "text": "1,308.00",
+          "confidence": 0.965
+        },
+        {
+          "text": "(Higher Lows)",
+          "confidence": 0.9685
+        },
+        {
+          "text": "Support",
+          "confidence": 0.9685
+        },
+        {
+          "text": "1,306.00",
+          "confidence": 0.9628
+        },
+        {
+          "text": "1,304.00",
+          "confidence": 0.9606
+        },
+        {
+          "text": "1,302.00",
+          "confidence": 0.9597
+        },
+        {
+          "text": "Buy",
+          "confidence": 0.9252
+        },
+        {
+          "text": "SELL ¥",
+          "confidence": 0.894
+        },
+        {
+          "text": "if it breaks above",
+          "confidence": 0.9645
+        },
+        {
+          "text": "if it breaks below",
+          "confidence": 0.966
+        },
+        {
+          "text": "the triangle",
+          "confidence": 0.9687
+        },
+        {
+          "text": "the triangle",
+          "confidence": 0.9677
+        },
+        {
+          "text": "@trade_notebook",
+          "confidence": 0.9181
+        }
+      ]
+    },
+    {
+      "seconds": 2.86,
+      "frame": "02-0002.86s.jpg",
+      "lines": [
+        {
+          "text": "Only Pro Traders",
+          "confidence": 0.9662
+        },
+        {
+          "text": "can answer this:",
+          "confidence": 0.9611
+        },
+        {
+          "text": "(Would you here BUY or SELL?)",
+          "confidence": 0.9675
+        },
+        {
+          "text": "Resistance",
+          "confidence": 0.9665
+        },
+        {
+          "text": "1,316.00",
+          "confidence": 0.9609
+        },
+        {
+          "text": "(Lower Highs)",
+          "confidence": 0.9648
+        },
+        {
+          "text": "1,314.00",
+          "confidence": 0.9648
+        },
+        {
+          "text": "1,312.00",
+          "confidence": 0.9657
+        },
+        {
+          "text": "— = -----",
+          "confidence": 0.6495
+        },
+        {
+          "text": "Breakdown",
+          "confidence": 0.9657
+        },
+        {
+          "text": "1,308.00",
+          "confidence": 0.9649
+        },
+        {
+          "text": "(Higher Lows)",
+          "confidence": 0.969
+        },
+        {
+          "text": "Support",
+          "confidence": 0.9656
+        },
+        {
+          "text": "1,306.00",
+          "confidence": 0.9646
+        },
+        {
+          "text": "1,304.00",
+          "confidence": 0.9605
+        },
+        {
+          "text": "1,302.00",
+          "confidence": 0.962
+        },
+        {
+          "text": "Buy»",
+          "confidence": 0.6011
+        },
+        {
+          "text": "SELL ¥",
+          "confidence": 0.9064
+        },
+        {
+          "text": "if it breaks above",
+          "confidence": 0.9595
+        },
+        {
+          "text": "if it breaks below",
+          "confidence": 0.9684
+        },
+        {
+          "text": "the triangle",
+          "confidence": 0.9635
+        },
+        {
+          "text": "the triangle",
+          "confidence": 0.9695
+        },
+        {
+          "text": "@trade_notebook",
+          "confidence": 0.9177
+        }
+      ]
+    },
+    {
+      "seconds": 4.29,
+      "frame": "03-0004.29s.jpg",
+      "lines": [
+        {
+          "text": "Only Pro Traders",
+          "confidence": 0.9643
+        },
+        {
+          "text": "can answer this:",
+          "confidence": 0.9624
+        },
+        {
+          "text": "(Would you here BUY or SELL?)",
+          "confidence": 0.9678
+        },
+        {
+          "text": "Resistance",
+          "confidence": 0.9666
+        },
+        {
+          "text": "1,316.00",
+          "confidence": 0.9605
+        },
+        {
+          "text": "(Lower Highs)",
+          "confidence": 0.9526
+        },
+        {
+          "text": "1,314.00",
+          "confidence": 0.9587
+        },
+        {
+          "text": "1,312.00",
+          "confidence": 0.9589
+        },
+        {
+          "text": "By",
+          "confidence": 0.7251
+        },
+        {
+          "text": "Breakdown",
+          "confidence": 0.9656
+        },
+        {
+          "text": "1,308.00",
+          "confidence": 0.9645
+        },
+        {
+          "text": "(Higher Lows)",
+          "confidence": 0.9679
+        },
+        {
+          "text": "Support",
+          "confidence": 0.9658
+        },
+        {
+          "text": "1,306.00",
+          "confidence": 0.9651
+        },
+        {
+          "text": "1,304.00",
+          "confidence": 0.9649
+        },
+        {
+          "text": "1,302.00",
+          "confidence": 0.9588
+        },
+        {
+          "text": "SELL ¥",
+          "confidence": 0.866
+        },
+        {
+          "text": "if it breaks above",
+          "confidence": 0.9601
+        },
+        {
+          "text": "if it breaks below",
+          "confidence": 0.9678
+        },
+        {
+          "text": "the triangle",
+          "confidence": 0.9668
+        },
+        {
+          "text": "the triangle",
+          "confidence": 0.9697
+        },
+        {
+          "text": "@trade_notebook",
+          "confidence": 0.9162
+        }
+      ]
+    },
+    {
+      "seconds": 5.72,
+      "frame": "04-0005.72s.jpg",
+      "lines": [
+        {
+          "text": "Only Pro Traders",
+          "confidence": 0.9648
+        },
+        {
+          "text": "can answer this:",
+          "confidence": 0.9603
+        },
+        {
+          "text": "(Would you here BUY or SELL?)",
+          "confidence": 0.9671
+        },
+        {
+          "text": "Resistance",
+          "confidence": 0.9643
+        },
+        {
+          "text": "1,316.00",
+          "confidence": 0.9616
+        },
+        {
+          "text": "(Lower Highs)",
+          "confidence": 0.9632
+        },
+        {
+          "text": "1,314.00",
+          "confidence": 0.9589
+        },
+        {
+          "text": "1,312.00",
+          "confidence": 0.958
+        },
+        {
+          "text": "—",
+          "confidence": 0.5779
+        },
+        {
+          "text": "By",
+          "confidence": 0.7291
+        },
+        {
+          "text": "Breakdown",
+          "confidence": 0.9655
+        },
+        {
+          "text": "1,308.00",
+          "confidence": 0.964
+        },
+        {
+          "text": "(Higher Lows)",
+          "confidence": 0.9688
+        },
+        {
+          "text": "Support",
+          "confidence": 0.9658
+        },
+        {
+          "text": "1,306.00",
+          "confidence": 0.9654
+        },
+        {
+          "text": "1,304.00",
+          "confidence": 0.9629
+        },
+        {
+          "text": "1,302.00",
+          "confidence": 0.9587
+        },
+        {
+          "text": "Buy»",
+          "confidence": 0.7369
+        },
+        {
+          "text": "SELL ¥",
+          "confidence": 0.904
+        },
+        {
+          "text": "if it breaks above",
+          "confidence": 0.9584
+        },
+        {
+          "text": "if it breaks below",
+          "confidence": 0.9674
+        },
+        {
+          "text": "the triangle",
+          "confidence": 0.9667
+        },
+        {
+          "text": "the triangle",
+          "confidence": 0.9697
+        },
+        {
+          "text": "@trade_notebook",
+          "confidence": 0.9208
+        }
+      ]
+    },
+    {
+      "seconds": 7.15,
+      "frame": "05-0007.15s.jpg",
+      "lines": [
+        {
+          "text": "Only Pro Traders",
+          "confidence": 0.9647
+        },
+        {
+          "text": "can answer this:",
+          "confidence": 0.9585
+        },
+        {
+          "text": "(Would you here BUY or SELL?)",
+          "confidence": 0.9681
+        },
+        {
+          "text": "Resistance",
+          "confidence": 0.9668
+        },
+        {
+          "text": "1,316.00",
+          "confidence": 0.9623
+        },
+        {
+          "text": "(Lower Highs)",
+          "confidence": 0.967
+        },
+        {
+          "text": "1,314.00",
+          "confidence": 0.9601
+        },
+        {
+          "text": "1,312.00",
+          "confidence": 0.9596
+        },
+        {
+          "text": "=",
+          "confidence": 0.5539
+        },
+        {
+          "text": "By |",
+          "confidence": 0.6069
+        },
+        {
+          "text": "Breakdown",
+          "confidence": 0.9666
+        },
+        {
+          "text": "1,308.00",
+          "confidence": 0.9638
+        },
+        {
+          "text": "(Higher Lows)",
+          "confidence": 0.968
+        },
+        {
+          "text": "Support",
+          "confidence": 0.9675
+        },
+        {
+          "text": "1,306.00",
+          "confidence": 0.9653
+        },
+        {
+          "text": "1,304.00",
+          "confidence": 0.9592
+        },
+        {
+          "text": "1,302.00",
+          "confidence": 0.962
+        },
+        {
+          "text": "Buy",
+          "confidence": 0.9245
+        },
+        {
+          "text": "SELL ¥",
+          "confidence": 0.9042
+        },
+        {
+          "text": "if it breaks above",
+          "confidence": 0.9585
+        },
+        {
+          "text": "if it breaks below",
+          "confidence": 0.9663
+        },
+        {
+          "text": "the triangle",
+          "confidence": 0.9633
+        },
+        {
+          "text": "the triangle",
+          "confidence": 0.9697
+        },
+        {
+          "text": "@trade_notebook",
+          "confidence": 0.9184
+        }
+      ]
+    },
+    {
+      "seconds": 8.58,
+      "frame": "06-0008.58s.jpg",
+      "lines": [
+        {
+          "text": "Only Pro Traders",
+          "confidence": 0.9644
+        },
+        {
+          "text": "can answer this:",
+          "confidence": 0.9564
+        },
+        {
+          "text": "(Would you here BUY or SELL?)",
+          "confidence": 0.9683
+        },
+        {
+          "text": "Resistance",
+          "confidence": 0.9668
+        },
+        {
+          "text": "1,316.00",
+          "confidence": 0.9623
+        },
+        {
+          "text": "(Lower Highs)",
+          "confidence": 0.967
+        },
+        {
+          "text": "1,314.00",
+          "confidence": 0.9601
+        },
+        {
+          "text": "1,312.00",
+          "confidence": 0.9601
+        },
+        {
+          "text": "=",
+          "confidence": 0.5539
+        },
+        {
+          "text": "By |",
+          "confidence": 0.6069
+        },
+        {
+          "text": "Breakdown",
+          "confidence": 0.9666
+        },
+        {
+          "text": "1,308.00",
+          "confidence": 0.9638
+        },
+        {
+          "text": "(Higher Lows)",
+          "confidence": 0.9685
+        },
+        {
+          "text": "Support",
+          "confidence": 0.9648
+        },
+        {
+          "text": "1,306.00",
+          "confidence": 0.9649
+        },
+        {
+          "text": "1,304.00",
+          "confidence": 0.9592
+        },
+        {
+          "text": "1,302.00",
+          "confidence": 0.9602
+        },
+        {
+          "text": "Buy",
+          "confidence": 0.9245
+        },
+        {
+          "text": "SELL ¥",
+          "confidence": 0.9042
+        },
+        {
+          "text": "if it breaks above",
+          "confidence": 0.9585
+        },
+        {
+          "text": "if it breaks below",
+          "confidence": 0.9663
+        },
+        {
+          "text": "the triangle",
+          "confidence": 0.9633
+        },
+        {
+          "text": "the triangle",
+          "confidence": 0.9697
+        },
+        {
+          "text": "@trade_notebook",
+          "confidence": 0.9225
+        }
+      ]
+    },
+    {
+      "seconds": 10.01,
+      "frame": "07-0010.01s.jpg",
+      "lines": [
+        {
+          "text": "Only Pro Traders",
+          "confidence": 0.9648
+        },
+        {
+          "text": "can answer this:",
+          "confidence": 0.9605
+        },
+        {
+          "text": "(Would you here BUY or SELL?)",
+          "confidence": 0.9669
+        },
+        {
+          "text": "Resistance",
+          "confidence": 0.9677
+        },
+        {
+          "text": "1,316.00",
+          "confidence": 0.9631
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:27:22.012198+00:00",
+  "language": "en",
+  "language_probability": 0.33991989493370056,
+  "duration": 14.812875,
+  "segments": [
+    {
+      "start": 2.83,
+      "end": 4.83,
+      "text": "Oh",
+      "avg_logprob": -0.741,
+      "no_speech_prob": 0.798
+    }
+  ]
+}

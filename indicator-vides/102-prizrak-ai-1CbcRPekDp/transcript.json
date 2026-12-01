@@ -1,0 +1,199 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:06:23.360222+00:00",
+  "language": "en",
+  "language_probability": 0.9990226030349731,
+  "duration": 105.11675,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Would you buy or sell?",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "You have five seconds to decide.",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 4.0,
+      "end": 10.64,
+      "text": "Alright, time's up.",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 10.64,
+      "end": 13.64,
+      "text": "Now let's break this down step by step.",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 13.64,
+      "end": 16.64,
+      "text": "Prices already delivered a strong bullish expansion,",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 16.64,
+      "end": 20.64,
+      "text": "proving that institutions were willing to pay higher prices.",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 20.64,
+      "end": 23.64,
+      "text": "After this consolidation and break of structure,",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 23.64,
+      "end": 27.64,
+      "text": "the market formed a trend reversal head and shoulders pattern.",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 27.64,
+      "end": 31.64,
+      "text": "Notice that sellers have still not produced a structural shift",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 31.64,
+      "end": 33.64,
+      "text": "that invalidates the bullish trend.",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 33.64,
+      "end": 39.76,
+      "text": "Instead, this bearish move has hunted the stop losses of earlier buyers.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 39.76,
+      "end": 45.96,
+      "text": "As long as the last higher low remains protected, buyers continue to hold the advantage.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 45.96,
+      "end": 49.68,
+      "text": "Right now, prices just tapped the premium zone.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 49.68,
+      "end": 54.12,
+      "text": "If buyers absorb the current selling pressure and give a strong bullish reaction with a",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 54.12,
+      "end": 58.96,
+      "text": "structure shift to the upside, the next objective will likely be the previous swing",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 58.96,
+      "end": 59.96,
+      "text": "high.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 59.96,
+      "end": 66.32,
+      "text": "However, if the market breaks this support level aggressively or after a consolidation,",
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 66.32,
+      "end": 69.76,
+      "text": "that would be a change of character to the downside.",
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 69.76,
+      "end": 72.68,
+      "text": "Now let's see how the market reacts next.",
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 72.68,
+      "end": 77.88,
+      "text": "From this previous higher low, price clearly showed a strong defense, and the market clearly",
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 77.88,
+      "end": 82.52,
+      "text": "gave a structure shift, showing that buyers are gaining control.",
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 82.52,
+      "end": 87.56,
+      "text": "So we enter here for a buy position, place our stop loss below this structure, and",
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 87.56,
+      "end": 91.6,
+      "text": "target at least a 1 to 3 risk to reward.",
+      "avg_logprob": -0.221,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 91.6,
+      "end": 94.92,
+      "text": "Now, let's see what happens next.",
+      "avg_logprob": -0.221,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 94.92,
+      "end": 98.6,
+      "text": "Yes, our target was achieved perfectly.",
+      "avg_logprob": -0.221,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 98.6,
+      "end": 102.4,
+      "text": "Comment prisrack.ai, and we will send you our platform",
+      "avg_logprob": -0.221,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 102.4,
+      "end": 105.8,
+      "text": "to test our signals for five days free.",
+      "avg_logprob": -0.221,
+      "no_speech_prob": 0.005
+    }
+  ]
+}

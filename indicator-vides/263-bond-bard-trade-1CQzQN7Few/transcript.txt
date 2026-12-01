@@ -1,0 +1,21 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0000.80] What is this?
+[0000.80–0001.92] A break of structure.
+[0001.92–0002.88] Exactly.
+[0002.88–0004.08] What do we wait for next?
+[0004.08–0005.28] Liquidity to be swept.
+[0005.28–0005.76] Perfect.
+[0005.76–0006.48] And after that?
+[0006.48–0007.68] A change of character.
+[0007.68–0008.24] Exactly.
+[0008.24–0012.16] Once that happens, what tool are we going to use to find the key entry level?
+[0012.16–0013.60] Fixed range volume profile.
+[0013.60–0014.08] Perfect.
+[0014.08–0015.28] We pull it across the move.
+[0015.28–0016.88] What level are we mainly looking for?
+[0016.88–0017.84] The POC.
+[0017.84–0018.40] Exactly.
+[0018.40–0022.08] So once price comes back and retests the POC, what can we do?
+[0022.08–0023.04] Look for the entry.
+[0023.04–0023.52] Perfect.
+[0023.52–0027.28] We enter on the POC retest and place our stop loss above the liquidity.

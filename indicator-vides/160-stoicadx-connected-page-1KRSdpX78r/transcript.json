@@ -1,0 +1,66 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:20:46.981743+00:00",
+  "language": "en",
+  "language_probability": 0.9782406091690063,
+  "duration": 32.48325,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.24,
+      "text": "The best trades occur after the masses have been stopped out.",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.134
+    },
+    {
+      "start": 4.24,
+      "end": 8.72,
+      "text": "That's because the big fellas up there, they can't press the E button and get in.",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.134
+    },
+    {
+      "start": 8.72,
+      "end": 13.04,
+      "text": "They have to engineer a sea of liquidity for them to get in.",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.134
+    },
+    {
+      "start": 13.04,
+      "end": 19.44,
+      "text": "So even if you don't have the strength to stick your fortitude to buy at the level,",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.134
+    },
+    {
+      "start": 19.44,
+      "end": 24.08,
+      "text": "if you can get in and you can see, lots and lots of people have been stopped out.",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.134
+    },
+    {
+      "start": 24.08,
+      "end": 27.36,
+      "text": "Before you get in, then you're probably on the right side of the trade.",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.134
+    },
+    {
+      "start": 27.36,
+      "end": 29.2,
+      "text": "The good trade is always the hard trade.",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.134
+    },
+    {
+      "start": 29.2,
+      "end": 32.4,
+      "text": "And always, when it's time to buy, you won't want to.",
+      "avg_logprob": -0.258,
+      "no_speech_prob": 0.011
+    }
+  ]
+}

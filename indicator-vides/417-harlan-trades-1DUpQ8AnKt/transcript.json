@@ -1,0 +1,108 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:33:05.410621+00:00",
+  "language": "en",
+  "language_probability": 0.9978393316268921,
+  "duration": 29.8666875,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.8,
+      "text": "Mark the higher low and the higher high.",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.094
+    },
+    {
+      "start": 1.8,
+      "end": 4.0,
+      "text": "Pull the volume profile across the entire move",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.094
+    },
+    {
+      "start": 4.0,
+      "end": 5.44,
+      "text": "and find the POC.",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.094
+    },
+    {
+      "start": 5.44,
+      "end": 8.16,
+      "text": "Now watch what price does when it comes back to that level.",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.094
+    },
+    {
+      "start": 8.16,
+      "end": 9.52,
+      "text": "Taps it perfectly, right?",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.094
+    },
+    {
+      "start": 9.52,
+      "end": 11.6,
+      "text": "Again, mark the higher low and the higher high.",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.094
+    },
+    {
+      "start": 11.6,
+      "end": 14.16,
+      "text": "Volume profile across the move, find the POC.",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.094
+    },
+    {
+      "start": 14.16,
+      "end": 16.56,
+      "text": "Look at how price reacts, and that's all there is to it.",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.094
+    },
+    {
+      "start": 16.56,
+      "end": 19.36,
+      "text": "This volume profile execution model is so simple.",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.094
+    },
+    {
+      "start": 19.36,
+      "end": 21.4,
+      "text": "You just need to know your directional bias.",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.094
+    },
+    {
+      "start": 21.4,
+      "end": 23.72,
+      "text": "Now save this video and go test it for yourself.",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.094
+    },
+    {
+      "start": 23.72,
+      "end": 26.0,
+      "text": "And if you want the 90% win rate gold signals",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.094
+    },
+    {
+      "start": 26.0,
+      "end": 28.32,
+      "text": "we give every day, join the GenWealth community.",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.094
+    },
+    {
+      "start": 28.32,
+      "end": 29.92,
+      "text": "Link in the pinned comment below.",
+      "avg_logprob": -0.308,
+      "no_speech_prob": 0.153
+    }
+  ]
+}

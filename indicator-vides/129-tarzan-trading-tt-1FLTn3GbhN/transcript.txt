@@ -1,0 +1,150 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.72–0006.56] This indicator could show the exact bottom of every dip with incredible accuracy best part
+[0006.56–0011.36] It's completely free to use. Let's see how it works here on the Bitcoin chart
+[0011.36–0014.92] The price is seen dipping then the indicator flashes green
+[0015.16–0021.02] Signaling that this is likely the bottom and that the price will start to reverse if we let the chart play out. What happens?
+[0021.80–0027.20] The price reverses upwards as signaled by the indicator if we had taken a buy position here
+[0027.20–0029.20] That trade would have been very profitable
+[0029.20–0032.28] Let's look at another example.
+[0032.28–0034.00] Here we're looking at Tesla stock.
+[0034.00–0038.60] And again, the price dips and the indicator flashes green, signaling that this is likely
+[0038.60–0039.60] the bottom.
+[0039.60–0041.36] What happens next?
+[0041.36–0044.56] The price reverses upwards, as signaled by the indicator.
+[0044.56–0046.08] Now I know what you're thinking.
+[0046.08–0048.52] This looks too good to be true, right?
+[0048.52–0050.60] But trust me, there's a reason it works.
+[0050.60–0054.40] And in this video, I'll reveal exactly what this indicator is.
+[0054.40–0058.24] Not only that, I'll also reveal how you can use it to time the bottom on any
+[0058.24–0062.66] asset with high accuracy. Let's dive right in.
+[0062.66–0066.88] This video is about an indicator called the Williams Vicks Vicks, created and published
+[0066.88–0071.74] on TradingView by a user named Chris Moody. To add this indicator to your chart, head
+[0071.74–0076.64] over to TradingView, the platform I'm using for this tutorial. Then, load any trading
+[0076.64–0081.44] instrument of your choice. In this example, we're looking at the Ethereum chart.
+[0081.44–0085.48] Next select a time frame. Based on my experience, this indicator works best on
+[0085.48–0088.88] higher timeframes like the 4-hour or daily chart.
+[0088.88–0092.52] For this example, I'll be using the 4-hour timeframe.
+[0092.52–0097.96] Finally click on the Indicators tab and type in C.M. Williams Vix-Vix Fimes Market Bottoms
+[0097.96–0101.44] and select this one created by Chris Moody.
+[0101.44–0105.36] Once it's applied, you can also choose to customize the settings, but I found that
+[0105.36–0109.36] the default settings work best anyway, so just leave it as they are.
+[0109.36–0113.04] So what exactly is this indicator and how does it work?
+[0113.04–0118.42] In short, the VIX-VIX is an indicator designed to identify potential market bottoms by analyzing
+[0118.42–0120.56] volatility in the market.
+[0120.56–0125.12] It works on any asset, whether it's stocks, crypto, or forex.
+[0125.12–0127.68] Looking at it, it's pretty straightforward.
+[0127.68–0132.00] The bars on the indicator measures the volatility of each period.
+[0132.00–0137.26] Longer bars means higher volatility, while shorter bars means lower volatility.
+[0137.26–0140.28] The concept behind this indicator is simple.
+[0140.28–0144.96] It suggests that markets tend to bottom out when volatility is at its highest.
+[0144.96–0151.44] So, when the indicator detects that volatility looks overextended, it flashes green, signaling
+[0151.44–0155.84] that the area could be a potential bottom and that the price could bounce upwards.
+[0155.84–0160.08] Now, even though it's a really good indicator, you shouldn't take trades based on the
+[0160.08–0164.72] signals alone, as there are a couple of problems when used on its own.
+[0164.72–0168.48] First problem is, if you look closely, you'll notice that, while the indicator
+[0168.48–0172.94] succeeds in finding market bottoms in some setups, there are also times where it shows
+[0172.94–0174.46] false signals.
+[0174.46–0178.30] But don't worry, I'll show you how to fix this in just a minute.
+[0178.30–0182.02] Second problem is, when you're trading it live, you might notice the indicator has
+[0182.02–0187.10] a tendency to display multiple green flashes, signaling that the market is bottoming.
+[0187.10–0189.98] Eventually, the price does bounce.
+[0189.98–0193.62] But how are we supposed to know exactly when to buy, if the indicator displays
+[0193.62–0195.30] multiple flashes?
+[0195.30–0200.06] To solve these problems, you have to combine the VIX fix with another indicator.
+[0200.06–0201.38] Here's how.
+[0201.38–0205.22] Go to the Indicators tab again and type in Stochastic.
+[0205.22–0207.40] Click it and apply it to your chart.
+[0207.40–0211.18] Once it's applied, you'll notice that the default settings for the Stochastic can
+[0211.18–0212.82] look cluttered and messy.
+[0212.82–0217.74] That's why I actually have my own custom settings, which makes it look much cleaner.
+[0217.74–0218.90] Like this.
+[0218.90–0222.58] And in my experience, the custom settings give more accurate signals compared to
+[0222.58–0223.98] the default one.
+[0223.98–0229.02] So here's how you can combine both indicators to create a high win rate strategy.
+[0229.02–0234.94] First, we want to wait for the VIX fix to show a green signal, like in this example.
+[0234.94–0239.82] Next, look at the stochastic oscillator and make sure that the blue line crosses into
+[0239.82–0243.62] the oversold levels, which is marked by this line here.
+[0243.62–0247.90] Now, for your entry point, wait for the blue stochastic line to cross above the
+[0247.90–0253.70] orange line, like this, but make sure the candle has closed when the crossover happens.
+[0253.70–0257.90] Once both signals align, you can enter a buy position.
+[0257.90–0261.42] For your stop loss, place it slightly below the last swing low.
+[0261.42–0265.10] Set your take profit at two times your stop loss.
+[0265.10–0268.10] As you can see, the price bounced and hit our profit target.
+[0268.10–0270.34] Let's look at another example.
+[0270.34–0275.38] Here, we see the price moving down and the indicator gives the first green signal.
+[0275.38–0280.02] However, the stochastic isn't in the oversold zone yet, meaning no entry.
+[0280.02–0282.44] So, we wait.
+[0282.44–0287.00] After a couple more green flashes, the blue line of the stochastic finally hits oversold
+[0287.00–0290.64] and crosses above the orange line, confirming our entry.
+[0290.64–0295.08] We can take a buy position, place the stop loss near this swing low, and set the take
+[0295.08–0297.88] profit at two times the stop loss.
+[0297.88–0300.88] As you can see, this is another profitable trade.
+[0300.88–0306.56] Now, keep in mind that this indicator specifically works only for market bottoms.
+[0306.56–0309.52] But that doesn't mean it's limited to finding reversals.
+[0309.52–0312.88] You can also use it for trend continuations as well.
+[0312.88–0318.92] For example, here we can see the price was in an uptrend before forming a minor pullback.
+[0318.92–0324.04] Looking at the VIX fix, it flashes green, and the blue stochastic line is in the oversold
+[0324.04–0325.04] zone.
+[0325.04–0329.80] Shortly after, the orange line crosses above the blue line, confirming a possible bounce
+[0329.80–0335.24] at this point, and right after that happens, price bounced back upwards, continuing
+[0335.24–0336.24] the trend.
+[0336.24–0341.36] So, as long as you spot a downwards movement, whether it's a pure downtrend or just a pullback
+[0341.36–0344.20] in an uptrend, the strategy is still effective.
+[0344.20–0348.68] Now, you might be asking yourself, what if we want to detect market tops instead of
+[0348.68–0349.68] bottoms?
+[0349.68–0352.00] Well, there's actually a way to do that too.
+[0352.00–0357.28] Remember, I mentioned that market bottoms usually happen during high volatility periods.
+[0357.28–0360.80] To find market tops, it's actually the opposite.
+[0360.80–0366.52] A sign of a market top is when price goes up, but volatility, or fear, is low.
+[0366.52–0371.56] The problem is, the VIX-FIX indicator doesn't show signals during low volatility periods.
+[0371.56–0374.84] However, there's another indicator that could do that.
+[0374.84–0379.96] Go to the Indicators section and type in CM Williams, VIX-FIX Find Market Tops and
+[0379.96–0380.96] Bottoms.
+[0380.96–0383.92] Then select this one by Aaron Stone.
+[0383.92–0387.24] This indicator is a modified version of the VIX-FIX.
+[0387.24–0390.92] It's designed to help you find both market tops and bottoms.
+[0390.92–0394.20] For this indicator, the default colors are a bit different.
+[0394.20–0399.28] A green signal shows possible market tops, while a red signal shows possible market
+[0399.28–0401.12] bottoms.
+[0401.12–0405.28] If you compare it with the original VIX fix, you'll notice that the signals for market
+[0405.28–0407.16] bottoms match exactly.
+[0407.16–0411.48] Now, if the default colors seem confusing, you can easily change them through the
+[0411.48–0413.40] indicator settings.
+[0413.40–0417.96] To use this indicator for finding market tops, the process is pretty much the same as finding
+[0417.96–0418.96] bottoms.
+[0418.96–0423.60] First, you'll want to apply the stochastic alongside the indicator, and because we're
+[0423.60–0426.88] finding market tops, you'll want to look for an uptrend.
+[0426.88–0431.74] Then, wait for the indicator to display a green signal, which identifies a potential
+[0431.74–0432.84] market top.
+[0432.84–0437.88] Next, check the stochastic, and make sure the blue line crosses above the overbought
+[0437.88–0441.32] line, which is this line up here, and then wait for it to cross below the
+[0441.32–0442.70] orange line.
+[0442.70–0444.30] This confirms your entry.
+[0444.30–0447.92] Once you've got the confirmation, you can place a short trade here.
+[0447.92–0452.26] Set your stop loss slightly above the swing high of your entry and aim for a take profit
+[0452.26–0454.98] at twice the size of your stop loss.
+[0454.98–0459.14] After that, price began to reverse and hits our profit target.
+[0459.14–0461.18] Now, here's the thing.
+[0461.18–0464.94] From my experience with this indicator, the signals for market bottoms tend to
+[0464.94–0468.26] work much better than the ones for market tops.
+[0468.26–0473.02] Because of this, I usually stick to the original version of the VIX fix, which focuses on
+[0473.02–0475.42] market bottoms only.
+[0475.42–0480.22] Another thing I really like about this indicator is that you don't have to use it as a standalone
+[0480.22–0481.22] strategy.
+[0481.22–0485.30] You can also combine it with your own strategies to further validate your entries.
+[0485.30–0490.26] For example, one method I like to use is combining it with key levels such as order
+[0490.26–0491.26] blocks.
+[0491.26–0492.74] Let me walk you through how to do that.
+[0492.74–0497.64] First, go to the indicator section and type in order blocks detector.
+[0497.64–0502.44] the one by Lux Algo. As you can see, the indicator automatically
+[0502.44–0506.88] detects the nearest order blocks, which are essentially areas where the price might potentially
+[0506.88–0510.32] bounce from. So, here's how we combine the order block
+[0510.32–0516.00] detector with the VIX fix. First, start by identifying a setup where the price retraces
+[0516.00–0519.56] into an order block, as shown in this example.
+[0519.56–0524.16] Next, wait for the VIX fix indicator to display a green signal, which shows a
+[0524.16–0530.00] potential bottom. After that, check if the stochastic is in the oversold zone and ensure
+[0530.00–0535.52] that the blue stochastic line crosses above the orange line. If all signals are aligned,
+[0535.52–0540.16] you can enter a buy position. Next, set your stop loss at the middle line of the order
+[0540.16–0544.72] block and aim for a take profit that's twice the size of your stop loss, or you
+[0544.72–0550.40] can target another order block above. As you can see, this setup results in a nice
+[0550.40–0550.84] profit.

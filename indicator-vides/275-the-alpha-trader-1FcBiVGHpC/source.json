@@ -1,0 +1,24 @@
+{
+  "index": 275,
+  "creator": "The Alpha Trader",
+  "url": "https://www.facebook.com/share/r/1FcBiVGHpC/",
+  "group": "9:08 AM (19)",
+  "directory": "275-the-alpha-trader-1FcBiVGHpC",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:14:47.350221+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 1559818,
+    "sha256": "e335db760aaab0656108734dfa6646b4f1f733f10d90b3eca5124e1ae88c68f7",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:14:52.032344+00:00"
+  },
+  "title": "81K views · 979 reactions | Price action trading #forex #shorts #viralreels #motivation | The Alpha Trader",
+  "video_id": "1633040065071240",
+  "duration": 19.7,
+  "resolved_url": "https://m.facebook.com/watch/?v=1633040065071240&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.309927+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

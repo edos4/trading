@@ -1,0 +1,929 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Exam Date : 2026",
+          "confidence": 0.941
+        },
+        {
+          "text": "BREAKOUT TRADING",
+          "confidence": 0.9635
+        },
+        {
+          "text": "High",
+          "confidence": 0.9697
+        },
+        {
+          "text": "Double Top",
+          "confidence": 0.9667
+        },
+        {
+          "text": "SELL",
+          "confidence": 0.9624
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9641
+        },
+        {
+          "text": "Breakout",
+          "confidence": 0.9585
+        },
+        {
+          "text": "Neckline",
+          "confidence": 0.9421
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9681
+        },
+        {
+          "text": "Move",
+          "confidence": 0.9697
+        },
+        {
+          "text": "Up",
+          "confidence": 0.9696
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9649
+        },
+        {
+          "text": "Distribution",
+          "confidence": 0.9013
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9641
+        },
+        {
+          "text": "|",
+          "confidence": 0.9694
+        },
+        {
+          "text": "Breakout",
+          "confidence": 0.9575
+        },
+        {
+          "text": "BUY",
+          "confidence": 0.9298
+        },
+        {
+          "text": "Break",
+          "confidence": 0.97
+        },
+        {
+          "text": "Higher",
+          "confidence": 0.9649
+        },
+        {
+          "text": "SELL",
+          "confidence": 0.9682
+        },
+        {
+          "text": "Low",
+          "confidence": 0.9633
+        },
+        {
+          "text": "|",
+          "confidence": 0.9224
+        },
+        {
+          "text": "|",
+          "confidence": 0.8649
+        },
+        {
+          "text": "|",
+          "confidence": 0.9585
+        },
+        {
+          "text": "|",
+          "confidence": 0.7637
+        },
+        {
+          "text": "Continuation",
+          "confidence": 0.9671
+        },
+        {
+          "text": "=A",
+          "confidence": 0.7667
+        },
+        {
+          "text": "4H/DAILY",
+          "confidence": 0.6451
+        }
+      ]
+    },
+    {
+      "seconds": 0.7,
+      "frame": "01-0000.70s.jpg",
+      "lines": [
+        {
+          "text": "Exam Date : 2026",
+          "confidence": 0.941
+        },
+        {
+          "text": "BREAKOUT TRADING",
+          "confidence": 0.9646
+        },
+        {
+          "text": "High",
+          "confidence": 0.9696
+        },
+        {
+          "text": "Double Top",
+          "confidence": 0.968
+        },
+        {
+          "text": "SELL",
+          "confidence": 0.9627
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9676
+        },
+        {
+          "text": "Breakout",
+          "confidence": 0.9616
+        },
+        {
+          "text": "Neckline",
+          "confidence": 0.9421
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9688
+        },
+        {
+          "text": "Move",
+          "confidence": 0.9697
+        },
+        {
+          "text": "Up",
+          "confidence": 0.9693
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9636
+        },
+        {
+          "text": "Distribution",
+          "confidence": 0.9013
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9659
+        },
+        {
+          "text": "|",
+          "confidence": 0.9676
+        },
+        {
+          "text": "Breakout",
+          "confidence": 0.9608
+        },
+        {
+          "text": "BUY",
+          "confidence": 0.9195
+        },
+        {
+          "text": "Break",
+          "confidence": 0.97
+        },
+        {
+          "text": "Higher",
+          "confidence": 0.9537
+        },
+        {
+          "text": "SELL",
+          "confidence": 0.9682
+        },
+        {
+          "text": "Low",
+          "confidence": 0.9643
+        },
+        {
+          "text": "|",
+          "confidence": 0.9616
+        },
+        {
+          "text": "Continuation",
+          "confidence": 0.9671
+        },
+        {
+          "text": "=A",
+          "confidence": 0.5674
+        },
+        {
+          "text": "4H/DAILY",
+          "confidence": 0.6451
+        },
+        {
+          "text": "|",
+          "confidence": 0.7483
+        }
+      ]
+    },
+    {
+      "seconds": 1.4,
+      "frame": "02-0001.40s.jpg",
+      "lines": [
+        {
+          "text": "Exam Date : 2026",
+          "confidence": 0.939
+        },
+        {
+          "text": "BREAKOUT TRADING",
+          "confidence": 0.9654
+        },
+        {
+          "text": "High",
+          "confidence": 0.9695
+        },
+        {
+          "text": "Double Top",
+          "confidence": 0.9673
+        },
+        {
+          "text": "SELL",
+          "confidence": 0.9632
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9666
+        },
+        {
+          "text": "Breakout",
+          "confidence": 0.9589
+        },
+        {
+          "text": "Neckline",
+          "confidence": 0.9487
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9683
+        },
+        {
+          "text": "Move",
+          "confidence": 0.9698
+        },
+        {
+          "text": "Up",
+          "confidence": 0.9694
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9666
+        },
+        {
+          "text": "Distribution",
+          "confidence": 0.9388
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9626
+        },
+        {
+          "text": "Breakout",
+          "confidence": 0.9625
+        },
+        {
+          "text": "BUY",
+          "confidence": 0.9399
+        },
+        {
+          "text": "Break",
+          "confidence": 0.97
+        },
+        {
+          "text": "Higher",
+          "confidence": 0.966
+        },
+        {
+          "text": "SELL",
+          "confidence": 0.9672
+        },
+        {
+          "text": "Low",
+          "confidence": 0.9632
+        },
+        {
+          "text": "|",
+          "confidence": 0.8584
+        },
+        {
+          "text": "=A",
+          "confidence": 0.5547
+        },
+        {
+          "text": "Continuation",
+          "confidence": 0.9694
+        },
+        {
+          "text": "=A",
+          "confidence": 0.8267
+        },
+        {
+          "text": "4H/DAILY",
+          "confidence": 0.7504
+        },
+        {
+          "text": "—— |",
+          "confidence": 0.6754
+        }
+      ]
+    },
+    {
+      "seconds": 2.09,
+      "frame": "03-0002.09s.jpg",
+      "lines": [
+        {
+          "text": "Exam Date : 2026",
+          "confidence": 0.9369
+        },
+        {
+          "text": "BREAKOUT TRADING",
+          "confidence": 0.9613
+        },
+        {
+          "text": "High",
+          "confidence": 0.9696
+        },
+        {
+          "text": "Double Top",
+          "confidence": 0.965
+        },
+        {
+          "text": "SELL",
+          "confidence": 0.9621
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9645
+        },
+        {
+          "text": "Breakout",
+          "confidence": 0.9681
+        },
+        {
+          "text": "Neckline",
+          "confidence": 0.9647
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9689
+        },
+        {
+          "text": "|",
+          "confidence": 0.9457
+        },
+        {
+          "text": "Move",
+          "confidence": 0.9697
+        },
+        {
+          "text": "Up",
+          "confidence": 0.9694
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9669
+        },
+        {
+          "text": "Distribution",
+          "confidence": 0.9055
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9631
+        },
+        {
+          "text": "—=_ |",
+          "confidence": 0.764
+        },
+        {
+          "text": "Breakout",
+          "confidence": 0.9659
+        },
+        {
+          "text": "BUY",
+          "confidence": 0.9332
+        },
+        {
+          "text": "Break",
+          "confidence": 0.97
+        },
+        {
+          "text": "Higher",
+          "confidence": 0.9576
+        },
+        {
+          "text": "SELL",
+          "confidence": 0.9681
+        },
+        {
+          "text": "Low",
+          "confidence": 0.9648
+        },
+        {
+          "text": "|",
+          "confidence": 0.6403
+        },
+        {
+          "text": "|",
+          "confidence": 0.8265
+        },
+        {
+          "text": "|",
+          "confidence": 0.9475
+        },
+        {
+          "text": "=A",
+          "confidence": 0.5799
+        },
+        {
+          "text": "Continuation",
+          "confidence": 0.9692
+        },
+        {
+          "text": "=A",
+          "confidence": 0.7501
+        },
+        {
+          "text": "4H/DAILY",
+          "confidence": 0.7799
+        }
+      ]
+    },
+    {
+      "seconds": 2.79,
+      "frame": "04-0002.79s.jpg",
+      "lines": [
+        {
+          "text": "Exam Date : 2026",
+          "confidence": 0.9369
+        },
+        {
+          "text": "BREAKOUT TRADING",
+          "confidence": 0.9613
+        },
+        {
+          "text": "High",
+          "confidence": 0.9696
+        },
+        {
+          "text": "Double Top",
+          "confidence": 0.965
+        },
+        {
+          "text": "SELL",
+          "confidence": 0.9621
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9645
+        },
+        {
+          "text": "Breakout",
+          "confidence": 0.9681
+        },
+        {
+          "text": "Neckline",
+          "confidence": 0.9647
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9689
+        },
+        {
+          "text": "|",
+          "confidence": 0.9457
+        },
+        {
+          "text": "Move",
+          "confidence": 0.9697
+        },
+        {
+          "text": "Up",
+          "confidence": 0.9694
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9669
+        },
+        {
+          "text": "Distribution",
+          "confidence": 0.9055
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9631
+        },
+        {
+          "text": "—=_ |",
+          "confidence": 0.764
+        },
+        {
+          "text": "Breakout",
+          "confidence": 0.9659
+        },
+        {
+          "text": "BUY",
+          "confidence": 0.9332
+        },
+        {
+          "text": "Break",
+          "confidence": 0.97
+        },
+        {
+          "text": "Higher",
+          "confidence": 0.9576
+        },
+        {
+          "text": "SELL",
+          "confidence": 0.9681
+        },
+        {
+          "text": "Low",
+          "confidence": 0.9648
+        },
+        {
+          "text": "|",
+          "confidence": 0.6403
+        },
+        {
+          "text": "|",
+          "confidence": 0.8265
+        },
+        {
+          "text": "|",
+          "confidence": 0.9475
+        },
+        {
+          "text": "=A",
+          "confidence": 0.5799
+        },
+        {
+          "text": "Continuation",
+          "confidence": 0.9692
+        },
+        {
+          "text": "=A",
+          "confidence": 0.7501
+        },
+        {
+          "text": "4H/DAILY",
+          "confidence": 0.7799
+        }
+      ]
+    },
+    {
+      "seconds": 3.49,
+      "frame": "05-0003.49s.jpg",
+      "lines": [
+        {
+          "text": "Exam Date : 2026",
+          "confidence": 0.9414
+        },
+        {
+          "text": "BREAKOUT TRADING",
+          "confidence": 0.9636
+        },
+        {
+          "text": "High",
+          "confidence": 0.9696
+        },
+        {
+          "text": "Double Top",
+          "confidence": 0.9679
+        },
+        {
+          "text": "SELL",
+          "confidence": 0.9629
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9667
+        },
+        {
+          "text": "Breakout",
+          "confidence": 0.9586
+        },
+        {
+          "text": "Neckline",
+          "confidence": 0.945
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9689
+        },
+        {
+          "text": "|",
+          "confidence": 0.9268
+        },
+        {
+          "text": "Move",
+          "confidence": 0.97
+        },
+        {
+          "text": "Up",
+          "confidence": 0.9694
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9599
+        },
+        {
+          "text": "Distribution",
+          "confidence": 0.9266
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9599
+        },
+        {
+          "text": "—=_ |",
+          "confidence": 0.7044
+        },
+        {
+          "text": "Breakout",
+          "confidence": 0.9605
+        },
+        {
+          "text": "BUY",
+          "confidence": 0.9376
+        },
+        {
+          "text": "Break",
+          "confidence": 0.97
+        },
+        {
+          "text": "SELL",
+          "confidence": 0.9673
+        },
+        {
+          "text": "Higher",
+          "confidence": 0.9643
+        },
+        {
+          "text": "Low",
+          "confidence": 0.9626
+        },
+        {
+          "text": "|",
+          "confidence": 0.7701
+        },
+        {
+          "text": "|",
+          "confidence": 0.9396
+        },
+        {
+          "text": "|",
+          "confidence": 0.7119
+        },
+        {
+          "text": "Continuation",
+          "confidence": 0.9686
+        },
+        {
+          "text": "=A",
+          "confidence": 0.7615
+        },
+        {
+          "text": "4H/DAILY",
+          "confidence": 0.6543
+        },
+        {
+          "text": "|",
+          "confidence": 0.8393
+        }
+      ]
+    },
+    {
+      "seconds": 4.19,
+      "frame": "06-0004.19s.jpg",
+      "lines": [
+        {
+          "text": "Exam Date : 2026",
+          "confidence": 0.9386
+        },
+        {
+          "text": "BREAKOUT TRADING",
+          "confidence": 0.9651
+        },
+        {
+          "text": "High",
+          "confidence": 0.9696
+        },
+        {
+          "text": "Double Top",
+          "confidence": 0.9619
+        },
+        {
+          "text": "SELL",
+          "confidence": 0.9645
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9681
+        },
+        {
+          "text": "Breakout",
+          "confidence": 0.955
+        },
+        {
+          "text": "Neckline",
+          "confidence": 0.9361
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9689
+        },
+        {
+          "text": "|",
+          "confidence": 0.9082
+        },
+        {
+          "text": "Move",
+          "confidence": 0.9699
+        },
+        {
+          "text": "Up",
+          "confidence": 0.9693
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9645
+        },
+        {
+          "text": "Distribution",
+          "confidence": 0.9312
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9662
+        },
+        {
+          "text": "Breakout",
+          "confidence": 0.9675
+        },
+        {
+          "text": "BUY",
+          "confidence": 0.9543
+        },
+        {
+          "text": "Break",
+          "confidence": 0.9699
+        },
+        {
+          "text": "Higher",
+          "confidence": 0.9631
+        },
+        {
+          "text": "Low",
+          "confidence": 0.9642
+        },
+        {
+          "text": "|",
+          "confidence": 0.9527
+        },
+        {
+          "text": "|",
+          "confidence": 0.8534
+        },
+        {
+          "text": "Continuation",
+          "confidence": 0.9686
+        },
+        {
+          "text": "=A",
+          "confidence": 0.7841
+        },
+        {
+          "text": "4H/DAILY",
+          "confidence": 0.7494
+        }
+      ]
+    },
+    {
+      "seconds": 4.88,
+      "frame": "07-0004.88s.jpg",
+      "lines": [
+        {
+          "text": "Exam Date : 2026",
+          "confidence": 0.9418
+        },
+        {
+          "text": "BREAKOUT TRADING",
+          "confidence": 0.9642
+        },
+        {
+          "text": "High",
+          "confidence": 0.9694
+        },
+        {
+          "text": "Double Top",
+          "confidence": 0.9619
+        },
+        {
+          "text": "SELL",
+          "confidence": 0.9645
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9636
+        },
+        {
+          "text": "Breakout",
+          "confidence": 0.9593
+        },
+        {
+          "text": "Neckline",
+          "confidence": 0.962
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9686
+        },
+        {
+          "text": "|",
+          "confidence": 0.5909
+        },
+        {
+          "text": "Move",
+          "confidence": 0.9697
+        },
+        {
+          "text": "Up",
+          "confidence": 0.9696
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9629
+        },
+        {
+          "text": "Distribution",
+          "confidence": 0.9306
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9663
+        },
+        {
+          "text": "Breakout",
+          "confidence": 0.9671
+        },
+        {
+          "text": "BUY",
+          "confidence": 0.9478
+        },
+        {
+          "text": "Break",
+          "confidence": 0.97
+        },
+        {
+          "text": "Higher",
+          "confidence": 0.9628
+        },
+        {
+          "text": "Low",
+          "confidence": 0.9642
+        },
+        {
+          "text": "|",
+          "confidence": 0.7752
+        },
+        {
+          "text": "|",
+          "confidence": 0.7853
+        },
+        {
+          "text": "|",
+          "confidence": 0.9228
+        },
+        {
+          "text": "Continuation",
+          "confidence": 0.9686
+        },
+        {
+          "text": "=A",
+          "confidence": 0.7841
+        },
+        {
+          "text": "4H/DAILY",
+          "confidence": 0.6806
+        },
+        {
+          "text": "|",
+          "confidence": 0.7273
+        }
+      ]
+    }
+  ]
+}

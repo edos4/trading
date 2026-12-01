@@ -1,0 +1,553 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "—",
+          "confidence": 0.5864
+        }
+      ]
+    },
+    {
+      "seconds": 1.62,
+      "frame": "01-0001.62s.jpg",
+      "lines": [
+        {
+          "text": "11",
+          "confidence": 0.9043
+        },
+        {
+          "text": "4,345.99",
+          "confidence": 0.9589
+        },
+        {
+          "text": "A",
+          "confidence": 0.8595
+        },
+        {
+          "text": "|",
+          "confidence": 0.8703
+        },
+        {
+          "text": "Entry (4317.31)",
+          "confidence": 0.9657
+        },
+        {
+          "text": "L:94 Total:454 WR:79.3%",
+          "confidence": 0.9187
+        },
+        {
+          "text": "17",
+          "confidence": 0.803
+        },
+        {
+          "text": "D",
+          "confidence": 0.5554
+        },
+        {
+          "text": "10x",
+          "confidence": 0.9653
+        },
+        {
+          "text": "1m",
+          "confidence": 0.8255
+        },
+        {
+          "text": "Dil",
+          "confidence": 0.7553
+        },
+        {
+          "text": "© xX",
+          "confidence": 0.6706
+        },
+        {
+          "text": "XAUUSI",
+          "confidence": 0.7133
+        },
+        {
+          "text": "1m",
+          "confidence": 0.9006
+        },
+        {
+          "text": "cy",
+          "confidence": 0.8309
+        },
+        {
+          "text": "LJ",
+          "confidence": 0.5948
+        },
+        {
+          "text": "B",
+          "confidence": 0.7605
+        },
+        {
+          "text": "Co",
+          "confidence": 0.6621
+        }
+      ]
+    },
+    {
+      "seconds": 3.23,
+      "frame": "02-0003.23s.jpg",
+      "lines": [
+        {
+          "text": "11",
+          "confidence": 0.8766
+        },
+        {
+          "text": "4,345.99",
+          "confidence": 0.9643
+        },
+        {
+          "text": "A aon",
+          "confidence": 0.7755
+        },
+        {
+          "text": "|",
+          "confidence": 0.6648
+        },
+        {
+          "text": "Timefrar",
+          "confidence": 0.5889
+        },
+        {
+          "text": "17",
+          "confidence": 0.7889
+        },
+        {
+          "text": "[",
+          "confidence": 0.654
+        },
+        {
+          "text": "D",
+          "confidence": 0.6024
+        },
+        {
+          "text": "10x",
+          "confidence": 0.9658
+        },
+        {
+          "text": "1m",
+          "confidence": 0.9102
+        },
+        {
+          "text": "Dil",
+          "confidence": 0.7807
+        },
+        {
+          "text": "© xX",
+          "confidence": 0.7185
+        },
+        {
+          "text": "cy",
+          "confidence": 0.8309
+        },
+        {
+          "text": "XAUUSI",
+          "confidence": 0.9085
+        },
+        {
+          "text": "1m",
+          "confidence": 0.9319
+        },
+        {
+          "text": "ooo",
+          "confidence": 0.5977
+        },
+        {
+          "text": "LJ",
+          "confidence": 0.8899
+        },
+        {
+          "text": "B",
+          "confidence": 0.6976
+        },
+        {
+          "text": "Oo",
+          "confidence": 0.7178
+        }
+      ]
+    },
+    {
+      "seconds": 4.85,
+      "frame": "03-0004.85s.jpg",
+      "lines": [
+        {
+          "text": "11",
+          "confidence": 0.8854
+        },
+        {
+          "text": "4,344.92",
+          "confidence": 0.9663
+        },
+        {
+          "text": "|",
+          "confidence": 0.6692
+        },
+        {
+          "text": "W:360 L:94 Total:454",
+          "confidence": 0.9106
+        },
+        {
+          "text": "| M5 M15 [30",
+          "confidence": 0.7123
+        },
+        {
+          "text": "D",
+          "confidence": 0.6186
+        },
+        {
+          "text": "10x",
+          "confidence": 0.9668
+        },
+        {
+          "text": "1m",
+          "confidence": 0.8432
+        },
+        {
+          "text": "Dil",
+          "confidence": 0.7742
+        },
+        {
+          "text": "©",
+          "confidence": 0.9214
+        },
+        {
+          "text": "ooo",
+          "confidence": 0.5977
+        },
+        {
+          "text": "cy",
+          "confidence": 0.7808
+        },
+        {
+          "text": "XAUUSI",
+          "confidence": 0.6921
+        },
+        {
+          "text": "1m",
+          "confidence": 0.9364
+        },
+        {
+          "text": "LJ",
+          "confidence": 0.8842
+        },
+        {
+          "text": "Oo",
+          "confidence": 0.8787
+        }
+      ]
+    },
+    {
+      "seconds": 6.47,
+      "frame": "04-0006.47s.jpg",
+      "lines": [
+        {
+          "text": "11",
+          "confidence": 0.8872
+        },
+        {
+          "text": "Lif",
+          "confidence": 0.5908
+        },
+        {
+          "text": "4,342.37",
+          "confidence": 0.9621
+        },
+        {
+          "text": "W:360 L:94 Total:454 WR:79.3%",
+          "confidence": 0.8457
+        },
+        {
+          "text": "| | M15 |",
+          "confidence": 0.6004
+        },
+        {
+          "text": "0",
+          "confidence": 0.556
+        },
+        {
+          "text": "10x",
+          "confidence": 0.9669
+        },
+        {
+          "text": "1m",
+          "confidence": 0.8995
+        },
+        {
+          "text": "Dil",
+          "confidence": 0.8207
+        },
+        {
+          "text": "&X",
+          "confidence": 0.6323
+        },
+        {
+          "text": "cy",
+          "confidence": 0.8443
+        },
+        {
+          "text": "XAUUSI",
+          "confidence": 0.9075
+        },
+        {
+          "text": "1m",
+          "confidence": 0.892
+        },
+        {
+          "text": "LJ",
+          "confidence": 0.8787
+        },
+        {
+          "text": "Oo",
+          "confidence": 0.8432
+        }
+      ]
+    },
+    {
+      "seconds": 8.08,
+      "frame": "05-0008.08s.jpg",
+      "lines": [
+        {
+          "text": "328.",
+          "confidence": 0.8915
+        },
+        {
+          "text": "q",
+          "confidence": 0.6724
+        },
+        {
+          "text": "bad",
+          "confidence": 0.6859
+        },
+        {
+          "text": "(",
+          "confidence": 0.7037
+        },
+        {
+          "text": "‘Super Indicator |",
+          "confidence": 0.6746
+        },
+        {
+          "text": "j",
+          "confidence": 0.7094
+        },
+        {
+          "text": "Ie",
+          "confidence": 0.5963
+        },
+        {
+          "text": "D|",
+          "confidence": 0.685
+        },
+        {
+          "text": "10x",
+          "confidence": 0.7095
+        },
+        {
+          "text": "im",
+          "confidence": 0.7904
+        },
+        {
+          "text": ">)",
+          "confidence": 0.8882
+        },
+        {
+          "text": "im",
+          "confidence": 0.6181
+        },
+        {
+          "text": "|",
+          "confidence": 0.5708
+        }
+      ]
+    },
+    {
+      "seconds": 9.7,
+      "frame": "06-0009.70s.jpg",
+      "lines": [
+        {
+          "text": "11",
+          "confidence": 0.8845
+        }
+      ]
+    },
+    {
+      "seconds": 11.32,
+      "frame": "07-0011.32s.jpg",
+      "lines": [
+        {
+          "text": "©",
+          "confidence": 0.5595
+        },
+        {
+          "text": "Super Indicator Buy Sell",
+          "confidence": 0.9651
+        },
+        {
+          "text": "1K followers - 1 following - 62 posts",
+          "confidence": 0.9367
+        },
+        {
+          "text": "For more information, please contact:",
+          "confidence": 0.9643
+        },
+        {
+          "text": "Admin: https://linktr.ee/Superindicatorbuysell",
+          "confidence": 0.9242
+        },
+        {
+          "text": "@ Financial Consultant - & 093 678 626",
+          "confidence": 0.9043
+        },
+        {
+          "text": "= Followed by Yun Loemhorn",
+          "confidence": 0.8682
+        },
+        {
+          "text": "Manage",
+          "confidence": 0.9588
+        },
+        {
+          "text": "Message",
+          "confidence": 0.9582
+        },
+        {
+          "text": "Admin quick access",
+          "confidence": 0.9628
+        },
+        {
+          "text": "ag",
+          "confidence": 0.6002
+        },
+        {
+          "text": "quic",
+          "confidence": 0.872
+        },
+        {
+          "text": "n act",
+          "confidence": 0.9379
+        },
+        {
+          "text": "ad using text, phot",
+          "confidence": 0.9632
+        },
+        {
+          "text": "to",
+          "confidence": 0.9694
+        },
+        {
+          "text": "promo",
+          "confidence": 0.9665
+        },
+        {
+          "text": "busine",
+          "confidence": 0.6252
+        },
+        {
+          "text": "Drive people to your Page",
+          "confidence": 0.9625
+        },
+        {
+          "text": "=",
+          "confidence": 0.5746
+        },
+        {
+          "text": "Build tru",
+          "confidence": 0.9645
+        },
+        {
+          "text": "our t",
+          "confidence": 0.9174
+        },
+        {
+          "text": "and, products",
+          "confidence": 0.9268
+        },
+        {
+          "text": "and",
+          "confidence": 0.7522
+        },
+        {
+          "text": "ser",
+          "confidence": 0.7847
+        },
+        {
+          "text": "ces",
+          "confidence": 0.9644
+        },
+        {
+          "text": "by increasing traffic t",
+          "confidence": 0.9459
+        },
+        {
+          "text": "Super Indi",
+          "confidence": 0.9347
+        },
+        {
+          "text": "ator Bu",
+          "confidence": 0.9365
+        },
+        {
+          "text": "All",
+          "confidence": 0.9699
+        },
+        {
+          "text": "Photos",
+          "confidence": 0.9682
+        },
+        {
+          "text": "Reels",
+          "confidence": 0.97
+        },
+        {
+          "text": "Mentions",
+          "confidence": 0.965
+        },
+        {
+          "text": "Details",
+          "confidence": 0.9665
+        },
+        {
+          "text": "Not yet rated (0 reviews)",
+          "confidence": 0.954
+        },
+        {
+          "text": "© Open now",
+          "confidence": 0.9028
+        },
+        {
+          "text": "@",
+          "confidence": 0.8923
+        },
+        {
+          "text": "Home",
+          "confidence": 0.9615
+        },
+        {
+          "text": "Reels",
+          "confidence": 0.9639
+        },
+        {
+          "text": "Friends",
+          "confidence": 0.9612
+        },
+        {
+          "text": "Marketplace",
+          "confidence": 0.9619
+        },
+        {
+          "text": "Notifications",
+          "confidence": 0.9648
+        },
+        {
+          "text": "Profile",
+          "confidence": 0.9699
+        }
+      ]
+    }
+  ]
+}

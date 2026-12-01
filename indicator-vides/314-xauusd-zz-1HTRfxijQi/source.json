@@ -1,0 +1,24 @@
+{
+  "index": 314,
+  "creator": "Xauusd.zz",
+  "url": "https://www.facebook.com/share/r/1HTRfxijQi/",
+  "group": "9:10 AM (18)",
+  "directory": "314-xauusd-zz-1HTRfxijQi",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:16:00.244505+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 812324,
+    "sha256": "3472923a63e83a7efed3b86af2cc7a5a514483a02cc53f72efbaaf6ee486af29",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:16:04.001116+00:00"
+  },
+  "title": "27K views · 463 reactions | Master trading step by step, every day. 7/12/2026 | Xauusd.zz",
+  "video_id": "1579014927018584",
+  "duration": 19.087,
+  "resolved_url": "https://m.facebook.com/watch/?v=1579014927018584&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.320145+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

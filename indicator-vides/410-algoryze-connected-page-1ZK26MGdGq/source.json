@@ -1,0 +1,24 @@
+{
+  "index": 410,
+  "creator": "Algoryze Connected Page",
+  "url": "https://www.facebook.com/share/r/1ZK26MGdGq/",
+  "group": "9:17 AM (18)",
+  "directory": "410-algoryze-connected-page-1ZK26MGdGq",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:19:25.646509+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 2716708,
+    "sha256": "80614478580d66583e75ff0314d288427b95f9c0e79581a5fdf4d3ad3ac3ea39",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:19:50.227495+00:00"
+  },
+  "title": "95K views · 1.5K reactions | Casi todas las operaciones malas empiezan igual: entras sin tener clara la direcciín del día y acabas operando contra el movimiento principal. Ultimate Bias Pro te lo deja marcado en tu gráfica antes de que abras nada. Acceso en el link de la bio. | Algoryze Connected Page",
+  "video_id": "1869597721113509",
+  "duration": 28.721,
+  "resolved_url": "https://m.facebook.com/watch/?v=1869597721113509&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.346595+00:00",
+  "review_method": "manual synthesis of the complete saved transcript and caption with inspection of original chart frames; OCR checked against the images where material"
+}

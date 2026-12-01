@@ -1,0 +1,24 @@
+{
+  "index": 403,
+  "creator": "Grace Jia",
+  "url": "https://www.facebook.com/share/r/1EF1D4QG6B/",
+  "group": "9:16 AM (17)",
+  "directory": "403-grace-jia-1EF1D4QG6B",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:19:03.204104+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 4240061,
+    "sha256": "f54b4f7e119955c5c35f39d99cdaac0808da1ea0a3357f38d77d50fb5787be1a",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:19:08.354696+00:00"
+  },
+  "title": "6K views · 239 reactions | #daytrading | Grace Jia",
+  "video_id": "964919579970922",
+  "duration": 32.041,
+  "resolved_url": "https://m.facebook.com/watch/?v=964919579970922&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.345004+00:00",
+  "review_method": "manual synthesis of the complete saved transcript and caption with inspection of original chart frames; OCR checked against the images where material"
+}

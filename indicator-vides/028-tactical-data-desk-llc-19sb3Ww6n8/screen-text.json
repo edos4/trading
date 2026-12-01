@@ -1,0 +1,653 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "T TACTICAL DATA DESK",
+          "confidence": 0.9403
+        },
+        {
+          "text": "One indicator. turns",
+          "confidence": 0.9523
+        },
+        {
+          "text": "T.",
+          "confidence": 0.8049
+        },
+        {
+          "text": "29,988",
+          "confidence": 0.7743
+        },
+        {
+          "text": "Ny",
+          "confidence": 0.7555
+        },
+        {
+          "text": "29,808",
+          "confidence": 0.7926
+        },
+        {
+          "text": "|",
+          "confidence": 0.6968
+        },
+        {
+          "text": "4",
+          "confidence": 0.7079
+        },
+        {
+          "text": "|",
+          "confidence": 0.7317
+        },
+        {
+          "text": "10:42",
+          "confidence": 0.8789
+        },
+        {
+          "text": "11:04",
+          "confidence": 0.8335
+        },
+        {
+          "text": "11:25",
+          "confidence": 0.7812
+        },
+        {
+          "text": "11:46",
+          "confidence": 0.9344
+        },
+        {
+          "text": "12:68",
+          "confidence": 0.6842
+        }
+      ]
+    },
+    {
+      "seconds": 4.65,
+      "frame": "01-0004.65s.jpg",
+      "lines": [
+        {
+          "text": "T TACTICAL DATA DESK",
+          "confidence": 0.9403
+        },
+        {
+          "text": "One indicator. turns.",
+          "confidence": 0.9467
+        },
+        {
+          "text": "NQ",
+          "confidence": 0.5522
+        },
+        {
+          "text": "TICK",
+          "confidence": 0.9577
+        },
+        {
+          "text": "+26",
+          "confidence": 0.7692
+        },
+        {
+          "text": "aft",
+          "confidence": 0.6588
+        },
+        {
+          "text": "29,908",
+          "confidence": 0.7412
+        },
+        {
+          "text": "iff",
+          "confidence": 0.67
+        },
+        {
+          "text": "a",
+          "confidence": 0.7533
+        },
+        {
+          "text": "29,808",
+          "confidence": 0.8714
+        },
+        {
+          "text": "VWAP",
+          "confidence": 0.9229
+        },
+        {
+          "text": "29,708",
+          "confidence": 0.8762
+        },
+        {
+          "text": "29,608",
+          "confidence": 0.883
+        },
+        {
+          "text": "TOD MACD DIVERGEN",
+          "confidence": 0.8966
+        },
+        {
+          "text": "12",
+          "confidence": 0.9694
+        },
+        {
+          "text": "26",
+          "confidence": 0.9686
+        },
+        {
+          "text": "9)",
+          "confidence": 0.9429
+        },
+        {
+          "text": "10:35",
+          "confidence": 0.8584
+        },
+        {
+          "text": "10:44",
+          "confidence": 0.6535
+        },
+        {
+          "text": "10:52",
+          "confidence": 0.8669
+        },
+        {
+          "text": "11:61",
+          "confidence": 0.7913
+        },
+        {
+          "text": "11:89",
+          "confidence": 0.8644
+        },
+        {
+          "text": "A HIGHER HIGH",
+          "confidence": 0.9415
+        }
+      ]
+    },
+    {
+      "seconds": 9.31,
+      "frame": "02-0009.31s.jpg",
+      "lines": [
+        {
+          "text": "T TACTICAL DATA DESK",
+          "confidence": 0.9407
+        },
+        {
+          "text": "One indicator. turns.",
+          "confidence": 0.9537
+        },
+        {
+          "text": "+26",
+          "confidence": 0.8201
+        },
+        {
+          "text": "al",
+          "confidence": 0.6311
+        },
+        {
+          "text": "wie",
+          "confidence": 0.6029
+        },
+        {
+          "text": "29,908",
+          "confidence": 0.7687
+        },
+        {
+          "text": "+16",
+          "confidence": 0.7246
+        },
+        {
+          "text": "a",
+          "confidence": 0.7118
+        },
+        {
+          "text": "29,808",
+          "confidence": 0.8715
+        },
+        {
+          "text": "VWAP",
+          "confidence": 0.9186
+        },
+        {
+          "text": "29,708",
+          "confidence": 0.8999
+        },
+        {
+          "text": "29,608",
+          "confidence": 0.9234
+        },
+        {
+          "text": "TOD MACD DIVERGEN",
+          "confidence": 0.8875
+        },
+        {
+          "text": "2",
+          "confidence": 0.9634
+        },
+        {
+          "text": "26,",
+          "confidence": 0.9685
+        },
+        {
+          "text": "9)",
+          "confidence": 0.9473
+        },
+        {
+          "text": "LL",
+          "confidence": 0.676
+        },
+        {
+          "text": "“ny",
+          "confidence": 0.5547
+        },
+        {
+          "text": "10:35",
+          "confidence": 0.8697
+        },
+        {
+          "text": "10:44",
+          "confidence": 0.7013
+        },
+        {
+          "text": "10:52",
+          "confidence": 0.8641
+        },
+        {
+          "text": "11:61",
+          "confidence": 0.6674
+        },
+        {
+          "text": "11:89",
+          "confidence": 0.8811
+        },
+        {
+          "text": "AND PRICE SELLS",
+          "confidence": 0.9178
+        }
+      ]
+    },
+    {
+      "seconds": 13.96,
+      "frame": "03-0013.96s.jpg",
+      "lines": [
+        {
+          "text": "T TACTICAL DATA DESK",
+          "confidence": 0.9437
+        },
+        {
+          "text": "One indicator. turns",
+          "confidence": 0.9515
+        },
+        {
+          "text": "Na",
+          "confidence": 0.5593
+        },
+        {
+          "text": "50@ TICK",
+          "confidence": 0.8161
+        },
+        {
+          "text": "+26",
+          "confidence": 0.7908
+        },
+        {
+          "text": "29,908",
+          "confidence": 0.7896
+        },
+        {
+          "text": "+16",
+          "confidence": 0.6644
+        },
+        {
+          "text": "29,808",
+          "confidence": 0.8643
+        },
+        {
+          "text": "29,708",
+          "confidence": 0.806
+        },
+        {
+          "text": "i,",
+          "confidence": 0.5888
+        },
+        {
+          "text": "VWAP",
+          "confidence": 0.9231
+        },
+        {
+          "text": "259,608",
+          "confidence": 0.7373
+        },
+        {
+          "text": "TOD MACD DIVERGENCE",
+          "confidence": 0.916
+        },
+        {
+          "text": "(12",
+          "confidence": 0.9082
+        },
+        {
+          "text": "26",
+          "confidence": 0.9688
+        },
+        {
+          "text": "9)",
+          "confidence": 0.914
+        },
+        {
+          "text": "10:59",
+          "confidence": 0.691
+        },
+        {
+          "text": "11:08",
+          "confidence": 0.6001
+        },
+        {
+          "text": "11:16",
+          "confidence": 0.9664
+        },
+        {
+          "text": "MACD",
+          "confidence": 0.9245
+        }
+      ]
+    },
+    {
+      "seconds": 18.62,
+      "frame": "04-0018.62s.jpg",
+      "lines": [
+        {
+          "text": "T TACTICAL DATA DESK",
+          "confidence": 0.94
+        },
+        {
+          "text": "One indicator. turns.",
+          "confidence": 0.9537
+        },
+        {
+          "text": "TICK",
+          "confidence": 0.9595
+        },
+        {
+          "text": "+26",
+          "confidence": 0.8256
+        },
+        {
+          "text": "29,908",
+          "confidence": 0.7637
+        },
+        {
+          "text": "29,808",
+          "confidence": 0.8363
+        },
+        {
+          "text": "+6",
+          "confidence": 0.7317
+        },
+        {
+          "text": "5",
+          "confidence": 0.5749
+        },
+        {
+          "text": "+",
+          "confidence": 0.9201
+        },
+        {
+          "text": "+",
+          "confidence": 0.9696
+        },
+        {
+          "text": "I",
+          "confidence": 0.629
+        },
+        {
+          "text": "et",
+          "confidence": 0.6395
+        },
+        {
+          "text": "29,708",
+          "confidence": 0.9023
+        },
+        {
+          "text": "VWAP",
+          "confidence": 0.9035
+        },
+        {
+          "text": "29,608",
+          "confidence": 0.7011
+        },
+        {
+          "text": "TOD MACD DIVERGENCE (12,",
+          "confidence": 0.9435
+        },
+        {
+          "text": "26,",
+          "confidence": 0.9683
+        },
+        {
+          "text": "9)",
+          "confidence": 0.942
+        },
+        {
+          "text": "TT",
+          "confidence": 0.6648
+        },
+        {
+          "text": "11:13",
+          "confidence": 0.9443
+        },
+        {
+          "text": "11:22",
+          "confidence": 0.9674
+        },
+        {
+          "text": "11:32",
+          "confidence": 0.9673
+        },
+        {
+          "text": "11:42",
+          "confidence": 0.9629
+        },
+        {
+          "text": "1141",
+          "confidence": 0.6733
+        },
+        {
+          "text": "THEN ONE MORE",
+          "confidence": 0.962
+        }
+      ]
+    },
+    {
+      "seconds": 23.27,
+      "frame": "05-0023.27s.jpg",
+      "lines": [
+        {
+          "text": "T TACTICAL DATA DESK",
+          "confidence": 0.9414
+        },
+        {
+          "text": "One indicator. turns.",
+          "confidence": 0.9518
+        },
+        {
+          "text": "TICK",
+          "confidence": 0.9622
+        },
+        {
+          "text": "+26",
+          "confidence": 0.8302
+        },
+        {
+          "text": "29,908",
+          "confidence": 0.7881
+        },
+        {
+          "text": "29,808",
+          "confidence": 0.7665
+        },
+        {
+          "text": "+82 PTS",
+          "confidence": 0.95
+        },
+        {
+          "text": "29,708",
+          "confidence": 0.8111
+        },
+        {
+          "text": "124 PIS",
+          "confidence": 0.7653
+        },
+        {
+          "text": "VWAP",
+          "confidence": 0.9204
+        },
+        {
+          "text": "29,608",
+          "confidence": 0.9153
+        },
+        {
+          "text": "TOD MACD DIVERGE",
+          "confidence": 0.912
+        },
+        {
+          "text": "12",
+          "confidence": 0.9691
+        },
+        {
+          "text": "26",
+          "confidence": 0.9684
+        },
+        {
+          "text": "9)",
+          "confidence": 0.9355
+        },
+        {
+          "text": "lin.",
+          "confidence": 0.5982
+        }
+      ]
+    },
+    {
+      "seconds": 27.93,
+      "frame": "06-0027.93s.jpg",
+      "lines": [
+        {
+          "text": "ACTICAL DATA DESK",
+          "confidence": 0.947
+        },
+        {
+          "text": "=",
+          "confidence": 0.7311
+        },
+        {
+          "text": "—",
+          "confidence": 0.8021
+        },
+        {
+          "text": "?",
+          "confidence": 0.7293
+        },
+        {
+          "text": "N",
+          "confidence": 0.7909
+        },
+        {
+          "text": "Se",
+          "confidence": 0.5633
+        },
+        {
+          "text": "=<",
+          "confidence": 0.7111
+        },
+        {
+          "text": "TACTIC.",
+          "confidence": 0.6541
+        },
+        {
+          "text": "GEX",
+          "confidence": 0.9309
+        },
+        {
+          "text": "OPERATED.",
+          "confidence": 0.7826
+        },
+        {
+          "text": "U.S. VETERAN",
+          "confidence": 0.9307
+        },
+        {
+          "text": "©",
+          "confidence": 0.844
+        },
+        {
+          "text": "INTEGRITY * SERVICE EXCELLENCE",
+          "confidence": 0.8988
+        },
+        {
+          "text": "EDUCATIONAL ONLY - NOT FINANCIAL ADVICE",
+          "confidence": 0.9472
+        }
+      ]
+    },
+    {
+      "seconds": 32.58,
+      "frame": "07-0032.58s.jpg",
+      "lines": [
+        {
+          "text": "T TACTICAL DATA DESK",
+          "confidence": 0.9426
+        },
+        {
+          "text": "DAT:",
+          "confidence": 0.6044
+        },
+        {
+          "text": "lm",
+          "confidence": 0.5508
+        },
+        {
+          "text": "ay",
+          "confidence": 0.5774
+        },
+        {
+          "text": "\\",
+          "confidence": 0.9162
+        },
+        {
+          "text": "iF",
+          "confidence": 0.6639
+        },
+        {
+          "text": "fl",
+          "confidence": 0.7164
+        },
+        {
+          "text": "S. VETERAN",
+          "confidence": 0.9393
+        },
+        {
+          "text": "TEGRITY",
+          "confidence": 0.9187
+        },
+        {
+          "text": "SERVICE",
+          "confidence": 0.9589
+        },
+        {
+          "text": "EXCELLEN",
+          "confidence": 0.9272
+        },
+        {
+          "text": "/SYSTEM AT",
+          "confidence": 0.8751
+        },
+        {
+          "text": "www.tacticaldatadesk.com",
+          "confidence": 0.9188
+        },
+        {
+          "text": "EDUCATIONAL ONLY - NOT FINANCIAL ADVICE",
+          "confidence": 0.9458
+        }
+      ]
+    }
+  ]
+}

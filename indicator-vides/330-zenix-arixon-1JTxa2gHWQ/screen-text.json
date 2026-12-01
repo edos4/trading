@@ -1,0 +1,201 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Wolf Wave Pattern",
+          "confidence": 0.9657
+        },
+        {
+          "text": "Target",
+          "confidence": 0.97
+        },
+        {
+          "text": "Entry in this area",
+          "confidence": 0.9649
+        }
+      ]
+    },
+    {
+      "seconds": 2.36,
+      "frame": "01-0002.36s.jpg",
+      "lines": [
+        {
+          "text": "Wolf Wave Pattern",
+          "confidence": 0.9629
+        },
+        {
+          "text": "Target",
+          "confidence": 0.97
+        },
+        {
+          "text": "Ww",
+          "confidence": 0.6483
+        },
+        {
+          "text": "Entry in this area",
+          "confidence": 0.9578
+        },
+        {
+          "text": "ao",
+          "confidence": 0.6959
+        }
+      ]
+    },
+    {
+      "seconds": 4.73,
+      "frame": "02-0004.73s.jpg",
+      "lines": [
+        {
+          "text": "Wolf Wave Pattern",
+          "confidence": 0.9629
+        },
+        {
+          "text": "Target",
+          "confidence": 0.97
+        },
+        {
+          "text": "Ww",
+          "confidence": 0.6385
+        },
+        {
+          "text": "Entry in this area",
+          "confidence": 0.9617
+        }
+      ]
+    },
+    {
+      "seconds": 7.09,
+      "frame": "03-0007.09s.jpg",
+      "lines": [
+        {
+          "text": "Wolf Wave Pattern",
+          "confidence": 0.9636
+        },
+        {
+          "text": "Target",
+          "confidence": 0.9683
+        },
+        {
+          "text": "Entry in this area",
+          "confidence": 0.967
+        },
+        {
+          "text": "/",
+          "confidence": 0.6787
+        },
+        {
+          "text": "a",
+          "confidence": 0.7542
+        },
+        {
+          "text": "3-00",
+          "confidence": 0.5667
+        },
+        {
+          "text": "08-00",
+          "confidence": 0.6204
+        },
+        {
+          "text": "ng Paret",
+          "confidence": 0.6375
+        }
+      ]
+    },
+    {
+      "seconds": 9.46,
+      "frame": "04-0009.46s.jpg",
+      "lines": [
+        {
+          "text": "Wolf Wave Pattern",
+          "confidence": 0.9631
+        },
+        {
+          "text": "Target",
+          "confidence": 0.9685
+        },
+        {
+          "text": "Entry in this area",
+          "confidence": 0.967
+        },
+        {
+          "text": "ONG",
+          "confidence": 0.5957
+        }
+      ]
+    },
+    {
+      "seconds": 11.82,
+      "frame": "05-0011.82s.jpg",
+      "lines": [
+        {
+          "text": "Wolf Wave Pattern",
+          "confidence": 0.9647
+        },
+        {
+          "text": "Target",
+          "confidence": 0.9686
+        },
+        {
+          "text": "Entry in this area",
+          "confidence": 0.9648
+        },
+        {
+          "text": "STOP-LOSS",
+          "confidence": 0.9026
+        }
+      ]
+    },
+    {
+      "seconds": 14.19,
+      "frame": "06-0014.19s.jpg",
+      "lines": [
+        {
+          "text": "Wolf Wave Pattern",
+          "confidence": 0.9647
+        },
+        {
+          "text": "Target",
+          "confidence": 0.9686
+        },
+        {
+          "text": "Entry in this area",
+          "confidence": 0.9599
+        },
+        {
+          "text": "——  STOP-LOSS",
+          "confidence": 0.6099
+        }
+      ]
+    },
+    {
+      "seconds": 16.55,
+      "frame": "07-0016.55s.jpg",
+      "lines": [
+        {
+          "text": "Wolf Wave Pattern",
+          "confidence": 0.9558
+        },
+        {
+          "text": "Target",
+          "confidence": 0.9685
+        },
+        {
+          "text": "Entry in this area",
+          "confidence": 0.9634
+        },
+        {
+          "text": "—— STOP-LOSS",
+          "confidence": 0.8779
+        },
+        {
+          "text": "Pare",
+          "confidence": 0.5723
+        }
+      ]
+    }
+  ]
+}

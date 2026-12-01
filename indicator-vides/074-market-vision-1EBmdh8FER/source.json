@@ -1,0 +1,24 @@
+{
+  "index": 74,
+  "creator": "Market Vision",
+  "url": "https://www.facebook.com/share/v/1EBmdh8FER/",
+  "group": "8:43 AM (14)",
+  "directory": "074-market-vision-1EBmdh8FER",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:01:11.301636+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 244010,
+    "sha256": "d91596648857fbb067ad2202a7eb92f8bbaf9ace213f20f4f4bf2864c1be98b7",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:01:23.160247+00:00"
+  },
+  "title": "91K views · 867 reactions | Accumulation & Entry Setup 📈 ​Catching a trend reversal isn't about guessing the bottom—it's about reading the market structure. #DXY #DollarIndex #USDIndex #ForexTrading #SmartMoneyConcepts | Market Vision",
+  "video_id": "1350356463436644",
+  "duration": 5.04,
+  "resolved_url": "https://m.facebook.com/watch/?v=1350356463436644&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.253582+00:00",
+  "review_method": "manual inspection of the complete sampled static illustration and saved caption; music transcription was excluded"
+}

@@ -1,0 +1,101 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+o
+1. Look for 4H Trend
+Mon 10 Nov 25 11:00
+[+ Selectbar | D 10x 4h
+Dil
+
+[5.78s frame 01-0005.78s.jpg]
+ee ©
+=
+4...
+ae
+& ©
+is we look
+[+ Selectbar | 10x 4h
+Dil
+
+[11.56s frame 02-0011.56s.jpg]
+ee ©
+=—
+Le
+1. Look for 4H Trend
+2. Look for clear BoS
+[+ Selectbar | D| 10x 4h
+Dil
+
+[17.34s frame 03-0017.34s.jpg]
+2 ee ©
+and lows we’ © 6
+fl
+Mar '25 07:00
+[+ Setect
+
+[23.11s frame 04-0023.11s.jpg]
+=
+2 ee
+4
+& —m © &
+|
+
+[28.89s frame 05-0028.89s.jpg]
+ee
+3
+o+ &
+to the low s
+il
+—
+|
+Wed 05 Mar'25 19:00
+[+ Setect bar
+
+[34.67s frame 06-0034.67s.jpg]
+2 ee ©
+on a fib tool from
+|
+|
+||
+[+ Setect bar | DB DI 10x 4h Dil
+
+[40.45s frame 07-0040.45s.jpg]
+=
+we put entry
+1. Look for 4H Trend
+2.-Look for clear BoS
+3. Identify Imbalance
+4. Wait for retracement
+5. Drag Fibonacci from Low/High to High/Low
+6. Entry at 75, SL at 100, TP at 0
+[+ bar ~
+D DI 10x 4h
+Dil
+
+[46.23s frame 08-0046.23s.jpg]
+our stop at one
+li
+04554
+|
+0.5 (2.
+|
+3679)
+&AE
+4 fe
+[+ Setect bar
+| DB DI 4h
+Dil
+
+[52.00s frame 09-0052.00s.jpg]
+2 ee ©
+price
+ends
+up
+EE
+|
+55.
+03679)
+Setectbar | Dl 10x | Dll
+
+[57.78s frame 10-0057.78s.jpg]
+ee © -~

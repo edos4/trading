@@ -1,0 +1,24 @@
+{
+  "index": 31,
+  "creator": "Trading Mode",
+  "url": "https://www.facebook.com/share/r/1DyxkyZmdA/",
+  "group": "8:37 AM (9)",
+  "directory": "031-trading-mode-1DyxkyZmdA",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T12:55:13.711525+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 1025393,
+    "sha256": "d85fd8a7d28cdea9af02f699a8d129e423ace33b35fb9927a3665b1b32a4b42c",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T12:55:22.084741+00:00"
+  },
+  "title": "1.6K views · 209 reactions | Fear and greed kill accounts. Follow for daily trading lessons. Save this and share it with a trader who needs it. Not financial advice. Trading involves risk. #trading #daytrading #forextrading #stockmarket #tradingtips tradingmindset priceaction riskmanagement tradingpsychology learntotrade | Trading Mode",
+  "video_id": "2108932759828090",
+  "duration": 15.349,
+  "resolved_url": "https://m.facebook.com/watch/?v=2108932759828090&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.240770+00:00",
+  "review_method": "manual inspection of all eight timestamped visual samples; page caption is generic trading psychology and does not describe the actual animation"
+}

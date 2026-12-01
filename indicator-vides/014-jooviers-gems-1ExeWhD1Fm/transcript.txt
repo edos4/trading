@@ -1,0 +1,552 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0004.80] In this video, I'm going to be breaking down the easiest way to start day trading from scratch,
+[0004.80–0009.36] even if you're a complete beginner. And this is the same exact approach that took me from
+[0009.36–0014.24] blowing accounts and losing money to where I'm at today, consistently making over a hundred
+[0014.24–0019.20] thousand dollars every single month from trading. Now look, I know that all sounds so amazing,
+[0019.20–0023.36] but it's important that you first understand that trading is not a get rich quick thing.
+[0023.36–0027.92] It honestly took me over three years of trial and error to get to the point I'm at now.
+[0027.92–0031.52] But if I just had this guide when I first started,
+[0031.52–0034.24] I'm sure I would have gotten here a whole lot faster.
+[0034.24–0036.88] With that being said, let's dive right into this.
+[0038.72–0041.28] Now, first of all, what the heck even is date trading?
+[0041.28–0042.92] So you probably heard like your parents
+[0042.92–0044.44] or like grandparents or stuff,
+[0044.44–0046.96] tend to go buy stocks or you probably see in movies
+[0046.96–0048.84] like Wolf of Wall Street, people buying stocks
+[0048.84–0051.80] and holding it for months or years at a time.
+[0051.80–0054.20] That's cool and all, but it's super boring
+[0054.20–0056.04] and it takes a really long amount of time
+[0056.04–0057.92] and you have to have a bunch of money
+[0057.92–0060.40] to actually be able to see any type of profits.
+[0060.40–0061.96] Day trading is completely different.
+[0061.96–0064.04] With day trading, you're honestly able to get
+[0064.04–0065.64] in and out of trades very fast,
+[0065.64–0068.24] sometimes within a few seconds, a few minutes,
+[0068.24–0069.92] at max a few hours.
+[0069.92–0071.24] And the reason why that's great
+[0071.24–0073.60] is because it allows you to actually make money
+[0073.60–0074.44] a lot faster.
+[0074.44–0076.44] You don't have to wait for three months
+[0076.44–0078.56] just for a stock to go up a little bit.
+[0078.56–0080.00] You can get in and out of trades
+[0080.00–0081.76] and make a good amount of money
+[0081.76–0084.08] without having to spend a whole lot of time
+[0084.08–0086.08] looking at the charts or waiting around.
+[0086.08–0088.68] Another amazing reason that day trading is so good
+[0088.68–0090.16] is because you don't need a bunch of money
+[0090.16–0092.52] to make decent money with day trading.
+[0092.52–0093.72] And later on inside this video,
+[0093.72–0095.52] I'm gonna give you guys a hack
+[0095.52–0097.24] that allows you to actually be able
+[0097.24–0099.52] to use other people's money to trade with
+[0099.52–0100.96] so you don't have to risk your rent money,
+[0100.96–0103.04] your college tuition, your chipotle money,
+[0103.04–0104.04] whatever it is for you.
+[0104.04–0105.72] Like I said, we'll dive deep into that
+[0105.72–0107.16] later on inside of this video.
+[0107.16–0108.04] Now, I'll be honest,
+[0108.04–0110.72] I think there's a few myths around day trading
+[0110.72–0112.12] and I just want to clear them out
+[0112.12–0114.04] before we even get into this video.
+[0114.04–0116.34] First of all, people say day trading is hard.
+[0116.34–0119.28] Day trading is really not as hard as you think it is.
+[0119.28–0120.56] Yes, it is a journey.
+[0120.56–0123.20] Yes, it is something that you have to dedicate time to,
+[0123.20–0124.12] but it's not that hard.
+[0124.12–0125.40] It's actually very simple.
+[0125.40–0126.88] And when you finish this video,
+[0126.88–0128.68] you're gonna see exactly how simple it is
+[0128.68–0130.70] and how easy it is to actually implement
+[0130.70–0132.72] all the things that I talk about inside this video.
+[0132.72–0134.40] I've also heard a bunch that trading
+[0134.40–0135.48] is just like gambling,
+[0135.48–0137.36] and that couldn't be further from the truth.
+[0137.36–0139.54] With gambling, you're just hoping
+[0139.54–0140.56] that something happens.
+[0140.56–0142.36] With trading, you have a system
+[0142.36–0145.62] that has proven data that over a period of time,
+[0145.62–0147.82] this will play out in your favor.
+[0147.82–0150.58] It's more so like you're the casino at that point
+[0150.58–0152.58] versus the gambler when it comes to day trading,
+[0152.58–0154.18] when you're trading with the right system.
+[0154.18–0156.70] Now, we'll get into systems and strategies later on
+[0156.70–0157.54] inside this video.
+[0157.54–0159.86] I'll actually share with you guys my favorite strategy
+[0159.86–0161.28] to use when I'm day trading.
+[0161.28–0162.78] So you don't have to worry about that.
+[0162.78–0165.06] People also think that you need like some crazy
+[0165.06–0167.42] type of setup, like a $10,000 computer
+[0167.42–0170.26] and 13 different screens on your table.
+[0170.26–0171.78] That is a lie.
+[0171.78–0174.38] when I'm traveling and I'm trading from like Dubai
+[0174.38–0176.76] or Thailand or any of these places,
+[0176.76–0178.66] I simply have a laptop or my phone.
+[0178.66–0180.50] I have a lot of traders that trade
+[0180.50–0181.82] straight from this thing right here.
+[0181.82–0183.98] Now, I'll be honest, I wouldn't suggest you learning
+[0183.98–0185.18] how to trade with your phone
+[0185.18–0186.94] because the screen is so small,
+[0186.94–0189.34] but if you need to, you can trade from your phone.
+[0189.34–0192.30] I've made tens, if not hundreds of thousands of dollars
+[0192.30–0193.70] trading from my phone.
+[0193.70–0194.74] I'm saying all this to say,
+[0194.74–0196.42] you don't need a crazy setup.
+[0196.42–0198.82] You don't need a super expensive computer
+[0198.82–0201.26] or 13 different TV screens
+[0201.26–0204.90] As long as your laptop or your PC has Wi-Fi, you are good.
+[0204.90–0206.66] And as long as it's not super laggy,
+[0206.66–0210.74] like it's a fucking 1993 PC, you're good.
+[0210.74–0213.78] But it doesn't have to be anything crazy expensive
+[0213.78–0216.38] or any type of gaming computer or anything like that.
+[0216.38–0219.10] Another huge myth is that it's way too risky
+[0219.10–0221.66] and like you need a whole bunch of money to trade with.
+[0221.66–0223.50] And as I mentioned later on inside this video,
+[0223.50–0225.22] I'm gonna not just discredit that
+[0225.22–0226.78] but show you guys how you don't have
+[0226.78–0228.12] to have a whole bunch of money.
+[0228.12–0230.52] But the whole risk part where people say it's risky,
+[0230.52–0233.62] Anything can be risky if you don't know what you're doing.
+[0233.62–0235.42] That's the point of you watching this video.
+[0235.42–0238.86] That's the point of me sharing my nine years worth of data
+[0238.86–0241.18] and nine years worth of knowledge that I've gotten
+[0241.18–0242.38] from trading these markets.
+[0242.38–0246.18] That way you don't have to have a risky trading career.
+[0246.18–0249.50] You are in complete control of how much money you're risking,
+[0249.50–0251.78] therefore making day trading not risky.
+[0251.78–0252.90] Especially with the system
+[0252.90–0255.02] that we're gonna go over later on inside this video,
+[0255.02–0257.40] you're gonna see just how not risky
+[0257.40–0258.70] trading can actually be.
+[0258.70–0259.86] Now when it comes to day trading,
+[0259.86–0262.14] there's so many things that you can actually day trade.
+[0262.14–0264.90] You can day trade crypto, you can day trade stocks,
+[0264.90–0267.10] you can trade options, Forex,
+[0267.10–0268.90] and then there's something called futures.
+[0268.90–0270.94] Futures is what I personally trade
+[0270.94–0273.66] and what I use you recommend for beginners to trade.
+[0273.66–0276.06] Reason being, it's extremely simple.
+[0276.06–0278.38] It's easy to manage your risk.
+[0278.38–0281.34] Strategies work very well trading futures
+[0281.34–0284.30] and it's not a whole complicated system for you to learn.
+[0284.30–0285.38] So throughout this video,
+[0285.38–0287.64] we're gonna be focusing on futures trading,
+[0287.64–0289.78] but keep in mind, anything you learn in this,
+[0289.78–0290.90] besides like the platforms,
+[0290.90–0292.10] because there'll be different platforms
+[0292.10–0294.14] if you wanna trade other instruments.
+[0294.14–0295.90] But everything you learn in this video
+[0295.90–0298.16] can be applied across other fields.
+[0298.16–0300.74] If you wanna use it to trade crypto, you can.
+[0300.74–0302.42] If you wanna use the straight options, you can.
+[0302.42–0303.26] And I know all this
+[0303.26–0306.02] because originally I actually started trading crypto
+[0306.02–0308.50] and then I traded Forex, then I traded futures,
+[0308.50–0309.70] I trade options as well.
+[0309.70–0312.02] I trade every single market at this point
+[0312.02–0312.94] and they're all the same.
+[0312.94–0314.58] Once you learn the foundation,
+[0314.58–0317.02] the things that we're gonna go over inside this video,
+[0317.02–0319.50] you can use it in any market at all.
+[0319.50–0322.42] Now before we get into the platforms and strategies to use,
+[0322.42–0325.02] there's one important thing that we need to go over
+[0325.02–0327.66] and that is the psychology when it comes to trading.
+[0327.66–0329.58] Trust me, don't skip this part.
+[0329.58–0331.10] If you don't know what I'm talking about,
+[0331.10–0332.98] it is the mental part of trading.
+[0332.98–0335.26] I'll be honest, you can learn how to read charts
+[0335.26–0336.54] which we're gonna get into in this video.
+[0336.54–0338.10] You can learn a strategy
+[0338.10–0339.26] which we're gonna get into in this video.
+[0339.26–0342.82] You can learn literally all the things about trading
+[0342.82–0344.78] in a week or two weeks.
+[0344.78–0347.20] The hard part that takes people sometimes years
+[0347.20–0349.64] to master is the mental game with trading.
+[0349.64–0352.60] And people think that this is some easy thing
+[0352.60–0354.76] where you're just like, no, I'm pretty strong.
+[0354.76–0355.72] I'm really disciplined.
+[0355.72–0357.36] I hear that all the time from my students.
+[0357.36–0359.24] I'm like, yeah, I'm really disciplined person.
+[0359.24–0360.68] I'm not gonna struggle with this.
+[0360.68–0363.18] Everybody struggles with the mental part of trading.
+[0363.18–0365.68] But we're about to dive into the key things
+[0365.68–0367.72] that if you could just focus on and remember
+[0367.72–0369.32] throughout your trading career,
+[0369.32–0372.36] you will skip so many years of failure,
+[0372.36–0374.56] so many years of losing money,
+[0374.56–0377.56] so many years of just trial and tribulations
+[0377.56–0379.12] that you don't wanna have to go through.
+[0379.12–0381.52] So that being said, this is a very important part.
+[0381.52–0383.64] Please pay attention, let's get into it.
+[0383.64–0386.04] So as I mentioned, we're about to go through my eight
+[0386.04–0388.36] principles that have allowed me to teach this
+[0388.36–0391.56] not only for myself to master the mental game of trading,
+[0391.56–0393.52] but also this is exactly what I teach people
+[0393.52–0396.44] inside of my inner circle to go from being unprofitable
+[0396.44–0399.32] into actual consistent traders.
+[0399.32–0400.52] So let's get into it.
+[0400.52–0402.60] This all started with five years of failure.
+[0402.60–0405.08] Realistically, I never knew that the mental game
+[0405.08–0406.94] was such a huge part of trading.
+[0406.94–0410.40] But realistically, in order to be successful in trading,
+[0410.40–0412.84] you have to focus 80% of your efforts
+[0412.84–0415.72] on the mental part of trading and the psychology of trading
+[0415.72–0417.92] and only 20% of it on technical,
+[0417.92–0420.52] which technical is simply just like the charts
+[0420.52–0422.60] or the candlesticks or the different strategies.
+[0422.60–0424.36] Now before we hop into the principles,
+[0424.36–0425.52] this is what I've noticed
+[0425.52–0428.32] from teaching over 40,000 people how to trade.
+[0428.32–0430.40] This is why most beginners fail.
+[0430.40–0432.72] Number one, they fail because of their emotions.
+[0432.72–0437.12] Their emotions cause them to cut their trades way too short.
+[0437.12–0438.72] It causes them to be too greedy
+[0438.72–0441.40] and try and make way more money than they were supposed to.
+[0441.40–0444.40] It causes them to revenge trade and blow up their account,
+[0444.40–0446.48] simply put, when they lose a trade,
+[0446.48–0447.96] they try and make the money back,
+[0447.96–0450.08] lose more trade, try and make the money back again,
+[0450.08–0451.60] lose more trade, and they end up losing
+[0451.60–0453.08] all of the money inside of their account.
+[0453.08–0454.56] These are all the things that I noticed
+[0454.56–0456.08] with most beginners.
+[0456.08–0457.32] It's that emotional part
+[0457.32–0459.40] that absolutely has them in a choke hold.
+[0459.40–0461.08] But don't worry, eight Pinchables
+[0461.08–0463.40] are about to dive through that and fix all that.
+[0463.40–0466.72] Now, the next thing I notice is that they have no plan.
+[0466.72–0469.12] They think this is gambling, like I was mentioning before,
+[0469.12–0470.46] they think you can come in here,
+[0470.46–0472.38] just press buttons and make a bunch of money.
+[0472.38–0473.36] That's not how it works.
+[0473.36–0476.56] You need to treat trading like it is a business.
+[0476.56–0478.00] You need to have a plan.
+[0478.00–0480.04] Most beginners, they have no plan,
+[0480.04–0482.94] no entry, no exit, no risk.
+[0482.94–0485.16] Every trade, they're literally just guessing on.
+[0485.16–0487.88] They're just doing things sporadically.
+[0487.88–0490.50] And then the third thing is that they're over trading.
+[0490.50–0494.10] They confuse the amount of trades that they take
+[0494.10–0496.18] with the amount of money that they're going to make.
+[0496.18–0497.74] That's not the case.
+[0497.74–0498.78] The more trades you take,
+[0498.78–0501.06] it does not mean the more money you are going to make.
+[0501.06–0503.10] But a lot of new traders think that,
+[0503.10–0505.54] but as I mentioned, that is a trap.
+[0505.54–0507.26] That's not how it works.
+[0507.26–0509.82] All right, so here are my eight principles.
+[0509.82–0511.86] Number one is to follow your plan.
+[0511.86–0514.62] Number two is to trade trading like a business.
+[0514.62–0516.86] Number three, you have to manage your risk.
+[0516.86–0519.94] Number four, you have to actually detach from money.
+[0519.94–0522.78] Number five is the law of large numbers.
+[0522.78–0525.02] Number six is patience and discipline.
+[0525.02–0527.18] Number seven is you have to back test.
+[0527.18–0529.06] Number eight is you need to find your people
+[0529.06–0530.42] and have a community.
+[0530.42–0532.82] Now I'm gonna deep dive into all of these right now,
+[0532.82–0535.34] but what I want you guys to do is screenshot this.
+[0535.34–0536.62] This is your cheat sheet.
+[0536.62–0539.58] Put this on your wall, put this on a sticky note
+[0539.58–0541.38] on your computer or something like that.
+[0541.38–0543.62] Have this so you are reminded of the things
+[0543.62–0545.46] that you have to watch out for
+[0545.46–0547.34] and the things you have to focus on.
+[0547.34–0548.94] So just deep diving into number one,
+[0548.94–0550.30] which is following your plan.
+[0550.30–0552.58] A lot of people, as I mentioned, just come into this
+[0552.58–0554.76] and they think they can trade however they want.
+[0554.76–0556.82] No, you need to have a plan.
+[0556.82–0559.06] A plan looks like knowing exactly what strategy
+[0559.06–0560.26] you're going through trade.
+[0560.26–0561.62] We're gonna go over a strategy later on
+[0561.62–0562.64] inside this video.
+[0562.64–0564.62] You know exactly what strategy you're gonna trade.
+[0564.62–0566.50] You know exactly what time of the day
+[0566.50–0568.14] you're gonna be looking for trades.
+[0568.14–0569.82] You know exactly how much money
+[0569.82–0571.64] you're gonna risk per trade.
+[0571.64–0573.54] You know exactly how many trades
+[0573.54–0574.78] you're gonna take per day.
+[0574.78–0577.66] You have all of this planned around and you have structure
+[0577.66–0579.54] around the way that you trade.
+[0579.54–0582.22] This stops you from just making impulsive decisions
+[0582.22–0584.06] and impulsive moves.
+[0584.06–0586.28] Number two, trade like a business.
+[0586.28–0587.60] Now, what do I mean by this?
+[0587.60–0588.70] This is not a hobby.
+[0588.70–0591.18] This is not something that you just do on the side
+[0591.18–0592.98] and you hope to make a lot of money with.
+[0592.98–0594.12] That's not how this works.
+[0594.12–0596.26] You need to treat it like a business
+[0596.26–0599.58] that goes into the whole aspect of you showing up
+[0599.58–0601.62] on the charts at the same time every day.
+[0601.62–0604.50] You trading the exact same way every single day.
+[0604.50–0606.90] you having structure in the way that you trade
+[0606.90–0609.22] and not just lolly-dollying around.
+[0609.22–0610.66] I think lolly-dollying is the word.
+[0610.66–0614.46] Lolly-gagging, whatever the heck it is, don't do that.
+[0614.46–0617.22] Now, step number three or cheat sheet number three
+[0617.22–0618.62] is to manage your risk.
+[0618.62–0621.98] As I mentioned earlier, trading can be risky
+[0621.98–0623.50] if you don't control your risk.
+[0623.50–0625.42] You have complete and total control
+[0625.42–0628.02] of the amount of money that you are risking per trade.
+[0628.02–0630.06] You need to have set parameters
+[0630.06–0632.18] on how much money you're allowing yourself
+[0632.18–0634.86] to risk per trade and that's based off the person.
+[0634.86–0636.22] A lot of people will come to me and say,
+[0636.22–0639.02] oh, how much is a good amount to risk per trade?
+[0639.02–0641.50] I can't tell you that, same way I can't tell you
+[0641.50–0643.86] how much you should, I don't know,
+[0643.86–0646.26] give your grandma for Christmas or something.
+[0646.26–0647.50] I'm not pocket watching you,
+[0647.50–0649.02] I don't know how much money you have.
+[0649.02–0651.98] What I tell people is never risk more
+[0651.98–0654.18] than you are happy losing.
+[0654.18–0656.62] Imagine every single time you enter a trade
+[0656.62–0658.14] that the risk amount that you set,
+[0658.14–0660.14] let's say it's $200 on that trade,
+[0660.14–0661.88] meaning if that trade loses,
+[0661.88–0663.28] You'll lose $200.
+[0663.28–0665.36] Just imagine every time you enter the trade
+[0665.36–0667.32] that you just burned $200.
+[0667.32–0669.04] That doesn't mean that you lost the trade automatically.
+[0669.04–0671.48] Just imagine if you, at that moment,
+[0671.48–0674.00] to enter the trade, you burned $200.
+[0674.00–0676.36] If you burning $200 hurts your heart,
+[0676.36–0677.80] makes you stutter a little bit,
+[0677.80–0680.56] makes you get all sweaty and your heart start racing,
+[0680.56–0681.68] that's too much.
+[0681.68–0684.32] If you cut it down and you're like,
+[0684.32–0686.64] okay, I'm only risking $50 per trade.
+[0686.64–0689.16] If $50 doesn't hurt you, that's a good number.
+[0689.16–0693.60] Now number four principle number four is to detach from the money
+[0693.60–0695.84] I know we just talked about risk and things like that
+[0695.96–0699.60] But it's the flip side of it when you don't attach to the money
+[0700.32–0706.68] That allows you to trade the system trade the strategy because what a lot of beginners will end up doing
+[0706.84–0710.92] They will end up looking at the trade that they're in they'll see it's up
+[0710.92–0714.32] Let's say a hundred bucks or 200 bucks and then they're like dang
+[0714.32–0722.08] With that $200 I can go buy a new pair of sneakers and impress that girl or take my girl out on a date or go by this bracelet
+[0722.08–0725.02] Or something like that and they stop looking at the fact that yes
+[0725.02–0728.58] It's up $200 but if this trade wins all the way
+[0728.58–0733.96] I can win $2,000 and they they make themselves cut their trades short
+[0734.48–0738.04] Therefore losing out on the rest of the trades because they're so attached to the money
+[0738.32–0741.72] Don't attach yourself to the money be detached from the money
+[0741.72–0745.16] that way you can just trade the system.
+[0745.16–0747.44] Number five is the law of large numbers.
+[0747.44–0748.46] What does this mean?
+[0748.46–0751.12] So you'll hear probably on social media
+[0751.12–0753.00] or if you haven't seen any trading videos,
+[0753.00–0755.36] you'll hear this word a lot, win rate.
+[0755.36–0757.00] Win rate simply means, okay,
+[0757.00–0758.42] if it has 80% win rate,
+[0758.42–0761.04] you should win eight out of 10 trades.
+[0761.04–0762.32] But that's not the case.
+[0762.32–0764.76] Most of the time, if you have an 80% win rate,
+[0764.76–0766.92] you're not gonna win eight out of 10 trades.
+[0766.92–0768.76] You'll win 80 out of 100 trades
+[0768.76–0771.12] or you'll win 800 out of 1,000 trades.
+[0771.12–0774.34] And what I'm saying is that law of large numbers
+[0774.34–0777.14] means that percentages or win rates
+[0777.14–0779.94] show up over a large period of time,
+[0779.94–0781.60] not a small sample size.
+[0781.60–0784.66] A great analogy for you is if you flip a coin,
+[0784.66–0785.86] there's only heads and tails.
+[0785.86–0788.26] You have a 50% chance of landing on heads
+[0788.26–0790.50] and a 50% chance of landing on tails.
+[0790.50–0792.58] But if you were to go flip a coin right now,
+[0792.58–0795.06] I can almost guarantee you're not gonna land on heads
+[0795.06–0797.18] five times and tails five times.
+[0797.18–0798.66] That's not how it works.
+[0798.66–0803.38] You're probably learning on heads eight times and tails two times or heads three times and
+[0803.38–0805.46] tails seven times, whatever it is.
+[0805.46–0811.86] But the closer or the more flips you do, the closer it's going to get to that 50% ratio.
+[0811.86–0815.70] Like if you flip the coin 10 times, it's not going to be 50-50.
+[0815.70–0819.80] If you flip it 100 times, it's still not going to be 50-50, but it might be closer.
+[0819.80–0825.30] If you flip it 10,000 times, it's going to be very close to 5,000 times was heads
+[0825.30–0827.70] and 5,000 times was tails.
+[0827.70–0830.82] The reason that's so important is because us as traders,
+[0830.82–0833.82] we have to be able to trade long enough
+[0833.82–0836.14] to realize that win rate,
+[0836.14–0838.90] meaning if we blow our account after 10 trades,
+[0838.90–0842.04] we're never gonna get to see the actual benefit
+[0842.04–0843.18] of a high win rate,
+[0843.18–0846.38] because 10 trades doesn't give us our actual win rate,
+[0846.38–0847.22] if that makes sense.
+[0847.22–0848.62] Principle number six,
+[0848.62–0851.42] is you need to have patience and discipline.
+[0851.42–0853.82] Trading most of the time is sitting on your hands
+[0853.82–0855.40] and doing absolutely nothing.
+[0855.40–0858.56] Most of the time, just like a surfer, right?
+[0858.56–0859.76] If you've ever surfed before,
+[0859.76–0863.48] I surfed one time almost died, so I don't surf anymore.
+[0863.48–0865.84] But most of the time, you're sitting there
+[0865.84–0867.68] waiting for a wave to come.
+[0867.68–0871.00] There's only like 6% of the time
+[0871.00–0873.44] when you're actually riding the wave.
+[0873.44–0875.34] Now, same thing when it comes to trading.
+[0875.34–0876.60] Most of the time, you're sitting
+[0876.60–0878.88] and waiting for your setup to happen.
+[0878.88–0881.32] You need to have the patience to wait for it to happen
+[0881.32–0883.76] versus trying to jump into a trade
+[0883.76–0886.16] that's not even part of your strategy.
+[0886.16–0888.40] And you need to have the discipline to do that
+[0888.40–0889.56] and have that patience.
+[0889.56–0891.50] Also, you need to have the discipline
+[0891.50–0893.08] to follow your training plan.
+[0893.08–0895.56] You need to have the discipline to manage your risk,
+[0895.56–0897.72] the discipline to treat trading like a business.
+[0897.72–0899.64] You need patience and discipline
+[0899.64–0901.12] to be a successful day trader.
+[0901.12–0903.52] Principle number seven is you have to back test
+[0903.52–0905.24] and we'll get into how to back test later on
+[0905.24–0906.68] inside this video as well.
+[0906.68–0909.92] But think of back testing as just practice for trading.
+[0909.92–0910.76] And like I said,
+[0910.76–0912.24] we're gonna dive into how to do that later on
+[0912.24–0915.24] but it's very important that you put time into backtesting.
+[0915.24–0917.76] I prefer 30 minutes to an hour a day.
+[0917.76–0920.84] You'll see drastic changes in how confident you are
+[0920.84–0924.76] as a trader and how easy it is for you to actually trade.
+[0924.76–0927.64] Step number eight is to find your people.
+[0927.64–0929.92] Trading can be extremely lonely.
+[0929.92–0931.98] I always suggest every single person
+[0931.98–0932.88] that watches these videos,
+[0932.88–0935.36] if you're interested in getting into day trading,
+[0935.36–0938.16] send this video to your friend, to your family,
+[0938.16–0940.72] to somebody you know that will lock in with you.
+[0940.72–0942.32] And I'm not just saying that so you can share it
+[0942.32–0943.40] and I'll get more views.
+[0943.40–0944.80] Obviously I'll get more views,
+[0944.80–0947.04] but I promise you having somebody else
+[0947.04–0948.62] that's learning this with you,
+[0948.62–0951.64] it makes trading way easier, way less lonely,
+[0951.64–0953.88] because you can bounce ideas off of each other.
+[0953.88–0956.24] You guys can send trades to each other
+[0956.24–0959.28] and look over each other's trading plans,
+[0959.28–0961.60] help each other with different strategies.
+[0961.60–0964.24] Like it's so much better to trade with other people.
+[0964.24–0966.68] I wish when I was first started off trading
+[0966.68–0968.72] that I had other people to do it with.
+[0968.72–0970.60] And that's why I've always said in my videos,
+[0970.60–0973.54] if you're trying to get into trading, share the video,
+[0973.54–0976.64] even if it's not my video, share the video with your friend,
+[0976.64–0980.20] share it with your sibling, your fricking cousin,
+[0980.20–0982.88] your uncle, your grandma, whoever the heck you know
+[0982.88–0984.92] would lock in on it with you
+[0984.92–0986.16] so you guys can learn it together.
+[0986.16–0987.96] You can also go and get a mentor
+[0987.96–0990.32] or join different communities like my inner circle.
+[0990.32–0991.52] There's many different places
+[0991.52–0993.40] where you can get a community of people
+[0993.40–0995.76] who understand what it is that you're trying to do
+[0995.76–0997.28] versus you trading by yourself
+[0997.28–0999.92] and you're trying to talk to your friend about it
+[0999.92–1001.08] and they don't know what the heck you're saying.
+[1001.08–1003.28] They think you're out here, I don't know,
+[1003.28–1004.84] scamming or something, I don't know.
+[1004.84–1008.08] But it's just great having somebody else
+[1008.08–1009.60] that understands what you're going through.
+[1009.60–1011.28] So you guys can bounce ideas off of
+[1011.28–1013.16] and it makes trading a lot less lonely.
+[1013.16–1014.80] So this is the eight principles
+[1014.80–1017.52] that if you can follow these and remember these
+[1017.52–1019.12] and always look back on,
+[1019.12–1021.00] you'll save yourself so much trial and error,
+[1021.00–1023.76] so much losses, so much headaches
+[1023.76–1025.16] when it comes to trading.
+[1025.16–1027.36] So that's why I said, take this screenshot it,
+[1027.36–1029.40] put it on your wall somewhere
+[1029.40–1031.76] just so you remember the things that you're not supposed to do
+[1031.76–1033.84] and also the things that you are supposed to do.
+[1033.84–1035.92] All right, so now that we've went the mental part
+[1035.92–1037.96] of trading, which is extremely important,
+[1037.96–1039.32] now let's get into the fun stuff.
+[1039.32–1041.28] Let's dive into the platforms that you're gonna need,
+[1041.28–1043.46] the different equipment that you're gonna need,
+[1043.46–1044.84] which isn't much at all.
+[1044.84–1046.44] But anyways, let's dive into it.
+[1046.44–1047.68] All right, so here we are.
+[1047.68–1050.36] There's really only two websites that you need.
+[1050.36–1053.20] The first website is tradingview.com.
+[1053.20–1056.20] The second website is tradeovate.com.
+[1056.20–1058.92] Now these two websites do two different things.
+[1058.92–1062.60] Trading view is where you go and plan out your trades.
+[1062.60–1064.36] This is where you'll see your charts,
+[1064.36–1066.72] this is where you'll be able to draw your lines,
+[1066.72–1069.08] where you'll look for your different strategies.
+[1069.08–1072.92] This is where you do all the planning out of your trade.
+[1072.92–1075.16] Now, trade debate is a broker.
+[1075.16–1077.68] A broker simply means that this is where you're actually
+[1077.68–1079.56] going to execute your trades on,
+[1079.56–1081.80] meaning this is where you're gonna press buy or sell,
+[1081.80–1084.72] this is where you're gonna have your trading account on,
+[1084.72–1087.20] meaning the account that you hold money in,
+[1087.20–1089.12] and the account that you're gonna withdraw money out
+[1089.12–1090.96] or withdraw your profits out of,
+[1090.96–1092.44] that's what trade-a-vate is.
+[1092.44–1093.84] Now, trade-a-vate does allow you
+[1093.84–1096.52] to plan out your trades on their system,
+[1096.52–1098.00] but I'm not gonna lie to you, it's very ugly,
+[1098.00–1100.12] I don't like it, this is what it looks like right here.
+[1100.12–1101.90] So, I just go on the platform
+[1101.90–1105.84] to actually just execute my trades, press buy and sell.
+[1105.84–1108.40] We spend most of our time as day traders
+[1108.40–1109.96] right here on TradingView.
+[1109.96–1111.84] And keep in mind, TradingView and trade-a-vate
+[1111.84–1113.44] do have apps on your phones,
+[1113.44–1114.64] you can get on your phone,
+[1114.64–1117.04] on your laptop, they have apps as well.
+[1117.04–1120.12] But as I mentioned, you don't need any crazy type of equipment.
+[1120.12–1123.00] If you have a regular computer, one screen,
+[1123.00–1124.16] that's perfectly fine.
+[1124.16–1126.16] If you have an iPad, that's fine.
+[1126.16–1127.80] Like I said, I don't suggest you learning
+[1127.80–1128.92] how to trade on your phone
+[1128.92–1130.96] just because the screen is so small.
+[1130.96–1133.28] But once you learned it and you know your strategy
+[1133.28–1135.48] and you know exactly when to buy and sell,
+[1135.48–1138.60] there is no reason you can't trade straight from your phone.
+[1138.60–1140.84] Now keep in mind, I'll leave links for all of these
+[1140.84–1142.68] inside the description of this video
+[1142.68–1144.16] so you guys can go straight to them.
+[1144.16–1146.00] All right, so once you've created your trading view
+[1146.00–1149.68] account. This is how you get to the charts. You just hover over products over here and
+[1149.68–1154.36] press super charts. You can do that and it's going to take you to your charting platform
+[1154.36–1159.20] over here. Now I'll put this in full screen right now just you guys can see it very clearly.
+[1159.20–1165.12] What I'm going to do I'm actually going to default this to the defaults. Okay, so this
+[1165.12–1169.04] is probably what your chart looks like. You might have an indicator down here or something
+[1169.04–1172.64] that has like green or red bars. You can just press it and delete it if you want
+[1172.64–1177.20] to look exactly like this, but there's something you need to do first before you actually start
+[1177.20–1181.52] trading. If you come to your settings over here in the top left corner, you'll click it, hover over
+[1181.52–1186.24] your name and go to settings and billing. When it comes to trading futures, you need to purchase
+[1186.24–1190.88] something called the market data subscription. If you don't, all your candlesticks, these are
+[1190.88–1196.48] candlesticks, all your candlesticks will be behind, meaning if you're looking at the chart
+[1196.48–1199.36] at 11 a.m., you're only gonna be seeing CanoSix
+[1199.36–1202.82] that happened at 10.45, so be delayed.
+[1202.82–1204.80] Now how you fix that is you're just going to your settings
+[1204.80–1206.48] like I was showing you, and then you're gonna go
+[1206.48–1210.76] to subscriptions right here, and under real-time market data,
+[1210.76–1213.80] you want to get the CME Group Bundle.
+[1213.80–1215.28] It's gonna be like seven bucks a month
+[1215.28–1218.00] or something like that, but that is what you need
+[1218.00–1220.64] to get that way your CanoSix are not delayed.
+[1220.64–1222.80] A lot of new students that I have kind of struggled
+[1222.80–1223.84] with that, so I wanted to make sure
+[1223.84–1226.16] that I show you guys that you have to do that,
+[1226.16–1228.16] that way your charts are not delayed.
+[1228.16–1230.16] Now I know all this might look super confusing.
+[1230.16–1232.36] You've probably never seen these things
+[1232.36–1233.72] ever in your entire life.
+[1233.72–1235.16] These are called candlesticks.
+[1235.16–1236.36] They're not complicated.
+[1236.36–1238.44] Trust me, I was in the same predicament as you
+[1238.44–1240.32] when I first got into trading.
+[1240.32–1243.28] Everybody made this whole candlestick chart
+[1243.28–1244.88] look so, so complicated,
+[1244.88–1246.52] but I'm about to break it down for you guys
+[1246.52–1248.20] in a very, very simple way
+[1248.20–1251.32] that if you show this to a freaking five-year-old,
+[1251.32–1253.28] they'll be able to start reading charts as well.
+[1253.28–1254.36] Let's get into it.
+[1254.36–1257.96] Alright so you have to realize that one candle is simply just telling you the

@@ -1,0 +1,677 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "After wasting",
+          "confidence": 0.9678
+        },
+        {
+          "text": "in trading",
+          "confidence": 0.9596
+        },
+        {
+          "text": "This one thing changed my whole career",
+          "confidence": 0.9627
+        }
+      ]
+    },
+    {
+      "seconds": 0.97,
+      "frame": "01-0000.97s.jpg",
+      "lines": [
+        {
+          "text": "After wasting",
+          "confidence": 0.9676
+        },
+        {
+          "text": "in trading",
+          "confidence": 0.9595
+        },
+        {
+          "text": "This one thing changed my whole career",
+          "confidence": 0.9591
+        }
+      ]
+    },
+    {
+      "seconds": 1.95,
+      "frame": "02-0001.95s.jpg",
+      "lines": [
+        {
+          "text": "After wasting",
+          "confidence": 0.9643
+        },
+        {
+          "text": "in trading",
+          "confidence": 0.9603
+        },
+        {
+          "text": "This one thing changed my whole career",
+          "confidence": 0.96
+        }
+      ]
+    },
+    {
+      "seconds": 2.92,
+      "frame": "03-0002.92s.jpg",
+      "lines": [
+        {
+          "text": "After wasting",
+          "confidence": 0.9673
+        },
+        {
+          "text": "in trading",
+          "confidence": 0.9602
+        },
+        {
+          "text": "This one thing changed my whole career",
+          "confidence": 0.9631
+        },
+        {
+          "text": "Asia",
+          "confidence": 0.9684
+        },
+        {
+          "text": ">",
+          "confidence": 0.8317
+        },
+        {
+          "text": "Accumulation",
+          "confidence": 0.9687
+        },
+        {
+          "text": "Time",
+          "confidence": 0.9658
+        },
+        {
+          "text": "London",
+          "confidence": 0.9663
+        },
+        {
+          "text": "Manipulation",
+          "confidence": 0.9657
+        },
+        {
+          "text": "New York",
+          "confidence": 0.9643
+        },
+        {
+          "text": "Distribution",
+          "confidence": 0.9695
+        },
+        {
+          "text": "Monday",
+          "confidence": 0.9676
+        },
+        {
+          "text": "Accumulation",
+          "confidence": 0.968
+        },
+        {
+          "text": ">",
+          "confidence": 0.7621
+        },
+        {
+          "text": "Day",
+          "confidence": 0.9691
+        },
+        {
+          "text": "Tuesday",
+          "confidence": 0.9696
+        },
+        {
+          "text": ">",
+          "confidence": 0.826
+        },
+        {
+          "text": "Manipulation",
+          "confidence": 0.9576
+        },
+        {
+          "text": "Wednesday",
+          "confidence": 0.968
+        },
+        {
+          "text": "=",
+          "confidence": 0.6133
+        },
+        {
+          "text": "Distribution",
+          "confidence": 0.9694
+        },
+        {
+          "text": "e",
+          "confidence": 0.9056
+        },
+        {
+          "text": "Monday",
+          "confidence": 0.9693
+        },
+        {
+          "text": "Accumulation",
+          "confidence": 0.9695
+        },
+        {
+          "text": "Tuesday",
+          "confidence": 0.9637
+        },
+        {
+          "text": "Manipulation",
+          "confidence": 0.9694
+        },
+        {
+          "text": "e",
+          "confidence": 0.9101
+        },
+        {
+          "text": "Distribution",
+          "confidence": 0.9694
+        },
+        {
+          "text": "Wednesday —»",
+          "confidence": 0.7769
+        },
+        {
+          "text": "This is your base build on it",
+          "confidence": 0.9243
+        },
+        {
+          "text": "Comment “A/\\\\D\" for PDF Strategy",
+          "confidence": 0.8998
+        }
+      ]
+    },
+    {
+      "seconds": 3.9,
+      "frame": "04-0003.90s.jpg",
+      "lines": [
+        {
+          "text": "After wasting",
+          "confidence": 0.9679
+        },
+        {
+          "text": "in trading",
+          "confidence": 0.9591
+        },
+        {
+          "text": "This one thing changed my whole career",
+          "confidence": 0.9631
+        },
+        {
+          "text": "Asia",
+          "confidence": 0.9694
+        },
+        {
+          "text": "Accumulation",
+          "confidence": 0.9688
+        },
+        {
+          "text": "Time",
+          "confidence": 0.9652
+        },
+        {
+          "text": "London",
+          "confidence": 0.9654
+        },
+        {
+          "text": "Manipulation",
+          "confidence": 0.967
+        },
+        {
+          "text": "New York",
+          "confidence": 0.9664
+        },
+        {
+          "text": ">",
+          "confidence": 0.6217
+        },
+        {
+          "text": "Distribution",
+          "confidence": 0.9697
+        },
+        {
+          "text": "Monday",
+          "confidence": 0.964
+        },
+        {
+          "text": "Accumulation",
+          "confidence": 0.9622
+        },
+        {
+          "text": "Tuesday",
+          "confidence": 0.9694
+        },
+        {
+          "text": "Manipulation",
+          "confidence": 0.9618
+        },
+        {
+          "text": "Day",
+          "confidence": 0.9685
+        },
+        {
+          "text": "Wednesday",
+          "confidence": 0.9673
+        },
+        {
+          "text": "Distribution",
+          "confidence": 0.9682
+        },
+        {
+          "text": "e",
+          "confidence": 0.834
+        },
+        {
+          "text": "Monday",
+          "confidence": 0.9692
+        },
+        {
+          "text": "Accumulation",
+          "confidence": 0.965
+        },
+        {
+          "text": "Tuesday",
+          "confidence": 0.9601
+        },
+        {
+          "text": "Manipulation",
+          "confidence": 0.9618
+        },
+        {
+          "text": "e",
+          "confidence": 0.9239
+        },
+        {
+          "text": "Wednesday —»",
+          "confidence": 0.791
+        },
+        {
+          "text": "Distribution",
+          "confidence": 0.9688
+        },
+        {
+          "text": "This is your base build on it",
+          "confidence": 0.9363
+        },
+        {
+          "text": "Comment for PDF Strategy",
+          "confidence": 0.9556
+        }
+      ]
+    },
+    {
+      "seconds": 4.87,
+      "frame": "05-0004.87s.jpg",
+      "lines": [
+        {
+          "text": "After wasting",
+          "confidence": 0.9672
+        },
+        {
+          "text": "in trading",
+          "confidence": 0.9524
+        },
+        {
+          "text": "This one thing changed my whole career",
+          "confidence": 0.9633
+        },
+        {
+          "text": "Asia",
+          "confidence": 0.9695
+        },
+        {
+          "text": ">",
+          "confidence": 0.8133
+        },
+        {
+          "text": "Accumulation",
+          "confidence": 0.9692
+        },
+        {
+          "text": "Time",
+          "confidence": 0.9629
+        },
+        {
+          "text": "London",
+          "confidence": 0.9657
+        },
+        {
+          "text": "Manipulation",
+          "confidence": 0.9669
+        },
+        {
+          "text": "New York",
+          "confidence": 0.9657
+        },
+        {
+          "text": "Distribution",
+          "confidence": 0.9694
+        },
+        {
+          "text": "Monday",
+          "confidence": 0.9669
+        },
+        {
+          "text": "Accumulation",
+          "confidence": 0.968
+        },
+        {
+          "text": "Day",
+          "confidence": 0.9686
+        },
+        {
+          "text": "Tuesday",
+          "confidence": 0.9687
+        },
+        {
+          "text": "Manipulation",
+          "confidence": 0.9489
+        },
+        {
+          "text": "Wednesday",
+          "confidence": 0.9673
+        },
+        {
+          "text": "Distribution",
+          "confidence": 0.9686
+        },
+        {
+          "text": "e",
+          "confidence": 0.8758
+        },
+        {
+          "text": "Monday",
+          "confidence": 0.97
+        },
+        {
+          "text": "Accumulation",
+          "confidence": 0.9686
+        },
+        {
+          "text": "Tuesday",
+          "confidence": 0.9529
+        },
+        {
+          "text": "Manipulation",
+          "confidence": 0.9663
+        },
+        {
+          "text": "e",
+          "confidence": 0.9157
+        },
+        {
+          "text": "Distribution",
+          "confidence": 0.969
+        },
+        {
+          "text": "Wednesday —»",
+          "confidence": 0.7835
+        },
+        {
+          "text": "This is your base build on it",
+          "confidence": 0.9271
+        },
+        {
+          "text": "Comment “A/\\\\D\" for PDF Strategy",
+          "confidence": 0.8806
+        }
+      ]
+    },
+    {
+      "seconds": 5.84,
+      "frame": "06-0005.84s.jpg",
+      "lines": [
+        {
+          "text": "After wasting",
+          "confidence": 0.9675
+        },
+        {
+          "text": "in trading",
+          "confidence": 0.9543
+        },
+        {
+          "text": "This one thing changed my whole career",
+          "confidence": 0.9618
+        },
+        {
+          "text": "Asia",
+          "confidence": 0.968
+        },
+        {
+          "text": "Accumulation",
+          "confidence": 0.9688
+        },
+        {
+          "text": "Time",
+          "confidence": 0.9654
+        },
+        {
+          "text": "London",
+          "confidence": 0.9677
+        },
+        {
+          "text": "Manipulation",
+          "confidence": 0.9692
+        },
+        {
+          "text": "New York",
+          "confidence": 0.9652
+        },
+        {
+          "text": "Distribution",
+          "confidence": 0.9696
+        },
+        {
+          "text": "Monday",
+          "confidence": 0.9672
+        },
+        {
+          "text": "Accumulation",
+          "confidence": 0.965
+        },
+        {
+          "text": ">",
+          "confidence": 0.6277
+        },
+        {
+          "text": "Day",
+          "confidence": 0.9687
+        },
+        {
+          "text": "Tuesday",
+          "confidence": 0.9678
+        },
+        {
+          "text": "Manipulation",
+          "confidence": 0.9529
+        },
+        {
+          "text": "Wednesday",
+          "confidence": 0.9684
+        },
+        {
+          "text": ">",
+          "confidence": 0.8443
+        },
+        {
+          "text": "Distribution",
+          "confidence": 0.968
+        },
+        {
+          "text": "e",
+          "confidence": 0.8931
+        },
+        {
+          "text": "Monday",
+          "confidence": 0.9689
+        },
+        {
+          "text": "Accumulation",
+          "confidence": 0.9645
+        },
+        {
+          "text": "Tuesday",
+          "confidence": 0.9596
+        },
+        {
+          "text": ">",
+          "confidence": 0.7142
+        },
+        {
+          "text": "Manipulation",
+          "confidence": 0.9634
+        },
+        {
+          "text": "e",
+          "confidence": 0.8994
+        },
+        {
+          "text": "Distribution",
+          "confidence": 0.9687
+        },
+        {
+          "text": "Wednesday —»",
+          "confidence": 0.7457
+        },
+        {
+          "text": "This is your base build on it",
+          "confidence": 0.9374
+        },
+        {
+          "text": "Comment for PDF Strategy",
+          "confidence": 0.9567
+        }
+      ]
+    },
+    {
+      "seconds": 6.82,
+      "frame": "07-0006.82s.jpg",
+      "lines": [
+        {
+          "text": "After wasting",
+          "confidence": 0.9668
+        },
+        {
+          "text": "in trading",
+          "confidence": 0.9575
+        },
+        {
+          "text": "This one thing changed my whole career",
+          "confidence": 0.9586
+        },
+        {
+          "text": "Asia",
+          "confidence": 0.968
+        },
+        {
+          "text": "Accumulation",
+          "confidence": 0.9687
+        },
+        {
+          "text": "Time",
+          "confidence": 0.9656
+        },
+        {
+          "text": "London",
+          "confidence": 0.9677
+        },
+        {
+          "text": "Manipulation",
+          "confidence": 0.9609
+        },
+        {
+          "text": "New York",
+          "confidence": 0.9652
+        },
+        {
+          "text": "Distribution",
+          "confidence": 0.9694
+        },
+        {
+          "text": "Monday",
+          "confidence": 0.9672
+        },
+        {
+          "text": "Accumulation",
+          "confidence": 0.9659
+        },
+        {
+          "text": ">",
+          "confidence": 0.6277
+        },
+        {
+          "text": "Day",
+          "confidence": 0.9692
+        },
+        {
+          "text": "Tuesday",
+          "confidence": 0.9694
+        },
+        {
+          "text": "Manipulation",
+          "confidence": 0.9439
+        },
+        {
+          "text": "Wednesday",
+          "confidence": 0.9675
+        },
+        {
+          "text": ">",
+          "confidence": 0.6194
+        },
+        {
+          "text": "Distribution",
+          "confidence": 0.9571
+        },
+        {
+          "text": "e",
+          "confidence": 0.8451
+        },
+        {
+          "text": "Monday",
+          "confidence": 0.9689
+        },
+        {
+          "text": "Accumulation",
+          "confidence": 0.9649
+        },
+        {
+          "text": "Tuesday",
+          "confidence": 0.9627
+        },
+        {
+          "text": ">",
+          "confidence": 0.6843
+        },
+        {
+          "text": "Manipulation",
+          "confidence": 0.9626
+        },
+        {
+          "text": "e",
+          "confidence": 0.8994
+        },
+        {
+          "text": "Distribution",
+          "confidence": 0.9694
+        },
+        {
+          "text": "Wednesday —»",
+          "confidence": 0.7661
+        },
+        {
+          "text": "This is your base build on it",
+          "confidence": 0.945
+        },
+        {
+          "text": "Comment “A/\\\\D\" for PDF Strategy",
+          "confidence": 0.8794
+        }
+      ]
+    }
+  ]
+}

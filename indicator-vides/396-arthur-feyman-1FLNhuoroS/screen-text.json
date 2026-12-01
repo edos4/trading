@@ -1,0 +1,257 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "I",
+          "confidence": 0.5696
+        },
+        {
+          "text": "i",
+          "confidence": 0.7837
+        },
+        {
+          "text": "(i",
+          "confidence": 0.7217
+        },
+        {
+          "text": "|",
+          "confidence": 0.7707
+        },
+        {
+          "text": "|",
+          "confidence": 0.9589
+        },
+        {
+          "text": "|",
+          "confidence": 0.8851
+        },
+        {
+          "text": "|",
+          "confidence": 0.8572
+        },
+        {
+          "text": "i",
+          "confidence": 0.6712
+        },
+        {
+          "text": "i",
+          "confidence": 0.6058
+        },
+        {
+          "text": "Bl",
+          "confidence": 0.63
+        }
+      ]
+    },
+    {
+      "seconds": 3.58,
+      "frame": "01-0003.58s.jpg",
+      "lines": [
+        {
+          "text": "+",
+          "confidence": 0.856
+        },
+        {
+          "text": "|",
+          "confidence": 0.9656
+        },
+        {
+          "text": "i",
+          "confidence": 0.674
+        },
+        {
+          "text": "il",
+          "confidence": 0.5742
+        },
+        {
+          "text": "|",
+          "confidence": 0.8691
+        },
+        {
+          "text": "|",
+          "confidence": 0.8765
+        },
+        {
+          "text": "‘to POC",
+          "confidence": 0.7435
+        },
+        {
+          "text": "ae",
+          "confidence": 0.5811
+        },
+        {
+          "text": "|",
+          "confidence": 0.945
+        }
+      ]
+    },
+    {
+      "seconds": 7.16,
+      "frame": "02-0007.16s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.9129
+        },
+        {
+          "text": "|",
+          "confidence": 0.9302
+        },
+        {
+          "text": "|",
+          "confidence": 0.5867
+        },
+        {
+          "text": "|",
+          "confidence": 0.9331
+        }
+      ]
+    },
+    {
+      "seconds": 10.74,
+      "frame": "03-0010.74s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.5993
+        },
+        {
+          "text": "| | |",
+          "confidence": 0.862
+        },
+        {
+          "text": "A",
+          "confidence": 0.715
+        },
+        {
+          "text": "\\",
+          "confidence": 0.5728
+        },
+        {
+          "text": "|",
+          "confidence": 0.8757
+        }
+      ]
+    },
+    {
+      "seconds": 14.31,
+      "frame": "04-0014.31s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.764
+        },
+        {
+          "text": "|",
+          "confidence": 0.7572
+        },
+        {
+          "text": "|",
+          "confidence": 0.9363
+        },
+        {
+          "text": "|",
+          "confidence": 0.8334
+        },
+        {
+          "text": "|",
+          "confidence": 0.8351
+        },
+        {
+          "text": "if",
+          "confidence": 0.8281
+        },
+        {
+          "text": "POC",
+          "confidence": 0.8578
+        }
+      ]
+    },
+    {
+      "seconds": 17.89,
+      "frame": "05-0017.89s.jpg",
+      "lines": [
+        {
+          "text": "lat!",
+          "confidence": 0.6044
+        },
+        {
+          "text": "|",
+          "confidence": 0.7067
+        }
+      ]
+    },
+    {
+      "seconds": 21.47,
+      "frame": "06-0021.47s.jpg",
+      "lines": [
+        {
+          "text": "i",
+          "confidence": 0.6979
+        },
+        {
+          "text": "|",
+          "confidence": 0.5649
+        },
+        {
+          "text": "|",
+          "confidence": 0.7084
+        },
+        {
+          "text": "| |",
+          "confidence": 0.9288
+        },
+        {
+          "text": "|",
+          "confidence": 0.6359
+        },
+        {
+          "text": "| |",
+          "confidence": 0.6978
+        },
+        {
+          "text": "i |",
+          "confidence": 0.8474
+        },
+        {
+          "text": "i",
+          "confidence": 0.6075
+        },
+        {
+          "text": "|",
+          "confidence": 0.7818
+        }
+      ]
+    },
+    {
+      "seconds": 25.05,
+      "frame": "07-0025.05s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.7389
+        },
+        {
+          "text": "it | |",
+          "confidence": 0.7768
+        },
+        {
+          "text": "|",
+          "confidence": 0.8263
+        },
+        {
+          "text": "|",
+          "confidence": 0.9042
+        },
+        {
+          "text": "i",
+          "confidence": 0.5537
+        }
+      ]
+    }
+  ]
+}

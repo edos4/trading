@@ -1,0 +1,229 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "SAPP ACADEMY",
+          "confidence": 0.9634
+        },
+        {
+          "text": "— |",
+          "confidence": 0.6705
+        },
+        {
+          "text": "Qty: 4",
+          "confidence": 0.822
+        },
+        {
+          "text": "3.01",
+          "confidence": 0.9028
+        },
+        {
+          "text": "a\"",
+          "confidence": 0.7053
+        },
+        {
+          "text": "LEARN - GROW TRADE - EARN",
+          "confidence": 0.8745
+        }
+      ]
+    },
+    {
+      "seconds": 1.95,
+      "frame": "01-0001.95s.jpg",
+      "lines": [
+        {
+          "text": "SAPP ACADEMY",
+          "confidence": 0.9592
+        },
+        {
+          "text": "=",
+          "confidence": 0.8211
+        },
+        {
+          "text": "is |",
+          "confidence": 0.6248
+        },
+        {
+          "text": "LEARN - GROW TRADE EARN",
+          "confidence": 0.9271
+        }
+      ]
+    },
+    {
+      "seconds": 3.9,
+      "frame": "02-0003.90s.jpg",
+      "lines": [
+        {
+          "text": "“ SAPP ACADEMY",
+          "confidence": 0.8508
+        },
+        {
+          "text": "ay",
+          "confidence": 0.5565
+        },
+        {
+          "text": "+.",
+          "confidence": 0.6202
+        },
+        {
+          "text": "S",
+          "confidence": 0.7899
+        },
+        {
+          "text": "LEARN - GROW TRADE - EARN",
+          "confidence": 0.8804
+        },
+        {
+          "text": "AP",
+          "confidence": 0.9684
+        }
+      ]
+    },
+    {
+      "seconds": 5.85,
+      "frame": "03-0005.85s.jpg",
+      "lines": [
+        {
+          "text": "“ SAPP ACADEMY",
+          "confidence": 0.8963
+        },
+        {
+          "text": "i",
+          "confidence": 0.642
+        },
+        {
+          "text": "=",
+          "confidence": 0.8707
+        },
+        {
+          "text": "ay",
+          "confidence": 0.5665
+        },
+        {
+          "text": "|",
+          "confidence": 0.6877
+        },
+        {
+          "text": "i",
+          "confidence": 0.5575
+        },
+        {
+          "text": "7",
+          "confidence": 0.5767
+        },
+        {
+          "text": "LEARN - GROW « TRADE - EARN",
+          "confidence": 0.8567
+        }
+      ]
+    },
+    {
+      "seconds": 7.8,
+      "frame": "04-0007.80s.jpg",
+      "lines": [
+        {
+          "text": "“ SAPP ACADEMY",
+          "confidence": 0.8963
+        },
+        {
+          "text": "—",
+          "confidence": 0.6814
+        },
+        {
+          "text": "| 7",
+          "confidence": 0.8114
+        },
+        {
+          "text": "+.",
+          "confidence": 0.7556
+        },
+        {
+          "text": "LEARN - GROW « TRADE - EARN",
+          "confidence": 0.8567
+        }
+      ]
+    },
+    {
+      "seconds": 9.75,
+      "frame": "05-0009.75s.jpg",
+      "lines": [
+        {
+          "text": "“ SAPP ACADEMY",
+          "confidence": 0.8963
+        },
+        {
+          "text": "—",
+          "confidence": 0.5678
+        },
+        {
+          "text": "iy | 7",
+          "confidence": 0.7591
+        },
+        {
+          "text": "+.",
+          "confidence": 0.7556
+        },
+        {
+          "text": "LEARN - GROW « TRADE - EARN",
+          "confidence": 0.8492
+        }
+      ]
+    },
+    {
+      "seconds": 11.7,
+      "frame": "06-0011.70s.jpg",
+      "lines": [
+        {
+          "text": "SAPP ACADEMY",
+          "confidence": 0.965
+        },
+        {
+          "text": "—",
+          "confidence": 0.6277
+        },
+        {
+          "text": "y |",
+          "confidence": 0.7521
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.9651
+        },
+        {
+          "text": "LEARN - GROW TRADE - EARN",
+          "confidence": 0.8859
+        }
+      ]
+    },
+    {
+      "seconds": 13.65,
+      "frame": "07-0013.65s.jpg",
+      "lines": [
+        {
+          "text": "SAPP ACADEMY",
+          "confidence": 0.964
+        },
+        {
+          "text": "|",
+          "confidence": 0.6377
+        },
+        {
+          "text": "=",
+          "confidence": 0.9241
+        },
+        {
+          "text": "y |",
+          "confidence": 0.7521
+        },
+        {
+          "text": "LEARN - GROW TRADE - EARN",
+          "confidence": 0.8859
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,801 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "—",
+          "confidence": 0.6073
+        }
+      ]
+    },
+    {
+      "seconds": 5.27,
+      "frame": "01-0005.27s.jpg",
+      "lines": [
+        {
+          "text": "yt",
+          "confidence": 0.5708
+        },
+        {
+          "text": "—",
+          "confidence": 0.7854
+        },
+        {
+          "text": "oo",
+          "confidence": 0.7154
+        },
+        {
+          "text": "|",
+          "confidence": 0.8811
+        },
+        {
+          "text": "where you said it would",
+          "confidence": 0.9214
+        }
+      ]
+    },
+    {
+      "seconds": 10.55,
+      "frame": "02-0010.55s.jpg",
+      "lines": [
+        {
+          "text": "01 — THE SETUP",
+          "confidence": 0.8884
+        },
+        {
+          "text": "NQ FUTURES -1 MIN - 6 OCT 2026",
+          "confidence": 0.8727
+        },
+        {
+          "text": "31,620",
+          "confidence": 0.9647
+        },
+        {
+          "text": "31,600",
+          "confidence": 0.9577
+        }
+      ]
+    },
+    {
+      "seconds": 15.82,
+      "frame": "03-0015.82s.jpg",
+      "lines": [
+        {
+          "text": "01 — THE SETUP",
+          "confidence": 0.8978
+        },
+        {
+          "text": "NQ FUTURES -1 6 OCT 2026",
+          "confidence": 0.9236
+        },
+        {
+          "text": "HIGH 11:15",
+          "confidence": 0.9605
+        },
+        {
+          "text": "31,620",
+          "confidence": 0.965
+        },
+        {
+          "text": "31,580",
+          "confidence": 0.9521
+        },
+        {
+          "text": "31,560",
+          "confidence": 0.9516
+        },
+        {
+          "text": "31,540",
+          "confidence": 0.9569
+        },
+        {
+          "text": "then rolled over.",
+          "confidence": 0.9653
+        }
+      ]
+    },
+    {
+      "seconds": 21.1,
+      "frame": "04-0021.10s.jpg",
+      "lines": [
+        {
+          "text": "O01 — THE SETUP",
+          "confidence": 0.8526
+        },
+        {
+          "text": "NQ FUTURES -1 MIN - 6 OCT 2026",
+          "confidence": 0.8608
+        },
+        {
+          "text": "HIGH 11:15",
+          "confidence": 0.9572
+        },
+        {
+          "text": "31,620",
+          "confidence": 0.9625
+        },
+        {
+          "text": "ORT 31,598.00",
+          "confidence": 0.9481
+        },
+        {
+          "text": "31,580",
+          "confidence": 0.9588
+        },
+        {
+          "text": "31,560",
+          "confidence": 0.9541
+        },
+        {
+          "text": "31,540",
+          "confidence": 0.9602
+        },
+        {
+          "text": "ninety-eight",
+          "confidence": 0.8936
+        }
+      ]
+    },
+    {
+      "seconds": 26.37,
+      "frame": "05-0026.37s.jpg",
+      "lines": [
+        {
+          "text": "02 — THE NOISE PROBLEM",
+          "confidence": 0.9484
+        },
+        {
+          "text": "NQ FUTURES -1 6 OCT 2026 - REGULAR SESSION",
+          "confidence": 0.921
+        },
+        {
+          "text": "fixed stop",
+          "confidence": 0.968
+        },
+        {
+          "text": "8 pts",
+          "confidence": 0.9478
+        }
+      ]
+    },
+    {
+      "seconds": 31.64,
+      "frame": "06-0031.64s.jpg",
+      "lines": [
+        {
+          "text": "02 — THE NOISE PROBLEM",
+          "confidence": 0.9458
+        },
+        {
+          "text": "NQ FUTURES -1 MIN - 6 OCT 2026 - REGULAR SESSION",
+          "confidence": 0.8751
+        },
+        {
+          "text": "avg I-min",
+          "confidence": 0.8729
+        },
+        {
+          "text": "fixed stop",
+          "confidence": 0.9672
+        },
+        {
+          "text": "candle",
+          "confidence": 0.9513
+        },
+        {
+          "text": "8 pts",
+          "confidence": 0.9599
+        },
+        {
+          "text": "10.6 pts",
+          "confidence": 0.9682
+        },
+        {
+          "text": "1 eight-point stop",
+          "confidence": 0.8813
+        }
+      ]
+    },
+    {
+      "seconds": 36.92,
+      "frame": "07-0036.92s.jpg",
+      "lines": [
+        {
+          "text": "02 — THE NOISE PROBLEM",
+          "confidence": 0.9481
+        },
+        {
+          "text": "NQ FUTURES -1 MIN - 6 OCT 2026 - REGULAR SESSION",
+          "confidence": 0.9072
+        },
+        {
+          "text": "Smaller than one normal candle",
+          "confidence": 0.9513
+        },
+        {
+          "text": "avg I-min",
+          "confidence": 0.8717
+        },
+        {
+          "text": "fixed stop",
+          "confidence": 0.9678
+        },
+        {
+          "text": "candle",
+          "confidence": 0.9559
+        },
+        {
+          "text": "8 pts",
+          "confidence": 0.9582
+        },
+        {
+          "text": "10.6 pts",
+          "confidence": 0.9678
+        },
+        {
+          "text": "That's not a stop.",
+          "confidence": 0.9593
+        }
+      ]
+    },
+    {
+      "seconds": 42.19,
+      "frame": "08-0042.19s.jpg",
+      "lines": [
+        {
+          "text": "03 — SAME TRADE, TWO STOPS",
+          "confidence": 0.9505
+        },
+        {
+          "text": "NQ FUTURES -1 MIN - 6 OCT 2026",
+          "confidence": 0.8384
+        },
+        {
+          "text": "FIXED 8-PT STOP",
+          "confidence": 0.9375
+        },
+        {
+          "text": "STRUCTURE STOP",
+          "confidence": 0.9628
+        },
+        {
+          "text": "stop 31,606.00",
+          "confidence": 0.9645
+        },
+        {
+          "text": "2 pts above the high - 31,618.50",
+          "confidence": 0.9127
+        },
+        {
+          "text": "il",
+          "confidence": 0.6133
+        },
+        {
+          "text": "trade twice.",
+          "confidence": 0.9631
+        }
+      ]
+    },
+    {
+      "seconds": 47.46,
+      "frame": "09-0047.46s.jpg",
+      "lines": [
+        {
+          "text": "03 — SAME TRADE, TWO STOPS",
+          "confidence": 0.9515
+        },
+        {
+          "text": "NQ FUTURES -1 6 OCT 2026",
+          "confidence": 0.9227
+        },
+        {
+          "text": "FIXED 8-PT STOP",
+          "confidence": 0.9389
+        },
+        {
+          "text": "STRUCTURE STOP",
+          "confidence": 0.963
+        },
+        {
+          "text": "stop 31,606.00",
+          "confidence": 0.9645
+        },
+        {
+          "text": "2 pts the high - 31,618.50",
+          "confidence": 0.9201
+        },
+        {
+          "text": "i",
+          "confidence": 0.6243
+        },
+        {
+          "text": "-",
+          "confidence": 0.5902
+        },
+        {
+          "text": "ee ee",
+          "confidence": 0.6654
+        },
+        {
+          "text": "|",
+          "confidence": 0.9399
+        },
+        {
+          "text": "|",
+          "confidence": 0.9347
+        },
+        {
+          "text": "tick. The",
+          "confidence": 0.9585
+        }
+      ]
+    },
+    {
+      "seconds": 52.74,
+      "frame": "10-0052.74s.jpg",
+      "lines": [
+        {
+          "text": "03 — SAME TRADE, TWO STOPS",
+          "confidence": 0.9503
+        },
+        {
+          "text": "NQ FUTURES -1 MIN - 6 OCT 2026",
+          "confidence": 0.8792
+        },
+        {
+          "text": "FIXED 8-PT STOP",
+          "confidence": 0.94
+        },
+        {
+          "text": "STRUCTURE STOP",
+          "confidence": 0.9651
+        },
+        {
+          "text": "stop 31,606.00",
+          "confidence": 0.9657
+        },
+        {
+          "text": "|",
+          "confidence": 0.8825
+        },
+        {
+          "text": "/",
+          "confidence": 0.9248
+        },
+        {
+          "text": "2 pts above the high -",
+          "confidence": 0.8819
+        },
+        {
+          "text": "i",
+          "confidence": 0.5803
+        },
+        {
+          "text": "ee ee",
+          "confidence": 0.6401
+        },
+        {
+          "text": "ee",
+          "confidence": 0.7217
+        },
+        {
+          "text": "|",
+          "confidence": 0.9401
+        },
+        {
+          "text": "actually wrong.",
+          "confidence": 0.9617
+        }
+      ]
+    },
+    {
+      "seconds": 58.01,
+      "frame": "11-0058.01s.jpg",
+      "lines": [
+        {
+          "text": "03 — SAME TRADE, TWO STOPS",
+          "confidence": 0.9489
+        },
+        {
+          "text": "NQ FUTURES -1 MIN - 6 OCT 2026",
+          "confidence": 0.8672
+        },
+        {
+          "text": "FIXED 8-PT STOP",
+          "confidence": 0.9409
+        },
+        {
+          "text": "STRUCTURE STOP",
+          "confidence": 0.9648
+        },
+        {
+          "text": "stop 31,606.00",
+          "confidence": 0.9671
+        },
+        {
+          "text": "2 pts above the high - 31,618.50",
+          "confidence": 0.9452
+        },
+        {
+          "text": "ee",
+          "confidence": 0.7396
+        },
+        {
+          "text": "ee",
+          "confidence": 0.729
+        },
+        {
+          "text": "=",
+          "confidence": 0.726
+        },
+        {
+          "text": "|",
+          "confidence": 0.9239
+        },
+        {
+          "text": "|",
+          "confidence": 0.8848
+        },
+        {
+          "text": "|",
+          "confidence": 0.8691
+        },
+        {
+          "text": "M",
+          "confidence": 0.5958
+        },
+        {
+          "text": "highest price after entry 31,606.25 - 12.25 pts from the structure",
+          "confidence": 0.9592
+        },
+        {
+          "text": "stop",
+          "confidence": 0.965
+        },
+        {
+          "text": "minutes later the",
+          "confidence": 0.9643
+        }
+      ]
+    },
+    {
+      "seconds": 63.29,
+      "frame": "12-0063.29s.jpg",
+      "lines": [
+        {
+          "text": "04 — SAME $, FEWER CONTRACTS",
+          "confidence": 0.9306
+        },
+        {
+          "text": "$500 RISK - MICRO NASDAQ (MNQ $2/PT)",
+          "confidence": 0.925
+        },
+        {
+          "text": "But a wider stop",
+          "confidence": 0.9617
+        }
+      ]
+    },
+    {
+      "seconds": 68.56,
+      "frame": "13-0068.56s.jpg",
+      "lines": [
+        {
+          "text": "04 — SAME $, FEWER CONTRACTS",
+          "confidence": 0.9307
+        },
+        {
+          "text": "$500 RISK - MICRO NASDAQ (MNQ $2/PT)",
+          "confidence": 0.9283
+        },
+        {
+          "text": "With a five hundred dollar",
+          "confidence": 0.9522
+        }
+      ]
+    },
+    {
+      "seconds": 73.83,
+      "frame": "14-0073.83s.jpg",
+      "lines": [
+        {
+          "text": "04 — SAME $, FEWER CONTRACTS",
+          "confidence": 0.9265
+        },
+        {
+          "text": "$500 RISK - MICRO NASDAQ (MNQ $2/PT)",
+          "confidence": 0.9317
+        },
+        {
+          "text": "8-pt stop",
+          "confidence": 0.9382
+        },
+        {
+          "text": "31MNQ",
+          "confidence": 0.8295
+        },
+        {
+          "text": "$496 at risk",
+          "confidence": 0.8524
+        },
+        {
+          "text": "The structure stop",
+          "confidence": 0.962
+        }
+      ]
+    },
+    {
+      "seconds": 79.11,
+      "frame": "15-0079.11s.jpg",
+      "lines": [
+        {
+          "text": "04 — SAME $, FEWER CONTRACTS",
+          "confidence": 0.9274
+        },
+        {
+          "text": "$500 RISK - MICRO NASDAQ (MNQ $2/PT)",
+          "confidence": 0.9308
+        },
+        {
+          "text": "8-pt stop",
+          "confidence": 0.9423
+        },
+        {
+          "text": "20.5-pt stop",
+          "confidence": 0.9426
+        },
+        {
+          "text": "31MNQ",
+          "confidence": 0.8385
+        },
+        {
+          "text": "12 MNQ",
+          "confidence": 0.8983
+        },
+        {
+          "text": "$496 at risk",
+          "confidence": 0.8002
+        },
+        {
+          "text": "$492 at risk",
+          "confidence": 0.9341
+        },
+        {
+          "text": "only one of them survived",
+          "confidence": 0.9587
+        }
+      ]
+    },
+    {
+      "seconds": 84.38,
+      "frame": "16-0084.38s.jpg",
+      "lines": [
+        {
+          "text": "— WHERE NOT TO PUT STOPS",
+          "confidence": 0.947
+        },
+        {
+          "text": "AND WHAT TO DO INSTEAD",
+          "confidence": 0.9529
+        },
+        {
+          "text": "stops exactly",
+          "confidence": 0.9654
+        }
+      ]
+    },
+    {
+      "seconds": 89.65,
+      "frame": "17-0089.65s.jpg",
+      "lines": [
+        {
+          "text": "— WHERE NOT TO PUT STOPS",
+          "confidence": 0.9483
+        },
+        {
+          "text": "AND WHAT TO DO INSTEAD",
+          "confidence": 0.9566
+        },
+        {
+          "text": "Exactly on the obvious high",
+          "confidence": 0.95
+        },
+        {
+          "text": "x",
+          "confidence": 0.8125
+        },
+        {
+          "text": "everyone's stop sits there",
+          "confidence": 0.9263
+        },
+        {
+          "text": "number",
+          "confidence": 0.9616
+        },
+        {
+          "text": "31,600.00, 31,650.00...",
+          "confidence": 0.9513
+        },
+        {
+          "text": "Arandom number of points",
+          "confidence": 0.9535
+        },
+        {
+          "text": "8 pts says nothing about the chart",
+          "confidence": 0.9628
+        },
+        {
+          "text": "of points. Give",
+          "confidence": 0.9647
+        }
+      ]
+    },
+    {
+      "seconds": 94.93,
+      "frame": "18-0094.93s.jpg",
+      "lines": [
+        {
+          "text": "STOP PLACEMENT CHECKLIST",
+          "confidence": 0.9594
+        },
+        {
+          "text": "SAVE THIS",
+          "confidence": 0.9577
+        },
+        {
+          "text": "So: put",
+          "confidence": 0.9503
+        }
+      ]
+    },
+    {
+      "seconds": 100.2,
+      "frame": "19-0100.20s.jpg",
+      "lines": [
+        {
+          "text": "STOP PLACEMENT CHECKLIST",
+          "confidence": 0.9632
+        },
+        {
+          "text": "SAVE THIS",
+          "confidence": 0.9582
+        },
+        {
+          "text": "Where the idea is wrong",
+          "confidence": 0.9475
+        },
+        {
+          "text": "not where it feels comfortable",
+          "confidence": 0.9612
+        },
+        {
+          "text": "Beyond structure + buffer",
+          "confidence": 0.9575
+        },
+        {
+          "text": "@)",
+          "confidence": 0.9156
+        },
+        {
+          "text": "a few points past the high / low",
+          "confidence": 0.9582
+        },
+        {
+          "text": "Bigger than the noise",
+          "confidence": 0.9628
+        },
+        {
+          "text": "@)",
+          "confidence": 0.9194
+        },
+        {
+          "text": "check the normal candle size",
+          "confidence": 0.9609
+        },
+        {
+          "text": "the noise, size",
+          "confidence": 0.9667
+        }
+      ]
+    },
+    {
+      "seconds": 105.48,
+      "frame": "20-0105.48s.jpg",
+      "lines": [
+        {
+          "text": "STOP PLACEMENT CHECKLIST",
+          "confidence": 0.9647
+        },
+        {
+          "text": "SAVE THIS",
+          "confidence": 0.9594
+        },
+        {
+          "text": "Where",
+          "confidence": 0.9673
+        },
+        {
+          "text": "ide",
+          "confidence": 0.9666
+        },
+        {
+          "text": "not",
+          "confidence": 0.9671
+        },
+        {
+          "text": "G Bevend cture +",
+          "confidence": 0.8003
+        },
+        {
+          "text": "buffer",
+          "confidence": 0.8661
+        },
+        {
+          "text": "a few points pigh",
+          "confidence": 0.9249
+        },
+        {
+          "text": "Bigger than the noise",
+          "confidence": 0.9674
+        },
+        {
+          "text": "check the normal candle size",
+          "confidence": 0.963
+        },
+        {
+          "text": "Size from the stop",
+          "confidence": 0.9634
+        },
+        {
+          "text": "®",
+          "confidence": 0.5692
+        },
+        {
+          "text": "wider stop — fewer contracts",
+          "confidence": 0.946
+        },
+        {
+          "text": "Never move it further",
+          "confidence": 0.9535
+        },
+        {
+          "text": "only toward profit, never away",
+          "confidence": 0.9661
+        }
+      ]
+    },
+    {
+      "seconds": 110.75,
+      "frame": "21-0110.75s.jpg",
+      "lines": [
+        {
+          "text": "Follow for Episode 10",
+          "confidence": 0.9617
+        },
+        {
+          "text": "DOUBAZ CAPITAL",
+          "confidence": 0.9415
+        },
+        {
+          "text": "( )",
+          "confidence": 0.7652
+        },
+        {
+          "text": "Educational content only. Not financial advice.",
+          "confidence": 0.9649
+        },
+        {
+          "text": "Futures trading involves substantial risk of loss. Past",
+          "confidence": 0.9657
+        },
+        {
+          "text": "examples do not guarantee future results.",
+          "confidence": 0.9625
+        }
+      ]
+    }
+  ]
+}

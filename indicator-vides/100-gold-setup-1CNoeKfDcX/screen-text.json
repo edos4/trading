@@ -1,0 +1,124 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "it",
+          "confidence": 0.5661
+        },
+        {
+          "text": "|!",
+          "confidence": 0.8539
+        },
+        {
+          "text": "|",
+          "confidence": 0.832
+        },
+        {
+          "text": "\\i",
+          "confidence": 0.6842
+        },
+        {
+          "text": "i",
+          "confidence": 0.5752
+        }
+      ]
+    },
+    {
+      "seconds": 2.15,
+      "frame": "01-0002.15s.jpg",
+      "lines": [
+        {
+          "text": "I",
+          "confidence": 0.5746
+        }
+      ]
+    },
+    {
+      "seconds": 4.31,
+      "frame": "02-0004.31s.jpg",
+      "lines": [
+        {
+          "text": "iy",
+          "confidence": 0.5683
+        },
+        {
+          "text": "|",
+          "confidence": 0.5829
+        },
+        {
+          "text": "Wh,",
+          "confidence": 0.6456
+        }
+      ]
+    },
+    {
+      "seconds": 6.46,
+      "frame": "03-0006.46s.jpg",
+      "lines": [
+        {
+          "text": "i",
+          "confidence": 0.8103
+        },
+        {
+          "text": "i",
+          "confidence": 0.7329
+        },
+        {
+          "text": "| \\",
+          "confidence": 0.7675
+        }
+      ]
+    },
+    {
+      "seconds": 8.62,
+      "frame": "04-0008.62s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 10.77,
+      "frame": "05-0010.77s.jpg",
+      "lines": [
+        {
+          "text": "th,",
+          "confidence": 0.7056
+        },
+        {
+          "text": "|",
+          "confidence": 0.7498
+        },
+        {
+          "text": "\\",
+          "confidence": 0.8608
+        }
+      ]
+    },
+    {
+      "seconds": 12.93,
+      "frame": "06-0012.93s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.8345
+        },
+        {
+          "text": "\\",
+          "confidence": 0.8543
+        }
+      ]
+    },
+    {
+      "seconds": 15.08,
+      "frame": "07-0015.08s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.8726
+        }
+      ]
+    }
+  ]
+}

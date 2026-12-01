@@ -1,0 +1,283 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "é",
+          "confidence": 0.8169
+        }
+      ]
+    },
+    {
+      "seconds": 5.38,
+      "frame": "01-0005.38s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 10.76,
+      "frame": "02-0010.76s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 16.14,
+      "frame": "03-0016.14s.jpg",
+      "lines": [
+        {
+          "text": "ULATIVE",
+          "confidence": 0.9213
+        },
+        {
+          "text": "Z",
+          "confidence": 0.6546
+        },
+        {
+          "text": "™",
+          "confidence": 0.702
+        }
+      ]
+    },
+    {
+      "seconds": 21.53,
+      "frame": "04-0021.53s.jpg",
+      "lines": [
+        {
+          "text": "fi",
+          "confidence": 0.7982
+        },
+        {
+          "text": "Pr",
+          "confidence": 0.5513
+        },
+        {
+          "text": "1",
+          "confidence": 0.9253
+        },
+        {
+          "text": "=",
+          "confidence": 0.7578
+        },
+        {
+          "text": "44",
+          "confidence": 0.5978
+        },
+        {
+          "text": "\\",
+          "confidence": 0.8557
+        },
+        {
+          "text": "my",
+          "confidence": 0.6355
+        },
+        {
+          "text": "“5",
+          "confidence": 0.6782
+        },
+        {
+          "text": "V",
+          "confidence": 0.7972
+        }
+      ]
+    },
+    {
+      "seconds": 26.91,
+      "frame": "05-0026.91s.jpg",
+      "lines": [
+        {
+          "text": "NOW.",
+          "confidence": 0.8967
+        },
+        {
+          "text": "OUR",
+          "confidence": 0.9656
+        }
+      ]
+    },
+    {
+      "seconds": 32.29,
+      "frame": "06-0032.29s.jpg",
+      "lines": [
+        {
+          "text": "UNITED STATES INVESTING",
+          "confidence": 0.9597
+        },
+        {
+          "text": "Largest trading competition in the world",
+          "confidence": 0.9656
+        }
+      ]
+    },
+    {
+      "seconds": 37.67,
+      "frame": "07-0037.67s.jpg",
+      "lines": [
+        {
+          "text": "Clement Ang",
+          "confidence": 0.958
+        },
+        {
+          "text": "+510%",
+          "confidence": 0.9287
+        },
+        {
+          "text": "Law Wai-Sum",
+          "confidence": 0.9258
+        },
+        {
+          "text": "+251.4%",
+          "confidence": 0.9046
+        },
+        {
+          "text": "Christian Flanders",
+          "confidence": 0.9611
+        },
+        {
+          "text": "+167.2%",
+          "confidence": 0.9009
+        },
+        {
+          "text": "George Tkaczuk",
+          "confidence": 0.9243
+        },
+        {
+          "text": "Tong Wang",
+          "confidence": 0.9613
+        }
+      ]
+    },
+    {
+      "seconds": 43.05,
+      "frame": "08-0043.05s.jpg",
+      "lines": [
+        {
+          "text": "STOPPED OUT",
+          "confidence": 0.9656
+        }
+      ]
+    },
+    {
+      "seconds": 48.43,
+      "frame": "09-0048.43s.jpg",
+      "lines": [
+        {
+          "text": "In",
+          "confidence": 0.8189
+        },
+        {
+          "text": "Ye",
+          "confidence": 0.9139
+        }
+      ]
+    },
+    {
+      "seconds": 53.82,
+      "frame": "10-0053.82s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 59.2,
+      "frame": "11-0059.20s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 64.58,
+      "frame": "12-0064.58s.jpg",
+      "lines": [
+        {
+          "text": "rk",
+          "confidence": 0.9682
+        },
+        {
+          "text": "IS",
+          "confidence": 0.9356
+        }
+      ]
+    },
+    {
+      "seconds": 69.96,
+      "frame": "13-0069.96s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 75.34,
+      "frame": "14-0075.34s.jpg",
+      "lines": [
+        {
+          "text": "ams =",
+          "confidence": 0.6504
+        },
+        {
+          "text": "—",
+          "confidence": 0.5983
+        },
+        {
+          "text": "\"a5",
+          "confidence": 0.5931
+        }
+      ]
+    },
+    {
+      "seconds": 80.72,
+      "frame": "15-0080.72s.jpg",
+      "lines": [
+        {
+          "text": "J",
+          "confidence": 0.6396
+        }
+      ]
+    },
+    {
+      "seconds": 86.11,
+      "frame": "16-0086.11s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 91.49,
+      "frame": "17-0091.49s.jpg",
+      "lines": [
+        {
+          "text": "LOD",
+          "confidence": 0.6669
+        }
+      ]
+    },
+    {
+      "seconds": 96.87,
+      "frame": "18-0096.87s.jpg",
+      "lines": [
+        {
+          "text": "as",
+          "confidence": 0.955
+        },
+        {
+          "text": "ourself.",
+          "confidence": 0.9339
+        },
+        {
+          "text": "hat yout",
+          "confidence": 0.7962
+        }
+      ]
+    },
+    {
+      "seconds": 102.25,
+      "frame": "19-0102.25s.jpg",
+      "lines": [
+        {
+          "text": "out now",
+          "confidence": 0.9581
+        },
+        {
+          "text": "AVAILABLE ON",
+          "confidence": 0.9658
+        },
+        {
+          "text": "© You Tube",
+          "confidence": 0.8581
+        }
+      ]
+    }
+  ]
+}

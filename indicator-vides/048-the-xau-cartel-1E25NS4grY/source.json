@@ -1,0 +1,24 @@
+{
+  "index": 48,
+  "creator": "The Xau Cartel",
+  "url": "https://www.facebook.com/share/v/1E25NS4grY/",
+  "group": "8:40 AM (4)",
+  "directory": "048-the-xau-cartel-1E25NS4grY",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T12:56:48.828209+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 10081384,
+    "sha256": "85ff8a81454f8105098fe1c133c39d1c23cb7dd0cbe9c8887fb19ec189fdaf4b",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T12:56:54.692012+00:00"
+  },
+  "title": "17K views · 238 reactions | 🎯 FAIR VALUE GAPS (FVG) — THE MAGNET ZONE 🧲 Ever wondered why price returns to a Fair Value Gap? 👀 📊 In this reel, I break down: 🔥 What an FVG is 🧠 Why price may revisit the imbalance 📈 How to identify potential entry zones ⚠️ Why not every FVG gets filled Remember: An FVG is a potential trading opportunity, not a guaranteed reversal. Wait for confirmation before entering. 💯 Follow for more gold trading breakdowns, price action, and trading education. 🥇 Save this reel for your next chart analysis! 📌 #fairvaluegap #forexforbeginners #forextrading #fvg #GoldTrading | The Xau Cartel",
+  "video_id": "3777787699055578",
+  "duration": 153.2,
+  "resolved_url": "https://m.facebook.com/watch/?v=3777787699055578&_rdr",
+  "reviewed_at": "2026-12-01T14:31:44+08:00",
+  "review_method": "fresh chronological frames decoded from the local MP4, full video/audio decode, the page caption, the complete saved transcript and this folder’s independent Python implementation"
+}

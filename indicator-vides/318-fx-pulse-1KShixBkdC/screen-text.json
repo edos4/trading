@@ -1,0 +1,1037 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "FAKE TRENDLINE TRAP",
+          "confidence": 0.9391
+        },
+        {
+          "text": "Trading",
+          "confidence": 0.8838
+        },
+        {
+          "text": "FX PULSE",
+          "confidence": 0.9422
+        },
+        {
+          "text": "THE TRAP",
+          "confidence": 0.9685
+        },
+        {
+          "text": "PRICE ACTION",
+          "confidence": 0.9686
+        },
+        {
+          "text": "FAKE OUT",
+          "confidence": 0.9695
+        },
+        {
+          "text": "Fake Out",
+          "confidence": 0.9683
+        },
+        {
+          "text": "AVOID THIS TRAP",
+          "confidence": 0.961
+        },
+        {
+          "text": "DO NOT SELL THE",
+          "confidence": 0.9346
+        },
+        {
+          "text": "FAKE OUT",
+          "confidence": 0.9657
+        },
+        {
+          "text": "THE SOLUTION",
+          "confidence": 0.9643
+        },
+        {
+          "text": "NEW HIGH",
+          "confidence": 0.9627
+        },
+        {
+          "text": "PULLBACK",
+          "confidence": 0.9246
+        },
+        {
+          "text": "BULLISH",
+          "confidence": 0.9689
+        },
+        {
+          "text": "IMPULSE",
+          "confidence": 0.9575
+        },
+        {
+          "text": "PULLBACK",
+          "confidence": 0.7185
+        },
+        {
+          "text": "STRUCTURE",
+          "confidence": 0.964
+        },
+        {
+          "text": "IMPULSE",
+          "confidence": 0.9653
+        },
+        {
+          "text": "SPOT GENUINE",
+          "confidence": 0.9514
+        },
+        {
+          "text": "ORDER BLOCKS",
+          "confidence": 0.9651
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.8572
+        },
+        {
+          "text": "RETEST AREA",
+          "confidence": 0.9603
+        },
+        {
+          "text": "BOs",
+          "confidence": 0.7609
+        },
+        {
+          "text": "ORIGIN,",
+          "confidence": 0.9614
+        },
+        {
+          "text": "INSTEAD... FOLLOW THE",
+          "confidence": 0.9532
+        },
+        {
+          "text": "MOMENTUM",
+          "confidence": 0.9618
+        }
+      ]
+    },
+    {
+      "seconds": 0.7,
+      "frame": "01-0000.70s.jpg",
+      "lines": [
+        {
+          "text": "FAKE TRENDLINE TRAP",
+          "confidence": 0.9391
+        },
+        {
+          "text": "Trading",
+          "confidence": 0.8838
+        },
+        {
+          "text": "FX PULSE",
+          "confidence": 0.9422
+        },
+        {
+          "text": "THE TRAP",
+          "confidence": 0.9685
+        },
+        {
+          "text": "PRICE ACTION",
+          "confidence": 0.9686
+        },
+        {
+          "text": "FAKE OUT",
+          "confidence": 0.9695
+        },
+        {
+          "text": "Fake Out",
+          "confidence": 0.9683
+        },
+        {
+          "text": "AVOID THIS TRAP",
+          "confidence": 0.961
+        },
+        {
+          "text": "DO NOT SELL THE",
+          "confidence": 0.9346
+        },
+        {
+          "text": "FAKE OUT",
+          "confidence": 0.9657
+        },
+        {
+          "text": "THE SOLUTION",
+          "confidence": 0.9643
+        },
+        {
+          "text": "NEW HIGH",
+          "confidence": 0.9627
+        },
+        {
+          "text": "PULLBACK",
+          "confidence": 0.9246
+        },
+        {
+          "text": "BULLISH",
+          "confidence": 0.9689
+        },
+        {
+          "text": "IMPULSE",
+          "confidence": 0.9575
+        },
+        {
+          "text": "PULLBACK",
+          "confidence": 0.7185
+        },
+        {
+          "text": "STRUCTURE",
+          "confidence": 0.964
+        },
+        {
+          "text": "IMPULSE",
+          "confidence": 0.9653
+        },
+        {
+          "text": "SPOT GENUINE",
+          "confidence": 0.9514
+        },
+        {
+          "text": "ORDER BLOCKS",
+          "confidence": 0.9651
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.8572
+        },
+        {
+          "text": "RETEST AREA",
+          "confidence": 0.9603
+        },
+        {
+          "text": "BOs",
+          "confidence": 0.7609
+        },
+        {
+          "text": "ORIGIN,",
+          "confidence": 0.9614
+        },
+        {
+          "text": "INSTEAD... FOLLOW THE",
+          "confidence": 0.9532
+        },
+        {
+          "text": "MOMENTUM",
+          "confidence": 0.9618
+        }
+      ]
+    },
+    {
+      "seconds": 1.4,
+      "frame": "02-0001.40s.jpg",
+      "lines": [
+        {
+          "text": "FAKE TRENDLINE TRAP",
+          "confidence": 0.9393
+        },
+        {
+          "text": "Professional Trading",
+          "confidence": 0.9394
+        },
+        {
+          "text": "THE TRAP",
+          "confidence": 0.9696
+        },
+        {
+          "text": "PRICE ACTION",
+          "confidence": 0.9649
+        },
+        {
+          "text": "FAKE OUT",
+          "confidence": 0.9696
+        },
+        {
+          "text": "Fake Out",
+          "confidence": 0.9689
+        },
+        {
+          "text": "AVOID THIS TRAP",
+          "confidence": 0.9617
+        },
+        {
+          "text": "DO NOT SELL THE",
+          "confidence": 0.9464
+        },
+        {
+          "text": "THE SOLUTION",
+          "confidence": 0.9663
+        },
+        {
+          "text": "NEW HIGH",
+          "confidence": 0.9653
+        },
+        {
+          "text": "PULLBACK",
+          "confidence": 0.9265
+        },
+        {
+          "text": "BULLISH",
+          "confidence": 0.9667
+        },
+        {
+          "text": "IMPULSE",
+          "confidence": 0.9609
+        },
+        {
+          "text": "PULLBACK",
+          "confidence": 0.7022
+        },
+        {
+          "text": "IMPULSE",
+          "confidence": 0.9634
+        },
+        {
+          "text": "STRUCTURE",
+          "confidence": 0.9663
+        },
+        {
+          "text": "ORDER BLOCKS",
+          "confidence": 0.9677
+        },
+        {
+          "text": "SPOT GENUINE",
+          "confidence": 0.9476
+        },
+        {
+          "text": "Ww,",
+          "confidence": 0.5555
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9105
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.805
+        },
+        {
+          "text": "RETEST",
+          "confidence": 0.9443
+        },
+        {
+          "text": "INSTEAD... THE",
+          "confidence": 0.9636
+        },
+        {
+          "text": "ORIGIN",
+          "confidence": 0.8836
+        },
+        {
+          "text": "SPOT THOSE TRENDING",
+          "confidence": 0.9679
+        },
+        {
+          "text": "i",
+          "confidence": 0.5534
+        },
+        {
+          "text": "ORDER BLOCKS, STICK TO",
+          "confidence": 0.9642
+        },
+        {
+          "text": "THE TREND & BUY & HOLD",
+          "confidence": 0.9198
+        },
+        {
+          "text": "Mastering true market structure and identifying genuine order biocks is",
+          "confidence": 0.9522
+        },
+        {
+          "text": "fundamental for avoiding fake trendline traps. Each genuine level",
+          "confidence": 0.9681
+        },
+        {
+          "text": "guides high-probability entry and exit decisions for traders.",
+          "confidence": 0.9515
+        }
+      ]
+    },
+    {
+      "seconds": 2.09,
+      "frame": "03-0002.09s.jpg",
+      "lines": [
+        {
+          "text": "FAKE TRENDLINE TRAP",
+          "confidence": 0.9415
+        },
+        {
+          "text": "Professional Trading",
+          "confidence": 0.9069
+        },
+        {
+          "text": "THE TRAP",
+          "confidence": 0.9694
+        },
+        {
+          "text": "PRICE ACTION",
+          "confidence": 0.9695
+        },
+        {
+          "text": "FAKE OUT",
+          "confidence": 0.9693
+        },
+        {
+          "text": "Fake Out",
+          "confidence": 0.9687
+        },
+        {
+          "text": "A",
+          "confidence": 0.6986
+        },
+        {
+          "text": "AVOID THIS TRAP",
+          "confidence": 0.9597
+        },
+        {
+          "text": "DO NOT SELL THE",
+          "confidence": 0.9479
+        },
+        {
+          "text": "|",
+          "confidence": 0.8936
+        },
+        {
+          "text": "THE SOLUTION",
+          "confidence": 0.9633
+        },
+        {
+          "text": "NEW HIGH",
+          "confidence": 0.9647
+        },
+        {
+          "text": "PULLBACK",
+          "confidence": 0.9273
+        },
+        {
+          "text": "BULLISH",
+          "confidence": 0.9697
+        },
+        {
+          "text": "IMPULSE",
+          "confidence": 0.9645
+        },
+        {
+          "text": "IMPULSE",
+          "confidence": 0.9643
+        },
+        {
+          "text": "STRUCTURE",
+          "confidence": 0.9689
+        },
+        {
+          "text": "ORDER BLOCKS",
+          "confidence": 0.9665
+        },
+        {
+          "text": "SPOT GENUINE",
+          "confidence": 0.9273
+        },
+        {
+          "text": "Ww,",
+          "confidence": 0.557
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.8798
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.8202
+        },
+        {
+          "text": "RETEST AREA",
+          "confidence": 0.9606
+        },
+        {
+          "text": "INSTEAD... THE",
+          "confidence": 0.9575
+        },
+        {
+          "text": "ORIGIN",
+          "confidence": 0.9203
+        },
+        {
+          "text": "SPOT THOSE TRENDING",
+          "confidence": 0.968
+        },
+        {
+          "text": "ORDER BLOCKS, STICK TO",
+          "confidence": 0.9635
+        },
+        {
+          "text": "THE TREND & BUY & HOLD",
+          "confidence": 0.9101
+        },
+        {
+          "text": "|",
+          "confidence": 0.9278
+        },
+        {
+          "text": "Mastering true market structure and identifying genuine order biocks is",
+          "confidence": 0.9538
+        },
+        {
+          "text": "fundamental for avoiding fake trendline traps. Each genuine level",
+          "confidence": 0.9667
+        },
+        {
+          "text": "guides high-probability entry and exit decisions for traders.",
+          "confidence": 0.955
+        }
+      ]
+    },
+    {
+      "seconds": 2.79,
+      "frame": "04-0002.79s.jpg",
+      "lines": [
+        {
+          "text": "FAKE TRENDLINE TRAP",
+          "confidence": 0.9415
+        },
+        {
+          "text": "Professional Trading",
+          "confidence": 0.9069
+        },
+        {
+          "text": "THE TRAP",
+          "confidence": 0.9694
+        },
+        {
+          "text": "PRICE ACTION",
+          "confidence": 0.9695
+        },
+        {
+          "text": "FAKE OUT",
+          "confidence": 0.9693
+        },
+        {
+          "text": "Fake Out",
+          "confidence": 0.9687
+        },
+        {
+          "text": "A",
+          "confidence": 0.6986
+        },
+        {
+          "text": "AVOID THIS TRAP",
+          "confidence": 0.9597
+        },
+        {
+          "text": "DO NOT SELL THE",
+          "confidence": 0.9479
+        },
+        {
+          "text": "|",
+          "confidence": 0.8936
+        },
+        {
+          "text": "THE SOLUTION",
+          "confidence": 0.9633
+        },
+        {
+          "text": "NEW HIGH",
+          "confidence": 0.9647
+        },
+        {
+          "text": "PULLBACK",
+          "confidence": 0.9273
+        },
+        {
+          "text": "BULLISH",
+          "confidence": 0.9697
+        },
+        {
+          "text": "IMPULSE",
+          "confidence": 0.9645
+        },
+        {
+          "text": "IMPULSE",
+          "confidence": 0.9643
+        },
+        {
+          "text": "STRUCTURE",
+          "confidence": 0.9689
+        },
+        {
+          "text": "ORDER BLOCKS",
+          "confidence": 0.9665
+        },
+        {
+          "text": "SPOT GENUINE",
+          "confidence": 0.9273
+        },
+        {
+          "text": "Ww,",
+          "confidence": 0.557
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.8798
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.8202
+        },
+        {
+          "text": "RETEST AREA",
+          "confidence": 0.9606
+        },
+        {
+          "text": "INSTEAD... THE",
+          "confidence": 0.9575
+        },
+        {
+          "text": "ORIGIN",
+          "confidence": 0.9203
+        },
+        {
+          "text": "SPOT THOSE TRENDING",
+          "confidence": 0.9659
+        },
+        {
+          "text": "ORDER BLOCKS, STICK TO",
+          "confidence": 0.9653
+        },
+        {
+          "text": "THE TREND & BUY & HOLD",
+          "confidence": 0.9153
+        },
+        {
+          "text": "|",
+          "confidence": 0.9278
+        },
+        {
+          "text": "Mastering true market structure and identifying genuine order biocks is",
+          "confidence": 0.9545
+        },
+        {
+          "text": "fundamental for avoiding fake trendline traps. Each genuine level",
+          "confidence": 0.9673
+        },
+        {
+          "text": "guides high-probability entry and exit decisions for traders.",
+          "confidence": 0.9517
+        }
+      ]
+    },
+    {
+      "seconds": 3.49,
+      "frame": "05-0003.49s.jpg",
+      "lines": [
+        {
+          "text": "FAKE TRENDLINE TRAP",
+          "confidence": 0.941
+        },
+        {
+          "text": "Professional Trading",
+          "confidence": 0.9615
+        },
+        {
+          "text": "THE TRAP",
+          "confidence": 0.9696
+        },
+        {
+          "text": "PRICE ACTION",
+          "confidence": 0.967
+        },
+        {
+          "text": "FAKE OUT",
+          "confidence": 0.9688
+        },
+        {
+          "text": "Fake Out",
+          "confidence": 0.9691
+        },
+        {
+          "text": "A",
+          "confidence": 0.647
+        },
+        {
+          "text": "AVOID THIS TRAP",
+          "confidence": 0.9586
+        },
+        {
+          "text": "DO NOT SELL THE",
+          "confidence": 0.9601
+        },
+        {
+          "text": "|",
+          "confidence": 0.8852
+        },
+        {
+          "text": "THE SOLUTION",
+          "confidence": 0.9599
+        },
+        {
+          "text": "NEW HIGH",
+          "confidence": 0.9643
+        },
+        {
+          "text": "PULLBACK",
+          "confidence": 0.9281
+        },
+        {
+          "text": "BULLISH",
+          "confidence": 0.9672
+        },
+        {
+          "text": "IMPULSE",
+          "confidence": 0.9642
+        },
+        {
+          "text": "PULLBACK",
+          "confidence": 0.5554
+        },
+        {
+          "text": "IMPULSE",
+          "confidence": 0.9645
+        },
+        {
+          "text": "STRUCTURE",
+          "confidence": 0.9673
+        },
+        {
+          "text": "ORDER BLOCKS",
+          "confidence": 0.9653
+        },
+        {
+          "text": "SPOT GENUINE",
+          "confidence": 0.9365
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.8307
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9044
+        },
+        {
+          "text": "RETEST AREA",
+          "confidence": 0.9637
+        },
+        {
+          "text": "2",
+          "confidence": 0.7896
+        },
+        {
+          "text": "INSTEAD... THE",
+          "confidence": 0.9619
+        },
+        {
+          "text": "ORIGIN",
+          "confidence": 0.9263
+        },
+        {
+          "text": "SPOT THOSE TRENDING",
+          "confidence": 0.9683
+        },
+        {
+          "text": "ORDER BLOCKS, STICK TO",
+          "confidence": 0.9601
+        },
+        {
+          "text": "THE TREND & BUY & HOLD",
+          "confidence": 0.9139
+        },
+        {
+          "text": "|",
+          "confidence": 0.9247
+        },
+        {
+          "text": "Mastering true market structure and identifying genuine order biocks is",
+          "confidence": 0.9553
+        },
+        {
+          "text": "fundamental for avoiding fake trendline traps. Each genuine level",
+          "confidence": 0.9663
+        },
+        {
+          "text": "guides high-probability entry and exit decisions for traders.",
+          "confidence": 0.953
+        }
+      ]
+    },
+    {
+      "seconds": 4.19,
+      "frame": "06-0004.19s.jpg",
+      "lines": [
+        {
+          "text": "FAKE TRENDLINE TRAP",
+          "confidence": 0.9389
+        },
+        {
+          "text": "Professional Trading",
+          "confidence": 0.9615
+        },
+        {
+          "text": "THE TRAP",
+          "confidence": 0.9696
+        },
+        {
+          "text": "PRICE ACTION",
+          "confidence": 0.9667
+        },
+        {
+          "text": "FAKE OUT",
+          "confidence": 0.9692
+        },
+        {
+          "text": "Fake Out",
+          "confidence": 0.9691
+        },
+        {
+          "text": "A",
+          "confidence": 0.647
+        },
+        {
+          "text": "AVOID THIS TRAP",
+          "confidence": 0.9611
+        },
+        {
+          "text": "DO NOT SELL THE",
+          "confidence": 0.9601
+        },
+        {
+          "text": "|",
+          "confidence": 0.8852
+        },
+        {
+          "text": "THE SOLUTION",
+          "confidence": 0.9599
+        },
+        {
+          "text": "NEW HIGH",
+          "confidence": 0.9643
+        },
+        {
+          "text": "PULLBACK",
+          "confidence": 0.9281
+        },
+        {
+          "text": "BULLISH",
+          "confidence": 0.9653
+        },
+        {
+          "text": "IMPULSE",
+          "confidence": 0.9642
+        },
+        {
+          "text": "PULLBACK",
+          "confidence": 0.5554
+        },
+        {
+          "text": "IMPULSE",
+          "confidence": 0.9645
+        },
+        {
+          "text": "STRUCTURE",
+          "confidence": 0.9661
+        },
+        {
+          "text": "ORDER BLOCKS",
+          "confidence": 0.967
+        },
+        {
+          "text": "SPOT GENUINE",
+          "confidence": 0.9262
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.8307
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.7621
+        },
+        {
+          "text": "RETEST AREA",
+          "confidence": 0.9573
+        },
+        {
+          "text": "2",
+          "confidence": 0.7896
+        },
+        {
+          "text": "INSTEAD... THE",
+          "confidence": 0.9619
+        },
+        {
+          "text": "ORIGIN",
+          "confidence": 0.9263
+        },
+        {
+          "text": "SPOT THOSE TRENDING",
+          "confidence": 0.9681
+        },
+        {
+          "text": "ORDER BLOCKS, STICK TO",
+          "confidence": 0.9626
+        },
+        {
+          "text": "THE TREND & BUY & HOLD",
+          "confidence": 0.9124
+        },
+        {
+          "text": "|",
+          "confidence": 0.9247
+        },
+        {
+          "text": "Mastering true market structure and identifying genuine order biocks is",
+          "confidence": 0.9568
+        },
+        {
+          "text": "fundamental for avoiding fake trendline traps. Each genuine level",
+          "confidence": 0.9677
+        },
+        {
+          "text": "guides high-probability entry and exit decisions for traders.",
+          "confidence": 0.9551
+        }
+      ]
+    },
+    {
+      "seconds": 4.88,
+      "frame": "07-0004.88s.jpg",
+      "lines": [
+        {
+          "text": "FAKE TRENDLINE TRAP",
+          "confidence": 0.9389
+        },
+        {
+          "text": "Professional Trading",
+          "confidence": 0.9615
+        },
+        {
+          "text": "THE TRAP",
+          "confidence": 0.9696
+        },
+        {
+          "text": "PRICE ACTION",
+          "confidence": 0.9667
+        },
+        {
+          "text": "FAKE OUT",
+          "confidence": 0.9692
+        },
+        {
+          "text": "Fake Out",
+          "confidence": 0.9691
+        },
+        {
+          "text": "A",
+          "confidence": 0.647
+        },
+        {
+          "text": "AVOID THIS TRAP",
+          "confidence": 0.961
+        },
+        {
+          "text": "DO NOT SELL THE",
+          "confidence": 0.9601
+        },
+        {
+          "text": "|",
+          "confidence": 0.8852
+        },
+        {
+          "text": "THE SOLUTION",
+          "confidence": 0.9599
+        },
+        {
+          "text": "NEW HIGH",
+          "confidence": 0.9643
+        },
+        {
+          "text": "PULLBACK",
+          "confidence": 0.9281
+        },
+        {
+          "text": "BULLISH",
+          "confidence": 0.9653
+        },
+        {
+          "text": "IMPULSE",
+          "confidence": 0.9642
+        },
+        {
+          "text": "PULLBACK",
+          "confidence": 0.5554
+        },
+        {
+          "text": "IMPULSE",
+          "confidence": 0.9645
+        },
+        {
+          "text": "STRUCTURE",
+          "confidence": 0.9661
+        },
+        {
+          "text": "ORDER BLOCKS",
+          "confidence": 0.967
+        },
+        {
+          "text": "SPOT GENUINE",
+          "confidence": 0.9262
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.8307
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.7621
+        },
+        {
+          "text": "RETEST AREA",
+          "confidence": 0.9573
+        },
+        {
+          "text": "2",
+          "confidence": 0.7896
+        },
+        {
+          "text": "INSTEAD... THE",
+          "confidence": 0.9619
+        },
+        {
+          "text": "ORIGIN",
+          "confidence": 0.9263
+        },
+        {
+          "text": "SPOT THOSE TRENDING",
+          "confidence": 0.9681
+        },
+        {
+          "text": "ORDER BLOCKS, STICK TO",
+          "confidence": 0.9626
+        },
+        {
+          "text": "THE TREND & BUY & HOLD",
+          "confidence": 0.9124
+        },
+        {
+          "text": "|",
+          "confidence": 0.9247
+        },
+        {
+          "text": "Mastering true market structure and identifying genuine order biocks is",
+          "confidence": 0.9568
+        },
+        {
+          "text": "fundamental for avoiding fake trendline traps. Each genuine level",
+          "confidence": 0.9651
+        },
+        {
+          "text": "guides high-probability entry and exit decisions for traders.",
+          "confidence": 0.9545
+        }
+      ]
+    }
+  ]
+}

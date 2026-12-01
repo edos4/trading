@@ -1,0 +1,294 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0003.92] Trading gold can be incredibly rewarding when you have the right strategies.
+[0003.92–0008.24] In this video I'm going to share four highly profitable gold trading strategies that can be used
+[0008.24–0014.32] for scalping, day trading, and swing trading. These aren't just theories, they're practical setups
+[0014.32–0018.56] designed to help you take advantage of gold's volatility. By the end of this video you'll have
+[0018.56–0024.00] a clear roadmap to trade gold more effectively and confidently. Let's begin with the first
+[0024.00–0030.56] strategy. The stop-hunt trading strategy. Before we dive in, let's clarify what a stop-hunt is.
+[0031.28–0036.00] Look at this chart. You've identified a clear support level where the price has bounced off
+[0036.00–0042.24] multiple times, making it a key area that catches everyone's attention. Now, look at what happened
+[0042.24–0047.60] next. The price approaches that level again. You expect to bounce and place your trade,
+[0047.60–0051.44] but instead of bouncing, the market pushes just enough to hit your stop loss,
+[0051.44–0055.40] loss, only to reverse right after.
+[0055.40–0060.16] Institutions do this on purpose to hunt stop-loss orders, gather liquidity, and drive the market
+[0060.16–0063.08] in their intended direction.
+[0063.08–0067.12] The key to leveraging this strategy is to think like the institutions.
+[0067.12–0071.08] Start by identifying an obvious key level, a support or resistance level that stands
+[0071.08–0072.56] out on the chart.
+[0072.56–0074.52] Why obvious?
+[0074.52–0078.52] Because the more traders focus on a level, the more stop-loss orders accumulate around
+[0078.52–0082.32] it, making it a prime target for a stop hunt.
+[0082.32–0084.88] For instance, look at this chart.
+[0084.88–0089.24] The price touched a resistance level several times, making it an attractive area for retail
+[0089.24–0092.48] traders to place their stop losses just above it.
+[0092.48–0093.60] Patience is key.
+[0093.60–0097.72] Wait for the price to break through the obvious level and then close below it.
+[0097.72–0100.44] This fake breakout is the stop hunt.
+[0100.44–0105.84] It lures traders into thinking the market is reversing but in reality it's a trap.
+[0105.84–0107.72] Here's where your edge comes in.
+[0107.72–0111.44] Instead of reacting emotionally, you zoom out to see the bigger picture.
+[0111.44–0113.42] Switch to a higher time frame.
+[0113.42–0117.12] In this example, we're working on the 5 minute chart, so the higher time frame is the hourly
+[0117.12–0118.72] chart.
+[0118.72–0121.28] This step is crucial.
+[0121.28–0125.48] Institutions often align their moves with the overall trend visible on higher time frames.
+[0125.48–0129.92] For example, if the hourly chart shows a downtrend, the stop-hunt at resistance is likely
+[0129.92–0133.08] a setup for the market to continue downward.
+[0133.08–0138.20] This alignment gives you confidence to follow the institutions rather than fight them.
+[0138.20–0143.12] As you can see, on the hourly chart, the market is clearly trending down, so institutions
+[0143.12–0146.56] are selling and are willing to drive the market downward.
+[0146.56–0149.08] Let's return to the 5 minute time frame.
+[0149.08–0152.88] This stop hunt is only a trap to take retail traders money and then continue in the
+[0152.88–0154.36] downtrend.
+[0154.36–0157.56] Now, how do you trade this setup?
+[0157.56–0160.92] You place your entry at the close of the candle that created the stop hunt, set
+[0160.92–0166.16] a stop loss above the candle wick and target the next level. Before taking the trade, always
+[0166.16–0173.50] make sure the trade offers a 2 to 1 reward to risk ratio.
+[0173.50–0177.86] Let's look at another example, this time at a support level. Here's the setup. The
+[0177.86–0181.86] price has bounced off a strong support level multiple times, making it a clear buying
+[0181.86–0185.92] zone for retail traders. Naturally, stop losses are placed just below this level
+[0185.92–0191.26] to protect their positions. Now, here comes the trap. Institutions push the price
+[0191.26–0195.76] price just below the support level, triggering those stop losses and grabbing liquidity.
+[0195.76–0200.68] The market then quickly closes back above the level. That's your confirmation.
+[0200.68–0206.20] The stop-hunt is done, and the institutions are ready to drive the price higher.
+[0206.20–0209.80] Let's check if the trade set up on the lower time frame aligns with the higher time frame
+[0209.80–0213.96] by looking at the hourly chart. As you can see on the hourly chart, the market
+[0213.96–0218.76] is trending upwards. Here, the market broke a resistance level, which then became
+[0218.76–0223.76] support. The price pulled back to retest this level and got rejected, indicating that
+[0223.76–0228.26] the market is likely to make another move upwards. This confirms that the higher timeframe
+[0228.26–0231.48] aligns with our trade setup signal on the lower timeframe.
+[0231.48–0237.40] Now, let's return to the 5 minute chart. Here's how you trade it. Place your buy
+[0237.40–0241.96] entry at the close of the candle that created the false breakout at the support level.
+[0241.96–0246.52] Set your stop loss just below the support level. Target the next resistance level,
+[0246.52–0253.12] ensuring at least a 2 to 1 reward to risk ratio.
+[0253.12–0256.60] What if I told you there's a way to catch market reversals before they happen, using
+[0256.60–0259.12] a simple but powerful tool?
+[0259.12–0263.80] This is where divergence trading with the relative strength index indicator comes in.
+[0263.80–0267.70] And to make it even better, I'll show you how to supercharge this strategy by combining
+[0267.70–0270.00] it with smart money concepts.
+[0270.00–0272.40] Let's dive in.
+[0272.40–0276.68] Divergence is like the market revealing its secrets when price moves in one direction,
+[0276.68–0280.60] But your RSI indicator tells a completely different story.
+[0280.60–0285.56] This contradiction is often the first clue that a reversal might be on the way.
+[0285.56–0289.12] There are two types of divergence, bullish divergence.
+[0289.12–0293.22] The price makes lower lows, but the RSI makes higher lows.
+[0293.22–0298.48] This signals that the downtrend is losing strength and an upward reversal could be near.
+[0298.48–0299.56] Pro tip.
+[0299.56–0305.12] When connecting the lower lows, always use the bodies of the candles, not the wicks.
+[0305.12–0307.96] The second type is the bearish divergence.
+[0307.96–0311.92] The price makes higher highs, but the RSI makes lower highs.
+[0311.92–0318.12] This indicates that the uptrend is losing momentum, and a downward reversal is likely.
+[0318.12–0322.24] The beauty of divergence lies in the RSI's ability to expose hidden momentum shifts that
+[0322.24–0326.08] price action alone might not reveal.
+[0326.08–0328.76] Let me show you how to trade this strategy.
+[0328.76–0332.28] As you can see, the market is making a lower low on the price chart, while
+[0332.28–0337.32] the RSI indicator is showing a higher low. This is a clear bullish divergence, signaling
+[0337.32–0341.44] that the downtrend is losing momentum and the market is likely to move upward.
+[0341.44–0347.16] Now, let's switch to the hourly timeframe. Here, the market is clearly trending upward.
+[0347.16–0351.16] As you can see, the market is making impulsive moves followed by retracements, which are
+[0351.16–0355.80] pullbacks. According to market structure, this pullback is likely to be followed by
+[0355.80–0361.12] another impulsive move. This confirms the signal from our 5 minute timeframe divergence
+[0361.12–0365.44] and gives us the confidence to take this setup seriously.
+[0365.44–0367.88] Now let's return to the 5 minutes chart.
+[0367.88–0370.96] You can place your buy entry at the close of the engulfing bar.
+[0370.96–0374.00] Set your stop-loss few pips below the engulfing bar.
+[0374.00–0383.48] Finally, aim for the next resistance level, ensuring at least a 2-1 reward to risk ratio.
+[0383.48–0386.60] Now what if we could make this strategy even more powerful?
+[0386.60–0390.24] By combining divergence with smart money concepts, you can take your trading to the
+[0390.24–0392.44] next level.
+[0392.44–0394.52] Here's the enhanced approach.
+[0394.52–0400.12] Divergence with key levels. Look for divergence near clear support or resistance levels. These
+[0400.12–0406.12] levels act as magnets for price and increase the likelihood of a strong reaction.
+[0406.12–0411.36] Then look for a liquidity sweep. Before the market reverses, institutions often create
+[0411.36–0416.40] a fake breakout, pushing the price just beyond a key level to trigger stop losses.
+[0416.40–0420.08] This move gathers liquidity for the next big move.
+[0420.08–0422.92] Let's break it down with a real example.
+[0422.92–0427.36] The price approaches a clear resistance level, breaks above it, and then quickly closes back
+[0427.36–0428.80] below.
+[0428.80–0432.76] This is a classic liquidity sweep, where smart money traps retail traders and grabs their
+[0432.76–0434.28] stop losses.
+[0434.28–0438.60] Now, check the RSI, it shows bearish divergence.
+[0438.60–0442.48] While the price made a higher higher, the RSI made a lower high.
+[0442.48–0446.44] This confirms a divergence between the price and the RSI indicator.
+[0446.44–0450.96] Now we have two important factors to consider for a selling trade opportunity.
+[0450.96–0455.34] We have an obvious resistance level, and a liquidity sweep that occurred to trap retail
+[0455.34–0457.36] traders which is a sell signal.
+[0457.36–0462.48] We also have RSI divergence, which serves as another sell signal.
+[0462.48–0464.92] Now switch to the hourly chart.
+[0464.92–0469.04] As you can see, the higher time frame is showing a range, and the market was rejected
+[0469.04–0471.08] from this supply zone.
+[0471.08–0475.20] This suggests that the market may continue to move downward slightly, providing an opportunity
+[0475.20–0478.00] to profit on the 5 minute time frame.
+[0478.00–0481.96] So let's return to the 5 minute chart to take this trade.
+[0481.96–0484.48] Here's how to trade it.
+[0484.48–0488.52] Place your entry at the close of the candle that close below the resistance level.
+[0488.52–0491.64] Set your stop loss just above the wick of the candle.
+[0491.64–0496.04] Aim for the next support level, ensuring at least a 2 to 1 reward to risk ratio.
+[0496.04–0503.90] Let's dive into the last strategy, trend line trading.
+[0503.90–0507.64] Trend lines are key levels formed in trending markets and they're invaluable for spotting
+[0507.64–0510.24] high probability trading opportunities.
+[0510.24–0511.24] Why?
+[0511.24–0514.52] Because when the price interacts with these levels, it often creates setups with a high
+[0514.52–0516.68] win rate.
+[0516.68–0521.64] When trading with trend lines, there are two primary patterns to watch for.
+[0521.64–0522.84] Continuation pattern.
+[0522.84–0526.20] This occurs when the price touches the trend line and bounces back in the direction of
+[0526.20–0530.32] the trend, signalling a continuation.
+[0530.32–0531.32] Breakout pattern.
+[0531.32–0534.60] This happens when the price breaks through the trend line, indicating a potential
+[0534.60–0538.40] reversal or shift in the trend's direction.
+[0538.40–0543.32] One of the most common challenges for traders is figuring out how to draw trend lines accurately.
+[0543.32–0547.36] Should you connect the wicks, the candle closers, or the candle bodies?
+[0547.36–0552.04] The answer, draw them in a way that captures the most touches possible.
+[0552.04–0553.56] Let me walk you through it.
+[0553.56–0556.96] On this chart, we spot an uptrend where the price is making higher highs and higher
+[0556.96–0557.96] lows.
+[0557.96–0561.48] To draw the trend line, place it below the trend to connect as many touch points
+[0561.48–0563.16] as possible.
+[0563.16–0566.68] And then, adjust the line to a line with the price action while keeping it as clean
+[0566.68–0568.20] as possible.
+[0568.20–0571.44] Notice that some candles might overlap the trend line, while others may not touch it
+[0571.44–0572.44] at all.
+[0572.44–0576.60] That's completely fine, treat the trend line as a general zone, similar to support
+[0576.60–0578.12] and resistance.
+[0578.12–0583.92] Okay, here, the market is in a downtrend, forming lower highs and lower lows.
+[0583.92–0585.72] To draw the trend line.
+[0585.72–0589.32] Place it above the trend, and adjust it to get the maximum number of touches.
+[0589.32–0595.44] Remember, the goal is to make the trend line practical and effective, not perfect.
+[0595.44–0600.24] Now that you know how to draw trend lines, let's use them to find reliable trade setups.
+[0600.24–0603.22] Our strategy is based on the following steps.
+[0603.22–0607.52] Identify the trend, wait for a confirmation signal, check the higher time frame, and
+[0607.52–0610.20] if everything aligns pull the trigger.
+[0610.20–0612.62] Let me break it down for you.
+[0612.62–0615.60] In this example, the market is trending upwards.
+[0615.60–0618.64] We've drawn our trend line below the price action.
+[0618.64–0621.44] Now we wait for the price to approach the trend line.
+[0621.44–0626.32] As expected, the market touched the trend line, broke below it, and then closed above
+[0626.32–0629.54] it, forming an engulfing candlestick pattern.
+[0629.54–0633.28] What happened here is that the market triggered the stop-loss orders of retail traders who
+[0633.28–0637.96] wanted to join the uptrend and then closed strongly above the trend line, trapping traders
+[0637.96–0640.32] who thought it was a breakout.
+[0640.32–0644.36] This is called a liquidity sweep, indicating that the retracement move is over and
+[0644.36–0647.88] the impulsive move is likely to begin.
+[0647.88–0651.92] Once we're trading on the 5-minute chart, it's essential to confirm the trend by zooming
+[0651.92–0653.92] out to the hourly chart.
+[0653.92–0656.76] On the hourly chart, we see that the market is ranging.
+[0656.76–0661.88] Here, the market performed a liquidity sweep at this support level, which represents sell-side
+[0661.88–0663.36] liquidity.
+[0663.36–0668.72] This suggests that, on the higher time frame, buyers are likely to push the market upward,
+[0668.72–0670.72] at least to this resistance level.
+[0670.72–0674.76] Now, let's return to the 5-minute chart.
+[0674.76–0676.80] Here's how to execute the trade.
+[0676.80–0679.56] Place your entry at the close of the engulfing bar.
+[0679.56–0683.00] Set your stop loss just below the engulfing bar pattern.
+[0683.00–0687.92] Target the next significant resistance level, ensuring a 2 to 1 reward to risk ratio or
+[0687.92–0692.92] better.
+[0692.92–0694.88] Let's look at another example.
+[0694.88–0700.20] In this chart, the market is clearly trending downwards, making lower highs and lower lows.
+[0700.20–0703.88] We draw our trend line above the price action to connect the swing highs.
+[0703.88–0707.88] Remember, the goal is to get as many touches on the trend line as possible while keeping
+[0707.88–0710.04] it clean.
+[0710.04–0716.71] Now we wait for the price to approach the trend line.
+[0716.71–0721.89] As expected, the market moves up and touches the trend line only to get rejected.
+[0721.89–0726.17] This rejection forms a strong pin bar, confirming that sellers are stepping back in and the
+[0726.17–0728.97] downtrend is likely to continue.
+[0728.97–0732.81] Since we're trading on the 5 minute chart, we zoom out to the hourly chart to confirm
+[0732.81–0734.17] the setup.
+[0734.17–0738.43] On the hourly chart, the market was trending upward and formed a double top, which
+[0738.43–0740.57] is a reversal pattern.
+[0740.57–0744.39] The market is also ranging, and as you can see, there was a clear liquidity sweep at
+[0744.39–0746.07] the resistance level.
+[0746.07–0749.63] This indicates that the market is likely to move downward to reach at least this support
+[0749.63–0751.03] level.
+[0751.03–0755.39] This analysis confirms that we can still take a sell trade on the 5 minute chart.
+[0755.39–0758.83] Now let's return to the 5 minutes chart.
+[0758.83–0761.03] Here's how we trade this setup.
+[0761.03–0765.15] Place your sell order at the close of the pin bar that rejected the trend line.
+[0765.15–0768.59] Set your stop loss just above the wick of the rejection candle.
+[0768.59–0778.68] for the next significant support level, ensuring a 2 to 1 reward to risk ratio or better.
+[0778.68–0781.16] Let's move on to the second pattern.
+[0781.16–0783.28] The breakout pattern.
+[0783.28–0787.00] This occurs when the price breaks through a trend line, potentially signaling a change
+[0787.00–0788.72] in the direction of the trend.
+[0788.72–0794.44] However, it's important to note that a breakout alone doesn't guarantee a trend reversal.
+[0794.44–0798.92] To avoid falling for false breakouts, you need additional confirmation.
+[0798.92–0804.28] One way to do this is by identifying signs of momentum loss before the breakout.
+[0804.28–0806.12] Let's take a look at an example.
+[0806.12–0811.36] In this chart, the market is trending upwards, so we draw a trend line below the price action.
+[0811.36–0815.52] Initially, the price is making higher highs, but as we examine the recent movement, it
+[0815.52–0818.44] begins forming lower highs instead.
+[0818.44–0821.80] This indicates that buyers are losing control and momentum is weakening.
+[0821.80–0826.92] Shortly after, the price breaks below the trend line, signaling a trend reversal.
+[0826.92–0838.24] This presents a solid opportunity to take a sell position.
+[0838.24–0843.20] Now consider a market in a downtrend where the trend line is placed above the price action.
+[0843.20–0847.80] At first, the market forms lower lows, but then it starts to make higher lows, a sign
+[0847.80–0850.00] that sellers are losing their grip.
+[0850.00–0854.44] Eventually, the price breaks above the trend line, confirming the reversal and signaling
+[0854.44–0856.08] a new uptrend.
+[0856.08–0870.72] This provides a great opportunity to take a buy position.
+[0870.72–0875.14] Another way to validate a trend line breakout is by spotting double rejection patterns
+[0875.14–0877.98] in the price action before the breakout occurs.
+[0877.98–0882.18] In this case, the market is trending upwards and forming higher highs.
+[0882.18–0886.90] But then it fails to make a new high and instead creates a double top pattern, showing strong
+[0886.90–0889.16] rejection at a resistance level.
+[0889.16–0893.54] This rejection indicates momentum loss, and when the price breaks below the trend line,
+[0893.54–0895.28] it confirms the reversal.
+[0895.28–0902.06] This presents a strong case for a sell position.
+[0902.06–0905.90] Here, the market is in a downtrend, forming lower lows.
+[0905.90–0910.46] Suddenly, the price fails to make a new low and forms a double bottom pattern, showing
+[0910.46–0912.80] support at the same level.
+[0912.80–0916.84] This double rejection is a clear sign of strength building in the market, and when the price
+[0916.84–0920.24] breaks above the trend line, it signals a reversal.
+[0920.24–0930.39] This creates a high probability setup for a buy position.
+[0930.39–0935.11] As you can see here on this 5 minute gold chart, the market has been trending upwards,
+[0935.11–0938.19] and we've identified a well-defined trend line.
+[0938.19–0942.71] What happens next is critical, the market breaks below the trend line.
+[0942.71–0947.59] Now if you look above you'll notice a double top pattern and a clear liquidity sweep.
+[0947.59–0952.07] Here the market broke above this level, only to close back below it.
+[0952.07–0957.65] This move was designed to grab liquidity, trigger stop losses, and then reverse direction.
+[0957.65–0962.23] The breakout of the trend line confirms the trend reversal.
+[0962.23–0965.57] Let's zoom out to the hourly time frame to ensure the higher time frame aligns
+[0965.57–0967.53] with the 5 minute chart.
+[0967.53–0971.73] On the hourly chart we see that the trend line has also been broken, and another liquidity
+[0971.73–0975.13] sweep occurred at the double top prior to the breakout.
+[0975.13–0979.13] Now, let me show you something even more significant.
+[0979.13–0981.69] As you can see, this is a clear order block.
+[0981.69–0984.77] Once it was broken, it turned into a breaker block.
+[0984.77–0988.57] When the price approached this breaker block, it was rejected.
+[0988.57–0992.33] Notice how the rejection candle engulfed all the previous candles, which is a strong
+[0992.33–0996.25] signal that the market is likely to move downward.
+[0996.25–1001.35] With the hourly timeframe confirming a bearish outlook, we return to the 5 minute chart.
+[1001.35–1005.27] Now that we know the higher timeframe aligns with our trading timeframe, we can proceed
+[1005.27–1006.87] with the trade setup.
+[1006.87–1011.19] Place your entry at the close of the bearish candle that confirmed the rejection.
+[1011.19–1014.59] Set your stop loss just above the wick of the rejection candle.
+[1014.59–1019.83] Aim for the next support level, ensuring a 2 to 1 reward to risk ratio.
+[1019.83–1024.15] By aligning both timeframes and incorporating key market signals like liquidity sweeps,
+[1024.15–1029.79] breaker blocks and engulfing candles, this trade setup becomes a high probability opportunity.
+[1029.79–1036.07] Stick to the process and let the market do the rest.
+[1036.07–1039.65] Now that you understand the strategy, let's talk about a crucial step that takes it to
+[1039.65–1041.45] the next level.
+[1041.45–1043.17] Top-down analysis.
+[1043.17–1046.69] This approach is essential because it ensures that your trades align with the broader
+[1046.69–1050.85] market context, increasing your chances of success.
+[1050.85–1054.81] Whether you're scalping, day trading, or swing trading, here's how it works.
+[1054.81–1058.81] If you're trading on the 5-minute or 15-minute time frame, your higher time frame is the
+[1058.81–1059.81] hourly chart.
+[1059.81–1064.89] You'll use the hourly to spot the overall trend and key levels, and then refine your
+[1064.89–1067.65] entries on the lower time frame.
+[1067.65–1071.41] If you're a day trader working on the hourly time frame, your higher time frame is the
+[1071.41–1072.69] daily chart.
+[1072.69–1076.61] The daily chart will help you identify the bigger trend and key zones that the market
+[1076.61–1078.81] respects.
+[1078.81–1083.45] For swing traders trading the 4-hour time frame, your reference is the weekly chart.
+[1083.45–1086.89] The weekly gives you the broader perspective needed to hold positions with confidence over
+[1086.89–1089.37] several days.
+[1089.37–1093.47] And if you're someone with limited time, trading the daily time frame, your higher time frame
+[1093.47–1095.13] is the monthly chart.
+[1095.13–1099.17] This lets you focus on long-term trends and make informed decisions without constantly
+[1099.17–1101.93] monitoring the market.
+[1101.93–1105.17] That's it for today's video on gold trading strategies.
+[1105.17–1109.73] I hope you found these strategies helpful and are ready to apply them in your trading.
+[1109.73–1113.63] Don't forget to like, subscribe, and hit the notification bell so you never miss future
+[1113.63–1116.07] trading tips and strategies.
+[1116.07–1118.39] Thanks for watching, and I'll see you in the next video.

@@ -1,0 +1,309 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "SMC GOLD EXPERT",
+          "confidence": 0.9602
+        },
+        {
+          "text": "PATIENCE | DISCIPLINE | FEARLESS",
+          "confidence": 0.966
+        },
+        {
+          "text": "|",
+          "confidence": 0.8441
+        },
+        {
+          "text": "|",
+          "confidence": 0.906
+        },
+        {
+          "text": "|",
+          "confidence": 0.8237
+        },
+        {
+          "text": "|",
+          "confidence": 0.9394
+        }
+      ]
+    },
+    {
+      "seconds": 2.12,
+      "frame": "01-0002.12s.jpg",
+      "lines": [
+        {
+          "text": "SMC GOLD EXPERT",
+          "confidence": 0.9602
+        },
+        {
+          "text": "PATIENCE | DISCIPLINE | FEARLESS",
+          "confidence": 0.966
+        },
+        {
+          "text": "|",
+          "confidence": 0.8441
+        },
+        {
+          "text": "|",
+          "confidence": 0.9042
+        },
+        {
+          "text": "|",
+          "confidence": 0.8237
+        },
+        {
+          "text": "|",
+          "confidence": 0.9394
+        }
+      ]
+    },
+    {
+      "seconds": 4.24,
+      "frame": "02-0004.24s.jpg",
+      "lines": [
+        {
+          "text": "SMC GOLD EXPERT",
+          "confidence": 0.9602
+        },
+        {
+          "text": "PATIENCE | DISCIPLINE | FEARLESS",
+          "confidence": 0.966
+        },
+        {
+          "text": "|",
+          "confidence": 0.8441
+        },
+        {
+          "text": "|",
+          "confidence": 0.9042
+        },
+        {
+          "text": "|",
+          "confidence": 0.8237
+        },
+        {
+          "text": "|",
+          "confidence": 0.9394
+        }
+      ]
+    },
+    {
+      "seconds": 6.36,
+      "frame": "03-0006.36s.jpg",
+      "lines": [
+        {
+          "text": "SMC GOLD EXPERT",
+          "confidence": 0.9602
+        },
+        {
+          "text": "PATIENCE | DISCIPLINE | FEARLESS",
+          "confidence": 0.966
+        },
+        {
+          "text": "|",
+          "confidence": 0.8441
+        },
+        {
+          "text": "|",
+          "confidence": 0.9042
+        },
+        {
+          "text": "|",
+          "confidence": 0.8237
+        },
+        {
+          "text": "|",
+          "confidence": 0.9394
+        }
+      ]
+    },
+    {
+      "seconds": 8.49,
+      "frame": "04-0008.49s.jpg",
+      "lines": [
+        {
+          "text": "SMC GOLD EXPERT",
+          "confidence": 0.9611
+        },
+        {
+          "text": "PATIENCE | DISCIPLINE | FEARLESS",
+          "confidence": 0.966
+        },
+        {
+          "text": "| il",
+          "confidence": 0.7525
+        },
+        {
+          "text": "i",
+          "confidence": 0.7205
+        },
+        {
+          "text": "il",
+          "confidence": 0.71
+        },
+        {
+          "text": "|",
+          "confidence": 0.8584
+        },
+        {
+          "text": "|",
+          "confidence": 0.9009
+        },
+        {
+          "text": "|",
+          "confidence": 0.8858
+        },
+        {
+          "text": "|",
+          "confidence": 0.849
+        },
+        {
+          "text": "|",
+          "confidence": 0.9289
+        }
+      ]
+    },
+    {
+      "seconds": 10.61,
+      "frame": "05-0010.61s.jpg",
+      "lines": [
+        {
+          "text": "SMC GOLD EXPERT",
+          "confidence": 0.9611
+        },
+        {
+          "text": "PATIENCE | DISCIPLINE | FEARLESS",
+          "confidence": 0.966
+        },
+        {
+          "text": "| il",
+          "confidence": 0.7525
+        },
+        {
+          "text": "i",
+          "confidence": 0.7205
+        },
+        {
+          "text": "il",
+          "confidence": 0.71
+        },
+        {
+          "text": "|",
+          "confidence": 0.8584
+        },
+        {
+          "text": "|",
+          "confidence": 0.9009
+        },
+        {
+          "text": "|",
+          "confidence": 0.8858
+        },
+        {
+          "text": "|",
+          "confidence": 0.849
+        },
+        {
+          "text": "|",
+          "confidence": 0.9289
+        }
+      ]
+    },
+    {
+      "seconds": 12.73,
+      "frame": "06-0012.73s.jpg",
+      "lines": [
+        {
+          "text": "SMC GOLD EXPERT",
+          "confidence": 0.9611
+        },
+        {
+          "text": "PATIENCE | DISCIPLINE | FEARLESS",
+          "confidence": 0.966
+        },
+        {
+          "text": "| il",
+          "confidence": 0.7525
+        },
+        {
+          "text": "i",
+          "confidence": 0.7205
+        },
+        {
+          "text": "il",
+          "confidence": 0.71
+        },
+        {
+          "text": "|",
+          "confidence": 0.8584
+        },
+        {
+          "text": "|",
+          "confidence": 0.9009
+        },
+        {
+          "text": "|",
+          "confidence": 0.8858
+        },
+        {
+          "text": "|",
+          "confidence": 0.849
+        },
+        {
+          "text": "|",
+          "confidence": 0.9289
+        }
+      ]
+    },
+    {
+      "seconds": 14.85,
+      "frame": "07-0014.85s.jpg",
+      "lines": [
+        {
+          "text": "SMC GOLD EXPERT",
+          "confidence": 0.9611
+        },
+        {
+          "text": "PATIENCE | DISCIPLINE | FEARLESS",
+          "confidence": 0.966
+        },
+        {
+          "text": "| il",
+          "confidence": 0.7525
+        },
+        {
+          "text": "i",
+          "confidence": 0.7205
+        },
+        {
+          "text": "il",
+          "confidence": 0.71
+        },
+        {
+          "text": "|",
+          "confidence": 0.8584
+        },
+        {
+          "text": "|",
+          "confidence": 0.9009
+        },
+        {
+          "text": "|",
+          "confidence": 0.8858
+        },
+        {
+          "text": "|",
+          "confidence": 0.849
+        },
+        {
+          "text": "|",
+          "confidence": 0.9289
+        }
+      ]
+    }
+  ]
+}

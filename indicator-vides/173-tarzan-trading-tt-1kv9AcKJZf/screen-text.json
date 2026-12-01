@@ -1,0 +1,1065 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "WHICH ZONE IS VALID?",
+          "confidence": 0.9488
+        },
+        {
+          "text": "DEMAND ZONE",
+          "confidence": 0.9658
+        },
+        {
+          "text": "VALID ZONE",
+          "confidence": 0.9603
+        },
+        {
+          "text": "|",
+          "confidence": 0.6456
+        },
+        {
+          "text": "AK,",
+          "confidence": 0.8821
+        },
+        {
+          "text": "=",
+          "confidence": 0.8146
+        }
+      ]
+    },
+    {
+      "seconds": 18.15,
+      "frame": "01-0018.15s.jpg",
+      "lines": [
+        {
+          "text": "=",
+          "confidence": 0.7346
+        },
+        {
+          "text": "TARZAN",
+          "confidence": 0.9621
+        },
+        {
+          "text": "-",
+          "confidence": 0.811
+        },
+        {
+          "text": "Nx",
+          "confidence": 0.5902
+        },
+        {
+          "text": "-",
+          "confidence": 0.8003
+        }
+      ]
+    },
+    {
+      "seconds": 36.3,
+      "frame": "02-0036.30s.jpg",
+      "lines": [
+        {
+          "text": "TRADER",
+          "confidence": 0.9535
+        },
+        {
+          "text": "IN",
+          "confidence": 0.9664
+        },
+        {
+          "text": "Is",
+          "confidence": 0.9196
+        },
+        {
+          "text": "vie",
+          "confidence": 0.65
+        },
+        {
+          "text": "ee",
+          "confidence": 0.5592
+        },
+        {
+          "text": "BIGGEST",
+          "confidence": 0.9178
+        },
+        {
+          "text": "NE|MI",
+          "confidence": 0.6668
+        },
+        {
+          "text": "MISTAKES)",
+          "confidence": 0.9415
+        }
+      ]
+    },
+    {
+      "seconds": 54.45,
+      "frame": "03-0054.45s.jpg",
+      "lines": [
+        {
+          "text": "TRADER",
+          "confidence": 0.9614
+        }
+      ]
+    },
+    {
+      "seconds": 72.6,
+      "frame": "04-0072.60s.jpg",
+      "lines": [
+        {
+          "text": "TARZAN",
+          "confidence": 0.9577
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9697
+        },
+        {
+          "text": "@ @ @",
+          "confidence": 0.7949
+        }
+      ]
+    },
+    {
+      "seconds": 90.75,
+      "frame": "05-0090.75s.jpg",
+      "lines": [
+        {
+          "text": "TARZAN",
+          "confidence": 0.961
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9682
+        },
+        {
+          "text": "ae",
+          "confidence": 0.7855
+        },
+        {
+          "text": "oa",
+          "confidence": 0.6555
+        },
+        {
+          "text": "aa",
+          "confidence": 0.7759
+        }
+      ]
+    },
+    {
+      "seconds": 108.9,
+      "frame": "06-0108.90s.jpg",
+      "lines": [
+        {
+          "text": "ZAN",
+          "confidence": 0.686
+        },
+        {
+          "text": "|",
+          "confidence": 0.9566
+        },
+        {
+          "text": "|",
+          "confidence": 0.8476
+        },
+        {
+          "text": "| il",
+          "confidence": 0.7257
+        },
+        {
+          "text": "\"",
+          "confidence": 0.7058
+        },
+        {
+          "text": "\"",
+          "confidence": 0.6869
+        }
+      ]
+    },
+    {
+      "seconds": 127.05,
+      "frame": "07-0127.05s.jpg",
+      "lines": [
+        {
+          "text": "E",
+          "confidence": 0.8998
+        },
+        {
+          "text": "G",
+          "confidence": 0.9225
+        },
+        {
+          "text": "N",
+          "confidence": 0.9318
+        },
+        {
+          "text": "E",
+          "confidence": 0.9247
+        },
+        {
+          "text": "R",
+          "confidence": 0.8613
+        },
+        {
+          "text": "E",
+          "confidence": 0.9196
+        },
+        {
+          "text": "EVERY CANDLE AS 4",
+          "confidence": 0.9185
+        },
+        {
+          "text": "|",
+          "confidence": 0.8308
+        },
+        {
+          "text": "2. TRADING A ZONE WITHOUT CONFIRMATION |",
+          "confidence": 0.9344
+        },
+        {
+          "text": "—",
+          "confidence": 0.7579
+        },
+        {
+          "text": "——",
+          "confidence": 0.7456
+        }
+      ]
+    },
+    {
+      "seconds": 145.2,
+      "frame": "08-0145.20s.jpg",
+      "lines": [
+        {
+          "text": "TRADER",
+          "confidence": 0.9696
+        },
+        {
+          "text": "G",
+          "confidence": 0.9194
+        },
+        {
+          "text": "G",
+          "confidence": 0.9221
+        },
+        {
+          "text": "N",
+          "confidence": 0.9292
+        },
+        {
+          "text": "E",
+          "confidence": 0.903
+        },
+        {
+          "text": "R",
+          "confidence": 0.8865
+        },
+        {
+          "text": "=)",
+          "confidence": 0.7383
+        },
+        {
+          "text": "||",
+          "confidence": 0.6976
+        },
+        {
+          "text": "4. MARKIN EVERY CANDLE AS",
+          "confidence": 0.8451
+        },
+        {
+          "text": "2: TRADING A ZONE WITHOUT",
+          "confidence": 0.9246
+        },
+        {
+          "text": "—",
+          "confidence": 0.6891
+        },
+        {
+          "text": "—",
+          "confidence": 0.741
+        },
+        {
+          "text": "|",
+          "confidence": 0.891
+        },
+        {
+          "text": "|_|",
+          "confidence": 0.6708
+        },
+        {
+          "text": "| |",
+          "confidence": 0.7496
+        },
+        {
+          "text": "||",
+          "confidence": 0.7162
+        }
+      ]
+    },
+    {
+      "seconds": 163.35,
+      "frame": "09-0163.35s.jpg",
+      "lines": [
+        {
+          "text": "QUESTION",
+          "confidence": 0.9448
+        },
+        {
+          "text": ">",
+          "confidence": 0.9134
+        },
+        {
+          "text": ">H",
+          "confidence": 0.8771
+        },
+        {
+          "text": "W TO MARK @ ZONE PERFECTLY",
+          "confidence": 0.9288
+        },
+        {
+          "text": "> WHEN IS THE",
+          "confidence": 0.8598
+        }
+      ]
+    },
+    {
+      "seconds": 181.5,
+      "frame": "10-0181.50s.jpg",
+      "lines": [
+        {
+          "text": "i \" AN",
+          "confidence": 0.6248
+        },
+        {
+          "text": "/",
+          "confidence": 0.7992
+        },
+        {
+          "text": "O",
+          "confidence": 0.9094
+        }
+      ]
+    },
+    {
+      "seconds": 199.65,
+      "frame": "11-0199.65s.jpg",
+      "lines": [
+        {
+          "text": "TRADER",
+          "confidence": 0.9608
+        }
+      ]
+    },
+    {
+      "seconds": 217.8,
+      "frame": "12-0217.80s.jpg",
+      "lines": [
+        {
+          "text": "TARZAN",
+          "confidence": 0.9678
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9684
+        }
+      ]
+    },
+    {
+      "seconds": 235.95,
+      "frame": "13-0235.95s.jpg",
+      "lines": [
+        {
+          "text": "TARZAN",
+          "confidence": 0.959
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9617
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6884
+        },
+        {
+          "text": ",",
+          "confidence": 0.7892
+        }
+      ]
+    },
+    {
+      "seconds": 254.1,
+      "frame": "14-0254.10s.jpg",
+      "lines": [
+        {
+          "text": "TARZAN",
+          "confidence": 0.9634
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9698
+        },
+        {
+          "text": "4",
+          "confidence": 0.861
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9648
+        },
+        {
+          "text": "it",
+          "confidence": 0.6396
+        }
+      ]
+    },
+    {
+      "seconds": 272.25,
+      "frame": "15-0272.25s.jpg",
+      "lines": [
+        {
+          "text": "ARZAN",
+          "confidence": 0.8958
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9699
+        },
+        {
+          "text": "i",
+          "confidence": 0.8994
+        },
+        {
+          "text": "SUPPLY ZONE",
+          "confidence": 0.9659
+        },
+        {
+          "text": "DID THE OROP BREAK A STRUCTURE",
+          "confidence": 0.9233
+        },
+        {
+          "text": "Yes",
+          "confidence": 0.8717
+        },
+        {
+          "text": "f",
+          "confidence": 0.6843
+        },
+        {
+          "text": "__",
+          "confidence": 0.5728
+        }
+      ]
+    },
+    {
+      "seconds": 290.4,
+      "frame": "16-0290.40s.jpg",
+      "lines": [
+        {
+          "text": "TARZAN",
+          "confidence": 0.9544
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9565
+        },
+        {
+          "text": "i",
+          "confidence": 0.6864
+        },
+        {
+          "text": "tlc lm",
+          "confidence": 0.6038
+        }
+      ]
+    },
+    {
+      "seconds": 308.55,
+      "frame": "17-0308.55s.jpg",
+      "lines": [
+        {
+          "text": "TARZAN",
+          "confidence": 0.9506
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9642
+        },
+        {
+          "text": "|",
+          "confidence": 0.9606
+        },
+        {
+          "text": "INVALID",
+          "confidence": 0.9331
+        },
+        {
+          "text": "f",
+          "confidence": 0.5602
+        }
+      ]
+    },
+    {
+      "seconds": 326.7,
+      "frame": "18-0326.70s.jpg",
+      "lines": [
+        {
+          "text": "TARZAN",
+          "confidence": 0.9575
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9671
+        },
+        {
+          "text": "VALID VS INVALID SUPP",
+          "confidence": 0.9608
+        },
+        {
+          "text": "70)",
+          "confidence": 0.5971
+        },
+        {
+          "text": "J",
+          "confidence": 0.7013
+        },
+        {
+          "text": ")",
+          "confidence": 0.6201
+        },
+        {
+          "text": "_,",
+          "confidence": 0.5689
+        },
+        {
+          "text": "_f",
+          "confidence": 0.5636
+        }
+      ]
+    },
+    {
+      "seconds": 344.85,
+      "frame": "19-0344.85s.jpg",
+      "lines": [
+        {
+          "text": "OSS",
+          "confidence": 0.5871
+        },
+        {
+          "text": "Sa",
+          "confidence": 0.6316
+        },
+        {
+          "text": "TARZAN",
+          "confidence": 0.9568
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9648
+        },
+        {
+          "text": "AN",
+          "confidence": 0.6308
+        },
+        {
+          "text": "INVALID SUPPLY ZONE",
+          "confidence": 0.9629
+        },
+        {
+          "text": "ae",
+          "confidence": 0.6281
+        },
+        {
+          "text": "ae",
+          "confidence": 0.7197
+        },
+        {
+          "text": "a",
+          "confidence": 0.7564
+        },
+        {
+          "text": "0",
+          "confidence": 0.807
+        }
+      ]
+    },
+    {
+      "seconds": 363.0,
+      "frame": "20-0363.00s.jpg",
+      "lines": [
+        {
+          "text": "TRADER",
+          "confidence": 0.9632
+        },
+        {
+          "text": "OR THE NEW ONE ? |",
+          "confidence": 0.9489
+        },
+        {
+          "text": "‘",
+          "confidence": 0.5873
+        },
+        {
+          "text": "i f ‘hy (i",
+          "confidence": 0.7345
+        },
+        {
+          "text": "|",
+          "confidence": 0.8132
+        },
+        {
+          "text": "|",
+          "confidence": 0.9518
+        },
+        {
+          "text": "|",
+          "confidence": 0.9614
+        }
+      ]
+    },
+    {
+      "seconds": 381.15,
+      "frame": "21-0381.15s.jpg",
+      "lines": [
+        {
+          "text": "TRADER",
+          "confidence": 0.9673
+        },
+        {
+          "text": "ZAN",
+          "confidence": 0.9145
+        },
+        {
+          "text": "I",
+          "confidence": 0.5782
+        },
+        {
+          "text": "af",
+          "confidence": 0.5927
+        },
+        {
+          "text": "Vy",
+          "confidence": 0.6171
+        },
+        {
+          "text": "i",
+          "confidence": 0.5983
+        },
+        {
+          "text": "|",
+          "confidence": 0.8641
+        }
+      ]
+    },
+    {
+      "seconds": 399.3,
+      "frame": "22-0399.30s.jpg",
+      "lines": [
+        {
+          "text": "TRADER",
+          "confidence": 0.9591
+        },
+        {
+          "text": "i",
+          "confidence": 0.551
+        },
+        {
+          "text": "i",
+          "confidence": 0.7862
+        },
+        {
+          "text": "¥",
+          "confidence": 0.9044
+        },
+        {
+          "text": "/ i |",
+          "confidence": 0.7738
+        },
+        {
+          "text": "|",
+          "confidence": 0.8097
+        },
+        {
+          "text": "I\"",
+          "confidence": 0.7134
+        },
+        {
+          "text": "|",
+          "confidence": 0.9489
+        },
+        {
+          "text": "|",
+          "confidence": 0.962
+        }
+      ]
+    },
+    {
+      "seconds": 417.45,
+      "frame": "23-0417.45s.jpg",
+      "lines": [
+        {
+          "text": "TRADER",
+          "confidence": 0.9598
+        },
+        {
+          "text": "STOPLOSS",
+          "confidence": 0.7937
+        },
+        {
+          "text": "SUPPLY ZONE",
+          "confidence": 0.9629
+        },
+        {
+          "text": "h , i! i",
+          "confidence": 0.6718
+        },
+        {
+          "text": "| i",
+          "confidence": 0.797
+        },
+        {
+          "text": "\\ ) ng",
+          "confidence": 0.6674
+        }
+      ]
+    },
+    {
+      "seconds": 435.6,
+      "frame": "24-0435.60s.jpg",
+      "lines": [
+        {
+          "text": "TRADER",
+          "confidence": 0.9569
+        },
+        {
+          "text": "}",
+          "confidence": 0.5846
+        },
+        {
+          "text": "| dal ial",
+          "confidence": 0.61
+        },
+        {
+          "text": "S",
+          "confidence": 0.6154
+        },
+        {
+          "text": "a",
+          "confidence": 0.8562
+        }
+      ]
+    },
+    {
+      "seconds": 453.75,
+      "frame": "25-0453.75s.jpg",
+      "lines": [
+        {
+          "text": "TARZAN",
+          "confidence": 0.9572
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9566
+        },
+        {
+          "text": "ALID VS INVA",
+          "confidence": 0.9022
+        },
+        {
+          "text": "LID DEMAND",
+          "confidence": 0.8597
+        },
+        {
+          "text": "AGGRESSIVE BULLISH CANDLE",
+          "confidence": 0.9567
+        },
+        {
+          "text": "all",
+          "confidence": 0.6787
+        },
+        {
+          "text": "STRONG ZONE",
+          "confidence": 0.9645
+        }
+      ]
+    },
+    {
+      "seconds": 471.9,
+      "frame": "26-0471.90s.jpg",
+      "lines": [
+        {
+          "text": "TARZAN",
+          "confidence": 0.9621
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9694
+        },
+        {
+          "text": "BON",
+          "confidence": 0.6737
+        },
+        {
+          "text": "tH",
+          "confidence": 0.6543
+        },
+        {
+          "text": "7",
+          "confidence": 0.6103
+        },
+        {
+          "text": "=.",
+          "confidence": 0.561
+        },
+        {
+          "text": "DEMAND ZONE",
+          "confidence": 0.9185
+        },
+        {
+          "text": "ae",
+          "confidence": 0.6199
+        }
+      ]
+    },
+    {
+      "seconds": 490.05,
+      "frame": "27-0490.05s.jpg",
+      "lines": [
+        {
+          "text": "TARZAN",
+          "confidence": 0.9513
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9554
+        },
+        {
+          "text": "Mi",
+          "confidence": 0.576
+        },
+        {
+          "text": "DEMA",
+          "confidence": 0.8886
+        },
+        {
+          "text": "ZONE",
+          "confidence": 0.7273
+        },
+        {
+          "text": "el",
+          "confidence": 0.6415
+        }
+      ]
+    },
+    {
+      "seconds": 508.2,
+      "frame": "28-0508.20s.jpg",
+      "lines": [
+        {
+          "text": "TRADER",
+          "confidence": 0.9583
+        },
+        {
+          "text": "pale",
+          "confidence": 0.5667
+        }
+      ]
+    },
+    {
+      "seconds": 526.35,
+      "frame": "29-0526.35s.jpg",
+      "lines": [
+        {
+          "text": "TARZAN",
+          "confidence": 0.9522
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9605
+        },
+        {
+          "text": "TARG ET",
+          "confidence": 0.8689
+        },
+        {
+          "text": "i",
+          "confidence": 0.5728
+        },
+        {
+          "text": "\\",
+          "confidence": 0.8157
+        },
+        {
+          "text": "STOPLOSS",
+          "confidence": 0.9155
+        },
+        {
+          "text": "i",
+          "confidence": 0.7842
+        }
+      ]
+    },
+    {
+      "seconds": 544.5,
+      "frame": "30-0544.50s.jpg",
+      "lines": [
+        {
+          "text": "TARZAN",
+          "confidence": 0.9648
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9575
+        },
+        {
+          "text": "if",
+          "confidence": 0.6143
+        },
+        {
+          "text": "|",
+          "confidence": 0.7093
+        },
+        {
+          "text": "°",
+          "confidence": 0.7282
+        }
+      ]
+    },
+    {
+      "seconds": 562.65,
+      "frame": "31-0562.65s.jpg",
+      "lines": [
+        {
+          "text": "ARZAN",
+          "confidence": 0.9021
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9596
+        },
+        {
+          "text": "}",
+          "confidence": 0.6457
+        },
+        {
+          "text": "}",
+          "confidence": 0.7467
+        },
+        {
+          "text": "\\y",
+          "confidence": 0.6544
+        },
+        {
+          "text": "}",
+          "confidence": 0.7921
+        },
+        {
+          "text": "|",
+          "confidence": 0.7276
+        },
+        {
+          "text": "\"|",
+          "confidence": 0.7576
+        },
+        {
+          "text": "i",
+          "confidence": 0.5976
+        }
+      ]
+    },
+    {
+      "seconds": 580.8,
+      "frame": "32-0580.80s.jpg",
+      "lines": [
+        {
+          "text": "TARZAN",
+          "confidence": 0.9587
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9565
+        },
+        {
+          "text": "Fair Value Gap",
+          "confidence": 0.9598
+        },
+        {
+          "text": "(Hidden Gap)",
+          "confidence": 0.9689
+        },
+        {
+          "text": "]",
+          "confidence": 0.9031
+        },
+        {
+          "text": "ll",
+          "confidence": 0.5807
+        },
+        {
+          "text": "t",
+          "confidence": 0.6899
+        }
+      ]
+    },
+    {
+      "seconds": 598.95,
+      "frame": "33-0598.95s.jpg",
+      "lines": [
+        {
+          "text": "ARZAN",
+          "confidence": 0.8884
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9697
+        },
+        {
+          "text": "r",
+          "confidence": 0.8434
+        },
+        {
+          "text": "—",
+          "confidence": 0.7432
+        },
+        {
+          "text": "<= i",
+          "confidence": 0.7787
+        }
+      ]
+    },
+    {
+      "seconds": 617.1,
+      "frame": "34-0617.10s.jpg",
+      "lines": [
+        {
+          "text": "TRADER",
+          "confidence": 0.9581
+        },
+        {
+          "text": "+",
+          "confidence": 0.9473
+        }
+      ]
+    },
+    {
+      "seconds": 635.25,
+      "frame": "35-0635.25s.jpg",
+      "lines": [
+        {
+          "text": "Se",
+          "confidence": 0.5576
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9576
+        },
+        {
+          "text": "TTERN",
+          "confidence": 0.8416
+        }
+      ]
+    }
+  ]
+}

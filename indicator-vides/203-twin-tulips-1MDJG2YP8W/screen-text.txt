@@ -1,0 +1,85 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+SWEEP + MSS + FIB + OB = $$$
+Once you master this...
+Trading can never be easier
+igh
+Liquidity sweep
+icture shift
+Liquidity Sweep
+Mss
+hw
+A Fibonacci
+Order Block
+|
+
+[3.41s frame 01-0003.41s.jpg]
+SWEEP + MSS + FIB + OB = $$$
+Once you master this...
+Trading can never be easier
+Liquidity sweep
+|
+‘structure shift
+1
+A Liquidity Sweep
+Mss
+A Fibonacci
+Order Block
+
+[6.81s frame 02-0006.81s.jpg]
+1: Liquidity Sweep
+This is a fake move before the actual
+expansion
+Sweep
+Sweep
+
+[10.22s frame 03-0010.22s.jpg]
+2: Market Structure Shift
+Confirmation that price is shifting from
+bullish to bearish
+Mss
+Liquidity sweep
+\
+‘Structure shift,
+1,
+
+[13.63s frame 04-0013.63s.jpg]
+3: Fibonacci Retracement
+Key level where price is likely to reverse
+Fibonacci Retracement
+Liquidity Sweep
+\
+Structure shift
+/
+
+[17.04s frame 05-0017.04s.jpg]
+4: Order Block
+Matching with the Fibonacci 0.71
+Retracement level
+Block
+Liquidity Sweep
+OB
+‘Structure shift
+
+[20.44s frame 06-0020.44s.jpg]
+5: Set The Limit Order
+Entry on the level, SL at the High, TP at
+the Low
+Limit Set
+Ep
+Liquidity sweep
+icture shift
+1
+|
+
+[23.85s frame 07-0023.85s.jpg]
+5: Set The Limit Order
+Entry on the level, SL at the High, TP at
+the Low
+Limit Set
+Ep
+Liquidity sweep
+shift
+1
+|

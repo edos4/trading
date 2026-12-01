@@ -1,0 +1,854 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "26%",
+          "confidence": 0.8587
+        },
+        {
+          "text": "a",
+          "confidence": 0.6027
+        },
+        {
+          "text": "|",
+          "confidence": 0.8394
+        },
+        {
+          "text": "CLAUDE ACABA",
+          "confidence": 0.9275
+        },
+        {
+          "text": "DE",
+          "confidence": 0.9661
+        }
+      ]
+    },
+    {
+      "seconds": 5.31,
+      "frame": "01-0005.31s.jpg",
+      "lines": [
+        {
+          "text": "BUY NQ",
+          "confidence": 0.8881
+        },
+        {
+          "text": "Ft",
+          "confidence": 0.6802
+        },
+        {
+          "text": "AUTOMATICAMENTE DESDE",
+          "confidence": 0.9435
+        },
+        {
+          "text": "7",
+          "confidence": 0.7653
+        }
+      ]
+    },
+    {
+      "seconds": 10.62,
+      "frame": "02-0010.62s.jpg",
+      "lines": [
+        {
+          "text": "@",
+          "confidence": 0.9122
+        },
+        {
+          "text": "A Notificaciones",
+          "confidence": 0.9058
+        },
+        {
+          "text": "Fork 7",
+          "confidence": 0.8482
+        },
+        {
+          "text": "Star",
+          "confidence": 0.9504
+        },
+        {
+          "text": "About",
+          "confidence": 0.962
+        },
+        {
+          "text": "Once skills gratis de Claude para day trading: escanea",
+          "confidence": 0.957
+        },
+        {
+          "text": "miles de sigue las noticias, marca entrada y",
+          "confidence": 0.9538
+        },
+        {
+          "text": "salida y repite cada resultado 10.000 veces antes de",
+          "confidence": 0.9508
+        },
+        {
+          "text": "arriesgar un En simulado por defecto.",
+          "confidence": 0.927
+        },
+        {
+          "text": "claude",
+          "confidence": 0.9698
+        },
+        {
+          "text": "claude-skills",
+          "confidence": 0.923
+        },
+        {
+          "text": "day-trading",
+          "confidence": 0.9172
+        },
+        {
+          "text": "stock-market",
+          "confidence": 0.9245
+        },
+        {
+          "text": "backtesting",
+          "confidence": 0.9137
+        },
+        {
+          "text": "Readme",
+          "confidence": 0.9412
+        },
+        {
+          "text": "zs Licencia MIT",
+          "confidence": 0.8101
+        },
+        {
+          "text": "GRATUITO",
+          "confidence": 0.8752
+        },
+        {
+          "text": "Precio",
+          "confidence": 0.9697
+        },
+        {
+          "text": "a",
+          "confidence": 0.5724
+        }
+      ]
+    },
+    {
+      "seconds": 15.93,
+      "frame": "03-0015.93s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 21.24,
+      "frame": "04-0021.24s.jpg",
+      "lines": [
+        {
+          "text": "Noticias",
+          "confidence": 0.9627
+        },
+        {
+          "text": "EI Nasdaq rebota en preapertura tras el",
+          "confidence": 0.9044
+        },
+        {
+          "text": "de empleo",
+          "confidence": 0.9598
+        },
+        {
+          "text": "1",
+          "confidence": 0.7222
+        },
+        {
+          "text": "Tesla dispara su volumen antes de",
+          "confidence": 0.9392
+        },
+        {
+          "text": "La Fed mantiene tipos y el mercado",
+          "confidence": 0.933
+        },
+        {
+          "text": "celebra",
+          "confidence": 0.9301
+        },
+        {
+          "text": "ha",
+          "confidence": 0.9653
+        },
+        {
+          "text": "Nvidia y Meta: calendario de resultados de",
+          "confidence": 0.9421
+        },
+        {
+          "text": "la semana",
+          "confidence": 0.9546
+        },
+        {
+          "text": "ha",
+          "confidence": 0.9662
+        },
+        {
+          "text": "h",
+          "confidence": 0.9298
+        },
+        {
+          "text": "=",
+          "confidence": 0.918
+        }
+      ]
+    },
+    {
+      "seconds": 26.55,
+      "frame": "05-0026.55s.jpg",
+      "lines": [
+        {
+          "text": "NQ Rotura de apertura...",
+          "confidence": 0.9233
+        },
+        {
+          "text": "Panel - Solo tu",
+          "confidence": 0.8777
+        },
+        {
+          "text": "Ocultar",
+          "confidence": 0.9291
+        },
+        {
+          "text": "La vela de las 10:10 acaba del",
+          "confidence": 0.9295
+        },
+        {
+          "text": "|",
+          "confidence": 0.7411
+        }
+      ]
+    },
+    {
+      "seconds": 31.86,
+      "frame": "06-0031.86s.jpg",
+      "lines": [
+        {
+          "text": "a",
+          "confidence": 0.6332
+        },
+        {
+          "text": "=",
+          "confidence": 0.6733
+        },
+        {
+          "text": "=",
+          "confidence": 0.7877
+        },
+        {
+          "text": "Escaner de graficos",
+          "confidence": 0.8938
+        },
+        {
+          "text": "Monitor de noticias",
+          "confidence": 0.9536
+        },
+        {
+          "text": "Timing de entrada",
+          "confidence": 0.9658
+        },
+        {
+          "text": "a",
+          "confidence": 0.586
+        },
+        {
+          "text": "=",
+          "confidence": 0.8078
+        },
+        {
+          "text": "I",
+          "confidence": 0.7793
+        },
+        {
+          "text": "I",
+          "confidence": 0.7786
+        },
+        {
+          "text": "Plan de salida",
+          "confidence": 0.9374
+        },
+        {
+          "text": "Time Machine",
+          "confidence": 0.9663
+        },
+        {
+          "text": "Gestor de riesgo",
+          "confidence": 0.9487
+        },
+        {
+          "text": "=",
+          "confidence": 0.817
+        },
+        {
+          "text": "=",
+          "confidence": 0.8187
+        },
+        {
+          "text": "Presupuesto",
+          "confidence": 0.9174
+        },
+        {
+          "text": "Ejecutor de",
+          "confidence": 0.9303
+        },
+        {
+          "text": "Alertas de precio",
+          "confidence": 0.9478
+        },
+        {
+          "text": "=",
+          "confidence": 0.6979
+        },
+        {
+          "text": "=",
+          "confidence": 0.7906
+        },
+        {
+          "text": "Rastreador Pelosi",
+          "confidence": 0.9349
+        },
+        {
+          "text": "de",
+          "confidence": 0.9683
+        }
+      ]
+    },
+    {
+      "seconds": 37.17,
+      "frame": "07-0037.17s.jpg",
+      "lines": [
+        {
+          "text": "486",
+          "confidence": 0.7892
+        },
+        {
+          "text": "sesiones simuladas",
+          "confidence": 0.9204
+        },
+        {
+          "text": "NQ de las 10:15 al cierre",
+          "confidence": 0.9
+        },
+        {
+          "text": "a",
+          "confidence": 0.8578
+        }
+      ]
+    },
+    {
+      "seconds": 42.48,
+      "frame": "08-0042.48s.jpg",
+      "lines": [
+        {
+          "text": "Como terminan las 10.000",
+          "confidence": 0.9235
+        },
+        {
+          "text": "Qué toca primero, de 10.000 repeticiones",
+          "confidence": 0.9532
+        },
+        {
+          "text": "Objetivo primero",
+          "confidence": 0.9455
+        },
+        {
+          "text": "| 29,4 %",
+          "confidence": 0.6896
+        },
+        {
+          "text": "Stop primero 25,5 %",
+          "confidence": 0.9425
+        },
+        {
+          "text": "Ninguno al cierre",
+          "confidence": 0.9285
+        },
+        {
+          "text": "45,1",
+          "confidence": 0.9638
+        },
+        {
+          "text": "Ejemplo ilustrativo",
+          "confidence": 0.9166
+        },
+        {
+          "text": "o",
+          "confidence": 0.6504
+        },
+        {
+          "text": "|",
+          "confidence": 0.776
+        }
+      ]
+    },
+    {
+      "seconds": 47.79,
+      "frame": "09-0047.79s.jpg",
+      "lines": [
+        {
+          "text": "SUSCRIPCION TERMINAL",
+          "confidence": 0.9359
+        },
+        {
+          "text": "Bloomberg",
+          "confidence": 0.9595
+        },
+        {
+          "text": "1 puesto, al mes",
+          "confidence": 0.9559
+        },
+        {
+          "text": "2.665 $",
+          "confidence": 0.9038
+        },
+        {
+          "text": "co.",
+          "confidence": 0.8004
+        },
+        {
+          "text": "no de 2",
+          "confidence": 0.9508
+        },
+        {
+          "text": "AL ANO",
+          "confidence": 0.8757
+        },
+        {
+          "text": "31.980 $",
+          "confidence": 0.9213
+        },
+        {
+          "text": "Bloomberg",
+          "confidence": 0.9608
+        },
+        {
+          "text": "31.980",
+          "confidence": 0.9282
+        }
+      ]
+    },
+    {
+      "seconds": 53.1,
+      "frame": "10-0053.10s.jpg",
+      "lines": [
+        {
+          "text": "github.com/Jakeschincariol/day-trader-skill",
+          "confidence": 0.9003
+        },
+        {
+          "text": "install skilll",
+          "confidence": 0.8866
+        },
+        {
+          "text": "Chat",
+          "confidence": 0.9683
+        },
+        {
+          "text": "Cowork",
+          "confidence": 0.9254
+        },
+        {
+          "text": "11",
+          "confidence": 0.9598
+        },
+        {
+          "text": "I",
+          "confidence": 0.7935
+        },
+        {
+          "text": "as",
+          "confidence": 0.7675
+        }
+      ]
+    },
+    {
+      "seconds": 58.41,
+      "frame": "11-0058.41s.jpg",
+      "lines": [
+        {
+          "text": "Buenas tardes, Pablo",
+          "confidence": 0.9336
+        },
+        {
+          "text": "Time Machine: simula esta entral",
+          "confidence": 0.9486
+        }
+      ]
+    },
+    {
+      "seconds": 63.72,
+      "frame": "12-0063.72s.jpg",
+      "lines": [
+        {
+          "text": "Buenas tardes, Pablo",
+          "confidence": 0.9393
+        },
+        {
+          "text": "Time Machine: simula esta entrada con las",
+          "confidence": 0.9597
+        },
+        {
+          "text": "reglas de mi Lucid 50K Flex",
+          "confidence": 0.9538
+        },
+        {
+          "text": "v Enviado - simulando con las reglas de Lucid...",
+          "confidence": 0.9292
+        },
+        {
+          "text": "REGLAS DE TU CASA",
+          "confidence": 0.9542
+        }
+      ]
+    },
+    {
+      "seconds": 69.04,
+      "frame": "13-0069.04s.jpg",
+      "lines": [
+        {
+          "text": "Operaciones de hoy",
+          "confidence": 0.9486
+        },
+        {
+          "text": "64 %",
+          "confidence": 0.9076
+        },
+        {
+          "text": "V",
+          "confidence": 0.6291
+        },
+        {
+          "text": "NQ 09:42 Largo",
+          "confidence": 0.9423
+        },
+        {
+          "text": "NQ 10:15 Largo",
+          "confidence": 0.925
+        },
+        {
+          "text": "61 %",
+          "confidence": 0.9
+        },
+        {
+          "text": "NQ 14:10 Largo",
+          "confidence": 0.9425
+        },
+        {
+          "text": "66 %",
+          "confidence": 0.8862
+        }
+      ]
+    },
+    {
+      "seconds": 74.35,
+      "frame": "14-0074.35s.jpg",
+      "lines": [
+        {
+          "text": "SIN FILTRO",
+          "confidence": 0.9234
+        },
+        {
+          "text": "CON TIME MACHINE",
+          "confidence": 0.9661
+        },
+        {
+          "text": "8",
+          "confidence": 0.9432
+        },
+        {
+          "text": "4",
+          "confidence": 0.9667
+        },
+        {
+          "text": "operaciones",
+          "confidence": 0.8993
+        },
+        {
+          "text": "operaciones",
+          "confidence": 0.9438
+        },
+        {
+          "text": "46 %",
+          "confidence": 0.8896
+        },
+        {
+          "text": "62 %",
+          "confidence": 0.9214
+        },
+        {
+          "text": "aciertos",
+          "confidence": 0.9132
+        },
+        {
+          "text": "aciertos",
+          "confidence": 0.9157
+        },
+        {
+          "text": "APRUEBAS EL EXAMEN",
+          "confidence": 0.923
+        },
+        {
+          "text": "Sin filtro",
+          "confidence": 0.9673
+        },
+        {
+          "text": "Con Time Machine",
+          "confidence": 0.9617
+        },
+        {
+          "text": "Ejemplo ilustrativo",
+          "confidence": 0.9114
+        }
+      ]
+    },
+    {
+      "seconds": 79.66,
+      "frame": "15-0079.66s.jpg",
+      "lines": [
+        {
+          "text": "Lucid Trading",
+          "confidence": 0.9626
+        },
+        {
+          "text": "SOK FLEX",
+          "confidence": 0.8082
+        },
+        {
+          "text": "50.000",
+          "confidence": 0.9378
+        }
+      ]
+    },
+    {
+      "seconds": 84.97,
+      "frame": "16-0084.97s.jpg",
+      "lines": [
+        {
+          "text": "CONSISTENCIA",
+          "confidence": 0.9002
+        },
+        {
+          "text": "%",
+          "confidence": 0.8852
+        },
+        {
+          "text": "Ningun dia puede pasar del 40 % del objetivo",
+          "confidence": 0.9437
+        },
+        {
+          "text": "3.000 $",
+          "confidence": 0.9136
+        },
+        {
+          "text": "40 %",
+          "confidence": 0.7519
+        },
+        {
+          "text": "100 %",
+          "confidence": 0.8805
+        }
+      ]
+    },
+    {
+      "seconds": 90.28,
+      "frame": "17-0090.28s.jpg",
+      "lines": [
+        {
+          "text": "NQ- velas min",
+          "confidence": 0.7014
+        },
+        {
+          "text": "Entrad",
+          "confidence": 0.9249
+        },
+        {
+          "text": "=",
+          "confidence": 0.8532
+        }
+      ]
+    },
+    {
+      "seconds": 95.59,
+      "frame": "18-0095.59s.jpg",
+      "lines": [
+        {
+          "text": "velas min",
+          "confidence": 0.7883
+        },
+        {
+          "text": "+1.200 $",
+          "confidence": 0.8859
+        },
+        {
+          "text": "take profit - 15 pts",
+          "confidence": 0.9111
+        },
+        {
+          "text": "Entrada",
+          "confidence": 0.9604
+        },
+        {
+          "text": "-1.200 $",
+          "confidence": 0.9045
+        },
+        {
+          "text": "stop 15 pts",
+          "confidence": 0.9455
+        }
+      ]
+    },
+    {
+      "seconds": 100.9,
+      "frame": "19-0100.90s.jpg",
+      "lines": [
+        {
+          "text": "5.871",
+          "confidence": 0.9641
+        },
+        {
+          "text": "examenes simulados",
+          "confidence": 0.919
+        },
+        {
+          "text": "ucid 50K Fle:",
+          "confidence": 0.9453
+        },
+        {
+          "text": "T",
+          "confidence": 0.9129
+        },
+        {
+          "text": "1.200 -",
+          "confidence": 0.9013
+        },
+        {
+          "text": "SL 1.200 -",
+          "confidence": 0.7141
+        },
+        {
+          "text": "lim",
+          "confidence": 0.9684
+        },
+        {
+          "text": "Lucid Tr.",
+          "confidence": 0.9454
+        },
+        {
+          "text": "LUCID",
+          "confidence": 0.9599
+        },
+        {
+          "text": "TRADING",
+          "confidence": 0.9678
+        },
+        {
+          "text": "50K FLEX",
+          "confidence": 0.9523
+        }
+      ]
+    },
+    {
+      "seconds": 106.21,
+      "frame": "20-0106.21s.jpg",
+      "lines": [
+        {
+          "text": "propia sin comisiones",
+          "confidence": 0.9274
+        }
+      ]
+    },
+    {
+      "seconds": 111.52,
+      "frame": "21-0111.52s.jpg",
+      "lines": [
+        {
+          "text": "Aprobada en 3 dias",
+          "confidence": 0.9531
+        },
+        {
+          "text": "Objetivo 3.000 $ - max. 1.200 $ por dia",
+          "confidence": 0.8999
+        },
+        {
+          "text": "53.000",
+          "confidence": 0.9622
+        },
+        {
+          "text": "objetivo",
+          "confidence": 0.967
+        },
+        {
+          "text": "+1.200",
+          "confidence": 0.9253
+        },
+        {
+          "text": "Dia 1",
+          "confidence": 0.7226
+        }
+      ]
+    },
+    {
+      "seconds": 116.83,
+      "frame": "22-0116.83s.jpg",
+      "lines": [
+        {
+          "text": "LARGO",
+          "confidence": 0.9684
+        },
+        {
+          "text": "NQ 11:20",
+          "confidence": 0.9256
+        },
+        {
+          "text": "38 %",
+          "confidence": 0.8095
+        },
+        {
+          "text": "probabilidad de aprobar con esta entrada",
+          "confidence": 0.9404
+        }
+      ]
+    },
+    {
+      "seconds": 122.14,
+      "frame": "23-0122.14s.jpg",
+      "lines": [
+        {
+          "text": "BP",
+          "confidence": 0.698
+        },
+        {
+          "text": "CIID",
+          "confidence": 0.7207
+        },
+        {
+          "text": "=>",
+          "confidence": 0.7053
+        }
+      ]
+    },
+    {
+      "seconds": 127.45,
+      "frame": "24-0127.45s.jpg",
+      "lines": [
+        {
+          "text": "G",
+          "confidence": 0.7014
+        },
+        {
+          "text": "Siguiendo",
+          "confidence": 0.9301
+        },
+        {
+          "text": "Comenta | GUIA|",
+          "confidence": 0.8822
+        },
+        {
+          "text": "Te mando el manual completo por DM",
+          "confidence": 0.962
+        }
+      ]
+    }
+  ]
+}

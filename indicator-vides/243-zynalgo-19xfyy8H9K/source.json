@@ -1,0 +1,24 @@
+{
+  "index": 243,
+  "creator": "ZynAlgo",
+  "url": "https://www.facebook.com/share/r/19xfyy8H9K/",
+  "group": "9:06 AM (17)",
+  "directory": "243-zynalgo-19xfyy8H9K",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:12:52.004035+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 1400021,
+    "sha256": "d30619c994cdd8eb0deddea3d98f72949d06003287ae993fd37209567e33f743",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:12:55.238198+00:00"
+  },
+  "title": "67K views · 652 reactions | This indicator should not exist | ZynAlgo",
+  "video_id": "1425138186382485",
+  "duration": 12.909,
+  "resolved_url": "https://m.facebook.com/watch/?v=1425138186382485&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.301086+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

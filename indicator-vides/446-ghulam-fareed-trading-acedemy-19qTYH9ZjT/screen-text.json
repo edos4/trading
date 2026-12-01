@@ -1,0 +1,317 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "©",
+          "confidence": 0.7286
+        },
+        {
+          "text": "4",
+          "confidence": 0.7473
+        },
+        {
+          "text": "OTC setup",
+          "confidence": 0.9677
+        }
+      ]
+    },
+    {
+      "seconds": 1.41,
+      "frame": "01-0001.41s.jpg",
+      "lines": [
+        {
+          "text": "Transfinding |",
+          "confidence": 0.9148
+        },
+        {
+          "text": "x",
+          "confidence": 0.8578
+        },
+        {
+          "text": "Unaded - Pont",
+          "confidence": 0.8299
+        },
+        {
+          "text": "x",
+          "confidence": 0.9247
+        },
+        {
+          "text": "+ Exnvate",
+          "confidence": 0.855
+        },
+        {
+          "text": "Spinning Top",
+          "confidence": 0.9299
+        },
+        {
+          "text": "Red",
+          "confidence": 0.9528
+        },
+        {
+          "text": "Spinning",
+          "confidence": 0.5759
+        },
+        {
+          "text": "Ke",
+          "confidence": 0.56
+        },
+        {
+          "text": "Sm",
+          "confidence": 0.7236
+        }
+      ]
+    },
+    {
+      "seconds": 2.81,
+      "frame": "02-0002.81s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.9308
+        },
+        {
+          "text": "- Pont",
+          "confidence": 0.9402
+        },
+        {
+          "text": "RESISTANCE",
+          "confidence": 0.9583
+        },
+        {
+          "text": "Red",
+          "confidence": 0.9639
+        },
+        {
+          "text": "“Toe",
+          "confidence": 0.7022
+        },
+        {
+          "text": "Hammer",
+          "confidence": 0.8927
+        }
+      ]
+    },
+    {
+      "seconds": 4.22,
+      "frame": "03-0004.22s.jpg",
+      "lines": [
+        {
+          "text": "Leaded - Pont",
+          "confidence": 0.8651
+        },
+        {
+          "text": "RESISTANCE",
+          "confidence": 0.9571
+        },
+        {
+          "text": "Red",
+          "confidence": 0.9648
+        },
+        {
+          "text": "Hammer",
+          "confidence": 0.917
+        },
+        {
+          "text": "= Rejection",
+          "confidence": 0.8687
+        },
+        {
+          "text": "Te",
+          "confidence": 0.8925
+        },
+        {
+          "text": "?",
+          "confidence": 0.6851
+        },
+        {
+          "text": "7",
+          "confidence": 0.753
+        },
+        {
+          "text": "Hammer",
+          "confidence": 0.9159
+        },
+        {
+          "text": "a",
+          "confidence": 0.6712
+        }
+      ]
+    },
+    {
+      "seconds": 5.63,
+      "frame": "04-0005.63s.jpg",
+      "lines": [
+        {
+          "text": "Inding | Qu",
+          "confidence": 0.9394
+        },
+        {
+          "text": "Laaded - Pont",
+          "confidence": 0.9314
+        },
+        {
+          "text": "RESISTANCE",
+          "confidence": 0.9335
+        },
+        {
+          "text": "Inverted",
+          "confidence": 0.7623
+        },
+        {
+          "text": "Red",
+          "confidence": 0.9659
+        },
+        {
+          "text": "Ham",
+          "confidence": 0.9395
+        },
+        {
+          "text": "Spinning",
+          "confidence": 0.7451
+        },
+        {
+          "text": "Toe",
+          "confidence": 0.8139
+        },
+        {
+          "text": "—",
+          "confidence": 0.5612
+        },
+        {
+          "text": "Hammer",
+          "confidence": 0.9203
+        }
+      ]
+    },
+    {
+      "seconds": 7.04,
+      "frame": "05-0007.04s.jpg",
+      "lines": [
+        {
+          "text": "RESISTANCE",
+          "confidence": 0.8903
+        },
+        {
+          "text": "Top",
+          "confidence": 0.6175
+        },
+        {
+          "text": "Tnve",
+          "confidence": 0.8416
+        },
+        {
+          "text": "EN",
+          "confidence": 0.962
+        },
+        {
+          "text": "Hamm",
+          "confidence": 0.9322
+        }
+      ]
+    },
+    {
+      "seconds": 8.44,
+      "frame": "06-0008.44s.jpg",
+      "lines": [
+        {
+          "text": "Inding | Queters",
+          "confidence": 0.9173
+        },
+        {
+          "text": "Linaded- Pont",
+          "confidence": 0.7837
+        },
+        {
+          "text": "RESISTANCE",
+          "confidence": 0.8594
+        },
+        {
+          "text": "Inverted",
+          "confidence": 0.6056
+        },
+        {
+          "text": "Re ov)",
+          "confidence": 0.9558
+        },
+        {
+          "text": "nning",
+          "confidence": 0.6186
+        },
+        {
+          "text": "PUT",
+          "confidence": 0.9652
+        },
+        {
+          "text": "Tnve",
+          "confidence": 0.5893
+        },
+        {
+          "text": "ENTRY",
+          "confidence": 0.9643
+        },
+        {
+          "text": "Hamm",
+          "confidence": 0.8695
+        },
+        {
+          "text": "Wait for",
+          "confidence": 0.8913
+        },
+        {
+          "text": "4",
+          "confidence": 0.664
+        },
+        {
+          "text": "Ke",
+          "confidence": 0.6055
+        },
+        {
+          "text": "&",
+          "confidence": 0.7869
+        }
+      ]
+    },
+    {
+      "seconds": 9.85,
+      "frame": "07-0009.85s.jpg",
+      "lines": [
+        {
+          "text": "RESISTANCE",
+          "confidence": 0.9589
+        },
+        {
+          "text": "Inverted",
+          "confidence": 0.559
+        },
+        {
+          "text": "— Reje chon",
+          "confidence": 0.8341
+        },
+        {
+          "text": "PUT",
+          "confidence": 0.9591
+        },
+        {
+          "text": "Tnve",
+          "confidence": 0.8156
+        },
+        {
+          "text": "ENTRY",
+          "confidence": 0.9596
+        },
+        {
+          "text": "Hamm",
+          "confidence": 0.941
+        },
+        {
+          "text": "Wait for",
+          "confidence": 0.9431
+        }
+      ]
+    }
+  ]
+}

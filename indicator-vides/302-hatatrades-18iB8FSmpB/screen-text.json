@@ -1,0 +1,421 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "=",
+          "confidence": 0.6267
+        },
+        {
+          "text": "==",
+          "confidence": 0.6671
+        },
+        {
+          "text": "1",
+          "confidence": 0.6352
+        },
+        {
+          "text": "min",
+          "confidence": 0.6561
+        },
+        {
+          "text": "=X All Expirations for SPX",
+          "confidence": 0.9433
+        },
+        {
+          "text": "Mp; 2026-01-23 16:14 EST",
+          "confidence": 0.8996
+        },
+        {
+          "text": "=",
+          "confidence": 0.6422
+        },
+        {
+          "text": "Call Resistance: 7100",
+          "confidence": 0.9609
+        },
+        {
+          "text": "HVL: 69:",
+          "confidence": 0.8653
+        },
+        {
+          "text": "=X Profile",
+          "confidence": 0.9626
+        },
+        {
+          "text": "Put Support: 6800",
+          "confidence": 0.9508
+        },
+        {
+          "text": "Spot Pric",
+          "confidence": 0.9211
+        },
+        {
+          "text": "=",
+          "confidence": 0.96
+        },
+        {
+          "text": "Soo",
+          "confidence": 0.5583
+        },
+        {
+          "text": "IF YOU'RE A TRADER AND YOU KNOW",
+          "confidence": 0.9591
+        },
+        {
+          "text": "WHAT ANY OF THESE ARE»",
+          "confidence": 0.8907
+        },
+        {
+          "text": "0m",
+          "confidence": 0.5717
+        },
+        {
+          "text": "GEX",
+          "confidence": 0.9275
+        }
+      ]
+    },
+    {
+      "seconds": 2.54,
+      "frame": "01-0002.54s.jpg",
+      "lines": [
+        {
+          "text": "mom",
+          "confidence": 0.656
+        },
+        {
+          "text": "|",
+          "confidence": 0.6029
+        },
+        {
+          "text": "=X All Expirations for SPX",
+          "confidence": 0.9496
+        },
+        {
+          "text": "in",
+          "confidence": 0.683
+        },
+        {
+          "text": "2026-01-23 16:14 EST",
+          "confidence": 0.9588
+        },
+        {
+          "text": "Call Resistance: 7100",
+          "confidence": 0.951
+        },
+        {
+          "text": "HVL: 6925",
+          "confidence": 0.8474
+        },
+        {
+          "text": "=X Profile",
+          "confidence": 0.9189
+        },
+        {
+          "text": "Put Support: 6800",
+          "confidence": 0.9459
+        },
+        {
+          "text": "Spot Price:",
+          "confidence": 0.9563
+        },
+        {
+          "text": "|",
+          "confidence": 0.8565
+        },
+        {
+          "text": "=",
+          "confidence": 0.9594
+        },
+        {
+          "text": "=",
+          "confidence": 0.8517
+        },
+        {
+          "text": "j",
+          "confidence": 0.619
+        }
+      ]
+    },
+    {
+      "seconds": 5.08,
+      "frame": "02-0005.08s.jpg",
+      "lines": [
+        {
+          "text": "==",
+          "confidence": 0.555
+        },
+        {
+          "text": "HEAT MAP",
+          "confidence": 0.9658
+        },
+        {
+          "text": "=X All Expirations for SPX",
+          "confidence": 0.9503
+        },
+        {
+          "text": "mp: 2026-01-23 16:14 EST",
+          "confidence": 0.9612
+        },
+        {
+          "text": "—",
+          "confidence": 0.748
+        },
+        {
+          "text": "—",
+          "confidence": 0.7558
+        },
+        {
+          "text": "=",
+          "confidence": 0.7614
+        },
+        {
+          "text": "NET GAMMA EXPOSURE FOOTPRINT |",
+          "confidence": 0.8849
+        },
+        {
+          "text": "a",
+          "confidence": 0.9216
+        },
+        {
+          "text": "GEX",
+          "confidence": 0.9274
+        }
+      ]
+    },
+    {
+      "seconds": 7.62,
+      "frame": "03-0007.62s.jpg",
+      "lines": [
+        {
+          "text": "HEAT MAP",
+          "confidence": 0.9658
+        },
+        {
+          "text": "=X All Expirations for SPX",
+          "confidence": 0.9503
+        },
+        {
+          "text": "mp: 2026-01-23 16:14 EST",
+          "confidence": 0.9612
+        },
+        {
+          "text": "Resistance",
+          "confidence": 0.9684
+        },
+        {
+          "text": "=",
+          "confidence": 0.9568
+        },
+        {
+          "text": "BIG TRADES DELTA THEN YOU HAVE",
+          "confidence": 0.9597
+        },
+        {
+          "text": "__ ZERO 4om",
+          "confidence": 0.8786
+        },
+        {
+          "text": "&",
+          "confidence": 0.8522
+        }
+      ]
+    },
+    {
+      "seconds": 10.16,
+      "frame": "04-0010.16s.jpg",
+      "lines": [
+        {
+          "text": "HEAT MAP",
+          "confidence": 0.9626
+        },
+        {
+          "text": "=X All Expirations for SPX",
+          "confidence": 0.9494
+        },
+        {
+          "text": "mp: 2026-01-23 16:14 EST",
+          "confidence": 0.962
+        },
+        {
+          "text": "ml",
+          "confidence": 0.5596
+        },
+        {
+          "text": "i}",
+          "confidence": 0.5879
+        },
+        {
+          "text": "==",
+          "confidence": 0.5579
+        },
+        {
+          "text": "—",
+          "confidence": 0.58
+        },
+        {
+          "text": "A",
+          "confidence": 0.5575
+        },
+        {
+          "text": "—=",
+          "confidence": 0.5683
+        },
+        {
+          "text": "BIG TRADES DELTA THEN YOU HAVE",
+          "confidence": 0.9618
+        },
+        {
+          "text": "20M",
+          "confidence": 0.685
+        },
+        {
+          "text": "__ ZERO 4om",
+          "confidence": 0.8742
+        },
+        {
+          "text": "|",
+          "confidence": 0.8537
+        }
+      ]
+    },
+    {
+      "seconds": 12.7,
+      "frame": "05-0012.70s.jpg",
+      "lines": [
+        {
+          "text": "HEAT MAP",
+          "confidence": 0.9626
+        },
+        {
+          "text": "=X All Expirations for SPX",
+          "confidence": 0.9478
+        },
+        {
+          "text": "mp: 2026-01-23 16:14 EST",
+          "confidence": 0.962
+        },
+        {
+          "text": "=n",
+          "confidence": 0.5656
+        },
+        {
+          "text": "=",
+          "confidence": 0.7297
+        },
+        {
+          "text": "|",
+          "confidence": 0.8552
+        },
+        {
+          "text": "—=",
+          "confidence": 0.7607
+        },
+        {
+          "text": "FAIR VALUE GAPS AND ORDER BLOCKS",
+          "confidence": 0.9608
+        }
+      ]
+    },
+    {
+      "seconds": 15.24,
+      "frame": "06-0015.24s.jpg",
+      "lines": [
+        {
+          "text": "==",
+          "confidence": 0.552
+        },
+        {
+          "text": "HEAT MAP",
+          "confidence": 0.9653
+        },
+        {
+          "text": "=",
+          "confidence": 0.5552
+        },
+        {
+          "text": "=X All Expirations for SPX",
+          "confidence": 0.9471
+        },
+        {
+          "text": "=",
+          "confidence": 0.7022
+        },
+        {
+          "text": "mp: 2026-01-23 16:14 EST",
+          "confidence": 0.9641
+        },
+        {
+          "text": "=",
+          "confidence": 0.7862
+        },
+        {
+          "text": "=",
+          "confidence": 0.9634
+        },
+        {
+          "text": "——",
+          "confidence": 0.5788
+        },
+        {
+          "text": "Af",
+          "confidence": 0.6883
+        },
+        {
+          "text": "YOU'RE NOT LATE TO THE PARTY",
+          "confidence": 0.8533
+        },
+        {
+          "text": "a",
+          "confidence": 0.9189
+        },
+        {
+          "text": "|",
+          "confidence": 0.8291
+        }
+      ]
+    },
+    {
+      "seconds": 17.78,
+      "frame": "07-0017.78s.jpg",
+      "lines": [
+        {
+          "text": "==",
+          "confidence": 0.552
+        },
+        {
+          "text": "HEAT MAP",
+          "confidence": 0.9653
+        },
+        {
+          "text": "=",
+          "confidence": 0.5552
+        },
+        {
+          "text": "=X All Expirations for SPX",
+          "confidence": 0.9471
+        },
+        {
+          "text": "mp: 2026-01-23 16:14 EST",
+          "confidence": 0.9641
+        },
+        {
+          "text": "=",
+          "confidence": 0.6866
+        },
+        {
+          "text": "YOU'RE JUST STILL WAITING OUTSIDE",
+          "confidence": 0.9625
+        },
+        {
+          "text": "a",
+          "confidence": 0.923
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+NEW TRADER VS PRO TRADER
+|
+|
+N
+|
+|
+CAN'T FIND GOOD ENTRIES?
+WATCH THIS
+
+[4.32s frame 01-0004.32s.jpg]
+NEW TRADER VS PRO TRADER
+NEW TRADER
+
+[8.63s frame 02-0008.63s.jpg]
+NEW TRADER VS PRO TRADER
+NEW TRADER
+(|
+I
+|
+|
+||
+
+[12.95s frame 03-0012.95s.jpg]
+NEW TRADER VS PRO TRADER
+PRO TRADER
+
+[17.27s frame 04-0017.27s.jpg]
+NEW TRADER VS PRO TRADER
+PRO TRADER
+
+[21.58s frame 05-0021.58s.jpg]
+NEW TRADER VS PRO TRADER
+PRO TRADER
+NEW FORMED
+DOWNTREND
+\
+\
+\
+
+[25.90s frame 06-0025.90s.jpg]
+NEW TRADER VS PRO TRADER
+RO TRADER
+I
+|
+| |
+3
+To Be Honest, This
+Demand Zone Is The
+Only One Providing
+Us With Liquidity,
+And Once The Price
+Reaches This Level,
+It Will Rise.
+
+[30.22s frame 07-0030.22s.jpg]
+NEW TRADER VS PRO TRADER
+PRO TRADER
+|

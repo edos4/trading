@@ -1,0 +1,325 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T12:59:53.589186+00:00",
+  "language": "en",
+  "language_probability": 0.9998816251754761,
+  "duration": 153.1946875,
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 4.5,
+      "text": "Price moves so fast, it leaves a hole in the chart.",
+      "avg_logprob": -0.168,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 4.5,
+      "end": 8.5,
+      "text": "And Price loves to come back and fill it, like a magnet.",
+      "avg_logprob": -0.168,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 8.5,
+      "end": 13.5,
+      "text": "Here's everything about fair value gaps in under 3 minutes.",
+      "avg_logprob": -0.168,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 13.5,
+      "end": 15.5,
+      "text": "Let's go!",
+      "avg_logprob": -0.168,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 15.5,
+      "end": 18.5,
+      "text": "Level 1 – What is it?",
+      "avg_logprob": -0.168,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 18.5,
+      "end": 22.5,
+      "text": "A fair value gap is a 3-candle pattern.",
+      "avg_logprob": -0.168,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 22.5,
+      "end": 28.5,
+      "text": "Candle 2 is so big and fast that the wicks of Candle 1 and 3 don't touch.",
+      "avg_logprob": -0.168,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 28.5,
+      "end": 34.5,
+      "text": "That empty space is the gap, from candle one's high to candle three's low.",
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.04
+    },
+    {
+      "start": 34.5,
+      "end": 38.5,
+      "text": "FVG or imbalance, same thing.",
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.04
+    },
+    {
+      "start": 38.5,
+      "end": 41.5,
+      "text": "Level two, why it fills.",
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.04
+    },
+    {
+      "start": 41.5,
+      "end": 46.5,
+      "text": "Inside the gap only buyers traded, sellers never got a chance.",
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.04
+    },
+    {
+      "start": 46.5,
+      "end": 49.5,
+      "text": "So price comes back to rebalance.",
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.04
+    },
+    {
+      "start": 49.5,
+      "end": 54.5,
+      "text": "Often it only taps the middle, the 50% line.",
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.04
+    },
+    {
+      "start": 54.5,
+      "end": 56.5,
+      "text": "Remember that level.",
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.04
+    },
+    {
+      "start": 56.5,
+      "end": 59.5,
+      "text": "Level three, the types.",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.092
+    },
+    {
+      "start": 59.5,
+      "end": 63.5,
+      "text": "Bullish Gap, price returns we look for buys.",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.092
+    },
+    {
+      "start": 63.5,
+      "end": 67.5,
+      "text": "Bearish Gap, price returns we look for sells.",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.092
+    },
+    {
+      "start": 67.5,
+      "end": 71.5,
+      "text": "Inverse Gap, a candle closes straight through it.",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.092
+    },
+    {
+      "start": 71.5,
+      "end": 75.5,
+      "text": "Now it flips, old resistance becomes support.",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.092
+    },
+    {
+      "start": 75.5,
+      "end": 78.5,
+      "text": "Bullish Bearish Inverse.",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.092
+    },
+    {
+      "start": 78.5,
+      "end": 81.5,
+      "text": "Level four, real or fake.",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.092
+    },
+    {
+      "start": 81.5,
+      "end": 84.5,
+      "text": "A strong gap needs three things.",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.092
+    },
+    {
+      "start": 84.5,
+      "end": 89.5,
+      "text": "a big powerful candle, a break of structure after a sweep,",
+      "avg_logprob": -0.18,
+      "no_speech_prob": 0.366
+    },
+    {
+      "start": 89.5,
+      "end": 92.5,
+      "text": "and it's fresh with the trend.",
+      "avg_logprob": -0.18,
+      "no_speech_prob": 0.366
+    },
+    {
+      "start": 92.5,
+      "end": 95.5,
+      "text": "Tiny gaps in chop, just noise.",
+      "avg_logprob": -0.18,
+      "no_speech_prob": 0.366
+    },
+    {
+      "start": 95.5,
+      "end": 98.5,
+      "text": "Level 5, the entry.",
+      "avg_logprob": -0.18,
+      "no_speech_prob": 0.366
+    },
+    {
+      "start": 98.5,
+      "end": 101.5,
+      "text": "Find the gap on the higher time frame.",
+      "avg_logprob": -0.18,
+      "no_speech_prob": 0.366
+    },
+    {
+      "start": 101.5,
+      "end": 103.5,
+      "text": "Wait, don't chase.",
+      "avg_logprob": -0.18,
+      "no_speech_prob": 0.366
+    },
+    {
+      "start": 103.5,
+      "end": 107.5,
+      "text": "Enter at the middle, or on a 15-minute rejection.",
+      "avg_logprob": -0.18,
+      "no_speech_prob": 0.366
+    },
+    {
+      "start": 107.5,
+      "end": 109.5,
+      "text": "Stop loss below candle 1.",
+      "avg_logprob": -0.18,
+      "no_speech_prob": 0.366
+    },
+    {
+      "start": 109.5,
+      "end": 112.5,
+      "text": "Target the recent high.",
+      "avg_logprob": -0.18,
+      "no_speech_prob": 0.366
+    },
+    {
+      "start": 112.5,
+      "end": 115.22,
+      "text": "Gap plus order block, that's confluence.",
+      "avg_logprob": -0.223,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 116.5,
+      "end": 117.46,
+      "text": "Three mistakes.",
+      "avg_logprob": -0.223,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 118.42,
+      "end": 120.18,
+      "text": "One trading every tiny gap.",
+      "avg_logprob": -0.223,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 121.14,
+      "end": 123.22,
+      "text": "Two waiting for a full fill.",
+      "avg_logprob": -0.223,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 123.22,
+      "end": 124.5,
+      "text": "Price leaves without you.",
+      "avg_logprob": -0.223,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 125.62,
+      "end": 128.66,
+      "text": "Three buying a gap that price already closed through.",
+      "avg_logprob": -0.223,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 128.66,
+      "end": 129.38,
+      "text": "It failed.",
+      "avg_logprob": -0.223,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 130.9,
+      "end": 131.46,
+      "text": "Recap.",
+      "avg_logprob": -0.223,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 132.58,
+      "end": 134.42,
+      "text": "Three candle imbalance.",
+      "avg_logprob": -0.223,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 134.42,
+      "end": 136.34,
+      "text": "Price often returns to the middle.",
+      "avg_logprob": -0.223,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 137.38,
+      "end": 139.3,
+      "text": "Fresh strong with the trend.",
+      "avg_logprob": -0.223,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 139.3,
+      "end": 140.82,
+      "text": "Stop loss beyond the gap.",
+      "avg_logprob": -0.223,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 140.82,
+      "end": 148.82,
+      "text": "Save this, follow the XAU cartel and join our free telegram, not financial advice.",
+      "avg_logprob": -0.361,
+      "no_speech_prob": 0.237
+    },
+    {
+      "start": 148.82,
+      "end": 150.82,
+      "text": "See you!",
+      "avg_logprob": -0.361,
+      "no_speech_prob": 0.237
+    }
+  ]
+}

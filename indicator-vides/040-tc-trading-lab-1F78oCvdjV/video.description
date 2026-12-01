@@ -1,0 +1,17 @@
+ChatGPT can now interview you and build your trading strategy, with no code to paste anywhere.
+
+Comment “SKILL” and I’ll send you the full install walkthrough.
+
+How it works:
+
+1. Download the free Strategy Creator skill from AlphaInsider (I built it): docs → Agent skills → Download and Install → Strategy Creator ZIP
+
+2. In ChatGPT, open Skills → Add → upload the ZIP. It shows up under Installed
+
+3. Call the skill (its menu → Chat, or type Alpha Insider strategy creator) and say “I want to build a trading strategy”
+
+4. Answer its questions: your idea, what you want to trade, what triggers a buy or sell, how often it should trade. It keeps asking, and backtests, until you’re satisfied
+
+5. It houses the strategy on AlphaInsider, where you can watch it trade live, build a portfolio of strategies, and automate the trades with your own trading bot if you want to
+
+The old way was to ask AI for code, paste it into TradingView, pay for TradingView and do all the backtesting there.

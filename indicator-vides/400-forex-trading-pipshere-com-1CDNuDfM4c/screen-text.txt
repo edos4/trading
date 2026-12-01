@@ -1,0 +1,53 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+itt
+it?
+)
+
+[3.31s frame 01-0003.31s.jpg]
+DURING AN
+A
+Wa
+int
+ait
+|
+|
+|
+
+[6.62s frame 02-0006.62s.jpg]
+Wa
+tf
+|
+|
+
+[9.94s frame 03-0009.94s.jpg]
+|
+A
+SMA
+int
+tf
+|
+
+[13.25s frame 04-0013.25s.jpg]
+EVERY
+1
+G
+tf
+|
+
+[16.56s frame 05-0016.56s.jpg]
+THAT.
+ABOVE)
+G
+tf
+|
+
+[19.87s frame 06-0019.87s.jpg]
+tf
+|
+
+[23.18s frame 07-0023.18s.jpg]
+G
+tf
+|

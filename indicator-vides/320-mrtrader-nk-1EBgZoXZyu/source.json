@@ -1,0 +1,24 @@
+{
+  "index": 320,
+  "creator": "MrTrader NK",
+  "url": "https://www.facebook.com/share/r/1EBgZoXZyu/",
+  "group": "9:11 AM (15)",
+  "directory": "320-mrtrader-nk-1EBgZoXZyu",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:16:08.657502+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 363326,
+    "sha256": "f36029bc40128022da0fbdfcc9afcbb089ed9382ef465c274641888a92198bef",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:16:12.808833+00:00"
+  },
+  "title": "210 reactions · 19 shares | #mrtradernk #choch #discipline #smartmoneyconcepts #forextrading | MrTrader NK",
+  "video_id": "1376585174623633",
+  "duration": 8.01,
+  "resolved_url": "https://m.facebook.com/watch/?v=1376585174623633&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.321890+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

@@ -1,0 +1,121 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Trade With Jade",
+          "confidence": 0.9646
+        },
+        {
+          "text": "Ny",
+          "confidence": 0.8744
+        },
+        {
+          "text": "|",
+          "confidence": 0.8466
+        }
+      ]
+    },
+    {
+      "seconds": 1.9,
+      "frame": "01-0001.90s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.8457
+        }
+      ]
+    },
+    {
+      "seconds": 3.8,
+      "frame": "02-0003.80s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.9094
+        }
+      ]
+    },
+    {
+      "seconds": 5.71,
+      "frame": "03-0005.71s.jpg",
+      "lines": [
+        {
+          "text": "de With Jad",
+          "confidence": 0.9669
+        },
+        {
+          "text": "i \"",
+          "confidence": 0.6548
+        },
+        {
+          "text": "hl",
+          "confidence": 0.5987
+        },
+        {
+          "text": "|",
+          "confidence": 0.5847
+        }
+      ]
+    },
+    {
+      "seconds": 7.61,
+      "frame": "04-0007.61s.jpg",
+      "lines": [
+        {
+          "text": "Trade With Jade",
+          "confidence": 0.9646
+        },
+        {
+          "text": "|",
+          "confidence": 0.7822
+        }
+      ]
+    },
+    {
+      "seconds": 9.51,
+      "frame": "05-0009.51s.jpg",
+      "lines": [
+        {
+          "text": "Trade With Jade",
+          "confidence": 0.9664
+        }
+      ]
+    },
+    {
+      "seconds": 11.41,
+      "frame": "06-0011.41s.jpg",
+      "lines": [
+        {
+          "text": "Sharp Entries, Strong Returns!",
+          "confidence": 0.9468
+        }
+      ]
+    },
+    {
+      "seconds": 13.32,
+      "frame": "07-0013.32s.jpg",
+      "lines": [
+        {
+          "text": "Trade With Jade",
+          "confidence": 0.9638
+        },
+        {
+          "text": "i,",
+          "confidence": 0.7065
+        },
+        {
+          "text": "|",
+          "confidence": 0.6539
+        },
+        {
+          "text": "|",
+          "confidence": 0.7711
+        }
+      ]
+    }
+  ]
+}

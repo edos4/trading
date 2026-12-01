@@ -1,0 +1,17 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:07:31.032249+00:00",
+  "language": "en",
+  "language_probability": 0.36191025376319885,
+  "duration": 38.4213125,
+  "segments": [
+    {
+      "start": 0.05,
+      "end": 3.49,
+      "text": "DEAD DEAD DEAD DEAD DEAD DE9",
+      "avg_logprob": -1.797,
+      "no_speech_prob": 0.59
+    }
+  ]
+}

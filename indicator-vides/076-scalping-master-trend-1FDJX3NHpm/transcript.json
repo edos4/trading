@@ -1,0 +1,59 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:04:21.414571+00:00",
+  "language": "hi",
+  "language_probability": 0.8934952616691589,
+  "duration": 129.5573125,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 11.26,
+      "text": "अजाँक्त बढ़ उब यहांगे करोसोगरावाई याख अगाँ आप अगाँ आम करोसोगर बचाई करते हैं।",
+      "avg_logprob": -1.141,
+      "no_speech_prob": 0.221
+    },
+    {
+      "start": 11.26,
+      "end": 22.1,
+      "text": "अखाँ अगाँ सीद अगाँ अगाँ अगाँ याख अगाँ आप यहाँ आप तो इसकता है।",
+      "avg_logprob": -1.141,
+      "no_speech_prob": 0.221
+    },
+    {
+      "start": 22.1,
+      "end": 51.5,
+      "text": "तो आपम सब सब में घर ग़ा, पर सीवी लिएग लैक काकाभ़ा, चान्रे जी नहीं नाः आप शाप्द में विद्र कोंगा, तो अच्छा रहाँ, यह सोँ रहाँ,च्छष्च्च्च्चच्च्च्चचच्चomboney.com",
+      "avg_logprob": -1.569,
+      "no_speech_prob": 0.214
+    },
+    {
+      "start": 111.5,
+      "end": 117.5,
+      "text": "आपको मर्गिटि के अप्टेत आप सब भी को मिलती रहती आप तो असागिन लिन्दीगेट रोने वाला किएकि इगी नोडा मारा",
+      "avg_logprob": -0.606,
+      "no_speech_prob": 0.422
+    },
+    {
+      "start": 117.5,
+      "end": 119.8,
+      "text": "अविसटालिया कुई आप चा ही सब जी अरो सेरे गंदांगा.",
+      "avg_logprob": -1.751,
+      "no_speech_prob": 0.127
+    },
+    {
+      "start": 119.8,
+      "end": 124.96,
+      "text": "अविसटालिया कौई यहां साटे लाग साथने चीखा इये अरो आप पक छहीत एक लवाश़ा.",
+      "avg_logprob": -1.751,
+      "no_speech_prob": 0.127
+    },
+    {
+      "start": 125.46,
+      "end": 129.84,
+      "text": "स्विरगा काँई अविस शाथने एक आई णिया प्या कि जाँती और लग.",
+      "avg_logprob": -1.751,
+      "no_speech_prob": 0.127
+    }
+  ]
+}

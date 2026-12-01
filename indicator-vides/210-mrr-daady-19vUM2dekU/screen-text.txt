@@ -1,0 +1,183 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+Only Pro Traders
+can answer this:
+(Would you here BUY or SELL?)
+Resistance
+1,316.00
+(Lower Highs)
+1,314.00
+1,312.00
+—
+Breakdown
+1,308.00
+(Hi Lows)
+Support
+1,306.00
+1,304.00
+1,302.00
+SELL ¥
+if it breaks above
+if it breaks below
+the triangle
+the triangle
+@trade_notebook
+
+[1.43s frame 01-0001.43s.jpg]
+Only Pro Traders
+can answer this:
+(Would you here BUY or SELL?)
+Resistance
+1,316.00
+(Lower Highs)
+1,314.00
+1,312.00
+Breakdown
+1,308.00
+(Higher Lows)
+Support
+1,306.00
+1,304.00
+1,302.00
+Buy
+SELL ¥
+if it breaks above
+if it breaks below
+the triangle
+the triangle
+@trade_notebook
+
+[2.86s frame 02-0002.86s.jpg]
+Only Pro Traders
+can answer this:
+(Would you here BUY or SELL?)
+Resistance
+1,316.00
+(Lower Highs)
+1,314.00
+1,312.00
+— = -----
+Breakdown
+1,308.00
+(Higher Lows)
+Support
+1,306.00
+1,304.00
+1,302.00
+Buy»
+SELL ¥
+if it breaks above
+if it breaks below
+the triangle
+the triangle
+@trade_notebook
+
+[4.29s frame 03-0004.29s.jpg]
+Only Pro Traders
+can answer this:
+(Would you here BUY or SELL?)
+Resistance
+1,316.00
+(Lower Highs)
+1,314.00
+1,312.00
+By
+Breakdown
+1,308.00
+(Higher Lows)
+Support
+1,306.00
+1,304.00
+1,302.00
+SELL ¥
+if it breaks above
+if it breaks below
+the triangle
+the triangle
+@trade_notebook
+
+[5.72s frame 04-0005.72s.jpg]
+Only Pro Traders
+can answer this:
+(Would you here BUY or SELL?)
+Resistance
+1,316.00
+(Lower Highs)
+1,314.00
+1,312.00
+—
+By
+Breakdown
+1,308.00
+(Higher Lows)
+Support
+1,306.00
+1,304.00
+1,302.00
+Buy»
+SELL ¥
+if it breaks above
+if it breaks below
+the triangle
+the triangle
+@trade_notebook
+
+[7.15s frame 05-0007.15s.jpg]
+Only Pro Traders
+can answer this:
+(Would you here BUY or SELL?)
+Resistance
+1,316.00
+(Lower Highs)
+1,314.00
+1,312.00
+=
+By |
+Breakdown
+1,308.00
+(Higher Lows)
+Support
+1,306.00
+1,304.00
+1,302.00
+Buy
+SELL ¥
+if it breaks above
+if it breaks below
+the triangle
+the triangle
+@trade_notebook
+
+[8.58s frame 06-0008.58s.jpg]
+Only Pro Traders
+can answer this:
+(Would you here BUY or SELL?)
+Resistance
+1,316.00
+(Lower Highs)
+1,314.00
+1,312.00
+=
+By |
+Breakdown
+1,308.00
+(Higher Lows)
+Support
+1,306.00
+1,304.00
+1,302.00
+Buy
+SELL ¥
+if it breaks above
+if it breaks below
+the triangle
+the triangle
+@trade_notebook
+
+[10.01s frame 07-0010.01s.jpg]
+Only Pro Traders
+can answer this:
+(Would you here BUY or SELL?)
+Resistance
+1,316.00

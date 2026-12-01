@@ -1,0 +1,356 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "p=",
+          "confidence": 0.6684
+        },
+        {
+          "text": "Ve",
+          "confidence": 0.7569
+        },
+        {
+          "text": "»",
+          "confidence": 0.5887
+        },
+        {
+          "text": ">",
+          "confidence": 0.7077
+        },
+        {
+          "text": "=",
+          "confidence": 0.7948
+        },
+        {
+          "text": "iS",
+          "confidence": 0.5938
+        },
+        {
+          "text": "BU",
+          "confidence": 0.7532
+        },
+        {
+          "text": "NFA",
+          "confidence": 0.8549
+        },
+        {
+          "text": "|",
+          "confidence": 0.6687
+        },
+        {
+          "text": "J",
+          "confidence": 0.6435
+        },
+        {
+          "text": "=",
+          "confidence": 0.922
+        },
+        {
+          "text": "IN KETTLEBELL ORKOL |",
+          "confidence": 0.7869
+        },
+        {
+          "text": "=",
+          "confidence": 0.8241
+        },
+        {
+          "text": "—",
+          "confidence": 0.638
+        },
+        {
+          "text": "Dx",
+          "confidence": 0.6336
+        },
+        {
+          "text": "——",
+          "confidence": 0.6026
+        },
+        {
+          "text": ">",
+          "confidence": 0.7447
+        },
+        {
+          "text": "—",
+          "confidence": 0.6787
+        },
+        {
+          "text": "_",
+          "confidence": 0.8698
+        },
+        {
+          "text": "——",
+          "confidence": 0.582
+        }
+      ]
+    },
+    {
+      "seconds": 2.13,
+      "frame": "01-0002.13s.jpg",
+      "lines": [
+        {
+          "text": "7",
+          "confidence": 0.5696
+        },
+        {
+          "text": "|",
+          "confidence": 0.7216
+        },
+        {
+          "text": "|",
+          "confidence": 0.8599
+        },
+        {
+          "text": "ff",
+          "confidence": 0.6576
+        },
+        {
+          "text": "N",
+          "confidence": 0.7457
+        },
+        {
+          "text": "Wy",
+          "confidence": 0.644
+        },
+        {
+          "text": "|",
+          "confidence": 0.5661
+        },
+        {
+          "text": "|",
+          "confidence": 0.5552
+        },
+        {
+          "text": "=",
+          "confidence": 0.9418
+        },
+        {
+          "text": "a",
+          "confidence": 0.6824
+        },
+        {
+          "text": "Zt",
+          "confidence": 0.6909
+        },
+        {
+          "text": ">",
+          "confidence": 0.7802
+        }
+      ]
+    },
+    {
+      "seconds": 4.25,
+      "frame": "02-0004.25s.jpg",
+      "lines": [
+        {
+          "text": "| 4",
+          "confidence": 0.7513
+        },
+        {
+          "text": "=~",
+          "confidence": 0.6454
+        },
+        {
+          "text": "M",
+          "confidence": 0.7984
+        },
+        {
+          "text": "\\",
+          "confidence": 0.9238
+        },
+        {
+          "text": "|",
+          "confidence": 0.639
+        },
+        {
+          "text": "JING SOU",
+          "confidence": 0.7767
+        },
+        {
+          "text": "| 30 SED",
+          "confidence": 0.9624
+        },
+        {
+          "text": "=",
+          "confidence": 0.8922
+        },
+        {
+          "text": "—",
+          "confidence": 0.7131
+        },
+        {
+          "text": "ee",
+          "confidence": 0.559
+        }
+      ]
+    },
+    {
+      "seconds": 6.38,
+      "frame": "03-0006.38s.jpg",
+      "lines": [
+        {
+          "text": "If",
+          "confidence": 0.5521
+        },
+        {
+          "text": "}",
+          "confidence": 0.6208
+        },
+        {
+          "text": "|",
+          "confidence": 0.9332
+        },
+        {
+          "text": "&",
+          "confidence": 0.5507
+        },
+        {
+          "text": "aa",
+          "confidence": 0.555
+        },
+        {
+          "text": "am",
+          "confidence": 0.6749
+        },
+        {
+          "text": "|",
+          "confidence": 0.7045
+        },
+        {
+          "text": "HALL",
+          "confidence": 0.9355
+        },
+        {
+          "text": "30 SEO”",
+          "confidence": 0.8058
+        },
+        {
+          "text": "—",
+          "confidence": 0.6732
+        },
+        {
+          "text": "\\",
+          "confidence": 0.8193
+        },
+        {
+          "text": "—",
+          "confidence": 0.6902
+        },
+        {
+          "text": "ZA",
+          "confidence": 0.8479
+        }
+      ]
+    },
+    {
+      "seconds": 8.51,
+      "frame": "04-0008.51s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 10.64,
+      "frame": "05-0010.64s.jpg",
+      "lines": [
+        {
+          "text": "F",
+          "confidence": 0.7481
+        },
+        {
+          "text": "}",
+          "confidence": 0.6092
+        },
+        {
+          "text": "Le",
+          "confidence": 0.7686
+        },
+        {
+          "text": "is",
+          "confidence": 0.5579
+        },
+        {
+          "text": "HAL",
+          "confidence": 0.9695
+        },
+        {
+          "text": "DUNDS | 30",
+          "confidence": 0.8185
+        },
+        {
+          "text": "==",
+          "confidence": 0.5731
+        },
+        {
+          "text": "-",
+          "confidence": 0.5749
+        },
+        {
+          "text": "a4",
+          "confidence": 0.5711
+        }
+      ]
+    },
+    {
+      "seconds": 12.76,
+      "frame": "06-0012.76s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.9309
+        },
+        {
+          "text": "A",
+          "confidence": 0.6059
+        },
+        {
+          "text": "AV)",
+          "confidence": 0.5903
+        },
+        {
+          "text": ">",
+          "confidence": 0.6785
+        },
+        {
+          "text": "Ss",
+          "confidence": 0.6001
+        },
+        {
+          "text": "Ee",
+          "confidence": 0.5638
+        }
+      ]
+    },
+    {
+      "seconds": 14.89,
+      "frame": "07-0014.89s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.9278
+        },
+        {
+          "text": "| |",
+          "confidence": 0.7579
+        },
+        {
+          "text": "| |",
+          "confidence": 0.8764
+        },
+        {
+          "text": "|",
+          "confidence": 0.6876
+        },
+        {
+          "text": "SQUA",
+          "confidence": 0.7765
+        },
+        {
+          "text": "DUNDS SEC",
+          "confidence": 0.9352
+        }
+      ]
+    }
+  ]
+}

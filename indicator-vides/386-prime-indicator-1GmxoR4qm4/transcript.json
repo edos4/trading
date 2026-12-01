@@ -1,0 +1,17 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:31:15.523494+00:00",
+  "language": "en",
+  "language_probability": 0.37014535069465637,
+  "duration": 27.0265625,
+  "segments": [
+    {
+      "start": 0.46,
+      "end": 2.46,
+      "text": "What the fuck?",
+      "avg_logprob": -1.079,
+      "no_speech_prob": 0.584
+    }
+  ]
+}

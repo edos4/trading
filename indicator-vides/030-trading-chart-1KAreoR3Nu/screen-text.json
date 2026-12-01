@@ -1,0 +1,235 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.6623
+        },
+        {
+          "text": "il",
+          "confidence": 0.7691
+        },
+        {
+          "text": "i",
+          "confidence": 0.622
+        },
+        {
+          "text": "ly",
+          "confidence": 0.6255
+        },
+        {
+          "text": "‘ill",
+          "confidence": 0.6786
+        }
+      ]
+    },
+    {
+      "seconds": 5.19,
+      "frame": "01-0005.19s.jpg",
+      "lines": [
+        {
+          "text": "x",
+          "confidence": 0.8685
+        },
+        {
+          "text": "D",
+          "confidence": 0.9324
+        },
+        {
+          "text": "4 Indicators v",
+          "confidence": 0.661
+        },
+        {
+          "text": "1D 037340.0",
+          "confidence": 0.8725
+        },
+        {
+          "text": "|",
+          "confidence": 0.5633
+        }
+      ]
+    },
+    {
+      "seconds": 10.38,
+      "frame": "02-0010.38s.jpg",
+      "lines": [
+        {
+          "text": "L21555.00 C22377.02 +545.30 (+2.50%)",
+          "confidence": 0.8966
+        },
+        {
+          "text": "il",
+          "confidence": 0.5675
+        },
+        {
+          "text": "EMA",
+          "confidence": 0.9679
+        },
+        {
+          "text": "|",
+          "confidence": 0.8155
+        },
+        {
+          "text": "Inputs",
+          "confidence": 0.9679
+        },
+        {
+          "text": "Style",
+          "confidence": 0.9675
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9665
+        },
+        {
+          "text": "—",
+          "confidence": 0.6708
+        },
+        {
+          "text": "|",
+          "confidence": 0.6076
+        },
+        {
+          "text": "Timeframe",
+          "confidence": 0.9658
+        },
+        {
+          "text": "Chart",
+          "confidence": 0.9607
+        },
+        {
+          "text": "Gaps",
+          "confidence": 0.9669
+        },
+        {
+          "text": "Source",
+          "confidence": 0.9661
+        },
+        {
+          "text": "close",
+          "confidence": 0.9672
+        },
+        {
+          "text": "Offset",
+          "confidence": 0.9682
+        },
+        {
+          "text": "SMOOTHING",
+          "confidence": 0.9611
+        },
+        {
+          "text": "Method",
+          "confidence": 0.9653
+        },
+        {
+          "text": "SMA",
+          "confidence": 0.9663
+        },
+        {
+          "text": "5",
+          "confidence": 0.9691
+        },
+        {
+          "text": "Length",
+          "confidence": 0.9592
+        },
+        {
+          "text": "Defaults ~",
+          "confidence": 0.816
+        },
+        {
+          "text": "Aug",
+          "confidence": 0.9688
+        },
+        {
+          "text": "Sep",
+          "confidence": 0.9608
+        },
+        {
+          "text": "Oct",
+          "confidence": 0.964
+        },
+        {
+          "text": "Nov",
+          "confidence": 0.9694
+        }
+      ]
+    },
+    {
+      "seconds": 15.56,
+      "frame": "03-0015.56s.jpg",
+      "lines": [
+        {
+          "text": "Strategies",
+          "confidence": 0.9632
+        },
+        {
+          "text": "COMMUNITY SCRIPTS",
+          "confidence": 0.9648
+        },
+        {
+          "text": "Oscillator",
+          "confidence": 0.9554
+        },
+        {
+          "text": "Supertrend Oscillator v3",
+          "confidence": 0.8484
+        },
+        {
+          "text": "Oscillator",
+          "confidence": 0.9633
+        },
+        {
+          "text": "Supertrend Oscillator Binary Options",
+          "confidence": 0.9461
+        },
+        {
+          "text": "Supertrend Oscillator w/ Moving Averages [loxx]",
+          "confidence": 0.9304
+        },
+        {
+          "text": "Supertrend Oscillators w/ MAs Backtest [loxx] “+",
+          "confidence": 0.8753
+        },
+        {
+          "text": "Trend-Following EMA, Aroo..",
+          "confidence": 0.9211
+        }
+      ]
+    },
+    {
+      "seconds": 20.75,
+      "frame": "04-0020.75s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 25.94,
+      "frame": "05-0025.94s.jpg",
+      "lines": [
+        {
+          "text": "y",
+          "confidence": 0.8329
+        }
+      ]
+    },
+    {
+      "seconds": 31.13,
+      "frame": "06-0031.13s.jpg",
+      "lines": [
+        {
+          "text": "i",
+          "confidence": 0.5731
+        }
+      ]
+    },
+    {
+      "seconds": 36.32,
+      "frame": "07-0036.32s.jpg",
+      "lines": []
+    }
+  ]
+}

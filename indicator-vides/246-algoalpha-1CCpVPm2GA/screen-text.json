@@ -1,0 +1,125 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "4",
+          "confidence": 0.6519
+        }
+      ]
+    },
+    {
+      "seconds": 2.38,
+      "frame": "01-0002.38s.jpg",
+      "lines": [
+        {
+          "text": "Signals & Forecasts",
+          "confidence": 0.9432
+        },
+        {
+          "text": "FAVORITES",
+          "confidence": 0.9592
+        },
+        {
+          "text": "4 Regression Trend Reversal Signals & Fo",
+          "confidence": 0.9278
+        },
+        {
+          "text": "COMMUNITY",
+          "confidence": 0.9647
+        },
+        {
+          "text": "Regression Trend Reversal Signals & Fo",
+          "confidence": 0.9502
+        }
+      ]
+    },
+    {
+      "seconds": 4.76,
+      "frame": "02-0004.76s.jpg",
+      "lines": [
+        {
+          "text": "d strategies",
+          "confidence": 0.9461
+        },
+        {
+          "text": "FAVORITES",
+          "confidence": 0.9652
+        },
+        {
+          "text": "Momentum [AlgoAlpha] &",
+          "confidence": 0.894
+        },
+        {
+          "text": "COMMUNITY",
+          "confidence": 0.9608
+        },
+        {
+          "text": "Momentum Concepts [AlgoAlpha] &",
+          "confidence": 0.866
+        }
+      ]
+    },
+    {
+      "seconds": 7.14,
+      "frame": "03-0007.14s.jpg",
+      "lines": [
+        {
+          "text": "MOMENTUM =",
+          "confidence": 0.9657
+        }
+      ]
+    },
+    {
+      "seconds": 9.51,
+      "frame": "04-0009.51s.jpg",
+      "lines": [
+        {
+          "text": "REVERSAL SIG",
+          "confidence": 0.9645
+        }
+      ]
+    },
+    {
+      "seconds": 11.89,
+      "frame": "05-0011.89s.jpg",
+      "lines": [
+        {
+          "text": "o",
+          "confidence": 0.6379
+        }
+      ]
+    },
+    {
+      "seconds": 14.27,
+      "frame": "06-0014.27s.jpg",
+      "lines": [
+        {
+          "text": "FOLL",
+          "confidence": 0.7007
+        }
+      ]
+    },
+    {
+      "seconds": 16.65,
+      "frame": "07-0016.65s.jpg",
+      "lines": [
+        {
+          "text": "algoalpha.io",
+          "confidence": 0.9163
+        },
+        {
+          "text": "FOLLOW FOR",
+          "confidence": 0.9627
+        },
+        {
+          "text": "MORE",
+          "confidence": 0.9688
+        }
+      ]
+    }
+  ]
+}

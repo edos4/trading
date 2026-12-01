@@ -1,0 +1,20 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0002.70] Someone gave Claude 11 trading skills for free.
+[0002.70–0005.04] One of them is basically a time machine.
+[0005.04–0006.54] It's called the day trader skill.
+[0006.54–0008.80] One scans thousands of charts for setups.
+[0008.80–0011.44] Another attracts breaking news on every stock you watch.
+[0011.44–0013.44] One times your entry, bar by bar,
+[0013.44–0016.24] and one sets your stop and your target before you get in.
+[0016.24–0017.84] It even reads Congress's stock trades
+[0017.84–0018.88] the minute they're filed.
+[0018.88–0021.04] But the craziest one is the time machine.
+[0021.04–0022.18] Before you risk a dollar,
+[0022.18–0024.80] it replays the rest of the day 10,000 times
+[0024.80–0026.22] and gives you the honest odds.
+[0026.22–0029.80] On this Tesla trade, 29% target, 25% stop.
+[0029.80–0033.02] basically a coin flip, and nothing trades without your yes.
+[0033.02–0034.26] Paper trading is the default.
+[0034.26–0037.00] To set it up, paste the GitHub link into Claude and say,
+[0037.00–0038.80] install skill, comment, trade,
+[0038.80–0040.50] and I'll send you the full setup.

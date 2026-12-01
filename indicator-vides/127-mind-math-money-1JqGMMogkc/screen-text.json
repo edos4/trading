@@ -1,0 +1,4169 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "5m th D",
+          "confidence": 0.8694
+        },
+        {
+          "text": "Indicators ~ 98",
+          "confidence": 0.8033
+        },
+        {
+          "text": "@",
+          "confidence": 0.8363
+        },
+        {
+          "text": "Replay",
+          "confidence": 0.952
+        },
+        {
+          "text": "@ Bitcoin / U.S. Dollar 1D - BITSTAMP",
+          "confidence": 0.8506
+        },
+        {
+          "text": "061436 1162596 ~1404 (-2.29%)",
+          "confidence": 0.8038
+        },
+        {
+          "text": "USD",
+          "confidence": 0.9531
+        },
+        {
+          "text": "| 5 {28333",
+          "confidence": 0.831
+        },
+        {
+          "text": "Divergence for Many Indicators v4",
+          "confidence": 0.9574
+        },
+        {
+          "text": "71552",
+          "confidence": 0.9461
+        },
+        {
+          "text": "68000",
+          "confidence": 0.9624
+        },
+        {
+          "text": "64000",
+          "confidence": 0.9657
+        },
+        {
+          "text": "60000",
+          "confidence": 0.9658
+        },
+        {
+          "text": "Il",
+          "confidence": 0.6707
+        },
+        {
+          "text": "56000",
+          "confidence": 0.9686
+        },
+        {
+          "text": "52000",
+          "confidence": 0.9679
+        },
+        {
+          "text": "4",
+          "confidence": 0.6477
+        },
+        {
+          "text": "{|",
+          "confidence": 0.6952
+        },
+        {
+          "text": "li",
+          "confidence": 0.7352
+        },
+        {
+          "text": "ul",
+          "confidence": 0.6701
+        },
+        {
+          "text": "48000",
+          "confidence": 0.9666
+        },
+        {
+          "text": "|’ I",
+          "confidence": 0.7174
+        },
+        {
+          "text": "44000",
+          "confidence": 0.967
+        },
+        {
+          "text": "42190",
+          "confidence": 0.9683
+        },
+        {
+          "text": "40000",
+          "confidence": 0.9678
+        },
+        {
+          "text": "36000",
+          "confidence": 0.9695
+        },
+        {
+          "text": "il”",
+          "confidence": 0.6324
+        },
+        {
+          "text": "32000",
+          "confidence": 0.9572
+        },
+        {
+          "text": "24000",
+          "confidence": 0.9661
+        },
+        {
+          "text": "Apr",
+          "confidence": 0.9635
+        },
+        {
+          "text": "Sat 17",
+          "confidence": 0.9592
+        },
+        {
+          "text": "May",
+          "confidence": 0.9558
+        },
+        {
+          "text": "17",
+          "confidence": 0.8606
+        },
+        {
+          "text": "Jun",
+          "confidence": 0.9645
+        },
+        {
+          "text": "14",
+          "confidence": 0.966
+        },
+        {
+          "text": "Jul",
+          "confidence": 0.9455
+        },
+        {
+          "text": "19",
+          "confidence": 0.9659
+        },
+        {
+          "text": "Aug",
+          "confidence": 0.9668
+        },
+        {
+          "text": "16",
+          "confidence": 0.9692
+        },
+        {
+          "text": "Sep",
+          "confidence": 0.9685
+        },
+        {
+          "text": "13",
+          "confidence": 0.9684
+        },
+        {
+          "text": "®",
+          "confidence": 0.8914
+        },
+        {
+          "text": "1D 5D 1M 3M 6M YTD 1Y 5Y All",
+          "confidence": 0.9051
+        },
+        {
+          "text": "10:40:05 (UTC+2)",
+          "confidence": 0.9116
+        },
+        {
+          "text": "Stock Screener",
+          "confidence": 0.8745
+        },
+        {
+          "text": "Pine Editor",
+          "confidence": 0.9586
+        },
+        {
+          "text": "Strategy Tester",
+          "confidence": 0.9689
+        },
+        {
+          "text": "Trading Panel",
+          "confidence": 0.941
+        },
+        {
+          "text": "~",
+          "confidence": 0.6212
+        }
+      ]
+    },
+    {
+      "seconds": 12.18,
+      "frame": "01-0012.18s.jpg",
+      "lines": [
+        {
+          "text": "a” @",
+          "confidence": 0.8513
+        },
+        {
+          "text": "Indicators",
+          "confidence": 0.7037
+        },
+        {
+          "text": "88",
+          "confidence": 0.9172
+        },
+        {
+          "text": "Alert 44 Replay",
+          "confidence": 0.6584
+        },
+        {
+          "text": "a",
+          "confidence": 0.8216
+        },
+        {
+          "text": "CURRENT",
+          "confidence": 0.7668
+        },
+        {
+          "text": "@ Bitcoin / U.S. 128425 C28321",
+          "confidence": 0.7859
+        },
+        {
+          "text": "USD",
+          "confidence": 0.9333
+        },
+        {
+          "text": "| 3",
+          "confidence": 0.9206
+        },
+        {
+          "text": "Divergence for Many Indicators v4",
+          "confidence": 0.9599
+        },
+        {
+          "text": "F",
+          "confidence": 0.8663
+        },
+        {
+          "text": "©",
+          "confidence": 0.9084
+        },
+        {
+          "text": "a",
+          "confidence": 0.7988
+        },
+        {
+          "text": "72000",
+          "confidence": 0.9697
+        },
+        {
+          "text": "68000",
+          "confidence": 0.9655
+        },
+        {
+          "text": "64000",
+          "confidence": 0.9556
+        },
+        {
+          "text": "©",
+          "confidence": 0.7891
+        },
+        {
+          "text": "|",
+          "confidence": 0.854
+        },
+        {
+          "text": "60000",
+          "confidence": 0.9647
+        },
+        {
+          "text": "MW",
+          "confidence": 0.5744
+        },
+        {
+          "text": "56000",
+          "confidence": 0.9682
+        },
+        {
+          "text": "Q",
+          "confidence": 0.925
+        },
+        {
+          "text": "52000",
+          "confidence": 0.9681
+        },
+        {
+          "text": "@",
+          "confidence": 0.6426
+        },
+        {
+          "text": "\\f",
+          "confidence": 0.5631
+        },
+        {
+          "text": "48000",
+          "confidence": 0.9645
+        },
+        {
+          "text": "&",
+          "confidence": 0.7473
+        },
+        {
+          "text": "i",
+          "confidence": 0.7818
+        },
+        {
+          "text": "44000",
+          "confidence": 0.9662
+        },
+        {
+          "text": "I",
+          "confidence": 0.5906
+        },
+        {
+          "text": "I",
+          "confidence": 0.8006
+        },
+        {
+          "text": "\"",
+          "confidence": 0.6068
+        },
+        {
+          "text": "i!",
+          "confidence": 0.6338
+        },
+        {
+          "text": "Get",
+          "confidence": 0.561
+        },
+        {
+          "text": "|",
+          "confidence": 0.7525
+        },
+        {
+          "text": "Apr",
+          "confidence": 0.9678
+        },
+        {
+          "text": "19",
+          "confidence": 0.9687
+        },
+        {
+          "text": "May",
+          "confidence": 0.9631
+        },
+        {
+          "text": "17",
+          "confidence": 0.9211
+        },
+        {
+          "text": "Jun",
+          "confidence": 0.9653
+        },
+        {
+          "text": "14",
+          "confidence": 0.9678
+        },
+        {
+          "text": "Jul",
+          "confidence": 0.9471
+        },
+        {
+          "text": "19",
+          "confidence": 0.9631
+        },
+        {
+          "text": "Aug",
+          "confidence": 0.9679
+        },
+        {
+          "text": "16",
+          "confidence": 0.9691
+        },
+        {
+          "text": "Sep",
+          "confidence": 0.9646
+        },
+        {
+          "text": "1D 5D 1M 3M 6M YTD 1Y 5Y All",
+          "confidence": 0.8944
+        },
+        {
+          "text": "Stock Screener",
+          "confidence": 0.8846
+        },
+        {
+          "text": "Pine Editor",
+          "confidence": 0.9668
+        },
+        {
+          "text": "Strategy Tester",
+          "confidence": 0.9635
+        },
+        {
+          "text": "Trading Panel",
+          "confidence": 0.942
+        },
+        {
+          "text": "PS",
+          "confidence": 0.5823
+        },
+        {
+          "text": "=",
+          "confidence": 0.9636
+        }
+      ]
+    },
+    {
+      "seconds": 24.35,
+      "frame": "02-0024.35s.jpg",
+      "lines": [
+        {
+          "text": "028327 H28425 C28322 (-0.02%)",
+          "confidence": 0.7964
+        },
+        {
+          "text": "USD",
+          "confidence": 0.9663
+        },
+        {
+          "text": "indicators v4 10 Close Regular Full 3 10 100 close Solid Dashed 21 0 0",
+          "confidence": 0.8729
+        },
+        {
+          "text": "72000",
+          "confidence": 0.9658
+        },
+        {
+          "text": "—",
+          "confidence": 0.6073
+        },
+        {
+          "text": "68000",
+          "confidence": 0.9626
+        },
+        {
+          "text": "64000",
+          "confidence": 0.9695
+        },
+        {
+          "text": "60000",
+          "confidence": 0.9636
+        },
+        {
+          "text": "56000",
+          "confidence": 0.9685
+        },
+        {
+          "text": "52000",
+          "confidence": 0.9692
+        },
+        {
+          "text": "1",
+          "confidence": 0.6214
+        },
+        {
+          "text": "48000",
+          "confidence": 0.9625
+        },
+        {
+          "text": "i",
+          "confidence": 0.6906
+        },
+        {
+          "text": "|",
+          "confidence": 0.9564
+        },
+        {
+          "text": "|",
+          "confidence": 0.9469
+        },
+        {
+          "text": "ill",
+          "confidence": 0.9001
+        },
+        {
+          "text": "I'",
+          "confidence": 0.781
+        },
+        {
+          "text": "ual |",
+          "confidence": 0.7603
+        },
+        {
+          "text": "|",
+          "confidence": 0.6271
+        },
+        {
+          "text": "i!",
+          "confidence": 0.9363
+        },
+        {
+          "text": "19",
+          "confidence": 0.9611
+        },
+        {
+          "text": "May",
+          "confidence": 0.9636
+        },
+        {
+          "text": "17",
+          "confidence": 0.969
+        },
+        {
+          "text": "Jun",
+          "confidence": 0.9671
+        },
+        {
+          "text": "14",
+          "confidence": 0.9672
+        },
+        {
+          "text": "Jul",
+          "confidence": 0.9578
+        },
+        {
+          "text": "19",
+          "confidence": 0.9623
+        },
+        {
+          "text": "Aug",
+          "confidence": 0.9677
+        },
+        {
+          "text": "16",
+          "confidence": 0.9693
+        },
+        {
+          "text": "Sep",
+          "confidence": 0.9612
+        },
+        {
+          "text": "YTD 1Y SY",
+          "confidence": 0.7331
+        },
+        {
+          "text": "Pine Editor Tester",
+          "confidence": 0.9343
+        },
+        {
+          "text": "Trading Panel",
+          "confidence": 0.92
+        }
+      ]
+    },
+    {
+      "seconds": 36.53,
+      "frame": "03-0036.53s.jpg",
+      "lines": [
+        {
+          "text": "a” 5m thd ~ ~ |",
+          "confidence": 0.7611
+        },
+        {
+          "text": "@ Bitcoin / U.S. Dollar-1D-BITSTAMP 040544 H41342 L39526 C40171 -361 (-0.89%)",
+          "confidence": 0.8491
+        },
+        {
+          "text": "=!",
+          "confidence": 0.7268
+        },
+        {
+          "text": "li",
+          "confidence": 0.57
+        },
+        {
+          "text": "| ,",
+          "confidence": 0.6752
+        },
+        {
+          "text": "II",
+          "confidence": 0.5816
+        },
+        {
+          "text": "|",
+          "confidence": 0.8501
+        },
+        {
+          "text": "|",
+          "confidence": 0.7042
+        },
+        {
+          "text": "W",
+          "confidence": 0.8346
+        },
+        {
+          "text": "|",
+          "confidence": 0.6129
+        },
+        {
+          "text": "||",
+          "confidence": 0.7206
+        },
+        {
+          "text": "%",
+          "confidence": 0.826
+        },
+        {
+          "text": "|",
+          "confidence": 0.6934
+        },
+        {
+          "text": "|",
+          "confidence": 0.7684
+        },
+        {
+          "text": "il",
+          "confidence": 0.6142
+        },
+        {
+          "text": "|",
+          "confidence": 0.7655
+        },
+        {
+          "text": "|",
+          "confidence": 0.7484
+        },
+        {
+          "text": "|",
+          "confidence": 0.8138
+        },
+        {
+          "text": "|",
+          "confidence": 0.6367
+        },
+        {
+          "text": "i",
+          "confidence": 0.5727
+        },
+        {
+          "text": "i",
+          "confidence": 0.7316
+        },
+        {
+          "text": "4",
+          "confidence": 0.9671
+        },
+        {
+          "text": "|",
+          "confidence": 0.7851
+        }
+      ]
+    },
+    {
+      "seconds": 48.71,
+      "frame": "04-0048.71s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.6892
+        },
+        {
+          "text": "i",
+          "confidence": 0.5683
+        }
+      ]
+    },
+    {
+      "seconds": 60.88,
+      "frame": "05-0060.88s.jpg",
+      "lines": [
+        {
+          "text": "Indicators, Metrics & Strategies",
+          "confidence": 0.9477
+        },
+        {
+          "text": "(",
+          "confidence": 0.9068
+        },
+        {
+          "text": "divergence for many indicators|",
+          "confidence": 0.9429
+        },
+        {
+          "text": "My scripts",
+          "confidence": 0.9662
+        },
+        {
+          "text": "~",
+          "confidence": 0.7775
+        },
+        {
+          "text": "18067",
+          "confidence": 0.9653
+        },
+        {
+          "text": "Technicals",
+          "confidence": 0.9669
+        },
+        {
+          "text": "v4ST",
+          "confidence": 0.8381
+        },
+        {
+          "text": "533",
+          "confidence": 0.9651
+        },
+        {
+          "text": "Tl",
+          "confidence": 0.6283
+        },
+        {
+          "text": "i]",
+          "confidence": 0.5538
+        },
+        {
+          "text": "Financials",
+          "confidence": 0.9631
+        },
+        {
+          "text": "a?",
+          "confidence": 0.8119
+        },
+        {
+          "text": "SSN",
+          "confidence": 0.6764
+        },
+        {
+          "text": "3859",
+          "confidence": 0.9674
+        },
+        {
+          "text": "'",
+          "confidence": 0.6872
+        },
+        {
+          "text": "Community Scripts",
+          "confidence": 0.9471
+        },
+        {
+          "text": "Divergences for many indicators",
+          "confidence": 0.956
+        },
+        {
+          "text": "i",
+          "confidence": 0.9549
+        },
+        {
+          "text": ">",
+          "confidence": 0.8907
+        }
+      ]
+    },
+    {
+      "seconds": 73.06,
+      "frame": "06-0073.06s.jpg",
+      "lines": [
+        {
+          "text": "5m th D",
+          "confidence": 0.8485
+        },
+        {
+          "text": "to",
+          "confidence": 0.7087
+        },
+        {
+          "text": "Indicators",
+          "confidence": 0.6861
+        },
+        {
+          "text": "88",
+          "confidence": 0.8856
+        },
+        {
+          "text": "@ Alert 44 Replay",
+          "confidence": 0.7688
+        },
+        {
+          "text": "@ Bitcoin / U.S.",
+          "confidence": 0.8319
+        },
+        {
+          "text": "(046070 1147420 1.45550 C46393 +301 (+0.65%)",
+          "confidence": 0.7789
+        },
+        {
+          "text": "USD",
+          "confidence": 0.9329
+        },
+        {
+          "text": "70353 | 4 { 28357",
+          "confidence": 0.8293
+        },
+        {
+          "text": "72000",
+          "confidence": 0.9656
+        },
+        {
+          "text": "Dive",
+          "confidence": 0.8487
+        },
+        {
+          "text": "ence for Many Indicators v4",
+          "confidence": 0.9547
+        },
+        {
+          "text": "9000",
+          "confidence": 0.5906
+        },
+        {
+          "text": "a",
+          "confidence": 0.7442
+        },
+        {
+          "text": "68000",
+          "confidence": 0.9656
+        },
+        {
+          "text": "64000",
+          "confidence": 0.964
+        },
+        {
+          "text": "60000",
+          "confidence": 0.959
+        },
+        {
+          "text": "56000",
+          "confidence": 0.9684
+        },
+        {
+          "text": "|",
+          "confidence": 0.9404
+        },
+        {
+          "text": "52000",
+          "confidence": 0.9697
+        },
+        {
+          "text": "48000",
+          "confidence": 0.9656
+        },
+        {
+          "text": "4",
+          "confidence": 0.7337
+        },
+        {
+          "text": "$",
+          "confidence": 0.7432
+        },
+        {
+          "text": "1",
+          "confidence": 0.6532
+        },
+        {
+          "text": "i",
+          "confidence": 0.8732
+        },
+        {
+          "text": "44000",
+          "confidence": 0.762
+        },
+        {
+          "text": "42190",
+          "confidence": 0.9638
+        },
+        {
+          "text": "40000",
+          "confidence": 0.9666
+        },
+        {
+          "text": "7",
+          "confidence": 0.7492
+        },
+        {
+          "text": "Apr",
+          "confidence": 0.9688
+        },
+        {
+          "text": "19",
+          "confidence": 0.9653
+        },
+        {
+          "text": "May",
+          "confidence": 0.9605
+        },
+        {
+          "text": "17",
+          "confidence": 0.9665
+        },
+        {
+          "text": "Jun",
+          "confidence": 0.9658
+        },
+        {
+          "text": "14",
+          "confidence": 0.9663
+        },
+        {
+          "text": "Jul",
+          "confidence": 0.9511
+        },
+        {
+          "text": "19",
+          "confidence": 0.9534
+        },
+        {
+          "text": "Aug",
+          "confidence": 0.9645
+        },
+        {
+          "text": "16",
+          "confidence": 0.9671
+        },
+        {
+          "text": "Se Thu",
+          "confidence": 0.9629
+        },
+        {
+          "text": "1D 5D 1M 3M 6M YTD 1Y 5Y",
+          "confidence": 0.9303
+        },
+        {
+          "text": "AL",
+          "confidence": 0.775
+        },
+        {
+          "text": "Stock Screener",
+          "confidence": 0.8956
+        },
+        {
+          "text": "Pine Editor",
+          "confidence": 0.9683
+        },
+        {
+          "text": "Strategy Tester",
+          "confidence": 0.9678
+        },
+        {
+          "text": "Trading Panel",
+          "confidence": 0.9047
+        }
+      ]
+    },
+    {
+      "seconds": 85.24,
+      "frame": "07-0085.24s.jpg",
+      "lines": [
+        {
+          "text": "(028327 H28425 C28357 +29 (+0.10%)",
+          "confidence": 0.8642
+        },
+        {
+          "text": "Divergence for Many Indicators v4 <",
+          "confidence": 0.8947
+        },
+        {
+          "text": "USD",
+          "confidence": 0.9534
+        },
+        {
+          "text": "|",
+          "confidence": 0.911
+        },
+        {
+          "text": "Inputs Style",
+          "confidence": 0.695
+        },
+        {
+          "text": "72000",
+          "confidence": 0.9662
+        },
+        {
+          "text": "any indicators v4 Regular 100 close 1",
+          "confidence": 0.6777
+        },
+        {
+          "text": "Pivot Period",
+          "confidence": 0.9273
+        },
+        {
+          "text": "68000",
+          "confidence": 0.9688
+        },
+        {
+          "text": "Source for Pivot Points",
+          "confidence": 0.9623
+        },
+        {
+          "text": "64000",
+          "confidence": 0.9689
+        },
+        {
+          "text": "Divergence Type",
+          "confidence": 0.9609
+        },
+        {
+          "text": "60000",
+          "confidence": 0.9522
+        },
+        {
+          "text": "‘Show Indicator Names",
+          "confidence": 0.9478
+        },
+        {
+          "text": "Full",
+          "confidence": 0.9468
+        },
+        {
+          "text": "56000",
+          "confidence": 0.9682
+        },
+        {
+          "text": "‘Minimum Number of Divergence",
+          "confidence": 0.9205
+        },
+        {
+          "text": "|\" i",
+          "confidence": 0.6081
+        },
+        {
+          "text": "Maximum Pivot Points to Check",
+          "confidence": 0.9331
+        },
+        {
+          "text": "10",
+          "confidence": 0.9576
+        },
+        {
+          "text": "52000",
+          "confidence": 0.9648
+        },
+        {
+          "text": "Maximum Bars to Check",
+          "confidence": 0.9044
+        },
+        {
+          "text": "100",
+          "confidence": 0.9449
+        },
+        {
+          "text": "|\"",
+          "confidence": 0.6493
+        },
+        {
+          "text": "mi",
+          "confidence": 0.7202
+        },
+        {
+          "text": "48000",
+          "confidence": 0.9659
+        },
+        {
+          "text": "© Show Divergence Number",
+          "confidence": 0.8874
+        },
+        {
+          "text": "Show Only Last Divergence",
+          "confidence": 0.951
+        },
+        {
+          "text": "44000",
+          "confidence": 0.9648
+        },
+        {
+          "text": "I",
+          "confidence": 0.5881
+        },
+        {
+          "text": "42190",
+          "confidence": 0.6171
+        },
+        {
+          "text": "Don't Wait for Confirmation",
+          "confidence": 0.9562
+        },
+        {
+          "text": "40000",
+          "confidence": 0.9645
+        },
+        {
+          "text": "Show Divergence Lines",
+          "confidence": 0.9051
+        },
+        {
+          "text": "|,",
+          "confidence": 0.738
+        },
+        {
+          "text": "Show Pivot Points",
+          "confidence": 0.9562
+        },
+        {
+          "text": "|",
+          "confidence": 0.823
+        },
+        {
+          "text": "i!",
+          "confidence": 0.8696
+        },
+        {
+          "text": "Histogram",
+          "confidence": 0.8661
+        },
+        {
+          "text": "Bes",
+          "confidence": 0.6009
+        },
+        {
+          "text": "@ Stochastic",
+          "confidence": 0.8077
+        },
+        {
+          "text": "Momentum",
+          "confidence": 0.8156
+        },
+        {
+          "text": "@",
+          "confidence": 0.5875
+        },
+        {
+          "text": "19",
+          "confidence": 0.9688
+        },
+        {
+          "text": "May",
+          "confidence": 0.9594
+        },
+        {
+          "text": "17",
+          "confidence": 0.9697
+        },
+        {
+          "text": "Jun",
+          "confidence": 0.9692
+        },
+        {
+          "text": "Chaikin Money Flow",
+          "confidence": 0.966
+        },
+        {
+          "text": "Aug",
+          "confidence": 0.9556
+        },
+        {
+          "text": "16",
+          "confidence": 0.9695
+        },
+        {
+          "text": "Sep",
+          "confidence": 0.9662
+        },
+        {
+          "text": "6M YTD 1Y All",
+          "confidence": 0.8348
+        },
+        {
+          "text": "Defaults",
+          "confidence": 0.9562
+        },
+        {
+          "text": "|",
+          "confidence": 0.828
+        },
+        {
+          "text": "Pine Editor",
+          "confidence": 0.9587
+        },
+        {
+          "text": "Strategy Tester",
+          "confidence": 0.9541
+        },
+        {
+          "text": "‘Trading Panel",
+          "confidence": 0.8556
+        }
+      ]
+    },
+    {
+      "seconds": 97.41,
+      "frame": "08-0097.41s.jpg",
+      "lines": [
+        {
+          "text": "B327 H28425 128138 C28357 +29 (+0.10%)",
+          "confidence": 0.8326
+        },
+        {
+          "text": "Divergence for Many Indicators v4 <",
+          "confidence": 0.8978
+        },
+        {
+          "text": "Inputs",
+          "confidence": 0.9653
+        },
+        {
+          "text": "Style",
+          "confidence": 0.965
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9684
+        },
+        {
+          "text": "100 close Solid Dashed21 © @ {} X",
+          "confidence": 0.8455
+        },
+        {
+          "text": "Pivot Period",
+          "confidence": 0.969
+        },
+        {
+          "text": "Source for Pivot Points",
+          "confidence": 0.9681
+        },
+        {
+          "text": "Close",
+          "confidence": 0.968
+        },
+        {
+          "text": "Divergence Type",
+          "confidence": 0.9667
+        },
+        {
+          "text": "Regular",
+          "confidence": 0.9687
+        },
+        {
+          "text": "Show Indicator Names",
+          "confidence": 0.9623
+        },
+        {
+          "text": "Full",
+          "confidence": 0.9404
+        },
+        {
+          "text": "Minimum Number of Divergence",
+          "confidence": 0.9655
+        },
+        {
+          "text": "1",
+          "confidence": 0.9697
+        },
+        {
+          "text": "RSI",
+          "confidence": 0.9394
+        },
+        {
+          "text": "Maximum Pivot Points to Check",
+          "confidence": 0.9671
+        },
+        {
+          "text": "10",
+          "confidence": 0.9671
+        },
+        {
+          "text": "|",
+          "confidence": 0.7288
+        },
+        {
+          "text": "RSI",
+          "confidence": 0.9314
+        },
+        {
+          "text": "Maximum Bars to Check",
+          "confidence": 0.9633
+        },
+        {
+          "text": "100",
+          "confidence": 0.969
+        },
+        {
+          "text": "v",
+          "confidence": 0.7972
+        },
+        {
+          "text": "Show Divergence Number",
+          "confidence": 0.9668
+        },
+        {
+          "text": "Show Only Last Divergence",
+          "confidence": 0.9671
+        },
+        {
+          "text": "Don't Wait for Confirmation",
+          "confidence": 0.9541
+        },
+        {
+          "text": "Show Divergence Lines",
+          "confidence": 0.9651
+        },
+        {
+          "text": "Show Pivot Points",
+          "confidence": 0.9695
+        },
+        {
+          "text": "MACD",
+          "confidence": 0.9155
+        },
+        {
+          "text": "i!",
+          "confidence": 0.6801
+        },
+        {
+          "text": "MACD Histogram",
+          "confidence": 0.9392
+        }
+      ]
+    },
+    {
+      "seconds": 109.59,
+      "frame": "09-0109.59s.jpg",
+      "lines": [
+        {
+          "text": "fa",
+          "confidence": 0.7314
+        },
+        {
+          "text": "oo",
+          "confidence": 0.8019
+        },
+        {
+          "text": "AA",
+          "confidence": 0.6906
+        },
+        {
+          "text": "@® asrcuso",
+          "confidence": 0.6195
+        },
+        {
+          "text": "5m th 0",
+          "confidence": 0.8102
+        },
+        {
+          "text": "@ Bitcoin / U.S. 1D-",
+          "confidence": 0.8167
+        },
+        {
+          "text": "Divergence for Many Indicators v4 <",
+          "confidence": 0.9006
+        },
+        {
+          "text": "USD",
+          "confidence": 0.9483
+        },
+        {
+          "text": "28352 | 5 [28357",
+          "confidence": 0.7459
+        },
+        {
+          "text": "“|B",
+          "confidence": 0.5709
+        },
+        {
+          "text": "Inputs",
+          "confidence": 0.9685
+        },
+        {
+          "text": "Style",
+          "confidence": 0.9625
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9662
+        },
+        {
+          "text": "72000",
+          "confidence": 0.9662
+        },
+        {
+          "text": "Divergence for Many Indicators v4 2",
+          "confidence": 0.9193
+        },
+        {
+          "text": "—",
+          "confidence": 0.766
+        },
+        {
+          "text": "©",
+          "confidence": 0.9517
+        },
+        {
+          "text": "a",
+          "confidence": 0.6558
+        },
+        {
+          "text": "Pivot Period",
+          "confidence": 0.9591
+        },
+        {
+          "text": "68000",
+          "confidence": 0.967
+        },
+        {
+          "text": "Source for Pivot Points",
+          "confidence": 0.9172
+        },
+        {
+          "text": "Close",
+          "confidence": 0.9235
+        },
+        {
+          "text": "64000",
+          "confidence": 0.9653
+        },
+        {
+          "text": "Divergence Type",
+          "confidence": 0.9621
+        },
+        {
+          "text": "Regular",
+          "confidence": 0.9545
+        },
+        {
+          "text": "60000",
+          "confidence": 0.9653
+        },
+        {
+          "text": "Show Indicator Names",
+          "confidence": 0.9627
+        },
+        {
+          "text": "Full",
+          "confidence": 0.934
+        },
+        {
+          "text": "1",
+          "confidence": 0.967
+        },
+        {
+          "text": "56000",
+          "confidence": 0.9682
+        },
+        {
+          "text": "Minimum Number of Divergence",
+          "confidence": 0.9416
+        },
+        {
+          "text": "Maximum Pivot Points to Check",
+          "confidence": 0.9363
+        },
+        {
+          "text": "10",
+          "confidence": 0.9302
+        },
+        {
+          "text": "52000",
+          "confidence": 0.9681
+        },
+        {
+          "text": "Maximum Bars to Check",
+          "confidence": 0.9367
+        },
+        {
+          "text": "100",
+          "confidence": 0.8335
+        },
+        {
+          "text": "i",
+          "confidence": 0.776
+        },
+        {
+          "text": "48000",
+          "confidence": 0.9664
+        },
+        {
+          "text": "4",
+          "confidence": 0.6683
+        },
+        {
+          "text": "al",
+          "confidence": 0.9287
+        },
+        {
+          "text": "Show Divergence Number",
+          "confidence": 0.9615
+        },
+        {
+          "text": "‘Show Only Last Divergence",
+          "confidence": 0.895
+        },
+        {
+          "text": "44000",
+          "confidence": 0.9673
+        },
+        {
+          "text": "Don't Wait for Confirmation",
+          "confidence": 0.9517
+        },
+        {
+          "text": "Ni",
+          "confidence": 0.6475
+        },
+        {
+          "text": "40000",
+          "confidence": 0.967
+        },
+        {
+          "text": "Show Divergence Lines",
+          "confidence": 0.9658
+        },
+        {
+          "text": "—",
+          "confidence": 0.6945
+        },
+        {
+          "text": "Show Pivot Points",
+          "confidence": 0.853
+        },
+        {
+          "text": "I,",
+          "confidence": 0.6145
+        },
+        {
+          "text": "+t",
+          "confidence": 0.6728
+        },
+        {
+          "text": "Histogram",
+          "confidence": 0.9307
+        },
+        {
+          "text": "sty",
+          "confidence": 0.5966
+        },
+        {
+          "text": "Bei",
+          "confidence": 0.55
+        },
+        {
+          "text": "Stochastic",
+          "confidence": 0.931
+        },
+        {
+          "text": "Momentum",
+          "confidence": 0.8641
+        },
+        {
+          "text": "@",
+          "confidence": 0.6151
+        },
+        {
+          "text": "7",
+          "confidence": 0.7756
+        },
+        {
+          "text": "Apr",
+          "confidence": 0.9684
+        },
+        {
+          "text": "1",
+          "confidence": 0.9674
+        },
+        {
+          "text": "Chaikin Money Flow",
+          "confidence": 0.9481
+        },
+        {
+          "text": "Jun",
+          "confidence": 0.9655
+        },
+        {
+          "text": "14",
+          "confidence": 0.9649
+        },
+        {
+          "text": "Jul",
+          "confidence": 0.9451
+        },
+        {
+          "text": "19",
+          "confidence": 0.9694
+        },
+        {
+          "text": "Aug",
+          "confidence": 0.9667
+        },
+        {
+          "text": "16",
+          "confidence": 0.9692
+        },
+        {
+          "text": "Sep",
+          "confidence": 0.966
+        },
+        {
+          "text": "1D 5D 1M 3M 6M YTD",
+          "confidence": 0.9513
+        },
+        {
+          "text": "Defaults ~",
+          "confidence": 0.8093
+        },
+        {
+          "text": "@®",
+          "confidence": 0.7086
+        },
+        {
+          "text": "Stock Screener",
+          "confidence": 0.9024
+        },
+        {
+          "text": "Pine Editor",
+          "confidence": 0.9681
+        }
+      ]
+    },
+    {
+      "seconds": 121.77,
+      "frame": "10-0121.77s.jpg",
+      "lines": [
+        {
+          "text": "5m th 0",
+          "confidence": 0.836
+        },
+        {
+          "text": "ha",
+          "confidence": 0.614
+        },
+        {
+          "text": "—",
+          "confidence": 0.6025
+        },
+        {
+          "text": "oo",
+          "confidence": 0.7029
+        },
+        {
+          "text": "AA",
+          "confidence": 0.8281
+        },
+        {
+          "text": "6",
+          "confidence": 0.8613
+        },
+        {
+          "text": "}",
+          "confidence": 0.5682
+        },
+        {
+          "text": "@ Bitcoin / U.S. 1D-",
+          "confidence": 0.8499
+        },
+        {
+          "text": "Divergence for Many Indicators v4 <",
+          "confidence": 0.8897
+        },
+        {
+          "text": "USD",
+          "confidence": 0.9435
+        },
+        {
+          "text": "76350) 3",
+          "confidence": 0.7347
+        },
+        {
+          "text": "Inputs",
+          "confidence": 0.9686
+        },
+        {
+          "text": "Style",
+          "confidence": 0.968
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9642
+        },
+        {
+          "text": "72000",
+          "confidence": 0.9679
+        },
+        {
+          "text": "Divergence for Many Indicators v4 1",
+          "confidence": 0.8899
+        },
+        {
+          "text": "©",
+          "confidence": 0.9307
+        },
+        {
+          "text": "3",
+          "confidence": 0.5649
+        },
+        {
+          "text": "Pivot Period",
+          "confidence": 0.9637
+        },
+        {
+          "text": "68000",
+          "confidence": 0.9651
+        },
+        {
+          "text": "Source for Pivot Points",
+          "confidence": 0.9268
+        },
+        {
+          "text": "Close",
+          "confidence": 0.903
+        },
+        {
+          "text": "64000",
+          "confidence": 0.9658
+        },
+        {
+          "text": "Divergence Type",
+          "confidence": 0.9627
+        },
+        {
+          "text": "Regular",
+          "confidence": 0.9589
+        },
+        {
+          "text": "60000",
+          "confidence": 0.9666
+        },
+        {
+          "text": "Show Indicator Names",
+          "confidence": 0.9421
+        },
+        {
+          "text": "Full",
+          "confidence": 0.9204
+        },
+        {
+          "text": "|",
+          "confidence": 0.8522
+        },
+        {
+          "text": "56000",
+          "confidence": 0.9671
+        },
+        {
+          "text": "Minimum Number of Divergence",
+          "confidence": 0.9496
+        },
+        {
+          "text": "Maximum Pivot Points to Check",
+          "confidence": 0.9376
+        },
+        {
+          "text": "10",
+          "confidence": 0.9462
+        },
+        {
+          "text": "52000",
+          "confidence": 0.9672
+        },
+        {
+          "text": "(@",
+          "confidence": 0.5757
+        },
+        {
+          "text": "Maximum Bars to Check",
+          "confidence": 0.9427
+        },
+        {
+          "text": "100",
+          "confidence": 0.8378
+        },
+        {
+          "text": "|",
+          "confidence": 0.8318
+        },
+        {
+          "text": "48000",
+          "confidence": 0.9672
+        },
+        {
+          "text": "4",
+          "confidence": 0.7843
+        },
+        {
+          "text": "show Divergence Number",
+          "confidence": 0.8672
+        },
+        {
+          "text": "|",
+          "confidence": 0.6284
+        },
+        {
+          "text": "‘Show Only Last Divergence",
+          "confidence": 0.8947
+        },
+        {
+          "text": "44000",
+          "confidence": 0.7346
+        },
+        {
+          "text": "Don't Wait for Confirmation",
+          "confidence": 0.9352
+        },
+        {
+          "text": "|",
+          "confidence": 0.6495
+        },
+        {
+          "text": "ih 42190",
+          "confidence": 0.7897
+        },
+        {
+          "text": "40000",
+          "confidence": 0.9678
+        },
+        {
+          "text": "Show Divergence Lines",
+          "confidence": 0.9531
+        },
+        {
+          "text": "Show Pivot Points",
+          "confidence": 0.806
+        },
+        {
+          "text": "|",
+          "confidence": 0.9457
+        },
+        {
+          "text": "Histogram",
+          "confidence": 0.9626
+        },
+        {
+          "text": "Beri",
+          "confidence": 0.5831
+        },
+        {
+          "text": "'",
+          "confidence": 0.7293
+        },
+        {
+          "text": "Stochastic",
+          "confidence": 0.9413
+        },
+        {
+          "text": "Momentum",
+          "confidence": 0.8945
+        },
+        {
+          "text": "7",
+          "confidence": 0.7486
+        },
+        {
+          "text": "Chaikin Money Flow",
+          "confidence": 0.9624
+        },
+        {
+          "text": "Apr",
+          "confidence": 0.9692
+        },
+        {
+          "text": "1",
+          "confidence": 0.9677
+        },
+        {
+          "text": "=",
+          "confidence": 0.8837
+        },
+        {
+          "text": "Jun",
+          "confidence": 0.9652
+        },
+        {
+          "text": "14",
+          "confidence": 0.9642
+        },
+        {
+          "text": "Jul",
+          "confidence": 0.9397
+        },
+        {
+          "text": "19",
+          "confidence": 0.9678
+        },
+        {
+          "text": "Aug",
+          "confidence": 0.9662
+        },
+        {
+          "text": "16",
+          "confidence": 0.9692
+        },
+        {
+          "text": "Sep",
+          "confidence": 0.9655
+        },
+        {
+          "text": "1D 5D 1M 3M 6M YTD",
+          "confidence": 0.9491
+        },
+        {
+          "text": "Defaults ~",
+          "confidence": 0.8343
+        },
+        {
+          "text": "Cancel",
+          "confidence": 0.9177
+        },
+        {
+          "text": "Stock Screener ~",
+          "confidence": 0.6984
+        },
+        {
+          "text": "Pine Editor",
+          "confidence": 0.9675
+        }
+      ]
+    },
+    {
+      "seconds": 133.94,
+      "frame": "11-0133.94s.jpg",
+      "lines": [
+        {
+          "text": "/ U.S. 1D-",
+          "confidence": 0.8544
+        },
+        {
+          "text": "Divergence for Many Indicators v4",
+          "confidence": 0.9517
+        },
+        {
+          "text": "Inputs",
+          "confidence": 0.9639
+        },
+        {
+          "text": "Style",
+          "confidence": 0.9603
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9688
+        },
+        {
+          "text": "or Many Indicators v4",
+          "confidence": 0.9399
+        },
+        {
+          "text": "x",
+          "confidence": 0.8787
+        },
+        {
+          "text": "Hist",
+          "confidence": 0.9649
+        },
+        {
+          "text": "RSI",
+          "confidence": 0.9278
+        },
+        {
+          "text": "Pivot Period",
+          "confidence": 0.9658
+        },
+        {
+          "text": "10",
+          "confidence": 0.9688
+        },
+        {
+          "text": "Stoch",
+          "confidence": 0.91
+        },
+        {
+          "text": "3",
+          "confidence": 0.9697
+        },
+        {
+          "text": "Source for Pivot Points",
+          "confidence": 0.966
+        },
+        {
+          "text": "close",
+          "confidence": 0.602
+        },
+        {
+          "text": "Divergence Type",
+          "confidence": 0.9678
+        },
+        {
+          "text": "Regular",
+          "confidence": 0.9694
+        },
+        {
+          "text": "Show Indicator Names",
+          "confidence": 0.9632
+        },
+        {
+          "text": "Full",
+          "confidence": 0.9655
+        },
+        {
+          "text": "t",
+          "confidence": 0.566
+        },
+        {
+          "text": "Minimum Number of Divergence",
+          "confidence": 0.965
+        },
+        {
+          "text": "Maximum Pivot Points to Check",
+          "confidence": 0.9652
+        },
+        {
+          "text": "10",
+          "confidence": 0.9696
+        },
+        {
+          "text": "Maximum Bars to Check",
+          "confidence": 0.9678
+        },
+        {
+          "text": "100",
+          "confidence": 0.9681
+        },
+        {
+          "text": "Show Divergence Number",
+          "confidence": 0.9676
+        },
+        {
+          "text": "Show Only Last Divergence",
+          "confidence": 0.9677
+        },
+        {
+          "text": "Don't Wait for Confirmation",
+          "confidence": 0.9516
+        },
+        {
+          "text": "Show Divergence Lines",
+          "confidence": 0.9655
+        },
+        {
+          "text": "Show Pivot Points",
+          "confidence": 0.9686
+        },
+        {
+          "text": "tte",
+          "confidence": 0.6863
+        }
+      ]
+    },
+    {
+      "seconds": 146.12,
+      "frame": "12-0146.12s.jpg",
+      "lines": [
+        {
+          "text": "Divergence for Many Indicators v4 X<",
+          "confidence": 0.8902
+        },
+        {
+          "text": "/ U.S. 1D-",
+          "confidence": 0.8768
+        },
+        {
+          "text": "28355 |",
+          "confidence": 0.9529
+        },
+        {
+          "text": "Inputs",
+          "confidence": 0.9626
+        },
+        {
+          "text": "Style",
+          "confidence": 0.9669
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9689
+        },
+        {
+          "text": "or Many Indicators v4",
+          "confidence": 0.9472
+        },
+        {
+          "text": "Pivot Period",
+          "confidence": 0.9648
+        },
+        {
+          "text": "10",
+          "confidence": 0.9687
+        },
+        {
+          "text": "Source for Pivot Points",
+          "confidence": 0.9671
+        },
+        {
+          "text": "Close",
+          "confidence": 0.959
+        },
+        {
+          "text": "v",
+          "confidence": 0.82
+        },
+        {
+          "text": "Divergence Type",
+          "confidence": 0.967
+        },
+        {
+          "text": "Show Indicator Names",
+          "confidence": 0.9672
+        },
+        {
+          "text": "Hidden",
+          "confidence": 0.9663
+        },
+        {
+          "text": "Minimum Number of Divergence",
+          "confidence": 0.9658
+        },
+        {
+          "text": "Regular/Hidden",
+          "confidence": 0.9097
+        },
+        {
+          "text": "Maximum Pivot Points to Check",
+          "confidence": 0.9679
+        },
+        {
+          "text": "10",
+          "confidence": 0.9679
+        },
+        {
+          "text": "Maximum Bars to Check",
+          "confidence": 0.9652
+        },
+        {
+          "text": "100",
+          "confidence": 0.9673
+        },
+        {
+          "text": "Show Divergence Number",
+          "confidence": 0.969
+        },
+        {
+          "text": "Show Only Last Divergence",
+          "confidence": 0.9646
+        },
+        {
+          "text": "Don't Wait for Confirmation",
+          "confidence": 0.9462
+        },
+        {
+          "text": "Show Divergence Lines",
+          "confidence": 0.9601
+        },
+        {
+          "text": "Show Pivot Points",
+          "confidence": 0.9638
+        },
+        {
+          "text": ",",
+          "confidence": 0.7022
+        },
+        {
+          "text": "macd",
+          "confidence": 0.6744
+        }
+      ]
+    },
+    {
+      "seconds": 158.3,
+      "frame": "13-0158.30s.jpg",
+      "lines": [
+        {
+          "text": "/ U.S. 1D-",
+          "confidence": 0.8082
+        },
+        {
+          "text": "Divergence for Many Indicators v4",
+          "confidence": 0.9482
+        },
+        {
+          "text": "Inputs",
+          "confidence": 0.9641
+        },
+        {
+          "text": "Style",
+          "confidence": 0.9577
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9685
+        },
+        {
+          "text": "or Many Indicators v4",
+          "confidence": 0.9426
+        },
+        {
+          "text": "x",
+          "confidence": 0.8417
+        },
+        {
+          "text": "Hist",
+          "confidence": 0.963
+        },
+        {
+          "text": "RSI",
+          "confidence": 0.9318
+        },
+        {
+          "text": "Pivot Period",
+          "confidence": 0.9688
+        },
+        {
+          "text": "10",
+          "confidence": 0.9687
+        },
+        {
+          "text": "Stoch",
+          "confidence": 0.9163
+        },
+        {
+          "text": "Source for Pivot Points",
+          "confidence": 0.9657
+        },
+        {
+          "text": "Close",
+          "confidence": 0.9644
+        },
+        {
+          "text": "Divergence Type",
+          "confidence": 0.9674
+        },
+        {
+          "text": "Regular",
+          "confidence": 0.9697
+        },
+        {
+          "text": "Show Indicator Names",
+          "confidence": 0.9649
+        },
+        {
+          "text": "Full",
+          "confidence": 0.9652
+        },
+        {
+          "text": "Minimum Number of Divergence",
+          "confidence": 0.9566
+        },
+        {
+          "text": "3",
+          "confidence": 0.9668
+        },
+        {
+          "text": "Maximum Pivot Points to Check",
+          "confidence": 0.9682
+        },
+        {
+          "text": "10",
+          "confidence": 0.9698
+        },
+        {
+          "text": "Maximum Bars to Check",
+          "confidence": 0.9679
+        },
+        {
+          "text": "100",
+          "confidence": 0.9662
+        },
+        {
+          "text": "Show Divergence Number",
+          "confidence": 0.9654
+        },
+        {
+          "text": "Show Only Last Divergence",
+          "confidence": 0.963
+        },
+        {
+          "text": "Don't Wait for Confirmation",
+          "confidence": 0.941
+        },
+        {
+          "text": ") Show Divergence Lines",
+          "confidence": 0.9119
+        },
+        {
+          "text": "I",
+          "confidence": 0.8051
+        },
+        {
+          "text": "Show Pivot Points",
+          "confidence": 0.9691
+        },
+        {
+          "text": "I!",
+          "confidence": 0.6662
+        },
+        {
+          "text": "MACD",
+          "confidence": 0.9138
+        }
+      ]
+    },
+    {
+      "seconds": 170.47,
+      "frame": "14-0170.47s.jpg",
+      "lines": [
+        {
+          "text": "oo",
+          "confidence": 0.7272
+        },
+        {
+          "text": "AA",
+          "confidence": 0.8034
+        },
+        {
+          "text": "2",
+          "confidence": 0.571
+        },
+        {
+          "text": "®",
+          "confidence": 0.577
+        },
+        {
+          "text": "5m th",
+          "confidence": 0.9147
+        },
+        {
+          "text": "CURRENT",
+          "confidence": 0.8338
+        },
+        {
+          "text": "@ Bitcoin / U.S. Dollar 1D",
+          "confidence": 0.8178
+        },
+        {
+          "text": "Divergence for Many Indicators v4 <",
+          "confidence": 0.8907
+        },
+        {
+          "text": "USD",
+          "confidence": 0.9479
+        },
+        {
+          "text": "20352 | 3 [28355",
+          "confidence": 0.7889
+        },
+        {
+          "text": "Inputs",
+          "confidence": 0.9677
+        },
+        {
+          "text": "Style",
+          "confidence": 0.9531
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9595
+        },
+        {
+          "text": "72000",
+          "confidence": 0.9668
+        },
+        {
+          "text": "Divergence for Many Indicators v4 |",
+          "confidence": 0.8886
+        },
+        {
+          "text": "—",
+          "confidence": 0.8423
+        },
+        {
+          "text": "X",
+          "confidence": 0.8034
+        },
+        {
+          "text": "a",
+          "confidence": 0.6183
+        },
+        {
+          "text": "Pivot Period",
+          "confidence": 0.9642
+        },
+        {
+          "text": "10",
+          "confidence": 0.9494
+        },
+        {
+          "text": "68000",
+          "confidence": 0.9676
+        },
+        {
+          "text": "Source for Pivot Points",
+          "confidence": 0.9255
+        },
+        {
+          "text": "Close",
+          "confidence": 0.9137
+        },
+        {
+          "text": "64000",
+          "confidence": 0.9649
+        },
+        {
+          "text": "Divergence Type",
+          "confidence": 0.9641
+        },
+        {
+          "text": "Regular",
+          "confidence": 0.9556
+        },
+        {
+          "text": "60000",
+          "confidence": 0.964
+        },
+        {
+          "text": "Show Indicator Names",
+          "confidence": 0.9624
+        },
+        {
+          "text": "Full",
+          "confidence": 0.9239
+        },
+        {
+          "text": "56000",
+          "confidence": 0.9674
+        },
+        {
+          "text": "Minimum Number of Divergence",
+          "confidence": 0.953
+        },
+        {
+          "text": "Maximum Pivot Points to",
+          "confidence": 0.9367
+        },
+        {
+          "text": "10",
+          "confidence": 0.9506
+        },
+        {
+          "text": "52000",
+          "confidence": 0.9684
+        },
+        {
+          "text": "1",
+          "confidence": 0.5578
+        },
+        {
+          "text": "Maximum Bars to Check",
+          "confidence": 0.9332
+        },
+        {
+          "text": "100",
+          "confidence": 0.8261
+        },
+        {
+          "text": "48000",
+          "confidence": 0.9634
+        },
+        {
+          "text": "4",
+          "confidence": 0.6636
+        },
+        {
+          "text": "$",
+          "confidence": 0.5832
+        },
+        {
+          "text": "© show Divergence Number",
+          "confidence": 0.8312
+        },
+        {
+          "text": "1",
+          "confidence": 0.6944
+        },
+        {
+          "text": "he",
+          "confidence": 0.6878
+        },
+        {
+          "text": "‘Show Only Last Divergence",
+          "confidence": 0.9007
+        },
+        {
+          "text": "pl",
+          "confidence": 0.596
+        },
+        {
+          "text": "44000",
+          "confidence": 0.8466
+        },
+        {
+          "text": "Don't Wait for Confirmation",
+          "confidence": 0.9558
+        },
+        {
+          "text": "42190",
+          "confidence": 0.9556
+        },
+        {
+          "text": "|",
+          "confidence": 0.6845
+        },
+        {
+          "text": "40000",
+          "confidence": 0.9672
+        },
+        {
+          "text": "@",
+          "confidence": 0.597
+        },
+        {
+          "text": "Show Divergence Lines",
+          "confidence": 0.9601
+        },
+        {
+          "text": "‘Show Pivot Points",
+          "confidence": 0.766
+        },
+        {
+          "text": "I,",
+          "confidence": 0.5814
+        },
+        {
+          "text": "|",
+          "confidence": 0.9364
+        },
+        {
+          "text": "4",
+          "confidence": 0.6394
+        },
+        {
+          "text": "Histogram",
+          "confidence": 0.9599
+        },
+        {
+          "text": "|",
+          "confidence": 0.6554
+        },
+        {
+          "text": "Bers",
+          "confidence": 0.7079
+        },
+        {
+          "text": "Stochastic",
+          "confidence": 0.9427
+        },
+        {
+          "text": "@ca",
+          "confidence": 0.8287
+        },
+        {
+          "text": "Momentum",
+          "confidence": 0.9164
+        },
+        {
+          "text": "@",
+          "confidence": 0.6127
+        },
+        {
+          "text": "NY",
+          "confidence": 0.6133
+        },
+        {
+          "text": "Apr",
+          "confidence": 0.969
+        },
+        {
+          "text": "1",
+          "confidence": 0.9684
+        },
+        {
+          "text": "Chaikin Money Flow",
+          "confidence": 0.9536
+        },
+        {
+          "text": "Jun",
+          "confidence": 0.9648
+        },
+        {
+          "text": "14",
+          "confidence": 0.9648
+        },
+        {
+          "text": "Jul",
+          "confidence": 0.9478
+        },
+        {
+          "text": "19",
+          "confidence": 0.966
+        },
+        {
+          "text": "Aug",
+          "confidence": 0.9663
+        },
+        {
+          "text": "16",
+          "confidence": 0.9693
+        },
+        {
+          "text": "Sep",
+          "confidence": 0.9674
+        },
+        {
+          "text": "=",
+          "confidence": 0.9227
+        },
+        {
+          "text": "1D 5D 1M 3M 6M YTD",
+          "confidence": 0.9503
+        },
+        {
+          "text": "Defaults ~",
+          "confidence": 0.734
+        },
+        {
+          "text": "Cancel",
+          "confidence": 0.9318
+        },
+        {
+          "text": "w",
+          "confidence": 0.7273
+        },
+        {
+          "text": "Stock Screener ~",
+          "confidence": 0.8361
+        },
+        {
+          "text": "Pine Editor",
+          "confidence": 0.9678
+        }
+      ]
+    },
+    {
+      "seconds": 182.65,
+      "frame": "15-0182.65s.jpg",
+      "lines": [
+        {
+          "text": "Maximum Bars to Check",
+          "confidence": 0.966
+        },
+        {
+          "text": "¥) Show Divergence Number",
+          "confidence": 0.9033
+        },
+        {
+          "text": "Show Only Last Divergence",
+          "confidence": 0.9632
+        },
+        {
+          "text": "Don't Wait for Confirmation",
+          "confidence": 0.9581
+        },
+        {
+          "text": "Show Divergence Lines",
+          "confidence": 0.9612
+        },
+        {
+          "text": "|",
+          "confidence": 0.8164
+        },
+        {
+          "text": "Show Pivot Points",
+          "confidence": 0.944
+        },
+        {
+          "text": "MACD",
+          "confidence": 0.918
+        },
+        {
+          "text": "MACD Histogram",
+          "confidence": 0.9466
+        },
+        {
+          "text": "RSI",
+          "confidence": 0.9279
+        },
+        {
+          "text": "|",
+          "confidence": 0.8122
+        },
+        {
+          "text": "Stochastic",
+          "confidence": 0.9678
+        },
+        {
+          "text": "Ih,",
+          "confidence": 0.5926
+        },
+        {
+          "text": "Momentum",
+          "confidence": 0.9577
+        },
+        {
+          "text": "OBV",
+          "confidence": 0.8662
+        },
+        {
+          "text": "VWmacd",
+          "confidence": 0.9191
+        },
+        {
+          "text": "Chaikin Money Flow",
+          "confidence": 0.9628
+        },
+        {
+          "text": "Money Flow Index",
+          "confidence": 0.9675
+        },
+        {
+          "text": "Check External Indicator",
+          "confidence": 0.9691
+        },
+        {
+          "text": "External Indicator",
+          "confidence": 0.9638
+        },
+        {
+          "text": "close",
+          "confidence": 0.959
+        },
+        {
+          "text": "v",
+          "confidence": 0.7304
+        },
+        {
+          "text": "Positive Regular Divergence",
+          "confidence": 0.9687
+        }
+      ]
+    },
+    {
+      "seconds": 194.83,
+      "frame": "16-0194.83s.jpg",
+      "lines": [
+        {
+          "text": "Divergence Lines",
+          "confidence": 0.9627
+        },
+        {
+          "text": "Show Pivot Points",
+          "confidence": 0.9194
+        },
+        {
+          "text": "MACD",
+          "confidence": 0.9061
+        },
+        {
+          "text": "MACD Histogram",
+          "confidence": 0.9368
+        },
+        {
+          "text": "RSI",
+          "confidence": 0.9092
+        },
+        {
+          "text": "Stochastic",
+          "confidence": 0.9668
+        },
+        {
+          "text": "ccl",
+          "confidence": 0.7355
+        },
+        {
+          "text": "||",
+          "confidence": 0.631
+        },
+        {
+          "text": "Momentum",
+          "confidence": 0.9606
+        },
+        {
+          "text": "OBV",
+          "confidence": 0.8738
+        },
+        {
+          "text": "li",
+          "confidence": 0.8393
+        },
+        {
+          "text": "VWmacd",
+          "confidence": 0.897
+        },
+        {
+          "text": "|",
+          "confidence": 0.7068
+        },
+        {
+          "text": "TY",
+          "confidence": 0.6156
+        },
+        {
+          "text": "Chaikin Money Flow",
+          "confidence": 0.9636
+        },
+        {
+          "text": "Money Flow Index",
+          "confidence": 0.9669
+        },
+        {
+          "text": "I",
+          "confidence": 0.7743
+        },
+        {
+          "text": "I,",
+          "confidence": 0.6213
+        },
+        {
+          "text": "Check External Indicator",
+          "confidence": 0.9675
+        },
+        {
+          "text": "|",
+          "confidence": 0.7606
+        },
+        {
+          "text": "|",
+          "confidence": 0.8938
+        },
+        {
+          "text": "| |",
+          "confidence": 0.8978
+        },
+        {
+          "text": "[",
+          "confidence": 0.6752
+        },
+        {
+          "text": "il",
+          "confidence": 0.8195
+        },
+        {
+          "text": "External Indicator",
+          "confidence": 0.9666
+        },
+        {
+          "text": "close",
+          "confidence": 0.9535
+        },
+        {
+          "text": "| |",
+          "confidence": 0.7985
+        },
+        {
+          "text": "al",
+          "confidence": 0.7902
+        },
+        {
+          "text": "Positive Regular Divergence",
+          "confidence": 0.9689
+        },
+        {
+          "text": "Negative Regular Divergence",
+          "confidence": 0.965
+        },
+        {
+          "text": "Positive Hidden Divergence",
+          "confidence": 0.9669
+        },
+        {
+          "text": "Negative Hidden Divergence",
+          "confidence": 0.9657
+        }
+      ]
+    },
+    {
+      "seconds": 207.0,
+      "frame": "17-0207.00s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.9645
+        },
+        {
+          "text": "il ]",
+          "confidence": 0.7114
+        },
+        {
+          "text": "i",
+          "confidence": 0.6557
+        },
+        {
+          "text": "|",
+          "confidence": 0.8074
+        },
+        {
+          "text": "il!",
+          "confidence": 0.6009
+        },
+        {
+          "text": "ir",
+          "confidence": 0.5797
+        },
+        {
+          "text": "|",
+          "confidence": 0.9416
+        },
+        {
+          "text": "|",
+          "confidence": 0.9579
+        },
+        {
+          "text": "|",
+          "confidence": 0.7965
+        }
+      ]
+    },
+    {
+      "seconds": 219.18,
+      "frame": "18-0219.18s.jpg",
+      "lines": [
+        {
+          "text": "gence for Many Indicators",
+          "confidence": 0.9634
+        },
+        {
+          "text": "|",
+          "confidence": 0.8951
+        },
+        {
+          "text": "| |",
+          "confidence": 0.8293
+        },
+        {
+          "text": "i",
+          "confidence": 0.603
+        }
+      ]
+    },
+    {
+      "seconds": 231.36,
+      "frame": "19-0231.36s.jpg",
+      "lines": [
+        {
+          "text": "gence for Many Indicators",
+          "confidence": 0.9661
+        },
+        {
+          "text": "i",
+          "confidence": 0.596
+        },
+        {
+          "text": "hy",
+          "confidence": 0.6325
+        },
+        {
+          "text": "\\ i | |",
+          "confidence": 0.7378
+        },
+        {
+          "text": "|",
+          "confidence": 0.9611
+        },
+        {
+          "text": "|",
+          "confidence": 0.9146
+        },
+        {
+          "text": "al",
+          "confidence": 0.6287
+        },
+        {
+          "text": "i My",
+          "confidence": 0.5541
+        }
+      ]
+    },
+    {
+      "seconds": 243.53,
+      "frame": "20-0243.53s.jpg",
+      "lines": [
+        {
+          "text": "gence for Many Indicators",
+          "confidence": 0.9679
+        },
+        {
+          "text": "| if",
+          "confidence": 0.8742
+        },
+        {
+          "text": "|",
+          "confidence": 0.7968
+        },
+        {
+          "text": "|",
+          "confidence": 0.9083
+        },
+        {
+          "text": "| |",
+          "confidence": 0.77
+        },
+        {
+          "text": "i",
+          "confidence": 0.8693
+        }
+      ]
+    },
+    {
+      "seconds": 255.71,
+      "frame": "21-0255.71s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.7428
+        },
+        {
+          "text": "|",
+          "confidence": 0.6459
+        },
+        {
+          "text": "|",
+          "confidence": 0.9034
+        },
+        {
+          "text": "i\"",
+          "confidence": 0.5803
+        },
+        {
+          "text": "|",
+          "confidence": 0.7693
+        }
+      ]
+    },
+    {
+      "seconds": 267.89,
+      "frame": "22-0267.89s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.7336
+        },
+        {
+          "text": "|",
+          "confidence": 0.9025
+        },
+        {
+          "text": "|",
+          "confidence": 0.5779
+        },
+        {
+          "text": "J",
+          "confidence": 0.7707
+        },
+        {
+          "text": "il",
+          "confidence": 0.6996
+        },
+        {
+          "text": "| |",
+          "confidence": 0.8207
+        }
+      ]
+    },
+    {
+      "seconds": 280.06,
+      "frame": "23-0280.06s.jpg",
+      "lines": [
+        {
+          "text": "D",
+          "confidence": 0.8073
+        },
+        {
+          "text": "th ~",
+          "confidence": 0.6888
+        },
+        {
+          "text": "Indicators 99",
+          "confidence": 0.7019
+        },
+        {
+          "text": "Alert <q Replay",
+          "confidence": 0.7711
+        },
+        {
+          "text": "in / U.S.",
+          "confidence": 0.9085
+        },
+        {
+          "text": "049100 H49325 148245 C48935 -165 (-0.34%)",
+          "confidence": 0.8622
+        },
+        {
+          "text": "+",
+          "confidence": 0.774
+        },
+        {
+          "text": "e for Many Indicators v4 10 Close Regular Full 3 10 99 close Solid Dashed21 0000",
+          "confidence": 0.9282
+        },
+        {
+          "text": "il",
+          "confidence": 0.6982
+        },
+        {
+          "text": "T I",
+          "confidence": 0.6354
+        },
+        {
+          "text": "rl",
+          "confidence": 0.5585
+        },
+        {
+          "text": "I",
+          "confidence": 0.5904
+        },
+        {
+          "text": "wh.",
+          "confidence": 0.6203
+        },
+        {
+          "text": "|",
+          "confidence": 0.5915
+        },
+        {
+          "text": "ale",
+          "confidence": 0.8806
+        },
+        {
+          "text": "al",
+          "confidence": 0.5704
+        }
+      ]
+    },
+    {
+      "seconds": 292.24,
+      "frame": "24-0292.24s.jpg",
+      "lines": [
+        {
+          "text": "\\",
+          "confidence": 0.9295
+        },
+        {
+          "text": ".",
+          "confidence": 0.7002
+        },
+        {
+          "text": "LA",
+          "confidence": 0.7853
+        }
+      ]
+    },
+    {
+      "seconds": 304.42,
+      "frame": "25-0304.42s.jpg",
+      "lines": [
+        {
+          "text": "5m th",
+          "confidence": 0.8801
+        },
+        {
+          "text": "to",
+          "confidence": 0.569
+        },
+        {
+          "text": "indicators",
+          "confidence": 0.6178
+        },
+        {
+          "text": "88",
+          "confidence": 0.9148
+        },
+        {
+          "text": "@ Alert 44 Replay",
+          "confidence": 0.794
+        },
+        {
+          "text": "@ Bitcoin /\\U.S. Dollar- BITSTAMP © 032548 1135000 31671 +1107",
+          "confidence": 0.7523
+        },
+        {
+          "text": "USD",
+          "confidence": 0.9432
+        },
+        {
+          "text": "Divergence",
+          "confidence": 0.8664
+        },
+        {
+          "text": "55000",
+          "confidence": 0.9677
+        },
+        {
+          "text": "52500",
+          "confidence": 0.9694
+        },
+        {
+          "text": "|",
+          "confidence": 0.9429
+        },
+        {
+          "text": "|",
+          "confidence": 0.8731
+        },
+        {
+          "text": "50000",
+          "confidence": 0.9629
+        },
+        {
+          "text": "|",
+          "confidence": 0.8969
+        },
+        {
+          "text": "47028",
+          "confidence": 0.9665
+        },
+        {
+          "text": "45000",
+          "confidence": 0.9671
+        },
+        {
+          "text": "42500",
+          "confidence": 0.9633
+        },
+        {
+          "text": "(@",
+          "confidence": 0.6212
+        },
+        {
+          "text": "40000",
+          "confidence": 0.9659
+        },
+        {
+          "text": "Vy",
+          "confidence": 0.7108
+        },
+        {
+          "text": "4",
+          "confidence": 0.8259
+        },
+        {
+          "text": "Got it!",
+          "confidence": 0.9387
+        },
+        {
+          "text": "37500",
+          "confidence": 0.9692
+        },
+        {
+          "text": "et",
+          "confidence": 0.8791
+        },
+        {
+          "text": "35000",
+          "confidence": 0.9694
+        },
+        {
+          "text": "|",
+          "confidence": 0.7656
+        },
+        {
+          "text": "7",
+          "confidence": 0.5968
+        },
+        {
+          "text": "May",
+          "confidence": 0.9444
+        },
+        {
+          "text": "10",
+          "confidence": 0.9691
+        },
+        {
+          "text": "24",
+          "confidence": 0.9677
+        },
+        {
+          "text": "Jun",
+          "confidence": 0.9619
+        },
+        {
+          "text": "14",
+          "confidence": 0.967
+        },
+        {
+          "text": "Wed 23 Jun",
+          "confidence": 0.9357
+        },
+        {
+          "text": "Jul",
+          "confidence": 0.9511
+        },
+        {
+          "text": "12",
+          "confidence": 0.9659
+        },
+        {
+          "text": "20",
+          "confidence": 0.9691
+        },
+        {
+          "text": "Aug",
+          "confidence": 0.9642
+        },
+        {
+          "text": "1D 5D 1M 3M 6M YTD 1Y 5Y All",
+          "confidence": 0.8976
+        },
+        {
+          "text": "Stock Screener ~",
+          "confidence": 0.8335
+        },
+        {
+          "text": "Pine Editor",
+          "confidence": 0.9687
+        },
+        {
+          "text": "Strategy Tester",
+          "confidence": 0.9419
+        },
+        {
+          "text": "Trading Panel",
+          "confidence": 0.9211
+        }
+      ]
+    },
+    {
+      "seconds": 316.59,
+      "frame": "26-0316.59s.jpg",
+      "lines": [
+        {
+          "text": "10 Cl",
+          "confidence": 0.9298
+        },
+        {
+          "text": "ular Full 3 10 99 close Solid 210900",
+          "confidence": 0.9112
+        },
+        {
+          "text": "|",
+          "confidence": 0.8552
+        },
+        {
+          "text": "on",
+          "confidence": 0.6885
+        },
+        {
+          "text": "|",
+          "confidence": 0.8277
+        },
+        {
+          "text": "\"I",
+          "confidence": 0.6591
+        },
+        {
+          "text": "|",
+          "confidence": 0.704
+        },
+        {
+          "text": "|,",
+          "confidence": 0.6225
+        },
+        {
+          "text": "rt",
+          "confidence": 0.5851
+        },
+        {
+          "text": "TR,",
+          "confidence": 0.556
+        }
+      ]
+    },
+    {
+      "seconds": 328.77,
+      "frame": "27-0328.77s.jpg",
+      "lines": [
+        {
+          "text": "any Indicators v4",
+          "confidence": 0.9415
+        },
+        {
+          "text": "99 close Solid Dashed",
+          "confidence": 0.9394
+        },
+        {
+          "text": "|",
+          "confidence": 0.7954
+        },
+        {
+          "text": "|",
+          "confidence": 0.6828
+        },
+        {
+          "text": "|",
+          "confidence": 0.8936
+        },
+        {
+          "text": "1",
+          "confidence": 0.7645
+        },
+        {
+          "text": "|",
+          "confidence": 0.9008
+        }
+      ]
+    },
+    {
+      "seconds": 340.95,
+      "frame": "28-0340.95s.jpg",
+      "lines": [
+        {
+          "text": "WYCKOFF SPRING",
+          "confidence": 0.9613
+        }
+      ]
+    },
+    {
+      "seconds": 353.12,
+      "frame": "29-0353.12s.jpg",
+      "lines": [
+        {
+          "text": "a @",
+          "confidence": 0.7859
+        },
+        {
+          "text": "indicators",
+          "confidence": 0.7955
+        },
+        {
+          "text": "88",
+          "confidence": 0.9198
+        },
+        {
+          "text": "@ Alert 44 Replay",
+          "confidence": 0.7378
+        },
+        {
+          "text": "&",
+          "confidence": 0.5767
+        },
+        {
+          "text": "| U.S. Dollar BITSTAMP © 039243 L35577 C36887",
+          "confidence": 0.7283
+        },
+        {
+          "text": "USD",
+          "confidence": 0.9299
+        },
+        {
+          "text": "78328 | 7",
+          "confidence": 0.8742
+        },
+        {
+          "text": "52000",
+          "confidence": 0.9686
+        },
+        {
+          "text": "1",
+          "confidence": 0.5534
+        },
+        {
+          "text": "Divergence for Many Indicators v",
+          "confidence": 0.8903
+        },
+        {
+          "text": "a",
+          "confidence": 0.8401
+        },
+        {
+          "text": "50000",
+          "confidence": 0.9646
+        },
+        {
+          "text": "4",
+          "confidence": 0.713
+        },
+        {
+          "text": "te]",
+          "confidence": 0.61
+        },
+        {
+          "text": "47861 |",
+          "confidence": 0.9619
+        },
+        {
+          "text": "46000",
+          "confidence": 0.967
+        },
+        {
+          "text": "44000",
+          "confidence": 0.9667
+        },
+        {
+          "text": "42000",
+          "confidence": 0.9694
+        },
+        {
+          "text": "| |",
+          "confidence": 0.68
+        },
+        {
+          "text": "40000",
+          "confidence": 0.9675
+        },
+        {
+          "text": "|",
+          "confidence": 0.6151
+        },
+        {
+          "text": "4",
+          "confidence": 0.8392
+        },
+        {
+          "text": "38000",
+          "confidence": 0.9689
+        },
+        {
+          "text": "$",
+          "confidence": 0.6071
+        },
+        {
+          "text": "|",
+          "confidence": 0.7339
+        },
+        {
+          "text": "36000",
+          "confidence": 0.9696
+        },
+        {
+          "text": "34000",
+          "confidence": 0.9689
+        },
+        {
+          "text": "I",
+          "confidence": 0.5736
+        },
+        {
+          "text": "|",
+          "confidence": 0.678
+        },
+        {
+          "text": "7",
+          "confidence": 0.7363
+        },
+        {
+          "text": "May",
+          "confidence": 0.9567
+        },
+        {
+          "text": "10",
+          "confidence": 0.9673
+        },
+        {
+          "text": "17",
+          "confidence": 0.9651
+        },
+        {
+          "text": "24",
+          "confidence": 0.9683
+        },
+        {
+          "text": "Fri 04 Jun",
+          "confidence": 0.9442
+        },
+        {
+          "text": "14",
+          "confidence": 0.9622
+        },
+        {
+          "text": "21",
+          "confidence": 0.912
+        },
+        {
+          "text": "Jul",
+          "confidence": 0.9501
+        },
+        {
+          "text": "12",
+          "confidence": 0.9681
+        },
+        {
+          "text": "19",
+          "confidence": 0.9665
+        },
+        {
+          "text": "Aus",
+          "confidence": 0.7764
+        },
+        {
+          "text": "1D 5D 1M 3M 6M YTD 1Y 5Y All",
+          "confidence": 0.905
+        },
+        {
+          "text": "w",
+          "confidence": 0.7042
+        },
+        {
+          "text": "Stock Screener",
+          "confidence": 0.8895
+        },
+        {
+          "text": "Pine Editor",
+          "confidence": 0.9682
+        },
+        {
+          "text": "Strategy Tester",
+          "confidence": 0.9659
+        },
+        {
+          "text": "Trading Panel",
+          "confidence": 0.9309
+        }
+      ]
+    },
+    {
+      "seconds": 365.3,
+      "frame": "30-0365.30s.jpg",
+      "lines": [
+        {
+          "text": "@ fe",
+          "confidence": 0.7415
+        },
+        {
+          "text": "Indicators",
+          "confidence": 0.7566
+        },
+        {
+          "text": "88",
+          "confidence": 0.8475
+        },
+        {
+          "text": "@ Alert",
+          "confidence": 0.6254
+        },
+        {
+          "text": "Replay",
+          "confidence": 0.9106
+        },
+        {
+          "text": "U.S. © 035849 136440 L34718 C35507 (-0.93%)",
+          "confidence": 0.7241
+        },
+        {
+          "text": "USD",
+          "confidence": 0.9367
+        },
+        {
+          "text": "8 H",
+          "confidence": 0.6494
+        },
+        {
+          "text": "52000",
+          "confidence": 0.9679
+        },
+        {
+          "text": "(28339",
+          "confidence": 0.6922
+        },
+        {
+          "text": "Divergence for Many Indicators v",
+          "confidence": 0.8852
+        },
+        {
+          "text": "000",
+          "confidence": 0.5629
+        },
+        {
+          "text": "a",
+          "confidence": 0.8606
+        },
+        {
+          "text": "| J",
+          "confidence": 0.7795
+        },
+        {
+          "text": "50000",
+          "confidence": 0.962
+        },
+        {
+          "text": "te]",
+          "confidence": 0.6125
+        },
+        {
+          "text": "47861 |",
+          "confidence": 0.9617
+        },
+        {
+          "text": "46000",
+          "confidence": 0.9683
+        },
+        {
+          "text": "44000",
+          "confidence": 0.9665
+        },
+        {
+          "text": "4",
+          "confidence": 0.8021
+        },
+        {
+          "text": "42000",
+          "confidence": 0.969
+        },
+        {
+          "text": "40000",
+          "confidence": 0.9665
+        },
+        {
+          "text": "ry",
+          "confidence": 0.5716
+        },
+        {
+          "text": "38000",
+          "confidence": 0.9687
+        },
+        {
+          "text": "4",
+          "confidence": 0.7455
+        },
+        {
+          "text": "$",
+          "confidence": 0.5728
+        },
+        {
+          "text": "|",
+          "confidence": 0.7572
+        },
+        {
+          "text": "36000",
+          "confidence": 0.9694
+        },
+        {
+          "text": "~",
+          "confidence": 0.6509
+        },
+        {
+          "text": "|",
+          "confidence": 0.7008
+        },
+        {
+          "text": "34000",
+          "confidence": 0.9692
+        },
+        {
+          "text": "|",
+          "confidence": 0.8909
+        },
+        {
+          "text": "7",
+          "confidence": 0.8079
+        },
+        {
+          "text": "May",
+          "confidence": 0.9054
+        },
+        {
+          "text": "10",
+          "confidence": 0.9674
+        },
+        {
+          "text": "17",
+          "confidence": 0.9641
+        },
+        {
+          "text": "24",
+          "confidence": 0.968
+        },
+        {
+          "text": "Jun",
+          "confidence": 0.9588
+        },
+        {
+          "text": "14",
+          "confidence": 0.964
+        },
+        {
+          "text": "Sat 19 Jun '21",
+          "confidence": 0.8015
+        },
+        {
+          "text": "Jul",
+          "confidence": 0.9481
+        },
+        {
+          "text": "12",
+          "confidence": 0.9684
+        },
+        {
+          "text": "19",
+          "confidence": 0.9652
+        },
+        {
+          "text": "Aus",
+          "confidence": 0.7573
+        },
+        {
+          "text": "1D 5D 1M 3M 6M YTD 1Y 5Y All",
+          "confidence": 0.899
+        },
+        {
+          "text": "3",
+          "confidence": 0.6334
+        },
+        {
+          "text": "Stock Screener",
+          "confidence": 0.8973
+        },
+        {
+          "text": "Pine Editor",
+          "confidence": 0.9645
+        },
+        {
+          "text": "Strategy Tester",
+          "confidence": 0.9578
+        },
+        {
+          "text": "Trading Panel",
+          "confidence": 0.9325
+        }
+      ]
+    },
+    {
+      "seconds": 377.48,
+      "frame": "31-0377.48s.jpg",
+      "lines": [
+        {
+          "text": "Regular Full 3 10 99 close Solid Dashed 21",
+          "confidence": 0.8737
+        },
+        {
+          "text": "|",
+          "confidence": 0.9434
+        },
+        {
+          "text": "| [",
+          "confidence": 0.7641
+        },
+        {
+          "text": "|",
+          "confidence": 0.7303
+        },
+        {
+          "text": "|",
+          "confidence": 0.8382
+        },
+        {
+          "text": "TLE",
+          "confidence": 0.5703
+        },
+        {
+          "text": "|",
+          "confidence": 0.7921
+        },
+        {
+          "text": "al",
+          "confidence": 0.7639
+        },
+        {
+          "text": "|",
+          "confidence": 0.8241
+        },
+        {
+          "text": "|",
+          "confidence": 0.6921
+        },
+        {
+          "text": "|",
+          "confidence": 0.7804
+        },
+        {
+          "text": "|",
+          "confidence": 0.5959
+        },
+        {
+          "text": "stop",
+          "confidence": 0.8277
+        }
+      ]
+    },
+    {
+      "seconds": 389.65,
+      "frame": "32-0389.65s.jpg",
+      "lines": [
+        {
+          "text": "ndicators",
+          "confidence": 0.9235
+        },
+        {
+          "text": "Regular Full 3 10 99 close Solid Dashed21",
+          "confidence": 0.9275
+        },
+        {
+          "text": "=",
+          "confidence": 0.8827
+        },
+        {
+          "text": "|",
+          "confidence": 0.7309
+        },
+        {
+          "text": "|",
+          "confidence": 0.7559
+        },
+        {
+          "text": "|",
+          "confidence": 0.7394
+        },
+        {
+          "text": "ull",
+          "confidence": 0.7155
+        },
+        {
+          "text": "al",
+          "confidence": 0.9016
+        },
+        {
+          "text": "|",
+          "confidence": 0.7193
+        },
+        {
+          "text": "\"I",
+          "confidence": 0.6
+        },
+        {
+          "text": "\"I",
+          "confidence": 0.5759
+        },
+        {
+          "text": "|",
+          "confidence": 0.5737
+        },
+        {
+          "text": "a=",
+          "confidence": 0.5724
+        },
+        {
+          "text": "I",
+          "confidence": 0.6004
+        },
+        {
+          "text": "T!",
+          "confidence": 0.8058
+        },
+        {
+          "text": "al",
+          "confidence": 0.6629
+        },
+        {
+          "text": "il",
+          "confidence": 0.7155
+        }
+      ]
+    },
+    {
+      "seconds": 401.83,
+      "frame": "33-0401.83s.jpg",
+      "lines": [
+        {
+          "text": "5m th",
+          "confidence": 0.8879
+        },
+        {
+          "text": "indicators",
+          "confidence": 0.757
+        },
+        {
+          "text": "88",
+          "confidence": 0.9102
+        },
+        {
+          "text": "@ Alert 44 Replay",
+          "confidence": 0.7791
+        },
+        {
+          "text": "5",
+          "confidence": 0.791
+        },
+        {
+          "text": "U.S. Dollar BITSTAMP 030822 1131069",
+          "confidence": 0.7604
+        },
+        {
+          "text": "USD",
+          "confidence": 0.8669
+        },
+        {
+          "text": "| +",
+          "confidence": 0.7301
+        },
+        {
+          "text": "8 H",
+          "confidence": 0.6616
+        },
+        {
+          "text": "52000",
+          "confidence": 0.9679
+        },
+        {
+          "text": "®",
+          "confidence": 0.5527
+        },
+        {
+          "text": "©",
+          "confidence": 0.8795
+        },
+        {
+          "text": "50000",
+          "confidence": 0.9607
+        },
+        {
+          "text": "47861 |",
+          "confidence": 0.8172
+        },
+        {
+          "text": "46000",
+          "confidence": 0.9682
+        },
+        {
+          "text": "44000",
+          "confidence": 0.9691
+        },
+        {
+          "text": "|",
+          "confidence": 0.9542
+        },
+        {
+          "text": "42000",
+          "confidence": 0.9693
+        },
+        {
+          "text": "40000",
+          "confidence": 0.967
+        },
+        {
+          "text": "|",
+          "confidence": 0.8721
+        },
+        {
+          "text": "38000",
+          "confidence": 0.9685
+        },
+        {
+          "text": "4",
+          "confidence": 0.6147
+        },
+        {
+          "text": "36000",
+          "confidence": 0.9545
+        },
+        {
+          "text": "i\"",
+          "confidence": 0.7446
+        },
+        {
+          "text": "34000",
+          "confidence": 0.9612
+        },
+        {
+          "text": "|",
+          "confidence": 0.9347
+        },
+        {
+          "text": "|",
+          "confidence": 0.8312
+        },
+        {
+          "text": "|",
+          "confidence": 0.7833
+        },
+        {
+          "text": "7",
+          "confidence": 0.7663
+        },
+        {
+          "text": "May",
+          "confidence": 0.878
+        },
+        {
+          "text": "10",
+          "confidence": 0.9684
+        },
+        {
+          "text": "17",
+          "confidence": 0.9657
+        },
+        {
+          "text": "24",
+          "confidence": 0.9677
+        },
+        {
+          "text": "Jun",
+          "confidence": 0.964
+        },
+        {
+          "text": "14",
+          "confidence": 0.9656
+        },
+        {
+          "text": "21",
+          "confidence": 0.9065
+        },
+        {
+          "text": "Jul",
+          "confidence": 0.953
+        },
+        {
+          "text": "12",
+          "confidence": 0.967
+        },
+        {
+          "text": "Tue 20 Jul",
+          "confidence": 0.928
+        },
+        {
+          "text": "Aus",
+          "confidence": 0.7678
+        },
+        {
+          "text": "1D 5D 1M 3M 6M YTD 1Y 5Y All",
+          "confidence": 0.9232
+        },
+        {
+          "text": "Stock Screener",
+          "confidence": 0.8017
+        },
+        {
+          "text": "Pine Editor",
+          "confidence": 0.9662
+        },
+        {
+          "text": "Strategy Tester",
+          "confidence": 0.936
+        },
+        {
+          "text": "Trading Panel",
+          "confidence": 0.9408
+        }
+      ]
+    },
+    {
+      "seconds": 414.01,
+      "frame": "34-0414.01s.jpg",
+      "lines": [
+        {
+          "text": "The Indicator That Spots Trends INSTANTLY",
+          "confidence": 0.9673
+        },
+        {
+          "text": "CHEAT CODE",
+          "confidence": 0.9638
+        },
+        {
+          "text": "7:43",
+          "confidence": 0.9437
+        },
+        {
+          "text": "de",
+          "confidence": 0.6009
+        },
+        {
+          "text": "WS",
+          "confidence": 0.6155
+        },
+        {
+          "text": "/",
+          "confidence": 0.8164
+        }
+      ]
+    },
+    {
+      "seconds": 426.18,
+      "frame": "35-0426.18s.jpg",
+      "lines": [
+        {
+          "text": "CHEAT) CODE",
+          "confidence": 0.7962
+        },
+        {
+          "text": "Indicator That Spots Trends INSTANTLY",
+          "confidence": 0.9652
+        },
+        {
+          "text": "7:43",
+          "confidence": 0.953
+        },
+        {
+          "text": "/",
+          "confidence": 0.7639
+        }
+      ]
+    }
+  ]
+}

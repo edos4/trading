@@ -1,0 +1,397 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Stop: 3.46 (0.27%) 346, Amount: 750",
+          "confidence": 0.9636
+        },
+        {
+          "text": "{_)",
+          "confidence": 0.5915
+        },
+        {
+          "text": "Closed",
+          "confidence": 0.9616
+        },
+        {
+          "text": "39.48, Qty",
+          "confidence": 0.9489
+        },
+        {
+          "text": "72.254",
+          "confidence": 0.8749
+        },
+        {
+          "text": "Risk/Reward Ratio",
+          "confidence": 0.9412
+        },
+        {
+          "text": "11",
+          "confidence": 0.9562
+        },
+        {
+          "text": "41",
+          "confidence": 0.9676
+        },
+        {
+          "text": "Target",
+          "confidence": 0.8711
+        },
+        {
+          "text": "39.48 (3.09%) 3948, Amount",
+          "confidence": 0.9455
+        },
+        {
+          "text": "3852.6",
+          "confidence": 0.83
+        },
+        {
+          "text": "TRADING",
+          "confidence": 0.9567
+        },
+        {
+          "text": "TROLINE HERE",
+          "confidence": 0.8017
+        }
+      ]
+    },
+    {
+      "seconds": 3.85,
+      "frame": "01-0003.85s.jpg",
+      "lines": [
+        {
+          "text": "top: 3.46 (0.27%) 346, Amount: 750",
+          "confidence": 0.9628
+        },
+        {
+          "text": "| |",
+          "confidence": 0.9524
+        },
+        {
+          "text": "TRADING",
+          "confidence": 0.9594
+        },
+        {
+          "text": "er",
+          "confidence": 0.5984
+        },
+        {
+          "text": "TROLINE HERE",
+          "confidence": 0.7559
+        },
+        {
+          "text": "STRATEGY,",
+          "confidence": 0.9204
+        }
+      ]
+    },
+    {
+      "seconds": 7.7,
+      "frame": "02-0007.70s.jpg",
+      "lines": [
+        {
+          "text": "tors, Metrics & Strategies",
+          "confidence": 0.9491
+        },
+        {
+          "text": "mized Trend Tracker",
+          "confidence": 0.9586
+        },
+        {
+          "text": "orites",
+          "confidence": 0.5865
+        },
+        {
+          "text": "COMMUNITY SCRIPTS",
+          "confidence": 0.9602
+        },
+        {
+          "text": "W Optimized Trend",
+          "confidence": 0.8604
+        },
+        {
+          "text": "scripts",
+          "confidence": 0.9657
+        },
+        {
+          "text": "Optimized Trend Tracker Bands",
+          "confidence": 0.9639
+        },
+        {
+          "text": "hnicals",
+          "confidence": 0.9114
+        },
+        {
+          "text": "Optimized Trend Tracker STRATEG!",
+          "confidence": 0.9126
+        },
+        {
+          "text": "ancials",
+          "confidence": 0.9187
+        },
+        {
+          "text": "Optimized Trend Tracker Oscillator",
+          "confidence": 0.9627
+        },
+        {
+          "text": "Optimized Trend Tracker -",
+          "confidence": 0.9469
+        },
+        {
+          "text": "nmunity Scripts",
+          "confidence": 0.941
+        },
+        {
+          "text": "Twin Optimized Trend Tracker Stra",
+          "confidence": 0.965
+        },
+        {
+          "text": "Stochastic Optimized Trend Tracke",
+          "confidence": 0.9465
+        },
+        {
+          "text": "HIGH and LOW Optimized Trend Tr",
+          "confidence": 0.9586
+        },
+        {
+          "text": "Stochastic OTT",
+          "confidence": 0.9634
+        },
+        {
+          "text": "INDICATOR",
+          "confidence": 0.8964
+        },
+        {
+          "text": "Trading Panel",
+          "confidence": 0.966
+        }
+      ]
+    },
+    {
+      "seconds": 11.55,
+      "frame": "03-0011.55s.jpg",
+      "lines": [
+        {
+          "text": "OTT",
+          "confidence": 0.9487
+        },
+        {
+          "text": "Inputs",
+          "confidence": 0.9647
+        },
+        {
+          "text": "Style",
+          "confidence": 0.9654
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9693
+        },
+        {
+          "text": "Source",
+          "confidence": 0.958
+        },
+        {
+          "text": "close",
+          "confidence": 0.9697
+        },
+        {
+          "text": "Vv",
+          "confidence": 0.7159
+        },
+        {
+          "text": "OTT Period",
+          "confidence": 0.9657
+        },
+        {
+          "text": "OTT Percent",
+          "confidence": 0.9685
+        },
+        {
+          "text": "1.4",
+          "confidence": 0.9327
+        },
+        {
+          "text": "Show Support Line?",
+          "confidence": 0.9574
+        },
+        {
+          "text": "Show Support Line Crossing Signals?",
+          "confidence": 0.9558
+        },
+        {
+          "text": "Show Price/OTT Crossing Signals?",
+          "confidence": 0.942
+        },
+        {
+          "text": "Show OTT Color Changes?",
+          "confidence": 0.965
+        },
+        {
+          "text": "Show OTT Color Change Signals?",
+          "confidence": 0.958
+        },
+        {
+          "text": "Highlighter On/Off ?",
+          "confidence": 0.8878
+        },
+        {
+          "text": "TRADING",
+          "confidence": 0.6552
+        },
+        {
+          "text": "Average Type",
+          "confidence": 0.966
+        },
+        {
+          "text": "VAR",
+          "confidence": 0.9689
+        },
+        {
+          "text": "PERIOD",
+          "confidence": 0.9611
+        },
+        {
+          "text": "Defaults",
+          "confidence": 0.9319
+        }
+      ]
+    },
+    {
+      "seconds": 15.4,
+      "frame": "04-0015.40s.jpg",
+      "lines": [
+        {
+          "text": "OTT",
+          "confidence": 0.9475
+        },
+        {
+          "text": "Inputs",
+          "confidence": 0.9645
+        },
+        {
+          "text": "Style",
+          "confidence": 0.9635
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9691
+        },
+        {
+          "text": "—",
+          "confidence": 0.6355
+        },
+        {
+          "text": "Source",
+          "confidence": 0.9616
+        },
+        {
+          "text": "close",
+          "confidence": 0.9694
+        },
+        {
+          "text": "OTT Period",
+          "confidence": 0.966
+        },
+        {
+          "text": "OTT Percent",
+          "confidence": 0.9646
+        },
+        {
+          "text": "1.4",
+          "confidence": 0.9625
+        },
+        {
+          "text": "Show Support Line?",
+          "confidence": 0.9699
+        },
+        {
+          "text": "Show Support Line Crossing Signals?",
+          "confidence": 0.9576
+        },
+        {
+          "text": "Show Price/OTT Crossing Signals?",
+          "confidence": 0.9421
+        },
+        {
+          "text": "Show OTT Color Changes?",
+          "confidence": 0.9649
+        },
+        {
+          "text": "Show OTT Color Change Signals?",
+          "confidence": 0.9613
+        },
+        {
+          "text": "Highlighter On/Off ?",
+          "confidence": 0.8593
+        },
+        {
+          "text": "TRADING",
+          "confidence": 0.9593
+        },
+        {
+          "text": "Average Type",
+          "confidence": 0.9667
+        },
+        {
+          "text": "WWMA",
+          "confidence": 0.9218
+        },
+        {
+          "text": "INE",
+          "confidence": 0.9386
+        },
+        {
+          "text": "Defaults",
+          "confidence": 0.9351
+        }
+      ]
+    },
+    {
+      "seconds": 19.25,
+      "frame": "05-0019.25s.jpg",
+      "lines": [
+        {
+          "text": "TRADING",
+          "confidence": 0.9603
+        },
+        {
+          "text": "TROLINE HERE",
+          "confidence": 0.8316
+        }
+      ]
+    },
+    {
+      "seconds": 23.1,
+      "frame": "06-0023.10s.jpg",
+      "lines": [
+        {
+          "text": "TRADING",
+          "confidence": 0.9618
+        },
+        {
+          "text": "TROLINE HERE",
+          "confidence": 0.8296
+        }
+      ]
+    },
+    {
+      "seconds": 26.95,
+      "frame": "07-0026.95s.jpg",
+      "lines": [
+        {
+          "text": "TRADING",
+          "confidence": 0.9599
+        },
+        {
+          "text": "TROLINE HERE",
+          "confidence": 0.8081
+        }
+      ]
+    }
+  ]
+}

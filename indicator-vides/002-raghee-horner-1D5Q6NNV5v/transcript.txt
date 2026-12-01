@@ -1,0 +1,23 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0004.64] Anchored volume-weighted average price is so easy and simple.
+[0004.64–0007.48] I can explain it to you while making my morning coffee.
+[0007.48–0009.20] First, start with positioning,
+[0009.20–0012.60] not prediction to see where the bulk of traders are sitting.
+[0012.60–0015.56] Then anchor the volume-weighted average price or the VWAP
+[0015.56–0019.52] to meaningful events like earnings, major news, FOMC,
+[0019.52–0021.12] and capitulation lows.
+[0021.12–0022.16] Check the volume.
+[0022.16–0023.08] You want higher volume.
+[0023.08–0025.92] Next, read psychology from price events
+[0025.92–0028.08] versus the anchored volume-weighted average price
+[0028.08–0031.48] to identify who is profitable and who is underwater.
+[0031.48–0034.06] After, use anchored volume weighted average price
+[0034.06–0036.36] as a filter, not necessarily a trigger
+[0036.36–0038.48] to decide which side to trade.
+[0038.48–0041.80] Finally, refine volume candles and re-anchor
+[0041.80–0045.36] after capitulation days that redefine positioning.
+[0045.36–0048.24] This lets you filter bad, low probability trades
+[0048.24–0049.32] with a real edge.
+[0049.32–0051.08] Are you a trader who wants consistent,
+[0051.08–0053.68] profitable account growth while managing risk?
+[0053.68–0055.48] Follow for more trading education.

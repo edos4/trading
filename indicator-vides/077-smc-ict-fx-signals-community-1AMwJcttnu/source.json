@@ -1,0 +1,24 @@
+{
+  "index": 77,
+  "creator": "SMC ICT FX Signals Community",
+  "url": "https://www.facebook.com/share/r/1AMwJcttnu/",
+  "group": "8:43 AM (14)",
+  "directory": "077-smc-ict-fx-signals-community-1AMwJcttnu",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:01:38.564748+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 362926,
+    "sha256": "1f20c061eeede4bcbbc3e9e41d6dc6cd3e44bcf0eca330e82808e9bff01a0a46",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:01:43.244274+00:00"
+  },
+  "title": "15K views · 188 reactions | 📚 MARKET MANIPULATION — EDUCATIONAL BREAKDOWN Understanding how price can move through Accumulation → Manipulation → Distribution. This concept highlights liquidity, market structure shift (MSS), FVG, Order Blocks, and the relationship between Buyside & Sellside Liquidity. Use this as an educational reference to improve your chart-reading and market-structure knowledge. Always do your own analysis and manage risk responsibly. #ForexEducation #PriceAction #MarketStructure #TradingEducation #TechnicalAnalysis | SMC ICT FX Signals Community",
+  "video_id": "1439509174700412",
+  "duration": 15.0,
+  "resolved_url": "https://m.facebook.com/watch/?v=1439509174700412&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.254578+00:00",
+  "review_method": "manual inspection of all sampled frames and the explanatory page caption; no useful speech was detected"
+}

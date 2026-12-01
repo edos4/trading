@@ -1,0 +1,7 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.08–0007.36] I tested this strategy with over 100 trades and found out it gives 237% profit.
+[0007.36–0011.64] Go to Trading View and search for the Gaussian channel indicator.
+[0011.64–0014.48] Also make sure your chart is at 30 minutes.
+[0014.48–0017.44] The strategy is super easy to use.
+[0017.44–0022.76] When the price makes a quick spike right above the middle green line it is time to buy.
+[0022.76–0025.52] When it spikes below the red line, it is time to short.

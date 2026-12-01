@@ -1,0 +1,241 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "\\ —",
+          "confidence": 0.6405
+        },
+        {
+          "text": "2",
+          "confidence": 0.554
+        },
+        {
+          "text": "Sellstops",
+          "confidence": 0.9016
+        },
+        {
+          "text": "DREAM PROFIT TRADER",
+          "confidence": 0.9641
+        }
+      ]
+    },
+    {
+      "seconds": 0.7,
+      "frame": "01-0000.70s.jpg",
+      "lines": [
+        {
+          "text": "\\ —",
+          "confidence": 0.6405
+        },
+        {
+          "text": "2",
+          "confidence": 0.554
+        },
+        {
+          "text": "Sellstops",
+          "confidence": 0.9016
+        },
+        {
+          "text": "DREAM PROFIT TRADER",
+          "confidence": 0.9641
+        }
+      ]
+    },
+    {
+      "seconds": 1.4,
+      "frame": "02-0001.40s.jpg",
+      "lines": [
+        {
+          "text": "i!",
+          "confidence": 0.6527
+        },
+        {
+          "text": "|",
+          "confidence": 0.9403
+        },
+        {
+          "text": "Sellstops",
+          "confidence": 0.8893
+        },
+        {
+          "text": "DREAM PROFIT TRADER",
+          "confidence": 0.6838
+        }
+      ]
+    },
+    {
+      "seconds": 2.09,
+      "frame": "03-0002.09s.jpg",
+      "lines": [
+        {
+          "text": "New High",
+          "confidence": 0.968
+        },
+        {
+          "text": "i!",
+          "confidence": 0.6527
+        },
+        {
+          "text": "ie",
+          "confidence": 0.58
+        },
+        {
+          "text": "|",
+          "confidence": 0.6442
+        },
+        {
+          "text": "|",
+          "confidence": 0.5864
+        },
+        {
+          "text": "ellstops",
+          "confidence": 0.7553
+        },
+        {
+          "text": "DREAM PROFIT TRADER",
+          "confidence": 0.6853
+        }
+      ]
+    },
+    {
+      "seconds": 2.79,
+      "frame": "04-0002.79s.jpg",
+      "lines": [
+        {
+          "text": "New High",
+          "confidence": 0.968
+        },
+        {
+          "text": "i!",
+          "confidence": 0.6527
+        },
+        {
+          "text": "ie",
+          "confidence": 0.58
+        },
+        {
+          "text": "|",
+          "confidence": 0.6442
+        },
+        {
+          "text": "|",
+          "confidence": 0.5864
+        },
+        {
+          "text": "ellstops",
+          "confidence": 0.7553
+        },
+        {
+          "text": "DREAM PROFIT TRADER",
+          "confidence": 0.6853
+        }
+      ]
+    },
+    {
+      "seconds": 3.49,
+      "frame": "05-0003.49s.jpg",
+      "lines": [
+        {
+          "text": "New High",
+          "confidence": 0.968
+        },
+        {
+          "text": "i!",
+          "confidence": 0.6527
+        },
+        {
+          "text": "ie",
+          "confidence": 0.58
+        },
+        {
+          "text": "|",
+          "confidence": 0.6442
+        },
+        {
+          "text": "|",
+          "confidence": 0.5864
+        },
+        {
+          "text": "ellstops",
+          "confidence": 0.7553
+        },
+        {
+          "text": "DREAM PROFIT TRADER",
+          "confidence": 0.6853
+        }
+      ]
+    },
+    {
+      "seconds": 4.19,
+      "frame": "06-0004.19s.jpg",
+      "lines": [
+        {
+          "text": "New High",
+          "confidence": 0.968
+        },
+        {
+          "text": "i!",
+          "confidence": 0.6527
+        },
+        {
+          "text": "ie",
+          "confidence": 0.58
+        },
+        {
+          "text": "|",
+          "confidence": 0.6442
+        },
+        {
+          "text": "|",
+          "confidence": 0.5864
+        },
+        {
+          "text": "ellstops",
+          "confidence": 0.7553
+        },
+        {
+          "text": "DREAM PROFIT TRADER",
+          "confidence": 0.6853
+        }
+      ]
+    },
+    {
+      "seconds": 4.88,
+      "frame": "07-0004.88s.jpg",
+      "lines": [
+        {
+          "text": "New High",
+          "confidence": 0.968
+        },
+        {
+          "text": "i!",
+          "confidence": 0.6527
+        },
+        {
+          "text": "ie",
+          "confidence": 0.58
+        },
+        {
+          "text": "|",
+          "confidence": 0.6442
+        },
+        {
+          "text": "|",
+          "confidence": 0.5864
+        },
+        {
+          "text": "ellstops",
+          "confidence": 0.7553
+        },
+        {
+          "text": "DREAM PROFIT TRADER",
+          "confidence": 0.6853
+        }
+      ]
+    }
+  ]
+}

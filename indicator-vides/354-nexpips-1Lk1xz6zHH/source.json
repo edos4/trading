@@ -1,0 +1,24 @@
+{
+  "index": 354,
+  "creator": "NexPips",
+  "url": "https://www.facebook.com/share/r/1Lk1xz6zHH/",
+  "group": "9:13 AM (14)",
+  "directory": "354-nexpips-1Lk1xz6zHH",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:17:24.997889+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 534523,
+    "sha256": "6759ebcfebdffa7cc889bffe5500924a3068832c979cad3be4911862a4837819",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:17:34.294477+00:00"
+  },
+  "title": "59K views · 589 reactions | #forextrading #forexsignals #forexlifestyle #Forex | NexPips",
+  "video_id": "1375215484682452",
+  "duration": 15.0,
+  "resolved_url": "https://m.facebook.com/watch/?v=1375215484682452&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.331779+00:00",
+  "review_method": "manual review of the complete saved transcript and caption, original sampled frames and legible chart labels; silent diagrams are read visually rather than inferred from music"
+}

@@ -1,0 +1,221 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Master These 3 Things to Become",
+          "confidence": 0.9639
+        },
+        {
+          "text": "a Bebber Trader",
+          "confidence": 0.9177
+        },
+        {
+          "text": "\\",
+          "confidence": 0.8369
+        }
+      ]
+    },
+    {
+      "seconds": 5.94,
+      "frame": "01-0005.94s.jpg",
+      "lines": [
+        {
+          "text": "Master These 3 Things to Become",
+          "confidence": 0.9641
+        },
+        {
+          "text": "a Bebber Trader",
+          "confidence": 0.9162
+        },
+        {
+          "text": "—",
+          "confidence": 0.6775
+        },
+        {
+          "text": "—",
+          "confidence": 0.7616
+        },
+        {
+          "text": "ji",
+          "confidence": 0.6498
+        },
+        {
+          "text": "if",
+          "confidence": 0.5956
+        },
+        {
+          "text": "=",
+          "confidence": 0.5665
+        },
+        {
+          "text": "W you",
+          "confidence": 0.8181
+        }
+      ]
+    },
+    {
+      "seconds": 11.87,
+      "frame": "02-0011.87s.jpg",
+      "lines": [
+        {
+          "text": "Master These 3 Things to Become",
+          "confidence": 0.9624
+        },
+        {
+          "text": "a Bebber Trader",
+          "confidence": 0.9138
+        },
+        {
+          "text": "Balance",
+          "confidence": 0.9645
+        },
+        {
+          "text": "EURUSD",
+          "confidence": 0.9222
+        },
+        {
+          "text": "Stop Los:",
+          "confidence": 0.9652
+        },
+        {
+          "text": "Management,",
+          "confidence": 0.9253
+        },
+        {
+          "text": "|",
+          "confidence": 0.5905
+        },
+        {
+          "text": "| | ill",
+          "confidence": 0.6139
+        }
+      ]
+    },
+    {
+      "seconds": 17.81,
+      "frame": "03-0017.81s.jpg",
+      "lines": [
+        {
+          "text": "Master These 3 Things to Become",
+          "confidence": 0.9626
+        },
+        {
+          "text": "a Bebter Trader",
+          "confidence": 0.9378
+        },
+        {
+          "text": "ne",
+          "confidence": 0.6391
+        },
+        {
+          "text": "=",
+          "confidence": 0.5889
+        },
+        {
+          "text": "~",
+          "confidence": 0.559
+        },
+        {
+          "text": "y,",
+          "confidence": 0.6862
+        }
+      ]
+    },
+    {
+      "seconds": 23.74,
+      "frame": "04-0023.74s.jpg",
+      "lines": [
+        {
+          "text": "Master These 3 Things to Become",
+          "confidence": 0.9625
+        },
+        {
+          "text": "a Bebber Trader",
+          "confidence": 0.9266
+        },
+        {
+          "text": "And",
+          "confidence": 0.965
+        }
+      ]
+    },
+    {
+      "seconds": 29.68,
+      "frame": "05-0029.68s.jpg",
+      "lines": [
+        {
+          "text": "Master These 3 Things to Become",
+          "confidence": 0.9576
+        },
+        {
+          "text": "a Bebber Trader",
+          "confidence": 0.9203
+        },
+        {
+          "text": "fewer st*",
+          "confidence": 0.9241
+        }
+      ]
+    },
+    {
+      "seconds": 35.61,
+      "frame": "06-0035.61s.jpg",
+      "lines": [
+        {
+          "text": "Master These 3 Things to Become",
+          "confidence": 0.9614
+        },
+        {
+          "text": "a Bebber Trader",
+          "confidence": 0.9201
+        },
+        {
+          "text": "|",
+          "confidence": 0.9284
+        },
+        {
+          "text": "if",
+          "confidence": 0.5546
+        },
+        {
+          "text": "ih.",
+          "confidence": 0.7339
+        },
+        {
+          "text": "my",
+          "confidence": 0.9606
+        },
+        {
+          "text": "f",
+          "confidence": 0.565
+        }
+      ]
+    },
+    {
+      "seconds": 41.55,
+      "frame": "07-0041.55s.jpg",
+      "lines": [
+        {
+          "text": "Master These 3 Things to Become",
+          "confidence": 0.9625
+        },
+        {
+          "text": "a Bebber Trader",
+          "confidence": 0.9236
+        },
+        {
+          "text": "right now",
+          "confidence": 0.9612
+        },
+        {
+          "text": "if",
+          "confidence": 0.622
+        }
+      ]
+    }
+  ]
+}

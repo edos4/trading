@@ -1,0 +1,73 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:32:54.844689+00:00",
+  "language": "en",
+  "language_probability": 0.9993337988853455,
+  "duration": 28.373375,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.68,
+      "text": "If you do these 5 kettlebell exercises, here's what will happen.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 2.68,
+      "end": 6.92,
+      "text": "If you do 50 rotational kettlebell swings every day, your waist will become tighter and your",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 6.92,
+      "end": 8.12,
+      "text": "core more defined.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 8.12,
+      "end": 12.96,
+      "text": "If you do 50 kettlebell halos every day, your shoulders will become rounder and more athletic.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 12.96,
+      "end": 17.34,
+      "text": "If you do 50 kettlebell around the world every day, your arms, shoulders and core will be",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 17.34,
+      "end": 18.48,
+      "text": "more sculpted.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 18.48,
+      "end": 22.16,
+      "text": "If you do 50 kettlebell swings every day, your glutes, hamstrings and core will",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 22.16,
+      "end": 23.32,
+      "text": "be stronger than ever.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 23.32,
+      "end": 28.32,
+      "text": "If you do 50 horizontal presses every day, your chest will become fuller and more defined.",
+      "avg_logprob": -0.158,
+      "no_speech_prob": 0.01
+    }
+  ]
+}

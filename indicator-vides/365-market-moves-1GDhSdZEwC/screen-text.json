@@ -1,0 +1,365 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "| haven't lost a",
+          "confidence": 0.8953
+        },
+        {
+          "text": "10 steps",
+          "confidence": 0.9331
+        },
+        {
+          "text": "(js",
+          "confidence": 0.583
+        },
+        {
+          "text": "»",
+          "confidence": 0.6504
+        },
+        {
+          "text": "3",
+          "confidence": 0.5865
+        },
+        {
+          "text": "WAH",
+          "confidence": 0.6399
+        },
+        {
+          "text": "Z,",
+          "confidence": 0.6409
+        },
+        {
+          "text": "—",
+          "confidence": 0.738
+        },
+        {
+          "text": "au",
+          "confidence": 0.7483
+        },
+        {
+          "text": "EG",
+          "confidence": 0.6232
+        },
+        {
+          "text": "j",
+          "confidence": 0.7444
+        },
+        {
+          "text": "« &y,",
+          "confidence": 0.5636
+        }
+      ]
+    },
+    {
+      "seconds": 0.86,
+      "frame": "01-0000.86s.jpg",
+      "lines": [
+        {
+          "text": "| havent lost a",
+          "confidence": 0.7774
+        },
+        {
+          "text": "10 steps that |",
+          "confidence": 0.7777
+        },
+        {
+          "text": "few",
+          "confidence": 0.5653
+        },
+        {
+          "text": "“Ly",
+          "confidence": 0.7356
+        },
+        {
+          "text": "\\",
+          "confidence": 0.9299
+        },
+        {
+          "text": "(a",
+          "confidence": 0.5651
+        },
+        {
+          "text": "S",
+          "confidence": 0.8519
+        },
+        {
+          "text": "=",
+          "confidence": 0.8977
+        },
+        {
+          "text": "—",
+          "confidence": 0.7413
+        },
+        {
+          "text": "Ke",
+          "confidence": 0.6102
+        }
+      ]
+    },
+    {
+      "seconds": 1.72,
+      "frame": "02-0001.72s.jpg",
+      "lines": [
+        {
+          "text": "| haven't lost a",
+          "confidence": 0.9104
+        },
+        {
+          "text": "10 steps religiously,",
+          "confidence": 0.907
+        },
+        {
+          "text": ">",
+          "confidence": 0.9075
+        },
+        {
+          "text": "SS",
+          "confidence": 0.6652
+        },
+        {
+          "text": "=",
+          "confidence": 0.9388
+        },
+        {
+          "text": "SS",
+          "confidence": 0.6223
+        },
+        {
+          "text": "ig",
+          "confidence": 0.6084
+        },
+        {
+          "text": "Nf",
+          "confidence": 0.7138
+        },
+        {
+          "text": "\\",
+          "confidence": 0.659
+        },
+        {
+          "text": "~S",
+          "confidence": 0.693
+        }
+      ]
+    },
+    {
+      "seconds": 2.58,
+      "frame": "03-0002.58s.jpg",
+      "lines": [
+        {
+          "text": "=",
+          "confidence": 0.7319
+        },
+        {
+          "text": "| haven't lost a",
+          "confidence": 0.8775
+        },
+        {
+          "text": "followed",
+          "confidence": 0.6054
+        },
+        {
+          "text": "10 steps",
+          "confidence": 0.966
+        },
+        {
+          "text": "—",
+          "confidence": 0.7503
+        },
+        {
+          "text": "AN \\",
+          "confidence": 0.815
+        },
+        {
+          "text": "7",
+          "confidence": 0.5901
+        },
+        {
+          "text": "A",
+          "confidence": 0.6038
+        },
+        {
+          "text": "N",
+          "confidence": 0.7135
+        },
+        {
+          "text": "\\",
+          "confidence": 0.8442
+        }
+      ]
+    },
+    {
+      "seconds": 3.44,
+      "frame": "04-0003.44s.jpg",
+      "lines": [
+        {
+          "text": "| haven't",
+          "confidence": 0.7943
+        },
+        {
+          "text": "10 steps",
+          "confidence": 0.9145
+        },
+        {
+          "text": "\\",
+          "confidence": 0.7515
+        },
+        {
+          "text": "—",
+          "confidence": 0.6422
+        },
+        {
+          "text": "win",
+          "confidence": 0.6203
+        },
+        {
+          "text": "by",
+          "confidence": 0.8958
+        },
+        {
+          "text": "ies",
+          "confidence": 0.5811
+        },
+        {
+          "text": "Z",
+          "confidence": 0.8016
+        },
+        {
+          "text": "Z",
+          "confidence": 0.9228
+        },
+        {
+          "text": "Z",
+          "confidence": 0.9057
+        },
+        {
+          "text": "Sh.",
+          "confidence": 0.7772
+        },
+        {
+          "text": "«",
+          "confidence": 0.9329
+        },
+        {
+          "text": "SS",
+          "confidence": 0.7483
+        }
+      ]
+    },
+    {
+      "seconds": 4.3,
+      "frame": "05-0004.30s.jpg",
+      "lines": [
+        {
+          "text": "| haven't tra",
+          "confidence": 0.8578
+        },
+        {
+          "text": "10 steps that |",
+          "confidence": 0.8071
+        },
+        {
+          "text": "a",
+          "confidence": 0.6581
+        },
+        {
+          "text": "A",
+          "confidence": 0.881
+        },
+        {
+          "text": "ZZ",
+          "confidence": 0.8623
+        },
+        {
+          "text": "&",
+          "confidence": 0.6773
+        },
+        {
+          "text": "\\",
+          "confidence": 0.9241
+        }
+      ]
+    },
+    {
+      "seconds": 5.16,
+      "frame": "06-0005.16s.jpg",
+      "lines": [
+        {
+          "text": "lost a",
+          "confidence": 0.9449
+        },
+        {
+          "text": "10 steps",
+          "confidence": 0.9682
+        },
+        {
+          "text": "—",
+          "confidence": 0.6344
+        },
+        {
+          "text": "(7",
+          "confidence": 0.6696
+        },
+        {
+          "text": "SS",
+          "confidence": 0.6519
+        }
+      ]
+    },
+    {
+      "seconds": 6.02,
+      "frame": "07-0006.02s.jpg",
+      "lines": [
+        {
+          "text": "| haven't lost a",
+          "confidence": 0.8155
+        },
+        {
+          "text": "10 steps religiously,",
+          "confidence": 0.9088
+        },
+        {
+          "text": "1",
+          "confidence": 0.5631
+        },
+        {
+          "text": "4S",
+          "confidence": 0.6148
+        },
+        {
+          "text": "2",
+          "confidence": 0.8151
+        },
+        {
+          "text": "4",
+          "confidence": 0.7435
+        },
+        {
+          "text": "S",
+          "confidence": 0.8346
+        },
+        {
+          "text": "S",
+          "confidence": 0.8603
+        },
+        {
+          "text": "iq",
+          "confidence": 0.6276
+        },
+        {
+          "text": "7",
+          "confidence": 0.6912
+        },
+        {
+          "text": "a",
+          "confidence": 0.6579
+        }
+      ]
+    }
+  ]
+}

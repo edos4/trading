@@ -1,0 +1,137 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "iy",
+          "confidence": 0.7216
+        },
+        {
+          "text": "i,",
+          "confidence": 0.6521
+        }
+      ]
+    },
+    {
+      "seconds": 5.74,
+      "frame": "01-0005.74s.jpg",
+      "lines": [
+        {
+          "text": "frend",
+          "confidence": 0.6863
+        }
+      ]
+    },
+    {
+      "seconds": 11.48,
+      "frame": "02-0011.48s.jpg",
+      "lines": [
+        {
+          "text": "i! l,",
+          "confidence": 0.6185
+        },
+        {
+          "text": "\"",
+          "confidence": 0.6794
+        }
+      ]
+    },
+    {
+      "seconds": 17.22,
+      "frame": "03-0017.22s.jpg",
+      "lines": [
+        {
+          "text": "timely alerts",
+          "confidence": 0.9546
+        },
+        {
+          "text": "i |",
+          "confidence": 0.7528
+        },
+        {
+          "text": "a",
+          "confidence": 0.8451
+        }
+      ]
+    },
+    {
+      "seconds": 22.96,
+      "frame": "04-0022.96s.jpg",
+      "lines": [
+        {
+          "text": "7 bars",
+          "confidence": 0.9646
+        },
+        {
+          "text": "ealier",
+          "confidence": 0.9103
+        },
+        {
+          "text": "Lt",
+          "confidence": 0.8616
+        }
+      ]
+    },
+    {
+      "seconds": 28.7,
+      "frame": "05-0028.70s.jpg",
+      "lines": [
+        {
+          "text": "gt",
+          "confidence": 0.5815
+        }
+      ]
+    },
+    {
+      "seconds": 34.44,
+      "frame": "06-0034.44s.jpg",
+      "lines": [
+        {
+          "text": "Focus",
+          "confidence": 0.9391
+        },
+        {
+          "text": "1. New trend alerts with",
+          "confidence": 0.9629
+        },
+        {
+          "text": "better timing",
+          "confidence": 0.9588
+        },
+        {
+          "text": "2. Powerful trend direction filter",
+          "confidence": 0.9615
+        }
+      ]
+    },
+    {
+      "seconds": 40.18,
+      "frame": "07-0040.18s.jpg",
+      "lines": [
+        {
+          "text": "INDICATOR",
+          "confidence": 0.9633
+        },
+        {
+          "text": "VAULT",
+          "confidence": 0.9622
+        },
+        {
+          "text": "Serious tools for serious traders",
+          "confidence": 0.9599
+        },
+        {
+          "text": "CLICK THE LINK IN BIO",
+          "confidence": 0.9501
+        },
+        {
+          "text": "FOR MORE",
+          "confidence": 0.9554
+        }
+      ]
+    }
+  ]
+}

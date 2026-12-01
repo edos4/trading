@@ -1,0 +1,414 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 5.57,
+      "frame": "01-0005.57s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 11.15,
+      "frame": "02-0011.15s.jpg",
+      "lines": [
+        {
+          "text": "a",
+          "confidence": 0.8836
+        },
+        {
+          "text": "x",
+          "confidence": 0.8549
+        },
+        {
+          "text": "Indicators, metrics, and strategies",
+          "confidence": 0.9632
+        },
+        {
+          "text": "r",
+          "confidence": 0.6484
+        },
+        {
+          "text": "vwar|",
+          "confidence": 0.5579
+        },
+        {
+          "text": "My scripts",
+          "confidence": 0.9664
+        },
+        {
+          "text": "‘olume-eighted average price",
+          "confidence": 0.8556
+        },
+        {
+          "text": "vAP auto-anchored",
+          "confidence": 0.8154
+        },
+        {
+          "text": "Purchased",
+          "confidence": 0.9627
+        },
+        {
+          "text": "‘AP Stdev Bands v2 Mod",
+          "confidence": 0.8948
+        },
+        {
+          "text": "TheYangGuizi",
+          "confidence": 0.8853
+        },
+        {
+          "text": "14K",
+          "confidence": 0.9593
+        },
+        {
+          "text": "Technicals",
+          "confidence": 0.9443
+        },
+        {
+          "text": "‘AP Stdev Bands v2 Mod UPDATE",
+          "confidence": 0.8967
+        },
+        {
+          "text": "TheYangGuizi",
+          "confidence": 0.8965
+        },
+        {
+          "text": "6.7K",
+          "confidence": 0.9519
+        },
+        {
+          "text": "Fundamentals",
+          "confidence": 0.957
+        },
+        {
+          "text": "Volume Profile [BigBeluga]",
+          "confidence": 0.9162
+        },
+        {
+          "text": "BigBeluga",
+          "confidence": 0.9123
+        },
+        {
+          "text": "6.6K",
+          "confidence": 0.9563
+        },
+        {
+          "text": "AP Periodic Close [LuxAlgo]",
+          "confidence": 0.8876
+        },
+        {
+          "text": "LuxAlgo",
+          "confidence": 0.8751
+        },
+        {
+          "text": "6.5K",
+          "confidence": 0.9626
+        },
+        {
+          "text": "Editors' picks",
+          "confidence": 0.9163
+        },
+        {
+          "text": "/MVWAP/EMA CROSSOVER",
+          "confidence": 0.7906
+        },
+        {
+          "text": "derricklaflame",
+          "confidence": 0.8977
+        },
+        {
+          "text": "5.9K",
+          "confidence": 0.9669
+        },
+        {
+          "text": "AP MTF (Multi Timeframe)",
+          "confidence": 0.8241
+        },
+        {
+          "text": "TheYangGuizi",
+          "confidence": 0.7531
+        },
+        {
+          "text": "5.8K",
+          "confidence": 0.9593
+        },
+        {
+          "text": "Top",
+          "confidence": 0.9679
+        },
+        {
+          "text": "AP",
+          "confidence": 0.6151
+        },
+        {
+          "text": "Supply & Demand Zones PRO",
+          "confidence": 0.951
+        },
+        {
+          "text": "Finntech1",
+          "confidence": 0.645
+        },
+        {
+          "text": "5.3K",
+          "confidence": 0.9599
+        },
+        {
+          "text": "Trending",
+          "confidence": 0.9676
+        },
+        {
+          "text": "AP",
+          "confidence": 0.6843
+        },
+        {
+          "text": "UnknownUnic",
+          "confidence": 0.794
+        },
+        {
+          "text": "5K",
+          "confidence": 0.9448
+        },
+        {
+          "text": "+ Fibo Dev Extensions Strategy",
+          "confidence": 0.9136
+        },
+        {
+          "text": "¥",
+          "confidence": 0.7106
+        },
+        {
+          "text": "Marketplace",
+          "confidence": 0.9567
+        },
+        {
+          "text": "AP",
+          "confidence": 0.804
+        },
+        {
+          "text": "Bands - Event Based [LuxAlgo]",
+          "confidence": 0.9274
+        },
+        {
+          "text": "LuxAlge",
+          "confidence": 0.8514
+        },
+        {
+          "text": "4.6K",
+          "confidence": 0.9563
+        },
+        {
+          "text": "AP",
+          "confidence": 0.8568
+        },
+        {
+          "text": "4.5K",
+          "confidence": 0.9313
+        },
+        {
+          "text": "Trendfollow Strategy [wbburgin]",
+          "confidence": 0.9006
+        },
+        {
+          "text": "¥",
+          "confidence": 0.8685
+        },
+        {
+          "text": "wbburgir",
+          "confidence": 0.8243
+        },
+        {
+          "text": "AP",
+          "confidence": 0.9187
+        },
+        {
+          "text": "Divergence | Flux Charts",
+          "confidence": 0.958
+        },
+        {
+          "text": "fluxchart",
+          "confidence": 0.9293
+        },
+        {
+          "text": "4K",
+          "confidence": 0.8721
+        },
+        {
+          "text": "Price Channel &",
+          "confidence": 0.8316
+        },
+        {
+          "text": "SamRecic",
+          "confidence": 0.8997
+        },
+        {
+          "text": "3.8K",
+          "confidence": 0.9565
+        }
+      ]
+    },
+    {
+      "seconds": 16.72,
+      "frame": "03-0016.72s.jpg",
+      "lines": [
+        {
+          "text": "5 Minute Chart",
+          "confidence": 0.9605
+        },
+        {
+          "text": "i",
+          "confidence": 0.5783
+        }
+      ]
+    },
+    {
+      "seconds": 22.29,
+      "frame": "04-0022.29s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 27.86,
+      "frame": "05-0027.86s.jpg",
+      "lines": [
+        {
+          "text": "NE",
+          "confidence": 0.9659
+        },
+        {
+          "text": "ra",
+          "confidence": 0.8651
+        },
+        {
+          "text": "|",
+          "confidence": 0.9492
+        },
+        {
+          "text": "|",
+          "confidence": 0.9094
+        }
+      ]
+    },
+    {
+      "seconds": 33.44,
+      "frame": "06-0033.44s.jpg",
+      "lines": [
+        {
+          "text": ".",
+          "confidence": 0.6208
+        },
+        {
+          "text": "it]",
+          "confidence": 0.6489
+        },
+        {
+          "text": "|",
+          "confidence": 0.9274
+        },
+        {
+          "text": "|",
+          "confidence": 0.9632
+        }
+      ]
+    },
+    {
+      "seconds": 39.01,
+      "frame": "07-0039.01s.jpg",
+      "lines": [
+        {
+          "text": "+",
+          "confidence": 0.967
+        },
+        {
+          "text": "Do not enter on the",
+          "confidence": 0.9638
+        },
+        {
+          "text": "Exhaustion Candle",
+          "confidence": 0.9615
+        }
+      ]
+    },
+    {
+      "seconds": 44.58,
+      "frame": "08-0044.58s.jpg",
+      "lines": [
+        {
+          "text": "/",
+          "confidence": 0.9231
+        },
+        {
+          "text": "Enter On the BREAK",
+          "confidence": 0.9668
+        },
+        {
+          "text": "of the Candle",
+          "confidence": 0.9584
+        }
+      ]
+    },
+    {
+      "seconds": 50.15,
+      "frame": "09-0050.15s.jpg",
+      "lines": [
+        {
+          "text": "| |",
+          "confidence": 0.792
+        },
+        {
+          "text": "al",
+          "confidence": 0.6993
+        }
+      ]
+    },
+    {
+      "seconds": 55.73,
+      "frame": "10-0055.73s.jpg",
+      "lines": [
+        {
+          "text": "in a",
+          "confidence": 0.6546
+        }
+      ]
+    },
+    {
+      "seconds": 61.3,
+      "frame": "11-0061.30s.jpg",
+      "lines": [
+        {
+          "text": "/ i | | | |",
+          "confidence": 0.7841
+        },
+        {
+          "text": "|",
+          "confidence": 0.9521
+        }
+      ]
+    },
+    {
+      "seconds": 66.87,
+      "frame": "12-0066.87s.jpg",
+      "lines": [
+        {
+          "text": "EMT",
+          "confidence": 0.9576
+        },
+        {
+          "text": "Exhaustion Mean Theory",
+          "confidence": 0.9658
+        }
+      ]
+    },
+    {
+      "seconds": 72.44,
+      "frame": "13-0072.44s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 78.02,
+      "frame": "14-0078.02s.jpg",
+      "lines": []
+    }
+  ]
+}

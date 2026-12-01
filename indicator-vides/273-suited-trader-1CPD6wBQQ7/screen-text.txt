@@ -1,0 +1,135 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+| 9
+a
+~!
+IT’S REALLY THAT SIMPLE
+LEARN THE LANGUAGE. TRADE WITH CONFIDENCE
+WHICH IS YOUR ?
+A
+
+[5.70s frame 01-0005.70s.jpg]
+A
+i |
+liquidity,
+GE CHA
+RADE WI
+ICH IS YOUR
+i
+i
+
+[11.40s frame 02-0011.40s.jpg]
+a
+9
+CHARTS
+LEARN THE TRADE WITH CONFIDENCE
+?
+YOUR:
+
+[17.11s frame 03-0017.11s.jpg]
+it
+9
+g
+from
+LAN
+LEARN THE LANGUAGE. TRADE WITH CONFIDENCE
+WHICH IS YOUR LIQUIDITY
+Bos
+|
+"
+Bos
+
+[22.81s frame 04-0022.81s.jpg]
+iv
+0
+9
+this
+LANG
+LEARN THE LANGUAGE. TRADE WITH CONFIDENCE
+WHICH IS YOUR LIQUIDITY
+BOS
+i
+©
+
+[28.51s frame 05-0028.51s.jpg]
+|
+||
+g
+9
+y
+LANGUAGE CHARTS
+LEARN THE LANGUAGE. TRADE WITH CONFIDENCE
+e
+WHICH IS YOUR LIQUIDITY ?
+Bos
+
+[34.21s frame 06-0034.21s.jpg]
+—=
+|
+9
+_
+LANG
+ou
+E CHARTS
+LEARN THE LANGUAGE. TRADE WITH CONFIDENCE
+?
+e
+UR LIQUIDITY ?
+il
+
+[39.91s frame 07-0039.91s.jpg]
+— |
+=.
+liquidity
+LE
+NGUAGE CHAR
+ARN THE LANGUAGE. TRADE WITH CONFIDENCE
+?
+WHICH IS YOUR
+i
+
+[45.61s frame 08-0045.61s.jpg]
+|
+i
+9
+this,
+LANG UAGE CHARTS
+LEARN THE LANGUAGE. TRADE WITH CONFIDENCE
+?
+UR LIQUIDITY
+Bos
+©
+
+[51.31s frame 09-0051.31s.jpg]
+| |
+|
+=|
+G
+9
+cover
+LEARN THE LANGUAGE. TRADE WITH CONFIDENCE
+CTED HIGH
+0: (0.00057 (0.050%) 5.7 750] (0: (0.00057 (0.050%) 5.7 750] 5.7 750
+"|
+
+[57.02s frame 10-0057.02s.jpg]
+|
+al
+|
+‘
+—
+e
+>.
+=
+LANGUAGE CHARTS
+LE.
+GE. TRADE
+ONFIDENCE
+i
+|
+li,
+i
+|
+|
+!

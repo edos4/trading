@@ -1,0 +1,181 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Buy or Sell?",
+          "confidence": 0.9639
+        },
+        {
+          "text": "Buy, or sell?",
+          "confidence": 0.9481
+        }
+      ]
+    },
+    {
+      "seconds": 3.54,
+      "frame": "01-0003.54s.jpg",
+      "lines": [
+        {
+          "text": "Buy or Sell?",
+          "confidence": 0.9649
+        },
+        {
+          "text": "You have 3 seconds.",
+          "confidence": 0.9521
+        }
+      ]
+    },
+    {
+      "seconds": 7.07,
+      "frame": "02-0007.07s.jpg",
+      "lines": [
+        {
+          "text": "| ASCENDING TRIANGLE",
+          "confidence": 0.9403
+        },
+        {
+          "text": "It's an ascending triangle.",
+          "confidence": 0.9534
+        },
+        {
+          "text": "@traderdost",
+          "confidence": 0.9204
+        }
+      ]
+    },
+    {
+      "seconds": 10.61,
+      "frame": "03-0010.61s.jpg",
+      "lines": [
+        {
+          "text": "[ ASCENDING TRIANGLE",
+          "confidence": 0.8939
+        },
+        {
+          "text": "ER LOWS",
+          "confidence": 0.7468
+        },
+        {
+          "text": "rising higher lows.",
+          "confidence": 0.9615
+        },
+        {
+          "text": "@traderdost",
+          "confidence": 0.9189
+        }
+      ]
+    },
+    {
+      "seconds": 14.14,
+      "frame": "04-0014.14s.jpg",
+      "lines": [
+        {
+          "text": "| THE RULE",
+          "confidence": 0.9661
+        },
+        {
+          "text": "Close above = BUY",
+          "confidence": 0.9572
+        },
+        {
+          "text": "al",
+          "confidence": 0.6677
+        },
+        {
+          "text": "closes above resistance.",
+          "confidence": 0.9602
+        },
+        {
+          "text": "@traderdost",
+          "confidence": 0.9189
+        }
+      ]
+    },
+    {
+      "seconds": 17.68,
+      "frame": "05-0017.68s.jpg",
+      "lines": [
+        {
+          "text": "| THE SETUP",
+          "confidence": 0.9657
+        },
+        {
+          "text": "ENTRY",
+          "confidence": 0.9665
+        }
+      ]
+    },
+    {
+      "seconds": 21.21,
+      "frame": "06-0021.21s.jpg",
+      "lines": [
+        {
+          "text": "| THE RESULT",
+          "confidence": 0.9673
+        },
+        {
+          "text": "ENTRY",
+          "confidence": 0.9667
+        },
+        {
+          "text": "Target hit!",
+          "confidence": 0.8991
+        },
+        {
+          "text": "@traderdost",
+          "confidence": 0.9182
+        }
+      ]
+    },
+    {
+      "seconds": 24.75,
+      "frame": "07-0024.75s.jpg",
+      "lines": [
+        {
+          "text": "| THE RESULT",
+          "confidence": 0.9673
+        },
+        {
+          "text": "SAME",
+          "confidence": 0.9679
+        },
+        {
+          "text": "RESISTANCE",
+          "confidence": 0.9587
+        },
+        {
+          "text": "ENTRY Brea",
+          "confidence": 0.8068
+        },
+        {
+          "text": "i!",
+          "confidence": 0.831
+        },
+        {
+          "text": "HEIG!",
+          "confidence": 0.6277
+        },
+        {
+          "text": "i!",
+          "confidence": 0.873
+        },
+        {
+          "text": "Follow @traderdost",
+          "confidence": 0.9087
+        },
+        {
+          "text": "Educational only. Not financial advice.",
+          "confidence": 0.9633
+        },
+        {
+          "text": "@traderdost",
+          "confidence": 0.9182
+        }
+      ]
+    }
+  ]
+}

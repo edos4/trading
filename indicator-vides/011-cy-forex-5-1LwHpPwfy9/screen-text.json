@@ -1,0 +1,789 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "FVG EXPLAINED",
+          "confidence": 0.9224
+        },
+        {
+          "text": "SIMPLE",
+          "confidence": 0.9594
+        }
+      ]
+    },
+    {
+      "seconds": 19.54,
+      "frame": "01-0019.54s.jpg",
+      "lines": [
+        {
+          "text": "FVG EXPLAINED",
+          "confidence": 0.9446
+        },
+        {
+          "text": "‘SIMPLE",
+          "confidence": 0.7768
+        }
+      ]
+    },
+    {
+      "seconds": 39.08,
+      "frame": "02-0039.08s.jpg",
+      "lines": [
+        {
+          "text": "FVG EXPLAINED",
+          "confidence": 0.9453
+        },
+        {
+          "text": "‘SIMPLE",
+          "confidence": 0.7511
+        },
+        {
+          "text": "3 TRADING STRATEGIES",
+          "confidence": 0.9624
+        }
+      ]
+    },
+    {
+      "seconds": 58.62,
+      "frame": "03-0058.62s.jpg",
+      "lines": [
+        {
+          "text": "FVG EXPLAINED",
+          "confidence": 0.9438
+        },
+        {
+          "text": "SIMPLE",
+          "confidence": 0.9223
+        },
+        {
+          "text": "1",
+          "confidence": 0.6178
+        },
+        {
+          "text": "U",
+          "confidence": 0.7416
+        }
+      ]
+    },
+    {
+      "seconds": 78.15,
+      "frame": "04-0078.15s.jpg",
+      "lines": [
+        {
+          "text": "FVG EXPLAINED",
+          "confidence": 0.9268
+        },
+        {
+          "text": "SIMPLE",
+          "confidence": 0.8697
+        }
+      ]
+    },
+    {
+      "seconds": 97.69,
+      "frame": "05-0097.69s.jpg",
+      "lines": [
+        {
+          "text": "FVG EXPLAINED",
+          "confidence": 0.9357
+        },
+        {
+          "text": "SIMPLE",
+          "confidence": 0.9205
+        },
+        {
+          "text": "NOGAP",
+          "confidence": 0.8233
+        }
+      ]
+    },
+    {
+      "seconds": 117.23,
+      "frame": "06-0117.23s.jpg",
+      "lines": [
+        {
+          "text": "FVG EXPLAINED",
+          "confidence": 0.9326
+        },
+        {
+          "text": "Join our telegram",
+          "confidence": 0.9608
+        },
+        {
+          "text": "channel check the",
+          "confidence": 0.958
+        },
+        {
+          "text": "comment",
+          "confidence": 0.9492
+        }
+      ]
+    },
+    {
+      "seconds": 136.77,
+      "frame": "07-0136.77s.jpg",
+      "lines": [
+        {
+          "text": "FVG EXPLAINED",
+          "confidence": 0.947
+        },
+        {
+          "text": "SIMPLE",
+          "confidence": 0.9073
+        },
+        {
+          "text": "10",
+          "confidence": 0.6552
+        },
+        {
+          "text": "I",
+          "confidence": 0.7319
+        },
+        {
+          "text": "|",
+          "confidence": 0.7957
+        },
+        {
+          "text": "|",
+          "confidence": 0.8535
+        }
+      ]
+    },
+    {
+      "seconds": 156.31,
+      "frame": "08-0156.31s.jpg",
+      "lines": [
+        {
+          "text": "FVG EXPLAINED",
+          "confidence": 0.9412
+        },
+        {
+          "text": "SIMPLE",
+          "confidence": 0.7316
+        },
+        {
+          "text": "1",
+          "confidence": 0.7757
+        },
+        {
+          "text": "NOT a valid FVG 3%",
+          "confidence": 0.8243
+        },
+        {
+          "text": "ll",
+          "confidence": 0.7552
+        },
+        {
+          "text": "| effectiveness of a FVG decreases",
+          "confidence": 0.9322
+        },
+        {
+          "text": "once the price touches",
+          "confidence": 0.9349
+        }
+      ]
+    },
+    {
+      "seconds": 175.85,
+      "frame": "09-0175.85s.jpg",
+      "lines": [
+        {
+          "text": "FVG EXPLAINED",
+          "confidence": 0.9452
+        },
+        {
+          "text": "‘SIMPLE",
+          "confidence": 0.6997
+        }
+      ]
+    },
+    {
+      "seconds": 195.39,
+      "frame": "10-0195.39s.jpg",
+      "lines": [
+        {
+          "text": "FVG EXPLAINED",
+          "confidence": 0.9418
+        },
+        {
+          "text": "‘SIMPLE",
+          "confidence": 0.7453
+        },
+        {
+          "text": "2",
+          "confidence": 0.9695
+        },
+        {
+          "text": "pt",
+          "confidence": 0.5678
+        },
+        {
+          "text": "large/strong",
+          "confidence": 0.9236
+        },
+        {
+          "text": "imbalance",
+          "confidence": 0.9401
+        },
+        {
+          "text": ">",
+          "confidence": 0.6999
+        },
+        {
+          "text": "|",
+          "confidence": 0.9221
+        }
+      ]
+    },
+    {
+      "seconds": 214.92,
+      "frame": "11-0214.92s.jpg",
+      "lines": [
+        {
+          "text": "FVG EXPLAINED",
+          "confidence": 0.945
+        },
+        {
+          "text": "SIMPLE",
+          "confidence": 0.9283
+        },
+        {
+          "text": "—",
+          "confidence": 0.8154
+        },
+        {
+          "text": "SSS",
+          "confidence": 0.5852
+        }
+      ]
+    },
+    {
+      "seconds": 234.46,
+      "frame": "12-0234.46s.jpg",
+      "lines": [
+        {
+          "text": "FVG EXPLAINED",
+          "confidence": 0.9415
+        },
+        {
+          "text": "SIMPLE",
+          "confidence": 0.9139
+        },
+        {
+          "text": "Gann Box 7",
+          "confidence": 0.9033
+        },
+        {
+          "text": "Style Coordinates Visibility",
+          "confidence": 0.7653
+        },
+        {
+          "text": "PRICE",
+          "confidence": 0.7515
+        },
+        {
+          "text": "o",
+          "confidence": 0.7997
+        },
+        {
+          "text": "Ove",
+          "confidence": 0.621
+        },
+        {
+          "text": "Bo",
+          "confidence": 0.7647
+        },
+        {
+          "text": "a",
+          "confidence": 0.75
+        },
+        {
+          "text": "|",
+          "confidence": 0.892
+        }
+      ]
+    },
+    {
+      "seconds": 254.0,
+      "frame": "13-0254.00s.jpg",
+      "lines": [
+        {
+          "text": "FVG EXPLAINED",
+          "confidence": 0.9429
+        },
+        {
+          "text": "SIMPLE",
+          "confidence": 0.7866
+        },
+        {
+          "text": "|",
+          "confidence": 0.7968
+        },
+        {
+          "text": "u",
+          "confidence": 0.619
+        }
+      ]
+    },
+    {
+      "seconds": 273.54,
+      "frame": "14-0273.54s.jpg",
+      "lines": [
+        {
+          "text": "FVG EXPLAINED",
+          "confidence": 0.9441
+        },
+        {
+          "text": "SIMPLE",
+          "confidence": 0.9026
+        },
+        {
+          "text": "Il",
+          "confidence": 0.6031
+        },
+        {
+          "text": "4",
+          "confidence": 0.7828
+        },
+        {
+          "text": "ir",
+          "confidence": 0.7865
+        }
+      ]
+    },
+    {
+      "seconds": 293.08,
+      "frame": "15-0293.08s.jpg",
+      "lines": [
+        {
+          "text": "FVG EXPLAINED",
+          "confidence": 0.9253
+        },
+        {
+          "text": "SIMPLE",
+          "confidence": 0.9056
+        },
+        {
+          "text": "5",
+          "confidence": 0.9701
+        }
+      ]
+    },
+    {
+      "seconds": 312.62,
+      "frame": "16-0312.62s.jpg",
+      "lines": [
+        {
+          "text": "FVG EXPLAINED",
+          "confidence": 0.9308
+        },
+        {
+          "text": "SIMPLE",
+          "confidence": 0.9419
+        },
+        {
+          "text": "RECAP = BREAK OF STRUCTURE",
+          "confidence": 0.8132
+        },
+        {
+          "text": "previous high",
+          "confidence": 0.6283
+        },
+        {
+          "text": "break of",
+          "confidence": 0.9689
+        }
+      ]
+    },
+    {
+      "seconds": 332.16,
+      "frame": "17-0332.16s.jpg",
+      "lines": [
+        {
+          "text": "FVG EXPLAINED",
+          "confidence": 0.9299
+        },
+        {
+          "text": "SIMPLE",
+          "confidence": 0.8996
+        },
+        {
+          "text": "RECAP = BREAK OF STRUCTURE",
+          "confidence": 0.825
+        },
+        {
+          "text": "previous high",
+          "confidence": 0.9675
+        },
+        {
+          "text": "previous high",
+          "confidence": 0.9621
+        },
+        {
+          "text": "break of s!",
+          "confidence": 0.8722
+        },
+        {
+          "text": "previous high",
+          "confidence": 0.9578
+        },
+        {
+          "text": "break of structure",
+          "confidence": 0.965
+        },
+        {
+          "text": "hiah",
+          "confidence": 0.7234
+        }
+      ]
+    },
+    {
+      "seconds": 351.69,
+      "frame": "18-0351.69s.jpg",
+      "lines": [
+        {
+          "text": "FVG EXPLAINED",
+          "confidence": 0.9309
+        },
+        {
+          "text": "SIMPLE",
+          "confidence": 0.8691
+        },
+        {
+          "text": "break of structure",
+          "confidence": 0.9636
+        },
+        {
+          "text": "A",
+          "confidence": 0.5711
+        },
+        {
+          "text": "I",
+          "confidence": 0.5525
+        },
+        {
+          "text": "FVG + BREAK OF STRUCTURE",
+          "confidence": 0.9559
+        },
+        {
+          "text": "“ll",
+          "confidence": 0.7663
+        }
+      ]
+    },
+    {
+      "seconds": 371.23,
+      "frame": "19-0371.23s.jpg",
+      "lines": [
+        {
+          "text": "FVG EXPLAINED",
+          "confidence": 0.9437
+        },
+        {
+          "text": "SIMPLE",
+          "confidence": 0.9215
+        }
+      ]
+    },
+    {
+      "seconds": 390.77,
+      "frame": "20-0390.77s.jpg",
+      "lines": [
+        {
+          "text": "FVG EXPLAINED",
+          "confidence": 0.9324
+        },
+        {
+          "text": "SIMPLE",
+          "confidence": 0.8878
+        },
+        {
+          "text": "I",
+          "confidence": 0.5593
+        }
+      ]
+    },
+    {
+      "seconds": 410.31,
+      "frame": "21-0410.31s.jpg",
+      "lines": [
+        {
+          "text": "FVG EXPLAINED",
+          "confidence": 0.9283
+        },
+        {
+          "text": "ADVANCED STRATEGY #1",
+          "confidence": 0.9648
+        }
+      ]
+    },
+    {
+      "seconds": 429.85,
+      "frame": "22-0429.85s.jpg",
+      "lines": [
+        {
+          "text": "FVG EXPLAINED",
+          "confidence": 0.9284
+        },
+        {
+          "text": "ADVANCED STRATEGY #1",
+          "confidence": 0.9627
+        },
+        {
+          "text": "Inversion gap",
+          "confidence": 0.9638
+        },
+        {
+          "text": "inversion gap",
+          "confidence": 0.9454
+        }
+      ]
+    },
+    {
+      "seconds": 449.39,
+      "frame": "23-0449.39s.jpg",
+      "lines": [
+        {
+          "text": "FVG EXPLAINED",
+          "confidence": 0.9432
+        },
+        {
+          "text": "rl",
+          "confidence": 0.7178
+        }
+      ]
+    },
+    {
+      "seconds": 468.93,
+      "frame": "24-0468.93s.jpg",
+      "lines": [
+        {
+          "text": "FVG EXPLAINED",
+          "confidence": 0.9434
+        },
+        {
+          "text": "SIMPLE:",
+          "confidence": 0.9239
+        },
+        {
+          "text": "SELL",
+          "confidence": 0.9548
+        }
+      ]
+    },
+    {
+      "seconds": 488.46,
+      "frame": "25-0488.46s.jpg",
+      "lines": [
+        {
+          "text": "FVG EXPLAINED",
+          "confidence": 0.9462
+        },
+        {
+          "text": "typically only work once",
+          "confidence": 0.9671
+        },
+        {
+          "text": "its validity",
+          "confidence": 0.9079
+        },
+        {
+          "text": "value",
+          "confidence": 0.96
+        }
+      ]
+    },
+    {
+      "seconds": 508.0,
+      "frame": "26-0508.00s.jpg",
+      "lines": [
+        {
+          "text": "FVG EXPLAINED",
+          "confidence": 0.9271
+        }
+      ]
+    },
+    {
+      "seconds": 527.54,
+      "frame": "27-0527.54s.jpg",
+      "lines": [
+        {
+          "text": "FVG EXPLAINED",
+          "confidence": 0.9438
+        },
+        {
+          "text": "—",
+          "confidence": 0.824
+        }
+      ]
+    },
+    {
+      "seconds": 547.08,
+      "frame": "28-0547.08s.jpg",
+      "lines": [
+        {
+          "text": "FVG EXPLAINED",
+          "confidence": 0.9318
+        }
+      ]
+    },
+    {
+      "seconds": 566.62,
+      "frame": "29-0566.62s.jpg",
+      "lines": [
+        {
+          "text": "FVG EXPLAINED",
+          "confidence": 0.9443
+        },
+        {
+          "text": "I",
+          "confidence": 0.5572
+        }
+      ]
+    },
+    {
+      "seconds": 586.16,
+      "frame": "30-0586.16s.jpg",
+      "lines": [
+        {
+          "text": "FVG EXPLAINED",
+          "confidence": 0.9289
+        },
+        {
+          "text": "I",
+          "confidence": 0.58
+        },
+        {
+          "text": "h",
+          "confidence": 0.9205
+        }
+      ]
+    },
+    {
+      "seconds": 605.7,
+      "frame": "31-0605.70s.jpg",
+      "lines": [
+        {
+          "text": "FVG EXPLAINED",
+          "confidence": 0.928
+        },
+        {
+          "text": "4-hour",
+          "confidence": 0.9308
+        },
+        {
+          "text": "If the price is ab:",
+          "confidence": 0.9437
+        },
+        {
+          "text": "MA, you only look for bullish FVG",
+          "confidence": 0.8958
+        },
+        {
+          "text": "If the price is below, yor",
+          "confidence": 0.9324
+        },
+        {
+          "text": "nly look for bearish FVG",
+          "confidence": 0.8914
+        }
+      ]
+    },
+    {
+      "seconds": 625.23,
+      "frame": "32-0625.23s.jpg",
+      "lines": [
+        {
+          "text": "FVG EXPLAINED",
+          "confidence": 0.9439
+        },
+        {
+          "text": "hi",
+          "confidence": 0.9279
+        },
+        {
+          "text": "il",
+          "confidence": 0.6158
+        },
+        {
+          "text": "|",
+          "confidence": 0.9463
+        },
+        {
+          "text": "all ly",
+          "confidence": 0.8336
+        }
+      ]
+    },
+    {
+      "seconds": 644.77,
+      "frame": "33-0644.77s.jpg",
+      "lines": [
+        {
+          "text": "FVG EXPLAINED",
+          "confidence": 0.9415
+        },
+        {
+          "text": "SIMPLE:",
+          "confidence": 0.6729
+        },
+        {
+          "text": ",",
+          "confidence": 0.6474
+        },
+        {
+          "text": "we Use another confirmation method",
+          "confidence": 0.8798
+        }
+      ]
+    },
+    {
+      "seconds": 664.31,
+      "frame": "34-0664.31s.jpg",
+      "lines": [
+        {
+          "text": "FVG EXPLAINED",
+          "confidence": 0.9442
+        },
+        {
+          "text": "SIMPLE",
+          "confidence": 0.7957
+        }
+      ]
+    },
+    {
+      "seconds": 683.85,
+      "frame": "35-0683.85s.jpg",
+      "lines": [
+        {
+          "text": "FVG EXPLAINED",
+          "confidence": 0.9326
+        },
+        {
+          "text": "|",
+          "confidence": 0.7795
+        },
+        {
+          "text": "GAP",
+          "confidence": 0.9651
+        },
+        {
+          "text": "—",
+          "confidence": 0.6978
+        },
+        {
+          "text": "\"I",
+          "confidence": 0.6156
+        },
+        {
+          "text": "pal",
+          "confidence": 0.5892
+        }
+      ]
+    }
+  ]
+}

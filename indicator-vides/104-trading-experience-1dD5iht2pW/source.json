@@ -1,0 +1,24 @@
+{
+  "index": 104,
+  "creator": "Trading experience",
+  "url": "https://www.facebook.com/share/v/1dD5iht2pW/",
+  "group": "8:45 AM (12)",
+  "directory": "104-trading-experience-1dD5iht2pW",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:05:50.251358+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 4119318,
+    "sha256": "fc2056b8cdb48d95c1c31232b1d1498f57948531c9ec6db3f17e1a9ccb3fbd91",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:06:01.430384+00:00"
+  },
+  "title": "233K views · 5.7K reactions | 📈 Understanding liquidity hunting 👀 A concept every forex trader should know. What do you think? 👇 #forex #trading #smartmoney #priceaction #forexeducation | Trading experience",
+  "video_id": "1361965959181518",
+  "duration": 236.866,
+  "resolved_url": "https://m.facebook.com/watch/?v=1361965959181518&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.263438+00:00",
+  "review_method": "manual synthesis of the complete machine transcript, saved caption, and timestamped chart evidence"
+}

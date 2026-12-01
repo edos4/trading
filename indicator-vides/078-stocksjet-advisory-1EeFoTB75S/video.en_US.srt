@@ -1,0 +1,33 @@
+1
+00:00:00,000 --> 00:00:03,201
+Is a mitigated zone let's
+understand it in the simplest
+
+2
+00:00:03,201 --> 00:00:06,481
+way when price creates a zone
+and later returns to interact
+
+3
+00:00:06,481 --> 00:00:10,561
+with it that zone is called
+mitigated how to identify it
+
+4
+00:00:10,561 --> 00:00:15,601
+mitigated zone first identify a
+zone like a supply zone order
+
+5
+00:00:15,601 --> 00:00:20,641
+block or fair value gap then
+wait for price to move away and
+
+6
+00:00:20,641 --> 00:00:24,161
+later return to that zone when
+price interacts with it the
+
+7
+00:00:24,161 --> 00:00:27,441
+zone becomes mitigated

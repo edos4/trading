@@ -1,0 +1,45 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:29:10.906195+00:00",
+  "language": "tr",
+  "language_probability": 0.5976660251617432,
+  "duration": 24.915,
+  "segments": [
+    {
+      "start": 0.08,
+      "end": 3.58,
+      "text": "TOP 3 BESKİDİĞİ NEŞTİRİMİYOR?",
+      "avg_logprob": -2.313,
+      "no_speech_prob": 0.059
+    },
+    {
+      "start": 3.58,
+      "end": 4.6,
+      "text": "3. NEŞTİRİMİYOR?",
+      "avg_logprob": -2.313,
+      "no_speech_prob": 0.059
+    },
+    {
+      "start": 4.6,
+      "end": 20.6,
+      "text": "İARİK cruise-group'un cruise-group'un kıyısını uygun ve laksal-gog video nósdeki ikinci gosteyi spinal",
+      "avg_logprob": -2.313,
+      "no_speech_prob": 0.059
+    },
+    {
+      "start": 20.6,
+      "end": 24.78,
+      "text": "Doğru bu ve 2. NEŞTİRİMİYOR?",
+      "avg_logprob": -2.313,
+      "no_speech_prob": 0.059
+    },
+    {
+      "start": 24.78,
+      "end": 26.78,
+      "text": "Altyazı M.K.",
+      "avg_logprob": -0.71,
+      "no_speech_prob": 0.638
+    }
+  ]
+}

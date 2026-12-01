@@ -1,0 +1,37 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0002.80] All right. What's going on right here? Price moving sideways.
+[0002.80–0007.60] Excellent. And what do we call it when price keeps trading inside the same range like this?
+[0007.60–0011.60] Consolidation. Very good. Now, during this consolidation,
+[0011.60–0014.40] where do you think most of the trading actually happened?
+[0014.40–0019.60] Inside the range? Exactly. But we want to know the exact price where the most volume was traded.
+[0019.60–0022.08] So what are we going to use? Volume profile.
+[0022.08–0027.36] Beautiful. We take our fixed range volume profile and drag it across the entire consolidation.
+[0027.36–0028.96] Now what's this level right here?
+[0028.96–0029.76] A POC.
+[0029.76–0030.48] Excellent job.
+[0030.48–0032.24] And what does the POC tell us?
+[0032.24–0034.00] Where the most volume was traded?
+[0034.00–0034.56] Exactly.
+[0034.56–0037.44] So now we have the price where the most trading took place
+[0037.44–0039.28] during this entire consolidation.
+[0039.28–0041.12] But are we entering a trade yet?
+[0041.12–0041.60] No.
+[0041.60–0042.16] Exactly.
+[0042.16–0045.36] First we wait for price to move outside of the consolidation
+[0045.36–0047.28] and sweep one side of the range.
+[0047.28–0048.32] What do we call that?
+[0048.32–0049.20] Manipulation.
+[0049.20–0049.92] Exactly.
+[0049.92–0051.76] Now look what happens immediately after.
+[0051.76–0053.28] Price comes back through the range
+[0053.28–0056.48] and starts expanding aggressively in the opposite direction.
+[0056.48–0061.36] What do we call this part? Distribution. Excellent job. So now we've had our consolidation,
+[0061.36–0066.24] we've had our manipulation, and we've had our distribution. Are we going to chase price after
+[0066.24–0071.52] this move? No. Exactly. So where are we going to wait for price to come back to? The POC.
+[0071.52–0075.20] Beautiful. We wait for price to pull back into the point of control from the original
+[0075.20–0079.52] consolidation. And once price gets back there and gives us the reaction we're looking for,
+[0079.52–0084.96] what do we have? An entry. Excellent job. So remember this. First, find the consolidation.
+[0084.96–0089.12] Mark the POC. Wait for the manipulation. Wait for the distribution.
+[0089.12–0093.84] And instead of chasing the move, let price pull back into the POC for your entry.
+[0093.84–0099.36] And if you want the 90% win rate gold signals we give every day, join the GenWealth community.
+[0099.36–0101.20] Link in the pinned comment below.

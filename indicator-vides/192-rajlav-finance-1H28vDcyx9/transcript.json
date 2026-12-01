@@ -1,0 +1,38 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:23:17.611244+00:00",
+  "language": "en",
+  "language_probability": 0.9824401140213013,
+  "duration": 15.4180625,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.64,
+      "text": "liquidity sweep professional traders often target areas where other traders place their",
+      "avg_logprob": -0.173,
+      "no_speech_prob": 0.051
+    },
+    {
+      "start": 4.64,
+      "end": 9.76,
+      "text": "stop losses if the price breaks above equal highs or below equal lows and quickly reverses forming",
+      "avg_logprob": -0.173,
+      "no_speech_prob": 0.051
+    },
+    {
+      "start": 9.76,
+      "end": 14.96,
+      "text": "a long wick it may indicate a liquidity sweep avoid the trap wait for confirmation before entering",
+      "avg_logprob": -0.173,
+      "no_speech_prob": 0.051
+    },
+    {
+      "start": 14.96,
+      "end": 15.46,
+      "text": "a treat.",
+      "avg_logprob": -0.733,
+      "no_speech_prob": 0.188
+    }
+  ]
+}

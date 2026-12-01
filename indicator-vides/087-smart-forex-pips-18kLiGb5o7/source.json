@@ -1,0 +1,24 @@
+{
+  "index": 87,
+  "creator": "Smart Forex Pips",
+  "url": "https://www.facebook.com/share/r/18kLiGb5o7/",
+  "group": "8:44 AM (14)",
+  "directory": "087-smart-forex-pips-18kLiGb5o7",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:02:34.655845+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 1827426,
+    "sha256": "961a87e5577478da359a8fd6b79d39ba8c4a787aa5530cd3501b8f936b030f88",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:02:40.239669+00:00"
+  },
+  "title": "184K views · 5.8K reactions | Fair value gap, Are you going to buy or sell? #Forex #trading #learn #trade #daytrader #daytrading | Smart Forex Pips",
+  "video_id": "1326161275957151",
+  "duration": 72.748,
+  "resolved_url": "https://m.facebook.com/watch/?v=1326161275957151&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.257744+00:00",
+  "review_method": "manual synthesis of complete machine transcript, page caption, and timestamped recognized chart text"
+}

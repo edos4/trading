@@ -1,0 +1,146 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "h",
+          "confidence": 0.5658
+        },
+        {
+          "text": "(lt | A Indicators",
+          "confidence": 0.7967
+        },
+        {
+          "text": "FOREX.com K @",
+          "confidence": 0.8077
+        },
+        {
+          "text": "|",
+          "confidence": 0.9327
+        }
+      ]
+    },
+    {
+      "seconds": 2.88,
+      "frame": "01-0002.88s.jpg",
+      "lines": [
+        {
+          "text": "Metrics, and Strategies",
+          "confidence": 0.8689
+        },
+        {
+          "text": "Adaptive trend|",
+          "confidence": 0.8521
+        },
+        {
+          "text": "COMMUNITY",
+          "confidence": 0.9649
+        },
+        {
+          "text": "rites",
+          "confidence": 0.9682
+        },
+        {
+          "text": "Self",
+          "confidence": 0.9322
+        },
+        {
+          "text": "Self-Adaptive",
+          "confidence": 0.9252
+        },
+        {
+          "text": "cripts",
+          "confidence": 0.9239
+        },
+        {
+          "text": "Adaptive Con",
+          "confidence": 0.9627
+        },
+        {
+          "text": ">-only",
+          "confidence": 0.7424
+        },
+        {
+          "text": "hased",
+          "confidence": 0.9315
+        },
+        {
+          "text": "nicals",
+          "confidence": 0.9245
+        }
+      ]
+    },
+    {
+      "seconds": 5.76,
+      "frame": "02-0005.76s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.8641
+        },
+        {
+          "text": "TREND",
+          "confidence": 0.9556
+        },
+        {
+          "text": "LINES",
+          "confidence": 0.9671
+        }
+      ]
+    },
+    {
+      "seconds": 8.64,
+      "frame": "03-0008.64s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 11.51,
+      "frame": "04-0011.51s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 14.39,
+      "frame": "05-0014.39s.jpg",
+      "lines": [
+        {
+          "text": "SIGNAL",
+          "confidence": 0.9652
+        },
+        {
+          "text": "BEARISH",
+          "confidence": 0.9672
+        },
+        {
+          "text": "TREND",
+          "confidence": 0.9579
+        },
+        {
+          "text": "LINES",
+          "confidence": 0.9576
+        }
+      ]
+    },
+    {
+      "seconds": 17.27,
+      "frame": "06-0017.27s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 20.15,
+      "frame": "07-0020.15s.jpg",
+      "lines": [
+        {
+          "text": "I",
+          "confidence": 0.7087
+        },
+        {
+          "text": "ALGOALPHA.IO",
+          "confidence": 0.7993
+        }
+      ]
+    }
+  ]
+}

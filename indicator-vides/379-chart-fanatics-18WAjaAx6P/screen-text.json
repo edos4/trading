@@ -1,0 +1,353 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "& ChartFanatics",
+          "confidence": 0.7977
+        },
+        {
+          "text": "This Pattern Will Make",
+          "confidence": 0.9623
+        },
+        {
+          "text": "You a Millionaire",
+          "confidence": 0.9583
+        },
+        {
+          "text": "j",
+          "confidence": 0.7686
+        },
+        {
+          "text": "RIGHT HERE",
+          "confidence": 0.9628
+        },
+        {
+          "text": "y)",
+          "confidence": 0.8382
+        },
+        {
+          "text": "|",
+          "confidence": 0.727
+        },
+        {
+          "text": "NG",
+          "confidence": 0.8391
+        },
+        {
+          "text": "A",
+          "confidence": 0.5665
+        },
+        {
+          "text": "|",
+          "confidence": 0.6454
+        },
+        {
+          "text": "Nal",
+          "confidence": 0.6012
+        }
+      ]
+    },
+    {
+      "seconds": 3.33,
+      "frame": "01-0003.33s.jpg",
+      "lines": [
+        {
+          "text": "This Pattern Will Make",
+          "confidence": 0.9631
+        },
+        {
+          "text": "_ Millionaire",
+          "confidence": 0.8981
+        },
+        {
+          "text": "idingView",
+          "confidence": 0.8468
+        },
+        {
+          "text": "Ya",
+          "confidence": 0.5631
+        },
+        {
+          "text": "|",
+          "confidence": 0.6632
+        },
+        {
+          "text": "|.",
+          "confidence": 0.6887
+        },
+        {
+          "text": "fp",
+          "confidence": 0.6109
+        },
+        {
+          "text": "NG",
+          "confidence": 0.7802
+        }
+      ]
+    },
+    {
+      "seconds": 6.66,
+      "frame": "02-0006.66s.jpg",
+      "lines": [
+        {
+          "text": "ChartFanatics",
+          "confidence": 0.903
+        },
+        {
+          "text": "This Pattern Will Make",
+          "confidence": 0.9643
+        },
+        {
+          "text": "_ You a Millionaire",
+          "confidence": 0.9099
+        },
+        {
+          "text": "~",
+          "confidence": 0.6145
+        },
+        {
+          "text": "i",
+          "confidence": 0.6853
+        },
+        {
+          "text": "UP TO THE",
+          "confidence": 0.9491
+        },
+        {
+          "text": "\\",
+          "confidence": 0.7911
+        },
+        {
+          "text": "|",
+          "confidence": 0.5597
+        },
+        {
+          "text": "|",
+          "confidence": 0.6394
+        },
+        {
+          "text": "/",
+          "confidence": 0.6974
+        },
+        {
+          "text": "a",
+          "confidence": 0.5508
+        }
+      ]
+    },
+    {
+      "seconds": 9.99,
+      "frame": "03-0009.99s.jpg",
+      "lines": [
+        {
+          "text": "ChartFanatics",
+          "confidence": 0.9041
+        },
+        {
+          "text": "This Pattern Will Make",
+          "confidence": 0.9657
+        },
+        {
+          "text": "_ You a Millionaire",
+          "confidence": 0.9286
+        },
+        {
+          "text": "6930.02",
+          "confidence": 0.5973
+        },
+        {
+          "text": "|",
+          "confidence": 0.9054
+        },
+        {
+          "text": "f",
+          "confidence": 0.7976
+        },
+        {
+          "text": "K",
+          "confidence": 0.8395
+        },
+        {
+          "text": "LOWEST LOW",
+          "confidence": 0.9641
+        },
+        {
+          "text": "idingView",
+          "confidence": 0.5551
+        },
+        {
+          "text": "|",
+          "confidence": 0.921
+        },
+        {
+          "text": "i",
+          "confidence": 0.5548
+        },
+        {
+          "text": "Jy",
+          "confidence": 0.6523
+        }
+      ]
+    },
+    {
+      "seconds": 13.32,
+      "frame": "04-0013.32s.jpg",
+      "lines": [
+        {
+          "text": "& ChartFanatics",
+          "confidence": 0.7348
+        },
+        {
+          "text": "This Pattern Will Make",
+          "confidence": 0.9658
+        },
+        {
+          "text": "You a Millionaire",
+          "confidence": 0.9626
+        },
+        {
+          "text": "li",
+          "confidence": 0.6321
+        },
+        {
+          "text": "“|",
+          "confidence": 0.5526
+        },
+        {
+          "text": "YOU",
+          "confidence": 0.9223
+        },
+        {
+          "text": "wy)",
+          "confidence": 0.6344
+        }
+      ]
+    },
+    {
+      "seconds": 16.65,
+      "frame": "05-0016.65s.jpg",
+      "lines": [
+        {
+          "text": "ChartFanatics",
+          "confidence": 0.9149
+        },
+        {
+          "text": "This Pattern Will Make",
+          "confidence": 0.9641
+        },
+        {
+          "text": "You a Millionaire",
+          "confidence": 0.9613
+        },
+        {
+          "text": "i",
+          "confidence": 0.712
+        },
+        {
+          "text": "OR YOU COULD",
+          "confidence": 0.9581
+        },
+        {
+          "text": "b",
+          "confidence": 0.6042
+        },
+        {
+          "text": "i",
+          "confidence": 0.5615
+        }
+      ]
+    },
+    {
+      "seconds": 19.99,
+      "frame": "06-0019.99s.jpg",
+      "lines": [
+        {
+          "text": "ChartFanatics",
+          "confidence": 0.9198
+        },
+        {
+          "text": "This Pattern Will Make",
+          "confidence": 0.9638
+        },
+        {
+          "text": "You a Millionaire",
+          "confidence": 0.96
+        },
+        {
+          "text": "i",
+          "confidence": 0.7627
+        },
+        {
+          "text": "|",
+          "confidence": 0.8911
+        },
+        {
+          "text": "“1",
+          "confidence": 0.5647
+        },
+        {
+          "text": "REALITY",
+          "confidence": 0.9612
+        },
+        {
+          "text": ">",
+          "confidence": 0.6968
+        }
+      ]
+    },
+    {
+      "seconds": 23.32,
+      "frame": "07-0023.32s.jpg",
+      "lines": [
+        {
+          "text": "ChartFanatics",
+          "confidence": 0.9198
+        },
+        {
+          "text": "This Pattern Will Make",
+          "confidence": 0.9638
+        },
+        {
+          "text": "You a Millionaire",
+          "confidence": 0.96
+        },
+        {
+          "text": "i",
+          "confidence": 0.7627
+        },
+        {
+          "text": "+h",
+          "confidence": 0.7586
+        },
+        {
+          "text": "li",
+          "confidence": 0.6398
+        },
+        {
+          "text": "THIS CANDLE.",
+          "confidence": 0.965
+        },
+        {
+          "text": "| |",
+          "confidence": 0.6003
+        },
+        {
+          "text": "MSA",
+          "confidence": 0.648
+        },
+        {
+          "text": "—",
+          "confidence": 0.8069
+        },
+        {
+          "text": "\\\\",
+          "confidence": 0.6994
+        }
+      ]
+    }
+  ]
+}

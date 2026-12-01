@@ -1,0 +1,24 @@
+{
+  "index": 6,
+  "creator": "Raghee Horner",
+  "url": "https://www.facebook.com/share/r/1GwQqepy1d/",
+  "group": "8:34 AM (5)",
+  "directory": "006-raghee-horner-1GwQqepy1d",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T12:50:55.998382+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 10616248,
+    "sha256": "25abc81fd376527820342c52aca58df5f9a737112690d18d5a3f16fadab2deb9",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T12:51:01.473972+00:00"
+  },
+  "title": "131K views · 1.8K reactions | Unsexy But Practical Things To Do Before You Start Daytrading 📈 Want to become a more consistent trader? Follow for more trading routines, strategies, and market breakdowns! 👉 Disclaimer: This content is for educational purposes only and is not financial, investment, or trading advice. Past performance does not guarantee future results, and all trading involves risk. Please do your own research or consult a licensed financial professional before making trading decisions. | Raghee Horner",
+  "video_id": "1447579150686295",
+  "duration": 79.082,
+  "resolved_url": "https://m.facebook.com/watch/?v=1447579150686295&_rdr",
+  "reviewed_at": "2026-11-15T12:57:46.901131+00:00",
+  "review_method": "page description, machine transcript, timestamped sampled frames; manual synthesis"
+}

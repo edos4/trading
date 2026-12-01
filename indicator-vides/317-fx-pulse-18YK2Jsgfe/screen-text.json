@@ -1,0 +1,485 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Professional Trading",
+          "confidence": 0.9645
+        },
+        {
+          "text": "FX PULSE",
+          "confidence": 0.9684
+        },
+        {
+          "text": "TRENDLINE CONFLUENCE",
+          "confidence": 0.9396
+        },
+        {
+          "text": "Move Up",
+          "confidence": 0.9521
+        },
+        {
+          "text": "pe",
+          "confidence": 0.5559
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9687
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9581
+        },
+        {
+          "text": "A",
+          "confidence": 0.5539
+        },
+        {
+          "text": "Break",
+          "confidence": 0.9697
+        },
+        {
+          "text": "‘A",
+          "confidence": 0.5677
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9667
+        },
+        {
+          "text": "form",
+          "confidence": 0.9553
+        },
+        {
+          "text": "HL HL",
+          "confidence": 0.9246
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9629
+        },
+        {
+          "text": "RSI Oversold",
+          "confidence": 0.8951
+        }
+      ]
+    },
+    {
+      "seconds": 0.7,
+      "frame": "01-0000.70s.jpg",
+      "lines": [
+        {
+          "text": "Professional Trading",
+          "confidence": 0.9654
+        },
+        {
+          "text": "FX PULSE",
+          "confidence": 0.9682
+        },
+        {
+          "text": "TRENDLINE CONFLUENCE",
+          "confidence": 0.9388
+        },
+        {
+          "text": "Move Up",
+          "confidence": 0.9519
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9687
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9573
+        },
+        {
+          "text": "Break",
+          "confidence": 0.9698
+        },
+        {
+          "text": "‘A",
+          "confidence": 0.5632
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9667
+        },
+        {
+          "text": "form",
+          "confidence": 0.9553
+        },
+        {
+          "text": "HL HL",
+          "confidence": 0.93
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9627
+        },
+        {
+          "text": "RSI Oversold",
+          "confidence": 0.8951
+        }
+      ]
+    },
+    {
+      "seconds": 1.4,
+      "frame": "02-0001.40s.jpg",
+      "lines": [
+        {
+          "text": "Professional Trading",
+          "confidence": 0.9651
+        },
+        {
+          "text": "FX PULSE",
+          "confidence": 0.9652
+        },
+        {
+          "text": "TRENDLINE CONFLUENCE",
+          "confidence": 0.9374
+        },
+        {
+          "text": "Move Up",
+          "confidence": 0.9524
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9683
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9558
+        },
+        {
+          "text": "Break",
+          "confidence": 0.9697
+        },
+        {
+          "text": "‘A",
+          "confidence": 0.5538
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9639
+        },
+        {
+          "text": "form",
+          "confidence": 0.9633
+        },
+        {
+          "text": "HL HL",
+          "confidence": 0.9252
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9626
+        },
+        {
+          "text": "RSI Oversold",
+          "confidence": 0.8887
+        }
+      ]
+    },
+    {
+      "seconds": 2.09,
+      "frame": "03-0002.09s.jpg",
+      "lines": [
+        {
+          "text": "Professional Trading",
+          "confidence": 0.9638
+        },
+        {
+          "text": "FX PULSE",
+          "confidence": 0.9672
+        },
+        {
+          "text": "TRENDLINE CONFLUENCE",
+          "confidence": 0.9389
+        },
+        {
+          "text": "Move Up",
+          "confidence": 0.9497
+        },
+        {
+          "text": "pe",
+          "confidence": 0.5884
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9687
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9597
+        },
+        {
+          "text": "Break",
+          "confidence": 0.9698
+        },
+        {
+          "text": "‘A",
+          "confidence": 0.5636
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9613
+        },
+        {
+          "text": "form",
+          "confidence": 0.9611
+        },
+        {
+          "text": "HL HL",
+          "confidence": 0.9253
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9637
+        },
+        {
+          "text": "RSI Oversold",
+          "confidence": 0.8883
+        }
+      ]
+    },
+    {
+      "seconds": 2.79,
+      "frame": "04-0002.79s.jpg",
+      "lines": [
+        {
+          "text": "Professional Trading",
+          "confidence": 0.9631
+        },
+        {
+          "text": "FX PULSE",
+          "confidence": 0.9661
+        },
+        {
+          "text": "TRENDLINE CONFLUENCE",
+          "confidence": 0.943
+        },
+        {
+          "text": "Move Up",
+          "confidence": 0.9335
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9687
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9554
+        },
+        {
+          "text": "Break",
+          "confidence": 0.9698
+        },
+        {
+          "text": "‘A",
+          "confidence": 0.5636
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9613
+        },
+        {
+          "text": "form",
+          "confidence": 0.9568
+        },
+        {
+          "text": "HL HL",
+          "confidence": 0.9334
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9613
+        },
+        {
+          "text": "RSI Oversold",
+          "confidence": 0.8883
+        }
+      ]
+    },
+    {
+      "seconds": 3.49,
+      "frame": "05-0003.49s.jpg",
+      "lines": [
+        {
+          "text": "Professional Trading",
+          "confidence": 0.9638
+        },
+        {
+          "text": "FX PULSE",
+          "confidence": 0.9686
+        },
+        {
+          "text": "TRENDLINE CONFLUENCE",
+          "confidence": 0.9405
+        },
+        {
+          "text": "Move Up",
+          "confidence": 0.9455
+        },
+        {
+          "text": "pe",
+          "confidence": 0.5575
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9687
+        },
+        {
+          "text": "LH",
+          "confidence": 0.955
+        },
+        {
+          "text": "Break",
+          "confidence": 0.9698
+        },
+        {
+          "text": "‘A",
+          "confidence": 0.5932
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9638
+        },
+        {
+          "text": "form",
+          "confidence": 0.961
+        },
+        {
+          "text": "HL HL",
+          "confidence": 0.9335
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9614
+        },
+        {
+          "text": "RSI Oversold",
+          "confidence": 0.8942
+        }
+      ]
+    },
+    {
+      "seconds": 4.19,
+      "frame": "06-0004.19s.jpg",
+      "lines": [
+        {
+          "text": "Professional Trading",
+          "confidence": 0.9642
+        },
+        {
+          "text": "FX PULSE",
+          "confidence": 0.9687
+        },
+        {
+          "text": "TRENDLINE CONFLUENCE",
+          "confidence": 0.9399
+        },
+        {
+          "text": "Move Up",
+          "confidence": 0.9426
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9687
+        },
+        {
+          "text": "LH",
+          "confidence": 0.955
+        },
+        {
+          "text": "Break",
+          "confidence": 0.9698
+        },
+        {
+          "text": "‘A",
+          "confidence": 0.5664
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9638
+        },
+        {
+          "text": "form",
+          "confidence": 0.961
+        },
+        {
+          "text": "HL HL",
+          "confidence": 0.9335
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9559
+        },
+        {
+          "text": "stock RSI Oversold",
+          "confidence": 0.7988
+        }
+      ]
+    },
+    {
+      "seconds": 4.88,
+      "frame": "07-0004.88s.jpg",
+      "lines": [
+        {
+          "text": "Professional Trading",
+          "confidence": 0.9665
+        },
+        {
+          "text": "FX PULSE",
+          "confidence": 0.9665
+        },
+        {
+          "text": "TRENDLINE CONFLUENCE",
+          "confidence": 0.9399
+        },
+        {
+          "text": "Move Up",
+          "confidence": 0.942
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9687
+        },
+        {
+          "text": "LH",
+          "confidence": 0.955
+        },
+        {
+          "text": "Break",
+          "confidence": 0.9698
+        },
+        {
+          "text": "‘A",
+          "confidence": 0.5664
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9638
+        },
+        {
+          "text": "form",
+          "confidence": 0.961
+        },
+        {
+          "text": "HL HL",
+          "confidence": 0.9335
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9559
+        },
+        {
+          "text": "stock RSI Oversold",
+          "confidence": 0.7988
+        }
+      ]
+    }
+  ]
+}

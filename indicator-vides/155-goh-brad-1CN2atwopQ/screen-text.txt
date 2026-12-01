@@ -1,0 +1,53 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+Al Can't Save You From Your
+Own Trading Mistakes
+»
+—
+==
+=
+|
+|
+|
+
+[3.99s frame 01-0003.99s.jpg]
+Al Can't Save You From Your
+Own Trading Mistakes
+~
+not fix
+
+[7.99s frame 02-0007.99s.jpg]
+Al Can't Save You From Your
+Own Trading Mistakes
+
+[11.98s frame 03-0011.98s.jpg]
+Al Can't Save You From Your
+Own Trading Mistakes
+
+[15.97s frame 04-0015.97s.jpg]
+Al Can't Save You From Your
+Own Trading Mistakes
+ey
+|
+
+[19.96s frame 05-0019.96s.jpg]
+Al Can't Save You From Your
+Own Trading Mistakes
+2
+gooc
+4
+
+[23.96s frame 06-0023.96s.jpg]
+Al Can't Save You From Your
+Own Trading Mistakes
+=
+|
+
+[27.95s frame 07-0027.95s.jpg]
+Al Can't Save You From Your
+Own Trading Mistakes
+right now
+1
+)
+/

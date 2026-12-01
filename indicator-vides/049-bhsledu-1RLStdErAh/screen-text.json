@@ -1,0 +1,681 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "EVERY SWING SHALLER",
+          "confidence": 0.9078
+        },
+        {
+          "text": "=",
+          "confidence": 0.651
+        }
+      ]
+    },
+    {
+      "seconds": 5.19,
+      "frame": "01-0005.19s.jpg",
+      "lines": [
+        {
+          "text": "Is IT BROKEN?",
+          "confidence": 0.8638
+        },
+        {
+          "text": "TIM BUYS",
+          "confidence": 0.9338
+        },
+        {
+          "text": "OLD",
+          "confidence": 0.9231
+        },
+        {
+          "text": "=",
+          "confidence": 0.7485
+        }
+      ]
+    },
+    {
+      "seconds": 10.38,
+      "frame": "02-0010.38s.jpg",
+      "lines": [
+        {
+          "text": "A TRIANGLE",
+          "confidence": 0.9123
+        },
+        {
+          "text": "=",
+          "confidence": 0.5886
+        },
+        {
+          "text": "THE MARKET IS",
+          "confidence": 0.9355
+        },
+        {
+          "text": "@ 4",
+          "confidence": 0.7285
+        }
+      ]
+    },
+    {
+      "seconds": 15.58,
+      "frame": "03-0015.58s.jpg",
+      "lines": [
+        {
+          "text": "A-B-C-B-E",
+          "confidence": 0.6311
+        },
+        {
+          "text": "FROM THIS CHOP?",
+          "confidence": 0.9628
+        },
+        {
+          "text": "A TRIANGLE IS",
+          "confidence": 0.8533
+        }
+      ]
+    },
+    {
+      "seconds": 20.77,
+      "frame": "04-0020.77s.jpg",
+      "lines": [
+        {
+          "text": "S A-B-C-D-E",
+          "confidence": 0.7968
+        },
+        {
+          "text": "3",
+          "confidence": 0.8531
+        },
+        {
+          "text": "(a8",
+          "confidence": 0.571
+        }
+      ]
+    },
+    {
+      "seconds": 25.96,
+      "frame": "05-0025.96s.jpg",
+      "lines": [
+        {
+          "text": "AN IMPULSE?",
+          "confidence": 0.9508
+        },
+        {
+          "text": "x",
+          "confidence": 0.9273
+        },
+        {
+          "text": "NOT QUITE",
+          "confidence": 0.9678
+        }
+      ]
+    },
+    {
+      "seconds": 31.15,
+      "frame": "06-0031.15s.jpg",
+      "lines": [
+        {
+          "text": "ALL THREES",
+          "confidence": 0.955
+        },
+        {
+          "text": "EACH = 3 WAVES",
+          "confidence": 0.9416
+        },
+        {
+          "text": "THREE",
+          "confidence": 0.9689
+        },
+        {
+          "text": "t",
+          "confidence": 0.596
+        }
+      ]
+    },
+    {
+      "seconds": 36.35,
+      "frame": "07-0036.35s.jpg",
+      "lines": [
+        {
+          "text": "ALL THREES",
+          "confidence": 0.9489
+        },
+        {
+          "text": "THERE?",
+          "confidence": 0.9682
+        }
+      ]
+    },
+    {
+      "seconds": 41.54,
+      "frame": "08-0041.54s.jpg",
+      "lines": [
+        {
+          "text": "A",
+          "confidence": 0.8841
+        },
+        {
+          "text": "A",
+          "confidence": 0.7658
+        },
+        {
+          "text": "BUILDING UP STRENGTH",
+          "confidence": 0.9637
+        },
+        {
+          "text": "ay",
+          "confidence": 0.6177
+        }
+      ]
+    },
+    {
+      "seconds": 46.73,
+      "frame": "09-0046.73s.jpg",
+      "lines": [
+        {
+          "text": "A",
+          "confidence": 0.8928
+        },
+        {
+          "text": "S WAVES, ALL Ss",
+          "confidence": 0.8435
+        },
+        {
+          "text": "BUT ALL THREES",
+          "confidence": 0.9499
+        }
+      ]
+    },
+    {
+      "seconds": 51.92,
+      "frame": "10-0051.92s.jpg",
+      "lines": [
+        {
+          "text": "WHERE TO LOOK",
+          "confidence": 0.9567
+        },
+        {
+          "text": "THAT'S ITS FAVORITE",
+          "confidence": 0.9563
+        }
+      ]
+    },
+    {
+      "seconds": 57.12,
+      "frame": "11-0057.12s.jpg",
+      "lines": [
+        {
+          "text": "WHERE TO LOOK",
+          "confidence": 0.9541
+        },
+        {
+          "text": "PIECE OF",
+          "confidence": 0.9661
+        }
+      ]
+    },
+    {
+      "seconds": 62.31,
+      "frame": "12-0062.31s.jpg",
+      "lines": [
+        {
+          "text": "WHERE TO LOOK",
+          "confidence": 0.9563
+        },
+        {
+          "text": "THE ALMOST",
+          "confidence": 0.9444
+        }
+      ]
+    },
+    {
+      "seconds": 67.5,
+      "frame": "13-0067.50s.jpg",
+      "lines": [
+        {
+          "text": "NEVER IN WAVE 2",
+          "confidence": 0.8956
+        },
+        {
+          "text": "NEVER IN WAVE 2",
+          "confidence": 0.9511
+        },
+        {
+          "text": "NEVER IN WAVE",
+          "confidence": 0.9625
+        }
+      ]
+    },
+    {
+      "seconds": 72.69,
+      "frame": "14-0072.69s.jpg",
+      "lines": [
+        {
+          "text": "NEVER IN WAVE 2",
+          "confidence": 0.926
+        },
+        {
+          "text": "NEVER IN WAVE 2",
+          "confidence": 0.9497
+        },
+        {
+          "text": "YOUR COUNT IS",
+          "confidence": 0.9462
+        }
+      ]
+    },
+    {
+      "seconds": 77.89,
+      "frame": "15-0077.89s.jpg",
+      "lines": [
+        {
+          "text": "THE LIE DETECTOR",
+          "confidence": 0.9488
+        },
+        {
+          "text": "NEVER IN WAVE 2",
+          "confidence": 0.9563
+        },
+        {
+          "text": "LIE DETECTOR",
+          "confidence": 0.963
+        },
+        {
+          "text": "R MY COUNT",
+          "confidence": 0.9076
+        },
+        {
+          "text": "|",
+          "confidence": 0.8042
+        },
+        {
+          "text": "=",
+          "confidence": 0.6104
+        }
+      ]
+    },
+    {
+      "seconds": 83.08,
+      "frame": "16-0083.08s.jpg",
+      "lines": [
+        {
+          "text": "TRIANGLE SHAPES",
+          "confidence": 0.9597
+        },
+        {
+          "text": "=",
+          "confidence": 0.7784
+        },
+        {
+          "text": "CONTRACTING",
+          "confidence": 0.9521
+        },
+        {
+          "text": "TRIANGLES AND EXPANDING",
+          "confidence": 0.9663
+        }
+      ]
+    },
+    {
+      "seconds": 88.27,
+      "frame": "17-0088.27s.jpg",
+      "lines": [
+        {
+          "text": "TRIANGLE SHAPES",
+          "confidence": 0.9498
+        },
+        {
+          "text": "ASCENDING",
+          "confidence": 0.9337
+        }
+      ]
+    },
+    {
+      "seconds": 93.46,
+      "frame": "18-0093.46s.jpg",
+      "lines": [
+        {
+          "text": "TRIANGLE SHAPES",
+          "confidence": 0.9572
+        },
+        {
+          "text": "SYMMETRICAL",
+          "confidence": 0.9562
+        },
+        {
+          "text": "ASCENDING",
+          "confidence": 0.9383
+        },
+        {
+          "text": "DESCENDING",
+          "confidence": 0.9588
+        },
+        {
+          "text": "EVEN SQUEEZE",
+          "confidence": 0.9634
+        },
+        {
+          "text": "BOTH LINES SQUEEZE",
+          "confidence": 0.9676
+        }
+      ]
+    },
+    {
+      "seconds": 98.66,
+      "frame": "19-0098.66s.jpg",
+      "lines": [
+        {
+          "text": "TRIANGLE SHAPES",
+          "confidence": 0.961
+        },
+        {
+          "text": "SYMMETRICAL",
+          "confidence": 0.9593
+        },
+        {
+          "text": "ASCENDING",
+          "confidence": 0.9501
+        },
+        {
+          "text": "DESCENDING",
+          "confidence": 0.9564
+        },
+        {
+          "text": "RISING BOTTOM",
+          "confidence": 0.9573
+        }
+      ]
+    },
+    {
+      "seconds": 103.85,
+      "frame": "20-0103.85s.jpg",
+      "lines": [
+        {
+          "text": "WHAT THEY SHARE",
+          "confidence": 0.9484
+        },
+        {
+          "text": "EACH WAVE SMALLER",
+          "confidence": 0.9193
+        },
+        {
+          "text": "©",
+          "confidence": 0.9636
+        },
+        {
+          "text": "MMON",
+          "confidence": 0.6781
+        }
+      ]
+    },
+    {
+      "seconds": 109.04,
+      "frame": "21-0109.04s.jpg",
+      "lines": [
+        {
+          "text": "WHAT THEY SHARE",
+          "confidence": 0.9569
+        },
+        {
+          "text": "EACH WAVE SMALLER",
+          "confidence": 0.908
+        },
+        {
+          "text": "PAST A",
+          "confidence": 0.959
+        },
+        {
+          "text": "=",
+          "confidence": 0.9636
+        },
+        {
+          "text": "=",
+          "confidence": 0.8147
+        }
+      ]
+    },
+    {
+      "seconds": 114.23,
+      "frame": "22-0114.23s.jpg",
+      "lines": [
+        {
+          "text": "WHAT THEY SHARE",
+          "confidence": 0.9551
+        },
+        {
+          "text": "EACH WAVE SMALLER",
+          "confidence": 0.8387
+        },
+        {
+          "text": "DOESN'T GO PAST",
+          "confidence": 0.9516
+        }
+      ]
+    },
+    {
+      "seconds": 119.43,
+      "frame": "23-0119.43s.jpg",
+      "lines": [
+        {
+          "text": "EXPANDING",
+          "confidence": 0.9514
+        },
+        {
+          "text": "EXPANDING",
+          "confidence": 0.9582
+        },
+        {
+          "text": ">",
+          "confidence": 0.7023
+        }
+      ]
+    },
+    {
+      "seconds": 124.62,
+      "frame": "24-0124.62s.jpg",
+      "lines": [
+        {
+          "text": "HOW TO TRADE IT",
+          "confidence": 0.9476
+        }
+      ]
+    },
+    {
+      "seconds": 129.81,
+      "frame": "25-0129.81s.jpg",
+      "lines": [
+        {
+          "text": "HOW TO TRADE IT",
+          "confidence": 0.9443
+        },
+        {
+          "text": "TRADE INSIDE",
+          "confidence": 0.9494
+        },
+        {
+          "text": "IT'S AND",
+          "confidence": 0.8768
+        },
+        {
+          "text": "Ke.",
+          "confidence": 0.5727
+        },
+        {
+          "text": "y",
+          "confidence": 0.7736
+        }
+      ]
+    },
+    {
+      "seconds": 135.0,
+      "frame": "26-0135.00s.jpg",
+      "lines": [
+        {
+          "text": "HOW TO TRADE IT",
+          "confidence": 0.9405
+        },
+        {
+          "text": "E 10 FINISH",
+          "confidence": 0.8729
+        }
+      ]
+    },
+    {
+      "seconds": 140.2,
+      "frame": "27-0140.20s.jpg",
+      "lines": [
+        {
+          "text": "THE THRUST",
+          "confidence": 0.9553
+        },
+        {
+          "text": "SHORT, SHARP THRUST",
+          "confidence": 0.8446
+        },
+        {
+          "text": "SHARP THRUST IN",
+          "confidence": 0.9661
+        }
+      ]
+    },
+    {
+      "seconds": 145.39,
+      "frame": "28-0145.39s.jpg",
+      "lines": [
+        {
+          "text": "THE THRUST",
+          "confidence": 0.9548
+        },
+        {
+          "text": "POINT",
+          "confidence": 0.9575
+        },
+        {
+          "text": "@ 4",
+          "confidence": 0.919
+        },
+        {
+          "text": "x",
+          "confidence": 0.769
+        }
+      ]
+    },
+    {
+      "seconds": 150.58,
+      "frame": "29-0150.58s.jpg",
+      "lines": [
+        {
+          "text": "IN 47",
+          "confidence": 0.887
+        },
+        {
+          "text": "THEN THAT THRUST",
+          "confidence": 0.9663
+        },
+        {
+          "text": "y",
+          "confidence": 0.7471
+        }
+      ]
+    },
+    {
+      "seconds": 155.77,
+      "frame": "30-0155.77s.jpg",
+      "lines": [
+        {
+          "text": "IN 47",
+          "confidence": 0.8976
+        },
+        {
+          "text": "\\",
+          "confidence": 0.9238
+        },
+        {
+          "text": "MOVE T0 END",
+          "confidence": 0.873
+        }
+      ]
+    },
+    {
+      "seconds": 160.97,
+      "frame": "31-0160.97s.jpg",
+      "lines": [
+        {
+          "text": "EVERY SWING SHALLER",
+          "confidence": 0.8692
+        },
+        {
+          "text": "EVERY SWING SMALLER",
+          "confidence": 0.9272
+        },
+        {
+          "text": "=",
+          "confidence": 0.9311
+        }
+      ]
+    },
+    {
+      "seconds": 166.16,
+      "frame": "32-0166.16s.jpg",
+      "lines": [
+        {
+          "text": "DON'T IT",
+          "confidence": 0.873
+        },
+        {
+          "text": "SUBSCRIBED",
+          "confidence": 0.9574
+        },
+        {
+          "text": "ME IN THE",
+          "confidence": 0.9543
+        },
+        {
+          "text": "—>",
+          "confidence": 0.6236
+        }
+      ]
+    },
+    {
+      "seconds": 171.35,
+      "frame": "33-0171.35s.jpg",
+      "lines": [
+        {
+          "text": "DON'T MISS IT",
+          "confidence": 0.9377
+        },
+        {
+          "text": "WHERE DID ¥OU LAST",
+          "confidence": 0.9214
+        },
+        {
+          "text": "SEE A TRIANGLE?",
+          "confidence": 0.9541
+        },
+        {
+          "text": "NOT FINANCIAL ADVICE.",
+          "confidence": 0.9494
+        },
+        {
+          "text": "FOR EDUCATIONAL PURPOSES ONLY.",
+          "confidence": 0.9471
+        },
+        {
+          "text": "Lid",
+          "confidence": 0.5574
+        },
+        {
+          "text": "x",
+          "confidence": 0.8347
+        },
+        {
+          "text": "=",
+          "confidence": 0.5533
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "index": 44,
+  "creator": "WOZ Capital",
+  "url": "https://www.facebook.com/share/r/1EWhW8wisH/",
+  "group": "8:39 AM (8)",
+  "directory": "044-woz-capital-1EWhW8wisH",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T12:56:36.637195+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 3328213,
+    "sha256": "c15484b502612b6132954031bc20c7b9fbc2ea76dbcfb4d1e66998860a534f3d",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T12:56:41.738021+00:00"
+  },
+  "title": "Avoid the trap of revenge trading. #trading.mp4",
+  "video_id": "1427636245637229",
+  "duration": 23.2,
+  "resolved_url": "https://m.facebook.com/watch/?v=1427636245637229&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.243531+00:00",
+  "review_method": "manual synthesis of the complete machine transcript and saved page caption"
+}

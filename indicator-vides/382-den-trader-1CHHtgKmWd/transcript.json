@@ -1,0 +1,24 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:31:08.955677+00:00",
+  "language": "en",
+  "language_probability": 0.7674152851104736,
+  "duration": 13.071375,
+  "segments": [
+    {
+      "start": 2.19,
+      "end": 3.59,
+      "text": "This shit knocked off the block",
+      "avg_logprob": -0.592,
+      "no_speech_prob": 0.651
+    },
+    {
+      "start": 3.59,
+      "end": 4.39,
+      "text": "Rock these bitches",
+      "avg_logprob": -0.592,
+      "no_speech_prob": 0.651
+    }
+  ]
+}

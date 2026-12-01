@@ -1,0 +1,24 @@
+{
+  "index": 413,
+  "creator": "Artybryjatma",
+  "url": "https://www.facebook.com/share/r/1DfqgvVuxq/",
+  "group": "9:17 AM (18)",
+  "directory": "413-artybryjatma-1DfqgvVuxq",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:19:28.475378+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 1236561,
+    "sha256": "4e7feb3aab48a39ca525a35eceebf5a37bd839fb6ae8f99ab8f6da2816071db8",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:22:54.757346+00:00"
+  },
+  "title": "94K views · 727 reactions | every day trading oscillator | Artybryjatma",
+  "video_id": "1063824719478960",
+  "duration": 22.151,
+  "resolved_url": "https://m.facebook.com/watch/?v=1063824719478960&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.347391+00:00",
+  "review_method": "manual synthesis of the complete saved transcript and caption with inspection of original chart frames; OCR checked against the images where material"
+}

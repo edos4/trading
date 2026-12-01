@@ -1,0 +1,1153 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "4 GOLD Trading Strategies",
+          "confidence": 0.9637
+        },
+        {
+          "text": "for Scalping, Day Trading,",
+          "confidence": 0.948
+        },
+        {
+          "text": "and Swing Trading (Proven",
+          "confidence": 0.9662
+        },
+        {
+          "text": "& Profitable).",
+          "confidence": 0.9479
+        },
+        {
+          "text": "af",
+          "confidence": 0.6882
+        },
+        {
+          "text": "I",
+          "confidence": 0.5561
+        }
+      ]
+    },
+    {
+      "seconds": 31.96,
+      "frame": "01-0031.96s.jpg",
+      "lines": [
+        {
+          "text": "4 GOLD Trading Strategies",
+          "confidence": 0.9606
+        },
+        {
+          "text": "for Scalping, Day Trading,",
+          "confidence": 0.9484
+        },
+        {
+          "text": "and Swing Trading (Proven",
+          "confidence": 0.9638
+        },
+        {
+          "text": "& Profitable).",
+          "confidence": 0.949
+        },
+        {
+          "text": "{",
+          "confidence": 0.6319
+        }
+      ]
+    },
+    {
+      "seconds": 63.91,
+      "frame": "02-0063.91s.jpg",
+      "lines": [
+        {
+          "text": "4 GOLD Trading Strategies",
+          "confidence": 0.9574
+        },
+        {
+          "text": "for Scalping, Day Trading,",
+          "confidence": 0.9405
+        },
+        {
+          "text": "and Swing Trading (Proven",
+          "confidence": 0.9647
+        },
+        {
+          "text": "& Profitable).",
+          "confidence": 0.9423
+        },
+        {
+          "text": "|",
+          "confidence": 0.8118
+        },
+        {
+          "text": "|",
+          "confidence": 0.6144
+        },
+        {
+          "text": "i",
+          "confidence": 0.6111
+        }
+      ]
+    },
+    {
+      "seconds": 95.87,
+      "frame": "03-0095.87s.jpg",
+      "lines": [
+        {
+          "text": "4 GOLD Trading Strategies",
+          "confidence": 0.9593
+        },
+        {
+          "text": "for Scalping, Day Trading,",
+          "confidence": 0.9365
+        },
+        {
+          "text": "and Swing Trading (Proven",
+          "confidence": 0.9629
+        },
+        {
+          "text": "& Profitable).",
+          "confidence": 0.9397
+        },
+        {
+          "text": "Resist:",
+          "confidence": 0.8335
+        },
+        {
+          "text": "Level",
+          "confidence": 0.9691
+        },
+        {
+          "text": "A\" 7",
+          "confidence": 0.7563
+        },
+        {
+          "text": "mM",
+          "confidence": 0.6238
+        },
+        {
+          "text": "i",
+          "confidence": 0.6371
+        }
+      ]
+    },
+    {
+      "seconds": 127.82,
+      "frame": "04-0127.82s.jpg",
+      "lines": [
+        {
+          "text": "4 GOLD Trading Strategies",
+          "confidence": 0.9591
+        },
+        {
+          "text": "for Scalping, Day Trading,",
+          "confidence": 0.9437
+        },
+        {
+          "text": "and Swing Trading (Proven",
+          "confidence": 0.9618
+        },
+        {
+          "text": "& Profitable).",
+          "confidence": 0.9423
+        },
+        {
+          "text": "|",
+          "confidence": 0.8261
+        },
+        {
+          "text": "|",
+          "confidence": 0.9593
+        },
+        {
+          "text": "i\" |",
+          "confidence": 0.6947
+        },
+        {
+          "text": "|",
+          "confidence": 0.751
+        },
+        {
+          "text": "|",
+          "confidence": 0.8749
+        }
+      ]
+    },
+    {
+      "seconds": 159.78,
+      "frame": "05-0159.78s.jpg",
+      "lines": [
+        {
+          "text": "4 GOLD Trading Strategies",
+          "confidence": 0.9602
+        },
+        {
+          "text": "for Scalping, Day Trading,",
+          "confidence": 0.9439
+        },
+        {
+          "text": "and Swing Trading (Proven",
+          "confidence": 0.9629
+        },
+        {
+          "text": "& Profitable).",
+          "confidence": 0.944
+        }
+      ]
+    },
+    {
+      "seconds": 191.73,
+      "frame": "06-0191.73s.jpg",
+      "lines": [
+        {
+          "text": "4 GOLD Trading Strategies",
+          "confidence": 0.9582
+        },
+        {
+          "text": "for Scalping, Day Trading,",
+          "confidence": 0.9365
+        },
+        {
+          "text": "and Swing Trading (Proven",
+          "confidence": 0.9638
+        },
+        {
+          "text": "& Profitable).",
+          "confidence": 0.9397
+        },
+        {
+          "text": "Wal",
+          "confidence": 0.6462
+        },
+        {
+          "text": "Support Level",
+          "confidence": 0.9376
+        },
+        {
+          "text": "‘Stop Hunt",
+          "confidence": 0.8458
+        }
+      ]
+    },
+    {
+      "seconds": 223.69,
+      "frame": "07-0223.69s.jpg",
+      "lines": [
+        {
+          "text": "4 GOLD Trading Strategies",
+          "confidence": 0.9574
+        },
+        {
+          "text": "for Scalping, Day Trading,",
+          "confidence": 0.9348
+        },
+        {
+          "text": "and Swing Trading (Proven",
+          "confidence": 0.9629
+        },
+        {
+          "text": "& Profitable).",
+          "confidence": 0.944
+        },
+        {
+          "text": "Pi",
+          "confidence": 0.6759
+        },
+        {
+          "text": "Rejection",
+          "confidence": 0.959
+        },
+        {
+          "text": "|",
+          "confidence": 0.7897
+        },
+        {
+          "text": "Uptrend",
+          "confidence": 0.93
+        }
+      ]
+    },
+    {
+      "seconds": 255.65,
+      "frame": "08-0255.65s.jpg",
+      "lines": [
+        {
+          "text": "4 GOLD Trading Strategies",
+          "confidence": 0.9649
+        },
+        {
+          "text": "for Scalping, Day Trading,",
+          "confidence": 0.9507
+        },
+        {
+          "text": "and Swing Trading (Proven",
+          "confidence": 0.965
+        },
+        {
+          "text": "& Profitable).",
+          "confidence": 0.949
+        },
+        {
+          "text": "2-RSI Divergence Trading Strategy",
+          "confidence": 0.9522
+        },
+        {
+          "text": "What if I told you there’s a way to catch market",
+          "confidence": 0.9549
+        },
+        {
+          "text": "reversals before they happen, using a simple",
+          "confidence": 0.964
+        },
+        {
+          "text": "but powerful tool ?",
+          "confidence": 0.9473
+        }
+      ]
+    },
+    {
+      "seconds": 287.6,
+      "frame": "09-0287.60s.jpg",
+      "lines": [
+        {
+          "text": "4 GOLD Trading Strategies",
+          "confidence": 0.9642
+        },
+        {
+          "text": "for Scalping, Day Trading,",
+          "confidence": 0.9439
+        },
+        {
+          "text": "and Swing Trading (Proven",
+          "confidence": 0.965
+        },
+        {
+          "text": "& Profitable).",
+          "confidence": 0.9488
+        }
+      ]
+    },
+    {
+      "seconds": 319.56,
+      "frame": "10-0319.56s.jpg",
+      "lines": [
+        {
+          "text": "4 GOLD Trading Strategies",
+          "confidence": 0.9652
+        },
+        {
+          "text": "for Scalping, Day Trading,",
+          "confidence": 0.9478
+        },
+        {
+          "text": "and Swing Trading (Proven",
+          "confidence": 0.9632
+        },
+        {
+          "text": "& Profitable).",
+          "confidence": 0.9495
+        }
+      ]
+    },
+    {
+      "seconds": 351.51,
+      "frame": "11-0351.51s.jpg",
+      "lines": [
+        {
+          "text": "4 GOLD Trading Strategies",
+          "confidence": 0.9602
+        },
+        {
+          "text": "for Scalping, Day Trading,",
+          "confidence": 0.9475
+        },
+        {
+          "text": "and Swing Trading (Proven",
+          "confidence": 0.9632
+        },
+        {
+          "text": "& Profitable).",
+          "confidence": 0.9503
+        },
+        {
+          "text": "Ayal il",
+          "confidence": 0.7049
+        },
+        {
+          "text": "Uptrend",
+          "confidence": 0.9174
+        }
+      ]
+    },
+    {
+      "seconds": 383.47,
+      "frame": "12-0383.47s.jpg",
+      "lines": [
+        {
+          "text": "4 GOLD Trading Strategies",
+          "confidence": 0.962
+        },
+        {
+          "text": "for Scalping, Day Trading,",
+          "confidence": 0.9466
+        },
+        {
+          "text": "and Swing Trading (Proven",
+          "confidence": 0.9617
+        },
+        {
+          "text": "& Profitable).",
+          "confidence": 0.9476
+        }
+      ]
+    },
+    {
+      "seconds": 415.42,
+      "frame": "13-0415.42s.jpg",
+      "lines": [
+        {
+          "text": "4 GOLD Trading Strategies",
+          "confidence": 0.9578
+        },
+        {
+          "text": "for Scalping, Day Trading,",
+          "confidence": 0.9455
+        },
+        {
+          "text": "and Swing Trading (Proven",
+          "confidence": 0.9628
+        },
+        {
+          "text": "& Profitable).",
+          "confidence": 0.9488
+        },
+        {
+          "text": "R",
+          "confidence": 0.5826
+        }
+      ]
+    },
+    {
+      "seconds": 447.38,
+      "frame": "14-0447.38s.jpg",
+      "lines": [
+        {
+          "text": "4 GOLD Trading Strategies",
+          "confidence": 0.9568
+        },
+        {
+          "text": "for Scalping, Day Trading,",
+          "confidence": 0.9477
+        },
+        {
+          "text": "and Swing Trading (Proven",
+          "confidence": 0.9629
+        },
+        {
+          "text": "& Profitable).",
+          "confidence": 0.9503
+        }
+      ]
+    },
+    {
+      "seconds": 479.34,
+      "frame": "15-0479.34s.jpg",
+      "lines": [
+        {
+          "text": "4 GOLD Trading Strategies",
+          "confidence": 0.958
+        },
+        {
+          "text": "for Scalping, Day Trading,",
+          "confidence": 0.9442
+        },
+        {
+          "text": "and Swing Trading (Proven",
+          "confidence": 0.9618
+        },
+        {
+          "text": "& Profitable).",
+          "confidence": 0.9503
+        },
+        {
+          "text": "Supply Zone",
+          "confidence": 0.9637
+        },
+        {
+          "text": "Rejectior",
+          "confidence": 0.9216
+        },
+        {
+          "text": "nl",
+          "confidence": 0.6913
+        },
+        {
+          "text": "i",
+          "confidence": 0.7278
+        },
+        {
+          "text": "Rang",
+          "confidence": 0.9636
+        },
+        {
+          "text": "Market",
+          "confidence": 0.9627
+        }
+      ]
+    },
+    {
+      "seconds": 511.29,
+      "frame": "16-0511.29s.jpg",
+      "lines": [
+        {
+          "text": "4 GOLD Trading Strategies",
+          "confidence": 0.9632
+        },
+        {
+          "text": "for Scalping, Day Trading,",
+          "confidence": 0.945
+        },
+        {
+          "text": "and Swing Trading (Proven",
+          "confidence": 0.9633
+        },
+        {
+          "text": "& Profitable).",
+          "confidence": 0.949
+        }
+      ]
+    },
+    {
+      "seconds": 543.25,
+      "frame": "17-0543.25s.jpg",
+      "lines": [
+        {
+          "text": "4 GOLD Trading Strategies",
+          "confidence": 0.9613
+        },
+        {
+          "text": "for Scalping, Day Trading,",
+          "confidence": 0.9486
+        },
+        {
+          "text": "and Swing Trading (Proven",
+          "confidence": 0.9648
+        },
+        {
+          "text": "& Profitable).",
+          "confidence": 0.9488
+        },
+        {
+          "text": "i",
+          "confidence": 0.7999
+        },
+        {
+          "text": "\\",
+          "confidence": 0.7667
+        },
+        {
+          "text": "Should you connect the",
+          "confidence": 0.9655
+        },
+        {
+          "text": "or the candle bodies ?",
+          "confidence": 0.953
+        },
+        {
+          "text": "wicks, the candle closes,",
+          "confidence": 0.9639
+        }
+      ]
+    },
+    {
+      "seconds": 575.2,
+      "frame": "18-0575.20s.jpg",
+      "lines": [
+        {
+          "text": "4 GOLD Trading Strategies",
+          "confidence": 0.9627
+        },
+        {
+          "text": "for Scalping, Day Trading,",
+          "confidence": 0.9472
+        },
+        {
+          "text": "and Swing Trading (Proven",
+          "confidence": 0.9572
+        },
+        {
+          "text": "& Profitable).",
+          "confidence": 0.9497
+        },
+        {
+          "text": "qq",
+          "confidence": 0.6718
+        },
+        {
+          "text": "wr",
+          "confidence": 0.7079
+        },
+        {
+          "text": "©)",
+          "confidence": 0.7124
+        }
+      ]
+    },
+    {
+      "seconds": 607.16,
+      "frame": "19-0607.16s.jpg",
+      "lines": [
+        {
+          "text": "4 GOLD Trading Strategies",
+          "confidence": 0.9597
+        },
+        {
+          "text": "for Scalping, Day Trading,",
+          "confidence": 0.948
+        },
+        {
+          "text": "and Swing Trading (Proven",
+          "confidence": 0.9621
+        },
+        {
+          "text": "& Profitable).",
+          "confidence": 0.9483
+        },
+        {
+          "text": "-Identify the trend",
+          "confidence": 0.9494
+        },
+        {
+          "text": "-Wait for a confirmation",
+          "confidence": 0.9472
+        },
+        {
+          "text": "\\",
+          "confidence": 0.9207
+        },
+        {
+          "text": "|",
+          "confidence": 0.8978
+        },
+        {
+          "text": "-Check the higher time frame",
+          "confidence": 0.9542
+        }
+      ]
+    },
+    {
+      "seconds": 639.11,
+      "frame": "20-0639.11s.jpg",
+      "lines": [
+        {
+          "text": "4 GOLD Trading Strategies",
+          "confidence": 0.9601
+        },
+        {
+          "text": "for Scalping, Day Trading,",
+          "confidence": 0.9485
+        },
+        {
+          "text": "and Swing Trading (Proven",
+          "confidence": 0.9633
+        },
+        {
+          "text": "& Profitable).",
+          "confidence": 0.9499
+        },
+        {
+          "text": "iy",
+          "confidence": 0.5696
+        },
+        {
+          "text": "| |",
+          "confidence": 0.6986
+        },
+        {
+          "text": "ty",
+          "confidence": 0.6215
+        }
+      ]
+    },
+    {
+      "seconds": 671.07,
+      "frame": "21-0671.07s.jpg",
+      "lines": [
+        {
+          "text": "4 GOLD Trading Strategies",
+          "confidence": 0.9568
+        },
+        {
+          "text": "for Scalping, Day Trading,",
+          "confidence": 0.9477
+        },
+        {
+          "text": "and Swing Trading (Proven",
+          "confidence": 0.9629
+        },
+        {
+          "text": "& Profitable).",
+          "confidence": 0.9503
+        },
+        {
+          "text": "‘i",
+          "confidence": 0.5684
+        }
+      ]
+    },
+    {
+      "seconds": 703.03,
+      "frame": "22-0703.03s.jpg",
+      "lines": [
+        {
+          "text": "4 GOLD Trading Strategies",
+          "confidence": 0.9581
+        },
+        {
+          "text": "for Scalping, Day Trading,",
+          "confidence": 0.9492
+        },
+        {
+          "text": "and Swing Trading (Proven",
+          "confidence": 0.9652
+        },
+        {
+          "text": "& Profitable).",
+          "confidence": 0.9489
+        },
+        {
+          "text": "i |",
+          "confidence": 0.7682
+        }
+      ]
+    },
+    {
+      "seconds": 734.98,
+      "frame": "23-0734.98s.jpg",
+      "lines": [
+        {
+          "text": "4 GOLD Trading Strategies",
+          "confidence": 0.9608
+        },
+        {
+          "text": "for Scalping, Day Trading,",
+          "confidence": 0.9392
+        },
+        {
+          "text": "and Swing Trading (Proven",
+          "confidence": 0.9626
+        },
+        {
+          "text": "& Profitable).",
+          "confidence": 0.9421
+        },
+        {
+          "text": "i i!",
+          "confidence": 0.742
+        },
+        {
+          "text": "i\"",
+          "confidence": 0.7187
+        },
+        {
+          "text": "I",
+          "confidence": 0.5892
+        },
+        {
+          "text": "|",
+          "confidence": 0.8693
+        },
+        {
+          "text": "7",
+          "confidence": 0.7203
+        }
+      ]
+    },
+    {
+      "seconds": 766.94,
+      "frame": "24-0766.94s.jpg",
+      "lines": [
+        {
+          "text": "4 GOLD Trading Strategies",
+          "confidence": 0.9609
+        },
+        {
+          "text": "for Scalping, Day Trading,",
+          "confidence": 0.9473
+        },
+        {
+          "text": "and Swing Trading (Proven",
+          "confidence": 0.962
+        },
+        {
+          "text": "& Profitable).",
+          "confidence": 0.9499
+        },
+        {
+          "text": "Lt",
+          "confidence": 0.6485
+        },
+        {
+          "text": "|",
+          "confidence": 0.8801
+        }
+      ]
+    },
+    {
+      "seconds": 798.89,
+      "frame": "25-0798.89s.jpg",
+      "lines": [
+        {
+          "text": "4 GOLD Trading Strategies",
+          "confidence": 0.9633
+        },
+        {
+          "text": "for Scalping, Day Trading,",
+          "confidence": 0.9437
+        },
+        {
+          "text": "and Swing Trading (Proven",
+          "confidence": 0.9622
+        },
+        {
+          "text": "& Profitable)",
+          "confidence": 0.9484
+        },
+        {
+          "text": "-You",
+          "confidence": 0.7926
+        },
+        {
+          "text": "cor",
+          "confidence": 0.7337
+        }
+      ]
+    },
+    {
+      "seconds": 830.85,
+      "frame": "26-0830.85s.jpg",
+      "lines": [
+        {
+          "text": "4 GOLD Trading Strategies",
+          "confidence": 0.9608
+        },
+        {
+          "text": "for Scalping, Day Trading,",
+          "confidence": 0.9467
+        },
+        {
+          "text": "and Swing Trading (Proven",
+          "confidence": 0.9647
+        },
+        {
+          "text": "& Profitable).",
+          "confidence": 0.9499
+        },
+        {
+          "text": "jul",
+          "confidence": 0.723
+        },
+        {
+          "text": "/ ‘4, hy",
+          "confidence": 0.6761
+        }
+      ]
+    },
+    {
+      "seconds": 862.8,
+      "frame": "27-0862.80s.jpg",
+      "lines": [
+        {
+          "text": "4 GOLD Trading Strategies",
+          "confidence": 0.9581
+        },
+        {
+          "text": "for Scalping, Day Trading,",
+          "confidence": 0.9471
+        },
+        {
+          "text": "and Swing Trading (Proven",
+          "confidence": 0.9618
+        },
+        {
+          "text": "& Profitable).",
+          "confidence": 0.9491
+        },
+        {
+          "text": "id",
+          "confidence": 0.8345
+        }
+      ]
+    },
+    {
+      "seconds": 894.76,
+      "frame": "28-0894.76s.jpg",
+      "lines": [
+        {
+          "text": "4 GOLD Trading Strategies",
+          "confidence": 0.9573
+        },
+        {
+          "text": "for Scalping, Day Trading,",
+          "confidence": 0.9483
+        },
+        {
+          "text": "and Swing Trading (Proven",
+          "confidence": 0.963
+        },
+        {
+          "text": "& Profitable).",
+          "confidence": 0.9496
+        },
+        {
+          "text": "Double Top.",
+          "confidence": 0.7886
+        },
+        {
+          "text": "Wy",
+          "confidence": 0.6686
+        },
+        {
+          "text": "|!",
+          "confidence": 0.652
+        }
+      ]
+    },
+    {
+      "seconds": 926.72,
+      "frame": "29-0926.72s.jpg",
+      "lines": [
+        {
+          "text": "4 GOLD Trading Strategies",
+          "confidence": 0.9535
+        },
+        {
+          "text": "for Scalping, Day Trading,",
+          "confidence": 0.9478
+        },
+        {
+          "text": "and Swing Trading (Proven",
+          "confidence": 0.9628
+        },
+        {
+          "text": "& Profitable).",
+          "confidence": 0.948
+        },
+        {
+          "text": "Ww",
+          "confidence": 0.6337
+        },
+        {
+          "text": "iil",
+          "confidence": 0.754
+        },
+        {
+          "text": "te",
+          "confidence": 0.5855
+        }
+      ]
+    },
+    {
+      "seconds": 958.67,
+      "frame": "30-0958.67s.jpg",
+      "lines": [
+        {
+          "text": "4 GOLD Trading Strategies",
+          "confidence": 0.9605
+        },
+        {
+          "text": "for Scalping, Day Trading,",
+          "confidence": 0.9485
+        },
+        {
+          "text": "and Swing Trading (Proven",
+          "confidence": 0.9633
+        },
+        {
+          "text": "& Profitable).",
+          "confidence": 0.9499
+        },
+        {
+          "text": "Double Top Liquidity sweep",
+          "confidence": 0.9059
+        },
+        {
+          "text": "il",
+          "confidence": 0.7178
+        },
+        {
+          "text": "|",
+          "confidence": 0.8591
+        }
+      ]
+    },
+    {
+      "seconds": 990.63,
+      "frame": "31-0990.63s.jpg",
+      "lines": [
+        {
+          "text": "4 GOLD Trading Strategies",
+          "confidence": 0.9619
+        },
+        {
+          "text": "for Scalping, Day Trading,",
+          "confidence": 0.9503
+        },
+        {
+          "text": "and Swing Trading (Proven",
+          "confidence": 0.9622
+        },
+        {
+          "text": "& Profitable).",
+          "confidence": 0.9491
+        },
+        {
+          "text": "tl",
+          "confidence": 0.8354
+        },
+        {
+          "text": "Breaker Block",
+          "confidence": 0.9506
+        },
+        {
+          "text": "il",
+          "confidence": 0.7333
+        },
+        {
+          "text": "il",
+          "confidence": 0.6398
+        },
+        {
+          "text": "B",
+          "confidence": 0.6591
+        },
+        {
+          "text": "Order Block",
+          "confidence": 0.9664
+        },
+        {
+          "text": "A",
+          "confidence": 0.723
+        }
+      ]
+    },
+    {
+      "seconds": 1022.58,
+      "frame": "32-1022.58s.jpg",
+      "lines": [
+        {
+          "text": "4 GOLD Trading Strategies",
+          "confidence": 0.9568
+        },
+        {
+          "text": "for Scalping, Day Trading,",
+          "confidence": 0.9477
+        },
+        {
+          "text": "and Swing Trading (Proven",
+          "confidence": 0.9629
+        },
+        {
+          "text": "& Profitable).",
+          "confidence": 0.9503
+        },
+        {
+          "text": "|",
+          "confidence": 0.9381
+        },
+        {
+          "text": "|",
+          "confidence": 0.9626
+        },
+        {
+          "text": "|",
+          "confidence": 0.8008
+        }
+      ]
+    },
+    {
+      "seconds": 1054.54,
+      "frame": "33-1054.54s.jpg",
+      "lines": [
+        {
+          "text": "4 GOLD Trading Strategies",
+          "confidence": 0.9624
+        },
+        {
+          "text": "for Scalping, Day Trading,",
+          "confidence": 0.9424
+        },
+        {
+          "text": "and Swing Trading (Proven",
+          "confidence": 0.9639
+        },
+        {
+          "text": "& Profitable).",
+          "confidence": 0.9497
+        },
+        {
+          "text": "To",
+          "confidence": 0.9667
+        }
+      ]
+    },
+    {
+      "seconds": 1086.49,
+      "frame": "34-1086.49s.jpg",
+      "lines": [
+        {
+          "text": "4 GOLD Trading Strategies",
+          "confidence": 0.9617
+        },
+        {
+          "text": "for Scalping, Day Trading,",
+          "confidence": 0.946
+        },
+        {
+          "text": "and Swing Trading (Proven",
+          "confidence": 0.9619
+        },
+        {
+          "text": "& Profitable).",
+          "confidence": 0.949
+        }
+      ]
+    },
+    {
+      "seconds": 1118.45,
+      "frame": "35-1118.45s.jpg",
+      "lines": [
+        {
+          "text": "4 GOLD Trading Strategies",
+          "confidence": 0.9629
+        },
+        {
+          "text": "for Scalping, Day Trading,",
+          "confidence": 0.9453
+        },
+        {
+          "text": "and Swing Trading (Proven",
+          "confidence": 0.9623
+        },
+        {
+          "text": "& Profitable).",
+          "confidence": 0.9469
+        },
+        {
+          "text": "sm",
+          "confidence": 0.5647
+        },
+        {
+          "text": "J",
+          "confidence": 0.6265
+        },
+        {
+          "text": "1",
+          "confidence": 0.5694
+        }
+      ]
+    }
+  ]
+}

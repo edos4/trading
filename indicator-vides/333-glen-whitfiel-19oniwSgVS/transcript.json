@@ -1,0 +1,38 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:29:31.247991+00:00",
+  "language": "en",
+  "language_probability": 0.8733053803443909,
+  "duration": 11.1851875,
+  "segments": [
+    {
+      "start": 0.59,
+      "end": 2.59,
+      "text": "I don't know why I was fucking afraid.",
+      "avg_logprob": -0.806,
+      "no_speech_prob": 0.142
+    },
+    {
+      "start": 2.59,
+      "end": 3.59,
+      "text": "Body pressure.",
+      "avg_logprob": -0.806,
+      "no_speech_prob": 0.142
+    },
+    {
+      "start": 3.59,
+      "end": 4.59,
+      "text": "Ready?",
+      "avg_logprob": -0.806,
+      "no_speech_prob": 0.142
+    },
+    {
+      "start": 4.59,
+      "end": 7.59,
+      "text": "This is the power of a god.",
+      "avg_logprob": -0.806,
+      "no_speech_prob": 0.142
+    }
+  ]
+}

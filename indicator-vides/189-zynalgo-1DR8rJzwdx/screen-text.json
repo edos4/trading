@@ -1,0 +1,213 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "You",
+          "confidence": 0.8484
+        },
+        {
+          "text": "| 5m | |",
+          "confidence": 0.8579
+        },
+        {
+          "text": "|",
+          "confidence": 0.931
+        },
+        {
+          "text": "4,347.36 |",
+          "confidence": 0.9579
+        },
+        {
+          "text": "BUY",
+          "confidence": 0.9383
+        },
+        {
+          "text": "|",
+          "confidence": 0.9182
+        },
+        {
+          "text": "Trendline V5.0 [ZynAlgo]",
+          "confidence": 0.9106
+        },
+        {
+          "text": "Scalper Pro v4.1 [ZynAlgo]",
+          "confidence": 0.9125
+        },
+        {
+          "text": "Ze",
+          "confidence": 0.635
+        }
+      ]
+    },
+    {
+      "seconds": 1.77,
+      "frame": "01-0001.77s.jpg",
+      "lines": [
+        {
+          "text": "Don",
+          "confidence": 0.9617
+        },
+        {
+          "text": "at",
+          "confidence": 0.9395
+        },
+        {
+          "text": "Indicator,",
+          "confidence": 0.7929
+        },
+        {
+          "text": "11",
+          "confidence": 0.87
+        },
+        {
+          "text": "XAUUSD",
+          "confidence": 0.9135
+        },
+        {
+          "text": "| Indicator:",
+          "confidence": 0.6985
+        },
+        {
+          "text": "|",
+          "confidence": 0.8877
+        },
+        {
+          "text": "Trendlir",
+          "confidence": 0.8482
+        },
+        {
+          "text": "o] F",
+          "confidence": 0.7894
+        },
+        {
+          "text": "|",
+          "confidence": 0.7663
+        },
+        {
+          "text": "Scalper Pro v4.1",
+          "confidence": 0.9433
+        }
+      ]
+    },
+    {
+      "seconds": 3.54,
+      "frame": "02-0003.54s.jpg",
+      "lines": [
+        {
+          "text": "You Probably Don’t",
+          "confidence": 0.961
+        },
+        {
+          "text": "Need Another Indicator",
+          "confidence": 0.9571
+        },
+        {
+          "text": "NG",
+          "confidence": 0.8164
+        },
+        {
+          "text": "i",
+          "confidence": 0.6679
+        },
+        {
+          "text": "17",
+          "confidence": 0.8223
+        },
+        {
+          "text": "Thu 13 Feb\"14 07:21",
+          "confidence": 0.7663
+        },
+        {
+          "text": "\\7",
+          "confidence": 0.7298
+        },
+        {
+          "text": "20",
+          "confidence": 0.9692
+        }
+      ]
+    },
+    {
+      "seconds": 5.31,
+      "frame": "03-0005.31s.jpg",
+      "lines": [
+        {
+          "text": "You Probably Don’t",
+          "confidence": 0.956
+        },
+        {
+          "text": "—",
+          "confidence": 0.6534
+        },
+        {
+          "text": "Need Another Indicator",
+          "confidence": 0.957
+        }
+      ]
+    },
+    {
+      "seconds": 7.08,
+      "frame": "04-0007.08s.jpg",
+      "lines": [
+        {
+          "text": "=",
+          "confidence": 0.946
+        },
+        {
+          "text": "You Probably Don’",
+          "confidence": 0.9541
+        },
+        {
+          "text": "Need Another Indicato",
+          "confidence": 0.9299
+        }
+      ]
+    },
+    {
+      "seconds": 8.85,
+      "frame": "05-0008.85s.jpg",
+      "lines": [
+        {
+          "text": "You Probably",
+          "confidence": 0.9649
+        },
+        {
+          "text": "Don’t",
+          "confidence": 0.9561
+        },
+        {
+          "text": "Need Another Indicator",
+          "confidence": 0.9365
+        }
+      ]
+    },
+    {
+      "seconds": 10.61,
+      "frame": "06-0010.61s.jpg",
+      "lines": [
+        {
+          "text": "Need Another Indicator",
+          "confidence": 0.9623
+        }
+      ]
+    },
+    {
+      "seconds": 12.38,
+      "frame": "07-0012.38s.jpg",
+      "lines": [
+        {
+          "text": "You Probably Don’t",
+          "confidence": 0.9415
+        },
+        {
+          "text": "“Need Another Indicator",
+          "confidence": 0.8343
+        }
+      ]
+    }
+  ]
+}

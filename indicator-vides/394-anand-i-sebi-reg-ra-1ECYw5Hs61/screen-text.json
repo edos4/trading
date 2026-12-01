@@ -1,0 +1,1465 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "DAY 216",
+          "confidence": 0.9507
+        },
+        {
+          "text": "VWAP+MAGD",
+          "confidence": 0.7085
+        },
+        {
+          "text": "—— TREND + MOMENTUM = HIGH PROBABILITY TRADES ——",
+          "confidence": 0.9232
+        },
+        {
+          "text": "Uptrend Continues",
+          "confidence": 0.9389
+        },
+        {
+          "text": "(Price above",
+          "confidence": 0.9627
+        },
+        {
+          "text": "@ TRADING IDEA",
+          "confidence": 0.9264
+        },
+        {
+          "text": "SETUP",
+          "confidence": 0.9686
+        },
+        {
+          "text": "@ Use VWAP to identify",
+          "confidence": 0.9158
+        },
+        {
+          "text": "VWAP",
+          "confidence": 0.9211
+        },
+        {
+          "text": "@ Look for MACD",
+          "confidence": 0.9027
+        },
+        {
+          "text": "(Trend Fitter)",
+          "confidence": 0.883
+        },
+        {
+          "text": "crossover",
+          "confidence": 0.9667
+        },
+        {
+          "text": "@ Enter in the direction",
+          "confidence": 0.9431
+        },
+        {
+          "text": "JAP + MACD",
+          "confidence": 0.903
+        },
+        {
+          "text": "of the tren",
+          "confidence": 0.9548
+        },
+        {
+          "text": "Bullish Crossover)",
+          "confidence": 0.9675
+        },
+        {
+          "text": "WHY IT MATTERS:",
+          "confidence": 0.9641
+        },
+        {
+          "text": "Confirms trend",
+          "confidence": 0.9455
+        },
+        {
+          "text": "and momentum",
+          "confidence": 0.9383
+        },
+        {
+          "text": "Reduces false signals",
+          "confidence": 0.9589
+        },
+        {
+          "text": "Helps capture",
+          "confidence": 0.9549
+        },
+        {
+          "text": "MI",
+          "confidence": 0.6116
+        },
+        {
+          "text": "strong moves",
+          "confidence": 0.967
+        },
+        {
+          "text": "MACD (12, 26, 9)",
+          "confidence": 0.9504
+        },
+        {
+          "text": "Bearish Crossover",
+          "confidence": 0.9673
+        },
+        {
+          "text": "Signal)",
+          "confidence": 0.96
+        },
+        {
+          "text": "Bullish",
+          "confidence": 0.6459
+        },
+        {
+          "text": "(Buy Signal)",
+          "confidence": 0.9678
+        },
+        {
+          "text": "Histogram",
+          "confidence": 0.909
+        },
+        {
+          "text": "— Signal Line",
+          "confidence": 0.8698
+        },
+        {
+          "text": "SIGNALS",
+          "confidence": 0.9343
+        },
+        {
+          "text": "(Above VWAP + MACD Bullish)",
+          "confidence": 0.9154
+        },
+        {
+          "text": "(Below VWAP + MACD Bearish)",
+          "confidence": 0.9265
+        },
+        {
+          "text": "@ Price above",
+          "confidence": 0.9357
+        },
+        {
+          "text": "@ Price below VWAP",
+          "confidence": 0.9215
+        },
+        {
+          "text": "@ MACD bullish crossover",
+          "confidence": 0.8988
+        },
+        {
+          "text": "@ MACD bearish crossover",
+          "confidence": 0.9062
+        },
+        {
+          "text": "@ Histogram tums positive",
+          "confidence": 0.9298
+        },
+        {
+          "text": "@ Histogram turns negative",
+          "confidence": 0.9432
+        },
+        {
+          "text": "@ Strong green candles with volume",
+          "confidence": 0.9104
+        },
+        {
+          "text": "@ Strong red candles with volume",
+          "confidence": 0.9346
+        },
+        {
+          "text": "Anand J Chaudhari, reg. No:",
+          "confidence": 0.7944
+        }
+      ]
+    },
+    {
+      "seconds": 0.7,
+      "frame": "01-0000.70s.jpg",
+      "lines": [
+        {
+          "text": "DAY 216",
+          "confidence": 0.9507
+        },
+        {
+          "text": "VWAP+MAGD",
+          "confidence": 0.7085
+        },
+        {
+          "text": "—— TREND + MOMENTUM = HIGH PROBABILITY TRADES ——",
+          "confidence": 0.9232
+        },
+        {
+          "text": "Uptrend Continues",
+          "confidence": 0.9389
+        },
+        {
+          "text": "(Price above",
+          "confidence": 0.9627
+        },
+        {
+          "text": "@ TRADING IDEA",
+          "confidence": 0.9264
+        },
+        {
+          "text": "SETUP",
+          "confidence": 0.9686
+        },
+        {
+          "text": "@ Use VWAP to identify",
+          "confidence": 0.9158
+        },
+        {
+          "text": "VWAP",
+          "confidence": 0.9211
+        },
+        {
+          "text": "@ Look for MACD",
+          "confidence": 0.9027
+        },
+        {
+          "text": "(Trend Fitter)",
+          "confidence": 0.883
+        },
+        {
+          "text": "crossover",
+          "confidence": 0.9667
+        },
+        {
+          "text": "@ Enter in the direction",
+          "confidence": 0.9431
+        },
+        {
+          "text": "JAP + MACD",
+          "confidence": 0.903
+        },
+        {
+          "text": "of the tren",
+          "confidence": 0.9548
+        },
+        {
+          "text": "Bullish Crossover)",
+          "confidence": 0.9675
+        },
+        {
+          "text": "WHY IT MATTERS:",
+          "confidence": 0.9641
+        },
+        {
+          "text": "Confirms trend",
+          "confidence": 0.9455
+        },
+        {
+          "text": "and momentum",
+          "confidence": 0.9383
+        },
+        {
+          "text": "Reduces false signals",
+          "confidence": 0.9589
+        },
+        {
+          "text": "Helps capture",
+          "confidence": 0.9549
+        },
+        {
+          "text": "MI",
+          "confidence": 0.6116
+        },
+        {
+          "text": "strong moves",
+          "confidence": 0.967
+        },
+        {
+          "text": "MACD (12, 26, 9)",
+          "confidence": 0.9504
+        },
+        {
+          "text": "Bearish Crossover",
+          "confidence": 0.9673
+        },
+        {
+          "text": "Signal)",
+          "confidence": 0.96
+        },
+        {
+          "text": "Bullish",
+          "confidence": 0.6459
+        },
+        {
+          "text": "(Buy Signal)",
+          "confidence": 0.9678
+        },
+        {
+          "text": "Histogram",
+          "confidence": 0.909
+        },
+        {
+          "text": "— Signal Line",
+          "confidence": 0.8698
+        },
+        {
+          "text": "SIGNALS",
+          "confidence": 0.9343
+        },
+        {
+          "text": "(Above VWAP + MACD Bullish)",
+          "confidence": 0.9154
+        },
+        {
+          "text": "(Below VWAP + MACD Bearish)",
+          "confidence": 0.9265
+        },
+        {
+          "text": "@ Price above",
+          "confidence": 0.9357
+        },
+        {
+          "text": "@ Price below VWAP",
+          "confidence": 0.9215
+        },
+        {
+          "text": "@ MACD bullish crossover",
+          "confidence": 0.8988
+        },
+        {
+          "text": "@ MACD bearish crossover",
+          "confidence": 0.9062
+        },
+        {
+          "text": "@ Histogram tums positive",
+          "confidence": 0.9298
+        },
+        {
+          "text": "@ Histogram turns negative",
+          "confidence": 0.9432
+        },
+        {
+          "text": "@ Strong green candles with volume",
+          "confidence": 0.9104
+        },
+        {
+          "text": "@ Strong red candles with volume",
+          "confidence": 0.9346
+        },
+        {
+          "text": "Anand J Chaudhari, reg. No:",
+          "confidence": 0.7944
+        }
+      ]
+    },
+    {
+      "seconds": 1.4,
+      "frame": "02-0001.40s.jpg",
+      "lines": [
+        {
+          "text": "DAY 216",
+          "confidence": 0.9433
+        },
+        {
+          "text": "AP+MACD",
+          "confidence": 0.7458
+        },
+        {
+          "text": "—— TREND + MOMENTUM = HIGH PROBABILITY TRADES ——",
+          "confidence": 0.9228
+        },
+        {
+          "text": "Uptrend Continues",
+          "confidence": 0.9355
+        },
+        {
+          "text": "(Price above",
+          "confidence": 0.9661
+        },
+        {
+          "text": "@ TRADING IDEA",
+          "confidence": 0.9361
+        },
+        {
+          "text": "SETUP",
+          "confidence": 0.8233
+        },
+        {
+          "text": "@ Use VWAP to identify",
+          "confidence": 0.913
+        },
+        {
+          "text": "@ Look for MACD",
+          "confidence": 0.8451
+        },
+        {
+          "text": "(Trend Filter)",
+          "confidence": 0.863
+        },
+        {
+          "text": "VWAP",
+          "confidence": 0.9222
+        },
+        {
+          "text": "crossover",
+          "confidence": 0.9654
+        },
+        {
+          "text": "@ Enter in the direction",
+          "confidence": 0.9419
+        },
+        {
+          "text": "JAP + MACD",
+          "confidence": 0.9291
+        },
+        {
+          "text": "of the tren",
+          "confidence": 0.9587
+        },
+        {
+          "text": "Bullish Crossover)",
+          "confidence": 0.9658
+        },
+        {
+          "text": "WHY IT MATTERS:",
+          "confidence": 0.9634
+        },
+        {
+          "text": "Confirms trend",
+          "confidence": 0.9512
+        },
+        {
+          "text": "and momentum",
+          "confidence": 0.9499
+        },
+        {
+          "text": "Reduces false signals",
+          "confidence": 0.9536
+        },
+        {
+          "text": "MI",
+          "confidence": 0.5937
+        },
+        {
+          "text": "Helps capture",
+          "confidence": 0.9591
+        },
+        {
+          "text": "Ty",
+          "confidence": 0.5659
+        },
+        {
+          "text": "strong moves",
+          "confidence": 0.9689
+        },
+        {
+          "text": "MACD (12, 26, 9)",
+          "confidence": 0.9507
+        },
+        {
+          "text": "Bearish Crossover",
+          "confidence": 0.9664
+        },
+        {
+          "text": "Bullish",
+          "confidence": 0.9683
+        },
+        {
+          "text": "Signal)",
+          "confidence": 0.966
+        },
+        {
+          "text": "(Buy Signal)",
+          "confidence": 0.9603
+        },
+        {
+          "text": "— Signal Line",
+          "confidence": 0.8764
+        },
+        {
+          "text": "Histogram",
+          "confidence": 0.9232
+        },
+        {
+          "text": "SIGNALS",
+          "confidence": 0.9568
+        },
+        {
+          "text": "(Above VWAP + MACD Bullish)",
+          "confidence": 0.9144
+        },
+        {
+          "text": "(Below VWAP + MACD Bearish)",
+          "confidence": 0.922
+        },
+        {
+          "text": "@ Price above",
+          "confidence": 0.9445
+        },
+        {
+          "text": "x)",
+          "confidence": 0.6106
+        },
+        {
+          "text": "@ Price below VWAP",
+          "confidence": 0.9199
+        },
+        {
+          "text": "@ MACD bullish crossover",
+          "confidence": 0.901
+        },
+        {
+          "text": "@ MACD bearish crossover",
+          "confidence": 0.9165
+        },
+        {
+          "text": "@ Histogram tums positive",
+          "confidence": 0.9213
+        },
+        {
+          "text": "@ Strong green candles with volume",
+          "confidence": 0.9081
+        },
+        {
+          "text": "@ Histogram turns negative",
+          "confidence": 0.9463
+        },
+        {
+          "text": "@ Strong red candles with volume",
+          "confidence": 0.9401
+        },
+        {
+          "text": "Anand J Chaudhari, peg,",
+          "confidence": 0.8663
+        }
+      ]
+    },
+    {
+      "seconds": 2.09,
+      "frame": "03-0002.09s.jpg",
+      "lines": [
+        {
+          "text": "DAY 216",
+          "confidence": 0.9437
+        },
+        {
+          "text": "AP+MACD",
+          "confidence": 0.8992
+        },
+        {
+          "text": "—— TREND + MOMENTUM = HIGH PROBABILITY TRADES ——",
+          "confidence": 0.9292
+        },
+        {
+          "text": "Uptrend Continues",
+          "confidence": 0.936
+        },
+        {
+          "text": "(Price above",
+          "confidence": 0.9683
+        },
+        {
+          "text": "@ TRADING IDEA",
+          "confidence": 0.921
+        },
+        {
+          "text": "SETUP",
+          "confidence": 0.9687
+        },
+        {
+          "text": "@ Use VWAP to identify",
+          "confidence": 0.9196
+        },
+        {
+          "text": "afl",
+          "confidence": 0.613
+        },
+        {
+          "text": "@ Look for MACD",
+          "confidence": 0.8873
+        },
+        {
+          "text": "(Trend Fitter)",
+          "confidence": 0.9363
+        },
+        {
+          "text": "VWAP",
+          "confidence": 0.8593
+        },
+        {
+          "text": "crossover",
+          "confidence": 0.9628
+        },
+        {
+          "text": "@ Enter in the direction",
+          "confidence": 0.9428
+        },
+        {
+          "text": "JAP + MACD",
+          "confidence": 0.9241
+        },
+        {
+          "text": "of the tren",
+          "confidence": 0.9459
+        },
+        {
+          "text": "Bullish Crossover)",
+          "confidence": 0.9657
+        },
+        {
+          "text": "WHY IT MATTERS:",
+          "confidence": 0.9637
+        },
+        {
+          "text": "Confirms trend",
+          "confidence": 0.9479
+        },
+        {
+          "text": "and momentum",
+          "confidence": 0.9448
+        },
+        {
+          "text": "Reduces false signals",
+          "confidence": 0.9601
+        },
+        {
+          "text": "MI",
+          "confidence": 0.5725
+        },
+        {
+          "text": "Helps capture",
+          "confidence": 0.9654
+        },
+        {
+          "text": "strong moves",
+          "confidence": 0.9692
+        },
+        {
+          "text": "MACD (12, 26, 9)",
+          "confidence": 0.949
+        },
+        {
+          "text": "Bearish Crossover",
+          "confidence": 0.9625
+        },
+        {
+          "text": "Bullish",
+          "confidence": 0.9678
+        },
+        {
+          "text": "(Sell Signal)",
+          "confidence": 0.9419
+        },
+        {
+          "text": "(Buy Signal)",
+          "confidence": 0.9672
+        },
+        {
+          "text": "— Signal Line",
+          "confidence": 0.8899
+        },
+        {
+          "text": "Histogram",
+          "confidence": 0.922
+        },
+        {
+          "text": "—",
+          "confidence": 0.7606
+        },
+        {
+          "text": "SIGNALS",
+          "confidence": 0.9304
+        },
+        {
+          "text": "(Above VWAP + MACD Bullish)",
+          "confidence": 0.9148
+        },
+        {
+          "text": "(Below VWAP + MACD Bearish)",
+          "confidence": 0.9277
+        },
+        {
+          "text": "@ Price above VWAP",
+          "confidence": 0.8832
+        },
+        {
+          "text": "x)",
+          "confidence": 0.6019
+        },
+        {
+          "text": "@ Price below VWAP",
+          "confidence": 0.9206
+        },
+        {
+          "text": "@ MACD bullish crossover",
+          "confidence": 0.8971
+        },
+        {
+          "text": "@ MACD bearish crossover",
+          "confidence": 0.8952
+        },
+        {
+          "text": "@ Histogram tums positive",
+          "confidence": 0.9202
+        },
+        {
+          "text": "@ Strong green candles with volume",
+          "confidence": 0.9081
+        },
+        {
+          "text": "@ Histogram turns negative",
+          "confidence": 0.9455
+        },
+        {
+          "text": "@ Strong red candles with volume",
+          "confidence": 0.9416
+        },
+        {
+          "text": "Anand J Chaudhari,",
+          "confidence": 0.9601
+        }
+      ]
+    },
+    {
+      "seconds": 2.79,
+      "frame": "04-0002.79s.jpg",
+      "lines": [
+        {
+          "text": "DAY 216",
+          "confidence": 0.9437
+        },
+        {
+          "text": "AP+MACD",
+          "confidence": 0.8989
+        },
+        {
+          "text": "—— TREND + MOMENTUM = HIGH PROBABILITY TRADES ——",
+          "confidence": 0.9309
+        },
+        {
+          "text": "Uptrend Continues",
+          "confidence": 0.936
+        },
+        {
+          "text": "(Price above",
+          "confidence": 0.9683
+        },
+        {
+          "text": "@ TRADING IDEA",
+          "confidence": 0.921
+        },
+        {
+          "text": "SETUP",
+          "confidence": 0.9687
+        },
+        {
+          "text": "@ Use VWAP to identify",
+          "confidence": 0.9196
+        },
+        {
+          "text": "afl",
+          "confidence": 0.613
+        },
+        {
+          "text": "@ Look for MACD",
+          "confidence": 0.8873
+        },
+        {
+          "text": "(Trend Fitter)",
+          "confidence": 0.9363
+        },
+        {
+          "text": "VWAP",
+          "confidence": 0.8593
+        },
+        {
+          "text": "crossover",
+          "confidence": 0.9628
+        },
+        {
+          "text": "@ Enter in the direction",
+          "confidence": 0.9428
+        },
+        {
+          "text": "JAP + MACD",
+          "confidence": 0.9241
+        },
+        {
+          "text": "of the tren",
+          "confidence": 0.9459
+        },
+        {
+          "text": "Bullish Crossover)",
+          "confidence": 0.9657
+        },
+        {
+          "text": "WHY IT MATTERS:",
+          "confidence": 0.9637
+        },
+        {
+          "text": "Confirms trend",
+          "confidence": 0.9479
+        },
+        {
+          "text": "and momentum",
+          "confidence": 0.9448
+        },
+        {
+          "text": "Reduces false signals",
+          "confidence": 0.9601
+        },
+        {
+          "text": "MI",
+          "confidence": 0.6216
+        },
+        {
+          "text": "Helps capture",
+          "confidence": 0.9654
+        },
+        {
+          "text": "strong moves",
+          "confidence": 0.9692
+        },
+        {
+          "text": "MACD (12, 26, 9)",
+          "confidence": 0.949
+        },
+        {
+          "text": "Bearish Crossover",
+          "confidence": 0.9625
+        },
+        {
+          "text": "Bullish",
+          "confidence": 0.9678
+        },
+        {
+          "text": "(Sell Signal)",
+          "confidence": 0.9419
+        },
+        {
+          "text": "(Buy Signal)",
+          "confidence": 0.9672
+        },
+        {
+          "text": "— Signal Line",
+          "confidence": 0.8899
+        },
+        {
+          "text": "Histogram",
+          "confidence": 0.922
+        },
+        {
+          "text": "—",
+          "confidence": 0.7606
+        },
+        {
+          "text": "SIGNALS",
+          "confidence": 0.9304
+        },
+        {
+          "text": "(Above VWAP + MACD Bullish)",
+          "confidence": 0.9148
+        },
+        {
+          "text": "(Below VWAP + MACD Bearish)",
+          "confidence": 0.9277
+        },
+        {
+          "text": "@ Price above VWAP",
+          "confidence": 0.8832
+        },
+        {
+          "text": "x)",
+          "confidence": 0.6019
+        },
+        {
+          "text": "@ Price below VWAP",
+          "confidence": 0.9206
+        },
+        {
+          "text": "@ MACD bullish crossover",
+          "confidence": 0.8971
+        },
+        {
+          "text": "@ MACD bearish crossover",
+          "confidence": 0.8952
+        },
+        {
+          "text": "@ Histogram tums positive",
+          "confidence": 0.9202
+        },
+        {
+          "text": "@ Strong green candles with volume",
+          "confidence": 0.9081
+        },
+        {
+          "text": "@ Histogram turns negative",
+          "confidence": 0.9455
+        },
+        {
+          "text": "@ Strong red candles with volume",
+          "confidence": 0.9416
+        },
+        {
+          "text": "Anand J Chaudhari,",
+          "confidence": 0.9601
+        }
+      ]
+    },
+    {
+      "seconds": 3.49,
+      "frame": "05-0003.49s.jpg",
+      "lines": [
+        {
+          "text": "DAY 216",
+          "confidence": 0.9467
+        },
+        {
+          "text": "AP+MACD",
+          "confidence": 0.9019
+        },
+        {
+          "text": "—— TREND + MOMENTUM = HIGH PROBABILITY TRADES ——",
+          "confidence": 0.9168
+        },
+        {
+          "text": "Uptrend Continues",
+          "confidence": 0.9443
+        },
+        {
+          "text": "(Price above",
+          "confidence": 0.9686
+        },
+        {
+          "text": "@ TRADING IDEA",
+          "confidence": 0.9367
+        },
+        {
+          "text": "SETUP",
+          "confidence": 0.7632
+        },
+        {
+          "text": "@ Use VWAP to identify",
+          "confidence": 0.9176
+        },
+        {
+          "text": "@ Look for MACD",
+          "confidence": 0.8936
+        },
+        {
+          "text": "(Trend Filter)",
+          "confidence": 0.8656
+        },
+        {
+          "text": "VWAP",
+          "confidence": 0.925
+        },
+        {
+          "text": "crossover",
+          "confidence": 0.9624
+        },
+        {
+          "text": "@ Enter in the direction",
+          "confidence": 0.9332
+        },
+        {
+          "text": "JAP + MACD",
+          "confidence": 0.9079
+        },
+        {
+          "text": "of the tren",
+          "confidence": 0.9565
+        },
+        {
+          "text": "Bullish Crossover)",
+          "confidence": 0.9676
+        },
+        {
+          "text": "WHY IT MATTERS:",
+          "confidence": 0.964
+        },
+        {
+          "text": "Confirms trend",
+          "confidence": 0.9443
+        },
+        {
+          "text": "hy",
+          "confidence": 0.6009
+        },
+        {
+          "text": "and momentum",
+          "confidence": 0.9662
+        },
+        {
+          "text": "+MACD",
+          "confidence": 0.9078
+        },
+        {
+          "text": "Reduces false signals",
+          "confidence": 0.939
+        },
+        {
+          "text": "MI",
+          "confidence": 0.5994
+        },
+        {
+          "text": "Crossover)",
+          "confidence": 0.9419
+        },
+        {
+          "text": "Helps capture",
+          "confidence": 0.9572
+        },
+        {
+          "text": "strong moves",
+          "confidence": 0.9665
+        },
+        {
+          "text": "MACD (12, 26, 9)",
+          "confidence": 0.949
+        },
+        {
+          "text": "Bearish Crossover",
+          "confidence": 0.9685
+        },
+        {
+          "text": "Bullish",
+          "confidence": 0.9684
+        },
+        {
+          "text": "(Sell Signal)",
+          "confidence": 0.9412
+        },
+        {
+          "text": "(Buy Signal)",
+          "confidence": 0.9623
+        },
+        {
+          "text": "— Signal Line",
+          "confidence": 0.8907
+        },
+        {
+          "text": "Histogram",
+          "confidence": 0.9341
+        },
+        {
+          "text": "—",
+          "confidence": 0.6256
+        },
+        {
+          "text": "SIGNALS",
+          "confidence": 0.9617
+        },
+        {
+          "text": "(Above VWAP + MACD Bullish)",
+          "confidence": 0.9105
+        },
+        {
+          "text": "(Below VWAP + MACD Bearish)",
+          "confidence": 0.9346
+        },
+        {
+          "text": "@ Price above VWAP",
+          "confidence": 0.8853
+        },
+        {
+          "text": "x)",
+          "confidence": 0.6645
+        },
+        {
+          "text": "@ Price below VWAP",
+          "confidence": 0.9177
+        },
+        {
+          "text": "@ MACD bullish crossover",
+          "confidence": 0.9018
+        },
+        {
+          "text": "@ MACD bearish crossover",
+          "confidence": 0.9149
+        },
+        {
+          "text": "@ Histogram tums positive",
+          "confidence": 0.9278
+        },
+        {
+          "text": "@ Strong green candles with volume",
+          "confidence": 0.9075
+        },
+        {
+          "text": "@ Histogram turns negative",
+          "confidence": 0.9487
+        },
+        {
+          "text": "@ Strong red candles with volume",
+          "confidence": 0.9465
+        },
+        {
+          "text": "Anand J Chaudhari,",
+          "confidence": 0.9601
+        }
+      ]
+    },
+    {
+      "seconds": 4.19,
+      "frame": "06-0004.19s.jpg",
+      "lines": [
+        {
+          "text": "DAY 216",
+          "confidence": 0.9478
+        },
+        {
+          "text": "AP+MACD",
+          "confidence": 0.9062
+        },
+        {
+          "text": "—— TREND + MOMENTUM = HIGH PROBABILITY TRADES ——",
+          "confidence": 0.8961
+        },
+        {
+          "text": "Uptrend Continues",
+          "confidence": 0.9418
+        },
+        {
+          "text": "(Price above",
+          "confidence": 0.9628
+        },
+        {
+          "text": "@ TRADING IDEA",
+          "confidence": 0.9205
+        },
+        {
+          "text": "SETUP",
+          "confidence": 0.785
+        },
+        {
+          "text": "@ Use VWAP to identify",
+          "confidence": 0.9249
+        },
+        {
+          "text": "@ Look for MACD",
+          "confidence": 0.8683
+        },
+        {
+          "text": "(Trend Filter)",
+          "confidence": 0.8512
+        },
+        {
+          "text": "VWAP",
+          "confidence": 0.9202
+        },
+        {
+          "text": "crossover",
+          "confidence": 0.9627
+        },
+        {
+          "text": "@ Enter in the direction",
+          "confidence": 0.9403
+        },
+        {
+          "text": "JAP + MACD",
+          "confidence": 0.8933
+        },
+        {
+          "text": "of the tren",
+          "confidence": 0.9414
+        },
+        {
+          "text": "Bullish Crossover)",
+          "confidence": 0.9663
+        },
+        {
+          "text": "WHY IT MATTERS:",
+          "confidence": 0.9442
+        },
+        {
+          "text": "Confirms trend",
+          "confidence": 0.9477
+        },
+        {
+          "text": "and momentum",
+          "confidence": 0.9669
+        },
+        {
+          "text": "+MACD",
+          "confidence": 0.9158
+        },
+        {
+          "text": "Reduces false signals",
+          "confidence": 0.959
+        },
+        {
+          "text": "MI",
+          "confidence": 0.5593
+        },
+        {
+          "text": "Crossover)",
+          "confidence": 0.9693
+        },
+        {
+          "text": "Helps capture",
+          "confidence": 0.9654
+        },
+        {
+          "text": "strong moves",
+          "confidence": 0.9569
+        },
+        {
+          "text": "MACD (12, 26, 9)",
+          "confidence": 0.9523
+        },
+        {
+          "text": "Bearish Crossover",
+          "confidence": 0.8842
+        },
+        {
+          "text": "Signal)",
+          "confidence": 0.9639
+        },
+        {
+          "text": "(Buy Signal)",
+          "confidence": 0.9667
+        },
+        {
+          "text": "— Signal Line",
+          "confidence": 0.8963
+        },
+        {
+          "text": "Histogram",
+          "confidence": 0.9379
+        },
+        {
+          "text": "SIGNALS",
+          "confidence": 0.925
+        },
+        {
+          "text": "(Above VWAP + MACD Bullish)",
+          "confidence": 0.9208
+        },
+        {
+          "text": "(Below VWAP + MACD Bearish)",
+          "confidence": 0.9316
+        },
+        {
+          "text": "@ Price above",
+          "confidence": 0.9482
+        },
+        {
+          "text": "@ Price below VWAP",
+          "confidence": 0.9039
+        },
+        {
+          "text": "@ MACD bullish crossover",
+          "confidence": 0.8947
+        },
+        {
+          "text": "@ MACD bearish crossover",
+          "confidence": 0.9118
+        },
+        {
+          "text": "@ Histogram tums positive",
+          "confidence": 0.9155
+        },
+        {
+          "text": "@ Strong green candles with volume",
+          "confidence": 0.9066
+        },
+        {
+          "text": "@ Histogram turns negative",
+          "confidence": 0.95
+        },
+        {
+          "text": "@ Strong red candles with volume",
+          "confidence": 0.9395
+        },
+        {
+          "text": "Anand J Chaudhari,",
+          "confidence": 0.9589
+        }
+      ]
+    },
+    {
+      "seconds": 4.88,
+      "frame": "07-0004.88s.jpg",
+      "lines": [
+        {
+          "text": "DAY 216",
+          "confidence": 0.9485
+        },
+        {
+          "text": "AP+MACD",
+          "confidence": 0.889
+        },
+        {
+          "text": "—— TREND + MOMENTUM = HIGH PROBABILITY TRADES ——",
+          "confidence": 0.9045
+        },
+        {
+          "text": "Uptrend Continues",
+          "confidence": 0.9418
+        },
+        {
+          "text": "(Price above",
+          "confidence": 0.9628
+        },
+        {
+          "text": "@ TRADING IDEA",
+          "confidence": 0.9145
+        },
+        {
+          "text": "SETUP",
+          "confidence": 0.7674
+        },
+        {
+          "text": "@ Use VWAP to identify",
+          "confidence": 0.9262
+        },
+        {
+          "text": "@ Look for MACD",
+          "confidence": 0.8683
+        },
+        {
+          "text": "(Trend Filter)",
+          "confidence": 0.8512
+        },
+        {
+          "text": "VWAP",
+          "confidence": 0.9224
+        },
+        {
+          "text": "crossover",
+          "confidence": 0.9627
+        },
+        {
+          "text": "@ Enter in the direction",
+          "confidence": 0.9457
+        },
+        {
+          "text": "JAP + MACD",
+          "confidence": 0.8916
+        },
+        {
+          "text": "of the tren",
+          "confidence": 0.9489
+        },
+        {
+          "text": "Bullish Crossover)",
+          "confidence": 0.9671
+        },
+        {
+          "text": "WHY IT MATTERS:",
+          "confidence": 0.9645
+        },
+        {
+          "text": "Confirms trend",
+          "confidence": 0.9477
+        },
+        {
+          "text": "hy",
+          "confidence": 0.5815
+        },
+        {
+          "text": "and momentum",
+          "confidence": 0.9669
+        },
+        {
+          "text": "+MACD",
+          "confidence": 0.9031
+        },
+        {
+          "text": "Reduces false signals",
+          "confidence": 0.9455
+        },
+        {
+          "text": "MI",
+          "confidence": 0.6432
+        },
+        {
+          "text": "Crossover)",
+          "confidence": 0.9695
+        },
+        {
+          "text": "Helps capture",
+          "confidence": 0.9672
+        },
+        {
+          "text": "strong moves",
+          "confidence": 0.9512
+        },
+        {
+          "text": "MACD (12, 26, 9)",
+          "confidence": 0.9406
+        },
+        {
+          "text": "Bearish Crossover",
+          "confidence": 0.937
+        },
+        {
+          "text": "Bullish",
+          "confidence": 0.9678
+        },
+        {
+          "text": "Signal)",
+          "confidence": 0.9639
+        },
+        {
+          "text": "(Buy Signal)",
+          "confidence": 0.9667
+        },
+        {
+          "text": "— Signal Line",
+          "confidence": 0.8977
+        },
+        {
+          "text": "Histogram",
+          "confidence": 0.9378
+        },
+        {
+          "text": "SIGNALS",
+          "confidence": 0.9404
+        },
+        {
+          "text": "(Above VWAP + MACD Bullish)",
+          "confidence": 0.9203
+        },
+        {
+          "text": "(Below VWAP + MACD Bearish)",
+          "confidence": 0.9334
+        },
+        {
+          "text": "@ Price above",
+          "confidence": 0.9482
+        },
+        {
+          "text": "@ Price below VWAP",
+          "confidence": 0.9047
+        },
+        {
+          "text": "@ MACD bullish crossover",
+          "confidence": 0.8943
+        },
+        {
+          "text": "@ MACD bearish crossover",
+          "confidence": 0.9075
+        },
+        {
+          "text": "@ Histogram tums positive",
+          "confidence": 0.9195
+        },
+        {
+          "text": "@ Strong green candles with volume",
+          "confidence": 0.9101
+        },
+        {
+          "text": "@ Histogram turns negative",
+          "confidence": 0.9513
+        },
+        {
+          "text": "@ Strong red candles with volume",
+          "confidence": 0.9353
+        },
+        {
+          "text": "Anand J Chaudhari,",
+          "confidence": 0.9065
+        }
+      ]
+    }
+  ]
+}

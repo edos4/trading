@@ -1,0 +1,164 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:22:59.993920+00:00",
+  "language": "en",
+  "language_probability": 0.9823533296585083,
+  "duration": 98.2186875,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.72,
+      "text": "Bollinger bands fake. I don't use indicators",
+      "avg_logprob": -0.229,
+      "no_speech_prob": 0.151
+    },
+    {
+      "start": 2.72,
+      "end": 8.02,
+      "text": "I've used them for three four years in the past and to be honest. I lost a lot of money Mac D also fake",
+      "avg_logprob": -0.229,
+      "no_speech_prob": 0.151
+    },
+    {
+      "start": 8.02,
+      "end": 12.9,
+      "text": "I stopped using all indicators volume profile. That is absolutely cash",
+      "avg_logprob": -0.229,
+      "no_speech_prob": 0.151
+    },
+    {
+      "start": 12.9,
+      "end": 19.56,
+      "text": "I literally became profit three years ago, and I primarily use voting profile in my strategy a lot waves fake",
+      "avg_logprob": -0.229,
+      "no_speech_prob": 0.151
+    },
+    {
+      "start": 19.56,
+      "end": 25.8,
+      "text": "It's just random drawings. I tried using it before but like ABC the random letters doesn't really predict the market",
+      "avg_logprob": -0.229,
+      "no_speech_prob": 0.151
+    },
+    {
+      "start": 25.8,
+      "end": 31.64,
+      "text": "VWAP? The VWAP is 100% cash. Why? Because a lot of indicators try to give you the trend.",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.105
+    },
+    {
+      "start": 31.64,
+      "end": 37.88,
+      "text": "However, the VWAP is the only one that takes into account volume. So I'm entering with an up trend",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.105
+    },
+    {
+      "start": 37.88,
+      "end": 42.6,
+      "text": "or a downtrend. I understand and know if I'm actually with the buyers, with the sellers or",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.105
+    },
+    {
+      "start": 42.6,
+      "end": 48.12,
+      "text": "against them. VWAP is very critical to understand how to especially use a trending strategy.",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.105
+    },
+    {
+      "start": 48.12,
+      "end": 53.56,
+      "text": "Market structure? Study. It's not the best idea by itself. It's absolutely no strategy.",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.105
+    },
+    {
+      "start": 53.56,
+      "end": 60.06,
+      "text": "However, you can then build upon it and hopefully back test and validate a model that then can be turned into strategy",
+      "avg_logprob": -0.298,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 60.28,
+      "end": 66.52,
+      "text": "I see tea absolutely and fortunately fake and fortunately I city has lots of misleading words and trust me",
+      "avg_logprob": -0.298,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 66.52,
+      "end": 72.78,
+      "text": "It will never make you profitable RSI. I said no indicators hundred percent never use fake order flow",
+      "avg_logprob": -0.298,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 73.0,
+      "end": 76.32,
+      "text": "100% cash order flow actually made me profitable two years ago",
+      "avg_logprob": -0.298,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 76.32,
+      "end": 83.12,
+      "text": "Why because rather than fake names and fake concepts and indicators order flow gives me the real in-depth data",
+      "avg_logprob": -0.298,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 83.12,
+      "end": 85.12,
+      "text": "the backend data of exchanges.",
+      "avg_logprob": -0.23,
+      "no_speech_prob": 0.118
+    },
+    {
+      "start": 85.12,
+      "end": 87.86,
+      "text": "I can see real buying, buying pressure, selling,",
+      "avg_logprob": -0.23,
+      "no_speech_prob": 0.118
+    },
+    {
+      "start": 87.86,
+      "end": 90.8,
+      "text": "and to understand when to avoid taking a trade",
+      "avg_logprob": -0.23,
+      "no_speech_prob": 0.118
+    },
+    {
+      "start": 90.8,
+      "end": 92.48,
+      "text": "and when to ride with the market.",
+      "avg_logprob": -0.23,
+      "no_speech_prob": 0.118
+    },
+    {
+      "start": 92.48,
+      "end": 94.88,
+      "text": "And they actually made the free, full masterclass",
+      "avg_logprob": -0.23,
+      "no_speech_prob": 0.118
+    },
+    {
+      "start": 94.88,
+      "end": 97.02,
+      "text": "to teach you order flow, just comment flow,",
+      "avg_logprob": -0.23,
+      "no_speech_prob": 0.118
+    },
+    {
+      "start": 97.02,
+      "end": 98.52,
+      "text": "and I'll send you the video.",
+      "avg_logprob": -0.23,
+      "no_speech_prob": 0.118
+    }
+  ]
+}

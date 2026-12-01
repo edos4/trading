@@ -1,0 +1,151 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+9 ©
+1m 5m 15m 1h
+4h
+v
+US30
+Dow Jones Industrial Average Index - 5 - Capital.com
+=
+Breakout Heartbeat
+Ng
+nc
+gTP2
+—
++4
+||
+il
+7
+
+[2.56s frame 01-0002.56s.jpg]
+(Dv
+US30
+1m
+5m 15m
+1h
+4h
+D
+W
+© Dow Jones Industrial Average Index - 5 - Capital.com
+Breakout Heartbeat
+A
+ral
+17
+
+[5.13s frame 02-0005.13s.jpg]
+f(D v
+US30
+1m
+5m 15m
+th 4h
+DW
+v
+9 @
+© Dow Jones Industrial Average Index - 5 Capital.com €
+Breakout Heartbeat
+o—
+—
+|
+(0.340
+©
+%) Amo
+17
+
+[7.69s frame 03-0007.69s.jpg]
+US30
+9 ©
+1m
+5m
+15m
+1h
+4h
+D
+Dow Jones Industrial Average Index - 5 - Capital.com ¢
+Breakout Heartbeat
+—o
+A
+—
+im)
+©
+17
+
+[10.26s frame 04-0010.26s.jpg]
+15m
+th
+4h
+D
+W
+v
+US30
+©
+1m
+5m
+Dow Jones Industrial Average Index - 5 - Capital.com
+Breakout Heartbeat
+—
+a
+RA
+|
+short
+(n)
+Ce
+17
+
+[12.82s frame 05-0012.82s.jpg]
+Mv
+15m
+1h
+4h
+D
+Ww
+US30
+9
+1m
+5m
+Dow Jones Industrial Average Index - 5 - Capital.com
+Breakout Heartbeat
+A
+R
+—
+|
+Q
+|
+I
+17
+
+[15.39s frame 06-0015.39s.jpg]
+f(D v
+US30
+1m 5m 15m
+1h
+4h
+D W
+9 ©
+© Dow Jones Industrial Average Index - 5 - Capital.com
+=
+0.0
+51,151.6
+BUY
+Breakout Heartbeat
+A
+|
+|
+| ==
+Short TP 1
+\
+il
+5)
+—
+17
+
+[17.95s frame 07-0017.95s.jpg]
+fl v
+US30
+G)
+1m
+5m
+Dow Jones Industrial Average Index
+)
+Breakout Heartbeat
+“A

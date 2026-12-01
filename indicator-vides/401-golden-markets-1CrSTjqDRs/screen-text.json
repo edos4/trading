@@ -1,0 +1,603 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "{665.000",
+          "confidence": 0.5572
+        },
+        {
+          "text": "4,655.",
+          "confidence": 0.8014
+        },
+        {
+          "text": "{660.000",
+          "confidence": 0.6009
+        },
+        {
+          "text": "YOU KNOW THAT",
+          "confidence": 0.96
+        },
+        {
+          "text": "FEELING",
+          "confidence": 0.9648
+        },
+        {
+          "text": "{645.000",
+          "confidence": 0.596
+        },
+        {
+          "text": "WHEN YOU ENTER A",
+          "confidence": 0.961
+        },
+        {
+          "text": "4,635.",
+          "confidence": 0.8696
+        },
+        {
+          "text": "{630.000",
+          "confidence": 0.5996
+        },
+        {
+          "text": "{620.000",
+          "confidence": 0.6253
+        },
+        {
+          "text": "“Wh",
+          "confidence": 0.6085
+        },
+        {
+          "text": "@ 4605.29",
+          "confidence": 0.6902
+        },
+        {
+          "text": "595.000",
+          "confidence": 0.9269
+        },
+        {
+          "text": "585.000",
+          "confidence": 0.9395
+        },
+        {
+          "text": "590.000",
+          "confidence": 0.9147
+        },
+        {
+          "text": "09-00",
+          "confidence": 0.8463
+        },
+        {
+          "text": "06-00",
+          "confidence": 0.7709
+        },
+        {
+          "text": "575.000",
+          "confidence": 0.9481
+        }
+      ]
+    },
+    {
+      "seconds": 5.49,
+      "frame": "01-0005.49s.jpg",
+      "lines": [
+        {
+          "text": "y",
+          "confidence": 0.6355
+        },
+        {
+          "text": "%",
+          "confidence": 0.6617
+        },
+        {
+          "text": "YOU KNOW IT WASN'T",
+          "confidence": 0.9595
+        },
+        {
+          "text": "YOUR SETUP",
+          "confidence": 0.9656
+        },
+        {
+          "text": "hy",
+          "confidence": 0.5723
+        },
+        {
+          "text": "7 02-00 06-00",
+          "confidence": 0.7127
+        }
+      ]
+    },
+    {
+      "seconds": 10.99,
+      "frame": "02-0010.99s.jpg",
+      "lines": [
+        {
+          "text": "| SHOULD JUST CLOSE",
+          "confidence": 0.9032
+        },
+        {
+          "text": "~",
+          "confidence": 0.5899
+        },
+        {
+          "text": "Hid",
+          "confidence": 0.6202
+        },
+        {
+          "text": "Mit",
+          "confidence": 0.5942
+        },
+        {
+          "text": "15-00",
+          "confidence": 0.8209
+        },
+        {
+          "text": "18-00",
+          "confidence": 0.7277
+        },
+        {
+          "text": "21-00",
+          "confidence": 0.7403
+        },
+        {
+          "text": "7",
+          "confidence": 0.8034
+        },
+        {
+          "text": "02-00",
+          "confidence": 0.7901
+        }
+      ]
+    },
+    {
+      "seconds": 16.48,
+      "frame": "03-0016.48s.jpg",
+      "lines": [
+        {
+          "text": ">",
+          "confidence": 0.8649
+        },
+        {
+          "text": "SUDDENLY YOUR MIND",
+          "confidence": 0.9625
+        },
+        {
+          "text": "—",
+          "confidence": 0.6201
+        },
+        {
+          "text": "{625.000",
+          "confidence": 0.5768
+        },
+        {
+          "text": "i!",
+          "confidence": 0.6489
+        },
+        {
+          "text": "i\"",
+          "confidence": 0.5558
+        },
+        {
+          "text": "hit",
+          "confidence": 0.6815
+        }
+      ]
+    },
+    {
+      "seconds": 21.98,
+      "frame": "04-0021.98s.jpg",
+      "lines": [
+        {
+          "text": "%",
+          "confidence": 0.9266
+        },
+        {
+          "text": "MAYBE IT HITS YOUR",
+          "confidence": 0.964
+        },
+        {
+          "text": "ee STOP-MAYBEAT-HITS",
+          "confidence": 0.615
+        },
+        {
+          "text": "3",
+          "confidence": 0.7973
+        },
+        {
+          "text": ",600.000",
+          "confidence": 0.6752
+        },
+        {
+          "text": "oo",
+          "confidence": 0.5716
+        }
+      ]
+    },
+    {
+      "seconds": 27.47,
+      "frame": "05-0027.47s.jpg",
+      "lines": [
+        {
+          "text": "BECAUSE THE OUTCOME",
+          "confidence": 0.9495
+        },
+        {
+          "text": "4,655.",
+          "confidence": 0.8529
+        },
+        {
+          "text": "YOU",
+          "confidence": 0.8917
+        },
+        {
+          "text": "so",
+          "confidence": 0.7171
+        },
+        {
+          "text": ",600.000",
+          "confidence": 0.6661
+        }
+      ]
+    },
+    {
+      "seconds": 32.96,
+      "frame": "06-0032.96s.jpg",
+      "lines": [
+        {
+          "text": "y",
+          "confidence": 0.7359
+        },
+        {
+          "text": "t",
+          "confidence": 0.7259
+        },
+        {
+          "text": "IT LO",
+          "confidence": 0.9564
+        },
+        {
+          "text": "D THEN",
+          "confidence": 0.9503
+        },
+        {
+          "text": "GOES YOUR WAY",
+          "confidence": 0.9606
+        },
+        {
+          "text": "pips*",
+          "confidence": 0.8364
+        },
+        {
+          "text": "in pips*",
+          "confidence": 0.929
+        },
+        {
+          "text": "4,575.000",
+          "confidence": 0.7791
+        },
+        {
+          "text": "9-00",
+          "confidence": 0.8055
+        },
+        {
+          "text": "12-00",
+          "confidence": 0.9488
+        },
+        {
+          "text": "12-00",
+          "confidence": 0.8839
+        },
+        {
+          "text": "15.",
+          "confidence": 0.6924
+        }
+      ]
+    },
+    {
+      "seconds": 38.46,
+      "frame": "07-0038.46s.jpg",
+      "lines": [
+        {
+          "text": "%,",
+          "confidence": 0.6805
+        },
+        {
+          "text": "4,665.",
+          "confidence": 0.8605
+        },
+        {
+          "text": "—",
+          "confidence": 0.6408
+        },
+        {
+          "text": "THE BEHAVIOUR",
+          "confidence": 0.9591
+        },
+        {
+          "text": "F OVERRIDING YOUR",
+          "confidence": 0.9319
+        },
+        {
+          "text": "{620.000",
+          "confidence": 0.5642
+        },
+        {
+          "text": "ORIGINAL",
+          "confidence": 0.9641
+        },
+        {
+          "text": "4,610.",
+          "confidence": 0.9417
+        },
+        {
+          "text": "|",
+          "confidence": 0.9451
+        },
+        {
+          "text": "|",
+          "confidence": 0.8983
+        },
+        {
+          "text": "{600.000",
+          "confidence": 0.5616
+        },
+        {
+          "text": "590.000",
+          "confidence": 0.9292
+        },
+        {
+          "text": "570.000",
+          "confidence": 0.9089
+        },
+        {
+          "text": "560.000",
+          "confidence": 0.9151
+        },
+        {
+          "text": "09-00 00 0",
+          "confidence": 0.7403
+        }
+      ]
+    },
+    {
+      "seconds": 43.95,
+      "frame": "08-0043.95s.jpg",
+      "lines": [
+        {
+          "text": "“YOU SOMETHING",
+          "confidence": 0.8935
+        },
+        {
+          "text": "=",
+          "confidence": 0.8369
+        },
+        {
+          "text": "EMOTIONALLY",
+          "confidence": 0.9647
+        },
+        {
+          "text": "REASSURING",
+          "confidence": 0.9675
+        }
+      ]
+    },
+    {
+      "seconds": 49.45,
+      "frame": "09-0049.45s.jpg",
+      "lines": [
+        {
+          "text": "%,",
+          "confidence": 0.6099
+        },
+        {
+          "text": ">-997.64 USD",
+          "confidence": 0.7969
+        },
+        {
+          "text": "ING YOUR",
+          "confidence": 0.915
+        },
+        {
+          "text": "BRAIN",
+          "confidence": 0.9671
+        },
+        {
+          "text": "| |",
+          "confidence": 0.8561
+        },
+        {
+          "text": "4,610.",
+          "confidence": 0.9218
+        },
+        {
+          "text": "|",
+          "confidence": 0.5528
+        }
+      ]
+    },
+    {
+      "seconds": 54.94,
+      "frame": "10-0054.94s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.8275
+        },
+        {
+          "text": "yi",
+          "confidence": 0.6372
+        },
+        {
+          "text": "4,665.",
+          "confidence": 0.8458
+        },
+        {
+          "text": ">-997.64 USD",
+          "confidence": 0.8435
+        },
+        {
+          "text": "|",
+          "confidence": 0.8118
+        },
+        {
+          "text": "i",
+          "confidence": 0.5616
+        },
+        {
+          "text": "STAY IN",
+          "confidence": 0.9632
+        },
+        {
+          "text": "{620.000",
+          "confidence": 0.6406
+        }
+      ]
+    },
+    {
+      "seconds": 60.43,
+      "frame": "11-0060.43s.jpg",
+      "lines": [
+        {
+          "text": "%,",
+          "confidence": 0.6569
+        },
+        {
+          "text": ">-997.64 USD",
+          "confidence": 0.8466
+        },
+        {
+          "text": "po",
+          "confidence": 0.6242
+        },
+        {
+          "text": "'T WAIT FOR THE",
+          "confidence": 0.8845
+        },
+        {
+          "text": "{625.000",
+          "confidence": 0.6521
+        },
+        {
+          "text": "KET TO TELL YOU",
+          "confidence": 0.9404
+        },
+        {
+          "text": "{600.000",
+          "confidence": 0.5564
+        }
+      ]
+    },
+    {
+      "seconds": 65.93,
+      "frame": "12-0065.93s.jpg",
+      "lines": [
+        {
+          "text": "4,655.",
+          "confidence": 0.8378
+        },
+        {
+          "text": "Y",
+          "confidence": 0.8915
+        },
+        {
+          "text": "AM | WAITING",
+          "confidence": 0.9214
+        },
+        {
+          "text": "{630.000",
+          "confidence": 0.562
+        },
+        {
+          "text": "4,625. .000",
+          "confidence": 0.7632
+        },
+        {
+          "text": "|",
+          "confidence": 0.9574
+        },
+        {
+          "text": "PROFIT TO GIVE",
+          "confidence": 0.9638
+        },
+        {
+          "text": "{620.000",
+          "confidence": 0.6844
+        },
+        {
+          "text": "|",
+          "confidence": 0.6896
+        },
+        {
+          "text": "My",
+          "confidence": 0.5655
+        },
+        {
+          "text": "4,565.",
+          "confidence": 0.8854
+        },
+        {
+          "text": "an",
+          "confidence": 0.5579
+        }
+      ]
+    },
+    {
+      "seconds": 71.42,
+      "frame": "13-0071.42s.jpg",
+      "lines": [
+        {
+          "text": "we YOU'RE LOSING",
+          "confidence": 0.8648
+        },
+        {
+          "text": "{625.000",
+          "confidence": 0.7648
+        },
+        {
+          "text": "|",
+          "confidence": 0.9567
+        },
+        {
+          "text": "|",
+          "confidence": 0.853
+        },
+        {
+          "text": "06-00 09-00",
+          "confidence": 0.7128
+        }
+      ]
+    },
+    {
+      "seconds": 76.92,
+      "frame": "14-0076.92s.jpg",
+      "lines": [
+        {
+          "text": "y",
+          "confidence": 0.7829
+        },
+        {
+          "text": ">",
+          "confidence": 0.6042
+        },
+        {
+          "text": "YOU ALREADY KNOW IS",
+          "confidence": 0.953
+        },
+        {
+          "text": "|",
+          "confidence": 0.8815
+        },
+        {
+          "text": "09-00 12:00 1500 18-00",
+          "confidence": 0.7644
+        },
+        {
+          "text": "02-00 1700",
+          "confidence": 0.6888
+        }
+      ]
+    }
+  ]
+}

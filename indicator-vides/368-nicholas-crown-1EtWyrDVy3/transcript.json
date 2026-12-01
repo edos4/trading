@@ -1,0 +1,297 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:30:43.392744+00:00",
+  "language": "en",
+  "language_probability": 0.9993875026702881,
+  "duration": 111.2533125,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.08,
+      "text": "MACD, F-tier. This is a lagging indicator of a lagging indicator.",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 4.08,
+      "end": 7.68,
+      "text": "By the time you get a crossover signal on MACD, the price has already moved.",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 7.68,
+      "end": 13.44,
+      "text": "In the 2022 bear market, the MACD indicators were late an average of 11 days. Pathetic.",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 13.44,
+      "end": 16.4,
+      "text": "Simple moving averages or SMAs, this is a tier.",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 16.4,
+      "end": 20.72,
+      "text": "The 50 and 200 day moving average matter because every institution is watching it.",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 20.72,
+      "end": 23.28,
+      "text": "Pension funds, CTAs, hedge funds.",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 23.28,
+      "end": 25.68,
+      "text": "This strategy works not necessarily because of fancy math,",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 25.68,
+      "end": 28.0,
+      "text": "but because everybody's using it, including me.",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 28.0,
+      "end": 32.8,
+      "text": "Stochastics. This is D tier. This is like MACD with even more noise. In trending markets,",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 32.8,
+      "end": 36.72,
+      "text": "it pins to the ceiling. In choppy markets, it just whipsaws. This thing worked back in the",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 36.72,
+      "end": 41.12,
+      "text": "day when humans were trading in a pit. Now 70% of trading is ALGO. Pointless. Fibonacci",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 41.12,
+      "end": 45.6,
+      "text": "retracement. Solid B tier. There is no economic reason that the fib works. The levels hold",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 45.6,
+      "end": 49.92,
+      "text": "because enough people believe that it's going home. RSI. That's C tier. RSI just measures",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 49.92,
+      "end": 54.16,
+      "text": "momentum. The problem is, is that you can stay overbought or oversold for weeks. If we",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 54.16,
+      "end": 57.56,
+      "text": "If we go back to 2022, crude actually stayed overbought",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 57.56,
+      "end": 61.0,
+      "text": "for 34 consecutive sessions while the price kept climbing.",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 61.0,
+      "end": 63.44,
+      "text": "So overbought is not a signal to sell.",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 63.44,
+      "end": 65.92,
+      "text": "In-house, we only use this for divergence.",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 65.92,
+      "end": 67.04,
+      "text": "Otherwise, it's a coin toss.",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 67.04,
+      "end": 68.72,
+      "text": "Bollinger Bands, B tier.",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 68.72,
+      "end": 71.5,
+      "text": "Bollinger Bands measure volatility, not direction.",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 71.5,
+      "end": 73.06,
+      "text": "Bollinger tells you when to pay attention,",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 73.06,
+      "end": 74.92,
+      "text": "otherwise you need another signal, B tier.",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 74.92,
+      "end": 77.4,
+      "text": "Donchian Channels certified A tier.",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 77.4,
+      "end": 79.16,
+      "text": "This is the highest high and lowest low",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 79.16,
+      "end": 80.52,
+      "text": "over 20 trading sessions.",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 80.52,
+      "end": 82.52,
+      "text": "Use Donchians for breakout systems.",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 82.52,
+      "end": 84.08,
+      "text": "All it's doing is letting you know",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 84.08,
+      "end": 86.6,
+      "text": "when price is doing something it hasn't done in 20 days.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 86.6,
+      "end": 88.56,
+      "text": "When it comes to indicators, simple as beautiful.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 88.56,
+      "end": 90.36,
+      "text": "Volume S tier.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 90.36,
+      "end": 93.4,
+      "text": "Volume is the only indicator that's not derived from price.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 93.4,
+      "end": 96.2,
+      "text": "Every other indicator just repackages the same data.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 96.2,
+      "end": 98.9,
+      "text": "If you're a volume buff and you follow Trump's posts,",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 98.9,
+      "end": 100.84,
+      "text": "you would have caught moves before they happen.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 100.84,
+      "end": 102.2,
+      "text": "Volume shows conviction",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 102.2,
+      "end": 104.4,
+      "text": "and occasionally it shows inside positioning",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 104.4,
+      "end": 106.08,
+      "text": "and that is worth its weight in gold.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 106.08,
+      "end": 107.76,
+      "text": "I use these indicators all the time",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 107.76,
+      "end": 109.44,
+      "text": "in the Crown Macro to guide my research.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 109.44,
+      "end": 112.04,
+      "text": "Just comment letter below and I'll send you the link.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.016
+    }
+  ]
+}

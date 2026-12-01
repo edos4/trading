@@ -1,0 +1,897 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "DAY 176",
+          "confidence": 0.9656
+        },
+        {
+          "text": "PULL BACK ON",
+          "confidence": 0.9625
+        },
+        {
+          "text": "— LOW VOLUME",
+          "confidence": 0.9418
+        },
+        {
+          "text": "afl LONG POSITION",
+          "confidence": 0.8345
+        },
+        {
+          "text": "ENTRY:",
+          "confidence": 0.9086
+        },
+        {
+          "text": "Price pulls back to",
+          "confidence": 0.9688
+        },
+        {
+          "text": "EMA / VWAP on",
+          "confidence": 0.9148
+        },
+        {
+          "text": "low volume and",
+          "confidence": 0.9672
+        },
+        {
+          "text": "resumes uptrend.",
+          "confidence": 0.8355
+        },
+        {
+          "text": "EXIT",
+          "confidence": 0.9642
+        },
+        {
+          "text": "VWAP & EMA,",
+          "confidence": 0.8646
+        },
+        {
+          "text": "Price closes below",
+          "confidence": 0.9659
+        },
+        {
+          "text": "Pull back o1",
+          "confidence": 0.9
+        },
+        {
+          "text": "lume increases",
+          "confidence": 0.9334
+        },
+        {
+          "text": "Low Volum",
+          "confidence": 0.962
+        },
+        {
+          "text": "breakout",
+          "confidence": 0.9652
+        },
+        {
+          "text": "|",
+          "confidence": 0.6924
+        },
+        {
+          "text": "LONG ENTRY:",
+          "confidence": 0.9567
+        },
+        {
+          "text": "EXIT:",
+          "confidence": 0.9144
+        },
+        {
+          "text": "Pull back to EMA / VWAP",
+          "confidence": 0.928
+        },
+        {
+          "text": "Price closes below",
+          "confidence": 0.9685
+        },
+        {
+          "text": "@",
+          "confidence": 0.6047
+        },
+        {
+          "text": "on low volume.",
+          "confidence": 0.9558
+        },
+        {
+          "text": "VWAP & EMA.",
+          "confidence": 0.8857
+        },
+        {
+          "text": "TradesByAnand SEBI Reg RA No. INH000025151",
+          "confidence": 0.9083
+        }
+      ]
+    },
+    {
+      "seconds": 0.7,
+      "frame": "01-0000.70s.jpg",
+      "lines": [
+        {
+          "text": "DAY 176",
+          "confidence": 0.9653
+        },
+        {
+          "text": "PULL BACK ON",
+          "confidence": 0.9652
+        },
+        {
+          "text": "— LOW VOLUME",
+          "confidence": 0.9412
+        },
+        {
+          "text": "afl LONG POSITION",
+          "confidence": 0.8366
+        },
+        {
+          "text": "ENTRY:",
+          "confidence": 0.9086
+        },
+        {
+          "text": "Price pulls back to",
+          "confidence": 0.9685
+        },
+        {
+          "text": "EMA / VWAP on",
+          "confidence": 0.9171
+        },
+        {
+          "text": "low volume and",
+          "confidence": 0.9672
+        },
+        {
+          "text": "resumes uptrend.",
+          "confidence": 0.8355
+        },
+        {
+          "text": "EXIT",
+          "confidence": 0.9642
+        },
+        {
+          "text": "VWAP & EMA,",
+          "confidence": 0.8646
+        },
+        {
+          "text": "Price closes below",
+          "confidence": 0.9659
+        },
+        {
+          "text": "Pull back o1",
+          "confidence": 0.8849
+        },
+        {
+          "text": "lume increases",
+          "confidence": 0.9361
+        },
+        {
+          "text": "Low Volum",
+          "confidence": 0.9592
+        },
+        {
+          "text": "breakout",
+          "confidence": 0.9657
+        },
+        {
+          "text": "|",
+          "confidence": 0.6924
+        },
+        {
+          "text": "ae",
+          "confidence": 0.7021
+        },
+        {
+          "text": "LONG ENTRY:",
+          "confidence": 0.9567
+        },
+        {
+          "text": "EXIT:",
+          "confidence": 0.9144
+        },
+        {
+          "text": "Pull back to EMA / VWAP",
+          "confidence": 0.928
+        },
+        {
+          "text": "Price closes below",
+          "confidence": 0.9685
+        },
+        {
+          "text": "@",
+          "confidence": 0.6047
+        },
+        {
+          "text": "on low volume.",
+          "confidence": 0.9558
+        },
+        {
+          "text": "VWAP & EMA.",
+          "confidence": 0.8857
+        },
+        {
+          "text": "TradesByAnand SEBI Reg RA No. INH000025151",
+          "confidence": 0.9083
+        }
+      ]
+    },
+    {
+      "seconds": 1.4,
+      "frame": "02-0001.40s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.6137
+        },
+        {
+          "text": "DAY 176",
+          "confidence": 0.966
+        },
+        {
+          "text": "PULL BACK ON",
+          "confidence": 0.9628
+        },
+        {
+          "text": "— LOW VOLUME",
+          "confidence": 0.9405
+        },
+        {
+          "text": "LONG POSITION",
+          "confidence": 0.9662
+        },
+        {
+          "text": "ENTRY:",
+          "confidence": 0.9086
+        },
+        {
+          "text": "Price pulls back to",
+          "confidence": 0.9691
+        },
+        {
+          "text": "EMA / VWAP on",
+          "confidence": 0.9143
+        },
+        {
+          "text": "low volume and",
+          "confidence": 0.9672
+        },
+        {
+          "text": "resumes uptrend.",
+          "confidence": 0.8355
+        },
+        {
+          "text": "EXIT",
+          "confidence": 0.9642
+        },
+        {
+          "text": "VWAP & EMA,",
+          "confidence": 0.8758
+        },
+        {
+          "text": "Price closes below",
+          "confidence": 0.9669
+        },
+        {
+          "text": "Pull back o1",
+          "confidence": 0.8732
+        },
+        {
+          "text": "lume increases",
+          "confidence": 0.929
+        },
+        {
+          "text": "Low Volum",
+          "confidence": 0.9563
+        },
+        {
+          "text": "breakout",
+          "confidence": 0.9645
+        },
+        {
+          "text": "|",
+          "confidence": 0.6924
+        },
+        {
+          "text": "ae |",
+          "confidence": 0.657
+        },
+        {
+          "text": "LONG ENTRY:",
+          "confidence": 0.9567
+        },
+        {
+          "text": "EXIT:",
+          "confidence": 0.9144
+        },
+        {
+          "text": "Pull back to EMA / VWAP",
+          "confidence": 0.928
+        },
+        {
+          "text": "Price closes below",
+          "confidence": 0.9685
+        },
+        {
+          "text": "@",
+          "confidence": 0.6034
+        },
+        {
+          "text": "on low volume.",
+          "confidence": 0.9558
+        },
+        {
+          "text": "VWAP & EMA.",
+          "confidence": 0.8857
+        },
+        {
+          "text": "TradesByAnand SEBI Reg RA No. INH000025151",
+          "confidence": 0.9125
+        }
+      ]
+    },
+    {
+      "seconds": 2.09,
+      "frame": "03-0002.09s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.6137
+        },
+        {
+          "text": "DAY 176",
+          "confidence": 0.966
+        },
+        {
+          "text": "PULL BACK ON",
+          "confidence": 0.9643
+        },
+        {
+          "text": "— LOW VOLUME",
+          "confidence": 0.9426
+        },
+        {
+          "text": "afl LONG POSITION",
+          "confidence": 0.8293
+        },
+        {
+          "text": "Ail",
+          "confidence": 0.5694
+        },
+        {
+          "text": "ENTRY:",
+          "confidence": 0.9086
+        },
+        {
+          "text": "Price pulls back to",
+          "confidence": 0.9691
+        },
+        {
+          "text": "EMA / VWAP on",
+          "confidence": 0.9123
+        },
+        {
+          "text": "low volume and",
+          "confidence": 0.9671
+        },
+        {
+          "text": "resumes uptrend.",
+          "confidence": 0.8355
+        },
+        {
+          "text": "EXIT",
+          "confidence": 0.9642
+        },
+        {
+          "text": "VWAP & EMA,",
+          "confidence": 0.8677
+        },
+        {
+          "text": "Price closes below",
+          "confidence": 0.9664
+        },
+        {
+          "text": "Pull back o1",
+          "confidence": 0.8835
+        },
+        {
+          "text": "lume increases",
+          "confidence": 0.9325
+        },
+        {
+          "text": "Low Volum",
+          "confidence": 0.9582
+        },
+        {
+          "text": "breakout",
+          "confidence": 0.9645
+        },
+        {
+          "text": "|",
+          "confidence": 0.6924
+        },
+        {
+          "text": "ae |",
+          "confidence": 0.6631
+        },
+        {
+          "text": "LONG ENTRY:",
+          "confidence": 0.9567
+        },
+        {
+          "text": "EXIT:",
+          "confidence": 0.9144
+        },
+        {
+          "text": "Pull back to EMA / VWAP",
+          "confidence": 0.928
+        },
+        {
+          "text": "Price closes below",
+          "confidence": 0.9685
+        },
+        {
+          "text": "@",
+          "confidence": 0.6527
+        },
+        {
+          "text": "on low volume.",
+          "confidence": 0.9558
+        },
+        {
+          "text": "VWAP & EMA.",
+          "confidence": 0.8857
+        },
+        {
+          "text": "TradesByAnand SEBI Reg RA No. INH000025151",
+          "confidence": 0.9142
+        }
+      ]
+    },
+    {
+      "seconds": 2.79,
+      "frame": "04-0002.79s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.6137
+        },
+        {
+          "text": "DAY 176",
+          "confidence": 0.966
+        },
+        {
+          "text": "PULL BACK ON",
+          "confidence": 0.9603
+        },
+        {
+          "text": "— LOW VOLUME",
+          "confidence": 0.9392
+        },
+        {
+          "text": "© LONG POSITION",
+          "confidence": 0.862
+        },
+        {
+          "text": "Ail",
+          "confidence": 0.5694
+        },
+        {
+          "text": "ENTRY:",
+          "confidence": 0.9086
+        },
+        {
+          "text": "Price pulls back to",
+          "confidence": 0.9691
+        },
+        {
+          "text": "EMA / VWAP on",
+          "confidence": 0.9149
+        },
+        {
+          "text": "low volume and",
+          "confidence": 0.9663
+        },
+        {
+          "text": "resumes uptrend.",
+          "confidence": 0.8355
+        },
+        {
+          "text": "EXIT",
+          "confidence": 0.9642
+        },
+        {
+          "text": "VWAP & EMA,",
+          "confidence": 0.8606
+        },
+        {
+          "text": "Price closes below",
+          "confidence": 0.967
+        },
+        {
+          "text": "Pull back",
+          "confidence": 0.9679
+        },
+        {
+          "text": "lume increases",
+          "confidence": 0.9336
+        },
+        {
+          "text": "Low Volum",
+          "confidence": 0.9613
+        },
+        {
+          "text": "breakout",
+          "confidence": 0.9654
+        },
+        {
+          "text": "|",
+          "confidence": 0.6924
+        },
+        {
+          "text": "ae |",
+          "confidence": 0.6631
+        },
+        {
+          "text": "LONG ENTRY:",
+          "confidence": 0.9567
+        },
+        {
+          "text": "EXIT:",
+          "confidence": 0.9144
+        },
+        {
+          "text": "Pull back to EMA / VWAP",
+          "confidence": 0.928
+        },
+        {
+          "text": "Price closes below",
+          "confidence": 0.9685
+        },
+        {
+          "text": "@",
+          "confidence": 0.6735
+        },
+        {
+          "text": "on low volume.",
+          "confidence": 0.9558
+        },
+        {
+          "text": "VWAP & EMA.",
+          "confidence": 0.8857
+        },
+        {
+          "text": "TradesByAnand SEBI Reg RA No. INH000025151",
+          "confidence": 0.9106
+        }
+      ]
+    },
+    {
+      "seconds": 3.49,
+      "frame": "05-0003.49s.jpg",
+      "lines": [
+        {
+          "text": "DAY 176",
+          "confidence": 0.9649
+        },
+        {
+          "text": "PULL BACK ON",
+          "confidence": 0.9614
+        },
+        {
+          "text": "— LOW VOLUME",
+          "confidence": 0.941
+        },
+        {
+          "text": "afl LONG POSITION",
+          "confidence": 0.827
+        },
+        {
+          "text": "ENTRY:",
+          "confidence": 0.9229
+        },
+        {
+          "text": "\"",
+          "confidence": 0.6956
+        },
+        {
+          "text": "EMA / VWAP on",
+          "confidence": 0.9221
+        },
+        {
+          "text": "Price pulls back to",
+          "confidence": 0.9688
+        },
+        {
+          "text": "low volume and",
+          "confidence": 0.967
+        },
+        {
+          "text": "resumes uptrend.",
+          "confidence": 0.8328
+        },
+        {
+          "text": "EXIT",
+          "confidence": 0.9615
+        },
+        {
+          "text": "Price closes below",
+          "confidence": 0.9664
+        },
+        {
+          "text": "VWAP & EMA,",
+          "confidence": 0.8502
+        },
+        {
+          "text": "Pull back",
+          "confidence": 0.9666
+        },
+        {
+          "text": "Low Volum",
+          "confidence": 0.9594
+        },
+        {
+          "text": "lume increases",
+          "confidence": 0.9376
+        },
+        {
+          "text": "breakout",
+          "confidence": 0.9662
+        },
+        {
+          "text": "|",
+          "confidence": 0.661
+        },
+        {
+          "text": "LONG ENTRY:",
+          "confidence": 0.9555
+        },
+        {
+          "text": "Pull back to EMA / VWAP",
+          "confidence": 0.9415
+        },
+        {
+          "text": "EXIT:",
+          "confidence": 0.8583
+        },
+        {
+          "text": "Price closes below",
+          "confidence": 0.9659
+        },
+        {
+          "text": "on low volume.",
+          "confidence": 0.9424
+        },
+        {
+          "text": "| 0",
+          "confidence": 0.7501
+        },
+        {
+          "text": "VWAP & EMA.",
+          "confidence": 0.9035
+        },
+        {
+          "text": "@",
+          "confidence": 0.6094
+        },
+        {
+          "text": "TradesByAnand SEBI Reg RA No. INH000025151",
+          "confidence": 0.9119
+        }
+      ]
+    },
+    {
+      "seconds": 4.19,
+      "frame": "06-0004.19s.jpg",
+      "lines": [
+        {
+          "text": "DAY 176",
+          "confidence": 0.9663
+        },
+        {
+          "text": "PULL BACK ON",
+          "confidence": 0.9644
+        },
+        {
+          "text": "— LOW VOLUME",
+          "confidence": 0.9365
+        },
+        {
+          "text": "LONG POSITION",
+          "confidence": 0.9641
+        },
+        {
+          "text": "ENTRY:",
+          "confidence": 0.914
+        },
+        {
+          "text": "EMA / VWAP on",
+          "confidence": 0.9177
+        },
+        {
+          "text": "Price pulls back to",
+          "confidence": 0.9697
+        },
+        {
+          "text": "low volume and",
+          "confidence": 0.9654
+        },
+        {
+          "text": "resumes uptrend.",
+          "confidence": 0.8223
+        },
+        {
+          "text": "EXIT",
+          "confidence": 0.964
+        },
+        {
+          "text": "Price closes below",
+          "confidence": 0.9663
+        },
+        {
+          "text": "VWAP & EMA,",
+          "confidence": 0.8621
+        },
+        {
+          "text": "Pull back o1",
+          "confidence": 0.8728
+        },
+        {
+          "text": "Low Volum",
+          "confidence": 0.9606
+        },
+        {
+          "text": "lume increases",
+          "confidence": 0.9283
+        },
+        {
+          "text": "breakout",
+          "confidence": 0.9664
+        },
+        {
+          "text": "LONG ENTRY:",
+          "confidence": 0.9538
+        },
+        {
+          "text": "Pull back to EMA / VWAP",
+          "confidence": 0.9275
+        },
+        {
+          "text": "EXIT:",
+          "confidence": 0.8864
+        },
+        {
+          "text": "Price closes below",
+          "confidence": 0.9634
+        },
+        {
+          "text": "on low volume.",
+          "confidence": 0.9171
+        },
+        {
+          "text": "VWAP & EMA.",
+          "confidence": 0.9056
+        },
+        {
+          "text": "@",
+          "confidence": 0.6043
+        },
+        {
+          "text": "TradesByAnand SEBI Reg RA No. INH000025151",
+          "confidence": 0.914
+        }
+      ]
+    },
+    {
+      "seconds": 4.88,
+      "frame": "07-0004.88s.jpg",
+      "lines": [
+        {
+          "text": "DAY 176",
+          "confidence": 0.9649
+        },
+        {
+          "text": "PULL BACK ON",
+          "confidence": 0.9638
+        },
+        {
+          "text": "LOW VOLUME",
+          "confidence": 0.9585
+        },
+        {
+          "text": "LONG POSITION",
+          "confidence": 0.9653
+        },
+        {
+          "text": "ENTRY:",
+          "confidence": 0.9246
+        },
+        {
+          "text": "\"",
+          "confidence": 0.645
+        },
+        {
+          "text": "EMA / VWAP on",
+          "confidence": 0.9135
+        },
+        {
+          "text": "Price pulls back to",
+          "confidence": 0.9697
+        },
+        {
+          "text": "low volume and",
+          "confidence": 0.9672
+        },
+        {
+          "text": "resumes uptrend.",
+          "confidence": 0.8237
+        },
+        {
+          "text": "EXIT",
+          "confidence": 0.9621
+        },
+        {
+          "text": "Price closes below",
+          "confidence": 0.9663
+        },
+        {
+          "text": "VWAP & EMA,",
+          "confidence": 0.8621
+        },
+        {
+          "text": "Pull back o1",
+          "confidence": 0.8728
+        },
+        {
+          "text": "Low Volum",
+          "confidence": 0.9606
+        },
+        {
+          "text": "lume increases",
+          "confidence": 0.9361
+        },
+        {
+          "text": "breakout",
+          "confidence": 0.9664
+        },
+        {
+          "text": "|",
+          "confidence": 0.567
+        },
+        {
+          "text": "LONG ENTRY:",
+          "confidence": 0.9563
+        },
+        {
+          "text": "Pull back to EMA / VWAP",
+          "confidence": 0.9332
+        },
+        {
+          "text": "EXIT:",
+          "confidence": 0.8696
+        },
+        {
+          "text": "Price closes below",
+          "confidence": 0.9648
+        },
+        {
+          "text": "on low volume.",
+          "confidence": 0.9171
+        },
+        {
+          "text": "VWAP & EMA.",
+          "confidence": 0.9147
+        },
+        {
+          "text": "@",
+          "confidence": 0.6152
+        },
+        {
+          "text": "TradesByAnand SEBI Reg RA No. INH000025151",
+          "confidence": 0.9085
+        }
+      ]
+    }
+  ]
+}

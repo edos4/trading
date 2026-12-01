@@ -1,0 +1,24 @@
+{
+  "index": 283,
+  "creator": "FX PULSE",
+  "url": "https://www.facebook.com/share/r/1CRtxWWsUM/",
+  "group": "9:09 AM (18)",
+  "directory": "283-fx-pulse-1CRtxWWsUM",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:15:12.937266+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 550846,
+    "sha256": "4b21672ce117f541125f0cc77584c14219114a79d8a1b4fe5e86cfa7e9801761",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:15:18.241720+00:00"
+  },
+  "title": "105K views · 975 reactions | https://t.me/+YJMCXDj1H91iZWY8 Master the mechanics of trend reversals and continuation patterns to optimize your entries. Precise execution begins with understanding structural shifts. #BreakoutTrading #ForexEducation | FX PULSE",
+  "video_id": "2311771416326509",
+  "duration": 5.04,
+  "resolved_url": "https://m.facebook.com/watch/?v=2311771416326509&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.312323+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

@@ -1,0 +1,393 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Ranking technical",
+          "confidence": 0.9621
+        },
+        {
+          "text": "indicators",
+          "confidence": 0.9701
+        },
+        {
+          "text": "MACD >...",
+          "confidence": 0.7597
+        }
+      ]
+    },
+    {
+      "seconds": 5.29,
+      "frame": "01-0005.29s.jpg",
+      "lines": [
+        {
+          "text": "Ze",
+          "confidence": 0.5523
+        },
+        {
+          "text": "u get a crossover",
+          "confidence": 0.9358
+        },
+        {
+          "text": "| signal on MACD",
+          "confidence": 0.8745
+        }
+      ]
+    },
+    {
+      "seconds": 10.58,
+      "frame": "02-0010.58s.jpg",
+      "lines": [
+        {
+          "text": "were late",
+          "confidence": 0.9409
+        },
+        {
+          "text": "an average of 11 days.",
+          "confidence": 0.9083
+        }
+      ]
+    },
+    {
+      "seconds": 15.87,
+      "frame": "03-0015.87s.jpg",
+      "lines": [
+        {
+          "text": "This is A tier.",
+          "confidence": 0.9636
+        }
+      ]
+    },
+    {
+      "seconds": 21.16,
+      "frame": "04-0021.16s.jpg",
+      "lines": [
+        {
+          "text": "| funds. CTAs.",
+          "confidence": 0.8737
+        }
+      ]
+    },
+    {
+      "seconds": 26.45,
+      "frame": "05-0026.45s.jpg",
+      "lines": [
+        {
+          "text": "ut beéause everybody",
+          "confidence": 0.8387
+        },
+        {
+          "text": "using it.",
+          "confidence": 0.9631
+        }
+      ]
+    },
+    {
+      "seconds": 31.74,
+      "frame": "06-0031.74s.jpg",
+      "lines": [
+        {
+          "text": "This is like MACD",
+          "confidence": 0.9311
+        },
+        {
+          "text": "with even more noise.",
+          "confidence": 0.957
+        }
+      ]
+    },
+    {
+      "seconds": 37.03,
+      "frame": "07-0037.03s.jpg",
+      "lines": [
+        {
+          "text": "back in the day",
+          "confidence": 0.9602
+        },
+        {
+          "text": "when humans",
+          "confidence": 0.9659
+        }
+      ]
+    },
+    {
+      "seconds": 42.32,
+      "frame": "08-0042.32s.jpg",
+      "lines": [
+        {
+          "text": "4°",
+          "confidence": 0.7087
+        },
+        {
+          "text": "Solid B tier",
+          "confidence": 0.9433
+        }
+      ]
+    },
+    {
+      "seconds": 47.61,
+      "frame": "09-0047.61s.jpg",
+      "lines": [
+        {
+          "text": "believe that",
+          "confidence": 0.8919
+        },
+        {
+          "text": "it's going to hold.",
+          "confidence": 0.9232
+        },
+        {
+          "text": "|",
+          "confidence": 0.7843
+        }
+      ]
+    },
+    {
+      "seconds": 52.9,
+      "frame": "10-0052.90s.jpg",
+      "lines": [
+        {
+          "text": "or oversold for weeks.",
+          "confidence": 0.9627
+        },
+        {
+          "text": "=",
+          "confidence": 0.6748
+        }
+      ]
+    },
+    {
+      "seconds": 58.19,
+      "frame": "11-0058.19s.jpg",
+      "lines": [
+        {
+          "text": "for 34 .",
+          "confidence": 0.9246
+        },
+        {
+          "text": "consecutive sessions",
+          "confidence": 0.9631
+        }
+      ]
+    },
+    {
+      "seconds": 63.48,
+      "frame": "12-0063.48s.jpg",
+      "lines": [
+        {
+          "text": "n house we only use",
+          "confidence": 0.9557
+        },
+        {
+          "text": "this for divergence.",
+          "confidence": 0.8739
+        },
+        {
+          "text": "A",
+          "confidence": 0.9589
+        }
+      ]
+    },
+    {
+      "seconds": 68.77,
+      "frame": "13-0068.77s.jpg",
+      "lines": [
+        {
+          "text": "Bollinger bands",
+          "confidence": 0.9472
+        },
+        {
+          "text": "| A",
+          "confidence": 0.8949
+        }
+      ]
+    },
+    {
+      "seconds": 74.06,
+      "frame": "14-0074.06s.jpg",
+      "lines": [
+        {
+          "text": "erwise you need",
+          "confidence": 0.9518
+        },
+        {
+          "text": "another signal. B tier.",
+          "confidence": 0.9478
+        }
+      ]
+    },
+    {
+      "seconds": 79.35,
+      "frame": "15-0079.35s.jpg",
+      "lines": [
+        {
+          "text": "low over :20",
+          "confidence": 0.9342
+        },
+        {
+          "text": "_trading sessions.",
+          "confidence": 0.7701
+        },
+        {
+          "text": "=",
+          "confidence": 0.934
+        }
+      ]
+    },
+    {
+      "seconds": 84.64,
+      "frame": "16-0084.64s.jpg",
+      "lines": [
+        {
+          "text": "We",
+          "confidence": 0.7796
+        },
+        {
+          "text": "when price",
+          "confidence": 0.9618
+        },
+        {
+          "text": "is doing something",
+          "confidence": 0.9614
+        },
+        {
+          "text": "af |",
+          "confidence": 0.7573
+        }
+      ]
+    },
+    {
+      "seconds": 89.93,
+      "frame": "17-0089.93s.jpg",
+      "lines": [
+        {
+          "text": "Volume S tier",
+          "confidence": 0.9254
+        },
+        {
+          "text": "q",
+          "confidence": 0.903
+        }
+      ]
+    },
+    {
+      "seconds": 95.22,
+      "frame": "18-0095.22s.jpg",
+      "lines": [
+        {
+          "text": "just repackages",
+          "confidence": 0.9215
+        },
+        {
+          "text": "is the same data.",
+          "confidence": 0.966
+        }
+      ]
+    },
+    {
+      "seconds": 100.51,
+      "frame": "19-0100.51s.jpg",
+      "lines": [
+        {
+          "text": "moves",
+          "confidence": 0.9549
+        },
+        {
+          "text": "before",
+          "confidence": 0.9309
+        },
+        {
+          "text": "&",
+          "confidence": 0.6626
+        },
+        {
+          "text": "2",
+          "confidence": 0.6109
+        },
+        {
+          "text": "—",
+          "confidence": 0.7427
+        },
+        {
+          "text": "¥",
+          "confidence": 0.868
+        }
+      ]
+    },
+    {
+      "seconds": 105.8,
+      "frame": "20-0105.80s.jpg",
+      "lines": [
+        {
+          "text": "f=",
+          "confidence": 0.8096
+        },
+        {
+          "text": "And that is worth",
+          "confidence": 0.9483
+        },
+        {
+          "text": "its weight in gold.",
+          "confidence": 0.9609
+        },
+        {
+          "text": ":",
+          "confidence": 0.8297
+        },
+        {
+          "text": "—",
+          "confidence": 0.6183
+        }
+      ]
+    },
+    {
+      "seconds": 111.09,
+      "frame": "21-0111.09s.jpg",
+      "lines": [
+        {
+          "text": "4e=",
+          "confidence": 0.5626
+        },
+        {
+          "text": "TTER” below and",
+          "confidence": 0.9447
+        },
+        {
+          "text": "I'll send you the link.",
+          "confidence": 0.9306
+        },
+        {
+          "text": "ins",
+          "confidence": 0.558
+        },
+        {
+          "text": "COMMENT LETTER FOR",
+          "confidence": 0.8338
+        },
+        {
+          "text": "THE LINK TO THE NEWSLETTER",
+          "confidence": 0.9459
+        },
+        {
+          "text": "Educational purposes only. Not investment advice. Not a recommendation",
+          "confidence": 0.9647
+        },
+        {
+          "text": "or solicitation to buy/sell any security. Investing involves risk, including",
+          "confidence": 0.9647
+        },
+        {
+          "text": "loss of principal. Any examples, tickers, or scenarios are illustrative only.",
+          "confidence": 0.9672
+        },
+        {
+          "text": "Past performance doesn't guarantee future results.",
+          "confidence": 0.9619
+        }
+      ]
+    }
+  ]
+}

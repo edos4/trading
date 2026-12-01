@@ -1,0 +1,6 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0004.96] To trade using candle range theory, start by selecting a specific candle on a key time of
+[0004.96–0009.68] any chart. Identify its high and low, but ignore its opening and closing prices.
+[0010.24–0014.88] There are only two possible price movements. Either the price will break out of the determined
+[0014.88–0020.32] range, or remain within it. A trading opportunity signal arises by the next candle's price
+[0020.32–0024.88] action when a candle breaks out of the range but then reverses and closes back inside it.

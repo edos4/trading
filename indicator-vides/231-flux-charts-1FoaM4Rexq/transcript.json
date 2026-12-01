@@ -1,0 +1,101 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:24:08.669469+00:00",
+  "language": "en",
+  "language_probability": 0.9982632994651794,
+  "duration": 47.808,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.56,
+      "text": "This trading strategy finds key levels, exploits volume, and finds sniper entries.",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.08
+    },
+    {
+      "start": 4.56,
+      "end": 7.36,
+      "text": "And the best part is, it's completely free. Pay attention.",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.08
+    },
+    {
+      "start": 7.36,
+      "end": 9.6,
+      "text": "Go to Trading View and open up your favorite asset.",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.08
+    },
+    {
+      "start": 9.6,
+      "end": 12.88,
+      "text": "This strategy works on all timeframes, but we'll use the five minute.",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.08
+    },
+    {
+      "start": 12.88,
+      "end": 14.16,
+      "text": "You'll need three indicators.",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.08
+    },
+    {
+      "start": 14.16,
+      "end": 16.72,
+      "text": "And don't worry, I'll reveal their names at the end of the video.",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.08
+    },
+    {
+      "start": 16.72,
+      "end": 20.88,
+      "text": "The first indicator uses a statistical model to identify support and resistance levels",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.08
+    },
+    {
+      "start": 20.88,
+      "end": 22.8,
+      "text": "with a calculated probability of holding.",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.08
+    },
+    {
+      "start": 22.8,
+      "end": 26.32,
+      "text": "Here, price comes down to a support level and retests it, giving us an R label.",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.08
+    },
+    {
+      "start": 26.32,
+      "end": 29.44,
+      "text": "We'll use the second indicator to confirm buyers are stepping into the market.",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.08
+    },
+    {
+      "start": 29.44,
+      "end": 34.2,
+      "text": "We want to see low selling pressure here and finally wait for price to retest the wave from the third indicator",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.048
+    },
+    {
+      "start": 34.2,
+      "end": 40.2,
+      "text": "And then take a super clean long entry set your stop at the most recent low and take a two-risk reward trade to use this strategy",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.048
+    },
+    {
+      "start": 40.2,
+      "end": 47.28,
+      "text": "You'll need these three indicators by flux charts support and resistance logistic regression the time relative volume oscillator and the Fibonacci golden wave",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.048
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "index": 111,
+  "creator": "Smart Risk",
+  "url": "https://www.facebook.com/share/v/1DtZeKrNqQ/",
+  "group": "8:46 AM (13)",
+  "directory": "111-smart-risk-1DtZeKrNqQ",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:06:19.022765+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 35924233,
+    "sha256": "63ff793d496a27b12acbe4922b04b7f9f9068a0d9adaf4bb35fb54fc42f66d63",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:06:29.675838+00:00"
+  },
+  "title": "102K views · 3.5K reactions | The Ultimate Market Structure Checklist for Starters (2025) #MarketStructure #PriceAction #ChartPattern #MarketFlow #SmartAnalysis #VisualLearning #TechnicalView #StructureGuide #FinancialMindset #KnowledgeIsPower #LearnAndGrow #SkillDevelopment #SmartThinking #MarketInsight #BehaviorStudy #ChartEducation | Smart Risk",
+  "video_id": "25641567278769523",
+  "duration": 728.109,
+  "resolved_url": "https://m.facebook.com/watch/?v=25641567278769523&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.265404+00:00",
+  "review_method": "manual synthesis of the complete machine transcript, saved caption, and timestamped chart evidence"
+}

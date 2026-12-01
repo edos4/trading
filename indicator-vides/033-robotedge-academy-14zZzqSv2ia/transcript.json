@@ -1,0 +1,276 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T12:58:27.004154+00:00",
+  "language": "es",
+  "language_probability": 0.9982241988182068,
+  "duration": 127.6154375,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "Cloud acaba de reventar a los traders sin tradía.",
+      "avg_logprob": -0.179,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 3.0,
+      "end": 5.16,
+      "text": "Ahora puedes realizar operaciones ganadoras",
+      "avg_logprob": -0.179,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 5.16,
+      "end": 7.48,
+      "text": "automáticamente desde dentro de Cloud.",
+      "avg_logprob": -0.179,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 7.48,
+      "end": 10.8,
+      "text": "Se llama Traderscale y es completamente gratuito.",
+      "avg_logprob": -0.179,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 10.8,
+      "end": 13.8,
+      "text": "Y no se trata de una sola herramienta, son 11.",
+      "avg_logprob": -0.179,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 13.8,
+      "end": 16.72,
+      "text": "Y cada una de ellas cumple una función diferente.",
+      "avg_logprob": -0.179,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 16.72,
+      "end": 20.4,
+      "text": "Una analiza miles de gráficos en busca de oportunidades de trading.",
+      "avg_logprob": -0.179,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 20.4,
+      "end": 22.6,
+      "text": "Otra sigue las noticias de última hora.",
+      "avg_logprob": -0.179,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 22.6,
+      "end": 25.84,
+      "text": "Y otra encuentra el momento perfecto para entrar al mercado.",
+      "avg_logprob": -0.179,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 25.84,
+      "end": 28.8,
+      "text": "Así siempre sabes cuándo entrar, cuándo salir",
+      "avg_logprob": -0.179,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 28.8,
+      "end": 31.6,
+      "text": "y cómo ganar la mayor cantidad de dinero posible.",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 31.6,
+      "end": 34.68,
+      "text": "Pero lo más increíble es la herramienta Time Machine.",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 34.68,
+      "end": 36.48,
+      "text": "Antes de arriesgar un solo dólar,",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 36.48,
+      "end": 39.56,
+      "text": "reproduce todos los posibles resultados de una operación.",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 39.56,
+      "end": 42.6,
+      "text": "Después, te proporciona las estadísticas más precisas",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 42.6,
+      "end": 44.92,
+      "text": "de cada uno de esos posibles resultados.",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 44.92,
+      "end": 48.76,
+      "text": "Es el mismo tipo de software por el que Bloomberg cobra miles de dólares.",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 48.76,
+      "end": 49.8,
+      "text": "Y para configurarlo,",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 49.8,
+      "end": 52.2,
+      "text": "solo tienes que pegar este enlace dentro de Cloud",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 52.2,
+      "end": 54.12,
+      "text": "y decirle Install Skill.",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 54.12,
+      "end": 57.12,
+      "text": "Y si lo usas en tus cuentas de fondeo, es todavía mejor.",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 57.12,
+      "end": 61.56,
+      "text": "Antes de entrar, le pides a Time Machine que simule tu operación con las reglas de tu casa.",
+      "avg_logprob": -0.177,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 61.56,
+      "end": 64.36,
+      "text": "El objetivo, el max loss y el límite diario.",
+      "avg_logprob": -0.177,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 64.36,
+      "end": 69.0,
+      "text": "Así, solo entras en las operaciones que tienen más probabilidad de acertar y descartas las",
+      "avg_logprob": -0.177,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 69.0,
+      "end": 70.48,
+      "text": "que te pueden quemar la cuenta.",
+      "avg_logprob": -0.177,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 70.48,
+      "end": 72.88,
+      "text": "Menos operaciones, pero más acertadas.",
+      "avg_logprob": -0.177,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 72.88,
+      "end": 75.68,
+      "text": "Y así, apruebas antes y cobras antes.",
+      "avg_logprob": -0.177,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 75.68,
+      "end": 81.12,
+      "text": "Por ejemplo, en una Lucid 50 Catflex con límite diario tienes 3.000 dólares de objetivo,",
+      "avg_logprob": -0.177,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 81.12,
+      "end": 84.64,
+      "text": "2.000 de max loss y 1.200 de pérdida máxima al día.",
+      "avg_logprob": -0.177,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 84.64,
+      "end": 90.54,
+      "text": "Y la consistencia del 40% te dice que tampoco puedes ganar más de 1.200 en un solo día,",
+      "avg_logprob": -0.16,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 90.54,
+      "end": 96.88,
+      "text": "así que el ratio te lo marca la propia casa. 1.200 de Take Profit y 1.200 de Stop. Un 1 a 1.",
+      "avg_logprob": -0.16,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 96.88,
+      "end": 102.02,
+      "text": "15 puntos de Nasdaq con 4 contratos. Time Machine simula esa operación 10.000 veces",
+      "avg_logprob": -0.16,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 102.02,
+      "end": 106.9,
+      "text": "con estas reglas. Si entras al azar, aprueba una de cada 3 cuentas. Pero si tu entrada",
+      "avg_logprob": -0.16,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 106.9,
+      "end": 114.28,
+      "text": "a cierta 6 de cada 10, aprueba una de cada 2. Y en 3 días, 1.200, 1.200 y 600.",
+      "avg_logprob": -0.16,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 114.28,
+      "end": 116.96,
+      "text": "Si la probabilidad no sale a tu favor, no entras.",
+      "avg_logprob": -0.197,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 116.96,
+      "end": 120.56,
+      "text": "Y así es como te va a ayudar a cobrar del fondeo lo antes posible.",
+      "avg_logprob": -0.197,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 120.56,
+      "end": 125.52,
+      "text": "Si quieres la configuración completa, simplemente sígueme y comenta guía para tener el manual",
+      "avg_logprob": -0.197,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 125.52,
+      "end": 127.12,
+      "text": "completo donde lo explico todo.",
+      "avg_logprob": -0.197,
+      "no_speech_prob": 0.012
+    }
+  ]
+}

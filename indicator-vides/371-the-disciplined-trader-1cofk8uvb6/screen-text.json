@@ -1,0 +1,173 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "CAL,",
+          "confidence": 0.6091
+        },
+        {
+          "text": "|",
+          "confidence": 0.8915
+        },
+        {
+          "text": "Exp",
+          "confidence": 0.6419
+        },
+        {
+          "text": "SS",
+          "confidence": 0.625
+        }
+      ]
+    },
+    {
+      "seconds": 3.89,
+      "frame": "01-0003.89s.jpg",
+      "lines": [
+        {
+          "text": "CAL EDGE",
+          "confidence": 0.9643
+        },
+        {
+          "text": "CONFI",
+          "confidence": 0.5792
+        },
+        {
+          "text": "ON",
+          "confidence": 0.9649
+        },
+        {
+          "text": "Td",
+          "confidence": 0.6677
+        },
+        {
+          "text": "|",
+          "confidence": 0.7781
+        }
+      ]
+    },
+    {
+      "seconds": 7.78,
+      "frame": "02-0007.78s.jpg",
+      "lines": [
+        {
+          "text": "SVACT CAL,",
+          "confidence": 0.6985
+        },
+        {
+          "text": "‘THAT",
+          "confidence": 0.7377
+        }
+      ]
+    },
+    {
+      "seconds": 11.66,
+      "frame": "03-0011.66s.jpg",
+      "lines": [
+        {
+          "text": "CAL,",
+          "confidence": 0.6355
+        },
+        {
+          "text": "eds",
+          "confidence": 0.5507
+        }
+      ]
+    },
+    {
+      "seconds": 15.55,
+      "frame": "04-0015.55s.jpg",
+      "lines": [
+        {
+          "text": "TELL",
+          "confidence": 0.9405
+        },
+        {
+          "text": "£4",
+          "confidence": 0.7993
+        },
+        {
+          "text": "ed",
+          "confidence": 0.6042
+        }
+      ]
+    },
+    {
+      "seconds": 19.44,
+      "frame": "05-0019.44s.jpg",
+      "lines": [
+        {
+          "text": "CAL, EDGE",
+          "confidence": 0.7172
+        },
+        {
+          "text": "be |",
+          "confidence": 0.5903
+        },
+        {
+          "text": "BEING",
+          "confidence": 0.9622
+        },
+        {
+          "text": "WRONG",
+          "confidence": 0.9563
+        },
+        {
+          "text": "£A",
+          "confidence": 0.6674
+        },
+        {
+          "text": ">.",
+          "confidence": 0.6783
+        }
+      ]
+    },
+    {
+      "seconds": 23.33,
+      "frame": "06-0023.33s.jpg",
+      "lines": [
+        {
+          "text": "CAL.",
+          "confidence": 0.6209
+        },
+        {
+          "text": "a7",
+          "confidence": 0.5901
+        },
+        {
+          "text": "AY,",
+          "confidence": 0.821
+        },
+        {
+          "text": "RICH",
+          "confidence": 0.9473
+        }
+      ]
+    },
+    {
+      "seconds": 27.22,
+      "frame": "07-0027.22s.jpg",
+      "lines": [
+        {
+          "text": "CAL.",
+          "confidence": 0.6498
+        },
+        {
+          "text": "GO",
+          "confidence": 0.9647
+        },
+        {
+          "text": "BROKE",
+          "confidence": 0.9649
+        },
+        {
+          "text": "£4",
+          "confidence": 0.6084
+        }
+      ]
+    }
+  ]
+}

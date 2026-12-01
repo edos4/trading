@@ -1,0 +1,24 @@
+{
+  "index": 169,
+  "creator": "G Street Trades",
+  "url": "https://www.facebook.com/share/r/1EdK8JfiAu/",
+  "group": "8:50 AM (10)",
+  "directory": "169-g-street-trades-1EdK8JfiAu",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:10:29.081856+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 5337855,
+    "sha256": "7bea4da38988ed0fad81dbcd9c0c7e910c62c48b3f241f2ee981386b6b8e12b3",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:10:36.030744+00:00"
+  },
+  "title": "105K views · 1.2K reactions | The BEST traders in the world are hiding this STRATEGY | G Street Trades",
+  "video_id": "1817190019412223",
+  "duration": 78.181,
+  "resolved_url": "https://m.facebook.com/watch/?v=1817190019412223&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.281888+00:00",
+  "review_method": "manual synthesis of the complete machine transcript and saved source material"
+}

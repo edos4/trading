@@ -1,0 +1,109 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+
+[5.86s frame 01-0005.86s.jpg]
+ndicators, Metrics & Strategies
+|
+TRADING
+Favorites
+SCRIPT NAME
+O
+My scripts
+Technicals
+il
+Financials
+Al
+Community Scripts
+Invite-only scripts
+
+[11.73s frame 02-0011.73s.jpg]
+X2
+Supertrend Strategy
+cripts
+ripts
+39879
+SuperTrend
+p KivancOzbilgic
+{}
+15270
+STRATEGY
+KivancOzbilgic
+EXPLORER / SCREENER
+11976
+KivancOzbilgic
+Moving Averages
+KivancOzbilgic
+6760
+SuperTrend ATR + RSI
+5304
+Al (Clustering) [LuxAlgo]
+5191
+Supertrend MTF Heikin Ashi
+LonesomeThe...
+4959
+ATD
+ARAR
+i
+1
+
+[17.59s frame 03-0017.59s.jpg]
+Supertrend
+Inputs
+Style
+Visibility
+Indicator Timeframe “Chart
+v |
+ATR Period
+21|
+v
+—
+Source
+ATR | 3
+|
+Change ATR Calculation Method ?
+Show Buy/Sell Signals 2
+Highlighter On/Off ?
+&
+|
+
+[23.46s frame 04-0023.46s.jpg]
+Supertrend
+Inputs
+Style
+Visibility
+v }
+Indicator Timeframe | Chart
+ATR Period
+14
+Source
+v |
+ATR Multiplier
+3
+Change ATR Calculation Method ?
+Show Buy/Sell Signals ?
+On/Off ?
+oo
+
+[29.32s frame 05-0029.32s.jpg]
+30s im 2m 3m 4m
+8m 10m 15m 30m 2h 4h D
+5- CME 04407.75 H
+06.75 €4407.50 -0.25 (-0.01%)
+00 4407.50
+40 4407.50
+
+[35.19s frame 06-0035.19s.jpg]
+j
+oF
+
+[41.05s frame 07-0041.05s.jpg]
+I
+i"
+I
+
+[46.92s frame 08-0046.92s.jpg]
+\
+©
+\
+\

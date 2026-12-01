@@ -1,0 +1,16 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0003.44] Traders, if you add this indicator to TradingView it will automatically plot
+[0003.44–0008.24] break of structure, change of character, fair value gaps and order blocks on your chart.
+[0008.24–0011.12] Open TradingView and simply click on the indicators option.
+[0011.12–0013.12] Then search for smart money concepts.
+[0013.12–0015.92] Below you'll see smart money concepts by Luxalgo.
+[0015.92–0019.28] If you use click on it, the indicator will now appear on the left side.
+[0019.28–0021.84] Click on its settings and you'll see settings like these.
+[0021.84–0024.08] First, I share my daily trading setups on X,
+[0024.08–0026.96] set the mode to present and turn on the confluence filter.
+[0026.96–0029.76] Then scroll down a little and turn on show swing points.
+[0029.76–0036.26] Next, enable internal order blocks and set them to 3% and enable swing order blocks and set them to 2%.
+[0036.26–0042.26] Then scroll down further, turn on the fair value gap filter and set extended fair value gap to 20%.
+[0042.26–0046.26] Finally, turn on the daily, weekly, premium and discounted zone options.
+[0046.26–0047.26] That's it traders!
+[0047.26–0048.26] Now your chart will...

@@ -1,0 +1,52 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:27:44.126341+00:00",
+  "language": "en",
+  "language_probability": 0.9992678761482239,
+  "duration": 29.514,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.08,
+      "text": "Stop getting stopped out. Let's use multi-time frame analysis.",
+      "avg_logprob": -0.162,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 4.08,
+      "end": 7.84,
+      "text": "On the 15 minute chart, we have a clear break of structure and a liquidity sweep,",
+      "avg_logprob": -0.162,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 7.84,
+      "end": 13.68,
+      "text": "marking our high time frame POI. As price retraces, it creates inducement to trap retail",
+      "avg_logprob": -0.162,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 13.68,
+      "end": 18.08,
+      "text": "buyers. Now drop down to the 5 minute chart. Wait for price to clear that inducement and",
+      "avg_logprob": -0.162,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 18.08,
+      "end": 24.08,
+      "text": "tap our refined low time frame POI. Target the buy side liquidity above and go long.",
+      "avg_logprob": -0.162,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 24.08,
+      "end": 29.12,
+      "text": "Boom! Zero draw down, institutional precision. Save this video to refine your entries.",
+      "avg_logprob": -0.162,
+      "no_speech_prob": 0.021
+    }
+  ]
+}

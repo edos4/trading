@@ -1,0 +1,24 @@
+{
+  "index": 63,
+  "creator": "Peteonthebid",
+  "url": "https://www.facebook.com/share/r/1JjJGCB4E5/",
+  "group": "8:42 AM (9)",
+  "directory": "063-peteonthebid-1JjJGCB4E5",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:00:20.984606+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 3258535,
+    "sha256": "044fb2c0c6bf3df0c4dc1057eef3548826c1d7e9f8ff117120587c8c8d62793a",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:00:25.723183+00:00"
+  },
+  "title": "25K views · 319 reactions | A very simple explanation of volume profile and how I use it in my day trading. How do you use it? | Peteonthebid",
+  "video_id": "29191360427137107",
+  "duration": 73.445,
+  "resolved_url": "https://m.facebook.com/watch/?v=29191360427137107&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.249790+00:00",
+  "review_method": "manual synthesis of complete machine transcript, page caption, and timestamped recognized screen text"
+}

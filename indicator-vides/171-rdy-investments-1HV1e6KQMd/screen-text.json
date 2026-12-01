@@ -1,0 +1,709 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Anatomy of a Reversal",
+          "confidence": 0.9644
+        },
+        {
+          "text": "2. A Break in",
+          "confidence": 0.8367
+        },
+        {
+          "text": "1. An Established",
+          "confidence": 0.9665
+        },
+        {
+          "text": "Market Structure",
+          "confidence": 0.9655
+        },
+        {
+          "text": "3. The",
+          "confidence": 0.8731
+        },
+        {
+          "text": "4. The Short",
+          "confidence": 0.9557
+        },
+        {
+          "text": "Uptrend",
+          "confidence": 0.9215
+        },
+        {
+          "text": "create an",
+          "confidence": 0.8611
+        },
+        {
+          "text": "Retest",
+          "confidence": 0.9656
+        },
+        {
+          "text": "Entry Trigger",
+          "confidence": 0.9683
+        },
+        {
+          "text": "Pric",
+          "confidence": 0.7726
+        },
+        {
+          "text": "making",
+          "confidence": 0.9325
+        },
+        {
+          "text": "lor,",
+          "confidence": 0.595
+        },
+        {
+          "text": "move d",
+          "confidence": 0.8323
+        },
+        {
+          "text": "oreaking the",
+          "confidence": 0.8383
+        },
+        {
+          "text": "Price pulls Dock up to retest",
+          "confidence": 0.881
+        },
+        {
+          "text": "Sellers the",
+          "confidence": 0.9314
+        },
+        {
+          "text": "senes of highs ans",
+          "confidence": 0.8299
+        },
+        {
+          "text": "the Inve! ¢ just broke.",
+          "confidence": 0.8134
+        },
+        {
+          "text": "and is",
+          "confidence": 0.9055
+        },
+        {
+          "text": "nigh",
+          "confidence": 0.5603
+        },
+        {
+          "text": "lower",
+          "confidence": 0.852
+        }
+      ]
+    },
+    {
+      "seconds": 9.79,
+      "frame": "01-0009.79s.jpg",
+      "lines": [
+        {
+          "text": "\\",
+          "confidence": 0.883
+        },
+        {
+          "text": "|",
+          "confidence": 0.7474
+        },
+        {
+          "text": "hy",
+          "confidence": 0.6264
+        }
+      ]
+    },
+    {
+      "seconds": 19.57,
+      "frame": "02-0019.57s.jpg",
+      "lines": [
+        {
+          "text": "HK",
+          "confidence": 0.5646
+        },
+        {
+          "text": "hy",
+          "confidence": 0.5819
+        }
+      ]
+    },
+    {
+      "seconds": 29.36,
+      "frame": "03-0029.36s.jpg",
+      "lines": [
+        {
+          "text": "\"",
+          "confidence": 0.6547
+        },
+        {
+          "text": "|",
+          "confidence": 0.9132
+        },
+        {
+          "text": "A i,",
+          "confidence": 0.6556
+        },
+        {
+          "text": "hy",
+          "confidence": 0.6269
+        },
+        {
+          "text": "r",
+          "confidence": 0.5682
+        }
+      ]
+    },
+    {
+      "seconds": 39.15,
+      "frame": "04-0039.15s.jpg",
+      "lines": [
+        {
+          "text": "\"",
+          "confidence": 0.6429
+        },
+        {
+          "text": "|",
+          "confidence": 0.8897
+        },
+        {
+          "text": "A i,",
+          "confidence": 0.6452
+        },
+        {
+          "text": "hy",
+          "confidence": 0.6543
+        },
+        {
+          "text": "r",
+          "confidence": 0.5946
+        }
+      ]
+    },
+    {
+      "seconds": 48.93,
+      "frame": "05-0048.93s.jpg",
+      "lines": [
+        {
+          "text": "i",
+          "confidence": 0.6925
+        }
+      ]
+    },
+    {
+      "seconds": 58.72,
+      "frame": "06-0058.72s.jpg",
+      "lines": [
+        {
+          "text": "i",
+          "confidence": 0.5617
+        }
+      ]
+    },
+    {
+      "seconds": 68.51,
+      "frame": "07-0068.51s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.6479
+        },
+        {
+          "text": "\\",
+          "confidence": 0.5524
+        },
+        {
+          "text": "|",
+          "confidence": 0.907
+        }
+      ]
+    },
+    {
+      "seconds": 78.29,
+      "frame": "08-0078.29s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.6215
+        },
+        {
+          "text": "\\",
+          "confidence": 0.5739
+        },
+        {
+          "text": "i",
+          "confidence": 0.6092
+        },
+        {
+          "text": "|",
+          "confidence": 0.9098
+        },
+        {
+          "text": "|",
+          "confidence": 0.7701
+        }
+      ]
+    },
+    {
+      "seconds": 88.08,
+      "frame": "09-0088.08s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.6254
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6094
+        },
+        {
+          "text": "i",
+          "confidence": 0.6682
+        },
+        {
+          "text": "|",
+          "confidence": 0.9222
+        }
+      ]
+    },
+    {
+      "seconds": 97.87,
+      "frame": "10-0097.87s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.6393
+        },
+        {
+          "text": "|",
+          "confidence": 0.9151
+        }
+      ]
+    },
+    {
+      "seconds": 107.65,
+      "frame": "11-0107.65s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.65
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6492
+        },
+        {
+          "text": "|",
+          "confidence": 0.9148
+        }
+      ]
+    },
+    {
+      "seconds": 117.44,
+      "frame": "12-0117.44s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.6522
+        },
+        {
+          "text": "\\",
+          "confidence": 0.5829
+        },
+        {
+          "text": "i",
+          "confidence": 0.5614
+        },
+        {
+          "text": "th",
+          "confidence": 0.6655
+        },
+        {
+          "text": "|",
+          "confidence": 0.9143
+        }
+      ]
+    },
+    {
+      "seconds": 127.23,
+      "frame": "13-0127.23s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.6679
+        },
+        {
+          "text": "|",
+          "confidence": 0.5732
+        },
+        {
+          "text": "i,",
+          "confidence": 0.5745
+        },
+        {
+          "text": "|",
+          "confidence": 0.9105
+        },
+        {
+          "text": "|",
+          "confidence": 0.6802
+        }
+      ]
+    },
+    {
+      "seconds": 137.01,
+      "frame": "14-0137.01s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.711
+        },
+        {
+          "text": "\\",
+          "confidence": 0.5826
+        },
+        {
+          "text": "|",
+          "confidence": 0.6524
+        },
+        {
+          "text": "fh",
+          "confidence": 0.5898
+        },
+        {
+          "text": "|",
+          "confidence": 0.9156
+        }
+      ]
+    },
+    {
+      "seconds": 146.8,
+      "frame": "15-0146.80s.jpg",
+      "lines": [
+        {
+          "text": "| \\",
+          "confidence": 0.7894
+        },
+        {
+          "text": "Ih",
+          "confidence": 0.7019
+        },
+        {
+          "text": "|",
+          "confidence": 0.9021
+        }
+      ]
+    },
+    {
+      "seconds": 156.59,
+      "frame": "16-0156.59s.jpg",
+      "lines": [
+        {
+          "text": "\\",
+          "confidence": 0.8332
+        },
+        {
+          "text": "ih",
+          "confidence": 0.6163
+        },
+        {
+          "text": "af",
+          "confidence": 0.6387
+        },
+        {
+          "text": "j",
+          "confidence": 0.5876
+        }
+      ]
+    },
+    {
+      "seconds": 166.37,
+      "frame": "17-0166.37s.jpg",
+      "lines": [
+        {
+          "text": "_ BOS",
+          "confidence": 0.7276
+        }
+      ]
+    },
+    {
+      "seconds": 176.16,
+      "frame": "18-0176.16s.jpg",
+      "lines": [
+        {
+          "text": "_ BOS",
+          "confidence": 0.7603
+        }
+      ]
+    },
+    {
+      "seconds": 185.94,
+      "frame": "19-0185.94s.jpg",
+      "lines": [
+        {
+          "text": "I f",
+          "confidence": 0.658
+        },
+        {
+          "text": "_ BOS",
+          "confidence": 0.757
+        }
+      ]
+    },
+    {
+      "seconds": 195.73,
+      "frame": "20-0195.73s.jpg",
+      "lines": [
+        {
+          "text": "_ BOS",
+          "confidence": 0.7378
+        },
+        {
+          "text": "fe",
+          "confidence": 0.7534
+        }
+      ]
+    },
+    {
+      "seconds": 205.52,
+      "frame": "21-0205.52s.jpg",
+      "lines": [
+        {
+          "text": "Ny",
+          "confidence": 0.8625
+        },
+        {
+          "text": "_ BOS ah",
+          "confidence": 0.701
+        }
+      ]
+    },
+    {
+      "seconds": 215.3,
+      "frame": "22-0215.30s.jpg",
+      "lines": [
+        {
+          "text": "I f",
+          "confidence": 0.7197
+        },
+        {
+          "text": "_ BOS",
+          "confidence": 0.748
+        }
+      ]
+    },
+    {
+      "seconds": 225.09,
+      "frame": "23-0225.09s.jpg",
+      "lines": [
+        {
+          "text": "_ BOS",
+          "confidence": 0.7487
+        },
+        {
+          "text": "fe",
+          "confidence": 0.6775
+        },
+        {
+          "text": "j",
+          "confidence": 0.5683
+        }
+      ]
+    },
+    {
+      "seconds": 234.88,
+      "frame": "24-0234.88s.jpg",
+      "lines": [
+        {
+          "text": "Ne i",
+          "confidence": 0.582
+        },
+        {
+          "text": "i! |",
+          "confidence": 0.721
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.6936
+        }
+      ]
+    },
+    {
+      "seconds": 244.66,
+      "frame": "25-0244.66s.jpg",
+      "lines": [
+        {
+          "text": "ae",
+          "confidence": 0.6583
+        },
+        {
+          "text": "i",
+          "confidence": 0.5941
+        },
+        {
+          "text": "Ih",
+          "confidence": 0.8095
+        }
+      ]
+    },
+    {
+      "seconds": 254.45,
+      "frame": "26-0254.45s.jpg",
+      "lines": [
+        {
+          "text": "\\ ae",
+          "confidence": 0.6699
+        },
+        {
+          "text": "i |",
+          "confidence": 0.6421
+        },
+        {
+          "text": "Ih",
+          "confidence": 0.7688
+        }
+      ]
+    },
+    {
+      "seconds": 264.24,
+      "frame": "27-0264.24s.jpg",
+      "lines": [
+        {
+          "text": "ae",
+          "confidence": 0.6606
+        },
+        {
+          "text": "i",
+          "confidence": 0.5537
+        },
+        {
+          "text": "Ih",
+          "confidence": 0.7372
+        }
+      ]
+    },
+    {
+      "seconds": 274.02,
+      "frame": "28-0274.02s.jpg",
+      "lines": [
+        {
+          "text": "a ‘|",
+          "confidence": 0.6986
+        },
+        {
+          "text": "Ih",
+          "confidence": 0.783
+        }
+      ]
+    },
+    {
+      "seconds": 283.81,
+      "frame": "29-0283.81s.jpg",
+      "lines": [
+        {
+          "text": "ih",
+          "confidence": 0.767
+        }
+      ]
+    },
+    {
+      "seconds": 293.6,
+      "frame": "30-0293.60s.jpg",
+      "lines": [
+        {
+          "text": "i \\ \\,",
+          "confidence": 0.744
+        },
+        {
+          "text": "Ih",
+          "confidence": 0.8266
+        }
+      ]
+    },
+    {
+      "seconds": 303.38,
+      "frame": "31-0303.38s.jpg",
+      "lines": [
+        {
+          "text": "i \\ \\,",
+          "confidence": 0.7648
+        },
+        {
+          "text": "Ih",
+          "confidence": 0.8614
+        }
+      ]
+    },
+    {
+      "seconds": 313.17,
+      "frame": "32-0313.17s.jpg",
+      "lines": [
+        {
+          "text": "i \\ \\, vi",
+          "confidence": 0.7077
+        }
+      ]
+    },
+    {
+      "seconds": 322.96,
+      "frame": "33-0322.96s.jpg",
+      "lines": [
+        {
+          "text": "\\ 4",
+          "confidence": 0.7647
+        },
+        {
+          "text": "ih |",
+          "confidence": 0.5825
+        },
+        {
+          "text": "i",
+          "confidence": 0.6228
+        },
+        {
+          "text": "|",
+          "confidence": 0.6017
+        },
+        {
+          "text": "|",
+          "confidence": 0.784
+        }
+      ]
+    },
+    {
+      "seconds": 332.74,
+      "frame": "34-0332.74s.jpg",
+      "lines": [
+        {
+          "text": "ih",
+          "confidence": 0.6952
+        },
+        {
+          "text": "|",
+          "confidence": 0.6891
+        },
+        {
+          "text": "|",
+          "confidence": 0.8533
+        }
+      ]
+    },
+    {
+      "seconds": 342.53,
+      "frame": "35-0342.53s.jpg",
+      "lines": [
+        {
+          "text": "4",
+          "confidence": 0.8369
+        },
+        {
+          "text": "ih",
+          "confidence": 0.5558
+        },
+        {
+          "text": "|",
+          "confidence": 0.923
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "index": 191,
+  "creator": "Mastering Chart Analysis",
+  "url": "https://www.facebook.com/share/r/19oUodJdak/",
+  "group": "8:52 AM (8)",
+  "directory": "191-mastering-chart-analysis-19oUodJdak",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:11:11.546063+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 673326,
+    "sha256": "b1191374c046dd4de0e7215c12f12763350b68a866950459a84f3db285735711",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:11:16.449499+00:00"
+  },
+  "title": "SMC trading strategy analysis chart",
+  "video_id": "1573088817656033",
+  "duration": 15.534,
+  "resolved_url": "https://m.facebook.com/watch/?v=1573088817656033&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.287995+00:00",
+  "review_method": "manual reading of the complete short transcript and caption, with original chart evidence"
+}

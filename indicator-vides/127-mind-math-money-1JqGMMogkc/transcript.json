@@ -1,0 +1,703 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:16:37.928415+00:00",
+  "language": "en",
+  "language_probability": 0.9788618087768555,
+  "duration": 426.3880625,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.64,
+      "text": "This Trading View Indicator predicts the exact reversals in the market.",
+      "avg_logprob": -0.161,
+      "no_speech_prob": 0.036
+    },
+    {
+      "start": 4.64,
+      "end": 10.64,
+      "text": "And yes guys, the indicator is free and it also received an award from Trading View themselves.",
+      "avg_logprob": -0.161,
+      "no_speech_prob": 0.036
+    },
+    {
+      "start": 10.64,
+      "end": 15.2,
+      "text": "So in this video, I will show you guys exactly how to find the indicator in Trading View.",
+      "avg_logprob": -0.161,
+      "no_speech_prob": 0.036
+    },
+    {
+      "start": 15.2,
+      "end": 19.52,
+      "text": "I will also show you guys how to change the settings because the initial settings for",
+      "avg_logprob": -0.161,
+      "no_speech_prob": 0.036
+    },
+    {
+      "start": 19.52,
+      "end": 23.44,
+      "text": "this indicator can be super confusing. And last but not least, I will of course also",
+      "avg_logprob": -0.161,
+      "no_speech_prob": 0.036
+    },
+    {
+      "start": 23.44,
+      "end": 28.88,
+      "text": "show you guys how to actually use the indicator. Sounds good? Let's get started right away here.",
+      "avg_logprob": -0.161,
+      "no_speech_prob": 0.036
+    },
+    {
+      "start": 30.0,
+      "end": 34.48,
+      "text": "All right, so first of all, you want to open up a clean chart in TradingView.",
+      "avg_logprob": -0.168,
+      "no_speech_prob": 0.174
+    },
+    {
+      "start": 34.48,
+      "end": 38.18,
+      "text": "Right now, as I'm speaking, I'm looking at Bitcoin on a daily timeframe.",
+      "avg_logprob": -0.168,
+      "no_speech_prob": 0.174
+    },
+    {
+      "start": 38.18,
+      "end": 41.24,
+      "text": "The next thing we want to do here is, of course, to open up the indicators.",
+      "avg_logprob": -0.168,
+      "no_speech_prob": 0.174
+    },
+    {
+      "start": 41.24,
+      "end": 44.28,
+      "text": "So we navigate up here to the Indicators tab.",
+      "avg_logprob": -0.168,
+      "no_speech_prob": 0.174
+    },
+    {
+      "start": 44.28,
+      "end": 52.16,
+      "text": "And what we want to search for here is Divergence and then for many indicators.",
+      "avg_logprob": -0.168,
+      "no_speech_prob": 0.174
+    },
+    {
+      "start": 52.16,
+      "end": 55.84,
+      "text": "And as you can see, three different indicators should appear here, but the indicator",
+      "avg_logprob": -0.168,
+      "no_speech_prob": 0.174
+    },
+    {
+      "start": 55.84,
+      "end": 61.44,
+      "text": "we want to use is the indicator that received an editor's pick award from TradingView so you",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.123
+    },
+    {
+      "start": 61.44,
+      "end": 67.12,
+      "text": "want to choose the indicator at the top right here and press on that one and as you can see now",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.123
+    },
+    {
+      "start": 67.12,
+      "end": 72.88,
+      "text": "multiple multiple signals appeared here on the chart and right now the indicator looks very confusing",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.123
+    },
+    {
+      "start": 72.88,
+      "end": 78.64,
+      "text": "and with the standard settings this indicator will provide many false signals so now guys we",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.123
+    },
+    {
+      "start": 78.64,
+      "end": 84.32,
+      "text": "have to change the settings so we go up here to the indicators tab and we navigate here to",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.123
+    },
+    {
+      "start": 84.32,
+      "end": 88.92,
+      "text": "this settings tab and as you can see guys this indicator has tons of settings",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.289
+    },
+    {
+      "start": 88.92,
+      "end": 92.48,
+      "text": "and it's very important to get the settings right so make sure to really pay",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.289
+    },
+    {
+      "start": 92.48,
+      "end": 97.4,
+      "text": "attention now. The first setting is the pivot period and in very simple terms the",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.289
+    },
+    {
+      "start": 97.4,
+      "end": 101.96,
+      "text": "pivot period will decide how sensitive the indicator is so let's move the",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.289
+    },
+    {
+      "start": 101.96,
+      "end": 104.76,
+      "text": "indicator a bit to the side here and let me show you guys if you for",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.289
+    },
+    {
+      "start": 104.76,
+      "end": 109.0,
+      "text": "example choose 2 right here you can see that the indicator will produce even",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.289
+    },
+    {
+      "start": 109.0,
+      "end": 112.84,
+      "text": "more signals but unfortunately this will also mean that the indicator will",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.289
+    },
+    {
+      "start": 112.84,
+      "end": 117.6,
+      "text": "provide much more false signals as well. So what I want to do here is that they",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.195
+    },
+    {
+      "start": 117.6,
+      "end": 121.84,
+      "text": "actually want to change the pivot period to 10 and as you can see this already",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.195
+    },
+    {
+      "start": 121.84,
+      "end": 127.64,
+      "text": "reduces the amount of signals by a lot. The next setting is the source for pivot",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.195
+    },
+    {
+      "start": 127.64,
+      "end": 131.56,
+      "text": "points. You can either choose high low or close. I recommend to keep this one",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.195
+    },
+    {
+      "start": 131.56,
+      "end": 135.52,
+      "text": "at close. As for the divergence type you can see that we have the regular",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.195
+    },
+    {
+      "start": 135.52,
+      "end": 139.48,
+      "text": "and we have the hidden divergence and you can also show both regular and",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.195
+    },
+    {
+      "start": 139.48,
+      "end": 144.3,
+      "text": "hidden and this indicator works well for both regular and hidden but for this",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.478
+    },
+    {
+      "start": 144.3,
+      "end": 148.98,
+      "text": "particular example let's just stick with the regular divergence. You want to keep",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.478
+    },
+    {
+      "start": 148.98,
+      "end": 153.26,
+      "text": "the next setting here at full and now when it comes to the minimum number of",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.478
+    },
+    {
+      "start": 153.26,
+      "end": 158.54,
+      "text": "divergence this one is very important. I actually want to change this number to",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.478
+    },
+    {
+      "start": 158.54,
+      "end": 162.58,
+      "text": "three right here because if we only have one on this setting this means",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.478
+    },
+    {
+      "start": 162.58,
+      "end": 167.74,
+      "text": "that we only need one divergence in order for the signal to appear. Now",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.478
+    },
+    {
+      "start": 167.74,
+      "end": 172.78,
+      "text": "Now when we choose three instead, we need to have three divergences happening at the",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.056
+    },
+    {
+      "start": 172.78,
+      "end": 176.98,
+      "text": "same time in order for the indicator to produce a signal.",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.056
+    },
+    {
+      "start": 176.98,
+      "end": 180.38,
+      "text": "And the next settings we want to change are the boxes right here.",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.056
+    },
+    {
+      "start": 180.38,
+      "end": 184.94,
+      "text": "And the boxes you want to check here is first of all show divergence number.",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.056
+    },
+    {
+      "start": 184.94,
+      "end": 188.18,
+      "text": "You also want to show divergence lines.",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.056
+    },
+    {
+      "start": 188.18,
+      "end": 192.14,
+      "text": "You can also if you want to show the pivot points of the indicator.",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.056
+    },
+    {
+      "start": 192.14,
+      "end": 197.9,
+      "text": "And after that we want to check the MACD, the MACD Histogram, the RSI and the Stochastic.",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.084
+    },
+    {
+      "start": 197.9,
+      "end": 201.38,
+      "text": "For the other boxes here I recommend to just keep them unchecked.",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.084
+    },
+    {
+      "start": 201.38,
+      "end": 205.58,
+      "text": "If you want to you can also show the moving averages by selecting the last option here",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.084
+    },
+    {
+      "start": 205.58,
+      "end": 207.54,
+      "text": "but I will keep this one unchecked.",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.084
+    },
+    {
+      "start": 207.54,
+      "end": 212.58,
+      "text": "You can of course also change the style tab here but now we are ready to press OK.",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.084
+    },
+    {
+      "start": 212.58,
+      "end": 217.78,
+      "text": "So now let's take a look at what this indicator actually does and how to use this indicator.",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.084
+    },
+    {
+      "start": 217.78,
+      "end": 221.18,
+      "text": "So first one you can see that we have a signal right here.",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.084
+    },
+    {
+      "start": 221.18,
+      "end": 226.06,
+      "text": "It says HIST, it says RSI and it says STOCASTIC.",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.071
+    },
+    {
+      "start": 226.06,
+      "end": 230.78,
+      "text": "And you can also see that we have a line here in between this pivot point right here and",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.071
+    },
+    {
+      "start": 230.78,
+      "end": 232.5,
+      "text": "this pivot point right here.",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.071
+    },
+    {
+      "start": 232.5,
+      "end": 238.66,
+      "text": "What this signal basically means is that we have a bearish divergence on the MACD histogram,",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.071
+    },
+    {
+      "start": 238.66,
+      "end": 242.34,
+      "text": "the RSI and the STOCASTIC at the same time.",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.071
+    },
+    {
+      "start": 242.34,
+      "end": 248.26,
+      "text": "So we have three bearish divergences happening at the same time on this point and this",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.071
+    },
+    {
+      "start": 248.26,
+      "end": 251.84,
+      "text": "This indicates a potential reversal to the downside.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.081
+    },
+    {
+      "start": 251.84,
+      "end": 255.8,
+      "text": "And when we have a yellow signal, like for example right here, you can see that it once",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.081
+    },
+    {
+      "start": 255.8,
+      "end": 257.96,
+      "text": "again says MACD.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.081
+    },
+    {
+      "start": 257.96,
+      "end": 260.72,
+      "text": "So now we have the MACD lines instead of the histograms.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.081
+    },
+    {
+      "start": 260.72,
+      "end": 263.02,
+      "text": "We also have RSI and stochastic.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.081
+    },
+    {
+      "start": 263.02,
+      "end": 268.0,
+      "text": "So in this case, we have also three divergences happening at the same time.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.081
+    },
+    {
+      "start": 268.0,
+      "end": 273.68,
+      "text": "But in this case, we have a bullish divergence indicating a reversal to the upside.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.081
+    },
+    {
+      "start": 273.68,
+      "end": 275.2,
+      "text": "And here, yet another example.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.081
+    },
+    {
+      "start": 275.2,
+      "end": 279.84,
+      "text": "We have a purple sign which indicates a bearish divergence and here you can see that we have",
+      "avg_logprob": -0.171,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 279.84,
+      "end": 286.36,
+      "text": "the MACD, the MACD Histogram, RSI and Stochastic so we have four divergences happening at",
+      "avg_logprob": -0.171,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 286.36,
+      "end": 289.92,
+      "text": "the same time indicating a reversal to the downside.",
+      "avg_logprob": -0.171,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 289.92,
+      "end": 293.84,
+      "text": "So now then, how do we use this indicator in our trading strategy?",
+      "avg_logprob": -0.171,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 293.84,
+      "end": 299.64,
+      "text": "Well as always when we use indicators we want to improve the win rate even more and",
+      "avg_logprob": -0.171,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 299.64,
+      "end": 305.16,
+      "text": "to improve the win rate we want to combine the indicator with other technical variables.",
+      "avg_logprob": -0.171,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 305.16,
+      "end": 310.0,
+      "text": "So for example, if you take a look at this signal right here, what we can notice is that",
+      "avg_logprob": -0.16,
+      "no_speech_prob": 0.065
+    },
+    {
+      "start": 310.0,
+      "end": 314.8,
+      "text": "before this signal happened, we actually had a key support area.",
+      "avg_logprob": -0.16,
+      "no_speech_prob": 0.065
+    },
+    {
+      "start": 314.8,
+      "end": 319.8,
+      "text": "You can see we saw support coming in one time, two time, and three time before this",
+      "avg_logprob": -0.16,
+      "no_speech_prob": 0.065
+    },
+    {
+      "start": 319.8,
+      "end": 320.8,
+      "text": "signal.",
+      "avg_logprob": -0.16,
+      "no_speech_prob": 0.065
+    },
+    {
+      "start": 320.8,
+      "end": 326.24,
+      "text": "And as you guys can see, on this candlestick, where the signal appeared, something very",
+      "avg_logprob": -0.16,
+      "no_speech_prob": 0.065
+    },
+    {
+      "start": 326.24,
+      "end": 327.64,
+      "text": "interesting happened.",
+      "avg_logprob": -0.16,
+      "no_speech_prob": 0.065
+    },
+    {
+      "start": 327.64,
+      "end": 333.16,
+      "text": "You can see that the price actually pushed below this support right here and quickly",
+      "avg_logprob": -0.16,
+      "no_speech_prob": 0.065
+    },
+    {
+      "start": 333.16,
+      "end": 334.66,
+      "text": "reversed.",
+      "avg_logprob": -0.16,
+      "no_speech_prob": 0.065
+    },
+    {
+      "start": 334.66,
+      "end": 340.18,
+      "text": "This right here is what we call a failure test pattern or another name for it is a wike",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.038
+    },
+    {
+      "start": 340.18,
+      "end": 341.34,
+      "text": "of spring.",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.038
+    },
+    {
+      "start": 341.34,
+      "end": 346.14,
+      "text": "What you can also notice about this candle is that it's pretty much a bullish hammer.",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.038
+    },
+    {
+      "start": 346.14,
+      "end": 351.82,
+      "text": "So we have a bullish hammer, we have a wike of spring and we also have a key support",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.038
+    },
+    {
+      "start": 351.82,
+      "end": 357.74,
+      "text": "level and at the same time we are seeing the indicator producing a bullish divergence.",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.038
+    },
+    {
+      "start": 357.74,
+      "end": 362.34,
+      "text": "So depending on how you look at this we have at least three or even four bullish",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.038
+    },
+    {
+      "start": 362.34,
+      "end": 367.7,
+      "text": "variables happening at the same time. So this right here is where we enter the trade. So we go up",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.258
+    },
+    {
+      "start": 367.7,
+      "end": 373.7,
+      "text": "here we enter our long position we enter at the candle close of the candle. Now to set the stop",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.258
+    },
+    {
+      "start": 373.7,
+      "end": 379.3,
+      "text": "loss I want to quickly hide the indicator so I can see more clearly. We set the stop loss just",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.258
+    },
+    {
+      "start": 379.3,
+      "end": 384.98,
+      "text": "below the lowest point of the swing low so we set the stop loss below this point right here",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.258
+    },
+    {
+      "start": 384.98,
+      "end": 390.82,
+      "text": "and we can keep it simple with a 2 to 1 or 3 to 1 risk to reward ratio. In this case",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.258
+    },
+    {
+      "start": 390.82,
+      "end": 396.22,
+      "text": "Let's actually use a 2 to 1 risk-to-ward ratio because you can see we had some resistance right here",
+      "avg_logprob": -0.208,
+      "no_speech_prob": 0.211
+    },
+    {
+      "start": 396.22,
+      "end": 399.78,
+      "text": "So setting your profit target used below the resistance makes sense",
+      "avg_logprob": -0.208,
+      "no_speech_prob": 0.211
+    },
+    {
+      "start": 399.78,
+      "end": 402.34,
+      "text": "And as you can see this trade played out nicely",
+      "avg_logprob": -0.208,
+      "no_speech_prob": 0.211
+    },
+    {
+      "start": 402.34,
+      "end": 405.5,
+      "text": "We did actually come down and test the support once again",
+      "avg_logprob": -0.208,
+      "no_speech_prob": 0.211
+    },
+    {
+      "start": 405.5,
+      "end": 411.54,
+      "text": "But eventually we locked in some very nice profits, but all right case so now when you know about this amazing",
+      "avg_logprob": -0.208,
+      "no_speech_prob": 0.211
+    },
+    {
+      "start": 411.94,
+      "end": 415.1,
+      "text": "Divergence indicator to improve your trading even further",
+      "avg_logprob": -0.208,
+      "no_speech_prob": 0.211
+    },
+    {
+      "start": 415.1,
+      "end": 419.5,
+      "text": "I recommend you guys to check out this video about an indicator that",
+      "avg_logprob": -0.208,
+      "no_speech_prob": 0.211
+    },
+    {
+      "start": 419.5,
+      "end": 423.2,
+      "text": "automatically finds trend channels in the market.",
+      "avg_logprob": -0.302,
+      "no_speech_prob": 0.093
+    },
+    {
+      "start": 423.2,
+      "end": 425.14,
+      "text": "I hope to see you guys over there.",
+      "avg_logprob": -0.302,
+      "no_speech_prob": 0.093
+    },
+    {
+      "start": 425.14,
+      "end": 426.14,
+      "text": "Take care.",
+      "avg_logprob": -0.302,
+      "no_speech_prob": 0.093
+    },
+    {
+      "start": 426.14,
+      "end": 426.16,
+      "text": "Ciao.",
+      "avg_logprob": -0.302,
+      "no_speech_prob": 0.093
+    }
+  ]
+}

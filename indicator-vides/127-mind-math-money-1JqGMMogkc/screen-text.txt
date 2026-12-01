@@ -1,0 +1,1060 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+5m th D
+Indicators ~ 98
+@
+Replay
+@ Bitcoin / U.S. Dollar 1D - BITSTAMP
+061436 1162596 ~1404 (-2.29%)
+USD
+| 5 {28333
+Divergence for Many Indicators v4
+71552
+68000
+64000
+60000
+Il
+56000
+52000
+4
+{|
+li
+ul
+48000
+|’ I
+44000
+42190
+40000
+36000
+il”
+32000
+24000
+Apr
+Sat 17
+May
+17
+Jun
+14
+Jul
+19
+Aug
+16
+Sep
+13
+®
+1D 5D 1M 3M 6M YTD 1Y 5Y All
+10:40:05 (UTC+2)
+Stock Screener
+Pine Editor
+Strategy Tester
+Trading Panel
+~
+
+[12.18s frame 01-0012.18s.jpg]
+a” @
+Indicators
+88
+Alert 44 Replay
+a
+CURRENT
+@ Bitcoin / U.S. 128425 C28321
+USD
+| 3
+Divergence for Many Indicators v4
+F
+©
+a
+72000
+68000
+64000
+©
+|
+60000
+MW
+56000
+Q
+52000
+@
+\f
+48000
+&
+i
+44000
+I
+I
+"
+i!
+Get
+|
+Apr
+19
+May
+17
+Jun
+14
+Jul
+19
+Aug
+16
+Sep
+1D 5D 1M 3M 6M YTD 1Y 5Y All
+Stock Screener
+Pine Editor
+Strategy Tester
+Trading Panel
+PS
+=
+
+[24.35s frame 02-0024.35s.jpg]
+028327 H28425 C28322 (-0.02%)
+USD
+indicators v4 10 Close Regular Full 3 10 100 close Solid Dashed 21 0 0
+72000
+—
+68000
+64000
+60000
+56000
+52000
+1
+48000
+i
+|
+|
+ill
+I'
+ual |
+|
+i!
+19
+May
+17
+Jun
+14
+Jul
+19
+Aug
+16
+Sep
+YTD 1Y SY
+Pine Editor Tester
+Trading Panel
+
+[36.53s frame 03-0036.53s.jpg]
+a” 5m thd ~ ~ |
+@ Bitcoin / U.S. Dollar-1D-BITSTAMP 040544 H41342 L39526 C40171 -361 (-0.89%)
+=!
+li
+| ,
+II
+|
+|
+W
+|
+||
+%
+|
+|
+il
+|
+|
+|
+|
+i
+i
+4
+|
+
+[48.71s frame 04-0048.71s.jpg]
+|
+i
+
+[60.88s frame 05-0060.88s.jpg]
+Indicators, Metrics & Strategies
+(
+divergence for many indicators|
+My scripts
+~
+18067
+Technicals
+v4ST
+533
+Tl
+i]
+Financials
+a?
+SSN
+3859
+'
+Community Scripts
+Divergences for many indicators
+i
+>
+
+[73.06s frame 06-0073.06s.jpg]
+5m th D
+to
+Indicators
+88
+@ Alert 44 Replay
+@ Bitcoin / U.S.
+(046070 1147420 1.45550 C46393 +301 (+0.65%)
+USD
+70353 | 4 { 28357
+72000
+Dive
+ence for Many Indicators v4
+9000
+a
+68000
+64000
+60000
+56000
+|
+52000
+48000
+4
+$
+1
+i
+44000
+42190
+40000
+7
+Apr
+19
+May
+17
+Jun
+14
+Jul
+19
+Aug
+16
+Se Thu
+1D 5D 1M 3M 6M YTD 1Y 5Y
+AL
+Stock Screener
+Pine Editor
+Strategy Tester
+Trading Panel
+
+[85.24s frame 07-0085.24s.jpg]
+(028327 H28425 C28357 +29 (+0.10%)
+Divergence for Many Indicators v4 <
+USD
+|
+Inputs Style
+72000
+any indicators v4 Regular 100 close 1
+Pivot Period
+68000
+Source for Pivot Points
+64000
+Divergence Type
+60000
+‘Show Indicator Names
+Full
+56000
+‘Minimum Number of Divergence
+|" i
+Maximum Pivot Points to Check
+10
+52000
+Maximum Bars to Check
+100
+|"
+mi
+48000
+© Show Divergence Number
+Show Only Last Divergence
+44000
+I
+42190
+Don't Wait for Confirmation
+40000
+Show Divergence Lines
+|,
+Show Pivot Points
+|
+i!
+Histogram
+Bes
+@ Stochastic
+Momentum
+@
+19
+May
+17
+Jun
+Chaikin Money Flow
+Aug
+16
+Sep
+6M YTD 1Y All
+Defaults
+|
+Pine Editor
+Strategy Tester
+‘Trading Panel
+
+[97.41s frame 08-0097.41s.jpg]
+B327 H28425 128138 C28357 +29 (+0.10%)
+Divergence for Many Indicators v4 <
+Inputs
+Style
+Visibility
+100 close Solid Dashed21 © @ {} X
+Pivot Period
+Source for Pivot Points
+Close
+Divergence Type
+Regular
+Show Indicator Names
+Full
+Minimum Number of Divergence
+1
+RSI
+Maximum Pivot Points to Check
+10
+|
+RSI
+Maximum Bars to Check
+100
+v
+Show Divergence Number
+Show Only Last Divergence
+Don't Wait for Confirmation
+Show Divergence Lines
+Show Pivot Points
+MACD
+i!
+MACD Histogram
+
+[109.59s frame 09-0109.59s.jpg]
+fa
+oo
+AA
+@® asrcuso
+5m th 0
+@ Bitcoin / U.S. 1D-
+Divergence for Many Indicators v4 <
+USD
+28352 | 5 [28357
+“|B
+Inputs
+Style
+Visibility
+72000
+Divergence for Many Indicators v4 2
+—
+©
+a
+Pivot Period
+68000
+Source for Pivot Points
+Close
+64000
+Divergence Type
+Regular
+60000
+Show Indicator Names
+Full
+1
+56000
+Minimum Number of Divergence
+Maximum Pivot Points to Check
+10
+52000
+Maximum Bars to Check
+100
+i
+48000
+4
+al
+Show Divergence Number
+‘Show Only Last Divergence
+44000
+Don't Wait for Confirmation
+Ni
+40000
+Show Divergence Lines
+—
+Show Pivot Points
+I,
++t
+Histogram
+sty
+Bei
+Stochastic
+Momentum
+@
+7
+Apr
+1
+Chaikin Money Flow
+Jun
+14
+Jul
+19
+Aug
+16
+Sep
+1D 5D 1M 3M 6M YTD
+Defaults ~
+@®
+Stock Screener
+Pine Editor
+
+[121.77s frame 10-0121.77s.jpg]
+5m th 0
+ha
+—
+oo
+AA
+6
+}
+@ Bitcoin / U.S. 1D-
+Divergence for Many Indicators v4 <
+USD
+76350) 3
+Inputs
+Style
+Visibility
+72000
+Divergence for Many Indicators v4 1
+©
+3
+Pivot Period
+68000
+Source for Pivot Points
+Close
+64000
+Divergence Type
+Regular
+60000
+Show Indicator Names
+Full
+|
+56000
+Minimum Number of Divergence
+Maximum Pivot Points to Check
+10
+52000
+(@
+Maximum Bars to Check
+100
+|
+48000
+4
+show Divergence Number
+|
+‘Show Only Last Divergence
+44000
+Don't Wait for Confirmation
+|
+ih 42190
+40000
+Show Divergence Lines
+Show Pivot Points
+|
+Histogram
+Beri
+'
+Stochastic
+Momentum
+7
+Chaikin Money Flow
+Apr
+1
+=
+Jun
+14
+Jul
+19
+Aug
+16
+Sep
+1D 5D 1M 3M 6M YTD
+Defaults ~
+Cancel
+Stock Screener ~
+Pine Editor
+
+[133.94s frame 11-0133.94s.jpg]
+/ U.S. 1D-
+Divergence for Many Indicators v4
+Inputs
+Style
+Visibility
+or Many Indicators v4
+x
+Hist
+RSI
+Pivot Period
+10
+Stoch
+3
+Source for Pivot Points
+close
+Divergence Type
+Regular
+Show Indicator Names
+Full
+t
+Minimum Number of Divergence
+Maximum Pivot Points to Check
+10
+Maximum Bars to Check
+100
+Show Divergence Number
+Show Only Last Divergence
+Don't Wait for Confirmation
+Show Divergence Lines
+Show Pivot Points
+tte
+
+[146.12s frame 12-0146.12s.jpg]
+Divergence for Many Indicators v4 X<
+/ U.S. 1D-
+28355 |
+Inputs
+Style
+Visibility
+or Many Indicators v4
+Pivot Period
+10
+Source for Pivot Points
+Close
+v
+Divergence Type
+Show Indicator Names
+Hidden
+Minimum Number of Divergence
+Regular/Hidden
+Maximum Pivot Points to Check
+10
+Maximum Bars to Check
+100
+Show Divergence Number
+Show Only Last Divergence
+Don't Wait for Confirmation
+Show Divergence Lines
+Show Pivot Points
+,
+macd
+
+[158.30s frame 13-0158.30s.jpg]
+/ U.S. 1D-
+Divergence for Many Indicators v4
+Inputs
+Style
+Visibility
+or Many Indicators v4
+x
+Hist
+RSI
+Pivot Period
+10
+Stoch
+Source for Pivot Points
+Close
+Divergence Type
+Regular
+Show Indicator Names
+Full
+Minimum Number of Divergence
+3
+Maximum Pivot Points to Check
+10
+Maximum Bars to Check
+100
+Show Divergence Number
+Show Only Last Divergence
+Don't Wait for Confirmation
+) Show Divergence Lines
+I
+Show Pivot Points
+I!
+MACD
+
+[170.47s frame 14-0170.47s.jpg]
+oo
+AA
+2
+®
+5m th
+CURRENT
+@ Bitcoin / U.S. Dollar 1D
+Divergence for Many Indicators v4 <
+USD
+20352 | 3 [28355
+Inputs
+Style
+Visibility
+72000
+Divergence for Many Indicators v4 |
+—
+X
+a
+Pivot Period
+10
+68000
+Source for Pivot Points
+Close
+64000
+Divergence Type
+Regular
+60000
+Show Indicator Names
+Full
+56000
+Minimum Number of Divergence
+Maximum Pivot Points to
+10
+52000
+1
+Maximum Bars to Check
+100
+48000
+4
+$
+© show Divergence Number
+1
+he
+‘Show Only Last Divergence
+pl
+44000
+Don't Wait for Confirmation
+42190
+|
+40000
+@
+Show Divergence Lines
+‘Show Pivot Points
+I,
+|
+4
+Histogram
+|
+Bers
+Stochastic
+@ca
+Momentum
+@
+NY
+Apr
+1
+Chaikin Money Flow
+Jun
+14
+Jul
+19
+Aug
+16
+Sep
+=
+1D 5D 1M 3M 6M YTD
+Defaults ~
+Cancel
+w
+Stock Screener ~
+Pine Editor
+
+[182.65s frame 15-0182.65s.jpg]
+Maximum Bars to Check
+¥) Show Divergence Number
+Show Only Last Divergence
+Don't Wait for Confirmation
+Show Divergence Lines
+|
+Show Pivot Points
+MACD
+MACD Histogram
+RSI
+|
+Stochastic
+Ih,
+Momentum
+OBV
+VWmacd
+Chaikin Money Flow
+Money Flow Index
+Check External Indicator
+External Indicator
+close
+v
+Positive Regular Divergence
+
+[194.83s frame 16-0194.83s.jpg]
+Divergence Lines
+Show Pivot Points
+MACD
+MACD Histogram
+RSI
+Stochastic
+ccl
+||
+Momentum
+OBV
+li
+VWmacd
+|
+TY
+Chaikin Money Flow
+Money Flow Index
+I
+I,
+Check External Indicator
+|
+|
+| |
+[
+il
+External Indicator
+close
+| |
+al
+Positive Regular Divergence
+Negative Regular Divergence
+Positive Hidden Divergence
+Negative Hidden Divergence
+
+[207.00s frame 17-0207.00s.jpg]
+|
+il ]
+i
+|
+il!
+ir
+|
+|
+|
+
+[219.18s frame 18-0219.18s.jpg]
+gence for Many Indicators
+|
+| |
+i
+
+[231.36s frame 19-0231.36s.jpg]
+gence for Many Indicators
+i
+hy
+\ i | |
+|
+|
+al
+i My
+
+[243.53s frame 20-0243.53s.jpg]
+gence for Many Indicators
+| if
+|
+|
+| |
+i
+
+[255.71s frame 21-0255.71s.jpg]
+|
+|
+|
+i"
+|
+
+[267.89s frame 22-0267.89s.jpg]
+|
+|
+|
+J
+il
+| |
+
+[280.06s frame 23-0280.06s.jpg]
+D
+th ~
+Indicators 99
+Alert <q Replay
+in / U.S.
+049100 H49325 148245 C48935 -165 (-0.34%)
++
+e for Many Indicators v4 10 Close Regular Full 3 10 99 close Solid Dashed21 0000
+il
+T I
+rl
+I
+wh.
+|
+ale
+al
+
+[292.24s frame 24-0292.24s.jpg]
+\
+.
+LA
+
+[304.42s frame 25-0304.42s.jpg]
+5m th
+to
+indicators
+88
+@ Alert 44 Replay
+@ Bitcoin /\U.S. Dollar- BITSTAMP © 032548 1135000 31671 +1107
+USD
+Divergence
+55000
+52500
+|
+|
+50000
+|
+47028
+45000
+42500
+(@
+40000
+Vy
+4
+Got it!
+37500
+et
+35000
+|
+7
+May
+10
+24
+Jun
+14
+Wed 23 Jun
+Jul
+12
+20
+Aug
+1D 5D 1M 3M 6M YTD 1Y 5Y All
+Stock Screener ~
+Pine Editor
+Strategy Tester
+Trading Panel
+
+[316.59s frame 26-0316.59s.jpg]
+10 Cl
+ular Full 3 10 99 close Solid 210900
+|
+on
+|
+"I
+|
+|,
+rt
+TR,
+
+[328.77s frame 27-0328.77s.jpg]
+any Indicators v4
+99 close Solid Dashed
+|
+|
+|
+1
+|
+
+[340.95s frame 28-0340.95s.jpg]
+WYCKOFF SPRING
+
+[353.12s frame 29-0353.12s.jpg]
+a @
+indicators
+88
+@ Alert 44 Replay
+&
+| U.S. Dollar BITSTAMP © 039243 L35577 C36887
+USD
+78328 | 7
+52000
+1
+Divergence for Many Indicators v
+a
+50000
+4
+te]
+47861 |
+46000
+44000
+42000
+| |
+40000
+|
+4
+38000
+$
+|
+36000
+34000
+I
+|
+7
+May
+10
+17
+24
+Fri 04 Jun
+14
+21
+Jul
+12
+19
+Aus
+1D 5D 1M 3M 6M YTD 1Y 5Y All
+w
+Stock Screener
+Pine Editor
+Strategy Tester
+Trading Panel
+
+[365.30s frame 30-0365.30s.jpg]
+@ fe
+Indicators
+88
+@ Alert
+Replay
+U.S. © 035849 136440 L34718 C35507 (-0.93%)
+USD
+8 H
+52000
+(28339
+Divergence for Many Indicators v
+000
+a
+| J
+50000
+te]
+47861 |
+46000
+44000
+4
+42000
+40000
+ry
+38000
+4
+$
+|
+36000
+~
+|
+34000
+|
+7
+May
+10
+17
+24
+Jun
+14
+Sat 19 Jun '21
+Jul
+12
+19
+Aus
+1D 5D 1M 3M 6M YTD 1Y 5Y All
+3
+Stock Screener
+Pine Editor
+Strategy Tester
+Trading Panel
+
+[377.48s frame 31-0377.48s.jpg]
+Regular Full 3 10 99 close Solid Dashed 21
+|
+| [
+|
+|
+TLE
+|
+al
+|
+|
+|
+|
+stop
+
+[389.65s frame 32-0389.65s.jpg]
+ndicators
+Regular Full 3 10 99 close Solid Dashed21
+=
+|
+|
+|
+ull
+al
+|
+"I
+"I
+|
+a=
+I
+T!
+al
+il
+
+[401.83s frame 33-0401.83s.jpg]
+5m th
+indicators
+88
+@ Alert 44 Replay
+5
+U.S. Dollar BITSTAMP 030822 1131069
+USD
+| +
+8 H
+52000
+®
+©
+50000
+47861 |
+46000
+44000
+|
+42000
+40000
+|
+38000
+4
+36000
+i"
+34000
+|
+|
+|
+7
+May
+10
+17
+24
+Jun
+14
+21
+Jul
+12
+Tue 20 Jul
+Aus
+1D 5D 1M 3M 6M YTD 1Y 5Y All
+Stock Screener
+Pine Editor
+Strategy Tester
+Trading Panel
+
+[414.01s frame 34-0414.01s.jpg]
+The Indicator That Spots Trends INSTANTLY
+CHEAT CODE
+7:43
+de
+WS
+/
+
+[426.18s frame 35-0426.18s.jpg]
+CHEAT) CODE
+Indicator That Spots Trends INSTANTLY
+7:43
+/

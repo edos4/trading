@@ -24,7 +24,7 @@ REQUIREMENTS: tuple[Interval, ...] = ("15m", "1d")
 SOURCE = {
     "id": SOURCE_ID, "version": "110-pine-v4-video-replay-6", "code_sha256": file_digest(__file__),
     "video_sha256": "9f6faeeb9a8816c0c6cf3b02588ce2877a10c976d917f5dc2b4a5d84d567fb9c",
-    "writeup_sha256": "f7c9e62cb35acb1be58302be0b54bef6f45d8e369feeecf7319a41718ff78f29",
+    "writeup_sha256": "c70287ac838deacb8c1e7a04c2bb06a73eee57f479ea5faf46337586d9c1dabd",
     "pine_sha256": file_digest(str(Path(__file__).with_name("exp_110_daily_range_reversal.pine"))),
     "indicator": "Daily Range Reversal Strategy v4 (Pine v6)",
 }
@@ -41,10 +41,10 @@ EVIDENCE = (
     evidence_row("110.wick.sign", "Verified", "Supplied Pine v4: lowerWick = low - min(open, close)",
                  "The signed lower wick is nonpositive on valid candles. Only three-bar reversals can signal long.",
                  "_patterns", "test_110_pine_patterns"),
-    evidence_row("110.entries", "Verified", "Video 20–54s and 117–145s; writeup steps 2–5",
+    evidence_row("110.entries", "Verified", "Video 20–54s and 117–145s; writeup steps 1–3",
                  "Open within the prior range, visit its midpoint, then look for an elevated-volume reversal at the appropriate edge.",
                  "run", "test_110_video_trade_filters"),
-    evidence_row("110.video.pattern", "Verified", "Video 100.43s and 111.00s: Daily Range Reversals code",
+    evidence_row("110.video.pattern", "Verified", "Video 100.43s editor and 121.57s settings",
                  "Body engulfing or a wick pattern, outer quarter tested by low/high, strict 2× SMA20 volume, "
                  "and a three-bar cooldown after any indicator signal. The on-screen wick formula is signed with a 0.3 ratio.",
                  "_video_patterns", "test_110_video_trade_targets"),
@@ -52,17 +52,17 @@ EVIDENCE = (
                  "Trades measure the lower wick as a positive length so a long lower wick can qualify as the taught hammer. "
                  "Both pin-bar directions use the on-screen 2× body and 0.3 opposing-wick ratios.",
                  "_video_patterns", "test_110_lesson_wick_patterns"),
-    evidence_row("110.entry.side", "Execution convention", "Video 20–37s and 132–145s; writeup steps 2–5",
+    evidence_row("110.entry.side", "Execution convention", "Video 20–37s and 132–145s; writeup steps 1–3",
                  "The candle must reach the outer quarter. Both the signal close and next-open fill must stay below the midpoint "
                  "for a long or above it for a short.",
                  "run", "test_110_next_open_at_midpoint_rejects_both_entries"),
-    evidence_row("110.stop", "Execution convention", "Video 148s short bracket and writeup missing rules",
+    evidence_row("110.stop", "Execution convention", "Video 148s short bracket and writeup step 4",
                  "The example stop sits near the rejection high inside the box. Use the signal wick plus a 0.1% buffer.",
                  "run", "test_110_video_trade_targets"),
-    evidence_row("110.exits", "Alternative", "Video 145–153s and writeup step 5",
+    evidence_row("110.exits", "Alternative", "Video 145–153s and writeup step 4",
                  "The midpoint and twice the initial risk are alternative profit targets.",
                  "run", "test_110_video_trade_targets"),
-    evidence_row("110.exit.timing", "Execution convention", "Video 145–153s and writeup step 5",
+    evidence_row("110.exit.timing", "Execution convention", "Video 145–153s and writeup step 4",
                  "The lesson gives a stop and target without a time exit. Once filled, the bracket stays active across sessions.",
                  "run", "test_110_bracket_stays_active_across_sessions"),
 )

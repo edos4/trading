@@ -1,0 +1,136 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+4
+il
+Prop firms are trying to
+keep this quant software
+secret
+==
+fn
+|
+vill |
+|
+|
+
+[3.45s frame 01-0003.45s.jpg]
+Gua
+Prop firms are trying to
+keep this quant software
+Secrel
+Lit
+i
+WA
+i "
+|
+
+[6.89s frame 02-0006.89s.jpg]
+a
+(
+30
+J
+|
+
+[10.34s frame 03-0010.34s.jpg]
+ae
+\
+NY
+11/7/2026 5:49:03 PM
+Sinusoidal Wave
+Option Dats Shown 261109
+Traded Volume
+PUT CONTRACTS
+Laat Update Nov 06-2026 17:00:38 ES
+dealer invento
+iv
+ask
+BE
+range
+0.23000
+1549
+671.00
+0.23000
+1463
+0.73
+670.00
+13.83
+093
+669.00
+7 L
+10.0%
+“10.
+10.
+35
+3%
+11.0%
+‘1123
+13.09
+148%
+10.7%
+=
+|
+200
+0.31000
+175
+0.32000
+1.60
+-19.70
+0.32000
+148
+0.32000
+136
+2146
+0.33000
+126
+0.33000
+1.16
+-23.26
+0.33000
+1.06
+0.33000
+0.96
+0.33000
+0.89
+0.33000
+080
+-26.90
+0.34000
+-27.87
+VOLUME
+0.28442
+543
+11.53
+17.634
+100,109
+al
+22,817
+300.875
+341.379
+
+[13.78s frame 04-0013.78s.jpg]
+—
+GIVES.
+i
+Ay
+i"
+—
+
+[17.23s frame 05-0017.23s.jpg]
+}
+W/ALLS
+|
+i i
+ae
+Vv
+MAX RAN
+
+[20.67s frame 06-0020.67s.jpg]
+REVERSAL
+
+[24.12s frame 07-0024.12s.jpg]
+|
+KEONE
+A =
+i!
+|
+KEONE

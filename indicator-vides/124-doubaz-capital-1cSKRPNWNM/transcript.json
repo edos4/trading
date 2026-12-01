@@ -1,0 +1,143 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:15:58.135452+00:00",
+  "language": "en",
+  "language_probability": 0.9992062449455261,
+  "duration": 110.9203125,
+  "segments": [
+    {
+      "start": 0.08,
+      "end": 4.76,
+      "text": "Stopped out by one tick. Then the market went exactly where you said it would",
+      "avg_logprob": -0.305,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 8.21,
+      "end": 11.81,
+      "text": "October 6th NQ one-minute chart",
+      "avg_logprob": -0.305,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 12.37,
+      "end": 20.89,
+      "text": "Price made a high at 1115 then rolled over a short at 31,598",
+      "avg_logprob": -0.305,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 22.41,
+      "end": 25.77,
+      "text": "Most beginners use a fixed stop say eight points",
+      "avg_logprob": -0.305,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 26.05,
+      "end": 32.65,
+      "text": "But that day the average one-minute candle was ten and a half points an eight-point stop",
+      "avg_logprob": -0.305,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 32.77,
+      "end": 40.05,
+      "text": "stop was smaller than one normal candle. That's not a stop. That's noise.",
+      "avg_logprob": -0.185,
+      "no_speech_prob": 0.034
+    },
+    {
+      "start": 40.05,
+      "end": 48.05,
+      "text": "Now the same trade twice. The fixed stop got hit at 11.28 by exactly one tick. The structure",
+      "avg_logprob": -0.185,
+      "no_speech_prob": 0.034
+    },
+    {
+      "start": 48.05,
+      "end": 54.81,
+      "text": "stop sat just above the high, where the idea is actually wrong. Price never came",
+      "avg_logprob": -0.185,
+      "no_speech_prob": 0.034
+    },
+    {
+      "start": 54.81,
+      "end": 61.01,
+      "text": "within 12 points of it, and 41 minutes later the trade reached twice its risk.",
+      "avg_logprob": -0.185,
+      "no_speech_prob": 0.034
+    },
+    {
+      "start": 61.01,
+      "end": 65.71,
+      "text": "But a wider stop means more risk, right?",
+      "avg_logprob": -0.174,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 65.71,
+      "end": 67.69,
+      "text": "Not if you size it properly.",
+      "avg_logprob": -0.174,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 67.69,
+      "end": 73.25,
+      "text": "With a $500 budget, the 8-point stop allows 31 micros.",
+      "avg_logprob": -0.174,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 73.25,
+      "end": 80.41,
+      "text": "The structure stop allows 12, almost the same dollars at risk, and only one of them survived",
+      "avg_logprob": -0.174,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 80.41,
+      "end": 82.93,
+      "text": "the noise.",
+      "avg_logprob": -0.174,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 82.93,
+      "end": 88.65,
+      "text": "Avoid placing stops exactly on the obvious high, on round numbers or at a random number",
+      "avg_logprob": -0.174,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 88.65,
+      "end": 90.09,
+      "text": "of points.",
+      "avg_logprob": -0.174,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 90.09,
+      "end": 99.29,
+      "text": "the structure a small buffer. So put the stop where the idea is wrong, add a buffer, respect",
+      "avg_logprob": -0.211,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 99.29,
+      "end": 107.56,
+      "text": "the noise, size from the stop and never move it further away. Follow Dubas Capital for the",
+      "avg_logprob": -0.211,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 107.56,
+      "end": 108.28,
+      "text": "next lesson.",
+      "avg_logprob": -0.211,
+      "no_speech_prob": 0.004
+    }
+  ]
+}

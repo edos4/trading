@@ -1,0 +1,761 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "\\",
+          "confidence": 0.8183
+        },
+        {
+          "text": "4:02 Wed, Sep 30",
+          "confidence": 0.9656
+        },
+        {
+          "text": "USDCAD 1.41798 ¥ -0.07% Unnamed",
+          "confidence": 0.8716
+        },
+        {
+          "text": "x",
+          "confidence": 0.7617
+        },
+        {
+          "text": "in.trading",
+          "confidence": 0.7159
+        },
+        {
+          "text": "com",
+          "confidence": 0.9391
+        },
+        {
+          "text": "USDCAD",
+          "confidence": 0.9111
+        },
+        {
+          "text": "3m 5m",
+          "confidence": 0.9248
+        },
+        {
+          "text": "15m",
+          "confidence": 0.9532
+        },
+        {
+          "text": "30m 45m",
+          "confidence": 0.9286
+        },
+        {
+          "text": "Th",
+          "confidence": 0.7005
+        },
+        {
+          "text": "2h",
+          "confidence": 0.9692
+        },
+        {
+          "text": "2) U.S. Dollar /",
+          "confidence": 0.7789
+        },
+        {
+          "text": "Ca",
+          "confidence": 0.9611
+        },
+        {
+          "text": "Ca",
+          "confidence": 0.7718
+        },
+        {
+          "text": "1a",
+          "confidence": 0.6832
+        },
+        {
+          "text": "an Dolla",
+          "confidence": 0.965
+        },
+        {
+          "text": "Dolia",
+          "confidence": 0.9144
+        },
+        {
+          "text": "r-4h",
+          "confidence": 0.8429
+        },
+        {
+          "text": "OANDA",
+          "confidence": 0.9081
+        },
+        {
+          "text": "O",
+          "confidence": 0.5517
+        },
+        {
+          "text": "H",
+          "confidence": 0.9271
+        },
+        {
+          "text": "1.41788",
+          "confidence": 0.8097
+        },
+        {
+          "text": "1.4180",
+          "confidence": 0.9645
+        },
+        {
+          "text": "i",
+          "confidence": 0.6404
+        },
+        {
+          "text": "ji",
+          "confidence": 0.5596
+        },
+        {
+          "text": "Tf",
+          "confidence": 0.6825
+        },
+        {
+          "text": "it! Z",
+          "confidence": 0.7339
+        }
+      ]
+    },
+    {
+      "seconds": 1.7,
+      "frame": "01-0001.70s.jpg",
+      "lines": [
+        {
+          "text": "ae",
+          "confidence": 0.7573
+        },
+        {
+          "text": "USDCAD",
+          "confidence": 0.9238
+        },
+        {
+          "text": "1m 3m 5m 15m 30m 45m th 2",
+          "confidence": 0.8618
+        },
+        {
+          "text": "=",
+          "confidence": 0.9588
+        },
+        {
+          "text": "|",
+          "confidence": 0.6543
+        },
+        {
+          "text": "Dollar / Canadian Dollar",
+          "confidence": 0.924
+        },
+        {
+          "text": "| 1.41788",
+          "confidence": 0.9459
+        },
+        {
+          "text": "© 01.41790 H",
+          "confidence": 0.7378
+        },
+        {
+          "text": "SELL",
+          "confidence": 0.9651
+        },
+        {
+          "text": "| | |",
+          "confidence": 0.8146
+        },
+        {
+          "text": "DTC - 1.3.6",
+          "confidence": 0.9031
+        },
+        {
+          "text": "A",
+          "confidence": 0.7678
+        },
+        {
+          "text": "i",
+          "confidence": 0.5929
+        },
+        {
+          "text": "iI",
+          "confidence": 0.6279
+        },
+        {
+          "text": "hy",
+          "confidence": 0.5577
+        },
+        {
+          "text": "ay",
+          "confidence": 0.7345
+        },
+        {
+          "text": "Jy",
+          "confidence": 0.5829
+        },
+        {
+          "text": "ail",
+          "confidence": 0.656
+        },
+        {
+          "text": "ij",
+          "confidence": 0.558
+        },
+        {
+          "text": "4",
+          "confidence": 0.5946
+        },
+        {
+          "text": "17",
+          "confidence": 0.7079
+        },
+        {
+          "text": "LY",
+          "confidence": 0.6179
+        },
+        {
+          "text": "1D 5D 1M 3h 6M",
+          "confidence": 0.8561
+        }
+      ]
+    },
+    {
+      "seconds": 3.4,
+      "frame": "02-0003.40s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.7826
+        },
+        {
+          "text": "USDCAD",
+          "confidence": 0.7522
+        },
+        {
+          "text": "®",
+          "confidence": 0.8449
+        },
+        {
+          "text": "Im 3m 5m 30m 1h Zh 4h",
+          "confidence": 0.7317
+        },
+        {
+          "text": "DW",
+          "confidence": 0.8159
+        },
+        {
+          "text": "Dollar / Canadian Dollar 4h",
+          "confidence": 0.8728
+        },
+        {
+          "text": "OANDA © 01.41790",
+          "confidence": 0.8244
+        },
+        {
+          "text": "1.41778",
+          "confidence": 0.9576
+        },
+        {
+          "text": "1.41798",
+          "confidence": 0.952
+        },
+        {
+          "text": "BUY",
+          "confidence": 0.9485
+        },
+        {
+          "text": "DTC - 1.3.6",
+          "confidence": 0.934
+        },
+        {
+          "text": "US",
+          "confidence": 0.8341
+        },
+        {
+          "text": "iy",
+          "confidence": 0.6577
+        },
+        {
+          "text": "{I",
+          "confidence": 0.5913
+        },
+        {
+          "text": "Hh",
+          "confidence": 0.7526
+        },
+        {
+          "text": "WY",
+          "confidence": 0.6188
+        },
+        {
+          "text": "I",
+          "confidence": 0.7367
+        },
+        {
+          "text": "1",
+          "confidence": 0.6913
+        },
+        {
+          "text": "‘Yl",
+          "confidence": 0.5568
+        },
+        {
+          "text": "avd",
+          "confidence": 0.687
+        },
+        {
+          "text": "Indicator setup in Bio",
+          "confidence": 0.9661
+        }
+      ]
+    },
+    {
+      "seconds": 5.11,
+      "frame": "03-0005.11s.jpg",
+      "lines": [
+        {
+          "text": "3m 5m 15m 30m 45m th 2h",
+          "confidence": 0.8177
+        },
+        {
+          "text": "3h",
+          "confidence": 0.9588
+        },
+        {
+          "text": "4h DW",
+          "confidence": 0.7397
+        },
+        {
+          "text": "4a) Indicators",
+          "confidence": 0.69
+        },
+        {
+          "text": "h",
+          "confidence": 0.6111
+        },
+        {
+          "text": "4h-OANDA @ 0",
+          "confidence": 0.6982
+        },
+        {
+          "text": "H",
+          "confidence": 0.9132
+        },
+        {
+          "text": "Cc",
+          "confidence": 0.6811
+        },
+        {
+          "text": "USDCAD 4H TF",
+          "confidence": 0.9382
+        },
+        {
+          "text": "Y",
+          "confidence": 0.7621
+        },
+        {
+          "text": "I",
+          "confidence": 0.6277
+        },
+        {
+          "text": "/",
+          "confidence": 0.9108
+        },
+        {
+          "text": "vA",
+          "confidence": 0.635
+        },
+        {
+          "text": "U",
+          "confidence": 0.7528
+        },
+        {
+          "text": "ZZ",
+          "confidence": 0.5741
+        }
+      ]
+    },
+    {
+      "seconds": 6.81,
+      "frame": "04-0006.81s.jpg",
+      "lines": [
+        {
+          "text": "4",
+          "confidence": 0.9572
+        },
+        {
+          "text": "@&",
+          "confidence": 0.6263
+        },
+        {
+          "text": "qq Replay",
+          "confidence": 0.6756
+        },
+        {
+          "text": "Indicators",
+          "confidence": 0.7177
+        },
+        {
+          "text": "0.00002",
+          "confidence": 0.8493
+        },
+        {
+          "text": "0.00",
+          "confidence": 0.8024
+        },
+        {
+          "text": "|",
+          "confidence": 0.8954
+        },
+        {
+          "text": "|",
+          "confidence": 0.617
+        },
+        {
+          "text": "USDCAD 4H TF",
+          "confidence": 0.9434
+        },
+        {
+          "text": "|",
+          "confidence": 0.6664
+        },
+        {
+          "text": "\\ |",
+          "confidence": 0.8477
+        },
+        {
+          "text": "sep",
+          "confidence": 0.7107
+        }
+      ]
+    },
+    {
+      "seconds": 8.51,
+      "frame": "05-0008.51s.jpg",
+      "lines": [
+        {
+          "text": "o Unnamed",
+          "confidence": 0.869
+        },
+        {
+          "text": "BO",
+          "confidence": 0.6029
+        },
+        {
+          "text": "@ <4 Replay",
+          "confidence": 0.8136
+        },
+        {
+          "text": "a",
+          "confidence": 0.755
+        },
+        {
+          "text": "Trend",
+          "confidence": 0.9025
+        },
+        {
+          "text": "¢",
+          "confidence": 0.659
+        },
+        {
+          "text": "|",
+          "confidence": 0.656
+        },
+        {
+          "text": "4H TF",
+          "confidence": 0.9416
+        },
+        {
+          "text": "ss",
+          "confidence": 0.579
+        },
+        {
+          "text": "Indicator setup in Bio",
+          "confidence": 0.833
+        },
+        {
+          "text": "Fo",
+          "confidence": 0.5971
+        },
+        {
+          "text": "F8",
+          "confidence": 0.5891
+        }
+      ]
+    },
+    {
+      "seconds": 10.21,
+      "frame": "06-0010.21s.jpg",
+      "lines": [
+        {
+          "text": "ce USDCAD",
+          "confidence": 0.8088
+        },
+        {
+          "text": "im 3m 5m 15m 30m 45m 1h 2h 3",
+          "confidence": 0.8684
+        },
+        {
+          "text": "4h D",
+          "confidence": 0.8412
+        },
+        {
+          "text": "|",
+          "confidence": 0.5525
+        },
+        {
+          "text": "='U.S. Dollar / Canadian Dol",
+          "confidence": 0.8756
+        },
+        {
+          "text": "lar-4h-OANDA e@ 03 41790 H1.4",
+          "confidence": 0.7829
+        },
+        {
+          "text": "“1.41780",
+          "confidence": 0.5606
+        },
+        {
+          "text": "DTC - 1.3.6",
+          "confidence": 0.8808
+        },
+        {
+          "text": "a",
+          "confidence": 0.7094
+        },
+        {
+          "text": "fy",
+          "confidence": 0.7211
+        },
+        {
+          "text": "7",
+          "confidence": 0.7628
+        },
+        {
+          "text": "Jun",
+          "confidence": 0.9456
+        },
+        {
+          "text": "Ww",
+          "confidence": 0.6609
+        },
+        {
+          "text": "Jul",
+          "confidence": 0.8734
+        },
+        {
+          "text": "1D 5D 1M 3M 6M YTD",
+          "confidence": 0.9467
+        },
+        {
+          "text": "SY All",
+          "confidence": 0.8408
+        }
+      ]
+    },
+    {
+      "seconds": 11.92,
+      "frame": "07-0011.92s.jpg",
+      "lines": [
+        {
+          "text": "Unnamed",
+          "confidence": 0.8219
+        },
+        {
+          "text": "Replay",
+          "confidence": 0.6577
+        },
+        {
+          "text": "0 W",
+          "confidence": 0.7709
+        },
+        {
+          "text": "ator",
+          "confidence": 0.9096
+        },
+        {
+          "text": "n 3m 5m",
+          "confidence": 0.6805
+        },
+        {
+          "text": "15m 30m 45m th 2h 3h",
+          "confidence": 0.8148
+        },
+        {
+          "text": "# ©",
+          "confidence": 0.622
+        },
+        {
+          "text": "4",
+          "confidence": 0.6543
+        },
+        {
+          "text": "USDCAD 4H TF",
+          "confidence": 0.9473
+        },
+        {
+          "text": "|",
+          "confidence": 0.6068
+        },
+        {
+          "text": "@)",
+          "confidence": 0.6431
+        },
+        {
+          "text": "(la",
+          "confidence": 0.5652
+        },
+        {
+          "text": "sep",
+          "confidence": 0.8628
+        },
+        {
+          "text": "FY",
+          "confidence": 0.6487
+        },
+        {
+          "text": "F6",
+          "confidence": 0.6658
+        },
+        {
+          "text": "Fe",
+          "confidence": 0.7623
+        },
+        {
+          "text": "FO",
+          "confidence": 0.6694
+        },
+        {
+          "text": "FI",
+          "confidence": 0.7276
+        },
+        {
+          "text": "F3",
+          "confidence": 0.8066
+        },
+        {
+          "text": "Fa",
+          "confidence": 0.9242
+        },
+        {
+          "text": "FS",
+          "confidence": 0.9245
+        },
+        {
+          "text": "A",
+          "confidence": 0.8525
+        },
+        {
+          "text": "#",
+          "confidence": 0.7566
+        },
+        {
+          "text": "$",
+          "confidence": 0.6352
+        },
+        {
+          "text": "%",
+          "confidence": 0.8908
+        },
+        {
+          "text": "3",
+          "confidence": 0.8503
+        },
+        {
+          "text": "4",
+          "confidence": 0.9685
+        },
+        {
+          "text": "5",
+          "confidence": 0.9523
+        },
+        {
+          "text": "6",
+          "confidence": 0.7958
+        },
+        {
+          "text": "Pp",
+          "confidence": 0.8007
+        },
+        {
+          "text": "R",
+          "confidence": 0.922
+        },
+        {
+          "text": "T",
+          "confidence": 0.8425
+        },
+        {
+          "text": "U",
+          "confidence": 0.7711
+        },
+        {
+          "text": "=",
+          "confidence": 0.5675
+        },
+        {
+          "text": "H",
+          "confidence": 0.9304
+        },
+        {
+          "text": "J",
+          "confidence": 0.9654
+        },
+        {
+          "text": "K",
+          "confidence": 0.9239
+        },
+        {
+          "text": "D",
+          "confidence": 0.8922
+        },
+        {
+          "text": "G",
+          "confidence": 0.9267
+        },
+        {
+          "text": "A",
+          "confidence": 0.9541
+        },
+        {
+          "text": "M",
+          "confidence": 0.854
+        },
+        {
+          "text": "Vv",
+          "confidence": 0.6849
+        },
+        {
+          "text": "B",
+          "confidence": 0.9178
+        },
+        {
+          "text": "N",
+          "confidence": 0.9315
+        },
+        {
+          "text": "Z",
+          "confidence": 0.6939
+        },
+        {
+          "text": "x",
+          "confidence": 0.8209
+        },
+        {
+          "text": "Cc",
+          "confidence": 0.5893
+        },
+        {
+          "text": "Indicator setup in Bio",
+          "confidence": 0.9578
+        },
+        {
+          "text": "eq",
+          "confidence": 0.8437
+        },
+        {
+          "text": "ag",
+          "confidence": 0.7794
+        }
+      ]
+    }
+  ]
+}

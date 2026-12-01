@@ -1,0 +1,17 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0003.20] There are three confirmations I personally look for.
+[0003.20–0006.80] The first confirmation is the candle formation.
+[0006.80–0011.84] If price trades above a previous high or below a previous low
+[0011.84–0015.36] and immediately starts printing strong rejection candles,
+[0015.36–0020.08] that's usually a good indication that we're looking at a liquidity sweep.
+[0020.08–0024.08] Those rejection candles tell us that price attempted to trade beyond that
+[0024.08–0028.24] level but was quickly rejected. On the other hand,
+[0028.24–0034.64] If price breaks the level, prints strong bullish candles above a high or strong bearish candles
+[0034.64–0041.68] below a low, that's more likely to be a breakout. So always pay attention to how price reacts
+[0041.68–0047.52] after taking the liquidity. The second confirmation is how price approaches the
+[0047.52–0054.08] liquidity. This is something a lot of traders overlook. Ask yourself, did price move towards
+[0054.08–0061.84] that high or that low, impulsively or correctively. If price is aggressively pushing towards a
+[0061.84–0067.64] previous high with strong bullish momentum, then the probability of price simply breaking
+[0067.64–0074.36] through that high is generally much higher. On the other hand, if price slowly and correctively
+[0074.36–0079.68] works its way back towards that high, the probability of it sweeping the liquidity
+[0079.68–0082.68] and then reversing becomes much higher.

@@ -1,0 +1,45 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:23:59.708673+00:00",
+  "language": "en",
+  "language_probability": 0.9925534129142761,
+  "duration": 21.5249375,
+  "segments": [
+    {
+      "start": 0.02,
+      "end": 5.22,
+      "text": "Here is one simple trick for beginner traders, go to the indicators tab in trading view and",
+      "avg_logprob": -0.147,
+      "no_speech_prob": 0.069
+    },
+    {
+      "start": 5.22,
+      "end": 10.9,
+      "text": "click on technicals, look at the last two options here, auto and candlestick patterns.",
+      "avg_logprob": -0.147,
+      "no_speech_prob": 0.069
+    },
+    {
+      "start": 10.9,
+      "end": 15.26,
+      "text": "This is a secret and very useful strategy for beginners, you can choose patterns and",
+      "avg_logprob": -0.147,
+      "no_speech_prob": 0.069
+    },
+    {
+      "start": 15.26,
+      "end": 18.9,
+      "text": "candlesticks and they will automatically appear on your chart.",
+      "avg_logprob": -0.147,
+      "no_speech_prob": 0.069
+    },
+    {
+      "start": 18.9,
+      "end": 20.3,
+      "text": "This is great way to learn trading.",
+      "avg_logprob": -0.147,
+      "no_speech_prob": 0.069
+    }
+  ]
+}

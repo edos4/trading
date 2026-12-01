@@ -1,0 +1,9 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0003.72] With this secret indicator, you can make huge profits every day.
+[0003.72–0007.68] First build a trading view and open the indicators tab, search for market structure break and
+[0007.68–0009.44] click on this one right here.
+[0009.44–0014.12] Then you have to go to the setting and change this option here to 0.273.
+[0014.12–0016.12] Also check the show zigzag box.
+[0016.12–0017.96] The strategy here is really easy.
+[0017.96–0020.70] When the price is above the green area, this is buy signal.
+[0020.70–0023.44] When the price is below the red area, you should be selling or shorting.

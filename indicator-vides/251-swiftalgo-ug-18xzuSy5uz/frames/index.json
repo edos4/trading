@@ -1,0 +1,34 @@
+[
+  {
+    "file": "00-0000.00s.jpg",
+    "seconds": 0.0
+  },
+  {
+    "file": "01-0001.76s.jpg",
+    "seconds": 1.76
+  },
+  {
+    "file": "02-0003.52s.jpg",
+    "seconds": 3.52
+  },
+  {
+    "file": "03-0005.28s.jpg",
+    "seconds": 5.28
+  },
+  {
+    "file": "04-0007.04s.jpg",
+    "seconds": 7.04
+  },
+  {
+    "file": "05-0008.80s.jpg",
+    "seconds": 8.8
+  },
+  {
+    "file": "06-0010.56s.jpg",
+    "seconds": 10.56
+  },
+  {
+    "file": "07-0012.32s.jpg",
+    "seconds": 12.32
+  }
+]

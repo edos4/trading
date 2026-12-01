@@ -1,0 +1,449 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Stop: 0.00093 (0.98",
+          "confidence": 0.9657
+        },
+        {
+          "text": ") 93, Amount",
+          "confidence": 0.9283
+        },
+        {
+          "text": "50",
+          "confidence": 0.9689
+        },
+        {
+          "text": "Closed P&L: 0.00043, Qty:",
+          "confidence": 0.9666
+        },
+        {
+          "text": "268817.204",
+          "confidence": 0.9286
+        },
+        {
+          "text": "i",
+          "confidence": 0.6143
+        },
+        {
+          "text": "Risk/Re",
+          "confidence": 0.9096
+        },
+        {
+          "text": "rd Ratio: 0.46",
+          "confidence": 0.9576
+        },
+        {
+          "text": "Target: 0",
+          "confidence": 0.9482
+        },
+        {
+          "text": "0043 (0.45'",
+          "confidence": 0.812
+        },
+        {
+          "text": ") 43, Amount: 1115.59",
+          "confidence": 0.9435
+        },
+        {
+          "text": "i",
+          "confidence": 0.5948
+        },
+        {
+          "text": "|",
+          "confidence": 0.8609
+        },
+        {
+          "text": "I",
+          "confidence": 0.555
+        },
+        {
+          "text": "juy",
+          "confidence": 0.6499
+        }
+      ]
+    },
+    {
+      "seconds": 4.2,
+      "frame": "01-0004.20s.jpg",
+      "lines": [
+        {
+          "text": "688",
+          "confidence": 0.9064
+        },
+        {
+          "text": "47.20",
+          "confidence": 0.7434
+        },
+        {
+          "text": ".",
+          "confidence": 0.6615
+        },
+        {
+          "text": "TRADING",
+          "confidence": 0.96
+        },
+        {
+          "text": "31, Qty:",
+          "confidence": 0.8231
+        },
+        {
+          "text": "7.86",
+          "confidence": 0.7899
+        },
+        {
+          "text": "Ratio:",
+          "confidence": 0.8761
+        },
+        {
+          "text": "—",
+          "confidence": 0.613
+        }
+      ]
+    },
+    {
+      "seconds": 8.4,
+      "frame": "02-0008.40s.jpg",
+      "lines": [
+        {
+          "text": "TRADING",
+          "confidence": 0.9575
+        },
+        {
+          "text": "Change interval",
+          "confidence": 0.9386
+        },
+        {
+          "text": "30",
+          "confidence": 0.5705
+        },
+        {
+          "text": "30 MINUTES",
+          "confidence": 0.8541
+        },
+        {
+          "text": "CHART,",
+          "confidence": 0.9027
+        },
+        {
+          "text": "|",
+          "confidence": 0.9115
+        }
+      ]
+    },
+    {
+      "seconds": 12.61,
+      "frame": "03-0012.61s.jpg",
+      "lines": [
+        {
+          "text": "TRADING",
+          "confidence": 0.9545
+        },
+        {
+          "text": "Indicators, Metrics & Strategies",
+          "confidence": 0.9477
+        },
+        {
+          "text": "=",
+          "confidence": 0.7221
+        },
+        {
+          "text": "Favorites",
+          "confidence": 0.9657
+        },
+        {
+          "text": "Average Directional Index",
+          "confidence": 0.9623
+        },
+        {
+          "text": "My scripts",
+          "confidence": 0.9663
+        },
+        {
+          "text": "Easy SR",
+          "confidence": 0.9585
+        },
+        {
+          "text": "Technicals",
+          "confidence": 0.9603
+        },
+        {
+          "text": "Linear Regression Candles",
+          "confidence": 0.9649
+        },
+        {
+          "text": "Financials",
+          "confidence": 0.9626
+        },
+        {
+          "text": "Market Structure Break & (",
+          "confidence": 0.9394
+        },
+        {
+          "text": "[J Community Scripts",
+          "confidence": 0.922
+        },
+        {
+          "text": "Range Filter & Labels",
+          "confidence": 0.9397
+        },
+        {
+          "text": "UT Bot Alerts",
+          "confidence": 0.9385
+        },
+        {
+          "text": "Vdub FX SniperVX2 Color",
+          "confidence": 0.8395
+        },
+        {
+          "text": "¥%& Volume Based Buy and Sel",
+          "confidence": 0.904
+        },
+        {
+          "text": "NOW",
+          "confidence": 0.9553
+        }
+      ]
+    },
+    {
+      "seconds": 16.81,
+      "frame": "04-0016.81s.jpg",
+      "lines": [
+        {
+          "text": "TRADING",
+          "confidence": 0.9435
+        },
+        {
+          "text": "UT Bot Alerts",
+          "confidence": 0.967
+        },
+        {
+          "text": "Inputs",
+          "confidence": 0.9647
+        },
+        {
+          "text": "Style",
+          "confidence": 0.9632
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9662
+        },
+        {
+          "text": "Key Vaule. 'This changes the sensitivity'",
+          "confidence": 0.926
+        },
+        {
+          "text": "ATR Period",
+          "confidence": 0.9635
+        },
+        {
+          "text": "Signals from Heikin Ashi Candles",
+          "confidence": 0.9476
+        },
+        {
+          "text": "Defaults",
+          "confidence": 0.9679
+        }
+      ]
+    },
+    {
+      "seconds": 21.01,
+      "frame": "05-0021.01s.jpg",
+      "lines": [
+        {
+          "text": "LinReg Candles",
+          "confidence": 0.9455
+        },
+        {
+          "text": "Inputs",
+          "confidence": 0.9619
+        },
+        {
+          "text": "Style",
+          "confidence": 0.9665
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9636
+        },
+        {
+          "text": "LinReg Candles",
+          "confidence": 0.9466
+        },
+        {
+          "text": "Body",
+          "confidence": 0.959
+        },
+        {
+          "text": "Wick",
+          "confidence": 0.9686
+        },
+        {
+          "text": "\\",
+          "confidence": 0.7631
+        },
+        {
+          "text": "Border",
+          "confidence": 0.9633
+        },
+        {
+          "text": "LinReg Candles",
+          "confidence": 0.9423
+        },
+        {
+          "text": "Body",
+          "confidence": 0.958
+        },
+        {
+          "text": "Wick",
+          "confidence": 0.9672
+        },
+        {
+          "text": "a",
+          "confidence": 0.6196
+        },
+        {
+          "text": "Border",
+          "confidence": 0.9691
+        },
+        {
+          "text": "Y Plot",
+          "confidence": 0.7943
+        },
+        {
+          "text": "COPY",
+          "confidence": 0.8614
+        },
+        {
+          "text": "Precision",
+          "confidence": 0.9615
+        },
+        {
+          "text": "Default",
+          "confidence": 0.9643
+        },
+        {
+          "text": "Labels on price scale",
+          "confidence": 0.963
+        },
+        {
+          "text": "Values in status line",
+          "confidence": 0.9622
+        }
+      ]
+    },
+    {
+      "seconds": 25.21,
+      "frame": "06-0025.21s.jpg",
+      "lines": [
+        {
+          "text": "Stop: 0.00085 (0.84%) 85, Amount: 750",
+          "confidence": 0.9632
+        },
+        {
+          "text": "$e",
+          "confidence": 0.9159
+        },
+        {
+          "text": "\\",
+          "confidence": 0.8855
+        },
+        {
+          "text": "Closed P&L: —0.00085, Qty: 294117.647",
+          "confidence": 0.8722
+        },
+        {
+          "text": "Risk/Reward Ratio: 4.12",
+          "confidence": 0.948
+        },
+        {
+          "text": "Target: 0.00",
+          "confidence": 0.963
+        },
+        {
+          "text": "(3.45",
+          "confidence": 0.9679
+        },
+        {
+          "text": "Amount",
+          "confidence": 0.9643
+        },
+        {
+          "text": "29.41",
+          "confidence": 0.9663
+        },
+        {
+          "text": "Se",
+          "confidence": 0.8319
+        },
+        {
+          "text": "| Buy",
+          "confidence": 0.9609
+        },
+        {
+          "text": "| |",
+          "confidence": 0.9258
+        },
+        {
+          "text": "|",
+          "confidence": 0.6864
+        },
+        {
+          "text": "i",
+          "confidence": 0.7259
+        }
+      ]
+    },
+    {
+      "seconds": 29.42,
+      "frame": "07-0029.42s.jpg",
+      "lines": [
+        {
+          "text": "Stop: 0.00185 (1.83%) 185, Amount: 750",
+          "confidence": 0.9633
+        },
+        {
+          "text": "$e",
+          "confidence": 0.8174
+        },
+        {
+          "text": "\\",
+          "confidence": 0.652
+        },
+        {
+          "text": "Closed P&L: 0.00830, Qt",
+          "confidence": 0.9655
+        },
+        {
+          "text": "135135.135",
+          "confidence": 0.9186
+        },
+        {
+          "text": "Risk/Reward Ratio: 4",
+          "confidence": 0.9527
+        },
+        {
+          "text": "i",
+          "confidence": 0.6032
+        },
+        {
+          "text": "|",
+          "confidence": 0.9016
+        },
+        {
+          "text": "Buy",
+          "confidence": 0.9671
+        },
+        {
+          "text": "Target: 0.00830 (8.19%) 830, Amount: 2121.62",
+          "confidence": 0.9638
+        }
+      ]
+    }
+  ]
+}

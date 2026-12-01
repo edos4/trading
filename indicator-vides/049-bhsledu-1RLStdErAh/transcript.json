@@ -1,0 +1,346 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:28:50.149275+00:00",
+  "language": "en",
+  "language_probability": 0.9972698092460632,
+  "duration": 171.456,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.68,
+      "text": "Every swing is smaller than the last one",
+      "avg_logprob": -0.341,
+      "no_speech_prob": 0.077
+    },
+    {
+      "start": 3.24,
+      "end": 7.76,
+      "text": "But it dropped sold it went up. Is the market broken?",
+      "avg_logprob": -0.341,
+      "no_speech_prob": 0.077
+    },
+    {
+      "start": 8.56,
+      "end": 14.48,
+      "text": "No, the market is drawing a triangle a triangle from this chop a",
+      "avg_logprob": -0.341,
+      "no_speech_prob": 0.077
+    },
+    {
+      "start": 15.2,
+      "end": 17.94,
+      "text": "Triangle is a correction made of five waves a",
+      "avg_logprob": -0.341,
+      "no_speech_prob": 0.077
+    },
+    {
+      "start": 18.52,
+      "end": 20.52,
+      "text": "B C D",
+      "avg_logprob": -0.341,
+      "no_speech_prob": 0.077
+    },
+    {
+      "start": 20.68,
+      "end": 21.84,
+      "text": "E",
+      "avg_logprob": -0.341,
+      "no_speech_prob": 0.077
+    },
+    {
+      "start": 21.84,
+      "end": 27.68,
+      "text": "Five waves. So it's an impulse not quite unlike an impulse",
+      "avg_logprob": -0.341,
+      "no_speech_prob": 0.077
+    },
+    {
+      "start": 27.68,
+      "end": 34.52,
+      "text": "else, every one of these waves is made of three. Three, three, three, three, three.",
+      "avg_logprob": -0.214,
+      "no_speech_prob": 0.259
+    },
+    {
+      "start": 34.52,
+      "end": 40.44,
+      "text": "So what's the market doing in there? It's not trending, it's a squeeze. The market",
+      "avg_logprob": -0.214,
+      "no_speech_prob": 0.259
+    },
+    {
+      "start": 40.44,
+      "end": 44.92,
+      "text": "is building up strength, like a spring being pushed down.",
+      "avg_logprob": -0.214,
+      "no_speech_prob": 0.259
+    },
+    {
+      "start": 44.92,
+      "end": 50.08,
+      "text": "Five waves, but all threes! Okay, where do I look for one?",
+      "avg_logprob": -0.214,
+      "no_speech_prob": 0.259
+    },
+    {
+      "start": 50.08,
+      "end": 53.88,
+      "text": "Most often in Wave 4, that's its favorite spot.",
+      "avg_logprob": -0.214,
+      "no_speech_prob": 0.259
+    },
+    {
+      "start": 53.88,
+      "end": 55.08,
+      "text": "Where else?",
+      "avg_logprob": -0.214,
+      "no_speech_prob": 0.259
+    },
+    {
+      "start": 55.08,
+      "end": 61.68,
+      "text": "in wave B, and as the last piece of a complex correction, like we said in part 3.",
+      "avg_logprob": -0.239,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 61.68,
+      "end": 66.72,
+      "text": "The break's almost over! I remember! What about wave 2?",
+      "avg_logprob": -0.239,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 66.72,
+      "end": 68.8,
+      "text": "Never in wave 2.",
+      "avg_logprob": -0.239,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 68.8,
+      "end": 69.8,
+      "text": "Never?",
+      "avg_logprob": -0.239,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 69.8,
+      "end": 74.32,
+      "text": "If you see a triangle in wave 2, your count is wrong.",
+      "avg_logprob": -0.239,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 74.32,
+      "end": 80.88,
+      "text": "So the triangle is a lie detector for my count. Are all triangles the same shape?",
+      "avg_logprob": -0.239,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 80.88,
+      "end": 84.8,
+      "text": "No. There are contracting triangles and expanding ones.",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 84.8,
+      "end": 86.88,
+      "text": "Contracting ones are the most common.",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 86.88,
+      "end": 90.08,
+      "text": "Symmetrical, ascending, and descending.",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 90.08,
+      "end": 91.84,
+      "text": "What's the difference?",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 91.84,
+      "end": 95.52,
+      "text": "Symmetrical, both lines squeeze in evenly.",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 95.52,
+      "end": 98.72,
+      "text": "Ascending, flat top, rising bottom.",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 98.72,
+      "end": 102.16,
+      "text": "Descending, flat bottom, falling top.",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 102.16,
+      "end": 104.56,
+      "text": "And what do they have in common?",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 104.56,
+      "end": 107.6,
+      "text": "Each wave is smaller than the one before.",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 107.6,
+      "end": 110.16,
+      "text": "C doesn't go past A.",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 110.16,
+      "end": 115.04,
+      "text": "D doesn't go past B. E doesn't go past C.",
+      "avg_logprob": -0.222,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 115.04,
+      "end": 119.44,
+      "text": "Like the swings that kept beating me. And expanding?",
+      "avg_logprob": -0.222,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 119.44,
+      "end": 124.08,
+      "text": "Rare. There, the waves do the opposite. They grow.",
+      "avg_logprob": -0.222,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 124.08,
+      "end": 126.84,
+      "text": "So how do I trade this thing?",
+      "avg_logprob": -0.222,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 126.84,
+      "end": 131.8,
+      "text": "Inside the triangle? You don't. It's chop and false breakouts.",
+      "avg_logprob": -0.222,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 131.8,
+      "end": 133.28,
+      "text": "Yeah, I noticed.",
+      "avg_logprob": -0.222,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 133.28,
+      "end": 137.48,
+      "text": "Wait for wave E to finish and the breakout to come.",
+      "avg_logprob": -0.222,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 137.48,
+      "end": 142.06,
+      "text": "Then, price fires a short, sharp thrust in the direction of the trend.",
+      "avg_logprob": -0.246,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 142.06,
+      "end": 143.22,
+      "text": "How far?",
+      "avg_logprob": -0.246,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 143.22,
+      "end": 145.92,
+      "text": "Measure the triangle at its widest point.",
+      "avg_logprob": -0.246,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 145.92,
+      "end": 147.72,
+      "text": "That's your target guide.",
+      "avg_logprob": -0.246,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 147.72,
+      "end": 149.96,
+      "text": "And if it was in Wave 4?",
+      "avg_logprob": -0.246,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 149.96,
+      "end": 152.56,
+      "text": "Then that thrust is Wave 5.",
+      "avg_logprob": -0.246,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 152.56,
+      "end": 155.8,
+      "text": "And after it, expect the whole move to end.",
+      "avg_logprob": -0.246,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 155.8,
+      "end": 157.84,
+      "text": "Now I wait for E.",
+      "avg_logprob": -0.246,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 157.84,
+      "end": 162.6,
+      "text": "Instead of catching the chop, every swing smaller.",
+      "avg_logprob": -0.246,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 162.6,
+      "end": 164.6,
+      "text": "I'll never unsee it now.",
+      "avg_logprob": -0.246,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 164.6,
+      "end": 166.98,
+      "text": "Subscribe and tell me in the comments",
+      "avg_logprob": -0.246,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 166.98,
+      "end": 168.98,
+      "text": "Where did you last see a triangle?",
+      "avg_logprob": -0.287,
+      "no_speech_prob": 0.003
+    }
+  ]
+}

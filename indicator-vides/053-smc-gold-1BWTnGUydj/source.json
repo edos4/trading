@@ -1,0 +1,24 @@
+{
+  "index": 53,
+  "creator": "SMC GOLD",
+  "url": "https://www.facebook.com/share/r/1BWTnGUydj/",
+  "group": "8:41 AM (10)",
+  "directory": "053-smc-gold-1BWTnGUydj",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T12:57:22.141049+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 458167,
+    "sha256": "bae5d03bdf31d165880f0fb2574fa979c7fb0489df0eeefa470bc1416779b103",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T12:57:27.377566+00:00"
+  },
+  "title": "37K views · 670 reactions | 📈 Trading is not about being right all the time — it’s about managing risk and letting your winners run. 💰🔥 Discipline, patience, and proper risk management are the real keys to long-term success. 🚀 Follow for more XAUUSD trading content & high-quality setups. . . . . . XAUUSD #GoldTrading #ForexTrading #Trading #SmartMoneyConcepts #SMC #PriceAction #ForexTrader #TradingEducation #DayTrading #GoldSignal | SMC GOLD",
+  "video_id": "2497788170722465",
+  "duration": 16.8,
+  "resolved_url": "https://m.facebook.com/watch/?v=2497788170722465&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.246292+00:00",
+  "review_method": "manual synthesis of the complete short transcript and direct inspection of all eight sampled frames; tiny Fibonacci labels are treated as uncertain"
+}

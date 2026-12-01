@@ -1,0 +1,710 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "\\",
+          "confidence": 0.7056
+        },
+        {
+          "text": "|",
+          "confidence": 0.7756
+        },
+        {
+          "text": "|",
+          "confidence": 0.9316
+        },
+        {
+          "text": "' |",
+          "confidence": 0.854
+        }
+      ]
+    },
+    {
+      "seconds": 26.29,
+      "frame": "01-0026.29s.jpg",
+      "lines": [
+        {
+          "text": "tt",
+          "confidence": 0.7471
+        },
+        {
+          "text": "\\,",
+          "confidence": 0.5808
+        },
+        {
+          "text": "in",
+          "confidence": 0.5588
+        },
+        {
+          "text": "i",
+          "confidence": 0.617
+        },
+        {
+          "text": "connectin",
+          "confidence": 0.921
+        }
+      ]
+    },
+    {
+      "seconds": 52.59,
+      "frame": "02-0052.59s.jpg",
+      "lines": [
+        {
+          "text": "\\",
+          "confidence": 0.6907
+        },
+        {
+          "text": "al",
+          "confidence": 0.7833
+        },
+        {
+          "text": "|",
+          "confidence": 0.9668
+        }
+      ]
+    },
+    {
+      "seconds": 78.88,
+      "frame": "03-0078.88s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 105.18,
+      "frame": "04-0105.18s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 131.47,
+      "frame": "05-0131.47s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.8211
+        }
+      ]
+    },
+    {
+      "seconds": 157.76,
+      "frame": "06-0157.76s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.6157
+        }
+      ]
+    },
+    {
+      "seconds": 184.06,
+      "frame": "07-0184.06s.jpg",
+      "lines": [
+        {
+          "text": "bove",
+          "confidence": 0.7853
+        },
+        {
+          "text": "My",
+          "confidence": 0.5795
+        },
+        {
+          "text": "ull",
+          "confidence": 0.5921
+        }
+      ]
+    },
+    {
+      "seconds": 210.35,
+      "frame": "08-0210.35s.jpg",
+      "lines": [
+        {
+          "text": "enter",
+          "confidence": 0.9666
+        },
+        {
+          "text": "I",
+          "confidence": 0.6183
+        },
+        {
+          "text": "trel",
+          "confidence": 0.7803
+        }
+      ]
+    },
+    {
+      "seconds": 236.64,
+      "frame": "09-0236.64s.jpg",
+      "lines": [
+        {
+          "text": "An,",
+          "confidence": 0.6624
+        },
+        {
+          "text": "|",
+          "confidence": 0.8825
+        },
+        {
+          "text": "ay",
+          "confidence": 0.6107
+        },
+        {
+          "text": "i!",
+          "confidence": 0.9285
+        },
+        {
+          "text": "Step 1: identify swing points |",
+          "confidence": 0.9629
+        }
+      ]
+    },
+    {
+      "seconds": 262.94,
+      "frame": "10-0262.94s.jpg",
+      "lines": [
+        {
+          "text": "tt",
+          "confidence": 0.7147
+        },
+        {
+          "text": "the key hi",
+          "confidence": 0.8906
+        },
+        {
+          "text": "only",
+          "confidence": 0.9415
+        },
+        {
+          "text": "mark",
+          "confidence": 0.9626
+        },
+        {
+          "text": "1g po",
+          "confidence": 0.852
+        },
+        {
+          "text": "i!",
+          "confidence": 0.8636
+        }
+      ]
+    },
+    {
+      "seconds": 289.23,
+      "frame": "11-0289.23s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.5704
+        },
+        {
+          "text": "es",
+          "confidence": 0.7247
+        },
+        {
+          "text": "all iy",
+          "confidence": 0.7194
+        },
+        {
+          "text": "|",
+          "confidence": 0.6478
+        }
+      ]
+    },
+    {
+      "seconds": 315.53,
+      "frame": "12-0315.53s.jpg",
+      "lines": [
+        {
+          "text": "adh",
+          "confidence": 0.5682
+        },
+        {
+          "text": "\"oy",
+          "confidence": 0.732
+        },
+        {
+          "text": "\"",
+          "confidence": 0.6998
+        },
+        {
+          "text": "|",
+          "confidence": 0.9598
+        },
+        {
+          "text": "I",
+          "confidence": 0.5778
+        }
+      ]
+    },
+    {
+      "seconds": 341.82,
+      "frame": "13-0341.82s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.7225
+        }
+      ]
+    },
+    {
+      "seconds": 368.11,
+      "frame": "14-0368.11s.jpg",
+      "lines": [
+        {
+          "text": "Step 1: identify major",
+          "confidence": 0.9583
+        },
+        {
+          "text": "g poi",
+          "confidence": 0.937
+        },
+        {
+          "text": "Ly",
+          "confidence": 0.6043
+        },
+        {
+          "text": "|",
+          "confidence": 0.9347
+        }
+      ]
+    },
+    {
+      "seconds": 394.41,
+      "frame": "15-0394.41s.jpg",
+      "lines": [
+        {
+          "text": "ey,",
+          "confidence": 0.858
+        },
+        {
+          "text": "drawing trend lines:",
+          "confidence": 0.9612
+        },
+        {
+          "text": "J hee k",
+          "confidence": 0.7306
+        },
+        {
+          "text": "Identifyin",
+          "confidence": 0.9094
+        },
+        {
+          "text": "major swi",
+          "confidence": 0.8262
+        },
+        {
+          "text": "nit",
+          "confidence": 0.6479
+        },
+        {
+          "text": "‘",
+          "confidence": 0.5526
+        },
+        {
+          "text": "2. connect them to get",
+          "confidence": 0.9478
+        }
+      ]
+    },
+    {
+      "seconds": 420.7,
+      "frame": "16-0420.70s.jpg",
+      "lines": [
+        {
+          "text": "f",
+          "confidence": 0.642
+        },
+        {
+          "text": "i |",
+          "confidence": 0.7634
+        }
+      ]
+    },
+    {
+      "seconds": 446.99,
+      "frame": "17-0446.99s.jpg",
+      "lines": [
+        {
+          "text": "| |",
+          "confidence": 0.7371
+        }
+      ]
+    },
+    {
+      "seconds": 473.29,
+      "frame": "18-0473.29s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.9177
+        }
+      ]
+    },
+    {
+      "seconds": 499.58,
+      "frame": "19-0499.58s.jpg",
+      "lines": [
+        {
+          "text": "Stoch",
+          "confidence": 0.881
+        },
+        {
+          "text": "Inputs Style",
+          "confidence": 0.6571
+        },
+        {
+          "text": "x",
+          "confidence": 0.8849
+        },
+        {
+          "text": "Length",
+          "confidence": 0.8391
+        },
+        {
+          "text": "Smoothing",
+          "confidence": 0.765
+        },
+        {
+          "text": "Smoothing",
+          "confidence": 0.9127
+        },
+        {
+          "text": "|",
+          "confidence": 0.7978
+        },
+        {
+          "text": "|",
+          "confidence": 0.7506
+        },
+        {
+          "text": "for closes",
+          "confidence": 0.7179
+        },
+        {
+          "text": "—",
+          "confidence": 0.7543
+        }
+      ]
+    },
+    {
+      "seconds": 525.88,
+      "frame": "20-0525.88s.jpg",
+      "lines": [
+        {
+          "text": "| i",
+          "confidence": 0.7157
+        },
+        {
+          "text": "ll",
+          "confidence": 0.5759
+        },
+        {
+          "text": "we treat trend",
+          "confidence": 0.9682
+        },
+        {
+          "text": "MS",
+          "confidence": 0.6877
+        }
+      ]
+    },
+    {
+      "seconds": 552.17,
+      "frame": "21-0552.17s.jpg",
+      "lines": [
+        {
+          "text": "to,",
+          "confidence": 0.6257
+        },
+        {
+          "text": "(hi |",
+          "confidence": 0.7733
+        },
+        {
+          "text": "4 inl",
+          "confidence": 0.7705
+        },
+        {
+          "text": "tl",
+          "confidence": 0.6447
+        }
+      ]
+    },
+    {
+      "seconds": 578.46,
+      "frame": "22-0578.46s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.8593
+        },
+        {
+          "text": "|",
+          "confidence": 0.7502
+        },
+        {
+          "text": "firmat",
+          "confidence": 0.712
+        },
+        {
+          "text": "KAN",
+          "confidence": 0.5832
+        }
+      ]
+    },
+    {
+      "seconds": 604.76,
+      "frame": "23-0604.76s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.9264
+        },
+        {
+          "text": "at",
+          "confidence": 0.5796
+        },
+        {
+          "text": "IO",
+          "confidence": 0.6318
+        }
+      ]
+    },
+    {
+      "seconds": 631.05,
+      "frame": "24-0631.05s.jpg",
+      "lines": [
+        {
+          "text": "fl",
+          "confidence": 0.9247
+        },
+        {
+          "text": "bri",
+          "confidence": 0.6338
+        }
+      ]
+    },
+    {
+      "seconds": 657.35,
+      "frame": "25-0657.35s.jpg",
+      "lines": [
+        {
+          "text": "Wah",
+          "confidence": 0.5972
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6782
+        },
+        {
+          "text": "VA \\",
+          "confidence": 0.7374
+        }
+      ]
+    },
+    {
+      "seconds": 683.64,
+      "frame": "26-0683.64s.jpg",
+      "lines": [
+        {
+          "text": "i",
+          "confidence": 0.7472
+        },
+        {
+          "text": "|",
+          "confidence": 0.6913
+        }
+      ]
+    },
+    {
+      "seconds": 709.93,
+      "frame": "27-0709.93s.jpg",
+      "lines": [
+        {
+          "text": "a way to avoid this",
+          "confidence": 0.9523
+        },
+        {
+          "text": ">|",
+          "confidence": 0.9131
+        }
+      ]
+    },
+    {
+      "seconds": 736.23,
+      "frame": "28-0736.23s.jpg",
+      "lines": [
+        {
+          "text": "look |",
+          "confidence": 0.9324
+        },
+        {
+          "text": "or false?",
+          "confidence": 0.9669
+        },
+        {
+          "text": "L",
+          "confidence": 0.5879
+        },
+        {
+          "text": "|",
+          "confidence": 0.686
+        },
+        {
+          "text": "ij",
+          "confidence": 0.5523
+        }
+      ]
+    },
+    {
+      "seconds": 762.52,
+      "frame": "29-0762.52s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.6797
+        },
+        {
+          "text": "ib",
+          "confidence": 0.752
+        },
+        {
+          "text": "Low",
+          "confidence": 0.9319
+        },
+        {
+          "text": "Lower low",
+          "confidence": 0.9645
+        }
+      ]
+    },
+    {
+      "seconds": 788.81,
+      "frame": "30-0788.81s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.8214
+        },
+        {
+          "text": "|",
+          "confidence": 0.6537
+        },
+        {
+          "text": "|",
+          "confidence": 0.8753
+        },
+        {
+          "text": "broke well",
+          "confidence": 0.9475
+        },
+        {
+          "text": "bove li",
+          "confidence": 0.6497
+        },
+        {
+          "text": "ty!",
+          "confidence": 0.7881
+        },
+        {
+          "text": "f",
+          "confidence": 0.597
+        },
+        {
+          "text": "|",
+          "confidence": 0.8748
+        }
+      ]
+    },
+    {
+      "seconds": 815.11,
+      "frame": "31-0815.11s.jpg",
+      "lines": [
+        {
+          "text": "1",
+          "confidence": 0.5611
+        },
+        {
+          "text": "LA,",
+          "confidence": 0.5776
+        },
+        {
+          "text": "i | |",
+          "confidence": 0.765
+        },
+        {
+          "text": "if",
+          "confidence": 0.592
+        }
+      ]
+    },
+    {
+      "seconds": 841.4,
+      "frame": "32-0841.40s.jpg",
+      "lines": [
+        {
+          "text": "Ht",
+          "confidence": 0.6954
+        },
+        {
+          "text": "1",
+          "confidence": 0.5596
+        },
+        {
+          "text": "yi",
+          "confidence": 0.5578
+        }
+      ]
+    },
+    {
+      "seconds": 867.7,
+      "frame": "33-0867.70s.jpg",
+      "lines": [
+        {
+          "text": "Higher high",
+          "confidence": 0.9688
+        },
+        {
+          "text": "Lower high",
+          "confidence": 0.9406
+        },
+        {
+          "text": "Higher high",
+          "confidence": 0.9185
+        },
+        {
+          "text": "V",
+          "confidence": 0.6753
+        },
+        {
+          "text": "a",
+          "confidence": 0.7605
+        }
+      ]
+    },
+    {
+      "seconds": 893.99,
+      "frame": "34-0893.99s.jpg",
+      "lines": [
+        {
+          "text": "ud",
+          "confidence": 0.5646
+        },
+        {
+          "text": "Og",
+          "confidence": 0.6484
+        },
+        {
+          "text": "a}",
+          "confidence": 0.6806
+        }
+      ]
+    },
+    {
+      "seconds": 920.28,
+      "frame": "35-0920.28s.jpg",
+      "lines": []
+    }
+  ]
+}

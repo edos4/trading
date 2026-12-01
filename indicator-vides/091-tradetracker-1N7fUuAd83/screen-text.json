@@ -1,0 +1,1069 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": ">",
+          "confidence": 0.8284
+        },
+        {
+          "text": "T",
+          "confidence": 0.5663
+        },
+        {
+          "text": "T",
+          "confidence": 0.7542
+        },
+        {
+          "text": "00 AM",
+          "confidence": 0.7351
+        },
+        {
+          "text": "9:30AM 12:15PM 3:00PM",
+          "confidence": 0.7331
+        },
+        {
+          "text": "5:45PM 8:30PM",
+          "confidence": 0.6942
+        }
+      ]
+    },
+    {
+      "seconds": 5.67,
+      "frame": "01-0005.67s.jpg",
+      "lines": [
+        {
+          "text": "Y",
+          "confidence": 0.6933
+        },
+        {
+          "text": "DEFENDING",
+          "confidence": 0.9327
+        },
+        {
+          "text": "Nov",
+          "confidence": 0.959
+        },
+        {
+          "text": "T",
+          "confidence": 0.7198
+        }
+      ]
+    },
+    {
+      "seconds": 11.35,
+      "frame": "02-0011.35s.jpg",
+      "lines": [
+        {
+          "text": "1",
+          "confidence": 0.7307
+        },
+        {
+          "text": "ff",
+          "confidence": 0.6315
+        },
+        {
+          "text": "os",
+          "confidence": 0.55
+        }
+      ]
+    },
+    {
+      "seconds": 17.02,
+      "frame": "03-0017.02s.jpg",
+      "lines": [
+        {
+          "text": "Y",
+          "confidence": 0.7213
+        },
+        {
+          "text": "|",
+          "confidence": 0.7624
+        },
+        {
+          "text": "——",
+          "confidence": 0.6193
+        },
+        {
+          "text": "B45AM 11:15AM 4:15PM 6:45PM 9:15PM",
+          "confidence": 0.8167
+        },
+        {
+          "text": "Nov7",
+          "confidence": 0.8244
+        }
+      ]
+    },
+    {
+      "seconds": 22.7,
+      "frame": "04-0022.70s.jpg",
+      "lines": [
+        {
+          "text": "0 -",
+          "confidence": 0.5745
+        },
+        {
+          "text": "‘ull",
+          "confidence": 0.6358
+        }
+      ]
+    },
+    {
+      "seconds": 28.37,
+      "frame": "05-0028.37s.jpg",
+      "lines": [
+        {
+          "text": "ar",
+          "confidence": 0.7696
+        }
+      ]
+    },
+    {
+      "seconds": 34.05,
+      "frame": "06-0034.05s.jpg",
+      "lines": [
+        {
+          "text": "h",
+          "confidence": 0.8542
+        }
+      ]
+    },
+    {
+      "seconds": 39.72,
+      "frame": "07-0039.72s.jpg",
+      "lines": [
+        {
+          "text": "Y BE",
+          "confidence": 0.6554
+        },
+        {
+          "text": "y",
+          "confidence": 0.6862
+        },
+        {
+          "text": "|",
+          "confidence": 0.7349
+        },
+        {
+          "text": "Loy",
+          "confidence": 0.5523
+        },
+        {
+          "text": "nai",
+          "confidence": 0.6243
+        }
+      ]
+    },
+    {
+      "seconds": 45.39,
+      "frame": "08-0045.39s.jpg",
+      "lines": [
+        {
+          "text": "& Al",
+          "confidence": 0.7913
+        },
+        {
+          "text": "(2)",
+          "confidence": 0.5511
+        },
+        {
+          "text": "Bid x Ask",
+          "confidence": 0.9598
+        },
+        {
+          "text": "Summary",
+          "confidence": 0.9634
+        },
+        {
+          "text": "19x66",
+          "confidence": 0.939
+        },
+        {
+          "text": "46x56",
+          "confidence": 0.8907
+        },
+        {
+          "text": "32x37",
+          "confidence": 0.9119
+        },
+        {
+          "text": "32x17",
+          "confidence": 0.9403
+        },
+        {
+          "text": "14x31",
+          "confidence": 0.8553
+        },
+        {
+          "text": "39x56",
+          "confidence": 0.8112
+        },
+        {
+          "text": "38x47",
+          "confidence": 0.9188
+        },
+        {
+          "text": "27x34",
+          "confidence": 0.8842
+        },
+        {
+          "text": "0x2",
+          "confidence": 0.6038
+        },
+        {
+          "text": "60 x 22",
+          "confidence": 0.7092
+        },
+        {
+          "text": "20x18",
+          "confidence": 0.8708
+        },
+        {
+          "text": "4x3",
+          "confidence": 0.9518
+        },
+        {
+          "text": "12x5",
+          "confidence": 0.8361
+        },
+        {
+          "text": "7x6",
+          "confidence": 0.9248
+        },
+        {
+          "text": "21x32",
+          "confidence": 0.943
+        },
+        {
+          "text": "48x47",
+          "confidence": 0.9477
+        },
+        {
+          "text": "26x47",
+          "confidence": 0.9492
+        },
+        {
+          "text": "39x25",
+          "confidence": 0.9368
+        },
+        {
+          "text": "4x10",
+          "confidence": 0.9609
+        },
+        {
+          "text": "5x1",
+          "confidence": 0.8963
+        },
+        {
+          "text": "31x8",
+          "confidence": 0.7307
+        },
+        {
+          "text": "3x4",
+          "confidence": 0.8646
+        },
+        {
+          "text": "208",
+          "confidence": 0.9233
+        },
+        {
+          "text": "2x.",
+          "confidence": 0.6388
+        },
+        {
+          "text": "40x24",
+          "confidence": 0.8309
+        },
+        {
+          "text": "8x18",
+          "confidence": 0.8373
+        },
+        {
+          "text": "55x17",
+          "confidence": 0.8366
+        },
+        {
+          "text": "63",
+          "confidence": 0.8397
+        },
+        {
+          "text": "20x24",
+          "confidence": 0.859
+        },
+        {
+          "text": "23x19",
+          "confidence": 0.9046
+        },
+        {
+          "text": "23x13",
+          "confidence": 0.9114
+        },
+        {
+          "text": "4x6",
+          "confidence": 0.9251
+        },
+        {
+          "text": "24x18",
+          "confidence": 0.933
+        },
+        {
+          "text": "34x15",
+          "confidence": 0.952
+        },
+        {
+          "text": "19x23",
+          "confidence": 0.9306
+        },
+        {
+          "text": "19x0",
+          "confidence": 0.8957
+        },
+        {
+          "text": "54x43",
+          "confidence": 0.9242
+        },
+        {
+          "text": "10",
+          "confidence": 0.7305
+        },
+        {
+          "text": "18x44",
+          "confidence": 0.8933
+        },
+        {
+          "text": "18",
+          "confidence": 0.8552
+        },
+        {
+          "text": "34x59",
+          "confidence": 0.9577
+        },
+        {
+          "text": "24x25",
+          "confidence": 0.9263
+        },
+        {
+          "text": "25 x22",
+          "confidence": 0.7732
+        },
+        {
+          "text": "0x6",
+          "confidence": 0.6514
+        },
+        {
+          "text": "19",
+          "confidence": 0.9636
+        },
+        {
+          "text": "13:",
+          "confidence": 0.814
+        },
+        {
+          "text": "50;",
+          "confidence": 0.5669
+        },
+        {
+          "text": "41:",
+          "confidence": 0.6721
+        },
+        {
+          "text": "40:",
+          "confidence": 0.7787
+        },
+        {
+          "text": "44554]",
+          "confidence": 0.6404
+        },
+        {
+          "text": "45344]",
+          "confidence": 0.5653
+        },
+        {
+          "text": "42663]",
+          "confidence": 0.7126
+        },
+        {
+          "text": "42796, 43632|",
+          "confidence": 0.6362
+        },
+        {
+          "text": "5:10 PM",
+          "confidence": 0.9242
+        },
+        {
+          "text": "5:15 PM",
+          "confidence": 0.9025
+        },
+        {
+          "text": "5:20 PM",
+          "confidence": 0.9404
+        },
+        {
+          "text": "5:25 PM",
+          "confidence": 0.9378
+        },
+        {
+          "text": "5:30 PM",
+          "confidence": 0.8158
+        },
+        {
+          "text": "5:35 PM",
+          "confidence": 0.8353
+        },
+        {
+          "text": "5:40 PM",
+          "confidence": 0.911
+        }
+      ]
+    },
+    {
+      "seconds": 51.07,
+      "frame": "09-0051.07s.jpg",
+      "lines": [
+        {
+          "text": "Bid x Ask",
+          "confidence": 0.9615
+        },
+        {
+          "text": "Summary",
+          "confidence": 0.9618
+        },
+        {
+          "text": "19 x 66",
+          "confidence": 0.8518
+        },
+        {
+          "text": "46 x 56",
+          "confidence": 0.738
+        },
+        {
+          "text": "37",
+          "confidence": 0.8454
+        },
+        {
+          "text": "17",
+          "confidence": 0.8989
+        },
+        {
+          "text": "14x31",
+          "confidence": 0.8763
+        },
+        {
+          "text": "39 x 56 |",
+          "confidence": 0.8188
+        },
+        {
+          "text": "47",
+          "confidence": 0.6162
+        },
+        {
+          "text": "27x34",
+          "confidence": 0.7863
+        },
+        {
+          "text": "0x2",
+          "confidence": 0.8487
+        },
+        {
+          "text": "22",
+          "confidence": 0.9015
+        },
+        {
+          "text": "20 x18",
+          "confidence": 0.8106
+        },
+        {
+          "text": "4x3",
+          "confidence": 0.9472
+        },
+        {
+          "text": "12x5",
+          "confidence": 0.8923
+        },
+        {
+          "text": "7x6",
+          "confidence": 0.893
+        },
+        {
+          "text": "24x32",
+          "confidence": 0.7944
+        },
+        {
+          "text": "48 x47",
+          "confidence": 0.7231
+        },
+        {
+          "text": "26 x47",
+          "confidence": 0.7493
+        },
+        {
+          "text": "39 x25",
+          "confidence": 0.7791
+        },
+        {
+          "text": "4x10",
+          "confidence": 0.8946
+        },
+        {
+          "text": "5x1",
+          "confidence": 0.7348
+        },
+        {
+          "text": "31x8",
+          "confidence": 0.7358
+        },
+        {
+          "text": "15",
+          "confidence": 0.9421
+        },
+        {
+          "text": "3x4",
+          "confidence": 0.9424
+        },
+        {
+          "text": "208",
+          "confidence": 0.9372
+        },
+        {
+          "text": "8x9",
+          "confidence": 0.6568
+        },
+        {
+          "text": "40 x 24",
+          "confidence": 0.7756
+        },
+        {
+          "text": "8x18",
+          "confidence": 0.7948
+        },
+        {
+          "text": "63",
+          "confidence": 0.7982
+        },
+        {
+          "text": "15",
+          "confidence": 0.9222
+        },
+        {
+          "text": "55 x17",
+          "confidence": 0.5738
+        },
+        {
+          "text": "13",
+          "confidence": 0.9469
+        },
+        {
+          "text": "20 x24",
+          "confidence": 0.8074
+        },
+        {
+          "text": "23 x19",
+          "confidence": 0.5744
+        },
+        {
+          "text": "23 x13",
+          "confidence": 0.6303
+        },
+        {
+          "text": "4x6",
+          "confidence": 0.9466
+        },
+        {
+          "text": "34x15",
+          "confidence": 0.5867
+        },
+        {
+          "text": "19x23",
+          "confidence": 0.926
+        },
+        {
+          "text": "19x0",
+          "confidence": 0.8597
+        },
+        {
+          "text": "54x43",
+          "confidence": 0.7274
+        },
+        {
+          "text": "18 x 44",
+          "confidence": 0.8044
+        },
+        {
+          "text": "34x59",
+          "confidence": 0.7291
+        },
+        {
+          "text": "24x25",
+          "confidence": 0.6827
+        },
+        {
+          "text": "=",
+          "confidence": 0.6997
+        },
+        {
+          "text": "20 x6",
+          "confidence": 0.7715
+        },
+        {
+          "text": "1x3",
+          "confidence": 0.7625
+        },
+        {
+          "text": "19",
+          "confidence": 0.8296
+        },
+        {
+          "text": "12364",
+          "confidence": 0.7677
+        },
+        {
+          "text": "42664",
+          "confidence": 0.9125
+        },
+        {
+          "text": "42796)",
+          "confidence": 0.5791
+        },
+        {
+          "text": "43634,",
+          "confidence": 0.84
+        },
+        {
+          "text": "M",
+          "confidence": 0.6099
+        },
+        {
+          "text": "5:10 PM",
+          "confidence": 0.9153
+        },
+        {
+          "text": "5:15 PM",
+          "confidence": 0.8686
+        },
+        {
+          "text": "5:20 PM",
+          "confidence": 0.8499
+        },
+        {
+          "text": "5:25 PM",
+          "confidence": 0.9254
+        },
+        {
+          "text": "5:30 PM",
+          "confidence": 0.9389
+        },
+        {
+          "text": "535 PM",
+          "confidence": 0.7728
+        },
+        {
+          "text": "5:40 PM",
+          "confidence": 0.9272
+        }
+      ]
+    },
+    {
+      "seconds": 56.74,
+      "frame": "10-0056.74s.jpg",
+      "lines": [
+        {
+          "text": "k BAG",
+          "confidence": 0.7659
+        },
+        {
+          "text": "va",
+          "confidence": 0.6862
+        },
+        {
+          "text": "s=",
+          "confidence": 0.584
+        },
+        {
+          "text": "=",
+          "confidence": 0.8717
+        },
+        {
+          "text": "Bid x Ask",
+          "confidence": 0.955
+        },
+        {
+          "text": "Summary",
+          "confidence": 0.9617
+        },
+        {
+          "text": "45x35",
+          "confidence": 0.7018
+        },
+        {
+          "text": "7x15",
+          "confidence": 0.9042
+        },
+        {
+          "text": "20x24",
+          "confidence": 0.7933
+        },
+        {
+          "text": "22x45",
+          "confidence": 0.8813
+        },
+        {
+          "text": "36 x 4",
+          "confidence": 0.8531
+        },
+        {
+          "text": "7x30",
+          "confidence": 0.9529
+        },
+        {
+          "text": "19 x28",
+          "confidence": 0.8161
+        },
+        {
+          "text": "39",
+          "confidence": 0.9173
+        },
+        {
+          "text": "31x44",
+          "confidence": 0.8118
+        },
+        {
+          "text": "44 x33",
+          "confidence": 0.5775
+        },
+        {
+          "text": "57",
+          "confidence": 0.6223
+        },
+        {
+          "text": "30 x 20",
+          "confidence": 0.8777
+        },
+        {
+          "text": "36 x72",
+          "confidence": 0.9072
+        },
+        {
+          "text": "67 x4",
+          "confidence": 0.9087
+        },
+        {
+          "text": "19 x16",
+          "confidence": 0.8067
+        },
+        {
+          "text": "17 x42",
+          "confidence": 0.7854
+        },
+        {
+          "text": "41x55",
+          "confidence": 0.8447
+        },
+        {
+          "text": "14x29",
+          "confidence": 0.7147
+        },
+        {
+          "text": "15 x2",
+          "confidence": 0.819
+        },
+        {
+          "text": "65 x39",
+          "confidence": 0.7428
+        },
+        {
+          "text": "30 x23",
+          "confidence": 0.8664
+        },
+        {
+          "text": "x 82",
+          "confidence": 0.711
+        },
+        {
+          "text": "19 x2",
+          "confidence": 0.917
+        },
+        {
+          "text": "05 x59",
+          "confidence": 0.5758
+        },
+        {
+          "text": "36 x 41",
+          "confidence": 0.6523
+        },
+        {
+          "text": "69 x58",
+          "confidence": 0.7381
+        },
+        {
+          "text": "62x59",
+          "confidence": 0.7671
+        },
+        {
+          "text": "31",
+          "confidence": 0.7312
+        },
+        {
+          "text": "43 x34",
+          "confidence": 0.5559
+        },
+        {
+          "text": "62x94",
+          "confidence": 0.7233
+        },
+        {
+          "text": "‘59 x 62",
+          "confidence": 0.8228
+        },
+        {
+          "text": "60 x 4",
+          "confidence": 0.8244
+        },
+        {
+          "text": "x21",
+          "confidence": 0.8225
+        },
+        {
+          "text": "1x0",
+          "confidence": 0.8446
+        },
+        {
+          "text": "58 x 59",
+          "confidence": 0.8966
+        },
+        {
+          "text": "83x41",
+          "confidence": 0.7356
+        },
+        {
+          "text": "20 x7",
+          "confidence": 0.8556
+        },
+        {
+          "text": "13 x6",
+          "confidence": 0.5501
+        },
+        {
+          "text": "65 x 88",
+          "confidence": 0.7618
+        },
+        {
+          "text": "27x13",
+          "confidence": 0.796
+        },
+        {
+          "text": "90 x 69",
+          "confidence": 0.7902
+        },
+        {
+          "text": "4x2",
+          "confidence": 0.8424
+        },
+        {
+          "text": "7x3",
+          "confidence": 0.9411
+        },
+        {
+          "text": "8x19",
+          "confidence": 0.6524
+        },
+        {
+          "text": "10 x 13",
+          "confidence": 0.8039
+        },
+        {
+          "text": "53 x61",
+          "confidence": 0.7109
+        },
+        {
+          "text": "51 x32",
+          "confidence": 0.8112
+        },
+        {
+          "text": "12x14",
+          "confidence": 0.6771
+        },
+        {
+          "text": "59 x27",
+          "confidence": 0.7854
+        },
+        {
+          "text": "47 x17",
+          "confidence": 0.6769
+        },
+        {
+          "text": "24 x25",
+          "confidence": 0.6376
+        },
+        {
+          "text": "56 x 101",
+          "confidence": 0.7485
+        },
+        {
+          "text": "44 x 60",
+          "confidence": 0.8209
+        },
+        {
+          "text": "87 x34",
+          "confidence": 0.7313
+        },
+        {
+          "text": "41 x45",
+          "confidence": 0.6266
+        },
+        {
+          "text": "32 x 40",
+          "confidence": 0.7968
+        },
+        {
+          "text": "4x6",
+          "confidence": 0.9449
+        },
+        {
+          "text": "26 x10",
+          "confidence": 0.8486
+        },
+        {
+          "text": "9x10",
+          "confidence": 0.9469
+        },
+        {
+          "text": "32 x35",
+          "confidence": 0.7956
+        },
+        {
+          "text": "27 x12",
+          "confidence": 0.7416
+        },
+        {
+          "text": "44x55",
+          "confidence": 0.7613
+        },
+        {
+          "text": "25x0",
+          "confidence": 0.8189
+        },
+        {
+          "text": "=",
+          "confidence": 0.8164
+        },
+        {
+          "text": "=",
+          "confidence": 0.7518
+        },
+        {
+          "text": "1021",
+          "confidence": 0.6732
+        },
+        {
+          "text": "93:",
+          "confidence": 0.7871
+        },
+        {
+          "text": "2064",
+          "confidence": 0.8397
+        },
+        {
+          "text": "762311",
+          "confidence": 0.577
+        },
+        {
+          "text": "77",
+          "confidence": 0.5944
+        },
+        {
+          "text": "8287",
+          "confidence": 0.6009
+        },
+        {
+          "text": "87534",
+          "confidence": 0.799
+        },
+        {
+          "text": "PM.",
+          "confidence": 0.5669
+        },
+        {
+          "text": "10:30 PM",
+          "confidence": 0.7544
+        },
+        {
+          "text": "10:35 PM",
+          "confidence": 0.9313
+        },
+        {
+          "text": "10:40 PM",
+          "confidence": 0.8565
+        },
+        {
+          "text": "10:45 PM",
+          "confidence": 0.9167
+        },
+        {
+          "text": "10:50 PM",
+          "confidence": 0.9145
+        },
+        {
+          "text": "10:55 PM",
+          "confidence": 0.9305
+        },
+        {
+          "text": "11:00 Ph",
+          "confidence": 0.8558
+        }
+      ]
+    },
+    {
+      "seconds": 62.42,
+      "frame": "11-0062.42s.jpg",
+      "lines": [
+        {
+          "text": "Faceless",
+          "confidence": 0.9652
+        },
+        {
+          "text": "aceles",
+          "confidence": 0.5832
+        },
+        {
+          "text": "47",
+          "confidence": 0.9635
+        },
+        {
+          "text": "64",
+          "confidence": 0.9509
+        },
+        {
+          "text": "Fol",
+          "confidence": 0.897
+        },
+        {
+          "text": "g",
+          "confidence": 0.6952
+        },
+        {
+          "text": "Follo",
+          "confidence": 0.8574
+        },
+        {
+          "text": "Message",
+          "confidence": 0.9689
+        },
+        {
+          "text": "Clarity in Chaos",
+          "confidence": 0.9677
+        },
+        {
+          "text": "tT",
+          "confidence": 0.6866
+        },
+        {
+          "text": "FOOTPRINT SE",
+          "confidence": 0.751
+        }
+      ]
+    }
+  ]
+}

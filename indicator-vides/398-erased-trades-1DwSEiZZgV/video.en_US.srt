@@ -1,0 +1,44 @@
+1
+00:00:00,000 --> 00:00:03,041
+One understands this pattern.
+When price reaches a high time
+
+2
+00:00:03,041 --> 00:00:05,841
+frame resistance level and
+leaves a swing low then price
+
+3
+00:00:05,841 --> 00:00:08,881
+fails to revisit it and runs
+through the high creating a
+
+4
+00:00:08,881 --> 00:00:11,841
+shift in market structure. The
+last up close candle is your
+
+5
+00:00:11,841 --> 00:00:15,121
+mitigation block. The theory
+behind it is that institutional
+
+6
+00:00:15,121 --> 00:00:18,081
+traders are selling the trend
+but once it shifts bullish they
+
+7
+00:00:18,081 --> 00:00:20,801
+want to cover their losses at
+that level. If you pair this
+
+8
+00:00:20,801 --> 00:00:23,921
+with an imbalance time of day
+and the strong drawn liquidity
+
+9
+00:00:23,921 --> 00:00:28,001
+you have a high probability
+trade.

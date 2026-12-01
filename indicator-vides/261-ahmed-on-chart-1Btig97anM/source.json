@@ -1,0 +1,24 @@
+{
+  "index": 261,
+  "creator": "Ahmed On Chart",
+  "url": "https://www.facebook.com/share/r/1Btig97anM/",
+  "group": "9:08 AM (19)",
+  "directory": "261-ahmed-on-chart-1Btig97anM",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:13:17.063846+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 1413185,
+    "sha256": "acd88aa86cc055ffe1d32ff554b1d8a5f9c0d883daa3f815852483d1892a88e0",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:13:22.160834+00:00"
+  },
+  "title": "443K views · 4.8K reactions | Comment \"Flow\" to get my orderflow & volume profile free course! Follow @ahmedonchart for more! VWAP Retest Trading Strategy | How to use Anchored VWAP? | Ahmed On Chart",
+  "video_id": "2284167622404498",
+  "duration": 13.653,
+  "resolved_url": "https://m.facebook.com/watch/?v=2284167622404498&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.306083+00:00",
+  "review_method": "manual synthesis of complete machine transcript, caption and original chart evidence"
+}

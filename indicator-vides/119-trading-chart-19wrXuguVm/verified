@@ -1,0 +1,16 @@
+{
+  "status": "verified",
+  "reviewed_at": "2026-11-16T09:42:30.153385+08:00",
+  "scope": "Writeup fidelity to the available local video evidence; not strategy validation or integration approval.",
+  "video_sha256": "5059297c53474a6787fd09d3667a1b3f146d9ddc22eff879b81eb97ec8fe6ec3",
+  "writeup_sha256": "e9ae1e919d87178b8f4d778eda7a5c2ab5f715262451b9c8dec462911db049c8",
+  "evidence": [
+    "video.mp4",
+    "transcript.txt",
+    "frames/index.json",
+    "frames/contact-sheet.jpg",
+    "video.description"
+  ],
+  "method": "Compared the source-specific writeup with the complete saved speech transcript/caption and directly inspected timestamped video frames. Machine transcription uncertainty and missing strategy rules remain explicit.",
+  "review_notes": "Added the displayed Kivon/Koryu credits as source spellings, without silently assigning canonical script IDs."
+}

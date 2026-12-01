@@ -1,0 +1,24 @@
+{
+  "index": 170,
+  "creator": "Myinvestingclub",
+  "url": "https://www.facebook.com/share/r/1AGRqb6xTz/",
+  "group": "8:50 AM (10)",
+  "directory": "170-myinvestingclub-1AGRqb6xTz",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:10:32.007131+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 18919234,
+    "sha256": "53792acbe01da1ee6ac4f81df41edb9dd14c4a1e41f4d525b6f4c8a22e28b3f6",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:10:39.816754+00:00"
+  },
+  "title": "1K views · 77 reactions | 46% in returns while the S&P 500 gained just 12%. A trading bot reportedly tracking congressional stock disclosures has dramatically outperformed the market this year. And the information behind those trades is publicly accessible. Would you ever copy a congressional trading strategy? #congress #congressionaltrading #stockmarket #investing #sp500 | Myinvestingclub",
+  "video_id": "1374680745728854",
+  "duration": 32.083,
+  "resolved_url": "https://m.facebook.com/watch/?v=1374680745728854&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.282155+00:00",
+  "review_method": "manual synthesis of the complete machine transcript and saved source material"
+}

@@ -1,0 +1,136 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T12:53:08.956848+00:00",
+  "language": "en",
+  "language_probability": 0.9981071949005127,
+  "duration": 89.4200625,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.96,
+      "text": "Moving averages. Moving averages are a use. They are powerful to help you understand the context of",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.175
+    },
+    {
+      "start": 4.96,
+      "end": 11.36,
+      "text": "a trend. My favorites are the 34 EMA on the high, the close, and the low. MACD crossovers. I would",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.175
+    },
+    {
+      "start": 11.36,
+      "end": 16.4,
+      "text": "skip MACD crossovers. There are better tools out there with less lag that can help you find",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.175
+    },
+    {
+      "start": 16.4,
+      "end": 22.32,
+      "text": "exhaustion or momentum. Volume profiles. Volume profiles are an absolute use. Volume profiles",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.175
+    },
+    {
+      "start": 22.32,
+      "end": 28.16,
+      "text": "tell you not only where volume is but specifically at what price the volume was. Volume spikes.",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.175
+    },
+    {
+      "start": 28.16,
+      "end": 33.52,
+      "text": "I would skip volume spikes. They don't really give you necessarily indication on direction. Just",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 33.52,
+      "end": 38.96,
+      "text": "attention. Volatility ranges. Volatility ranges are 100% used them. In fact, that's going to give",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 38.96,
+      "end": 43.92,
+      "text": "you one of the most tremendous edges as a trader. Put call ratio. All right. This one might make",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 43.92,
+      "end": 47.92,
+      "text": "me a bit of a heretic, but I would skip the put call ratio. And here's why. When you're looking",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 47.92,
+      "end": 52.32,
+      "text": "at, say, the S&P 500, a group of 500 stocks, and you're looking at the put call ratio of",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 52.32,
+      "end": 57.84,
+      "text": "that index, remember, about 20 stocks have the greatest amount of influence on that index,",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 57.84,
+      "end": 62.32,
+      "text": "because the index is high concentration weighted, and unless the study, like a put-call ratio,",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.068
+    },
+    {
+      "start": 62.32,
+      "end": 67.92,
+      "text": "is also weighted in the same way, it's not really reflecting what's happening inside the S&P in an",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.068
+    },
+    {
+      "start": 67.92,
+      "end": 73.84,
+      "text": "accurate way. Sector rotation analysis? Sector rotation analysis is 100% music. The reason for",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.068
+    },
+    {
+      "start": 73.84,
+      "end": 78.64,
+      "text": "this is because every index is made up of sectors, and all the stocks inside of an index can be",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.068
+    },
+    {
+      "start": 78.64,
+      "end": 82.32,
+      "text": "grouped within these sectors or industries. So if you know which sectors are leading or",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.068
+    },
+    {
+      "start": 82.32,
+      "end": 85.92,
+      "text": "lagging, which are bullish or bearish, you're going to have a better idea of which indices",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.068
+    },
+    {
+      "start": 85.92,
+      "end": 89.2,
+      "text": "are also going to be powered by the stocks that are most important to it.",
+      "avg_logprob": -0.193,
+      "no_speech_prob": 0.019
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+Indicators
+| ale
+&
+lin,
+|
+
+[2.16s frame 01-0002.16s.jpg]
+strategies
+FAVORITES
+Momentum [AlgoAlpha] &
+COMMUNITY
+W Momentum Concepts [AlgoAlpha] &
+Market Momentum in Premium & Di...
+CandelaCharts - Momentum Conce...
+
+[4.32s frame 02-0004.32s.jpg]
+
+[6.48s frame 03-0006.48s.jpg]
+Ov
+
+[8.64s frame 04-0008.64s.jpg]
+CHANGE OF
+1
+|
+
+[10.80s frame 05-0010.80s.jpg]
+CHoCH
+
+[12.96s frame 06-0012.96s.jpg]
+
+[15.12s frame 07-0015.12s.jpg]
+FOLLOW

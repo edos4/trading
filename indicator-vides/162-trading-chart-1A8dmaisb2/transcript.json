@@ -1,0 +1,150 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:20:51.993909+00:00",
+  "language": "en",
+  "language_probability": 0.9986386895179749,
+  "duration": 52.291375,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "Supercharge your analysis with these three free trading view indicators.",
+      "avg_logprob": -0.153,
+      "no_speech_prob": 0.066
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "Here's how to set them up.",
+      "avg_logprob": -0.153,
+      "no_speech_prob": 0.066
+    },
+    {
+      "start": 6.0,
+      "end": 7.0,
+      "text": "Step 1.",
+      "avg_logprob": -0.153,
+      "no_speech_prob": 0.066
+    },
+    {
+      "start": 7.0,
+      "end": 9.0,
+      "text": "Search Fluid Trades SMC Lite.",
+      "avg_logprob": -0.153,
+      "no_speech_prob": 0.066
+    },
+    {
+      "start": 9.0,
+      "end": 10.0,
+      "text": "Go to Settings.",
+      "avg_logprob": -0.153,
+      "no_speech_prob": 0.066
+    },
+    {
+      "start": 10.0,
+      "end": 14.0,
+      "text": "Change supply demand box from 2.5 to 10.",
+      "avg_logprob": -0.153,
+      "no_speech_prob": 0.066
+    },
+    {
+      "start": 14.0,
+      "end": 15.0,
+      "text": "Step 2.",
+      "avg_logprob": -0.153,
+      "no_speech_prob": 0.066
+    },
+    {
+      "start": 15.0,
+      "end": 17.0,
+      "text": "Search for Range Filter Buy and Sell.",
+      "avg_logprob": -0.153,
+      "no_speech_prob": 0.066
+    },
+    {
+      "start": 17.0,
+      "end": 21.0,
+      "text": "In Settings, set Range Multiplier to 2.5.",
+      "avg_logprob": -0.153,
+      "no_speech_prob": 0.066
+    },
+    {
+      "start": 21.0,
+      "end": 25.0,
+      "text": "Then go to the Style tab and disable extra visuals.",
+      "avg_logprob": -0.153,
+      "no_speech_prob": 0.066
+    },
+    {
+      "start": 25.0,
+      "end": 26.0,
+      "text": "Step 3.",
+      "avg_logprob": -0.153,
+      "no_speech_prob": 0.066
+    },
+    {
+      "start": 26.0,
+      "end": 29.0,
+      "text": "Add WADA ATAR Explosion V2.",
+      "avg_logprob": -0.153,
+      "no_speech_prob": 0.066
+    },
+    {
+      "start": 29.0,
+      "end": 30.7,
+      "text": "No changes needed.",
+      "avg_logprob": -0.233,
+      "no_speech_prob": 0.039
+    },
+    {
+      "start": 30.7,
+      "end": 32.3,
+      "text": "Now the setup is ready.",
+      "avg_logprob": -0.233,
+      "no_speech_prob": 0.039
+    },
+    {
+      "start": 32.3,
+      "end": 35.6,
+      "text": "Look for a bullish order block, demand zone.",
+      "avg_logprob": -0.233,
+      "no_speech_prob": 0.039
+    },
+    {
+      "start": 35.6,
+      "end": 37.6,
+      "text": "Wait for price to tap into it.",
+      "avg_logprob": -0.233,
+      "no_speech_prob": 0.039
+    },
+    {
+      "start": 37.6,
+      "end": 42.8,
+      "text": "Watch for a green bar closing above the white line on the Wata Atar Explosion V2.",
+      "avg_logprob": -0.233,
+      "no_speech_prob": 0.039
+    },
+    {
+      "start": 42.8,
+      "end": 44.6,
+      "text": "Enter on the next candle.",
+      "avg_logprob": -0.233,
+      "no_speech_prob": 0.039
+    },
+    {
+      "start": 44.6,
+      "end": 47.6,
+      "text": "Place, stop loss below swing low.",
+      "avg_logprob": -0.233,
+      "no_speech_prob": 0.039
+    },
+    {
+      "start": 47.6,
+      "end": 52.1,
+      "text": "Target 1.2, risk to reward, or the next supply zone.",
+      "avg_logprob": -0.233,
+      "no_speech_prob": 0.039
+    }
+  ]
+}

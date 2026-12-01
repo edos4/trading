@@ -1,0 +1,682 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:19:53.041021+00:00",
+  "language": "en",
+  "language_probability": 0.9992851614952087,
+  "duration": 369.082625,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.56,
+      "text": "Most traders have never even heard of this powerful indicator, but the few who know about it",
+      "avg_logprob": -0.068,
+      "no_speech_prob": 0.047
+    },
+    {
+      "start": 4.56,
+      "end": 9.76,
+      "text": "are using it to identify overbought and oversold conditions with insane precision. What makes",
+      "avg_logprob": -0.068,
+      "no_speech_prob": 0.047
+    },
+    {
+      "start": 9.76,
+      "end": 15.36,
+      "text": "this indicator so powerful is that it doesn't just guess. It also calculates exactly how far price",
+      "avg_logprob": -0.068,
+      "no_speech_prob": 0.047
+    },
+    {
+      "start": 15.36,
+      "end": 20.4,
+      "text": "has deviated from statistical norms, giving you certainty about market extremes. And in this",
+      "avg_logprob": -0.068,
+      "no_speech_prob": 0.047
+    },
+    {
+      "start": 20.4,
+      "end": 24.24,
+      "text": "video, I'm going to reveal this hidden indicator to you, show you the best settings,",
+      "avg_logprob": -0.068,
+      "no_speech_prob": 0.047
+    },
+    {
+      "start": 24.24,
+      "end": 28.0,
+      "text": "and give you three powerful applications that will change how you trade forever.",
+      "avg_logprob": -0.068,
+      "no_speech_prob": 0.047
+    },
+    {
+      "start": 28.0,
+      "end": 31.68,
+      "text": "Let's get into it. First, head over to TradingView and pull up any chart you want.",
+      "avg_logprob": -0.152,
+      "no_speech_prob": 0.07
+    },
+    {
+      "start": 31.68,
+      "end": 36.24,
+      "text": "I'm using the 4-hour time frame on Eurodollar, but this works on any market, any time frame.",
+      "avg_logprob": -0.152,
+      "no_speech_prob": 0.07
+    },
+    {
+      "start": 36.24,
+      "end": 41.12,
+      "text": "Click on Indicators and type in RollingZScoreTrend. Make sure you select the one by Quantalgo.",
+      "avg_logprob": -0.152,
+      "no_speech_prob": 0.07
+    },
+    {
+      "start": 41.12,
+      "end": 45.36,
+      "text": "Now this isn't your typical overbought, oversold indicator. This is pure science.",
+      "avg_logprob": -0.152,
+      "no_speech_prob": 0.07
+    },
+    {
+      "start": 45.36,
+      "end": 49.68,
+      "text": "Unlike RSI and Stochastic, which use arbitrary levels like 70 and 30,",
+      "avg_logprob": -0.152,
+      "no_speech_prob": 0.07
+    },
+    {
+      "start": 49.68,
+      "end": 54.88,
+      "text": "the ZScore uses the actual statistical formula that transforms current price into standardized",
+      "avg_logprob": -0.152,
+      "no_speech_prob": 0.07
+    },
+    {
+      "start": 54.88,
+      "end": 58.92,
+      "text": "scores showing exactly how many standard deviations you are from the mean.",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.159
+    },
+    {
+      "start": 58.92,
+      "end": 60.76,
+      "text": "What makes this indicator so powerful?",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.159
+    },
+    {
+      "start": 60.76,
+      "end": 64.76,
+      "text": "You might be thinking first, you've got the Z-score line that shows price deviation from",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.159
+    },
+    {
+      "start": 64.76,
+      "end": 68.84,
+      "text": "statistical norms, with background momentum columns showing the rate of change in these",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.159
+    },
+    {
+      "start": 68.84,
+      "end": 69.84,
+      "text": "deviations.",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.159
+    },
+    {
+      "start": 69.84,
+      "end": 74.94,
+      "text": "So when the Z-score reaches plus 2.0 or higher, you're looking at significant overextension",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.159
+    },
+    {
+      "start": 74.94,
+      "end": 77.36,
+      "text": "that occurs less than 5% of the time.",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.159
+    },
+    {
+      "start": 77.36,
+      "end": 81.8,
+      "text": "But when it drops to negative 2.0 or lower, you're seeing mathematical oversold conditions",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.159
+    },
+    {
+      "start": 81.8,
+      "end": 83.6,
+      "text": "with high reversal probability.",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.159
+    },
+    {
+      "start": 83.6,
+      "end": 88.16,
+      "text": "Next is the momentum columns that show you the acceleration and deceleration of statistical",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 88.16,
+      "end": 89.76,
+      "text": "deviations in real time.",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 89.76,
+      "end": 93.44,
+      "text": "Now to unlock the full power of this tool, let's get your settings right.",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 93.44,
+      "end": 96.0,
+      "text": "Double click on the indicator to access the settings panel.",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 96.0,
+      "end": 99.68,
+      "text": "You'll see the look back period, which determines how many bars are used to calculate",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 99.68,
+      "end": 102.0,
+      "text": "the rolling mean and standard deviation.",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 102.0,
+      "end": 106.68,
+      "text": "For most timeframes, I recommend setting this to 50 as this captures enough statistical",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 106.68,
+      "end": 110.28,
+      "text": "data to be meaningful without including outdated information.",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 110.28,
+      "end": 114.92,
+      "text": "Enable the info table to display real-time z-score values for the EMA smoothing length",
+      "avg_logprob": -0.182,
+      "no_speech_prob": 0.067
+    },
+    {
+      "start": 114.92,
+      "end": 121.9,
+      "text": "I recommend you set it to 3 as this applies light smoothing to reduce noise while maintaining responsiveness to genuine statistical signals",
+      "avg_logprob": -0.182,
+      "no_speech_prob": 0.067
+    },
+    {
+      "start": 121.9,
+      "end": 126.96,
+      "text": "Then under the style tab enable the show momentum columns option once that's done click okay",
+      "avg_logprob": -0.182,
+      "no_speech_prob": 0.067
+    },
+    {
+      "start": 126.96,
+      "end": 131.02,
+      "text": "Most traders struggle because they rely on random signals without a clear system",
+      "avg_logprob": -0.182,
+      "no_speech_prob": 0.067
+    },
+    {
+      "start": 131.02,
+      "end": 136.88,
+      "text": "That's why we focus on structured strategies and automation so you can study how these tools work step-by-step",
+      "avg_logprob": -0.182,
+      "no_speech_prob": 0.067
+    },
+    {
+      "start": 136.88,
+      "end": 141.52,
+      "text": "step without guesswork or emotions. If you want to learn more and see exactly how these",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.236
+    },
+    {
+      "start": 141.52,
+      "end": 145.84,
+      "text": "strategies are applied in real market conditions, click the first link in the description.",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.236
+    },
+    {
+      "start": 145.84,
+      "end": 150.24,
+      "text": "Now let me show you three applications of this statistical powerhouse. One for statistical",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.236
+    },
+    {
+      "start": 150.24,
+      "end": 155.28,
+      "text": "mean reversion. This is where the Z score truly shines because it gives you mathematical precision",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.236
+    },
+    {
+      "start": 155.28,
+      "end": 159.68,
+      "text": "about reversal probability. Wait for the Z score to reach extreme territory either above",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.236
+    },
+    {
+      "start": 159.68,
+      "end": 165.68,
+      "text": "plus 2.0 or below minus 2.0. As these readings indicate price has deviated more than two",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.236
+    },
+    {
+      "start": 165.68,
+      "end": 171.12,
+      "text": "standard deviations from its statistical mean, which occurs less than 5% of the time historically.",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.133
+    },
+    {
+      "start": 171.12,
+      "end": 172.44,
+      "text": "But don't enter immediately.",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.133
+    },
+    {
+      "start": 172.44,
+      "end": 174.92,
+      "text": "You want to watch the momentum columns for confirmation.",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.133
+    },
+    {
+      "start": 174.92,
+      "end": 179.38,
+      "text": "When you see red momentum columns while the Z score is above plus 2.0, it is a signal",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.133
+    },
+    {
+      "start": 179.38,
+      "end": 183.26,
+      "text": "that the statistical deviation is decelerating, perfect for short entries.",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.133
+    },
+    {
+      "start": 183.26,
+      "end": 187.52,
+      "text": "But when you see green momentum columns while the Z score is below minus 2.0, it",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.133
+    },
+    {
+      "start": 187.52,
+      "end": 190.96,
+      "text": "indicates bullish momentum building from oversold conditions.",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.133
+    },
+    {
+      "start": 190.96,
+      "end": 194.5,
+      "text": "Enter your reversal trade when momentum confirms the statistical extreme.",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.133
+    },
+    {
+      "start": 194.5,
+      "end": 199.3,
+      "text": "Release your stops at a 2.5 Z-score level or higher and target the zero line, statistical",
+      "avg_logprob": -0.162,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 199.3,
+      "end": 201.3,
+      "text": "mean, for your first take profit.",
+      "avg_logprob": -0.162,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 201.3,
+      "end": 204.06,
+      "text": "2.",
+      "avg_logprob": -0.162,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 204.06,
+      "end": 207.9,
+      "text": "For Momentum Divergence Detection This advanced application uses statistical",
+      "avg_logprob": -0.162,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 207.9,
+      "end": 211.46,
+      "text": "analysis to spot divergences before they become obvious.",
+      "avg_logprob": -0.162,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 211.46,
+      "end": 215.42,
+      "text": "Start by monitoring both the Z-score line and the momentum columns for conflicting",
+      "avg_logprob": -0.162,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 215.42,
+      "end": 216.42,
+      "text": "signals.",
+      "avg_logprob": -0.162,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 216.42,
+      "end": 219.94,
+      "text": "When price makes new highs but the Z-score shows lower peaks, you're seeing statistical",
+      "avg_logprob": -0.162,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 219.94,
+      "end": 223.02,
+      "text": "divergence, which means the move is losing mathematical strength.",
+      "avg_logprob": -0.162,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 223.02,
+      "end": 227.58,
+      "text": "The momentum columns will often confirm this by showing weaker green readings despite higher",
+      "avg_logprob": -0.145,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 227.58,
+      "end": 232.88,
+      "text": "prices, giving you early warning of trend exhaustion 10 to 15 candles before traditional indicators",
+      "avg_logprob": -0.145,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 232.88,
+      "end": 233.88,
+      "text": "catch it.",
+      "avg_logprob": -0.145,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 233.88,
+      "end": 238.34,
+      "text": "For bearish divergence, watch for price making lower lows while Z-score shows higher lows,",
+      "avg_logprob": -0.145,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 238.34,
+      "end": 240.92,
+      "text": "which indicates that the statistical decline is weakening.",
+      "avg_logprob": -0.145,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 240.92,
+      "end": 244.56,
+      "text": "The momentum columns will confirm this by showing weaker red readings, three for",
+      "avg_logprob": -0.145,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 244.56,
+      "end": 246.44,
+      "text": "trend strength qualification.",
+      "avg_logprob": -0.145,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 246.44,
+      "end": 250.46,
+      "text": "This is the most sophisticated application that separates professional statistical traders",
+      "avg_logprob": -0.145,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 250.46,
+      "end": 251.46,
+      "text": "from amateurs.",
+      "avg_logprob": -0.145,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 251.46,
+      "end": 255.22,
+      "text": "the Z-score to qualify trend strength rather than just identify reversals.",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.118
+    },
+    {
+      "start": 255.22,
+      "end": 260.66,
+      "text": "Now, when Z-score consistently stays above plus 1.0 with strong green momentum columns,",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.118
+    },
+    {
+      "start": 260.66,
+      "end": 264.98,
+      "text": "you know you're in a statistically confirmed uptrend. Price is maintaining positive deviation",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.118
+    },
+    {
+      "start": 264.98,
+      "end": 268.74,
+      "text": "from the mean with accelerating momentum, perfect for trend following strategies.",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.118
+    },
+    {
+      "start": 268.74,
+      "end": 272.42,
+      "text": "But here's a pro tip. Use multiple timeframes for statistical confluence.",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.118
+    },
+    {
+      "start": 272.42,
+      "end": 276.82,
+      "text": "When both 1-hour and 4-hour Z-scores show extreme readings in the same direction,",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.118
+    },
+    {
+      "start": 276.82,
+      "end": 280.9,
+      "text": "you're looking at multi-timeframe statistical alignment. These setups have the highest",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.118
+    },
+    {
+      "start": 280.9,
+      "end": 285.38,
+      "text": "probability of success, because they're validated across different time horizons.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.204
+    },
+    {
+      "start": 285.38,
+      "end": 289.0,
+      "text": "Before I show you the next strategy, remember this, learning indicators is one thing, but",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.204
+    },
+    {
+      "start": 289.0,
+      "end": 292.7,
+      "text": "applying them within a structured process is what really matters.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.204
+    },
+    {
+      "start": 292.7,
+      "end": 296.54,
+      "text": "That's exactly why we've created a place where you can review these strategies, see",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.204
+    },
+    {
+      "start": 296.54,
+      "end": 300.04,
+      "text": "live examples, and study them in real market conditions.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.204
+    },
+    {
+      "start": 300.04,
+      "end": 303.86,
+      "text": "Just click the first link in the description whenever you're ready to explore further.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.204
+    },
+    {
+      "start": 303.86,
+      "end": 308.62,
+      "text": "For forex pairs, set look back, period to 60 for major pairs, and EMA smoothing",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.204
+    },
+    {
+      "start": 308.62,
+      "end": 309.62,
+      "text": "to 3.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.204
+    },
+    {
+      "start": 309.62,
+      "end": 314.22,
+      "text": "Because 4x markets have unique properties during session overlaps, so longer look back",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.096
+    },
+    {
+      "start": 314.22,
+      "end": 316.7,
+      "text": "periods capture more meaningful deviations.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.096
+    },
+    {
+      "start": 316.7,
+      "end": 323.14,
+      "text": "Also, use plus or minus 1.8 as your extreme thresholds instead of plus or minus 2.0 as",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.096
+    },
+    {
+      "start": 323.14,
+      "end": 326.34,
+      "text": "4x tends to mean revert faster than other markets.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.096
+    },
+    {
+      "start": 326.34,
+      "end": 331.86,
+      "text": "For crypto, reduce the look back period to 30 and increase the extreme thresholds 2.5.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.096
+    },
+    {
+      "start": 331.86,
+      "end": 336.08,
+      "text": "Crypto has higher baseline volatility, so you need shorter periods to capture relevant",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.096
+    },
+    {
+      "start": 336.08,
+      "end": 339.18,
+      "text": "statistical data and higher thresholds to filter noise.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.096
+    },
+    {
+      "start": 339.18,
+      "end": 344.14,
+      "text": "The 24-7 nature of crypto means statistical patterns can persist longer than traditional",
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 344.14,
+      "end": 345.14,
+      "text": "markets.",
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 345.14,
+      "end": 349.88,
+      "text": "For gold, use a look-back period of 40 with standard plus or minus 2.0 thresholds.",
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 349.88,
+      "end": 354.7,
+      "text": "Gold shows excellent statistical mean reversion during Asian sessions, particularly when Z-score",
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 354.7,
+      "end": 356.34,
+      "text": "exceeds extreme levels.",
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 356.34,
+      "end": 362.22,
+      "text": "For stocks, set look-back period to 50 with plus or minus 1.6 thresholds for SPY and",
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 362.22,
+      "end": 367.06,
+      "text": "QQQ because stocks have the cleanest patterns, especially during regular trading hours.",
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 367.06,
+      "end": 369.06,
+      "text": "Thanks for watching and I'll see you in the next one.",
+      "avg_logprob": -0.171,
+      "no_speech_prob": 0.008
+    }
+  ]
+}

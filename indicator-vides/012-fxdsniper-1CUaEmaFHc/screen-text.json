@@ -1,0 +1,335 @@
+{
+  "method": "RapidOCR; sampled frames; confidence >= 0.70",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "WILD MARKETS",
+          "confidence": 0.9954
+        },
+        {
+          "text": "05:29:41",
+          "confidence": 1.0
+        }
+      ]
+    },
+    {
+      "seconds": 5.73,
+      "frame": "01-0005.73s.jpg",
+      "lines": [
+        {
+          "text": "WILD MARKETS",
+          "confidence": 0.989
+        },
+        {
+          "text": "05:29:48",
+          "confidence": 0.9999
+        },
+        {
+          "text": "WILD MARKETS",
+          "confidence": 0.9817
+        },
+        {
+          "text": "Episode one: the 5:30 prèdator",
+          "confidence": 0.9637
+        },
+        {
+          "text": "and the gold market is quiet",
+          "confidence": 0.9886
+        }
+      ]
+    },
+    {
+      "seconds": 11.46,
+      "frame": "02-0011.46s.jpg",
+      "lines": [
+        {
+          "text": "WILD MARKETS",
+          "confidence": 0.9964
+        },
+        {
+          "text": "05:29:55",
+          "confidence": 1.0
+        },
+        {
+          "text": "-59.",
+          "confidence": 0.9985
+        },
+        {
+          "text": "Small candles,",
+          "confidence": 0.9999
+        }
+      ]
+    },
+    {
+      "seconds": 17.2,
+      "frame": "03-0017.20s.jpg",
+      "lines": [
+        {
+          "text": "WILD MARKETS",
+          "confidence": 0.9946
+        },
+        {
+          "text": "05:30:00",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Then at five thirty it arrives.",
+          "confidence": 0.9728
+        }
+      ]
+    },
+    {
+      "seconds": 22.93,
+      "frame": "04-0022.93s.jpg",
+      "lines": [
+        {
+          "text": "WILD MARKETS",
+          "confidence": 0.983
+        },
+        {
+          "text": "05:30:00",
+          "confidence": 0.9999
+        },
+        {
+          "text": "The Volume Injection",
+          "confidence": 1.0
+        },
+        {
+          "text": "Aurum injectio · 05:30, London",
+          "confidence": 0.969
+        },
+        {
+          "text": "released in a single breath.",
+          "confidence": 0.9999
+        }
+      ]
+    },
+    {
+      "seconds": 28.66,
+      "frame": "05-0028.66s.jpg",
+      "lines": [
+        {
+          "text": "WILD MARKETS",
+          "confidence": 0.9929
+        },
+        {
+          "text": "Monday",
+          "confidence": 1.0
+        },
+        {
+          "text": "-43.14 (-1.05%)-4,314",
+          "confidence": 0.9828
+        },
+        {
+          "text": "-431",
+          "confidence": 0.9997
+        },
+        {
+          "text": "PIPS",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Four hundred and thirty one pips.",
+          "confidence": 0.9994
+        }
+      ]
+    },
+    {
+      "seconds": 34.39,
+      "frame": "06-0034.39s.jpg",
+      "lines": [
+        {
+          "text": "WILD MARKETS",
+          "confidence": 0.9943
+        },
+        {
+          "text": "Tuesday",
+          "confidence": 0.9999
+        },
+        {
+          "text": "-1,143",
+          "confidence": 0.9989
+        },
+        {
+          "text": "PIPS",
+          "confidence": 0.9999
+        },
+        {
+          "text": "and barely a pause.",
+          "confidence": 0.9997
+        }
+      ]
+    },
+    {
+      "seconds": 40.12,
+      "frame": "07-0040.12s.jpg",
+      "lines": [
+        {
+          "text": "WILD MARKETS",
+          "confidence": 0.9929
+        },
+        {
+          "text": "Wednesday",
+          "confidence": 1.0
+        },
+        {
+          "text": "13.30 (0.33%) 1,330",
+          "confidence": 0.9908
+        },
+        {
+          "text": "-97.97(-2.41%)-9,797",
+          "confidence": 0.995
+        },
+        {
+          "text": "+133",
+          "confidence": 0.9994
+        },
+        {
+          "text": "PIPS",
+          "confidence": 0.9999
+        },
+        {
+          "text": "up to draw the buyers in,",
+          "confidence": 0.9997
+        }
+      ]
+    },
+    {
+      "seconds": 45.86,
+      "frame": "08-0045.86s.jpg",
+      "lines": [
+        {
+          "text": "WILD MARKETS",
+          "confidence": 0.9961
+        },
+        {
+          "text": "Thursday",
+          "confidence": 0.9999
+        },
+        {
+          "text": "-59.13 (-1.48%) -5,913",
+          "confidence": 0.9583
+        },
+        {
+          "text": "-367",
+          "confidence": 0.917
+        },
+        {
+          "text": "PIPS",
+          "confidence": 0.9999
+        },
+        {
+          "text": "five hundred and ninety one.",
+          "confidence": 0.9654
+        }
+      ]
+    },
+    {
+      "seconds": 51.59,
+      "frame": "09-0051.59s.jpg",
+      "lines": [
+        {
+          "text": "WILD MARKETS",
+          "confidence": 0.997
+        },
+        {
+          "text": "Friday",
+          "confidence": 1.0
+        },
+        {
+          "text": "-28.48 (-0.73%)-2,848",
+          "confidence": 0.9848
+        },
+        {
+          "text": "-285",
+          "confidence": 0.9819
+        },
+        {
+          "text": "PIPS",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Two hundred and eighty five.",
+          "confidence": 0.9925
+        }
+      ]
+    },
+    {
+      "seconds": 57.32,
+      "frame": "10-0057.32s.jpg",
+      "lines": [
+        {
+          "text": "WILD MARKETS",
+          "confidence": 0.9902
+        },
+        {
+          "text": "3,563",
+          "confidence": 0.9914
+        },
+        {
+          "text": "PIPS· FIVE MORNINGS",
+          "confidence": 0.9561
+        },
+        {
+          "text": "Five mornings.",
+          "confidence": 0.9991
+        },
+        {
+          "text": "Five hunts.",
+          "confidence": 1.0
+        },
+        {
+          "text": "three pips.",
+          "confidence": 0.9999
+        }
+      ]
+    },
+    {
+      "seconds": 63.05,
+      "frame": "11-0063.05s.jpg",
+      "lines": [
+        {
+          "text": "WILD MARKETS",
+          "confidence": 0.9857
+        },
+        {
+          "text": "simplyNollow it,",
+          "confidence": 0.9463
+        },
+        {
+          "text": "The survivors simply follow it.",
+          "confidence": 0.9968
+        }
+      ]
+    },
+    {
+      "seconds": 68.78,
+      "frame": "12-0068.78s.jpg",
+      "lines": [
+        {
+          "text": "OR...",
+          "confidence": 0.9983
+        },
+        {
+          "text": "JUST USE MY",
+          "confidence": 0.9858
+        },
+        {
+          "text": "INDICATOR",
+          "confidence": 0.9999
+        },
+        {
+          "text": "LINK IN BIO",
+          "confidence": 0.9754
+        },
+        {
+          "text": "@fxdsniper",
+          "confidence": 0.9999
+        }
+      ]
+    }
+  ]
+}

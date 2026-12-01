@@ -1,0 +1,87 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T12:58:07.097448+00:00",
+  "language": "en",
+  "language_probability": 0.9987913966178894,
+  "duration": 47.1365,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.0,
+      "text": "Those long wicks at the top aren't noise. They're a cell zone, and most traders ignore them.",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 6.0,
+      "end": 14.0,
+      "text": "On the 5 minute chart, XAUUSD runs into the old high and leaves long upper wicks while the bodies close lower.",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 14.0,
+      "end": 18.0,
+      "text": "Those wicks took the buy side liquidity above the high.",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 18.0,
+      "end": 23.0,
+      "text": "Mark from the highest body to the top of the wicks. That's the rejection block.",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 23.0,
+      "end": 29.0,
+      "text": "But here's what nobody tells you. Price usually comes back to the wicks one more time before it falls.",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 29.0,
+      "end": 30.52,
+      "text": "So where do you get in?",
+      "avg_logprob": -0.196,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 30.52,
+      "end": 34.6,
+      "text": "At the middle of the rejection block, when price taps back into it.",
+      "avg_logprob": -0.196,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 34.6,
+      "end": 35.4,
+      "text": "Short.",
+      "avg_logprob": -0.196,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 35.4,
+      "end": 37.56,
+      "text": "Stop loss above the wick high.",
+      "avg_logprob": -0.196,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 37.56,
+      "end": 40.84,
+      "text": "Take profit at the sell side liquidity below the low.",
+      "avg_logprob": -0.196,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 40.84,
+      "end": 42.2,
+      "text": "Take profit hit.",
+      "avg_logprob": -0.196,
+      "no_speech_prob": 0.006
+    }
+  ]
+}

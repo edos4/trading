@@ -1,0 +1,24 @@
+{
+  "index": 280,
+  "creator": "Ashish Kumar",
+  "url": "https://www.facebook.com/share/r/19mT5gMxGA/",
+  "group": "9:09 AM (18)",
+  "directory": "280-ashish-kumar-19mT5gMxGA",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:15:01.625189+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 1028833,
+    "sha256": "1f414f2501867122c9aa1ae8206149abf56864bd1d1002dc6e30c1db2a8a5e0f",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:15:09.365417+00:00"
+  },
+  "title": "91K views · 270 reactions | Vvap with ema#reels #trading #stockmarket #cryptocurrency #trader | Ashish Kumar",
+  "video_id": "2506189209858483",
+  "duration": 6.756,
+  "resolved_url": "https://m.facebook.com/watch/?v=2506189209858483&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.311346+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

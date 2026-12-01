@@ -1,0 +1,413 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "hi",
+          "confidence": 0.6883
+        },
+        {
+          "text": "Entry: 1.06",
+          "confidence": 0.9584
+        }
+      ]
+    },
+    {
+      "seconds": 5.41,
+      "frame": "01-0005.41s.jpg",
+      "lines": [
+        {
+          "text": "TRADING",
+          "confidence": 0.9543
+        },
+        {
+          "text": "@)",
+          "confidence": 0.6402
+        },
+        {
+          "text": "| 1.06462",
+          "confidence": 0.8941
+        },
+        {
+          "text": "TP2: 1.063377",
+          "confidence": 0.8404
+        },
+        {
+          "text": "1.062117",
+          "confidence": 0.7548
+        },
+        {
+          "text": "\"|",
+          "confidence": 0.6053
+        },
+        {
+          "text": "lk",
+          "confidence": 0.6149
+        },
+        {
+          "text": "Entry: 1.06086",
+          "confidence": 0.9576
+        },
+        {
+          "text": "SL: 1.05898",
+          "confidence": 0.966
+        }
+      ]
+    },
+    {
+      "seconds": 10.81,
+      "frame": "02-0010.81s.jpg",
+      "lines": [
+        {
+          "text": "TradelQ",
+          "confidence": 0.9236
+        },
+        {
+          "text": "Inputs",
+          "confidence": 0.9583
+        },
+        {
+          "text": "Style",
+          "confidence": 0.9609
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9651
+        },
+        {
+          "text": "SUPPLY & DEMAND",
+          "confidence": 0.9424
+        },
+        {
+          "text": "Enable",
+          "confidence": 0.9491
+        },
+        {
+          "text": "Time Frame",
+          "confidence": 0.9618
+        },
+        {
+          "text": "1 second",
+          "confidence": 0.9372
+        },
+        {
+          "text": "5 seconds",
+          "confidence": 0.9659
+        },
+        {
+          "text": "Supply & Der",
+          "confidence": 0.9393
+        },
+        {
+          "text": "Body",
+          "confidence": 0.9661
+        },
+        {
+          "text": "10 seconds",
+          "confidence": 0.9577
+        },
+        {
+          "text": "15 seconds",
+          "confidence": 0.9559
+        },
+        {
+          "text": "Max Supply é",
+          "confidence": 0.9109
+        },
+        {
+          "text": ">",
+          "confidence": 0.933
+        },
+        {
+          "text": "3",
+          "confidence": 0.9697
+        },
+        {
+          "text": "30 seconds",
+          "confidence": 0.9617
+        },
+        {
+          "text": "Supply Color",
+          "confidence": 0.9649
+        },
+        {
+          "text": "1 minute",
+          "confidence": 0.958
+        },
+        {
+          "text": "—",
+          "confidence": 0.6578
+        },
+        {
+          "text": "Demand Colc",
+          "confidence": 0.9199
+        },
+        {
+          "text": "3 minutes",
+          "confidence": 0.9632
+        },
+        {
+          "text": "5 minutes",
+          "confidence": 0.8396
+        },
+        {
+          "text": "TREND LINES",
+          "confidence": 0.9653
+        },
+        {
+          "text": "15 minutes",
+          "confidence": 0.9535
+        },
+        {
+          "text": "30 minutes",
+          "confidence": 0.966
+        },
+        {
+          "text": "Trend Lines",
+          "confidence": 0.968
+        },
+        {
+          "text": "Disabled",
+          "confidence": 0.9656
+        },
+        {
+          "text": "45 minutes",
+          "confidence": 0.965
+        },
+        {
+          "text": "1 hour",
+          "confidence": 0.9597
+        },
+        {
+          "text": "Wick",
+          "confidence": 0.9623
+        },
+        {
+          "text": "Style",
+          "confidence": 0.9595
+        },
+        {
+          "text": "2 hours",
+          "confidence": 0.9655
+        },
+        {
+          "text": "Two Touch Le",
+          "confidence": 0.8892
+        },
+        {
+          "text": "4 hours",
+          "confidence": 0.9637
+        },
+        {
+          "text": "Two Touch M",
+          "confidence": 0.9433
+        },
+        {
+          "text": "1 day",
+          "confidence": 0.9545
+        },
+        {
+          "text": "Up Trend",
+          "confidence": 0.963
+        },
+        {
+          "text": "1 week",
+          "confidence": 0.9666
+        },
+        {
+          "text": "1 month",
+          "confidence": 0.9311
+        }
+      ]
+    },
+    {
+      "seconds": 16.22,
+      "frame": "03-0016.22s.jpg",
+      "lines": [
+        {
+          "text": "TradelQ",
+          "confidence": 0.9035
+        },
+        {
+          "text": "Inputs",
+          "confidence": 0.9649
+        },
+        {
+          "text": "Style",
+          "confidence": 0.961
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9659
+        },
+        {
+          "text": "Max Order Blocks",
+          "confidence": 0.9612
+        },
+        {
+          "text": "Time Frame",
+          "confidence": 0.964
+        },
+        {
+          "text": "1 hour",
+          "confidence": 0.9642
+        },
+        {
+          "text": "Order Block Lookback",
+          "confidence": 0.9404
+        },
+        {
+          "text": "Order Blocks |",
+          "confidence": 0.8738
+        },
+        {
+          "text": "SIGNAL",
+          "confidence": 0.9608
+        },
+        {
+          "text": "Enable Signals",
+          "confidence": 0.9506
+        },
+        {
+          "text": "Trade Frequency",
+          "confidence": 0.9581
+        },
+        {
+          "text": "High",
+          "confidence": 0.9685
+        },
+        {
+          "text": "Signal Filter",
+          "confidence": 0.9641
+        },
+        {
+          "text": "Direction",
+          "confidence": 0.9648
+        },
+        {
+          "text": "Both",
+          "confidence": 0.9655
+        },
+        {
+          "text": "Price Reference",
+          "confidence": 0.9608
+        },
+        {
+          "text": "Wick",
+          "confidence": 0.9637
+        },
+        {
+          "text": "Wait for Exit",
+          "confidence": 0.9642
+        },
+        {
+          "text": "TP1",
+          "confidence": 0.6266
+        },
+        {
+          "text": "Risk to Reward FIL TER",
+          "confidence": 0.9019
+        },
+        {
+          "text": "Trade Range Multiplier",
+          "confidence": 0.961
+        },
+        {
+          "text": "v Dynamic Range",
+          "confidence": 0.8811
+        },
+        {
+          "text": "Trend Candles",
+          "confidence": 0.9611
+        }
+      ]
+    },
+    {
+      "seconds": 21.63,
+      "frame": "04-0021.63s.jpg",
+      "lines": [
+        {
+          "text": "TRADING",
+          "confidence": 0.9583
+        },
+        {
+          "text": "in",
+          "confidence": 0.624
+        },
+        {
+          "text": "FIRST",
+          "confidence": 0.958
+        }
+      ]
+    },
+    {
+      "seconds": 27.04,
+      "frame": "05-0027.04s.jpg",
+      "lines": [
+        {
+          "text": "Time Frame",
+          "confidence": 0.966
+        },
+        {
+          "text": "15 30 60 120 240 D",
+          "confidence": 0.9523
+        },
+        {
+          "text": "Momentum Score 47",
+          "confidence": 0.962
+        },
+        {
+          "text": "POSITIVE",
+          "confidence": 0.9536
+        },
+        {
+          "text": "MOMENTUM",
+          "confidence": 0.962
+        },
+        {
+          "text": "POSITIVE",
+          "confidence": 0.9558
+        }
+      ]
+    },
+    {
+      "seconds": 32.44,
+      "frame": "06-0032.44s.jpg",
+      "lines": [
+        {
+          "text": "~",
+          "confidence": 0.651
+        },
+        {
+          "text": "Entry: 1.09599",
+          "confidence": 0.9661
+        },
+        {
+          "text": "STOP",
+          "confidence": 0.969
+        }
+      ]
+    },
+    {
+      "seconds": 37.85,
+      "frame": "07-0037.85s.jpg",
+      "lines": [
+        {
+          "text": "th",
+          "confidence": 0.7615
+        },
+        {
+          "text": "00809",
+          "confidence": 0.603
+        },
+        {
+          "text": "PRICE",
+          "confidence": 0.9631
+        }
+      ]
+    }
+  ]
+}

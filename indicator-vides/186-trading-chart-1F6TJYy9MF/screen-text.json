@@ -1,0 +1,481 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "TRADING",
+          "confidence": 0.9641
+        },
+        {
+          "text": "THGLINE HERE",
+          "confidence": 0.8372
+        },
+        {
+          "text": "|",
+          "confidence": 0.6555
+        },
+        {
+          "text": "ll",
+          "confidence": 0.6803
+        },
+        {
+          "text": "|",
+          "confidence": 0.606
+        },
+        {
+          "text": "1312.5",
+          "confidence": 0.9535
+        },
+        {
+          "text": "Target: 0.5 (0.15%) 5, Amount",
+          "confidence": 0.9593
+        },
+        {
+          "text": "Closed",
+          "confidence": 0.9683
+        },
+        {
+          "text": "0.5, Qty: 625",
+          "confidence": 0.9622
+        },
+        {
+          "text": "Risk/ Reward Ratio",
+          "confidence": 0.9538
+        },
+        {
+          "text": "1.25",
+          "confidence": 0.9525
+        }
+      ]
+    },
+    {
+      "seconds": 6.22,
+      "frame": "01-0006.22s.jpg",
+      "lines": [
+        {
+          "text": "UU",
+          "confidence": 0.9629
+        },
+        {
+          "text": "Indicators, Metrics & Strate",
+          "confidence": 0.9456
+        },
+        {
+          "text": "ies",
+          "confidence": 0.9671
+        },
+        {
+          "text": "TRADING",
+          "confidence": 0.9558
+        },
+        {
+          "text": "HER",
+          "confidence": 0.9674
+        },
+        {
+          "text": "Average Dire",
+          "confidence": 0.9563
+        },
+        {
+          "text": "My scripts",
+          "confidence": 0.9575
+        },
+        {
+          "text": "Linear Regre",
+          "confidence": 0.9293
+        },
+        {
+          "text": "Technicals",
+          "confidence": 0.9635
+        },
+        {
+          "text": "% Market Struc",
+          "confidence": 0.9031
+        },
+        {
+          "text": "dif]",
+          "confidence": 0.6508
+        },
+        {
+          "text": "Financials",
+          "confidence": 0.9657
+        },
+        {
+          "text": "Range Filter",
+          "confidence": 0.9674
+        },
+        {
+          "text": "Community Scripts",
+          "confidence": 0.9595
+        },
+        {
+          "text": "UT Bot Alert:",
+          "confidence": 0.9394
+        },
+        {
+          "text": "Volume Base",
+          "confidence": 0.9683
+        },
+        {
+          "text": "STRATEGY",
+          "confidence": 0.961
+        },
+        {
+          "text": "@",
+          "confidence": 0.6715
+        }
+      ]
+    },
+    {
+      "seconds": 12.44,
+      "frame": "02-0012.44s.jpg",
+      "lines": [
+        {
+          "text": "oo",
+          "confidence": 0.7851
+        },
+        {
+          "text": "AA",
+          "confidence": 0.9577
+        },
+        {
+          "text": "MACD",
+          "confidence": 0.9152
+        },
+        {
+          "text": "Inputs",
+          "confidence": 0.9327
+        },
+        {
+          "text": "Style",
+          "confidence": 0.9664
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9682
+        },
+        {
+          "text": "Timeframe Chart",
+          "confidence": 0.8908
+        },
+        {
+          "text": "TRADING",
+          "confidence": 0.9581
+        },
+        {
+          "text": "THGLINE HERE",
+          "confidence": 0.8157
+        },
+        {
+          "text": "v Gaps",
+          "confidence": 0.8693
+        },
+        {
+          "text": "Fast Length",
+          "confidence": 0.9645
+        },
+        {
+          "text": "Slow Length",
+          "confidence": 0.9664
+        },
+        {
+          "text": "Source",
+          "confidence": 0.966
+        },
+        {
+          "text": "close",
+          "confidence": 0.9692
+        },
+        {
+          "text": "Signal Smoothing",
+          "confidence": 0.9671
+        },
+        {
+          "text": "9",
+          "confidence": 0.9687
+        },
+        {
+          "text": "EMA",
+          "confidence": 0.9671
+        },
+        {
+          "text": "Oscillator MA Type",
+          "confidence": 0.9619
+        },
+        {
+          "text": "Signal Line MA Type EMA",
+          "confidence": 0.9641
+        },
+        {
+          "text": "HERE",
+          "confidence": 0.9645
+        },
+        {
+          "text": "MACD Line",
+          "confidence": 0.9443
+        },
+        {
+          "text": "Signal Line",
+          "confidence": 0.9614
+        }
+      ]
+    },
+    {
+      "seconds": 18.66,
+      "frame": "03-0018.66s.jpg",
+      "lines": [
+        {
+          "text": "RSI",
+          "confidence": 0.9253
+        },
+        {
+          "text": "Inputs",
+          "confidence": 0.9284
+        },
+        {
+          "text": "Style",
+          "confidence": 0.9644
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9695
+        },
+        {
+          "text": "Timeframe",
+          "confidence": 0.9596
+        },
+        {
+          "text": "Chart",
+          "confidence": 0.9639
+        },
+        {
+          "text": "Gap",
+          "confidence": 0.9664
+        },
+        {
+          "text": "NG",
+          "confidence": 0.9614
+        },
+        {
+          "text": "HERE",
+          "confidence": 0.7365
+        },
+        {
+          "text": "RSI Length",
+          "confidence": 0.9546
+        },
+        {
+          "text": "14",
+          "confidence": 0.963
+        },
+        {
+          "text": "Source",
+          "confidence": 0.9657
+        },
+        {
+          "text": "close",
+          "confidence": 0.969
+        },
+        {
+          "text": "MA Type",
+          "confidence": 0.9628
+        },
+        {
+          "text": "SMA",
+          "confidence": 0.9616
+        },
+        {
+          "text": "14",
+          "confidence": 0.9665
+        },
+        {
+          "text": "MA Length",
+          "confidence": 0.9471
+        },
+        {
+          "text": "BB StdDev",
+          "confidence": 0.905
+        },
+        {
+          "text": "3q",
+          "confidence": 0.6253
+        },
+        {
+          "text": "Defaults",
+          "confidence": 0.9633
+        },
+        {
+          "text": "Cancel",
+          "confidence": 0.9686
+        }
+      ]
+    },
+    {
+      "seconds": 24.89,
+      "frame": "04-0024.89s.jpg",
+      "lines": [
+        {
+          "text": "O00",
+          "confidence": 0.6862
+        },
+        {
+          "text": "@ Alert",
+          "confidence": 0.8179
+        },
+        {
+          "text": "SAR",
+          "confidence": 0.9675
+        },
+        {
+          "text": "Gay",
+          "confidence": 0.639
+        },
+        {
+          "text": "i",
+          "confidence": 0.6282
+        },
+        {
+          "text": "Inputs",
+          "confidence": 0.8949
+        },
+        {
+          "text": "Style",
+          "confidence": 0.9665
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9635
+        },
+        {
+          "text": "TRADING",
+          "confidence": 0.9617
+        },
+        {
+          "text": "TAGLINE HERE",
+          "confidence": 0.7782
+        },
+        {
+          "text": "Timeframe",
+          "confidence": 0.968
+        },
+        {
+          "text": "Chart",
+          "confidence": 0.9618
+        },
+        {
+          "text": "Gaps",
+          "confidence": 0.9684
+        },
+        {
+          "text": "Start",
+          "confidence": 0.9625
+        },
+        {
+          "text": "0.01",
+          "confidence": 0.9682
+        },
+        {
+          "text": "Increment",
+          "confidence": 0.9623
+        },
+        {
+          "text": "0.02",
+          "confidence": 0.9402
+        },
+        {
+          "text": "Max Value",
+          "confidence": 0.9586
+        },
+        {
+          "text": "0.2",
+          "confidence": 0.9664
+        },
+        {
+          "text": "Defaults",
+          "confidence": 0.9664
+        },
+        {
+          "text": "nl",
+          "confidence": 0.635
+        },
+        {
+          "text": "05:00",
+          "confidence": 0.968
+        },
+        {
+          "text": "05:30",
+          "confidence": 0.9682
+        },
+        {
+          "text": "(+",
+          "confidence": 0.669
+        },
+        {
+          "text": "Db DI",
+          "confidence": 0.6188
+        },
+        {
+          "text": "10x",
+          "confidence": 0.9666
+        },
+        {
+          "text": "Dll",
+          "confidence": 0.6584
+        }
+      ]
+    },
+    {
+      "seconds": 31.11,
+      "frame": "05-0031.11s.jpg",
+      "lines": [
+        {
+          "text": "TRADING",
+          "confidence": 0.963
+        },
+        {
+          "text": "TAGLINE HERE",
+          "confidence": 0.7752
+        },
+        {
+          "text": "“al,",
+          "confidence": 0.6331
+        },
+        {
+          "text": "yy",
+          "confidence": 0.5942
+        }
+      ]
+    },
+    {
+      "seconds": 37.33,
+      "frame": "06-0037.33s.jpg",
+      "lines": [
+        {
+          "text": "TRADING",
+          "confidence": 0.9627
+        },
+        {
+          "text": "HERE",
+          "confidence": 0.8827
+        },
+        {
+          "text": "MO”",
+          "confidence": 0.637
+        }
+      ]
+    },
+    {
+      "seconds": 43.55,
+      "frame": "07-0043.55s.jpg",
+      "lines": [
+        {
+          "text": "——",
+          "confidence": 0.5856
+        }
+      ]
+    }
+  ]
+}

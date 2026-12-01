@@ -1,0 +1,285 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Millionaire Trader Breaks Down",
+          "confidence": 0.963
+        },
+        {
+          "text": "_ Trading Longs vs. Shorts...",
+          "confidence": 0.9001
+        },
+        {
+          "text": "{",
+          "confidence": 0.7759
+        },
+        {
+          "text": "iy",
+          "confidence": 0.5656
+        },
+        {
+          "text": "w",
+          "confidence": 0.5958
+        },
+        {
+          "text": "4",
+          "confidence": 0.7501
+        },
+        {
+          "text": "Mt",
+          "confidence": 0.5864
+        },
+        {
+          "text": "If we",
+          "confidence": 0.762
+        }
+      ]
+    },
+    {
+      "seconds": 3.45,
+      "frame": "01-0003.45s.jpg",
+      "lines": [
+        {
+          "text": "Millionaire Trader Breaks Down",
+          "confidence": 0.9614
+        },
+        {
+          "text": "Trading Longs vs. Shorts...",
+          "confidence": 0.9627
+        },
+        {
+          "text": "= =",
+          "confidence": 0.9002
+        },
+        {
+          "text": "{",
+          "confidence": 0.788
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6434
+        },
+        {
+          "text": "Ne",
+          "confidence": 0.6188
+        },
+        {
+          "text": "[",
+          "confidence": 0.7993
+        },
+        {
+          "text": "|",
+          "confidence": 0.9226
+        },
+        {
+          "text": "way",
+          "confidence": 0.9694
+        }
+      ]
+    },
+    {
+      "seconds": 6.9,
+      "frame": "02-0006.90s.jpg",
+      "lines": [
+        {
+          "text": "Millionaire Trader Breaks Down",
+          "confidence": 0.9627
+        },
+        {
+          "text": "Trading Longs vs. Shorts...",
+          "confidence": 0.9627
+        }
+      ]
+    },
+    {
+      "seconds": 10.35,
+      "frame": "03-0010.35s.jpg",
+      "lines": [
+        {
+          "text": "Millionaire Trader Breaks Down",
+          "confidence": 0.962
+        },
+        {
+          "text": "Trading Longs vs. Shorts...",
+          "confidence": 0.9622
+        },
+        {
+          "text": "= =",
+          "confidence": 0.7203
+        },
+        {
+          "text": "i",
+          "confidence": 0.7881
+        },
+        {
+          "text": "nv",
+          "confidence": 0.631
+        },
+        {
+          "text": "tosearch",
+          "confidence": 0.9138
+        },
+        {
+          "text": "|",
+          "confidence": 0.7518
+        }
+      ]
+    },
+    {
+      "seconds": 13.8,
+      "frame": "04-0013.80s.jpg",
+      "lines": [
+        {
+          "text": "Millionaire Trader Breaks Down",
+          "confidence": 0.9629
+        },
+        {
+          "text": "Trading Longs vs. Shorts...",
+          "confidence": 0.9596
+        },
+        {
+          "text": "{",
+          "confidence": 0.7607
+        },
+        {
+          "text": "\\",
+          "confidence": 0.5861
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6692
+        },
+        {
+          "text": "|",
+          "confidence": 0.6425
+        },
+        {
+          "text": "|",
+          "confidence": 0.8971
+        }
+      ]
+    },
+    {
+      "seconds": 17.25,
+      "frame": "05-0017.25s.jpg",
+      "lines": [
+        {
+          "text": "Millionaire Trader Breaks Down",
+          "confidence": 0.9641
+        },
+        {
+          "text": "Trading Longs vs. Shorts...",
+          "confidence": 0.9625
+        },
+        {
+          "text": "5",
+          "confidence": 0.6335
+        },
+        {
+          "text": "il",
+          "confidence": 0.6084
+        },
+        {
+          "text": "NS",
+          "confidence": 0.8543
+        },
+        {
+          "text": "|",
+          "confidence": 0.8162
+        },
+        {
+          "text": "|",
+          "confidence": 0.8069
+        },
+        {
+          "text": "means that",
+          "confidence": 0.9614
+        }
+      ]
+    },
+    {
+      "seconds": 20.7,
+      "frame": "06-0020.70s.jpg",
+      "lines": [
+        {
+          "text": "Millionaire Trader Breaks Down",
+          "confidence": 0.9611
+        },
+        {
+          "text": "Trading Longs vs. Shorts...",
+          "confidence": 0.9622
+        },
+        {
+          "text": "il",
+          "confidence": 0.7795
+        },
+        {
+          "text": "for Shorts |",
+          "confidence": 0.9104
+        },
+        {
+          "text": "|",
+          "confidence": 0.7353
+        },
+        {
+          "text": "Aug 00",
+          "confidence": 0.6409
+        }
+      ]
+    },
+    {
+      "seconds": 24.15,
+      "frame": "07-0024.15s.jpg",
+      "lines": [
+        {
+          "text": "Millionaire Trader Breaks Down",
+          "confidence": 0.9611
+        },
+        {
+          "text": "Trading Longs vs. Shorts...",
+          "confidence": 0.9594
+        },
+        {
+          "text": "hy",
+          "confidence": 0.6081
+        },
+        {
+          "text": "{",
+          "confidence": 0.7582
+        },
+        {
+          "text": "|\"",
+          "confidence": 0.6405
+        },
+        {
+          "text": "|",
+          "confidence": 0.8014
+        },
+        {
+          "text": "|",
+          "confidence": 0.9436
+        },
+        {
+          "text": "|",
+          "confidence": 0.7414
+        },
+        {
+          "text": "here",
+          "confidence": 0.9683
+        },
+        {
+          "text": "|",
+          "confidence": 0.6892
+        },
+        {
+          "text": "|",
+          "confidence": 0.8178
+        }
+      ]
+    }
+  ]
+}

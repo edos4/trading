@@ -1,0 +1,73 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:20:18.416909+00:00",
+  "language": "en",
+  "language_probability": 0.9538343548774719,
+  "duration": 28.119375,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.44,
+      "text": "AI cannot fix risk management.",
+      "avg_logprob": -0.228,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 5.44,
+      "end": 6.44,
+      "text": "That's the thing.",
+      "avg_logprob": -0.228,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 6.44,
+      "end": 10.36,
+      "text": "AI is so god damn powerful with a genuine statistical edge.",
+      "avg_logprob": -0.228,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 10.36,
+      "end": 13.36,
+      "text": "But you can still lose money because you cannot follow it.",
+      "avg_logprob": -0.228,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 13.36,
+      "end": 15.56,
+      "text": "And as a result, you just self sabotage.",
+      "avg_logprob": -0.228,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 15.56,
+      "end": 20.68,
+      "text": "All it takes is one emotional decision to wipe out weeks of good execution.",
+      "avg_logprob": -0.228,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 20.68,
+      "end": 24.56,
+      "text": "Before you keep scrolling, I've put my market mechanics mentorship playlist on YouTube",
+      "avg_logprob": -0.228,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 24.56,
+      "end": 25.56,
+      "text": "for free.",
+      "avg_logprob": -0.228,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 25.56,
+      "end": 28.08,
+      "text": "Click the link in bio and start learning right now.",
+      "avg_logprob": -0.228,
+      "no_speech_prob": 0.02
+    }
+  ]
+}

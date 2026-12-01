@@ -1,0 +1,276 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+el
+|
+4
+F-INVEST
+:
+wart. EXECUTE,
+A
+©
+~
+WA
+wor
+
+[4.58s frame 01-0004.58s.jpg]
+~
+
+[9.17s frame 02-0009.17s.jpg]
+trics, and strategies
+FAVORITES
+W F-INVEST_EN
+1
+COMMUNITY
+Fibonacci Plot [ABA Invest]]
+abainvest
+1K
+Auto-fibs
+951
+&
+Automated Bitcoin (BTC) Investment...
+WunderTrading
+911
+Parameter Free RSI [InvestorUnknown]
+865
+&
+Investments/swing trading strategy f...
+StrategiesFor...
+Fisher ForLoop [InvestorUnknown]
+InvestorUnkno...
+595
+Swing based support and resistance
+InvestyourAsset
+216
+Setup for Short Term Investment using R...
+193
+Infinite Impulse Response Filter ForLoop
+InvestorUnkno..
+148
+rvc8280
+116
+Invest-Long : Script for quick checks bef...
+Script Title: FX Exchange Simulator: Two...
+STIC bullish and bearish hunter &
+Heswaikcrypt
+88
+Systematic Investment Tracker by Ceyhu...
+markoramius
+66
+0
+15:00
+18:00
+96:00
+09:00
+12:00
+15:00
+18:00
+23
+24
+Indicator added to chart
+
+[13.75s frame 03-0013.75s.jpg]
+F-INVEST
+Inputs Style
+Visibility
+> HEIKIN ASHI TREND
+Heikin Ashi Trend
+Confirmation Bars
+Max Shadow Ratio
+0.1
+=
+SL / TP SETTINGS =:
+SL
+TP2
+10
+20
+DISPLAY SETTINGS
+‘SELL
+BUY Color
+SELL Color
+Entry Color
+SL Color
+TP1 Color
+TP2 Color
+TP3 Color
+Entry/SL/TP Label Transparency (0 = sotid)
+0
+90
+Entry-SL Zone Transparency
+0
+09:00
+12:00
+1
+Defaults
+12:00
+15:00
+18:00
+
+[18.33s frame 04-0018.33s.jpg]
+80% WIN RATE
+4,524.000
+4,520.000
+4,516.000
+4,508.000
+4,500.000
+4,492.000
+i |
+4,480.000
+4,476.000
+4,468.000
+4,464.000
+4,460.000
+78%
+4,456.000
+WIN RATE
+TP2
+7103 |
+57%
+4,452.000
+78%
+TP3
+768
+37%
+4,448.000
+& TOTAL : 182
+SL
+22:
+4,444,000
+0:00
+10:30
+11:00
+11:30
+12:00
+12:30
+13:00
+13:30
+14:00
+©
+
+[22.92s frame 05-0022.92s.jpg]
+80% WIN RATE
+4,508.000
+4,500.000
+is
+4,480.000
+4,476.000
+4,468.000
+100
+4,452.000
+TPA
+7143
+WIN RATE
+TP2
+7104
+57%
+|
+4,440.000
+78%
+TP3
+769
+38%
+4,436.000
+—
+4,432.000
+TOTAL : 183
+SL
+22
+10:30
+11:00
+11:30
+12:00
+12:30
+13:00
+13:30
+14:00
+14:30
+©
+
+[27.50s frame 06-0027.50s.jpg]
+80% WIN RATE
+4,528.000
+4,524,000
+4,520.000
+4,516.000
+4,512.000
+4,504.000
+| +10,130.50 USD | x }}———
+4,496.000
+4,492.000
+4,488.000
+4,484.000
+4,480.000
+«500
+4,640.00 USD
+x
+4,464,000
+!
+ll
+4,444,000
+7143
+78%
+4,440.000
+WIN RATE
+TP2
+7104
+57%
+4,432.000
+78%
+TP3
+769
+38%
+4,428.000
+4,424,000
+5 TOTAL : 183
+SL
+J
+11:45
+12:00
+12:15
+12:30
+12:45
+13:00
+13:15
+13:30
+13:45
+14:00
+14:15
+14:30
+14:45
+15:00
+15:15
+15:30
+©
+
+[32.08s frame 07-0032.08s.jpg]
+80% WIN RATE
+4,520:000
+4,592:000
+=
+!
+4,496:000
+wl!
+4,484,000
+4,480;000
+4,468:000
+4,460,000
+4,448:000
+RATE
+7105 |
+4,436:000
+78%
+38%
+4,432:000
+= TOTAL:
+16:45
+3:00
+13:30
+13:45
+14:00
+14330
+15:00
+18:18
+15:30
+15245
+16:15
+16:30

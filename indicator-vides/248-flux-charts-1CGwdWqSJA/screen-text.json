@@ -1,0 +1,197 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 5.84,
+      "frame": "01-0005.84s.jpg",
+      "lines": [
+        {
+          "text": "mn",
+          "confidence": 0.6366
+        },
+        {
+          "text": "INDICATOR",
+          "confidence": 0.9206
+        },
+        {
+          "text": "A",
+          "confidence": 0.8603
+        },
+        {
+          "text": "4",
+          "confidence": 0.5941
+        },
+        {
+          "text": "a",
+          "confidence": 0.6455
+        },
+        {
+          "text": "8 8 4",
+          "confidence": 0.771
+        },
+        {
+          "text": "ORB Algo | Flux Charts",
+          "confidence": 0.9599
+        },
+        {
+          "text": "GENERAL OVERVIEW Introducing our new Algo",
+          "confidence": 0.9624
+        },
+        {
+          "text": "indicator! ORB stands for “Opening Range Breakout\" whi...",
+          "confidence": 0.9458
+        },
+        {
+          "text": "by fluxchart",
+          "confidence": 0.8848
+        },
+        {
+          "text": "{=) 120",
+          "confidence": 0.845
+        }
+      ]
+    },
+    {
+      "seconds": 11.67,
+      "frame": "02-0011.67s.jpg",
+      "lines": [
+        {
+          "text": "o",
+          "confidence": 0.64
+        }
+      ]
+    },
+    {
+      "seconds": 17.51,
+      "frame": "03-0017.51s.jpg",
+      "lines": [
+        {
+          "text": "15 OR 30",
+          "confidence": 0.9612
+        }
+      ]
+    },
+    {
+      "seconds": 23.34,
+      "frame": "04-0023.34s.jpg",
+      "lines": [
+        {
+          "text": "le",
+          "confidence": 0.5679
+        }
+      ]
+    },
+    {
+      "seconds": 29.18,
+      "frame": "05-0029.18s.jpg",
+      "lines": [
+        {
+          "text": "i",
+          "confidence": 0.7171
+        },
+        {
+          "text": "FTER",
+          "confidence": 0.9249
+        }
+      ]
+    },
+    {
+      "seconds": 35.01,
+      "frame": "06-0035.01s.jpg",
+      "lines": [
+        {
+          "text": "PRICE BREAKS",
+          "confidence": 0.965
+        },
+        {
+          "text": "NO BUY SIGNAL",
+          "confidence": 0.9624
+        },
+        {
+          "text": "JUST",
+          "confidence": 0.9626
+        }
+      ]
+    },
+    {
+      "seconds": 40.85,
+      "frame": "07-0040.85s.jpg",
+      "lines": [
+        {
+          "text": "Uy",
+          "confidence": 0.612
+        },
+        {
+          "text": "INDICATOR",
+          "confidence": 0.97
+        },
+        {
+          "text": "tae 33",
+          "confidence": 0.649
+        },
+        {
+          "text": "ita",
+          "confidence": 0.6088
+        },
+        {
+          "text": "8",
+          "confidence": 0.7535
+        },
+        {
+          "text": "'",
+          "confidence": 0.6823
+        },
+        {
+          "text": "ow",
+          "confidence": 0.6045
+        },
+        {
+          "text": "“ou",
+          "confidence": 0.6194
+        },
+        {
+          "text": "ry",
+          "confidence": 0.5523
+        },
+        {
+          "text": "ORB Algo | Flux Charts",
+          "confidence": 0.9588
+        },
+        {
+          "text": "GENERAL OVERVIEW Introducing our new ORB Algo",
+          "confidence": 0.9376
+        },
+        {
+          "text": "indicator! ORB stands for “Opening Range Breakout\" whi...",
+          "confidence": 0.9101
+        },
+        {
+          "text": "by fluxchart",
+          "confidence": 0.9284
+        },
+        {
+          "text": "(=) 120",
+          "confidence": 0.7662
+        },
+        {
+          "text": "Updated Dec 13, 2025",
+          "confidence": 0.9582
+        },
+        {
+          "text": "FREE",
+          "confidence": 0.9617
+        }
+      ]
+    },
+    {
+      "seconds": 46.68,
+      "frame": "08-0046.68s.jpg",
+      "lines": []
+    }
+  ]
+}

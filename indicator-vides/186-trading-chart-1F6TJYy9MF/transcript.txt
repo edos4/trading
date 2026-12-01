@@ -1,0 +1,9 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0005.60] This scalping strategy I made over 210% profit in just one week.
+[0005.60–0008.56] For this strategy you need to add three indicators.
+[0008.56–0014.80] The first is the MACD and you have to change the setting a little bit like I do here.
+[0014.80–0021.20] Next you add a RSI indicator and change the time frame to 5 minutes.
+[0021.20–0027.72] Last you have to add the parabolic SAR and change it from 002 to 001.
+[0027.72–0032.08] The strategy is super easy to follow, when the blue line crosses below the price
+[0032.08–0036.34] in the relative strength index is over 50. This is a bi-signal and you should look for
+[0036.34–0043.65] long trades. When the MACD is close to minus 0.1 you should exit the trade.

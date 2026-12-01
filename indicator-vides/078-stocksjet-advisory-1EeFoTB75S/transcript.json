@@ -1,0 +1,52 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:04:23.671589+00:00",
+  "language": "en",
+  "language_probability": 0.9986617565155029,
+  "duration": 28.1875625,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.76,
+      "text": "What is a mitigated zone? Let's understand it in the simplest way.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 3.76,
+      "end": 7.44,
+      "text": "When price creates a zone and later returns to interact with it,",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 7.44,
+      "end": 12.0,
+      "text": "that zone is called mitigated. How to identify a mitigated zone?",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 12.0,
+      "end": 17.84,
+      "text": "First, identify a zone like a supply zone, order block or fair value gap.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 18.56,
+      "end": 22.4,
+      "text": "Then, wait for price to move away and later return to that zone.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 22.4,
+      "end": 26.0,
+      "text": "When price interacts with it, the zone becomes mitigated.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.002
+    }
+  ]
+}

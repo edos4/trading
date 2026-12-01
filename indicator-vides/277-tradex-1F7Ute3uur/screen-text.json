@@ -1,0 +1,629 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Types Of Retest",
+          "confidence": 0.9564
+        },
+        {
+          "text": "TRADE X BLACK + ORANGE + STEEL",
+          "confidence": 0.9529
+        },
+        {
+          "text": "Support Retest",
+          "confidence": 0.9681
+        },
+        {
+          "text": "Resistance Retest",
+          "confidence": 0.968
+        },
+        {
+          "text": "rt",
+          "confidence": 0.6993
+        },
+        {
+          "text": "i\"",
+          "confidence": 0.7505
+        },
+        {
+          "text": "Profile Bullish R. Profile ay, R.",
+          "confidence": 0.7591
+        },
+        {
+          "text": "Volume Profile Bearish R.",
+          "confidence": 0.9385
+        },
+        {
+          "text": "Volume Profile",
+          "confidence": 0.9697
+        },
+        {
+          "text": "Bullish R.",
+          "confidence": 0.9141
+        },
+        {
+          "text": "Bearish R.",
+          "confidence": 0.9254
+        },
+        {
+          "text": "Trendline Bullish R.",
+          "confidence": 0.9166
+        },
+        {
+          "text": "re",
+          "confidence": 0.9245
+        },
+        {
+          "text": "ndline Bearish R.",
+          "confidence": 0.8489
+        },
+        {
+          "text": "4,",
+          "confidence": 0.5756
+        },
+        {
+          "text": "TRADE",
+          "confidence": 0.9627
+        }
+      ]
+    },
+    {
+      "seconds": 0.7,
+      "frame": "01-0000.70s.jpg",
+      "lines": [
+        {
+          "text": "Types Of Retest",
+          "confidence": 0.9564
+        },
+        {
+          "text": "TRADE X BLACK + ORANGE + STEEL",
+          "confidence": 0.9529
+        },
+        {
+          "text": "Support Retest",
+          "confidence": 0.9681
+        },
+        {
+          "text": "Resistance Retest",
+          "confidence": 0.968
+        },
+        {
+          "text": "rt",
+          "confidence": 0.6993
+        },
+        {
+          "text": "i\"",
+          "confidence": 0.7505
+        },
+        {
+          "text": "Profile Bullish R. Profile ay, R.",
+          "confidence": 0.7591
+        },
+        {
+          "text": "Volume Profile Bearish R.",
+          "confidence": 0.9385
+        },
+        {
+          "text": "Volume Profile",
+          "confidence": 0.9697
+        },
+        {
+          "text": "Bullish R.",
+          "confidence": 0.9141
+        },
+        {
+          "text": "Bearish R.",
+          "confidence": 0.9254
+        },
+        {
+          "text": "Trendline Bullish R.",
+          "confidence": 0.9166
+        },
+        {
+          "text": "re",
+          "confidence": 0.9245
+        },
+        {
+          "text": "ndline Bearish R.",
+          "confidence": 0.8489
+        },
+        {
+          "text": "4,",
+          "confidence": 0.5756
+        },
+        {
+          "text": "TRADE",
+          "confidence": 0.9627
+        }
+      ]
+    },
+    {
+      "seconds": 1.4,
+      "frame": "02-0001.40s.jpg",
+      "lines": [
+        {
+          "text": "Types Of Retest",
+          "confidence": 0.9553
+        },
+        {
+          "text": "TRADE X BLACK + ORANGE + STEEL",
+          "confidence": 0.9536
+        },
+        {
+          "text": "Support Retest",
+          "confidence": 0.969
+        },
+        {
+          "text": "Resistance Retest",
+          "confidence": 0.9654
+        },
+        {
+          "text": "a",
+          "confidence": 0.6701
+        },
+        {
+          "text": "Profile Profile Bullish R.",
+          "confidence": 0.9411
+        },
+        {
+          "text": "Volume Profile Bearish R.",
+          "confidence": 0.9388
+        },
+        {
+          "text": "Bullish R.",
+          "confidence": 0.8887
+        },
+        {
+          "text": "| Profile",
+          "confidence": 0.9196
+        },
+        {
+          "text": "Trendline Bullish R.",
+          "confidence": 0.9131
+        },
+        {
+          "text": "Trendline Bearish R.",
+          "confidence": 0.9295
+        },
+        {
+          "text": "TRADE",
+          "confidence": 0.9659
+        }
+      ]
+    },
+    {
+      "seconds": 2.09,
+      "frame": "03-0002.09s.jpg",
+      "lines": [
+        {
+          "text": "Types Of Retest",
+          "confidence": 0.9569
+        },
+        {
+          "text": "TRADE X BLACK + ORANGE + STEEL",
+          "confidence": 0.9537
+        },
+        {
+          "text": "Support Retest",
+          "confidence": 0.9679
+        },
+        {
+          "text": "Resistance Retest",
+          "confidence": 0.9665
+        },
+        {
+          "text": "it",
+          "confidence": 0.6879
+        },
+        {
+          "text": "\"ey",
+          "confidence": 0.6176
+        },
+        {
+          "text": "Supply Retest",
+          "confidence": 0.965
+        },
+        {
+          "text": "I,",
+          "confidence": 0.5935
+        },
+        {
+          "text": "4",
+          "confidence": 0.6558
+        },
+        {
+          "text": "i",
+          "confidence": 0.8853
+        },
+        {
+          "text": "—",
+          "confidence": 0.6119
+        },
+        {
+          "text": "Profile Bullish R.",
+          "confidence": 0.9365
+        },
+        {
+          "text": "Profile Bearish R",
+          "confidence": 0.9448
+        },
+        {
+          "text": "|",
+          "confidence": 0.8015
+        },
+        {
+          "text": "Bullish R.",
+          "confidence": 0.9147
+        },
+        {
+          "text": "Volume Profile",
+          "confidence": 0.9688
+        },
+        {
+          "text": "Bearish R.",
+          "confidence": 0.9266
+        },
+        {
+          "text": "Trendline Bullish R.",
+          "confidence": 0.9175
+        },
+        {
+          "text": "Trendline Bearish R.",
+          "confidence": 0.9214
+        },
+        {
+          "text": "TRADE",
+          "confidence": 0.9606
+        }
+      ]
+    },
+    {
+      "seconds": 2.79,
+      "frame": "04-0002.79s.jpg",
+      "lines": [
+        {
+          "text": "Types Of Retest",
+          "confidence": 0.9569
+        },
+        {
+          "text": "TRADE X BLACK + ORANGE + STEEL",
+          "confidence": 0.9537
+        },
+        {
+          "text": "Support Retest",
+          "confidence": 0.9679
+        },
+        {
+          "text": "Resistance Retest",
+          "confidence": 0.9665
+        },
+        {
+          "text": "it",
+          "confidence": 0.6879
+        },
+        {
+          "text": "\"ey",
+          "confidence": 0.6176
+        },
+        {
+          "text": "Supply Retest",
+          "confidence": 0.965
+        },
+        {
+          "text": "I,",
+          "confidence": 0.5935
+        },
+        {
+          "text": "4",
+          "confidence": 0.6558
+        },
+        {
+          "text": "i",
+          "confidence": 0.8853
+        },
+        {
+          "text": "—",
+          "confidence": 0.6119
+        },
+        {
+          "text": "Profile Bullish R.",
+          "confidence": 0.9365
+        },
+        {
+          "text": "Profile Bearish R",
+          "confidence": 0.9448
+        },
+        {
+          "text": "|",
+          "confidence": 0.7939
+        },
+        {
+          "text": "Bullish R.",
+          "confidence": 0.9147
+        },
+        {
+          "text": "Volume Profile",
+          "confidence": 0.9683
+        },
+        {
+          "text": "Bearish R.",
+          "confidence": 0.9294
+        },
+        {
+          "text": "Trendline Bullish R.",
+          "confidence": 0.9175
+        },
+        {
+          "text": "Trendline Bearish R.",
+          "confidence": 0.9213
+        },
+        {
+          "text": "TRADE",
+          "confidence": 0.9659
+        }
+      ]
+    },
+    {
+      "seconds": 3.49,
+      "frame": "05-0003.49s.jpg",
+      "lines": [
+        {
+          "text": "Types Of Retest",
+          "confidence": 0.9609
+        },
+        {
+          "text": "TRADE X BLACK + ORANGE + STEEL",
+          "confidence": 0.9531
+        },
+        {
+          "text": "Support Retest",
+          "confidence": 0.9674
+        },
+        {
+          "text": "Resistance Retest",
+          "confidence": 0.9643
+        },
+        {
+          "text": "it",
+          "confidence": 0.6879
+        },
+        {
+          "text": "Supply Retest",
+          "confidence": 0.9666
+        },
+        {
+          "text": "I,",
+          "confidence": 0.5935
+        },
+        {
+          "text": "4",
+          "confidence": 0.6628
+        },
+        {
+          "text": "i",
+          "confidence": 0.8853
+        },
+        {
+          "text": "—",
+          "confidence": 0.6119
+        },
+        {
+          "text": "Profile Bullish R. Profile Bullish R.",
+          "confidence": 0.8568
+        },
+        {
+          "text": "Profile Bearish R.",
+          "confidence": 0.9427
+        },
+        {
+          "text": "=",
+          "confidence": 0.8559
+        },
+        {
+          "text": "Profile",
+          "confidence": 0.9694
+        },
+        {
+          "text": "Bullish R.",
+          "confidence": 0.8357
+        },
+        {
+          "text": "Volume Profile",
+          "confidence": 0.9684
+        },
+        {
+          "text": "Bearish R.",
+          "confidence": 0.9279
+        },
+        {
+          "text": "Trendline Bullish R.",
+          "confidence": 0.9157
+        },
+        {
+          "text": "Trendline Bearish R.",
+          "confidence": 0.9203
+        },
+        {
+          "text": "TRADE",
+          "confidence": 0.9637
+        }
+      ]
+    },
+    {
+      "seconds": 4.19,
+      "frame": "06-0004.19s.jpg",
+      "lines": [
+        {
+          "text": "Types Of Retest",
+          "confidence": 0.9609
+        },
+        {
+          "text": "TRADE X BLACK + ORANGE + STEEL",
+          "confidence": 0.9531
+        },
+        {
+          "text": "Support Retest",
+          "confidence": 0.9674
+        },
+        {
+          "text": "Resistance Retest",
+          "confidence": 0.9643
+        },
+        {
+          "text": "it",
+          "confidence": 0.6879
+        },
+        {
+          "text": "Supply Retest",
+          "confidence": 0.9666
+        },
+        {
+          "text": "I,",
+          "confidence": 0.5935
+        },
+        {
+          "text": "4",
+          "confidence": 0.6628
+        },
+        {
+          "text": "i",
+          "confidence": 0.8853
+        },
+        {
+          "text": "—",
+          "confidence": 0.6119
+        },
+        {
+          "text": "Profile Bullish R. Profile Bullish R.",
+          "confidence": 0.8568
+        },
+        {
+          "text": "Profile Bearish R.",
+          "confidence": 0.9427
+        },
+        {
+          "text": "=",
+          "confidence": 0.8559
+        },
+        {
+          "text": "Profile",
+          "confidence": 0.9694
+        },
+        {
+          "text": "Bullish R.",
+          "confidence": 0.8357
+        },
+        {
+          "text": "Volume Profile",
+          "confidence": 0.9684
+        },
+        {
+          "text": "Bearish R.",
+          "confidence": 0.9279
+        },
+        {
+          "text": "Trendline Bullish R.",
+          "confidence": 0.9157
+        },
+        {
+          "text": "Trendline Bearish R.",
+          "confidence": 0.9203
+        },
+        {
+          "text": "TRADE",
+          "confidence": 0.964
+        }
+      ]
+    },
+    {
+      "seconds": 4.88,
+      "frame": "07-0004.88s.jpg",
+      "lines": [
+        {
+          "text": "Types Of Retest",
+          "confidence": 0.9609
+        },
+        {
+          "text": "TRADE X BLACK + ORANGE + STEEL",
+          "confidence": 0.9531
+        },
+        {
+          "text": "Support Retest",
+          "confidence": 0.9674
+        },
+        {
+          "text": "Resistance Retest",
+          "confidence": 0.9643
+        },
+        {
+          "text": "it",
+          "confidence": 0.6879
+        },
+        {
+          "text": "Supply Retest",
+          "confidence": 0.9666
+        },
+        {
+          "text": "I,",
+          "confidence": 0.5935
+        },
+        {
+          "text": "4",
+          "confidence": 0.6628
+        },
+        {
+          "text": "i",
+          "confidence": 0.8853
+        },
+        {
+          "text": "—",
+          "confidence": 0.6119
+        },
+        {
+          "text": "Profile Bullish R. Profile Bullish R.",
+          "confidence": 0.8621
+        },
+        {
+          "text": "Profile Bearish R.",
+          "confidence": 0.9427
+        },
+        {
+          "text": "=",
+          "confidence": 0.8559
+        },
+        {
+          "text": "Profile",
+          "confidence": 0.9694
+        },
+        {
+          "text": "Bullish R.",
+          "confidence": 0.8357
+        },
+        {
+          "text": "Volume Profile",
+          "confidence": 0.9684
+        },
+        {
+          "text": "Bearish R.",
+          "confidence": 0.9279
+        },
+        {
+          "text": "Trendline Bullish R.",
+          "confidence": 0.9157
+        },
+        {
+          "text": "Trendline Bearish R.",
+          "confidence": 0.9203
+        },
+        {
+          "text": "TRADE",
+          "confidence": 0.964
+        }
+      ]
+    }
+  ]
+}

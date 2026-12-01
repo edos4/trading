@@ -1,0 +1,24 @@
+{
+  "index": 11,
+  "creator": "Cy forex 5",
+  "url": "https://www.facebook.com/share/v/1LwHpPwfy9/",
+  "group": "8:35 AM (8)",
+  "directory": "011-cy-forex-5-1LwHpPwfy9",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 2,
+  "last_attempt_at": "2026-11-15T13:23:56.908505+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 15777275,
+    "sha256": "9df274fcfbbf91b62d7bf500db2b9e73243d9b3e2d97bedbb15bef1c342a60fc",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:24:07.444510+00:00"
+  },
+  "title": "220K views · 3.8K reactions | Fair Value Gap (FVG) Explained: 3 Best Trading Strategies #FVG #foryoufeed #tradingstrategy #viral | Cy forex 5",
+  "video_id": "27845947138350951",
+  "duration": 684.145,
+  "resolved_url": "https://m.facebook.com/watch/?v=27845947138350951&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.234096+00:00",
+  "review_method": "manual reading of the complete machine transcript, saved caption, recognized frame text, and direct inspection of an additional frame at 674s containing the timeframe table"
+}

@@ -1,0 +1,363 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "i”",
+          "confidence": 0.5506
+        }
+      ]
+    },
+    {
+      "seconds": 5.29,
+      "frame": "01-0005.29s.jpg",
+      "lines": [
+        {
+          "text": "1",
+          "confidence": 0.847
+        },
+        {
+          "text": "“A",
+          "confidence": 0.6348
+        }
+      ]
+    },
+    {
+      "seconds": 10.57,
+      "frame": "02-0010.57s.jpg",
+      "lines": [
+        {
+          "text": "consistently forming higher highs",
+          "confidence": 0.9652
+        }
+      ]
+    },
+    {
+      "seconds": 15.86,
+      "frame": "03-0015.86s.jpg",
+      "lines": [
+        {
+          "text": "Pp g",
+          "confidence": 0.6696
+        },
+        {
+          "text": "ave a clear bullish structure shift",
+          "confidence": 0.9177
+        }
+      ]
+    },
+    {
+      "seconds": 21.15,
+      "frame": "04-0021.15s.jpg",
+      "lines": [
+        {
+          "text": "B",
+          "confidence": 0.9311
+        },
+        {
+          "text": "i\"",
+          "confidence": 0.5602
+        },
+        {
+          "text": "wever, from this higher high",
+          "confidence": 0.9512
+        }
+      ]
+    },
+    {
+      "seconds": 26.44,
+      "frame": "05-0026.44s.jpg",
+      "lines": [
+        {
+          "text": "9",
+          "confidence": 0.6195
+        }
+      ]
+    },
+    {
+      "seconds": 31.73,
+      "frame": "06-0031.73s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.7721
+        },
+        {
+          "text": "notice that the previous swing low is",
+          "confidence": 0.9651
+        },
+        {
+          "text": "still intact",
+          "confidence": 0.9644
+        }
+      ]
+    },
+    {
+      "seconds": 37.01,
+      "frame": "07-0037.01s.jpg",
+      "lines": [
+        {
+          "text": "i\"",
+          "confidence": 0.6421
+        },
+        {
+          "text": "i",
+          "confidence": 0.5842
+        },
+        {
+          "text": "Price may have losses on both",
+          "confidence": 0.9634
+        }
+      ]
+    },
+    {
+      "seconds": 42.3,
+      "frame": "08-0042.30s.jpg",
+      "lines": [
+        {
+          "text": "/",
+          "confidence": 0.553
+        },
+        {
+          "text": "is swing low",
+          "confidence": 0.9566
+        }
+      ]
+    },
+    {
+      "seconds": 47.59,
+      "frame": "09-0047.59s.jpg",
+      "lines": [
+        {
+          "text": "B",
+          "confidence": 0.9315
+        },
+        {
+          "text": "i",
+          "confidence": 0.5742
+        },
+        {
+          "text": "the bullish structure remains intact",
+          "confidence": 0.9603
+        }
+      ]
+    },
+    {
+      "seconds": 52.88,
+      "frame": "10-0052.88s.jpg",
+      "lines": [
+        {
+          "text": "Ae",
+          "confidence": 0.5744
+        },
+        {
+          "text": "|",
+          "confidence": 0.7882
+        },
+        {
+          "text": "w",
+          "confidence": 0.8516
+        }
+      ]
+    },
+    {
+      "seconds": 58.16,
+      "frame": "11-0058.16s.jpg",
+      "lines": [
+        {
+          "text": "If this liquidity hunting is acting",
+          "confidence": 0.9649
+        },
+        {
+          "text": "inducement",
+          "confidence": 0.9627
+        }
+      ]
+    },
+    {
+      "seconds": 63.45,
+      "frame": "12-0063.45s.jpg",
+      "lines": [
+        {
+          "text": "Bos",
+          "confidence": 0.968
+        },
+        {
+          "text": "!",
+          "confidence": 0.6308
+        },
+        {
+          "text": "|",
+          "confidence": 0.683
+        },
+        {
+          "text": "I",
+          "confidence": 0.5975
+        },
+        {
+          "text": "or a confirmed ‘structure shift to the",
+          "confidence": 0.9024
+        }
+      ]
+    },
+    {
+      "seconds": 68.74,
+      "frame": "13-0068.74s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.6667
+        },
+        {
+          "text": "|",
+          "confidence": 0.6862
+        },
+        {
+          "text": "i |",
+          "confidence": 0.7145
+        },
+        {
+          "text": "this bearish momentum continues",
+          "confidence": 0.9656
+        }
+      ]
+    },
+    {
+      "seconds": 74.03,
+      "frame": "14-0074.03s.jpg",
+      "lines": [
+        {
+          "text": "i",
+          "confidence": 0.9387
+        },
+        {
+          "text": "I",
+          "confidence": 0.5663
+        },
+        {
+          "text": "|",
+          "confidence": 0.6663
+        },
+        {
+          "text": "In that case",
+          "confidence": 0.963
+        }
+      ]
+    },
+    {
+      "seconds": 79.31,
+      "frame": "15-0079.31s.jpg",
+      "lines": [
+        {
+          "text": "Bos",
+          "confidence": 0.9673
+        },
+        {
+          "text": "|",
+          "confidence": 0.6286
+        },
+        {
+          "text": "|",
+          "confidence": 0.7173
+        },
+        {
+          "text": "w m",
+          "confidence": 0.6106
+        }
+      ]
+    },
+    {
+      "seconds": 84.6,
+      "frame": "16-0084.60s.jpg",
+      "lines": [
+        {
+          "text": "B",
+          "confidence": 0.9319
+        },
+        {
+          "text": "|",
+          "confidence": 0.6922
+        },
+        {
+          "text": "and then delivered a bullish structure shift",
+          "confidence": 0.9659
+        }
+      ]
+    },
+    {
+      "seconds": 89.89,
+      "frame": "17-0089.89s.jpg",
+      "lines": [
+        {
+          "text": "Be",
+          "confidence": 0.6037
+        },
+        {
+          "text": "|",
+          "confidence": 0.7486
+        },
+        {
+          "text": "with our stop loss placed below",
+          "confidence": 0.9612
+        }
+      ]
+    },
+    {
+      "seconds": 95.17,
+      "frame": "18-0095.17s.jpg",
+      "lines": [
+        {
+          "text": "R",
+          "confidence": 0.8665
+        },
+        {
+          "text": "|",
+          "confidence": 0.6498
+        },
+        {
+          "text": "at least a 1 ratio 3 risk to reward",
+          "confidence": 0.9384
+        }
+      ]
+    },
+    {
+      "seconds": 100.46,
+      "frame": "19-0100.46s.jpg",
+      "lines": [
+        {
+          "text": "i",
+          "confidence": 0.8371
+        },
+        {
+          "text": "R",
+          "confidence": 0.8702
+        },
+        {
+          "text": "|",
+          "confidence": 0.5988
+        },
+        {
+          "text": "Our target was achieved perfectly",
+          "confidence": 0.9089
+        }
+      ]
+    },
+    {
+      "seconds": 105.75,
+      "frame": "20-0105.75s.jpg",
+      "lines": [
+        {
+          "text": "i",
+          "confidence": 0.7807
+        },
+        {
+          "text": "|",
+          "confidence": 0.6853
+        }
+      ]
+    }
+  ]
+}

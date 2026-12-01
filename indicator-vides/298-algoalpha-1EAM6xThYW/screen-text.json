@@ -1,0 +1,191 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Indicators ;",
+          "confidence": 0.803
+        },
+        {
+          "text": "Q",
+          "confidence": 0.9272
+        },
+        {
+          "text": "PERSONAL",
+          "confidence": 0.9623
+        },
+        {
+          "text": "WV Favorites",
+          "confidence": 0.795
+        },
+        {
+          "text": "(a purchased",
+          "confidence": 0.6998
+        },
+        {
+          "text": "yy, Tech",
+          "confidence": 0.7666
+        },
+        {
+          "text": "nicals",
+          "confidence": 0.9213
+        }
+      ]
+    },
+    {
+      "seconds": 2.4,
+      "frame": "01-0002.40s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 4.8,
+      "frame": "02-0004.80s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 7.21,
+      "frame": "03-0007.21s.jpg",
+      "lines": [
+        {
+          "text": "r",
+          "confidence": 0.5956
+        }
+      ]
+    },
+    {
+      "seconds": 9.61,
+      "frame": "04-0009.61s.jpg",
+      "lines": [
+        {
+          "text": "% Strength",
+          "confidence": 0.9486
+        },
+        {
+          "text": "REVERSAL",
+          "confidence": 0.9563
+        },
+        {
+          "text": "STRENGTH",
+          "confidence": 0.948
+        },
+        {
+          "text": "|",
+          "confidence": 0.8597
+        }
+      ]
+    },
+    {
+      "seconds": 12.01,
+      "frame": "05-0012.01s.jpg",
+      "lines": [
+        {
+          "text": "AlgoAlpha - Trinity Reversal",
+          "confidence": 0.9441
+        },
+        {
+          "text": "Inputs",
+          "confidence": 0.9555
+        },
+        {
+          "text": "Style",
+          "confidence": 0.9655
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9621
+        },
+        {
+          "text": "-",
+          "confidence": 0.6738
+        },
+        {
+          "text": "TREND FILTER",
+          "confidence": 0.9626
+        },
+        {
+          "text": "(_] Use EMA Trend Filter",
+          "confidence": 0.888
+        },
+        {
+          "text": "21",
+          "confidence": 0.6702
+        },
+        {
+          "text": "Slow 50",
+          "confidence": 0.8736
+        },
+        {
+          "text": "EMA Source",
+          "confidence": 0.9648
+        },
+        {
+          "text": "‘",
+          "confidence": 0.7848
+        },
+        {
+          "text": "| Close",
+          "confidence": 0.9099
+        },
+        {
+          "text": "APPEARANCI",
+          "confidence": 0.9153
+        },
+        {
+          "text": "Show Signals Show Levels",
+          "confidence": 0.9575
+        },
+        {
+          "text": "Show Strength Text Size Small",
+          "confidence": 0.8899
+        },
+        {
+          "text": "Active Level Extension",
+          "confidence": 0.9621
+        },
+        {
+          "text": "Inactive Level Transparency",
+          "confidence": 0.963
+        },
+        {
+          "text": "75",
+          "confidence": 0.9582
+        },
+        {
+          "text": "Maximum Stored Levels",
+          "confidence": 0.9651
+        },
+        {
+          "text": "500",
+          "confidence": 0.9665
+        }
+      ]
+    },
+    {
+      "seconds": 14.41,
+      "frame": "06-0014.41s.jpg",
+      "lines": [
+        {
+          "text": "=?",
+          "confidence": 0.5913
+        }
+      ]
+    },
+    {
+      "seconds": 16.82,
+      "frame": "07-0016.82s.jpg",
+      "lines": [
+        {
+          "text": "algoalpha.io",
+          "confidence": 0.9245
+        },
+        {
+          "text": "FOLLOW",
+          "confidence": 0.961
+        }
+      ]
+    }
+  ]
+}

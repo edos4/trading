@@ -1,0 +1,24 @@
+{
+  "index": 26,
+  "creator": "MrRhay World",
+  "url": "https://www.facebook.com/share/r/1EL5no7TAZ/",
+  "group": "8:37 AM (9)",
+  "directory": "026-mrrhay-world-1EL5no7TAZ",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T12:54:02.293667+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 2787598,
+    "sha256": "e43890068266770ca3c966d11ab26281da49def63bca35d578448ef3429f3b5f",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T12:54:30.897825+00:00"
+  },
+  "title": "61K views · 1K reactions | Those Wicks Are A Sell Zone. #ICT #XAUUSD #rejectionblock #liquidity #forextrading | MrRhay World",
+  "video_id": "1695296652172210",
+  "duration": 47.11,
+  "resolved_url": "https://m.facebook.com/watch/?v=1695296652172210&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.237328+00:00",
+  "review_method": "manual synthesis of complete machine transcript, page caption, and timestamped visible text"
+}

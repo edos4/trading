@@ -1,0 +1,24 @@
+{
+  "index": 399,
+  "creator": "Erick Jablonski",
+  "url": "https://www.facebook.com/share/r/1EYWmNviGD/",
+  "group": "9:16 AM (17)",
+  "directory": "399-erick-jablonski-1EYWmNviGD",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:18:55.560542+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 8918814,
+    "sha256": "e0391d75f5858879cf29530453e1bbc6260b07f37dfd76ec2bb8fa6bd34fd884",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:19:00.486005+00:00"
+  },
+  "title": "109K views · 1.5K reactions | Here’s a day trading strategy explained for 5 year olds #daytrader #daytrading #wifimoney #tradezella | Erick Jablonski",
+  "video_id": "1401786248751360",
+  "duration": 37.366,
+  "resolved_url": "https://m.facebook.com/watch/?v=1401786248751360&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.343904+00:00",
+  "review_method": "manual synthesis of the complete saved transcript and caption with inspection of original chart frames; OCR checked against the images where material"
+}

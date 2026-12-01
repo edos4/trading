@@ -1,0 +1,26 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+W
+
+[2.25s frame 01-0002.25s.jpg]
+| strategies
+lity Signals
+FAVORITES
+Wy VWAP Signals
+COMMUNITY
+VWAP Reversal Probability Signals
+
+[4.49s frame 02-0004.49s.jpg]
+75.3%
+
+[6.74s frame 03-0006.74s.jpg]
+
+[8.98s frame 04-0008.98s.jpg]
+
+[11.23s frame 05-0011.23s.jpg]
+
+[13.47s frame 06-0013.47s.jpg]
+
+[15.72s frame 07-0015.72s.jpg]
+algoalpha.io

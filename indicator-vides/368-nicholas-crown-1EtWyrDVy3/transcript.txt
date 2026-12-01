@@ -1,0 +1,42 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0004.08] MACD, F-tier. This is a lagging indicator of a lagging indicator.
+[0004.08–0007.68] By the time you get a crossover signal on MACD, the price has already moved.
+[0007.68–0013.44] In the 2022 bear market, the MACD indicators were late an average of 11 days. Pathetic.
+[0013.44–0016.40] Simple moving averages or SMAs, this is a tier.
+[0016.40–0020.72] The 50 and 200 day moving average matter because every institution is watching it.
+[0020.72–0023.28] Pension funds, CTAs, hedge funds.
+[0023.28–0025.68] This strategy works not necessarily because of fancy math,
+[0025.68–0028.00] but because everybody's using it, including me.
+[0028.00–0032.80] Stochastics. This is D tier. This is like MACD with even more noise. In trending markets,
+[0032.80–0036.72] it pins to the ceiling. In choppy markets, it just whipsaws. This thing worked back in the
+[0036.72–0041.12] day when humans were trading in a pit. Now 70% of trading is ALGO. Pointless. Fibonacci
+[0041.12–0045.60] retracement. Solid B tier. There is no economic reason that the fib works. The levels hold
+[0045.60–0049.92] because enough people believe that it's going home. RSI. That's C tier. RSI just measures
+[0049.92–0054.16] momentum. The problem is, is that you can stay overbought or oversold for weeks. If we
+[0054.16–0057.56] If we go back to 2022, crude actually stayed overbought
+[0057.56–0061.00] for 34 consecutive sessions while the price kept climbing.
+[0061.00–0063.44] So overbought is not a signal to sell.
+[0063.44–0065.92] In-house, we only use this for divergence.
+[0065.92–0067.04] Otherwise, it's a coin toss.
+[0067.04–0068.72] Bollinger Bands, B tier.
+[0068.72–0071.50] Bollinger Bands measure volatility, not direction.
+[0071.50–0073.06] Bollinger tells you when to pay attention,
+[0073.06–0074.92] otherwise you need another signal, B tier.
+[0074.92–0077.40] Donchian Channels certified A tier.
+[0077.40–0079.16] This is the highest high and lowest low
+[0079.16–0080.52] over 20 trading sessions.
+[0080.52–0082.52] Use Donchians for breakout systems.
+[0082.52–0084.08] All it's doing is letting you know
+[0084.08–0086.60] when price is doing something it hasn't done in 20 days.
+[0086.60–0088.56] When it comes to indicators, simple as beautiful.
+[0088.56–0090.36] Volume S tier.
+[0090.36–0093.40] Volume is the only indicator that's not derived from price.
+[0093.40–0096.20] Every other indicator just repackages the same data.
+[0096.20–0098.90] If you're a volume buff and you follow Trump's posts,
+[0098.90–0100.84] you would have caught moves before they happen.
+[0100.84–0102.20] Volume shows conviction
+[0102.20–0104.40] and occasionally it shows inside positioning
+[0104.40–0106.08] and that is worth its weight in gold.
+[0106.08–0107.76] I use these indicators all the time
+[0107.76–0109.44] in the Crown Macro to guide my research.
+[0109.44–0112.04] Just comment letter below and I'll send you the link.

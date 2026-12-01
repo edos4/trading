@@ -1,0 +1,175 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+tradefxgoldpro created with TradingView.com,
+Oct 15, 2026 01:48 UTC
+Gold 3 TVC 4,138.220 +31.674 (+0.77%)
+4,160.000
+4,139.169
+09:
+4,088,149
+4
+Strong Low
+@
+22:00
+23:00
+15
+01:00
+02:00
+03:00
+TradingView
+
+[2.06s frame 01-0002.06s.jpg]
+tradefxgoldpro created with TradingView.com,
+Oct 15, 2026 01:48 UTC
+Gold 3 TVC 4,138.220 +31.674 (+0.77%)
+4,160.000
+4,139.169
+it
+37
+0
+4,088,149
+4,084.212
+4,08
+Strong Low
+@
+22:00
+23:00
+15
+01:00
+02:00
+03:00
+TradingView
+
+[4.12s frame 02-0004.12s.jpg]
+tradefxgoldpro created with TradingView.com,
+Oct 15, 2026 01:48 UTC
+Gold 3 TVC 4,138.220 +31.674 (+0.77%)
+eal
+4,160.000
+4,139.169
+4,110.000
+4,10;
+37
+4,08
+4
+‘Strong Low
+@
+5.671
+22:00
+23:00
+15
+01:00
+02:00
+03:00
+TradingView
+
+[6.19s frame 03-0006.19s.jpg]
+tradefxgoldpro created with TradingView.com,
+Oct 15, 2026 01:48 UTC
+Gold TVC 4,138.220 +31.674 (+0.77%)
+4,160.000
+4,139.169
+4,110.000
+4,10:
+37
+5
+0
+4
+‘Strong Low
+@
+22:00
+23:00
+5
+01:00
+02:00
+03:00
+TradingView
+
+[8.25s frame 04-0008.25s.jpg]
+tradefxgoldpro created with TradingView.com,
+Oct 15, 2026 01:48 UTC
+Gold 3 TVC 4,138.220 +31.674 (+0.77%)
+4,160.000
+4,139.169
+4,110.000
+4,10:
+37
+5
+0
+4,08
+‘Strong Low
+@
+22:00
+23:00
+5
+01:00
+02:00
+03:00
+TradingView
+
+[10.31s frame 05-0010.31s.jpg]
+tradefxgoldpro created with TradingView.com,
+Oct 15, 2026 01:48 UTC
+Gold - TVC 4,138.220 +31.674 (+0.77%)
+ri
+4,160.000
+4,139.169
+4,110.000
+4,10:
+37
+5
+0
+4,08
+‘Strong Low
+@
+22:00
+23:00
+15
+01:00
+02:00
+03:00
+TradingView
+
+[12.37s frame 06-0012.37s.jpg]
+tradefxgoldpro created with TradingView.com,
+Oct 15, 2026 01:48 UTC
+Gold TVC 4,138.220 +31.674 (+0.77%)
+ri
+4,160.000
+4,139.169
+4,110.000
+4,10:
+212
+‘Strong Low
+@
+22:00
+23:00
+15
+01:00
+02:00
+03:00
+TradingView
+
+[14.43s frame 07-0014.43s.jpg]
+tradefxgoldpro created with TradingView.com,
+Oct 15, 2026 01:48 UTC
+Gold TVC 4,138.220 +31.674 (+0.77%)
+4,172.687
+A,
+4,160.000
+4,139.169
+4,110.000
+4,10:
+37
+0
+212
+‘Strong Low
+@
+22:00
+23:00
+15
+01:00
+02:00
+03:00
+TradingView

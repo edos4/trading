@@ -1,0 +1,50 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 1.76,
+      "frame": "01-0001.76s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 3.52,
+      "frame": "02-0003.52s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 5.28,
+      "frame": "03-0005.28s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 7.04,
+      "frame": "04-0007.04s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 8.8,
+      "frame": "05-0008.80s.jpg",
+      "lines": [
+        {
+          "text": "h",
+          "confidence": 0.6281
+        }
+      ]
+    },
+    {
+      "seconds": 10.56,
+      "frame": "06-0010.56s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 12.32,
+      "frame": "07-0012.32s.jpg",
+      "lines": []
+    }
+  ]
+}

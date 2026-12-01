@@ -1,0 +1,71 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+Swing | Swing High |
+1.23000
+|
+1.22500
+h
+1.22000
+OCT
+NOV
+DEC
+JAN
+FEB
+
+[1.41s frame 01-0001.41s.jpg]
+USD
+1.25000
+UNDERSTAND
+MARKET STRUCTURE
+1.23500
+Swing | Swing High |
+1.23000
+| Swing Low]
+1.22500
+| |
+1.22000
+OCT
+NOV
+DEC
+JAN
+FEB
+
+[2.81s frame 02-0002.81s.jpg]
+UNDERSTAND
+23000
+MARKET STRUCTURE
+—
+
+[4.22s frame 03-0004.22s.jpg]
+UNDERSTAND
+23000
+MARKET STRUCTURE
+BULLISH +HL
+23000
+22500
+HL
+22000
+
+[5.63s frame 04-0005.63s.jpg]
+UNDERSTAND
+|
+MARKET STRUCTURE
+
+[7.04s frame 05-0007.04s.jpg]
+\
+
+[8.44s frame 06-0008.44s.jpg]
+23000
+22500
+22500
+22000
+
+[9.85s frame 07-0009.85s.jpg]
+FOLLOW THE STRUCTURE
+READ THE SWINGS
+23500
+1.22500
+23000
+23000
+22000

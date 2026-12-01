@@ -1,0 +1,129 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:26:45.884826+00:00",
+  "language": "en",
+  "language_probability": 0.9997509121894836,
+  "duration": 46.277375,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Is this a buy or a sell?",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 2.0,
+      "end": 6.62,
+      "text": "Three seconds to decide.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 6.62,
+      "end": 8.12,
+      "text": "Let's analyze the chart.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 8.12,
+      "end": 11.62,
+      "text": "We have a clear downtrend making lower lows and lower highs.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 11.62,
+      "end": 14.12,
+      "text": "But suddenly, we see a sharp displacement higher",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 14.12,
+      "end": 16.12,
+      "text": "that breaks our last structural lower high.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 16.12,
+      "end": 19.62,
+      "text": "To a beginner, market structure has officially shifted to bullish.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 19.62,
+      "end": 22.12,
+      "text": "But in trading, context is everything.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 22.12,
+      "end": 23.62,
+      "text": "Look where this move stopped.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 23.62,
+      "end": 27.62,
+      "text": "We are sitting right in the middle of a massive institutional supply zone.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 27.62,
+      "end": 30.62,
+      "text": "Even with that aggressive push-up, notice the candlewicks.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 30.62,
+      "end": 34.52,
+      "text": "The market is refusing to accept prices above this level.",
+      "avg_logprob": -0.186,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 34.52,
+      "end": 36.28,
+      "text": "This break isn't a reversal.",
+      "avg_logprob": -0.186,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 36.28,
+      "end": 40.64,
+      "text": "It's actually a surgical move to hunt for retail liquidity before the trend continues",
+      "avg_logprob": -0.186,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 40.64,
+      "end": 41.64,
+      "text": "lower.",
+      "avg_logprob": -0.186,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 41.64,
+      "end": 43.44,
+      "text": "We are looking for a clean bearish candle.",
+      "avg_logprob": -0.186,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 43.44,
+      "end": 46.16,
+      "text": "Once that happens, the true expansion begins.",
+      "avg_logprob": -0.186,
+      "no_speech_prob": 0.029
+    }
+  ]
+}

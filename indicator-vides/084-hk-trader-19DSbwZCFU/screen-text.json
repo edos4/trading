@@ -1,0 +1,123 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "d",
+          "confidence": 0.8241
+        },
+        {
+          "text": "|",
+          "confidence": 0.7655
+        },
+        {
+          "text": "f",
+          "confidence": 0.5737
+        },
+        {
+          "text": "|",
+          "confidence": 0.8931
+        },
+        {
+          "text": "|",
+          "confidence": 0.8823
+        }
+      ]
+    },
+    {
+      "seconds": 2.55,
+      "frame": "01-0002.55s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.7784
+        }
+      ]
+    },
+    {
+      "seconds": 5.11,
+      "frame": "02-0005.11s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 7.66,
+      "frame": "03-0007.66s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.6246
+        },
+        {
+          "text": "|",
+          "confidence": 0.7172
+        }
+      ]
+    },
+    {
+      "seconds": 10.22,
+      "frame": "04-0010.22s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.6304
+        },
+        {
+          "text": "|",
+          "confidence": 0.6905
+        }
+      ]
+    },
+    {
+      "seconds": 12.77,
+      "frame": "05-0012.77s.jpg",
+      "lines": [
+        {
+          "text": "RESISTANCE",
+          "confidence": 0.965
+        },
+        {
+          "text": "TREND",
+          "confidence": 0.9662
+        },
+        {
+          "text": "a",
+          "confidence": 0.5689
+        },
+        {
+          "text": "|",
+          "confidence": 0.6451
+        }
+      ]
+    },
+    {
+      "seconds": 15.33,
+      "frame": "06-0015.33s.jpg",
+      "lines": [
+        {
+          "text": "RESISTANCE",
+          "confidence": 0.9592
+        },
+        {
+          "text": "TREND",
+          "confidence": 0.9656
+        },
+        {
+          "text": "tees",
+          "confidence": 0.6005
+        },
+        {
+          "text": "|",
+          "confidence": 0.6366
+        }
+      ]
+    },
+    {
+      "seconds": 17.88,
+      "frame": "07-0017.88s.jpg",
+      "lines": []
+    }
+  ]
+}

@@ -1,0 +1,767 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "New skill builds strategies",
+          "confidence": 0.9645
+        },
+        {
+          "text": "faster than TradingView",
+          "confidence": 0.9363
+        },
+        {
+          "text": "\\",
+          "confidence": 0.7561
+        },
+        {
+          "text": "‘|",
+          "confidence": 0.6437
+        },
+        {
+          "text": "THIS SKILL MIGHT",
+          "confidence": 0.9581
+        }
+      ]
+    },
+    {
+      "seconds": 6.15,
+      "frame": "01-0006.15s.jpg",
+      "lines": [
+        {
+          "text": "Agent",
+          "confidence": 0.957
+        },
+        {
+          "text": "© Open i",
+          "confidence": 0.686
+        },
+        {
+          "text": "Install the hosted API skill and GitHub Strategy Creator;",
+          "confidence": 0.9463
+        },
+        {
+          "text": "age",
+          "confidence": 0.8356
+        },
+        {
+          "text": "navigate exact API operations and calculation guides,",
+          "confidence": 0.8833
+        },
+        {
+          "text": "New Al skill builds strategies",
+          "confidence": 0.8904
+        },
+        {
+          "text": "faster than TradingView",
+          "confidence": 0.9388
+        },
+        {
+          "text": "Use the hosted Alphalnsider API skill for API integrations and calculations. The Alp",
+          "confidence": 0.9287
+        },
+        {
+          "text": "Skills repository provides the optional router and Strategy Creator for assistants th",
+          "confidence": 0.9563
+        },
+        {
+          "text": "the skills format.",
+          "confidence": 0.9478
+        },
+        {
+          "text": "Install a skill",
+          "confidence": 0.9612
+        },
+        {
+          "text": "Alphainsider",
+          "confidence": 0.8534
+        },
+        {
+          "text": "Use _alphainsider as an optional entry point that routes an explicit Alphalnsider req",
+          "confidence": 0.92
+        },
+        {
+          "text": "the matching published specialist.",
+          "confidence": 0.9652
+        },
+        {
+          "text": "It:",
+          "confidence": 0.9426
+        },
+        {
+          "text": "Routes API integrations and questions to alphainsider-api and automated pape",
+          "confidence": 0.9386
+        },
+        {
+          "text": "strategy projects to",
+          "confidence": 0.957
+        },
+        {
+          "text": "Asks you to choose when a request matches more than one specialist or does not",
+          "confidence": 0.9651
+        },
+        {
+          "text": "one.",
+          "confidence": 0.9613
+        },
+        {
+          "text": "Loads API guidance from the do",
+          "confidence": 0.9557
+        },
+        {
+          "text": "tion site and Strategy Creator from its pub!",
+          "confidence": 0.9394
+        },
+        {
+          "text": "GitHub skill.",
+          "confidence": 0.9208
+        },
+        {
+          "text": "Installs a specialist persistently or.",
+          "confidence": 0.9606
+        },
+        {
+          "text": "to",
+          "confidence": 0.9022
+        },
+        {
+          "text": "Choose this skill when you want help selec",
+          "confidence": 0.9628
+        },
+        {
+          "text": "specialist or prefer",
+          "confidence": 0.9649
+        },
+        {
+          "text": "explicit entry point.",
+          "confidence": 0.96
+        },
+        {
+          "text": "Install the optional Alphainsider router:",
+          "confidence": 0.9182
+        },
+        {
+          "text": "CALLED THE ALPHA",
+          "confidence": 0.9607
+        },
+        {
+          "text": "npx skills@latest add",
+          "confidence": 0.914
+        },
+        {
+          "text": "--skill alphainsider",
+          "confidence": 0.9184
+        },
+        {
+          "text": "API",
+          "confidence": 0.9018
+        },
+        {
+          "text": "Use the hosted API skill to navigate REST and WebSocket operat’",
+          "confidence": 0.9338
+        }
+      ]
+    },
+    {
+      "seconds": 12.3,
+      "frame": "02-0012.30s.jpg",
+      "lines": [
+        {
+          "text": "x x",
+          "confidence": 0.8043
+        },
+        {
+          "text": "x x Dram x © x",
+          "confidence": 0.7469
+        },
+        {
+          "text": "Beno x",
+          "confidence": 0.7747
+        },
+        {
+          "text": "Q Search...",
+          "confidence": 0.8874
+        },
+        {
+          "text": "=",
+          "confidence": 0.5557
+        },
+        {
+          "text": "Onthis",
+          "confidence": 0.8666
+        },
+        {
+          "text": "Getting Started",
+          "confidence": 0.9172
+        },
+        {
+          "text": "@ Open in",
+          "confidence": 0.6682
+        },
+        {
+          "text": "a ok",
+          "confidence": 0.8358
+        },
+        {
+          "text": "Install the hosted API skill and",
+          "confidence": 0.9186
+        },
+        {
+          "text": "GitHub Strategy Creator; agents can",
+          "confidence": 0.9563
+        },
+        {
+          "text": "navigate exact API operations and",
+          "confidence": 0.9562
+        },
+        {
+          "text": "calculation guides,",
+          "confidence": 0.9321
+        },
+        {
+          "text": "Configure c",
+          "confidence": 0.8828
+        },
+        {
+          "text": "Alphainsider agent skills",
+          "confidence": 0.9138
+        },
+        {
+          "text": "Use the",
+          "confidence": 0.9627
+        },
+        {
+          "text": "Use the hosted Alphalnsicer API skil for and calculations, The Alphainsider",
+          "confidence": 0.8499
+        },
+        {
+          "text": "Skils repository provides the optional router and Strategy Creator for assistants that support",
+          "confidence": 0.9417
+        },
+        {
+          "text": "‘Where to go",
+          "confidence": 0.8113
+        },
+        {
+          "text": "the skills format.",
+          "confidence": 0.9454
+        },
+        {
+          "text": "Install a skill",
+          "confidence": 0.925
+        },
+        {
+          "text": "Alphainsider",
+          "confidence": 0.8759
+        },
+        {
+          "text": "the matching published specialist.",
+          "confidence": 0.9642
+        },
+        {
+          "text": "Use an optional entry point that routes an explicit request to",
+          "confidence": 0.9204
+        },
+        {
+          "text": "tt",
+          "confidence": 0.7594
+        },
+        {
+          "text": ".",
+          "confidence": 0.662
+        },
+        {
+          "text": "Routes API integrations and questions to",
+          "confidence": 0.9368
+        },
+        {
+          "text": "strategy projects to",
+          "confidence": 0.9651
+        },
+        {
+          "text": "‘Asks you to choose when a request matches more than one specialist or does not identify",
+          "confidence": 0.9393
+        },
+        {
+          "text": "one.",
+          "confidence": 0.9523
+        },
+        {
+          "text": "Loads API guidance from the documentation site and Strategy Creator from its published",
+          "confidence": 0.9394
+        },
+        {
+          "text": "GitHub skill.",
+          "confidence": 0.7289
+        },
+        {
+          "text": ".",
+          "confidence": 0.6753
+        },
+        {
+          "text": "Instalis specialist persistently only when you ask it to.",
+          "confidence": 0.9223
+        },
+        {
+          "text": "Choose this skill when you want help selecting the right Alphainsider specialist or prefer one",
+          "confidence": 0.9446
+        },
+        {
+          "text": "explicit entry point.",
+          "confidence": 0.9445
+        },
+        {
+          "text": "Install the optional Alphainsider router:",
+          "confidence": 0.886
+        },
+        {
+          "text": "ekille@latest edd \\",
+          "confidence": 0.9016
+        },
+        {
+          "text": "~-skill",
+          "confidence": 0.694
+        },
+        {
+          "text": "Alphainsider AND WITHOUT HAVING",
+          "confidence": 0.8581
+        },
+        {
+          "text": "REST and WebSocket operations, authentication",
+          "confidence": 0.9471
+        },
+        {
+          "text": "Use the hoste,",
+          "confidence": 0.854
+        }
+      ]
+    },
+    {
+      "seconds": 18.44,
+      "frame": "03-0018.44s.jpg",
+      "lines": [
+        {
+          "text": "w@ — the Teed Sh -",
+          "confidence": 0.733
+        },
+        {
+          "text": "Inside dally",
+          "confidence": 0.8069
+        },
+        {
+          "text": "Eade",
+          "confidence": 0.6803
+        },
+        {
+          "text": "Grek may vets SF Seale If thers a",
+          "confidence": 0.7549
+        },
+        {
+          "text": "€: = _",
+          "confidence": 0.8042
+        },
+        {
+          "text": "all}: ;",
+          "confidence": 0.8132
+        },
+        {
+          "text": "Backtest Skip",
+          "confidence": 0.6804
+        },
+        {
+          "text": "Ha $",
+          "confidence": 0.6517
+        },
+        {
+          "text": "all: IA",
+          "confidence": 0.8028
+        },
+        {
+          "text": "3 MEB sentiment",
+          "confidence": 0.8513
+        },
+        {
+          "text": ": NB",
+          "confidence": 0.8222
+        },
+        {
+          "text": "Read: higher = sentiment =",
+          "confidence": 0.8257
+        },
+        {
+          "text": "8F Ne in vA:",
+          "confidence": 0.7635
+        },
+        {
+          "text": "10% 3",
+          "confidence": 0.8263
+        },
+        {
+          "text": "48% 18% 3",
+          "confidence": 0.751
+        },
+        {
+          "text": "3",
+          "confidence": 0.8784
+        },
+        {
+          "text": "= no",
+          "confidence": 0.7928
+        },
+        {
+          "text": "Closed",
+          "confidence": 0.9142
+        },
+        {
+          "text": "state ne trade.",
+          "confidence": 0.7433
+        },
+        {
+          "text": "iy be",
+          "confidence": 0.7312
+        },
+        {
+          "text": "This is &",
+          "confidence": 0.6798
+        },
+        {
+          "text": "the outage",
+          "confidence": 0.8716
+        },
+        {
+          "text": "im Not drive McDonald's earnings: the test is whether",
+          "confidence": 0.8339
+        },
+        {
+          "text": "IT NEEDS",
+          "confidence": 0.9666
+        },
+        {
+          "text": "Ask anything",
+          "confidence": 0.9663
+        },
+        {
+          "text": "+",
+          "confidence": 0.9668
+        },
+        {
+          "text": "©",
+          "confidence": 0.6496
+        },
+        {
+          "text": "=",
+          "confidence": 0.7766
+        }
+      ]
+    },
+    {
+      "seconds": 24.59,
+      "frame": "04-0024.59s.jpg",
+      "lines": [
+        {
+          "text": "buy-and-hold MCD, 2X after",
+          "confidence": 0.8905
+        },
+        {
+          "text": "a +2pp outage jump",
+          "confidence": 0.8574
+        },
+        {
+          "text": "Vind |",
+          "confidence": 0.738
+        },
+        {
+          "text": "Is",
+          "confidence": 0.9231
+        },
+        {
+          "text": "THE",
+          "confidence": 0.9624
+        },
+        {
+          "text": "& Download",
+          "confidence": 0.8438
+        },
+        {
+          "text": "Copy link",
+          "confidence": 0.9139
+        }
+      ]
+    },
+    {
+      "seconds": 30.74,
+      "frame": "05-0030.74s.jpg",
+      "lines": [
+        {
+          "text": "epte",
+          "confidence": 0.5555
+        },
+        {
+          "text": "(1231)",
+          "confidence": 0.9411
+        },
+        {
+          "text": "x",
+          "confidence": 0.9449
+        },
+        {
+          "text": "Open",
+          "confidence": 0.5571
+        },
+        {
+          "text": "x",
+          "confidence": 0.9625
+        },
+        {
+          "text": "Alpha",
+          "confidence": 0.792
+        },
+        {
+          "text": "x",
+          "confidence": 0.9426
+        },
+        {
+          "text": "A)",
+          "confidence": 0.5803
+        },
+        {
+          "text": "ding",
+          "confidence": 0.97
+        },
+        {
+          "text": "buy",
+          "confidence": 0.9606
+        },
+        {
+          "text": "nd-ho",
+          "confidence": 0.9212
+        },
+        {
+          "text": "le",
+          "confidence": 0.7726
+        },
+        {
+          "text": "Boost to",
+          "confidence": 0.9554
+        },
+        {
+          "text": "ong",
+          "confidence": 0.969
+        },
+        {
+          "text": "cen",
+          "confidence": 0.887
+        },
+        {
+          "text": "stat:",
+          "confidence": 0.881
+        },
+        {
+          "text": "it",
+          "confidence": 0.8223
+        },
+        {
+          "text": "broken p",
+          "confidence": 0.9286
+        },
+        {
+          "text": "r",
+          "confidence": 0.6714
+        },
+        {
+          "text": "nt jump",
+          "confidence": 0.882
+        },
+        {
+          "text": "n",
+          "confidence": 0.8389
+        },
+        {
+          "text": "poin",
+          "confidence": 0.8182
+        },
+        {
+          "text": "th",
+          "confidence": 0.9629
+        },
+        {
+          "text": "od",
+          "confidence": 0.963
+        },
+        {
+          "text": "print",
+          "confidence": 0.8938
+        },
+        {
+          "text": "nttps",
+          "confidence": 0.7687
+        },
+        {
+          "text": "iim",
+          "confidence": 0.634
+        },
+        {
+          "text": "broken",
+          "confidence": 0.8512
+        },
+        {
+          "text": "od",
+          "confidence": 0.9619
+        },
+        {
+          "text": "on",
+          "confidence": 0.9495
+        },
+        {
+          "text": "n/sti",
+          "confidence": 0.872
+        },
+        {
+          "text": "Sho",
+          "confidence": 0.9693
+        },
+        {
+          "text": "Da",
+          "confidence": 0.7335
+        },
+        {
+          "text": "!",
+          "confidence": 0.5695
+        },
+        {
+          "text": "ce",
+          "confidence": 0.8446
+        },
+        {
+          "text": "Vo",
+          "confidence": 0.6834
+        },
+        {
+          "text": "nt",
+          "confidence": 0.7135
+        },
+        {
+          "text": "h",
+          "confidence": 0.673
+        },
+        {
+          "text": "© Sep 15, 2026",
+          "confidence": 0.9626
+        },
+        {
+          "text": "Now",
+          "confidence": 0.9653
+        },
+        {
+          "text": "Holdings",
+          "confidence": 0.9554
+        },
+        {
+          "text": "Ord",
+          "confidence": 0.9673
+        },
+        {
+          "text": "Sectors",
+          "confidence": 0.9681
+        },
+        {
+          "text": "@ USD ALPHAINSIDER",
+          "confidence": 0.9214
+        },
+        {
+          "text": "17 mins",
+          "confidence": 0.9619
+        },
+        {
+          "text": "Amount",
+          "confidence": 0.9633
+        },
+        {
+          "text": "Purchase Price",
+          "confidence": 0.966
+        },
+        {
+          "text": "Cur",
+          "confidence": 0.9691
+        },
+        {
+          "text": "Pr",
+          "confidence": 0.96
+        },
+        {
+          "text": "100'",
+          "confidence": 0.8819
+        },
+        {
+          "text": "$1",
+          "confidence": 0.9154
+        },
+        {
+          "text": "$1",
+          "confidence": 0.9592
+        },
+        {
+          "text": "Max 2x Leverage",
+          "confidence": 0.9641
+        },
+        {
+          "text": "Timeline",
+          "confidence": 0.9541
+        }
+      ]
+    },
+    {
+      "seconds": 36.89,
+      "frame": "06-0036.89s.jpg",
+      "lines": [
+        {
+          "text": "\\\\\\",
+          "confidence": 0.7737
+        },
+        {
+          "text": "CODE NO GUESSING",
+          "confidence": 0.9593
+        }
+      ]
+    },
+    {
+      "seconds": 43.04,
+      "frame": "07-0043.04s.jpg",
+      "lines": [
+        {
+          "text": "4",
+          "confidence": 0.5612
+        },
+        {
+          "text": "IF YOU WANT",
+          "confidence": 0.9522
+        }
+      ]
+    },
+    {
+      "seconds": 49.18,
+      "frame": "08-0049.18s.jpg",
+      "lines": [
+        {
+          "text": "OS",
+          "confidence": 0.6617
+        },
+        {
+          "text": "<",
+          "confidence": 0.8676
+        },
+        {
+          "text": "~",
+          "confidence": 0.8354
+        },
+        {
+          "text": "J",
+          "confidence": 0.9405
+        }
+      ]
+    }
+  ]
+}

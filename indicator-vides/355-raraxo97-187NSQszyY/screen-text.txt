@@ -1,0 +1,473 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+Bullish
+Bearish
+Bullish
+Continuation
+Continuation
+Reversal
+--- TP
+-— Entry
+——
+SL
+SL
+Entry
+— Entry
+---- SL
+i
+Ascending Triangle
+Descending Triangle
+Double Bottom
+--- TP
+|
+f
+i Entry
+SL
+TP
+|
+SL
+|
+Bullish Wedge
+Bearish Wedge
+Triple Bottom
+TP
+-~- SL
+f
+Entry
+Entry
+Entry
+—
+SL
+1p
+Bullish Flag
+Bearish Flag
+Inverted H&S
+TP
+SL
+TP
+<-~~ Entry
+\
+Entry
+Entry
+SL
+--- SL
+TP
+Bullish Symmetrical
+Bearish Symmetrical
+Falling Wedge
+Triangle
+Triangle
+ig.laxon
+
+[0.70s frame 01-0000.70s.jpg]
+Bullish
+Bearish
+Bullish
+Continuation
+Continuation
+Reversal
+--- TP
+-— Entry
+——
+SL
+SL
+Entry
+— Entry
+---- SL
+i
+Ascending Triangle
+Descending Triangle
+Double Bottom
+--- TP
+|
+f
+i Entry
+SL
+TP
+|
+SL
+|
+Bullish Wedge
+Bearish Wedge
+Triple Bottom
+TP
+-~- SL
+f
+Entry
+Entry
+Entry
+—
+SL
+1p
+Bullish Flag
+Bearish Flag
+Inverted H&S
+TP
+SL
+TP
+<-~~ Entry
+\
+Entry
+Entry
+SL
+--- SL
+TP
+Bullish Symmetrical
+Bearish Symmetrical
+Falling Wedge
+Triangle
+Triangle
+ig.laxon
+
+[1.40s frame 02-0001.40s.jpg]
+Bullish
+Bearish
+Bullish
+Continuation
+Continuation
+Reversal
+--- TP
+-— Entry
+SL
+Entry
+SL
+— Entry
+SL
+i
+Double Bottom
+Ascending Triangle
+Descending Triangle
+--- TP
+f
+a
+i Entry
+NG
+SL
+|
+---- SL
+Bullish Wedge
+Bearish Wedge
+Triple Bottom
+TP
+-~-
+f
+Entry
+Entry
+Entry
+—
+SL
+Tp
+Bullish Flag
+Bearish Flag
+Inverted H&S
+TP
+SL
+TP
+\
+==== Entry
+Entry
+SL
+--- SL
+TP
+Bullish Symmetrical
+Bearish Symmetrical
+Falling Wedge
+Triangle
+Triangle
+ig.laxon
+
+[2.09s frame 03-0002.09s.jpg]
+Bullish
+Bearish
+Bullish
+Continuation
+Continuation
+Reversal
+--- TP
+-— Entry
+——
+SL
+Entry
+SL
+— Entry
+-TP
+SL
+i
+Ascending Triangle
+Descending Triangle
+Double Bottom
+TP
+|
+| i ----- Entry
+|,
+--TP
+SL
+Bullish Wedge
+Bearish Wedge
+Triple Bottom
+TP
+SL
+TP
+Entry
+Entry
+Entry
+—
+SL
+Tp
+Bullish Flag
+Bearish Flag
+Inverted H&S
+TP
+SL
+=
+TP
+Entry
+\
+==== Entry
+Entry
+SL
+Wag.
+TP
+--- SL
+Bullish Symmetrical
+Bearish Symmetrical
+Falling Wedge
+Triangle
+Triangle
+ig.laxon
+
+[2.79s frame 04-0002.79s.jpg]
+Bullish
+Bearish
+Bullish
+Continuation
+Continuation
+Reversal
+--- TP
+-— Entry
+——
+SL
+Entry
+SL
+— Entry
+-TP
+SL
+i
+Ascending Triangle
+Descending Triangle
+Double Bottom
+TP
+|
+| i ----- Entry
+|,
+--TP
+SL
+Bullish Wedge
+Bearish Wedge
+Triple Bottom
+TP
+SL
+TP
+Entry
+Entry
+Entry
+—
+SL
+Tp
+Bullish Flag
+Bearish Flag
+Inverted H&S
+TP
+SL
+=
+TP
+Entry
+\
+==== Entry
+Entry
+SL
+Wag.
+TP
+--- SL
+Bullish Symmetrical
+Bearish Symmetrical
+Falling Wedge
+Triangle
+Triangle
+ig.laxon
+
+[3.49s frame 05-0003.49s.jpg]
+Bullish
+Bearish
+Bullish
+Continuation
+Continuation
+Reversal
+--- TP
+-— Entry
+——
+SL
+Entry
+SL
+— Entry
+-TP
+SL
+i
+Ascending Triangle
+Descending Triangle
+Double Bottom
+TP
+TP
+| i Entry
+SL
+|
+---- SL
+Bullish Wedge
+Bearish Wedge
+Triple Bottom
+TP
+SL
+TP
+Entry
+Entry
+Entry
+—
+SL
+Bullish Flag
+Bearish Flag
+Inverted H&S
+TP
+SL
+TP
+Entry
+\
+Entry
+Entry
+SL
+TP
+--- SL
+Bullish Symmetrical
+Bearish Symmetrical
+Falling Wedge
+Triangle
+Triangle
+ig.laxon
+
+[4.19s frame 06-0004.19s.jpg]
+Bullish
+Bearish
+Bullish
+Continuation
+Continuation
+Reversal
+--- TP
+-— Entry
+——
+SL
+=.
+Entry
+SL
+— Entry
+-TP
+SL
+i
+Ascending Triangle
+Descending Triangle
+Double Bottom
+TP
+$1
+| i Entry
+entry
+SL
+|
+---- SL
+Bullish Wedge
+Bearish Wedge
+Triple Bottom
+TP
+SL
+TP
+Entry
+Entry
+Entry
+—
+SL
+Bullish Flag
+Bearish Flag
+Inverted H&S
+TP
+SL
+TP
+Entry
+\
+Entry
+Entry
+SL
+TP
+--- SL
+Bullish Symmetrical
+Bearish Symmetrical
+Falling Wedge
+Triangle
+Triangle
+ig.laxon
+
+[4.88s frame 07-0004.88s.jpg]
+Bullish
+Bearish
+Bullish
+Continuation
+Continuation
+Reversal
+--- TP
+-— Entry
+——
+SL
+=.
+Entry
+SL
+— Entry
+-TP
+SL
+i
+Ascending Triangle
+Descending Triangle
+Double Bottom
+TP
+$1
+| i Entry
+entry
+SL
+|
+---- SL
+Bullish Wedge
+Bearish Wedge
+Triple Bottom
+TP
+SL
+TP
+Entry
+Entry
+Entry
+—
+SL
+Bullish Flag
+Bearish Flag
+Inverted H&S
+TP
+SL
+TP
+Entry
+\
+Entry
+Entry
+SL
+TP
+--- SL
+Bullish Symmetrical
+Bearish Symmetrical
+Falling Wedge
+Triangle
+Triangle
+ig.laxon

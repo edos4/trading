@@ -1,0 +1,87 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:24:55.709533+00:00",
+  "language": "en",
+  "language_probability": 0.999782145023346,
+  "duration": 29.7215625,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.56,
+      "text": "I tested this trading strategy with a hundred different trades over the span of three months",
+      "avg_logprob": -0.225,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 4.56,
+      "end": 7.72,
+      "text": "and made a total profit of 130%.",
+      "avg_logprob": -0.225,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 7.72,
+      "end": 9.2,
+      "text": "First you want to get on trading view.",
+      "avg_logprob": -0.225,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 9.2,
+      "end": 12.28,
+      "text": "Type in DEMA then click this one double EMA.",
+      "avg_logprob": -0.225,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 12.28,
+      "end": 14.0,
+      "text": "Then you want to add the super trend indicator.",
+      "avg_logprob": -0.225,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 14.0,
+      "end": 17.0,
+      "text": "I like this one by Kevon, yeah, this guy.",
+      "avg_logprob": -0.225,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 17.0,
+      "end": 20.04,
+      "text": "Once you have the indicators added go to the settings of the double exponential",
+      "avg_logprob": -0.225,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 20.04,
+      "end": 21.04,
+      "text": "moving average.",
+      "avg_logprob": -0.225,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 21.04,
+      "end": 23.84,
+      "text": "Make sure you're on the inputs tab and change the length to 200.",
+      "avg_logprob": -0.225,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 23.84,
+      "end": 26.2,
+      "text": "I'm also going to change the color of mine to blue.",
+      "avg_logprob": -0.225,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 26.2,
+      "end": 29.72,
+      "text": "Then go to the settings of the supertrend indicator, change the ATR period.",
+      "avg_logprob": -0.358,
+      "no_speech_prob": 0.1
+    }
+  ]
+}

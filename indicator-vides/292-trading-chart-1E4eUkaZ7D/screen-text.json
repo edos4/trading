@@ -1,0 +1,405 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.5751
+        }
+      ]
+    },
+    {
+      "seconds": 4.26,
+      "frame": "01-0004.26s.jpg",
+      "lines": [
+        {
+          "text": "©",
+          "confidence": 0.6152
+        },
+        {
+          "text": "15m 30m th 4h D W",
+          "confidence": 0.9175
+        },
+        {
+          "text": "| Indicators",
+          "confidence": 0.8047
+        },
+        {
+          "text": "@ 5",
+          "confidence": 0.7293
+        },
+        {
+          "text": "t",
+          "confidence": 0.9189
+        },
+        {
+          "text": "/",
+          "confidence": 0.7219
+        },
+        {
+          "text": "|",
+          "confidence": 0.8498
+        },
+        {
+          "text": "|",
+          "confidence": 0.5851
+        },
+        {
+          "text": "THIS INDICATOR",
+          "confidence": 0.9553
+        }
+      ]
+    },
+    {
+      "seconds": 8.52,
+      "frame": "02-0008.52s.jpg",
+      "lines": [
+        {
+          "text": "1",
+          "confidence": 0.7682
+        },
+        {
+          "text": "/",
+          "confidence": 0.9024
+        },
+        {
+          "text": "Indicators, metrics, and strategies",
+          "confidence": 0.9645
+        },
+        {
+          "text": "supertrend",
+          "confidence": 0.9224
+        },
+        {
+          "text": "PERSONAL",
+          "confidence": 0.9675
+        },
+        {
+          "text": "FAVORITES",
+          "confidence": 0.9608
+        },
+        {
+          "text": "Machine Learning Supertrend",
+          "confidence": 0.9374
+        },
+        {
+          "text": "Favorites",
+          "confidence": 0.9646
+        },
+        {
+          "text": "Volatility Gated Supertrend [E",
+          "confidence": 0.9265
+        },
+        {
+          "text": "My scripts",
+          "confidence": 0.9658
+        },
+        {
+          "text": "Machine Learning Adaptive Su",
+          "confidence": 0.9414
+        },
+        {
+          "text": "Invite-only",
+          "confidence": 0.9181
+        },
+        {
+          "text": "TECHNICALS",
+          "confidence": 0.9133
+        },
+        {
+          "text": "fq Purchased",
+          "confidence": 0.8137
+        },
+        {
+          "text": "Supertrend",
+          "confidence": 0.9096
+        },
+        {
+          "text": "BUILT-IN",
+          "confidence": 0.9437
+        },
+        {
+          "text": "Supertrend Strategy",
+          "confidence": 0.9415
+        },
+        {
+          "text": "COMMUNITY",
+          "confidence": 0.9595
+        },
+        {
+          "text": "di] Fundamentals",
+          "confidence": 0.8637
+        },
+        {
+          "text": "SuperTrend",
+          "confidence": 0.6147
+        },
+        {
+          "text": "SuperTrend",
+          "confidence": 0.5938
+        },
+        {
+          "text": "COMMUNITY",
+          "confidence": 0.9614
+        },
+        {
+          "text": "Al (Clustering) [Lu",
+          "confidence": 0.9582
+        },
+        {
+          "text": "Editors’ picks",
+          "confidence": 0.8733
+        },
+        {
+          "text": "+",
+          "confidence": 0.9496
+        },
+        {
+          "text": "SuperTrend STRATEGY",
+          "confidence": 0.8161
+        },
+        {
+          "text": "nw",
+          "confidence": 0.592
+        },
+        {
+          "text": "+",
+          "confidence": 0.9298
+        },
+        {
+          "text": "al",
+          "confidence": 0.6114
+        },
+        {
+          "text": "AND YOU rend EXPLORER / SCRE",
+          "confidence": 0.947
+        },
+        {
+          "text": "Cy Trending",
+          "confidence": 0.867
+        },
+        {
+          "text": "Supertrend + Relative Volume",
+          "confidence": 0.924
+        },
+        {
+          "text": "Oscillator [LuxAlg",
+          "confidence": 0.9257
+        },
+        {
+          "text": "Store",
+          "confidence": 0.969
+        },
+        {
+          "text": "Ladder ATR",
+          "confidence": 0.9053
+        },
+        {
+          "text": "Supertrend",
+          "confidence": 0.9142
+        }
+      ]
+    },
+    {
+      "seconds": 12.78,
+      "frame": "03-0012.78s.jpg",
+      "lines": [
+        {
+          "text": "metrics, and strategies",
+          "confidence": 0.9642
+        },
+        {
+          "text": "FAVORITES",
+          "confidence": 0.9593
+        },
+        {
+          "text": "Machine Learning Supertrend [Aslan]",
+          "confidence": 0.9321
+        },
+        {
+          "text": "Zimord",
+          "confidence": 0.9259
+        },
+        {
+          "text": "Volatility Gated [BackQuant]",
+          "confidence": 0.9073
+        },
+        {
+          "text": "BackQua",
+          "confidence": 0.9271
+        },
+        {
+          "text": "ww Machine Learning Adaptive ©",
+          "confidence": 0.8039
+        },
+        {
+          "text": "AlgoAlpt",
+          "confidence": 0.7199
+        },
+        {
+          "text": "TECHNICALS",
+          "confidence": 0.9086
+        },
+        {
+          "text": "Supertrend",
+          "confidence": 0.9119
+        },
+        {
+          "text": "Supertrend Strategy",
+          "confidence": 0.9437
+        },
+        {
+          "text": "+",
+          "confidence": 0.6714
+        },
+        {
+          "text": "COMMUNITY",
+          "confidence": 0.9653
+        },
+        {
+          "text": "itals",
+          "confidence": 0.7106
+        },
+        {
+          "text": "KivancO;",
+          "confidence": 0.8215
+        },
+        {
+          "text": "SuperTrend",
+          "confidence": 0.7706
+        },
+        {
+          "text": "everget",
+          "confidence": 0.9186
+        },
+        {
+          "text": "icks",
+          "confidence": 0.7141
+        },
+        {
+          "text": "Al (Clustering) [LuxAlgo]",
+          "confidence": 0.9409
+        },
+        {
+          "text": "LuxAlgo",
+          "confidence": 0.9308
+        },
+        {
+          "text": "+",
+          "confidence": 0.9665
+        },
+        {
+          "text": "SuperTrend STRATEGY",
+          "confidence": 0.7995
+        },
+        {
+          "text": "+",
+          "confidence": 0.9621
+        },
+        {
+          "text": "KivancO;",
+          "confidence": 0.7408
+        },
+        {
+          "text": "KivancO;",
+          "confidence": 0.7901
+        },
+        {
+          "text": "Supertrend + Relative Volume (Kernel O",
+          "confidence": 0.8664
+        },
+        {
+          "text": "fluxchar",
+          "confidence": 0.9253
+        },
+        {
+          "text": "Oscillator [LuxAlgo]",
+          "confidence": 0.9282
+        },
+        {
+          "text": "LuxAlgo",
+          "confidence": 0.9318
+        },
+        {
+          "text": "Trendos¢",
+          "confidence": 0.5524
+        },
+        {
+          "text": "Supertrend - Ladder ATR",
+          "confidence": 0.9345
+        },
+        {
+          "text": "i]",
+          "confidence": 0.661
+        }
+      ]
+    },
+    {
+      "seconds": 17.04,
+      "frame": "04-0017.04s.jpg",
+      "lines": [
+        {
+          "text": "YOUR",
+          "confidence": 0.9644
+        },
+        {
+          "text": "Bearish Gated",
+          "confidence": 0.9589
+        },
+        {
+          "text": "Defaults",
+          "confidence": 0.9563
+        },
+        {
+          "text": "Vv",
+          "confidence": 0.5708
+        }
+      ]
+    },
+    {
+      "seconds": 21.3,
+      "frame": "05-0021.30s.jpg",
+      "lines": [
+        {
+          "text": "i",
+          "confidence": 0.7085
+        },
+        {
+          "text": "I",
+          "confidence": 0.581
+        },
+        {
+          "text": "i",
+          "confidence": 0.7218
+        }
+      ]
+    },
+    {
+      "seconds": 25.56,
+      "frame": "06-0025.56s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.5612
+        }
+      ]
+    },
+    {
+      "seconds": 29.82,
+      "frame": "07-0029.82s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.587
+        },
+        {
+          "text": "OVER HERE",
+          "confidence": 0.95
+        }
+      ]
+    }
+  ]
+}

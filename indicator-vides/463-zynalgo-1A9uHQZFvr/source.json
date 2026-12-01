@@ -1,0 +1,24 @@
+{
+  "index": 463,
+  "creator": "ZynAlgo",
+  "url": "https://www.facebook.com/share/r/1A9uHQZFvr/",
+  "group": "9:20 AM (13)",
+  "directory": "463-zynalgo-1A9uHQZFvr",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:21:40.778406+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 649970,
+    "sha256": "21ca962f27b8d7291ee544e963f908ef5c1f63e30c0a5a5045eecea0766f0410",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:22:18.291271+00:00"
+  },
+  "title": "38K views · 252 reactions | I Hate Indicator. Then I Found This One… 🫣 | ZynAlgo",
+  "video_id": "2919170928419837",
+  "duration": 12.538,
+  "resolved_url": "https://m.facebook.com/watch/?v=2919170928419837&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.360676+00:00",
+  "review_method": "manual reading of the complete saved caption and machine transcript, with direct inspection of original sampled frames; visually legible settings take precedence over ASR/OCR"
+}

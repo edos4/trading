@@ -1,0 +1,24 @@
+{
+  "index": 109,
+  "creator": "Gowin Trades",
+  "url": "https://www.facebook.com/share/v/1MZm2X6JwQ/",
+  "group": "8:46 AM (13)",
+  "directory": "109-gowin-trades-1MZm2X6JwQ",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:06:13.212098+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 2190591,
+    "sha256": "d4a01299ce6e5260c2d5e0f72f55b9f50f7d8e4a9e9c3274f3b92003d64c0f63",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:06:17.595316+00:00"
+  },
+  "title": "32K reactions · 885 shares | Test your trading psychology to know if you will be profitable in trading. #tradingpsychology #liquditytrading #cryptotrading #forextrading #challenge | Gowin Trades",
+  "video_id": "4168741870120232",
+  "duration": 93.933,
+  "resolved_url": "https://m.facebook.com/watch/?v=4168741870120232&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.264722+00:00",
+  "review_method": "manual synthesis of the complete machine transcript, saved caption, and timestamped chart evidence"
+}

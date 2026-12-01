@@ -1,0 +1,100 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "3 steps to a Perfect",
+          "confidence": 0.9246
+        },
+        {
+          "text": "entry every single time",
+          "confidence": 0.9602
+        },
+        {
+          "text": "|",
+          "confidence": 0.9525
+        }
+      ]
+    },
+    {
+      "seconds": 4.03,
+      "frame": "01-0004.03s.jpg",
+      "lines": [
+        {
+          "text": "STEPS",
+          "confidence": 0.9672
+        }
+      ]
+    },
+    {
+      "seconds": 8.06,
+      "frame": "02-0008.06s.jpg",
+      "lines": [
+        {
+          "text": "TRADE",
+          "confidence": 0.9611
+        }
+      ]
+    },
+    {
+      "seconds": 12.09,
+      "frame": "03-0012.09s.jpg",
+      "lines": [
+        {
+          "text": "i",
+          "confidence": 0.7528
+        }
+      ]
+    },
+    {
+      "seconds": 16.12,
+      "frame": "04-0016.12s.jpg",
+      "lines": [
+        {
+          "text": "|!",
+          "confidence": 0.6908
+        },
+        {
+          "text": "56",
+          "confidence": 0.8621
+        },
+        {
+          "text": "Risk/reward ratio: 1",
+          "confidence": 0.9423
+        },
+        {
+          "text": "Target: 10.413 (0.232%) 1,041.3, Amount: 1",
+          "confidence": 0.9656
+        }
+      ]
+    },
+    {
+      "seconds": 20.15,
+      "frame": "05-0020.15s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 24.19,
+      "frame": "06-0024.19s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.9199
+        }
+      ]
+    },
+    {
+      "seconds": 28.22,
+      "frame": "07-0028.22s.jpg",
+      "lines": [
+        {
+          "text": "i",
+          "confidence": 0.5605
+        }
+      ]
+    }
+  ]
+}

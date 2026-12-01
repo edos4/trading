@@ -1,0 +1,229 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Why You Always Hit SL",
+          "confidence": 0.9566
+        },
+        {
+          "text": "Then Price Hit TP",
+          "confidence": 0.9626
+        },
+        {
+          "text": "Ors",
+          "confidence": 0.5555
+        },
+        {
+          "text": "Lesson from My Mentor",
+          "confidence": 0.9665
+        },
+        {
+          "text": "David Paul",
+          "confidence": 0.9636
+        }
+      ]
+    },
+    {
+      "seconds": 4.62,
+      "frame": "01-0004.62s.jpg",
+      "lines": [
+        {
+          "text": "Why You Always Hit SL",
+          "confidence": 0.9585
+        },
+        {
+          "text": "Then Price Hit TP",
+          "confidence": 0.9611
+        }
+      ]
+    },
+    {
+      "seconds": 9.23,
+      "frame": "02-0009.23s.jpg",
+      "lines": [
+        {
+          "text": "Why You Always Hit SL",
+          "confidence": 0.9577
+        },
+        {
+          "text": "Then Price Hit TP",
+          "confidence": 0.9557
+        },
+        {
+          "text": "—",
+          "confidence": 0.8879
+        },
+        {
+          "text": "Lesson from My Mentor",
+          "confidence": 0.9643
+        },
+        {
+          "text": "David Paul",
+          "confidence": 0.9618
+        }
+      ]
+    },
+    {
+      "seconds": 13.85,
+      "frame": "03-0013.85s.jpg",
+      "lines": [
+        {
+          "text": "Why You Always Hit SL",
+          "confidence": 0.958
+        },
+        {
+          "text": "Then Price Hit TP",
+          "confidence": 0.9577
+        },
+        {
+          "text": "\\",
+          "confidence": 0.8088
+        },
+        {
+          "text": "Lesson from My Mentor",
+          "confidence": 0.9652
+        },
+        {
+          "text": "David Paul",
+          "confidence": 0.9657
+        }
+      ]
+    },
+    {
+      "seconds": 18.47,
+      "frame": "04-0018.47s.jpg",
+      "lines": [
+        {
+          "text": "Why You Always Hit SL",
+          "confidence": 0.957
+        },
+        {
+          "text": "Then Price Hit TP",
+          "confidence": 0.9639
+        },
+        {
+          "text": "1:00",
+          "confidence": 0.9424
+        },
+        {
+          "text": "23:00",
+          "confidence": 0.8026
+        },
+        {
+          "text": "Lesson from My Mentor",
+          "confidence": 0.9639
+        },
+        {
+          "text": "David Paul",
+          "confidence": 0.9659
+        }
+      ]
+    },
+    {
+      "seconds": 23.08,
+      "frame": "05-0023.08s.jpg",
+      "lines": [
+        {
+          "text": "Why You Always Hit SL",
+          "confidence": 0.9569
+        },
+        {
+          "text": "Then Price Hit TP",
+          "confidence": 0.9589
+        },
+        {
+          "text": "BEEN",
+          "confidence": 0.966
+        },
+        {
+          "text": "Lesson from My Mentor",
+          "confidence": 0.9629
+        },
+        {
+          "text": "David Paul",
+          "confidence": 0.9618
+        }
+      ]
+    },
+    {
+      "seconds": 27.7,
+      "frame": "06-0027.70s.jpg",
+      "lines": [
+        {
+          "text": "Why You Always Hit SL",
+          "confidence": 0.9488
+        },
+        {
+          "text": "Then Price Hit TP",
+          "confidence": 0.9619
+        },
+        {
+          "text": "|",
+          "confidence": 0.5834
+        },
+        {
+          "text": "Lesson from My Mentor",
+          "confidence": 0.9641
+        },
+        {
+          "text": "David Paul",
+          "confidence": 0.9666
+        }
+      ]
+    },
+    {
+      "seconds": 32.32,
+      "frame": "07-0032.32s.jpg",
+      "lines": [
+        {
+          "text": "Why You Always Hit SL",
+          "confidence": 0.958
+        },
+        {
+          "text": "Then Price Hit TP",
+          "confidence": 0.9608
+        },
+        {
+          "text": "=",
+          "confidence": 0.6865
+        },
+        {
+          "text": "xt",
+          "confidence": 0.5602
+        },
+        {
+          "text": "NN",
+          "confidence": 0.7142
+        },
+        {
+          "text": "|",
+          "confidence": 0.7552
+        },
+        {
+          "text": "vent",
+          "confidence": 0.5762
+        },
+        {
+          "text": "ya",
+          "confidence": 0.5661
+        },
+        {
+          "text": "vit",
+          "confidence": 0.5541
+        },
+        {
+          "text": "Lesson from My Mentor",
+          "confidence": 0.9657
+        },
+        {
+          "text": "David Paul",
+          "confidence": 0.9668
+        }
+      ]
+    }
+  ]
+}

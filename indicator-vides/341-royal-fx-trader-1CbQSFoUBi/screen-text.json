@@ -1,0 +1,273 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "DESCENDING | ASCENDING |",
+          "confidence": 0.7511
+        },
+        {
+          "text": "CHANNEL",
+          "confidence": 0.7672
+        },
+        {
+          "text": "SYMMETRICAL | ASCENDING _|",
+          "confidence": 0.6127
+        },
+        {
+          "text": "TRIANGLE |",
+          "confidence": 0.6728
+        },
+        {
+          "text": "HEAD & INVERTED HEAD | DOUBLE",
+          "confidence": 0.8635
+        },
+        {
+          "text": "Vi",
+          "confidence": 0.623
+        }
+      ]
+    },
+    {
+      "seconds": 2.13,
+      "frame": "01-0002.13s.jpg",
+      "lines": [
+        {
+          "text": "DESCENDING | ASCENDING |",
+          "confidence": 0.778
+        },
+        {
+          "text": "CHANNEL",
+          "confidence": 0.731
+        },
+        {
+          "text": "‘SYMMETRICAL | ASCENDING",
+          "confidence": 0.6839
+        },
+        {
+          "text": "‘TRIANGLE |",
+          "confidence": 0.7345
+        },
+        {
+          "text": "HEAD & INVERTED HEAD | DOUBLE TOP”",
+          "confidence": 0.8491
+        },
+        {
+          "text": "Vi",
+          "confidence": 0.6597
+        },
+        {
+          "text": "i",
+          "confidence": 0.5526
+        }
+      ]
+    },
+    {
+      "seconds": 4.25,
+      "frame": "02-0004.25s.jpg",
+      "lines": [
+        {
+          "text": "DESCENDING | ASCENDING |",
+          "confidence": 0.778
+        },
+        {
+          "text": "CHANNEL",
+          "confidence": 0.731
+        },
+        {
+          "text": "‘SYMMETRICAL | ASCENDING",
+          "confidence": 0.6839
+        },
+        {
+          "text": "‘TRIANGLE |",
+          "confidence": 0.7345
+        },
+        {
+          "text": "HEAD & INVERTED HEAD | DOUBLE TOP”",
+          "confidence": 0.8491
+        },
+        {
+          "text": "Vi",
+          "confidence": 0.6597
+        },
+        {
+          "text": "i",
+          "confidence": 0.5526
+        }
+      ]
+    },
+    {
+      "seconds": 6.38,
+      "frame": "03-0006.38s.jpg",
+      "lines": [
+        {
+          "text": "DESCENDING | ASCENDING |",
+          "confidence": 0.8061
+        },
+        {
+          "text": "SYMMETRICAL | ASCENDING",
+          "confidence": 0.6928
+        },
+        {
+          "text": "‘TRIANGLE |",
+          "confidence": 0.6958
+        },
+        {
+          "text": "Vi",
+          "confidence": 0.6973
+        },
+        {
+          "text": "SHOULDER |",
+          "confidence": 0.7556
+        },
+        {
+          "text": "HEAD & INVERTED HEAD | DOUBLE",
+          "confidence": 0.8494
+        },
+        {
+          "text": "i",
+          "confidence": 0.5639
+        }
+      ]
+    },
+    {
+      "seconds": 8.5,
+      "frame": "04-0008.50s.jpg",
+      "lines": [
+        {
+          "text": "DESCENDING | ASCENDING |",
+          "confidence": 0.8061
+        },
+        {
+          "text": "SYMMETRICAL | ASCENDING",
+          "confidence": 0.6928
+        },
+        {
+          "text": "‘TRIANGLE |",
+          "confidence": 0.6958
+        },
+        {
+          "text": "Vi",
+          "confidence": 0.6973
+        },
+        {
+          "text": "SHOULDER |",
+          "confidence": 0.7556
+        },
+        {
+          "text": "HEAD & INVERTED HEAD | DOUBLE",
+          "confidence": 0.8494
+        },
+        {
+          "text": "i",
+          "confidence": 0.5639
+        }
+      ]
+    },
+    {
+      "seconds": 10.63,
+      "frame": "05-0010.63s.jpg",
+      "lines": [
+        {
+          "text": "DESCENDING | ASCENDING |",
+          "confidence": 0.8154
+        },
+        {
+          "text": "SYMMETRICAL | ASCENDING",
+          "confidence": 0.6928
+        },
+        {
+          "text": "‘TRIANGLE |",
+          "confidence": 0.6958
+        },
+        {
+          "text": "Vi",
+          "confidence": 0.6973
+        },
+        {
+          "text": "SHOULDER |",
+          "confidence": 0.7556
+        },
+        {
+          "text": "HEAD & INVERTED HEAD | DOUBLE",
+          "confidence": 0.8494
+        },
+        {
+          "text": "i",
+          "confidence": 0.5639
+        }
+      ]
+    },
+    {
+      "seconds": 12.76,
+      "frame": "06-0012.76s.jpg",
+      "lines": [
+        {
+          "text": "DESCENDING | ASCENDING |",
+          "confidence": 0.8061
+        },
+        {
+          "text": "SYMMETRICAL | ASCENDING",
+          "confidence": 0.6928
+        },
+        {
+          "text": "‘TRIANGLE |",
+          "confidence": 0.6958
+        },
+        {
+          "text": "Vi",
+          "confidence": 0.6973
+        },
+        {
+          "text": "SHOULDER |",
+          "confidence": 0.7556
+        },
+        {
+          "text": "HEAD & INVERTED HEAD | DOUBLE",
+          "confidence": 0.8494
+        },
+        {
+          "text": "i",
+          "confidence": 0.5639
+        }
+      ]
+    },
+    {
+      "seconds": 14.88,
+      "frame": "07-0014.88s.jpg",
+      "lines": [
+        {
+          "text": "DESCENDING | ASCENDING |",
+          "confidence": 0.8061
+        },
+        {
+          "text": "SYMMETRICAL | ASCENDING",
+          "confidence": 0.6928
+        },
+        {
+          "text": "‘TRIANGLE |",
+          "confidence": 0.6958
+        },
+        {
+          "text": "Vi",
+          "confidence": 0.6973
+        },
+        {
+          "text": "SHOULDER |",
+          "confidence": 0.7556
+        },
+        {
+          "text": "HEAD & INVERTED HEAD | DOUBLE",
+          "confidence": 0.8494
+        },
+        {
+          "text": "i",
+          "confidence": 0.5639
+        }
+      ]
+    }
+  ]
+}

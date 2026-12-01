@@ -1,0 +1,24 @@
+{
+  "index": 334,
+  "creator": "ICT Trading Lab",
+  "url": "https://www.facebook.com/share/r/1CLhmSUHMz/",
+  "group": "9:12 AM (16)",
+  "directory": "334-ict-trading-lab-1CLhmSUHMz",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:16:34.576003+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 393807,
+    "sha256": "e3c410a4f264ebf3f5f5beee3e186231d23d8aa817e41d10549090d08139a3de",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:16:42.287554+00:00"
+  },
+  "title": "693 reactions · 49 shares | Classic Entry Patterns! Learn to spot liquidity sweeps and reaction from Supply/Demand zones. Which one of these do you look for the most? Comment below! #forextrading #daytrading #pricetraction #ict #tradingsignals | ICT Trading Lab",
+  "video_id": "1387083813580285",
+  "duration": 5.04,
+  "resolved_url": "https://m.facebook.com/watch/?v=1387083813580285&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.325532+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

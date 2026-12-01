@@ -1,0 +1,24 @@
+{
+  "index": 267,
+  "creator": "FiboGhost X RNS",
+  "url": "https://www.facebook.com/share/v/1KRaUyCnFG/",
+  "group": "9:08 AM (19)",
+  "directory": "267-fiboghost-x-rns-1KRaUyCnFG",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:14:00.914134+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 9474565,
+    "sha256": "aab399b5ffe41994c42cc774a53257438406600fb7826712f7ba4f1542d0910b",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:14:08.237713+00:00"
+  },
+  "title": "2K views · 33 reactions | The Only Smart Money Trading Strategy You Need to Beat the Banks #forextrading #fyppppppppppppppppppppppp #crypto #goviral #beginner | FiboGhost X RNS",
+  "video_id": "3811370332336521",
+  "duration": 477.03,
+  "resolved_url": "https://m.facebook.com/watch/?v=3811370332336521&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.307744+00:00",
+  "review_method": "manual synthesis of complete machine transcript, caption and original chart evidence"
+}

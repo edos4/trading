@@ -1,0 +1,185 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:24:03.761324+00:00",
+  "language": "en",
+  "language_probability": 0.9997730851173401,
+  "duration": 49.3409375,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.16,
+      "text": "This skill might've just killed TradingView.",
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 3.16,
+      "end": 4.76,
+      "text": "I've never seen anything this easy.",
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 4.76,
+      "end": 7.72,
+      "text": "The skill is called the Alpha Insider Strategy Creator,",
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 7.72,
+      "end": 10.48,
+      "text": "which lets you build out trading strategies",
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 10.48,
+      "end": 13.24,
+      "text": "without using code and without having to use TradingView.",
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 13.24,
+      "end": 14.28,
+      "text": "You install the skill,",
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 14.28,
+      "end": 16.44,
+      "text": "then ask it to build you a trading strategy.",
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 16.44,
+      "end": 19.12,
+      "text": "It asks you all the questions it needs to build it out.",
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 19.12,
+      "end": 20.12,
+      "text": "Before you take it live,",
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 20.12,
+      "end": 22.48,
+      "text": "it'll do its best work on back-testing the data",
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 22.48,
+      "end": 23.32,
+      "text": "and the strategy.",
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 23.32,
+      "end": 25.24,
+      "text": "This V2 RAW is clearly the better one.",
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 25.24,
+      "end": 27.28,
+      "text": "Then it creates a routine or scheduled tasks",
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 27.28,
+      "end": 30.4,
+      "text": "so that the strategy runs for you all the time through AI",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 30.4,
+      "end": 32.8,
+      "text": "and then you can track the strategy right here",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 32.8,
+      "end": 34.6,
+      "text": "and then go up here and click on auto trade",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 34.6,
+      "end": 36.04,
+      "text": "which lets you connect to your broker.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 36.04,
+      "end": 39.36,
+      "text": "No pine script code, no guessing, repainting,",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 39.36,
+      "end": 40.2,
+      "text": "none of that.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 40.2,
+      "end": 41.64,
+      "text": "You build what you want, back test",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 41.64,
+      "end": 43.0,
+      "text": "and then watch it trade live.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 43.0,
+      "end": 44.16,
+      "text": "If you want a full video",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 44.16,
+      "end": 45.88,
+      "text": "where I cover how to install the skill,",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 45.88,
+      "end": 47.88,
+      "text": "get it set up and do an entire walkthrough,",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 47.88,
+      "end": 49.88,
+      "text": "comment video and I'll send it over.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.003
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "index": 13,
+  "creator": "John.Trading",
+  "url": "https://www.facebook.com/share/r/1F2bJCkQXM/",
+  "group": "8:35 AM (8)",
+  "directory": "013-john-trading-1F2bJCkQXM",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T12:51:15.508439+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 2759890,
+    "sha256": "b740dc3b7d0a4fe0b9e773407d35857ec23c1022605d298f2372e729ece23e06",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T12:51:19.320176+00:00"
+  },
+  "title": "63K views · 1.7K reactions | these are the apps moving into 2027 w/ me 🐐 #TradingApps #TradingTok #FinanceApps #2027 | John.Trading",
+  "video_id": "1119456080694173",
+  "duration": 18.0,
+  "resolved_url": "https://m.facebook.com/watch/?v=1119456080694173&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.232608+00:00",
+  "review_method": "manual reading of the complete eight-frame visual sequence and saved description; no useful speech was detected"
+}

@@ -1,0 +1,221 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "—",
+          "confidence": 0.5553
+        },
+        {
+          "text": "Bullish Patterns",
+          "confidence": 0.9622
+        },
+        {
+          "text": "jl",
+          "confidence": 0.7335
+        },
+        {
+          "text": "Bearish Patterns",
+          "confidence": 0.9658
+        },
+        {
+          "text": "\\",
+          "confidence": 0.7792
+        },
+        {
+          "text": "Koinly",
+          "confidence": 0.9288
+        }
+      ]
+    },
+    {
+      "seconds": 2.12,
+      "frame": "01-0002.12s.jpg",
+      "lines": [
+        {
+          "text": "Bullish Patterns",
+          "confidence": 0.9654
+        },
+        {
+          "text": "Bearish Patterns",
+          "confidence": 0.9643
+        },
+        {
+          "text": "Koinly",
+          "confidence": 0.9286
+        }
+      ]
+    },
+    {
+      "seconds": 4.24,
+      "frame": "02-0004.24s.jpg",
+      "lines": [
+        {
+          "text": "Bullish Patterns",
+          "confidence": 0.9654
+        },
+        {
+          "text": "Bearish Patterns",
+          "confidence": 0.9643
+        },
+        {
+          "text": "Koinly",
+          "confidence": 0.9286
+        }
+      ]
+    },
+    {
+      "seconds": 6.36,
+      "frame": "03-0006.36s.jpg",
+      "lines": [
+        {
+          "text": "Bullish Patterns",
+          "confidence": 0.9651
+        },
+        {
+          "text": "I,",
+          "confidence": 0.6308
+        },
+        {
+          "text": "jl",
+          "confidence": 0.7501
+        },
+        {
+          "text": "|",
+          "confidence": 0.6041
+        },
+        {
+          "text": "Bearish Patterns",
+          "confidence": 0.9659
+        },
+        {
+          "text": "Koinly",
+          "confidence": 0.9224
+        }
+      ]
+    },
+    {
+      "seconds": 8.49,
+      "frame": "04-0008.49s.jpg",
+      "lines": [
+        {
+          "text": "Bullish Patterns",
+          "confidence": 0.9651
+        },
+        {
+          "text": "I,",
+          "confidence": 0.6308
+        },
+        {
+          "text": "jl",
+          "confidence": 0.7501
+        },
+        {
+          "text": "|",
+          "confidence": 0.6041
+        },
+        {
+          "text": "Bearish Patterns",
+          "confidence": 0.9659
+        },
+        {
+          "text": "Koinly",
+          "confidence": 0.9224
+        }
+      ]
+    },
+    {
+      "seconds": 10.61,
+      "frame": "05-0010.61s.jpg",
+      "lines": [
+        {
+          "text": "Bullish Patterns",
+          "confidence": 0.9644
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.7821
+        },
+        {
+          "text": "ll",
+          "confidence": 0.6471
+        },
+        {
+          "text": "|",
+          "confidence": 0.7446
+        },
+        {
+          "text": "Bearish Patterns",
+          "confidence": 0.9624
+        },
+        {
+          "text": "Koinly",
+          "confidence": 0.9283
+        }
+      ]
+    },
+    {
+      "seconds": 12.73,
+      "frame": "06-0012.73s.jpg",
+      "lines": [
+        {
+          "text": "Bullish Patterns",
+          "confidence": 0.9644
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.7821
+        },
+        {
+          "text": "ll",
+          "confidence": 0.6471
+        },
+        {
+          "text": "|",
+          "confidence": 0.7446
+        },
+        {
+          "text": "Bearish Patterns",
+          "confidence": 0.9624
+        },
+        {
+          "text": "Koinly",
+          "confidence": 0.9283
+        }
+      ]
+    },
+    {
+      "seconds": 14.85,
+      "frame": "07-0014.85s.jpg",
+      "lines": [
+        {
+          "text": "Bullish Patterns",
+          "confidence": 0.9644
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.7821
+        },
+        {
+          "text": "ll",
+          "confidence": 0.6471
+        },
+        {
+          "text": "|",
+          "confidence": 0.7446
+        },
+        {
+          "text": "Bearish Patterns",
+          "confidence": 0.9633
+        },
+        {
+          "text": "Koinly",
+          "confidence": 0.9283
+        }
+      ]
+    }
+  ]
+}

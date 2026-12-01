@@ -1,0 +1,24 @@
+{
+  "index": 356,
+  "creator": "Rohit Prasad",
+  "url": "https://www.facebook.com/share/v/1CocU39nzV/",
+  "group": "9:13 AM (14)",
+  "directory": "356-rohit-prasad-1CocU39nzV",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:17:33.354231+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 2331439,
+    "sha256": "147121e3505b0e186facee6a1f2671e798fa8f68a8bea101fd64a2e9931e2e81",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:17:39.418388+00:00"
+  },
+  "title": "345K views · 4.6K reactions | 📊 Volume Profile | FVG | Order Block | Liquidity Low Volume → Avoid ❌ | High Volume → Key Zone 🎯 Find the right zone. Wait for the reaction. Execute. | Rohit Prasad",
+  "video_id": "2102788823779332",
+  "duration": 99.705,
+  "resolved_url": "https://m.facebook.com/watch/?v=2102788823779332&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.332333+00:00",
+  "review_method": "manual review of the complete saved transcript and caption, original sampled frames and legible chart labels; silent diagrams are read visually rather than inferred from music"
+}

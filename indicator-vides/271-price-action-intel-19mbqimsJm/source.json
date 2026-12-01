@@ -1,0 +1,24 @@
+{
+  "index": 271,
+  "creator": "Price Action Intel",
+  "url": "https://www.facebook.com/share/r/19mbqimsJm/",
+  "group": "9:08 AM (19)",
+  "directory": "271-price-action-intel-19mbqimsJm",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:14:18.462800+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 1756125,
+    "sha256": "fe12284328d66b053d090ede95c201915501cadcc79b71bfedc86d6df694b8ac",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:14:32.312006+00:00"
+  },
+  "title": "287K views · 4.3K reactions | 90% of Traders Fail This Price Action Test #PriceAction #SMC #TradingStrategy #MarketStructure #icttrading | Price Action Intel",
+  "video_id": "3880408095434781",
+  "duration": 46.295,
+  "resolved_url": "https://m.facebook.com/watch/?v=3880408095434781&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.308857+00:00",
+  "review_method": "manual synthesis of complete machine transcript, caption and original chart evidence"
+}

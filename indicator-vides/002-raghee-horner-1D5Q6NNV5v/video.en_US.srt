@@ -1,0 +1,83 @@
+1
+00:00:00,000 --> 00:00:03,841
+Anchored volume weighted
+average price is so easy and
+
+2
+00:00:03,841 --> 00:00:07,441
+simple. I can explain it to you
+while making my morning coffee.
+
+3
+00:00:07,441 --> 00:00:10,881
+First, start with positioning
+not prediction to see where the
+
+4
+00:00:10,881 --> 00:00:14,161
+bulk of traders are sitting.
+Then anchor the volume weighted
+
+5
+00:00:14,161 --> 00:00:16,881
+average price of the VWAP to
+meaningful events like
+
+6
+00:00:16,881 --> 00:00:21,441
+earnings, major news, FOMC, and
+capitulation lows. Check the
+
+7
+00:00:21,441 --> 00:00:24,961
+volume. You want higher volume.
+Next, read psychology from
+
+8
+00:00:24,961 --> 00:00:27,281
+price events versus the
+anchored volume weighted
+
+9
+00:00:27,281 --> 00:00:31,341
+average price to identify who
+is pro and who is underwater.
+
+10
+00:00:31,341 --> 00:00:34,221
+After, use anchored volume
+weighted average price as a
+
+11
+00:00:34,221 --> 00:00:37,661
+filter. Not necessarily a
+trigger to decide which side to
+
+12
+00:00:37,661 --> 00:00:41,821
+trade. Finally, refine volume
+candles and reanchor after
+
+13
+00:00:41,821 --> 00:00:46,061
+capitulation days that redefine
+positioning. This lets you
+
+14
+00:00:46,061 --> 00:00:49,261
+filter bad, low probability
+trades with a real edge. Are
+
+15
+00:00:49,261 --> 00:00:51,741
+you a trader who wants
+consistent profitable account
+
+16
+00:00:51,741 --> 00:00:54,621
+growth while managing risk?
+Follow for more trading
+
+17
+00:00:54,621 --> 00:00:57,297
+education.

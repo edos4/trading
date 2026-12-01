@@ -1,0 +1,220 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:09:03.170547+00:00",
+  "language": "en",
+  "language_probability": 0.9988168478012085,
+  "duration": 105.90625,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.32,
+      "text": "buy or sell. You have three seconds to decide. Alright, let's break this chart. Price has been",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.068
+    },
+    {
+      "start": 6.32,
+      "end": 12.24,
+      "text": "moving in a clear bullish structure, consistently forming higher highs and higher lows. Notice,",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.068
+    },
+    {
+      "start": 12.24,
+      "end": 18.08,
+      "text": "after this liquidity grab, price gave a clear bullish structure shift with strong displacement,",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.068
+    },
+    {
+      "start": 18.08,
+      "end": 24.32,
+      "text": "confirming a clear break of structure. However, from this higher high, price started",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.068
+    },
+    {
+      "start": 24.32,
+      "end": 28.88,
+      "text": "consolidating within this candle's range and then gave a bearish structure shift with this",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.068
+    },
+    {
+      "start": 28.88,
+      "end": 33.6,
+      "text": "massive bearish candle. But notice that the previous swing low is still intact,",
+      "avg_logprob": -0.086,
+      "no_speech_prob": 0.061
+    },
+    {
+      "start": 33.6,
+      "end": 39.28,
+      "text": "meaning the entire move has happened above it. Price may have hunted stop losses on both sides.",
+      "avg_logprob": -0.086,
+      "no_speech_prob": 0.061
+    },
+    {
+      "start": 39.28,
+      "end": 44.16,
+      "text": "Also, from a smart money concepts perspective, until the previous swing low is broken and price",
+      "avg_logprob": -0.086,
+      "no_speech_prob": 0.061
+    },
+    {
+      "start": 44.16,
+      "end": 51.28,
+      "text": "closes below it, the bullish structure remains intact. Yes, this massive bearish candle is",
+      "avg_logprob": -0.086,
+      "no_speech_prob": 0.061
+    },
+    {
+      "start": 51.28,
+      "end": 58.08,
+      "text": "a warning sign, so we need to be cautious. If this liquidity hunting is acting as inducement",
+      "avg_logprob": -0.086,
+      "no_speech_prob": 0.061
+    },
+    {
+      "start": 58.08,
+      "end": 61.04,
+      "text": "and price shows strong bullish displacement",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 61.04,
+      "end": 64.2,
+      "text": "or a confirmed structure shift to the upside.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 64.2,
+      "end": 66.52,
+      "text": "I will look for a buying opportunity.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 66.52,
+      "end": 69.04,
+      "text": "However, if this bearish momentum continues",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 69.04,
+      "end": 71.3,
+      "text": "and price closes below the support level,",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 71.3,
+      "end": 73.66,
+      "text": "it could signal a change of character.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 73.66,
+      "end": 74.5,
+      "text": "In that case,",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 74.5,
+      "end": 77.1,
+      "text": "we will reassess the market structure accordingly.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 77.1,
+      "end": 79.78,
+      "text": "Now let's see how market reacts next.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 79.78,
+      "end": 82.04,
+      "text": "Yes, notice how price held the zone,",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 82.04,
+      "end": 83.72,
+      "text": "formed rejection candles,",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 83.72,
+      "end": 86.32,
+      "text": "and then delivered a bullish structure shift.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 86.32,
+      "end": 89.44,
+      "text": "This gives us confirmation to enter a buy trade.",
+      "avg_logprob": -0.16,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 89.44,
+      "end": 92.72,
+      "text": "With our stop loss placed below the recent structure",
+      "avg_logprob": -0.16,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 92.72,
+      "end": 95.48,
+      "text": "and a target offering at least a one ratio,",
+      "avg_logprob": -0.16,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 95.48,
+      "end": 97.32,
+      "text": "three risk to reward.",
+      "avg_logprob": -0.16,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 97.32,
+      "end": 99.8,
+      "text": "Now, let's see what happens next.",
+      "avg_logprob": -0.16,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 99.8,
+      "end": 101.88,
+      "text": "Our target was achieved perfectly.",
+      "avg_logprob": -0.16,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 101.88,
+      "end": 104.64,
+      "text": "If you like this analysis, don't forget to like,",
+      "avg_logprob": -0.16,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 104.64,
+      "end": 105.94,
+      "text": "share and subscribe.",
+      "avg_logprob": -0.16,
+      "no_speech_prob": 0.001
+    }
+  ]
+}

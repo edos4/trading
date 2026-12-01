@@ -1,0 +1,24 @@
+{
+  "index": 427,
+  "creator": "ZynAlgo",
+  "url": "https://www.facebook.com/share/r/1Hr4KDLZLF/",
+  "group": "9:17 AM (18)",
+  "directory": "427-zynalgo-1Hr4KDLZLF",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:20:05.919137+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 1508432,
+    "sha256": "a9e373e5a897d738e4793d706c4a4facd14f453f8ac1a3895a47b994947180c3",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:20:10.918303+00:00"
+  },
+  "title": "65K views · 325 reactions | I just deleted every other indicator | ZynAlgo",
+  "video_id": "2478631686249991",
+  "duration": 14.766,
+  "resolved_url": "https://m.facebook.com/watch/?v=2478631686249991&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.350835+00:00",
+  "review_method": "manual inspection of all original advertisement frames and the complete caption; music is not treated as a narrated technical method"
+}

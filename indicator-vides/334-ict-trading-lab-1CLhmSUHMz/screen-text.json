@@ -1,0 +1,521 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "CLASSIC ENTRY PATTERNS",
+          "confidence": 0.944
+        },
+        {
+          "text": "SUPPLY",
+          "confidence": 0.9644
+        },
+        {
+          "text": "1",
+          "confidence": 0.764
+        },
+        {
+          "text": "|",
+          "confidence": 0.8199
+        },
+        {
+          "text": "DOUBLE TOP",
+          "confidence": 0.9641
+        },
+        {
+          "text": "SUPPLY",
+          "confidence": 0.8079
+        },
+        {
+          "text": "|",
+          "confidence": 0.7903
+        },
+        {
+          "text": "|",
+          "confidence": 0.68
+        },
+        {
+          "text": "i",
+          "confidence": 0.8507
+        },
+        {
+          "text": "|",
+          "confidence": 0.6112
+        },
+        {
+          "text": "fi",
+          "confidence": 0.8197
+        },
+        {
+          "text": "DEMAND",
+          "confidence": 0.9501
+        },
+        {
+          "text": "it",
+          "confidence": 0.5665
+        },
+        {
+          "text": "‘|",
+          "confidence": 0.6349
+        },
+        {
+          "text": "i",
+          "confidence": 0.6448
+        },
+        {
+          "text": "HEAD AND",
+          "confidence": 0.9565
+        },
+        {
+          "text": "SHOULDERS",
+          "confidence": 0.9667
+        },
+        {
+          "text": "SHOULDERS",
+          "confidence": 0.9643
+        }
+      ]
+    },
+    {
+      "seconds": 0.7,
+      "frame": "01-0000.70s.jpg",
+      "lines": [
+        {
+          "text": "CLASSIC ENTRY PATTERNS",
+          "confidence": 0.944
+        },
+        {
+          "text": "SUPPLY",
+          "confidence": 0.9644
+        },
+        {
+          "text": "1",
+          "confidence": 0.764
+        },
+        {
+          "text": "|",
+          "confidence": 0.8199
+        },
+        {
+          "text": "DOUBLE TOP",
+          "confidence": 0.9641
+        },
+        {
+          "text": "SUPPLY",
+          "confidence": 0.8079
+        },
+        {
+          "text": "|",
+          "confidence": 0.7903
+        },
+        {
+          "text": "|",
+          "confidence": 0.68
+        },
+        {
+          "text": "i",
+          "confidence": 0.8507
+        },
+        {
+          "text": "|",
+          "confidence": 0.6112
+        },
+        {
+          "text": "fi",
+          "confidence": 0.8197
+        },
+        {
+          "text": "DEMAND",
+          "confidence": 0.9501
+        },
+        {
+          "text": "it",
+          "confidence": 0.5665
+        },
+        {
+          "text": "‘|",
+          "confidence": 0.6349
+        },
+        {
+          "text": "i",
+          "confidence": 0.6448
+        },
+        {
+          "text": "HEAD AND",
+          "confidence": 0.9565
+        },
+        {
+          "text": "SHOULDERS",
+          "confidence": 0.9667
+        },
+        {
+          "text": "SHOULDERS",
+          "confidence": 0.9643
+        }
+      ]
+    },
+    {
+      "seconds": 1.4,
+      "frame": "02-0001.40s.jpg",
+      "lines": [
+        {
+          "text": "CLASSIC ENTRY PATTERNS",
+          "confidence": 0.9364
+        },
+        {
+          "text": "SUPPLY",
+          "confidence": 0.9648
+        },
+        {
+          "text": "1",
+          "confidence": 0.7626
+        },
+        {
+          "text": "h,",
+          "confidence": 0.7806
+        },
+        {
+          "text": "|",
+          "confidence": 0.8406
+        },
+        {
+          "text": "DOUBLE TOP",
+          "confidence": 0.9626
+        },
+        {
+          "text": "SUPPLY",
+          "confidence": 0.8846
+        },
+        {
+          "text": "i",
+          "confidence": 0.5621
+        },
+        {
+          "text": "|",
+          "confidence": 0.9391
+        },
+        {
+          "text": "|",
+          "confidence": 0.6735
+        },
+        {
+          "text": "it",
+          "confidence": 0.6214
+        },
+        {
+          "text": "‘|",
+          "confidence": 0.6896
+        },
+        {
+          "text": "SHOULDERS",
+          "confidence": 0.9688
+        },
+        {
+          "text": "SHOULDERS",
+          "confidence": 0.9606
+        }
+      ]
+    },
+    {
+      "seconds": 2.09,
+      "frame": "03-0002.09s.jpg",
+      "lines": [
+        {
+          "text": "CLASSIC ENTRY PATTERNS",
+          "confidence": 0.9517
+        },
+        {
+          "text": "SUPPLY",
+          "confidence": 0.9629
+        },
+        {
+          "text": "1",
+          "confidence": 0.7176
+        },
+        {
+          "text": "h,",
+          "confidence": 0.5624
+        },
+        {
+          "text": "|",
+          "confidence": 0.8337
+        },
+        {
+          "text": "Mf",
+          "confidence": 0.5538
+        },
+        {
+          "text": "DOUBLE TOP",
+          "confidence": 0.9665
+        },
+        {
+          "text": "SUPPLY",
+          "confidence": 0.8589
+        },
+        {
+          "text": "|",
+          "confidence": 0.8108
+        },
+        {
+          "text": "|",
+          "confidence": 0.6927
+        },
+        {
+          "text": "fi",
+          "confidence": 0.8326
+        },
+        {
+          "text": "SHOULDERS",
+          "confidence": 0.9682
+        },
+        {
+          "text": "SHOULDERS",
+          "confidence": 0.9572
+        }
+      ]
+    },
+    {
+      "seconds": 2.79,
+      "frame": "04-0002.79s.jpg",
+      "lines": [
+        {
+          "text": "CLASSIC ENTRY PATTERNS",
+          "confidence": 0.9517
+        },
+        {
+          "text": "SUPPLY",
+          "confidence": 0.9629
+        },
+        {
+          "text": "1",
+          "confidence": 0.7176
+        },
+        {
+          "text": "h,",
+          "confidence": 0.5624
+        },
+        {
+          "text": "|",
+          "confidence": 0.8337
+        },
+        {
+          "text": "Mf",
+          "confidence": 0.5538
+        },
+        {
+          "text": "DOUBLE TOP",
+          "confidence": 0.9665
+        },
+        {
+          "text": "SUPPLY",
+          "confidence": 0.8589
+        },
+        {
+          "text": "|",
+          "confidence": 0.8108
+        },
+        {
+          "text": "|",
+          "confidence": 0.6927
+        },
+        {
+          "text": "fi",
+          "confidence": 0.8326
+        },
+        {
+          "text": "SHOULDERS",
+          "confidence": 0.9682
+        },
+        {
+          "text": "SHOULDERS",
+          "confidence": 0.9572
+        }
+      ]
+    },
+    {
+      "seconds": 3.49,
+      "frame": "05-0003.49s.jpg",
+      "lines": [
+        {
+          "text": "CLASSIC ENTRY PATTERNS",
+          "confidence": 0.955
+        },
+        {
+          "text": "SUPPLY",
+          "confidence": 0.9637
+        },
+        {
+          "text": "1",
+          "confidence": 0.6811
+        },
+        {
+          "text": "h,",
+          "confidence": 0.6361
+        },
+        {
+          "text": "DOUBLE TOP",
+          "confidence": 0.9652
+        },
+        {
+          "text": "SUPPLY",
+          "confidence": 0.8917
+        },
+        {
+          "text": "i",
+          "confidence": 0.5923
+        },
+        {
+          "text": "|",
+          "confidence": 0.8231
+        },
+        {
+          "text": "|",
+          "confidence": 0.6858
+        },
+        {
+          "text": "fi",
+          "confidence": 0.8328
+        },
+        {
+          "text": "J",
+          "confidence": 0.5573
+        },
+        {
+          "text": "SHOULDERS",
+          "confidence": 0.9654
+        },
+        {
+          "text": "SHOULDERS",
+          "confidence": 0.9625
+        }
+      ]
+    },
+    {
+      "seconds": 4.19,
+      "frame": "06-0004.19s.jpg",
+      "lines": [
+        {
+          "text": "CLASSIC ENTRY PATTERNS",
+          "confidence": 0.9489
+        },
+        {
+          "text": "SUPPLY",
+          "confidence": 0.9664
+        },
+        {
+          "text": "1",
+          "confidence": 0.6844
+        },
+        {
+          "text": "h,",
+          "confidence": 0.6219
+        },
+        {
+          "text": "|",
+          "confidence": 0.8489
+        },
+        {
+          "text": "DOUBLE TOP",
+          "confidence": 0.966
+        },
+        {
+          "text": "SUPPLY",
+          "confidence": 0.8243
+        },
+        {
+          "text": "i",
+          "confidence": 0.5967
+        },
+        {
+          "text": "|",
+          "confidence": 0.8295
+        },
+        {
+          "text": "|",
+          "confidence": 0.7312
+        },
+        {
+          "text": "i",
+          "confidence": 0.9163
+        },
+        {
+          "text": "fi",
+          "confidence": 0.8219
+        },
+        {
+          "text": "SHOULDERS",
+          "confidence": 0.9675
+        },
+        {
+          "text": "SHOULDERS",
+          "confidence": 0.959
+        }
+      ]
+    },
+    {
+      "seconds": 4.88,
+      "frame": "07-0004.88s.jpg",
+      "lines": [
+        {
+          "text": "CLASSIC ENTRY PATTERNS",
+          "confidence": 0.9384
+        },
+        {
+          "text": "SUPPLY",
+          "confidence": 0.9664
+        },
+        {
+          "text": "1",
+          "confidence": 0.6844
+        },
+        {
+          "text": "h,",
+          "confidence": 0.6219
+        },
+        {
+          "text": "|",
+          "confidence": 0.8489
+        },
+        {
+          "text": "DOUBLE TOP",
+          "confidence": 0.966
+        },
+        {
+          "text": "SUPPLY",
+          "confidence": 0.8243
+        },
+        {
+          "text": "i",
+          "confidence": 0.5967
+        },
+        {
+          "text": "|",
+          "confidence": 0.8295
+        },
+        {
+          "text": "|",
+          "confidence": 0.7312
+        },
+        {
+          "text": "i",
+          "confidence": 0.9163
+        },
+        {
+          "text": "fi",
+          "confidence": 0.8219
+        },
+        {
+          "text": "SHOULDERS",
+          "confidence": 0.9675
+        },
+        {
+          "text": "SHOULDERS",
+          "confidence": 0.959
+        }
+      ]
+    }
+  ]
+}

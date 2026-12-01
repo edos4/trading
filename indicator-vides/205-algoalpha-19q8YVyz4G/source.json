@@ -1,0 +1,24 @@
+{
+  "index": 205,
+  "creator": "AlgoAlpha",
+  "url": "https://www.facebook.com/share/r/19q8YVyz4G/",
+  "group": "9:04 AM (17)",
+  "directory": "205-algoalpha-19q8YVyz4G",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:11:27.628862+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 992805,
+    "sha256": "feaf98b38c3da5cbb9b7422fc3d8133971af2923f532f29c5a8fb6a81b4fb7ee",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:11:59.978457+00:00"
+  },
+  "title": "76K views · 729 reactions | Powerfull Free Vwap Indicator | AlgoAlpha",
+  "video_id": "1035093379125320",
+  "duration": 15.85,
+  "resolved_url": "https://m.facebook.com/watch/?v=1035093379125320&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.291398+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text, and saved caption; no useful spoken rule set"
+}

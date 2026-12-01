@@ -1,0 +1,221 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.9457
+        }
+      ]
+    },
+    {
+      "seconds": 2.19,
+      "frame": "01-0002.19s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.9517
+        },
+        {
+          "text": "|",
+          "confidence": 0.7912
+        },
+        {
+          "text": "|",
+          "confidence": 0.866
+        },
+        {
+          "text": "|",
+          "confidence": 0.8943
+        }
+      ]
+    },
+    {
+      "seconds": 4.39,
+      "frame": "02-0004.39s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.863
+        },
+        {
+          "text": "42)",
+          "confidence": 0.9014
+        },
+        {
+          "text": "AL",
+          "confidence": 0.867
+        },
+        {
+          "text": "Subscribe please",
+          "confidence": 0.962
+        }
+      ]
+    },
+    {
+      "seconds": 6.58,
+      "frame": "03-0006.58s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.9552
+        },
+        {
+          "text": "|",
+          "confidence": 0.9274
+        },
+        {
+          "text": "|",
+          "confidence": 0.9142
+        },
+        {
+          "text": "(x",
+          "confidence": 0.9659
+        },
+        {
+          "text": "aw",
+          "confidence": 0.7932
+        },
+        {
+          "text": "x-4",
+          "confidence": 0.6002
+        },
+        {
+          "text": "please",
+          "confidence": 0.9692
+        }
+      ]
+    },
+    {
+      "seconds": 8.77,
+      "frame": "04-0008.77s.jpg",
+      "lines": [
+        {
+          "text": "tare",
+          "confidence": 0.5668
+        },
+        {
+          "text": "gradually decrease",
+          "confidence": 0.8858
+        },
+        {
+          "text": "- The maxima and minima at the formation of the figure are updated,",
+          "confidence": 0.9244
+        },
+        {
+          "text": "the price falls, or rises. insignificantly",
+          "confidence": 0.8969
+        },
+        {
+          "text": "- Trade according to the algorithms of your trading strategy",
+          "confidence": 0.9402
+        },
+        {
+          "text": "Not emotional",
+          "confidence": 0.9199
+        },
+        {
+          "text": "- It is necessary to open a buy position after the b",
+          "confidence": 0.9091
+        },
+        {
+          "text": "k of the figure",
+          "confidence": 0.8928
+        },
+        {
+          "text": "TARGET - (the place where you want to close an open trade}",
+          "confidence": 0.9307
+        },
+        {
+          "text": "4",
+          "confidence": 0.6044
+        }
+      ]
+    },
+    {
+      "seconds": 10.96,
+      "frame": "05-0010.96s.jpg",
+      "lines": [
+        {
+          "text": "decrease",
+          "confidence": 0.9638
+        },
+        {
+          "text": "- The maxima and minima at the formation of the figure are updated,",
+          "confidence": 0.9216
+        },
+        {
+          "text": "the price falls, or rises. insignificantly",
+          "confidence": 0.9284
+        },
+        {
+          "text": "Trade according to the algorithms Of your trading strategy,",
+          "confidence": 0.9428
+        },
+        {
+          "text": "Not emotional outbursts",
+          "confidence": 0.9264
+        },
+        {
+          "text": "- It is necessary to open a buy position after the",
+          "confidence": 0.9137
+        },
+        {
+          "text": "of the figure",
+          "confidence": 0.9202
+        },
+        {
+          "text": "- (the place where you want to close an open trade}",
+          "confidence": 0.9195
+        },
+        {
+          "text": "Subscribe please",
+          "confidence": 0.9663
+        }
+      ]
+    },
+    {
+      "seconds": 13.16,
+      "frame": "06-0013.16s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.8755
+        },
+        {
+          "text": "|",
+          "confidence": 0.9246
+        },
+        {
+          "text": "a",
+          "confidence": 0.6624
+        },
+        {
+          "text": "Sub.",
+          "confidence": 0.7717
+        },
+        {
+          "text": "please",
+          "confidence": 0.9699
+        }
+      ]
+    },
+    {
+      "seconds": 15.35,
+      "frame": "07-0015.35s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.956
+        },
+        {
+          "text": "|",
+          "confidence": 0.9326
+        }
+      ]
+    }
+  ]
+}

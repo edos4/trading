@@ -1,0 +1,144 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 5.77,
+      "frame": "01-0005.77s.jpg",
+      "lines": [
+        {
+          "text": "Order Block",
+          "confidence": 0.9615
+        },
+        {
+          "text": "SPY @",
+          "confidence": 0.892
+        },
+        {
+          "text": "GEMS",
+          "confidence": 0.954
+        }
+      ]
+    },
+    {
+      "seconds": 11.54,
+      "frame": "02-0011.54s.jpg",
+      "lines": [
+        {
+          "text": "Order Block",
+          "confidence": 0.961
+        },
+        {
+          "text": "Bos",
+          "confidence": 0.9106
+        },
+        {
+          "text": "SPY @",
+          "confidence": 0.8841
+        },
+        {
+          "text": "GEMS",
+          "confidence": 0.9602
+        },
+        {
+          "text": "OB",
+          "confidence": 0.6466
+        }
+      ]
+    },
+    {
+      "seconds": 17.31,
+      "frame": "03-0017.31s.jpg",
+      "lines": [
+        {
+          "text": "EMS",
+          "confidence": 0.9302
+        }
+      ]
+    },
+    {
+      "seconds": 23.07,
+      "frame": "04-0023.07s.jpg",
+      "lines": [
+        {
+          "text": "CHoCH",
+          "confidence": 0.9282
+        },
+        {
+          "text": "{ |",
+          "confidence": 0.7191
+        }
+      ]
+    },
+    {
+      "seconds": 28.84,
+      "frame": "05-0028.84s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.7057
+        },
+        {
+          "text": "CHoCH",
+          "confidence": 0.9273
+        }
+      ]
+    },
+    {
+      "seconds": 34.61,
+      "frame": "06-0034.61s.jpg",
+      "lines": [
+        {
+          "text": "CHoCH",
+          "confidence": 0.928
+        }
+      ]
+    },
+    {
+      "seconds": 40.38,
+      "frame": "07-0040.38s.jpg",
+      "lines": [
+        {
+          "text": "Target",
+          "confidence": 0.966
+        }
+      ]
+    },
+    {
+      "seconds": 46.15,
+      "frame": "08-0046.15s.jpg",
+      "lines": [
+        {
+          "text": "Target",
+          "confidence": 0.9618
+        },
+        {
+          "text": "CHoCH",
+          "confidence": 0.9273
+        }
+      ]
+    },
+    {
+      "seconds": 51.92,
+      "frame": "09-0051.92s.jpg",
+      "lines": [
+        {
+          "text": "A",
+          "confidence": 0.742
+        },
+        {
+          "text": "Rohit P",
+          "confidence": 0.9288
+        },
+        {
+          "text": "Dthetrac",
+          "confidence": 0.8909
+        }
+      ]
+    }
+  ]
+}

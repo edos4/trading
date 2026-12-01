@@ -1,0 +1,111 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "W",
+          "confidence": 0.6589
+        }
+      ]
+    },
+    {
+      "seconds": 2.16,
+      "frame": "01-0002.16s.jpg",
+      "lines": [
+        {
+          "text": "nd strategies",
+          "confidence": 0.9582
+        },
+        {
+          "text": "int",
+          "confidence": 0.782
+        },
+        {
+          "text": "=",
+          "confidence": 0.7825
+        },
+        {
+          "text": "~",
+          "confidence": 0.8962
+        },
+        {
+          "text": "*",
+          "confidence": 0.7878
+        },
+        {
+          "text": "_",
+          "confidence": 0.6263
+        },
+        {
+          "text": "Smart Signals Assistant [AlgoAlpha",
+          "confidence": 0.9025
+        }
+      ]
+    },
+    {
+      "seconds": 4.32,
+      "frame": "02-0004.32s.jpg",
+      "lines": [
+        {
+          "text": "d strategies",
+          "confidence": 0.9481
+        },
+        {
+          "text": "COMMUNITY",
+          "confidence": 0.9669
+        },
+        {
+          "text": "Fibonacci Entry [AlgoAlpha]",
+          "confidence": 0.8366
+        }
+      ]
+    },
+    {
+      "seconds": 6.48,
+      "frame": "03-0006.48s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 8.64,
+      "frame": "04-0008.64s.jpg",
+      "lines": [
+        {
+          "text": "TREND BIAS",
+          "confidence": 0.957
+        }
+      ]
+    },
+    {
+      "seconds": 10.8,
+      "frame": "05-0010.80s.jpg",
+      "lines": [
+        {
+          "text": "BULLISH",
+          "confidence": 0.9363
+        },
+        {
+          "text": "SIGNAL.",
+          "confidence": 0.9175
+        }
+      ]
+    },
+    {
+      "seconds": 12.96,
+      "frame": "06-0012.96s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 15.12,
+      "frame": "07-0015.12s.jpg",
+      "lines": [
+        {
+          "text": "FOLLOW",
+          "confidence": 0.9409
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,383 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "o",
+          "confidence": 0.8429
+        },
+        {
+          "text": "1. Look for 4H Trend",
+          "confidence": 0.966
+        },
+        {
+          "text": "Mon 10 Nov 25 11:00",
+          "confidence": 0.8851
+        },
+        {
+          "text": "[+ Selectbar | D 10x 4h",
+          "confidence": 0.7972
+        },
+        {
+          "text": "Dil",
+          "confidence": 0.6755
+        }
+      ]
+    },
+    {
+      "seconds": 5.78,
+      "frame": "01-0005.78s.jpg",
+      "lines": [
+        {
+          "text": "ee ©",
+          "confidence": 0.7974
+        },
+        {
+          "text": "=",
+          "confidence": 0.633
+        },
+        {
+          "text": "4...",
+          "confidence": 0.6334
+        },
+        {
+          "text": "ae",
+          "confidence": 0.6252
+        },
+        {
+          "text": "& ©",
+          "confidence": 0.6995
+        },
+        {
+          "text": "is we look",
+          "confidence": 0.9572
+        },
+        {
+          "text": "[+ Selectbar | 10x 4h",
+          "confidence": 0.839
+        },
+        {
+          "text": "Dil",
+          "confidence": 0.6572
+        }
+      ]
+    },
+    {
+      "seconds": 11.56,
+      "frame": "02-0011.56s.jpg",
+      "lines": [
+        {
+          "text": "ee ©",
+          "confidence": 0.7942
+        },
+        {
+          "text": "=—",
+          "confidence": 0.6736
+        },
+        {
+          "text": "Le",
+          "confidence": 0.64
+        },
+        {
+          "text": "1. Look for 4H Trend",
+          "confidence": 0.9495
+        },
+        {
+          "text": "2. Look for clear BoS",
+          "confidence": 0.9517
+        },
+        {
+          "text": "[+ Selectbar | D| 10x 4h",
+          "confidence": 0.8323
+        },
+        {
+          "text": "Dil",
+          "confidence": 0.6655
+        }
+      ]
+    },
+    {
+      "seconds": 17.34,
+      "frame": "03-0017.34s.jpg",
+      "lines": [
+        {
+          "text": "2 ee ©",
+          "confidence": 0.716
+        },
+        {
+          "text": "and lows we’ © 6",
+          "confidence": 0.7953
+        },
+        {
+          "text": "fl",
+          "confidence": 0.6464
+        },
+        {
+          "text": "Mar '25 07:00",
+          "confidence": 0.7114
+        },
+        {
+          "text": "[+ Setect",
+          "confidence": 0.8752
+        }
+      ]
+    },
+    {
+      "seconds": 23.11,
+      "frame": "04-0023.11s.jpg",
+      "lines": [
+        {
+          "text": "=",
+          "confidence": 0.9146
+        },
+        {
+          "text": "2 ee",
+          "confidence": 0.8335
+        },
+        {
+          "text": "4",
+          "confidence": 0.8139
+        },
+        {
+          "text": "& —m © &",
+          "confidence": 0.7297
+        },
+        {
+          "text": "|",
+          "confidence": 0.8248
+        }
+      ]
+    },
+    {
+      "seconds": 28.89,
+      "frame": "05-0028.89s.jpg",
+      "lines": [
+        {
+          "text": "ee",
+          "confidence": 0.7582
+        },
+        {
+          "text": "3",
+          "confidence": 0.8809
+        },
+        {
+          "text": "o+ &",
+          "confidence": 0.6611
+        },
+        {
+          "text": "to the low s",
+          "confidence": 0.8677
+        },
+        {
+          "text": "il",
+          "confidence": 0.7471
+        },
+        {
+          "text": "—",
+          "confidence": 0.5874
+        },
+        {
+          "text": "|",
+          "confidence": 0.9238
+        },
+        {
+          "text": "Wed 05 Mar'25 19:00",
+          "confidence": 0.7954
+        },
+        {
+          "text": "[+ Setect bar",
+          "confidence": 0.889
+        }
+      ]
+    },
+    {
+      "seconds": 34.67,
+      "frame": "06-0034.67s.jpg",
+      "lines": [
+        {
+          "text": "2 ee ©",
+          "confidence": 0.7672
+        },
+        {
+          "text": "on a fib tool from",
+          "confidence": 0.8749
+        },
+        {
+          "text": "|",
+          "confidence": 0.788
+        },
+        {
+          "text": "|",
+          "confidence": 0.8889
+        },
+        {
+          "text": "||",
+          "confidence": 0.7848
+        },
+        {
+          "text": "[+ Setect bar | DB DI 10x 4h Dil",
+          "confidence": 0.8035
+        }
+      ]
+    },
+    {
+      "seconds": 40.45,
+      "frame": "07-0040.45s.jpg",
+      "lines": [
+        {
+          "text": "=",
+          "confidence": 0.617
+        },
+        {
+          "text": "we put entry",
+          "confidence": 0.9607
+        },
+        {
+          "text": "1. Look for 4H Trend",
+          "confidence": 0.9661
+        },
+        {
+          "text": "2.-Look for clear BoS",
+          "confidence": 0.9212
+        },
+        {
+          "text": "3. Identify Imbalance",
+          "confidence": 0.9593
+        },
+        {
+          "text": "4. Wait for retracement",
+          "confidence": 0.9426
+        },
+        {
+          "text": "5. Drag Fibonacci from Low/High to High/Low",
+          "confidence": 0.9509
+        },
+        {
+          "text": "6. Entry at 75, SL at 100, TP at 0",
+          "confidence": 0.9428
+        },
+        {
+          "text": "[+ bar ~",
+          "confidence": 0.7274
+        },
+        {
+          "text": "D DI 10x 4h",
+          "confidence": 0.7179
+        },
+        {
+          "text": "Dil",
+          "confidence": 0.6158
+        }
+      ]
+    },
+    {
+      "seconds": 46.23,
+      "frame": "08-0046.23s.jpg",
+      "lines": [
+        {
+          "text": "our stop at one",
+          "confidence": 0.9613
+        },
+        {
+          "text": "li",
+          "confidence": 0.7754
+        },
+        {
+          "text": "04554",
+          "confidence": 0.7011
+        },
+        {
+          "text": "|",
+          "confidence": 0.8777
+        },
+        {
+          "text": "0.5 (2.",
+          "confidence": 0.8396
+        },
+        {
+          "text": "|",
+          "confidence": 0.911
+        },
+        {
+          "text": "3679)",
+          "confidence": 0.8163
+        },
+        {
+          "text": "&AE",
+          "confidence": 0.586
+        },
+        {
+          "text": "4 fe",
+          "confidence": 0.7313
+        },
+        {
+          "text": "[+ Setect bar",
+          "confidence": 0.8533
+        },
+        {
+          "text": "| DB DI 4h",
+          "confidence": 0.7801
+        },
+        {
+          "text": "Dil",
+          "confidence": 0.6067
+        }
+      ]
+    },
+    {
+      "seconds": 52.0,
+      "frame": "09-0052.00s.jpg",
+      "lines": [
+        {
+          "text": "2 ee ©",
+          "confidence": 0.7593
+        },
+        {
+          "text": "price",
+          "confidence": 0.9598
+        },
+        {
+          "text": "ends",
+          "confidence": 0.9653
+        },
+        {
+          "text": "up",
+          "confidence": 0.9584
+        },
+        {
+          "text": "EE",
+          "confidence": 0.6049
+        },
+        {
+          "text": "|",
+          "confidence": 0.5735
+        },
+        {
+          "text": "55.",
+          "confidence": 0.6799
+        },
+        {
+          "text": "03679)",
+          "confidence": 0.6056
+        },
+        {
+          "text": "Setectbar | Dl 10x | Dll",
+          "confidence": 0.8066
+        }
+      ]
+    },
+    {
+      "seconds": 57.78,
+      "frame": "10-0057.78s.jpg",
+      "lines": [
+        {
+          "text": "ee © -~",
+          "confidence": 0.715
+        }
+      ]
+    }
+  ]
+}

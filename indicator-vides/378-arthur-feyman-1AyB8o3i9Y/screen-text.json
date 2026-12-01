@@ -1,0 +1,345 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "My",
+          "confidence": 0.7443
+        },
+        {
+          "text": "ly |",
+          "confidence": 0.8484
+        },
+        {
+          "text": "|",
+          "confidence": 0.8522
+        },
+        {
+          "text": "Fs",
+          "confidence": 0.6915
+        }
+      ]
+    },
+    {
+      "seconds": 3.9,
+      "frame": "01-0003.90s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.7015
+        },
+        {
+          "text": "|",
+          "confidence": 0.6737
+        },
+        {
+          "text": "=>",
+          "confidence": 0.6145
+        },
+        {
+          "text": "=—",
+          "confidence": 0.7017
+        },
+        {
+          "text": "=",
+          "confidence": 0.5965
+        },
+        {
+          "text": "=,",
+          "confidence": 0.5702
+        },
+        {
+          "text": "|",
+          "confidence": 0.8395
+        }
+      ]
+    },
+    {
+      "seconds": 7.8,
+      "frame": "02-0007.80s.jpg",
+      "lines": [
+        {
+          "text": "\"",
+          "confidence": 0.5948
+        },
+        {
+          "text": "il",
+          "confidence": 0.9036
+        },
+        {
+          "text": "|",
+          "confidence": 0.893
+        }
+      ]
+    },
+    {
+      "seconds": 11.69,
+      "frame": "03-0011.69s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.9521
+        },
+        {
+          "text": "}",
+          "confidence": 0.6476
+        },
+        {
+          "text": "|",
+          "confidence": 0.6888
+        }
+      ]
+    },
+    {
+      "seconds": 15.59,
+      "frame": "04-0015.59s.jpg",
+      "lines": [
+        {
+          "text": "h",
+          "confidence": 0.7923
+        },
+        {
+          "text": "|",
+          "confidence": 0.7088
+        },
+        {
+          "text": "|",
+          "confidence": 0.7581
+        },
+        {
+          "text": "|",
+          "confidence": 0.8704
+        }
+      ]
+    },
+    {
+      "seconds": 19.49,
+      "frame": "05-0019.49s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.7096
+        },
+        {
+          "text": ";",
+          "confidence": 0.5752
+        },
+        {
+          "text": "|",
+          "confidence": 0.7137
+        },
+        {
+          "text": "|",
+          "confidence": 0.5732
+        },
+        {
+          "text": "|",
+          "confidence": 0.5815
+        },
+        {
+          "text": "| \\",
+          "confidence": 0.9159
+        },
+        {
+          "text": "|",
+          "confidence": 0.6926
+        },
+        {
+          "text": "\\2",
+          "confidence": 0.6324
+        }
+      ]
+    },
+    {
+      "seconds": 23.39,
+      "frame": "06-0023.39s.jpg",
+      "lines": [
+        {
+          "text": "()",
+          "confidence": 0.854
+        },
+        {
+          "text": "Pinned message",
+          "confidence": 0.7739
+        },
+        {
+          "text": "x",
+          "confidence": 0.9251
+        },
+        {
+          "text": "® You just found the most profitable Gold tradi.",
+          "confidence": 0.9185
+        },
+        {
+          "text": "Gewinn:",
+          "confidence": 0.835
+        },
+        {
+          "text": "1610.08",
+          "confidence": 0.6629
+        },
+        {
+          "text": "0.00",
+          "confidence": 0.9519
+        },
+        {
+          "text": "‘Swap:",
+          "confidence": 0.7587
+        },
+        {
+          "text": "0,00",
+          "confidence": 0.857
+        },
+        {
+          "text": "0.00",
+          "confidence": 0.8863
+        },
+        {
+          "text": "Kontostand",
+          "confidence": 0.7043
+        },
+        {
+          "text": "3610.08",
+          "confidence": 0.7673
+        },
+        {
+          "text": "=",
+          "confidence": 0.6619
+        },
+        {
+          "text": "6.00",
+          "confidence": 0.8645
+        },
+        {
+          "text": "16:92:19",
+          "confidence": 0.6851
+        },
+        {
+          "text": "4120.79",
+          "confidence": 0.5733
+        },
+        {
+          "text": "68",
+          "confidence": 0.5552
+        },
+        {
+          "text": "@u i",
+          "confidence": 0.7588
+        },
+        {
+          "text": "J",
+          "confidence": 0.6594
+        },
+        {
+          "text": "if",
+          "confidence": 0.7148
+        },
+        {
+          "text": "+92.8",
+          "confidence": 0.8686
+        },
+        {
+          "text": "%",
+          "confidence": 0.9181
+        },
+        {
+          "text": "4140.43",
+          "confidence": 0.917
+        },
+        {
+          "text": "4132.74",
+          "confidence": 0.7835
+        },
+        {
+          "text": "|",
+          "confidence": 0.7584
+        },
+        {
+          "text": "Code: DTHAYO",
+          "confidence": 0.7126
+        },
+        {
+          "text": "th",
+          "confidence": 0.8643
+        },
+        {
+          "text": "(il",
+          "confidence": 0.7818
+        },
+        {
+          "text": "iy i",
+          "confidence": 0.76
+        },
+        {
+          "text": "\\ /",
+          "confidence": 0.9108
+        }
+      ]
+    },
+    {
+      "seconds": 27.28,
+      "frame": "07-0027.28s.jpg",
+      "lines": [
+        {
+          "text": "Most relevant v",
+          "confidence": 0.9431
+        },
+        {
+          "text": "Arthur Feyman - Author",
+          "confidence": 0.8539
+        },
+        {
+          "text": "Get — Go",
+          "confidence": 0.8383
+        },
+        {
+          "text": "thurt",
+          "confidence": 0.6456
+        },
+        {
+          "text": "I",
+          "confidence": 0.6834
+        },
+        {
+          "text": "t.me",
+          "confidence": 0.8383
+        },
+        {
+          "text": "Telegram: Join Group Chat",
+          "confidence": 0.9622
+        },
+        {
+          "text": "Reply",
+          "confidence": 0.97
+        },
+        {
+          "text": "ob 9",
+          "confidence": 0.5904
+        },
+        {
+          "text": "\\9",
+          "confidence": 0.755
+        },
+        {
+          "text": "iv",
+          "confidence": 0.6526
+        },
+        {
+          "text": "fal",
+          "confidence": 0.6521
+        },
+        {
+          "text": "pe",
+          "confidence": 0.7605
+        },
+        {
+          "text": "dd",
+          "confidence": 0.5817
+        }
+      ]
+    }
+  ]
+}

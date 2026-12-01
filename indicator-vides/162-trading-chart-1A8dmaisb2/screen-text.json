@@ -1,0 +1,737 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "La",
+          "confidence": 0.6895
+        },
+        {
+          "text": "ln",
+          "confidence": 0.7073
+        },
+        {
+          "text": "e",
+          "confidence": 0.5952
+        }
+      ]
+    },
+    {
+      "seconds": 5.79,
+      "frame": "01-0005.79s.jpg",
+      "lines": [
+        {
+          "text": "v",
+          "confidence": 0.7957
+        },
+        {
+          "text": "00",
+          "confidence": 0.6201
+        },
+        {
+          "text": "Indicators",
+          "confidence": 0.9652
+        },
+        {
+          "text": "G Alert <q Replay",
+          "confidence": 0.8257
+        },
+        {
+          "text": "S",
+          "confidence": 0.7056
+        },
+        {
+          "text": "fh | Indicators,",
+          "confidence": 0.8076
+        },
+        {
+          "text": "metrics, and strategies",
+          "confidence": 0.9681
+        },
+        {
+          "text": "T",
+          "confidence": 0.819
+        },
+        {
+          "text": "Qf",
+          "confidence": 0.8223
+        },
+        {
+          "text": "Favorites",
+          "confidence": 0.5802
+        },
+        {
+          "text": "SCRIPT NAME",
+          "confidence": 0.9617
+        },
+        {
+          "text": "Bjorgum Key Levels",
+          "confidence": 0.9179
+        },
+        {
+          "text": "Personal",
+          "confidence": 0.9687
+        },
+        {
+          "text": "Bjorgum TS!",
+          "confidence": 0.7915
+        },
+        {
+          "text": "Bjorgum TS! Arrows",
+          "confidence": 0.9153
+        },
+        {
+          "text": "di] Financials",
+          "confidence": 0.7647
+        },
+        {
+          "text": "Madrid Moving Average Ribbon",
+          "confidence": 0.9638
+        },
+        {
+          "text": "Community",
+          "confidence": 0.9627
+        },
+        {
+          "text": "W Market Structure Break & Ord",
+          "confidence": 0.9237
+        },
+        {
+          "text": "Moving Average Exponential",
+          "confidence": 0.962
+        },
+        {
+          "text": "Invite-only",
+          "confidence": 0.9182
+        },
+        {
+          "text": "One-Sided Gaussian Filter w/ |",
+          "confidence": 0.9234
+        },
+        {
+          "text": "Pullback Trading Tool ALT R1.0",
+          "confidence": 0.9429
+        },
+        {
+          "text": "STD-Filtered, N-Pole Gaussian",
+          "confidence": 0.9334
+        },
+        {
+          "text": "SwingArm ATR Trend Indicator",
+          "confidence": 0.9357
+        },
+        {
+          "text": "RSI [LuxAlgo]",
+          "confidence": 0.8822
+        },
+        {
+          "text": "0",
+          "confidence": 0.9228
+        },
+        {
+          "text": "17",
+          "confidence": 0.9672
+        },
+        {
+          "text": "03:00",
+          "confidence": 0.9664
+        },
+        {
+          "text": "06:00",
+          "confidence": 0.9633
+        },
+        {
+          "text": "09:00",
+          "confidence": 0.9688
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9682
+        },
+        {
+          "text": "15:00",
+          "confidence": 0.968
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.9672
+        },
+        {
+          "text": "21",
+          "confidence": 0.9469
+        },
+        {
+          "text": "J",
+          "confidence": 0.6595
+        }
+      ]
+    },
+    {
+      "seconds": 11.59,
+      "frame": "02-0011.59s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.8285
+        },
+        {
+          "text": "FluidTrades - SMC Lite",
+          "confidence": 0.9394
+        },
+        {
+          "text": "Inputs",
+          "confidence": 0.9668
+        },
+        {
+          "text": "—>",
+          "confidence": 0.567
+        },
+        {
+          "text": "Style",
+          "confidence": 0.8125
+        },
+        {
+          "text": "SETTINGS",
+          "confidence": 0.9539
+        },
+        {
+          "text": "TRADING",
+          "confidence": 0.9518
+        },
+        {
+          "text": "Swing High/Low Length",
+          "confidence": 0.9674
+        },
+        {
+          "text": "Supply/Demand Box Width",
+          "confidence": 0.9535
+        },
+        {
+          "text": "History To Keep",
+          "confidence": 0.9653
+        },
+        {
+          "text": "20",
+          "confidence": 0.9694
+        },
+        {
+          "text": "VISUAL SETTINGS",
+          "confidence": 0.964
+        },
+        {
+          "text": "Show Zig Zag",
+          "confidence": 0.9687
+        },
+        {
+          "text": "Show Price Action Labels",
+          "confidence": 0.9627
+        },
+        {
+          "text": "=",
+          "confidence": 0.9683
+        },
+        {
+          "text": "=",
+          "confidence": 0.8519
+        },
+        {
+          "text": "Supply",
+          "confidence": 0.9688
+        },
+        {
+          "text": "Outline",
+          "confidence": 0.8836
+        },
+        {
+          "text": "aD",
+          "confidence": 0.6541
+        },
+        {
+          "text": "Demand Outline",
+          "confidence": 0.8551
+        },
+        {
+          "text": "BOX",
+          "confidence": 0.8025
+        },
+        {
+          "text": "PO! Label a",
+          "confidence": 0.8008
+        },
+        {
+          "text": "Price Action Label",
+          "confidence": 0.9608
+        },
+        {
+          "text": "Defaults",
+          "confidence": 0.9682
+        },
+        {
+          "text": "| Cancel",
+          "confidence": 0.8881
+        }
+      ]
+    },
+    {
+      "seconds": 17.38,
+      "frame": "03-0017.38s.jpg",
+      "lines": [
+        {
+          "text": "Replay",
+          "confidence": 0.5692
+        },
+        {
+          "text": "Range Filter",
+          "confidence": 0.9661
+        },
+        {
+          "text": "Inputs",
+          "confidence": 0.9669
+        },
+        {
+          "text": "Style",
+          "confidence": 0.9647
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9647
+        },
+        {
+          "text": "Source",
+          "confidence": 0.9688
+        },
+        {
+          "text": "Sampling Period 100",
+          "confidence": 0.8148
+        },
+        {
+          "text": "Range Multiplier |",
+          "confidence": 0.8661
+        },
+        {
+          "text": "INPUT VALUES",
+          "confidence": 0.9637
+        },
+        {
+          "text": "Inputs in status line",
+          "confidence": 0.9624
+        },
+        {
+          "text": "SELL",
+          "confidence": 0.9667
+        },
+        {
+          "text": "00",
+          "confidence": 0.9551
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9624
+        },
+        {
+          "text": "15:00",
+          "confidence": 0.9672
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.9658
+        },
+        {
+          "text": "21:00",
+          "confidence": 0.9664
+        },
+        {
+          "text": "18",
+          "confidence": 0.9679
+        },
+        {
+          "text": "03:00",
+          "confidence": 0.9693
+        },
+        {
+          "text": "06:00",
+          "confidence": 0.9684
+        }
+      ]
+    },
+    {
+      "seconds": 23.18,
+      "frame": "04-0023.18s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.7792
+        },
+        {
+          "text": "qa",
+          "confidence": 0.7182
+        },
+        {
+          "text": "Range Filter",
+          "confidence": 0.9601
+        },
+        {
+          "text": "Inputs",
+          "confidence": 0.9641
+        },
+        {
+          "text": "Style",
+          "confidence": 0.963
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9622
+        },
+        {
+          "text": "——_",
+          "confidence": 0.5751
+        },
+        {
+          "text": "—",
+          "confidence": 0.7895
+        },
+        {
+          "text": "@ Range Filter",
+          "confidence": 0.93
+        },
+        {
+          "text": "Color 0",
+          "confidence": 0.957
+        },
+        {
+          "text": "@-— ~",
+          "confidence": 0.779
+        },
+        {
+          "text": "Color",
+          "confidence": 0.9088
+        },
+        {
+          "text": "Color 2",
+          "confidence": 0.967
+        },
+        {
+          "text": "iv | High Target",
+          "confidence": 0.816
+        },
+        {
+          "text": "aD",
+          "confidence": 0.6556
+        },
+        {
+          "text": "Low Target",
+          "confidence": 0.9428
+        },
+        {
+          "text": "Bar Color",
+          "confidence": 0.9678
+        },
+        {
+          "text": "Color 0",
+          "confidence": 0.9552
+        },
+        {
+          "text": "Color 1",
+          "confidence": 0.9667
+        },
+        {
+          "text": "Color 2",
+          "confidence": 0.9576
+        },
+        {
+          "text": "Below bar v",
+          "confidence": 0.9239
+        },
+        {
+          "text": "Sell Signal",
+          "confidence": 0.8793
+        },
+        {
+          "text": "Above bar v",
+          "confidence": 0.8668
+        },
+        {
+          "text": "High Target Range",
+          "confidence": 0.9653
+        },
+        {
+          "text": "—",
+          "confidence": 0.6879
+        },
+        {
+          "text": "Cancel",
+          "confidence": 0.9641
+        }
+      ]
+    },
+    {
+      "seconds": 28.97,
+      "frame": "05-0028.97s.jpg",
+      "lines": [
+        {
+          "text": "/",
+          "confidence": 0.7701
+        },
+        {
+          "text": "tegies",
+          "confidence": 0.9099
+        },
+        {
+          "text": "IN,",
+          "confidence": 0.6018
+        },
+        {
+          "text": "shayankm",
+          "confidence": 0.9101
+        },
+        {
+          "text": "4.8",
+          "confidence": 0.9623
+        },
+        {
+          "text": "Attar Explosion",
+          "confidence": 0.9649
+        },
+        {
+          "text": "2.9",
+          "confidence": 0.9397
+        },
+        {
+          "text": "Attar Explosion [LazyBear]",
+          "confidence": 0.938
+        },
+        {
+          "text": "LazyBear",
+          "confidence": 0.9204
+        },
+        {
+          "text": "Attar Explosion V3 [NHK] -Bollinger - MA.",
+          "confidence": 0.9471
+        },
+        {
+          "text": "traderharikris...",
+          "confidence": 0.8265
+        },
+        {
+          "text": "Attar Explosion and WaveTrend",
+          "confidence": 0.9287
+        },
+        {
+          "text": "gtfalmi",
+          "confidence": 0.9094
+        },
+        {
+          "text": "Attar Explosion by Shizaru",
+          "confidence": 0.948
+        },
+        {
+          "text": "Shizaru",
+          "confidence": 0.9241
+        },
+        {
+          "text": "485",
+          "confidence": 0.9328
+        },
+        {
+          "text": "Attar Hidden Levels [Loxx]",
+          "confidence": 0.9444
+        },
+        {
+          "text": "loxx",
+          "confidence": 0.917
+        },
+        {
+          "text": "39€",
+          "confidence": 0.5602
+        },
+        {
+          "text": "loxx",
+          "confidence": 0.9124
+        },
+        {
+          "text": "Attar RSI Levels [Loxx]",
+          "confidence": 0.9439
+        },
+        {
+          "text": "Attar Weekly Pivots [Loxx]",
+          "confidence": 0.9381
+        },
+        {
+          "text": "loxx",
+          "confidence": 0.916
+        },
+        {
+          "text": "29",
+          "confidence": 0.6798
+        },
+        {
+          "text": "oberon2007",
+          "confidence": 0.9171
+        },
+        {
+          "text": "Attar Explosion [smillal]",
+          "confidence": 0.928
+        },
+        {
+          "text": "Attar Explosion MTF",
+          "confidence": 0.9659
+        },
+        {
+          "text": "EvoCrypto",
+          "confidence": 0.919
+        },
+        {
+          "text": "214",
+          "confidence": 0.7357
+        },
+        {
+          "text": "Attar Explosion with TDI",
+          "confidence": 0.9654
+        },
+        {
+          "text": "dubfinder",
+          "confidence": 0.9182
+        },
+        {
+          "text": "2",
+          "confidence": 0.9551
+        },
+        {
+          "text": "Attar Explosion",
+          "confidence": 0.9643
+        },
+        {
+          "text": "kayyatha86",
+          "confidence": 0.6464
+        },
+        {
+          "text": "Attar, GCICO &",
+          "confidence": 0.8565
+        },
+        {
+          "text": "Fibwizzard",
+          "confidence": 0.9207
+        },
+        {
+          "text": "16",
+          "confidence": 0.9698
+        },
+        {
+          "text": "131",
+          "confidence": 0.942
+        },
+        {
+          "text": "dah Attar Explosion",
+          "confidence": 0.9667
+        },
+        {
+          "text": "turbojdiesel",
+          "confidence": 0.9295
+        },
+        {
+          "text": "15:00",
+          "confidence": 0.9674
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.9622
+        },
+        {
+          "text": "21:00",
+          "confidence": 0.9588
+        },
+        {
+          "text": "18",
+          "confidence": 0.9699
+        },
+        {
+          "text": "03:00",
+          "confidence": 0.9694
+        },
+        {
+          "text": "06:00",
+          "confidence": 0.9684
+        },
+        {
+          "text": "09:00",
+          "confidence": 0.9687
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9676
+        }
+      ]
+    },
+    {
+      "seconds": 34.77,
+      "frame": "06-0034.77s.jpg",
+      "lines": [
+        {
+          "text": "©",
+          "confidence": 0.6625
+        },
+        {
+          "text": "1",
+          "confidence": 0.8397
+        },
+        {
+          "text": "ZONE",
+          "confidence": 0.9629
+        }
+      ]
+    },
+    {
+      "seconds": 40.56,
+      "frame": "07-0040.56s.jpg",
+      "lines": [
+        {
+          "text": "=",
+          "confidence": 0.6917
+        },
+        {
+          "text": "a",
+          "confidence": 0.9152
+        },
+        {
+          "text": "WATER",
+          "confidence": 0.9674
+        }
+      ]
+    },
+    {
+      "seconds": 46.36,
+      "frame": "08-0046.36s.jpg",
+      "lines": [
+        {
+          "text": "—",
+          "confidence": 0.6632
+        },
+        {
+          "text": "BELOW",
+          "confidence": 0.961
+        }
+      ]
+    },
+    {
+      "seconds": 52.15,
+      "frame": "09-0052.15s.jpg",
+      "lines": [
+        {
+          "text": "| |",
+          "confidence": 0.6887
+        },
+        {
+          "text": "Ae",
+          "confidence": 0.6029
+        },
+        {
+          "text": "il",
+          "confidence": 0.5625
+        }
+      ]
+    }
+  ]
+}

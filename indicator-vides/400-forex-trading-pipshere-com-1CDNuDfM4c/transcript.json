@@ -1,0 +1,52 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:32:31.483314+00:00",
+  "language": "en",
+  "language_probability": 0.9990541338920593,
+  "duration": 23.3825,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.24,
+      "text": "When you see strong volume coming in near the bottom during an active session",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 4.24,
+      "end": 8.24,
+      "text": "and the market gives a clean reversal, watch carefully.",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 8.24,
+      "end": 12.32,
+      "text": "Once price moves above the nine-period moving average and shows strength,",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 12.32,
+      "end": 17.2,
+      "text": "you can take every hammer, bullish engulfing, or morning star pattern that forms above the",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 17.2,
+      "end": 22.64,
+      "text": "moving average. These are moments when smart money enters and the probability is strongly in",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 22.64,
+      "end": 23.28,
+      "text": "in your favour.",
+      "avg_logprob": -0.663,
+      "no_speech_prob": 0.076
+    }
+  ]
+}

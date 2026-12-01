@@ -1,0 +1,24 @@
+{
+  "index": 400,
+  "creator": "Forex trading-pipshere.com",
+  "url": "https://www.facebook.com/share/r/1CDNuDfM4c/",
+  "group": "9:16 AM (17)",
+  "directory": "400-forex-trading-pipshere-com-1CDNuDfM4c",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:18:58.422252+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 830201,
+    "sha256": "79715850c0a8e59ca9644a998e95ed497c310cfbb6fb96fd0df73d77a3e86b50",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:19:03.203775+00:00"
+  },
+  "title": "50K views · 441 reactions | 9 SMA Trading Strategy #trading #forextrading #tradingstrategy | Forex trading-pipshere.com",
+  "video_id": "1516404113324820",
+  "duration": 23.415,
+  "resolved_url": "https://m.facebook.com/watch/?v=1516404113324820&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.344172+00:00",
+  "review_method": "manual synthesis of the complete saved transcript and caption with inspection of original chart frames; OCR checked against the images where material"
+}

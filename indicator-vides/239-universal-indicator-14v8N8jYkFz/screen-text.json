@@ -1,0 +1,1089 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "USD ~",
+          "confidence": 0.726
+        },
+        {
+          "text": "20%",
+          "confidence": 0.9645
+        },
+        {
+          "text": "EARISH",
+          "confidence": 0.7684
+        },
+        {
+          "text": "290.00",
+          "confidence": 0.969
+        },
+        {
+          "text": "BEARISH",
+          "confidence": 0.9675
+        },
+        {
+          "text": "280.00",
+          "confidence": 0.9689
+        },
+        {
+          "text": "BEARISH",
+          "confidence": 0.9629
+        },
+        {
+          "text": "270.00",
+          "confidence": 0.9677
+        },
+        {
+          "text": "UNIVERSAL INDICATOR",
+          "confidence": 0.9551
+        },
+        {
+          "text": "ULTIMATE Al",
+          "confidence": 0.9617
+        },
+        {
+          "text": "43.41",
+          "confidence": 0.8509
+        },
+        {
+          "text": "260.00",
+          "confidence": 0.9685
+        },
+        {
+          "text": "250.00",
+          "confidence": 0.9643
+        },
+        {
+          "text": "MOD",
+          "confidence": 0.9578
+        },
+        {
+          "text": "240.00",
+          "confidence": 0.9632
+        },
+        {
+          "text": "230.00",
+          "confidence": 0.9677
+        },
+        {
+          "text": "The best indicator in",
+          "confidence": 0.9622
+        },
+        {
+          "text": "220.00",
+          "confidence": 0.9681
+        },
+        {
+          "text": "210.00",
+          "confidence": 0.9641
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.9188
+        },
+        {
+          "text": "200.00",
+          "confidence": 0.9681
+        },
+        {
+          "text": "190.00",
+          "confidence": 0.9605
+        },
+        {
+          "text": "180.00",
+          "confidence": 0.9675
+        },
+        {
+          "text": "170.00",
+          "confidence": 0.9666
+        },
+        {
+          "text": "160.00",
+          "confidence": 0.9654
+        },
+        {
+          "text": "150.00",
+          "confidence": 0.969
+        },
+        {
+          "text": "130.00",
+          "confidence": 0.9669
+        },
+        {
+          "text": "120.00",
+          "confidence": 0.9584
+        },
+        {
+          "text": "110.00",
+          "confidence": 0.9602
+        },
+        {
+          "text": "100.00",
+          "confidence": 0.9579
+        },
+        {
+          "text": "|",
+          "confidence": 0.8667
+        },
+        {
+          "text": "80.00",
+          "confidence": 0.9681
+        },
+        {
+          "text": "Dec",
+          "confidence": 0.9648
+        },
+        {
+          "text": "2026",
+          "confidence": 0.9666
+        },
+        {
+          "text": "Feb",
+          "confidence": 0.9686
+        },
+        {
+          "text": "©)",
+          "confidence": 0.6934
+        }
+      ]
+    },
+    {
+      "seconds": 2.4,
+      "frame": "01-0002.40s.jpg",
+      "lines": [
+        {
+          "text": "40%",
+          "confidence": 0.9631
+        },
+        {
+          "text": "USD",
+          "confidence": 0.8473
+        },
+        {
+          "text": "290.00",
+          "confidence": 0.9686
+        },
+        {
+          "text": "BEARISH",
+          "confidence": 0.9678
+        },
+        {
+          "text": "280.00",
+          "confidence": 0.9688
+        },
+        {
+          "text": "BEARISH",
+          "confidence": 0.9649
+        },
+        {
+          "text": "270.00",
+          "confidence": 0.9661
+        },
+        {
+          "text": "UNIVERSAL INDICATOR",
+          "confidence": 0.9617
+        },
+        {
+          "text": "ULTIMATE Al",
+          "confidence": 0.9611
+        },
+        {
+          "text": "260.00",
+          "confidence": 0.9655
+        },
+        {
+          "text": "250.00",
+          "confidence": 0.9638
+        },
+        {
+          "text": "240.00",
+          "confidence": 0.9642
+        },
+        {
+          "text": "230.00",
+          "confidence": 0.9679
+        },
+        {
+          "text": "The best indicator in",
+          "confidence": 0.9628
+        },
+        {
+          "text": "220.00",
+          "confidence": 0.9685
+        },
+        {
+          "text": "210.00",
+          "confidence": 0.9663
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.9082
+        },
+        {
+          "text": "200.00",
+          "confidence": 0.9663
+        },
+        {
+          "text": "190.00",
+          "confidence": 0.9546
+        },
+        {
+          "text": "180.00",
+          "confidence": 0.968
+        },
+        {
+          "text": "170.00",
+          "confidence": 0.9694
+        },
+        {
+          "text": "160.00",
+          "confidence": 0.9682
+        },
+        {
+          "text": "150.00",
+          "confidence": 0.9687
+        },
+        {
+          "text": "130.00",
+          "confidence": 0.9659
+        },
+        {
+          "text": "|",
+          "confidence": 0.9247
+        },
+        {
+          "text": "120.00",
+          "confidence": 0.963
+        },
+        {
+          "text": "110.00",
+          "confidence": 0.9637
+        },
+        {
+          "text": "100.00",
+          "confidence": 0.9599
+        },
+        {
+          "text": "90.00",
+          "confidence": 0.9542
+        },
+        {
+          "text": "Dec",
+          "confidence": 0.9623
+        },
+        {
+          "text": "2026",
+          "confidence": 0.9668
+        },
+        {
+          "text": "Feb",
+          "confidence": 0.9684
+        }
+      ]
+    },
+    {
+      "seconds": 4.8,
+      "frame": "02-0004.80s.jpg",
+      "lines": [
+        {
+          "text": "60%",
+          "confidence": 0.968
+        },
+        {
+          "text": "USD ~",
+          "confidence": 0.7634
+        },
+        {
+          "text": "—",
+          "confidence": 0.733
+        },
+        {
+          "text": "290.00",
+          "confidence": 0.9674
+        },
+        {
+          "text": "280.00",
+          "confidence": 0.9694
+        },
+        {
+          "text": "BEARISH",
+          "confidence": 0.966
+        },
+        {
+          "text": "270.00",
+          "confidence": 0.9684
+        },
+        {
+          "text": "UNIVERSAL",
+          "confidence": 0.96
+        },
+        {
+          "text": "ATOR",
+          "confidence": 0.966
+        },
+        {
+          "text": "ULTIMATE Al",
+          "confidence": 0.9547
+        },
+        {
+          "text": "57.24",
+          "confidence": 0.9633
+        },
+        {
+          "text": "260.00",
+          "confidence": 0.9667
+        },
+        {
+          "text": "250.00",
+          "confidence": 0.9663
+        },
+        {
+          "text": "MOD",
+          "confidence": 0.9669
+        },
+        {
+          "text": "240.00",
+          "confidence": 0.9666
+        },
+        {
+          "text": "230.00",
+          "confidence": 0.9677
+        },
+        {
+          "text": "The best indicator in",
+          "confidence": 0.9621
+        },
+        {
+          "text": "220.00",
+          "confidence": 0.9683
+        },
+        {
+          "text": "210.00",
+          "confidence": 0.9611
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.9189
+        },
+        {
+          "text": "200.00",
+          "confidence": 0.9676
+        },
+        {
+          "text": "190.00",
+          "confidence": 0.9557
+        },
+        {
+          "text": "180.00",
+          "confidence": 0.9674
+        },
+        {
+          "text": "170.00",
+          "confidence": 0.9684
+        },
+        {
+          "text": "a",
+          "confidence": 0.9393
+        },
+        {
+          "text": "160.00",
+          "confidence": 0.9666
+        },
+        {
+          "text": "150.00",
+          "confidence": 0.9682
+        },
+        {
+          "text": "t",
+          "confidence": 0.7263
+        },
+        {
+          "text": "130.00",
+          "confidence": 0.966
+        },
+        {
+          "text": "‘",
+          "confidence": 0.7906
+        },
+        {
+          "text": "120.00",
+          "confidence": 0.9654
+        },
+        {
+          "text": "110.00",
+          "confidence": 0.9573
+        },
+        {
+          "text": "100.00",
+          "confidence": 0.9588
+        },
+        {
+          "text": "90.00",
+          "confidence": 0.9552
+        },
+        {
+          "text": "80.00",
+          "confidence": 0.9655
+        },
+        {
+          "text": "Dec",
+          "confidence": 0.968
+        },
+        {
+          "text": "2026",
+          "confidence": 0.9688
+        },
+        {
+          "text": "Feb",
+          "confidence": 0.9691
+        },
+        {
+          "text": "©)",
+          "confidence": 0.7263
+        }
+      ]
+    },
+    {
+      "seconds": 7.21,
+      "frame": "03-0007.21s.jpg",
+      "lines": [
+        {
+          "text": "USD",
+          "confidence": 0.9694
+        },
+        {
+          "text": "100%",
+          "confidence": 0.96
+        },
+        {
+          "text": "290.00",
+          "confidence": 0.9665
+        },
+        {
+          "text": "4",
+          "confidence": 0.8457
+        },
+        {
+          "text": "280.00",
+          "confidence": 0.9692
+        },
+        {
+          "text": "ZI",
+          "confidence": 0.5791
+        },
+        {
+          "text": "270.00",
+          "confidence": 0.9683
+        },
+        {
+          "text": "UNIVERSAL INDICATOR",
+          "confidence": 0.9632
+        },
+        {
+          "text": "ULTIMATE Al",
+          "confidence": 0.962
+        },
+        {
+          "text": "58.44",
+          "confidence": 0.9553
+        },
+        {
+          "text": "260.00",
+          "confidence": 0.9603
+        },
+        {
+          "text": "250.00",
+          "confidence": 0.9644
+        },
+        {
+          "text": "MOD",
+          "confidence": 0.9627
+        },
+        {
+          "text": "240.00",
+          "confidence": 0.9669
+        },
+        {
+          "text": "230.00",
+          "confidence": 0.968
+        },
+        {
+          "text": "220.00",
+          "confidence": 0.9687
+        },
+        {
+          "text": "210.00",
+          "confidence": 0.9625
+        },
+        {
+          "text": "200.00",
+          "confidence": 0.9674
+        },
+        {
+          "text": "190.00",
+          "confidence": 0.9617
+        },
+        {
+          "text": "180.00",
+          "confidence": 0.9671
+        },
+        {
+          "text": "170.00",
+          "confidence": 0.9677
+        },
+        {
+          "text": "160.00",
+          "confidence": 0.9665
+        },
+        {
+          "text": "140.00",
+          "confidence": 0.9683
+        }
+      ]
+    },
+    {
+      "seconds": 9.61,
+      "frame": "04-0009.61s.jpg",
+      "lines": [
+        {
+          "text": "100%",
+          "confidence": 0.9646
+        },
+        {
+          "text": "290.00",
+          "confidence": 0.9679
+        },
+        {
+          "text": "280.00",
+          "confidence": 0.9694
+        },
+        {
+          "text": "Adu",
+          "confidence": 0.5714
+        },
+        {
+          "text": "270.00",
+          "confidence": 0.9687
+        },
+        {
+          "text": "UNIVERSAL INDICATOR",
+          "confidence": 0.9579
+        },
+        {
+          "text": "ULTIMATE Al",
+          "confidence": 0.9474
+        },
+        {
+          "text": "81.78",
+          "confidence": 0.9593
+        },
+        {
+          "text": "260.00",
+          "confidence": 0.9675
+        },
+        {
+          "text": "250.00",
+          "confidence": 0.9664
+        },
+        {
+          "text": "MOD",
+          "confidence": 0.9635
+        },
+        {
+          "text": "240.00",
+          "confidence": 0.9673
+        },
+        {
+          "text": "230.00",
+          "confidence": 0.9659
+        },
+        {
+          "text": "220.00",
+          "confidence": 0.9631
+        },
+        {
+          "text": "210.00",
+          "confidence": 0.9672
+        },
+        {
+          "text": "90.00",
+          "confidence": 0.962
+        },
+        {
+          "text": "80.00",
+          "confidence": 0.9688
+        },
+        {
+          "text": "70.00",
+          "confidence": 0.9613
+        },
+        {
+          "text": "160.00",
+          "confidence": 0.9646
+        },
+        {
+          "text": "50.00",
+          "confidence": 0.9539
+        },
+        {
+          "text": "140.00",
+          "confidence": 0.9604
+        },
+        {
+          "text": "30.00",
+          "confidence": 0.967
+        },
+        {
+          "text": "120.00",
+          "confidence": 0.9578
+        },
+        {
+          "text": "110.00",
+          "confidence": 0.9693
+        },
+        {
+          "text": "|",
+          "confidence": 0.9156
+        },
+        {
+          "text": "90.00",
+          "confidence": 0.9528
+        },
+        {
+          "text": "80.00",
+          "confidence": 0.9691
+        },
+        {
+          "text": "2026",
+          "confidence": 0.9672
+        },
+        {
+          "text": "Feb",
+          "confidence": 0.9691
+        },
+        {
+          "text": "©)",
+          "confidence": 0.7768
+        }
+      ]
+    },
+    {
+      "seconds": 12.01,
+      "frame": "05-0012.01s.jpg",
+      "lines": [
+        {
+          "text": "100%",
+          "confidence": 0.9645
+        },
+        {
+          "text": "290.00",
+          "confidence": 0.9676
+        },
+        {
+          "text": "280.00",
+          "confidence": 0.9693
+        },
+        {
+          "text": "270.00",
+          "confidence": 0.9672
+        },
+        {
+          "text": "UNIVERSAL INDICATOR",
+          "confidence": 0.9581
+        },
+        {
+          "text": "ULTIMATE Al",
+          "confidence": 0.9634
+        },
+        {
+          "text": "84.2",
+          "confidence": 0.9604
+        },
+        {
+          "text": "260.00",
+          "confidence": 0.9688
+        },
+        {
+          "text": "250.00",
+          "confidence": 0.9675
+        },
+        {
+          "text": "MOD",
+          "confidence": 0.9688
+        },
+        {
+          "text": "240.00",
+          "confidence": 0.9622
+        },
+        {
+          "text": "220.00",
+          "confidence": 0.9642
+        },
+        {
+          "text": "it",
+          "confidence": 0.6522
+        },
+        {
+          "text": "210.00",
+          "confidence": 0.9653
+        },
+        {
+          "text": "200.00",
+          "confidence": 0.9671
+        },
+        {
+          "text": "90.00",
+          "confidence": 0.9599
+        },
+        {
+          "text": "80.00",
+          "confidence": 0.9541
+        },
+        {
+          "text": "70.00",
+          "confidence": 0.9662
+        },
+        {
+          "text": "160.00",
+          "confidence": 0.9685
+        },
+        {
+          "text": "50.00",
+          "confidence": 0.9574
+        },
+        {
+          "text": "140.00",
+          "confidence": 0.9687
+        },
+        {
+          "text": "130.00",
+          "confidence": 0.9676
+        },
+        {
+          "text": "120.00",
+          "confidence": 0.9622
+        },
+        {
+          "text": "110.00",
+          "confidence": 0.9581
+        },
+        {
+          "text": "100.00",
+          "confidence": 0.9586
+        },
+        {
+          "text": "90.00",
+          "confidence": 0.9525
+        },
+        {
+          "text": "‘a",
+          "confidence": 0.6998
+        },
+        {
+          "text": "2026",
+          "confidence": 0.9663
+        },
+        {
+          "text": "Feb",
+          "confidence": 0.9699
+        },
+        {
+          "text": "Mar",
+          "confidence": 0.9629
+        },
+        {
+          "text": "©",
+          "confidence": 0.5861
+        }
+      ]
+    },
+    {
+      "seconds": 14.41,
+      "frame": "06-0014.41s.jpg",
+      "lines": [
+        {
+          "text": "USD ~",
+          "confidence": 0.8028
+        },
+        {
+          "text": "290.00",
+          "confidence": 0.9687
+        },
+        {
+          "text": "BEARISH",
+          "confidence": 0.9612
+        },
+        {
+          "text": "280.00",
+          "confidence": 0.9693
+        },
+        {
+          "text": "270.00",
+          "confidence": 0.9675
+        },
+        {
+          "text": "48.47",
+          "confidence": 0.944
+        },
+        {
+          "text": "260.00",
+          "confidence": 0.9677
+        },
+        {
+          "text": "250.00",
+          "confidence": 0.968
+        },
+        {
+          "text": "240.00",
+          "confidence": 0.9639
+        },
+        {
+          "text": "230.00",
+          "confidence": 0.9671
+        },
+        {
+          "text": "220.00",
+          "confidence": 0.9644
+        },
+        {
+          "text": "210.00",
+          "confidence": 0.9633
+        },
+        {
+          "text": "al",
+          "confidence": 0.5872
+        },
+        {
+          "text": "90.00",
+          "confidence": 0.96
+        },
+        {
+          "text": "i",
+          "confidence": 0.6486
+        },
+        {
+          "text": "80.00",
+          "confidence": 0.961
+        },
+        {
+          "text": "70.00",
+          "confidence": 0.9668
+        },
+        {
+          "text": "60.00",
+          "confidence": 0.9675
+        },
+        {
+          "text": "50.00",
+          "confidence": 0.9566
+        },
+        {
+          "text": "140.00",
+          "confidence": 0.969
+        },
+        {
+          "text": "130.00",
+          "confidence": 0.9633
+        },
+        {
+          "text": "Link in bio",
+          "confidence": 0.9662
+        },
+        {
+          "text": "120.00",
+          "confidence": 0.9591
+        },
+        {
+          "text": "110.00",
+          "confidence": 0.962
+        },
+        {
+          "text": "100.00",
+          "confidence": 0.9588
+        },
+        {
+          "text": "90.00",
+          "confidence": 0.9494
+        },
+        {
+          "text": "80.00",
+          "confidence": 0.9677
+        },
+        {
+          "text": "Feb",
+          "confidence": 0.97
+        },
+        {
+          "text": "Mar",
+          "confidence": 0.9484
+        }
+      ]
+    },
+    {
+      "seconds": 16.82,
+      "frame": "07-0016.82s.jpg",
+      "lines": [
+        {
+          "text": "40%",
+          "confidence": 0.9624
+        },
+        {
+          "text": "USD",
+          "confidence": 0.9687
+        },
+        {
+          "text": "290.00",
+          "confidence": 0.968
+        },
+        {
+          "text": "BEARISH",
+          "confidence": 0.9656
+        },
+        {
+          "text": "BEARISH",
+          "confidence": 0.9682
+        },
+        {
+          "text": "280.00",
+          "confidence": 0.9669
+        },
+        {
+          "text": "270.00",
+          "confidence": 0.9674
+        },
+        {
+          "text": "260.00",
+          "confidence": 0.9685
+        },
+        {
+          "text": "49.54",
+          "confidence": 0.9276
+        },
+        {
+          "text": "250.00",
+          "confidence": 0.9686
+        },
+        {
+          "text": "MOD",
+          "confidence": 0.9652
+        },
+        {
+          "text": "240.00",
+          "confidence": 0.9696
+        },
+        {
+          "text": "230.00",
+          "confidence": 0.9693
+        },
+        {
+          "text": "220.00",
+          "confidence": 0.9679
+        },
+        {
+          "text": "|",
+          "confidence": 0.9333
+        },
+        {
+          "text": "|",
+          "confidence": 0.9434
+        },
+        {
+          "text": "210.00",
+          "confidence": 0.9678
+        },
+        {
+          "text": "Lal",
+          "confidence": 0.7302
+        },
+        {
+          "text": "200.42",
+          "confidence": 0.6322
+        },
+        {
+          "text": "| |",
+          "confidence": 0.8938
+        },
+        {
+          "text": "(",
+          "confidence": 0.6495
+        },
+        {
+          "text": "if",
+          "confidence": 0.574
+        },
+        {
+          "text": "200.00",
+          "confidence": 0.9626
+        },
+        {
+          "text": "190.00",
+          "confidence": 0.9686
+        },
+        {
+          "text": "180.00",
+          "confidence": 0.9687
+        },
+        {
+          "text": "170.00",
+          "confidence": 0.9689
+        },
+        {
+          "text": "160.00",
+          "confidence": 0.9639
+        },
+        {
+          "text": "150.00",
+          "confidence": 0.9681
+        },
+        {
+          "text": "140.00",
+          "confidence": 0.9668
+        },
+        {
+          "text": "130.00",
+          "confidence": 0.969
+        },
+        {
+          "text": "120.00",
+          "confidence": 0.9663
+        },
+        {
+          "text": "Link in bio",
+          "confidence": 0.9635
+        },
+        {
+          "text": "110.00",
+          "confidence": 0.9672
+        },
+        {
+          "text": "100.00",
+          "confidence": 0.9651
+        },
+        {
+          "text": "90.00",
+          "confidence": 0.9527
+        },
+        {
+          "text": "Feb",
+          "confidence": 0.9695
+        },
+        {
+          "text": "Mar",
+          "confidence": 0.9621
+        },
+        {
+          "text": "Ap",
+          "confidence": 0.9699
+        },
+        {
+          "text": "©)",
+          "confidence": 0.7779
+        }
+      ]
+    }
+  ]
+}

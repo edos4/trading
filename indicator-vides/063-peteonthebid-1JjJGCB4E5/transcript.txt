@@ -1,0 +1,19 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0003.84] If you're not using volume profile, your chart is missing half the story.
+[0003.84–0007.20] Candle show you where price went, but not where most of the trading happened.
+[0007.20–0010.08] Normal volume bars show you volume over time.
+[0010.08–0012.56] Volume profile, however, ignores time.
+[0012.56–0018.64] Instead, it stacks each bar of volume at the price where it traded, so you see volume at each price.
+[0018.64–0022.16] A tall bar means a lot of trading happened at that price.
+[0022.16–0026.48] The longest bar is the point of control, the price where the most trading happened.
+[0026.48–0032.24] Around it, about 70% of the day's volume forms the value area, with the top called the value
+[0032.24–0038.24] area high and the bottom called the value area low. Here are two ways I trade using volume profile.
+[0038.24–0044.24] 1. When price pushes outside value on low volume, I anticipate for it to be rejected
+[0044.24–0048.08] and for price to drift back inside value toward POC.
+[0048.08–0054.32] 2. When price stays outside of value and volume builds, the market is accepting the new price
+[0054.32–0057.44] so I don't fight it and use that as new levels.
+[0057.44–0060.24] Volume profile can show you where trading happened,
+[0060.24–0064.00] mark levels worth watching, and give you targets to plan around.
+[0064.00–0067.52] It can't predict direction, promise price returns to value,
+[0067.52–0069.52] or tell you exactly when to enter.
+[0069.52–0073.12] It's context, not a signal. Follow for part two.

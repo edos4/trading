@@ -1,0 +1,16 @@
+{
+  "status": "verified",
+  "reviewed_at": "2026-11-16T06:37:50.289523+08:00",
+  "scope": "Writeup fidelity to the available local video evidence; not strategy validation or integration approval.",
+  "video_sha256": "c2c49f8b9332b99e39b8b537297d0b33dacd6539a86f5587ad2b4918b4bbe40a",
+  "writeup_sha256": "9f67b434edb5441dbf025bee080f4bc5912972b0dbfcce4c2731ba1403aa5e36",
+  "evidence": [
+    "video.mp4",
+    "transcript.txt",
+    "frames/index.json",
+    "frames/contact-sheet.jpg",
+    "video.description"
+  ],
+  "method": "Compared the source-specific writeup with the complete saved speech transcript/caption and directly inspected timestamped video frames. Machine transcription uncertainty and missing strategy rules remain explicit.",
+  "review_notes": "Corrected the claim that no stop or objective is shown: the long overlay places risk below demand and reward above the prior high, without a general formula."
+}

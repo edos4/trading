@@ -1,0 +1,325 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "}",
+          "confidence": 0.6327
+        },
+        {
+          "text": "|",
+          "confidence": 0.8924
+        },
+        {
+          "text": "™",
+          "confidence": 0.704
+        }
+      ]
+    },
+    {
+      "seconds": 3.34,
+      "frame": "01-0003.34s.jpg",
+      "lines": [
+        {
+          "text": "wlll",
+          "confidence": 0.6485
+        },
+        {
+          "text": "=",
+          "confidence": 0.7772
+        },
+        {
+          "text": "Indicators, metrics, and stra",
+          "confidence": 0.9653
+        },
+        {
+          "text": "Q absorption",
+          "confidence": 0.9399
+        },
+        {
+          "text": "I",
+          "confidence": 0.8476
+        },
+        {
+          "text": "PERSONAL",
+          "confidence": 0.9644
+        },
+        {
+          "text": "co",
+          "confidence": 0.7113
+        },
+        {
+          "text": "My scripts",
+          "confidence": 0.9654
+        },
+        {
+          "text": "a",
+          "confidence": 0.6012
+        },
+        {
+          "text": "Wil",
+          "confidence": 0.6371
+        }
+      ]
+    },
+    {
+      "seconds": 6.67,
+      "frame": "02-0006.67s.jpg",
+      "lines": [
+        {
+          "text": "\"|",
+          "confidence": 0.6151
+        },
+        {
+          "text": "h",
+          "confidence": 0.8407
+        },
+        {
+          "text": "17",
+          "confidence": 0.8106
+        }
+      ]
+    },
+    {
+      "seconds": 10.01,
+      "frame": "03-0010.01s.jpg",
+      "lines": [
+        {
+          "text": "975.245 C4,676.860 +0.920 (+0.02%)",
+          "confidence": 0.8168
+        },
+        {
+          "text": "_ and strategies",
+          "confidence": 0.7084
+        },
+        {
+          "text": "COMMUNITY",
+          "confidence": 0.9572
+        },
+        {
+          "text": "Pro Scalper",
+          "confidence": 0.922
+        }
+      ]
+    },
+    {
+      "seconds": 13.34,
+      "frame": "04-0013.34s.jpg",
+      "lines": [
+        {
+          "text": "17",
+          "confidence": 0.9494
+        }
+      ]
+    },
+    {
+      "seconds": 16.68,
+      "frame": "05-0016.68s.jpg",
+      "lines": [
+        {
+          "text": "i",
+          "confidence": 0.5515
+        }
+      ]
+    },
+    {
+      "seconds": 20.01,
+      "frame": "06-0020.01s.jpg",
+      "lines": [
+        {
+          "text": "6",
+          "confidence": 0.9672
+        },
+        {
+          "text": "rO",
+          "confidence": 0.5653
+        },
+        {
+          "text": "65",
+          "confidence": 0.9691
+        },
+        {
+          "text": "psorption Bubbles",
+          "confidence": 0.8811
+        },
+        {
+          "text": "65",
+          "confidence": 0.9691
+        },
+        {
+          "text": "65.",
+          "confidence": 0.9395
+        },
+        {
+          "text": "65.",
+          "confidence": 0.9501
+        },
+        {
+          "text": "64.",
+          "confidence": 0.7463
+        },
+        {
+          "text": "64.",
+          "confidence": 0.9477
+        },
+        {
+          "text": "64",
+          "confidence": 0.966
+        },
+        {
+          "text": "|",
+          "confidence": 0.7921
+        },
+        {
+          "text": "64",
+          "confidence": 0.9639
+        },
+        {
+          "text": "|",
+          "confidence": 0.559
+        },
+        {
+          "text": "64.",
+          "confidence": 0.8188
+        },
+        {
+          "text": "64",
+          "confidence": 0.9689
+        },
+        {
+          "text": "\"",
+          "confidence": 0.8798
+        },
+        {
+          "text": "64",
+          "confidence": 0.9685
+        },
+        {
+          "text": "64",
+          "confidence": 0.9674
+        },
+        {
+          "text": "BUY",
+          "confidence": 0.9624
+        },
+        {
+          "text": "64",
+          "confidence": 0.9643
+        },
+        {
+          "text": "64",
+          "confidence": 0.969
+        },
+        {
+          "text": "64",
+          "confidence": 0.9691
+        },
+        {
+          "text": "7",
+          "confidence": 0.6222
+        },
+        {
+          "text": "64",
+          "confidence": 0.9687
+        },
+        {
+          "text": "AO",
+          "confidence": 0.8821
+        },
+        {
+          "text": "00:45",
+          "confidence": 0.9262
+        },
+        {
+          "text": "00:50",
+          "confidence": 0.9578
+        },
+        {
+          "text": "00:55",
+          "confidence": 0.948
+        },
+        {
+          "text": "lo",
+          "confidence": 0.7635
+        }
+      ]
+    },
+    {
+      "seconds": 23.35,
+      "frame": "07-0023.35s.jpg",
+      "lines": [
+        {
+          "text": "65.2",
+          "confidence": 0.9488
+        },
+        {
+          "text": "rption Bubbles",
+          "confidence": 0.8553
+        },
+        {
+          "text": "65.”",
+          "confidence": 0.7382
+        },
+        {
+          "text": "a",
+          "confidence": 0.6939
+        },
+        {
+          "text": "65.1",
+          "confidence": 0.9603
+        },
+        {
+          "text": "65.¢",
+          "confidence": 0.6165
+        },
+        {
+          "text": "64.¢",
+          "confidence": 0.8916
+        },
+        {
+          "text": "64.¢",
+          "confidence": 0.8888
+        },
+        {
+          "text": "64.€",
+          "confidence": 0.7586
+        },
+        {
+          "text": "64.7",
+          "confidence": 0.9207
+        },
+        {
+          "text": "64.7",
+          "confidence": 0.9556
+        },
+        {
+          "text": "64.¢",
+          "confidence": 0.7635
+        },
+        {
+          "text": "»",
+          "confidence": 0.5562
+        },
+        {
+          "text": "64.4",
+          "confidence": 0.9208
+        },
+        {
+          "text": "64.4",
+          "confidence": 0.9211
+        },
+        {
+          "text": "64.3",
+          "confidence": 0.6588
+        },
+        {
+          "text": "64.3",
+          "confidence": 0.7514
+        }
+      ]
+    }
+  ]
+}

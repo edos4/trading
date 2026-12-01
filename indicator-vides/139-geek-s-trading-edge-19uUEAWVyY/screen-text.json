@@ -1,0 +1,73 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "~",
+          "confidence": 0.877
+        }
+      ]
+    },
+    {
+      "seconds": 4.86,
+      "frame": "01-0004.86s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 9.73,
+      "frame": "02-0009.73s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 14.59,
+      "frame": "03-0014.59s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 19.46,
+      "frame": "04-0019.46s.jpg",
+      "lines": [
+        {
+          "text": "=f",
+          "confidence": 0.6898
+        }
+      ]
+    },
+    {
+      "seconds": 24.32,
+      "frame": "05-0024.32s.jpg",
+      "lines": [
+        {
+          "text": "*",
+          "confidence": 0.7327
+        }
+      ]
+    },
+    {
+      "seconds": 29.19,
+      "frame": "06-0029.19s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 34.05,
+      "frame": "07-0034.05s.jpg",
+      "lines": [
+        {
+          "text": "LEARN MORE:",
+          "confidence": 0.9679
+        },
+        {
+          "text": "Market Mechanics",
+          "confidence": 0.9592
+        },
+        {
+          "text": "playlist in bio",
+          "confidence": 0.9677
+        }
+      ]
+    }
+  ]
+}

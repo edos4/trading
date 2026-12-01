@@ -1,0 +1,433 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "This metal can",
+          "confidence": 0.9554
+        },
+        {
+          "text": "predict the future",
+          "confidence": 0.951
+        },
+        {
+          "text": "'",
+          "confidence": 0.7381
+        }
+      ]
+    },
+    {
+      "seconds": 5.53,
+      "frame": "01-0005.53s.jpg",
+      "lines": [
+        {
+          "text": "and no one is picking",
+          "confidence": 0.9267
+        },
+        {
+          "text": "up on the fact",
+          "confidence": 0.9657
+        }
+      ]
+    },
+    {
+      "seconds": 11.05,
+      "frame": "02-0011.05s.jpg",
+      "lines": [
+        {
+          "text": "Opper.",
+          "confidence": 0.914
+        }
+      ]
+    },
+    {
+      "seconds": 16.58,
+      "frame": "03-0016.58s.jpg",
+      "lines": [
+        {
+          "text": "4",
+          "confidence": 0.7041
+        },
+        {
+          "text": "i",
+          "confidence": 0.7118
+        },
+        {
+          "text": "opper",
+          "confidence": 0.8543
+        }
+      ]
+    },
+    {
+      "seconds": 22.1,
+      "frame": "04-0022.10s.jpg",
+      "lines": [
+        {
+          "text": "Pe |",
+          "confidence": 0.5725
+        },
+        {
+          "text": "[",
+          "confidence": 0.7654
+        },
+        {
+          "text": "so that the US",
+          "confidence": 0.9664
+        },
+        {
+          "text": "overnment declared",
+          "confidence": 0.7728
+        }
+      ]
+    },
+    {
+      "seconds": 27.63,
+      "frame": "05-0027.63s.jpg",
+      "lines": [
+        {
+          "text": "i",
+          "confidence": 0.5988
+        },
+        {
+          "text": "we",
+          "confidence": 0.5933
+        },
+        {
+          "text": "central bank",
+          "confidence": 0.9531
+        },
+        {
+          "text": "ys copper and",
+          "confidence": 0.964
+        }
+      ]
+    },
+    {
+      "seconds": 33.16,
+      "frame": "06-0033.16s.jpg",
+      "lines": [
+        {
+          "text": "2",
+          "confidence": 0.623
+        },
+        {
+          "text": "oné",
+          "confidence": 0.9187
+        },
+        {
+          "text": "d one reason only.",
+          "confidence": 0.957
+        }
+      ]
+    },
+    {
+      "seconds": 38.68,
+      "frame": "07-0038.68s.jpg",
+      "lines": [
+        {
+          "text": "| N",
+          "confidence": 0.5931
+        }
+      ]
+    },
+    {
+      "seconds": 44.21,
+      "frame": "08-0044.21s.jpg",
+      "lines": [
+        {
+          "text": "Jum",
+          "confidence": 0.5611
+        },
+        {
+          "text": ")",
+          "confidence": 0.9245
+        },
+        {
+          "text": "[",
+          "confidence": 0.6302
+        },
+        {
+          "text": "Copper fallsb@fore",
+          "confidence": 0.8262
+        },
+        {
+          "text": "GDP tupms",
+          "confidence": 0.7575
+        }
+      ]
+    },
+    {
+      "seconds": 49.74,
+      "frame": "09-0049.74s.jpg",
+      "lines": [
+        {
+          "text": "N",
+          "confidence": 0.5997
+        },
+        {
+          "text": "ya",
+          "confidence": 0.5765
+        },
+        {
+          "text": "hit 147",
+          "confidence": 0.9644
+        },
+        {
+          "text": "in the same month.",
+          "confidence": 0.9623
+        }
+      ]
+    },
+    {
+      "seconds": 55.26,
+      "frame": "10-0055.26s.jpg",
+      "lines": [
+        {
+          "text": "A",
+          "confidence": 0.8346
+        },
+        {
+          "text": "collapse",
+          "confidence": 0.9602
+        },
+        {
+          "text": "Sept",
+          "confidence": 0.9697
+        }
+      ]
+    },
+    {
+      "seconds": 60.79,
+      "frame": "11-0060.79s.jpg",
+      "lines": [
+        {
+          "text": "Ths",
+          "confidence": 0.6878
+        },
+        {
+          "text": "a",
+          "confidence": 0.6761
+        },
+        {
+          "text": "| 4",
+          "confidence": 0.8101
+        },
+        {
+          "text": ")",
+          "confidence": 0.8909
+        },
+        {
+          "text": "u'll see",
+          "confidence": 0.9659
+        },
+        {
+          "text": "fall",
+          "confidence": 0.964
+        }
+      ]
+    },
+    {
+      "seconds": 66.31,
+      "frame": "12-0066.31s.jpg",
+      "lines": [
+        {
+          "text": "J",
+          "confidence": 0.6188
+        },
+        {
+          "text": "|",
+          "confidence": 0.8372
+        },
+        {
+          "text": "uf",
+          "confidence": 0.7151
+        },
+        {
+          "text": "V¥",
+          "confidence": 0.5982
+        },
+        {
+          "text": "Oo Tig",
+          "confidence": 0.6435
+        },
+        {
+          "text": "fall",
+          "confidence": 0.9112
+        },
+        {
+          "text": "en",
+          "confidence": 0.9521
+        },
+        {
+          "text": "has",
+          "confidence": 0.8769
+        }
+      ]
+    },
+    {
+      "seconds": 71.84,
+      "frame": "13-0071.84s.jpg",
+      "lines": [
+        {
+          "text": "\\",
+          "confidence": 0.7814
+        },
+        {
+          "text": "A=",
+          "confidence": 0.6643
+        },
+        {
+          "text": "4",
+          "confidence": 0.6089
+        },
+        {
+          "text": "That's copper's",
+          "confidence": 0.8268
+        },
+        {
+          "text": "steepest",
+          "confidence": 0.9676
+        }
+      ]
+    },
+    {
+      "seconds": 77.37,
+      "frame": "14-0077.37s.jpg",
+      "lines": [
+        {
+          "text": "\\",
+          "confidence": 0.7019
+        },
+        {
+          "text": "Vi",
+          "confidence": 0.5925
+        },
+        {
+          "text": ">",
+          "confidence": 0.6007
+        },
+        {
+          "text": "age",
+          "confidence": 0.9675
+        }
+      ]
+    },
+    {
+      "seconds": 82.89,
+      "frame": "15-0082.89s.jpg",
+      "lines": [
+        {
+          "text": "9",
+          "confidence": 0.7124
+        },
+        {
+          "text": "well before a GDP",
+          "confidence": 0.9651
+        },
+        {
+          "text": "print.",
+          "confidence": 0.962
+        },
+        {
+          "text": "»",
+          "confidence": 0.7882
+        }
+      ]
+    },
+    {
+      "seconds": 88.42,
+      "frame": "16-0088.42s.jpg",
+      "lines": [
+        {
+          "text": "\\",
+          "confidence": 0.6374
+        },
+        {
+          "text": "including copper,",
+          "confidence": 0.9674
+        },
+        {
+          "text": "gold and silver,",
+          "confidence": 0.9628
+        },
+        {
+          "text": "A",
+          "confidence": 0.8149
+        }
+      ]
+    },
+    {
+      "seconds": 93.94,
+      "frame": "17-0093.94s.jpg",
+      "lines": [
+        {
+          "text": "=",
+          "confidence": 0.7315
+        },
+        {
+          "text": "\\)",
+          "confidence": 0.699
+        },
+        {
+          "text": "|",
+          "confidence": 0.5599
+        },
+        {
+          "text": "W",
+          "confidence": 0.756
+        },
+        {
+          "text": ")",
+          "confidence": 0.9186
+        },
+        {
+          "text": "‘al",
+          "confidence": 0.6369
+        },
+        {
+          "text": "and I'll",
+          "confidence": 0.9577
+        },
+        {
+          "text": "YEN",
+          "confidence": 0.6255
+        },
+        {
+          "text": "AN",
+          "confidence": 0.6501
+        },
+        {
+          "text": "end you the link",
+          "confidence": 0.9636
+        },
+        {
+          "text": "COMMENT LETTER FOR",
+          "confidence": 0.9389
+        },
+        {
+          "text": "THE LINK TO THE NEWSLETTER",
+          "confidence": 0.9536
+        },
+        {
+          "text": "Educational purposes only. Not investment advice. Not a recommendation",
+          "confidence": 0.9651
+        },
+        {
+          "text": "or solicitation to buy/sell any security. Investing involves risk, including",
+          "confidence": 0.967
+        },
+        {
+          "text": "loss of principal. Any examples, tickers, or scenarios are illustrative only.",
+          "confidence": 0.9642
+        },
+        {
+          "text": "Past performance doesn't guarantee future results",
+          "confidence": 0.9611
+        }
+      ]
+    }
+  ]
+}

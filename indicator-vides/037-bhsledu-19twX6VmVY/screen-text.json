@@ -1,0 +1,603 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "++",
+          "confidence": 0.5816
+        }
+      ]
+    },
+    {
+      "seconds": 5.29,
+      "frame": "01-0005.29s.jpg",
+      "lines": [
+        {
+          "text": "OWN THE CHART",
+          "confidence": 0.8681
+        }
+      ]
+    },
+    {
+      "seconds": 10.59,
+      "frame": "02-0010.59s.jpg",
+      "lines": [
+        {
+          "text": "ca",
+          "confidence": 0.6703
+        },
+        {
+          "text": "—",
+          "confidence": 0.8172
+        },
+        {
+          "text": "“al",
+          "confidence": 0.5977
+        },
+        {
+          "text": "i",
+          "confidence": 0.6428
+        },
+        {
+          "text": "it",
+          "confidence": 0.5627
+        },
+        {
+          "text": "aa",
+          "confidence": 0.7758
+        },
+        {
+          "text": "aa",
+          "confidence": 0.6115
+        },
+        {
+          "text": "ao",
+          "confidence": 0.6068
+        },
+        {
+          "text": "if",
+          "confidence": 0.8902
+        },
+        {
+          "text": "sa",
+          "confidence": 0.5735
+        },
+        {
+          "text": "HA",
+          "confidence": 0.9238
+        },
+        {
+          "text": "a",
+          "confidence": 0.7487
+        },
+        {
+          "text": "Sa",
+          "confidence": 0.6697
+        },
+        {
+          "text": "aa",
+          "confidence": 0.8083
+        },
+        {
+          "text": "aa",
+          "confidence": 0.6184
+        },
+        {
+          "text": "aa",
+          "confidence": 0.741
+        },
+        {
+          "text": "oo",
+          "confidence": 0.7395
+        }
+      ]
+    },
+    {
+      "seconds": 15.88,
+      "frame": "03-0015.88s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.7039
+        },
+        {
+          "text": "E",
+          "confidence": 0.9171
+        },
+        {
+          "text": "MAKE i WEAK",
+          "confidence": 0.9054
+        },
+        {
+          "text": "a",
+          "confidence": 0.6167
+        },
+        {
+          "text": "|",
+          "confidence": 0.8794
+        },
+        {
+          "text": "|",
+          "confidence": 0.9435
+        }
+      ]
+    },
+    {
+      "seconds": 21.18,
+      "frame": "04-0021.18s.jpg",
+      "lines": [
+        {
+          "text": "—",
+          "confidence": 0.6655
+        },
+        {
+          "text": "SUPPORT",
+          "confidence": 0.9431
+        },
+        {
+          "text": "—",
+          "confidence": 0.7965
+        },
+        {
+          "text": "ORDERS, WOT",
+          "confidence": 0.8542
+        },
+        {
+          "text": "A WALL",
+          "confidence": 0.9127
+        },
+        {
+          "text": "ORDERS",
+          "confidence": 0.954
+        },
+        {
+          "text": "ORDERS WAITING",
+          "confidence": 0.9579
+        }
+      ]
+    },
+    {
+      "seconds": 26.47,
+      "frame": "05-0026.47s.jpg",
+      "lines": [
+        {
+          "text": "ORDERS",
+          "confidence": 0.9521
+        },
+        {
+          "text": "ORDERS GET FILLED.",
+          "confidence": 0.9478
+        }
+      ]
+    },
+    {
+      "seconds": 31.76,
+      "frame": "06-0031.76s.jpg",
+      "lines": [
+        {
+          "text": "\\",
+          "confidence": 0.9154
+        },
+        {
+          "text": "OF",
+          "confidence": 0.9688
+        },
+        {
+          "text": "THE",
+          "confidence": 0.9178
+        },
+        {
+          "text": "90",
+          "confidence": 0.8381
+        },
+        {
+          "text": "i=",
+          "confidence": 0.5639
+        },
+        {
+          "text": "—",
+          "confidence": 0.6512
+        }
+      ]
+    },
+    {
+      "seconds": 37.06,
+      "frame": "07-0037.06s.jpg",
+      "lines": [
+        {
+          "text": "HEW BUYERS?",
+          "confidence": 0.9267
+        },
+        {
+          "text": "ON EVERY TOUGH.",
+          "confidence": 0.8959
+        }
+      ]
+    },
+    {
+      "seconds": 42.35,
+      "frame": "08-0042.35s.jpg",
+      "lines": [
+        {
+          "text": "i",
+          "confidence": 0.6498
+        },
+        {
+          "text": "4",
+          "confidence": 0.8875
+        },
+        {
+          "text": "TRUE.",
+          "confidence": 0.9421
+        }
+      ]
+    },
+    {
+      "seconds": 47.64,
+      "frame": "09-0047.64s.jpg",
+      "lines": [
+        {
+          "text": "IHPORTANT v",
+          "confidence": 0.7735
+        },
+        {
+          "text": "4",
+          "confidence": 0.6899
+        },
+        {
+          "text": "| —",
+          "confidence": 0.7814
+        },
+        {
+          "text": "IMPORT",
+          "confidence": 0.7768
+        }
+      ]
+    },
+    {
+      "seconds": 52.94,
+      "frame": "10-0052.94s.jpg",
+      "lines": [
+        {
+          "text": "IHPORTANT v",
+          "confidence": 0.7695
+        },
+        {
+          "text": "WILL HOLD?",
+          "confidence": 0.9276
+        },
+        {
+          "text": "—",
+          "confidence": 0.6222
+        },
+        {
+          "text": "f",
+          "confidence": 0.573
+        },
+        {
+          "text": "WAY.",
+          "confidence": 0.7006
+        }
+      ]
+    },
+    {
+      "seconds": 58.23,
+      "frame": "11-0058.23s.jpg",
+      "lines": [
+        {
+          "text": "THREE",
+          "confidence": 0.9581
+        }
+      ]
+    },
+    {
+      "seconds": 63.52,
+      "frame": "12-0063.52s.jpg",
+      "lines": [
+        {
+          "text": "FUEL",
+          "confidence": 0.9633
+        },
+        {
+          "text": "TURN INTO SELL",
+          "confidence": 0.9311
+        }
+      ]
+    },
+    {
+      "seconds": 68.82,
+      "frame": "13-0068.82s.jpg",
+      "lines": [
+        {
+          "text": "FAST AND UGLY",
+          "confidence": 0.8893
+        },
+        {
+          "text": "FUEL",
+          "confidence": 0.9531
+        },
+        {
+          "text": "FAST AND UG",
+          "confidence": 0.9607
+        }
+      ]
+    },
+    {
+      "seconds": 74.11,
+      "frame": "14-0074.11s.jpg",
+      "lines": [
+        {
+          "text": "WARRING",
+          "confidence": 0.7679
+        },
+        {
+          "text": "|",
+          "confidence": 0.9498
+        },
+        {
+          "text": "|",
+          "confidence": 0.961
+        }
+      ]
+    },
+    {
+      "seconds": 79.41,
+      "frame": "15-0079.41s.jpg",
+      "lines": [
+        {
+          "text": "SMALLER BOUNCES",
+          "confidence": 0.7611
+        },
+        {
+          "text": "#. FASTER RETURNS",
+          "confidence": 0.9215
+        },
+        {
+          "text": "d",
+          "confidence": 0.7185
+        },
+        {
+          "text": "[\\",
+          "confidence": 0.6731
+        },
+        {
+          "text": "—",
+          "confidence": 0.6185
+        },
+        {
+          "text": "TWO",
+          "confidence": 0.9544
+        }
+      ]
+    },
+    {
+      "seconds": 84.7,
+      "frame": "16-0084.70s.jpg",
+      "lines": [
+        {
+          "text": "LOWER HIGHS",
+          "confidence": 0.951
+        },
+        {
+          "text": "T",
+          "confidence": 0.823
+        },
+        {
+          "text": "/",
+          "confidence": 0.9131
+        },
+        {
+          "text": "HE TOUCHES K",
+          "confidence": 0.9065
+        }
+      ]
+    },
+    {
+      "seconds": 89.99,
+      "frame": "17-0089.99s.jpg",
+      "lines": [
+        {
+          "text": "THIS",
+          "confidence": 0.9571
+        },
+        {
+          "text": "HING",
+          "confidence": 0.8903
+        }
+      ]
+    },
+    {
+      "seconds": 95.29,
+      "frame": "18-0095.29s.jpg",
+      "lines": [
+        {
+          "text": "| |",
+          "confidence": 0.9394
+        },
+        {
+          "text": "|",
+          "confidence": 0.9531
+        }
+      ]
+    },
+    {
+      "seconds": 100.58,
+      "frame": "19-0100.58s.jpg",
+      "lines": [
+        {
+          "text": "4",
+          "confidence": 0.8112
+        },
+        {
+          "text": "ms TOUCH",
+          "confidence": 0.7858
+        }
+      ]
+    },
+    {
+      "seconds": 105.88,
+      "frame": "20-0105.88s.jpg",
+      "lines": [
+        {
+          "text": "a",
+          "confidence": 0.6081
+        },
+        {
+          "text": "ie",
+          "confidence": 0.5821
+        },
+        {
+          "text": "ia",
+          "confidence": 0.5799
+        },
+        {
+          "text": "A WEAK BOUNCE",
+          "confidence": 0.9177
+        }
+      ]
+    },
+    {
+      "seconds": 111.17,
+      "frame": "21-0111.17s.jpg",
+      "lines": [
+        {
+          "text": "7",
+          "confidence": 0.6382
+        },
+        {
+          "text": "na",
+          "confidence": 0.5758
+        },
+        {
+          "text": "ao",
+          "confidence": 0.7014
+        },
+        {
+          "text": "COUNT",
+          "confidence": 0.9611
+        },
+        {
+          "text": "aa",
+          "confidence": 0.7127
+        },
+        {
+          "text": "ao",
+          "confidence": 0.5511
+        },
+        {
+          "text": "no",
+          "confidence": 0.6584
+        },
+        {
+          "text": "oo",
+          "confidence": 0.878
+        },
+        {
+          "text": "no",
+          "confidence": 0.6201
+        },
+        {
+          "text": "aa",
+          "confidence": 0.6649
+        },
+        {
+          "text": "aq",
+          "confidence": 0.6926
+        },
+        {
+          "text": "=",
+          "confidence": 0.663
+        }
+      ]
+    },
+    {
+      "seconds": 116.46,
+      "frame": "22-0116.46s.jpg",
+      "lines": [
+        {
+          "text": "HOW",
+          "confidence": 0.9551
+        },
+        {
+          "text": "TOUCHES?",
+          "confidence": 0.9474
+        },
+        {
+          "text": "HOT FINANCIAL ADVICE.",
+          "confidence": 0.9099
+        },
+        {
+          "text": "FOR EDUCATIONAL",
+          "confidence": 0.951
+        },
+        {
+          "text": "PURPOSES ONLY.",
+          "confidence": 0.9345
+        },
+        {
+          "text": "con",
+          "confidence": 0.5877
+        }
+      ]
+    },
+    {
+      "seconds": 121.76,
+      "frame": "23-0121.76s.jpg",
+      "lines": [
+        {
+          "text": "@",
+          "confidence": 0.9146
+        },
+        {
+          "text": "LINK IN BIO",
+          "confidence": 0.9534
+        },
+        {
+          "text": "SCHOOL",
+          "confidence": 0.948
+        },
+        {
+          "text": "BHSL_EDU",
+          "confidence": 0.9121
+        },
+        {
+          "text": "OPEN",
+          "confidence": 0.9641
+        },
+        {
+          "text": "C",
+          "confidence": 0.8941
+        }
+      ]
+    },
+    {
+      "seconds": 127.05,
+      "frame": "24-0127.05s.jpg",
+      "lines": [
+        {
+          "text": "DISCORD",
+          "confidence": 0.9383
+        },
+        {
+          "text": "TELEGRAM",
+          "confidence": 0.9516
+        },
+        {
+          "text": "LINK IN BIO",
+          "confidence": 0.8377
+        },
+        {
+          "text": "BHSL_EDU SCHOOL",
+          "confidence": 0.91
+        },
+        {
+          "text": "WALTLIST:",
+          "confidence": 0.7668
+        }
+      ]
+    }
+  ]
+}

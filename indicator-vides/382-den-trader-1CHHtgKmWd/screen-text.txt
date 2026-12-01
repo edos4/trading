@@ -1,0 +1,427 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
++
+H
+BOOK
+BICUSDT Binance USDT-N Futures
+recorded 2026-09-15
+SIMULATED DATA
+2 TAPE
+2
+76593
+76593
+765
+16
+2.16
+0.0:
+765:
+7659:
+14
+76592.
+ORDER LOG
+entry 211
+inte:
+76589.
+RDI
+total
+SEL!
+SELL @
+76590.
+TRIF
+76594.
+in
+@
+-
+76593
+SP
+model
+7659:
+ry 228,
+v @
+76591
+ha
+a:
+LL @
+Lt @
+76592. |
+76590.
+6 3
+msg/s
+CONFIG
+4
+C's
+E
+("sti
+FEES
+STRATEGY
+("strean'
+EVENTS
+ROW
+Gz]
+btcu
+115.2
+80
+trean*
+of 25:29.
+sition
+587 Fills
++/-
+speed quit
+arch
+¥
+
+[1.85s frame 01-0001.85s.jpg]
+X
+=
+=
+i=
+jul
+=>
+© o
+SS
+=
+3
+=
+>> =
+a
+= 3S
+
+[3.69s frame 02-0003.69s.jpg]
+=
+=
+=
+X Den
+x
+>
+=
+© — pats
+x
+=
+76
+2) ® | 1
+16 602.7
+Oo
+a8 G «
+i
+1.16
+om
+&
+@<
+¢
+/ Tetherus Binance
+oor
+Algo TROR v3.8
+4119
+Flip Signals
+1176
+pir
+a
+al
+@
+pil
+M
+W
+\
+gh
+%
+‘V7 TradingView
+®
+16
+06:00
+12:00
+18:00
+7
+06:00
+18:00
+UTC
+1D 5D 1M 3M 6M YTD IY 5Y All
+Wen Lambo -
+Wen tambo
+aN
+#
+5 25K
+ETHUSDT
++
+430.30%: a
+9 USDT
+fair
+=
+2.60117
+|
+Be?
+DenWenLambo
+bo
+e
+closing it
+=
+=
+@
+*
+=
+
+[5.54s frame 03-0005.54s.jpg]
+x Den / x
+© scanner—
+a
+€>¢
+x
+©
+=
+—
+4.6
+©) |
+&
+@ Bitcoin / +15-Binance 080,470.01
+80,470.01
+& ED
+29
+720.00
+‘Algo TROR v3.8,
+A
+(0)
+4124
+Replay Flip Signals
+1177
+a
+g
+78,000.00
+©)
+76,000.00
+>)
+An My
+74.40.09
+%
+TradingView
+7
+06:00
+12:00
+18:00
+18
+06:00
+18:00
+®
+6
+06:00
+12:00
+18:00
+10:05:20 UTC
+@
+2S
+1D 5D 1M 3M 6M YTD IY 5Y All
+Q
+=
+Wen Lambo -
+—
+subscribers
+September 20,
+All chats
+8150251
+Bi
+Content
+MIKE
+DenWenLambo
+ye
+e
+pone™
+Wen Lambo-
+pitunix
+hd
+28x
+ETHUSDT
+456 51%
+565.084
+=
+Sat
+
+[7.38s frame 04-0007.38s.jpg]
+a|
+x
+GPT Scanner a Chart,
++
+“radingyiew
+—
+ay
+88.2
+© | ism | th
+a
+88
+a
+2.60
+&@
+9.33
+@Bitcoin / Tetherus-
+0.01
+5.83
+@ GD
+1.92
+‘Algo TROR v3.8
+4131
+Replay Flip Signals.
+1179
+74,000.00
+7400.99
+7200.00
+|
+\
+7600.00
+tis
+i
+76,000.00
+>
+Q
+75,200.00
+a
+%
+"V7 TradingView
+®
+7
+06:00
+18:00
+8
+06:00
+1800
+@
+6
+16
+06:00
+12:00
+18:00
+10:05:22 UTC
+2S
+4D 5D 1M 3M 6M YTD 1Y 5Y All
+@
+september 20
+=
+S
++
++1136.9
+826 USDT
+ent
+01836
+02003
+air
+Referral Cod
+eV
+°
+Wen Lal
+Zo
+Pt
+nev
+=
+y
+=
+=
+
+[9.23s frame 05-0009.23s.jpg]
+Den (@DenWentambo)/x
+x
+Scanner — Paste
+©
+@o
+16
+16 586.1
+| 1m
+2.61
+COCO wm
+-9.33
+@Bitcoin / TetherUS-15-Binance o
+20,498.42
+711.93
+oor
+=
+‘Algo TROR V3.8.
+4139
+= Flip Signals
+Zs
+<
+1179
+K
+@)
+700.00
+&
+pel
+7340000
+Mat | |
+9.168
+12.740
+d through
+%
+TradingView
+06:00
+12:00
+200
+16
+06:00
+12:00
+18:00
+7
+10:05:24 UTE
+rders
+a
+4D 5D 1M 3M 6M YTD SY All
+wen Lambo -
+DenWenLambo
+september 17
+az
+‘september 20
+\
+wen
+Ye
+@
+25%
+Latency
+of
+R
+5 Wt
+fair
+%
+67
+=
+=
+229
+|
+NG
+7
+RE
+
+[11.07s frame 06-0011.07s.jpg]
+—
+—
+=== =>
+==
+Set =
+==
+x
+—
+=
+=
+=
+5
+a2
+=
+-
+—
+==
+==
+
+[12.92s frame 07-0012.92s.jpg]
+3
+DATA
+76
+|
+m
+QUEUE
+LATENCY
+1 Live
+=
+5.12
+esl
+=
+—_
+=
+221
+5 673
+|
+| | S91 fills | SAE +/- 2
+SAMSU

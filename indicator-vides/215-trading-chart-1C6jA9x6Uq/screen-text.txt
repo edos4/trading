@@ -1,0 +1,107 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+hi
+Entry: 1.06
+
+[5.41s frame 01-0005.41s.jpg]
+TRADING
+@)
+| 1.06462
+TP2: 1.063377
+1.062117
+"|
+lk
+Entry: 1.06086
+SL: 1.05898
+
+[10.81s frame 02-0010.81s.jpg]
+TradelQ
+Inputs
+Style
+Visibility
+SUPPLY & DEMAND
+Enable
+Time Frame
+1 second
+5 seconds
+Supply & Der
+Body
+10 seconds
+15 seconds
+Max Supply é
+>
+3
+30 seconds
+Supply Color
+1 minute
+—
+Demand Colc
+3 minutes
+5 minutes
+TREND LINES
+15 minutes
+30 minutes
+Trend Lines
+Disabled
+45 minutes
+1 hour
+Wick
+Style
+2 hours
+Two Touch Le
+4 hours
+Two Touch M
+1 day
+Up Trend
+1 week
+1 month
+
+[16.22s frame 03-0016.22s.jpg]
+TradelQ
+Inputs
+Style
+Visibility
+Max Order Blocks
+Time Frame
+1 hour
+Order Block Lookback
+Order Blocks |
+SIGNAL
+Enable Signals
+Trade Frequency
+High
+Signal Filter
+Direction
+Both
+Price Reference
+Wick
+Wait for Exit
+TP1
+Risk to Reward FIL TER
+Trade Range Multiplier
+v Dynamic Range
+Trend Candles
+
+[21.63s frame 04-0021.63s.jpg]
+TRADING
+in
+FIRST
+
+[27.04s frame 05-0027.04s.jpg]
+Time Frame
+15 30 60 120 240 D
+Momentum Score 47
+POSITIVE
+MOMENTUM
+POSITIVE
+
+[32.44s frame 06-0032.44s.jpg]
+~
+Entry: 1.09599
+STOP
+
+[37.85s frame 07-0037.85s.jpg]
+th
+00809
+PRICE

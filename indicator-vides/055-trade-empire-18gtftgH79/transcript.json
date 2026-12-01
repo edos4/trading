@@ -1,0 +1,1298 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:00:47.482484+00:00",
+  "language": "en",
+  "language_probability": 0.9991822838783264,
+  "duration": 525.678,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.68,
+      "text": "If you've ever used the RSI, one of these two things has happened to you, probably both.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 5.68,
+      "end": 6.96,
+      "text": "Look at this chart.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 6.96,
+      "end": 10.72,
+      "text": "The RSI keeps moving inside the 30 to 70 range.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 10.72,
+      "end": 16.32,
+      "text": "It never drops below 30 to give you a long, and it never climbs above 70 to give you a short.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 16.32,
+      "end": 19.28,
+      "text": "So you wait, and the signal never comes.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 19.28,
+      "end": 21.36,
+      "text": "And this isn't a sideways market.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 21.36,
+      "end": 25.28,
+      "text": "Price is trending the whole time, and the move leaves you behind.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 25.28,
+      "end": 26.56,
+      "text": "Why does this happen?",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 26.56,
+      "end": 27.92,
+      "text": "Now look at this one.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 27.92,
+      "end": 34.24,
+      "text": "The RSI is under 30. Then this strong green candle appears and pushes it back above 30.",
+      "avg_logprob": -0.092,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 34.24,
+      "end": 38.8,
+      "text": "That's exactly the buy signal you were taught, so you buy. A few candles later,",
+      "avg_logprob": -0.092,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 38.8,
+      "end": 44.0,
+      "text": "price turns and hits your stop loss, then keeps falling. You didn't break a single rule and",
+      "avg_logprob": -0.092,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 44.0,
+      "end": 50.56,
+      "text": "you still lost. So what did you miss? One costs you the entire move, the other costs you money,",
+      "avg_logprob": -0.092,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 50.56,
+      "end": 55.2,
+      "text": "and both of them cost you something worse, which is trust. After enough of these,",
+      "avg_logprob": -0.092,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 55.2,
+      "end": 59.84,
+      "text": "you stop believing any signal it gives you, and that's usually when traders decide the indicator",
+      "avg_logprob": -0.076,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 59.84,
+      "end": 65.76,
+      "text": "is lagging or that it just doesn't work. But the RSI is not broken. Both of those charts had the",
+      "avg_logprob": -0.076,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 65.76,
+      "end": 70.72,
+      "text": "same answer, and it was on your screen the whole time. In this video, I'll show you what it was",
+      "avg_logprob": -0.076,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 70.72,
+      "end": 75.36,
+      "text": "and how one RSI trading strategy turns both of those mistakes into your entries.",
+      "avg_logprob": -0.076,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 75.36,
+      "end": 80.08,
+      "text": "Let's start with that losing trade, because once you see why it failed, the other problem",
+      "avg_logprob": -0.076,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 80.08,
+      "end": 86.56,
+      "text": "make sense too. Here it is again on a 15 minute chart. Before we go any further, one setting.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.07
+    },
+    {
+      "start": 86.56,
+      "end": 91.84,
+      "text": "That yellow line running through your RSI is a moving average and we won't be using it. So",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.07
+    },
+    {
+      "start": 91.84,
+      "end": 97.44,
+      "text": "open your RSI indicator settings and uncheck RSI based MA. Everything else stays on the",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.07
+    },
+    {
+      "start": 97.44,
+      "end": 102.96,
+      "text": "defaults. Back to the chart. Here's that failed trade from the entry all the way to the stop",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.07
+    },
+    {
+      "start": 102.96,
+      "end": 107.6,
+      "text": "loss. Now I'm going to hide everything after the entry and go back to that candle.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.07
+    },
+    {
+      "start": 107.6,
+      "end": 110.14,
+      "text": "And here it is.",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.084
+    },
+    {
+      "start": 110.14,
+      "end": 112.5,
+      "text": "This green candle is where you went long.",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.084
+    },
+    {
+      "start": 112.5,
+      "end": 116.3,
+      "text": "This is all you could see at that moment, and on this chart alone, it still looks like",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.084
+    },
+    {
+      "start": 116.3,
+      "end": 117.58,
+      "text": "a good trade.",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.084
+    },
+    {
+      "start": 117.58,
+      "end": 121.78,
+      "text": "Now zoom out and look at what was sitting behind that trade the whole time.",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.084
+    },
+    {
+      "start": 121.78,
+      "end": 126.38,
+      "text": "It's a downtrend, making lower highs and lower lows all the way down.",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.084
+    },
+    {
+      "start": 126.38,
+      "end": 129.86,
+      "text": "Buying against a trend like this is like trying to catch a falling knife.",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.084
+    },
+    {
+      "start": 129.86,
+      "end": 134.3,
+      "text": "And that's why I don't recommend or take trades against the trend.",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.084
+    },
+    {
+      "start": 134.3,
+      "end": 135.3,
+      "text": "Why not?",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.084
+    },
+    {
+      "start": 135.3,
+      "end": 139.0,
+      "text": "Because in a downtrend, sellers win almost every swing.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 139.0,
+      "end": 143.7,
+      "text": "The RSI can drop under 30 again and again, and it doesn't mean they're done.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 143.7,
+      "end": 146.96,
+      "text": "Every bounce you buy is just a place for them to sell again.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 146.96,
+      "end": 151.58,
+      "text": "At this point, you could say, fine, but every downtrend ends somewhere, and this could",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 151.58,
+      "end": 152.74,
+      "text": "have been the bottom.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 152.74,
+      "end": 154.58,
+      "text": "How was I supposed to know it wasn't?",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 154.58,
+      "end": 157.4,
+      "text": "That's a fair question, and there's a clear answer.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 157.4,
+      "end": 159.42,
+      "text": "You check the bigger timeframes.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 159.42,
+      "end": 163.46,
+      "text": "If they're showing the same buy signal as the 15 minute, that bottom had a real",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 163.46,
+      "end": 164.46,
+      "text": "chance.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 164.46,
+      "end": 167.26,
+      "text": "or not, you were buying against the bigger picture.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.173
+    },
+    {
+      "start": 167.26,
+      "end": 169.26,
+      "text": "So, stay on that entry candle,",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.173
+    },
+    {
+      "start": 169.26,
+      "end": 171.7,
+      "text": "go up to the time frame menu at the top of the chart",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.173
+    },
+    {
+      "start": 171.7,
+      "end": 173.3,
+      "text": "and switch to one hour.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.173
+    },
+    {
+      "start": 173.3,
+      "end": 175.54,
+      "text": "The RSI here is doing the same thing,",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.173
+    },
+    {
+      "start": 175.54,
+      "end": 177.06,
+      "text": "crossing back above 30,",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.173
+    },
+    {
+      "start": 177.06,
+      "end": 179.3,
+      "text": "so it looks like the same buy signal.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.173
+    },
+    {
+      "start": 179.3,
+      "end": 181.06,
+      "text": "Now switch to the four hour.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.173
+    },
+    {
+      "start": 181.06,
+      "end": 184.26,
+      "text": "Here, the RSI has been falling all the way from 70",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.173
+    },
+    {
+      "start": 184.26,
+      "end": 187.54,
+      "text": "and it's sitting at 41, still well above 30.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.173
+    },
+    {
+      "start": 187.54,
+      "end": 190.22,
+      "text": "On the bigger time frame, sellers are in control",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.173
+    },
+    {
+      "start": 190.22,
+      "end": 192.1,
+      "text": "and they still have plenty of strength left",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.173
+    },
+    {
+      "start": 192.1,
+      "end": 193.46,
+      "text": "to push price lower.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.173
+    },
+    {
+      "start": 193.46,
+      "end": 196.66,
+      "text": "Look at price too, it's still making lower lows.",
+      "avg_logprob": -0.075,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 196.66,
+      "end": 198.78,
+      "text": "When the bigger time frame is below 50,",
+      "avg_logprob": -0.075,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 198.78,
+      "end": 201.34,
+      "text": "sellers are in control of the bigger picture",
+      "avg_logprob": -0.075,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 201.34,
+      "end": 203.14,
+      "text": "and that's the side you trade on.",
+      "avg_logprob": -0.075,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 203.14,
+      "end": 205.06,
+      "text": "You went long on the small time frames",
+      "avg_logprob": -0.075,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 205.06,
+      "end": 207.54,
+      "text": "while the big one was falling the whole time.",
+      "avg_logprob": -0.075,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 207.54,
+      "end": 209.38,
+      "text": "That's the real reason it failed.",
+      "avg_logprob": -0.075,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 209.38,
+      "end": 211.82,
+      "text": "So what do you do in a downtrend like this?",
+      "avg_logprob": -0.075,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 211.82,
+      "end": 213.6,
+      "text": "Sit out and watch it fall?",
+      "avg_logprob": -0.075,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 213.6,
+      "end": 215.86,
+      "text": "Remember the first chart from the start of this video",
+      "avg_logprob": -0.075,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 215.86,
+      "end": 218.26,
+      "text": "where the RSI never gave you a signal?",
+      "avg_logprob": -0.075,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 218.26,
+      "end": 220.9,
+      "text": "Look closer, it's this same chart.",
+      "avg_logprob": -0.075,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 220.9,
+      "end": 223.74,
+      "text": "So on this same chart, two things went wrong.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 223.74,
+      "end": 225.5,
+      "text": "First, price kept falling",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 225.5,
+      "end": 228.38,
+      "text": "and you never got a signal to sell or buy.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 228.38,
+      "end": 230.42,
+      "text": "Then when a signal finally came,",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 230.42,
+      "end": 232.94,
+      "text": "it told you to buy while price was still falling",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 232.94,
+      "end": 234.14,
+      "text": "and you lost.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 234.14,
+      "end": 236.98,
+      "text": "Let's find out why that happens and how to fix it.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 236.98,
+      "end": 238.46,
+      "text": "Now I'll take the trend line tool",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 238.46,
+      "end": 240.22,
+      "text": "and connect these lower highs.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 240.22,
+      "end": 242.66,
+      "text": "Watch what happens every time price rallies back",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 242.66,
+      "end": 243.62,
+      "text": "to that line.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 243.62,
+      "end": 245.7,
+      "text": "It gets pushed straight back down.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 245.7,
+      "end": 248.2,
+      "text": "Here, here and here.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 248.2,
+      "end": 250.66,
+      "text": "And look at the RSI at those same points.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 250.66,
+      "end": 253.76,
+      "text": "Each time, it climbs to somewhere between 50 and 60",
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.049
+    },
+    {
+      "start": 253.76,
+      "end": 255.22,
+      "text": "and turns back down.",
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.049
+    },
+    {
+      "start": 255.22,
+      "end": 257.16,
+      "text": "It never gets near 70.",
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.049
+    },
+    {
+      "start": 257.16,
+      "end": 258.8,
+      "text": "That's why you never got in.",
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.049
+    },
+    {
+      "start": 258.8,
+      "end": 261.96,
+      "text": "You were waiting for a number a downtrend doesn't give.",
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.049
+    },
+    {
+      "start": 261.96,
+      "end": 263.24,
+      "text": "So here's the fix.",
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.049
+    },
+    {
+      "start": 263.24,
+      "end": 265.56,
+      "text": "Stop waiting for 70 and trade the zone",
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.049
+    },
+    {
+      "start": 265.56,
+      "end": 267.5,
+      "text": "where the RSI keeps turning.",
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.049
+    },
+    {
+      "start": 267.5,
+      "end": 269.92,
+      "text": "Every time price pulls back up in a downtrend,",
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.049
+    },
+    {
+      "start": 269.92,
+      "end": 271.64,
+      "text": "two things happen at once.",
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.049
+    },
+    {
+      "start": 271.64,
+      "end": 273.64,
+      "text": "Price gets rejected at the trend line",
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.049
+    },
+    {
+      "start": 273.64,
+      "end": 276.32,
+      "text": "and the RSI gets rejected in that zone.",
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.049
+    },
+    {
+      "start": 276.32,
+      "end": 279.48,
+      "text": "That's the RSI trading strategy I actually use",
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.049
+    },
+    {
+      "start": 279.48,
+      "end": 282.02,
+      "text": "And that's why I call it the double rejection.",
+      "avg_logprob": -0.074,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 282.02,
+      "end": 284.34,
+      "text": "Now let's see what happens if you short every pullback",
+      "avg_logprob": -0.074,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 284.34,
+      "end": 286.7,
+      "text": "on this chart instead of taking that long.",
+      "avg_logprob": -0.074,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 286.7,
+      "end": 287.88,
+      "text": "Look at the first one.",
+      "avg_logprob": -0.074,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 287.88,
+      "end": 290.74,
+      "text": "Price gets rejected at the trend line, so you go short.",
+      "avg_logprob": -0.074,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 290.74,
+      "end": 292.66,
+      "text": "Your stop goes just above the high,",
+      "avg_logprob": -0.074,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 292.66,
+      "end": 294.9,
+      "text": "your target is one and a half times your risk,",
+      "avg_logprob": -0.074,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 294.9,
+      "end": 296.14,
+      "text": "and price hits it.",
+      "avg_logprob": -0.074,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 296.14,
+      "end": 297.62,
+      "text": "You're probably wondering how I knew",
+      "avg_logprob": -0.074,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 297.62,
+      "end": 299.02,
+      "text": "to go short right there.",
+      "avg_logprob": -0.074,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 299.02,
+      "end": 300.66,
+      "text": "I'll walk you through the rules in a minute.",
+      "avg_logprob": -0.074,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 300.66,
+      "end": 302.54,
+      "text": "For now, look at the next one.",
+      "avg_logprob": -0.074,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 302.54,
+      "end": 303.78,
+      "text": "It works the same way.",
+      "avg_logprob": -0.074,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 303.78,
+      "end": 306.42,
+      "text": "You go short on this red candle, same target,",
+      "avg_logprob": -0.074,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 306.42,
+      "end": 307.38,
+      "text": "and it hits.",
+      "avg_logprob": -0.074,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 307.38,
+      "end": 309.66,
+      "text": "but look how far this one kept going.",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 309.66,
+      "end": 311.86,
+      "text": "Stretch the tool down and it runs all the way",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 311.86,
+      "end": 313.9,
+      "text": "to six times the risk.",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 313.9,
+      "end": 315.82,
+      "text": "I still take my profit at one and a half,",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 315.82,
+      "end": 318.14,
+      "text": "but this trade could have run to six.",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 318.14,
+      "end": 320.46,
+      "text": "That's the benefit of trading with the trend.",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 320.46,
+      "end": 321.58,
+      "text": "And now look here.",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 321.58,
+      "end": 323.54,
+      "text": "This is the long trade that failed.",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 323.54,
+      "end": 325.02,
+      "text": "What if you'd known this strategy,",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 325.02,
+      "end": 326.02,
+      "text": "skipped that long,",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 326.02,
+      "end": 328.38,
+      "text": "and waited for the next pullback instead?",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 328.38,
+      "end": 330.5,
+      "text": "The short here hits one and a half times the risk",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 330.5,
+      "end": 333.26,
+      "text": "as well and keeps running to about two and a half.",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 333.26,
+      "end": 335.14,
+      "text": "Three shorts on the same chart,",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 335.14,
+      "end": 336.14,
+      "text": "all with the trend",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 336.14,
+      "end": 338.82,
+      "text": "and the only trade you took was the one against it.",
+      "avg_logprob": -0.086,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 338.82,
+      "end": 341.66,
+      "text": "Before I show you the exact rules for these entries,",
+      "avg_logprob": -0.086,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 341.66,
+      "end": 345.22,
+      "text": "if this is making sense, hit subscribe and drop a like.",
+      "avg_logprob": -0.086,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 345.22,
+      "end": 347.16,
+      "text": "This strategy has four rules,",
+      "avg_logprob": -0.086,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 347.16,
+      "end": 349.66,
+      "text": "and when all four are there, you go short.",
+      "avg_logprob": -0.086,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 349.66,
+      "end": 353.1,
+      "text": "One, price pulls back and touches the trend line.",
+      "avg_logprob": -0.086,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 353.1,
+      "end": 356.78,
+      "text": "Two, a red candle shows a clear rejection from it.",
+      "avg_logprob": -0.086,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 356.78,
+      "end": 360.5,
+      "text": "Three, the RSI comes up between 50 and 60,",
+      "avg_logprob": -0.086,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 360.5,
+      "end": 363.48,
+      "text": "gets rejected and drops back below 50.",
+      "avg_logprob": -0.086,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 363.48,
+      "end": 366.96,
+      "text": "And four, the RSI on the one hour and the four hour",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 366.96,
+      "end": 368.4,
+      "text": "is below 50.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 368.4,
+      "end": 369.8,
+      "text": "It doesn't need to cross there,",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 369.8,
+      "end": 371.48,
+      "text": "it just needs to be below it.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 371.48,
+      "end": 373.44,
+      "text": "Let's go back to the first pullback,",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 373.44,
+      "end": 377.12,
+      "text": "right to the entry candle and hide everything after it.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 377.12,
+      "end": 380.62,
+      "text": "Now look here, price rallies up and touches the trend line.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 380.62,
+      "end": 381.72,
+      "text": "That's rule one.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 381.72,
+      "end": 384.0,
+      "text": "This large red candle opens at the line",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 384.0,
+      "end": 386.66,
+      "text": "and closes straight back down, well below it.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 386.66,
+      "end": 387.8,
+      "text": "That's rule two.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 387.8,
+      "end": 390.16,
+      "text": "A red candle with a long upper wick at the line",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 390.16,
+      "end": 391.56,
+      "text": "counts the same way.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 391.56,
+      "end": 397.2,
+      "text": "Down on the RSI, it climbed between 50 and 60, turned down, and on this candle it's back",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.026
+    },
+    {
+      "start": 397.2,
+      "end": 398.2,
+      "text": "below 50.",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.026
+    },
+    {
+      "start": 398.2,
+      "end": 399.8,
+      "text": "That's rule 3.",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.026
+    },
+    {
+      "start": 399.8,
+      "end": 401.2,
+      "text": "But why 50?",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.026
+    },
+    {
+      "start": 401.2,
+      "end": 403.24,
+      "text": "Why is that the line that matters?",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.026
+    },
+    {
+      "start": 403.24,
+      "end": 406.36,
+      "text": "Because 50 is the line between buyers and sellers.",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.026
+    },
+    {
+      "start": 406.36,
+      "end": 410.2,
+      "text": "Above it, buyers have been pushing harder over the last few candles.",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.026
+    },
+    {
+      "start": 410.2,
+      "end": 411.84,
+      "text": "Below it, sellers have.",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.026
+    },
+    {
+      "start": 411.84,
+      "end": 416.4,
+      "text": "So when the RSI drops back under 50, sellers are in control again and the downtrend",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.026
+    },
+    {
+      "start": 416.4,
+      "end": 417.68,
+      "text": "can continue.",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.026
+    },
+    {
+      "start": 417.68,
+      "end": 423.22,
+      "text": "Now switch to the 1 hour, and the RSI here is below 50, and it's the same on the 4 hour.",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 423.22,
+      "end": 424.22,
+      "text": "That's rule 4.",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 424.22,
+      "end": 426.66,
+      "text": "All 4 are there, so that's the entry.",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 426.66,
+      "end": 429.9,
+      "text": "The stop goes just above the high of that rejection candle.",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 429.9,
+      "end": 434.42,
+      "text": "If price trades back above it, buyers weren't done, and the reason for the trade is gone.",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 434.42,
+      "end": 437.32,
+      "text": "I take profit at 1.5 times my risk.",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 437.32,
+      "end": 440.78,
+      "text": "Some traders hold for 2 or 3 times that, and that's your call.",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 440.78,
+      "end": 443.02,
+      "text": "Two things make this setup invalid.",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 443.02,
+      "end": 446.98,
+      "text": "If a candle closes above the trend line, buyers have broken it, and the downtrend",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 446.98,
+      "end": 452.42,
+      "text": "may be ending. And if the RSI closes above 60, that's not a normal rally in a downtrend",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 452.42,
+      "end": 457.7,
+      "text": "anymore. Buyers are getting stronger, so you skip it. A wick above the line is fine. That's",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 457.7,
+      "end": 463.22,
+      "text": "the rejection we want. It's the close that matters. That's the whole setup in a downtrend.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 463.22,
+      "end": 466.26,
+      "text": "In an uptrend, it's the same four rules just flipped.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 466.82,
+      "end": 472.58,
+      "text": "1. The trend line connects the higher lows under price and price pulls back down to touch it.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 472.58,
+      "end": 478.02,
+      "text": "Two, a green candle shows a clear rejection from it, a long lower wick or a large green",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 478.02,
+      "end": 479.94,
+      "text": "candle straight off the line.",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 479.94,
+      "end": 486.56,
+      "text": "Three, the RSI pulls back between 40 and 50, turns up and climbs back above 50.",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 486.56,
+      "end": 491.5,
+      "text": "And four, the RSI on the 1 hour and the 4 hour is above 50.",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 491.5,
+      "end": 496.14,
+      "text": "In an uptrend, buyers are strong, so the RSI rarely drops to 30.",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 496.14,
+      "end": 499.3,
+      "text": "The pullback stops between 40 and 50 instead.",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 499.3,
+      "end": 503.58,
+      "text": "Your stop goes just below the low of that rejection candle and the target is still one",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 503.58,
+      "end": 505.46,
+      "text": "and a half times your risk.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 505.46,
+      "end": 510.82,
+      "text": "It's invalid if a candle closes below the trend line or the RSI closes below 40.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 510.82,
+      "end": 516.78,
+      "text": "One last thing, not every setup will work and even good ones lose, sometimes.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 516.78,
+      "end": 521.02,
+      "text": "Before you use this with real money, go back through your own charts and test it.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 521.02,
+      "end": 525.1,
+      "text": "This isn't financial advice, it's how I trade and what you do with it is up",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 525.1,
+      "end": 525.6,
+      "text": "to you.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.002
+    }
+  ]
+}

@@ -1,0 +1,455 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "ae",
+          "confidence": 0.6063
+        },
+        {
+          "text": ">",
+          "confidence": 0.7074
+        },
+        {
+          "text": "i",
+          "confidence": 0.5508
+        }
+      ]
+    },
+    {
+      "seconds": 5.54,
+      "frame": "01-0005.54s.jpg",
+      "lines": [
+        {
+          "text": "GEX",
+          "confidence": 0.9177
+        },
+        {
+          "text": "\\ 4",
+          "confidence": 0.712
+        },
+        {
+          "text": "Ty",
+          "confidence": 0.5987
+        },
+        {
+          "text": "ele",
+          "confidence": 0.706
+        }
+      ]
+    },
+    {
+      "seconds": 11.08,
+      "frame": "02-0011.08s.jpg",
+      "lines": [
+        {
+          "text": "Positve",
+          "confidence": 0.9014
+        },
+        {
+          "text": "Negative",
+          "confidence": 0.9665
+        },
+        {
+          "text": "Gamma",
+          "confidence": 0.9541
+        },
+        {
+          "text": "Gamma",
+          "confidence": 0.9633
+        },
+        {
+          "text": "\\ 4",
+          "confidence": 0.7147
+        },
+        {
+          "text": "ma",
+          "confidence": 0.5745
+        },
+        {
+          "text": "1",
+          "confidence": 0.8794
+        }
+      ]
+    },
+    {
+      "seconds": 16.62,
+      "frame": "03-0016.62s.jpg",
+      "lines": [
+        {
+          "text": "Neg",
+          "confidence": 0.9608
+        },
+        {
+          "text": "Ww",
+          "confidence": 0.6121
+        },
+        {
+          "text": "\"|",
+          "confidence": 0.8362
+        },
+        {
+          "text": ">",
+          "confidence": 0.6088
+        }
+      ]
+    },
+    {
+      "seconds": 22.16,
+      "frame": "04-0022.16s.jpg",
+      "lines": [
+        {
+          "text": "Positve",
+          "confidence": 0.9095
+        },
+        {
+          "text": "Negative",
+          "confidence": 0.9674
+        },
+        {
+          "text": "Gamma",
+          "confidence": 0.9557
+        },
+        {
+          "text": "Gamma",
+          "confidence": 0.9644
+        },
+        {
+          "text": "—-",
+          "confidence": 0.6088
+        },
+        {
+          "text": "\\ 4",
+          "confidence": 0.7518
+        },
+        {
+          "text": "»",
+          "confidence": 0.7712
+        },
+        {
+          "text": "—",
+          "confidence": 0.5863
+        },
+        {
+          "text": "1",
+          "confidence": 0.7285
+        }
+      ]
+    },
+    {
+      "seconds": 27.7,
+      "frame": "05-0027.70s.jpg",
+      "lines": [
+        {
+          "text": "Positve",
+          "confidence": 0.9069
+        },
+        {
+          "text": "Negative",
+          "confidence": 0.9631
+        },
+        {
+          "text": "Gamma",
+          "confidence": 0.9647
+        },
+        {
+          "text": "Gamma",
+          "confidence": 0.9632
+        },
+        {
+          "text": "+",
+          "confidence": 0.8031
+        },
+        {
+          "text": "I",
+          "confidence": 0.5642
+        },
+        {
+          "text": "\\ 4",
+          "confidence": 0.693
+        },
+        {
+          "text": "—",
+          "confidence": 0.5686
+        },
+        {
+          "text": "»",
+          "confidence": 0.724
+        },
+        {
+          "text": "1",
+          "confidence": 0.798
+        }
+      ]
+    },
+    {
+      "seconds": 33.24,
+      "frame": "06-0033.24s.jpg",
+      "lines": [
+        {
+          "text": "Positve",
+          "confidence": 0.9111
+        },
+        {
+          "text": "Negative",
+          "confidence": 0.9674
+        },
+        {
+          "text": "Gamma",
+          "confidence": 0.9577
+        },
+        {
+          "text": "Gamma",
+          "confidence": 0.959
+        },
+        {
+          "text": "\\ 4",
+          "confidence": 0.65
+        },
+        {
+          "text": "AG",
+          "confidence": 0.7955
+        },
+        {
+          "text": "rN",
+          "confidence": 0.5638
+        },
+        {
+          "text": "1",
+          "confidence": 0.7794
+        }
+      ]
+    },
+    {
+      "seconds": 38.78,
+      "frame": "07-0038.78s.jpg",
+      "lines": [
+        {
+          "text": "Positve",
+          "confidence": 0.911
+        },
+        {
+          "text": "Negative",
+          "confidence": 0.965
+        },
+        {
+          "text": "Gamma",
+          "confidence": 0.951
+        },
+        {
+          "text": "Gamma",
+          "confidence": 0.964
+        },
+        {
+          "text": "me",
+          "confidence": 0.6443
+        },
+        {
+          "text": "\\ 4",
+          "confidence": 0.7122
+        },
+        {
+          "text": "1",
+          "confidence": 0.9281
+        }
+      ]
+    },
+    {
+      "seconds": 44.32,
+      "frame": "08-0044.32s.jpg",
+      "lines": [
+        {
+          "text": "Positve",
+          "confidence": 0.908
+        },
+        {
+          "text": "Negative",
+          "confidence": 0.9672
+        },
+        {
+          "text": "Gamma",
+          "confidence": 0.9595
+        },
+        {
+          "text": "Gamma",
+          "confidence": 0.9565
+        },
+        {
+          "text": "pe",
+          "confidence": 0.6119
+        },
+        {
+          "text": "\\ 4",
+          "confidence": 0.7108
+        },
+        {
+          "text": "\\",
+          "confidence": 0.617
+        },
+        {
+          "text": "tle",
+          "confidence": 0.5624
+        },
+        {
+          "text": "|",
+          "confidence": 0.6637
+        },
+        {
+          "text": ">",
+          "confidence": 0.7805
+        },
+        {
+          "text": "1",
+          "confidence": 0.7924
+        }
+      ]
+    },
+    {
+      "seconds": 49.86,
+      "frame": "09-0049.86s.jpg",
+      "lines": [
+        {
+          "text": "A+ Zone",
+          "confidence": 0.9599
+        },
+        {
+          "text": "supply/demand",
+          "confidence": 0.959
+        },
+        {
+          "text": "volume profile",
+          "confidence": 0.9615
+        },
+        {
+          "text": "GEX level",
+          "confidence": 0.9477
+        },
+        {
+          "text": "GEX REGIME",
+          "confidence": 0.948
+        },
+        {
+          "text": "ua",
+          "confidence": 0.6457
+        },
+        {
+          "text": "Ty",
+          "confidence": 0.5954
+        },
+        {
+          "text": ">",
+          "confidence": 0.5961
+        },
+        {
+          "text": "1",
+          "confidence": 0.8008
+        }
+      ]
+    },
+    {
+      "seconds": 55.4,
+      "frame": "10-0055.40s.jpg",
+      "lines": [
+        {
+          "text": "A+ Zone",
+          "confidence": 0.962
+        },
+        {
+          "text": "supply/demand",
+          "confidence": 0.9656
+        },
+        {
+          "text": "volume profile",
+          "confidence": 0.9649
+        },
+        {
+          "text": "GEX level",
+          "confidence": 0.947
+        },
+        {
+          "text": "GEX REGIME",
+          "confidence": 0.9466
+        },
+        {
+          "text": ">",
+          "confidence": 0.7859
+        },
+        {
+          "text": "1",
+          "confidence": 0.7731
+        }
+      ]
+    },
+    {
+      "seconds": 60.94,
+      "frame": "11-0060.94s.jpg",
+      "lines": [
+        {
+          "text": "A+ Zone",
+          "confidence": 0.9634
+        },
+        {
+          "text": "supply/demand",
+          "confidence": 0.9659
+        },
+        {
+          "text": "volume profile",
+          "confidence": 0.9601
+        },
+        {
+          "text": "GEX level",
+          "confidence": 0.9458
+        },
+        {
+          "text": "GEX REGIME",
+          "confidence": 0.9471
+        },
+        {
+          "text": "Mit,",
+          "confidence": 0.5649
+        },
+        {
+          "text": "Ty",
+          "confidence": 0.5863
+        },
+        {
+          "text": "=",
+          "confidence": 0.789
+        },
+        {
+          "text": "1",
+          "confidence": 0.822
+        }
+      ]
+    },
+    {
+      "seconds": 66.48,
+      "frame": "12-0066.48s.jpg",
+      "lines": [
+        {
+          "text": "A+ Entry Checklist",
+          "confidence": 0.964
+        },
+        {
+          "text": "Drop Below",
+          "confidence": 0.9648
+        },
+        {
+          "text": "ay",
+          "confidence": 0.7289
+        },
+        {
+          "text": "@:",
+          "confidence": 0.6012
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6071
+        }
+      ]
+    }
+  ]
+}

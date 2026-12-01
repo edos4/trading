@@ -1,0 +1,24 @@
+{
+  "index": 121,
+  "creator": "AM Trader",
+  "url": "https://www.facebook.com/share/v/18okxnqn9f/",
+  "group": "8:47 AM (17)",
+  "directory": "121-am-trader-18okxnqn9f",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:07:20.882050+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 20888220,
+    "sha256": "027829a9b67c7ec5adffa4dafa5e811ca7f6b281ab693b147477c4b1b51b7b61",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:07:37.293963+00:00"
+  },
+  "title": "ssstik.io @amtrades4 1792157403811",
+  "video_id": "2015522939407015",
+  "duration": 1118.667,
+  "resolved_url": "https://m.facebook.com/watch/?v=2015522939407015&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.268940+00:00",
+  "review_method": "manual synthesis of the complete machine transcript, saved caption, and timestamped chart evidence"
+}

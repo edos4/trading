@@ -1,0 +1,116 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "RESIST,",
+          "confidence": 0.8748
+        },
+        {
+          "text": "i",
+          "confidence": 0.592
+        }
+      ]
+    },
+    {
+      "seconds": 2.93,
+      "frame": "01-0002.93s.jpg",
+      "lines": [
+        {
+          "text": "1",
+          "confidence": 0.6438
+        },
+        {
+          "text": "RESISTANCE |",
+          "confidence": 0.8028
+        },
+        {
+          "text": "|",
+          "confidence": 0.6515
+        },
+        {
+          "text": "I",
+          "confidence": 0.7581
+        },
+        {
+          "text": "rs",
+          "confidence": 0.897
+        }
+      ]
+    },
+    {
+      "seconds": 5.85,
+      "frame": "02-0005.85s.jpg",
+      "lines": [
+        {
+          "text": "Sha",
+          "confidence": 0.715
+        }
+      ]
+    },
+    {
+      "seconds": 8.78,
+      "frame": "03-0008.78s.jpg",
+      "lines": [
+        {
+          "text": "A",
+          "confidence": 0.9692
+        }
+      ]
+    },
+    {
+      "seconds": 11.7,
+      "frame": "04-0011.70s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 14.63,
+      "frame": "05-0014.63s.jpg",
+      "lines": [
+        {
+          "text": "a SHORT",
+          "confidence": 0.8164
+        },
+        {
+          "text": "LINE",
+          "confidence": 0.9627
+        },
+        {
+          "text": "oR'",
+          "confidence": 0.6626
+        }
+      ]
+    },
+    {
+      "seconds": 17.56,
+      "frame": "06-0017.56s.jpg",
+      "lines": [
+        {
+          "text": "=",
+          "confidence": 0.638
+        },
+        {
+          "text": "a ENTRY SHORT",
+          "confidence": 0.7436
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.9657
+        }
+      ]
+    },
+    {
+      "seconds": 20.48,
+      "frame": "07-0020.48s.jpg",
+      "lines": [
+        {
+          "text": "GET",
+          "confidence": 0.9667
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "status": "verified",
+  "reviewed_at": "2026-11-16T06:36:42.506354+08:00",
+  "scope": "Writeup fidelity to the available local video evidence; not strategy validation or integration approval.",
+  "video_sha256": "3c48b4b47eb82cabe0af4aee79253134bc83eedbae923fef98e64ba0a67d5b3f",
+  "writeup_sha256": "91f0d1653f154387071cb17db80330a0ae9e6f2ef58fe850b5d251886ea1e619",
+  "evidence": [
+    "video.mp4",
+    "transcript.txt",
+    "frames/index.json",
+    "frames/contact-sheet.jpg",
+    "video.description"
+  ],
+  "method": "Compared the source-specific writeup with the complete saved speech transcript/caption and directly inspected timestamped video frames. Machine transcription uncertainty and missing strategy rules remain explicit.",
+  "review_notes": "Added the actually displayed midpoint/ATR band formula and backdated pivot-label code; kept the narrated 100/200/300 ATR presets distinct."
+}

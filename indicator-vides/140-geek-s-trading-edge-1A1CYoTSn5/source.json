@@ -1,0 +1,24 @@
+{
+  "index": 140,
+  "creator": "Geek's Trading Edge",
+  "url": "https://www.facebook.com/share/r/1A1CYoTSn5/",
+  "group": "8:48 AM (13)",
+  "directory": "140-geek-s-trading-edge-1A1CYoTSn5",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:09:29.474542+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 1553863,
+    "sha256": "fd4e167c509a1cd46978750b65bf7942698ab7d46b1705c210535e58c7ab5a49",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:09:33.860287+00:00"
+  },
+  "title": "67K views · 3.1K reactions | Being broke is your own fault, but you have the power to change. #mindset #motivation #mindsetshift #changeyourmindset #motivational | Geek's Trading Edge",
+  "video_id": "2730048900722476",
+  "duration": 13.373,
+  "resolved_url": "https://m.facebook.com/watch/?v=2730048900722476&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.274362+00:00",
+  "review_method": "manual reading of the complete timestamped machine transcript and saved source material"
+}

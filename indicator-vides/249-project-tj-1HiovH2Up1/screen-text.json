@@ -1,0 +1,267 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "130.000,00",
+          "confidence": 0.916
+        },
+        {
+          "text": "120.000,00",
+          "confidence": 0.9184
+        },
+        {
+          "text": "110.000,00",
+          "confidence": 0.9204
+        },
+        {
+          "text": "100.000,00",
+          "confidence": 0.9217
+        },
+        {
+          "text": "90.000,00",
+          "confidence": 0.9076
+        },
+        {
+          "text": "al",
+          "confidence": 0.6726
+        },
+        {
+          "text": "TP’",
+          "confidence": 0.7517
+        },
+        {
+          "text": "y",
+          "confidence": 0.5935
+        },
+        {
+          "text": "v TP:",
+          "confidence": 0.8074
+        },
+        {
+          "text": "v TP:",
+          "confidence": 0.7623
+        },
+        {
+          "text": "50.000,00",
+          "confidence": 0.9068
+        },
+        {
+          "text": "40.000,00",
+          "confidence": 0.9293
+        },
+        {
+          "text": "30.000,00",
+          "confidence": 0.92
+        },
+        {
+          "text": "20.000,00",
+          "confidence": 0.9227
+        }
+      ]
+    },
+    {
+      "seconds": 2.43,
+      "frame": "01-0002.43s.jpg",
+      "lines": [
+        {
+          "text": "iN",
+          "confidence": 0.625
+        },
+        {
+          "text": "TOP TREND TARGETS",
+          "confidence": 0.9601
+        }
+      ]
+    },
+    {
+      "seconds": 4.85,
+      "frame": "02-0004.85s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 7.28,
+      "frame": "03-0007.28s.jpg",
+      "lines": [
+        {
+          "text": "©| «",
+          "confidence": 0.7325
+        },
+        {
+          "text": "/ 1h-Coinbase",
+          "confidence": 0.7374
+        },
+        {
+          "text": "860 H - Max.0,0862 Min.0,0855 C - Chius.0,0855",
+          "confidence": 0.8955
+        },
+        {
+          "text": "0,0001",
+          "confidence": 0.9161
+        },
+        {
+          "text": "ha",
+          "confidence": 0.6139
+        }
+      ]
+    },
+    {
+      "seconds": 9.7,
+      "frame": "04-0009.70s.jpg",
+      "lines": [
+        {
+          "text": "Indicatori, metriche e strategie",
+          "confidence": 0.9319
+        },
+        {
+          "text": "trend targets all",
+          "confidence": 0.944
+        },
+        {
+          "text": "PERSONALE",
+          "confidence": 0.9192
+        },
+        {
+          "text": "Preferiti",
+          "confidence": 0.9178
+        },
+        {
+          "text": "(@)",
+          "confidence": 0.6863
+        },
+        {
+          "text": "| miei script",
+          "confidence": 0.9557
+        },
+        {
+          "text": "BUILT-IN",
+          "confidence": 0.9661
+        },
+        {
+          "text": "Tecnici",
+          "confidence": 0.6279
+        },
+        {
+          "text": "dH] Fondamentali",
+          "confidence": 0.7961
+        },
+        {
+          "text": "COMMUNITY",
+          "confidence": 0.9659
+        },
+        {
+          "text": "[J Selezione editoriale",
+          "confidence": 0.7334
+        },
+        {
+          "text": "ai] Top",
+          "confidence": 0.7499
+        },
+        {
+          "text": "Cy Tendenza",
+          "confidence": 0.8332
+        },
+        {
+          "text": "Shop",
+          "confidence": 0.9622
+        }
+      ]
+    },
+    {
+      "seconds": 12.13,
+      "frame": "05-0012.13s.jpg",
+      "lines": [
+        {
+          "text": "Ain",
+          "confidence": 0.8787
+        },
+        {
+          "text": "C - Chius.",
+          "confidence": 0.884
+        },
+        {
+          "text": "y",
+          "confidence": 0.6979
+        },
+        {
+          "text": "6 |",
+          "confidence": 0.7387
+        },
+        {
+          "text": "X SL» 95722.55",
+          "confidence": 0.7011
+        },
+        {
+          "text": "\\",
+          "confidence": 0.5909
+        },
+        {
+          "text": "ti",
+          "confidence": 0.6027
+        },
+        {
+          "text": "GET",
+          "confidence": 0.9315
+        },
+        {
+          "text": "A",
+          "confidence": 0.9631
+        },
+        {
+          "text": "TRADING",
+          "confidence": 0.7274
+        },
+        {
+          "text": "70246.64",
+          "confidence": 0.8672
+        },
+        {
+          "text": "L | A kK |. B 61754.67",
+          "confidence": 0.7705
+        },
+        {
+          "text": "Vv TP3 53262.70",
+          "confidence": 0.7773
+        }
+      ]
+    },
+    {
+      "seconds": 14.56,
+      "frame": "06-0014.56s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 16.98,
+      "frame": "07-0016.98s.jpg",
+      "lines": [
+        {
+          "text": "hius",
+          "confidence": 0.9077
+        },
+        {
+          "text": "S",
+          "confidence": 0.8581
+        },
+        {
+          "text": "G SIGNALS §",
+          "confidence": 0.7194
+        },
+        {
+          "text": "TRADING |",
+          "confidence": 0.8295
+        },
+        {
+          "text": "IN",
+          "confidence": 0.8557
+        },
+        {
+          "text": "§",
+          "confidence": 0.6249
+        }
+      ]
+    }
+  ]
+}

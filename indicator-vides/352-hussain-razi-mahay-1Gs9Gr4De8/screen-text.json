@@ -1,0 +1,509 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "ACCUMULATION",
+          "confidence": 0.9653
+        },
+        {
+          "text": "HIGH",
+          "confidence": 0.9677
+        },
+        {
+          "text": "RANGE",
+          "confidence": 0.9668
+        },
+        {
+          "text": "il",
+          "confidence": 0.721
+        },
+        {
+          "text": "MANIPULATION",
+          "confidence": 0.9599
+        },
+        {
+          "text": "BUY-SIDE LIQUIDITY",
+          "confidence": 0.8245
+        },
+        {
+          "text": "sweep",
+          "confidence": 0.7268
+        },
+        {
+          "text": "HIGH",
+          "confidence": 0.9662
+        },
+        {
+          "text": "RANGE. a",
+          "confidence": 0.589
+        }
+      ]
+    },
+    {
+      "seconds": 0.7,
+      "frame": "01-0000.70s.jpg",
+      "lines": [
+        {
+          "text": "ACCUMULATION",
+          "confidence": 0.9653
+        },
+        {
+          "text": "HIGH",
+          "confidence": 0.9677
+        },
+        {
+          "text": "RANGE",
+          "confidence": 0.9668
+        },
+        {
+          "text": "il",
+          "confidence": 0.721
+        },
+        {
+          "text": "MANIPULATION",
+          "confidence": 0.9599
+        },
+        {
+          "text": "BUY-SIDE LIQUIDITY",
+          "confidence": 0.8245
+        },
+        {
+          "text": "sweep",
+          "confidence": 0.7268
+        },
+        {
+          "text": "HIGH",
+          "confidence": 0.9662
+        },
+        {
+          "text": "RANGE. a",
+          "confidence": 0.589
+        }
+      ]
+    },
+    {
+      "seconds": 1.4,
+      "frame": "02-0001.40s.jpg",
+      "lines": [
+        {
+          "text": "ACCUMULATION",
+          "confidence": 0.9582
+        },
+        {
+          "text": "HIGH",
+          "confidence": 0.9674
+        },
+        {
+          "text": "RANGE",
+          "confidence": 0.9671
+        },
+        {
+          "text": "MANIPULATION",
+          "confidence": 0.9645
+        },
+        {
+          "text": "BUY-SIDE LIQUIDITY",
+          "confidence": 0.8702
+        },
+        {
+          "text": "HIGH",
+          "confidence": 0.969
+        },
+        {
+          "text": "sweep",
+          "confidence": 0.7555
+        },
+        {
+          "text": "RANGE.",
+          "confidence": 0.6462
+        },
+        {
+          "text": "LL",
+          "confidence": 0.7679
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9562
+        },
+        {
+          "text": "RANGE HIGH",
+          "confidence": 0.966
+        },
+        {
+          "text": "BUY-SIDE LIQUIDITY",
+          "confidence": 0.9392
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9376
+        },
+        {
+          "text": "HL",
+          "confidence": 0.8943
+        },
+        {
+          "text": "RANGE LOW",
+          "confidence": 0.9659
+        },
+        {
+          "text": "ATION > DISTRIBUTION",
+          "confidence": 0.8663
+        },
+        {
+          "text": "BUILD POSITIONS > TAKE LIQUIDITY > DELIVER PRICE",
+          "confidence": 0.9321
+        }
+      ]
+    },
+    {
+      "seconds": 2.09,
+      "frame": "03-0002.09s.jpg",
+      "lines": [
+        {
+          "text": "ACCUMULATION",
+          "confidence": 0.9662
+        },
+        {
+          "text": "HIGH",
+          "confidence": 0.9663
+        },
+        {
+          "text": "RANGE",
+          "confidence": 0.9647
+        },
+        {
+          "text": "MANIPULATION",
+          "confidence": 0.9619
+        },
+        {
+          "text": "BUY-SIDE LIQUIDITY.",
+          "confidence": 0.711
+        },
+        {
+          "text": "HIGH",
+          "confidence": 0.9691
+        },
+        {
+          "text": "RANGE.",
+          "confidence": 0.6673
+        },
+        {
+          "text": "LL",
+          "confidence": 0.8576
+        },
+        {
+          "text": "‘SIDE LIQUIDITY",
+          "confidence": 0.9279
+        },
+        {
+          "text": "RANGE LOW",
+          "confidence": 0.9673
+        },
+        {
+          "text": "CUM",
+          "confidence": 0.9441
+        },
+        {
+          "text": "IPULATION > DISTRIBUTION",
+          "confidence": 0.917
+        },
+        {
+          "text": "BUILD POSITIONS > TAKE LIQUIDITY > DELIVER PRICE",
+          "confidence": 0.9385
+        }
+      ]
+    },
+    {
+      "seconds": 2.79,
+      "frame": "04-0002.79s.jpg",
+      "lines": [
+        {
+          "text": "ACCUMULATION",
+          "confidence": 0.9662
+        },
+        {
+          "text": "HIGH",
+          "confidence": 0.9663
+        },
+        {
+          "text": "RANGE",
+          "confidence": 0.9647
+        },
+        {
+          "text": "MANIPULATION",
+          "confidence": 0.9619
+        },
+        {
+          "text": "BUY-SIDE LIQUIDITY.",
+          "confidence": 0.711
+        },
+        {
+          "text": "HIGH",
+          "confidence": 0.9691
+        },
+        {
+          "text": "RANGE.",
+          "confidence": 0.6673
+        },
+        {
+          "text": "LL",
+          "confidence": 0.8576
+        },
+        {
+          "text": "‘SIDE LIQUIDITY",
+          "confidence": 0.9279
+        },
+        {
+          "text": "RANGE LOW",
+          "confidence": 0.9673
+        },
+        {
+          "text": "CUM",
+          "confidence": 0.9441
+        },
+        {
+          "text": "IPULATION > DISTRIBUTION",
+          "confidence": 0.9079
+        },
+        {
+          "text": "BUILD POSITIONS > TAKE LIQUIDITY > DELIVER PRICE",
+          "confidence": 0.9097
+        }
+      ]
+    },
+    {
+      "seconds": 3.49,
+      "frame": "05-0003.49s.jpg",
+      "lines": [
+        {
+          "text": "ACCUMULATION",
+          "confidence": 0.9611
+        },
+        {
+          "text": "HIGH",
+          "confidence": 0.9662
+        },
+        {
+          "text": "Mig if!",
+          "confidence": 0.6076
+        },
+        {
+          "text": "RANGE",
+          "confidence": 0.9673
+        },
+        {
+          "text": "if",
+          "confidence": 0.5753
+        },
+        {
+          "text": "MANIPULATION",
+          "confidence": 0.965
+        },
+        {
+          "text": "BUY-SIDE LIQUIDITY",
+          "confidence": 0.7425
+        },
+        {
+          "text": "HIGH",
+          "confidence": 0.9692
+        },
+        {
+          "text": "al",
+          "confidence": 0.5892
+        },
+        {
+          "text": "RANGE.",
+          "confidence": 0.6535
+        },
+        {
+          "text": "LL",
+          "confidence": 0.8685
+        },
+        {
+          "text": "BUY-SIDE LIQUIDITY",
+          "confidence": 0.9465
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9555
+        },
+        {
+          "text": "RANGE LOW",
+          "confidence": 0.9654
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.6885
+        },
+        {
+          "text": "LL",
+          "confidence": 0.8477
+        },
+        {
+          "text": "CCUM",
+          "confidence": 0.9582
+        },
+        {
+          "text": "IPULATION > DISTRIBUTION",
+          "confidence": 0.9074
+        },
+        {
+          "text": "BUILD POSITIONS > TAKE LIQUIDITY > DELIVER PRICE",
+          "confidence": 0.928
+        }
+      ]
+    },
+    {
+      "seconds": 4.19,
+      "frame": "06-0004.19s.jpg",
+      "lines": [
+        {
+          "text": "ACCUMULATION",
+          "confidence": 0.9607
+        },
+        {
+          "text": "HIGH",
+          "confidence": 0.9676
+        },
+        {
+          "text": "RANGE",
+          "confidence": 0.9659
+        },
+        {
+          "text": "if",
+          "confidence": 0.7301
+        },
+        {
+          "text": "MANIPULATION",
+          "confidence": 0.9603
+        },
+        {
+          "text": "BUY-SIDE LIQUIDITY.",
+          "confidence": 0.7334
+        },
+        {
+          "text": "HIGH",
+          "confidence": 0.9691
+        },
+        {
+          "text": "RANGE.",
+          "confidence": 0.692
+        },
+        {
+          "text": "LL",
+          "confidence": 0.8591
+        },
+        {
+          "text": "BUY-SIDE LIQUIDITY",
+          "confidence": 0.9412
+        },
+        {
+          "text": "NIGH",
+          "confidence": 0.5948
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9571
+        },
+        {
+          "text": "RANGE LOW",
+          "confidence": 0.9669
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.6542
+        },
+        {
+          "text": "LL",
+          "confidence": 0.8477
+        },
+        {
+          "text": "IPULATION > DISTRIBUTION",
+          "confidence": 0.9449
+        },
+        {
+          "text": "BUILD POSITIONS > TAKE LIQUIDITY > DELIVER PRICE",
+          "confidence": 0.919
+        }
+      ]
+    },
+    {
+      "seconds": 4.88,
+      "frame": "07-0004.88s.jpg",
+      "lines": [
+        {
+          "text": "ACCUMULATION",
+          "confidence": 0.9607
+        },
+        {
+          "text": "HIGH",
+          "confidence": 0.9676
+        },
+        {
+          "text": "RANGE",
+          "confidence": 0.9659
+        },
+        {
+          "text": "if",
+          "confidence": 0.7301
+        },
+        {
+          "text": "MANIPULATION",
+          "confidence": 0.9603
+        },
+        {
+          "text": "BUY-SIDE LIQUIDITY.",
+          "confidence": 0.7334
+        },
+        {
+          "text": "HIGH",
+          "confidence": 0.9691
+        },
+        {
+          "text": "RANGE.",
+          "confidence": 0.692
+        },
+        {
+          "text": "LL",
+          "confidence": 0.8591
+        },
+        {
+          "text": "BUY-SIDE LIQUIDITY",
+          "confidence": 0.9412
+        },
+        {
+          "text": "NIGH",
+          "confidence": 0.5948
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9571
+        },
+        {
+          "text": "RANGE LOW",
+          "confidence": 0.9669
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.6542
+        },
+        {
+          "text": "LL",
+          "confidence": 0.8477
+        },
+        {
+          "text": "IPULATION > DISTRIBUTION",
+          "confidence": 0.9449
+        },
+        {
+          "text": "BUILD POSITIONS > TAKE LIQUIDITY > DELIVER PRICE",
+          "confidence": 0.919
+        }
+      ]
+    }
+  ]
+}

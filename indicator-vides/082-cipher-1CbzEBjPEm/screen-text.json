@@ -1,0 +1,891 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Lif g",
+          "confidence": 0.6599
+        },
+        {
+          "text": "|",
+          "confidence": 0.8649
+        },
+        {
+          "text": "I",
+          "confidence": 0.7027
+        }
+      ]
+    },
+    {
+      "seconds": 19.47,
+      "frame": "01-0019.47s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 38.95,
+      "frame": "02-0038.95s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.9237
+        }
+      ]
+    },
+    {
+      "seconds": 58.42,
+      "frame": "03-0058.42s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.5708
+        }
+      ]
+    },
+    {
+      "seconds": 77.9,
+      "frame": "04-0077.90s.jpg",
+      "lines": [
+        {
+          "text": "@ Bitcoin / TetherUS - 5. Binance @",
+          "confidence": 0.7717
+        },
+        {
+          "text": "0",
+          "confidence": 0.5877
+        },
+        {
+          "text": "EMA 20 close",
+          "confidence": 0.8213
+        },
+        {
+          "text": "EMA",
+          "confidence": 0.88
+        },
+        {
+          "text": "Inputs",
+          "confidence": 0.9671
+        },
+        {
+          "text": "—",
+          "confidence": 0.7832
+        },
+        {
+          "text": "Style",
+          "confidence": 0.9487
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9427
+        },
+        {
+          "text": "~",
+          "confidence": 0.9221
+        },
+        {
+          "text": "PUT",
+          "confidence": 0.8928
+        },
+        {
+          "text": "Precision",
+          "confidence": 0.9687
+        },
+        {
+          "text": "Default",
+          "confidence": 0.8386
+        },
+        {
+          "text": "ill",
+          "confidence": 0.5666
+        },
+        {
+          "text": "Labels on price scale",
+          "confidence": 0.917
+        },
+        {
+          "text": "Values in status line",
+          "confidence": 0.8466
+        },
+        {
+          "text": "[!",
+          "confidence": 0.8321
+        },
+        {
+          "text": "y",
+          "confidence": 0.703
+        },
+        {
+          "text": "in status tine",
+          "confidence": 0.6184
+        },
+        {
+          "text": "Defaults",
+          "confidence": 0.887
+        },
+        {
+          "text": "il",
+          "confidence": 0.8664
+        },
+        {
+          "text": "|",
+          "confidence": 0.7079
+        }
+      ]
+    },
+    {
+      "seconds": 97.37,
+      "frame": "05-0097.37s.jpg",
+      "lines": [
+        {
+          "text": "SLOW LINE",
+          "confidence": 0.9692
+        },
+        {
+          "text": "ill",
+          "confidence": 0.8691
+        },
+        {
+          "text": "FAST LINE",
+          "confidence": 0.965
+        },
+        {
+          "text": "|",
+          "confidence": 0.7018
+        }
+      ]
+    },
+    {
+      "seconds": 116.84,
+      "frame": "06-0116.84s.jpg",
+      "lines": [
+        {
+          "text": "@ Bitcoin / TetherUS Binance @",
+          "confidence": 0.8904
+        },
+        {
+          "text": "EMA 9 close",
+          "confidence": 0.9368
+        },
+        {
+          "text": "EMA 20 close",
+          "confidence": 0.963
+        },
+        {
+          "text": "a",
+          "confidence": 0.8647
+        }
+      ]
+    },
+    {
+      "seconds": 136.32,
+      "frame": "07-0136.32s.jpg",
+      "lines": [
+        {
+          "text": "ln",
+          "confidence": 0.895
+        },
+        {
+          "text": "|",
+          "confidence": 0.8422
+        },
+        {
+          "text": "sl",
+          "confidence": 0.5558
+        },
+        {
+          "text": "i",
+          "confidence": 0.6109
+        }
+      ]
+    },
+    {
+      "seconds": 155.79,
+      "frame": "08-0155.79s.jpg",
+      "lines": [
+        {
+          "text": "rUS - 5",
+          "confidence": 0.562
+        },
+        {
+          "text": "0 close",
+          "confidence": 0.9189
+        },
+        {
+          "text": "close",
+          "confidence": 0.9628
+        },
+        {
+          "text": "1",
+          "confidence": 0.6198
+        },
+        {
+          "text": "4",
+          "confidence": 0.8454
+        },
+        {
+          "text": "la",
+          "confidence": 0.7817
+        },
+        {
+          "text": "i",
+          "confidence": 0.8828
+        }
+      ]
+    },
+    {
+      "seconds": 175.26,
+      "frame": "09-0175.26s.jpg",
+      "lines": [
+        {
+          "text": "EMA 20 close",
+          "confidence": 0.9559
+        },
+        {
+          "text": "BUT THEY ARE NOT",
+          "confidence": 0.9636
+        },
+        {
+          "text": "I",
+          "confidence": 0.5828
+        },
+        {
+          "text": "|",
+          "confidence": 0.955
+        },
+        {
+          "text": "d",
+          "confidence": 0.7783
+        },
+        {
+          "text": "1",
+          "confidence": 0.5935
+        },
+        {
+          "text": ",",
+          "confidence": 0.5794
+        },
+        {
+          "text": "\\",
+          "confidence": 0.932
+        }
+      ]
+    },
+    {
+      "seconds": 194.74,
+      "frame": "10-0194.74s.jpg",
+      "lines": [
+        {
+          "text": "_",
+          "confidence": 0.5677
+        },
+        {
+          "text": "T",
+          "confidence": 0.737
+        },
+        {
+          "text": "L",
+          "confidence": 0.8937
+        },
+        {
+          "text": "|",
+          "confidence": 0.9217
+        },
+        {
+          "text": "SELL",
+          "confidence": 0.9689
+        },
+        {
+          "text": "H",
+          "confidence": 0.6584
+        }
+      ]
+    },
+    {
+      "seconds": 214.21,
+      "frame": "11-0214.21s.jpg",
+      "lines": [
+        {
+          "text": "@ Bitcoin / TetherUS . 5. Binance @",
+          "confidence": 0.7698
+        },
+        {
+          "text": "v2",
+          "confidence": 0.5992
+        },
+        {
+          "text": "\"",
+          "confidence": 0.7249
+        },
+        {
+          "text": "|",
+          "confidence": 0.686
+        },
+        {
+          "text": "| |",
+          "confidence": 0.7703
+        },
+        {
+          "text": "‘Ww",
+          "confidence": 0.6492
+        },
+        {
+          "text": "\"al",
+          "confidence": 0.5592
+        },
+        {
+          "text": "r",
+          "confidence": 0.5737
+        },
+        {
+          "text": "h",
+          "confidence": 0.6887
+        },
+        {
+          "text": "|",
+          "confidence": 0.7791
+        }
+      ]
+    },
+    {
+      "seconds": 233.69,
+      "frame": "12-0233.69s.jpg",
+      "lines": [
+        {
+          "text": "il",
+          "confidence": 0.6195
+        },
+        {
+          "text": "EMA CROSS",
+          "confidence": 0.9607
+        }
+      ]
+    },
+    {
+      "seconds": 253.16,
+      "frame": "13-0253.16s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.7807
+        }
+      ]
+    },
+    {
+      "seconds": 272.63,
+      "frame": "14-0272.63s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 292.11,
+      "frame": "15-0292.11s.jpg",
+      "lines": [
+        {
+          "text": "SUPPORT ZON",
+          "confidence": 0.9182
+        }
+      ]
+    },
+    {
+      "seconds": 311.58,
+      "frame": "16-0311.58s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.6274
+        },
+        {
+          "text": "|",
+          "confidence": 0.9186
+        },
+        {
+          "text": "N",
+          "confidence": 0.7578
+        },
+        {
+          "text": "N",
+          "confidence": 0.7114
+        }
+      ]
+    },
+    {
+      "seconds": 331.05,
+      "frame": "17-0331.05s.jpg",
+      "lines": [
+        {
+          "text": "{« 1,857,142",
+          "confidence": 0.9033
+        },
+        {
+          "text": "USD x",
+          "confidence": 0.785
+        },
+        {
+          "text": "Ii,",
+          "confidence": 0.5643
+        },
+        {
+          "text": "IN",
+          "confidence": 0.5964
+        },
+        {
+          "text": "{ « 1,857,142 | USD x",
+          "confidence": 0.8983
+        }
+      ]
+    },
+    {
+      "seconds": 350.53,
+      "frame": "18-0350.53s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.7547
+        },
+        {
+          "text": "a",
+          "confidence": 0.6256
+        },
+        {
+          "text": "uN",
+          "confidence": 0.686
+        }
+      ]
+    },
+    {
+      "seconds": 370.0,
+      "frame": "19-0370.00s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.9204
+        },
+        {
+          "text": "VW",
+          "confidence": 0.5827
+        },
+        {
+          "text": "I",
+          "confidence": 0.5692
+        },
+        {
+          "text": "}",
+          "confidence": 0.576
+        },
+        {
+          "text": "J",
+          "confidence": 0.6974
+        },
+        {
+          "text": "|",
+          "confidence": 0.7795
+        }
+      ]
+    },
+    {
+      "seconds": 389.48,
+      "frame": "20-0389.48s.jpg",
+      "lines": [
+        {
+          "text": "| |",
+          "confidence": 0.8272
+        },
+        {
+          "text": "|",
+          "confidence": 0.6826
+        },
+        {
+          "text": "|",
+          "confidence": 0.6258
+        },
+        {
+          "text": "FLIP ZONE",
+          "confidence": 0.9552
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6034
+        },
+        {
+          "text": "il",
+          "confidence": 0.8042
+        },
+        {
+          "text": "| |",
+          "confidence": 0.8852
+        }
+      ]
+    },
+    {
+      "seconds": 408.95,
+      "frame": "21-0408.95s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.7657
+        },
+        {
+          "text": "4",
+          "confidence": 0.8401
+        },
+        {
+          "text": "|",
+          "confidence": 0.7353
+        },
+        {
+          "text": "i",
+          "confidence": 0.792
+        },
+        {
+          "text": "|",
+          "confidence": 0.9456
+        },
+        {
+          "text": "i",
+          "confidence": 0.8119
+        }
+      ]
+    },
+    {
+      "seconds": 428.42,
+      "frame": "22-0428.42s.jpg",
+      "lines": [
+        {
+          "text": "i",
+          "confidence": 0.6422
+        }
+      ]
+    },
+    {
+      "seconds": 447.9,
+      "frame": "23-0447.90s.jpg",
+      "lines": [
+        {
+          "text": "\"",
+          "confidence": 0.6139
+        },
+        {
+          "text": "i",
+          "confidence": 0.6472
+        }
+      ]
+    },
+    {
+      "seconds": 467.37,
+      "frame": "24-0467.37s.jpg",
+      "lines": [
+        {
+          "text": "\"",
+          "confidence": 0.72
+        },
+        {
+          "text": "i",
+          "confidence": 0.6603
+        }
+      ]
+    },
+    {
+      "seconds": 486.85,
+      "frame": "25-0486.85s.jpg",
+      "lines": [
+        {
+          "text": "al",
+          "confidence": 0.6606
+        },
+        {
+          "text": "i",
+          "confidence": 0.7433
+        }
+      ]
+    },
+    {
+      "seconds": 506.32,
+      "frame": "26-0506.32s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.8087
+        },
+        {
+          "text": "!",
+          "confidence": 0.6828
+        }
+      ]
+    },
+    {
+      "seconds": 525.79,
+      "frame": "27-0525.79s.jpg",
+      "lines": [
+        {
+          "text": "I",
+          "confidence": 0.7022
+        },
+        {
+          "text": "y",
+          "confidence": 0.6273
+        },
+        {
+          "text": "hf",
+          "confidence": 0.7478
+        },
+        {
+          "text": "|",
+          "confidence": 0.7974
+        },
+        {
+          "text": "\"",
+          "confidence": 0.5735
+        },
+        {
+          "text": "|",
+          "confidence": 0.5724
+        }
+      ]
+    },
+    {
+      "seconds": 545.27,
+      "frame": "28-0545.27s.jpg",
+      "lines": [
+        {
+          "text": "il",
+          "confidence": 0.7506
+        },
+        {
+          "text": "wi",
+          "confidence": 0.5574
+        },
+        {
+          "text": "| fi",
+          "confidence": 0.6546
+        },
+        {
+          "text": "|",
+          "confidence": 0.8037
+        },
+        {
+          "text": "|",
+          "confidence": 0.9434
+        },
+        {
+          "text": "I",
+          "confidence": 0.6338
+        },
+        {
+          "text": "Va",
+          "confidence": 0.6282
+        },
+        {
+          "text": "|",
+          "confidence": 0.8853
+        },
+        {
+          "text": "W i",
+          "confidence": 0.7034
+        }
+      ]
+    },
+    {
+      "seconds": 564.74,
+      "frame": "29-0564.74s.jpg",
+      "lines": [
+        {
+          "text": "I\"",
+          "confidence": 0.728
+        },
+        {
+          "text": "|",
+          "confidence": 0.7238
+        },
+        {
+          "text": "i",
+          "confidence": 0.5572
+        },
+        {
+          "text": "|",
+          "confidence": 0.6777
+        }
+      ]
+    },
+    {
+      "seconds": 584.21,
+      "frame": "30-0584.21s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.9458
+        },
+        {
+          "text": "|",
+          "confidence": 0.9646
+        },
+        {
+          "text": "f",
+          "confidence": 0.7285
+        }
+      ]
+    },
+    {
+      "seconds": 603.69,
+      "frame": "31-0603.69s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.9537
+        },
+        {
+          "text": "|",
+          "confidence": 0.9635
+        },
+        {
+          "text": "|",
+          "confidence": 0.7525
+        },
+        {
+          "text": "p",
+          "confidence": 0.8152
+        }
+      ]
+    },
+    {
+      "seconds": 623.16,
+      "frame": "32-0623.16s.jpg",
+      "lines": [
+        {
+          "text": "ny",
+          "confidence": 0.5649
+        }
+      ]
+    },
+    {
+      "seconds": 642.64,
+      "frame": "33-0642.64s.jpg",
+      "lines": [
+        {
+          "text": "Spot / U.S. - OANDA @",
+          "confidence": 0.7724
+        },
+        {
+          "text": "17",
+          "confidence": 0.7914
+        }
+      ]
+    },
+    {
+      "seconds": 662.11,
+      "frame": "34-0662.11s.jpg",
+      "lines": [
+        {
+          "text": "Spot / U.S. Dollar. 5 -OANDA @®",
+          "confidence": 0.7371
+        },
+        {
+          "text": "~2",
+          "confidence": 0.829
+        },
+        {
+          "text": "|",
+          "confidence": 0.8834
+        },
+        {
+          "text": "1 (4,386.901)",
+          "confidence": 0.7855
+        },
+        {
+          "text": "786 (4,373.843)",
+          "confidence": 0.8328
+        },
+        {
+          "text": "Hl",
+          "confidence": 0.6106
+        },
+        {
+          "text": "|",
+          "confidence": 0.8213
+        },
+        {
+          "text": "Zz",
+          "confidence": 0.567
+        },
+        {
+          "text": "= (4,363,592",
+          "confidence": 0.8261
+        },
+        {
+          "text": "3} —",
+          "confidence": 0.7737
+        },
+        {
+          "text": "T",
+          "confidence": 0.6672
+        },
+        {
+          "text": "0",
+          "confidence": 0.8267
+        },
+        {
+          "text": "17",
+          "confidence": 0.8102
+        }
+      ]
+    },
+    {
+      "seconds": 681.58,
+      "frame": "35-0681.58s.jpg",
+      "lines": [
+        {
+          "text": "@ Gold Spot / U.S. 5 - OANDA @",
+          "confidence": 0.8219
+        },
+        {
+          "text": "4 (4,386.901)",
+          "confidence": 0.7897
+        },
+        {
+          "text": "0.786 (4,373.843)",
+          "confidence": 0.9068
+        },
+        {
+          "text": "0.618 (4,363.592)",
+          "confidence": 0.8754
+        },
+        {
+          "text": "\\",
+          "confidence": 0.7903
+        },
+        {
+          "text": "92)",
+          "confidence": 0.7425
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6081
+        },
+        {
+          "text": "WA",
+          "confidence": 0.6669
+        },
+        {
+          "text": "™~",
+          "confidence": 0.689
+        },
+        {
+          "text": "192)",
+          "confidence": 0.9428
+        },
+        {
+          "text": "Lait",
+          "confidence": 0.568
+        },
+        {
+          "text": "0",
+          "confidence": 0.897
+        },
+        {
+          "text": "17",
+          "confidence": 0.791
+        }
+      ]
+    }
+  ]
+}

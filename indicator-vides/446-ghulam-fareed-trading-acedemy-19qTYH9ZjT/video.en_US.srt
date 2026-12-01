@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:02,641
+First, we look for a red
+spinning top. Next is a green
+
+2
+00:00:02,641 --> 00:00:05,121
+inverted hammer showing
+rejection. Third, we need a red
+
+3
+00:00:05,121 --> 00:00:07,761
+bearish confirmation candle.
+This setup triggers our cell or
+
+4
+00:00:07,761 --> 00:00:11,841
+put entry. Always wait for
+confirmation.

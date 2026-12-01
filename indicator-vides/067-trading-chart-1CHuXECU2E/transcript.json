@@ -1,0 +1,143 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:28:53.397822+00:00",
+  "language": "tr",
+  "language_probability": 0.8638993501663208,
+  "duration": 44.373375,
+  "segments": [
+    {
+      "start": 0.18,
+      "end": 4.08,
+      "text": "Perfect Buy & Sell signal indicator on tradingweave.com",
+      "avg_logprob": -0.366,
+      "no_speech_prob": 0.105
+    },
+    {
+      "start": 4.08,
+      "end": 8.28,
+      "text": "Just from the first signal, we made 40% pure profit",
+      "avg_logprob": -0.366,
+      "no_speech_prob": 0.105
+    },
+    {
+      "start": 8.28,
+      "end": 11.78,
+      "text": "First galt indicator step and search for super trend",
+      "avg_logprob": -0.366,
+      "no_speech_prob": 0.105
+    },
+    {
+      "start": 11.78,
+      "end": 14.48,
+      "text": "and you will see indicator from Kovancı Özbilgeç",
+      "avg_logprob": -0.366,
+      "no_speech_prob": 0.105
+    },
+    {
+      "start": 14.48,
+      "end": 15.58,
+      "text": "Clicked at your chart",
+      "avg_logprob": -0.366,
+      "no_speech_prob": 0.105
+    },
+    {
+      "start": 15.58,
+      "end": 18.78,
+      "text": "Second indicator is Elliott Wave Oscillator",
+      "avg_logprob": -0.366,
+      "no_speech_prob": 0.105
+    },
+    {
+      "start": 18.78,
+      "end": 20.98,
+      "text": "and you will see indicator from Koryuk",
+      "avg_logprob": -0.366,
+      "no_speech_prob": 0.105
+    },
+    {
+      "start": 20.98,
+      "end": 22.18,
+      "text": "Clicked at your chart",
+      "avg_logprob": -0.366,
+      "no_speech_prob": 0.105
+    },
+    {
+      "start": 22.18,
+      "end": 23.68,
+      "text": "Strategy is very simple",
+      "avg_logprob": -0.366,
+      "no_speech_prob": 0.105
+    },
+    {
+      "start": 23.68,
+      "end": 26.18,
+      "text": "When you get buy signal from the super trend",
+      "avg_logprob": -0.366,
+      "no_speech_prob": 0.105
+    },
+    {
+      "start": 26.18,
+      "end": 29.18,
+      "text": "you need to confirm with Elliott Wave Oscillator",
+      "avg_logprob": -0.366,
+      "no_speech_prob": 0.105
+    },
+    {
+      "start": 29.18,
+      "end": 32.46,
+      "text": "Büyüklüğün bir hedeflerine girebilmek zorundasın.",
+      "avg_logprob": -0.912,
+      "no_speech_prob": 0.025
+    },
+    {
+      "start": 32.46,
+      "end": 34.76,
+      "text": "Bu hedeflerine girebilmek zorundasın.",
+      "avg_logprob": -0.912,
+      "no_speech_prob": 0.025
+    },
+    {
+      "start": 34.76,
+      "end": 36.76,
+      "text": "Ve hedeflerinizi hedeflerine girebilmek zorundasın.",
+      "avg_logprob": -0.912,
+      "no_speech_prob": 0.025
+    },
+    {
+      "start": 36.76,
+      "end": 38.76,
+      "text": "SuperTrap'ın hedeflerine girebilmek zorundasın.",
+      "avg_logprob": -0.912,
+      "no_speech_prob": 0.025
+    },
+    {
+      "start": 38.76,
+      "end": 40.26,
+      "text": "Bu hedeflerine girebilmek zorundasın.",
+      "avg_logprob": -0.912,
+      "no_speech_prob": 0.025
+    },
+    {
+      "start": 40.26,
+      "end": 42.02,
+      "text": "Forex Market'e,",
+      "avg_logprob": -0.912,
+      "no_speech_prob": 0.025
+    },
+    {
+      "start": 42.02,
+      "end": 43.0,
+      "text": "Crypto Market'e ve Stock Market'e,",
+      "avg_logprob": -0.912,
+      "no_speech_prob": 0.025
+    },
+    {
+      "start": 43.0,
+      "end": 44.54,
+      "text": "Forex Market'e,",
+      "avg_logprob": -0.912,
+      "no_speech_prob": 0.025
+    }
+  ]
+}
