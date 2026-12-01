@@ -1,0 +1,66 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:00:06.169118+00:00",
+  "language": "en",
+  "language_probability": 0.9943687319755554,
+  "duration": 23.2881875,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.86,
+      "text": "3 Videos That Will Make You Disgustingly Good At Day Trading",
+      "avg_logprob": -0.223,
+      "no_speech_prob": 0.172
+    },
+    {
+      "start": 2.86,
+      "end": 4.74,
+      "text": "Rainer Tio's Trend Trading Guide",
+      "avg_logprob": -0.223,
+      "no_speech_prob": 0.172
+    },
+    {
+      "start": 4.74,
+      "end": 8.26,
+      "text": "You'll master how to read market structure and recognize when a trend is reversing",
+      "avg_logprob": -0.223,
+      "no_speech_prob": 0.172
+    },
+    {
+      "start": 8.26,
+      "end": 10.46,
+      "text": "AI Brooks Opening Breakouts & Reversals",
+      "avg_logprob": -0.223,
+      "no_speech_prob": 0.172
+    },
+    {
+      "start": 10.46,
+      "end": 14.66,
+      "text": "You'll learn exactly why so many traders get trapped chasing the first big move of the day",
+      "avg_logprob": -0.223,
+      "no_speech_prob": 0.172
+    },
+    {
+      "start": 14.66,
+      "end": 16.46,
+      "text": "Thomas Wade's Price Action Guide",
+      "avg_logprob": -0.223,
+      "no_speech_prob": 0.172
+    },
+    {
+      "start": 16.46,
+      "end": 22.26,
+      "text": "This video is key for filtering out bad setups and will teach you how to find clean entries with live futures chart examples",
+      "avg_logprob": -0.223,
+      "no_speech_prob": 0.172
+    },
+    {
+      "start": 22.26,
+      "end": 23.26,
+      "text": "Follow for more videos",
+      "avg_logprob": -0.223,
+      "no_speech_prob": 0.172
+    }
+  ]
+}

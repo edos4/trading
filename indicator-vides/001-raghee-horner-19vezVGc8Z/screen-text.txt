@@ -1,0 +1,485 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+HOW TO FIND STOCKS BEFORE
+THEY MAKE EXPLOSIVE MOVES?
+NVIDIA Corp
+AMD:
+Advanced Micro Devices Inc
+NASDAQ: NVDA !
+NASDAQ: AMD
+217.83 uSD
+↑19.37%
++35.35 past 6 months
+467.94 uSD
+135.60%
++269.32 past 6 months
++ Follow
+Aug 31, 2:47 PM EDT · Disclaim
+ Why is NVDA up 19.37%?
+Aug 31, 2:49 PM EDT - Disclaim
+ Why is AMD up 135.6%?
+1D
+5D
+1M
+6M
+YTD
+5Y
+Max
+1D
+5D
+1M
+YTD
+5Y
+Max
+240
+220
+182.48 USD Mon 2 Mar
+009
+000
+198.62 USD Mon 2 Mar
+400
+200
+300
+180
+200
+160
+Apr 2026
+Jun 2026
+Aug 2026
+100
+Apr 2026
+Jun 2026
+Aug 2026
+218.87
+Mkt cap
+5.25T
+Dividend
+0.46%
+Open
+466.22
+Mkt cap
+763.90B
+Dividend
+High
+220.60
+P/E ratio
+27.54
+Qtrly Div Amt
+0.25
+High
+475.81
+P/E ratio
+120.07
+Qtrly Div Amt
+Low
+216.21
+52-wk high
+236.54
+52-wk low
+164.07
+Low
+463.68
+52-wk high
+584.73
+52-wk low
+149.22
+Palantir Technologies Inc
+Crowdstrike Holdings Inc
+Palantir
+NASDAQ: PLTR 
+NASDAQ: CRWD
+187.38
+USD
+↑29.08%
++42.21 past 6 months
++ Follow
+228.92
+USD
+↑137.91%
++132.70 past 6 months
+Aug 31, 2:50 PM EDT· Disclaimer
+ Why is PLTR up 29.08%?
+ Why is CRWD up 137.91%?
+1D
+5D
+1M
+6M
+YTD
+1Y
+5Y
+Max
+1D
+5D
+1M
+6M
+YTD
+1Y
+5Y
+Max
+200
+250
+180
+200
+160
+150
+140
+120
+100
+100
+145.17 USD Mon 2 Mar
+50
+101.92 USD Wed 4 Mar
+Apr 2026
+Jun 2026
+Aug 2026
+Apr 2026
+Jun 2026
+Aug 2026
+Open
+184.50
+Mkt cap
+450.29B
+Dividend
+open
+221.84
+Mkt cap
+234.39B
+Dividend
+High
+187.94
+P/E ratio
+159.68
+Qtrly Div Amt
+High
+233.88
+P/E ratio
+4,018.87
+Qtrly Div Amt
+Low
+183.79
+52-wk high
+207.52
+52-wk low
+106.38
+Low
+221.00
+52-wk high
+233.88
+52-wk low
+85.68
+
+[5.99s frame 01-0005.99s.jpg]
+TUSETO
+
+[11.99s frame 02-0011.99s.jpg]
+THEN LOOK
+SECTORS
+Sector
+% Change
+RS Rating
+RS Trend
+Technology
++1.56%
+91
+Strong
+Communication Services
++1.21%
+88
+Strong
+Industrials
++0.85%
+76
+Strong
+Financials
++0.32%
+63
+Neutral
+Consumer Discretionary
++0.26%
+62
+Neutral
+Utilities
+-0.11%
+48
+Weak
+Real Estate
+-0.28%
+43
+Weak
+Basic Materials
+-0.45%
+37
+Weak
+Energy
+-1.02%
+28
+Weak
+Consumer Staples
+-1.15%
+27
+Weak
+Health Care
+-1.35%
+22
+Weak
+
+[17.98s frame 03-0017.98s.jpg]
+IWM
+AND PRICE
+TradesViz
+Note: You can create screener to scan for stocks
+Screener
+Chart
+ NY 09:48:44 AM
+onsecutive Red Bars
+New Low of Day Last
+1 min
+Screener Type
+X
+Screener Type
+PBR - 1M
+Maa Votume Range: 1000.0M
+17.10
+TICXER
+17.08
+17.06
+100.5050
+11.9000
+14.0300
+13.9000
+72.3500
+14.0100
+14.6800
+43.5350
+87.1700
+43.5350
+43.5350
+09:48:40 ATRO
+09:48:40 TYRA
+H8O 0F8%60
+09:48:40 VELO
+09:48:40 SARO
+09:48:40 SIVR
+09:48:40 PAAS
+09:48:40 XIV
+09:48:40 KMI
+09:4840 NGD
+09:48:40 LUNR
+09A8:40 RDW
+09:4840 DPRO
+09:48:40 RTX
+09:48:40 MRX
+09:4840 LEGN
+09:48:40 NXT
+09:48:35 AG0
+09:48:35 G5K
+09:48:40 RCAT
+09:48:40 ASK
+09:48:40
+09:48:40 PM
+09:48:40 BP
+155.9249
+115.6850
+112.9150
+175.6750
+30.9350
+27.A300
+38.6400
+12.5700
+8.8450
+113.2150
+176.1550
+156.3400
+115.7600
+106.8300
+204.9900
+101.9200
+150.7500
+118.8850
+11.5700
+27.5100
+29.6000
+76.1100
+80.0450
+25.1499
+62.2100
+12.6450
+11.9550
+22.0949
+17.8850
+38.6500
+17.9549
+61.0300
+12.1600
+56.6450
+33.5800
+08:31:00
+08:42:00
+09:04:00
+09:35:00
+09:45:00
+16.77
+17.04
+17.02
+17.00
+16.98
+16.96
+16.94
+16.92
+16.90
+16.88
+16.86
+16.84
+16.82
+16.76
+
+[23.98s frame 04-0023.98s.jpg]
+NEW MONTHLY
+UPTREND - Higher Highs & Higher Lows
+Price action within 52-week range band
+$210
+52-Wk High: $200
+$190
+$170
+HH
+52-WEEK RANGE
+HH
+HH
+$150
+$130
+$110
+52-Wk Low: $105
+$90
+
+[29.97s frame 05-0029.97s.jpg]
+IS WHERE
+UPTREND - Higher Highs & Higher Lows
+Price action within 52-week range band
+$210
+52-Wk High: $200
+$190
+$170
+HH
+52-WEEK RANGE
+HH
+HH
+$150
+$130
+$110
+52-Wk Low: $105
+$90
+
+[35.97s frame 06-0035.97s.jpg]
+CHASE
+532
+530
+1. STOCK CLIMBS HIGHER
+2. PRICE PULLS BACK
+528
+3. VOLATILITY TIGHTENS
+526
+524
+522
+520
+518
+516
+514
+512
+510
+508
+Apr 22
+Apr 29
+May 6
+May 13
+May 20
+May 28
+Jun 4
+Jun 11
+Jun 18
+
+[41.96s frame 07-0041.96s.jpg]
+IWM,
+DEFINE
+TRADE PLAN
+OPTIONS / EQUITY
+Ticker DATE
+ENTRY
+ENTRY PRICE
+DIRECTION
+TIMEFRAME
+SETUP TYPE
+LONG/ SHORT
+Swing /Intraday
+Breakout/Pullback
+Trigger / Confirmation
+STOP, TARGET AND RISK/REWARD
+STOP LOSS
+PRICE TARGET
+RISK / REWARD
+$
+6A
+:1
+Max loss per share
+T1 / T2 exit levels
+Min. acceptable 2:1
+POSITION SIZE
+ACCOUNT SIZE
+RISK %
+MAX RISK ($)
+SHARES / CONTRACTS
+$
+% per trade
+S
+units
+TRADE DETAILS
+EXPIRY
+STRIKE
+OPTION TYPE Call/ Put
+PREMIUM
+CATALYST Earnings / Technical/ News
+TRADE NOTES
+
+[47.96s frame 08-0047.96s.jpg]
+IWM,
+MANAGEMENT
+TRADE PLAN
+OPTIONS / EQUITY
+Ticker DATE
+ENTRY
+ENTRY PRICE
+DIRECTION
+TIMEFRAME
+SETUP TYPE
+LONG/SHORT
+Swing /Intraday
+Breakout/Pullback
+Trigger / Confirmation
+STOP, TARGET AND RISK/REWARD
+STOP LOSS
+PRICE TARGET
+RISK / REWARD
+$
+:1
+Max loss per share
+T1 / T2 exit levels
+Min. acceptable 2:1
+POSITION SIZE
+ACCOUNT SIZE
+RISK %
+MAX RISK ($)
+SHARES / CONTRACTS
+$
+% per trade
+units
+TRADE DETAILS
+EXPIRY
+STRIKE
+OPTION TYPE Call/ Put
+PREMIUM
+CATALYST Earnings / Technical / News
+TRADE NOTES
+
+[53.95s frame 09-0053.95s.jpg]
+TRADES
+IWM, 5

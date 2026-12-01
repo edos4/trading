@@ -1,0 +1,185 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T12:57:58.306034+00:00",
+  "language": "en",
+  "language_probability": 0.9997201561927795,
+  "duration": 74.8829375,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.56,
+      "text": "I want you to take every indicator off your charts, I'm going to show you the only ones",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 3.56,
+      "end": 5.76,
+      "text": "worth actually putting back on.",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 5.76,
+      "end": 9.04,
+      "text": "But first, you have to understand what these indicators actually do.",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 9.04,
+      "end": 13.7,
+      "text": "Now the RSI says the stock is oversold, so people think it's time to buy, then it keeps",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 13.7,
+      "end": 15.4,
+      "text": "on going lower.",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 15.4,
+      "end": 18.8,
+      "text": "The MACD crosses after the move already happened, so by the time it tells you to",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 18.8,
+      "end": 20.68,
+      "text": "buy, you're the one chasing.",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 20.68,
+      "end": 24.2,
+      "text": "Then Fibonacci and Bollinger Bands, which I don't use either, so those are",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 24.2,
+      "end": 25.2,
+      "text": "gone too.",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 25.2,
+      "end": 29.28,
+      "text": "20, 50, and 200 Simple Moving Average are great for bigger picture trends.",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 29.28,
+      "end": 31.8,
+      "text": "So I keep those on the daily chart.",
+      "avg_logprob": -0.162,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 31.8,
+      "end": 35.84,
+      "text": "Then down on the one minute, I only use two, and number one is VWAP, the magnet.",
+      "avg_logprob": -0.162,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 35.84,
+      "end": 37.0,
+      "text": "And it's pretty simple.",
+      "avg_logprob": -0.162,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 37.0,
+      "end": 39.64,
+      "text": "When price is above VWAP, buyers are in control.",
+      "avg_logprob": -0.162,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 39.64,
+      "end": 41.92,
+      "text": "When price is beneath, sellers are in control.",
+      "avg_logprob": -0.162,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 41.92,
+      "end": 45.76,
+      "text": "Then the further price stretches away from it, the harder it wants to snap back.",
+      "avg_logprob": -0.162,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 45.76,
+      "end": 48.52,
+      "text": "Number two is the 9 and 20 EMA.",
+      "avg_logprob": -0.162,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 48.52,
+      "end": 51.44,
+      "text": "When the 9 is above the 20 EMA, that's when it's in an uptrend.",
+      "avg_logprob": -0.162,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 51.44,
+      "end": 52.72,
+      "text": "I want to look for pullbacks.",
+      "avg_logprob": -0.162,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 52.72,
+      "end": 56.08,
+      "text": "When the 9 is below the 20, that's a downtrend, and I want to stay away.",
+      "avg_logprob": -0.162,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 56.08,
+      "end": 58.92,
+      "text": "Now these only work because almost everybody has them on their chart.",
+      "avg_logprob": -0.162,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 58.92,
+      "end": 63.64,
+      "text": "price reacts to what the majority sees. It's not magic. And what you'll notice is none of these",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 63.64,
+      "end": 67.96,
+      "text": "actually tell you when to buy. I still have to read price action and volume to know when to get in",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 67.96,
+      "end": 72.12,
+      "text": "and when to get out. The less you have on your charts, the better off you are. So clean up",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 72.12,
+      "end": 74.68,
+      "text": "your charts, save this video, and get ready for tomorrow morning.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.029
+    }
+  ]
+}

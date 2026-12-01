@@ -1,0 +1,281 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Explained in Less Than 30 Seconds",
+          "confidence": 0.9648
+        },
+        {
+          "text": "?",
+          "confidence": 0.6788
+        },
+        {
+          "text": "d",
+          "confidence": 0.7062
+        },
+        {
+          "text": "is also",
+          "confidence": 0.9596
+        },
+        {
+          "text": "|",
+          "confidence": 0.7962
+        },
+        {
+          "text": "tt \"Wii",
+          "confidence": 0.7425
+        },
+        {
+          "text": "iit",
+          "confidence": 0.5625
+        }
+      ]
+    },
+    {
+      "seconds": 3.3,
+      "frame": "01-0003.30s.jpg",
+      "lines": [
+        {
+          "text": "Explained in Less Than 30 Seconds",
+          "confidence": 0.9656
+        },
+        {
+          "text": "7",
+          "confidence": 0.5685
+        },
+        {
+          "text": "ount of",
+          "confidence": 0.9397
+        },
+        {
+          "text": "i",
+          "confidence": 0.6334
+        },
+        {
+          "text": "hi",
+          "confidence": 0.5919
+        },
+        {
+          "text": "it",
+          "confidence": 0.696
+        }
+      ]
+    },
+    {
+      "seconds": 6.6,
+      "frame": "02-0006.60s.jpg",
+      "lines": [
+        {
+          "text": "Explained in Less Than 30 Seconds",
+          "confidence": 0.964
+        },
+        {
+          "text": "&",
+          "confidence": 0.5986
+        },
+        {
+          "text": "|",
+          "confidence": 0.7917
+        },
+        {
+          "text": "there are",
+          "confidence": 0.9632
+        },
+        {
+          "text": "|",
+          "confidence": 0.8404
+        },
+        {
+          "text": "I",
+          "confidence": 0.6116
+        },
+        {
+          "text": "| i!",
+          "confidence": 0.7966
+        },
+        {
+          "text": "\\",
+          "confidence": 0.928
+        }
+      ]
+    },
+    {
+      "seconds": 9.89,
+      "frame": "03-0009.89s.jpg",
+      "lines": [
+        {
+          "text": "Explained in Less Than 30 Seconds",
+          "confidence": 0.9643
+        },
+        {
+          "text": "\\",
+          "confidence": 0.9237
+        },
+        {
+          "text": "this area",
+          "confidence": 0.9627
+        },
+        {
+          "text": "I",
+          "confidence": 0.5722
+        },
+        {
+          "text": "|",
+          "confidence": 0.7626
+        },
+        {
+          "text": "i",
+          "confidence": 0.7087
+        },
+        {
+          "text": "hh",
+          "confidence": 0.5844
+        },
+        {
+          "text": "i",
+          "confidence": 0.6157
+        },
+        {
+          "text": "| wl",
+          "confidence": 0.8259
+        }
+      ]
+    },
+    {
+      "seconds": 13.19,
+      "frame": "04-0013.19s.jpg",
+      "lines": [
+        {
+          "text": "Explained in Less Than 30 Seconds",
+          "confidence": 0.9656
+        },
+        {
+          "text": "\\",
+          "confidence": 0.903
+        },
+        {
+          "text": "t gered yet",
+          "confidence": 0.8773
+        },
+        {
+          "text": "—",
+          "confidence": 0.7159
+        },
+        {
+          "text": "—",
+          "confidence": 0.6862
+        },
+        {
+          "text": "‘|",
+          "confidence": 0.7934
+        },
+        {
+          "text": "th",
+          "confidence": 0.688
+        },
+        {
+          "text": "| it",
+          "confidence": 0.7469
+        },
+        {
+          "text": "\\!",
+          "confidence": 0.5626
+        }
+      ]
+    },
+    {
+      "seconds": 16.49,
+      "frame": "05-0016.49s.jpg",
+      "lines": [
+        {
+          "text": "Explained in Less Than 30 Seconds",
+          "confidence": 0.965
+        },
+        {
+          "text": "remaining",
+          "confidence": 0.9398
+        },
+        {
+          "text": "|",
+          "confidence": 0.7759
+        },
+        {
+          "text": "Ny |",
+          "confidence": 0.7437
+        },
+        {
+          "text": "|",
+          "confidence": 0.8898
+        }
+      ]
+    },
+    {
+      "seconds": 19.79,
+      "frame": "06-0019.79s.jpg",
+      "lines": [
+        {
+          "text": "Explained in Less Than 30 Seconds",
+          "confidence": 0.9634
+        },
+        {
+          "text": "4",
+          "confidence": 0.8247
+        },
+        {
+          "text": "4.",
+          "confidence": 0.6696
+        },
+        {
+          "text": "th",
+          "confidence": 0.9657
+        },
+        {
+          "text": "price to actually",
+          "confidence": 0.9395
+        },
+        {
+          "text": "Nw, |",
+          "confidence": 0.6903
+        },
+        {
+          "text": "—",
+          "confidence": 0.6968
+        },
+        {
+          "text": "rl",
+          "confidence": 0.7376
+        },
+        {
+          "text": "i",
+          "confidence": 0.5718
+        },
+        {
+          "text": "| il",
+          "confidence": 0.8784
+        },
+        {
+          "text": "i",
+          "confidence": 0.7602
+        }
+      ]
+    },
+    {
+      "seconds": 23.08,
+      "frame": "07-0023.08s.jpg",
+      "lines": [
+        {
+          "text": "SEE HOW MARKETS REALLY MOVE:",
+          "confidence": 0.964
+        },
+        {
+          "text": "link in bio",
+          "confidence": 0.9634
+        }
+      ]
+    }
+  ]
+}

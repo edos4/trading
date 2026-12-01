@@ -1,0 +1,220 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:01:50.618461+00:00",
+  "language": "en",
+  "language_probability": 0.9992399215698242,
+  "duration": 58.7696875,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.28,
+      "text": "So if you're entering the moment that you see a setup,",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 2.28,
+      "end": 4.34,
+      "text": "you could be entering one candle too early.",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 4.34,
+      "end": 7.72,
+      "text": "This one confirmation is how I maintain an 80% win rate.",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 7.72,
+      "end": 10.0,
+      "text": "Most mean reversion traders look for three things.",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 10.0,
+      "end": 11.66,
+      "text": "Price accelerates away from the mean,",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 11.66,
+      "end": 12.72,
+      "text": "liquidity gets swept,",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 12.72,
+      "end": 14.76,
+      "text": "and an exhaustion candle starts to form.",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 14.76,
+      "end": 15.9,
+      "text": "But here's the problem.",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 15.9,
+      "end": 17.36,
+      "text": "Without more confirmation,",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 17.36,
+      "end": 19.92,
+      "text": "what makes this an entry as opposed to just a pullback",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 19.92,
+      "end": 22.04,
+      "text": "on a larger trend that could still go 50 points",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 22.04,
+      "end": 22.88,
+      "text": "against you?",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 22.88,
+      "end": 24.0,
+      "text": "Let's look at this example.",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 24.0,
+      "end": 26.2,
+      "text": "We have acceleration, the sweep,",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 26.2,
+      "end": 28.28,
+      "text": "and an exhaustion candle looking like it's forming.",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 28.28,
+      "end": 29.24,
+      "text": "Everything's there.",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 29.24,
+      "end": 31.04,
+      "text": "Looks like it could be a textbook long.",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.039
+    },
+    {
+      "start": 31.04,
+      "end": 33.0,
+      "text": "But the next candle never breaks the high.",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.039
+    },
+    {
+      "start": 33.0,
+      "end": 34.8,
+      "text": "Price just keeps going lower.",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.039
+    },
+    {
+      "start": 34.8,
+      "end": 37.52,
+      "text": "So anyone who jumped in early just got run over.",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.039
+    },
+    {
+      "start": 37.52,
+      "end": 39.64,
+      "text": "So here's specifically what I wait for.",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.039
+    },
+    {
+      "start": 39.64,
+      "end": 41.8,
+      "text": "A five minute candle to break the high",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.039
+    },
+    {
+      "start": 41.8,
+      "end": 43.24,
+      "text": "of the previous candle.",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.039
+    },
+    {
+      "start": 43.24,
+      "end": 45.24,
+      "text": "And ideally the exhaustion candle.",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.039
+    },
+    {
+      "start": 45.24,
+      "end": 47.68,
+      "text": "That break tells me that sellers have a good chance",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.039
+    },
+    {
+      "start": 47.68,
+      "end": 50.72,
+      "text": "of being done and has a high likelihood of success.",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.039
+    },
+    {
+      "start": 50.72,
+      "end": 52.12,
+      "text": "The setup tells you where to look,",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.039
+    },
+    {
+      "start": 52.12,
+      "end": 53.96,
+      "text": "but the trigger tells you where to enter.",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.039
+    },
+    {
+      "start": 53.96,
+      "end": 56.48,
+      "text": "I put every step of this into a free checklist.",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.039
+    },
+    {
+      "start": 56.48,
+      "end": 58.84,
+      "text": "So comment EMT and I'll DM it right to you.",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.039
+    }
+  ]
+}

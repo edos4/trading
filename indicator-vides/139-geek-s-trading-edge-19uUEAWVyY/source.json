@@ -1,0 +1,24 @@
+{
+  "index": 139,
+  "creator": "Geek's Trading Edge",
+  "url": "https://www.facebook.com/share/r/19uUEAWVyY/",
+  "group": "8:48 AM (13)",
+  "directory": "139-geek-s-trading-edge-19uUEAWVyY",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:09:28.151496+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 2556861,
+    "sha256": "bafaa84fef0cd0d1b63661c521c186e4edb82aa40527f066af8509e0a05a669b",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:12:47.988422+00:00"
+  },
+  "title": "4.5K views · 229 reactions | THE PROBLEM IS NOT YOUR STRATEGY BUT YOURSELF Learn More: Market Mechanics playlist in bio 📈 | Geek's Trading Edge",
+  "video_id": "1138094828719143",
+  "duration": 34.202,
+  "resolved_url": "https://m.facebook.com/watch/?v=1138094828719143&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.274091+00:00",
+  "review_method": "manual reading of the complete timestamped machine transcript and saved source material"
+}

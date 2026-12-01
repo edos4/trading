@@ -1,0 +1,409 @@
+{
+  "method": "RapidOCR; sampled frames; confidence >= 0.70",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "43224.99",
+          "confidence": 0.9567
+        },
+        {
+          "text": "K",
+          "confidence": 0.9999
+        },
+        {
+          "text": "6405",
+          "confidence": 1.0
+        },
+        {
+          "text": "the tr4ding apps I",
+          "confidence": 0.9512
+        },
+        {
+          "text": "Trigger Conditions",
+          "confidence": 0.9954
+        },
+        {
+          "text": "wouldn't let go of after",
+          "confidence": 0.9716
+        },
+        {
+          "text": "2026",
+          "confidence": 1.0
+        },
+        {
+          "text": "$",
+          "confidence": 0.9998
+        },
+        {
+          "text": "司",
+          "confidence": 0.7093
+        }
+      ]
+    },
+    {
+      "seconds": 2.55,
+      "frame": "01-0002.55s.jpg",
+      "lines": [
+        {
+          "text": "43224.99",
+          "confidence": 0.9915
+        },
+        {
+          "text": "K",
+          "confidence": 0.9998
+        },
+        {
+          "text": "6405",
+          "confidence": 1.0
+        },
+        {
+          "text": "the tr4ding apps I",
+          "confidence": 0.9441
+        },
+        {
+          "text": "Trigger Conditions",
+          "confidence": 0.9977
+        },
+        {
+          "text": "wouldn't let go of after",
+          "confidence": 0.9715
+        },
+        {
+          "text": "2026",
+          "confidence": 1.0
+        },
+        {
+          "text": "$",
+          "confidence": 0.9996
+        }
+      ]
+    },
+    {
+      "seconds": 5.1,
+      "frame": "02-0005.10s.jpg",
+      "lines": [
+        {
+          "text": "43224.99",
+          "confidence": 0.9999
+        },
+        {
+          "text": "1. TradingView",
+          "confidence": 0.9601
+        },
+        {
+          "text": "for charting, technical",
+          "confidence": 1.0
+        },
+        {
+          "text": "analysis, and following",
+          "confidence": 0.994
+        },
+        {
+          "text": "different markets",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Trigger Conditions",
+          "confidence": 0.9644
+        }
+      ]
+    },
+    {
+      "seconds": 7.65,
+      "frame": "03-0007.65s.jpg",
+      "lines": [
+        {
+          "text": "2. Liquid",
+          "confidence": 0.9978
+        },
+        {
+          "text": "(if you keep one app, let",
+          "confidence": 0.9667
+        },
+        {
+          "text": "it be this one) for",
+          "confidence": 0.9842
+        },
+        {
+          "text": "trading multiple markets,",
+          "confidence": 0.9963
+        },
+        {
+          "text": "checking top traders, and",
+          "confidence": 0.9937
+        },
+        {
+          "text": "exploring pre-IPO markets",
+          "confidence": 0.9952
+        },
+        {
+          "text": "like OpenAl and Anthropic",
+          "confidence": 0.9901
+        },
+        {
+          "text": "Watchlist",
+          "confidence": 1.0
+        },
+        {
+          "text": "●",
+          "confidence": 0.801
+        },
+        {
+          "text": "GOLD",
+          "confidence": 1.0
+        },
+        {
+          "text": "$4,142.35",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Gold",
+          "confidence": 0.9999
+        },
+        {
+          "text": "-0.56%",
+          "confidence": 0.9998
+        },
+        {
+          "text": "WTIOIL",
+          "confidence": 0.9997
+        },
+        {
+          "text": "$91.252",
+          "confidence": 0.9991
+        },
+        {
+          "text": "Crude Oil",
+          "confidence": 0.9929
+        },
+        {
+          "text": "-0.57%",
+          "confidence": 0.9996
+        },
+        {
+          "text": "100",
+          "confidence": 1.0
+        },
+        {
+          "text": "XYZ100",
+          "confidence": 0.9997
+        },
+        {
+          "text": "$30,841.50",
+          "confidence": 1.0
+        },
+        {
+          "text": "XYZ100",
+          "confidence": 0.9989
+        },
+        {
+          "text": "+1.51%",
+          "confidence": 0.9999
+        },
+        {
+          "text": "B",
+          "confidence": 0.9639
+        },
+        {
+          "text": "BTC",
+          "confidence": 0.9999
+        },
+        {
+          "text": "$85,110.00",
+          "confidence": 0.9837
+        },
+        {
+          "text": "Bitcoin",
+          "confidence": 0.9999
+        },
+        {
+          "text": "+0.96%",
+          "confidence": 0.9999
+        },
+        {
+          "text": "K",
+          "confidence": 0.9999
+        },
+        {
+          "text": "6405",
+          "confidence": 1.0
+        }
+      ]
+    },
+    {
+      "seconds": 10.2,
+      "frame": "04-0010.20s.jpg",
+      "lines": [
+        {
+          "text": "1m 3m 5m",
+          "confidence": 0.9508
+        },
+        {
+          "text": "2.939.03",
+          "confidence": 0.9828
+        },
+        {
+          "text": "Ethereum / U.S. Dollar·30-IC Markets",
+          "confidence": 0.9621
+        },
+        {
+          "text": "2,936.13",
+          "confidence": 0.9864
+        },
+        {
+          "text": "3. Forex Factory",
+          "confidence": 0.9675
+        },
+        {
+          "text": "for keeping up with",
+          "confidence": 0.9492
+        },
+        {
+          "text": "17 TradingV",
+          "confidence": 0.929
+        },
+        {
+          "text": "economic releases before",
+          "confidence": 0.9999
+        },
+        {
+          "text": "they catch me off guard",
+          "confidence": 1.0
+        }
+      ]
+    },
+    {
+      "seconds": 12.75,
+      "frame": "05-0012.75s.jpg",
+      "lines": [
+        {
+          "text": "4. Stocktwits",
+          "confidence": 0.9805
+        },
+        {
+          "text": "for seeing what other",
+          "confidence": 0.999
+        },
+        {
+          "text": "traders are talking about",
+          "confidence": 0.9849
+        },
+        {
+          "text": "and which tickers are",
+          "confidence": 0.9878
+        },
+        {
+          "text": "getting attention",
+          "confidence": 0.9957
+        }
+      ]
+    },
+    {
+      "seconds": 15.3,
+      "frame": "06-0015.30s.jpg",
+      "lines": [
+        {
+          "text": "Ferari",
+          "confidence": 0.7461
+        },
+        {
+          "text": "5. Yahoo Finance",
+          "confidence": 0.9967
+        },
+        {
+          "text": "for following earnings,",
+          "confidence": 0.9988
+        },
+        {
+          "text": "headlines; and daily",
+          "confidence": 0.9604
+        },
+        {
+          "text": "RACE",
+          "confidence": 0.9984
+        },
+        {
+          "text": "market news",
+          "confidence": 0.9921
+        },
+        {
+          "text": "HC",
+          "confidence": 0.7933
+        },
+        {
+          "text": "ENGINE",
+          "confidence": 0.9999
+        },
+        {
+          "text": "START",
+          "confidence": 0.9988
+        },
+        {
+          "text": "AUTO",
+          "confidence": 0.9964
+        },
+        {
+          "text": "STOP",
+          "confidence": 0.9995
+        },
+        {
+          "text": "yahoo!",
+          "confidence": 0.9997
+        }
+      ]
+    },
+    {
+      "seconds": 17.85,
+      "frame": "07-0017.85s.jpg",
+      "lines": [
+        {
+          "text": "Ferari",
+          "confidence": 0.7579
+        },
+        {
+          "text": "5. Yahoo Finance",
+          "confidence": 0.9967
+        },
+        {
+          "text": "for following earnings,",
+          "confidence": 0.9787
+        },
+        {
+          "text": "headlines; and daily",
+          "confidence": 0.9714
+        },
+        {
+          "text": "RACE",
+          "confidence": 0.9988
+        },
+        {
+          "text": "market news",
+          "confidence": 0.991
+        },
+        {
+          "text": "ENGINE",
+          "confidence": 0.9999
+        },
+        {
+          "text": "START",
+          "confidence": 0.995
+        },
+        {
+          "text": "AUTO",
+          "confidence": 0.9839
+        },
+        {
+          "text": "STOP",
+          "confidence": 0.9995
+        },
+        {
+          "text": "yahoo!",
+          "confidence": 0.9996
+        }
+      ]
+    }
+  ]
+}

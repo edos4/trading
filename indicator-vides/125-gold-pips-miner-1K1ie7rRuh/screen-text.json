@@ -1,0 +1,333 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "[",
+          "confidence": 0.5766
+        },
+        {
+          "text": "Vv",
+          "confidence": 0.6085
+        },
+        {
+          "text": "I |",
+          "confidence": 0.7511
+        },
+        {
+          "text": "|",
+          "confidence": 0.7519
+        },
+        {
+          "text": "tal",
+          "confidence": 0.5891
+        },
+        {
+          "text": "|",
+          "confidence": 0.9103
+        },
+        {
+          "text": "P01 ----",
+          "confidence": 0.6575
+        },
+        {
+          "text": "Mi",
+          "confidence": 0.6531
+        },
+        {
+          "text": "—",
+          "confidence": 0.7343
+        },
+        {
+          "text": "|",
+          "confidence": 0.8761
+        }
+      ]
+    },
+    {
+      "seconds": 0.7,
+      "frame": "01-0000.70s.jpg",
+      "lines": [
+        {
+          "text": "[",
+          "confidence": 0.5766
+        },
+        {
+          "text": "Vv",
+          "confidence": 0.6085
+        },
+        {
+          "text": "I |",
+          "confidence": 0.7511
+        },
+        {
+          "text": "|",
+          "confidence": 0.7519
+        },
+        {
+          "text": "tal",
+          "confidence": 0.5891
+        },
+        {
+          "text": "|",
+          "confidence": 0.9103
+        },
+        {
+          "text": "P01 ----",
+          "confidence": 0.6575
+        },
+        {
+          "text": "Mi",
+          "confidence": 0.6531
+        },
+        {
+          "text": "—",
+          "confidence": 0.7343
+        },
+        {
+          "text": "|",
+          "confidence": 0.8761
+        }
+      ]
+    },
+    {
+      "seconds": 1.4,
+      "frame": "02-0001.40s.jpg",
+      "lines": [
+        {
+          "text": "[",
+          "confidence": 0.5837
+        },
+        {
+          "text": "Vv",
+          "confidence": 0.6085
+        },
+        {
+          "text": "I |",
+          "confidence": 0.7243
+        },
+        {
+          "text": "|",
+          "confidence": 0.7519
+        },
+        {
+          "text": "tal",
+          "confidence": 0.5891
+        },
+        {
+          "text": "|",
+          "confidence": 0.9307
+        },
+        {
+          "text": "P01 ----",
+          "confidence": 0.6132
+        },
+        {
+          "text": "Mi",
+          "confidence": 0.6231
+        },
+        {
+          "text": "—",
+          "confidence": 0.6481
+        },
+        {
+          "text": "|",
+          "confidence": 0.8704
+        }
+      ]
+    },
+    {
+      "seconds": 2.09,
+      "frame": "03-0002.09s.jpg",
+      "lines": [
+        {
+          "text": "[",
+          "confidence": 0.5837
+        },
+        {
+          "text": "Vv",
+          "confidence": 0.6085
+        },
+        {
+          "text": "I |",
+          "confidence": 0.7357
+        },
+        {
+          "text": "|",
+          "confidence": 0.7519
+        },
+        {
+          "text": "tal",
+          "confidence": 0.5891
+        },
+        {
+          "text": "|",
+          "confidence": 0.9307
+        },
+        {
+          "text": "P01 ----",
+          "confidence": 0.6132
+        },
+        {
+          "text": "Mi",
+          "confidence": 0.6231
+        },
+        {
+          "text": "—",
+          "confidence": 0.6481
+        },
+        {
+          "text": "|",
+          "confidence": 0.8704
+        }
+      ]
+    },
+    {
+      "seconds": 2.79,
+      "frame": "04-0002.79s.jpg",
+      "lines": [
+        {
+          "text": "Vv",
+          "confidence": 0.6085
+        },
+        {
+          "text": "I |",
+          "confidence": 0.77
+        },
+        {
+          "text": "|",
+          "confidence": 0.7519
+        },
+        {
+          "text": "tal",
+          "confidence": 0.5891
+        },
+        {
+          "text": "|",
+          "confidence": 0.9307
+        },
+        {
+          "text": "P01 ----",
+          "confidence": 0.6132
+        },
+        {
+          "text": "Mi",
+          "confidence": 0.6231
+        },
+        {
+          "text": "—",
+          "confidence": 0.6481
+        },
+        {
+          "text": "|",
+          "confidence": 0.8704
+        }
+      ]
+    },
+    {
+      "seconds": 3.49,
+      "frame": "05-0003.49s.jpg",
+      "lines": [
+        {
+          "text": "I |",
+          "confidence": 0.7589
+        },
+        {
+          "text": "|",
+          "confidence": 0.7519
+        },
+        {
+          "text": "tal",
+          "confidence": 0.5891
+        },
+        {
+          "text": "|",
+          "confidence": 0.915
+        },
+        {
+          "text": "P01 ----",
+          "confidence": 0.6324
+        },
+        {
+          "text": "My",
+          "confidence": 0.5901
+        },
+        {
+          "text": "—",
+          "confidence": 0.6593
+        },
+        {
+          "text": "|",
+          "confidence": 0.894
+        }
+      ]
+    },
+    {
+      "seconds": 4.19,
+      "frame": "06-0004.19s.jpg",
+      "lines": [
+        {
+          "text": "I |",
+          "confidence": 0.732
+        },
+        {
+          "text": "|",
+          "confidence": 0.7253
+        },
+        {
+          "text": "til",
+          "confidence": 0.569
+        },
+        {
+          "text": "|",
+          "confidence": 0.9309
+        },
+        {
+          "text": "Mt",
+          "confidence": 0.7238
+        },
+        {
+          "text": "POI - - - - -",
+          "confidence": 0.7462
+        }
+      ]
+    },
+    {
+      "seconds": 4.88,
+      "frame": "07-0004.88s.jpg",
+      "lines": [
+        {
+          "text": "Ol--------",
+          "confidence": 0.5754
+        },
+        {
+          "text": "I |",
+          "confidence": 0.732
+        },
+        {
+          "text": "|",
+          "confidence": 0.7253
+        },
+        {
+          "text": "til",
+          "confidence": 0.569
+        },
+        {
+          "text": "|",
+          "confidence": 0.9309
+        },
+        {
+          "text": "Mt",
+          "confidence": 0.6928
+        },
+        {
+          "text": "POI - - - - -",
+          "confidence": 0.7462
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "& ChartFanatics",
+          "confidence": 0.7644
+        },
+        {
+          "text": "ChatGPT Turned Nvidia Into a",
+          "confidence": 0.9476
+        },
+        {
+          "text": "Money-Printing Machine",
+          "confidence": 0.9439
+        },
+        {
+          "text": "/OA- NVDA",
+          "confidence": 0.7355
+        },
+        {
+          "text": "tf",
+          "confidence": 0.7296
+        },
+        {
+          "text": "pt.",
+          "confidence": 0.6422
+        },
+        {
+          "text": "LATE",
+          "confidence": 0.9699
+        }
+      ]
+    },
+    {
+      "seconds": 2.85,
+      "frame": "01-0002.85s.jpg",
+      "lines": [
+        {
+          "text": "ChartFanatics",
+          "confidence": 0.9155
+        },
+        {
+          "text": "ChatGPT Turned Nvidia Into a",
+          "confidence": 0.9477
+        },
+        {
+          "text": "ow",
+          "confidence": 0.5832
+        },
+        {
+          "text": "AND",
+          "confidence": 0.8487
+        },
+        {
+          "text": "4]",
+          "confidence": 0.5758
+        }
+      ]
+    },
+    {
+      "seconds": 5.69,
+      "frame": "02-0005.69s.jpg",
+      "lines": [
+        {
+          "text": "& ChartFanatics",
+          "confidence": 0.7466
+        },
+        {
+          "text": "ChatGPT Turned Nvidia Into a",
+          "confidence": 0.942
+        },
+        {
+          "text": "Money-Printing, Machine",
+          "confidence": 0.9087
+        },
+        {
+          "text": "|",
+          "confidence": 0.8434
+        },
+        {
+          "text": "G",
+          "confidence": 0.9218
+        },
+        {
+          "text": "ROK",
+          "confidence": 0.9666
+        },
+        {
+          "text": "a’",
+          "confidence": 0.6808
+        },
+        {
+          "text": "we",
+          "confidence": 0.7136
+        },
+        {
+          "text": "—_",
+          "confidence": 0.6104
+        }
+      ]
+    },
+    {
+      "seconds": 8.54,
+      "frame": "03-0008.54s.jpg",
+      "lines": [
+        {
+          "text": "ChartFanatics",
+          "confidence": 0.9156
+        },
+        {
+          "text": "ChatGPT Turned Nvidia Into a",
+          "confidence": 0.9469
+        },
+        {
+          "text": "Money-Printing, Machine",
+          "confidence": 0.9385
+        },
+        {
+          "text": "pe",
+          "confidence": 0.5811
+        },
+        {
+          "text": "V",
+          "confidence": 0.7189
+        },
+        {
+          "text": "|",
+          "confidence": 0.8362
+        }
+      ]
+    },
+    {
+      "seconds": 11.38,
+      "frame": "04-0011.38s.jpg",
+      "lines": [
+        {
+          "text": "ChartFanatics",
+          "confidence": 0.9164
+        },
+        {
+          "text": "ChatGPT Turned Into a",
+          "confidence": 0.8843
+        },
+        {
+          "text": "IN",
+          "confidence": 0.9475
+        },
+        {
+          "text": ",",
+          "confidence": 0.5779
+        }
+      ]
+    },
+    {
+      "seconds": 14.23,
+      "frame": "05-0014.23s.jpg",
+      "lines": [
+        {
+          "text": "ChartFanatics",
+          "confidence": 0.9096
+        },
+        {
+          "text": "ChatGPT Turned Nvidia Into a",
+          "confidence": 0.9476
+        },
+        {
+          "text": "(a",
+          "confidence": 0.594
+        },
+        {
+          "text": "_— ,",
+          "confidence": 0.7002
+        }
+      ]
+    },
+    {
+      "seconds": 17.07,
+      "frame": "06-0017.07s.jpg",
+      "lines": [
+        {
+          "text": "ChartFanatics",
+          "confidence": 0.9179
+        },
+        {
+          "text": "ChatGPT Turned Nvidia Into a",
+          "confidence": 0.9452
+        },
+        {
+          "text": "eS",
+          "confidence": 0.5631
+        },
+        {
+          "text": "—",
+          "confidence": 0.5822
+        }
+      ]
+    },
+    {
+      "seconds": 19.92,
+      "frame": "07-0019.92s.jpg",
+      "lines": [
+        {
+          "text": "ChartFanatics",
+          "confidence": 0.9067
+        },
+        {
+          "text": "ChatGPT Turned Nvidia Into a",
+          "confidence": 0.9457
+        },
+        {
+          "text": "Money-Printing Machine",
+          "confidence": 0.9413
+        },
+        {
+          "text": "/OA-",
+          "confidence": 0.664
+        },
+        {
+          "text": "|",
+          "confidence": 0.8248
+        },
+        {
+          "text": "ij i\"",
+          "confidence": 0.6447
+        },
+        {
+          "text": "gs",
+          "confidence": 0.5911
+        },
+        {
+          "text": "SO FAR.",
+          "confidence": 0.9589
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "POV: The best indicator..",
+          "confidence": 0.9425
+        },
+        {
+          "text": "|",
+          "confidence": 0.6213
+        }
+      ]
+    },
+    {
+      "seconds": 1.5,
+      "frame": "01-0001.50s.jpg",
+      "lines": [
+        {
+          "text": "POV: The best indicator..",
+          "confidence": 0.9382
+        }
+      ]
+    },
+    {
+      "seconds": 3.0,
+      "frame": "02-0003.00s.jpg",
+      "lines": [
+        {
+          "text": "POV: The best indicator..",
+          "confidence": 0.9448
+        },
+        {
+          "text": "a",
+          "confidence": 0.6193
+        },
+        {
+          "text": "—",
+          "confidence": 0.7734
+        },
+        {
+          "text": "NasDAQ 100 E-mini",
+          "confidence": 0.818
+        },
+        {
+          "text": "ProScalper @ {}",
+          "confidence": 0.7894
+        },
+        {
+          "text": "30s - CME D",
+          "confidence": 0.8754
+        }
+      ]
+    },
+    {
+      "seconds": 4.51,
+      "frame": "03-0004.51s.jpg",
+      "lines": [
+        {
+          "text": "POV: The best indicator..",
+          "confidence": 0.9381
+        },
+        {
+          "text": "© |",
+          "confidence": 0.8746
+        },
+        {
+          "text": "NASDAQ 100 E-mini Futures",
+          "confidence": 0.9644
+        }
+      ]
+    },
+    {
+      "seconds": 6.01,
+      "frame": "04-0006.01s.jpg",
+      "lines": [
+        {
+          "text": "I",
+          "confidence": 0.7595
+        }
+      ]
+    },
+    {
+      "seconds": 7.51,
+      "frame": "05-0007.51s.jpg",
+      "lines": [
+        {
+          "text": "J",
+          "confidence": 0.6428
+        }
+      ]
+    },
+    {
+      "seconds": 9.01,
+      "frame": "06-0009.01s.jpg",
+      "lines": [
+        {
+          "text": "j",
+          "confidence": 0.8509
+        },
+        {
+          "text": "VA,",
+          "confidence": 0.6341
+        },
+        {
+          "text": "|",
+          "confidence": 0.8716
+        }
+      ]
+    },
+    {
+      "seconds": 10.52,
+      "frame": "07-0010.52s.jpg",
+      "lines": [
+        {
+          "text": "i]",
+          "confidence": 0.6615
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "index": 458,
+  "creator": "Profit Pro",
+  "url": "https://www.facebook.com/share/r/1PxF7GaQoc/",
+  "group": "9:20 AM (13)",
+  "directory": "458-profit-pro-1PxF7GaQoc",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:21:29.984332+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 4209262,
+    "sha256": "670318c71cedf17583c41e16e3cac609dc5377959661895cac477643ccb78d88",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:21:36.626621+00:00"
+  },
+  "title": "7.8K views · 5.9K reactions | Utilize these tools together! #tradingview #trading #trade | Profit Pro",
+  "video_id": "1026346089849732",
+  "duration": 23.483,
+  "resolved_url": "https://m.facebook.com/watch/?v=1026346089849732&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.359398+00:00",
+  "review_method": "manual reading of the complete saved caption and machine transcript, with direct inspection of original sampled frames; visually legible settings take precedence over ASR/OCR"
+}

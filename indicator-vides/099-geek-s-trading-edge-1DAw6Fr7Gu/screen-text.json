@@ -1,0 +1,253 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Order Flow & Directional Bias",
+          "confidence": 0.9512
+        },
+        {
+          "text": "Explained in 30 Seconds",
+          "confidence": 0.963
+        },
+        {
+          "text": "ut",
+          "confidence": 0.6169
+        },
+        {
+          "text": "i",
+          "confidence": 0.5669
+        },
+        {
+          "text": "|",
+          "confidence": 0.8172
+        },
+        {
+          "text": "|",
+          "confidence": 0.8972
+        },
+        {
+          "text": "tht",
+          "confidence": 0.553
+        },
+        {
+          "text": "i!",
+          "confidence": 0.7523
+        }
+      ]
+    },
+    {
+      "seconds": 4.43,
+      "frame": "01-0004.43s.jpg",
+      "lines": [
+        {
+          "text": "Order Flow & Directional Bias",
+          "confidence": 0.9496
+        },
+        {
+          "text": "Explained in 30 Seconds",
+          "confidence": 0.9643
+        },
+        {
+          "text": "ae",
+          "confidence": 0.6142
+        },
+        {
+          "text": "%",
+          "confidence": 0.6637
+        },
+        {
+          "text": "I bias",
+          "confidence": 0.7663
+        },
+        {
+          "text": "|",
+          "confidence": 0.8896
+        },
+        {
+          "text": "|",
+          "confidence": 0.862
+        }
+      ]
+    },
+    {
+      "seconds": 8.85,
+      "frame": "02-0008.85s.jpg",
+      "lines": [
+        {
+          "text": "Order Flow & Directional Bias",
+          "confidence": 0.9523
+        },
+        {
+          "text": "Explained in 30 Seconds",
+          "confidence": 0.9651
+        },
+        {
+          "text": "SS",
+          "confidence": 0.752
+        },
+        {
+          "text": "¥,",
+          "confidence": 0.5527
+        },
+        {
+          "text": "ul",
+          "confidence": 0.7562
+        },
+        {
+          "text": "|",
+          "confidence": 0.8741
+        },
+        {
+          "text": "I",
+          "confidence": 0.6565
+        },
+        {
+          "text": "it",
+          "confidence": 0.6356
+        }
+      ]
+    },
+    {
+      "seconds": 13.28,
+      "frame": "03-0013.28s.jpg",
+      "lines": [
+        {
+          "text": "Order Flow & Directional Bias",
+          "confidence": 0.9498
+        },
+        {
+          "text": "Explained in 30 Seconds",
+          "confidence": 0.9656
+        },
+        {
+          "text": "7",
+          "confidence": 0.5934
+        },
+        {
+          "text": "&-",
+          "confidence": 0.7531
+        },
+        {
+          "text": "are in col",
+          "confidence": 0.8821
+        },
+        {
+          "text": "|",
+          "confidence": 0.6249
+        },
+        {
+          "text": "| |",
+          "confidence": 0.6937
+        },
+        {
+          "text": "|",
+          "confidence": 0.7574
+        },
+        {
+          "text": "| |",
+          "confidence": 0.8575
+        },
+        {
+          "text": "it",
+          "confidence": 0.5707
+        }
+      ]
+    },
+    {
+      "seconds": 17.7,
+      "frame": "04-0017.70s.jpg",
+      "lines": [
+        {
+          "text": "Order Flow & Directional Bias",
+          "confidence": 0.9504
+        },
+        {
+          "text": "Explained in 30 Seconds",
+          "confidence": 0.9629
+        },
+        {
+          "text": "ul",
+          "confidence": 0.7153
+        },
+        {
+          "text": "\"",
+          "confidence": 0.6853
+        },
+        {
+          "text": "|",
+          "confidence": 0.9289
+        },
+        {
+          "text": "1",
+          "confidence": 0.618
+        },
+        {
+          "text": "i",
+          "confidence": 0.5894
+        },
+        {
+          "text": "i\"",
+          "confidence": 0.702
+        }
+      ]
+    },
+    {
+      "seconds": 22.13,
+      "frame": "05-0022.13s.jpg",
+      "lines": [
+        {
+          "text": "Order Flow & Directional Bias",
+          "confidence": 0.9504
+        },
+        {
+          "text": "Explained in 30 Seconds",
+          "confidence": 0.9609
+        },
+        {
+          "text": "if",
+          "confidence": 0.664
+        },
+        {
+          "text": "| Pa",
+          "confidence": 0.6277
+        }
+      ]
+    },
+    {
+      "seconds": 26.56,
+      "frame": "06-0026.56s.jpg",
+      "lines": [
+        {
+          "text": "Order Flow & Directional Bias",
+          "confidence": 0.9504
+        },
+        {
+          "text": "Explained in 30 Seconds",
+          "confidence": 0.9633
+        },
+        {
+          "text": "to trade",
+          "confidence": 0.8943
+        }
+      ]
+    },
+    {
+      "seconds": 30.98,
+      "frame": "07-0030.98s.jpg",
+      "lines": [
+        {
+          "text": "MARKET MECHANICS PLAYLIST:",
+          "confidence": 0.9575
+        },
+        {
+          "text": "link in bio",
+          "confidence": 0.9653
+        }
+      ]
+    }
+  ]
+}

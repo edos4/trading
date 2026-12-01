@@ -1,0 +1,90 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+— =
+
+[3.17s frame 01-0003.17s.jpg]
+500
+TRATEG
+|
+
+[6.35s frame 02-0006.35s.jpg]
+TRADING
+. Strategies
+ker
+COMMUNITY
+W Optimized Trend T
+Optimized Trend Tracker Bands
+Optimized Trend Tracker Oscillator OTTO
+¥
+Optimized Trend Tracker STRATEGY & SCRE...
+Optimized Trend Tracker - Strategy Version
+Twin Optimized Trend Tracker Strategy TOTT
+Stochastic Optimized Trend Tracker *Strate...
+4
+HIGH and LOW Optimized Trend Tracker HOTT L...
+Heikin Ashi and Optimized Trend Tracker and PV...
+Heikin Ashi TSI and OTT [Erebor]
+Heikin Ashi RSI + OTT [Erebor]
+
+[9.52s frame 03-0009.52s.jpg]
+Inputs
+Style
+Visibility
+TRADING
+Source
+close
+Vv
+OTT Period
+OTT Percent
+1.4
+Show Support Line?
+Show Support Line Crossing Signals?
+Show Price/OTT Crossing Signals?
+(_) Show OTT Color Changes?
+Show OTT Color Change Signals?
+Highlighter On/Off ?
+VAR
+Vv
+Moving Average Type
+Defaults CHANGE: |
+|
+
+[12.70s frame 04-0012.70s.jpg]
+Inputs
+Style
+Visibility
+TRADING
+Source
+close
+Vv
+OTT Period
+OTT Percent
+1.4
+Show Support Line?
+Show Support Line Crossing Signals?
+Show Price/OTT Crossing Signals?
+Show OTT Color Changes?
+Show OTT Color Change Sic
+Highlighter On/Off ?
+Moving Average Type
+x
+SMA
+WMA
+TMA
+
+[15.87s frame 05-0015.87s.jpg]
+TRADING
+me
+THE
+
+[19.04s frame 06-0019.04s.jpg]
+TRADING
+ee
+ENTER
+
+[22.22s frame 07-0022.22s.jpg]
+—
+.
+|
+SHORTING |

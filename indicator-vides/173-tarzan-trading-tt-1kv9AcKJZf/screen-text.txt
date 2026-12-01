@@ -1,0 +1,284 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+WHICH ZONE IS VALID?
+DEMAND ZONE
+VALID ZONE
+|
+AK,
+=
+
+[18.15s frame 01-0018.15s.jpg]
+=
+TARZAN
+-
+Nx
+-
+
+[36.30s frame 02-0036.30s.jpg]
+TRADER
+IN
+Is
+vie
+ee
+BIGGEST
+NE|MI
+MISTAKES)
+
+[54.45s frame 03-0054.45s.jpg]
+TRADER
+
+[72.60s frame 04-0072.60s.jpg]
+TARZAN
+TRADER
+@ @ @
+
+[90.75s frame 05-0090.75s.jpg]
+TARZAN
+TRADER
+ae
+oa
+aa
+
+[108.90s frame 06-0108.90s.jpg]
+ZAN
+|
+|
+| il
+"
+"
+
+[127.05s frame 07-0127.05s.jpg]
+E
+G
+N
+E
+R
+E
+EVERY CANDLE AS 4
+|
+2. TRADING A ZONE WITHOUT CONFIRMATION |
+—
+——
+
+[145.20s frame 08-0145.20s.jpg]
+TRADER
+G
+G
+N
+E
+R
+=)
+||
+4. MARKIN EVERY CANDLE AS
+2: TRADING A ZONE WITHOUT
+—
+—
+|
+|_|
+| |
+||
+
+[163.35s frame 09-0163.35s.jpg]
+QUESTION
+>
+>H
+W TO MARK @ ZONE PERFECTLY
+> WHEN IS THE
+
+[181.50s frame 10-0181.50s.jpg]
+i " AN
+/
+O
+
+[199.65s frame 11-0199.65s.jpg]
+TRADER
+
+[217.80s frame 12-0217.80s.jpg]
+TARZAN
+TRADER
+
+[235.95s frame 13-0235.95s.jpg]
+TARZAN
+TRADER
+\
+,
+
+[254.10s frame 14-0254.10s.jpg]
+TARZAN
+TRADER
+4
+BOS
+it
+
+[272.25s frame 15-0272.25s.jpg]
+ARZAN
+TRADER
+i
+SUPPLY ZONE
+DID THE OROP BREAK A STRUCTURE
+Yes
+f
+__
+
+[290.40s frame 16-0290.40s.jpg]
+TARZAN
+TRADER
+i
+tlc lm
+
+[308.55s frame 17-0308.55s.jpg]
+TARZAN
+TRADER
+|
+INVALID
+f
+
+[326.70s frame 18-0326.70s.jpg]
+TARZAN
+TRADER
+VALID VS INVALID SUPP
+70)
+J
+)
+_,
+_f
+
+[344.85s frame 19-0344.85s.jpg]
+OSS
+Sa
+TARZAN
+TRADER
+AN
+INVALID SUPPLY ZONE
+ae
+ae
+a
+0
+
+[363.00s frame 20-0363.00s.jpg]
+TRADER
+OR THE NEW ONE ? |
+‘
+i f ‘hy (i
+|
+|
+|
+
+[381.15s frame 21-0381.15s.jpg]
+TRADER
+ZAN
+I
+af
+Vy
+i
+|
+
+[399.30s frame 22-0399.30s.jpg]
+TRADER
+i
+i
+¥
+/ i |
+|
+I"
+|
+|
+
+[417.45s frame 23-0417.45s.jpg]
+TRADER
+STOPLOSS
+SUPPLY ZONE
+h , i! i
+| i
+\ ) ng
+
+[435.60s frame 24-0435.60s.jpg]
+TRADER
+}
+| dal ial
+S
+a
+
+[453.75s frame 25-0453.75s.jpg]
+TARZAN
+TRADER
+ALID VS INVA
+LID DEMAND
+AGGRESSIVE BULLISH CANDLE
+all
+STRONG ZONE
+
+[471.90s frame 26-0471.90s.jpg]
+TARZAN
+TRADER
+BON
+tH
+7
+=.
+DEMAND ZONE
+ae
+
+[490.05s frame 27-0490.05s.jpg]
+TARZAN
+TRADER
+Mi
+DEMA
+ZONE
+el
+
+[508.20s frame 28-0508.20s.jpg]
+TRADER
+pale
+
+[526.35s frame 29-0526.35s.jpg]
+TARZAN
+TRADER
+TARG ET
+i
+\
+STOPLOSS
+i
+
+[544.50s frame 30-0544.50s.jpg]
+TARZAN
+TRADER
+if
+|
+°
+
+[562.65s frame 31-0562.65s.jpg]
+ARZAN
+TRADER
+}
+}
+\y
+}
+|
+"|
+i
+
+[580.80s frame 32-0580.80s.jpg]
+TARZAN
+TRADER
+Fair Value Gap
+(Hidden Gap)
+]
+ll
+t
+
+[598.95s frame 33-0598.95s.jpg]
+ARZAN
+TRADER
+r
+—
+<= i
+
+[617.10s frame 34-0617.10s.jpg]
+TRADER
++
+
+[635.25s frame 35-0635.25s.jpg]
+Se
+TRADER
+TTERN

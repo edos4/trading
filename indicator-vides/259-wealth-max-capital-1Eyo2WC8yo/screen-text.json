@@ -1,0 +1,150 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.6459
+        }
+      ]
+    },
+    {
+      "seconds": 2.87,
+      "frame": "01-0002.87s.jpg",
+      "lines": [
+        {
+          "text": "ite Strategies",
+          "confidence": 0.6958
+        },
+        {
+          "text": "Signals & Forecas",
+          "confidence": 0.7273
+        },
+        {
+          "text": "FAVORITES",
+          "confidence": 0.9595
+        },
+        {
+          "text": "* Regression Trend Reversal Sic",
+          "confidence": 0.8791
+        },
+        {
+          "text": "AMUN",
+          "confidence": 0.9563
+        },
+        {
+          "text": "SI¢",
+          "confidence": 0.7132
+        },
+        {
+          "text": "Reg!",
+          "confidence": 0.5654
+        },
+        {
+          "text": "ession Trend Re",
+          "confidence": 0.953
+        }
+      ]
+    },
+    {
+      "seconds": 5.74,
+      "frame": "02-0005.74s.jpg",
+      "lines": [
+        {
+          "text": "at",
+          "confidence": 0.6116
+        },
+        {
+          "text": "TR",
+          "confidence": 0.9493
+        },
+        {
+          "text": "ND F",
+          "confidence": 0.8994
+        },
+        {
+          "text": "SI NAL",
+          "confidence": 0.8486
+        }
+      ]
+    },
+    {
+      "seconds": 8.61,
+      "frame": "03-0008.61s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 11.48,
+      "frame": "04-0011.48s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 14.35,
+      "frame": "05-0014.35s.jpg",
+      "lines": [
+        {
+          "text": "IGNAL",
+          "confidence": 0.9111
+        }
+      ]
+    },
+    {
+      "seconds": 17.21,
+      "frame": "06-0017.21s.jpg",
+      "lines": [
+        {
+          "text": "AlgoAlpha - Regression Trend Reversal <",
+          "confidence": 0.8795
+        },
+        {
+          "text": "Inputs Style Visibility",
+          "confidence": 0.836
+        },
+        {
+          "text": "KALMAN FILTER",
+          "confidence": 0.968
+        },
+        {
+          "text": "Process Noise",
+          "confidence": 0.9663
+        },
+        {
+          "text": "©",
+          "confidence": 0.5601
+        },
+        {
+          "text": "Measurement Noise",
+          "confidence": 0.9656
+        },
+        {
+          "text": "FORECAST",
+          "confidence": 0.9615
+        },
+        {
+          "text": "Show Forecast @",
+          "confidence": 0.9161
+        },
+        {
+          "text": "Forecast Bars",
+          "confidence": 0.9656
+        },
+        {
+          "text": "Style",
+          "confidence": 0.9669
+        },
+        {
+          "text": "Width",
+          "confidence": 0.9642
+        }
+      ]
+    },
+    {
+      "seconds": 20.08,
+      "frame": "07-0020.08s.jpg",
+      "lines": []
+    }
+  ]
+}

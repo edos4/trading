@@ -1,0 +1,347 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "\\",
+          "confidence": 0.7445
+        }
+      ]
+    },
+    {
+      "seconds": 5.38,
+      "frame": "01-0005.38s.jpg",
+      "lines": [
+        {
+          "text": "4 hour",
+          "confidence": 0.9629
+        },
+        {
+          "text": "15 min",
+          "confidence": 0.9581
+        },
+        {
+          "text": "a",
+          "confidence": 0.621
+        }
+      ]
+    },
+    {
+      "seconds": 10.76,
+      "frame": "02-0010.76s.jpg",
+      "lines": [
+        {
+          "text": "WELCOME TO",
+          "confidence": 0.9512
+        },
+        {
+          "text": "DAY 101",
+          "confidence": 0.9528
+        }
+      ]
+    },
+    {
+      "seconds": 16.15,
+      "frame": "03-0016.15s.jpg",
+      "lines": [
+        {
+          "text": "WELCOME TO",
+          "confidence": 0.9585
+        },
+        {
+          "text": "Ol",
+          "confidence": 0.5907
+        }
+      ]
+    },
+    {
+      "seconds": 21.53,
+      "frame": "04-0021.53s.jpg",
+      "lines": [
+        {
+          "text": "in Trading",
+          "confidence": 0.9464
+        }
+      ]
+    },
+    {
+      "seconds": 26.91,
+      "frame": "05-0026.91s.jpg",
+      "lines": [
+        {
+          "text": "HTF",
+          "confidence": 0.8914
+        }
+      ]
+    },
+    {
+      "seconds": 32.29,
+      "frame": "06-0032.29s.jpg",
+      "lines": [
+        {
+          "text": "HTF",
+          "confidence": 0.8858
+        },
+        {
+          "text": "LTF",
+          "confidence": 0.9224
+        },
+        {
+          "text": "Ce)",
+          "confidence": 0.5764
+        },
+        {
+          "text": "(AT) (M5",
+          "confidence": 0.6726
+        }
+      ]
+    },
+    {
+      "seconds": 37.67,
+      "frame": "07-0037.67s.jpg",
+      "lines": [
+        {
+          "text": "HTF",
+          "confidence": 0.8941
+        },
+        {
+          "text": "LTF",
+          "confidence": 0.9214
+        },
+        {
+          "text": "(M5 |",
+          "confidence": 0.7551
+        }
+      ]
+    },
+    {
+      "seconds": 43.05,
+      "frame": "08-0043.05s.jpg",
+      "lines": [
+        {
+          "text": "HTF",
+          "confidence": 0.8876
+        },
+        {
+          "text": "LTF",
+          "confidence": 0.9204
+        },
+        {
+          "text": "(M15 )",
+          "confidence": 0.78
+        },
+        {
+          "text": "=!",
+          "confidence": 0.6197
+        }
+      ]
+    },
+    {
+      "seconds": 48.44,
+      "frame": "09-0048.44s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 53.82,
+      "frame": "10-0053.82s.jpg",
+      "lines": [
+        {
+          "text": "1H",
+          "confidence": 0.9629
+        }
+      ]
+    },
+    {
+      "seconds": 59.2,
+      "frame": "11-0059.20s.jpg",
+      "lines": [
+        {
+          "text": "1H",
+          "confidence": 0.9605
+        }
+      ]
+    },
+    {
+      "seconds": 64.58,
+      "frame": "12-0064.58s.jpg",
+      "lines": [
+        {
+          "text": "5M",
+          "confidence": 0.7996
+        }
+      ]
+    },
+    {
+      "seconds": 69.96,
+      "frame": "13-0069.96s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 75.34,
+      "frame": "14-0075.34s.jpg",
+      "lines": [
+        {
+          "text": "5M",
+          "confidence": 0.7686
+        }
+      ]
+    },
+    {
+      "seconds": 80.73,
+      "frame": "15-0080.73s.jpg",
+      "lines": [
+        {
+          "text": "5M",
+          "confidence": 0.7831
+        },
+        {
+          "text": "|",
+          "confidence": 0.6608
+        }
+      ]
+    },
+    {
+      "seconds": 86.11,
+      "frame": "16-0086.11s.jpg",
+      "lines": [
+        {
+          "text": "5M",
+          "confidence": 0.9028
+        },
+        {
+          "text": "|",
+          "confidence": 0.5787
+        }
+      ]
+    },
+    {
+      "seconds": 91.49,
+      "frame": "17-0091.49s.jpg",
+      "lines": [
+        {
+          "text": "5M",
+          "confidence": 0.8891
+        },
+        {
+          "text": "|",
+          "confidence": 0.6036
+        }
+      ]
+    },
+    {
+      "seconds": 96.87,
+      "frame": "18-0096.87s.jpg",
+      "lines": [
+        {
+          "text": "5M",
+          "confidence": 0.9553
+        },
+        {
+          "text": "|",
+          "confidence": 0.6026
+        }
+      ]
+    },
+    {
+      "seconds": 102.25,
+      "frame": "19-0102.25s.jpg",
+      "lines": [
+        {
+          "text": "5M",
+          "confidence": 0.8944
+        },
+        {
+          "text": "|",
+          "confidence": 0.5801
+        }
+      ]
+    },
+    {
+      "seconds": 107.63,
+      "frame": "20-0107.63s.jpg",
+      "lines": [
+        {
+          "text": "5M",
+          "confidence": 0.9218
+        },
+        {
+          "text": "J",
+          "confidence": 0.8659
+        },
+        {
+          "text": "expertsbazaar",
+          "confidence": 0.9271
+        },
+        {
+          "text": "201",
+          "confidence": 0.9658
+        },
+        {
+          "text": "20K",
+          "confidence": 0.9672
+        },
+        {
+          "text": "2",
+          "confidence": 0.9695
+        },
+        {
+          "text": "Posts",
+          "confidence": 0.9612
+        },
+        {
+          "text": "Followers",
+          "confidence": 0.9669
+        },
+        {
+          "text": "Following",
+          "confidence": 0.9668
+        },
+        {
+          "text": "Expertsbazaar",
+          "confidence": 0.9258
+        },
+        {
+          "text": "Daily Live Market Webinar @ 9:30 AM",
+          "confidence": 0.9533
+        },
+        {
+          "text": "Helping retail traders be profitable",
+          "confidence": 0.9668
+        },
+        {
+          "text": "SEBI RA:",
+          "confidence": 0.9304
+        },
+        {
+          "text": "Register for the next live sessio",
+          "confidence": 0.9545
+        },
+        {
+          "text": "Message",
+          "confidence": 0.9636
+        },
+        {
+          "text": "4",
+          "confidence": 0.902
+        }
+      ]
+    },
+    {
+      "seconds": 113.02,
+      "frame": "21-0113.02s.jpg",
+      "lines": [
+        {
+          "text": "5M",
+          "confidence": 0.8884
+        },
+        {
+          "text": "|",
+          "confidence": 0.5997
+        }
+      ]
+    }
+  ]
+}

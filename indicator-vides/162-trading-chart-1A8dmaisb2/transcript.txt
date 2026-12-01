@@ -1,0 +1,21 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0004.00] Supercharge your analysis with these three free trading view indicators.
+[0004.00–0006.00] Here's how to set them up.
+[0006.00–0007.00] Step 1.
+[0007.00–0009.00] Search Fluid Trades SMC Lite.
+[0009.00–0010.00] Go to Settings.
+[0010.00–0014.00] Change supply demand box from 2.5 to 10.
+[0014.00–0015.00] Step 2.
+[0015.00–0017.00] Search for Range Filter Buy and Sell.
+[0017.00–0021.00] In Settings, set Range Multiplier to 2.5.
+[0021.00–0025.00] Then go to the Style tab and disable extra visuals.
+[0025.00–0026.00] Step 3.
+[0026.00–0029.00] Add WADA ATAR Explosion V2.
+[0029.00–0030.70] No changes needed.
+[0030.70–0032.30] Now the setup is ready.
+[0032.30–0035.60] Look for a bullish order block, demand zone.
+[0035.60–0037.60] Wait for price to tap into it.
+[0037.60–0042.80] Watch for a green bar closing above the white line on the Wata Atar Explosion V2.
+[0042.80–0044.60] Enter on the next candle.
+[0044.60–0047.60] Place, stop loss below swing low.
+[0047.60–0052.10] Target 1.2, risk to reward, or the next supply zone.

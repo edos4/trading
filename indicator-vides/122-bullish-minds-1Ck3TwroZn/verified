@@ -1,0 +1,16 @@
+{
+  "status": "verified",
+  "reviewed_at": "2026-11-16T09:43:08.103251+08:00",
+  "scope": "Writeup fidelity to the available local video evidence; not strategy validation or integration approval.",
+  "video_sha256": "c20fd09ec66094c877614e94538bc9bb49b3cf33fdacf57d8de11e28e85c6a89",
+  "writeup_sha256": "65009af06052c5d394118d1c56d6f0c008b2684a3997dc49c2a3e55c93bfbd75",
+  "evidence": [
+    "video.mp4",
+    "transcript.txt",
+    "frames/index.json",
+    "frames/contact-sheet.jpg",
+    "video.description"
+  ],
+  "method": "Compared the source-specific writeup with the complete saved speech transcript/caption and directly inspected timestamped video frames. Machine transcription uncertainty and missing strategy rules remain explicit.",
+  "review_notes": "Recovered the legible GBPUSD H4 Capital.com chart and H&L Ultimate study-list label; kept the exact rectangle-generating script/version unresolved."
+}

@@ -1,0 +1,185 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "BREAKDOWN",
+          "confidence": 0.9644
+        },
+        {
+          "text": "|",
+          "confidence": 0.9569
+        },
+        {
+          "text": "|",
+          "confidence": 0.8318
+        },
+        {
+          "text": "This",
+          "confidence": 0.967
+        }
+      ]
+    },
+    {
+      "seconds": 3.79,
+      "frame": "01-0003.79s.jpg",
+      "lines": [
+        {
+          "text": "BREAKDOWN",
+          "confidence": 0.9623
+        },
+        {
+          "text": "4,",
+          "confidence": 0.5593
+        },
+        {
+          "text": "|",
+          "confidence": 0.9545
+        },
+        {
+          "text": "|",
+          "confidence": 0.8539
+        },
+        {
+          "text": "strategy",
+          "confidence": 0.9653
+        }
+      ]
+    },
+    {
+      "seconds": 7.58,
+      "frame": "02-0007.58s.jpg",
+      "lines": [
+        {
+          "text": "BREAKDOWN",
+          "confidence": 0.9631
+        },
+        {
+          "text": "\\",
+          "confidence": 0.578
+        },
+        {
+          "text": "|",
+          "confidence": 0.9555
+        },
+        {
+          "text": "ik",
+          "confidence": 0.5809
+        },
+        {
+          "text": "| im",
+          "confidence": 0.7234
+        }
+      ]
+    },
+    {
+      "seconds": 11.36,
+      "frame": "03-0011.36s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.7109
+        }
+      ]
+    },
+    {
+      "seconds": 15.15,
+      "frame": "04-0015.15s.jpg",
+      "lines": [
+        {
+          "text": "BREAKDOWN",
+          "confidence": 0.9662
+        },
+        {
+          "text": "|",
+          "confidence": 0.6293
+        },
+        {
+          "text": "|",
+          "confidence": 0.734
+        },
+        {
+          "text": "=",
+          "confidence": 0.8234
+        },
+        {
+          "text": "|",
+          "confidence": 0.6388
+        },
+        {
+          "text": "i",
+          "confidence": 0.791
+        }
+      ]
+    },
+    {
+      "seconds": 18.94,
+      "frame": "05-0018.94s.jpg",
+      "lines": [
+        {
+          "text": "BREAKDOWN",
+          "confidence": 0.966
+        },
+        {
+          "text": "|",
+          "confidence": 0.6293
+        },
+        {
+          "text": "|",
+          "confidence": 0.8729
+        },
+        {
+          "text": "by",
+          "confidence": 0.5726
+        }
+      ]
+    },
+    {
+      "seconds": 22.73,
+      "frame": "06-0022.73s.jpg",
+      "lines": [
+        {
+          "text": "BREAKDOWN",
+          "confidence": 0.9655
+        },
+        {
+          "text": "|",
+          "confidence": 0.6722
+        },
+        {
+          "text": "\\",
+          "confidence": 0.8944
+        }
+      ]
+    },
+    {
+      "seconds": 26.52,
+      "frame": "07-0026.52s.jpg",
+      "lines": [
+        {
+          "text": "BREAKDOWN",
+          "confidence": 0.9647
+        },
+        {
+          "text": "=",
+          "confidence": 0.9078
+        },
+        {
+          "text": "|",
+          "confidence": 0.8588
+        },
+        {
+          "text": "\\",
+          "confidence": 0.5804
+        },
+        {
+          "text": "} i",
+          "confidence": 0.713
+        }
+      ]
+    }
+  ]
+}

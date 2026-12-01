@@ -1,0 +1,53 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+FLAG + FIB + LIQUIDITY
+ot
+
+[2.38s frame 01-0002.38s.jpg]
+FLAG + FIB + LIQUIDITY
+i"
+TradersNotes.ir
+
+[4.77s frame 02-0004.77s.jpg]
+FLAG + FIB + LIQUIDITY
+ii
+0.786
+0.618
+Os
+>
+radersNotes.ir
+
+[7.15s frame 03-0007.15s.jpg]
++ LIQUIDITY
++ FIB
+0.786
+Stop-Los
+0.61
+337
+|
+>
+
+[9.53s frame 04-0009.53s.jpg]
+FLAG + FIB + LIQUIDITY
+i
+0.786
+Stop-Loss
+F
+>
+
+[11.92s frame 05-0011.92s.jpg]
+FLAG + FIB + LIQUIDITY
+Stop-Los
+Target
+
+[14.30s frame 06-0014.30s.jpg]
+FLAG + FIB + LIQUIDITY
+1
+Stop
+Target
+
+[16.68s frame 07-0016.68s.jpg]
+FLAG + FIB + LIQUIDITY
+TradersNot
+Targ

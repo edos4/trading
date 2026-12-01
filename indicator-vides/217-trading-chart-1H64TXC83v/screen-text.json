@@ -1,0 +1,167 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Stop: 0.00085 (0.05%) 8.5, Amount: 750",
+          "confidence": 0.9641
+        },
+        {
+          "text": "es",
+          "confidence": 0.6124
+        },
+        {
+          "text": "i!",
+          "confidence": 0.85
+        },
+        {
+          "text": "Closed 0.00116",
+          "confidence": 0.9582
+        },
+        {
+          "text": "iD",
+          "confidence": 0.886
+        },
+        {
+          "text": "Qty: 294117",
+          "confidence": 0.9342
+        },
+        {
+          "text": "1341",
+          "confidence": 0.9688
+        },
+        {
+          "text": "Tar get",
+          "confidence": 0.9446
+        },
+        {
+          "text": "0.00116 (0.07%) 11.6, Amount",
+          "confidence": 0.9612
+        }
+      ]
+    },
+    {
+      "seconds": 3.26,
+      "frame": "01-0003.26s.jpg",
+      "lines": [
+        {
+          "text": "Stop: 0.00085 (0.05%) 8.5, Amount: 750",
+          "confidence": 0.964
+        },
+        {
+          "text": "lll!",
+          "confidence": 0.6394
+        },
+        {
+          "text": "TRADING",
+          "confidence": 0.958
+        },
+        {
+          "text": "-",
+          "confidence": 0.572
+        },
+        {
+          "text": "it",
+          "confidence": 0.6029
+        }
+      ]
+    },
+    {
+      "seconds": 6.53,
+      "frame": "02-0006.53s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 9.79,
+      "frame": "03-0009.79s.jpg",
+      "lines": [
+        {
+          "text": "TRADING",
+          "confidence": 0.9629
+        },
+        {
+          "text": "(>",
+          "confidence": 0.6763
+        }
+      ]
+    },
+    {
+      "seconds": 13.06,
+      "frame": "04-0013.06s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 16.32,
+      "frame": "05-0016.32s.jpg",
+      "lines": [
+        {
+          "text": "i",
+          "confidence": 0.7099
+        },
+        {
+          "text": "TRADING",
+          "confidence": 0.9618
+        },
+        {
+          "text": "(2",
+          "confidence": 0.6489
+        }
+      ]
+    },
+    {
+      "seconds": 19.59,
+      "frame": "06-0019.59s.jpg",
+      "lines": [
+        {
+          "text": "Stop: 0.00164 (0.11%) 16.4, Amo",
+          "confidence": 0.9623
+        },
+        {
+          "text": "Closed P&L: Qty: 1",
+          "confidence": 0.9555
+        },
+        {
+          "text": "Risk/ Reward Ratio: 6.71",
+          "confidence": 0.9105
+        },
+        {
+          "text": "As",
+          "confidence": 0.5823
+        },
+        {
+          "text": "+-",
+          "confidence": 0.828
+        },
+        {
+          "text": "71%) 110.1",
+          "confidence": 0.9218
+        },
+        {
+          "text": "Amou",
+          "confidence": 0.9208
+        },
+        {
+          "text": "larget 0.01101 (0",
+          "confidence": 0.9287
+        },
+        {
+          "text": "WHERE",
+          "confidence": 0.9565
+        }
+      ]
+    },
+    {
+      "seconds": 22.85,
+      "frame": "07-0022.85s.jpg",
+      "lines": [
+        {
+          "text": "TRADING",
+          "confidence": 0.9632
+        }
+      ]
+    }
+  ]
+}

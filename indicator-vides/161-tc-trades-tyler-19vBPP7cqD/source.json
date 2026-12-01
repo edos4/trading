@@ -1,0 +1,24 @@
+{
+  "index": 161,
+  "creator": "TC Trades Tyler",
+  "url": "https://www.facebook.com/share/r/19vBPP7cqD/",
+  "group": "8:49 AM (15)",
+  "directory": "161-tc-trades-tyler-19vBPP7cqD",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:10:14.275855+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 3764714,
+    "sha256": "267bbc36d96e02d4c26959dbc552eed6beeb5202c24f61c0028c01e16d5e11a8",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:10:18.171316+00:00"
+  },
+  "title": "84K views · 49K reactions | If you’re only looking at candles, there’s an entire side of futures trading you haven’t studied yet. These 3 resources go into order flow, footprint charts, liquidity, and absorption. This is where things start getting interesting. Save this and study them in order. #orderflow #daytrading #futurestrading #nqtrading #tradingeducation | TC Trades Tyler",
+  "video_id": "4441097282700833",
+  "duration": 24.75,
+  "resolved_url": "https://m.facebook.com/watch/?v=4441097282700833&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.280042+00:00",
+  "review_method": "manual synthesis of the complete machine transcript and saved source material"
+}

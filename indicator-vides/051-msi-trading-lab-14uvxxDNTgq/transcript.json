@@ -1,0 +1,59 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T12:59:56.952133+00:00",
+  "language": "en",
+  "language_probability": 0.9828650951385498,
+  "duration": 13.44575,
+  "segments": [
+    {
+      "start": 0.88,
+      "end": 2.88,
+      "text": "Market structure shift.",
+      "avg_logprob": -0.29,
+      "no_speech_prob": 0.145
+    },
+    {
+      "start": 3.88,
+      "end": 4.88,
+      "text": "Order block.",
+      "avg_logprob": -0.29,
+      "no_speech_prob": 0.145
+    },
+    {
+      "start": 4.88,
+      "end": 5.88,
+      "text": "Liquidity.",
+      "avg_logprob": -0.29,
+      "no_speech_prob": 0.145
+    },
+    {
+      "start": 5.88,
+      "end": 6.88,
+      "text": "Cell-side liquidity.",
+      "avg_logprob": -0.29,
+      "no_speech_prob": 0.145
+    },
+    {
+      "start": 6.88,
+      "end": 8.88,
+      "text": "We enter from the order block.",
+      "avg_logprob": -0.29,
+      "no_speech_prob": 0.145
+    },
+    {
+      "start": 8.88,
+      "end": 10.88,
+      "text": "Target is cell-side liquidity.",
+      "avg_logprob": -0.29,
+      "no_speech_prob": 0.145
+    },
+    {
+      "start": 10.88,
+      "end": 12.88,
+      "text": "Follow for more breakdown.",
+      "avg_logprob": -0.29,
+      "no_speech_prob": 0.145
+    }
+  ]
+}

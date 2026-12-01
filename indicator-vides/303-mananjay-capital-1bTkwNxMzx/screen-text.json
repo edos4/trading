@@ -1,0 +1,561 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "12 POWERFUL CHART PATTERNS",
+          "confidence": 0.9667
+        },
+        {
+          "text": "i",
+          "confidence": 0.6428
+        },
+        {
+          "text": "INV. HEAD & SHOULDER",
+          "confidence": 0.9494
+        },
+        {
+          "text": "BULLISH FLAG",
+          "confidence": 0.9647
+        },
+        {
+          "text": "ASCENDING TRIANGLE",
+          "confidence": 0.9676
+        },
+        {
+          "text": "i",
+          "confidence": 0.6412
+        },
+        {
+          "text": "}",
+          "confidence": 0.7922
+        },
+        {
+          "text": "HEAD & SHOULDER",
+          "confidence": 0.9435
+        },
+        {
+          "text": "BEARISH FLAG",
+          "confidence": 0.9681
+        },
+        {
+          "text": "DESCENDING TRIANGLE \\",
+          "confidence": 0.9365
+        },
+        {
+          "text": "|",
+          "confidence": 0.6315
+        },
+        {
+          "text": "RISING WEDGE",
+          "confidence": 0.9628
+        },
+        {
+          "text": "SYMMETRICAL TRIANGLE",
+          "confidence": 0.9644
+        },
+        {
+          "text": "DOUBLE TOP",
+          "confidence": 0.9635
+        }
+      ]
+    },
+    {
+      "seconds": 0.7,
+      "frame": "01-0000.70s.jpg",
+      "lines": [
+        {
+          "text": "12 POWERFUL CHART PATTERNS",
+          "confidence": 0.9667
+        },
+        {
+          "text": "i",
+          "confidence": 0.6428
+        },
+        {
+          "text": "INV. HEAD & SHOULDER",
+          "confidence": 0.9494
+        },
+        {
+          "text": "BULLISH FLAG",
+          "confidence": 0.9647
+        },
+        {
+          "text": "ASCENDING TRIANGLE",
+          "confidence": 0.9676
+        },
+        {
+          "text": "i",
+          "confidence": 0.6412
+        },
+        {
+          "text": "}",
+          "confidence": 0.7922
+        },
+        {
+          "text": "HEAD & SHOULDER",
+          "confidence": 0.9435
+        },
+        {
+          "text": "BEARISH FLAG",
+          "confidence": 0.9681
+        },
+        {
+          "text": "DESCENDING TRIANGLE \\",
+          "confidence": 0.9365
+        },
+        {
+          "text": "|",
+          "confidence": 0.6315
+        },
+        {
+          "text": "RISING WEDGE",
+          "confidence": 0.9628
+        },
+        {
+          "text": "SYMMETRICAL TRIANGLE",
+          "confidence": 0.9644
+        },
+        {
+          "text": "DOUBLE TOP",
+          "confidence": 0.9635
+        }
+      ]
+    },
+    {
+      "seconds": 1.4,
+      "frame": "02-0001.40s.jpg",
+      "lines": [
+        {
+          "text": "12 POWERFUL CHART PATTERNS",
+          "confidence": 0.9658
+        },
+        {
+          "text": "|",
+          "confidence": 0.9394
+        },
+        {
+          "text": "er",
+          "confidence": 0.5642
+        },
+        {
+          "text": "INV. HEAD & SHOULDER",
+          "confidence": 0.9493
+        },
+        {
+          "text": "BULLISH FLAG",
+          "confidence": 0.9613
+        },
+        {
+          "text": "ASCENDING TRIANGLE",
+          "confidence": 0.9668
+        },
+        {
+          "text": "i",
+          "confidence": 0.5979
+        },
+        {
+          "text": "i",
+          "confidence": 0.5632
+        },
+        {
+          "text": "}",
+          "confidence": 0.8047
+        },
+        {
+          "text": "HEAD & SHOULDER",
+          "confidence": 0.9433
+        },
+        {
+          "text": "BEARISH FLAG",
+          "confidence": 0.9683
+        },
+        {
+          "text": "DESCENDING TRIANGLE \\",
+          "confidence": 0.9275
+        },
+        {
+          "text": "FALLING WEDGE",
+          "confidence": 0.9645
+        },
+        {
+          "text": "SYMMETRICAL TRIANGLE",
+          "confidence": 0.9651
+        },
+        {
+          "text": "DOUBLE BOTTOM",
+          "confidence": 0.9645
+        },
+        {
+          "text": "RISING WEDGE",
+          "confidence": 0.964
+        },
+        {
+          "text": "SYMMETRICAL TRIANGLE",
+          "confidence": 0.9598
+        },
+        {
+          "text": "DOUBLE TOP",
+          "confidence": 0.9644
+        }
+      ]
+    },
+    {
+      "seconds": 2.09,
+      "frame": "03-0002.09s.jpg",
+      "lines": [
+        {
+          "text": "12 POWERFUL CHART PATTERNS",
+          "confidence": 0.9656
+        },
+        {
+          "text": "|",
+          "confidence": 0.9408
+        },
+        {
+          "text": "INV. HEAD & SHOULDER",
+          "confidence": 0.9491
+        },
+        {
+          "text": "BULLISH FLAG",
+          "confidence": 0.9633
+        },
+        {
+          "text": "ASCENDING TRIANGLE",
+          "confidence": 0.9669
+        },
+        {
+          "text": "i",
+          "confidence": 0.6683
+        },
+        {
+          "text": "i",
+          "confidence": 0.5688
+        },
+        {
+          "text": "}",
+          "confidence": 0.8177
+        },
+        {
+          "text": "HEAD & SHOULDER",
+          "confidence": 0.943
+        },
+        {
+          "text": "BEARISH FLAG",
+          "confidence": 0.9687
+        },
+        {
+          "text": "DESCENDING TRIANGLE \\",
+          "confidence": 0.9255
+        },
+        {
+          "text": "FALLING WEDGE",
+          "confidence": 0.9664
+        },
+        {
+          "text": "SYMMETRICAL TRIANGLE",
+          "confidence": 0.9648
+        },
+        {
+          "text": "DOUBLE BOTTOM",
+          "confidence": 0.9604
+        },
+        {
+          "text": "RISING WEDGE",
+          "confidence": 0.964
+        },
+        {
+          "text": "SYMMETRICAL TRIANGLE",
+          "confidence": 0.9584
+        },
+        {
+          "text": "DOUBLE TOP",
+          "confidence": 0.9623
+        }
+      ]
+    },
+    {
+      "seconds": 2.79,
+      "frame": "04-0002.79s.jpg",
+      "lines": [
+        {
+          "text": "12 POWERFUL CHART PATTERNS",
+          "confidence": 0.9656
+        },
+        {
+          "text": "|",
+          "confidence": 0.9408
+        },
+        {
+          "text": "INV. HEAD & SHOULDER",
+          "confidence": 0.9491
+        },
+        {
+          "text": "BULLISH FLAG",
+          "confidence": 0.9633
+        },
+        {
+          "text": "ASCENDING TRIANGLE",
+          "confidence": 0.9669
+        },
+        {
+          "text": "i",
+          "confidence": 0.6683
+        },
+        {
+          "text": "i",
+          "confidence": 0.5688
+        },
+        {
+          "text": "}",
+          "confidence": 0.8177
+        },
+        {
+          "text": "HEAD & SHOULDER",
+          "confidence": 0.943
+        },
+        {
+          "text": "BEARISH FLAG",
+          "confidence": 0.9687
+        },
+        {
+          "text": "DESCENDING TRIANGLE \\",
+          "confidence": 0.9255
+        },
+        {
+          "text": "FALLING WEDGE",
+          "confidence": 0.9664
+        },
+        {
+          "text": "SYMMETRICAL TRIANGLE",
+          "confidence": 0.9648
+        },
+        {
+          "text": "DOUBLE BOTTOM",
+          "confidence": 0.9604
+        },
+        {
+          "text": "RISING WEDGE",
+          "confidence": 0.964
+        },
+        {
+          "text": "SYMMETRICAL TRIANGLE",
+          "confidence": 0.9584
+        },
+        {
+          "text": "DOUBLE TOP",
+          "confidence": 0.9623
+        }
+      ]
+    },
+    {
+      "seconds": 3.49,
+      "frame": "05-0003.49s.jpg",
+      "lines": [
+        {
+          "text": "12 POWERFUL CHART PATTERNS",
+          "confidence": 0.9656
+        },
+        {
+          "text": "INV. HEAD & SHOULDER",
+          "confidence": 0.9497
+        },
+        {
+          "text": "BULLISH FLAG",
+          "confidence": 0.9656
+        },
+        {
+          "text": "ASCENDING TRIANGLE",
+          "confidence": 0.9671
+        },
+        {
+          "text": "I",
+          "confidence": 0.5698
+        },
+        {
+          "text": "HEAD & SHOULDER",
+          "confidence": 0.9427
+        },
+        {
+          "text": "BEARISH FLAG",
+          "confidence": 0.9594
+        },
+        {
+          "text": "DESCENDING TRIANGLE \\",
+          "confidence": 0.9342
+        },
+        {
+          "text": "f",
+          "confidence": 0.7598
+        },
+        {
+          "text": "|",
+          "confidence": 0.5603
+        },
+        {
+          "text": "FALLING WEDGE",
+          "confidence": 0.9661
+        },
+        {
+          "text": "SYMMETRICAL TRIANGLE",
+          "confidence": 0.9662
+        },
+        {
+          "text": "DOUBLE BOTTOM",
+          "confidence": 0.963
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6552
+        },
+        {
+          "text": "i",
+          "confidence": 0.8337
+        }
+      ]
+    },
+    {
+      "seconds": 4.19,
+      "frame": "06-0004.19s.jpg",
+      "lines": [
+        {
+          "text": "12 POWERFUL CHART PATTERNS",
+          "confidence": 0.9663
+        },
+        {
+          "text": "|",
+          "confidence": 0.9429
+        },
+        {
+          "text": "INV. HEAD & SHOULDER",
+          "confidence": 0.9498
+        },
+        {
+          "text": "BULLISH FLAG",
+          "confidence": 0.964
+        },
+        {
+          "text": "ASCENDING TRIANGLE",
+          "confidence": 0.9658
+        },
+        {
+          "text": "i",
+          "confidence": 0.6522
+        },
+        {
+          "text": "HEAD & SHOULDER",
+          "confidence": 0.9433
+        },
+        {
+          "text": "BEARISH FLAG",
+          "confidence": 0.9655
+        },
+        {
+          "text": "DESCENDING TRIANGLE \\",
+          "confidence": 0.9303
+        },
+        {
+          "text": "f",
+          "confidence": 0.6183
+        },
+        {
+          "text": "FALLING WEDGE",
+          "confidence": 0.9651
+        },
+        {
+          "text": "SYMMETRICAL TRIANGLE",
+          "confidence": 0.966
+        },
+        {
+          "text": "DOUBLE BOTTOM",
+          "confidence": 0.9623
+        },
+        {
+          "text": "RISING WEDGE",
+          "confidence": 0.9652
+        },
+        {
+          "text": "SYMMETRICAL TRIANGLE",
+          "confidence": 0.9607
+        },
+        {
+          "text": "DOUBLE TOP",
+          "confidence": 0.9614
+        }
+      ]
+    },
+    {
+      "seconds": 4.88,
+      "frame": "07-0004.88s.jpg",
+      "lines": [
+        {
+          "text": "12 POWERFUL CHART PATTERNS",
+          "confidence": 0.9672
+        },
+        {
+          "text": "|",
+          "confidence": 0.9429
+        },
+        {
+          "text": "INV. HEAD & SHOULDER",
+          "confidence": 0.9498
+        },
+        {
+          "text": "BULLISH FLAG",
+          "confidence": 0.964
+        },
+        {
+          "text": "ASCENDING TRIANGLE",
+          "confidence": 0.9658
+        },
+        {
+          "text": "i",
+          "confidence": 0.6522
+        },
+        {
+          "text": "HEAD & SHOULDER",
+          "confidence": 0.9433
+        },
+        {
+          "text": "BEARISH FLAG",
+          "confidence": 0.9655
+        },
+        {
+          "text": "DESCENDING TRIANGLE \\",
+          "confidence": 0.9303
+        },
+        {
+          "text": "f",
+          "confidence": 0.6183
+        },
+        {
+          "text": "FALLING WEDGE",
+          "confidence": 0.9651
+        },
+        {
+          "text": "SYMMETRICAL TRIANGLE",
+          "confidence": 0.966
+        },
+        {
+          "text": "DOUBLE BOTTOM",
+          "confidence": 0.9623
+        },
+        {
+          "text": "RISING WEDGE",
+          "confidence": 0.9652
+        },
+        {
+          "text": "SYMMETRICAL TRIANGLE",
+          "confidence": 0.9648
+        },
+        {
+          "text": "DOUBLE TOP",
+          "confidence": 0.9614
+        }
+      ]
+    }
+  ]
+}

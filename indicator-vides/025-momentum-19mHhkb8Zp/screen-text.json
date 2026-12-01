@@ -1,0 +1,447 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Chart Setup",
+          "confidence": 0.9616
+        },
+        {
+          "text": "Everything on.",
+          "confidence": 0.9647
+        },
+        {
+          "text": "RSI14",
+          "confidence": 0.7853
+        },
+        {
+          "text": "==",
+          "confidence": 0.5952
+        },
+        {
+          "text": "EXAMPLE CHART",
+          "confidence": 0.9668
+        },
+        {
+          "text": "hi ll il",
+          "confidence": 0.6134
+        },
+        {
+          "text": "INDICATORS ON",
+          "confidence": 0.9583
+        },
+        {
+          "text": "© RSI x",
+          "confidence": 0.7244
+        },
+        {
+          "text": "MACD = @ Bollinger =",
+          "confidence": 0.7786
+        },
+        {
+          "text": "EMA3",
+          "confidence": 0.8596
+        },
+        {
+          "text": "e EMAS «",
+          "confidence": 0.7045
+        },
+        {
+          "text": "e",
+          "confidence": 0.7534
+        },
+        {
+          "text": "e EMA 34",
+          "confidence": 0.7452
+        },
+        {
+          "text": "e EMA100",
+          "confidence": 0.8501
+        }
+      ]
+    },
+    {
+      "seconds": 6.23,
+      "frame": "01-0006.23s.jpg",
+      "lines": [
+        {
+          "text": "VWAP",
+          "confidence": 0.9235
+        },
+        {
+          "text": "SESSION OPEN",
+          "confidence": 0.9665
+        },
+        {
+          "text": "Volume-weighted average price",
+          "confidence": 0.9496
+        },
+        {
+          "text": "@ VWAP 10.19",
+          "confidence": 0.9225
+        },
+        {
+          "text": "EXAMPLE CHART",
+          "confidence": 0.9616
+        },
+        {
+          "text": "ll",
+          "confidence": 0.6707
+        },
+        {
+          "text": "VWAP",
+          "confidence": 0.9152
+        },
+        {
+          "text": "$10.19",
+          "confidence": 0.9462
+        },
+        {
+          "text": "LINE ONE:",
+          "confidence": 0.9623
+        }
+      ]
+    },
+    {
+      "seconds": 12.45,
+      "frame": "02-0012.45s.jpg",
+      "lines": [
+        {
+          "text": "VWAP",
+          "confidence": 0.9231
+        },
+        {
+          "text": "SESSION OPEN",
+          "confidence": 0.9652
+        },
+        {
+          "text": "Volume-weighted average price",
+          "confidence": 0.9515
+        },
+        {
+          "text": "@ VWAP 10.20",
+          "confidence": 0.926
+        },
+        {
+          "text": "EXAMPLE CHART",
+          "confidence": 0.9651
+        },
+        {
+          "text": "ll",
+          "confidence": 0.7574
+        },
+        {
+          "text": "VWAP = x volume) =",
+          "confidence": 0.9173
+        },
+        {
+          "text": "volume",
+          "confidence": 0.8596
+        },
+        {
+          "text": "VWAP",
+          "confidence": 0.8959
+        },
+        {
+          "text": "$10.20",
+          "confidence": 0.9512
+        },
+        {
+          "text": "PULL",
+          "confidence": 0.9578
+        },
+        {
+          "text": "8K vol",
+          "confidence": 0.8612
+        },
+        {
+          "text": "BUT ONLY",
+          "confidence": 0.963
+        }
+      ]
+    },
+    {
+      "seconds": 18.68,
+      "frame": "03-0018.68s.jpg",
+      "lines": [
+        {
+          "text": "VWAP",
+          "confidence": 0.926
+        },
+        {
+          "text": "Volume-weighted average price",
+          "confidence": 0.9521
+        },
+        {
+          "text": "@ VWAP 10.32",
+          "confidence": 0.9234
+        },
+        {
+          "text": "\"",
+          "confidence": 0.5718
+        },
+        {
+          "text": "EXAMPLE CHART",
+          "confidence": 0.9575
+        },
+        {
+          "text": "VWAP",
+          "confidence": 0.901
+        },
+        {
+          "text": "=",
+          "confidence": 0.9432
+        },
+        {
+          "text": "=",
+          "confidence": 0.959
+        },
+        {
+          "text": "x volume) = = volume",
+          "confidence": 0.8889
+        },
+        {
+          "text": "VWAP",
+          "confidence": 0.8955
+        },
+        {
+          "text": "LIGHT",
+          "confidence": 0.9646
+        },
+        {
+          "text": "$10.32",
+          "confidence": 0.9145
+        },
+        {
+          "text": "+$0.03",
+          "confidence": 0.9188
+        },
+        {
+          "text": "SAME CLIMB ON HEAVY",
+          "confidence": 0.9619
+        }
+      ]
+    },
+    {
+      "seconds": 24.91,
+      "frame": "04-0024.91s.jpg",
+      "lines": [
+        {
+          "text": "VWAP",
+          "confidence": 0.9226
+        },
+        {
+          "text": "Volume-weighted average price",
+          "confidence": 0.9506
+        },
+        {
+          "text": "@ VWAP 10.65",
+          "confidence": 0.9236
+        },
+        {
+          "text": "BUYERS",
+          "confidence": 0.963
+        },
+        {
+          "text": "LLER",
+          "confidence": 0.9196
+        },
+        {
+          "text": "EXAMPLE CHART",
+          "confidence": 0.9618
+        },
+        {
+          "text": "VWAP = =(price x volume) = volume",
+          "confidence": 0.8776
+        },
+        {
+          "text": "VWAP",
+          "confidence": 0.9063
+        },
+        {
+          "text": "LIGHT",
+          "confidence": 0.9625
+        },
+        {
+          "text": "$10.65",
+          "confidence": 0.9418
+        },
+        {
+          "text": "UNDER IT,",
+          "confidence": 0.8767
+        }
+      ]
+    },
+    {
+      "seconds": 31.14,
+      "frame": "05-0031.14s.jpg",
+      "lines": [
+        {
+          "text": "EMA",
+          "confidence": 0.959
+        },
+        {
+          "text": "Exponential moving average",
+          "confidence": 0.9649
+        },
+        {
+          "text": "@912.26",
+          "confidence": 0.7911
+        },
+        {
+          "text": "-+",
+          "confidence": 0.6033
+        },
+        {
+          "text": "EXAMPLE CHART",
+          "confidence": 0.9647
+        },
+        {
+          "text": "VOLUME",
+          "confidence": 0.9583
+        },
+        {
+          "text": "@ )",
+          "confidence": 0.8311
+        },
+        {
+          "text": "e 20EMA @ )",
+          "confidence": 0.7747
+        },
+        {
+          "text": "e 50EMA )",
+          "confidence": 0.7625
+        },
+        {
+          "text": "LOOKBACK",
+          "confidence": 0.9068
+        },
+        {
+          "text": "WEIGHT PER CANDLE",
+          "confidence": 0.9578
+        },
+        {
+          "text": "9 candles",
+          "confidence": 0.9627
+        },
+        {
+          "text": "OFF",
+          "confidence": 0.9587
+        }
+      ]
+    },
+    {
+      "seconds": 37.36,
+      "frame": "06-0037.36s.jpg",
+      "lines": [
+        {
+          "text": "EMA",
+          "confidence": 0.9634
+        },
+        {
+          "text": "Exponential moving average",
+          "confidence": 0.9642
+        },
+        {
+          "text": "@912.28 2012.37 12.92",
+          "confidence": 0.8108
+        },
+        {
+          "text": "a.",
+          "confidence": 0.7106
+        },
+        {
+          "text": "EXAMPLE CHART",
+          "confidence": 0.9629
+        },
+        {
+          "text": "EMA WEIGHT",
+          "confidence": 0.9649
+        },
+        {
+          "text": "@ )",
+          "confidence": 0.7982
+        },
+        {
+          "text": "e 20EMA )",
+          "confidence": 0.7998
+        },
+        {
+          "text": "e 50EMA @ )",
+          "confidence": 0.7826
+        },
+        {
+          "text": "LOOKBACK",
+          "confidence": 0.9112
+        },
+        {
+          "text": "WEIGHT PER CANDLE",
+          "confidence": 0.9533
+        },
+        {
+          "text": "50 candles",
+          "confidence": 0.9635
+        },
+        {
+          "text": "THE 50 LOOKS BACK",
+          "confidence": 0.9625
+        }
+      ]
+    },
+    {
+      "seconds": 43.59,
+      "frame": "07-0043.59s.jpg",
+      "lines": [
+        {
+          "text": "Chart Setup",
+          "confidence": 0.9637
+        },
+        {
+          "text": "Two lines.",
+          "confidence": 0.9574
+        },
+        {
+          "text": "@913.52 © VWAP 13.08",
+          "confidence": 0.7804
+        },
+        {
+          "text": "i",
+          "confidence": 0.5625
+        },
+        {
+          "text": "I,",
+          "confidence": 0.7766
+        },
+        {
+          "text": "I",
+          "confidence": 0.6446
+        },
+        {
+          "text": "EXAMPLE CHART",
+          "confidence": 0.9612
+        },
+        {
+          "text": "ll",
+          "confidence": 0.8947
+        },
+        {
+          "text": "THAT'S IT.",
+          "confidence": 0.5996
+        }
+      ]
+    },
+    {
+      "seconds": 49.82,
+      "frame": "08-0049.82s.jpg",
+      "lines": [
+        {
+          "text": "FOLLOW FOR MORE",
+          "confidence": 0.9628
+        }
+      ]
+    }
+  ]
+}

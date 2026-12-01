@@ -1,0 +1,787 @@
+{
+  "method": "RapidOCR; sampled frames; confidence >= 0.70",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "SKIP",
+          "confidence": 0.9998
+        },
+        {
+          "text": "USE",
+          "confidence": 0.9996
+        },
+        {
+          "text": "MOVING AVERAGÉS?",
+          "confidence": 0.9649
+        },
+        {
+          "text": "SPIROGRAPH",
+          "confidence": 0.9992
+        }
+      ]
+    },
+    {
+      "seconds": 5.58,
+      "frame": "01-0005.58s.jpg",
+      "lines": [
+        {
+          "text": "SKIP",
+          "confidence": 0.9998
+        },
+        {
+          "text": "USE",
+          "confidence": 0.9997
+        },
+        {
+          "text": "MY FAVORITES",
+          "confidence": 0.9589
+        },
+        {
+          "text": "FWM,",
+          "confidence": 0.8476
+        },
+        {
+          "text": "SPIROGRAPH",
+          "confidence": 0.9992
+        }
+      ]
+    },
+    {
+      "seconds": 11.16,
+      "frame": "02-0011.16s.jpg",
+      "lines": [
+        {
+          "text": "SKIP",
+          "confidence": 0.9998
+        },
+        {
+          "text": "USE",
+          "confidence": 0.9997
+        },
+        {
+          "text": "I WOULD SKIP",
+          "confidence": 0.9722
+        },
+        {
+          "text": "Crossovers",
+          "confidence": 1.0
+        },
+        {
+          "text": "False signals",
+          "confidence": 0.9998
+        },
+        {
+          "text": "Profitable",
+          "confidence": 0.9999
+        },
+        {
+          "text": "entry points",
+          "confidence": 0.9997
+        },
+        {
+          "text": "Histogram+",
+          "confidence": 0.9989
+        },
+        {
+          "text": "Histogram-",
+          "confidence": 0.9985
+        },
+        {
+          "text": "Signal line",
+          "confidence": 0.9896
+        },
+        {
+          "text": "MACD",
+          "confidence": 0.9999
+        }
+      ]
+    },
+    {
+      "seconds": 16.73,
+      "frame": "03-0016.73s.jpg",
+      "lines": [
+        {
+          "text": "SKIP",
+          "confidence": 0.9999
+        },
+        {
+          "text": "USE",
+          "confidence": 0.9997
+        },
+        {
+          "text": "EXHAUSTION",
+          "confidence": 0.9996
+        },
+        {
+          "text": "rWM",
+          "confidence": 0.7035
+        },
+        {
+          "text": "SPIROGRAPH",
+          "confidence": 0.9968
+        }
+      ]
+    },
+    {
+      "seconds": 22.31,
+      "frame": "04-0022.31s.jpg",
+      "lines": [
+        {
+          "text": "SKIP",
+          "confidence": 0.9998
+        },
+        {
+          "text": "USE",
+          "confidence": 0.9996
+        },
+        {
+          "text": "IG",
+          "confidence": 0.9991
+        },
+        {
+          "text": "PROFILES",
+          "confidence": 0.9994
+        },
+        {
+          "text": "SPIROGRAPH",
+          "confidence": 0.9998
+        }
+      ]
+    },
+    {
+      "seconds": 27.89,
+      "frame": "05-0027.89s.jpg",
+      "lines": [
+        {
+          "text": "SKIP",
+          "confidence": 0.9999
+        },
+        {
+          "text": "USE",
+          "confidence": 0.9998
+        },
+        {
+          "text": "VOLUME SPIKES?",
+          "confidence": 0.9751
+        },
+        {
+          "text": "SPIROGRAPH",
+          "confidence": 0.9968
+        },
+        {
+          "text": "www.incrediblecharts.com",
+          "confidence": 0.9805
+        },
+        {
+          "text": "50.00",
+          "confidence": 0.9019
+        },
+        {
+          "text": "48.00",
+          "confidence": 0.9999
+        },
+        {
+          "text": "46.00",
+          "confidence": 0.9895
+        },
+        {
+          "text": "44.00",
+          "confidence": 0.9983
+        },
+        {
+          "text": "42.00",
+          "confidence": 0.9998
+        },
+        {
+          "text": "40.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "38.00",
+          "confidence": 0.9982
+        },
+        {
+          "text": "36.00",
+          "confidence": 0.9974
+        },
+        {
+          "text": "84.00",
+          "confidence": 0.9135
+        },
+        {
+          "text": "32.00",
+          "confidence": 0.9782
+        },
+        {
+          "text": "30.00",
+          "confidence": 0.9997
+        },
+        {
+          "text": "20.00",
+          "confidence": 0.9778
+        },
+        {
+          "text": "12Mar99",
+          "confidence": 0.998
+        },
+        {
+          "text": "13Har39",
+          "confidence": 0.8675
+        },
+        {
+          "text": "26Mar39",
+          "confidence": 0.9566
+        },
+        {
+          "text": "05/pr39",
+          "confidence": 0.8907
+        },
+        {
+          "text": "12Apr99",
+          "confidence": 0.8798
+        },
+        {
+          "text": "198pr33",
+          "confidence": 0.9281
+        },
+        {
+          "text": "26Apr99",
+          "confidence": 0.8504
+        },
+        {
+          "text": "03May99",
+          "confidence": 0.9624
+        },
+        {
+          "text": "VOLUME DAILY",
+          "confidence": 0.975
+        }
+      ]
+    },
+    {
+      "seconds": 33.47,
+      "frame": "06-0033.47s.jpg",
+      "lines": [
+        {
+          "text": "SKIP",
+          "confidence": 0.9999
+        },
+        {
+          "text": "USE",
+          "confidence": 0.9997
+        },
+        {
+          "text": "JUST ATTENTION",
+          "confidence": 0.9866
+        },
+        {
+          "text": "SPIROGRAPH",
+          "confidence": 0.9987
+        }
+      ]
+    },
+    {
+      "seconds": 39.05,
+      "frame": "07-0039.05s.jpg",
+      "lines": [
+        {
+          "text": "SKIP",
+          "confidence": 0.9999
+        },
+        {
+          "text": "USE",
+          "confidence": 0.9997
+        },
+        {
+          "text": "TO GIVE YOU",
+          "confidence": 0.9712
+        },
+        {
+          "text": "SPIROGRAPH",
+          "confidence": 0.9993
+        }
+      ]
+    },
+    {
+      "seconds": 44.62,
+      "frame": "08-0044.62s.jpg",
+      "lines": [
+        {
+          "text": "SKIP",
+          "confidence": 0.9999
+        },
+        {
+          "text": "USE",
+          "confidence": 0.9998
+        },
+        {
+          "text": "IG",
+          "confidence": 0.9995
+        },
+        {
+          "text": "OFAHERETIC",
+          "confidence": 0.9593
+        },
+        {
+          "text": "SPIROGRAPH",
+          "confidence": 0.9993
+        },
+        {
+          "text": "0.85",
+          "confidence": 0.9986
+        },
+        {
+          "text": "0.80",
+          "confidence": 1.0
+        },
+        {
+          "text": "0.75",
+          "confidence": 1.0
+        },
+        {
+          "text": "0.70",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Total Put/Call Ratio 4 Week Exponential Moving Average",
+          "confidence": 0.9966
+        },
+        {
+          "text": "bottom",
+          "confidence": 0.9996
+        },
+        {
+          "text": "bottom",
+          "confidence": 0.9991
+        },
+        {
+          "text": "Oct. 1998",
+          "confidence": 0.9444
+        },
+        {
+          "text": "(Bullish)",
+          "confidence": 0.9992
+        },
+        {
+          "text": "bottom",
+          "confidence": 0.9941
+        },
+        {
+          "text": "Sept 2001",
+          "confidence": 0.9974
+        },
+        {
+          "text": "0.65",
+          "confidence": 1.0
+        },
+        {
+          "text": "0.60",
+          "confidence": 0.9999
+        },
+        {
+          "text": "0.55",
+          "confidence": 0.9994
+        },
+        {
+          "text": "0.50",
+          "confidence": 0.9999
+        },
+        {
+          "text": "0.45",
+          "confidence": 1.0
+        },
+        {
+          "text": "(Bearish)",
+          "confidence": 0.9999
+        },
+        {
+          "text": "0.40",
+          "confidence": 0.9998
+        },
+        {
+          "text": "0.35",
+          "confidence": 1.0
+        },
+        {
+          "text": "←Historic March 2000 top",
+          "confidence": 0.9579
+        },
+        {
+          "text": "1.05",
+          "confidence": 1.0
+        },
+        {
+          "text": "1.00",
+          "confidence": 0.9998
+        },
+        {
+          "text": "Total Put/Call Ratio (Weekly)",
+          "confidence": 0.9853
+        },
+        {
+          "text": "0.85",
+          "confidence": 0.9999
+        },
+        {
+          "text": "0.80",
+          "confidence": 1.0
+        },
+        {
+          "text": "0.75",
+          "confidence": 0.9999
+        },
+        {
+          "text": "0.70",
+          "confidence": 0.9998
+        },
+        {
+          "text": "0.65",
+          "confidence": 1.0
+        },
+        {
+          "text": "0.60",
+          "confidence": 0.9999
+        },
+        {
+          "text": "0.50",
+          "confidence": 0.9993
+        },
+        {
+          "text": "0.55",
+          "confidence": 1.0
+        },
+        {
+          "text": "0.45",
+          "confidence": 0.9996
+        },
+        {
+          "text": "0.40",
+          "confidence": 0.9985
+        },
+        {
+          "text": "0.35",
+          "confidence": 0.9995
+        },
+        {
+          "text": "0.30",
+          "confidence": 0.7584
+        },
+        {
+          "text": "1998",
+          "confidence": 1.0
+        },
+        {
+          "text": "1999",
+          "confidence": 1.0
+        },
+        {
+          "text": "2000",
+          "confidence": 1.0
+        },
+        {
+          "text": "2001",
+          "confidence": 1.0
+        },
+        {
+          "text": "2002",
+          "confidence": 1.0
+        }
+      ]
+    },
+    {
+      "seconds": 50.2,
+      "frame": "09-0050.20s.jpg",
+      "lines": [
+        {
+          "text": "SKIP",
+          "confidence": 0.9998
+        },
+        {
+          "text": "USE",
+          "confidence": 0.9997
+        },
+        {
+          "text": "500 STOCKS",
+          "confidence": 0.9551
+        },
+        {
+          "text": "SPIROGRAPH",
+          "confidence": 0.9989
+        }
+      ]
+    },
+    {
+      "seconds": 55.78,
+      "frame": "10-0055.78s.jpg",
+      "lines": [
+        {
+          "text": "SKIP",
+          "confidence": 0.9999
+        },
+        {
+          "text": "ESE",
+          "confidence": 0.7342
+        },
+        {
+          "text": "GREATEST AMOUNT",
+          "confidence": 0.9899
+        },
+        {
+          "text": "SPIROGRAPH",
+          "confidence": 0.9997
+        }
+      ]
+    },
+    {
+      "seconds": 61.36,
+      "frame": "11-0061.36s.jpg",
+      "lines": [
+        {
+          "text": "SKIP",
+          "confidence": 0.9998
+        },
+        {
+          "text": "USE",
+          "confidence": 0.9997
+        },
+        {
+          "text": "LIKE A PUT/CALL",
+          "confidence": 0.9884
+        },
+        {
+          "text": "SPIROGRAPH",
+          "confidence": 0.9985
+        }
+      ]
+    },
+    {
+      "seconds": 66.94,
+      "frame": "12-0066.94s.jpg",
+      "lines": [
+        {
+          "text": "SKIP",
+          "confidence": 0.9999
+        },
+        {
+          "text": "USE",
+          "confidence": 0.9997
+        },
+        {
+          "text": "INSIDE THE S&P",
+          "confidence": 0.9793
+        },
+        {
+          "text": "SPIROGRAPH",
+          "confidence": 0.9996
+        }
+      ]
+    },
+    {
+      "seconds": 72.52,
+      "frame": "13-0072.52s.jpg",
+      "lines": [
+        {
+          "text": "SKIP",
+          "confidence": 0.9999
+        },
+        {
+          "text": "USE",
+          "confidence": 0.9998
+        },
+        {
+          "text": "ANALYSISIS 100%",
+          "confidence": 0.9687
+        },
+        {
+          "text": "SPIROGRAPH",
+          "confidence": 0.9997
+        },
+        {
+          "text": "Technology",
+          "confidence": 1.0
+        },
+        {
+          "text": "Staples",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Finance",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Finance",
+          "confidence": 0.9996
+        },
+        {
+          "text": "Industrials",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Energy",
+          "confidence": 1.0
+        },
+        {
+          "text": "Utilities",
+          "confidence": 0.9996
+        },
+        {
+          "text": "Cyclicals",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Basic Materials",
+          "confidence": 0.9751
+        },
+        {
+          "text": "Healthcare",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Successful",
+          "confidence": 1.0
+        },
+        {
+          "text": "Market Top",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Full Recovery",
+          "confidence": 0.9886
+        },
+        {
+          "text": "Sectors",
+          "confidence": 1.0
+        },
+        {
+          "text": "Market",
+          "confidence": 1.0
+        },
+        {
+          "text": "Economy",
+          "confidence": 1.0
+        },
+        {
+          "text": "Market",
+          "confidence": 1.0
+        },
+        {
+          "text": "Bull",
+          "confidence": 0.9998
+        },
+        {
+          "text": "Market",
+          "confidence": 1.0
+        },
+        {
+          "text": "Bear",
+          "confidence": 1.0
+        },
+        {
+          "text": "Recession",
+          "confidence": 1.0
+        },
+        {
+          "text": "Early",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Early Recovery",
+          "confidence": 0.9723
+        },
+        {
+          "text": "Late",
+          "confidence": 1.0
+        },
+        {
+          "text": "Bear",
+          "confidence": 1.0
+        },
+        {
+          "text": "Market",
+          "confidence": 1.0
+        },
+        {
+          "text": "Market",
+          "confidence": 1.0
+        },
+        {
+          "text": "Bottom",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Recession",
+          "confidence": 1.0
+        }
+      ]
+    },
+    {
+      "seconds": 78.09,
+      "frame": "14-0078.09s.jpg",
+      "lines": [
+        {
+          "text": "SKIP",
+          "confidence": 0.9999
+        },
+        {
+          "text": "USE",
+          "confidence": 0.9997
+        },
+        {
+          "text": "INSIDE OF",
+          "confidence": 0.9763
+        },
+        {
+          "text": "SPIROGRAPH",
+          "confidence": 0.9996
+        }
+      ]
+    },
+    {
+      "seconds": 83.67,
+      "frame": "15-0083.67s.jpg",
+      "lines": [
+        {
+          "text": "SKIP",
+          "confidence": 0.9998
+        },
+        {
+          "text": "USE",
+          "confidence": 0.9997
+        },
+        {
+          "text": "OR BEARISH",
+          "confidence": 0.9943
+        },
+        {
+          "text": "SPIROGRAPH",
+          "confidence": 0.9996
+        }
+      ]
+    },
+    {
+      "seconds": 89.25,
+      "frame": "16-0089.25s.jpg",
+      "lines": [
+        {
+          "text": "SKIP",
+          "confidence": 0.9998
+        },
+        {
+          "text": "USE",
+          "confidence": 0.9997
+        },
+        {
+          "text": "TOIT",
+          "confidence": 0.9836
+        },
+        {
+          "text": "SPIROGRAPH",
+          "confidence": 0.9997
+        }
+      ]
+    }
+  ]
+}

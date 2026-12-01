@@ -1,0 +1,365 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "game)",
+          "confidence": 0.55
+        },
+        {
+          "text": "® im",
+          "confidence": 0.6672
+        },
+        {
+          "text": "| ina",
+          "confidence": 0.7174
+        },
+        {
+          "text": "<q Replay |",
+          "confidence": 0.6711
+        },
+        {
+          "text": "Peppe",
+          "confidence": 0.9176
+        },
+        {
+          "text": "it",
+          "confidence": 0.6161
+        },
+        {
+          "text": "\\",
+          "confidence": 0.7404
+        },
+        {
+          "text": "ly",
+          "confidence": 0.694
+        },
+        {
+          "text": "[",
+          "confidence": 0.6055
+        },
+        {
+          "text": "|",
+          "confidence": 0.956
+        }
+      ]
+    },
+    {
+      "seconds": 1.76,
+      "frame": "01-0001.76s.jpg",
+      "lines": [
+        {
+          "text": "©) sm 5",
+          "confidence": 0.8025
+        },
+        {
+          "text": "- ~ |",
+          "confidence": 0.7102
+        },
+        {
+          "text": "| Rept",
+          "confidence": 0.8084
+        },
+        {
+          "text": "Industrial Average Index 1 Pepperstone",
+          "confidence": 0.911
+        },
+        {
+          "text": "i",
+          "confidence": 0.8149
+        },
+        {
+          "text": "i",
+          "confidence": 0.6145
+        },
+        {
+          "text": "pf",
+          "confidence": 0.5968
+        },
+        {
+          "text": "|",
+          "confidence": 0.7771
+        }
+      ]
+    },
+    {
+      "seconds": 3.52,
+      "frame": "02-0003.52s.jpg",
+      "lines": [
+        {
+          "text": "This complete",
+          "confidence": 0.6659
+        },
+        {
+          "text": "game changer 27",
+          "confidence": 0.8815
+        },
+        {
+          "text": "Industrial Average - Pepperstone",
+          "confidence": 0.8543
+        },
+        {
+          "text": "© sm 15m ~ | 0° ~|",
+          "confidence": 0.72
+        },
+        {
+          "text": "Swift Al",
+          "confidence": 0.9608
+        },
+        {
+          "text": "Swift Al",
+          "confidence": 0.9455
+        },
+        {
+          "text": "a",
+          "confidence": 0.6014
+        },
+        {
+          "text": "|",
+          "confidence": 0.7813
+        },
+        {
+          "text": "%",
+          "confidence": 0.7577
+        },
+        {
+          "text": "I\"",
+          "confidence": 0.5552
+        }
+      ]
+    },
+    {
+      "seconds": 5.28,
+      "frame": "03-0005.28s.jpg",
+      "lines": [
+        {
+          "text": "This Al is a complete",
+          "confidence": 0.8752
+        },
+        {
+          "text": "game changer",
+          "confidence": 0.8507
+        },
+        {
+          "text": "US:",
+          "confidence": 0.9123
+        },
+        {
+          "text": "© 5m 15m ~ | Indicators",
+          "confidence": 0.7997
+        },
+        {
+          "text": "Swift Algo X",
+          "confidence": 0.9399
+        },
+        {
+          "text": "w Jones Industrial Average Index - 1 - -Pepperstone @",
+          "confidence": 0.8663
+        },
+        {
+          "text": "Swift Algox @",
+          "confidence": 0.8049
+        },
+        {
+          "text": "if",
+          "confidence": 0.5918
+        },
+        {
+          "text": "»",
+          "confidence": 0.7384
+        },
+        {
+          "text": "%",
+          "confidence": 0.8321
+        },
+        {
+          "text": "P",
+          "confidence": 0.8329
+        },
+        {
+          "text": "War",
+          "confidence": 0.5667
+        },
+        {
+          "text": "D 5D 1m” OM YTD 4¥",
+          "confidence": 0.78
+        }
+      ]
+    },
+    {
+      "seconds": 7.04,
+      "frame": "04-0007.04s.jpg",
+      "lines": [
+        {
+          "text": "«Jam | ec g'",
+          "confidence": 0.7102
+        },
+        {
+          "text": "|",
+          "confidence": 0.7518
+        },
+        {
+          "text": "Qa",
+          "confidence": 0.8022
+        },
+        {
+          "text": "= Industrial Average Index 1 -",
+          "confidence": 0.8038
+        },
+        {
+          "text": "Swift Algo X",
+          "confidence": 0.9097
+        },
+        {
+          "text": "Swift @",
+          "confidence": 0.8743
+        },
+        {
+          "text": "(Long TP",
+          "confidence": 0.7798
+        },
+        {
+          "text": "ih,",
+          "confidence": 0.5589
+        },
+        {
+          "text": "d",
+          "confidence": 0.5798
+        },
+        {
+          "text": "|",
+          "confidence": 0.854
+        },
+        {
+          "text": "7",
+          "confidence": 0.6468
+        },
+        {
+          "text": "Short TP",
+          "confidence": 0.964
+        },
+        {
+          "text": "07:30",
+          "confidence": 0.9607
+        },
+        {
+          "text": "YTD 1¥ 5Y",
+          "confidence": 0.7903
+        }
+      ]
+    },
+    {
+      "seconds": 8.8,
+      "frame": "05-0008.80s.jpg",
+      "lines": [
+        {
+          "text": "game",
+          "confidence": 0.963
+        },
+        {
+          "text": "Gee = =",
+          "confidence": 0.7175
+        },
+        {
+          "text": "i",
+          "confidence": 0.9471
+        },
+        {
+          "text": "Fy",
+          "confidence": 0.6158
+        }
+      ]
+    },
+    {
+      "seconds": 10.56,
+      "frame": "06-0010.56s.jpg",
+      "lines": [
+        {
+          "text": "This",
+          "confidence": 0.7882
+        },
+        {
+          "text": "game",
+          "confidence": 0.9669
+        },
+        {
+          "text": "© 0",
+          "confidence": 0.7064
+        },
+        {
+          "text": "|",
+          "confidence": 0.9386
+        },
+        {
+          "text": "[Long TP",
+          "confidence": 0.802
+        },
+        {
+          "text": "(",
+          "confidence": 0.9264
+        },
+        {
+          "text": "i",
+          "confidence": 0.5877
+        },
+        {
+          "text": "|",
+          "confidence": 0.8762
+        },
+        {
+          "text": "|",
+          "confidence": 0.8842
+        },
+        {
+          "text": "53,250.",
+          "confidence": 0.8228
+        },
+        {
+          "text": "|",
+          "confidence": 0.7749
+        },
+        {
+          "text": "|",
+          "confidence": 0.7997
+        },
+        {
+          "text": "= a A",
+          "confidence": 0.7364
+        }
+      ]
+    },
+    {
+      "seconds": 12.32,
+      "frame": "07-0012.32s.jpg",
+      "lines": [
+        {
+          "text": "O Video:",
+          "confidence": 0.8616
+        },
+        {
+          "text": "|G",
+          "confidence": 0.7178
+        },
+        {
+          "text": "(Trade ) ¢",
+          "confidence": 0.8368
+        },
+        {
+          "text": "(Long TP)",
+          "confidence": 0.7671
+        },
+        {
+          "text": "mf hg",
+          "confidence": 0.6115
+        },
+        {
+          "text": "My",
+          "confidence": 0.5746
+        }
+      ]
+    }
+  ]
+}

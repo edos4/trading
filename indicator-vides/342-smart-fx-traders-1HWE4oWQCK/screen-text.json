@@ -1,0 +1,177 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "PATTERNS",
+          "confidence": 0.9662
+        },
+        {
+          "text": "[MA /\\",
+          "confidence": 0.6498
+        },
+        {
+          "text": "V",
+          "confidence": 0.6253
+        }
+      ]
+    },
+    {
+      "seconds": 2.13,
+      "frame": "01-0002.13s.jpg",
+      "lines": [
+        {
+          "text": "PRICE ACTION",
+          "confidence": 0.9546
+        },
+        {
+          "text": "/\\",
+          "confidence": 0.609
+        },
+        {
+          "text": "V",
+          "confidence": 0.593
+        },
+        {
+          "text": "g signal",
+          "confidence": 0.9468
+        }
+      ]
+    },
+    {
+      "seconds": 4.25,
+      "frame": "02-0004.25s.jpg",
+      "lines": [
+        {
+          "text": "PRICE ACTION",
+          "confidence": 0.9546
+        },
+        {
+          "text": "/\\",
+          "confidence": 0.609
+        },
+        {
+          "text": "V",
+          "confidence": 0.593
+        },
+        {
+          "text": "g signal",
+          "confidence": 0.9468
+        }
+      ]
+    },
+    {
+      "seconds": 6.38,
+      "frame": "03-0006.38s.jpg",
+      "lines": [
+        {
+          "text": "PRICE ACTION",
+          "confidence": 0.9621
+        },
+        {
+          "text": "/\\",
+          "confidence": 0.7458
+        },
+        {
+          "text": "V",
+          "confidence": 0.5924
+        },
+        {
+          "text": "g signal",
+          "confidence": 0.9477
+        }
+      ]
+    },
+    {
+      "seconds": 8.5,
+      "frame": "04-0008.50s.jpg",
+      "lines": [
+        {
+          "text": "PRICE ACTION",
+          "confidence": 0.9621
+        },
+        {
+          "text": "/\\",
+          "confidence": 0.7458
+        },
+        {
+          "text": "V",
+          "confidence": 0.5924
+        },
+        {
+          "text": "g signal",
+          "confidence": 0.9477
+        }
+      ]
+    },
+    {
+      "seconds": 10.63,
+      "frame": "05-0010.63s.jpg",
+      "lines": [
+        {
+          "text": "PRICE ACTION",
+          "confidence": 0.9602
+        },
+        {
+          "text": "/\\",
+          "confidence": 0.6645
+        },
+        {
+          "text": "V",
+          "confidence": 0.6022
+        },
+        {
+          "text": "g signal",
+          "confidence": 0.9465
+        }
+      ]
+    },
+    {
+      "seconds": 12.76,
+      "frame": "06-0012.76s.jpg",
+      "lines": [
+        {
+          "text": "PRICE ACTION",
+          "confidence": 0.9602
+        },
+        {
+          "text": "/\\",
+          "confidence": 0.6645
+        },
+        {
+          "text": "V",
+          "confidence": 0.6022
+        },
+        {
+          "text": "g signal",
+          "confidence": 0.9465
+        }
+      ]
+    },
+    {
+      "seconds": 14.88,
+      "frame": "07-0014.88s.jpg",
+      "lines": [
+        {
+          "text": "PRICE ACTION",
+          "confidence": 0.9602
+        },
+        {
+          "text": "/\\",
+          "confidence": 0.6645
+        },
+        {
+          "text": "V",
+          "confidence": 0.6022
+        },
+        {
+          "text": "g signal",
+          "confidence": 0.9465
+        }
+      ]
+    }
+  ]
+}

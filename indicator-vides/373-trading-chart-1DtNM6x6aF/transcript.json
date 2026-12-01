@@ -1,0 +1,59 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:30:57.338101+00:00",
+  "language": "en",
+  "language_probability": 0.5582777857780457,
+  "duration": 28.096125,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "Top 3 Best Plan Sell Indicators on TradingWave.com",
+      "avg_logprob": -0.337,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 4.0,
+      "end": 9.4,
+      "text": "First indicator is Goat Indicators tab and search for Machine Learning and you will see",
+      "avg_logprob": -0.337,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 9.4,
+      "end": 13.4,
+      "text": "Adaptive Super Trend from Algo Alpha, click that your chart.",
+      "avg_logprob": -0.337,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 13.4,
+      "end": 18.9,
+      "text": "And the second best indicator is you will search for CM Ultimate and you will see",
+      "avg_logprob": -0.337,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 18.9,
+      "end": 22.0,
+      "text": "Indicator from Chris Moody, click that your chart.",
+      "avg_logprob": -0.337,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 22.0,
+      "end": 27.8,
+      "text": "And the first best indicator is Deviation Trend Profile from Big Beluga, click that",
+      "avg_logprob": -0.337,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 27.8,
+      "end": 29.8,
+      "text": "your",
+      "avg_logprob": -0.654,
+      "no_speech_prob": 0.635
+    }
+  ]
+}

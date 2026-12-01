@@ -1,0 +1,305 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Beginner trader",
+          "confidence": 0.9625
+        },
+        {
+          "text": "| J",
+          "confidence": 0.8042
+        }
+      ]
+    },
+    {
+      "seconds": 3.22,
+      "frame": "01-0003.22s.jpg",
+      "lines": [
+        {
+          "text": "Beginner trader",
+          "confidence": 0.9605
+        },
+        {
+          "text": "i",
+          "confidence": 0.6498
+        }
+      ]
+    },
+    {
+      "seconds": 6.45,
+      "frame": "02-0006.45s.jpg",
+      "lines": [
+        {
+          "text": "Beginner trader",
+          "confidence": 0.9627
+        },
+        {
+          "text": "shoulder",
+          "confidence": 0.7522
+        },
+        {
+          "text": "|",
+          "confidence": 0.8039
+        },
+        {
+          "text": "if",
+          "confidence": 0.7063
+        }
+      ]
+    },
+    {
+      "seconds": 9.67,
+      "frame": "03-0009.67s.jpg",
+      "lines": [
+        {
+          "text": "Beginner trader",
+          "confidence": 0.9632
+        },
+        {
+          "text": "GE",
+          "confidence": 0.6764
+        },
+        {
+          "text": "|",
+          "confidence": 0.9071
+        },
+        {
+          "text": "ell",
+          "confidence": 0.6635
+        },
+        {
+          "text": "|",
+          "confidence": 0.6113
+        },
+        {
+          "text": "Target",
+          "confidence": 0.9661
+        },
+        {
+          "text": "|",
+          "confidence": 0.8782
+        },
+        {
+          "text": "|",
+          "confidence": 0.8299
+        },
+        {
+          "text": "Target Target",
+          "confidence": 0.9342
+        }
+      ]
+    },
+    {
+      "seconds": 12.9,
+      "frame": "04-0012.90s.jpg",
+      "lines": [
+        {
+          "text": "Operator psychology",
+          "confidence": 0.9656
+        },
+        {
+          "text": "1!",
+          "confidence": 0.8438
+        },
+        {
+          "text": "ll",
+          "confidence": 0.6439
+        },
+        {
+          "text": "|",
+          "confidence": 0.5558
+        },
+        {
+          "text": "|",
+          "confidence": 0.8125
+        },
+        {
+          "text": "Target",
+          "confidence": 0.9674
+        },
+        {
+          "text": "Target Target",
+          "confidence": 0.9171
+        }
+      ]
+    },
+    {
+      "seconds": 16.12,
+      "frame": "05-0016.12s.jpg",
+      "lines": [
+        {
+          "text": "Operator psychology",
+          "confidence": 0.9651
+        },
+        {
+          "text": "1 |",
+          "confidence": 0.7351
+        },
+        {
+          "text": "ll",
+          "confidence": 0.7018
+        },
+        {
+          "text": "!",
+          "confidence": 0.7282
+        },
+        {
+          "text": "buy",
+          "confidence": 0.9683
+        },
+        {
+          "text": "Liquidity sweep & Target",
+          "confidence": 0.7363
+        },
+        {
+          "text": "All beginner trap",
+          "confidence": 0.9592
+        },
+        {
+          "text": "Target @ Tare ©",
+          "confidence": 0.7564
+        }
+      ]
+    },
+    {
+      "seconds": 19.35,
+      "frame": "06-0019.35s.jpg",
+      "lines": [
+        {
+          "text": "Operator psycholo",
+          "confidence": 0.9228
+        },
+        {
+          "text": "arget @",
+          "confidence": 0.7468
+        },
+        {
+          "text": "rget 1:3",
+          "confidence": 0.9462
+        },
+        {
+          "text": "\\)",
+          "confidence": 0.7167
+        },
+        {
+          "text": "|",
+          "confidence": 0.6999
+        },
+        {
+          "text": "il",
+          "confidence": 0.6428
+        },
+        {
+          "text": "|",
+          "confidence": 0.7412
+        },
+        {
+          "text": "|",
+          "confidence": 0.6049
+        },
+        {
+          "text": "I",
+          "confidence": 0.5994
+        },
+        {
+          "text": "\\",
+          "confidence": 0.9291
+        },
+        {
+          "text": "buy",
+          "confidence": 0.9601
+        },
+        {
+          "text": "\"",
+          "confidence": 0.5942
+        },
+        {
+          "text": "4",
+          "confidence": 0.8897
+        },
+        {
+          "text": "i",
+          "confidence": 0.6201
+        },
+        {
+          "text": "SLX",
+          "confidence": 0.7793
+        },
+        {
+          "text": "gow",
+          "confidence": 0.5745
+        },
+        {
+          "text": "\\",
+          "confidence": 0.7304
+        },
+        {
+          "text": "Liquidity sweep & Target",
+          "confidence": 0.9465
+        },
+        {
+          "text": "All beginner trap",
+          "confidence": 0.9633
+        },
+        {
+          "text": "Target Target",
+          "confidence": 0.9412
+        }
+      ]
+    },
+    {
+      "seconds": 22.57,
+      "frame": "07-0022.57s.jpg",
+      "lines": [
+        {
+          "text": "Operator psychology target @ Targe",
+          "confidence": 0.8821
+        },
+        {
+          "text": "1!",
+          "confidence": 0.7404
+        },
+        {
+          "text": "il",
+          "confidence": 0.6097
+        },
+        {
+          "text": "|",
+          "confidence": 0.7626
+        },
+        {
+          "text": "buy",
+          "confidence": 0.9581
+        },
+        {
+          "text": "i",
+          "confidence": 0.6061
+        },
+        {
+          "text": "\\",
+          "confidence": 0.5939
+        },
+        {
+          "text": "|",
+          "confidence": 0.9623
+        },
+        {
+          "text": "Liquidity sweep & Target",
+          "confidence": 0.821
+        },
+        {
+          "text": "All beginner trap",
+          "confidence": 0.9637
+        },
+        {
+          "text": "Target Target ©",
+          "confidence": 0.8285
+        }
+      ]
+    }
+  ]
+}

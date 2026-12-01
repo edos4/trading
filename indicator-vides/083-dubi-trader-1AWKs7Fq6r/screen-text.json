@@ -1,0 +1,685 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "tradefxgoldpro created with TradingView.com,",
+          "confidence": 0.933
+        },
+        {
+          "text": "Oct 15, 2026 01:48 UTC",
+          "confidence": 0.9581
+        },
+        {
+          "text": "Gold 3 TVC 4,138.220 +31.674 (+0.77%)",
+          "confidence": 0.8995
+        },
+        {
+          "text": "4,160.000",
+          "confidence": 0.9085
+        },
+        {
+          "text": "4,139.169",
+          "confidence": 0.9013
+        },
+        {
+          "text": "09:",
+          "confidence": 0.6215
+        },
+        {
+          "text": "4,088,149",
+          "confidence": 0.7653
+        },
+        {
+          "text": "4",
+          "confidence": 0.7647
+        },
+        {
+          "text": "Strong Low",
+          "confidence": 0.8691
+        },
+        {
+          "text": "@",
+          "confidence": 0.7835
+        },
+        {
+          "text": "22:00",
+          "confidence": 0.8795
+        },
+        {
+          "text": "23:00",
+          "confidence": 0.8418
+        },
+        {
+          "text": "15",
+          "confidence": 0.7312
+        },
+        {
+          "text": "01:00",
+          "confidence": 0.9359
+        },
+        {
+          "text": "02:00",
+          "confidence": 0.9509
+        },
+        {
+          "text": "03:00",
+          "confidence": 0.9647
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.9024
+        }
+      ]
+    },
+    {
+      "seconds": 2.06,
+      "frame": "01-0002.06s.jpg",
+      "lines": [
+        {
+          "text": "tradefxgoldpro created with TradingView.com,",
+          "confidence": 0.9213
+        },
+        {
+          "text": "Oct 15, 2026 01:48 UTC",
+          "confidence": 0.9585
+        },
+        {
+          "text": "Gold 3 TVC 4,138.220 +31.674 (+0.77%)",
+          "confidence": 0.895
+        },
+        {
+          "text": "4,160.000",
+          "confidence": 0.8983
+        },
+        {
+          "text": "4,139.169",
+          "confidence": 0.8953
+        },
+        {
+          "text": "it",
+          "confidence": 0.7303
+        },
+        {
+          "text": "37",
+          "confidence": 0.7267
+        },
+        {
+          "text": "0",
+          "confidence": 0.6432
+        },
+        {
+          "text": "4,088,149",
+          "confidence": 0.5747
+        },
+        {
+          "text": "4,084.212",
+          "confidence": 0.8981
+        },
+        {
+          "text": "4,08",
+          "confidence": 0.8479
+        },
+        {
+          "text": "Strong Low",
+          "confidence": 0.9102
+        },
+        {
+          "text": "@",
+          "confidence": 0.7771
+        },
+        {
+          "text": "22:00",
+          "confidence": 0.8895
+        },
+        {
+          "text": "23:00",
+          "confidence": 0.821
+        },
+        {
+          "text": "15",
+          "confidence": 0.7534
+        },
+        {
+          "text": "01:00",
+          "confidence": 0.9301
+        },
+        {
+          "text": "02:00",
+          "confidence": 0.9439
+        },
+        {
+          "text": "03:00",
+          "confidence": 0.9673
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.9128
+        }
+      ]
+    },
+    {
+      "seconds": 4.12,
+      "frame": "02-0004.12s.jpg",
+      "lines": [
+        {
+          "text": "tradefxgoldpro created with TradingView.com,",
+          "confidence": 0.9334
+        },
+        {
+          "text": "Oct 15, 2026 01:48 UTC",
+          "confidence": 0.9619
+        },
+        {
+          "text": "Gold 3 TVC 4,138.220 +31.674 (+0.77%)",
+          "confidence": 0.8908
+        },
+        {
+          "text": "eal",
+          "confidence": 0.5521
+        },
+        {
+          "text": "4,160.000",
+          "confidence": 0.9037
+        },
+        {
+          "text": "4,139.169",
+          "confidence": 0.9004
+        },
+        {
+          "text": "4,110.000",
+          "confidence": 0.8571
+        },
+        {
+          "text": "4,10;",
+          "confidence": 0.609
+        },
+        {
+          "text": "37",
+          "confidence": 0.8031
+        },
+        {
+          "text": "4,08",
+          "confidence": 0.8961
+        },
+        {
+          "text": "4",
+          "confidence": 0.9418
+        },
+        {
+          "text": "‘Strong Low",
+          "confidence": 0.872
+        },
+        {
+          "text": "@",
+          "confidence": 0.7773
+        },
+        {
+          "text": "5.671",
+          "confidence": 0.7384
+        },
+        {
+          "text": "22:00",
+          "confidence": 0.9193
+        },
+        {
+          "text": "23:00",
+          "confidence": 0.8258
+        },
+        {
+          "text": "15",
+          "confidence": 0.6774
+        },
+        {
+          "text": "01:00",
+          "confidence": 0.9402
+        },
+        {
+          "text": "02:00",
+          "confidence": 0.9501
+        },
+        {
+          "text": "03:00",
+          "confidence": 0.9659
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.898
+        }
+      ]
+    },
+    {
+      "seconds": 6.19,
+      "frame": "03-0006.19s.jpg",
+      "lines": [
+        {
+          "text": "tradefxgoldpro created with TradingView.com,",
+          "confidence": 0.9342
+        },
+        {
+          "text": "Oct 15, 2026 01:48 UTC",
+          "confidence": 0.9587
+        },
+        {
+          "text": "Gold TVC 4,138.220 +31.674 (+0.77%)",
+          "confidence": 0.9251
+        },
+        {
+          "text": "4,160.000",
+          "confidence": 0.9121
+        },
+        {
+          "text": "4,139.169",
+          "confidence": 0.8779
+        },
+        {
+          "text": "4,110.000",
+          "confidence": 0.8441
+        },
+        {
+          "text": "4,10:",
+          "confidence": 0.9302
+        },
+        {
+          "text": "37",
+          "confidence": 0.6684
+        },
+        {
+          "text": "5",
+          "confidence": 0.6807
+        },
+        {
+          "text": "0",
+          "confidence": 0.7363
+        },
+        {
+          "text": "4",
+          "confidence": 0.9583
+        },
+        {
+          "text": "‘Strong Low",
+          "confidence": 0.8613
+        },
+        {
+          "text": "@",
+          "confidence": 0.7745
+        },
+        {
+          "text": "22:00",
+          "confidence": 0.8719
+        },
+        {
+          "text": "23:00",
+          "confidence": 0.8095
+        },
+        {
+          "text": "5",
+          "confidence": 0.8132
+        },
+        {
+          "text": "01:00",
+          "confidence": 0.9245
+        },
+        {
+          "text": "02:00",
+          "confidence": 0.9033
+        },
+        {
+          "text": "03:00",
+          "confidence": 0.964
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.8972
+        }
+      ]
+    },
+    {
+      "seconds": 8.25,
+      "frame": "04-0008.25s.jpg",
+      "lines": [
+        {
+          "text": "tradefxgoldpro created with TradingView.com,",
+          "confidence": 0.9353
+        },
+        {
+          "text": "Oct 15, 2026 01:48 UTC",
+          "confidence": 0.957
+        },
+        {
+          "text": "Gold 3 TVC 4,138.220 +31.674 (+0.77%)",
+          "confidence": 0.892
+        },
+        {
+          "text": "4,160.000",
+          "confidence": 0.9092
+        },
+        {
+          "text": "4,139.169",
+          "confidence": 0.8885
+        },
+        {
+          "text": "4,110.000",
+          "confidence": 0.8458
+        },
+        {
+          "text": "4,10:",
+          "confidence": 0.9496
+        },
+        {
+          "text": "37",
+          "confidence": 0.6855
+        },
+        {
+          "text": "5",
+          "confidence": 0.6336
+        },
+        {
+          "text": "0",
+          "confidence": 0.765
+        },
+        {
+          "text": "4,08",
+          "confidence": 0.9071
+        },
+        {
+          "text": "‘Strong Low",
+          "confidence": 0.8721
+        },
+        {
+          "text": "@",
+          "confidence": 0.8343
+        },
+        {
+          "text": "22:00",
+          "confidence": 0.8856
+        },
+        {
+          "text": "23:00",
+          "confidence": 0.8071
+        },
+        {
+          "text": "5",
+          "confidence": 0.8128
+        },
+        {
+          "text": "01:00",
+          "confidence": 0.9273
+        },
+        {
+          "text": "02:00",
+          "confidence": 0.9486
+        },
+        {
+          "text": "03:00",
+          "confidence": 0.9651
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.894
+        }
+      ]
+    },
+    {
+      "seconds": 10.31,
+      "frame": "05-0010.31s.jpg",
+      "lines": [
+        {
+          "text": "tradefxgoldpro created with TradingView.com,",
+          "confidence": 0.9304
+        },
+        {
+          "text": "Oct 15, 2026 01:48 UTC",
+          "confidence": 0.9598
+        },
+        {
+          "text": "Gold - TVC 4,138.220 +31.674 (+0.77%)",
+          "confidence": 0.8735
+        },
+        {
+          "text": "ri",
+          "confidence": 0.5828
+        },
+        {
+          "text": "4,160.000",
+          "confidence": 0.9168
+        },
+        {
+          "text": "4,139.169",
+          "confidence": 0.9015
+        },
+        {
+          "text": "4,110.000",
+          "confidence": 0.8411
+        },
+        {
+          "text": "4,10:",
+          "confidence": 0.9547
+        },
+        {
+          "text": "37",
+          "confidence": 0.6873
+        },
+        {
+          "text": "5",
+          "confidence": 0.6334
+        },
+        {
+          "text": "0",
+          "confidence": 0.7513
+        },
+        {
+          "text": "4,08",
+          "confidence": 0.9394
+        },
+        {
+          "text": "‘Strong Low",
+          "confidence": 0.8932
+        },
+        {
+          "text": "@",
+          "confidence": 0.7637
+        },
+        {
+          "text": "22:00",
+          "confidence": 0.8584
+        },
+        {
+          "text": "23:00",
+          "confidence": 0.8233
+        },
+        {
+          "text": "15",
+          "confidence": 0.8175
+        },
+        {
+          "text": "01:00",
+          "confidence": 0.9286
+        },
+        {
+          "text": "02:00",
+          "confidence": 0.94
+        },
+        {
+          "text": "03:00",
+          "confidence": 0.9654
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.9039
+        }
+      ]
+    },
+    {
+      "seconds": 12.37,
+      "frame": "06-0012.37s.jpg",
+      "lines": [
+        {
+          "text": "tradefxgoldpro created with TradingView.com,",
+          "confidence": 0.9352
+        },
+        {
+          "text": "Oct 15, 2026 01:48 UTC",
+          "confidence": 0.9604
+        },
+        {
+          "text": "Gold TVC 4,138.220 +31.674 (+0.77%)",
+          "confidence": 0.9263
+        },
+        {
+          "text": "ri",
+          "confidence": 0.5838
+        },
+        {
+          "text": "4,160.000",
+          "confidence": 0.9179
+        },
+        {
+          "text": "4,139.169",
+          "confidence": 0.8912
+        },
+        {
+          "text": "4,110.000",
+          "confidence": 0.8787
+        },
+        {
+          "text": "4,10:",
+          "confidence": 0.9577
+        },
+        {
+          "text": "212",
+          "confidence": 0.924
+        },
+        {
+          "text": "‘Strong Low",
+          "confidence": 0.8703
+        },
+        {
+          "text": "@",
+          "confidence": 0.8241
+        },
+        {
+          "text": "22:00",
+          "confidence": 0.9016
+        },
+        {
+          "text": "23:00",
+          "confidence": 0.8212
+        },
+        {
+          "text": "15",
+          "confidence": 0.735
+        },
+        {
+          "text": "01:00",
+          "confidence": 0.9305
+        },
+        {
+          "text": "02:00",
+          "confidence": 0.9463
+        },
+        {
+          "text": "03:00",
+          "confidence": 0.9649
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.8995
+        }
+      ]
+    },
+    {
+      "seconds": 14.43,
+      "frame": "07-0014.43s.jpg",
+      "lines": [
+        {
+          "text": "tradefxgoldpro created with TradingView.com,",
+          "confidence": 0.9344
+        },
+        {
+          "text": "Oct 15, 2026 01:48 UTC",
+          "confidence": 0.9617
+        },
+        {
+          "text": "Gold TVC 4,138.220 +31.674 (+0.77%)",
+          "confidence": 0.9251
+        },
+        {
+          "text": "4,172.687",
+          "confidence": 0.8902
+        },
+        {
+          "text": "A,",
+          "confidence": 0.6433
+        },
+        {
+          "text": "4,160.000",
+          "confidence": 0.9223
+        },
+        {
+          "text": "4,139.169",
+          "confidence": 0.8989
+        },
+        {
+          "text": "4,110.000",
+          "confidence": 0.8827
+        },
+        {
+          "text": "4,10:",
+          "confidence": 0.9496
+        },
+        {
+          "text": "37",
+          "confidence": 0.7227
+        },
+        {
+          "text": "0",
+          "confidence": 0.7453
+        },
+        {
+          "text": "212",
+          "confidence": 0.9142
+        },
+        {
+          "text": "‘Strong Low",
+          "confidence": 0.8826
+        },
+        {
+          "text": "@",
+          "confidence": 0.7701
+        },
+        {
+          "text": "22:00",
+          "confidence": 0.9016
+        },
+        {
+          "text": "23:00",
+          "confidence": 0.8041
+        },
+        {
+          "text": "15",
+          "confidence": 0.8097
+        },
+        {
+          "text": "01:00",
+          "confidence": 0.9227
+        },
+        {
+          "text": "02:00",
+          "confidence": 0.9436
+        },
+        {
+          "text": "03:00",
+          "confidence": 0.9649
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.9005
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0004.24] Imagine having a tool that shows you exactly when to buy, sell, and take profits.
+[0004.24–0008.40] That's exactly what this indicator does, and believe it or not, it's completely free.
+[0008.40–0013.04] The indicator is based on the popular trading strategy called the Opening Range Breakout.
+[0013.04–0017.84] For those who don't know how this strategy works, basically, every day after the first 15 or 30
+[0017.84–0022.40] minutes of the day, mark out the low and high. If price breaks through the high, enter long.
+[0022.40–0026.32] If it breaks past the low, enter short. Pretty easy, right? However, if you want the
+[0026.32–0030.56] best entries, you should wait for a retest of the level after the break, and that's exactly
+[0030.56–0035.20] what this indicator looks for. Once price breaks through a level, it won't print a signal just
+[0035.20–0039.20] yet. It'll wait for price to pull back and retest the level and then plot a signal. If you
+[0039.20–0043.68] want to use this indicator for free, open up Trading View, open the Indicators tab,
+[0043.68–0046.64] and search for the ORB ALGO by Flux Charts.

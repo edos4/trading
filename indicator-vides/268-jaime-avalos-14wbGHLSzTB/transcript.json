@@ -1,0 +1,143 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:26:32.779319+00:00",
+  "language": "es",
+  "language_probability": 0.998410701751709,
+  "duration": 62.2280625,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.3,
+      "text": "Tres pasos para identificar correctamente una entrada en compra.",
+      "avg_logprob": -0.167,
+      "no_speech_prob": 0.036
+    },
+    {
+      "start": 3.3,
+      "end": 5.1,
+      "text": "Paso número uno, espera la manipulación.",
+      "avg_logprob": -0.167,
+      "no_speech_prob": 0.036
+    },
+    {
+      "start": 5.1,
+      "end": 7.6,
+      "text": "El precio primero debe barrer un mínimo anterior.",
+      "avg_logprob": -0.167,
+      "no_speech_prob": 0.036
+    },
+    {
+      "start": 7.6,
+      "end": 10.5,
+      "text": "Esto activa los estoplos que están por debajo de ese mínimo,",
+      "avg_logprob": -0.167,
+      "no_speech_prob": 0.036
+    },
+    {
+      "start": 10.5,
+      "end": 12.8,
+      "text": "genera liquidez para el movimiento alcista.",
+      "avg_logprob": -0.167,
+      "no_speech_prob": 0.036
+    },
+    {
+      "start": 12.8,
+      "end": 16.8,
+      "text": "Sin esta manipulación, faltaría combustible para el verdadero movimiento.",
+      "avg_logprob": -0.167,
+      "no_speech_prob": 0.036
+    },
+    {
+      "start": 16.8,
+      "end": 18.9,
+      "text": "Ese barrio es lo que impulsará el precio.",
+      "avg_logprob": -0.167,
+      "no_speech_prob": 0.036
+    },
+    {
+      "start": 18.9,
+      "end": 21.8,
+      "text": "Paso número dos, espera la ruptura de estructura.",
+      "avg_logprob": -0.167,
+      "no_speech_prob": 0.036
+    },
+    {
+      "start": 21.8,
+      "end": 24.7,
+      "text": "Después de la manipulación, el precio va a romper una estructura al alza,",
+      "avg_logprob": -0.167,
+      "no_speech_prob": 0.036
+    },
+    {
+      "start": 24.7,
+      "end": 26.3,
+      "text": "formando un máximo más alto.",
+      "avg_logprob": -0.167,
+      "no_speech_prob": 0.036
+    },
+    {
+      "start": 26.3,
+      "end": 28.4,
+      "text": "Mira cómo este máximo supera el anterior.",
+      "avg_logprob": -0.167,
+      "no_speech_prob": 0.036
+    },
+    {
+      "start": 28.4,
+      "end": 35.0,
+      "text": "Esto es un máximo más alto. Confirma que los compradores estén entrando con fuerza y que el impulso ahora apunte hacia arriba.",
+      "avg_logprob": -0.174,
+      "no_speech_prob": 0.081
+    },
+    {
+      "start": 35.0,
+      "end": 36.88,
+      "text": "Paso número 3, espere retesteo.",
+      "avg_logprob": -0.174,
+      "no_speech_prob": 0.081
+    },
+    {
+      "start": 36.88,
+      "end": 40.84,
+      "text": "Este es el filtro más importante, nunca vayas a perseguir la ruptura inicial.",
+      "avg_logprob": -0.174,
+      "no_speech_prob": 0.081
+    },
+    {
+      "start": 40.84,
+      "end": 44.1,
+      "text": "Espere que el precio retroceda, vuelva a probar el nivel que rompió.",
+      "avg_logprob": -0.174,
+      "no_speech_prob": 0.081
+    },
+    {
+      "start": 44.1,
+      "end": 51.7,
+      "text": "Ese retroceso es tu entrada, tu estoplo va debajo del mínimo de la manipulación y tu objetivo de deserganar 3 veces lo que arriesgas.",
+      "avg_logprob": -0.174,
+      "no_speech_prob": 0.081
+    },
+    {
+      "start": 51.7,
+      "end": 56.16,
+      "text": "Ahora recuerde estos 3 pasos, manipulación, ruptura de estructura y retesteo.",
+      "avg_logprob": -0.174,
+      "no_speech_prob": 0.081
+    },
+    {
+      "start": 56.16,
+      "end": 58.4,
+      "text": "Domínalos y dejarás de perseguir entradas.",
+      "avg_logprob": -0.222,
+      "no_speech_prob": 0.068
+    },
+    {
+      "start": 58.4,
+      "end": 62.12,
+      "text": "Sígueme y guarde este vídeo si quieres convertirte en un máster de la operativa.",
+      "avg_logprob": -0.222,
+      "no_speech_prob": 0.068
+    }
+  ]
+}

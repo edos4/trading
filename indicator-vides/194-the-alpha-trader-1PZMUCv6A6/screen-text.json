@@ -1,0 +1,257 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Beginner Trader",
+          "confidence": 0.9669
+        },
+        {
+          "text": "|",
+          "confidence": 0.8358
+        },
+        {
+          "text": "| \\, |",
+          "confidence": 0.6599
+        }
+      ]
+    },
+    {
+      "seconds": 3.13,
+      "frame": "01-0003.13s.jpg",
+      "lines": [
+        {
+          "text": "Beginner Trader",
+          "confidence": 0.9662
+        },
+        {
+          "text": "O",
+          "confidence": 0.7853
+        },
+        {
+          "text": "|",
+          "confidence": 0.8001
+        },
+        {
+          "text": "an. .",
+          "confidence": 0.6265
+        }
+      ]
+    },
+    {
+      "seconds": 6.26,
+      "frame": "02-0006.26s.jpg",
+      "lines": [
+        {
+          "text": "Beginner Trader",
+          "confidence": 0.9673
+        },
+        {
+          "text": "—",
+          "confidence": 0.6315
+        },
+        {
+          "text": "I",
+          "confidence": 0.639
+        },
+        {
+          "text": "Double bottom",
+          "confidence": 0.9644
+        }
+      ]
+    },
+    {
+      "seconds": 9.39,
+      "frame": "03-0009.39s.jpg",
+      "lines": [
+        {
+          "text": "Beginner Trader",
+          "confidence": 0.9665
+        },
+        {
+          "text": "|",
+          "confidence": 0.9515
+        },
+        {
+          "text": "kou",
+          "confidence": 0.931
+        },
+        {
+          "text": "Double bottom",
+          "confidence": 0.9649
+        }
+      ]
+    },
+    {
+      "seconds": 12.52,
+      "frame": "04-0012.52s.jpg",
+      "lines": [
+        {
+          "text": "Professional Trader",
+          "confidence": 0.9604
+        },
+        {
+          "text": "Wait for confirmation",
+          "confidence": 0.9674
+        },
+        {
+          "text": "|",
+          "confidence": 0.9594
+        },
+        {
+          "text": "Breakout",
+          "confidence": 0.9638
+        },
+        {
+          "text": "|",
+          "confidence": 0.5964
+        },
+        {
+          "text": "Double bottom",
+          "confidence": 0.9659
+        },
+        {
+          "text": "Fake breakdown",
+          "confidence": 0.9652
+        }
+      ]
+    },
+    {
+      "seconds": 15.65,
+      "frame": "05-0015.65s.jpg",
+      "lines": [
+        {
+          "text": "Professional Trader",
+          "confidence": 0.9611
+        },
+        {
+          "text": "}",
+          "confidence": 0.8514
+        },
+        {
+          "text": "Wait for confirmation",
+          "confidence": 0.967
+        },
+        {
+          "text": "+",
+          "confidence": 0.9064
+        },
+        {
+          "text": "|",
+          "confidence": 0.8196
+        },
+        {
+          "text": "Breako",
+          "confidence": 0.9124
+        },
+        {
+          "text": "|",
+          "confidence": 0.7453
+        },
+        {
+          "text": "it",
+          "confidence": 0.6087
+        },
+        {
+          "text": "|",
+          "confidence": 0.863
+        },
+        {
+          "text": "Double bottom",
+          "confidence": 0.967
+        },
+        {
+          "text": "SL’hunt",
+          "confidence": 0.5602
+        },
+        {
+          "text": "Fake breakdown",
+          "confidence": 0.9649
+        },
+        {
+          "text": "Nn)",
+          "confidence": 0.6182
+        }
+      ]
+    },
+    {
+      "seconds": 18.79,
+      "frame": "06-0018.79s.jpg",
+      "lines": [
+        {
+          "text": "Professional Trader",
+          "confidence": 0.9626
+        },
+        {
+          "text": "Double top",
+          "confidence": 0.9639
+        },
+        {
+          "text": "|",
+          "confidence": 0.7815
+        },
+        {
+          "text": "Breakdown",
+          "confidence": 0.9665
+        },
+        {
+          "text": "Double bottom",
+          "confidence": 0.9674
+        },
+        {
+          "text": "Fake breakdown",
+          "confidence": 0.9627
+        }
+      ]
+    },
+    {
+      "seconds": 21.92,
+      "frame": "07-0021.92s.jpg",
+      "lines": [
+        {
+          "text": "Professional",
+          "confidence": 0.9531
+        },
+        {
+          "text": "Double top",
+          "confidence": 0.9639
+        },
+        {
+          "text": "|",
+          "confidence": 0.8346
+        },
+        {
+          "text": "Breakout",
+          "confidence": 0.964
+        },
+        {
+          "text": "Stoploss",
+          "confidence": 0.9202
+        },
+        {
+          "text": "i",
+          "confidence": 0.6929
+        },
+        {
+          "text": "Breakdown",
+          "confidence": 0.9629
+        },
+        {
+          "text": "Double bottom",
+          "confidence": 0.9656
+        },
+        {
+          "text": "| ake breakdown “Target 1:3 Target @",
+          "confidence": 0.8659
+        },
+        {
+          "text": "1200",
+          "confidence": 0.7456
+        }
+      ]
+    }
+  ]
+}

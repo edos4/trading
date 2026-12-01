@@ -1,0 +1,24 @@
+{
+  "index": 453,
+  "creator": "Alpha algo trading",
+  "url": "https://www.facebook.com/share/r/1FB3SWpqEy/",
+  "group": "9:20 AM (13)",
+  "directory": "453-alpha-algo-trading-1FB3SWpqEy",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:21:13.978373+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 1210129,
+    "sha256": "055fe2346106a380dd9d16cd593b5ccf621867b2ac5740cd07d0de5e60c6e0ef",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:21:18.434313+00:00"
+  },
+  "title": "The GBP/USD Level Everyone Watched Today — Here's What the 5-Minute Chart Said",
+  "video_id": "1770113304139296",
+  "duration": 13.722,
+  "resolved_url": "https://m.facebook.com/watch/?v=1770113304139296&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.358094+00:00",
+  "review_method": "manual reading of the complete saved caption and machine transcript, with direct inspection of original sampled frames; visually legible settings take precedence over ASR/OCR"
+}

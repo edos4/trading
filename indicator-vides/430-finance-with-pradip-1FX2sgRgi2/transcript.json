@@ -1,0 +1,38 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:34:13.468000+00:00",
+  "language": "en",
+  "language_probability": 0.9485007524490356,
+  "duration": 18.368,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.64,
+      "text": "Accumulation, manipulation, fair value gap, tap-in, distribution.",
+      "avg_logprob": -0.224,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 4.64,
+      "end": 9.28,
+      "text": "Accumulation, manipulation, fair value gap, tap-in, distribution.",
+      "avg_logprob": -0.224,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 9.28,
+      "end": 13.68,
+      "text": "Accumulation, manipulation, fair value gap, tap-in, and distribution.",
+      "avg_logprob": -0.224,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 13.68,
+      "end": 18.32,
+      "text": "If you are on the same setup just comment guide and I will send you all the details in your DM.",
+      "avg_logprob": -0.224,
+      "no_speech_prob": 0.022
+    }
+  ]
+}

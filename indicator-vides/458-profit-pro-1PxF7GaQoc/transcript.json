@@ -1,0 +1,87 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:35:08.817461+00:00",
+  "language": "en",
+  "language_probability": 0.9996987581253052,
+  "duration": 23.497125,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.16,
+      "text": "This is the best setup on TradingView.",
+      "avg_logprob": -0.17,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 2.16,
+      "end": 5.04,
+      "text": "First, add absorption bubbles so you can see where big,",
+      "avg_logprob": -0.17,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 5.04,
+      "end": 7.44,
+      "text": "bullish, and bearish limit orders are stacking up.",
+      "avg_logprob": -0.17,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 7.44,
+      "end": 10.74,
+      "text": "Second, add ProScalper, a trend detection tool that shows",
+      "avg_logprob": -0.17,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 10.74,
+      "end": 12.6,
+      "text": "buy and sell signals.",
+      "avg_logprob": -0.17,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 12.6,
+      "end": 13.88,
+      "text": "Now here's the play.",
+      "avg_logprob": -0.17,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 13.88,
+      "end": 15.8,
+      "text": "When you spot heavy absorption quickly followed",
+      "avg_logprob": -0.17,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 15.8,
+      "end": 18.04,
+      "text": "by a buy signal, we enter long.",
+      "avg_logprob": -0.17,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 18.04,
+      "end": 20.56,
+      "text": "These combined signals show us that buyers just absorbed",
+      "avg_logprob": -0.17,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 20.56,
+      "end": 22.8,
+      "text": "the sell pressure and flipped momentum in our favor.",
+      "avg_logprob": -0.17,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 22.8,
+      "end": 23.64,
+      "text": "That's why...",
+      "avg_logprob": -0.17,
+      "no_speech_prob": 0.001
+    }
+  ]
+}

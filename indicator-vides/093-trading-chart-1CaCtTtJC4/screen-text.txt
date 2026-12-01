@@ -1,0 +1,126 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+i
+it
+
+[4.02s frame 01-0004.02s.jpg]
+I Iw
+COM
+
+[8.03s frame 02-0008.03s.jpg]
+TRADING
+|
+|
+Indicators, metrics, and
+© machine
+Favorites
+Personal
+LEARNING
+A. Community
+(2) Invite-only
+
+[12.05s frame 03-0012.05s.jpg]
+TRADING
+nd strategies
+FAVORITES
+1K
+* Machine Learning Adaptive
+COMMUNITY
+Machine Learning: Lorentzian Classification
+jdehorty
+26.1K
+%& Learning Adaptive SuperTrend
+EP
+AlgoAlpha
+23.1K
+Machine Learning: KNN-based Strategy ©
+capissimo
+6.2K
+Machine Learning & Optimization Moving Avera...
+Zelierman
+5.4K
+5.4K
+Machine Learning Moving Average [LuxAlgo]
+Machine Learning: Logistic Regression ©
+Capissimo
+5K
+Machine Learning: Gaussian Process Regressio...
+LuxAlgo
+4.6K
+4k
+Machine Learning Momentum Index (MLMI) [Ze...
+Machine Learning / Longs [Experimental]
+LonesomeTh
+3.5K
+Machine Learning Price Target Prediction Sianal
+AlgoAlpha
+3.4K
+Machine Learning Regress
+2.9K
+Machine Learning: KNN (New Approach)
+Capissimo
+2.6K
+
+[16.07s frame 04-0016.07s.jpg]
+~
+=
+=
+Indicators, metrics, and
+Q
+Favorites
+oO
+Personal
+x |
+x |
+x |
+|
+x |
+Community
+x |
+(2) Invite-only
+|
+
+[20.08s frame 05-0020.08s.jpg]
+TRADING
+nd strategies
+COMMUNITY
+3.7K
+Ultimate Moving Average-Multi-TimeFrame-7 M
+ChrisMoody
+79
+Ultimate_MA_MTF_CM
+jatingera
+249
+Ultimate Moving Average with EMA 50,100,200
+jatingera
+218
+CryptoSimmons SMA and Trend
+CryptoSimmo..
+59
+CHRIS
+
+[24.10s frame 06-0024.10s.jpg]
+Indicators, metrics, and strategies
+Q
+Favorites
+SCRIPT NAME
+BORSA 321 - Care
+Personal
+BORSA 321 - HIF Vc
+Technicals
+BORSA 321 - In Time
+ci]
+Financials
+BORSA 321 - Screen
+Community
+Deviation Trend Profi
+harts - PAT Aut
+DE VIA TIO,
+Fiux Charts - S&D Au
+Flux Charts - S&D Sc
+Flux Charts - SFX Au
+Flux Charts - SFX
+
+[28.12s frame 07-0028.12s.jpg]
+\

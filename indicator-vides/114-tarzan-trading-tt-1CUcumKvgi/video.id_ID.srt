@@ -1,0 +1,651 @@
+1
+00:00:00,000 --> 00:00:03,201
+Strategi trading ini akan saya tunjukkan kepada Anda mengubah saya menjadi
+
+2
+00:00:03,201 --> 00:00:06,881
+trader yang konsisten, menguntungkan dan bagian yang terbaik, itu
+
+3
+00:00:06,881 --> 00:00:07,305
+sederhana.
+
+4
+00:00:07,366 --> 00:00:10,640
+Bekerja di hampir setiap pasar dan membutuhkan waktu
+
+5
+00:00:10,641 --> 00:00:12,700
+kurang dari 30 menit dari awal hingga akhir.
+
+6
+00:00:12,754 --> 00:00:14,000
+Mari kita langsung ke
+
+7
+00:00:14,001 --> 00:00:14,213
+dalamnya.
+
+8
+00:00:14,284 --> 00:00:17,760
+Kesalahan umum yang saya lihat di antara pedagang pemula adalah
+
+9
+00:00:17,761 --> 00:00:21,511
+mencoba untuk menangkap bagian atas atau bawah yang tepat dari setiap gerakan.
+
+10
+00:00:21,580 --> 00:00:21,920
+Tentu,
+
+11
+00:00:21,921 --> 00:00:25,521
+rasanya menyenangkan saat berhasil tetapi Anda tidak perlu mengejar seluruh
+
+12
+00:00:25,521 --> 00:00:27,728
+gerakan untuk menghasilkan uang dalam perdagangan.
+
+13
+00:00:27,788 --> 00:00:29,040
+Dalam strategi ini, tujuan
+
+14
+00:00:29,041 --> 00:00:30,036
+kami sederhana.
+
+15
+00:00:30,102 --> 00:00:33,020
+Menangkap tren kecil dan konsisten dan
+
+16
+00:00:33,021 --> 00:00:36,861
+semuanya dimulai dengan aturan nomor satu yang
+
+17
+00:00:36,861 --> 00:00:38,749
+menentukan apakah pasar sedang tren.
+
+18
+00:00:38,800 --> 00:00:39,820
+Inilah cara untuk melihat
+
+19
+00:00:39,821 --> 00:00:40,189
+sebuah tren.
+
+20
+00:00:40,250 --> 00:00:43,500
+Uptrend terjadi ketika harga membuat tertinggi dan
+
+21
+00:00:43,501 --> 00:00:44,494
+terendah lebih tinggi.
+
+22
+00:00:44,556 --> 00:00:47,100
+Downtrend terjadi ketika harga membuat level
+
+23
+00:00:47,101 --> 00:00:48,781
+tertinggi lebih rendah dan rendah.
+
+24
+00:00:48,843 --> 00:00:51,020
+Kita hanya berdagang saat ada arah
+
+25
+00:00:51,021 --> 00:00:54,941
+yang jelas, bukan saat harga bergerak ke samping atau berombak.
+
+26
+00:00:54,941 --> 00:00:58,621
+Setelah Anda melihat arah yang jelas, kami pindah ke langkah
+
+27
+00:00:58,621 --> 00:00:58,986
+berikutnya.
+
+28
+00:00:59,052 --> 00:01:02,787
+Dan yang satu ini menyaring 80% dari perdagangan yang buruk.
+
+29
+00:01:02,861 --> 00:01:03,080
+Sekarang
+
+30
+00:01:03,081 --> 00:01:06,121
+setelah Anda mengidentifikasi tren secara visual, mari tambahkan
+
+31
+00:01:06,121 --> 00:01:07,552
+konfirmasi sederhana.
+
+32
+00:01:07,624 --> 00:01:10,200
+Kita akan menggunakan 200 EMA, salah
+
+33
+00:01:10,201 --> 00:01:13,641
+satu indiksi yang paling dapat diandalkan untuk melihat arah tren.
+
+34
+00:01:13,641 --> 00:01:15,006
+Ini cara untuk menambahnya.
+
+35
+00:01:15,071 --> 00:01:16,760
+Pada tampilan perdagangan, klik
+
+36
+00:01:16,761 --> 00:01:17,496
+pada indomaret.
+
+37
+00:01:17,563 --> 00:01:20,840
+Carilah eksponen rata-rata bergerak dan tambahkan
+
+38
+00:01:20,841 --> 00:01:21,942
+ke bagan Anda.
+
+39
+00:01:21,982 --> 00:01:23,200
+Pergi ke pengaturan.
+
+40
+00:01:23,358 --> 00:01:25,560
+Input, ubah panjangnya jadi
+
+41
+00:01:25,561 --> 00:01:27,117
+200dan klik ya.
+
+42
+00:01:27,168 --> 00:01:29,536
+Sekarang, inilah cara kami menggunakannya.
+
+43
+00:01:29,624 --> 00:01:30,920
+Jika harga di
+
+44
+00:01:30,921 --> 00:01:35,641
+atas garis 200 EMA kita hanya mencari posisi buy atau buy.
+
+45
+00:01:35,641 --> 00:01:39,721
+Dan jika harga di bawah 2ratus EMA kita hanya mencari
+
+46
+00:01:39,721 --> 00:01:41,203
+posisi sell atau short.
+
+47
+00:01:41,264 --> 00:01:43,240
+Ini membuat Anda tetap berdagang dengan
+
+48
+00:01:43,241 --> 00:01:44,622
+tren tidak melawannya.
+
+49
+00:01:44,688 --> 00:01:47,320
+Dan percayalah bahwa satu filter saja akan
+
+50
+00:01:47,321 --> 00:01:49,456
+menyelamatkan Anda dari banyak pengaturan palsu.
+
+51
+00:01:49,515 --> 00:01:50,760
+Sekarang setelah Anda
+
+52
+00:01:50,761 --> 00:01:54,601
+tahu tren dan Anda telah mengonfirmasinya dengan 200 EMA saatnya untuk
+
+53
+00:01:54,601 --> 00:01:58,071
+menentukan entri Anda menggunakan salah satu alat favorit saya.
+
+54
+00:01:58,137 --> 00:01:58,660
+Indeks
+
+55
+00:01:58,661 --> 00:01:59,461
+MACD.
+
+56
+00:01:59,541 --> 00:02:03,781
+Untuk menambahnya, buka tab indomaret, cari MACD dan
+
+57
+00:02:03,781 --> 00:02:05,053
+tambahkan ke bagan Anda.
+
+58
+00:02:05,104 --> 00:02:06,580
+Anda tidak perlu mengubah
+
+59
+00:02:06,581 --> 00:02:07,137
+pengaturan.
+
+60
+00:02:07,199 --> 00:02:09,860
+Pengaturan standar bekerja sempurna untuk
+
+61
+00:02:09,861 --> 00:02:10,462
+strategi ini.
+
+62
+00:02:10,518 --> 00:02:13,672
+Sekarang, inilah rincian cepat tentang cara kerjanya.
+
+63
+00:02:13,740 --> 00:02:13,940
+MACD
+
+64
+00:02:13,941 --> 00:02:18,021
+bergerak rata-rata konvergence divergence melacak
+
+65
+00:02:18,021 --> 00:02:21,381
+hubungan antara dua rata-rata bergerak untuk menunjukkan momentum
+
+66
+00:02:21,381 --> 00:02:24,081
+tren dan potensi sinyal beli atau jual.
+
+67
+00:02:24,158 --> 00:02:25,700
+Terdiri dari empat
+
+68
+00:02:25,701 --> 00:02:26,547
+komponen.
+
+69
+00:02:26,606 --> 00:02:29,547
+Garis MACD yang merupakan garis biru.
+
+70
+00:02:29,625 --> 00:02:30,240
+Rata-rata
+
+71
+00:02:30,241 --> 00:02:33,009
+bergerak yang lebih cepat biasanya 12 periode.
+
+72
+00:02:33,091 --> 00:02:34,801
+Jalur sinyal yang
+
+73
+00:02:34,801 --> 00:02:36,210
+merupakan jalur oranye.
+
+74
+00:02:36,284 --> 00:02:38,880
+Rata-rata bergerak yang lebih lambat biasanya
+
+75
+00:02:38,881 --> 00:02:39,353
+26 periode.
+
+76
+00:02:39,420 --> 00:02:42,320
+Selanjutnya kita memiliki histogram yang
+
+77
+00:02:42,321 --> 00:02:44,373
+menunjukkan perbedaan antara dua garis.
+
+78
+00:02:44,434 --> 00:02:45,520
+Ini membantu memvisualisasikan
+
+79
+00:02:45,521 --> 00:02:46,267
+momentum.
+
+80
+00:02:46,328 --> 00:02:48,587
+Dan akhirnya garis nol.
+
+81
+00:02:48,671 --> 00:02:50,080
+Titik tengah yang
+
+82
+00:02:50,081 --> 00:02:52,413
+memisahkan momentum bullish dan bearish.
+
+83
+00:02:52,471 --> 00:02:53,520
+Apa yang kami cari
+
+84
+00:02:53,521 --> 00:02:55,831
+di sini adalah crossover MacD.
+
+85
+00:02:55,990 --> 00:02:58,140
+Ketika garis max D melintasi
+
+86
+00:02:58,141 --> 00:03:00,735
+di atas garis sinyal, itu adalah sinyal bullish.
+
+87
+00:03:00,791 --> 00:03:01,580
+Ketika garis max
+
+88
+00:03:01,581 --> 00:03:05,021
+D melintasi di bawah garis sinyal, itu adalah sinyal bearish.
+
+89
+00:03:05,021 --> 00:03:08,861
+Itu mungkin terdengar seperti banyak tetapi jangan khawatir, setelah
+
+90
+00:03:08,861 --> 00:03:11,117
+Anda melihatnya beraksi, semuanya akan klik.
+
+91
+00:03:11,185 --> 00:03:12,620
+Jadi, mari kita terjun ke
+
+92
+00:03:12,621 --> 00:03:15,581
+grafik nyata dan saya akan menunjukkan kepada Anda cara menerapkan
+
+93
+00:03:15,581 --> 00:03:19,068
+langkah demi langkah ini dari melihat tren hingga mengambil entri.
+
+94
+00:03:19,134 --> 00:03:19,660
+Harga membentuk
+
+95
+00:03:19,661 --> 00:03:21,903
+tertinggi yang lebih tinggi dan terendah yang lebih tinggi.
+
+96
+00:03:21,962 --> 00:03:23,260
+Jadi, kita dapat melihat dengan
+
+97
+00:03:23,261 --> 00:03:25,287
+jelas bahwa kita sedang dalam tren naik.
+
+98
+00:03:25,368 --> 00:03:27,880
+Harga di atas dua EMA yang
+
+99
+00:03:27,881 --> 00:03:31,784
+berarti kita hanya mencari posisi buy atau long.
+
+100
+00:03:31,851 --> 00:03:32,120
+Sekarang,
+
+101
+00:03:32,121 --> 00:03:35,628
+untuk aturan nomor tiga, konfirmasi MacD.
+
+102
+00:03:35,704 --> 00:03:37,000
+Kami melihat
+
+103
+00:03:37,001 --> 00:03:40,035
+crossover MacD bullish terjadi di bawah garis nol.
+
+104
+00:03:40,101 --> 00:03:40,760
+Itulah sinyal
+
+105
+00:03:40,761 --> 00:03:42,457
+kita untuk memasuki perdagangan.
+
+106
+00:03:42,527 --> 00:03:45,000
+Kami mengambil posisi long, menempatkan
+
+107
+00:03:45,001 --> 00:03:48,521
+stop loss tepat di bawah ayunan rendah baru-baru ini dan mengatur
+
+108
+00:03:48,521 --> 00:03:51,793
+take profit kami pada dua kali jarak stop loss.
+
+109
+00:03:51,868 --> 00:03:52,760
+Itu adalah
+
+110
+00:03:52,761 --> 00:03:53,230
+pengaturan 2 R.
+
+111
+00:03:53,296 --> 00:03:56,124
+Sekarang, mari kita lihat contoh lainnya.
+
+112
+00:03:56,203 --> 00:03:57,220
+Sekali lagi, harga
+
+113
+00:03:57,221 --> 00:04:00,741
+mencetak tertinggi lebih tinggi dan terendah lebih tinggi sehingga kami masih
+
+114
+00:04:00,741 --> 00:04:01,606
+dalam tren naik.
+
+115
+00:04:01,684 --> 00:04:05,380
+Harga di atas 200 EMA mengonfirmasikan bahwa kami
+
+116
+00:04:05,381 --> 00:04:07,381
+hanya tertarik pada posisi long.
+
+117
+00:04:07,518 --> 00:04:09,380
+Kemudian kita melihat sebuah lintasan
+
+118
+00:04:09,381 --> 00:04:10,043
+MACD bullish.
+
+119
+00:04:10,109 --> 00:04:13,220
+Tapi perhatikan itu terjadi di atas garis nol.
+
+120
+00:04:13,221 --> 00:04:14,330
+Itu bendera merah.
+
+121
+00:04:14,392 --> 00:04:16,980
+Menurut aturan kami, kami hanya membutuhkan waktu
+
+122
+00:04:16,981 --> 00:04:20,821
+lama ketika crossover MACD terjadi di bawah garis nol, jadi kami melewatkan
+
+123
+00:04:20,821 --> 00:04:21,983
+yang ini dan menunggu.
+
+124
+00:04:22,047 --> 00:04:24,500
+Beberapa saat kemudian crossover bullish
+
+125
+00:04:24,501 --> 00:04:26,952
+lain muncul dan kali ini berada di bawah garis nol.
+
+126
+00:04:27,003 --> 00:04:27,360
+Pengaturan
+
+127
+00:04:27,361 --> 00:04:27,792
+yang sempurna.
+
+128
+00:04:27,864 --> 00:04:31,600
+Semua kondisi sejalan sehingga kita masuk lama, tetapkan stop
+
+129
+00:04:31,601 --> 00:04:35,041
+loss di bawah low baru-baru ini dan bertujuan untuk take profit dua R.
+
+130
+00:04:35,041 --> 00:04:38,721
+Jadi, seperti yang Anda lihat, strategi bekerja persis seperti
+
+131
+00:04:38,721 --> 00:04:42,001
+yang kita inginkan tetapi kita masih bisa membuat strategi menjadi
+
+132
+00:04:42,001 --> 00:04:42,425
+lebih baik.
+
+133
+00:04:42,486 --> 00:04:45,520
+Dengan menambahkan satu konfirmasi lagi untuk membawa pengaturan
+
+134
+00:04:45,521 --> 00:04:46,601
+ke tingkat berikutnya.
+
+135
+00:04:46,661 --> 00:04:49,121
+Sesuatu yang menyaring sinyal palsu.
+
+136
+00:04:49,121 --> 00:04:52,881
+Kami cukup menambahkan 20 EMA ke grafik dan melihat bagaimana
+
+137
+00:04:52,881 --> 00:04:55,025
+harga bereaksi di sekitar garis itu.
+
+138
+00:04:55,168 --> 00:04:56,740
+Ini menjadi konfirmasi
+
+139
+00:04:56,741 --> 00:04:57,625
+terakhir kami.
+
+140
+00:04:57,665 --> 00:04:58,986
+Sangat sederhana.
+
+141
+00:04:59,055 --> 00:05:00,620
+Ketika harga di atas
+
+142
+00:05:00,621 --> 00:05:03,954
+garis 20 EMA, itu menegaskan tren naik.
+
+143
+00:05:04,028 --> 00:05:04,620
+Ketika
+
+144
+00:05:04,621 --> 00:05:07,741
+harga di bawah 20 rata-rata pergerakan eksponen, itu
+
+145
+00:05:07,741 --> 00:05:09,085
+menegaskan tren turun.
+
+146
+00:05:09,149 --> 00:05:11,581
+Sekarang, biarkan saya menunjukkan salah satu perdagangan
+
+147
+00:05:11,581 --> 00:05:15,344
+terakhir saya dan memandu Anda melalui keempat aturan langkah demi langkah.
+
+148
+00:05:15,410 --> 00:05:15,740
+Harga
+
+149
+00:05:15,741 --> 00:05:18,781
+membentuk level tertinggi yang lebih rendah dan terendah yang berarti
+
+150
+00:05:18,781 --> 00:05:20,560
+kita jelas dalam tren menurun.
+
+151
+00:05:20,605 --> 00:05:23,190
+Harga juga di bawah 200 EMA.
+
+152
+00:05:23,268 --> 00:05:23,500
+Jadi,
+
+153
+00:05:23,501 --> 00:05:25,967
+kami hanya mencari pengaturan pendek.
+
+154
+00:05:26,034 --> 00:05:27,500
+Selanjutnya, MACD menunjukkan
+
+155
+00:05:27,501 --> 00:05:29,841
+crossover bearish di atas garis nol.
+
+156
+00:05:29,901 --> 00:05:30,861
+Itu adalah konfirmasi
+
+157
+00:05:30,861 --> 00:05:35,581
+ketiga kami untuk mencari penjualan dan akhirnya lilin ditutup di
+
+158
+00:05:35,581 --> 00:05:39,901
+bawah 20 EMA yang menunjukkan penjual mendapatkan kekuatan itu sinyal
+
+159
+00:05:39,901 --> 00:05:44,061
+masuk kami jadi saya mengambil posisi short tempat stop loss saya
+
+160
+00:05:44,061 --> 00:05:47,581
+tepat di atas tertinggi baru-baru ini dan bertarget dua kali risiko
+
+161
+00:05:47,581 --> 00:05:52,301
+saya untuk take profit perdagangan dua R yang percaya diri bersih jadi
+
+162
+00:05:52,301 --> 00:05:56,061
+sekarang Anda punya strategi yang sederhana kuat dan dapat diulang
+
+163
+00:05:56,061 --> 00:05:58,701
+bahkan jika Anda baru memulai

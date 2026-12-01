@@ -1,0 +1,26 @@
+{
+  "index": 397,
+  "creator": "Elijah Gold",
+  "url": "https://www.facebook.com/share/r/1EFeCxdePk/",
+  "group": "9:16 AM (17)",
+  "directory": "397-elijah-gold-1EFeCxdePk",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 2,
+  "last_attempt_at": "2026-11-15T13:24:11.325351+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 325976,
+    "sha256": "88a2a68ffdeb0c4b8fc6349c3437145ee0a11ef1e398e29c58729ab7bfc8bc31",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:32:59.518431+00:00"
+  },
+  "title": "56K views · 447 reactions | Xauusd #forextrading #XAUUSD #xauusdgold #goldsignals #forextrader #forexlifestyle #TELEGRAM #MT5 #forexforbeginners #forex #forexmentor | Elijah Gold",
+  "video_id": "2294919414638076",
+  "duration": 22.276,
+  "resolved_url": "https://m.facebook.com/watch/?v=2294919414638076&_rdr",
+  "recovery": "Alternate SD stream passed full decode; invalid original retained separately.",
+  "metadata_file": "video-retry-sd.info.json",
+  "reviewed_at": "2026-11-15T20:18:57.343376+00:00",
+  "review_method": "manual synthesis of the complete saved transcript and caption with inspection of original chart frames; OCR checked against the images where material"
+}

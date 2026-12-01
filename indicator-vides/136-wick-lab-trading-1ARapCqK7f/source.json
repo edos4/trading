@@ -1,0 +1,24 @@
+{
+  "index": 136,
+  "creator": "Wick Lab Trading",
+  "url": "https://www.facebook.com/share/r/1ARapCqK7f/",
+  "group": "8:47 AM (17)",
+  "directory": "136-wick-lab-trading-1ARapCqK7f",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:09:21.486025+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 5850758,
+    "sha256": "72982b6de2e6e32fb82832c6f5d3b5247dd16781e838872bdf1843560a3354eb",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:09:29.474044+00:00"
+  },
+  "title": "Day Trading Strategy",
+  "video_id": "1598101891226328",
+  "duration": 51.285,
+  "resolved_url": "https://m.facebook.com/watch/?v=1598101891226328&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.273297+00:00",
+  "review_method": "manual inspection of sampled original frames, chart labels, and the short promotional narration"
+}

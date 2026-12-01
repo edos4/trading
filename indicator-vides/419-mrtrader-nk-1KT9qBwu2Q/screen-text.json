@@ -1,0 +1,633 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "TYPES OF BULLISH",
+          "confidence": 0.9682
+        },
+        {
+          "text": "ORDER BLOCK RETEST",
+          "confidence": 0.9634
+        },
+        {
+          "text": "1. CONTINUATION PATTERN",
+          "confidence": 0.8663
+        },
+        {
+          "text": "CONTINUATION",
+          "confidence": 0.9567
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.8833
+        },
+        {
+          "text": "CONTINUATION |",
+          "confidence": 0.8981
+        },
+        {
+          "text": "DEMAND ZONE",
+          "confidence": 0.9655
+        },
+        {
+          "text": "2. CONSOLIDATION",
+          "confidence": 0.9668
+        },
+        {
+          "text": "CONSOLIDATION",
+          "confidence": 0.9619
+        },
+        {
+          "text": "CONSOLIDATION",
+          "confidence": 0.9628
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.938
+        },
+        {
+          "text": "3. BUY-SIDE LIQUIDITY",
+          "confidence": 0.8996
+        },
+        {
+          "text": "BUY-SIDE LIQUIDITY",
+          "confidence": 0.947
+        },
+        {
+          "text": "BUY-SIDE",
+          "confidence": 0.9166
+        },
+        {
+          "text": "|",
+          "confidence": 0.8701
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.7595
+        },
+        {
+          "text": "MrTraderNK",
+          "confidence": 0.8983
+        }
+      ]
+    },
+    {
+      "seconds": 1.12,
+      "frame": "01-0001.12s.jpg",
+      "lines": [
+        {
+          "text": "TYPES OF BULLISH",
+          "confidence": 0.9661
+        },
+        {
+          "text": "ORDER BLOCK RETEST",
+          "confidence": 0.9647
+        },
+        {
+          "text": "CONTINUATION PATTERN",
+          "confidence": 0.9651
+        },
+        {
+          "text": "CONTINUATION",
+          "confidence": 0.9549
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9329
+        },
+        {
+          "text": "DEMAND ZONE",
+          "confidence": 0.9696
+        },
+        {
+          "text": "2. CONSOLIDATION",
+          "confidence": 0.9671
+        },
+        {
+          "text": "CONSOLIDATION",
+          "confidence": 0.9581
+        },
+        {
+          "text": "CONSOLIDATION",
+          "confidence": 0.9687
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.946
+        },
+        {
+          "text": "3. BUY-SIDE LIQUIDITY",
+          "confidence": 0.8715
+        },
+        {
+          "text": "BUY-SIDE LIQUIDITY",
+          "confidence": 0.9485
+        },
+        {
+          "text": "BUY-SIDE",
+          "confidence": 0.9197
+        },
+        {
+          "text": "BOs",
+          "confidence": 0.7729
+        },
+        {
+          "text": "|",
+          "confidence": 0.8893
+        },
+        {
+          "text": "MrTraderNK",
+          "confidence": 0.8991
+        }
+      ]
+    },
+    {
+      "seconds": 2.24,
+      "frame": "02-0002.24s.jpg",
+      "lines": [
+        {
+          "text": "TYPES OF BULLISH",
+          "confidence": 0.9671
+        },
+        {
+          "text": "ORDER BLOCK RETEST",
+          "confidence": 0.9645
+        },
+        {
+          "text": "CONTINUATION PATTERN",
+          "confidence": 0.964
+        },
+        {
+          "text": "CONTINUATION",
+          "confidence": 0.9559
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9166
+        },
+        {
+          "text": "CONTINUATION |",
+          "confidence": 0.8834
+        },
+        {
+          "text": "DEMAND ZONE",
+          "confidence": 0.9695
+        },
+        {
+          "text": "2. CONSOLIDATION",
+          "confidence": 0.9665
+        },
+        {
+          "text": "CONSOLIDATION",
+          "confidence": 0.9633
+        },
+        {
+          "text": "CONSOLIDATION",
+          "confidence": 0.9674
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9334
+        },
+        {
+          "text": "3. BUY-SIDE LIQUIDITY",
+          "confidence": 0.9225
+        },
+        {
+          "text": "BUY-SIDE LIQUIDITY",
+          "confidence": 0.9474
+        },
+        {
+          "text": "BUY-SIDE LIQUIDITY",
+          "confidence": 0.9357
+        },
+        {
+          "text": "|",
+          "confidence": 0.8933
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.7406
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9332
+        },
+        {
+          "text": "|",
+          "confidence": 0.8994
+        },
+        {
+          "text": "i",
+          "confidence": 0.5965
+        },
+        {
+          "text": "|",
+          "confidence": 0.6679
+        },
+        {
+          "text": "MrTraderNK",
+          "confidence": 0.8695
+        }
+      ]
+    },
+    {
+      "seconds": 3.36,
+      "frame": "03-0003.36s.jpg",
+      "lines": [
+        {
+          "text": "TYPES OF BULLISH",
+          "confidence": 0.9671
+        },
+        {
+          "text": "ORDER BLOCK RETEST",
+          "confidence": 0.9635
+        },
+        {
+          "text": "CONTINUATION PATTERN",
+          "confidence": 0.9647
+        },
+        {
+          "text": "CONTINUATION",
+          "confidence": 0.9582
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9216
+        },
+        {
+          "text": "CONTINUATION |",
+          "confidence": 0.9077
+        },
+        {
+          "text": "DEMAND ZONE",
+          "confidence": 0.9695
+        },
+        {
+          "text": "2. CONSOLIDATION",
+          "confidence": 0.9666
+        },
+        {
+          "text": "CONSOLIDATION",
+          "confidence": 0.9626
+        },
+        {
+          "text": "CONSOLIDATION",
+          "confidence": 0.9683
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.907
+        },
+        {
+          "text": "3. BUY-SIDE LIQUIDITY",
+          "confidence": 0.9041
+        },
+        {
+          "text": "BUY-SIDE LIQUIDITY",
+          "confidence": 0.9474
+        },
+        {
+          "text": "BUY-SIDE",
+          "confidence": 0.9223
+        },
+        {
+          "text": "|",
+          "confidence": 0.9071
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.7792
+        },
+        {
+          "text": "|",
+          "confidence": 0.5505
+        },
+        {
+          "text": "MrTraderNK",
+          "confidence": 0.8772
+        }
+      ]
+    },
+    {
+      "seconds": 4.49,
+      "frame": "04-0004.49s.jpg",
+      "lines": [
+        {
+          "text": "TYPES OF BULLISH",
+          "confidence": 0.9667
+        },
+        {
+          "text": "ORDER BLOCK RETEST",
+          "confidence": 0.9645
+        },
+        {
+          "text": "1. CONTINUATION PATTERN",
+          "confidence": 0.826
+        },
+        {
+          "text": "CONTINUATION",
+          "confidence": 0.9544
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.928
+        },
+        {
+          "text": "CONTINUATION |",
+          "confidence": 0.8785
+        },
+        {
+          "text": "DEMAND ZONE",
+          "confidence": 0.9696
+        },
+        {
+          "text": "2. CONSOLIDATION",
+          "confidence": 0.9668
+        },
+        {
+          "text": "CONSOLIDATION",
+          "confidence": 0.9584
+        },
+        {
+          "text": "CONSOLIDATION",
+          "confidence": 0.9686
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9456
+        },
+        {
+          "text": "3. BUY-SIDE LIQUIDITY",
+          "confidence": 0.8693
+        },
+        {
+          "text": "BUY-SIDE LIQUIDITY",
+          "confidence": 0.9466
+        },
+        {
+          "text": "BUY-SIDE LIQUIDITY",
+          "confidence": 0.9322
+        },
+        {
+          "text": "|",
+          "confidence": 0.9015
+        },
+        {
+          "text": "BOs",
+          "confidence": 0.7425
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.939
+        },
+        {
+          "text": "|",
+          "confidence": 0.9062
+        },
+        {
+          "text": "i",
+          "confidence": 0.6591
+        },
+        {
+          "text": "MrTraderNK",
+          "confidence": 0.8947
+        }
+      ]
+    },
+    {
+      "seconds": 5.61,
+      "frame": "05-0005.61s.jpg",
+      "lines": [
+        {
+          "text": "TYPES OF BULLISH",
+          "confidence": 0.968
+        },
+        {
+          "text": "ORDER BLOCK RETEST",
+          "confidence": 0.9645
+        },
+        {
+          "text": "CONTINUATION PATTERN",
+          "confidence": 0.9651
+        },
+        {
+          "text": "CONTINUATION",
+          "confidence": 0.9578
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9381
+        },
+        {
+          "text": "CONTINUATION |",
+          "confidence": 0.8989
+        },
+        {
+          "text": "DEMAND ZONE",
+          "confidence": 0.9695
+        },
+        {
+          "text": "2. CONSOLIDATION",
+          "confidence": 0.9677
+        },
+        {
+          "text": "CONSOLIDATION",
+          "confidence": 0.9612
+        },
+        {
+          "text": "CONSOLIDATION",
+          "confidence": 0.9676
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9406
+        },
+        {
+          "text": "3. BUY-SIDE LIQUIDITY",
+          "confidence": 0.9096
+        },
+        {
+          "text": "BUY-SIDE LIQUIDITY",
+          "confidence": 0.9339
+        },
+        {
+          "text": "BUY-SIDE",
+          "confidence": 0.9218
+        },
+        {
+          "text": "|",
+          "confidence": 0.9087
+        },
+        {
+          "text": "BOs",
+          "confidence": 0.7399
+        },
+        {
+          "text": "yn",
+          "confidence": 0.6052
+        },
+        {
+          "text": "MrTraderNK",
+          "confidence": 0.8735
+        }
+      ]
+    },
+    {
+      "seconds": 6.73,
+      "frame": "06-0006.73s.jpg",
+      "lines": [
+        {
+          "text": "TYPES OF BULLISH",
+          "confidence": 0.9675
+        },
+        {
+          "text": "ORDER BLOCK RETEST",
+          "confidence": 0.9621
+        },
+        {
+          "text": "CONTINUATION PATTERN",
+          "confidence": 0.9636
+        },
+        {
+          "text": "CONTINUATION",
+          "confidence": 0.9536
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9277
+        },
+        {
+          "text": "CONTINUATION |",
+          "confidence": 0.9082
+        },
+        {
+          "text": "DEMAND ZONE",
+          "confidence": 0.9694
+        },
+        {
+          "text": "2. CONSOLIDATION",
+          "confidence": 0.9668
+        },
+        {
+          "text": "CONSOLIDATION",
+          "confidence": 0.961
+        },
+        {
+          "text": "CONSOLIDATION",
+          "confidence": 0.9684
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9416
+        },
+        {
+          "text": "3. BUY-SIDE LIQUIDITY",
+          "confidence": 0.8983
+        },
+        {
+          "text": "BUY-SIDE LIQUIDITY",
+          "confidence": 0.9453
+        },
+        {
+          "text": "BUY-SIDE",
+          "confidence": 0.9232
+        },
+        {
+          "text": "|",
+          "confidence": 0.9133
+        },
+        {
+          "text": "BOs",
+          "confidence": 0.7608
+        },
+        {
+          "text": "|",
+          "confidence": 0.5545
+        },
+        {
+          "text": "MrTraderNK",
+          "confidence": 0.9022
+        }
+      ]
+    },
+    {
+      "seconds": 7.85,
+      "frame": "07-0007.85s.jpg",
+      "lines": [
+        {
+          "text": "TYPES OF BULLISH",
+          "confidence": 0.9659
+        },
+        {
+          "text": "ORDER BLOCK RETEST",
+          "confidence": 0.965
+        },
+        {
+          "text": "CONTINUATION PATTERN",
+          "confidence": 0.9655
+        },
+        {
+          "text": "CONTINUATION",
+          "confidence": 0.956
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9273
+        },
+        {
+          "text": "CONTINUATION |",
+          "confidence": 0.9148
+        },
+        {
+          "text": "DEMAND ZONE",
+          "confidence": 0.9688
+        },
+        {
+          "text": "2. CONSOLIDATION",
+          "confidence": 0.9671
+        },
+        {
+          "text": "CONSOLIDATION",
+          "confidence": 0.9606
+        },
+        {
+          "text": "CONSOLIDATION",
+          "confidence": 0.9687
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9362
+        },
+        {
+          "text": "3. BUY-SIDE LIQUIDITY",
+          "confidence": 0.9035
+        },
+        {
+          "text": "BUY-SIDE LIQUIDITY",
+          "confidence": 0.944
+        },
+        {
+          "text": "BUY-SIDE",
+          "confidence": 0.9246
+        },
+        {
+          "text": "|",
+          "confidence": 0.8896
+        },
+        {
+          "text": "BOs",
+          "confidence": 0.7519
+        },
+        {
+          "text": "MrTraderNK",
+          "confidence": 0.8905
+        }
+      ]
+    }
+  ]
+}

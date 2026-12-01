@@ -1,0 +1,397 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Indicators, metrics, and strategies",
+          "confidence": 0.9534
+        },
+        {
+          "text": "FAVORITES",
+          "confidence": 0.9622
+        },
+        {
+          "text": "® Scalper Pro v4.1 [",
+          "confidence": 0.8204
+        },
+        {
+          "text": "MY SCRIPTS",
+          "confidence": 0.9023
+        },
+        {
+          "text": "Scalper Pro v4",
+          "confidence": 0.9452
+        },
+        {
+          "text": "cay",
+          "confidence": 0.7703
+        },
+        {
+          "text": "J",
+          "confidence": 0.9374
+        },
+        {
+          "text": "5m Scalper Pr",
+          "confidence": 0.8901
+        },
+        {
+          "text": "every",
+          "confidence": 0.909
+        },
+        {
+          "text": "Technicals",
+          "confidence": 0.6717
+        },
+        {
+          "text": "di] Fundamentals",
+          "confidence": 0.7947
+        },
+        {
+          "text": "Editors' picks",
+          "confidence": 0.8213
+        },
+        {
+          "text": "Zi] Top",
+          "confidence": 0.6946
+        },
+        {
+          "text": "®",
+          "confidence": 0.6971
+        }
+      ]
+    },
+    {
+      "seconds": 2.09,
+      "frame": "01-0002.09s.jpg",
+      "lines": [
+        {
+          "text": "and strategies",
+          "confidence": 0.9652
+        },
+        {
+          "text": "FAVORITES",
+          "confidence": 0.9592
+        },
+        {
+          "text": "Scalper Pro v4.1 [Z",
+          "confidence": 0.8127
+        },
+        {
+          "text": ")",
+          "confidence": 0.5949
+        },
+        {
+          "text": "MY SCRIPTS",
+          "confidence": 0.9621
+        },
+        {
+          "text": "Scalper Pro v4 [Test]",
+          "confidence": 0.9508
+        },
+        {
+          "text": "bjust deleted",
+          "confidence": 0.9332
+        },
+        {
+          "text": "every.",
+          "confidence": 0.9298
+        },
+        {
+          "text": "Scalper v4 (Kalman + VWMA Z",
+          "confidence": 0.8822
+        }
+      ]
+    },
+    {
+      "seconds": 4.18,
+      "frame": "02-0004.18s.jpg",
+      "lines": [
+        {
+          "text": "—",
+          "confidence": 0.7931
+        },
+        {
+          "text": "I just deleted",
+          "confidence": 0.8247
+        },
+        {
+          "text": "every other indicator",
+          "confidence": 0.9613
+        }
+      ]
+    },
+    {
+      "seconds": 6.26,
+      "frame": "03-0006.26s.jpg",
+      "lines": [
+        {
+          "text": "| just deleted",
+          "confidence": 0.9075
+        },
+        {
+          "text": "indicator",
+          "confidence": 0.9622
+        },
+        {
+          "text": "Bev",
+          "confidence": 0.6915
+        },
+        {
+          "text": "=",
+          "confidence": 0.939
+        }
+      ]
+    },
+    {
+      "seconds": 8.35,
+      "frame": "04-0008.35s.jpg",
+      "lines": [
+        {
+          "text": "just deleted",
+          "confidence": 0.9682
+        },
+        {
+          "text": "every other indicator",
+          "confidence": 0.6903
+        }
+      ]
+    },
+    {
+      "seconds": 10.44,
+      "frame": "05-0010.44s.jpg",
+      "lines": [
+        {
+          "text": "ir",
+          "confidence": 0.8037
+        },
+        {
+          "text": "| just deleted",
+          "confidence": 0.8796
+        },
+        {
+          "text": "ever",
+          "confidence": 0.9667
+        },
+        {
+          "text": "y other,indicator",
+          "confidence": 0.886
+        },
+        {
+          "text": "It?",
+          "confidence": 0.6738
+        }
+      ]
+    },
+    {
+      "seconds": 12.53,
+      "frame": "06-0012.53s.jpg",
+      "lines": [
+        {
+          "text": "Position",
+          "confidence": 0.9282
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9671
+        },
+        {
+          "text": "-",
+          "confidence": 0.6917
+        },
+        {
+          "text": "5,4",
+          "confidence": 0.9645
+        },
+        {
+          "text": "Stop Loss",
+          "confidence": 0.9665
+        },
+        {
+          "text": "PERFORMANCE",
+          "confidence": 0.9523
+        },
+        {
+          "text": "5,3",
+          "confidence": 0.9651
+        },
+        {
+          "text": "Prof. Factor",
+          "confidence": 0.9474
+        },
+        {
+          "text": "4.23 GOOD",
+          "confidence": 0.8233
+        },
+        {
+          "text": "every other indicator",
+          "confidence": 0.9641
+        },
+        {
+          "text": "5,",
+          "confidence": 0.9101
+        },
+        {
+          "text": "5,",
+          "confidence": 0.7764
+        },
+        {
+          "text": "4,90",
+          "confidence": 0.9608
+        },
+        {
+          "text": "at i\"",
+          "confidence": 0.5817
+        },
+        {
+          "text": "‘",
+          "confidence": 0.6759
+        },
+        {
+          "text": "4,80",
+          "confidence": 0.8406
+        },
+        {
+          "text": "4,600",
+          "confidence": 0.9153
+        },
+        {
+          "text": "4,400.",
+          "confidence": 0.9358
+        },
+        {
+          "text": "4,300.",
+          "confidence": 0.9409
+        }
+      ]
+    },
+    {
+      "seconds": 14.62,
+      "frame": "07-0014.62s.jpg",
+      "lines": [
+        {
+          "text": "MARKET STi",
+          "confidence": 0.8716
+        },
+        {
+          "text": "BEAR ON",
+          "confidence": 0.8392
+        },
+        {
+          "text": "39.6 STRONG",
+          "confidence": 0.9546
+        },
+        {
+          "text": "5,600.00",
+          "confidence": 0.9674
+        },
+        {
+          "text": "401 BEAR",
+          "confidence": 0.8
+        },
+        {
+          "text": "EP",
+          "confidence": 0.85
+        },
+        {
+          "text": "TOR",
+          "confidence": 0.662
+        },
+        {
+          "text": "5,500.00",
+          "confidence": 0.9675
+        },
+        {
+          "text": "5,400.00",
+          "confidence": 0.9458
+        },
+        {
+          "text": "justdeleted",
+          "confidence": 0.8079
+        },
+        {
+          "text": "5,300.00",
+          "confidence": 0.9644
+        },
+        {
+          "text": "every other",
+          "confidence": 0.9684
+        },
+        {
+          "text": "5,100.00",
+          "confidence": 0.9575
+        },
+        {
+          "text": "5,000.00",
+          "confidence": 0.9644
+        },
+        {
+          "text": "4,900.00",
+          "confidence": 0.9489
+        },
+        {
+          "text": "4,800.00",
+          "confidence": 0.9578
+        },
+        {
+          "text": "4,700.00",
+          "confidence": 0.9382
+        },
+        {
+          "text": "4,600.00",
+          "confidence": 0.9527
+        },
+        {
+          "text": "4,500.00",
+          "confidence": 0.9516
+        },
+        {
+          "text": "4,400.00",
+          "confidence": 0.9522
+        },
+        {
+          "text": "4,300.00",
+          "confidence": 0.9661
+        },
+        {
+          "text": "4,200.00",
+          "confidence": 0.9595
+        },
+        {
+          "text": "4,100.00",
+          "confidence": 0.967
+        },
+        {
+          "text": "17",
+          "confidence": 0.9595
+        },
+        {
+          "text": "18",
+          "confidence": 0.9689
+        },
+        {
+          "text": "19",
+          "confidence": 0.9638
+        },
+        {
+          "text": "20",
+          "confidence": 0.9681
+        },
+        {
+          "text": "21",
+          "confidence": 0.9636
+        },
+        {
+          "text": "24",
+          "confidence": 0.9689
+        },
+        {
+          "text": "®",
+          "confidence": 0.7472
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0004.96] This simple but very effective trading strategy makes over 500% profit.
+[0004.96–0008.48] First you have to go to Trading View and add two indicators.
+[0008.48–0010.64] The first is Follow Line Indicator.
+[0010.64–0014.56] Then add the Angle Attack Follow Line and the setup will be ready for using.
+[0014.56–0016.88] You should look for candles under the red line.
+[0016.88–0021.12] When that happens the indicator gives an add signal right after the sell signal.
+[0021.12–0025.36] This is the perfect opportunity to place a stop-loss on the recent swing high
+[0025.36–0026.80] and aim for take profits.

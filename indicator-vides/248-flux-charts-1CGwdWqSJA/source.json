@@ -1,0 +1,24 @@
+{
+  "index": 248,
+  "creator": "Flux Charts",
+  "url": "https://www.facebook.com/share/r/1CGwdWqSJA/",
+  "group": "9:07 AM (16)",
+  "directory": "248-flux-charts-1CGwdWqSJA",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:12:57.247805+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 3272198,
+    "sha256": "096b0f76e46bce8be10d32f9a989a2f64536ca7e41505a259ece3cfb619f8167",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:13:03.842236+00:00"
+  },
+  "title": "13K views · 143 reactions | This FREE Opening Range Breakout is OVERPOWERED | Flux Charts",
+  "video_id": "1066841799017976",
+  "duration": 46.826,
+  "resolved_url": "https://m.facebook.com/watch/?v=1066841799017976&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.302627+00:00",
+  "review_method": "manual synthesis of complete machine transcript, caption and original chart evidence"
+}

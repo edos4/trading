@@ -1,0 +1,181 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.8762
+        },
+        {
+          "text": "mf",
+          "confidence": 0.6059
+        },
+        {
+          "text": "te",
+          "confidence": 0.6103
+        },
+        {
+          "text": "fs",
+          "confidence": 0.825
+        }
+      ]
+    },
+    {
+      "seconds": 1.84,
+      "frame": "01-0001.84s.jpg",
+      "lines": [
+        {
+          "text": "aN",
+          "confidence": 0.5775
+        },
+        {
+          "text": "er",
+          "confidence": 0.5615
+        },
+        {
+          "text": "a",
+          "confidence": 0.6587
+        },
+        {
+          "text": "At",
+          "confidence": 0.6275
+        }
+      ]
+    },
+    {
+      "seconds": 3.68,
+      "frame": "02-0003.68s.jpg",
+      "lines": [
+        {
+          "text": "s?",
+          "confidence": 0.5862
+        },
+        {
+          "text": "&",
+          "confidence": 0.7346
+        },
+        {
+          "text": ">",
+          "confidence": 0.7394
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6829
+        },
+        {
+          "text": "at",
+          "confidence": 0.8318
+        },
+        {
+          "text": "foe",
+          "confidence": 0.6476
+        }
+      ]
+    },
+    {
+      "seconds": 5.52,
+      "frame": "03-0005.52s.jpg",
+      "lines": [
+        {
+          "text": ">",
+          "confidence": 0.7279
+        },
+        {
+          "text": "}",
+          "confidence": 0.6204
+        },
+        {
+          "text": "aX",
+          "confidence": 0.6399
+        }
+      ]
+    },
+    {
+      "seconds": 7.37,
+      "frame": "04-0007.37s.jpg",
+      "lines": [
+        {
+          "text": "—",
+          "confidence": 0.6285
+        },
+        {
+          "text": "fu",
+          "confidence": 0.5525
+        },
+        {
+          "text": "\\",
+          "confidence": 0.7957
+        },
+        {
+          "text": "a",
+          "confidence": 0.5534
+        }
+      ]
+    },
+    {
+      "seconds": 9.21,
+      "frame": "05-0009.21s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.8016
+        },
+        {
+          "text": "i,",
+          "confidence": 0.5732
+        }
+      ]
+    },
+    {
+      "seconds": 11.05,
+      "frame": "06-0011.05s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.8001
+        }
+      ]
+    },
+    {
+      "seconds": 12.89,
+      "frame": "07-0012.89s.jpg",
+      "lines": [
+        {
+          "text": "7",
+          "confidence": 0.741
+        },
+        {
+          "text": "|",
+          "confidence": 0.6307
+        },
+        {
+          "text": "\\e",
+          "confidence": 0.7356
+        },
+        {
+          "text": "ay",
+          "confidence": 0.5967
+        },
+        {
+          "text": "NEL,",
+          "confidence": 0.6748
+        },
+        {
+          "text": "eS",
+          "confidence": 0.5681
+        },
+        {
+          "text": "ay",
+          "confidence": 0.5826
+        },
+        {
+          "text": "i",
+          "confidence": 0.6285
+        }
+      ]
+    }
+  ]
+}

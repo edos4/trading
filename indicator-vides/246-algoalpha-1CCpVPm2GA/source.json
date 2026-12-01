@@ -1,0 +1,24 @@
+{
+  "index": 246,
+  "creator": "AlgoAlpha",
+  "url": "https://www.facebook.com/share/r/1CCpVPm2GA/",
+  "group": "9:07 AM (16)",
+  "directory": "246-algoalpha-1CCpVPm2GA",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:12:55.738028+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 989332,
+    "sha256": "78b78006822d3000c9758ecea725fd8811b92773af274e75121f9b8658a35667",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:12:59.351540+00:00"
+  },
+  "title": "37K views · 490 reactions | This Free Indicator Finds Reversals Before The move | AlgoAlpha",
+  "video_id": "1401512045508976",
+  "duration": 16.789,
+  "resolved_url": "https://m.facebook.com/watch/?v=1401512045508976&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.302049+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

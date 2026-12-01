@@ -1,0 +1,150 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:06:08.874178+00:00",
+  "language": "en",
+  "language_probability": 0.9987775683403015,
+  "duration": 126.1308125,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 10.77,
+      "text": "Would you buy or sell? You have five seconds to decide. All right, your time is up.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 11.49,
+      "end": 19.09,
+      "text": "Now let's analyze it step by step. First of all, as I always say, understanding price in",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 19.09,
+      "end": 27.01,
+      "text": "market structure is key in trading. Here's why. Here, price made a lower low than a lower high,",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 27.57,
+      "end": 33.97,
+      "text": "and then another minor lower high before this recent lower low. After that lower low formed,",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 33.97,
+      "end": 41.73,
+      "text": "price pushed up impulsively and broke the previous lower highs. That break signals a market structure",
+      "avg_logprob": -0.086,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 41.73,
+      "end": 48.61,
+      "text": "shift from bearish to potential bullish. Now where anticipating price will form a higher low,",
+      "avg_logprob": -0.086,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 49.17,
+      "end": 54.93,
+      "text": "so it can continue upward. Since the bearish structure was broken, a bullish structure is",
+      "avg_logprob": -0.086,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 54.93,
+      "end": 61.65,
+      "text": "the next expectation. At current price, we're seeing a reaction at a very significant area.",
+      "avg_logprob": -0.086,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 61.65,
+      "end": 66.81,
+      "text": "What makes a zone important? There's a breaker block here that lines up",
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.112
+    },
+    {
+      "start": 66.81,
+      "end": 71.97,
+      "text": "perfectly with a fair value gap. After price taps back into that zone and",
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.112
+    },
+    {
+      "start": 71.97,
+      "end": 78.85,
+      "text": "rejects it, we take the trade. Place stop loss below the breaker block and set",
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.112
+    },
+    {
+      "start": 78.85,
+      "end": 86.25,
+      "text": "take profit at a 1 to 2 risk to reward ratio. As you can see, take profit got",
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.112
+    },
+    {
+      "start": 86.25,
+      "end": 91.89,
+      "text": "hit. These videos I'm making aren't for you to just open your chart, look for",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.205
+    },
+    {
+      "start": 91.89,
+      "end": 97.29,
+      "text": "something similar, and jump into a trade. What I'm actually teaching here is how",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.205
+    },
+    {
+      "start": 97.29,
+      "end": 102.01,
+      "text": "to read price action and market structure properly. That's why I don't",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.205
+    },
+    {
+      "start": 102.01,
+      "end": 107.13,
+      "text": "add timeframes or currency pairs. The goal is for you to understand the",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.205
+    },
+    {
+      "start": 107.13,
+      "end": 112.85,
+      "text": "concepts, not copy setups. Once you really understand market structure,",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.205
+    },
+    {
+      "start": 112.85,
+      "end": 119.45,
+      "text": "you can use top-down analysis. Read the structure from the daily chart down to",
+      "avg_logprob": -0.202,
+      "no_speech_prob": 0.169
+    },
+    {
+      "start": 119.45,
+      "end": 124.61,
+      "text": "the lower timeframes and then look for solid reasons to enter your trades.",
+      "avg_logprob": -0.202,
+      "no_speech_prob": 0.169
+    },
+    {
+      "start": 124.61,
+      "end": 127.97,
+      "text": "Follow for more.",
+      "avg_logprob": -0.202,
+      "no_speech_prob": 0.169
+    }
+  ]
+}

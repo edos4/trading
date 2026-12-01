@@ -1,0 +1,577 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "4,192.000",
+          "confidence": 0.9025
+        },
+        {
+          "text": "4,188.000",
+          "confidence": 0.9198
+        },
+        {
+          "text": "4,184.000",
+          "confidence": 0.9094
+        },
+        {
+          "text": "4,176.000",
+          "confidence": 0.9232
+        },
+        {
+          "text": "4,172.000",
+          "confidence": 0.9164
+        },
+        {
+          "text": "4,168.000",
+          "confidence": 0.9133
+        },
+        {
+          "text": "4,160.000",
+          "confidence": 0.9169
+        },
+        {
+          "text": "4,156.000",
+          "confidence": 0.9242
+        },
+        {
+          "text": "4,152.000",
+          "confidence": 0.9069
+        },
+        {
+          "text": "4,148.000",
+          "confidence": 0.9162
+        },
+        {
+          "text": "7",
+          "confidence": 0.7143
+        },
+        {
+          "text": "4,144.000",
+          "confidence": 0.8858
+        },
+        {
+          "text": "@",
+          "confidence": 0.7191
+        },
+        {
+          "text": "16",
+          "confidence": 0.967
+        },
+        {
+          "text": "06:00",
+          "confidence": 0.9642
+        },
+        {
+          "text": "12:C",
+          "confidence": 0.657
+        },
+        {
+          "text": "15m",
+          "confidence": 0.9525
+        },
+        {
+          "text": "2",
+          "confidence": 0.848
+        }
+      ]
+    },
+    {
+      "seconds": 3.22,
+      "frame": "01-0003.22s.jpg",
+      "lines": [
+        {
+          "text": "=",
+          "confidence": 0.6134
+        },
+        {
+          "text": "=",
+          "confidence": 0.9554
+        },
+        {
+          "text": "co",
+          "confidence": 0.9463
+        },
+        {
+          "text": "|",
+          "confidence": 0.7921
+        },
+        {
+          "text": "Co",
+          "confidence": 0.9649
+        },
+        {
+          "text": "vo",
+          "confidence": 0.9464
+        },
+        {
+          "text": "@",
+          "confidence": 0.7887
+        }
+      ]
+    },
+    {
+      "seconds": 6.44,
+      "frame": "02-0006.44s.jpg",
+      "lines": [
+        {
+          "text": "le confluenc",
+          "confidence": 0.9277
+        },
+        {
+          "text": "ES",
+          "confidence": 0.8166
+        },
+        {
+          "text": "MarkitTick",
+          "confidence": 0.9228
+        },
+        {
+          "text": "COMMUNITY",
+          "confidence": 0.8656
+        },
+        {
+          "text": "®& Triple Confluence N-",
+          "confidence": 0.8132
+        },
+        {
+          "text": "MarkitTick",
+          "confidence": 0.8831
+        },
+        {
+          "text": "Triple Confluence",
+          "confidence": 0.9467
+        },
+        {
+          "text": "harrell.jordon",
+          "confidence": 0.8346
+        },
+        {
+          "text": "Triple &",
+          "confidence": 0.9421
+        },
+        {
+          "text": "SRFXGlobal",
+          "confidence": 0.8869
+        },
+        {
+          "text": "XAUUSD Triple",
+          "confidence": 0.7975
+        },
+        {
+          "text": "yy Quant-Action Pro:",
+          "confidence": 0.8647
+        },
+        {
+          "text": "shadi1982ip:",
+          "confidence": 0.8661
+        },
+        {
+          "text": "Aegis Parabolic",
+          "confidence": 0.9489
+        },
+        {
+          "text": "vy Triple Supertrend",
+          "confidence": 0.8506
+        },
+        {
+          "text": "MarkitTick",
+          "confidence": 0.9011
+        },
+        {
+          "text": "Trinla FMA MTF",
+          "confidence": 0.7679
+        },
+        {
+          "text": "confluenc",
+          "confidence": 0.6639
+        },
+        {
+          "text": "€",
+          "confidence": 0.8519
+        }
+      ]
+    },
+    {
+      "seconds": 9.66,
+      "frame": "03-0009.66s.jpg",
+      "lines": [
+        {
+          "text": "Q 3emas",
+          "confidence": 0.8877
+        },
+        {
+          "text": "COMMUNITY",
+          "confidence": 0.9112
+        },
+        {
+          "text": "jenio",
+          "confidence": 0.8742
+        },
+        {
+          "text": "B",
+          "confidence": 0.8967
+        },
+        {
+          "text": "w",
+          "confidence": 0.6707
+        },
+        {
+          "text": "TheCryptoK::",
+          "confidence": 0.648
+        },
+        {
+          "text": "B",
+          "confidence": 0.8827
+        },
+        {
+          "text": "vw 3 EMAs",
+          "confidence": 0.8237
+        },
+        {
+          "text": "MrPresident",
+          "confidence": 0.9201
+        },
+        {
+          "text": "B",
+          "confidence": 0.862
+        },
+        {
+          "text": "yy 3 EMAs and VWAP",
+          "confidence": 0.841
+        },
+        {
+          "text": "vy 3 EMAs with",
+          "confidence": 0.8764
+        },
+        {
+          "text": "ChrisKaye",
+          "confidence": 0.9238
+        },
+        {
+          "text": "vy EMAs with",
+          "confidence": 0.7848
+        },
+        {
+          "text": "Papadaulat",
+          "confidence": 0.9112
+        },
+        {
+          "text": "|",
+          "confidence": 0.8313
+        },
+        {
+          "text": "ema",
+          "confidence": 0.9602
+        },
+        {
+          "text": "emaa",
+          "confidence": 0.9298
+        },
+        {
+          "text": "wu",
+          "confidence": 0.7073
+        },
+        {
+          "text": "G8",
+          "confidence": 0.6123
+        },
+        {
+          "text": "Ge",
+          "confidence": 0.8077
+        }
+      ]
+    },
+    {
+      "seconds": 12.89,
+      "frame": "04-0012.89s.jpg",
+      "lines": [
+        {
+          "text": "4,200.000",
+          "confidence": 0.9164
+        },
+        {
+          "text": "4,190.000",
+          "confidence": 0.9236
+        },
+        {
+          "text": "{ic",
+          "confidence": 0.5793
+        },
+        {
+          "text": "4,170.000",
+          "confidence": 0.9155
+        },
+        {
+          "text": "> Entry",
+          "confidence": 0.7187
+        },
+        {
+          "text": "4,150.000",
+          "confidence": 0.8926
+        },
+        {
+          "text": "EMA AND BUY APPEARS",
+          "confidence": 0.9538
+        },
+        {
+          "text": "LONG TRADE SETUP",
+          "confidence": 0.9535
+        },
+        {
+          "text": "000",
+          "confidence": 0.9495
+        },
+        {
+          "text": "7",
+          "confidence": 0.7616
+        },
+        {
+          "text": "@",
+          "confidence": 0.7422
+        },
+        {
+          "text": "16",
+          "confidence": 0.9652
+        },
+        {
+          "text": "06:00",
+          "confidence": 0.9681
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9586
+        },
+        {
+          "text": "XAUUSD",
+          "confidence": 0.9229
+        },
+        {
+          "text": "15m",
+          "confidence": 0.9593
+        },
+        {
+          "text": "4",
+          "confidence": 0.5952
+        },
+        {
+          "text": "000",
+          "confidence": 0.7974
+        },
+        {
+          "text": "4",
+          "confidence": 0.6125
+        }
+      ]
+    },
+    {
+      "seconds": 16.11,
+      "frame": "05-0016.11s.jpg",
+      "lines": [
+        {
+          "text": "82,400.0",
+          "confidence": 0.9117
+        },
+        {
+          "text": "82,300.0",
+          "confidence": 0.9254
+        },
+        {
+          "text": "82268",
+          "confidence": 0.8193
+        },
+        {
+          "text": "82,200.0",
+          "confidence": 0.9258
+        },
+        {
+          "text": "82,100.0",
+          "confidence": 0.9198
+        },
+        {
+          "text": "82,000.0",
+          "confidence": 0.9175
+        },
+        {
+          "text": "81,800.0",
+          "confidence": 0.9162
+        },
+        {
+          "text": ")0.0",
+          "confidence": 0.9175
+        },
+        {
+          "text": "SHORT TRADE SETUP",
+          "confidence": 0.9627
+        },
+        {
+          "text": "7",
+          "confidence": 0.7118
+        },
+        {
+          "text": "@",
+          "confidence": 0.7125
+        },
+        {
+          "text": "09:00",
+          "confidence": 0.9679
+        },
+        {
+          "text": "10:00",
+          "confidence": 0.9545
+        },
+        {
+          "text": "11:0",
+          "confidence": 0.9483
+        },
+        {
+          "text": "5m",
+          "confidence": 0.9173
+        },
+        {
+          "text": "4",
+          "confidence": 0.5612
+        },
+        {
+          "text": "000",
+          "confidence": 0.8223
+        }
+      ]
+    },
+    {
+      "seconds": 19.33,
+      "frame": "06-0019.33s.jpg",
+      "lines": [
+        {
+          "text": "82,400.0",
+          "confidence": 0.9198
+        },
+        {
+          "text": "82,300.0",
+          "confidence": 0.9226
+        },
+        {
+          "text": "SL 82268.",
+          "confidence": 0.8669
+        },
+        {
+          "text": "82,200.0",
+          "confidence": 0.9267
+        },
+        {
+          "text": "ls",
+          "confidence": 0.6733
+        },
+        {
+          "text": "82,100.0",
+          "confidence": 0.9259
+        },
+        {
+          "text": "82,000.0",
+          "confidence": 0.9028
+        },
+        {
+          "text": "|",
+          "confidence": 0.7783
+        },
+        {
+          "text": "81,800.0",
+          "confidence": 0.9242
+        },
+        {
+          "text": "EN A AN > SELL APP EARS",
+          "confidence": 0.8685
+        },
+        {
+          "text": ")0.0",
+          "confidence": 0.9145
+        },
+        {
+          "text": "SHORT TRADE SETUP",
+          "confidence": 0.9586
+        },
+        {
+          "text": "7",
+          "confidence": 0.6607
+        },
+        {
+          "text": "09:00",
+          "confidence": 0.9686
+        },
+        {
+          "text": "10:00",
+          "confidence": 0.9644
+        },
+        {
+          "text": "5m",
+          "confidence": 0.8361
+        }
+      ]
+    },
+    {
+      "seconds": 22.55,
+      "frame": "07-0022.55s.jpg",
+      "lines": [
+        {
+          "text": "82,300.0",
+          "confidence": 0.9255
+        },
+        {
+          "text": "82,200.0",
+          "confidence": 0.9248
+        },
+        {
+          "text": "82,113.4",
+          "confidence": 0.919
+        },
+        {
+          "text": "82,000.0",
+          "confidence": 0.9192
+        },
+        {
+          "text": "COMMENT",
+          "confidence": 0.6053
+        },
+        {
+          "text": "00.0",
+          "confidence": 0.9672
+        },
+        {
+          "text": "81,700.0",
+          "confidence": 0.9123
+        },
+        {
+          "text": "81,600.0",
+          "confidence": 0.9227
+        },
+        {
+          "text": "»",
+          "confidence": 0.9211
+        },
+        {
+          "text": "7",
+          "confidence": 0.7742
+        },
+        {
+          "text": "03:00",
+          "confidence": 0.9674
+        },
+        {
+          "text": "04:00",
+          "confidence": 0.9679
+        },
+        {
+          "text": "5m",
+          "confidence": 0.8363
+        },
+        {
+          "text": "000",
+          "confidence": 0.8388
+        }
+      ]
+    }
+  ]
+}

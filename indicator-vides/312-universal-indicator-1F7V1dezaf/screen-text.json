@@ -1,0 +1,1165 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "USD ~",
+          "confidence": 0.8903
+        },
+        {
+          "text": "11.60",
+          "confidence": 0.9594
+        },
+        {
+          "text": "11.40",
+          "confidence": 0.9592
+        },
+        {
+          "text": "The best indicator on",
+          "confidence": 0.9592
+        },
+        {
+          "text": "11.20",
+          "confidence": 0.9679
+        },
+        {
+          "text": "TradingView is available for a",
+          "confidence": 0.9426
+        },
+        {
+          "text": "11.00",
+          "confidence": 0.9674
+        },
+        {
+          "text": "3-day free trial.",
+          "confidence": 0.9659
+        },
+        {
+          "text": "10.80",
+          "confidence": 0.9652
+        },
+        {
+          "text": "10.60",
+          "confidence": 0.9614
+        },
+        {
+          "text": "10.40",
+          "confidence": 0.9658
+        },
+        {
+          "text": "10.20",
+          "confidence": 0.9631
+        },
+        {
+          "text": "10.00",
+          "confidence": 0.9665
+        },
+        {
+          "text": "9.80",
+          "confidence": 0.9637
+        },
+        {
+          "text": "9.60",
+          "confidence": 0.9641
+        },
+        {
+          "text": "9.40",
+          "confidence": 0.9646
+        },
+        {
+          "text": "9.20",
+          "confidence": 0.9666
+        },
+        {
+          "text": "|",
+          "confidence": 0.8644
+        },
+        {
+          "text": "8.80",
+          "confidence": 0.9409
+        },
+        {
+          "text": "8.60",
+          "confidence": 0.957
+        },
+        {
+          "text": "BUY",
+          "confidence": 0.964
+        },
+        {
+          "text": "8.40",
+          "confidence": 0.9611
+        },
+        {
+          "text": "8.20",
+          "confidence": 0.9573
+        },
+        {
+          "text": "8.00",
+          "confidence": 0.9592
+        },
+        {
+          "text": "12",
+          "confidence": 0.9627
+        },
+        {
+          "text": "15",
+          "confidence": 0.9523
+        },
+        {
+          "text": "16",
+          "confidence": 0.9685
+        },
+        {
+          "text": "17",
+          "confidence": 0.9618
+        },
+        {
+          "text": "18",
+          "confidence": 0.9637
+        },
+        {
+          "text": "19",
+          "confidence": 0.9595
+        }
+      ]
+    },
+    {
+      "seconds": 1.51,
+      "frame": "01-0001.51s.jpg",
+      "lines": [
+        {
+          "text": "USD ~",
+          "confidence": 0.8956
+        },
+        {
+          "text": "11.60",
+          "confidence": 0.9681
+        },
+        {
+          "text": "11.40",
+          "confidence": 0.9645
+        },
+        {
+          "text": "The best indicator on",
+          "confidence": 0.9611
+        },
+        {
+          "text": "11.20",
+          "confidence": 0.9675
+        },
+        {
+          "text": "TradingView is available for a",
+          "confidence": 0.9331
+        },
+        {
+          "text": "11.00",
+          "confidence": 0.965
+        },
+        {
+          "text": "3-day free trial",
+          "confidence": 0.9615
+        },
+        {
+          "text": "10.80",
+          "confidence": 0.9652
+        },
+        {
+          "text": "10.60",
+          "confidence": 0.9668
+        },
+        {
+          "text": "10.40",
+          "confidence": 0.9658
+        },
+        {
+          "text": "10.20",
+          "confidence": 0.9663
+        },
+        {
+          "text": "10.00",
+          "confidence": 0.9665
+        },
+        {
+          "text": "9.80",
+          "confidence": 0.9638
+        },
+        {
+          "text": "9.60",
+          "confidence": 0.9567
+        },
+        {
+          "text": "9.20",
+          "confidence": 0.965
+        },
+        {
+          "text": "ih",
+          "confidence": 0.6617
+        },
+        {
+          "text": "8.99 |",
+          "confidence": 0.8445
+        },
+        {
+          "text": "8.80",
+          "confidence": 0.9534
+        },
+        {
+          "text": "8.60",
+          "confidence": 0.9641
+        },
+        {
+          "text": "UY",
+          "confidence": 0.9654
+        },
+        {
+          "text": "8.40",
+          "confidence": 0.9611
+        },
+        {
+          "text": "8.20",
+          "confidence": 0.9573
+        },
+        {
+          "text": "UNIVERSAL",
+          "confidence": 0.9327
+        },
+        {
+          "text": "|",
+          "confidence": 0.6173
+        },
+        {
+          "text": "8.00",
+          "confidence": 0.9575
+        },
+        {
+          "text": "ULTIMATE Al",
+          "confidence": 0.8837
+        },
+        {
+          "text": "| 16.18K",
+          "confidence": 0.688
+        },
+        {
+          "text": "12",
+          "confidence": 0.9627
+        },
+        {
+          "text": "15",
+          "confidence": 0.9523
+        },
+        {
+          "text": "16",
+          "confidence": 0.9664
+        },
+        {
+          "text": "17",
+          "confidence": 0.9682
+        },
+        {
+          "text": "18",
+          "confidence": 0.9631
+        },
+        {
+          "text": "19",
+          "confidence": 0.9613
+        }
+      ]
+    },
+    {
+      "seconds": 3.02,
+      "frame": "02-0003.02s.jpg",
+      "lines": [
+        {
+          "text": "USD ~",
+          "confidence": 0.8956
+        },
+        {
+          "text": "11.60",
+          "confidence": 0.9534
+        },
+        {
+          "text": "11.40",
+          "confidence": 0.9645
+        },
+        {
+          "text": "The best indicator on",
+          "confidence": 0.9532
+        },
+        {
+          "text": "11.20",
+          "confidence": 0.9675
+        },
+        {
+          "text": "TradingView is available for a",
+          "confidence": 0.9399
+        },
+        {
+          "text": "11.00",
+          "confidence": 0.965
+        },
+        {
+          "text": "3-day free trial.",
+          "confidence": 0.967
+        },
+        {
+          "text": "10.80",
+          "confidence": 0.9652
+        },
+        {
+          "text": "10.60",
+          "confidence": 0.9614
+        },
+        {
+          "text": "10.40",
+          "confidence": 0.9658
+        },
+        {
+          "text": "10.20",
+          "confidence": 0.9663
+        },
+        {
+          "text": "10.00",
+          "confidence": 0.9665
+        },
+        {
+          "text": "9.80",
+          "confidence": 0.9638
+        },
+        {
+          "text": "9.60",
+          "confidence": 0.9641
+        },
+        {
+          "text": "9.00",
+          "confidence": 0.9662
+        },
+        {
+          "text": "8.80",
+          "confidence": 0.9534
+        },
+        {
+          "text": "8.60",
+          "confidence": 0.957
+        },
+        {
+          "text": "UY",
+          "confidence": 0.9624
+        },
+        {
+          "text": "8.40",
+          "confidence": 0.9611
+        },
+        {
+          "text": "8.20",
+          "confidence": 0.9573
+        },
+        {
+          "text": "8.00",
+          "confidence": 0.9575
+        },
+        {
+          "text": "12",
+          "confidence": 0.9627
+        },
+        {
+          "text": "15",
+          "confidence": 0.9523
+        },
+        {
+          "text": "16",
+          "confidence": 0.9674
+        },
+        {
+          "text": "17",
+          "confidence": 0.9659
+        },
+        {
+          "text": "18",
+          "confidence": 0.9589
+        },
+        {
+          "text": "19",
+          "confidence": 0.9533
+        }
+      ]
+    },
+    {
+      "seconds": 4.54,
+      "frame": "03-0004.54s.jpg",
+      "lines": [
+        {
+          "text": "USD ~",
+          "confidence": 0.8903
+        },
+        {
+          "text": "11.60",
+          "confidence": 0.9681
+        },
+        {
+          "text": "11.40",
+          "confidence": 0.9656
+        },
+        {
+          "text": "The best indicator on",
+          "confidence": 0.9559
+        },
+        {
+          "text": "11.20",
+          "confidence": 0.9684
+        },
+        {
+          "text": "TradingView is available for a",
+          "confidence": 0.9344
+        },
+        {
+          "text": "11.00",
+          "confidence": 0.9599
+        },
+        {
+          "text": "3-day free trial",
+          "confidence": 0.9615
+        },
+        {
+          "text": "10.80",
+          "confidence": 0.9637
+        },
+        {
+          "text": "10.60",
+          "confidence": 0.9666
+        },
+        {
+          "text": "10.40",
+          "confidence": 0.9658
+        },
+        {
+          "text": "!",
+          "confidence": 0.804
+        },
+        {
+          "text": "10.00",
+          "confidence": 0.9666
+        },
+        {
+          "text": "ii!",
+          "confidence": 0.8487
+        },
+        {
+          "text": "9.60",
+          "confidence": 0.9567
+        },
+        {
+          "text": "9.40",
+          "confidence": 0.9609
+        },
+        {
+          "text": "9.20",
+          "confidence": 0.9669
+        },
+        {
+          "text": "9.00",
+          "confidence": 0.9648
+        },
+        {
+          "text": "8.80",
+          "confidence": 0.9536
+        },
+        {
+          "text": "UY",
+          "confidence": 0.9567
+        },
+        {
+          "text": "8.60",
+          "confidence": 0.9655
+        },
+        {
+          "text": "BUY",
+          "confidence": 0.9678
+        },
+        {
+          "text": "8.40",
+          "confidence": 0.9625
+        },
+        {
+          "text": "ent",
+          "confidence": 0.576
+        },
+        {
+          "text": "8.20",
+          "confidence": 0.9553
+        },
+        {
+          "text": "UNIVERSA\\",
+          "confidence": 0.6568
+        },
+        {
+          "text": "8.00",
+          "confidence": 0.9573
+        },
+        {
+          "text": "ULTIMATE. Al",
+          "confidence": 0.8842
+        },
+        {
+          "text": "12",
+          "confidence": 0.9596
+        },
+        {
+          "text": "15",
+          "confidence": 0.9557
+        },
+        {
+          "text": "16",
+          "confidence": 0.9664
+        },
+        {
+          "text": "17",
+          "confidence": 0.9655
+        },
+        {
+          "text": "18",
+          "confidence": 0.9627
+        },
+        {
+          "text": "19",
+          "confidence": 0.9605
+        }
+      ]
+    },
+    {
+      "seconds": 6.05,
+      "frame": "04-0006.05s.jpg",
+      "lines": [
+        {
+          "text": "USD ~",
+          "confidence": 0.8915
+        },
+        {
+          "text": "11.60",
+          "confidence": 0.9516
+        },
+        {
+          "text": "11.40",
+          "confidence": 0.9623
+        },
+        {
+          "text": "The best indicator on",
+          "confidence": 0.9587
+        },
+        {
+          "text": "11.20",
+          "confidence": 0.9683
+        },
+        {
+          "text": "TradingView is available for a",
+          "confidence": 0.9433
+        },
+        {
+          "text": "11.00",
+          "confidence": 0.9663
+        },
+        {
+          "text": "3-day free trial.",
+          "confidence": 0.9666
+        },
+        {
+          "text": "10.80",
+          "confidence": 0.9585
+        },
+        {
+          "text": "10.60",
+          "confidence": 0.9651
+        },
+        {
+          "text": "10.40",
+          "confidence": 0.9658
+        },
+        {
+          "text": "10.16",
+          "confidence": 0.6442
+        },
+        {
+          "text": "y",
+          "confidence": 0.6577
+        },
+        {
+          "text": "10.00",
+          "confidence": 0.9683
+        },
+        {
+          "text": "9.80",
+          "confidence": 0.9646
+        },
+        {
+          "text": "|",
+          "confidence": 0.7816
+        },
+        {
+          "text": "9.60",
+          "confidence": 0.9656
+        },
+        {
+          "text": "ii!",
+          "confidence": 0.8358
+        },
+        {
+          "text": "9.40",
+          "confidence": 0.9633
+        },
+        {
+          "text": "9.20",
+          "confidence": 0.9674
+        },
+        {
+          "text": "9.00",
+          "confidence": 0.964
+        },
+        {
+          "text": "8.80",
+          "confidence": 0.9517
+        },
+        {
+          "text": "|",
+          "confidence": 0.8208
+        },
+        {
+          "text": "BUY",
+          "confidence": 0.9687
+        },
+        {
+          "text": "8.60",
+          "confidence": 0.9565
+        },
+        {
+          "text": "BUY",
+          "confidence": 0.9692
+        },
+        {
+          "text": "40",
+          "confidence": 0.9691
+        },
+        {
+          "text": "8.20",
+          "confidence": 0.9539
+        },
+        {
+          "text": "8.00",
+          "confidence": 0.9576
+        },
+        {
+          "text": "Volume",
+          "confidence": 0.9498
+        },
+        {
+          "text": "er",
+          "confidence": 0.7854
+        },
+        {
+          "text": "12",
+          "confidence": 0.9572
+        },
+        {
+          "text": "15",
+          "confidence": 0.9531
+        },
+        {
+          "text": "16",
+          "confidence": 0.9659
+        },
+        {
+          "text": "17",
+          "confidence": 0.9653
+        },
+        {
+          "text": "18",
+          "confidence": 0.9662
+        },
+        {
+          "text": "19",
+          "confidence": 0.9596
+        },
+        {
+          "text": "2",
+          "confidence": 0.969
+        },
+        {
+          "text": "©)",
+          "confidence": 0.8855
+        }
+      ]
+    },
+    {
+      "seconds": 7.56,
+      "frame": "05-0007.56s.jpg",
+      "lines": [
+        {
+          "text": "USD ~",
+          "confidence": 0.8745
+        },
+        {
+          "text": "11.60",
+          "confidence": 0.9594
+        },
+        {
+          "text": "11.40",
+          "confidence": 0.9653
+        },
+        {
+          "text": "The best indicator on",
+          "confidence": 0.9606
+        },
+        {
+          "text": "11.20",
+          "confidence": 0.9677
+        },
+        {
+          "text": "TradingView is available for a",
+          "confidence": 0.938
+        },
+        {
+          "text": "11.00",
+          "confidence": 0.9647
+        },
+        {
+          "text": "3-day free trial.",
+          "confidence": 0.9659
+        },
+        {
+          "text": "10.80",
+          "confidence": 0.9669
+        },
+        {
+          "text": "10.60",
+          "confidence": 0.9642
+        },
+        {
+          "text": "10.40",
+          "confidence": 0.9652
+        },
+        {
+          "text": "i",
+          "confidence": 0.7177
+        },
+        {
+          "text": "10.00",
+          "confidence": 0.9679
+        },
+        {
+          "text": "9.80",
+          "confidence": 0.9638
+        },
+        {
+          "text": "ii!",
+          "confidence": 0.8224
+        },
+        {
+          "text": "9.60",
+          "confidence": 0.966
+        },
+        {
+          "text": "ill",
+          "confidence": 0.9507
+        },
+        {
+          "text": "9.40",
+          "confidence": 0.9622
+        },
+        {
+          "text": "9.20",
+          "confidence": 0.967
+        },
+        {
+          "text": "9.00",
+          "confidence": 0.964
+        },
+        {
+          "text": "|",
+          "confidence": 0.906
+        },
+        {
+          "text": "8.80",
+          "confidence": 0.9517
+        },
+        {
+          "text": "BUY",
+          "confidence": 0.9623
+        },
+        {
+          "text": "8.60",
+          "confidence": 0.957
+        },
+        {
+          "text": "BUY",
+          "confidence": 0.9695
+        },
+        {
+          "text": "8.40",
+          "confidence": 0.963
+        },
+        {
+          "text": "|",
+          "confidence": 0.5653
+        },
+        {
+          "text": "8.20",
+          "confidence": 0.9535
+        },
+        {
+          "text": "8.00",
+          "confidence": 0.9573
+        },
+        {
+          "text": "Volume",
+          "confidence": 0.9668
+        },
+        {
+          "text": "Non",
+          "confidence": 0.7307
+        },
+        {
+          "text": "ef",
+          "confidence": 0.6554
+        },
+        {
+          "text": "12",
+          "confidence": 0.9618
+        },
+        {
+          "text": "15",
+          "confidence": 0.9606
+        },
+        {
+          "text": "16",
+          "confidence": 0.9688
+        },
+        {
+          "text": "17",
+          "confidence": 0.9627
+        },
+        {
+          "text": "18",
+          "confidence": 0.9632
+        },
+        {
+          "text": "19",
+          "confidence": 0.9522
+        },
+        {
+          "text": "22",
+          "confidence": 0.9634
+        },
+        {
+          "text": "©)",
+          "confidence": 0.8353
+        }
+      ]
+    },
+    {
+      "seconds": 9.07,
+      "frame": "06-0009.07s.jpg",
+      "lines": [
+        {
+          "text": "USD ~",
+          "confidence": 0.8804
+        },
+        {
+          "text": "11.60",
+          "confidence": 0.9619
+        },
+        {
+          "text": "11.40",
+          "confidence": 0.9653
+        },
+        {
+          "text": "The best indicator on",
+          "confidence": 0.9546
+        },
+        {
+          "text": "11.20",
+          "confidence": 0.9676
+        },
+        {
+          "text": "TradingView is available for a",
+          "confidence": 0.9368
+        },
+        {
+          "text": "11.00",
+          "confidence": 0.9604
+        },
+        {
+          "text": "3-day free trial.",
+          "confidence": 0.9649
+        },
+        {
+          "text": "10.80",
+          "confidence": 0.9647
+        },
+        {
+          "text": "10.60",
+          "confidence": 0.9646
+        },
+        {
+          "text": "10.40",
+          "confidence": 0.9633
+        },
+        {
+          "text": "tf",
+          "confidence": 0.6949
+        },
+        {
+          "text": "10.08",
+          "confidence": 0.9626
+        },
+        {
+          "text": "10.06",
+          "confidence": 0.9689
+        },
+        {
+          "text": "U.UU",
+          "confidence": 0.875
+        },
+        {
+          "text": "9.80",
+          "confidence": 0.9664
+        },
+        {
+          "text": "|",
+          "confidence": 0.9686
+        },
+        {
+          "text": "ii!",
+          "confidence": 0.7528
+        },
+        {
+          "text": "9.60",
+          "confidence": 0.9662
+        },
+        {
+          "text": "9.40",
+          "confidence": 0.9639
+        },
+        {
+          "text": "9.20",
+          "confidence": 0.9658
+        },
+        {
+          "text": "9.00",
+          "confidence": 0.9651
+        },
+        {
+          "text": "8.80",
+          "confidence": 0.9517
+        },
+        {
+          "text": "BUY",
+          "confidence": 0.966
+        },
+        {
+          "text": "8.60",
+          "confidence": 0.9583
+        },
+        {
+          "text": "8.20",
+          "confidence": 0.9572
+        },
+        {
+          "text": "8.00",
+          "confidence": 0.9572
+        },
+        {
+          "text": "i",
+          "confidence": 0.6567
+        },
+        {
+          "text": "15",
+          "confidence": 0.9549
+        },
+        {
+          "text": "16",
+          "confidence": 0.9674
+        },
+        {
+          "text": "17",
+          "confidence": 0.9653
+        },
+        {
+          "text": "18",
+          "confidence": 0.9639
+        },
+        {
+          "text": "19",
+          "confidence": 0.9556
+        },
+        {
+          "text": "22",
+          "confidence": 0.9685
+        },
+        {
+          "text": "2",
+          "confidence": 0.964
+        },
+        {
+          "text": "©)",
+          "confidence": 0.7304
+        }
+      ]
+    },
+    {
+      "seconds": 10.58,
+      "frame": "07-0010.58s.jpg",
+      "lines": [
+        {
+          "text": "USD ~",
+          "confidence": 0.885
+        },
+        {
+          "text": "11.60",
+          "confidence": 0.9496
+        },
+        {
+          "text": "11.40",
+          "confidence": 0.9635
+        },
+        {
+          "text": "The best indicator on",
+          "confidence": 0.9603
+        },
+        {
+          "text": "11.20",
+          "confidence": 0.9676
+        },
+        {
+          "text": "TradingView is available for a",
+          "confidence": 0.9464
+        },
+        {
+          "text": "11.00",
+          "confidence": 0.9657
+        },
+        {
+          "text": "3-day free trial.",
+          "confidence": 0.9539
+        },
+        {
+          "text": "10.80",
+          "confidence": 0.9607
+        },
+        {
+          "text": "10.60",
+          "confidence": 0.966
+        },
+        {
+          "text": "10.40",
+          "confidence": 0.9648
+        },
+        {
+          "text": "10.20",
+          "confidence": 0.9651
+        },
+        {
+          "text": "i!",
+          "confidence": 0.6358
+        },
+        {
+          "text": "10.07",
+          "confidence": 0.9633
+        },
+        {
+          "text": "10.02",
+          "confidence": 0.9673
+        },
+        {
+          "text": "y'",
+          "confidence": 0.6075
+        },
+        {
+          "text": "19:37",
+          "confidence": 0.964
+        },
+        {
+          "text": "9.80",
+          "confidence": 0.9635
+        },
+        {
+          "text": "9.60",
+          "confidence": 0.964
+        },
+        {
+          "text": "9.40",
+          "confidence": 0.9649
+        },
+        {
+          "text": "9.20",
+          "confidence": 0.9664
+        },
+        {
+          "text": "9.00",
+          "confidence": 0.9618
+        },
+        {
+          "text": "8.80",
+          "confidence": 0.9505
+        },
+        {
+          "text": "BUY",
+          "confidence": 0.968
+        },
+        {
+          "text": "8.60",
+          "confidence": 0.957
+        },
+        {
+          "text": "8.20",
+          "confidence": 0.9545
+        },
+        {
+          "text": "A",
+          "confidence": 0.9525
+        },
+        {
+          "text": "8.00",
+          "confidence": 0.9573
+        },
+        {
+          "text": "Volume = G",
+          "confidence": 0.876
+        },
+        {
+          "text": "15",
+          "confidence": 0.9606
+        },
+        {
+          "text": "16",
+          "confidence": 0.967
+        },
+        {
+          "text": "17",
+          "confidence": 0.9622
+        },
+        {
+          "text": "18",
+          "confidence": 0.9549
+        },
+        {
+          "text": "19",
+          "confidence": 0.9525
+        },
+        {
+          "text": "22",
+          "confidence": 0.9655
+        },
+        {
+          "text": "23",
+          "confidence": 0.9632
+        },
+        {
+          "text": "©)",
+          "confidence": 0.7988
+        }
+      ]
+    }
+  ]
+}

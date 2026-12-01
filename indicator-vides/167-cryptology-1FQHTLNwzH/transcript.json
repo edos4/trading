@@ -1,0 +1,1634 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:21:47.359345+00:00",
+  "language": "en",
+  "language_probability": 0.9998214840888977,
+  "duration": 920.2765,
+  "segments": [
+    {
+      "start": 0.05,
+      "end": 5.09,
+      "text": "Trend lines are one of the most powerful tools in trading, but the problem is, most traders",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 5.09,
+      "end": 7.81,
+      "text": "are still using them completely wrong.",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 7.81,
+      "end": 12.41,
+      "text": "The most confusing part about trading trend lines is that every trader seems to draw them",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 12.41,
+      "end": 13.41,
+      "text": "differently.",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 13.41,
+      "end": 15.33,
+      "text": "Take this chart for example.",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 15.33,
+      "end": 19.69,
+      "text": "Some traders might prefer to draw the trend line connecting the wicks of the candles,",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 19.69,
+      "end": 23.89,
+      "text": "while others might prefer to draw it connecting the bodies of the candles.",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 23.89,
+      "end": 26.09,
+      "text": "So which one is correct?",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 26.09,
+      "end": 29.69,
+      "text": "Now even if we've figured out how to draw them, the next big question is, how",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 29.69,
+      "end": 32.13,
+      "text": "How do we actually trade them?",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 32.13,
+      "end": 37.01,
+      "text": "Should we wait for the price to touch the trend line and enter by, anticipating a bounce?",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 37.01,
+      "end": 41.45,
+      "text": "Or should we wait for the price to break the trend line, anticipating a trend reversal",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 41.45,
+      "end": 42.61,
+      "text": "to short it?",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 42.61,
+      "end": 45.53,
+      "text": "The truth is, I've tried all of these approaches.",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 45.53,
+      "end": 49.57,
+      "text": "But throughout my trading career, I've discovered the best way to trade trend lines,",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 49.57,
+      "end": 52.69,
+      "text": "which to this day, have made me a lot of profit.",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 52.69,
+      "end": 57.01,
+      "text": "So in this video, I'll reveal the best strategy for trading trend lines, including",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 57.01,
+      "end": 61.45,
+      "text": "an in-depth tutorial on how to actually draw them properly on your chart.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 61.45,
+      "end": 64.53,
+      "text": "And first, what is a trend line?",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 64.53,
+      "end": 69.01,
+      "text": "A trend line is a straight line drawn on a chart that connects two or more swing points",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 69.01,
+      "end": 70.01,
+      "text": "in price.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 70.01,
+      "end": 72.51,
+      "text": "Let's look at an example.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 72.51,
+      "end": 77.45,
+      "text": "In this chart, we can see that price is fluctuating, moving up and down repeatedly.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 77.45,
+      "end": 81.85,
+      "text": "So with all these movements happening, how can we tell where the market is actually",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 81.85,
+      "end": 82.85,
+      "text": "heading?",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 82.85,
+      "end": 85.13,
+      "text": "Simple, we draw a trend line.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 85.13,
+      "end": 88.97,
+      "text": "By drawing a straight line connecting the swing lows on the chart, we can see that the",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 88.97,
+      "end": 91.73,
+      "text": "trend line is heading in an upward slope.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 91.73,
+      "end": 96.27,
+      "text": "This tells us that despite these short-term fluctuations in price, the overall market",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 96.27,
+      "end": 98.13,
+      "text": "trend is up.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 98.13,
+      "end": 100.65,
+      "text": "Now let's look at the opposite scenario.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 100.65,
+      "end": 101.65,
+      "text": "Here's another chart.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 101.65,
+      "end": 106.01,
+      "text": "Again, we can see that price is fluctuating, moving both up and down.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 106.01,
+      "end": 110.89,
+      "text": "However, when we apply a trend line, this time connecting the swing highs, we can see",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 110.89,
+      "end": 116.09,
+      "text": "that the trend line is sloping downwards, meaning that, despite the short-term fluctuations,",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.089
+    },
+    {
+      "start": 116.09,
+      "end": 118.33,
+      "text": "the overall market trend is down.",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.089
+    },
+    {
+      "start": 118.33,
+      "end": 123.21,
+      "text": "Now, a question you might be asking is, can't we already tell where the overall market is",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.089
+    },
+    {
+      "start": 123.21,
+      "end": 125.09,
+      "text": "heading just by looking at it?",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.089
+    },
+    {
+      "start": 125.09,
+      "end": 127.41,
+      "text": "Why do we even need trend lines?",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.089
+    },
+    {
+      "start": 127.41,
+      "end": 129.01,
+      "text": "The answer is simple.",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.089
+    },
+    {
+      "start": 129.01,
+      "end": 131.37,
+      "text": "Trend lines do more than just show the trend.",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.089
+    },
+    {
+      "start": 131.37,
+      "end": 135.09,
+      "text": "They also help us spot trade setups that we otherwise wouldn't have spotted if",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.089
+    },
+    {
+      "start": 135.09,
+      "end": 137.57,
+      "text": "we looked at the charts with the naked eye.",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.089
+    },
+    {
+      "start": 137.57,
+      "end": 143.07,
+      "text": "For example, in this chart we've applied a trend line by connecting the swing lows.",
+      "avg_logprob": -0.143,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 143.07,
+      "end": 147.71,
+      "text": "Now notice that in the past, price tends to bounce off the trend line every time it touches",
+      "avg_logprob": -0.143,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 147.71,
+      "end": 148.91,
+      "text": "it.",
+      "avg_logprob": -0.143,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 148.91,
+      "end": 153.43,
+      "text": "This tells us that in the future, if price ever approaches the trend line again, there's",
+      "avg_logprob": -0.143,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 153.43,
+      "end": 156.91,
+      "text": "a high probability that we can expect another bounce.",
+      "avg_logprob": -0.143,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 156.91,
+      "end": 162.03,
+      "text": "So a possible trade setup here would be to take a buy trade if price retraces",
+      "avg_logprob": -0.143,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 162.03,
+      "end": 163.95,
+      "text": "to the trend line.",
+      "avg_logprob": -0.143,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 163.95,
+      "end": 169.63,
+      "text": "Now, the second reason why trendlines are useful is that if price breaks a trendline,",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 169.63,
+      "end": 173.39,
+      "text": "it could signal a possible change in trend direction.",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 173.39,
+      "end": 178.39,
+      "text": "For example, in this chart, we've applied a trendline by connecting the swing highs,",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 178.39,
+      "end": 181.77,
+      "text": "and it clearly shows that the market is in the downtrend.",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 181.77,
+      "end": 187.07,
+      "text": "But right here, price broke above the trendline, and soon after, the trend shifts from",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 187.07,
+      "end": 189.67,
+      "text": "a downtrend to an uptrend.",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 189.67,
+      "end": 194.19,
+      "text": "Knowing this, the next time price breaks out of a trend line during the downtrend, we could",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 194.19,
+      "end": 196.95,
+      "text": "set up a possible buy trade.",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 196.95,
+      "end": 201.11,
+      "text": "But keep in mind, the examples I showed you are just ideal scenarios.",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 201.11,
+      "end": 205.71,
+      "text": "In real trading, we can't just blindly enter a trade every time price touches or breaks",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 205.71,
+      "end": 209.95,
+      "text": "a trend line, because these patterns rarely work by themselves.",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 209.95,
+      "end": 213.99,
+      "text": "We need to combine other concepts, such as price action, to increase our chances",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 213.99,
+      "end": 217.75,
+      "text": "of getting successful trades, which we'll get into later in the video.",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 217.75,
+      "end": 222.15,
+      "text": "Now before we start trading with trend lines, we first need to know how to actually draw them",
+      "avg_logprob": -0.083,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 222.15,
+      "end": 227.19,
+      "text": "properly. Because if you get this wrong, the strategies won't work anyway. So here's an",
+      "avg_logprob": -0.083,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 227.19,
+      "end": 233.03,
+      "text": "in-depth guide on how I draw trend lines. To draw a trend line, we first need to identify something",
+      "avg_logprob": -0.083,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 233.03,
+      "end": 239.03,
+      "text": "called swing points in the price. A swing point is when price moves into an area and then",
+      "avg_logprob": -0.083,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 239.03,
+      "end": 245.11,
+      "text": "moves away from it. For example, here we can see that price went down and then reverses",
+      "avg_logprob": -0.083,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 245.11,
+      "end": 251.07,
+      "text": "back up. Now, this lowest point before the price moves away is called a swing low. Our",
+      "avg_logprob": -0.088,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 251.07,
+      "end": 256.35,
+      "text": "job is to find as many of these swing points as possible on the chart. And in this case,",
+      "avg_logprob": -0.088,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 256.35,
+      "end": 261.51,
+      "text": "we can see multiple swing lows right here. However, the key here is to only mark the",
+      "avg_logprob": -0.088,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 261.51,
+      "end": 267.31,
+      "text": "swing points that are major and obvious to spot. So, only mark the ones that stand",
+      "avg_logprob": -0.088,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 267.31,
+      "end": 271.79,
+      "text": "out. Now, there needs to be at least two major swing points in order for us",
+      "avg_logprob": -0.088,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 271.79,
+      "end": 276.29,
+      "text": "to be able to draw a trend line. In this case, we have more than enough.",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 276.29,
+      "end": 280.97,
+      "text": "So once you identified them, simply draw a straight line connecting them.",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 280.97,
+      "end": 285.19,
+      "text": "So that's going to be your trend line. Now, a common question people ask when drawing",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 285.19,
+      "end": 289.79,
+      "text": "a trend line is, should I draw them touching the wicks of the candles? Or should I draw",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 289.79,
+      "end": 294.15,
+      "text": "them touching the bodies of the candles? The answer is, whichever gets you the most",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 294.15,
+      "end": 298.91,
+      "text": "touch points. For example, looking at this chart, if we draw a trend line by",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 298.91,
+      "end": 304.11,
+      "text": "touching the wicks, we get a total of three touch points. However, if we draw it touching",
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.025
+    },
+    {
+      "start": 304.11,
+      "end": 309.91,
+      "text": "the candle bodies, we get a total of five touch points. So for this specific chart, since",
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.025
+    },
+    {
+      "start": 309.91,
+      "end": 314.99,
+      "text": "the goal is to get as many touch points as possible, we'll draw it touching the bodies.",
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.025
+    },
+    {
+      "start": 314.99,
+      "end": 318.91,
+      "text": "Now an important thing to keep in mind is that trend lines should be treated like",
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.025
+    },
+    {
+      "start": 318.91,
+      "end": 324.61,
+      "text": "areas or zones instead of fixed lines. So when drawing them, as long as the trend",
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.025
+    },
+    {
+      "start": 324.61,
+      "end": 329.97,
+      "text": "is still within the general area of the swing points, the trend line is still valid. It doesn't",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.065
+    },
+    {
+      "start": 329.97,
+      "end": 335.41,
+      "text": "matter if you draw it slightly higher like this, or slightly lower like this. As long as it's still",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.065
+    },
+    {
+      "start": 335.41,
+      "end": 341.49,
+      "text": "within that area, the trend line is still valid, so don't overthink it too much. Now, if we look",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.065
+    },
+    {
+      "start": 341.49,
+      "end": 346.85,
+      "text": "at the price action on top, we can also see multiple major swing points. So, let's try",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.065
+    },
+    {
+      "start": 346.85,
+      "end": 351.89,
+      "text": "drawing a trend line. If we draw it like this, notice that some swing points overlap",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.065
+    },
+    {
+      "start": 351.89,
+      "end": 357.97,
+      "text": "the trend line, meaning this isn't the right way to do it. But if we draw it like this instead,",
+      "avg_logprob": -0.069,
+      "no_speech_prob": 0.308
+    },
+    {
+      "start": 357.97,
+      "end": 362.61,
+      "text": "notice that the swing points are now touching properly, so this is how I'll draw the trend line.",
+      "avg_logprob": -0.069,
+      "no_speech_prob": 0.308
+    },
+    {
+      "start": 363.25,
+      "end": 365.81,
+      "text": "Let's look at another example to make this even clearer.",
+      "avg_logprob": -0.069,
+      "no_speech_prob": 0.308
+    },
+    {
+      "start": 366.61,
+      "end": 372.21,
+      "text": "Again, the first step is to identify major swing points, and here we can immediately see",
+      "avg_logprob": -0.069,
+      "no_speech_prob": 0.308
+    },
+    {
+      "start": 372.21,
+      "end": 378.05,
+      "text": "multiple obvious swing points. We have multiple swing highs here and multiple swing lows here.",
+      "avg_logprob": -0.069,
+      "no_speech_prob": 0.308
+    },
+    {
+      "start": 378.05,
+      "end": 383.05,
+      "text": "next we simply draw the trend line by connecting these swing points so this",
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.093
+    },
+    {
+      "start": 383.05,
+      "end": 387.41,
+      "text": "will be our trend line to recap the key to drawing trend lines is simply",
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.093
+    },
+    {
+      "start": 387.41,
+      "end": 391.09,
+      "text": "identifying major swing points and connecting them to get as many touch",
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.093
+    },
+    {
+      "start": 391.09,
+      "end": 394.67,
+      "text": "points as possible and don't worry if you don't get it right the first time",
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.093
+    },
+    {
+      "start": 394.67,
+      "end": 398.61,
+      "text": "because the more you practice drawing them yourself the easier it will get",
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.093
+    },
+    {
+      "start": 398.61,
+      "end": 402.61,
+      "text": "alright now that you know how to draw trend lines the right way I'm",
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.093
+    },
+    {
+      "start": 402.61,
+      "end": 407.25,
+      "text": "gonna reveal the high win rate strategy that I use so the way this",
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.093
+    },
+    {
+      "start": 407.25,
+      "end": 413.73,
+      "text": "strategy works is we treat trendlines as key levels. Let's say you have an existing trendline",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 413.73,
+      "end": 419.25,
+      "text": "drawn on a chart. Now when drawing a trendline, we can see that price is bounced from it every",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 419.25,
+      "end": 425.97,
+      "text": "time it touches in the past. So in the future, we could possibly expect another bounce. However,",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 425.97,
+      "end": 430.21,
+      "text": "that doesn't mean we can just enter buy every time price touches the trendline,",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 430.21,
+      "end": 435.73,
+      "text": "because this pattern won't always work. Like in this example. Here, you can see that price",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 435.73,
+      "end": 440.77,
+      "text": "has rejected the trend line in the past. And now, it can be seen touching it again, so",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.027
+    },
+    {
+      "start": 440.77,
+      "end": 447.21,
+      "text": "you might expect another bounce. However, instead of bouncing, price instead breaks right through.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.027
+    },
+    {
+      "start": 447.21,
+      "end": 452.13,
+      "text": "So if you blindly bought at this trend line, you would have taken a loss. And that's exactly",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.027
+    },
+    {
+      "start": 452.13,
+      "end": 456.61,
+      "text": "why you need a better approach. So, here's the strategy I use that's made me a lot",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.027
+    },
+    {
+      "start": 456.61,
+      "end": 458.01,
+      "text": "of money.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.027
+    },
+    {
+      "start": 458.01,
+      "end": 461.93,
+      "text": "The first step is to spot a valid trend line setup. Like in this chart, we can",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.027
+    },
+    {
+      "start": 461.93,
+      "end": 466.73,
+      "text": "see that price is on an uptrend, and we also have swing lows here that we can connect.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.038
+    },
+    {
+      "start": 466.73,
+      "end": 469.25,
+      "text": "So we can just draw a trend line right here.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.038
+    },
+    {
+      "start": 469.25,
+      "end": 474.25,
+      "text": "Now, since the market is in an uptrend, we expect the price to bounce off upwards, so",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.038
+    },
+    {
+      "start": 474.25,
+      "end": 477.45,
+      "text": "the only trend line that we need to draw is this one below.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.038
+    },
+    {
+      "start": 477.45,
+      "end": 481.33,
+      "text": "Next, I use an indicator called the Stelcastic.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.038
+    },
+    {
+      "start": 481.33,
+      "end": 486.89,
+      "text": "To apply it, go to the Indicators section on your charting platform, type in Stelcastic,",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.038
+    },
+    {
+      "start": 486.89,
+      "end": 490.05,
+      "text": "click this one to apply it on your chart.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.038
+    },
+    {
+      "start": 490.05,
+      "end": 493.75,
+      "text": "Once it's applied, we need to change the settings to the custom settings I normally",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 493.75,
+      "end": 494.75,
+      "text": "use.",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 494.75,
+      "end": 498.19,
+      "text": "So, go to its settings, and just copy these values.",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 498.19,
+      "end": 501.23,
+      "text": "This will help the indicator give better signals.",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 501.23,
+      "end": 504.83,
+      "text": "Now that all the tools are set, we can start looking for entries.",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 504.83,
+      "end": 509.55,
+      "text": "So, what I look for is price approaching the trend line, but I also want to make",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 509.55,
+      "end": 513.63,
+      "text": "sure that the blue stochastic line crosses into the oversold level, which is this",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 513.63,
+      "end": 515.03,
+      "text": "bottom level here.",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 515.03,
+      "end": 517.51,
+      "text": "So that would look something like this.",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 517.51,
+      "end": 522.63,
+      "text": "But keep in mind, as I mentioned earlier, we treat trend lines as zones instead of fixed",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 522.63,
+      "end": 523.63,
+      "text": "lines.",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 523.63,
+      "end": 526.55,
+      "text": "This means that price doesn't have to touch the trend line perfectly.",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 526.55,
+      "end": 531.11,
+      "text": "As long as it's within the zone of the trend line, while the stochastic crossed oversold,",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 531.11,
+      "end": 532.95,
+      "text": "the setup is still valid.",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 532.95,
+      "end": 537.51,
+      "text": "For our last entry confirmation, wait for the stochastic line to cross back inside",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 537.51,
+      "end": 539.67,
+      "text": "the oversold levels again.",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 539.67,
+      "end": 545.51,
+      "text": "So, to recap, first we want to see price approaching the trend line area.",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 545.51,
+      "end": 551.89,
+      "text": "Next we want to see the Stelcastic crosses into Oversold, then crosses back inside again.",
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 551.89,
+      "end": 555.15,
+      "text": "Once these signals are met I open a buy position.",
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 555.15,
+      "end": 560.35,
+      "text": "For the risk management we set our stop loss slightly below the swing low in this area.",
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 560.35,
+      "end": 564.67,
+      "text": "And for take profit we target two times the size of our stop loss.",
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 564.67,
+      "end": 569.11,
+      "text": "And as you can see, price bounced hitting our take profit.",
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 569.11,
+      "end": 573.51,
+      "text": "So the key to this strategy is simply using Stelcastic as extra confirmation for our",
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 573.51,
+      "end": 578.39,
+      "text": "trade so that we don't blindly enter trades when price touches the trend line.",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.03
+    },
+    {
+      "start": 578.39,
+      "end": 580.35,
+      "text": "Let's look at another example.",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.03
+    },
+    {
+      "start": 580.35,
+      "end": 584.83,
+      "text": "In this chart, we already have our stochastic with the custom settings applied.",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.03
+    },
+    {
+      "start": 584.83,
+      "end": 588.91,
+      "text": "Next we can see an obvious trend line that we can draw at these swing highs, so just",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.03
+    },
+    {
+      "start": 588.91,
+      "end": 590.27,
+      "text": "draw it right there.",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.03
+    },
+    {
+      "start": 590.27,
+      "end": 594.61,
+      "text": "Now, since the overall trend is heading down, the setup we're looking for is price",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.03
+    },
+    {
+      "start": 594.61,
+      "end": 597.47,
+      "text": "bouncing off this trend line to the downside.",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.03
+    },
+    {
+      "start": 597.47,
+      "end": 600.71,
+      "text": "That's why we only draw the trend line above and didn't need to draw the one",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.03
+    },
+    {
+      "start": 600.71,
+      "end": 601.71,
+      "text": "below.",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.03
+    },
+    {
+      "start": 601.71,
+      "end": 607.07,
+      "text": "Next, we wait for price to approach the trendline while the stochastic crosses the overbought",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.041
+    },
+    {
+      "start": 607.07,
+      "end": 608.07,
+      "text": "line.",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.041
+    },
+    {
+      "start": 608.07,
+      "end": 612.47,
+      "text": "Now in this example, notice that the price didn't touch the trendline perfectly and",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.041
+    },
+    {
+      "start": 612.47,
+      "end": 614.83,
+      "text": "instead slightly broke above it.",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.041
+    },
+    {
+      "start": 614.83,
+      "end": 619.51,
+      "text": "However, this still counts as a valid setup because it's still within the trendline",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.041
+    },
+    {
+      "start": 619.51,
+      "end": 620.51,
+      "text": "zone.",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.041
+    },
+    {
+      "start": 620.51,
+      "end": 625.25,
+      "text": "Now, an interesting thing about this specific setup is that this area where price touches",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.041
+    },
+    {
+      "start": 625.25,
+      "end": 630.07,
+      "text": "the trendline also seems to align with a support turned resistance level here.",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.041
+    },
+    {
+      "start": 630.07,
+      "end": 634.95,
+      "text": "This is called confluence, and usually it's a sign that price has a higher chance of",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 634.95,
+      "end": 639.59,
+      "text": "bouncing off that key level because of the two key levels converging.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 639.59,
+      "end": 644.35,
+      "text": "For the final entry confirmation, we wait for the stochastic line to cross back inside",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 644.35,
+      "end": 646.43,
+      "text": "the overbought level.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 646.43,
+      "end": 649.39,
+      "text": "Once that happens, we take a short position.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 649.39,
+      "end": 653.67,
+      "text": "Next we can place a stop loss slightly above the swing high, and the take profit",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 653.67,
+      "end": 656.51,
+      "text": "at two times the size of our stop loss.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 656.51,
+      "end": 661.47,
+      "text": "And as you can see, price dropped perfectly and hits our take profit.",
+      "avg_logprob": -0.158,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 661.47,
+      "end": 666.11,
+      "text": "Now there's actually another trend line strategy that I use, and this one can potentially",
+      "avg_logprob": -0.158,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 666.11,
+      "end": 668.39,
+      "text": "bring in even more profits.",
+      "avg_logprob": -0.158,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 668.39,
+      "end": 671.27,
+      "text": "So let's move on to strategy number two.",
+      "avg_logprob": -0.158,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 671.27,
+      "end": 673.39,
+      "text": "The way this strategy works is simple.",
+      "avg_logprob": -0.158,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 673.39,
+      "end": 677.11,
+      "text": "Let's say we have an established trend line during a downtrend.",
+      "avg_logprob": -0.158,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 677.11,
+      "end": 681.91,
+      "text": "Normally, if price breaks out of a trend line, it signals a trend change to an",
+      "avg_logprob": -0.158,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 681.91,
+      "end": 687.43,
+      "text": "uptrend because a trend line break tells us that the existing downtrend structure has been broken.",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.048
+    },
+    {
+      "start": 688.31,
+      "end": 691.99,
+      "text": "However, you can't just blindly enter positions when a trend line breaks",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.048
+    },
+    {
+      "start": 692.87,
+      "end": 698.47,
+      "text": "because price could form what's called a false breakout. This is when price breaks a trend line",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.048
+    },
+    {
+      "start": 698.47,
+      "end": 702.31,
+      "text": "making you think a trend change is happening, but it reverses back down instead.",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.048
+    },
+    {
+      "start": 703.19,
+      "end": 706.23,
+      "text": "If you entered a buy position, you'll end up taking a loss.",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.048
+    },
+    {
+      "start": 707.11,
+      "end": 709.11,
+      "text": "Now, there's actually a way to avoid this.",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.048
+    },
+    {
+      "start": 709.11,
+      "end": 714.89,
+      "text": "So, here's the trend line breakout strategy I use that's made me a lot of money.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 714.89,
+      "end": 718.83,
+      "text": "The first step of this strategy is to find an existing trend line.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 718.83,
+      "end": 722.91,
+      "text": "And in this chart, we can see that price is in a downtrend, and we have swing points",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 722.91,
+      "end": 726.47,
+      "text": "right here that we can connect to draw a trend line.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 726.47,
+      "end": 729.91,
+      "text": "Next, we wait for price to break out of that trend line.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 729.91,
+      "end": 735.63,
+      "text": "Now, in order to know whether this breakout is likely a real breakout or a false breakout,",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 735.63,
+      "end": 740.07,
+      "text": "We need to look for signs that the downtrend is getting weaker, and the way I do that is",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 740.07,
+      "end": 742.67,
+      "text": "by analyzing market structure.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 742.67,
+      "end": 744.31,
+      "text": "Here's how it works.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 744.31,
+      "end": 748.95,
+      "text": "In this example, price makes a low, then it breaks that low, forming what's called a",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 748.95,
+      "end": 750.67,
+      "text": "lower low.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 750.67,
+      "end": 756.71,
+      "text": "Shortly after it happens again, price breaks the previous low, forming another lower low.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 756.71,
+      "end": 761.39,
+      "text": "And then once more, price breaks the low and forms yet another lower low.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 761.39,
+      "end": 766.95,
+      "text": "This shows that price keeps forming lower lows, which tells us the downtrend is still strong.",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 766.95,
+      "end": 770.19,
+      "text": "But now, look at what happens before the breakout.",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 770.19,
+      "end": 776.05,
+      "text": "We notice that price fails to form another lower low, and instead forms higher low.",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 776.05,
+      "end": 780.11,
+      "text": "This tells us that this downtrend structure was already getting weaker before the price",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 780.11,
+      "end": 781.77,
+      "text": "broke out.",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 781.77,
+      "end": 785.23,
+      "text": "Another key confirmation is making sure that when price broke out, the candle",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 785.23,
+      "end": 788.13,
+      "text": "should close well above the trend line.",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 788.13,
+      "end": 792.69,
+      "text": "Because again, we treat trend lines as zones, so we want to see a strong close above the",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 792.69,
+      "end": 797.19,
+      "text": "trend line to confirm that price has actually shifted into an uptrend.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 797.19,
+      "end": 800.13,
+      "text": "So this is what I look for before entering a trade.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 800.13,
+      "end": 805.73,
+      "text": "Now, it's important that we find higher lows that's also followed by a trend line breakout.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 805.73,
+      "end": 810.17,
+      "text": "Because in this example we see multiple higher lows earlier, but since they were not followed",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 810.17,
+      "end": 814.21,
+      "text": "by a trend line breakout, they were not valid entry points.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 814.21,
+      "end": 819.05,
+      "text": "So to recap, first, we want to see the existing trend getting weaker.",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 819.05,
+      "end": 824.01,
+      "text": "In this case, price shifts from lower low structure to a higher low structure.",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 824.01,
+      "end": 829.57,
+      "text": "Next, we wait for price to break out and close well above the trend line.",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 829.57,
+      "end": 833.29,
+      "text": "Once these signals are confirmed, we take a buy position.",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 833.29,
+      "end": 837.81,
+      "text": "For stop loss, place it slightly below the trend line grate and set a take profit at",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 837.81,
+      "end": 840.47,
+      "text": "two times the stop loss size.",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 840.47,
+      "end": 844.15,
+      "text": "And as you can see, price went up and hits our take profit target.",
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 844.15,
+      "end": 846.63,
+      "text": "Now, let's look at another example.",
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 846.63,
+      "end": 850.65,
+      "text": "Again, the first step is finding an established trend line.",
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 850.65,
+      "end": 855.35,
+      "text": "In this case, it's an uptrend, meaning we're looking for a trend change to a downtrend.",
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 855.35,
+      "end": 860.11,
+      "text": "Next, we identify momentum loss by looking at the market structure.",
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 860.11,
+      "end": 864.71,
+      "text": "And here we can see that price shifted from making higher highs to lower highs,",
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 864.71,
+      "end": 868.03,
+      "text": "signaling that this existing uptrend is getting weaker.",
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 868.03,
+      "end": 872.13,
+      "text": "Once this happens, we wait for the price to close well below the trend line, confirming",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 872.13,
+      "end": 873.97,
+      "text": "the trend change.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 873.97,
+      "end": 877.65,
+      "text": "And because this is a bearish setup, we take a short position.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 877.65,
+      "end": 882.81,
+      "text": "Next, a stop loss could be placed slightly above the trend line break, and a take profit",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 882.81,
+      "end": 885.45,
+      "text": "at two times the stop loss size.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 885.45,
+      "end": 888.77,
+      "text": "And as you can see, price went down and hits our take profit.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 888.77,
+      "end": 892.65,
+      "text": "Now, if you watch the tutorial this far, I assume you're one of the few people",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 892.65,
+      "end": 895.57,
+      "text": "who are actually serious about learning how to trade.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 895.57,
+      "end": 899.89,
+      "text": "So if you got value from this video and want to learn even more, I've put together a free",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 899.89,
+      "end": 904.77,
+      "text": "guide that compiles all the trend line strategies from this video into one document.",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 904.77,
+      "end": 909.87,
+      "text": "Inside, you'll find a step-by-step guide exactly how to identify and trade trend lines.",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 909.87,
+      "end": 914.89,
+      "text": "You can use this guide as reference whenever you're trading next, if it analysis regularly.",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 914.89,
+      "end": 919.17,
+      "text": "So if you're serious about leveling up your trading skills, join the free community.",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 919.17,
+      "end": 919.85,
+      "text": "I'll see you there.",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.001
+    }
+  ]
+}

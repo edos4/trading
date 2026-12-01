@@ -1,0 +1,24 @@
+{
+  "index": 228,
+  "creator": "AlgoAlpha",
+  "url": "https://www.facebook.com/share/r/1Fg4MxPVaE/",
+  "group": "9:06 AM (17)",
+  "directory": "228-algoalpha-1Fg4MxPVaE",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:12:17.717794+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 1216545,
+    "sha256": "68611c5f59e27cab0ec0e42ad3057041736a072d4446bd72bb5338356597c909",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:12:23.008536+00:00"
+  },
+  "title": "141K views · 1.1K reactions | Stop guessing the trend. This FREE indicator tracks market trends with insane accuracy. | AlgoAlpha",
+  "video_id": "907684748717721",
+  "duration": 20.348,
+  "resolved_url": "https://m.facebook.com/watch/?v=907684748717721&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.297260+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

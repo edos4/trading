@@ -1,0 +1,82 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 6.35,
+      "frame": "01-0006.35s.jpg",
+      "lines": [
+        {
+          "text": "We don't try to",
+          "confidence": 0.9594
+        }
+      ]
+    },
+    {
+      "seconds": 12.69,
+      "frame": "02-0012.69s.jpg",
+      "lines": [
+        {
+          "text": "hink of liquidity",
+          "confidence": 0.9534
+        }
+      ]
+    },
+    {
+      "seconds": 19.04,
+      "frame": "03-0019.04s.jpg",
+      "lines": [
+        {
+          "text": "liquidity",
+          "confidence": 0.9628
+        }
+      ]
+    },
+    {
+      "seconds": 25.38,
+      "frame": "04-0025.38s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 31.73,
+      "frame": "05-0031.73s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 38.07,
+      "frame": "06-0038.07s.jpg",
+      "lines": [
+        {
+          "text": "An order block is usually the last",
+          "confidence": 0.9614
+        },
+        {
+          "text": "bearish before a strong",
+          "confidence": 0.9605
+        },
+        {
+          "text": "\\",
+          "confidence": 0.5675
+        },
+        {
+          "text": "Liquidity-Previous Session Lo",
+          "confidence": 0.9522
+        }
+      ]
+    },
+    {
+      "seconds": 44.42,
+      "frame": "07-0044.42s.jpg",
+      "lines": [
+        {
+          "text": "dwel g",
+          "confidence": 0.9125
+        }
+      ]
+    }
+  ]
+}

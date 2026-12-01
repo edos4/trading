@@ -1,0 +1,80 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:31:03.413142+00:00",
+  "language": "en",
+  "language_probability": 0.9986733198165894,
+  "duration": 23.4666875,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.8,
+      "text": "Right here, I would consider this a little rizzy.",
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 2.8,
+      "end": 5.4,
+      "text": "You form a trend line down, you measure the distance",
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 5.4,
+      "end": 7.32,
+      "text": "from the lowest low up to the trend line,",
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 7.32,
+      "end": 9.64,
+      "text": "and you take that distance and you subtract it",
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 9.64,
+      "end": 11.96,
+      "text": "from the lowest low and look what it gave you.",
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 11.96,
+      "end": 13.28,
+      "text": "Gave you the bottom of the crash.",
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 13.28,
+      "end": 16.4,
+      "text": "You could come in and just buy here,",
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 16.4,
+      "end": 18.16,
+      "text": "or you could wait until you get a candle",
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 18.16,
+      "end": 20.24,
+      "text": "that closes above reality,",
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 20.24,
+      "end": 23.56,
+      "text": "and you could do an entry here, like on this candle.",
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.005
+    }
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "than 10k:",
+          "confidence": 0.8087
+        },
+        {
+          "text": "Steps",
+          "confidence": 0.8903
+        },
+        {
+          "text": "‘ae",
+          "confidence": 0.5715
+        },
+        {
+          "text": "i)",
+          "confidence": 0.5693
+        }
+      ]
+    },
+    {
+      "seconds": 3.24,
+      "frame": "01-0003.24s.jpg",
+      "lines": [
+        {
+          "text": "a>",
+          "confidence": 0.5983
+        },
+        {
+          "text": "if you can do 100 of these every",
+          "confidence": 0.9654
+        },
+        {
+          "text": "day",
+          "confidence": 0.9673
+        },
+        {
+          "text": "=",
+          "confidence": 0.5977
+        },
+        {
+          "text": "—",
+          "confidence": 0.5918
+        },
+        {
+          "text": "ff",
+          "confidence": 0.6555
+        }
+      ]
+    },
+    {
+      "seconds": 6.48,
+      "frame": "02-0006.48s.jpg",
+      "lines": [
+        {
+          "text": "—=",
+          "confidence": 0.6306
+        },
+        {
+          "text": "|",
+          "confidence": 0.9465
+        },
+        {
+          "text": "and if you can do 100 of these",
+          "confidence": 0.9579
+        },
+        {
+          "text": "every day",
+          "confidence": 0.966
+        },
+        {
+          "text": "——",
+          "confidence": 0.7386
+        },
+        {
+          "text": "| @",
+          "confidence": 0.7756
+        },
+        {
+          "text": "(i",
+          "confidence": 0.6564
+        },
+        {
+          "text": "8",
+          "confidence": 0.6146
+        }
+      ]
+    },
+    {
+      "seconds": 9.72,
+      "frame": "03-0009.72s.jpg",
+      "lines": [
+        {
+          "text": "your belly",
+          "confidence": 0.9647
+        }
+      ]
+    },
+    {
+      "seconds": 12.96,
+      "frame": "04-0012.96s.jpg",
+      "lines": [
+        {
+          "text": "you perk up your glutes and",
+          "confidence": 0.9515
+        },
+        {
+          "text": "strengthen your core",
+          "confidence": 0.9633
+        },
+        {
+          "text": "a",
+          "confidence": 0.8756
+        },
+        {
+          "text": "4",
+          "confidence": 0.8166
+        },
+        {
+          "text": "i",
+          "confidence": 0.6197
+        }
+      ]
+    },
+    {
+      "seconds": 16.2,
+      "frame": "05-0016.20s.jpg",
+      "lines": [
+        {
+          "text": "and if you do 100 of these every",
+          "confidence": 0.9552
+        },
+        {
+          "text": "day",
+          "confidence": 0.962
+        },
+        {
+          "text": "f",
+          "confidence": 0.704
+        },
+        {
+          "text": "(",
+          "confidence": 0.6512
+        },
+        {
+          "text": "|",
+          "confidence": 0.9452
+        }
+      ]
+    },
+    {
+      "seconds": 19.44,
+      "frame": "06-0019.44s.jpg",
+      "lines": [
+        {
+          "text": "=",
+          "confidence": 0.9113
+        },
+        {
+          "text": "and if you do 100 of these every",
+          "confidence": 0.9608
+        },
+        {
+          "text": "Ss",
+          "confidence": 0.6044
+        },
+        {
+          "text": "day",
+          "confidence": 0.9654
+        },
+        {
+          "text": "©",
+          "confidence": 0.9417
+        },
+        {
+          "text": "k",
+          "confidence": 0.7407
+        },
+        {
+          "text": "—",
+          "confidence": 0.644
+        },
+        {
+          "text": "—",
+          "confidence": 0.7254
+        },
+        {
+          "text": "ry",
+          "confidence": 0.664
+        }
+      ]
+    },
+    {
+      "seconds": 22.68,
+      "frame": "07-0022.68s.jpg",
+      "lines": [
+        {
+          "text": "you tone up your ABS and get",
+          "confidence": 0.9655
+        },
+        {
+          "text": "rid of a bulging belly",
+          "confidence": 0.9619
+        },
+        {
+          "text": "FREE®",
+          "confidence": 0.8152
+        },
+        {
+          "text": "—",
+          "confidence": 0.7146
+        }
+      ]
+    }
+  ]
+}

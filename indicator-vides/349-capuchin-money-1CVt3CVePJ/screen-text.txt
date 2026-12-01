@@ -1,0 +1,70 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+3 ENTRY CHECKS
+PULLBACK
+FOLLOW TREND
+NO SETUP = NO TRABE
+if ii
+\ |
+|
+OO
+=
+Educational only Not financial advice
+
+[2.35s frame 01-0002.35s.jpg]
+3 ENTRY CHECKS
+PULLBACK
+FOLLOW TREND
+| |
+
+[4.70s frame 02-0004.70s.jpg]
+3 ENTRY CHECKS
+PULLBACK
+FOLLOW TREND
+FOR A SETUP
+"
+|
+—
+
+[7.05s frame 03-0007.05s.jpg]
+3 ENTRY CHECKS
+BUT NO SETUP.
+
+[9.40s frame 04-0009.40s.jpg]
+3 ENTRY CHECKS
+PULLBACK
+FOLLOW TREND
+T
+2
+|
+itl
+
+[11.75s frame 05-0011.75s.jpg]
+3 ENTRY CHECKS
+PULLBACK
+FOLLOW TREND
+\
+Educational only. Not financial advice
+
+[14.10s frame 06-0014.10s.jpg]
+3 ENTRY CHECKS
+PULLBACK
+FOLLOW TREND
+CHECKLIST
+- BEARISH HOHENTUM
+- PULLBACK TO S/R
+- 123 BEAT
+OO
+Educational only. Not financial advice
+
+[16.45s frame 07-0016.45s.jpg]
+3 ENTRY CHECKS
+PULLBACK
+FOLLOW TREND
+NO SETUP = NO TRABE
+|
+\
+i
+OO
+Educational only Not financial advice

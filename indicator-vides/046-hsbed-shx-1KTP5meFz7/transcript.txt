@@ -1,0 +1,16 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0003.28] When price is in the middle of nowhere, there is no reason to enter.
+[0003.28–0005.84] Price is simply looking for liquidity.
+[0005.84–0008.48] We don't try to guess if it will go up or down.
+[0008.48–0009.36] We just wait.
+[0009.36–0011.92] When price reaches liquidity, it reacts.
+[0011.92–0013.68] Think of liquidity as fuel.
+[0014.24–0018.00] Price is like a supercar that slowed down because the tank was almost empty.
+[0018.56–0022.96] Once liquidity is taken, the tank is full again, and now price is ready to move.
+[0023.60–0025.28] Here comes the big move.
+[0025.28–0027.28] We get a strong bullish breakout.
+[0027.28–0028.72] This move gives us direction.
+[0028.72–0033.60] We don't enter the breakout, we wait for confirmation. Price pulls back into the order block.
+[0033.60–0038.32] This is our confirmation. An order block is usually the last bearish candle before a strong
+[0038.32–0043.52] bullish move. That's where we enter long, with stop-loss placed slightly below the order block,
+[0043.52–0044.64] and we let it go.

@@ -1,0 +1,63 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+Best FVG
+Trading Strategy
+Sell Side
+Grab
+
+[2.93s frame 01-0002.93s.jpg]
+Best FVG
+Trading Strategy
+i"
+Consolidation
+
+[5.85s frame 02-0005.85s.jpg]
+Best FVG
+Trading Strategy
+‘Buy Side
+Sell ide
+
+[8.78s frame 03-0008.78s.jpg]
+Best FVG
+Trading Strategy
+i!
+
+[11.70s frame 04-0011.70s.jpg]
+Best FVG
+Trading Strategy
+Fve
+i
+ti i'
+Sell ide
+Liquidity Grab
+
+[14.63s frame 05-0014.63s.jpg]
+Best FVG
+Trading Strategy
+08
+ri
+Fve
+i
+i'
+Sell ide
+Liquidity Grab
+
+[17.55s frame 06-0017.55s.jpg]
+Best FVG
+Trading Strategy
+ri,
+Fve
+i
+Sell ide
+Liquidity Grab
+
+[20.48s frame 07-0020.48s.jpg]
+Best FVG
+Trading Strategy
+rast
+r
+i
+i'
+Sell ide
+Liquidity Grab

@@ -1,0 +1,24 @@
+{
+  "index": 157,
+  "creator": "Liquidity Logic",
+  "url": "https://www.facebook.com/share/r/1CJXDjUcZs/",
+  "group": "8:49 AM (15)",
+  "directory": "157-liquidity-logic-1CJXDjUcZs",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:10:09.046594+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 514692,
+    "sha256": "ae0cf382764ec60ecf286aee70a44fa5dd0208e7cc5c1c60f18d05bf0f39d19b",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:10:14.275361+00:00"
+  },
+  "title": "54K views · 719 reactions | Why does price spike through a low, then reverse? Because that low is full of stops. Learn how it works in our free ICT Foundations course: https://liquiditylogic.net/#course Educational content only. Not financial advice. #ICT #SmartMoneyConcepts #LiquiditySweep #TradingEducation | Liquidity Logic",
+  "video_id": "1041493982271024",
+  "duration": 29.833,
+  "resolved_url": "https://m.facebook.com/watch/?v=1041493982271024&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.278994+00:00",
+  "review_method": "manual synthesis of the complete machine transcript and saved source material"
+}

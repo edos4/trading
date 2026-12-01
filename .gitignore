@@ -64,4 +64,6 @@ logs/.daily-bars-*.tmp
 # Independent historical experiment artifacts (source manifest is tracked).
 /logs/experiments/
 
-indicator-vides
+indicator-vides/**/video.mp4
+indicator-vides/**/download.log
+indicator-vides.zip

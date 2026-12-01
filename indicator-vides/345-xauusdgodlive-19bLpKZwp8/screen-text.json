@@ -1,0 +1,3865 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "A",
+          "confidence": 0.7305
+        },
+        {
+          "text": "USD",
+          "confidence": 0.9546
+        },
+        {
+          "text": "EOD",
+          "confidence": 0.5936
+        }
+      ]
+    },
+    {
+      "seconds": 5.46,
+      "frame": "01-0005.46s.jpg",
+      "lines": [
+        {
+          "text": "XAUUSD 1 DAY",
+          "confidence": 0.9493
+        },
+        {
+          "text": "L",
+          "confidence": 0.5533
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6427
+        },
+        {
+          "text": "|",
+          "confidence": 0.9485
+        },
+        {
+          "text": "|",
+          "confidence": 0.9112
+        },
+        {
+          "text": "|",
+          "confidence": 0.7996
+        },
+        {
+          "text": "|",
+          "confidence": 0.8829
+        },
+        {
+          "text": "t",
+          "confidence": 0.7001
+        },
+        {
+          "text": "(4,132.19",
+          "confidence": 0.6207
+        },
+        {
+          "text": "|",
+          "confidence": 0.9571
+        },
+        {
+          "text": "| |",
+          "confidence": 0.8288
+        },
+        {
+          "text": "ProRealTime",
+          "confidence": 0.9191
+        }
+      ]
+    },
+    {
+      "seconds": 10.93,
+      "frame": "02-0010.93s.jpg",
+      "lines": [
+        {
+          "text": "f XAUUSD 1 DAY",
+          "confidence": 0.9241
+        },
+        {
+          "text": "|",
+          "confidence": 0.9079
+        },
+        {
+          "text": "|",
+          "confidence": 0.9302
+        },
+        {
+          "text": "Ny",
+          "confidence": 0.5533
+        },
+        {
+          "text": "|",
+          "confidence": 0.8529
+        },
+        {
+          "text": "i",
+          "confidence": 0.6645
+        },
+        {
+          "text": "|",
+          "confidence": 0.9582
+        },
+        {
+          "text": "ProRealTime",
+          "confidence": 0.9252
+        },
+        {
+          "text": "$4,400",
+          "confidence": 0.964
+        }
+      ]
+    },
+    {
+      "seconds": 16.39,
+      "frame": "03-0016.39s.jpg",
+      "lines": [
+        {
+          "text": "XAUUSD 1 DAY",
+          "confidence": 0.9414
+        },
+        {
+          "text": "Gop",
+          "confidence": 0.594
+        },
+        {
+          "text": "|",
+          "confidence": 0.9075
+        },
+        {
+          "text": "|",
+          "confidence": 0.5722
+        },
+        {
+          "text": ",400",
+          "confidence": 0.7507
+        },
+        {
+          "text": "hail",
+          "confidence": 0.7098
+        },
+        {
+          "text": "That",
+          "confidence": 0.9655
+        }
+      ]
+    },
+    {
+      "seconds": 21.85,
+      "frame": "04-0021.85s.jpg",
+      "lines": [
+        {
+          "text": "XAUUSD 1 DAY",
+          "confidence": 0.9469
+        },
+        {
+          "text": "p=",
+          "confidence": 0.6103
+        },
+        {
+          "text": "Price",
+          "confidence": 0.9666
+        },
+        {
+          "text": "SMA (200)",
+          "confidence": 0.9579
+        },
+        {
+          "text": "SMA (100)",
+          "confidence": 0.9556
+        },
+        {
+          "text": "SMA (50)",
+          "confidence": 0.9548
+        },
+        {
+          "text": "OO",
+          "confidence": 0.8435
+        },
+        {
+          "text": "Year: High 5,598.16 Low 3,942.78",
+          "confidence": 0.9653
+        },
+        {
+          "text": "5,000",
+          "confidence": 0.9594
+        },
+        {
+          "text": "4,900",
+          "confidence": 0.9673
+        },
+        {
+          "text": "4,800",
+          "confidence": 0.9649
+        },
+        {
+          "text": "4,700",
+          "confidence": 0.9609
+        },
+        {
+          "text": "4,600",
+          "confidence": 0.9649
+        },
+        {
+          "text": "th",
+          "confidence": 0.5537
+        },
+        {
+          "text": "i",
+          "confidence": 0.5505
+        },
+        {
+          "text": "4,500",
+          "confidence": 0.9651
+        },
+        {
+          "text": "|",
+          "confidence": 0.9244
+        },
+        {
+          "text": "4,400",
+          "confidence": 0.9665
+        },
+        {
+          "text": "4,300",
+          "confidence": 0.9631
+        },
+        {
+          "text": "|",
+          "confidence": 0.8541
+        },
+        {
+          "text": "4,200",
+          "confidence": 0.9498
+        },
+        {
+          "text": "4,100",
+          "confidence": 0.9685
+        },
+        {
+          "text": "|",
+          "confidence": 0.9342
+        },
+        {
+          "text": "4,000",
+          "confidence": 0.9623
+        },
+        {
+          "text": "3,900",
+          "confidence": 0.9674
+        },
+        {
+          "text": "ProR",
+          "confidence": 0.9122
+        },
+        {
+          "text": "Apr",
+          "confidence": 0.9606
+        },
+        {
+          "text": "May",
+          "confidence": 0.965
+        },
+        {
+          "text": "Jun",
+          "confidence": 0.9643
+        },
+        {
+          "text": "Jul",
+          "confidence": 0.9678
+        },
+        {
+          "text": "Aug",
+          "confidence": 0.9671
+        },
+        {
+          "text": "Sep",
+          "confidence": 0.9656
+        },
+        {
+          "text": "Oct",
+          "confidence": 0.9684
+        },
+        {
+          "text": "coming",
+          "confidence": 0.9623
+        },
+        {
+          "text": "FOF",
+          "confidence": 0.9005
+        },
+        {
+          "text": "LY GOLI",
+          "confidence": 0.8334
+        },
+        {
+          "text": "ADING UF T",
+          "confidence": 0.8653
+        },
+        {
+          "text": "LI",
+          "confidence": 0.816
+        },
+        {
+          "text": "AMENT",
+          "confidence": 0.921
+        }
+      ]
+    },
+    {
+      "seconds": 27.31,
+      "frame": "05-0027.31s.jpg",
+      "lines": [
+        {
+          "text": "XAUUSD 1 DAY",
+          "confidence": 0.9485
+        },
+        {
+          "text": "LIVE",
+          "confidence": 0.9594
+        },
+        {
+          "text": "Price",
+          "confidence": 0.9689
+        },
+        {
+          "text": "SMA (200)",
+          "confidence": 0.968
+        },
+        {
+          "text": "SMA (100)",
+          "confidence": 0.9599
+        },
+        {
+          "text": "SMA (50",
+          "confidence": 0.9498
+        },
+        {
+          "text": "OO",
+          "confidence": 0.6077
+        },
+        {
+          "text": "Year: High 5,598.16 Low 3,942.78",
+          "confidence": 0.9637
+        },
+        {
+          "text": "5,000",
+          "confidence": 0.9599
+        },
+        {
+          "text": "4,900",
+          "confidence": 0.9681
+        },
+        {
+          "text": "4,800",
+          "confidence": 0.9692
+        },
+        {
+          "text": "&",
+          "confidence": 0.719
+        },
+        {
+          "text": "=",
+          "confidence": 0.9012
+        },
+        {
+          "text": "4,700",
+          "confidence": 0.969
+        },
+        {
+          "text": "4,600",
+          "confidence": 0.9606
+        },
+        {
+          "text": "4,544.39",
+          "confidence": 0.9528
+        },
+        {
+          "text": "4,500",
+          "confidence": 0.9606
+        },
+        {
+          "text": "ij",
+          "confidence": 0.7539
+        },
+        {
+          "text": "4,400",
+          "confidence": 0.9624
+        },
+        {
+          "text": "4,300",
+          "confidence": 0.9553
+        },
+        {
+          "text": "hi",
+          "confidence": 0.657
+        },
+        {
+          "text": "A",
+          "confidence": 0.6101
+        },
+        {
+          "text": "4,200",
+          "confidence": 0.9547
+        },
+        {
+          "text": "4,100",
+          "confidence": 0.9683
+        },
+        {
+          "text": "4,000",
+          "confidence": 0.9693
+        },
+        {
+          "text": "3,900",
+          "confidence": 0.9642
+        },
+        {
+          "text": "Apr",
+          "confidence": 0.966
+        },
+        {
+          "text": "May",
+          "confidence": 0.9583
+        },
+        {
+          "text": "Jun",
+          "confidence": 0.9594
+        },
+        {
+          "text": "Jul",
+          "confidence": 0.9571
+        },
+        {
+          "text": "Aug",
+          "confidence": 0.9696
+        },
+        {
+          "text": "Sep",
+          "confidence": 0.9687
+        },
+        {
+          "text": "Oc",
+          "confidence": 0.9528
+        },
+        {
+          "text": "where two major",
+          "confidence": 0.9124
+        },
+        {
+          "text": "LOW FOF",
+          "confidence": 0.9645
+        },
+        {
+          "text": "GOLL",
+          "confidence": 0.6677
+        },
+        {
+          "text": "DING UF",
+          "confidence": 0.9634
+        },
+        {
+          "text": "LIKE",
+          "confidence": 0.9646
+        },
+        {
+          "text": "OM",
+          "confidence": 0.9638
+        },
+        {
+          "text": "RE",
+          "confidence": 0.9614
+        }
+      ]
+    },
+    {
+      "seconds": 32.78,
+      "frame": "06-0032.78s.jpg",
+      "lines": [
+        {
+          "text": "XAUUSD 1 DAY",
+          "confidence": 0.9442
+        },
+        {
+          "text": "LIVE",
+          "confidence": 0.9532
+        },
+        {
+          "text": "Price",
+          "confidence": 0.9648
+        },
+        {
+          "text": "SMA (200)",
+          "confidence": 0.9666
+        },
+        {
+          "text": "SMA (100)",
+          "confidence": 0.8825
+        },
+        {
+          "text": "SMA (50",
+          "confidence": 0.9616
+        },
+        {
+          "text": "OO",
+          "confidence": 0.7988
+        },
+        {
+          "text": "Year: High 5,598.16 Low 3,942.78",
+          "confidence": 0.9633
+        },
+        {
+          "text": "5,000",
+          "confidence": 0.965
+        },
+        {
+          "text": "4,900",
+          "confidence": 0.9695
+        },
+        {
+          "text": "4,800",
+          "confidence": 0.9694
+        },
+        {
+          "text": "4,700",
+          "confidence": 0.9658
+        },
+        {
+          "text": "4,600",
+          "confidence": 0.9645
+        },
+        {
+          "text": "4,544.39",
+          "confidence": 0.9425
+        },
+        {
+          "text": "4,500",
+          "confidence": 0.9663
+        },
+        {
+          "text": "ij",
+          "confidence": 0.8561
+        },
+        {
+          "text": "4,400",
+          "confidence": 0.9597
+        },
+        {
+          "text": "hi",
+          "confidence": 0.6243
+        },
+        {
+          "text": "—",
+          "confidence": 0.7515
+        },
+        {
+          "text": "4,200",
+          "confidence": 0.9588
+        },
+        {
+          "text": "4,100",
+          "confidence": 0.9691
+        },
+        {
+          "text": "4,000",
+          "confidence": 0.9693
+        },
+        {
+          "text": "3,900",
+          "confidence": 0.9659
+        },
+        {
+          "text": "jo? —",
+          "confidence": 0.6431
+        },
+        {
+          "text": "Apr",
+          "confidence": 0.9682
+        },
+        {
+          "text": "May",
+          "confidence": 0.9575
+        },
+        {
+          "text": "Jun",
+          "confidence": 0.9669
+        },
+        {
+          "text": "Jul",
+          "confidence": 0.9578
+        },
+        {
+          "text": "Aug",
+          "confidence": 0.9699
+        },
+        {
+          "text": "Sep",
+          "confidence": 0.969
+        },
+        {
+          "text": "Oc",
+          "confidence": 0.949
+        },
+        {
+          "text": "That",
+          "confidence": 0.9649
+        },
+        {
+          "text": "OW FOF",
+          "confidence": 0.9651
+        },
+        {
+          "text": "DAILY",
+          "confidence": 0.6768
+        },
+        {
+          "text": "DING UPDATES",
+          "confidence": 0.958
+        },
+        {
+          "text": "RE",
+          "confidence": 0.9613
+        }
+      ]
+    },
+    {
+      "seconds": 38.24,
+      "frame": "07-0038.24s.jpg",
+      "lines": [
+        {
+          "text": "f XAUUSD 1 DAY",
+          "confidence": 0.9292
+        },
+        {
+          "text": "OO",
+          "confidence": 0.7955
+        },
+        {
+          "text": "@ Pric",
+          "confidence": 0.7519
+        },
+        {
+          "text": "(200",
+          "confidence": 0.966
+        },
+        {
+          "text": ")",
+          "confidence": 0.9322
+        },
+        {
+          "text": "SMA (100)",
+          "confidence": 0.9383
+        },
+        {
+          "text": "SMA (50)",
+          "confidence": 0.9107
+        },
+        {
+          "text": "Year: High 5,598.16 Low 3,942.78",
+          "confidence": 0.9673
+        },
+        {
+          "text": "5,000",
+          "confidence": 0.963
+        },
+        {
+          "text": "4,900",
+          "confidence": 0.9692
+        },
+        {
+          "text": "4,800",
+          "confidence": 0.9684
+        },
+        {
+          "text": "SHOOTING",
+          "confidence": 0.9312
+        },
+        {
+          "text": "h",
+          "confidence": 0.8289
+        },
+        {
+          "text": "\\",
+          "confidence": 0.9095
+        },
+        {
+          "text": "4,700",
+          "confidence": 0.9634
+        },
+        {
+          "text": "i",
+          "confidence": 0.7223
+        },
+        {
+          "text": "N",
+          "confidence": 0.7421
+        },
+        {
+          "text": "4,600",
+          "confidence": 0.963
+        },
+        {
+          "text": "4,544.39",
+          "confidence": 0.9386
+        },
+        {
+          "text": "4,500",
+          "confidence": 0.9644
+        },
+        {
+          "text": "i",
+          "confidence": 0.7761
+        },
+        {
+          "text": "a",
+          "confidence": 0.5675
+        },
+        {
+          "text": "4,400",
+          "confidence": 0.9629
+        },
+        {
+          "text": "OJ",
+          "confidence": 0.6819
+        },
+        {
+          "text": "\\",
+          "confidence": 0.9323
+        },
+        {
+          "text": "4,200",
+          "confidence": 0.9585
+        },
+        {
+          "text": "4,100",
+          "confidence": 0.9683
+        },
+        {
+          "text": "\\",
+          "confidence": 0.5549
+        },
+        {
+          "text": "4,000",
+          "confidence": 0.9606
+        },
+        {
+          "text": "3,900",
+          "confidence": 0.9648
+        },
+        {
+          "text": "Apr",
+          "confidence": 0.9677
+        },
+        {
+          "text": "May",
+          "confidence": 0.9573
+        },
+        {
+          "text": "Jun",
+          "confidence": 0.9606
+        },
+        {
+          "text": "Jul",
+          "confidence": 0.9264
+        },
+        {
+          "text": "Aug",
+          "confidence": 0.9697
+        },
+        {
+          "text": "Sep",
+          "confidence": 0.9698
+        },
+        {
+          "text": "Oct",
+          "confidence": 0.9698
+        },
+        {
+          "text": "clean",
+          "confidence": 0.9628
+        },
+        {
+          "text": "LOW FOR DAI",
+          "confidence": 0.9642
+        },
+        {
+          "text": "GOLD ANAL",
+          "confidence": 0.9639
+        },
+        {
+          "text": "VET",
+          "confidence": 0.9537
+        },
+        {
+          "text": "UF",
+          "confidence": 0.9693
+        },
+        {
+          "text": "LI",
+          "confidence": 0.8818
+        }
+      ]
+    },
+    {
+      "seconds": 43.7,
+      "frame": "08-0043.70s.jpg",
+      "lines": [
+        {
+          "text": "f XAUUSD 1 DAY",
+          "confidence": 0.9236
+        },
+        {
+          "text": "n=",
+          "confidence": 0.905
+        },
+        {
+          "text": "Livi",
+          "confidence": 0.6294
+        },
+        {
+          "text": "OU",
+          "confidence": 0.9162
+        },
+        {
+          "text": "@ Pric",
+          "confidence": 0.7695
+        },
+        {
+          "text": "MA (200",
+          "confidence": 0.962
+        },
+        {
+          "text": ")",
+          "confidence": 0.9323
+        },
+        {
+          "text": "SMA (100)",
+          "confidence": 0.9193
+        },
+        {
+          "text": "SMA (50)",
+          "confidence": 0.9201
+        },
+        {
+          "text": "CB CONSUMER",
+          "confidence": 0.9445
+        },
+        {
+          "text": "Year: High 5,598.16 Low 3,942.78",
+          "confidence": 0.9669
+        },
+        {
+          "text": "JOLTS JOB OPENINGS",
+          "confidence": 0.9477
+        },
+        {
+          "text": "KEY LEVELS",
+          "confidence": 0.9675
+        },
+        {
+          "text": "5,000",
+          "confidence": 0.9647
+        },
+        {
+          "text": "R2: 4405",
+          "confidence": 0.9329
+        },
+        {
+          "text": "Rl: 4271",
+          "confidence": 0.8332
+        },
+        {
+          "text": "4,900",
+          "confidence": 0.9689
+        },
+        {
+          "text": "PP: 4128",
+          "confidence": 0.9622
+        },
+        {
+          "text": "S1: 4110",
+          "confidence": 0.8737
+        },
+        {
+          "text": "4,800",
+          "confidence": 0.967
+        },
+        {
+          "text": "HOC",
+          "confidence": 0.8685
+        },
+        {
+          "text": "NC",
+          "confidence": 0.8036
+        },
+        {
+          "text": "ING",
+          "confidence": 0.7018
+        },
+        {
+          "text": "4,700",
+          "confidence": 0.9604
+        },
+        {
+          "text": "i\"",
+          "confidence": 0.7592
+        },
+        {
+          "text": "4,600",
+          "confidence": 0.9214
+        },
+        {
+          "text": "4,544.39",
+          "confidence": 0.9586
+        },
+        {
+          "text": "4,500",
+          "confidence": 0.9542
+        },
+        {
+          "text": "i",
+          "confidence": 0.8351
+        },
+        {
+          "text": "4",
+          "confidence": 0.6547
+        },
+        {
+          "text": "4,400",
+          "confidence": 0.9568
+        },
+        {
+          "text": "4,324.22",
+          "confidence": 0.8868
+        },
+        {
+          "text": "|",
+          "confidence": 0.6992
+        },
+        {
+          "text": "4,200",
+          "confidence": 0.9589
+        },
+        {
+          "text": "—",
+          "confidence": 0.5819
+        },
+        {
+          "text": "— BULI",
+          "confidence": 0.7627
+        },
+        {
+          "text": "4,100",
+          "confidence": 0.9656
+        },
+        {
+          "text": "| |",
+          "confidence": 0.9497
+        },
+        {
+          "text": "4,000",
+          "confidence": 0.9607
+        },
+        {
+          "text": "3,900",
+          "confidence": 0.9684
+        },
+        {
+          "text": "Apr",
+          "confidence": 0.9679
+        },
+        {
+          "text": "May",
+          "confidence": 0.9613
+        },
+        {
+          "text": "Jun",
+          "confidence": 0.9595
+        },
+        {
+          "text": "Jul",
+          "confidence": 0.9111
+        },
+        {
+          "text": "Aug",
+          "confidence": 0.9662
+        },
+        {
+          "text": "Sep",
+          "confidence": 0.969
+        },
+        {
+          "text": "Oct",
+          "confidence": 0.9657
+        },
+        {
+          "text": "that breaks with this",
+          "confidence": 0.9605
+        },
+        {
+          "text": "LOW FOR DAILY",
+          "confidence": 0.9553
+        },
+        {
+          "text": "TRA",
+          "confidence": 0.97
+        },
+        {
+          "text": "NG",
+          "confidence": 0.8765
+        },
+        {
+          "text": "LIKE",
+          "confidence": 0.9656
+        },
+        {
+          "text": "RE",
+          "confidence": 0.962
+        }
+      ]
+    },
+    {
+      "seconds": 49.16,
+      "frame": "09-0049.16s.jpg",
+      "lines": [
+        {
+          "text": "| XAUUSD 1 DAY",
+          "confidence": 0.8783
+        },
+        {
+          "text": "Price",
+          "confidence": 0.9616
+        },
+        {
+          "text": "SMA",
+          "confidence": 0.8289
+        },
+        {
+          "text": "(200)",
+          "confidence": 0.9687
+        },
+        {
+          "text": "SMA (100)",
+          "confidence": 0.9237
+        },
+        {
+          "text": "SMA (50)",
+          "confidence": 0.8982
+        },
+        {
+          "text": "OU",
+          "confidence": 0.9068
+        },
+        {
+          "text": "CB CONSUMER CONFIDENCE",
+          "confidence": 0.9537
+        },
+        {
+          "text": "Year: High 5,598.16 Low 3,942.78",
+          "confidence": 0.9655
+        },
+        {
+          "text": "JOLTS JOB OPENINGS",
+          "confidence": 0.9329
+        },
+        {
+          "text": "KEY LEVELS",
+          "confidence": 0.9571
+        },
+        {
+          "text": "5,000",
+          "confidence": 0.9671
+        },
+        {
+          "text": "R2:",
+          "confidence": 0.892
+        },
+        {
+          "text": "4405",
+          "confidence": 0.9637
+        },
+        {
+          "text": "Rl:",
+          "confidence": 0.7581
+        },
+        {
+          "text": "4271",
+          "confidence": 0.9468
+        },
+        {
+          "text": "4,900",
+          "confidence": 0.969
+        },
+        {
+          "text": "PP:",
+          "confidence": 0.9635
+        },
+        {
+          "text": "4128",
+          "confidence": 0.9675
+        },
+        {
+          "text": "SH",
+          "confidence": 0.9683
+        },
+        {
+          "text": "NC",
+          "confidence": 0.9436
+        },
+        {
+          "text": "SI:",
+          "confidence": 0.7204
+        },
+        {
+          "text": "4110",
+          "confidence": 0.9616
+        },
+        {
+          "text": "4,800",
+          "confidence": 0.9651
+        },
+        {
+          "text": "\\",
+          "confidence": 0.8664
+        },
+        {
+          "text": "3986 |",
+          "confidence": 0.7583
+        },
+        {
+          "text": "_—",
+          "confidence": 0.6411
+        },
+        {
+          "text": "SHOC",
+          "confidence": 0.929
+        },
+        {
+          "text": "NC",
+          "confidence": 0.9072
+        },
+        {
+          "text": "4,700",
+          "confidence": 0.9558
+        },
+        {
+          "text": "AR",
+          "confidence": 0.9682
+        },
+        {
+          "text": "|",
+          "confidence": 0.9142
+        },
+        {
+          "text": "4,600",
+          "confidence": 0.9004
+        },
+        {
+          "text": "4,544.39",
+          "confidence": 0.9291
+        },
+        {
+          "text": "4,500",
+          "confidence": 0.959
+        },
+        {
+          "text": "i",
+          "confidence": 0.7622
+        },
+        {
+          "text": "4,400",
+          "confidence": 0.9572
+        },
+        {
+          "text": "\\ IN",
+          "confidence": 0.8867
+        },
+        {
+          "text": "—",
+          "confidence": 0.7136
+        },
+        {
+          "text": "|",
+          "confidence": 0.6689
+        },
+        {
+          "text": "4,200",
+          "confidence": 0.9585
+        },
+        {
+          "text": "—",
+          "confidence": 0.691
+        },
+        {
+          "text": "BULLISH",
+          "confidence": 0.9638
+        },
+        {
+          "text": "4,100",
+          "confidence": 0.9641
+        },
+        {
+          "text": "4,000",
+          "confidence": 0.9625
+        },
+        {
+          "text": "3,900",
+          "confidence": 0.9687
+        },
+        {
+          "text": "Apr",
+          "confidence": 0.9683
+        },
+        {
+          "text": "May",
+          "confidence": 0.9611
+        },
+        {
+          "text": "Jun",
+          "confidence": 0.9611
+        },
+        {
+          "text": "Jul",
+          "confidence": 0.9162
+        },
+        {
+          "text": "Aug",
+          "confidence": 0.9659
+        },
+        {
+          "text": "Sep",
+          "confidence": 0.9687
+        },
+        {
+          "text": "Oct",
+          "confidence": 0.9623
+        },
+        {
+          "text": "The $4,400",
+          "confidence": 0.9525
+        },
+        {
+          "text": "OW FOR DAILY GOLD",
+          "confidence": 0.966
+        },
+        {
+          "text": "GU",
+          "confidence": 0.9679
+        },
+        {
+          "text": "LIKE",
+          "confidence": 0.9622
+        },
+        {
+          "text": "RE",
+          "confidence": 0.9606
+        }
+      ]
+    },
+    {
+      "seconds": 54.63,
+      "frame": "10-0054.63s.jpg",
+      "lines": [
+        {
+          "text": "| XAUUSD 1 DAY",
+          "confidence": 0.8819
+        },
+        {
+          "text": "|",
+          "confidence": 0.846
+        },
+        {
+          "text": "SMA",
+          "confidence": 0.6195
+        },
+        {
+          "text": "(200)",
+          "confidence": 0.9509
+        },
+        {
+          "text": "SMA (100)",
+          "confidence": 0.9229
+        },
+        {
+          "text": "SMA (50)",
+          "confidence": 0.9024
+        },
+        {
+          "text": "OU",
+          "confidence": 0.8563
+        },
+        {
+          "text": "CB CONSUMER",
+          "confidence": 0.951
+        },
+        {
+          "text": "Year: High 5,598.16 Low 3,942.78",
+          "confidence": 0.9662
+        },
+        {
+          "text": "JOLTS JOB OPENINGS",
+          "confidence": 0.9426
+        },
+        {
+          "text": "=",
+          "confidence": 0.8681
+        },
+        {
+          "text": "KEY LEVELS",
+          "confidence": 0.9551
+        },
+        {
+          "text": "5,000",
+          "confidence": 0.9609
+        },
+        {
+          "text": "R2:",
+          "confidence": 0.9017
+        },
+        {
+          "text": "4405",
+          "confidence": 0.9594
+        },
+        {
+          "text": "Rl:",
+          "confidence": 0.6274
+        },
+        {
+          "text": "4271",
+          "confidence": 0.9542
+        },
+        {
+          "text": "4,900",
+          "confidence": 0.9682
+        },
+        {
+          "text": "PP:",
+          "confidence": 0.9545
+        },
+        {
+          "text": "4128",
+          "confidence": 0.9651
+        },
+        {
+          "text": "SI:",
+          "confidence": 0.7136
+        },
+        {
+          "text": "4110",
+          "confidence": 0.9615
+        },
+        {
+          "text": "4,800",
+          "confidence": 0.9669
+        },
+        {
+          "text": "AF",
+          "confidence": 0.9665
+        },
+        {
+          "text": "3986",
+          "confidence": 0.9478
+        },
+        {
+          "text": "4,700",
+          "confidence": 0.959
+        },
+        {
+          "text": "4,600",
+          "confidence": 0.9094
+        },
+        {
+          "text": "4,544.39",
+          "confidence": 0.9167
+        },
+        {
+          "text": "|",
+          "confidence": 0.8413
+        },
+        {
+          "text": "4,500",
+          "confidence": 0.9663
+        },
+        {
+          "text": "4,400",
+          "confidence": 0.9606
+        },
+        {
+          "text": "4 324 22",
+          "confidence": 0.9613
+        },
+        {
+          "text": "4",
+          "confidence": 0.9659
+        },
+        {
+          "text": "DOJI",
+          "confidence": 0.6622
+        },
+        {
+          "text": "|",
+          "confidence": 0.7072
+        },
+        {
+          "text": "1 4,200",
+          "confidence": 0.7992
+        },
+        {
+          "text": "BULLISH",
+          "confidence": 0.9416
+        },
+        {
+          "text": "|",
+          "confidence": 0.8592
+        },
+        {
+          "text": "4,100",
+          "confidence": 0.9658
+        },
+        {
+          "text": "—",
+          "confidence": 0.6335
+        },
+        {
+          "text": "4,000",
+          "confidence": 0.9676
+        },
+        {
+          "text": "3,900",
+          "confidence": 0.9682
+        },
+        {
+          "text": "Apr",
+          "confidence": 0.9672
+        },
+        {
+          "text": "May",
+          "confidence": 0.9614
+        },
+        {
+          "text": "Jun",
+          "confidence": 0.9607
+        },
+        {
+          "text": "Jul",
+          "confidence": 0.9363
+        },
+        {
+          "text": "Aug",
+          "confidence": 0.967
+        },
+        {
+          "text": "Sep",
+          "confidence": 0.9682
+        },
+        {
+          "text": "Oct",
+          "confidence": 0.9623
+        },
+        {
+          "text": "$300",
+          "confidence": 0.9659
+        },
+        {
+          "text": "LOW FOR DAILY GOLD AN",
+          "confidence": 0.9623
+        },
+        {
+          "text": "; UPD",
+          "confidence": 0.801
+        },
+        {
+          "text": "LIKE",
+          "confidence": 0.9622
+        },
+        {
+          "text": "RE",
+          "confidence": 0.96
+        }
+      ]
+    },
+    {
+      "seconds": 60.09,
+      "frame": "11-0060.09s.jpg",
+      "lines": [
+        {
+          "text": "XAUUSD 1 DAY",
+          "confidence": 0.9424
+        },
+        {
+          "text": "Vl",
+          "confidence": 0.6284
+        },
+        {
+          "text": "OU",
+          "confidence": 0.8587
+        },
+        {
+          "text": "@ Price",
+          "confidence": 0.7755
+        },
+        {
+          "text": "SMA (200)",
+          "confidence": 0.9655
+        },
+        {
+          "text": "SMA (100)",
+          "confidence": 0.9167
+        },
+        {
+          "text": "CB CONSUMER CONFIDENCE",
+          "confidence": 0.939
+        },
+        {
+          "text": "Year: High 5,598.16 Low 3,942.78",
+          "confidence": 0.9667
+        },
+        {
+          "text": "JOLTS JOB",
+          "confidence": 0.9438
+        },
+        {
+          "text": "KEY LEVELS",
+          "confidence": 0.9581
+        },
+        {
+          "text": "5,000",
+          "confidence": 0.9595
+        },
+        {
+          "text": "R2: 4405",
+          "confidence": 0.9096
+        },
+        {
+          "text": "4,900",
+          "confidence": 0.9685
+        },
+        {
+          "text": "Rl: 4271",
+          "confidence": 0.7669
+        },
+        {
+          "text": "—",
+          "confidence": 0.634
+        },
+        {
+          "text": "PP: 4128",
+          "confidence": 0.9667
+        },
+        {
+          "text": "4,800",
+          "confidence": 0.9651
+        },
+        {
+          "text": "3986",
+          "confidence": 0.9604
+        },
+        {
+          "text": "ING",
+          "confidence": 0.952
+        },
+        {
+          "text": "4,700",
+          "confidence": 0.9589
+        },
+        {
+          "text": "AR",
+          "confidence": 0.8744
+        },
+        {
+          "text": "ONY",
+          "confidence": 0.5661
+        },
+        {
+          "text": "4,600",
+          "confidence": 0.9673
+        },
+        {
+          "text": "4,544.39",
+          "confidence": 0.9541
+        },
+        {
+          "text": "4,500",
+          "confidence": 0.9588
+        },
+        {
+          "text": "i",
+          "confidence": 0.7639
+        },
+        {
+          "text": "a",
+          "confidence": 0.624
+        },
+        {
+          "text": "Iti",
+          "confidence": 0.6204
+        },
+        {
+          "text": "4,400",
+          "confidence": 0.9555
+        },
+        {
+          "text": "IN",
+          "confidence": 0.9643
+        },
+        {
+          "text": "324.22",
+          "confidence": 0.934
+        },
+        {
+          "text": "1)",
+          "confidence": 0.665
+        },
+        {
+          "text": "DOJI",
+          "confidence": 0.6985
+        },
+        {
+          "text": "TER",
+          "confidence": 0.9622
+        },
+        {
+          "text": "=",
+          "confidence": 0.6223
+        },
+        {
+          "text": "4,200",
+          "confidence": 0.9631
+        },
+        {
+          "text": "J BULLISH",
+          "confidence": 0.934
+        },
+        {
+          "text": "4,100",
+          "confidence": 0.965
+        },
+        {
+          "text": "| |",
+          "confidence": 0.8907
+        },
+        {
+          "text": "4,000",
+          "confidence": 0.9588
+        },
+        {
+          "text": "3,900",
+          "confidence": 0.9682
+        },
+        {
+          "text": "Apr",
+          "confidence": 0.968
+        },
+        {
+          "text": "May",
+          "confidence": 0.9598
+        },
+        {
+          "text": "Jun",
+          "confidence": 0.9626
+        },
+        {
+          "text": "Jul",
+          "confidence": 0.9209
+        },
+        {
+          "text": "Aug",
+          "confidence": 0.967
+        },
+        {
+          "text": "Sep",
+          "confidence": 0.968
+        },
+        {
+          "text": "Oct",
+          "confidence": 0.9623
+        },
+        {
+          "text": "line, |",
+          "confidence": 0.8306
+        },
+        {
+          "text": "LOW FOR D",
+          "confidence": 0.8673
+        },
+        {
+          "text": "ILY GOLL",
+          "confidence": 0.9025
+        },
+        {
+          "text": "TRADING UP",
+          "confidence": 0.9623
+        },
+        {
+          "text": "LI",
+          "confidence": 0.8988
+        }
+      ]
+    },
+    {
+      "seconds": 65.55,
+      "frame": "12-0065.55s.jpg",
+      "lines": [
+        {
+          "text": "XAUUSD 1 DAY",
+          "confidence": 0.9405
+        },
+        {
+          "text": "OU",
+          "confidence": 0.9117
+        },
+        {
+          "text": "Price",
+          "confidence": 0.9685
+        },
+        {
+          "text": "SMA (200)",
+          "confidence": 0.9669
+        },
+        {
+          "text": "SMA (100)",
+          "confidence": 0.7657
+        },
+        {
+          "text": "CB CONSUMER",
+          "confidence": 0.9433
+        },
+        {
+          "text": "Year: High 5,598.16 Low 3,942.78",
+          "confidence": 0.967
+        },
+        {
+          "text": "JOLTS JOB",
+          "confidence": 0.9446
+        },
+        {
+          "text": "KEY LEVELS",
+          "confidence": 0.9672
+        },
+        {
+          "text": "5,000",
+          "confidence": 0.9609
+        },
+        {
+          "text": "R2: 4405",
+          "confidence": 0.8905
+        },
+        {
+          "text": "4,900",
+          "confidence": 0.9687
+        },
+        {
+          "text": "Rl: 4271",
+          "confidence": 0.9174
+        },
+        {
+          "text": "PP: 4128",
+          "confidence": 0.9664
+        },
+        {
+          "text": "$1: 4110",
+          "confidence": 0.6156
+        },
+        {
+          "text": "4,800",
+          "confidence": 0.9661
+        },
+        {
+          "text": "OOTING",
+          "confidence": 0.853
+        },
+        {
+          "text": "STAR",
+          "confidence": 0.9611
+        },
+        {
+          "text": "$2: 3986",
+          "confidence": 0.8569
+        },
+        {
+          "text": "4,700",
+          "confidence": 0.9524
+        },
+        {
+          "text": "|",
+          "confidence": 0.9372
+        },
+        {
+          "text": "4,600",
+          "confidence": 0.9671
+        },
+        {
+          "text": "1",
+          "confidence": 0.7264
+        },
+        {
+          "text": "4,544.39",
+          "confidence": 0.9526
+        },
+        {
+          "text": "4,500",
+          "confidence": 0.9637
+        },
+        {
+          "text": "a",
+          "confidence": 0.5642
+        },
+        {
+          "text": "4,400",
+          "confidence": 0.9607
+        },
+        {
+          "text": "Cl:",
+          "confidence": 0.7921
+        },
+        {
+          "text": "4,324.22",
+          "confidence": 0.9433
+        },
+        {
+          "text": "=",
+          "confidence": 0.9114
+        },
+        {
+          "text": "429",
+          "confidence": 0.9349
+        },
+        {
+          "text": "/",
+          "confidence": 0.8556
+        },
+        {
+          "text": "| CLUSTER",
+          "confidence": 0.8673
+        },
+        {
+          "text": "4,200",
+          "confidence": 0.9645
+        },
+        {
+          "text": "\\ |",
+          "confidence": 0.8454
+        },
+        {
+          "text": "BULLISH",
+          "confidence": 0.958
+        },
+        {
+          "text": "4,100",
+          "confidence": 0.9655
+        },
+        {
+          "text": "|",
+          "confidence": 0.9105
+        },
+        {
+          "text": "\\",
+          "confidence": 0.7536
+        },
+        {
+          "text": "4,000",
+          "confidence": 0.9604
+        },
+        {
+          "text": "— =",
+          "confidence": 0.7093
+        },
+        {
+          "text": "3,900",
+          "confidence": 0.9679
+        },
+        {
+          "text": "ProRe",
+          "confidence": 0.9297
+        },
+        {
+          "text": "Apr",
+          "confidence": 0.9685
+        },
+        {
+          "text": "May",
+          "confidence": 0.9636
+        },
+        {
+          "text": "Jun",
+          "confidence": 0.9584
+        },
+        {
+          "text": "Jul",
+          "confidence": 0.9347
+        },
+        {
+          "text": "Aug",
+          "confidence": 0.9666
+        },
+        {
+          "text": "Sep",
+          "confidence": 0.9678
+        },
+        {
+          "text": "Oct",
+          "confidence": 0.9623
+        },
+        {
+          "text": "OF",
+          "confidence": 0.9379
+        },
+        {
+          "text": "IL",
+          "confidence": 0.7
+        },
+        {
+          "text": "GOLL",
+          "confidence": 0.8642
+        },
+        {
+          "text": "\\N",
+          "confidence": 0.9164
+        },
+        {
+          "text": "ADING UF",
+          "confidence": 0.9439
+        },
+        {
+          "text": "Lik",
+          "confidence": 0.6768
+        },
+        {
+          "text": "RE",
+          "confidence": 0.9604
+        }
+      ]
+    },
+    {
+      "seconds": 71.02,
+      "frame": "13-0071.02s.jpg",
+      "lines": [
+        {
+          "text": "f XAUUSD 1 DAY",
+          "confidence": 0.9336
+        },
+        {
+          "text": "LIVE",
+          "confidence": 0.962
+        },
+        {
+          "text": "OU",
+          "confidence": 0.8667
+        },
+        {
+          "text": "@ Pri",
+          "confidence": 0.8117
+        },
+        {
+          "text": "(200",
+          "confidence": 0.9697
+        },
+        {
+          "text": ")",
+          "confidence": 0.9323
+        },
+        {
+          "text": "SMA (100)",
+          "confidence": 0.9358
+        },
+        {
+          "text": "SMA (50)",
+          "confidence": 0.9081
+        },
+        {
+          "text": "CB CONSUMER CONFIDENCE",
+          "confidence": 0.9537
+        },
+        {
+          "text": "Year: High 5,598.16 Low 3,942.78",
+          "confidence": 0.967
+        },
+        {
+          "text": "JOLTS JOB",
+          "confidence": 0.9361
+        },
+        {
+          "text": "KEY LEVELS",
+          "confidence": 0.9611
+        },
+        {
+          "text": "5,000",
+          "confidence": 0.9561
+        },
+        {
+          "text": "R2: 4405",
+          "confidence": 0.8984
+        },
+        {
+          "text": "4,900",
+          "confidence": 0.9686
+        },
+        {
+          "text": "Rl: 4271",
+          "confidence": 0.7892
+        },
+        {
+          "text": "PP: 4128",
+          "confidence": 0.9656
+        },
+        {
+          "text": "4110",
+          "confidence": 0.6353
+        },
+        {
+          "text": "4,800",
+          "confidence": 0.9663
+        },
+        {
+          "text": "SHC",
+          "confidence": 0.933
+        },
+        {
+          "text": "FING",
+          "confidence": 0.8216
+        },
+        {
+          "text": "\\",
+          "confidence": 0.5599
+        },
+        {
+          "text": "SHO!",
+          "confidence": 0.7082
+        },
+        {
+          "text": "ING",
+          "confidence": 0.9468
+        },
+        {
+          "text": "4,700",
+          "confidence": 0.9536
+        },
+        {
+          "text": "4,600",
+          "confidence": 0.9072
+        },
+        {
+          "text": "4,544.39",
+          "confidence": 0.9539
+        },
+        {
+          "text": "4,500",
+          "confidence": 0.962
+        },
+        {
+          "text": "4,400",
+          "confidence": 0.9627
+        },
+        {
+          "text": "OJ!",
+          "confidence": 0.5941
+        },
+        {
+          "text": "4,324",
+          "confidence": 0.9049
+        },
+        {
+          "text": "DOJI",
+          "confidence": 0.5937
+        },
+        {
+          "text": "cL",
+          "confidence": 0.8725
+        },
+        {
+          "text": "1 4,200",
+          "confidence": 0.78
+        },
+        {
+          "text": "BUL",
+          "confidence": 0.9321
+        },
+        {
+          "text": "4,100",
+          "confidence": 0.9655
+        },
+        {
+          "text": "\\M",
+          "confidence": 0.6924
+        },
+        {
+          "text": "| |",
+          "confidence": 0.8799
+        },
+        {
+          "text": "4,000",
+          "confidence": 0.9621
+        },
+        {
+          "text": "3,900",
+          "confidence": 0.9674
+        },
+        {
+          "text": "Apr",
+          "confidence": 0.9672
+        },
+        {
+          "text": "May",
+          "confidence": 0.9605
+        },
+        {
+          "text": "Jun",
+          "confidence": 0.963
+        },
+        {
+          "text": "Jul",
+          "confidence": 0.9162
+        },
+        {
+          "text": "Aug",
+          "confidence": 0.9669
+        },
+        {
+          "text": "Sep",
+          "confidence": 0.9682
+        },
+        {
+          "text": "Oct",
+          "confidence": 0.9623
+        },
+        {
+          "text": "And if that",
+          "confidence": 0.9461
+        },
+        {
+          "text": "LOW FOR DAILY GOLD A",
+          "confidence": 0.9272
+        },
+        {
+          "text": "LIVE TF",
+          "confidence": 0.9619
+        },
+        {
+          "text": "NG UF",
+          "confidence": 0.9373
+        },
+        {
+          "text": "LIKE",
+          "confidence": 0.9639
+        }
+      ]
+    },
+    {
+      "seconds": 76.48,
+      "frame": "14-0076.48s.jpg",
+      "lines": [
+        {
+          "text": "XAUUSD 1 DAY",
+          "confidence": 0.9443
+        },
+        {
+          "text": "44",
+          "confidence": 0.8119
+        },
+        {
+          "text": "OU",
+          "confidence": 0.8223
+        },
+        {
+          "text": "@ Pri",
+          "confidence": 0.8268
+        },
+        {
+          "text": "(200",
+          "confidence": 0.9697
+        },
+        {
+          "text": ")",
+          "confidence": 0.9321
+        },
+        {
+          "text": "SMA (100)",
+          "confidence": 0.9258
+        },
+        {
+          "text": "SMA (50)",
+          "confidence": 0.8617
+        },
+        {
+          "text": "CB CONSUMER CONFIDENCE",
+          "confidence": 0.9502
+        },
+        {
+          "text": "Year: High 5,598.16 Low 3,942.78",
+          "confidence": 0.967
+        },
+        {
+          "text": "JOLTS JOB",
+          "confidence": 0.9452
+        },
+        {
+          "text": "KEY LEVELS",
+          "confidence": 0.9612
+        },
+        {
+          "text": "5,000",
+          "confidence": 0.9561
+        },
+        {
+          "text": "R2: 4405",
+          "confidence": 0.926
+        },
+        {
+          "text": "4,900",
+          "confidence": 0.9679
+        },
+        {
+          "text": "Rl: 4271",
+          "confidence": 0.7842
+        },
+        {
+          "text": "PP: 4128",
+          "confidence": 0.9658
+        },
+        {
+          "text": "4,800",
+          "confidence": 0.9662
+        },
+        {
+          "text": "SHO:",
+          "confidence": 0.8086
+        },
+        {
+          "text": "N\\",
+          "confidence": 0.5564
+        },
+        {
+          "text": "5986 |",
+          "confidence": 0.8734
+        },
+        {
+          "text": "SHO!",
+          "confidence": 0.7082
+        },
+        {
+          "text": "ING",
+          "confidence": 0.9484
+        },
+        {
+          "text": "4,700",
+          "confidence": 0.9522
+        },
+        {
+          "text": "|",
+          "confidence": 0.9171
+        },
+        {
+          "text": "4,600",
+          "confidence": 0.9315
+        },
+        {
+          "text": "4,544.39",
+          "confidence": 0.9577
+        },
+        {
+          "text": "4,500",
+          "confidence": 0.9594
+        },
+        {
+          "text": "i",
+          "confidence": 0.7834
+        },
+        {
+          "text": "4,400",
+          "confidence": 0.9615
+        },
+        {
+          "text": "4",
+          "confidence": 0.7731
+        },
+        {
+          "text": "4 324 22",
+          "confidence": 0.9608
+        },
+        {
+          "text": "DOII",
+          "confidence": 0.6636
+        },
+        {
+          "text": "cL",
+          "confidence": 0.8879
+        },
+        {
+          "text": "1 4,200",
+          "confidence": 0.7632
+        },
+        {
+          "text": "\\M",
+          "confidence": 0.753
+        },
+        {
+          "text": "BUL",
+          "confidence": 0.9297
+        },
+        {
+          "text": "4,100",
+          "confidence": 0.9663
+        },
+        {
+          "text": "| |",
+          "confidence": 0.8864
+        },
+        {
+          "text": "4,000",
+          "confidence": 0.9678
+        },
+        {
+          "text": "3,900",
+          "confidence": 0.9681
+        },
+        {
+          "text": "Apr",
+          "confidence": 0.9686
+        },
+        {
+          "text": "May",
+          "confidence": 0.9604
+        },
+        {
+          "text": "Jun",
+          "confidence": 0.9587
+        },
+        {
+          "text": "Jul",
+          "confidence": 0.9162
+        },
+        {
+          "text": "Aug",
+          "confidence": 0.9673
+        },
+        {
+          "text": "Sep",
+          "confidence": 0.9691
+        },
+        {
+          "text": "Oct",
+          "confidence": 0.9623
+        },
+        {
+          "text": "And",
+          "confidence": 0.9685
+        },
+        {
+          "text": "LOW FOF",
+          "confidence": 0.9652
+        },
+        {
+          "text": "GOLD ANAL",
+          "confidence": 0.9621
+        },
+        {
+          "text": "DING UF",
+          "confidence": 0.9669
+        },
+        {
+          "text": "LIKE",
+          "confidence": 0.9627
+        }
+      ]
+    },
+    {
+      "seconds": 81.94,
+      "frame": "15-0081.94s.jpg",
+      "lines": [
+        {
+          "text": "( XAUUSD 1 DAY",
+          "confidence": 0.9067
+        },
+        {
+          "text": "Price",
+          "confidence": 0.9641
+        },
+        {
+          "text": "SMA",
+          "confidence": 0.7608
+        },
+        {
+          "text": "(200)",
+          "confidence": 0.9698
+        },
+        {
+          "text": "SMA (100)",
+          "confidence": 0.9223
+        },
+        {
+          "text": "SMA (50)",
+          "confidence": 0.8854
+        },
+        {
+          "text": "OU",
+          "confidence": 0.8646
+        },
+        {
+          "text": "CB CONSUMER CONFIDENCE",
+          "confidence": 0.9533
+        },
+        {
+          "text": "Year: High 5,598.16 Low 3,942.78",
+          "confidence": 0.9658
+        },
+        {
+          "text": "JOLTS JOB OPENINGS",
+          "confidence": 0.9432
+        },
+        {
+          "text": "5,000",
+          "confidence": 0.962
+        },
+        {
+          "text": "KEY LEVELS",
+          "confidence": 0.9629
+        },
+        {
+          "text": "R2: 4405",
+          "confidence": 0.9298
+        },
+        {
+          "text": "Rl: 4271",
+          "confidence": 0.8178
+        },
+        {
+          "text": "4,900",
+          "confidence": 0.968
+        },
+        {
+          "text": "PP: 4128",
+          "confidence": 0.9643
+        },
+        {
+          "text": "HO:",
+          "confidence": 0.7922
+        },
+        {
+          "text": "4,800",
+          "confidence": 0.9665
+        },
+        {
+          "text": "hoo",
+          "confidence": 0.5935
+        },
+        {
+          "text": "5986 |",
+          "confidence": 0.8654
+        },
+        {
+          "text": "SHOC",
+          "confidence": 0.9305
+        },
+        {
+          "text": "NC",
+          "confidence": 0.9674
+        },
+        {
+          "text": "4,700",
+          "confidence": 0.9595
+        },
+        {
+          "text": "AR",
+          "confidence": 0.9014
+        },
+        {
+          "text": "\\",
+          "confidence": 0.9314
+        },
+        {
+          "text": "|",
+          "confidence": 0.9244
+        },
+        {
+          "text": "4,600",
+          "confidence": 0.9322
+        },
+        {
+          "text": "4,544.39",
+          "confidence": 0.9575
+        },
+        {
+          "text": "4,500",
+          "confidence": 0.9586
+        },
+        {
+          "text": "i",
+          "confidence": 0.7825
+        },
+        {
+          "text": "4",
+          "confidence": 0.7168
+        },
+        {
+          "text": "iM)",
+          "confidence": 0.5714
+        },
+        {
+          "text": "4,400",
+          "confidence": 0.9568
+        },
+        {
+          "text": "DOII",
+          "confidence": 0.6859
+        },
+        {
+          "text": "4,200",
+          "confidence": 0.9628
+        },
+        {
+          "text": "BUL",
+          "confidence": 0.9011
+        },
+        {
+          "text": "4,100",
+          "confidence": 0.9663
+        },
+        {
+          "text": "\\MAR",
+          "confidence": 0.6535
+        },
+        {
+          "text": "| |",
+          "confidence": 0.8531
+        },
+        {
+          "text": "4,000",
+          "confidence": 0.9571
+        },
+        {
+          "text": "3,900",
+          "confidence": 0.9683
+        },
+        {
+          "text": "Apr",
+          "confidence": 0.9672
+        },
+        {
+          "text": "May",
+          "confidence": 0.9605
+        },
+        {
+          "text": "Jun",
+          "confidence": 0.9625
+        },
+        {
+          "text": "Jul",
+          "confidence": 0.9162
+        },
+        {
+          "text": "Aug",
+          "confidence": 0.967
+        },
+        {
+          "text": "Sep",
+          "confidence": 0.9685
+        },
+        {
+          "text": "Oct",
+          "confidence": 0.9623
+        },
+        {
+          "text": "average, the 50,",
+          "confidence": 0.9609
+        },
+        {
+          "text": "LOW FOF",
+          "confidence": 0.9665
+        },
+        {
+          "text": "GOLD A",
+          "confidence": 0.9047
+        },
+        {
+          "text": "IPE",
+          "confidence": 0.6262
+        },
+        {
+          "text": "LIKE",
+          "confidence": 0.9633
+        }
+      ]
+    },
+    {
+      "seconds": 87.4,
+      "frame": "16-0087.40s.jpg",
+      "lines": [
+        {
+          "text": "f XAUUSD 1 DAY",
+          "confidence": 0.9289
+        },
+        {
+          "text": "LIV",
+          "confidence": 0.6007
+        },
+        {
+          "text": "a Price",
+          "confidence": 0.9245
+        },
+        {
+          "text": "(200",
+          "confidence": 0.9697
+        },
+        {
+          "text": ")",
+          "confidence": 0.9323
+        },
+        {
+          "text": "SMA (100)",
+          "confidence": 0.9295
+        },
+        {
+          "text": "SMA (50)",
+          "confidence": 0.8918
+        },
+        {
+          "text": "OU",
+          "confidence": 0.8857
+        },
+        {
+          "text": "CB CONSUMER CONFIDENCE",
+          "confidence": 0.953
+        },
+        {
+          "text": "Year: High 5,598.16 Low 3,942.78",
+          "confidence": 0.9668
+        },
+        {
+          "text": "JOLTS JOB OPENINGS",
+          "confidence": 0.9404
+        },
+        {
+          "text": "5,000",
+          "confidence": 0.9608
+        },
+        {
+          "text": "KEY LEVELS",
+          "confidence": 0.9638
+        },
+        {
+          "text": "R2:",
+          "confidence": 0.8728
+        },
+        {
+          "text": "4405",
+          "confidence": 0.9585
+        },
+        {
+          "text": "RI:",
+          "confidence": 0.7743
+        },
+        {
+          "text": "4271",
+          "confidence": 0.9604
+        },
+        {
+          "text": "4,900",
+          "confidence": 0.9684
+        },
+        {
+          "text": "PP:",
+          "confidence": 0.9532
+        },
+        {
+          "text": "4128",
+          "confidence": 0.9666
+        },
+        {
+          "text": "4,800",
+          "confidence": 0.9665
+        },
+        {
+          "text": "INC Sosa",
+          "confidence": 0.7591
+        },
+        {
+          "text": "|",
+          "confidence": 0.9251
+        },
+        {
+          "text": "SHOOTING",
+          "confidence": 0.9679
+        },
+        {
+          "text": "4,700",
+          "confidence": 0.9611
+        },
+        {
+          "text": "R",
+          "confidence": 0.9261
+        },
+        {
+          "text": "4,600",
+          "confidence": 0.9311
+        },
+        {
+          "text": "4,544.39",
+          "confidence": 0.9578
+        },
+        {
+          "text": "4,500",
+          "confidence": 0.9637
+        },
+        {
+          "text": "—",
+          "confidence": 0.6976
+        },
+        {
+          "text": "4,400",
+          "confidence": 0.9616
+        },
+        {
+          "text": "4",
+          "confidence": 0.9696
+        },
+        {
+          "text": "j",
+          "confidence": 0.5823
+        },
+        {
+          "text": "ER",
+          "confidence": 0.9653
+        },
+        {
+          "text": "1 4,200",
+          "confidence": 0.7879
+        },
+        {
+          "text": "H",
+          "confidence": 0.8716
+        },
+        {
+          "text": "4,100",
+          "confidence": 0.9666
+        },
+        {
+          "text": "| |",
+          "confidence": 0.8772
+        },
+        {
+          "text": "4,000",
+          "confidence": 0.958
+        },
+        {
+          "text": "3,900",
+          "confidence": 0.9674
+        },
+        {
+          "text": "Apr",
+          "confidence": 0.9686
+        },
+        {
+          "text": "May",
+          "confidence": 0.9581
+        },
+        {
+          "text": "Jun",
+          "confidence": 0.963
+        },
+        {
+          "text": "Jul",
+          "confidence": 0.9162
+        },
+        {
+          "text": "Aug",
+          "confidence": 0.967
+        },
+        {
+          "text": "Sep",
+          "confidence": 0.9678
+        },
+        {
+          "text": "Oct",
+          "confidence": 0.9623
+        },
+        {
+          "text": "This is not a healthy",
+          "confidence": 0.962
+        },
+        {
+          "text": "LOW FOR DAILY GOLD A",
+          "confidence": 0.9609
+        },
+        {
+          "text": "i |",
+          "confidence": 0.7552
+        },
+        {
+          "text": "LI",
+          "confidence": 0.9167
+        }
+      ]
+    },
+    {
+      "seconds": 92.87,
+      "frame": "17-0092.87s.jpg",
+      "lines": [
+        {
+          "text": "f XAUUSD 1 DAY",
+          "confidence": 0.8795
+        },
+        {
+          "text": "“",
+          "confidence": 0.5833
+        },
+        {
+          "text": "OU",
+          "confidence": 0.9116
+        },
+        {
+          "text": "@ Pri",
+          "confidence": 0.8588
+        },
+        {
+          "text": "SMA (200)",
+          "confidence": 0.9633
+        },
+        {
+          "text": "SMA (100)",
+          "confidence": 0.9208
+        },
+        {
+          "text": "SMA (50)",
+          "confidence": 0.9052
+        },
+        {
+          "text": "CB CONSUMER CONFIDENCE",
+          "confidence": 0.9543
+        },
+        {
+          "text": "Year: High 5,598.16 Low 3,942.78",
+          "confidence": 0.9668
+        },
+        {
+          "text": "JOLTS JOB",
+          "confidence": 0.9438
+        },
+        {
+          "text": "=",
+          "confidence": 0.9298
+        },
+        {
+          "text": "KEY LEVELS",
+          "confidence": 0.9649
+        },
+        {
+          "text": "5,000",
+          "confidence": 0.9664
+        },
+        {
+          "text": "R2: 4405",
+          "confidence": 0.9213
+        },
+        {
+          "text": "4,900",
+          "confidence": 0.9687
+        },
+        {
+          "text": "Rl: 4271",
+          "confidence": 0.9176
+        },
+        {
+          "text": "PP: 4128",
+          "confidence": 0.9618
+        },
+        {
+          "text": "4110",
+          "confidence": 0.5535
+        },
+        {
+          "text": "4,800",
+          "confidence": 0.9653
+        },
+        {
+          "text": "< SHOOTING",
+          "confidence": 0.8964
+        },
+        {
+          "text": "A",
+          "confidence": 0.9685
+        },
+        {
+          "text": "$2: 3986",
+          "confidence": 0.862
+        },
+        {
+          "text": "L",
+          "confidence": 0.8218
+        },
+        {
+          "text": "4,700",
+          "confidence": 0.96
+        },
+        {
+          "text": "4,600",
+          "confidence": 0.9344
+        },
+        {
+          "text": "4,544.39",
+          "confidence": 0.9199
+        },
+        {
+          "text": "|",
+          "confidence": 0.7986
+        },
+        {
+          "text": "4,500",
+          "confidence": 0.9617
+        },
+        {
+          "text": "4,400",
+          "confidence": 0.9581
+        },
+        {
+          "text": "OJ!",
+          "confidence": 0.6014
+        },
+        {
+          "text": "IN",
+          "confidence": 0.9449
+        },
+        {
+          "text": "4",
+          "confidence": 0.97
+        },
+        {
+          "text": "fe",
+          "confidence": 0.5818
+        },
+        {
+          "text": "5",
+          "confidence": 0.6774
+        },
+        {
+          "text": "[",
+          "confidence": 0.843
+        },
+        {
+          "text": "1 4,200",
+          "confidence": 0.807
+        },
+        {
+          "text": "BUL",
+          "confidence": 0.9262
+        },
+        {
+          "text": "H",
+          "confidence": 0.87
+        },
+        {
+          "text": "4,100",
+          "confidence": 0.9653
+        },
+        {
+          "text": "4,000",
+          "confidence": 0.9678
+        },
+        {
+          "text": "3,900",
+          "confidence": 0.9682
+        },
+        {
+          "text": "Apr",
+          "confidence": 0.9672
+        },
+        {
+          "text": "May",
+          "confidence": 0.9595
+        },
+        {
+          "text": "Jun",
+          "confidence": 0.9592
+        },
+        {
+          "text": "Jul",
+          "confidence": 0.92
+        },
+        {
+          "text": "Aug",
+          "confidence": 0.9659
+        },
+        {
+          "text": "Sep",
+          "confidence": 0.968
+        },
+        {
+          "text": "Oct",
+          "confidence": 0.9659
+        },
+        {
+          "text": "same thing",
+          "confidence": 0.9572
+        },
+        {
+          "text": "LOW FOR DAILY GOLD Ah",
+          "confidence": 0.9011
+        },
+        {
+          "text": "NG UF",
+          "confidence": 0.9659
+        },
+        {
+          "text": "LIKE",
+          "confidence": 0.9638
+        },
+        {
+          "text": "0",
+          "confidence": 0.6443
+        }
+      ]
+    },
+    {
+      "seconds": 98.33,
+      "frame": "18-0098.33s.jpg",
+      "lines": [
+        {
+          "text": "XAUUSD 1 DAY",
+          "confidence": 0.9405
+        },
+        {
+          "text": "ane",
+          "confidence": 0.5941
+        },
+        {
+          "text": "Price",
+          "confidence": 0.9666
+        },
+        {
+          "text": "SMA (200)",
+          "confidence": 0.964
+        },
+        {
+          "text": "SMA (100)",
+          "confidence": 0.7719
+        },
+        {
+          "text": "OU",
+          "confidence": 0.8953
+        },
+        {
+          "text": "CB CONSUMER CONFIDENCE",
+          "confidence": 0.9504
+        },
+        {
+          "text": "Year: High 5,598.16 Low 3,942.78",
+          "confidence": 0.9665
+        },
+        {
+          "text": "JOLTS JOB OPENINGS",
+          "confidence": 0.9442
+        },
+        {
+          "text": "5,000",
+          "confidence": 0.9598
+        },
+        {
+          "text": "=",
+          "confidence": 0.8681
+        },
+        {
+          "text": "KEY LEVELS",
+          "confidence": 0.9581
+        },
+        {
+          "text": "R2: 4405",
+          "confidence": 0.8798
+        },
+        {
+          "text": "4271",
+          "confidence": 0.9621
+        },
+        {
+          "text": "4,900",
+          "confidence": 0.9685
+        },
+        {
+          "text": "PP: 4128",
+          "confidence": 0.9616
+        },
+        {
+          "text": "=",
+          "confidence": 0.8414
+        },
+        {
+          "text": "TING",
+          "confidence": 0.9697
+        },
+        {
+          "text": "4110",
+          "confidence": 0.9618
+        },
+        {
+          "text": "4,800",
+          "confidence": 0.9652
+        },
+        {
+          "text": "=",
+          "confidence": 0.88
+        },
+        {
+          "text": "$2: 3986",
+          "confidence": 0.8305
+        },
+        {
+          "text": "HC",
+          "confidence": 0.592
+        },
+        {
+          "text": "NC",
+          "confidence": 0.9638
+        },
+        {
+          "text": "4,700",
+          "confidence": 0.9587
+        },
+        {
+          "text": "4,600",
+          "confidence": 0.9667
+        },
+        {
+          "text": "4,544.39",
+          "confidence": 0.9207
+        },
+        {
+          "text": "|",
+          "confidence": 0.8883
+        },
+        {
+          "text": "4,500",
+          "confidence": 0.9617
+        },
+        {
+          "text": "i",
+          "confidence": 0.5553
+        },
+        {
+          "text": "4,400",
+          "confidence": 0.957
+        },
+        {
+          "text": "4,324.22",
+          "confidence": 0.9171
+        },
+        {
+          "text": "=",
+          "confidence": 0.9134
+        },
+        {
+          "text": "4,29",
+          "confidence": 0.9513
+        },
+        {
+          "text": "CLUSTE",
+          "confidence": 0.9108
+        },
+        {
+          "text": "4,200",
+          "confidence": 0.9645
+        },
+        {
+          "text": "~ BULLISH",
+          "confidence": 0.812
+        },
+        {
+          "text": "4,100",
+          "confidence": 0.9661
+        },
+        {
+          "text": "\\MARUB",
+          "confidence": 0.7674
+        },
+        {
+          "text": "| |",
+          "confidence": 0.939
+        },
+        {
+          "text": "4,000",
+          "confidence": 0.9614
+        },
+        {
+          "text": "3,900",
+          "confidence": 0.9679
+        },
+        {
+          "text": "Apr",
+          "confidence": 0.9678
+        },
+        {
+          "text": "May",
+          "confidence": 0.9606
+        },
+        {
+          "text": "Jun",
+          "confidence": 0.9649
+        },
+        {
+          "text": "Jul",
+          "confidence": 0.92
+        },
+        {
+          "text": "Aug",
+          "confidence": 0.9659
+        },
+        {
+          "text": "Sep",
+          "confidence": 0.9686
+        },
+        {
+          "text": "Oct",
+          "confidence": 0.9626
+        },
+        {
+          "text": "is $4,100",
+          "confidence": 0.9446
+        },
+        {
+          "text": "FOR D",
+          "confidence": 0.9257
+        },
+        {
+          "text": "OLD ANAL",
+          "confidence": 0.962
+        },
+        {
+          "text": "TRA",
+          "confidence": 0.9676
+        },
+        {
+          "text": "NGU",
+          "confidence": 0.6335
+        },
+        {
+          "text": "LI",
+          "confidence": 0.8827
+        },
+        {
+          "text": "RE",
+          "confidence": 0.9614
+        }
+      ]
+    },
+    {
+      "seconds": 103.79,
+      "frame": "19-0103.79s.jpg",
+      "lines": [
+        {
+          "text": "| XAUUSD 1 DAY",
+          "confidence": 0.894
+        },
+        {
+          "text": "|",
+          "confidence": 0.846
+        },
+        {
+          "text": "SMA (200)",
+          "confidence": 0.9614
+        },
+        {
+          "text": "SMA (100)",
+          "confidence": 0.9315
+        },
+        {
+          "text": "SMA (50)",
+          "confidence": 0.9049
+        },
+        {
+          "text": "OU",
+          "confidence": 0.9048
+        },
+        {
+          "text": "CB CONSUMER CONFIDENCE",
+          "confidence": 0.949
+        },
+        {
+          "text": "Year: High 5,598.16 Low 3,942.78",
+          "confidence": 0.9667
+        },
+        {
+          "text": "JOLTS JOB",
+          "confidence": 0.9435
+        },
+        {
+          "text": "KEY LEVELS",
+          "confidence": 0.9638
+        },
+        {
+          "text": "5,000",
+          "confidence": 0.9561
+        },
+        {
+          "text": "R2: 4405",
+          "confidence": 0.9248
+        },
+        {
+          "text": "Rl: 4271",
+          "confidence": 0.8357
+        },
+        {
+          "text": "4,900",
+          "confidence": 0.9687
+        },
+        {
+          "text": "PP: 4128",
+          "confidence": 0.9661
+        },
+        {
+          "text": "NG",
+          "confidence": 0.8786
+        },
+        {
+          "text": "$1: 4110",
+          "confidence": 0.5647
+        },
+        {
+          "text": "4,800",
+          "confidence": 0.9659
+        },
+        {
+          "text": "NC",
+          "confidence": 0.9623
+        },
+        {
+          "text": "4,700",
+          "confidence": 0.9539
+        },
+        {
+          "text": "| 7",
+          "confidence": 0.7583
+        },
+        {
+          "text": "4,600",
+          "confidence": 0.9302
+        },
+        {
+          "text": "4,544.39",
+          "confidence": 0.9574
+        },
+        {
+          "text": "4,500",
+          "confidence": 0.9595
+        },
+        {
+          "text": "i",
+          "confidence": 0.8282
+        },
+        {
+          "text": "a",
+          "confidence": 0.5776
+        },
+        {
+          "text": "Iti",
+          "confidence": 0.5728
+        },
+        {
+          "text": "4,400",
+          "confidence": 0.9608
+        },
+        {
+          "text": "OJ",
+          "confidence": 0.7726
+        },
+        {
+          "text": "4,324.22",
+          "confidence": 0.8838
+        },
+        {
+          "text": "ER",
+          "confidence": 0.9642
+        },
+        {
+          "text": "1 4,200",
+          "confidence": 0.784
+        },
+        {
+          "text": "BULLISH",
+          "confidence": 0.7954
+        },
+        {
+          "text": "4,100",
+          "confidence": 0.9661
+        },
+        {
+          "text": "|",
+          "confidence": 0.6768
+        },
+        {
+          "text": "| |",
+          "confidence": 0.9392
+        },
+        {
+          "text": "My",
+          "confidence": 0.5654
+        },
+        {
+          "text": "4,000",
+          "confidence": 0.9678
+        },
+        {
+          "text": "3,900",
+          "confidence": 0.9684
+        },
+        {
+          "text": "Apr",
+          "confidence": 0.968
+        },
+        {
+          "text": "May",
+          "confidence": 0.9593
+        },
+        {
+          "text": "Jun",
+          "confidence": 0.9611
+        },
+        {
+          "text": "Jul",
+          "confidence": 0.9162
+        },
+        {
+          "text": "Aug",
+          "confidence": 0.967
+        },
+        {
+          "text": "Sep",
+          "confidence": 0.9682
+        },
+        {
+          "text": "Oct",
+          "confidence": 0.9612
+        },
+        {
+          "text": "comes into play",
+          "confidence": 0.9594
+        },
+        {
+          "text": "LC",
+          "confidence": 0.8717
+        },
+        {
+          "text": "| FOR DAILY GOLL",
+          "confidence": 0.8367
+        },
+        {
+          "text": "GU",
+          "confidence": 0.9667
+        },
+        {
+          "text": "LIKE",
+          "confidence": 0.9644
+        },
+        {
+          "text": "ENT",
+          "confidence": 0.9701
+        },
+        {
+          "text": "RE",
+          "confidence": 0.9672
+        }
+      ]
+    },
+    {
+      "seconds": 109.25,
+      "frame": "20-0109.25s.jpg",
+      "lines": [
+        {
+          "text": "XAUUSD 1 DAY",
+          "confidence": 0.9382
+        },
+        {
+          "text": "\"SMA",
+          "confidence": 0.7048
+        },
+        {
+          "text": "(200)",
+          "confidence": 0.964
+        },
+        {
+          "text": "SMA (100)",
+          "confidence": 0.929
+        },
+        {
+          "text": "SMA (50)",
+          "confidence": 0.8526
+        },
+        {
+          "text": "OU",
+          "confidence": 0.8895
+        },
+        {
+          "text": "CB CONSUMER CONFIDENCE",
+          "confidence": 0.9538
+        },
+        {
+          "text": "Year: High 5,598.16 Low 3,942.78",
+          "confidence": 0.967
+        },
+        {
+          "text": "JOLTS JOB OPENINGS",
+          "confidence": 0.935
+        },
+        {
+          "text": "KEY LEVELS",
+          "confidence": 0.9606
+        },
+        {
+          "text": "5,000",
+          "confidence": 0.9674
+        },
+        {
+          "text": "R2: 4405",
+          "confidence": 0.9359
+        },
+        {
+          "text": "Rl: 4271",
+          "confidence": 0.7722
+        },
+        {
+          "text": "4,900",
+          "confidence": 0.9688
+        },
+        {
+          "text": "PP: 4128",
+          "confidence": 0.9658
+        },
+        {
+          "text": "SH",
+          "confidence": 0.9688
+        },
+        {
+          "text": "$1: 4110",
+          "confidence": 0.5629
+        },
+        {
+          "text": "4,800",
+          "confidence": 0.9669
+        },
+        {
+          "text": "3986",
+          "confidence": 0.9618
+        },
+        {
+          "text": "J SH",
+          "confidence": 0.9073
+        },
+        {
+          "text": "NG",
+          "confidence": 0.9678
+        },
+        {
+          "text": "4,700",
+          "confidence": 0.9589
+        },
+        {
+          "text": "4,600",
+          "confidence": 0.9028
+        },
+        {
+          "text": "4,544.39",
+          "confidence": 0.9222
+        },
+        {
+          "text": "4,500",
+          "confidence": 0.9663
+        },
+        {
+          "text": "4,400",
+          "confidence": 0.96
+        },
+        {
+          "text": "4,2",
+          "confidence": 0.9578
+        },
+        {
+          "text": "67",
+          "confidence": 0.9686
+        },
+        {
+          "text": "=",
+          "confidence": 0.7073
+        },
+        {
+          "text": "| CLUSTER",
+          "confidence": 0.883
+        },
+        {
+          "text": "~",
+          "confidence": 0.8045
+        },
+        {
+          "text": "| 4,200",
+          "confidence": 0.8069
+        },
+        {
+          "text": "BULLISH",
+          "confidence": 0.9653
+        },
+        {
+          "text": "4,100",
+          "confidence": 0.9661
+        },
+        {
+          "text": "4,000",
+          "confidence": 0.9676
+        },
+        {
+          "text": "3,900",
+          "confidence": 0.9679
+        },
+        {
+          "text": "Apr",
+          "confidence": 0.9676
+        },
+        {
+          "text": "May",
+          "confidence": 0.9602
+        },
+        {
+          "text": "Jun",
+          "confidence": 0.9606
+        },
+        {
+          "text": "Jul",
+          "confidence": 0.9136
+        },
+        {
+          "text": "Aug",
+          "confidence": 0.968
+        },
+        {
+          "text": "Sep",
+          "confidence": 0.9674
+        },
+        {
+          "text": "Oct",
+          "confidence": 0.9654
+        },
+        {
+          "text": "time",
+          "confidence": 0.9668
+        },
+        {
+          "text": "LOW FOF",
+          "confidence": 0.961
+        },
+        {
+          "text": "\\ILY GOLD AN",
+          "confidence": 0.841
+        },
+        {
+          "text": "iU",
+          "confidence": 0.6689
+        },
+        {
+          "text": "LI",
+          "confidence": 0.8211
+        },
+        {
+          "text": "RE",
+          "confidence": 0.9571
+        }
+      ]
+    },
+    {
+      "seconds": 114.72,
+      "frame": "21-0114.72s.jpg",
+      "lines": [
+        {
+          "text": "| XAUUSD 1 DAY",
+          "confidence": 0.8865
+        },
+        {
+          "text": "| Price",
+          "confidence": 0.9112
+        },
+        {
+          "text": "SMA",
+          "confidence": 0.8371
+        },
+        {
+          "text": "(200)",
+          "confidence": 0.968
+        },
+        {
+          "text": "SMA (100)",
+          "confidence": 0.7602
+        },
+        {
+          "text": "SMA (50)",
+          "confidence": 0.9098
+        },
+        {
+          "text": "OU",
+          "confidence": 0.8797
+        },
+        {
+          "text": "CB CONSUMER",
+          "confidence": 0.9502
+        },
+        {
+          "text": "Year: High 5,598.16 Low 3,942.78",
+          "confidence": 0.9658
+        },
+        {
+          "text": "JOLTS JOB OPENINGS",
+          "confidence": 0.9421
+        },
+        {
+          "text": "5,000",
+          "confidence": 0.9673
+        },
+        {
+          "text": "KEY LEVELS",
+          "confidence": 0.9644
+        },
+        {
+          "text": "R2: 4405",
+          "confidence": 0.9314
+        },
+        {
+          "text": "Rl: 4271",
+          "confidence": 0.9246
+        },
+        {
+          "text": "4,900",
+          "confidence": 0.9685
+        },
+        {
+          "text": "PP: 4128",
+          "confidence": 0.9653
+        },
+        {
+          "text": "4,800",
+          "confidence": 0.9664
+        },
+        {
+          "text": "3986",
+          "confidence": 0.9595
+        },
+        {
+          "text": "i SHOC",
+          "confidence": 0.7403
+        },
+        {
+          "text": "4,700",
+          "confidence": 0.9507
+        },
+        {
+          "text": "R",
+          "confidence": 0.9221
+        },
+        {
+          "text": "4,600",
+          "confidence": 0.9243
+        },
+        {
+          "text": "4,544.39",
+          "confidence": 0.9589
+        },
+        {
+          "text": "|",
+          "confidence": 0.8808
+        },
+        {
+          "text": "4,500",
+          "confidence": 0.9649
+        },
+        {
+          "text": "iM)",
+          "confidence": 0.5663
+        },
+        {
+          "text": "4,400",
+          "confidence": 0.9558
+        },
+        {
+          "text": "|",
+          "confidence": 0.5561
+        },
+        {
+          "text": "a",
+          "confidence": 0.7406
+        },
+        {
+          "text": "=",
+          "confidence": 0.9378
+        },
+        {
+          "text": "ER—",
+          "confidence": 0.838
+        },
+        {
+          "text": "4,200",
+          "confidence": 0.9573
+        },
+        {
+          "text": "—",
+          "confidence": 0.7632
+        },
+        {
+          "text": "4,100",
+          "confidence": 0.9664
+        },
+        {
+          "text": "\\MAI",
+          "confidence": 0.7109
+        },
+        {
+          "text": "4,000",
+          "confidence": 0.9677
+        },
+        {
+          "text": "3,900",
+          "confidence": 0.9685
+        },
+        {
+          "text": "Apr",
+          "confidence": 0.9672
+        },
+        {
+          "text": "May",
+          "confidence": 0.9614
+        },
+        {
+          "text": "Jun",
+          "confidence": 0.9622
+        },
+        {
+          "text": "Jul",
+          "confidence": 0.92
+        },
+        {
+          "text": "Aug",
+          "confidence": 0.967
+        },
+        {
+          "text": "Sep",
+          "confidence": 0.9678
+        },
+        {
+          "text": "Oct",
+          "confidence": 0.9641
+        },
+        {
+          "text": "Downward trend fire",
+          "confidence": 0.7018
+        },
+        {
+          "text": "LOW FOR DA",
+          "confidence": 0.9639
+        },
+        {
+          "text": "GOLDA",
+          "confidence": 0.9271
+        },
+        {
+          "text": "LIKE",
+          "confidence": 0.9652
+        }
+      ]
+    }
+  ]
+}

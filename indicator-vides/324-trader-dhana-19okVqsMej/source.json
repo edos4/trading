@@ -1,0 +1,24 @@
+{
+  "index": 324,
+  "creator": "Trader Dhana",
+  "url": "https://www.facebook.com/share/r/19okVqsMej/",
+  "group": "9:11 AM (15)",
+  "directory": "324-trader-dhana-19okVqsMej",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:16:15.758730+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 563907,
+    "sha256": "36dc8a6e243e782710a947d84989e0e089b64506d966f0f8301d341b6d986475",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:16:27.095191+00:00"
+  },
+  "title": "45K views · 265 reactions | 🦋 Bullish Butterfly Pattern – A Powerful Bullish Reversal Setup! 📈 #BullishButterfly #LearnTrading #TradingPatterns #tradingsetup #TechnicalAnalysis #PriceAction | Trader Dhana",
+  "video_id": "2456738798137606",
+  "duration": 12.499,
+  "resolved_url": "https://m.facebook.com/watch/?v=2456738798137606&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.322921+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

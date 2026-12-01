@@ -1,0 +1,59 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:32:57.965683+00:00",
+  "language": "en",
+  "language_probability": 0.9960386753082275,
+  "duration": 18.8586875,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.6,
+      "text": "The 9 EMA just crossed the 21, but I wouldn't buy here.",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.069
+    },
+    {
+      "start": 3.6,
+      "end": 6.24,
+      "text": "After a move like this, chasing is the mistake.",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.069
+    },
+    {
+      "start": 6.24,
+      "end": 8.72,
+      "text": "I want price to come back into the EMA zone.",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.069
+    },
+    {
+      "start": 8.72,
+      "end": 10.08,
+      "text": "Then watch what happens.",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.069
+    },
+    {
+      "start": 10.08,
+      "end": 14.24,
+      "text": "The retest holds, buyers return, and price continues.",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.069
+    },
+    {
+      "start": 14.24,
+      "end": 17.2,
+      "text": "Remember, cross, retest, hold.",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.069
+    },
+    {
+      "start": 17.2,
+      "end": 18.8,
+      "text": "The cross wasn't the entry.",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.069
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:02,881
+How does day trading actually
+work? Watch this before the
+
+2
+00:00:02,881 --> 00:00:06,721
+next open. Check order flow,
+confirm structure, wait for the
+
+3
+00:00:06,721 --> 00:00:09,841
+session to commit. Skip a step
+and you're guessing not
+
+4
+00:00:09,841 --> 00:00:14,881
+trading. Comment when for the
+full session read

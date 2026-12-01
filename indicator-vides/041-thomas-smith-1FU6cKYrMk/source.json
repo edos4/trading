@@ -1,0 +1,24 @@
+{
+  "index": 41,
+  "creator": "Thomas Smith",
+  "url": "https://www.facebook.com/share/r/1FU6cKYrMk/",
+  "group": "8:39 AM (8)",
+  "directory": "041-thomas-smith-1FU6cKYrMk",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T12:56:17.515003+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 37893035,
+    "sha256": "55757d6f76bd348f3346511cb63ff8c18d4abf9dd061c2e92add440554474c1e",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T12:58:12.354669+00:00"
+  },
+  "title": "3.5K views · 418 reactions | Claude can now day trade with 11 free skills 📈 And the smartest one tells you when NOT to trade. → scans thousands of charts for setups → tracks breaking news on every stock you watch → times your entry and sets your stop + target → the Time Machine replays the day 10,000 times and gives you the honest odds → nothing trades without your yes (paper trading by default) Not financial advice. Start on paper. Comment “TRADE” and I’ll send you the full setup. Skill by Jake Schincariol (github.com/Jakeschincariol) · inspired by @ohyesinvest #claudecode #claude #ai #daytrading #aitools | Thomas Smith",
+  "video_id": "1115548371346875",
+  "duration": 40.82,
+  "resolved_url": "https://m.facebook.com/watch/?v=1115548371346875&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.243218+00:00",
+  "review_method": "manual synthesis of complete machine transcript, page caption, and timestamped screen-text observations"
+}

@@ -1,0 +1,206 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T12:58:53.640969+00:00",
+  "language": "en",
+  "language_probability": 0.9996722936630249,
+  "duration": 50.8038125,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.96,
+      "text": "Why is no one talking about this chat GPT trading skills?",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 3.96,
+      "end": 6.44,
+      "text": "You used to have to ask AI to build you the code,",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 6.44,
+      "end": 8.56,
+      "text": "plug into the trading view, pay for trading view,",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 8.56,
+      "end": 10.04,
+      "text": "and then do all the bad testing there.",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 10.04,
+      "end": 11.32,
+      "text": "This is completely different.",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 11.32,
+      "end": 13.92,
+      "text": "The first step is download the strategy creator skill",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 13.92,
+      "end": 15.04,
+      "text": "that you can get for free.",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 15.04,
+      "end": 17.2,
+      "text": "Once you download the skill, install it to chat GPT,",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 17.2,
+      "end": 18.52,
+      "text": "then call upon the skill and say,",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 18.52,
+      "end": 20.08,
+      "text": "hey, can we build a trading strategy?",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 20.08,
+      "end": 22.52,
+      "text": "Now, chat GPT is going to ask you questions",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 22.52,
+      "end": 23.64,
+      "text": "on what you wanna build.",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 23.64,
+      "end": 26.08,
+      "text": "If you have specific things that you wanna build,",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 26.08,
+      "end": 27.08,
+      "text": "now is the time to tell it.",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 27.08,
+      "end": 29.24,
+      "text": "It's gonna keep asking you questions,",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 29.24,
+      "end": 32.08,
+      "text": "even asking you to back test until you're satisfied",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 32.08,
+      "end": 33.6,
+      "text": "and it has everything it needs",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 33.6,
+      "end": 35.2,
+      "text": "to build out the trading strategy.",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 35.2,
+      "end": 36.84,
+      "text": "Then it's going to house the strategy",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 36.84,
+      "end": 38.24,
+      "text": "on this site called Alpha Insider",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 38.24,
+      "end": 39.36,
+      "text": "where you can build a portfolio",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 39.36,
+      "end": 40.8,
+      "text": "of countless trading strategies.",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 40.8,
+      "end": 43.48,
+      "text": "You'll then be able to watch how the strategies trade live",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 43.48,
+      "end": 45.72,
+      "text": "and then even automate the trades if you want to",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 45.72,
+      "end": 47.04,
+      "text": "by building out your own trading bot.",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 47.04,
+      "end": 48.52,
+      "text": "If you wanna see how to install the skill",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 48.52,
+      "end": 49.52,
+      "text": "in a full walkthrough,",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 49.52,
+      "end": 51.12,
+      "text": "comment skill, I'll send it over.",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.001
+    }
+  ]
+}

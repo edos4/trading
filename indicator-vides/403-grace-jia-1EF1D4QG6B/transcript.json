@@ -1,0 +1,45 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:32:38.385674+00:00",
+  "language": "en",
+  "language_probability": 0.9947092533111572,
+  "duration": 32.042125,
+  "segments": [
+    {
+      "start": 4.02,
+      "end": 10.82,
+      "text": "What so I blessed by Drake again?",
+      "avg_logprob": -0.19,
+      "no_speech_prob": 0.031
+    },
+    {
+      "start": 12.38,
+      "end": 17.02,
+      "text": "Yo, I don't know what's going on today, but I think price action is just really good",
+      "avg_logprob": -0.19,
+      "no_speech_prob": 0.031
+    },
+    {
+      "start": 17.02,
+      "end": 22.84,
+      "text": "I simply took this after a reaction off the bearish breaker block and the buy cell indicators just printing money for the users today",
+      "avg_logprob": -0.19,
+      "no_speech_prob": 0.031
+    },
+    {
+      "start": 22.86,
+      "end": 27.06,
+      "text": "Accesses in my bio cost a dollar a day. We have over a hundred users now five store views",
+      "avg_logprob": -0.19,
+      "no_speech_prob": 0.031
+    },
+    {
+      "start": 27.06,
+      "end": 31.44,
+      "text": "This algorithm is used by most institutional traders. I'm just making it mainstream for you guys",
+      "avg_logprob": -0.19,
+      "no_speech_prob": 0.031
+    }
+  ]
+}

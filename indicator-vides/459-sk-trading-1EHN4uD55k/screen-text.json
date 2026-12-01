@@ -1,0 +1,1001 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Market",
+          "confidence": 0.9667
+        },
+        {
+          "text": "BEAUTIFUL '",
+          "confidence": 0.6874
+        },
+        {
+          "text": "Future chain",
+          "confidence": 0.9554
+        },
+        {
+          "text": "# GIULIO CERCATO",
+          "confidence": 0.8738
+        },
+        {
+          "text": "30m",
+          "confidence": 0.9623
+        },
+        {
+          "text": "ie te",
+          "confidence": 0.6324
+        },
+        {
+          "text": "30",
+          "confidence": 0.581
+        },
+        {
+          "text": "\"4",
+          "confidence": 0.577
+        },
+        {
+          "text": "C",
+          "confidence": 0.7132
+        },
+        {
+          "text": "CRUDEOILM 17Aug26 7950CE @",
+          "confidence": 0.8781
+        },
+        {
+          "text": "540.50 +7.20 (+1.35%)",
+          "confidence": 0.9218
+        },
+        {
+          "text": "800.00",
+          "confidence": 0.9651
+        },
+        {
+          "text": "v2",
+          "confidence": 0.9294
+        },
+        {
+          "text": "700.00",
+          "confidence": 0.9615
+        },
+        {
+          "text": "474.18",
+          "confidence": 0.9579
+        },
+        {
+          "text": "400.00",
+          "confidence": 0.9672
+        },
+        {
+          "text": "300.00",
+          "confidence": 0.9653
+        },
+        {
+          "text": "AL",
+          "confidence": 0.7843
+        },
+        {
+          "text": "70.00",
+          "confidence": 0.9642
+        },
+        {
+          "text": "58.80",
+          "confidence": 0.9445
+        },
+        {
+          "text": "50.00",
+          "confidence": 0.9607
+        },
+        {
+          "text": "41.01",
+          "confidence": 0.9674
+        },
+        {
+          "text": "7",
+          "confidence": 0.6959
+        },
+        {
+          "text": "31",
+          "confidence": 0.9607
+        },
+        {
+          "text": "16:30",
+          "confidence": 0.9679
+        },
+        {
+          "text": "Auc",
+          "confidence": 0.9152
+        },
+        {
+          "text": "Date Range v",
+          "confidence": 0.8617
+        },
+        {
+          "text": "15:37:25 (UTC+5:30)",
+          "confidence": 0.9222
+        },
+        {
+          "text": "log auto",
+          "confidence": 0.9266
+        }
+      ]
+    },
+    {
+      "seconds": 1.59,
+      "frame": "01-0001.59s.jpg",
+      "lines": [
+        {
+          "text": "Market",
+          "confidence": 0.9659
+        },
+        {
+          "text": "BEAUTIFUL '",
+          "confidence": 0.7817
+        },
+        {
+          "text": "Future chain",
+          "confidence": 0.9541
+        },
+        {
+          "text": "# GIULIO CERCATO",
+          "confidence": 0.8384
+        },
+        {
+          "text": "30m",
+          "confidence": 0.9617
+        },
+        {
+          "text": "io te",
+          "confidence": 0.6658
+        },
+        {
+          "text": "4",
+          "confidence": 0.6019
+        },
+        {
+          "text": "S",
+          "confidence": 0.5697
+        },
+        {
+          "text": "CRUDEOILM 17Aug26 7950CE @",
+          "confidence": 0.8593
+        },
+        {
+          "text": "540.50 +7.20 (+1.35%)",
+          "confidence": 0.922
+        },
+        {
+          "text": "800.00",
+          "confidence": 0.9666
+        },
+        {
+          "text": "v2",
+          "confidence": 0.9056
+        },
+        {
+          "text": "700.00",
+          "confidence": 0.9666
+        },
+        {
+          "text": "50",
+          "confidence": 0.9647
+        },
+        {
+          "text": "474.18",
+          "confidence": 0.9635
+        },
+        {
+          "text": "400.00",
+          "confidence": 0.9635
+        },
+        {
+          "text": "300.00",
+          "confidence": 0.9638
+        },
+        {
+          "text": "70.00",
+          "confidence": 0.9665
+        },
+        {
+          "text": "58.80",
+          "confidence": 0.8732
+        },
+        {
+          "text": "50.00",
+          "confidence": 0.9605
+        },
+        {
+          "text": "41.01",
+          "confidence": 0.9672
+        },
+        {
+          "text": "7",
+          "confidence": 0.7341
+        },
+        {
+          "text": "31",
+          "confidence": 0.9605
+        },
+        {
+          "text": "16:30",
+          "confidence": 0.9692
+        },
+        {
+          "text": "Auc",
+          "confidence": 0.9144
+        },
+        {
+          "text": "Date Range v",
+          "confidence": 0.9022
+        },
+        {
+          "text": "15:37:27 (UTC+5:30)",
+          "confidence": 0.9257
+        },
+        {
+          "text": "log auto",
+          "confidence": 0.9285
+        }
+      ]
+    },
+    {
+      "seconds": 3.17,
+      "frame": "02-0003.17s.jpg",
+      "lines": [
+        {
+          "text": "Market",
+          "confidence": 0.967
+        },
+        {
+          "text": "BEAUTIFUL '",
+          "confidence": 0.7092
+        },
+        {
+          "text": "Future chain",
+          "confidence": 0.9561
+        },
+        {
+          "text": "# GIULIO CERCATO",
+          "confidence": 0.8384
+        },
+        {
+          "text": "30m",
+          "confidence": 0.9625
+        },
+        {
+          "text": "ie te",
+          "confidence": 0.6719
+        },
+        {
+          "text": "30",
+          "confidence": 0.5985
+        },
+        {
+          "text": "4",
+          "confidence": 0.6019
+        },
+        {
+          "text": "S",
+          "confidence": 0.5502
+        },
+        {
+          "text": "CRUDEOILM 17Aug26 7950CE @",
+          "confidence": 0.8362
+        },
+        {
+          "text": "541.00 +7.70 (+1.44%)",
+          "confidence": 0.9013
+        },
+        {
+          "text": "800.00",
+          "confidence": 0.9666
+        },
+        {
+          "text": "v2",
+          "confidence": 0.915
+        },
+        {
+          "text": "700.00",
+          "confidence": 0.9629
+        },
+        {
+          "text": "\\",
+          "confidence": 0.5582
+        },
+        {
+          "text": "474.21",
+          "confidence": 0.9447
+        },
+        {
+          "text": "400.00",
+          "confidence": 0.9668
+        },
+        {
+          "text": "300.00",
+          "confidence": 0.9642
+        },
+        {
+          "text": "AL",
+          "confidence": 0.7874
+        },
+        {
+          "text": "70.00",
+          "confidence": 0.9665
+        },
+        {
+          "text": "58.87",
+          "confidence": 0.7906
+        },
+        {
+          "text": "50.00",
+          "confidence": 0.9535
+        },
+        {
+          "text": "41.01",
+          "confidence": 0.9669
+        },
+        {
+          "text": "7",
+          "confidence": 0.6746
+        },
+        {
+          "text": "31",
+          "confidence": 0.9605
+        },
+        {
+          "text": "16:30",
+          "confidence": 0.9693
+        },
+        {
+          "text": "Auc",
+          "confidence": 0.9144
+        },
+        {
+          "text": "©)",
+          "confidence": 0.7602
+        },
+        {
+          "text": "Date Range v",
+          "confidence": 0.9022
+        },
+        {
+          "text": "15:37:29 (UTC+5:30)",
+          "confidence": 0.9242
+        },
+        {
+          "text": "log auto",
+          "confidence": 0.9349
+        }
+      ]
+    },
+    {
+      "seconds": 4.76,
+      "frame": "03-0004.76s.jpg",
+      "lines": [
+        {
+          "text": "Market",
+          "confidence": 0.967
+        },
+        {
+          "text": "BEAUTIFUL '",
+          "confidence": 0.7092
+        },
+        {
+          "text": "Future chain",
+          "confidence": 0.9561
+        },
+        {
+          "text": "# GIULIO CERCATO",
+          "confidence": 0.8384
+        },
+        {
+          "text": "30m",
+          "confidence": 0.9625
+        },
+        {
+          "text": "ie te",
+          "confidence": 0.6719
+        },
+        {
+          "text": "30",
+          "confidence": 0.5985
+        },
+        {
+          "text": "4",
+          "confidence": 0.6019
+        },
+        {
+          "text": "S",
+          "confidence": 0.5502
+        },
+        {
+          "text": "CRUDEOILM 17Aug26 7950CE @",
+          "confidence": 0.8362
+        },
+        {
+          "text": "541.00 +7.70 (+1.44%)",
+          "confidence": 0.9135
+        },
+        {
+          "text": "800.00",
+          "confidence": 0.9666
+        },
+        {
+          "text": "v2",
+          "confidence": 0.9086
+        },
+        {
+          "text": "700.00",
+          "confidence": 0.9629
+        },
+        {
+          "text": "474.21",
+          "confidence": 0.9447
+        },
+        {
+          "text": "1",
+          "confidence": 0.6094
+        },
+        {
+          "text": "Ay,",
+          "confidence": 0.7342
+        },
+        {
+          "text": "400.00",
+          "confidence": 0.9668
+        },
+        {
+          "text": "300.00",
+          "confidence": 0.9642
+        },
+        {
+          "text": "AL",
+          "confidence": 0.7874
+        },
+        {
+          "text": "70.00",
+          "confidence": 0.9665
+        },
+        {
+          "text": "58.87",
+          "confidence": 0.7906
+        },
+        {
+          "text": "50.00",
+          "confidence": 0.9535
+        },
+        {
+          "text": "41.01",
+          "confidence": 0.9669
+        },
+        {
+          "text": "7",
+          "confidence": 0.6746
+        },
+        {
+          "text": "31",
+          "confidence": 0.9605
+        },
+        {
+          "text": "16:30",
+          "confidence": 0.9693
+        },
+        {
+          "text": "Auc",
+          "confidence": 0.9144
+        },
+        {
+          "text": "©)",
+          "confidence": 0.7602
+        },
+        {
+          "text": "Date Range v",
+          "confidence": 0.9022
+        },
+        {
+          "text": "15:37:30 (UTC+5:30)",
+          "confidence": 0.9252
+        },
+        {
+          "text": "log auto",
+          "confidence": 0.9349
+        }
+      ]
+    },
+    {
+      "seconds": 6.35,
+      "frame": "04-0006.35s.jpg",
+      "lines": [
+        {
+          "text": "Market",
+          "confidence": 0.9662
+        },
+        {
+          "text": "BEAUTIFUL '",
+          "confidence": 0.7275
+        },
+        {
+          "text": "Future chain",
+          "confidence": 0.9582
+        },
+        {
+          "text": "# GIULIO CERCATO",
+          "confidence": 0.8746
+        },
+        {
+          "text": "30m",
+          "confidence": 0.9636
+        },
+        {
+          "text": "io te",
+          "confidence": 0.6794
+        },
+        {
+          "text": "30",
+          "confidence": 0.5667
+        },
+        {
+          "text": "4",
+          "confidence": 0.5789
+        },
+        {
+          "text": "C",
+          "confidence": 0.7217
+        },
+        {
+          "text": "CRUDEOILM 17Aug26 7950CE @",
+          "confidence": 0.8488
+        },
+        {
+          "text": "541.00 +7.70 (+1.44%)",
+          "confidence": 0.9105
+        },
+        {
+          "text": "800.00",
+          "confidence": 0.9608
+        },
+        {
+          "text": "v2",
+          "confidence": 0.9251
+        },
+        {
+          "text": "700.00",
+          "confidence": 0.9618
+        },
+        {
+          "text": "474.21",
+          "confidence": 0.963
+        },
+        {
+          "text": "400.00",
+          "confidence": 0.9668
+        },
+        {
+          "text": "300.00",
+          "confidence": 0.9699
+        },
+        {
+          "text": "AL",
+          "confidence": 0.6066
+        },
+        {
+          "text": "70.00",
+          "confidence": 0.9644
+        },
+        {
+          "text": "58.87",
+          "confidence": 0.8706
+        },
+        {
+          "text": "50.00",
+          "confidence": 0.96
+        },
+        {
+          "text": "41.01",
+          "confidence": 0.9676
+        },
+        {
+          "text": "7",
+          "confidence": 0.7063
+        },
+        {
+          "text": "31",
+          "confidence": 0.9618
+        },
+        {
+          "text": "16:30",
+          "confidence": 0.9694
+        },
+        {
+          "text": "Auc",
+          "confidence": 0.9163
+        },
+        {
+          "text": "Date Range ~",
+          "confidence": 0.8603
+        },
+        {
+          "text": "15:37:32 (UTC+5:30)",
+          "confidence": 0.9237
+        },
+        {
+          "text": "log auto",
+          "confidence": 0.9225
+        }
+      ]
+    },
+    {
+      "seconds": 7.93,
+      "frame": "05-0007.93s.jpg",
+      "lines": [
+        {
+          "text": "Market",
+          "confidence": 0.9662
+        },
+        {
+          "text": "BEAUTIFUL '",
+          "confidence": 0.7275
+        },
+        {
+          "text": "Future chain",
+          "confidence": 0.9582
+        },
+        {
+          "text": "# GIULIO CERCATO",
+          "confidence": 0.8746
+        },
+        {
+          "text": "30m",
+          "confidence": 0.9636
+        },
+        {
+          "text": "io te",
+          "confidence": 0.6794
+        },
+        {
+          "text": "30",
+          "confidence": 0.5667
+        },
+        {
+          "text": "4",
+          "confidence": 0.5789
+        },
+        {
+          "text": "C",
+          "confidence": 0.7217
+        },
+        {
+          "text": "CRUDEOILM 17Aug26 7950CE @",
+          "confidence": 0.8488
+        },
+        {
+          "text": "541.00 +7.70 (+1.44%)",
+          "confidence": 0.9105
+        },
+        {
+          "text": "800.00",
+          "confidence": 0.9608
+        },
+        {
+          "text": "v2",
+          "confidence": 0.9251
+        },
+        {
+          "text": "700.00",
+          "confidence": 0.9618
+        },
+        {
+          "text": "474.21",
+          "confidence": 0.9525
+        },
+        {
+          "text": "400.00",
+          "confidence": 0.9668
+        },
+        {
+          "text": "300.00",
+          "confidence": 0.9699
+        },
+        {
+          "text": "AL",
+          "confidence": 0.7458
+        },
+        {
+          "text": "70.00",
+          "confidence": 0.9644
+        },
+        {
+          "text": "58.87",
+          "confidence": 0.8706
+        },
+        {
+          "text": "50.00",
+          "confidence": 0.96
+        },
+        {
+          "text": "41.01",
+          "confidence": 0.9676
+        },
+        {
+          "text": "7",
+          "confidence": 0.7063
+        },
+        {
+          "text": "31",
+          "confidence": 0.9618
+        },
+        {
+          "text": "16:30",
+          "confidence": 0.9694
+        },
+        {
+          "text": "Auc",
+          "confidence": 0.9163
+        },
+        {
+          "text": "Date Range v",
+          "confidence": 0.9018
+        },
+        {
+          "text": "15:37:33 (UTC+5:30)",
+          "confidence": 0.9134
+        },
+        {
+          "text": "log auto",
+          "confidence": 0.89
+        }
+      ]
+    },
+    {
+      "seconds": 9.52,
+      "frame": "06-0009.52s.jpg",
+      "lines": [
+        {
+          "text": "Market",
+          "confidence": 0.9662
+        },
+        {
+          "text": "BEAUTIFUL '",
+          "confidence": 0.7275
+        },
+        {
+          "text": "Future chain",
+          "confidence": 0.9582
+        },
+        {
+          "text": "# GIULIO CERCATO",
+          "confidence": 0.8746
+        },
+        {
+          "text": "30m",
+          "confidence": 0.9636
+        },
+        {
+          "text": "io te",
+          "confidence": 0.6794
+        },
+        {
+          "text": "30",
+          "confidence": 0.5667
+        },
+        {
+          "text": "4",
+          "confidence": 0.5789
+        },
+        {
+          "text": "C",
+          "confidence": 0.7217
+        },
+        {
+          "text": "CRUDEOILM 17Aug26 7950CE @",
+          "confidence": 0.8488
+        },
+        {
+          "text": "541.00 +7.70 (+1.44%)",
+          "confidence": 0.9105
+        },
+        {
+          "text": "800.00",
+          "confidence": 0.9608
+        },
+        {
+          "text": "v2",
+          "confidence": 0.9251
+        },
+        {
+          "text": "700.00",
+          "confidence": 0.9618
+        },
+        {
+          "text": "474.21",
+          "confidence": 0.9525
+        },
+        {
+          "text": "400.00",
+          "confidence": 0.9668
+        },
+        {
+          "text": "300.00",
+          "confidence": 0.9699
+        },
+        {
+          "text": "AL",
+          "confidence": 0.7458
+        },
+        {
+          "text": "70.00",
+          "confidence": 0.9644
+        },
+        {
+          "text": "58.87",
+          "confidence": 0.8706
+        },
+        {
+          "text": "50.00",
+          "confidence": 0.96
+        },
+        {
+          "text": "41.01",
+          "confidence": 0.9676
+        },
+        {
+          "text": "7",
+          "confidence": 0.7063
+        },
+        {
+          "text": "31",
+          "confidence": 0.9618
+        },
+        {
+          "text": "16:30",
+          "confidence": 0.9694
+        },
+        {
+          "text": "Auc",
+          "confidence": 0.9163
+        },
+        {
+          "text": "Date Range v",
+          "confidence": 0.9018
+        },
+        {
+          "text": "15:37:35 (UTC+5:30)",
+          "confidence": 0.9135
+        },
+        {
+          "text": "log auto",
+          "confidence": 0.89
+        }
+      ]
+    },
+    {
+      "seconds": 11.11,
+      "frame": "07-0011.11s.jpg",
+      "lines": [
+        {
+          "text": "Market",
+          "confidence": 0.967
+        },
+        {
+          "text": "BEAUTIFUL '",
+          "confidence": 0.7405
+        },
+        {
+          "text": "Future chain",
+          "confidence": 0.9588
+        },
+        {
+          "text": "# GIULIO CERCATO",
+          "confidence": 0.8576
+        },
+        {
+          "text": "30m",
+          "confidence": 0.961
+        },
+        {
+          "text": "io",
+          "confidence": 0.6275
+        },
+        {
+          "text": "4",
+          "confidence": 0.585
+        },
+        {
+          "text": "C",
+          "confidence": 0.7593
+        },
+        {
+          "text": "CRUDEOILM 17Aug26 7950CE @",
+          "confidence": 0.8564
+        },
+        {
+          "text": "540.00 +6.70 (+1.26%)",
+          "confidence": 0.9176
+        },
+        {
+          "text": "800.00",
+          "confidence": 0.9672
+        },
+        {
+          "text": "v2",
+          "confidence": 0.9087
+        },
+        {
+          "text": "700.00",
+          "confidence": 0.9615
+        },
+        {
+          "text": "474.16",
+          "confidence": 0.9685
+        },
+        {
+          "text": "Ay,",
+          "confidence": 0.7118
+        },
+        {
+          "text": "400.00",
+          "confidence": 0.9676
+        },
+        {
+          "text": "300.00",
+          "confidence": 0.9661
+        },
+        {
+          "text": "AL",
+          "confidence": 0.8301
+        },
+        {
+          "text": "70.00",
+          "confidence": 0.9672
+        },
+        {
+          "text": "58.73",
+          "confidence": 0.9031
+        },
+        {
+          "text": "50.00",
+          "confidence": 0.9579
+        },
+        {
+          "text": "41.00",
+          "confidence": 0.9697
+        },
+        {
+          "text": "7",
+          "confidence": 0.7163
+        },
+        {
+          "text": "31",
+          "confidence": 0.9634
+        },
+        {
+          "text": "16:30",
+          "confidence": 0.9686
+        },
+        {
+          "text": "Auc",
+          "confidence": 0.9017
+        },
+        {
+          "text": "©)",
+          "confidence": 0.7616
+        },
+        {
+          "text": "Date Range v",
+          "confidence": 0.9326
+        },
+        {
+          "text": "15:37:37 (UTC+5:30)",
+          "confidence": 0.9261
+        },
+        {
+          "text": "log auto",
+          "confidence": 0.9324
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:16:03.654227+00:00",
+  "language": "en",
+  "language_probability": 0.9998788833618164,
+  "duration": 66.64125,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.88,
+      "text": "This one word is going to tell you whether the market is going to explode or get pinned in place.",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 6.08,
+      "end": 11.04,
+      "text": "Every single day dealers are on one side of two regimes. It's not optional info,",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 11.04,
+      "end": 13.92,
+      "text": "it's the difference between fading a move and chasing one.",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 15.12,
+      "end": 20.0,
+      "text": "Positive Gamma is when dealers are long gamma, which means when the price moves up they sell",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 20.0,
+      "end": 25.2,
+      "text": "when the price moves down they buy. That's a shock absorber. Price gets pinned and ranges",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 25.2,
+      "end": 31.6,
+      "text": "are tighter. This is where you fade the extreme type of environment. Negative gamma actually flips",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.071
+    },
+    {
+      "start": 31.6,
+      "end": 36.8,
+      "text": "the script completely. Dealers are short gamma so now they're selling it to weakness and buying",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.071
+    },
+    {
+      "start": 36.8,
+      "end": 42.56,
+      "text": "it to strength. This amplifies the move instead of absorbing it. This is a trend weather kind of",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.071
+    },
+    {
+      "start": 42.56,
+      "end": 47.44,
+      "text": "day. Breakouts run further than they should. This is why the same zone can play out",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.071
+    },
+    {
+      "start": 47.44,
+      "end": 52.64,
+      "text": "two completely different ways. My A plus zone needs to be where the level is",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.071
+    },
+    {
+      "start": 52.64,
+      "end": 59.04,
+      "text": "and my when is with order flow, but gamma regime is my why. It tells me whether I should be fading",
+      "avg_logprob": -0.195,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 59.04,
+      "end": 64.08,
+      "text": "that zone or leading into it for the break. Comment flow below and I'll send you the",
+      "avg_logprob": -0.195,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 64.08,
+      "end": 66.48,
+      "text": "A plus entry checklist for free.",
+      "avg_logprob": -0.195,
+      "no_speech_prob": 0.002
+    }
+  ]
+}

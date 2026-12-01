@@ -1,0 +1,24 @@
+{
+  "index": 449,
+  "creator": "Tuấn Mê Trây.",
+  "url": "https://www.facebook.com/share/r/19V2QfoM7e/",
+  "group": "9:19 AM (10)",
+  "directory": "449-tuan-me-tray-19V2QfoM7e",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:21:07.860795+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 10429672,
+    "sha256": "51c6373e02faf7f50ed88f2c54e957d96ef8abb416e5bd657c12691eb699ae61",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:21:13.977813+00:00"
+  },
+  "title": "76K views · 468 reactions | 🪷🪷🪷 #bitcoin #forex #Crypto #gold #XAUUSD #indicator #tuanmetray | Tuấn Mê Trây.",
+  "video_id": "1848551896312733",
+  "duration": 23.6,
+  "resolved_url": "https://m.facebook.com/watch/?v=1848551896312733&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.357050+00:00",
+  "review_method": "manual reading of the complete saved caption and machine transcript, with direct inspection of original sampled frames; visually legible settings take precedence over ASR/OCR"
+}

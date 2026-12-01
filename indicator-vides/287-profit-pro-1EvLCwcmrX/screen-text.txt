@@ -1,0 +1,112 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+www. tradingview.
+|
+|
+|
+
+[2.09s frame 01-0002.09s.jpg]
+336.62
+|
+BUY
+Indicators, metrics, and strategies
+Q
+I
+PERSONAL
+My scripts
+SCRIPT NAME
+24-hour Volume
+Purchased
+BUILT-IN
+Accumulation/Distribut
+Advance Decline Line
+fm Technicals
+Advance Decline Ratio
+dH] Fundamentals
+Advance/Decline Ratio
+COMMUNITY
+Arnaud Legoux Moving /
+Aroon
+[| Editors’ picks
+|
+Aroon Oscillator
+Gil] Top
+Auto Fib Extension
+Trending
+Auto Fib Retracement
+
+[4.19s frame 02-0004.19s.jpg]
+|
+Indicators, metrics, and strategies
+Q pro scalper
+PERSONAL
+COMMUNITY
+O
+My scripts
+Pro Scalper
+Purchased
+BUILT-IN
+Technicals
+dH] Fundamentals
+COMMUNITY
+picks
+Gil] Top
+Cy Trending
+Store
+
+[6.28s frame 03-0006.28s.jpg]
+X XRP / TetherUS - 45s - Binance
+s
+Pro Scalper
+Entry Pric
+|
+“PRO SCALPER” INDICATOR
+TradingView
+
+[8.37s frame 04-0008.37s.jpg]
+X XRP / TetherUS - 45s - Binance
+Pro
+a
+Entry Pric
+Q
+2
+“PRO SCALPER” INDICATOR
+TradingView
+
+[10.46s frame 05-0010.46s.jpg]
+Entry Pric
+|
+4
+Zs
+oa |
+|
+a
+“PRO SCALPER” INDICATOR
+TradingView
+
+[12.56s frame 06-0012.56s.jpg]
+Entry Pric
+ty
+|
+|
+4
+A
+©
+|
+“PRO SCALPER” INDICATOR
+TradingView
+
+[14.65s frame 07-0014.65s.jpg]
+XRP / TetherUS - 45s - B
+Scalp
+Entry Pric
+"wf
+i
+|
+|
+|
+4
+|
+PRO SCALPER” INDICATOR
+TradingView

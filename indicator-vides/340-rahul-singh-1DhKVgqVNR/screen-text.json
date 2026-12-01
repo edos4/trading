@@ -1,0 +1,633 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "SUPPLY DEMAND PATTERNS",
+          "confidence": 0.9601
+        },
+        {
+          "text": "DOUBLE TOP",
+          "confidence": 0.9634
+        },
+        {
+          "text": "DOUBLE BOTTOM",
+          "confidence": 0.9543
+        },
+        {
+          "text": "SUPPLY",
+          "confidence": 0.9693
+        },
+        {
+          "text": "FLAG CONTINUATION BULLISH",
+          "confidence": 0.9645
+        },
+        {
+          "text": "FLAG CONTINUATION BEARISH",
+          "confidence": 0.9643
+        },
+        {
+          "text": "SUPPLY",
+          "confidence": 0.9185
+        },
+        {
+          "text": "DEMAND",
+          "confidence": 0.9625
+        },
+        {
+          "text": "| si \\",
+          "confidence": 0.8101
+        },
+        {
+          "text": "RETEST CONTINUATION BULLISH",
+          "confidence": 0.9668
+        },
+        {
+          "text": "RETEST CONTINUATION BEARISH",
+          "confidence": 0.9658
+        },
+        {
+          "text": "SUPPLY",
+          "confidence": 0.9654
+        },
+        {
+          "text": "|",
+          "confidence": 0.9044
+        },
+        {
+          "text": "|",
+          "confidence": 0.95
+        },
+        {
+          "text": "\"|",
+          "confidence": 0.8195
+        },
+        {
+          "text": "DEMAND",
+          "confidence": 0.964
+        },
+        {
+          "text": "|",
+          "confidence": 0.9515
+        },
+        {
+          "text": "iw | |",
+          "confidence": 0.789
+        }
+      ]
+    },
+    {
+      "seconds": 0.98,
+      "frame": "01-0000.98s.jpg",
+      "lines": [
+        {
+          "text": "SUPPLY DEMAND PATTERNS",
+          "confidence": 0.9614
+        },
+        {
+          "text": "DOUBLE TOP",
+          "confidence": 0.9645
+        },
+        {
+          "text": "DOUBLE BOTTOM",
+          "confidence": 0.9601
+        },
+        {
+          "text": "SUPPLY",
+          "confidence": 0.9692
+        },
+        {
+          "text": "afi",
+          "confidence": 0.553
+        },
+        {
+          "text": "FLAG CONTINUATION BULLISH",
+          "confidence": 0.9658
+        },
+        {
+          "text": "FLAG CONTINUATION BEARISH",
+          "confidence": 0.9656
+        },
+        {
+          "text": "SUPPLY A",
+          "confidence": 0.7378
+        },
+        {
+          "text": "DEMAND",
+          "confidence": 0.9635
+        },
+        {
+          "text": "| \\",
+          "confidence": 0.926
+        },
+        {
+          "text": "RETEST CONTINUATION BULLISH",
+          "confidence": 0.9664
+        },
+        {
+          "text": "RETEST CONTINUATION BEARISH",
+          "confidence": 0.9644
+        },
+        {
+          "text": "SUPPLY",
+          "confidence": 0.9652
+        },
+        {
+          "text": "|",
+          "confidence": 0.9044
+        },
+        {
+          "text": "|",
+          "confidence": 0.9487
+        },
+        {
+          "text": "\"|",
+          "confidence": 0.8296
+        },
+        {
+          "text": "DEMAND",
+          "confidence": 0.9641
+        },
+        {
+          "text": "|",
+          "confidence": 0.95
+        },
+        {
+          "text": "il |",
+          "confidence": 0.7759
+        }
+      ]
+    },
+    {
+      "seconds": 1.96,
+      "frame": "02-0001.96s.jpg",
+      "lines": [
+        {
+          "text": "SUPPLY DEMAND PATTERNS",
+          "confidence": 0.9647
+        },
+        {
+          "text": "DOUBLE TOP",
+          "confidence": 0.9662
+        },
+        {
+          "text": "DOUBLE BOTTOM",
+          "confidence": 0.9685
+        },
+        {
+          "text": "SUPPLY",
+          "confidence": 0.9694
+        },
+        {
+          "text": "FLAG CONTINUATION BULLISH",
+          "confidence": 0.9655
+        },
+        {
+          "text": "FLAG CONTINUATION BEARISH",
+          "confidence": 0.9645
+        },
+        {
+          "text": "SUPPLY A",
+          "confidence": 0.7494
+        },
+        {
+          "text": "DEMAND",
+          "confidence": 0.9635
+        },
+        {
+          "text": "| \\",
+          "confidence": 0.926
+        },
+        {
+          "text": "RETEST CONTINUATION BULLISH",
+          "confidence": 0.9669
+        },
+        {
+          "text": "RETEST CONTINUATION BEARISH",
+          "confidence": 0.9657
+        },
+        {
+          "text": "SUPPLY",
+          "confidence": 0.9652
+        },
+        {
+          "text": "|",
+          "confidence": 0.9044
+        },
+        {
+          "text": "|",
+          "confidence": 0.9501
+        },
+        {
+          "text": "\"|",
+          "confidence": 0.8296
+        },
+        {
+          "text": "DEMAND",
+          "confidence": 0.9631
+        },
+        {
+          "text": "|",
+          "confidence": 0.95
+        },
+        {
+          "text": "|",
+          "confidence": 0.9368
+        }
+      ]
+    },
+    {
+      "seconds": 2.94,
+      "frame": "03-0002.94s.jpg",
+      "lines": [
+        {
+          "text": "SUPPLY DEMAND PATTERNS",
+          "confidence": 0.9658
+        },
+        {
+          "text": "DOUBLE TOP",
+          "confidence": 0.9641
+        },
+        {
+          "text": "DOUBLE BOTTOM",
+          "confidence": 0.9649
+        },
+        {
+          "text": "SUPPLY",
+          "confidence": 0.9691
+        },
+        {
+          "text": "FLAG CONTINUATION BULLISH",
+          "confidence": 0.9647
+        },
+        {
+          "text": "FLAG CONTINUATION BEARISH",
+          "confidence": 0.9644
+        },
+        {
+          "text": "SUPPLY",
+          "confidence": 0.9191
+        },
+        {
+          "text": "DEMAND",
+          "confidence": 0.9654
+        },
+        {
+          "text": "| \\",
+          "confidence": 0.926
+        },
+        {
+          "text": "RETEST CONTINUATION BULLISH",
+          "confidence": 0.967
+        },
+        {
+          "text": "RETEST CONTINUATION BEARISH",
+          "confidence": 0.9657
+        },
+        {
+          "text": "SUPPLY",
+          "confidence": 0.9652
+        },
+        {
+          "text": "|",
+          "confidence": 0.9044
+        },
+        {
+          "text": "|",
+          "confidence": 0.9449
+        },
+        {
+          "text": "\"|",
+          "confidence": 0.8296
+        },
+        {
+          "text": "DEMAND",
+          "confidence": 0.9637
+        },
+        {
+          "text": "|",
+          "confidence": 0.95
+        },
+        {
+          "text": "i! |",
+          "confidence": 0.8234
+        }
+      ]
+    },
+    {
+      "seconds": 3.91,
+      "frame": "04-0003.91s.jpg",
+      "lines": [
+        {
+          "text": "SUPPLY DEMAND PATTERNS",
+          "confidence": 0.9655
+        },
+        {
+          "text": "DOUBLE TOP",
+          "confidence": 0.9645
+        },
+        {
+          "text": "DOUBLE BOTTOM",
+          "confidence": 0.9629
+        },
+        {
+          "text": "SUPPLY",
+          "confidence": 0.969
+        },
+        {
+          "text": "afi",
+          "confidence": 0.6306
+        },
+        {
+          "text": "FLAG CONTINUATION BULLISH",
+          "confidence": 0.9652
+        },
+        {
+          "text": "FLAG CONTINUATION BEARISH",
+          "confidence": 0.9653
+        },
+        {
+          "text": "SUPPLY |",
+          "confidence": 0.8152
+        },
+        {
+          "text": "DEMAND",
+          "confidence": 0.9683
+        },
+        {
+          "text": "| \\",
+          "confidence": 0.9297
+        },
+        {
+          "text": "RETEST CONTINUATION BULLISH",
+          "confidence": 0.9669
+        },
+        {
+          "text": "RETEST CONTINUATION BEARISH",
+          "confidence": 0.9651
+        },
+        {
+          "text": "SUPPLY",
+          "confidence": 0.9683
+        },
+        {
+          "text": "|",
+          "confidence": 0.8927
+        },
+        {
+          "text": "|",
+          "confidence": 0.9485
+        },
+        {
+          "text": "\"|",
+          "confidence": 0.821
+        },
+        {
+          "text": "DEMAND",
+          "confidence": 0.9613
+        },
+        {
+          "text": "|",
+          "confidence": 0.9525
+        },
+        {
+          "text": "il | |",
+          "confidence": 0.803
+        }
+      ]
+    },
+    {
+      "seconds": 4.89,
+      "frame": "05-0004.89s.jpg",
+      "lines": [
+        {
+          "text": "SUPPLY DEMAND PATTERNS",
+          "confidence": 0.9655
+        },
+        {
+          "text": "DOUBLE TOP",
+          "confidence": 0.9645
+        },
+        {
+          "text": "DOUBLE BOTTOM",
+          "confidence": 0.9629
+        },
+        {
+          "text": "SUPPLY",
+          "confidence": 0.969
+        },
+        {
+          "text": "afi",
+          "confidence": 0.6306
+        },
+        {
+          "text": "FLAG CONTINUATION BULLISH",
+          "confidence": 0.9652
+        },
+        {
+          "text": "FLAG CONTINUATION BEARISH",
+          "confidence": 0.9653
+        },
+        {
+          "text": "SUPPLY |",
+          "confidence": 0.8152
+        },
+        {
+          "text": "DEMAND",
+          "confidence": 0.9683
+        },
+        {
+          "text": "| \\",
+          "confidence": 0.9297
+        },
+        {
+          "text": "RETEST CONTINUATION BULLISH",
+          "confidence": 0.9669
+        },
+        {
+          "text": "RETEST CONTINUATION BEARISH",
+          "confidence": 0.9651
+        },
+        {
+          "text": "SUPPLY",
+          "confidence": 0.9683
+        },
+        {
+          "text": "|",
+          "confidence": 0.8927
+        },
+        {
+          "text": "|",
+          "confidence": 0.9485
+        },
+        {
+          "text": "\"|",
+          "confidence": 0.821
+        },
+        {
+          "text": "DEMAND",
+          "confidence": 0.9613
+        },
+        {
+          "text": "|",
+          "confidence": 0.9525
+        },
+        {
+          "text": "il | |",
+          "confidence": 0.803
+        }
+      ]
+    },
+    {
+      "seconds": 5.87,
+      "frame": "06-0005.87s.jpg",
+      "lines": [
+        {
+          "text": "SUPPLY DEMAND PATTERNS",
+          "confidence": 0.9629
+        },
+        {
+          "text": "DOUBLE TOP",
+          "confidence": 0.9641
+        },
+        {
+          "text": "DOUBLE BOTTOM",
+          "confidence": 0.9629
+        },
+        {
+          "text": "SUPPLY",
+          "confidence": 0.9693
+        },
+        {
+          "text": "A",
+          "confidence": 0.5611
+        },
+        {
+          "text": "FLAG CONTINUATION BULLISH",
+          "confidence": 0.9636
+        },
+        {
+          "text": "FLAG CONTINUATION BEARISH",
+          "confidence": 0.9659
+        },
+        {
+          "text": "SS",
+          "confidence": 0.7437
+        },
+        {
+          "text": "DEMAND",
+          "confidence": 0.9623
+        },
+        {
+          "text": "RETEST CONTINUATION BULLISH",
+          "confidence": 0.9655
+        },
+        {
+          "text": "RETEST CONTINUATION BEARISH",
+          "confidence": 0.9653
+        },
+        {
+          "text": "SUPPLY",
+          "confidence": 0.9655
+        },
+        {
+          "text": "|",
+          "confidence": 0.9065
+        },
+        {
+          "text": "|",
+          "confidence": 0.9494
+        },
+        {
+          "text": "|",
+          "confidence": 0.7797
+        },
+        {
+          "text": "DEMAND",
+          "confidence": 0.9651
+        },
+        {
+          "text": "|",
+          "confidence": 0.9399
+        }
+      ]
+    },
+    {
+      "seconds": 6.85,
+      "frame": "07-0006.85s.jpg",
+      "lines": [
+        {
+          "text": "SUPPLY DEMAND PATTERNS",
+          "confidence": 0.9637
+        },
+        {
+          "text": "DOUBLE TOP",
+          "confidence": 0.9641
+        },
+        {
+          "text": "DOUBLE BOTTOM",
+          "confidence": 0.9629
+        },
+        {
+          "text": "SUPPLY",
+          "confidence": 0.9693
+        },
+        {
+          "text": "A",
+          "confidence": 0.5611
+        },
+        {
+          "text": "FLAG CONTINUATION BULLISH",
+          "confidence": 0.9647
+        },
+        {
+          "text": "FLAG CONTINUATION BEARISH",
+          "confidence": 0.9659
+        },
+        {
+          "text": "SS",
+          "confidence": 0.7437
+        },
+        {
+          "text": "DEMAND",
+          "confidence": 0.9657
+        },
+        {
+          "text": "RETEST CONTINUATION BULLISH",
+          "confidence": 0.9655
+        },
+        {
+          "text": "RETEST CONTINUATION BEARISH",
+          "confidence": 0.9653
+        },
+        {
+          "text": "SUPPLY",
+          "confidence": 0.9655
+        },
+        {
+          "text": "|",
+          "confidence": 0.9065
+        },
+        {
+          "text": "|",
+          "confidence": 0.9494
+        },
+        {
+          "text": "|",
+          "confidence": 0.7797
+        },
+        {
+          "text": "DEMAND",
+          "confidence": 0.9651
+        },
+        {
+          "text": "|",
+          "confidence": 0.9399
+        }
+      ]
+    }
+  ]
+}

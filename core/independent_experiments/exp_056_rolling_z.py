@@ -20,7 +20,7 @@ REQUIREMENTS: tuple[Interval, ...] = ("4h", "1h")
 SOURCE = {
     "id": SOURCE_ID, "version": "056-rolling-z-v6", "code_sha256": file_digest(__file__),
     "video_sha256": "55ae753d464464ccd27507828891b80a04308b156148e1f5f8de62a3a56427bf",
-    "writeup_sha256": "86ca041eede6e08196d4948d0a9fd18ffbc22f485e1f6024644adfeca53bbbb7",
+    "writeup_sha256": "064e00108a4d53bcea77ec74cd4aa97a43f463a010a62bfdf363e47d3c15f28e",
     "pine_sha256": file_digest(str(Path(__file__).with_suffix(".pine"))),
     "indicator": "Rolling Z-Score Trend [QuantAlgo] (Pine v6)",
     "example_instrument": "EUR/USD (4h)",

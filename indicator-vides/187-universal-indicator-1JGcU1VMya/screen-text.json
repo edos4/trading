@@ -1,0 +1,853 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "USD",
+          "confidence": 0.9696
+        },
+        {
+          "text": "BEARISH",
+          "confidence": 0.962
+        },
+        {
+          "text": "BEARISH",
+          "confidence": 0.9577
+        },
+        {
+          "text": "1,440.00",
+          "confidence": 0.9629
+        },
+        {
+          "text": "A",
+          "confidence": 0.8654
+        },
+        {
+          "text": "L",
+          "confidence": 0.9003
+        },
+        {
+          "text": "INDIC",
+          "confidence": 0.8913
+        },
+        {
+          "text": "50.4",
+          "confidence": 0.9622
+        },
+        {
+          "text": "1,360.00",
+          "confidence": 0.9618
+        },
+        {
+          "text": "AATE AL",
+          "confidence": 0.7429
+        },
+        {
+          "text": "MPWR",
+          "confidence": 0.9278
+        },
+        {
+          "text": "1,280.00",
+          "confidence": 0.967
+        },
+        {
+          "text": "1,200.00",
+          "confidence": 0.9652
+        },
+        {
+          "text": "The best indicator on",
+          "confidence": 0.9646
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.9049
+        },
+        {
+          "text": "1,120.00",
+          "confidence": 0.9681
+        },
+        {
+          "text": "1,040.00",
+          "confidence": 0.9617
+        },
+        {
+          "text": "960.00",
+          "confidence": 0.9642
+        },
+        {
+          "text": "880.00",
+          "confidence": 0.9667
+        },
+        {
+          "text": "800.00",
+          "confidence": 0.9664
+        },
+        {
+          "text": "720.00",
+          "confidence": 0.9613
+        },
+        {
+          "text": "‘a",
+          "confidence": 0.6527
+        },
+        {
+          "text": "©",
+          "confidence": 0.9621
+        },
+        {
+          "text": "Nov",
+          "confidence": 0.9682
+        },
+        {
+          "text": "Dec",
+          "confidence": 0.967
+        },
+        {
+          "text": "2026",
+          "confidence": 0.9698
+        },
+        {
+          "text": "©)",
+          "confidence": 0.6564
+        }
+      ]
+    },
+    {
+      "seconds": 1.78,
+      "frame": "01-0001.78s.jpg",
+      "lines": [
+        {
+          "text": "20%",
+          "confidence": 0.9648
+        },
+        {
+          "text": "USD",
+          "confidence": 0.9687
+        },
+        {
+          "text": "BEARISH",
+          "confidence": 0.9593
+        },
+        {
+          "text": "BEARISH",
+          "confidence": 0.9575
+        },
+        {
+          "text": "1,440.00",
+          "confidence": 0.9614
+        },
+        {
+          "text": "BEARISH",
+          "confidence": 0.9625
+        },
+        {
+          "text": "1,360.00",
+          "confidence": 0.9596
+        },
+        {
+          "text": "MPWR",
+          "confidence": 0.9264
+        },
+        {
+          "text": "1,280.00",
+          "confidence": 0.967
+        },
+        {
+          "text": "1,200.00",
+          "confidence": 0.967
+        },
+        {
+          "text": "The best indicator on",
+          "confidence": 0.9648
+        },
+        {
+          "text": "1,120.00",
+          "confidence": 0.9687
+        },
+        {
+          "text": "a",
+          "confidence": 0.6345
+        },
+        {
+          "text": "| TradingView",
+          "confidence": 0.8566
+        },
+        {
+          "text": "1,040.00",
+          "confidence": 0.9626
+        },
+        {
+          "text": "960.00",
+          "confidence": 0.9674
+        },
+        {
+          "text": "| |",
+          "confidence": 0.747
+        },
+        {
+          "text": "800.00",
+          "confidence": 0.9675
+        },
+        {
+          "text": "720.00",
+          "confidence": 0.958
+        },
+        {
+          "text": "©",
+          "confidence": 0.9575
+        },
+        {
+          "text": "D",
+          "confidence": 0.6498
+        },
+        {
+          "text": "2026",
+          "confidence": 0.9698
+        },
+        {
+          "text": "©)",
+          "confidence": 0.701
+        }
+      ]
+    },
+    {
+      "seconds": 3.56,
+      "frame": "02-0003.56s.jpg",
+      "lines": [
+        {
+          "text": "100%",
+          "confidence": 0.9655
+        },
+        {
+          "text": "USD",
+          "confidence": 0.969
+        },
+        {
+          "text": "1,440.00",
+          "confidence": 0.965
+        },
+        {
+          "text": "56.58",
+          "confidence": 0.9352
+        },
+        {
+          "text": "1,360.00",
+          "confidence": 0.9594
+        },
+        {
+          "text": "MPWR",
+          "confidence": 0.9283
+        },
+        {
+          "text": "1,280.00",
+          "confidence": 0.9669
+        },
+        {
+          "text": "1,200.00",
+          "confidence": 0.9673
+        },
+        {
+          "text": "The best indicator on",
+          "confidence": 0.9646
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.9035
+        },
+        {
+          "text": "1,120.00",
+          "confidence": 0.9658
+        },
+        {
+          "text": "i",
+          "confidence": 0.5976
+        },
+        {
+          "text": "1,040.00",
+          "confidence": 0.9642
+        },
+        {
+          "text": "960.00",
+          "confidence": 0.9639
+        },
+        {
+          "text": "880.00",
+          "confidence": 0.9644
+        },
+        {
+          "text": "800.00",
+          "confidence": 0.9678
+        },
+        {
+          "text": "720.00",
+          "confidence": 0.9604
+        },
+        {
+          "text": "640.00",
+          "confidence": 0.9636
+        },
+        {
+          "text": "©",
+          "confidence": 0.9609
+        },
+        {
+          "text": "N",
+          "confidence": 0.7459
+        },
+        {
+          "text": "Dec",
+          "confidence": 0.9676
+        },
+        {
+          "text": "2026",
+          "confidence": 0.9698
+        },
+        {
+          "text": "©)",
+          "confidence": 0.7632
+        }
+      ]
+    },
+    {
+      "seconds": 5.34,
+      "frame": "03-0005.34s.jpg",
+      "lines": [
+        {
+          "text": "20%",
+          "confidence": 0.9626
+        },
+        {
+          "text": "USD",
+          "confidence": 0.9694
+        },
+        {
+          "text": "BEARISH",
+          "confidence": 0.9583
+        },
+        {
+          "text": "BEARISH",
+          "confidence": 0.9568
+        },
+        {
+          "text": "BEARISH",
+          "confidence": 0.9605
+        },
+        {
+          "text": "1,440.00",
+          "confidence": 0.96
+        },
+        {
+          "text": "UNI",
+          "confidence": 0.9567
+        },
+        {
+          "text": "1,360.00",
+          "confidence": 0.9608
+        },
+        {
+          "text": "ULT IMATE Al",
+          "confidence": 0.7299
+        },
+        {
+          "text": "1,280.00",
+          "confidence": 0.9671
+        },
+        {
+          "text": "MPWR",
+          "confidence": 0.9296
+        },
+        {
+          "text": "The best indicator on",
+          "confidence": 0.9656
+        },
+        {
+          "text": "1,200.00",
+          "confidence": 0.9617
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.9176
+        },
+        {
+          "text": "1,120.00",
+          "confidence": 0.9614
+        },
+        {
+          "text": "1,040.00",
+          "confidence": 0.9649
+        },
+        {
+          "text": "960.00",
+          "confidence": 0.9617
+        },
+        {
+          "text": "‘a",
+          "confidence": 0.5676
+        },
+        {
+          "text": "880.00",
+          "confidence": 0.9641
+        },
+        {
+          "text": "800.00",
+          "confidence": 0.9676
+        },
+        {
+          "text": "720.00",
+          "confidence": 0.9611
+        },
+        {
+          "text": "640.00",
+          "confidence": 0.9668
+        },
+        {
+          "text": "©",
+          "confidence": 0.9666
+        },
+        {
+          "text": "2026",
+          "confidence": 0.9691
+        }
+      ]
+    },
+    {
+      "seconds": 7.11,
+      "frame": "04-0007.11s.jpg",
+      "lines": [
+        {
+          "text": "100%",
+          "confidence": 0.9612
+        },
+        {
+          "text": "USD",
+          "confidence": 0.9694
+        },
+        {
+          "text": "1,440.00",
+          "confidence": 0.9674
+        },
+        {
+          "text": "1,360.00",
+          "confidence": 0.9608
+        },
+        {
+          "text": "65.99",
+          "confidence": 0.9667
+        },
+        {
+          "text": "1,280.00",
+          "confidence": 0.9671
+        },
+        {
+          "text": "MPWR",
+          "confidence": 0.9321
+        },
+        {
+          "text": "The best indicator on",
+          "confidence": 0.964
+        },
+        {
+          "text": "1,200.00",
+          "confidence": 0.9658
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.92
+        },
+        {
+          "text": "1,120.00",
+          "confidence": 0.9626
+        },
+        {
+          "text": "{+",
+          "confidence": 0.5511
+        },
+        {
+          "text": "'",
+          "confidence": 0.5948
+        },
+        {
+          "text": "|",
+          "confidence": 0.9458
+        },
+        {
+          "text": "960.00",
+          "confidence": 0.9588
+        },
+        {
+          "text": "880.00",
+          "confidence": 0.9666
+        },
+        {
+          "text": "800.00",
+          "confidence": 0.9676
+        },
+        {
+          "text": "720.00",
+          "confidence": 0.9607
+        },
+        {
+          "text": "640.00",
+          "confidence": 0.9667
+        },
+        {
+          "text": "©",
+          "confidence": 0.9483
+        },
+        {
+          "text": "D",
+          "confidence": 0.8962
+        },
+        {
+          "text": "2026",
+          "confidence": 0.9697
+        },
+        {
+          "text": "F",
+          "confidence": 0.6532
+        }
+      ]
+    },
+    {
+      "seconds": 8.89,
+      "frame": "05-0008.89s.jpg",
+      "lines": [
+        {
+          "text": "USD",
+          "confidence": 0.9696
+        },
+        {
+          "text": "100%",
+          "confidence": 0.9596
+        },
+        {
+          "text": "1,440.00",
+          "confidence": 0.9643
+        },
+        {
+          "text": "1,360.00",
+          "confidence": 0.9647
+        },
+        {
+          "text": "UNIVE",
+          "confidence": 0.9656
+        },
+        {
+          "text": "SAL INDICA",
+          "confidence": 0.9083
+        },
+        {
+          "text": "ULT IMATE Al",
+          "confidence": 0.9512
+        },
+        {
+          "text": "MPWR",
+          "confidence": 0.9234
+        },
+        {
+          "text": "1,280.00",
+          "confidence": 0.9661
+        },
+        {
+          "text": "1,200.00",
+          "confidence": 0.9621
+        },
+        {
+          "text": "I",
+          "confidence": 0.611
+        },
+        {
+          "text": "1,120.00",
+          "confidence": 0.9657
+        },
+        {
+          "text": "1,040.00",
+          "confidence": 0.9641
+        },
+        {
+          "text": "IH",
+          "confidence": 0.5656
+        },
+        {
+          "text": "960.00",
+          "confidence": 0.9604
+        },
+        {
+          "text": "My",
+          "confidence": 0.5886
+        },
+        {
+          "text": "880.00",
+          "confidence": 0.9655
+        },
+        {
+          "text": "Excellent trading signals",
+          "confidence": 0.9648
+        },
+        {
+          "text": "800.00",
+          "confidence": 0.9679
+        },
+        {
+          "text": "and ai analysis",
+          "confidence": 0.9588
+        },
+        {
+          "text": "720.00",
+          "confidence": 0.9608
+        },
+        {
+          "text": "640.00",
+          "confidence": 0.9674
+        },
+        {
+          "text": "©",
+          "confidence": 0.957
+        },
+        {
+          "text": "‘a",
+          "confidence": 0.6958
+        },
+        {
+          "text": "Dec",
+          "confidence": 0.9686
+        },
+        {
+          "text": "2026",
+          "confidence": 0.97
+        },
+        {
+          "text": "Feb",
+          "confidence": 0.9686
+        }
+      ]
+    },
+    {
+      "seconds": 10.67,
+      "frame": "06-0010.67s.jpg",
+      "lines": [
+        {
+          "text": "USD",
+          "confidence": 0.9691
+        },
+        {
+          "text": "1,440.00",
+          "confidence": 0.9602
+        },
+        {
+          "text": "UNIV",
+          "confidence": 0.9593
+        },
+        {
+          "text": "SAL INDIC",
+          "confidence": 0.9288
+        },
+        {
+          "text": "1,360.00",
+          "confidence": 0.9616
+        },
+        {
+          "text": "ULT ‘IMATE “AL",
+          "confidence": 0.738
+        },
+        {
+          "text": "1,280.00",
+          "confidence": 0.9662
+        },
+        {
+          "text": "MPWR",
+          "confidence": 0.9319
+        },
+        {
+          "text": "1,120.00",
+          "confidence": 0.9621
+        },
+        {
+          "text": "1,040.00",
+          "confidence": 0.9643
+        },
+        {
+          "text": "960.00",
+          "confidence": 0.9657
+        },
+        {
+          "text": "hy",
+          "confidence": 0.6201
+        },
+        {
+          "text": "880.00",
+          "confidence": 0.9667
+        },
+        {
+          "text": "Link in bio",
+          "confidence": 0.9589
+        },
+        {
+          "text": "Excellent trading signals",
+          "confidence": 0.964
+        },
+        {
+          "text": "800.00",
+          "confidence": 0.9676
+        },
+        {
+          "text": "and ai analysis",
+          "confidence": 0.9622
+        },
+        {
+          "text": "720.00",
+          "confidence": 0.962
+        },
+        {
+          "text": "640.00",
+          "confidence": 0.9667
+        },
+        {
+          "text": "©",
+          "confidence": 0.9674
+        },
+        {
+          "text": "‘a",
+          "confidence": 0.6501
+        },
+        {
+          "text": "2026",
+          "confidence": 0.97
+        },
+        {
+          "text": "Feb",
+          "confidence": 0.9693
+        },
+        {
+          "text": "©)",
+          "confidence": 0.7955
+        }
+      ]
+    },
+    {
+      "seconds": 12.45,
+      "frame": "07-0012.45s.jpg",
+      "lines": [
+        {
+          "text": "20%",
+          "confidence": 0.9654
+        },
+        {
+          "text": "USD",
+          "confidence": 0.9698
+        },
+        {
+          "text": "BEARISH",
+          "confidence": 0.9631
+        },
+        {
+          "text": "BEARISH",
+          "confidence": 0.9576
+        },
+        {
+          "text": "1,440.00",
+          "confidence": 0.9618
+        },
+        {
+          "text": "BEARISH",
+          "confidence": 0.9617
+        },
+        {
+          "text": "|",
+          "confidence": 0.9563
+        },
+        {
+          "text": "l",
+          "confidence": 0.8245
+        },
+        {
+          "text": "1,360.00",
+          "confidence": 0.958
+        },
+        {
+          "text": "MPWR",
+          "confidence": 0.9247
+        },
+        {
+          "text": "1,280.00",
+          "confidence": 0.9656
+        },
+        {
+          "text": "1,200.00",
+          "confidence": 0.9637
+        },
+        {
+          "text": "1,120.00",
+          "confidence": 0.9652
+        },
+        {
+          "text": "i' i",
+          "confidence": 0.6568
+        },
+        {
+          "text": "1,040.00",
+          "confidence": 0.7856
+        },
+        {
+          "text": "960.00",
+          "confidence": 0.9655
+        },
+        {
+          "text": "880.00",
+          "confidence": 0.9652
+        },
+        {
+          "text": "Link in bio",
+          "confidence": 0.9653
+        },
+        {
+          "text": "Excellent trading signals",
+          "confidence": 0.9632
+        },
+        {
+          "text": "800.00",
+          "confidence": 0.9679
+        },
+        {
+          "text": "and ai analysis",
+          "confidence": 0.9645
+        },
+        {
+          "text": "720.00",
+          "confidence": 0.9592
+        },
+        {
+          "text": "640.00",
+          "confidence": 0.9673
+        },
+        {
+          "text": "|",
+          "confidence": 0.5563
+        },
+        {
+          "text": "©",
+          "confidence": 0.89
+        },
+        {
+          "text": "2026",
+          "confidence": 0.9691
+        },
+        {
+          "text": "Feb",
+          "confidence": 0.9692
+        },
+        {
+          "text": "Mar",
+          "confidence": 0.9436
+        },
+        {
+          "text": "©)",
+          "confidence": 0.6453
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.7576
+        },
+        {
+          "text": "wy",
+          "confidence": 0.5907
+        }
+      ]
+    },
+    {
+      "seconds": 2.95,
+      "frame": "01-0002.95s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.8347
+        },
+        {
+          "text": "CHOCH",
+          "confidence": 0.9168
+        },
+        {
+          "text": "(Ay",
+          "confidence": 0.6401
+        },
+        {
+          "text": "wi.",
+          "confidence": 0.5754
+        },
+        {
+          "text": "Ww",
+          "confidence": 0.7075
+        }
+      ]
+    },
+    {
+      "seconds": 5.89,
+      "frame": "02-0005.89s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.7524
+        },
+        {
+          "text": "CHOCH",
+          "confidence": 0.9201
+        },
+        {
+          "text": "FVG",
+          "confidence": 0.8968
+        },
+        {
+          "text": "\\",
+          "confidence": 0.8069
+        }
+      ]
+    },
+    {
+      "seconds": 8.84,
+      "frame": "03-0008.84s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.9233
+        },
+        {
+          "text": "|",
+          "confidence": 0.6589
+        },
+        {
+          "text": "|",
+          "confidence": 0.6172
+        },
+        {
+          "text": "CHOCH",
+          "confidence": 0.9184
+        },
+        {
+          "text": "| |",
+          "confidence": 0.7493
+        },
+        {
+          "text": "Pri",
+          "confidence": 0.5929
+        }
+      ]
+    },
+    {
+      "seconds": 11.78,
+      "frame": "04-0011.78s.jpg",
+      "lines": [
+        {
+          "text": "lI",
+          "confidence": 0.6981
+        },
+        {
+          "text": "CHOCH",
+          "confidence": 0.9222
+        },
+        {
+          "text": "|",
+          "confidence": 0.6085
+        },
+        {
+          "text": "i",
+          "confidence": 0.5956
+        },
+        {
+          "text": "ra]",
+          "confidence": 0.6123
+        }
+      ]
+    },
+    {
+      "seconds": 14.73,
+      "frame": "05-0014.73s.jpg",
+      "lines": [
+        {
+          "text": "0.786",
+          "confidence": 0.9662
+        },
+        {
+          "text": "0.382",
+          "confidence": 0.8758
+        },
+        {
+          "text": "wos",
+          "confidence": 0.567
+        },
+        {
+          "text": "11",
+          "confidence": 0.5681
+        },
+        {
+          "text": "y Lo",
+          "confidence": 0.9496
+        },
+        {
+          "text": "i",
+          "confidence": 0.6829
+        },
+        {
+          "text": "CHOCH",
+          "confidence": 0.926
+        },
+        {
+          "text": "|",
+          "confidence": 0.7715
+        },
+        {
+          "text": "i]",
+          "confidence": 0.6033
+        },
+        {
+          "text": "»~ -",
+          "confidence": 0.5745
+        }
+      ]
+    },
+    {
+      "seconds": 17.67,
+      "frame": "06-0017.67s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.7863
+        },
+        {
+          "text": "CHOCH",
+          "confidence": 0.9269
+        },
+        {
+          "text": "| |",
+          "confidence": 0.8875
+        }
+      ]
+    },
+    {
+      "seconds": 20.62,
+      "frame": "07-0020.62s.jpg",
+      "lines": [
+        {
+          "text": "if",
+          "confidence": 0.5813
+        },
+        {
+          "text": "|",
+          "confidence": 0.953
+        },
+        {
+          "text": "|",
+          "confidence": 0.8131
+        },
+        {
+          "text": "il",
+          "confidence": 0.7527
+        }
+      ]
+    }
+  ]
+}

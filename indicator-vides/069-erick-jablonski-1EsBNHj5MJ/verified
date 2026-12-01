@@ -1,0 +1,16 @@
+{
+  "status": "verified",
+  "reviewed_at": "2026-11-16T06:37:50.449878+08:00",
+  "scope": "Writeup fidelity to the available local video evidence; not strategy validation or integration approval.",
+  "video_sha256": "b5b33468bf6034036e564cdbc4388c0264876ec97c36f0ba94f211f2526608f3",
+  "writeup_sha256": "03a9fdb07514d89eeae4a25371895e73e8d208c349a675cda3e1fa21d7b73602",
+  "evidence": [
+    "video.mp4",
+    "transcript.txt",
+    "frames/index.json",
+    "frames/contact-sheet.jpg",
+    "video.description"
+  ],
+  "method": "Compared the source-specific writeup with the complete saved speech transcript/caption and directly inspected timestamped video frames. Machine transcription uncertainty and missing strategy rules remain explicit.",
+  "review_notes": "Identified the visible ES contract and example price levels; distinguished the narrated range-edge stop from the buffered 5108 stop and calculated the actual 0.8R example."
+}

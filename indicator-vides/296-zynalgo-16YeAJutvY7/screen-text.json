@@ -1,0 +1,449 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "6",
+          "confidence": 0.8946
+        },
+        {
+          "text": "T",
+          "confidence": 0.8967
+        },
+        {
+          "text": "his Is",
+          "confidence": 0.9626
+        },
+        {
+          "text": "| 00 | {2 indicators",
+          "confidence": 0.728
+        },
+        {
+          "text": "88 ral",
+          "confidence": 0.8089
+        },
+        {
+          "text": "il’",
+          "confidence": 0.9121
+        },
+        {
+          "text": "oming Back to",
+          "confidence": 0.9443
+        },
+        {
+          "text": "| Trendline V5.0 [ZynAlgo]",
+          "confidence": 0.7816
+        },
+        {
+          "text": "—",
+          "confidence": 0.8422
+        },
+        {
+          "text": "—",
+          "confidence": 0.7333
+        },
+        {
+          "text": "Trendline V4.2",
+          "confidence": 0.7895
+        },
+        {
+          "text": "Scalper Pro v4.1 [ZynAlgo] @®",
+          "confidence": 0.8694
+        },
+        {
+          "text": "—",
+          "confidence": 0.7558
+        },
+        {
+          "text": "D",
+          "confidence": 0.921
+        },
+        {
+          "text": "T",
+          "confidence": 0.9089
+        },
+        {
+          "text": "©",
+          "confidence": 0.968
+        },
+        {
+          "text": "a",
+          "confidence": 0.9562
+        },
+        {
+          "text": "&",
+          "confidence": 0.9304
+        },
+        {
+          "text": "=",
+          "confidence": 0.6536
+        },
+        {
+          "text": "©",
+          "confidence": 0.7616
+        },
+        {
+          "text": "—",
+          "confidence": 0.674
+        },
+        {
+          "text": "|",
+          "confidence": 0.8934
+        },
+        {
+          "text": "f",
+          "confidence": 0.8103
+        },
+        {
+          "text": "§",
+          "confidence": 0.7452
+        },
+        {
+          "text": "v",
+          "confidence": 0.5749
+        },
+        {
+          "text": "eplay Trading",
+          "confidence": 0.944
+        },
+        {
+          "text": "|",
+          "confidence": 0.6086
+        }
+      ]
+    },
+    {
+      "seconds": 2.19,
+      "frame": "01-0002.19s.jpg",
+      "lines": [
+        {
+          "text": "“= |-Keep coming Back to",
+          "confidence": 0.8521
+        },
+        {
+          "text": "Trendline V5.0 [ZynAlgo]",
+          "confidence": 0.8867
+        },
+        {
+          "text": "Scalper Pro v4.1 [ZynAlgo] @",
+          "confidence": 0.8206
+        },
+        {
+          "text": "‘Trendline V4.2",
+          "confidence": 0.7741
+        },
+        {
+          "text": "(5)",
+          "confidence": 0.5953
+        },
+        {
+          "text": "13",
+          "confidence": 0.944
+        },
+        {
+          "text": "14",
+          "confidence": 0.9645
+        },
+        {
+          "text": "15",
+          "confidence": 0.9249
+        },
+        {
+          "text": "16",
+          "confidence": 0.9675
+        },
+        {
+          "text": "e",
+          "confidence": 0.7431
+        },
+        {
+          "text": "«",
+          "confidence": 0.8716
+        },
+        {
+          "text": "f",
+          "confidence": 0.7846
+        },
+        {
+          "text": "6m YTD AY",
+          "confidence": 0.7378
+        },
+        {
+          "text": "eplay Trading",
+          "confidence": 0.9412
+        }
+      ]
+    },
+    {
+      "seconds": 4.38,
+      "frame": "02-0004.38s.jpg",
+      "lines": [
+        {
+          "text": "Ox",
+          "confidence": 0.6653
+        },
+        {
+          "text": "Is The:‘Holy-Grail’- -",
+          "confidence": 0.7108
+        },
+        {
+          "text": "0.00000",
+          "confidence": 0.8079
+        },
+        {
+          "text": ".0",
+          "confidence": 0.7344
+        },
+        {
+          "text": "Keep coming Back to",
+          "confidence": 0.9658
+        },
+        {
+          "text": "[ZynAlgo]",
+          "confidence": 0.5606
+        },
+        {
+          "text": "4.1 [ZynAlgo]",
+          "confidence": 0.7825
+        },
+        {
+          "text": "i",
+          "confidence": 0.6497
+        },
+        {
+          "text": "|",
+          "confidence": 0.5506
+        },
+        {
+          "text": "|",
+          "confidence": 0.6213
+        },
+        {
+          "text": "|",
+          "confidence": 0.8395
+        },
+        {
+          "text": "| |",
+          "confidence": 0.8417
+        },
+        {
+          "text": "|",
+          "confidence": 0.7215
+        },
+        {
+          "text": "13",
+          "confidence": 0.9325
+        },
+        {
+          "text": "14",
+          "confidence": 0.9606
+        },
+        {
+          "text": "15",
+          "confidence": 0.9468
+        },
+        {
+          "text": "16",
+          "confidence": 0.967
+        },
+        {
+          "text": "19",
+          "confidence": 0.7258
+        },
+        {
+          "text": "20",
+          "confidence": 0.967
+        },
+        {
+          "text": "2",
+          "confidence": 0.7503
+        },
+        {
+          "text": "Setect",
+          "confidence": 0.7291
+        }
+      ]
+    },
+    {
+      "seconds": 6.56,
+      "frame": "03-0006.56s.jpg",
+      "lines": [
+        {
+          "text": "la @",
+          "confidence": 0.5968
+        },
+        {
+          "text": "Is ‘The ‘Holy Grail’",
+          "confidence": 0.8633
+        },
+        {
+          "text": "| Keep coming Back to",
+          "confidence": 0.9409
+        },
+        {
+          "text": "©",
+          "confidence": 0.6851
+        },
+        {
+          "text": "Pause | (Stitt) +",
+          "confidence": 0.7907
+        },
+        {
+          "text": "e ®",
+          "confidence": 0.7165
+        },
+        {
+          "text": "[+ Setect bar",
+          "confidence": 0.8891
+        },
+        {
+          "text": "10x",
+          "confidence": 0.9577
+        }
+      ]
+    },
+    {
+      "seconds": 8.75,
+      "frame": "04-0008.75s.jpg",
+      "lines": [
+        {
+          "text": "‘Holy Grail’",
+          "confidence": 0.9611
+        },
+        {
+          "text": "| Keep coming Back to",
+          "confidence": 0.9389
+        },
+        {
+          "text": "| |",
+          "confidence": 0.6092
+        },
+        {
+          "text": "I",
+          "confidence": 0.768
+        },
+        {
+          "text": "|",
+          "confidence": 0.5876
+        },
+        {
+          "text": "|",
+          "confidence": 0.8221
+        },
+        {
+          "text": "«|",
+          "confidence": 0.5606
+        },
+        {
+          "text": "19",
+          "confidence": 0.9628
+        },
+        {
+          "text": "20",
+          "confidence": 0.9699
+        },
+        {
+          "text": "21",
+          "confidence": 0.9142
+        },
+        {
+          "text": "e",
+          "confidence": 0.7281
+        },
+        {
+          "text": "e @",
+          "confidence": 0.7594
+        },
+        {
+          "text": "27",
+          "confidence": 0.7107
+        },
+        {
+          "text": "28",
+          "confidence": 0.6868
+        },
+        {
+          "text": "22 Pause |",
+          "confidence": 0.6994
+        },
+        {
+          "text": "[+ Setect bar",
+          "confidence": 0.7887
+        },
+        {
+          "text": "DI 10x 81m",
+          "confidence": 0.6583
+        },
+        {
+          "text": "Dll",
+          "confidence": 0.7944
+        }
+      ]
+    },
+    {
+      "seconds": 10.94,
+      "frame": "05-0010.94s.jpg",
+      "lines": [
+        {
+          "text": "This Is The ‘Holy Grail’ 5 ~",
+          "confidence": 0.9097
+        },
+        {
+          "text": "| Keep coming Back to",
+          "confidence": 0.9055
+        },
+        {
+          "text": "Pause | 7°",
+          "confidence": 0.7906
+        },
+        {
+          "text": "Setect bar",
+          "confidence": 0.8993
+        },
+        {
+          "text": "10x 81m Dll",
+          "confidence": 0.8388
+        }
+      ]
+    },
+    {
+      "seconds": 13.13,
+      "frame": "06-0013.13s.jpg",
+      "lines": [
+        {
+          "text": "This Is The",
+          "confidence": 0.929
+        },
+        {
+          "text": "Keep coming Back to",
+          "confidence": 0.8674
+        },
+        {
+          "text": "@",
+          "confidence": 0.6269
+        },
+        {
+          "text": "DI 81m | py",
+          "confidence": 0.7044
+        }
+      ]
+    },
+    {
+      "seconds": 15.32,
+      "frame": "07-0015.32s.jpg",
+      "lines": [
+        {
+          "text": "This Is The ‘Holy Grail’",
+          "confidence": 0.9637
+        },
+        {
+          "text": "| Keep coming Back to",
+          "confidence": 0.9537
+        }
+      ]
+    }
+  ]
+}

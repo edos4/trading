@@ -1,0 +1,1025 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "‘Smart Risk",
+          "confidence": 0.9157
+        },
+        {
+          "text": "=F",
+          "confidence": 0.8523
+        },
+        {
+          "text": "-",
+          "confidence": 0.8462
+        },
+        {
+          "text": "A",
+          "confidence": 0.6199
+        }
+      ]
+    },
+    {
+      "seconds": 20.8,
+      "frame": "01-0020.80s.jpg",
+      "lines": [
+        {
+          "text": "Learn, & Apply!",
+          "confidence": 0.9429
+        },
+        {
+          "text": "—",
+          "confidence": 0.8903
+        },
+        {
+          "text": "©",
+          "confidence": 0.643
+        },
+        {
+          "text": "ot",
+          "confidence": 0.6034
+        }
+      ]
+    },
+    {
+      "seconds": 41.6,
+      "frame": "02-0041.60s.jpg",
+      "lines": [
+        {
+          "text": "Apply!",
+          "confidence": 0.9597
+        },
+        {
+          "text": "Identifying The Current Price Direction",
+          "confidence": 0.9648
+        }
+      ]
+    },
+    {
+      "seconds": 62.4,
+      "frame": "03-0062.40s.jpg",
+      "lines": [
+        {
+          "text": "Identifying The Current Price Direction",
+          "confidence": 0.9568
+        },
+        {
+          "text": "Downtrend,",
+          "confidence": 0.7073
+        },
+        {
+          "text": "Moving Sideways",
+          "confidence": 0.9563
+        },
+        {
+          "text": "Consolidating",
+          "confidence": 0.9596
+        },
+        {
+          "text": "=",
+          "confidence": 0.5844
+        },
+        {
+          "text": "Building Up Liquidity",
+          "confidence": 0.9619
+        },
+        {
+          "text": "CAAA BAP",
+          "confidence": 0.6534
+        }
+      ]
+    },
+    {
+      "seconds": 83.19,
+      "frame": "04-0083.19s.jpg",
+      "lines": [
+        {
+          "text": "Wat",
+          "confidence": 0.9661
+        },
+        {
+          "text": "—",
+          "confidence": 0.903
+        },
+        {
+          "text": ">",
+          "confidence": 0.6555
+        }
+      ]
+    },
+    {
+      "seconds": 103.99,
+      "frame": "05-0103.99s.jpg",
+      "lines": [
+        {
+          "text": "Watch) Learn,",
+          "confidence": 0.5652
+        },
+        {
+          "text": "‘Smart",
+          "confidence": 0.7744
+        },
+        {
+          "text": "i",
+          "confidence": 0.6569
+        },
+        {
+          "text": "( |",
+          "confidence": 0.6875
+        },
+        {
+          "text": "AY",
+          "confidence": 0.6181
+        },
+        {
+          "text": "ool",
+          "confidence": 0.6057
+        }
+      ]
+    },
+    {
+      "seconds": 124.79,
+      "frame": "06-0124.79s.jpg",
+      "lines": [
+        {
+          "text": "=",
+          "confidence": 0.727
+        },
+        {
+          "text": "A Low",
+          "confidence": 0.6942
+        },
+        {
+          "text": "|",
+          "confidence": 0.8425
+        },
+        {
+          "text": "a",
+          "confidence": 0.5949
+        },
+        {
+          "text": "o— Hb",
+          "confidence": 0.6876
+        },
+        {
+          "text": "ol",
+          "confidence": 0.5553
+        }
+      ]
+    },
+    {
+      "seconds": 145.59,
+      "frame": "07-0145.59s.jpg",
+      "lines": [
+        {
+          "text": "Watch, Learn, & Apply",
+          "confidence": 0.9475
+        },
+        {
+          "text": "‘Smart Risk",
+          "confidence": 0.8303
+        },
+        {
+          "text": "| i |",
+          "confidence": 0.7819
+        },
+        {
+          "text": "u——",
+          "confidence": 0.8631
+        }
+      ]
+    },
+    {
+      "seconds": 166.39,
+      "frame": "08-0166.39s.jpg",
+      "lines": [
+        {
+          "text": "Learn, & Apply!",
+          "confidence": 0.9417
+        },
+        {
+          "text": "High",
+          "confidence": 0.9237
+        },
+        {
+          "text": "A Low",
+          "confidence": 0.6613
+        },
+        {
+          "text": "i \"The Trend Is Your Friend” |",
+          "confidence": 0.8934
+        }
+      ]
+    },
+    {
+      "seconds": 187.19,
+      "frame": "09-0187.19s.jpg",
+      "lines": [
+        {
+          "text": "lation Phase.",
+          "confidence": 0.8157
+        },
+        {
+          "text": "|",
+          "confidence": 0.7504
+        },
+        {
+          "text": "an",
+          "confidence": 0.786
+        },
+        {
+          "text": ")",
+          "confidence": 0.8681
+        },
+        {
+          "text": "i",
+          "confidence": 0.7372
+        },
+        {
+          "text": "bh",
+          "confidence": 0.6729
+        }
+      ]
+    },
+    {
+      "seconds": 207.99,
+      "frame": "10-0207.99s.jpg",
+      "lines": [
+        {
+          "text": "1",
+          "confidence": 0.9103
+        },
+        {
+          "text": "— |",
+          "confidence": 0.72
+        }
+      ]
+    },
+    {
+      "seconds": 228.78,
+      "frame": "11-0228.78s.jpg",
+      "lines": [
+        {
+          "text": "Valid Pullbacks",
+          "confidence": 0.8872
+        },
+        {
+          "text": "Be",
+          "confidence": 0.6682
+        }
+      ]
+    },
+    {
+      "seconds": 249.58,
+      "frame": "12-0249.58s.jpg",
+      "lines": [
+        {
+          "text": "it",
+          "confidence": 0.5792
+        },
+        {
+          "text": "—",
+          "confidence": 0.87
+        },
+        {
+          "text": "toh",
+          "confidence": 0.5514
+        },
+        {
+          "text": "ife",
+          "confidence": 0.7747
+        }
+      ]
+    },
+    {
+      "seconds": 270.38,
+      "frame": "13-0270.38s.jpg",
+      "lines": [
+        {
+          "text": "Watch, Lear",
+          "confidence": 0.904
+        },
+        {
+          "text": "Identifying",
+          "confidence": 0.9376
+        },
+        {
+          "text": "Pullbacks",
+          "confidence": 0.8803
+        },
+        {
+          "text": "2",
+          "confidence": 0.9696
+        },
+        {
+          "text": "Smart Risk",
+          "confidence": 0.8808
+        },
+        {
+          "text": "DOWNTREND",
+          "confidence": 0.912
+        },
+        {
+          "text": "T",
+          "confidence": 0.7322
+        },
+        {
+          "text": "RSS",
+          "confidence": 0.8321
+        }
+      ]
+    },
+    {
+      "seconds": 291.18,
+      "frame": "14-0291.18s.jpg",
+      "lines": [
+        {
+          "text": "Watch, Learn, & Apply",
+          "confidence": 0.9449
+        },
+        {
+          "text": "2",
+          "confidence": 0.7074
+        },
+        {
+          "text": "Pullbacks",
+          "confidence": 0.8387
+        },
+        {
+          "text": "Smart Risk",
+          "confidence": 0.9075
+        },
+        {
+          "text": "DOWNTREND",
+          "confidence": 0.9144
+        },
+        {
+          "text": "]",
+          "confidence": 0.5775
+        },
+        {
+          "text": "|",
+          "confidence": 0.7378
+        }
+      ]
+    },
+    {
+      "seconds": 311.98,
+      "frame": "15-0311.98s.jpg",
+      "lines": [
+        {
+          "text": "atch, Learn, & Apply!",
+          "confidence": 0.9226
+        },
+        {
+          "text": "Identifying Valid Pullbacks",
+          "confidence": 0.9246
+        },
+        {
+          "text": "2",
+          "confidence": 0.9691
+        },
+        {
+          "text": "|",
+          "confidence": 0.5644
+        },
+        {
+          "text": "Risk",
+          "confidence": 0.9694
+        },
+        {
+          "text": "DOWNTREND",
+          "confidence": 0.9138
+        },
+        {
+          "text": "RSn",
+          "confidence": 0.8263
+        }
+      ]
+    },
+    {
+      "seconds": 332.78,
+      "frame": "16-0332.78s.jpg",
+      "lines": [
+        {
+          "text": "rm, & Apply!",
+          "confidence": 0.8663
+        },
+        {
+          "text": "Valid Pullbacks_|",
+          "confidence": 0.7152
+        },
+        {
+          "text": "Smart Risk",
+          "confidence": 0.8382
+        },
+        {
+          "text": "=5",
+          "confidence": 0.7401
+        },
+        {
+          "text": "&",
+          "confidence": 0.6834
+        },
+        {
+          "text": "_",
+          "confidence": 0.5602
+        },
+        {
+          "text": "bef",
+          "confidence": 0.7731
+        },
+        {
+          "text": "bed",
+          "confidence": 0.6613
+        },
+        {
+          "text": "bee",
+          "confidence": 0.5522
+        },
+        {
+          "text": "ef",
+          "confidence": 0.6658
+        }
+      ]
+    },
+    {
+      "seconds": 353.58,
+      "frame": "17-0353.58s.jpg",
+      "lines": [
+        {
+          "text": "2",
+          "confidence": 0.5943
+        },
+        {
+          "text": "Smart Risk",
+          "confidence": 0.7397
+        },
+        {
+          "text": "=",
+          "confidence": 0.9013
+        },
+        {
+          "text": "wu",
+          "confidence": 0.7284
+        },
+        {
+          "text": "yo",
+          "confidence": 0.559
+        }
+      ]
+    },
+    {
+      "seconds": 374.37,
+      "frame": "18-0374.37s.jpg",
+      "lines": [
+        {
+          "text": "2 Vv",
+          "confidence": 0.6562
+        },
+        {
+          "text": "Bullish Single",
+          "confidence": 0.9444
+        },
+        {
+          "text": "Impulse",
+          "confidence": 0.961
+        },
+        {
+          "text": "= =:",
+          "confidence": 0.8387
+        },
+        {
+          "text": "—",
+          "confidence": 0.5993
+        },
+        {
+          "text": "—",
+          "confidence": 0.7977
+        }
+      ]
+    },
+    {
+      "seconds": 395.17,
+      "frame": "19-0395.17s.jpg",
+      "lines": [
+        {
+          "text": "Identifying Valid Pullbacks",
+          "confidence": 0.9353
+        },
+        {
+          "text": "2",
+          "confidence": 0.9691
+        },
+        {
+          "text": "Bullish Single Impulse",
+          "confidence": 0.9637
+        },
+        {
+          "text": "Bullish Single Impulse",
+          "confidence": 0.9622
+        },
+        {
+          "text": "Pullback",
+          "confidence": 0.8084
+        },
+        {
+          "text": "Val",
+          "confidence": 0.9471
+        },
+        {
+          "text": "Smart Risk",
+          "confidence": 0.9649
+        },
+        {
+          "text": "Pa",
+          "confidence": 0.6982
+        }
+      ]
+    },
+    {
+      "seconds": 415.97,
+      "frame": "20-0415.97s.jpg",
+      "lines": [
+        {
+          "text": "Watch,",
+          "confidence": 0.9151
+        },
+        {
+          "text": "Smart Risk",
+          "confidence": 0.9669
+        },
+        {
+          "text": "Corrective",
+          "confidence": 0.967
+        },
+        {
+          "text": "Continuation",
+          "confidence": 0.8968
+        },
+        {
+          "text": "Impulse",
+          "confidence": 0.9617
+        },
+        {
+          "text": "i",
+          "confidence": 0.9378
+        },
+        {
+          "text": "u——",
+          "confidence": 0.7182
+        },
+        {
+          "text": "re",
+          "confidence": 0.7798
+        },
+        {
+          "text": "ys =",
+          "confidence": 0.6161
+        }
+      ]
+    },
+    {
+      "seconds": 436.77,
+      "frame": "21-0436.77s.jpg",
+      "lines": [
+        {
+          "text": "Watch, Learn, & App",
+          "confidence": 0.9442
+        },
+        {
+          "text": "Risk",
+          "confidence": 0.9322
+        },
+        {
+          "text": "hh",
+          "confidence": 0.6031
+        },
+        {
+          "text": "!",
+          "confidence": 0.788
+        },
+        {
+          "text": "3",
+          "confidence": 0.5912
+        },
+        {
+          "text": "Me af",
+          "confidence": 0.5928
+        }
+      ]
+    },
+    {
+      "seconds": 457.57,
+      "frame": "22-0457.57s.jpg",
+      "lines": [
+        {
+          "text": "Watch, Learn, & Apply!",
+          "confidence": 0.9406
+        },
+        {
+          "text": "Price Behavior...",
+          "confidence": 0.9471
+        },
+        {
+          "text": "Single Impulse L",
+          "confidence": 0.9291
+        }
+      ]
+    },
+    {
+      "seconds": 478.37,
+      "frame": "23-0478.37s.jpg",
+      "lines": [
+        {
+          "text": "Learn, & Apply!",
+          "confidence": 0.9396
+        },
+        {
+          "text": "\\",
+          "confidence": 0.8715
+        }
+      ]
+    },
+    {
+      "seconds": 499.17,
+      "frame": "24-0499.17s.jpg",
+      "lines": [
+        {
+          "text": "Learn, & Apply!",
+          "confidence": 0.9429
+        },
+        {
+          "text": "soa",
+          "confidence": 0.565
+        },
+        {
+          "text": "tek",
+          "confidence": 0.5738
+        },
+        {
+          "text": "ten",
+          "confidence": 0.7067
+        }
+      ]
+    },
+    {
+      "seconds": 519.96,
+      "frame": "25-0519.96s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.5669
+        },
+        {
+          "text": "—",
+          "confidence": 0.8241
+        },
+        {
+          "text": "hk bh",
+          "confidence": 0.5726
+        },
+        {
+          "text": "|",
+          "confidence": 0.5551
+        }
+      ]
+    },
+    {
+      "seconds": 540.76,
+      "frame": "26-0540.76s.jpg",
+      "lines": [
+        {
+          "text": "Price Behavior...",
+          "confidence": 0.9492
+        },
+        {
+          "text": "Os",
+          "confidence": 0.6907
+        },
+        {
+          "text": "(",
+          "confidence": 0.816
+        }
+      ]
+    },
+    {
+      "seconds": 561.56,
+      "frame": "27-0561.56s.jpg",
+      "lines": [
+        {
+          "text": "Watch",
+          "confidence": 0.7725
+        },
+        {
+          "text": "Price Behavior...",
+          "confidence": 0.945
+        },
+        {
+          "text": "bos",
+          "confidence": 0.6832
+        },
+        {
+          "text": "(",
+          "confidence": 0.8259
+        },
+        {
+          "text": "NMA",
+          "confidence": 0.6068
+        }
+      ]
+    },
+    {
+      "seconds": 582.36,
+      "frame": "28-0582.36s.jpg",
+      "lines": [
+        {
+          "text": "Watch, Learn, & A",
+          "confidence": 0.9487
+        },
+        {
+          "text": "‘Smart Risk",
+          "confidence": 0.8559
+        },
+        {
+          "text": "Tima",
+          "confidence": 0.7192
+        },
+        {
+          "text": "ALL",
+          "confidence": 0.5527
+        },
+        {
+          "text": "=",
+          "confidence": 0.5812
+        },
+        {
+          "text": "WRX",
+          "confidence": 0.5699
+        },
+        {
+          "text": "te",
+          "confidence": 0.7301
+        }
+      ]
+    },
+    {
+      "seconds": 603.16,
+      "frame": "29-0603.16s.jpg",
+      "lines": [
+        {
+          "text": "Watch, Learn, & Apply!",
+          "confidence": 0.9334
+        },
+        {
+          "text": "rh",
+          "confidence": 0.6156
+        }
+      ]
+    },
+    {
+      "seconds": 623.96,
+      "frame": "30-0623.96s.jpg",
+      "lines": [
+        {
+          "text": "Watch, Learn, & Apply!",
+          "confidence": 0.9394
+        },
+        {
+          "text": "Lower Time Frame",
+          "confidence": 0.8505
+        },
+        {
+          "text": "4 Market Structure",
+          "confidence": 0.9144
+        },
+        {
+          "text": "Fair Value",
+          "confidence": 0.8024
+        },
+        {
+          "text": "Order Block",
+          "confidence": 0.6826
+        },
+        {
+          "text": "Breaker Block",
+          "confidence": 0.7371
+        },
+        {
+          "text": "HH",
+          "confidence": 0.7058
+        },
+        {
+          "text": "Mitigation Block",
+          "confidence": 0.8928
+        },
+        {
+          "text": "High",
+          "confidence": 0.8959
+        },
+        {
+          "text": "*\\",
+          "confidence": 0.6891
+        },
+        {
+          "text": "RSn",
+          "confidence": 0.7477
+        }
+      ]
+    },
+    {
+      "seconds": 644.76,
+      "frame": "31-0644.76s.jpg",
+      "lines": [
+        {
+          "text": "h, Learn, & Apply!",
+          "confidence": 0.9263
+        },
+        {
+          "text": "4 Market Structure",
+          "confidence": 0.8702
+        },
+        {
+          "text": "ime Frame",
+          "confidence": 0.8153
+        },
+        {
+          "text": "lue Gap",
+          "confidence": 0.9086
+        },
+        {
+          "text": "@",
+          "confidence": 0.561
+        }
+      ]
+    },
+    {
+      "seconds": 665.55,
+      "frame": "32-0665.55s.jpg",
+      "lines": [
+        {
+          "text": "Apply!",
+          "confidence": 0.9613
+        },
+        {
+          "text": "4 Market",
+          "confidence": 0.921
+        },
+        {
+          "text": "Fair Value Gap",
+          "confidence": 0.8728
+        },
+        {
+          "text": "TF)",
+          "confidence": 0.6728
+        },
+        {
+          "text": "Order Block",
+          "confidence": 0.6993
+        },
+        {
+          "text": "Breaker Block",
+          "confidence": 0.7531
+        },
+        {
+          "text": "Mitigation Block",
+          "confidence": 0.8034
+        },
+        {
+          "text": "High",
+          "confidence": 0.8296
+        },
+        {
+          "text": "\\/",
+          "confidence": 0.9188
+        },
+        {
+          "text": "ver",
+          "confidence": 0.6149
+        }
+      ]
+    },
+    {
+      "seconds": 686.35,
+      "frame": "33-0686.35s.jpg",
+      "lines": [
+        {
+          "text": "4",
+          "confidence": 0.8517
+        },
+        {
+          "text": "|",
+          "confidence": 0.7656
+        },
+        {
+          "text": "Fair Value",
+          "confidence": 0.8775
+        },
+        {
+          "text": "Order Block",
+          "confidence": 0.7604
+        },
+        {
+          "text": "Breaker Block",
+          "confidence": 0.7668
+        },
+        {
+          "text": "Mitigation Block",
+          "confidence": 0.7557
+        },
+        {
+          "text": "or",
+          "confidence": 0.6237
+        }
+      ]
+    },
+    {
+      "seconds": 707.15,
+      "frame": "34-0707.15s.jpg",
+      "lines": [
+        {
+          "text": "Wat",
+          "confidence": 0.9651
+        },
+        {
+          "text": "| Market Structure",
+          "confidence": 0.8127
+        },
+        {
+          "text": "Fair Value",
+          "confidence": 0.8372
+        },
+        {
+          "text": "Order Block",
+          "confidence": 0.665
+        },
+        {
+          "text": "Mitigation Block",
+          "confidence": 0.7864
+        },
+        {
+          "text": "Aa",
+          "confidence": 0.5793
+        },
+        {
+          "text": "——",
+          "confidence": 0.6375
+        }
+      ]
+    },
+    {
+      "seconds": 727.95,
+      "frame": "35-0727.95s.jpg",
+      "lines": [
+        {
+          "text": "Market Structure",
+          "confidence": 0.9168
+        },
+        {
+          "text": "Value Gap",
+          "confidence": 0.7204
+        },
+        {
+          "text": "(TF)",
+          "confidence": 0.7643
+        },
+        {
+          "text": "Order Block",
+          "confidence": 0.866
+        },
+        {
+          "text": "Breaker Block",
+          "confidence": 0.7316
+        },
+        {
+          "text": "Mitigation Block",
+          "confidence": 0.8018
+        },
+        {
+          "text": "High",
+          "confidence": 0.7949
+        },
+        {
+          "text": "\\ Sell Limit",
+          "confidence": 0.8515
+        },
+        {
+          "text": "<",
+          "confidence": 0.6524
+        },
+        {
+          "text": "i",
+          "confidence": 0.8489
+        },
+        {
+          "text": "=?",
+          "confidence": 0.6426
+        }
+      ]
+    }
+  ]
+}

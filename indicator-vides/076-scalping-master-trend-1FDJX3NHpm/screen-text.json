@@ -1,0 +1,1622 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "iil!",
+          "confidence": 0.6108
+        },
+        {
+          "text": "ul!",
+          "confidence": 0.6766
+        },
+        {
+          "text": "|",
+          "confidence": 0.7594
+        }
+      ]
+    },
+    {
+      "seconds": 5.39,
+      "frame": "01-0005.39s.jpg",
+      "lines": [
+        {
+          "text": "lA,",
+          "confidence": 0.8147
+        },
+        {
+          "text": "579,474 49,",
+          "confidence": 0.7074
+        },
+        {
+          "text": "980 (10.09%)",
+          "confidence": 0.9125
+        },
+        {
+          "text": "16:00",
+          "confidence": 0.9668
+        },
+        {
+          "text": "16:30",
+          "confidence": 0.8604
+        },
+        {
+          "text": "17:00",
+          "confidence": 0.9067
+        },
+        {
+          "text": "17:30",
+          "confidence": 0.9204
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.9677
+        },
+        {
+          "text": "18:30",
+          "confidence": 0.9607
+        },
+        {
+          "text": "19:00",
+          "confidence": 0.9628
+        }
+      ]
+    },
+    {
+      "seconds": 10.79,
+      "frame": "02-0010.79s.jpg",
+      "lines": [
+        {
+          "text": "| |",
+          "confidence": 0.791
+        },
+        {
+          "text": "i",
+          "confidence": 0.6992
+        },
+        {
+          "text": "= =",
+          "confidence": 0.8714
+        },
+        {
+          "text": "Mh",
+          "confidence": 0.7325
+        },
+        {
+          "text": "Thu 27 Aug 48",
+          "confidence": 0.8899
+        }
+      ]
+    },
+    {
+      "seconds": 16.18,
+      "frame": "03-0016.18s.jpg",
+      "lines": [
+        {
+          "text": "~",
+          "confidence": 0.9183
+        },
+        {
+          "text": "=",
+          "confidence": 0.635
+        },
+        {
+          "text": "~",
+          "confidence": 0.7879
+        },
+        {
+          "text": "~",
+          "confidence": 0.8897
+        },
+        {
+          "text": "7)",
+          "confidence": 0.589
+        },
+        {
+          "text": "~",
+          "confidence": 0.7559
+        }
+      ]
+    },
+    {
+      "seconds": 21.57,
+      "frame": "04-0021.57s.jpg",
+      "lines": [
+        {
+          "text": ">",
+          "confidence": 0.6174
+        }
+      ]
+    },
+    {
+      "seconds": 26.96,
+      "frame": "05-0026.96s.jpg",
+      "lines": [
+        {
+          "text": ". Dollar - OANDA 04,579.870",
+          "confidence": 0.8275
+        },
+        {
+          "text": "1",
+          "confidence": 0.6656
+        },
+        {
+          "text": "|",
+          "confidence": 0.7851
+        },
+        {
+          "text": "atte!",
+          "confidence": 0.7098
+        },
+        {
+          "text": "0",
+          "confidence": 0.7923
+        },
+        {
+          "text": "All",
+          "confidence": 0.9085
+        },
+        {
+          "text": "3",
+          "confidence": 0.9686
+        },
+        {
+          "text": "00",
+          "confidence": 0.8191
+        }
+      ]
+    },
+    {
+      "seconds": 32.36,
+      "frame": "06-0032.36s.jpg",
+      "lines": [
+        {
+          "text": "spot / U.S. Dollar 3- OANDA 04,579.870",
+          "confidence": 0.8133
+        },
+        {
+          "text": "li bn",
+          "confidence": 0.6457
+        },
+        {
+          "text": "i",
+          "confidence": 0.5804
+        },
+        {
+          "text": "wi!",
+          "confidence": 0.5893
+        },
+        {
+          "text": "ul",
+          "confidence": 0.6676
+        },
+        {
+          "text": "|",
+          "confidence": 0.7913
+        },
+        {
+          "text": "0",
+          "confidence": 0.8018
+        },
+        {
+          "text": "5",
+          "confidence": 0.7843
+        },
+        {
+          "text": "16:00",
+          "confidence": 0.9629
+        },
+        {
+          "text": "1M 6M 1Y 5",
+          "confidence": 0.7848
+        },
+        {
+          "text": "16:30",
+          "confidence": 0.9408
+        }
+      ]
+    },
+    {
+      "seconds": 37.75,
+      "frame": "07-0037.75s.jpg",
+      "lines": [
+        {
+          "text": ".",
+          "confidence": 0.6294
+        },
+        {
+          "text": "i",
+          "confidence": 0.7407
+        },
+        {
+          "text": "|",
+          "confidence": 0.7985
+        },
+        {
+          "text": "yl",
+          "confidence": 0.7699
+        },
+        {
+          "text": "i",
+          "confidence": 0.6374
+        },
+        {
+          "text": "|",
+          "confidence": 0.761
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6763
+        },
+        {
+          "text": "|",
+          "confidence": 0.8804
+        },
+        {
+          "text": "|",
+          "confidence": 0.6916
+        },
+        {
+          "text": "15330",
+          "confidence": 0.5623
+        },
+        {
+          "text": "16:00",
+          "confidence": 0.913
+        },
+        {
+          "text": "6M YTD 4",
+          "confidence": 0.7876
+        },
+        {
+          "text": "SY All",
+          "confidence": 0.8573
+        }
+      ]
+    },
+    {
+      "seconds": 43.14,
+      "frame": "08-0043.14s.jpg",
+      "lines": [
+        {
+          "text": "L4,579.375 C4",
+          "confidence": 0.898
+        },
+        {
+          "text": "+3.980 (+0.",
+          "confidence": 0.8488
+        },
+        {
+          "text": "|",
+          "confidence": 0.82
+        },
+        {
+          "text": "i!",
+          "confidence": 0.6451
+        },
+        {
+          "text": "i!",
+          "confidence": 0.7725
+        },
+        {
+          "text": "|",
+          "confidence": 0.7273
+        },
+        {
+          "text": "i |",
+          "confidence": 0.6331
+        },
+        {
+          "text": "Mt",
+          "confidence": 0.6229
+        },
+        {
+          "text": "|",
+          "confidence": 0.7371
+        },
+        {
+          "text": "|",
+          "confidence": 0.736
+        },
+        {
+          "text": "0",
+          "confidence": 0.8604
+        },
+        {
+          "text": "15:30",
+          "confidence": 0.963
+        },
+        {
+          "text": "16:00",
+          "confidence": 0.9677
+        },
+        {
+          "text": "16:30",
+          "confidence": 0.8895
+        },
+        {
+          "text": "17:00",
+          "confidence": 0.9681
+        },
+        {
+          "text": "17:30",
+          "confidence": 0.9599
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.9654
+        },
+        {
+          "text": "5Y All",
+          "confidence": 0.7412
+        },
+        {
+          "text": "18:30",
+          "confidence": 0.9675
+        }
+      ]
+    },
+    {
+      "seconds": 48.53,
+      "frame": "09-0048.53s.jpg",
+      "lines": [
+        {
+          "text": "tH",
+          "confidence": 0.5536
+        },
+        {
+          "text": "|",
+          "confidence": 0.711
+        },
+        {
+          "text": "ii!",
+          "confidence": 0.6925
+        },
+        {
+          "text": "\\",
+          "confidence": 0.8389
+        },
+        {
+          "text": "|",
+          "confidence": 0.788
+        },
+        {
+          "text": "4",
+          "confidence": 0.6085
+        }
+      ]
+    },
+    {
+      "seconds": 53.93,
+      "frame": "10-0053.93s.jpg",
+      "lines": [
+        {
+          "text": "$12.00",
+          "confidence": 0.5762
+        },
+        {
+          "text": "/",
+          "confidence": 0.6143
+        },
+        {
+          "text": "800.000",
+          "confidence": 0.5512
+        },
+        {
+          "text": "|",
+          "confidence": 0.9483
+        },
+        {
+          "text": "ASSO.",
+          "confidence": 0.5962
+        },
+        {
+          "text": "ASO",
+          "confidence": 0.626
+        }
+      ]
+    },
+    {
+      "seconds": 59.32,
+      "frame": "11-0059.32s.jpg",
+      "lines": [
+        {
+          "text": "| ©",
+          "confidence": 0.9378
+        },
+        {
+          "text": "(3 ©)",
+          "confidence": 0.6434
+        },
+        {
+          "text": "a",
+          "confidence": 0.6462
+        },
+        {
+          "text": "wu",
+          "confidence": 0.6061
+        },
+        {
+          "text": "USD",
+          "confidence": 0.9632
+        },
+        {
+          "text": "| 5)",
+          "confidence": 0.5616
+        },
+        {
+          "text": "4,616.000",
+          "confidence": 0.8837
+        },
+        {
+          "text": "| |",
+          "confidence": 0.7284
+        },
+        {
+          "text": "|",
+          "confidence": 0.6307
+        },
+        {
+          "text": "4,",
+          "confidence": 0.8062
+        },
+        {
+          "text": "TH",
+          "confidence": 0.7393
+        },
+        {
+          "text": "4,600.000",
+          "confidence": 0.9254
+        },
+        {
+          "text": "4,596.000",
+          "confidence": 0.9195
+        },
+        {
+          "text": "i",
+          "confidence": 0.8855
+        },
+        {
+          "text": "\"i",
+          "confidence": 0.5838
+        },
+        {
+          "text": "4,592.000",
+          "confidence": 0.916
+        },
+        {
+          "text": "4,588.000",
+          "confidence": 0.8997
+        },
+        {
+          "text": "4,584.000",
+          "confidence": 0.9074
+        },
+        {
+          "text": "\\",
+          "confidence": 0.8611
+        },
+        {
+          "text": "|",
+          "confidence": 0.5638
+        },
+        {
+          "text": "|",
+          "confidence": 0.696
+        },
+        {
+          "text": "4,580.000",
+          "confidence": 0.913
+        },
+        {
+          "text": "|",
+          "confidence": 0.8916
+        },
+        {
+          "text": "lL",
+          "confidence": 0.7098
+        },
+        {
+          "text": "|",
+          "confidence": 0.6632
+        },
+        {
+          "text": "|",
+          "confidence": 0.8774
+        },
+        {
+          "text": "4,576.000",
+          "confidence": 0.9156
+        },
+        {
+          "text": "1",
+          "confidence": 0.5615
+        },
+        {
+          "text": "i",
+          "confidence": 0.6712
+        },
+        {
+          "text": "i",
+          "confidence": 0.6513
+        },
+        {
+          "text": "4,572.000",
+          "confidence": 0.9207
+        },
+        {
+          "text": "4,568.000",
+          "confidence": 0.9293
+        },
+        {
+          "text": "14",
+          "confidence": 0.7788
+        },
+        {
+          "text": ">)",
+          "confidence": 0.8548
+        },
+        {
+          "text": "4.365",
+          "confidence": 0.7969
+        },
+        {
+          "text": "|",
+          "confidence": 0.8435
+        },
+        {
+          "text": "7.698",
+          "confidence": 0.9661
+        },
+        {
+          "text": "20.000",
+          "confidence": 0.9617
+        },
+        {
+          "text": "20:30",
+          "confidence": 0.9585
+        },
+        {
+          "text": "21:00",
+          "confidence": 0.9679
+        },
+        {
+          "text": "21:30",
+          "confidence": 0.9539
+        },
+        {
+          "text": "UTC+5:30 @",
+          "confidence": 0.9001
+        }
+      ]
+    },
+    {
+      "seconds": 64.71,
+      "frame": "12-0064.71s.jpg",
+      "lines": [
+        {
+          "text": "4,616.00",
+          "confidence": 0.962
+        },
+        {
+          "text": "hh",
+          "confidence": 0.7577
+        },
+        {
+          "text": "I",
+          "confidence": 0.722
+        },
+        {
+          "text": "4,608.000",
+          "confidence": 0.9084
+        },
+        {
+          "text": "4,600.000",
+          "confidence": 0.9263
+        },
+        {
+          "text": "4,596.000",
+          "confidence": 0.914
+        },
+        {
+          "text": "4,592.000",
+          "confidence": 0.8415
+        },
+        {
+          "text": "4,588.000",
+          "confidence": 0.9239
+        },
+        {
+          "text": "22:30",
+          "confidence": 0.9669
+        },
+        {
+          "text": "23:00",
+          "confidence": 0.9669
+        },
+        {
+          "text": "21:00",
+          "confidence": 0.9603
+        },
+        {
+          "text": "21:30",
+          "confidence": 0.9498
+        },
+        {
+          "text": "22:00",
+          "confidence": 0.9602
+        },
+        {
+          "text": "10:01:15 UT",
+          "confidence": 0.953
+        }
+      ]
+    },
+    {
+      "seconds": 70.1,
+      "frame": "13-0070.10s.jpg",
+      "lines": [
+        {
+          "text": "Publish )",
+          "confidence": 0.6925
+        },
+        {
+          "text": "USD",
+          "confidence": 0.9598
+        },
+        {
+          "text": "4,616.000",
+          "confidence": 0.9192
+        },
+        {
+          "text": "at",
+          "confidence": 0.5506
+        },
+        {
+          "text": "4,612.000",
+          "confidence": 0.9202
+        },
+        {
+          "text": "/",
+          "confidence": 0.7939
+        },
+        {
+          "text": "|",
+          "confidence": 0.9034
+        },
+        {
+          "text": "4,608.000",
+          "confidence": 0.8912
+        },
+        {
+          "text": "4,600.000",
+          "confidence": 0.9158
+        },
+        {
+          "text": "4,592,000",
+          "confidence": 0.6971
+        },
+        {
+          "text": "4,588.000",
+          "confidence": 0.9286
+        },
+        {
+          "text": "4,584.000",
+          "confidence": 0.8222
+        },
+        {
+          "text": "4,580.000",
+          "confidence": 0.9291
+        },
+        {
+          "text": "4,576,000",
+          "confidence": 0.5701
+        },
+        {
+          "text": "4,572.000",
+          "confidence": 0.9006
+        },
+        {
+          "text": "4,568.000",
+          "confidence": 0.9163
+        },
+        {
+          "text": "18.799",
+          "confidence": 0.7608
+        },
+        {
+          "text": "23:15",
+          "confidence": 0.966
+        },
+        {
+          "text": "23.",
+          "confidence": 0.8996
+        },
+        {
+          "text": "22:30",
+          "confidence": 0.9501
+        },
+        {
+          "text": "22:45",
+          "confidence": 0.9674
+        },
+        {
+          "text": "12",
+          "confidence": 0.7129
+        },
+        {
+          "text": "10:01:2'",
+          "confidence": 0.7751
+        }
+      ]
+    },
+    {
+      "seconds": 75.5,
+      "frame": "14-0075.50s.jpg",
+      "lines": [
+        {
+          "text": "©",
+          "confidence": 0.9665
+        },
+        {
+          "text": "Todo",
+          "confidence": 0.5772
+        },
+        {
+          "text": "In",
+          "confidence": 0.6968
+        },
+        {
+          "text": "\"",
+          "confidence": 0.5591
+        },
+        {
+          "text": "612.000",
+          "confidence": 0.8973
+        },
+        {
+          "text": "hi",
+          "confidence": 0.5662
+        },
+        {
+          "text": "4,593.5.",
+          "confidence": 0.8821
+        },
+        {
+          "text": "|",
+          "confidence": 0.5848
+        }
+      ]
+    },
+    {
+      "seconds": 80.89,
+      "frame": "15-0080.89s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 86.28,
+      "frame": "16-0086.28s.jpg",
+      "lines": [
+        {
+          "text": "ce XAUUSD",
+          "confidence": 0.7799
+        },
+        {
+          "text": "©) ®",
+          "confidence": 0.7356
+        },
+        {
+          "text": "1m 2m 3m 5m_ 15:",
+          "confidence": 0.788
+        },
+        {
+          "text": "a4",
+          "confidence": 0.5873
+        },
+        {
+          "text": "ot / U.S. Dollar-3-OANDA @ O",
+          "confidence": 0.8384
+        },
+        {
+          "text": "SSL H",
+          "confidence": 0.7228
+        },
+        {
+          "text": "il",
+          "confidence": 0.5511
+        },
+        {
+          "text": "®",
+          "confidence": 0.7464
+        },
+        {
+          "text": "QQE Mop",
+          "confidence": 0.9336
+        }
+      ]
+    },
+    {
+      "seconds": 91.67,
+      "frame": "17-0091.67s.jpg",
+      "lines": [
+        {
+          "text": "th D v",
+          "confidence": 0.7798
+        },
+        {
+          "text": "|",
+          "confidence": 0.827
+        },
+        {
+          "text": "|",
+          "confidence": 0.8354
+        },
+        {
+          "text": "”",
+          "confidence": 0.6406
+        },
+        {
+          "text": "00",
+          "confidence": 0.6128
+        },
+        {
+          "text": "71%",
+          "confidence": 0.7361
+        },
+        {
+          "text": "AA",
+          "confidence": 0.9336
+        },
+        {
+          "text": "4",
+          "confidence": 0.9333
+        },
+        {
+          "text": "SSL Hybrid",
+          "confidence": 0.9581
+        },
+        {
+          "text": "Inputs",
+          "confidence": 0.961
+        },
+        {
+          "text": "Style",
+          "confidence": 0.9385
+        },
+        {
+          "text": "——",
+          "confidence": 0.5735
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9582
+        },
+        {
+          "text": "Candle Size =",
+          "confidence": 0.8429
+        },
+        {
+          "text": "4",
+          "confidence": 0.832
+        },
+        {
+          "text": "lop",
+          "confidence": 0.6133
+        },
+        {
+          "text": "Exit Arrows",
+          "confidence": 0.96
+        },
+        {
+          "text": "Up",
+          "confidence": 0.9699
+        },
+        {
+          "text": "Down",
+          "confidence": 0.9673
+        },
+        {
+          "text": "MA Baseline",
+          "confidence": 0.9615
+        },
+        {
+          "text": "Color 0",
+          "confidence": 0.9499
+        },
+        {
+          "text": "Color 1",
+          "confidence": 0.9516
+        },
+        {
+          "text": "Color 2",
+          "confidence": 0.9668
+        },
+        {
+          "text": "Color 0",
+          "confidence": 0.9494
+        },
+        {
+          "text": "| =",
+          "confidence": 0.6655
+        },
+        {
+          "text": "Color 1",
+          "confidence": 0.9601
+        },
+        {
+          "text": "=",
+          "confidence": 0.7022
+        },
+        {
+          "text": "Bar Color",
+          "confidence": 0.9679
+        },
+        {
+          "text": "Color 0",
+          "confidence": 0.9353
+        },
+        {
+          "text": "Color 1",
+          "confidence": 0.965
+        }
+      ]
+    },
+    {
+      "seconds": 97.07,
+      "frame": "18-0097.07s.jpg",
+      "lines": [
+        {
+          "text": "~",
+          "confidence": 0.582
+        },
+        {
+          "text": "Ne",
+          "confidence": 0.8625
+        },
+        {
+          "text": "AA",
+          "confidence": 0.8469
+        },
+        {
+          "text": "a",
+          "confidence": 0.7091
+        },
+        {
+          "text": "_",
+          "confidence": 0.6093
+        },
+        {
+          "text": "La SSL Hybrid",
+          "confidence": 0.7257
+        },
+        {
+          "text": "Inputs",
+          "confidence": 0.8933
+        },
+        {
+          "text": "Style",
+          "confidence": 0.9617
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9683
+        },
+        {
+          "text": "Color |",
+          "confidence": 0.8179
+        },
+        {
+          "text": "Color 2",
+          "confidence": 0.8747
+        },
+        {
+          "text": "Baseline Upper",
+          "confidence": 0.9366
+        },
+        {
+          "text": "Color 0",
+          "confidence": 0.9344
+        },
+        {
+          "text": "Color 1",
+          "confidence": 0.9159
+        },
+        {
+          "text": "Color 2",
+          "confidence": 0.9534
+        },
+        {
+          "text": "Basiline Lower Channel",
+          "confidence": 0.8605
+        },
+        {
+          "text": "Color 0",
+          "confidence": 0.9548
+        },
+        {
+          "text": "|",
+          "confidence": 0.8405
+        },
+        {
+          "text": "Color 1",
+          "confidence": 0.8878
+        },
+        {
+          "text": "Color 2",
+          "confidence": 0.9153
+        },
+        {
+          "text": "|",
+          "confidence": 0.8436
+        },
+        {
+          "text": "SSL2",
+          "confidence": 0.8299
+        },
+        {
+          "text": "Color 0",
+          "confidence": 0.9332
+        },
+        {
+          "text": "Color |",
+          "confidence": 0.9243
+        },
+        {
+          "text": "Color 2",
+          "confidence": 0.9571
+        },
+        {
+          "text": "ATH",
+          "confidence": 0.6681
+        }
+      ]
+    },
+    {
+      "seconds": 102.46,
+      "frame": "19-0102.46s.jpg",
+      "lines": [
+        {
+          "text": "Dv",
+          "confidence": 0.9534
+        },
+        {
+          "text": "ha",
+          "confidence": 0.7857
+        },
+        {
+          "text": "LZ",
+          "confidence": 0.5627
+        },
+        {
+          "text": "00",
+          "confidence": 0.7519
+        },
+        {
+          "text": "AA",
+          "confidence": 0.7875
+        },
+        {
+          "text": "=>",
+          "confidence": 0.6062
+        },
+        {
+          "text": "45 H4,41",
+          "confidence": 0.8786
+        },
+        {
+          "text": "SSL Hybrid",
+          "confidence": 0.9558
+        },
+        {
+          "text": "Inputs",
+          "confidence": 0.9645
+        },
+        {
+          "text": "Style",
+          "confidence": 0.9672
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9689
+        },
+        {
+          "text": "Show Baseline",
+          "confidence": 0.9686
+        },
+        {
+          "text": "show",
+          "confidence": 0.8512
+        },
+        {
+          "text": "Show ATR bands",
+          "confidence": 0.9659
+        },
+        {
+          "text": "ATR Period",
+          "confidence": 0.9668
+        },
+        {
+          "text": "ATR Multi",
+          "confidence": 0.9649
+        },
+        {
+          "text": "ATR Smoothing",
+          "confidence": 0.969
+        },
+        {
+          "text": "SSL1 / Baseline Type",
+          "confidence": 0.9429
+        },
+        {
+          "text": "SSL1 / Baseline Length",
+          "confidence": 0.9437
+        },
+        {
+          "text": "|",
+          "confidence": 0.6675
+        },
+        {
+          "text": "SSL2 / Continuation Type",
+          "confidence": 0.9396
+        },
+        {
+          "text": "SSL 2 Length",
+          "confidence": 0.9358
+        },
+        {
+          "text": "EXIT Type",
+          "confidence": 0.965
+        },
+        {
+          "text": "EXIT Length",
+          "confidence": 0.9608
+        },
+        {
+          "text": "Source",
+          "confidence": 0.9641
+        }
+      ]
+    },
+    {
+      "seconds": 107.85,
+      "frame": "20-0107.85s.jpg",
+      "lines": [
+        {
+          "text": "( )",
+          "confidence": 0.9153
+        },
+        {
+          "text": "\\ |",
+          "confidence": 0.7537
+        }
+      ]
+    },
+    {
+      "seconds": 113.24,
+      "frame": "21-0113.24s.jpg",
+      "lines": [
+        {
+          "text": "1h D v |",
+          "confidence": 0.7908
+        },
+        {
+          "text": "ha",
+          "confidence": 0.8618
+        },
+        {
+          "text": "|",
+          "confidence": 0.6696
+        },
+        {
+          "text": "v",
+          "confidence": 0.8205
+        },
+        {
+          "text": "|",
+          "confidence": 0.7615
+        },
+        {
+          "text": "TX",
+          "confidence": 0.786
+        },
+        {
+          "text": "AA",
+          "confidence": 0.867
+        },
+        {
+          "text": "|",
+          "confidence": 0.6924
+        },
+        {
+          "text": "a",
+          "confidence": 0.7646
+        },
+        {
+          "text": "15.945 QQE MOD",
+          "confidence": 0.9156
+        },
+        {
+          "text": "Inputs",
+          "confidence": 0.9658
+        },
+        {
+          "text": "Style",
+          "confidence": 0.9682
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9682
+        },
+        {
+          "text": "PRIMARY QQE SETTINGS",
+          "confidence": 0.9349
+        },
+        {
+          "text": "—",
+          "confidence": 0.8294
+        },
+        {
+          "text": "RSI Length",
+          "confidence": 0.902
+        },
+        {
+          "text": "RSI Smoothing",
+          "confidence": 0.9188
+        },
+        {
+          "text": "5",
+          "confidence": 0.9672
+        },
+        {
+          "text": "QQE Factor",
+          "confidence": 0.9009
+        },
+        {
+          "text": "3",
+          "confidence": 0.967
+        },
+        {
+          "text": "Threshold",
+          "confidence": 0.9568
+        },
+        {
+          "text": "3",
+          "confidence": 0.9684
+        },
+        {
+          "text": "RSI Source",
+          "confidence": 0.9653
+        },
+        {
+          "text": "Close",
+          "confidence": 0.9656
+        },
+        {
+          "text": "Vv",
+          "confidence": 0.5653
+        },
+        {
+          "text": "SECONDARY QQE SETTINGS",
+          "confidence": 0.934
+        },
+        {
+          "text": "RSI Length",
+          "confidence": 0.9259
+        },
+        {
+          "text": "6",
+          "confidence": 0.9691
+        },
+        {
+          "text": "RSI Smoothing",
+          "confidence": 0.9539
+        },
+        {
+          "text": "5",
+          "confidence": 0.962
+        },
+        {
+          "text": "QQE Factor",
+          "confidence": 0.9409
+        },
+        {
+          "text": "1.61",
+          "confidence": 0.9639
+        },
+        {
+          "text": "Threshold",
+          "confidence": 0.9603
+        },
+        {
+          "text": "RSI Source",
+          "confidence": 0.9441
+        },
+        {
+          "text": "Close",
+          "confidence": 0.9658
+        },
+        {
+          "text": "a",
+          "confidence": 0.5896
+        }
+      ]
+    },
+    {
+      "seconds": 118.64,
+      "frame": "22-0118.64s.jpg",
+      "lines": [
+        {
+          "text": "fa",
+          "confidence": 0.8348
+        },
+        {
+          "text": "90",
+          "confidence": 0.6764
+        },
+        {
+          "text": "a",
+          "confidence": 0.7428
+        },
+        {
+          "text": "Aa |",
+          "confidence": 0.8005
+        },
+        {
+          "text": "a",
+          "confidence": 0.7269
+        },
+        {
+          "text": "=>",
+          "confidence": 0.5814
+        },
+        {
+          "text": "$45",
+          "confidence": 0.5908
+        },
+        {
+          "text": "QQE MOD",
+          "confidence": 0.9331
+        },
+        {
+          "text": "Inputs",
+          "confidence": 0.967
+        },
+        {
+          "text": "Style",
+          "confidence": 0.967
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9638
+        },
+        {
+          "text": "PRIMARY QQE SETTINGS",
+          "confidence": 0.9196
+        },
+        {
+          "text": "RSI Length",
+          "confidence": 0.9538
+        },
+        {
+          "text": "RSI Smoothing",
+          "confidence": 0.8796
+        },
+        {
+          "text": "QQE Factor",
+          "confidence": 0.9448
+        },
+        {
+          "text": "Threshold",
+          "confidence": 0.9666
+        },
+        {
+          "text": "RSI Source",
+          "confidence": 0.907
+        },
+        {
+          "text": "Close",
+          "confidence": 0.96
+        },
+        {
+          "text": "!",
+          "confidence": 0.7501
+        },
+        {
+          "text": "SECONDARY QQE SETTINGS",
+          "confidence": 0.9181
+        },
+        {
+          "text": "RSI Length",
+          "confidence": 0.7975
+        },
+        {
+          "text": "6",
+          "confidence": 0.969
+        },
+        {
+          "text": "|",
+          "confidence": 0.7978
+        },
+        {
+          "text": "RSI Smoothing",
+          "confidence": 0.9049
+        },
+        {
+          "text": "5",
+          "confidence": 0.9675
+        },
+        {
+          "text": "QQE Factor",
+          "confidence": 0.9431
+        },
+        {
+          "text": "1.61",
+          "confidence": 0.9477
+        },
+        {
+          "text": "RSI",
+          "confidence": 0.589
+        },
+        {
+          "text": "—",
+          "confidence": 0.648
+        },
+        {
+          "text": "Close",
+          "confidence": 0.9514
+        }
+      ]
+    },
+    {
+      "seconds": 124.03,
+      "frame": "23-0124.03s.jpg",
+      "lines": [
+        {
+          "text": "4415",
+          "confidence": 0.6162
+        },
+        {
+          "text": "QQE MOD",
+          "confidence": 0.9487
+        },
+        {
+          "text": "Inputs Visibility",
+          "confidence": 0.9128
+        },
+        {
+          "text": "=)",
+          "confidence": 0.7143
+        },
+        {
+          "text": "Secondary QQE Trend Line",
+          "confidence": 0.9469
+        },
+        {
+          "text": "Secondary RSI Histogram",
+          "confidence": 0.8754
+        },
+        {
+          "text": "Color 0",
+          "confidence": 0.9608
+        },
+        {
+          "text": "=",
+          "confidence": 0.6368
+        },
+        {
+          "text": "QQE Up Signal",
+          "confidence": 0.9488
+        },
+        {
+          "text": "ale",
+          "confidence": 0.8023
+        },
+        {
+          "text": "QQE Down Signal",
+          "confidence": 0.8891
+        },
+        {
+          "text": "all",
+          "confidence": 0.6927
+        },
+        {
+          "text": "Zero Line",
+          "confidence": 0.954
+        },
+        {
+          "text": "o",
+          "confidence": 0.5826
+        },
+        {
+          "text": "VALUES",
+          "confidence": 0.9582
+        },
+        {
+          "text": "Precision",
+          "confidence": 0.9515
+        },
+        {
+          "text": "Default",
+          "confidence": 0.9667
+        },
+        {
+          "text": "Ne",
+          "confidence": 0.8096
+        },
+        {
+          "text": "Labels on price scale",
+          "confidence": 0.963
+        },
+        {
+          "text": "Values in status line",
+          "confidence": 0.9234
+        },
+        {
+          "text": "INPUT VALUES",
+          "confidence": 0.9469
+        },
+        {
+          "text": "@ in",
+          "confidence": 0.8561
+        },
+        {
+          "text": "‘Tn status line",
+          "confidence": 0.7645
+        },
+        {
+          "text": "Defaults",
+          "confidence": 0.9689
+        },
+        {
+          "text": "Cancel",
+          "confidence": 0.9667
+        },
+        {
+          "text": "0:30",
+          "confidence": 0.8377
+        },
+        {
+          "text": "0",
+          "confidence": 0.643
+        },
+        {
+          "text": "2:00",
+          "confidence": 0.7925
+        },
+        {
+          "text": "bas: 0",
+          "confidence": 0.6752
+        }
+      ]
+    },
+    {
+      "seconds": 129.42,
+      "frame": "24-0129.42s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.588
+        },
+        {
+          "text": "2.115 €4,611.765",
+          "confidence": 0.8437
+        },
+        {
+          "text": "|",
+          "confidence": 0.9056
+        },
+        {
+          "text": "|!",
+          "confidence": 0.6413
+        },
+        {
+          "text": "ug 22:54",
+          "confidence": 0.8694
+        }
+      ]
+    }
+  ]
+}

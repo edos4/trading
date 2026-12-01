@@ -1,0 +1,24 @@
+{
+  "index": 39,
+  "creator": "Dumb Hunter",
+  "url": "https://www.facebook.com/share/v/1F8yiSJB7A/",
+  "group": "8:39 AM (8)",
+  "directory": "039-dumb-hunter-1F8yiSJB7A",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T12:56:00.141096+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 24451229,
+    "sha256": "cf53800dbfef2ef757609fd95c74118337c4b44750ec65fe071cacddd02303ca",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T12:56:15.204579+00:00"
+  },
+  "title": "62K views · 2.5K reactions | My full strategy in 2 min | Dumb Hunter",
+  "video_id": "4573928092836435",
+  "duration": 142.566,
+  "resolved_url": "https://m.facebook.com/watch/?v=4573928092836435&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.242563+00:00",
+  "review_method": "manual synthesis of the complete machine transcript and timestamped recognized chart text"
+}

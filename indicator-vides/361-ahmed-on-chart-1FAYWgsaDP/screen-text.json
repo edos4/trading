@@ -1,0 +1,305 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "{",
+          "confidence": 0.876
+        },
+        {
+          "text": "ta",
+          "confidence": 0.5686
+        },
+        {
+          "text": "38",
+          "confidence": 0.6094
+        },
+        {
+          "text": "Ba",
+          "confidence": 0.5992
+        },
+        {
+          "text": "o",
+          "confidence": 0.6839
+        },
+        {
+          "text": "3}",
+          "confidence": 0.7209
+        },
+        {
+          "text": "|",
+          "confidence": 0.6711
+        },
+        {
+          "text": "=",
+          "confidence": 0.664
+        }
+      ]
+    },
+    {
+      "seconds": 2.53,
+      "frame": "01-0002.53s.jpg",
+      "lines": [
+        {
+          "text": "4",
+          "confidence": 0.8413
+        },
+        {
+          "text": "2.0000",
+          "confidence": 0.9664
+        },
+        {
+          "text": "1H",
+          "confidence": 0.7093
+        },
+        {
+          "text": "|",
+          "confidence": 0.8954
+        },
+        {
+          "text": "1.4000",
+          "confidence": 0.9253
+        },
+        {
+          "text": "tet",
+          "confidence": 0.5787
+        },
+        {
+          "text": "|",
+          "confidence": 0.6756
+        },
+        {
+          "text": "hel volume’ pi",
+          "confidence": 0.6177
+        },
+        {
+          "text": "il",
+          "confidence": 0.6843
+        }
+      ]
+    },
+    {
+      "seconds": 5.06,
+      "frame": "02-0005.06s.jpg",
+      "lines": [
+        {
+          "text": "340",
+          "confidence": 0.6726
+        }
+      ]
+    },
+    {
+      "seconds": 7.59,
+      "frame": "03-0007.59s.jpg",
+      "lines": [
+        {
+          "text": "!",
+          "confidence": 0.6803
+        },
+        {
+          "text": "|",
+          "confidence": 0.782
+        },
+        {
+          "text": "tt",
+          "confidence": 0.713
+        },
+        {
+          "text": "|",
+          "confidence": 0.5893
+        },
+        {
+          "text": "~",
+          "confidence": 0.9273
+        },
+        {
+          "text": "40",
+          "confidence": 0.7582
+        }
+      ]
+    },
+    {
+      "seconds": 10.12,
+      "frame": "04-0010.12s.jpg",
+      "lines": [
+        {
+          "text": "i",
+          "confidence": 0.7408
+        },
+        {
+          "text": "|",
+          "confidence": 0.857
+        },
+        {
+          "text": "li",
+          "confidence": 0.6227
+        },
+        {
+          "text": "y",
+          "confidence": 0.7127
+        },
+        {
+          "text": "|",
+          "confidence": 0.755
+        },
+        {
+          "text": "|",
+          "confidence": 0.9269
+        },
+        {
+          "text": "{il",
+          "confidence": 0.6094
+        }
+      ]
+    },
+    {
+      "seconds": 12.65,
+      "frame": "05-0012.65s.jpg",
+      "lines": [
+        {
+          "text": "jl",
+          "confidence": 0.5748
+        },
+        {
+          "text": "|",
+          "confidence": 0.7002
+        },
+        {
+          "text": "— —",
+          "confidence": 0.604
+        },
+        {
+          "text": "|",
+          "confidence": 0.8741
+        },
+        {
+          "text": "learn",
+          "confidence": 0.9453
+        },
+        {
+          "text": "|",
+          "confidence": 0.6809
+        },
+        {
+          "text": "a",
+          "confidence": 0.5682
+        },
+        {
+          "text": "40",
+          "confidence": 0.792
+        }
+      ]
+    },
+    {
+      "seconds": 15.19,
+      "frame": "06-0015.19s.jpg",
+      "lines": [
+        {
+          "text": "| |",
+          "confidence": 0.7993
+        },
+        {
+          "text": "i",
+          "confidence": 0.5613
+        }
+      ]
+    },
+    {
+      "seconds": 17.72,
+      "frame": "07-0017.72s.jpg",
+      "lines": [
+        {
+          "text": "iH",
+          "confidence": 0.6042
+        },
+        {
+          "text": "|",
+          "confidence": 0.8442
+        },
+        {
+          "text": "i",
+          "confidence": 0.9554
+        },
+        {
+          "text": "Free Trading Course",
+          "confidence": 0.9585
+        },
+        {
+          "text": "Why Trading",
+          "confidence": 0.9592
+        },
+        {
+          "text": "Patterns Will Most",
+          "confidence": 0.9662
+        },
+        {
+          "text": "Definitely Lose You..",
+          "confidence": 0.939
+        },
+        {
+          "text": "Champs Crypto",
+          "confidence": 0.9637
+        },
+        {
+          "text": "1.5K - 2w ago",
+          "confidence": 0.9067
+        },
+        {
+          "text": "Real Life Example of",
+          "confidence": 0.9663
+        },
+        {
+          "text": "Using Order Flow to",
+          "confidence": 0.9623
+        },
+        {
+          "text": "a",
+          "confidence": 0.8137
+        },
+        {
+          "text": "Trade",
+          "confidence": 0.9586
+        },
+        {
+          "text": "EST ENTR",
+          "confidence": 0.8096
+        },
+        {
+          "text": "Champs Crypto",
+          "confidence": 0.9661
+        },
+        {
+          "text": "9:57",
+          "confidence": 0.9553
+        },
+        {
+          "text": "808 - 2w ago",
+          "confidence": 0.9285
+        },
+        {
+          "text": "{s",
+          "confidence": 0.5817
+        },
+        {
+          "text": "|",
+          "confidence": 0.7929
+        },
+        {
+          "text": "2]",
+          "confidence": 0.6557
+        },
+        {
+          "text": "|",
+          "confidence": 0.6638
+        },
+        {
+          "text": "=",
+          "confidence": 0.9049
+        }
+      ]
+    }
+  ]
+}

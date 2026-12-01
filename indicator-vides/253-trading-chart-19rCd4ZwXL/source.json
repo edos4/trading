@@ -1,0 +1,24 @@
+{
+  "index": 253,
+  "creator": "TRADING CHART",
+  "url": "https://www.facebook.com/share/r/19rCd4ZwXL/",
+  "group": "9:07 AM (16)",
+  "directory": "253-trading-chart-19rCd4ZwXL",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:13:03.842840+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 8672781,
+    "sha256": "226d0bf9789d490338c0c91125fbe30d149e46308839ed011b5305e3dc43116c",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:13:09.190905+00:00"
+  },
+  "title": "70K views · 438 reactions | Powerful profitable strategy indicator | TRADING CHART",
+  "video_id": "1434901515170264",
+  "duration": 47.067,
+  "resolved_url": "https://m.facebook.com/watch/?v=1434901515170264&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.304003+00:00",
+  "review_method": "manual synthesis of complete machine transcript, caption and original chart evidence"
+}

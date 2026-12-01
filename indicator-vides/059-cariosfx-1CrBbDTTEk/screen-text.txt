@@ -1,0 +1,44 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+Rolllow more sme
+
+[4.15s frame 01-0004.15s.jpg]
+Rolllow more sme
+
+[8.31s frame 02-0008.31s.jpg]
+Sor
+|
+|
+ame
+
+[12.46s frame 03-0012.46s.jpg]
+Rolllow more sme
+u
+ul
+|
+ll
+
+[16.62s frame 04-0016.62s.jpg]
+Rolllow for more sme
+ul ln
+i
+|
+ll
+
+[20.77s frame 05-0020.77s.jpg]
+Rolllow more sme
+u
+|
+ll
+
+[24.93s frame 06-0024.93s.jpg]
+Rolllow more sme
+il
+
+[29.08s frame 07-0029.08s.jpg]
+Rolllow for more sme
+"ln
+"hy
+al
+|

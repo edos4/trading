@@ -1,0 +1,17 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:27:03.432236+00:00",
+  "language": "tr",
+  "language_probability": 0.400325745344162,
+  "duration": 19.6905625,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 9.26,
+      "text": "Herkese���dukçok",
+      "avg_logprob": -3.556,
+      "no_speech_prob": 0.32
+    }
+  ]
+}

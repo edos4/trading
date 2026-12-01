@@ -1,0 +1,134 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+| Hate Indicator.
+Then | Found This One...
+XAUUSD
+©
+5m
+Indi
+Scalper Pro v4.1 [ZynAlgo]
+
+[1.76s frame 01-0001.76s.jpg]
+| Hate Indicator.
+Then | Found This One... @@
+XAUUSD
+©
+5m
+4 Indi
+Scalper Pro v4.1 [ZynAlgo] © ©)
+
+[3.53s frame 02-0003.53s.jpg]
+| Hate Indicator
+Then | Found This One...
+|
+BL
+|i
+
+[5.29s frame 03-0005.29s.jpg]
+arke
+AD
+RSI
+=
+i
+Entry
+| Hate Indicator
+Stop
+Then | Found This One...
+Expe
+
+[7.06s frame 04-0007.06s.jpg]
+Scalper Pro v4
+NAS100 15
+READY
+Market
+BULL UP
+ADX
+46.2
+STRONG
+RSI
+58.5
+BULL
+Volume
+BUY
+OK
+20680.3
+| Hate Indi
+20525.4
+20835.
+Then | Found This One.
+an
+Expectancy
+0.86R per trade
+ll
+
+[8.82s frame 05-0008.82s.jpg]
+Scalper Pro v4
+NAS100 15 SIDEWAY Range+Flat EMA
+Market
+SIDEWAY
+HTF UP
+AD)
+33.8
+STRONG
+56.1
+BULL
+| Hate Indicator.
+Then | Found This
+0.86R
+per trade
+T!
+
+[10.59s frame 06-0010.59s.jpg]
+Scalper Pro v4
+NAS100 15
+READY
+Market
+BULL
+HIF UP
+ADX
+56.8
+STRONG
+RSI
+OB
+Volume
+‘tion
+BUY
+OK
+20680.3
+| Hate Indic
+ator.
+20835.
+Then | Found This One.
+an
+0.87R
+Expectancy
+per trade
+as
+|!
+i
+it
+|
+
+[12.35s frame 07-0012.35s.jpg]
+Scalper Pro v4
+NAS100 15 SIDEWAY Range+Flat EMA
+ha
+et
+SIDEWAY
+HIF UP
+ADX
+19.5
+WEAK
+RSI
+54.7
+BULL
+me
+| Hate:
+=
+Indicator.
+Then | Found This One...
+0.89R
+Exp:
+ectancy
+per trade

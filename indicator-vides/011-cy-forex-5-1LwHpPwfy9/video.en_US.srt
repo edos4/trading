@@ -1,0 +1,904 @@
+1
+00:00:00,000 --> 00:00:03,761
+The Fair Value Gap, one of the
+most powerful concepts in
+
+2
+00:00:03,761 --> 00:00:07,041
+trading. This exact strategy
+has led me to many profitable
+
+3
+00:00:07,041 --> 00:00:10,161
+trades in my career. But the
+problem is, many traders
+
+4
+00:00:10,161 --> 00:00:13,681
+actually use it incorrectly,
+causing them to lose money from
+
+5
+00:00:13,681 --> 00:00:16,881
+it. The most confusing part
+about trading the Fair Value
+
+6
+00:00:16,881 --> 00:00:20,241
+Gap is figuring out which ones
+are most likely to work. But
+
+7
+00:00:20,241 --> 00:00:24,481
+here's the truth, not all fair
+value gaps are equal. Some have
+
+8
+00:00:24,481 --> 00:00:27,921
+a much higher chance of being
+profitable than others. In this
+
+9
+00:00:27,921 --> 00:00:30,961
+video, I'll reveal the secret
+hacks to help you spot which
+
+10
+00:00:30,961 --> 00:00:34,241
+Fair Value Gaps have the
+highest chance of success. And
+
+11
+00:00:34,241 --> 00:00:37,801
+as a bonus I'll also reveal the
+top three trading strategies
+
+12
+00:00:37,801 --> 00:00:40,761
+using the fair value gaps that
+I use to land consistent
+
+13
+00:00:40,761 --> 00:00:45,961
+profits so without further ado
+let's dive in first what is a
+
+14
+00:00:45,961 --> 00:00:49,881
+Fair Value Gap a Fair Value Gap
+is a formation on a chart that
+
+15
+00:00:49,881 --> 00:00:53,241
+involves price moving sharply
+towards one direction forming a
+
+16
+00:00:53,241 --> 00:00:56,841
+gap on the candlestick. Often
+the price is then drawn back to
+
+17
+00:00:56,841 --> 00:01:00,201
+the gap like a magnet as it
+attempts to retest or fill the
+
+18
+00:01:00,201 --> 00:01:03,641
+gap. Traders can then look to
+enter a position at the gap.
+
+19
+00:01:03,641 --> 00:01:06,981
+Aiming to profit as price tends
+to bounce off after retesting
+
+20
+00:01:06,981 --> 00:01:11,141
+it. To plot a fair value gap,
+you first need to identify a
+
+21
+00:01:11,141 --> 00:01:14,741
+three candle sequence. Then
+look for a large candle between
+
+22
+00:01:14,741 --> 00:01:17,941
+two smaller candles where the
+high of the first candle and
+
+23
+00:01:17,941 --> 00:01:20,661
+the low of the third candle do
+not overlap with the middle
+
+24
+00:01:20,661 --> 00:01:24,021
+candle. The gap between the
+high of the first candle and
+
+25
+00:01:24,021 --> 00:01:27,621
+the low of the third candle is
+called the Fair Value Gap. Next
+
+26
+00:01:27,621 --> 00:01:31,941
+you can draw a rectangle on the
+chart to mark the gap. This
+
+27
+00:01:31,941 --> 00:01:36,561
+concept also applies to the
+bearish setups. Remember if
+
+28
+00:01:36,561 --> 00:01:39,121
+there is no gap between the
+high of the first candle and
+
+29
+00:01:39,121 --> 00:01:42,641
+the low of the third candle
+then there is no fair value gap
+
+30
+00:01:42,641 --> 00:01:46,961
+regardless of how large the
+second candle is alright so now
+
+31
+00:01:46,961 --> 00:01:50,561
+you know how to spot and draw a
+fair value gap however as I
+
+32
+00:01:50,561 --> 00:01:53,841
+mentioned earlier not all fair
+value gaps are equal some have
+
+33
+00:01:53,841 --> 00:01:57,121
+a much higher chance of giving
+you a profitable trade so now
+
+34
+00:01:57,121 --> 00:02:00,001
+I'm going to share five hacks
+that I use to help you identify
+
+35
+00:02:00,001 --> 00:02:04,241
+which fair value gaps are the
+most profitable number one to
+
+36
+00:02:04,241 --> 00:02:08,141
+ensure that a fair Value gap
+has a high chance of success it
+
+37
+00:02:08,141 --> 00:02:12,141
+needs to remain what's called
+unmitigated which means not
+
+38
+00:02:12,141 --> 00:02:16,701
+tested and so whenever you see
+a fair value gap on a chart you
+
+39
+00:02:16,701 --> 00:02:19,581
+need to make sure that it
+hasn't been retested by the
+
+40
+00:02:19,581 --> 00:02:22,541
+price yet because the
+effectiveness of a fair value
+
+41
+00:02:22,541 --> 00:02:26,381
+gap decreases once the price
+touches it for the first time.
+
+42
+00:02:26,381 --> 00:02:30,541
+For example if you see a fair
+value gap that forms but you
+
+43
+00:02:30,541 --> 00:02:33,981
+also notice that the price has
+already retested it then it's
+
+44
+00:02:33,981 --> 00:02:37,961
+no longer an effective Value
+Gap. Another important thing to
+
+45
+00:02:37,961 --> 00:02:40,761
+note is that the price
+shouldn't retrace too deeply to
+
+46
+00:02:40,761 --> 00:02:44,921
+the point where it closes below
+the gap. If it does, then the
+
+47
+00:02:44,921 --> 00:02:48,441
+fair value gap is also
+invalidated. So the best Fair
+
+48
+00:02:48,441 --> 00:02:51,161
+Value Gap entry is when the
+price hasn't retested it
+
+49
+00:02:51,161 --> 00:02:54,761
+before. And when it does retest
+for the first time, make sure
+
+50
+00:02:54,761 --> 00:02:59,641
+it doesn't break below the gap.
+Number two, whenever you spot
+
+51
+00:02:59,641 --> 00:03:03,321
+multiple fair value gaps on one
+setup such as this example.
+
+52
+00:03:03,321 --> 00:03:08,041
+Always prefer the ones large
+size. Larger fair value gaps
+
+53
+00:03:08,041 --> 00:03:11,721
+such as this one almost always
+work better compared to smaller
+
+54
+00:03:11,721 --> 00:03:14,681
+ones because they represent a
+stronger imbalance between
+
+55
+00:03:14,681 --> 00:03:18,841
+buyers and sellers. This means
+they are more likely to act as
+
+56
+00:03:18,841 --> 00:03:23,001
+stronger areas of support or
+resistance. Moving on to number
+
+57
+00:03:23,001 --> 00:03:26,681
+three. If you found a setup
+with multiple fair value gaps
+
+58
+00:03:26,681 --> 00:03:29,481
+that are about the same size
+and none stand out as
+
+59
+00:03:29,481 --> 00:03:32,521
+significantly larger. You'll
+need to filter them out based
+
+60
+00:03:32,521 --> 00:03:36,281
+on their position. The ones you
+use are the fair value gaps
+
+61
+00:03:36,281 --> 00:03:39,801
+located in the lower portion of
+the move. Which usually has a
+
+62
+00:03:39,801 --> 00:03:43,161
+higher chance of working. But
+to do this more precisely
+
+63
+00:03:43,161 --> 00:03:47,081
+you'll need a tool. On a
+charting platform like trading
+
+64
+00:03:47,081 --> 00:03:51,481
+view you can use the Gambox
+tool. You then go to settings
+
+65
+00:03:51,481 --> 00:03:57,481
+and set the price levels to
+zero, 0. 5 and one. To use the
+
+66
+00:03:57,481 --> 00:04:00,521
+tool, you drag it from the
+swing low to the swing high of
+
+67
+00:04:00,521 --> 00:04:03,881
+the movement that contains
+multiple fair value gaps. This
+
+68
+00:04:03,881 --> 00:04:07,481
+line in the middle the fair
+value gaps and you should only
+
+69
+00:04:07,481 --> 00:04:10,761
+focus on the gaps located on
+the bottom area and ignore the
+
+70
+00:04:10,761 --> 00:04:14,921
+ones on the upper area. Same
+thing for shorts. Drag the tool
+
+71
+00:04:14,921 --> 00:04:18,361
+from the swing high to the
+swing low and only focus on the
+
+72
+00:04:18,361 --> 00:04:23,321
+gaps located on the top area.
+Number four, a type of setup
+
+73
+00:04:23,321 --> 00:04:27,641
+you should absolutely avoid is
+when a fair value gap forms as
+
+74
+00:04:27,641 --> 00:04:31,881
+the price approaches a major
+key level. For example, let's
+
+75
+00:04:31,881 --> 00:04:35,401
+say you spot a bullish fair
+value gap forming. But when you
+
+76
+00:04:35,401 --> 00:04:37,921
+look back, you notice that
+there is a major resistance
+
+77
+00:04:37,921 --> 00:04:41,921
+level above. So it's best to
+ignore this fair value gap.
+
+78
+00:04:41,921 --> 00:04:44,721
+This is because key levels
+could cause the price to be
+
+79
+00:04:44,721 --> 00:04:47,921
+rejected and reverse from them.
+Which may invalidate our
+
+80
+00:04:47,921 --> 00:04:53,601
+initial fair value gap. Moving
+on to number 5. Fair value gaps
+
+81
+00:04:53,601 --> 00:04:57,041
+that form after a break of
+structure are gold. If you
+
+82
+00:04:57,041 --> 00:05:00,321
+manage to spot these types of
+fair value gap they have one of
+
+83
+00:05:00,321 --> 00:05:04,881
+the highest win rates compared
+to other setups. To recap,
+
+84
+00:05:04,881 --> 00:05:07,841
+here's a quick explanation of
+what a break of structure is.
+
+85
+00:05:07,841 --> 00:05:11,981
+During an uptrend, Whenever the
+price breaks a previous high,
+
+86
+00:05:11,981 --> 00:05:15,101
+that's called a break of
+structure. A previous high
+
+87
+00:05:15,101 --> 00:05:17,741
+refers to the highest price
+point reached before the price
+
+88
+00:05:17,741 --> 00:05:22,221
+pulls back or retraces. Let's
+say price moves up then dip
+
+89
+00:05:22,221 --> 00:05:26,381
+slightly before moving up
+again. This peak before the dip
+
+90
+00:05:26,381 --> 00:05:29,981
+is called the previous high. So
+when the price moves above this
+
+91
+00:05:29,981 --> 00:05:34,981
+high making new highs, it's
+called a break of structure.
+
+92
+00:05:34,981 --> 00:05:39,101
+Similarly, during a downtrend,
+if the price breaks below the
+
+93
+00:05:39,101 --> 00:05:43,101
+previous low, that's also a
+break of structure. And so to
+
+94
+00:05:43,101 --> 00:05:47,181
+circle to our topic when a fair
+value gap forms near and after
+
+95
+00:05:47,181 --> 00:05:51,421
+a break of structure like this
+one it signals a high wind rate
+
+96
+00:05:51,421 --> 00:05:55,741
+setup. In such cases the price
+has a higher likelihood of
+
+97
+00:05:55,741 --> 00:06:00,541
+retracing to this gap and
+bouncing from it. So now that
+
+98
+00:06:00,541 --> 00:06:03,341
+you've learned the five hacks
+to spot high quality fair value
+
+99
+00:06:03,341 --> 00:06:06,541
+gaps, let me share the best
+entry technique for trading
+
+100
+00:06:06,541 --> 00:06:10,861
+them once you've identified
+one. The best entry point when
+
+101
+00:06:10,861 --> 00:06:14,301
+trading a Fair Value Gap is to
+enter a trade right in the
+
+102
+00:06:14,301 --> 00:06:18,781
+middle of the gap. To do that,
+we use the same Gan fan tool
+
+103
+00:06:18,781 --> 00:06:22,301
+from earlier, drag it from the
+low of the Fair Value Gap to
+
+104
+00:06:22,301 --> 00:06:26,061
+the high of the Fair Value Gap.
+And so, this middle point will
+
+105
+00:06:26,061 --> 00:06:29,981
+be our entry. Next, you wait
+for the price to retrace to the
+
+106
+00:06:29,981 --> 00:06:34,001
+midpoint. Once it does, good to
+enter the trade so you open a
+
+107
+00:06:34,001 --> 00:06:37,681
+buy position and as for your
+stop loss set it at the break
+
+108
+00:06:37,681 --> 00:06:42,001
+of the fair value gap or the
+point of invalidation now I
+
+109
+00:06:42,001 --> 00:06:44,881
+want to share the three
+advanced strategies using the
+
+110
+00:06:44,881 --> 00:06:47,921
+Fair Value Gaps that I use to
+get consistent profit move on
+
+111
+00:06:47,921 --> 00:06:51,441
+to advance strategy number one
+the first strategy is called
+
+112
+00:06:51,441 --> 00:06:55,201
+inversion gap which is a type
+of fair value gap that has been
+
+113
+00:06:55,201 --> 00:06:59,041
+previously broken now just
+because a fair value gap has
+
+114
+00:06:59,041 --> 00:07:02,881
+been broken once doesn't mean
+it's no longer useful in fact
+
+115
+00:07:02,881 --> 00:07:06,701
+you can utilize it one more
+time as an inversion gap as
+
+116
+00:07:06,701 --> 00:07:09,341
+there is a possibility that
+price could reject the level
+
+117
+00:07:09,341 --> 00:07:13,981
+once more on its next move
+here's how you can apply this
+
+118
+00:07:13,981 --> 00:07:18,221
+strategy the first step is to
+look for a fair value gap that
+
+119
+00:07:18,221 --> 00:07:21,501
+has been broken this means the
+price has already moved through
+
+120
+00:07:21,501 --> 00:07:25,741
+it once in this case we see
+this bullish fair value gap
+
+121
+00:07:25,741 --> 00:07:29,581
+that's been broken next wait
+for a retracement back towards
+
+122
+00:07:29,581 --> 00:07:33,501
+that gap this broken fair value
+gap now acts as a resistance
+
+123
+00:07:33,501 --> 00:07:37,661
+level once it retrace is, take
+a position opposite to the
+
+124
+00:07:37,661 --> 00:07:41,181
+original direction of the Fair
+Value Gap. If it was a bullish
+
+125
+00:07:41,181 --> 00:07:45,901
+fair value gap, open a short
+position. Now, manage your risk
+
+126
+00:07:45,901 --> 00:07:49,501
+by placing your stop loss just
+above the fair value gap and
+
+127
+00:07:49,501 --> 00:07:53,021
+aim for a take profit level at
+twice the distance of your stop
+
+128
+00:07:53,021 --> 00:07:56,941
+loss. As the price reverses and
+hits your profit target, you
+
+129
+00:07:56,941 --> 00:08:00,621
+secured a nice profit.
+Important note to remember,
+
+130
+00:08:00,621 --> 00:08:04,301
+inversion gaps typically only
+work once. So, if the price
+
+131
+00:08:04,301 --> 00:08:08,061
+crosses the fair value gap
+multiple times, the setup loses
+
+132
+00:08:08,061 --> 00:08:13,221
+its validity. Advance number
+two. In this strategy, we are
+
+133
+00:08:13,221 --> 00:08:16,181
+using fair value gaps in
+combination with the Fibonacci
+
+134
+00:08:16,181 --> 00:08:20,421
+retracement tool. If you don't
+already know Fibonacci
+
+135
+00:08:20,421 --> 00:08:24,021
+retracement is a popular tool
+that uses horizontal lines to
+
+136
+00:08:24,021 --> 00:08:27,941
+show areas of potential support
+or resistance. In this
+
+137
+00:08:27,941 --> 00:08:32,901
+strategy, the 61. 8% level on
+the Fibonacci tool also known
+
+138
+00:08:32,901 --> 00:08:37,061
+as the golden zone is
+particularly important. So, to
+
+139
+00:08:37,061 --> 00:08:40,581
+combine fair value gaps with
+the Fibonacci retracement, we
+
+140
+00:08:40,581 --> 00:08:44,381
+are using conflu between them.
+First, you'll want to identify
+
+141
+00:08:44,381 --> 00:08:48,541
+all the fair value gaps that
+exist on a setup. Once you've
+
+142
+00:08:48,541 --> 00:08:51,741
+marked these gaps, use the
+Fibonacci retracement tool.
+
+143
+00:08:51,741 --> 00:08:54,941
+Apply it from the low to the
+high of the movement that has
+
+144
+00:08:54,941 --> 00:08:59,901
+multiple fair value gaps. Next,
+focus on the fair value gap
+
+145
+00:08:59,901 --> 00:09:04,221
+that's closest to the 61. 8%
+Fibonacci level. So this is the
+
+146
+00:09:04,221 --> 00:09:07,741
+gap that we're interested in.
+Next, just wait for the price
+
+147
+00:09:07,741 --> 00:09:11,341
+to retrace that gap. Once it
+does, make sure the candle
+
+148
+00:09:11,341 --> 00:09:15,581
+still closes within or above it
+such as a miss example. Once
+
+149
+00:09:15,581 --> 00:09:19,681
+our criteria are met, you can
+enter a buy position. Then
+
+150
+00:09:19,681 --> 00:09:23,281
+place a stop loss below the
+fair value gap and set your
+
+151
+00:09:23,281 --> 00:09:27,281
+take profit target at two times
+stop loss. As you can see,
+
+152
+00:09:27,281 --> 00:09:30,321
+price bounced off the fair
+value gap giving us a good
+
+153
+00:09:30,321 --> 00:09:34,881
+profit. Advanced strategy
+number three. In this strategy,
+
+154
+00:09:34,881 --> 00:09:38,481
+we are combining fair value gap
+trading with multi time frame
+
+155
+00:09:38,481 --> 00:09:42,401
+confirmation. First, start by
+choosing a time frame.
+
+156
+00:09:42,401 --> 00:09:46,641
+Preferably higher time frames
+like the four hour chart. Next,
+
+157
+00:09:46,641 --> 00:09:49,641
+I identify the long term trend
+using the two hundred period
+
+158
+00:09:49,641 --> 00:09:53,801
+EMA indicator. The EMA helps to
+ensure that we are trading in
+
+159
+00:09:53,801 --> 00:09:57,241
+the same direction of the long
+term trend. If the price is
+
+160
+00:09:57,241 --> 00:10:01,321
+above the EMA, you only look
+for bullish fair value gaps. If
+
+161
+00:10:01,321 --> 00:10:04,441
+the price is below, you only
+look for bearish fair value
+
+162
+00:10:04,441 --> 00:10:09,401
+gaps. In this example, the
+trend is bearish. So, we'll
+
+163
+00:10:09,401 --> 00:10:13,401
+look for bearish fair value
+gaps. We find one right here. A
+
+164
+00:10:13,401 --> 00:10:16,521
+large red candle with a gap
+between two smaller candles.
+
+165
+00:10:16,521 --> 00:10:20,241
+Since the price has retested it
+yet, it's still unmitigated
+
+166
+00:10:20,241 --> 00:10:24,721
+making it a potential setup.
+Next, we wait for the price to
+
+167
+00:10:24,721 --> 00:10:28,641
+retrace to the fair value gap.
+Once it does, we prepare for
+
+168
+00:10:28,641 --> 00:10:33,201
+entry. Now, relying solely on
+the midline of the fair value
+
+169
+00:10:33,201 --> 00:10:37,201
+gap for entry can sometimes be
+insufficient. As price may
+
+170
+00:10:37,201 --> 00:10:40,881
+reverse from the gap before
+reaching it. So, we use another
+
+171
+00:10:40,881 --> 00:10:46,001
+confirmation method. Multi-time
+frame analysis. We zoom into a
+
+172
+00:10:46,001 --> 00:10:50,161
+smaller time frame like the one
+hour chart. Here we use a
+
+173
+00:10:50,161 --> 00:10:53,921
+indicator like the MACD to help
+for confirmation. So we wait
+
+174
+00:10:53,921 --> 00:10:57,441
+for it to cross downwards. Once
+it does, we can take a short
+
+175
+00:10:57,441 --> 00:11:02,321
+position. Next, place your stop
+loss at the invalidation point
+
+176
+00:11:02,321 --> 00:11:05,681
+of the fair value gap and set
+your take profit at twice the
+
+177
+00:11:05,681 --> 00:11:09,921
+size of your stop loss. As you
+can see, this trade ends up
+
+178
+00:11:09,921 --> 00:11:13,441
+being profitable. Now, here's a
+quick guide on which time
+
+179
+00:11:13,441 --> 00:11:17,521
+frames to choose for multi-time
+frame confirmation. So, as you
+
+180
+00:11:17,521 --> 00:11:21,121
+can see, trading the fair value
+gaps can be very profitable.
+
+181
+00:11:21,121 --> 00:11:25,841
+But for profitable strategies
+like this, you would also

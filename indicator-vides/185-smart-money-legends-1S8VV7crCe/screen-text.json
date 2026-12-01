@@ -1,0 +1,161 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "i",
+          "confidence": 0.7357
+        },
+        {
+          "text": "‘|",
+          "confidence": 0.7988
+        },
+        {
+          "text": "| |",
+          "confidence": 0.8154
+        },
+        {
+          "text": "|",
+          "confidence": 0.7412
+        },
+        {
+          "text": "FILL ORDER",
+          "confidence": 0.9507
+        }
+      ]
+    },
+    {
+      "seconds": 3.37,
+      "frame": "01-0003.37s.jpg",
+      "lines": [
+        {
+          "text": "SIDE LIQUIDITY",
+          "confidence": 0.9332
+        },
+        {
+          "text": "AN",
+          "confidence": 0.8247
+        },
+        {
+          "text": "A |",
+          "confidence": 0.7098
+        }
+      ]
+    },
+    {
+      "seconds": 6.74,
+      "frame": "02-0006.74s.jpg",
+      "lines": [
+        {
+          "text": "SIDE LIQUIDITY",
+          "confidence": 0.8837
+        }
+      ]
+    },
+    {
+      "seconds": 10.11,
+      "frame": "03-0010.11s.jpg",
+      "lines": [
+        {
+          "text": "SIDE LIQUIDITY",
+          "confidence": 0.9672
+        },
+        {
+          "text": "i",
+          "confidence": 0.7422
+        },
+        {
+          "text": "|",
+          "confidence": 0.688
+        },
+        {
+          "text": "|",
+          "confidence": 0.8775
+        }
+      ]
+    },
+    {
+      "seconds": 13.48,
+      "frame": "04-0013.48s.jpg",
+      "lines": [
+        {
+          "text": "SIDE LIQUIDITY",
+          "confidence": 0.9672
+        },
+        {
+          "text": "|",
+          "confidence": 0.7031
+        },
+        {
+          "text": "|",
+          "confidence": 0.8598
+        }
+      ]
+    },
+    {
+      "seconds": 16.85,
+      "frame": "05-0016.85s.jpg",
+      "lines": [
+        {
+          "text": "SIDE LIQUIDITY",
+          "confidence": 0.9621
+        },
+        {
+          "text": "|",
+          "confidence": 0.6255
+        },
+        {
+          "text": "|",
+          "confidence": 0.878
+        }
+      ]
+    },
+    {
+      "seconds": 20.21,
+      "frame": "06-0020.21s.jpg",
+      "lines": [
+        {
+          "text": "SIDE LIQUIDITY",
+          "confidence": 0.9658
+        },
+        {
+          "text": "|",
+          "confidence": 0.6545
+        },
+        {
+          "text": "|",
+          "confidence": 0.7352
+        },
+        {
+          "text": "|",
+          "confidence": 0.8672
+        }
+      ]
+    },
+    {
+      "seconds": 23.58,
+      "frame": "07-0023.58s.jpg",
+      "lines": [
+        {
+          "text": "SIDE LIQUI",
+          "confidence": 0.8578
+        },
+        {
+          "text": "|",
+          "confidence": 0.6545
+        },
+        {
+          "text": "|",
+          "confidence": 0.7352
+        },
+        {
+          "text": "|",
+          "confidence": 0.8672
+        }
+      ]
+    }
+  ]
+}

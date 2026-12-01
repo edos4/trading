@@ -1,0 +1,24 @@
+{
+  "index": 45,
+  "creator": "Cloud Cabin Quantum AI",
+  "url": "https://www.facebook.com/share/v/1HpmPA7JbF/",
+  "group": "8:40 AM (4)",
+  "directory": "045-cloud-cabin-quantum-ai-1HpmPA7JbF",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T12:56:41.738493+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 2566655,
+    "sha256": "080f34a1e0d3c1a66f3eff93f294ff06526b77b16bd0c611a431974353756175",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T12:56:46.349830+00:00"
+  },
+  "title": "85K views · 2.4K reactions | MASTER THESE 5 SMART MONEY CONCEPTS (SMC) #tradingviewindicators #customindicator #tradingsystem #technicalanalysis #tradingtools | Cloud Cabin Quantum AI",
+  "video_id": "2040362973306924",
+  "duration": 49.922,
+  "resolved_url": "https://m.facebook.com/watch/?v=2040362973306924&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.243847+00:00",
+  "review_method": "manual inspection of all sampled slides and saved description; no useful speech was detected"
+}

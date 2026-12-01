@@ -1,0 +1,213 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:05:26.479959+00:00",
+  "language": "en",
+  "language_probability": 0.9998862743377686,
+  "duration": 72.748125,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "Would you buy or sell? You have five seconds to decide.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 8.1,
+      "end": 11.1,
+      "text": "Look at these three candles. The middle one moves hard.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 11.1,
+      "end": 13.1,
+      "text": "One push with almost no wick.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 13.1,
+      "end": 16.1,
+      "text": "Now look at the candle before it and the one after.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 16.1,
+      "end": 19.1,
+      "text": "Their wicks never touch. That leaves an empty space between them.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 19.1,
+      "end": 21.1,
+      "text": "That space is a fair value gap.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 21.1,
+      "end": 24.1,
+      "text": "Price moved through there too fast to trade.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 24.1,
+      "end": 27.1,
+      "text": "Buyers and sellers never met inside that range.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 27.1,
+      "end": 29.1,
+      "text": "And the market does not leave that alone.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 29.1,
+      "end": 30.1,
+      "text": "So watch what happens next.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 30.1,
+      "end": 33.1,
+      "text": "Price rolls over and drops back toward the gap.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 33.1,
+      "end": 36.86,
+      "text": "It touches the top edge and keeps going, deeper and deeper.",
+      "avg_logprob": -0.086,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 36.86,
+      "end": 38.86,
+      "text": "Almost the entire move is gone.",
+      "avg_logprob": -0.086,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 38.86,
+      "end": 40.54,
+      "text": "This looks like a full reversal.",
+      "avg_logprob": -0.086,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 40.54,
+      "end": 42.54,
+      "text": "But watch the bottom edge of the gap.",
+      "avg_logprob": -0.086,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 42.54,
+      "end": 45.9,
+      "text": "One candle taps into it, a wick, and nothing more.",
+      "avg_logprob": -0.086,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 45.9,
+      "end": 47.66,
+      "text": "Then it closes straight back up.",
+      "avg_logprob": -0.086,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 47.66,
+      "end": 49.74,
+      "text": "The gap is filled, the job is done.",
+      "avg_logprob": -0.086,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 49.74,
+      "end": 51.5,
+      "text": "Price was never reversing here.",
+      "avg_logprob": -0.086,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 51.5,
+      "end": 53.34,
+      "text": "It came back to collect what it skipped.",
+      "avg_logprob": -0.086,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 53.34,
+      "end": 55.18,
+      "text": "Entry sits right at that edge.",
+      "avg_logprob": -0.086,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 55.18,
+      "end": 57.5,
+      "text": "Stop loss goes under the candle that created it.",
+      "avg_logprob": -0.086,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 57.5,
+      "end": 59.5,
+      "text": "Take profit at the high of the impulse.",
+      "avg_logprob": -0.086,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 59.5,
+      "end": 60.38,
+      "text": "Now watch.",
+      "avg_logprob": -0.086,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 60.38,
+      "end": 62.7,
+      "text": "Price leaves the gap and never looks back.",
+      "avg_logprob": -0.086,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 62.7,
+      "end": 66.06,
+      "text": "Target hit. Once you know this, you stop chasing the move.",
+      "avg_logprob": -0.217,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 66.06,
+      "end": 68.38,
+      "text": "You wait for price to come back and pay you.",
+      "avg_logprob": -0.217,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 68.38,
+      "end": 69.58,
+      "text": "Comment guide.",
+      "avg_logprob": -0.217,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 69.58,
+      "end": 72.62,
+      "text": "And we will send the next setup 100% free.",
+      "avg_logprob": -0.217,
+      "no_speech_prob": 0.013
+    }
+  ]
+}

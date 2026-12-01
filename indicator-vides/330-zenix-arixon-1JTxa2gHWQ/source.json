@@ -1,0 +1,24 @@
+{
+  "index": 330,
+  "creator": "Zenix Arixon",
+  "url": "https://www.facebook.com/share/r/1JTxa2gHWQ/",
+  "group": "9:11 AM (15)",
+  "directory": "330-zenix-arixon-1JTxa2gHWQ",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:16:27.095641+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 1371527,
+    "sha256": "303094fdd89b519c1931e077f6b9e0be3462bccd08336fde388b191099bfd92f",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:16:32.123995+00:00"
+  },
+  "title": "185 shares · 36 comments | 🐺 Bullish Wolf Wave Pattern Mila! 📈 Kya Market Ab Powerful Breakout Ke Liye Ready Hai? 💰 #BullishWolfWave #TechnicalAnalysis #trading #PriceAction #tradingstrategy | Zenix Arixon",
+  "video_id": "1363296065794611",
+  "duration": 16.685,
+  "resolved_url": "https://m.facebook.com/watch/?v=1363296065794611&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.324490+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

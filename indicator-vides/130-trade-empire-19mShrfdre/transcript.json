@@ -1,0 +1,780 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:17:26.061305+00:00",
+  "language": "en",
+  "language_probability": 0.9991050362586975,
+  "duration": 353.803875,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.08,
+      "text": "What if I told you that you could throw away every indicator on your chart except one?",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.047
+    },
+    {
+      "start": 4.08,
+      "end": 6.56,
+      "text": "That instead of juggling five to ten different tools,",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.047
+    },
+    {
+      "start": 6.56,
+      "end": 10.72,
+      "text": "you could have everything you need for day trading built into a single, complete system.",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.047
+    },
+    {
+      "start": 10.72,
+      "end": 14.4,
+      "text": "And what if this one indicator gave you trend direction, volume confirmation,",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.047
+    },
+    {
+      "start": 14.4,
+      "end": 16.8,
+      "text": "and multi-market analysis all in one place?",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.047
+    },
+    {
+      "start": 16.8,
+      "end": 18.16,
+      "text": "Sounds too good to be true, right?",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.047
+    },
+    {
+      "start": 18.16,
+      "end": 22.0,
+      "text": "In this video, I'm going to show you the only indicator you'll ever need for day trading,",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.047
+    },
+    {
+      "start": 22.0,
+      "end": 23.92,
+      "text": "the best settings for insane accuracy,",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.047
+    },
+    {
+      "start": 23.92,
+      "end": 27.52,
+      "text": "and exactly how to use its three powerful components for consistent profits.",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.047
+    },
+    {
+      "start": 27.52,
+      "end": 28.32,
+      "text": "Let's get into it.",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.047
+    },
+    {
+      "start": 28.32,
+      "end": 31.16,
+      "text": "First, head over to Trading View and pull up any market you want.",
+      "avg_logprob": -0.17,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 31.16,
+      "end": 36.08,
+      "text": "I'm using the 15 minute time frame on Eurodollar, but this works on any time frame for day trading.",
+      "avg_logprob": -0.17,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 36.08,
+      "end": 39.16,
+      "text": "Click on Indicators and type in Supertrend Confluence Signals.",
+      "avg_logprob": -0.17,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 39.16,
+      "end": 40.96,
+      "text": "Make sure you select the one by Algo Alpha.",
+      "avg_logprob": -0.17,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 40.96,
+      "end": 43.96,
+      "text": "Now unlike traditional Supertrend, that only shows you trend direction.",
+      "avg_logprob": -0.17,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 43.96,
+      "end": 48.32,
+      "text": "The Supertrend Confluence Signals integrates volume dynamics, retracement detection, and",
+      "avg_logprob": -0.17,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 48.32,
+      "end": 51.68,
+      "text": "multi-asset analysis into one powerful tool.",
+      "avg_logprob": -0.17,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 51.68,
+      "end": 54.84,
+      "text": "After adding it to your chart, you'll notice three core components working together.",
+      "avg_logprob": -0.17,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 54.84,
+      "end": 59.12,
+      "text": "First, you have the enhanced supertrend line that changes color based on ATR volatility.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.061
+    },
+    {
+      "start": 59.12,
+      "end": 63.04,
+      "text": "But unlike basic supertrend, this one adapts to market conditions dynamically.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.061
+    },
+    {
+      "start": 63.04,
+      "end": 66.92,
+      "text": "Second, you get the volumetric histogram, those colored bars above and below the supertrend",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.061
+    },
+    {
+      "start": 66.92,
+      "end": 69.52,
+      "text": "line that show you volume intensity during trends.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.061
+    },
+    {
+      "start": 69.52,
+      "end": 73.16,
+      "text": "So when volume bars are tall and bright, you know institutional money is behind the",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.061
+    },
+    {
+      "start": 73.16,
+      "end": 74.16,
+      "text": "move.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.061
+    },
+    {
+      "start": 74.16,
+      "end": 76.4,
+      "text": "Third, you see the retracement arrows that appear when price pulls back to the",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.061
+    },
+    {
+      "start": 76.4,
+      "end": 78.16,
+      "text": "supertrend level without breaking it.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.061
+    },
+    {
+      "start": 78.16,
+      "end": 81.2,
+      "text": "These mark perfect continuation entries where risk reward is optimal.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.061
+    },
+    {
+      "start": 81.2,
+      "end": 84.64,
+      "text": "But the most powerful feature is the multi-asset trend table on the right that shows",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.061
+    },
+    {
+      "start": 84.64,
+      "end": 88.38,
+      "text": "you trend direction across five different markets and five different timeframes.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 88.38,
+      "end": 91.84,
+      "text": "This gives you instant confluence confirmation without cluttering your chart with multiple",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 91.84,
+      "end": 92.84,
+      "text": "indicators.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 92.84,
+      "end": 96.18,
+      "text": "It's like having a complete trading room condensed into one clean powerful tool.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 96.18,
+      "end": 100.24,
+      "text": "Most traders struggle because they rely on random signals without a clear system.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 100.24,
+      "end": 103.92,
+      "text": "That's why we focus on structured strategies and automation so you can study how these",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 103.92,
+      "end": 107.6,
+      "text": "tools work step by step without guesswork or emotions.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 107.6,
+      "end": 111.16,
+      "text": "If you want to learn more and see exactly how these strategies are applied in real",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 111.16,
+      "end": 113.68,
+      "text": "market conditions, click the first link in the description.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 113.68,
+      "end": 116.72,
+      "text": "Now to get the best day trading signal from it, let's get your settings right.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.123
+    },
+    {
+      "start": 116.72,
+      "end": 119.16,
+      "text": "Double click on the indicator to access the settings panel.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.123
+    },
+    {
+      "start": 119.16,
+      "end": 123.76,
+      "text": "Set your ATR length to 10 for day trading as it makes the super trend more responsive",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.123
+    },
+    {
+      "start": 123.76,
+      "end": 126.62,
+      "text": "to intraday volatility changes without being too noisy.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.123
+    },
+    {
+      "start": 126.62,
+      "end": 130.5,
+      "text": "For the multiplier, use 2.0 because this creates the perfect balance between catching",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.123
+    },
+    {
+      "start": 130.5,
+      "end": 133.64,
+      "text": "trends early and avoiding false signals during choppy sessions.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.123
+    },
+    {
+      "start": 133.64,
+      "end": 138.72,
+      "text": "Under volume settings, set the volume scale to 4 and volume TP threshold to 2.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.123
+    },
+    {
+      "start": 138.72,
+      "end": 142.16,
+      "text": "This highlights significant volume events that matter for day trading while filtering",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.123
+    },
+    {
+      "start": 142.16,
+      "end": 143.66,
+      "text": "out normal fluctuations.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.123
+    },
+    {
+      "start": 143.66,
+      "end": 148.3,
+      "text": "Next, you want to enable the retracement sensitivity at 0.5, which catches pullbacks",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.092
+    },
+    {
+      "start": 148.3,
+      "end": 151.66,
+      "text": "to the supertrend line that often provide the best risk-reward entries.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.092
+    },
+    {
+      "start": 151.66,
+      "end": 155.02,
+      "text": "In the multi-asset table, configure five markets you actively day trade.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.092
+    },
+    {
+      "start": 155.02,
+      "end": 159.58,
+      "text": "I recommend major forex pairs, indices, and any specific assets you focus on.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.092
+    },
+    {
+      "start": 159.58,
+      "end": 162.82,
+      "text": "Now, there are three ways to trade this indicator, each one more powerful than the",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.092
+    },
+    {
+      "start": 162.82,
+      "end": 163.82,
+      "text": "last.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.092
+    },
+    {
+      "start": 163.82,
+      "end": 165.26,
+      "text": "First is the supertrend direction.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.092
+    },
+    {
+      "start": 165.26,
+      "end": 169.02,
+      "text": "The foundation of successful day trading is knowing the underlying trend direction,",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.092
+    },
+    {
+      "start": 169.02,
+      "end": 172.34,
+      "text": "and the enhanced supertrend provides this with institutional grade precision.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.092
+    },
+    {
+      "start": 172.34,
+      "end": 176.5,
+      "text": "And unlike basic supertrend that uses static calculations, this version adapts to intraday",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 176.5,
+      "end": 179.74,
+      "text": "volatility using optimized ATR calculations.",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 179.74,
+      "end": 182.98,
+      "text": "For perfect day trading entries, wait for clear supertrend direction changes.",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 182.98,
+      "end": 186.38,
+      "text": "When the line turns green with price above it, you have confirmed bullish bias for",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 186.38,
+      "end": 187.38,
+      "text": "the session.",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 187.38,
+      "end": 190.3,
+      "text": "And when it turns red with price below it, you have bearish bias.",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 190.3,
+      "end": 193.9,
+      "text": "Only take long setups when the supertrend is green, and only take short setups when",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 193.9,
+      "end": 194.9,
+      "text": "it's red.",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 194.9,
+      "end": 198.22,
+      "text": "The adaptive nature also means it responds quickly to intraday shifts, while filtering",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 198.22,
+      "end": 200.14,
+      "text": "out the noise that kills day traders.",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 200.14,
+      "end": 203.74,
+      "text": "Place your stop loss at the super trend line and let it trail your position as the trend",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 203.74,
+      "end": 208.84,
+      "text": "continues.",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 208.84,
+      "end": 212.68,
+      "text": "The second pillar of this system is volume confirmation through the volumetric histogram.",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 212.68,
+      "end": 216.92,
+      "text": "Now you already know that volume is the fuel that drives price movements and this indicator",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 216.92,
+      "end": 220.88,
+      "text": "shows you exactly when institutional money is flowing into your trades.",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 220.88,
+      "end": 225.12,
+      "text": "Look for volume bars that extend significantly above or below the super trend line.",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 225.12,
+      "end": 229.16,
+      "text": "Tall bright volume bars indicate heavy institutional participation in the current trend.",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 229.16,
+      "end": 232.8,
+      "text": "For long entries you want to see strong green volume bars above the super trend",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 232.8,
+      "end": 235.4,
+      "text": "line, confirming that buying pressure is driving the move.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.123
+    },
+    {
+      "start": 235.4,
+      "end": 239.64,
+      "text": "For short entries, look for strong red volume bars below the super trend line, showing institutional",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.123
+    },
+    {
+      "start": 239.64,
+      "end": 240.64,
+      "text": "selling pressure.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.123
+    },
+    {
+      "start": 240.64,
+      "end": 244.22,
+      "text": "The diamond markers highlight extreme volume events, which often mark the beginning of",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.123
+    },
+    {
+      "start": 244.22,
+      "end": 247.72,
+      "text": "strong directional moves that day traders can ride for big profits.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.123
+    },
+    {
+      "start": 247.72,
+      "end": 251.96,
+      "text": "But here's a pro tip, never enter trades during periods of weak volume, small dim bars,",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.123
+    },
+    {
+      "start": 251.96,
+      "end": 255.68,
+      "text": "because these moves lack the institutional backing needed for sustained momentum.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.123
+    },
+    {
+      "start": 255.68,
+      "end": 259.6,
+      "text": "But the final piece that makes this system complete is multi-asset confluence through",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.123
+    },
+    {
+      "start": 259.6,
+      "end": 260.6,
+      "text": "the trend table.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.123
+    },
+    {
+      "start": 260.6,
+      "end": 264.6,
+      "text": "This is when day trading becomes exponentially more profitable when you have multiple markets",
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 264.6,
+      "end": 266.68,
+      "text": "confirming the same directional bias.",
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 266.68,
+      "end": 270.0,
+      "text": "Now before entering any trade, check the multi-asset table for confluence.",
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 270.0,
+      "end": 273.72,
+      "text": "You want to see at least three out of five markets showing the same trend direction across",
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 273.72,
+      "end": 274.88,
+      "text": "multiple timeframes.",
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 274.88,
+      "end": 282.44,
+      "text": "For instance, when EURUSD, GBPUSD, and DXY all show bullish trends on the 15 minute,",
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 282.44,
+      "end": 284.56,
+      "text": "30 minute, and one hour timeframes.",
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 284.56,
+      "end": 287.44,
+      "text": "That's powerful confluence for USD strength trades.",
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 287.44,
+      "end": 291.4,
+      "text": "This confluence filters out isolated moves and keeps you focused on trends with broader",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 291.4,
+      "end": 292.4,
+      "text": "market support.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 292.4,
+      "end": 296.8,
+      "text": "And when all three pillars super trend direction, volume confirmation and multi asset confluence",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 296.8,
+      "end": 300.4,
+      "text": "align, you have the highest probability day trading setups available.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 300.4,
+      "end": 304.02,
+      "text": "Before I show you the next strategy, remember this, learning indicators is one thing, but",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 304.02,
+      "end": 307.52,
+      "text": "applying them within a structured process is what really matters.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 307.52,
+      "end": 311.32,
+      "text": "That's exactly why we've created a place where you can review these strategies,",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 311.32,
+      "end": 314.72,
+      "text": "see live examples and study them in real market conditions.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 314.72,
+      "end": 318.24,
+      "text": "Just click the first link in the description whenever you're ready to explore further.",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.1
+    },
+    {
+      "start": 318.24,
+      "end": 321.8,
+      "text": "Now different markets require different optimizations for day trading success.",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.1
+    },
+    {
+      "start": 321.8,
+      "end": 326.24,
+      "text": "For forex day trading, set ATR length to 8 and multiplier to 1.8.",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.1
+    },
+    {
+      "start": 326.24,
+      "end": 329.92,
+      "text": "Forex sessions have distinct volatility patterns that require faster adaptation.",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.1
+    },
+    {
+      "start": 329.92,
+      "end": 333.76,
+      "text": "Focus on major pairs during London and New York overlaps when volume confirmation is",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.1
+    },
+    {
+      "start": 333.76,
+      "end": 334.76,
+      "text": "most reliable.",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.1
+    },
+    {
+      "start": 334.76,
+      "end": 338.6,
+      "text": "For index day trading, use ATR length 12 and multiplier 2.2.",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.1
+    },
+    {
+      "start": 338.6,
+      "end": 342.16,
+      "text": "Indices trend more smoothly intraday, so slightly longer periods prevent whipsaws",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.1
+    },
+    {
+      "start": 342.16,
+      "end": 343.44,
+      "text": "during opening volatility.",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.1
+    },
+    {
+      "start": 343.44,
+      "end": 348.0,
+      "text": "For crypto day trading, reduce ATR length to 6 and multiplier to 1.5.",
+      "avg_logprob": -0.158,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 348.0,
+      "end": 352.04,
+      "text": "Crypto moves faster and more violently intraday, requiring maximum responsiveness.",
+      "avg_logprob": -0.158,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 352.04,
+      "end": 353.8,
+      "text": "Thanks for watching and I'll see you in the next one.",
+      "avg_logprob": -0.158,
+      "no_speech_prob": 0.002
+    }
+  ]
+}

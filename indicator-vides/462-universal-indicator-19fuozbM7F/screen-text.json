@@ -1,0 +1,881 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "20%",
+          "confidence": 0.9672
+        },
+        {
+          "text": "USD ~",
+          "confidence": 0.8289
+        },
+        {
+          "text": "X",
+          "confidence": 0.5884
+        },
+        {
+          "text": "|",
+          "confidence": 0.8193
+        },
+        {
+          "text": "86.00",
+          "confidence": 0.9528
+        },
+        {
+          "text": "BEARISH",
+          "confidence": 0.9573
+        },
+        {
+          "text": "UNIVERSAL INDICATOR",
+          "confidence": 0.9589
+        },
+        {
+          "text": "BEARISH",
+          "confidence": 0.9603
+        },
+        {
+          "text": "84.00",
+          "confidence": 0.9651
+        },
+        {
+          "text": "BEARISH",
+          "confidence": 0.9603
+        },
+        {
+          "text": "82.00",
+          "confidence": 0.969
+        },
+        {
+          "text": "43.73",
+          "confidence": 0.9534
+        },
+        {
+          "text": "80.00",
+          "confidence": 0.9597
+        },
+        {
+          "text": "CTVA",
+          "confidence": 0.9061
+        },
+        {
+          "text": "78.00",
+          "confidence": 0.9633
+        },
+        {
+          "text": "The best trading signals",
+          "confidence": 0.9643
+        },
+        {
+          "text": "76.00",
+          "confidence": 0.9627
+        },
+        {
+          "text": "for swing trading on",
+          "confidence": 0.9634
+        },
+        {
+          "text": "74.00",
+          "confidence": 0.9188
+        },
+        {
+          "text": "TradingView!",
+          "confidence": 0.8985
+        },
+        {
+          "text": "72.00",
+          "confidence": 0.9561
+        },
+        {
+          "text": "70.00",
+          "confidence": 0.9621
+        },
+        {
+          "text": "68.00",
+          "confidence": 0.966
+        },
+        {
+          "text": "66.00",
+          "confidence": 0.9598
+        },
+        {
+          "text": "62.00",
+          "confidence": 0.9664
+        },
+        {
+          "text": "60.00",
+          "confidence": 0.9645
+        },
+        {
+          "text": "58.00",
+          "confidence": 0.9584
+        }
+      ]
+    },
+    {
+      "seconds": 1.99,
+      "frame": "01-0001.99s.jpg",
+      "lines": [
+        {
+          "text": "USD ~",
+          "confidence": 0.8711
+        },
+        {
+          "text": "86.00",
+          "confidence": 0.9661
+        },
+        {
+          "text": "UNIVERSAL INDICATOR",
+          "confidence": 0.9626
+        },
+        {
+          "text": "84.00",
+          "confidence": 0.9678
+        },
+        {
+          "text": "BEARISH",
+          "confidence": 0.9563
+        },
+        {
+          "text": "82.00",
+          "confidence": 0.9686
+        },
+        {
+          "text": "61.47",
+          "confidence": 0.944
+        },
+        {
+          "text": "80.00",
+          "confidence": 0.9642
+        },
+        {
+          "text": "CTVA",
+          "confidence": 0.9207
+        },
+        {
+          "text": "78.00",
+          "confidence": 0.9649
+        },
+        {
+          "text": "The best trading signals",
+          "confidence": 0.964
+        },
+        {
+          "text": "00",
+          "confidence": 0.9418
+        },
+        {
+          "text": "for swing trading on",
+          "confidence": 0.9621
+        },
+        {
+          "text": "74.00",
+          "confidence": 0.9068
+        },
+        {
+          "text": "TradingView!",
+          "confidence": 0.9196
+        },
+        {
+          "text": "72.00",
+          "confidence": 0.96
+        },
+        {
+          "text": "70.00",
+          "confidence": 0.9629
+        },
+        {
+          "text": "68.00",
+          "confidence": 0.9607
+        },
+        {
+          "text": "64.00",
+          "confidence": 0.9567
+        },
+        {
+          "text": "62.00",
+          "confidence": 0.9662
+        },
+        {
+          "text": "i",
+          "confidence": 0.68
+        },
+        {
+          "text": "60.00",
+          "confidence": 0.9618
+        },
+        {
+          "text": "58.00",
+          "confidence": 0.9591
+        }
+      ]
+    },
+    {
+      "seconds": 3.97,
+      "frame": "02-0003.97s.jpg",
+      "lines": [
+        {
+          "text": "60%",
+          "confidence": 0.9632
+        },
+        {
+          "text": "USD ~",
+          "confidence": 0.8432
+        },
+        {
+          "text": "BEARISH",
+          "confidence": 0.96
+        },
+        {
+          "text": "86.00",
+          "confidence": 0.9687
+        },
+        {
+          "text": "UNIVERSAL INDICATOR",
+          "confidence": 0.9624
+        },
+        {
+          "text": "84.00",
+          "confidence": 0.9694
+        },
+        {
+          "text": "BEARISH",
+          "confidence": 0.9602
+        },
+        {
+          "text": "82.00",
+          "confidence": 0.9677
+        },
+        {
+          "text": "50.57",
+          "confidence": 0.9673
+        },
+        {
+          "text": "80.00",
+          "confidence": 0.9611
+        },
+        {
+          "text": "CTVA",
+          "confidence": 0.9122
+        },
+        {
+          "text": "78.00",
+          "confidence": 0.9652
+        },
+        {
+          "text": "The best trading signals",
+          "confidence": 0.9667
+        },
+        {
+          "text": "00",
+          "confidence": 0.9321
+        },
+        {
+          "text": "for swing trading on",
+          "confidence": 0.9589
+        },
+        {
+          "text": "74.00",
+          "confidence": 0.9068
+        },
+        {
+          "text": "TradingView!",
+          "confidence": 0.9155
+        },
+        {
+          "text": "72.00",
+          "confidence": 0.96
+        },
+        {
+          "text": "70.00",
+          "confidence": 0.9629
+        },
+        {
+          "text": "68.00",
+          "confidence": 0.9522
+        },
+        {
+          "text": "66.00",
+          "confidence": 0.9646
+        },
+        {
+          "text": "i",
+          "confidence": 0.7113
+        },
+        {
+          "text": "64.00",
+          "confidence": 0.9688
+        },
+        {
+          "text": "62.00",
+          "confidence": 0.9651
+        },
+        {
+          "text": "i",
+          "confidence": 0.6558
+        },
+        {
+          "text": "60.00",
+          "confidence": 0.9618
+        },
+        {
+          "text": "58.00",
+          "confidence": 0.962
+        }
+      ]
+    },
+    {
+      "seconds": 5.96,
+      "frame": "03-0005.96s.jpg",
+      "lines": [
+        {
+          "text": "USD ~",
+          "confidence": 0.8841
+        },
+        {
+          "text": "86.00",
+          "confidence": 0.969
+        },
+        {
+          "text": "UNIVERSAL INDICATOR",
+          "confidence": 0.9528
+        },
+        {
+          "text": "84.00",
+          "confidence": 0.9616
+        },
+        {
+          "text": "BEARISH",
+          "confidence": 0.9585
+        },
+        {
+          "text": "82.00",
+          "confidence": 0.9684
+        },
+        {
+          "text": "80.00",
+          "confidence": 0.9682
+        },
+        {
+          "text": "CTVA",
+          "confidence": 0.9162
+        },
+        {
+          "text": "78.00",
+          "confidence": 0.9629
+        },
+        {
+          "text": "The best trading signals",
+          "confidence": 0.965
+        },
+        {
+          "text": "00",
+          "confidence": 0.9294
+        },
+        {
+          "text": "for swing trading on",
+          "confidence": 0.9635
+        },
+        {
+          "text": "TradingView!",
+          "confidence": 0.904
+        },
+        {
+          "text": "74.00",
+          "confidence": 0.8406
+        },
+        {
+          "text": "72.00",
+          "confidence": 0.9502
+        },
+        {
+          "text": "70.00",
+          "confidence": 0.9621
+        },
+        {
+          "text": "68.00",
+          "confidence": 0.9566
+        },
+        {
+          "text": "66.00",
+          "confidence": 0.9653
+        }
+      ]
+    },
+    {
+      "seconds": 7.94,
+      "frame": "04-0007.94s.jpg",
+      "lines": [
+        {
+          "text": "80%",
+          "confidence": 0.9641
+        },
+        {
+          "text": "USD ~",
+          "confidence": 0.847
+        },
+        {
+          "text": "X",
+          "confidence": 0.7631
+        },
+        {
+          "text": "BEARISH",
+          "confidence": 0.9595
+        },
+        {
+          "text": "86.00",
+          "confidence": 0.9688
+        },
+        {
+          "text": "UNIVERSAL INDICATOR",
+          "confidence": 0.9591
+        },
+        {
+          "text": "84.00",
+          "confidence": 0.969
+        },
+        {
+          "text": "56.83",
+          "confidence": 0.962
+        },
+        {
+          "text": "82.00",
+          "confidence": 0.9683
+        },
+        {
+          "text": "80.00",
+          "confidence": 0.9562
+        },
+        {
+          "text": "CTVA",
+          "confidence": 0.9121
+        },
+        {
+          "text": "78.00",
+          "confidence": 0.9667
+        },
+        {
+          "text": "The best trading signals",
+          "confidence": 0.9662
+        },
+        {
+          "text": "00",
+          "confidence": 0.9104
+        },
+        {
+          "text": "for swing trading on",
+          "confidence": 0.9595
+        },
+        {
+          "text": "TradingView!",
+          "confidence": 0.9021
+        },
+        {
+          "text": "74.00",
+          "confidence": 0.9024
+        },
+        {
+          "text": "72.00",
+          "confidence": 0.9579
+        },
+        {
+          "text": "70.00",
+          "confidence": 0.9641
+        },
+        {
+          "text": "66.00",
+          "confidence": 0.9621
+        },
+        {
+          "text": "i",
+          "confidence": 0.6838
+        }
+      ]
+    },
+    {
+      "seconds": 9.93,
+      "frame": "05-0009.93s.jpg",
+      "lines": [
+        {
+          "text": "100%",
+          "confidence": 0.9697
+        },
+        {
+          "text": "USD ~",
+          "confidence": 0.8463
+        },
+        {
+          "text": "86.00",
+          "confidence": 0.9657
+        },
+        {
+          "text": "UNIVERSAL INDICATOR",
+          "confidence": 0.958
+        },
+        {
+          "text": "84.00",
+          "confidence": 0.969
+        },
+        {
+          "text": "66.49",
+          "confidence": 0.9595
+        },
+        {
+          "text": "82.00",
+          "confidence": 0.969
+        },
+        {
+          "text": "80.00",
+          "confidence": 0.9646
+        },
+        {
+          "text": "CTVA",
+          "confidence": 0.9145
+        },
+        {
+          "text": "78.00",
+          "confidence": 0.9648
+        },
+        {
+          "text": "The best trading signals",
+          "confidence": 0.9628
+        },
+        {
+          "text": "00",
+          "confidence": 0.9246
+        },
+        {
+          "text": "for swing trading on",
+          "confidence": 0.9612
+        },
+        {
+          "text": "74.00",
+          "confidence": 0.9578
+        },
+        {
+          "text": "TradingView!",
+          "confidence": 0.9181
+        },
+        {
+          "text": "ih",
+          "confidence": 0.6728
+        },
+        {
+          "text": "72.00",
+          "confidence": 0.9569
+        },
+        {
+          "text": "70.00",
+          "confidence": 0.9632
+        },
+        {
+          "text": "68.00",
+          "confidence": 0.9664
+        },
+        {
+          "text": "yal",
+          "confidence": 0.6028
+        },
+        {
+          "text": "\\",
+          "confidence": 0.5975
+        },
+        {
+          "text": "66.00",
+          "confidence": 0.9606
+        },
+        {
+          "text": "64.00",
+          "confidence": 0.9669
+        },
+        {
+          "text": "62.00",
+          "confidence": 0.9662
+        },
+        {
+          "text": "60.00",
+          "confidence": 0.958
+        },
+        {
+          "text": "58.00",
+          "confidence": 0.9586
+        }
+      ]
+    },
+    {
+      "seconds": 11.91,
+      "frame": "06-0011.91s.jpg",
+      "lines": [
+        {
+          "text": "USD ~",
+          "confidence": 0.8735
+        },
+        {
+          "text": "Al CONFIDENCE",
+          "confidence": 0.9558
+        },
+        {
+          "text": "100%",
+          "confidence": 0.9601
+        },
+        {
+          "text": "Trend 1H",
+          "confidence": 0.9656
+        },
+        {
+          "text": "Wy",
+          "confidence": 0.6388
+        },
+        {
+          "text": "VY",
+          "confidence": 0.5766
+        },
+        {
+          "text": "86.00",
+          "confidence": 0.9688
+        },
+        {
+          "text": "&",
+          "confidence": 0.7695
+        },
+        {
+          "text": "Trend 4H",
+          "confidence": 0.9589
+        },
+        {
+          "text": "UNIVERSAL INDICATOR",
+          "confidence": 0.9638
+        },
+        {
+          "text": "Trend Daily",
+          "confidence": 0.9623
+        },
+        {
+          "text": "84.00",
+          "confidence": 0.968
+        },
+        {
+          "text": "ULTIMATE Al",
+          "confidence": 0.9471
+        },
+        {
+          "text": "PRECISION | MOMENTUM | ALCORITHMIC EDGE",
+          "confidence": 0.9072
+        },
+        {
+          "text": "Trend Weekly",
+          "confidence": 0.967
+        },
+        {
+          "text": "82.00",
+          "confidence": 0.9585
+        },
+        {
+          "text": "RSI (14)",
+          "confidence": 0.915
+        },
+        {
+          "text": "64.94",
+          "confidence": 0.9686
+        },
+        {
+          "text": "Volatility (ATR)",
+          "confidence": 0.8011
+        },
+        {
+          "text": "1.51",
+          "confidence": 0.9676
+        },
+        {
+          "text": "80.00",
+          "confidence": 0.969
+        },
+        {
+          "text": "Symbol",
+          "confidence": 0.9577
+        },
+        {
+          "text": "78.00",
+          "confidence": 0.9647
+        },
+        {
+          "text": "74.00",
+          "confidence": 0.9376
+        },
+        {
+          "text": "72.00",
+          "confidence": 0.9626
+        },
+        {
+          "text": "eva Inc",
+          "confidence": 0.9589
+        },
+        {
+          "text": "70.00",
+          "confidence": 0.9567
+        },
+        {
+          "text": "TVA, 1D",
+          "confidence": 0.9645
+        },
+        {
+          "text": "68.00",
+          "confidence": 0.9689
+        },
+        {
+          "text": "|",
+          "confidence": 0.7868
+        },
+        {
+          "text": "66.00",
+          "confidence": 0.9688
+        },
+        {
+          "text": "64.00",
+          "confidence": 0.9689
+        },
+        {
+          "text": "00",
+          "confidence": 0.9432
+        },
+        {
+          "text": "Link in bio 7 days free",
+          "confidence": 0.9625
+        },
+        {
+          "text": "60.00",
+          "confidence": 0.9685
+        },
+        {
+          "text": "58.00",
+          "confidence": 0.9695
+        }
+      ]
+    },
+    {
+      "seconds": 13.9,
+      "frame": "07-0013.90s.jpg",
+      "lines": [
+        {
+          "text": "USD",
+          "confidence": 0.932
+        },
+        {
+          "text": "SS",
+          "confidence": 0.7074
+        },
+        {
+          "text": "U",
+          "confidence": 0.646
+        },
+        {
+          "text": "BEARISH",
+          "confidence": 0.9625
+        },
+        {
+          "text": "BEARISH",
+          "confidence": 0.9643
+        },
+        {
+          "text": "86.00",
+          "confidence": 0.9658
+        },
+        {
+          "text": "UNIVERSAL INDICATOR",
+          "confidence": 0.9603
+        },
+        {
+          "text": "84.00",
+          "confidence": 0.9666
+        },
+        {
+          "text": "ULTIMATE Al",
+          "confidence": 0.9568
+        },
+        {
+          "text": "PRECISION | MOMENTUM | ALCORITHMIC EDGE",
+          "confidence": 0.9108
+        },
+        {
+          "text": "82.00",
+          "confidence": 0.9688
+        },
+        {
+          "text": "54.96",
+          "confidence": 0.9389
+        },
+        {
+          "text": "80.00",
+          "confidence": 0.9665
+        },
+        {
+          "text": "th",
+          "confidence": 0.5591
+        },
+        {
+          "text": "78.00",
+          "confidence": 0.9674
+        },
+        {
+          "text": "76.00",
+          "confidence": 0.9671
+        },
+        {
+          "text": "|",
+          "confidence": 0.7809
+        },
+        {
+          "text": "74,00",
+          "confidence": 0.7765
+        },
+        {
+          "text": "72.00",
+          "confidence": 0.9575
+        },
+        {
+          "text": "70.00",
+          "confidence": 0.9623
+        },
+        {
+          "text": "1",
+          "confidence": 0.5743
+        },
+        {
+          "text": "68.00",
+          "confidence": 0.9552
+        },
+        {
+          "text": "66.00",
+          "confidence": 0.9623
+        },
+        {
+          "text": "i",
+          "confidence": 0.5939
+        },
+        {
+          "text": "64.00",
+          "confidence": 0.9681
+        },
+        {
+          "text": "00",
+          "confidence": 0.96
+        },
+        {
+          "text": "Link in bio 7 days free",
+          "confidence": 0.9632
+        },
+        {
+          "text": "60.00",
+          "confidence": 0.9592
+        },
+        {
+          "text": "58.00",
+          "confidence": 0.9636
+        }
+      ]
+    }
+  ]
+}

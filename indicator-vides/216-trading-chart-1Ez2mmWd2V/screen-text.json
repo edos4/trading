@@ -1,0 +1,245 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "TRADING",
+          "confidence": 0.9598
+        },
+        {
+          "text": "TAGLINE HERE",
+          "confidence": 0.959
+        },
+        {
+          "text": ".",
+          "confidence": 0.5753
+        },
+        {
+          "text": "SUPER",
+          "confidence": 0.961
+        },
+        {
+          "text": "RARE STRATEGY",
+          "confidence": 0.9597
+        }
+      ]
+    },
+    {
+      "seconds": 3.69,
+      "frame": "01-0003.69s.jpg",
+      "lines": [
+        {
+          "text": "*",
+          "confidence": 0.6419
+        },
+        {
+          "text": "THAT ONLY, 4% OF",
+          "confidence": 0.9452
+        }
+      ]
+    },
+    {
+      "seconds": 7.38,
+      "frame": "02-0007.38s.jpg",
+      "lines": [
+        {
+          "text": "RADING",
+          "confidence": 0.8133
+        },
+        {
+          "text": "i",
+          "confidence": 0.6294
+        },
+        {
+          "text": "T",
+          "confidence": 0.9307
+        },
+        {
+          "text": "TAGLINE HERE",
+          "confidence": 0.9508
+        }
+      ]
+    },
+    {
+      "seconds": 11.06,
+      "frame": "03-0011.06s.jpg",
+      "lines": [
+        {
+          "text": "Pivots",
+          "confidence": 0.9628
+        },
+        {
+          "text": "Inputs",
+          "confidence": 0.9662
+        },
+        {
+          "text": "Style",
+          "confidence": 0.9636
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.967
+        },
+        {
+          "text": "—",
+          "confidence": 0.5945
+        },
+        {
+          "text": "Number of Pivots Back",
+          "confidence": 0.966
+        },
+        {
+          "text": "15",
+          "confidence": 0.9243
+        },
+        {
+          "text": "TAGLINE HERE",
+          "confidence": 0.9555
+        },
+        {
+          "text": "Use Daily-based Values",
+          "confidence": 0.9398
+        },
+        {
+          "text": "LABELS",
+          "confidence": 0.969
+        },
+        {
+          "text": "Show Labels",
+          "confidence": 0.9622
+        },
+        {
+          "text": "v Show Prices",
+          "confidence": 0.9007
+        },
+        {
+          "text": "Labels Position",
+          "confidence": 0.9598
+        },
+        {
+          "text": "Left",
+          "confidence": 0.9695
+        },
+        {
+          "text": "LEVELS",
+          "confidence": 0.9648
+        },
+        {
+          "text": "Line Width",
+          "confidence": 0.9697
+        },
+        {
+          "text": "$2",
+          "confidence": 0.873
+        },
+        {
+          "text": "SET.TING,",
+          "confidence": 0.7278
+        },
+        {
+          "text": "$3",
+          "confidence": 0.9011
+        },
+        {
+          "text": "S5",
+          "confidence": 0.6022
+        }
+      ]
+    },
+    {
+      "seconds": 14.75,
+      "frame": "04-0014.75s.jpg",
+      "lines": [
+        {
+          "text": "\\",
+          "confidence": 0.8401
+        },
+        {
+          "text": "TRADING",
+          "confidence": 0.9535
+        }
+      ]
+    },
+    {
+      "seconds": 18.44,
+      "frame": "05-0018.44s.jpg",
+      "lines": [
+        {
+          "text": "@",
+          "confidence": 0.7535
+        },
+        {
+          "text": "TAGLINE HERE",
+          "confidence": 0.9559
+        },
+        {
+          "text": "— —",
+          "confidence": 0.7162
+        }
+      ]
+    },
+    {
+      "seconds": 22.13,
+      "frame": "06-0022.13s.jpg",
+      "lines": [
+        {
+          "text": "B",
+          "confidence": 0.6551
+        },
+        {
+          "text": "TRADING",
+          "confidence": 0.9631
+        },
+        {
+          "text": "TAGLINE HERE",
+          "confidence": 0.9557
+        },
+        {
+          "text": "Stop: 0.0216 (2.45%) 216, Amount: 750",
+          "confidence": 0.9609
+        },
+        {
+          "text": "Pg",
+          "confidence": 0.6581
+        },
+        {
+          "text": "Qt",
+          "confidence": 0.9558
+        },
+        {
+          "text": "Target",
+          "confidence": 0.9611
+        },
+        {
+          "text": "1.959",
+          "confidence": 0.9196
+        },
+        {
+          "text": ")4",
+          "confidence": 0.8491
+        },
+        {
+          "text": "Amou",
+          "confidence": 0.9261
+        }
+      ]
+    },
+    {
+      "seconds": 25.82,
+      "frame": "07-0025.82s.jpg",
+      "lines": [
+        {
+          "text": "TRADING",
+          "confidence": 0.9627
+        },
+        {
+          "text": "TAGLINE HERE",
+          "confidence": 0.9608
+        }
+      ]
+    }
+  ]
+}

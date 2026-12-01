@@ -1,0 +1,52 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T12:58:12.669342+00:00",
+  "language": "en",
+  "language_probability": 0.999259889125824,
+  "duration": 39.8454375,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.36,
+      "text": "Anchored VWAP. The average price of the big players. Let's see it on a live chart. First,",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 7.36,
+      "end": 14.32,
+      "text": "find a major swing low where the new move started. Anchor the VWAP right there. This line shows the",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 14.32,
+      "end": 19.68,
+      "text": "average price buyers have paid since that low. While price stays above the line, buyers are in",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 19.68,
+      "end": 26.8,
+      "text": "control. Now price pulls back to the anchored VWAP. It holds and buyers step back in. That's",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 26.8,
+      "end": 34.0,
+      "text": "our buy. Stop loss goes below the VWAP and the target is the recent high. And look, target hit!",
+      "avg_logprob": -0.231,
+      "no_speech_prob": 0.093
+    },
+    {
+      "start": 34.0,
+      "end": 39.92,
+      "text": "For more trading lessons, follow Time2Trade and join our Telegram channel. The link is in the bio.",
+      "avg_logprob": -0.231,
+      "no_speech_prob": 0.093
+    }
+  ]
+}

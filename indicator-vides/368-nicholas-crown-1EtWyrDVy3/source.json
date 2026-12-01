@@ -1,0 +1,24 @@
+{
+  "index": 368,
+  "creator": "Nicholas Crown",
+  "url": "https://www.facebook.com/share/v/1EtWyrDVy3/",
+  "group": "9:14 AM (15)",
+  "directory": "368-nicholas-crown-1EtWyrDVy3",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:17:54.021230+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 15377779,
+    "sha256": "9bfcdb338043d486b577b63d7dff51bc09dfb2a0a7a2244189aab2ec17909dcf",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:18:02.286236+00:00"
+  },
+  "title": "1080p-07c47c0ff4fac0f3b27a563ffd7244d7.mp4",
+  "video_id": "2058261202235908",
+  "duration": 111.253,
+  "resolved_url": "https://m.facebook.com/watch/?v=2058261202235908&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.335642+00:00",
+  "review_method": "manual review of the complete saved transcript and caption, original sampled frames and legible chart labels; promotional claims are treated as claims rather than performance evidence"
+}

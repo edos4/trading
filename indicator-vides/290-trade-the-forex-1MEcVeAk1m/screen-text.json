@@ -1,0 +1,133 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "BUY OR",
+          "confidence": 0.9598
+        },
+        {
+          "text": "\\",
+          "confidence": 0.8532
+        },
+        {
+          "text": "|",
+          "confidence": 0.8758
+        }
+      ]
+    },
+    {
+      "seconds": 1.36,
+      "frame": "01-0001.36s.jpg",
+      "lines": [
+        {
+          "text": "BUY OR SELL?",
+          "confidence": 0.8367
+        },
+        {
+          "text": "i",
+          "confidence": 0.5533
+        },
+        {
+          "text": "\\",
+          "confidence": 0.7278
+        },
+        {
+          "text": "|",
+          "confidence": 0.89
+        }
+      ]
+    },
+    {
+      "seconds": 2.73,
+      "frame": "02-0002.73s.jpg",
+      "lines": [
+        {
+          "text": "BUY OR",
+          "confidence": 0.9403
+        },
+        {
+          "text": "Hi,",
+          "confidence": 0.577
+        },
+        {
+          "text": "i |",
+          "confidence": 0.8201
+        },
+        {
+          "text": "|",
+          "confidence": 0.89
+        },
+        {
+          "text": "\\",
+          "confidence": 0.7484
+        }
+      ]
+    },
+    {
+      "seconds": 4.09,
+      "frame": "03-0004.09s.jpg",
+      "lines": [
+        {
+          "text": "04",
+          "confidence": 0.9064
+        }
+      ]
+    },
+    {
+      "seconds": 5.46,
+      "frame": "04-0005.46s.jpg",
+      "lines": [
+        {
+          "text": "02",
+          "confidence": 0.9013
+        }
+      ]
+    },
+    {
+      "seconds": 6.82,
+      "frame": "05-0006.82s.jpg",
+      "lines": [
+        {
+          "text": "Ol",
+          "confidence": 0.7374
+        }
+      ]
+    },
+    {
+      "seconds": 8.19,
+      "frame": "06-0008.19s.jpg",
+      "lines": [
+        {
+          "text": "if",
+          "confidence": 0.7275
+        },
+        {
+          "text": "/ oe",
+          "confidence": 0.6991
+        },
+        {
+          "text": "\\Y",
+          "confidence": 0.6806
+        }
+      ]
+    },
+    {
+      "seconds": 9.55,
+      "frame": "07-0009.55s.jpg",
+      "lines": [
+        {
+          "text": "i",
+          "confidence": 0.6109
+        },
+        {
+          "text": "DAY",
+          "confidence": 0.9626
+        }
+      ]
+    }
+  ]
+}

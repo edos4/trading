@@ -1,0 +1,24 @@
+{
+  "index": 250,
+  "creator": "Sentioedge",
+  "url": "https://www.facebook.com/share/r/18uxAgZyvT/",
+  "group": "9:07 AM (16)",
+  "directory": "250-sentioedge-18uxAgZyvT",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:12:59.785885+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 5262479,
+    "sha256": "15124821c3c23095f8b13197d8860f128c8c215e279a13bf3312b8f80935b019",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:13:04.852650+00:00"
+  },
+  "title": "713 reactions · 85 shares | If only I’d known that sooner, I’d be better off 🤯 #tradingview #tradingstrategy #daytrader #tradingsignals #btc | Sentioedge",
+  "video_id": "1086894940415823",
+  "duration": 13.908,
+  "resolved_url": "https://m.facebook.com/watch/?v=1086894940415823&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.303202+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

@@ -1,0 +1,1429 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Day 91",
+          "confidence": 0.9687
+        },
+        {
+          "text": "VOLUME PROFILE + FOOTPRINT CHARTS",
+          "confidence": 0.9646
+        },
+        {
+          "text": "Point of",
+          "confidence": 0.9699
+        },
+        {
+          "text": "1.",
+          "confidence": 0.9277
+        },
+        {
+          "text": "THE BASICS: Volume Profile (VP)",
+          "confidence": 0.9667
+        },
+        {
+          "text": "VP shows horizontal volume",
+          "confidence": 0.9555
+        },
+        {
+          "text": "at price.",
+          "confidence": 0.9312
+        },
+        {
+          "text": "High-Volume",
+          "confidence": 0.9549
+        },
+        {
+          "text": "Volume",
+          "confidence": 0.9587
+        },
+        {
+          "text": "High",
+          "confidence": 0.9572
+        },
+        {
+          "text": "KEY & VALUE AREA (VA)|:",
+          "confidence": 0.8891
+        },
+        {
+          "text": "POC: Highest volume level.",
+          "confidence": 0.9598
+        },
+        {
+          "text": "|70%",
+          "confidence": 0.9243
+        },
+        {
+          "text": "VA: 70% of total volume",
+          "confidence": 0.9636
+        },
+        {
+          "text": "Value Area Low",
+          "confidence": 0.9643
+        },
+        {
+          "text": "FOOTPRINT CHARTS",
+          "confidence": 0.9592
+        },
+        {
+          "text": "Active",
+          "confidence": 0.9674
+        },
+        {
+          "text": "Detailed view inside candles",
+          "confidence": 0.9661
+        },
+        {
+          "text": "to see Active Buyers vs",
+          "confidence": 0.9656
+        },
+        {
+          "text": "Active",
+          "confidence": 0.7934
+        },
+        {
+          "text": "Sellers",
+          "confidence": 0.9683
+        },
+        {
+          "text": "Buyers",
+          "confidence": 0.7269
+        },
+        {
+          "text": "Candle",
+          "confidence": 0.9692
+        },
+        {
+          "text": "Active",
+          "confidence": 0.9671
+        },
+        {
+          "text": "FOOTPRINT IMBALANCES",
+          "confidence": 0.9641
+        },
+        {
+          "text": "vn mbalance",
+          "confidence": 0.7496
+        },
+        {
+          "text": "Buying & Selling Climaxes",
+          "confidence": 0.924
+        },
+        {
+          "text": "Dominant side dominates",
+          "confidence": 0.9662
+        },
+        {
+          "text": "Watch for exhaustion!",
+          "confidence": 0.968
+        },
+        {
+          "text": "Buying",
+          "confidence": 0.9689
+        },
+        {
+          "text": "Imbalance",
+          "confidence": 0.9437
+        },
+        {
+          "text": "Imbalance",
+          "confidence": 0.9677
+        },
+        {
+          "text": "TRADING WITH CONFIRMATION",
+          "confidence": 0.9633
+        },
+        {
+          "text": "Entries at Key Levels",
+          "confidence": 0.9518
+        },
+        {
+          "text": "Re-test of POC + Imbalance",
+          "confidence": 0.9552
+        },
+        {
+          "text": "Point of",
+          "confidence": 0.9648
+        },
+        {
+          "text": "Confirmation",
+          "confidence": 0.9681
+        },
+        {
+          "text": "(POC)",
+          "confidence": 0.9668
+        },
+        {
+          "text": "I",
+          "confidence": 0.5595
+        },
+        {
+          "text": "TIP:",
+          "confidence": 0.887
+        },
+        {
+          "text": "Never trade structural levels in isolation; always demand",
+          "confidence": 0.9657
+        },
+        {
+          "text": "confirmation from active footprint imbalances.",
+          "confidence": 0.9645
+        }
+      ]
+    },
+    {
+      "seconds": 0.7,
+      "frame": "01-0000.70s.jpg",
+      "lines": [
+        {
+          "text": "Day 91",
+          "confidence": 0.9687
+        },
+        {
+          "text": "VOLUME PROFILE + FOOTPRINT CHARTS",
+          "confidence": 0.9671
+        },
+        {
+          "text": "Point of",
+          "confidence": 0.9699
+        },
+        {
+          "text": "1.",
+          "confidence": 0.9277
+        },
+        {
+          "text": "THE BASICS: Volume Profile (VP)",
+          "confidence": 0.9667
+        },
+        {
+          "text": "VP shows horizontal volume",
+          "confidence": 0.9555
+        },
+        {
+          "text": "at price.",
+          "confidence": 0.9312
+        },
+        {
+          "text": "High-Volume",
+          "confidence": 0.9549
+        },
+        {
+          "text": "Volume",
+          "confidence": 0.9587
+        },
+        {
+          "text": "High",
+          "confidence": 0.9572
+        },
+        {
+          "text": "KEY & VALUE AREA (VA)|:",
+          "confidence": 0.8891
+        },
+        {
+          "text": "POC: Highest volume level.",
+          "confidence": 0.9598
+        },
+        {
+          "text": "|70%",
+          "confidence": 0.9243
+        },
+        {
+          "text": "VA: 70% of total volume",
+          "confidence": 0.9636
+        },
+        {
+          "text": "Value Area Low",
+          "confidence": 0.9643
+        },
+        {
+          "text": "FOOTPRINT CHARTS",
+          "confidence": 0.9592
+        },
+        {
+          "text": "Active",
+          "confidence": 0.9674
+        },
+        {
+          "text": "Detailed view inside candles",
+          "confidence": 0.9661
+        },
+        {
+          "text": "to see Active Buyers vs",
+          "confidence": 0.9656
+        },
+        {
+          "text": "Active",
+          "confidence": 0.7934
+        },
+        {
+          "text": "Sellers",
+          "confidence": 0.9683
+        },
+        {
+          "text": "Buyers",
+          "confidence": 0.7269
+        },
+        {
+          "text": "Candle",
+          "confidence": 0.9692
+        },
+        {
+          "text": "Active",
+          "confidence": 0.9671
+        },
+        {
+          "text": "FOOTPRINT IMBALANCES",
+          "confidence": 0.9641
+        },
+        {
+          "text": "vn mbalance",
+          "confidence": 0.7496
+        },
+        {
+          "text": "Buying & Selling Climaxes",
+          "confidence": 0.924
+        },
+        {
+          "text": "Dominant side dominates",
+          "confidence": 0.9662
+        },
+        {
+          "text": "Watch for exhaustion!",
+          "confidence": 0.968
+        },
+        {
+          "text": "Buying",
+          "confidence": 0.9689
+        },
+        {
+          "text": "Imbalance",
+          "confidence": 0.9437
+        },
+        {
+          "text": "Imbalance",
+          "confidence": 0.9677
+        },
+        {
+          "text": "TRADING WITH CONFIRMATION",
+          "confidence": 0.9633
+        },
+        {
+          "text": "Entries at Key Levels",
+          "confidence": 0.9518
+        },
+        {
+          "text": "Re-test of POC + Imbalance",
+          "confidence": 0.9552
+        },
+        {
+          "text": "Point of",
+          "confidence": 0.9648
+        },
+        {
+          "text": "Confirmation",
+          "confidence": 0.9681
+        },
+        {
+          "text": "(POC)",
+          "confidence": 0.9668
+        },
+        {
+          "text": "I",
+          "confidence": 0.5595
+        },
+        {
+          "text": "TIP:",
+          "confidence": 0.887
+        },
+        {
+          "text": "Never trade structural levels in isolation; always demand",
+          "confidence": 0.9657
+        },
+        {
+          "text": "confirmation from active footprint imbalances.",
+          "confidence": 0.9645
+        }
+      ]
+    },
+    {
+      "seconds": 1.4,
+      "frame": "02-0001.40s.jpg",
+      "lines": [
+        {
+          "text": "Day 91",
+          "confidence": 0.967
+        },
+        {
+          "text": "VOLUME PROFILE + FOOTPRINT CHARTS",
+          "confidence": 0.9649
+        },
+        {
+          "text": "Point of",
+          "confidence": 0.9699
+        },
+        {
+          "text": "1.",
+          "confidence": 0.823
+        },
+        {
+          "text": "THE BASICS: Volume Profile (VP): =",
+          "confidence": 0.8965
+        },
+        {
+          "text": "VP shows horizontal volume",
+          "confidence": 0.9543
+        },
+        {
+          "text": "at price.",
+          "confidence": 0.8556
+        },
+        {
+          "text": "High-Volume",
+          "confidence": 0.9414
+        },
+        {
+          "text": "Volume",
+          "confidence": 0.9631
+        },
+        {
+          "text": "High",
+          "confidence": 0.962
+        },
+        {
+          "text": "KEY & VALUE AREA (VA)|:",
+          "confidence": 0.881
+        },
+        {
+          "text": "POC: Highest volume level.",
+          "confidence": 0.9614
+        },
+        {
+          "text": "|70%",
+          "confidence": 0.9265
+        },
+        {
+          "text": "VA: 70% of total volume",
+          "confidence": 0.9665
+        },
+        {
+          "text": "Value Low",
+          "confidence": 0.9618
+        },
+        {
+          "text": "FOOTPRINT CHARTS",
+          "confidence": 0.9636
+        },
+        {
+          "text": "Active",
+          "confidence": 0.9682
+        },
+        {
+          "text": "Detailed view inside candles",
+          "confidence": 0.9657
+        },
+        {
+          "text": "to see Active Buyers vs",
+          "confidence": 0.9658
+        },
+        {
+          "text": "(==",
+          "confidence": 0.5566
+        },
+        {
+          "text": "Active",
+          "confidence": 0.8207
+        },
+        {
+          "text": "Sellers",
+          "confidence": 0.9677
+        },
+        {
+          "text": "Buyers",
+          "confidence": 0.7126
+        },
+        {
+          "text": "Candle",
+          "confidence": 0.9689
+        },
+        {
+          "text": "Active",
+          "confidence": 0.9675
+        },
+        {
+          "text": "FOOTPRINT IMBALANCES",
+          "confidence": 0.9656
+        },
+        {
+          "text": "vn mbalance",
+          "confidence": 0.7302
+        },
+        {
+          "text": "Buying & Selling Climaxes",
+          "confidence": 0.9267
+        },
+        {
+          "text": "Dominant side dominates",
+          "confidence": 0.9667
+        },
+        {
+          "text": "Watch for exhaustion!",
+          "confidence": 0.9679
+        },
+        {
+          "text": "Buying",
+          "confidence": 0.9692
+        },
+        {
+          "text": "Imbalance",
+          "confidence": 0.9394
+        },
+        {
+          "text": "Imbalance",
+          "confidence": 0.9681
+        },
+        {
+          "text": "TRADING WITH CONFIRMATION",
+          "confidence": 0.9645
+        },
+        {
+          "text": "Entries at Key Levels",
+          "confidence": 0.942
+        },
+        {
+          "text": "Re-test of POC + Imbalance",
+          "confidence": 0.9558
+        },
+        {
+          "text": "Point of",
+          "confidence": 0.9666
+        },
+        {
+          "text": "Confirmation",
+          "confidence": 0.9686
+        },
+        {
+          "text": "VOL",
+          "confidence": 0.7244
+        },
+        {
+          "text": "(POC)",
+          "confidence": 0.967
+        },
+        {
+          "text": "I",
+          "confidence": 0.5933
+        },
+        {
+          "text": "TIP:",
+          "confidence": 0.901
+        },
+        {
+          "text": "Never trade structural levels in isolation; always demand",
+          "confidence": 0.9652
+        },
+        {
+          "text": "confirmation from active footprint imbalances.",
+          "confidence": 0.9654
+        }
+      ]
+    },
+    {
+      "seconds": 2.09,
+      "frame": "03-0002.09s.jpg",
+      "lines": [
+        {
+          "text": "Day 91",
+          "confidence": 0.9663
+        },
+        {
+          "text": "VOLUME PROFILE + FOOTPRINT CHARTS",
+          "confidence": 0.9656
+        },
+        {
+          "text": "Point of Control",
+          "confidence": 0.9658
+        },
+        {
+          "text": "1.",
+          "confidence": 0.9276
+        },
+        {
+          "text": "THE BASICS: Volume Profile (VP)",
+          "confidence": 0.9666
+        },
+        {
+          "text": "VP shows horizontal volume",
+          "confidence": 0.9446
+        },
+        {
+          "text": "at price.",
+          "confidence": 0.9033
+        },
+        {
+          "text": "High-Volume",
+          "confidence": 0.9527
+        },
+        {
+          "text": "Volume",
+          "confidence": 0.9591
+        },
+        {
+          "text": "value High",
+          "confidence": 0.7805
+        },
+        {
+          "text": "KEY & VALUE AREA (VA)|:",
+          "confidence": 0.8969
+        },
+        {
+          "text": "POC: Highest volume level.",
+          "confidence": 0.9605
+        },
+        {
+          "text": "|70%",
+          "confidence": 0.9253
+        },
+        {
+          "text": "VA: 70% of total volume",
+          "confidence": 0.9652
+        },
+        {
+          "text": "Value Area Low",
+          "confidence": 0.9607
+        },
+        {
+          "text": "FOOTPRINT CHARTS",
+          "confidence": 0.961
+        },
+        {
+          "text": "Active",
+          "confidence": 0.9663
+        },
+        {
+          "text": "Detailed view inside candles",
+          "confidence": 0.9654
+        },
+        {
+          "text": "to see Active Buyers vs",
+          "confidence": 0.9666
+        },
+        {
+          "text": "Active",
+          "confidence": 0.688
+        },
+        {
+          "text": "Sellers",
+          "confidence": 0.9681
+        },
+        {
+          "text": "Buyers",
+          "confidence": 0.6364
+        },
+        {
+          "text": "Candle",
+          "confidence": 0.969
+        },
+        {
+          "text": "Active",
+          "confidence": 0.9683
+        },
+        {
+          "text": "FOOTPRINT IMBALANCES",
+          "confidence": 0.9643
+        },
+        {
+          "text": "vn mbalance",
+          "confidence": 0.7734
+        },
+        {
+          "text": "Buying & Selling Climaxes",
+          "confidence": 0.927
+        },
+        {
+          "text": "Dominant side dominates",
+          "confidence": 0.9669
+        },
+        {
+          "text": "Watch for exhaustion!",
+          "confidence": 0.9691
+        },
+        {
+          "text": "Buying",
+          "confidence": 0.9694
+        },
+        {
+          "text": "Imbalance",
+          "confidence": 0.9381
+        },
+        {
+          "text": "Imbalance",
+          "confidence": 0.9681
+        },
+        {
+          "text": "TRADING WITH CONFIRMATION",
+          "confidence": 0.9643
+        },
+        {
+          "text": "Entries at Key Levels",
+          "confidence": 0.9212
+        },
+        {
+          "text": "Re-test of POC + Imbalance",
+          "confidence": 0.954
+        },
+        {
+          "text": "Point of",
+          "confidence": 0.9653
+        },
+        {
+          "text": "Confirmation",
+          "confidence": 0.9687
+        },
+        {
+          "text": "(POC)",
+          "confidence": 0.9658
+        },
+        {
+          "text": "TIP:",
+          "confidence": 0.8915
+        },
+        {
+          "text": "Never trade structural levels in isolation; always demand",
+          "confidence": 0.9649
+        },
+        {
+          "text": "confirmation from active footprint imbalances.",
+          "confidence": 0.9647
+        }
+      ]
+    },
+    {
+      "seconds": 2.79,
+      "frame": "04-0002.79s.jpg",
+      "lines": [
+        {
+          "text": "Day 91",
+          "confidence": 0.9674
+        },
+        {
+          "text": "VOLUME PROFILE + FOOTPRINT CHARTS",
+          "confidence": 0.9647
+        },
+        {
+          "text": "Point of Control",
+          "confidence": 0.9658
+        },
+        {
+          "text": "1.",
+          "confidence": 0.9276
+        },
+        {
+          "text": "THE BASICS: Volume Profile (VP)",
+          "confidence": 0.9666
+        },
+        {
+          "text": "VP shows horizontal volume",
+          "confidence": 0.9584
+        },
+        {
+          "text": "at price.",
+          "confidence": 0.9033
+        },
+        {
+          "text": "High-Volume",
+          "confidence": 0.9527
+        },
+        {
+          "text": "Volume",
+          "confidence": 0.9591
+        },
+        {
+          "text": "value High",
+          "confidence": 0.7864
+        },
+        {
+          "text": "KEY & VALUE AREA (VA)|:",
+          "confidence": 0.8969
+        },
+        {
+          "text": "POC: Highest volume level.",
+          "confidence": 0.9605
+        },
+        {
+          "text": "|70%",
+          "confidence": 0.9253
+        },
+        {
+          "text": "VA: 70% of total volume",
+          "confidence": 0.9652
+        },
+        {
+          "text": "Value Low",
+          "confidence": 0.9632
+        },
+        {
+          "text": "FOOTPRINT CHARTS",
+          "confidence": 0.961
+        },
+        {
+          "text": "Active",
+          "confidence": 0.9663
+        },
+        {
+          "text": "Detailed view inside candles",
+          "confidence": 0.9654
+        },
+        {
+          "text": "to see Active Buyers vs",
+          "confidence": 0.9666
+        },
+        {
+          "text": "Active",
+          "confidence": 0.688
+        },
+        {
+          "text": "Sellers",
+          "confidence": 0.9681
+        },
+        {
+          "text": "Buyers",
+          "confidence": 0.6364
+        },
+        {
+          "text": "Candle",
+          "confidence": 0.969
+        },
+        {
+          "text": "Active",
+          "confidence": 0.9683
+        },
+        {
+          "text": "FOOTPRINT IMBALANCES",
+          "confidence": 0.9643
+        },
+        {
+          "text": "vn mbalance",
+          "confidence": 0.7734
+        },
+        {
+          "text": "Buying & Selling Climaxes",
+          "confidence": 0.927
+        },
+        {
+          "text": "Dominant side dominates",
+          "confidence": 0.9669
+        },
+        {
+          "text": "Watch for exhaustion!",
+          "confidence": 0.9691
+        },
+        {
+          "text": "Buying",
+          "confidence": 0.9694
+        },
+        {
+          "text": "Imbalance",
+          "confidence": 0.9381
+        },
+        {
+          "text": "Imbalance",
+          "confidence": 0.9681
+        },
+        {
+          "text": "TRADING WITH CONFIRMATION",
+          "confidence": 0.9643
+        },
+        {
+          "text": "Entries at Key Levels",
+          "confidence": 0.9212
+        },
+        {
+          "text": "Re-test of POC + Imbalance",
+          "confidence": 0.954
+        },
+        {
+          "text": "Point of",
+          "confidence": 0.9653
+        },
+        {
+          "text": "Confirmation",
+          "confidence": 0.9687
+        },
+        {
+          "text": "VOL",
+          "confidence": 0.8841
+        },
+        {
+          "text": "(POC)",
+          "confidence": 0.9658
+        },
+        {
+          "text": "TIP:",
+          "confidence": 0.8915
+        },
+        {
+          "text": "Never trade structural levels in isolation; always demand",
+          "confidence": 0.9649
+        },
+        {
+          "text": "confirmation from active footprint imbalances.",
+          "confidence": 0.9664
+        },
+        {
+          "text": "L",
+          "confidence": 0.5581
+        }
+      ]
+    },
+    {
+      "seconds": 3.49,
+      "frame": "05-0003.49s.jpg",
+      "lines": [
+        {
+          "text": "Day 91",
+          "confidence": 0.9669
+        },
+        {
+          "text": "VOLUME PROFILE + FOOTPRINT CHARTS",
+          "confidence": 0.9662
+        },
+        {
+          "text": "Point of",
+          "confidence": 0.9699
+        },
+        {
+          "text": "1.",
+          "confidence": 0.9429
+        },
+        {
+          "text": "THE BASICS: Volume Profile (VP)",
+          "confidence": 0.967
+        },
+        {
+          "text": "VP shows horizontal volume",
+          "confidence": 0.9555
+        },
+        {
+          "text": "at price.",
+          "confidence": 0.8831
+        },
+        {
+          "text": "High-Volume",
+          "confidence": 0.952
+        },
+        {
+          "text": "Volume",
+          "confidence": 0.9634
+        },
+        {
+          "text": "High",
+          "confidence": 0.9491
+        },
+        {
+          "text": "KEY & VALUE AREA (VA)|:",
+          "confidence": 0.8888
+        },
+        {
+          "text": "POC: Highest volume level.",
+          "confidence": 0.9588
+        },
+        {
+          "text": "|70%",
+          "confidence": 0.9253
+        },
+        {
+          "text": "VA: 70% of total volume",
+          "confidence": 0.9652
+        },
+        {
+          "text": "Value Area Low",
+          "confidence": 0.9634
+        },
+        {
+          "text": "FOOTPRINT CHARTS",
+          "confidence": 0.9619
+        },
+        {
+          "text": "Active",
+          "confidence": 0.9681
+        },
+        {
+          "text": "Detailed view inside candles",
+          "confidence": 0.9677
+        },
+        {
+          "text": "to see Active Buyers vs",
+          "confidence": 0.9668
+        },
+        {
+          "text": "Active",
+          "confidence": 0.7157
+        },
+        {
+          "text": "Sellers",
+          "confidence": 0.969
+        },
+        {
+          "text": "Buyers",
+          "confidence": 0.6608
+        },
+        {
+          "text": "Candle",
+          "confidence": 0.9695
+        },
+        {
+          "text": "Active",
+          "confidence": 0.9656
+        },
+        {
+          "text": "FOOTPRINT IMBALANCES",
+          "confidence": 0.9617
+        },
+        {
+          "text": "vn mbalance",
+          "confidence": 0.7697
+        },
+        {
+          "text": "Buying & Selling Climaxes",
+          "confidence": 0.9271
+        },
+        {
+          "text": "Z|",
+          "confidence": 0.5794
+        },
+        {
+          "text": "Dominant side dominates",
+          "confidence": 0.967
+        },
+        {
+          "text": "Watch for exhaustion!",
+          "confidence": 0.968
+        },
+        {
+          "text": "Buying",
+          "confidence": 0.9693
+        },
+        {
+          "text": "Imbalance",
+          "confidence": 0.9272
+        },
+        {
+          "text": "=",
+          "confidence": 0.8862
+        },
+        {
+          "text": "Imbalance",
+          "confidence": 0.9664
+        },
+        {
+          "text": "TRADING WITH CONFIRMATION",
+          "confidence": 0.9633
+        },
+        {
+          "text": "Entries at Key Levels",
+          "confidence": 0.9423
+        },
+        {
+          "text": "Re-test of POC + Imbalance",
+          "confidence": 0.9603
+        },
+        {
+          "text": "Point of Control",
+          "confidence": 0.9324
+        },
+        {
+          "text": "Confirmation",
+          "confidence": 0.9641
+        },
+        {
+          "text": "(POC)",
+          "confidence": 0.9667
+        },
+        {
+          "text": "I",
+          "confidence": 0.5694
+        },
+        {
+          "text": "TIP:",
+          "confidence": 0.9076
+        },
+        {
+          "text": "Never trade structural levels in isolation; always demand",
+          "confidence": 0.9663
+        },
+        {
+          "text": "confirmation from active footprint imbalances.",
+          "confidence": 0.9658
+        }
+      ]
+    },
+    {
+      "seconds": 4.19,
+      "frame": "06-0004.19s.jpg",
+      "lines": [
+        {
+          "text": "Day 91",
+          "confidence": 0.9682
+        },
+        {
+          "text": "VOLUME PROFILE + FOOTPRINT CHARTS",
+          "confidence": 0.9646
+        },
+        {
+          "text": "Point of Control",
+          "confidence": 0.8519
+        },
+        {
+          "text": "1.",
+          "confidence": 0.9271
+        },
+        {
+          "text": "THE BASICS: Volume Profile (VP): =",
+          "confidence": 0.9377
+        },
+        {
+          "text": "VP shows horizontal volume",
+          "confidence": 0.9548
+        },
+        {
+          "text": "at price",
+          "confidence": 0.8824
+        },
+        {
+          "text": "High-Volume",
+          "confidence": 0.9384
+        },
+        {
+          "text": "voune",
+          "confidence": 0.6154
+        },
+        {
+          "text": "High",
+          "confidence": 0.9514
+        },
+        {
+          "text": "KEY & VALUE AREA (VA)|:",
+          "confidence": 0.8943
+        },
+        {
+          "text": "|",
+          "confidence": 0.8832
+        },
+        {
+          "text": "POC: Highest volume level.",
+          "confidence": 0.9635
+        },
+        {
+          "text": "|70%",
+          "confidence": 0.9257
+        },
+        {
+          "text": "VA: 70% of total volume.",
+          "confidence": 0.9567
+        },
+        {
+          "text": "Value Low",
+          "confidence": 0.9649
+        },
+        {
+          "text": "FOOTPRINT CHARTS",
+          "confidence": 0.9602
+        },
+        {
+          "text": "Active",
+          "confidence": 0.9667
+        },
+        {
+          "text": "Detailed view inside candles",
+          "confidence": 0.9643
+        },
+        {
+          "text": "to see Active Buyers vs",
+          "confidence": 0.9665
+        },
+        {
+          "text": "Active",
+          "confidence": 0.9683
+        },
+        {
+          "text": "Sellers",
+          "confidence": 0.9678
+        },
+        {
+          "text": "Buyers",
+          "confidence": 0.7099
+        },
+        {
+          "text": "Candle",
+          "confidence": 0.9695
+        },
+        {
+          "text": "Active",
+          "confidence": 0.9676
+        },
+        {
+          "text": "FOOTPRINT IMBALANCES",
+          "confidence": 0.9643
+        },
+        {
+          "text": "vn mbalance",
+          "confidence": 0.7782
+        },
+        {
+          "text": "Buying & Selling Climaxes",
+          "confidence": 0.9269
+        },
+        {
+          "text": "Dominant side dominates",
+          "confidence": 0.9671
+        },
+        {
+          "text": "Watch for exhaustion!",
+          "confidence": 0.969
+        },
+        {
+          "text": "Buying",
+          "confidence": 0.9694
+        },
+        {
+          "text": "Imbalance",
+          "confidence": 0.9352
+        },
+        {
+          "text": "Imbalance",
+          "confidence": 0.9678
+        },
+        {
+          "text": "TRADING WITH CONFIRMATION",
+          "confidence": 0.9645
+        },
+        {
+          "text": "Entries at Key Levels",
+          "confidence": 0.9324
+        },
+        {
+          "text": "Re-test of POC + Imbalance",
+          "confidence": 0.9597
+        },
+        {
+          "text": "Point of Control",
+          "confidence": 0.8634
+        },
+        {
+          "text": "Confirmation",
+          "confidence": 0.9627
+        },
+        {
+          "text": "VOL",
+          "confidence": 0.796
+        },
+        {
+          "text": "(POC)",
+          "confidence": 0.9674
+        },
+        {
+          "text": "I",
+          "confidence": 0.6057
+        },
+        {
+          "text": "TIP:",
+          "confidence": 0.8908
+        },
+        {
+          "text": "Never trade structural levels in isolation; always demand",
+          "confidence": 0.9654
+        },
+        {
+          "text": "confirmation from active footprint imbalances.",
+          "confidence": 0.9645
+        }
+      ]
+    },
+    {
+      "seconds": 4.88,
+      "frame": "07-0004.88s.jpg",
+      "lines": [
+        {
+          "text": "Day 91",
+          "confidence": 0.9682
+        },
+        {
+          "text": "VOLUME PROFILE + FOOTPRINT CHARTS",
+          "confidence": 0.9652
+        },
+        {
+          "text": "Point of Control",
+          "confidence": 0.9667
+        },
+        {
+          "text": "1.",
+          "confidence": 0.9399
+        },
+        {
+          "text": "THE BASICS: Volume Profile (VP)",
+          "confidence": 0.9673
+        },
+        {
+          "text": "VP shows horizontal volume",
+          "confidence": 0.959
+        },
+        {
+          "text": "at price.",
+          "confidence": 0.886
+        },
+        {
+          "text": "High-Volume",
+          "confidence": 0.941
+        },
+        {
+          "text": "Volume",
+          "confidence": 0.9616
+        },
+        {
+          "text": "High",
+          "confidence": 0.9481
+        },
+        {
+          "text": "KEY & VALUE AREA (VA)|:",
+          "confidence": 0.8955
+        },
+        {
+          "text": "|",
+          "confidence": 0.8832
+        },
+        {
+          "text": "POC: Highest volume level.",
+          "confidence": 0.9594
+        },
+        {
+          "text": "|70%",
+          "confidence": 0.9229
+        },
+        {
+          "text": "VA: 70% of total volume",
+          "confidence": 0.9654
+        },
+        {
+          "text": "Value Area Low",
+          "confidence": 0.9613
+        },
+        {
+          "text": "FOOTPRINT CHARTS",
+          "confidence": 0.9611
+        },
+        {
+          "text": "Active",
+          "confidence": 0.9671
+        },
+        {
+          "text": "Detailed view inside candles",
+          "confidence": 0.9642
+        },
+        {
+          "text": "to see Active Buyers vs",
+          "confidence": 0.966
+        },
+        {
+          "text": "Active",
+          "confidence": 0.9689
+        },
+        {
+          "text": "Sellers",
+          "confidence": 0.9676
+        },
+        {
+          "text": "Buyers",
+          "confidence": 0.6874
+        },
+        {
+          "text": "Candle",
+          "confidence": 0.9693
+        },
+        {
+          "text": "Active",
+          "confidence": 0.9669
+        },
+        {
+          "text": "FOOTPRINT IMBALANCES",
+          "confidence": 0.9624
+        },
+        {
+          "text": "vn mbalance",
+          "confidence": 0.73
+        },
+        {
+          "text": "Buying & Selling Climaxes",
+          "confidence": 0.924
+        },
+        {
+          "text": "Dominant side dominates",
+          "confidence": 0.9672
+        },
+        {
+          "text": "Watch for exhaustion!",
+          "confidence": 0.9671
+        },
+        {
+          "text": "Buying",
+          "confidence": 0.9694
+        },
+        {
+          "text": "Imbalance",
+          "confidence": 0.9293
+        },
+        {
+          "text": "Imbalance",
+          "confidence": 0.9676
+        },
+        {
+          "text": "TRADING WITH CONFIRMATION",
+          "confidence": 0.9662
+        },
+        {
+          "text": "Entries at Key Levels",
+          "confidence": 0.9489
+        },
+        {
+          "text": "Re-test of POC + Imbalance",
+          "confidence": 0.9597
+        },
+        {
+          "text": "Point of Control",
+          "confidence": 0.8925
+        },
+        {
+          "text": "Confirmation",
+          "confidence": 0.9629
+        },
+        {
+          "text": "VOL",
+          "confidence": 0.8928
+        },
+        {
+          "text": "(POC)",
+          "confidence": 0.9678
+        },
+        {
+          "text": "I",
+          "confidence": 0.5659
+        },
+        {
+          "text": "TIP:",
+          "confidence": 0.8935
+        },
+        {
+          "text": "Never trade structural levels in isolation; always demand",
+          "confidence": 0.9663
+        },
+        {
+          "text": "confirmation from active footprint imbalances.",
+          "confidence": 0.9651
+        }
+      ]
+    }
+  ]
+}

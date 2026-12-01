@@ -1,0 +1,377 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "TRADING",
+          "confidence": 0.9609
+        },
+        {
+          "text": "TRELINE HERE",
+          "confidence": 0.5901
+        }
+      ]
+    },
+    {
+      "seconds": 3.64,
+      "frame": "01-0003.64s.jpg",
+      "lines": [
+        {
+          "text": "TRADING",
+          "confidence": 0.9591
+        }
+      ]
+    },
+    {
+      "seconds": 7.27,
+      "frame": "02-0007.27s.jpg",
+      "lines": [
+        {
+          "text": "UU",
+          "confidence": 0.6303
+        },
+        {
+          "text": "ndicators",
+          "confidence": 0.9148
+        },
+        {
+          "text": "Gf Alert <q Replay",
+          "confidence": 0.7908
+        },
+        {
+          "text": "Indicators, Metrics & Strategies",
+          "confidence": 0.9441
+        },
+        {
+          "text": "Q Demal",
+          "confidence": 0.8555
+        },
+        {
+          "text": "if",
+          "confidence": 0.7202
+        },
+        {
+          "text": "FAVORITES",
+          "confidence": 0.9607
+        },
+        {
+          "text": "LW Favorites",
+          "confidence": 0.7618
+        },
+        {
+          "text": "W Average Directional Index",
+          "confidence": 0.9398
+        },
+        {
+          "text": "My scripts",
+          "confidence": 0.9671
+        },
+        {
+          "text": "Volume Buy and Sell Mor",
+          "confidence": 0.9588
+        },
+        {
+          "text": "Technicals",
+          "confidence": 0.6069
+        },
+        {
+          "text": "W Linear Regression",
+          "confidence": 0.9035
+        },
+        {
+          "text": "dH] Financials",
+          "confidence": 0.5877
+        },
+        {
+          "text": "TECHNICALS",
+          "confidence": 0.9235
+        },
+        {
+          "text": "[| Community Scripts",
+          "confidence": 0.8788
+        },
+        {
+          "text": "Detrended Price Oscillator",
+          "confidence": 0.9561
+        },
+        {
+          "text": "Directional Movement Index",
+          "confidence": 0.9599
+        },
+        {
+          "text": "Divergence Indicator",
+          "confidence": 0.9622
+        },
+        {
+          "text": "Donchian Channels",
+          "confidence": 0.9418
+        },
+        {
+          "text": "Double EMA",
+          "confidence": 0.9665
+        },
+        {
+          "text": "Dark Cloud Cover - Bearish",
+          "confidence": 0.9511
+        },
+        {
+          "text": "Doji",
+          "confidence": 0.9027
+        },
+        {
+          "text": "Star - Bearish",
+          "confidence": 0.942
+        },
+        {
+          "text": "AN",
+          "confidence": 0.9555
+        },
+        {
+          "text": "Doji Star - Bullish",
+          "confidence": 0.9384
+        },
+        {
+          "text": "Downside Tasuki Gap - Bearish",
+          "confidence": 0.9377
+        },
+        {
+          "text": "tegy Tester",
+          "confidence": 0.9469
+        },
+        {
+          "text": "Trading Panel",
+          "confidence": 0.9672
+        }
+      ]
+    },
+    {
+      "seconds": 10.91,
+      "frame": "03-0010.91s.jpg",
+      "lines": [
+        {
+          "text": "Alert Replay",
+          "confidence": 0.875
+        },
+        {
+          "text": "rics & Strategies",
+          "confidence": 0.9409
+        },
+        {
+          "text": "TECHNICALS",
+          "confidence": 0.9081
+        },
+        {
+          "text": "Supertrend",
+          "confidence": 0.9142
+        },
+        {
+          "text": "Supertrend Strategy",
+          "confidence": 0.9465
+        },
+        {
+          "text": "COMMUNITY SCRIPTS",
+          "confidence": 0.959
+        },
+        {
+          "text": "SuperTrend",
+          "confidence": 0.9134
+        },
+        {
+          "text": "its",
+          "confidence": 0.8377
+        },
+        {
+          "text": "SuperTrend",
+          "confidence": 0.9141
+        },
+        {
+          "text": "SuperTrend",
+          "confidence": 0.9162
+        },
+        {
+          "text": "Supertrend V1.0 - Buy or Sell Signal",
+          "confidence": 0.9463
+        },
+        {
+          "text": "SuperTrend STRATEGY",
+          "confidence": 0.9377
+        },
+        {
+          "text": "EXPLORER / SCREENER",
+          "confidence": 0.9339
+        },
+        {
+          "text": "Moving Averages",
+          "confidence": 0.9629
+        },
+        {
+          "text": "SuperTrend ATR + RSI",
+          "confidence": 0.896
+        },
+        {
+          "text": "supertrend MTF",
+          "confidence": 0.8868
+        },
+        {
+          "text": "Supertrend V1.0 - Buy or Sell Signal",
+          "confidence": 0.9466
+        },
+        {
+          "text": "Supertrend - Ladder ATR (&)",
+          "confidence": 0.9076
+        },
+        {
+          "text": "Panel",
+          "confidence": 0.9634
+        }
+      ]
+    },
+    {
+      "seconds": 14.54,
+      "frame": "04-0014.54s.jpg",
+      "lines": [
+        {
+          "text": "ad",
+          "confidence": 0.5628
+        },
+        {
+          "text": "9.47 C1317.25 +7.09 (+0.54%)",
+          "confidence": 0.8675
+        },
+        {
+          "text": "Gay",
+          "confidence": 0.5817
+        },
+        {
+          "text": "TRADING",
+          "confidence": 0.9539
+        },
+        {
+          "text": "DEMA",
+          "confidence": 0.9188
+        },
+        {
+          "text": "Style",
+          "confidence": 0.9621
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9667
+        },
+        {
+          "text": "Timeframe Chart",
+          "confidence": 0.7582
+        },
+        {
+          "text": "Gaps",
+          "confidence": 0.9582
+        },
+        {
+          "text": "Length",
+          "confidence": 0.9677
+        },
+        {
+          "text": "200",
+          "confidence": 0.6532
+        },
+        {
+          "text": "Source",
+          "confidence": 0.9641
+        },
+        {
+          "text": "close",
+          "confidence": 0.9626
+        },
+        {
+          "text": "Vv",
+          "confidence": 0.6371
+        },
+        {
+          "text": "Ok",
+          "confidence": 0.9664
+        },
+        {
+          "text": "Defaults",
+          "confidence": 0.9671
+        },
+        {
+          "text": "11",
+          "confidence": 0.9648
+        },
+        {
+          "text": "12",
+          "confidence": 0.9676
+        },
+        {
+          "text": "LTO",
+          "confidence": 0.6311
+        },
+        {
+          "text": "10x",
+          "confidence": 0.9685
+        },
+        {
+          "text": "D DI",
+          "confidence": 0.7716
+        },
+        {
+          "text": "Dll",
+          "confidence": 0.6108
+        }
+      ]
+    },
+    {
+      "seconds": 18.18,
+      "frame": "05-0018.18s.jpg",
+      "lines": [
+        {
+          "text": "TRADING",
+          "confidence": 0.9618
+        },
+        {
+          "text": "TRELINE HERE",
+          "confidence": 0.6472
+        }
+      ]
+    },
+    {
+      "seconds": 21.81,
+      "frame": "06-0021.81s.jpg",
+      "lines": [
+        {
+          "text": "TRADING",
+          "confidence": 0.9606
+        },
+        {
+          "text": "TRELINE HERE",
+          "confidence": 0.8127
+        },
+        {
+          "text": "i",
+          "confidence": 0.5781
+        }
+      ]
+    },
+    {
+      "seconds": 25.45,
+      "frame": "07-0025.45s.jpg",
+      "lines": [
+        {
+          "text": "&",
+          "confidence": 0.7884
+        },
+        {
+          "text": "TRADING",
+          "confidence": 0.964
+        },
+        {
+          "text": "WERE",
+          "confidence": 0.6081
+        }
+      ]
+    }
+  ]
+}

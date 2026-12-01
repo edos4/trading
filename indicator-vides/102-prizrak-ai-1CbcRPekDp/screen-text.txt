@@ -1,0 +1,80 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+shoulder
+shoulde
+BOS
+—PRIZHAK.AI SI
+uf
+
+[5.25s frame 01-0005.25s.jpg]
+on ?
+
+[10.49s frame 02-0010.49s.jpg]
+(BUY) on
+ri!
+
+[15.74s frame 03-0015.74s.jpg]
+|
+
+[20.99s frame 04-0020.99s.jpg]
+j
+|
+Io!
+i
+
+[26.24s frame 05-0026.24s.jpg]
+HEAD
+|
+1,
+PRIZRAK.AI SIGNALS
+AUTO TRADE
+
+[31.48s frame 06-0031.48s.jpg]
+HEAD
+shoulder
+BOS
+ih
+
+[36.73s frame 07-0036.73s.jpg]
+——
+|
+
+[41.98s frame 08-0041.98s.jpg]
+J
+
+[47.23s frame 09-0047.23s.jpg]
+BOS
+HAG
+|
+
+[52.48s frame 10-0052.48s.jpg]
+}
+
+[57.72s frame 11-0057.72s.jpg]
+
+[62.97s frame 12-0062.97s.jpg]
+
+[68.22s frame 13-0068.22s.jpg]
+wD
+IGNALS
+|
+
+[73.46s frame 14-0073.46s.jpg]
+|
+
+[78.71s frame 15-0078.71s.jpg]
+|
+
+[83.96s frame 16-0083.96s.jpg]
+
+[89.21s frame 17-0089.21s.jpg]
+
+[94.45s frame 18-0094.45s.jpg]
+
+[99.70s frame 19-0099.70s.jpg]
+i
+far,
+
+[104.95s frame 20-0104.95s.jpg]
+AL”

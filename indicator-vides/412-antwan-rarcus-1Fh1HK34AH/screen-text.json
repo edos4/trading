@@ -1,0 +1,345 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "——",
+          "confidence": 0.5703
+        },
+        {
+          "text": "e",
+          "confidence": 0.6703
+        },
+        {
+          "text": "A",
+          "confidence": 0.5983
+        },
+        {
+          "text": "al",
+          "confidence": 0.7408
+        },
+        {
+          "text": "J",
+          "confidence": 0.8998
+        },
+        {
+          "text": "=",
+          "confidence": 0.5858
+        },
+        {
+          "text": "=",
+          "confidence": 0.6135
+        },
+        {
+          "text": "=",
+          "confidence": 0.8693
+        },
+        {
+          "text": "_",
+          "confidence": 0.7269
+        },
+        {
+          "text": ",\\",
+          "confidence": 0.5636
+        },
+        {
+          "text": "4",
+          "confidence": 0.6434
+        },
+        {
+          "text": "4",
+          "confidence": 0.7177
+        }
+      ]
+    },
+    {
+      "seconds": 4.03,
+      "frame": "01-0004.03s.jpg",
+      "lines": [
+        {
+          "text": "ROTATIONAL KETTLEBELL",
+          "confidence": 0.9631
+        },
+        {
+          "text": "S",
+          "confidence": 0.7972
+        },
+        {
+          "text": "EVERY",
+          "confidence": 0.9691
+        },
+        {
+          "text": "|",
+          "confidence": 0.8273
+        },
+        {
+          "text": "BZ",
+          "confidence": 0.6395
+        },
+        {
+          "text": "—",
+          "confidence": 0.711
+        },
+        {
+          "text": "\\",
+          "confidence": 0.742
+        },
+        {
+          "text": "f",
+          "confidence": 0.6882
+        },
+        {
+          "text": "y 4",
+          "confidence": 0.6358
+        }
+      ]
+    },
+    {
+      "seconds": 8.06,
+      "frame": "02-0008.06s.jpg",
+      "lines": [
+        {
+          "text": "=",
+          "confidence": 0.5601
+        },
+        {
+          "text": "|",
+          "confidence": 0.6881
+        },
+        {
+          "text": "— 4",
+          "confidence": 0.6765
+        },
+        {
+          "text": "|",
+          "confidence": 0.5504
+        },
+        {
+          "text": "—— —",
+          "confidence": 0.6102
+        },
+        {
+          "text": "——",
+          "confidence": 0.5981
+        },
+        {
+          "text": "~",
+          "confidence": 0.5926
+        },
+        {
+          "text": "—",
+          "confidence": 0.6981
+        },
+        {
+          "text": "a",
+          "confidence": 0.5529
+        },
+        {
+          "text": "fia",
+          "confidence": 0.557
+        }
+      ]
+    },
+    {
+      "seconds": 12.09,
+      "frame": "03-0012.09s.jpg",
+      "lines": [
+        {
+          "text": "2",
+          "confidence": 0.6431
+        },
+        {
+          "text": "ROUNDER AND MORE",
+          "confidence": 0.956
+        },
+        {
+          "text": "| ——",
+          "confidence": 0.8599
+        },
+        {
+          "text": "4",
+          "confidence": 0.8517
+        },
+        {
+          "text": "~",
+          "confidence": 0.8565
+        },
+        {
+          "text": "=",
+          "confidence": 0.6472
+        },
+        {
+          "text": "——",
+          "confidence": 0.6005
+        },
+        {
+          "text": "¥",
+          "confidence": 0.7159
+        }
+      ]
+    },
+    {
+      "seconds": 16.12,
+      "frame": "04-0016.12s.jpg",
+      "lines": [
+        {
+          "text": "YOUR ARMS SHOULDERS",
+          "confidence": 0.9596
+        },
+        {
+          "text": "=",
+          "confidence": 0.6058
+        },
+        {
+          "text": "Ai]",
+          "confidence": 0.6103
+        },
+        {
+          "text": "L",
+          "confidence": 0.6641
+        },
+        {
+          "text": "“>",
+          "confidence": 0.5614
+        },
+        {
+          "text": "==",
+          "confidence": 0.65
+        },
+        {
+          "text": "——",
+          "confidence": 0.7066
+        },
+        {
+          "text": "|",
+          "confidence": 0.803
+        },
+        {
+          "text": "4 a",
+          "confidence": 0.6904
+        }
+      ]
+    },
+    {
+      "seconds": 20.15,
+      "frame": "05-0020.15s.jpg",
+      "lines": [
+        {
+          "text": "——",
+          "confidence": 0.5755
+        },
+        {
+          "text": "KETTLEBELL SWINGS",
+          "confidence": 0.7418
+        },
+        {
+          "text": "EVERY DAY",
+          "confidence": 0.9623
+        },
+        {
+          "text": "Ai]",
+          "confidence": 0.6703
+        },
+        {
+          "text": "—",
+          "confidence": 0.6506
+        },
+        {
+          "text": "=",
+          "confidence": 0.5793
+        },
+        {
+          "text": "|",
+          "confidence": 0.9181
+        },
+        {
+          "text": "|",
+          "confidence": 0.9064
+        },
+        {
+          "text": "4",
+          "confidence": 0.61
+        }
+      ]
+    },
+    {
+      "seconds": 24.19,
+      "frame": "06-0024.19s.jpg",
+      "lines": [
+        {
+          "text": "— -",
+          "confidence": 0.7322
+        },
+        {
+          "text": "= HORIZONTAL PRESSES",
+          "confidence": 0.9484
+        },
+        {
+          "text": "—-",
+          "confidence": 0.709
+        },
+        {
+          "text": "EVERY DAY",
+          "confidence": 0.9009
+        },
+        {
+          "text": "1",
+          "confidence": 0.7445
+        },
+        {
+          "text": "_",
+          "confidence": 0.5508
+        },
+        {
+          "text": "—",
+          "confidence": 0.5914
+        },
+        {
+          "text": "|",
+          "confidence": 0.8781
+        },
+        {
+          "text": "¥",
+          "confidence": 0.613
+        },
+        {
+          "text": "ff",
+          "confidence": 0.5912
+        },
+        {
+          "text": "\\",
+          "confidence": 0.8963
+        }
+      ]
+    },
+    {
+      "seconds": 28.22,
+      "frame": "07-0028.22s.jpg",
+      "lines": [
+        {
+          "text": "j",
+          "confidence": 0.7264
+        },
+        {
+          "text": "—-",
+          "confidence": 0.657
+        },
+        {
+          "text": "UL",
+          "confidence": 0.9678
+        },
+        {
+          "text": "EER",
+          "confidence": 0.9318
+        },
+        {
+          "text": "“AND MORE DEFINED",
+          "confidence": 0.8622
+        }
+      ]
+    }
+  ]
+}

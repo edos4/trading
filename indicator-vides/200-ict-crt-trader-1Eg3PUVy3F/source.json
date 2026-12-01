@@ -1,0 +1,24 @@
+{
+  "index": 200,
+  "creator": "ICT + CRT Trader",
+  "url": "https://www.facebook.com/share/r/1Eg3PUVy3F/",
+  "group": "9:03 AM (6)",
+  "directory": "200-ict-crt-trader-1Eg3PUVy3F",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:11:21.140402+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 335974,
+    "sha256": "b355b1fd58770b9ecb6735f22c5e1341144b8047c96fbffa9bd55af46b563bca",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:11:27.628391+00:00"
+  },
+  "title": "2.6K views · 72 reactions | Vip setup ♥️🎯🎯🎯🎯 https://t.me/ictliquiditytrader876 Follow for more updates telegram channel link in bio 👆 #ForexTrading #XAUUSD #GoldTrading #TradingLife #forexpakistaneraning | ICT + CRT Trader",
+  "video_id": "1343371334352015",
+  "duration": 15.0,
+  "resolved_url": "https://m.facebook.com/watch/?v=1343371334352015&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.290069+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text, and saved caption; no useful spoken rule set"
+}

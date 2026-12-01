@@ -1,0 +1,24 @@
+{
+  "index": 247,
+  "creator": "AlgoAlpha",
+  "url": "https://www.facebook.com/share/r/1DkFQmq4vs/",
+  "group": "9:07 AM (16)",
+  "directory": "247-algoalpha-1DkFQmq4vs",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:12:56.762806+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 1547814,
+    "sha256": "6ba0926aa43e059ac021f51b41dadc830720a3557eb075a277ec96552e6ce457",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:13:02.573947+00:00"
+  },
+  "title": "17K views · 154 reactions | The Perfect Pullback Setup | AlgoAlpha",
+  "video_id": "2563825590794843",
+  "duration": 15.253,
+  "resolved_url": "https://m.facebook.com/watch/?v=2563825590794843&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.302330+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

@@ -1,0 +1,24 @@
+{
+  "index": 441,
+  "creator": "Alpha algo trading",
+  "url": "https://www.facebook.com/share/r/1CjepKv2mY/",
+  "group": "9:19 AM (10)",
+  "directory": "441-alpha-algo-trading-1CjepKv2mY",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:20:44.112260+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 575621,
+    "sha256": "bde5b168af20b8e70263ac70066f644e762217e96a9440dbab59af05de8f0cfd",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:21:01.291904+00:00"
+  },
+  "title": "The Binance Coin Level Everyone Watched Today — Here's What the 5-Minute Chart Said",
+  "video_id": "1042135035368549",
+  "duration": 18.947,
+  "resolved_url": "https://m.facebook.com/watch/?v=1042135035368549&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.354845+00:00",
+  "review_method": "manual reading of the complete saved caption and machine transcript, with direct inspection of original sampled frames; visually legible settings take precedence over ASR/OCR"
+}

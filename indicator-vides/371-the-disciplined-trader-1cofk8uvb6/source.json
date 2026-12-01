@@ -1,0 +1,24 @@
+{
+  "index": 371,
+  "creator": "The Disciplined Trader",
+  "url": "https://www.facebook.com/share/r/1cofk8uvb6/",
+  "group": "9:14 AM (15)",
+  "directory": "371-the-disciplined-trader-1cofk8uvb6",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:18:02.286810+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 3475138,
+    "sha256": "d5d02e8722cb85fdd7345196f0f7ee3f20b786afcc2672439783b0c0ba8a3cc3",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:18:07.072436+00:00"
+  },
+  "title": "Trading Strategy: Capture the Big Middle Profit",
+  "video_id": "931950476144455",
+  "duration": 27.367,
+  "resolved_url": "https://m.facebook.com/watch/?v=931950476144455&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.336454+00:00",
+  "review_method": "manual review of the complete saved transcript and caption, original sampled frames and legible on-screen labels; no trading rules inferred from music"
+}

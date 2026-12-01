@@ -1,0 +1,164 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "5m | | Gh Indicators 98 | & Alert",
+          "confidence": 0.7637
+        },
+        {
+          "text": "<",
+          "confidence": 0.9285
+        },
+        {
+          "text": "EK",
+          "confidence": 0.5702
+        },
+        {
+          "text": "|",
+          "confidence": 0.9434
+        }
+      ]
+    },
+    {
+      "seconds": 2.18,
+      "frame": "01-0002.18s.jpg",
+      "lines": [
+        {
+          "text": "Indicators, metrics, and Strategies",
+          "confidence": 0.9598
+        },
+        {
+          "text": "Reversal Signals",
+          "confidence": 0.96
+        },
+        {
+          "text": "PERSONAL",
+          "confidence": 0.9675
+        },
+        {
+          "text": "FAVORITES",
+          "confidence": 0.9681
+        },
+        {
+          "text": "Favorites",
+          "confidence": 0.9698
+        },
+        {
+          "text": "Regression T",
+          "confidence": 0.8898
+        },
+        {
+          "text": "Volume Diver",
+          "confidence": 0.8404
+        },
+        {
+          "text": "My scripts",
+          "confidence": 0.9642
+        },
+        {
+          "text": "COMMUNITY",
+          "confidence": 0.9659
+        },
+        {
+          "text": "Invite-only",
+          "confidence": 0.6997
+        },
+        {
+          "text": "Reversal Sig!",
+          "confidence": 0.7978
+        },
+        {
+          "text": "Purchased",
+          "confidence": 0.9643
+        },
+        {
+          "text": "Reversal Sig!",
+          "confidence": 0.77
+        },
+        {
+          "text": "BUILT-IN",
+          "confidence": 0.9615
+        },
+        {
+          "text": "Smart",
+          "confidence": 0.9659
+        },
+        {
+          "text": "tl Fundamentals",
+          "confidence": 0.722
+        },
+        {
+          "text": "Gap &",
+          "confidence": 0.9503
+        },
+        {
+          "text": "Trend",
+          "confidence": 0.9684
+        }
+      ]
+    },
+    {
+      "seconds": 4.36,
+      "frame": "02-0004.36s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.7881
+        }
+      ]
+    },
+    {
+      "seconds": 6.54,
+      "frame": "03-0006.54s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 8.71,
+      "frame": "04-0008.71s.jpg",
+      "lines": [
+        {
+          "text": "fs",
+          "confidence": 0.5808
+        }
+      ]
+    },
+    {
+      "seconds": 10.89,
+      "frame": "05-0010.89s.jpg",
+      "lines": [
+        {
+          "text": "RSAL",
+          "confidence": 0.919
+        },
+        {
+          "text": "he\"",
+          "confidence": 0.5648
+        }
+      ]
+    },
+    {
+      "seconds": 13.07,
+      "frame": "06-0013.07s.jpg",
+      "lines": [
+        {
+          "text": "1",
+          "confidence": 0.7364
+        }
+      ]
+    },
+    {
+      "seconds": 15.25,
+      "frame": "07-0015.25s.jpg",
+      "lines": [
+        {
+          "text": "OAL",
+          "confidence": 0.8696
+        }
+      ]
+    }
+  ]
+}

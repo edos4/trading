@@ -1,0 +1,45 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+CONTINUATION
+ENTRIES
+OB
+——
+
+[2.84s frame 01-0002.84s.jpg]
+CONTINUATION
+ENTRIES
+OB
+
+[5.67s frame 02-0005.67s.jpg]
+CONTINUATION
+ENTRIES
+
+[8.51s frame 03-0008.51s.jpg]
+CONTINUATION
+ENTRIES
+OB
+TARGET
+
+[11.34s frame 04-0011.34s.jpg]
+CONTINUATION
+ENTRIES
+OB
+TARGET
+
+[14.18s frame 05-0014.18s.jpg]
+7
+—
+<—— FVG
+
+[17.01s frame 06-0017.01s.jpg]
+il
+|
+|
+
+[19.85s frame 07-0019.85s.jpg]
+USD/JPY
+|
+i
+—Fv
+|

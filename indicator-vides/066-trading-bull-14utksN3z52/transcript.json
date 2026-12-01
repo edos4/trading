@@ -1,0 +1,73 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:02:32.960428+00:00",
+  "language": "en",
+  "language_probability": 0.9961249232292175,
+  "duration": 44.6055625,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.68,
+      "text": "Buy or sell, you have three seconds to decide.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.084
+    },
+    {
+      "start": 3.68,
+      "end": 13.38,
+      "text": "Let's break down the chart. Price was in an uptrend, forming higher highs and higher lows,",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.084
+    },
+    {
+      "start": 13.38,
+      "end": 18.02,
+      "text": "but buying momentum faded and sellers broke below the trend line with strong conviction,",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.084
+    },
+    {
+      "start": 18.02,
+      "end": 21.38,
+      "text": "signaling a powerful shift in control from bullish to bearish.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.084
+    },
+    {
+      "start": 21.94,
+      "end": 25.38,
+      "text": "This is the kind of moment where traders either make money or lose it.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.084
+    },
+    {
+      "start": 25.38,
+      "end": 30.82,
+      "text": "Now price has reached a major demand zone, a level where price had previously rejected.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.084
+    },
+    {
+      "start": 30.82,
+      "end": 35.22,
+      "text": "If price starts rejecting this level, showing that the original buyers are stepping back in,",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.036
+    },
+    {
+      "start": 35.94,
+      "end": 40.1,
+      "text": "that's your long entry trigger, anticipating a continuation to the upside.",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.036
+    },
+    {
+      "start": 40.1,
+      "end": 44.5,
+      "text": "Did you get it right? Drop a comment and subscribe for more price action breakdowns.",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.036
+    }
+  ]
+}

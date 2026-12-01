@@ -1,0 +1,109 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+=
+==
+1
+min
+=X All Expirations for SPX
+Mp; 2026-01-23 16:14 EST
+=
+Call Resistance: 7100
+HVL: 69:
+=X Profile
+Put Support: 6800
+Spot Pric
+=
+Soo
+IF YOU'RE A TRADER AND YOU KNOW
+WHAT ANY OF THESE ARE»
+0m
+GEX
+
+[2.54s frame 01-0002.54s.jpg]
+mom
+|
+=X All Expirations for SPX
+in
+2026-01-23 16:14 EST
+Call Resistance: 7100
+HVL: 6925
+=X Profile
+Put Support: 6800
+Spot Price:
+|
+=
+=
+j
+
+[5.08s frame 02-0005.08s.jpg]
+==
+HEAT MAP
+=X All Expirations for SPX
+mp: 2026-01-23 16:14 EST
+—
+—
+=
+NET GAMMA EXPOSURE FOOTPRINT |
+a
+GEX
+
+[7.62s frame 03-0007.62s.jpg]
+HEAT MAP
+=X All Expirations for SPX
+mp: 2026-01-23 16:14 EST
+Resistance
+=
+BIG TRADES DELTA THEN YOU HAVE
+__ ZERO 4om
+&
+
+[10.16s frame 04-0010.16s.jpg]
+HEAT MAP
+=X All Expirations for SPX
+mp: 2026-01-23 16:14 EST
+ml
+i}
+==
+—
+A
+—=
+BIG TRADES DELTA THEN YOU HAVE
+20M
+__ ZERO 4om
+|
+
+[12.70s frame 05-0012.70s.jpg]
+HEAT MAP
+=X All Expirations for SPX
+mp: 2026-01-23 16:14 EST
+=n
+=
+|
+—=
+FAIR VALUE GAPS AND ORDER BLOCKS
+
+[15.24s frame 06-0015.24s.jpg]
+==
+HEAT MAP
+=
+=X All Expirations for SPX
+=
+mp: 2026-01-23 16:14 EST
+=
+=
+——
+Af
+YOU'RE NOT LATE TO THE PARTY
+a
+|
+
+[17.78s frame 07-0017.78s.jpg]
+==
+HEAT MAP
+=
+=X All Expirations for SPX
+mp: 2026-01-23 16:14 EST
+=
+YOU'RE JUST STILL WAITING OUTSIDE
+a

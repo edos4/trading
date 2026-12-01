@@ -1,0 +1,24 @@
+{
+  "index": 321,
+  "creator": "Pips Mastery",
+  "url": "https://www.facebook.com/share/v/1FKpdCcbnR/",
+  "group": "9:11 AM (15)",
+  "directory": "321-pips-mastery-1FKpdCcbnR",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:16:11.243369+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 92213,
+    "sha256": "56d11fe451e9d28527f97f965247c3a34e256a3ee5ddad4d0ab6a2b43a8fbb01",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:16:15.758385+00:00"
+  },
+  "title": "27K views · 155 reactions | Pips Mastery on Reels",
+  "video_id": "1096939099589276",
+  "duration": 15.0,
+  "resolved_url": "https://m.facebook.com/watch/?v=1096939099589276&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.322147+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

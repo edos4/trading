@@ -1,0 +1,120 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+ae
+>
+i
+
+[5.54s frame 01-0005.54s.jpg]
+GEX
+\ 4
+Ty
+ele
+
+[11.08s frame 02-0011.08s.jpg]
+Positve
+Negative
+Gamma
+Gamma
+\ 4
+ma
+1
+
+[16.62s frame 03-0016.62s.jpg]
+Neg
+Ww
+"|
+>
+
+[22.16s frame 04-0022.16s.jpg]
+Positve
+Negative
+Gamma
+Gamma
+—-
+\ 4
+»
+—
+1
+
+[27.70s frame 05-0027.70s.jpg]
+Positve
+Negative
+Gamma
+Gamma
++
+I
+\ 4
+—
+»
+1
+
+[33.24s frame 06-0033.24s.jpg]
+Positve
+Negative
+Gamma
+Gamma
+\ 4
+AG
+rN
+1
+
+[38.78s frame 07-0038.78s.jpg]
+Positve
+Negative
+Gamma
+Gamma
+me
+\ 4
+1
+
+[44.32s frame 08-0044.32s.jpg]
+Positve
+Negative
+Gamma
+Gamma
+pe
+\ 4
+\
+tle
+|
+>
+1
+
+[49.86s frame 09-0049.86s.jpg]
+A+ Zone
+supply/demand
+volume profile
+GEX level
+GEX REGIME
+ua
+Ty
+>
+1
+
+[55.40s frame 10-0055.40s.jpg]
+A+ Zone
+supply/demand
+volume profile
+GEX level
+GEX REGIME
+>
+1
+
+[60.94s frame 11-0060.94s.jpg]
+A+ Zone
+supply/demand
+volume profile
+GEX level
+GEX REGIME
+Mit,
+Ty
+=
+1
+
+[66.48s frame 12-0066.48s.jpg]
+A+ Entry Checklist
+Drop Below
+ay
+@:
+\

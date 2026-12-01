@@ -1,0 +1,17 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:27:26.123466+00:00",
+  "language": "es",
+  "language_probability": 0.24207554757595062,
+  "duration": 11.0759375,
+  "segments": [
+    {
+      "start": 1.1,
+      "end": 3.1,
+      "text": "LAS TACONES",
+      "avg_logprob": -1.12,
+      "no_speech_prob": 0.577
+    }
+  ]
+}

@@ -1,0 +1,421 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "TRADING",
+          "confidence": 0.9381
+        },
+        {
+          "text": "Target: 1010 00 (1.48",
+          "confidence": 0.9384
+        },
+        {
+          "text": "%",
+          "confidence": 0.9198
+        },
+        {
+          "text": ") 101000 Amount 1375.8",
+          "confidence": 0.9281
+        },
+        {
+          "text": "Closed P&L: 7",
+          "confidence": 0.8213
+        },
+        {
+          "text": "10",
+          "confidence": 0.9697
+        },
+        {
+          "text": "ty: 0.372",
+          "confidence": 0.9527
+        },
+        {
+          "text": "—",
+          "confidence": 0.6796
+        },
+        {
+          "text": "——",
+          "confidence": 0.768
+        },
+        {
+          "text": "Stop: 671.90 (0.99%",
+          "confidence": 0.9481
+        },
+        {
+          "text": ") 67190 Amount: 759",
+          "confidence": 0.9234
+        }
+      ]
+    },
+    {
+      "seconds": 4.21,
+      "frame": "01-0004.21s.jpg",
+      "lines": [
+        {
+          "text": "mount 1",
+          "confidence": 0.9237
+        },
+        {
+          "text": "7.46360 A",
+          "confidence": 0.8364
+        },
+        {
+          "text": "60 (3 62",
+          "confidence": 0.9606
+        },
+        {
+          "text": "get 72.463",
+          "confidence": 0.8562
+        },
+        {
+          "text": "AGLINE",
+          "confidence": 0.9255
+        },
+        {
+          "text": "Qty 0.37",
+          "confidence": 0.8834
+        },
+        {
+          "text": "AS",
+          "confidence": 0.7299
+        },
+        {
+          "text": "Rati",
+          "confidence": 0.6363
+        },
+        {
+          "text": "9: 3-67",
+          "confidence": 0.6941
+        },
+        {
+          "text": "Closed",
+          "confidence": 0.7473
+        },
+        {
+          "text": "|",
+          "confidence": 0.7683
+        },
+        {
+          "text": "0 Amoun",
+          "confidence": 0.8684
+        },
+        {
+          "text": "99%) 6719",
+          "confidence": 0.9589
+        },
+        {
+          "text": "Sto",
+          "confidence": 0.8826
+        },
+        {
+          "text": "671.90 (0",
+          "confidence": 0.8218
+        }
+      ]
+    },
+    {
+      "seconds": 8.42,
+      "frame": "02-0008.42s.jpg",
+      "lines": [
+        {
+          "text": "Inputs",
+          "confidence": 0.9686
+        },
+        {
+          "text": "Style",
+          "confidence": 0.967
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9683
+        },
+        {
+          "text": "SETTINGS",
+          "confidence": 0.9643
+        },
+        {
+          "text": "Gh)",
+          "confidence": 0.657
+        },
+        {
+          "text": "TRADING",
+          "confidence": 0.9596
+        },
+        {
+          "text": "TAGLINE HERE",
+          "confidence": 0.9091
+        },
+        {
+          "text": "¥",
+          "confidence": 0.5552
+        },
+        {
+          "text": "ZigZag Length",
+          "confidence": 0.9393
+        },
+        {
+          "text": "Show Zigzag",
+          "confidence": 0.9661
+        },
+        {
+          "text": "Fib Factor for breakout confirmati\\n",
+          "confidence": 0.8889
+        },
+        {
+          "text": "Text Size",
+          "confidence": 0.9641
+        },
+        {
+          "text": "tiny v",
+          "confidence": 0.8333
+        },
+        {
+          "text": "Delete Old/Broken Boxes",
+          "confidence": 0.9411
+        },
+        {
+          "text": "BU-OB DISPLAY SETTINGS",
+          "confidence": 0.9535
+        },
+        {
+          "text": "Color Border Color CJ Text Color C}",
+          "confidence": 0.8713
+        },
+        {
+          "text": "BE-OB DISPLAY SETTINGS",
+          "confidence": 0.9525
+        },
+        {
+          "text": "Color Border Color [ ] Text Color (]",
+          "confidence": 0.8611
+        },
+        {
+          "text": "BU-BB & BU-MB DISPLAY SETTINGS",
+          "confidence": 0.931
+        },
+        {
+          "text": "Color Border Color Text Color",
+          "confidence": 0.9656
+        },
+        {
+          "text": "MICDIAV SETTINGS",
+          "confidence": 0.8479
+        }
+      ]
+    },
+    {
+      "seconds": 12.64,
+      "frame": "03-0012.64s.jpg",
+      "lines": [
+        {
+          "text": "Inputs",
+          "confidence": 0.968
+        },
+        {
+          "text": "Style",
+          "confidence": 0.9644
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9665
+        },
+        {
+          "text": "SETTINGS",
+          "confidence": 0.9663
+        },
+        {
+          "text": "TR DING",
+          "confidence": 0.9619
+        },
+        {
+          "text": "TAGLINE",
+          "confidence": 0.9498
+        },
+        {
+          "text": "ZigZag Length",
+          "confidence": 0.9418
+        },
+        {
+          "text": "Y) Show Zigzag",
+          "confidence": 0.8864
+        },
+        {
+          "text": "Fib Factor for breakout",
+          "confidence": 0.9464
+        },
+        {
+          "text": "‘on",
+          "confidence": 0.9456
+        },
+        {
+          "text": "Text Size",
+          "confidence": 0.9641
+        },
+        {
+          "text": "tiny v",
+          "confidence": 0.8366
+        },
+        {
+          "text": "Y) Delete",
+          "confidence": 0.8084
+        },
+        {
+          "text": "BU-OB DISP",
+          "confidence": 0.9221
+        },
+        {
+          "text": "Color",
+          "confidence": 0.9697
+        },
+        {
+          "text": "BE",
+          "confidence": 0.9628
+        },
+        {
+          "text": "Border Color",
+          "confidence": 0.9644
+        },
+        {
+          "text": "text cotor",
+          "confidence": 0.7939
+        },
+        {
+          "text": "STE EP",
+          "confidence": 0.9317
+        },
+        {
+          "text": "BU-BB & BU-MB DISPLAY SETTINGS",
+          "confidence": 0.9355
+        },
+        {
+          "text": "Color Border Color Text Color",
+          "confidence": 0.9668
+        },
+        {
+          "text": "RE BPR 2 RE AAR AV CETTINGS",
+          "confidence": 0.7661
+        }
+      ]
+    },
+    {
+      "seconds": 16.85,
+      "frame": "04-0016.85s.jpg",
+      "lines": [
+        {
+          "text": "TAGLINE HERE",
+          "confidence": 0.9123
+        },
+        {
+          "text": "|",
+          "confidence": 0.7946
+        },
+        {
+          "text": "Bu-OB",
+          "confidence": 0.9218
+        }
+      ]
+    },
+    {
+      "seconds": 21.06,
+      "frame": "05-0021.06s.jpg",
+      "lines": [
+        {
+          "text": "TRADING",
+          "confidence": 0.9596
+        },
+        {
+          "text": "TAGLINE HERE",
+          "confidence": 0.8913
+        },
+        {
+          "text": "Bu-OB",
+          "confidence": 0.915
+        },
+        {
+          "text": "Bu-OB",
+          "confidence": 0.6534
+        },
+        {
+          "text": "BLOCK",
+          "confidence": 0.8154
+        }
+      ]
+    },
+    {
+      "seconds": 25.27,
+      "frame": "06-0025.27s.jpg",
+      "lines": [
+        {
+          "text": "TR",
+          "confidence": 0.9625
+        },
+        {
+          "text": "TAGLINE HERE",
+          "confidence": 0.9171
+        },
+        {
+          "text": "NG",
+          "confidence": 0.9607
+        },
+        {
+          "text": "Target: 1866.02 (2.73%) 186602, Amount: 1666.",
+          "confidence": 0.9616
+        },
+        {
+          "text": "=. {-",
+          "confidence": 0.72
+        },
+        {
+          "text": "open P&L: 1380.34, Qty: 0.357",
+          "confidence": 0.8931
+        },
+        {
+          "text": "Risk/Reward Ratio: 2.67",
+          "confidence": 0.9517
+        },
+        {
+          "text": "©",
+          "confidence": 0.6428
+        },
+        {
+          "text": "|",
+          "confidence": 0.6194
+        },
+        {
+          "text": "|",
+          "confidence": 0.7185
+        },
+        {
+          "text": "O",
+          "confidence": 0.8189
+        },
+        {
+          "text": "Stop: 699.76 (1.03%) 69976, Amount: 750",
+          "confidence": 0.9641
+        },
+        {
+          "text": "Bu-OB",
+          "confidence": 0.9055
+        }
+      ]
+    },
+    {
+      "seconds": 29.48,
+      "frame": "07-0029.48s.jpg",
+      "lines": [
+        {
+          "text": "TAGLINE HERE",
+          "confidence": 0.8795
+        },
+        {
+          "text": "‘3",
+          "confidence": 0.7074
+        }
+      ]
+    }
+  ]
+}

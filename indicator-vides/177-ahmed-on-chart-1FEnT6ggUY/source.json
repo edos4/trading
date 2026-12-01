@@ -1,0 +1,24 @@
+{
+  "index": 177,
+  "creator": "Ahmed On Chart",
+  "url": "https://www.facebook.com/share/r/1FEnT6ggUY/",
+  "group": "8:51 AM (14)",
+  "directory": "177-ahmed-on-chart-1FEnT6ggUY",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:10:45.823858+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 1926054,
+    "sha256": "a1c52e8f95687d8cf3bf80d0503a6a5494e6538416db2196309aeed9fd4bce99",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:10:51.674956+00:00"
+  },
+  "title": "56K views · 740 reactions | Comment \"LIVE\" to get my Youtube Follow @ahmedonchart for more! | Ahmed On Chart",
+  "video_id": "1572907643944428",
+  "duration": 39.573,
+  "resolved_url": "https://m.facebook.com/watch/?v=1572907643944428&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.284060+00:00",
+  "review_method": "manual synthesis of the complete machine transcript and saved source material"
+}

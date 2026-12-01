@@ -1,0 +1,24 @@
+{
+  "index": 75,
+  "creator": "Robert Mitchell",
+  "url": "https://www.facebook.com/share/r/1E6kS4y3Vr/",
+  "group": "8:43 AM (14)",
+  "directory": "075-robert-mitchell-1E6kS4y3Vr",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 2,
+  "last_attempt_at": "2026-11-15T13:24:01.300765+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 1703240,
+    "sha256": "889385d2b2a38b0be51ec3e9b458320a2b5d69eedc35143a0a920b38f20881ca",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:24:05.006938+00:00"
+  },
+  "title": "42K views · 423 reactions | The Simple 1 Minute Scalping Method #stocks #trading #tradingstrategy #technicalanalysis | Robert Mitchell",
+  "video_id": "1103769698983562",
+  "duration": 85.402,
+  "resolved_url": "https://m.facebook.com/watch/?v=1103769698983562&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.253927+00:00",
+  "review_method": "manual synthesis of complete machine transcript and timestamped recognized chart text"
+}

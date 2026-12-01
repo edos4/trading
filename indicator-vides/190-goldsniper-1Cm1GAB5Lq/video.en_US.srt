@@ -1,0 +1,8 @@
+1
+00:00:02,161 --> 00:00:15,941
+Liquidity sweep. Order block.
+Bye. Stop loss.
+
+2
+00:00:16,661 --> 00:00:20,361
+Take profit.

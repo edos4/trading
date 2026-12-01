@@ -1,0 +1,16 @@
+{
+  "status": "verified",
+  "reviewed_at": "2026-11-16T06:39:48.886479+08:00",
+  "scope": "Writeup fidelity to the available local video evidence; not strategy validation or integration approval.",
+  "video_sha256": "a713c33180faa55e0fbaf8b9ec348254ed6c52c2fb161acb27209e891c30a2f9",
+  "writeup_sha256": "17371dd2072815fed01d96cf2e1a4cd1c3fd0eeaad745f6965c582a7e17053c5",
+  "evidence": [
+    "video.mp4",
+    "transcript.txt",
+    "frames/index.json",
+    "frames/contact-sheet.jpg",
+    "video.description"
+  ],
+  "method": "Compared the source-specific writeup with the complete saved speech transcript/caption and directly inspected timestamped video frames. Machine transcription uncertainty and missing strategy rules remain explicit.",
+  "review_notes": "Added readable displayed position details (sell size 1, 4416.057, IDR floating P&L) without treating them as verified fills or a reusable risk model."
+}

@@ -1,0 +1,24 @@
+{
+  "index": 290,
+  "creator": "Trade_the_forex",
+  "url": "https://www.facebook.com/share/r/1MEcVeAk1m/",
+  "group": "9:09 AM (18)",
+  "directory": "290-trade-the-forex-1MEcVeAk1m",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:15:25.307770+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 330967,
+    "sha256": "33192936ce6909e81614c52a991161a696a558180584777dab4e3cc7876e129a",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:15:31.011542+00:00"
+  },
+  "title": "7.1K reactions · 136 shares | Today's Episode! (Ep. 64 out of 500) #forex #technicalanalysis #wallstreet #tradingcommunity #finance | Trade_the_forex",
+  "video_id": "1026895519790557",
+  "duration": 9.7,
+  "resolved_url": "https://m.facebook.com/watch/?v=1026895519790557&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.314230+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

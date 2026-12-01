@@ -1,0 +1,146 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+SYMMETRICAL TRIANGLE
+wntrend
+|
+iN
+Breakout
+re
+|
+Bearist
+|
+Bearish Pressure Indication
+Stoch. RSI:
+SO
+=
+\
+Symmetrical
+riangle
+
+[0.95s frame 01-0000.95s.jpg]
+TRIANGLE
+: |
+Breakout
+iN
+‘etest
+|
+|
+Bearist
+|
+Bearish Pressure Indication
+Stoch. RSI:
+Symmetrical
+riangle
+
+[1.90s frame 02-0001.90s.jpg]
+\. SYMMETRICAL TRIANGLE
+Triangle
+|
+4
+iN
+‘etest
+Breakout
+re
+|
+Bearist
+|
+Bearish Pressure Indication
+Stoch. RSI:
+OO
+\
+Symmetrical
+riangle
+
+[2.85s frame 03-0002.85s.jpg]
+\. SYMMETRICAL TRIANGLE
+Triangle
+|
+4
+iN
+‘etest
+Breakout
+re
+|
+Bearist
+|
+Bearish Pressure Indication
+Stoch. RSI:
+OO
+\
+Symmetrical
+riangle
+
+[3.80s frame 04-0003.80s.jpg]
+\. SYMMETRICAL TRIANGLE
+Triangle
+|
+4
+iN
+‘etest
+Breakout
+re
+|
+Bearist
+|
+Bearish Pressure Indication
+Stoch. RSI:
+OO
+\
+Symmetrical
+riangle
+
+[4.75s frame 05-0004.75s.jpg]
+\. SYMMETRICAL TRIANGLE
+Triangle
+4
+1 hi |
+Breakout
+iN
+‘etest
+|
+|
+Bearist
+Bearish Pressure Indication
+Stoch. RSI:
+OO
+=
+Symmetrical
+riangle
+\
+
+[5.70s frame 06-0005.70s.jpg]
+TRIANGLE
+Tri
+iangle
+Confluence’
+: |
+Breakout
+iN
+‘i
+|
+|
+Bearist
+Bearish Pressure Indication
+Stoch. RSI:
+= ei
+Symmetrical
+riangle
+
+[6.65s frame 07-0006.65s.jpg]
+TRIANGLE
+Tri
+iangle
+Confluence’
+: |
+Breakout
+iN
+‘i
+|
+|
+Bearist
+Bearish Pressure Indication
+Stoch. RSI:
+= ei
+Symmetrical
+riangle

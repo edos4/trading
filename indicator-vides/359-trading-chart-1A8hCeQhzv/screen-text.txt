@@ -1,0 +1,149 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+oo
+00
+@ Aler
+second
+etherUS
+7 H25250.00 L21351
+0.44
+245
+5 seconds
+10 seconds
+15 seconds
+30 seconds
+1 minute
+3 minutes
+5 minutes
+15 minutes
+30 minutes
+45 minutes
+1 hour
+i
+ah
+2 hours
+TRADING
+TAGLINE HERE
+3 hours
+ct
+4 hours
+Jul
+1 day
+M 3M 6
+eo
+ee
+ener
+v
+a4
+Tradino Panel
+
+[3.33s frame 01-0003.33s.jpg]
+FACM
+551 H1.19551 L1.19551 C1.19551 0.00000 (0.00%)
+1-minute
+TRADING
+Lots of detail
+TAGLINE HERE
+Lots of
+p
+ortunities
+(can be goo
+or bad depending on
+trading costs and profitability of
+the strategy)
+Can look erratic
+
+[6.65s frame 02-0006.65s.jpg]
+10009 ( )
+|
+V | i a
+5-minute
+TRADING
+TAGLINE HERE
+rtunitie
+Les
+make qu ality tr ades with less
+ratic looking - some may find it
+
+[9.98s frame 03-0009.98s.jpg]
+30 seconds
+1 minute
+3 minutes
+5 minutes
+15 minutes
+30 minutes
+45 minutes
+1 hour
+a*
+2 hours
+Gay
+3 hours
+TRADING
+TAGLINE HERE
+Oct
+4 hours
+I
+FRAMES
+1 day ¥
+»)
+IM 3M 6
+Screener
+14 manth
+
+[13.30s frame 04-0013.30s.jpg]
+30 seconds
+TES
+1 minute
+3 minutes
+5 minutes
+15 minutes
+30 minutes
+45 minutes
+i
+1 hour
+2 hours
+a
+3 hours
+TRADING
+TAGLINE HERE
+Oct
+4 hours
+AY
+1 day
+D 1M 3M 6
+1 week
+Screener
+w
+4 manth
+
+[16.63s frame 05-0016.63s.jpg]
+10 seconds
+15 seconds
+30 seconds
+|
+f
+3 minutes
+5 minutes
+if
+15 minutes
+30 minutes
+45 minutes
+TRADING
+TAGLINE HERE
+|
+1 hour
+MINUTES
+2 hours
+3 hours
+4 hours
+
+[19.96s frame 06-0019.96s.jpg]
+so
+|
+Lat
+ly
+TRADING
+TAGLINE HERE
+
+[23.28s frame 07-0023.28s.jpg]

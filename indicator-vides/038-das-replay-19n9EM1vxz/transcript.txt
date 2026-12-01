@@ -1,0 +1,19 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0002.88] Claude just turned every trader into a quant.
+[0002.88–0004.36] Well, at least that's what everyone's saying.
+[0004.36–0006.96] First, add a dash replay MCP server to Claude.
+[0006.96–0008.32] This is gonna allow Claude to analyze
+[0008.32–0010.16] a bunch of market data at scale.
+[0010.16–0012.24] Then prompt Claude to use the MCP server
+[0012.24–0014.28] to create your own trading strategy.
+[0014.28–0016.20] Claude's gonna build the strategy right in front of you
+[0016.20–0017.92] so you're gonna see it come to life.
+[0017.92–0018.76] Once Claude's finished,
+[0018.76–0020.20] you can open up the Pine Script Editor
+[0020.20–0022.64] inside of Dash Replay to make any changes to the code
+[0022.64–0024.96] and even run your strategy on a manual chart.
+[0024.96–0026.44] Finally, you can back test your strategy
+[0026.44–0027.64] in a forward testing environment,
+[0027.64–0028.48] which means you can replay
+[0028.48–0033.60] stock forks for future down to the tick and even order flow level with this strategy comment replay
+[0033.60–0035.60] I'll show you how to do it

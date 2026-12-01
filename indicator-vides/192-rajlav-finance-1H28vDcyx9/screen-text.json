@@ -1,0 +1,85 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "LIQUIDITY",
+          "confidence": 0.9581
+        },
+        {
+          "text": "SWEEP",
+          "confidence": 0.9579
+        },
+        {
+          "text": "LIQUIDITY SWEEP",
+          "confidence": 0.9689
+        },
+        {
+          "text": "if\"",
+          "confidence": 0.5983
+        }
+      ]
+    },
+    {
+      "seconds": 2.18,
+      "frame": "01-0002.18s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 4.36,
+      "frame": "02-0004.36s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 6.54,
+      "frame": "03-0006.54s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 8.71,
+      "frame": "04-0008.71s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 10.89,
+      "frame": "05-0010.89s.jpg",
+      "lines": [
+        {
+          "text": "InN",
+          "confidence": 0.6414
+        },
+        {
+          "text": "A",
+          "confidence": 0.946
+        },
+        {
+          "text": "if\"",
+          "confidence": 0.6508
+        }
+      ]
+    },
+    {
+      "seconds": 13.07,
+      "frame": "06-0013.07s.jpg",
+      "lines": [
+        {
+          "text": "if\"",
+          "confidence": 0.6165
+        }
+      ]
+    },
+    {
+      "seconds": 15.25,
+      "frame": "07-0015.25s.jpg",
+      "lines": [
+        {
+          "text": "if\"",
+          "confidence": 0.5788
+        }
+      ]
+    }
+  ]
+}

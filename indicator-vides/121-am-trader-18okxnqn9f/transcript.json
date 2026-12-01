@@ -1,0 +1,2061 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:15:00.248861+00:00",
+  "language": "en",
+  "language_probability": 0.9987506866455078,
+  "duration": 1118.6691875,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.92,
+      "text": "Trading gold can be incredibly rewarding when you have the right strategies.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.03
+    },
+    {
+      "start": 3.92,
+      "end": 8.24,
+      "text": "In this video I'm going to share four highly profitable gold trading strategies that can be used",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.03
+    },
+    {
+      "start": 8.24,
+      "end": 14.32,
+      "text": "for scalping, day trading, and swing trading. These aren't just theories, they're practical setups",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.03
+    },
+    {
+      "start": 14.32,
+      "end": 18.56,
+      "text": "designed to help you take advantage of gold's volatility. By the end of this video you'll have",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.03
+    },
+    {
+      "start": 18.56,
+      "end": 24.0,
+      "text": "a clear roadmap to trade gold more effectively and confidently. Let's begin with the first",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.03
+    },
+    {
+      "start": 24.0,
+      "end": 30.56,
+      "text": "strategy. The stop-hunt trading strategy. Before we dive in, let's clarify what a stop-hunt is.",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.191
+    },
+    {
+      "start": 31.28,
+      "end": 36.0,
+      "text": "Look at this chart. You've identified a clear support level where the price has bounced off",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.191
+    },
+    {
+      "start": 36.0,
+      "end": 42.24,
+      "text": "multiple times, making it a key area that catches everyone's attention. Now, look at what happened",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.191
+    },
+    {
+      "start": 42.24,
+      "end": 47.6,
+      "text": "next. The price approaches that level again. You expect to bounce and place your trade,",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.191
+    },
+    {
+      "start": 47.6,
+      "end": 51.44,
+      "text": "but instead of bouncing, the market pushes just enough to hit your stop loss,",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.191
+    },
+    {
+      "start": 51.44,
+      "end": 55.4,
+      "text": "loss, only to reverse right after.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.185
+    },
+    {
+      "start": 55.4,
+      "end": 60.16,
+      "text": "Institutions do this on purpose to hunt stop-loss orders, gather liquidity, and drive the market",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.185
+    },
+    {
+      "start": 60.16,
+      "end": 63.08,
+      "text": "in their intended direction.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.185
+    },
+    {
+      "start": 63.08,
+      "end": 67.12,
+      "text": "The key to leveraging this strategy is to think like the institutions.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.185
+    },
+    {
+      "start": 67.12,
+      "end": 71.08,
+      "text": "Start by identifying an obvious key level, a support or resistance level that stands",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.185
+    },
+    {
+      "start": 71.08,
+      "end": 72.56,
+      "text": "out on the chart.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.185
+    },
+    {
+      "start": 72.56,
+      "end": 74.52,
+      "text": "Why obvious?",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.185
+    },
+    {
+      "start": 74.52,
+      "end": 78.52,
+      "text": "Because the more traders focus on a level, the more stop-loss orders accumulate around",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.185
+    },
+    {
+      "start": 78.52,
+      "end": 82.32,
+      "text": "it, making it a prime target for a stop hunt.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.251
+    },
+    {
+      "start": 82.32,
+      "end": 84.88,
+      "text": "For instance, look at this chart.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.251
+    },
+    {
+      "start": 84.88,
+      "end": 89.24,
+      "text": "The price touched a resistance level several times, making it an attractive area for retail",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.251
+    },
+    {
+      "start": 89.24,
+      "end": 92.48,
+      "text": "traders to place their stop losses just above it.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.251
+    },
+    {
+      "start": 92.48,
+      "end": 93.6,
+      "text": "Patience is key.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.251
+    },
+    {
+      "start": 93.6,
+      "end": 97.72,
+      "text": "Wait for the price to break through the obvious level and then close below it.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.251
+    },
+    {
+      "start": 97.72,
+      "end": 100.44,
+      "text": "This fake breakout is the stop hunt.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.251
+    },
+    {
+      "start": 100.44,
+      "end": 105.84,
+      "text": "It lures traders into thinking the market is reversing but in reality it's a trap.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.251
+    },
+    {
+      "start": 105.84,
+      "end": 107.72,
+      "text": "Here's where your edge comes in.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.251
+    },
+    {
+      "start": 107.72,
+      "end": 111.44,
+      "text": "Instead of reacting emotionally, you zoom out to see the bigger picture.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.097
+    },
+    {
+      "start": 111.44,
+      "end": 113.42,
+      "text": "Switch to a higher time frame.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.097
+    },
+    {
+      "start": 113.42,
+      "end": 117.12,
+      "text": "In this example, we're working on the 5 minute chart, so the higher time frame is the hourly",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.097
+    },
+    {
+      "start": 117.12,
+      "end": 118.72,
+      "text": "chart.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.097
+    },
+    {
+      "start": 118.72,
+      "end": 121.28,
+      "text": "This step is crucial.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.097
+    },
+    {
+      "start": 121.28,
+      "end": 125.48,
+      "text": "Institutions often align their moves with the overall trend visible on higher time frames.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.097
+    },
+    {
+      "start": 125.48,
+      "end": 129.92,
+      "text": "For example, if the hourly chart shows a downtrend, the stop-hunt at resistance is likely",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.097
+    },
+    {
+      "start": 129.92,
+      "end": 133.08,
+      "text": "a setup for the market to continue downward.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.097
+    },
+    {
+      "start": 133.08,
+      "end": 138.2,
+      "text": "This alignment gives you confidence to follow the institutions rather than fight them.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.056
+    },
+    {
+      "start": 138.2,
+      "end": 143.12,
+      "text": "As you can see, on the hourly chart, the market is clearly trending down, so institutions",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.056
+    },
+    {
+      "start": 143.12,
+      "end": 146.56,
+      "text": "are selling and are willing to drive the market downward.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.056
+    },
+    {
+      "start": 146.56,
+      "end": 149.08,
+      "text": "Let's return to the 5 minute time frame.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.056
+    },
+    {
+      "start": 149.08,
+      "end": 152.88,
+      "text": "This stop hunt is only a trap to take retail traders money and then continue in the",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.056
+    },
+    {
+      "start": 152.88,
+      "end": 154.36,
+      "text": "downtrend.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.056
+    },
+    {
+      "start": 154.36,
+      "end": 157.56,
+      "text": "Now, how do you trade this setup?",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.056
+    },
+    {
+      "start": 157.56,
+      "end": 160.92,
+      "text": "You place your entry at the close of the candle that created the stop hunt, set",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.056
+    },
+    {
+      "start": 160.92,
+      "end": 166.16,
+      "text": "a stop loss above the candle wick and target the next level. Before taking the trade, always",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.031
+    },
+    {
+      "start": 166.16,
+      "end": 173.5,
+      "text": "make sure the trade offers a 2 to 1 reward to risk ratio.",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.031
+    },
+    {
+      "start": 173.5,
+      "end": 177.86,
+      "text": "Let's look at another example, this time at a support level. Here's the setup. The",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.031
+    },
+    {
+      "start": 177.86,
+      "end": 181.86,
+      "text": "price has bounced off a strong support level multiple times, making it a clear buying",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.031
+    },
+    {
+      "start": 181.86,
+      "end": 185.92,
+      "text": "zone for retail traders. Naturally, stop losses are placed just below this level",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.031
+    },
+    {
+      "start": 185.92,
+      "end": 191.26,
+      "text": "to protect their positions. Now, here comes the trap. Institutions push the price",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.031
+    },
+    {
+      "start": 191.26,
+      "end": 195.76,
+      "text": "price just below the support level, triggering those stop losses and grabbing liquidity.",
+      "avg_logprob": -0.145,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 195.76,
+      "end": 200.68,
+      "text": "The market then quickly closes back above the level. That's your confirmation.",
+      "avg_logprob": -0.145,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 200.68,
+      "end": 206.2,
+      "text": "The stop-hunt is done, and the institutions are ready to drive the price higher.",
+      "avg_logprob": -0.145,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 206.2,
+      "end": 209.8,
+      "text": "Let's check if the trade set up on the lower time frame aligns with the higher time frame",
+      "avg_logprob": -0.145,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 209.8,
+      "end": 213.96,
+      "text": "by looking at the hourly chart. As you can see on the hourly chart, the market",
+      "avg_logprob": -0.145,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 213.96,
+      "end": 218.76,
+      "text": "is trending upwards. Here, the market broke a resistance level, which then became",
+      "avg_logprob": -0.145,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 218.76,
+      "end": 223.76,
+      "text": "support. The price pulled back to retest this level and got rejected, indicating that",
+      "avg_logprob": -0.152,
+      "no_speech_prob": 0.484
+    },
+    {
+      "start": 223.76,
+      "end": 228.26,
+      "text": "the market is likely to make another move upwards. This confirms that the higher timeframe",
+      "avg_logprob": -0.152,
+      "no_speech_prob": 0.484
+    },
+    {
+      "start": 228.26,
+      "end": 231.48,
+      "text": "aligns with our trade setup signal on the lower timeframe.",
+      "avg_logprob": -0.152,
+      "no_speech_prob": 0.484
+    },
+    {
+      "start": 231.48,
+      "end": 237.4,
+      "text": "Now, let's return to the 5 minute chart. Here's how you trade it. Place your buy",
+      "avg_logprob": -0.152,
+      "no_speech_prob": 0.484
+    },
+    {
+      "start": 237.4,
+      "end": 241.96,
+      "text": "entry at the close of the candle that created the false breakout at the support level.",
+      "avg_logprob": -0.152,
+      "no_speech_prob": 0.484
+    },
+    {
+      "start": 241.96,
+      "end": 246.52,
+      "text": "Set your stop loss just below the support level. Target the next resistance level,",
+      "avg_logprob": -0.152,
+      "no_speech_prob": 0.484
+    },
+    {
+      "start": 246.52,
+      "end": 253.12,
+      "text": "ensuring at least a 2 to 1 reward to risk ratio.",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.138
+    },
+    {
+      "start": 253.12,
+      "end": 256.6,
+      "text": "What if I told you there's a way to catch market reversals before they happen, using",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.138
+    },
+    {
+      "start": 256.6,
+      "end": 259.12,
+      "text": "a simple but powerful tool?",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.138
+    },
+    {
+      "start": 259.12,
+      "end": 263.8,
+      "text": "This is where divergence trading with the relative strength index indicator comes in.",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.138
+    },
+    {
+      "start": 263.8,
+      "end": 267.7,
+      "text": "And to make it even better, I'll show you how to supercharge this strategy by combining",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.138
+    },
+    {
+      "start": 267.7,
+      "end": 270.0,
+      "text": "it with smart money concepts.",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.138
+    },
+    {
+      "start": 270.0,
+      "end": 272.4,
+      "text": "Let's dive in.",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.138
+    },
+    {
+      "start": 272.4,
+      "end": 276.68,
+      "text": "Divergence is like the market revealing its secrets when price moves in one direction,",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.138
+    },
+    {
+      "start": 276.68,
+      "end": 280.6,
+      "text": "But your RSI indicator tells a completely different story.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.072
+    },
+    {
+      "start": 280.6,
+      "end": 285.56,
+      "text": "This contradiction is often the first clue that a reversal might be on the way.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.072
+    },
+    {
+      "start": 285.56,
+      "end": 289.12,
+      "text": "There are two types of divergence, bullish divergence.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.072
+    },
+    {
+      "start": 289.12,
+      "end": 293.22,
+      "text": "The price makes lower lows, but the RSI makes higher lows.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.072
+    },
+    {
+      "start": 293.22,
+      "end": 298.48,
+      "text": "This signals that the downtrend is losing strength and an upward reversal could be near.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.072
+    },
+    {
+      "start": 298.48,
+      "end": 299.56,
+      "text": "Pro tip.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.072
+    },
+    {
+      "start": 299.56,
+      "end": 305.12,
+      "text": "When connecting the lower lows, always use the bodies of the candles, not the wicks.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.072
+    },
+    {
+      "start": 305.12,
+      "end": 307.96,
+      "text": "The second type is the bearish divergence.",
+      "avg_logprob": -0.09,
+      "no_speech_prob": 0.046
+    },
+    {
+      "start": 307.96,
+      "end": 311.92,
+      "text": "The price makes higher highs, but the RSI makes lower highs.",
+      "avg_logprob": -0.09,
+      "no_speech_prob": 0.046
+    },
+    {
+      "start": 311.92,
+      "end": 318.12,
+      "text": "This indicates that the uptrend is losing momentum, and a downward reversal is likely.",
+      "avg_logprob": -0.09,
+      "no_speech_prob": 0.046
+    },
+    {
+      "start": 318.12,
+      "end": 322.24,
+      "text": "The beauty of divergence lies in the RSI's ability to expose hidden momentum shifts that",
+      "avg_logprob": -0.09,
+      "no_speech_prob": 0.046
+    },
+    {
+      "start": 322.24,
+      "end": 326.08,
+      "text": "price action alone might not reveal.",
+      "avg_logprob": -0.09,
+      "no_speech_prob": 0.046
+    },
+    {
+      "start": 326.08,
+      "end": 328.76,
+      "text": "Let me show you how to trade this strategy.",
+      "avg_logprob": -0.09,
+      "no_speech_prob": 0.046
+    },
+    {
+      "start": 328.76,
+      "end": 332.28,
+      "text": "As you can see, the market is making a lower low on the price chart, while",
+      "avg_logprob": -0.09,
+      "no_speech_prob": 0.046
+    },
+    {
+      "start": 332.28,
+      "end": 337.32,
+      "text": "the RSI indicator is showing a higher low. This is a clear bullish divergence, signaling",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 337.32,
+      "end": 341.44,
+      "text": "that the downtrend is losing momentum and the market is likely to move upward.",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 341.44,
+      "end": 347.16,
+      "text": "Now, let's switch to the hourly timeframe. Here, the market is clearly trending upward.",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 347.16,
+      "end": 351.16,
+      "text": "As you can see, the market is making impulsive moves followed by retracements, which are",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 351.16,
+      "end": 355.8,
+      "text": "pullbacks. According to market structure, this pullback is likely to be followed by",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 355.8,
+      "end": 361.12,
+      "text": "another impulsive move. This confirms the signal from our 5 minute timeframe divergence",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 361.12,
+      "end": 365.44,
+      "text": "and gives us the confidence to take this setup seriously.",
+      "avg_logprob": -0.161,
+      "no_speech_prob": 0.043
+    },
+    {
+      "start": 365.44,
+      "end": 367.88,
+      "text": "Now let's return to the 5 minutes chart.",
+      "avg_logprob": -0.161,
+      "no_speech_prob": 0.043
+    },
+    {
+      "start": 367.88,
+      "end": 370.96,
+      "text": "You can place your buy entry at the close of the engulfing bar.",
+      "avg_logprob": -0.161,
+      "no_speech_prob": 0.043
+    },
+    {
+      "start": 370.96,
+      "end": 374.0,
+      "text": "Set your stop-loss few pips below the engulfing bar.",
+      "avg_logprob": -0.161,
+      "no_speech_prob": 0.043
+    },
+    {
+      "start": 374.0,
+      "end": 383.48,
+      "text": "Finally, aim for the next resistance level, ensuring at least a 2-1 reward to risk ratio.",
+      "avg_logprob": -0.161,
+      "no_speech_prob": 0.043
+    },
+    {
+      "start": 383.48,
+      "end": 386.6,
+      "text": "Now what if we could make this strategy even more powerful?",
+      "avg_logprob": -0.161,
+      "no_speech_prob": 0.043
+    },
+    {
+      "start": 386.6,
+      "end": 390.24,
+      "text": "By combining divergence with smart money concepts, you can take your trading to the",
+      "avg_logprob": -0.161,
+      "no_speech_prob": 0.043
+    },
+    {
+      "start": 390.24,
+      "end": 392.44,
+      "text": "next level.",
+      "avg_logprob": -0.161,
+      "no_speech_prob": 0.043
+    },
+    {
+      "start": 392.44,
+      "end": 394.52,
+      "text": "Here's the enhanced approach.",
+      "avg_logprob": -0.161,
+      "no_speech_prob": 0.043
+    },
+    {
+      "start": 394.52,
+      "end": 400.12,
+      "text": "Divergence with key levels. Look for divergence near clear support or resistance levels. These",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.087
+    },
+    {
+      "start": 400.12,
+      "end": 406.12,
+      "text": "levels act as magnets for price and increase the likelihood of a strong reaction.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.087
+    },
+    {
+      "start": 406.12,
+      "end": 411.36,
+      "text": "Then look for a liquidity sweep. Before the market reverses, institutions often create",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.087
+    },
+    {
+      "start": 411.36,
+      "end": 416.4,
+      "text": "a fake breakout, pushing the price just beyond a key level to trigger stop losses.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.087
+    },
+    {
+      "start": 416.4,
+      "end": 420.08,
+      "text": "This move gathers liquidity for the next big move.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.087
+    },
+    {
+      "start": 420.08,
+      "end": 422.92,
+      "text": "Let's break it down with a real example.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.089
+    },
+    {
+      "start": 422.92,
+      "end": 427.36,
+      "text": "The price approaches a clear resistance level, breaks above it, and then quickly closes back",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.089
+    },
+    {
+      "start": 427.36,
+      "end": 428.8,
+      "text": "below.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.089
+    },
+    {
+      "start": 428.8,
+      "end": 432.76,
+      "text": "This is a classic liquidity sweep, where smart money traps retail traders and grabs their",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.089
+    },
+    {
+      "start": 432.76,
+      "end": 434.28,
+      "text": "stop losses.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.089
+    },
+    {
+      "start": 434.28,
+      "end": 438.6,
+      "text": "Now, check the RSI, it shows bearish divergence.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.089
+    },
+    {
+      "start": 438.6,
+      "end": 442.48,
+      "text": "While the price made a higher higher, the RSI made a lower high.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.089
+    },
+    {
+      "start": 442.48,
+      "end": 446.44,
+      "text": "This confirms a divergence between the price and the RSI indicator.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.089
+    },
+    {
+      "start": 446.44,
+      "end": 450.96,
+      "text": "Now we have two important factors to consider for a selling trade opportunity.",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 450.96,
+      "end": 455.34,
+      "text": "We have an obvious resistance level, and a liquidity sweep that occurred to trap retail",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 455.34,
+      "end": 457.36,
+      "text": "traders which is a sell signal.",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 457.36,
+      "end": 462.48,
+      "text": "We also have RSI divergence, which serves as another sell signal.",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 462.48,
+      "end": 464.92,
+      "text": "Now switch to the hourly chart.",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 464.92,
+      "end": 469.04,
+      "text": "As you can see, the higher time frame is showing a range, and the market was rejected",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 469.04,
+      "end": 471.08,
+      "text": "from this supply zone.",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 471.08,
+      "end": 475.2,
+      "text": "This suggests that the market may continue to move downward slightly, providing an opportunity",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 475.2,
+      "end": 478.0,
+      "text": "to profit on the 5 minute time frame.",
+      "avg_logprob": -0.172,
+      "no_speech_prob": 0.078
+    },
+    {
+      "start": 478.0,
+      "end": 481.96,
+      "text": "So let's return to the 5 minute chart to take this trade.",
+      "avg_logprob": -0.172,
+      "no_speech_prob": 0.078
+    },
+    {
+      "start": 481.96,
+      "end": 484.48,
+      "text": "Here's how to trade it.",
+      "avg_logprob": -0.172,
+      "no_speech_prob": 0.078
+    },
+    {
+      "start": 484.48,
+      "end": 488.52,
+      "text": "Place your entry at the close of the candle that close below the resistance level.",
+      "avg_logprob": -0.172,
+      "no_speech_prob": 0.078
+    },
+    {
+      "start": 488.52,
+      "end": 491.64,
+      "text": "Set your stop loss just above the wick of the candle.",
+      "avg_logprob": -0.172,
+      "no_speech_prob": 0.078
+    },
+    {
+      "start": 491.64,
+      "end": 496.04,
+      "text": "Aim for the next support level, ensuring at least a 2 to 1 reward to risk ratio.",
+      "avg_logprob": -0.172,
+      "no_speech_prob": 0.078
+    },
+    {
+      "start": 496.04,
+      "end": 503.9,
+      "text": "Let's dive into the last strategy, trend line trading.",
+      "avg_logprob": -0.172,
+      "no_speech_prob": 0.078
+    },
+    {
+      "start": 503.9,
+      "end": 507.64,
+      "text": "Trend lines are key levels formed in trending markets and they're invaluable for spotting",
+      "avg_logprob": -0.172,
+      "no_speech_prob": 0.078
+    },
+    {
+      "start": 507.64,
+      "end": 510.24,
+      "text": "high probability trading opportunities.",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 510.24,
+      "end": 511.24,
+      "text": "Why?",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 511.24,
+      "end": 514.52,
+      "text": "Because when the price interacts with these levels, it often creates setups with a high",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 514.52,
+      "end": 516.68,
+      "text": "win rate.",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 516.68,
+      "end": 521.64,
+      "text": "When trading with trend lines, there are two primary patterns to watch for.",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 521.64,
+      "end": 522.84,
+      "text": "Continuation pattern.",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 522.84,
+      "end": 526.2,
+      "text": "This occurs when the price touches the trend line and bounces back in the direction of",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 526.2,
+      "end": 530.32,
+      "text": "the trend, signalling a continuation.",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 530.32,
+      "end": 531.32,
+      "text": "Breakout pattern.",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 531.32,
+      "end": 534.6,
+      "text": "This happens when the price breaks through the trend line, indicating a potential",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 534.6,
+      "end": 538.4,
+      "text": "reversal or shift in the trend's direction.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.166
+    },
+    {
+      "start": 538.4,
+      "end": 543.32,
+      "text": "One of the most common challenges for traders is figuring out how to draw trend lines accurately.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.166
+    },
+    {
+      "start": 543.32,
+      "end": 547.36,
+      "text": "Should you connect the wicks, the candle closers, or the candle bodies?",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.166
+    },
+    {
+      "start": 547.36,
+      "end": 552.04,
+      "text": "The answer, draw them in a way that captures the most touches possible.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.166
+    },
+    {
+      "start": 552.04,
+      "end": 553.56,
+      "text": "Let me walk you through it.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.166
+    },
+    {
+      "start": 553.56,
+      "end": 556.96,
+      "text": "On this chart, we spot an uptrend where the price is making higher highs and higher",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.166
+    },
+    {
+      "start": 556.96,
+      "end": 557.96,
+      "text": "lows.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.166
+    },
+    {
+      "start": 557.96,
+      "end": 561.48,
+      "text": "To draw the trend line, place it below the trend to connect as many touch points",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.166
+    },
+    {
+      "start": 561.48,
+      "end": 563.16,
+      "text": "as possible.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.166
+    },
+    {
+      "start": 563.16,
+      "end": 566.68,
+      "text": "And then, adjust the line to a line with the price action while keeping it as clean",
+      "avg_logprob": -0.173,
+      "no_speech_prob": 0.027
+    },
+    {
+      "start": 566.68,
+      "end": 568.2,
+      "text": "as possible.",
+      "avg_logprob": -0.173,
+      "no_speech_prob": 0.027
+    },
+    {
+      "start": 568.2,
+      "end": 571.44,
+      "text": "Notice that some candles might overlap the trend line, while others may not touch it",
+      "avg_logprob": -0.173,
+      "no_speech_prob": 0.027
+    },
+    {
+      "start": 571.44,
+      "end": 572.44,
+      "text": "at all.",
+      "avg_logprob": -0.173,
+      "no_speech_prob": 0.027
+    },
+    {
+      "start": 572.44,
+      "end": 576.6,
+      "text": "That's completely fine, treat the trend line as a general zone, similar to support",
+      "avg_logprob": -0.173,
+      "no_speech_prob": 0.027
+    },
+    {
+      "start": 576.6,
+      "end": 578.12,
+      "text": "and resistance.",
+      "avg_logprob": -0.173,
+      "no_speech_prob": 0.027
+    },
+    {
+      "start": 578.12,
+      "end": 583.92,
+      "text": "Okay, here, the market is in a downtrend, forming lower highs and lower lows.",
+      "avg_logprob": -0.173,
+      "no_speech_prob": 0.027
+    },
+    {
+      "start": 583.92,
+      "end": 585.72,
+      "text": "To draw the trend line.",
+      "avg_logprob": -0.173,
+      "no_speech_prob": 0.027
+    },
+    {
+      "start": 585.72,
+      "end": 589.32,
+      "text": "Place it above the trend, and adjust it to get the maximum number of touches.",
+      "avg_logprob": -0.173,
+      "no_speech_prob": 0.027
+    },
+    {
+      "start": 589.32,
+      "end": 595.44,
+      "text": "Remember, the goal is to make the trend line practical and effective, not perfect.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 595.44,
+      "end": 600.24,
+      "text": "Now that you know how to draw trend lines, let's use them to find reliable trade setups.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 600.24,
+      "end": 603.22,
+      "text": "Our strategy is based on the following steps.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 603.22,
+      "end": 607.52,
+      "text": "Identify the trend, wait for a confirmation signal, check the higher time frame, and",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 607.52,
+      "end": 610.2,
+      "text": "if everything aligns pull the trigger.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 610.2,
+      "end": 612.62,
+      "text": "Let me break it down for you.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 612.62,
+      "end": 615.6,
+      "text": "In this example, the market is trending upwards.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 615.6,
+      "end": 618.64,
+      "text": "We've drawn our trend line below the price action.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 618.64,
+      "end": 621.44,
+      "text": "Now we wait for the price to approach the trend line.",
+      "avg_logprob": -0.079,
+      "no_speech_prob": 0.03
+    },
+    {
+      "start": 621.44,
+      "end": 626.32,
+      "text": "As expected, the market touched the trend line, broke below it, and then closed above",
+      "avg_logprob": -0.079,
+      "no_speech_prob": 0.03
+    },
+    {
+      "start": 626.32,
+      "end": 629.54,
+      "text": "it, forming an engulfing candlestick pattern.",
+      "avg_logprob": -0.079,
+      "no_speech_prob": 0.03
+    },
+    {
+      "start": 629.54,
+      "end": 633.28,
+      "text": "What happened here is that the market triggered the stop-loss orders of retail traders who",
+      "avg_logprob": -0.079,
+      "no_speech_prob": 0.03
+    },
+    {
+      "start": 633.28,
+      "end": 637.96,
+      "text": "wanted to join the uptrend and then closed strongly above the trend line, trapping traders",
+      "avg_logprob": -0.079,
+      "no_speech_prob": 0.03
+    },
+    {
+      "start": 637.96,
+      "end": 640.32,
+      "text": "who thought it was a breakout.",
+      "avg_logprob": -0.079,
+      "no_speech_prob": 0.03
+    },
+    {
+      "start": 640.32,
+      "end": 644.36,
+      "text": "This is called a liquidity sweep, indicating that the retracement move is over and",
+      "avg_logprob": -0.079,
+      "no_speech_prob": 0.03
+    },
+    {
+      "start": 644.36,
+      "end": 647.88,
+      "text": "the impulsive move is likely to begin.",
+      "avg_logprob": -0.079,
+      "no_speech_prob": 0.03
+    },
+    {
+      "start": 647.88,
+      "end": 651.92,
+      "text": "Once we're trading on the 5-minute chart, it's essential to confirm the trend by zooming",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 651.92,
+      "end": 653.92,
+      "text": "out to the hourly chart.",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 653.92,
+      "end": 656.76,
+      "text": "On the hourly chart, we see that the market is ranging.",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 656.76,
+      "end": 661.88,
+      "text": "Here, the market performed a liquidity sweep at this support level, which represents sell-side",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 661.88,
+      "end": 663.36,
+      "text": "liquidity.",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 663.36,
+      "end": 668.72,
+      "text": "This suggests that, on the higher time frame, buyers are likely to push the market upward,",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 668.72,
+      "end": 670.72,
+      "text": "at least to this resistance level.",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 670.72,
+      "end": 674.76,
+      "text": "Now, let's return to the 5-minute chart.",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 674.76,
+      "end": 676.8,
+      "text": "Here's how to execute the trade.",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 676.8,
+      "end": 679.56,
+      "text": "Place your entry at the close of the engulfing bar.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.04
+    },
+    {
+      "start": 679.56,
+      "end": 683.0,
+      "text": "Set your stop loss just below the engulfing bar pattern.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.04
+    },
+    {
+      "start": 683.0,
+      "end": 687.92,
+      "text": "Target the next significant resistance level, ensuring a 2 to 1 reward to risk ratio or",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.04
+    },
+    {
+      "start": 687.92,
+      "end": 692.92,
+      "text": "better.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.04
+    },
+    {
+      "start": 692.92,
+      "end": 694.88,
+      "text": "Let's look at another example.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.04
+    },
+    {
+      "start": 694.88,
+      "end": 700.2,
+      "text": "In this chart, the market is clearly trending downwards, making lower highs and lower lows.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.04
+    },
+    {
+      "start": 700.2,
+      "end": 703.88,
+      "text": "We draw our trend line above the price action to connect the swing highs.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.04
+    },
+    {
+      "start": 703.88,
+      "end": 707.88,
+      "text": "Remember, the goal is to get as many touches on the trend line as possible while keeping",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.04
+    },
+    {
+      "start": 707.88,
+      "end": 710.04,
+      "text": "it clean.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.04
+    },
+    {
+      "start": 710.04,
+      "end": 716.71,
+      "text": "Now we wait for the price to approach the trend line.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.025
+    },
+    {
+      "start": 716.71,
+      "end": 721.89,
+      "text": "As expected, the market moves up and touches the trend line only to get rejected.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.025
+    },
+    {
+      "start": 721.89,
+      "end": 726.17,
+      "text": "This rejection forms a strong pin bar, confirming that sellers are stepping back in and the",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.025
+    },
+    {
+      "start": 726.17,
+      "end": 728.97,
+      "text": "downtrend is likely to continue.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.025
+    },
+    {
+      "start": 728.97,
+      "end": 732.81,
+      "text": "Since we're trading on the 5 minute chart, we zoom out to the hourly chart to confirm",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.025
+    },
+    {
+      "start": 732.81,
+      "end": 734.17,
+      "text": "the setup.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.025
+    },
+    {
+      "start": 734.17,
+      "end": 738.43,
+      "text": "On the hourly chart, the market was trending upward and formed a double top, which",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.025
+    },
+    {
+      "start": 738.43,
+      "end": 740.57,
+      "text": "is a reversal pattern.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.025
+    },
+    {
+      "start": 740.57,
+      "end": 744.39,
+      "text": "The market is also ranging, and as you can see, there was a clear liquidity sweep at",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 744.39,
+      "end": 746.07,
+      "text": "the resistance level.",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 746.07,
+      "end": 749.63,
+      "text": "This indicates that the market is likely to move downward to reach at least this support",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 749.63,
+      "end": 751.03,
+      "text": "level.",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 751.03,
+      "end": 755.39,
+      "text": "This analysis confirms that we can still take a sell trade on the 5 minute chart.",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 755.39,
+      "end": 758.83,
+      "text": "Now let's return to the 5 minutes chart.",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 758.83,
+      "end": 761.03,
+      "text": "Here's how we trade this setup.",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 761.03,
+      "end": 765.15,
+      "text": "Place your sell order at the close of the pin bar that rejected the trend line.",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 765.15,
+      "end": 768.59,
+      "text": "Set your stop loss just above the wick of the rejection candle.",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 768.59,
+      "end": 778.68,
+      "text": "for the next significant support level, ensuring a 2 to 1 reward to risk ratio or better.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.105
+    },
+    {
+      "start": 778.68,
+      "end": 781.16,
+      "text": "Let's move on to the second pattern.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.105
+    },
+    {
+      "start": 781.16,
+      "end": 783.28,
+      "text": "The breakout pattern.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.105
+    },
+    {
+      "start": 783.28,
+      "end": 787.0,
+      "text": "This occurs when the price breaks through a trend line, potentially signaling a change",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.105
+    },
+    {
+      "start": 787.0,
+      "end": 788.72,
+      "text": "in the direction of the trend.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.105
+    },
+    {
+      "start": 788.72,
+      "end": 794.44,
+      "text": "However, it's important to note that a breakout alone doesn't guarantee a trend reversal.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.105
+    },
+    {
+      "start": 794.44,
+      "end": 798.92,
+      "text": "To avoid falling for false breakouts, you need additional confirmation.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.105
+    },
+    {
+      "start": 798.92,
+      "end": 804.28,
+      "text": "One way to do this is by identifying signs of momentum loss before the breakout.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.048
+    },
+    {
+      "start": 804.28,
+      "end": 806.12,
+      "text": "Let's take a look at an example.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.048
+    },
+    {
+      "start": 806.12,
+      "end": 811.36,
+      "text": "In this chart, the market is trending upwards, so we draw a trend line below the price action.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.048
+    },
+    {
+      "start": 811.36,
+      "end": 815.52,
+      "text": "Initially, the price is making higher highs, but as we examine the recent movement, it",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.048
+    },
+    {
+      "start": 815.52,
+      "end": 818.44,
+      "text": "begins forming lower highs instead.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.048
+    },
+    {
+      "start": 818.44,
+      "end": 821.8,
+      "text": "This indicates that buyers are losing control and momentum is weakening.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.048
+    },
+    {
+      "start": 821.8,
+      "end": 826.92,
+      "text": "Shortly after, the price breaks below the trend line, signaling a trend reversal.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.048
+    },
+    {
+      "start": 826.92,
+      "end": 838.24,
+      "text": "This presents a solid opportunity to take a sell position.",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.037
+    },
+    {
+      "start": 838.24,
+      "end": 843.2,
+      "text": "Now consider a market in a downtrend where the trend line is placed above the price action.",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.037
+    },
+    {
+      "start": 843.2,
+      "end": 847.8,
+      "text": "At first, the market forms lower lows, but then it starts to make higher lows, a sign",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.037
+    },
+    {
+      "start": 847.8,
+      "end": 850.0,
+      "text": "that sellers are losing their grip.",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.037
+    },
+    {
+      "start": 850.0,
+      "end": 854.44,
+      "text": "Eventually, the price breaks above the trend line, confirming the reversal and signaling",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.037
+    },
+    {
+      "start": 854.44,
+      "end": 856.08,
+      "text": "a new uptrend.",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.037
+    },
+    {
+      "start": 856.08,
+      "end": 870.72,
+      "text": "This provides a great opportunity to take a buy position.",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.037
+    },
+    {
+      "start": 870.72,
+      "end": 875.14,
+      "text": "Another way to validate a trend line breakout is by spotting double rejection patterns",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.037
+    },
+    {
+      "start": 875.14,
+      "end": 877.98,
+      "text": "in the price action before the breakout occurs.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 877.98,
+      "end": 882.18,
+      "text": "In this case, the market is trending upwards and forming higher highs.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 882.18,
+      "end": 886.9,
+      "text": "But then it fails to make a new high and instead creates a double top pattern, showing strong",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 886.9,
+      "end": 889.16,
+      "text": "rejection at a resistance level.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 889.16,
+      "end": 893.54,
+      "text": "This rejection indicates momentum loss, and when the price breaks below the trend line,",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 893.54,
+      "end": 895.28,
+      "text": "it confirms the reversal.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 895.28,
+      "end": 902.06,
+      "text": "This presents a strong case for a sell position.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 902.06,
+      "end": 905.9,
+      "text": "Here, the market is in a downtrend, forming lower lows.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 905.9,
+      "end": 910.46,
+      "text": "Suddenly, the price fails to make a new low and forms a double bottom pattern, showing",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 910.46,
+      "end": 912.8,
+      "text": "support at the same level.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 912.8,
+      "end": 916.84,
+      "text": "This double rejection is a clear sign of strength building in the market, and when the price",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 916.84,
+      "end": 920.24,
+      "text": "breaks above the trend line, it signals a reversal.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 920.24,
+      "end": 930.39,
+      "text": "This creates a high probability setup for a buy position.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 930.39,
+      "end": 935.11,
+      "text": "As you can see here on this 5 minute gold chart, the market has been trending upwards,",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 935.11,
+      "end": 938.19,
+      "text": "and we've identified a well-defined trend line.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 938.19,
+      "end": 942.71,
+      "text": "What happens next is critical, the market breaks below the trend line.",
+      "avg_logprob": -0.149,
+      "no_speech_prob": 0.077
+    },
+    {
+      "start": 942.71,
+      "end": 947.59,
+      "text": "Now if you look above you'll notice a double top pattern and a clear liquidity sweep.",
+      "avg_logprob": -0.149,
+      "no_speech_prob": 0.077
+    },
+    {
+      "start": 947.59,
+      "end": 952.07,
+      "text": "Here the market broke above this level, only to close back below it.",
+      "avg_logprob": -0.149,
+      "no_speech_prob": 0.077
+    },
+    {
+      "start": 952.07,
+      "end": 957.65,
+      "text": "This move was designed to grab liquidity, trigger stop losses, and then reverse direction.",
+      "avg_logprob": -0.149,
+      "no_speech_prob": 0.077
+    },
+    {
+      "start": 957.65,
+      "end": 962.23,
+      "text": "The breakout of the trend line confirms the trend reversal.",
+      "avg_logprob": -0.149,
+      "no_speech_prob": 0.077
+    },
+    {
+      "start": 962.23,
+      "end": 965.57,
+      "text": "Let's zoom out to the hourly time frame to ensure the higher time frame aligns",
+      "avg_logprob": -0.149,
+      "no_speech_prob": 0.077
+    },
+    {
+      "start": 965.57,
+      "end": 967.53,
+      "text": "with the 5 minute chart.",
+      "avg_logprob": -0.149,
+      "no_speech_prob": 0.077
+    },
+    {
+      "start": 967.53,
+      "end": 971.73,
+      "text": "On the hourly chart we see that the trend line has also been broken, and another liquidity",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 971.73,
+      "end": 975.13,
+      "text": "sweep occurred at the double top prior to the breakout.",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 975.13,
+      "end": 979.13,
+      "text": "Now, let me show you something even more significant.",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 979.13,
+      "end": 981.69,
+      "text": "As you can see, this is a clear order block.",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 981.69,
+      "end": 984.77,
+      "text": "Once it was broken, it turned into a breaker block.",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 984.77,
+      "end": 988.57,
+      "text": "When the price approached this breaker block, it was rejected.",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 988.57,
+      "end": 992.33,
+      "text": "Notice how the rejection candle engulfed all the previous candles, which is a strong",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 992.33,
+      "end": 996.25,
+      "text": "signal that the market is likely to move downward.",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 996.25,
+      "end": 1001.35,
+      "text": "With the hourly timeframe confirming a bearish outlook, we return to the 5 minute chart.",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 1001.35,
+      "end": 1005.27,
+      "text": "Now that we know the higher timeframe aligns with our trading timeframe, we can proceed",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 1005.27,
+      "end": 1006.87,
+      "text": "with the trade setup.",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 1006.87,
+      "end": 1011.19,
+      "text": "Place your entry at the close of the bearish candle that confirmed the rejection.",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 1011.19,
+      "end": 1014.59,
+      "text": "Set your stop loss just above the wick of the rejection candle.",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 1014.59,
+      "end": 1019.83,
+      "text": "Aim for the next support level, ensuring a 2 to 1 reward to risk ratio.",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 1019.83,
+      "end": 1024.15,
+      "text": "By aligning both timeframes and incorporating key market signals like liquidity sweeps,",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 1024.15,
+      "end": 1029.79,
+      "text": "breaker blocks and engulfing candles, this trade setup becomes a high probability opportunity.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.272
+    },
+    {
+      "start": 1029.79,
+      "end": 1036.07,
+      "text": "Stick to the process and let the market do the rest.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.272
+    },
+    {
+      "start": 1036.07,
+      "end": 1039.65,
+      "text": "Now that you understand the strategy, let's talk about a crucial step that takes it to",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.272
+    },
+    {
+      "start": 1039.65,
+      "end": 1041.45,
+      "text": "the next level.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.272
+    },
+    {
+      "start": 1041.45,
+      "end": 1043.17,
+      "text": "Top-down analysis.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.272
+    },
+    {
+      "start": 1043.17,
+      "end": 1046.69,
+      "text": "This approach is essential because it ensures that your trades align with the broader",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.272
+    },
+    {
+      "start": 1046.69,
+      "end": 1050.85,
+      "text": "market context, increasing your chances of success.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.272
+    },
+    {
+      "start": 1050.85,
+      "end": 1054.81,
+      "text": "Whether you're scalping, day trading, or swing trading, here's how it works.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.272
+    },
+    {
+      "start": 1054.81,
+      "end": 1058.81,
+      "text": "If you're trading on the 5-minute or 15-minute time frame, your higher time frame is the",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 1058.81,
+      "end": 1059.81,
+      "text": "hourly chart.",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 1059.81,
+      "end": 1064.89,
+      "text": "You'll use the hourly to spot the overall trend and key levels, and then refine your",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 1064.89,
+      "end": 1067.65,
+      "text": "entries on the lower time frame.",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 1067.65,
+      "end": 1071.41,
+      "text": "If you're a day trader working on the hourly time frame, your higher time frame is the",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 1071.41,
+      "end": 1072.69,
+      "text": "daily chart.",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 1072.69,
+      "end": 1076.61,
+      "text": "The daily chart will help you identify the bigger trend and key zones that the market",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 1076.61,
+      "end": 1078.81,
+      "text": "respects.",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 1078.81,
+      "end": 1083.45,
+      "text": "For swing traders trading the 4-hour time frame, your reference is the weekly chart.",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 1083.45,
+      "end": 1086.89,
+      "text": "The weekly gives you the broader perspective needed to hold positions with confidence over",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 1086.89,
+      "end": 1089.37,
+      "text": "several days.",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 1089.37,
+      "end": 1093.47,
+      "text": "And if you're someone with limited time, trading the daily time frame, your higher time frame",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 1093.47,
+      "end": 1095.13,
+      "text": "is the monthly chart.",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 1095.13,
+      "end": 1099.17,
+      "text": "This lets you focus on long-term trends and make informed decisions without constantly",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 1099.17,
+      "end": 1101.93,
+      "text": "monitoring the market.",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 1101.93,
+      "end": 1105.17,
+      "text": "That's it for today's video on gold trading strategies.",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 1105.17,
+      "end": 1109.73,
+      "text": "I hope you found these strategies helpful and are ready to apply them in your trading.",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 1109.73,
+      "end": 1113.63,
+      "text": "Don't forget to like, subscribe, and hit the notification bell so you never miss future",
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 1113.63,
+      "end": 1116.07,
+      "text": "trading tips and strategies.",
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 1116.07,
+      "end": 1118.39,
+      "text": "Thanks for watching, and I'll see you in the next video.",
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.015
+    }
+  ]
+}

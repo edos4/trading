@@ -1,0 +1,785 @@
+{
+  "method": "RapidOCR; sampled frames; confidence >= 0.70",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "研",
+          "confidence": 0.702
+        },
+        {
+          "text": "NIKE",
+          "confidence": 0.9997
+        },
+        {
+          "text": "STOP TRADING",
+          "confidence": 0.9785
+        },
+        {
+          "text": "THE MIDDLE",
+          "confidence": 0.9769
+        },
+        {
+          "text": "460.00",
+          "confidence": 0.9194
+        },
+        {
+          "text": "5450.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25440.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25420.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25400.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25395.25",
+          "confidence": 0.9999
+        },
+        {
+          "text": "25380.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25360.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25350.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25340.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25320.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25300.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25280.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "10:00",
+          "confidence": 0.9997
+        },
+        {
+          "text": "11:00",
+          "confidence": 0.9998
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9999
+        },
+        {
+          "text": "13:",
+          "confidence": 0.9126
+        }
+      ]
+    },
+    {
+      "seconds": 6.19,
+      "frame": "01-0006.19s.jpg",
+      "lines": [
+        {
+          "text": "TM",
+          "confidence": 0.7253
+        },
+        {
+          "text": "NIKE",
+          "confidence": 0.9989
+        },
+        {
+          "text": "instead",
+          "confidence": 1.0
+        },
+        {
+          "text": "25460.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "NAS100 5m",
+          "confidence": 0.9891
+        },
+        {
+          "text": "25450.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25440.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25420.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25400.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25380.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25364.00",
+          "confidence": 0.9996
+        },
+        {
+          "text": "25360.00",
+          "confidence": 0.9997
+        },
+        {
+          "text": "25350.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25340.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25320.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25300.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25280.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "8:00",
+          "confidence": 0.9996
+        },
+        {
+          "text": "00:60",
+          "confidence": 0.9993
+        },
+        {
+          "text": "10:00",
+          "confidence": 0.9997
+        },
+        {
+          "text": "11:00",
+          "confidence": 0.9998
+        }
+      ]
+    },
+    {
+      "seconds": 12.38,
+      "frame": "02-0012.38s.jpg",
+      "lines": [
+        {
+          "text": "-4.5",
+          "confidence": 0.824
+        },
+        {
+          "text": "I'm looking for buys",
+          "confidence": 0.999
+        },
+        {
+          "text": "25460.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "N",
+          "confidence": 0.9999
+        },
+        {
+          "text": "NAS100 5m",
+          "confidence": 0.9604
+        },
+        {
+          "text": "25450.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25440.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25420.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25400.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25380.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25360.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25350.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25340.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25324.50",
+          "confidence": 0.9997
+        },
+        {
+          "text": "25320.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25300.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25280.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "09:00",
+          "confidence": 0.9995
+        },
+        {
+          "text": "10:00",
+          "confidence": 0.9997
+        },
+        {
+          "text": "11:00",
+          "confidence": 0.9998
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9997
+        }
+      ]
+    },
+    {
+      "seconds": 18.56,
+      "frame": "03-0018.56s.jpg",
+      "lines": [
+        {
+          "text": "研",
+          "confidence": 0.7194
+        },
+        {
+          "text": "-0.5!",
+          "confidence": 0.8137
+        },
+        {
+          "text": "NIKE",
+          "confidence": 0.999
+        },
+        {
+          "text": "this example",
+          "confidence": 0.9993
+        },
+        {
+          "text": "NAS100 5m",
+          "confidence": 0.9919
+        },
+        {
+          "text": "25460.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25450.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25440.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25420.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25397.50",
+          "confidence": 0.9997
+        },
+        {
+          "text": "25380.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25360.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25350.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25340.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25320.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25300.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25280.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "10:00",
+          "confidence": 0.9997
+        },
+        {
+          "text": "11:00",
+          "confidence": 0.9997
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9995
+        }
+      ]
+    },
+    {
+      "seconds": 24.75,
+      "frame": "04-0024.75s.jpg",
+      "lines": [
+        {
+          "text": "研",
+          "confidence": 0.8023
+        },
+        {
+          "text": "-0.11",
+          "confidence": 0.9873
+        },
+        {
+          "text": "NIKE",
+          "confidence": 0.9994
+        },
+        {
+          "text": "to enter",
+          "confidence": 0.99
+        },
+        {
+          "text": "NAS100 5m",
+          "confidence": 0.953
+        },
+        {
+          "text": "25460.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25450.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25440.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25420.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25414.50",
+          "confidence": 0.9998
+        },
+        {
+          "text": "25400.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "Need a reason",
+          "confidence": 0.9998
+        },
+        {
+          "text": "25380.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25360.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25350.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25340.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25320.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25300.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25280.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "10:00",
+          "confidence": 0.9998
+        },
+        {
+          "text": "11:00",
+          "confidence": 0.9998
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9999
+        }
+      ]
+    },
+    {
+      "seconds": 30.94,
+      "frame": "05-0030.94s.jpg",
+      "lines": [
+        {
+          "text": "研",
+          "confidence": 0.7279
+        },
+        {
+          "text": "NIKE",
+          "confidence": 0.9993
+        },
+        {
+          "text": "coming into",
+          "confidence": 0.9998
+        },
+        {
+          "text": "N",
+          "confidence": 0.9999
+        },
+        {
+          "text": "NAS100 5m",
+          "confidence": 0.99
+        },
+        {
+          "text": "25460.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25450.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25440.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "Engulfing",
+          "confidence": 1.0
+        },
+        {
+          "text": "25420.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "Momentum",
+          "confidence": 1.0
+        },
+        {
+          "text": "25400.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25395.25",
+          "confidence": 0.9997
+        },
+        {
+          "text": "25380.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25360.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25350.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25340.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25320.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25300.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25280.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "10:00",
+          "confidence": 0.9997
+        },
+        {
+          "text": "11:00",
+          "confidence": 0.9998
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9999
+        }
+      ]
+    },
+    {
+      "seconds": 37.13,
+      "frame": "06-0037.13s.jpg",
+      "lines": [
+        {
+          "text": "研",
+          "confidence": 0.8027
+        },
+        {
+          "text": "50-",
+          "confidence": 0.7697
+        },
+        {
+          "text": "NIKE",
+          "confidence": 0.9985
+        },
+        {
+          "text": "price drops",
+          "confidence": 0.9997
+        },
+        {
+          "text": "N",
+          "confidence": 0.9999
+        },
+        {
+          "text": "NAS100 5m",
+          "confidence": 0.9914
+        },
+        {
+          "text": "25460.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25450.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25440.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25424.00",
+          "confidence": 0.9999
+        },
+        {
+          "text": "25420.00",
+          "confidence": 0.9998
+        },
+        {
+          "text": "25400.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "SELL",
+          "confidence": 0.9998
+        },
+        {
+          "text": "25380.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25367.18",
+          "confidence": 0.9999
+        },
+        {
+          "text": "25360.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25350.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25340.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25320.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25312.00",
+          "confidence": 0.9995
+        },
+        {
+          "text": "25300.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25280.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "10:00",
+          "confidence": 0.9998
+        },
+        {
+          "text": "11:00",
+          "confidence": 0.9998
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9999
+        }
+      ]
+    },
+    {
+      "seconds": 43.32,
+      "frame": "07-0043.32s.jpg",
+      "lines": [
+        {
+          "text": "研",
+          "confidence": 0.7852
+        },
+        {
+          "text": "TM",
+          "confidence": 0.7519
+        },
+        {
+          "text": "-1.5",
+          "confidence": 0.7595
+        },
+        {
+          "text": "the edges",
+          "confidence": 0.9975
+        },
+        {
+          "text": "N",
+          "confidence": 0.9999
+        },
+        {
+          "text": "NAS1005m",
+          "confidence": 0.9999
+        },
+        {
+          "text": "25460.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25450.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25440.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "Edge",
+          "confidence": 0.9999
+        },
+        {
+          "text": "25424.00",
+          "confidence": 0.9998
+        },
+        {
+          "text": "25420.00",
+          "confidence": 0.9995
+        },
+        {
+          "text": "25400.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "SELL",
+          "confidence": 0.9998
+        },
+        {
+          "text": "25380.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25360.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25350.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25340.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "25319.25",
+          "confidence": 1.0
+        },
+        {
+          "text": "25312.00",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Take profit hit",
+          "confidence": 0.995
+        },
+        {
+          "text": "25300.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "Edge",
+          "confidence": 0.9999
+        },
+        {
+          "text": "25280.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "8:00",
+          "confidence": 0.9999
+        },
+        {
+          "text": "00:60",
+          "confidence": 0.999
+        },
+        {
+          "text": "10:00",
+          "confidence": 0.9997
+        },
+        {
+          "text": "11:00",
+          "confidence": 0.9998
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9999
+        },
+        {
+          "text": "13:00",
+          "confidence": 0.9999
+        }
+      ]
+    }
+  ]
+}

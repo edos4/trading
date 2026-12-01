@@ -1,0 +1,37 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+QUIDITY
+M
+
+[3.21s frame 01-0003.21s.jpg]
+CBTline = Liquidity Sweep + FVG + Fibonacci
+LIN
+& LIQUIDITY
+
+[6.42s frame 02-0006.42s.jpg]
+LINE & LIQUIDITY
+|
+
+[9.64s frame 03-0009.64s.jpg]
+CBTline = Liquidity Sweep +
+QUIDITY
+\
+
+[12.85s frame 04-0012.85s.jpg]
+CBTline = Liquidity Sweep + FVG + Fibonacci
+QUIDITY
+
+[16.06s frame 05-0016.06s.jpg]
+QUIDITY
+CBTline = Liquidity Sweep + FVG + Fibonacci
+\
+
+[19.27s frame 06-0019.27s.jpg]
+TRENDLINE &
+i
+|
+overed ene)
+
+[22.48s frame 07-0022.48s.jpg]
+Y

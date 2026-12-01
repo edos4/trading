@@ -1,0 +1,315 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "THAT",
+          "confidence": 0.7578
+        },
+        {
+          "text": "dition",
+          "confidence": 0.9647
+        },
+        {
+          "text": "(from a Full-Time Trader)",
+          "confidence": 0.7594
+        },
+        {
+          "text": "|",
+          "confidence": 0.5875
+        }
+      ]
+    },
+    {
+      "seconds": 5.3,
+      "frame": "01-0005.30s.jpg",
+      "lines": [
+        {
+          "text": "KE",
+          "confidence": 0.7772
+        },
+        {
+          "text": "dition",
+          "confidence": 0.9666
+        },
+        {
+          "text": "(from a Full-Time Trader)",
+          "confidence": 0.9437
+        },
+        {
+          "text": "ad",
+          "confidence": 0.5941
+        },
+        {
+          "text": "action",
+          "confidence": 0.6301
+        }
+      ]
+    },
+    {
+      "seconds": 10.59,
+      "frame": "02-0010.59s.jpg",
+      "lines": [
+        {
+          "text": "N@",
+          "confidence": 0.6076
+        },
+        {
+          "text": "4",
+          "confidence": 0.912
+        },
+        {
+          "text": "=N",
+          "confidence": 0.5589
+        }
+      ]
+    },
+    {
+      "seconds": 15.89,
+      "frame": "03-0015.89s.jpg",
+      "lines": [
+        {
+          "text": "{",
+          "confidence": 0.564
+        },
+        {
+          "text": "4",
+          "confidence": 0.9011
+        },
+        {
+          "text": "Ghent",
+          "confidence": 0.6491
+        },
+        {
+          "text": ">",
+          "confidence": 0.6307
+        }
+      ]
+    },
+    {
+      "seconds": 21.18,
+      "frame": "04-0021.18s.jpg",
+      "lines": [
+        {
+          "text": "il",
+          "confidence": 0.8261
+        },
+        {
+          "text": "N",
+          "confidence": 0.611
+        },
+        {
+          "text": "4",
+          "confidence": 0.6229
+        }
+      ]
+    },
+    {
+      "seconds": 26.48,
+      "frame": "05-0026.48s.jpg",
+      "lines": [
+        {
+          "text": "it",
+          "confidence": 0.8341
+        },
+        {
+          "text": "it",
+          "confidence": 0.9574
+        }
+      ]
+    },
+    {
+      "seconds": 31.77,
+      "frame": "06-0031.77s.jpg",
+      "lines": [
+        {
+          "text": "«>",
+          "confidence": 0.6747
+        },
+        {
+          "text": "ti",
+          "confidence": 0.8145
+        }
+      ]
+    },
+    {
+      "seconds": 37.07,
+      "frame": "07-0037.07s.jpg",
+      "lines": [
+        {
+          "text": "w=",
+          "confidence": 0.5761
+        },
+        {
+          "text": "*",
+          "confidence": 0.6481
+        },
+        {
+          "text": "=",
+          "confidence": 0.6507
+        },
+        {
+          "text": ">",
+          "confidence": 0.7872
+        }
+      ]
+    },
+    {
+      "seconds": 42.37,
+      "frame": "08-0042.37s.jpg",
+      "lines": [
+        {
+          "text": "ye",
+          "confidence": 0.6446
+        },
+        {
+          "text": "=",
+          "confidence": 0.8602
+        },
+        {
+          "text": "and",
+          "confidence": 0.8383
+        }
+      ]
+    },
+    {
+      "seconds": 47.66,
+      "frame": "09-0047.66s.jpg",
+      "lines": [
+        {
+          "text": "a>",
+          "confidence": 0.6698
+        },
+        {
+          "text": "—",
+          "confidence": 0.6056
+        }
+      ]
+    },
+    {
+      "seconds": 52.96,
+      "frame": "10-0052.96s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 58.25,
+      "frame": "11-0058.25s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.8197
+        },
+        {
+          "text": "Earthy",
+          "confidence": 0.5666
+        },
+        {
+          "text": "—",
+          "confidence": 0.603
+        }
+      ]
+    },
+    {
+      "seconds": 63.55,
+      "frame": "12-0063.55s.jpg",
+      "lines": [
+        {
+          "text": "=",
+          "confidence": 0.8292
+        }
+      ]
+    },
+    {
+      "seconds": 68.85,
+      "frame": "13-0068.85s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 74.14,
+      "frame": "14-0074.14s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 79.44,
+      "frame": "15-0079.44s.jpg",
+      "lines": [
+        {
+          "text": "a",
+          "confidence": 0.5724
+        }
+      ]
+    },
+    {
+      "seconds": 84.73,
+      "frame": "16-0084.73s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.8614
+        },
+        {
+          "text": "=",
+          "confidence": 0.8114
+        }
+      ]
+    },
+    {
+      "seconds": 90.03,
+      "frame": "17-0090.03s.jpg",
+      "lines": [
+        {
+          "text": "a",
+          "confidence": 0.7557
+        },
+        {
+          "text": ">",
+          "confidence": 0.8455
+        },
+        {
+          "text": "Ihe",
+          "confidence": 0.6072
+        }
+      ]
+    },
+    {
+      "seconds": 95.32,
+      "frame": "18-0095.32s.jpg",
+      "lines": [
+        {
+          "text": "a",
+          "confidence": 0.8178
+        },
+        {
+          "text": "Ay",
+          "confidence": 0.7342
+        }
+      ]
+    },
+    {
+      "seconds": 100.62,
+      "frame": "19-0100.62s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 105.92,
+      "frame": "20-0105.92s.jpg",
+      "lines": [
+        {
+          "text": "=",
+          "confidence": 0.8215
+        },
+        {
+          "text": "—",
+          "confidence": 0.7778
+        },
+        {
+          "text": "— —",
+          "confidence": 0.7378
+        }
+      ]
+    }
+  ]
+}

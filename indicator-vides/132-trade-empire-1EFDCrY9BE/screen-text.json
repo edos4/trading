@@ -1,0 +1,989 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "This SECRET Indicator Was",
+          "confidence": 0.952
+        },
+        {
+          "text": "Hidden on TradingView for",
+          "confidence": 0.9443
+        },
+        {
+          "text": "YEARS",
+          "confidence": 0.9648
+        },
+        {
+          "text": "1",
+          "confidence": 0.7002
+        },
+        {
+          "text": "|",
+          "confidence": 0.6321
+        }
+      ]
+    },
+    {
+      "seconds": 11.93,
+      "frame": "01-0011.93s.jpg",
+      "lines": [
+        {
+          "text": "This SECRET Indicator Was",
+          "confidence": 0.9666
+        },
+        {
+          "text": "Hidden on TradingView for",
+          "confidence": 0.9433
+        },
+        {
+          "text": "YEARS",
+          "confidence": 0.9664
+        },
+        {
+          "text": "J",
+          "confidence": 0.6968
+        },
+        {
+          "text": "|",
+          "confidence": 0.6357
+        }
+      ]
+    },
+    {
+      "seconds": 23.87,
+      "frame": "02-0023.87s.jpg",
+      "lines": [
+        {
+          "text": "This SECRET Indicator Was",
+          "confidence": 0.9542
+        },
+        {
+          "text": "Hidden on TradingView for",
+          "confidence": 0.9454
+        },
+        {
+          "text": "YEARS",
+          "confidence": 0.9654
+        },
+        {
+          "text": "Funds",
+          "confidence": 0.9642
+        },
+        {
+          "text": "Futures",
+          "confidence": 0.9493
+        },
+        {
+          "text": "Forex",
+          "confidence": 0.9552
+        },
+        {
+          "text": "Crypto",
+          "confidence": 0.9693
+        },
+        {
+          "text": "@ Stocks",
+          "confidence": 0.9326
+        },
+        {
+          "text": "EURO / UNITED STATES DOLLA",
+          "confidence": 0.9356
+        },
+        {
+          "text": "@",
+          "confidence": 0.6585
+        },
+        {
+          "text": "K",
+          "confidence": 0.8739
+        },
+        {
+          "text": "EUR/USD",
+          "confidence": 0.963
+        },
+        {
+          "text": "@ Eurusp",
+          "confidence": 0.6667
+        },
+        {
+          "text": "EURO / U.S. DOLLAR",
+          "confidence": 0.9018
+        }
+      ]
+    },
+    {
+      "seconds": 35.8,
+      "frame": "03-0035.80s.jpg",
+      "lines": [
+        {
+          "text": "This SECRET Indicator Was",
+          "confidence": 0.9465
+        },
+        {
+          "text": "Hidden on TradingView for",
+          "confidence": 0.9397
+        },
+        {
+          "text": "YEARS",
+          "confidence": 0.9664
+        },
+        {
+          "text": "\"7",
+          "confidence": 0.5998
+        }
+      ]
+    },
+    {
+      "seconds": 47.73,
+      "frame": "04-0047.73s.jpg",
+      "lines": [
+        {
+          "text": "This SECRET Indicator Was",
+          "confidence": 0.9659
+        },
+        {
+          "text": "Hidden on TradingView for",
+          "confidence": 0.9443
+        },
+        {
+          "text": "YEARS",
+          "confidence": 0.9654
+        },
+        {
+          "text": "|",
+          "confidence": 0.574
+        },
+        {
+          "text": "iS",
+          "confidence": 0.5924
+        },
+        {
+          "text": "1 |",
+          "confidence": 0.7812
+        }
+      ]
+    },
+    {
+      "seconds": 59.66,
+      "frame": "05-0059.66s.jpg",
+      "lines": [
+        {
+          "text": "This SECRET Indicator Was",
+          "confidence": 0.9291
+        },
+        {
+          "text": "Hidden on TradingView for",
+          "confidence": 0.942
+        },
+        {
+          "text": "YEARS",
+          "confidence": 0.9659
+        },
+        {
+          "text": "ATR",
+          "confidence": 0.9685
+        }
+      ]
+    },
+    {
+      "seconds": 71.6,
+      "frame": "06-0071.60s.jpg",
+      "lines": [
+        {
+          "text": "This SECRET Indicator Was",
+          "confidence": 0.9589
+        },
+        {
+          "text": "Hidden on TradingView for",
+          "confidence": 0.9439
+        },
+        {
+          "text": "YEARS",
+          "confidence": 0.9657
+        }
+      ]
+    },
+    {
+      "seconds": 83.53,
+      "frame": "07-0083.53s.jpg",
+      "lines": [
+        {
+          "text": "This SECRET Indicator Was",
+          "confidence": 0.9672
+        },
+        {
+          "text": "Hidden on TradingView for",
+          "confidence": 0.9422
+        },
+        {
+          "text": "YEARS",
+          "confidence": 0.9656
+        },
+        {
+          "text": "|",
+          "confidence": 0.7637
+        },
+        {
+          "text": "HERE’S THE SECRET SAUCE!",
+          "confidence": 0.9509
+        }
+      ]
+    },
+    {
+      "seconds": 95.46,
+      "frame": "08-0095.46s.jpg",
+      "lines": [
+        {
+          "text": "This SECRET Indicator Was",
+          "confidence": 0.9418
+        },
+        {
+          "text": "Hidden on TradingView for",
+          "confidence": 0.9452
+        },
+        {
+          "text": "YEARS",
+          "confidence": 0.9669
+        },
+        {
+          "text": "5:00",
+          "confidence": 0.9639
+        },
+        {
+          "text": "18:00 19:30 21:00 22:30",
+          "confidence": 0.9096
+        },
+        {
+          "text": "5",
+          "confidence": 0.9362
+        },
+        {
+          "text": "01:30",
+          "confidence": 0.561
+        }
+      ]
+    },
+    {
+      "seconds": 107.39,
+      "frame": "09-0107.39s.jpg",
+      "lines": [
+        {
+          "text": "This SECRET Indicator Was",
+          "confidence": 0.9657
+        },
+        {
+          "text": "Hidden on TradingView for",
+          "confidence": 0.9424
+        },
+        {
+          "text": "YEARS",
+          "confidence": 0.965
+        }
+      ]
+    },
+    {
+      "seconds": 119.33,
+      "frame": "10-0119.33s.jpg",
+      "lines": [
+        {
+          "text": "This SECRET Indicator Was",
+          "confidence": 0.9678
+        },
+        {
+          "text": "Hidden on TradingView for",
+          "confidence": 0.9439
+        },
+        {
+          "text": "YEARS",
+          "confidence": 0.9657
+        }
+      ]
+    },
+    {
+      "seconds": 131.26,
+      "frame": "11-0131.26s.jpg",
+      "lines": [
+        {
+          "text": "This SECRET Indicator Was",
+          "confidence": 0.9667
+        },
+        {
+          "text": "Hidden on TradingView for",
+          "confidence": 0.9431
+        },
+        {
+          "text": "YEARS",
+          "confidence": 0.9663
+        },
+        {
+          "text": "EE",
+          "confidence": 0.6256
+        }
+      ]
+    },
+    {
+      "seconds": 143.19,
+      "frame": "12-0143.19s.jpg",
+      "lines": [
+        {
+          "text": "This SECRET Indicator Was",
+          "confidence": 0.9658
+        },
+        {
+          "text": "Hidden on TradingView for",
+          "confidence": 0.9445
+        },
+        {
+          "text": "YEARS",
+          "confidence": 0.9643
+        }
+      ]
+    },
+    {
+      "seconds": 155.12,
+      "frame": "13-0155.12s.jpg",
+      "lines": [
+        {
+          "text": "This SECRET Indicator Was",
+          "confidence": 0.9463
+        },
+        {
+          "text": "Hidden on TradingView for",
+          "confidence": 0.9439
+        },
+        {
+          "text": "YEARS",
+          "confidence": 0.9484
+        },
+        {
+          "text": "Sensitivity",
+          "confidence": 0.9542
+        },
+        {
+          "text": "150",
+          "confidence": 0.9658
+        },
+        {
+          "text": "20",
+          "confidence": 0.9696
+        },
+        {
+          "text": "FastEMA Length",
+          "confidence": 0.9358
+        },
+        {
+          "text": "|",
+          "confidence": 0.553
+        },
+        {
+          "text": "SIOWEMA Length",
+          "confidence": 0.9417
+        },
+        {
+          "text": "40",
+          "confidence": 0.9611
+        },
+        {
+          "text": "BB Channel Length",
+          "confidence": 0.9643
+        },
+        {
+          "text": "20",
+          "confidence": 0.969
+        }
+      ]
+    },
+    {
+      "seconds": 167.06,
+      "frame": "14-0167.06s.jpg",
+      "lines": [
+        {
+          "text": "This SECRET Indicator Was",
+          "confidence": 0.9476
+        },
+        {
+          "text": "Hidden on TradingView for",
+          "confidence": 0.9449
+        },
+        {
+          "text": "YEARS",
+          "confidence": 0.9643
+        },
+        {
+          "text": "Inputs",
+          "confidence": 0.9674
+        },
+        {
+          "text": "style",
+          "confidence": 0.9284
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.8677
+        },
+        {
+          "text": "—",
+          "confidence": 0.7239
+        },
+        {
+          "text": "Sensitivity",
+          "confidence": 0.9623
+        },
+        {
+          "text": "120",
+          "confidence": 0.9699
+        },
+        {
+          "text": "SIowEMA Length",
+          "confidence": 0.768
+        },
+        {
+          "text": "40",
+          "confidence": 0.9615
+        },
+        {
+          "text": "BB Channel Length",
+          "confidence": 0.9554
+        },
+        {
+          "text": "20",
+          "confidence": 0.97
+        }
+      ]
+    },
+    {
+      "seconds": 178.99,
+      "frame": "15-0178.99s.jpg",
+      "lines": [
+        {
+          "text": "This SECRET Indicator Was",
+          "confidence": 0.9355
+        },
+        {
+          "text": "Hidden on TradingView for",
+          "confidence": 0.9411
+        },
+        {
+          "text": "YEARS",
+          "confidence": 0.9649
+        },
+        {
+          "text": "INPUT VALUES",
+          "confidence": 0.8922
+        },
+        {
+          "text": "Inputs in status",
+          "confidence": 0.9677
+        },
+        {
+          "text": "Defaults v",
+          "confidence": 0.6844
+        },
+        {
+          "text": "le",
+          "confidence": 0.6007
+        }
+      ]
+    },
+    {
+      "seconds": 190.92,
+      "frame": "16-0190.92s.jpg",
+      "lines": [
+        {
+          "text": "This SECRET Indicator Was",
+          "confidence": 0.9436
+        },
+        {
+          "text": "Hidden on TradingView for",
+          "confidence": 0.9412
+        },
+        {
+          "text": "YEARS",
+          "confidence": 0.966
+        },
+        {
+          "text": "wy",
+          "confidence": 0.7163
+        }
+      ]
+    },
+    {
+      "seconds": 202.86,
+      "frame": "17-0202.86s.jpg",
+      "lines": [
+        {
+          "text": "This SECRET Indicator Was",
+          "confidence": 0.9416
+        },
+        {
+          "text": "Hidden on TradingView for",
+          "confidence": 0.9448
+        },
+        {
+          "text": "YEARS",
+          "confidence": 0.9652
+        }
+      ]
+    },
+    {
+      "seconds": 214.79,
+      "frame": "18-0214.79s.jpg",
+      "lines": [
+        {
+          "text": "This SECRET Indicator Was",
+          "confidence": 0.9487
+        },
+        {
+          "text": "Hidden on TradingView for",
+          "confidence": 0.9431
+        },
+        {
+          "text": "YEARS",
+          "confidence": 0.9656
+        },
+        {
+          "text": "91:20",
+          "confidence": 0.5649
+        },
+        {
+          "text": "07:20",
+          "confidence": 0.8639
+        },
+        {
+          "text": "10:",
+          "confidence": 0.937
+        }
+      ]
+    },
+    {
+      "seconds": 226.72,
+      "frame": "19-0226.72s.jpg",
+      "lines": [
+        {
+          "text": "This SECRET Indicator Was",
+          "confidence": 0.9504
+        },
+        {
+          "text": "Hidden on TradingView for",
+          "confidence": 0.9452
+        },
+        {
+          "text": "YEARS",
+          "confidence": 0.9657
+        }
+      ]
+    },
+    {
+      "seconds": 238.65,
+      "frame": "20-0238.65s.jpg",
+      "lines": [
+        {
+          "text": "This SECRET Indicator Was",
+          "confidence": 0.9573
+        },
+        {
+          "text": "Hidden on TradingView for",
+          "confidence": 0.9363
+        },
+        {
+          "text": "YEARS",
+          "confidence": 0.9655
+        }
+      ]
+    },
+    {
+      "seconds": 250.59,
+      "frame": "21-0250.59s.jpg",
+      "lines": [
+        {
+          "text": "This SECRET Indicator Was",
+          "confidence": 0.9272
+        },
+        {
+          "text": "Hidden on TradingView for",
+          "confidence": 0.9451
+        },
+        {
+          "text": "YEARS",
+          "confidence": 0.9648
+        },
+        {
+          "text": "Lik:",
+          "confidence": 0.5935
+        }
+      ]
+    },
+    {
+      "seconds": 262.52,
+      "frame": "22-0262.52s.jpg",
+      "lines": [
+        {
+          "text": "This SECRET Indicator Was",
+          "confidence": 0.9534
+        },
+        {
+          "text": "Hidden on TradingView for",
+          "confidence": 0.9438
+        },
+        {
+          "text": "YEARS",
+          "confidence": 0.9659
+        }
+      ]
+    },
+    {
+      "seconds": 274.45,
+      "frame": "23-0274.45s.jpg",
+      "lines": [
+        {
+          "text": "This SECRET Indicator Was",
+          "confidence": 0.9664
+        },
+        {
+          "text": "Hidden on TradingView for",
+          "confidence": 0.9438
+        },
+        {
+          "text": "YEARS",
+          "confidence": 0.966
+        },
+        {
+          "text": "af",
+          "confidence": 0.7052
+        }
+      ]
+    },
+    {
+      "seconds": 286.38,
+      "frame": "24-0286.38s.jpg",
+      "lines": [
+        {
+          "text": "This SECRET Indicator Was",
+          "confidence": 0.946
+        },
+        {
+          "text": "Hidden on TradingView for",
+          "confidence": 0.941
+        },
+        {
+          "text": "YEARS",
+          "confidence": 0.9647
+        },
+        {
+          "text": "|",
+          "confidence": 0.964
+        },
+        {
+          "text": "i",
+          "confidence": 0.7853
+        },
+        {
+          "text": "‘|",
+          "confidence": 0.6118
+        },
+        {
+          "text": "ll",
+          "confidence": 0.6531
+        }
+      ]
+    },
+    {
+      "seconds": 298.32,
+      "frame": "25-0298.32s.jpg",
+      "lines": [
+        {
+          "text": "This SECRET Indicator Was",
+          "confidence": 0.9497
+        },
+        {
+          "text": "Hidden on TradingView for",
+          "confidence": 0.9435
+        },
+        {
+          "text": "YEARS",
+          "confidence": 0.9649
+        }
+      ]
+    },
+    {
+      "seconds": 310.25,
+      "frame": "26-0310.25s.jpg",
+      "lines": [
+        {
+          "text": "This SECRET Indicator Was",
+          "confidence": 0.9661
+        },
+        {
+          "text": "Hidden on TradingView for",
+          "confidence": 0.9424
+        },
+        {
+          "text": "YEARS",
+          "confidence": 0.9667
+        }
+      ]
+    },
+    {
+      "seconds": 322.18,
+      "frame": "27-0322.18s.jpg",
+      "lines": [
+        {
+          "text": "This SECRET Indicator Was",
+          "confidence": 0.967
+        },
+        {
+          "text": "Hidden on TradingView for",
+          "confidence": 0.9435
+        },
+        {
+          "text": "YEARS",
+          "confidence": 0.9629
+        },
+        {
+          "text": "EE",
+          "confidence": 0.7419
+        },
+        {
+          "text": "600+ TRADERS",
+          "confidence": 0.9588
+        }
+      ]
+    },
+    {
+      "seconds": 334.11,
+      "frame": "28-0334.11s.jpg",
+      "lines": [
+        {
+          "text": "This SECRET Indicator Was",
+          "confidence": 0.9597
+        },
+        {
+          "text": "Hidden on TradingView for",
+          "confidence": 0.9431
+        },
+        {
+          "text": "YEARS",
+          "confidence": 0.9646
+        },
+        {
+          "text": "earch",
+          "confidence": 0.9649
+        },
+        {
+          "text": "Funds",
+          "confidence": 0.9694
+        },
+        {
+          "text": "Futures",
+          "confidence": 0.8093
+        },
+        {
+          "text": "Bonds",
+          "confidence": 0.8771
+        },
+        {
+          "text": "Economy",
+          "confidence": 0.9692
+        },
+        {
+          "text": "Op",
+          "confidence": 0.8928
+        },
+        {
+          "text": "types",
+          "confidence": 0.5823
+        },
+        {
+          "text": "x] Alltypes v",
+          "confidence": 0.7667
+        },
+        {
+          "text": "BITCOIN /",
+          "confidence": 0.9025
+        },
+        {
+          "text": "BITCOIN / TETHERUS PERPETUAL CONTRACT",
+          "confidence": 0.932
+        }
+      ]
+    },
+    {
+      "seconds": 346.05,
+      "frame": "29-0346.05s.jpg",
+      "lines": [
+        {
+          "text": "This SECRET Indicator Was",
+          "confidence": 0.9435
+        },
+        {
+          "text": "Hidden on TradingView for",
+          "confidence": 0.9453
+        },
+        {
+          "text": "YEARS",
+          "confidence": 0.9653
+        }
+      ]
+    },
+    {
+      "seconds": 357.98,
+      "frame": "30-0357.98s.jpg",
+      "lines": [
+        {
+          "text": "This SECRET Indicator Was",
+          "confidence": 0.9657
+        },
+        {
+          "text": "Hidden on TradingView for",
+          "confidence": 0.9435
+        },
+        {
+          "text": "YEARS",
+          "confidence": 0.9667
+        },
+        {
+          "text": "|",
+          "confidence": 0.6721
+        }
+      ]
+    },
+    {
+      "seconds": 369.91,
+      "frame": "31-0369.91s.jpg",
+      "lines": [
+        {
+          "text": "This SECRET Indicator Was",
+          "confidence": 0.9365
+        },
+        {
+          "text": "Hidden on TradingView for",
+          "confidence": 0.9431
+        },
+        {
+          "text": "YEARS",
+          "confidence": 0.966
+        },
+        {
+          "text": "SlowEMA Length",
+          "confidence": 0.7676
+        },
+        {
+          "text": "40",
+          "confidence": 0.9689
+        },
+        {
+          "text": "|",
+          "confidence": 0.9558
+        },
+        {
+          "text": "BB Channel Length",
+          "confidence": 0.9649
+        },
+        {
+          "text": "20",
+          "confidence": 0.9652
+        },
+        {
+          "text": "BB Stdev Multiplier",
+          "confidence": 0.9386
+        },
+        {
+          "text": "v",
+          "confidence": 0.5828
+        },
+        {
+          "text": "Inputs in status line",
+          "confidence": 0.9577
+        },
+        {
+          "text": "F",
+          "confidence": 0.8525
+        }
+      ]
+    },
+    {
+      "seconds": 381.84,
+      "frame": "32-0381.84s.jpg",
+      "lines": [
+        {
+          "text": "This SECRET Indicator Was",
+          "confidence": 0.9654
+        },
+        {
+          "text": "Hidden on TradingView for",
+          "confidence": 0.9453
+        },
+        {
+          "text": "YEARS",
+          "confidence": 0.9665
+        }
+      ]
+    },
+    {
+      "seconds": 393.78,
+      "frame": "33-0393.78s.jpg",
+      "lines": [
+        {
+          "text": "This SECRET Indicator Was",
+          "confidence": 0.9524
+        },
+        {
+          "text": "Hidden on TradingView for",
+          "confidence": 0.9439
+        },
+        {
+          "text": "YEARS",
+          "confidence": 0.9663
+        },
+        {
+          "text": "Lid",
+          "confidence": 0.5658
+        }
+      ]
+    },
+    {
+      "seconds": 405.71,
+      "frame": "34-0405.71s.jpg",
+      "lines": [
+        {
+          "text": "This SECRET Indicator Was",
+          "confidence": 0.966
+        },
+        {
+          "text": "Hidden on TradingView for",
+          "confidence": 0.9415
+        },
+        {
+          "text": "YEARS",
+          "confidence": 0.9663
+        }
+      ]
+    },
+    {
+      "seconds": 417.64,
+      "frame": "35-0417.64s.jpg",
+      "lines": [
+        {
+          "text": "This SECRET Indicator Was",
+          "confidence": 0.9665
+        },
+        {
+          "text": "Hidden on TradingView for",
+          "confidence": 0.9433
+        },
+        {
+          "text": "YEARS",
+          "confidence": 0.9641
+        },
+        {
+          "text": "THANKS",
+          "confidence": 0.9212
+        }
+      ]
+    }
+  ]
+}

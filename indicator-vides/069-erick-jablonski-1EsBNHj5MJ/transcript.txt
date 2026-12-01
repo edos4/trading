@@ -1,0 +1,17 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0002.80] Bro, this is so easy even a freaking caveman could do it.
+[0002.80–0005.04] Start on 15 minute time frame.
+[0005.04–0011.36] Wait until 10am Eastern and then mark the high and mark the low of the first two candles.
+[0011.36–0013.36] High and low.
+[0013.36–0015.76] If price close above range, we buy.
+[0015.76–0018.40] If price close below range, we sell.
+[0018.40–0021.76] Here, price break under the range but no close.
+[0021.76–0022.88] So we do nothing.
+[0022.88–0025.92] Now price close under the range so we can enter our trade.
+[0025.92–0029.68] We sell and put our stop loss at the opposite end of the range.
+[0029.68–0032.24] And for take profit, we just aim for 10 points.
+[0032.24–0033.52] 10 points.
+[0033.52–0035.92] Now sit back and just let the trade play out.
+[0035.92–0038.00] This strategy, simple and good for beginners.
+[0038.00–0041.04] It, variation of profitable strategy, I learned from Tom Hougar.
+[0041.04–0042.88] So go try for yourself and see these out.

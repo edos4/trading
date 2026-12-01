@@ -1,0 +1,133 @@
+1
+00:00:00,000 --> 00:00:03,521
+One minute scalping strategy
+works every single day and it's
+
+2
+00:00:03,521 --> 00:00:06,401
+so stupid simple that even a
+complete beginner couldn't mess
+
+3
+00:00:06,401 --> 00:00:09,121
+it up I've tested it over
+thousands of trades and it
+
+4
+00:00:09,121 --> 00:00:12,561
+consistently gives me winning
+days like this this and this
+
+5
+00:00:12,561 --> 00:00:15,761
+and the best part is that it
+takes less than 90 minutes of
+
+6
+00:00:15,761 --> 00:00:18,881
+work per day let me explain
+this is called the first candle
+
+7
+00:00:18,881 --> 00:00:21,601
+rule and all you need to
+execute it is the first five
+
+8
+00:00:21,601 --> 00:00:25,521
+minute candle of the day each
+day after the 9: 30 AM open
+
+9
+00:00:25,521 --> 00:00:28,001
+you're going to wait for the
+first 5 minute candle to close
+
+10
+00:00:28,001 --> 00:00:31,981
+and after that candle closes,
+you mark out the high and the
+
+11
+00:00:31,981 --> 00:00:35,261
+low and then you drop down to
+the one minute chart and wait
+
+12
+00:00:35,261 --> 00:00:39,101
+for the market to break one of
+these levels but we need a very
+
+13
+00:00:39,101 --> 00:00:42,701
+specific type of behavior to
+confirm a break and no, it is
+
+14
+00:00:42,701 --> 00:00:46,541
+not just a candle closure and
+most certainly not just a wick
+
+15
+00:00:46,541 --> 00:00:49,501
+and what we're looking for is a
+displacement and the pattern we
+
+16
+00:00:49,501 --> 00:00:53,581
+use to confirm this is a fair
+value gap. Now, fair value gaps
+
+17
+00:00:53,581 --> 00:00:56,221
+are really simple. They're just
+three candle patterns that are
+
+18
+00:00:56,221 --> 00:00:58,861
+created when the market moves
+with a lot of force and leaves
+
+19
+00:00:58,861 --> 00:01:02,281
+a gap between the first and the
+third candles wick. Now, once
+
+20
+00:01:02,281 --> 00:01:05,241
+the fair value gap forms, we
+still need to wait for our
+
+21
+00:01:05,241 --> 00:01:08,681
+confirmation which is a candle
+digging and retesting the fair
+
+22
+00:01:08,681 --> 00:01:12,201
+value gap followed by an
+engulfing candle. Once this
+
+23
+00:01:12,201 --> 00:01:15,401
+engulfing candle closes, we
+enter the trade and target a
+
+24
+00:01:15,401 --> 00:01:18,601
+fixed three to one risk to
+reward. This means that on your
+
+25
+00:01:18,601 --> 00:01:21,401
+winning trades, you're going to
+make three times as much as you
+
+26
+00:01:21,401 --> 00:01:24,761
+lose on the losing trades.
+Simple, mechanical, and
+
+27
+00:01:24,761 --> 00:01:27,311
+repeatable.

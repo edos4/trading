@@ -1,0 +1,24 @@
+{
+  "index": 430,
+  "creator": "Finance with pradip",
+  "url": "https://www.facebook.com/share/r/1FX2sgRgi2/",
+  "group": "9:18 AM (13)",
+  "directory": "430-finance-with-pradip-1FX2sgRgi2",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 2,
+  "last_attempt_at": "2026-11-15T13:24:14.293491+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 1843504,
+    "sha256": "7f41d9cfea793e29321fbb0a2cb8b18e4ccf7bbf7e79596e70ee9dce05157cbb",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:24:19.401536+00:00"
+  },
+  "title": "57K views · 588 reactions | Comment “ Guide” and will send you the details | Finance with pradip",
+  "video_id": "1728467864911826",
+  "duration": 18.368,
+  "resolved_url": "https://m.facebook.com/watch/?v=1728467864911826&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.351639+00:00",
+  "review_method": "manual synthesis of the complete saved transcript and caption with inspection of original chart frames; OCR checked against the images where material"
+}

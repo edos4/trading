@@ -1,0 +1,24 @@
+{
+  "index": 319,
+  "creator": "MrTrader NK",
+  "url": "https://www.facebook.com/share/r/19aFhbgdG8/",
+  "group": "9:11 AM (15)",
+  "directory": "319-mrtrader-nk-19aFhbgdG8",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:16:07.230155+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 1288058,
+    "sha256": "1e6f8ceaef2b2aaf88db5f51b467a6dc3c6c14c6156d655e690e71c5e9a83165",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:16:13.119053+00:00"
+  },
+  "title": "#mrtradernk #forextrading #priceaction #discipline #tradingpsychology | MrTrader NK",
+  "video_id": "1640091481083193",
+  "duration": 8.01,
+  "resolved_url": "https://m.facebook.com/watch/?v=1640091481083193&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.321649+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

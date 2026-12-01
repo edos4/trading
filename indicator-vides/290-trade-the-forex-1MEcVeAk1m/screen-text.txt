@@ -1,0 +1,37 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+BUY OR
+\
+|
+
+[1.36s frame 01-0001.36s.jpg]
+BUY OR SELL?
+i
+\
+|
+
+[2.73s frame 02-0002.73s.jpg]
+BUY OR
+Hi,
+i |
+|
+\
+
+[4.09s frame 03-0004.09s.jpg]
+04
+
+[5.46s frame 04-0005.46s.jpg]
+02
+
+[6.82s frame 05-0006.82s.jpg]
+Ol
+
+[8.19s frame 06-0008.19s.jpg]
+if
+/ oe
+\Y
+
+[9.55s frame 07-0009.55s.jpg]
+i
+DAY

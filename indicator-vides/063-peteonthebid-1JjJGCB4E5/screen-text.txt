@@ -1,0 +1,189 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+
+[5.64s frame 01-0005.64s.jpg]
+29,350
+PRICE OVER TIME
+29,325
+29,300
+29,275
+&
+29,250
+|
+the other half
+|
+29,225
+
+[11.27s frame 02-0011.27s.jpg]
+29,350
+PRICE OVER TIME
+29,300
+29,275
+29,250
+the other half
+29,225
+©
+
+[16.91s frame 03-0016.91s.jpg]
+
+[22.55s frame 04-0022.55s.jpg]
+©
+29,350
+PRICE OVER TIME
+VOLUME AT PRICE
+29,325
+29,300
+ee
+29,289
+|
+29,275
+29,250
+|
+|
+29,225
+
+[28.19s frame 05-0028.19s.jpg]
+O%
+29,350
+PRICE OVER TIME
+VOLUME AT PRICE
+31%
+29,325
+of the day's volume
+29,300
+|
+=== = POC 29,289
+=
+29,275
+29,250
+29,225
+
+[33.82s frame 06-0033.82s.jpg]
+Ot
+29,350
+PRICE OVER TIME
+VOLUME AT PRICE
+70%
+29,325
+of the day's volume
+29,300 ——
+VAH 29,300
+—
+eos
+— POC 29,289
+|
+VAL 29,278
+29,275
+29,250
+|
+29,225
+|
+
+[39.46s frame 07-0039.46s.jpg]
+pushe
+29,350
+PRICE OVER TIME
+VOLUME AT PRICE
+29,325
+29,300 ——
+VAH 29,300
+— POC 29,289
+|
+VAL 29,278
+29,275 =
+29,250
+29,225
+
+[45.10s frame 08-0045.10s.jpg]
+29,350
+PRICE OVER TIME
+VOLUME AT PRICE
+back toward old value
+REJECTED
+29,325
+LOW
+VOLUME
+29,300 ——
+VAH
+=
+— POC 29,289
+|
+—
+VAL 29,278
+29,275 =
+29,250
+29,225
+
+[50.73s frame 09-0050.73s.jpg]
+“3
+a
+29,350
+PRICE OVER TIME
+VOLUME AT PRICE
+29,325
+DEVELOPING
+VALUE
+|
+29,300 ——
+=
+— POC 29,289
+=
+|
+—
+VAL 29,278
+29,250
+29,225
+
+[56.37s frame 10-0056.37s.jpg]
+ad
+29,350
+PRICE OVER TIME
+VOLUME AT PRICE
+— >
+DEVELOPING
+VALUE
+29,325 above old value |
+= NEW LEVELS
+29,300 ——
+POC 29,289
+|
+=
+-
+=
+VAL 29,278
+29,275 =
+29,250
+29,225
+
+[62.01s frame 11-0062.01s.jpg]
+@ CAN
+CAN'T
+Show where
+trading
+happened
+Mark levels
+worth watching
+
+[67.65s frame 12-0067.65s.jpg]
+“
+@ CAN
+© CAN'T
+Show where
+Predict
+trading
+direction
+happened
+Mark levels
+4 Promise price
+worth watching
+Z
+returns to value
+Give you targets
+to plan around
+
+[73.28s frame 13-0073.28s.jpg]
+NEXT
+LOW VOLUME AREAS
+where price tends to move fast
+Follow for part 2

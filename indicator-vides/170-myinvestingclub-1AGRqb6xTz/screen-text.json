@@ -1,0 +1,249 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "DryShips Inc.",
+          "confidence": 0.911
+        },
+        {
+          "text": "|",
+          "confidence": 0.8648
+        },
+        {
+          "text": "— —",
+          "confidence": 0.8072
+        },
+        {
+          "text": "prs",
+          "confidence": 0.5554
+        },
+        {
+          "text": "=",
+          "confidence": 0.9373
+        },
+        {
+          "text": "\\ i",
+          "confidence": 0.6576
+        },
+        {
+          "text": "THERE;SSA\\",
+          "confidence": 0.6106
+        },
+        {
+          "text": "CONGRESS MEMBERS JUST",
+          "confidence": 0.9654
+        },
+        {
+          "text": "BEAT THE S&P 500!",
+          "confidence": 0.9618
+        }
+      ]
+    },
+    {
+      "seconds": 4.56,
+      "frame": "01-0004.56s.jpg",
+      "lines": [
+        {
+          "text": "DryShips Inc.",
+          "confidence": 0.9359
+        },
+        {
+          "text": "pe",
+          "confidence": 0.7241
+        },
+        {
+          "text": "qi",
+          "confidence": 0.5657
+        },
+        {
+          "text": "|",
+          "confidence": 0.9111
+        },
+        {
+          "text": "=",
+          "confidence": 0.6687
+        },
+        {
+          "text": "Les",
+          "confidence": 0.7361
+        },
+        {
+          "text": "—",
+          "confidence": 0.6105
+        },
+        {
+          "text": "TH ERE'S",
+          "confidence": 0.9352
+        },
+        {
+          "text": "CONGRESS MEMBERS JUST",
+          "confidence": 0.9647
+        },
+        {
+          "text": "BEAT THE S&P 500!",
+          "confidence": 0.9518
+        }
+      ]
+    },
+    {
+      "seconds": 9.13,
+      "frame": "02-0009.13s.jpg",
+      "lines": [
+        {
+          "text": "> DryShips Inc.",
+          "confidence": 0.8966
+        },
+        {
+          "text": "pel,",
+          "confidence": 0.6206
+        },
+        {
+          "text": "|",
+          "confidence": 0.6978
+        },
+        {
+          "text": "=",
+          "confidence": 0.8858
+        },
+        {
+          "text": "IS ONLY UPM2%",
+          "confidence": 0.8327
+        },
+        {
+          "text": "r",
+          "confidence": 0.715
+        }
+      ]
+    },
+    {
+      "seconds": 13.69,
+      "frame": "03-0013.69s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.8659
+        }
+      ]
+    },
+    {
+      "seconds": 18.26,
+      "frame": "04-0018.26s.jpg",
+      "lines": [
+        {
+          "text": "Inc.",
+          "confidence": 0.9642
+        },
+        {
+          "text": "Uf",
+          "confidence": 0.6835
+        },
+        {
+          "text": "=",
+          "confidence": 0.8467
+        },
+        {
+          "text": "|",
+          "confidence": 0.9099
+        },
+        {
+          "text": "4",
+          "confidence": 0.6017
+        },
+        {
+          "text": "WHEN TH GHT IT",
+          "confidence": 0.944
+        }
+      ]
+    },
+    {
+      "seconds": 22.82,
+      "frame": "05-0022.82s.jpg",
+      "lines": [
+        {
+          "text": "€",
+          "confidence": 0.6295
+        },
+        {
+          "text": "|",
+          "confidence": 0.8247
+        },
+        {
+          "text": "A",
+          "confidence": 0.7711
+        },
+        {
+          "text": "f",
+          "confidence": 0.874
+        },
+        {
+          "text": "=",
+          "confidence": 0.617
+        }
+      ]
+    },
+    {
+      "seconds": 27.39,
+      "frame": "06-0027.39s.jpg",
+      "lines": [
+        {
+          "text": "ryShips Inc.",
+          "confidence": 0.9471
+        },
+        {
+          "text": "—",
+          "confidence": 0.8092
+        },
+        {
+          "text": "a",
+          "confidence": 0.625
+        },
+        {
+          "text": "[",
+          "confidence": 0.5822
+        },
+        {
+          "text": "|",
+          "confidence": 0.7261
+        },
+        {
+          "text": "J!",
+          "confidence": 0.6153
+        },
+        {
+          "text": "COM M",
+          "confidence": 0.8171
+        }
+      ]
+    },
+    {
+      "seconds": 31.95,
+      "frame": "07-0031.95s.jpg",
+      "lines": [
+        {
+          "text": " DryShips Inc.",
+          "confidence": 0.822
+        },
+        {
+          "text": "=",
+          "confidence": 0.87
+        },
+        {
+          "text": "=",
+          "confidence": 0.5977
+        },
+        {
+          "text": "|",
+          "confidence": 0.7686
+        },
+        {
+          "text": "TO",
+          "confidence": 0.9312
+        }
+      ]
+    }
+  ]
+}

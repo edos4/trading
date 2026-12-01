@@ -1,0 +1,104 @@
+1
+00:00:00,000 --> 00:00:02,701
+Pasos para identificar
+correctamente una entrada en
+
+2
+00:00:02,701 --> 00:00:05,161
+compra. Paso número uno, espera
+la manipulación, el precio
+
+3
+00:00:05,161 --> 00:00:08,821
+primero debe barrer un mínimo
+anterior, esto activa los stop
+
+4
+00:00:08,821 --> 00:00:11,341
+los que están por debajo de ese
+mínimo, genera liquidez para el
+
+5
+00:00:11,341 --> 00:00:14,521
+movimiento alcista. Sin esta
+manipulación faltaría
+
+6
+00:00:14,521 --> 00:00:17,521
+combustible para el verdadero
+movimiento. Ese barrido es lo
+
+7
+00:00:17,521 --> 00:00:20,701
+que impulsará el precio. Paso
+número dos, espera la ruptura
+
+8
+00:00:20,701 --> 00:00:23,281
+de estructura. Después de la
+manipulación, el precio va a
+
+9
+00:00:23,281 --> 00:00:25,741
+romper una estructura al alza,
+formando un máximo más alto.
+
+10
+00:00:25,741 --> 00:00:29,501
+Mira como este máximo supera al
+anterior. Esto es un máximo más
+
+11
+00:00:29,501 --> 00:00:32,501
+confirma que los compradores
+estén entrando con fuerza y que
+
+12
+00:00:32,501 --> 00:00:35,501
+el impulso ahora apunte hacia
+arriba. Paso número tres,
+
+13
+00:00:35,501 --> 00:00:38,501
+espera el retesteo. Este es el
+filtro más importante. Nunca
+
+14
+00:00:38,501 --> 00:00:41,501
+vayas a perseguir la ruptura
+inicial. Espera que el precio
+
+15
+00:00:41,501 --> 00:00:44,861
+retroceda, vuelve a probar el
+nivel que rompió. Ese retroceso
+
+16
+00:00:44,861 --> 00:00:48,461
+es tu entrada. Tu va debajo del
+mínimo de la manipulación y tu
+
+17
+00:00:48,461 --> 00:00:51,701
+objetivo debe ser ganar tres
+veces lo que arriesgas. Ahora
+
+18
+00:00:51,701 --> 00:00:54,641
+recuerda estos tres pasos.
+Manipulación ruptura de
+
+19
+00:00:54,641 --> 00:00:57,341
+estructura y retesteo.
+Domínalos y dejarás de
+
+20
+00:00:57,341 --> 00:00:59,781
+perseguir entradas. Sígueme y
+este video si quieres
+
+21
+00:00:59,781 --> 00:01:03,701
+convertirte en un master de la
+operativa.

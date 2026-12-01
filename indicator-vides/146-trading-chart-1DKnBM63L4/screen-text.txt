@@ -1,0 +1,116 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+Stop: 0.00093 (0.98
+) 93, Amount
+50
+Closed P&L: 0.00043, Qty:
+268817.204
+i
+Risk/Re
+rd Ratio: 0.46
+Target: 0
+0043 (0.45'
+) 43, Amount: 1115.59
+i
+|
+I
+juy
+
+[4.20s frame 01-0004.20s.jpg]
+688
+47.20
+.
+TRADING
+31, Qty:
+7.86
+Ratio:
+—
+
+[8.40s frame 02-0008.40s.jpg]
+TRADING
+Change interval
+30
+30 MINUTES
+CHART,
+|
+
+[12.61s frame 03-0012.61s.jpg]
+TRADING
+Indicators, Metrics & Strategies
+=
+Favorites
+Average Directional Index
+My scripts
+Easy SR
+Technicals
+Linear Regression Candles
+Financials
+Market Structure Break & (
+[J Community Scripts
+Range Filter & Labels
+UT Bot Alerts
+Vdub FX SniperVX2 Color
+¥%& Volume Based Buy and Sel
+NOW
+
+[16.81s frame 04-0016.81s.jpg]
+TRADING
+UT Bot Alerts
+Inputs
+Style
+Visibility
+Key Vaule. 'This changes the sensitivity'
+ATR Period
+Signals from Heikin Ashi Candles
+Defaults
+
+[21.01s frame 05-0021.01s.jpg]
+LinReg Candles
+Inputs
+Style
+Visibility
+LinReg Candles
+Body
+Wick
+\
+Border
+LinReg Candles
+Body
+Wick
+a
+Border
+Y Plot
+COPY
+Precision
+Default
+Labels on price scale
+Values in status line
+
+[25.21s frame 06-0025.21s.jpg]
+Stop: 0.00085 (0.84%) 85, Amount: 750
+$e
+\
+Closed P&L: —0.00085, Qty: 294117.647
+Risk/Reward Ratio: 4.12
+Target: 0.00
+(3.45
+Amount
+29.41
+Se
+| Buy
+| |
+|
+i
+
+[29.42s frame 07-0029.42s.jpg]
+Stop: 0.00185 (1.83%) 185, Amount: 750
+$e
+\
+Closed P&L: 0.00830, Qt
+135135.135
+Risk/Reward Ratio: 4
+i
+|
+Buy
+Target: 0.00830 (8.19%) 830, Amount: 2121.62

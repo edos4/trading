@@ -1,0 +1,38 @@
+1
+00:00:00,000 --> 00:00:03,601
+Is a Fair Value Gap? A Fair
+Value Gap is an imbalance left
+
+2
+00:00:03,601 --> 00:00:06,961
+behind when price moves too
+fast. Normally, buyers and
+
+3
+00:00:06,961 --> 00:00:10,081
+sellers trade evenly back and
+forth in equal amount. So,
+
+4
+00:00:10,081 --> 00:00:13,601
+sometimes one side completely
+takes over the auction. Price
+
+5
+00:00:13,601 --> 00:00:17,281
+rips in one direction and
+leaves orders unfilled. That
+
+6
+00:00:17,281 --> 00:00:20,481
+pocket of unfilled orders is
+the Fair Value Gap and because
+
+7
+00:00:20,481 --> 00:00:23,841
+those orders are still sitting
+there, price often comes back
+
+8
+00:00:23,841 --> 00:00:28,001
+to fill it before carrying on.

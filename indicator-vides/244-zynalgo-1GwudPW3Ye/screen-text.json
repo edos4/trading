@@ -1,0 +1,145 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "XAUUSD",
+          "confidence": 0.9139
+        },
+        {
+          "text": "5m 15m ~",
+          "confidence": 0.8682
+        },
+        {
+          "text": "1.62",
+          "confidence": 0.9378
+        },
+        {
+          "text": "0.00",
+          "confidence": 0.9233
+        },
+        {
+          "text": "Trendline V5.0 [ZynAlgo]",
+          "confidence": 0.9039
+        },
+        {
+          "text": "vil",
+          "confidence": 0.5892
+        },
+        {
+          "text": "yi",
+          "confidence": 0.7069
+        },
+        {
+          "text": "|",
+          "confidence": 0.7852
+        },
+        {
+          "text": "|",
+          "confidence": 0.8599
+        },
+        {
+          "text": "|",
+          "confidence": 0.8699
+        }
+      ]
+    },
+    {
+      "seconds": 2.05,
+      "frame": "01-0002.05s.jpg",
+      "lines": [
+        {
+          "text": "\"| this sooner",
+          "confidence": 0.8714
+        }
+      ]
+    },
+    {
+      "seconds": 4.1,
+      "frame": "02-0004.10s.jpg",
+      "lines": [
+        {
+          "text": "| wish",
+          "confidence": 0.7638
+        },
+        {
+          "text": "known this sooner",
+          "confidence": 0.6938
+        },
+        {
+          "text": "|",
+          "confidence": 0.7435
+        }
+      ]
+    },
+    {
+      "seconds": 6.15,
+      "frame": "03-0006.15s.jpg",
+      "lines": [
+        {
+          "text": "| Wish | known'this ‘sooner",
+          "confidence": 0.6504
+        }
+      ]
+    },
+    {
+      "seconds": 8.2,
+      "frame": "04-0008.20s.jpg",
+      "lines": [
+        {
+          "text": "Ish Thad Known this sooner",
+          "confidence": 0.8823
+        },
+        {
+          "text": "=",
+          "confidence": 0.6811
+        }
+      ]
+    },
+    {
+      "seconds": 10.25,
+      "frame": "05-0010.25s.jpg",
+      "lines": [
+        {
+          "text": "——",
+          "confidence": 0.6211
+        },
+        {
+          "text": "| wish known this sooner",
+          "confidence": 0.8959
+        }
+      ]
+    },
+    {
+      "seconds": 12.3,
+      "frame": "06-0012.30s.jpg",
+      "lines": [
+        {
+          "text": "| wish | had known this sooner",
+          "confidence": 0.9122
+        },
+        {
+          "text": "|",
+          "confidence": 0.9294
+        },
+        {
+          "text": "|",
+          "confidence": 0.8768
+        }
+      ]
+    },
+    {
+      "seconds": 14.35,
+      "frame": "07-0014.35s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.9477
+        }
+      ]
+    }
+  ]
+}

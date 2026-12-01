@@ -1,0 +1,189 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "@ SAPP",
+          "confidence": 0.8556
+        },
+        {
+          "text": "MASTER THE MARKET",
+          "confidence": 0.9641
+        }
+      ]
+    },
+    {
+      "seconds": 2.87,
+      "frame": "01-0002.87s.jpg",
+      "lines": [
+        {
+          "text": "a SAPP",
+          "confidence": 0.7782
+        },
+        {
+          "text": "MASTER THE MARKET",
+          "confidence": 0.9656
+        }
+      ]
+    },
+    {
+      "seconds": 5.75,
+      "frame": "02-0005.75s.jpg",
+      "lines": [
+        {
+          "text": ",",
+          "confidence": 0.5679
+        },
+        {
+          "text": "& SAPP",
+          "confidence": 0.7927
+        },
+        {
+          "text": "MASTER THE MARKET",
+          "confidence": 0.9649
+        }
+      ]
+    },
+    {
+      "seconds": 8.62,
+      "frame": "03-0008.62s.jpg",
+      "lines": [
+        {
+          "text": "& SAPP",
+          "confidence": 0.8349
+        },
+        {
+          "text": "MASTER THE MARKET",
+          "confidence": 0.9649
+        }
+      ]
+    },
+    {
+      "seconds": 11.5,
+      "frame": "04-0011.50s.jpg",
+      "lines": [
+        {
+          "text": "SAPP",
+          "confidence": 0.9512
+        },
+        {
+          "text": "MASTER THE MARKET",
+          "confidence": 0.964
+        }
+      ]
+    },
+    {
+      "seconds": 14.37,
+      "frame": "05-0014.37s.jpg",
+      "lines": [
+        {
+          "text": "MASTER THE MARKE",
+          "confidence": 0.933
+        },
+        {
+          "text": "Target: 13.455 (0.796%) 1,345.5, Amount: 12",
+          "confidence": 0.948
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9487
+        },
+        {
+          "text": "DEMAND",
+          "confidence": 0.9648
+        },
+        {
+          "text": "Open PnL: 10.100, 18",
+          "confidence": 0.9375
+        },
+        {
+          "text": "Risk/ reward ra",
+          "confidence": 0.67
+        },
+        {
+          "text": "O",
+          "confidence": 0.8016
+        },
+        {
+          "text": "EXECUTION & TARGETS",
+          "confidence": 0.9423
+        },
+        {
+          "text": "e Entry: Demand Zone + Trendline",
+          "confidence": 0.9419
+        },
+        {
+          "text": "Support confluence @",
+          "confidence": 0.9333
+        },
+        {
+          "text": "e Stop Loss: Protected safely below",
+          "confidence": 0.9456
+        },
+        {
+          "text": "Demand Zone @",
+          "confidence": 0.9362
+        },
+        {
+          "text": "¢ Target: Buy-Side Liquidity /",
+          "confidence": 0.8893
+        }
+      ]
+    },
+    {
+      "seconds": 17.24,
+      "frame": "06-0017.24s.jpg",
+      "lines": [
+        {
+          "text": "Target: 23.650 (1.399%) 2,365.0, Amount: 2118.3",
+          "confidence": 0.9648
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9421
+        },
+        {
+          "text": "O",
+          "confidence": 0.7179
+        },
+        {
+          "text": "SArr",
+          "confidence": 0.6949
+        },
+        {
+          "text": "THE MARKET —",
+          "confidence": 0.8483
+        }
+      ]
+    },
+    {
+      "seconds": 20.12,
+      "frame": "07-0020.12s.jpg",
+      "lines": [
+        {
+          "text": "i",
+          "confidence": 0.5534
+        },
+        {
+          "text": "MASTER THE MARKET",
+          "confidence": 0.9501
+        },
+        {
+          "text": "l",
+          "confidence": 0.6626
+        },
+        {
+          "text": "SAPP",
+          "confidence": 0.928
+        },
+        {
+          "text": "MASTER THE MARKET",
+          "confidence": 0.9646
+        }
+      ]
+    }
+  ]
+}

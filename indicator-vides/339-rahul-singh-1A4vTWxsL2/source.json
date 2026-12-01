@@ -1,0 +1,24 @@
+{
+  "index": 339,
+  "creator": "Rahul Singh",
+  "url": "https://www.facebook.com/share/r/1A4vTWxsL2/",
+  "group": "9:12 AM (16)",
+  "directory": "339-rahul-singh-1A4vTWxsL2",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:16:46.135864+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 546963,
+    "sha256": "120541b577ac2934f4402654e1e73f50a3f5fe58d51824407fd27414d6c90d73",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:16:54.420596+00:00"
+  },
+  "title": "13 comments | Symmetrical Triangle 📊 Follow For Rahull👁️ & iamrahul Trader More 💸 . #forex #trading #tradingtips #tradingstrategy #instagram | Rahul Singh",
+  "video_id": "2978277699202256",
+  "duration": 6.899,
+  "resolved_url": "https://m.facebook.com/watch/?v=2978277699202256&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.326820+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

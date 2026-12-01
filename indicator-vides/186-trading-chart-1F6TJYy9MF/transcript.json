@@ -1,0 +1,66 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:23:11.366964+00:00",
+  "language": "en",
+  "language_probability": 0.9987311959266663,
+  "duration": 43.6999375,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.6,
+      "text": "This scalping strategy I made over 210% profit in just one week.",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 5.6,
+      "end": 8.56,
+      "text": "For this strategy you need to add three indicators.",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 8.56,
+      "end": 14.8,
+      "text": "The first is the MACD and you have to change the setting a little bit like I do here.",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 14.8,
+      "end": 21.2,
+      "text": "Next you add a RSI indicator and change the time frame to 5 minutes.",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 21.2,
+      "end": 27.72,
+      "text": "Last you have to add the parabolic SAR and change it from 002 to 001.",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 27.72,
+      "end": 32.08,
+      "text": "The strategy is super easy to follow, when the blue line crosses below the price",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 32.08,
+      "end": 36.34,
+      "text": "in the relative strength index is over 50. This is a bi-signal and you should look for",
+      "avg_logprob": -0.168,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 36.34,
+      "end": 43.65,
+      "text": "long trades. When the MACD is close to minus 0.1 you should exit the trade.",
+      "avg_logprob": -0.168,
+      "no_speech_prob": 0.007
+    }
+  ]
+}

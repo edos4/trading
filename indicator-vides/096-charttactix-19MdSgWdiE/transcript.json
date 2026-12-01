@@ -1,0 +1,122 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:06:01.917671+00:00",
+  "language": "en",
+  "language_probability": 0.9991669654846191,
+  "duration": 82.9013125,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.2,
+      "text": "There are three confirmations I personally look for.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 3.2,
+      "end": 6.8,
+      "text": "The first confirmation is the candle formation.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 6.8,
+      "end": 11.84,
+      "text": "If price trades above a previous high or below a previous low",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 11.84,
+      "end": 15.36,
+      "text": "and immediately starts printing strong rejection candles,",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 15.36,
+      "end": 20.08,
+      "text": "that's usually a good indication that we're looking at a liquidity sweep.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 20.08,
+      "end": 24.08,
+      "text": "Those rejection candles tell us that price attempted to trade beyond that",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 24.08,
+      "end": 28.24,
+      "text": "level but was quickly rejected. On the other hand,",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 28.24,
+      "end": 34.64,
+      "text": "If price breaks the level, prints strong bullish candles above a high or strong bearish candles",
+      "avg_logprob": -0.09,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 34.64,
+      "end": 41.68,
+      "text": "below a low, that's more likely to be a breakout. So always pay attention to how price reacts",
+      "avg_logprob": -0.09,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 41.68,
+      "end": 47.52,
+      "text": "after taking the liquidity. The second confirmation is how price approaches the",
+      "avg_logprob": -0.09,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 47.52,
+      "end": 54.08,
+      "text": "liquidity. This is something a lot of traders overlook. Ask yourself, did price move towards",
+      "avg_logprob": -0.09,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 54.08,
+      "end": 61.84,
+      "text": "that high or that low, impulsively or correctively. If price is aggressively pushing towards a",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.046
+    },
+    {
+      "start": 61.84,
+      "end": 67.64,
+      "text": "previous high with strong bullish momentum, then the probability of price simply breaking",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.046
+    },
+    {
+      "start": 67.64,
+      "end": 74.36,
+      "text": "through that high is generally much higher. On the other hand, if price slowly and correctively",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.046
+    },
+    {
+      "start": 74.36,
+      "end": 79.68,
+      "text": "works its way back towards that high, the probability of it sweeping the liquidity",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.046
+    },
+    {
+      "start": 79.68,
+      "end": 82.68,
+      "text": "and then reversing becomes much higher.",
+      "avg_logprob": -0.354,
+      "no_speech_prob": 0.002
+    }
+  ]
+}

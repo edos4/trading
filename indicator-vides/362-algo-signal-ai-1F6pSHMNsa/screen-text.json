@@ -1,0 +1,397 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "INEW",
+          "confidence": 0.9229
+        },
+        {
+          "text": "AN",
+          "confidence": 0.5742
+        },
+        {
+          "text": "High",
+          "confidence": 0.9666
+        },
+        {
+          "text": "PRO TRADER",
+          "confidence": 0.9492
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.969
+        },
+        {
+          "text": "Broken structure]",
+          "confidence": 0.8238
+        },
+        {
+          "text": "Lower low \\",
+          "confidence": 0.9272
+        },
+        {
+          "text": "Failed to form new lower low",
+          "confidence": 0.9292
+        }
+      ]
+    },
+    {
+      "seconds": 0.7,
+      "frame": "01-0000.70s.jpg",
+      "lines": [
+        {
+          "text": "INEW",
+          "confidence": 0.9229
+        },
+        {
+          "text": "AN",
+          "confidence": 0.5742
+        },
+        {
+          "text": "High",
+          "confidence": 0.9666
+        },
+        {
+          "text": "PRO TRADER",
+          "confidence": 0.9492
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.969
+        },
+        {
+          "text": "Broken structure]",
+          "confidence": 0.8238
+        },
+        {
+          "text": "Lower low \\",
+          "confidence": 0.9272
+        },
+        {
+          "text": "Failed to form new lower low",
+          "confidence": 0.9292
+        }
+      ]
+    },
+    {
+      "seconds": 1.4,
+      "frame": "02-0001.40s.jpg",
+      "lines": [
+        {
+          "text": "INEW",
+          "confidence": 0.9229
+        },
+        {
+          "text": "AN",
+          "confidence": 0.5983
+        },
+        {
+          "text": "High",
+          "confidence": 0.9666
+        },
+        {
+          "text": "PRO TRADER",
+          "confidence": 0.9521
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.969
+        },
+        {
+          "text": "Broken structure]",
+          "confidence": 0.8362
+        },
+        {
+          "text": "Lower low \\",
+          "confidence": 0.918
+        },
+        {
+          "text": "Failed to form new lower low",
+          "confidence": 0.9292
+        }
+      ]
+    },
+    {
+      "seconds": 2.09,
+      "frame": "03-0002.09s.jpg",
+      "lines": [
+        {
+          "text": "INEW",
+          "confidence": 0.9229
+        },
+        {
+          "text": "AN",
+          "confidence": 0.5983
+        },
+        {
+          "text": "High",
+          "confidence": 0.9666
+        },
+        {
+          "text": "PRO TRADER",
+          "confidence": 0.9521
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.969
+        },
+        {
+          "text": "Broken structure]",
+          "confidence": 0.8362
+        },
+        {
+          "text": "Lower low \\",
+          "confidence": 0.918
+        },
+        {
+          "text": "Failed to form new lower low",
+          "confidence": 0.9292
+        }
+      ]
+    },
+    {
+      "seconds": 2.79,
+      "frame": "04-0002.79s.jpg",
+      "lines": [
+        {
+          "text": "INEW",
+          "confidence": 0.9229
+        },
+        {
+          "text": "AN",
+          "confidence": 0.5983
+        },
+        {
+          "text": "High",
+          "confidence": 0.9666
+        },
+        {
+          "text": "PRO TRADER",
+          "confidence": 0.949
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.969
+        },
+        {
+          "text": "Broken structure]",
+          "confidence": 0.8362
+        },
+        {
+          "text": "Lower low \\",
+          "confidence": 0.918
+        },
+        {
+          "text": "Failed to form new lower low",
+          "confidence": 0.9292
+        }
+      ]
+    },
+    {
+      "seconds": 3.49,
+      "frame": "05-0003.49s.jpg",
+      "lines": [
+        {
+          "text": "INEW",
+          "confidence": 0.9153
+        },
+        {
+          "text": "i",
+          "confidence": 0.7848
+        },
+        {
+          "text": "f",
+          "confidence": 0.6499
+        },
+        {
+          "text": "AN",
+          "confidence": 0.5604
+        },
+        {
+          "text": "High",
+          "confidence": 0.9664
+        },
+        {
+          "text": "PRO TRADER",
+          "confidence": 0.9539
+        },
+        {
+          "text": "Lower High",
+          "confidence": 0.961
+        },
+        {
+          "text": "Lower high",
+          "confidence": 0.9686
+        },
+        {
+          "text": "m2",
+          "confidence": 0.6835
+        },
+        {
+          "text": "Lower low",
+          "confidence": 0.9536
+        },
+        {
+          "text": "x",
+          "confidence": 0.7204
+        },
+        {
+          "text": "x",
+          "confidence": 0.6216
+        },
+        {
+          "text": "Broken structure",
+          "confidence": 0.8388
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9691
+        },
+        {
+          "text": "Lower low \\",
+          "confidence": 0.8878
+        },
+        {
+          "text": "Failed to form new lower low",
+          "confidence": 0.9216
+        }
+      ]
+    },
+    {
+      "seconds": 4.19,
+      "frame": "06-0004.19s.jpg",
+      "lines": [
+        {
+          "text": "INEW",
+          "confidence": 0.913
+        },
+        {
+          "text": "i",
+          "confidence": 0.7487
+        },
+        {
+          "text": "f",
+          "confidence": 0.5816
+        },
+        {
+          "text": "/",
+          "confidence": 0.5659
+        },
+        {
+          "text": "High",
+          "confidence": 0.9677
+        },
+        {
+          "text": "PRO TRADER",
+          "confidence": 0.9498
+        },
+        {
+          "text": "Lower High",
+          "confidence": 0.9663
+        },
+        {
+          "text": "Lower high",
+          "confidence": 0.9688
+        },
+        {
+          "text": "m2",
+          "confidence": 0.696
+        },
+        {
+          "text": "Lower low",
+          "confidence": 0.9605
+        },
+        {
+          "text": "x",
+          "confidence": 0.6071
+        },
+        {
+          "text": "Broken 7",
+          "confidence": 0.7417
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9691
+        },
+        {
+          "text": "Lower low",
+          "confidence": 0.9657
+        },
+        {
+          "text": "Failed to form new lower low",
+          "confidence": 0.9042
+        }
+      ]
+    },
+    {
+      "seconds": 4.88,
+      "frame": "07-0004.88s.jpg",
+      "lines": [
+        {
+          "text": "INEW",
+          "confidence": 0.913
+        },
+        {
+          "text": "i",
+          "confidence": 0.7487
+        },
+        {
+          "text": "f",
+          "confidence": 0.5816
+        },
+        {
+          "text": "/",
+          "confidence": 0.5659
+        },
+        {
+          "text": "High",
+          "confidence": 0.9677
+        },
+        {
+          "text": "PRO TRADER",
+          "confidence": 0.9498
+        },
+        {
+          "text": "Lower High",
+          "confidence": 0.9663
+        },
+        {
+          "text": "Lower high",
+          "confidence": 0.9688
+        },
+        {
+          "text": "m2",
+          "confidence": 0.696
+        },
+        {
+          "text": "Lower low",
+          "confidence": 0.9605
+        },
+        {
+          "text": "x",
+          "confidence": 0.6071
+        },
+        {
+          "text": "Broken 7",
+          "confidence": 0.7417
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9691
+        },
+        {
+          "text": "Lower low",
+          "confidence": 0.9657
+        },
+        {
+          "text": "Failed to form new lower low",
+          "confidence": 0.9042
+        }
+      ]
+    }
+  ]
+}

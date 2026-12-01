@@ -1,0 +1,133 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "hy",
+          "confidence": 0.6727
+        },
+        {
+          "text": "i",
+          "confidence": 0.5844
+        }
+      ]
+    },
+    {
+      "seconds": 2.26,
+      "frame": "01-0002.26s.jpg",
+      "lines": [
+        {
+          "text": "J i",
+          "confidence": 0.6936
+        },
+        {
+          "text": "i!",
+          "confidence": 0.632
+        },
+        {
+          "text": "|",
+          "confidence": 0.9011
+        },
+        {
+          "text": "i",
+          "confidence": 0.9081
+        }
+      ]
+    },
+    {
+      "seconds": 4.53,
+      "frame": "02-0004.53s.jpg",
+      "lines": [
+        {
+          "text": "(",
+          "confidence": 0.6124
+        },
+        {
+          "text": "|",
+          "confidence": 0.8968
+        }
+      ]
+    },
+    {
+      "seconds": 6.79,
+      "frame": "03-0006.79s.jpg",
+      "lines": [
+        {
+          "text": "| !",
+          "confidence": 0.7443
+        },
+        {
+          "text": "i",
+          "confidence": 0.6137
+        },
+        {
+          "text": "\\ EF",
+          "confidence": 0.7169
+        }
+      ]
+    },
+    {
+      "seconds": 9.06,
+      "frame": "04-0009.06s.jpg",
+      "lines": [
+        {
+          "text": "\\",
+          "confidence": 0.6403
+        }
+      ]
+    },
+    {
+      "seconds": 11.32,
+      "frame": "05-0011.32s.jpg",
+      "lines": [
+        {
+          "text": "i",
+          "confidence": 0.7839
+        },
+        {
+          "text": "f",
+          "confidence": 0.9258
+        }
+      ]
+    },
+    {
+      "seconds": 13.59,
+      "frame": "06-0013.59s.jpg",
+      "lines": [
+        {
+          "text": "(i",
+          "confidence": 0.5995
+        },
+        {
+          "text": "EAKOUT",
+          "confidence": 0.804
+        },
+        {
+          "text": "ii",
+          "confidence": 0.6425
+        }
+      ]
+    },
+    {
+      "seconds": 15.85,
+      "frame": "07-0015.85s.jpg",
+      "lines": [
+        {
+          "text": "BREAKOUT",
+          "confidence": 0.9624
+        },
+        {
+          "text": "IDE TRADE",
+          "confidence": 0.9594
+        },
+        {
+          "text": "|",
+          "confidence": 0.5928
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "index": 156,
+  "creator": "Goh Brad",
+  "url": "https://www.facebook.com/share/r/1DXgSyNT4J/",
+  "group": "8:49 AM (15)",
+  "directory": "156-goh-brad-1DXgSyNT4J",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:10:06.214231+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 7389328,
+    "sha256": "ebb97fb2f7749464799c061216d728640b145a8f919d2974b8d2b39a8547f917",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:10:12.383099+00:00"
+  },
+  "title": "5.7K views · 209 reactions | The 3 M’s Every Trader Needs to Master #tradinggeek #bradgoh #trading #forex | Goh Brad",
+  "video_id": "1837652290749398",
+  "duration": 41.702,
+  "resolved_url": "https://m.facebook.com/watch/?v=1837652290749398&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.278741+00:00",
+  "review_method": "manual interpretation of saved caption and sampled original frames, with the unreliable machine transcript treated cautiously"
+}

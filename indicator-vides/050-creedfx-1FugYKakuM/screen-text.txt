@@ -1,0 +1,70 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+DEMAND ZONE ENTRY
+DROP
+RALLY
+BASE
+BUY
+DEMAND ZONE
+STOP
+
+[4.01s frame 01-0004.01s.jpg]
+DEMAND ZONE ENTRY
+Drop - base - rally
+DROP
+a
+
+[8.02s frame 02-0008.02s.jpg]
+DEMAND ZONE ENTRY
+Demand zone
+RALLY
+DROP
+BASE
+the pause. That
+
+[12.04s frame 03-0012.04s.jpg]
+DEMAND ZONE ENTRY
+Wait for the ret
+DROP
+RALLY
+DEMAND ZONE
+the fresh zone
+
+[16.05s frame 04-0016.05s.jpg]
+DEMAND ZONE ENTRY
+Entry + stop
+|
+DROP
+RALLY TARGET
+BASE
+DEMAND ZONE
+STOP
+Target the last
+high.
+
+[20.06s frame 05-0020.06s.jpg]
+Comment BUY or SELL
+Stuck? Ask in the comments
+Entry + stop
+=
+TARGET
+DROP
+RALLY i 0
+BASE
+DEMAND ZONE
+STOP
+
+[24.07s frame 06-0024.07s.jpg]
+DEMAND ZONE ENTRY
++ FOLLOW
+THE CREEDFX COURSE
+Follow for more. Course
+drops 1 Jan 2027.
+
+[28.08s frame 07-0028.08s.jpg]
+DEMAND ZONE ENTRY
++ FOLLOW
+THE CREEDFX COURSE
+Follow for more. Course
+drops 1 Jan 2027.

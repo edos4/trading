@@ -1,0 +1,108 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T12:53:17.583008+00:00",
+  "language": "en",
+  "language_probability": 0.9987648725509644,
+  "duration": 51.292875,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.8,
+      "text": "Change of Character, or C-H-O-C-H, the first sign that a trend is about to reverse.",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 6.8,
+      "end": 11.92,
+      "text": "Let's see it on a live chart. In an uptrend, price makes higher highs and higher lows.",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 12.48,
+      "end": 17.68,
+      "text": "Every break of a high is a break of structure, and the trend continues. But now, watch.",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 18.24,
+      "end": 23.6,
+      "text": "Price fails to make a new high, and breaks below the last higher low. That's the change of",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 23.6,
+      "end": 28.96,
+      "text": "character. A break of structure means the trend continues. A change of character means the",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 28.96,
+      "end": 30.96,
+      "text": "the trend may be reversing.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 30.96,
+      "end": 34.12,
+      "text": "Don't sell right away, wait for price to pull back.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 34.12,
+      "end": 36.86,
+      "text": "The broken low now acts as resistance.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 36.86,
+      "end": 39.52,
+      "text": "When price rejects that level, enter a sell",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 39.52,
+      "end": 42.36,
+      "text": "and place your stop loss above the lower high.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 42.36,
+      "end": 45.56,
+      "text": "And look, the market reversed into a new downtrend.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 45.56,
+      "end": 48.44,
+      "text": "For more trading lessons, follow Time to Trade",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 48.44,
+      "end": 50.0,
+      "text": "and join our Telegram channel.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 50.0,
+      "end": 51.32,
+      "text": "The link is in the bio.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.001
+    }
+  ]
+}

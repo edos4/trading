@@ -1,0 +1,785 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "PATTERNS",
+          "confidence": 0.9132
+        },
+        {
+          "text": "Second Top",
+          "confidence": 0.9067
+        },
+        {
+          "text": "—Neck Line",
+          "confidence": 0.8857
+        },
+        {
+          "text": "in,",
+          "confidence": 0.5939
+        },
+        {
+          "text": "Double Top",
+          "confidence": 0.9572
+        },
+        {
+          "text": "he",
+          "confidence": 0.7119
+        },
+        {
+          "text": "Neck Line",
+          "confidence": 0.8356
+        },
+        {
+          "text": "=",
+          "confidence": 0.9026
+        },
+        {
+          "text": "1",
+          "confidence": 0.816
+        },
+        {
+          "text": "First Bottom:",
+          "confidence": 0.8021
+        },
+        {
+          "text": "!",
+          "confidence": 0.6237
+        },
+        {
+          "text": "Second Bottom",
+          "confidence": 0.9375
+        },
+        {
+          "text": "Double Bottom",
+          "confidence": 0.9662
+        },
+        {
+          "text": "|",
+          "confidence": 0.823
+        },
+        {
+          "text": "‘wh",
+          "confidence": 0.8362
+        },
+        {
+          "text": "!",
+          "confidence": 0.6044
+        },
+        {
+          "text": "Triple Top",
+          "confidence": 0.9629
+        },
+        {
+          "text": "First Bottom",
+          "confidence": 0.9206
+        },
+        {
+          "text": "Third Bottom",
+          "confidence": 0.8501
+        },
+        {
+          "text": "Triple Bottom",
+          "confidence": 0.9645
+        },
+        {
+          "text": "Second Bottom",
+          "confidence": 0.946
+        },
+        {
+          "text": "‘IMPERIAL |",
+          "confidence": 0.6603
+        }
+      ]
+    },
+    {
+      "seconds": 0.7,
+      "frame": "01-0000.70s.jpg",
+      "lines": [
+        {
+          "text": "PATTERNS",
+          "confidence": 0.9132
+        },
+        {
+          "text": "First Top",
+          "confidence": 0.6041
+        },
+        {
+          "text": "Second Top",
+          "confidence": 0.9142
+        },
+        {
+          "text": "—Neck Line",
+          "confidence": 0.8857
+        },
+        {
+          "text": "in,",
+          "confidence": 0.5939
+        },
+        {
+          "text": "Double Top",
+          "confidence": 0.9572
+        },
+        {
+          "text": "he",
+          "confidence": 0.7119
+        },
+        {
+          "text": "Neck Line",
+          "confidence": 0.8356
+        },
+        {
+          "text": "=",
+          "confidence": 0.9026
+        },
+        {
+          "text": "1",
+          "confidence": 0.816
+        },
+        {
+          "text": "First Bottom:",
+          "confidence": 0.8021
+        },
+        {
+          "text": "!",
+          "confidence": 0.6237
+        },
+        {
+          "text": "Second Bottom",
+          "confidence": 0.9375
+        },
+        {
+          "text": "Double Bottom",
+          "confidence": 0.9662
+        },
+        {
+          "text": "|",
+          "confidence": 0.823
+        },
+        {
+          "text": "‘wh",
+          "confidence": 0.8362
+        },
+        {
+          "text": "!",
+          "confidence": 0.6044
+        },
+        {
+          "text": "Triple Top",
+          "confidence": 0.9629
+        },
+        {
+          "text": "First Bottom",
+          "confidence": 0.9206
+        },
+        {
+          "text": "Third Bottom",
+          "confidence": 0.8501
+        },
+        {
+          "text": "Triple Bottom",
+          "confidence": 0.9645
+        },
+        {
+          "text": "Second Bottom",
+          "confidence": 0.946
+        },
+        {
+          "text": "‘IMPERIAL |",
+          "confidence": 0.6603
+        }
+      ]
+    },
+    {
+      "seconds": 1.4,
+      "frame": "02-0001.40s.jpg",
+      "lines": [
+        {
+          "text": "PATTERNS",
+          "confidence": 0.9132
+        },
+        {
+          "text": "First Top",
+          "confidence": 0.6072
+        },
+        {
+          "text": "Second Top",
+          "confidence": 0.8956
+        },
+        {
+          "text": "—Neck Line",
+          "confidence": 0.8857
+        },
+        {
+          "text": "in,",
+          "confidence": 0.5939
+        },
+        {
+          "text": "Double Top",
+          "confidence": 0.9572
+        },
+        {
+          "text": "he",
+          "confidence": 0.7119
+        },
+        {
+          "text": "Neck Line",
+          "confidence": 0.8356
+        },
+        {
+          "text": "=",
+          "confidence": 0.9026
+        },
+        {
+          "text": "1",
+          "confidence": 0.816
+        },
+        {
+          "text": "First Bottom:",
+          "confidence": 0.8021
+        },
+        {
+          "text": "!",
+          "confidence": 0.6237
+        },
+        {
+          "text": "Second Bottom",
+          "confidence": 0.9375
+        },
+        {
+          "text": "Double Bottom",
+          "confidence": 0.9662
+        },
+        {
+          "text": "|",
+          "confidence": 0.823
+        },
+        {
+          "text": "‘wh",
+          "confidence": 0.8362
+        },
+        {
+          "text": "!",
+          "confidence": 0.6044
+        },
+        {
+          "text": "Triple Top",
+          "confidence": 0.9629
+        },
+        {
+          "text": "First Bottom",
+          "confidence": 0.9206
+        },
+        {
+          "text": "Third Bottom",
+          "confidence": 0.8501
+        },
+        {
+          "text": "Triple Bottom",
+          "confidence": 0.9645
+        },
+        {
+          "text": "Second Bottom",
+          "confidence": 0.946
+        },
+        {
+          "text": "‘IMPERIAL |",
+          "confidence": 0.6603
+        }
+      ]
+    },
+    {
+      "seconds": 2.09,
+      "frame": "03-0002.09s.jpg",
+      "lines": [
+        {
+          "text": "PATTERNS",
+          "confidence": 0.9132
+        },
+        {
+          "text": "First Top",
+          "confidence": 0.6072
+        },
+        {
+          "text": "Second Top",
+          "confidence": 0.8956
+        },
+        {
+          "text": "—Neck Line",
+          "confidence": 0.8857
+        },
+        {
+          "text": "in,",
+          "confidence": 0.5939
+        },
+        {
+          "text": "Double Top",
+          "confidence": 0.9572
+        },
+        {
+          "text": "he",
+          "confidence": 0.7119
+        },
+        {
+          "text": "Neck Line",
+          "confidence": 0.8356
+        },
+        {
+          "text": "=",
+          "confidence": 0.9026
+        },
+        {
+          "text": "1",
+          "confidence": 0.816
+        },
+        {
+          "text": "First Bottom:",
+          "confidence": 0.8021
+        },
+        {
+          "text": "!",
+          "confidence": 0.6237
+        },
+        {
+          "text": "Second Bottom",
+          "confidence": 0.9375
+        },
+        {
+          "text": "Double Bottom",
+          "confidence": 0.9662
+        },
+        {
+          "text": "|",
+          "confidence": 0.823
+        },
+        {
+          "text": "‘wh",
+          "confidence": 0.8362
+        },
+        {
+          "text": "!",
+          "confidence": 0.6044
+        },
+        {
+          "text": "Triple Top",
+          "confidence": 0.9629
+        },
+        {
+          "text": "First Bottom",
+          "confidence": 0.9206
+        },
+        {
+          "text": "Third Bottom",
+          "confidence": 0.8501
+        },
+        {
+          "text": "Triple Bottom",
+          "confidence": 0.9645
+        },
+        {
+          "text": "Second Bottom",
+          "confidence": 0.946
+        },
+        {
+          "text": "‘IMPERIAL |",
+          "confidence": 0.6603
+        }
+      ]
+    },
+    {
+      "seconds": 2.79,
+      "frame": "04-0002.79s.jpg",
+      "lines": [
+        {
+          "text": "PATTERNS",
+          "confidence": 0.9132
+        },
+        {
+          "text": "First Top",
+          "confidence": 0.6072
+        },
+        {
+          "text": "Second Top",
+          "confidence": 0.8956
+        },
+        {
+          "text": "—Neck Line",
+          "confidence": 0.8857
+        },
+        {
+          "text": "in,",
+          "confidence": 0.5939
+        },
+        {
+          "text": "Double Top",
+          "confidence": 0.9572
+        },
+        {
+          "text": "he",
+          "confidence": 0.7119
+        },
+        {
+          "text": "Neck Line",
+          "confidence": 0.8356
+        },
+        {
+          "text": "=",
+          "confidence": 0.9026
+        },
+        {
+          "text": "1",
+          "confidence": 0.816
+        },
+        {
+          "text": "First Bottom:",
+          "confidence": 0.8021
+        },
+        {
+          "text": "!",
+          "confidence": 0.6237
+        },
+        {
+          "text": "Second Bottom",
+          "confidence": 0.9375
+        },
+        {
+          "text": "Double Bottom",
+          "confidence": 0.9662
+        },
+        {
+          "text": "|",
+          "confidence": 0.823
+        },
+        {
+          "text": "‘wh",
+          "confidence": 0.8362
+        },
+        {
+          "text": "!",
+          "confidence": 0.6044
+        },
+        {
+          "text": "Triple Top",
+          "confidence": 0.9629
+        },
+        {
+          "text": "First Bottom",
+          "confidence": 0.9206
+        },
+        {
+          "text": "Third Bottom",
+          "confidence": 0.8501
+        },
+        {
+          "text": "Triple Bottom",
+          "confidence": 0.9645
+        },
+        {
+          "text": "Second Bottom",
+          "confidence": 0.946
+        },
+        {
+          "text": "‘IMPERIAL |",
+          "confidence": 0.6603
+        }
+      ]
+    },
+    {
+      "seconds": 3.49,
+      "frame": "05-0003.49s.jpg",
+      "lines": [
+        {
+          "text": "PATTERNS",
+          "confidence": 0.9132
+        },
+        {
+          "text": "First Top",
+          "confidence": 0.6072
+        },
+        {
+          "text": "Second Top",
+          "confidence": 0.8956
+        },
+        {
+          "text": "—Neck Line",
+          "confidence": 0.8857
+        },
+        {
+          "text": "in,",
+          "confidence": 0.5939
+        },
+        {
+          "text": "Double Top",
+          "confidence": 0.9572
+        },
+        {
+          "text": "he",
+          "confidence": 0.7119
+        },
+        {
+          "text": "Neck Line",
+          "confidence": 0.8356
+        },
+        {
+          "text": "=",
+          "confidence": 0.9026
+        },
+        {
+          "text": "1",
+          "confidence": 0.816
+        },
+        {
+          "text": "First Bottom:",
+          "confidence": 0.8021
+        },
+        {
+          "text": "!",
+          "confidence": 0.6237
+        },
+        {
+          "text": "Second Bottom",
+          "confidence": 0.9375
+        },
+        {
+          "text": "Double Bottom",
+          "confidence": 0.9662
+        },
+        {
+          "text": "|",
+          "confidence": 0.823
+        },
+        {
+          "text": "‘wh",
+          "confidence": 0.8362
+        },
+        {
+          "text": "!",
+          "confidence": 0.6044
+        },
+        {
+          "text": "Triple Top",
+          "confidence": 0.9629
+        },
+        {
+          "text": "First Bottom",
+          "confidence": 0.9206
+        },
+        {
+          "text": "Third Bottom",
+          "confidence": 0.8501
+        },
+        {
+          "text": "Triple Bottom",
+          "confidence": 0.9645
+        },
+        {
+          "text": "Second Bottom",
+          "confidence": 0.946
+        },
+        {
+          "text": "‘IMPERIAL |",
+          "confidence": 0.6603
+        }
+      ]
+    },
+    {
+      "seconds": 4.19,
+      "frame": "06-0004.19s.jpg",
+      "lines": [
+        {
+          "text": "PATTERNS",
+          "confidence": 0.9132
+        },
+        {
+          "text": "First Top",
+          "confidence": 0.6072
+        },
+        {
+          "text": "Second Top",
+          "confidence": 0.8956
+        },
+        {
+          "text": "—Neck Line",
+          "confidence": 0.8857
+        },
+        {
+          "text": "in,",
+          "confidence": 0.5939
+        },
+        {
+          "text": "Double Top",
+          "confidence": 0.9572
+        },
+        {
+          "text": "he",
+          "confidence": 0.7119
+        },
+        {
+          "text": "Neck Line",
+          "confidence": 0.8356
+        },
+        {
+          "text": "=",
+          "confidence": 0.9026
+        },
+        {
+          "text": "1",
+          "confidence": 0.816
+        },
+        {
+          "text": "First Bottom:",
+          "confidence": 0.8021
+        },
+        {
+          "text": "!",
+          "confidence": 0.6237
+        },
+        {
+          "text": "Second Bottom",
+          "confidence": 0.9375
+        },
+        {
+          "text": "Double Bottom",
+          "confidence": 0.9662
+        },
+        {
+          "text": "|",
+          "confidence": 0.823
+        },
+        {
+          "text": "‘wh",
+          "confidence": 0.8362
+        },
+        {
+          "text": "!",
+          "confidence": 0.6044
+        },
+        {
+          "text": "Triple Top",
+          "confidence": 0.9629
+        },
+        {
+          "text": "First Bottom",
+          "confidence": 0.9206
+        },
+        {
+          "text": "Third Bottom",
+          "confidence": 0.8501
+        },
+        {
+          "text": "Triple Bottom",
+          "confidence": 0.9645
+        },
+        {
+          "text": "Second Bottom",
+          "confidence": 0.946
+        },
+        {
+          "text": "‘IMPERIAL |",
+          "confidence": 0.6603
+        }
+      ]
+    },
+    {
+      "seconds": 4.88,
+      "frame": "07-0004.88s.jpg",
+      "lines": [
+        {
+          "text": "PATTERNS",
+          "confidence": 0.9132
+        },
+        {
+          "text": "First Top",
+          "confidence": 0.6072
+        },
+        {
+          "text": "Second Top",
+          "confidence": 0.8956
+        },
+        {
+          "text": "—Neck Line",
+          "confidence": 0.8857
+        },
+        {
+          "text": "in,",
+          "confidence": 0.5939
+        },
+        {
+          "text": "Double Top",
+          "confidence": 0.9572
+        },
+        {
+          "text": "he",
+          "confidence": 0.7119
+        },
+        {
+          "text": "Neck Line",
+          "confidence": 0.8356
+        },
+        {
+          "text": "=",
+          "confidence": 0.9026
+        },
+        {
+          "text": "1",
+          "confidence": 0.816
+        },
+        {
+          "text": "First Bottom:",
+          "confidence": 0.8021
+        },
+        {
+          "text": "!",
+          "confidence": 0.6237
+        },
+        {
+          "text": "Second Bottom",
+          "confidence": 0.9375
+        },
+        {
+          "text": "Double Bottom",
+          "confidence": 0.9662
+        },
+        {
+          "text": "|",
+          "confidence": 0.823
+        },
+        {
+          "text": "‘wh",
+          "confidence": 0.8362
+        },
+        {
+          "text": "!",
+          "confidence": 0.6044
+        },
+        {
+          "text": "Triple Top",
+          "confidence": 0.9629
+        },
+        {
+          "text": "First Bottom",
+          "confidence": 0.9206
+        },
+        {
+          "text": "Third Bottom",
+          "confidence": 0.8501
+        },
+        {
+          "text": "Triple Bottom",
+          "confidence": 0.9645
+        },
+        {
+          "text": "Second Bottom",
+          "confidence": 0.946
+        },
+        {
+          "text": "‘IMPERIAL |",
+          "confidence": 0.6603
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1581 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "\\",
+          "confidence": 0.602
+        },
+        {
+          "text": "TRADING VIEW DOES",
+          "confidence": 0.9571
+        },
+        {
+          "text": "w",
+          "confidence": 0.6357
+        }
+      ]
+    },
+    {
+      "seconds": 5.38,
+      "frame": "01-0005.38s.jpg",
+      "lines": [
+        {
+          "text": "Getting Started",
+          "confidence": 0.8012
+        },
+        {
+          "text": "@",
+          "confidence": 0.8259
+        },
+        {
+          "text": "Install the hosted API skill and GitHub Strategy Creator; agent",
+          "confidence": 0.9388
+        },
+        {
+          "text": "exact API operations and calculation guides,",
+          "confidence": 0.9407
+        },
+        {
+          "text": "Alphainsider agent skills",
+          "confidence": 0.9138
+        },
+        {
+          "text": "Use the hosted API skill for API Integrations and calculations, The Alpha",
+          "confidence": 0.9022
+        },
+        {
+          "text": "skills repository provides the optional router and Strategy Creator for assistants that",
+          "confidence": 0.9162
+        },
+        {
+          "text": "the | format,",
+          "confidence": 0.8063
+        },
+        {
+          "text": "Install a skill",
+          "confidence": 0.9461
+        },
+        {
+          "text": "Alphainsider",
+          "confidence": 0.8519
+        },
+        {
+          "text": "Use as an optional entry point that routes an explicit requ",
+          "confidence": 0.9285
+        },
+        {
+          "text": "the matching published specialist.",
+          "confidence": 0.9048
+        },
+        {
+          "text": "e",
+          "confidence": 0.8917
+        },
+        {
+          "text": "Routes API integrations and questions to",
+          "confidence": 0.9484
+        },
+        {
+          "text": "strategy projects to alphaineider-etrategy-creator .",
+          "confidence": 0.8356
+        },
+        {
+          "text": "Asks you to choose when a request matches more than one",
+          "confidence": 0.9648
+        },
+        {
+          "text": "one.",
+          "confidence": 0.8151
+        },
+        {
+          "text": "Loads API guidance from the documentation site and Strategy",
+          "confidence": 0.9588
+        },
+        {
+          "text": "GitHub skill.",
+          "confidence": 0.8768
+        },
+        {
+          "text": "e",
+          "confidence": 0.7264
+        },
+        {
+          "text": "Installs a specialist persistently only when you ask It to,",
+          "confidence": 0.9352
+        },
+        {
+          "text": "Choose this skill when you want help selecting the right Alphainsider specialist or",
+          "confidence": 0.9386
+        },
+        {
+          "text": "explicit entry point,",
+          "confidence": 0.9121
+        },
+        {
+          "text": "Install the optional Alphainsider router:",
+          "confidence": 0.8956
+        },
+        {
+          "text": "px add \\",
+          "confidence": 0.8023
+        },
+        {
+          "text": "alphainedder",
+          "confidence": 0.6728
+        },
+        {
+          "text": "Alphainsider API",
+          "confidence": 0.7733
+        },
+        {
+          "text": "Use the",
+          "confidence": 0.8957
+        },
+        {
+          "text": "to navigate and WebSecket operations,",
+          "confidence": 0.8863
+        }
+      ]
+    },
+    {
+      "seconds": 10.76,
+      "frame": "02-0010.76s.jpg",
+      "lines": [
+        {
+          "text": "Agent Skills",
+          "confidence": 0.958
+        },
+        {
+          "text": "Open in",
+          "confidence": 0.9466
+        },
+        {
+          "text": "v",
+          "confidence": 0.8241
+        },
+        {
+          "text": "Install the hosted Alphalnsider API skill and G",
+          "confidence": 0.9172
+        },
+        {
+          "text": "itHub Strategy Creator; agents can",
+          "confidence": 0.933
+        },
+        {
+          "text": "navigate exact Operations and calculatio",
+          "confidence": 0.9384
+        },
+        {
+          "text": "iN guides,",
+          "confidence": 0.7288
+        },
+        {
+          "text": "Alphalinsider agent skills",
+          "confidence": 0.8503
+        },
+        {
+          "text": "Use the hosted API skill for API int",
+          "confidence": 0.9514
+        },
+        {
+          "text": "and calculations. The",
+          "confidence": 0.9637
+        },
+        {
+          "text": "Skills repository",
+          "confidence": 0.9539
+        },
+        {
+          "text": "Alphainsider",
+          "confidence": 0.8893
+        },
+        {
+          "text": "Provides the optional router and Stra’",
+          "confidence": 0.9337
+        },
+        {
+          "text": "Creator for assistants that support",
+          "confidence": 0.9667
+        },
+        {
+          "text": "the | skills) format.",
+          "confidence": 0.9092
+        },
+        {
+          "text": "Install a skill",
+          "confidence": 0.9544
+        },
+        {
+          "text": "Alphainsider",
+          "confidence": 0.7839
+        },
+        {
+          "text": "Use alphainsider_as an optional entry point that routes an ex",
+          "confidence": 0.9471
+        },
+        {
+          "text": "plicit request to",
+          "confidence": 0.9513
+        },
+        {
+          "text": "the matching published specialist.",
+          "confidence": 0.9648
+        },
+        {
+          "text": "It:",
+          "confidence": 0.8787
+        },
+        {
+          "text": "Routes API integrations and questions to alphainsider-api ) and automated Paper-",
+          "confidence": 0.8854
+        },
+        {
+          "text": "trading",
+          "confidence": 0.9391
+        },
+        {
+          "text": "strategy projects to",
+          "confidence": 0.9623
+        },
+        {
+          "text": ".",
+          "confidence": 0.8971
+        },
+        {
+          "text": "Asks you to choose when a request matches more than one specialist or does",
+          "confidence": 0.9664
+        },
+        {
+          "text": "one.",
+          "confidence": 0.9566
+        },
+        {
+          "text": "Loads API guidance from the documentation site and Strateg",
+          "confidence": 0.9559
+        },
+        {
+          "text": "y Creator from its",
+          "confidence": 0.9347
+        },
+        {
+          "text": "skill.",
+          "confidence": 0.7351
+        },
+        {
+          "text": "Installs a specialist persistently only when you ask it to.",
+          "confidence": 0.9216
+        },
+        {
+          "text": "Choose this skill when you want help selecting the right Alphainsider",
+          "confidence": 0.9348
+        },
+        {
+          "text": "Specialist or prefer one",
+          "confidence": 0.8855
+        },
+        {
+          "text": "explicit entry point,",
+          "confidence": 0.9251
+        },
+        {
+          "text": "the optional Alphainsider THEN YOU",
+          "confidence": 0.8853
+        },
+        {
+          "text": "skille@letest add httpss//github, \\",
+          "confidence": 0.7944
+        },
+        {
+          "text": "elpheinsider",
+          "confidence": 0.8224
+        },
+        {
+          "text": "Alphainsider API",
+          "confidence": 0.6996
+        },
+        {
+          "text": "—",
+          "confidence": 0.6958
+        },
+        {
+          "text": "Use the API skill to navigate REST and WebSecket operations,",
+          "confidence": 0.9301
+        }
+      ]
+    },
+    {
+      "seconds": 16.14,
+      "frame": "03-0016.14s.jpg",
+      "lines": [
+        {
+          "text": "SK",
+          "confidence": 0.7391
+        },
+        {
+          "text": "a",
+          "confidence": 0.6422
+        },
+        {
+          "text": "TO BUILD TRADING",
+          "confidence": 0.9626
+        }
+      ]
+    },
+    {
+      "seconds": 21.52,
+      "frame": "04-0021.52s.jpg",
+      "lines": [
+        {
+          "text": "N",
+          "confidence": 0.5716
+        },
+        {
+          "text": "TOUCHING A LINE",
+          "confidence": 0.946
+        }
+      ]
+    },
+    {
+      "seconds": 26.9,
+      "frame": "05-0026.90s.jpg",
+      "lines": [
+        {
+          "text": "\"Sider",
+          "confidence": 0.8313
+        },
+        {
+          "text": "‘ns,",
+          "confidence": 0.6232
+        },
+        {
+          "text": "ac;",
+          "confidence": 0.6547
+        },
+        {
+          "text": "Use th",
+          "confidence": 0.91
+        },
+        {
+          "text": "lines",
+          "confidence": 0.9305
+        },
+        {
+          "text": "Bots ,",
+          "confidence": 0.7596
+        },
+        {
+          "text": "Se",
+          "confidence": 0.8809
+        },
+        {
+          "text": "SO YOU GO",
+          "confidence": 0.8461
+        },
+        {
+          "text": "Asks You",
+          "confidence": 0.859
+        },
+        {
+          "text": "b",
+          "confidence": 0.7985
+        },
+        {
+          "text": "Ski",
+          "confidence": 0.5502
+        },
+        {
+          "text": "ho",
+          "confidence": 0.9276
+        },
+        {
+          "text": "Site ane",
+          "confidence": 0.9118
+        },
+        {
+          "text": "Sk",
+          "confidence": 0.6119
+        },
+        {
+          "text": "Wy Whe,",
+          "confidence": 0.6757
+        }
+      ]
+    },
+    {
+      "seconds": 32.28,
+      "frame": "06-0032.28s.jpg",
+      "lines": [
+        {
+          "text": "x",
+          "confidence": 0.6054
+        },
+        {
+          "text": "* |",
+          "confidence": 0.6614
+        },
+        {
+          "text": "AP",
+          "confidence": 0.8091
+        },
+        {
+          "text": "the",
+          "confidence": 0.6805
+        },
+        {
+          "text": "Use the",
+          "confidence": 0.9293
+        },
+        {
+          "text": "ap,",
+          "confidence": 0.7777
+        },
+        {
+          "text": "a",
+          "confidence": 0.6098
+        },
+        {
+          "text": "* Routes apy",
+          "confidence": 0.7501
+        },
+        {
+          "text": "to",
+          "confidence": 0.7309
+        },
+        {
+          "text": "* you",
+          "confidence": 0.8616
+        },
+        {
+          "text": "ne,",
+          "confidence": 0.8426
+        },
+        {
+          "text": "THE URL ap,",
+          "confidence": 0.7979
+        },
+        {
+          "text": "the",
+          "confidence": 0.8793
+        },
+        {
+          "text": "\"Outer,",
+          "confidence": 0.6183
+        },
+        {
+          "text": "apy",
+          "confidence": 0.7713
+        }
+      ]
+    },
+    {
+      "seconds": 37.67,
+      "frame": "07-0037.67s.jpg",
+      "lines": [
+        {
+          "text": "(1232) |",
+          "confidence": 0.6434
+        },
+        {
+          "text": "Sewn |",
+          "confidence": 0.6061
+        },
+        {
+          "text": "Skillhelp me build a new",
+          "confidence": 0.8377
+        },
+        {
+          "text": "ice cream",
+          "confidence": 0.9597
+        },
+        {
+          "text": "Strategy for Broken",
+          "confidence": 0.9637
+        },
+        {
+          "text": "tracks this tive,",
+          "confidence": 0.8695
+        },
+        {
+          "text": "Trade MCD sentiment",
+          "confidence": 0.9519
+        },
+        {
+          "text": "Worked >",
+          "confidence": 0.8236
+        },
+        {
+          "text": "ale co",
+          "confidence": 0.5704
+        },
+        {
+          "text": "This is a Grok Project with",
+          "confidence": 0.8548
+        },
+        {
+          "text": "runs can reuse them. Plan",
+          "confidence": 0.7493
+        },
+        {
+          "text": "rjc ed",
+          "confidence": 0.63
+        },
+        {
+          "text": "alive national “ice cream",
+          "confidence": 0.9229
+        },
+        {
+          "text": "mebroken com/:",
+          "confidence": 0.7786
+        },
+        {
+          "text": "Right now that",
+          "confidence": 0.9633
+        },
+        {
+          "text": "broken” percent at",
+          "confidence": 0.9609
+        },
+        {
+          "text": "“Broken™",
+          "confidence": 0.5964
+        },
+        {
+          "text": "So this is ameme/",
+          "confidence": 0.7429
+        },
+        {
+          "text": "is 14.65%, Soft-serve",
+          "confidence": 0.881
+        },
+        {
+          "text": "is a tiny slice of",
+          "confidence": 0.7694
+        },
+        {
+          "text": "On that site also includes machines",
+          "confidence": 0.9433
+        },
+        {
+          "text": "Sentiment bet on MCD",
+          "confidence": 0.9083
+        },
+        {
+          "text": "that are just unavailable (",
+          "confidence": 0.9454
+        },
+        {
+          "text": "+ NOt a cash-flow",
+          "confidence": 0.8169
+        },
+        {
+          "text": "(cleaning,",
+          "confidence": 0.8806
+        },
+        {
+          "text": "API ourselves. We only",
+          "confidence": 0.906
+        },
+        {
+          "text": "Consume McBroken’s",
+          "confidence": 0.7364
+        },
+        {
+          "text": "Feasible shape on paper,",
+          "confidence": 0.8063
+        },
+        {
+          "text": "Stock strategy, NCD vs cash (",
+          "confidence": 0.9309
+        },
+        {
+          "text": "optional hedge later)",
+          "confidence": 0.8391
+        },
+        {
+          "text": "Code maps outage level or",
+          "confidence": 0.9594
+        },
+        {
+          "text": ": Rebalance with allocation",
+          "confidence": 0.8727
+        },
+        {
+          "text": "change in outage to a target weight",
+          "confidence": 0.9464
+        },
+        {
+          "text": "targets",
+          "confidence": 0.9695
+        },
+        {
+          "text": ": Grok Automation on weekdays near",
+          "confidence": 0.9009
+        },
+        {
+          "text": "Public paper strategy when we",
+          "confidence": 0.9649
+        },
+        {
+          "text": "the US open (or hourly inside regu",
+          "confidence": 0.9296
+        },
+        {
+          "text": "Create it",
+          "confidence": 0.9675
+        },
+        {
+          "text": "Need five calls from you so the rule is testable.",
+          "confidence": 0.9088
+        },
+        {
+          "text": "What should a high broken rate mean?",
+          "confidence": 0.9239
+        },
+        {
+          "text": "—more",
+          "confidence": 0.8107
+        },
+        {
+          "text": "experience /",
+          "confidence": 0.9301
+        },
+        {
+          "text": "B. Bullish — outage spikes",
+          "confidence": 0.8946
+        },
+        {
+          "text": "/ meme",
+          "confidence": 0.9493
+        },
+        {
+          "text": "flow, lean long",
+          "confidence": 0.9652
+        },
+        {
+          "text": "pressure, so cut or sh.",
+          "confidence": 0.9282
+        },
+        {
+          "text": "C. Mean-revert the change",
+          "confidence": 0.9175
+        },
+        {
+          "text": "fade sharp jumps in",
+          "confidence": 0.9403
+        },
+        {
+          "text": "the broken",
+          "confidence": 0.9686
+        },
+        {
+          "text": "D. Two-sided regime",
+          "confidence": 0.9351
+        },
+        {
+          "text": "— elevated and rising is risk-oft MCD",
+          "confidence": 0.8987
+        },
+        {
+          "text": "%, follow persistent",
+          "confidence": 0.9466
+        },
+        {
+          "text": "A —",
+          "confidence": 0.6267
+        },
+        {
+          "text": "falling from a spike is a bounce",
+          "confidence": 0.8982
+        },
+        {
+          "text": "MCD sentiment off",
+          "confidence": 0.9474
+        },
+        {
+          "text": "direction, and itis the simplest rule to",
+          "confidence": 0.8783
+        },
+        {
+          "text": "broken machines” in the usual joke-s",
+          "confidence": 0.9408
+        },
+        {
+          "text": "Q2 - What is the book?",
+          "confidence": 0.8662
+        },
+        {
+          "text": "A. cash only (long, fiat, or",
+          "confidence": 0.9133
+        },
+        {
+          "text": "short)",
+          "confidence": 0.9601
+        },
+        {
+          "text": "fong/short vs cash (can go net short)",
+          "confidence": 0.9238
+        },
+        {
+          "text": "MCD hedged with GSR or market name o",
+          "confidence": 0.8708
+        },
+        {
+          "text": "‘ve, not",
+          "confidence": 0.7751
+        },
+        {
+          "text": "@ Recommended: — sentiment can be",
+          "confidence": 0.7296
+        },
+        {
+          "text": "A, A hedge can weit until after",
+          "confidence": 0.8248
+        },
+        {
+          "text": "0 first test,",
+          "confidence": 0.7915
+        },
+        {
+          "text": "Negative; a paper book that can,",
+          "confidence": 0.902
+        },
+        {
+          "text": "[Ask anything",
+          "confidence": 0.866
+        },
+        {
+          "text": "+",
+          "confidence": 0.9253
+        },
+        {
+          "text": "AND LITERALLY",
+          "confidence": 0.9239
+        }
+      ]
+    },
+    {
+      "seconds": 43.05,
+      "frame": "08-0043.05s.jpg",
+      "lines": [
+        {
+          "text": "alphainsider-strategy-creator",
+          "confidence": 0.9008
+        },
+        {
+          "text": "McDonald's ice cream",
+          "confidence": 0.9086
+        },
+        {
+          "text": "skillhelp me build a new trading strategy for Broken",
+          "confidence": 0.9424
+        },
+        {
+          "text": "off it.",
+          "confidence": 0.8153
+        },
+        {
+          "text": "tracks this live. Trade MCD sentiment",
+          "confidence": 0.9606
+        },
+        {
+          "text": "Worked for 1m 53s >",
+          "confidence": 0.8429
+        },
+        {
+          "text": "Alphainsider skills here are v1.0.0,",
+          "confidence": 0.8714
+        },
+        {
+          "text": "keep going.",
+          "confidence": 0.9313
+        },
+        {
+          "text": "Same as the latest published stable release, 60 we can",
+          "confidence": 0.9025
+        },
+        {
+          "text": "This is & Grok Project with Automations available",
+          "confidence": 0.9066
+        },
+        {
+          "text": "(none running yet). Files live in this",
+          "confidence": 0.8868
+        },
+        {
+          "text": "Project folder;",
+          "confidence": 0.9608
+        },
+        {
+          "text": "runs can reuse them. Plan is in plan,",
+          "confidence": 0.8473
+        },
+        {
+          "text": "md",
+          "confidence": 0.9583
+        },
+        {
+          "text": "Wdea: publishes a live national",
+          "confidence": 0.8499
+        },
+        {
+          "text": "“Ice cream machine broken\" percent at",
+          "confidence": 0.8729
+        },
+        {
+          "text": "com/stats. json",
+          "confidence": 0.9022
+        },
+        {
+          "text": "'s sales, so this is",
+          "confidence": 0.9138
+        },
+        {
+          "text": "Right now that number is 14.65%. Soft-serve is slice of",
+          "confidence": 0.9159
+        },
+        {
+          "text": "model. “Broken”",
+          "confidence": 0.8859
+        },
+        {
+          "text": "sentiment bet on NCD , not a cash-flow",
+          "confidence": 0.9141
+        },
+        {
+          "text": "On that site also includes machines that are",
+          "confidence": 0.9203
+        },
+        {
+          "text": "just unavailable (cleaning, ete.)",
+          "confidence": 0.9218
+        },
+        {
+          "text": "What we will not do: sc",
+          "confidence": 0.9156
+        },
+        {
+          "text": "rape McDonald’s ordering API",
+          "confidence": 0.9285
+        },
+        {
+          "text": "ourselves. We only consume McBroken’s",
+          "confidence": 0.8928
+        },
+        {
+          "text": "Feasible shape on Alphainsider paper:",
+          "confidence": 0.9428
+        },
+        {
+          "text": ". Stock strategy,",
+          "confidence": 0.8684
+        },
+        {
+          "text": "MCD vs cash (optional hedge later)",
+          "confidence": 0.9582
+        },
+        {
+          "text": "Code maps outage level or change in",
+          "confidence": 0.9634
+        },
+        {
+          "text": "outage to a target weight",
+          "confidence": 0.9582
+        },
+        {
+          "text": "Rebalance with allocation targets",
+          "confidence": 0.9542
+        },
+        {
+          "text": "Grok Automation on weekdays near the US",
+          "confidence": 0.9495
+        },
+        {
+          "text": "open (or hourly inside regular hours)",
+          "confidence": 0.9178
+        },
+        {
+          "text": "Public paper strategy when we create it",
+          "confidence": 0.9616
+        },
+        {
+          "text": "Need five calls from you so the rule is testable.",
+          "confidence": 0.9318
+        },
+        {
+          "text": "What should a high broken rate mean?",
+          "confidence": 0.9539
+        },
+        {
+          "text": "A. Bearish MCD — more outages = worse ex",
+          "confidence": 0.9502
+        },
+        {
+          "text": "perience / joke-stock",
+          "confidence": 0.7473
+        },
+        {
+          "text": "B. Bullish Mcp — outage",
+          "confidence": 0.8837
+        },
+        {
+          "text": "Spikes = attention / meme flow, lea",
+          "confidence": 0.9361
+        },
+        {
+          "text": "in long",
+          "confidence": 0.7785
+        },
+        {
+          "text": "Pressure, so cut or short",
+          "confidence": 0.9279
+        },
+        {
+          "text": "C. Mean-revert",
+          "confidence": 0.9024
+        },
+        {
+          "text": "the change — fade sharp jumps in the bro!",
+          "confidence": 0.9107
+        },
+        {
+          "text": "D. Two-sided",
+          "confidence": 0.9477
+        },
+        {
+          "text": "regime — elevated and rising is risk-off MCD",
+          "confidence": 0.9148
+        },
+        {
+          "text": "ken %, follow persistent trends",
+          "confidence": 0.9349
+        },
+        {
+          "text": "falling from a spike is a bounce",
+          "confidence": 0.9568
+        },
+        {
+          "text": "Recommended: A — matches “",
+          "confidence": 0.8918
+        },
+        {
+          "text": "‘trade MCD sentiment off broken",
+          "confidence": 0.9454
+        },
+        {
+          "text": "direction, and it is the simplest rul",
+          "confidence": 0.9385
+        },
+        {
+          "text": "le to test.",
+          "confidence": 0.9218
+        },
+        {
+          "text": "machines\" in the usual joke-stock",
+          "confidence": 0.9062
+        },
+        {
+          "text": "Q2 - What is the book?",
+          "confidence": 0.876
+        },
+        {
+          "text": "A. NCD cash only (long,",
+          "confidence": 0.9023
+        },
+        {
+          "text": "8B. MCD vs",
+          "confidence": 0.8563
+        },
+        {
+          "text": "cash (can go net short)",
+          "confidence": 0.9498
+        },
+        {
+          "text": "flat, or underweight; no short)",
+          "confidence": 0.9533
+        },
+        {
+          "text": "C, MCD",
+          "confidence": 0.7079
+        },
+        {
+          "text": "market beta",
+          "confidence": 0.9181
+        },
+        {
+          "text": "hedged with a QSR or market name or",
+          "confidence": 0.9318
+        },
+        {
+          "text": "@ Recommended: B ~ sentiment",
+          "confidence": 0.7987
+        },
+        {
+          "text": "expresses A, A hedge can walt",
+          "confidence": 0.8773
+        },
+        {
+          "text": "Can be negative; a paper book that can",
+          "confidence": 0.9154
+        },
+        {
+          "text": "hy",
+          "confidence": 0.555
+        },
+        {
+          "text": "Until after a first test.",
+          "confidence": 0.9272
+        },
+        {
+          "text": "anything",
+          "confidence": 0.9592
+        },
+        {
+          "text": "+",
+          "confidence": 0.6168
+        },
+        {
+          "text": "LOGIC FOR THE",
+          "confidence": 0.9603
+        }
+      ]
+    },
+    {
+      "seconds": 48.43,
+      "frame": "09-0048.43s.jpg",
+      "lines": [
+        {
+          "text": "@ 1c tra",
+          "confidence": 0.6669
+        },
+        {
+          "text": "x",
+          "confidence": 0.9402
+        },
+        {
+          "text": "reel_p",
+          "confidence": 0.8323
+        },
+        {
+          "text": "x",
+          "confidence": 0.9406
+        },
+        {
+          "text": "x",
+          "confidence": 0.9517
+        },
+        {
+          "text": "x",
+          "confidence": 0.9438
+        },
+        {
+          "text": "Septer",
+          "confidence": 0.9229
+        },
+        {
+          "text": "x",
+          "confidence": 0.957
+        },
+        {
+          "text": "@ (1232) x",
+          "confidence": 0.8493
+        },
+        {
+          "text": "Openir",
+          "confidence": 0.9138
+        },
+        {
+          "text": "x",
+          "confidence": 0.9476
+        },
+        {
+          "text": "x",
+          "confidence": 0.9594
+        },
+        {
+          "text": "AN",
+          "confidence": 0.5723
+        },
+        {
+          "text": "4",
+          "confidence": 0.968
+        },
+        {
+          "text": "2",
+          "confidence": 0.9576
+        },
+        {
+          "text": "Mai",
+          "confidence": 0.7658
+        },
+        {
+          "text": "IN: -73.014%",
+          "confidence": 0.7299
+        },
+        {
+          "text": "e",
+          "confidence": 0.8542
+        },
+        {
+          "text": "er",
+          "confidence": 0.6682
+        },
+        {
+          "text": "&",
+          "confidence": 0.6823
+        },
+        {
+          "text": "Nar 09, 2026 - Now",
+          "confidence": 0.8612
+        },
+        {
+          "text": "©",
+          "confidence": 0.8752
+        },
+        {
+          "text": "Orde",
+          "confidence": 0.9573
+        },
+        {
+          "text": "Sectors",
+          "confidence": 0.9661
+        },
+        {
+          "text": "USD ALPHAINSIDER",
+          "confidence": 0.9136
+        },
+        {
+          "text": "14, 2026",
+          "confidence": 0.7525
+        },
+        {
+          "text": "Amount",
+          "confidence": 0.9685
+        },
+        {
+          "text": "Purchase Price",
+          "confidence": 0.9655
+        },
+        {
+          "text": "Current",
+          "confidence": 0.9256
+        },
+        {
+          "text": "-89.954%",
+          "confidence": 0.9041
+        },
+        {
+          "text": "$1",
+          "confidence": 0.9664
+        },
+        {
+          "text": "$1",
+          "confidence": 0.9466
+        },
+        {
+          "text": "DO",
+          "confidence": 0.9591
+        },
+        {
+          "text": "-USD COINBASE",
+          "confidence": 0.9208
+        },
+        {
+          "text": "Amount",
+          "confidence": 0.9645
+        },
+        {
+          "text": "Purchase Price",
+          "confidence": 0.9675
+        },
+        {
+          "text": "Current Price",
+          "confidence": 0.9672
+        },
+        {
+          "text": "14.484%",
+          "confidence": 0.9008
+        },
+        {
+          "text": "$0.08",
+          "confidence": 0.969
+        },
+        {
+          "text": "$0.08",
+          "confidence": 0.9695
+        },
+        {
+          "text": "\\",
+          "confidence": 0.9138
+        },
+        {
+          "text": "USD COINBASE",
+          "confidence": 0.9307
+        },
+        {
+          "text": "Amount",
+          "confidence": 0.9672
+        },
+        {
+          "text": "Purchase Price",
+          "confidence": 0.9658
+        },
+        {
+          "text": "Current Price",
+          "confidence": 0.9653
+        },
+        {
+          "text": "10.069%",
+          "confidence": 0.9267
+        },
+        {
+          "text": "$7.62",
+          "confidence": 0.9668
+        },
+        {
+          "text": "$7.33",
+          "confidence": 0.9678
+        },
+        {
+          "text": "D COINBASE",
+          "confidence": 0.9283
+        },
+        {
+          "text": "Max 2x Leverage",
+          "confidence": 0.9667
+        },
+        {
+          "text": "Amount",
+          "confidence": 0.964
+        },
+        {
+          "text": "Purchase Price",
+          "confidence": 0.9652
+        },
+        {
+          "text": "New Order",
+          "confidence": 0.9671
+        },
+        {
+          "text": "Open Orders",
+          "confidence": 0.9666
+        }
+      ]
+    },
+    {
+      "seconds": 53.81,
+      "frame": "10-0053.81s.jpg",
+      "lines": [
+        {
+          "text": "Open;",
+          "confidence": 0.9576
+        },
+        {
+          "text": "Alpha",
+          "confidence": 0.9653
+        },
+        {
+          "text": "Alpha)",
+          "confidence": 0.5753
+        },
+        {
+          "text": "2",
+          "confidence": 0.5578
+        },
+        {
+          "text": "© Chate",
+          "confidence": 0.7235
+        },
+        {
+          "text": "my:",
+          "confidence": 0.5872
+        },
+        {
+          "text": "AF",
+          "confidence": 0.6883
+        },
+        {
+          "text": "/\\ @",
+          "confidence": 0.7666
+        },
+        {
+          "text": "a Madakig2",
+          "confidence": 0.8268
+        },
+        {
+          "text": "36.2280",
+          "confidence": 0.7188
+        },
+        {
+          "text": "@",
+          "confidence": 0.6949
+        },
+        {
+          "text": "e---",
+          "confidence": 0.8308
+        },
+        {
+          "text": "/\\",
+          "confidence": 0.8462
+        },
+        {
+          "text": "/",
+          "confidence": 0.654
+        },
+        {
+          "text": "~",
+          "confidence": 0.7236
+        },
+        {
+          "text": "=",
+          "confidence": 0.9472
+        },
+        {
+          "text": "=",
+          "confidence": 0.9104
+        },
+        {
+          "text": "=",
+          "confidence": 0.9468
+        },
+        {
+          "text": "=",
+          "confidence": 0.7418
+        },
+        {
+          "text": "=",
+          "confidence": 0.5763
+        },
+        {
+          "text": "=",
+          "confidence": 0.851
+        },
+        {
+          "text": "=",
+          "confidence": 0.6601
+        },
+        {
+          "text": "=",
+          "confidence": 0.6729
+        },
+        {
+          "text": "=",
+          "confidence": 0.7799
+        },
+        {
+          "text": "Aug 15, 2076 - Now",
+          "confidence": 0.8043
+        },
+        {
+          "text": "Day",
+          "confidence": 0.9621
+        },
+        {
+          "text": "Week",
+          "confidence": 0.9685
+        },
+        {
+          "text": "©",
+          "confidence": 0.9524
+        },
+        {
+          "text": "4.82%",
+          "confidence": 0.9482
+        },
+        {
+          "text": "Month",
+          "confidence": 0.9681
+        },
+        {
+          "text": "3.83%",
+          "confidence": 0.924
+        },
+        {
+          "text": "ear",
+          "confidence": 0.9146
+        },
+        {
+          "text": "5 Year",
+          "confidence": 0.8691
+        },
+        {
+          "text": "66.23%",
+          "confidence": 0.9496
+        },
+        {
+          "text": "118%",
+          "confidence": 0.969
+        },
+        {
+          "text": "118%",
+          "confidence": 0.9657
+        },
+        {
+          "text": "e",
+          "confidence": 0.8944
+        },
+        {
+          "text": "a",
+          "confidence": 0.6116
+        },
+        {
+          "text": "14",
+          "confidence": 0.969
+        },
+        {
+          "text": "/",
+          "confidence": 0.7603
+        },
+        {
+          "text": "\\",
+          "confidence": 0.9308
+        },
+        {
+          "text": "+, 2026",
+          "confidence": 0.8405
+        },
+        {
+          "text": "ISS",
+          "confidence": 0.916
+        },
+        {
+          "text": "® Aug 15, 2026 Now",
+          "confidence": 0.9369
+        },
+        {
+          "text": "Day",
+          "confidence": 0.9698
+        },
+        {
+          "text": "2026",
+          "confidence": 0.9633
+        },
+        {
+          "text": "Week",
+          "confidence": 0.9667
+        },
+        {
+          "text": "Month",
+          "confidence": 0.9619
+        },
+        {
+          "text": "Year",
+          "confidence": 0.9663
+        },
+        {
+          "text": "5 Year",
+          "confidence": 0.9658
+        },
+        {
+          "text": "“8.44%",
+          "confidence": 0.6085
+        },
+        {
+          "text": "60.09%",
+          "confidence": 0.6019
+        },
+        {
+          "text": "19.75%",
+          "confidence": 0.7791
+        },
+        {
+          "text": "19.75%",
+          "confidence": 0.942
+        },
+        {
+          "text": "Col",
+          "confidence": 0.9221
+        },
+        {
+          "text": "2",
+          "confidence": 0.9005
+        }
+      ]
+    },
+    {
+      "seconds": 59.19,
+      "frame": "11-0059.19s.jpg",
+      "lines": [
+        {
+          "text": "Controls",
+          "confidence": 0.9594
+        },
+        {
+          "text": "Performance",
+          "confidence": 0.9633
+        },
+        {
+          "text": "ON",
+          "confidence": 0.966
+        },
+        {
+          "text": "Strategies",
+          "confidence": 0.964
+        },
+        {
+          "text": "New Allocations",
+          "confidence": 0.9648
+        },
+        {
+          "text": "nas”",
+          "confidence": 0.5587
+        },
+        {
+          "text": "Ve",
+          "confidence": 0.9585
+        },
+        {
+          "text": "Mont",
+          "confidence": 0.9602
+        },
+        {
+          "text": "9.98%",
+          "confidence": 0.9547
+        },
+        {
+          "text": "8.98",
+          "confidence": 0.9025
+        },
+        {
+          "text": "Yea",
+          "confidence": 0.9629
+        }
+      ]
+    },
+    {
+      "seconds": 64.57,
+      "frame": "12-0064.57s.jpg",
+      "lines": [
+        {
+          "text": "\\",
+          "confidence": 0.8922
+        },
+        {
+          "text": "OVER EVERY/STEP",
+          "confidence": 0.9099
+        }
+      ]
+    },
+    {
+      "seconds": 69.95,
+      "frame": "13-0069.95s.jpg",
+      "lines": [
+        {
+          "text": "y",
+          "confidence": 0.6042
+        },
+        {
+          "text": "OVER",
+          "confidence": 0.9612
+        },
+        {
+          "text": "Ah",
+          "confidence": 0.7934
+        }
+      ]
+    }
+  ]
+}

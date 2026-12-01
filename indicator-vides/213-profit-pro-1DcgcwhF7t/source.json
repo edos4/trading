@@ -1,0 +1,24 @@
+{
+  "index": 213,
+  "creator": "Profit Pro",
+  "url": "https://www.facebook.com/share/r/1DcgcwhF7t/",
+  "group": "9:04 AM (17)",
+  "directory": "213-profit-pro-1DcgcwhF7t",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:11:45.018911+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 563689,
+    "sha256": "c65d361d7fa2f28e4f7af2931384ca739ff77591c7d7e11cd12d57d976be88bf",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:11:49.688560+00:00"
+  },
+  "title": "1.2K views · 563 reactions | Our “Pro Scalper” indicator ☝️ #trading #tradingview #trade | Profit Pro",
+  "video_id": "1574752554066343",
+  "duration": 10.666,
+  "resolved_url": "https://m.facebook.com/watch/?v=1574752554066343&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.293638+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

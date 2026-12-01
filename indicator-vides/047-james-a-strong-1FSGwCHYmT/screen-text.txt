@@ -1,0 +1,90 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+THAT
+dition
+(from a Full-Time Trader)
+|
+
+[5.30s frame 01-0005.30s.jpg]
+KE
+dition
+(from a Full-Time Trader)
+ad
+action
+
+[10.59s frame 02-0010.59s.jpg]
+N@
+4
+=N
+
+[15.89s frame 03-0015.89s.jpg]
+{
+4
+Ghent
+>
+
+[21.18s frame 04-0021.18s.jpg]
+il
+N
+4
+
+[26.48s frame 05-0026.48s.jpg]
+it
+it
+
+[31.77s frame 06-0031.77s.jpg]
+«>
+ti
+
+[37.07s frame 07-0037.07s.jpg]
+w=
+*
+=
+>
+
+[42.37s frame 08-0042.37s.jpg]
+ye
+=
+and
+
+[47.66s frame 09-0047.66s.jpg]
+a>
+—
+
+[52.96s frame 10-0052.96s.jpg]
+
+[58.25s frame 11-0058.25s.jpg]
+|
+Earthy
+—
+
+[63.55s frame 12-0063.55s.jpg]
+=
+
+[68.85s frame 13-0068.85s.jpg]
+
+[74.14s frame 14-0074.14s.jpg]
+
+[79.44s frame 15-0079.44s.jpg]
+a
+
+[84.73s frame 16-0084.73s.jpg]
+|
+=
+
+[90.03s frame 17-0090.03s.jpg]
+a
+>
+Ihe
+
+[95.32s frame 18-0095.32s.jpg]
+a
+Ay
+
+[100.62s frame 19-0100.62s.jpg]
+
+[105.92s frame 20-0105.92s.jpg]
+=
+—
+— —

@@ -1,0 +1,161 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Rolllow more sme",
+          "confidence": 0.8444
+        }
+      ]
+    },
+    {
+      "seconds": 4.15,
+      "frame": "01-0004.15s.jpg",
+      "lines": [
+        {
+          "text": "Rolllow more sme",
+          "confidence": 0.7267
+        }
+      ]
+    },
+    {
+      "seconds": 8.31,
+      "frame": "02-0008.31s.jpg",
+      "lines": [
+        {
+          "text": "Sor",
+          "confidence": 0.8071
+        },
+        {
+          "text": "|",
+          "confidence": 0.9273
+        },
+        {
+          "text": "|",
+          "confidence": 0.9373
+        },
+        {
+          "text": "ame",
+          "confidence": 0.8729
+        }
+      ]
+    },
+    {
+      "seconds": 12.46,
+      "frame": "03-0012.46s.jpg",
+      "lines": [
+        {
+          "text": "Rolllow more sme",
+          "confidence": 0.8256
+        },
+        {
+          "text": "u",
+          "confidence": 0.6583
+        },
+        {
+          "text": "ul",
+          "confidence": 0.7508
+        },
+        {
+          "text": "|",
+          "confidence": 0.6278
+        },
+        {
+          "text": "ll",
+          "confidence": 0.733
+        }
+      ]
+    },
+    {
+      "seconds": 16.62,
+      "frame": "04-0016.62s.jpg",
+      "lines": [
+        {
+          "text": "Rolllow for more sme",
+          "confidence": 0.7337
+        },
+        {
+          "text": "ul ln",
+          "confidence": 0.6147
+        },
+        {
+          "text": "i",
+          "confidence": 0.6159
+        },
+        {
+          "text": "|",
+          "confidence": 0.5629
+        },
+        {
+          "text": "ll",
+          "confidence": 0.7648
+        }
+      ]
+    },
+    {
+      "seconds": 20.77,
+      "frame": "05-0020.77s.jpg",
+      "lines": [
+        {
+          "text": "Rolllow more sme",
+          "confidence": 0.8463
+        },
+        {
+          "text": "u",
+          "confidence": 0.7653
+        },
+        {
+          "text": "|",
+          "confidence": 0.6252
+        },
+        {
+          "text": "ll",
+          "confidence": 0.741
+        }
+      ]
+    },
+    {
+      "seconds": 24.93,
+      "frame": "06-0024.93s.jpg",
+      "lines": [
+        {
+          "text": "Rolllow more sme",
+          "confidence": 0.7918
+        },
+        {
+          "text": "il",
+          "confidence": 0.5836
+        }
+      ]
+    },
+    {
+      "seconds": 29.08,
+      "frame": "07-0029.08s.jpg",
+      "lines": [
+        {
+          "text": "Rolllow for more sme",
+          "confidence": 0.8111
+        },
+        {
+          "text": "\"ln",
+          "confidence": 0.5847
+        },
+        {
+          "text": "\"hy",
+          "confidence": 0.6129
+        },
+        {
+          "text": "al",
+          "confidence": 0.9008
+        },
+        {
+          "text": "|",
+          "confidence": 0.7291
+        }
+      ]
+    }
+  ]
+}

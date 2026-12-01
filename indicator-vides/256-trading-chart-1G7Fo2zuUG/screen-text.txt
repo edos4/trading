@@ -1,0 +1,123 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+arget
+2/
+)2 (1.64%) 2702,
+Amount
+1056.6
+) TRADING
+Cl
+osed P&L:
+Qty: 2.098
+Risk/ Reward Ratio: 0.23
+i
+Stop: 119.15 (7.24%) 11915, Amount: 750
+P (1,445.9
+
+[3.33s frame 01-0003.33s.jpg]
+Target
+27.02 (1.64%) 2702
+Amount
+101
+TRADING
+MERE
+Closed P&L: -519.57, Qty: 0.481
+i!
+it
+Risk/ Reward Ratio: 0.05
+1 t
+|
+!
+44519
+160%
+mm
+t----
+519.57 (31.58%) 51957, Amount: 750
+
+[6.66s frame 02-0006.66s.jpg]
+Indicators, Metrics & Strategies
+vot Points
+TRADING
+PS
+TECHNICALS
+LY Favorites
+Pivot Points High
+My scripts
+Pivot Points
+Technicals
+Rob Booker - Miss
+dif]
+Financials
+Rob Booker - Intr.
+Community Scripts
+COMMUNITY SCRIPTS
+Point Super
+Pivot Point
+Pivet Points High
+Pivot Points [Kris
+Pivet Points High
+AND
+Pivot Points CPR
+Point Super
+Pivet Points High
+Pivet Points High
+
+[9.99s frame 03-0009.99s.jpg]
+Inputs
+Style
+Visibility
+Show Prices
+TRADING
+bels Position
+Left
+LEVELS
+Line Width
+$1
+$2
+$3
+SESETTING
+Nd
+$5
++
+Opacity
+100%
+
+[13.32s frame 04-0013.32s.jpg]
+Inputs
+Style
+Visibility
+Show Prices
+TRADING
+ls Position
+Left
+LEVELS
+Line Width
+1
+3
+TO
+R4
+5s
+\ @
+
+[16.65s frame 05-0016.65s.jpg]
+TRADING .
+HERE
+R1 (1,671.81)
+P (1,445.91)
+S1 (1,102.81)
+
+[19.99s frame 06-0019.99s.jpg]
+TRADING .
+HERE
+R1 (1,779.54)
+P
+5.73)
+INES
+S1 (1,290.85)
+12)
+
+[23.32s frame 07-0023.32s.jpg]
+TRADING
+HERE
+i

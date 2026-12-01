@@ -1,0 +1,24 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+n
+|
+
+[3.37s frame 01-0003.37s.jpg]
+n
+
+[6.74s frame 02-0006.74s.jpg]
+i
+|
+
+[10.11s frame 03-0010.11s.jpg]
+
+[13.48s frame 04-0013.48s.jpg]
+
+[16.85s frame 05-0016.85s.jpg]
+
+[20.21s frame 06-0020.21s.jpg]
+
+[23.58s frame 07-0023.58s.jpg]
+TAKE PROFIT
+r

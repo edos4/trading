@@ -1,0 +1,1004 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:26:08.380134+00:00",
+  "language": "en",
+  "language_probability": 0.9997472167015076,
+  "duration": 484.5321875,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.12,
+      "text": "wait for price to move back inside the value area.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 4.36,
+      "end": 5.34,
+      "text": "Like this.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 5.34,
+      "end": 7.68,
+      "text": "Now make sure that a candle actually closed",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 7.68,
+      "end": 11.4,
+      "text": "inside the value area and not just wicks into it.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 11.4,
+      "end": 13.84,
+      "text": "Now let's recap our current setup.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 13.84,
+      "end": 15.88,
+      "text": "First, the previous session ended",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 15.88,
+      "end": 18.44,
+      "text": "with price being inside the value area.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 18.44,
+      "end": 21.72,
+      "text": "Next, price crosses below the value area low.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 21.72,
+      "end": 24.16,
+      "text": "Then it crosses back inside again.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 24.16,
+      "end": 25.76,
+      "text": "Once all the conditions are met,",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 25.76,
+      "end": 27.8,
+      "text": "we have a valid reversal setup.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 27.8,
+      "end": 29.6,
+      "text": "So we take a buy position.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 29.6,
+      "end": 35.5,
+      "text": "The stop loss can be placed near the swing lows and the take profit is set at 2R.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 35.5,
+      "end": 39.84,
+      "text": "And in this example, price hits our take profit target.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 39.84,
+      "end": 43.32,
+      "text": "Now the good thing about this strategy is that as long as the current session hasn't",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 43.32,
+      "end": 46.64,
+      "text": "ended, we can keep looking for these reversal setups.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 46.64,
+      "end": 52.08,
+      "text": "For example, as we let the chart play out, we can see price crossed outside of the",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 52.08,
+      "end": 56.12,
+      "text": "value area once again, but this time it happened at the highs, which means we're",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 56.12,
+      "end": 58.64,
+      "text": "looking for a reversal move downwards.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 58.64,
+      "end": 62.0,
+      "text": "So we move to the next step, which is to wait for a candle to close back inside the",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 62.0,
+      "end": 64.44,
+      "text": "value area.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 64.44,
+      "end": 65.44,
+      "text": "Like this.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 65.44,
+      "end": 70.32,
+      "text": "Once that happens, we have a valid short setup, so we can take a short position.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 70.32,
+      "end": 77.8,
+      "text": "The stop loss can be placed near the highs, and the take profit is set at 2R.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 77.8,
+      "end": 80.86,
+      "text": "And as you can see, price hits the take profit target.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 80.86,
+      "end": 85.34,
+      "text": "So, you can see just how powerful this reversal strategy is.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 85.34,
+      "end": 89.58,
+      "text": "However, the problem with this setup is we can't keep expecting price to move",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 89.58,
+      "end": 95.74,
+      "text": "back inside the same value area forever. At some point, price will eventually break out and form",
+      "avg_logprob": -0.072,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 95.74,
+      "end": 101.9,
+      "text": "new value areas in the future, because that's just the nature of price. So how do we take advantage",
+      "avg_logprob": -0.072,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 101.9,
+      "end": 107.58,
+      "text": "of this when it happens? That brings us to strategy number three. For this strategy,",
+      "avg_logprob": -0.072,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 107.58,
+      "end": 112.22,
+      "text": "we're looking for setups where price breaks out of the value area. And this is where things",
+      "avg_logprob": -0.072,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 112.22,
+      "end": 116.62,
+      "text": "can get really interesting, because once price breaks out and starts gaining momentum,",
+      "avg_logprob": -0.072,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 116.62,
+      "end": 120.38,
+      "text": "It's often followed by a larger continuation move right after.",
+      "avg_logprob": -0.072,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 120.38,
+      "end": 124.22,
+      "text": "So if we can time our entry right before that continuation move happens,",
+      "avg_logprob": -0.072,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 124.22,
+      "end": 126.7,
+      "text": "it can give us a solid risk to reward trade.",
+      "avg_logprob": -0.072,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 126.7,
+      "end": 128.22,
+      "text": "So here's how the strategy works.",
+      "avg_logprob": -0.072,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 129.02,
+      "end": 134.14,
+      "text": "First, for the breakout strategy, it doesn't matter whether the previous session ended inside",
+      "avg_logprob": -0.072,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 134.14,
+      "end": 138.94,
+      "text": "or outside of the value area. Either one can still form a valid setup.",
+      "avg_logprob": -0.072,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 138.94,
+      "end": 142.86,
+      "text": "The only thing you need to look for is that price must significantly break",
+      "avg_logprob": -0.072,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 142.86,
+      "end": 149.74,
+      "text": "outside of the value area in the current session like this. Once price broke out, we still don't know",
+      "avg_logprob": -0.074,
+      "no_speech_prob": 0.039
+    },
+    {
+      "start": 149.74,
+      "end": 155.18,
+      "text": "whether it will continue breaking out or reverse back inside the value area. So we move to the next",
+      "avg_logprob": -0.074,
+      "no_speech_prob": 0.039
+    },
+    {
+      "start": 155.18,
+      "end": 160.54,
+      "text": "step, which is to wait for price to make a pullback towards the value area and hold near the level",
+      "avg_logprob": -0.074,
+      "no_speech_prob": 0.039
+    },
+    {
+      "start": 163.79,
+      "end": 168.11,
+      "text": "like this. Now it doesn't have to hold the level perfectly. As long as the pullback",
+      "avg_logprob": -0.074,
+      "no_speech_prob": 0.039
+    },
+    {
+      "start": 168.11,
+      "end": 173.47,
+      "text": "doesn't move too deep into the value area, the setup is still valid. Once that happens,",
+      "avg_logprob": -0.074,
+      "no_speech_prob": 0.039
+    },
+    {
+      "start": 173.47,
+      "end": 176.83,
+      "text": "we move to the final step, which is to look for a break of structure.",
+      "avg_logprob": -0.074,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 177.47,
+      "end": 181.87,
+      "text": "For those of you who don't know, a break of structure simply means price breaking a previous",
+      "avg_logprob": -0.074,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 181.87,
+      "end": 187.47,
+      "text": "higher low and continuing the initial move. So for a bullish setup, we want to see price forming",
+      "avg_logprob": -0.074,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 187.47,
+      "end": 192.35,
+      "text": "higher highs. And for a bearish setup, we want to see price forming lower lows.",
+      "avg_logprob": -0.074,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 193.39,
+      "end": 198.67,
+      "text": "In this example, since we have a bullish breakout setup, we wait for the price to form higher",
+      "avg_logprob": -0.074,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 198.67,
+      "end": 208.91,
+      "text": "highs like this so let's recap the setup first price broke significantly outside of the value",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 208.91,
+      "end": 215.71,
+      "text": "area then it formed a pullback but still managed to hold around the level and finally it formed a",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 215.71,
+      "end": 221.31,
+      "text": "break of structure in the breakout direction once all three conditions are met we have a valid setup",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 221.31,
+      "end": 226.83,
+      "text": "so we can take a buy position stop loss goes slightly below the break of structure and take",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 226.83,
+      "end": 235.42,
+      "text": "profit is set at 2R. And as you can see, price hits our take profit target. Now let's look",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.059
+    },
+    {
+      "start": 235.42,
+      "end": 240.58,
+      "text": "at another example. In this chart, we can see that price broke significantly above the",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.059
+    },
+    {
+      "start": 240.58,
+      "end": 248.37,
+      "text": "value area high, so we have the first condition. Next, price formed a pullback towards the",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.059
+    },
+    {
+      "start": 248.37,
+      "end": 253.03,
+      "text": "value area. However, it did not manage to hold there and instead broke below, which",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.059
+    },
+    {
+      "start": 253.03,
+      "end": 257.97,
+      "text": "means this setup is no longer valid. So, we just let the price run and look for",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.059
+    },
+    {
+      "start": 257.97,
+      "end": 266.05,
+      "text": "another setup. Later, price crosses below the value area low, then forms another pullback,",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 266.05,
+      "end": 271.41,
+      "text": "but this time it managed to hold there, which means this is a potential bearish setup. So now",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 271.41,
+      "end": 277.33,
+      "text": "we move to the final step, which is to look for a break of structure. Since this is a bearish setup,",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 277.33,
+      "end": 284.32,
+      "text": "we're looking for price to form lower lows. Like this. Once all conditions are met,",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 284.32,
+      "end": 288.96,
+      "text": "we can take a short position. Stop loss goes slightly above the break of structure,",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 288.96,
+      "end": 290.8,
+      "text": "and take profit as set at 2R.",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 293.15,
+      "end": 298.67,
+      "text": "And as you can see, price made a sharp move downwards and smashes through our profit target.",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 298.67,
+      "end": 301.47,
+      "text": "So notice just how powerful the breakout setup can be.",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 302.19,
+      "end": 304.51,
+      "text": "Now, this is where it gets even more interesting.",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 305.15,
+      "end": 309.71,
+      "text": "The three volume profile strategies I just showed you aren't actually separate strategies",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 309.71,
+      "end": 311.15,
+      "text": "where you have to choose only one.",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 311.95,
+      "end": 316.43,
+      "text": "Instead, they all work together as one complete volume profile trading system",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 316.43,
+      "end": 319.95,
+      "text": "where you simply use a different setup depending on what price is doing.",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 320.59,
+      "end": 322.63,
+      "text": "Let me show you an example.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 322.63,
+      "end": 324.75,
+      "text": "In this setup, the previous session",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 324.75,
+      "end": 326.67,
+      "text": "ended inside the value area.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 326.67,
+      "end": 331.03,
+      "text": "Then price crossed below the value area low",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 331.03,
+      "end": 332.99,
+      "text": "and then crossed back inside.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 332.99,
+      "end": 334.47,
+      "text": "Based on the rules we just learned,",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 334.47,
+      "end": 336.99,
+      "text": "this gives us a valid reversal setup.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 336.99,
+      "end": 339.43,
+      "text": "So we enter a long position here",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 339.43,
+      "end": 341.57,
+      "text": "targeting a one to two risk reward",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 341.57,
+      "end": 345.96,
+      "text": "expecting price to reverse higher.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 345.96,
+      "end": 348.5,
+      "text": "However, price moved lower instead",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 348.5,
+      "end": 351.62,
+      "text": "so this trade ended in a one R loss.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 351.62,
+      "end": 354.38,
+      "text": "Now, if we look closer at the current setup,",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 354.38,
+      "end": 356.04,
+      "text": "we can see that price actually formed",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 356.04,
+      "end": 358.18,
+      "text": "a bearish break of structure.",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 358.18,
+      "end": 359.78,
+      "text": "And if we look at the setup again,",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 359.78,
+      "end": 362.98,
+      "text": "price has now crossed below the value area low,",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 362.98,
+      "end": 365.58,
+      "text": "made a pullback and held around the level",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 365.58,
+      "end": 367.54,
+      "text": "and formed lower lows.",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 367.54,
+      "end": 369.06,
+      "text": "Based on the rules we just learned,",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 369.06,
+      "end": 371.42,
+      "text": "this is actually a valid breakout setup.",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 371.42,
+      "end": 373.9,
+      "text": "So we can enter another short position here,",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 373.9,
+      "end": 380.16,
+      "text": "targeting a one to two risk reward.",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 380.16,
+      "end": 382.8,
+      "text": "And this time, price hits our take profit target",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 382.8,
+      "end": 384.48,
+      "text": "for a two R gain.",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 384.48,
+      "end": 387.76,
+      "text": "So even though the first reversal trade lost us one R,",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 387.76,
+      "end": 389.96,
+      "text": "the breakout trade made us two R,",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 389.96,
+      "end": 393.0,
+      "text": "leaving us with a one R gain for the session.",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 393.0,
+      "end": 394.64,
+      "text": "So you can see just how powerful",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 394.64,
+      "end": 396.74,
+      "text": "the volume profile tool can be.",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 396.74,
+      "end": 399.16,
+      "text": "By combining all the strategies I just showed you",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 399.16,
+      "end": 401.24,
+      "text": "into one complete trading system,",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 401.24,
+      "end": 404.4,
+      "text": "you're no longer relying on just one type of setup.",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 404.4,
+      "end": 406.56,
+      "text": "Instead, you're adjusting your setup",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 406.56,
+      "end": 408.44,
+      "text": "depending on what price is showing.",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 408.44,
+      "end": 410.36,
+      "text": "But there's just one problem.",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 410.36,
+      "end": 412.68,
+      "text": "There are a lot of moving parts to remember",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 412.68,
+      "end": 414.12,
+      "text": "when trading the system.",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 414.12,
+      "end": 416.68,
+      "text": "You need to remember how to set up the tool correctly,",
+      "avg_logprob": -0.09,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 416.68,
+      "end": 419.88,
+      "text": "which settings to use, and what to look for in each setup,",
+      "avg_logprob": -0.09,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 419.88,
+      "end": 423.92,
+      "text": "whether it's a POC bounce setup, a reversal, or a breakout.",
+      "avg_logprob": -0.09,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 423.92,
+      "end": 426.64,
+      "text": "And you might remember all of this while watching my videos,",
+      "avg_logprob": -0.09,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 426.64,
+      "end": 427.92,
+      "text": "but once you actually sit down",
+      "avg_logprob": -0.09,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 427.92,
+      "end": 429.32,
+      "text": "and start trading it yourself,",
+      "avg_logprob": -0.09,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 429.32,
+      "end": 431.56,
+      "text": "you might forget some of these steps.",
+      "avg_logprob": -0.09,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 431.56,
+      "end": 433.16,
+      "text": "So, to make things easier,",
+      "avg_logprob": -0.09,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 433.16,
+      "end": 435.04,
+      "text": "I created something that can help you.",
+      "avg_logprob": -0.09,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 435.04,
+      "end": 437.76,
+      "text": "It's called the Volume Profile Trading Blueprint.",
+      "avg_logprob": -0.09,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 437.76,
+      "end": 440.72,
+      "text": "This guide compiles everything we covered in this video",
+      "avg_logprob": -0.09,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 440.72,
+      "end": 442.92,
+      "text": "and turns them into a simple checklist,",
+      "avg_logprob": -0.09,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 442.92,
+      "end": 445.2,
+      "text": "starting from how to draw the tool correctly",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 445.2,
+      "end": 446.96,
+      "text": "to the right settings to use",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 446.96,
+      "end": 449.34,
+      "text": "to identifying each of the different setups.",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 449.34,
+      "end": 451.34,
+      "text": "So before entering a trade,",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 451.34,
+      "end": 452.92,
+      "text": "you can quickly go through this blueprint",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 452.92,
+      "end": 455.34,
+      "text": "to make sure you're following the system correctly.",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 455.34,
+      "end": 457.48,
+      "text": "You can get this blueprint completely for free",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 457.48,
+      "end": 459.2,
+      "text": "inside my Telegram community",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 459.2,
+      "end": 461.32,
+      "text": "where I also shared daily market analysis",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 461.32,
+      "end": 462.52,
+      "text": "with the members there.",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 462.52,
+      "end": 464.48,
+      "text": "For example, just recently,",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 464.48,
+      "end": 466.84,
+      "text": "I pointed out that Gold was sitting at support",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 466.84,
+      "end": 468.96,
+      "text": "and had the potential to move higher.",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 468.96,
+      "end": 472.52,
+      "text": "A few days later, it rallied more than 3000 pips.",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 472.52,
+      "end": 473.96,
+      "text": "If you took that trade with me,",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 473.96,
+      "end": 475.76,
+      "text": "you could have made some nice gains.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 475.76,
+      "end": 477.4,
+      "text": "So if you wanna get the blueprint",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 477.4,
+      "end": 479.84,
+      "text": "and see my market analysis every single day,",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 479.84,
+      "end": 481.76,
+      "text": "join my free telegram community.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 481.76,
+      "end": 483.56,
+      "text": "Link is in the description.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 483.56,
+      "end": 485.06,
+      "text": "I'll see you in the next video.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.033
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Indicators",
+          "confidence": 0.9085
+        }
+      ]
+    },
+    {
+      "seconds": 2.96,
+      "frame": "01-0002.96s.jpg",
+      "lines": [
+        {
+          "text": "88",
+          "confidence": 0.598
+        },
+        {
+          "text": "IcT Tu",
+          "confidence": 0.7877
+        }
+      ]
+    },
+    {
+      "seconds": 5.93,
+      "frame": "02-0005.93s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.8326
+        }
+      ]
+    },
+    {
+      "seconds": 8.89,
+      "frame": "03-0008.89s.jpg",
+      "lines": [
+        {
+          "text": "1",
+          "confidence": 0.8284
+        },
+        {
+          "text": "BUY",
+          "confidence": 0.9541
+        },
+        {
+          "text": "SIGNAL",
+          "confidence": 0.9629
+        }
+      ]
+    },
+    {
+      "seconds": 11.86,
+      "frame": "04-0011.86s.jpg",
+      "lines": [
+        {
+          "text": "1",
+          "confidence": 0.5601
+        }
+      ]
+    },
+    {
+      "seconds": 14.82,
+      "frame": "05-0014.82s.jpg",
+      "lines": [
+        {
+          "text": "FR",
+          "confidence": 0.926
+        },
+        {
+          "text": "U",
+          "confidence": 0.7185
+        },
+        {
+          "text": "Bry",
+          "confidence": 0.7744
+        }
+      ]
+    },
+    {
+      "seconds": 17.79,
+      "frame": "06-0017.79s.jpg",
+      "lines": [
+        {
+          "text": "lat",
+          "confidence": 0.5605
+        }
+      ]
+    },
+    {
+      "seconds": 20.75,
+      "frame": "07-0020.75s.jpg",
+      "lines": [
+        {
+          "text": "sw wut",
+          "confidence": 0.5789
+        },
+        {
+          "text": "ANT ACCESS",
+          "confidence": 0.9596
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "index": 240,
+  "creator": "Vertex Algo",
+  "url": "https://www.facebook.com/share/r/1cz9cqHPkU/",
+  "group": "9:06 AM (17)",
+  "directory": "240-vertex-algo-1cz9cqHPkU",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:12:47.988928+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 1695635,
+    "sha256": "bf09a1553672e647f72dbc8ebde61cc36b7bbb29e38aa81a4bf32d58d1edb39c",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:12:52.822292+00:00"
+  },
+  "title": "362 reactions · 42 shares | You only need this🤫 #forex #trading #stocks #daytrader #cryptotrading | Vertex Algo",
+  "video_id": "1392071749765926",
+  "duration": 12.77,
+  "resolved_url": "https://m.facebook.com/watch/?v=1392071749765926&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.300330+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

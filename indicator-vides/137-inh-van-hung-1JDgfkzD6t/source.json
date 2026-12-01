@@ -1,0 +1,24 @@
+{
+  "index": 137,
+  "creator": "Đinh Văn Hưng",
+  "url": "https://www.facebook.com/share/r/1JDgfkzD6t/",
+  "group": "8:47 AM (17)",
+  "directory": "137-inh-van-hung-1JDgfkzD6t",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:09:25.468543+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 3000535,
+    "sha256": "9bbe96c76abda4b0243807663d226a516c004c870c941984478f73e49503a8be",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:09:33.586383+00:00"
+  },
+  "title": "183K views · 1.9K reactions | #forex #XAUUSD #indicators #trendingreels | Đinh Văn Hưng",
+  "video_id": "1420248539563455",
+  "duration": 32.233,
+  "resolved_url": "https://m.facebook.com/watch/?v=1420248539563455&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.273553+00:00",
+  "review_method": "manual inspection of original sampled frames and saved caption; music-only transcript is disregarded"
+}

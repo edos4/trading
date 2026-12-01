@@ -1,0 +1,535 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:09:29.051377+00:00",
+  "language": "en",
+  "language_probability": 0.9997401833534241,
+  "duration": 357.4711875,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.44,
+      "text": "This trading strategy I'm about to show you turned me into a consistent, profitable trader.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 5.44,
+      "end": 11.28,
+      "text": "And the best part? It is simple. Works in almost every single market, and it takes less than 30",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 11.28,
+      "end": 17.2,
+      "text": "minutes from start to finish. Let's get straight into it. A common mistake I see among beginner",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 17.2,
+      "end": 22.8,
+      "text": "traders is trying to catch the exact top or bottom of every move. Sure, it feels great",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 22.8,
+      "end": 27.84,
+      "text": "when it works. But you don't need to catch the whole move to make money in trading.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 27.84,
+      "end": 33.28,
+      "text": "In this strategy, our goal is simple. Capture small, consistent pieces of a trend.",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 33.84,
+      "end": 38.88,
+      "text": "And it all starts with rule number one, which is to determine if the market is trending.",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 38.88,
+      "end": 45.12,
+      "text": "Here's how to spot a trend. An uptrend happens when the price makes higher highs and higher lows.",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 45.12,
+      "end": 49.04,
+      "text": "A downtrend happens when the price makes lower highs and lower lows.",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 49.68,
+      "end": 54.8,
+      "text": "We only trade when there's a clear direction, not when the price is moving sideways or choppy.",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 54.8,
+      "end": 60.68,
+      "text": "Once you've spotted a clear direction, we move to the next step, and this one filters",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 60.68,
+      "end": 63.36,
+      "text": "out 80% of bad trades.",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 63.36,
+      "end": 67.84,
+      "text": "Now that you've identified the trend visually, let's add a simple confirmation.",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 67.84,
+      "end": 73.16,
+      "text": "We're going to use the 200 EMA, one of the most reliable indicators for spotting trend",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 73.16,
+      "end": 74.16,
+      "text": "direction.",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 74.16,
+      "end": 75.56,
+      "text": "Here's how to add it.",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 75.56,
+      "end": 80.8,
+      "text": "On Trading View, click on Indicators, search for Moving Average Exponential, and add",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 80.8,
+      "end": 82.2,
+      "text": "it to your chart.",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 82.2,
+      "end": 88.08,
+      "text": "Go to settings, inputs, change the length to 200 and click OK.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 88.08,
+      "end": 90.32,
+      "text": "Now here's how we use it.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 90.32,
+      "end": 96.24,
+      "text": "If the price is above the 200 EMA line, we only look for buy or long positions.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 96.24,
+      "end": 102.1,
+      "text": "And if the price is below the 200 EMA, we only look for sell or short positions.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 102.1,
+      "end": 105.16,
+      "text": "This keeps you trading with the trend, not against it.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 105.16,
+      "end": 110.16,
+      "text": "And trust me, that one filter alone will save you from a ton of fake setups.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 110.16,
+      "end": 115.14,
+      "text": "Now that you know the trend and you've confirmed it with the 200 EMA, it's time to pinpoint",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 115.14,
+      "end": 119.64,
+      "text": "your entry using one of my favorite tools, the MACD indicator.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 119.64,
+      "end": 125.66,
+      "text": "To add it, go to the Indicators tab, search for MACD and add it to your chart.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 125.66,
+      "end": 127.78,
+      "text": "You don't need to change any settings.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 127.78,
+      "end": 130.9,
+      "text": "The default setup works perfectly for this strategy.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 130.9,
+      "end": 134.14,
+      "text": "Now, here's a quick breakdown of how it works.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 134.14,
+      "end": 139.58,
+      "text": "The MACD Moving Average Convergence Divergence tracks the relationship between two moving",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 139.58,
+      "end": 147.1,
+      "text": "averages to show trend momentum and potential buy or sell signals. It's made up of 4 components.",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 147.1,
+      "end": 153.1,
+      "text": "The MACD line, which is the blue line, a faster moving average, usually 12 period.",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 153.66,
+      "end": 159.5,
+      "text": "The signal line, which is the orange line, a slower moving average, usually 26 period.",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 160.06,
+      "end": 164.94,
+      "text": "Next, we have the histogram, which shows the difference between the two lines. It helps",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 164.94,
+      "end": 171.82,
+      "text": "visualize momentum. And finally, the zero line, the midpoint that separates bullish and bearish",
+      "avg_logprob": -0.088,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 171.82,
+      "end": 178.62,
+      "text": "momentum. What we're looking for here is a MACD crossover. When the MACD line crosses above the",
+      "avg_logprob": -0.088,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 178.62,
+      "end": 184.14,
+      "text": "signal line, it's a bullish signal. When the MACD line crosses below the signal line, it's a",
+      "avg_logprob": -0.088,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 184.14,
+      "end": 189.98,
+      "text": "bearish signal. Those might sound like a lot, but don't worry. Once you see it in action,",
+      "avg_logprob": -0.088,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 189.98,
+      "end": 191.58,
+      "text": "it will all click.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 191.58,
+      "end": 195.74,
+      "text": "So let's jump into a real chart and I'll show you exactly how to apply this step by",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 195.74,
+      "end": 199.5,
+      "text": "step from spotting the trend to taking the entry.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 199.5,
+      "end": 205.26,
+      "text": "Price is forming higher highs and higher lows, so we can clearly see that we're in an uptrend.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 205.26,
+      "end": 212.1,
+      "text": "The price is above the 200 EMA, which means we're only looking for buy or long positions.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 212.1,
+      "end": 216.1,
+      "text": "Now for rule number 3, the MACD confirmation.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 216.1,
+      "end": 222.26,
+      "text": "spot a bullish MACD crossover happening below the zero line. That's our signal to enter a trade.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 222.82,
+      "end": 227.78,
+      "text": "We take a long position, place the stop-loss just below the recent swing low,",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 227.78,
+      "end": 233.38,
+      "text": "and set our take profit at two times the stop-loss distance. That's a 2R setup.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 233.94,
+      "end": 239.94,
+      "text": "Now let's look at another example. Again, prices printing higher highs and higher lows,",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 239.94,
+      "end": 246.18,
+      "text": "so we're still in an uptrend. Price is above the 200 EMA, confirming we're only interested in",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 246.18,
+      "end": 252.42,
+      "text": "long positions. Then we spot a bullish MACD crossover. But notice it's happening above the",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 252.42,
+      "end": 257.7,
+      "text": "zero line. That's a red flag. According to our rules, we only take longs when the MACD",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 257.7,
+      "end": 263.3,
+      "text": "crossover happens below the zero line, so we skip this one, and wait. A bit later,",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 263.3,
+      "end": 268.5,
+      "text": "another bullish crossover appears and this time it's below the zero line. Perfect setup.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 268.5,
+      "end": 273.14,
+      "text": "All conditions align, so we enter long, set the stop loss below the recent low,",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 273.14,
+      "end": 278.82,
+      "text": "and aim for a 2R take profit. So, as you can see, the strategy worked exactly the way we",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 278.82,
+      "end": 284.66,
+      "text": "wanted it to, but we can still make this strategy even better. By adding one more confirmation",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 284.66,
+      "end": 289.46,
+      "text": "to take this setup to the next level, something that filters out fake signals.",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 289.46,
+      "end": 294.58,
+      "text": "We simply add a 20 EMA to the chart and watch how the price reacts around that line.",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 294.58,
+      "end": 295.58,
+      "text": "line.",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 295.58,
+      "end": 298.5,
+      "text": "This becomes our final confirmation.",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 298.5,
+      "end": 299.94,
+      "text": "It's super simple.",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 299.94,
+      "end": 304.56,
+      "text": "When the price is above the 20 EMA line, it confirms an uptrend.",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 304.56,
+      "end": 309.86,
+      "text": "When the price is below the 20 exponential moving average, it confirms a downtrend.",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 309.86,
+      "end": 314.34,
+      "text": "Now, let me show you one of my recent trades and walk you through all four rules step",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 314.34,
+      "end": 315.78,
+      "text": "by step.",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 315.78,
+      "end": 320.98,
+      "text": "Price is forming lower highs and lower lows, which means we're clearly in a downtrend.",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 320.98,
+      "end": 325.86,
+      "text": "is also below the 200 EMA, so we're only looking for short setups.",
+      "avg_logprob": -0.177,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 325.86,
+      "end": 330.5,
+      "text": "Next, the MACD shows a bearish crossover above the zero line.",
+      "avg_logprob": -0.177,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 330.5,
+      "end": 333.6,
+      "text": "That's our third confirmation to look for sells.",
+      "avg_logprob": -0.177,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 333.6,
+      "end": 339.82,
+      "text": "And finally, a candle closes below the 20 EMA, showing sellers are gaining strength.",
+      "avg_logprob": -0.177,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 339.82,
+      "end": 341.3,
+      "text": "That's our entry signal.",
+      "avg_logprob": -0.177,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 341.3,
+      "end": 346.3,
+      "text": "So I took a short position, placed my stop-loss just above the recent high, and targeted",
+      "avg_logprob": -0.177,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 346.3,
+      "end": 352.86,
+      "text": "two times my risk for take profit. A clean, confident 2R trade. So now, you've got a strategy",
+      "avg_logprob": -0.195,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 352.86,
+      "end": 357.26,
+      "text": "that's simple, powerful, and repeatable, even if you're just getting started.",
+      "avg_logprob": -0.195,
+      "no_speech_prob": 0.013
+    }
+  ]
+}

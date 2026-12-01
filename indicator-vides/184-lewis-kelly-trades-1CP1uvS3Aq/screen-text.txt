@@ -1,0 +1,32 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+whatis a
+
+[3.72s frame 01-0003.72s.jpg]
+—
+left behind
+
+[7.43s frame 02-0007.43s.jpg]
+*
+
+[11.15s frame 03-0011.15s.jpg]
+Euyers take ove
+
+[14.86s frame 04-0014.86s.jpg]
+—
+
+[18.58s frame 05-0018.58s.jpg]
+orders
+if
+
+[22.29s frame 06-0022.29s.jpg]
+Unfilled
+I
+are still sitting there
+
+[26.01s frame 07-0026.01s.jpg]
+—
+—
+Carrying on
+¥

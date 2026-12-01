@@ -1,0 +1,48 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+Stop: 0.090 (0.06
+») 9.0, Amount: 750
+Sell
+ts
+Closed P&L: 0.558, Qty: 2777
+Risk/Reward Ratio: 6
+TRADING
+TAGLINE HERE
+I
+Target: 0.558 (0.38%) 55.8, Amount: 2550
+
+[4.07s frame 01-0004.07s.jpg]
+TAGLINE HERE
+
+[8.14s frame 02-0008.14s.jpg]
+TRADING
+TAGLINE HERE
+|
+
+[12.21s frame 03-0012.21s.jpg]
+TRADING
+TAGLINE HERE
+W/o!
+4, OSE
+
+[16.28s frame 04-0016.28s.jpg]
+TRADING
+TAGLINE HERE
+
+[20.35s frame 05-0020.35s.jpg]
+if
+TAGLINE HERE
+iu
+|
+
+[24.41s frame 06-0024.41s.jpg]
+@ 148.06
+TRADING
+TAGLINE HERE
+
+[28.48s frame 07-0028.48s.jpg]
+TRADING
+TAGLINE HERE
+—
+EE.

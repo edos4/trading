@@ -1,0 +1,1221 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:01:45.330805+00:00",
+  "language": "en",
+  "language_probability": 0.999401330947876,
+  "duration": 410.8785,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.72,
+      "text": "Most momentum indicators tell you the market is overbought or oversold, but they never tell you",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 4.72,
+      "end": 9.28,
+      "text": "when to actually enter or exit. Now you're stuck waiting, second guessing, and by the time you",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 9.28,
+      "end": 13.28,
+      "text": "act, the opportunity is gone. In this video, I'm going to show you this powerful sequence",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 13.28,
+      "end": 17.04,
+      "text": "detection indicator. Break down when to trade reversals versus continuations,",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 17.04,
+      "end": 21.28,
+      "text": "and give you the exact settings to filter noise and catch clean signals. Let's get into it.",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 21.28,
+      "end": 24.24,
+      "text": "First, head over to TradingView and pull up any chart you want. I'm using the",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 24.24,
+      "end": 29.56,
+      "text": "the one-hour time frame on EURUSD, but this works on any time frame, any market. Click",
+      "avg_logprob": -0.151,
+      "no_speech_prob": 0.04
+    },
+    {
+      "start": 29.56,
+      "end": 33.36,
+      "text": "on indicators and type in rally-based drop signals. Make sure you select the one by",
+      "avg_logprob": -0.151,
+      "no_speech_prob": 0.04
+    },
+    {
+      "start": 33.36,
+      "end": 37.36,
+      "text": "Lux Algo. Now this isn't your regular momentum indicator. No, this is much better. Most",
+      "avg_logprob": -0.151,
+      "no_speech_prob": 0.04
+    },
+    {
+      "start": 37.36,
+      "end": 43.2,
+      "text": "momentum tools like RSI and MACD smooth price data and lag behind the market. But",
+      "avg_logprob": -0.151,
+      "no_speech_prob": 0.04
+    },
+    {
+      "start": 43.2,
+      "end": 47.48,
+      "text": "this one, it reads raw candle sequences in real time, labeling every single candle",
+      "avg_logprob": -0.151,
+      "no_speech_prob": 0.04
+    },
+    {
+      "start": 47.48,
+      "end": 50.92,
+      "text": "and identifying patterns that show momentum shifts as they develop. When you take a",
+      "avg_logprob": -0.151,
+      "no_speech_prob": 0.04
+    },
+    {
+      "start": 50.92,
+      "end": 55.0,
+      "text": "a closer look, you'll notice the indicator categorizes every candle into one of three",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 55.0,
+      "end": 56.0,
+      "text": "types.",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 56.0,
+      "end": 57.0,
+      "text": "1.",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 57.0,
+      "end": 58.0,
+      "text": "Rally Candles",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 58.0,
+      "end": 59.0,
+      "text": "2.",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 59.0,
+      "end": 60.84,
+      "text": "Or more consecutive bullish candles, which means demand is in control, and buyers are pushing",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 60.84,
+      "end": 62.24,
+      "text": "price higher with momentum.",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 62.24,
+      "end": 63.24,
+      "text": "2.",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 63.24,
+      "end": 64.24,
+      "text": "Drop Candles",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 64.24,
+      "end": 65.24,
+      "text": "2.",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 65.24,
+      "end": 67.16,
+      "text": "Or more consecutive bearish candles, which means supply is dominating, and sellers are",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 67.16,
+      "end": 68.76,
+      "text": "driving price lower with force.",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 68.76,
+      "end": 69.76,
+      "text": "3.",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 69.76,
+      "end": 70.76,
+      "text": "Base Candles",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 70.76,
+      "end": 73.68,
+      "text": "A single candle that breaks the previous trend direction, which signals consolidation,",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 73.68,
+      "end": 76.16,
+      "text": "meaning the market is catching its breath before the next move.",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 76.16,
+      "end": 77.56,
+      "text": "Now here's where it gets powerful.",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 77.56,
+      "end": 81.96,
+      "text": "The indicator identifies four specific sequence patterns by combining these candle types.",
+      "avg_logprob": -0.214,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 81.96,
+      "end": 87.02,
+      "text": "RBD, Rally Base Drop, a reversal pattern showing distribution where price rallies, pauses, then",
+      "avg_logprob": -0.214,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 87.02,
+      "end": 88.8,
+      "text": "drops, and sellers took control.",
+      "avg_logprob": -0.214,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 88.8,
+      "end": 94.0,
+      "text": "DBR, Drop Base Rally, a reversal pattern showing accumulation where price drops, pauses, then",
+      "avg_logprob": -0.214,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 94.0,
+      "end": 95.88,
+      "text": "rallies and buyers took control.",
+      "avg_logprob": -0.214,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 95.88,
+      "end": 100.44,
+      "text": "RBR, Rally Base Rally, a continuation pattern where price rallies, takes a brief pause,",
+      "avg_logprob": -0.214,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 100.44,
+      "end": 102.96,
+      "text": "then continues rallying with sustained bullish pressure.",
+      "avg_logprob": -0.214,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 102.96,
+      "end": 108.12,
+      "text": "DbD, Drop Base Drop, a continuation pattern where price drops, pauses briefly, then continues",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.158
+    },
+    {
+      "start": 108.12,
+      "end": 110.24,
+      "text": "dropping with sustained bearish pressure.",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.158
+    },
+    {
+      "start": 110.24,
+      "end": 116.28,
+      "text": "Each pattern is labeled directly on your chart with small RbD, DbR, RbR, or DbD tags.",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.158
+    },
+    {
+      "start": 116.28,
+      "end": 119.64,
+      "text": "You'll also see bar coloring that makes sequences instantly visible.",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.158
+    },
+    {
+      "start": 119.64,
+      "end": 123.2,
+      "text": "Most traders struggle because they rely on random signals without a clear system.",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.158
+    },
+    {
+      "start": 123.2,
+      "end": 126.72,
+      "text": "That's why we focus on structured strategies and automation, so you can study how these",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.158
+    },
+    {
+      "start": 126.72,
+      "end": 130.1,
+      "text": "tools work step by step, without guesswork or emotions.",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.158
+    },
+    {
+      "start": 130.1,
+      "end": 133.22,
+      "text": "If you want to learn more and see exactly how these strategies are applied in real",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.05
+    },
+    {
+      "start": 133.22,
+      "end": 135.94,
+      "text": "market conditions, click the first link in the description.",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.05
+    },
+    {
+      "start": 135.94,
+      "end": 139.9,
+      "text": "Before we get into the strategy, let's optimize your settings for insane accuracy.",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.05
+    },
+    {
+      "start": 139.9,
+      "end": 142.14,
+      "text": "Double click on the indicator to open the settings panel.",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.05
+    },
+    {
+      "start": 142.14,
+      "end": 143.5,
+      "text": "First you'll see sequences.",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.05
+    },
+    {
+      "start": 143.5,
+      "end": 146.06,
+      "text": "You can toggle any of the four patterns on or off.",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.05
+    },
+    {
+      "start": 146.06,
+      "end": 149.5,
+      "text": "This is powerful because you can customize the indicator based on your trading style.",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.05
+    },
+    {
+      "start": 149.5,
+      "end": 155.26,
+      "text": "If you only trade reversals, you can disable RBR and DBD and keep only RBD and DBR",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.05
+    },
+    {
+      "start": 155.26,
+      "end": 156.26,
+      "text": "enabled.",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.05
+    },
+    {
+      "start": 156.26,
+      "end": 158.54,
+      "text": "If you prefer continuation trades, do the opposite.",
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.061
+    },
+    {
+      "start": 158.54,
+      "end": 160.46,
+      "text": "Enable RBR and DbD.",
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.061
+    },
+    {
+      "start": 160.46,
+      "end": 161.46,
+      "text": "Disable the reversals.",
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.061
+    },
+    {
+      "start": 161.46,
+      "end": 163.8,
+      "text": "We'll cover when to use each in the strategy section.",
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.061
+    },
+    {
+      "start": 163.8,
+      "end": 165.26,
+      "text": "Next is bar color logic.",
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.061
+    },
+    {
+      "start": 165.26,
+      "end": 166.5,
+      "text": "Here you have three options.",
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.061
+    },
+    {
+      "start": 166.5,
+      "end": 170.3,
+      "text": "Full color, which paints the entire rally or drop sequence, including the first candle",
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.061
+    },
+    {
+      "start": 170.3,
+      "end": 171.3,
+      "text": "historically.",
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.061
+    },
+    {
+      "start": 171.3,
+      "end": 174.5,
+      "text": "This is great when you're learning because it trains your eye to see complete sequences.",
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.061
+    },
+    {
+      "start": 174.5,
+      "end": 177.42,
+      "text": "Color on detection, which only colors the candle where the sequence is actually",
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.061
+    },
+    {
+      "start": 177.42,
+      "end": 178.42,
+      "text": "detected.",
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.061
+    },
+    {
+      "start": 178.42,
+      "end": 179.86,
+      "text": "The second candle of a rally or drop.",
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.061
+    },
+    {
+      "start": 179.86,
+      "end": 182.82,
+      "text": "This option keeps your chart cleaner and doesn't change historical bars.",
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.061
+    },
+    {
+      "start": 182.82,
+      "end": 185.82,
+      "text": "No color, which keeps only the labels visible for a minimalist setup.",
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.061
+    },
+    {
+      "start": 185.82,
+      "end": 189.22,
+      "text": "I recommend starting with full color to build your pattern recognition, then switching to",
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 189.22,
+      "end": 191.38,
+      "text": "color on detection once you're comfortable.",
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 191.38,
+      "end": 197.38,
+      "text": "Label size, which controls how big the RBD, DBR, RBR, DBD tags appear.",
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 197.38,
+      "end": 201.18,
+      "text": "Set this to normal or large for higher time frame charts so you don't miss detections",
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 201.18,
+      "end": 202.42,
+      "text": "when zoomed out.",
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 202.42,
+      "end": 204.5,
+      "text": "Now let me show you how to trade these sequences.",
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 204.5,
+      "end": 207.38,
+      "text": "We're going to break this into two distinct approaches.",
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 207.38,
+      "end": 209.62,
+      "text": "Reversal trades and a continuation trades.",
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 209.62,
+      "end": 212.02,
+      "text": "For reversal trades, RBD and DBR.",
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 212.02,
+      "end": 215.46,
+      "text": "First, head into your settings and disable RBR and DbD,",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.133
+    },
+    {
+      "start": 215.46,
+      "end": 218.7,
+      "text": "as we only want to see reversal patterns, RbD and DbR.",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.133
+    },
+    {
+      "start": 218.7,
+      "end": 220.38,
+      "text": "Now to trade them, you need context.",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.133
+    },
+    {
+      "start": 220.38,
+      "end": 222.42,
+      "text": "These reversal sequences are most powerful",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.133
+    },
+    {
+      "start": 222.42,
+      "end": 223.7,
+      "text": "when they appear at key levels.",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.133
+    },
+    {
+      "start": 223.7,
+      "end": 225.28,
+      "text": "Support, resistance, order blocks,",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.133
+    },
+    {
+      "start": 225.28,
+      "end": 226.5,
+      "text": "or major structure zones.",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.133
+    },
+    {
+      "start": 226.5,
+      "end": 228.26,
+      "text": "Look for RbD at resistance,",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.133
+    },
+    {
+      "start": 228.26,
+      "end": 230.7,
+      "text": "area where price has been rallying, rally candles,",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.133
+    },
+    {
+      "start": 230.7,
+      "end": 232.18,
+      "text": "till it reaches a resistance zone,",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.133
+    },
+    {
+      "start": 232.18,
+      "end": 234.1,
+      "text": "prints a base candle showing hesitation,",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.133
+    },
+    {
+      "start": 234.1,
+      "end": 235.92,
+      "text": "then starts forming drop candles.",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.133
+    },
+    {
+      "start": 235.92,
+      "end": 238.98,
+      "text": "As soon as you see that RbD label appear at resistance,",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.133
+    },
+    {
+      "start": 238.98,
+      "end": 239.82,
+      "text": "that's your signal",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.133
+    },
+    {
+      "start": 239.82,
+      "end": 241.9,
+      "text": "that supply overwhelmed demand at this level.",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.133
+    },
+    {
+      "start": 241.9,
+      "end": 244.3,
+      "text": "You can enter immediately when the RBD prints,",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 244.3,
+      "end": 246.3,
+      "text": "or you can wait for additional confirmation",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 246.3,
+      "end": 247.66,
+      "text": "like a bearish structure change.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 247.66,
+      "end": 249.86,
+      "text": "Place your stop loss above the resistance zone,",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 249.86,
+      "end": 251.42,
+      "text": "above the highest point of the sequence",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 251.42,
+      "end": 253.38,
+      "text": "and target 1.5 times your risk",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 253.38,
+      "end": 258.03,
+      "text": "or the next major support level.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 258.03,
+      "end": 260.29,
+      "text": "Now look for DBR at support.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 260.29,
+      "end": 262.53,
+      "text": "Area where price has been dropping, drop candles,",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 262.53,
+      "end": 263.77,
+      "text": "till it reaches a support zone,",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 263.77,
+      "end": 264.65,
+      "text": "prints a base candle,",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 264.65,
+      "end": 266.21,
+      "text": "then starts forming rally candles.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 266.21,
+      "end": 268.69,
+      "text": "That DBR label at support is your signal",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 268.69,
+      "end": 270.25,
+      "text": "that demand overwhelmed supply.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 270.25,
+      "end": 271.49,
+      "text": "This signals accumulation,",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 271.49,
+      "end": 273.57,
+      "text": "which means institutions are buying the dip.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 273.57,
+      "end": 276.61,
+      "text": "Enter when the DBR prints, or wait for a bullish structure,",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.061
+    },
+    {
+      "start": 276.61,
+      "end": 277.53,
+      "text": "change confirmation.",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.061
+    },
+    {
+      "start": 277.53,
+      "end": 279.45,
+      "text": "Place your stop loss below the support zone",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.061
+    },
+    {
+      "start": 279.45,
+      "end": 284.05,
+      "text": "and target 1.5 times your risk.",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.061
+    },
+    {
+      "start": 284.05,
+      "end": 286.65,
+      "text": "For continuation traits, RBR and DbD.",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.061
+    },
+    {
+      "start": 286.65,
+      "end": 288.17,
+      "text": "Head back into settings and flip it.",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.061
+    },
+    {
+      "start": 288.17,
+      "end": 290.33,
+      "text": "Disable RbD and DbR.",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.061
+    },
+    {
+      "start": 290.33,
+      "end": 292.81,
+      "text": "Enable only RBR and DbD,",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.061
+    },
+    {
+      "start": 292.81,
+      "end": 295.01,
+      "text": "because continuation sequences work differently.",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.061
+    },
+    {
+      "start": 295.01,
+      "end": 296.55,
+      "text": "Here, you're looking for these patterns",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.061
+    },
+    {
+      "start": 296.55,
+      "end": 298.85,
+      "text": "after a structure change has already occurred,",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.061
+    },
+    {
+      "start": 298.85,
+      "end": 300.17,
+      "text": "as confirmation that momentum",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.061
+    },
+    {
+      "start": 300.17,
+      "end": 301.77,
+      "text": "is still building in the trend direction.",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.061
+    },
+    {
+      "start": 301.77,
+      "end": 303.05,
+      "text": "For RBR continuation,",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.061
+    },
+    {
+      "start": 303.05,
+      "end": 304.49,
+      "text": "wait for a bullish structure change",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.061
+    },
+    {
+      "start": 304.49,
+      "end": 305.55,
+      "text": "or break of structure.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.087
+    },
+    {
+      "start": 305.55,
+      "end": 307.59,
+      "text": "This confirms the trend is shifting to bullish.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.087
+    },
+    {
+      "start": 307.59,
+      "end": 309.47,
+      "text": "Now watch for price to print rally candles,",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.087
+    },
+    {
+      "start": 309.47,
+      "end": 311.59,
+      "text": "pause with the base, then print more rally candles.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.087
+    },
+    {
+      "start": 311.59,
+      "end": 314.47,
+      "text": "That RBR sequence is your continuation entry,",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.087
+    },
+    {
+      "start": 314.47,
+      "end": 315.99,
+      "text": "which means the market took a breath",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.087
+    },
+    {
+      "start": 315.99,
+      "end": 317.43,
+      "text": "and is ready to continue higher.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.087
+    },
+    {
+      "start": 317.43,
+      "end": 318.59,
+      "text": "The key here is timing.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.087
+    },
+    {
+      "start": 318.59,
+      "end": 321.19,
+      "text": "You wanna enter before the next break of structure,",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.087
+    },
+    {
+      "start": 321.19,
+      "end": 323.01,
+      "text": "not after, because if you wait too long,",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.087
+    },
+    {
+      "start": 323.01,
+      "end": 324.75,
+      "text": "you risk buying at the top of the move.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.087
+    },
+    {
+      "start": 324.75,
+      "end": 326.75,
+      "text": "This is where you can layer in a timing filter",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.087
+    },
+    {
+      "start": 326.75,
+      "end": 329.03,
+      "text": "like RSI or stochastic.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.087
+    },
+    {
+      "start": 329.03,
+      "end": 330.67,
+      "text": "For DbD continuation,",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.087
+    },
+    {
+      "start": 330.67,
+      "end": 332.23,
+      "text": "wait for a bearish structure change",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.087
+    },
+    {
+      "start": 332.23,
+      "end": 334.23,
+      "text": "confirming downtrend, watch for drop candles,",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.087
+    },
+    {
+      "start": 334.23,
+      "end": 335.99,
+      "text": "base pause, more drop candles.",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 335.99,
+      "end": 338.71,
+      "text": "That DBD label is your continuation entry.",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 338.71,
+      "end": 340.63,
+      "text": "Enter before the next break of structure.",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 340.63,
+      "end": 342.35,
+      "text": "You can use RSI above 50,",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 342.35,
+      "end": 347.08,
+      "text": "as confirmation you're not selling into exhaustion.",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 347.08,
+      "end": 349.32,
+      "text": "Before I show you the next strategy, remember this,",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 349.32,
+      "end": 350.8,
+      "text": "learning indicators is one thing,",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 350.8,
+      "end": 352.8,
+      "text": "but applying them within a structured process",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 352.8,
+      "end": 353.98,
+      "text": "is what really matters.",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 353.98,
+      "end": 355.92,
+      "text": "That's exactly why we've created a place",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 355.92,
+      "end": 357.44,
+      "text": "where you can review these strategies,",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 357.44,
+      "end": 358.52,
+      "text": "see live examples,",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 358.52,
+      "end": 360.52,
+      "text": "and study them in real market conditions.",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 360.52,
+      "end": 362.4,
+      "text": "Just click the first link in the description",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 362.4,
+      "end": 364.12,
+      "text": "whenever you're ready to explore further.",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 364.12,
+      "end": 366.36,
+      "text": "Now, different markets require different settings.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 366.36,
+      "end": 367.92,
+      "text": "So let's optimize for each one.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 367.92,
+      "end": 370.36,
+      "text": "For forex pairs, keep all default settings.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 370.36,
+      "end": 372.12,
+      "text": "Focus on trading sequences during London",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 372.12,
+      "end": 373.56,
+      "text": "and New York session overlaps",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 373.56,
+      "end": 375.24,
+      "text": "when institutional flow is highest.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 375.24,
+      "end": 378.44,
+      "text": "Also combine RBD, DBR with order blocks",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 378.44,
+      "end": 379.88,
+      "text": "for the cleanest reversal setups.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 379.88,
+      "end": 381.46,
+      "text": "For crypto, all settings work well.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 381.46,
+      "end": 383.18,
+      "text": "The five minute to one hour time frames",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 383.18,
+      "end": 384.44,
+      "text": "show the cleanest sequences.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 384.44,
+      "end": 386.74,
+      "text": "Crypto's volatility makes continuation patterns.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 386.74,
+      "end": 390.64,
+      "text": "RBR, DBR particularly reliable after structure breaks",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 390.64,
+      "end": 392.48,
+      "text": "because momentum tends to extend further",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 392.48,
+      "end": 393.72,
+      "text": "than in traditional markets.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 393.72,
+      "end": 398.14,
+      "text": "For stocks, use the daily timeframe for swing trades combining sequences with earnings patterns.",
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 398.14,
+      "end": 400.36,
+      "text": "For day trading, the 5-minute chart works well.",
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 400.36,
+      "end": 403.6,
+      "text": "For futures, the 15-minute to 1-hour timeframes are optimal.",
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 403.6,
+      "end": 407.02,
+      "text": "Pay special attention to sequences forming around major economic releases, as these",
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 407.02,
+      "end": 409.0,
+      "text": "often mark the beginning of sustained moves.",
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 409.0,
+      "end": 410.72,
+      "text": "Thanks for watching, and see you in the next one.",
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.002
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T12:58:15.324073+00:00",
+  "language": "en",
+  "language_probability": 0.9995936751365662,
+  "duration": 36.4553125,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.56,
+      "text": "Here's an EMA trading strategy that I tested 200 times for trading stocks.",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 5.56,
+      "end": 9.28,
+      "text": "First go to the Indicators tab and then add two exponential moving averages.",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 9.28,
+      "end": 13.4,
+      "text": "You're going to make one a 50 EMA and the other a 100 EMA.",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 13.4,
+      "end": 17.2,
+      "text": "Then type in Supertrend Oscillator and add this one by Lux Algo.",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 17.2,
+      "end": 18.64,
+      "text": "The strategy is simple.",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 18.64,
+      "end": 23.42,
+      "text": "You enter once the two EMAs cross and the Supertrend Oscillator changes in color.",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 23.42,
+      "end": 27.04,
+      "text": "So as an example for betting on a move down in the market you would enter here.",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 27.04,
+      "end": 30.92,
+      "text": "You could exit the short position when the histogram on the supertrend oscillator goes",
+      "avg_logprob": -0.202,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 30.92,
+      "end": 31.92,
+      "text": "above 33.",
+      "avg_logprob": -0.202,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 31.92,
+      "end": 35.76,
+      "text": "And if you wanted to do a long position, you could just do the exact opposite.",
+      "avg_logprob": -0.202,
+      "no_speech_prob": 0.002
+    }
+  ]
+}

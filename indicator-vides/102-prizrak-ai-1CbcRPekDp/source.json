@@ -1,0 +1,24 @@
+{
+  "index": 102,
+  "creator": "Prizrak AI",
+  "url": "https://www.facebook.com/share/v/1CbcRPekDp/",
+  "group": "8:45 AM (12)",
+  "directory": "102-prizrak-ai-1CbcRPekDp",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:05:34.787720+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 3769990,
+    "sha256": "034a6143d04d4525d640ff6155351c2780178c3fb9b5f732d1f0856bfc229c8f",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:05:50.250969+00:00"
+  },
+  "title": "69K views · 2.1K reactions | Trading Bullish Continuation After Head and Shoulders Learn how to correctly identify bullish continuation instead of assuming a reversal after a Head and Shoulders pattern. In this setup, price had already completed a strong bullish expansion before forming the pattern. Although a Head and Shoulders appeared, the market showed only a controlled retracement rather than aggressive selling. #trading #futurestrading #TradingStrategy #orderblock #prizrakai | Prizrak AI",
+  "video_id": "2073901316840669",
+  "duration": 105.158,
+  "resolved_url": "https://m.facebook.com/watch/?v=2073901316840669&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.262732+00:00",
+  "review_method": "manual synthesis of the complete machine transcript, saved caption, and timestamped chart evidence"
+}

@@ -1,0 +1,24 @@
+{
+  "index": 54,
+  "creator": "TC Trades Tyler",
+  "url": "https://www.facebook.com/share/r/19n4fhBMMr/",
+  "group": "8:41 AM (10)",
+  "directory": "054-tc-trades-tyler-19n4fhBMMr",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T12:57:27.378157+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 3226347,
+    "sha256": "aa626dc789101cac9fd046d7eac8333b313f6fd9ff074822b0eb3449bca3c3bc",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T12:57:31.501219+00:00"
+  },
+  "title": "633 reactions · 43 shares | The power of a $5k course for free. These videos will give you a full masterclass to become an elite chart analyst. They’re all free on YouTube. 📌 SAVE THIS VIDEO so you can watch all 3 later and send this to your trading buddy to learn together💯 #daytrading #futurestrading #tradingeducation #propfirm #tradingjourney | TC Trades Tyler",
+  "video_id": "1089201503992715",
+  "duration": 23.289,
+  "resolved_url": "https://m.facebook.com/watch/?v=1089201503992715&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.246633+00:00",
+  "review_method": "manual synthesis of the complete machine transcript and direct inspection of all eight visual samples to correct speaker/title recognition"
+}

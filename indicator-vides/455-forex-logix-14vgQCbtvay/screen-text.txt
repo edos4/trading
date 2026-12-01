@@ -1,0 +1,173 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+After wasting
+in trading
+This one thing changed my whole career
+
+[0.97s frame 01-0000.97s.jpg]
+After wasting
+in trading
+This one thing changed my whole career
+
+[1.95s frame 02-0001.95s.jpg]
+After wasting
+in trading
+This one thing changed my whole career
+
+[2.92s frame 03-0002.92s.jpg]
+After wasting
+in trading
+This one thing changed my whole career
+Asia
+>
+Accumulation
+Time
+London
+Manipulation
+New York
+Distribution
+Monday
+Accumulation
+>
+Day
+Tuesday
+>
+Manipulation
+Wednesday
+=
+Distribution
+e
+Monday
+Accumulation
+Tuesday
+Manipulation
+e
+Distribution
+Wednesday —»
+This is your base build on it
+Comment “A/\\D" for PDF Strategy
+
+[3.90s frame 04-0003.90s.jpg]
+After wasting
+in trading
+This one thing changed my whole career
+Asia
+Accumulation
+Time
+London
+Manipulation
+New York
+>
+Distribution
+Monday
+Accumulation
+Tuesday
+Manipulation
+Day
+Wednesday
+Distribution
+e
+Monday
+Accumulation
+Tuesday
+Manipulation
+e
+Wednesday —»
+Distribution
+This is your base build on it
+Comment for PDF Strategy
+
+[4.87s frame 05-0004.87s.jpg]
+After wasting
+in trading
+This one thing changed my whole career
+Asia
+>
+Accumulation
+Time
+London
+Manipulation
+New York
+Distribution
+Monday
+Accumulation
+Day
+Tuesday
+Manipulation
+Wednesday
+Distribution
+e
+Monday
+Accumulation
+Tuesday
+Manipulation
+e
+Distribution
+Wednesday —»
+This is your base build on it
+Comment “A/\\D" for PDF Strategy
+
+[5.84s frame 06-0005.84s.jpg]
+After wasting
+in trading
+This one thing changed my whole career
+Asia
+Accumulation
+Time
+London
+Manipulation
+New York
+Distribution
+Monday
+Accumulation
+>
+Day
+Tuesday
+Manipulation
+Wednesday
+>
+Distribution
+e
+Monday
+Accumulation
+Tuesday
+>
+Manipulation
+e
+Distribution
+Wednesday —»
+This is your base build on it
+Comment for PDF Strategy
+
+[6.82s frame 07-0006.82s.jpg]
+After wasting
+in trading
+This one thing changed my whole career
+Asia
+Accumulation
+Time
+London
+Manipulation
+New York
+Distribution
+Monday
+Accumulation
+>
+Day
+Tuesday
+Manipulation
+Wednesday
+>
+Distribution
+e
+Monday
+Accumulation
+Tuesday
+>
+Manipulation
+e
+Distribution
+Wednesday —»
+This is your base build on it
+Comment “A/\\D" for PDF Strategy

@@ -1,0 +1,24 @@
+{
+  "index": 263,
+  "creator": "Bond Bard Trade",
+  "url": "https://www.facebook.com/share/r/1CQzQN7Few/",
+  "group": "9:08 AM (19)",
+  "directory": "263-bond-bard-trade-1CQzQN7Few",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:13:22.161668+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 1613865,
+    "sha256": "12fd5ab59c54be62beb2ea4855758d2a15e8378e89d4803f6eb1ab7e272e24c8",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:15:26.710119+00:00"
+  },
+  "title": "ssstik.io @bondbardtrade 1790606351116",
+  "video_id": "2000211023974463",
+  "duration": 27.5,
+  "resolved_url": "https://m.facebook.com/watch/?v=2000211023974463&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.306635+00:00",
+  "review_method": "manual synthesis of complete machine transcript, caption and original chart evidence"
+}

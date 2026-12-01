@@ -1,0 +1,24 @@
+{
+  "index": 60,
+  "creator": "G Street Trades",
+  "url": "https://www.facebook.com/share/r/19giFToCHs/",
+  "group": "8:42 AM (9)",
+  "directory": "060-g-street-trades-19giFToCHs",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:00:06.888338+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 3903097,
+    "sha256": "859b67ac71f0d5b4a8481f67f48a1620c7fbad9750ed84c981415de8f3384f94",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:00:14.367931+00:00"
+  },
+  "title": "6.5K views · 42 reactions | The ONE signal that separates 40% win rates from 80% WIN RATES | G Street Trades",
+  "video_id": "1264224362536909",
+  "duration": 58.77,
+  "resolved_url": "https://m.facebook.com/watch/?v=1264224362536909&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.248806+00:00",
+  "review_method": "manual synthesis of complete machine transcript and saved caption"
+}

@@ -1,0 +1,16 @@
+{
+  "status": "verified",
+  "reviewed_at": "2026-11-16T06:40:13.100592+08:00",
+  "scope": "Writeup fidelity to the available local video evidence; not strategy validation or integration approval.",
+  "video_sha256": "955bf767cc94f58f2483f4a3c9a7b5d789dc5738481563fc636557ed50904d1f",
+  "writeup_sha256": "fc3460dadcefb05962cb5fcadc861c291e0172fdd03ba5d67b108bcb2a1f681d",
+  "evidence": [
+    "video.mp4",
+    "transcript.txt",
+    "frames/index.json",
+    "frames/contact-sheet.jpg",
+    "video.description"
+  ],
+  "method": "Compared the source-specific writeup with the complete saved speech transcript/caption and directly inspected timestamped video frames. Machine transcription uncertainty and missing strategy rules remain explicit.",
+  "review_notes": "Recorded the visibly labeled XAUUSD fifteen-minute simulated chart; preserved narration/caption conflicts in confirmation, entry and stop placement."
+}

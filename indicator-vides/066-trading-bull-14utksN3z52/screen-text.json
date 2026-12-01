@@ -1,0 +1,149 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "+",
+          "confidence": 0.8573
+        }
+      ]
+    },
+    {
+      "seconds": 6.35,
+      "frame": "01-0006.35s.jpg",
+      "lines": [
+        {
+          "text": "a)",
+          "confidence": 0.7641
+        },
+        {
+          "text": "iL,",
+          "confidence": 0.6545
+        },
+        {
+          "text": "|",
+          "confidence": 0.6104
+        },
+        {
+          "text": "Tt",
+          "confidence": 0.5721
+        }
+      ]
+    },
+    {
+      "seconds": 12.7,
+      "frame": "02-0012.70s.jpg",
+      "lines": [
+        {
+          "text": "in",
+          "confidence": 0.7315
+        },
+        {
+          "text": "|",
+          "confidence": 0.8908
+        },
+        {
+          "text": "y",
+          "confidence": 0.8463
+        },
+        {
+          "text": "Lat",
+          "confidence": 0.5598
+        },
+        {
+          "text": "HIGHER LOWS",
+          "confidence": 0.954
+        }
+      ]
+    },
+    {
+      "seconds": 19.05,
+      "frame": "03-0019.05s.jpg",
+      "lines": [
+        {
+          "text": "y",
+          "confidence": 0.8579
+        },
+        {
+          "text": "in",
+          "confidence": 0.6728
+        },
+        {
+          "text": "SIGNALING A POWERFUL",
+          "confidence": 0.9622
+        }
+      ]
+    },
+    {
+      "seconds": 25.4,
+      "frame": "04-0025.40s.jpg",
+      "lines": [
+        {
+          "text": "PRICE ACTION",
+          "confidence": 0.9384
+        },
+        {
+          "text": "49.995",
+          "confidence": 0.6791
+        },
+        {
+          "text": "|",
+          "confidence": 0.957
+        },
+        {
+          "text": "f",
+          "confidence": 0.6754
+        }
+      ]
+    },
+    {
+      "seconds": 31.75,
+      "frame": "05-0031.75s.jpg",
+      "lines": [
+        {
+          "text": "REJECTING THIS LEVEL",
+          "confidence": 0.9655
+        }
+      ]
+    },
+    {
+      "seconds": 38.1,
+      "frame": "06-0038.10s.jpg",
+      "lines": [
+        {
+          "text": "AN,",
+          "confidence": 0.6231
+        },
+        {
+          "text": "|",
+          "confidence": 0.7696
+        },
+        {
+          "text": "ANTICIPATING A",
+          "confidence": 0.9452
+        },
+        {
+          "text": "CONTINUATION",
+          "confidence": 0.9607
+        }
+      ]
+    },
+    {
+      "seconds": 44.45,
+      "frame": "07-0044.45s.jpg",
+      "lines": [
+        {
+          "text": "Trading Bull",
+          "confidence": 0.962
+        },
+        {
+          "text": "i",
+          "confidence": 0.7843
+        }
+      ]
+    }
+  ]
+}

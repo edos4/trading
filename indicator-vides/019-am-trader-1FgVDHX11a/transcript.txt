@@ -1,0 +1,261 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0003.76] If you've ever looked at a price chart and felt lost not knowing whether the market is
+[0003.76–0007.12] about to trend, reverse, or range, then this video is for you.
+[0007.12–0010.64] Understanding market structure is the foundation of profitable trading.
+[0010.64–0014.16] It's what separates winning traders from those who constantly get stopped out.
+[0014.88–0018.64] In this video, I'm going to teach you three powerful methods to read market
+[0018.64–0023.20] structure like smart money, so you can stop guessing and start trading with confidence.
+[0023.84–0027.76] If that sounds valuable to you, make sure to hit the like button to support the channel
+[0027.76–0031.68] and subscribe so you don't miss future videos that will take your trading to the next level.
+[0031.68–0035.92] Now, let's dive in. When you look at a price chart, the first thing you'll notice is that
+[0035.92–0040.88] price isn't just moving randomly. It follows a structure. To read market structure there are
+[0040.88–0044.16] different theories and in this video we'll cover some of the most important ones.
+[0044.80–0048.88] Let's start with the first one. According to Dow theory, the market can only move in
+[0048.88–0054.48] three ways, uptrend, downtrend, and sideways. Let's break these down in a way that actually
+[0054.48–0056.80] make sense to you as a trader.
+[0056.80–0060.84] An uptrend is when price keeps making higher highs and higher lows.
+[0060.84–0062.96] Think of it like climbing a staircase.
+[0062.96–0066.90] Each step higher shows that buyers are in control, pushing the market up.
+[0066.90–0068.88] The logic behind this is simple.
+[0068.88–0071.12] Demand outweighs supply.
+[0071.12–0074.64] Buyers are willing to pay higher prices, and sellers aren't strong enough to stop
+[0074.64–0075.64] them.
+[0075.64–0078.36] In an uptrend, price moves in two phases.
+[0078.36–0081.64] First we have the impulsive move, where buyers push the market higher, creating
+[0081.64–0083.56] a strong upward movement.
+[0083.56–0087.68] Then comes the retracement move, a temporary pullback as traders take profits before the
+[0087.68–0088.84] next leg up.
+[0088.84–0092.64] A downtrend is just the opposite, it's like walking down an escalator that's going
+[0092.64–0094.72] faster than you expected.
+[0094.72–0099.08] Price keeps making lower highs and lower lows, meaning sellers are stronger than buyers.
+[0099.08–0103.00] A downtrend follows the same structure as an uptrend, but in reverse.
+[0103.00–0105.84] It consists of two key movements.
+[0105.84–0109.08] Impulsive move, a strong drop where sellers dominate.
+[0109.08–0113.36] Retracement move, a temporary pullback before price continues lower.
+[0113.36–0115.82] Now here's where most traders make mistakes.
+[0115.82–0117.42] The sideways market.
+[0117.42–0121.86] It's the phase where price moves between flat highs and flat lows, meaning buyers and sellers
+[0121.86–0123.26] are evenly matched.
+[0123.26–0128.22] This is the waiting game phase, where the market is gathering energy for the next big move.
+[0128.22–0129.86] Think of it like a tug of war.
+[0129.86–0133.46] Buyers pull, then sellers pull, but neither side wins.
+[0133.46–0137.62] The key to trading a sideways market isn't chasing breakouts too early.
+[0137.62–0141.22] It's waiting for confirmation of which side takes control.
+[0141.22–0146.34] Now that you understand the three market movements, uptrend, downtrend and range, there's a simple
+[0146.34–0149.62] checklist you should go through every time you open your chart.
+[0149.62–0151.94] Ask yourself, is the market trending up?
+[0151.94–0153.66] Is the market trending down?
+[0153.66–0155.42] Is the market ranging?
+[0155.42–0156.58] This is your foundation.
+[0156.58–0160.18] If you get this wrong, every trade decision that follows will be based on the wrong
+[0160.18–0161.82] context.
+[0161.82–0162.82] Let's look at an example.
+[0162.82–0164.94] As you can see here, the market is trending up.
+[0164.94–0169.72] So the next question is, is price in an impulsive move or a retracement move?
+[0169.72–0173.34] This question is critical because if you know the answer, you make money.
+[0173.34–0176.06] As you can see, the market is in a retracement move.
+[0176.06–0177.66] That means you won't buy yet.
+[0177.66–0181.86] You know buyers have already taken profits and price is temporarily pulling back.
+[0181.86–0191.88] Instead, you wait for the retracement to end before looking for an entry.
+[0191.88–0194.16] Now, let's look at another example.
+[0194.16–0196.24] This time, the market is trending down.
+[0196.24–0201.48] So the first question to ask is, is price in an impulsive move or a retracement move?
+[0201.48–0204.70] As you can see, the market is already in an impulsive move.
+[0204.70–0208.78] That means a retracement move can happen if sellers decide to take profits and exit
+[0208.78–0215.57] the market.
+[0215.57–0218.97] Understanding whether the market is in an uptrend or a downtrend helps you decide what
+[0218.97–0222.21] type of trade to take, whether to buy or sell.
+[0222.21–0226.33] But more importantly, if you can answer the question, is the market making an impulsive
+[0226.33–0228.37] move or a retracement move?
+[0228.37–0230.77] This will help you decide when to enter.
+[0230.77–0234.89] And that brings us to the next key concept, how to identify the beginning of an impulsive
+[0234.89–0237.01] move and the end of a retracement move.
+[0237.01–0240.07] To do that, we need to understand support and resistance.
+[0240.07–0241.51] Let's break it down next.
+[0241.51–0245.67] Support is a price level where demand is strong enough to prevent price from falling further.
+[0245.67–0248.95] It's where buyers step in and push the market higher.
+[0248.95–0252.19] Resistance is a price level where selling pressure is strong enough to stop price
+[0252.19–0253.19] from rising.
+[0253.19–0256.11] It's where sellers enter and push the market lower.
+[0256.11–0260.27] These levels help us identify the end of an impulsive move and the beginning of
+[0260.27–0261.91] a retracement move.
+[0261.91–0264.11] Now, let me give you an example.
+[0264.11–0267.63] The market is in an uptrend, forming higher highs and higher lows.
+[0267.63–0271.91] As price moves higher, it eventually reaches a resistance level, a zone where sellers
+[0271.91–0273.35] start stepping in.
+[0273.35–0277.29] At this point, traders who bought earlier begin to take profits and new sellers enter
+[0277.29–0279.31] anticipating a reversal.
+[0279.31–0282.55] At resistance, the market starts showing signs of weakness.
+[0282.55–0286.11] Price slows down, candlestick wicks form, indicating rejection.
+[0286.11–0289.95] This signals that the impulsive move may be ending and a retracement move is likely
+[0289.95–0291.25] to begin.
+[0291.25–0295.45] Once price starts pulling back, we now focus on identifying where the retracement might
+[0295.45–0296.45] end.
+[0296.45–0300.65] A logical area is a previous resistance level that now acts as support.
+[0300.65–0304.99] At support, buyers step back in and the next impulsive move begins.
+[0304.99–0310.01] This is where traders look for buying opportunities to rejoin the trend.
+[0310.01–0311.77] Look at another chart example.
+[0311.77–0316.03] The market is now in a downtrend, forming lower highs and lower lows.
+[0316.03–0320.17] As price moves lower, it eventually reaches a support level where some sellers take
+[0320.17–0323.53] profits and buyers attempt to push price higher.
+[0323.53–0328.05] At support, the market starts showing signs of temporary relief, price slows down, bullish
+[0328.05–0332.95] rejection wicks appear, this suggests that the impulsive move may be ending, and a retracement
+[0332.95–0334.97] move is about to begin.
+[0334.97–0339.51] As price retraces higher, we look for the next resistance level, a previous support
+[0339.51–0341.93] level that may now act as resistance.
+[0341.93–0346.49] Once price reaches this resistance level, it breaks above but then closes back below,
+[0346.49–0348.37] forming a clear liquidity sweep.
+[0348.37–0352.29] This liquidity sweep signals the end of the retracement and the start of a new impulsive
+[0352.29–0353.65] move.
+[0353.65–0357.73] When the market is about to stop trending, it sends us a message in the form of chart
+[0357.73–0358.73] patterns.
+[0358.73–0362.61] These patterns are created by shifts in buying and selling pressure, and if you can recognize
+[0362.61–0366.37] them early, you can anticipate trend reversals before they happen.
+[0366.37–0372.45] The four main reversal patterns will cover are double top, head and shoulders, triple
+[0372.45–0376.37] top, double bottom, and triple bottom.
+[0376.37–0380.45] Let's start with an uptrend that reverses into a downtrend with a double-top pattern.
+[0380.45–0384.29] The market is in a strong uptrend, forming higher highs and higher lows.
+[0384.29–0388.91] Buyers are in control, and impulsive moves are stronger than retracement moves.
+[0388.91–0393.01] Price makes a new high, then retraces, finding support at a higher low.
+[0393.01–0395.61] Buyers step back in and push price up again.
+[0395.61–0399.33] Instead of breaking above the previous high, price reaches the same resistance level
+[0399.33–0401.09] but fails to go higher.
+[0401.09–0403.85] This creates the second peak of the double-top pattern.
+[0403.85–0409.15] The fact that price fails to make a new high tells us, buyers are losing strength, sellers
+[0409.15–0415.49] are stepping in earlier, the uptrend is weakening, when price breaks below the previous low,
+[0415.49–0419.49] the double top is confirmed, signalling a potential downtrend.
+[0419.49–0421.91] What this tells us about market structure.
+[0421.91–0425.05] The market was trending up, but buyers failed twice to push higher.
+[0425.05–0429.13] This shift in power marks the transition from an uptrend to a downtrend.
+[0429.13–0430.53] Look at another chart example.
+[0430.53–0435.27] The market is in a steady uptrend making higher highs and higher loads, buyers are in control
+[0435.27–0440.81] and every pullback is being bought up, price moves up, forms a high, then retraces, finding
+[0440.81–0442.15] support.
+[0442.15–0445.09] The market pushes higher forming a new higher high.
+[0445.09–0449.29] But here's the problem, this breakout lacks strong momentum, selling pressure kicks in
+[0449.29–0452.75] aggressively causing a deeper retracement.
+[0452.75–0456.49] The market attempts to push higher again but this time it struggles to break past
+[0456.49–0458.05] the previous high.
+[0458.05–0461.93] That price stalls near the level of the left shoulder, forming the right shoulder.
+[0461.93–0465.93] When price finally drops below the neckline, selling pressure takes over, confirming the
+[0465.93–0466.93] reversal.
+[0466.93–0471.33] A head and shoulders pattern shows that the market was trending up, but each push higher
+[0471.33–0473.13] was weaker than the last.
+[0473.13–0476.77] The right shoulder confirms that sellers have taken control, marking the beginning
+[0476.77–0478.37] of a downtrend.
+[0478.37–0479.97] Look at another chart example.
+[0479.97–0484.25] The market is trending up, forming higher highs and higher lows, price reaches
+[0484.25–0488.87] a resistance level, retraces, then tests the resistance again.
+[0488.87–0493.55] Buyers push price up a third time, but once again they fail to break above resistance.
+[0493.55–0496.87] Price drops below the neckline, confirming the reversal.
+[0496.87–0501.91] The triple top pattern shows buyers attempted to break resistance three times and failed.
+[0501.91–0505.67] This signals seller dominance and a transition into a downtrend.
+[0505.67–0509.91] Now, let's take a look at a downtrend that reverses into an uptrend.
+[0509.91–0515.03] The market is in a strong downtrend, consistently making lower highs and lower lows.
+[0515.03–0519.71] Selling pressure dominates, and impulsive moves are much stronger than the retracement.
+[0519.71–0524.07] Price makes a new low, then retraces to form a lower high before continuing down.
+[0524.07–0527.91] But this time, when price reaches support, it doesn't break lower.
+[0527.91–0532.03] Price bounces off support and retraces upward again, but sellers push it back down to
+[0532.03–0534.19] the same support level.
+[0534.19–0537.95] Once price breaks above the neckline, buyers take control, confirming the reversal
+[0537.95–0539.63] into an uptrend.
+[0539.63–0543.45] A double bottom shows that sellers were in control, but buyers defended the same level
+[0543.45–0545.67] twice signaling strength.
+[0545.67–0550.57] Once the neckline breaks, the market structure shifts from a downtrend to an uptrend.
+[0550.57–0551.77] Look at this chart.
+[0551.77–0556.23] The market is in a steady downtrend, making lower highs and lower lows.
+[0556.23–0561.27] Price tests a support level and bounces, retraces, then tests it again.
+[0561.27–0566.07] Sellers push prices down a third time, but once again, they fail to break lower.
+[0566.07–0570.11] breaks above the neckline, confirming the reversal into an uptrend.
+[0570.11–0574.71] A triple bottom pattern shows sellers attempted to break support three times and failed.
+[0574.71–0578.33] This signals biodominance and a transition into an uptrend.
+[0578.33–0581.39] So this is DAO theory, but with an important update.
+[0581.39–0586.27] I've incorporated chart patterns, impulsive and retracement moves to make it more relevant
+[0586.27–0588.57] to today's market conditions.
+[0588.57–0592.63] If you can apply this method, you won't just understand what is happening in the
+[0592.63–0593.63] market.
+[0593.63–0598.67] determine the market direction with clarity and time your entries based on the next likely move.
+[0599.39–0602.75] Instead of reacting to price movements, you'll start anticipating them,
+[0602.75–0605.95] which is what separates professional traders from the rest.
+[0605.95–0610.19] Now that you have a solid foundation, let's move on to the next market structure method that
+[0610.19–0615.71] smart money uses, the Wycoff method. According to Wycoff, the price of any traded asset
+[0615.71–0620.11] moves through four distinct phases, each revealing the intentions of smart money.
+[0620.11–0624.75] Let's break down these four stages of the Wycoff price cycle and how they shape market trends.
+[0625.39–0630.43] Accumulation phase. In this stage, the market stops trending downward and enters a period of
+[0630.43–0636.11] sideways movement we call a range market. At this point, big players start quietly accumulating
+[0636.11–0641.31] by positions. They want to enter the market at the lowest possible prices, but they can't do it
+[0641.31–0646.03] all at once. If they did, the price would skyrocket before they've finished accumulating.
+[0646.03–0649.63] To complete their buying, they need liquidity, which means they need sellers.
+[0649.63–0654.11] To make retail traders believe the market is going lower, they trigger a false breakout to the
+[0654.11–0659.87] downside. Many traders panic and sell thinking a new downtrend is starting, but in reality this is
+[0659.87–0664.67] exactly what smart money wants, a flood of sell orders that they can buy into at cheap prices.
+[0665.31–0669.87] Once institutions have accumulated enough positions, they reverse the price direction,
+[0669.87–0674.11] breaking out of the range to the upside and shifting into the next phase, the markup.
+[0674.75–0678.75] During this period, price starts forming higher highs and higher lows,
+[0678.75–0681.31] a clear sign that buyers are in control.
+[0681.31–0685.39] The breakout attracts more buyers, including retail traders who missed the accumulation
+[0685.39–0686.39] phase.
+[0686.39–0692.07] Momentum builds up, fueled by positive sentiment, economic news, or technical breakouts.
+[0692.07–0696.27] During this stage, many traders rushed to buy, not realizing that the best time to
+[0696.27–0701.07] enter was during accumulation, when smart money was buying at the lowest prices.
+[0701.07–0705.39] After a prolonged uptrend, the market starts to slow down and move sideways again,
+[0705.39–0708.63] this time forming a range at the top of the trend.
+[0708.63–0711.91] At this stage, institutions start selling off their positions.
+[0711.91–0715.79] Retail traders seeing the recent uptrend continue buying, thinking the market will keep going
+[0715.79–0716.79] up.
+[0716.79–0720.19] Price struggles to break higher, forming equal highs or a tight range.
+[0720.19–0722.99] Why don't institutions just sell everything at once?
+[0722.99–0727.07] Unlike retail traders, banks and hedge funds manage massive amounts of money.
+[0727.07–0731.21] If they sold all at once, it would cause a sharp drop in price, leading to losses
+[0731.21–0732.83] on their remaining positions.
+[0732.83–0737.31] Instead, they exit their trades gradually, distributing their holdings to late buyers
+[0737.31–0740.09] who are still optimistic about the uptrend.
+[0740.09–0744.19] Just like in the accumulation phase, smart money sets traps before fully committing to
+[0744.19–0745.95] the markdown phase.
+[0745.95–0750.31] They might allow one last push upward, making it look like the uptrend is resuming, just
+[0750.31–0752.19] enough to lure in more buyers.
+[0752.19–0756.39] Then, once they've trapped enough long traders, they aggressively sell off, breaking below
+[0756.39–0759.23] key support levels and accelerating the downtrend.
+[0759.23–0762.79] So the market shifts in to the next phase, which is the market down.
+[0762.79–0766.83] Now, let's analyze a real chart example and see how we can read market structure
+[0766.83–0769.09] using the Wycoff method.
+[0769.09–0771.21] First we have the accumulation phase.
+[0771.21–0775.37] As you can see here, the market was moving sideways, indicating that buyers were accumulating
+[0775.37–0778.01] positions to prepare for an upward move.
+[0778.01–0782.25] But before the real breakout happens, notice what occurs at the support level, a false
+[0782.25–0783.39] breakout.
+[0783.39–0785.69] This false breakout is called a spring.
+[0785.69–0789.29] It's a liquidity sweep designed to hunt stop losses and trap sellers who think the
+[0789.29–0791.17] market is about to break down.
+[0791.17–0795.09] However, instead of continuing lower, the market closes back inside the range
+[0795.09–0799.41] signaling that smart money is absorbing liquidity before the real move begins.
+[0799.41–0803.25] Right after that, the market explodes upward, confirming the start of the next phase.
+[0803.89–0805.73] Now we enter the markup phase.
+[0805.73–0809.49] This is where buyers take full control of the market, pushing prices higher.
+[0809.49–0813.73] The trend is strong, momentum builds, and traders who recognize this phase early
+[0813.73–0815.17] can ride the trend with confidence.
+[0815.81–0817.41] But trends don't last forever.
+[0817.41–0820.05] Eventually buyers stop pushing higher, why?
+[0820.05–0822.53] Because they start selling their positions to take profits.
+[0822.53–0827.57] This leads to the distribution phase. In this phase, buyers begin to sell gradually,
+[0827.57–0831.93] but instead of exiting all at once, they create liquidity traps to maximize profits.
+[0831.93–0836.49] A liquidity sweep at resistance occurs, triggering stop losses and trapping new
+[0836.49–0841.17] buyers who are still optimistic. The market closes back inside the range just like in
+[0841.17–0845.09] the accumulation phase, but this time, it signals that the uptrend is weakening.
+[0845.09–0849.45] When the support level finally breaks, the market transitions into the final phase.
+[0849.45–0852.53] Now, the markdown phase begins.
+[0852.53–0856.85] With smart money out of the market, selling pressure dominates and price starts to fall,
+[0856.85–0858.49] and look at what happens next.
+[0858.49–0861.77] The market drops exactly as expected.
+[0861.77–0865.01] By applying the Wycoff method, you can read the market with precision.
+[0865.01–0869.13] Is the market accumulating, is the market in markup, is the market distributing or
+[0869.13–0871.25] is the market in markdown?
+[0871.25–0875.17] If you can identify where the market is in this cycle, you'll know exactly what
+[0875.17–0876.17] to do.
+[0876.17–0879.81] to enter, when to exit, and when to avoid getting trapped.
+[0879.81–0883.49] Now that you understand how to read market structure like smart money, it's time to apply
+[0883.49–0885.21] it to your charts.
+[0885.21–0889.13] If you found this video helpful, hit the like button, subscribe, and turn on notifications
+[0889.13–0892.41] so you never miss out on powerful trading insights.
+[0892.41–0896.45] Drop a comment below and let me know which market structure method do you prefer.
+[0896.45–0898.65] Thanks for watching and I'll see you in the next video.

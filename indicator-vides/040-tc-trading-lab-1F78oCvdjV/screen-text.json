@@ -1,0 +1,537 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "4",
+          "confidence": 0.6491
+        },
+        {
+          "text": "This skill is free to install",
+          "confidence": 0.959
+        },
+        {
+          "text": "on your ChatGPT ©",
+          "confidence": 0.9088
+        }
+      ]
+    },
+    {
+      "seconds": 5.63,
+      "frame": "01-0005.63s.jpg",
+      "lines": [
+        {
+          "text": "initial_capital",
+          "confidence": 0.9083
+        },
+        {
+          "text": "=",
+          "confidence": 0.9532
+        },
+        {
+          "text": "10000,",
+          "confidence": 0.9656
+        },
+        {
+          "text": "currency",
+          "confidence": 0.9577
+        },
+        {
+          "text": "currency.USD,",
+          "confidence": 0.9141
+        },
+        {
+          "text": "default_qty_type",
+          "confidence": 0.922
+        },
+        {
+          "text": "=",
+          "confidence": 0.6543
+        },
+        {
+          "text": "strategy.percent_of_equity,",
+          "confidence": 0.9134
+        },
+        {
+          "text": "_",
+          "confidence": 0.5635
+        },
+        {
+          "text": "default_qty_value",
+          "confidence": 0.8957
+        },
+        {
+          "text": "100,",
+          "confidence": 0.8992
+        },
+        {
+          "text": "pyramiding",
+          "confidence": 0.9134
+        },
+        {
+          "text": "commission_type",
+          "confidence": 0.9258
+        },
+        {
+          "text": "strategy.commission.percent,",
+          "confidence": 0.9093
+        },
+        {
+          "text": "commission_value",
+          "confidence": 0.8705
+        },
+        {
+          "text": "=",
+          "confidence": 0.9618
+        },
+        {
+          "text": "slippage",
+          "confidence": 0.9622
+        },
+        {
+          "text": "=",
+          "confidence": 0.9585
+        },
+        {
+          "text": "2,",
+          "confidence": 0.9239
+        },
+        {
+          "text": "=",
+          "confidence": 0.9641
+        },
+        {
+          "text": "=",
+          "confidence": 0.9651
+        },
+        {
+          "text": "true,",
+          "confidence": 0.9627
+        },
+        {
+          "text": "process_orders_on_close",
+          "confidence": 0.8891
+        },
+        {
+          "text": "_",
+          "confidence": 0.5503
+        },
+        {
+          "text": "margin_long",
+          "confidence": 0.9114
+        },
+        {
+          "text": "100,",
+          "confidence": 0.9664
+        },
+        {
+          "text": "=",
+          "confidence": 0.9243
+        },
+        {
+          "text": "margin_short",
+          "confidence": 0.921
+        },
+        {
+          "text": "100,",
+          "confidence": 0.9136
+        },
+        {
+          "text": "calc_on_every_tick",
+          "confidence": 0.9159
+        },
+        {
+          "text": "false)",
+          "confidence": 0.9582
+        },
+        {
+          "text": "//",
+          "confidence": 0.9166
+        },
+        {
+          "text": "// 1. Inputs",
+          "confidence": 0.9473
+        },
+        {
+          "text": "//",
+          "confidence": 0.9282
+        },
+        {
+          "text": "grpSymbol",
+          "confidence": 0.8622
+        },
+        {
+          "text": "\"Symbol guard\"",
+          "confidence": 0.8227
+        },
+        {
+          "text": "grpChannel",
+          "confidence": 0.8349
+        },
+        {
+          "text": "\"Breakout channel\"",
+          "confidence": 0.918
+        },
+        {
+          "text": "grpFilter",
+          "confidence": 0.904
+        },
+        {
+          "text": "\"Filters\"",
+          "confidence": 0.9112
+        },
+        {
+          "text": "grpRisk",
+          "confidence": 0.9152
+        },
+        {
+          "text": "=",
+          "confidence": 0.945
+        },
+        {
+          "text": "\"Risk / exits\"",
+          "confidence": 0.9339
+        },
+        {
+          "text": "build you the",
+          "confidence": 0.9639
+        }
+      ]
+    },
+    {
+      "seconds": 11.26,
+      "frame": "02-0011.26s.jpg",
+      "lines": [
+        {
+          "text": "Install the latest alphainsider-strategy-creator skill from https://github.",
+          "confidence": 0.9421
+        },
+        {
+          "text": "Download and Install",
+          "confidence": 0.9549
+        },
+        {
+          "text": "For Claude, ChatGPT, and Grok use one ZIP per skill with your website's skill",
+          "confidence": 0.927
+        },
+        {
+          "text": "upload/import feature. Sharing a GitHub link or attaching a ZIP to an ordinary chat does not",
+          "confidence": 0.963
+        },
+        {
+          "text": "install a reusable skill.",
+          "confidence": 0.9647
+        },
+        {
+          "text": "1. Download the latest Alphalnsider ZIP for the all-in-one skill, or Strategy Creator ZIP for a",
+          "confidence": 0.9524
+        },
+        {
+          "text": "dedicated skill. Download both if you want to invoke either skill directly.",
+          "confidence": 0.9623
+        },
+        {
+          "text": "2. Upload each downloaded ZIP directly using the site's skill manager below; no extraction or",
+          "confidence": 0.9477
+        },
+        {
+          "text": "recompression is needed. Complete installation and enable it. Start a fresh conversation",
+          "confidence": 0.9585
+        },
+        {
+          "text": "and name the skill in your request.",
+          "confidence": 0.9641
+        },
+        {
+          "text": "the first steo",
+          "confidence": 0.9299
+        }
+      ]
+    },
+    {
+      "seconds": 16.88,
+      "frame": "03-0016.88s.jpg",
+      "lines": [
+        {
+          "text": "C",
+          "confidence": 0.7346
+        },
+        {
+          "text": "Drag and drop a .zip/.skill file or SKILL.md to upload, or click to",
+          "confidence": 0.9445
+        },
+        {
+          "text": "choose files",
+          "confidence": 0.9643
+        },
+        {
+          "text": "Maximum size: 25 MB per file",
+          "confidence": 0.9635
+        },
+        {
+          "text": "a",
+          "confidence": 0.6448
+        },
+        {
+          "text": "Third-party skills pose elevated risks and may try to access your data.",
+          "confidence": 0.9651
+        },
+        {
+          "text": "Only upload skills from trusted sources and review them before use.",
+          "confidence": 0.9639
+        },
+        {
+          "text": "alphainsider-strategy-creator (4).zip",
+          "confidence": 0.9194
+        },
+        {
+          "text": "Skill uploaded",
+          "confidence": 0.9643
+        },
+        {
+          "text": "Done",
+          "confidence": 0.9648
+        },
+        {
+          "text": "to chatgpt",
+          "confidence": 0.913
+        }
+      ]
+    },
+    {
+      "seconds": 22.51,
+      "frame": "04-0022.51s.jpg",
+      "lines": [
+        {
+          "text": "Worked for 1m 12s >",
+          "confidence": 0.9318
+        },
+        {
+          "text": "Q1— Starting point: What would you like to build?",
+          "confidence": 0.936
+        },
+        {
+          "text": "A. Your own idea — describe the strategy in pl",
+          "confidence": 0.9563
+        },
+        {
+          "text": "what you wanna",
+          "confidence": 0.9647
+        }
+      ]
+    },
+    {
+      "seconds": 28.14,
+      "frame": "05-0028.14s.jpg",
+      "lines": [
+        {
+          "text": "Define strategy",
+          "confidence": 0.9613
+        },
+        {
+          "text": "- User's strategy concept: pending.",
+          "confidence": 0.9329
+        },
+        {
+          "text": "- Assets or universe: pending.",
+          "confidence": 0.9514
+        },
+        {
+          "text": "- Entry, exit, and sizing rules: pending.",
+          "confidence": 0.9526
+        },
+        {
+          "text": "- Decision frequency and intended holding period: pending.",
+          "confidence": 0.9526
+        },
+        {
+          "text": "- Objective and constraints: pending.",
+          "confidence": 0.948
+        },
+        {
+          "text": "Next action: ask the user to share existing rules or a rough ide",
+          "confidence": 0.9637
+        },
+        {
+          "text": "and resolve missing trading rules.",
+          "confidence": 0.9635
+        },
+        {
+          "text": "Backtest",
+          "confidence": 0.9285
+        },
+        {
+          "text": "Keep asking you",
+          "confidence": 0.8882
+        }
+      ]
+    },
+    {
+      "seconds": 33.77,
+      "frame": "06-0033.77s.jpg",
+      "lines": [
+        {
+          "text": "Enter after SPY closes above the highest high of the previous 20 trading sessions, executing at the",
+          "confidence": 0.9646
+        },
+        {
+          "text": "next session's open. Exit after a close below the previous 10-session low or a trailing stop of 2.5x",
+          "confidence": 0.9365
+        },
+        {
+          "text": "ATR(14), also executing next open.",
+          "confidence": 0.9582
+        },
+        {
+          "text": "Risk 0.5% of equity per trade, cap exposure at 100%, and use no leverage or shorts.",
+          "confidence": 0.9644
+        },
+        {
+          "text": "Backtest 2016-2025 with transaction costs, compare against buying and holding SPY, and clearly",
+          "confidence": 0.9542
+        },
+        {
+          "text": "explain data limitations.",
+          "confidence": 0.9649
+        },
+        {
+          "text": "Then prepare forward testing, daily scheduling, duplicate-order protection, and error",
+          "confidence": 0.956
+        },
+        {
+          "text": "recovery. Allow technical repairs that preserve the trading rules. Report failures and recoveries in",
+          "confidence": 0.9661
+        },
+        {
+          "text": "ChatGPT.",
+          "confidence": 0.9249
+        },
+        {
+          "text": "The full skill would turn that into a persistent plan, backtest",
+          "confidence": 0.9422
+        },
+        {
+          "text": "needs to build",
+          "confidence": 0.9609
+        }
+      ]
+    },
+    {
+      "seconds": 39.39,
+      "frame": "07-0039.39s.jpg",
+      "lines": [
+        {
+          "text": "TCTrading",
+          "confidence": 0.9241
+        },
+        {
+          "text": "e@e Subscribers",
+          "confidence": 0.7944
+        },
+        {
+          "text": "Strategies",
+          "confidence": 0.9613
+        },
+        {
+          "text": "Posts",
+          "confidence": 0.963
+        },
+        {
+          "text": "1",
+          "confidence": 0.96
+        },
+        {
+          "text": "a",
+          "confidence": 0.62
+        },
+        {
+          "text": "v",
+          "confidence": 0.7132
+        },
+        {
+          "text": "1,170",
+          "confidence": 0.9658
+        },
+        {
+          "text": "| Strategies Timeline",
+          "confidence": 0.7269
+        },
+        {
+          "text": "Strategies",
+          "confidence": 0.965
+        },
+        {
+          "text": "TCBOT",
+          "confidence": 0.926
+        },
+        {
+          "text": "Auto",
+          "confidence": 0.8418
+        },
+        {
+          "text": "& Crypto |",
+          "confidence": 0.8034
+        },
+        {
+          "text": "a0",
+          "confidence": 0.8167
+        },
+        {
+          "text": "of",
+          "confidence": 0.9425
+        }
+      ]
+    },
+    {
+      "seconds": 45.02,
+      "frame": "08-0045.02s.jpg",
+      "lines": [
+        {
+          "text": "Lighter Trading Bot ‘tie",
+          "confidence": 0.8637
+        },
+        {
+          "text": "LOADING",
+          "confidence": 0.9651
+        },
+        {
+          "text": "Please wait while Alphalnsider gets your bot",
+          "confidence": 0.9528
+        },
+        {
+          "text": "information.",
+          "confidence": 0.9559
+        },
+        {
+          "text": "If you want",
+          "confidence": 0.9513
+        }
+      ]
+    },
+    {
+      "seconds": 50.65,
+      "frame": "09-0050.65s.jpg",
+      "lines": [
+        {
+          "text": "\"Skill\"",
+          "confidence": 0.8346
+        },
+        {
+          "text": "and i'll send you the full walkthrough",
+          "confidence": 0.9594
+        },
+        {
+          "text": "aS",
+          "confidence": 0.6749
+        },
+        {
+          "text": "over",
+          "confidence": 0.9634
+        }
+      ]
+    }
+  ]
+}

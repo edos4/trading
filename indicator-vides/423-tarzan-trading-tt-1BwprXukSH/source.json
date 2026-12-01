@@ -1,0 +1,24 @@
+{
+  "index": 423,
+  "creator": "Tarzan Trading TT",
+  "url": "https://www.facebook.com/share/v/1BwprXukSH/",
+  "group": "9:17 AM (18)",
+  "directory": "423-tarzan-trading-tt-1BwprXukSH",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:19:55.080723+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 21547902,
+    "sha256": "0606e7ab0423e4b7a1fec9766d309ed6a77c260cc2ad905bb50d9c9779e73a7b",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:20:06.281150+00:00"
+  },
+  "title": "315K views · 4.3K reactions | How to Use the Volume Profile Effectively ⭐ #volumeindicator #priceAction | Tarzan Trading TT",
+  "video_id": "2218385558917205",
+  "duration": 534.208,
+  "resolved_url": "https://m.facebook.com/watch/?v=2218385558917205&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.349768+00:00",
+  "review_method": "manual synthesis of the complete saved transcript and caption with inspection of original chart frames; OCR checked against the images where material"
+}

@@ -1,0 +1,24 @@
+{
+  "index": 317,
+  "creator": "FX PULSE",
+  "url": "https://www.facebook.com/share/r/18YK2Jsgfe/",
+  "group": "9:11 AM (15)",
+  "directory": "317-fx-pulse-18YK2Jsgfe",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:16:04.821380+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 142481,
+    "sha256": "8764a926c6595a98ec578da59799c334dba93ded7457438d44c7578e965760a0",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:16:08.657116+00:00"
+  },
+  "title": "90K views · 377 reactions | https://t.me/+YJMCXDj1H91iZWY8 ​Combine trendline breaks with Stochastic RSI oversold signals for powerful confluence setups. #TechnicalIndicators #TradingConfluence #ForexLifestyle #FXTrading | FX PULSE",
+  "video_id": "1791528605518726",
+  "duration": 5.04,
+  "resolved_url": "https://m.facebook.com/watch/?v=1791528605518726&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.321099+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

@@ -1,0 +1,80 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:02:02.426341+00:00",
+  "language": "en",
+  "language_probability": 0.9141372442245483,
+  "duration": 23.2431875,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.12,
+      "text": "This is also what we call a supply zone.",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 2.12,
+      "end": 4.18,
+      "text": "So when there's a huge amount of sell orders",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 4.18,
+      "end": 5.64,
+      "text": "in the market just like this,",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 5.64,
+      "end": 7.36,
+      "text": "what happens is that there is going to be",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 7.36,
+      "end": 10.92,
+      "text": "some remaining sell orders within this area itself.",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 10.92,
+      "end": 13.38,
+      "text": "Remaining sell orders which haven't been triggered yet.",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 13.38,
+      "end": 16.32,
+      "text": "So the next time price come back to the same zone,",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 16.32,
+      "end": 18.2,
+      "text": "the remaining sell orders will be executed.",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 18.2,
+      "end": 19.6,
+      "text": "And that's what allowed price",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 19.6,
+      "end": 22.36,
+      "text": "to actually move down significantly just like this.",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.011
+    }
+  ]
+}

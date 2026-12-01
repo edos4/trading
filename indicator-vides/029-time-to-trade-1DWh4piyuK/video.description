@@ -1,0 +1,24 @@
+Anchored VWAP: Live Chart Analysis (EUR/USD, 15M example)
+
+What is Anchored VWAP?
+VWAP (Volume Weighted Average Price) is the average price traders have paid, weighted by volume. A normal VWAP resets every day. Anchored VWAP (AVWAP) starts from a point you choose, usually a major swing low or high. It shows the average price of everyone who has bought (or sold) since that key moment.
+
+Price above the AVWAP: buyers since the low are in profit, so they’re in control.
+Price below the AVWAP: buyers are in loss, so sellers are in control.
+
+Step 1: Find the swing low
+Price dropped from about 1.0918 and made a clear swing low at 1.0874, where the new uptrend started. That’s the anchor point.
+
+Step 2: Anchor the VWAP
+Anchor the VWAP at the 1.0874 low. As price rallied, the AVWAP line rose with it, tracking the average entry price of the new buyers.
+
+Step 3: Buyers in control
+Price stayed above the AVWAP the whole way up and rallied to a recent high at 1.0928.
+
+Step 4: Pullback and entry
+Price then pulled back to the AVWAP, which was around 1.0905. The candle wicked into the line and closed above it. Buyers defended their average price.
+
+Entry: Buy at 1.0907, on the close that held the AVWAP.
+Stop loss: 1.0898, below the AVWAP.
+Target: 1.0928, the recent high.
+Result: Price rallied to 1.0933 and the target was hit. Risk was 9 pips for 21 pips of reward, about 1:2.3. #forextrading #ForexEducation #ForexMarket #ForexLife #timetotrade

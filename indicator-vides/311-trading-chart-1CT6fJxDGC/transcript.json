@@ -1,0 +1,59 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:27:48.584843+00:00",
+  "language": "en",
+  "language_probability": 0.9979702830314636,
+  "duration": 25.611625,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.3,
+      "text": "I tested this strategy and I made over 150% profit in just one month.",
+      "avg_logprob": -0.177,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 6.3,
+      "end": 10.38,
+      "text": "Hop on to Trading View and write down Dima and click double Emma.",
+      "avg_logprob": -0.177,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 10.38,
+      "end": 14.52,
+      "text": "Then you have to add the super trend indicator, go to the settings and change the length",
+      "avg_logprob": -0.177,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 14.52,
+      "end": 15.72,
+      "text": "to 200.",
+      "avg_logprob": -0.177,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 15.72,
+      "end": 19.32,
+      "text": "The only thing you have to do is enter a trade when there is a signal and place your",
+      "avg_logprob": -0.177,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 19.32,
+      "end": 22.36,
+      "text": "stop loss exactly where the signal is.",
+      "avg_logprob": -0.177,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 22.36,
+      "end": 24.36,
+      "text": "It applies for short and long trades.",
+      "avg_logprob": -0.177,
+      "no_speech_prob": 0.016
+    }
+  ]
+}

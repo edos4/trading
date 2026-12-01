@@ -1,0 +1,87 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:05:28.977670+00:00",
+  "language": "en",
+  "language_probability": 0.9968734383583069,
+  "duration": 25.912,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.96,
+      "text": "3 Videos That Will Make You Disgustingly Good At Day Trading",
+      "avg_logprob": -0.198,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 2.96,
+      "end": 5.44,
+      "text": "1 Easy Scalping Strategy Trading NQ Futures",
+      "avg_logprob": -0.198,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 5.44,
+      "end": 9.6,
+      "text": "This one's a sleeper, he claims a 70% win rate and you'll learn how to find high probability",
+      "avg_logprob": -0.198,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 9.6,
+      "end": 11.6,
+      "text": "setups on NQ instead of chasing moves.",
+      "avg_logprob": -0.198,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 11.6,
+      "end": 14.0,
+      "text": "Dennis Anthony White's Easiest Future Strategy",
+      "avg_logprob": -0.198,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 14.0,
+      "end": 17.44,
+      "text": "You'll learn how to time your entries around key levels instead of getting caught buying",
+      "avg_logprob": -0.198,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 17.44,
+      "end": 18.08,
+      "text": "the highs.",
+      "avg_logprob": -0.198,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 18.08,
+      "end": 20.32,
+      "text": "Rhys Cataval's Live NQ Scalping Strategy",
+      "avg_logprob": -0.198,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 20.32,
+      "end": 24.0,
+      "text": "You'll understand what his Live Entry and Exit Strategy looks like while everyone's",
+      "avg_logprob": -0.198,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 24.0,
+      "end": 24.64,
+      "text": "still guessing.",
+      "avg_logprob": -0.198,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 24.64,
+      "end": 25.76,
+      "text": "Hit the follow button for more.",
+      "avg_logprob": -0.198,
+      "no_speech_prob": 0.045
+    }
+  ]
+}

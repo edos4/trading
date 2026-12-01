@@ -1,0 +1,505 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+e
+Save
+im 5m 15m ih D
+oo
+44
+Save
+4,180.000
+Gold vs US Dollar -5
+4,176.000
+i 155.780 L4,149.265 C4,150.455 -5.258 (-0.13%)
+4,172.000
+4,168.000
+4,160.000
+4,152.000
+4,148.000
+4,144,000
+3
+13:00
+14:00
+15:00
+16:00
+17:00
+18:00
+®
+=>
+a
+—
+—
+16:34:41 UTC+5:30
+auto
+yen
+Pending
+Closed
+g
+=
+No open positions
+x
+7 positions closed
+~3,557.86 USD
+4.14 USD Balance: 61,854.14 USD Margin: USD -
+
+[4.20s frame 01-0004.20s.jpg]
+im 5m 15m th D
+oo
+oo
+4
+e
+Save
+Save
+4,180.000
+Gold vs US Dollar -5-
+4,176.000
+H4, 160.643 L4,149.265 C4,150.744 -4.969 (-0.12%)
+=
+4,172.000
+4,168.000
+4,160.000
+4,156.000
+i
+ii
+4,144,000
+i
+3
+13:00
+14:00
+15:00
+16:00
+17:00
+18:00
+®
+—
+W wy
+16:34:52 UTC+5:30
+auto
+yen 6
+Pending
+Closed
+g
+Curren
+Type
+Volume, lot
+Open price
+P/L, USD
+@ Buy.
+1.04
+4,150.744
+4,15
+-24.96
+sition opened
+4,150.701
+4,15
+-20.49
+y 1.04 lot XAU/USD at 4,150.701
+1.04
+-12.38
+4,150.623
+4,15
+sition opened
+1.04
+4.150.674
+4.15
+-17.68
+@
+»
+y 1.04 lot XAU/USD at 4,150.744
+3.77 USD Balance: 61,854.14 USD -115.34 Close:
+1
+
+[8.39s frame 02-0008.39s.jpg]
+im 5m 15m th D
+it
+oo
+oo
+44
+e
+Save
+Save
++2,%
+@ Gold vs US Dollar -5-
+L4,152.676 C4,154.746 +1.869 (+0.05%)
+4,177.500
+4,175.000
+4,172.500
+4,170.000
+4,167.500
+4,165.000
+4,162.500
+4,160.000
+4,157.500
+4,152.500
+=456.98 USD
+3
+13:00
+14:00
+15:00
+16:00
+17:00
+18:00
+®
+—
+16:58:00 UTC+5:30
+auto
+ven 7
+Pending
+Closed
+g
+ibol
+Volume, lot
+Curren
+P/L, USD
+Type
+Open price
+Buy
+1.04
+4,150.112
+4,15
++456.98
+@
+Buy
+1.04
+4,150.744
+4,15
+1.04
++395.72
+4,150.701
+4,15
+Buv
+1.04
+4.150.623
+4.15
++403.83
+@
+ulty: 64,693.03 USD Free Margin: 61,671.39 USD
+Total USD: +2,838.89
+Close
+{ ‘Q
++>
+
+[12.59s frame 03-0012.59s.jpg]
+im 5m 15m th D
+oo
+oo
+44
+Save
+Save
+43,7
+=
+Gold vs US Dollar -5-
+4,180.000
+04,148.987 H4,157.872 L4,146.854 C4,155.304 +6.229 (+0.15%)
+4,176.000
+4,168.000
+4,160.000
+ill
+St
+#512.93 USD
+3
+r
+14:30
+15:00
+15:30
+16:00
+16:30
+17:00
+17:30
+18:00
+18:30
+19:00
+®
+—
+—
+T
+4 ==
+17:34:15 UTC+5:30
+auto
+yen 7
+Pending
+Closed
+g
+ibol
+Volume, lot
+Curren
+P/L, USD
+Type
+Open price
+Buy
+1.04
+4,150.112
+4,15
++512.93
+@
+<AU/USD
+Buy
+1.04
+4,150.744
+4,15
++447.20
+1.04
++451.67
+4,150.701
+4,15
+Buv
+1.04
+4.150.623
+4.18
++459.78
+@
+ulty: USD Free Margin: USD
+Total P/L. USD:
+Close
+
+[16.79s frame 04-0016.79s.jpg]
+im 5m 15m th D
+it)
+oo
+oo
+44
+Save
+Save
++10
+Gold vs US Dollar -5-
+4,180.000
+04,156.525 H4,167.700 L4,156.525 C4,165.410 +8.938 (+0.22%)
+4,176.000
+4,168.000
+4,160.000
+4,156.000
+TP
+14:30
+15:00
+15:30
+16:00
+16:30
+17:00
+17:30
+18:00
+18:30
+19:00
+®
+—
+—
+17:39:10 UTC+5:30
+auto
+yen 7
+Pending
+Closed
+g
+ibol
+Volume, lot
+Curren
+P/L, USD
+Type
+Open price
+Buy
+1.04
+4,150.112
+4,16
++1,566.03
+@
+<AU/USD
+Buy
+1.04
+4,150.744
+4,16
++1,500.30
+1.04
+4,150.701
+4,16
++1,504.78
+Buv
+1.04
+4.150.623
+4.16
+@
+ulty: 72,456.42 USD
+Free Margin: 69,434.78 USD
+Close
+Total P/L, USD:
+
+[20.99s frame 05-0020.99s.jpg]
+oo
+im 5m 15m
+ih D
+it
+oo
+44
+Save
+Save
+Gold vs US Dollar -5-
+4,180.000
+L4,161.388 C4,164.571 -0.267 (-0.01%)
+4,176.000
+4,168.000
+4,160.000
+TP
+St
++1,476
+70 USD
+x
+14:30
+15:00
+15:30
+16:00
+16:30
+17:00
+17:30
+18:00
+18:30
+19:00
+=a
+—
+17:44:02 UTC+5:30
+auto
+ven 7
+Pending
+Closed
+g
+ibol
+Type
+Volume, lot
+Open price
+Curren
+P/L, USD
+Buy
+1.04
+4,150.112
+4,16
+@
+Buy
+1.04
+4,150.744
+4,16
++1,410.97
+1.04
+4,150.701
+4,16
++1,415.44
+Buv
+1.04
+4.150.623
+4.16
+@
+ulty: 71,831.07 USD
+Free Margin: 68,809.43 USD
+Total USD: +9,976.93
+Close
+1
+
+[25.18s frame 06-0025.18s.jpg]
+h D
+oo
+oo
+44
+e
+Save
+Save
++10
+@ XAU/USD
+Dollar -5-
+167.952 L4,163.987 C4,165.399
+-0.278 (-0.01%)
+4,172.000
+Regular form
+4,170.000
+4,168.000
+J
+57%
+4,164.000
+Market
+4,162.000
+Volume
+4,160.000
+1.04
+4,158.000
+Take Profit
+4,156.000
+Stop Loss
+4,152.000
+Close all positions at the market
+m
+15:30
+16:00
+16:30
+17:00
+17:
+prices?
++10,594.27
+@ 7
+Close all profitable 7
++10,594.27
+Closed
+Volume, lot
+Close ail losing
+Open pri
+Close all Buy 7
++10,594.27
+1.04
+4,150.11
+Close ail Sel
+1.04
+4,150.74
+1.04
+Cancel
+1.04
+Free Margin: 69,426.77 USD
+Total P/L. USD: +10,594.27
+v
+
+[29.38s frame 07-0029.38s.jpg]
+ar-5-
+L4,163.987 C4,165.399 -0.278 (-0.01%)
+4,172.000
+Regular form
+4,170.000
+4,168.000
+4.165.159
+57%
+4,164.000
+Market
+4,162.000
+Volume
+4,160.000
+1.04
+4,158.000
+Take Profit
+Stop Loss
+4,152.000
+4 4A
+eit of
+TR
+TP
+SL
+Close all positions at the market
+)
+16:00
+16:30
+17:00
+17:
+prices?
++10,594.27
+@ 7
+Close all profitable 7
++10,594.27
+Closed
+Close all losing
+-
+Volume, lot
+Open pri
+Close all Buy 7
++10,594.27
+1.04
+4,150.11
+Close all Sell
+1.04
+4,150.74
+1.04
+1.04
+4.150.62
+2 Margin: 69,426.77 USD
+Total P/L, USD: +10,594.27
+v
+-

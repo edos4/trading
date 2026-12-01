@@ -1,0 +1,24 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:27:36.303425+00:00",
+  "language": "en",
+  "language_probability": 0.9973752498626709,
+  "duration": 10.018,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.52,
+      "text": "Here is our XAUUSD breakdown. Price consolidated around $41.80. A rapid upward expansion cleared",
+      "avg_logprob": -0.234,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 5.52,
+      "end": 10.16,
+      "text": "targets. Volume spiked, confirming momentum. Analyze next resistance or trailing stops?",
+      "avg_logprob": -0.234,
+      "no_speech_prob": 0.019
+    }
+  ]
+}

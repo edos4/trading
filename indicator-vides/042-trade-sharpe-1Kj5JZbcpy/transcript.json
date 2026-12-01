@@ -1,0 +1,1739 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T12:59:35.086763+00:00",
+  "language": "en",
+  "language_probability": 0.9991928935050964,
+  "duration": 806.9645,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.36,
+      "text": "In this video, I'll reveal a powerful liquidity strategy that's able to generate $500 per day in",
+      "avg_logprob": -0.089,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 5.36,
+      "end": 9.68,
+      "text": "profits. The best part? You don't need a large starting capital for this to work. And it's the",
+      "avg_logprob": -0.089,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 9.68,
+      "end": 14.48,
+      "text": "exact strategy used by professional traders, yet I'm breaking it down so simple that anyone,",
+      "avg_logprob": -0.089,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 14.48,
+      "end": 19.12,
+      "text": "even total beginners, can follow. So if you want to learn the strategy that professional traders",
+      "avg_logprob": -0.089,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 19.12,
+      "end": 25.44,
+      "text": "actually use, this is it. Now let's dive in. So the strategy revolves around one key concept,",
+      "avg_logprob": -0.089,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 25.44,
+      "end": 30.48,
+      "text": "liquidity. But what exactly is liquidity? In simple terms, they are areas where pending",
+      "avg_logprob": -0.061,
+      "no_speech_prob": 0.135
+    },
+    {
+      "start": 30.48,
+      "end": 34.4,
+      "text": "orders are placed in the market. Let's break this down with a practical example.",
+      "avg_logprob": -0.061,
+      "no_speech_prob": 0.135
+    },
+    {
+      "start": 34.4,
+      "end": 38.64,
+      "text": "Imagine you're looking at a chart and decided to place a buy order at a certain price level.",
+      "avg_logprob": -0.061,
+      "no_speech_prob": 0.135
+    },
+    {
+      "start": 38.64,
+      "end": 42.88,
+      "text": "What you're actually doing here is providing liquidity to the market at that price level.",
+      "avg_logprob": -0.061,
+      "no_speech_prob": 0.135
+    },
+    {
+      "start": 42.88,
+      "end": 47.52,
+      "text": "You're basically telling the market, hey, I'm willing to buy at this exact price. The same",
+      "avg_logprob": -0.061,
+      "no_speech_prob": 0.135
+    },
+    {
+      "start": 47.52,
+      "end": 51.6,
+      "text": "principle applies when you place a sell order. You're basically telling the market, hey,",
+      "avg_logprob": -0.061,
+      "no_speech_prob": 0.135
+    },
+    {
+      "start": 51.6,
+      "end": 55.84,
+      "text": "I'm willing to sell at this exact price, which also creates liquidity at that level.",
+      "avg_logprob": -0.058,
+      "no_speech_prob": 0.086
+    },
+    {
+      "start": 55.84,
+      "end": 59.12,
+      "text": "In most markets, liquidity is present at every price level,",
+      "avg_logprob": -0.058,
+      "no_speech_prob": 0.086
+    },
+    {
+      "start": 59.12,
+      "end": 63.04,
+      "text": "because millions of traders are constantly placing orders at different prices.",
+      "avg_logprob": -0.058,
+      "no_speech_prob": 0.086
+    },
+    {
+      "start": 63.04,
+      "end": 67.12,
+      "text": "These could be retail traders, big banks, or financial institutions.",
+      "avg_logprob": -0.058,
+      "no_speech_prob": 0.086
+    },
+    {
+      "start": 67.12,
+      "end": 70.8,
+      "text": "So at any price point, there's always a market participant willing to buy,",
+      "avg_logprob": -0.058,
+      "no_speech_prob": 0.086
+    },
+    {
+      "start": 70.8,
+      "end": 73.28,
+      "text": "and there's always a market participant willing to sell.",
+      "avg_logprob": -0.058,
+      "no_speech_prob": 0.086
+    },
+    {
+      "start": 73.28,
+      "end": 77.2,
+      "text": "That's the whole concept of liquidity, and it's what makes the markets move every day.",
+      "avg_logprob": -0.058,
+      "no_speech_prob": 0.086
+    },
+    {
+      "start": 77.2,
+      "end": 81.12,
+      "text": "However, there are certain price levels where there's more liquidity than others.",
+      "avg_logprob": -0.058,
+      "no_speech_prob": 0.086
+    },
+    {
+      "start": 81.12,
+      "end": 85.68,
+      "text": "For example, let's say there's a support level on a chart where price is bounced off twice.",
+      "avg_logprob": -0.069,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 85.68,
+      "end": 89.52,
+      "text": "As price approaches that level again, what do you think most traders will do when they see",
+      "avg_logprob": -0.069,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 89.52,
+      "end": 94.64,
+      "text": "this setup? They'll expect another bounce, so they'll enter a long position right at the support",
+      "avg_logprob": -0.069,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 94.64,
+      "end": 98.4,
+      "text": "and place their stop loss just below it. If they're more cautious, they might place it",
+      "avg_logprob": -0.069,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 98.4,
+      "end": 103.12,
+      "text": "further down to avoid getting stopped out easily. Now, you've probably experienced this before.",
+      "avg_logprob": -0.069,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 103.12,
+      "end": 107.52,
+      "text": "Instead of bouncing, price wicks through the support just enough to trigger the stop loss,",
+      "avg_logprob": -0.069,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 107.52,
+      "end": 109.52,
+      "text": "only for it to reverse and come back higher.",
+      "avg_logprob": -0.078,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 109.52,
+      "end": 111.76,
+      "text": "You're then left wondering why the setup failed.",
+      "avg_logprob": -0.078,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 111.76,
+      "end": 115.84,
+      "text": "The reason this happens is because professional traders, the ones with a lot of capital,",
+      "avg_logprob": -0.078,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 115.84,
+      "end": 118.96,
+      "text": "intentionally target the resting liquidity below that support.",
+      "avg_logprob": -0.078,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 118.96,
+      "end": 122.24,
+      "text": "They know that a lot of retail traders are watching the same pattern",
+      "avg_logprob": -0.078,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 122.24,
+      "end": 124.72,
+      "text": "and are placing stop losses in the same zone.",
+      "avg_logprob": -0.078,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 124.72,
+      "end": 127.28,
+      "text": "This creates a lot of liquidity in that area.",
+      "avg_logprob": -0.078,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 127.28,
+      "end": 129.12,
+      "text": "So by taking those stop losses out,",
+      "avg_logprob": -0.078,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 129.12,
+      "end": 132.48,
+      "text": "they absorb the liquidity needed to fill their own long positions.",
+      "avg_logprob": -0.078,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 132.48,
+      "end": 136.24,
+      "text": "That's why you often see price wicking through a T-level before reversing.",
+      "avg_logprob": -0.078,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 136.24,
+      "end": 140.64,
+      "text": "And so, I'm going to teach you how to be in the 1% of traders who takes advantage of this,",
+      "avg_logprob": -0.089,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 140.64,
+      "end": 143.6,
+      "text": "so you don't end up like the 99% who gets stopped out.",
+      "avg_logprob": -0.089,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 143.6,
+      "end": 147.2,
+      "text": "And just so you know, this strategy works best on lower timeframes,",
+      "avg_logprob": -0.089,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 147.2,
+      "end": 150.56,
+      "text": "like the 5-15 minute chart, and it can be used on any asset,",
+      "avg_logprob": -0.089,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 150.56,
+      "end": 152.88,
+      "text": "whether it's 4x, crypto, or stocks.",
+      "avg_logprob": -0.089,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 152.88,
+      "end": 153.76,
+      "text": "Let's begin.",
+      "avg_logprob": -0.089,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 153.76,
+      "end": 157.36,
+      "text": "So first, to simplify everything, I'm going to break down the strategy into",
+      "avg_logprob": -0.089,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 157.36,
+      "end": 159.12,
+      "text": "four simple steps that you can follow.",
+      "avg_logprob": -0.089,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 159.12,
+      "end": 161.92,
+      "text": "Keep in mind that all of these steps are connected to one another,",
+      "avg_logprob": -0.089,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 161.92,
+      "end": 164.96,
+      "text": "meaning if you skip any of them, you can't proceed to the next one.",
+      "avg_logprob": -0.089,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 164.96,
+      "end": 166.08,
+      "text": "So let's begin.",
+      "avg_logprob": -0.089,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 166.08,
+      "end": 170.72,
+      "text": "Step one is identifying something called a break of structure in price. To do this,",
+      "avg_logprob": -0.071,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 170.72,
+      "end": 175.6,
+      "text": "we first need to understand how trends actually form. So we all know there are two types of trends",
+      "avg_logprob": -0.071,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 175.6,
+      "end": 180.24,
+      "text": "in the market, uptrends and downtrends. Let's take an uptrend for example. During an uptrend,",
+      "avg_logprob": -0.071,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 180.24,
+      "end": 184.96,
+      "text": "the markets rarely move straight up. Instead, it moves in a structured way, forming what's",
+      "avg_logprob": -0.071,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 184.96,
+      "end": 188.88,
+      "text": "called higher highs and higher lows. On the flip side, during a downtrend,",
+      "avg_logprob": -0.071,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 188.88,
+      "end": 192.64,
+      "text": "the structure you'll find is price forming lower highs and lower lows.",
+      "avg_logprob": -0.071,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 192.64,
+      "end": 198.16,
+      "text": "Now, in an uptrend structure, whenever the previous high gets broken and price forms a new higher high,",
+      "avg_logprob": -0.074,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 198.16,
+      "end": 201.76,
+      "text": "that's what we call a break of structure. Similarly, in a downtrend,",
+      "avg_logprob": -0.074,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 201.76,
+      "end": 206.64,
+      "text": "whenever the previous low gets broken and price forms a new lower low, that's also called a break",
+      "avg_logprob": -0.074,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 206.64,
+      "end": 210.64,
+      "text": "of structure. Now that you have an idea of what a break of structure is, let's look at a real",
+      "avg_logprob": -0.074,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 210.64,
+      "end": 215.92,
+      "text": "chart example. In this chart, we can see that price is forming higher highs and higher lows,",
+      "avg_logprob": -0.074,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 215.92,
+      "end": 220.4,
+      "text": "indicating an uptrend. To find the break of structure, we simply look at the moment price",
+      "avg_logprob": -0.074,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 220.4,
+      "end": 224.72,
+      "text": "broke above the previous highs and formed higher highs, which is right here.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 224.72,
+      "end": 226.8,
+      "text": "So this becomes our break of structure.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 226.8,
+      "end": 230.6,
+      "text": "Now, it's important that you wait for a candle to actually close above the previous",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 230.6,
+      "end": 233.04,
+      "text": "highs for its account as a break of structure.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 233.04,
+      "end": 235.0,
+      "text": "So wicks alone don't count.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 235.0,
+      "end": 239.04,
+      "text": "Once a break of structure is identified, we can move on to step two, which is identifying",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 239.04,
+      "end": 240.92,
+      "text": "a supply or demand zone.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 240.92,
+      "end": 244.68,
+      "text": "These are areas where large buy or sell orders were placed in the market, causing",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 244.68,
+      "end": 246.2,
+      "text": "a sharp move in price.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 246.2,
+      "end": 250.16,
+      "text": "The easiest way to find these zones is to first spot a break of structure, then",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 250.16,
+      "end": 254.54,
+      "text": "Look at the starting point before the sharp price move which led to that break of structure.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 254.54,
+      "end": 258.16,
+      "text": "The area right before the sharp move upwards is called a demand zone.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 258.16,
+      "end": 262.56,
+      "text": "Similarly, in a downtrend, the area right before the sharp drop that led to that break",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 262.56,
+      "end": 264.92,
+      "text": "of structure is called a supply zone.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 264.92,
+      "end": 269.36,
+      "text": "Returning to our original example, since we've already identified a break of structure,",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 269.36,
+      "end": 271.28,
+      "text": "finding the demand zone becomes easier.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 271.28,
+      "end": 275.04,
+      "text": "We look at the area right before the sharp move that led to that break of structure.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 275.04,
+      "end": 278.4,
+      "text": "In this case, price begin its sharp move upwards at this point.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 278.4,
+      "end": 282.68,
+      "text": "To mark the demand zone, highlight the last candle right before that sharp move.",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 282.68,
+      "end": 286.6,
+      "text": "Use the rectangle tool to draw a zone from the candle's low to its high.",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 286.6,
+      "end": 288.96,
+      "text": "This marked area becomes our demand zone.",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 288.96,
+      "end": 292.68,
+      "text": "Now that we've identified a demand zone, we move on to step three, which is finding",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 292.68,
+      "end": 296.92,
+      "text": "a liquidity level, and this is the most important step in the entire strategy.",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 296.92,
+      "end": 302.2,
+      "text": "To put it simply, liquidity levels are areas where a lot of stop-loss orders are placed.",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 302.2,
+      "end": 307.4,
+      "text": "Examples of liquidity levels are double bottoms, triple bottoms, or even multiple rejections",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 307.4,
+      "end": 308.62,
+      "text": "from the same level.",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 308.62,
+      "end": 312.92,
+      "text": "The point is, when a level looks too obvious for a bounce, a lot of traders enter long",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 312.92,
+      "end": 316.36,
+      "text": "positions there and usually place their stop losses just below it.",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 316.36,
+      "end": 320.3,
+      "text": "This causes a build up of liquidity under that level, which becomes a target for stop",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 320.3,
+      "end": 321.3,
+      "text": "hunts.",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 321.3,
+      "end": 324.44,
+      "text": "So, what we're trying to find is any type of liquidity level that's located above",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 324.44,
+      "end": 325.52,
+      "text": "our demand zone.",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 325.52,
+      "end": 329.34,
+      "text": "What usually happens is that price will break below that level, sweeps the liquidity",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 329.34,
+      "end": 332.1,
+      "text": "below it, and then bounces off our demand zone.",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 332.1,
+      "end": 334.58,
+      "text": "This bounce becomes our long opportunity.",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 334.58,
+      "end": 337.02,
+      "text": "The same logic applies in a bearish structure.",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 337.02,
+      "end": 341.12,
+      "text": "What we're looking for is a liquidity level that's located below our supply zone.",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 341.12,
+      "end": 345.48,
+      "text": "What usually happens is that price will break above that level, sweeps the liquidity above",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 345.48,
+      "end": 347.84,
+      "text": "it, and then rejects off the supply zone.",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 347.84,
+      "end": 350.56,
+      "text": "And that rejection becomes our short opportunity.",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 350.56,
+      "end": 352.44,
+      "text": "Now back to our original example.",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 352.44,
+      "end": 355.98,
+      "text": "Since we've already marked our demand zone, the next step is to find a liquidity level",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 355.98,
+      "end": 357.08,
+      "text": "sitting above it.",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 357.08,
+      "end": 361.24,
+      "text": "And here, we can see that price formed a double bottom, rejecting the same level",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 361.24,
+      "end": 364.64,
+      "text": "twice which creates a pool of liquidity below that level.",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 364.64,
+      "end": 368.68,
+      "text": "Once a liquidity level is identified, we move on to the final step, which is entering",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 368.68,
+      "end": 370.0,
+      "text": "the trade.",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 370.0,
+      "end": 372.0,
+      "text": "Entering the trade with this strategy is simple.",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 372.0,
+      "end": 374.96,
+      "text": "We place a limit buy order on top of the demand zone.",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 374.96,
+      "end": 379.28,
+      "text": "Place a stop loss slightly below the zone, and set a take profit at two times your stop",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 379.28,
+      "end": 380.4,
+      "text": "loss distance.",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 380.4,
+      "end": 383.92,
+      "text": "Or if you want to be more aggressive, you can target the previous highs as your",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 383.92,
+      "end": 384.92,
+      "text": "take profit.",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 384.92,
+      "end": 388.64,
+      "text": "Now, a limit order means you're not entering the trade at the current price.",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 388.64,
+      "end": 392.32,
+      "text": "Instead, you're entering at your desired entry price, along with your stop loss",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 392.32,
+      "end": 393.88,
+      "text": "and take profit targets.",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 393.88,
+      "end": 397.56,
+      "text": "This way, you don't have to sit in front of your charts all day waiting for the entry.",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 397.56,
+      "end": 399.94,
+      "text": "Simply set a limit order and let the price move.",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 399.94,
+      "end": 404.48,
+      "text": "In this example, price actually broke below the liquidity level, wicks into our entry,",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 404.48,
+      "end": 407.36,
+      "text": "and then reverses back up, hitting our take profit target.",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 407.36,
+      "end": 411.64,
+      "text": "Now, this strategy might seem hard at first, as many conditions need to come together",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 411.64,
+      "end": 412.64,
+      "text": "for it to work.",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 412.64,
+      "end": 416.44,
+      "text": "But it's really just about spotting a few key rules, a liquidity level formed",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 416.44,
+      "end": 418.4,
+      "text": "near a supply or demand zone.",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 418.4,
+      "end": 421.12,
+      "text": "It's no different than trying to spot a regular chart pattern.",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 421.12,
+      "end": 425.76,
+      "text": "For example, in a triangle pattern, you're not trying to find this exact price movement",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 425.76,
+      "end": 428.28,
+      "text": "because price don't move like this in a real chart.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 428.28,
+      "end": 431.92,
+      "text": "Instead, you're focusing on the rules that make up the pattern, which in this case are",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 431.92,
+      "end": 433.64,
+      "text": "the converging trend lines.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 433.64,
+      "end": 435.64,
+      "text": "It's the same with our liquidity strategy.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 435.64,
+      "end": 438.2,
+      "text": "Don't try to find this exact price movement on a chart.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 438.2,
+      "end": 442.0,
+      "text": "Instead, focus on the key rules that make up the pattern, a liquidity level that",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 442.0,
+      "end": 444.24,
+      "text": "formed mere a supply or demand zone.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 444.24,
+      "end": 447.64,
+      "text": "That's why it's important to understand these rules and not just memorizing the",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 447.64,
+      "end": 448.64,
+      "text": "price sequence.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 448.64,
+      "end": 451.16,
+      "text": "Now let's look at another example.",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 451.16,
+      "end": 454.16,
+      "text": "So again, the first step is to find a break of structure.",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 454.16,
+      "end": 455.92,
+      "text": "Looking at this overall charge,",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 455.92,
+      "end": 458.16,
+      "text": "we can see that price is forming lower highs",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 458.16,
+      "end": 460.62,
+      "text": "and lower lows, showing a clear downtrend.",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 460.62,
+      "end": 463.0,
+      "text": "And right here, we can spot a break of structure",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 463.0,
+      "end": 464.72,
+      "text": "as price broke below this low",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 464.72,
+      "end": 466.2,
+      "text": "and formed a new lower low.",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 466.2,
+      "end": 468.8,
+      "text": "We can also spot another break of structure here",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 468.8,
+      "end": 470.84,
+      "text": "as price broke the previous low.",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 470.84,
+      "end": 472.94,
+      "text": "Once the break of structure is identified,",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 472.94,
+      "end": 474.52,
+      "text": "we can move on to step two,",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 474.52,
+      "end": 476.96,
+      "text": "which is identifying a supply or demand zone.",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 476.96,
+      "end": 478.36,
+      "text": "since this is a downtrend,",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 478.36,
+      "end": 480.02,
+      "text": "we'll be looking for a supply zone.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 480.02,
+      "end": 482.88,
+      "text": "To do that, we take the most recent break of structure,",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 482.88,
+      "end": 484.46,
+      "text": "then look at the starting point",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 484.46,
+      "end": 485.84,
+      "text": "right before the sharp move down",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 485.84,
+      "end": 487.5,
+      "text": "that led to that break of structure.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 487.5,
+      "end": 489.22,
+      "text": "In this case, it's right here,",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 489.22,
+      "end": 490.7,
+      "text": "so we mark our supply zone.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 490.7,
+      "end": 492.38,
+      "text": "Next, we move on to step three,",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 492.38,
+      "end": 493.82,
+      "text": "which is finding a liquidity level",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 493.82,
+      "end": 495.98,
+      "text": "below that supply zone.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 495.98,
+      "end": 498.78,
+      "text": "Here, we can see multiple wicks rejecting this level,",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 498.78,
+      "end": 500.56,
+      "text": "making it an area of liquidity.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 500.56,
+      "end": 502.82,
+      "text": "This makes it a target for a liquidity sweep.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 502.82,
+      "end": 504.74,
+      "text": "So we now have a supply level",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 504.74,
+      "end": 506.86,
+      "text": "with a liquidity level sitting right below it,",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 506.86,
+      "end": 508.94,
+      "text": "making this a valid liquidity pattern.",
+      "avg_logprob": -0.075,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 508.94,
+      "end": 510.74,
+      "text": "Now we can move on to step four,",
+      "avg_logprob": -0.075,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 510.74,
+      "end": 512.98,
+      "text": "the final step, which is entering the trade.",
+      "avg_logprob": -0.075,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 512.98,
+      "end": 514.42,
+      "text": "Since this is a downtrend,",
+      "avg_logprob": -0.075,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 514.42,
+      "end": 515.86,
+      "text": "we're looking to short the market,",
+      "avg_logprob": -0.075,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 515.86,
+      "end": 518.18,
+      "text": "meaning we make a profit if price goes down.",
+      "avg_logprob": -0.075,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 518.18,
+      "end": 520.26,
+      "text": "For the entry, place a limit short order",
+      "avg_logprob": -0.075,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 520.26,
+      "end": 521.9,
+      "text": "at the bottom of the supply zone.",
+      "avg_logprob": -0.075,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 521.9,
+      "end": 523.74,
+      "text": "Set a stop loss slightly above it",
+      "avg_logprob": -0.075,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 523.74,
+      "end": 526.5,
+      "text": "and set a take profit target at the previous lows.",
+      "avg_logprob": -0.075,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 526.5,
+      "end": 528.42,
+      "text": "Then simply let the trade run.",
+      "avg_logprob": -0.075,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 528.42,
+      "end": 530.94,
+      "text": "In this example, price sweeps the liquidity level,",
+      "avg_logprob": -0.075,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 530.94,
+      "end": 532.7,
+      "text": "hits our entry at the supply zone",
+      "avg_logprob": -0.075,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 532.7,
+      "end": 535.14,
+      "text": "and then rejects downward toward our take profit.",
+      "avg_logprob": -0.075,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 535.14,
+      "end": 537.74,
+      "text": "So this is one of the most powerful strategies you can learn,",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 537.74,
+      "end": 541.38,
+      "text": "and it's the exact same one that helped me earn $500 per day",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 541.38,
+      "end": 544.68,
+      "text": "just by finding this one setup daily on lower timeframes,",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 544.68,
+      "end": 546.5,
+      "text": "like the five or 15 minute chart.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 546.5,
+      "end": 548.86,
+      "text": "The best part, it works on any asset.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 548.86,
+      "end": 552.06,
+      "text": "Sometimes I use it on Forex, Crypto, or the stock market.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 552.06,
+      "end": 554.18,
+      "text": "Now, the liquidity setup I just showed you",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 554.18,
+      "end": 556.46,
+      "text": "is only the basic version of the strategy.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 556.46,
+      "end": 558.3,
+      "text": "There's also a more advanced setup,",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 558.3,
+      "end": 560.12,
+      "text": "and knowing this can help you even more",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 560.12,
+      "end": 562.72,
+      "text": "if your goal is to achieve $500 per day.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 562.72,
+      "end": 564.8,
+      "text": "So let's dive into that right now.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 564.8,
+      "end": 569.56,
+      "text": "The way this setup works is, first, just like in the basic version, we start by identifying",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 569.56,
+      "end": 570.96,
+      "text": "a break of structure.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 570.96,
+      "end": 575.28,
+      "text": "This allows us to mark a supply or demand zone by looking at the initial sharp move that",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 575.28,
+      "end": 576.4,
+      "text": "led to the break.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 576.4,
+      "end": 579.96,
+      "text": "The key difference in this advanced setup lies in the liquidity level.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 579.96,
+      "end": 584.4,
+      "text": "Instead of being a typical rejection pattern, like a double bottom, or triple bottom, the",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 584.4,
+      "end": 589.16,
+      "text": "liquidity is formed by another demand zone instead, created from a second break of",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 589.16,
+      "end": 590.16,
+      "text": "structure.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 590.16,
+      "end": 593.76,
+      "text": "However, this second zone must be a minor demand zone, slightly different from the",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 593.76,
+      "end": 598.72,
+      "text": "major zone found below it. So, how do we know whether a supply or demand zone is considered",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 598.72,
+      "end": 604.24,
+      "text": "major or minor? Simple. We look at the break of structure that formed after. If the break came",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 604.24,
+      "end": 609.76,
+      "text": "from a large obvious price swing, it's a major zone. If it came from a small, short-term move,",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 609.76,
+      "end": 614.16,
+      "text": "it's a minor zone. For this strategy, the ideal setup is when we have a minor demand",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 614.16,
+      "end": 619.2,
+      "text": "zone sitting just above a major demand zone. That minor zone becomes our liquidity level,",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 619.2,
+      "end": 624.16,
+      "text": "and we look to enter a long trade once price sweeps the liquidity off that minor zone and",
+      "avg_logprob": -0.07,
+      "no_speech_prob": 0.071
+    },
+    {
+      "start": 624.16,
+      "end": 627.76,
+      "text": "bounces off the major zone right below it. So let's look at an example.",
+      "avg_logprob": -0.07,
+      "no_speech_prob": 0.071
+    },
+    {
+      "start": 628.48,
+      "end": 633.92,
+      "text": "In this chart, we can see that price is forming higher highs and higher lows, clearly in an uptrend.",
+      "avg_logprob": -0.07,
+      "no_speech_prob": 0.071
+    },
+    {
+      "start": 633.92,
+      "end": 638.48,
+      "text": "Right here, we see a break of structure, which means we can draw our demand zone at the",
+      "avg_logprob": -0.07,
+      "no_speech_prob": 0.071
+    },
+    {
+      "start": 638.48,
+      "end": 642.88,
+      "text": "initial move before that break, which is right here. Now if we look closer, we can also",
+      "avg_logprob": -0.07,
+      "no_speech_prob": 0.071
+    },
+    {
+      "start": 642.88,
+      "end": 647.52,
+      "text": "spot another break of structure just above, meaning we can draw another demand zone before",
+      "avg_logprob": -0.07,
+      "no_speech_prob": 0.071
+    },
+    {
+      "start": 647.52,
+      "end": 651.68,
+      "text": "the initial move that led to that break. Since that break came from a small price swing,",
+      "avg_logprob": -0.064,
+      "no_speech_prob": 0.171
+    },
+    {
+      "start": 651.68,
+      "end": 656.32,
+      "text": "we classify the zone as a minor demand zone. Meanwhile, the zone below was formed from a",
+      "avg_logprob": -0.064,
+      "no_speech_prob": 0.171
+    },
+    {
+      "start": 656.32,
+      "end": 661.04,
+      "text": "large price swing, which makes it a major demand zone. So now we have our ideal setup,",
+      "avg_logprob": -0.064,
+      "no_speech_prob": 0.171
+    },
+    {
+      "start": 661.04,
+      "end": 666.0,
+      "text": "a minor demand zone sitting just above a major one, giving us a valid liquidity setup.",
+      "avg_logprob": -0.064,
+      "no_speech_prob": 0.171
+    },
+    {
+      "start": 666.0,
+      "end": 670.4,
+      "text": "For the entry, we place a limit long order at the top of the major demand zone,",
+      "avg_logprob": -0.064,
+      "no_speech_prob": 0.171
+    },
+    {
+      "start": 670.4,
+      "end": 674.88,
+      "text": "a stop loss slightly below it, and a take profit target at the previous highs.",
+      "avg_logprob": -0.064,
+      "no_speech_prob": 0.171
+    },
+    {
+      "start": 674.88,
+      "end": 680.16,
+      "text": "In this case, we can see that price rejected a few times at the minor demand zone before breaking it,",
+      "avg_logprob": -0.08,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 680.16,
+      "end": 682.96,
+      "text": "retested the major demand zone which triggers our entry,",
+      "avg_logprob": -0.08,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 682.96,
+      "end": 687.2,
+      "text": "and then bouncing up to hit our take profit, a clean and successful trade.",
+      "avg_logprob": -0.08,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 687.2,
+      "end": 689.12,
+      "text": "So let's look at another example.",
+      "avg_logprob": -0.08,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 689.12,
+      "end": 692.8,
+      "text": "In this chart, we can see that price is forming lower highs and lower lows,",
+      "avg_logprob": -0.08,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 692.8,
+      "end": 694.8,
+      "text": "clearly showing a downtrend structure.",
+      "avg_logprob": -0.08,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 694.8,
+      "end": 698.16,
+      "text": "There are also multiple break of structures that could be identified,",
+      "avg_logprob": -0.08,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 698.16,
+      "end": 701.2,
+      "text": "but we'll focus on the most recent one, which is right here.",
+      "avg_logprob": -0.08,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 701.2,
+      "end": 705.52,
+      "text": "From that break, we take the initial move that led to it and draw our supply zone.",
+      "avg_logprob": -0.065,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 705.52,
+      "end": 710.48,
+      "text": "Looking closer, we can also spot another break of structure that came from a smaller price swing.",
+      "avg_logprob": -0.065,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 710.48,
+      "end": 714.8,
+      "text": "This lets us draw a second supply zone, and since it was formed from a smaller move,",
+      "avg_logprob": -0.065,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 714.8,
+      "end": 719.76,
+      "text": "we classify it as a minor supply zone. In contrast, the zone above was formed from",
+      "avg_logprob": -0.065,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 719.76,
+      "end": 723.68,
+      "text": "a larger price swing, which makes it a major supply zone. At this point,",
+      "avg_logprob": -0.065,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 723.68,
+      "end": 727.76,
+      "text": "we now have a minor supply zone sitting just below a major supply zone,",
+      "avg_logprob": -0.065,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 727.76,
+      "end": 729.92,
+      "text": "giving us a valid liquidity setup.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 729.92,
+      "end": 734.72,
+      "text": "So for the entry, we place a limit sell order at the bottom of the major supply zone,",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 734.72,
+      "end": 739.28,
+      "text": "set a stop loss slightly above, and target the previous lows for take profit.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 739.28,
+      "end": 744.56,
+      "text": "As we let the price play out, we can see that it showed rejection towards this minor supply zone,",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 744.56,
+      "end": 747.28,
+      "text": "further confirming that this is a strong liquidity level,",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 747.28,
+      "end": 750.72,
+      "text": "breaks through at sweeping the liquidity, hits our entry at the major zone,",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 750.72,
+      "end": 754.48,
+      "text": "and then drops toward our take profit, another clean and profitable trade.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 754.48,
+      "end": 759.92,
+      "text": "And that was a full tutorial on the liquidity strategy that helped me make $500 per day.",
+      "avg_logprob": -0.069,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 759.92,
+      "end": 763.92,
+      "text": "Now, if you're serious about trading this strategy, you'll need a reliable platform that",
+      "avg_logprob": -0.069,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 763.92,
+      "end": 768.32,
+      "text": "can execute these trades fast and accurately. That's why I'm partnering with Blowfin,",
+      "avg_logprob": -0.069,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 768.32,
+      "end": 771.28,
+      "text": "the official crypto exchange partner for this channel. Right now,",
+      "avg_logprob": -0.069,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 771.28,
+      "end": 775.36,
+      "text": "they're offering an exclusive bonus just for my viewers. Depending on how much you deposit",
+      "avg_logprob": -0.069,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 775.36,
+      "end": 779.92,
+      "text": "and trade, you can earn up to $100,000 in futures bonuses when you sign up using my",
+      "avg_logprob": -0.069,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 779.92,
+      "end": 783.76,
+      "text": "affiliate link. On this chart, you'll see a full breakdown of the rewards you'll",
+      "avg_logprob": -0.069,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 783.76,
+      "end": 788.56,
+      "text": "unlock by trading on their platform. Just by depositing $1,000 and reaching the required",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.098
+    },
+    {
+      "start": 788.56,
+      "end": 794.16,
+      "text": "trade volume you can get a reward of $450 in futures bonus. Blowfinn is one of the best crypto",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.098
+    },
+    {
+      "start": 794.16,
+      "end": 799.2,
+      "text": "exchanges out there. It's user friendly, offers lightning fast executions, and packed with a wide",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.098
+    },
+    {
+      "start": 799.2,
+      "end": 802.96,
+      "text": "range of trading pairs. So if you want to start trading on one of the best crypto",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.098
+    },
+    {
+      "start": 802.96,
+      "end": 806.56,
+      "text": "platforms available, click the link below and sign up with Blowfinn.",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.098
+    }
+  ]
+}

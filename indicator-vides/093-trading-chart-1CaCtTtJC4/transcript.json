@@ -1,0 +1,94 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:05:46.239270+00:00",
+  "language": "tr",
+  "language_probability": 0.5049135684967041,
+  "duration": 28.2819375,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "Top 3 KALIŞTANİDİKATORSUN",
+      "avg_logprob": -0.836,
+      "no_speech_prob": 0.12
+    },
+    {
+      "start": 3.0,
+      "end": 4.12,
+      "text": "www.tradingweave.com",
+      "avg_logprob": -0.836,
+      "no_speech_prob": 0.12
+    },
+    {
+      "start": 4.12,
+      "end": 6.5,
+      "text": "İlk indikator, GOAT INDIKATOR STAP",
+      "avg_logprob": -0.836,
+      "no_speech_prob": 0.12
+    },
+    {
+      "start": 6.5,
+      "end": 8.36,
+      "text": "MİŞIN LERNİN'İ ZİHİR",
+      "avg_logprob": -0.836,
+      "no_speech_prob": 0.12
+    },
+    {
+      "start": 8.36,
+      "end": 11.12,
+      "text": "ABDİL TRIKTİL ÜSTÜNÜZ",
+      "avg_logprob": -0.836,
+      "no_speech_prob": 0.12
+    },
+    {
+      "start": 11.12,
+      "end": 13.26,
+      "text": "ALGO ALFA'Nİ KİLİKTİL ÜSTÜNÜZ",
+      "avg_logprob": -0.836,
+      "no_speech_prob": 0.12
+    },
+    {
+      "start": 13.26,
+      "end": 18.28,
+      "text": "İlk indikator, CM ULTIMATE ÜSTÜNÜZ",
+      "avg_logprob": -0.836,
+      "no_speech_prob": 0.12
+    },
+    {
+      "start": 18.28,
+      "end": 20.78,
+      "text": "KİLİKTİL ÜSTÜNÜZ",
+      "avg_logprob": -0.836,
+      "no_speech_prob": 0.12
+    },
+    {
+      "start": 20.78,
+      "end": 22.02,
+      "text": "KİLİKTİL ÜSTÜNÜZ",
+      "avg_logprob": -0.836,
+      "no_speech_prob": 0.12
+    },
+    {
+      "start": 22.02,
+      "end": 25.36,
+      "text": "İlk indikator, DEVIATION TRENK",
+      "avg_logprob": -0.836,
+      "no_speech_prob": 0.12
+    },
+    {
+      "start": 25.36,
+      "end": 27.18,
+      "text": "ABDİL TRIKTİL ÜSTÜNÜZ",
+      "avg_logprob": -0.836,
+      "no_speech_prob": 0.12
+    },
+    {
+      "start": 27.18,
+      "end": 28.18,
+      "text": "KİLİKTİL ÜSTÜNÜZ",
+      "avg_logprob": -0.836,
+      "no_speech_prob": 0.12
+    }
+  ]
+}

@@ -19,7 +19,7 @@ REQUIREMENTS: tuple[Interval, ...] = ("4h", "1h")
 SOURCE = {
     "id": SOURCE_ID, "version": "145-z-trend-v5", "code_sha256": file_digest(__file__),
     "video_sha256": "0491eef6da2e2495e74b58d753f0745ebf3950d7b4a5031e577ce4275f41c341",
-    "writeup_sha256": "9a5b8633527c4d7a71e9904181d4ac897e0fb4591a4a04d4271d9cf7355de1ae",
+    "writeup_sha256": "1b1f2f8b67a3091718d21d9b257321a6064f66a8753e670476700d55d48fb808",
     "example_instrument": "EUR/USD (4h)",
 }
 FORMULA = "frames/11-0115.94s.jpg"

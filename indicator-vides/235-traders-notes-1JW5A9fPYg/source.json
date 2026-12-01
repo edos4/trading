@@ -1,0 +1,24 @@
+{
+  "index": 235,
+  "creator": "Traders Notes",
+  "url": "https://www.facebook.com/share/r/1JW5A9fPYg/",
+  "group": "9:06 AM (17)",
+  "directory": "235-traders-notes-1JW5A9fPYg",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:12:41.823634+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 3270699,
+    "sha256": "ec5ab43ef622f08dd34a26510b52a0717a4709db2f5b1647199b88e78138037c",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:12:55.737513+00:00"
+  },
+  "title": "4.1K views · 868 reactions | Discipline beats chaos. Learn while others look for shortcuts ⚡️📊 #cryptotrading #tradingmindset #tradingview #priceaction #trading | Traders Notes",
+  "video_id": "1329414202484739",
+  "duration": 28.044,
+  "resolved_url": "https://m.facebook.com/watch/?v=1329414202484739&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.299065+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

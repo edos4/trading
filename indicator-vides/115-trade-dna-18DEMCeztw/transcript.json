@@ -1,0 +1,3944 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:12:19.432607+00:00",
+  "language": "en",
+  "language_probability": 0.9990000128746033,
+  "duration": 2318.81575,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.52,
+      "text": "What you're about to learn is one of the most powerful skills you can develop as a trader.",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 5.52,
+      "end": 9.92,
+      "text": "If you master this, you'll start spotting reversals before they happen,",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 9.92,
+      "end": 15.44,
+      "text": "you'll understand momentum like a pro, and you'll stop guessing and start predicting.",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 16.0,
+      "end": 20.48,
+      "text": "We're talking about reading momentum through candlestick size, and once this clicks the",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 20.48,
+      "end": 26.16,
+      "text": "chart becomes 10x easier to read. Every candlestick has a message, a big candle screams,",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 26.16,
+      "end": 29.72,
+      "text": "a medium candle talks, a small candle whispers.",
+      "avg_logprob": -0.179,
+      "no_speech_prob": 0.092
+    },
+    {
+      "start": 29.72,
+      "end": 31.2,
+      "text": "So look at this sequence right here.",
+      "avg_logprob": -0.179,
+      "no_speech_prob": 0.092
+    },
+    {
+      "start": 31.2,
+      "end": 33.64,
+      "text": "First, you've got a huge red candle.",
+      "avg_logprob": -0.179,
+      "no_speech_prob": 0.092
+    },
+    {
+      "start": 33.64,
+      "end": 35.04,
+      "text": "This is like the market saying,",
+      "avg_logprob": -0.179,
+      "no_speech_prob": 0.092
+    },
+    {
+      "start": 35.04,
+      "end": 38.0,
+      "text": "sellers are smashing everything in their path.",
+      "avg_logprob": -0.179,
+      "no_speech_prob": 0.092
+    },
+    {
+      "start": 38.0,
+      "end": 41.08,
+      "text": "Momentum is strong, pressure is insane,",
+      "avg_logprob": -0.179,
+      "no_speech_prob": 0.092
+    },
+    {
+      "start": 41.08,
+      "end": 42.96,
+      "text": "price is dropping fast.",
+      "avg_logprob": -0.179,
+      "no_speech_prob": 0.092
+    },
+    {
+      "start": 42.96,
+      "end": 44.9,
+      "text": "Then you get a medium-sized candle,",
+      "avg_logprob": -0.179,
+      "no_speech_prob": 0.092
+    },
+    {
+      "start": 44.9,
+      "end": 46.84,
+      "text": "still bearish but weaker.",
+      "avg_logprob": -0.179,
+      "no_speech_prob": 0.092
+    },
+    {
+      "start": 46.84,
+      "end": 49.2,
+      "text": "The sellers are slowing down, not gone,",
+      "avg_logprob": -0.179,
+      "no_speech_prob": 0.092
+    },
+    {
+      "start": 49.2,
+      "end": 50.64,
+      "text": "but losing some force.",
+      "avg_logprob": -0.179,
+      "no_speech_prob": 0.092
+    },
+    {
+      "start": 50.64,
+      "end": 53.26,
+      "text": "And then a tiny candle turn, Recky.",
+      "avg_logprob": -0.179,
+      "no_speech_prob": 0.092
+    },
+    {
+      "start": 53.26,
+      "end": 55.42,
+      "text": "This is the market basically whispering,",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 56.42,
+      "end": 58.0,
+      "text": "sellers are running out of energy.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 58.0,
+      "end": 59.74,
+      "text": "Momentum is almost gone.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 59.74,
+      "end": 61.92,
+      "text": "The push downward is fading hard.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 61.92,
+      "end": 64.12,
+      "text": "This is one of the most important momentum signals",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 64.12,
+      "end": 65.22,
+      "text": "you will ever see.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 66.62,
+      "end": 68.3,
+      "text": "And here comes the plot twist.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 68.3,
+      "end": 70.06,
+      "text": "What if this exact pattern shows up",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 70.06,
+      "end": 72.22,
+      "text": "right at a major support level?",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 72.22,
+      "end": 74.1,
+      "text": "This is where smart traders make money.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 74.1,
+      "end": 76.34,
+      "text": "When you see a big bearish candle,",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 76.34,
+      "end": 79.22,
+      "text": "medium bearish candle, tiny bearish candle,",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 79.22,
+      "end": 82.22,
+      "text": "all forming near a key support zone.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 82.22,
+      "end": 84.06,
+      "text": "This is the chart shouting at you.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 84.06,
+      "end": 88.1,
+      "text": "Sellers are exhausted, buyers are about to take control.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 88.1,
+      "end": 90.62,
+      "text": "This is your moment to prepare for a buy",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 90.62,
+      "end": 92.42,
+      "text": "because when sellers run out of power,",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 92.42,
+      "end": 94.9,
+      "text": "buyers love to jump in and reverse the market.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 94.9,
+      "end": 97.46,
+      "text": "And you know what usually happens right after?",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 97.46,
+      "end": 100.14,
+      "text": "Boom, green candles start printing,",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 100.14,
+      "end": 102.1,
+      "text": "price lifts off the support zone,",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 102.1,
+      "end": 104.7,
+      "text": "momentum shifts from bearish to bullish",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 104.7,
+      "end": 106.7,
+      "text": "and you catch the move early.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 106.7,
+      "end": 108.74,
+      "text": "Why this works so well?",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 108.74,
+      "end": 112.8,
+      "text": "because momentum always slows down before price reverses.",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 112.8,
+      "end": 115.3,
+      "text": "The market doesn't magically flip directions",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 115.3,
+      "end": 117.6,
+      "text": "out of nowhere, it leaves clues.",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 117.6,
+      "end": 120.1,
+      "text": "The candles get smaller, the pressure weakens,",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 120.1,
+      "end": 124.12,
+      "text": "the push loses steam, and then the other side takes over.",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 124.12,
+      "end": 126.8,
+      "text": "If you can read these signs, and trust me,",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 126.8,
+      "end": 129.74,
+      "text": "now that I showed you, you'll start seeing them everywhere,",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 129.74,
+      "end": 133.52,
+      "text": "you'll be able to time entries with way more accuracy.",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 133.52,
+      "end": 135.78,
+      "text": "You'll be catching the exact turning points,",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 135.78,
+      "end": 137.86,
+      "text": "the spots where the crowd panics,",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 137.86,
+      "end": 141.14,
+      "text": "but you calmly enter and rise the reversal.",
+      "avg_logprob": -0.184,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 141.14,
+      "end": 146.06,
+      "text": "Um, this is how you start trading with confidence, precision, and real skill.",
+      "avg_logprob": -0.184,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 146.06,
+      "end": 147.9,
+      "text": "Most traders do this huge mistake.",
+      "avg_logprob": -0.184,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 147.9,
+      "end": 152.58,
+      "text": "They stare at every candlestick on every time frame, and that's why they get lost.",
+      "avg_logprob": -0.184,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 152.58,
+      "end": 154.02,
+      "text": "You do not need to look at everything.",
+      "avg_logprob": -0.184,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 154.02,
+      "end": 159.42,
+      "text": "You only focus on one thing, candlesticks that form at key levels.",
+      "avg_logprob": -0.184,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 159.42,
+      "end": 161.58,
+      "text": "Anything forming in the middle of the chart?",
+      "avg_logprob": -0.184,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 161.58,
+      "end": 162.58,
+      "text": "Trash.",
+      "avg_logprob": -0.184,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 162.58,
+      "end": 163.58,
+      "text": "Useless.",
+      "avg_logprob": -0.184,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 163.58,
+      "end": 164.58,
+      "text": "Noise.",
+      "avg_logprob": -0.184,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 164.58,
+      "end": 169.42,
+      "text": "It's like trying to decode a secret message from random background sounds, no context,",
+      "avg_logprob": -0.163,
+      "no_speech_prob": 0.072
+    },
+    {
+      "start": 169.42,
+      "end": 172.18,
+      "text": "no meaning, nothing you can actually trade.",
+      "avg_logprob": -0.163,
+      "no_speech_prob": 0.072
+    },
+    {
+      "start": 172.18,
+      "end": 177.26,
+      "text": "If you enter a trade in the middle of nowhere, you're basically taking a blindfolded shot",
+      "avg_logprob": -0.163,
+      "no_speech_prob": 0.072
+    },
+    {
+      "start": 177.26,
+      "end": 179.02,
+      "text": "and praying for the best.",
+      "avg_logprob": -0.163,
+      "no_speech_prob": 0.072
+    },
+    {
+      "start": 179.02,
+      "end": 185.26,
+      "text": "Picture this, you hit buy, smack in the middle of the chart, your stop loss ends up below,",
+      "avg_logprob": -0.163,
+      "no_speech_prob": 0.072
+    },
+    {
+      "start": 185.26,
+      "end": 190.62,
+      "text": "your target is the nearest level, and boom, your risk to reward is just one to one,",
+      "avg_logprob": -0.163,
+      "no_speech_prob": 0.072
+    },
+    {
+      "start": 190.62,
+      "end": 193.38,
+      "text": "which is basically the most boring trade ever.",
+      "avg_logprob": -0.163,
+      "no_speech_prob": 0.072
+    },
+    {
+      "start": 193.38,
+      "end": 194.9,
+      "text": "Why even bother?",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 194.9,
+      "end": 199.58,
+      "text": "But if you wait for price to hit a real key level, like a strong resistance, and you take",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 199.58,
+      "end": 204.7,
+      "text": "a sell from there, now you can place your stop loss above resistance, aim your target",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 204.7,
+      "end": 209.22,
+      "text": "at the next level, and suddenly, your risk to reward looks beautiful.",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 209.22,
+      "end": 215.62,
+      "text": "Like 1-3, 1-4, even 1-5, that's when trading finally makes sense.",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 215.62,
+      "end": 220.42,
+      "text": "This is why I always tell you, only pay attention to candlesticks that form at strong",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 220.42,
+      "end": 222.38,
+      "text": "support and resistance.",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 222.38,
+      "end": 226.54,
+      "text": "where reversals happen. That's where the big moves start and that's where you want to be waiting",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.054
+    },
+    {
+      "start": 226.54,
+      "end": 233.1,
+      "text": "like a sniper. Now check this out. Price is already shot up like crazy and you might be tempted to",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.054
+    },
+    {
+      "start": 233.1,
+      "end": 240.06,
+      "text": "jump in and buy because you don't want to miss the move. Stop. Don't do it. That's how accounts",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.054
+    },
+    {
+      "start": 240.06,
+      "end": 245.74,
+      "text": "explode and not in a good way. What you should do is wait for price to reach the next key",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.054
+    },
+    {
+      "start": 245.74,
+      "end": 251.66,
+      "text": "level. Then ask yourself is the candlestick showing signs of reversal or is it showing",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.054
+    },
+    {
+      "start": 251.66,
+      "end": 256.54,
+      "text": "strong momentum for a breakout. If you see reversal signals, that's your sell opportunity.",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 256.54,
+      "end": 260.78,
+      "text": "If it looks like a breakout, you still don't buy immediately.",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 260.78,
+      "end": 265.98,
+      "text": "Later in the video, I'll show you exactly how to enter breakouts with high accuracy,",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 265.98,
+      "end": 270.7,
+      "text": "no guessing, no gambling. And now we hit the most important part of this entire video,",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 270.7,
+      "end": 276.38,
+      "text": "how to read Japanese candlesticks at key levels. This is a skill every trader must have.",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 276.38,
+      "end": 282.64,
+      "text": "have. Non-negotiable. No shortcuts. No excuses. Once you muster it, you'll be able to enter",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.163
+    },
+    {
+      "start": 282.64,
+      "end": 288.3,
+      "text": "trades faster, smarter, and with way more confidence. The chart becomes like a storybook.",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.163
+    },
+    {
+      "start": 288.3,
+      "end": 292.86,
+      "text": "You instantly know when price wants to reverse, when it wants to continue, and when it wants",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.163
+    },
+    {
+      "start": 292.86,
+      "end": 294.94,
+      "text": "to fake you out.",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.163
+    },
+    {
+      "start": 294.94,
+      "end": 299.34,
+      "text": "So stay locked in because we're about to go deep. And by the end of this video,",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.163
+    },
+    {
+      "start": 299.34,
+      "end": 304.94,
+      "text": "your candlestick reading skills will level up so fast that it's going to feel unreal.",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.163
+    },
+    {
+      "start": 304.94,
+      "end": 305.94,
+      "text": "Let's jump in.",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.163
+    },
+    {
+      "start": 305.94,
+      "end": 309.56,
+      "text": "traders, listen up because what I'm about to say might be the most important thing",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.036
+    },
+    {
+      "start": 309.56,
+      "end": 313.7,
+      "text": "you'll ever hear in your trading journey. This video you're watching right now,",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.036
+    },
+    {
+      "start": 313.7,
+      "end": 317.82,
+      "text": "this might be the video that changes everything for you. If you're serious",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.036
+    },
+    {
+      "start": 317.82,
+      "end": 322.08,
+      "text": "about becoming a successful trader, even if you're just getting started, then",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.036
+    },
+    {
+      "start": 322.08,
+      "end": 329.52,
+      "text": "you absolutely, positively must understand how to read Japanese candlesticks. No",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.036
+    },
+    {
+      "start": 329.52,
+      "end": 335.12,
+      "text": "excuses, no shortcuts, no maybe later. This is the foundation of everything.",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.036
+    },
+    {
+      "start": 335.12,
+      "end": 339.64,
+      "text": "And here's the crazy part. In this class, I'm going to walk you through everything",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 339.64,
+      "end": 347.48,
+      "text": "you need to know about candlesticks, literally from A to Z, so clearly and so simply, that",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 347.48,
+      "end": 352.28,
+      "text": "even someone who has never seen a chart in their entire life can understand it. Doesn't",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 352.28,
+      "end": 356.16,
+      "text": "matter if you're a complete beginner who just discovered what a candlestick is five",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 356.16,
+      "end": 360.32,
+      "text": "minutes ago, or you're a trader who's been grinding for years and wants to level",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 360.32,
+      "end": 366.0,
+      "text": "up to serious, consistent, professional level trading. This class is for everyone, every",
+      "avg_logprob": -0.156,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 366.0,
+      "end": 370.8,
+      "text": "skill level, every background, and I guarantee you will walk away knowing something new and",
+      "avg_logprob": -0.156,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 370.8,
+      "end": 371.8,
+      "text": "game changing.",
+      "avg_logprob": -0.156,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 371.8,
+      "end": 375.8,
+      "text": "Now, here's how we're breaking it down and trust me, this structure is designed",
+      "avg_logprob": -0.156,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 375.8,
+      "end": 379.0,
+      "text": "to level you up as fast as possible.",
+      "avg_logprob": -0.156,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 379.0,
+      "end": 384.08,
+      "text": "Part one, we're starting with the absolute fundamentals. How to properly read and understand",
+      "avg_logprob": -0.156,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 384.08,
+      "end": 389.44,
+      "text": "a candlestick. Not just green means up, red means down. No, we're diving into",
+      "avg_logprob": -0.156,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 389.44,
+      "end": 396.96,
+      "text": "what each candle really tells you about buyers, sellers, momentum, power, emotion, everything.",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 396.96,
+      "end": 401.04,
+      "text": "This is the core skill you must master before anything else.",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 401.04,
+      "end": 402.04,
+      "text": "Part 2.",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 402.04,
+      "end": 405.68,
+      "text": "Once you understand the candles themselves, we're taking them live to the chart.",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 405.68,
+      "end": 409.8,
+      "text": "You're going to learn how to read candlesticks in context, how to analyze them like a",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 409.8,
+      "end": 414.94,
+      "text": "real trader, how to understand what the market is trying to do, and how to make",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 414.94,
+      "end": 421.66,
+      "text": "actual real world trading decisions based entirely on the candles you're reading. This is where everything",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 421.66,
+      "end": 428.62,
+      "text": "starts to click together. Part 3. Now we go big. You're going to learn the most powerful candlestick",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 428.62,
+      "end": 435.1,
+      "text": "patterns that pro traders use. Patterns that can help you identify strong reversals, trend continuations,",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 435.1,
+      "end": 440.14,
+      "text": "high probability entries and everything you need to build consistent profit in the market.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 440.14,
+      "end": 446.74,
+      "text": "it. These are the patterns that separate lucky guesses from confident, calculated decisions.",
+      "avg_logprob": -0.212,
+      "no_speech_prob": 0.065
+    },
+    {
+      "start": 446.74,
+      "end": 452.72,
+      "text": "And that's the game plan. Three parts, clear, structured, powerful. And by the end of this",
+      "avg_logprob": -0.212,
+      "no_speech_prob": 0.065
+    },
+    {
+      "start": 452.72,
+      "end": 457.44,
+      "text": "class, you won't just know candlesticks. You'll understand them like a trader who's",
+      "avg_logprob": -0.212,
+      "no_speech_prob": 0.065
+    },
+    {
+      "start": 457.44,
+      "end": 460.16,
+      "text": "ready to take on the market with confidence.",
+      "avg_logprob": -0.212,
+      "no_speech_prob": 0.065
+    },
+    {
+      "start": 460.16,
+      "end": 464.24,
+      "text": "Alright traders, get ready because we're diving in fast.",
+      "avg_logprob": -0.212,
+      "no_speech_prob": 0.065
+    },
+    {
+      "start": 464.24,
+      "end": 469.44,
+      "text": "First thing you've got to know is this. There are two main types of Japanese candlesticks.",
+      "avg_logprob": -0.212,
+      "no_speech_prob": 0.065
+    },
+    {
+      "start": 469.44,
+      "end": 473.44,
+      "text": "And once you understand these, everything else becomes easy.",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.075
+    },
+    {
+      "start": 473.44,
+      "end": 476.44,
+      "text": "Bullish candlesticks. These mean prices moving up.",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.075
+    },
+    {
+      "start": 476.44,
+      "end": 480.44,
+      "text": "Bearish candlesticks. These mean prices moving down.",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.075
+    },
+    {
+      "start": 480.44,
+      "end": 483.44,
+      "text": "That's it. Up or down. Simple.",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.075
+    },
+    {
+      "start": 483.44,
+      "end": 486.44,
+      "text": "Now look at this example. A candlestick that's pushing upward.",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.075
+    },
+    {
+      "start": 486.44,
+      "end": 488.44,
+      "text": "Boom. That's a bullish candle.",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.075
+    },
+    {
+      "start": 488.44,
+      "end": 490.44,
+      "text": "And that big rectangular part in the middle.",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.075
+    },
+    {
+      "start": 490.44,
+      "end": 494.44,
+      "text": "That's called the body. The thin lines sticking out above and below.",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.075
+    },
+    {
+      "start": 494.44,
+      "end": 496.44,
+      "text": "Those are called wicks or shadows.",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.075
+    },
+    {
+      "start": 496.44,
+      "end": 498.04,
+      "text": "And yes, WIC calls shadow.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 498.04,
+      "end": 499.28,
+      "text": "Shadow equals WIC.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 499.28,
+      "end": 500.24,
+      "text": "They're the same thing.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 500.24,
+      "end": 501.68,
+      "text": "Don't overthink it.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 501.68,
+      "end": 503.16,
+      "text": "All right, now watch closely",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 503.16,
+      "end": 506.12,
+      "text": "because this part is super important.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 506.12,
+      "end": 507.72,
+      "text": "On a bullish candle,",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 507.72,
+      "end": 509.92,
+      "text": "the bottom of the body is the opening price",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 509.92,
+      "end": 512.64,
+      "text": "and the top of the body is the closing price.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 512.64,
+      "end": 514.6,
+      "text": "Why? Because the price went up",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 514.6,
+      "end": 516.92,
+      "text": "so it has to close higher than it opened.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 516.92,
+      "end": 518.4,
+      "text": "The highest point that price reached",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 518.4,
+      "end": 520.44,
+      "text": "during that entire candle,",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 520.44,
+      "end": 521.64,
+      "text": "that's your high.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 521.64,
+      "end": 523.6,
+      "text": "The lowest point, you're low.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 523.6,
+      "end": 524.8,
+      "text": "Boom, easy.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 524.8,
+      "end": 526.0,
+      "text": "Now let's flip it.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 526.0,
+      "end": 529.4,
+      "text": "On a bearish candle, the candle opens at the top of the body",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 529.4,
+      "end": 532.96,
+      "text": "and closes at the bottom because price is falling.",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 532.96,
+      "end": 535.08,
+      "text": "Sellers are pushing the market down",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 535.08,
+      "end": 538.04,
+      "text": "and by the time that candle finishes forming,",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 538.04,
+      "end": 541.76,
+      "text": "the closing price is lower than where it opened.",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 541.76,
+      "end": 545.0,
+      "text": "But just like the bullish candle, you still have",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 545.0,
+      "end": 548.68,
+      "text": "a highest point price reached, a lowest point price reached.",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 548.68,
+      "end": 550.76,
+      "text": "These show you the full range of movement",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 550.76,
+      "end": 553.12,
+      "text": "inside that time period.",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 553.12,
+      "end": 555.96,
+      "text": "And those thin lines, let's make this crystal clear.",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 555.96,
+      "end": 560.96,
+      "text": "upper wick, the market tried to push higher but couldn't stay there, lower wick, the",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 560.96,
+      "end": 565.6,
+      "text": "market dipped lower, but buyers pushed it back up.",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 565.6,
+      "end": 570.8,
+      "text": "Same meaning, same purpose, whether you call it a wick or a shadow, it tells you how far",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 570.8,
+      "end": 573.2,
+      "text": "price travelled before getting rejected.",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 573.2,
+      "end": 578.64,
+      "text": "So remember this, body equals where the real battle happened, wicks where price",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 578.64,
+      "end": 581.4,
+      "text": "tried to go but couldn't stay.",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 581.4,
+      "end": 585.44,
+      "text": "Once you understand that, candlesticks stop being confusing and start becoming",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 585.44,
+      "end": 590.06,
+      "text": "one of the most powerful tools you'll ever use in trading.",
+      "avg_logprob": -0.166,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 590.06,
+      "end": 595.3,
+      "text": "Alright traders, this is where things start getting really, really exciting because once",
+      "avg_logprob": -0.166,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 595.3,
+      "end": 599.54,
+      "text": "you understand this next concept, you're going to look at candlesticks and instantly",
+      "avg_logprob": -0.166,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 599.54,
+      "end": 605.18,
+      "text": "know who is winning the battle, buyers or sellers, without needing to memorize a million",
+      "avg_logprob": -0.166,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 605.18,
+      "end": 606.18,
+      "text": "patterns.",
+      "avg_logprob": -0.166,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 606.18,
+      "end": 610.86,
+      "text": "Seriously, this is the shortcut, this is the cheat code, this is the aha moment",
+      "avg_logprob": -0.166,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 610.86,
+      "end": 614.26,
+      "text": "that makes candlesticks suddenly make perfect sense.",
+      "avg_logprob": -0.166,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 614.26,
+      "end": 618.82,
+      "text": "So here's the deal, every candlestick on your chart is simply a visual story of buying",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 618.82,
+      "end": 621.44,
+      "text": "pressure and selling pressure.",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 621.44,
+      "end": 625.06,
+      "text": "If you understand that story, you understand the market.",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 625.06,
+      "end": 629.9,
+      "text": "And if you understand the market, you can trade with confidence instead of guessing.",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 629.9,
+      "end": 635.18,
+      "text": "Let's break it down in the most explosive, easy-to-understand way possible.",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 635.18,
+      "end": 636.18,
+      "text": "Selling Pressure",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 636.18,
+      "end": 640.42,
+      "text": "When sellers take over, look at this example right here.",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 640.42,
+      "end": 646.5,
+      "text": "actually pushed up at one point. It climbed all the way to this high. But guess what? Sellers came in",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 646.5,
+      "end": 652.34,
+      "text": "hard. They slammed the price back down, shoving it lower and lower until the candle finally closed",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 652.34,
+      "end": 658.18,
+      "text": "way below the high. That long upper wick you're seeing, that's the proof. It's like the market",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 658.18,
+      "end": 662.74,
+      "text": "tried to fly, but sellers grabbed it by the legs and dragged it back down. That's selling",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 662.74,
+      "end": 668.18,
+      "text": "pressure. And when you see it, it means the sellers are strong, active and ready to push",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 668.18,
+      "end": 676.5,
+      "text": "the market downward. Buying pressure. When buyers fight back, now flip the scenario. If the candle",
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 676.5,
+      "end": 681.54,
+      "text": "has a long wick on the bottom, here's what happened. Price dropped hard. It fell all the way to the",
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 681.54,
+      "end": 687.7,
+      "text": "lowest point. But then, boom! Buyers rushed in like a wave, pushed the price back up and forced",
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 687.7,
+      "end": 693.86,
+      "text": "the candle to close way higher than the low. That's buying pressure. It's strong, it's",
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 693.86,
+      "end": 702.72,
+      "text": "aggressive and it usually means buyers aren't done yet. How to interpret it like a pro? Whenever you",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 702.72,
+      "end": 707.76,
+      "text": "see a candle that closes strong upward regardless of color that tells you buyers are stepping in",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 708.48,
+      "end": 714.8,
+      "text": "and the next candle has a good chance of continuing upward because the momentum is there. But if you",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 714.8,
+      "end": 720.56,
+      "text": "see a candle showing heavy rejection from above that's sellers flexing and the next candle",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 720.56,
+      "end": 727.12,
+      "text": "could easily push lower and form a clean, strong red candle. This is how you start reading candle",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 727.12,
+      "end": 733.92,
+      "text": "sticks without memorizing anything. Your reading behavior, not shapes. Real money example, at",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 733.92,
+      "end": 739.52,
+      "text": "resistance. Now let's connect this to real trading. Imagine price reaches a resistance area,",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 739.52,
+      "end": 744.8,
+      "text": "a key level where the market often reverses. And right at that level, you see a candle with a",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 744.8,
+      "end": 748.4,
+      "text": "a huge upper wick, tiny body and a weak clothes.",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 748.4,
+      "end": 749.28,
+      "text": "What does that mean?",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 749.28,
+      "end": 753.0,
+      "text": "It means sellers didn't just show up, they dominated.",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 753.0,
+      "end": 755.92,
+      "text": "They crushed the buyers who tried to push price up.",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 755.92,
+      "end": 757.96,
+      "text": "And when that happens at resistance,",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 757.96,
+      "end": 759.8,
+      "text": "that's your sell setup.",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 759.8,
+      "end": 761.68,
+      "text": "That's the moment to prepare your entry",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 761.68,
+      "end": 762.92,
+      "text": "because right after that,",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 762.92,
+      "end": 765.96,
+      "text": "you usually see multiple red candles forming,",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 765.96,
+      "end": 769.08,
+      "text": "driving the market downward in a clean, strong move.",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 770.32,
+      "end": 772.88,
+      "text": "This is the power of understanding pressure,",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 772.88,
+      "end": 777.6,
+      "text": "buying pressure and selling pressure. Master this and candlesticks stop being confusing",
+      "avg_logprob": -0.172,
+      "no_speech_prob": 0.103
+    },
+    {
+      "start": 777.6,
+      "end": 784.5,
+      "text": "shapes. They become signals, warnings, opportunities. Clues that tell you exactly what the market",
+      "avg_logprob": -0.172,
+      "no_speech_prob": 0.103
+    },
+    {
+      "start": 784.5,
+      "end": 792.08,
+      "text": "wants to do next. Let's go fast and clear. Long upper wick. Sellers dominating.",
+      "avg_logprob": -0.172,
+      "no_speech_prob": 0.103
+    },
+    {
+      "start": 792.08,
+      "end": 796.24,
+      "text": "If you see a candlestick with a long upper wick like the price tried to blast upward",
+      "avg_logprob": -0.172,
+      "no_speech_prob": 0.103
+    },
+    {
+      "start": 796.24,
+      "end": 801.52,
+      "text": "but got smacked back down, that is a massive sign of selling pressure. Think of it like",
+      "avg_logprob": -0.172,
+      "no_speech_prob": 0.103
+    },
+    {
+      "start": 801.52,
+      "end": 807.84,
+      "text": "market reaching up for a high five and sellers just shove the hand away and slam price back down.",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 807.84,
+      "end": 812.08,
+      "text": "Anytime you see that shape, especially at a key level, it's like the chart shouting,",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 812.08,
+      "end": 818.0,
+      "text": "yo, sellers are stepping in hard, price might drop next. This is one of the most underrated",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 818.0,
+      "end": 824.8,
+      "text": "signals traders ignore and it costs them. Long lower wick equals buyers striking back.",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 824.8,
+      "end": 830.16,
+      "text": "Now flip it. If you see a candle with a long lower wick, that means price tank downward,",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 830.16,
+      "end": 834.96,
+      "text": "hit a low and then buyers came in like a tidal wave and pushed the price back up. This is buying",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.094
+    },
+    {
+      "start": 834.96,
+      "end": 842.64,
+      "text": "pressure. This is strength. This is the market saying buyers aren't done. This thing might explode",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.094
+    },
+    {
+      "start": 842.64,
+      "end": 847.84,
+      "text": "upward next. And guess what? In many cases the next candles do keep pushing higher.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.094
+    },
+    {
+      "start": 849.12,
+      "end": 853.76,
+      "text": "But here's the secret that so many traders get wrong. The color of the candlestick does",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.094
+    },
+    {
+      "start": 853.76,
+      "end": 861.28,
+      "text": "not matter. Let me repeat that louder. The colour does not matter. I don't care if the",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.109
+    },
+    {
+      "start": 861.28,
+      "end": 867.6,
+      "text": "candle in red, blue, purple or neon pink. What matters is the wick. If the lower wick is long,",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.109
+    },
+    {
+      "start": 867.6,
+      "end": 872.48,
+      "text": "then that is bullish confirmation even if the candle is technically red. If the upper wick is long,",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.109
+    },
+    {
+      "start": 872.48,
+      "end": 877.2,
+      "text": "that is bearish confirmation even if the candle is green. Why? Because candlestick colour only",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.109
+    },
+    {
+      "start": 877.2,
+      "end": 882.32,
+      "text": "tells you where price opened and closed, but the wick tells you the battle that happened",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.109
+    },
+    {
+      "start": 882.32,
+      "end": 886.2,
+      "text": "in between. And that's where the real information is.",
+      "avg_logprob": -0.183,
+      "no_speech_prob": 0.057
+    },
+    {
+      "start": 886.2,
+      "end": 891.4,
+      "text": "So always focus on WIC structure. WICs are the fingerprints of market pressure. They",
+      "avg_logprob": -0.183,
+      "no_speech_prob": 0.057
+    },
+    {
+      "start": 891.4,
+      "end": 896.72,
+      "text": "reveal who took control, buyers or sellers. And once you understand this, you literally",
+      "avg_logprob": -0.183,
+      "no_speech_prob": 0.057
+    },
+    {
+      "start": 896.72,
+      "end": 900.32,
+      "text": "start seeing the market's intentions right in front of you.",
+      "avg_logprob": -0.183,
+      "no_speech_prob": 0.057
+    },
+    {
+      "start": 900.32,
+      "end": 904.72,
+      "text": "Alright, this is where your candlestick reading skills start levelling up fast.",
+      "avg_logprob": -0.183,
+      "no_speech_prob": 0.057
+    },
+    {
+      "start": 904.72,
+      "end": 909.36,
+      "text": "We're about to compare two candlesticks in a way that will make you say, wait",
+      "avg_logprob": -0.183,
+      "no_speech_prob": 0.057
+    },
+    {
+      "start": 909.36,
+      "end": 912.92,
+      "text": "Why did no one ever explain it this clearly before?",
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 912.92,
+      "end": 916.08,
+      "text": "This is one of the easiest visual signals in trading,",
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 916.08,
+      "end": 919.2,
+      "text": "yet almost nobody pays attention to it.",
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 919.2,
+      "end": 920.76,
+      "text": "And once you understand it,",
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 920.76,
+      "end": 923.56,
+      "text": "you'll instantly start reading momentum like a pro.",
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 924.52,
+      "end": 926.0,
+      "text": "Look at these two candles.",
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 926.0,
+      "end": 929.28,
+      "text": "Really look, one of them has a big long body,",
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 929.28,
+      "end": 931.64,
+      "text": "thick, strong, full of energy.",
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 931.64,
+      "end": 934.6,
+      "text": "The other one has a small, tiny body, weak, quiet,",
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 934.6,
+      "end": 935.72,
+      "text": "barely doing anything.",
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 935.72,
+      "end": 936.76,
+      "text": "So if that's what it means,",
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 936.76,
+      "end": 939.2,
+      "text": "the candle with the long body is packed with power.",
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 939.2,
+      "end": 944.16,
+      "text": "that long body is shouting, hey, there's massive buying force here, or massive selling",
+      "avg_logprob": -0.198,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 944.16,
+      "end": 950.36,
+      "text": "force depending on direction. A long body means strong momentum, high volume, aggressive",
+      "avg_logprob": -0.198,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 950.36,
+      "end": 957.4,
+      "text": "buyers or sellers, real movement in the market, a battle that one side clearly won. Meanwhile,",
+      "avg_logprob": -0.198,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 957.4,
+      "end": 962.76,
+      "text": "the tiny candle with the short body, it's like the market is whispering, uh, nobody's",
+      "avg_logprob": -0.198,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 962.76,
+      "end": 964.64,
+      "text": "He's redoing anything right now.",
+      "avg_logprob": -0.16,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 964.64,
+      "end": 968.32,
+      "text": "No momentum, no conviction, no one is in control.",
+      "avg_logprob": -0.16,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 968.32,
+      "end": 971.32,
+      "text": "So here's the rule you must never forget.",
+      "avg_logprob": -0.16,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 971.32,
+      "end": 975.4,
+      "text": "The longer the body, the stronger the pressure, period.",
+      "avg_logprob": -0.16,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 975.4,
+      "end": 979.52,
+      "text": "Whether it's bullish or bearish, a long body means that one side dominated the entire",
+      "avg_logprob": -0.16,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 979.52,
+      "end": 982.0,
+      "text": "candle from start to finish.",
+      "avg_logprob": -0.16,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 982.0,
+      "end": 986.4,
+      "text": "When you compare a strong long candle versus a weak tiny one, it becomes abovevious who's",
+      "avg_logprob": -0.16,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 986.4,
+      "end": 987.68,
+      "text": "in control.",
+      "avg_logprob": -0.16,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 987.68,
+      "end": 990.24,
+      "text": "The long candle is the heavyweight champion.",
+      "avg_logprob": -0.16,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 990.24,
+      "end": 995.82,
+      "text": "The tiny candle is a featherweight trying to punch uphill.",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 995.82,
+      "end": 997.34,
+      "text": "Why this matters?",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 997.34,
+      "end": 1000.98,
+      "text": "Candlestick bodies literally tell you the energy of the market right now.",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 1000.98,
+      "end": 1006.3,
+      "text": "They reveal if buyers are exploding forward, or if sellers are bulldozing through the chart,",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 1006.3,
+      "end": 1010.02,
+      "text": "or if the market is just chilling waiting for something to happen.",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 1010.02,
+      "end": 1014.7,
+      "text": "If you want to understand momentum, real momentum, the first thing you look at is",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 1014.7,
+      "end": 1016.18,
+      "text": "the body.",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 1016.18,
+      "end": 1022.94,
+      "text": "the color, not the pattern name, not some complicated indicator, just the body.",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.027
+    },
+    {
+      "start": 1022.94,
+      "end": 1027.58,
+      "text": "So always pay attention to candle size. A massive candle, that's the market screaming",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.027
+    },
+    {
+      "start": 1027.58,
+      "end": 1031.94,
+      "text": "its intentions. A tiny candle, that's the market hesitating.",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.027
+    },
+    {
+      "start": 1031.94,
+      "end": 1035.9,
+      "text": "And once you start reading candle bodies like this, you'll instantly understand what's",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.027
+    },
+    {
+      "start": 1035.9,
+      "end": 1040.1,
+      "text": "actually happening behind the scenes, and you'll make way smarter decisions because",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.027
+    },
+    {
+      "start": 1040.1,
+      "end": 1041.1,
+      "text": "of it.",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.027
+    },
+    {
+      "start": 1041.1,
+      "end": 1045.7,
+      "text": "OK traders, we're about to talk about one of the rarest most explosive candlestick",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.027
+    },
+    {
+      "start": 1045.7,
+      "end": 1050.82,
+      "text": "signals you will ever see on a chart. And once you understand what it means, you'll instantly",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.026
+    },
+    {
+      "start": 1050.82,
+      "end": 1055.62,
+      "text": "know when the market is going full force in one direction. Get ready because this is huge.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.026
+    },
+    {
+      "start": 1056.18,
+      "end": 1062.34,
+      "text": "The no wick candle. The market's ultimate power move. Imagine you're looking at a candlestick",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.026
+    },
+    {
+      "start": 1062.34,
+      "end": 1069.22,
+      "text": "and it has no wick. No little line on top. No little line on the bottom. Just a big solid body.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.026
+    },
+    {
+      "start": 1069.22,
+      "end": 1074.1,
+      "text": "That's not just a candle. That is the market screaming at the top of its lungs.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.026
+    },
+    {
+      "start": 1074.1,
+      "end": 1079.46,
+      "text": "When you see a green candlestick with zero wick on either side, that means buyers controlled",
+      "avg_logprob": -0.077,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 1079.46,
+      "end": 1084.9,
+      "text": "every inch of price movement. Sellers didn't even stand a chance. Price opened at the low",
+      "avg_logprob": -0.077,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 1084.9,
+      "end": 1090.82,
+      "text": "and closed at the absolute high. Momentum is exploding upward. The market is practically",
+      "avg_logprob": -0.077,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 1090.82,
+      "end": 1096.02,
+      "text": "begging to continue pushing higher. This is maximum buying pressure. It's like buyers put the",
+      "avg_logprob": -0.077,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 1096.02,
+      "end": 1100.98,
+      "text": "market in a rocket, hit the launch button and it blasted straight up with no stops. This",
+      "avg_logprob": -0.077,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 1100.98,
+      "end": 1104.88,
+      "text": "This type of candle is rare, powerful and extremely important.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 1104.88,
+      "end": 1108.42,
+      "text": "The bearish version, equally terrifying.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 1108.42,
+      "end": 1109.9,
+      "text": "Now flip it around.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 1109.9,
+      "end": 1112.98,
+      "text": "If you ever see a red candle with absolutely no wick",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 1112.98,
+      "end": 1114.88,
+      "text": "on top or bottom, guess what?",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 1114.88,
+      "end": 1118.8,
+      "text": "That means sellers dominated from the very first tick.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 1118.8,
+      "end": 1121.08,
+      "text": "Buyers didn't fight back even a little.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 1121.08,
+      "end": 1125.2,
+      "text": "Price opened at the high and closed at the absolute low.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 1125.2,
+      "end": 1128.58,
+      "text": "The market was crushed downward without a single pause.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 1128.58,
+      "end": 1130.88,
+      "text": "Momentum is aggressively bearish.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 1130.88,
+      "end": 1132.8,
+      "text": "This is maximum selling pressure.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 1132.8,
+      "end": 1134.96,
+      "text": "It's the market getting steamrolled by sellers",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 1134.96,
+      "end": 1136.48,
+      "text": "with zero resistance.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 1136.48,
+      "end": 1139.08,
+      "text": "When you see this, it's like the chart yelling,",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 1139.08,
+      "end": 1140.8,
+      "text": "sellers are in full control.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 1140.8,
+      "end": 1143.24,
+      "text": "Get ready, we're going down.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 1143.24,
+      "end": 1145.36,
+      "text": "Why these candles are so important.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 1145.36,
+      "end": 1148.12,
+      "text": "Candles with no wick are one of the strongest",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 1148.12,
+      "end": 1149.88,
+      "text": "momentum signals you can ever get.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 1149.88,
+      "end": 1152.0,
+      "text": "They tell you the market didn't hesitate,",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 1152.0,
+      "end": 1154.36,
+      "text": "didn't pull back, didn't get rejected.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 1154.36,
+      "end": 1156.6,
+      "text": "It just moved straight in one direction",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 1156.6,
+      "end": 1158.2,
+      "text": "with pure conviction.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 1158.2,
+      "end": 1160.52,
+      "text": "No wick means no counter attack.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 1160.52,
+      "end": 1165.52,
+      "text": "no struggle, no slowdown, just raw, unstoppable force.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 1165.52,
+      "end": 1167.58,
+      "text": "When you see one of these at the right place,",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 1167.58,
+      "end": 1170.8,
+      "text": "like a breakout, a retest, or at a key level,",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 1170.8,
+      "end": 1172.32,
+      "text": "you must pay attention,",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 1172.32,
+      "end": 1174.0,
+      "text": "because it often marks the beginning",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 1174.0,
+      "end": 1176.24,
+      "text": "of a massive follow-through move.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 1176.24,
+      "end": 1179.28,
+      "text": "This is one of the clearest, most explosive signs",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 1179.28,
+      "end": 1181.16,
+      "text": "the market can give you.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 1181.16,
+      "end": 1183.1,
+      "text": "And now that you know what it means,",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 1183.1,
+      "end": 1184.8,
+      "text": "you'll never miss it again.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 1184.8,
+      "end": 1187.6,
+      "text": "This next tip is an absolute game changer.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 1187.6,
+      "end": 1189.48,
+      "text": "What you're about to learn",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 1189.48,
+      "end": 1194.76,
+      "text": "one of the most powerful skills you can develop as a trader. If you master this, you'll start",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.027
+    },
+    {
+      "start": 1194.76,
+      "end": 1200.68,
+      "text": "spotting reversals before they happen, you'll understand momentum like a pro and you'll stop",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.027
+    },
+    {
+      "start": 1200.68,
+      "end": 1206.52,
+      "text": "guessing and start predicting. We're talking about reading momentum through candlestick size",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.027
+    },
+    {
+      "start": 1206.52,
+      "end": 1212.2,
+      "text": "and once this clicks the chart becomes 10x easier to read. Every candlestick has a message,",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.027
+    },
+    {
+      "start": 1212.2,
+      "end": 1217.56,
+      "text": "a big candle screams, a medium candle talks, a small candle whispers. So look at this",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.027
+    },
+    {
+      "start": 1217.56,
+      "end": 1222.0,
+      "text": "sequence right here first you've got a huge red candle this is like the market",
+      "avg_logprob": -0.189,
+      "no_speech_prob": 0.027
+    },
+    {
+      "start": 1222.0,
+      "end": 1227.4,
+      "text": "saying sellers are smashing everything in their path momentum is strong pressure is",
+      "avg_logprob": -0.189,
+      "no_speech_prob": 0.027
+    },
+    {
+      "start": 1227.4,
+      "end": 1233.16,
+      "text": "insane prices dropping fast then you get a medium-sized candle still bearish",
+      "avg_logprob": -0.189,
+      "no_speech_prob": 0.027
+    },
+    {
+      "start": 1233.16,
+      "end": 1238.32,
+      "text": "but weaker the sellers are slowing down not gone but losing some force and then",
+      "avg_logprob": -0.189,
+      "no_speech_prob": 0.027
+    },
+    {
+      "start": 1238.32,
+      "end": 1244.32,
+      "text": "a tiny candle turn wrecky this is the market basically whispering sellers are",
+      "avg_logprob": -0.189,
+      "no_speech_prob": 0.027
+    },
+    {
+      "start": 1244.32,
+      "end": 1249.72,
+      "text": "running out of energy. Momentum is almost gone. The pushdown word is fading hard. This is one",
+      "avg_logprob": -0.149,
+      "no_speech_prob": 0.025
+    },
+    {
+      "start": 1249.72,
+      "end": 1254.12,
+      "text": "of the most important momentum signals you will ever see.",
+      "avg_logprob": -0.149,
+      "no_speech_prob": 0.025
+    },
+    {
+      "start": 1254.12,
+      "end": 1258.72,
+      "text": "And here comes the plot twist. What if this exact pattern shows up right at a major support",
+      "avg_logprob": -0.149,
+      "no_speech_prob": 0.025
+    },
+    {
+      "start": 1258.72,
+      "end": 1264.16,
+      "text": "level? This is where smart traders make money. When you see a big bearish candle, medium",
+      "avg_logprob": -0.149,
+      "no_speech_prob": 0.025
+    },
+    {
+      "start": 1264.16,
+      "end": 1269.92,
+      "text": "bearish candle, tiny bearish candle, all forming near a key support zone. This is",
+      "avg_logprob": -0.149,
+      "no_speech_prob": 0.025
+    },
+    {
+      "start": 1269.92,
+      "end": 1275.92,
+      "text": "chart shouting at you. Sellers are exhausted, buyers are about to take control. This is your",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 1275.92,
+      "end": 1281.28,
+      "text": "moment to prepare for a buy because when sellers run out of power buyers love to jump in and reverse",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 1281.28,
+      "end": 1287.44,
+      "text": "the market and you know what usually happens right after? Boom! Green candles start printing,",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 1287.44,
+      "end": 1292.96,
+      "text": "price lifts off the support zone, momentum shifts from bearish to bullish and you catch the",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 1292.96,
+      "end": 1300.0,
+      "text": "move early. Why this works so well, because momentum always slows down before price reverses.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.03
+    },
+    {
+      "start": 1300.0,
+      "end": 1305.6,
+      "text": "The market doesn't magically flip directions out of nowhere, it leaves clues. The candles get",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.03
+    },
+    {
+      "start": 1305.6,
+      "end": 1310.72,
+      "text": "smaller, the pressure weakens, the push loses steam, and then the other side takes over.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.03
+    },
+    {
+      "start": 1311.36,
+      "end": 1316.0,
+      "text": "If you can read these signs, and trust me, now that I showed you, you'll start seeing them",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.03
+    },
+    {
+      "start": 1316.0,
+      "end": 1321.6,
+      "text": "everywhere, you'll be able to time entries with way more accuracy. You'll be catching the",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.03
+    },
+    {
+      "start": 1321.6,
+      "end": 1326.72,
+      "text": "exact turning points, the spots where the crowd panics but you calmly enter and",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 1326.72,
+      "end": 1332.0,
+      "text": "ride the reversal. This is how you start trading with confidence, precision and",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 1332.0,
+      "end": 1336.28,
+      "text": "real skill. You're about to understand something that new traders always miss",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 1336.28,
+      "end": 1341.56,
+      "text": "but once you see it you cannot unsee it. This is one of the most powerful",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 1341.56,
+      "end": 1346.28,
+      "text": "clues the market gives you and it's all hidden inside the little length",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 1346.28,
+      "end": 1351.32,
+      "text": "of a candle's wick. The longer the wick the bigger the story. Imagine the",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 1351.32,
+      "end": 1354.6,
+      "text": "WIC is the battle scar of the candle.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 1354.6,
+      "end": 1357.72,
+      "text": "The longer it is, the crazier the fight was.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 1357.72,
+      "end": 1359.28,
+      "text": "So here's what happens.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 1359.28,
+      "end": 1362.2,
+      "text": "A long lower WIC means the price was pushed way down,",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 1362.2,
+      "end": 1364.24,
+      "text": "but buyers came in like a stampede",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 1364.24,
+      "end": 1366.2,
+      "text": "and yeeted the price back up.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 1366.2,
+      "end": 1369.14,
+      "text": "That means sellers tried to crash the market.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 1369.14,
+      "end": 1371.56,
+      "text": "Buyers refused to let that happen.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 1371.56,
+      "end": 1373.6,
+      "text": "The downtrend is losing strength.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 1373.6,
+      "end": 1377.4,
+      "text": "Momentum is shifting, the power is changing sides.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 1377.4,
+      "end": 1379.36,
+      "text": "And when you see a long lower WIC,",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 1379.36,
+      "end": 1381.2,
+      "text": "especially in a downtrend,",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 1381.2,
+      "end": 1383.96,
+      "text": "It's like the chart yelling buyers are waking up.",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 1383.96,
+      "end": 1386.0,
+      "text": "A reversal might be coming.",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 1386.0,
+      "end": 1388.76,
+      "text": "Most of the time, you'll see the next candle turn green",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 1388.76,
+      "end": 1391.12,
+      "text": "and start lifting the price upward.",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 1391.12,
+      "end": 1394.7,
+      "text": "It's one of the cleanest reversal signals you'll ever get.",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 1394.7,
+      "end": 1396.6,
+      "text": "But now let's flip it.",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 1396.6,
+      "end": 1398.68,
+      "text": "What about a long upper wick?",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 1398.68,
+      "end": 1400.8,
+      "text": "Oh boy, that's the opposite story.",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 1400.8,
+      "end": 1404.6,
+      "text": "A long upper wick means the price tried to go higher,",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 1404.6,
+      "end": 1405.84,
+      "text": "tried to explode upward,",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 1405.84,
+      "end": 1408.2,
+      "text": "but sellers slammed it back down.",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 1408.2,
+      "end": 1409.4,
+      "text": "This is the market telling you",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 1409.4,
+      "end": 1415.74,
+      "text": "uptrend is losing power. Buyers are running out of fuel. Sellers are stepping in hard.",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 1415.74,
+      "end": 1419.9,
+      "text": "The price might be ready to roll over. This is often the first sign that the trend is",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 1419.9,
+      "end": 1425.7,
+      "text": "weakening. Not the second, not the third. The first. It's like watching someone sprint",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 1425.7,
+      "end": 1430.74,
+      "text": "full speed and suddenly they're gasping for air. You know they're about to slow down.",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 1430.74,
+      "end": 1437.02,
+      "text": "Why this signal is so powerful? Because wicks reveal emotions. They show who's fighting",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 1437.02,
+      "end": 1443.18,
+      "text": "harder. They expose the moment buyers or sellers get overwhelmed and the longer the wick the bigger",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.027
+    },
+    {
+      "start": 1443.18,
+      "end": 1448.22,
+      "text": "the shift happening underneath the surface. If you learn to read this you're basically reading",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.027
+    },
+    {
+      "start": 1448.22,
+      "end": 1453.58,
+      "text": "the market's heartbeat in real time. This is how pro traders spot reversals early,",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.027
+    },
+    {
+      "start": 1453.58,
+      "end": 1459.1,
+      "text": "this is how you avoid getting trapped in dead trends and this is how you start making cleaner,",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.027
+    },
+    {
+      "start": 1459.1,
+      "end": 1465.58,
+      "text": "smarter, more confident decisions. So now that you actually understand how to read a candlestick,",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.027
+    },
+    {
+      "start": 1465.58,
+      "end": 1471.5,
+      "text": "not just the color, not just the shape, but the story behind every wick and every body,",
+      "avg_logprob": -0.09,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 1471.5,
+      "end": 1476.86,
+      "text": "we're about to take things to a whole new level. This is where you learn to see the market like a",
+      "avg_logprob": -0.09,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 1476.86,
+      "end": 1482.94,
+      "text": "pro. In the next section, I'm going to show you how to look at a chart and instantly understand",
+      "avg_logprob": -0.09,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 1482.94,
+      "end": 1489.66,
+      "text": "what's going on, why price is moving, where buyers are hiding, where sellers are pushing back",
+      "avg_logprob": -0.09,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 1489.66,
+      "end": 1494.86,
+      "text": "and which direction the market actually wants to go. We're talking about real analysis,",
+      "avg_logprob": -0.09,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 1494.86,
+      "end": 1499.9,
+      "text": "real decision-making, real trading logic, the kind of stuff that makes you go,",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 1499.9,
+      "end": 1505.42,
+      "text": "wait, how did I not see this before? So listen closely, I'm about to walk you through the full",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 1505.42,
+      "end": 1510.86,
+      "text": "blueprint, the complete start to finish method for reading candlestick patterns the right way.",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 1511.74,
+      "end": 1517.34,
+      "text": "Not the half-baked version people post on TikTok, not the memorized 500 patterns nonsense,",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 1517.34,
+      "end": 1522.46,
+      "text": "but the real logic behind candlesticks that actually makes you money. And yes,",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 1522.46,
+      "end": 1527.18,
+      "text": "This is the $1 million secret every trader wishes they learned earlier.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 1527.18,
+      "end": 1533.18,
+      "text": "Rule number one and you must get this right. Your focus should never be on every random",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 1533.18,
+      "end": 1538.14,
+      "text": "candlestick that pops up across the chart. The only candlesticks that matter,",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 1538.14,
+      "end": 1543.1,
+      "text": "the ones that actually have predictive power, are the ones that form at key levels or along",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 1543.1,
+      "end": 1547.5,
+      "text": "valid trend lines. If you're staring at candles floating in the middle of nowhere,",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 1547.5,
+      "end": 1553.02,
+      "text": "you're basically flipping a coin with terrible odds and a terrible risk to reward and a trade",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 1553.02,
+      "end": 1559.02,
+      "text": "that will eat up your capital one tiny loss at a time. And sure, sometimes you randomly make a",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 1559.02,
+      "end": 1565.98,
+      "text": "little profit, but it's tiny, inconsistent and never worth the risk. This is why trading from",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 1565.98,
+      "end": 1570.14,
+      "text": "the middle of the chart is one of the most expensive mistakes beginners make.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 1570.78,
+      "end": 1575.98,
+      "text": "Key levels equals context. Context calls logic. Logic calls real trading.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 1575.98,
+      "end": 1578.9,
+      "text": "Now, let me show you the difference.",
+      "avg_logprob": -0.16,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 1578.9,
+      "end": 1583.1,
+      "text": "If you enter a buy in the middle of the chart, your stop loss has to go somewhere below, your",
+      "avg_logprob": -0.16,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 1583.1,
+      "end": 1587.74,
+      "text": "take profit has to go somewhere above, and you're stuck with a one-to-one risk reward",
+      "avg_logprob": -0.16,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 1587.74,
+      "end": 1588.9,
+      "text": "at best.",
+      "avg_logprob": -0.16,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 1588.9,
+      "end": 1591.82,
+      "text": "That is basically gambling with extra steps.",
+      "avg_logprob": -0.16,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 1591.82,
+      "end": 1596.78,
+      "text": "But, if you wait, if you're patient, and you enter at a key level, let's say you",
+      "avg_logprob": -0.16,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 1596.78,
+      "end": 1602.94,
+      "text": "take a sell from this resistance area, now you can put your stop loss above resistance,",
+      "avg_logprob": -0.16,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 1602.94,
+      "end": 1609.74,
+      "text": "for the next support level and suddenly your risk to reward becomes beautiful, like 1-2-1-3 or even",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.094
+    },
+    {
+      "start": 1609.74,
+      "end": 1615.58,
+      "text": "more. That right there is how real traders stay profitable. This is why I tell you over and over,",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.094
+    },
+    {
+      "start": 1615.58,
+      "end": 1621.82,
+      "text": "ignore the noise, wait for the zones because candlestick formations at key levels can literally",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.094
+    },
+    {
+      "start": 1621.82,
+      "end": 1627.26,
+      "text": "signal a full reversal and that's where the best entries happen. Let me give you a real chart",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.094
+    },
+    {
+      "start": 1627.26,
+      "end": 1633.38,
+      "text": "example. Price shoots upward aggressively. You feel FOMO. You want to buy. But that's",
+      "avg_logprob": -0.145,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 1633.38,
+      "end": 1638.46,
+      "text": "exactly when you don't buy. You wait. You let price hit the next key level. And once",
+      "avg_logprob": -0.145,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 1638.46,
+      "end": 1643.5,
+      "text": "it gets there, that's when you zoom in and analyze the candlestick. Is the candlestick",
+      "avg_logprob": -0.145,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 1643.5,
+      "end": 1649.22,
+      "text": "showing reversal signs? Then you've got a cell setup forming. Is the candlestick",
+      "avg_logprob": -0.145,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 1649.22,
+      "end": 1654.42,
+      "text": "showing strong breakout momentum? Then no, you do not instantly buy. There's",
+      "avg_logprob": -0.145,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 1654.42,
+      "end": 1659.22,
+      "text": "smarter safer way to enter breakouts and I'll show you exactly how to do it later in this video",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 1659.22,
+      "end": 1666.5,
+      "text": "with sniper level accuracy. This is the non-negotiable skill every trader must master. Everything comes",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 1666.5,
+      "end": 1672.74,
+      "text": "down to this. You must know how to read Japanese candlesticks specifically at key levels if you",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 1672.74,
+      "end": 1679.54,
+      "text": "ever want to trade properly. This is not optional. This is not nice to have. This is the foundation",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 1679.54,
+      "end": 1685.86,
+      "text": "that separates emotional traders from strategic traders and once you master this skill your entire",
+      "avg_logprob": -0.168,
+      "no_speech_prob": 0.102
+    },
+    {
+      "start": 1685.86,
+      "end": 1692.26,
+      "text": "trading game changes forever. All right guys to get high accuracy entries and I mean entries that",
+      "avg_logprob": -0.168,
+      "no_speech_prob": 0.102
+    },
+    {
+      "start": 1692.26,
+      "end": 1697.86,
+      "text": "feel like you've got x-ray vision on the market you must prioritize higher timeframes first.",
+      "avg_logprob": -0.168,
+      "no_speech_prob": 0.102
+    },
+    {
+      "start": 1698.66,
+      "end": 1704.42,
+      "text": "I repeat always start with the higher time frame why because lower timeframes one minute five",
+      "avg_logprob": -0.168,
+      "no_speech_prob": 0.102
+    },
+    {
+      "start": 1704.42,
+      "end": 1710.86,
+      "text": "minutes, 15 minutes are basically chaos. Noise everywhere, fake signals everywhere,",
+      "avg_logprob": -0.171,
+      "no_speech_prob": 0.14
+    },
+    {
+      "start": 1710.86,
+      "end": 1716.42,
+      "text": "candlestick patterns that look powerful but collapse instantly. It's like trying",
+      "avg_logprob": -0.171,
+      "no_speech_prob": 0.14
+    },
+    {
+      "start": 1716.42,
+      "end": 1720.7,
+      "text": "to listen to someone whisper inside a tornado. Let me show you exactly what I",
+      "avg_logprob": -0.171,
+      "no_speech_prob": 0.14
+    },
+    {
+      "start": 1720.7,
+      "end": 1725.72,
+      "text": "mean. Example, why low timeframes love to lie? We've got what looks like a",
+      "avg_logprob": -0.171,
+      "no_speech_prob": 0.14
+    },
+    {
+      "start": 1725.72,
+      "end": 1730.42,
+      "text": "tweezer bottom. Classic reversal pattern, one red candle then one green.",
+      "avg_logprob": -0.171,
+      "no_speech_prob": 0.14
+    },
+    {
+      "start": 1730.42,
+      "end": 1735.3,
+      "text": "looks clean, looks perfect, looks like price is about to fly, but guess what",
+      "avg_logprob": -0.181,
+      "no_speech_prob": 0.075
+    },
+    {
+      "start": 1735.3,
+      "end": 1741.7,
+      "text": "happens? Price absolutely tanks. It dumps even lower. Why? Because the lower the",
+      "avg_logprob": -0.181,
+      "no_speech_prob": 0.075
+    },
+    {
+      "start": 1741.7,
+      "end": 1746.3,
+      "text": "time frame, the weaker the candlestick signal becomes. It's like using a cheap",
+      "avg_logprob": -0.181,
+      "no_speech_prob": 0.075
+    },
+    {
+      "start": 1746.3,
+      "end": 1750.82,
+      "text": "magnifying glass to look at the Sun. It's not built for the job. But here's",
+      "avg_logprob": -0.181,
+      "no_speech_prob": 0.075
+    },
+    {
+      "start": 1750.82,
+      "end": 1754.98,
+      "text": "the pro-level strategy. First, you check the higher time frame, H4, daily,",
+      "avg_logprob": -0.181,
+      "no_speech_prob": 0.075
+    },
+    {
+      "start": 1754.98,
+      "end": 1759.66,
+      "text": "whatever you use. You find a big, clean, strong confirmation, a rejection,",
+      "avg_logprob": -0.181,
+      "no_speech_prob": 0.075
+    },
+    {
+      "start": 1759.66,
+      "end": 1766.38,
+      "text": "a key level, a major wick, a clear momentum shift. Then, and only then, you drop down to the lower",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 1766.38,
+      "end": 1772.46,
+      "text": "time frame to hunt for your sniper entry. You get a doji, a rejection wick, momentum slowing down,",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 1772.46,
+      "end": 1778.38,
+      "text": "perfect. Price pushed up hard, buyers tried to break resistance, but sellers smashed it down",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 1778.38,
+      "end": 1784.78,
+      "text": "instantly. The candle closes with a massive wick, a huge sign that sellers are taking control.",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 1784.78,
+      "end": 1789.02,
+      "text": "That's your green light, that's your sniper shot, that's your take the cell now signal.",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 1789.02,
+      "end": 1793.98,
+      "text": "And if you take that sell, you're already sitting in profit as the market drops like a rock.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 1793.98,
+      "end": 1800.3,
+      "text": "Why this strategy is so powerful? Because higher time frame equals big picture confirmation,",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 1800.3,
+      "end": 1807.26,
+      "text": "lower time frame equals precision entry. Combine them and you get insanely accurate entries,",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 1807.26,
+      "end": 1813.42,
+      "text": "tiny stop losses, massive potential profits, and almost zero confusion. It's literally the",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 1813.42,
+      "end": 1818.06,
+      "text": "best of both worlds. Higher time frame confirmation plus lower time frame entry",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 1818.06,
+      "end": 1821.1,
+      "text": "equals a combination so strong it feels illegal.",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.069
+    },
+    {
+      "start": 1821.1,
+      "end": 1825.42,
+      "text": "All right, this next part is going to blow your mind even more, so let's keep going.",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.069
+    },
+    {
+      "start": 1825.42,
+      "end": 1830.22,
+      "text": "Okay guys, here's something absolutely crucial that most beginners ignore.",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.069
+    },
+    {
+      "start": 1830.22,
+      "end": 1833.18,
+      "text": "You must compare the size of a candlestick's body",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.069
+    },
+    {
+      "start": 1833.18,
+      "end": 1837.74,
+      "text": "to the length of its wick. This tiny detail can literally tell you",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.069
+    },
+    {
+      "start": 1837.74,
+      "end": 1840.86,
+      "text": "who's winning the battle between buyers and sellers.",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.069
+    },
+    {
+      "start": 1840.86,
+      "end": 1845.5,
+      "text": "Picture this, candlestick A has a huge full-length body and tiny little wicks.",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.069
+    },
+    {
+      "start": 1845.5,
+      "end": 1850.54,
+      "text": "Candlestick B has a tiny weak body but a long dramatic wick sticking out.",
+      "avg_logprob": -0.143,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 1850.54,
+      "end": 1853.98,
+      "text": "Now ask yourself, which one has real power behind it?",
+      "avg_logprob": -0.143,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 1853.98,
+      "end": 1858.78,
+      "text": "Which one shows actual momentum, real volume and a strong push in one direction?",
+      "avg_logprob": -0.143,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 1858.78,
+      "end": 1861.74,
+      "text": "Boom! It's candlestick A every single time.",
+      "avg_logprob": -0.143,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 1861.74,
+      "end": 1865.42,
+      "text": "A big body means the market moved from open to close with determination.",
+      "avg_logprob": -0.143,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 1865.42,
+      "end": 1869.98,
+      "text": "No hesitation, no struggle, just pure aggressive pressure from one side.",
+      "avg_logprob": -0.143,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 1870.54,
+      "end": 1872.86,
+      "text": "That's the kind of candle that screams,",
+      "avg_logprob": -0.143,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 1872.86,
+      "end": 1877.26,
+      "text": "Move out of the way. Momentum is taking over. What's that? It's really mean.",
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 1878.06,
+      "end": 1883.58,
+      "text": "If you see a candlestick with a big body and tiny wicks, that's a super clean sign of strong",
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 1883.58,
+      "end": 1889.5,
+      "text": "momentum. It tells you the market went in one direction and barely got pushed back. But if you",
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 1889.5,
+      "end": 1895.66,
+      "text": "see a candle with a tiny body and a long wick, that's indecision. That's uncertainty. That's",
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 1895.66,
+      "end": 1901.58,
+      "text": "the market saying, I'm not sure where to go. Someone just pushed me around. The longer",
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 1901.58,
+      "end": 1905.5,
+      "text": "the wick, the weaker the conviction, the smaller the wick, the stronger the confirmation.",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.043
+    },
+    {
+      "start": 1906.06,
+      "end": 1908.7,
+      "text": "Watch how the market follows through. Check this out.",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.043
+    },
+    {
+      "start": 1909.58,
+      "end": 1914.86,
+      "text": "You see a massive green candle. Body thick, tall, clean, barely any wick.",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.043
+    },
+    {
+      "start": 1914.86,
+      "end": 1919.74,
+      "text": "What usually happens next? Exactly. The next candle is often another green candle.",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.043
+    },
+    {
+      "start": 1919.74,
+      "end": 1924.94,
+      "text": "Why? Because buyers are in full control, momentum is strong, and the market is charging upward",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.043
+    },
+    {
+      "start": 1924.94,
+      "end": 1930.22,
+      "text": "like a freight train. Candlesticks tell you a story. Every single candlestick is",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.043
+    },
+    {
+      "start": 1930.22,
+      "end": 1935.18,
+      "text": "like a live report of who's dominating big body plus small wick strong conviction small",
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 1935.18,
+      "end": 1941.9,
+      "text": "body's long wick hesitation rejection weakness body versus wick ratio equals momentum detector",
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 1941.9,
+      "end": 1946.62,
+      "text": "once you understand how to read this you're not just guessing anymore you're reading the story",
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 1946.62,
+      "end": 1952.38,
+      "text": "of the market in real time this is exactly how professional traders understand momentum",
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 1952.38,
+      "end": 1958.46,
+      "text": "before the move actually happens and once you get this skill your entries are going to",
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 1958.46,
+      "end": 1962.66,
+      "text": "to become cleaner, sharper, and insanely accurate.",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 1962.66,
+      "end": 1965.14,
+      "text": "So listen, a long time ago I used to think",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 1965.14,
+      "end": 1966.9,
+      "text": "that to become a successful trader,",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 1966.9,
+      "end": 1969.84,
+      "text": "you had to memorize every single candlestick pattern",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 1969.84,
+      "end": 1972.6,
+      "text": "ever invented, like literally all of them,",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 1972.6,
+      "end": 1974.46,
+      "text": "the weird ones, the ancient ones,",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 1974.46,
+      "end": 1977.62,
+      "text": "the ones nobody even uses anymore.",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 1977.62,
+      "end": 1980.46,
+      "text": "I thought real traders had some magical dictionary",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 1980.46,
+      "end": 1982.66,
+      "text": "inside their heads, but guess what?",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 1982.66,
+      "end": 1985.38,
+      "text": "That is completely wrong.",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 1985.38,
+      "end": 1987.14,
+      "text": "You don't need to memorize 100 patterns,",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 1987.14,
+      "end": 1989.12,
+      "text": "you don't need to know every exotic name,",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 1989.12,
+      "end": 1990.26,
+      "text": "you don't need to turn trading",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 1990.26,
+      "end": 1992.74,
+      "text": "into a homework assignment from outer space.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 1992.74,
+      "end": 1995.86,
+      "text": "In reality, and I'm talking from experience,",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 1995.86,
+      "end": 1998.3,
+      "text": "you only need three candlestick patterns",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 1998.3,
+      "end": 2001.82,
+      "text": "that you actually understand on a deep practical level,",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 2001.82,
+      "end": 2006.58,
+      "text": "just three, not 50, not 100, three.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 2006.58,
+      "end": 2008.54,
+      "text": "For me, my go-to patterns,",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 2008.54,
+      "end": 2010.54,
+      "text": "the ones I've relied on for years",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 2010.54,
+      "end": 2013.3,
+      "text": "are bullish engulfing, bearish engulfing,",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 2013.3,
+      "end": 2016.06,
+      "text": "morning star and evening star formation,",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 2016.06,
+      "end": 2021.18,
+      "text": "the almighty doji. Yes technically that's more than three types but they fall into three core",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.133
+    },
+    {
+      "start": 2021.18,
+      "end": 2027.18,
+      "text": "categories and that's all you need. These patterns alone can help you read market direction, momentum",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.133
+    },
+    {
+      "start": 2027.18,
+      "end": 2032.86,
+      "text": "and reversal like a beast. They show up everywhere, they're easy to recognize and most importantly",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.133
+    },
+    {
+      "start": 2033.5,
+      "end": 2039.42,
+      "text": "they work. Now you might be wondering what about all those weird complicated candlestick",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.133
+    },
+    {
+      "start": 2039.42,
+      "end": 2044.38,
+      "text": "patterns with names I can't even pronounce? Honestly half of them I don't even know.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.133
+    },
+    {
+      "start": 2044.38,
+      "end": 2051.66,
+      "text": "The other half? I don't even care about. And the rest? They're basically useless for real trading",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 2051.66,
+      "end": 2056.3,
+      "text": "because they barely ever appear or they look ridiculously similar to something simpler you",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 2056.3,
+      "end": 2061.9,
+      "text": "already understand. You don't need to fill your brain with fluff. What you do need is this.",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 2061.9,
+      "end": 2067.74,
+      "text": "Find a few patterns that fit your style, master them until you can spot them instantly",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 2067.74,
+      "end": 2072.62,
+      "text": "and use them consistently. That's it. That's the real secret. Not memorization,",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 2072.62,
+      "end": 2077.74,
+      "text": "not complexity, not becoming a walking encyclopedia of candlesticks, just simple,",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 2077.74,
+      "end": 2083.42,
+      "text": "clear, effective price action. So stop stressing about learning every pattern in the universe.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 2083.42,
+      "end": 2088.46,
+      "text": "Start focusing on the ones that actually make sense to you, the ones that show up often,",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 2088.46,
+      "end": 2092.54,
+      "text": "the ones that give real results. Because when you master the right three,",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 2093.66,
+      "end": 2099.98,
+      "text": "your trading becomes faster, cleaner, easier, and way more profitable. This is the mindset",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 2099.98,
+      "end": 2104.38,
+      "text": "shift that changes everything. And the next part of this lesson is going to push your skills even",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 2104.38,
+      "end": 2109.02,
+      "text": "further. Buckle up. All right guys, this is it. The part everyone's been waiting for. The part that",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 2109.02,
+      "end": 2115.58,
+      "text": "separates random traders from laser focused high accuracy snipers. Let's dive in and buckle up",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 2115.58,
+      "end": 2122.94,
+      "text": "because this is going to be intense. So here's the truth. If you want high accuracy entries,",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 2122.94,
+      "end": 2127.74,
+      "text": "the kind of entries that feel unreal because they're so clean, you must follow one rule",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 2127.74,
+      "end": 2134.14,
+      "text": "that every successful trader lives and breathes when price hits a key level, do not enter immediately.",
+      "avg_logprob": -0.149,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 2134.14,
+      "end": 2138.78,
+      "text": "I know the temptation. Price touches resistance or support in your brain screams,",
+      "avg_logprob": -0.149,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 2139.42,
+      "end": 2144.06,
+      "text": "this is the moment, get in! But that's exactly how traders blow accounts,",
+      "avg_logprob": -0.149,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 2144.06,
+      "end": 2148.7,
+      "text": "because at a key level price has three possible choices. And none of them care about your",
+      "avg_logprob": -0.149,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 2148.7,
+      "end": 2154.7,
+      "text": "feelings. One, break the level, two, reject the level, three, move sideways and trap everyone.",
+      "avg_logprob": -0.149,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 2154.7,
+      "end": 2159.98,
+      "text": "You cannot guess. You cannot assume. You cannot force it. You must react. Not predict.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.026
+    },
+    {
+      "start": 2160.54,
+      "end": 2165.82,
+      "text": "If price is still moving sideways wobbling around, creating tiny candles that look confused",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.026
+    },
+    {
+      "start": 2165.82,
+      "end": 2172.38,
+      "text": "and exhausted, I'm out. I'm sitting on my hands. I'm literally doing nothing except watching and",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.026
+    },
+    {
+      "start": 2172.38,
+      "end": 2178.62,
+      "text": "waiting for one thing. A real, clear, undeniable signal. Not a weak candle. Not a half-hearted",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.026
+    },
+    {
+      "start": 2178.62,
+      "end": 2183.5,
+      "text": "attempt at reversal. Not some random wick that looks like it needs therapy. I'm waiting for",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.026
+    },
+    {
+      "start": 2183.5,
+      "end": 2188.82,
+      "text": "a clean powerful candle that screams, this level is done, we're moving now.",
+      "avg_logprob": -0.166,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 2188.82,
+      "end": 2190.62,
+      "text": "And here's exactly what that looks like.",
+      "avg_logprob": -0.166,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 2190.62,
+      "end": 2195.42,
+      "text": "Price hits resistance, it stalls, it consolidates, nothing is obvious yet.",
+      "avg_logprob": -0.166,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 2195.42,
+      "end": 2201.12,
+      "text": "So we wait, wait, wait, and then boom, a massive bearish engulfing candle wipes out the previous",
+      "avg_logprob": -0.166,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 2201.12,
+      "end": 2205.9,
+      "text": "candle entirely, slamming price down from the resistance zone like a hammer.",
+      "avg_logprob": -0.166,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 2205.9,
+      "end": 2210.88,
+      "text": "That is your entry, that is confirmation, that is where high-accuracy traders strike.",
+      "avg_logprob": -0.166,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 2210.88,
+      "end": 2216.16,
+      "text": "the sell. Stop loss goes safely above the level. Take profit goes to the next key level.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 2216.16,
+      "end": 2222.4,
+      "text": "And what happens? Price dumps exactly like the setup predicted. Smooth, clean, no drama.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 2222.4,
+      "end": 2227.76,
+      "text": "Just a textbook reversal. This is why patience is more powerful than prediction. This is why",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 2227.76,
+      "end": 2233.04,
+      "text": "reacting beats guessing every single time. This is why you never enter just because price touches",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 2233.04,
+      "end": 2238.96,
+      "text": "a zone. And now, something most beginners never understand until they lose money. Your",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 2238.96,
+      "end": 2241.88,
+      "text": "Your entry is not the most important thing.",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 2241.88,
+      "end": 2248.72,
+      "text": "Your trade survives because of your take profit, stop loss, risk reward ratio, lot size, risk",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 2248.72,
+      "end": 2250.6,
+      "text": "management discipline.",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 2250.6,
+      "end": 2254.6,
+      "text": "You can have the greatest entry setup in the entire universe, but if your risk management",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 2254.6,
+      "end": 2257.84,
+      "text": "is trash, you will still lose.",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 2257.84,
+      "end": 2260.66,
+      "text": "You must protect your capital like it's your oxygen.",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 2260.66,
+      "end": 2263.84,
+      "text": "You must survive long enough to let your strategy work.",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 2263.84,
+      "end": 2268.48,
+      "text": "You must treat risk management as seriously as you treat your entry signals.",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 2268.48,
+      "end": 2274.16,
+      "text": "Because in this game, consistency beats luck, longevity beats excitement, and controlled",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 2274.16,
+      "end": 2276.4,
+      "text": "risk beats everything.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 2276.4,
+      "end": 2281.44,
+      "text": "Master your entries, master your patience, master your risk, and you will last long enough",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 2281.44,
+      "end": 2282.44,
+      "text": "to win.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 2282.44,
+      "end": 2285.88,
+      "text": "I hope you enjoyed today's video because I put everything on the table for you.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 2285.88,
+      "end": 2289.48,
+      "text": "If you found value here, smash that like button, it helps more than you know.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 2289.48,
+      "end": 2293.16,
+      "text": "And if you're new to the channel, hit subscribe so you don't miss the next breakdown.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 2293.16,
+      "end": 2297.36,
+      "text": "I hope the rest of your week goes smoothly, I hope every trade you take is green,",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 2297.36,
+      "end": 2299.86,
+      "text": "and I can't wait to see you in the next video.",
+      "avg_logprob": -0.238,
+      "no_speech_prob": 0.046
+    },
+    {
+      "start": 2299.86,
+      "end": 2302.28,
+      "text": "Let's keep growing, let's keep learning,",
+      "avg_logprob": -0.238,
+      "no_speech_prob": 0.046
+    },
+    {
+      "start": 2302.28,
+      "end": 2303.48,
+      "text": "and I'll see you there.",
+      "avg_logprob": -0.238,
+      "no_speech_prob": 0.046
+    }
+  ]
+}

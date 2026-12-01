@@ -1,0 +1,313 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "TIME TO TRADE",
+          "confidence": 0.949
+        },
+        {
+          "text": "@ LIVE CHART LESSON",
+          "confidence": 0.9472
+        },
+        {
+          "text": "ANCHORED VWAP",
+          "confidence": 0.905
+        },
+        {
+          "text": "1.0940",
+          "confidence": 0.9639
+        },
+        {
+          "text": "1.0920",
+          "confidence": 0.9625
+        },
+        {
+          "text": "1.0900",
+          "confidence": 0.9573
+        },
+        {
+          "text": "1.0880",
+          "confidence": 0.9658
+        },
+        {
+          "text": "ANCHORED VWAP: the AVERAGE",
+          "confidence": 0.9393
+        },
+        {
+          "text": "price of the big players.",
+          "confidence": 0.9638
+        }
+      ]
+    },
+    {
+      "seconds": 5.67,
+      "frame": "01-0005.67s.jpg",
+      "lines": [
+        {
+          "text": "TIME TO TRADE",
+          "confidence": 0.9464
+        },
+        {
+          "text": "LIVE CHART LESSON",
+          "confidence": 0.963
+        },
+        {
+          "text": "ANCHORED VWAP",
+          "confidence": 0.9231
+        },
+        {
+          "text": "1.0940",
+          "confidence": 0.9616
+        },
+        {
+          "text": "1.0900",
+          "confidence": 0.9616
+        },
+        {
+          "text": "ANCHORED VWAP: the AVERAGE",
+          "confidence": 0.9391
+        },
+        {
+          "text": "price of the big players.",
+          "confidence": 0.9608
+        }
+      ]
+    },
+    {
+      "seconds": 11.34,
+      "frame": "02-0011.34s.jpg",
+      "lines": [
+        {
+          "text": "TIME TO TRADE",
+          "confidence": 0.9568
+        },
+        {
+          "text": "@ LIVE CHART LESSON",
+          "confidence": 0.9555
+        },
+        {
+          "text": "ANCHORED VWAP",
+          "confidence": 0.9079
+        },
+        {
+          "text": "1.0940",
+          "confidence": 0.9634
+        },
+        {
+          "text": "1.0920",
+          "confidence": 0.9648
+        },
+        {
+          "text": "1.0900",
+          "confidence": 0.9659
+        },
+        {
+          "text": "ANCHOR the VWAP there. The line",
+          "confidence": 0.9362
+        },
+        {
+          "text": "shows the AVERAGE price BUYERS",
+          "confidence": 0.9659
+        },
+        {
+          "text": "paid since that low.",
+          "confidence": 0.9592
+        }
+      ]
+    },
+    {
+      "seconds": 17.01,
+      "frame": "03-0017.01s.jpg",
+      "lines": [
+        {
+          "text": "o> TIME TO TRADE",
+          "confidence": 0.8611
+        },
+        {
+          "text": "@ LIVE CHART LESSON",
+          "confidence": 0.9488
+        },
+        {
+          "text": "ANCHORED VWAP",
+          "confidence": 0.9188
+        },
+        {
+          "text": "1.0940",
+          "confidence": 0.9645
+        },
+        {
+          "text": "1.0920",
+          "confidence": 0.9655
+        },
+        {
+          "text": "1.0900",
+          "confidence": 0.9653
+        },
+        {
+          "text": "1.0880",
+          "confidence": 0.9609
+        },
+        {
+          "text": "ANCHOR the VWAP there. The line",
+          "confidence": 0.9351
+        },
+        {
+          "text": "shows the AVERAGE price BUYERS",
+          "confidence": 0.9652
+        },
+        {
+          "text": "paid since that low.",
+          "confidence": 0.9635
+        }
+      ]
+    },
+    {
+      "seconds": 22.68,
+      "frame": "04-0022.68s.jpg",
+      "lines": [
+        {
+          "text": "= TIME TO TRADE",
+          "confidence": 0.8638
+        },
+        {
+          "text": "LIVE CHART LESSON",
+          "confidence": 0.9632
+        },
+        {
+          "text": "ANCHORED VWAP",
+          "confidence": 0.9291
+        },
+        {
+          "text": "1.0940",
+          "confidence": 0.9644
+        },
+        {
+          "text": "1.0920",
+          "confidence": 0.961
+        },
+        {
+          "text": "[ avwap |",
+          "confidence": 0.6038
+        },
+        {
+          "text": "1.0900",
+          "confidence": 0.9642
+        },
+        {
+          "text": "1.0880",
+          "confidence": 0.9601
+        },
+        {
+          "text": "Now price PULLS BACK to the",
+          "confidence": 0.9637
+        },
+        {
+          "text": "ANCHORED VWAP",
+          "confidence": 0.9252
+        }
+      ]
+    },
+    {
+      "seconds": 28.35,
+      "frame": "05-0028.35s.jpg",
+      "lines": [
+        {
+          "text": "TIME TO TRADE",
+          "confidence": 0.9521
+        },
+        {
+          "text": "@ LIVE CHART LESSON",
+          "confidence": 0.9487
+        },
+        {
+          "text": "ANCHORED VWAP",
+          "confidence": 0.9254
+        },
+        {
+          "text": "EXAMPLE CHART - 15M",
+          "confidence": 0.9092
+        },
+        {
+          "text": "1.0940",
+          "confidence": 0.9648
+        },
+        {
+          "text": "1.0920",
+          "confidence": 0.9653
+        },
+        {
+          "text": "1.0900",
+          "confidence": 0.9643
+        },
+        {
+          "text": "1.0880",
+          "confidence": 0.9572
+        },
+        {
+          "text": "STOP LOSS below the VWAP.",
+          "confidence": 0.9188
+        },
+        {
+          "text": "TARGET =the recent HIGH.",
+          "confidence": 0.9333
+        },
+        {
+          "text": "advice",
+          "confidence": 0.9668
+        }
+      ]
+    },
+    {
+      "seconds": 34.01,
+      "frame": "06-0034.01s.jpg",
+      "lines": [
+        {
+          "text": "o> TIME TO TRADE",
+          "confidence": 0.8588
+        },
+        {
+          "text": "@ LIVE CHART LESSON",
+          "confidence": 0.9544
+        },
+        {
+          "text": "ANCHORED VWAP",
+          "confidence": 0.9178
+        },
+        {
+          "text": "1.0940",
+          "confidence": 0.9619
+        },
+        {
+          "text": "1.0920",
+          "confidence": 0.9638
+        }
+      ]
+    },
+    {
+      "seconds": 39.68,
+      "frame": "07-0039.68s.jpg",
+      "lines": [
+        {
+          "text": "a",
+          "confidence": 0.5603
+        },
+        {
+          "text": "a",
+          "confidence": 0.6851
+        },
+        {
+          "text": "TIME TO TRADE",
+          "confidence": 0.9623
+        },
+        {
+          "text": "For more trading lessons",
+          "confidence": 0.9612
+        }
+      ]
+    }
+  ]
+}

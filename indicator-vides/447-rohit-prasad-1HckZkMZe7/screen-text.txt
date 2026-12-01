@@ -1,0 +1,41 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+
+[5.77s frame 01-0005.77s.jpg]
+Order Block
+SPY @
+GEMS
+
+[11.54s frame 02-0011.54s.jpg]
+Order Block
+Bos
+SPY @
+GEMS
+OB
+
+[17.31s frame 03-0017.31s.jpg]
+EMS
+
+[23.07s frame 04-0023.07s.jpg]
+CHoCH
+{ |
+
+[28.84s frame 05-0028.84s.jpg]
+|
+CHoCH
+
+[34.61s frame 06-0034.61s.jpg]
+CHoCH
+
+[40.38s frame 07-0040.38s.jpg]
+Target
+
+[46.15s frame 08-0046.15s.jpg]
+Target
+CHoCH
+
+[51.92s frame 09-0051.92s.jpg]
+A
+Rohit P
+Dthetrac

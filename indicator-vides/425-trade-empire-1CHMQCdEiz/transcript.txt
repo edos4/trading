@@ -1,0 +1,124 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0004.24] This indicator is so accurate at predicting breakouts that several prop firms actually
+[0004.24–0008.64] banned their traders from using it. They said it gave an unfair advantage in identifying
+[0008.64–0013.92] consolidation zones before explosive moves, but now it's back, completely rebuilt and stronger
+[0013.92–0018.40] than ever. And in this video, I'm going to reveal exactly how this controversial indicator
+[0018.40–0022.88] works. Show you the advanced detection methods that made it so feared and give you the complete
+[0022.88–0026.56] trading system to profit from range breakouts. Let's get into it. First, head over to
+[0026.56–0028.80] Create a trading view and pull up any chart you want.
+[0028.80–0033.42] I'm using the 1 hour time frame on Pound Yen, but this works on any market, any time frame.
+[0033.42–0036.36] Click on indicators and type in consolidation range with signals.
+[0036.36–0038.20] Make sure you select the one by Zierman.
+[0038.20–0040.32] Now this isn't your typical support and resistance tool.
+[0040.32–0042.06] No, this is much more sophisticated.
+[0042.06–0045.00] Most indicators only show you ranges after they've already formed.
+[0045.00–0049.52] But this one predicts consolidation zones in real time using advanced mathematical detection.
+[0049.52–0052.12] You've got two powerful detection methods working together.
+[0052.12–0054.82] First is the ADX based trend strength analysis.
+[0054.82–0059.46] When the average directional index falls below your threshold, it signals weak trend conditions,
+[0059.46–0061.02] perfect for range formation.
+[0061.02–0065.46] Second is the volatility compression detection, which analyzes standard deviation, variance,
+[0065.46–0069.58] and ATR simultaneously to identify periods of extreme low volatility.
+[0069.58–0072.70] But the dynamic rangeband system is where it gets really powerful.
+[0072.70–0076.70] It builds adaptive boxes around these zones with automatic take-profit and stop-loss
+[0076.70–0080.16] projections, so when price breaks these ranges, you get instant breakout signals
+[0080.16–0081.90] with pre-calculated TP levels.
+[0081.90–0083.82] Now, to get maximum accuracy with it,
+[0083.82–0085.26] let's optimize your settings.
+[0085.26–0087.74] Double-click on the indicator to access the settings panel.
+[0087.74–0089.34] You'll see the range detection method.
+[0089.34–0092.30] For most markets, I recommend starting with volatility mode
+[0092.30–0094.42] as it catches the tightest compression zones.
+[0094.42–0096.66] Next, set the range period to 14,
+[0096.66–0098.84] as this determines how many bars are analyzed
+[0098.84–0100.68] for trend and volatility calculations.
+[0100.68–0101.78] For the range multiplier,
+[0101.78–0103.42] you want to set this to 1.8
+[0103.42–0105.94] to scale the consolidation zone width perfectly,
+[0105.94–0108.70] because too low and you'll miss valid ranges, too high,
+[0108.70–0110.98] and you'll get massive boxes that never break.
+[0110.98–0112.72] Now here's the controversial part.
+[0112.72–0120.88] Enable the SLTP system with these exact settings, TP1, Multiplier 1.0, TP2, Multiplier 2.0, TP3,
+[0120.88–0123.92] Multiplier 3.5 SL, Multiplier 0.8.
+[0123.92–0126.72] This creates tight stops with massive reward potential.
+[0126.72–0130.56] Set the cooldown to 5 bars to prevent signal spam during choppy breakouts.
+[0130.56–0134.54] For ADX settings, keep the threshold at 25 with smoothing at 14.
+[0134.54–0137.88] This filters out strong trending periods where ranges are unlikely to form.
+[0137.88–0144.68] The STD Dev, Variance, and ATR multipliers should be set to 0.8, 0.7, and 0.9 respectively
+[0144.68–0147.52] as these fine-tune the compression detection logic.
+[0147.52–0151.32] Most traders struggle because they rely on random signals without a clear system.
+[0151.32–0154.82] That's why we focus on structured strategies and automation, so you can study how these
+[0154.82–0158.08] tools work step-by-step, without guesswork or emotions.
+[0158.08–0161.72] If you want to learn more and see exactly how these strategies are applied in real
+[0161.72–0164.52] market conditions, click the first link in the description.
+[0164.52–0168.98] Disclaimer, this is for educational purposes only, trading carries risk and no strategy
+[0168.98–0170.40] can guarantee results.
+[0170.40–0173.46] Now, let me show you the two main ways to profit from this tool.
+[0173.46–0177.56] For breakout trades, this is where the indicator made prop firms nervous because it catches
+[0177.56–0179.38] breakouts at the very beginning.
+[0179.38–0182.88] Wait for the algorithm to draw a consolidation box around price action.
+[0182.88–0185.94] You'll see clean horizontal lines marking the range boundaries.
+[0185.94–0187.38] But you want to be patient here.
+[0187.38–0191.40] You want to let the range mature for at least 8 to 10 bars inside the box as
+[0191.40–0195.00] this ensures genuine accumulation or distribution is occurring.
+[0195.00–0198.92] Next, monitor the range quality by watching how price behaves at the boundaries.
+[0198.92–0202.20] Clean bounces from the edges indicate strong institutional interest.
+[0202.20–0206.00] When price finally breaks above or below the range with volume, you'll get an immediate
+[0206.00–0209.32] breakout signal with all three TP levels automatically calculated.
+[0209.32–0213.08] For perfect entry, wait for the candle to close outside the range boundary to prevent
+[0213.08–0214.56] false breakout entries.
+[0214.56–0217.08] Enter on the next candle open in the direction of the break.
+[0217.08–0218.16] Let the trade run.
+[0218.16–0219.92] And as you can see, it was profitable.
+[0219.92–0224.12] For mean reversion trades, this strategy uses the range boundaries as high probability
+[0224.12–0225.28] reversal zones.
+[0225.28–0228.84] When price approaches the upper or lower range boundary but hasn't broken out yet, you're
+[0228.84–0230.80] looking at potential fade opportunities.
+[0230.80–0233.72] The key here is waiting for rejection signals at these levels.
+[0233.72–0238.08] Doji candles, long wicks, or volume spikes without follow-through, enter counter-trend
+[0238.08–0240.56] positions targeting the opposite range boundary.
+[0240.56–0244.64] This works especially well when the ADX is below 20, confirming weak trending
+[0244.64–0245.64] conditions.
+[0245.64–0249.28] Your stop goes just outside the range boundary with targets at the middle of the range
+[0249.28–0250.44] and the opposite boundary.
+[0250.44–0252.44] The beauty of mean reversion range trading
+[0252.44–0255.16] is the high win rate because ranges hold more often
+[0255.16–0255.88] than they break.
+[0255.88–0257.44] But when they do break, your stops
+[0257.44–0259.04] are tight enough that the losses don't
+[0259.04–0260.52] hurt your overall profitability.
+[0260.52–0263.28] Here's a pro tip that made this system so controversial.
+[0263.28–0265.32] Watch for multiple time frame confluence.
+[0265.32–0267.48] When you see range formation on both the one hour
+[0267.48–0269.32] and four hour charts simultaneously,
+[0269.32–0272.16] the eventual breakout is almost guaranteed to be massive.
+[0272.16–0274.68] The algorithm detects these multi time frame compression
+[0274.68–0277.36] zones automatically, giving you setups that institutions
+[0277.36–0278.44] pay millions for.
+[0278.44–0281.12] That's exactly why some firms tried to restrict access.
+[0281.12–0283.64] Retail traders were getting institutional grade analysis
+[0283.64–0284.48] for free.
+[0284.48–0286.44] Before I show you the next strategy, remember this.
+[0286.44–0288.00] Learning indicators is one thing,
+[0288.00–0290.12] but applying them within a structured process
+[0290.12–0291.32] is what really matters.
+[0291.32–0293.24] That's exactly why we've created a place
+[0293.24–0294.96] where you can review these strategies,
+[0294.96–0296.04] see live examples,
+[0296.04–0298.24] and study them in real market conditions.
+[0298.24–0299.96] Just click the first link in the description
+[0299.96–0301.68] whenever you're ready to explore further.
+[0301.68–0304.16] Disclaimer, this is for educational purposes only.
+[0304.16–0305.36] Trading carries risk
+[0305.36–0307.28] and no strategy can guarantee results.
+[0307.28–0311.76] Different markets have unique consolidation characteristics, so let's optimize for each one.
+[0311.76–0316.60] For forex pairs, set range period to 20 and range multiplier to 2.2 for major pairs.
+[0316.60–0320.92] Forex ranges often form during session overlaps, so longer periods capture these institutional
+[0320.92–0322.44] accumulation zones better.
+[0322.44–0326.92] For crypto, drop range period to 10 and increase range multiplier to 2.5.
+[0326.92–0330.44] Crypto forms tighter, faster ranges, but with wider breakout potential.
+[0330.44–0335.84] Use volatility mode exclusively as crypto's 24x7 nature makes ADX less reliable.
+[0335.84–0341.84] Tp3 multiplier to 5.0 because crypto breakouts can be absolutely explosive. For gold increase
+[0341.84–0347.92] range period to 25 and set range multiplier to 1.5. Gold has unique accumulation patterns during
+[0347.92–0352.48] Asian sessions that require longer detection periods. Gold responds to both trend weakness
+[0352.48–0355.92] and volatility compression. Thanks for watching, and I'll see you in the next one.

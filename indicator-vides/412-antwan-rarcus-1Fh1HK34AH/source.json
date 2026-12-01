@@ -1,0 +1,24 @@
+{
+  "index": 412,
+  "creator": "Antwan Rarcus",
+  "url": "https://www.facebook.com/share/r/1Fh1HK34AH/",
+  "group": "9:17 AM (18)",
+  "directory": "412-antwan-rarcus-1Fh1HK34AH",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:19:27.044007+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 22752526,
+    "sha256": "a7998fae0d7cdb01755ce876152cdd6cede12eec9cff5130fdb5b2cca4bd7543",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:19:33.986920+00:00"
+  },
+  "title": "12 shares · 301 comments | 250 reps. 5 exercises. 1 kettlebell. 💪 Try these consistently and watch your strength, conditioning, and core improve. Save this for your next workout and let me know which exercise is your favorite. 👇🏾 #kettlebell #strengthtraining #coreworkout #workouttips | Antwan Rarcus",
+  "video_id": "1775399813904832",
+  "duration": 28.373,
+  "resolved_url": "https://m.facebook.com/watch/?v=1775399813904832&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.347114+00:00",
+  "review_method": "manual synthesis of the complete saved transcript and caption with inspection of original chart frames; OCR checked against the images where material"
+}

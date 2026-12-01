@@ -1,0 +1,377 @@
+[
+  {
+    "index": 211,
+    "title": "Bullish CHoCH, FVG, and successive Fibonacci refinements",
+    "method": "manual synthesis of the complete transcript, saved caption, and original chart evidence",
+    "sections": {
+      "What it does": "Nikhil Khareta rapidly combines a bullish change of character, fair-value gap, golden-zone measurement, later BOS, and another entry/target measurement. A rising support line and final long rectangle accompany the favorable example.",
+      "How to reproduce or study it": "1. Mark the bullish CHoCH and the FVG left by the recovery.\n2. Measure the first impulse and identify the displayed golden-zone/FVG overlap.\n3. Observe the later bullish BOS rather than treating the initial gap as the final entry by itself.\n4. Apply the later Fibonacci to the newer leg and mark its candidate entry region.\n5. The final drawing uses that lower region for a long, a stop beneath it, and an upper projected target.\n6. Preserve each pair of anchors and the order in which the refinements became available.",
+      "Missing rules and evidence limits": "The narration names several Fibonacci applications but does not reliably establish every anchor, exact entry ratio, extension target or stop. Visible .786/.382 labels are intermediate references, not necessarily the executed prices. Instrument, timeframe, order trigger, size and expiry are absent. Multiple redraws can create hindsight unless frozen in sequence."
+    },
+    "evidence": "The 21-second narration names CHoCH/FVG/golden zone/BOS/entry/target; original samples show the two lower regions, rising line and final long."
+  },
+  {
+    "index": 212,
+    "title": "Volume-profile confluence suggestions: RSI, MACD, blocks, and gaps",
+    "method": "manual synthesis of the complete transcript, saved caption, and original chart evidence",
+    "sections": {
+      "What it does": "Pips Beyond Borders recommends RSI, MACD, an order-block finder, and fair-value gaps alongside fixed-range volume profile. It is a tool list, not a complete rule for combining them. The graphics explicitly say Illustrative candles, no live market data; the pictured POC, RSI and MACD are educational drawings.",
+      "How to reproduce or study it": "1. Freeze the profile’s range, row resolution and data feed.\n2. Specify whether the profile reference is POC, a value boundary, or a node; the clip does not choose one.\n3. Define an explicit oscillator condition and a separately defined block/gap location before calling them confluence.\n4. Decide which conditions are required and in what timing window.\n5. Add entry, invalidation, target and sizing independently.",
+      "Missing rules and evidence limits": "No exact script versions, indicator settings, timeframe, trigger, risk plan or result sample are supplied. Several indicators may reuse the same price information and are not independent confirmations. The pictured orderly charts do not validate the word best."
+    },
+    "evidence": "The full fifteen-second list names the four companions; original frames show a profile, oscillator panels, bullish block and gap."
+  },
+  {
+    "index": 213,
+    "title": "Pro Scalper: selected intraday buy/sell markers and trend bands",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "Profit Pro advertises its Pro Scalper indicator with red/green signals and upper/lower colored trend bands, including a NASDAQ 100 E-mini Futures (NQ1!), 30-second CME chart in the montage. It does not teach the signal formula or a complete scalping system.",
+      "How to reproduce or study it": "1. Identify the exact Pro Scalper version and its inputs.\n2. Determine whether labels appear at close, intrabar, or retrospectively on a pivot.\n3. Record the original signal and levels before future candles are visible.\n4. Define stop, target, size, session and signal expiry separately.\n5. Evaluate every signal, including reversals and failed continuation signals.",
+      "Missing rules and evidence limits": "No complete settings, order rules, costs or audited result history are provided. The selected peak/trough markers and filmed monitor do not prove live execution. Music lyrics are not part of the trading instructions."
+    },
+    "evidence": "Original samples show the branded signal montage, Nasdaq futures chart, and red/green markers."
+  },
+  {
+    "index": 214,
+    "title": "Falling-wedge-style compression and a selected bullish reversal",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "The silent animation draws converging downward boundaries through a decline, compares them with a printed wedge reference, and illustrates a long after upward departure toward the earlier high.",
+      "How to reproduce or study it": "1. Identify the narrowing downward swings and draw both boundaries before the break.\n2. Distinguish this wedge from a parallel channel or an arbitrary diagonal line.\n3. Wait for the illustrated upward break; specify close versus retest as a separate rule.\n4. The drawing places the candidate long near the lower/break region and an upper prior-swing objective.\n5. Define invalidation and size independently rather than inferring an exact stop from the final arrow.",
+      "Missing rules and evidence limits": "No timeframe, instrument, minimum touches, wedge slope limits, breakout threshold, stop, sizing or target ratio is supplied. A printed pattern and favorable reveal do not establish that every falling wedge reverses. The caption’s intraday wording does not fix an interval."
+    },
+    "evidence": "Original sampled frames show the descending wedge, paper reference, Entry and upper Target."
+  },
+  {
+    "index": 215,
+    "title": "Trade IQ Toolkit: hourly demand retest, dashboard momentum, and a buy alert",
+    "method": "manual synthesis of the complete transcript, saved caption, and original chart evidence",
+    "sections": {
+      "What it does": "The reel describes Trade IQ Toolkit as a scalping overlay with higher-timeframe supply/demand, filtered signals and a trend dashboard. Its long requires three conditions rather than acting on every alert.",
+      "How to reproduce or study it": "1. Enable one-hour supply/demand levels, signals with a filter, and the trend dashboard as narrated.\n2. Wait for price to retest a demand region.\n3. Require positive momentum across the displayed timeframes. The sample table includes 15/30/60/120/240 minutes and daily.\n4. Require the tool’s buy alert.\n5. Use the tool’s recommended stop and, after the first TP is actually reached/filled, move the remaining stop to entry as illustrated.",
+      "Missing rules and evidence limits": "The visible input snapshot shows Max Order Blocks 3, order-block timeframe 1 hour, Order Block Lookback 5, signals enabled, Trade Frequency High, Signal Filter checked, Direction Both, Price Reference Wick, Wait for Exit TP1, Trade Range Multiplier 4, and Dynamic Range checked. The exact script version, filter formula, positive-score threshold, stop formula, TP quantities and full inputs are not supplied. A displayed score below 50 in an intermediate table means positive must not be assumed to mean above 50 without the script’s definition. Moving to entry does not eliminate fees, gaps or slippage. No complete sizing or performance evidence is supplied."
+    },
+    "evidence": "6–17s names/configures the toolkit; 18–34s gives the three conditions and TP1 stop adjustment."
+  },
+  {
+    "index": 216,
+    "title": "Central-pivot entry with adjacent pivot levels as risk references",
+    "method": "manual synthesis of the complete transcript, saved caption, and original chart evidence",
+    "sections": {
+      "What it does": "The reel uses Pivot Points Standard and recolors the central pivot and first support/resistance levels. It illustrates a trade from the central blue line with an adjacent line as the stop reference; it does not define the directional selection rule.",
+      "How to reproduce or study it": "1. Add Pivot Points Standard and identify P, S1 and R1 by label rather than color alone.\n2. Reproduce the displayed three-level view and record pivot formula/anchor settings.\n3. The final short drawing begins around the central pivot, puts risk at the upper adjacent reference, and reward toward the lower one.\n4. Declare the missing bearish/bullish context and confirmation before choosing direction.\n5. Define a touch/close entry, buffer, target priority and size separately.",
+      "Missing rules and evidence limits": "Changing line colors does not create an edge. The claimed 4% usage statistic is unsupported. The panel shows Number of Pivots Back 15 and Use Daily-based Values checked. Formula type, pivot interval, exact session handling, chart timeframe and trigger are not adequately established. A central-pivot touch alone cannot decide whether to buy or sell."
+    },
+    "evidence": "8–15s tool/style; 17–26s support/resistance and central-line entry/other-line stop; original samples show the short rectangle."
+  },
+  {
+    "index": 217,
+    "title": "A bearish flag and an ambiguously described lower target",
+    "method": "manual synthesis of the complete transcript, saved caption, and original chart evidence",
+    "sections": {
+      "What it does": "The short lesson identifies a sharp decline followed by a small upward-sloping corrective channel, then illustrates a short at the flag’s lower break. The final chart extends the profit region well below the flag.",
+      "How to reproduce or study it": "1. Mark the initial bearish impulse and subsequent corrective flag boundaries.\n2. Wait for the illustrated lower-boundary break rather than shorting solely because a flag is forming.\n3. The drawing puts risk above the upper flag/swing region.\n4. Declare the lower objective from a fixed measurement or structural level before entry.\n5. Keep the actual source wording and drawing separate: the narration says target where the pole starts, which is ambiguous for a bearish setup, while its position drawing is below the flag.",
+      "Missing rules and evidence limits": "No exact target formula, close/retest rule, timeframe, instrument, buffer or size is established. Do not silently replace the ambiguous spoken target with a textbook pole-height rule and attribute that to the author. The selected successful trade is not a full test."
+    },
+    "evidence": "4–15s defines the flag and expected direction; 15–23s places the short and describes the target; original frames show upper risk and lower reward."
+  },
+  {
+    "index": 218,
+    "title": "Heikin-Ashi UT Bot Alerts with ATR 52 and key value 4",
+    "method": "manual synthesis of the complete transcript, saved caption, and original chart evidence",
+    "sections": {
+      "What it does": "The reel applies UT Bot Alerts to a Heikin-Ashi chart and increases its ATR period/key sensitivity inputs. It claims signals are over 90% reliable, without defining the outcome or supplying a complete ledger.",
+      "How to reproduce or study it": "1. Add the exact UT Bot Alerts script.\n2. Change the chart candles to Heikin-Ashi.\n3. Set ATR period 52 and key value 4 as shown and spoken. The internal Heikin-Ashi source checkbox is a separate option and appears unchecked in the shown panel.\n4. Record the buy/sell labels on completed data.\n5. Supply a stop, target, size, session and signal-expiry policy: none is specified.",
+      "Missing rules and evidence limits": "Heikin-Ashi values are synthetic, so fills must be evaluated on actual tradable prices. The cartoon anecdote and above-90% claim are promotional. No chart timeframe, cost model, outcome horizon or exit rule establishes a profitable strategy. Wider/slower settings can reduce frequency without improving net expectancy."
+    },
+    "evidence": "8–19s gives script/chart/input setup; 19–25s asserts sparse reliable signals; original settings frames confirm 4/52."
+  },
+  {
+    "index": 220,
+    "title": "Bearish flag, .50–.618 retracement entry zone, and a measured downside objective",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "The silent diagram is titled Flag + Fib + Liquidity. It marks a bearish impulse from 1 to 0, a converging pause, an Entry Short region between .50 and .618 above the pause, a stop just above that zone, and a projected lower target.",
+      "How to reproduce or study it": "1. Mark the initial high-to-low impulse and preserve its Fibonacci anchors.\n2. Identify the smaller converging flag/triangle.\n3. The displayed short location is the .50–.618 retracement band, rather than simply every break below the triangle.\n4. Risk is drawn above the .618 region; the exact buffer is not specified.\n5. The lower objective uses an impulse-height projection. Declare the measurement anchors and order-expiry rule before testing.",
+      "Missing rules and evidence limits": "The caption is dated but does not identify a reliable instrument or timeframe. Exact touch/confirmation, target multiplier, position size and whether a limit actually fills remain open. The later decline is a selected reveal, not an audited signal record."
+    },
+    "evidence": "Original intermediate frame shows Entry Short between .50/.618 and stop above; later samples add the height projection and final drop."
+  },
+  {
+    "index": 221,
+    "title": "An ICT-concept signal overlay advertisement without usable settings",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "Ashutosh Mishra’s reel shows an ICT-related script search, buy/sell-style chart cues and a comment-for-access screen. The images and long generic disclaimer do not provide a complete ICT trading model.",
+      "How to reproduce or study it": "1. Identify the exact script, author and version; the sampled search text is insufficient to establish it confidently.\n2. Determine which structure, liquidity or gap conditions actually generate the labels.\n3. Record settings and signal-availability time before any test.\n4. Add entry, stop, target, size and expiry explicitly.\n5. Compare all signals with later prices and costs rather than evaluating only the illustrated marker.",
+      "Missing rules and evidence limits": "No reliable formula, complete script identity, inputs, timeframe, risk policy or performance sample is supplied. The disclaimer does not validate the signal. No access request or external signup was made."
+    },
+    "evidence": "Original samples show ICT-related search text, a buy-signal cue, selected candles and a comment/access promotion."
+  },
+  {
+    "index": 222,
+    "title": "Breakout Heartbeat: a US30 signal-and-target montage",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "The caption names Breakout Heartbeat. Filmed US30/Dow-index charts show buy/sell labels, take-profit/risk-style rectangles and target/stop-result markers. It is a product demonstration rather than a disclosed breakout algorithm.",
+      "How to reproduce or study it": "1. Identify the exact Breakout Heartbeat version and input values.\n2. Determine which range/break condition creates each signal and when it becomes available.\n3. Record the original entry, stop and targets before revealing the later chart.\n4. Check actual fills, spread and execution against the relevant US30 product/feed.\n5. Include every signal and label update in a prospective record.",
+      "Missing rules and evidence limits": "The example is Dow Jones Industrial Average Index, 5-minute, Capital.com (US30). No general timeframe policy, calculation, risk sizing, target allocation or independently verified trade history is supplied. A target marker on a historical chart is not evidence of an account fill. US30 feed/product differences matter if attempting to reproduce the exact prices."
+    },
+    "evidence": "Original frames show the US30/Dow chart header, colored signal labels and risk/reward/result rectangles."
+  },
+  {
+    "index": 223,
+    "title": "Rotating four smaller prop accounts: payout accounting is different from net trading profit",
+    "method": "manual synthesis of the complete transcript, saved caption, and original chart evidence",
+    "sections": {
+      "What it does": "Chart Fanatics presents a drawdown-spread idea: compare one $200,000 account with FOUR $50,000 accounts, trade one smaller account per week, and risk 1% of the active account. The machine transcript’s 450k is a misrecognition; the original board shows four 50K accounts.",
+      "How to reproduce or study it": "1. In the hypothetical, allocate week-one through week-four trades to different accounts instead of one shared high-water-mark account.\n2. Preserve each account’s equity, drawdown and payout eligibility separately.\n3. The board’s weekly percentage outcomes are −7%, +3%, −4%, +4%.\n4. On four separate $50k bases, that is −$3,500, +$1,500, −$2,000, +$2,000: aggregate trading P&L −$2,000 before fees.\n5. Positive accounts total $3,500 gross. The stated $2,800 payout would correspond to an implied 80% share, if the applicable account terms actually allow it. That payout is not the same as aggregate net profit.",
+      "Missing rules and evidence limits": "Risking 1% of $50k is $500, while 1% of $200k is $2,000; the comparison changes dollar exposure as well as account segmentation. Losing accounts, replacement/evaluation costs, payout rules, high-water marks and correlated future losses cannot be omitted. The source’s simple −4% month comparison does not supply a complete equal-exposure compounded study.",
+      "How to evaluate the claim fairly": "Use the same trade stream and equal aggregate risk, then apply each actual account agreement’s drawdown, payout and fee rules. Account rotation can change the timing/eligibility of withdrawals, but does not manufacture a positive expectancy from a losing strategy. This note explains the hypothetical arithmetic; it does not recommend a firm or assert current contractual rules."
+    },
+    "evidence": "Original board around 11.6–29s shows four 50K, weekly outcomes and $200k comparison; 30–69s discusses payouts and future drawdown recovery."
+  },
+  {
+    "index": 224,
+    "title": "An apparent inverse head-and-shoulders breakout that becomes a bull trap",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "ChartPulsePro illustrates an apparent inverse head-and-shoulders recovery, an attempted neckline break, a quick failure, and a later bearish continuation. A lower region is labeled Entry Candle in the selected example.",
+      "How to reproduce or study it": "1. Mark the apparent neckline and recovery structure before the break.\n2. Observe whether price accepts above it or returns below.\n3. The illustrated case fails/rejects above the neckline, then breaks lower.\n4. Treat the later bearish candle as a new candidate requiring its own rule, rather than selling merely because the pattern resembles a trap.\n5. Define invalidation, target and size independently.",
+      "Missing rules and evidence limits": "No timeframe, instrument, neckline tolerance, close requirement, stop, target or sample-wide evidence is supplied. The graphic’s inverse-H&S cross and bull-trap check describe the selected outcome; they do not reveal its probability in advance."
+    },
+    "evidence": "Original frames show the neckline test circled, Bull Trap label, Entry Candle region and later decline."
+  },
+  {
+    "index": 225,
+    "title": "Broken rising support retested with a shooting-star-style rejection",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "The Alpha Trader contrasts an early breakdown short with a later pullback short after the rising support breaks. The novice position has its stop above entry and profit region below; the recovery threatens/stops that early short before the later rejection setup. It labels the recovery Pull back and the upper rejection Shooting star, then draws a short below that failed support.",
+      "How to reproduce or study it": "1. Mark the preceding HH/HL sequence and rising support.\n2. Wait for price to break the support and alter the local structure.\n3. Observe the pullback toward the broken line/upper zone.\n4. Require the illustrated shooting-star-style bearish rejection for this candidate short.\n5. The rectangle places risk above the rejection and a lower objective; declare exact stop, target and size separately.",
+      "Missing rules and evidence limits": "The final drawing labels Target 1:3. The clip does not define shooting-star ratios, whether a close below support is mandatory, timeframe, instrument, buffer or how the illustrated 3R is sized/executed. A pro/beginner label is not evidence of expectancy. A broken line can be reclaimed instead of rejecting."
+    },
+    "evidence": "Original samples label HH/HL, Pull back, Shooting star, and the selected short rectangle."
+  },
+  {
+    "index": 226,
+    "title": "Bullish BOS and a refined POI above a larger order block",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "The Liquidity Mystery animation marks a strong bullish departure, a lower order block, a nearer highlighted POI, an internal liquidity/low reference and upper buy-side liquidity. It places a long from the refined POI rather than the lowest edge of the larger block.",
+      "How to reproduce or study it": "1. Identify the bullish break and its lower origin/order block.\n2. Mark the narrower highlighted POI above it and the intervening low/liquidity reference.\n3. Wait for the illustrated pullback and reaction from that refined area.\n4. The position drawing places risk below the POI and reward toward the prior upper buy-side reference.\n5. Define the exact confirmation, POI construction and stop before reproducing it.",
+      "Missing rules and evidence limits": "No numeric timeframe, instrument, exact pivot rule, zone geometry, sweep requirement, buffer, size or order expiry is supplied. The broad core-rules caption does not add a complete algorithm. The selected bullish continuation does not prove orders remain at the POI."
+    },
+    "evidence": "Original frames show BOS/BSL, the green lower Order Block, highlighted POI and favorable long rectangle."
+  },
+  {
+    "index": 227,
+    "title": "Automatic pattern overlays as a learning aid, without a trading strategy",
+    "method": "manual synthesis of the complete transcript, saved caption, and original chart evidence",
+    "sections": {
+      "What it does": "The reel points to TradingView’s technical indicator categories for automatic chart-pattern and candlestick-pattern overlays. It recommends displaying patterns to learn their names and appearance.",
+      "How to reproduce or study it": "1. Open the indicator selector and locate the relevant automatic chart-pattern or candlestick-pattern category in the interface available to you.\n2. Select a specific detector and read its definition.\n3. Compare its labels with the underlying candles, noting when the pattern becomes confirmed.\n4. Hide future bars and practice identifying both valid and failed formations.\n5. Add a separate trade model before using any label as an entry.",
+      "Missing rules and evidence limits": "The demonstrated selections include Bullish Flag Chart Pattern and a Bearish Engulfing (BE) label. The clip supplies no detector calculation, parameters, trade entry, stop, target policy or complete results. Interface categories/access can vary with version/plan. Automatic recognition does not imply profitability, and a label may require later confirming bars. This is a study feature demonstration rather than a secret complete strategy."
+    },
+    "evidence": "The full twenty-two-second narration describes the technicals/automatic/candlestick menus and their learning use."
+  },
+  {
+    "index": 228,
+    "title": "An adaptive-trend script search and selected bullish/bearish bands",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "AlgoAlpha searches for an adaptive trend tool, then shows green/red trend bands and directional signals. The script-selection text is clipped, so the exact full title/version is not confidently established from this reel alone.",
+      "How to reproduce or study it": "1. Resolve the exact intended script from the author and visible adaptive-trend search.\n2. Record its inputs, band formula and signal timing.\n3. Treat a green/red band and signal as a candidate directional observation, not an order until entry and risk are defined.\n4. Track unfinished-bar changes and delayed pivot labels.\n5. Evaluate every signal with explicit stop, target, size and costs.",
+      "Missing rules and evidence limits": "No complete title, settings, formula, timeframe/risk policy or test sample supports the insane-accuracy caption. The montage does not disclose how the adaptation works or prove that it predicts trend changes."
+    },
+    "evidence": "Original frames show the adaptive-trend search with clipped results, colored bands, Bearish Signal, and AlgoAlpha branding."
+  },
+  {
+    "index": 229,
+    "title": "AlphaInsider Strategy Creator: questions, backtest variants, scheduled execution, and broker promotion",
+    "method": "manual synthesis of the complete transcript, saved caption, and original chart evidence",
+    "sections": {
+      "What it does": "This second AlphaInsider reel promotes a no-Pine-code workflow: install Strategy Creator, answer questions, backtest, schedule execution, track it, then use Auto Trade to connect a broker. It briefly says a V2 RAW variant is better but does not provide the test needed to assess that comparison.",
+      "How to reproduce or study it": "1. Convert the idea into explicit data, entry, exit and risk definitions through questions.\n2. Preserve each generated version and its test assumptions.\n3. Compare variants on independent later data rather than selecting the best backtest on reused history.\n4. Define schedule, timezone, stale-data handling and duplicate-order prevention for any future implementation.\n5. Inspect generated logic and paper execution before considering a broker stage. These are added implementation requirements; no skill, schedule or broker connection was activated here.",
+      "Missing rules and evidence limits": "The 18.44s screen does show a concrete paper strategy: McBroken site-wide broken percentage from stats.json drives MCD versus cash, with no hedge in v1. Below 10% broken means +50% long MCD; 10% to under 16% means flat; 16% or higher means −50% short MCD. Rebalance only on bucket change or holdings drift greater than five percentage points; otherwise no order. Run weekdays at 09:35 America/New_York and skip a closed session or bad/missing statistics. The displayed choice is code-only allocation, without model discretion. The screen itself calls this a meme-sentiment hypothesis and warns that a clean official history is unavailable; a reconstructed proxy backtest would not validate the exact live feed. The clip does not supply completed strategy code, the historical dataset, independently verified results, a full stop/risk policy, or a trusted enforcement boundary. The no-repainting/no-guessing wording is a product claim, not evidence. The external walkthrough promised in comments is not part of this downloaded URL."
+    },
+    "evidence": "5–23s skill/questions/backtest/variant; 25–42s routine/tracking/Auto Trade; 43–49s walkthrough CTA."
+  },
+  {
+    "index": 230,
+    "title": "An MSS/BOS/retest short recap with chart drawings and order controls",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "The two-minute silent recording is headed MSS + boss3 + retest + entry = take profit next boss, while the caption uses CHoCH/BOS language. It shows an earlier sharp drop, overhead zones, a short-style drawing and active order/position controls. The meaning of boss3 is not formally explained.",
+      "How to reproduce or study it": "1. Mark the bearish structural shift and subsequent break references visible after the decline.\n2. Preserve the overhead retest region before selecting an entry.\n3. The illustrated scenario is a short from that area toward a lower structural level described as the next BOS.\n4. Define exactly whether three BOS events are required; the heading alone is insufficient to infer a counted sequence.\n5. Reconcile the drawing with actual order controls. Several screens show stop/TP fields or Not set, so a risk rectangle should not be treated as proof that protective orders were active.",
+      "Missing rules and evidence limits": "Instrument/feed, timeframe, exact confirmation, entry timing, protective-order state, size basis and completed outcome are not established. Changing P&L figures and modified order lines are not a full account ledger. The recording does not conclusively show the stated final target being realized."
+    },
+    "evidence": "Twenty-four original sampled frames across 0–122s show the heading, chart regions, position drawing, and changing order/TP/SL controls."
+  },
+  {
+    "index": 231,
+    "title": "Flux support/resistance retest with selling-pressure and Fibonacci-wave filters",
+    "method": "manual synthesis of the complete transcript, saved caption, and original chart evidence",
+    "sections": {
+      "What it does": "Flux Charts uses three tools on a five-minute example: Support and Resistance Logistic Regression, Time Relative Volume Oscillator, and Fibonacci Golden Wave. The long combines a support retest, low selling pressure, and a return to the wave.",
+      "How to reproduce or study it": "1. Add the three specifically named Flux Charts scripts and preserve their versions/inputs.\n2. Identify support from the logistic-regression overlay and wait for the retest R label.\n3. Check the relative-volume oscillator for the described low selling pressure.\n4. Wait for price to retest the Fibonacci Golden Wave.\n5. Take the illustrated long, place the stop below the most recent low, and target 2R.",
+      "Missing rules and evidence limits": "Exact model inputs, probability calibration, low-pressure threshold, wave settings, simultaneous-condition window, stop buffer and size are not supplied. A model’s support-holding percentage is not automatically the trade’s win probability. An R label may arrive after the touch, so establish availability before modeling a fill."
+    },
+    "evidence": "7–34s lays out support/R/volume/wave; 34–47s gives stop/2R and all three script names."
+  },
+  {
+    "index": 232,
+    "title": "A VIP prediction-overlay montage with an asserted future path",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "Scarlett Downey shows a list of VIP/chart-pattern products and an overlay labeled Predicted Outcome, followed by a selected long and upward chart continuation. The clip does not establish which listed product generated the prediction or how.",
+      "How to reproduce or study it": "1. Identify the exact selected script rather than treating all listed VIP tools as one strategy.\n2. Save the projected path and its timestamp before future candles are revealed.\n3. Define what constitutes a correct forecast: direction, level, timing, or tradable profit.\n4. Specify entry, stop, target, size and expiry independently.\n5. Score all forecasts, including revisions and failures.",
+      "Missing rules and evidence limits": "No verified algorithm, full settings, instrument/timeframe policy, forecast calibration or account ledger is supplied. The meme and selected matching path are promotional evidence. A line projected into the future is not proof it was fixed in advance."
+    },
+    "evidence": "Original frames show the VIP script list, Predicted Outcome, selected long rectangle and later upward path."
+  },
+  {
+    "index": 233,
+    "title": "An AI prediction/short montage with an unsupported always-in-profit claim",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "The reel shows a projected downward path, Downtrend signal text, a short-position drawing and a later decline. Its Always in Profit statement is an advertising claim without a complete series of signals.",
+      "How to reproduce or study it": "1. Identify the actual tool/version and whether its forecast changes after new bars.\n2. Capture the original projected path and signal timestamp.\n3. Define a short trigger, invalidation, target and expiry before the later move.\n4. Compare the prospective forecast with actual prices and execution costs.\n5. Include failed paths and revised projections in the evaluation.",
+      "Missing rules and evidence limits": "No full script identity, calculation, settings, timeframe, size or verified results supports always-in-profit language. A selected decline that resembles a dotted forecast cannot establish a reliable AI model or guaranteed trading returns."
+    },
+    "evidence": "Original samples show Top AI indicator/Predicts market, Downtrend signal, the short rectangle and Always in Profit text."
+  },
+  {
+    "index": 234,
+    "title": "A high-side sweep, bearish structure change, and overhead order-block short",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "The five-second static Dream Profit Trader chart marks an upper sweep, bearish CHoCH/BOS-style structure, an overhead Order Block, and lower sell-side liquidity. A short rectangle uses the block region with risk above and reward toward the lower extreme.",
+      "How to reproduce or study it": "1. Mark the upper prior high and sweep before the bearish displacement.\n2. Identify the subsequent lower structural break.\n3. Preserve the overhead order-block region.\n4. The candidate short is on a return toward that zone, targeting the marked lower sell-side region.\n5. Define touch/rejection/close confirmation, stop buffer and size independently.",
+      "Missing rules and evidence limits": "No instrument, timeframe, exact pivot/zone rule, numeric target, order timing or execution record is supplied. The caption’s high-probability label is not backed by statistics. The single selected chart cannot verify institutional activity."
+    },
+    "evidence": "All original samples show the same sweep/structure/block chart and short rectangle."
+  },
+  {
+    "index": 235,
+    "title": "Triple-bottom resistance break and measured-height long",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "Traders Notes marks three similar lows after a decline, horizontal support and resistance, then a bullish resistance break. A booklet reference describes triple-bottom confirmation only after the neckline breaks, and the final chart shows an entry, lower stop and upper height target.",
+      "How to reproduce or study it": "1. Identify three troughs along the displayed support region after the downtrend.\n2. Mark the intervening upper resistance/neckline before the breakout.\n3. Wait for the resistance break under the illustrated confirmation rule.\n4. The chart places the long near that breakout and stop below the local breakout/retest area.\n5. Project the illustrated pattern height upward for the objective, recording the exact anchors in any test.",
+      "Missing rules and evidence limits": "The booklet mentions volume behavior and two possible entry options, but the reel does not establish all their operational definitions. Instrument/timeframe, trough tolerance, close/retest trigger, buffer, size and expiry remain open. The favorable final path is a selected case."
+    },
+    "evidence": "Original frames show bottom1/2/3, support/resistance, the Triple Bottom booklet and final Entry Long/Stoploss/Target."
+  },
+  {
+    "index": 236,
+    "title": "Follow Line and Angle Attack Follow Line: a bearish add-signal entry",
+    "method": "manual synthesis of the complete transcript, saved caption, and original chart evidence",
+    "sections": {
+      "What it does": "The reel combines Follow Line Indicator and Angle Attack Follow Line. Its short candidate appears when candles are below the red line and an Add signal occurs after a Sell signal. The 500% profit headline is unsupported by a complete test.",
+      "How to reproduce or study it": "1. Add the specific Follow Line and Angle Attack Follow Line scripts.\n2. Require candles below the red line in the bearish example.\n3. The narration asks for an Add signal after Sell. However, the highlighted blue Add in the visible oscillator sequence is immediately left of the red Sell label, and the entry pointer also highlights a red hammer-style chart marker. The pictured sequence therefore does not confirm the narrated temporal condition; resolve which label and ordering is intended before implementing it.\n4. The source puts the stop at the recent swing high.\n5. Define the target and exit independently; aim for take profits is not a numerical rule.",
+      "Missing rules and evidence limits": "Exact authors/version, input lengths, timeframe, signal timing, swing lookback, buffer and size are not supplied. Add can mean a continuation label rather than permission to pyramid; adding size needs a separate total-risk policy. The selected rectangle does not establish 500% profitability."
+    },
+    "evidence": "8–14s tools; 15–25s bearish line/Sell/Add condition and swing-high stop."
+  },
+  {
+    "index": 237,
+    "title": "Three buy/sell indicator recommendations, with names clarified from the search screens",
+    "method": "manual synthesis of the complete transcript, saved caption, and original chart evidence",
+    "sections": {
+      "What it does": "The reel recommends three scripts rather than teaching a combined strategy. The visible first result is Machine Learning Supertrend [Aslan]; the second is ORB + VWAP + RSI + TP Levels + Order Flow, with plmnlo1 visible in the search; the third is RSI Entry Engine by trade_w_samet.",
+      "How to reproduce or study it": "1. Locate the exact displayed title/author rather than choosing a similarly named machine-learning Supertrend.\n2. Inspect each script’s inputs, calculation and signal timing separately.\n3. For the ORB tool, specify the opening-range session and product/feed before interpreting its levels.\n4. For the RSI tool, define what generates an entry label rather than assuming any overbought/oversold rule.\n5. Add risk and exits and compare the tools independently before any combination.",
+      "Missing rules and evidence limits": "The speech misrecognizes several names and does not disclose settings, timeframe, entry/exit rules, size or results. A machine-learning label does not establish out-of-sample validation. These are discovery suggestions, not three complete strategies or a validated ensemble."
+    },
+    "evidence": "Original search frames around 7.73, 15.46, 19.32 and 23.19s clarify titles/authors; the full narration lists the three recommendations."
+  },
+  {
+    "index": 238,
+    "title": "HTF Power 3 daily-candle overlay, followed by an incomplete second-tool introduction",
+    "method": "manual synthesis of the complete transcript, saved caption, and original chart evidence",
+    "sections": {
+      "What it does": "Trading Lab begins a promised three-tool list but the downloaded clip ends while introducing the second. The fully explained tool is HTF Power 3, which displays a daily candle alongside the lower-timeframe chart; the next search reads ICT Seek & Destroy Pro, without a completed explanation.",
+      "How to reproduce or study it": "1. Add the exact HTF Power 3 script.\n2. On a lower chart, such as the narrated fifteen-minute example, display the corresponding daily candle beside it.\n3. Use that candle to see the day’s developing body/wicks without switching charts.\n4. Keep developing daily values separate from a completed prior daily candle.\n5. Do not infer the second tool’s full behavior or invent a third recommendation: this local source ends before those lessons.",
+      "Missing rules and evidence limits": "No entry, stop, target, size or predictive result is supplied. A higher-timeframe candle overlay is a visualization of aggregated data, not a guaranteed institutional signal. Its daily session/timezone must match the intended feed. The abrupt ending is content truncation in the source, not an integrity failure in the downloaded media."
+    },
+    "evidence": "8–25s explains the daily-candle overlay; about 27–29.8s begins the second indicator and the file ends."
+  },
+  {
+    "index": 239,
+    "title": "Universal Ultimate AI Dashboard: a second subscription/trial advertisement",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "This montage again shows Universal Ultimate AI Dashboard on Modine Manufacturing (MOD), 1D, with 1H/4H/daily/weekly trend fields, RSI (14), ATR volatility, AI confidence, a colored cloud and selected buy/sell moves. The caption promotes a seven-day trial and claims a volume-confluence engine and Neon Cloud signals are needed to stop losses.",
+      "How to reproduce or study it": "1. Identify the exact product/version and distinguish dashboard fields from execution rules.\n2. Verify the actual data source and how its volume confluence is calculated.\n3. Record fresh signals and fixed levels prospectively.\n4. Specify entry, stop, target, size and expiry separately.\n5. Evaluate all signals and costs before attributing losses to a lack of this product.",
+      "Missing rules and evidence limits": "The advertisement does not establish that basic charts caused a reader’s losses or that upgrading produces profitability. No calculation, tested sample, institutional feed, or account ledger is supplied. The trial’s risk-free wording is promotional and does not apply to market exposure. No payment/subscription step was taken."
+    },
+    "evidence": "Original samples show the dashboard/cloud/selected signals; the saved caption contains the trial and infrastructure claims."
+  },
+  {
+    "index": 240,
+    "title": "VertexAlgo Edge Signals on fifteen-minute Bitcoin: a product montage",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "Vertex Algo selects VertexAlgo – Edge Signals by Vertex_Algo and shows fifteen-minute Binance Bitcoin examples with signal markers and boxed target/risk-style regions. The clip does not disclose the signal model.",
+      "How to reproduce or study it": "1. Select the exact title/author and record the version and inputs.\n2. Establish when each signal is first available and whether the boxes update intrabar.\n3. Preserve entry, invalidation and target values at that time.\n4. Evaluate actual tradable Binance/product prices and costs rather than only a completed chart.\n5. Add position sizing, session/holding policy and signal expiry explicitly.",
+      "Missing rules and evidence limits": "No full formula, settings, exit priority, target allocation or audited results are supplied. The you-only-need-this caption is promotional. Different Bitcoin markets and feeds may produce different signals, so the visible venue matters for replication."
+    },
+    "evidence": "Original search frame identifies VertexAlgo – Edge Signals/Vertex_Algo; subsequent headers show 15m/Binance and selected signal boxes."
+  },
+  {
+    "index": 241,
+    "title": "An interview trailer about process, statistics, relative strength, and persistence",
+    "method": "manual synthesis of the complete transcript, saved caption, and original chart evidence",
+    "sections": {
+      "What it does": "Words of Rizdom introduces Clement and promotes an interview using large competition-return claims. The substantive themes are treating trading as a business, knowing one’s statistics, tolerating failed A-plus setups, and studying stocks that hold up while the broad market falls.",
+      "How to reproduce or study it": "1. Keep a complete trade record, including failed valid setups.\n2. Review setup frequency, realized wins/losses, costs and drawdown rather than simply aiming to trade less.\n3. For the relative-strength idea, compare a stock with a declared benchmark over the same interval and identify those holding steady/rising while the benchmark falls.\n4. Use a separate entry and risk model before trading that observation.\n5. Study the full process before treating a trailer as a method. These are additional research applications of its themes.",
+      "Missing rules and evidence limits": "No full setup, timeframe, entry, stop, target or size is provided. Relative strength does not prove institutions are piling in; other flows can produce it. The 522% and over-1,000% return statements lack the full dates, costs, leverage and record within this clip and are not independently verified here."
+    },
+    "evidence": "0–40s process and competition introduction; 42–69s failed setups/relative strength; 70–102s interview/persistence themes."
+  },
+  {
+    "index": 242,
+    "title": "Visible-range volume-profile support and a rejection-candle long",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "Yoforexgold illustrates a volume-profile support area with a lower rejection and a long-position rectangle. The saved caption calls it VRVP support and rejection candle, but the silent chart does not fully define the profile threshold or confirmation geometry.",
+      "How to reproduce or study it": "1. Fix the visible chart range and profile settings before the candidate trade.\n2. Identify the highlighted lower volume/profile support reference.\n3. Observe price rejecting near that area.\n4. The illustrated long places risk below the rejection/lower region and reward toward the prior upper range.\n5. Specify whether entry is on a closing rejection, its high break, or a touch; the video leaves this open.",
+      "Missing rules and evidence limits": "A visible-range profile changes when the viewport changes, so freeze its boundaries for reproducibility. Exact value-area percentage, rows, feed, timeframe, support-node choice, stop buffer, size and target formula are absent. A high-volume area is historical activity, not proof of remaining buyers."
+    },
+    "evidence": "Original samples show the left-side profile, lower test/rejection, long rectangle and selected upward result; the caption identifies VRVP."
+  },
+  {
+    "index": 243,
+    "title": "ZynAlgo Scalper Pro-style signal and target-box advertisement",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "The reel opens an indicator selector with a ZynAlgo Scalper Pro label visible, then shows selected green/red risk/reward regions and buy/sell markers. Its statement that the indicator should not exist is promotional rhetoric.",
+      "How to reproduce or study it": "1. The selector reads ZynAlgo Scalper Pro, and the chart legend shows V4.2 [ZynAlgo]. Record its exact inputs and confirm that the selected result is the same version.\n2. Capture signals and target/stop boxes at first appearance.\n3. Distinguish generated position drawings from broker orders and account fills.\n4. Define entry, exit priority, size and expiry before testing.\n5. Include all failed and revised signals, not only the montage’s favorable regions.",
+      "Missing rules and evidence limits": "No disclosed algorithm, complete settings, timeframe policy, costs or verified result history is supplied. Synthetic-looking selected boxes are insufficient evidence of predictive accuracy. Music-derived transcript tokens do not add a method."
+    },
+    "evidence": "Original frames show the script selector, ZynAlgo labeling, and selected signal/position-box examples."
+  },
+  {
+    "index": 244,
+    "title": "Trendline V5.0 signal/cloud and multiple target levels on gold",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "ZynAlgo displays an XAUUSD fifteen-minute chart with Trendline V5.0-style labeling, colored cloud regions, entry labels and several take-profit levels. The montage alternates favorable shorts and longs without explaining the calculation.",
+      "How to reproduce or study it": "1. Identify the exact Trendline V5.0 script/version and its inputs.\n2. Record a fresh signal, cloud state, entry and all target/stop values.\n3. Define how quantity is allocated across targets and which remaining stop updates follow a fill.\n4. Use actual gold-product prices/spread and completed signal timing when evaluating.\n5. Keep every candidate and label revision in the record.",
+      "Missing rules and evidence limits": "No formula, full parameter set, stop-update policy, sizing or complete result sample supports the implied ease of trading. A cloud and multiple targets can be drawn from past prices without constituting a validated strategy."
+    },
+    "evidence": "Original samples show XAUUSD/15m, Trendline V5.0 labeling, cloud, entry, SL and multiple TP-style labels."
+  },
+  {
+    "index": 245,
+    "title": "An archived Nasdaq/Asia-session long-management recording",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "Adam Trades labels the post a slow Asia session. The chart recording shows a lower-zone long/recovery, upside sell-limit/target-style controls, stop/position adjustments and changing unrealized P&L. It is a trade-management recap rather than a full explanation of how the setup was selected.",
+      "How to reproduce or study it": "1. Preserve the historical chart/feed and session. A visible timestamp is September 30, 2026, with UTC−4/ETH on the chart, so do not treat the scene as current Nasdaq guidance.\n2. Identify the lower reaction region and long entry shown before the recovery.\n3. Track actual order quantities, protective levels and partial exits separately from analysis rectangles.\n4. The upper sell-limit controls are consistent with reducing/exiting a long, not automatically a new independent short.\n5. Reconcile fills and final closed P&L before claiming the displayed unrealized gains were realized.",
+      "Missing rules and evidence limits": "The exact instrument contract, setup logic, timeframe hierarchy, initial stop rule, sizing budget and complete account ledger are not established. Dollar figures change as size and price change. The accelerated screen sequence cannot by itself verify net results or a repeatable Asia-session edge."
+    },
+    "evidence": "Original samples across 0–25s show lower entry/recovery, upper sell-limit controls, changing position/P&L, and the September 30 historical timestamp."
+  }
+]

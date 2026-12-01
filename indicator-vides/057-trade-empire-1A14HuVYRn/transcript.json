@@ -1,0 +1,633 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:01:21.734564+00:00",
+  "language": "en",
+  "language_probability": 0.9997166991233826,
+  "duration": 290.831375,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.72,
+      "text": "After testing over 500 different indicators across every market condition, this momentum",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 4.72,
+      "end": 8.56,
+      "text": "based candle coloring system has the highest accuracy I've ever seen.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 8.56,
+      "end": 13.8,
+      "text": "It uses pivot levels and ATR volatility to determine exact momentum states, then colors",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 13.8,
+      "end": 18.08,
+      "text": "your candles accordingly, green for buy zones, red for sell zones, orange for stay out.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 18.08,
+      "end": 21.72,
+      "text": "And in this video I'm going to break down exactly how this works and give you the",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 21.72,
+      "end": 24.44,
+      "text": "precision timing strategy that makes it so accurate.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 24.44,
+      "end": 25.44,
+      "text": "Let's get into it.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 25.44,
+      "end": 28.32,
+      "text": "To add this indicator to your chart, first head over to Trading View and pull",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 28.32,
+      "end": 29.52,
+      "text": "up any market you want.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 29.52,
+      "end": 35.2,
+      "text": "I'm using the 15 minute timeframe on GBPJPY, but this works on any market, any timeframe.",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 35.2,
+      "end": 38.08,
+      "text": "Click on indicators and type in step channel momentum trend.",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 38.08,
+      "end": 39.72,
+      "text": "Make sure you select the one by chart prime.",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 39.72,
+      "end": 42.34,
+      "text": "Now this isn't just another trend indicator you're familiar with.",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 42.34,
+      "end": 46.24,
+      "text": "What makes this the most accurate indicator I've seen is its structural midline approach.",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 46.24,
+      "end": 49.64,
+      "text": "Instead of using smooth moving averages that lag, it calculates the midline as",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 49.64,
+      "end": 53.52,
+      "text": "the average of the most recent confirmed pivot high and pivot low, thus creating",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 53.52,
+      "end": 58.08,
+      "text": "a step like horizontal line that only updates when new structural shifts are confirmed,",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 58.08,
+      "end": 59.08,
+      "text": "eliminating lag completely.",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 59.08,
+      "end": 64.02,
+      "text": "And around this structural midline, the indicator builds dynamic ATR-based bands that expand",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 64.02,
+      "end": 65.5,
+      "text": "and contract with volatility.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 65.5,
+      "end": 69.5,
+      "text": "So when price is above the upper band, candles turn green, indicating strong bullish momentum.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 69.5,
+      "end": 73.5,
+      "text": "But when price is below the lower band, candles turn red, showing strong bearish momentum.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 73.5,
+      "end": 76.9,
+      "text": "Now when price is between the bands, candles turn orange, warning you to stay out because",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 76.9,
+      "end": 78.74,
+      "text": "there's no real directional momentum.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 78.74,
+      "end": 81.74,
+      "text": "It's like having market conditions color coded for instant recognition.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 81.74,
+      "end": 85.3,
+      "text": "Most traders struggle because they rely on random signals without a clear system.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 85.3,
+      "end": 87.94,
+      "text": "That's why we focus on structured strategies and automation.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 87.94,
+      "end": 92.3,
+      "text": "So you can study how these tools work step by step, without guesswork or emotions.",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 92.3,
+      "end": 95.74,
+      "text": "If you want to learn more and see exactly how these strategies are applied in real market",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 95.74,
+      "end": 97.86,
+      "text": "conditions, click the first link in the description.",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 97.86,
+      "end": 101.62,
+      "text": "Now to get the most accurate signals possible with it, let's get your settings right.",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 101.62,
+      "end": 104.06,
+      "text": "Double click on the indicator to access the settings panel.",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 104.06,
+      "end": 106.62,
+      "text": "Set your pivot length to 10 for most time frames.",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 106.62,
+      "end": 110.42,
+      "text": "This controls how the algorithm identifies swing highs and lows for the structural",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 110.42,
+      "end": 111.42,
+      "text": "midline.",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 111.42,
+      "end": 114.54,
+      "text": "Lower values make it more responsive, but can create noise, while higher values",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 114.54,
+      "end": 116.4,
+      "text": "are smoother but slower to react.",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 116.4,
+      "end": 121.44,
+      "text": "For the ATR period, use 200 as this longer period ensures the volatility bands adapt gradually",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 121.44,
+      "end": 124.58,
+      "text": "to market conditions, without being overly sensitive to short term spikes.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 124.58,
+      "end": 127.8,
+      "text": "For the multiplier, which determines the distance of the momentum bands from the structural",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 127.8,
+      "end": 130.4,
+      "text": "midline, I recommend you set it to 0.6.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 130.4,
+      "end": 134.5,
+      "text": "Under the Style tab, make sure candle coloring is enabled for the body, wick, and border.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 134.5,
+      "end": 137.6,
+      "text": "This ensures complete visual clarity when momentum states change.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 137.6,
+      "end": 141.44,
+      "text": "Finally, enable the momentum state label so you can see momentum up, momentum down,",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 141.44,
+      "end": 143.52,
+      "text": "or range displayed at the current candle.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 143.52,
+      "end": 144.92,
+      "text": "Once that's done, click OK.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 144.92,
+      "end": 147.38,
+      "text": "Now let's put it all together into a complete trading system.",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 147.38,
+      "end": 149.46,
+      "text": "For long entries, wait for candles to turn green.",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 149.46,
+      "end": 153.36,
+      "text": "A signal that price has broken above the upper momentum band with confirmed bullish pressure.",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 153.36,
+      "end": 155.58,
+      "text": "But don't enter immediately on the first green candle.",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 155.58,
+      "end": 159.86,
+      "text": "You want to wait for the momentum to sustain for at least 2 to 3 consecutive green candles,",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 159.86,
+      "end": 162.74,
+      "text": "as this confirms the breakout is genuine and not a false signal.",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 162.74,
+      "end": 165.22,
+      "text": "The structural midline acts as your dynamic support level.",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 165.22,
+      "end": 168.18,
+      "text": "In strong uptrends, price rarely closes below this line.",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 168.18,
+      "end": 171.46,
+      "text": "For short entries, wait for sustained red candles showing price below the lower",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 171.46,
+      "end": 173.54,
+      "text": "momentum band with confirmed bearish pressure.",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 173.54,
+      "end": 177.74,
+      "text": "Again, wait for two to three consecutive red candles to confirm the momentum shift.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 177.74,
+      "end": 180.74,
+      "text": "The beauty of this system is the visual clarity, not guesswork.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 180.74,
+      "end": 183.98,
+      "text": "Green means buy zone, red means sell zone, orange means stay out.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 183.98,
+      "end": 186.38,
+      "text": "Now knowing when to enter is just a piece of the puzzle.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 186.38,
+      "end": 190.18,
+      "text": "You also need to know exactly when to exit and the step channel provides crystal clear",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 190.18,
+      "end": 191.18,
+      "text": "exit signals.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 191.18,
+      "end": 195.46,
+      "text": "For long positions, watch for the first orange candle after a series of green candles.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 195.46,
+      "end": 199.54,
+      "text": "This indicates momentum is fading and it's time to take profits or tighten stops.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 199.54,
+      "end": 204.1,
+      "text": "No, if candles turn red, exit immediately as momentum has shifted against your position.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 204.1,
+      "end": 209.1,
+      "text": "For short positions, the first orange candle after red momentum signals potential exhaustion",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 209.1,
+      "end": 210.38,
+      "text": "of the bearish move.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 210.38,
+      "end": 215.5,
+      "text": "Red to orange transitions often mark the end of strong directional moves before ranging",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 215.5,
+      "end": 216.82,
+      "text": "conditions begin.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 216.82,
+      "end": 219.38,
+      "text": "Before I show you the next strategy, remember this.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 219.38,
+      "end": 223.26,
+      "text": "Learning indicators is one thing, but applying them within a structured process is what",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 223.26,
+      "end": 224.26,
+      "text": "really matters.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 224.26,
+      "end": 228.3,
+      "text": "That's exactly why we've created a place where you can review these strategies.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 228.3,
+      "end": 232.46,
+      "text": "live examples and study them in real market conditions. Just click the first link in the",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.073
+    },
+    {
+      "start": 232.46,
+      "end": 236.46,
+      "text": "description whenever you're ready to explore further. Now, different markets require specific",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.073
+    },
+    {
+      "start": 236.46,
+      "end": 241.26,
+      "text": "optimizations for maximum visual accuracy. For scalping, 1-5 minute charts. Set pivot",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.073
+    },
+    {
+      "start": 241.26,
+      "end": 246.14,
+      "text": "length to 5 and multiplier to 0.4. Scalping requires maximum responsiveness to catch",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.073
+    },
+    {
+      "start": 246.14,
+      "end": 251.42,
+      "text": "quick momentum shifts. Keep ATR period at 100 for faster adaptation to intraday volatility.",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.073
+    },
+    {
+      "start": 251.42,
+      "end": 255.74,
+      "text": "For swing trading, daily charts. Use pivot length 20 and multiplier 0.8.",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.073
+    },
+    {
+      "start": 255.74,
+      "end": 259.34,
+      "text": "swing trading benefits from smoother signals that filter out short-term noise.",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.244
+    },
+    {
+      "start": 259.34,
+      "end": 263.5,
+      "text": "Increase ATR period to 300 for more stable momentum bands.",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.244
+    },
+    {
+      "start": 263.5,
+      "end": 267.9,
+      "text": "For 4x, set pivot length to 12 and multiplier 0.5 for major pairs.",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.244
+    },
+    {
+      "start": 267.9,
+      "end": 270.7,
+      "text": "4x markets have unique session-based momentum patterns.",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.244
+    },
+    {
+      "start": 270.7,
+      "end": 273.74,
+      "text": "For crypto, use pivot length 8 and multiplier 0.3.",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.244
+    },
+    {
+      "start": 273.74,
+      "end": 278.46,
+      "text": "Crypto's extreme volatility requires more sensitive settings to catch momentum shifts early.",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.244
+    },
+    {
+      "start": 278.46,
+      "end": 281.66,
+      "text": "For stocks, set pivot length 15 and multiplier 0.7.",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.244
+    },
+    {
+      "start": 281.66,
+      "end": 284.46,
+      "text": "Stocks trend more consistently, allowing for balanced settings.",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.244
+    },
+    {
+      "start": 284.46,
+      "end": 288.3,
+      "text": "The key is matching the sensitivity to your timeframe and market characteristics for optimal",
+      "avg_logprob": -0.192,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 288.3,
+      "end": 290.62,
+      "text": "visual feedback. Thanks for watching and I'll see you in the next one.",
+      "avg_logprob": -0.192,
+      "no_speech_prob": 0.017
+    }
+  ]
+}

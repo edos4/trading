@@ -1,0 +1,202 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 4.24,
+      "frame": "01-0004.24s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 8.47,
+      "frame": "02-0008.47s.jpg",
+      "lines": [
+        {
+          "text": "D",
+          "confidence": 0.8981
+        },
+        {
+          "text": "Indicators",
+          "confidence": 0.8435
+        },
+        {
+          "text": "oo au",
+          "confidence": 0.7024
+        },
+        {
+          "text": "panese Yen-1D-FXCM 0142.417 Hi42",
+          "confidence": 0.8058
+        },
+        {
+          "text": "‘|",
+          "confidence": 0.5624
+        }
+      ]
+    },
+    {
+      "seconds": 12.71,
+      "frame": "03-0012.71s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 16.94,
+      "frame": "04-0016.94s.jpg",
+      "lines": [
+        {
+          "text": "5 seconds",
+          "confidence": 0.9638
+        },
+        {
+          "text": "10 seconds",
+          "confidence": 0.9652
+        },
+        {
+          "text": "15 seconds",
+          "confidence": 0.9605
+        },
+        {
+          "text": "30 seconds",
+          "confidence": 0.9691
+        },
+        {
+          "text": "45 seconds",
+          "confidence": 0.9661
+        },
+        {
+          "text": "1 minute",
+          "confidence": 0.9502
+        },
+        {
+          "text": "2 minutes",
+          "confidence": 0.9653
+        },
+        {
+          "text": "3 minutes",
+          "confidence": 0.9567
+        },
+        {
+          "text": "4 minutes",
+          "confidence": 0.9616
+        },
+        {
+          "text": "5 minutes",
+          "confidence": 0.9656
+        },
+        {
+          "text": "9 minutes",
+          "confidence": 0.968
+        },
+        {
+          "text": "10 minutes",
+          "confidence": 0.9657
+        },
+        {
+          "text": "oo",
+          "confidence": 0.6026
+        },
+        {
+          "text": "25 minutes",
+          "confidence": 0.9602
+        },
+        {
+          "text": "30 minutes",
+          "confidence": 0.9559
+        },
+        {
+          "text": "45 minutes",
+          "confidence": 0.9674
+        }
+      ]
+    },
+    {
+      "seconds": 21.18,
+      "frame": "05-0021.18s.jpg",
+      "lines": [
+        {
+          "text": "96:37",
+          "confidence": 0.7208
+        },
+        {
+          "text": "93.18",
+          "confidence": 0.7754
+        },
+        {
+          "text": "92.72",
+          "confidence": 0.7562
+        }
+      ]
+    },
+    {
+      "seconds": 25.41,
+      "frame": "06-0025.41s.jpg",
+      "lines": [
+        {
+          "text": "-",
+          "confidence": 0.8737
+        },
+        {
+          "text": "fi",
+          "confidence": 0.7626
+        }
+      ]
+    },
+    {
+      "seconds": 29.65,
+      "frame": "07-0029.65s.jpg",
+      "lines": [
+        {
+          "text": "Indicators, Metrics & Strat",
+          "confidence": 0.9481
+        },
+        {
+          "text": "ict seek & destroy",
+          "confidence": 0.9498
+        },
+        {
+          "text": "Favorites",
+          "confidence": 0.9669
+        },
+        {
+          "text": "COMM",
+          "confidence": 0.9135
+        },
+        {
+          "text": "fe)",
+          "confidence": 0.6943
+        },
+        {
+          "text": "ICTS",
+          "confidence": 0.8404
+        },
+        {
+          "text": "Personal",
+          "confidence": 0.9667
+        },
+        {
+          "text": "“na Technicals",
+          "confidence": 0.5803
+        },
+        {
+          "text": "di] Financials",
+          "confidence": 0.6708
+        },
+        {
+          "text": "A",
+          "confidence": 0.9479
+        },
+        {
+          "text": "Community",
+          "confidence": 0.9651
+        },
+        {
+          "text": "Invite-only",
+          "confidence": 0.9051
+        }
+      ]
+    }
+  ]
+}

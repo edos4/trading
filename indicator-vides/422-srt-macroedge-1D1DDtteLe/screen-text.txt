@@ -1,0 +1,50 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+BREAKDOWN
+|
+|
+This
+
+[3.79s frame 01-0003.79s.jpg]
+BREAKDOWN
+4,
+|
+|
+strategy
+
+[7.58s frame 02-0007.58s.jpg]
+BREAKDOWN
+\
+|
+ik
+| im
+
+[11.36s frame 03-0011.36s.jpg]
+|
+
+[15.15s frame 04-0015.15s.jpg]
+BREAKDOWN
+|
+|
+=
+|
+i
+
+[18.94s frame 05-0018.94s.jpg]
+BREAKDOWN
+|
+|
+by
+
+[22.73s frame 06-0022.73s.jpg]
+BREAKDOWN
+|
+\
+
+[26.52s frame 07-0026.52s.jpg]
+BREAKDOWN
+=
+|
+\
+} i

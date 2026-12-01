@@ -1,0 +1,1217 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "2m",
+          "confidence": 0.7909
+        },
+        {
+          "text": "15m",
+          "confidence": 0.9258
+        },
+        {
+          "text": "2h",
+          "confidence": 0.965
+        },
+        {
+          "text": "4h",
+          "confidence": 0.9678
+        },
+        {
+          "text": "ID",
+          "confidence": 0.8569
+        },
+        {
+          "text": "IW",
+          "confidence": 0.6743
+        },
+        {
+          "text": "00 Charts v",
+          "confidence": 0.925
+        },
+        {
+          "text": "/",
+          "confidence": 0.9087
+        },
+        {
+          "text": "® XAUUSD am",
+          "confidence": 0.8501
+        },
+        {
+          "text": "A",
+          "confidence": 0.9294
+        },
+        {
+          "text": "0: 4,4",
+          "confidence": 0.9095
+        },
+        {
+          "text": "44",
+          "confidence": 0.9336
+        },
+        {
+          "text": "4",
+          "confidence": 0.9694
+        },
+        {
+          "text": "4",
+          "confidence": 0.8379
+        },
+        {
+          "text": "4",
+          "confidence": 0.97
+        },
+        {
+          "text": ">",
+          "confidence": 0.6766
+        },
+        {
+          "text": "E",
+          "confidence": 0.8788
+        },
+        {
+          "text": "ONE",
+          "confidence": 0.9138
+        },
+        {
+          "text": "USD",
+          "confidence": 0.9584
+        },
+        {
+          "text": "1Hr",
+          "confidence": 0.903
+        },
+        {
+          "text": "f",
+          "confidence": 0.7948
+        },
+        {
+          "text": "Target 1",
+          "confidence": 0.8031
+        },
+        {
+          "text": "(\")",
+          "confidence": 0.5804
+        },
+        {
+          "text": "12:30",
+          "confidence": 0.9668
+        },
+        {
+          "text": "29",
+          "confidence": 0.9659
+        },
+        {
+          "text": "1",
+          "confidence": 0.9654
+        },
+        {
+          "text": "30",
+          "confidence": 0.9684
+        },
+        {
+          "text": "Sep",
+          "confidence": 0.949
+        },
+        {
+          "text": "12:30",
+          "confidence": 0.9663
+        },
+        {
+          "text": "12:30",
+          "confidence": 0.9689
+        },
+        {
+          "text": "A",
+          "confidence": 0.655
+        },
+        {
+          "text": "1D",
+          "confidence": 0.8607
+        },
+        {
+          "text": "§D",
+          "confidence": 0.8664
+        },
+        {
+          "text": "IM",
+          "confidence": 0.9515
+        },
+        {
+          "text": "3M",
+          "confidence": 0.9604
+        },
+        {
+          "text": "6M",
+          "confidence": 0.9271
+        },
+        {
+          "text": "Y",
+          "confidence": 0.909
+        },
+        {
+          "text": "A",
+          "confidence": 0.9645
+        },
+        {
+          "text": "10:16:17",
+          "confidence": 0.9602
+        }
+      ]
+    },
+    {
+      "seconds": 2.93,
+      "frame": "01-0002.93s.jpg",
+      "lines": [
+        {
+          "text": "lh v",
+          "confidence": 0.852
+        },
+        {
+          "text": "Im",
+          "confidence": 0.9455
+        },
+        {
+          "text": "om",
+          "confidence": 0.8783
+        },
+        {
+          "text": "m",
+          "confidence": 0.6907
+        },
+        {
+          "text": "15m",
+          "confidence": 0.9456
+        },
+        {
+          "text": "2h",
+          "confidence": 0.9697
+        },
+        {
+          "text": "4h",
+          "confidence": 0.9678
+        },
+        {
+          "text": "ID",
+          "confidence": 0.8346
+        },
+        {
+          "text": "W",
+          "confidence": 0.7968
+        },
+        {
+          "text": "® XAUUSD",
+          "confidence": 0.8964
+        },
+        {
+          "text": "OO Charts v",
+          "confidence": 0.842
+        },
+        {
+          "text": "/",
+          "confidence": 0.912
+        },
+        {
+          "text": "44",
+          "confidence": 0.9621
+        },
+        {
+          "text": "44",
+          "confidence": 0.8802
+        },
+        {
+          "text": "2",
+          "confidence": 0.8492
+        },
+        {
+          "text": "L",
+          "confidence": 0.7648
+        },
+        {
+          "text": "2.",
+          "confidence": 0.9033
+        },
+        {
+          "text": "2.2",
+          "confidence": 0.9221
+        },
+        {
+          "text": ">",
+          "confidence": 0.7601
+        },
+        {
+          "text": "1Hr",
+          "confidence": 0.8881
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.7395
+        },
+        {
+          "text": ">",
+          "confidence": 0.6076
+        },
+        {
+          "text": "Sep",
+          "confidence": 0.9524
+        },
+        {
+          "text": "12:30",
+          "confidence": 0.9695
+        },
+        {
+          "text": "12:30",
+          "confidence": 0.9689
+        },
+        {
+          "text": "ID",
+          "confidence": 0.9527
+        },
+        {
+          "text": "D",
+          "confidence": 0.6813
+        },
+        {
+          "text": "IM",
+          "confidence": 0.9468
+        },
+        {
+          "text": "3M",
+          "confidence": 0.9512
+        },
+        {
+          "text": "M",
+          "confidence": 0.7788
+        },
+        {
+          "text": "Y",
+          "confidence": 0.9137
+        },
+        {
+          "text": "A",
+          "confidence": 0.964
+        },
+        {
+          "text": "TC+",
+          "confidence": 0.7955
+        },
+        {
+          "text": "To",
+          "confidence": 0.9697
+        }
+      ]
+    },
+    {
+      "seconds": 5.86,
+      "frame": "02-0005.86s.jpg",
+      "lines": [
+        {
+          "text": "lh v",
+          "confidence": 0.8452
+        },
+        {
+          "text": "Im",
+          "confidence": 0.9483
+        },
+        {
+          "text": "om",
+          "confidence": 0.9433
+        },
+        {
+          "text": "2m",
+          "confidence": 0.69
+        },
+        {
+          "text": "15m",
+          "confidence": 0.9491
+        },
+        {
+          "text": "|",
+          "confidence": 0.5725
+        },
+        {
+          "text": "2h",
+          "confidence": 0.8965
+        },
+        {
+          "text": "4h",
+          "confidence": 0.9687
+        },
+        {
+          "text": "ID",
+          "confidence": 0.8548
+        },
+        {
+          "text": "l",
+          "confidence": 0.5615
+        },
+        {
+          "text": "® XAUUSD",
+          "confidence": 0.9075
+        },
+        {
+          "text": "O00 Charts v",
+          "confidence": 0.8095
+        },
+        {
+          "text": "/",
+          "confidence": 0.9055
+        },
+        {
+          "text": "44",
+          "confidence": 0.9508
+        },
+        {
+          "text": "4,44",
+          "confidence": 0.9233
+        },
+        {
+          "text": "44",
+          "confidence": 0.9648
+        },
+        {
+          "text": "3",
+          "confidence": 0.969
+        },
+        {
+          "text": "2",
+          "confidence": 0.8895
+        },
+        {
+          "text": ">",
+          "confidence": 0.8029
+        },
+        {
+          "text": "1Hr",
+          "confidence": 0.8925
+        },
+        {
+          "text": ")",
+          "confidence": 0.6222
+        },
+        {
+          "text": "12:30",
+          "confidence": 0.9695
+        },
+        {
+          "text": "12:30",
+          "confidence": 0.9692
+        },
+        {
+          "text": "31 130",
+          "confidence": 0.6654
+        },
+        {
+          "text": "ID",
+          "confidence": 0.9524
+        },
+        {
+          "text": "5D",
+          "confidence": 0.9222
+        },
+        {
+          "text": "IM",
+          "confidence": 0.957
+        },
+        {
+          "text": "3M",
+          "confidence": 0.96
+        },
+        {
+          "text": "M",
+          "confidence": 0.7823
+        },
+        {
+          "text": "Y",
+          "confidence": 0.9175
+        },
+        {
+          "text": "A",
+          "confidence": 0.9643
+        },
+        {
+          "text": "10:14",
+          "confidence": 0.887
+        }
+      ]
+    },
+    {
+      "seconds": 8.79,
+      "frame": "03-0008.79s.jpg",
+      "lines": [
+        {
+          "text": "lh v",
+          "confidence": 0.8535
+        },
+        {
+          "text": "Im",
+          "confidence": 0.9483
+        },
+        {
+          "text": "3m",
+          "confidence": 0.966
+        },
+        {
+          "text": "5m",
+          "confidence": 0.9571
+        },
+        {
+          "text": "15m",
+          "confidence": 0.9491
+        },
+        {
+          "text": "|",
+          "confidence": 0.5725
+        },
+        {
+          "text": "2h",
+          "confidence": 0.9696
+        },
+        {
+          "text": "4h",
+          "confidence": 0.9687
+        },
+        {
+          "text": "ID",
+          "confidence": 0.8548
+        },
+        {
+          "text": "® XAUUSD",
+          "confidence": 0.9044
+        },
+        {
+          "text": "IW Charts",
+          "confidence": 0.6414
+        },
+        {
+          "text": "4,44",
+          "confidence": 0.9118
+        },
+        {
+          "text": "4,441.74",
+          "confidence": 0.7835
+        },
+        {
+          "text": "4",
+          "confidence": 0.8343
+        },
+        {
+          "text": "2.",
+          "confidence": 0.6826
+        },
+        {
+          "text": "45",
+          "confidence": 0.9669
+        },
+        {
+          "text": "2.2",
+          "confidence": 0.8842
+        },
+        {
+          "text": "1Hr",
+          "confidence": 0.8916
+        },
+        {
+          "text": "bri",
+          "confidence": 0.5654
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6116
+        },
+        {
+          "text": "i|",
+          "confidence": 0.5828
+        },
+        {
+          "text": "’",
+          "confidence": 0.597
+        },
+        {
+          "text": "\\|",
+          "confidence": 0.6989
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.7066
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9564
+        },
+        {
+          "text": "+t",
+          "confidence": 0.6542
+        },
+        {
+          "text": "29",
+          "confidence": 0.9621
+        },
+        {
+          "text": "12:30",
+          "confidence": 0.9667
+        },
+        {
+          "text": "sp 26183",
+          "confidence": 0.588
+        },
+        {
+          "text": "ID",
+          "confidence": 0.9524
+        },
+        {
+          "text": "IM",
+          "confidence": 0.957
+        },
+        {
+          "text": "3M",
+          "confidence": 0.9627
+        },
+        {
+          "text": "6M",
+          "confidence": 0.9474
+        },
+        {
+          "text": "Y",
+          "confidence": 0.9175
+        },
+        {
+          "text": "5Y",
+          "confidence": 0.9034
+        },
+        {
+          "text": "A",
+          "confidence": 0.9648
+        },
+        {
+          "text": "10:14:25",
+          "confidence": 0.9663
+        },
+        {
+          "text": "UTC+05:30",
+          "confidence": 0.8969
+        },
+        {
+          "text": "GoTo",
+          "confidence": 0.9541
+        }
+      ]
+    },
+    {
+      "seconds": 11.72,
+      "frame": "04-0011.72s.jpg",
+      "lines": [
+        {
+          "text": "® XAUUSD Im 3m 5m 2h 4h ID W OO charts v",
+          "confidence": 0.8104
+        },
+        {
+          "text": "4,44",
+          "confidence": 0.9392
+        },
+        {
+          "text": "44",
+          "confidence": 0.9512
+        },
+        {
+          "text": "4,44",
+          "confidence": 0.752
+        },
+        {
+          "text": "444",
+          "confidence": 0.9373
+        },
+        {
+          "text": ">",
+          "confidence": 0.6516
+        },
+        {
+          "text": "ONE",
+          "confidence": 0.9238
+        },
+        {
+          "text": "C",
+          "confidence": 0.9232
+        },
+        {
+          "text": "1Hr",
+          "confidence": 0.8935
+        },
+        {
+          "text": "Supply OB",
+          "confidence": 0.9622
+        },
+        {
+          "text": "|",
+          "confidence": 0.8068
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.8063
+        },
+        {
+          "text": "+ Bos",
+          "confidence": 0.7564
+        },
+        {
+          "text": "Target |",
+          "confidence": 0.852
+        },
+        {
+          "text": ">",
+          "confidence": 0.7411
+        },
+        {
+          "text": "12:30",
+          "confidence": 0.9682
+        },
+        {
+          "text": "29",
+          "confidence": 0.9664
+        },
+        {
+          "text": "12:30",
+          "confidence": 0.9671
+        },
+        {
+          "text": "12:30",
+          "confidence": 0.9682
+        },
+        {
+          "text": "ie",
+          "confidence": 0.6163
+        },
+        {
+          "text": "A",
+          "confidence": 0.7492
+        },
+        {
+          "text": "ID",
+          "confidence": 0.9485
+        },
+        {
+          "text": "5D",
+          "confidence": 0.6573
+        },
+        {
+          "text": "6D",
+          "confidence": 0.7063
+        },
+        {
+          "text": "IM",
+          "confidence": 0.9554
+        },
+        {
+          "text": "3M",
+          "confidence": 0.9615
+        },
+        {
+          "text": "6M",
+          "confidence": 0.9579
+        },
+        {
+          "text": "Y",
+          "confidence": 0.9132
+        },
+        {
+          "text": "5Y",
+          "confidence": 0.7603
+        },
+        {
+          "text": "A",
+          "confidence": 0.9648
+        },
+        {
+          "text": "10:15:56 (UTC+",
+          "confidence": 0.9181
+        },
+        {
+          "text": "GoTo.",
+          "confidence": 0.9654
+        }
+      ]
+    },
+    {
+      "seconds": 14.65,
+      "frame": "05-0014.65s.jpg",
+      "lines": [
+        {
+          "text": "5m",
+          "confidence": 0.9586
+        },
+        {
+          "text": "15m",
+          "confidence": 0.9491
+        },
+        {
+          "text": "2h",
+          "confidence": 0.9511
+        },
+        {
+          "text": "4h",
+          "confidence": 0.9682
+        },
+        {
+          "text": "ID",
+          "confidence": 0.7801
+        },
+        {
+          "text": "® Im 3m",
+          "confidence": 0.8329
+        },
+        {
+          "text": "Iw charts v",
+          "confidence": 0.8213
+        },
+        {
+          "text": "44",
+          "confidence": 0.9619
+        },
+        {
+          "text": "4,449.13",
+          "confidence": 0.935
+        },
+        {
+          "text": "é",
+          "confidence": 0.6737
+        },
+        {
+          "text": "> 06",
+          "confidence": 0.5828
+        },
+        {
+          "text": "ONE",
+          "confidence": 0.9238
+        },
+        {
+          "text": "4,455.98 L: 4,446.25",
+          "confidence": 0.8271
+        },
+        {
+          "text": "2",
+          "confidence": 0.7028
+        },
+        {
+          "text": "1Hr",
+          "confidence": 0.8906
+        },
+        {
+          "text": "Stop: 15.63 (0.35%), Amount: 750",
+          "confidence": 0.9518
+        },
+        {
+          "text": "Risk/Return: 3.78",
+          "confidence": 0.8765
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.7421
+        },
+        {
+          "text": "0S",
+          "confidence": 0.6825
+        },
+        {
+          "text": "12:30",
+          "confidence": 0.9682
+        },
+        {
+          "text": "29",
+          "confidence": 0.9308
+        },
+        {
+          "text": "12:30",
+          "confidence": 0.9671
+        },
+        {
+          "text": "Z",
+          "confidence": 0.566
+        },
+        {
+          "text": "12:30",
+          "confidence": 0.968
+        },
+        {
+          "text": "12:30",
+          "confidence": 0.873
+        },
+        {
+          "text": "ID",
+          "confidence": 0.9485
+        },
+        {
+          "text": "5D",
+          "confidence": 0.6573
+        },
+        {
+          "text": "15D",
+          "confidence": 0.8622
+        },
+        {
+          "text": "IM",
+          "confidence": 0.9526
+        },
+        {
+          "text": "3M",
+          "confidence": 0.9613
+        },
+        {
+          "text": "6M",
+          "confidence": 0.9536
+        },
+        {
+          "text": "Y",
+          "confidence": 0.9132
+        },
+        {
+          "text": "5Y",
+          "confidence": 0.9125
+        },
+        {
+          "text": "A",
+          "confidence": 0.9647
+        },
+        {
+          "text": "10:16:04 (UTC+05:30",
+          "confidence": 0.9186
+        },
+        {
+          "text": "GoTo",
+          "confidence": 0.9026
+        }
+      ]
+    },
+    {
+      "seconds": 17.59,
+      "frame": "06-0017.59s.jpg",
+      "lines": [
+        {
+          "text": "5m",
+          "confidence": 0.9556
+        },
+        {
+          "text": "15m",
+          "confidence": 0.947
+        },
+        {
+          "text": "2h",
+          "confidence": 0.9619
+        },
+        {
+          "text": "4h",
+          "confidence": 0.968
+        },
+        {
+          "text": "ID",
+          "confidence": 0.8218
+        },
+        {
+          "text": "IW Charts v j",
+          "confidence": 0.8109
+        },
+        {
+          "text": "® XAUUSD am",
+          "confidence": 0.8247
+        },
+        {
+          "text": "444414",
+          "confidence": 0.6533
+        },
+        {
+          "text": "AA",
+          "confidence": 0.7356
+        },
+        {
+          "text": "(",
+          "confidence": 0.8504
+        },
+        {
+          "text": "44",
+          "confidence": 0.9409
+        },
+        {
+          "text": "K",
+          "confidence": 0.8757
+        },
+        {
+          "text": "> 06",
+          "confidence": 0.6418
+        },
+        {
+          "text": "ONE",
+          "confidence": 0.9456
+        },
+        {
+          "text": "0: 4,443.14",
+          "confidence": 0.8277
+        },
+        {
+          "text": "L",
+          "confidence": 0.7443
+        },
+        {
+          "text": "1Hr",
+          "confidence": 0.8988
+        },
+        {
+          "text": "|",
+          "confidence": 0.7213
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.8307
+        },
+        {
+          "text": "i}",
+          "confidence": 0.5573
+        },
+        {
+          "text": "Target 1",
+          "confidence": 0.8349
+        },
+        {
+          "text": "12:30",
+          "confidence": 0.9676
+        },
+        {
+          "text": "29",
+          "confidence": 0.9453
+        },
+        {
+          "text": "12:30",
+          "confidence": 0.9668
+        },
+        {
+          "text": "Sep",
+          "confidence": 0.9475
+        },
+        {
+          "text": "12:30",
+          "confidence": 0.9668
+        },
+        {
+          "text": "12:30",
+          "confidence": 0.969
+        },
+        {
+          "text": "A",
+          "confidence": 0.6101
+        },
+        {
+          "text": "ID",
+          "confidence": 0.952
+        },
+        {
+          "text": "5D",
+          "confidence": 0.5706
+        },
+        {
+          "text": "15D",
+          "confidence": 0.8968
+        },
+        {
+          "text": "IM",
+          "confidence": 0.9561
+        },
+        {
+          "text": "3M",
+          "confidence": 0.962
+        },
+        {
+          "text": "6M",
+          "confidence": 0.951
+        },
+        {
+          "text": "Y",
+          "confidence": 0.9064
+        },
+        {
+          "text": "A",
+          "confidence": 0.9615
+        },
+        {
+          "text": "10:16:11",
+          "confidence": 0.8148
+        },
+        {
+          "text": "5:3",
+          "confidence": 0.62
+        },
+        {
+          "text": "GoTo.",
+          "confidence": 0.9306
+        }
+      ]
+    },
+    {
+      "seconds": 20.52,
+      "frame": "07-0020.52s.jpg",
+      "lines": [
+        {
+          "text": "5m",
+          "confidence": 0.9634
+        },
+        {
+          "text": "15m",
+          "confidence": 0.9484
+        },
+        {
+          "text": "2h",
+          "confidence": 0.967
+        },
+        {
+          "text": "4h",
+          "confidence": 0.9675
+        },
+        {
+          "text": "ID",
+          "confidence": 0.6401
+        },
+        {
+          "text": "IW charts v F",
+          "confidence": 0.7556
+        },
+        {
+          "text": "® XAUUSD Im 3m",
+          "confidence": 0.7442
+        },
+        {
+          "text": "44",
+          "confidence": 0.9466
+        },
+        {
+          "text": "44",
+          "confidence": 0.9555
+        },
+        {
+          "text": "4",
+          "confidence": 0.97
+        },
+        {
+          "text": "4",
+          "confidence": 0.9702
+        },
+        {
+          "text": "4",
+          "confidence": 0.9701
+        },
+        {
+          "text": ">",
+          "confidence": 0.6349
+        },
+        {
+          "text": "88 L",
+          "confidence": 0.9072
+        },
+        {
+          "text": "369.1",
+          "confidence": 0.9101
+        },
+        {
+          "text": "1Hr",
+          "confidence": 0.8979
+        },
+        {
+          "text": "|",
+          "confidence": 0.7418
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.7669
+        },
+        {
+          "text": "OS",
+          "confidence": 0.5871
+        },
+        {
+          "text": "i}",
+          "confidence": 0.5861
+        },
+        {
+          "text": "Target 1",
+          "confidence": 0.8155
+        },
+        {
+          "text": "(\")",
+          "confidence": 0.5714
+        },
+        {
+          "text": "12:30",
+          "confidence": 0.9686
+        },
+        {
+          "text": "29",
+          "confidence": 0.9196
+        },
+        {
+          "text": "12:30",
+          "confidence": 0.9613
+        },
+        {
+          "text": "Sep",
+          "confidence": 0.9416
+        },
+        {
+          "text": "12:30",
+          "confidence": 0.9659
+        },
+        {
+          "text": "12:30",
+          "confidence": 0.9686
+        },
+        {
+          "text": "A",
+          "confidence": 0.6105
+        },
+        {
+          "text": "1D",
+          "confidence": 0.8409
+        },
+        {
+          "text": "§D",
+          "confidence": 0.87
+        },
+        {
+          "text": "15D",
+          "confidence": 0.8345
+        },
+        {
+          "text": "IM",
+          "confidence": 0.9544
+        },
+        {
+          "text": "3M",
+          "confidence": 0.9601
+        },
+        {
+          "text": "6M",
+          "confidence": 0.9041
+        },
+        {
+          "text": "Y",
+          "confidence": 0.9215
+        },
+        {
+          "text": "5Y",
+          "confidence": 0.9156
+        },
+        {
+          "text": "A",
+          "confidence": 0.9666
+        },
+        {
+          "text": "10:16:18",
+          "confidence": 0.9639
+        },
+        {
+          "text": "GoTo.",
+          "confidence": 0.9518
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "index": 277,
+  "creator": "Tradex",
+  "url": "https://www.facebook.com/share/r/1F7Ute3uur/",
+  "group": "9:08 AM (19)",
+  "directory": "277-tradex-1F7Ute3uur",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:14:53.219255+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 315216,
+    "sha256": "f355e29b4562f23bf62c49ebd5cea87bfee06d1bf2630545eaa3c893e00dcdfd",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:15:01.378740+00:00"
+  },
+  "title": "280 reactions · 74 comments | Mastering the different types of market retests for high-probability trading entries.\" ​#TradingStrategy #PriceAction #ForexTrading #TechnicalAnalysis | Tradex",
+  "video_id": "2536289576871779",
+  "duration": 5.038,
+  "resolved_url": "https://m.facebook.com/watch/?v=2536289576871779&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.310515+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

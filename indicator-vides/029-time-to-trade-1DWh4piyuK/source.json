@@ -1,0 +1,24 @@
+{
+  "index": 29,
+  "creator": "Time To Trade",
+  "url": "https://www.facebook.com/share/r/1DWh4piyuK/",
+  "group": "8:37 AM (9)",
+  "directory": "029-time-to-trade-1DWh4piyuK",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T12:54:45.044239+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 1010599,
+    "sha256": "206686cef16ad511e7bbbe1cdf0b15457a8b5b606194e7e9a951a2aa1843f010",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T12:55:13.711125+00:00"
+  },
+  "title": "21K views · 128 reactions | Anchored VWAP: Live Chart Analysis (EUR/USD, 15M example) What is Anchored VWAP? VWAP (Volume Weighted Average Price) is the average price traders have paid, weighted by volume. A normal VWAP resets every day. Anchored VWAP (AVWAP) starts from a point you choose, usually a major swing low or high. It shows the average price of everyone who has bought (or sold) since that key moment. Price above the AVWAP: buyers since the low are in profit, so they’re in control. Price below the AVWAP: buyers are in loss, so sellers are in control. Step 1: Find the swing low Price dropped from about 1.0918 and made a clear swing low at 1.0874, where the new uptrend started. That’s the anchor point. Step 2: Anchor the VWAP Anchor the VWAP at the 1.0874 low. As price rallied, the AVWAP line rose with it, tracking the average entry price of the new buyers. Step 3: Buyers in control Price stayed above the AVWAP the whole way up and rallied to a recent high at 1.0928. Step 4: Pullback and entry Price then pulled back to the AVWAP, which was around 1.0905. The candle wicked into the line and closed above it. Buyers defended their average price. Entry: Buy at 1.0907, on the close that held the AVWAP. Stop loss: 1.0898, below the AVWAP. Target: 1.0928, the recent high. Result: Price rallied to 1.0933 and the target was hit. Risk was 9 pips for 21 pips of reward, about 1:2.3. #forextrading #ForexEducation #ForexMarket #ForexLife #timetotrade | Time To Trade",
+  "video_id": "1675268704175680",
+  "duration": 39.84,
+  "resolved_url": "https://m.facebook.com/watch/?v=1675268704175680&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.238024+00:00",
+  "review_method": "manual synthesis of complete narration transcript, detailed page caption, and timestamped recognized screen text"
+}

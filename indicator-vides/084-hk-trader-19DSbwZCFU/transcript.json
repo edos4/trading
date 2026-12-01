@@ -1,0 +1,17 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:05:14.642472+00:00",
+  "language": "fr",
+  "language_probability": 0.6309941411018372,
+  "duration": 18.065125,
+  "segments": [
+    {
+      "start": 4.21,
+      "end": 6.21,
+      "text": "C'est pour son dieu de bonheur",
+      "avg_logprob": -0.875,
+      "no_speech_prob": 0.707
+    }
+  ]
+}

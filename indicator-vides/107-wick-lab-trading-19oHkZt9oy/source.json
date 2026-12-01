@@ -1,0 +1,24 @@
+{
+  "index": 107,
+  "creator": "Wick Lab Trading",
+  "url": "https://www.facebook.com/share/v/19oHkZt9oy/",
+  "group": "8:45 AM (12)",
+  "directory": "107-wick-lab-trading-19oHkZt9oy",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:06:01.430806+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 6879909,
+    "sha256": "92929fc1ec36fea67e66090530bedb1ccf1df6848431c3bca03c79ec79b8f7fe",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:06:19.022297+00:00"
+  },
+  "title": "Day Trading Strategy Part 10. #trading | Wick Lab Trading",
+  "video_id": "2191933498397563",
+  "duration": 38.421,
+  "resolved_url": "https://www.facebook.com/wicklab.trading/videos/2191933498397563/?idorvanity=2372897386061204&rdid=hDSnKcXDSNm2Q80I&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fv%2F19oHkZt9oy%2F",
+  "reviewed_at": "2026-11-15T20:18:57.264056+00:00",
+  "review_method": "manual inspection of timestamped sampled original frames; no useful spoken instruction"
+}

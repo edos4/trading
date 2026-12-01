@@ -1,0 +1,52 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+Indicators ;
+Q
+PERSONAL
+WV Favorites
+(a purchased
+yy, Tech
+nicals
+
+[2.40s frame 01-0002.40s.jpg]
+
+[4.80s frame 02-0004.80s.jpg]
+
+[7.21s frame 03-0007.21s.jpg]
+r
+
+[9.61s frame 04-0009.61s.jpg]
+% Strength
+REVERSAL
+STRENGTH
+|
+
+[12.01s frame 05-0012.01s.jpg]
+AlgoAlpha - Trinity Reversal
+Inputs
+Style
+Visibility
+-
+TREND FILTER
+(_] Use EMA Trend Filter
+21
+Slow 50
+EMA Source
+‘
+| Close
+APPEARANCI
+Show Signals Show Levels
+Show Strength Text Size Small
+Active Level Extension
+Inactive Level Transparency
+75
+Maximum Stored Levels
+500
+
+[14.41s frame 06-0014.41s.jpg]
+=?
+
+[16.82s frame 07-0016.82s.jpg]
+algoalpha.io
+FOLLOW

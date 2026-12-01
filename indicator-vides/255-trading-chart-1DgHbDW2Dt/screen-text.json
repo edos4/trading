@@ -1,0 +1,339 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.8556
+        },
+        {
+          "text": "|",
+          "confidence": 0.6787
+        },
+        {
+          "text": "a",
+          "confidence": 0.5631
+        }
+      ]
+    },
+    {
+      "seconds": 6.12,
+      "frame": "01-0006.12s.jpg",
+      "lines": [
+        {
+          "text": "a",
+          "confidence": 0.8001
+        },
+        {
+          "text": "TRADING,",
+          "confidence": 0.6332
+        }
+      ]
+    },
+    {
+      "seconds": 12.24,
+      "frame": "02-0012.24s.jpg",
+      "lines": [
+        {
+          "text": "cs & Strategies",
+          "confidence": 0.9417
+        },
+        {
+          "text": "COMMUNITY SCRIPTS",
+          "confidence": 0.9501
+        },
+        {
+          "text": "A! (Clustering) [LuxAlgo]",
+          "confidence": 0.7509
+        },
+        {
+          "text": "(Private) Bears VS Bulls + Al CUSTOM &",
+          "confidence": 0.8928
+        },
+        {
+          "text": "Intelligent Supertrend (AJ) - Buy or Sell Signal",
+          "confidence": 0.88
+        },
+        {
+          "text": "AIR Supertrend (Average Interpercentile Range)",
+          "confidence": 0.9159
+        }
+      ]
+    },
+    {
+      "seconds": 18.36,
+      "frame": "03-0018.36s.jpg",
+      "lines": [
+        {
+          "text": "LuxAlgo - SuperTrend Al",
+          "confidence": 0.9175
+        },
+        {
+          "text": "Inputs Style Visibility",
+          "confidence": 0.8447
+        },
+        {
+          "text": "ATR Length",
+          "confidence": 0.9635
+        },
+        {
+          "text": "13",
+          "confidence": 0.9688
+        },
+        {
+          "text": "a",
+          "confidence": 0.7548
+        },
+        {
+          "text": "v",
+          "confidence": 0.8133
+        },
+        {
+          "text": "Factor Range 1",
+          "confidence": 0.9604
+        },
+        {
+          "text": "0.5",
+          "confidence": 0.9551
+        },
+        {
+          "text": "Performance Memory",
+          "confidence": 0.9647
+        },
+        {
+          "text": "10",
+          "confidence": 0.9652
+        },
+        {
+          "text": "From Cluster",
+          "confidence": 0.9603
+        },
+        {
+          "text": "| Best",
+          "confidence": 0.9421
+        },
+        {
+          "text": "OPTIMIZATION",
+          "confidence": 0.9125
+        },
+        {
+          "text": "Maximum Iteration TEN 1000",
+          "confidence": 0.8241
+        },
+        {
+          "text": "Historical Bars Calculation",
+          "confidence": 0.8246
+        },
+        {
+          "text": "10000",
+          "confidence": 0.9676
+        },
+        {
+          "text": "Traitine Stop",
+          "confidence": 0.7915
+        }
+      ]
+    },
+    {
+      "seconds": 24.49,
+      "frame": "04-0024.49s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 30.61,
+      "frame": "05-0030.61s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 36.73,
+      "frame": "06-0036.73s.jpg",
+      "lines": [
+        {
+          "text": "th",
+          "confidence": 0.6375
+        },
+        {
+          "text": "LuxAlgo - SuperTrend Al",
+          "confidence": 0.9063
+        },
+        {
+          "text": "x",
+          "confidence": 0.5972
+        },
+        {
+          "text": "Inputs",
+          "confidence": 0.6679
+        },
+        {
+          "text": "ATR Length",
+          "confidence": 0.9325
+        },
+        {
+          "text": "13",
+          "confidence": 0.9554
+        },
+        {
+          "text": "Factor Range 1",
+          "confidence": 0.9297
+        },
+        {
+          "text": "Step",
+          "confidence": 0.9612
+        },
+        {
+          "text": "0.5",
+          "confidence": 0.9403
+        },
+        {
+          "text": "Performance Memory",
+          "confidence": 0.9662
+        },
+        {
+          "text": "10",
+          "confidence": 0.9632
+        },
+        {
+          "text": "From Cluster",
+          "confidence": 0.9681
+        },
+        {
+          "text": "OPTIMIZATION",
+          "confidence": 0.7111
+        },
+        {
+          "text": "Maximum Iteration Steps",
+          "confidence": 0.9133
+        },
+        {
+          "text": "1782",
+          "confidence": 0.9552
+        },
+        {
+          "text": "Historical Bars",
+          "confidence": 0.7597
+        },
+        {
+          "text": "10000",
+          "confidence": 0.9265
+        },
+        {
+          "text": "Candie Coloring",
+          "confidence": 0.7913
+        },
+        {
+          "text": "show signats",
+          "confidence": 0.8063
+        },
+        {
+          "text": "DASHBOARD",
+          "confidence": 0.8912
+        },
+        {
+          "text": "© show Dashboard",
+          "confidence": 0.7745
+        },
+        {
+          "text": "Top Right",
+          "confidence": 0.7471
+        }
+      ]
+    },
+    {
+      "seconds": 42.85,
+      "frame": "07-0042.85s.jpg",
+      "lines": [
+        {
+          "text": "LuxAlgo - SuperTrend Al",
+          "confidence": 0.9147
+        },
+        {
+          "text": "Inputs Style",
+          "confidence": 0.7305
+        },
+        {
+          "text": "ATR Length",
+          "confidence": 0.9215
+        },
+        {
+          "text": "13",
+          "confidence": 0.9588
+        },
+        {
+          "text": "Factor Range 1",
+          "confidence": 0.9165
+        },
+        {
+          "text": "0.5",
+          "confidence": 0.9003
+        },
+        {
+          "text": "Step",
+          "confidence": 0.965
+        },
+        {
+          "text": "Performance Memory",
+          "confidence": 0.9653
+        },
+        {
+          "text": "10",
+          "confidence": 0.9665
+        },
+        {
+          "text": "From Cluster",
+          "confidence": 0.9659
+        },
+        {
+          "text": "OPTIMIZATION",
+          "confidence": 0.7219
+        },
+        {
+          "text": "Maximum Iteration Steps",
+          "confidence": 0.9003
+        },
+        {
+          "text": "1782",
+          "confidence": 0.9611
+        },
+        {
+          "text": "Historical Bars Calculation",
+          "confidence": 0.7594
+        },
+        {
+          "text": "65000",
+          "confidence": 0.8459
+        },
+        {
+          "text": "ana",
+          "confidence": 0.5572
+        },
+        {
+          "text": "Candie Coloring",
+          "confidence": 0.8274
+        },
+        {
+          "text": "show signats",
+          "confidence": 0.7876
+        },
+        {
+          "text": "DASHBOARD",
+          "confidence": 0.9118
+        },
+        {
+          "text": "show Dashboard",
+          "confidence": 0.9443
+        },
+        {
+          "text": "Top Right ~ |",
+          "confidence": 0.8008
+        },
+        {
+          "text": "Defaults ~",
+          "confidence": 0.9124
+        }
+      ]
+    }
+  ]
+}

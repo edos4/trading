@@ -1,0 +1,829 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "USD ~",
+          "confidence": 0.8341
+        },
+        {
+          "text": "20%",
+          "confidence": 0.9673
+        },
+        {
+          "text": "BEARISH",
+          "confidence": 0.9631
+        },
+        {
+          "text": "96.00",
+          "confidence": 0.9608
+        },
+        {
+          "text": "BEARISH",
+          "confidence": 0.9622
+        },
+        {
+          "text": "UNIVERSAL INDICATOR",
+          "confidence": 0.9594
+        },
+        {
+          "text": "AN",
+          "confidence": 0.7281
+        },
+        {
+          "text": "BEARISH",
+          "confidence": 0.964
+        },
+        {
+          "text": "94.00",
+          "confidence": 0.9654
+        },
+        {
+          "text": "ULTIMATE Al",
+          "confidence": 0.9536
+        },
+        {
+          "text": "28.54",
+          "confidence": 0.955
+        },
+        {
+          "text": "92.00",
+          "confidence": 0.9612
+        },
+        {
+          "text": "90.00",
+          "confidence": 0.9672
+        },
+        {
+          "text": "XEL",
+          "confidence": 0.9273
+        },
+        {
+          "text": "88.00",
+          "confidence": 0.9463
+        },
+        {
+          "text": "The best indicator on",
+          "confidence": 0.9641
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.9109
+        },
+        {
+          "text": "86.00",
+          "confidence": 0.9469
+        },
+        {
+          "text": "84.00",
+          "confidence": 0.9684
+        },
+        {
+          "text": "82.00",
+          "confidence": 0.9681
+        },
+        {
+          "text": "80.00",
+          "confidence": 0.9611
+        },
+        {
+          "text": "78.00",
+          "confidence": 0.961
+        },
+        {
+          "text": "76.00",
+          "confidence": 0.9573
+        },
+        {
+          "text": "aT",
+          "confidence": 0.6041
+        },
+        {
+          "text": "72.00",
+          "confidence": 0.9644
+        },
+        {
+          "text": "70.00",
+          "confidence": 0.9648
+        },
+        {
+          "text": "4%",
+          "confidence": 0.5569
+        },
+        {
+          "text": "47",
+          "confidence": 0.9185
+        }
+      ]
+    },
+    {
+      "seconds": 1.65,
+      "frame": "01-0001.65s.jpg",
+      "lines": [
+        {
+          "text": "USD ~",
+          "confidence": 0.8365
+        },
+        {
+          "text": "BEARISH",
+          "confidence": 0.9668
+        },
+        {
+          "text": "96.00",
+          "confidence": 0.9598
+        },
+        {
+          "text": "BEARISH",
+          "confidence": 0.9617
+        },
+        {
+          "text": "UNIVERSAL INDICATOR",
+          "confidence": 0.9603
+        },
+        {
+          "text": "IL]",
+          "confidence": 0.6096
+        },
+        {
+          "text": "BEARISH",
+          "confidence": 0.9641
+        },
+        {
+          "text": "94.00",
+          "confidence": 0.9682
+        },
+        {
+          "text": "ULTIMATE Al",
+          "confidence": 0.9555
+        },
+        {
+          "text": "BEARISH",
+          "confidence": 0.9616
+        },
+        {
+          "text": "40.13",
+          "confidence": 0.9629
+        },
+        {
+          "text": "92.00",
+          "confidence": 0.9661
+        },
+        {
+          "text": "90.00",
+          "confidence": 0.9631
+        },
+        {
+          "text": "| XEL",
+          "confidence": 0.9167
+        },
+        {
+          "text": "88.00",
+          "confidence": 0.9461
+        },
+        {
+          "text": "The best indicator on",
+          "confidence": 0.9648
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.9099
+        },
+        {
+          "text": "86.00",
+          "confidence": 0.9559
+        },
+        {
+          "text": "84.00",
+          "confidence": 0.9687
+        },
+        {
+          "text": "82.00",
+          "confidence": 0.9684
+        },
+        {
+          "text": "80.00",
+          "confidence": 0.9618
+        },
+        {
+          "text": "78.00",
+          "confidence": 0.9615
+        },
+        {
+          "text": "76.00",
+          "confidence": 0.9535
+        },
+        {
+          "text": "70.00",
+          "confidence": 0.9648
+        },
+        {
+          "text": "a",
+          "confidence": 0.7425
+        }
+      ]
+    },
+    {
+      "seconds": 3.3,
+      "frame": "02-0003.30s.jpg",
+      "lines": [
+        {
+          "text": "USD ~",
+          "confidence": 0.7971
+        },
+        {
+          "text": "96.00",
+          "confidence": 0.9625
+        },
+        {
+          "text": "|",
+          "confidence": 0.9217
+        },
+        {
+          "text": "UNIVERSAL INDICATOR",
+          "confidence": 0.9651
+        },
+        {
+          "text": "AN",
+          "confidence": 0.6184
+        },
+        {
+          "text": "94.00",
+          "confidence": 0.9637
+        },
+        {
+          "text": "ULTIMATE Al",
+          "confidence": 0.957
+        },
+        {
+          "text": "BEARISH",
+          "confidence": 0.9642
+        },
+        {
+          "text": "57.44",
+          "confidence": 0.9558
+        },
+        {
+          "text": "92.00",
+          "confidence": 0.9628
+        },
+        {
+          "text": "90.00",
+          "confidence": 0.9627
+        },
+        {
+          "text": "88.00",
+          "confidence": 0.9487
+        },
+        {
+          "text": "The best indicator on",
+          "confidence": 0.9626
+        },
+        {
+          "text": "86.00",
+          "confidence": 0.9539
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.9237
+        },
+        {
+          "text": "84.00",
+          "confidence": 0.9685
+        },
+        {
+          "text": "82.00",
+          "confidence": 0.9673
+        },
+        {
+          "text": "80.00",
+          "confidence": 0.9606
+        },
+        {
+          "text": "78.00",
+          "confidence": 0.9621
+        },
+        {
+          "text": "74.00",
+          "confidence": 0.9624
+        },
+        {
+          "text": "72.00",
+          "confidence": 0.9666
+        },
+        {
+          "text": "70.00",
+          "confidence": 0.9654
+        },
+        {
+          "text": "an",
+          "confidence": 0.5877
+        },
+        {
+          "text": "\"74",
+          "confidence": 0.5986
+        }
+      ]
+    },
+    {
+      "seconds": 4.95,
+      "frame": "03-0004.95s.jpg",
+      "lines": [
+        {
+          "text": "USD",
+          "confidence": 0.9616
+        },
+        {
+          "text": "96.00",
+          "confidence": 0.964
+        },
+        {
+          "text": "94.00",
+          "confidence": 0.9655
+        },
+        {
+          "text": "MATE Al",
+          "confidence": 0.9669
+        },
+        {
+          "text": "ERSAL INDICATOR",
+          "confidence": 0.9447
+        },
+        {
+          "text": "BEARISH",
+          "confidence": 0.9631
+        },
+        {
+          "text": "57.44",
+          "confidence": 0.9601
+        },
+        {
+          "text": "92.00",
+          "confidence": 0.9644
+        },
+        {
+          "text": "90.00",
+          "confidence": 0.9646
+        },
+        {
+          "text": "XEL",
+          "confidence": 0.9288
+        },
+        {
+          "text": "88.00",
+          "confidence": 0.9436
+        },
+        {
+          "text": "The best indicator on",
+          "confidence": 0.9643
+        },
+        {
+          "text": "86.00",
+          "confidence": 0.9585
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.9243
+        },
+        {
+          "text": "84.00",
+          "confidence": 0.9686
+        },
+        {
+          "text": "82.00",
+          "confidence": 0.9673
+        },
+        {
+          "text": "80.00",
+          "confidence": 0.955
+        },
+        {
+          "text": "78.00",
+          "confidence": 0.9602
+        },
+        {
+          "text": "74.00",
+          "confidence": 0.9635
+        },
+        {
+          "text": "72.00",
+          "confidence": 0.9665
+        },
+        {
+          "text": "70.00",
+          "confidence": 0.9642
+        }
+      ]
+    },
+    {
+      "seconds": 6.6,
+      "frame": "04-0006.60s.jpg",
+      "lines": [
+        {
+          "text": "60%",
+          "confidence": 0.9685
+        },
+        {
+          "text": "USD ~",
+          "confidence": 0.848
+        },
+        {
+          "text": "BEARISH",
+          "confidence": 0.9617
+        },
+        {
+          "text": "96.00",
+          "confidence": 0.9578
+        },
+        {
+          "text": "|",
+          "confidence": 0.864
+        },
+        {
+          "text": "UNIVER",
+          "confidence": 0.962
+        },
+        {
+          "text": "INDIC.",
+          "confidence": 0.7646
+        },
+        {
+          "text": "TOR",
+          "confidence": 0.9659
+        },
+        {
+          "text": "94.00",
+          "confidence": 0.9631
+        },
+        {
+          "text": "ULTIMATE Al",
+          "confidence": 0.9314
+        },
+        {
+          "text": "BEARISH",
+          "confidence": 0.9654
+        },
+        {
+          "text": "92.00",
+          "confidence": 0.9663
+        },
+        {
+          "text": "|",
+          "confidence": 0.6691
+        },
+        {
+          "text": "XEL",
+          "confidence": 0.9281
+        },
+        {
+          "text": "90.00",
+          "confidence": 0.9628
+        },
+        {
+          "text": "88.00",
+          "confidence": 0.9459
+        },
+        {
+          "text": "The best indicator on",
+          "confidence": 0.9661
+        },
+        {
+          "text": "86.00",
+          "confidence": 0.9596
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.9262
+        },
+        {
+          "text": "84.00",
+          "confidence": 0.9672
+        },
+        {
+          "text": "82.00",
+          "confidence": 0.9684
+        },
+        {
+          "text": "80.00",
+          "confidence": 0.959
+        },
+        {
+          "text": "78.00",
+          "confidence": 0.9617
+        },
+        {
+          "text": "76.00",
+          "confidence": 0.9609
+        },
+        {
+          "text": "74.00",
+          "confidence": 0.9642
+        },
+        {
+          "text": "72.00",
+          "confidence": 0.967
+        }
+      ]
+    },
+    {
+      "seconds": 8.25,
+      "frame": "05-0008.25s.jpg",
+      "lines": [
+        {
+          "text": "100%",
+          "confidence": 0.9611
+        },
+        {
+          "text": "USD ~",
+          "confidence": 0.8454
+        },
+        {
+          "text": "96.00",
+          "confidence": 0.9653
+        },
+        {
+          "text": "UNIVERSAL INDICATOR",
+          "confidence": 0.9597
+        },
+        {
+          "text": "94.00",
+          "confidence": 0.9665
+        },
+        {
+          "text": "ULTIMATE Al",
+          "confidence": 0.9221
+        },
+        {
+          "text": "60.75",
+          "confidence": 0.9671
+        },
+        {
+          "text": "92.00",
+          "confidence": 0.9659
+        },
+        {
+          "text": "XEL",
+          "confidence": 0.9267
+        },
+        {
+          "text": "90.00",
+          "confidence": 0.9626
+        },
+        {
+          "text": "88.00",
+          "confidence": 0.9466
+        },
+        {
+          "text": "The best indicator on",
+          "confidence": 0.9653
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.9036
+        },
+        {
+          "text": "86.00",
+          "confidence": 0.957
+        },
+        {
+          "text": "84.00",
+          "confidence": 0.967
+        },
+        {
+          "text": "82.00",
+          "confidence": 0.9675
+        },
+        {
+          "text": "80.00",
+          "confidence": 0.9624
+        },
+        {
+          "text": "76.00",
+          "confidence": 0.9608
+        },
+        {
+          "text": "74.00",
+          "confidence": 0.9636
+        },
+        {
+          "text": "70.00",
+          "confidence": 0.9564
+        },
+        {
+          "text": "any",
+          "confidence": 0.858
+        },
+        {
+          "text": "40",
+          "confidence": 0.9417
+        }
+      ]
+    },
+    {
+      "seconds": 9.9,
+      "frame": "06-0009.90s.jpg",
+      "lines": [
+        {
+          "text": "USD ~",
+          "confidence": 0.8498
+        },
+        {
+          "text": "96.00",
+          "confidence": 0.9636
+        },
+        {
+          "text": "|",
+          "confidence": 0.8372
+        },
+        {
+          "text": "UNIVERSAL INDICATOR",
+          "confidence": 0.9595
+        },
+        {
+          "text": "94.00",
+          "confidence": 0.9651
+        },
+        {
+          "text": "ULTIMATE Al",
+          "confidence": 0.9567
+        },
+        {
+          "text": "92.00",
+          "confidence": 0.9638
+        },
+        {
+          "text": "90.00",
+          "confidence": 0.9629
+        },
+        {
+          "text": "XEL",
+          "confidence": 0.9288
+        },
+        {
+          "text": "88.00",
+          "confidence": 0.9459
+        },
+        {
+          "text": "The best indicator on",
+          "confidence": 0.964
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.9277
+        },
+        {
+          "text": "86.00",
+          "confidence": 0.9525
+        },
+        {
+          "text": "84.00",
+          "confidence": 0.9651
+        },
+        {
+          "text": "82.00",
+          "confidence": 0.9683
+        },
+        {
+          "text": "80.00",
+          "confidence": 0.9601
+        },
+        {
+          "text": "78.00",
+          "confidence": 0.9613
+        },
+        {
+          "text": "76.00",
+          "confidence": 0.9608
+        },
+        {
+          "text": "74.00",
+          "confidence": 0.8392
+        },
+        {
+          "text": "72.00",
+          "confidence": 0.9658
+        },
+        {
+          "text": "70.00",
+          "confidence": 0.9592
+        },
+        {
+          "text": "40",
+          "confidence": 0.94
+        },
+        {
+          "text": "\"7A",
+          "confidence": 0.5779
+        },
+        {
+          "text": "bine",
+          "confidence": 0.5836
+        },
+        {
+          "text": "any",
+          "confidence": 0.6248
+        }
+      ]
+    },
+    {
+      "seconds": 11.55,
+      "frame": "07-0011.55s.jpg",
+      "lines": [
+        {
+          "text": "USD ~",
+          "confidence": 0.8307
+        },
+        {
+          "text": "80%",
+          "confidence": 0.968
+        },
+        {
+          "text": "BEARISH",
+          "confidence": 0.9602
+        },
+        {
+          "text": "96.00",
+          "confidence": 0.9626
+        },
+        {
+          "text": "94.00",
+          "confidence": 0.9676
+        },
+        {
+          "text": "62.32",
+          "confidence": 0.9655
+        },
+        {
+          "text": "92.00",
+          "confidence": 0.9666
+        },
+        {
+          "text": "90.00",
+          "confidence": 0.9634
+        },
+        {
+          "text": "XEL",
+          "confidence": 0.9254
+        },
+        {
+          "text": "88.00",
+          "confidence": 0.9424
+        },
+        {
+          "text": "86.00",
+          "confidence": 0.9616
+        },
+        {
+          "text": "84.00",
+          "confidence": 0.9687
+        },
+        {
+          "text": "a",
+          "confidence": 0.5938
+        },
+        {
+          "text": "80.00",
+          "confidence": 0.9591
+        },
+        {
+          "text": "78.00",
+          "confidence": 0.961
+        },
+        {
+          "text": "76.00",
+          "confidence": 0.963
+        },
+        {
+          "text": "74.00",
+          "confidence": 0.9226
+        },
+        {
+          "text": "72.00",
+          "confidence": 0.9649
+        },
+        {
+          "text": "70.00",
+          "confidence": 0.9618
+        },
+        {
+          "text": "©",
+          "confidence": 0.8994
+        },
+        {
+          "text": "any",
+          "confidence": 0.8778
+        },
+        {
+          "text": "49",
+          "confidence": 0.9344
+        },
+        {
+          "text": "40",
+          "confidence": 0.6279
+        }
+      ]
+    }
+  ]
+}

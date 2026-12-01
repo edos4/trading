@@ -1,0 +1,24 @@
+{
+  "index": 303,
+  "creator": "Mananjay Capital",
+  "url": "https://www.facebook.com/share/v/1bTkwNxMzx/",
+  "group": "9:10 AM (18)",
+  "directory": "303-mananjay-capital-1bTkwNxMzx",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:15:46.168710+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 661519,
+    "sha256": "61d5b51d9443f37159a78398503ebb83fb700eeb2d817c46785e2dedeb139cce",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:15:52.282044+00:00"
+  },
+  "title": "66K views · 1.2K reactions | Revarsal chat pattern 📊 . . . #stockmarket #viralreels #trendingreels | Mananjay Capital",
+  "video_id": "2833430027029419",
+  "duration": 5.04,
+  "resolved_url": "https://m.facebook.com/watch/?v=2833430027029419&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.317310+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

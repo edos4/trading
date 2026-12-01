@@ -1,0 +1,748 @@
+1
+00:00:00,000 --> 00:00:03,485
+If you've ever used the RSI,
+one of these two things has
+
+2
+00:00:03,485 --> 00:00:07,805
+happened to you. Probably both.
+Look at this chart. The RSI
+
+3
+00:00:07,805 --> 00:00:11,725
+keeps moving inside the 30 to
+seventy range. It never drops
+
+4
+00:00:11,725 --> 00:00:15,325
+below 30 to give you a long and
+it never climbs above 70 to
+
+5
+00:00:15,325 --> 00:00:19,405
+give you a short. So you wait
+and the signal never comes. And
+
+6
+00:00:19,405 --> 00:00:22,685
+this isn't a sideways market.
+Price is trending the whole
+
+7
+00:00:22,685 --> 00:00:26,445
+time and the move leaves you
+behind. Why does this happen?
+
+8
+00:00:26,445 --> 00:00:30,765
+Now look at this one. The RSI
+is under thirty. Then the
+
+9
+00:00:30,765 --> 00:00:34,205
+strong green candle appears and
+pushes it back above thirty.
+
+10
+00:00:34,205 --> 00:00:37,945
+That's exactly the signal you
+were taught so you buy. A few
+
+11
+00:00:37,945 --> 00:00:41,545
+candles later, price turns and
+hits your stop loss then keeps
+
+12
+00:00:41,545 --> 00:00:45,145
+falling. You didn't break a
+single rule and you still lost.
+
+13
+00:00:45,145 --> 00:00:49,385
+So, what did you miss? One cost
+you the entire move. The other
+
+14
+00:00:49,385 --> 00:00:53,065
+cost you money and both of them
+cost you something worse which
+
+15
+00:00:53,065 --> 00:00:56,345
+is trust. After enough of
+these, you stop believing any
+
+16
+00:00:56,345 --> 00:00:59,545
+signal it gives you and that's
+usually when traders decide the
+
+17
+00:00:59,545 --> 00:01:03,145
+indicator is lagging or that it
+just doesn't work. But the RSI
+
+18
+00:01:03,145 --> 00:01:07,045
+is not broken. Both of charts
+had the same answer and it was
+
+19
+00:01:07,045 --> 00:01:10,165
+on your screen the whole time.
+In this video, I'll show you
+
+20
+00:01:10,165 --> 00:01:13,685
+what it was and how one RSI
+trading strategy turns both of
+
+21
+00:01:13,685 --> 00:01:16,245
+those mistakes into your
+entries. Let's start with that
+
+22
+00:01:16,245 --> 00:01:19,685
+losing trade because once you
+see why it failed, the other
+
+23
+00:01:19,685 --> 00:01:23,445
+problem makes sense too. Here
+it is again on a 15-minute
+
+24
+00:01:23,445 --> 00:01:26,725
+chart. Before we go any
+further, one setting. That
+
+25
+00:01:26,725 --> 00:01:29,685
+yellow line running through
+your RSI is a moving average
+
+26
+00:01:29,685 --> 00:01:33,365
+and we won't be using it. So,
+open your RSI indicator
+
+27
+00:01:33,365 --> 00:01:37,585
+settings and uncheck RSI based
+MA. Everything else stays on
+
+28
+00:01:37,585 --> 00:01:40,705
+the defaults. Back to the
+chart. Here's that failed
+
+29
+00:01:40,705 --> 00:01:44,305
+trade. From the entry all the
+way to the stop loss. Now I'm
+
+30
+00:01:44,305 --> 00:01:47,345
+going to hide everything after
+the entry and go back to that
+
+31
+00:01:47,345 --> 00:01:51,585
+candle. And here it is. This
+green candle is where you went
+
+32
+00:01:51,585 --> 00:01:54,865
+long. This is all you could see
+at that moment and on this
+
+33
+00:01:54,865 --> 00:01:58,465
+chart alone it still looks like
+a good trade. Now zoom out and
+
+34
+00:01:58,465 --> 00:02:01,905
+look at what was sitting behind
+that trade the whole time. It's
+
+35
+00:02:01,905 --> 00:02:05,425
+a downtrend making lower highs
+and lower lows all the way
+
+36
+00:02:05,425 --> 00:02:08,725
+down. Buying against the like
+this is like trying to catch a
+
+37
+00:02:08,725 --> 00:02:12,725
+falling knife. And that's why I
+don't recommend or take trades
+
+38
+00:02:12,725 --> 00:02:16,965
+against the trend. Why not?
+Because in a downtrend, sellers
+
+39
+00:02:16,965 --> 00:02:21,205
+win almost every swing. The RSI
+can drop under 30 again and
+
+40
+00:02:21,205 --> 00:02:24,325
+again and it doesn't mean
+they're done. Every bounce you
+
+41
+00:02:24,325 --> 00:02:27,605
+buy is just a place for them to
+sell again. At this point you
+
+42
+00:02:27,605 --> 00:02:31,125
+could say fine but every
+downtrend ends somewhere and
+
+43
+00:02:31,125 --> 00:02:33,525
+this could have been the
+bottom. How was I supposed to
+
+44
+00:02:33,525 --> 00:02:36,405
+know it wasn't? That's a fair
+question and there's a clear
+
+45
+00:02:36,405 --> 00:02:39,845
+answer. You check the bigger
+time frames. If they're showing
+
+46
+00:02:39,845 --> 00:02:43,105
+the same signal as the
+15minute, that bottom had a
+
+47
+00:02:43,105 --> 00:02:46,145
+real chance. If they're not,
+you are buying against the
+
+48
+00:02:46,145 --> 00:02:49,825
+bigger picture. So, stay on
+that entry candle, go up to the
+
+49
+00:02:49,825 --> 00:02:52,465
+time frame menu at the top of
+the chart and switch to one
+
+50
+00:02:52,465 --> 00:02:56,465
+hour. The RSI here is doing the
+same thing. Crossing back above
+
+51
+00:02:56,465 --> 00:02:59,985
+thirty. So, it looks like the
+same buy signal. Now, switch to
+
+52
+00:02:59,985 --> 00:03:03,585
+the 4 hour. Here, the RSI has
+been falling all the way from
+
+53
+00:03:03,585 --> 00:03:06,625
+seventy and it's sitting at
+forty-one, still well above
+
+54
+00:03:06,625 --> 00:03:10,205
+thirty. On the bigger time
+frame, sellers are in control.
+
+55
+00:03:10,205 --> 00:03:12,685
+And they still have plenty of
+strength left to push price
+
+56
+00:03:12,685 --> 00:03:16,605
+lower. Look at price too. It's
+still making lower lows. When
+
+57
+00:03:16,605 --> 00:03:19,725
+the bigger time frame is below
+fifty, sellers are in control
+
+58
+00:03:19,725 --> 00:03:22,925
+of the bigger picture and
+that's the side you trade on.
+
+59
+00:03:22,925 --> 00:03:25,885
+You went long on the small time
+frames while the big one was
+
+60
+00:03:25,885 --> 00:03:29,645
+falling the whole time. That's
+the real reason it failed. So,
+
+61
+00:03:29,645 --> 00:03:32,765
+what do you do in a downtrend
+like this? Sit out and watch it
+
+62
+00:03:32,765 --> 00:03:35,645
+fall? Remember the first chart
+from the start of this video
+
+63
+00:03:35,645 --> 00:03:39,705
+where the RSI never gave you a
+signal? Look closer. It's the
+
+64
+00:03:39,705 --> 00:03:43,465
+same chart. So, on the same
+chart, two things went wrong.
+
+65
+00:03:43,465 --> 00:03:47,065
+First, price kept falling and
+you never got a signal to sell
+
+66
+00:03:47,065 --> 00:03:51,065
+or buy. Then, when a signal
+finally came, it told you to
+
+67
+00:03:51,065 --> 00:03:54,265
+buy while price was still
+falling and you lost. Let's
+
+68
+00:03:54,265 --> 00:03:57,465
+find out why that happens and
+how to fix it. Now, I'll take
+
+69
+00:03:57,465 --> 00:04:00,585
+the trend line tool and connect
+these lower highs. Watch what
+
+70
+00:04:00,585 --> 00:04:03,625
+happens every time price
+rallies back to that line. It
+
+71
+00:04:03,625 --> 00:04:08,425
+gets pushed straight back down.
+Here, here, and here. And look
+
+72
+00:04:08,425 --> 00:04:11,925
+at the RSI at those same
+points. Each time, it climbs to
+
+73
+00:04:11,925 --> 00:04:16,085
+somewhere between 50 and 60 and
+turns back down. It never gets
+
+74
+00:04:16,085 --> 00:04:19,205
+near seventy. That's why you
+never got in. You are waiting
+
+75
+00:04:19,205 --> 00:04:22,565
+for a number a downtrend
+doesn't give. So, here's the
+
+76
+00:04:22,565 --> 00:04:26,245
+fix. Stop waiting for 70 and
+trade the zone where the RSI
+
+77
+00:04:26,245 --> 00:04:29,845
+keeps turning. Every time price
+pulls back up in a downtrend,
+
+78
+00:04:29,845 --> 00:04:32,885
+two things happen at once.
+Price gets rejected at the
+
+79
+00:04:32,885 --> 00:04:36,645
+trend line and the RSI gets
+rejected in that zone. That's
+
+80
+00:04:36,645 --> 00:04:40,625
+the RSI trading strategy I use
+and that's why I call it the
+
+81
+00:04:40,625 --> 00:04:43,505
+double rejection. Now, let's
+see what happens if you short
+
+82
+00:04:43,505 --> 00:04:46,385
+every pullback on this chart
+instead of taking that long.
+
+83
+00:04:46,385 --> 00:04:49,425
+Look at the first one. Price
+gets rejected at the trend line
+
+84
+00:04:49,425 --> 00:04:52,705
+so you go short. Your stop goes
+just above the high, your
+
+85
+00:04:52,705 --> 00:04:55,825
+target is one and a half times
+your risk and price hits it.
+
+86
+00:04:55,825 --> 00:04:58,705
+You're probably wondering how I
+knew to go short right there.
+
+87
+00:04:58,705 --> 00:05:01,585
+I'll walk you through the rules
+in a minute. For now, look at
+
+88
+00:05:01,585 --> 00:05:04,865
+the next one. It works the same
+way. You go short on this red
+
+89
+00:05:04,865 --> 00:05:08,625
+candle, same target and it
+hits. But look how far this one
+
+90
+00:05:08,625 --> 00:05:11,985
+kept going. Stretch the tool
+down and it runs all the way to
+
+91
+00:05:11,985 --> 00:05:15,505
+six times the risk. I still
+take my profit at one and a
+
+92
+00:05:15,505 --> 00:05:18,625
+half but this trade could have
+run to six. That's the benefit
+
+93
+00:05:18,625 --> 00:05:22,225
+of trading with the trend. And
+now look here, this is the long
+
+94
+00:05:22,225 --> 00:05:25,505
+trade that failed. What if
+you'd known this strategy, skip
+
+95
+00:05:25,505 --> 00:05:28,385
+that long and waited for the
+next pullback instead. The
+
+96
+00:05:28,385 --> 00:05:31,105
+short here hits one and a half
+times the risk as well and
+
+97
+00:05:31,105 --> 00:05:34,305
+keeps running to about two and
+a half. Three shorts on the
+
+98
+00:05:34,305 --> 00:05:37,745
+same chart, all with the trend
+and the only trade you took was
+
+99
+00:05:37,745 --> 00:05:40,705
+the one against it. Before I
+show you the exact rules for
+
+100
+00:05:40,705 --> 00:05:43,985
+these entries, if this is
+making sense, hit subscribe and
+
+101
+00:05:43,985 --> 00:05:47,805
+drop a like. This strategy has
+four rules and when all four
+
+102
+00:05:47,805 --> 00:05:52,045
+are there, you go short. One,
+price pulls back and touches
+
+103
+00:05:52,045 --> 00:05:55,965
+the trend line. Two, a red
+candle shows a clear rejection
+
+104
+00:05:55,965 --> 00:06:00,765
+from it. Three, the RSI comes
+up between 50 and 60, gets
+
+105
+00:06:00,765 --> 00:06:05,485
+rejected and drops back below
+fifty. And four, the RSI on the
+
+106
+00:06:05,485 --> 00:06:09,085
+one hour and the 4 hour is
+below 50. It doesn't need to
+
+107
+00:06:09,085 --> 00:06:12,125
+cross there. It just needs to
+be below it. Let's go back to
+
+108
+00:06:12,125 --> 00:06:15,245
+the first pullback. Right to
+the entry candle and hide
+
+109
+00:06:15,245 --> 00:06:19,705
+everything after it. Now look
+price rallies up and touches
+
+110
+00:06:19,705 --> 00:06:23,545
+the trend line that's rule one
+this large red candle opens at
+
+111
+00:06:23,545 --> 00:06:26,905
+the line and closes straight
+back down well below it that's
+
+112
+00:06:26,905 --> 00:06:30,025
+rule two a red candle with a
+long upper wick at the line
+
+113
+00:06:30,025 --> 00:06:34,505
+counts the same way down on the
+RSI it climb between 50 and 60
+
+114
+00:06:34,505 --> 00:06:39,065
+turn down and on this candle
+it's back below 50 that's rule3
+
+115
+00:06:39,065 --> 00:06:44,105
+but why 50 why is that the line
+that matters because 50 is the
+
+116
+00:06:44,105 --> 00:06:47,705
+line between buyers and sellers
+above it buyers have been
+
+117
+00:06:47,705 --> 00:06:51,205
+pushing harder over the last
+few candles below it sellers
+
+118
+00:06:51,205 --> 00:06:54,805
+have. So when the RSI drops
+back under fifty, sellers are
+
+119
+00:06:54,805 --> 00:06:57,605
+in control again and the
+downtrend can continue. Now
+
+120
+00:06:57,605 --> 00:07:01,285
+switch to the one hour and the
+RSI here is below fifty. And
+
+121
+00:07:01,285 --> 00:07:04,725
+it's the same on the 4 hour.
+That's rule four. All four are
+
+122
+00:07:04,725 --> 00:07:08,245
+there so that's the entry. The
+stop goes just above the high
+
+123
+00:07:08,245 --> 00:07:11,365
+of that rejection candle. If
+price trades back above it,
+
+124
+00:07:11,365 --> 00:07:14,405
+buyers weren't done and the
+reason for the trade is gone. I
+
+125
+00:07:14,405 --> 00:07:17,765
+take profit at one and a half
+times my risk. Some traders
+
+126
+00:07:17,765 --> 00:07:20,725
+hold for two or three times
+that and that's your call. Two
+
+127
+00:07:20,725 --> 00:07:24,505
+things make the setup invalid.
+If a candle closes above the
+
+128
+00:07:24,505 --> 00:07:27,465
+trend line, buyers have broken
+it and the downtrend may be
+
+129
+00:07:27,465 --> 00:07:31,385
+ending. And if the RSI closes
+above 60, that's not a normal
+
+130
+00:07:31,385 --> 00:07:34,665
+rally in a downtrend anymore.
+Buyers are getting stronger so
+
+131
+00:07:34,665 --> 00:07:37,945
+you skip it. A wick above the
+line is fine. That's the
+
+132
+00:07:37,945 --> 00:07:41,545
+rejection we want. It's the
+close that matters. That's the
+
+133
+00:07:41,545 --> 00:07:45,145
+whole setup in a downtrend. In
+an uptrend, it's the same four
+
+134
+00:07:45,145 --> 00:07:49,065
+rules just flipped. One, the
+trend line connects the higher
+
+135
+00:07:49,065 --> 00:07:53,445
+lows under price and price pull
+back down to touch it. Two, a
+
+136
+00:07:53,445 --> 00:07:56,725
+green candle shows a clear
+rejection from it. A long lower
+
+137
+00:07:56,725 --> 00:08:00,325
+wick or a large green candle
+straight off the line. Three,
+
+138
+00:08:00,325 --> 00:08:04,565
+the RSI pulls back between
+forty and 50 turns up and it
+
+139
+00:08:04,565 --> 00:08:08,805
+climbs back above fifty. And
+four, the RSI on the one hour
+
+140
+00:08:08,805 --> 00:08:12,805
+and the four hour is above
+fifty. In an uptrend, buyers
+
+141
+00:08:12,805 --> 00:08:16,645
+are strong, so the RSI rarely
+drops to thirty. The pullback
+
+142
+00:08:16,645 --> 00:08:20,805
+stop between 40 and 50 instead.
+Your stop goes just below the
+
+143
+00:08:20,805 --> 00:08:23,765
+low of that rejection candle
+and the target is still one and
+
+144
+00:08:23,765 --> 00:08:27,205
+a half times your risk. It's
+invalid if a candle closes
+
+145
+00:08:27,205 --> 00:08:31,045
+below the trend line or the RSI
+closes below forty. One last
+
+146
+00:08:31,045 --> 00:08:35,085
+thing, not every setup will
+work and even good ones lose
+
+147
+00:08:35,085 --> 00:08:38,805
+sometimes. Before you use this
+with real money, go back
+
+148
+00:08:38,805 --> 00:08:41,605
+through your own charts and
+test it. This isn't financial
+
+149
+00:08:41,605 --> 00:08:45,365
+advice. It's how I trade and
+what you do with it is up to
+
+150
+00:08:45,365 --> 00:08:47,652
+you.

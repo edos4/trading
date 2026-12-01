@@ -1,0 +1,433 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "‘\\",
+          "confidence": 0.5639
+        },
+        {
+          "text": "|",
+          "confidence": 0.9461
+        },
+        {
+          "text": "MW",
+          "confidence": 0.6093
+        }
+      ]
+    },
+    {
+      "seconds": 5.32,
+      "frame": "01-0005.32s.jpg",
+      "lines": [
+        {
+          "text": "li",
+          "confidence": 0.7156
+        },
+        {
+          "text": "|",
+          "confidence": 0.6554
+        },
+        {
+          "text": "| |",
+          "confidence": 0.6047
+        },
+        {
+          "text": "|",
+          "confidence": 0.7874
+        },
+        {
+          "text": "keeps trading",
+          "confidence": 0.9624
+        }
+      ]
+    },
+    {
+      "seconds": 10.65,
+      "frame": "02-0010.65s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.8912
+        },
+        {
+          "text": "this consolidation",
+          "confidence": 0.955
+        }
+      ]
+    },
+    {
+      "seconds": 15.97,
+      "frame": "03-0015.97s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.9398
+        }
+      ]
+    },
+    {
+      "seconds": 21.29,
+      "frame": "04-0021.29s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.9243
+        },
+        {
+          "text": "|",
+          "confidence": 0.7339
+        },
+        {
+          "text": "li",
+          "confidence": 0.7634
+        }
+      ]
+    },
+    {
+      "seconds": 26.62,
+      "frame": "05-0026.62s.jpg",
+      "lines": [
+        {
+          "text": "im\"!",
+          "confidence": 0.6272
+        },
+        {
+          "text": "|",
+          "confidence": 0.7717
+        },
+        {
+          "text": "|",
+          "confidence": 0.6846
+        },
+        {
+          "text": "|",
+          "confidence": 0.8956
+        },
+        {
+          "text": "i,",
+          "confidence": 0.7373
+        },
+        {
+          "text": "|",
+          "confidence": 0.723
+        },
+        {
+          "text": "Ly",
+          "confidence": 0.5904
+        },
+        {
+          "text": "entire consolidation",
+          "confidence": 0.9617
+        },
+        {
+          "text": "|",
+          "confidence": 0.9357
+        }
+      ]
+    },
+    {
+      "seconds": 31.94,
+      "frame": "06-0031.94s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.6705
+        },
+        {
+          "text": "im\"!",
+          "confidence": 0.6169
+        },
+        {
+          "text": "PoC",
+          "confidence": 0.9646
+        },
+        {
+          "text": "POC tell us",
+          "confidence": 0.9371
+        }
+      ]
+    },
+    {
+      "seconds": 37.27,
+      "frame": "07-0037.27s.jpg",
+      "lines": [
+        {
+          "text": "im\"!",
+          "confidence": 0.6418
+        },
+        {
+          "text": "|",
+          "confidence": 0.677
+        },
+        {
+          "text": "Ly",
+          "confidence": 0.5522
+        },
+        {
+          "text": "place",
+          "confidence": 0.9618
+        }
+      ]
+    },
+    {
+      "seconds": 42.59,
+      "frame": "08-0042.59s.jpg",
+      "lines": [
+        {
+          "text": "we wait for",
+          "confidence": 0.9629
+        }
+      ]
+    },
+    {
+      "seconds": 47.91,
+      "frame": "09-0047.91s.jpg",
+      "lines": [
+        {
+          "text": "=",
+          "confidence": 0.8735
+        },
+        {
+          "text": "|",
+          "confidence": 0.6459
+        },
+        {
+          "text": "call that",
+          "confidence": 0.9475
+        }
+      ]
+    },
+    {
+      "seconds": 53.24,
+      "frame": "10-0053.24s.jpg",
+      "lines": [
+        {
+          "text": "=",
+          "confidence": 0.9617
+        },
+        {
+          "text": "1",
+          "confidence": 0.5666
+        },
+        {
+          "text": "|",
+          "confidence": 0.9302
+        },
+        {
+          "text": "the range",
+          "confidence": 0.9642
+        }
+      ]
+    },
+    {
+      "seconds": 58.56,
+      "frame": "11-0058.56s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.7877
+        },
+        {
+          "text": "|",
+          "confidence": 0.6146
+        },
+        {
+          "text": "excellent job",
+          "confidence": 0.9454
+        }
+      ]
+    },
+    {
+      "seconds": 63.88,
+      "frame": "12-0063.88s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.8032
+        },
+        {
+          "text": "|",
+          "confidence": 0.6622
+        },
+        {
+          "text": "our distribution",
+          "confidence": 0.9623
+        }
+      ]
+    },
+    {
+      "seconds": 69.21,
+      "frame": "13-0069.21s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.7313
+        },
+        {
+          "text": "|",
+          "confidence": 0.7825
+        },
+        {
+          "text": "wait for",
+          "confidence": 0.9519
+        }
+      ]
+    },
+    {
+      "seconds": 74.53,
+      "frame": "14-0074.53s.jpg",
+      "lines": [
+        {
+          "text": "from the",
+          "confidence": 0.9606
+        }
+      ]
+    },
+    {
+      "seconds": 79.86,
+      "frame": "15-0079.86s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.8749
+        },
+        {
+          "text": "we have",
+          "confidence": 0.9668
+        }
+      ]
+    },
+    {
+      "seconds": 85.18,
+      "frame": "16-0085.18s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.6747
+        },
+        {
+          "text": "|",
+          "confidence": 0.8877
+        },
+        {
+          "text": "|",
+          "confidence": 0.8245
+        },
+        {
+          "text": "mark the POC",
+          "confidence": 0.9454
+        }
+      ]
+    },
+    {
+      "seconds": 90.5,
+      "frame": "17-0090.50s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.7963
+        },
+        {
+          "text": "|",
+          "confidence": 0.8714
+        },
+        {
+          "text": "My",
+          "confidence": 0.6989
+        },
+        {
+          "text": "|",
+          "confidence": 0.8686
+        },
+        {
+          "text": "the move",
+          "confidence": 0.9583
+        }
+      ]
+    },
+    {
+      "seconds": 95.83,
+      "frame": "18-0095.83s.jpg",
+      "lines": [
+        {
+          "text": "Ww GenWealth™Gold",
+          "confidence": 0.7342
+        },
+        {
+          "text": "x",
+          "confidence": 0.9463
+        },
+        {
+          "text": "|",
+          "confidence": 0.857
+        },
+        {
+          "text": "XAUUSD+ buy, out",
+          "confidence": 0.9303
+        },
+        {
+          "text": "14.94",
+          "confidence": 0.9219
+        },
+        {
+          "text": "0.03 at 4114.57",
+          "confidence": 0.8353
+        },
+        {
+          "text": "2026.06.23 15:13:45",
+          "confidence": 0.8253
+        },
+        {
+          "text": "trust the zones | guess",
+          "confidence": 0.9425
+        }
+      ]
+    },
+    {
+      "seconds": 101.15,
+      "frame": "19-0101.15s.jpg",
+      "lines": [
+        {
+          "text": "© Nolan Vader 1d - # Autho",
+          "confidence": 0.8004
+        },
+        {
+          "text": "Go get access to the most profitable GOLD",
+          "confidence": 0.9649
+        },
+        {
+          "text": "signals with a 90% win rate, for FREE",
+          "confidence": 0.9641
+        },
+        {
+          "text": "Join group chat on Telegram",
+          "confidence": 0.9627
+        },
+        {
+          "text": "telegram.me",
+          "confidence": 0.9287
+        },
+        {
+          "text": "Reply",
+          "confidence": 0.9574
+        },
+        {
+          "text": "1",
+          "confidence": 0.9698
+        },
+        {
+          "text": "@",
+          "confidence": 0.7682
+        },
+        {
+          "text": "comment below",
+          "confidence": 0.9591
+        }
+      ]
+    }
+  ]
+}

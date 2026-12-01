@@ -1,0 +1,24 @@
+{
+  "index": 98,
+  "creator": "Crypto Insights",
+  "url": "https://www.facebook.com/share/r/1FjhXubJms/",
+  "group": "8:45 AM (12)",
+  "directory": "098-crypto-insights-1FjhXubJms",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:04:56.978856+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 534852,
+    "sha256": "41f9059faaf6c2601c18daf03e1c4646b039b8ef64a55d33dab4926dcb5ead6b",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:05:01.521629+00:00"
+  },
+  "title": "Trade setup for beginners",
+  "video_id": "2330230824048590",
+  "duration": 22.36,
+  "resolved_url": "https://m.facebook.com/watch/?v=2330230824048590&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.261181+00:00",
+  "review_method": "manual inspection of all eight chart-animation samples and saved caption; no instructional speech was detected"
+}

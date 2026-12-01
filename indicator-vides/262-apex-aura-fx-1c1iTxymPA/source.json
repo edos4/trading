@@ -1,0 +1,24 @@
+{
+  "index": 262,
+  "creator": "Apex Aura Fx",
+  "url": "https://www.facebook.com/share/r/1c1iTxymPA/",
+  "group": "9:08 AM (19)",
+  "directory": "262-apex-aura-fx-1c1iTxymPA",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:13:18.315596+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 1761438,
+    "sha256": "6f3654b4eec5195f5fd21dd2b90d382dc78cc32879ff94a952eb668e4fec6012",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:13:43.981628+00:00"
+  },
+  "title": "716 reactions · 88 shares | The Market Doesn't Owe You Anything. 📉 | Apex Aura FX | Apex Aura Fx",
+  "video_id": "1959498611422242",
+  "duration": 10.058,
+  "resolved_url": "https://m.facebook.com/watch/?v=1959498611422242&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.306362+00:00",
+  "review_method": "manual synthesis of complete machine transcript, caption and original chart evidence"
+}

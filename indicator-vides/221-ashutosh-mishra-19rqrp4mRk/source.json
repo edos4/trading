@@ -1,0 +1,24 @@
+{
+  "index": 221,
+  "creator": "Ashutosh Mishra",
+  "url": "https://www.facebook.com/share/r/19rqrp4mRk/",
+  "group": "9:05 AM (7)",
+  "directory": "221-ashutosh-mishra-19rqrp4mRk",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:12:04.038566+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 1516676,
+    "sha256": "6e67d7e0215ff859100d52ae0dfec457bc61270d70d28cbadaea520f943de1b7",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:12:09.165022+00:00"
+  },
+  "title": "ICT Concept Indicator Strategy",
+  "video_id": "933507072580235",
+  "duration": 20.9,
+  "resolved_url": "https://m.facebook.com/watch/?v=933507072580235&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.295446+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

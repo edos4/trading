@@ -1,0 +1,106 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+43224.99
+K
+6405
+the tr4ding apps I
+Trigger Conditions
+wouldn't let go of after
+2026
+$
+司
+
+[2.55s frame 01-0002.55s.jpg]
+43224.99
+K
+6405
+the tr4ding apps I
+Trigger Conditions
+wouldn't let go of after
+2026
+$
+
+[5.10s frame 02-0005.10s.jpg]
+43224.99
+1. TradingView
+for charting, technical
+analysis, and following
+different markets
+Trigger Conditions
+
+[7.65s frame 03-0007.65s.jpg]
+2. Liquid
+(if you keep one app, let
+it be this one) for
+trading multiple markets,
+checking top traders, and
+exploring pre-IPO markets
+like OpenAl and Anthropic
+Watchlist
+●
+GOLD
+$4,142.35
+Gold
+-0.56%
+WTIOIL
+$91.252
+Crude Oil
+-0.57%
+100
+XYZ100
+$30,841.50
+XYZ100
++1.51%
+B
+BTC
+$85,110.00
+Bitcoin
++0.96%
+K
+6405
+
+[10.20s frame 04-0010.20s.jpg]
+1m 3m 5m
+2.939.03
+Ethereum / U.S. Dollar·30-IC Markets
+2,936.13
+3. Forex Factory
+for keeping up with
+17 TradingV
+economic releases before
+they catch me off guard
+
+[12.75s frame 05-0012.75s.jpg]
+4. Stocktwits
+for seeing what other
+traders are talking about
+and which tickers are
+getting attention
+
+[15.30s frame 06-0015.30s.jpg]
+Ferari
+5. Yahoo Finance
+for following earnings,
+headlines; and daily
+RACE
+market news
+HC
+ENGINE
+START
+AUTO
+STOP
+yahoo!
+
+[17.85s frame 07-0017.85s.jpg]
+Ferari
+5. Yahoo Finance
+for following earnings,
+headlines; and daily
+RACE
+market news
+ENGINE
+START
+AUTO
+STOP
+yahoo!

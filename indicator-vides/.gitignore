@@ -1,0 +1,11 @@
+# Keep downloaded media locally without accidentally adding large binary files.
+*.mp4
+*.mkv
+*.webm
+*.mov
+*.m4a
+*.part
+*.ytdl
+# Generated frame evidence remains available locally alongside the videos.
+**/frames/*.jpg
+__pycache__/

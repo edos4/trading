@@ -1,0 +1,344 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "=",
+          "confidence": 0.9402
+        },
+        {
+          "text": "x | & x",
+          "confidence": 0.807
+        },
+        {
+          "text": "@ tradingy x | +",
+          "confidence": 0.8979
+        },
+        {
+          "text": "XAUUSD",
+          "confidence": 0.9253
+        },
+        {
+          "text": "{o",
+          "confidence": 0.7304
+        },
+        {
+          "text": "@ Replay Moda On",
+          "confidence": 0.9118
+        },
+        {
+          "text": "4,075.000",
+          "confidence": 0.8359
+        },
+        {
+          "text": "©",
+          "confidence": 0.8986
+        },
+        {
+          "text": "bb",
+          "confidence": 0.7305
+        },
+        {
+          "text": "104K Ok 0 +0.894 (+0.02%)",
+          "confidence": 0.7767
+        },
+        {
+          "text": "4,070.000",
+          "confidence": 0.836
+        },
+        {
+          "text": "ADX NOVA GOLD",
+          "confidence": 0.9476
+        },
+        {
+          "text": "4,060.000",
+          "confidence": 0.642
+        },
+        {
+          "text": "==",
+          "confidence": 0.7234
+        },
+        {
+          "text": "4,050.000",
+          "confidence": 0.6966
+        },
+        {
+          "text": "GQ",
+          "confidence": 0.5958
+        },
+        {
+          "text": "4,020.000",
+          "confidence": 0.7178
+        },
+        {
+          "text": "4,010.000",
+          "confidence": 0.8306
+        },
+        {
+          "text": "4,000.000",
+          "confidence": 0.7469
+        },
+        {
+          "text": "3,995.000",
+          "confidence": 0.9154
+        },
+        {
+          "text": "910.00",
+          "confidence": 0.9567
+        },
+        {
+          "text": "li",
+          "confidence": 0.5918
+        },
+        {
+          "text": "3,990.000",
+          "confidence": 0.8792
+        },
+        {
+          "text": "th",
+          "confidence": 0.829
+        },
+        {
+          "text": "|",
+          "confidence": 0.6608
+        },
+        {
+          "text": "ll",
+          "confidence": 0.5778
+        },
+        {
+          "text": "9:00",
+          "confidence": 0.953
+        },
+        {
+          "text": "15:00",
+          "confidence": 0.9652
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.9385
+        },
+        {
+          "text": "21:00",
+          "confidence": 0.9553
+        },
+        {
+          "text": "<2.",
+          "confidence": 0.7495
+        }
+      ]
+    },
+    {
+      "seconds": 3.29,
+      "frame": "01-0003.29s.jpg",
+      "lines": [
+        {
+          "text": "XAUUSD",
+          "confidence": 0.8847
+        },
+        {
+          "text": "ADX NOVA GOLD",
+          "confidence": 0.9457
+        },
+        {
+          "text": "\"4",
+          "confidence": 0.5593
+        },
+        {
+          "text": "38.49",
+          "confidence": 0.9678
+        },
+        {
+          "text": "|",
+          "confidence": 0.6923
+        }
+      ]
+    },
+    {
+      "seconds": 6.59,
+      "frame": "02-0006.59s.jpg",
+      "lines": [
+        {
+          "text": "XAUUSD",
+          "confidence": 0.9003
+        },
+        {
+          "text": "f",
+          "confidence": 0.8284
+        },
+        {
+          "text": "Upgrad",
+          "confidence": 0.9039
+        },
+        {
+          "text": "| 4,07",
+          "confidence": 0.862
+        },
+        {
+          "text": "4,0)",
+          "confidence": 0.7842
+        },
+        {
+          "text": "4,06",
+          "confidence": 0.8004
+        },
+        {
+          "text": "ADX NOVA GOLD",
+          "confidence": 0.9498
+        },
+        {
+          "text": "4,06",
+          "confidence": 0.8546
+        },
+        {
+          "text": "4,08",
+          "confidence": 0.7699
+        },
+        {
+          "text": "4,04",
+          "confidence": 0.9631
+        },
+        {
+          "text": ",",
+          "confidence": 0.6645
+        },
+        {
+          "text": "} ily (",
+          "confidence": 0.5885
+        },
+        {
+          "text": "4,04",
+          "confidence": 0.9341
+        },
+        {
+          "text": "4,0",
+          "confidence": 0.9689
+        },
+        {
+          "text": "20.097 (-0.50",
+          "confidence": 0.9142
+        },
+        {
+          "text": "Angle: -49",
+          "confidence": 0.9245
+        },
+        {
+          "text": "4,03",
+          "confidence": 0.9588
+        },
+        {
+          "text": "4,02",
+          "confidence": 0.9653
+        },
+        {
+          "text": "4,02",
+          "confidence": 0.9249
+        },
+        {
+          "text": "4,01",
+          "confidence": 0.9231
+        },
+        {
+          "text": "3,9",
+          "confidence": 0.8268
+        },
+        {
+          "text": "910",
+          "confidence": 0.9518
+        },
+        {
+          "text": "3,9",
+          "confidence": 0.9078
+        },
+        {
+          "text": "0900",
+          "confidence": 0.7729
+        },
+        {
+          "text": "21-00",
+          "confidence": 0.7664
+        }
+      ]
+    },
+    {
+      "seconds": 9.88,
+      "frame": "03-0009.88s.jpg",
+      "lines": [
+        {
+          "text": "ADX NOVA GOLD",
+          "confidence": 0.9554
+        },
+        {
+          "text": "\\,",
+          "confidence": 0.8444
+        }
+      ]
+    },
+    {
+      "seconds": 13.17,
+      "frame": "04-0013.17s.jpg",
+      "lines": [
+        {
+          "text": "i\"",
+          "confidence": 0.6894
+        },
+        {
+          "text": "> > A>",
+          "confidence": 0.6696
+        }
+      ]
+    },
+    {
+      "seconds": 16.46,
+      "frame": "05-0016.46s.jpg",
+      "lines": [
+        {
+          "text": "Ay",
+          "confidence": 0.6542
+        },
+        {
+          "text": "|",
+          "confidence": 0.9123
+        },
+        {
+          "text": "ll",
+          "confidence": 0.605
+        },
+        {
+          "text": "©9000",
+          "confidence": 0.5868
+        }
+      ]
+    },
+    {
+      "seconds": 19.76,
+      "frame": "06-0019.76s.jpg",
+      "lines": [
+        {
+          "text": "ADX NOVA GOLD",
+          "confidence": 0.9514
+        },
+        {
+          "text": "—",
+          "confidence": 0.7956
+        },
+        {
+          "text": "\\)",
+          "confidence": 0.6957
+        },
+        {
+          "text": "|",
+          "confidence": 0.7714
+        }
+      ]
+    },
+    {
+      "seconds": 23.05,
+      "frame": "07-0023.05s.jpg",
+      "lines": []
+    }
+  ]
+}

@@ -1,0 +1,563 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0003.40] Imagine reading market structure with the precision of Charles Dow
+[0003.40–0008.10] and timing your entries using the same candlestick secrets that made Munihisa Homa a legend.
+[0008.10–0014.30] Today, I'll show you how combining their methods creates a deadly scalping strategy that works on any market.
+[0014.30–0016.20] Here's exactly what you'll learn.
+[0016.20–0019.40] How to read market structure through Charles Dow's vision.
+[0019.40–0022.50] How to spot the exact moment smart money enters.
+[0022.50–0025.60] How to identify where smart money takes profits.
+[0025.60–0028.50] How to know exactly when the next move will begin.
+[0028.50–0032.58] how to confirm your entries using Muni Isahama's candlestick method,
+[0032.58–0036.58] a deadly scalping strategy using the Charles Dahl and Muni Isahama method.
+[0036.58–0038.90] Real chart examples and trade breakdowns.
+[0038.90–0041.94] This strategy works on the 1 minute and 5 minute time frames.
+[0041.94–0046.26] This strategy works on all markets, forex, stocks, crypto and indices.
+[0046.90–0049.22] Before we begin, take a second to like the video,
+[0049.22–0053.78] subscribe and turn on notifications so you get every new strategy as soon as it's released.
+[0053.78–0054.98] Now, let's get started.
+[0055.62–0056.74] Do you know this man?
+[0056.74–0058.26] His name is Charles Dahl
+[0058.26–0063.38] and more than 100 years ago, he saw something in the markets that nobody else could see.
+[0063.38–0066.74] While everyone else was guessing, reacting, panicking,
+[0066.74–0069.78] Dow discovered a revolutionary truth about price.
+[0070.90–0075.14] Every market follows a predictable structure, trends aren't random, they move in phases,
+[0075.14–0078.34] and price reveals everything long before the news ever does.
+[0078.34–0081.54] This wasn't an opinion, it was his life's work, and today,
+[0081.54–0085.14] it forms the foundation of every professional trading system.
+[0085.14–0089.54] There are two discoveries Dow made that completely change the way you read the market and they
+[0089.54–0092.34] are the foundation of this scalping strategy.
+[0092.34–0095.62] The first and most important discovery is this.
+[0095.62–0099.06] All information is already reflected in the price.
+[0099.06–0104.10] Everything you can imagine, news, fundamentals, economic conditions, trader emotions, it's
+[0104.10–0106.18] all already baked into the chart.
+[0106.18–0108.74] Which means you don't need to follow the news.
+[0108.74–0110.62] You don't need to predict the economy.
+[0110.62–0112.62] You don't need insider information.
+[0112.62–0114.84] You just need to read the chart.
+[0114.84–0118.12] Because the chart already knows everything the market knows.
+[0118.12–0122.18] And in just a moment, I'll show you exactly how this principle becomes the foundation of
+[0122.18–0126.40] a deadly scalping system that works on any market and any time frame.
+[0126.40–0127.40] So don't skip.
+[0127.40–0130.00] What comes next is extremely important.
+[0130.00–0134.04] The second discovery is that the market always moves in four phases.
+[0134.04–0138.98] Every market, Forex, Crypto, Stocks, goes through the same repeating cycle over and
+[0138.98–0141.04] over again.
+[0141.04–0142.04] Accumulation phase.
+[0142.04–0147.00] To move sideways at the bottom, smart money is accumulating positions quietly.
+[0147.00–0148.76] Markup phase.
+[0148.76–0152.32] Price exits the range and begins making higher highs and higher loads.
+[0152.32–0156.20] This is the trending phase, the easiest phase to make money.
+[0156.20–0157.44] Distribution phase.
+[0157.44–0159.66] Price moves sideways at the top.
+[0159.66–0161.92] Smart money is selling into strength.
+[0161.92–0163.12] Markdown phase.
+[0163.12–0166.00] Price breaks down and starts making lower highs and lower lows.
+[0166.00–0169.04] The downtrend begins and the entire cycle repeats.
+[0169.04–0172.88] These are not theories, they are the DNA of the financial markets, and if you understand
+[0172.88–0177.20] these phases, you automatically understand where the best trades are.
+[0177.20–0181.52] Years later, Richard Wycoff refined Dow's principles by showing how smart money manipulates
+[0181.52–0182.84] each phase.
+[0182.84–0187.84] Right before a major move begins, smart money creates a trap, a liquidity sweep.
+[0187.84–0191.40] Before the accumulation phase ends, a spring occurs.
+[0191.40–0196.92] A spring is a fake break below support, a liquidity grab, a trap to shake out sellers,
+[0196.92–0199.36] The final action before the uptrend begins.
+[0199.36–0202.80] It's smart money's last discount before pushing price higher.
+[0202.80–0205.80] Before the distribution phase ends, an upthrust occurs.
+[0205.80–0211.44] An upthrust is a fake break above resistance, a sweep of the highs, a trap for late buyers.
+[0211.44–0213.84] The final action before the downtrend begins.
+[0213.84–0216.60] It's the perfect mirror of the spring, but at the top.
+[0216.60–0219.12] Okay, let me ask you a real question.
+[0219.12–0221.48] Do these principles still work today?
+[0221.48–0224.60] To answer that, let me show you something on the chart.
+[0224.60–0227.56] Recently, Bitcoin crashed hard.
+[0227.56–0233.16] Suddenly the internet started shouting, crypto is dead, the bull run is over, Bitcoin bubble
+[0233.16–0234.16] pop.
+[0234.16–0239.88] Analysts blamed low liquidity, macro fear, interest rates, inflation, but guess what?
+[0239.88–0244.00] You don't need 10 explanations, you only need 2 Dow principles.
+[0244.00–0245.56] Look at the Bitcoin daily chart.
+[0245.56–0249.56] In 2024, the market was clearly in an accumulation phase.
+[0249.56–0252.72] Then a spring occurred, a classic liquidity sweep.
+[0252.72–0256.92] But after that, Bitcoin entered a markup phase and started trending strongly.
+[0256.92–0259.84] Later, price began ranging again near the top.
+[0259.84–0261.76] This was the distribution phase.
+[0261.76–0266.84] And inside this distribution we got an upthrust, a fake breakout above the highs.
+[0266.84–0268.40] And what happened next?
+[0268.40–0270.48] A markdown phase.
+[0270.48–0272.40] That's Dal theory in action.
+[0272.40–0277.24] After the markdown, Bitcoin started ranging again, forming another accumulation phase.
+[0277.24–0280.40] Then, once again, a spring formed.
+[0280.40–0285.08] After the spring came a markup, followed by another distribution phase, another upthrust
+[0285.08–0286.56] and another markdown.
+[0286.56–0290.64] No philosophy, no indicators, just pure DAO theory.
+[0290.64–0295.36] Bitcoin was in a distribution phase, smart money created a liquidity sweep, the upthrust,
+[0295.36–0297.72] and the market dropped exactly as expected.
+[0297.72–0300.00] So right now, Bitcoin is in a bear market.
+[0300.00–0304.54] If you understand DAO theory, you immediately understand what happened to Bitcoin.
+[0304.54–0307.92] You could have spotted the distribution, recognized the upthrust, and taken an
+[0307.92–0310.28] early short before the big move down.
+[0310.28–0311.98] That's the power of Charles Dow.
+[0311.98–0315.84] And listen, this isn't even today's lesson, alright?
+[0315.84–0320.38] I only showed you this to prove how powerful Charles Dow's ideas still are, even after
+[0320.38–0322.34] more than 100 years.
+[0322.34–0326.38] Because in just a moment I'm going to reveal something even better, how to combine Charles
+[0326.38–0331.62] Dow to read market structure with absolute clarity, and Munihisa Homa to time your entries
+[0331.62–0336.10] with precision using candlestick psychology, to create one of the simplest, cleanest
+[0336.10–0340.30] and most profitable scalping strategies you will ever learn.
+[0340.30–0344.86] So do not skip this part, stay with me, because what you're about to see will change the way
+[0344.86–0346.90] you scout forever.
+[0346.90–0352.54] Dow Theory says the market only has three possible states, uptrend, downtrend, and
+[0352.54–0353.54] sideways.
+[0353.54–0358.02] And if you want to scout like a professional, you must understand how each one works.
+[0358.02–0362.22] Because every powerful setup starts from one of these three conditions.
+[0362.22–0365.06] Let's break them down in a way that actually helps you trade.
+[0365.06–0369.26] An uptrend simply means the market is creating higher highs and higher lows.
+[0369.26–0374.26] Think of it as a staircase where every new step is built slightly above the previous one.
+[0374.26–0377.86] When this happens, it's a sign that buyers are stronger than sellers, demand is higher
+[0377.86–0382.34] than supply, traders are willing to pay more, sellers can't defend previous highs,
+[0382.34–0385.82] this imbalance creates the clean conditions we love to scalp.
+[0385.82–0389.98] An uptrend isn't one straight line, it's made of two repeating movements,
+[0389.98–0393.50] an impulsive move upward and a retracement back downward.
+[0393.50–0399.18] The impulsive move is that strong, aggressive burst upward, the one that defines the trend.
+[0399.18–0401.02] Why does it happen?
+[0401.02–0403.26] Heavy buying from institutions.
+[0403.26–0408.26] Big players accumulate positions pushing price fast, breakout traders jump in when
+[0408.26–0413.30] price breaks previous highs, momentum traders enter expecting continuation.
+[0413.30–0416.90] Stop losses get triggered, sellers who were betting against the market get stopped
+[0416.90–0421.02] out and must buy back their positions adding fuel to the move.
+[0421.02–0425.14] Normal traders join late, as price accelerates emotional traders jump in just to not miss
+[0425.14–0427.46] the move, pushing price even higher.
+[0427.46–0430.22] That's why impulsive waves are fast, clean and powerful.
+[0430.22–0434.94] A retracement is simply a pause inside the uptrend, a small decline that resets the
+[0434.94–0438.38] market before the next impulsive move.
+[0438.38–0441.86] Retracements happen because profit-taking begins.
+[0441.86–0446.94] Traders who bought low start securing gains, reducing buying pressure temporarily.
+[0446.94–0451.02] price becomes expensive after a fast move, many traders don't want to buy at the top
+[0451.02–0453.30] so the market naturally cools down.
+[0453.30–0455.50] New buyers wait for a discount.
+[0455.50–0459.38] Smart money doesn't chase moves, they wait for price to pull back to a better level.
+[0459.38–0461.38] And that's where the best trades happen.
+[0461.38–0465.02] If an uptrend is like climbing a staircase, a downtrend is the opposite.
+[0465.02–0468.94] It's like walking down an escalator that's moving faster than you expected.
+[0468.94–0472.50] Price keeps forming lower highs and lower lows showing that sellers are firmly in
+[0472.50–0475.98] control and buyers can't defend previous levels.
+[0475.98–0481.82] A downtrend has the exact same internal structure as an uptrend, just flipped upside down.
+[0481.82–0486.86] Impulsive move in the direction of the trend, a sharp decline driven by strong selling pressure,
+[0486.86–0491.74] retracement move against the trend, a temporary bounce before the market continues lower.
+[0491.74–0496.02] Understanding these two waves is essential for scalpers because the cleanest short setups
+[0496.02–0499.82] always appear inside these retracements.
+[0499.82–0503.90] The impulsive wave in a downtrend is that fast, aggressive fall that instantly tells
+[0503.90–0508.30] you sellers dominate the market. Why does this happen? Heavy selling pressure.
+[0508.30–0513.10] Institutions, swing traders and algorithms unload positions, pushing price down quickly.
+[0513.82–0518.14] Breakdown momentum, when price snaps below a key support level, more sellers jump in,
+[0518.14–0523.34] expecting continuation. Stop loss cascades. Buyers who place stops under support get triggered,
+[0523.34–0525.90] and their forced exit adds even more downward pressure.
+[0526.46–0530.78] Fear and panic selling, as the drop accelerates, emotional traders rush to close
+[0530.78–0533.58] long positions fueling the decline even further.
+[0533.58–0538.10] This is why impulsive moves in a downtrend are fast, violent and powerful.
+[0538.10–0542.42] The retracement inside a downtrend is nothing more than a small rally before sellers step
+[0542.42–0543.42] back in.
+[0543.42–0547.34] These countertrend moves happen because short sellers take profits.
+[0547.34–0551.90] Traders who entered early start closing positions causing a small upward bounce.
+[0551.90–0554.02] Smart sellers wait above.
+[0554.02–0556.14] Professional traders don't chase price downward.
+[0556.14–0559.98] They wait for a pullback to re-enter at better prices.
+[0559.98–0560.98] A sideways market.
+[0560.98–0564.26] This is the phase where more traders lose money than in any other condition.
+[0564.26–0569.02] A sideways market forms when price moves between clear horizontal highs and lows, showing
+[0569.02–0571.70] that buyers and sellers are perfectly balanced.
+[0571.70–0575.38] Neither side has enough strength to push the market into a trend.
+[0575.38–0577.50] It's the market's resting phase.
+[0577.50–0582.18] A zone where price is gathering energy before the next big directional move.
+[0582.18–0584.50] Think of it like a constant tug of war.
+[0584.50–0589.02] Buyers pull and price moves up, sellers pull and price moves down.
+[0589.02–0590.90] But neither side truly wins.
+[0590.90–0594.46] This is why the sideways phase often feels confusing if you don't know what you're looking
+[0594.46–0595.46] for.
+[0595.46–0598.02] And this is also where traders make a huge mistake.
+[0598.02–0600.18] They jump into every small breakout.
+[0600.18–0602.66] They try to predict the next move too early.
+[0602.66–0605.70] They get trapped by fake moves on both sides.
+[0605.70–0609.18] The key to trading ranges is not to react to every spike.
+[0609.18–0613.14] It's to patiently wait for the market to show which side finally takes control.
+[0613.14–0617.26] Later, when we bring in Homer's candlestick psychology, you'll see exactly how to
+[0617.26–0619.34] to avoid these traps and enter only
+[0619.34–0621.78] when probability is on your side.
+[0621.78–0624.30] Now that you understand all three market conditions,
+[0624.30–0626.10] uptrend, downtrend, and range,
+[0626.10–0628.06] here's a simple checklist you must go through
+[0628.06–0629.82] every time you open your chart.
+[0629.82–0633.34] Ask yourself, is the market trending up?
+[0633.34–0635.50] Is the market trending down?
+[0635.50–0637.74] Is the market moving sideways?
+[0637.74–0639.26] This is your foundation.
+[0639.26–0640.86] If you misread the market condition,
+[0640.86–0642.22] then every trade that follows
+[0642.22–0644.02] will be based on the wrong context,
+[0644.02–0645.86] and that's how traders blow accounts.
+[0645.86–0647.06] But if you get this right,
+[0647.06–0649.30] you're already trading with 50% more clarity
+[0649.30–0650.78] than most scalpers.
+[0650.78–0652.26] Take a look at this chart.
+[0652.26–0655.22] You can clearly see that the market is trending upward.
+[0655.22–0657.18] So the very next question you must ask is,
+[0657.18–0660.50] are we in an impulsive move or in a retracement move?
+[0660.50–0662.26] This single question can be the difference
+[0662.26–0663.94] between catching a perfect entry
+[0663.94–0666.42] or buying at the absolute worst moment.
+[0666.42–0668.54] In this example, the market is currently
+[0668.54–0669.66] in a retracement phase.
+[0669.66–0671.18] This tells you immediately,
+[0671.18–0672.90] buyers already secured profits,
+[0672.90–0674.58] price is temporarily pulling back,
+[0674.58–0676.14] momentum is cooling down.
+[0676.14–0677.18] So what do you do?
+[0677.18–0678.58] You don't buy yet.
+[0678.58–0680.26] You wait for the retracement to finish
+[0680.26–0682.30] before even thinking about an entry.
+[0682.30–0685.78] This is how professional traders avoid buying at the top.
+[0685.78–0687.34] Now look at the second chart.
+[0687.34–0689.66] Here, the market is clearly trending downward.
+[0689.66–0691.82] So again, ask the same question.
+[0691.82–0693.74] Is price in an impulsive move
+[0693.74–0695.66] or a retracement move right now?
+[0695.66–0698.02] In this example, price is in a strong,
+[0698.02–0699.86] impulsive move downward.
+[0699.86–0701.70] This means sellers are dominating.
+[0701.70–0702.90] Momentum is strong,
+[0702.90–0704.74] but a retracement can appear at any moment
+[0704.74–0706.46] if sellers start taking profits.
+[0706.46–0709.52] And that retracement is where the cleaner short entries appear.
+[0709.52–0711.58] Understanding whether price is in an uptrend
+[0711.58–0714.10] or a downtrend tells you what direction to trade.
+[0714.10–0715.82] But understanding whether it's an impulsive
+[0715.82–0718.70] or retracement move tells you when to trade.
+[0718.70–0720.62] Now that you understand how trends work,
+[0720.62–0721.86] the next question becomes,
+[0721.86–0724.18] how do you recognize when a retracement is ending
+[0724.18–0726.86] and a new impulsive move is about to begin?
+[0726.86–0728.18] To do that, we must go back
+[0728.18–0729.82] to one of the most important concepts
+[0729.82–0731.50] in technical analysis.
+[0731.50–0733.94] Support and resistance, okay, let's simplify it.
+[0733.94–0737.84] Support is a price level where buying pressure is strong enough to stop price from falling
+[0737.84–0738.84] lower.
+[0738.84–0742.28] It's the zone where buyers step in and push price upward.
+[0742.28–0746.28] Resistance is a price level where selling pressure is strong enough to stop price from
+[0746.28–0747.28] rising.
+[0747.28–0750.52] It's the zone where sellers take control and push price downward.
+[0750.52–0754.00] These levels are essential because they help us identify where an impulsive move
+[0754.00–0758.40] is losing strength, where a retracement is likely to end, where the next strong
+[0758.40–0760.44] move is about to begin.
+[0760.44–0764.44] Imagine the market is trending upward, forming higher highs and higher lows.
+[0764.44–0769.00] Eventually price reaches a resistance level, a zone where sellers begin to step in.
+[0769.00–0771.24] Here's what typically happens at resistance.
+[0771.24–0772.84] Early buyers take profits.
+[0772.84–0774.32] New sellers enter.
+[0774.32–0776.08] Price begins to slow down.
+[0776.08–0778.04] Rejection wicks start forming.
+[0778.04–0782.04] These signals tell you something important, the impulsive move is weakening, a retracement
+[0782.04–0783.68] is likely to start.
+[0783.68–0787.68] Once price begins pulling back, your next job is to identify where this retracement
+[0787.68–0792.84] might end. And one of the best areas to watch is, a previous resistance level that now acts
+[0792.84–0798.08] as support. At this new support level, buyers return, the pullback ends, and the next impulsive
+[0798.08–0803.64] move begins. This is where traders look for fresh buying opportunities to join the uptrend.
+[0803.64–0807.52] Now let's flip the logic. The market is trending downward, creating lower highs and
+[0807.52–0811.56] lower lows. Eventually price reaches a support level where some sellers take
+[0811.56–0816.42] profits. Buyers attempt to push price higher, the decline slows down, bullish
+[0816.42–0821.48] rejection wicks appear. These are signs that the impulsive drop is ending. A retracement
+[0821.48–0826.04] to the upside is about to begin. As price moves upward, your next step is to locate
+[0826.04–0832.60] the next resistance. A logical area is a previous support level that may now act as resistance.
+[0832.60–0837.28] When price reaches this zone, something very important often happens. Price spikes above
+[0837.28–0842.68] the level, sweeps liquidity, then closes back below the zone. This is a fake breakout,
+[0842.68–0847.16] liquidity grab. And this liquidity sweep is the signal that the retracement is
+[0847.16–0851.96] ending. A new impulsive move downward is beginning. This is where high probability
+[0851.96–0856.12] short entries appear. At this point, you've already learned the foundations that most
+[0856.12–0859.96] traders never master. You now know how to immediately read the trend. If the
+[0859.96–0863.00] market is trending up, you look for buying opportunities. If the market is
+[0863.00–0866.52] trending down, you focus on selling opportunities. If the market is ranging,
+[0866.52–0871.48] you skip it. This strategy performs best in trending conditions. Just these
+[0871.48–0875.40] These rules alone eliminate more than half of the bad trades beginners make.
+[0875.40–0878.32] But you didn't stop at just identifying the trend.
+[0878.32–0882.12] You also learned how to spot the end of a retracement and the beginning of a new impulsive
+[0882.12–0883.36] move.
+[0883.36–0885.24] And that skill is gold.
+[0885.24–0888.88] Because once you know when a pullback is ending, you know exactly where the next powerful
+[0888.88–0890.44] move will start.
+[0890.44–0891.44] That's your entry.
+[0891.44–0892.44] That's your opportunity.
+[0892.44–0897.44] Mastering these basics already gives you about a 65% probability edge before adding
+[0897.44–0900.80] any indicators or confirmation techniques.
+[0900.80–0904.88] But now we need the final ingredient, and that is your trading signal, the exact moment
+[0904.88–0906.44] you pull the trigger.
+[0906.44–0910.38] Look at this downtread, prices making lower highs and lower lows.
+[0910.38–0915.24] We have a strong impulsive move down, followed by a retracement, then another impulsive
+[0915.24–0920.64] move, another retracement, another impulsive move, and once again, a retracement.
+[0920.64–0924.32] The last impulsive move breaks support, and the market begins another pullback
+[0924.32–0926.28] right back into that same level.
+[0926.28–0928.66] So far, everything is textbook perfect.
+[0928.66–0931.38] We already know where the retracement should end.
+[0931.38–0934.46] At the new resistance level that was previously support.
+[0934.46–0935.62] But here's the real question.
+[0935.62–0938.16] How do you know the retracement has actually finished?
+[0938.16–0941.90] How do you know the next impulsive move downward is about to begin?
+[0941.90–0944.82] This is where 99% of traders get confused.
+[0944.82–0949.18] This is where most people enter too early or far too late.
+[0949.18–0951.78] To avoid that, we use confirmation signals.
+[0951.78–0953.20] Look at what happens here.
+[0953.20–0958.06] The market reaches the resistance level, gets rejected and prints a clear confirmation
+[0958.06–0959.06] candle.
+[0959.06–0964.94] And right after that signal, the market drops again, creating a fresh, impulsive move downward.
+[0964.94–0967.26] So where did this confirmation come from?
+[0967.26–0969.10] From Homar's candlestick method.
+[0969.10–0972.18] His signals tell us exactly when the retracement ends.
+[0972.18–0974.14] Let me show you how it works.
+[0974.14–0977.70] Before we dive into the trading signals, we need to meet the man who mastered market
+[0977.70–0982.62] psychology long before computers, indicators, or Wall Street even existed.
+[0982.62–0986.44] His name is Munesa Homar, and if you've never heard of him, that's because the
+[0986.44–0989.64] trading world has forgotten its greatest genius.
+[0989.64–0994.48] Homer lived in the 1700s, during a time when traders didn't have screens, charts or anything
+[0994.48–0996.52] close to what we have today.
+[0996.52–1000.92] Yet he became so skilled at reading market behavior that he reportedly earned the equivalent
+[1000.92–1003.84] of over 10 billion dollars in today's money.
+[1003.84–1004.84] How?
+[1004.84–1007.04] Using nothing but candlestick patterns.
+[1007.04–1011.28] I've spent months digging into Homer's original work, his philosophy, his rice
+[1011.28–1016.28] trading records and the principles behind the patterns we still use today.
+[1016.28–1020.82] When his message is incredibly simple, price action is just human behavior written on a
+[1020.82–1021.82] chart.
+[1021.82–1024.90] If you understand people, you understand the market.
+[1024.90–1029.50] Today, I'm going to show you the exact candlestick signals Homer used, the same signals that
+[1029.50–1032.02] helped him dominate the markets for decades.
+[1032.02–1035.94] And once you learn them, you'll be able to spot the end of a retracement, the
+[1035.94–1040.90] beginning of an impulsive move, the exact candle where smart money enters, the perfect
+[1040.90–1043.20] moment to execute your trade.
+[1043.20–1048.32] patterns require no indicators, no guessing, no complicated tools. They work in forex,
+[1048.32–1053.76] crypto, stocks, anything that moves because human psychology never changes. Now let's talk about
+[1053.76–1058.96] the first candlestick pattern Munihisa Homa relied on, the one he used to time his entries
+[1058.96–1064.32] with almost supernatural accuracy. It's called Tonkachi which literally means the hammer in
+[1064.32–1069.76] Japanese. Homa discovered something incredibly powerful when the market has been falling
+[1069.76–1075.52] and suddenly a candle appears with a small body near the top and a long lower wick.
+[1075.52–1079.52] That candle is not random, it's the market shouting that sellers have failed.
+[1080.08–1081.12] Homer wrote,
+[1081.12–1086.08] When the shadow grows long below, the market is telling you the fall is finished.
+[1086.08–1090.40] Why? Because during that candle sellers push the market down aggressively,
+[1090.40–1095.04] but buyers came in with even more strength and forced price right back up.
+[1095.04–1098.56] That long lower shadow isn't just a wick, it's buyer strength,
+[1098.56–1104.08] seller exhaustion, and a shift in momentum. Today we call this candle a hammer or bullish pin bar,
+[1104.08–1107.76] but the psychology is exactly the same as it was 300 years ago.
+[1107.76–1112.72] Rejection of lower prices. Buyers stepping back in. A potential bullish reversal.
+[1113.28–1116.40] High accuracy when it forms at a key support or demand zone.
+[1117.60–1120.80] And now let me show you exactly how this works in our strategy.
+[1120.80–1124.56] Let's take a clean example of an uptrend. The market is trending upward.
+[1124.56–1128.72] price is forming higher highs and higher lows, buyers are clearly in control.
+[1129.28–1134.56] We get an impulsive move, breaking resistance. Price pushes up strongly and breaks above a
+[1134.56–1140.72] previous resistance level. That resistance becomes new support. This is a classic Dow theory concept.
+[1140.72–1146.08] Old resistance becomes support once broken. Price retraces back to that level, this
+[1146.08–1150.80] retracement is normal. Buyers take profits, momentum cools down, we expect the pullback
+[1150.80–1154.56] to end at the new support zone, but we still need confirmation.
+[1154.56–1156.72] And then the Tonkachi appears.
+[1156.72–1162.00] A candle forms with, a long lower wick, a tiny body near the top, clear rejection from the
+[1162.00–1163.28] support zone.
+[1163.28–1165.64] This is exactly what Homer looked for.
+[1165.64–1169.24] During that candle, sellers tried to break support and they failed.
+[1169.24–1172.24] Buyers came in aggressively and pushed price back up.
+[1172.24–1176.16] That Tonkachi tells you, the retracement is over, smart money has stepped back
+[1176.16–1179.24] in, a new impulsive move is about to begin.
+[1179.24–1180.36] This is your entry.
+[1180.36–1186.16] This is where you buy, not earlier, not later, right when the market confirms buyer strength.
+[1186.16–1190.52] Now that you've seen the Tonkachi, the candle that reveals where buyers take back control,
+[1190.52–1192.86] let's flip the script and look at its opposite.
+[1192.86–1196.00] Meet the Nagareboshi, which means the falling star in Japanese.
+[1196.00–1199.36] And trust me, when you see this candle at the wrong place on a chart, it's a warning
+[1199.36–1201.32] you do not want to ignore.
+[1201.32–1205.60] The Nagareboshi forms after a strong uptrend, and visually it's the complete opposite
+[1205.60–1208.44] of a Tonkachi, a small body near the bottom.
+[1208.44–1213.18] A long upper wick sitting high in the trend, right where buyers feel invincible.
+[1213.18–1217.06] But the psychology behind this candle is what makes it truly powerful.
+[1217.06–1219.52] Because this candle tells a very different story.
+[1219.52–1221.20] Buyers try to push price higher.
+[1221.20–1224.92] For a moment it looked like they succeeded, but sellers stepped in aggressively and rejected
+[1224.92–1226.56] every single higher price.
+[1226.56–1228.64] And buyers couldn't defend the top.
+[1228.64–1233.00] That long upper wick is not just a wick, it's buyer weakness, it's seller dominance.
+[1233.00–1236.44] It's the market saying, enough, this move is out of fuel.
+[1236.44–1240.12] In his writings, Munihissa Homer described this phenomenon with a line that is still
+[1240.12–1241.12] brilliant today.
+[1241.12–1244.76] When a light burns too bright, it cannot last until dawn.
+[1244.76–1246.00] What he meant was simple.
+[1246.00–1250.96] When the market explodes upward too fast, when emotions peak, when euphoria kicks in,
+[1250.96–1256.44] the trend doesn't end quietly, it collapses sharply, and the Nagareboshi is that final
+[1256.44–1259.32] spark before the flame goes out.
+[1259.32–1261.76] Let me give you a clear example so it sticks.
+[1261.76–1264.16] The market is in a strong downtrend.
+[1264.16–1269.52] is making lower highs and lower lows and sellers are in full control. Price breaks a support level.
+[1270.40–1276.48] We get a strong, impulsive wave pushing through a key floor. That support turns into new resistance.
+[1276.48–1279.84] Everything is still bearish. This is classic downtrend structure.
+[1279.84–1285.36] Sellers take profits, momentum cools, price climbs temporarily back toward the new resistance.
+[1286.40–1290.64] A lot of traders expect the market to continue upward and reverse. But then,
+[1290.64–1296.40] The Nagaraboshi appears. Long upper wick, tiny body, clear rejection from the top.
+[1296.40–1300.00] Sellers slam the door shut on buyers. This candle tells you.
+[1300.80–1306.08] Buyers try to push the market higher and failed. Sellers struck back aggressively.
+[1306.08–1310.32] The downtrend is still strong. Momentum is shifting back in favor of sellers.
+[1310.96–1314.72] When a Nagaraboshi forms at new resistance, this is your early warning.
+[1314.72–1319.12] The retracement is ending. The next impulsive move downward is about to begin.
+[1319.12–1321.20] This is the opposite of the tonkachi.
+[1321.20–1325.04] Instead of buyers winning the battle, sellers take full control again.
+[1325.04–1328.64] Now let's talk about one of the most misunderstood candles in all of trading,
+[1328.64–1332.56] yet one of the most important candles in Munahisa Homer's entire philosophy.
+[1332.56–1333.92] It's the doji.
+[1333.92–1337.12] To most traders today, a doji is just indecision.
+[1337.12–1339.60] But to Homer, it was something far deeper.
+[1339.60–1342.72] In Homer's original writings, he described the doji as
+[1342.72–1345.36] the market taking a breath before speaking again.
+[1345.36–1350.92] Think about that, Adoji forms when the market opens and closes at almost the exact same price,
+[1350.92–1355.92] leaving behind that thin cross-shaped candle. This might look small and insignificant,
+[1355.92–1360.88] but to Homa, it represented a moment of balance, a temporary calm in the battle between buyers
+[1360.88–1365.76] and sellers. And what happens right after this calm moment often sets up the next major move.
+[1365.76–1370.52] When Adoji forms after a strong bullish or bearish trend, it becomes a message,
+[1370.52–1375.88] momentum is fading, power is shifting. If buyers were dominating and a doji forms,
+[1375.88–1380.56] it means buyers are losing strength. If sellers were in control and a doji forms,
+[1380.56–1385.16] it means the sell-off may be cooling. In these situations, Homer didn't guess,
+[1385.16–1390.32] he didn't rush, he waited for the next candle. Because the candle that comes after the doji
+[1390.32–1394.72] is often the one that confirms the reversal, or confirms that the trend still has fuel.
+[1394.72–1398.84] This simple patience is something modern traders rarely practice.
+[1398.84–1401.84] Now, here's the part most traders miss.
+[1401.84–1406.16] When a doji forms in the middle of a strong trend, it's not a reversal signal.
+[1406.16–1409.52] It's the market saying, hold on, let me gather strength.
+[1409.52–1413.70] This type of doji creates the perfect window for smart traders to enter the trend, not
+[1413.70–1418.04] at the extreme highs and not at the extreme lows, but during the moment of balance before
+[1418.04–1420.12] the next impulsive move.
+[1420.12–1422.40] Homa used this pause as an opportunity.
+[1422.40–1425.64] It's like entering a moving train during a slow moment instead of trying to jump
+[1425.64–1427.48] on when it's speeding.
+[1427.48–1432.08] Let's walk through a perfect real chart scenario where the doji gives you the exact confirmation
+[1432.08–1433.28] you need to enter.
+[1433.28–1439.12] The chart begins with higher highs, higher lows, strong, bullish, impulsive waves.
+[1439.12–1443.58] Everything screams uptrend so you already know, you only look for buying opportunities.
+[1443.58–1446.32] This is your directional bias.
+[1446.32–1450.34] After a strong impulsive move upward, price starts to pull back and now we're waiting
+[1450.34–1451.78] for the retracement to end.
+[1451.78–1453.58] But how do we know when it ends?
+[1453.58–1455.30] With your confirmation candle.
+[1455.30–1460.06] This price enters the support zone, a doji candle prints right inside the support level.
+[1460.06–1470.20] This is your green light, that's your confirmation signal.
+[1470.20–1475.38] Now we move to one of the most powerful candles ever used by Munihisa Homa, a candle so meaningful
+[1475.38–1478.84] to him that he believes it revealed the true heart of the market.
+[1478.84–1485.10] It's called Tsutsumi, which literally means to wrap or to engulf.
+[1485.10–1488.64] And trust me, when you understand what this candle really represents, you'll never
+[1488.64–1491.24] look at price action the same way again.
+[1491.24–1495.44] To Homer, this wasn't just a pattern, it was a message of dominance.
+[1495.44–1499.48] When a candle completely covers the entire body of the previous candle, Homer saw it
+[1499.48–1501.08] as a psychological knockout.
+[1501.08–1504.96] One side wasn't just winning the battle, they were erasing the previous day's emotions
+[1504.96–1506.12] entirely.
+[1506.12–1507.84] He described it poetically.
+[1507.84–1511.28] When one day swallows another, the market's heart has changed.
+[1511.28–1513.52] That line alone tells you everything.
+[1513.52–1515.00] Someone new has taken control.
+[1515.00–1517.88] A bullish engulfing forms after a decline.
+[1517.88–1523.16] The market is falling, sellers look in control and then suddenly a powerful green candle appears.
+[1523.16–1526.36] It completely engulfs the body of the previous red candle.
+[1526.36–1530.28] This is not hesitation, this is buyers overpowering sellers with force.
+[1530.28–1533.64] It's the market saying, the sell off is done, buyers have stepped in.
+[1533.64–1537.88] Homer used this at the bottom of downtrends or at support after retracement to time
+[1537.88–1539.60] entries with precision.
+[1539.60–1543.92] A bearish engulfing is the mirror image, price rallies upward, traders get excited,
+[1543.92–1547.76] the last bullish candle forms and then a massive red candle swallows it.
+[1547.76–1552.24] This is sellers stepping in aggressively and wiping out buyer enthusiasm instantly.
+[1552.24–1556.32] It's the chart saying, the uptrend is weakening, sellers are taking charge.
+[1556.32–1561.60] Homa used this to catch reversals early or to confirm retracement endings in downtrends.
+[1561.60–1565.60] Now that you understand Charles Dowell for reading market structure, and Munihisa Homa
+[1565.60–1570.04] for confirming your entries, it's time to combine both and start scalping the market
+[1570.04–1571.64] with precision.
+[1571.64–1574.92] The beauty of this strategy is its simplicity and versatility.
+[1574.92–1577.50] It works on the one minute and five minute time frames.
+[1577.50–1582.64] It works on every financial market, forex, crypto, indices, stocks, and it gives you
+[1582.64–1586.88] a clear, repeatable process you can follow every day.
+[1586.88–1588.72] Here's exactly how you'll trade it.
+[1588.72–1591.12] Step one, start on the one minute chart.
+[1591.12–1593.68] This is where you read market structure in detail.
+[1593.68–1599.24] You're looking for a clean trend, a strong, impulsive move, a healthy retracement,
+[1599.24–1602.92] and a clear homo candlestick signal at the end of that retracement.
+[1602.92–1604.84] Once the setup appears, you check the math.
+[1604.84–1608.08] Does this trade offer at least a 2 to 1 reward to risk ratio?
+[1608.08–1609.88] If yes, move to the next step.
+[1609.88–1611.76] If no, skip the trade.
+[1611.76–1613.72] Step 2, switch to the 15 minute chart.
+[1613.72–1616.16] This is your higher timeframe confirmation.
+[1616.16–1618.72] Here you use DAO theory to validate the setup.
+[1618.72–1621.36] Is the 15 minute chart aligned with the 1 minute trend?
+[1621.36–1623.72] Is the major structure supporting your direction?
+[1623.72–1625.60] Is momentum on your side?
+[1625.60–1628.40] If the 15 minute contradicts your setup, you stay out.
+[1628.40–1632.84] If it aligns perfectly, you've just upgraded your trade to a high probability setup.
+[1632.84–1637.48] both timeframes aligned. You go back to the 1 minute chart and enter your trade with confidence.
+[1637.48–1641.72] This eliminates hesitation, removes emotional trading and gives you a mechanical,
+[1641.72–1646.28] clear decision making process. Let's apply everything we learned from Charles Dao and
+[1646.28–1652.04] Munahisa Homa on a real chart. Here we have US dollar, Japanese yen on the 1 minute timeframe.
+[1652.04–1656.92] The market is clearly trending down. Strong, impulsive moves, followed by smaller retracement
+[1656.92–1661.88] moves, forming lower highs and lower lows. Then we see an important moment. The market
+[1661.88–1666.60] makes a strong, impulsive drop, breaks below the support level, that support becomes new
+[1666.60–1672.44] resistance, and price retraces back to retest it. Right at that level, the market prints a doji,
+[1672.44–1677.72] one of Homer's key candlestick signals. Before anything else, we check structure. The market
+[1677.72–1682.36] is in a clear downtrend, which means sellers are in control. In this context, the most
+[1682.36–1687.72] logical decision is to look for sell setups, not buy setups. When price retraces into new
+[1687.72–1692.70] resistance and forms a doji, it indicates hesitation and loss of buying momentum.
+[1692.70–1695.72] In a downtrend, this type of doji usually signals.
+[1695.72–1700.36] The retracement is ending, sellers are preparing to step back in, downward momentum is likely
+[1700.36–1701.88] to resume.
+[1701.88–1703.80] This gives us our entry signal.
+[1703.80–1706.52] Before entering, we switch to the 15 minute timeframe.
+[1706.52–1710.52] On the higher timeframe, price broke above resistance but then closed back below it,
+[1710.52–1712.40] which is a liquidity sweep.
+[1712.40–1717.28] A liquidity sweep indicates a potential shift in direction and often signals that
+[1717.28–1721.44] move upward was a trap. This supports our bearish bias on the one minute chart.
+[1722.00–1727.28] We return to the one minute chart. Entry at the close of the doji. Stop loss placed above the
+[1727.28–1741.10] resistance level. Target at least 2 to 1 reward to risk. After entering, price resumes the down
+[1741.10–1746.06] trend and reaches the target. Why this strategy works because it follows a simple and logical
+[1746.06–1752.06] process. Trend identification using DAO theory. Entry confirmation using HOMA's candlestick
+[1752.06–1757.02] psychology. Let's look at another example to reinforce the method. This is the New Zealand
+[1757.02–1761.82] dollar, US dollar on the one minute time frame. The market is clearly trending up higher highs,
+[1761.82–1767.34] higher lows, impulsive moves followed by healthy retracement. According to Charles Dow,
+[1767.34–1771.82] this is a bullish market which means buyers are in control and we should focus on buying
+[1771.82–1777.50] opportunities not selling. Now look at this moment price breaks above a resistance level
+[1777.50–1782.22] that resistance becomes new support, and when the market retraces back to test it,
+[1782.22–1785.10] price gets rejected, giving us an entry opportunity.
+[1785.66–1789.74] The signal appears at the close of a Tsutsumi. According to Munehisa Homa,
+[1789.74–1793.26] a bullish Tsutsumi shows buyers have completely taken back control,
+[1793.26–1796.38] and when this happens right at support after a retracement,
+[1796.38–1799.18] it is a strong sign that the trend is ready to continue upward.
+[1799.98–1803.74] Before entering, we switched to the 15-minute chart to confirm the setup.
+[1803.74–1809.02] Here's what we see. The market was previously in a distribution phase and an upthrust occurred.
+[1809.02–1812.30] A classic false breakout described by both Wyckoff and Dow.
+[1813.02–1817.58] After the upthrust, the market dropped into a markdown and eventually began moving sideways
+[1817.58–1823.18] again, forming a new accumulation phase. Inside this accumulation, a spring appears,
+[1823.18–1827.10] a liquidity sweep signalling that the accumulation phase is likely ending and
+[1827.10–1831.42] that a new markup could be starting. Without understanding Dow theory,
+[1831.42–1836.46] this price action can look confusing or random, but with DAO's framework it becomes very clear,
+[1836.46–1841.74] we are in an accumulation phase, the spring signals the end of that phase, a new uptrend is likely
+[1841.74–1846.70] forming. This perfectly supports our bullish trade setup on the 1 minute chart. If you still
+[1846.70–1851.10] doubt whether the market will reach the resistance level formed during the accumulation phase and
+[1851.10–1856.14] reverse, you can simply use that level as your target on the 1 minute chart. This way you
+[1856.14–1859.62] you trade with confidence and avoid unnecessary stress.
+[1859.62–1861.46] Now we can return to the one minute chart
+[1861.46–1862.78] and execute the trade.
+[1862.78–1865.42] We place our entry at the close of the Tsutsumi candle,
+[1865.42–1867.30] set our stop loss below the support level
+[1867.30–1868.78] to give the trade enough room
+[1868.78–1871.46] and aim for a target that is twice the risk.
+[1871.46–1872.30] As you can see,
+[1872.30–1873.86] the target is the resistance level
+[1873.86–1876.90] of the accumulation phase on the 15 minute chart.
+[1876.90–1879.06] This way, even if the market reverses,
+[1879.06–1881.30] you still exit the trade with a profit.
+[1881.30–1891.90] Now, look at what happens next.
+[1891.90–1894.12] The market moves exactly as expected
+[1894.12–1895.84] and reaches our target.
+[1895.84–1898.08] Alright traders, that wraps up today's lesson.
+[1898.08–1899.72] If you found value in this strategy,
+[1899.72–1901.00] make sure you like the video,
+[1901.00–1903.08] subscribe and turn on the notification bell
+[1903.08–1905.36] so you never miss the next method I break down.
+[1905.36–1907.40] Stay disciplined, stay patient,
+[1907.40–1909.20] and I'll see you in the next video.

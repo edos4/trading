@@ -1,0 +1,24 @@
+{
+  "index": 293,
+  "creator": "Trading Geek Strategy",
+  "url": "https://www.facebook.com/share/r/1MoCXusxjY/",
+  "group": "9:09 AM (18)",
+  "directory": "293-trading-geek-strategy-1MoCXusxjY",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:15:26.989732+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 3902038,
+    "sha256": "766400af81c96df4a7ce8ec6ff99e8e969ffecc77118443647ee06c925a701bc",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:15:41.483267+00:00"
+  },
+  "title": "25K views · 1.3K reactions | ELON MUSK'S 5-STEP SUCCESS ALGORITHM | Trading Geek Strategy",
+  "video_id": "1993760007974706",
+  "duration": 23.87,
+  "resolved_url": "https://m.facebook.com/watch/?v=1993760007974706&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.315006+00:00",
+  "review_method": "manual synthesis of full short transcript, caption and original chart evidence"
+}

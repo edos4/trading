@@ -1,0 +1,264 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+The Best Liquidity Sweep
+Indicator I've Ever Seen
+|| |
+
+[10.97s frame 01-0010.97s.jpg]
+The Best Liquidity Sweep
+Indicator I've Ever Seen
+i
+I
+l
+
+[21.93s frame 02-0021.93s.jpg]
+The Best Liquidity Sweep
+Indicator I've Ever Seen
+STAY TUNED
+
+[32.90s frame 03-0032.90s.jpg]
+The Best Liquidity Sweep
+Indicator I've Ever Seen
+WORKS ON GOLD, NASDAQ,
+AND MAJOR INDICES
+
+[43.86s frame 04-0043.86s.jpg]
+The Best Liquidity Sweep
+Indicator I've Ever Seen
+‘ll
+
+[54.83s frame 05-0054.83s.jpg]
+The Best Liquidity Sweep
+Indicator I've Ever Seen
+BS
+ju
+al
+“ail
+
+[65.80s frame 06-0065.80s.jpg]
+The Best Liquidity Sweep
+Indicator I've Ever Seen
+"hy
+ll
+al
+
+[76.76s frame 07-0076.76s.jpg]
+The Best Liquidity Sweep
+Indicator I've Ever Seen
+hall
+|
+|
+
+[87.73s frame 08-0087.73s.jpg]
+The Best Liquidity Sweep
+Indicator I've Ever Seen
+|
+!
+| |
+1
+
+[98.70s frame 09-0098.70s.jpg]
+The Best Liquidity Sweep
+Indicator I've Ever Seen
+‘i
+
+[109.66s frame 10-0109.66s.jpg]
+The Best Liquidity Sweep
+Indicator I've Ever Seen
+Mirage LSP
+Inputs Style
+Use Volume Filter
+Volume MA Length
+21
+Volume Spike (xMA)
+1.5
+Use HTF Bias (score)
+HIF Timeframe
+4 hours
+
+[120.63s frame 11-0120.63s.jpg]
+The Best Liquidity Sweep
+Indicator I've Ever Seen
+
+[131.59s frame 12-0131.59s.jpg]
+The Best Liquidity Sweep
+Indicator I've Ever Seen
+*
+SETTINGS
+Swing Length
+Max Sweep Distance (bars)
+80
+Min Sweep Score
+60
+@ Require CHoCH Confirmation
+Structure Pivot Length
+8
+
+[142.56s frame 13-0142.56s.jpg]
+The Best Liquidity Sweep
+Indicator I've Ever Seen
+Mirage
+Inputs Style
+*
+Require CHoCH Confirmation
+Structure Pivot Length
+8
+Confirmation Window
+@
+© Use Volume Fitter
+Volume MA Length
+a
+
+[153.53s frame 14-0153.53s.jpg]
+The Best Liquidity Sweep
+Indicator I've Ever Seen
+|
+|
+
+[164.49s frame 15-0164.49s.jpg]
+The Best Liquidity Sweep
+Indicator I've Ever Seen
+TRADE REQUIREMENTS
+1. UNSWEPT HIGH/LOW WITHIN RANGE
+
+[175.46s frame 16-0175.46s.jpg]
+The Best Liquidity Sweep
+Indicator I've Ever Seen
+TRADE REQUIREMENTS
+1. UNSWEPT HIGH/LOW WITHIN RANGE
+2. MEETS THE MIN SWEEP SCORE
+3. CHOCH CONFIRMATION
+
+[186.43s frame 17-0186.43s.jpg]
+The Best Liquidity Sweep
+Indicator I've Ever Seen
+TRADE REQUIREMENTS
+1, UNSWEPT HIGH/LOW WITHIN RANGE
+2. MEETS THE MIN SWEEP SCORE
+3. CHOCH CONFIRMATION
+4. ONLY ONE ACTIVE TRADE
+
+[197.39s frame 18-0197.39s.jpg]
+The Best Liquidity Sweep
+Indicator I've Ever Seen
+TRADE REQUIREMENTS
+1. UNSWEPT HIGH/LOW WITHIN RANGE
+2. MEETS THE MIN SWEEP SCORE
+3. CHOCH CONFIRMATION
+4. ONLY ONE ACTIVE TRADE
+
+[208.36s frame 19-0208.36s.jpg]
+The Best Liquidity Sweep
+Indicator I've Ever Seen
+A
+\
+
+[219.32s frame 20-0219.32s.jpg]
+The Best Liquidity Sweep
+Indicator I've Ever Seen
+lar
+T
+|
+
+[230.29s frame 21-0230.29s.jpg]
+The Best Liquidity Sweep
+Indicator I've Ever Seen
+My
+te Templates
+@
+
+[241.26s frame 22-0241.26s.jpg]
+The Best Liquidity Sweep
+Indicator I've Ever Seen
+
+[252.22s frame 23-0252.22s.jpg]
+The Best Liquidity Sweep
+Indicator I've Ever Seen
+
+[263.19s frame 24-0263.19s.jpg]
+The Best Liquidity Sweep
+Indicator I've Ever Seen
+
+[274.15s frame 25-0274.15s.jpg]
+The Best Liquidity Sweep
+Indicator I've Ever Seen
+
+[285.12s frame 26-0285.12s.jpg]
+The Best Liquidity Sweep
+Indicator I've Ever Seen
+“ity
+Goa
+|
+
+[296.09s frame 27-0296.09s.jpg]
+The Best Liquidity Sweep
+Indicator I've Ever Seen
+i
+Market
+Trend
+Bullish
+HTF Bias
+Bearish
+Wait
+Signal
+Bearish 99
+Last sweep
+Timeframe
+240
+Flat - waiting for sweep
+
+[307.05s frame 28-0307.05s.jpg]
+The Best Liquidity Sweep
+Indicator I've Ever Seen
+il
+|
+i
+
+[318.02s frame 29-0318.02s.jpg]
+The Best Liquidity Sweep
+Indicator I've Ever Seen
+
+[328.99s frame 30-0328.99s.jpg]
+The Best Liquidity Sweep
+Indicator I've Ever Seen
+
+[339.95s frame 31-0339.95s.jpg]
+The Best Liquidity Sweep
+Indicator I've Ever Seen
+|
+|
+i, i
+I
+hi
+|
+|
+a
+
+[350.92s frame 32-0350.92s.jpg]
+The Best Liquidity Sweep
+Indicator I've Ever Seen
+Swing Length
+Max Sweep Distance (bars)
+80
+Min Sweep Score
+65
+|
+Confirmation Window (bars)
+Use Volume
+
+[361.88s frame 33-0361.88s.jpg]
+The Best Liquidity Sweep
+Indicator I've Ever Seen
+|
+i
+
+[372.85s frame 34-0372.85s.jpg]
+The Best Liquidity Sweep
+Indicator I've Ever Seen
+$
+‘Account Performance
+
+[383.82s frame 35-0383.82s.jpg]
+The Best Liquidity Sweep
+Indicator I've Ever Seen

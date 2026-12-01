@@ -1,0 +1,24 @@
+{
+  "index": 297,
+  "creator": "ZynAlgo",
+  "url": "https://www.facebook.com/share/r/1HMNGxbdYv/",
+  "group": "9:09 AM (18)",
+  "directory": "297-zynalgo-1HMNGxbdYv",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:15:34.149920+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 2220561,
+    "sha256": "14e040d3af3ba4b98b82d9dc06e21751532baaf03809d6cf20d37d1d495490b0",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:15:38.476159+00:00"
+  },
+  "title": "2.5K views · 15 reactions | Most Accurate Trading Indicator 📈 | ZynAlgo",
+  "video_id": "1631363445365560",
+  "duration": 10.566,
+  "resolved_url": "https://m.facebook.com/watch/?v=1631363445365560&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.315793+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

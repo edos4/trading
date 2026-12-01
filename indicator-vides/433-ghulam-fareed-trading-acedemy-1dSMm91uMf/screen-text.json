@@ -1,0 +1,193 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "CONT",
+          "confidence": 0.9655
+        }
+      ]
+    },
+    {
+      "seconds": 1.41,
+      "frame": "01-0001.41s.jpg",
+      "lines": [
+        {
+          "text": "CONTROL W",
+          "confidence": 0.9196
+        }
+      ]
+    },
+    {
+      "seconds": 2.81,
+      "frame": "02-0002.81s.jpg",
+      "lines": [
+        {
+          "text": "CONTROL WICKS",
+          "confidence": 0.8725
+        },
+        {
+          "text": "BUYERS",
+          "confidence": 0.9593
+        },
+        {
+          "text": "CONTROL",
+          "confidence": 0.958
+        }
+      ]
+    },
+    {
+      "seconds": 4.22,
+      "frame": "03-0004.22s.jpg",
+      "lines": [
+        {
+          "text": "CONTROL WICKS",
+          "confidence": 0.8469
+        },
+        {
+          "text": "|",
+          "confidence": 0.9
+        },
+        {
+          "text": "'_»",
+          "confidence": 0.5759
+        },
+        {
+          "text": "BUYERS",
+          "confidence": 0.9625
+        },
+        {
+          "text": "CONTROL",
+          "confidence": 0.9636
+        }
+      ]
+    },
+    {
+      "seconds": 5.63,
+      "frame": "04-0005.63s.jpg",
+      "lines": [
+        {
+          "text": "CONTROL WICKS",
+          "confidence": 0.7998
+        },
+        {
+          "text": "'_»",
+          "confidence": 0.5686
+        },
+        {
+          "text": "—",
+          "confidence": 0.7099
+        },
+        {
+          "text": "BUYERS",
+          "confidence": 0.9661
+        },
+        {
+          "text": "SE",
+          "confidence": 0.9574
+        },
+        {
+          "text": "CONTROL WICK",
+          "confidence": 0.9632
+        },
+        {
+          "text": "CONT",
+          "confidence": 0.9453
+        }
+      ]
+    },
+    {
+      "seconds": 7.04,
+      "frame": "05-0007.04s.jpg",
+      "lines": [
+        {
+          "text": "CONTROL WICKS",
+          "confidence": 0.7826
+        },
+        {
+          "text": "|",
+          "confidence": 0.6789
+        },
+        {
+          "text": "CONTROL WICK",
+          "confidence": 0.9581
+        },
+        {
+          "text": "BUYERS",
+          "confidence": 0.964
+        },
+        {
+          "text": "CONTR",
+          "confidence": 0.9596
+        },
+        {
+          "text": "SELL",
+          "confidence": 0.9593
+        }
+      ]
+    },
+    {
+      "seconds": 8.44,
+      "frame": "06-0008.44s.jpg",
+      "lines": [
+        {
+          "text": "CONTROL WICKS",
+          "confidence": 0.9493
+        },
+        {
+          "text": "|",
+          "confidence": 0.8195
+        },
+        {
+          "text": "BUYERS",
+          "confidence": 0.9672
+        },
+        {
+          "text": "SELLER",
+          "confidence": 0.962
+        },
+        {
+          "text": "CONTROL WICK",
+          "confidence": 0.9566
+        },
+        {
+          "text": "CONTROL WICK",
+          "confidence": 0.9398
+        }
+      ]
+    },
+    {
+      "seconds": 9.85,
+      "frame": "07-0009.85s.jpg",
+      "lines": [
+        {
+          "text": "CONTROL WICKS",
+          "confidence": 0.9501
+        },
+        {
+          "text": "BUYERS",
+          "confidence": 0.9676
+        },
+        {
+          "text": "SELLER",
+          "confidence": 0.9625
+        },
+        {
+          "text": "|",
+          "confidence": 0.9032
+        },
+        {
+          "text": "CONTROL WICK",
+          "confidence": 0.9613
+        },
+        {
+          "text": "CONTROL WICK",
+          "confidence": 0.9613
+        }
+      ]
+    }
+  ]
+}

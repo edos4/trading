@@ -1,0 +1,51 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+|
+
+[5.58s frame 01-0005.58s.jpg]
+Buy or Sell ?
+
+[11.17s frame 02-0011.17s.jpg]
+moves hard
+
+[16.75s frame 03-0016.75s.jpg]
+|
+iy?
+
+[22.33s frame 04-0022.33s.jpg]
+|
+"
+
+[27.92s frame 05-0027.92s.jpg]
+does not
+
+[33.50s frame 06-0033.50s.jpg]
+ouches
+
+[39.08s frame 07-0039.08s.jpg]
+
+[44.67s frame 08-0044.67s.jpg]
+|
+and more
+— wick.
+
+[50.25s frame 09-0050.25s.jpg]
+
+[55.83s frame 10-0055.83s.jpg]
+stop loss
+TH
+
+[61.42s frame 11-0061.42s.jpg]
+J
+price
+
+[67.00s frame 12-0067.00s.jpg]
+TARGET HIT
+|
+price to come back
+
+[72.58s frame 13-0072.58s.jpg]
+TARGET HIT
+"
+100% free

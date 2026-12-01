@@ -1,0 +1,52 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:27:29.950901+00:00",
+  "language": "en",
+  "language_probability": 0.533130943775177,
+  "duration": 23.870125,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.62,
+      "text": "Elon Musk has this five step process which he calls the algorithm.",
+      "avg_logprob": -0.199,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 4.62,
+      "end": 7.36,
+      "text": "Step one is to question your requirements.",
+      "avg_logprob": -0.199,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 7.36,
+      "end": 12.16,
+      "text": "Step two is to try very hard to delete the parts of the process.",
+      "avg_logprob": -0.199,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 12.16,
+      "end": 14.84,
+      "text": "Step three is to simplify or optimize.",
+      "avg_logprob": -0.199,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 14.84,
+      "end": 18.36,
+      "text": "Step four is to accelerate and step five is to automate.",
+      "avg_logprob": -0.199,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 18.36,
+      "end": 23.8,
+      "text": "This is a very useful mental model and framework for trading, for business, for life.",
+      "avg_logprob": -0.199,
+      "no_speech_prob": 0.002
+    }
+  ]
+}

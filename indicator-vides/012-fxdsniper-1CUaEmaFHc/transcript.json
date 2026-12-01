@@ -1,0 +1,80 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T12:53:21.346246+00:00",
+  "language": "en",
+  "language_probability": 0.9997201561927795,
+  "duration": 68.938625,
+  "segments": [
+    {
+      "start": 0.08,
+      "end": 7.84,
+      "text": "529. London is still asleep. And the gold market is quiet. Too quiet.",
+      "avg_logprob": -0.204,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 7.84,
+      "end": 15.12,
+      "text": "For hours price has wandered. Small candles, thin volume. The herd grazes unaware.",
+      "avg_logprob": -0.204,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 15.12,
+      "end": 24.0,
+      "text": "Then, at 530, it arrives. The volume injection. Wave after wave of orders released in a single breath.",
+      "avg_logprob": -0.204,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 24.0,
+      "end": 28.88,
+      "text": "On Monday, it struck without warning. 431 pips.",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 28.88,
+      "end": 36.0,
+      "text": "On Tuesday, the hunt lasted most of the day. 1143 pips and barely a pause.",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 36.0,
+      "end": 41.2,
+      "text": "Wednesday, it fainted. 133 pips up to draw the buyers in.",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 41.2,
+      "end": 47.44,
+      "text": "Then 980 straight through them. Thursday, 591.",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 47.44,
+      "end": 57.36,
+      "text": "Friday, tired but still hungry. 285. Five mornings, five hunts. 3,563 pips.",
+      "avg_logprob": -0.201,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 57.92,
+      "end": 62.8,
+      "text": "Most traders try to predict the predator. The survivors simply follow it.",
+      "avg_logprob": -0.201,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 63.52,
+      "end": 68.72,
+      "text": "Or, you know, just use my indicator. It's in my bio.",
+      "avg_logprob": -0.201,
+      "no_speech_prob": 0.006
+    }
+  ]
+}

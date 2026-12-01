@@ -1,0 +1,73 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:18:43.968152+00:00",
+  "language": "en",
+  "language_probability": 0.9966907501220703,
+  "duration": 27.5853125,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.32,
+      "text": "Here is one rare but very effective trading strategy for beginners to intermediate.",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.073
+    },
+    {
+      "start": 5.32,
+      "end": 7.64,
+      "text": "This is a combination between two indicators.",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.073
+    },
+    {
+      "start": 7.64,
+      "end": 10.18,
+      "text": "The first is linear regression candles.",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.073
+    },
+    {
+      "start": 10.18,
+      "end": 12.76,
+      "text": "Make sure to change the signal smoothing to 7.",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.073
+    },
+    {
+      "start": 12.76,
+      "end": 15.68,
+      "text": "The second indicator is the UT bot alerts.",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.073
+    },
+    {
+      "start": 15.68,
+      "end": 19.16,
+      "text": "Change the key value to 2 and the ATR period to 1.",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.073
+    },
+    {
+      "start": 19.16,
+      "end": 21.64,
+      "text": "Now you have buy and sell signals on your chart.",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.073
+    },
+    {
+      "start": 21.64,
+      "end": 25.6,
+      "text": "When entering a short trade, make sure you are in a downtrend market.",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.073
+    },
+    {
+      "start": 25.6,
+      "end": 27.56,
+      "text": "your stop loss at a recent swing hop.",
+      "avg_logprob": -0.701,
+      "no_speech_prob": 0.163
+    }
+  ]
+}

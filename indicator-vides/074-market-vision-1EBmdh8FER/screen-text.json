@@ -1,0 +1,217 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "ACCUMULATION &",
+          "confidence": 0.9258
+        },
+        {
+          "text": "REVERSAL",
+          "confidence": 0.9634
+        },
+        {
+          "text": "CHOCH",
+          "confidence": 0.9203
+        },
+        {
+          "text": "ti",
+          "confidence": 0.5699
+        },
+        {
+          "text": "Market V",
+          "confidence": 0.8564
+        }
+      ]
+    },
+    {
+      "seconds": 0.7,
+      "frame": "01-0000.70s.jpg",
+      "lines": [
+        {
+          "text": "ACCUMULATION &",
+          "confidence": 0.9258
+        },
+        {
+          "text": "REVERSAL",
+          "confidence": 0.9634
+        },
+        {
+          "text": "CHOCH",
+          "confidence": 0.9203
+        },
+        {
+          "text": "ti",
+          "confidence": 0.5699
+        },
+        {
+          "text": "Market V",
+          "confidence": 0.8564
+        }
+      ]
+    },
+    {
+      "seconds": 1.4,
+      "frame": "02-0001.40s.jpg",
+      "lines": [
+        {
+          "text": "ACCUMULATION &",
+          "confidence": 0.9184
+        },
+        {
+          "text": "REVERSAL",
+          "confidence": 0.9666
+        },
+        {
+          "text": "CHOCH",
+          "confidence": 0.9172
+        },
+        {
+          "text": "ii",
+          "confidence": 0.6908
+        },
+        {
+          "text": "Market V",
+          "confidence": 0.858
+        }
+      ]
+    },
+    {
+      "seconds": 2.09,
+      "frame": "03-0002.09s.jpg",
+      "lines": [
+        {
+          "text": "ACCUMULATION &",
+          "confidence": 0.9212
+        },
+        {
+          "text": "REVERSAL",
+          "confidence": 0.9658
+        },
+        {
+          "text": "CHOCH",
+          "confidence": 0.9162
+        },
+        {
+          "text": "ii",
+          "confidence": 0.7277
+        },
+        {
+          "text": "Market V",
+          "confidence": 0.9132
+        }
+      ]
+    },
+    {
+      "seconds": 2.79,
+      "frame": "04-0002.79s.jpg",
+      "lines": [
+        {
+          "text": "ACCUMULATION &",
+          "confidence": 0.9212
+        },
+        {
+          "text": "REVERSAL",
+          "confidence": 0.9658
+        },
+        {
+          "text": "CHOCH",
+          "confidence": 0.9162
+        },
+        {
+          "text": "ii",
+          "confidence": 0.7277
+        },
+        {
+          "text": "Market V",
+          "confidence": 0.9132
+        }
+      ]
+    },
+    {
+      "seconds": 3.49,
+      "frame": "05-0003.49s.jpg",
+      "lines": [
+        {
+          "text": "ACCUMULATION &",
+          "confidence": 0.9191
+        },
+        {
+          "text": "REVERSAL",
+          "confidence": 0.9632
+        },
+        {
+          "text": "CHOCH",
+          "confidence": 0.9155
+        },
+        {
+          "text": "ii",
+          "confidence": 0.6916
+        },
+        {
+          "text": "Ny.",
+          "confidence": 0.5923
+        },
+        {
+          "text": "Market V",
+          "confidence": 0.8899
+        }
+      ]
+    },
+    {
+      "seconds": 4.19,
+      "frame": "06-0004.19s.jpg",
+      "lines": [
+        {
+          "text": "ACCUMULATION &",
+          "confidence": 0.9276
+        },
+        {
+          "text": "REVERSAL",
+          "confidence": 0.9667
+        },
+        {
+          "text": "CHOCH",
+          "confidence": 0.923
+        },
+        {
+          "text": "ii",
+          "confidence": 0.7161
+        },
+        {
+          "text": "Market V",
+          "confidence": 0.8706
+        }
+      ]
+    },
+    {
+      "seconds": 4.88,
+      "frame": "07-0004.88s.jpg",
+      "lines": [
+        {
+          "text": "ACCUMULATION &",
+          "confidence": 0.9276
+        },
+        {
+          "text": "REVERSAL",
+          "confidence": 0.9667
+        },
+        {
+          "text": "CHOCH",
+          "confidence": 0.923
+        },
+        {
+          "text": "ii",
+          "confidence": 0.7161
+        },
+        {
+          "text": "Market V",
+          "confidence": 0.8706
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:13:20.155468+00:00",
+  "language": "en",
+  "language_probability": 0.8571342825889587,
+  "duration": 23.2445625,
+  "segments": [
+    {
+      "start": 0.02,
+      "end": 1.02,
+      "text": "And I was over",
+      "avg_logprob": -0.557,
+      "no_speech_prob": 0.413
+    }
+  ]
+}

@@ -1,0 +1,397 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "—",
+          "confidence": 0.7314
+        },
+        {
+          "text": "itn",
+          "confidence": 0.5748
+        },
+        {
+          "text": "= =",
+          "confidence": 0.7194
+        },
+        {
+          "text": "4",
+          "confidence": 0.8572
+        },
+        {
+          "text": "—",
+          "confidence": 0.631
+        },
+        {
+          "text": "= =",
+          "confidence": 0.6896
+        },
+        {
+          "text": "—",
+          "confidence": 0.6453
+        },
+        {
+          "text": "—",
+          "confidence": 0.5781
+        },
+        {
+          "text": "——",
+          "confidence": 0.589
+        },
+        {
+          "text": "—",
+          "confidence": 0.6667
+        },
+        {
+          "text": "= — =",
+          "confidence": 0.7149
+        },
+        {
+          "text": "—— =",
+          "confidence": 0.7791
+        },
+        {
+          "text": "-",
+          "confidence": 0.7531
+        },
+        {
+          "text": "|",
+          "confidence": 0.765
+        },
+        {
+          "text": "=",
+          "confidence": 0.7588
+        },
+        {
+          "text": "=",
+          "confidence": 0.7342
+        },
+        {
+          "text": "-",
+          "confidence": 0.8502
+        },
+        {
+          "text": "ome",
+          "confidence": 0.5735
+        }
+      ]
+    },
+    {
+      "seconds": 5.35,
+      "frame": "01-0005.35s.jpg",
+      "lines": [
+        {
+          "text": "fh",
+          "confidence": 0.6367
+        },
+        {
+          "text": "j",
+          "confidence": 0.8909
+        }
+      ]
+    },
+    {
+      "seconds": 10.71,
+      "frame": "02-0010.71s.jpg",
+      "lines": [
+        {
+          "text": "this is candle 1",
+          "confidence": 0.9594
+        }
+      ]
+    },
+    {
+      "seconds": 16.06,
+      "frame": "03-0016.06s.jpg",
+      "lines": [
+        {
+          "text": "now watch this",
+          "confidence": 0.9667
+        }
+      ]
+    },
+    {
+      "seconds": 21.42,
+      "frame": "04-0021.42s.jpg",
+      "lines": [
+        {
+          "text": "price only delivered in",
+          "confidence": 0.9661
+        },
+        {
+          "text": "one",
+          "confidence": 0.9684
+        }
+      ]
+    },
+    {
+      "seconds": 26.77,
+      "frame": "05-0026.77s.jpg",
+      "lines": [
+        {
+          "text": "we refer to this as an",
+          "confidence": 0.9606
+        },
+        {
+          "text": "inefficient",
+          "confidence": 0.959
+        }
+      ]
+    },
+    {
+      "seconds": 32.13,
+      "frame": "06-0032.13s.jpg",
+      "lines": [
+        {
+          "text": "the other",
+          "confidence": 0.9679
+        },
+        {
+          "text": "Buy",
+          "confidence": 0.9638
+        }
+      ]
+    },
+    {
+      "seconds": 37.48,
+      "frame": "07-0037.48s.jpg",
+      "lines": [
+        {
+          "text": "and the market",
+          "confidence": 0.9599
+        },
+        {
+          "text": "Buy Sell",
+          "confidence": 0.9319
+        }
+      ]
+    },
+    {
+      "seconds": 42.83,
+      "frame": "08-0042.83s.jpg",
+      "lines": [
+        {
+          "text": "efficiency equals balance",
+          "confidence": 0.9676
+        },
+        {
+          "text": "Efficiency",
+          "confidence": 0.9664
+        },
+        {
+          "text": "Balance",
+          "confidence": 0.9678
+        },
+        {
+          "text": "Buy Sell",
+          "confidence": 0.9408
+        }
+      ]
+    },
+    {
+      "seconds": 48.19,
+      "frame": "09-0048.19s.jpg",
+      "lines": [
+        {
+          "text": "it moves higher but the",
+          "confidence": 0.9605
+        },
+        {
+          "text": "imbalance is",
+          "confidence": 0.9557
+        },
+        {
+          "text": "|",
+          "confidence": 0.6156
+        }
+      ]
+    },
+    {
+      "seconds": 53.54,
+      "frame": "10-0053.54s.jpg",
+      "lines": [
+        {
+          "text": "\"",
+          "confidence": 0.6497
+        }
+      ]
+    },
+    {
+      "seconds": 58.9,
+      "frame": "11-0058.90s.jpg",
+      "lines": [
+        {
+          "text": "see how price retraces",
+          "confidence": 0.9643
+        },
+        {
+          "text": "right into the gap",
+          "confidence": 0.9654
+        },
+        {
+          "text": "\"",
+          "confidence": 0.634
+        }
+      ]
+    },
+    {
+      "seconds": 64.25,
+      "frame": "12-0064.25s.jpg",
+      "lines": [
+        {
+          "text": "\"",
+          "confidence": 0.612
+        }
+      ]
+    },
+    {
+      "seconds": 69.61,
+      "frame": "13-0069.61s.jpg",
+      "lines": [
+        {
+          "text": "\"",
+          "confidence": 0.6067
+        },
+        {
+          "text": "|",
+          "confidence": 0.5555
+        }
+      ]
+    },
+    {
+      "seconds": 74.96,
+      "frame": "14-0074.96s.jpg",
+      "lines": [
+        {
+          "text": "\"",
+          "confidence": 0.6185
+        },
+        {
+          "text": "|",
+          "confidence": 0.5726
+        }
+      ]
+    },
+    {
+      "seconds": 80.32,
+      "frame": "15-0080.32s.jpg",
+      "lines": [
+        {
+          "text": "\"",
+          "confidence": 0.6328
+        },
+        {
+          "text": "|",
+          "confidence": 0.8068
+        }
+      ]
+    },
+    {
+      "seconds": 85.67,
+      "frame": "16-0085.67s.jpg",
+      "lines": [
+        {
+          "text": "fh",
+          "confidence": 0.661
+        },
+        {
+          "text": "j",
+          "confidence": 0.8631
+        }
+      ]
+    },
+    {
+      "seconds": 91.02,
+      "frame": "17-0091.02s.jpg",
+      "lines": [
+        {
+          "text": "th one other DR",
+          "confidence": 0.9625
+        },
+        {
+          "text": "fh",
+          "confidence": 0.6667
+        },
+        {
+          "text": "j",
+          "confidence": 0.885
+        }
+      ]
+    },
+    {
+      "seconds": 96.38,
+      "frame": "18-0096.38s.jpg",
+      "lines": [
+        {
+          "text": "—",
+          "confidence": 0.6791
+        }
+      ]
+    },
+    {
+      "seconds": 101.73,
+      "frame": "19-0101.73s.jpg",
+      "lines": [
+        {
+          "text": "—",
+          "confidence": 0.6557
+        }
+      ]
+    },
+    {
+      "seconds": 107.09,
+      "frame": "20-0107.09s.jpg",
+      "lines": [
+        {
+          "text": "fh",
+          "confidence": 0.5638
+        }
+      ]
+    },
+    {
+      "seconds": 112.44,
+      "frame": "21-0112.44s.jpg",
+      "lines": [
+        {
+          "text": "fh",
+          "confidence": 0.5995
+        },
+        {
+          "text": "I",
+          "confidence": 0.6215
+        }
+      ]
+    },
+    {
+      "seconds": 117.8,
+      "frame": "22-0117.80s.jpg",
+      "lines": [
+        {
+          "text": "fh",
+          "confidence": 0.5678
+        }
+      ]
+    },
+    {
+      "seconds": 123.15,
+      "frame": "23-0123.15s.jpg",
+      "lines": [
+        {
+          "text": "algor ithmic price action",
+          "confidence": 0.9335
+        },
+        {
+          "text": "fh",
+          "confidence": 0.6545
+        },
+        {
+          "text": "I",
+          "confidence": 0.5685
+        }
+      ]
+    }
+  ]
+}

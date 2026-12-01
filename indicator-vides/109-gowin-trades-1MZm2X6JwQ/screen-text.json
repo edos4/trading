@@ -1,0 +1,139 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.7772
+        }
+      ]
+    },
+    {
+      "seconds": 5.52,
+      "frame": "01-0005.52s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.7328
+        }
+      ]
+    },
+    {
+      "seconds": 11.03,
+      "frame": "02-0011.03s.jpg",
+      "lines": [
+        {
+          "text": "CHALLENGE YOUR TRADING KNOWLEDGE",
+          "confidence": 0.9632
+        },
+        {
+          "text": "IN THIS PROFILE",
+          "confidence": 0.958
+        },
+        {
+          "text": "|",
+          "confidence": 0.9499
+        },
+        {
+          "text": "|",
+          "confidence": 0.9436
+        },
+        {
+          "text": "|",
+          "confidence": 0.9296
+        },
+        {
+          "text": "|",
+          "confidence": 0.9433
+        }
+      ]
+    },
+    {
+      "seconds": 16.55,
+      "frame": "03-0016.55s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 22.07,
+      "frame": "04-0022.07s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 27.58,
+      "frame": "05-0027.58s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 33.1,
+      "frame": "06-0033.10s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 38.62,
+      "frame": "07-0038.62s.jpg",
+      "lines": [
+        {
+          "text": "BOS",
+          "confidence": 0.9623
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9457
+        }
+      ]
+    },
+    {
+      "seconds": 44.13,
+      "frame": "08-0044.13s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 49.65,
+      "frame": "09-0049.65s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 55.17,
+      "frame": "10-0055.17s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 60.68,
+      "frame": "11-0060.68s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 66.2,
+      "frame": "12-0066.20s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 71.72,
+      "frame": "13-0071.72s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 77.23,
+      "frame": "14-0077.23s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 82.75,
+      "frame": "15-0082.75s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 88.27,
+      "frame": "16-0088.27s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 93.78,
+      "frame": "17-0093.78s.jpg",
+      "lines": []
+    }
+  ]
+}

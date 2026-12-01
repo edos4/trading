@@ -1,0 +1,54 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+The ONE signal that separates
+40% win ratesfrom 80% WIN
+|
+RATES
+| ‘I.
+ill
+
+[5.86s frame 01-0005.86s.jpg]
+1
+
+[11.72s frame 02-0011.72s.jpg]
+Reversal Signs
+1. Acceleration
+2. Liquidity Sweep
+2
+
+[17.58s frame 03-0017.58s.jpg]
+,
+I
+
+[23.44s frame 04-0023.44s.jpg]
+_*
+|
+"|
+
+[29.30s frame 05-0029.30s.jpg]
+on 4HR
+Key Level
+
+[35.16s frame 06-0035.16s.jpg]
+on 4HR
+Key Level
+ar
+
+[41.02s frame 07-0041.02s.jpg]
+
+[46.88s frame 08-0046.88s.jpg]
+=:
+
+[52.74s frame 09-0052.74s.jpg]
+||
+"|
+on 4HR
+Key Level
+
+[58.60s frame 10-0058.60s.jpg]
+on
+*
+| ih
+Comment
+EMT"

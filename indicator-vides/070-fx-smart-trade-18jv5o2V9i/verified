@@ -1,0 +1,16 @@
+{
+  "status": "verified",
+  "reviewed_at": "2026-11-16T06:38:08.388245+08:00",
+  "scope": "Writeup fidelity to the available local video evidence; not strategy validation or integration approval.",
+  "video_sha256": "af167041ef0cc251aff48f1c4f513600c01762222185a8098b0b927e3e38e088",
+  "writeup_sha256": "0974d0cbd0026934ca7676d8083f77ff6066f48719327f38216eca8e6cfcf1fe",
+  "evidence": [
+    "video.mp4",
+    "transcript.txt",
+    "frames/index.json",
+    "frames/contact-sheet.jpg",
+    "video.description"
+  ],
+  "method": "Compared the source-specific writeup with the complete saved speech transcript/caption and directly inspected timestamped video frames. Machine transcription uncertainty and missing strategy rules remain explicit.",
+  "review_notes": "Added the final visible short overlay: upside sweep failure, risk above the wick and objective at the original candle low."
+}

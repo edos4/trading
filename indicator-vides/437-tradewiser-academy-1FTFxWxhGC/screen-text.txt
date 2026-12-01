@@ -1,0 +1,62 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+15 Min High/Low
+Breakout Strategy
+Best Entry Setup
+
+[2.35s frame 01-0002.35s.jpg]
+15 Min High/Low
+Breakout Strategy
+15 minute high
+=
+i}
+15 Minute Low
+Best Entry Setup
+
+[4.69s frame 02-0004.69s.jpg]
+15 Min High/Low
+Breakout Strategy
+15 minute high
+|
+Morning Star
+1
+15 Minute Low
+Best Entry Setup
+
+[7.04s frame 03-0007.04s.jpg]
+15 Min High/Low
+Breakout Strategy
+15 minute high
+Bullish Harami
+i}
+15 Minute Low
+Best Entry Setup
+
+[9.38s frame 04-0009.38s.jpg]
+15 Minutes High/Low
+Breakout Strategy
+15 minute high
+15 Minute Low
+1
+Best Entry Set Up
+
+[11.73s frame 05-0011.73s.jpg]
+15 Minutes High/Low
+Breakout Strategy
+15 minute high
+Bearish engulfing
+15 Minute Low
+Best Entry Set Up
+
+[14.07s frame 06-0014.07s.jpg]
+15 Minutes High/Low
+Breakout Strategy
+15 minute high
+Evening star
+15 Minute Low
+Best Entry Set Up
+
+[16.42s frame 07-0016.42s.jpg]
+Bearish Harami
+|

@@ -1,0 +1,124 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+TRADING
+THGLINE HERE
+|
+ll
+|
+1312.5
+Target: 0.5 (0.15%) 5, Amount
+Closed
+0.5, Qty: 625
+Risk/ Reward Ratio
+1.25
+
+[6.22s frame 01-0006.22s.jpg]
+UU
+Indicators, Metrics & Strate
+ies
+TRADING
+HER
+Average Dire
+My scripts
+Linear Regre
+Technicals
+% Market Struc
+dif]
+Financials
+Range Filter
+Community Scripts
+UT Bot Alert:
+Volume Base
+STRATEGY
+@
+
+[12.44s frame 02-0012.44s.jpg]
+oo
+AA
+MACD
+Inputs
+Style
+Visibility
+Timeframe Chart
+TRADING
+THGLINE HERE
+v Gaps
+Fast Length
+Slow Length
+Source
+close
+Signal Smoothing
+9
+EMA
+Oscillator MA Type
+Signal Line MA Type EMA
+HERE
+MACD Line
+Signal Line
+
+[18.66s frame 03-0018.66s.jpg]
+RSI
+Inputs
+Style
+Visibility
+Timeframe
+Chart
+Gap
+NG
+HERE
+RSI Length
+14
+Source
+close
+MA Type
+SMA
+14
+MA Length
+BB StdDev
+3q
+Defaults
+Cancel
+
+[24.89s frame 04-0024.89s.jpg]
+O00
+@ Alert
+SAR
+Gay
+i
+Inputs
+Style
+Visibility
+TRADING
+TAGLINE HERE
+Timeframe
+Chart
+Gaps
+Start
+0.01
+Increment
+0.02
+Max Value
+0.2
+Defaults
+nl
+05:00
+05:30
+(+
+Db DI
+10x
+Dll
+
+[31.11s frame 05-0031.11s.jpg]
+TRADING
+TAGLINE HERE
+“al,
+yy
+
+[37.33s frame 06-0037.33s.jpg]
+TRADING
+HERE
+MO”
+
+[43.55s frame 07-0043.55s.jpg]
+——

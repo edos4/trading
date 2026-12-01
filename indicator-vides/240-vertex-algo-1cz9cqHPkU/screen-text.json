@@ -1,0 +1,493 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Imagine opening TradingView",
+          "confidence": 0.9354
+        },
+        {
+          "text": "and seeing this...",
+          "confidence": 0.9653
+        },
+        {
+          "text": "©",
+          "confidence": 0.6072
+        }
+      ]
+    },
+    {
+      "seconds": 1.8,
+      "frame": "01-0001.80s.jpg",
+      "lines": [
+        {
+          "text": "Imagine opening TradingView",
+          "confidence": 0.9336
+        },
+        {
+          "text": "and seeing this...",
+          "confidence": 0.966
+        },
+        {
+          "text": "|",
+          "confidence": 0.8995
+        },
+        {
+          "text": "88 | Aer repay |",
+          "confidence": 0.7303
+        },
+        {
+          "text": "Indicators, metrics, and strategies",
+          "confidence": 0.9684
+        },
+        {
+          "text": "| Q Bearch",
+          "confidence": 0.755
+        },
+        {
+          "text": "PERSONAL",
+          "confidence": 0.9674
+        },
+        {
+          "text": "SCRIPT NAME",
+          "confidence": 0.9597
+        },
+        {
+          "text": "AUTHOR",
+          "confidence": 0.9306
+        },
+        {
+          "text": "Favorites",
+          "confidence": 0.9631
+        },
+        {
+          "text": "- Edge Signals",
+          "confidence": 0.9301
+        },
+        {
+          "text": "Vertex_Algo",
+          "confidence": 0.8729
+        },
+        {
+          "text": "fe}",
+          "confidence": 0.7259
+        },
+        {
+          "text": "My scripts",
+          "confidence": 0.9679
+        },
+        {
+          "text": "Purchased",
+          "confidence": 0.8903
+        },
+        {
+          "text": "BUILT-IN",
+          "confidence": 0.9393
+        },
+        {
+          "text": "Technicals",
+          "confidence": 0.9
+        },
+        {
+          "text": "dil Fundamentals",
+          "confidence": 0.7728
+        },
+        {
+          "text": "COMMUNITY",
+          "confidence": 0.9562
+        },
+        {
+          "text": "Editors’ picks",
+          "confidence": 0.7657
+        },
+        {
+          "text": "4 Top",
+          "confidence": 0.7725
+        },
+        {
+          "text": "Trending",
+          "confidence": 0.8333
+        },
+        {
+          "text": "A Marketplace",
+          "confidence": 0.8957
+        }
+      ]
+    },
+    {
+      "seconds": 3.6,
+      "frame": "02-0003.60s.jpg",
+      "lines": [
+        {
+          "text": "Imagine opening TradingView",
+          "confidence": 0.9343
+        },
+        {
+          "text": "and seeing this...",
+          "confidence": 0.9635
+        },
+        {
+          "text": "@",
+          "confidence": 0.9094
+        },
+        {
+          "text": "Br",
+          "confidence": 0.7696
+        },
+        {
+          "text": "@ | 15m | | indicators ~ 99 | @ Alert <4",
+          "confidence": 0.8108
+        },
+        {
+          "text": "15-Binance ©",
+          "confidence": 0.7117
+        },
+        {
+          "text": "VertexAlgo - Edge Signals @",
+          "confidence": 0.914
+        },
+        {
+          "text": "|",
+          "confidence": 0.9471
+        },
+        {
+          "text": "%",
+          "confidence": 0.8093
+        }
+      ]
+    },
+    {
+      "seconds": 5.41,
+      "frame": "03-0005.41s.jpg",
+      "lines": [
+        {
+          "text": "Imagine opening TradingView",
+          "confidence": 0.935
+        },
+        {
+          "text": "and seeing this...",
+          "confidence": 0.9666
+        },
+        {
+          "text": "© | 15m | 06 | indicators -~ 99 | G Alert",
+          "confidence": 0.805
+        },
+        {
+          "text": "@Bitcoin Binance @",
+          "confidence": 0.7414
+        },
+        {
+          "text": "VertexAlgo - Edge Signals",
+          "confidence": 0.9473
+        },
+        {
+          "text": "18)",
+          "confidence": 0.601
+        },
+        {
+          "text": "|",
+          "confidence": 0.875
+        },
+        {
+          "text": "%",
+          "confidence": 0.6006
+        },
+        {
+          "text": "=|",
+          "confidence": 0.7416
+        },
+        {
+          "text": "i",
+          "confidence": 0.6987
+        }
+      ]
+    },
+    {
+      "seconds": 7.21,
+      "frame": "04-0007.21s.jpg",
+      "lines": [
+        {
+          "text": "Imagine opening TradingView",
+          "confidence": 0.936
+        },
+        {
+          "text": "and seeing this...",
+          "confidence": 0.9649
+        },
+        {
+          "text": "© | | 0 | | Alert 46 Rep",
+          "confidence": 0.6553
+        },
+        {
+          "text": "18. Binanee ©",
+          "confidence": 0.6926
+        },
+        {
+          "text": "|",
+          "confidence": 0.624
+        },
+        {
+          "text": "}",
+          "confidence": 0.8052
+        },
+        {
+          "text": "|",
+          "confidence": 0.9063
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.8996
+        },
+        {
+          "text": "00",
+          "confidence": 0.8068
+        },
+        {
+          "text": "18100",
+          "confidence": 0.6613
+        },
+        {
+          "text": "a",
+          "confidence": 0.7792
+        },
+        {
+          "text": "6",
+          "confidence": 0.7937
+        },
+        {
+          "text": "10 6D 1M 3M OM YTD BY An!",
+          "confidence": 0.7384
+        }
+      ]
+    },
+    {
+      "seconds": 9.01,
+      "frame": "05-0009.01s.jpg",
+      "lines": [
+        {
+          "text": "Imagine opening TradingView",
+          "confidence": 0.9356
+        },
+        {
+          "text": "and seeing this...",
+          "confidence": 0.9663
+        },
+        {
+          "text": "we ~ 4",
+          "confidence": 0.6839
+        },
+        {
+          "text": "—",
+          "confidence": 0.7003
+        },
+        {
+          "text": "@",
+          "confidence": 0.6098
+        },
+        {
+          "text": "&",
+          "confidence": 0.8152
+        },
+        {
+          "text": "View",
+          "confidence": 0.7018
+        },
+        {
+          "text": "1559",
+          "confidence": 0.6162
+        },
+        {
+          "text": "1260",
+          "confidence": 0.5714
+        },
+        {
+          "text": "6",
+          "confidence": 0.8014
+        },
+        {
+          "text": "1280",
+          "confidence": 0.8561
+        },
+        {
+          "text": "WY Sy",
+          "confidence": 0.7012
+        }
+      ]
+    },
+    {
+      "seconds": 10.81,
+      "frame": "06-0010.81s.jpg",
+      "lines": [
+        {
+          "text": "Imagine opening TradingView",
+          "confidence": 0.9344
+        },
+        {
+          "text": "and seeing this...",
+          "confidence": 0.9332
+        },
+        {
+          "text": "= =:",
+          "confidence": 0.7066
+        },
+        {
+          "text": "=",
+          "confidence": 0.577
+        },
+        {
+          "text": "=",
+          "confidence": 0.9531
+        },
+        {
+          "text": "™",
+          "confidence": 0.7749
+        },
+        {
+          "text": "=",
+          "confidence": 0.7783
+        }
+      ]
+    },
+    {
+      "seconds": 12.62,
+      "frame": "07-0012.62s.jpg",
+      "lines": [
+        {
+          "text": "Imagine opening",
+          "confidence": 0.9591
+        },
+        {
+          "text": "Tradin",
+          "confidence": 0.9198
+        },
+        {
+          "text": "and seeing this...",
+          "confidence": 0.9437
+        },
+        {
+          "text": "( trade",
+          "confidence": 0.914
+        },
+        {
+          "text": "16m 44",
+          "confidence": 0.6283
+        },
+        {
+          "text": "wie hhh bh",
+          "confidence": 0.5886
+        },
+        {
+          "text": "65,800.06",
+          "confidence": 0.7607
+        },
+        {
+          "text": "65,400.00",
+          "confidence": 0.9475
+        },
+        {
+          "text": "65,200.00",
+          "confidence": 0.9649
+        },
+        {
+          "text": "65,000.00",
+          "confidence": 0.9669
+        },
+        {
+          "text": "64,800.00",
+          "confidence": 0.9663
+        },
+        {
+          "text": "ni",
+          "confidence": 0.6394
+        },
+        {
+          "text": "64,600.00",
+          "confidence": 0.9663
+        },
+        {
+          "text": "64,400.00",
+          "confidence": 0.9649
+        },
+        {
+          "text": "64,200.00",
+          "confidence": 0.9647
+        },
+        {
+          "text": "64,000.00",
+          "confidence": 0.9617
+        },
+        {
+          "text": "63,800.00",
+          "confidence": 0.9383
+        },
+        {
+          "text": "63,600.00",
+          "confidence": 0.957
+        },
+        {
+          "text": "63,400.00",
+          "confidence": 0.9141
+        },
+        {
+          "text": "63,200.00",
+          "confidence": 0.6243
+        },
+        {
+          "text": "63,000.00",
+          "confidence": 0.8432
+        },
+        {
+          "text": "62,800.00",
+          "confidence": 0.923
+        },
+        {
+          "text": "62,400.00",
+          "confidence": 0.9176
+        },
+        {
+          "text": "62,200.00",
+          "confidence": 0.682
+        },
+        {
+          "text": "|",
+          "confidence": 0.6225
+        },
+        {
+          "text": "(",
+          "confidence": 0.9274
+        },
+        {
+          "text": "10",
+          "confidence": 0.9482
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9642
+        },
+        {
+          "text": "®",
+          "confidence": 0.6368
+        },
+        {
+          "text": "8",
+          "confidence": 0.8293
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9436
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9659
+        },
+        {
+          "text": "17:29:55 UTC-4",
+          "confidence": 0.8278
+        }
+      ]
+    }
+  ]
+}

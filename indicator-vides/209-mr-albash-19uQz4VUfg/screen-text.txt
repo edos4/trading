@@ -1,0 +1,68 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+Smart Money Concept
+| Is
+|
+
+[4.19s frame 01-0004.19s.jpg]
+Smart Money Concept
+h
+|
+|
+
+[8.39s frame 02-0008.39s.jpg]
+Smart Money Concept
+h
+|
+|
+
+[12.58s frame 03-0012.58s.jpg]
+Smart Money Concept
+0.618
+|
+|
+iy
+ZON!
+
+[16.77s frame 04-0016.77s.jpg]
+Smart Money Concept
+|
+h
+|
+7
+GOLDEN ZONE - - - -
+
+[20.96s frame 05-0020.96s.jpg]
+Smart Money Concept
+h
+7
+GOLDEN ZON!
+h
+
+[25.16s frame 06-0025.16s.jpg]
+Smart Money Concept
+My
+CHOCH ;
+GOLDEN
+STOP - LOSS
+|
+Me
+
+[29.35s frame 07-0029.35s.jpg]
+Smart Money Concept
+—— 1.47.
+TARGET
+4.272
+086
+0.618
+0.5
+0.382
+CHOCH
+0.236
+|
+GOLDEN ZONE
+0.618
+STOP - LOSS
+|
+1

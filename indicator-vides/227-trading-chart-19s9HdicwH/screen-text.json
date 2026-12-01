@@ -1,0 +1,377 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "TRELINE MERE",
+          "confidence": 0.7963
+        }
+      ]
+    },
+    {
+      "seconds": 3.05,
+      "frame": "01-0003.05s.jpg",
+      "lines": [
+        {
+          "text": "Indicators, Metrics & Strategies",
+          "confidence": 0.9451
+        },
+        {
+          "text": "Favorites",
+          "confidence": 0.8179
+        },
+        {
+          "text": "Indicators",
+          "confidence": 0.963
+        },
+        {
+          "text": "Strate",
+          "confidence": 0.9671
+        },
+        {
+          "text": "My scripts",
+          "confidence": 0.9643
+        },
+        {
+          "text": "SCRIPT NAME",
+          "confidence": 0.9669
+        },
+        {
+          "text": "“All Candlestick Patter",
+          "confidence": 0.8264
+        },
+        {
+          "text": "TRADING",
+          "confidence": 0.9595
+        },
+        {
+          "text": "Abandoned Baby - Bea",
+          "confidence": 0.9502
+        },
+        {
+          "text": "Financials",
+          "confidence": 0.9614
+        },
+        {
+          "text": "Abandoned Baby - Bull",
+          "confidence": 0.9483
+        },
+        {
+          "text": "Community Scripts",
+          "confidence": 0.9504
+        },
+        {
+          "text": "Dark Cloud Cover - Bez",
+          "confidence": 0.9512
+        },
+        {
+          "text": "Doji",
+          "confidence": 0.9298
+        },
+        {
+          "text": "Doji Star - Bearish",
+          "confidence": 0.9385
+        },
+        {
+          "text": "Doji Star - Bullish",
+          "confidence": 0.9379
+        },
+        {
+          "text": "Downside Tasuki Gap -",
+          "confidence": 0.9269
+        },
+        {
+          "text": "Dragonfly Doji - Bullist",
+          "confidence": 0.924
+        },
+        {
+          "text": "GO",
+          "confidence": 0.9193
+        },
+        {
+          "text": "Engulfing - Bearish",
+          "confidence": 0.9387
+        },
+        {
+          "text": "Engulfing - Bullish",
+          "confidence": 0.9376
+        },
+        {
+          "text": "Evening Doji Star - Bez",
+          "confidence": 0.9321
+        },
+        {
+          "text": "Aw",
+          "confidence": 0.5754
+        },
+        {
+          "text": "rategy Tester",
+          "confidence": 0.936
+        },
+        {
+          "text": "Trading Panel",
+          "confidence": 0.9647
+        }
+      ]
+    },
+    {
+      "seconds": 6.11,
+      "frame": "02-0006.11s.jpg",
+      "lines": [
+        {
+          "text": "Indicators, Metrics & Strategies",
+          "confidence": 0.9433
+        },
+        {
+          "text": "Q |",
+          "confidence": 0.9447
+        },
+        {
+          "text": "SCRIPT NAME",
+          "confidence": 0.9675
+        },
+        {
+          "text": "Average Directional In",
+          "confidence": 0.9533
+        },
+        {
+          "text": "My scripts",
+          "confidence": 0.9651
+        },
+        {
+          "text": "W Linear Regression Canc",
+          "confidence": 0.8988
+        },
+        {
+          "text": "W Range Filter & Labels",
+          "confidence": 0.9264
+        },
+        {
+          "text": "TR",
+          "confidence": 0.9384
+        },
+        {
+          "text": "asst",
+          "confidence": 0.6061
+        },
+        {
+          "text": "Financials",
+          "confidence": 0.9632
+        },
+        {
+          "text": "UT Bot Alerts",
+          "confidence": 0.9327
+        },
+        {
+          "text": "Community",
+          "confidence": 0.9216
+        },
+        {
+          "text": "Volume Based Buy and",
+          "confidence": 0.965
+        },
+        {
+          "text": "TECHNICALS",
+          "confidence": 0.913
+        },
+        {
+          "text": "Aw",
+          "confidence": 0.7652
+        },
+        {
+          "text": "rategy Tester",
+          "confidence": 0.9433
+        },
+        {
+          "text": "Trading Panel",
+          "confidence": 0.9646
+        }
+      ]
+    },
+    {
+      "seconds": 9.16,
+      "frame": "03-0009.16s.jpg",
+      "lines": [
+        {
+          "text": "ime profile",
+          "confidence": 0.8635
+        },
+        {
+          "text": "Auto",
+          "confidence": 0.9667
+        },
+        {
+          "text": "WERE",
+          "confidence": 0.6426
+        },
+        {
+          "text": "ADING",
+          "confidence": 0.9105
+        },
+        {
+          "text": "CANDLESTICK",
+          "confidence": 0.898
+        }
+      ]
+    },
+    {
+      "seconds": 12.22,
+      "frame": "04-0012.22s.jpg",
+      "lines": [
+        {
+          "text": "trategies",
+          "confidence": 0.922
+        },
+        {
+          "text": "Indicators",
+          "confidence": 0.9655
+        },
+        {
+          "text": "Strategies",
+          "confidence": 0.9626
+        },
+        {
+          "text": "Volume profile",
+          "confidence": 0.965
+        },
+        {
+          "text": "Auto Pitchfork",
+          "confidence": 0.9616
+        },
+        {
+          "text": "ag Chart Pattern",
+          "confidence": 0.9555
+        },
+        {
+          "text": "nant Chart Pattern",
+          "confidence": 0.9504
+        },
+        {
+          "text": "ME",
+          "confidence": 0.9683
+        },
+        {
+          "text": "TRADING",
+          "confidence": 0.9588
+        },
+        {
+          "text": "API",
+          "confidence": 0.7396
+        },
+        {
+          "text": "Bullish Flag Chart Pattern",
+          "confidence": 0.9315
+        },
+        {
+          "text": "Bullish Pennant Chart Pattern",
+          "confidence": 0.9526
+        },
+        {
+          "text": "Double Bottom Chart Pattern",
+          "confidence": 0.9582
+        },
+        {
+          "text": "Double Top Chart Pattern",
+          "confidence": 0.958
+        },
+        {
+          "text": "Elliott Wave Chart Pattern",
+          "confidence": 0.9442
+        },
+        {
+          "text": "Falling Wedge Chart Pattern",
+          "confidence": 0.9559
+        },
+        {
+          "text": "Head And Shoulders Chart Pattern",
+          "confidence": 0.9529
+        },
+        {
+          "text": "Inverse Head And Shoulders Chart Pattern",
+          "confidence": 0.9571
+        },
+        {
+          "text": "Rectangle Chart Pattern",
+          "confidence": 0.9536
+        },
+        {
+          "text": "Rising Wedge Chart Pattern",
+          "confidence": 0.957
+        },
+        {
+          "text": "Triangle Chart Pattern",
+          "confidence": 0.9531
+        }
+      ]
+    },
+    {
+      "seconds": 15.27,
+      "frame": "05-0015.27s.jpg",
+      "lines": [
+        {
+          "text": "TRADING",
+          "confidence": 0.9494
+        },
+        {
+          "text": "TRELINE MERE",
+          "confidence": 0.8209
+        },
+        {
+          "text": "Bullish Flag",
+          "confidence": 0.9603
+        },
+        {
+          "text": "f",
+          "confidence": 0.8635
+        }
+      ]
+    },
+    {
+      "seconds": 18.33,
+      "frame": "06-0018.33s.jpg",
+      "lines": [
+        {
+          "text": "Bullish Flag",
+          "confidence": 0.9366
+        },
+        {
+          "text": "TRADING",
+          "confidence": 0.9521
+        },
+        {
+          "text": "TRELINE MERE",
+          "confidence": 0.7744
+        },
+        {
+          "text": "I",
+          "confidence": 0.5832
+        },
+        {
+          "text": "|",
+          "confidence": 0.7419
+        }
+      ]
+    },
+    {
+      "seconds": 21.38,
+      "frame": "07-0021.38s.jpg",
+      "lines": [
+        {
+          "text": "llish Flag",
+          "confidence": 0.7657
+        },
+        {
+          "text": "TRADING",
+          "confidence": 0.9567
+        },
+        {
+          "text": "TRELINE MERE",
+          "confidence": 0.7738
+        }
+      ]
+    }
+  ]
+}

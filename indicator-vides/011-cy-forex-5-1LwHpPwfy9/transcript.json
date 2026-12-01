@@ -1,0 +1,1200 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:28:42.467394+00:00",
+  "language": "en",
+  "language_probability": 0.9997345805168152,
+  "duration": 684.0741875,
+  "segments": [
+    {
+      "start": 0.37,
+      "end": 4.67,
+      "text": "The fair value gap, one of the most powerful concepts in trading.",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 4.67,
+      "end": 8.57,
+      "text": "This exact strategy has led me to many profitable trades in my career.",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 8.57,
+      "end": 13.53,
+      "text": "But the problem is, many traders actually use it incorrectly, causing them to lose money",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 13.53,
+      "end": 14.53,
+      "text": "from it.",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 14.53,
+      "end": 18.67,
+      "text": "The most confusing part about trading the fair value gap is figuring out which ones",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 18.67,
+      "end": 20.53,
+      "text": "are most likely to work.",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 20.53,
+      "end": 21.95,
+      "text": "But here's the truth.",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 21.95,
+      "end": 24.41,
+      "text": "Not all fair value gaps are equal.",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 24.41,
+      "end": 27.85,
+      "text": "Some have a much higher chance of being profitable than others.",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 27.85,
+      "end": 32.27,
+      "text": "In this video, I'll reveal the secret hacks to help you spot which fair value gaps have",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 32.27,
+      "end": 34.61,
+      "text": "the highest chance of success.",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 34.61,
+      "end": 39.25,
+      "text": "And as a bonus, I'll also reveal the top 3 trading strategies using the fair value",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 39.25,
+      "end": 42.47,
+      "text": "gaps that I use to land consistent profits.",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 42.47,
+      "end": 44.93,
+      "text": "So without further ado, let's dive in.",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 44.93,
+      "end": 47.45,
+      "text": "First, what is a fair value gap?",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 47.45,
+      "end": 51.89,
+      "text": "A fair value gap is a formation on a chart that involves price moving sharply towards",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 51.89,
+      "end": 55.31,
+      "text": "one direction, forming a gap on the candlestick.",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 55.31,
+      "end": 59.99,
+      "text": "the price is then drawn back to the gap like a magnet as it attempts to retest or fill",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 59.99,
+      "end": 65.11,
+      "text": "the gap. Traders can then look to enter a position at the gap, aiming to profit as price",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 65.11,
+      "end": 70.39,
+      "text": "tends to bounce off after retesting it. To plot a fair value gap, you first need to",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 70.39,
+      "end": 76.35,
+      "text": "identify a three candle sequence. Then, look for a large candle between two smaller candles",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 76.35,
+      "end": 80.29,
+      "text": "where the high of the first candle and the low of the third candle do not overlap",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 80.29,
+      "end": 84.19,
+      "text": "with the middle candle. The gap between the high of the first candle and the",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 84.19,
+      "end": 87.47,
+      "text": "The low of the third candle is called the Fair Value Gap.",
+      "avg_logprob": -0.158,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 87.47,
+      "end": 92.21,
+      "text": "Next, you can draw a rectangle on the chart to mark the gap.",
+      "avg_logprob": -0.158,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 92.21,
+      "end": 95.35,
+      "text": "This concept also applies to the bearish setups.",
+      "avg_logprob": -0.158,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 95.35,
+      "end": 99.83,
+      "text": "Remember, if there's no gap between the high of the first candle and the low of the",
+      "avg_logprob": -0.158,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 99.83,
+      "end": 104.99,
+      "text": "third candle, then there is no Fair Value Gap, regardless of how large the second candle",
+      "avg_logprob": -0.158,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 104.99,
+      "end": 105.99,
+      "text": "is.",
+      "avg_logprob": -0.158,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 105.99,
+      "end": 109.79,
+      "text": "Alright, so now you know how to spot and draw a Fair Value Gap.",
+      "avg_logprob": -0.158,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 109.79,
+      "end": 113.83,
+      "text": "However, as I mentioned earlier, not all Fair Value Gaps are equal.",
+      "avg_logprob": -0.158,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 113.83,
+      "end": 117.03,
+      "text": "have a much higher chance of giving you a profitable trade.",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 117.03,
+      "end": 121.27,
+      "text": "So now, I'm going to share 5 hacks that I use to help you identify which fair value",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 121.27,
+      "end": 123.43,
+      "text": "gaps are the most profitable.",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 123.43,
+      "end": 124.43,
+      "text": "1.",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 124.43,
+      "end": 129.47,
+      "text": "To ensure that a fair value gap has a high chance of success, it needs to remain what's",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 129.47,
+      "end": 133.55,
+      "text": "called unmitigated, which means not tested.",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 133.55,
+      "end": 137.99,
+      "text": "And so, whenever you see a fair value gap on a chart, you need to make sure that",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 137.99,
+      "end": 141.15,
+      "text": "it hasn't been retested by the price yet.",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 141.15,
+      "end": 146.35,
+      "text": "the effectiveness of a fair value gap decreases once the price touches it for the first time.",
+      "avg_logprob": -0.078,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 146.91,
+      "end": 152.03,
+      "text": "For example, if you see a fair value gap that forms, but you also notice that the price has",
+      "avg_logprob": -0.078,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 152.03,
+      "end": 157.79,
+      "text": "already retested it, then it's no longer an effective fair value gap. Another important thing",
+      "avg_logprob": -0.078,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 157.79,
+      "end": 162.35,
+      "text": "to note is that the price shouldn't retrace too deeply to the point where it closes below",
+      "avg_logprob": -0.078,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 162.35,
+      "end": 168.91,
+      "text": "the gap. If it does, then the fair value gap is also invalidated. So the best fair value",
+      "avg_logprob": -0.078,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 168.91,
+      "end": 172.23,
+      "text": "value gap entry is when the price hasn't retested it before.",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 172.23,
+      "end": 177.79,
+      "text": "And when it does retest for the first time, make sure it doesn't break below the gap.",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 177.79,
+      "end": 179.31,
+      "text": "Number 2.",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 179.31,
+      "end": 184.31,
+      "text": "Whenever you spot multiple fair value gaps on one setup, such as this example, always",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 184.31,
+      "end": 187.03,
+      "text": "prefer the ones with large size.",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 187.03,
+      "end": 191.91,
+      "text": "Larger fair value gaps, such as this one, almost always work better compared to smaller",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 191.91,
+      "end": 197.19,
+      "text": "ones, because they represent a stronger imbalance between buyers and sellers.",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 197.19,
+      "end": 202.55,
+      "text": "This means they are more likely to act as stronger areas of support or resistance.",
+      "avg_logprob": -0.086,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 202.55,
+      "end": 204.37,
+      "text": "Moving on to number three.",
+      "avg_logprob": -0.086,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 204.37,
+      "end": 208.89,
+      "text": "If you found a setup with multiple fair value gaps that are about the same size and none",
+      "avg_logprob": -0.086,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 208.89,
+      "end": 214.39,
+      "text": "stand out as significantly larger, you'll need to filter them out based on their position.",
+      "avg_logprob": -0.086,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 214.39,
+      "end": 219.07,
+      "text": "The ones you use are the fair value gaps located in the lower portion of the move,",
+      "avg_logprob": -0.086,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 219.07,
+      "end": 221.95,
+      "text": "which usually has a higher chance of working.",
+      "avg_logprob": -0.086,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 221.95,
+      "end": 225.63,
+      "text": "But to do this more precisely, you'll need a tool.",
+      "avg_logprob": -0.086,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 225.63,
+      "end": 230.37,
+      "text": "On a charting platform like TradingView, you can use the GAMBOX tool.",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 230.37,
+      "end": 237.11,
+      "text": "You then go to Settings and set the price levels to 0, 0.5, and 1.",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 237.11,
+      "end": 241.23,
+      "text": "To use the tool, you drag it from the swing low to the swing high of the movement that",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 241.23,
+      "end": 244.19,
+      "text": "contains multiple fair value gaps.",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 244.19,
+      "end": 248.11,
+      "text": "This line in the middle separates the fair value gaps, and you should only focus on",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 248.11,
+      "end": 252.91,
+      "text": "the gaps located on the bottom area and ignore the ones on the upper area.",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 252.91,
+      "end": 254.55,
+      "text": "Same thing for shorts.",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 254.55,
+      "end": 259.43,
+      "text": "the tool from the swing high to the swing low, and only focus on the gaps located on",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 259.43,
+      "end": 261.59,
+      "text": "the top area.",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 261.59,
+      "end": 262.59,
+      "text": "Number 4.",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 262.59,
+      "end": 268.27,
+      "text": "A type of setup you should absolutely avoid is when a fair value gap forms as the price",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 268.27,
+      "end": 270.91,
+      "text": "approaches a major key level.",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 270.91,
+      "end": 275.23,
+      "text": "For example, let's say you spot a bullish fair value gap forming.",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 275.23,
+      "end": 279.79,
+      "text": "But when you look back, you notice that there's a major resistance level above.",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 279.79,
+      "end": 282.51,
+      "text": "So it's best to ignore this fair value gap.",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 282.51,
+      "end": 286.91,
+      "text": "This is because key levels could cause the price to be rejected and reverse from them,",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 286.91,
+      "end": 290.87,
+      "text": "which may invalidate our initial fair value gap.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 290.87,
+      "end": 292.87,
+      "text": "Moving on to number 5.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 292.87,
+      "end": 297.03,
+      "text": "Fair value gaps that form after a break of structure are gold.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 297.03,
+      "end": 300.91,
+      "text": "If you manage to spot these types of fair value gap, they have one of the highest",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 300.91,
+      "end": 304.23,
+      "text": "win rates compared to other setups.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 304.23,
+      "end": 308.95,
+      "text": "To recap, here's a quick explanation of what a break of structure is.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 308.95,
+      "end": 314.47,
+      "text": "an uptrend, whenever the price breaks a previous high, that's called a break of structure.",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 314.47,
+      "end": 318.47,
+      "text": "A previous high refers to the highest price point reached before the price pulls back",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 318.47,
+      "end": 320.31,
+      "text": "or retraces.",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 320.31,
+      "end": 325.35,
+      "text": "Let's say price moves up, then dips slightly, before moving up again.",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 325.35,
+      "end": 328.69,
+      "text": "This peak before the dip is called the previous high.",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 328.69,
+      "end": 332.75,
+      "text": "So when the price moves above this high, making new highs, it's called a break",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 332.75,
+      "end": 334.99,
+      "text": "of structure.",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 334.99,
+      "end": 340.91,
+      "text": "Similarly, during a downtrend, if the price breaks below the previous low, that's also",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 340.91,
+      "end": 342.71,
+      "text": "a break of structure.",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 342.71,
+      "end": 347.75,
+      "text": "And so, to circle back to our topic, when a fair value gap forms near and after a break",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 347.75,
+      "end": 352.95,
+      "text": "of structure, like this one, it signals a high win rate setup.",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 352.95,
+      "end": 358.11,
+      "text": "In such cases, the price has a higher likelihood of retracing to this gap and bouncing from",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 358.11,
+      "end": 360.36,
+      "text": "it.",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 360.36,
+      "end": 364.52,
+      "text": "So now that you've learned the 5 hacks to spot high quality fair value gaps, let",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 364.52,
+      "end": 369.84,
+      "text": "Let me share the best entry technique for trading them once you've identified one.",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 369.84,
+      "end": 374.64,
+      "text": "The best entry point when trading a fair value gap is to enter a trade right in the middle",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 374.64,
+      "end": 376.28,
+      "text": "of the gap.",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 376.28,
+      "end": 381.12,
+      "text": "To do that, we use the same GAN fan tool from earlier, drag it from the low of the",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 381.12,
+      "end": 384.56,
+      "text": "fair value gap to the high of the fair value gap.",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 384.56,
+      "end": 387.48,
+      "text": "And so, this middle point will be our entry.",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 387.48,
+      "end": 391.4,
+      "text": "Next, you wait for the price to retrace to the midpoint.",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 391.4,
+      "end": 395.92,
+      "text": "Once it does, you're good to enter the trade so you open a buy position, and as for your",
+      "avg_logprob": -0.145,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 395.92,
+      "end": 400.96,
+      "text": "stop loss, set it at the break of the fair value gap or the point of invalidation.",
+      "avg_logprob": -0.145,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 400.96,
+      "end": 406.72,
+      "text": "Now, I want to share the three advanced strategies using the fair value gaps that I use to get",
+      "avg_logprob": -0.145,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 406.72,
+      "end": 410.4,
+      "text": "consistent profit move on to advanced strategy number one.",
+      "avg_logprob": -0.145,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 410.4,
+      "end": 414.96,
+      "text": "The first strategy is called inversion gap, which is a type of fair value gap that",
+      "avg_logprob": -0.145,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 414.96,
+      "end": 416.88,
+      "text": "has been previously broken.",
+      "avg_logprob": -0.145,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 416.88,
+      "end": 422.76,
+      "text": "Now, just because a fair value gap has been broken once, doesn't mean it's no longer useful.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 422.76,
+      "end": 428.0,
+      "text": "In fact, you can utilize it one more time as an inversion gap, as there's a possibility",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 428.0,
+      "end": 433.12,
+      "text": "that price could reject the level once more on its next move.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 433.12,
+      "end": 435.6,
+      "text": "Here's how you can apply this strategy.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 435.6,
+      "end": 439.82,
+      "text": "The first step is to look for a fair value gap that has been broken.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 439.82,
+      "end": 442.92,
+      "text": "This means the price has already moved through it once.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 442.92,
+      "end": 447.16,
+      "text": "In this case, we see this bullish fair value gap that's been broken.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 447.16,
+      "end": 451.28,
+      "text": "Next, wait for a retracement back towards that gap.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 451.28,
+      "end": 455.08,
+      "text": "This broken fair value gap now acts as a resistance level.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 455.08,
+      "end": 459.4,
+      "text": "Once it retraces, take a position opposite to the original direction of the fair value",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 459.4,
+      "end": 460.4,
+      "text": "gap.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 460.4,
+      "end": 464.4,
+      "text": "If it was a bullish fair value gap, open a short position.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 464.4,
+      "end": 469.84,
+      "text": "Now, manage your risk by placing your stop loss just above the fair value gap and",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 469.84,
+      "end": 474.56,
+      "text": "aim for a take profit level at twice the distance of your stop loss.",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 474.56,
+      "end": 479.88,
+      "text": "As the price reverses and hits your profit target, you secured a nice profit.",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 479.88,
+      "end": 484.48,
+      "text": "Important note to remember, inversion gaps typically only work once, so if the price",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 484.48,
+      "end": 490.4,
+      "text": "crosses the fair value gap multiple times, the setup loses its validity.",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 490.4,
+      "end": 492.26,
+      "text": "Advanced strategy number two.",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 492.26,
+      "end": 496.28,
+      "text": "In this strategy, we're using fair value gaps in combination with the Fibonacci",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 496.28,
+      "end": 498.56,
+      "text": "retracement tool.",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 498.56,
+      "end": 504.12,
+      "text": "If you don't already know, Fibonacci retracement is a popular tool that uses horizontal lines",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 504.12,
+      "end": 507.92,
+      "text": "to show areas of potential support or resistance.",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 507.92,
+      "end": 515.64,
+      "text": "In this strategy, the 61.8% level on the Fibonacci tool, also known as the Golden Zone, is particularly",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 515.64,
+      "end": 516.64,
+      "text": "important.",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 516.64,
+      "end": 521.76,
+      "text": "So, to combine fair value gaps with the Fibonacci retracement, we're using confluence",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 521.76,
+      "end": 522.76,
+      "text": "between them.",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 522.76,
+      "end": 528.36,
+      "text": "First, you'll want to identify all the fair value gaps that exist on a setup.",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 528.36,
+      "end": 532.6,
+      "text": "Once you've marked these gaps, use the Fibonacci retracement tool.",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 532.6,
+      "end": 537.44,
+      "text": "Apply it from the low to the high of the movement that has multiple fair value gaps.",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 537.44,
+      "end": 543.88,
+      "text": "Next, focus on the fair value gap that's closest to the 61.8% Fibonacci level.",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 543.88,
+      "end": 546.12,
+      "text": "So this is the gap that we're interested in.",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 546.12,
+      "end": 549.88,
+      "text": "Next, just wait for the price to retrace that gap.",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 549.88,
+      "end": 554.06,
+      "text": "Once it does, make sure the candle still closes within or above it, such as in",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 554.06,
+      "end": 555.92,
+      "text": "this example.",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 555.92,
+      "end": 561.5,
+      "text": "Once our entry criteria are met, you can enter a buy position, then place a stop loss below",
+      "avg_logprob": -0.185,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 561.5,
+      "end": 566.64,
+      "text": "the fair value gap, and set your take profit target at two times stop loss.",
+      "avg_logprob": -0.185,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 566.64,
+      "end": 572.14,
+      "text": "As you can see, price bounced off the fair value gap, giving us a good profit.",
+      "avg_logprob": -0.185,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 572.14,
+      "end": 574.06,
+      "text": "Advanced Strategy Number 3",
+      "avg_logprob": -0.185,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 574.06,
+      "end": 579.82,
+      "text": "In this strategy, we're combining fair value gap trading with multi-time frame confirmation.",
+      "avg_logprob": -0.185,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 579.82,
+      "end": 585.9,
+      "text": "First, start by choosing a time frame, preferably higher time frames like the 4-hour chart.",
+      "avg_logprob": -0.185,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 585.9,
+      "end": 591.9,
+      "text": "Next, identify the long-term trend using the 200-period EMA indicator.",
+      "avg_logprob": -0.071,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 591.9,
+      "end": 596.78,
+      "text": "The EMA helps to ensure that we're trading in the same direction of the long-term trend.",
+      "avg_logprob": -0.071,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 596.78,
+      "end": 601.62,
+      "text": "If the price is above the EMA, you only look for bullish fair value gaps.",
+      "avg_logprob": -0.071,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 601.62,
+      "end": 606.78,
+      "text": "If the price is below, you only look for bearish fair value gaps.",
+      "avg_logprob": -0.071,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 606.78,
+      "end": 612.1,
+      "text": "In this example, the trend is bearish, so we'll look for bearish fair value gaps.",
+      "avg_logprob": -0.071,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 612.1,
+      "end": 617.42,
+      "text": "We find one right here, a large red candle with a gap between two smaller candles.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 617.42,
+      "end": 621.82,
+      "text": "Since the price hasn't retested it yet, it's still unmitigated, making it a potential",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 621.82,
+      "end": 622.82,
+      "text": "setup.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 622.82,
+      "end": 627.3,
+      "text": "Next, we wait for the price to retrace to the fair value gap.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 627.3,
+      "end": 629.94,
+      "text": "Once it does, we prepare for entry.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 629.94,
+      "end": 635.22,
+      "text": "Now, relying solely on the midline of the fair value gap for entry, can sometimes",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 635.22,
+      "end": 639.74,
+      "text": "be insufficient, as price may reverse from the gap before reaching it.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 639.74,
+      "end": 645.42,
+      "text": "So, we use another confirmation method, multi-time frame analysis.",
+      "avg_logprob": -0.149,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 645.42,
+      "end": 649.54,
+      "text": "We zoom into a smaller time frame, like the 1-hour chart.",
+      "avg_logprob": -0.149,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 649.54,
+      "end": 654.1,
+      "text": "Here we use a momentum indicator like the MACD to help for confirmation, so we wait",
+      "avg_logprob": -0.149,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 654.1,
+      "end": 656.06,
+      "text": "for it to cross downwards.",
+      "avg_logprob": -0.149,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 656.06,
+      "end": 659.1,
+      "text": "Once it does, we can take a short position.",
+      "avg_logprob": -0.149,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 659.1,
+      "end": 664.46,
+      "text": "Next, place your stop loss at the invalidation point of the fair value gap and set your",
+      "avg_logprob": -0.149,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 664.46,
+      "end": 667.98,
+      "text": "take profit at twice the size of your stop loss.",
+      "avg_logprob": -0.149,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 667.98,
+      "end": 672.1,
+      "text": "As you can see, this trade ends up being profitable.",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 672.1,
+      "end": 677.34,
+      "text": "Now here's a quick guide on which timeframes to choose for multi-timeframed confirmation.",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 677.34,
+      "end": 681.62,
+      "text": "So as you can see, trading the fair value gaps can be very profitable.",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 681.62,
+      "end": 684.06,
+      "text": "But for profitable strategies like this, you would also",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.003
+    }
+  ]
+}

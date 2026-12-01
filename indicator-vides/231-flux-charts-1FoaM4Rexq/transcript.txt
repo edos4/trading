@@ -1,0 +1,14 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0004.56] This trading strategy finds key levels, exploits volume, and finds sniper entries.
+[0004.56–0007.36] And the best part is, it's completely free. Pay attention.
+[0007.36–0009.60] Go to Trading View and open up your favorite asset.
+[0009.60–0012.88] This strategy works on all timeframes, but we'll use the five minute.
+[0012.88–0014.16] You'll need three indicators.
+[0014.16–0016.72] And don't worry, I'll reveal their names at the end of the video.
+[0016.72–0020.88] The first indicator uses a statistical model to identify support and resistance levels
+[0020.88–0022.80] with a calculated probability of holding.
+[0022.80–0026.32] Here, price comes down to a support level and retests it, giving us an R label.
+[0026.32–0029.44] We'll use the second indicator to confirm buyers are stepping into the market.
+[0029.44–0034.20] We want to see low selling pressure here and finally wait for price to retest the wave from the third indicator
+[0034.20–0040.20] And then take a super clean long entry set your stop at the most recent low and take a two-risk reward trade to use this strategy
+[0040.20–0047.28] You'll need these three indicators by flux charts support and resistance logistic regression the time relative volume oscillator and the Fibonacci golden wave

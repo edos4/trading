@@ -19,7 +19,7 @@ REQUIREMENTS: tuple[Interval, ...] = ("1d",)
 SOURCE = {
     "id": SOURCE_ID, "version": "406-ema-panels-v3", "code_sha256": file_digest(__file__),
     "video_sha256": "668bb518c9f1d1e98a075cab3fc36bcfece7cc83b3c6d2e5aef1d3c1dceb1993",
-    "writeup_sha256": "723856258dcb727f6069b88a9a6a5df9cc6e0e11208efb818b8a20a0d891b8d1",
+    "writeup_sha256": "db64a0218607c60ecf94bd0383e3938d37cc374f5e4338cf71b8fe02a5384477",
     "example_instrument": "Unspecified",
 }
 FRAME = "frames/00-0000.00s.jpg"

@@ -1,0 +1,705 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Nj NEMO",
+          "confidence": 0.7963
+        },
+        {
+          "text": "|",
+          "confidence": 0.8015
+        },
+        {
+          "text": "FX PRO",
+          "confidence": 0.9642
+        },
+        {
+          "text": "TYPES OF BULLISH",
+          "confidence": 0.9654
+        },
+        {
+          "text": "ORDERBLOCK RETEST",
+          "confidence": 0.9403
+        },
+        {
+          "text": "CONTINUATION PATTERN",
+          "confidence": 0.9606
+        },
+        {
+          "text": "INUATION",
+          "confidence": 0.7709
+        },
+        {
+          "text": "if",
+          "confidence": 0.7971
+        },
+        {
+          "text": "Consolidation",
+          "confidence": 0.9652
+        },
+        {
+          "text": "CONSOLIDATION",
+          "confidence": 0.9615
+        },
+        {
+          "text": "CONSOLIDATION",
+          "confidence": 0.7998
+        },
+        {
+          "text": "CONSOLIDATION",
+          "confidence": 0.6505
+        },
+        {
+          "text": "Liquidity",
+          "confidence": 0.9601
+        },
+        {
+          "text": "BUYSIDE LIQUIDITY",
+          "confidence": 0.94
+        },
+        {
+          "text": "BUYSIDE Li",
+          "confidence": 0.857
+        },
+        {
+          "text": "BUYSIDE LIQUIDI",
+          "confidence": 0.725
+        },
+        {
+          "text": "DEMAND ZONE",
+          "confidence": 0.9562
+        },
+        {
+          "text": "DEMAND ZONE",
+          "confidence": 0.8603
+        }
+      ]
+    },
+    {
+      "seconds": 0.7,
+      "frame": "01-0000.70s.jpg",
+      "lines": [
+        {
+          "text": "Nj NEMO",
+          "confidence": 0.7963
+        },
+        {
+          "text": "|",
+          "confidence": 0.8015
+        },
+        {
+          "text": "FX PRO",
+          "confidence": 0.9642
+        },
+        {
+          "text": "TYPES OF BULLISH",
+          "confidence": 0.9654
+        },
+        {
+          "text": "ORDERBLOCK RETEST",
+          "confidence": 0.9403
+        },
+        {
+          "text": "CONTINUATION PATTERN",
+          "confidence": 0.9606
+        },
+        {
+          "text": "INUATION",
+          "confidence": 0.7709
+        },
+        {
+          "text": "if",
+          "confidence": 0.7971
+        },
+        {
+          "text": "Consolidation",
+          "confidence": 0.9652
+        },
+        {
+          "text": "CONSOLIDATION",
+          "confidence": 0.9615
+        },
+        {
+          "text": "CONSOLIDATION",
+          "confidence": 0.7998
+        },
+        {
+          "text": "CONSOLIDATION",
+          "confidence": 0.6505
+        },
+        {
+          "text": "Liquidity",
+          "confidence": 0.9601
+        },
+        {
+          "text": "BUYSIDE LIQUIDITY",
+          "confidence": 0.94
+        },
+        {
+          "text": "BUYSIDE Li",
+          "confidence": 0.857
+        },
+        {
+          "text": "BUYSIDE LIQUIDI",
+          "confidence": 0.725
+        },
+        {
+          "text": "DEMAND ZONE",
+          "confidence": 0.9562
+        },
+        {
+          "text": "DEMAND ZONE",
+          "confidence": 0.8603
+        }
+      ]
+    },
+    {
+      "seconds": 1.4,
+      "frame": "02-0001.40s.jpg",
+      "lines": [
+        {
+          "text": "NEMO",
+          "confidence": 0.9681
+        },
+        {
+          "text": "|",
+          "confidence": 0.8435
+        },
+        {
+          "text": "FX PRO",
+          "confidence": 0.9562
+        },
+        {
+          "text": "TYPES OF BULLISH",
+          "confidence": 0.9656
+        },
+        {
+          "text": "ORDERBLOCK RETEST",
+          "confidence": 0.9425
+        },
+        {
+          "text": "CONTINUATION PATTERN",
+          "confidence": 0.9637
+        },
+        {
+          "text": "CONTINUATION",
+          "confidence": 0.774
+        },
+        {
+          "text": "i",
+          "confidence": 0.6018
+        },
+        {
+          "text": "Consolidation",
+          "confidence": 0.9635
+        },
+        {
+          "text": "CONSOLIDATION",
+          "confidence": 0.9625
+        },
+        {
+          "text": "CONSOLIDATION",
+          "confidence": 0.6767
+        },
+        {
+          "text": "CONSOLIDATION",
+          "confidence": 0.6751
+        },
+        {
+          "text": "i",
+          "confidence": 0.7575
+        },
+        {
+          "text": "Liquidity",
+          "confidence": 0.9528
+        },
+        {
+          "text": "BUYSIDE LIQUIDITY",
+          "confidence": 0.9442
+        },
+        {
+          "text": "BUYSIDE Li",
+          "confidence": 0.8411
+        },
+        {
+          "text": "BUYSIDE LIQUIDI",
+          "confidence": 0.7304
+        },
+        {
+          "text": "DEMAND ZONE",
+          "confidence": 0.9607
+        },
+        {
+          "text": "DEMAND ZONE",
+          "confidence": 0.8881
+        }
+      ]
+    },
+    {
+      "seconds": 2.09,
+      "frame": "03-0002.09s.jpg",
+      "lines": [
+        {
+          "text": "Nj NEMO",
+          "confidence": 0.8173
+        },
+        {
+          "text": "|",
+          "confidence": 0.7829
+        },
+        {
+          "text": "FX PRO",
+          "confidence": 0.9617
+        },
+        {
+          "text": "TYPES OF BULLISH",
+          "confidence": 0.9661
+        },
+        {
+          "text": "ORDERBLOCK RETEST",
+          "confidence": 0.9436
+        },
+        {
+          "text": "Trend CONTINUATION PATTERN",
+          "confidence": 0.9157
+        },
+        {
+          "text": "CONTINUATION",
+          "confidence": 0.7474
+        },
+        {
+          "text": "i",
+          "confidence": 0.6586
+        },
+        {
+          "text": "Consolidation",
+          "confidence": 0.9593
+        },
+        {
+          "text": "CONSOLIDATION",
+          "confidence": 0.9637
+        },
+        {
+          "text": "CONSOLIDATION",
+          "confidence": 0.7909
+        },
+        {
+          "text": "CONSOLIDATION",
+          "confidence": 0.6922
+        },
+        {
+          "text": "i",
+          "confidence": 0.7368
+        },
+        {
+          "text": "O",
+          "confidence": 0.6438
+        },
+        {
+          "text": "Liquidity",
+          "confidence": 0.9554
+        },
+        {
+          "text": "BUYSIDE LIQUIDITY",
+          "confidence": 0.9402
+        },
+        {
+          "text": "BUYSIDE Li",
+          "confidence": 0.8547
+        },
+        {
+          "text": "BUYSIDE LIQUIDI",
+          "confidence": 0.7644
+        },
+        {
+          "text": "DEMAND ZONE",
+          "confidence": 0.9518
+        },
+        {
+          "text": "DEMAND ZONE",
+          "confidence": 0.8664
+        }
+      ]
+    },
+    {
+      "seconds": 2.79,
+      "frame": "04-0002.79s.jpg",
+      "lines": [
+        {
+          "text": "i",
+          "confidence": 0.5585
+        },
+        {
+          "text": "Nj NEMO",
+          "confidence": 0.7774
+        },
+        {
+          "text": "|",
+          "confidence": 0.8151
+        },
+        {
+          "text": "FX PRO",
+          "confidence": 0.9561
+        },
+        {
+          "text": "TYPES OF BULLISH",
+          "confidence": 0.9653
+        },
+        {
+          "text": "ORDERBLOCK RETEST",
+          "confidence": 0.9438
+        },
+        {
+          "text": "CONTINUATION PATTERN",
+          "confidence": 0.963
+        },
+        {
+          "text": "CONTINUATION",
+          "confidence": 0.6573
+        },
+        {
+          "text": "i",
+          "confidence": 0.6662
+        },
+        {
+          "text": "|",
+          "confidence": 0.5557
+        },
+        {
+          "text": "Consolidation",
+          "confidence": 0.9593
+        },
+        {
+          "text": "CONSOLIDATION",
+          "confidence": 0.9654
+        },
+        {
+          "text": "CONSOLIDATION",
+          "confidence": 0.7873
+        },
+        {
+          "text": "CONSOLIDATION",
+          "confidence": 0.5749
+        },
+        {
+          "text": "i",
+          "confidence": 0.7368
+        },
+        {
+          "text": "O",
+          "confidence": 0.6835
+        },
+        {
+          "text": "Liquidity",
+          "confidence": 0.9554
+        },
+        {
+          "text": "BUYSIDE LIQUIDITY",
+          "confidence": 0.9441
+        },
+        {
+          "text": "BUYSIDE Li",
+          "confidence": 0.8646
+        },
+        {
+          "text": "BUYSIDE LIQUIDI",
+          "confidence": 0.7521
+        },
+        {
+          "text": "DEMAND ZONE",
+          "confidence": 0.9512
+        },
+        {
+          "text": "DEMAND ZONE",
+          "confidence": 0.8664
+        }
+      ]
+    },
+    {
+      "seconds": 3.49,
+      "frame": "05-0003.49s.jpg",
+      "lines": [
+        {
+          "text": "NEMO",
+          "confidence": 0.9682
+        },
+        {
+          "text": "|",
+          "confidence": 0.8114
+        },
+        {
+          "text": "FX PRO",
+          "confidence": 0.9588
+        },
+        {
+          "text": "TYPES OF BULLISH",
+          "confidence": 0.9652
+        },
+        {
+          "text": "ORDERBLOCK RETEST",
+          "confidence": 0.942
+        },
+        {
+          "text": "CONTINUATION PATTERN",
+          "confidence": 0.9604
+        },
+        {
+          "text": "CONTINUATION",
+          "confidence": 0.6447
+        },
+        {
+          "text": "i",
+          "confidence": 0.6047
+        },
+        {
+          "text": "i",
+          "confidence": 0.6179
+        },
+        {
+          "text": "|",
+          "confidence": 0.5615
+        },
+        {
+          "text": "Consolidation",
+          "confidence": 0.9593
+        },
+        {
+          "text": "CONSOLIDATION",
+          "confidence": 0.9642
+        },
+        {
+          "text": "CONSOLIDATION",
+          "confidence": 0.7695
+        },
+        {
+          "text": "CONSOLIDATION",
+          "confidence": 0.5824
+        },
+        {
+          "text": "i",
+          "confidence": 0.7368
+        },
+        {
+          "text": "O",
+          "confidence": 0.764
+        },
+        {
+          "text": "Liquidity",
+          "confidence": 0.9554
+        },
+        {
+          "text": "BUYSIDE LIQUIDITY",
+          "confidence": 0.944
+        },
+        {
+          "text": "BUYSIDE Li",
+          "confidence": 0.855
+        },
+        {
+          "text": "BUYSIDE",
+          "confidence": 0.8757
+        },
+        {
+          "text": "DEMAND ZONE",
+          "confidence": 0.9525
+        },
+        {
+          "text": "DEMAND ZONE",
+          "confidence": 0.8605
+        }
+      ]
+    },
+    {
+      "seconds": 4.19,
+      "frame": "06-0004.19s.jpg",
+      "lines": [
+        {
+          "text": "NEMO",
+          "confidence": 0.9682
+        },
+        {
+          "text": "|",
+          "confidence": 0.8114
+        },
+        {
+          "text": "FX PRO",
+          "confidence": 0.9588
+        },
+        {
+          "text": "TYPES OF BULLISH",
+          "confidence": 0.9652
+        },
+        {
+          "text": "ORDERBLOCK RETEST",
+          "confidence": 0.942
+        },
+        {
+          "text": "CONTINUATION PATTERN",
+          "confidence": 0.9604
+        },
+        {
+          "text": "CONTINUATION",
+          "confidence": 0.6447
+        },
+        {
+          "text": "i",
+          "confidence": 0.6047
+        },
+        {
+          "text": "i",
+          "confidence": 0.6179
+        },
+        {
+          "text": "|",
+          "confidence": 0.5615
+        },
+        {
+          "text": "Consolidation",
+          "confidence": 0.9593
+        },
+        {
+          "text": "CONSOLIDATION",
+          "confidence": 0.9642
+        },
+        {
+          "text": "CONSOLIDATION",
+          "confidence": 0.7695
+        },
+        {
+          "text": "CONSOLIDATION",
+          "confidence": 0.5824
+        },
+        {
+          "text": "i",
+          "confidence": 0.7368
+        },
+        {
+          "text": "O",
+          "confidence": 0.764
+        },
+        {
+          "text": "Liquidity",
+          "confidence": 0.9554
+        },
+        {
+          "text": "BUYSIDE LIQUIDITY",
+          "confidence": 0.9413
+        },
+        {
+          "text": "BUYSIDE Li",
+          "confidence": 0.855
+        },
+        {
+          "text": "BUYSIDE",
+          "confidence": 0.8757
+        },
+        {
+          "text": "DEMAND ZONE",
+          "confidence": 0.9525
+        },
+        {
+          "text": "DEMAND ZONE",
+          "confidence": 0.8605
+        }
+      ]
+    },
+    {
+      "seconds": 4.88,
+      "frame": "07-0004.88s.jpg",
+      "lines": [
+        {
+          "text": "NEMO",
+          "confidence": 0.9682
+        },
+        {
+          "text": "|",
+          "confidence": 0.8114
+        },
+        {
+          "text": "FX PRO",
+          "confidence": 0.9588
+        },
+        {
+          "text": "TYPES OF BULLISH",
+          "confidence": 0.9652
+        },
+        {
+          "text": "ORDERBLOCK RETEST",
+          "confidence": 0.942
+        },
+        {
+          "text": "CONTINUATION PATTERN",
+          "confidence": 0.9604
+        },
+        {
+          "text": "CONTINUATION",
+          "confidence": 0.6447
+        },
+        {
+          "text": "i",
+          "confidence": 0.6047
+        },
+        {
+          "text": "i",
+          "confidence": 0.6179
+        },
+        {
+          "text": "|",
+          "confidence": 0.5615
+        },
+        {
+          "text": "Consolidation",
+          "confidence": 0.9593
+        },
+        {
+          "text": "CONSOLIDATION",
+          "confidence": 0.9642
+        },
+        {
+          "text": "CONSOLIDATION",
+          "confidence": 0.7695
+        },
+        {
+          "text": "CONSOLIDATION",
+          "confidence": 0.5824
+        },
+        {
+          "text": "i",
+          "confidence": 0.7368
+        },
+        {
+          "text": "O",
+          "confidence": 0.764
+        },
+        {
+          "text": "Liquidity",
+          "confidence": 0.9554
+        },
+        {
+          "text": "BUYSIDE LIQUIDITY",
+          "confidence": 0.9413
+        },
+        {
+          "text": "BUYSIDE Li",
+          "confidence": 0.855
+        },
+        {
+          "text": "BUYSIDE",
+          "confidence": 0.8757
+        },
+        {
+          "text": "DEMAND ZONE",
+          "confidence": 0.9525
+        },
+        {
+          "text": "DEMAND ZONE",
+          "confidence": 0.8605
+        }
+      ]
+    }
+  ]
+}

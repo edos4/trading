@@ -1,0 +1,353 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T12:58:38.951376+00:00",
+  "language": "en",
+  "language_probability": 0.9984117746353149,
+  "duration": 127.2106875,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.34,
+      "text": "One, two, three, four touches!",
+      "avg_logprob": -0.255,
+      "no_speech_prob": 0.073
+    },
+    {
+      "start": 3.34,
+      "end": 5.38,
+      "text": "Strongest floor on the chart!",
+      "avg_logprob": -0.255,
+      "no_speech_prob": 0.073
+    },
+    {
+      "start": 5.38,
+      "end": 6.74,
+      "text": "I'm buying!",
+      "avg_logprob": -0.255,
+      "no_speech_prob": 0.073
+    },
+    {
+      "start": 6.74,
+      "end": 9.72,
+      "text": "Every one of those touches put crack in it.",
+      "avg_logprob": -0.255,
+      "no_speech_prob": 0.073
+    },
+    {
+      "start": 9.72,
+      "end": 11.48,
+      "text": "Wait, what?",
+      "avg_logprob": -0.255,
+      "no_speech_prob": 0.073
+    },
+    {
+      "start": 11.48,
+      "end": 14.68,
+      "text": "More touches don't always make support stronger.",
+      "avg_logprob": -0.255,
+      "no_speech_prob": 0.073
+    },
+    {
+      "start": 14.68,
+      "end": 16.72,
+      "text": "Sometimes they make it weaker.",
+      "avg_logprob": -0.255,
+      "no_speech_prob": 0.073
+    },
+    {
+      "start": 16.72,
+      "end": 17.86,
+      "text": "Here's how to tell.",
+      "avg_logprob": -0.255,
+      "no_speech_prob": 0.073
+    },
+    {
+      "start": 17.86,
+      "end": 20.02,
+      "text": "Support isn't concrete.",
+      "avg_logprob": -0.255,
+      "no_speech_prob": 0.073
+    },
+    {
+      "start": 20.02,
+      "end": 23.06,
+      "text": "It's a pile of buy orders waiting at a price.",
+      "avg_logprob": -0.255,
+      "no_speech_prob": 0.073
+    },
+    {
+      "start": 23.06,
+      "end": 25.66,
+      "text": "Every time price drops in and bounces,",
+      "avg_logprob": -0.255,
+      "no_speech_prob": 0.073
+    },
+    {
+      "start": 25.66,
+      "end": 27.5,
+      "text": "some of those orders get filled.",
+      "avg_logprob": -0.255,
+      "no_speech_prob": 0.073
+    },
+    {
+      "start": 27.5,
+      "end": 28.64,
+      "text": "They're used up.",
+      "avg_logprob": -0.255,
+      "no_speech_prob": 0.073
+    },
+    {
+      "start": 28.64,
+      "end": 32.8,
+      "text": "So every bounce eats a piece of the floor.",
+      "avg_logprob": -0.192,
+      "no_speech_prob": 0.114
+    },
+    {
+      "start": 32.8,
+      "end": 35.36,
+      "text": "Unless new buyers keep showing up.",
+      "avg_logprob": -0.192,
+      "no_speech_prob": 0.114
+    },
+    {
+      "start": 35.36,
+      "end": 38.0,
+      "text": "That's the real question on every touch.",
+      "avg_logprob": -0.192,
+      "no_speech_prob": 0.114
+    },
+    {
+      "start": 38.0,
+      "end": 41.76,
+      "text": "But everyone says more touches means a stronger level.",
+      "avg_logprob": -0.192,
+      "no_speech_prob": 0.114
+    },
+    {
+      "start": 41.76,
+      "end": 42.96,
+      "text": "Half true.",
+      "avg_logprob": -0.192,
+      "no_speech_prob": 0.114
+    },
+    {
+      "start": 42.96,
+      "end": 45.76,
+      "text": "More touches means more traders are watching it.",
+      "avg_logprob": -0.192,
+      "no_speech_prob": 0.114
+    },
+    {
+      "start": 45.76,
+      "end": 47.36,
+      "text": "It's an important level.",
+      "avg_logprob": -0.192,
+      "no_speech_prob": 0.114
+    },
+    {
+      "start": 47.36,
+      "end": 50.24,
+      "text": "But important doesn't mean it will hold.",
+      "avg_logprob": -0.192,
+      "no_speech_prob": 0.114
+    },
+    {
+      "start": 50.24,
+      "end": 52.56,
+      "text": "It means something big will happen there.",
+      "avg_logprob": -0.192,
+      "no_speech_prob": 0.114
+    },
+    {
+      "start": 52.56,
+      "end": 55.2,
+      "text": "Either way, and here's the hidden part.",
+      "avg_logprob": -0.192,
+      "no_speech_prob": 0.114
+    },
+    {
+      "start": 55.2,
+      "end": 58.24,
+      "text": "Everyone who bought touch 1, 2, 3, and 4",
+      "avg_logprob": -0.192,
+      "no_speech_prob": 0.114
+    },
+    {
+      "start": 58.24,
+      "end": 60.24,
+      "text": "put a stop just under the floor.",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.385
+    },
+    {
+      "start": 60.24,
+      "end": 62.24,
+      "text": "When it finally breaks,",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.385
+    },
+    {
+      "start": 62.24,
+      "end": 65.24,
+      "text": "all those stops turn into cell orders at once.",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.385
+    },
+    {
+      "start": 65.24,
+      "end": 67.24,
+      "text": "That's why a break of a level everyone watched",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.385
+    },
+    {
+      "start": 67.24,
+      "end": 69.24,
+      "text": "is often fast and ugly.",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.385
+    },
+    {
+      "start": 69.24,
+      "end": 73.24,
+      "text": "And my stop was sitting right in that pile.",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.385
+    },
+    {
+      "start": 73.24,
+      "end": 75.24,
+      "text": "Three warning signs.",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.385
+    },
+    {
+      "start": 75.24,
+      "end": 78.24,
+      "text": "One, each bounce is smaller than the last.",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.385
+    },
+    {
+      "start": 78.24,
+      "end": 82.24,
+      "text": "Two, price comes back to the level faster each time.",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.385
+    },
+    {
+      "start": 82.24,
+      "end": 86.24,
+      "text": "Three, the highs between the touches keep getting lower,",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.385
+    },
+    {
+      "start": 86.24,
+      "end": 88.24,
+      "text": "squeezing down onto the floor.",
+      "avg_logprob": -0.182,
+      "no_speech_prob": 0.429
+    },
+    {
+      "start": 88.24,
+      "end": 93.44,
+      "text": "Like a hand pushing down on the glass, again and again.",
+      "avg_logprob": -0.182,
+      "no_speech_prob": 0.429
+    },
+    {
+      "start": 93.44,
+      "end": 94.68,
+      "text": "Exactly!",
+      "avg_logprob": -0.182,
+      "no_speech_prob": 0.429
+    },
+    {
+      "start": 94.68,
+      "end": 98.12,
+      "text": "Sellers keep pressing and the buyers keep backing off.",
+      "avg_logprob": -0.182,
+      "no_speech_prob": 0.429
+    },
+    {
+      "start": 98.12,
+      "end": 101.36,
+      "text": "So don't buy Touch Four just because it's Touch Four.",
+      "avg_logprob": -0.182,
+      "no_speech_prob": 0.429
+    },
+    {
+      "start": 101.36,
+      "end": 102.68,
+      "text": "Watch the reaction.",
+      "avg_logprob": -0.182,
+      "no_speech_prob": 0.429
+    },
+    {
+      "start": 102.68,
+      "end": 105.76,
+      "text": "A strong bounce says buyers are still defending it.",
+      "avg_logprob": -0.182,
+      "no_speech_prob": 0.429
+    },
+    {
+      "start": 105.76,
+      "end": 109.04,
+      "text": "A weak bounce and a close below, the floor is gone",
+      "avg_logprob": -0.182,
+      "no_speech_prob": 0.429
+    },
+    {
+      "start": 109.04,
+      "end": 111.08,
+      "text": "and often it flips into a ceiling.",
+      "avg_logprob": -0.182,
+      "no_speech_prob": 0.429
+    },
+    {
+      "start": 111.08,
+      "end": 114.36,
+      "text": "Don't count the touches, read the bounces.",
+      "avg_logprob": -0.182,
+      "no_speech_prob": 0.429
+    },
+    {
+      "start": 114.36,
+      "end": 116.68,
+      "text": "Subscribe and tell me in the comments,",
+      "avg_logprob": -0.193,
+      "no_speech_prob": 0.095
+    },
+    {
+      "start": 116.68,
+      "end": 119.96,
+      "text": "how many touches before you stop trusting a level?",
+      "avg_logprob": -0.193,
+      "no_speech_prob": 0.095
+    },
+    {
+      "start": 119.96,
+      "end": 121.4,
+      "text": "Wanna go deeper?",
+      "avg_logprob": -0.193,
+      "no_speech_prob": 0.095
+    },
+    {
+      "start": 121.4,
+      "end": 124.48,
+      "text": "Join our Discord and Telegram, the links in my bio.",
+      "avg_logprob": -0.193,
+      "no_speech_prob": 0.095
+    },
+    {
+      "start": 124.48,
+      "end": 126.52,
+      "text": "And the school wait list is open.",
+      "avg_logprob": -0.193,
+      "no_speech_prob": 0.095
+    }
+  ]
+}

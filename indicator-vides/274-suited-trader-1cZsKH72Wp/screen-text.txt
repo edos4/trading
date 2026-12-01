@@ -1,0 +1,103 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+|
+\ La
+WHY it’s nota good BOS
+LEARN THE LANGUAGE. TRADE WITH CONFIDENCE
+!
+|
+i
+|
+
+[6.22s frame 01-0006.22s.jpg]
+|
+A
+|
+i
+-
+BOS
+\
+|
+00046 (0:03: 750)
+|
+|
+
+[12.44s frame 02-0012.44s.jpg]
+i
+vas
+i
+ir
+NN
+let
+LANGUAGE
+oo
+2p:
+LEARN THE LANGUAGE. TRADE WITH CONFIDENCE
+|
+i
+1/7/2026
+GBPUSD | 15M.
+15:00
+18:00
+03:00
+06:00
+09:00
+12:00
+15:00
+18:00
+21:00
+
+[18.66s frame 03-0018.66s.jpg]
+i
+=
+ke
+Bthe
+— © @
+)
+EARN THE LANGUAGE. TRADE WITH CONFIDENCE
+C >
+
+[24.88s frame 04-0024.88s.jpg]
+=
+2 =m © &
+C >
+|
+|
+|
+|
+
+[31.09s frame 05-0031.09s.jpg]
+=
+a
+J h |
+26/6/2026
+
+[37.31s frame 06-0037.31s.jpg]
+=|
+therefore
+\
+ly
+|
+|
+26/6/2026
+
+[43.53s frame 07-0043.53s.jpg]
+a=
+A
+pol
+|
+LEARN THE LANGUAGE. TRADE WITH
+position
+|
+Ml
+\
+092!
+
+[49.75s frame 08-0049.75s.jpg]
+a
+>!
+= U
+LEARN THE LANGUAGE. TRADE WITH CONFIDENCE
+fh
+28/6/2026

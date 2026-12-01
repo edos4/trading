@@ -1,0 +1,801 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:26:28.409058+00:00",
+  "language": "en",
+  "language_probability": 0.998778760433197,
+  "duration": 477.055375,
+  "segments": [
+    {
+      "start": 0.24,
+      "end": 5.24,
+      "text": "In this video, I'll be sharing a simple yet profitable smart money trading strategy.",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 6.24,
+      "end": 11.24,
+      "text": "This trading strategy was utilized by Richard Weckoff, one of the greatest traders in history.",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 12.24,
+      "end": 16.24,
+      "text": "If you search online, you'll come across numerous blog posts about him,",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 16.24,
+      "end": 19.24,
+      "text": "but very few explain the strategy in a straightforward manner.",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 20.24,
+      "end": 24.24,
+      "text": "That's because many who discuss it don't truly grasp it or even implement it themselves.",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 24.24,
+      "end": 30.84,
+      "text": "So, if you're keen on adopting Richard Weckoff's trading strategy and viewing the market through",
+      "avg_logprob": -0.201,
+      "no_speech_prob": 0.306
+    },
+    {
+      "start": 30.84,
+      "end": 36.28,
+      "text": "the lens of a seasoned trader, I highly recommend watching this video until the end.",
+      "avg_logprob": -0.201,
+      "no_speech_prob": 0.306
+    },
+    {
+      "start": 36.28,
+      "end": 40.82,
+      "text": "Richard Weckoff divides the market into four stages.",
+      "avg_logprob": -0.201,
+      "no_speech_prob": 0.306
+    },
+    {
+      "start": 40.82,
+      "end": 47.44,
+      "text": "Accumulation stage, advancing stage, distribution stage, declining stage.",
+      "avg_logprob": -0.201,
+      "no_speech_prob": 0.306
+    },
+    {
+      "start": 47.44,
+      "end": 49.98,
+      "text": "Let me explain.",
+      "avg_logprob": -0.201,
+      "no_speech_prob": 0.306
+    },
+    {
+      "start": 49.98,
+      "end": 55.4,
+      "text": "stage. In this phase, the market is characterized by relatively low volatility and a lack of",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 55.4,
+      "end": 61.98,
+      "text": "clear trend or direction. Prices may move within a range or consolidate in a sideways pattern.",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 61.98,
+      "end": 66.82,
+      "text": "Traders may use range-bound strategies, such as support and resistance levels, to identify",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 66.82,
+      "end": 73.34,
+      "text": "potential entry and exit points. Advancing stage, once a breakout occurs, the market",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 73.34,
+      "end": 78.34,
+      "text": "may enter a trending phase, characterized by a sustained movement in a particular",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 78.34,
+      "end": 82.66,
+      "text": "Trends can be bullish, bearish, or sideways.",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.395
+    },
+    {
+      "start": 82.66,
+      "end": 88.14,
+      "text": "Traders may use various trend following strategies and technical indicators to identify and participate",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.395
+    },
+    {
+      "start": 88.14,
+      "end": 90.9,
+      "text": "in trending markets.",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.395
+    },
+    {
+      "start": 90.9,
+      "end": 91.9,
+      "text": "Distribution phase",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.395
+    },
+    {
+      "start": 91.9,
+      "end": 95.9,
+      "text": "The distribution phase begins as sellers take profits and charts fail to make new higher",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.395
+    },
+    {
+      "start": 95.9,
+      "end": 98.7,
+      "text": "highs and begin to go sideways.",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.395
+    },
+    {
+      "start": 98.7,
+      "end": 102.46,
+      "text": "Profit taking dominates this part of the cycle as charts reach their peak and bearish",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.395
+    },
+    {
+      "start": 102.46,
+      "end": 106.22,
+      "text": "chart patterns form like the head and shoulders or a double top.",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.395
+    },
+    {
+      "start": 106.22,
+      "end": 109.9,
+      "text": "What is the primary thinking during this phase?",
+      "avg_logprob": -0.152,
+      "no_speech_prob": 0.198
+    },
+    {
+      "start": 109.9,
+      "end": 110.9,
+      "text": "Downtrend phase.",
+      "avg_logprob": -0.152,
+      "no_speech_prob": 0.198
+    },
+    {
+      "start": 110.9,
+      "end": 114.62,
+      "text": "The downtrend phase occurs when the price on the chart is making lower highs and lower",
+      "avg_logprob": -0.152,
+      "no_speech_prob": 0.198
+    },
+    {
+      "start": 114.62,
+      "end": 118.14,
+      "text": "lows due to relentless selling pressure.",
+      "avg_logprob": -0.152,
+      "no_speech_prob": 0.198
+    },
+    {
+      "start": 118.14,
+      "end": 122.0,
+      "text": "This is the phase where stop losses are triggered causing lower and lower prices and rallies",
+      "avg_logprob": -0.152,
+      "no_speech_prob": 0.198
+    },
+    {
+      "start": 122.0,
+      "end": 126.86,
+      "text": "fail to go higher and are used as selling opportunities for holders.",
+      "avg_logprob": -0.152,
+      "no_speech_prob": 0.198
+    },
+    {
+      "start": 126.86,
+      "end": 130.7,
+      "text": "Fear is the primary emotion during this phase.",
+      "avg_logprob": -0.152,
+      "no_speech_prob": 0.198
+    },
+    {
+      "start": 130.7,
+      "end": 135.22,
+      "text": "When you open your chart, you should be able to identify these market stages.",
+      "avg_logprob": -0.152,
+      "no_speech_prob": 0.198
+    },
+    {
+      "start": 135.22,
+      "end": 140.82,
+      "text": "Remember, an accumulation phase occurs after an extended downtrend, while a distribution",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 140.82,
+      "end": 144.82,
+      "text": "phase occurs after an extended uptrend.",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 144.82,
+      "end": 149.1,
+      "text": "When the market enters an accumulation phase or consolidation, this is where institutional",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 149.1,
+      "end": 153.22,
+      "text": "investors often begin to manipulate the market.",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 153.22,
+      "end": 157.22,
+      "text": "One of the strategies identified by Richard Weikoff is that the market undergoes clear",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 157.22,
+      "end": 161.8,
+      "text": "manipulation during the accumulation phase, before reversing and experiencing a strong",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 161.8,
+      "end": 163.74,
+      "text": "upward movement.",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 163.74,
+      "end": 167.78,
+      "text": "This manipulation is referred to as the spring pattern.",
+      "avg_logprob": -0.168,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 167.78,
+      "end": 172.86,
+      "text": "A spring-in trading occurs when the price sharply drops below a certain level of support, tricking",
+      "avg_logprob": -0.168,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 172.86,
+      "end": 176.74,
+      "text": "sellers into believing a new downtrend is starting.",
+      "avg_logprob": -0.168,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 176.74,
+      "end": 182.08,
+      "text": "However, the price quickly reverses and closes back above that support level.",
+      "avg_logprob": -0.168,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 182.08,
+      "end": 186.42,
+      "text": "This sudden reversal catches those sellers off-guard, triggering their stop losses",
+      "avg_logprob": -0.168,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 186.42,
+      "end": 188.9,
+      "text": "and causing them to lose money.",
+      "avg_logprob": -0.168,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 188.9,
+      "end": 194.22,
+      "text": "Meanwhile, institutional traders recognize this trap and enter the market heavily, leading",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 194.22,
+      "end": 196.38,
+      "text": "to a strong upward movement.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 196.38,
+      "end": 200.74,
+      "text": "So in essence, a spring is like a false breakout designed to trap sellers before a significant",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 200.74,
+      "end": 203.1,
+      "text": "upward move.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 203.1,
+      "end": 207.7,
+      "text": "To trade the spring pattern effectively, start by identifying an accumulation phase",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 207.7,
+      "end": 210.7,
+      "text": "or a ranging market.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 210.7,
+      "end": 213.7,
+      "text": "Wait for the false breakout at the support level.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 213.7,
+      "end": 217.46,
+      "text": "On the chart, you'll see the market breaking below support and then closing",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 217.46,
+      "end": 220.56,
+      "text": "back inside the range.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 220.56,
+      "end": 223.34,
+      "text": "This clear false breakout is your signal.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 223.34,
+      "end": 227.18,
+      "text": "Place your entry at the close of the candle that closed inside the range, with a stop",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 227.18,
+      "end": 233.06,
+      "text": "loss placed just below the last candle and aim for the next level as your target.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 233.06,
+      "end": 237.9,
+      "text": "Here's another example, the market breaks below support, creating a breakout trap and",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 237.9,
+      "end": 241.82,
+      "text": "then reverses to close inside the range again.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 241.82,
+      "end": 245.74,
+      "text": "In this case, place your entry at the close of the breakout candle, set your",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 245.74,
+      "end": 250.38,
+      "text": "Your stop loss just below it and target the next level.",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 250.38,
+      "end": 254.7,
+      "text": "This strategy tends to be profitable because your risk is typically smaller than your reward",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 254.7,
+      "end": 258.02,
+      "text": "when the market moves in your favor.",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 258.02,
+      "end": 263.38,
+      "text": "But what if you miss the spring pattern and the market closes inside the range?",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 263.38,
+      "end": 269.18,
+      "text": "Don't worry, simply wait for the market to break out of the range and then pull back.",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 269.18,
+      "end": 273.9,
+      "text": "For instance, if the market breaks below support and then reverses inside the range",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 273.9,
+      "end": 277.9,
+      "text": "you miss the initial trade, wait for the market to break above the resistance level.",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 278.7,
+      "end": 285.02,
+      "text": "Then look for a pullback. Enter at the pullback, set your stop loss below the pullback candle,",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 285.02,
+      "end": 288.06,
+      "text": "and aim for a reward that's at least twice the size of your risk.",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 289.26,
+      "end": 293.74,
+      "text": "Sometimes you might miss the spring pattern altogether, and the market breaks above the",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 293.74,
+      "end": 296.78,
+      "text": "resistance level without giving you a chance to enter on the pullback.",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 297.42,
+      "end": 301.98,
+      "text": "Don't be discouraged, this is part of trading. It's not an exact science.",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 301.98,
+      "end": 306.82,
+      "text": "sometimes pullbacks happen and sometimes they don't. When they do you can",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.047
+    },
+    {
+      "start": 306.82,
+      "end": 311.3,
+      "text": "enter the market but when they don't it's best to stay out. Remember your",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.047
+    },
+    {
+      "start": 311.3,
+      "end": 315.94,
+      "text": "goal in trading is not just to be in the market it's to win and to win you need",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.047
+    },
+    {
+      "start": 315.94,
+      "end": 321.34,
+      "text": "to focus on high probability trading setups. The second strategy identified",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.047
+    },
+    {
+      "start": 321.34,
+      "end": 326.94,
+      "text": "by Richard Weckoff is the upthrust trading strategy. An upthrust occurs",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.047
+    },
+    {
+      "start": 326.94,
+      "end": 330.3,
+      "text": "when the price sharply breaks above the trading range before quickly",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.047
+    },
+    {
+      "start": 330.3,
+      "end": 334.78,
+      "text": "reversing and closing below the violated resistance.",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 334.78,
+      "end": 339.56,
+      "text": "This false breakout traps buyers who believe the market will continue to rise, but instead,",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 339.56,
+      "end": 343.9,
+      "text": "the market closes back inside the range and reverses its trend.",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 343.9,
+      "end": 347.06,
+      "text": "Take a look at this chart example.",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 347.06,
+      "end": 351.68,
+      "text": "The market was trending upwards, then it started ranging, forming a nice distribution",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 351.68,
+      "end": 353.18,
+      "text": "phase.",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 353.18,
+      "end": 358.1,
+      "text": "Here, you should wait for a false breakout to happen at the resistance level.",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 358.1,
+      "end": 362.62,
+      "text": "Once the false breakout occurs, enter at the close of the candle that made the breakout,",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 362.62,
+      "end": 366.06,
+      "text": "place a stop-loss above it, and target the next level.",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 366.06,
+      "end": 368.74,
+      "text": "Let's take another example.",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 368.74,
+      "end": 373.86,
+      "text": "Here, the market was trading sideways, with clear candlestick patterns breaking through",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 373.86,
+      "end": 378.86,
+      "text": "resistance and then reversing within the range, forming a breakout trap, also known",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 378.86,
+      "end": 381.58,
+      "text": "as an upthrust.",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 381.58,
+      "end": 385.5,
+      "text": "In this scenario, buyers found themselves trapped by sellers.",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 385.5,
+      "end": 389.54,
+      "text": "What you should do is enter immediately at the close of the candle that made the breakout,",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 389.54,
+      "end": 394.12,
+      "text": "set a stop loss above the candle, and target the next level.",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 394.12,
+      "end": 397.14,
+      "text": "But what if you missed this breakout trap?",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 397.14,
+      "end": 401.84,
+      "text": "If you missed this trading opportunity, simply wait for a pullback which frequently occurs",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 401.84,
+      "end": 403.7,
+      "text": "after a range breakout.",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 403.7,
+      "end": 406.62,
+      "text": "So why wait for a pullback?",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 406.62,
+      "end": 410.26,
+      "text": "Waiting for a pullback is essential because you're unsure of the intentions of the",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 410.26,
+      "end": 411.98,
+      "text": "major players.",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 411.98,
+      "end": 415.92,
+      "text": "Will they push through the support and reverse the market trend, or will they keep the market",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.032
+    },
+    {
+      "start": 415.92,
+      "end": 417.64,
+      "text": "within this range?",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.032
+    },
+    {
+      "start": 417.64,
+      "end": 423.64,
+      "text": "So, it's best to wait for the breakout and then wait for a pullback.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.032
+    },
+    {
+      "start": 423.64,
+      "end": 427.68,
+      "text": "The pullback acts as another opportunity provided by the major players to join the",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.032
+    },
+    {
+      "start": 427.68,
+      "end": 430.12,
+      "text": "new downward trend.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.032
+    },
+    {
+      "start": 430.12,
+      "end": 432.64,
+      "text": "Let me provide an example.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.032
+    },
+    {
+      "start": 432.64,
+      "end": 436.64,
+      "text": "In this scenario, the market clearly made an upthrust, broke through the support",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.032
+    },
+    {
+      "start": 436.64,
+      "end": 439.08,
+      "text": "level and then pulled back.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.032
+    },
+    {
+      "start": 439.08,
+      "end": 444.6,
+      "text": "best entry point would be during the pullback if you missed the upthrust. Remember, sometimes",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.026
+    },
+    {
+      "start": 444.6,
+      "end": 450.4,
+      "text": "the pullback doesn't occur, but don't let that discourage you. The market is abundant",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.026
+    },
+    {
+      "start": 450.4,
+      "end": 455.52,
+      "text": "and there will always be great trading opportunities available. The spring and upthrust trading",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.026
+    },
+    {
+      "start": 455.52,
+      "end": 460.52,
+      "text": "strategy works on all time frames and in all financial markets. So whether you trade",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.026
+    },
+    {
+      "start": 460.52,
+      "end": 465.88,
+      "text": "forex the stock market or cryptocurrencies, this strategy is for you. All you need",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.026
+    },
+    {
+      "start": 465.88,
+      "end": 476.52,
+      "text": "is some screen time and practice to master it.",
+      "avg_logprob": -0.256,
+      "no_speech_prob": 0.144
+    }
+  ]
+}

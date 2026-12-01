@@ -1,0 +1,16 @@
+{
+  "status": "verified",
+  "reviewed_at": "2026-11-16T06:37:21.489601+08:00",
+  "scope": "Writeup fidelity to the available local video evidence; not strategy validation or integration approval.",
+  "video_sha256": "859b67ac71f0d5b4a8481f67f48a1620c7fbad9750ed84c981415de8f3384f94",
+  "writeup_sha256": "0c22c8cbd70b5311f9736c7d114625904b3fa7f52563952b3002dd91bf57467e",
+  "evidence": [
+    "video.mp4",
+    "transcript.txt",
+    "frames/index.json",
+    "frames/contact-sheet.jpg",
+    "video.description"
+  ],
+  "method": "Compared the source-specific writeup with the complete saved speech transcript/caption and directly inspected timestamped video frames. Machine transcription uncertainty and missing strategy rules remain explicit.",
+  "review_notes": "Added the visible four-hour key-level context alongside the five-minute high-break trigger."
+}

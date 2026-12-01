@@ -1,0 +1,175 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.9528
+        }
+      ]
+    },
+    {
+      "seconds": 5.58,
+      "frame": "01-0005.58s.jpg",
+      "lines": [
+        {
+          "text": "Buy or Sell ?",
+          "confidence": 0.9455
+        }
+      ]
+    },
+    {
+      "seconds": 11.17,
+      "frame": "02-0011.17s.jpg",
+      "lines": [
+        {
+          "text": "moves hard",
+          "confidence": 0.9604
+        }
+      ]
+    },
+    {
+      "seconds": 16.75,
+      "frame": "03-0016.75s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.6062
+        },
+        {
+          "text": "iy?",
+          "confidence": 0.5969
+        }
+      ]
+    },
+    {
+      "seconds": 22.33,
+      "frame": "04-0022.33s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.7629
+        },
+        {
+          "text": "\"",
+          "confidence": 0.747
+        }
+      ]
+    },
+    {
+      "seconds": 27.92,
+      "frame": "05-0027.92s.jpg",
+      "lines": [
+        {
+          "text": "does not",
+          "confidence": 0.9634
+        }
+      ]
+    },
+    {
+      "seconds": 33.5,
+      "frame": "06-0033.50s.jpg",
+      "lines": [
+        {
+          "text": "ouches",
+          "confidence": 0.884
+        }
+      ]
+    },
+    {
+      "seconds": 39.08,
+      "frame": "07-0039.08s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 44.67,
+      "frame": "08-0044.67s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.8466
+        },
+        {
+          "text": "and more",
+          "confidence": 0.9641
+        },
+        {
+          "text": "— wick.",
+          "confidence": 0.7305
+        }
+      ]
+    },
+    {
+      "seconds": 50.25,
+      "frame": "09-0050.25s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 55.83,
+      "frame": "10-0055.83s.jpg",
+      "lines": [
+        {
+          "text": "stop loss",
+          "confidence": 0.9638
+        },
+        {
+          "text": "TH",
+          "confidence": 0.5683
+        }
+      ]
+    },
+    {
+      "seconds": 61.42,
+      "frame": "11-0061.42s.jpg",
+      "lines": [
+        {
+          "text": "J",
+          "confidence": 0.6481
+        },
+        {
+          "text": "price",
+          "confidence": 0.945
+        }
+      ]
+    },
+    {
+      "seconds": 67.0,
+      "frame": "12-0067.00s.jpg",
+      "lines": [
+        {
+          "text": "TARGET HIT",
+          "confidence": 0.9602
+        },
+        {
+          "text": "|",
+          "confidence": 0.9187
+        },
+        {
+          "text": "price to come back",
+          "confidence": 0.9633
+        }
+      ]
+    },
+    {
+      "seconds": 72.58,
+      "frame": "13-0072.58s.jpg",
+      "lines": [
+        {
+          "text": "TARGET HIT",
+          "confidence": 0.9604
+        },
+        {
+          "text": "\"",
+          "confidence": 0.7152
+        },
+        {
+          "text": "100% free",
+          "confidence": 0.9554
+        }
+      ]
+    }
+  ]
+}

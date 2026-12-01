@@ -1,0 +1,461 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.6454
+        },
+        {
+          "text": "i",
+          "confidence": 0.6704
+        },
+        {
+          "text": "a",
+          "confidence": 0.6776
+        },
+        {
+          "text": "99000",
+          "confidence": 0.6524
+        },
+        {
+          "text": "3 Videos To To Make",
+          "confidence": 0.945
+        },
+        {
+          "text": "Good Day",
+          "confidence": 0.9584
+        },
+        {
+          "text": "+",
+          "confidence": 0.5641
+        },
+        {
+          "text": "WS",
+          "confidence": 0.638
+        },
+        {
+          "text": "ti",
+          "confidence": 0.5757
+        }
+      ]
+    },
+    {
+      "seconds": 3.68,
+      "frame": "01-0003.68s.jpg",
+      "lines": [
+        {
+          "text": "30 AM",
+          "confidence": 0.9002
+        },
+        {
+          "text": "EVERYDAY",
+          "confidence": 0.9571
+        },
+        {
+          "text": "9:29",
+          "confidence": 0.9589
+        },
+        {
+          "text": "My 1 Easy Scalping Strategy Trading",
+          "confidence": 0.9484
+        },
+        {
+          "text": "=",
+          "confidence": 0.6937
+        },
+        {
+          "text": "» NQ Futures",
+          "confidence": 0.7166
+        },
+        {
+          "text": "Futures Scalper ago",
+          "confidence": 0.9348
+        },
+        {
+          "text": "1",
+          "confidence": 0.6948
+        },
+        {
+          "text": "PGK",
+          "confidence": 0.6115
+        }
+      ]
+    },
+    {
+      "seconds": 7.36,
+      "frame": "02-0007.36s.jpg",
+      "lines": [
+        {
+          "text": "30 AM",
+          "confidence": 0.8965
+        },
+        {
+          "text": "EVERYDAY",
+          "confidence": 0.5919
+        },
+        {
+          "text": "J",
+          "confidence": 0.6752
+        },
+        {
+          "text": "9:29",
+          "confidence": 0.9646
+        },
+        {
+          "text": "NQ Futures",
+          "confidence": 0.9251
+        },
+        {
+          "text": "My 1 Easy Scalping Strategy Trading",
+          "confidence": 0.9517
+        },
+        {
+          "text": "Futures 1y ago",
+          "confidence": 0.8808
+        },
+        {
+          "text": "=",
+          "confidence": 0.6824
+        },
+        {
+          "text": "7",
+          "confidence": 0.7276
+        },
+        {
+          "text": "\\ AN \\",
+          "confidence": 0.8441
+        },
+        {
+          "text": "claims a 70%.",
+          "confidence": 0.911
+        },
+        {
+          "text": "=",
+          "confidence": 0.8173
+        }
+      ]
+    },
+    {
+      "seconds": 11.04,
+      "frame": "03-0011.04s.jpg",
+      "lines": [
+        {
+          "text": "30 AM",
+          "confidence": 0.9377
+        },
+        {
+          "text": "EVERYDAY",
+          "confidence": 0.5669
+        },
+        {
+          "text": "9:29",
+          "confidence": 0.964
+        },
+        {
+          "text": "NQ Futures",
+          "confidence": 0.9433
+        },
+        {
+          "text": "My 1 Easy Scalping Strategy Trading",
+          "confidence": 0.9489
+        },
+        {
+          "text": "Futures 1y ago",
+          "confidence": 0.8762
+        },
+        {
+          "text": "< =",
+          "confidence": 0.5691
+        },
+        {
+          "text": "™",
+          "confidence": 0.5877
+        },
+        {
+          "text": "X",
+          "confidence": 0.6612
+        },
+        {
+          "text": "|",
+          "confidence": 0.836
+        },
+        {
+          "text": "on",
+          "confidence": 0.966
+        },
+        {
+          "text": "NQ instead of ch",
+          "confidence": 0.8512
+        },
+        {
+          "text": "=",
+          "confidence": 0.9574
+        },
+        {
+          "text": "orsc",
+          "confidence": 0.6688
+        },
+        {
+          "text": "|",
+          "confidence": 0.826
+        },
+        {
+          "text": "BD74",
+          "confidence": 0.8602
+        }
+      ]
+    },
+    {
+      "seconds": 14.71,
+      "frame": "04-0014.71s.jpg",
+      "lines": [
+        {
+          "text": "v",
+          "confidence": 0.667
+        },
+        {
+          "text": "i",
+          "confidence": 0.5645
+        },
+        {
+          "text": "EASY?",
+          "confidence": 0.965
+        },
+        {
+          "text": "15:50",
+          "confidence": 0.9683
+        },
+        {
+          "text": "The Easiest Futures Strategy I’ve",
+          "confidence": 0.9266
+        },
+        {
+          "text": "| |",
+          "confidence": 0.7306
+        },
+        {
+          "text": "|",
+          "confidence": 0.8834
+        },
+        {
+          "text": "|",
+          "confidence": 0.7554
+        },
+        {
+          "text": "Used (NQ Scalping) 2026",
+          "confidence": 0.9365
+        },
+        {
+          "text": "|",
+          "confidence": 0.7
+        },
+        {
+          "text": "|",
+          "confidence": 0.8919
+        },
+        {
+          "text": "|",
+          "confidence": 0.9404
+        },
+        {
+          "text": "Dennis Anthony White 3y ago",
+          "confidence": 0.9437
+        },
+        {
+          "text": "|",
+          "confidence": 0.8632
+        },
+        {
+          "text": "ly",
+          "confidence": 0.5933
+        },
+        {
+          "text": "Th",
+          "confidence": 0.91
+        },
+        {
+          "text": "|",
+          "confidence": 0.8436
+        },
+        {
+          "text": "ii",
+          "confidence": 0.7502
+        },
+        {
+          "text": "hes",
+          "confidence": 0.5932
+        },
+        {
+          "text": "You'll learn how to time",
+          "confidence": 0.9585
+        }
+      ]
+    },
+    {
+      "seconds": 18.39,
+      "frame": "05-0018.39s.jpg",
+      "lines": [
+        {
+          "text": "BEST",
+          "confidence": 0.9682
+        },
+        {
+          "text": "SIGNALS",
+          "confidence": 0.9597
+        },
+        {
+          "text": "My",
+          "confidence": 0.8297
+        },
+        {
+          "text": "t",
+          "confidence": 0.6465
+        },
+        {
+          "text": "8:04",
+          "confidence": 0.9574
+        },
+        {
+          "text": "a",
+          "confidence": 0.7049
+        },
+        {
+          "text": "NQ Futures Scalping Strategy That",
+          "confidence": 0.941
+        },
+        {
+          "text": "Actually Works in Live Trading | Reec.",
+          "confidence": 0.9531
+        },
+        {
+          "text": "4",
+          "confidence": 0.6909
+        },
+        {
+          "text": "Ultimate Scalper (Reece.Cadaval)",
+          "confidence": 0.9134
+        },
+        {
+          "text": "11mo",
+          "confidence": 0.8037
+        },
+        {
+          "text": "ago",
+          "confidence": 0.9632
+        },
+        {
+          "text": "A",
+          "confidence": 0.5745
+        },
+        {
+          "text": "=",
+          "confidence": 0.6835
+        },
+        {
+          "text": "|",
+          "confidence": 0.6951
+        },
+        {
+          "text": "Reese C",
+          "confidence": 0.9142
+        }
+      ]
+    },
+    {
+      "seconds": 22.07,
+      "frame": "06-0022.07s.jpg",
+      "lines": [
+        {
+          "text": "BEST",
+          "confidence": 0.967
+        },
+        {
+          "text": "SIGNALS",
+          "confidence": 0.9202
+        },
+        {
+          "text": "a",
+          "confidence": 0.637
+        },
+        {
+          "text": "He",
+          "confidence": 0.6629
+        },
+        {
+          "text": "i",
+          "confidence": 0.7292
+        },
+        {
+          "text": "t",
+          "confidence": 0.7376
+        },
+        {
+          "text": "8:04",
+          "confidence": 0.9597
+        },
+        {
+          "text": "ie",
+          "confidence": 0.6475
+        },
+        {
+          "text": "NQ Futures Scalping Strategy That",
+          "confidence": 0.9413
+        },
+        {
+          "text": "eee",
+          "confidence": 0.5759
+        },
+        {
+          "text": "Actually Works in Live Trading | Reec...",
+          "confidence": 0.9555
+        },
+        {
+          "text": "Ultimate Scalper (Reece.Cadaval)",
+          "confidence": 0.9132
+        },
+        {
+          "text": "11mo",
+          "confidence": 0.8127
+        },
+        {
+          "text": "ago",
+          "confidence": 0.9594
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6063
+        },
+        {
+          "text": "live entry",
+          "confidence": 0.9631
+        },
+        {
+          "text": "=\\",
+          "confidence": 0.6268
+        }
+      ]
+    },
+    {
+      "seconds": 25.75,
+      "frame": "07-0025.75s.jpg",
+      "lines": [
+        {
+          "text": "i",
+          "confidence": 0.6579
+        },
+        {
+          "text": "i",
+          "confidence": 0.5691
+        },
+        {
+          "text": "more",
+          "confidence": 0.9678
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0004.96] One of the most painful moments in trading is when your analysis is correct, yet the market
+[0004.96–0010.64] still reverses and hits your stop loss. It feels unfair. It feels like the market knew
+[0010.64–0016.08] where you were. But here's the truth most traders only realize after repeated losses.
+[0016.64–0022.40] In many cases, it's not that your idea was wrong. It's that your stop loss was placed in
+[0022.40–0026.72] the wrong place. And that brings us to one of the most important concepts in trading,
+[0026.72–0033.72] Liquidity hunting, and when you know and master this concept, it will save you from unnecessary losses.
+[0033.72–0037.72] So let's get started. So what exactly is liquidity hunt?
+[0037.72–0045.72] Liquidity hunt is when the market moves to seek fuel for its next direction by sweeping areas where traders have clustered their stop losses.
+[0045.72–0048.72] Think of the market like a vehicle on a long journey.
+[0048.72–0053.72] When the road is clear, like an expressway, the vehicle moves fast and smoothly.
+[0053.72–0059.04] There are no interruptions, no obstacles, no need to slow down.
+[0059.04–0063.28] Price behaves the same way in clean, unchallenged areas of the chart.
+[0063.28–0065.32] It moves freely and with speed.
+[0065.32–0070.72] But when the vehicle enters a busy road, full of stops, people, intersections, it
+[0070.72–0075.60] slows down, it pauses, it reacts to activity around it.
+[0075.60–0079.36] In trading, those busy roads are called reaction zones.
+[0079.36–0085.16] These are the areas where the market interacts heavily with orders, liquidity and stop losses.
+[0085.16–0091.36] And these zones often include equal highs and equal lows, supply and demand areas, high
+[0091.36–0094.48] volume nodes and points of control.
+[0094.48–0096.40] And here is the key insight.
+[0096.40–0101.32] These reaction zones are exactly where liquidity is collected and where most stop losses are
+[0101.32–0102.32] taken out.
+[0102.32–0106.24] Now, let's bring this closer to real trading behavior.
+[0106.24–0110.88] Many traders see price moving quickly and assume momentum will continue.
+[0110.88–0114.12] They enter the market in excitement, chasing the move.
+[0114.12–0119.60] Then they place their stop loss just below the last low or above the last high, thinking
+[0119.60–0121.00] it is safe.
+[0121.00–0122.52] But here's the problem.
+[0122.52–0125.92] That safe-looking level is often not safe at all.
+[0125.92–0126.92] Why?
+[0126.92–0130.56] Because that exact area is where many other traders have done the same thing.
+[0130.56–0134.80] Their stop losses are stacked together below those lows or above those highs.
+[0134.80–0141.68] the market, that cluster becomes liquidity. So what happens next? Price often pushes into those
+[0141.68–0149.12] areas, not randomly, but purposefully, sweeps the liquidity, triggers the stop losses, and only then
+[0149.12–0155.28] moves in the true intended direction. From the outside, it looks like manipulation. But in reality,
+[0155.28–0161.44] it is just the market doing what it always does, seeking liquidity to fuel movement. This is
+[0161.44–0165.16] This is why so many traders experience the same frustration.
+[0165.16–0169.32] My analysis was right, but I still got stopped out.
+[0169.32–0171.32] The problem is not the direction.
+[0171.32–0173.08] The problem is positioning.
+[0173.08–0175.80] So how do you avoid becoming liquidity?
+[0175.80–0177.76] The first step is patience.
+[0177.76–0181.08] Do not enter based on impulse or early momentum.
+[0181.08–0183.44] The second is awareness.
+[0183.44–0189.56] Learn to identify where liquidity is sitting, especially equal highs, equal lows, and
+[0189.56–0193.48] obvious swing points that attract retail stop losses.
+[0193.48–0199.12] And most importantly, never place your stop loss directly inside a known liquidity zone.
+[0199.12–0204.60] Because those zones are not protection, they are targets, instead wait for the market to
+[0204.60–0210.04] show its intention after the sweep, after the reaction, after the manipulation phase
+[0210.04–0211.60] is played out.
+[0211.60–0216.40] Because once liquidity is taken, the real direction often becomes clearer.
+[0216.40–0221.06] This is just one layer of liquidity hunting, focusing on highs and lows.
+[0221.06–0225.54] But there are other powerful and dangerous liquidity zones, and reaction zones the market
+[0225.54–0227.34] uses just as often.
+[0227.34–0230.92] And in the next lesson, we will break those down one by one.
+[0230.92–0234.86] If this makes sense to you, follow along and subscribe because part of the videos
+[0234.86–0236.34] will be only for subscribers.

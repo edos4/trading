@@ -1,0 +1,77 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+410.000
+TP
+on
+Monday Setup 21
+September
+STOP LOSS
+7
+
+[3.15s frame 01-0003.15s.jpg]
+410.000
+7
+on
+Monday Setup 21
+September
+STOP LOSS
+7
+
+[6.31s frame 02-0006.31s.jpg]
+1
+4a
+on
+f
+y Setup 21,
+150,000
+September
+STOP LOSS
+
+[9.46s frame 03-0009.46s.jpg]
+1
+on
+f
+y Setup 21,
+150,000
+September
+STOP LOSS
+
+[12.62s frame 04-0012.62s.jpg]
+1
+4a
+on
+f
+y Setup 21,
+150,000
+September
+STOP LOSS
+
+[15.77s frame 05-0015.77s.jpg]
+4
+4390.00
+on
+Monday Setup 21,
+150,000
+September
+STOP LOSS
+
+[18.93s frame 06-0018.93s.jpg]
+1
+4
+4390.00
+on
+Monday Setup 21,
+150,000
+September
+STOP LOSS
+
+[22.08s frame 07-0022.08s.jpg]
+1
+4
+on
+f
+y Setup 21,
+150,000
+September
+STOP LOSS

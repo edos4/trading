@@ -1,0 +1,24 @@
+{
+  "index": 244,
+  "creator": "ZynAlgo",
+  "url": "https://www.facebook.com/share/r/1GwudPW3Ye/",
+  "group": "9:06 AM (17)",
+  "directory": "244-zynalgo-1GwudPW3Ye",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:12:52.822945+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 2967969,
+    "sha256": "fa6f9073e0954805d8e916c30c80b33864d69f796f631dfcf15cacdad83e0e17",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:12:57.247295+00:00"
+  },
+  "title": "25K views · 202 reactions | I wish I had known this sooner | ZynAlgo",
+  "video_id": "1435903221724652",
+  "duration": 14.5,
+  "resolved_url": "https://m.facebook.com/watch/?v=1435903221724652&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.301362+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

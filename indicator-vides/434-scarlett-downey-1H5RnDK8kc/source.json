@@ -1,0 +1,24 @@
+{
+  "index": 434,
+  "creator": "Scarlett Downey",
+  "url": "https://www.facebook.com/share/r/1H5RnDK8kc/",
+  "group": "9:18 AM (13)",
+  "directory": "434-scarlett-downey-1H5RnDK8kc",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:20:18.875452+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 548840,
+    "sha256": "0f0a0090a702a51a7d74faf1f4ba1ddd820bdde4572150dd3ca913c8389a0e63",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:20:39.197645+00:00"
+  },
+  "title": "25K views · 184 reactions | Watch how a.i trading works #stocks #trading #Crypto | Scarlett Downey",
+  "video_id": "1113852137972916",
+  "duration": 18.433,
+  "resolved_url": "https://m.facebook.com/watch/?v=1113852137972916&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.352977+00:00",
+  "review_method": "manual reading of the complete saved caption and machine transcript, with direct inspection of original sampled frames; visually legible settings take precedence over ASR/OCR"
+}

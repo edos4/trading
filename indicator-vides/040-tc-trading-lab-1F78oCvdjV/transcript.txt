@@ -1,0 +1,29 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0003.96] Why is no one talking about this chat GPT trading skills?
+[0003.96–0006.44] You used to have to ask AI to build you the code,
+[0006.44–0008.56] plug into the trading view, pay for trading view,
+[0008.56–0010.04] and then do all the bad testing there.
+[0010.04–0011.32] This is completely different.
+[0011.32–0013.92] The first step is download the strategy creator skill
+[0013.92–0015.04] that you can get for free.
+[0015.04–0017.20] Once you download the skill, install it to chat GPT,
+[0017.20–0018.52] then call upon the skill and say,
+[0018.52–0020.08] hey, can we build a trading strategy?
+[0020.08–0022.52] Now, chat GPT is going to ask you questions
+[0022.52–0023.64] on what you wanna build.
+[0023.64–0026.08] If you have specific things that you wanna build,
+[0026.08–0027.08] now is the time to tell it.
+[0027.08–0029.24] It's gonna keep asking you questions,
+[0029.24–0032.08] even asking you to back test until you're satisfied
+[0032.08–0033.60] and it has everything it needs
+[0033.60–0035.20] to build out the trading strategy.
+[0035.20–0036.84] Then it's going to house the strategy
+[0036.84–0038.24] on this site called Alpha Insider
+[0038.24–0039.36] where you can build a portfolio
+[0039.36–0040.80] of countless trading strategies.
+[0040.80–0043.48] You'll then be able to watch how the strategies trade live
+[0043.48–0045.72] and then even automate the trades if you want to
+[0045.72–0047.04] by building out your own trading bot.
+[0047.04–0048.52] If you wanna see how to install the skill
+[0048.52–0049.52] in a full walkthrough,
+[0049.52–0051.12] comment skill, I'll send it over.

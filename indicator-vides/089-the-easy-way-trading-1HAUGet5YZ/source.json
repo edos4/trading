@@ -1,0 +1,24 @@
+{
+  "index": 89,
+  "creator": "The Easy Way Trading",
+  "url": "https://www.facebook.com/share/r/1HAUGet5YZ/",
+  "group": "8:44 AM (14)",
+  "directory": "089-the-easy-way-trading-1HAUGet5YZ",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:02:44.651742+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 2970331,
+    "sha256": "955bf767cc94f58f2483f4a3c9a7b5d789dc5738481563fc636557ed50904d1f",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:02:50.958341+00:00"
+  },
+  "title": "Bearish Harami",
+  "video_id": "1525823249568362",
+  "duration": 45.266,
+  "resolved_url": "https://m.facebook.com/watch/?v=1525823249568362&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.258438+00:00",
+  "review_method": "manual comparison of the complete machine transcript and detailed page caption, supported by timestamped recognized chart text"
+}

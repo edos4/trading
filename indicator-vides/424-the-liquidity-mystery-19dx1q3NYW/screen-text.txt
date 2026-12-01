@@ -1,0 +1,109 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+Nobody Talks About it!
+www.
+QU MYS COM
+uf
+i
+| |
+
+[2.81s frame 01-0002.81s.jpg]
+Nobody Talks About it!
+WWW.THELIQUIDITYMYSTERY.COM
+|
+| |
+|
+|
+|
+| |
+II
+|
+i
+
+[5.62s frame 02-0005.62s.jpg]
+Nobody Talks About it!
+www.
+ELIQUIDITYMYSTERY.COM
+|
+|
+1
+|
+II
+|
+|
+
+[8.44s frame 03-0008.44s.jpg]
+Nobody Talks About it!
+www.
+ELIQUIDITYMYSTERY.COM
+|
+|
+,
+|
+II
+|
+CHoCH
+
+[11.25s frame 04-0011.25s.jpg]
+Nobody Talks About it!
+WWW.THELIQUIDITYMYSTERY.COM
+| |
+|
+,
+|
+|
+II
+|
+CHoCH
+|
+|
+
+[14.06s frame 05-0014.06s.jpg]
+Nobody Talks About it!
+www.
+ELIQUIDITYMYSTERY.COM
+|
+|
+|
+|
+| |
+|
+|
+I!
+|
+CHoCH
+|
+| |
+
+[16.87s frame 06-0016.87s.jpg]
+Nobody Talks About it!
+www.
+ELIQUIDITYMYSTERY.COM
+|
+|
+|
+|
+| |
+|
+I!
+|
+CHoCH
+|
+| |
+
+[19.68s frame 07-0019.68s.jpg]
+Nobody Talks About it!
+www.
+ELIQUIDITYMYSTERY.COM
+|
+|
+|
+[!
+|
+I!
+|
+CHoCH
+|
+| |
+1

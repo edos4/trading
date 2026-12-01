@@ -1,0 +1,136 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T12:58:41.775265+00:00",
+  "language": "en",
+  "language_probability": 0.9996707439422607,
+  "duration": 35.0839375,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.88,
+      "text": "Claude just turned every trader into a quant.",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 2.88,
+      "end": 4.36,
+      "text": "Well, at least that's what everyone's saying.",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 4.36,
+      "end": 6.96,
+      "text": "First, add a dash replay MCP server to Claude.",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 6.96,
+      "end": 8.32,
+      "text": "This is gonna allow Claude to analyze",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 8.32,
+      "end": 10.16,
+      "text": "a bunch of market data at scale.",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 10.16,
+      "end": 12.24,
+      "text": "Then prompt Claude to use the MCP server",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 12.24,
+      "end": 14.28,
+      "text": "to create your own trading strategy.",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 14.28,
+      "end": 16.2,
+      "text": "Claude's gonna build the strategy right in front of you",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 16.2,
+      "end": 17.92,
+      "text": "so you're gonna see it come to life.",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 17.92,
+      "end": 18.76,
+      "text": "Once Claude's finished,",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 18.76,
+      "end": 20.2,
+      "text": "you can open up the Pine Script Editor",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 20.2,
+      "end": 22.64,
+      "text": "inside of Dash Replay to make any changes to the code",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 22.64,
+      "end": 24.96,
+      "text": "and even run your strategy on a manual chart.",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 24.96,
+      "end": 26.44,
+      "text": "Finally, you can back test your strategy",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 26.44,
+      "end": 27.64,
+      "text": "in a forward testing environment,",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 27.64,
+      "end": 28.48,
+      "text": "which means you can replay",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 28.48,
+      "end": 33.6,
+      "text": "stock forks for future down to the tick and even order flow level with this strategy comment replay",
+      "avg_logprob": -0.272,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 33.6,
+      "end": 35.6,
+      "text": "I'll show you how to do it",
+      "avg_logprob": -0.272,
+      "no_speech_prob": 0.007
+    }
+  ]
+}

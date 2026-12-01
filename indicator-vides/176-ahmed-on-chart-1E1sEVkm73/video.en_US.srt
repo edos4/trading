@@ -1,0 +1,18 @@
+1
+00:00:00,000 --> 00:00:03,361
+Number one, open trading view.
+Number two, find a range.
+
+2
+00:00:03,361 --> 00:00:06,241
+Number three, draw a volume
+profile put. Number four, wait
+
+3
+00:00:06,241 --> 00:00:09,921
+for a liquidity grab. Number 5,
+take the trade and boom and
+
+4
+00:00:09,921 --> 00:00:12,710
+follow me for more.

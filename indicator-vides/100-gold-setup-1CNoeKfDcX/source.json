@@ -1,0 +1,24 @@
+{
+  "index": 100,
+  "creator": "GOLD SETUP",
+  "url": "https://www.facebook.com/share/r/1CNoeKfDcX/",
+  "group": "8:45 AM (12)",
+  "directory": "100-gold-setup-1CNoeKfDcX",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:05:23.165625+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 483899,
+    "sha256": "edf24544672ffe38457ebabca177e6a480ca93f272cb222a0ff2f9ca060ba264",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:05:28.437917+00:00"
+  },
+  "title": "🥇 GOLD IS APPROACHING A KEY DECISION ZONE! WHAT COMES NEXT FOR XAUUSD? ​  📊 Today's XAUUSD 1H Analysis",
+  "video_id": "1997409747639128",
+  "duration": 15.233,
+  "resolved_url": "https://m.facebook.com/watch/?v=1997409747639128&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.261848+00:00",
+  "review_method": "manual comparison of the detailed page-caption levels with all sampled chart frames; music transcription was excluded"
+}

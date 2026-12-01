@@ -1,0 +1,24 @@
+{
+  "index": 376,
+  "creator": "ADX NOVA GOLD",
+  "url": "https://www.facebook.com/share/r/1FaoDzjcDP/",
+  "group": "9:15 AM (17)",
+  "directory": "376-adx-nova-gold-1FaoDzjcDP",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:18:12.636714+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 2969022,
+    "sha256": "07ff8de4400a4ccec2d9a25e2522ea9922cce675eb68f78954a73ef749b2a853",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:18:17.881217+00:00"
+  },
+  "title": "One Number. One Clean Reaction. 2.14 💯",
+  "video_id": "3459126400961196",
+  "duration": 23.2,
+  "resolved_url": "https://m.facebook.com/watch/?v=3459126400961196&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.337846+00:00",
+  "review_method": "manual review of the complete saved transcript and caption, original sampled frames and legible on-screen labels; no trading rules inferred from music"
+}

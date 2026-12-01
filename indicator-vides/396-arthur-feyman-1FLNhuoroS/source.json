@@ -1,0 +1,24 @@
+{
+  "index": 396,
+  "creator": "Arthur Feyman",
+  "url": "https://www.facebook.com/share/r/1FLNhuoroS/",
+  "group": "9:16 AM (17)",
+  "directory": "396-arthur-feyman-1FLNhuoroS",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:18:49.328213+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 3811834,
+    "sha256": "2eda77775c6ce5015d7f409a61dca34d3df1f3276cdb3d7551216291157ccbe8",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:19:26.417506+00:00"
+  },
+  "title": "Combine Volume Profile with this Pattern for Precise Entries #trader #volumetrading #smartmoney",
+  "video_id": "28019353194402545",
+  "duration": 25.217,
+  "resolved_url": "https://m.facebook.com/watch/?v=28019353194402545&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.343105+00:00",
+  "review_method": "manual synthesis of the complete saved transcript and caption with inspection of original chart frames; OCR checked against the images where material"
+}

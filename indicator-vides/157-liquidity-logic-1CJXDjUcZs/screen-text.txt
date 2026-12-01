@@ -1,0 +1,53 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+LIQUIDITY LOGIC
+HOOK 01
+THE HOOK
+
+[4.24s frame 01-0004.24s.jpg]
+HOOK THE HOOK
+Why the spike then reverse?
+Why does price spike through a low,
+then reverse?
+
+[8.48s frame 02-0008.48s.jpg]
+HOOK 01 THE SWEEP
+Why the spike then reverse?
+%-SIDE
+Because that low is full of stops.
+
+[12.72s frame 03-0012.72s.jpg]
+HOOK
+THE SWEEP
+Why the spike then reverse?
+SELL-SIDE LIQUIDITY
+STOPS TAKEN
+Price trades through it, takes them,
+and closes back inside.
+
+[16.96s frame 04-0016.96s.jpg]
+HOOK
+THE POINT
+Why the spike then reverse?
+CLOSES BACK INSIDE
+SELL-SIDE LIQUIDITY
+STOPS TAKEN
+A liquidity sweep.
+A reason to expect a move, nota
+guarantee.
+
+[21.20s frame 05-0021.20s.jpg]
+LIQUIDITY LOGIC
+HOOK
+FREE COURSES
+
+[25.44s frame 06-0025.44s.jpg]
+Liquidity Logic
+LIQUIDITYLOGIC.NET
+FREE ICT FOUNDATIONS COURSE
+
+[29.68s frame 07-0029.68s.jpg]
+Liquidity Logic
+LIQUIDITYLOGIC.NET
+FREE ICT FOUNDATIONS COURSE

@@ -1,0 +1,48 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+PATTERNS
+[MA /\
+V
+
+[2.13s frame 01-0002.13s.jpg]
+PRICE ACTION
+/\
+V
+g signal
+
+[4.25s frame 02-0004.25s.jpg]
+PRICE ACTION
+/\
+V
+g signal
+
+[6.38s frame 03-0006.38s.jpg]
+PRICE ACTION
+/\
+V
+g signal
+
+[8.50s frame 04-0008.50s.jpg]
+PRICE ACTION
+/\
+V
+g signal
+
+[10.63s frame 05-0010.63s.jpg]
+PRICE ACTION
+/\
+V
+g signal
+
+[12.76s frame 06-0012.76s.jpg]
+PRICE ACTION
+/\
+V
+g signal
+
+[14.88s frame 07-0014.88s.jpg]
+PRICE ACTION
+/\
+V
+g signal

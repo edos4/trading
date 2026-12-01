@@ -1,0 +1,24 @@
+{
+  "index": 452,
+  "creator": "AlgoAlpha",
+  "url": "https://www.facebook.com/share/r/18WVxrGR5q/",
+  "group": "9:20 AM (13)",
+  "directory": "452-algoalpha-18WVxrGR5q",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:21:13.084367+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 1285124,
+    "sha256": "9245621cd6811959dc03a1b1801982e66d73f40c179ca10b3d04952cdbaae69a",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:21:17.847034+00:00"
+  },
+  "title": "292K views · 2.6K reactions | This Free Tools Help You Master the Breakout Strategy | AlgoAlpha",
+  "video_id": "1054465507270466",
+  "duration": 19.558,
+  "resolved_url": "https://m.facebook.com/watch/?v=1054465507270466&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.357846+00:00",
+  "review_method": "manual reading of the complete saved caption and machine transcript, with direct inspection of original sampled frames; visually legible settings take precedence over ASR/OCR"
+}

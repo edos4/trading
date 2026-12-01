@@ -1,0 +1,241 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "BULLISH WOLF WAVE PATTERN",
+          "confidence": 0.9454
+        },
+        {
+          "text": "jf",
+          "confidence": 0.5766
+        },
+        {
+          "text": "aff",
+          "confidence": 0.5567
+        }
+      ]
+    },
+    {
+      "seconds": 2.56,
+      "frame": "01-0002.56s.jpg",
+      "lines": [
+        {
+          "text": "BULLISH) WOLF WAVE",
+          "confidence": 0.792
+        },
+        {
+          "text": "\"",
+          "confidence": 0.8694
+        }
+      ]
+    },
+    {
+      "seconds": 5.13,
+      "frame": "02-0005.13s.jpg",
+      "lines": [
+        {
+          "text": "BULLISH WOLF WAVE PATTERN",
+          "confidence": 0.9433
+        },
+        {
+          "text": "%",
+          "confidence": 0.6016
+        },
+        {
+          "text": "2",
+          "confidence": 0.9576
+        },
+        {
+          "text": "\\",
+          "confidence": 0.7937
+        }
+      ]
+    },
+    {
+      "seconds": 7.69,
+      "frame": "03-0007.69s.jpg",
+      "lines": [
+        {
+          "text": "BULLISH) WOLF WAVE PATTERN",
+          "confidence": 0.8669
+        },
+        {
+          "text": "LOAUING",
+          "confidence": 0.8844
+        },
+        {
+          "text": "56 %",
+          "confidence": 0.7886
+        },
+        {
+          "text": "2",
+          "confidence": 0.9354
+        },
+        {
+          "text": "\\",
+          "confidence": 0.8501
+        },
+        {
+          "text": "l",
+          "confidence": 0.7755
+        },
+        {
+          "text": "WN",
+          "confidence": 0.8239
+        },
+        {
+          "text": "\\",
+          "confidence": 0.7543
+        }
+      ]
+    },
+    {
+      "seconds": 10.26,
+      "frame": "04-0010.26s.jpg",
+      "lines": [
+        {
+          "text": "WOLF WAVE",
+          "confidence": 0.957
+        },
+        {
+          "text": "PATTERN",
+          "confidence": 0.8026
+        },
+        {
+          "text": "74%",
+          "confidence": 0.9209
+        },
+        {
+          "text": "\\",
+          "confidence": 0.8344
+        },
+        {
+          "text": "i",
+          "confidence": 0.6885
+        },
+        {
+          "text": "ti",
+          "confidence": 0.5735
+        },
+        {
+          "text": "|",
+          "confidence": 0.6123
+        },
+        {
+          "text": "NY,",
+          "confidence": 0.8126
+        },
+        {
+          "text": "N N",
+          "confidence": 0.768
+        },
+        {
+          "text": "\\\\",
+          "confidence": 0.6277
+        }
+      ]
+    },
+    {
+      "seconds": 12.82,
+      "frame": "05-0012.82s.jpg",
+      "lines": [
+        {
+          "text": "BULLI",
+          "confidence": 0.7282
+        },
+        {
+          "text": "SH WOLF WAVE PATTERN",
+          "confidence": 0.9386
+        },
+        {
+          "text": "%",
+          "confidence": 0.8215
+        },
+        {
+          "text": "2",
+          "confidence": 0.845
+        },
+        {
+          "text": "i",
+          "confidence": 0.6189
+        },
+        {
+          "text": "|",
+          "confidence": 0.7094
+        },
+        {
+          "text": "|",
+          "confidence": 0.6455
+        },
+        {
+          "text": "NV,",
+          "confidence": 0.8005
+        },
+        {
+          "text": "3",
+          "confidence": 0.9627
+        },
+        {
+          "text": "[ENTRY THIS ZONE| THIS ZONE",
+          "confidence": 0.9407
+        },
+        {
+          "text": "‘LOSS",
+          "confidence": 0.7301
+        }
+      ]
+    },
+    {
+      "seconds": 15.39,
+      "frame": "06-0015.39s.jpg",
+      "lines": [
+        {
+          "text": "BULLISH WOLF WAVE",
+          "confidence": 0.9507
+        },
+        {
+          "text": "/",
+          "confidence": 0.8218
+        },
+        {
+          "text": "€",
+          "confidence": 0.6589
+        }
+      ]
+    },
+    {
+      "seconds": 17.95,
+      "frame": "07-0017.95s.jpg",
+      "lines": [
+        {
+          "text": "BULLISH|WOUF WAVE PATTERN",
+          "confidence": 0.8486
+        },
+        {
+          "text": "i",
+          "confidence": 0.6853
+        },
+        {
+          "text": "|",
+          "confidence": 0.8609
+        },
+        {
+          "text": "i!",
+          "confidence": 0.821
+        },
+        {
+          "text": "HIS ZONE",
+          "confidence": 0.9621
+        },
+        {
+          "text": "ss)",
+          "confidence": 0.5536
+        }
+      ]
+    }
+  ]
+}

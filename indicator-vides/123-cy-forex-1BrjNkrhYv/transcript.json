@@ -1,0 +1,2040 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:15:53.444379+00:00",
+  "language": "en",
+  "language_probability": 0.9987364411354065,
+  "duration": 1008.6748125,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.3,
+      "text": "If you scalp the market and keep losing, it's not because your strategy doesn't work.",
+      "avg_logprob": -0.156,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 4.3,
+      "end": 8.5,
+      "text": "It's because you're trading like a small fish, and you don't understand how the sharks trade.",
+      "avg_logprob": -0.156,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 8.5,
+      "end": 12.0,
+      "text": "Let me show you what trading like a small fish actually looks like.",
+      "avg_logprob": -0.156,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 12.0,
+      "end": 16.5,
+      "text": "Look at this market, it's ranging. Price keeps reacting around a major level.",
+      "avg_logprob": -0.156,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 16.5,
+      "end": 20.3,
+      "text": "Now watch what most traders do. Price breaks out of the range.",
+      "avg_logprob": -0.156,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 20.3,
+      "end": 25.3,
+      "text": "You think, that's it. The move is starting. You enter. You place your stop loss.",
+      "avg_logprob": -0.156,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 25.3,
+      "end": 27.0,
+      "text": "And what happens?",
+      "avg_logprob": -0.156,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 27.0,
+      "end": 28.8,
+      "text": "The market goes against you.",
+      "avg_logprob": -0.156,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 28.8,
+      "end": 36.0,
+      "text": "loss number one then price breaks below support now you say okay new downtrend you sell and again",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.076
+    },
+    {
+      "start": 36.0,
+      "end": 42.32,
+      "text": "the market goes against you loss number two then price breaks above resistance you get excited",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.076
+    },
+    {
+      "start": 42.32,
+      "end": 49.84,
+      "text": "you buy and once again the market goes against you loss number three same market same levels",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.076
+    },
+    {
+      "start": 49.84,
+      "end": 55.76,
+      "text": "same result this is exactly how 99 percent of traders trade and while you're clicking buy and",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.076
+    },
+    {
+      "start": 55.76,
+      "end": 62.0,
+      "text": "sell, the sharks are doing one thing. They're taking your liquidity. Now, at this point,",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.049
+    },
+    {
+      "start": 62.0,
+      "end": 67.68,
+      "text": "you might be thinking, okay, this is just another liquidity trading strategy. It's not.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.049
+    },
+    {
+      "start": 67.68,
+      "end": 74.42,
+      "text": "And let me show you why. Look at this market. Price hits this level and reverses. It comes",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.049
+    },
+    {
+      "start": 74.42,
+      "end": 80.68,
+      "text": "back again and reverses. This level starts acting as support. If you trade liquidity,",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.049
+    },
+    {
+      "start": 80.68,
+      "end": 84.96,
+      "text": "you already know what this means. There's liquidity sitting below this level. So what",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.049
+    },
+    {
+      "start": 84.96,
+      "end": 86.34,
+      "text": "What happens next?",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.036
+    },
+    {
+      "start": 86.34,
+      "end": 90.34,
+      "text": "The market breaks below support, and then it closes back above it.",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.036
+    },
+    {
+      "start": 90.34,
+      "end": 93.26,
+      "text": "This is what most traders call a liquidity sweep.",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.036
+    },
+    {
+      "start": 93.26,
+      "end": 95.62,
+      "text": "You think, okay, this is a liquidity sweep.",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.036
+    },
+    {
+      "start": 95.62,
+      "end": 98.14,
+      "text": "You enter, you place your stop loss.",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.036
+    },
+    {
+      "start": 98.14,
+      "end": 101.34,
+      "text": "And once again, the market goes against you.",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.036
+    },
+    {
+      "start": 101.34,
+      "end": 102.5,
+      "text": "Another loss.",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.036
+    },
+    {
+      "start": 102.5,
+      "end": 104.94,
+      "text": "So the problem is not spotting liquidity.",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.036
+    },
+    {
+      "start": 104.94,
+      "end": 107.94,
+      "text": "The problem is knowing when the sharks are actually committed.",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.036
+    },
+    {
+      "start": 107.94,
+      "end": 111.38,
+      "text": "In the next few minutes, I'm going to show you three simple steps.",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.036
+    },
+    {
+      "start": 111.38,
+      "end": 116.18,
+      "text": "that help you spot when sharks are actually moving, and avoid fake liquidity sweep traps.",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 116.18,
+      "end": 118.38,
+      "text": "Let's start with the first step.",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 118.38,
+      "end": 121.38,
+      "text": "Step one is identifying the shark move.",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 121.38,
+      "end": 125.1,
+      "text": "Institutional activity is complex, but on the chart it always leaves only two clear",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 125.1,
+      "end": 126.22,
+      "text": "footprints.",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 126.22,
+      "end": 130.3,
+      "text": "An aggressive move up with a pullback, or an aggressive move down with a pullback.",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 130.3,
+      "end": 133.22,
+      "text": "That aggressive move is where institutions enter the market.",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 133.22,
+      "end": 134.96,
+      "text": "That's when real money steps in.",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 134.96,
+      "end": 137.54,
+      "text": "The start of that move is what I call the shark zone.",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 137.54,
+      "end": 139.04,
+      "text": "This zone is not random.",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 139.04,
+      "end": 143.98,
+      "text": "becomes a reference point for institutions. Once sharks reduce part of their positions",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 143.98,
+      "end": 148.98,
+      "text": "to take profit, the market starts pulling back. And the best area for them to re-enter",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 148.98,
+      "end": 153.82,
+      "text": "is that same institutional zone. But when price returns to the shark zone, institutions",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 153.82,
+      "end": 158.76,
+      "text": "need liquidity. They need buyers or sellers to trade against so they can drive price",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 158.76,
+      "end": 163.54,
+      "text": "higher or lower. That's why they create liquidity sweeps. After a strong move up",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 163.54,
+      "end": 168.32,
+      "text": "and a pullback, before the next expansion, sharks sweep liquidity.",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 168.32,
+      "end": 171.36,
+      "text": "The same logic applies after a strong move down.",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 171.36,
+      "end": 175.02,
+      "text": "If you know how to spot this shark behavior, you stop chasing moves.",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 175.02,
+      "end": 179.08,
+      "text": "You know when to wait, and you enter only when the market shows its hand.",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 179.08,
+      "end": 183.22,
+      "text": "If you're losing using liquidity for scalping, it's not because liquidity doesn't work,",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 183.22,
+      "end": 187.12,
+      "text": "it's because you're trading random levels, not institutional zones.",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 187.12,
+      "end": 188.12,
+      "text": "Let me show you.",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 188.12,
+      "end": 189.12,
+      "text": "Look at this chart.",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 189.12,
+      "end": 190.12,
+      "text": "This is a shark move.",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 190.12,
+      "end": 192.6,
+      "text": "A strong move followed by a pullback.",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 192.6,
+      "end": 196.8,
+      "text": "You say, okay, I'll wait for price to come back to the institutional zone.",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.056
+    },
+    {
+      "start": 196.8,
+      "end": 197.8,
+      "text": "Price reaches the zone.",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.056
+    },
+    {
+      "start": 197.8,
+      "end": 199.72,
+      "text": "A liquidity sweep appears.",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.056
+    },
+    {
+      "start": 199.72,
+      "end": 202.48,
+      "text": "You get excited, you enter, and you lose.",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.056
+    },
+    {
+      "start": 202.48,
+      "end": 203.48,
+      "text": "Why?",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.056
+    },
+    {
+      "start": 203.48,
+      "end": 205.36,
+      "text": "Because that wasn't an institutional zone.",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.056
+    },
+    {
+      "start": 205.36,
+      "end": 206.92,
+      "text": "It was a random market move.",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.056
+    },
+    {
+      "start": 206.92,
+      "end": 208.32,
+      "text": "Now compare these two charts.",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.056
+    },
+    {
+      "start": 208.32,
+      "end": 209.92,
+      "text": "On the right, a random move.",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.056
+    },
+    {
+      "start": 209.92,
+      "end": 212.04,
+      "text": "On the left, a real shark move.",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.056
+    },
+    {
+      "start": 212.04,
+      "end": 214.32,
+      "text": "They look similar, but they're not the same.",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.056
+    },
+    {
+      "start": 214.32,
+      "end": 218.94,
+      "text": "So the real question is this, how do you identify real institutional zones created",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.056
+    },
+    {
+      "start": 218.94,
+      "end": 221.72,
+      "text": "by sharks and avoid the fake ones?",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.056
+    },
+    {
+      "start": 221.72,
+      "end": 225.48,
+      "text": "That brings us to step 2, shark zone evaluation.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.055
+    },
+    {
+      "start": 225.48,
+      "end": 229.44,
+      "text": "Before you think about entries, you need to know how to evaluate an institutional zone",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.055
+    },
+    {
+      "start": 229.44,
+      "end": 232.88,
+      "text": "created by sharks, because this is where most traders get fooled.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.055
+    },
+    {
+      "start": 232.88,
+      "end": 237.5,
+      "text": "At first glance, many zones look clean, they look technical, they look tradable, but most",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.055
+    },
+    {
+      "start": 237.5,
+      "end": 239.8,
+      "text": "of them are not institutional.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.055
+    },
+    {
+      "start": 239.8,
+      "end": 245.36,
+      "text": "So here's how you separate a real institutional zone created by sharks from a random market",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.055
+    },
+    {
+      "start": 245.36,
+      "end": 246.36,
+      "text": "level.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.055
+    },
+    {
+      "start": 246.36,
+      "end": 250.88,
+      "text": "The first thing you evaluate is how price leaves the institutional zone.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.055
+    },
+    {
+      "start": 250.88,
+      "end": 255.8,
+      "text": "When sharks create a zone, price doesn't drift away, it leaves with strength.",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 255.8,
+      "end": 260.52,
+      "text": "You'll see large, decisive candles, clean bodies, very little hesitation.",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 260.52,
+      "end": 263.6,
+      "text": "That's not randomness, that's institutional commitment.",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 263.6,
+      "end": 269.76,
+      "text": "But if price leaves the zone slowly, small candles, mixed colors, long wicks, stop right",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 269.76,
+      "end": 270.76,
+      "text": "there.",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 270.76,
+      "end": 275.86,
+      "text": "That zone was not created by sharks, it was created by random market activity,",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 275.86,
+      "end": 278.2,
+      "text": "and random zones don't pay scalpers.",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 278.2,
+      "end": 282.12,
+      "text": "Next, you evaluate the integrity of the institutional zone.",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 282.12,
+      "end": 284.48,
+      "text": "A real institutional zone is fresh.",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 284.48,
+      "end": 286.56,
+      "text": "It hasn't been reacted to yet.",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 286.56,
+      "end": 290.36,
+      "text": "The first return is where institutional interest still exists.",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 290.36,
+      "end": 294.48,
+      "text": "Once price has already interacted with the zone, that edge fades.",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 294.48,
+      "end": 300.6,
+      "text": "On lower timeframes, many zones appear, only zones with high institutional integrity matter.",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 300.6,
+      "end": 306.08,
+      "text": "Fresh institutional zones create fast reactions, and fast reactions are where scalpers make",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 306.08,
+      "end": 307.08,
+      "text": "money.",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 307.08,
+      "end": 309.44,
+      "text": "Now this is where most traders get it wrong.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.032
+    },
+    {
+      "start": 309.44,
+      "end": 313.2,
+      "text": "A real institutional zone must cause structural change.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.032
+    },
+    {
+      "start": 313.2,
+      "end": 316.96,
+      "text": "Price must break a previous high or low when leaving the zone.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.032
+    },
+    {
+      "start": 316.96,
+      "end": 319.44,
+      "text": "That's how you know sharks were involved.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.032
+    },
+    {
+      "start": 319.44,
+      "end": 323.12,
+      "text": "If price leaves a zone but doesn't break structure, nothing changed.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.032
+    },
+    {
+      "start": 323.12,
+      "end": 326.44,
+      "text": "And if nothing changed, that zone has no edge.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.032
+    },
+    {
+      "start": 326.44,
+      "end": 329.56,
+      "text": "Institutional zones don't just react, they reshape the market.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.032
+    },
+    {
+      "start": 329.56,
+      "end": 332.16,
+      "text": "Finally, you evaluate asymmetry.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.032
+    },
+    {
+      "start": 332.16,
+      "end": 335.96,
+      "text": "Even if a zone looks perfect, you don't trade it unless the reward clearly outweighs",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.032
+    },
+    {
+      "start": 335.96,
+      "end": 336.96,
+      "text": "the risk.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.032
+    },
+    {
+      "start": 336.96,
+      "end": 338.52,
+      "text": "Minimum 3 to 1.",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 338.52,
+      "end": 340.02,
+      "text": "No exceptions.",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 340.02,
+      "end": 342.78,
+      "text": "Sharks don't trade often, they wait for imbalance.",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 342.78,
+      "end": 345.16,
+      "text": "And that's exactly what you're doing here.",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 345.16,
+      "end": 347.94,
+      "text": "Step 3 is timing the entry, not guessing it.",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 347.94,
+      "end": 349.62,
+      "text": "Up to now you know two things.",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 349.62,
+      "end": 353.14,
+      "text": "You know how to identify a real shark move, and you know how to evaluate whether an",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 353.14,
+      "end": 355.68,
+      "text": "institutional zone is real or random.",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 355.68,
+      "end": 358.6,
+      "text": "But none of that makes you money until you know when to enter.",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 358.6,
+      "end": 360.78,
+      "text": "This is where most traders still fail.",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 360.78,
+      "end": 363.62,
+      "text": "Most traders enter as soon as price touches the zone.",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 363.62,
+      "end": 365.8,
+      "text": "They see a clean institutional zone.",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 365.8,
+      "end": 369.84,
+      "text": "They see price coming back and they click buy or sell immediately.",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 369.84,
+      "end": 371.68,
+      "text": "That's not how sharks trade.",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 371.68,
+      "end": 376.28,
+      "text": "When price returns to an institutional zone, sharks don't enter right away.",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 376.28,
+      "end": 380.64,
+      "text": "They need liquidity, they need traders on the wrong side of the market, they need stop",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 380.64,
+      "end": 382.44,
+      "text": "losses to trade against.",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 382.44,
+      "end": 385.08,
+      "text": "And that's why liquidity sweeps exist.",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 385.08,
+      "end": 386.96,
+      "text": "You're not entering on the zone.",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 386.96,
+      "end": 389.44,
+      "text": "You're not entering on the first reaction.",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 389.44,
+      "end": 393.02,
+      "text": "You're waiting for traders to get trapped inside the zone.",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 393.02,
+      "end": 398.98,
+      "text": "trap is what we call a liquidity sweep. And here's the key difference. The sweep is not",
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.051
+    },
+    {
+      "start": 398.98,
+      "end": 404.9,
+      "text": "the entry. It's the signal. Look at this chart. Price makes a strong move up. A pullback",
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.051
+    },
+    {
+      "start": 404.9,
+      "end": 410.22,
+      "text": "forms. This looks like a perfect institutional zone. Most traders enter right here, on the",
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.051
+    },
+    {
+      "start": 410.22,
+      "end": 415.56,
+      "text": "first touch. What happens next? Price dips slightly, hits their stop, and then moves",
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.051
+    },
+    {
+      "start": 415.56,
+      "end": 422.02,
+      "text": "in the original direction. This is where traders say, my stop was hunted. No. You",
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.051
+    },
+    {
+      "start": 422.02,
+      "end": 428.98,
+      "text": "entered before liquidity was taken. Now look at this one. Same setup. Strong move. Pull",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.183
+    },
+    {
+      "start": 428.98,
+      "end": 434.26,
+      "text": "back into the zone. This time, price dips below the zone a couple of times, then closes",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.183
+    },
+    {
+      "start": 434.26,
+      "end": 444.34,
+      "text": "back above it. You think, okay, liquidity sweep, you enter. And again, price moves against",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.183
+    },
+    {
+      "start": 444.34,
+      "end": 449.58,
+      "text": "you. Why? Because this was not a strong institutional zone. Remember one of the key criteria of",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.183
+    },
+    {
+      "start": 449.58,
+      "end": 454.1,
+      "text": "a shark zone. It must be untouched. Look at this zone carefully. Has price already",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.183
+    },
+    {
+      "start": 454.1,
+      "end": 459.36,
+      "text": "reacted here before? Yes. That means this zone has already been used. And once a zone",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.1
+    },
+    {
+      "start": 459.36,
+      "end": 464.3,
+      "text": "has been used, institutional interest is reduced. The highest probability is always on the",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.1
+    },
+    {
+      "start": 464.3,
+      "end": 469.78,
+      "text": "first return. If price has already interacted with the zone before, you skip the trade.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.1
+    },
+    {
+      "start": 469.78,
+      "end": 478.67,
+      "text": "Now look at this example carefully. Strong move. Clean institutional zone. Price returns.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.1
+    },
+    {
+      "start": 478.67,
+      "end": 483.19,
+      "text": "Liquidity is swept above the zone. A close below is the confirmation. The candles",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.1
+    },
+    {
+      "start": 483.19,
+      "end": 489.83,
+      "text": "are strong. The move is fast. Previous support is broken. This is a real shark zone. This",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.145
+    },
+    {
+      "start": 489.83,
+      "end": 500.01,
+      "text": "is where you enter. No guessing. No anticipation. And look at the result. The market moves in",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.145
+    },
+    {
+      "start": 500.01,
+      "end": 505.11,
+      "text": "your favor. Because when you respect shark rules, the market rewards you. But when you",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.145
+    },
+    {
+      "start": 505.11,
+      "end": 510.19,
+      "text": "trade randomly, the market destroys you. Now keep watching. Because if you miss this",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.145
+    },
+    {
+      "start": 510.19,
+      "end": 514.61,
+      "text": "part, it's like you never watched the video at all. Everything can look perfect.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.145
+    },
+    {
+      "start": 514.61,
+      "end": 520.05,
+      "text": "institutional zone, the liquidity sweep, the entry confirmation, and the trade can still fail.",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.059
+    },
+    {
+      "start": 520.61,
+      "end": 526.21,
+      "text": "Let me show you why. Look at this chart. On the five-minute chart, the setup looks clean.",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.059
+    },
+    {
+      "start": 526.77,
+      "end": 533.65,
+      "text": "All the criteria are respected. But now zoom out. Look at the 30-minute chart. The market is ranging.",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.059
+    },
+    {
+      "start": 533.65,
+      "end": 537.73,
+      "text": "And inside that range, there is massive liquidity sitting above and below. More",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.059
+    },
+    {
+      "start": 537.73,
+      "end": 541.97,
+      "text": "importantly, strong money is positioned right here. That means the higher time frame still",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.059
+    },
+    {
+      "start": 541.97,
+      "end": 546.61,
+      "text": "allows price to move up. And that is the opposite of what we're trying to do on the 5-minute chart.",
+      "avg_logprob": -0.089,
+      "no_speech_prob": 0.052
+    },
+    {
+      "start": 546.61,
+      "end": 552.05,
+      "text": "So even though the 5-minute setup looks perfect, it is trading against higher timeframe intent.",
+      "avg_logprob": -0.089,
+      "no_speech_prob": 0.052
+    },
+    {
+      "start": 552.05,
+      "end": 557.33,
+      "text": "And when you trade against higher timeframe intent, liquidity setups fail. This is why top",
+      "avg_logprob": -0.089,
+      "no_speech_prob": 0.052
+    },
+    {
+      "start": 557.33,
+      "end": 562.61,
+      "text": "down alignment is not optional. It's a requirement. If your lower timeframe trade is not aligned",
+      "avg_logprob": -0.089,
+      "no_speech_prob": 0.052
+    },
+    {
+      "start": 562.61,
+      "end": 567.01,
+      "text": "with the higher timeframe, you are not trading with sharks. You are trading into them.",
+      "avg_logprob": -0.089,
+      "no_speech_prob": 0.052
+    },
+    {
+      "start": 567.01,
+      "end": 572.45,
+      "text": "So here's the rule you need to remember. Before you take any entry on the 5 minute chart,",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 572.45,
+      "end": 576.77,
+      "text": "you must ask one question. What is the higher time frame allowing price to do?",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 577.33,
+      "end": 582.85,
+      "text": "Now look at this chart. This is the Australian dollar against the Canadian dollar on the 5 minute",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 582.85,
+      "end": 587.73,
+      "text": "time frame. As you can see, the market makes a strong move here. So the first question is,",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 587.73,
+      "end": 593.09,
+      "text": "is this a shark move? Look at the candles. They're large. The move is fast and a previous",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 593.09,
+      "end": 598.93,
+      "text": "resistance level is clearly broken. So far everything looks perfect. Now watch what happens next.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.051
+    },
+    {
+      "start": 598.93,
+      "end": 603.89,
+      "text": "Price retraces back, dips below the zone and then closes back above it. That's a clear",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.051
+    },
+    {
+      "start": 603.89,
+      "end": 610.05,
+      "text": "liquidity sweep. But notice this. We do not enter yet. Before doing anything, we check the higher",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.051
+    },
+    {
+      "start": 610.05,
+      "end": 616.21,
+      "text": "time frame. Now switch to the 30 minute chart. Here, price hits this level and reverses,",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.051
+    },
+    {
+      "start": 616.21,
+      "end": 621.17,
+      "text": "forming a clear support level. Price retraces, breaks below the level and then closes back",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.051
+    },
+    {
+      "start": 621.17,
+      "end": 626.93,
+      "text": "above it. That's a liquidity sweep on the higher time frame. And that tells us something important.",
+      "avg_logprob": -0.088,
+      "no_speech_prob": 0.339
+    },
+    {
+      "start": 626.93,
+      "end": 631.73,
+      "text": "The market is likely to move up after taking liquidity, which means the higher time frame",
+      "avg_logprob": -0.088,
+      "no_speech_prob": 0.339
+    },
+    {
+      "start": 631.73,
+      "end": 636.77,
+      "text": "is supporting our idea on the 5 minute chart. Now we switch back to the 5 minute time frame.",
+      "avg_logprob": -0.088,
+      "no_speech_prob": 0.339
+    },
+    {
+      "start": 636.77,
+      "end": 640.69,
+      "text": "At this point, you know you're trading with higher time frame intent. You enter at the",
+      "avg_logprob": -0.088,
+      "no_speech_prob": 0.339
+    },
+    {
+      "start": 640.69,
+      "end": 645.17,
+      "text": "close of the candle that confirms the liquidity sweep. Your stop loss goes below the zone.",
+      "avg_logprob": -0.088,
+      "no_speech_prob": 0.339
+    },
+    {
+      "start": 645.17,
+      "end": 649.01,
+      "text": "Your target is the next key level. Now look at what happens. As expected,",
+      "avg_logprob": -0.088,
+      "no_speech_prob": 0.339
+    },
+    {
+      "start": 649.01,
+      "end": 654.13,
+      "text": "the market moves directly to the target. What I've shown you so far is only half of the picture,",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.104
+    },
+    {
+      "start": 654.13,
+      "end": 658.85,
+      "text": "and honestly, if you stop here, you're still leaving money on the table. Because what I'm about",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.104
+    },
+    {
+      "start": 658.85,
+      "end": 665.01,
+      "text": "to show you next is the other 50%. The part most traders never see. So stay with me. The strategy",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.104
+    },
+    {
+      "start": 665.01,
+      "end": 670.37,
+      "text": "you're about to learn is called the institutional liquidity reversal framework. Its purpose is",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.104
+    },
+    {
+      "start": 670.37,
+      "end": 675.09,
+      "text": "simple. To catch the real move that happens after the fake one. But here's the most",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.104
+    },
+    {
+      "start": 675.09,
+      "end": 679.09,
+      "text": "important thing you need to understand. This is not a strategy you trade all day.",
+      "avg_logprob": -0.092,
+      "no_speech_prob": 0.097
+    },
+    {
+      "start": 679.09,
+      "end": 684.13,
+      "text": "Timing matters. Structure matters. This framework is only valid during specific sessions. The",
+      "avg_logprob": -0.092,
+      "no_speech_prob": 0.097
+    },
+    {
+      "start": 684.13,
+      "end": 689.09,
+      "text": "London session and the New York session. Outside of these sessions, the framework does not apply.",
+      "avg_logprob": -0.092,
+      "no_speech_prob": 0.097
+    },
+    {
+      "start": 689.09,
+      "end": 694.29,
+      "text": "To trade this properly, you only need one simple free indicator to mark trading sessions on your",
+      "avg_logprob": -0.092,
+      "no_speech_prob": 0.097
+    },
+    {
+      "start": 694.29,
+      "end": 699.65,
+      "text": "chart. Here's how to set it up. Open Trading View. Click on Indicators. In the search bar,",
+      "avg_logprob": -0.092,
+      "no_speech_prob": 0.097
+    },
+    {
+      "start": 699.65,
+      "end": 701.01,
+      "text": "Type Sessions.",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.092
+    },
+    {
+      "start": 701.01,
+      "end": 705.37,
+      "text": "Select the indicator called Sessions, created by JRFXAddict.",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.092
+    },
+    {
+      "start": 705.37,
+      "end": 707.33,
+      "text": "Now if your chart background is dark,",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.092
+    },
+    {
+      "start": 707.33,
+      "end": 709.05,
+      "text": "you might not see it clearly at first",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.092
+    },
+    {
+      "start": 709.05,
+      "end": 711.05,
+      "text": "because the session colors are dark too.",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.092
+    },
+    {
+      "start": 711.05,
+      "end": 713.53,
+      "text": "So go to the top right, find the indicator name",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.092
+    },
+    {
+      "start": 713.53,
+      "end": 715.29,
+      "text": "and click the settings icon.",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.092
+    },
+    {
+      "start": 715.29,
+      "end": 716.97,
+      "text": "Uncheck the Asian Session.",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.092
+    },
+    {
+      "start": 716.97,
+      "end": 719.45,
+      "text": "Set the London Session Opacity to 50.",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.092
+    },
+    {
+      "start": 719.45,
+      "end": 722.13,
+      "text": "Set the New York Session Opacity to 50.",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.092
+    },
+    {
+      "start": 722.13,
+      "end": 723.09,
+      "text": "That's it.",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.092
+    },
+    {
+      "start": 723.09,
+      "end": 724.53,
+      "text": "Now your chart is clean.",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.092
+    },
+    {
+      "start": 724.53,
+      "end": 726.29,
+      "text": "London is marked in green.",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.092
+    },
+    {
+      "start": 726.29,
+      "end": 728.01,
+      "text": "New York is marked in red.",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.092
+    },
+    {
+      "start": 728.01,
+      "end": 729.93,
+      "text": "Now here's how the framework works.",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 729.93,
+      "end": 731.73,
+      "text": "First, during the London session,",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 731.73,
+      "end": 734.09,
+      "text": "you identify the most recent key level.",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 734.09,
+      "end": 736.05,
+      "text": "In this example, this resistance level",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 736.05,
+      "end": 737.53,
+      "text": "is the most recent one.",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 737.53,
+      "end": 739.37,
+      "text": "That level becomes your reference.",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 739.37,
+      "end": 740.37,
+      "text": "Then you wait.",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 740.37,
+      "end": 741.65,
+      "text": "During the New York session,",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 741.65,
+      "end": 743.37,
+      "text": "price returns to that level.",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 743.37,
+      "end": 744.73,
+      "text": "Look at what happens.",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 744.73,
+      "end": 746.13,
+      "text": "Price reaches the level,",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 746.13,
+      "end": 747.13,
+      "text": "breaks above it,",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 747.13,
+      "end": 748.91,
+      "text": "and then closes back below.",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 748.91,
+      "end": 750.73,
+      "text": "That is a liquidity sweep.",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 750.73,
+      "end": 752.57,
+      "text": "This behavior repeats in the market",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 752.57,
+      "end": 754.45,
+      "text": "because institutional participants",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 754.45,
+      "end": 756.45,
+      "text": "execute orders this way.",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 756.45,
+      "end": 758.71,
+      "text": "Retail traders react to the break.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.032
+    },
+    {
+      "start": 758.71,
+      "end": 760.63,
+      "text": "Institutions use that liquidity",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.032
+    },
+    {
+      "start": 760.63,
+      "end": 762.63,
+      "text": "to position for the real move.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.032
+    },
+    {
+      "start": 762.63,
+      "end": 765.09,
+      "text": "The institutional liquidity reversal framework",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.032
+    },
+    {
+      "start": 765.09,
+      "end": 767.57,
+      "text": "is executed on the five minute chart.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.032
+    },
+    {
+      "start": 767.57,
+      "end": 769.07,
+      "text": "That's where entries are taken.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.032
+    },
+    {
+      "start": 769.07,
+      "end": 770.83,
+      "text": "That's where risk is managed.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.032
+    },
+    {
+      "start": 770.83,
+      "end": 772.03,
+      "text": "And in the next part,",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.032
+    },
+    {
+      "start": 772.03,
+      "end": 774.11,
+      "text": "I'll break down the exact entry rules,",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.032
+    },
+    {
+      "start": 774.11,
+      "end": 776.59,
+      "text": "the stop-loss placement, and the profit targets",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.032
+    },
+    {
+      "start": 776.59,
+      "end": 777.91,
+      "text": "step by step.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.032
+    },
+    {
+      "start": 777.91,
+      "end": 779.37,
+      "text": "Now look at this chart example.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.032
+    },
+    {
+      "start": 779.37,
+      "end": 781.59,
+      "text": "This is the euro against the US dollar",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.032
+    },
+    {
+      "start": 781.59,
+      "end": 783.37,
+      "text": "on the five minute chart.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.032
+    },
+    {
+      "start": 783.37,
+      "end": 785.37,
+      "text": "As you can see, during the London session,",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.032
+    },
+    {
+      "start": 785.37,
+      "end": 790.57,
+      "text": "market was trending upward. And this right here is the most recent major resistance level.",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 790.57,
+      "end": 794.33,
+      "text": "Now watch what happens during the New York session. Price moves up,",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 794.33,
+      "end": 798.17,
+      "text": "breaks above that resistance level, and then closes back below it.",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 798.17,
+      "end": 802.81,
+      "text": "This is a clear liquidity sweep. And this liquidity sweep is valid for one reason.",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 802.81,
+      "end": 807.37,
+      "text": "It happened during the New York session at the most recent resistance level formed during",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 807.37,
+      "end": 812.09,
+      "text": "the London session. Now how would most traders take this trade? You enter at the close of",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 812.09,
+      "end": 814.97,
+      "text": "of the candle that creates the liquidity sweep.",
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.031
+    },
+    {
+      "start": 814.97,
+      "end": 817.29,
+      "text": "Your stop-loss goes above the level.",
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.031
+    },
+    {
+      "start": 817.29,
+      "end": 819.49,
+      "text": "Your target is the next key level.",
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.031
+    },
+    {
+      "start": 819.49,
+      "end": 824.17,
+      "text": "And if you look at what happens next, the market moves directly to the target, exactly",
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.031
+    },
+    {
+      "start": 824.17,
+      "end": 825.37,
+      "text": "as expected.",
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.031
+    },
+    {
+      "start": 825.37,
+      "end": 827.13,
+      "text": "But here's the important part.",
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.031
+    },
+    {
+      "start": 827.13,
+      "end": 828.69,
+      "text": "Is it really this simple?",
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.031
+    },
+    {
+      "start": 828.69,
+      "end": 830.57,
+      "text": "No, it's not.",
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.031
+    },
+    {
+      "start": 830.57,
+      "end": 835.33,
+      "text": "And if you trade this setup using only these steps, you will eventually blow up your account.",
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.031
+    },
+    {
+      "start": 835.33,
+      "end": 837.13,
+      "text": "So keep watching.",
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.031
+    },
+    {
+      "start": 837.13,
+      "end": 841.93,
+      "text": "Because there's one more condition you must understand before you trade this consistently.",
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.031
+    },
+    {
+      "start": 841.93,
+      "end": 843.81,
+      "text": "Now look at this chart example.",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 843.81,
+      "end": 848.29,
+      "text": "This is the US dollar against the Japanese yen on the 5 minute chart.",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 848.29,
+      "end": 852.83,
+      "text": "This level here is the most recent major resistance formed during the London session.",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 852.83,
+      "end": 855.65,
+      "text": "Now watch what happens during the New York session.",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 855.65,
+      "end": 860.37,
+      "text": "Price pulls back, tests the level, moves down, then comes back again.",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 860.37,
+      "end": 864.53,
+      "text": "Price approaches the level, breaks above it and then closes back below.",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 864.53,
+      "end": 868.09,
+      "text": "At first glance, this looks like a perfect liquidity sweep.",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 868.09,
+      "end": 870.17,
+      "text": "This is where most traders get excited.",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 870.17,
+      "end": 873.99,
+      "text": "You place your entry, you set your stop loss, you set your target, and then look at what",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 873.99,
+      "end": 874.99,
+      "text": "happens next.",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 874.99,
+      "end": 876.49,
+      "text": "The market moves against you.",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 876.49,
+      "end": 877.69,
+      "text": "Why does this happen?",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 877.69,
+      "end": 881.55,
+      "text": "Because you ignored one critical factor, higher time frame alignment.",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 881.55,
+      "end": 885.97,
+      "text": "If you trade on the 5 minute chart, you must always check the 30 minute chart.",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 885.97,
+      "end": 890.41,
+      "text": "So let's go back to the candle that created the liquidity sweep on the 5 minute chart.",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 890.41,
+      "end": 892.79,
+      "text": "And now switch to the 30 minute time frame.",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 892.79,
+      "end": 893.93,
+      "text": "Look at what's happening here.",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 893.93,
+      "end": 896.53,
+      "text": "On the 30 minute chart, the market was ranging.",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 896.53,
+      "end": 900.49,
+      "text": "price breaks above the range with strength and continues moving upward.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.04
+    },
+    {
+      "start": 900.49,
+      "end": 902.21,
+      "text": "That tells us something important.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.04
+    },
+    {
+      "start": 902.21,
+      "end": 907.45,
+      "text": "The higher timeframe is bullish, which means it is completely against our short setup on",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.04
+    },
+    {
+      "start": 907.45,
+      "end": 909.05,
+      "text": "the 5 minute chart.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.04
+    },
+    {
+      "start": 909.05,
+      "end": 911.33,
+      "text": "Now switch back to the 5 minute chart.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.04
+    },
+    {
+      "start": 911.33,
+      "end": 915.05,
+      "text": "At this point, we know the higher timeframe is not aligned.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.04
+    },
+    {
+      "start": 915.05,
+      "end": 917.69,
+      "text": "And because of that, this trade should be ignored.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.04
+    },
+    {
+      "start": 917.69,
+      "end": 921.97,
+      "text": "This is one of the most important conditions you must respect if you want to avoid losing",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.04
+    },
+    {
+      "start": 921.97,
+      "end": 922.97,
+      "text": "trades.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.04
+    },
+    {
+      "start": 922.97,
+      "end": 928.05,
+      "text": "Now let's apply this rule to the next trade and see how it works when everything is aligned.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 928.05,
+      "end": 929.45,
+      "text": "Now look at this chart example.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 929.45,
+      "end": 933.05,
+      "text": "This is Solana against the US dollar on the 5 minute chart.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 933.05,
+      "end": 937.57,
+      "text": "As you can see, this is the most recent major support level formed during the London session.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 937.57,
+      "end": 942.64,
+      "text": "Now watch what happens when price reaches that level.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 942.64,
+      "end": 945.72,
+      "text": "Price breaks below the support and then closes back above it.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 945.72,
+      "end": 949.2,
+      "text": "This creates a liquidity sweep and this is exactly what we're looking for.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 949.2,
+      "end": 951.84,
+      "text": "But before entering, we check the higher time frame.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 951.84,
+      "end": 955.64,
+      "text": "So now let's switch to the 30-minute chart to see whether the market is aligned with",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 955.64,
+      "end": 956.84,
+      "text": "our trade idea.",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 956.84,
+      "end": 960.64,
+      "text": "As you can see on the 30-minute time frame, the market is moving higher following this",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 960.64,
+      "end": 962.16,
+      "text": "clear uptrend line.",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 962.16,
+      "end": 965.16,
+      "text": "That tells us the higher time frame is aligned with our setup.",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 965.16,
+      "end": 968.52,
+      "text": "Now we switch back to the 5-minute chart and execute the trade.",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 968.52,
+      "end": 971.92,
+      "text": "We enter at the close of the candle that confirms the liquidity sweep.",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 971.92,
+      "end": 973.78,
+      "text": "Our stop-loss goes below the level.",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 973.78,
+      "end": 976.14,
+      "text": "Our target is the next resistance level.",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 976.14,
+      "end": 979.12,
+      "text": "This trade offers a 4-to-1 reward-to-risk ratio.",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 979.12,
+      "end": 988.98,
+      "text": "Now look at what happens next.",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 988.98,
+      "end": 991.9,
+      "text": "As expected, the market moves directly to the target.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 991.9,
+      "end": 996.5,
+      "text": "This is the power of following clear rules and respecting higher timeframe alignment.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 996.5,
+      "end": 1000.3,
+      "text": "When you do that, you stop guessing and start trading with structure.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 1000.3,
+      "end": 1004.54,
+      "text": "If this video helped you, give it a thumbs up, subscribe, and turn on notifications",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 1004.54,
+      "end": 1006.14,
+      "text": "so you don't miss the next one.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 1006.14,
+      "end": 1008.5,
+      "text": "Thanks for watching and I'll see you in the next video.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.013
+    }
+  ]
+}

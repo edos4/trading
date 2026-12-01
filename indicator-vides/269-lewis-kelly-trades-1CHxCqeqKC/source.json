@@ -1,0 +1,24 @@
+{
+  "index": 269,
+  "creator": "Lewis Kelly Trades",
+  "url": "https://www.facebook.com/share/r/1CHxCqeqKC/",
+  "group": "9:08 AM (19)",
+  "directory": "269-lewis-kelly-trades-1CHxCqeqKC",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:14:08.238097+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 5461845,
+    "sha256": "d17bfe027611ea6a01c28f6b05310c327fd6a71df68fb1449454b58af72974c6",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:14:14.109085+00:00"
+  },
+  "title": "528K views · 9.8K reactions | Keep getting caught on the wrong side of the market? You’re probably trading internal structure instead of the real trend. | Lewis Kelly Trades",
+  "video_id": "1653177213140940",
+  "duration": 23.722,
+  "resolved_url": "https://m.facebook.com/watch/?v=1653177213140940&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.308289+00:00",
+  "review_method": "manual synthesis of complete machine transcript, caption and original chart evidence"
+}

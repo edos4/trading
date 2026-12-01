@@ -1,0 +1,211 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "PRIC",
+          "confidence": 0.9213
+        },
+        {
+          "text": "h",
+          "confidence": 0.831
+        },
+        {
+          "text": "|",
+          "confidence": 0.8418
+        },
+        {
+          "text": "|",
+          "confidence": 0.9139
+        },
+        {
+          "text": "|",
+          "confidence": 0.8601
+        },
+        {
+          "text": "Is",
+          "confidence": 0.8474
+        }
+      ]
+    },
+    {
+      "seconds": 5.76,
+      "frame": "01-0005.76s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.8133
+        }
+      ]
+    },
+    {
+      "seconds": 11.52,
+      "frame": "02-0011.52s.jpg",
+      "lines": [
+        {
+          "text": "PRICE ACTION WWW.LAUNCHPASS.COM/PRICEACTIONINTEL",
+          "confidence": 0.9323
+        },
+        {
+          "text": "INTEL",
+          "confidence": 0.9584
+        },
+        {
+          "text": "1",
+          "confidence": 0.5713
+        },
+        {
+          "text": "1",
+          "confidence": 0.8623
+        },
+        {
+          "text": "1",
+          "confidence": 0.5875
+        },
+        {
+          "text": "HIGHS",
+          "confidence": 0.9437
+        }
+      ]
+    },
+    {
+      "seconds": 17.28,
+      "frame": "03-0017.28s.jpg",
+      "lines": [
+        {
+          "text": "PRI",
+          "confidence": 0.9663
+        },
+        {
+          "text": "|",
+          "confidence": 0.7227
+        },
+        {
+          "text": "i |",
+          "confidence": 0.702
+        },
+        {
+          "text": "MARKET",
+          "confidence": 0.9644
+        }
+      ]
+    },
+    {
+      "seconds": 23.04,
+      "frame": "04-0023.04s.jpg",
+      "lines": [
+        {
+          "text": "PRI",
+          "confidence": 0.9676
+        },
+        {
+          "text": "|",
+          "confidence": 0.7584
+        },
+        {
+          "text": "|",
+          "confidence": 0.7803
+        },
+        {
+          "text": "i",
+          "confidence": 0.6728
+        },
+        {
+          "text": "MOVE",
+          "confidence": 0.9578
+        }
+      ]
+    },
+    {
+      "seconds": 28.8,
+      "frame": "05-0028.80s.jpg",
+      "lines": [
+        {
+          "text": "PRI cE ACT ION WWW.LAUNCHPASS.COM/PRICEACTIONINTEL",
+          "confidence": 0.834
+        },
+        {
+          "text": "INSTITUTIONAL SUPPLY",
+          "confidence": 0.9651
+        },
+        {
+          "text": "|",
+          "confidence": 0.804
+        },
+        {
+          "text": "AGGRESSIVE",
+          "confidence": 0.9557
+        }
+      ]
+    },
+    {
+      "seconds": 34.56,
+      "frame": "06-0034.56s.jpg",
+      "lines": [
+        {
+          "text": "PRICE ACTION WWW.LAUNCHPASS.COM/PRICEACTIONINTEL",
+          "confidence": 0.8671
+        },
+        {
+          "text": "|",
+          "confidence": 0.9311
+        },
+        {
+          "text": "|",
+          "confidence": 0.6364
+        },
+        {
+          "text": "THIS",
+          "confidence": 0.9577
+        }
+      ]
+    },
+    {
+      "seconds": 40.32,
+      "frame": "07-0040.32s.jpg",
+      "lines": [
+        {
+          "text": "XK",
+          "confidence": 0.5578
+        },
+        {
+          "text": "WWW.LAI",
+          "confidence": 0.5632
+        },
+        {
+          "text": "|",
+          "confidence": 0.765
+        },
+        {
+          "text": "|",
+          "confidence": 0.8488
+        },
+        {
+          "text": "CONTINUES",
+          "confidence": 0.9591
+        }
+      ]
+    },
+    {
+      "seconds": 46.08,
+      "frame": "08-0046.08s.jpg",
+      "lines": [
+        {
+          "text": "PRICE ACTION WWW.LAUNCHPASS.COM/PRICEACTIONINTEL",
+          "confidence": 0.933
+        },
+        {
+          "text": "INTEL",
+          "confidence": 0.9587
+        },
+        {
+          "text": "BEGINS",
+          "confidence": 0.9622
+        }
+      ]
+    }
+  ]
+}

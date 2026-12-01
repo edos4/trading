@@ -1,0 +1,49 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+i
+|
+LEVI
+|
+BUILD
+I] 7
+f
+
+[3.72s frame 01-0003.72s.jpg]
+BUY SIDE LIQUIDITY
+LEVI
+LIQUIDITY BUILD UP
+|
+
+[7.43s frame 02-0007.43s.jpg]
+BUY SIDE LIQUIDITY
+jh
+
+[11.15s frame 03-0011.15s.jpg]
+BUY SIDE LIQUIDITY
+—
+
+[14.87s frame 04-0014.87s.jpg]
+BUY SIDE
+|
+|
+|
+
+[18.58s frame 05-0018.58s.jpg]
+BUY SIDE LIQUIDITY
+i
+|
+|
+|
+hy
+
+[22.30s frame 06-0022.30s.jpg]
+BUY SIDE
+f
+|
+|
+|
+
+[26.02s frame 07-0026.02s.jpg]
+BUY SIDE LIQUIDIT}
+f

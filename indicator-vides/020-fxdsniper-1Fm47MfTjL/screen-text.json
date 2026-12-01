@@ -1,0 +1,255 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.5515
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6212
+        }
+      ]
+    },
+    {
+      "seconds": 5.63,
+      "frame": "01-0005.63s.jpg",
+      "lines": [
+        {
+          "text": "EVERY MORNING",
+          "confidence": 0.9647
+        }
+      ]
+    },
+    {
+      "seconds": 11.26,
+      "frame": "02-0011.26s.jpg",
+      "lines": [
+        {
+          "text": "WED",
+          "confidence": 0.9672
+        },
+        {
+          "text": "THU",
+          "confidence": 0.9687
+        },
+        {
+          "text": "FRI",
+          "confidence": 0.9656
+        },
+        {
+          "text": "i",
+          "confidence": 0.5517
+        },
+        {
+          "text": "|",
+          "confidence": 0.9225
+        },
+        {
+          "text": "|",
+          "confidence": 0.6664
+        },
+        {
+          "text": "WEEK TOTAL 0",
+          "confidence": 0.9295
+        }
+      ]
+    },
+    {
+      "seconds": 16.89,
+      "frame": "03-0016.89s.jpg",
+      "lines": [
+        {
+          "text": "WED THU FRI |",
+          "confidence": 0.7383
+        },
+        {
+          "text": "\\",
+          "confidence": 0.8949
+        },
+        {
+          "text": "|",
+          "confidence": 0.7706
+        },
+        {
+          "text": "|",
+          "confidence": 0.6028
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6768
+        },
+        {
+          "text": "|",
+          "confidence": 0.9437
+        },
+        {
+          "text": "|",
+          "confidence": 0.6418
+        },
+        {
+          "text": "|",
+          "confidence": 0.698
+        },
+        {
+          "text": "|",
+          "confidence": 0.9077
+        },
+        {
+          "text": "|",
+          "confidence": 0.809
+        },
+        {
+          "text": "(=2.77%) =11,430,",
+          "confidence": 0.7024
+        },
+        {
+          "text": "© Pips |",
+          "confidence": 0.6605
+        },
+        {
+          "text": "oF THE WEEK )",
+          "confidence": 0.8094
+        },
+        {
+          "text": "@fxdsniper",
+          "confidence": 0.9119
+        }
+      ]
+    },
+    {
+      "seconds": 22.53,
+      "frame": "04-0022.53s.jpg",
+      "lines": [
+        {
+          "text": "MON",
+          "confidence": 0.9661
+        },
+        {
+          "text": "FRI",
+          "confidence": 0.9643
+        },
+        {
+          "text": "TUE | WED THU",
+          "confidence": 0.8374
+        },
+        {
+          "text": "hl",
+          "confidence": 0.5702
+        },
+        {
+          "text": "hy tie A",
+          "confidence": 0.7916
+        },
+        {
+          "text": "[ +133 PIPS | | -980PIPS |",
+          "confidence": 0.8785
+        },
+        {
+          "text": "both moves count",
+          "confidence": 0.9634
+        },
+        {
+          "text": "WEEK TOTAL 2.687",
+          "confidence": 0.9639
+        }
+      ]
+    },
+    {
+      "seconds": 28.16,
+      "frame": "05-0028.16s.jpg",
+      "lines": [
+        {
+          "text": "MON TUE THU |",
+          "confidence": 0.7272
+        },
+        {
+          "text": "WEEK TOTAL 3,563",
+          "confidence": 0.9614
+        }
+      ]
+    },
+    {
+      "seconds": 33.79,
+      "frame": "06-0033.79s.jpg",
+      "lines": [
+        {
+          "text": "THE WEEK",
+          "confidence": 0.9536
+        },
+        {
+          "text": "\\",
+          "confidence": 0.83
+        },
+        {
+          "text": "MON 431",
+          "confidence": 0.9594
+        },
+        {
+          "text": "TUE 1,143",
+          "confidence": 0.966
+        },
+        {
+          "text": "M",
+          "confidence": 0.8309
+        },
+        {
+          "text": "‘",
+          "confidence": 0.5548
+        },
+        {
+          "text": "THU 591",
+          "confidence": 0.9664
+        },
+        {
+          "text": "WED 1,113",
+          "confidence": 0.9654
+        },
+        {
+          "text": "hy",
+          "confidence": 0.8654
+        },
+        {
+          "text": "A",
+          "confidence": 0.6228
+        },
+        {
+          "text": "FRI 285",
+          "confidence": 0.9325
+        },
+        {
+          "text": "3,563 PIPS",
+          "confidence": 0.8996
+        }
+      ]
+    },
+    {
+      "seconds": 39.42,
+      "frame": "07-0039.42s.jpg",
+      "lines": [
+        {
+          "text": "DON'T",
+          "confidence": 0.9618
+        },
+        {
+          "text": "HAND",
+          "confidence": 0.9598
+        }
+      ]
+    },
+    {
+      "seconds": 45.05,
+      "frame": "08-0045.05s.jpg",
+      "lines": [
+        {
+          "text": "@fxdsniper",
+          "confidence": 0.9228
+        }
+      ]
+    }
+  ]
+}

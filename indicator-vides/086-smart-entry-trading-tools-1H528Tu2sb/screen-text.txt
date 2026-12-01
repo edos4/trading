@@ -1,0 +1,204 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+Ff
+8
+1
+-
+XAUUSD v M1, 4468.317 4469.266 4467.529 4468.550
+Gold vs US Dollar
+4421.320
+Pasar ditutup
+4419.450
+4417.580
+1
+4413.840
+4411.970
+4410.100
+4408.230
+
+[2.48s frame 01-0002.48s.jpg]
+Ff
+CL
+A
+Q
+Oo 8
+a
+1
+M1
+XAUUSD v M1, 4468.317 4469.266 4467.529 4468.550
+Gold vs US Dollar
+4421.320
+Pasar ditutup
+4419.450
+4417.580
+1
+4415.710
+4413.840
+4411.970
+4410.100
+Kita coba entry
+4408.230
+| di area ini,
+|
+kira2 gimana yaa
+4406.360
+hasilnya
+4404.490
+eee
+FULL SELL
+90.00
+85.00
+TP
+50.00
+BU.
+UY
+15.00
+10.00
+0.00
+7 Sep 02:22
+7 Sep 02:30
+7 Sep 02:38
+7 Sep 02:46
+a
+3
+Quotes
+Grafik
+Trade
+Riwayat
+Pengaturan
+
+[4.97s frame 02-0004.97s.jpg]
+Ff
+8
+1
+XAUUSD v M1, 4468.317 4469.266 4467.529 4468.550
+Gold vs US Dollar
+4421.320
+Pasar ditutup
+4419.450
+4417.580
+SELL 074 483.19 IDR
+4413.840
+4411.970
+i SELL
+4410.100
+4408.230
+
+[7.45s frame 03-0007.45s.jpg]
+ran
+Ff
+8
+1
+XAUUSD ¥ M1, 4468.317 4469.266 4467.529 4468.550
+Gold vs US Dollar
+4421.320
+Pasar ditutup
+4419.450
+4417.580
+4416.057
+4413.840
+4411.970
+4410.100
+08.230
+| GAK USAH BANYAK OMONG
+4406.360
+4404.490
+eee
+PULL SELL
+SELL
+90.00
+85.00
+TP
+50.00
+15.00
+10.00
+0.00
+7 Sep 02:23
+7 Sep 02:31
+7 Sep 02:39
+7 Sep 02:47
+yt
+Quotes
+Grafik
+Trade
+Riwayat
+Pengaturan
+
+[9.93s frame 04-0009.93s.jpg]
+Ff
+oO 8
+1
+XAUUSD M1, 4468.317 4469.266 4467.529 4468.550
+Gold vs US Dollar
+4421.320
+Pasar ditutup
+4419.450
+4417.580
+SELL 1, +2 681 797.13 IDR
+4416.057
+4413.840
+4411.970
+il
+4410.100
+8.230
+GAK USAH BANYAK OMONG
+BIAR HASIL YANG BICARA
+4404.490
+eee
+PULL SELL
+SELL
+90.00
+85.00
+TP
+50.00
+15.00
+10.00
+0.00
+7 Sep 02:23
+7 Sep 02:31
+7 Sep 02:39
+7 Sep 02:47
+yt
+Quotes
+Grafik
+Trade
+Riwayat
+Pengaturan
+
+[12.42s frame 05-0012.42s.jpg]
+3551 616.86 IDR
+3551 616.86
+4416.057 — 4414.044
+GAK USAH BANYAK OMONG,
+BIAR HASIL YANG BICARA
+yt
+uotes
+fik
+Riwayat
+Pengaturan
+
+[14.90s frame 06-0014.90s.jpg]
+2 196 603.57 IDR
+2 196 603.57
+4416.057 — 4414.812
+GAK USAH BANYAK OMONG,
+BIAR HASIL YANG BICARA
+yt
+uotes
+fik
+Riwayat
+Pengaturan
+
+[17.38s frame 07-0017.38s.jpg]
+2 150 730.73 IDR
+sell1
+2 150 730.73
+4416.057 — 4414.838
+GAK USAH BANYAK OMONG,
+BIAR HASIL YANG BICARA
+yt
+uotes
+fik
+Riwayat
+Pengaturan

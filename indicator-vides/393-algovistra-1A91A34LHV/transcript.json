@@ -1,0 +1,87 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:32:18.568618+00:00",
+  "language": "en",
+  "language_probability": 0.9993969202041626,
+  "duration": 47.8563125,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.6,
+      "text": "This resistance rejected price three times, looks strong at first, but watch the reaction",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 5.6,
+      "end": 11.36,
+      "text": "after each touch. The first rejection pushes price far away from the level. The second one still holds,",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 11.36,
+      "end": 17.04,
+      "text": "but the reaction is smaller and price comes back sooner. By the third test, sellers barely create",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 17.04,
+      "end": 22.24,
+      "text": "any distance before price returns to resistance again. The level has not broken, but the",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 22.24,
+      "end": 27.04,
+      "text": "rejection is clearly getting weaker. Price is staying closer to resistance, pullbacks are",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 27.04,
+      "end": 30.96,
+      "text": "becoming smaller and pressure keeps building underneath the same level.",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 30.96,
+      "end": 34.96,
+      "text": "That does not guarantee a breakout, but it shows something important.",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 34.96,
+      "end": 37.8,
+      "text": "A level can keep holding while losing strength.",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 37.8,
+      "end": 42.12,
+      "text": "When each rejection has less impact than the one before it, the next test becomes",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 42.12,
+      "end": 43.32,
+      "text": "more dangerous.",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 43.32,
+      "end": 46.92,
+      "text": "The level still looks strong, the reaction says otherwise.",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.016
+    }
+  ]
+}

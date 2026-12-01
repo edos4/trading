@@ -1,0 +1,16 @@
+{
+  "status": "verified",
+  "reviewed_at": "2026-11-16T06:41:21.196571+08:00",
+  "scope": "Writeup fidelity to the available local video evidence; not strategy validation or integration approval.",
+  "video_sha256": "5f27168b051075e85dae09e29768bf7b1e071ee8e3c26e4938216e995cc58ee8",
+  "writeup_sha256": "3183c58826515b3cb4369978c9425e9a90de0a60c798347fb124fbd0d7ed5a11",
+  "evidence": [
+    "video.mp4",
+    "transcript.txt",
+    "frames/index.json",
+    "frames/contact-sheet.jpg",
+    "video.description"
+  ],
+  "method": "Compared the source-specific writeup with the complete saved speech transcript/caption and directly inspected timestamped video frames. Machine transcription uncertainty and missing strategy rules remain explicit.",
+  "review_notes": "Recovered readable inputs: swing 21, maximum age 80 bars, score 60 then 65, structure length 8, confirmation window 13, volume MA 21/spike 1.5 and H4 bias. Corrected the claim that these inputs and units were missing."
+}

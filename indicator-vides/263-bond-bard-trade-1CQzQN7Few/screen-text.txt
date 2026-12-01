@@ -1,0 +1,132 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+\
+| Was an Idiot With My
+x
+Stop-Loss — Here's the Rule
+That Saved Me
+
+[3.91s frame 01-0003.91s.jpg]
+| Was an Idiot With My
+Stop-Loss — Here's the Rule
+That Saved Me
+Break of Structure
+BOS
+|
+
+[7.81s frame 02-0007.81s.jpg]
+_
+| Was an Idiot With My
+Stop-Loss — Here's the Rule
+That Saved Me
+Break of Structure
+Liquidity Grab
+BOS
+|
+|
+|
+i
+|
+ik
+o
+CHoCH
+Change of Character
+i
+
+[11.72s frame 03-0011.72s.jpg]
+| Was an Idiot With My
+Stop-Loss — Here's the Rule
+That Saved Me
+Break of Structure
+D Liquidity Grab
+BOS
+ln
+|
+CHoCH
+4
+Change of Character
+
+[15.63s frame 04-0015.63s.jpg]
+| Was an Idiot With My
+Stop-Loss — Here's the Rule
+That Saved Me
+Break of Structure
+Liquidity Grab
+BOS
+il
+|
+ja
+|
+|
+CHoCH
+Change of Character
+|
+
+[19.54s frame 05-0019.54s.jpg]
+_
+| Was an Idiot With My
+Stop-Loss — Here's the Rule
+That Saved Me
+Break of Structure
+Liquidity Grab
+BOS
+=
+|
+1
+|
+|
+|
+Wi!
+|
+|
+|
+CHoCH
+Change of Character
+
+[23.44s frame 06-0023.44s.jpg]
+€
+| Was an idiot With My =|
+Stop-Loss — Here's the Rule
+That Saved Me
+Break of Structure
+| Liquidity Grab
+|
+BOS
+lj
+|,
+"|
+ll!
+|
+[
+|
+CHoCH
+|
+Change of Character
+il
+i
+| |
+
+[27.35s frame 07-0027.35s.jpg]
+—
+4
+|
+| Was an Idiot With My
+Stop-Loss — Here's the Rule
+That Saved Me
+Break of Structure
+Liquidity Grab
+|
+BOS i
+|
+i
+|
+|
+if
+LE
+CHoCH
+|
+|
+Change of Character
+i
+| |

@@ -1,0 +1,37 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+hy
+i
+
+[2.26s frame 01-0002.26s.jpg]
+J i
+i!
+|
+i
+
+[4.53s frame 02-0004.53s.jpg]
+(
+|
+
+[6.79s frame 03-0006.79s.jpg]
+| !
+i
+\ EF
+
+[9.06s frame 04-0009.06s.jpg]
+\
+
+[11.32s frame 05-0011.32s.jpg]
+i
+f
+
+[13.59s frame 06-0013.59s.jpg]
+(i
+EAKOUT
+ii
+
+[15.85s frame 07-0015.85s.jpg]
+BREAKOUT
+IDE TRADE
+|

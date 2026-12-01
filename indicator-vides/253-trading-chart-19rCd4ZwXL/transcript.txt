@@ -1,0 +1,13 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.05–0003.73] This trading strategy is so simple but so powerful!
+[0003.73–0008.77] To use this strategy go to indicator step and search for supertrend and you will see
+[0008.77–0013.49] indicator from Quanj Özbilgeç, click device to add your chart.
+[0013.49–0019.01] Now go to settings for the first supertrend and change your HR period to 21 and change
+[0019.01–0020.51] multiplier by 1.
+[0020.51–0025.49] Go to settings for the second one change your HR period to 14 and change your multiplier
+[0025.49–0026.49] too.
+[0026.49–0031.81] This strategy is so simple, set your time frame to 5 minutes and when you get buy signal
+[0031.81–0036.01] from the super trend, you will confirm with the other super trend.
+[0036.01–0040.77] If both of them give you a buy signal, you will take a long position.
+[0040.77–0045.01] Put your stop loss to the recent support line and take your profit when you get
+[0045.01–0047.01] sell signal from the super trend.

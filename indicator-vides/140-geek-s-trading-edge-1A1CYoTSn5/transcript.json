@@ -1,0 +1,31 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:18:58.326331+00:00",
+  "language": "en",
+  "language_probability": 0.5758757591247559,
+  "duration": 13.3746875,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.64,
+      "text": "The reason why you are broke, unprofitable, lonely, depressed, all this stuff",
+      "avg_logprob": -0.245,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 5.64,
+      "end": 7.8,
+      "text": "is not anybody's fault but it's your fault",
+      "avg_logprob": -0.245,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 7.8,
+      "end": 11.28,
+      "text": "and since it's your fault, you also have the power to change.",
+      "avg_logprob": -0.245,
+      "no_speech_prob": 0.004
+    }
+  ]
+}

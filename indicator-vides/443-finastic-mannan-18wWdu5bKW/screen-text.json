@@ -1,0 +1,329 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "\"XAUUSD is so f*cking",
+          "confidence": 0.9475
+        },
+        {
+          "text": "simple to trade\"",
+          "confidence": 0.9639
+        }
+      ]
+    },
+    {
+      "seconds": 1.04,
+      "frame": "01-0001.04s.jpg",
+      "lines": [
+        {
+          "text": "\"XAUUSD is so f*cking",
+          "confidence": 0.909
+        },
+        {
+          "text": "simple to trade\"",
+          "confidence": 0.958
+        },
+        {
+          "text": "Si",
+          "confidence": 0.5731
+        }
+      ]
+    },
+    {
+      "seconds": 2.07,
+      "frame": "02-0002.07s.jpg",
+      "lines": [
+        {
+          "text": "\"XAUUSD is so f*cking",
+          "confidence": 0.9272
+        },
+        {
+          "text": "simple to trade\"",
+          "confidence": 0.9584
+        }
+      ]
+    },
+    {
+      "seconds": 3.11,
+      "frame": "03-0003.11s.jpg",
+      "lines": [
+        {
+          "text": "XAUUSD is so f*cking simple to",
+          "confidence": 0.9475
+        },
+        {
+          "text": "(you overcomplicated it)",
+          "confidence": 0.9404
+        },
+        {
+          "text": "Watch — 4 steps:",
+          "confidence": 0.9065
+        },
+        {
+          "text": "Step fil 20 EMA + 50 EMA. That's your whole chart.",
+          "confidence": 0.9042
+        },
+        {
+          "text": "Step 20 crosses 50 setup armed chase it ®)",
+          "confidence": 0.9094
+        },
+        {
+          "text": "Step Price pulls back to the 20 EMA — that's your entry",
+          "confidence": 0.9431
+        },
+        {
+          "text": "Step Fixed stop - 1:2.5 target - walk away",
+          "confidence": 0.9015
+        },
+        {
+          "text": "No news. No 8 indicators. No predicting.",
+          "confidence": 0.9212
+        },
+        {
+          "text": "Twolines. One rule. One pair.",
+          "confidence": 0.9546
+        },
+        {
+          "text": "Simple isn't weak. Simple is what pays. @",
+          "confidence": 0.8975
+        },
+        {
+          "text": "Comment \"SIIVIPLE\" %",
+          "confidence": 0.8229
+        }
+      ]
+    },
+    {
+      "seconds": 4.14,
+      "frame": "04-0004.14s.jpg",
+      "lines": [
+        {
+          "text": "XAUUSD is so f*cking simple to",
+          "confidence": 0.9534
+        },
+        {
+          "text": "(you overcomplicated it)",
+          "confidence": 0.9331
+        },
+        {
+          "text": "— 4 steps:",
+          "confidence": 0.9231
+        },
+        {
+          "text": "Step [il 20 EMA + 50 EMA. That's your whole chart.",
+          "confidence": 0.9187
+        },
+        {
+          "text": "Step 20 crosses 50 — setup armed (don't chase it",
+          "confidence": 0.9203
+        },
+        {
+          "text": "Step [BJ Price pulls back to the 20 EMA — that's your entry",
+          "confidence": 0.9163
+        },
+        {
+          "text": "Step Fixed stop - target - walk away",
+          "confidence": 0.9237
+        },
+        {
+          "text": "No news. No 8 indicators. No predicting.",
+          "confidence": 0.9378
+        },
+        {
+          "text": "One rule. One pair.",
+          "confidence": 0.9689
+        },
+        {
+          "text": "Simple isn't weak. Simple is what pays. @",
+          "confidence": 0.9008
+        },
+        {
+          "text": "Comment",
+          "confidence": 0.932
+        }
+      ]
+    },
+    {
+      "seconds": 5.18,
+      "frame": "05-0005.18s.jpg",
+      "lines": [
+        {
+          "text": "XAUUSD is so f*cking simple to",
+          "confidence": 0.954
+        },
+        {
+          "text": "(you overcomplicated it)",
+          "confidence": 0.9314
+        },
+        {
+          "text": "Watch — 4 steps:",
+          "confidence": 0.849
+        },
+        {
+          "text": "Step [ij 20 EMA + 50 EMA. That's your whole chart.",
+          "confidence": 0.9229
+        },
+        {
+          "text": "Step 20 crosses 50 — setup armed (don't chase it",
+          "confidence": 0.9132
+        },
+        {
+          "text": "Step Price pulls back to the 20 EMA — that's your entry",
+          "confidence": 0.933
+        },
+        {
+          "text": "Step Fixed stop - 1:2.5 target - walk away",
+          "confidence": 0.8942
+        },
+        {
+          "text": "No news. No 8 indicators. No predicting. @",
+          "confidence": 0.9072
+        },
+        {
+          "text": "Two lines. One rule. One pair.",
+          "confidence": 0.9565
+        },
+        {
+          "text": "Simple isn't weak. Simple is what pays. @",
+          "confidence": 0.8796
+        },
+        {
+          "text": "Comment",
+          "confidence": 0.9573
+        },
+        {
+          "text": "]",
+          "confidence": 0.5937
+        },
+        {
+          "text": ">",
+          "confidence": 0.6613
+        },
+        {
+          "text": "Se ts",
+          "confidence": 0.6857
+        }
+      ]
+    },
+    {
+      "seconds": 6.21,
+      "frame": "06-0006.21s.jpg",
+      "lines": [
+        {
+          "text": "XAUUSD is so f*cking simple to trade §",
+          "confidence": 0.9033
+        },
+        {
+          "text": "(you overcomplicated it)",
+          "confidence": 0.9401
+        },
+        {
+          "text": "— 4 steps:",
+          "confidence": 0.9449
+        },
+        {
+          "text": "Step [ij 20 EMA + 50 EMA. That's your whole chart.",
+          "confidence": 0.9339
+        },
+        {
+          "text": "Step [J 20 crosses 50 — setup armed (don't chase it",
+          "confidence": 0.8783
+        },
+        {
+          "text": "Step Price pulls back to the 20 EMA that's your entry",
+          "confidence": 0.9653
+        },
+        {
+          "text": "Step Fixed stop - 1:2.5 target - walk away",
+          "confidence": 0.9036
+        },
+        {
+          "text": "No news. No 8 indicators. No predicting. @",
+          "confidence": 0.9032
+        },
+        {
+          "text": "Two lines. One rule. One pair.",
+          "confidence": 0.9628
+        },
+        {
+          "text": "Simple isnt weak. Simple is what pays. 8",
+          "confidence": 0.897
+        },
+        {
+          "text": "Comment",
+          "confidence": 0.9652
+        },
+        {
+          "text": "\\",
+          "confidence": 0.7232
+        },
+        {
+          "text": "&",
+          "confidence": 0.5568
+        }
+      ]
+    },
+    {
+      "seconds": 7.25,
+      "frame": "07-0007.25s.jpg",
+      "lines": [
+        {
+          "text": "XAUUSD is so f*cking simple to",
+          "confidence": 0.9545
+        },
+        {
+          "text": "(you overcomplicated it)",
+          "confidence": 0.9401
+        },
+        {
+          "text": "Watch — 4 steps:",
+          "confidence": 0.9156
+        },
+        {
+          "text": "Step [ij 20 EMA + 50 EMA. That's your whole chart.",
+          "confidence": 0.9367
+        },
+        {
+          "text": "Step 20 crosses 50 setup armed chase it",
+          "confidence": 0.9559
+        },
+        {
+          "text": "Step Price pulls back to the 20 EMA — that's your entry",
+          "confidence": 0.9485
+        },
+        {
+          "text": "Step Fixed stop - 1:2.5 target - walk away",
+          "confidence": 0.9
+        },
+        {
+          "text": "No news. No 8 indicators. No predicting. @",
+          "confidence": 0.9095
+        },
+        {
+          "text": "Two lines. One rule. One pair.",
+          "confidence": 0.91
+        },
+        {
+          "text": "Simple isn't weak. Simple is what pays. @",
+          "confidence": 0.8777
+        },
+        {
+          "text": "Comment op",
+          "confidence": 0.822
+        },
+        {
+          "text": "\\",
+          "confidence": 0.9283
+        },
+        {
+          "text": "\\",
+          "confidence": 0.7789
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,566 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "99%",
+          "confidence": 0.9505
+        },
+        {
+          "text": "ACCURATE",
+          "confidence": 0.9676
+        }
+      ]
+    },
+    {
+      "seconds": 15.75,
+      "frame": "01-0015.75s.jpg",
+      "lines": [
+        {
+          "text": "Bottom",
+          "confidence": 0.9553
+        }
+      ]
+    },
+    {
+      "seconds": 31.51,
+      "frame": "02-0031.51s.jpg",
+      "lines": [
+        {
+          "text": "TARZAN",
+          "confidence": 0.8393
+        }
+      ]
+    },
+    {
+      "seconds": 47.26,
+      "frame": "03-0047.26s.jpg",
+      "lines": [
+        {
+          "text": "TARZAN",
+          "confidence": 0.6928
+        },
+        {
+          "text": "le,",
+          "confidence": 0.7705
+        },
+        {
+          "text": "“this to be true”",
+          "confidence": 0.9631
+        }
+      ]
+    },
+    {
+      "seconds": 63.01,
+      "frame": "04-0063.01s.jpg",
+      "lines": [
+        {
+          "text": "rh,",
+          "confidence": 0.5993
+        },
+        {
+          "text": "!",
+          "confidence": 0.7319
+        }
+      ]
+    },
+    {
+      "seconds": 78.77,
+      "frame": "05-0078.77s.jpg",
+      "lines": [
+        {
+          "text": "@ © ov",
+          "confidence": 0.6895
+        },
+        {
+          "text": "O en",
+          "confidence": 0.5989
+        },
+        {
+          "text": "&",
+          "confidence": 0.8477
+        },
+        {
+          "text": "|",
+          "confidence": 0.8333
+        },
+        {
+          "text": "hl",
+          "confidence": 0.79
+        },
+        {
+          "text": "@",
+          "confidence": 0.562
+        },
+        {
+          "text": "ut",
+          "confidence": 0.7095
+        },
+        {
+          "text": "@",
+          "confidence": 0.7541
+        },
+        {
+          "text": "WY",
+          "confidence": 0.6297
+        },
+        {
+          "text": "Fine Pane",
+          "confidence": 0.6239
+        }
+      ]
+    },
+    {
+      "seconds": 94.52,
+      "frame": "06-0094.52s.jpg",
+      "lines": [
+        {
+          "text": "Indicators, Metrics &",
+          "confidence": 0.9391
+        },
+        {
+          "text": "Q",
+          "confidence": 0.9311
+        },
+        {
+          "text": "Favorites",
+          "confidence": 0.8715
+        },
+        {
+          "text": "Advance Dectine Line",
+          "confidence": 0.886
+        },
+        {
+          "text": "Advance Dectine Ratio",
+          "confidence": 0.799
+        },
+        {
+          "text": "Advance/Dectine Ratio (Bars)",
+          "confidence": 0.8747
+        },
+        {
+          "text": "Arnaud Legoux Moving Average",
+          "confidence": 0.8969
+        },
+        {
+          "text": "‘Auto Fib Extension",
+          "confidence": 0.8258
+        },
+        {
+          "text": "Fib",
+          "confidence": 0.8775
+        },
+        {
+          "text": "ato Pitchfork.",
+          "confidence": 0.5855
+        }
+      ]
+    },
+    {
+      "seconds": 110.27,
+      "frame": "07-0110.27s.jpg",
+      "lines": [
+        {
+          "text": "TARZAN",
+          "confidence": 0.8204
+        },
+        {
+          "text": "|",
+          "confidence": 0.8137
+        },
+        {
+          "text": "ry |",
+          "confidence": 0.7231
+        },
+        {
+          "text": "oe",
+          "confidence": 0.5706
+        },
+        {
+          "text": "wll",
+          "confidence": 0.7544
+        },
+        {
+          "text": "|",
+          "confidence": 0.8114
+        }
+      ]
+    },
+    {
+      "seconds": 126.03,
+      "frame": "08-0126.03s.jpg",
+      "lines": [
+        {
+          "text": "SEN",
+          "confidence": 0.6482
+        },
+        {
+          "text": "|",
+          "confidence": 0.7458
+        }
+      ]
+    },
+    {
+      "seconds": 141.78,
+      "frame": "09-0141.78s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 157.53,
+      "frame": "10-0157.53s.jpg",
+      "lines": [
+        {
+          "text": "a",
+          "confidence": 0.6271
+        },
+        {
+          "text": "potential bottom",
+          "confidence": 0.9667
+        }
+      ]
+    },
+    {
+      "seconds": 173.29,
+      "frame": "11-0173.29s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.772
+        },
+        {
+          "text": "xx",
+          "confidence": 0.6677
+        },
+        {
+          "text": "{",
+          "confidence": 0.5674
+        },
+        {
+          "text": "false signals",
+          "confidence": 0.9658
+        }
+      ]
+    },
+    {
+      "seconds": 189.04,
+      "frame": "12-0189.04s.jpg",
+      "lines": [
+        {
+          "text": "TARZAN",
+          "confidence": 0.5686
+        },
+        {
+          "text": "bottom",
+          "confidence": 0.6582
+        }
+      ]
+    },
+    {
+      "seconds": 204.79,
+      "frame": "13-0204.79s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 220.55,
+      "frame": "14-0220.55s.jpg",
+      "lines": [
+        {
+          "text": "settings",
+          "confidence": 0.9621
+        }
+      ]
+    },
+    {
+      "seconds": 236.3,
+      "frame": "15-0236.30s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.9438
+        },
+        {
+          "text": "step 2: blue stochastic",
+          "confidence": 0.9495
+        },
+        {
+          "text": "line crosses “oversold”",
+          "confidence": 0.9488
+        }
+      ]
+    },
+    {
+      "seconds": 252.05,
+      "frame": "16-0252.05s.jpg",
+      "lines": [
+        {
+          "text": "[",
+          "confidence": 0.6909
+        },
+        {
+          "text": "wie e stochastic li",
+          "confidence": 0.8276
+        },
+        {
+          "text": "above orange lin",
+          "confidence": 0.9669
+        }
+      ]
+    },
+    {
+      "seconds": 267.81,
+      "frame": "17-0267.81s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 283.56,
+      "frame": "18-0283.56s.jpg",
+      "lines": [
+        {
+          "text": "AEN",
+          "confidence": 0.5903
+        }
+      ]
+    },
+    {
+      "seconds": 299.32,
+      "frame": "19-0299.32s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 315.07,
+      "frame": "20-0315.07s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.6958
+        }
+      ]
+    },
+    {
+      "seconds": 330.82,
+      "frame": "21-0330.82s.jpg",
+      "lines": [
+        {
+          "text": "possible",
+          "confidence": 0.9659
+        },
+        {
+          "text": "market bottom",
+          "confidence": 0.913
+        }
+      ]
+    },
+    {
+      "seconds": 346.58,
+      "frame": "22-0346.58s.jpg",
+      "lines": [
+        {
+          "text": "TARZAN",
+          "confidence": 0.751
+        },
+        {
+          "text": "J",
+          "confidence": 0.8654
+        },
+        {
+          "text": "what if we want to",
+          "confidence": 0.9632
+        },
+        {
+          "text": "detect market tops?",
+          "confidence": 0.8952
+        }
+      ]
+    },
+    {
+      "seconds": 362.33,
+      "frame": "23-0362.33s.jpg",
+      "lines": [
+        {
+          "text": "A",
+          "confidence": 0.6271
+        }
+      ]
+    },
+    {
+      "seconds": 378.08,
+      "frame": "24-0378.08s.jpg",
+      "lines": [
+        {
+          "text": "AEN",
+          "confidence": 0.5551
+        },
+        {
+          "text": "Indicators, Metrics & Strategies",
+          "confidence": 0.8151
+        },
+        {
+          "text": "inate WA MTF",
+          "confidence": 0.5635
+        },
+        {
+          "text": "Bottoms",
+          "confidence": 0.6614
+        },
+        {
+          "text": "ams Vc Top ad tt wit",
+          "confidence": 0.5988
+        },
+        {
+          "text": "stone",
+          "confidence": 0.7548
+        },
+        {
+          "text": "ams. Pots",
+          "confidence": 0.6216
+        }
+      ]
+    },
+    {
+      "seconds": 393.84,
+      "frame": "25-0393.84s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 409.59,
+      "frame": "26-0409.59s.jpg",
+      "lines": [
+        {
+          "text": "ranzan |",
+          "confidence": 0.8435
+        },
+        {
+          "text": "ly",
+          "confidence": 0.7258
+        },
+        {
+          "text": "o",
+          "confidence": 0.5979
+        }
+      ]
+    },
+    {
+      "seconds": 425.34,
+      "frame": "27-0425.34s.jpg",
+      "lines": [
+        {
+          "text": "TARZAN",
+          "confidence": 0.568
+        },
+        {
+          "text": "How to find",
+          "confidence": 0.9517
+        },
+        {
+          "text": "fl",
+          "confidence": 0.5651
+        }
+      ]
+    },
+    {
+      "seconds": 441.1,
+      "frame": "28-0441.10s.jpg",
+      "lines": [
+        {
+          "text": "crossover",
+          "confidence": 0.9564
+        }
+      ]
+    },
+    {
+      "seconds": 456.85,
+      "frame": "29-0456.85s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 472.6,
+      "frame": "30-0472.60s.jpg",
+      "lines": [
+        {
+          "text": "1",
+          "confidence": 0.8839
+        },
+        {
+          "text": "original vix fix",
+          "confidence": 0.9447
+        },
+        {
+          "text": "NCA",
+          "confidence": 0.5808
+        }
+      ]
+    },
+    {
+      "seconds": 488.36,
+      "frame": "31-0488.36s.jpg",
+      "lines": [
+        {
+          "text": "combine with orderblocks",
+          "confidence": 0.9288
+        }
+      ]
+    },
+    {
+      "seconds": 504.11,
+      "frame": "32-0504.11s.jpg",
+      "lines": [
+        {
+          "text": "vl",
+          "confidence": 0.5749
+        },
+        {
+          "text": "i il",
+          "confidence": 0.7478
+        }
+      ]
+    },
+    {
+      "seconds": 519.86,
+      "frame": "33-0519.86s.jpg",
+      "lines": [
+        {
+          "text": "Step 1",
+          "confidence": 0.7706
+        },
+        {
+          "text": "i",
+          "confidence": 0.715
+        },
+        {
+          "text": "i",
+          "confidence": 0.7829
+        },
+        {
+          "text": "I\"",
+          "confidence": 0.5687
+        },
+        {
+          "text": "|",
+          "confidence": 0.7919
+        }
+      ]
+    },
+    {
+      "seconds": 535.62,
+      "frame": "34-0535.62s.jpg",
+      "lines": [
+        {
+          "text": "BUY",
+          "confidence": 0.967
+        },
+        {
+          "text": "ll",
+          "confidence": 0.5972
+        }
+      ]
+    },
+    {
+      "seconds": 551.37,
+      "frame": "35-0551.37s.jpg",
+      "lines": []
+    }
+  ]
+}

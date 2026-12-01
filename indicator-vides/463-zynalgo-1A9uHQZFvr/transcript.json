@@ -1,0 +1,17 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:35:12.799461+00:00",
+  "language": "en",
+  "language_probability": 0.7797663807868958,
+  "duration": 12.5373125,
+  "segments": [
+    {
+      "start": 0.88,
+      "end": 1.88,
+      "text": "Let's go!",
+      "avg_logprob": -0.511,
+      "no_speech_prob": 0.161
+    }
+  ]
+}

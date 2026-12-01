@@ -1,0 +1,124 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+Bullish Butterfly pattern
+0,382;
+0,886
+ic
+B
+1618.
+2,24
+1,27
+il
+|
+|
+h
+|
+|
+
+[1.76s frame 01-0001.76s.jpg]
+Bullish Butterfly pattern
+0,382;
+0,886
+/
+1618.
+2.24
+1,27
+il
+a! |
+ill
+|
+"4
+
+[3.53s frame 02-0003.53s.jpg]
+Bullish Butterfly pattern
+0,382;
+0,886
+ic
+B
+1618,
+2,24
+1,27
+Il
+il
+il
+I'
+|
+ill
+il
+1
+
+[5.29s frame 03-0005.29s.jpg]
+Bullish Butterfly pattern
+A
+0,382;
+0,886
+0,786
+1618,
+2.24
+1,27
+xX
+il
+il
+||
+1
+
+[7.06s frame 04-0007.06s.jpg]
+Bullish Butterfly pattern
+A
+0,382;
+0,886
+0,786
+1618,
+2.24
+1,27
+xX
+il
+il
+‘|!
+il]
+1
+
+[8.82s frame 05-0008.82s.jpg]
+Bullish Butterfly pattern
+A
+0,382;
+0,886
+0,786
+1618,
+2.24
+xX
+1,27
+
+[10.59s frame 06-0010.59s.jpg]
+Bullish Butterfly pattern
+0,382;
+0,886
+B
+1618,
+2.24
+1,27
+WAL
+|
+Ili
+h
+li
+|
+ul
+
+[12.35s frame 07-0012.35s.jpg]
+Bullish Butterfly pattern
+A
+0,382;
+0,886
+c
+0,786
+1618,
+2,2
+1,27
+X
+'
+hy
+"
+ull
+li

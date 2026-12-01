@@ -1,0 +1,24 @@
+{
+  "index": 274,
+  "creator": "Suited Trader",
+  "url": "https://www.facebook.com/share/r/1cZsKH72Wp/",
+  "group": "9:08 AM (19)",
+  "directory": "274-suited-trader-1cZsKH72Wp",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:14:42.346469+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 7841977,
+    "sha256": "9568befd1780f83fdab2b309ca10961f74b7311cf4fb9454b1089da11b80f844",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:14:47.349528+00:00"
+  },
+  "title": "28K views · 1.8K reactions | This was a terrible BOS to use. - - Click the link in my bio to learn more. | Suited Trader",
+  "video_id": "2179360022995259",
+  "duration": 49.921,
+  "resolved_url": "https://m.facebook.com/watch/?v=2179360022995259&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.309666+00:00",
+  "review_method": "manual synthesis of complete machine transcript, caption and original chart evidence"
+}

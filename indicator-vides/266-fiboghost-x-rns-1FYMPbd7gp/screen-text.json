@@ -1,0 +1,997 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "The BEST Volume Profile",
+          "confidence": 0.9642
+        },
+        {
+          "text": "Trading Guide You'll EVER",
+          "confidence": 0.9657
+        },
+        {
+          "text": "FIND part 3",
+          "confidence": 0.9627
+        },
+        {
+          "text": "1",
+          "confidence": 0.71
+        }
+      ]
+    },
+    {
+      "seconds": 13.84,
+      "frame": "01-0013.84s.jpg",
+      "lines": [
+        {
+          "text": "The BEST Volume Profile",
+          "confidence": 0.9637
+        },
+        {
+          "text": "Trading Guide You'll EVER",
+          "confidence": 0.9638
+        },
+        {
+          "text": "FIND part 3",
+          "confidence": 0.9627
+        },
+        {
+          "text": "Fy",
+          "confidence": 0.5749
+        }
+      ]
+    },
+    {
+      "seconds": 27.67,
+      "frame": "02-0027.67s.jpg",
+      "lines": [
+        {
+          "text": "The BEST Volume Profile",
+          "confidence": 0.9631
+        },
+        {
+          "text": "Trading Guide You'll EVER",
+          "confidence": 0.9637
+        },
+        {
+          "text": "FIND part 3",
+          "confidence": 0.9536
+        },
+        {
+          "text": "1s",
+          "confidence": 0.7575
+        },
+        {
+          "text": "\\ded inside of VA",
+          "confidence": 0.9092
+        },
+        {
+          "text": "VAL",
+          "confidence": 0.9474
+        },
+        {
+          "text": "back inside the VA|",
+          "confidence": 0.9409
+        }
+      ]
+    },
+    {
+      "seconds": 41.51,
+      "frame": "03-0041.51s.jpg",
+      "lines": [
+        {
+          "text": "The BEST Volume Profile",
+          "confidence": 0.9641
+        },
+        {
+          "text": "Trading Guide You'll EVER",
+          "confidence": 0.9641
+        },
+        {
+          "text": "FIND part 3",
+          "confidence": 0.9603
+        }
+      ]
+    },
+    {
+      "seconds": 55.35,
+      "frame": "04-0055.35s.jpg",
+      "lines": [
+        {
+          "text": "The BEST Volume Profile",
+          "confidence": 0.9637
+        },
+        {
+          "text": "Trading Guide You'll EVER",
+          "confidence": 0.965
+        },
+        {
+          "text": "FIND part 3",
+          "confidence": 0.9637
+        }
+      ]
+    },
+    {
+      "seconds": 69.18,
+      "frame": "05-0069.18s.jpg",
+      "lines": [
+        {
+          "text": "The BEST Volume Profile",
+          "confidence": 0.9657
+        },
+        {
+          "text": "Trading Guide You'll EVER",
+          "confidence": 0.9591
+        },
+        {
+          "text": "FIND part 3",
+          "confidence": 0.9538
+        },
+        {
+          "text": "F",
+          "confidence": 0.5914
+        },
+        {
+          "text": "|",
+          "confidence": 0.7263
+        },
+        {
+          "text": "| !",
+          "confidence": 0.8048
+        }
+      ]
+    },
+    {
+      "seconds": 83.02,
+      "frame": "06-0083.02s.jpg",
+      "lines": [
+        {
+          "text": "The BEST Volume Profile",
+          "confidence": 0.9615
+        },
+        {
+          "text": "Trading Guide You'll EVER",
+          "confidence": 0.9616
+        },
+        {
+          "text": "FIND part 3",
+          "confidence": 0.9534
+        },
+        {
+          "text": "pil",
+          "confidence": 0.6968
+        },
+        {
+          "text": "|",
+          "confidence": 0.6916
+        }
+      ]
+    },
+    {
+      "seconds": 96.86,
+      "frame": "07-0096.86s.jpg",
+      "lines": [
+        {
+          "text": "The BEST Volume Profile",
+          "confidence": 0.9629
+        },
+        {
+          "text": "Trading Guide You'll EVER",
+          "confidence": 0.9634
+        },
+        {
+          "text": "FIND part 3",
+          "confidence": 0.9632
+        },
+        {
+          "text": "Strategy #2 1",
+          "confidence": 0.7816
+        },
+        {
+          "text": "\\y",
+          "confidence": 0.7561
+        },
+        {
+          "text": "I",
+          "confidence": 0.6941
+        },
+        {
+          "text": "F",
+          "confidence": 0.5548
+        },
+        {
+          "text": "The with this setup...",
+          "confidence": 0.9492
+        }
+      ]
+    },
+    {
+      "seconds": 110.69,
+      "frame": "08-0110.69s.jpg",
+      "lines": [
+        {
+          "text": "The BEST Volume Profile",
+          "confidence": 0.9628
+        },
+        {
+          "text": "Trading Guide You'll EVER",
+          "confidence": 0.9597
+        },
+        {
+          "text": "FIND part 3",
+          "confidence": 0.9604
+        },
+        {
+          "text": "[ Strategy",
+          "confidence": 0.8346
+        },
+        {
+          "text": "|",
+          "confidence": 0.5601
+        },
+        {
+          "text": "I,",
+          "confidence": 0.6646
+        }
+      ]
+    },
+    {
+      "seconds": 124.53,
+      "frame": "09-0124.53s.jpg",
+      "lines": [
+        {
+          "text": "The BEST Volume Profile",
+          "confidence": 0.9637
+        },
+        {
+          "text": "Trading Guide You'll EVER",
+          "confidence": 0.9638
+        },
+        {
+          "text": "FIND part 3",
+          "confidence": 0.9637
+        },
+        {
+          "text": "[ Strategy",
+          "confidence": 0.8509
+        },
+        {
+          "text": "I",
+          "confidence": 0.7605
+        },
+        {
+          "text": "|",
+          "confidence": 0.6751
+        },
+        {
+          "text": "I, i",
+          "confidence": 0.6296
+        }
+      ]
+    },
+    {
+      "seconds": 138.37,
+      "frame": "10-0138.37s.jpg",
+      "lines": [
+        {
+          "text": "The BEST Volume Profile",
+          "confidence": 0.9635
+        },
+        {
+          "text": "Trading Guide You'll EVER",
+          "confidence": 0.964
+        },
+        {
+          "text": "FIND part 3",
+          "confidence": 0.9569
+        },
+        {
+          "text": "[ Strategy #3 |",
+          "confidence": 0.7145
+        },
+        {
+          "text": "ul",
+          "confidence": 0.6599
+        }
+      ]
+    },
+    {
+      "seconds": 152.2,
+      "frame": "11-0152.20s.jpg",
+      "lines": [
+        {
+          "text": "The BEST Volume Profile",
+          "confidence": 0.9631
+        },
+        {
+          "text": "Trading Guide You'll EVER",
+          "confidence": 0.9642
+        },
+        {
+          "text": "FIND part 3",
+          "confidence": 0.955
+        },
+        {
+          "text": "[ Strategy #3 |",
+          "confidence": 0.751
+        },
+        {
+          "text": "Price significantly",
+          "confidence": 0.9662
+        },
+        {
+          "text": "outside of IVA",
+          "confidence": 0.9682
+        },
+        {
+          "text": "pt",
+          "confidence": 0.5885
+        },
+        {
+          "text": "z",
+          "confidence": 0.5597
+        }
+      ]
+    },
+    {
+      "seconds": 166.04,
+      "frame": "12-0166.04s.jpg",
+      "lines": [
+        {
+          "text": "The BEST Volume Profile",
+          "confidence": 0.9628
+        },
+        {
+          "text": "Trading Guide You'll EVER",
+          "confidence": 0.9641
+        },
+        {
+          "text": "FIND part 3",
+          "confidence": 0.9553
+        },
+        {
+          "text": "[ Strategy #3 |",
+          "confidence": 0.7022
+        },
+        {
+          "text": "towards VA, and hold",
+          "confidence": 0.9668
+        },
+        {
+          "text": "Price make a pullback",
+          "confidence": 0.9549
+        },
+        {
+          "text": "i a",
+          "confidence": 0.6155
+        }
+      ]
+    },
+    {
+      "seconds": 179.88,
+      "frame": "13-0179.88s.jpg",
+      "lines": [
+        {
+          "text": "The BEST Volume Profile",
+          "confidence": 0.9637
+        },
+        {
+          "text": "Trading Guide You'll EVER",
+          "confidence": 0.9607
+        },
+        {
+          "text": "FIND part 3",
+          "confidence": 0.9534
+        },
+        {
+          "text": "[ Strategy",
+          "confidence": 0.8609
+        },
+        {
+          "text": "Break of Structure",
+          "confidence": 0.9648
+        }
+      ]
+    },
+    {
+      "seconds": 193.71,
+      "frame": "14-0193.71s.jpg",
+      "lines": [
+        {
+          "text": "The BEST Volume Profile",
+          "confidence": 0.966
+        },
+        {
+          "text": "Trading Guide You'll EVER",
+          "confidence": 0.9632
+        },
+        {
+          "text": "FIND part 3",
+          "confidence": 0.9603
+        },
+        {
+          "text": "[ Strategy #3",
+          "confidence": 0.761
+        },
+        {
+          "text": "of Structure",
+          "confidence": 0.9659
+        },
+        {
+          "text": "|",
+          "confidence": 0.9399
+        },
+        {
+          "text": "W",
+          "confidence": 0.6539
+        }
+      ]
+    },
+    {
+      "seconds": 207.55,
+      "frame": "15-0207.55s.jpg",
+      "lines": [
+        {
+          "text": "The BEST Volume Profile",
+          "confidence": 0.965
+        },
+        {
+          "text": "Trading Guide You'll EVER",
+          "confidence": 0.9641
+        },
+        {
+          "text": "FIND part 3",
+          "confidence": 0.955
+        },
+        {
+          "text": "[ Strategy #3 1",
+          "confidence": 0.8059
+        },
+        {
+          "text": "i",
+          "confidence": 0.7143
+        },
+        {
+          "text": "1. Price broke VA significantly",
+          "confidence": 0.9406
+        },
+        {
+          "text": "il",
+          "confidence": 0.5983
+        },
+        {
+          "text": "ul",
+          "confidence": 0.8145
+        }
+      ]
+    },
+    {
+      "seconds": 221.39,
+      "frame": "16-0221.39s.jpg",
+      "lines": [
+        {
+          "text": "The BEST Volume Profile",
+          "confidence": 0.962
+        },
+        {
+          "text": "Trading Guide You'll EVER",
+          "confidence": 0.965
+        },
+        {
+          "text": "FIND part 3",
+          "confidence": 0.9561
+        },
+        {
+          "text": "[ Strategy #3",
+          "confidence": 0.8272
+        },
+        {
+          "text": "—",
+          "confidence": 0.5809
+        }
+      ]
+    },
+    {
+      "seconds": 235.22,
+      "frame": "17-0235.22s.jpg",
+      "lines": [
+        {
+          "text": "The BEST Volume Profile",
+          "confidence": 0.963
+        },
+        {
+          "text": "Trading Guide You'll EVER",
+          "confidence": 0.96
+        },
+        {
+          "text": "FIND part 3",
+          "confidence": 0.9591
+        },
+        {
+          "text": "[ strates",
+          "confidence": 0.6845
+        }
+      ]
+    },
+    {
+      "seconds": 249.06,
+      "frame": "18-0249.06s.jpg",
+      "lines": [
+        {
+          "text": "The BEST Volume Profile",
+          "confidence": 0.9656
+        },
+        {
+          "text": "Trading Guide You'll EVER",
+          "confidence": 0.9642
+        },
+        {
+          "text": "FIND part 3",
+          "confidence": 0.9602
+        },
+        {
+          "text": "[ Strategy #3",
+          "confidence": 0.8842
+        },
+        {
+          "text": "i",
+          "confidence": 0.8659
+        }
+      ]
+    },
+    {
+      "seconds": 262.9,
+      "frame": "19-0262.90s.jpg",
+      "lines": [
+        {
+          "text": "The BEST Volume Profile",
+          "confidence": 0.9625
+        },
+        {
+          "text": "Trading Guide You'll EVER",
+          "confidence": 0.9636
+        },
+        {
+          "text": "FIND part 3",
+          "confidence": 0.9557
+        },
+        {
+          "text": "[ Strategy #3 |",
+          "confidence": 0.7266
+        },
+        {
+          "text": "= i",
+          "confidence": 0.737
+        }
+      ]
+    },
+    {
+      "seconds": 276.73,
+      "frame": "20-0276.73s.jpg",
+      "lines": [
+        {
+          "text": "The BEST Volume Profile",
+          "confidence": 0.9631
+        },
+        {
+          "text": "Trading Guide You'll EVER",
+          "confidence": 0.9642
+        },
+        {
+          "text": "FIND part 3",
+          "confidence": 0.955
+        },
+        {
+          "text": "[ Strategy #3",
+          "confidence": 0.8452
+        }
+      ]
+    },
+    {
+      "seconds": 290.57,
+      "frame": "21-0290.57s.jpg",
+      "lines": [
+        {
+          "text": "The BEST Volume Profile",
+          "confidence": 0.9628
+        },
+        {
+          "text": "Trading Guide You'll EVER",
+          "confidence": 0.9644
+        },
+        {
+          "text": "FIND part 3",
+          "confidence": 0.9637
+        },
+        {
+          "text": "[ Strategy #3",
+          "confidence": 0.8573
+        },
+        {
+          "text": "| \\",
+          "confidence": 0.7871
+        },
+        {
+          "text": "1",
+          "confidence": 0.7972
+        },
+        {
+          "text": "ir",
+          "confidence": 0.5949
+        }
+      ]
+    },
+    {
+      "seconds": 304.41,
+      "frame": "22-0304.41s.jpg",
+      "lines": [
+        {
+          "text": "The BEST Volume Profile",
+          "confidence": 0.9637
+        },
+        {
+          "text": "Trading Guide You'll EVER",
+          "confidence": 0.9641
+        },
+        {
+          "text": "FIND part 3",
+          "confidence": 0.9601
+        },
+        {
+          "text": "This is where it gets",
+          "confidence": 0.9625
+        }
+      ]
+    },
+    {
+      "seconds": 318.24,
+      "frame": "23-0318.24s.jpg",
+      "lines": [
+        {
+          "text": "The BEST Volume Profile",
+          "confidence": 0.9624
+        },
+        {
+          "text": "Trading Guide You'll EVER",
+          "confidence": 0.9638
+        },
+        {
+          "text": "FIND part 3",
+          "confidence": 0.96
+        },
+        {
+          "text": "Volume Profile",
+          "confidence": 0.9464
+        },
+        {
+          "text": "System",
+          "confidence": 0.9548
+        }
+      ]
+    },
+    {
+      "seconds": 332.08,
+      "frame": "24-0332.08s.jpg",
+      "lines": [
+        {
+          "text": "The BEST Volume Profile",
+          "confidence": 0.9635
+        },
+        {
+          "text": "Trading Guide You'll EVER",
+          "confidence": 0.9602
+        },
+        {
+          "text": "FIND part 3",
+          "confidence": 0.9603
+        },
+        {
+          "text": "side of the valu:",
+          "confidence": 0.7995
+        },
+        {
+          "text": "|",
+          "confidence": 0.5521
+        },
+        {
+          "text": "i",
+          "confidence": 0.5973
+        },
+        {
+          "text": "t vay",
+          "confidence": 0.7123
+        },
+        {
+          "text": "|",
+          "confidence": 0.8636
+        },
+        {
+          "text": "|",
+          "confidence": 0.8001
+        }
+      ]
+    },
+    {
+      "seconds": 345.92,
+      "frame": "25-0345.92s.jpg",
+      "lines": [
+        {
+          "text": "The BEST Volume Profile",
+          "confidence": 0.9631
+        },
+        {
+          "text": "Trading Guide You'll EVER",
+          "confidence": 0.9644
+        },
+        {
+          "text": "FIND part 3",
+          "confidence": 0.9507
+        },
+        {
+          "text": "j",
+          "confidence": 0.843
+        },
+        {
+          "text": "ull",
+          "confidence": 0.7104
+        }
+      ]
+    },
+    {
+      "seconds": 359.75,
+      "frame": "26-0359.75s.jpg",
+      "lines": [
+        {
+          "text": "The BEST Volume Profile",
+          "confidence": 0.9642
+        },
+        {
+          "text": "Trading Guide You'll EVER",
+          "confidence": 0.9644
+        },
+        {
+          "text": "FIND part 3",
+          "confidence": 0.9637
+        },
+        {
+          "text": "ull i",
+          "confidence": 0.7401
+        },
+        {
+          "text": "i |",
+          "confidence": 0.6784
+        }
+      ]
+    },
+    {
+      "seconds": 373.59,
+      "frame": "27-0373.59s.jpg",
+      "lines": [
+        {
+          "text": "The BEST Volume Profile",
+          "confidence": 0.9647
+        },
+        {
+          "text": "Trading Guide You'll EVER",
+          "confidence": 0.965
+        },
+        {
+          "text": "FIND part 3",
+          "confidence": 0.9609
+        },
+        {
+          "text": "al",
+          "confidence": 0.7135
+        }
+      ]
+    },
+    {
+      "seconds": 387.43,
+      "frame": "28-0387.43s.jpg",
+      "lines": [
+        {
+          "text": "The BEST Volume Profile",
+          "confidence": 0.9598
+        },
+        {
+          "text": "Trading Guide You'll EVER",
+          "confidence": 0.9632
+        },
+        {
+          "text": "FIND part 3",
+          "confidence": 0.9581
+        },
+        {
+          "text": "|",
+          "confidence": 0.7991
+        },
+        {
+          "text": "| \\",
+          "confidence": 0.767
+        },
+        {
+          "text": "2R",
+          "confidence": 0.8952
+        }
+      ]
+    },
+    {
+      "seconds": 401.26,
+      "frame": "29-0401.26s.jpg",
+      "lines": [
+        {
+          "text": "The BEST Volume Profile",
+          "confidence": 0.9647
+        },
+        {
+          "text": "Trading Guide You'll EVER",
+          "confidence": 0.9623
+        },
+        {
+          "text": "FIND part 3",
+          "confidence": 0.9605
+        },
+        {
+          "text": "Volume Prof",
+          "confidence": 0.8336
+        },
+        {
+          "text": "rading System",
+          "confidence": 0.9121
+        }
+      ]
+    },
+    {
+      "seconds": 415.1,
+      "frame": "30-0415.10s.jpg",
+      "lines": [
+        {
+          "text": "The BEST Volume Profile",
+          "confidence": 0.9653
+        },
+        {
+          "text": "Trading Guide You'll EVER",
+          "confidence": 0.9636
+        },
+        {
+          "text": "FIND part 3",
+          "confidence": 0.9568
+        },
+        {
+          "text": "Setup the",
+          "confidence": 0.9477
+        }
+      ]
+    },
+    {
+      "seconds": 428.94,
+      "frame": "31-0428.94s.jpg",
+      "lines": [
+        {
+          "text": "The BEST Volume Profile",
+          "confidence": 0.9639
+        },
+        {
+          "text": "Trading Guide You'll EVER",
+          "confidence": 0.9637
+        },
+        {
+          "text": "FIND part 3",
+          "confidence": 0.9595
+        },
+        {
+          "text": "Look For",
+          "confidence": 0.9238
+        },
+        {
+          "text": "to",
+          "confidence": 0.7742
+        }
+      ]
+    },
+    {
+      "seconds": 442.77,
+      "frame": "32-0442.77s.jpg",
+      "lines": [
+        {
+          "text": "The BEST Volume Profile",
+          "confidence": 0.9604
+        },
+        {
+          "text": "Trading Guide You'll EVER",
+          "confidence": 0.9629
+        },
+        {
+          "text": "FIND part 3",
+          "confidence": 0.9586
+        },
+        {
+          "text": "TRADING BLUEPRINT",
+          "confidence": 0.9197
+        },
+        {
+          "text": "PRO!",
+          "confidence": 0.711
+        }
+      ]
+    },
+    {
+      "seconds": 456.61,
+      "frame": "33-0456.61s.jpg",
+      "lines": [
+        {
+          "text": "The BEST Volume Profile",
+          "confidence": 0.9633
+        },
+        {
+          "text": "Trading Guide You'll EVER",
+          "confidence": 0.9602
+        },
+        {
+          "text": "FIND part 3",
+          "confidence": 0.956
+        },
+        {
+          "text": "OF VOLUME PROFILE",
+          "confidence": 0.812
+        }
+      ]
+    },
+    {
+      "seconds": 470.45,
+      "frame": "34-0470.45s.jpg",
+      "lines": [
+        {
+          "text": "The BEST Volume Profile",
+          "confidence": 0.9652
+        },
+        {
+          "text": "Trading Guide You'll EVER",
+          "confidence": 0.9641
+        },
+        {
+          "text": "FIND part 3",
+          "confidence": 0.9575
+        }
+      ]
+    },
+    {
+      "seconds": 484.28,
+      "frame": "35-0484.28s.jpg",
+      "lines": [
+        {
+          "text": "The BEST Volume Profile",
+          "confidence": 0.9641
+        },
+        {
+          "text": "Trading Guide You'll EVER",
+          "confidence": 0.9631
+        },
+        {
+          "text": "FIND part 3",
+          "confidence": 0.9558
+        },
+        {
+          "text": "EFORE",
+          "confidence": 0.9279
+        },
+        {
+          "text": "pips",
+          "confidence": 0.933
+        },
+        {
+          "text": "BLUEPRINT",
+          "confidence": 0.9352
+        },
+        {
+          "text": "/OLUME",
+          "confidence": 0.7061
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,252 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 5.96,
+      "frame": "01-0005.96s.jpg",
+      "lines": [
+        {
+          "text": "iTS",
+          "confidence": 0.6575
+        },
+        {
+          "text": "COMPLETELY",
+          "confidence": 0.9617
+        }
+      ]
+    },
+    {
+      "seconds": 11.91,
+      "frame": "02-0011.91s.jpg",
+      "lines": [
+        {
+          "text": "©",
+          "confidence": 0.9348
+        },
+        {
+          "text": "Add custom interval...",
+          "confidence": 0.9607
+        },
+        {
+          "text": "spot / U.S. Doll",
+          "confidence": 0.9069
+        },
+        {
+          "text": "TICKS",
+          "confidence": 0.9557
+        },
+        {
+          "text": "SECONDS",
+          "confidence": 0.9648
+        },
+        {
+          "text": "MINUTES",
+          "confidence": 0.9678
+        },
+        {
+          "text": "1 minute",
+          "confidence": 0.9443
+        },
+        {
+          "text": "2 minutes",
+          "confidence": 0.9659
+        },
+        {
+          "text": "3 minutes",
+          "confidence": 0.9568
+        },
+        {
+          "text": "5 minutes",
+          "confidence": 0.9524
+        },
+        {
+          "text": "WE'LL",
+          "confidence": 0.6676
+        },
+        {
+          "text": "10 minutes",
+          "confidence": 0.9682
+        },
+        {
+          "text": "15 minutes",
+          "confidence": 0.9577
+        },
+        {
+          "text": "30 minutes",
+          "confidence": 0.9583
+        },
+        {
+          "text": "45 minutes",
+          "confidence": 0.9647
+        },
+        {
+          "text": "|",
+          "confidence": 0.895
+        }
+      ]
+    },
+    {
+      "seconds": 17.87,
+      "frame": "03-0017.87s.jpg",
+      "lines": [
+        {
+          "text": "USES A",
+          "confidence": 0.9519
+        }
+      ]
+    },
+    {
+      "seconds": 23.82,
+      "frame": "04-0023.82s.jpg",
+      "lines": [
+        {
+          "text": "DOWN",
+          "confidence": 0.956
+        }
+      ]
+    },
+    {
+      "seconds": 29.78,
+      "frame": "05-0029.78s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 35.74,
+      "frame": "06-0035.74s.jpg",
+      "lines": [
+        {
+          "text": "ENTRY",
+          "confidence": 0.9648
+        },
+        {
+          "text": "72.73%",
+          "confidence": 0.9295
+        }
+      ]
+    },
+    {
+      "seconds": 41.69,
+      "frame": "07-0041.69s.jpg",
+      "lines": [
+        {
+          "text": "eg",
+          "confidence": 0.579
+        },
+        {
+          "text": "=",
+          "confidence": 0.9138
+        },
+        {
+          "text": "ay",
+          "confidence": 0.6346
+        },
+        {
+          "text": "ws",
+          "confidence": 0.7039
+        },
+        {
+          "text": "\\",
+          "confidence": 0.9266
+        },
+        {
+          "text": "ime",
+          "confidence": 0.9424
+        },
+        {
+          "text": "ve",
+          "confidence": 0.9348
+        },
+        {
+          "text": "ui",
+          "confidence": 0.5714
+        },
+        {
+          "text": "Ve \\",
+          "confidence": 0.7408
+        },
+        {
+          "text": "OVER)",
+          "confidence": 0.6322
+        },
+        {
+          "text": "le Scillator | Flux Charts",
+          "confidence": 0.8524
+        },
+        {
+          "text": "aims to",
+          "confidence": 0.9656
+        },
+        {
+          "text": "relative",
+          "confidence": 0.9536
+        },
+        {
+          "text": "© UPON the de",
+          "confidence": 0.8057
+        },
+        {
+          "text": "le indicator",
+          "confidence": 0.7544
+        },
+        {
+          "text": "fault",
+          "confidence": 0.8312
+        },
+        {
+          "text": "Y fluxchart",
+          "confidence": 0.7028
+        },
+        {
+          "text": "Volume...",
+          "confidence": 0.6849
+        },
+        {
+          "text": "Updateg Feb 20, 2024",
+          "confidence": 0.9441
+        },
+        {
+          "text": "INDICATOR",
+          "confidence": 0.9645
+        },
+        {
+          "text": "“°",
+          "confidence": 0.5585
+        },
+        {
+          "text": "Vv",
+          "confidence": 0.7172
+        },
+        {
+          "text": "c",
+          "confidence": 0.6982
+        },
+        {
+          "text": "|",
+          "confidence": 0.6203
+        },
+        {
+          "text": "ce",
+          "confidence": 0.7525
+        },
+        {
+          "text": "a",
+          "confidence": 0.9247
+        },
+        {
+          "text": "6",
+          "confidence": 0.5746
+        }
+      ]
+    },
+    {
+      "seconds": 47.65,
+      "frame": "08-0047.65s.jpg",
+      "lines": []
+    }
+  ]
+}

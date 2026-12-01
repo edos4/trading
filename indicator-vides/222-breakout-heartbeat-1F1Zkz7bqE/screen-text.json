@@ -1,0 +1,589 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "9 ©",
+          "confidence": 0.8141
+        },
+        {
+          "text": "1m 5m 15m 1h",
+          "confidence": 0.8902
+        },
+        {
+          "text": "4h",
+          "confidence": 0.9504
+        },
+        {
+          "text": "v",
+          "confidence": 0.7893
+        },
+        {
+          "text": "US30",
+          "confidence": 0.9237
+        },
+        {
+          "text": "Dow Jones Industrial Average Index - 5 - Capital.com",
+          "confidence": 0.8944
+        },
+        {
+          "text": "=",
+          "confidence": 0.714
+        },
+        {
+          "text": "Breakout Heartbeat",
+          "confidence": 0.9661
+        },
+        {
+          "text": "Ng",
+          "confidence": 0.7816
+        },
+        {
+          "text": "nc",
+          "confidence": 0.5885
+        },
+        {
+          "text": "gTP2",
+          "confidence": 0.7642
+        },
+        {
+          "text": "—",
+          "confidence": 0.7911
+        },
+        {
+          "text": "+4",
+          "confidence": 0.631
+        },
+        {
+          "text": "||",
+          "confidence": 0.7666
+        },
+        {
+          "text": "il",
+          "confidence": 0.8514
+        },
+        {
+          "text": "7",
+          "confidence": 0.7173
+        }
+      ]
+    },
+    {
+      "seconds": 2.56,
+      "frame": "01-0002.56s.jpg",
+      "lines": [
+        {
+          "text": "(Dv",
+          "confidence": 0.569
+        },
+        {
+          "text": "US30",
+          "confidence": 0.9052
+        },
+        {
+          "text": "1m",
+          "confidence": 0.9266
+        },
+        {
+          "text": "5m 15m",
+          "confidence": 0.9538
+        },
+        {
+          "text": "1h",
+          "confidence": 0.8264
+        },
+        {
+          "text": "4h",
+          "confidence": 0.9376
+        },
+        {
+          "text": "D",
+          "confidence": 0.9219
+        },
+        {
+          "text": "W",
+          "confidence": 0.9157
+        },
+        {
+          "text": "© Dow Jones Industrial Average Index - 5 - Capital.com",
+          "confidence": 0.9023
+        },
+        {
+          "text": "Breakout Heartbeat",
+          "confidence": 0.9649
+        },
+        {
+          "text": "A",
+          "confidence": 0.8335
+        },
+        {
+          "text": "ral",
+          "confidence": 0.6096
+        },
+        {
+          "text": "17",
+          "confidence": 0.8232
+        }
+      ]
+    },
+    {
+      "seconds": 5.13,
+      "frame": "02-0005.13s.jpg",
+      "lines": [
+        {
+          "text": "f(D v",
+          "confidence": 0.8053
+        },
+        {
+          "text": "US30",
+          "confidence": 0.9163
+        },
+        {
+          "text": "1m",
+          "confidence": 0.9556
+        },
+        {
+          "text": "5m 15m",
+          "confidence": 0.9592
+        },
+        {
+          "text": "th 4h",
+          "confidence": 0.8577
+        },
+        {
+          "text": "DW",
+          "confidence": 0.6668
+        },
+        {
+          "text": "v",
+          "confidence": 0.7468
+        },
+        {
+          "text": "9 @",
+          "confidence": 0.7089
+        },
+        {
+          "text": "© Dow Jones Industrial Average Index - 5 Capital.com €",
+          "confidence": 0.8948
+        },
+        {
+          "text": "Breakout Heartbeat",
+          "confidence": 0.9661
+        },
+        {
+          "text": "o—",
+          "confidence": 0.7391
+        },
+        {
+          "text": "—",
+          "confidence": 0.6921
+        },
+        {
+          "text": "|",
+          "confidence": 0.8245
+        },
+        {
+          "text": "(0.340",
+          "confidence": 0.6486
+        },
+        {
+          "text": "©",
+          "confidence": 0.9074
+        },
+        {
+          "text": "%) Amo",
+          "confidence": 0.8393
+        },
+        {
+          "text": "17",
+          "confidence": 0.8755
+        }
+      ]
+    },
+    {
+      "seconds": 7.69,
+      "frame": "03-0007.69s.jpg",
+      "lines": [
+        {
+          "text": "US30",
+          "confidence": 0.9218
+        },
+        {
+          "text": "9 ©",
+          "confidence": 0.6484
+        },
+        {
+          "text": "1m",
+          "confidence": 0.8922
+        },
+        {
+          "text": "5m",
+          "confidence": 0.9672
+        },
+        {
+          "text": "15m",
+          "confidence": 0.9643
+        },
+        {
+          "text": "1h",
+          "confidence": 0.7608
+        },
+        {
+          "text": "4h",
+          "confidence": 0.9629
+        },
+        {
+          "text": "D",
+          "confidence": 0.9326
+        },
+        {
+          "text": "Dow Jones Industrial Average Index - 5 - Capital.com ¢",
+          "confidence": 0.8803
+        },
+        {
+          "text": "Breakout Heartbeat",
+          "confidence": 0.9631
+        },
+        {
+          "text": "—o",
+          "confidence": 0.7087
+        },
+        {
+          "text": "A",
+          "confidence": 0.9013
+        },
+        {
+          "text": "—",
+          "confidence": 0.8059
+        },
+        {
+          "text": "im)",
+          "confidence": 0.5848
+        },
+        {
+          "text": "©",
+          "confidence": 0.9505
+        },
+        {
+          "text": "17",
+          "confidence": 0.8102
+        }
+      ]
+    },
+    {
+      "seconds": 10.26,
+      "frame": "04-0010.26s.jpg",
+      "lines": [
+        {
+          "text": "15m",
+          "confidence": 0.9649
+        },
+        {
+          "text": "th",
+          "confidence": 0.8307
+        },
+        {
+          "text": "4h",
+          "confidence": 0.935
+        },
+        {
+          "text": "D",
+          "confidence": 0.9196
+        },
+        {
+          "text": "W",
+          "confidence": 0.8751
+        },
+        {
+          "text": "v",
+          "confidence": 0.6831
+        },
+        {
+          "text": "US30",
+          "confidence": 0.9053
+        },
+        {
+          "text": "©",
+          "confidence": 0.7796
+        },
+        {
+          "text": "1m",
+          "confidence": 0.8859
+        },
+        {
+          "text": "5m",
+          "confidence": 0.9682
+        },
+        {
+          "text": "Dow Jones Industrial Average Index - 5 - Capital.com",
+          "confidence": 0.9311
+        },
+        {
+          "text": "Breakout Heartbeat",
+          "confidence": 0.9652
+        },
+        {
+          "text": "—",
+          "confidence": 0.6403
+        },
+        {
+          "text": "a",
+          "confidence": 0.7368
+        },
+        {
+          "text": "RA",
+          "confidence": 0.7338
+        },
+        {
+          "text": "|",
+          "confidence": 0.8525
+        },
+        {
+          "text": "short",
+          "confidence": 0.6328
+        },
+        {
+          "text": "(n)",
+          "confidence": 0.8423
+        },
+        {
+          "text": "Ce",
+          "confidence": 0.6359
+        },
+        {
+          "text": "17",
+          "confidence": 0.8875
+        }
+      ]
+    },
+    {
+      "seconds": 12.82,
+      "frame": "05-0012.82s.jpg",
+      "lines": [
+        {
+          "text": "Mv",
+          "confidence": 0.7193
+        },
+        {
+          "text": "15m",
+          "confidence": 0.9667
+        },
+        {
+          "text": "1h",
+          "confidence": 0.724
+        },
+        {
+          "text": "4h",
+          "confidence": 0.9654
+        },
+        {
+          "text": "D",
+          "confidence": 0.9247
+        },
+        {
+          "text": "Ww",
+          "confidence": 0.6204
+        },
+        {
+          "text": "US30",
+          "confidence": 0.916
+        },
+        {
+          "text": "9",
+          "confidence": 0.5805
+        },
+        {
+          "text": "1m",
+          "confidence": 0.8839
+        },
+        {
+          "text": "5m",
+          "confidence": 0.9578
+        },
+        {
+          "text": "Dow Jones Industrial Average Index - 5 - Capital.com",
+          "confidence": 0.9155
+        },
+        {
+          "text": "Breakout Heartbeat",
+          "confidence": 0.9613
+        },
+        {
+          "text": "A",
+          "confidence": 0.9268
+        },
+        {
+          "text": "R",
+          "confidence": 0.5823
+        },
+        {
+          "text": "—",
+          "confidence": 0.7003
+        },
+        {
+          "text": "|",
+          "confidence": 0.6294
+        },
+        {
+          "text": "Q",
+          "confidence": 0.7872
+        },
+        {
+          "text": "|",
+          "confidence": 0.8943
+        },
+        {
+          "text": "I",
+          "confidence": 0.6421
+        },
+        {
+          "text": "17",
+          "confidence": 0.8423
+        }
+      ]
+    },
+    {
+      "seconds": 15.39,
+      "frame": "06-0015.39s.jpg",
+      "lines": [
+        {
+          "text": "f(D v",
+          "confidence": 0.8088
+        },
+        {
+          "text": "US30",
+          "confidence": 0.9279
+        },
+        {
+          "text": "1m 5m 15m",
+          "confidence": 0.9516
+        },
+        {
+          "text": "1h",
+          "confidence": 0.9021
+        },
+        {
+          "text": "4h",
+          "confidence": 0.9396
+        },
+        {
+          "text": "D W",
+          "confidence": 0.8094
+        },
+        {
+          "text": "9 ©",
+          "confidence": 0.756
+        },
+        {
+          "text": "© Dow Jones Industrial Average Index - 5 - Capital.com",
+          "confidence": 0.8813
+        },
+        {
+          "text": "=",
+          "confidence": 0.7482
+        },
+        {
+          "text": "0.0",
+          "confidence": 0.9564
+        },
+        {
+          "text": "51,151.6",
+          "confidence": 0.9122
+        },
+        {
+          "text": "BUY",
+          "confidence": 0.9591
+        },
+        {
+          "text": "Breakout Heartbeat",
+          "confidence": 0.9667
+        },
+        {
+          "text": "A",
+          "confidence": 0.8596
+        },
+        {
+          "text": "|",
+          "confidence": 0.7581
+        },
+        {
+          "text": "|",
+          "confidence": 0.6246
+        },
+        {
+          "text": "| ==",
+          "confidence": 0.6889
+        },
+        {
+          "text": "Short TP 1",
+          "confidence": 0.8503
+        },
+        {
+          "text": "\\",
+          "confidence": 0.8363
+        },
+        {
+          "text": "il",
+          "confidence": 0.7578
+        },
+        {
+          "text": "5)",
+          "confidence": 0.9303
+        },
+        {
+          "text": "—",
+          "confidence": 0.6479
+        },
+        {
+          "text": "17",
+          "confidence": 0.8806
+        }
+      ]
+    },
+    {
+      "seconds": 17.95,
+      "frame": "07-0017.95s.jpg",
+      "lines": [
+        {
+          "text": "fl v",
+          "confidence": 0.605
+        },
+        {
+          "text": "US30",
+          "confidence": 0.9196
+        },
+        {
+          "text": "G)",
+          "confidence": 0.5521
+        },
+        {
+          "text": "1m",
+          "confidence": 0.9079
+        },
+        {
+          "text": "5m",
+          "confidence": 0.963
+        },
+        {
+          "text": "Dow Jones Industrial Average Index",
+          "confidence": 0.9607
+        },
+        {
+          "text": ")",
+          "confidence": 0.9027
+        },
+        {
+          "text": "Breakout Heartbeat",
+          "confidence": 0.9635
+        },
+        {
+          "text": "“A",
+          "confidence": 0.88
+        }
+      ]
+    }
+  ]
+}

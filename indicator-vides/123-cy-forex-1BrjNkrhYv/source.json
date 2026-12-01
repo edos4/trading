@@ -1,0 +1,24 @@
+{
+  "index": 123,
+  "creator": "CY FOREX",
+  "url": "https://www.facebook.com/share/v/1BrjNkrhYv/",
+  "group": "8:47 AM (17)",
+  "directory": "123-cy-forex-1BrjNkrhYv",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:07:37.294711+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 53604366,
+    "sha256": "6f8d789e7f825643abad7dc472589a0d7de876b19605c0113a1d70d7be57ce09",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:08:04.859334+00:00"
+  },
+  "title": "379K views · 7.2K reactions | The Only Liquidity Scalping Strategy III Ever Use. #viral #tradingstrategy #foryoufeed #scalping | CY FOREX",
+  "video_id": "822021114300690",
+  "duration": 1008.708,
+  "resolved_url": "https://www.facebook.com/61557884850022/videos/822021114300690/?rdid=378srvCaFWFO8Ewb&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fv%2F1BrjNkrhYv%2F",
+  "reviewed_at": "2026-11-15T20:18:57.269482+00:00",
+  "review_method": "manual reading of the complete timestamped machine transcript and saved source description"
+}

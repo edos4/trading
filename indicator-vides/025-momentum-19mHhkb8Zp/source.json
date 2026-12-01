@@ -1,0 +1,24 @@
+{
+  "index": 25,
+  "creator": "Momentum.",
+  "url": "https://www.facebook.com/share/r/19mHhkb8Zp/",
+  "group": "8:37 AM (9)",
+  "directory": "025-momentum-19mHhkb8Zp",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T12:53:56.851335+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 2540372,
+    "sha256": "1087de5121cc34cfc51d7509e0e3823fe52ff9873bd33f7f109d560b55498514",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T12:54:02.293152+00:00"
+  },
+  "title": "27K views · 313 reactions | Remove every trading indicator from your chart. You only need two. #howtodaytrade #tradingforbeginners #tradingstrategy #tradingtips #trademomentum | Momentum.",
+  "video_id": "1664955205658441",
+  "duration": 49.968,
+  "resolved_url": "https://m.facebook.com/watch/?v=1664955205658441&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.236970+00:00",
+  "review_method": "manual synthesis of full machine transcript and recognized visual labels; garbled OCR rows were excluded from factual claims"
+}

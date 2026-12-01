@@ -1,0 +1,24 @@
+{
+  "index": 114,
+  "creator": "Tarzan Trading TT",
+  "url": "https://www.facebook.com/share/v/1CUcumKvgi/",
+  "group": "8:46 AM (13)",
+  "directory": "114-tarzan-trading-tt-1CUcumKvgi",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:06:53.666825+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 13867921,
+    "sha256": "7e1c3eb400ad7428a4ca37ce27e9c95eb064c2e7047d15fbb249fb2ab95aea53",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:07:04.860496+00:00"
+  },
+  "title": "441K views · 6.1K reactions | BEST MACD Trading Strategy For Scalping (Simple _ Profitable) #MACD #MACDINDICATOR #EMA | Tarzan Trading TT",
+  "video_id": "2672825413086531",
+  "duration": 357.48,
+  "resolved_url": "https://m.facebook.com/watch/?v=2672825413086531&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.266410+00:00",
+  "review_method": "manual synthesis of the complete machine transcript, saved caption, and timestamped chart evidence"
+}

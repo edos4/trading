@@ -1,0 +1,1089 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "el",
+          "confidence": 0.6466
+        },
+        {
+          "text": "|",
+          "confidence": 0.5856
+        },
+        {
+          "text": "4",
+          "confidence": 0.8629
+        },
+        {
+          "text": "F-INVEST",
+          "confidence": 0.9067
+        },
+        {
+          "text": ":",
+          "confidence": 0.5963
+        },
+        {
+          "text": "wart. EXECUTE,",
+          "confidence": 0.7596
+        },
+        {
+          "text": "A",
+          "confidence": 0.6097
+        },
+        {
+          "text": "©",
+          "confidence": 0.5959
+        },
+        {
+          "text": "~",
+          "confidence": 0.7067
+        },
+        {
+          "text": "WA",
+          "confidence": 0.7917
+        },
+        {
+          "text": "wor",
+          "confidence": 0.5845
+        }
+      ]
+    },
+    {
+      "seconds": 4.58,
+      "frame": "01-0004.58s.jpg",
+      "lines": [
+        {
+          "text": "~",
+          "confidence": 0.8583
+        }
+      ]
+    },
+    {
+      "seconds": 9.17,
+      "frame": "02-0009.17s.jpg",
+      "lines": [
+        {
+          "text": "trics, and strategies",
+          "confidence": 0.9312
+        },
+        {
+          "text": "FAVORITES",
+          "confidence": 0.9683
+        },
+        {
+          "text": "W F-INVEST_EN",
+          "confidence": 0.7515
+        },
+        {
+          "text": "1",
+          "confidence": 0.9683
+        },
+        {
+          "text": "COMMUNITY",
+          "confidence": 0.9634
+        },
+        {
+          "text": "Fibonacci Plot [ABA Invest]]",
+          "confidence": 0.9399
+        },
+        {
+          "text": "abainvest",
+          "confidence": 0.8845
+        },
+        {
+          "text": "1K",
+          "confidence": 0.9657
+        },
+        {
+          "text": "Auto-fibs",
+          "confidence": 0.9197
+        },
+        {
+          "text": "951",
+          "confidence": 0.965
+        },
+        {
+          "text": "&",
+          "confidence": 0.9014
+        },
+        {
+          "text": "Automated Bitcoin (BTC) Investment...",
+          "confidence": 0.9108
+        },
+        {
+          "text": "WunderTrading",
+          "confidence": 0.9197
+        },
+        {
+          "text": "911",
+          "confidence": 0.8125
+        },
+        {
+          "text": "Parameter Free RSI [InvestorUnknown]",
+          "confidence": 0.9252
+        },
+        {
+          "text": "865",
+          "confidence": 0.9436
+        },
+        {
+          "text": "&",
+          "confidence": 0.7143
+        },
+        {
+          "text": "Investments/swing trading strategy f...",
+          "confidence": 0.9133
+        },
+        {
+          "text": "StrategiesFor...",
+          "confidence": 0.899
+        },
+        {
+          "text": "Fisher ForLoop [InvestorUnknown]",
+          "confidence": 0.9209
+        },
+        {
+          "text": "InvestorUnkno...",
+          "confidence": 0.6988
+        },
+        {
+          "text": "595",
+          "confidence": 0.7683
+        },
+        {
+          "text": "Swing based support and resistance",
+          "confidence": 0.9665
+        },
+        {
+          "text": "InvestyourAsset",
+          "confidence": 0.8861
+        },
+        {
+          "text": "216",
+          "confidence": 0.9645
+        },
+        {
+          "text": "Setup for Short Term Investment using R...",
+          "confidence": 0.931
+        },
+        {
+          "text": "193",
+          "confidence": 0.9679
+        },
+        {
+          "text": "Infinite Impulse Response Filter ForLoop",
+          "confidence": 0.9523
+        },
+        {
+          "text": "InvestorUnkno..",
+          "confidence": 0.853
+        },
+        {
+          "text": "148",
+          "confidence": 0.9276
+        },
+        {
+          "text": "rvc8280",
+          "confidence": 0.5848
+        },
+        {
+          "text": "116",
+          "confidence": 0.969
+        },
+        {
+          "text": "Invest-Long : Script for quick checks bef...",
+          "confidence": 0.945
+        },
+        {
+          "text": "Script Title: FX Exchange Simulator: Two...",
+          "confidence": 0.9428
+        },
+        {
+          "text": "STIC bullish and bearish hunter &",
+          "confidence": 0.9179
+        },
+        {
+          "text": "Heswaikcrypt",
+          "confidence": 0.8942
+        },
+        {
+          "text": "88",
+          "confidence": 0.951
+        },
+        {
+          "text": "Systematic Investment Tracker by Ceyhu...",
+          "confidence": 0.9394
+        },
+        {
+          "text": "markoramius",
+          "confidence": 0.9178
+        },
+        {
+          "text": "66",
+          "confidence": 0.962
+        },
+        {
+          "text": "0",
+          "confidence": 0.8414
+        },
+        {
+          "text": "15:00",
+          "confidence": 0.9664
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.9576
+        },
+        {
+          "text": "96:00",
+          "confidence": 0.7739
+        },
+        {
+          "text": "09:00",
+          "confidence": 0.9097
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9619
+        },
+        {
+          "text": "15:00",
+          "confidence": 0.9564
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.9598
+        },
+        {
+          "text": "23",
+          "confidence": 0.8661
+        },
+        {
+          "text": "24",
+          "confidence": 0.9107
+        },
+        {
+          "text": "Indicator added to chart",
+          "confidence": 0.9001
+        }
+      ]
+    },
+    {
+      "seconds": 13.75,
+      "frame": "03-0013.75s.jpg",
+      "lines": [
+        {
+          "text": "F-INVEST",
+          "confidence": 0.9164
+        },
+        {
+          "text": "Inputs Style",
+          "confidence": 0.8593
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9681
+        },
+        {
+          "text": "> HEIKIN ASHI TREND",
+          "confidence": 0.8704
+        },
+        {
+          "text": "Heikin Ashi Trend",
+          "confidence": 0.9342
+        },
+        {
+          "text": "Confirmation Bars",
+          "confidence": 0.9496
+        },
+        {
+          "text": "Max Shadow Ratio",
+          "confidence": 0.8716
+        },
+        {
+          "text": "0.1",
+          "confidence": 0.7816
+        },
+        {
+          "text": "=",
+          "confidence": 0.5664
+        },
+        {
+          "text": "SL / TP SETTINGS =:",
+          "confidence": 0.8785
+        },
+        {
+          "text": "SL",
+          "confidence": 0.9666
+        },
+        {
+          "text": "TP2",
+          "confidence": 0.862
+        },
+        {
+          "text": "10",
+          "confidence": 0.9648
+        },
+        {
+          "text": "20",
+          "confidence": 0.9691
+        },
+        {
+          "text": "DISPLAY SETTINGS",
+          "confidence": 0.951
+        },
+        {
+          "text": "‘SELL",
+          "confidence": 0.7214
+        },
+        {
+          "text": "BUY Color",
+          "confidence": 0.9643
+        },
+        {
+          "text": "SELL Color",
+          "confidence": 0.9184
+        },
+        {
+          "text": "Entry Color",
+          "confidence": 0.9687
+        },
+        {
+          "text": "SL Color",
+          "confidence": 0.846
+        },
+        {
+          "text": "TP1 Color",
+          "confidence": 0.8768
+        },
+        {
+          "text": "TP2 Color",
+          "confidence": 0.9356
+        },
+        {
+          "text": "TP3 Color",
+          "confidence": 0.9483
+        },
+        {
+          "text": "Entry/SL/TP Label Transparency (0 = sotid)",
+          "confidence": 0.9234
+        },
+        {
+          "text": "0",
+          "confidence": 0.5568
+        },
+        {
+          "text": "90",
+          "confidence": 0.9665
+        },
+        {
+          "text": "Entry-SL Zone Transparency",
+          "confidence": 0.954
+        },
+        {
+          "text": "0",
+          "confidence": 0.8315
+        },
+        {
+          "text": "09:00",
+          "confidence": 0.8427
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9615
+        },
+        {
+          "text": "1",
+          "confidence": 0.7643
+        },
+        {
+          "text": "Defaults",
+          "confidence": 0.7331
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9674
+        },
+        {
+          "text": "15:00",
+          "confidence": 0.9306
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.9572
+        }
+      ]
+    },
+    {
+      "seconds": 18.33,
+      "frame": "04-0018.33s.jpg",
+      "lines": [
+        {
+          "text": "80% WIN RATE",
+          "confidence": 0.9599
+        },
+        {
+          "text": "4,524.000",
+          "confidence": 0.8591
+        },
+        {
+          "text": "4,520.000",
+          "confidence": 0.8426
+        },
+        {
+          "text": "4,516.000",
+          "confidence": 0.8849
+        },
+        {
+          "text": "4,508.000",
+          "confidence": 0.7775
+        },
+        {
+          "text": "4,500.000",
+          "confidence": 0.8975
+        },
+        {
+          "text": "4,492.000",
+          "confidence": 0.8655
+        },
+        {
+          "text": "i |",
+          "confidence": 0.9419
+        },
+        {
+          "text": "4,480.000",
+          "confidence": 0.8879
+        },
+        {
+          "text": "4,476.000",
+          "confidence": 0.843
+        },
+        {
+          "text": "4,468.000",
+          "confidence": 0.7717
+        },
+        {
+          "text": "4,464.000",
+          "confidence": 0.834
+        },
+        {
+          "text": "4,460.000",
+          "confidence": 0.9019
+        },
+        {
+          "text": "78%",
+          "confidence": 0.9274
+        },
+        {
+          "text": "4,456.000",
+          "confidence": 0.8398
+        },
+        {
+          "text": "WIN RATE",
+          "confidence": 0.8835
+        },
+        {
+          "text": "TP2",
+          "confidence": 0.8296
+        },
+        {
+          "text": "7103 |",
+          "confidence": 0.6368
+        },
+        {
+          "text": "57%",
+          "confidence": 0.9054
+        },
+        {
+          "text": "4,452.000",
+          "confidence": 0.7324
+        },
+        {
+          "text": "78%",
+          "confidence": 0.9533
+        },
+        {
+          "text": "TP3",
+          "confidence": 0.9222
+        },
+        {
+          "text": "768",
+          "confidence": 0.9316
+        },
+        {
+          "text": "37%",
+          "confidence": 0.9547
+        },
+        {
+          "text": "4,448.000",
+          "confidence": 0.795
+        },
+        {
+          "text": "& TOTAL : 182",
+          "confidence": 0.8783
+        },
+        {
+          "text": "SL",
+          "confidence": 0.923
+        },
+        {
+          "text": "22:",
+          "confidence": 0.78
+        },
+        {
+          "text": "4,444,000",
+          "confidence": 0.8263
+        },
+        {
+          "text": "0:00",
+          "confidence": 0.905
+        },
+        {
+          "text": "10:30",
+          "confidence": 0.9693
+        },
+        {
+          "text": "11:00",
+          "confidence": 0.951
+        },
+        {
+          "text": "11:30",
+          "confidence": 0.9235
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9625
+        },
+        {
+          "text": "12:30",
+          "confidence": 0.9653
+        },
+        {
+          "text": "13:00",
+          "confidence": 0.9679
+        },
+        {
+          "text": "13:30",
+          "confidence": 0.9595
+        },
+        {
+          "text": "14:00",
+          "confidence": 0.9656
+        },
+        {
+          "text": "©",
+          "confidence": 0.8177
+        }
+      ]
+    },
+    {
+      "seconds": 22.92,
+      "frame": "05-0022.92s.jpg",
+      "lines": [
+        {
+          "text": "80% WIN RATE",
+          "confidence": 0.9619
+        },
+        {
+          "text": "4,508.000",
+          "confidence": 0.8288
+        },
+        {
+          "text": "4,500.000",
+          "confidence": 0.9156
+        },
+        {
+          "text": "is",
+          "confidence": 0.5789
+        },
+        {
+          "text": "4,480.000",
+          "confidence": 0.763
+        },
+        {
+          "text": "4,476.000",
+          "confidence": 0.8294
+        },
+        {
+          "text": "4,468.000",
+          "confidence": 0.7588
+        },
+        {
+          "text": "100",
+          "confidence": 0.8533
+        },
+        {
+          "text": "4,452.000",
+          "confidence": 0.7956
+        },
+        {
+          "text": "TPA",
+          "confidence": 0.5612
+        },
+        {
+          "text": "7143",
+          "confidence": 0.9274
+        },
+        {
+          "text": "WIN RATE",
+          "confidence": 0.9124
+        },
+        {
+          "text": "TP2",
+          "confidence": 0.7354
+        },
+        {
+          "text": "7104",
+          "confidence": 0.9253
+        },
+        {
+          "text": "57%",
+          "confidence": 0.8542
+        },
+        {
+          "text": "|",
+          "confidence": 0.5892
+        },
+        {
+          "text": "4,440.000",
+          "confidence": 0.6876
+        },
+        {
+          "text": "78%",
+          "confidence": 0.9533
+        },
+        {
+          "text": "TP3",
+          "confidence": 0.9168
+        },
+        {
+          "text": "769",
+          "confidence": 0.9528
+        },
+        {
+          "text": "38%",
+          "confidence": 0.9602
+        },
+        {
+          "text": "4,436.000",
+          "confidence": 0.8528
+        },
+        {
+          "text": "—",
+          "confidence": 0.708
+        },
+        {
+          "text": "4,432.000",
+          "confidence": 0.7699
+        },
+        {
+          "text": "TOTAL : 183",
+          "confidence": 0.9155
+        },
+        {
+          "text": "SL",
+          "confidence": 0.9616
+        },
+        {
+          "text": "22",
+          "confidence": 0.773
+        },
+        {
+          "text": "10:30",
+          "confidence": 0.9528
+        },
+        {
+          "text": "11:00",
+          "confidence": 0.9554
+        },
+        {
+          "text": "11:30",
+          "confidence": 0.9416
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9542
+        },
+        {
+          "text": "12:30",
+          "confidence": 0.9612
+        },
+        {
+          "text": "13:00",
+          "confidence": 0.9501
+        },
+        {
+          "text": "13:30",
+          "confidence": 0.947
+        },
+        {
+          "text": "14:00",
+          "confidence": 0.9515
+        },
+        {
+          "text": "14:30",
+          "confidence": 0.9321
+        },
+        {
+          "text": "©",
+          "confidence": 0.794
+        }
+      ]
+    },
+    {
+      "seconds": 27.5,
+      "frame": "06-0027.50s.jpg",
+      "lines": [
+        {
+          "text": "80% WIN RATE",
+          "confidence": 0.9596
+        },
+        {
+          "text": "4,528.000",
+          "confidence": 0.8236
+        },
+        {
+          "text": "4,524,000",
+          "confidence": 0.7258
+        },
+        {
+          "text": "4,520.000",
+          "confidence": 0.8931
+        },
+        {
+          "text": "4,516.000",
+          "confidence": 0.8719
+        },
+        {
+          "text": "4,512.000",
+          "confidence": 0.8267
+        },
+        {
+          "text": "4,504.000",
+          "confidence": 0.7926
+        },
+        {
+          "text": "| +10,130.50 USD | x }}———",
+          "confidence": 0.7412
+        },
+        {
+          "text": "4,496.000",
+          "confidence": 0.8517
+        },
+        {
+          "text": "4,492.000",
+          "confidence": 0.8475
+        },
+        {
+          "text": "4,488.000",
+          "confidence": 0.7691
+        },
+        {
+          "text": "4,484.000",
+          "confidence": 0.7902
+        },
+        {
+          "text": "4,480.000",
+          "confidence": 0.881
+        },
+        {
+          "text": "«500",
+          "confidence": 0.5611
+        },
+        {
+          "text": "4,640.00 USD",
+          "confidence": 0.7654
+        },
+        {
+          "text": "x",
+          "confidence": 0.9203
+        },
+        {
+          "text": "4,464,000",
+          "confidence": 0.6498
+        },
+        {
+          "text": "!",
+          "confidence": 0.5907
+        },
+        {
+          "text": "ll",
+          "confidence": 0.6619
+        },
+        {
+          "text": "4,444,000",
+          "confidence": 0.5576
+        },
+        {
+          "text": "7143",
+          "confidence": 0.9435
+        },
+        {
+          "text": "78%",
+          "confidence": 0.9086
+        },
+        {
+          "text": "4,440.000",
+          "confidence": 0.606
+        },
+        {
+          "text": "WIN RATE",
+          "confidence": 0.8811
+        },
+        {
+          "text": "TP2",
+          "confidence": 0.8437
+        },
+        {
+          "text": "7104",
+          "confidence": 0.9234
+        },
+        {
+          "text": "57%",
+          "confidence": 0.9236
+        },
+        {
+          "text": "4,432.000",
+          "confidence": 0.7738
+        },
+        {
+          "text": "78%",
+          "confidence": 0.9583
+        },
+        {
+          "text": "TP3",
+          "confidence": 0.5803
+        },
+        {
+          "text": "769",
+          "confidence": 0.9546
+        },
+        {
+          "text": "38%",
+          "confidence": 0.96
+        },
+        {
+          "text": "4,428.000",
+          "confidence": 0.7414
+        },
+        {
+          "text": "4,424,000",
+          "confidence": 0.8305
+        },
+        {
+          "text": "5 TOTAL : 183",
+          "confidence": 0.8424
+        },
+        {
+          "text": "SL",
+          "confidence": 0.875
+        },
+        {
+          "text": "J",
+          "confidence": 0.7046
+        },
+        {
+          "text": "11:45",
+          "confidence": 0.8992
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.931
+        },
+        {
+          "text": "12:15",
+          "confidence": 0.841
+        },
+        {
+          "text": "12:30",
+          "confidence": 0.952
+        },
+        {
+          "text": "12:45",
+          "confidence": 0.9294
+        },
+        {
+          "text": "13:00",
+          "confidence": 0.9554
+        },
+        {
+          "text": "13:15",
+          "confidence": 0.9613
+        },
+        {
+          "text": "13:30",
+          "confidence": 0.9408
+        },
+        {
+          "text": "13:45",
+          "confidence": 0.7935
+        },
+        {
+          "text": "14:00",
+          "confidence": 0.9423
+        },
+        {
+          "text": "14:15",
+          "confidence": 0.9648
+        },
+        {
+          "text": "14:30",
+          "confidence": 0.9593
+        },
+        {
+          "text": "14:45",
+          "confidence": 0.8214
+        },
+        {
+          "text": "15:00",
+          "confidence": 0.9633
+        },
+        {
+          "text": "15:15",
+          "confidence": 0.7878
+        },
+        {
+          "text": "15:30",
+          "confidence": 0.9621
+        },
+        {
+          "text": "©",
+          "confidence": 0.8396
+        }
+      ]
+    },
+    {
+      "seconds": 32.08,
+      "frame": "07-0032.08s.jpg",
+      "lines": [
+        {
+          "text": "80% WIN RATE",
+          "confidence": 0.9628
+        },
+        {
+          "text": "4,520:000",
+          "confidence": 0.6986
+        },
+        {
+          "text": "4,592:000",
+          "confidence": 0.6525
+        },
+        {
+          "text": "=",
+          "confidence": 0.6616
+        },
+        {
+          "text": "!",
+          "confidence": 0.5821
+        },
+        {
+          "text": "4,496:000",
+          "confidence": 0.6607
+        },
+        {
+          "text": "wl!",
+          "confidence": 0.5913
+        },
+        {
+          "text": "4,484,000",
+          "confidence": 0.6702
+        },
+        {
+          "text": "4,480;000",
+          "confidence": 0.6798
+        },
+        {
+          "text": "4,468:000",
+          "confidence": 0.8724
+        },
+        {
+          "text": "4,460,000",
+          "confidence": 0.6065
+        },
+        {
+          "text": "4,448:000",
+          "confidence": 0.6267
+        },
+        {
+          "text": "RATE",
+          "confidence": 0.7597
+        },
+        {
+          "text": "7105 |",
+          "confidence": 0.7224
+        },
+        {
+          "text": "4,436:000",
+          "confidence": 0.5949
+        },
+        {
+          "text": "78%",
+          "confidence": 0.8909
+        },
+        {
+          "text": "38%",
+          "confidence": 0.8431
+        },
+        {
+          "text": "4,432:000",
+          "confidence": 0.7449
+        },
+        {
+          "text": "= TOTAL:",
+          "confidence": 0.8115
+        },
+        {
+          "text": "16:45",
+          "confidence": 0.9007
+        },
+        {
+          "text": "3:00",
+          "confidence": 0.765
+        },
+        {
+          "text": "13:30",
+          "confidence": 0.8942
+        },
+        {
+          "text": "13:45",
+          "confidence": 0.8308
+        },
+        {
+          "text": "14:00",
+          "confidence": 0.8428
+        },
+        {
+          "text": "14330",
+          "confidence": 0.8715
+        },
+        {
+          "text": "15:00",
+          "confidence": 0.791
+        },
+        {
+          "text": "18:18",
+          "confidence": 0.5985
+        },
+        {
+          "text": "15:30",
+          "confidence": 0.8991
+        },
+        {
+          "text": "15245",
+          "confidence": 0.625
+        },
+        {
+          "text": "16:15",
+          "confidence": 0.8028
+        },
+        {
+          "text": "16:30",
+          "confidence": 0.8882
+        }
+      ]
+    }
+  ]
+}

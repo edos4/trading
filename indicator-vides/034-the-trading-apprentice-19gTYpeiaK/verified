@@ -1,0 +1,16 @@
+{
+  "status": "verified",
+  "reviewed_at": "2026-11-16T06:33:45.203772+08:00",
+  "scope": "Writeup fidelity to the available local video evidence; not strategy validation or integration approval.",
+  "video_sha256": "d229832cacf60b6723c38e0f099b38211972d7d0ea07763c7b0dbdda6b7451a3",
+  "writeup_sha256": "aff0cba592f6062867bbc156f6a440688274ea31e918ee3e20b59dc7c399200f",
+  "evidence": [
+    "video.mp4",
+    "transcript.txt",
+    "frames/index.json",
+    "frames/contact-sheet.jpg",
+    "video.description"
+  ],
+  "method": "Compared the source-specific writeup with the complete saved speech transcript/caption and directly inspected timestamped video frames. Machine transcription uncertainty and missing strategy rules remain explicit.",
+  "review_notes": "Added the visibly labeled M5 execution chart and distinguished daily bias, H1 fakeout, and M5 FVG entry; documented the illustrated stop below the M5 low."
+}

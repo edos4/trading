@@ -1,0 +1,24 @@
+{
+  "index": 3,
+  "creator": "Raghee Horner",
+  "url": "https://www.facebook.com/share/r/1E3MHdzEoy/",
+  "group": "8:33 AM (4)",
+  "directory": "003-raghee-horner-1E3MHdzEoy",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T12:50:43.652072+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 14933742,
+    "sha256": "e644bfe83a292899545add0ae2ff1e24d3f15794cb1115670f625009f0ab81f3",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T12:50:49.844906+00:00"
+  },
+  "title": "13K views · 220 reactions | Understanding Orb 📈 Follow for more trading strategies and market breakdowns! 👉 Disclaimer: This content is for educational purposes only and is not financial, investment, or trading advice. Past performance does not guarantee future results, and all trading involves risk. Please do your own research or consult a licensed financial professional before making trading decisions. | Raghee Horner",
+  "video_id": "1430421535794749",
+  "duration": 86.784,
+  "resolved_url": "https://m.facebook.com/watch/?v=1430421535794749&_rdr",
+  "reviewed_at": "2026-11-15T12:57:46.900251+00:00",
+  "review_method": "page description, machine transcript, timestamped sampled frames; manual synthesis"
+}

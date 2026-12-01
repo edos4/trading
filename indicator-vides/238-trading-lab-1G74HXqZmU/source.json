@@ -1,0 +1,24 @@
+{
+  "index": 238,
+  "creator": "Trading Lab",
+  "url": "https://www.facebook.com/share/r/1G74HXqZmU/",
+  "group": "9:06 AM (17)",
+  "directory": "238-trading-lab-1G74HXqZmU",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:12:46.600041+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 1036657,
+    "sha256": "be3a65beff0b154378bd1c09b4f04c64186c1d73c282b0d2c896953907c8a254",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:12:51.177108+00:00"
+  },
+  "title": "37K views · 407 reactions | My 3 favorite Smart Money Indicators 🎯 #smartmoney #tradingview #forextrading #daytrading #priceacti | Trading Lab",
+  "video_id": "1809292583596450",
+  "duration": 29.813,
+  "resolved_url": "https://m.facebook.com/watch/?v=1809292583596450&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.299819+00:00",
+  "review_method": "manual synthesis of the complete transcript, saved caption, and original chart evidence"
+}

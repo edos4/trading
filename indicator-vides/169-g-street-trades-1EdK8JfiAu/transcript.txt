@@ -1,0 +1,22 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0002.80] All the best traders in the world are hiding this one strategy.
+[0002.80–0006.48] I'm not here to waste your time so give me 60 seconds and I'll expose it to you.
+[0006.48–0008.32] Step one is the indicators.
+[0008.32–0010.00] VWAP and the 9 EMA.
+[0010.00–0012.48] Pull up your trading view, type in VWAP and select.
+[0012.48–0015.20] Then type in EMA and set the value to 9.
+[0015.20–0017.68] We're going to execute on the 5 minute time frame.
+[0017.68–0021.20] So once price starts stretching away from the 9 EMA and VWAP,
+[0021.20–0022.80] that's when we start watching.
+[0022.80–0025.76] Wait for a candle that wicks hard and then stalls out.
+[0025.76–0027.44] That's your exhaustion candle.
+[0027.44–0029.60] When the next candle breaks the low of it,
+[0029.60–0035.12] go short. And if price was dumping instead, just flip it. Break of the high, go long.
+[0035.12–0039.92] Stop goes just above the wick and target is right back at VWAP. Do not enter on the exhaustion
+[0039.92–0045.92] candle itself. Wait for the break. That one rule will save you a ton of money. Look here,
+[0045.92–0051.52] price ripped way above VWAP. This candle wicks and stalls, and this next one breaks the low.
+[0051.52–0055.60] That's your entry. As you can see, you could have caught this entire move back down.
+[0055.60–0061.84] and your exit would have been right here at VWAP. Same thing here, stretched, stalled, break, entry,
+[0061.84–0066.96] straight back to the mean. It's a pretty simple method. It's called EMT or Exhaustion Mean Theory
+[0066.96–0072.80] and it's how I've passed over 60 prop firm evals and secured multiple payouts. And if you want my
+[0072.80–0078.00] free full five step EMT entry checklist, just comment EMT and I'll DM it right to you.

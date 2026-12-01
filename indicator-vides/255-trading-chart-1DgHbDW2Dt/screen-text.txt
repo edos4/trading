@@ -1,0 +1,89 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+|
+|
+a
+
+[6.12s frame 01-0006.12s.jpg]
+a
+TRADING,
+
+[12.24s frame 02-0012.24s.jpg]
+cs & Strategies
+COMMUNITY SCRIPTS
+A! (Clustering) [LuxAlgo]
+(Private) Bears VS Bulls + Al CUSTOM &
+Intelligent Supertrend (AJ) - Buy or Sell Signal
+AIR Supertrend (Average Interpercentile Range)
+
+[18.36s frame 03-0018.36s.jpg]
+LuxAlgo - SuperTrend Al
+Inputs Style Visibility
+ATR Length
+13
+a
+v
+Factor Range 1
+0.5
+Performance Memory
+10
+From Cluster
+| Best
+OPTIMIZATION
+Maximum Iteration TEN 1000
+Historical Bars Calculation
+10000
+Traitine Stop
+
+[24.49s frame 04-0024.49s.jpg]
+
+[30.61s frame 05-0030.61s.jpg]
+
+[36.73s frame 06-0036.73s.jpg]
+th
+LuxAlgo - SuperTrend Al
+x
+Inputs
+ATR Length
+13
+Factor Range 1
+Step
+0.5
+Performance Memory
+10
+From Cluster
+OPTIMIZATION
+Maximum Iteration Steps
+1782
+Historical Bars
+10000
+Candie Coloring
+show signats
+DASHBOARD
+© show Dashboard
+Top Right
+
+[42.85s frame 07-0042.85s.jpg]
+LuxAlgo - SuperTrend Al
+Inputs Style
+ATR Length
+13
+Factor Range 1
+0.5
+Step
+Performance Memory
+10
+From Cluster
+OPTIMIZATION
+Maximum Iteration Steps
+1782
+Historical Bars Calculation
+65000
+ana
+Candie Coloring
+show signats
+DASHBOARD
+show Dashboard
+Top Right ~ |
+Defaults ~

@@ -1,0 +1,533 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "GLOSSARY",
+          "confidence": 0.9594
+        },
+        {
+          "text": "7",
+          "confidence": 0.5566
+        },
+        {
+          "text": "1. Ascending Triangle —>",
+          "confidence": 0.8166
+        },
+        {
+          "text": "2. Descending Triangle >",
+          "confidence": 0.9578
+        },
+        {
+          "text": ">",
+          "confidence": 0.936
+        },
+        {
+          "text": "3. Bull Flag",
+          "confidence": 0.955
+        },
+        {
+          "text": "i",
+          "confidence": 0.8334
+        },
+        {
+          "text": "4. Bear Flag",
+          "confidence": 0.887
+        },
+        {
+          "text": "5. Cup and Handle",
+          "confidence": 0.9624
+        },
+        {
+          "text": "6. Head and Shoulders >",
+          "confidence": 0.9586
+        },
+        {
+          "text": "Double Top",
+          "confidence": 0.9696
+        },
+        {
+          "text": ">",
+          "confidence": 0.9206
+        },
+        {
+          "text": ">",
+          "confidence": 0.921
+        },
+        {
+          "text": "8. Rounding Bottom",
+          "confidence": 0.9659
+        },
+        {
+          "text": "al",
+          "confidence": 0.5934
+        },
+        {
+          "text": "IMPERIAL FX",
+          "confidence": 0.944
+        }
+      ]
+    },
+    {
+      "seconds": 0.7,
+      "frame": "01-0000.70s.jpg",
+      "lines": [
+        {
+          "text": "GLOSSARY",
+          "confidence": 0.9588
+        },
+        {
+          "text": "1. Ascending Triangle —>",
+          "confidence": 0.809
+        },
+        {
+          "text": "2. Descending Triangle >",
+          "confidence": 0.9543
+        },
+        {
+          "text": ">",
+          "confidence": 0.936
+        },
+        {
+          "text": "3. Bull Flag",
+          "confidence": 0.9506
+        },
+        {
+          "text": "i",
+          "confidence": 0.8334
+        },
+        {
+          "text": "4. Bear Flag",
+          "confidence": 0.887
+        },
+        {
+          "text": "5. Cup and Handle",
+          "confidence": 0.9624
+        },
+        {
+          "text": "6. Head and Shoulders >",
+          "confidence": 0.9586
+        },
+        {
+          "text": "7. Double Top",
+          "confidence": 0.8496
+        },
+        {
+          "text": ">",
+          "confidence": 0.9206
+        },
+        {
+          "text": ">",
+          "confidence": 0.921
+        },
+        {
+          "text": "8. Rounding Bottom",
+          "confidence": 0.9659
+        },
+        {
+          "text": "al",
+          "confidence": 0.5934
+        },
+        {
+          "text": "IMPERIAL FX",
+          "confidence": 0.944
+        }
+      ]
+    },
+    {
+      "seconds": 1.4,
+      "frame": "02-0001.40s.jpg",
+      "lines": [
+        {
+          "text": "GLOSSARY",
+          "confidence": 0.9588
+        },
+        {
+          "text": "1. Ascending Triangle —>",
+          "confidence": 0.809
+        },
+        {
+          "text": "2. Descending Triangle >",
+          "confidence": 0.9543
+        },
+        {
+          "text": ">",
+          "confidence": 0.936
+        },
+        {
+          "text": "3. Bull Flag",
+          "confidence": 0.9506
+        },
+        {
+          "text": "i",
+          "confidence": 0.8334
+        },
+        {
+          "text": "4. Bear Flag",
+          "confidence": 0.887
+        },
+        {
+          "text": "5. Cup and Handle",
+          "confidence": 0.9624
+        },
+        {
+          "text": "6. Head and Shoulders >",
+          "confidence": 0.9586
+        },
+        {
+          "text": "7. Double Top",
+          "confidence": 0.8496
+        },
+        {
+          "text": ">",
+          "confidence": 0.9206
+        },
+        {
+          "text": ">",
+          "confidence": 0.921
+        },
+        {
+          "text": "8. Rounding Bottom",
+          "confidence": 0.9659
+        },
+        {
+          "text": "al",
+          "confidence": 0.5934
+        },
+        {
+          "text": "IMPERIAL FX",
+          "confidence": 0.944
+        }
+      ]
+    },
+    {
+      "seconds": 2.09,
+      "frame": "03-0002.09s.jpg",
+      "lines": [
+        {
+          "text": "GLOSSARY",
+          "confidence": 0.9588
+        },
+        {
+          "text": "1. Ascending Triangle —>",
+          "confidence": 0.809
+        },
+        {
+          "text": "2. Descending Triangle >",
+          "confidence": 0.9543
+        },
+        {
+          "text": ">",
+          "confidence": 0.936
+        },
+        {
+          "text": "3. Bull Flag",
+          "confidence": 0.9506
+        },
+        {
+          "text": "i",
+          "confidence": 0.8334
+        },
+        {
+          "text": "4. Bear Flag",
+          "confidence": 0.887
+        },
+        {
+          "text": "5. Cup and Handle",
+          "confidence": 0.9624
+        },
+        {
+          "text": "6. Head and Shoulders >",
+          "confidence": 0.9586
+        },
+        {
+          "text": "7. Double Top",
+          "confidence": 0.8496
+        },
+        {
+          "text": ">",
+          "confidence": 0.9206
+        },
+        {
+          "text": ">",
+          "confidence": 0.921
+        },
+        {
+          "text": "8. Rounding Bottom",
+          "confidence": 0.9659
+        },
+        {
+          "text": "al",
+          "confidence": 0.5934
+        },
+        {
+          "text": "IMPERIAL FX",
+          "confidence": 0.944
+        }
+      ]
+    },
+    {
+      "seconds": 2.79,
+      "frame": "04-0002.79s.jpg",
+      "lines": [
+        {
+          "text": "GLOSSARY",
+          "confidence": 0.9588
+        },
+        {
+          "text": "1. Ascending Triangle —>",
+          "confidence": 0.809
+        },
+        {
+          "text": "2. Descending Triangle >",
+          "confidence": 0.9543
+        },
+        {
+          "text": ">",
+          "confidence": 0.936
+        },
+        {
+          "text": "3. Bull Flag",
+          "confidence": 0.9506
+        },
+        {
+          "text": "i",
+          "confidence": 0.8334
+        },
+        {
+          "text": "4. Bear Flag",
+          "confidence": 0.887
+        },
+        {
+          "text": "5. Cup and Handle",
+          "confidence": 0.9624
+        },
+        {
+          "text": "6. Head and Shoulders >",
+          "confidence": 0.9586
+        },
+        {
+          "text": "7. Double Top",
+          "confidence": 0.8496
+        },
+        {
+          "text": ">",
+          "confidence": 0.9206
+        },
+        {
+          "text": ">",
+          "confidence": 0.921
+        },
+        {
+          "text": "8. Rounding Bottom",
+          "confidence": 0.9659
+        },
+        {
+          "text": "al",
+          "confidence": 0.5934
+        },
+        {
+          "text": "IMPERIAL FX",
+          "confidence": 0.944
+        }
+      ]
+    },
+    {
+      "seconds": 3.49,
+      "frame": "05-0003.49s.jpg",
+      "lines": [
+        {
+          "text": "GLOSSARY",
+          "confidence": 0.9588
+        },
+        {
+          "text": "1. Ascending Triangle —>",
+          "confidence": 0.809
+        },
+        {
+          "text": "2. Descending Triangle >",
+          "confidence": 0.9618
+        },
+        {
+          "text": ">",
+          "confidence": 0.936
+        },
+        {
+          "text": "3. Bull Flag",
+          "confidence": 0.9579
+        },
+        {
+          "text": "i",
+          "confidence": 0.8334
+        },
+        {
+          "text": "4. Bear Flag",
+          "confidence": 0.887
+        },
+        {
+          "text": "5. Cup and Handle",
+          "confidence": 0.9624
+        },
+        {
+          "text": "6. Head and Shoulders >",
+          "confidence": 0.9586
+        },
+        {
+          "text": "7. Double Top",
+          "confidence": 0.8698
+        },
+        {
+          "text": ">",
+          "confidence": 0.9206
+        },
+        {
+          "text": ">",
+          "confidence": 0.921
+        },
+        {
+          "text": "8. Rounding Bottom",
+          "confidence": 0.9659
+        },
+        {
+          "text": "al",
+          "confidence": 0.5934
+        },
+        {
+          "text": "IMPERIAL FX",
+          "confidence": 0.9522
+        }
+      ]
+    },
+    {
+      "seconds": 4.19,
+      "frame": "06-0004.19s.jpg",
+      "lines": [
+        {
+          "text": "GLOSSARY",
+          "confidence": 0.9582
+        },
+        {
+          "text": "7",
+          "confidence": 0.5862
+        },
+        {
+          "text": "1. Ascending Triangle —>",
+          "confidence": 0.8126
+        },
+        {
+          "text": "2. Descending Triangle >",
+          "confidence": 0.9589
+        },
+        {
+          "text": "> i!",
+          "confidence": 0.8162
+        },
+        {
+          "text": "3. Bull Flag",
+          "confidence": 0.9573
+        },
+        {
+          "text": "4. Bear Flag",
+          "confidence": 0.887
+        },
+        {
+          "text": "5. Cup and Handle",
+          "confidence": 0.9637
+        },
+        {
+          "text": "6. Head and Shoulders >",
+          "confidence": 0.9568
+        },
+        {
+          "text": "7. Double Top",
+          "confidence": 0.8474
+        },
+        {
+          "text": ">",
+          "confidence": 0.9203
+        },
+        {
+          "text": ">",
+          "confidence": 0.9185
+        },
+        {
+          "text": "8. Rounding Bottom",
+          "confidence": 0.9626
+        },
+        {
+          "text": "al",
+          "confidence": 0.6252
+        },
+        {
+          "text": "IMPERIAL FX",
+          "confidence": 0.9535
+        }
+      ]
+    },
+    {
+      "seconds": 4.88,
+      "frame": "07-0004.88s.jpg",
+      "lines": [
+        {
+          "text": "GLOSSARY",
+          "confidence": 0.9582
+        },
+        {
+          "text": "1. Ascending Triangle —>",
+          "confidence": 0.8163
+        },
+        {
+          "text": "2. Descending Triangle >",
+          "confidence": 0.9608
+        },
+        {
+          "text": "> i!",
+          "confidence": 0.8162
+        },
+        {
+          "text": "3. Bull Flag",
+          "confidence": 0.9546
+        },
+        {
+          "text": "4. Bear Flag",
+          "confidence": 0.887
+        },
+        {
+          "text": "5. Cup and Handle",
+          "confidence": 0.9635
+        },
+        {
+          "text": "6. Head and Shoulders >",
+          "confidence": 0.959
+        },
+        {
+          "text": "7. Double Top",
+          "confidence": 0.8609
+        },
+        {
+          "text": ">",
+          "confidence": 0.9203
+        },
+        {
+          "text": ">",
+          "confidence": 0.9185
+        },
+        {
+          "text": "8. Rounding Bottom",
+          "confidence": 0.964
+        },
+        {
+          "text": "al",
+          "confidence": 0.6252
+        },
+        {
+          "text": "IMPERIAL FX",
+          "confidence": 0.9513
+        }
+      ]
+    }
+  ]
+}

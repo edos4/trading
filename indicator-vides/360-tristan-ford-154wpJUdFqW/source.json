@@ -1,0 +1,24 @@
+{
+  "index": 360,
+  "creator": "Tristan Ford",
+  "url": "https://www.facebook.com/share/r/154wpJUdFqW/",
+  "group": "9:13 AM (14)",
+  "directory": "360-tristan-ford-154wpJUdFqW",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:17:39.419394+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 2165500,
+    "sha256": "12c7d7ea1822813d56812eb3816960855c92b6f064874d21988ebb7c6f566171",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:17:43.681972+00:00"
+  },
+  "title": "36K views · 428 reactions | Getting Stopped Out Again and Again? Watch This 👇 #trading #daytrading #trendlines #chartanalysis | Tristan Ford",
+  "video_id": "1815149886516831",
+  "duration": 30.348,
+  "resolved_url": "https://m.facebook.com/watch/?v=1815149886516831&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.333450+00:00",
+  "review_method": "manual review of the complete saved transcript and caption, original sampled frames and legible chart labels; silent diagrams are read visually rather than inferred from music"
+}

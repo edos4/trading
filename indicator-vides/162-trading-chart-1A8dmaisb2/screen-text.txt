@@ -1,0 +1,189 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+La
+ln
+e
+
+[5.79s frame 01-0005.79s.jpg]
+v
+00
+Indicators
+G Alert <q Replay
+S
+fh | Indicators,
+metrics, and strategies
+T
+Qf
+Favorites
+SCRIPT NAME
+Bjorgum Key Levels
+Personal
+Bjorgum TS!
+Bjorgum TS! Arrows
+di] Financials
+Madrid Moving Average Ribbon
+Community
+W Market Structure Break & Ord
+Moving Average Exponential
+Invite-only
+One-Sided Gaussian Filter w/ |
+Pullback Trading Tool ALT R1.0
+STD-Filtered, N-Pole Gaussian
+SwingArm ATR Trend Indicator
+RSI [LuxAlgo]
+0
+17
+03:00
+06:00
+09:00
+12:00
+15:00
+18:00
+21
+J
+
+[11.59s frame 02-0011.59s.jpg]
+|
+FluidTrades - SMC Lite
+Inputs
+—>
+Style
+SETTINGS
+TRADING
+Swing High/Low Length
+Supply/Demand Box Width
+History To Keep
+20
+VISUAL SETTINGS
+Show Zig Zag
+Show Price Action Labels
+=
+=
+Supply
+Outline
+aD
+Demand Outline
+BOX
+PO! Label a
+Price Action Label
+Defaults
+| Cancel
+
+[17.38s frame 03-0017.38s.jpg]
+Replay
+Range Filter
+Inputs
+Style
+Visibility
+Source
+Sampling Period 100
+Range Multiplier |
+INPUT VALUES
+Inputs in status line
+SELL
+00
+12:00
+15:00
+18:00
+21:00
+18
+03:00
+06:00
+
+[23.18s frame 04-0023.18s.jpg]
+|
+qa
+Range Filter
+Inputs
+Style
+Visibility
+——_
+—
+@ Range Filter
+Color 0
+@-— ~
+Color
+Color 2
+iv | High Target
+aD
+Low Target
+Bar Color
+Color 0
+Color 1
+Color 2
+Below bar v
+Sell Signal
+Above bar v
+High Target Range
+—
+Cancel
+
+[28.97s frame 05-0028.97s.jpg]
+/
+tegies
+IN,
+shayankm
+4.8
+Attar Explosion
+2.9
+Attar Explosion [LazyBear]
+LazyBear
+Attar Explosion V3 [NHK] -Bollinger - MA.
+traderharikris...
+Attar Explosion and WaveTrend
+gtfalmi
+Attar Explosion by Shizaru
+Shizaru
+485
+Attar Hidden Levels [Loxx]
+loxx
+39€
+loxx
+Attar RSI Levels [Loxx]
+Attar Weekly Pivots [Loxx]
+loxx
+29
+oberon2007
+Attar Explosion [smillal]
+Attar Explosion MTF
+EvoCrypto
+214
+Attar Explosion with TDI
+dubfinder
+2
+Attar Explosion
+kayyatha86
+Attar, GCICO &
+Fibwizzard
+16
+131
+dah Attar Explosion
+turbojdiesel
+15:00
+18:00
+21:00
+18
+03:00
+06:00
+09:00
+12:00
+
+[34.77s frame 06-0034.77s.jpg]
+©
+1
+ZONE
+
+[40.56s frame 07-0040.56s.jpg]
+=
+a
+WATER
+
+[46.36s frame 08-0046.36s.jpg]
+—
+BELOW
+
+[52.15s frame 09-0052.15s.jpg]
+| |
+Ae
+il

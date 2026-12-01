@@ -1,0 +1,170 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0004.64] This just took a clean short, entry to target, and it covered almost the entire move on its own,
+[0004.64–0009.36] one signal. No adjustments needed, entry marks, stop tightened to break even the second it made sense
+[0009.36–0013.92] to, and all three targets ticked off clean. Stick with me, because I'm going to show you the actual
+[0013.92–0017.60] number this thing puts on every single sweep before it decides whether to take the trade,
+[0017.60–0020.96] and near the end, I'll give you the settings tweak for when the market you're watching is
+[0020.96–0024.48] a lot choppier than this one. Head over to Trading View, click Indicators, and search
+[0024.48–0028.48] Mirage Liquidity Sweep Pro. Look for the one by Willy Algo Trader. It drops straight onto
+[0028.48–0033.48] to your chart as an overlay, no separate panel, and it works the same way on gold, on the NASDAQ,
+[0033.48–0034.96] on most major indices.
+[0034.96–0039.04] This isn't a gold-only setup, gold's just the clearest example to show you today.
+[0039.04–0043.76] Most liquidity sweep tools just draw an X, the second a WIC pokes past an old high
+[0043.76–0045.38] or low, and call it a signal.
+[0045.38–0048.92] This one doesn't trust a WIC on its own, it actually grades the sweep, zero to
+[0048.92–0051.32] a hundred, before it lets a trade anywhere near it.
+[0051.32–0054.32] Look at these dotted lines running along the old highs and lows.
+[0054.32–0058.82] Those are labeled BSL and SSL, buy side and sell side liquidity.
+[0058.82–0062.46] Every one of those lines is a swing high or low that's never been touched again.
+[0062.46–0065.86] The market tends to get pulled toward those levels because that's where the resting stop
+[0065.86–0066.86] orders are sitting.
+[0066.86–0070.86] The moment price actually wicks through one of them and then closes back on the other
+[0070.86–0072.14] side, that's the sweep.
+[0072.14–0075.20] You can see it marked with a small X right on the wick.
+[0075.20–0080.48] Sometimes you'll also see two of those levels connected by a line tagged EQH or EQL.
+[0080.48–0084.10] That's this tool spotting near identical highs or lows sitting close together.
+[0084.10–0087.66] Two levels that close together are basically a magnet because every trader looking at that
+[0087.66–0091.90] chart sees the same obvious level, which means a lot of stops are stacked in the same place.
+[0091.90–0094.38] Now here's the part most sweep indicators skip entirely.
+[0094.38–0096.38] Next to a qualifying sweep, you'll see a number.
+[0096.38–0099.70] That's a sweep quality score out of 100, and it's the whole reason this tool isn't
+[0099.70–0102.10] just drawing an X on every random wick.
+[0102.10–0105.22] Most traders open the settings panel, see a volume filter you can toggle on, and
+[0105.22–0108.14] assume that's the main thing deciding whether a sweep counts.
+[0108.14–0109.14] Here's the trap.
+[0109.14–0111.42] Volume only makes up 15% of that score.
+[0111.42–0115.58] The two things actually carrying the most weight are how deep the wick pierced past
+[0115.58–0119.34] the level, and how strongly Price reclaimed it afterward, and between them, those two account
+[0119.34–0120.54] for more than half the score.
+[0120.54–0124.22] In plain terms, a sharp, aggressive stab through the level that snaps straight back
+[0124.22–0128.10] scores far higher than a lazy wick that barely pokes through, no matter what the volume
+[0128.10–0129.10] is doing.
+[0129.10–0131.50] There's a min sweep score setting that filters on this number directly.
+[0131.50–0135.06] Raise it, and you get far fewer sweeps, but the ones that do qualify are the sharp
+[0135.06–0136.06] aggressive kind.
+[0136.06–0139.38] Lower it, and you'll see more sweeps fire, including some of the weaker, slower
+[0139.38–0140.38] ones.
+[0140.38–0142.92] require charge confirmation, and it's on by default.
+[0142.92–0145.54] With it on, a sweep doesn't become a signal by itself.
+[0145.54–0147.42] Price has to actually break a recent bit
+[0147.42–0150.14] of minor structure afterward before the trade fires.
+[0150.14–0152.96] Turn it off, and the trade fires the instant the sweep happens.
+[0152.96–0154.34] On means you wait a little longer,
+[0154.34–0155.66] but you're only trading sweeps
+[0155.66–0157.38] that price has already started confirming.
+[0157.38–0159.06] Off means you're faster into the move,
+[0159.06–0161.22] but you'll take some sweeps that never actually turn.
+[0161.22–0162.86] So here's what actually has to line up.
+[0162.86–0165.18] First, an unswept high or low
+[0165.18–0167.42] needs to get swept within your max sweep distance.
+[0167.42–0169.46] So it can't be some ancient level from months ago.
+[0169.46–0171.70] Second, that sweep needs to clear your min sweep score.
+[0171.70–0173.58] Third, if Chach confirmation is switched on,
+[0173.58–0175.46] price needs to break the recent miner structure
+[0175.46–0176.66] within your confirmation window
+[0176.66–0178.42] or the setup just quietly expires.
+[0178.42–0180.54] And it only ever opens one trade at a time.
+[0180.54–0182.50] If price sweeps both sides on the same candle,
+[0182.50–0184.54] that's treated as a conflict, no clear direction
+[0184.54–0185.58] and nothing fires at all.
+[0185.58–0186.76] One thing worth flagging now
+[0186.76–0188.34] because you'll see it in the trade coming up.
+[0188.34–0189.66] The higher timeframe bias
+[0189.66–0191.46] only ever nudges the score a little.
+[0191.46–0193.06] It doesn't block a trade outright.
+[0193.06–0195.06] So you can genuinely get a long signal
+[0195.06–0197.30] while the bias reads bearish and it can still work.
+[0197.30–0198.14] Keep that in mind
+[0198.14–0201.06] Because that's exactly what happens in the second trade I'm about to show you.
+[0201.06–0203.70] So what does all of that actually look like once a trade's live?
+[0203.70–0205.34] Let's watch it happen, both directions.
+[0205.34–0207.98] Quick thing before we get into both trades properly.
+[0207.98–0211.54] Everything I've just shown you about the score and the confirmation only matters if
+[0211.54–0214.58] you're actually watching the chart the second that sweep completes.
+[0214.58–0217.78] And realistically, half the time, that's while you're asleep at work, or you've
+[0217.78–0219.46] just looked away for 10 minutes.
+[0219.46–0222.86] That's the real gap between understanding a setup and actually being in it.
+[0222.86–0226.74] So more traders are taking a tested strategy like this one and letting it run automatically
+[0226.74–0228.90] on their own account or a prop firm challenge.
+[0228.90–0230.50] So the setup still gets taken
+[0230.50–0231.86] whether they're watching or not.
+[0231.86–0233.10] And you get one-on-one guidance
+[0233.10–0234.70] from X City of London traders
+[0234.70–0236.18] instead of figuring it out alone.
+[0236.18–0238.26] If that's you, there's a short video on the site
+[0238.26–0240.18] that shows exactly how it works.
+[0240.18–0241.26] The link's in the description.
+[0241.26–0242.26] Right, back to the charts.
+[0242.26–0243.98] Back to the short from the start of this video.
+[0243.98–0246.70] Price pushes up, wicks through a buy side liquidity level
+[0246.70–0247.86] and closes back below it.
+[0247.86–0248.70] That's the sweep.
+[0248.70–0250.06] Score comes back high on this one,
+[0250.06–0251.62] comfortably above the min sweep score
+[0251.62–0253.06] and charge confirmation kicks in
+[0253.06–0255.10] once price breaks the minor structure below.
+[0255.10–0257.70] That's when the short label actually prints and the trade opens.
+[0257.70–0260.14] The stop sits just above the wick that took the liquidity.
+[0260.14–0261.94] With a small buffer added on top of that,
+[0261.94–0264.26] so ordinary noise doesn't clip it out early.
+[0264.26–0266.74] From there, targets are set as multiples of that risk.
+[0266.74–0269.30] First target lands at just over one times the risk.
+[0269.30–0271.26] Second at two times, third at three times.
+[0271.26–0272.98] Price drops straight into TP1.
+[0272.98–0275.50] The moment that touches, the stop jumps down to break even.
+[0275.50–0278.22] So from here, this trade genuinely cannot lose money.
+[0278.22–0279.90] Worst case, it just closes flat.
+[0279.90–0282.34] Then TP2 hits, then TP3.
+[0282.34–0283.42] And the trade closes out
+[0283.42–0286.48] having covered the entire drop top to bottom in one signal.
+[0286.48–0288.78] Now the other direction, because a tool that only shows you
+[0288.78–0291.10] the winning side of one market isn't proving anything.
+[0291.10–0293.50] Here, price actually wicks below a sell side level
+[0293.50–0294.90] and snaps straight back above it.
+[0294.90–0297.66] Score comes back solid and notice the higher timeframe bias
+[0297.66–0299.38] on the dashboard is reading bearish
+[0299.38–0300.54] while this fires long.
+[0300.54–0303.26] Like I said earlier, that bias only nudges the score.
+[0303.26–0304.30] It doesn't block the trade
+[0304.30–0306.58] and this one still qualifies and fires.
+[0306.58–0309.10] Entry goes in, stop sits just below the wick
+[0309.10–0310.38] with the same small buffer.
+[0310.38–0311.62] First targets the closest,
+[0311.62–0313.30] second and third stack up above it
+[0313.30–0316.18] at the same one, two, three times risk spacing as before.
+[0316.18–0318.72] TP one hits, stop jumps to break even again,
+[0318.72–0320.20] so the trades risk free from here.
+[0320.20–0321.64] TP two hits next.
+[0321.64–0323.48] Price does pull back hard after that,
+[0323.48–0326.16] right down toward where the stop now sits at break even,
+[0326.16–0328.08] but because that stop already moved up,
+[0328.08–0330.24] the worst that happens here is a flat exit,
+[0330.24–0331.24] not a losing one.
+[0331.24–0333.12] That's the whole point of that break even step.
+[0333.12–0335.24] It turns this move failed into,
+[0335.24–0337.44] this trade just stopped giving anything back.
+[0337.44–0339.12] Before you go, one settings combo.
+[0339.12–0341.36] If you're trading something choppier than what you saw here,
+[0341.36–0344.00] bump your min sweep score up toward the 65 region.
+[0344.00–0346.26] That filters out the weaker slower sweeps
+[0346.26–0348.08] and only leaves you the sharp aggressive ones
+[0348.08–0349.96] that this tool actually scores highest.
+[0349.96–0351.68] And leave Chach confirmation switched on
+[0351.68–0353.88] because in CHOP, waiting for that extra structure break
+[0353.88–0355.36] is what keeps you out of the fake outs.
+[0355.36–0356.80] One honest thing to say plainly,
+[0356.80–0358.32] that win rate on the dashboard
+[0358.32–0360.60] is genuinely tracking what already happened
+[0360.60–0361.56] on this specific chart.
+[0361.56–0363.28] It's not a promise about what happens next,
+[0363.28–0365.48] markets change and a sweep that scores high today
+[0365.48–0366.52] can still fail tomorrow.
+[0366.52–0367.72] This tool grades the setup,
+[0367.72–0368.92] it doesn't remove the risk.
+[0368.92–0370.60] If you're serious about trading like this for real,
+[0370.60–0373.96] With the rules running whether you're at the screen or not, an ex-city of London traders
+[0373.96–0376.84] in your corner, that's exactly what we help traders set up.
+[0376.84–0379.80] There's a short video on the site that walks through how the whole thing works.
+[0379.80–0380.80] The link's right below.
+[0380.80–0381.80] Go and watch it now.
+[0381.80–0383.80] Stay disciplined, keep learning, and I'll see you in the next one.

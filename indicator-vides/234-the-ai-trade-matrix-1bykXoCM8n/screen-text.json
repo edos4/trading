@@ -1,0 +1,401 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "DREAM PR OFIT",
+          "confidence": 0.9502
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9577
+        },
+        {
+          "text": "ORDER BLOCK",
+          "confidence": 0.9652
+        },
+        {
+          "text": "|",
+          "confidence": 0.8769
+        },
+        {
+          "text": "|",
+          "confidence": 0.9301
+        },
+        {
+          "text": "|",
+          "confidence": 0.8739
+        },
+        {
+          "text": "|",
+          "confidence": 0.6317
+        },
+        {
+          "text": "|",
+          "confidence": 0.9623
+        },
+        {
+          "text": "|",
+          "confidence": 0.5851
+        },
+        {
+          "text": "|",
+          "confidence": 0.7457
+        },
+        {
+          "text": "|",
+          "confidence": 0.9027
+        }
+      ]
+    },
+    {
+      "seconds": 0.7,
+      "frame": "01-0000.70s.jpg",
+      "lines": [
+        {
+          "text": "DREAM PR OFIT",
+          "confidence": 0.9502
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9577
+        },
+        {
+          "text": "ORDER BLOCK",
+          "confidence": 0.9652
+        },
+        {
+          "text": "|",
+          "confidence": 0.8769
+        },
+        {
+          "text": "|",
+          "confidence": 0.9301
+        },
+        {
+          "text": "|",
+          "confidence": 0.8739
+        },
+        {
+          "text": "|",
+          "confidence": 0.6317
+        },
+        {
+          "text": "|",
+          "confidence": 0.9623
+        },
+        {
+          "text": "|",
+          "confidence": 0.5851
+        },
+        {
+          "text": "|",
+          "confidence": 0.7457
+        },
+        {
+          "text": "|",
+          "confidence": 0.9027
+        }
+      ]
+    },
+    {
+      "seconds": 1.4,
+      "frame": "02-0001.40s.jpg",
+      "lines": [
+        {
+          "text": "DREAM PROFIT",
+          "confidence": 0.9571
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9569
+        },
+        {
+          "text": "| |",
+          "confidence": 0.8872
+        },
+        {
+          "text": "|",
+          "confidence": 0.7677
+        },
+        {
+          "text": "|",
+          "confidence": 0.9024
+        },
+        {
+          "text": "|",
+          "confidence": 0.8479
+        },
+        {
+          "text": "| |",
+          "confidence": 0.8165
+        },
+        {
+          "text": "|",
+          "confidence": 0.7985
+        },
+        {
+          "text": "|",
+          "confidence": 0.8498
+        },
+        {
+          "text": "| |",
+          "confidence": 0.7142
+        },
+        {
+          "text": "|",
+          "confidence": 0.8754
+        },
+        {
+          "text": "|",
+          "confidence": 0.6703
+        },
+        {
+          "text": "|",
+          "confidence": 0.9071
+        }
+      ]
+    },
+    {
+      "seconds": 2.09,
+      "frame": "03-0002.09s.jpg",
+      "lines": [
+        {
+          "text": "DREAM PR OFIT",
+          "confidence": 0.9463
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9577
+        },
+        {
+          "text": "|",
+          "confidence": 0.6553
+        },
+        {
+          "text": "| |",
+          "confidence": 0.8113
+        },
+        {
+          "text": "|",
+          "confidence": 0.8537
+        },
+        {
+          "text": "|",
+          "confidence": 0.6951
+        },
+        {
+          "text": "|",
+          "confidence": 0.7902
+        },
+        {
+          "text": "|",
+          "confidence": 0.8874
+        },
+        {
+          "text": "|",
+          "confidence": 0.789
+        }
+      ]
+    },
+    {
+      "seconds": 2.79,
+      "frame": "04-0002.79s.jpg",
+      "lines": [
+        {
+          "text": "DREAM PR OFIT",
+          "confidence": 0.9497
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9551
+        },
+        {
+          "text": "|",
+          "confidence": 0.6713
+        },
+        {
+          "text": "| |",
+          "confidence": 0.834
+        },
+        {
+          "text": "|",
+          "confidence": 0.8708
+        },
+        {
+          "text": "\\",
+          "confidence": 0.5684
+        },
+        {
+          "text": "|",
+          "confidence": 0.6951
+        },
+        {
+          "text": "|",
+          "confidence": 0.7902
+        },
+        {
+          "text": "|",
+          "confidence": 0.9131
+        },
+        {
+          "text": "|",
+          "confidence": 0.789
+        }
+      ]
+    },
+    {
+      "seconds": 3.49,
+      "frame": "05-0003.49s.jpg",
+      "lines": [
+        {
+          "text": "DREAM PROFIT",
+          "confidence": 0.9612
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9596
+        },
+        {
+          "text": "| |",
+          "confidence": 0.8543
+        },
+        {
+          "text": "|",
+          "confidence": 0.8932
+        },
+        {
+          "text": "|",
+          "confidence": 0.5751
+        },
+        {
+          "text": "|",
+          "confidence": 0.8403
+        },
+        {
+          "text": "|",
+          "confidence": 0.6746
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6562
+        },
+        {
+          "text": "|",
+          "confidence": 0.8151
+        },
+        {
+          "text": "|",
+          "confidence": 0.6788
+        },
+        {
+          "text": "|",
+          "confidence": 0.8824
+        }
+      ]
+    },
+    {
+      "seconds": 4.19,
+      "frame": "06-0004.19s.jpg",
+      "lines": [
+        {
+          "text": "DREAM PROFIT",
+          "confidence": 0.9612
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9596
+        },
+        {
+          "text": "| |",
+          "confidence": 0.8543
+        },
+        {
+          "text": "|",
+          "confidence": 0.8932
+        },
+        {
+          "text": "|",
+          "confidence": 0.5751
+        },
+        {
+          "text": "|",
+          "confidence": 0.83
+        },
+        {
+          "text": "|",
+          "confidence": 0.6746
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6562
+        },
+        {
+          "text": "| |",
+          "confidence": 0.7088
+        },
+        {
+          "text": "|",
+          "confidence": 0.6788
+        },
+        {
+          "text": "|",
+          "confidence": 0.8824
+        }
+      ]
+    },
+    {
+      "seconds": 4.88,
+      "frame": "07-0004.88s.jpg",
+      "lines": [
+        {
+          "text": "DREAM PROFIT",
+          "confidence": 0.9612
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9596
+        },
+        {
+          "text": "| |",
+          "confidence": 0.8543
+        },
+        {
+          "text": "|",
+          "confidence": 0.8932
+        },
+        {
+          "text": "|",
+          "confidence": 0.5751
+        },
+        {
+          "text": "|",
+          "confidence": 0.83
+        },
+        {
+          "text": "|",
+          "confidence": 0.6746
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6562
+        },
+        {
+          "text": "| |",
+          "confidence": 0.7088
+        },
+        {
+          "text": "|",
+          "confidence": 0.6788
+        },
+        {
+          "text": "|",
+          "confidence": 0.8824
+        }
+      ]
+    }
+  ]
+}

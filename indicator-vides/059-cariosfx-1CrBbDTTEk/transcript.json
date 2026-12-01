@@ -1,0 +1,66 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:01:46.870035+00:00",
+  "language": "en",
+  "language_probability": 0.9930500984191895,
+  "duration": 29.2325,
+  "segments": [
+    {
+      "start": 0.18,
+      "end": 2.18,
+      "text": "Break of structure.",
+      "avg_logprob": -0.209,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 2.18,
+      "end": 4.18,
+      "text": "Liquidity sweep.",
+      "avg_logprob": -0.209,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 4.18,
+      "end": 9.98,
+      "text": "Point of interest.",
+      "avg_logprob": -0.209,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 9.98,
+      "end": 11.98,
+      "text": "Inducement.",
+      "avg_logprob": -0.209,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 11.98,
+      "end": 13.98,
+      "text": "Five-minute time frame.",
+      "avg_logprob": -0.209,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 13.98,
+      "end": 15.98,
+      "text": "Point of interest.",
+      "avg_logprob": -0.209,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 15.98,
+      "end": 17.98,
+      "text": "Byside liquidity.",
+      "avg_logprob": -0.209,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 17.98,
+      "end": 29.02,
+      "text": "We enter the trade from the point of interest, with our target set at the Byside liquidity, or for more breakdowns.",
+      "avg_logprob": -0.209,
+      "no_speech_prob": 0.045
+    }
+  ]
+}

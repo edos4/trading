@@ -1,0 +1,1312 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:13:18.706179+00:00",
+  "language": "en",
+  "language_probability": 0.9990108013153076,
+  "duration": 533.6191875,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.36,
+      "text": "Trend indicators fail at the exact moment you need them the most. Moving averages lag behind price.",
+      "avg_logprob": -0.078,
+      "no_speech_prob": 0.061
+    },
+    {
+      "start": 5.36,
+      "end": 10.32,
+      "text": "RSI doesn't tell you trend direction. Bolinger bands give false breakouts in choppy markets.",
+      "avg_logprob": -0.078,
+      "no_speech_prob": 0.061
+    },
+    {
+      "start": 10.32,
+      "end": 14.64,
+      "text": "And as a result, you enter too late or exit too early, missing the biggest moves.",
+      "avg_logprob": -0.078,
+      "no_speech_prob": 0.061
+    },
+    {
+      "start": 14.64,
+      "end": 18.72,
+      "text": "But what if there was one indicator that could solve all these problems at once?",
+      "avg_logprob": -0.078,
+      "no_speech_prob": 0.061
+    },
+    {
+      "start": 18.72,
+      "end": 24.8,
+      "text": "After testing over 1,200 indicators across every market condition for nearly a decade,",
+      "avg_logprob": -0.078,
+      "no_speech_prob": 0.061
+    },
+    {
+      "start": 24.8,
+      "end": 29.28,
+      "text": "I've discovered the single indicator that predicts both the direction and speed of trends",
+      "avg_logprob": -0.078,
+      "no_speech_prob": 0.061
+    },
+    {
+      "start": 29.28,
+      "end": 33.36,
+      "text": "with mathematical precision. And today, I'll reveal this indicator to you. The settings for",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.046
+    },
+    {
+      "start": 33.36,
+      "end": 38.64,
+      "text": "maximum accuracy and three powerful strategies to extract profits consistently. Let's get into it.",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.046
+    },
+    {
+      "start": 38.64,
+      "end": 42.64,
+      "text": "First, head over to Trading View and pull up any chart you want. I'm using the 15-minute",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.046
+    },
+    {
+      "start": 42.64,
+      "end": 47.36,
+      "text": "time frame on the pound yen, but this works on any market, any time frame. Click on Indicators and",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.046
+    },
+    {
+      "start": 47.36,
+      "end": 51.84,
+      "text": "type in Trend Speed Analyzer. Make sure you select the one by Zyreman. Now, this isn't",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.046
+    },
+    {
+      "start": 51.84,
+      "end": 55.68,
+      "text": "your regular trend indicator that just shows direction. This system predicts both the",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.046
+    },
+    {
+      "start": 55.68,
+      "end": 57.76,
+      "text": "the direction and speed of trends",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 57.76,
+      "end": 60.08,
+      "text": "using dynamic moving average technology",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 60.08,
+      "end": 61.48,
+      "text": "with an accelerator factor.",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 61.48,
+      "end": 63.36,
+      "text": "Unlike most indicators that show you",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 63.36,
+      "end": 64.76,
+      "text": "what has already happened.",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 64.76,
+      "end": 66.76,
+      "text": "This one shows you what's about to happen",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 66.76,
+      "end": 68.32,
+      "text": "and how fast it'll develop.",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 68.32,
+      "end": 70.4,
+      "text": "Let me show you what makes it so powerful.",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 70.4,
+      "end": 72.56,
+      "text": "You've got three key components working together",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 72.56,
+      "end": 73.52,
+      "text": "in perfect harmony.",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 73.52,
+      "end": 75.2,
+      "text": "First is the dynamic trend line",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 75.2,
+      "end": 77.24,
+      "text": "overlaid directly on your price chart",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 77.24,
+      "end": 79.48,
+      "text": "that changes color from green for bullish",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 79.48,
+      "end": 81.0,
+      "text": "to red for bearish trends.",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 81.0,
+      "end": 83.04,
+      "text": "But unlike traditional moving averages,",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 83.04,
+      "end": 84.84,
+      "text": "this line adapts its sensitivity",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 84.84,
+      "end": 86.12,
+      "text": "based on market conditions",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.031
+    },
+    {
+      "start": 86.12,
+      "end": 88.16,
+      "text": "using the accelerator factor technology.",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.031
+    },
+    {
+      "start": 88.16,
+      "end": 90.46,
+      "text": "Second, you'll see the speed histogram at the bottom",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.031
+    },
+    {
+      "start": 90.46,
+      "end": 91.94,
+      "text": "that measures the acceleration",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.031
+    },
+    {
+      "start": 91.94,
+      "end": 94.3,
+      "text": "and deceleration of price in real time.",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.031
+    },
+    {
+      "start": 94.3,
+      "end": 95.58,
+      "text": "When these bars grow taller",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.031
+    },
+    {
+      "start": 95.58,
+      "end": 97.34,
+      "text": "and move further from the zero line,",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.031
+    },
+    {
+      "start": 97.34,
+      "end": 99.22,
+      "text": "it indicates momentum is accelerating.",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.031
+    },
+    {
+      "start": 99.22,
+      "end": 100.0,
+      "text": "And when they shrink,",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.031
+    },
+    {
+      "start": 100.0,
+      "end": 102.02,
+      "text": "it signals momentum is fading fast.",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.031
+    },
+    {
+      "start": 102.02,
+      "end": 104.3,
+      "text": "Third is the information table in the top right",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.031
+    },
+    {
+      "start": 104.3,
+      "end": 105.9,
+      "text": "that shows you precise measurements",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.031
+    },
+    {
+      "start": 105.9,
+      "end": 107.1,
+      "text": "of the current market wave",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.031
+    },
+    {
+      "start": 107.1,
+      "end": 108.68,
+      "text": "compared to historical patterns.",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.031
+    },
+    {
+      "start": 108.68,
+      "end": 110.68,
+      "text": "This gives you wave analysis data,",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.031
+    },
+    {
+      "start": 110.68,
+      "end": 112.72,
+      "text": "including average wave, max wave,",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.031
+    },
+    {
+      "start": 112.72,
+      "end": 115.4,
+      "text": "current wave ratio, and dominance metrics.",
+      "avg_logprob": -0.149,
+      "no_speech_prob": 0.113
+    },
+    {
+      "start": 115.4,
+      "end": 119.84,
+      "text": "This 3D view of market momentum gives you the ability to predict not just where price is",
+      "avg_logprob": -0.149,
+      "no_speech_prob": 0.113
+    },
+    {
+      "start": 119.84,
+      "end": 123.88,
+      "text": "going but how fast it will get there, something no other indicator provides.",
+      "avg_logprob": -0.149,
+      "no_speech_prob": 0.113
+    },
+    {
+      "start": 123.88,
+      "end": 128.1,
+      "text": "Now, while this indicator is powerful, most traders struggle with two things, finding",
+      "avg_logprob": -0.149,
+      "no_speech_prob": 0.113
+    },
+    {
+      "start": 128.1,
+      "end": 132.4,
+      "text": "time to properly test it and turning signals into consistent profits.",
+      "avg_logprob": -0.149,
+      "no_speech_prob": 0.113
+    },
+    {
+      "start": 132.4,
+      "end": 135.16,
+      "text": "That's exactly why I created something even better.",
+      "avg_logprob": -0.149,
+      "no_speech_prob": 0.113
+    },
+    {
+      "start": 135.16,
+      "end": 138.12,
+      "text": "I've taken strategies like this and automated them completely.",
+      "avg_logprob": -0.149,
+      "no_speech_prob": 0.113
+    },
+    {
+      "start": 138.12,
+      "end": 141.16,
+      "text": "The same systems that generate results like this for our community.",
+      "avg_logprob": -0.149,
+      "no_speech_prob": 0.113
+    },
+    {
+      "start": 141.16,
+      "end": 146.68,
+      "text": "Now running 24-7 without you watching charts, over 500 plus traders are already using these",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.088
+    },
+    {
+      "start": 146.68,
+      "end": 152.88,
+      "text": "exact automated setups, like Marion who made $10,000 in 10 days being a full-time chef,",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.088
+    },
+    {
+      "start": 152.88,
+      "end": 154.96,
+      "text": "or Ethan who got funded 3 times.",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.088
+    },
+    {
+      "start": 154.96,
+      "end": 159.28,
+      "text": "I'm opening just 50 spots this month, not to limit you, but because I personally guide",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.088
+    },
+    {
+      "start": 159.28,
+      "end": 161.4,
+      "text": "every new member to ensure results.",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.088
+    },
+    {
+      "start": 161.4,
+      "end": 163.2,
+      "text": "Click below before spots fill up.",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.088
+    },
+    {
+      "start": 163.2,
+      "end": 164.56,
+      "text": "Now back to the charts.",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.088
+    },
+    {
+      "start": 164.56,
+      "end": 168.64,
+      "text": "Before I show you how to use this indicator, let's get your settings right for this indicator.",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.088
+    },
+    {
+      "start": 168.64,
+      "end": 171.04,
+      "text": "Double click on the indicator to access the settings panel.",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.088
+    },
+    {
+      "start": 171.04,
+      "end": 174.76,
+      "text": "The default parameter for maximum length is set to 50, but I've found that increasing",
+      "avg_logprob": -0.088,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 174.76,
+      "end": 179.72,
+      "text": "it to 150 gives you much more stable speed predictions, as this makes the trend line less",
+      "avg_logprob": -0.088,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 179.72,
+      "end": 184.58,
+      "text": "reactive to minor fluctuations while maintaining responsiveness to genuine momentum shifts.",
+      "avg_logprob": -0.088,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 184.58,
+      "end": 189.4,
+      "text": "The accelerator multiplier, which is set to 5.0 by default, works for most markets.",
+      "avg_logprob": -0.088,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 189.4,
+      "end": 193.16,
+      "text": "After that, set your lookback period to 100 for the wave calculations.",
+      "avg_logprob": -0.088,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 193.16,
+      "end": 197.48,
+      "text": "This gives the algorithm enough historical context to accurately compare current momentum",
+      "avg_logprob": -0.088,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 197.48,
+      "end": 200.76,
+      "text": "against past patterns without including outdated information.",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 200.76,
+      "end": 202.68,
+      "text": "Make sure to enable the table option.",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 202.68,
+      "end": 206.56,
+      "text": "This is non-negotiable because it displays the real-time speed metrics that make this",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 206.56,
+      "end": 208.16,
+      "text": "indicator so powerful.",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 208.16,
+      "end": 212.84,
+      "text": "The collection period should stay at 100 as this defines how many bars are used to normalize",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 212.84,
+      "end": 217.68,
+      "text": "the speed values to ensure accurate momentum comparisons across different market conditions.",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 217.68,
+      "end": 221.68,
+      "text": "Now let me show you how to transform this trend speed analysis from a simple tool into",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 221.68,
+      "end": 226.16,
+      "text": "a complete trading approach that predicts both direction and momentum with absolute",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 226.16,
+      "end": 227.16,
+      "text": "precision.",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 227.16,
+      "end": 231.56,
+      "text": "Entry 1 is the dynamic trend following the dynamic trend line you see here does something",
+      "avg_logprob": -0.083,
+      "no_speech_prob": 0.084
+    },
+    {
+      "start": 231.56,
+      "end": 234.26,
+      "text": "that no other trend indicator is able to achieve.",
+      "avg_logprob": -0.083,
+      "no_speech_prob": 0.084
+    },
+    {
+      "start": 234.26,
+      "end": 238.86,
+      "text": "It adapts to market volatility in real time, while measuring the actual speed of institutional",
+      "avg_logprob": -0.083,
+      "no_speech_prob": 0.084
+    },
+    {
+      "start": 238.86,
+      "end": 239.86,
+      "text": "money flow.",
+      "avg_logprob": -0.083,
+      "no_speech_prob": 0.084
+    },
+    {
+      "start": 239.86,
+      "end": 243.36,
+      "text": "For long entries, you want to see the dynamic trend line turn green with price trading",
+      "avg_logprob": -0.083,
+      "no_speech_prob": 0.084
+    },
+    {
+      "start": 243.36,
+      "end": 244.36,
+      "text": "above it.",
+      "avg_logprob": -0.083,
+      "no_speech_prob": 0.084
+    },
+    {
+      "start": 244.36,
+      "end": 247.6,
+      "text": "Then, you want to wait for price to pull back to the line and show a rejection",
+      "avg_logprob": -0.083,
+      "no_speech_prob": 0.084
+    },
+    {
+      "start": 247.6,
+      "end": 248.96,
+      "text": "with a bullish candle.",
+      "avg_logprob": -0.083,
+      "no_speech_prob": 0.084
+    },
+    {
+      "start": 248.96,
+      "end": 253.28,
+      "text": "This line acts as dynamic support in uptrends and resistance in downtrends, giving you",
+      "avg_logprob": -0.083,
+      "no_speech_prob": 0.084
+    },
+    {
+      "start": 253.28,
+      "end": 257.28,
+      "text": "precise entry points with minimal risk, but the speed histogram at the bottom is where",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.034
+    },
+    {
+      "start": 257.28,
+      "end": 259.24,
+      "text": "the speed analysis becomes critical.",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.034
+    },
+    {
+      "start": 259.24,
+      "end": 263.36,
+      "text": "When the histogram bars grow taller and move further away from the zero line, it's a signal",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.034
+    },
+    {
+      "start": 263.36,
+      "end": 265.56,
+      "text": "that the market momentum is accelerating.",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.034
+    },
+    {
+      "start": 265.56,
+      "end": 270.28,
+      "text": "This combination of direction and speed gives you what I call institutional confirmation.",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.034
+    },
+    {
+      "start": 270.28,
+      "end": 274.48,
+      "text": "So when the dynamic trend line is green with price above it, and the histogram shows",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.034
+    },
+    {
+      "start": 274.48,
+      "end": 280.36,
+      "text": "tall growing green bars, that's institutional money flowing in with force.",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.034
+    },
+    {
+      "start": 280.36,
+      "end": 284.8,
+      "text": "For short entries, wait for the line to turn red with price below it, then enter when price",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 284.8,
+      "end": 289.76,
+      "text": "rallies to test the line from below and shows a bearish rejection, confirmed by red histogram",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 289.76,
+      "end": 295.55,
+      "text": "bars showing accelerating downward momentum.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 295.55,
+      "end": 298.31,
+      "text": "Strategy 2 is the speed based momentum trading.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 298.31,
+      "end": 302.71,
+      "text": "This speed histogram we saw earlier doesn't just show momentum like a typical oscillator,",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 302.71,
+      "end": 307.03,
+      "text": "it actually measures the acceleration and deceleration of price in real time using",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 307.03,
+      "end": 308.99,
+      "text": "the wave analysis calculations.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 308.99,
+      "end": 312.87,
+      "text": "Now when you're in a strong uptrend with tall green histogram bars and suddenly you",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 312.87,
+      "end": 316.47,
+      "text": "see a bar that's significantly smaller than the previous one, that's your early warning",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 316.47,
+      "end": 317.47,
+      "text": "system.",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 317.47,
+      "end": 320.91,
+      "text": "It means momentum is fading fast and smart money might be preparing to exit.",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 320.91,
+      "end": 325.23,
+      "text": "And if the next bar turns red, that's your confirmation of a potential reversal, a signal",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 325.23,
+      "end": 327.47,
+      "text": "to exit your long positions immediately.",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 327.47,
+      "end": 331.43,
+      "text": "The beauty of this approach is how it uses the current wave ratio calculations to compare",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 331.43,
+      "end": 333.75,
+      "text": "present momentum against historical patterns.",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 333.75,
+      "end": 337.91,
+      "text": "So when the average wave ratio exceeds 1.0, it indicates the current momentum",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 337.91,
+      "end": 339.79,
+      "text": "is stronger than historical averages,",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 339.79,
+      "end": 342.35,
+      "text": "suggesting the trend is gaining institutional strength.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 342.35,
+      "end": 344.75,
+      "text": "But when the max wave ratio shows the current wave",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 344.75,
+      "end": 346.51,
+      "text": "exceeds previous peak movements,",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 346.51,
+      "end": 348.51,
+      "text": "you're looking at potential breakout conditions",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 348.51,
+      "end": 350.35,
+      "text": "that can generate explosive profits.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 350.35,
+      "end": 352.33,
+      "text": "Strategy three and the most powerful",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 352.33,
+      "end": 354.71,
+      "text": "is the multi-time frame speed analysis.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 354.71,
+      "end": 356.95,
+      "text": "The application combines the dominance metrics",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 356.95,
+      "end": 358.83,
+      "text": "with multi-time frame wave analysis",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 358.83,
+      "end": 361.19,
+      "text": "to create a comprehensive speed prediction system.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 361.19,
+      "end": 362.75,
+      "text": "The dominance calculations reveal",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 362.75,
+      "end": 365.07,
+      "text": "whether bulls or bears have controlled the market",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 365.07,
+      "end": 366.37,
+      "text": "during the look back period.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 366.37,
+      "end": 368.17,
+      "text": "Average dominance, on the other hand,",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 368.17,
+      "end": 371.01,
+      "text": "compares the net difference between average bullish",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 371.01,
+      "end": 372.49,
+      "text": "and bearish wave sizes.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 372.49,
+      "end": 374.69,
+      "text": "While max dominance highlights which side",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 374.69,
+      "end": 376.45,
+      "text": "had the stronger individual waves,",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 376.45,
+      "end": 379.29,
+      "text": "which signals key power shifts in market dynamics.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 379.29,
+      "end": 381.53,
+      "text": "Positive values suggest bullish dominance,",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 381.53,
+      "end": 383.69,
+      "text": "while negative values point to bearish control.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 383.69,
+      "end": 384.73,
+      "text": "But here's a pro tip.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 384.73,
+      "end": 387.53,
+      "text": "When you see the average dominance above 1.5",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 387.53,
+      "end": 389.97,
+      "text": "combined with accelerating speed histogram bars,",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 389.97,
+      "end": 391.51,
+      "text": "you're witnessing the perfect storm",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 391.51,
+      "end": 392.81,
+      "text": "for trend continuation.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 392.81,
+      "end": 394.57,
+      "text": "This is where the biggest moves happen",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 394.57,
+      "end": 396.55,
+      "text": "because you have both directional dominance",
+      "avg_logprob": -0.075,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 396.55,
+      "end": 398.09,
+      "text": "and accelerating momentum.",
+      "avg_logprob": -0.075,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 398.09,
+      "end": 399.69,
+      "text": "For the highest probability trades,",
+      "avg_logprob": -0.075,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 399.69,
+      "end": 401.13,
+      "text": "wait for the current wave ratio",
+      "avg_logprob": -0.075,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 401.13,
+      "end": 402.77,
+      "text": "to exceed historical maximums",
+      "avg_logprob": -0.075,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 402.77,
+      "end": 405.63,
+      "text": "while dominance metrics confirm institutional commitment.",
+      "avg_logprob": -0.075,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 405.63,
+      "end": 408.37,
+      "text": "These setups often lead to the most explosive moves",
+      "avg_logprob": -0.075,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 408.37,
+      "end": 410.57,
+      "text": "because you're catching institutional positioning",
+      "avg_logprob": -0.075,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 410.57,
+      "end": 413.49,
+      "text": "right as momentum accelerates beyond normal parameters.",
+      "avg_logprob": -0.075,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 413.49,
+      "end": 415.53,
+      "text": "Now here's what separates profitable traders",
+      "avg_logprob": -0.075,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 415.53,
+      "end": 417.53,
+      "text": "from everyone else watching this video.",
+      "avg_logprob": -0.075,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 417.53,
+      "end": 419.97,
+      "text": "You can master every strategy I just showed you",
+      "avg_logprob": -0.075,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 419.97,
+      "end": 422.61,
+      "text": "but if you're manually watching charts 12 hours a day",
+      "avg_logprob": -0.075,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 422.61,
+      "end": 424.29,
+      "text": "you'll burn out before you get rich.",
+      "avg_logprob": -0.075,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 424.29,
+      "end": 425.97,
+      "text": "That's why I automate everything.",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 425.97,
+      "end": 428.21,
+      "text": "Entries, exits, and risk management.",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 428.21,
+      "end": 430.77,
+      "text": "Our community uses these same proven setups.",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 430.77,
+      "end": 433.13,
+      "text": "Link below to see the live performance results",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 433.13,
+      "end": 434.77,
+      "text": "and back test data for yourself.",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 434.77,
+      "end": 436.93,
+      "text": "Now, different markets require different settings",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 436.93,
+      "end": 437.89,
+      "text": "for the best results.",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 437.89,
+      "end": 440.73,
+      "text": "For forex pairs, especially majors like Eresty",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 440.73,
+      "end": 444.13,
+      "text": "and GBPUSD, set maximum length to 150",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 444.13,
+      "end": 446.77,
+      "text": "and accelerator multiplier to 0.02.",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 446.77,
+      "end": 448.45,
+      "text": "These settings filter out the noise",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 448.45,
+      "end": 449.93,
+      "text": "from central bank interventions",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 449.93,
+      "end": 452.49,
+      "text": "while catching real institutional momentum shifts.",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 452.49,
+      "end": 456.69,
+      "text": "The longer maximum length ensures you're not getting whipsawed by session manipulation,",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 456.69,
+      "end": 461.65,
+      "text": "while the reduced accelerator factor prevents false signals during London and New York overlaps.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 461.65,
+      "end": 465.29,
+      "text": "Focus on the speed histogram during major session openings when institutional flow is",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 465.29,
+      "end": 466.29,
+      "text": "at its peak.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 466.29,
+      "end": 471.69,
+      "text": "For crypto, increase your accelerator multiplier to 0.03 and reduce maximum length to 100.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 471.69,
+      "end": 476.15,
+      "text": "Crypto cycles move faster, with less relevant long-term context than traditional markets.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 476.15,
+      "end": 479.65,
+      "text": "The collection period should be reduced to 80 to capture the rapid momentum shifts",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 479.65,
+      "end": 480.73,
+      "text": "common with crypto.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 480.73,
+      "end": 485.83,
+      "text": "Pay special attention to the dominance metrics, because when max dominance exceeds 3.0 combined",
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.049
+    },
+    {
+      "start": 485.83,
+      "end": 489.95,
+      "text": "with accelerating speedbars, you're often seeing the beginning of those legendary crypto",
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.049
+    },
+    {
+      "start": 489.95,
+      "end": 490.95,
+      "text": "runs.",
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.049
+    },
+    {
+      "start": 490.95,
+      "end": 495.99,
+      "text": "For gold, set maximum length to 200 and accelerator factor to 0.015.",
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.049
+    },
+    {
+      "start": 495.99,
+      "end": 500.43,
+      "text": "Gold has unique patterns that require more historical context to avoid notorious false",
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.049
+    },
+    {
+      "start": 500.43,
+      "end": 501.43,
+      "text": "breakouts.",
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.049
+    },
+    {
+      "start": 501.43,
+      "end": 505.91,
+      "text": "The longer maximum length smooths out intraday manipulation, while the conservative accelerator",
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.049
+    },
+    {
+      "start": 505.91,
+      "end": 509.19,
+      "text": "factor prevents premature signals during sideways periods.",
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.049
+    },
+    {
+      "start": 509.19,
+      "end": 512.91,
+      "text": "Fight for dominance readings above 2.0 before taking major positions.",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 512.91,
+      "end": 518.95,
+      "text": "For stocks, keep maximum length at 150, but reduce accelerator factor to 0.01.",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 518.95,
+      "end": 523.15,
+      "text": "Stocks trend more consistently with fewer false reversals, so slower adaptation prevents",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 523.15,
+      "end": 525.59,
+      "text": "premature exits during normal pullbacks.",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 525.59,
+      "end": 530.55,
+      "text": "Bump the look-back period to 120 to account for increased algorithmic activity during",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 530.55,
+      "end": 531.55,
+      "text": "earning seasons.",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 531.55,
+      "end": 533.51,
+      "text": "Thanks for watching, and I'll see you in the next one.",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.019
+    }
+  ]
+}

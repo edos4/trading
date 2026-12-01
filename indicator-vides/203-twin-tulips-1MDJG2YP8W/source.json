@@ -1,0 +1,24 @@
+{
+  "index": 203,
+  "creator": "Twin Tulips-",
+  "url": "https://www.facebook.com/share/v/1MDJG2YP8W/",
+  "group": "9:03 AM (6)",
+  "directory": "203-twin-tulips-1MDJG2YP8W",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:11:26.290411+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 572200,
+    "sha256": "b31d7778bc48b2492b31c0b30bf0bb8c86f0f181220caec9e5968035278f76a4",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:11:30.515560+00:00"
+  },
+  "title": "50 reactions · 3 comments | This Strategy Made Me 7 Figures 👀 I didn’t get there by chasing every trade or constantly switching strategies. Market Structure → Liquidity → Confirmation → Execution → Risk Management Want to learn the strategy? Comment “STRATEGY” and I’ll DM it to you. #Trading #SMC #Forex #DayTrading | Twin Tulips-",
+  "video_id": "3641753032667324",
+  "duration": 24.008,
+  "resolved_url": "https://m.facebook.com/watch/?v=3641753032667324&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.290877+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text, and saved caption; no useful spoken rule set"
+}

@@ -1,0 +1,34 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0004.56] Trading view does not want you to know about this skill and it's super easy to install.
+[0004.56–0008.32] All you have to do is install this skill into whatever AI you're using.
+[0008.32–0010.28] Claw GPT grok doesn't matter.
+[0010.32–0011.52] And then you call upon it.
+[0011.52–0013.40] It's called the strategy creator skill.
+[0013.44–0018.24] This lets you use whatever AI you already use to build trading strategies, back
+[0018.24–0022.28] test them, and then even automate them without touching a line of code,
+[0022.36–0026.72] without having to worry about training view alerts, repainting any of that.
+[0026.76–0028.28] So you're in this site alpha insider,
+[0028.28–0030.80] then you go to the agent skills under their API docs,
+[0030.80–0033.68] then copy the page or grab the URL, paste it into AI,
+[0033.68–0037.04] then ask the skill to help you build a trading strategy
+[0037.04–0038.88] and literally tell it whatever you want.
+[0038.88–0040.76] It's going to then grill you with questions
+[0040.76–0042.40] and those questions are gonna build out
+[0042.40–0043.64] the logic for the strategy.
+[0043.64–0044.92] Then it'll give you a back test
+[0044.92–0046.40] if it hasn't updated to do so.
+[0046.40–0048.06] Then it creates an automation through AI
+[0048.06–0050.24] and sends all of the trades through here
+[0050.24–0051.16] when they fire.
+[0051.16–0053.00] This way you don't have to manually do anything.
+[0053.00–0054.36] Then all you do is go up to the top,
+[0054.36–0055.68] click on the auto trade button,
+[0055.68–0057.36] go ahead and connect to a verified broker
+[0057.36–0059.24] or add it to an existing trading bot,
+[0059.24–0061.40] then watch as it places those trades for you
+[0061.40–0062.52] without you having to do anything.
+[0062.52–0064.14] If you want the full walkthrough video
+[0064.14–0066.04] where I go over every step of the process,
+[0066.04–0067.04] installing the skills,
+[0067.04–0068.44] you having the strategy done,
+[0068.44–0070.64] comment the word video and I can send it over.

@@ -1,0 +1,449 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+3m 5m 15m th
+ao)
+e
+US 100 Cash CFD-FX
+013081.35 H13083.35 L13074.84 C13076.22
+{| 13076.22 | 190 | 13078.12 |
+Indicators, Metrics & Strategies
+I
+Q
+=
+*All Candlestick Patterns*
+My scripts
+3 Line Strike [TTF]
+Any Oscillator Underlay [TTF]
+Financials
+4
+ATR Bands
+Community Scripts
+Brute Force v2 [TTF] &
+%& Daily High/Low
+Invite-only scripts
+DeLorean Indicator [TTF] @
+FX Market Sessions
+Happy Trail [TTF]
+Hull Suite
+%& Smoothed Moving Average
+StairMaster Indicator [TTF] &
+%& STC Indicator - A Better MACD [SHK]
+W Stochastic RS!
+V7
+oo
+Ao O
+1D 5D 1M 3M
+6M
+YTD 5Y All
+10:39:05 (UTC+2)
+Stock Screener ~
+Pine Editor
+Strategy Tester
+Trading Panel
+
+[3.13s frame 01-0003.13s.jpg]
+v
+1m 3m 5m 15m th ~
+ad)
+e
+B
+US 100 Cash CFD-FX
+013081.35 H13083.35 L13074.84 C13076.35
+| 13075.72 | 190 | 13077.62 |
+Indicators, Metrics & Strategies
+Q
+I
+=
+“All Candlestick Patterns*
+My scripts
+3 Line Strike [TTF]
+Any Oscillator Underlay [TTF]
+Financials
+ATR Bands
+W
+Community Scripts
+Brute Force v2 [TTF] &
+Daily High/Low
+(ay Invite-only scripts
+DeLorean Indicator [TTF] &
+Happy Trail [TTF] &
+Hull Suite
+Smoothed Moving Average
+& StairMaster Indicator [TTF] &
+STC Indicator - A Better MACD [SHK]
+Stochastic RS!
+V7
+—
+—
+o—
+Ao O
+—
+1D 5D 1M 3M
+6M
+YTD 5Y All
+10:39:08 (UTC+2)
+Stock Screener ~
+Pine Editor
+Strategy Tester
+Trading Panel
+
+[6.26s frame 02-0006.26s.jpg]
+| 1m 3m 5m 15m th 4hD
+~
+ao
+e
+Indicators, Metrics & Strategies
+US 100 Cash CFD-FX
+013081.35 H13C
+13076.11 176 1307.87 |
+Indicators, Metrics & Strategies
+Q
+=
+=
+“All Candlestick Patterns*
+My scripts
+3 Line Strike [TTF]
+fim. Technicals
+%& Any Oscillator Underlay [TTF]
+Financials
+4
+ATR Bands
+W
+Community Scripts
+Brute Force v2 [TTF] &
+Daily High/Low
+Invite-only scripts
+DeLorean Indicator [TTF] &
+rket Sessions
+TA
+Happy Trail [TTF] &
+Hull Suite
+%& Smoothed Moving Average
+StairMaster Indicator [TTF] &
+STC Indicator - A Better MACD [SHK]
+Wk Stochastic RSI
+V7
+—
+=
+Boe O
+1D 5D 1M 3M
+6M
+YTD 1Y¥ 5Y All
+|
+10:39:17 (UTC+2)
+Stock Screener ~
+Pine Editor
+Strategy Tester
+Trading Panel
+
+[9.39s frame 03-0009.39s.jpg]
+v
+| 1m 3m 5m 15m th 4hD
+e
+US 100 Cash CFD-FX
+013078.49 H13078.49 L13077.74 C13078.10
+[ 13078.35 190 { 13080.25 |
+Indicators, Metrics & Strategies
+Q any
+Fi
+Favorites
+Any Oscillator Underlay [TTF]
+My scripts
+=
+Technicals
+Any Problems with ELLIOTT WAVES? Here my sé
+di] Financials
+Any MA bands (TMA bands V2)
+W Community Scripts
+Any Oscillator Underlay [TTF]
+Invite-only scripts
+Any Security vs. Any Security Change Comparis
+Any 8 Moving Averages - Alerts, Clouds & Perce
+AnyChart
+Anytime Plot for Bitcoin [akubi] Ve
+Any Ribbon
+[Any Timeframe]-Homerun
+Buy Any Bar By Chenyco
+Profile Any Indicator [Kioseff Trading]
+V7
+—
+—
+=r
+|
+Boe O
+|
+R
+1D 5D 1M 3M
+6M
+YTD 1Y¥ 5Y All
+|
+10:40:03 (UTC+2)
+Stock Screener ~
+Pine Editor
+Strategy Tester
+Trading Panel
+
+[12.52s frame 04-0012.52s.jpg]
+| 1m 3m 5m 15m th
+rs}
+e
+US 100 Cash CFD-FX
+013078.49 H13079.09 L13077.47 C13077.47
+[ 1307.47 | 190 [ 13079.37 |
+Indicators, Metrics & Strategies
+Q
+ln
+Favorites
+Any Oscillator Underlay [TTF],
+My scripts
+Uh
+Technicals
+Any Problems with ELLIOTT WAVES? Here my sé
+dH] Financials
+4
+Any MA bands (TMA bands V2)
+W Community Scripts
+Any Oscillator Underlay [TTF]
+al Invite-only scripts
+Any Security vs. Any Security Change Comparis
+Any 8 Moving Averages - Alerts, Clouds & Perce
+OSCILLATOR=
+AnyChart
+Anytime Plot for Bitcoin [akubi] Ve
+Any Ribbon
+[Any Timeframe]-Homerun
+Buy Any Bar By Chenyco “3+
+Profile Any Indicator [Kioseff Trading]
+17
+—
+—
+O
+—
+t
+R
+1D 5D 1M 3M
+YTD 5Y All
+|
+6M
+10:40:11 (UTC+2)
+Stock Screener ~
+Pine Editor
+Strategy Tester
+Trading Panel
+
+[15.65s frame 05-0015.65s.jpg]
+th 4h D
+v
+v
+shorts dont ch...
+USD~
+H13079.09 L13075.85 C13077.84
+Watch» + @
+13124.00
+Syn
+Las
+Ch
+Chg%
+13122.00
+@ B 2866 401.
+1.42%
+13120.00
+1912 41.0
+2.20%
+13118.00
+@ U 3334 -105 -0.31%
+1
+x
+gies
+cillator Underlay [TTF]
+TheTrdFloor
+315
+oblems with ELLIOTT WAVES? Here my secr...
+NXT2017
+2113
+\ bands (TMA bands V2)
+Daveatt
+827
+cillator Underlay [TTF]
+TheTrdFloor
+315
+curity vs. Any Security Change Comparison...
+300
+Moving Averages - Alerts, Clouds & Percent...
+FriendOfTheT...
+187
+M AVERAGES
+INDICATOR
+157
+art
+luckyAccount...
+58
+Plot 100EMA/ 1h for Bitcoin [akubi] Ver.2...
+AKUBI_FACTORY
+45
+bbon
+35
+imeframe]-Homerun
+Nightweevil24...
+y Bar By Chenyco ‘3+
+chenyco
+Any Indicator [Kioseff Trading]
+KioseffTrading
+169
+13076.00
+13074.00
+13072.00
+|
+t
+|
+%
+5
+10:40:27 (UTC+2)
+log auto
+tegy Tester
+Trading Panel
+
+[18.79s frame 06-0018.79s.jpg]
+th 4h D ~
+v
+shorts dont ch... v
+USD~
+H13079.09 L13075.85 C13078.35
+3120.UU
+Watch» + coo
+13124.00
+Syn
+Las
+Ch
+Chg%
+13122.00
+@ 2866: 399.'
+1.41%
+13120.00
+40.9
+2.19%
+13118.00
+@ U 3334
+1
+|
+x
+gies
+E
+cillator Underlay [TTF]
+TheTrdFloor
+315
+NITY SCRIPTS
+oblems with ELLIOTT WAVES? Here my secr...
+NXT2017
+2113
+\ bands (TMA bands V2)
+Daveatt
+827
+cillator Underlay [TTF]
+TheTrdFloor
+315
+curity vs. Any Security Change Comparison...
+Moving Averages - Alerts, Clouds & Percent...
+FriendOfTheT...
+187
+M AVERAGES
+157
+art
+luckyAccount...
+Plot 100EMA/ 1h for Bitcoin [akubi]
+AKUBI_FACTORY
+45
+bbon
+35
+imeframe]-Homerun
+Nightweevil24...
+y Bar By Chenyco
+chenyco
+Any Indicator [Kioseff Trading]
+KioseffTrading
+169
+13076.00
+13074.00
+13072.00
+1
+t
+—
+%
+10:40:30 (UTC+2)
+log auto
+tegy Tester
+Trading Panel
+
+[21.92s frame 07-0021.92s.jpg]
+th 4h D ~
+shorts dont ch...
+USD~
+H13079.09 L13075.85 C13076.99
+Watch» @
+13124.00
+Syn
+Las
+Ch
+Chg%
+13122.00
+@ B 2866 397.
+1.41%
+13120.00
+1912 40.9
+2.19%
+13118.00
+@ U 3334
+1
+~
+|
+x
+gies
+E
+cillator Underlay [TTF]
+TheTrdFloor
+315
+Cc
+R
+oblems with ELLIOTT WAVES? Here my secr...
+NXT2017
+2113
+\ bands (TMA bands V2)
+Daveatt
+827
+cillator Underlay [TTF]
+TheTrdFloor
+315
+curity vs. Any Security Change Comparison...
+300
+Moving Averages - Alerts, Clouds & Percent...
+FriendOfTheT...
+187
+M AVERAGES
+AWAY
+157
+lad
+luckyAccount...
+58
+Plot 100EMA/ 1h for Bitcoin [akubi] Ver.2...
+AKUBI_FACTORY
+45
+bbon
+35
+imeframe]-Homerun
+Nightweevil24...
+y Bar By Chenyco “+
+chenyco
+Any Indicator [Kioseff Trading]
+169
+13074.00
+13072.00
+1
+=
+t
+SJ
+10:40:34 (UTC+2)
+log auto
+cy
+tegy Tester
+Trading Panel

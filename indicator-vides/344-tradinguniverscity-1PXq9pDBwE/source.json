@@ -1,0 +1,24 @@
+{
+  "index": 344,
+  "creator": "Tradinguniverscity",
+  "url": "https://www.facebook.com/share/r/1PXq9pDBwE/",
+  "group": "9:12 AM (16)",
+  "directory": "344-tradinguniverscity-1PXq9pDBwE",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:17:10.338506+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 439726,
+    "sha256": "b0129fdf8a34c4ed0634c49a4cfed8c64b5102264f61c556d072e4b0f383d95d",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:17:15.000099+00:00"
+  },
+  "title": "follow me📉💀",
+  "video_id": "2101207537415841",
+  "duration": 15.0,
+  "resolved_url": "https://m.facebook.com/watch/?v=2101207537415841&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.328120+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

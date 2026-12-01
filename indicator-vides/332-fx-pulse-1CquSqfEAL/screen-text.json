@@ -1,0 +1,857 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "FX PULSE",
+          "confidence": 0.9606
+        },
+        {
+          "text": "Professional Trading",
+          "confidence": 0.9658
+        },
+        {
+          "text": "BREAKOUT STRATEGY",
+          "confidence": 0.9626
+        },
+        {
+          "text": "TRADE CONFIRMED BREAKOUTS",
+          "confidence": 0.9368
+        },
+        {
+          "text": "1. STRONG SELLING",
+          "confidence": 0.9557
+        },
+        {
+          "text": "2. STRONG BUYING",
+          "confidence": 0.9641
+        },
+        {
+          "text": "PRESSURE",
+          "confidence": 0.9687
+        },
+        {
+          "text": "PRESSURE",
+          "confidence": 0.9649
+        },
+        {
+          "text": "|",
+          "confidence": 0.628
+        },
+        {
+          "text": "rll,",
+          "confidence": 0.5987
+        },
+        {
+          "text": "RESISTANCE.",
+          "confidence": 0.635
+        },
+        {
+          "text": "BREAI",
+          "confidence": 0.9041
+        },
+        {
+          "text": "SUPPORT",
+          "confidence": 0.9411
+        },
+        {
+          "text": "ZONE",
+          "confidence": 0.9675
+        },
+        {
+          "text": "SUPPORT",
+          "confidence": 0.9674
+        },
+        {
+          "text": "BREAK",
+          "confidence": 0.9701
+        },
+        {
+          "text": "3. BEARISH BREAKOUT",
+          "confidence": 0.9583
+        },
+        {
+          "text": "4. BULLISH BREAKOUT",
+          "confidence": 0.9543
+        },
+        {
+          "text": "+ RETEST",
+          "confidence": 0.9477
+        },
+        {
+          "text": "+ RETEST",
+          "confidence": 0.9266
+        },
+        {
+          "text": "RETEST",
+          "confidence": 0.9684
+        },
+        {
+          "text": "RESISTANCE",
+          "confidence": 0.9668
+        },
+        {
+          "text": "RESISTANCE",
+          "confidence": 0.966
+        },
+        {
+          "text": "BREAK",
+          "confidence": 0.9699
+        },
+        {
+          "text": "NTRY",
+          "confidence": 0.8903
+        },
+        {
+          "text": "ZONE",
+          "confidence": 0.9697
+        },
+        {
+          "text": "SUPPORT",
+          "confidence": 0.9563
+        },
+        {
+          "text": "RETEST",
+          "confidence": 0.9092
+        },
+        {
+          "text": "ENTRY",
+          "confidence": 0.9643
+        },
+        {
+          "text": "BREAK",
+          "confidence": 0.9687
+        },
+        {
+          "text": "|",
+          "confidence": 0.8553
+        }
+      ]
+    },
+    {
+      "seconds": 0.7,
+      "frame": "01-0000.70s.jpg",
+      "lines": [
+        {
+          "text": "FX PULSE",
+          "confidence": 0.9606
+        },
+        {
+          "text": "Professional Trading",
+          "confidence": 0.9658
+        },
+        {
+          "text": "BREAKOUT STRATEGY",
+          "confidence": 0.9626
+        },
+        {
+          "text": "TRADE CONFIRMED BREAKOUTS",
+          "confidence": 0.9368
+        },
+        {
+          "text": "1. STRONG SELLING",
+          "confidence": 0.9557
+        },
+        {
+          "text": "2. STRONG BUYING",
+          "confidence": 0.9641
+        },
+        {
+          "text": "PRESSURE",
+          "confidence": 0.9687
+        },
+        {
+          "text": "PRESSURE",
+          "confidence": 0.9649
+        },
+        {
+          "text": "|",
+          "confidence": 0.628
+        },
+        {
+          "text": "rll,",
+          "confidence": 0.5987
+        },
+        {
+          "text": "RESISTANCE.",
+          "confidence": 0.635
+        },
+        {
+          "text": "BREAI",
+          "confidence": 0.9041
+        },
+        {
+          "text": "SUPPORT",
+          "confidence": 0.9411
+        },
+        {
+          "text": "ZONE",
+          "confidence": 0.9675
+        },
+        {
+          "text": "SUPPORT",
+          "confidence": 0.9674
+        },
+        {
+          "text": "BREAK",
+          "confidence": 0.9701
+        },
+        {
+          "text": "3. BEARISH BREAKOUT",
+          "confidence": 0.9583
+        },
+        {
+          "text": "4. BULLISH BREAKOUT",
+          "confidence": 0.9543
+        },
+        {
+          "text": "+ RETEST",
+          "confidence": 0.9477
+        },
+        {
+          "text": "+ RETEST",
+          "confidence": 0.9266
+        },
+        {
+          "text": "RETEST",
+          "confidence": 0.9684
+        },
+        {
+          "text": "RESISTANCE",
+          "confidence": 0.9668
+        },
+        {
+          "text": "RESISTANCE",
+          "confidence": 0.966
+        },
+        {
+          "text": "BREAK",
+          "confidence": 0.9699
+        },
+        {
+          "text": "NTRY",
+          "confidence": 0.8903
+        },
+        {
+          "text": "ZONE",
+          "confidence": 0.9697
+        },
+        {
+          "text": "SUPPORT",
+          "confidence": 0.9563
+        },
+        {
+          "text": "RETEST",
+          "confidence": 0.9092
+        },
+        {
+          "text": "ENTRY",
+          "confidence": 0.9643
+        },
+        {
+          "text": "BREAK",
+          "confidence": 0.9687
+        },
+        {
+          "text": "|",
+          "confidence": 0.8553
+        }
+      ]
+    },
+    {
+      "seconds": 1.4,
+      "frame": "02-0001.40s.jpg",
+      "lines": [
+        {
+          "text": "FX PULSE",
+          "confidence": 0.9611
+        },
+        {
+          "text": "Professional Trading",
+          "confidence": 0.9648
+        },
+        {
+          "text": "BREAKOUT STRATEGY",
+          "confidence": 0.9637
+        },
+        {
+          "text": "TRADE CONFIRMED BREAKOUTS",
+          "confidence": 0.9368
+        },
+        {
+          "text": "1. STRONG SELLING",
+          "confidence": 0.9554
+        },
+        {
+          "text": "2. STRONG BUYING",
+          "confidence": 0.9652
+        },
+        {
+          "text": "PRESSURE",
+          "confidence": 0.9694
+        },
+        {
+          "text": "PRESSURE",
+          "confidence": 0.9683
+        },
+        {
+          "text": "RESISTANCE.",
+          "confidence": 0.6556
+        },
+        {
+          "text": "BREAI",
+          "confidence": 0.9012
+        },
+        {
+          "text": "SUPPORT",
+          "confidence": 0.9299
+        },
+        {
+          "text": "ZONE",
+          "confidence": 0.9676
+        },
+        {
+          "text": "SUPPORT",
+          "confidence": 0.9674
+        },
+        {
+          "text": "BREAK",
+          "confidence": 0.9701
+        },
+        {
+          "text": "wh",
+          "confidence": 0.6587
+        },
+        {
+          "text": "i",
+          "confidence": 0.5828
+        },
+        {
+          "text": "3. BEARISH BREAKOUT",
+          "confidence": 0.9556
+        },
+        {
+          "text": "4. BULLISH BREAKOUT",
+          "confidence": 0.9537
+        },
+        {
+          "text": "+ RETEST",
+          "confidence": 0.9354
+        },
+        {
+          "text": "+ RETEST",
+          "confidence": 0.921
+        },
+        {
+          "text": "RESISTANCE",
+          "confidence": 0.9682
+        },
+        {
+          "text": "RETEST",
+          "confidence": 0.968
+        },
+        {
+          "text": "ENTRY",
+          "confidence": 0.9643
+        },
+        {
+          "text": "RESISTANCE",
+          "confidence": 0.9645
+        },
+        {
+          "text": "ZONE",
+          "confidence": 0.9556
+        },
+        {
+          "text": "BREAK",
+          "confidence": 0.97
+        },
+        {
+          "text": "SUPPORT",
+          "confidence": 0.9603
+        },
+        {
+          "text": "il RETEST",
+          "confidence": 0.7991
+        },
+        {
+          "text": "ONE",
+          "confidence": 0.6442
+        },
+        {
+          "text": "ENTRY",
+          "confidence": 0.9656
+        },
+        {
+          "text": "BREAK",
+          "confidence": 0.9684
+        }
+      ]
+    },
+    {
+      "seconds": 2.09,
+      "frame": "03-0002.09s.jpg",
+      "lines": [
+        {
+          "text": "FX PULSE",
+          "confidence": 0.9597
+        },
+        {
+          "text": "Professional Trading",
+          "confidence": 0.9639
+        },
+        {
+          "text": "BREAKOUT STRATEGY",
+          "confidence": 0.9652
+        },
+        {
+          "text": "TRADE CONFIRMED BREAKOUTS",
+          "confidence": 0.939
+        },
+        {
+          "text": "1. STRONG SELLING",
+          "confidence": 0.9529
+        },
+        {
+          "text": "2. STRONG BUYING",
+          "confidence": 0.9641
+        },
+        {
+          "text": "PRESSURE",
+          "confidence": 0.9682
+        },
+        {
+          "text": "PRESSURE",
+          "confidence": 0.9652
+        },
+        {
+          "text": "RESISTANCE.",
+          "confidence": 0.625
+        },
+        {
+          "text": "BREAI",
+          "confidence": 0.9057
+        },
+        {
+          "text": "SUPPORT",
+          "confidence": 0.9437
+        },
+        {
+          "text": "ZONE",
+          "confidence": 0.9668
+        },
+        {
+          "text": "SUPPORT",
+          "confidence": 0.9671
+        },
+        {
+          "text": "BREAK",
+          "confidence": 0.9701
+        },
+        {
+          "text": "Ie",
+          "confidence": 0.7131
+        },
+        {
+          "text": "i",
+          "confidence": 0.5768
+        },
+        {
+          "text": "3. BEARISH BREAKOUT",
+          "confidence": 0.9638
+        },
+        {
+          "text": "4. BULLISH BREAKOUT",
+          "confidence": 0.957
+        },
+        {
+          "text": "+ RETEST",
+          "confidence": 0.9437
+        },
+        {
+          "text": "+ RETEST",
+          "confidence": 0.9389
+        },
+        {
+          "text": "RESISTANCE",
+          "confidence": 0.9696
+        },
+        {
+          "text": "ell,",
+          "confidence": 0.6721
+        },
+        {
+          "text": "RETEST",
+          "confidence": 0.9679
+        },
+        {
+          "text": "ENTRY",
+          "confidence": 0.9629
+        },
+        {
+          "text": "RESISTANCE",
+          "confidence": 0.9642
+        },
+        {
+          "text": "ZONE",
+          "confidence": 0.9068
+        },
+        {
+          "text": "BREAK",
+          "confidence": 0.97
+        },
+        {
+          "text": "|",
+          "confidence": 0.7656
+        },
+        {
+          "text": "SUPPORT",
+          "confidence": 0.9536
+        },
+        {
+          "text": "il RETEST",
+          "confidence": 0.8015
+        },
+        {
+          "text": "SUPPORT",
+          "confidence": 0.9594
+        },
+        {
+          "text": "i 1",
+          "confidence": 0.7574
+        },
+        {
+          "text": "ENTRY",
+          "confidence": 0.9666
+        },
+        {
+          "text": "BREAK",
+          "confidence": 0.97
+        },
+        {
+          "text": "|",
+          "confidence": 0.7109
+        }
+      ]
+    },
+    {
+      "seconds": 2.79,
+      "frame": "04-0002.79s.jpg",
+      "lines": [
+        {
+          "text": "FX PULSE",
+          "confidence": 0.9598
+        },
+        {
+          "text": "Professional Trading",
+          "confidence": 0.9658
+        },
+        {
+          "text": "BREAKOUT STRATEGY",
+          "confidence": 0.962
+        },
+        {
+          "text": "TRADE CONFIRMED BREAKOUTS",
+          "confidence": 0.939
+        },
+        {
+          "text": "1. STRONG SELLING",
+          "confidence": 0.9529
+        },
+        {
+          "text": "2. STRONG BUYING",
+          "confidence": 0.9641
+        },
+        {
+          "text": "PRESSURE",
+          "confidence": 0.9682
+        },
+        {
+          "text": "PRESSURE",
+          "confidence": 0.9652
+        },
+        {
+          "text": "RESISTANCE.",
+          "confidence": 0.6482
+        },
+        {
+          "text": "SUPPORT",
+          "confidence": 0.9468
+        },
+        {
+          "text": "ZONE",
+          "confidence": 0.9642
+        },
+        {
+          "text": "SUPPORT",
+          "confidence": 0.9671
+        },
+        {
+          "text": "BREAK",
+          "confidence": 0.9701
+        },
+        {
+          "text": "Ie",
+          "confidence": 0.7131
+        },
+        {
+          "text": "i",
+          "confidence": 0.5768
+        },
+        {
+          "text": "3. BEARISH BREAKOUT",
+          "confidence": 0.9649
+        },
+        {
+          "text": "4. BULLISH BREAKOUT",
+          "confidence": 0.957
+        },
+        {
+          "text": "+ RETEST",
+          "confidence": 0.9451
+        },
+        {
+          "text": "+ RETEST",
+          "confidence": 0.9139
+        },
+        {
+          "text": "RESISTANCE",
+          "confidence": 0.9696
+        },
+        {
+          "text": "ell,",
+          "confidence": 0.6721
+        },
+        {
+          "text": "RETEST",
+          "confidence": 0.9679
+        },
+        {
+          "text": "ENTRY",
+          "confidence": 0.9629
+        },
+        {
+          "text": "RESISTANCE",
+          "confidence": 0.9642
+        },
+        {
+          "text": "ZONE",
+          "confidence": 0.9068
+        },
+        {
+          "text": "BREAK",
+          "confidence": 0.97
+        },
+        {
+          "text": "|",
+          "confidence": 0.7656
+        },
+        {
+          "text": "SUPPORT",
+          "confidence": 0.9536
+        },
+        {
+          "text": "il RETEST",
+          "confidence": 0.8015
+        },
+        {
+          "text": "SUPPORT",
+          "confidence": 0.9594
+        },
+        {
+          "text": "i 1",
+          "confidence": 0.7574
+        },
+        {
+          "text": "ENTRY",
+          "confidence": 0.9666
+        },
+        {
+          "text": "BREAK",
+          "confidence": 0.97
+        },
+        {
+          "text": "|",
+          "confidence": 0.7109
+        }
+      ]
+    },
+    {
+      "seconds": 3.49,
+      "frame": "05-0003.49s.jpg",
+      "lines": [
+        {
+          "text": "FX PULSE",
+          "confidence": 0.9592
+        },
+        {
+          "text": "Professional Trading",
+          "confidence": 0.9646
+        },
+        {
+          "text": "BREAKOUT STRATEGY",
+          "confidence": 0.9648
+        },
+        {
+          "text": "TRADE CONFIRMED BREAKOUTS",
+          "confidence": 0.9362
+        },
+        {
+          "text": "1. STRONG SELLING",
+          "confidence": 0.9575
+        },
+        {
+          "text": "2. STRONG BUYING",
+          "confidence": 0.9657
+        },
+        {
+          "text": "PRESSURE",
+          "confidence": 0.9676
+        },
+        {
+          "text": "PRESSURE",
+          "confidence": 0.9651
+        },
+        {
+          "text": "RESISTANCE",
+          "confidence": 0.961
+        },
+        {
+          "text": "RESISTANCE,",
+          "confidence": 0.7195
+        },
+        {
+          "text": "i",
+          "confidence": 0.6148
+        },
+        {
+          "text": "|",
+          "confidence": 0.7936
+        },
+        {
+          "text": "|",
+          "confidence": 0.7109
+        }
+      ]
+    },
+    {
+      "seconds": 4.19,
+      "frame": "06-0004.19s.jpg",
+      "lines": [
+        {
+          "text": "FX PULSE",
+          "confidence": 0.9592
+        },
+        {
+          "text": "Professional Trading",
+          "confidence": 0.9646
+        },
+        {
+          "text": "BREAKOUT STRATEGY",
+          "confidence": 0.9648
+        },
+        {
+          "text": "TRADE CONFIRMED BREAKOUTS",
+          "confidence": 0.9362
+        },
+        {
+          "text": "1. STRONG SELLING",
+          "confidence": 0.9575
+        },
+        {
+          "text": "2. STRONG BUYING",
+          "confidence": 0.9657
+        },
+        {
+          "text": "PRESSURE",
+          "confidence": 0.9676
+        },
+        {
+          "text": "PRESSURE",
+          "confidence": 0.9677
+        },
+        {
+          "text": "RESISTANCE",
+          "confidence": 0.961
+        },
+        {
+          "text": "RESISTANCE,",
+          "confidence": 0.7195
+        },
+        {
+          "text": "i",
+          "confidence": 0.6148
+        },
+        {
+          "text": "|",
+          "confidence": 0.7936
+        },
+        {
+          "text": "|",
+          "confidence": 0.7109
+        }
+      ]
+    },
+    {
+      "seconds": 4.88,
+      "frame": "07-0004.88s.jpg",
+      "lines": [
+        {
+          "text": "FX PULSE",
+          "confidence": 0.9592
+        },
+        {
+          "text": "Professional Trading",
+          "confidence": 0.9646
+        },
+        {
+          "text": "BREAKOUT STRATEGY",
+          "confidence": 0.9645
+        },
+        {
+          "text": "TRADE CONFIRMED BREAKOUTS",
+          "confidence": 0.9362
+        },
+        {
+          "text": "1. STRONG SELLING",
+          "confidence": 0.9575
+        },
+        {
+          "text": "2. STRONG BUYING",
+          "confidence": 0.9657
+        },
+        {
+          "text": "PRESSURE",
+          "confidence": 0.9676
+        },
+        {
+          "text": "PRESSURE",
+          "confidence": 0.9677
+        },
+        {
+          "text": "RESISTANCE",
+          "confidence": 0.961
+        },
+        {
+          "text": "RESISTANCE,",
+          "confidence": 0.7195
+        },
+        {
+          "text": "i",
+          "confidence": 0.6148
+        },
+        {
+          "text": "|",
+          "confidence": 0.7936
+        },
+        {
+          "text": "|",
+          "confidence": 0.7109
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+PRIC
+h
+|
+|
+|
+Is
+
+[5.76s frame 01-0005.76s.jpg]
+|
+
+[11.52s frame 02-0011.52s.jpg]
+PRICE ACTION WWW.LAUNCHPASS.COM/PRICEACTIONINTEL
+INTEL
+1
+1
+1
+HIGHS
+
+[17.28s frame 03-0017.28s.jpg]
+PRI
+|
+i |
+MARKET
+
+[23.04s frame 04-0023.04s.jpg]
+PRI
+|
+|
+i
+MOVE
+
+[28.80s frame 05-0028.80s.jpg]
+PRI cE ACT ION WWW.LAUNCHPASS.COM/PRICEACTIONINTEL
+INSTITUTIONAL SUPPLY
+|
+AGGRESSIVE
+
+[34.56s frame 06-0034.56s.jpg]
+PRICE ACTION WWW.LAUNCHPASS.COM/PRICEACTIONINTEL
+|
+|
+THIS
+
+[40.32s frame 07-0040.32s.jpg]
+XK
+WWW.LAI
+|
+|
+CONTINUES
+
+[46.08s frame 08-0046.08s.jpg]
+PRICE ACTION WWW.LAUNCHPASS.COM/PRICEACTIONINTEL
+INTEL
+BEGINS

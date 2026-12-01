@@ -1,0 +1,521 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "The Reversal Pattern",
+          "confidence": 0.9635
+        },
+        {
+          "text": "Ever",
+          "confidence": 0.9658
+        },
+        {
+          "text": "Trader",
+          "confidence": 0.9577
+        },
+        {
+          "text": "Must",
+          "confidence": 0.9647
+        },
+        {
+          "text": "ecognize.",
+          "confidence": 0.926
+        },
+        {
+          "text": "rsal",
+          "confidence": 0.8059
+        },
+        {
+          "text": "i",
+          "confidence": 0.565
+        },
+        {
+          "text": "if",
+          "confidence": 0.6458
+        },
+        {
+          "text": "Confirmation",
+          "confidence": 0.9629
+        },
+        {
+          "text": "|",
+          "confidence": 0.9051
+        },
+        {
+          "text": "—> Breal",
+          "confidence": 0.8535
+        },
+        {
+          "text": "rsal Indicat",
+          "confidence": 0.832
+        },
+        {
+          "text": "|",
+          "confidence": 0.7486
+        },
+        {
+          "text": "(Instrum",
+          "confidence": 0.9548
+        }
+      ]
+    },
+    {
+      "seconds": 2.12,
+      "frame": "01-0002.12s.jpg",
+      "lines": [
+        {
+          "text": "The Pattern",
+          "confidence": 0.9667
+        },
+        {
+          "text": "Ever",
+          "confidence": 0.9675
+        },
+        {
+          "text": "Trader",
+          "confidence": 0.9599
+        },
+        {
+          "text": "Must",
+          "confidence": 0.9651
+        },
+        {
+          "text": "ecognize.",
+          "confidence": 0.9239
+        },
+        {
+          "text": "rsal",
+          "confidence": 0.8296
+        },
+        {
+          "text": "yf",
+          "confidence": 0.6053
+        },
+        {
+          "text": "if",
+          "confidence": 0.5658
+        },
+        {
+          "text": "|",
+          "confidence": 0.9073
+        },
+        {
+          "text": "—> Breal",
+          "confidence": 0.8762
+        },
+        {
+          "text": "Reversal Indication",
+          "confidence": 0.9602
+        },
+        {
+          "text": "Formi",
+          "confidence": 0.7731
+        },
+        {
+          "text": "|",
+          "confidence": 0.7682
+        },
+        {
+          "text": "Indication",
+          "confidence": 0.8371
+        },
+        {
+          "text": "(Instrum",
+          "confidence": 0.9614
+        }
+      ]
+    },
+    {
+      "seconds": 4.24,
+      "frame": "02-0004.24s.jpg",
+      "lines": [
+        {
+          "text": "The Reversal Pattern",
+          "confidence": 0.9636
+        },
+        {
+          "text": "Ever",
+          "confidence": 0.9682
+        },
+        {
+          "text": "Trader",
+          "confidence": 0.9566
+        },
+        {
+          "text": "Must",
+          "confidence": 0.9661
+        },
+        {
+          "text": "ecognize.",
+          "confidence": 0.9256
+        },
+        {
+          "text": "rsal",
+          "confidence": 0.8441
+        },
+        {
+          "text": "Consolidation",
+          "confidence": 0.9629
+        },
+        {
+          "text": "if",
+          "confidence": 0.594
+        },
+        {
+          "text": "Confirmation",
+          "confidence": 0.9636
+        },
+        {
+          "text": "|",
+          "confidence": 0.8935
+        },
+        {
+          "text": "lication",
+          "confidence": 0.8468
+        },
+        {
+          "text": "Formi",
+          "confidence": 0.6921
+        },
+        {
+          "text": "rsal Indi",
+          "confidence": 0.8429
+        },
+        {
+          "text": "|",
+          "confidence": 0.7642
+        },
+        {
+          "text": "(Instrum",
+          "confidence": 0.9568
+        }
+      ]
+    },
+    {
+      "seconds": 6.36,
+      "frame": "03-0006.36s.jpg",
+      "lines": [
+        {
+          "text": "The Reversal Pattern",
+          "confidence": 0.9649
+        },
+        {
+          "text": "Ever",
+          "confidence": 0.9668
+        },
+        {
+          "text": "Trader",
+          "confidence": 0.9596
+        },
+        {
+          "text": "Must",
+          "confidence": 0.9635
+        },
+        {
+          "text": "ecognize.",
+          "confidence": 0.9263
+        },
+        {
+          "text": "i",
+          "confidence": 0.5929
+        },
+        {
+          "text": "Consolidation",
+          "confidence": 0.964
+        },
+        {
+          "text": "if",
+          "confidence": 0.5504
+        },
+        {
+          "text": "Confirmation",
+          "confidence": 0.9625
+        },
+        {
+          "text": "|",
+          "confidence": 0.9108
+        },
+        {
+          "text": "Indication",
+          "confidence": 0.9023
+        },
+        {
+          "text": "Form",
+          "confidence": 0.7643
+        },
+        {
+          "text": "rsal Indi",
+          "confidence": 0.8279
+        },
+        {
+          "text": "|",
+          "confidence": 0.6401
+        },
+        {
+          "text": "(Instrum",
+          "confidence": 0.956
+        }
+      ]
+    },
+    {
+      "seconds": 8.49,
+      "frame": "04-0008.49s.jpg",
+      "lines": [
+        {
+          "text": "The Reversal Pattern",
+          "confidence": 0.964
+        },
+        {
+          "text": "Ever",
+          "confidence": 0.9668
+        },
+        {
+          "text": "Trader",
+          "confidence": 0.9573
+        },
+        {
+          "text": "Must",
+          "confidence": 0.9635
+        },
+        {
+          "text": "ecognize.",
+          "confidence": 0.9248
+        },
+        {
+          "text": "i",
+          "confidence": 0.5724
+        },
+        {
+          "text": "Consolidation",
+          "confidence": 0.964
+        },
+        {
+          "text": "if",
+          "confidence": 0.5504
+        },
+        {
+          "text": "Confirmation",
+          "confidence": 0.9625
+        },
+        {
+          "text": "|",
+          "confidence": 0.8877
+        },
+        {
+          "text": "Indication",
+          "confidence": 0.9023
+        },
+        {
+          "text": "Form",
+          "confidence": 0.7643
+        },
+        {
+          "text": "rsal Indi",
+          "confidence": 0.8279
+        },
+        {
+          "text": "|",
+          "confidence": 0.6401
+        },
+        {
+          "text": "(Instrum",
+          "confidence": 0.956
+        }
+      ]
+    },
+    {
+      "seconds": 10.61,
+      "frame": "05-0010.61s.jpg",
+      "lines": [
+        {
+          "text": "The Pattern",
+          "confidence": 0.9669
+        },
+        {
+          "text": "Ever",
+          "confidence": 0.9682
+        },
+        {
+          "text": "Trader",
+          "confidence": 0.9601
+        },
+        {
+          "text": "Must",
+          "confidence": 0.9654
+        },
+        {
+          "text": "ecognize.",
+          "confidence": 0.9255
+        },
+        {
+          "text": "Consolidation",
+          "confidence": 0.9636
+        },
+        {
+          "text": "yf",
+          "confidence": 0.6484
+        },
+        {
+          "text": "Confirmation",
+          "confidence": 0.9582
+        },
+        {
+          "text": "|",
+          "confidence": 0.9154
+        },
+        {
+          "text": "Indication",
+          "confidence": 0.9093
+        },
+        {
+          "text": "Formi",
+          "confidence": 0.7457
+        },
+        {
+          "text": "rsal Indi",
+          "confidence": 0.8255
+        },
+        {
+          "text": "|",
+          "confidence": 0.6566
+        },
+        {
+          "text": "You (Instrum",
+          "confidence": 0.8873
+        }
+      ]
+    },
+    {
+      "seconds": 12.73,
+      "frame": "06-0012.73s.jpg",
+      "lines": [
+        {
+          "text": "The Pattern",
+          "confidence": 0.9669
+        },
+        {
+          "text": "Ever",
+          "confidence": 0.9682
+        },
+        {
+          "text": "Trader",
+          "confidence": 0.9601
+        },
+        {
+          "text": "Must",
+          "confidence": 0.9654
+        },
+        {
+          "text": "ecognize.",
+          "confidence": 0.9269
+        },
+        {
+          "text": "Consolidation",
+          "confidence": 0.9659
+        },
+        {
+          "text": "yf",
+          "confidence": 0.6693
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6235
+        },
+        {
+          "text": "Confirmation",
+          "confidence": 0.9582
+        },
+        {
+          "text": "|",
+          "confidence": 0.8962
+        },
+        {
+          "text": "Indication",
+          "confidence": 0.9093
+        },
+        {
+          "text": "Formi",
+          "confidence": 0.7457
+        },
+        {
+          "text": "rsal Indi",
+          "confidence": 0.8255
+        },
+        {
+          "text": "|",
+          "confidence": 0.6356
+        },
+        {
+          "text": "You (Instrum",
+          "confidence": 0.9177
+        }
+      ]
+    },
+    {
+      "seconds": 14.85,
+      "frame": "07-0014.85s.jpg",
+      "lines": [
+        {
+          "text": "The Pattern",
+          "confidence": 0.9673
+        },
+        {
+          "text": "Ever",
+          "confidence": 0.9682
+        },
+        {
+          "text": "Trader",
+          "confidence": 0.9578
+        },
+        {
+          "text": "Must",
+          "confidence": 0.9654
+        },
+        {
+          "text": "ecognize.",
+          "confidence": 0.9269
+        },
+        {
+          "text": "Consolidation",
+          "confidence": 0.9647
+        },
+        {
+          "text": "yf",
+          "confidence": 0.6693
+        },
+        {
+          "text": "Confirmation",
+          "confidence": 0.9582
+        },
+        {
+          "text": "|",
+          "confidence": 0.8996
+        },
+        {
+          "text": "Indication",
+          "confidence": 0.9093
+        },
+        {
+          "text": "Formi",
+          "confidence": 0.7457
+        },
+        {
+          "text": "rsal Indi",
+          "confidence": 0.8255
+        },
+        {
+          "text": "|",
+          "confidence": 0.6356
+        },
+        {
+          "text": "You (Instrum",
+          "confidence": 0.8948
+        }
+      ]
+    }
+  ]
+}

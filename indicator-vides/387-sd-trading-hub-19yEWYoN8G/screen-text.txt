@@ -1,0 +1,56 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+Sia
+a
+if
+se
+
+[2.87s frame 01-0002.87s.jpg]
+TIME FRAME ANALYSIS
+ICT CONCEPT
+F a
+
+[5.75s frame 02-0005.75s.jpg]
+TIME FRAME ANALYSIS
+ICT CONCEPT
+F a 15 MTS
+
+[8.62s frame 03-0008.62s.jpg]
+TIME FRAME ANALYSIS
+ICT CONCEPT
+ORDER BLOCK
+uf
+
+[11.50s frame 04-0011.50s.jpg]
+TIME FRAME ANALYSIS
+ICT CONCEPT
+ORDER
+ler Block
+
+[14.37s frame 05-0014.37s.jpg]
+TIME FRAME ANALYSIS
+ICT CONCEPT
+ORDER
+i
+Order Block
+15M/1H
+LIQUIDITY
+
+[17.24s frame 06-0017.24s.jpg]
+TIME FRAME ANALYSIS
+ICT CONCEPT
+ORDER
+A
+Order Block
+15M/1H
+LIQUIDITY
+Liquidity
+
+[20.12s frame 07-0020.12s.jpg]
+TIME FRAME ANALYSIS
+ICT CONCEPT
+ORDER
+Al
+Order Block
+1H

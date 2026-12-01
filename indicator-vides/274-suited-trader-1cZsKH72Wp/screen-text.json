@@ -1,0 +1,395 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.5539
+        },
+        {
+          "text": "\\ La",
+          "confidence": 0.6012
+        },
+        {
+          "text": "WHY it’s nota good BOS",
+          "confidence": 0.9076
+        },
+        {
+          "text": "LEARN THE LANGUAGE. TRADE WITH CONFIDENCE",
+          "confidence": 0.9675
+        },
+        {
+          "text": "!",
+          "confidence": 0.5879
+        },
+        {
+          "text": "|",
+          "confidence": 0.6859
+        },
+        {
+          "text": "i",
+          "confidence": 0.713
+        },
+        {
+          "text": "|",
+          "confidence": 0.6259
+        }
+      ]
+    },
+    {
+      "seconds": 6.22,
+      "frame": "01-0006.22s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.7554
+        },
+        {
+          "text": "A",
+          "confidence": 0.7872
+        },
+        {
+          "text": "|",
+          "confidence": 0.8788
+        },
+        {
+          "text": "i",
+          "confidence": 0.6148
+        },
+        {
+          "text": "-",
+          "confidence": 0.6979
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.8228
+        },
+        {
+          "text": "\\",
+          "confidence": 0.8886
+        },
+        {
+          "text": "|",
+          "confidence": 0.867
+        },
+        {
+          "text": "00046 (0:03: 750)",
+          "confidence": 0.82
+        },
+        {
+          "text": "|",
+          "confidence": 0.6949
+        },
+        {
+          "text": "|",
+          "confidence": 0.8919
+        }
+      ]
+    },
+    {
+      "seconds": 12.44,
+      "frame": "02-0012.44s.jpg",
+      "lines": [
+        {
+          "text": "i",
+          "confidence": 0.6182
+        },
+        {
+          "text": "vas",
+          "confidence": 0.5607
+        },
+        {
+          "text": "i",
+          "confidence": 0.7784
+        },
+        {
+          "text": "ir",
+          "confidence": 0.5572
+        },
+        {
+          "text": "NN",
+          "confidence": 0.5612
+        },
+        {
+          "text": "let",
+          "confidence": 0.9685
+        },
+        {
+          "text": "LANGUAGE",
+          "confidence": 0.9331
+        },
+        {
+          "text": "oo",
+          "confidence": 0.7628
+        },
+        {
+          "text": "2p:",
+          "confidence": 0.7185
+        },
+        {
+          "text": "LEARN THE LANGUAGE. TRADE WITH CONFIDENCE",
+          "confidence": 0.9642
+        },
+        {
+          "text": "|",
+          "confidence": 0.6132
+        },
+        {
+          "text": "i",
+          "confidence": 0.6652
+        },
+        {
+          "text": "1/7/2026",
+          "confidence": 0.9638
+        },
+        {
+          "text": "GBPUSD | 15M.",
+          "confidence": 0.8801
+        },
+        {
+          "text": "15:00",
+          "confidence": 0.9088
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.9623
+        },
+        {
+          "text": "03:00",
+          "confidence": 0.5968
+        },
+        {
+          "text": "06:00",
+          "confidence": 0.9393
+        },
+        {
+          "text": "09:00",
+          "confidence": 0.9342
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9546
+        },
+        {
+          "text": "15:00",
+          "confidence": 0.9624
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.9079
+        },
+        {
+          "text": "21:00",
+          "confidence": 0.9312
+        }
+      ]
+    },
+    {
+      "seconds": 18.66,
+      "frame": "03-0018.66s.jpg",
+      "lines": [
+        {
+          "text": "i",
+          "confidence": 0.6994
+        },
+        {
+          "text": "=",
+          "confidence": 0.7294
+        },
+        {
+          "text": "ke",
+          "confidence": 0.5515
+        },
+        {
+          "text": "Bthe",
+          "confidence": 0.7526
+        },
+        {
+          "text": "— © @",
+          "confidence": 0.7931
+        },
+        {
+          "text": ")",
+          "confidence": 0.7043
+        },
+        {
+          "text": "EARN THE LANGUAGE. TRADE WITH CONFIDENCE",
+          "confidence": 0.9658
+        },
+        {
+          "text": "C >",
+          "confidence": 0.7806
+        }
+      ]
+    },
+    {
+      "seconds": 24.88,
+      "frame": "04-0024.88s.jpg",
+      "lines": [
+        {
+          "text": "=",
+          "confidence": 0.6666
+        },
+        {
+          "text": "2 =m © &",
+          "confidence": 0.7492
+        },
+        {
+          "text": "C >",
+          "confidence": 0.7952
+        },
+        {
+          "text": "|",
+          "confidence": 0.6762
+        },
+        {
+          "text": "|",
+          "confidence": 0.9566
+        },
+        {
+          "text": "|",
+          "confidence": 0.5957
+        },
+        {
+          "text": "|",
+          "confidence": 0.7065
+        }
+      ]
+    },
+    {
+      "seconds": 31.09,
+      "frame": "05-0031.09s.jpg",
+      "lines": [
+        {
+          "text": "=",
+          "confidence": 0.5936
+        },
+        {
+          "text": "a",
+          "confidence": 0.8036
+        },
+        {
+          "text": "J h |",
+          "confidence": 0.7035
+        },
+        {
+          "text": "26/6/2026",
+          "confidence": 0.9579
+        }
+      ]
+    },
+    {
+      "seconds": 37.31,
+      "frame": "06-0037.31s.jpg",
+      "lines": [
+        {
+          "text": "=|",
+          "confidence": 0.5944
+        },
+        {
+          "text": "therefore",
+          "confidence": 0.9609
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6217
+        },
+        {
+          "text": "ly",
+          "confidence": 0.7682
+        },
+        {
+          "text": "|",
+          "confidence": 0.6958
+        },
+        {
+          "text": "|",
+          "confidence": 0.6636
+        },
+        {
+          "text": "26/6/2026",
+          "confidence": 0.8921
+        }
+      ]
+    },
+    {
+      "seconds": 43.53,
+      "frame": "07-0043.53s.jpg",
+      "lines": [
+        {
+          "text": "a=",
+          "confidence": 0.7063
+        },
+        {
+          "text": "A",
+          "confidence": 0.7253
+        },
+        {
+          "text": "pol",
+          "confidence": 0.609
+        },
+        {
+          "text": "|",
+          "confidence": 0.8527
+        },
+        {
+          "text": "LEARN THE LANGUAGE. TRADE WITH",
+          "confidence": 0.9622
+        },
+        {
+          "text": "position",
+          "confidence": 0.6208
+        },
+        {
+          "text": "|",
+          "confidence": 0.6357
+        },
+        {
+          "text": "Ml",
+          "confidence": 0.5576
+        },
+        {
+          "text": "\\",
+          "confidence": 0.654
+        },
+        {
+          "text": "092!",
+          "confidence": 0.6213
+        }
+      ]
+    },
+    {
+      "seconds": 49.75,
+      "frame": "08-0049.75s.jpg",
+      "lines": [
+        {
+          "text": "a",
+          "confidence": 0.5726
+        },
+        {
+          "text": ">!",
+          "confidence": 0.6677
+        },
+        {
+          "text": "= U",
+          "confidence": 0.7836
+        },
+        {
+          "text": "LEARN THE LANGUAGE. TRADE WITH CONFIDENCE",
+          "confidence": 0.9625
+        },
+        {
+          "text": "fh",
+          "confidence": 0.5506
+        },
+        {
+          "text": "28/6/2026",
+          "confidence": 0.9599
+        }
+      ]
+    }
+  ]
+}

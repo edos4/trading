@@ -1,0 +1,93 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "=",
+          "confidence": 0.9038
+        },
+        {
+          "text": "all",
+          "confidence": 0.6086
+        },
+        {
+          "text": "=",
+          "confidence": 0.6714
+        },
+        {
+          "text": "—",
+          "confidence": 0.7436
+        },
+        {
+          "text": "— =",
+          "confidence": 0.67
+        }
+      ]
+    },
+    {
+      "seconds": 5.63,
+      "frame": "01-0005.63s.jpg",
+      "lines": [
+        {
+          "text": "profile across",
+          "confidence": 0.9673
+        },
+        {
+          "text": "=",
+          "confidence": 0.8891
+        }
+      ]
+    },
+    {
+      "seconds": 11.26,
+      "frame": "02-0011.26s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 16.9,
+      "frame": "03-0016.90s.jpg",
+      "lines": [
+        {
+          "text": "there is no setup",
+          "confidence": 0.9583
+        },
+        {
+          "text": "wa",
+          "confidence": 0.6881
+        },
+        {
+          "text": "3",
+          "confidence": 0.7429
+        }
+      ]
+    },
+    {
+      "seconds": 22.53,
+      "frame": "04-0022.53s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 28.16,
+      "frame": "05-0028.16s.jpg",
+      "lines": [
+        {
+          "text": "the side",
+          "confidence": 0.9512
+        }
+      ]
+    },
+    {
+      "seconds": 33.79,
+      "frame": "06-0033.79s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 39.42,
+      "frame": "07-0039.42s.jpg",
+      "lines": []
+    }
+  ]
+}

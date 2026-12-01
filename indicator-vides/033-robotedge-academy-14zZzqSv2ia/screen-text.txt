@@ -1,0 +1,226 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+26%
+a
+|
+CLAUDE ACABA
+DE
+
+[5.31s frame 01-0005.31s.jpg]
+BUY NQ
+Ft
+AUTOMATICAMENTE DESDE
+7
+
+[10.62s frame 02-0010.62s.jpg]
+@
+A Notificaciones
+Fork 7
+Star
+About
+Once skills gratis de Claude para day trading: escanea
+miles de sigue las noticias, marca entrada y
+salida y repite cada resultado 10.000 veces antes de
+arriesgar un En simulado por defecto.
+claude
+claude-skills
+day-trading
+stock-market
+backtesting
+Readme
+zs Licencia MIT
+GRATUITO
+Precio
+a
+
+[15.93s frame 03-0015.93s.jpg]
+
+[21.24s frame 04-0021.24s.jpg]
+Noticias
+EI Nasdaq rebota en preapertura tras el
+de empleo
+1
+Tesla dispara su volumen antes de
+La Fed mantiene tipos y el mercado
+celebra
+ha
+Nvidia y Meta: calendario de resultados de
+la semana
+ha
+h
+=
+
+[26.55s frame 05-0026.55s.jpg]
+NQ Rotura de apertura...
+Panel - Solo tu
+Ocultar
+La vela de las 10:10 acaba del
+|
+
+[31.86s frame 06-0031.86s.jpg]
+a
+=
+=
+Escaner de graficos
+Monitor de noticias
+Timing de entrada
+a
+=
+I
+I
+Plan de salida
+Time Machine
+Gestor de riesgo
+=
+=
+Presupuesto
+Ejecutor de
+Alertas de precio
+=
+=
+Rastreador Pelosi
+de
+
+[37.17s frame 07-0037.17s.jpg]
+486
+sesiones simuladas
+NQ de las 10:15 al cierre
+a
+
+[42.48s frame 08-0042.48s.jpg]
+Como terminan las 10.000
+Qué toca primero, de 10.000 repeticiones
+Objetivo primero
+| 29,4 %
+Stop primero 25,5 %
+Ninguno al cierre
+45,1
+Ejemplo ilustrativo
+o
+|
+
+[47.79s frame 09-0047.79s.jpg]
+SUSCRIPCION TERMINAL
+Bloomberg
+1 puesto, al mes
+2.665 $
+co.
+no de 2
+AL ANO
+31.980 $
+Bloomberg
+31.980
+
+[53.10s frame 10-0053.10s.jpg]
+github.com/Jakeschincariol/day-trader-skill
+install skilll
+Chat
+Cowork
+11
+I
+as
+
+[58.41s frame 11-0058.41s.jpg]
+Buenas tardes, Pablo
+Time Machine: simula esta entral
+
+[63.72s frame 12-0063.72s.jpg]
+Buenas tardes, Pablo
+Time Machine: simula esta entrada con las
+reglas de mi Lucid 50K Flex
+v Enviado - simulando con las reglas de Lucid...
+REGLAS DE TU CASA
+
+[69.04s frame 13-0069.04s.jpg]
+Operaciones de hoy
+64 %
+V
+NQ 09:42 Largo
+NQ 10:15 Largo
+61 %
+NQ 14:10 Largo
+66 %
+
+[74.35s frame 14-0074.35s.jpg]
+SIN FILTRO
+CON TIME MACHINE
+8
+4
+operaciones
+operaciones
+46 %
+62 %
+aciertos
+aciertos
+APRUEBAS EL EXAMEN
+Sin filtro
+Con Time Machine
+Ejemplo ilustrativo
+
+[79.66s frame 15-0079.66s.jpg]
+Lucid Trading
+SOK FLEX
+50.000
+
+[84.97s frame 16-0084.97s.jpg]
+CONSISTENCIA
+%
+Ningun dia puede pasar del 40 % del objetivo
+3.000 $
+40 %
+100 %
+
+[90.28s frame 17-0090.28s.jpg]
+NQ- velas min
+Entrad
+=
+
+[95.59s frame 18-0095.59s.jpg]
+velas min
++1.200 $
+take profit - 15 pts
+Entrada
+-1.200 $
+stop 15 pts
+
+[100.90s frame 19-0100.90s.jpg]
+5.871
+examenes simulados
+ucid 50K Fle:
+T
+1.200 -
+SL 1.200 -
+lim
+Lucid Tr.
+LUCID
+TRADING
+50K FLEX
+
+[106.21s frame 20-0106.21s.jpg]
+propia sin comisiones
+
+[111.52s frame 21-0111.52s.jpg]
+Aprobada en 3 dias
+Objetivo 3.000 $ - max. 1.200 $ por dia
+53.000
+objetivo
++1.200
+Dia 1
+
+[116.83s frame 22-0116.83s.jpg]
+LARGO
+NQ 11:20
+38 %
+probabilidad de aprobar con esta entrada
+
+[122.14s frame 23-0122.14s.jpg]
+BP
+CIID
+=>
+
+[127.45s frame 24-0127.45s.jpg]
+G
+Siguiendo
+Comenta | GUIA|
+Te mando el manual completo por DM

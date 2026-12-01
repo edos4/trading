@@ -1,0 +1,112 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+
+[5.57s frame 01-0005.57s.jpg]
+
+[11.15s frame 02-0011.15s.jpg]
+a
+x
+Indicators, metrics, and strategies
+r
+vwar|
+My scripts
+‘olume-eighted average price
+vAP auto-anchored
+Purchased
+‘AP Stdev Bands v2 Mod
+TheYangGuizi
+14K
+Technicals
+‘AP Stdev Bands v2 Mod UPDATE
+TheYangGuizi
+6.7K
+Fundamentals
+Volume Profile [BigBeluga]
+BigBeluga
+6.6K
+AP Periodic Close [LuxAlgo]
+LuxAlgo
+6.5K
+Editors' picks
+/MVWAP/EMA CROSSOVER
+derricklaflame
+5.9K
+AP MTF (Multi Timeframe)
+TheYangGuizi
+5.8K
+Top
+AP
+Supply & Demand Zones PRO
+Finntech1
+5.3K
+Trending
+AP
+UnknownUnic
+5K
++ Fibo Dev Extensions Strategy
+¥
+Marketplace
+AP
+Bands - Event Based [LuxAlgo]
+LuxAlge
+4.6K
+AP
+4.5K
+Trendfollow Strategy [wbburgin]
+¥
+wbburgir
+AP
+Divergence | Flux Charts
+fluxchart
+4K
+Price Channel &
+SamRecic
+3.8K
+
+[16.72s frame 03-0016.72s.jpg]
+5 Minute Chart
+i
+
+[22.29s frame 04-0022.29s.jpg]
+
+[27.86s frame 05-0027.86s.jpg]
+NE
+ra
+|
+|
+
+[33.44s frame 06-0033.44s.jpg]
+.
+it]
+|
+|
+
+[39.01s frame 07-0039.01s.jpg]
++
+Do not enter on the
+Exhaustion Candle
+
+[44.58s frame 08-0044.58s.jpg]
+/
+Enter On the BREAK
+of the Candle
+
+[50.15s frame 09-0050.15s.jpg]
+| |
+al
+
+[55.73s frame 10-0055.73s.jpg]
+in a
+
+[61.30s frame 11-0061.30s.jpg]
+/ i | | | |
+|
+
+[66.87s frame 12-0066.87s.jpg]
+EMT
+Exhaustion Mean Theory
+
+[72.44s frame 13-0072.44s.jpg]
+
+[78.02s frame 14-0078.02s.jpg]

@@ -1,0 +1,1693 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "NEW TradingView Indicator",
+          "confidence": 0.9367
+        },
+        {
+          "text": "That is VERY Accurate",
+          "confidence": 0.9586
+        },
+        {
+          "text": "aw",
+          "confidence": 0.5976
+        }
+      ]
+    },
+    {
+      "seconds": 10.28,
+      "frame": "01-0010.28s.jpg",
+      "lines": [
+        {
+          "text": "NEW TradingView Indicator",
+          "confidence": 0.9265
+        },
+        {
+          "text": "That is VERY Accurate",
+          "confidence": 0.9635
+        },
+        {
+          "text": "i",
+          "confidence": 0.6048
+        },
+        {
+          "text": "3",
+          "confidence": 0.9537
+        }
+      ]
+    },
+    {
+      "seconds": 20.57,
+      "frame": "02-0020.57s.jpg",
+      "lines": [
+        {
+          "text": "NEW TradingView Indicator",
+          "confidence": 0.9272
+        },
+        {
+          "text": "That is VERY Accurate",
+          "confidence": 0.9633
+        },
+        {
+          "text": "thw",
+          "confidence": 0.5672
+        },
+        {
+          "text": "[",
+          "confidence": 0.7702
+        },
+        {
+          "text": "|",
+          "confidence": 0.8894
+        },
+        {
+          "text": "ij",
+          "confidence": 0.7832
+        }
+      ]
+    },
+    {
+      "seconds": 30.85,
+      "frame": "03-0030.85s.jpg",
+      "lines": [
+        {
+          "text": "NEW TradingView Indicator",
+          "confidence": 0.9298
+        },
+        {
+          "text": "That is VERY Accurate",
+          "confidence": 0.9637
+        }
+      ]
+    },
+    {
+      "seconds": 41.13,
+      "frame": "04-0041.13s.jpg",
+      "lines": [
+        {
+          "text": "NEW TradingView Indicator",
+          "confidence": 0.9289
+        },
+        {
+          "text": "That is VERY Accurate",
+          "confidence": 0.9608
+        },
+        {
+          "text": "Indikator, Metrik dan Strategi",
+          "confidence": 0.9241
+        },
+        {
+          "text": "h",
+          "confidence": 0.5968
+        },
+        {
+          "text": "Ww Favorit",
+          "confidence": 0.8297
+        },
+        {
+          "text": "fe)",
+          "confidence": 0.6937
+        },
+        {
+          "text": "¥ Order Block Det",
+          "confidence": 0.9018
+        },
+        {
+          "text": "Pribadi",
+          "confidence": 0.9282
+        },
+        {
+          "text": "Peluang Harga \\",
+          "confidence": 0.9181
+        },
+        {
+          "text": "‘i",
+          "confidence": 0.655
+        },
+        {
+          "text": "Teknikal",
+          "confidence": 0.8883
+        },
+        {
+          "text": "Rata-Rata Perae",
+          "confidence": 0.842
+        }
+      ]
+    },
+    {
+      "seconds": 51.41,
+      "frame": "05-0051.41s.jpg",
+      "lines": [
+        {
+          "text": "NEW TradingView Indicator",
+          "confidence": 0.9316
+        },
+        {
+          "text": "That is VERY Accurate",
+          "confidence": 0.962
+        }
+      ]
+    },
+    {
+      "seconds": 61.7,
+      "frame": "06-0061.70s.jpg",
+      "lines": [
+        {
+          "text": "NEW TradingView Indicator",
+          "confidence": 0.9324
+        },
+        {
+          "text": "That is VERY Accurate",
+          "confidence": 0.961
+        },
+        {
+          "text": "li.",
+          "confidence": 0.5929
+        }
+      ]
+    },
+    {
+      "seconds": 71.98,
+      "frame": "07-0071.98s.jpg",
+      "lines": [
+        {
+          "text": "NEW TradingView Indicator",
+          "confidence": 0.9385
+        },
+        {
+          "text": "That is VERY Accurate",
+          "confidence": 0.9614
+        },
+        {
+          "text": "|",
+          "confidence": 0.8923
+        },
+        {
+          "text": "|",
+          "confidence": 0.8993
+        },
+        {
+          "text": "I\"",
+          "confidence": 0.5761
+        },
+        {
+          "text": "“i",
+          "confidence": 0.5607
+        }
+      ]
+    },
+    {
+      "seconds": 82.26,
+      "frame": "08-0082.26s.jpg",
+      "lines": [
+        {
+          "text": "NEW TradingView Indicator",
+          "confidence": 0.9244
+        },
+        {
+          "text": "That is VERY Accurate",
+          "confidence": 0.9635
+        },
+        {
+          "text": "%",
+          "confidence": 0.9037
+        },
+        {
+          "text": "% % 1%",
+          "confidence": 0.8451
+        },
+        {
+          "text": "1%",
+          "confidence": 0.9556
+        },
+        {
+          "text": "1%",
+          "confidence": 0.9519
+        },
+        {
+          "text": "ha\"",
+          "confidence": 0.5525
+        },
+        {
+          "text": "i",
+          "confidence": 0.6123
+        },
+        {
+          "text": "i",
+          "confidence": 0.6868
+        },
+        {
+          "text": "1%:",
+          "confidence": 0.6732
+        },
+        {
+          "text": "%",
+          "confidence": 0.9104
+        },
+        {
+          "text": "1%",
+          "confidence": 0.9529
+        },
+        {
+          "text": "1%",
+          "confidence": 0.9574
+        },
+        {
+          "text": "1%",
+          "confidence": 0.9532
+        },
+        {
+          "text": "1%",
+          "confidence": 0.9505
+        },
+        {
+          "text": "1%1% 1%1%",
+          "confidence": 0.7814
+        },
+        {
+          "text": "1%",
+          "confidence": 0.9409
+        },
+        {
+          "text": "%",
+          "confidence": 0.9245
+        },
+        {
+          "text": "1%",
+          "confidence": 0.8221
+        },
+        {
+          "text": "1%",
+          "confidence": 0.9616
+        },
+        {
+          "text": "1%,",
+          "confidence": 0.6591
+        },
+        {
+          "text": "1%",
+          "confidence": 0.9459
+        },
+        {
+          "text": "ch cell",
+          "confidence": 0.9027
+        },
+        {
+          "text": "1%\"",
+          "confidence": 0.5518
+        },
+        {
+          "text": "19",
+          "confidence": 0.6325
+        },
+        {
+          "text": "%",
+          "confidence": 0.9178
+        },
+        {
+          "text": "1%",
+          "confidence": 0.955
+        },
+        {
+          "text": "1%",
+          "confidence": 0.9556
+        },
+        {
+          "text": "1%",
+          "confidence": 0.6796
+        },
+        {
+          "text": "1%",
+          "confidence": 0.6632
+        },
+        {
+          "text": "1%,",
+          "confidence": 0.8639
+        },
+        {
+          "text": "1%,",
+          "confidence": 0.9043
+        },
+        {
+          "text": "!",
+          "confidence": 0.7236
+        },
+        {
+          "text": "1%",
+          "confidence": 0.7293
+        },
+        {
+          "text": "1%",
+          "confidence": 0.9202
+        },
+        {
+          "text": "1%",
+          "confidence": 0.9604
+        },
+        {
+          "text": "1%",
+          "confidence": 0.9576
+        },
+        {
+          "text": "%",
+          "confidence": 0.675
+        },
+        {
+          "text": "%",
+          "confidence": 0.8919
+        },
+        {
+          "text": "1%",
+          "confidence": 0.961
+        },
+        {
+          "text": "1%",
+          "confidence": 0.9615
+        },
+        {
+          "text": "i",
+          "confidence": 0.5682
+        }
+      ]
+    },
+    {
+      "seconds": 92.54,
+      "frame": "09-0092.54s.jpg",
+      "lines": [
+        {
+          "text": "NEW TradingView Indicator",
+          "confidence": 0.9296
+        },
+        {
+          "text": "That is VERY Accurate",
+          "confidence": 0.9623
+        },
+        {
+          "text": "4",
+          "confidence": 0.8377
+        },
+        {
+          "text": "‘and no",
+          "confidence": 0.6392
+        },
+        {
+          "text": "only.",
+          "confidence": 0.8127
+        }
+      ]
+    },
+    {
+      "seconds": 102.83,
+      "frame": "10-0102.83s.jpg",
+      "lines": [
+        {
+          "text": "NEW TradingView Indicator",
+          "confidence": 0.928
+        },
+        {
+          "text": "That is VERY Accurate",
+          "confidence": 0.959
+        },
+        {
+          "text": "J) Trade",
+          "confidence": 0.674
+        },
+        {
+          "text": "G49",
+          "confidence": 0.5694
+        },
+        {
+          "text": "ind Out",
+          "confidence": 0.6189
+        },
+        {
+          "text": "2025",
+          "confidence": 0.7803
+        },
+        {
+          "text": "eco,",
+          "confidence": 0.5532
+        },
+        {
+          "text": "©",
+          "confidence": 0.5836
+        },
+        {
+          "text": "a",
+          "confidence": 0.7215
+        },
+        {
+          "text": "“LINK IN THE DESCRIPTION",
+          "confidence": 0.8939
+        },
+        {
+          "text": "Trading",
+          "confidence": 0.8851
+        },
+        {
+          "text": "th purposes ony",
+          "confidence": 0.5942
+        },
+        {
+          "text": "results.",
+          "confidence": 0.8237
+        }
+      ]
+    },
+    {
+      "seconds": 113.11,
+      "frame": "11-0113.11s.jpg",
+      "lines": [
+        {
+          "text": "NEW TradingView Indicator",
+          "confidence": 0.9284
+        },
+        {
+          "text": "That is VERY Accurate",
+          "confidence": 0.9606
+        },
+        {
+          "text": "——",
+          "confidence": 0.7566
+        },
+        {
+          "text": "Swing Length",
+          "confidence": 0.9635
+        },
+        {
+          "text": "20",
+          "confidence": 0.97
+        },
+        {
+          "text": "Maximum Reversals",
+          "confidence": 0.9669
+        },
+        {
+          "text": "1000",
+          "confidence": 0.97
+        },
+        {
+          "text": "Probability",
+          "confidence": 0.9684
+        },
+        {
+          "text": "Beyond... v",
+          "confidence": 0.8676
+        },
+        {
+          "text": "PERCENTILE",
+          "confidence": 0.9639
+        },
+        {
+          "text": "E",
+          "confidence": 0.8631
+        }
+      ]
+    },
+    {
+      "seconds": 123.39,
+      "frame": "12-0123.39s.jpg",
+      "lines": [
+        {
+          "text": "NEW TradingView Indicator",
+          "confidence": 0.9311
+        },
+        {
+          "text": "That is VERY Accurate",
+          "confidence": 0.9601
+        },
+        {
+          "text": "INACCURATE",
+          "confidence": 0.9622
+        },
+        {
+          "text": "te",
+          "confidence": 0.6447
+        },
+        {
+          "text": "4",
+          "confidence": 0.6837
+        },
+        {
+          "text": "5%",
+          "confidence": 0.8642
+        },
+        {
+          "text": "4036'",
+          "confidence": 0.6855
+        },
+        {
+          "text": "Bs",
+          "confidence": 0.7729
+        },
+        {
+          "text": "O27",
+          "confidence": 0.6571
+        },
+        {
+          "text": "i",
+          "confidence": 0.6983
+        }
+      ]
+    },
+    {
+      "seconds": 133.67,
+      "frame": "13-0133.67s.jpg",
+      "lines": [
+        {
+          "text": "NEW TradingView Indicator",
+          "confidence": 0.9314
+        },
+        {
+          "text": "That is VERY Accurate",
+          "confidence": 0.9589
+        },
+        {
+          "text": "al",
+          "confidence": 0.6111
+        },
+        {
+          "text": "wit",
+          "confidence": 0.6666
+        }
+      ]
+    },
+    {
+      "seconds": 143.96,
+      "frame": "14-0143.96s.jpg",
+      "lines": [
+        {
+          "text": "NEW TradingView Indicator",
+          "confidence": 0.9334
+        },
+        {
+          "text": "That is VERY Accurate",
+          "confidence": 0.9603
+        },
+        {
+          "text": "90",
+          "confidence": 0.9678
+        },
+        {
+          "text": "Dotted",
+          "confidence": 0.9612
+        },
+        {
+          "text": "v",
+          "confidence": 0.8056
+        },
+        {
+          "text": "A% 12%",
+          "confidence": 0.6984
+        },
+        {
+          "text": "DASHBOARD",
+          "confidence": 0.9665
+        },
+        {
+          "text": "( Show Dashboard",
+          "confidence": 0.7603
+        },
+        {
+          "text": "Position",
+          "confidence": 0.9671
+        },
+        {
+          "text": "Top Right",
+          "confidence": 0.9434
+        },
+        {
+          "text": "Cinn",
+          "confidence": 0.6424
+        }
+      ]
+    },
+    {
+      "seconds": 154.24,
+      "frame": "15-0154.24s.jpg",
+      "lines": [
+        {
+          "text": "NEW TradingView Indicator",
+          "confidence": 0.9362
+        },
+        {
+          "text": "That is VERY Accurate",
+          "confidence": 0.957
+        },
+        {
+          "text": "|",
+          "confidence": 0.9004
+        },
+        {
+          "text": "40% 36%",
+          "confidence": 0.9258
+        },
+        {
+          "text": "Position",
+          "confidence": 0.9658
+        },
+        {
+          "text": "Top Ri",
+          "confidence": 0.8097
+        },
+        {
+          "text": "2% 24%",
+          "confidence": 0.9616
+        },
+        {
+          "text": "Size",
+          "confidence": 0.9635
+        },
+        {
+          "text": "Norma",
+          "confidence": 0.9674
+        },
+        {
+          "text": "0%",
+          "confidence": 0.869
+        },
+        {
+          "text": "5%",
+          "confidence": 0.9589
+        },
+        {
+          "text": "30%",
+          "confidence": 0.951
+        },
+        {
+          "text": "60% 54%",
+          "confidence": 0.9021
+        },
+        {
+          "text": "%",
+          "confidence": 0.7264
+        },
+        {
+          "text": "42% 36%",
+          "confidence": 0.9395
+        },
+        {
+          "text": "70%",
+          "confidence": 0.9665
+        },
+        {
+          "text": "3%",
+          "confidence": 0.9532
+        },
+        {
+          "text": "6%",
+          "confidence": 0.9493
+        },
+        {
+          "text": "9% ¢",
+          "confidence": 0.8856
+        },
+        {
+          "text": "2%",
+          "confidence": 0.9425
+        },
+        {
+          "text": "STYLE",
+          "confidence": 0.9676
+        },
+        {
+          "text": "72",
+          "confidence": 0.9524
+        },
+        {
+          "text": "64%",
+          "confidence": 0.9636
+        },
+        {
+          "text": "56% 18%",
+          "confidence": 0.8817
+        },
+        {
+          "text": "72%",
+          "confidence": 0.9575
+        },
+        {
+          "text": "63% 54%",
+          "confidence": 0.937
+        },
+        {
+          "text": "iv} Show Grid",
+          "confidence": 0.9457
+        },
+        {
+          "text": "h",
+          "confidence": 0.6322
+        },
+        {
+          "text": "Size",
+          "confidence": 0.9656
+        },
+        {
+          "text": "Norma",
+          "confidence": 0.9655
+        },
+        {
+          "text": "80%",
+          "confidence": 0.9639
+        },
+        {
+          "text": "70% 60%",
+          "confidence": 0.967
+        }
+      ]
+    },
+    {
+      "seconds": 164.52,
+      "frame": "16-0164.52s.jpg",
+      "lines": [
+        {
+          "text": "NEW TradingView Indicator",
+          "confidence": 0.933
+        },
+        {
+          "text": "That is VERY Accurate",
+          "confidence": 0.958
+        },
+        {
+          "text": "20% 169",
+          "confidence": 0.6704
+        },
+        {
+          "text": "17005",
+          "confidence": 0.9309
+        },
+        {
+          "text": "209)",
+          "confidence": 0.7347
+        },
+        {
+          "text": "1.17084",
+          "confidence": 0.9461
+        },
+        {
+          "text": "1.17169",
+          "confidence": 0.9467
+        },
+        {
+          "text": "1.17323",
+          "confidence": 0.9355
+        },
+        {
+          "text": "32% 24%",
+          "confidence": 0.8192
+        },
+        {
+          "text": "16%",
+          "confidence": 0.9354
+        },
+        {
+          "text": "1.17694",
+          "confidence": 0.9413
+        },
+        {
+          "text": "6",
+          "confidence": 0.6781
+        },
+        {
+          "text": "27%",
+          "confidence": 0.8094
+        },
+        {
+          "text": "18%",
+          "confidence": 0.9446
+        },
+        {
+          "text": "9%",
+          "confidence": 0.7162
+        },
+        {
+          "text": "30",
+          "confidence": 0.7902
+        },
+        {
+          "text": "20%",
+          "confidence": 0.9344
+        },
+        {
+          "text": "10%",
+          "confidence": 0.9691
+        },
+        {
+          "text": "4",
+          "confidence": 0.5647
+        }
+      ]
+    },
+    {
+      "seconds": 174.8,
+      "frame": "17-0174.80s.jpg",
+      "lines": [
+        {
+          "text": "NEW TradingView Indicator",
+          "confidence": 0.9359
+        },
+        {
+          "text": "That is VERY Accurate",
+          "confidence": 0.9598
+        },
+        {
+          "text": "=",
+          "confidence": 0.6931
+        },
+        {
+          "text": "%28Y",
+          "confidence": 0.6288
+        },
+        {
+          "text": "uy",
+          "confidence": 0.7119
+        },
+        {
+          "text": "16%",
+          "confidence": 0.9676
+        },
+        {
+          "text": "27% 18%",
+          "confidence": 0.8235
+        },
+        {
+          "text": "B0% 40%",
+          "confidence": 0.8532
+        },
+        {
+          "text": "20%",
+          "confidence": 0.9652
+        },
+        {
+          "text": "70th",
+          "confidence": 0.8229
+        }
+      ]
+    },
+    {
+      "seconds": 185.09,
+      "frame": "18-0185.09s.jpg",
+      "lines": [
+        {
+          "text": "NEW TradingView Indicator",
+          "confidence": 0.9279
+        },
+        {
+          "text": "That is VERY Accurate",
+          "confidence": 0.9624
+        },
+        {
+          "text": "18)",
+          "confidence": 0.74
+        },
+        {
+          "text": "1.15928",
+          "confidence": 0.965
+        },
+        {
+          "text": "|",
+          "confidence": 0.7298
+        },
+        {
+          "text": "16%",
+          "confidence": 0.9597
+        },
+        {
+          "text": "8%",
+          "confidence": 0.9646
+        },
+        {
+          "text": "%",
+          "confidence": 0.8316
+        },
+        {
+          "text": "14%",
+          "confidence": 0.9566
+        },
+        {
+          "text": "7%",
+          "confidence": 0.9597
+        },
+        {
+          "text": "12%",
+          "confidence": 0.9617
+        },
+        {
+          "text": "6",
+          "confidence": 0.9684
+        },
+        {
+          "text": "45%",
+          "confidence": 0.6293
+        },
+        {
+          "text": "10%",
+          "confidence": 0.9654
+        },
+        {
+          "text": "5%",
+          "confidence": 0.9661
+        },
+        {
+          "text": "A%",
+          "confidence": 0.8123
+        },
+        {
+          "text": "8",
+          "confidence": 0.9522
+        }
+      ]
+    },
+    {
+      "seconds": 195.37,
+      "frame": "19-0195.37s.jpg",
+      "lines": [
+        {
+          "text": "NEW TradingView Indicator",
+          "confidence": 0.9332
+        },
+        {
+          "text": "That is VERY Accurate",
+          "confidence": 0.961
+        },
+        {
+          "text": "16%",
+          "confidence": 0.9586
+        },
+        {
+          "text": "8%",
+          "confidence": 0.9661
+        },
+        {
+          "text": "% 14%",
+          "confidence": 0.8552
+        },
+        {
+          "text": "7%",
+          "confidence": 0.9199
+        },
+        {
+          "text": "60%4",
+          "confidence": 0.9008
+        },
+        {
+          "text": "12%",
+          "confidence": 0.9666
+        },
+        {
+          "text": "6%",
+          "confidence": 0.9642
+        },
+        {
+          "text": "40%",
+          "confidence": 0.6891
+        },
+        {
+          "text": "5%",
+          "confidence": 0.9604
+        },
+        {
+          "text": "OF",
+          "confidence": 0.6983
+        }
+      ]
+    },
+    {
+      "seconds": 205.65,
+      "frame": "20-0205.65s.jpg",
+      "lines": [
+        {
+          "text": "NEW TradingView Indicator",
+          "confidence": 0.9262
+        },
+        {
+          "text": "That is VERY Accurate",
+          "confidence": 0.9624
+        },
+        {
+          "text": "|",
+          "confidence": 0.5938
+        },
+        {
+          "text": "27%",
+          "confidence": 0.7077
+        },
+        {
+          "text": "30%",
+          "confidence": 0.7135
+        }
+      ]
+    },
+    {
+      "seconds": 215.93,
+      "frame": "21-0215.93s.jpg",
+      "lines": [
+        {
+          "text": "NEW TradingView Indicator",
+          "confidence": 0.9307
+        },
+        {
+          "text": "That is VERY Accurate",
+          "confidence": 0.9624
+        },
+        {
+          "text": "45",
+          "confidence": 0.9569
+        },
+        {
+          "text": "I",
+          "confidence": 0.81
+        },
+        {
+          "text": "BO% 80%",
+          "confidence": 0.7786
+        },
+        {
+          "text": "70",
+          "confidence": 0.868
+        },
+        {
+          "text": "160",
+          "confidence": 0.6318
+        },
+        {
+          "text": "0%; 40%",
+          "confidence": 0.8462
+        },
+        {
+          "text": "i",
+          "confidence": 0.7013
+        },
+        {
+          "text": "ij",
+          "confidence": 0.6718
+        }
+      ]
+    },
+    {
+      "seconds": 226.22,
+      "frame": "22-0226.22s.jpg",
+      "lines": [
+        {
+          "text": "NEW TradingView Indicator",
+          "confidence": 0.9317
+        },
+        {
+          "text": "That is VERY Accurate",
+          "confidence": 0.9623
+        },
+        {
+          "text": "40%: 32",
+          "confidence": 0.9212
+        },
+        {
+          "text": "24",
+          "confidence": 0.9659
+        },
+        {
+          "text": "1",
+          "confidence": 0.902
+        },
+        {
+          "text": "36",
+          "confidence": 0.6839
+        },
+        {
+          "text": "27%",
+          "confidence": 0.9691
+        },
+        {
+          "text": "Hl",
+          "confidence": 0.5855
+        },
+        {
+          "text": "0' 6",
+          "confidence": 0.7973
+        },
+        {
+          "text": "7",
+          "confidence": 0.5695
+        }
+      ]
+    },
+    {
+      "seconds": 236.5,
+      "frame": "23-0236.50s.jpg",
+      "lines": [
+        {
+          "text": "NEW TradingView Indicator",
+          "confidence": 0.9326
+        },
+        {
+          "text": "That is VERY Accurate",
+          "confidence": 0.9627
+        },
+        {
+          "text": "90%8 1%",
+          "confidence": 0.8379
+        },
+        {
+          "text": "54% 45% 36% 27% 18",
+          "confidence": 0.8936
+        },
+        {
+          "text": "|",
+          "confidence": 0.8223
+        },
+        {
+          "text": "80% | 70% 4",
+          "confidence": 0.8117
+        },
+        {
+          "text": "'% i 50%: 40%",
+          "confidence": 0.6991
+        },
+        {
+          "text": "30%",
+          "confidence": 0.9623
+        },
+        {
+          "text": "20%",
+          "confidence": 0.9657
+        },
+        {
+          "text": "|",
+          "confidence": 0.7288
+        },
+        {
+          "text": "a",
+          "confidence": 0.7557
+        },
+        {
+          "text": "0.00156 (0.13%) 1.6, Amount: 750,",
+          "confidence": 0.7361
+        }
+      ]
+    },
+    {
+      "seconds": 246.78,
+      "frame": "24-0246.78s.jpg",
+      "lines": [
+        {
+          "text": "NEW TradingView Indicator",
+          "confidence": 0.9296
+        },
+        {
+          "text": "That is VERY Accurate",
+          "confidence": 0.9584
+        },
+        {
+          "text": "48",
+          "confidence": 0.9602
+        },
+        {
+          "text": "A2%",
+          "confidence": 0.8168
+        },
+        {
+          "text": "0",
+          "confidence": 0.8923
+        },
+        {
+          "text": "24%",
+          "confidence": 0.9676
+        },
+        {
+          "text": "18%",
+          "confidence": 0.9599
+        },
+        {
+          "text": "12%",
+          "confidence": 0.9659
+        },
+        {
+          "text": "42",
+          "confidence": 0.9635
+        },
+        {
+          "text": "35%",
+          "confidence": 0.964
+        },
+        {
+          "text": "28%",
+          "confidence": 0.968
+        },
+        {
+          "text": "21%",
+          "confidence": 0.9335
+        },
+        {
+          "text": "14%",
+          "confidence": 0.9636
+        },
+        {
+          "text": "4",
+          "confidence": 0.9248
+        },
+        {
+          "text": "40%",
+          "confidence": 0.9651
+        },
+        {
+          "text": "24%",
+          "confidence": 0.9647
+        },
+        {
+          "text": "16",
+          "confidence": 0.9698
+        },
+        {
+          "text": "8Y",
+          "confidence": 0.6095
+        },
+        {
+          "text": "36'",
+          "confidence": 0.8461
+        },
+        {
+          "text": "2",
+          "confidence": 0.9702
+        },
+        {
+          "text": "18%",
+          "confidence": 0.9638
+        },
+        {
+          "text": "|",
+          "confidence": 0.7763
+        },
+        {
+          "text": "any.",
+          "confidence": 0.6576
+        },
+        {
+          "text": "10%",
+          "confidence": 0.8873
+        }
+      ]
+    },
+    {
+      "seconds": 257.06,
+      "frame": "25-0257.06s.jpg",
+      "lines": [
+        {
+          "text": "NEW TradingView Indicator",
+          "confidence": 0.9275
+        },
+        {
+          "text": "That is VERY Accurate",
+          "confidence": 0.9594
+        },
+        {
+          "text": "30%",
+          "confidence": 0.9538
+        },
+        {
+          "text": "90% 81%",
+          "confidence": 0.9397
+        },
+        {
+          "text": "|",
+          "confidence": 0.6923
+        },
+        {
+          "text": "0% 72%",
+          "confidence": 0.8744
+        },
+        {
+          "text": "249",
+          "confidence": 0.9418
+        },
+        {
+          "text": "21",
+          "confidence": 0.9668
+        },
+        {
+          "text": "14",
+          "confidence": 0.9589
+        },
+        {
+          "text": "0% 54%",
+          "confidence": 0.927
+        },
+        {
+          "text": "18",
+          "confidence": 0.9576
+        }
+      ]
+    },
+    {
+      "seconds": 267.35,
+      "frame": "26-0267.35s.jpg",
+      "lines": [
+        {
+          "text": "NEW TradingView Indicator",
+          "confidence": 0.9324
+        },
+        {
+          "text": "That is VERY Accurate",
+          "confidence": 0.9637
+        },
+        {
+          "text": "80% 72% 64%",
+          "confidence": 0.8461
+        },
+        {
+          "text": "ear",
+          "confidence": 0.5574
+        },
+        {
+          "text": "0% 63%",
+          "confidence": 0.9254
+        },
+        {
+          "text": "0",
+          "confidence": 0.5652
+        }
+      ]
+    },
+    {
+      "seconds": 277.63,
+      "frame": "27-0277.63s.jpg",
+      "lines": [
+        {
+          "text": "NEW TradingView Indicator",
+          "confidence": 0.9123
+        },
+        {
+          "text": "That is VERY Accurate",
+          "confidence": 0.9619
+        },
+        {
+          "text": "ri!",
+          "confidence": 0.5566
+        },
+        {
+          "text": "i",
+          "confidence": 0.6114
+        }
+      ]
+    },
+    {
+      "seconds": 287.91,
+      "frame": "28-0287.91s.jpg",
+      "lines": [
+        {
+          "text": "NEW TradingView Indicator",
+          "confidence": 0.9276
+        },
+        {
+          "text": "That is VERY Accurate",
+          "confidence": 0.9636
+        },
+        {
+          "text": "1.1620!",
+          "confidence": 0.9392
+        },
+        {
+          "text": "1.1636!",
+          "confidence": 0.9151
+        },
+        {
+          "text": "1",
+          "confidence": 0.967
+        },
+        {
+          "text": "1.1668:",
+          "confidence": 0.8914
+        },
+        {
+          "text": "1",
+          "confidence": 0.9679
+        },
+        {
+          "text": "| yl 50% 18%",
+          "confidence": 0.6621
+        },
+        {
+          "text": "50% 40%",
+          "confidence": 0.6386
+        },
+        {
+          "text": "30%",
+          "confidence": 0.9585
+        },
+        {
+          "text": "20%",
+          "confidence": 0.9655
+        },
+        {
+          "text": "10%",
+          "confidence": 0.9645
+        }
+      ]
+    },
+    {
+      "seconds": 298.19,
+      "frame": "29-0298.19s.jpg",
+      "lines": [
+        {
+          "text": "NEW TradingView Indicator",
+          "confidence": 0.9323
+        },
+        {
+          "text": "That is VERY Accurate",
+          "confidence": 0.9585
+        },
+        {
+          "text": "346",
+          "confidence": 0.5935
+        },
+        {
+          "text": "|",
+          "confidence": 0.9412
+        },
+        {
+          "text": "—",
+          "confidence": 0.6515
+        }
+      ]
+    },
+    {
+      "seconds": 308.48,
+      "frame": "30-0308.48s.jpg",
+      "lines": [
+        {
+          "text": "NEW TradingView Indicator",
+          "confidence": 0.9333
+        },
+        {
+          "text": "That is VERY Accurate",
+          "confidence": 0.9627
+        },
+        {
+          "text": "Trade",
+          "confidence": 0.8577
+        },
+        {
+          "text": "Save",
+          "confidence": 0.9306
+        },
+        {
+          "text": "come te designed io highligh tend",
+          "confidence": 0.6389
+        },
+        {
+          "text": "this s for educational",
+          "confidence": 0.8028
+        },
+        {
+          "text": "can guarantee",
+          "confidence": 0.797
+        }
+      ]
+    },
+    {
+      "seconds": 318.76,
+      "frame": "31-0318.76s.jpg",
+      "lines": [
+        {
+          "text": "NEW TradingView Indicator",
+          "confidence": 0.9316
+        },
+        {
+          "text": "That is VERY Accurate",
+          "confidence": 0.9636
+        },
+        {
+          "text": "LuxAlgo - Probability Grid",
+          "confidence": 0.9437
+        },
+        {
+          "text": "Inputs",
+          "confidence": 0.9662
+        },
+        {
+          "text": "Style",
+          "confidence": 0.9647
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9697
+        },
+        {
+          "text": "“a",
+          "confidence": 0.6451
+        },
+        {
+          "text": "Swing Length",
+          "confidence": 0.9614
+        },
+        {
+          "text": "25",
+          "confidence": 0.9659
+        },
+        {
+          "text": "v",
+          "confidence": 0.6751
+        },
+        {
+          "text": "Maximum Reversals",
+          "confidence": 0.9648
+        },
+        {
+          "text": "1000",
+          "confidence": 0.587
+        },
+        {
+          "text": "v",
+          "confidence": 0.7705
+        },
+        {
+          "text": "Normalize Data",
+          "confidence": 0.9688
+        }
+      ]
+    },
+    {
+      "seconds": 329.04,
+      "frame": "32-0329.04s.jpg",
+      "lines": [
+        {
+          "text": "NEW TradingView Indicator",
+          "confidence": 0.9379
+        },
+        {
+          "text": "That is VERY Accurate",
+          "confidence": 0.9595
+        }
+      ]
+    },
+    {
+      "seconds": 339.32,
+      "frame": "33-0339.32s.jpg",
+      "lines": [
+        {
+          "text": "NEW TradingView Indicator",
+          "confidence": 0.9332
+        },
+        {
+          "text": "That is VERY Accurate",
+          "confidence": 0.963
+        },
+        {
+          "text": "|",
+          "confidence": 0.9324
+        }
+      ]
+    },
+    {
+      "seconds": 349.61,
+      "frame": "34-0349.61s.jpg",
+      "lines": [
+        {
+          "text": "NEW TradingView Indicator",
+          "confidence": 0.9316
+        },
+        {
+          "text": "That is VERY Accurate",
+          "confidence": 0.9598
+        },
+        {
+          "text": "70th",
+          "confidence": 0.9427
+        },
+        {
+          "text": "30%",
+          "confidence": 0.9635
+        },
+        {
+          "text": "20'",
+          "confidence": 0.9099
+        },
+        {
+          "text": "iat",
+          "confidence": 0.5946
+        },
+        {
+          "text": "|",
+          "confidence": 0.9337
+        },
+        {
+          "text": "27%",
+          "confidence": 0.9644
+        },
+        {
+          "text": "18'",
+          "confidence": 0.893
+        },
+        {
+          "text": "24%",
+          "confidence": 0.9631
+        },
+        {
+          "text": "16",
+          "confidence": 0.9644
+        },
+        {
+          "text": "21%",
+          "confidence": 0.9581
+        },
+        {
+          "text": "14",
+          "confidence": 0.9676
+        },
+        {
+          "text": "23630 24 %",
+          "confidence": 0.7173
+        },
+        {
+          "text": "18%",
+          "confidence": 0.9639
+        },
+        {
+          "text": "12'",
+          "confidence": 0.7708
+        }
+      ]
+    },
+    {
+      "seconds": 359.89,
+      "frame": "35-0359.89s.jpg",
+      "lines": [
+        {
+          "text": "NEW TradingView Indicator",
+          "confidence": 0.9303
+        },
+        {
+          "text": "That is VERY Accurate",
+          "confidence": 0.9633
+        },
+        {
+          "text": "|",
+          "confidence": 0.7724
+        }
+      ]
+    }
+  ]
+}

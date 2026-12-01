@@ -1,0 +1,56 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+Alert:
+
+[4.08s frame 01-0004.08s.jpg]
+Ultimate Bias PRO
+~ @
+_
+—
+|
+|
+
+[8.16s frame 02-0008.16s.jpg]
+|
+iny
+Cancelar
+Aceptar
+25
+26
+27
+28
+del precio
+
+[12.24s frame 03-0012.24s.jpg]
+|
+|
+|
+||
+| \
+ill.
+|
+| |
+y estructura
+
+[16.31s frame 04-0016.31s.jpg]
+fixed High
+|
+Hl
+| |
+
+[20.39s frame 05-0020.39s.jpg]
+||
+|
+|
+|
+
+[24.47s frame 06-0024.47s.jpg]
+I
+|
+i
+estén alineadas
+
+[28.55s frame 07-0028.55s.jpg]
+|
+p

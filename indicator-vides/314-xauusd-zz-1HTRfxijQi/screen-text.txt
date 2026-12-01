@@ -1,0 +1,50 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+1
+|
+mr
+| |
+
+[2.70s frame 01-0002.70s.jpg]
+BOS + LIQUIDITY + FIB
+Range Liquidity
+J
+An
+
+[5.40s frame 02-0005.40s.jpg]
+BOS + LIQUIDITY + FIB
+Range Liquidity
+0.382
+
+[8.11s frame 03-0008.11s.jpg]
+BOS + LIQUIDITY + FIB
+i"
+s ry "
+J
+Entry Long
+
+[10.81s frame 04-0010.81s.jpg]
+BOS + LIQUIDITY + FIB
+Target
+Range Liquidity
+Lint
+|
+Entry Long
+Stop-Loss
+
+[13.51s frame 05-0013.51s.jpg]
+BOS + LIQUIDITY + FIB
+Target
+Range Liquidity
+\ it
+Stop-Loss
+
+[16.21s frame 06-0016.21s.jpg]
+BOS + LIQUIDITY + FIB
+Target
+it it
+iquidity
+
+[18.92s frame 07-0018.92s.jpg]
+BOS + LIQUIDITY + FIB

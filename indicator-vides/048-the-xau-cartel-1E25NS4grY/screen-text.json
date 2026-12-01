@@ -1,0 +1,732 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 5.28,
+      "frame": "01-0005.28s.jpg",
+      "lines": [
+        {
+          "text": "THE XAU CARTEL",
+          "confidence": 0.9239
+        },
+        {
+          "text": "FAIR VALUE GAPS",
+          "confidence": 0.9634
+        },
+        {
+          "text": "EXAMPLE CHART",
+          "confidence": 0.9465
+        },
+        {
+          "text": "(THE HOLE (FVG))",
+          "confidence": 0.7757
+        }
+      ]
+    },
+    {
+      "seconds": 10.56,
+      "frame": "02-0010.56s.jpg",
+      "lines": [
+        {
+          "text": "am THE XAU CARTEL",
+          "confidence": 0.9105
+        },
+        {
+          "text": "FAIR VALUE GAPS",
+          "confidence": 0.9583
+        },
+        {
+          "text": "| @ a FAIR VALUE GAP",
+          "confidence": 0.8763
+        },
+        {
+          "text": "EVERYTHING about fair",
+          "confidence": 0.9548
+        }
+      ]
+    },
+    {
+      "seconds": 15.83,
+      "frame": "03-0015.83s.jpg",
+      "lines": [
+        {
+          "text": "mm THE XAU CARTEL",
+          "confidence": 0.8917
+        },
+        {
+          "text": "FAIR VALUE GAPS",
+          "confidence": 0.9654
+        }
+      ]
+    },
+    {
+      "seconds": 21.11,
+      "frame": "04-0021.11s.jpg",
+      "lines": [
+        {
+          "text": "am THE XAU CARTEL",
+          "confidence": 0.8965
+        },
+        {
+          "text": "FAIR VALUE GAPS",
+          "confidence": 0.9577
+        },
+        {
+          "text": "BULLISH FAIR VALUE GAP",
+          "confidence": 0.9203
+        },
+        {
+          "text": "EXAMPLE CHART",
+          "confidence": 0.9513
+        },
+        {
+          "text": "ae",
+          "confidence": 0.6702
+        },
+        {
+          "text": "An FVG is a 3-CANDLE pattern.",
+          "confidence": 0.9281
+        }
+      ]
+    },
+    {
+      "seconds": 26.39,
+      "frame": "05-0026.39s.jpg",
+      "lines": [
+        {
+          "text": "am THE XAU CARTEL",
+          "confidence": 0.9169
+        },
+        {
+          "text": "FAIR VALUE GAPS",
+          "confidence": 0.9633
+        },
+        {
+          "text": "=",
+          "confidence": 0.9033
+        },
+        {
+          "text": "Candle 2 is BIG and FAST. Wicks of",
+          "confidence": 0.8613
+        }
+      ]
+    },
+    {
+      "seconds": 31.67,
+      "frame": "06-0031.67s.jpg",
+      "lines": [
+        {
+          "text": "mm THE XAU CARTEL",
+          "confidence": 0.8786
+        },
+        {
+          "text": "FAIR VALUE GAPS",
+          "confidence": 0.9587
+        },
+        {
+          "text": "BULLISH FAIR VALUE GAP",
+          "confidence": 0.9158
+        },
+        {
+          "text": "EXAMPLE CHART",
+          "confidence": 0.9651
+        },
+        {
+          "text": "pe",
+          "confidence": 0.711
+        },
+        {
+          "text": "That empty space = the GAP.",
+          "confidence": 0.9545
+        },
+        {
+          "text": "Candlel",
+          "confidence": 0.745
+        }
+      ]
+    },
+    {
+      "seconds": 36.94,
+      "frame": "07-0036.94s.jpg",
+      "lines": [
+        {
+          "text": "am THE XAU CARTEL",
+          "confidence": 0.8779
+        },
+        {
+          "text": "FAIR VALUE GAPS",
+          "confidence": 0.961
+        },
+        {
+          "text": "FVG = IMBALANCE. Same",
+          "confidence": 0.9487
+        }
+      ]
+    },
+    {
+      "seconds": 42.22,
+      "frame": "08-0042.22s.jpg",
+      "lines": [
+        {
+          "text": "am THE XAU CARTEL",
+          "confidence": 0.9122
+        },
+        {
+          "text": "FAIR VALUE GAPS",
+          "confidence": 0.959
+        },
+        {
+          "text": "=",
+          "confidence": 0.6302
+        },
+        {
+          "text": "WHY PRICE RETURNS.",
+          "confidence": 0.8692
+        },
+        {
+          "text": "EXAMPLE CHART",
+          "confidence": 0.9213
+        },
+        {
+          "text": "Inside the",
+          "confidence": 0.963
+        }
+      ]
+    },
+    {
+      "seconds": 47.5,
+      "frame": "09-0047.50s.jpg",
+      "lines": [
+        {
+          "text": "am THE XAU CARTEL",
+          "confidence": 0.929
+        },
+        {
+          "text": "FAIR VALUE GAPS",
+          "confidence": 0.9608
+        },
+        {
+          "text": "==",
+          "confidence": 0.6907
+        },
+        {
+          "text": "WHY PRICE RETURNS,",
+          "confidence": 0.8806
+        },
+        {
+          "text": "EXAMPLE CHART",
+          "confidence": 0.9414
+        },
+        {
+          "text": "So price",
+          "confidence": 0.9671
+        }
+      ]
+    },
+    {
+      "seconds": 52.78,
+      "frame": "10-0052.78s.jpg",
+      "lines": [
+        {
+          "text": "am THE XAU CARTEL",
+          "confidence": 0.8655
+        },
+        {
+          "text": "FAIR VALUE GAPS",
+          "confidence": 0.956
+        },
+        {
+          "text": "=>",
+          "confidence": 0.5888
+        },
+        {
+          "text": "| TAPS THE FLIED )",
+          "confidence": 0.7797
+        },
+        {
+          "text": "Often it only taps the MIDDLE. The",
+          "confidence": 0.9636
+        },
+        {
+          "text": "50%",
+          "confidence": 0.959
+        }
+      ]
+    },
+    {
+      "seconds": 58.05,
+      "frame": "11-0058.05s.jpg",
+      "lines": [
+        {
+          "text": "am THE XAU CARTEL",
+          "confidence": 0.888
+        },
+        {
+          "text": "FAIR VALUE GAPS",
+          "confidence": 0.9593
+        },
+        {
+          "text": "BEGINNER » ADVANCED",
+          "confidence": 0.9368
+        },
+        {
+          "text": "THE 3 TYPES",
+          "confidence": 0.9496
+        },
+        {
+          "text": "LEVEL 3: the",
+          "confidence": 0.9653
+        }
+      ]
+    },
+    {
+      "seconds": 63.33,
+      "frame": "12-0063.33s.jpg",
+      "lines": [
+        {
+          "text": "am THE XAU CARTEL",
+          "confidence": 0.9136
+        },
+        {
+          "text": "FAIR VALUE GAPS",
+          "confidence": 0.9615
+        },
+        {
+          "text": "i",
+          "confidence": 0.6172
+        }
+      ]
+    },
+    {
+      "seconds": 68.61,
+      "frame": "13-0068.61s.jpg",
+      "lines": [
+        {
+          "text": "am THE XAU CARTEL",
+          "confidence": 0.9253
+        },
+        {
+          "text": "FAIR VALUE GAPS",
+          "confidence": 0.9545
+        },
+        {
+          "text": "EXAMPLE CHART",
+          "confidence": 0.9234
+        }
+      ]
+    },
+    {
+      "seconds": 73.89,
+      "frame": "14-0073.89s.jpg",
+      "lines": [
+        {
+          "text": "am THE XAU CARTEL",
+          "confidence": 0.926
+        },
+        {
+          "text": "FAIR VALUE GAPS",
+          "confidence": 0.9605
+        },
+        {
+          "text": "=",
+          "confidence": 0.5896
+        },
+        {
+          "text": "Now it FLIPS. Old resistance =",
+          "confidence": 0.9558
+        }
+      ]
+    },
+    {
+      "seconds": 79.16,
+      "frame": "15-0079.16s.jpg",
+      "lines": [
+        {
+          "text": "am THE XAU CARTEL",
+          "confidence": 0.9245
+        },
+        {
+          "text": "FAIR VALUE GAPS",
+          "confidence": 0.9553
+        },
+        {
+          "text": "BEGINNER » ADVANCED",
+          "confidence": 0.9383
+        },
+        {
+          "text": "LEVEL 4",
+          "confidence": 0.8048
+        },
+        {
+          "text": "REAL OR FAKE?",
+          "confidence": 0.9586
+        },
+        {
+          "text": "LEVEL 4: REAL",
+          "confidence": 0.9639
+        }
+      ]
+    },
+    {
+      "seconds": 84.44,
+      "frame": "16-0084.44s.jpg",
+      "lines": [
+        {
+          "text": "THE XAU CARTEL",
+          "confidence": 0.9358
+        },
+        {
+          "text": "FAIR VALUE GAPS",
+          "confidence": 0.962
+        },
+        {
+          "text": "EXAMPLE CHART",
+          "confidence": 0.9199
+        }
+      ]
+    },
+    {
+      "seconds": 89.72,
+      "frame": "17-0089.72s.jpg",
+      "lines": [
+        {
+          "text": "am THE XAU CARTEL",
+          "confidence": 0.9217
+        },
+        {
+          "text": "FAIR VALUE GAPS",
+          "confidence": 0.961
+        },
+        {
+          "text": "FVG",
+          "confidence": 0.5604
+        },
+        {
+          "text": "EXAMPLE CHART",
+          "confidence": 0.9288
+        },
+        {
+          "text": "(ve)",
+          "confidence": 0.5682
+        },
+        {
+          "text": "FRESH + WITH TREND",
+          "confidence": 0.9632
+        },
+        {
+          "text": "of structure after a",
+          "confidence": 0.8195
+        }
+      ]
+    },
+    {
+      "seconds": 95.0,
+      "frame": "18-0095.00s.jpg",
+      "lines": [
+        {
+          "text": "am THE XAU CARTEL",
+          "confidence": 0.9236
+        },
+        {
+          "text": "6",
+          "confidence": 0.5915
+        },
+        {
+          "text": "CHOPPY MARKET",
+          "confidence": 0.9351
+        },
+        {
+          "text": "EXAMPLE CHART",
+          "confidence": 0.9066
+        },
+        {
+          "text": "Tiny gaps in chop? NOISE.",
+          "confidence": 0.9607
+        }
+      ]
+    },
+    {
+      "seconds": 100.27,
+      "frame": "19-0100.27s.jpg",
+      "lines": [
+        {
+          "text": "am THE XAU CARTEL",
+          "confidence": 0.8973
+        },
+        {
+          "text": "FAIR VALUE GAPS",
+          "confidence": 0.957
+        },
+        {
+          "text": "THE ENTRY |",
+          "confidence": 0.7038
+        },
+        {
+          "text": "Find the gap on",
+          "confidence": 0.962
+        }
+      ]
+    },
+    {
+      "seconds": 105.55,
+      "frame": "20-0105.55s.jpg",
+      "lines": [
+        {
+          "text": "am THE XAU CARTEL",
+          "confidence": 0.9289
+        },
+        {
+          "text": "FAIR VALUE GAPS",
+          "confidence": 0.9522
+        },
+        {
+          "text": "= am",
+          "confidence": 0.6237
+        },
+        {
+          "text": "ENTRY MODEL",
+          "confidence": 0.9654
+        },
+        {
+          "text": "EXAMPLE CHART",
+          "confidence": 0.8977
+        },
+        {
+          "text": "Enter at the MIDDLE or on",
+          "confidence": 0.9524
+        }
+      ]
+    },
+    {
+      "seconds": 110.83,
+      "frame": "21-0110.83s.jpg",
+      "lines": [
+        {
+          "text": "am THE XAU CARTEL",
+          "confidence": 0.9189
+        },
+        {
+          "text": "FAIR VALUE GAPS",
+          "confidence": 0.9617
+        },
+        {
+          "text": "ENTRY MODEL",
+          "confidence": 0.9632
+        },
+        {
+          "text": "EXAMPLE CHART",
+          "confidence": 0.9203
+        }
+      ]
+    },
+    {
+      "seconds": 116.11,
+      "frame": "22-0116.11s.jpg",
+      "lines": [
+        {
+          "text": "mm THE XAU CARTEL",
+          "confidence": 0.9126
+        },
+        {
+          "text": "FAIR VALUE GAPS",
+          "confidence": 0.9605
+        },
+        {
+          "text": "==",
+          "confidence": 0.6366
+        }
+      ]
+    },
+    {
+      "seconds": 121.38,
+      "frame": "23-0121.38s.jpg",
+      "lines": [
+        {
+          "text": "am THE XAU CARTEL",
+          "confidence": 0.9359
+        },
+        {
+          "text": "FAIR VALUE GAPS",
+          "confidence": 0.9602
+        },
+        {
+          "text": "EXAMPLE CHART",
+          "confidence": 0.9211
+        },
+        {
+          "text": "a",
+          "confidence": 0.6583
+        },
+        {
+          "text": "2)",
+          "confidence": 0.9702
+        }
+      ]
+    },
+    {
+      "seconds": 126.66,
+      "frame": "24-0126.66s.jpg",
+      "lines": [
+        {
+          "text": "am THE XAU CARTEL",
+          "confidence": 0.9224
+        },
+        {
+          "text": "FAIR VALUE GAPS",
+          "confidence": 0.9583
+        },
+        {
+          "text": "THE 3 MISTAKES",
+          "confidence": 0.8819
+        },
+        {
+          "text": "= aa",
+          "confidence": 0.609
+        },
+        {
+          "text": "MISTAKE 3 + IGNORING A CLOSE THROUGH",
+          "confidence": 0.9082
+        },
+        {
+          "text": "EXAMPLE CHART",
+          "confidence": 0.9292
+        },
+        {
+          "text": "RESISTANCE NOW.",
+          "confidence": 0.8214
+        },
+        {
+          "text": "ae",
+          "confidence": 0.666
+        },
+        {
+          "text": "3) Buyinga",
+          "confidence": 0.9219
+        }
+      ]
+    },
+    {
+      "seconds": 131.94,
+      "frame": "25-0131.94s.jpg",
+      "lines": [
+        {
+          "text": "am THE XAU CARTEL",
+          "confidence": 0.914
+        },
+        {
+          "text": "FAIR VALUE GAPS",
+          "confidence": 0.9536
+        },
+        {
+          "text": "RECAP",
+          "confidence": 0.8948
+        },
+        {
+          "text": "a=",
+          "confidence": 0.622
+        },
+        {
+          "text": "RECAP",
+          "confidence": 0.9664
+        },
+        {
+          "text": "Recap.",
+          "confidence": 0.9556
+        }
+      ]
+    },
+    {
+      "seconds": 137.22,
+      "frame": "26-0137.22s.jpg",
+      "lines": [
+        {
+          "text": "THE XAU CARTEL",
+          "confidence": 0.9256
+        },
+        {
+          "text": "FAIR VALUE GAPS",
+          "confidence": 0.9606
+        },
+        {
+          "text": "RECAP",
+          "confidence": 0.9652
+        }
+      ]
+    },
+    {
+      "seconds": 142.49,
+      "frame": "27-0142.49s.jpg",
+      "lines": [
+        {
+          "text": "am THE XAU CARTEL",
+          "confidence": 0.9229
+        },
+        {
+          "text": "FAIR VALUE GAPS",
+          "confidence": 0.9565
+        }
+      ]
+    },
+    {
+      "seconds": 147.77,
+      "frame": "28-0147.77s.jpg",
+      "lines": [
+        {
+          "text": "am THE XAU CARTEL",
+          "confidence": 0.9038
+        },
+        {
+          "text": "FAIR VALUE GAPS",
+          "confidence": 0.9586
+        },
+        {
+          "text": "SAVE THIS",
+          "confidence": 0.9636
+        },
+        {
+          "text": "FREE TELEGRAM",
+          "confidence": 0.9618
+        },
+        {
+          "text": "@",
+          "confidence": 0.611
+        },
+        {
+          "text": "THEXAUCARTEL",
+          "confidence": 0.9015
+        },
+        {
+          "text": "@the_xaucartel Not financial advice",
+          "confidence": 0.932
+        }
+      ]
+    },
+    {
+      "seconds": 153.05,
+      "frame": "29-0153.05s.jpg",
+      "lines": [
+        {
+          "text": "aa THE XAU CARTEL",
+          "confidence": 0.8384
+        },
+        {
+          "text": "FREE TELEGRAM",
+          "confidence": 0.9625
+        },
+        {
+          "text": "THEXAUCARTEL",
+          "confidence": 0.8037
+        },
+        {
+          "text": "@the_xaucartel Not financial advice",
+          "confidence": 0.8798
+        }
+      ]
+    }
+  ]
+}

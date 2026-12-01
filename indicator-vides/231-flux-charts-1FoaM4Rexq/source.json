@@ -1,0 +1,24 @@
+{
+  "index": 231,
+  "creator": "Flux Charts",
+  "url": "https://www.facebook.com/share/r/1FoaM4Rexq/",
+  "group": "9:06 AM (17)",
+  "directory": "231-flux-charts-1FoaM4Rexq",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:12:29.429610+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 2697056,
+    "sha256": "4f34d607357203b4cd34b9c629d9b77d5e8336aa36d78e7b9d449a80c7df8151",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:12:34.799664+00:00"
+  },
+  "title": "48K views · 463 reactions | INSANE Support & Resistance Strategy on TradingView! (FREE) | Flux Charts",
+  "video_id": "2565822190550949",
+  "duration": 47.808,
+  "resolved_url": "https://m.facebook.com/watch/?v=2565822190550949&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.298050+00:00",
+  "review_method": "manual synthesis of the complete transcript, saved caption, and original chart evidence"
+}

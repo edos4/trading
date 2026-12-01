@@ -1,0 +1,10 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0003.72] This supertrend indicator filters out the choppy markets.
+[0003.72–0009.64] So use this indicator, go to indicator step and search for supertrend and you will see
+[0009.64–0013.32] volatility gated supertrend from back one.
+[0013.32–0014.32] Click that your chart.
+[0014.32–0019.12] Now go to settings for the indicator and change your ATR multiplier by 4 and your
+[0019.12–0021.08] ATR length to 17.
+[0021.08–0022.80] Using this indicator is so simple.
+[0022.80–0027.68] When you get buy signal, you will take a long position and take a partial when the
+[0027.68–0031.28] prize hit these lines over here

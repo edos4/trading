@@ -1,0 +1,444 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:30:50.689523+00:00",
+  "language": "en",
+  "language_probability": 0.9999446868896484,
+  "duration": 140.0163125,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.96,
+      "text": "I wish I knew this when I just started trading,",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 1.96,
+      "end": 4.68,
+      "text": "but price is a lagging indicator,",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 4.68,
+      "end": 7.64,
+      "text": "and it's positioning data that really matters.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 7.64,
+      "end": 8.48,
+      "text": "Let me explain.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 8.48,
+      "end": 10.04,
+      "text": "And it's not just one source,",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 10.04,
+      "end": 12.48,
+      "text": "it's three sources of positioning data",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 12.48,
+      "end": 14.84,
+      "text": "that traders use to get ahead of every move.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 14.84,
+      "end": 16.12,
+      "text": "And if you master these three,",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 16.12,
+      "end": 18.36,
+      "text": "you can literally operate like a hedge fund.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 18.36,
+      "end": 20.76,
+      "text": "The first is the CFTC cot,",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 20.76,
+      "end": 22.8,
+      "text": "and that stands for the commitment of traders.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 22.8,
+      "end": 24.52,
+      "text": "I'll drop a screenshot right here so you can see it.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 24.52,
+      "end": 28.2,
+      "text": "The cot is published every single Friday at 3.30 p.m.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 28.2,
+      "end": 29.56,
+      "text": "It's free, and it's public.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 29.56,
+      "end": 34.08,
+      "text": "And most importantly, it covers $20 trillion in futures.",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 34.08,
+      "end": 36.84,
+      "text": "And this is everything from agricultural commodities",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 36.84,
+      "end": 39.36,
+      "text": "to net gas, to crude oil, metals,",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 39.36,
+      "end": 42.64,
+      "text": "and most importantly, the E-mini SMP future contract.",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 42.64,
+      "end": 45.24,
+      "text": "The CFTC cot does a really great job",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 45.24,
+      "end": 47.6,
+      "text": "of telling you when a position is getting crowded",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 47.6,
+      "end": 49.12,
+      "text": "or still has room to run.",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 49.12,
+      "end": 51.48,
+      "text": "Number two is prime brokerage data.",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 51.48,
+      "end": 53.16,
+      "text": "Goldman Sachs prime brokerage data",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 53.16,
+      "end": 54.64,
+      "text": "is like the holy grail.",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 54.64,
+      "end": 58.64,
+      "text": "Here, Goldman tracks every hedge fund book they finance.",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 58.64,
+      "end": 61.44,
+      "text": "And this covers gross exposure, net exposure,",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 61.44,
+      "end": 63.16,
+      "text": "and even sector tilts.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 63.16,
+      "end": 64.68,
+      "text": "So this thing gets pretty granular.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 64.68,
+      "end": 66.64,
+      "text": "And this isn't just some cheesy survey",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 66.64,
+      "end": 68.2,
+      "text": "they send to hedge fund managers.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 68.2,
+      "end": 70.0,
+      "text": "This is the actual data.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 70.0,
+      "end": 73.58,
+      "text": "And this data goes out to Goldman's institutional clients",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 73.58,
+      "end": 75.16,
+      "text": "and it occasionally gets leaked.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 75.16,
+      "end": 78.0,
+      "text": "If you have several banks prime brokerage data",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 78.0,
+      "end": 80.76,
+      "text": "in your hands, you can spot a short squeeze",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 80.76,
+      "end": 81.88,
+      "text": "from a mile away.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 81.88,
+      "end": 83.92,
+      "text": "Number three is dealer gamma.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 83.92,
+      "end": 86.68,
+      "text": "And this is the most important real time data.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 86.68,
+      "end": 87.72,
+      "text": "You have to keep in mind,",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 87.72,
+      "end": 90.08,
+      "text": "Options dealers have the other side",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 90.08,
+      "end": 93.16,
+      "text": "of every single institutional and retail trade.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 93.16,
+      "end": 95.36,
+      "text": "So when dealers are short gamma,",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 95.36,
+      "end": 97.68,
+      "text": "moves can get, well, exaggerated,",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 97.68,
+      "end": 99.9,
+      "text": "as dealers often join a rally",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 99.9,
+      "end": 102.0,
+      "text": "or keep selling into a falling market.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 102.0,
+      "end": 104.08,
+      "text": "And when dealers are long gamma,",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 104.08,
+      "end": 105.8,
+      "text": "moves are suppressed",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 105.8,
+      "end": 107.72,
+      "text": "and gamma buildup can act like a magnet,",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 107.72,
+      "end": 110.6,
+      "text": "as dealers buy dips and sell rallies.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 110.6,
+      "end": 113.92,
+      "text": "Positive gamma levels are the actual support",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 113.92,
+      "end": 115.96,
+      "text": "and resistance in the market,",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 115.96,
+      "end": 118.36,
+      "text": "not hand-drawn trend lines.",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 118.36,
+      "end": 119.92,
+      "text": "Now, in order for all this to be useful,",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 119.92,
+      "end": 122.64,
+      "text": "you have to compile all this data together.",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 122.64,
+      "end": 124.96,
+      "text": "In isolation, these data points can be noise.",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 124.96,
+      "end": 127.6,
+      "text": "Now, the CFTC data, you can pull that yourself,",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 127.6,
+      "end": 128.9,
+      "text": "but for everything else,",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 128.9,
+      "end": 131.52,
+      "text": "I roll it into the crown macro letter",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 131.52,
+      "end": 133.96,
+      "text": "so you have a composite picture of positioning.",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 133.96,
+      "end": 136.36,
+      "text": "This is how I can help you stay ahead of the next move.",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 136.36,
+      "end": 137.84,
+      "text": "If you wanna get it in your inbox,",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 137.84,
+      "end": 140.44,
+      "text": "just comment letter below and I'll send you the link.",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.001
+    }
+  ]
+}

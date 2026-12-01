@@ -1,0 +1,15 @@
+How to build a trading strategy with Claude AI in 4 steps:
+
+STEP 1: Add the DAS Replay MCP server to Claude. This gives Claude access to stocks, forex, futures data down to the tick.
+
+STEP 2: Prompt Claude: “Use DAS Replay to build me a momentum trading strategy.” It writes the Pine Script live.
+
+STEP 3: Open the Pine Script Editor in DAS Replay, tweak the code, and run it on a manual chart.
+
+STEP 4: Forward test your trading strategy with replay trading, not just backtesting. Test it on order flow level before you risk anything.
+
+I used to spend 6 hours backtesting. Now it takes 60 seconds.
+
+Want my exact prompt? Comment REPLAY.
+
+day trading | trading strategy | AI trading bot | algorithmic trading | backtesting | TradingView

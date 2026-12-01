@@ -1,0 +1,265 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Indicators t",
+          "confidence": 0.7662
+        }
+      ]
+    },
+    {
+      "seconds": 2.87,
+      "frame": "01-0002.87s.jpg",
+      "lines": [
+        {
+          "text": "Indicators",
+          "confidence": 0.9661
+        },
+        {
+          "text": "Indicators, metrics, and :",
+          "confidence": 0.8637
+        },
+        {
+          "text": "ICT Power Of Th",
+          "confidence": 0.9666
+        },
+        {
+          "text": "PERSONAL",
+          "confidence": 0.9671
+        },
+        {
+          "text": "wy Favorites",
+          "confidence": 0.7775
+        },
+        {
+          "text": "O",
+          "confidence": 0.743
+        },
+        {
+          "text": "My scripts",
+          "confidence": 0.9681
+        },
+        {
+          "text": "2 Invite-only",
+          "confidence": 0.7455
+        },
+        {
+          "text": "Purchased",
+          "confidence": 0.9632
+        },
+        {
+          "text": "BUILT-IN",
+          "confidence": 0.9655
+        },
+        {
+          "text": "Technicals",
+          "confidence": 0.6095
+        }
+      ]
+    },
+    {
+      "seconds": 5.73,
+      "frame": "02-0005.73s.jpg",
+      "lines": [
+        {
+          "text": "Indicators",
+          "confidence": 0.9668
+        },
+        {
+          "text": "~~",
+          "confidence": 0.5649
+        },
+        {
+          "text": "Indicators, metrics, and",
+          "confidence": 0.9639
+        },
+        {
+          "text": "Q. Order Bl",
+          "confidence": 0.8461
+        },
+        {
+          "text": "PERSONAL",
+          "confidence": 0.9643
+        },
+        {
+          "text": "Favorites",
+          "confidence": 0.9613
+        },
+        {
+          "text": "e)",
+          "confidence": 0.6217
+        },
+        {
+          "text": "My scripts",
+          "confidence": 0.9691
+        },
+        {
+          "text": "2 Invite-only",
+          "confidence": 0.6519
+        },
+        {
+          "text": "Purchased",
+          "confidence": 0.9668
+        },
+        {
+          "text": "BUILT-IN",
+          "confidence": 0.9652
+        },
+        {
+          "text": "“mm. Technicals",
+          "confidence": 0.655
+        }
+      ]
+    },
+    {
+      "seconds": 8.6,
+      "frame": "03-0008.60s.jpg",
+      "lines": [
+        {
+          "text": "a",
+          "confidence": 0.5541
+        }
+      ]
+    },
+    {
+      "seconds": 11.47,
+      "frame": "04-0011.47s.jpg",
+      "lines": [
+        {
+          "text": "==",
+          "confidence": 0.5899
+        },
+        {
+          "text": "(46%)",
+          "confidence": 0.9676
+        },
+        {
+          "text": "1 Hour OB",
+          "confidence": 0.9518
+        },
+        {
+          "text": "LANDING INSIDE A BULLISH",
+          "confidence": 0.961
+        },
+        {
+          "text": "— —",
+          "confidence": 0.7135
+        },
+        {
+          "text": "ORDER BLOCK",
+          "confidence": 0.9614
+        }
+      ]
+    },
+    {
+      "seconds": 14.34,
+      "frame": "05-0014.34s.jpg",
+      "lines": [
+        {
+          "text": "SELL SIGNAL",
+          "confidence": 0.9537
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6049
+        }
+      ]
+    },
+    {
+      "seconds": 17.2,
+      "frame": "06-0017.20s.jpg",
+      "lines": [
+        {
+          "text": "(28%)",
+          "confidence": 0.9595
+        },
+        {
+          "text": "i",
+          "confidence": 0.5565
+        }
+      ]
+    },
+    {
+      "seconds": 20.07,
+      "frame": "07-0020.07s.jpg",
+      "lines": [
+        {
+          "text": "ay",
+          "confidence": 0.5667
+        },
+        {
+          "text": "|",
+          "confidence": 0.7893
+        },
+        {
+          "text": "|",
+          "confidence": 0.5962
+        },
+        {
+          "text": "es",
+          "confidence": 0.5698
+        },
+        {
+          "text": "at",
+          "confidence": 0.5663
+        },
+        {
+          "text": "4",
+          "confidence": 0.8704
+        },
+        {
+          "text": "farts",
+          "confidence": 0.7241
+        },
+        {
+          "text": "Order blocks |",
+          "confidence": 0.7026
+        },
+        {
+          "text": "oducing our",
+          "confidence": 0.82
+        },
+        {
+          "text": "out Volumized",
+          "confidence": 0.6883
+        },
+        {
+          "text": "|,",
+          "confidence": 0.5792
+        },
+        {
+          "text": "vr",
+          "confidence": 0.6353
+        },
+        {
+          "text": "JQ,",
+          "confidence": 0.6478
+        },
+        {
+          "text": "+",
+          "confidence": 0.5681
+        },
+        {
+          "text": "r",
+          "confidence": 0.6549
+        },
+        {
+          "text": "7",
+          "confidence": 0.6157
+        },
+        {
+          "text": "q",
+          "confidence": 0.5923
+        },
+        {
+          "text": "Le",
+          "confidence": 0.8702
+        }
+      ]
+    }
+  ]
+}

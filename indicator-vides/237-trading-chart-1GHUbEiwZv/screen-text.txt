@@ -1,0 +1,197 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+TOP 3 BEST
+
+[3.86s frame 01-0003.86s.jpg]
+
+[7.73s frame 02-0007.73s.jpg]
+Indicators, metrics, and strategies
+Q machine
+PERSONAL
+FAVORITES
+Favorites
+Machine Learning Supertrend [Aslan]
+TECHNICALS
+My scripts
+Oo
+Moving Average Convergence Divergence Post
+Invite-only
+MACD Strategy
+nw
++
+Purchased
+COMMUNITY
+BUILT-IN
+MacD Custom Indicator-Multiple Time Fr.
+Technicals
+Machine Learning: Lorentzian Classif.
+di] Fundamentals
+MACD + SMA 200 Strategy (by ChartA
+Ep
+COMMUNITY
+Machine Learning Adaptive SuperTre.
+MACD 4C
+[A] Editors’ picks
+MACD Bull Crossover and RSI Oversol.
+Top
+MACD Crossover
+Trending
+MACD Leader [LazyBear]
+Ce (TORYS]
+LE
++
+
+[11.59s frame 03-0011.59s.jpg]
+Mi
+Indicators, metrics, and strategies
+Search
+PERSONAL
+@ Indicators Strategies
+Favorites
+NAME
+AL
+My scripts
+Care Package [BORSA 321] &
+fl
+Flux Charts - PAT Automation +
+fl
+Invite-only
+Flux Charts - S&D Automation + &
+fl
+fq Purchased
+Flux Charts - S&D Screener &
+fl
+BUILT-IN
+Flux Charts - SFX Automation + &
+fl
+Technicals
+Flux Charts - SFX Screener
+fl
+dif] Fundamentals
+Wk Flux Charts MTF Supply and Demand... ©
+fli
+Flux Charts SFX Algo (Premium) &
+fl
+COMMUNITY
+HTF Volume Delta Candlesticks [BORS... 8
+fl
+Editors’ picks
+In Time [BORSA 321] &
+fl
+i] Top
+In Time Screener [BORSA 321] &
+fl
+Machine Learning Supertrend [Aslan]
+Zi
+Cy Trending
+‘ora.
+ORB + VWAP + RSI + TP Levels + Order FL...
+pl
+st
+INDICATOR IS
+|)
+fl
+|
+
+[15.46s frame 04-0015.46s.jpg]
+ics, and strategies
+FAVORITES
+2.2K
+ORB + VWAP + RSI + TP Levels + | FL...
+COMMUNITY
+ORB
+Maila91
+585
+ORB Algo | Flux Charts
+fluxchart
+13.2K
+ORB - Opening Range Breakout
+zzzcrypto123
+9.9K
+ORB with Price Targets
+getthatcashm.
+3.7K
+ORB 15 Min By EquityDurai
+equitydurai81
+2.3K
+ORB + VWAP + RSI + TP Levels + Order Fl...
+plmnlo1
+2.2K
+ORB Heikin Ashi SPY 5min Correlatio...
+nN
+exlux
+2K
+Orb breakout
+Shauryam_or
+1.7K
+ORB with ATR Trailing SL [Bluechip Algos]
+BlueChip_Algos
+1.6K
+ORB - Opening Range Breakout + Alerts
+VeroTradeX
+1.4K
+ORB Current Timeframe
+SushilKothawa..
+1K
+ORB with Range Context
+VishalSubandh
+1K
+ORB Strategy er TradesLuci
+896
+
+[19.32s frame 05-0019.32s.jpg]
+'
+! A
+s, metrics, and strategies
+FAVORITES
+es
+Entry Engine
+trade_w_samet
+W ORB + VWAP + RS| + TP Levels + Order Fl
+pts
+TECHNICALS
+only
+Relative Strength Index
+sed
+Divergence Indicator
+RSI Strategy
+nN
+cals
+Connors RS!
+Stochastic RS!
+nentals
+picks
+1g
+FINAL. INDICATOR IS
+
+[23.19s frame 06-0023.19s.jpg]
+ics, and strategies
+FAVORITES
+RS! Entry
+trade_w_:
+W ORB + VWAP + RS! + TP Levels + Order FL...
+TECHNICALS
+Relative Strength |ndex
+Divergence Indicator
+RS! Strategy
++
+Connors RS!
+Stochastic RS!
+COMMUNITY
+RS! Candles
+glaz
+T YOUR CHART
+RS| Divergence
+Shizaru
+cyclic smoothed v2
+StockMark
+RS! (Kernel Optimized) | Flux Charts
+fluxchart
+RS! Bands, RSI %B and RSI Bandwidth
+LazyBear
+DS! v7
+
+[27.05s frame 07-0027.05s.jpg]
+|
+—

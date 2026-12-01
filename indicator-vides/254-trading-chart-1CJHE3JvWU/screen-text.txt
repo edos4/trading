@@ -1,0 +1,104 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+-=
+|
+
+[4.18s frame 01-0004.18s.jpg]
+rs, metrics, and strategies
+SCRIPT NAME
+rites
+Average Directional Index
+® Bollinger + RSI, Double Strategy (
+scripts
+Easy SR
+e-only
+Fibonacci Bollinger Bands
+inicals
+Linear Regression Candles
+Market Structure Break & Order B
+Moving Average Cross Alert, Mult
+TY
+Moving Average Exponential
+picks
+Optimized Trend Tracker ©
+TRADING + EMA 200 + MAC!
+ding
+Range Filter & Labels
+% RSI Divergence
+® S/D Boring-Explosive (Nephew_S:
+
+[8.37s frame 02-0008.37s.jpg]
+TRADING
+metrics, and strategies
+ible EMA
+L
+TECHNICALS
+orites
+Double EMA
+COMMUNITY
+scripts
+EMA
+te-only
+Double EMA
+EVA With Pullback Buy §
+hnicals
+Double EMACROSS *
++ ATR Trend Followe
+ITY
+DOUBLE EMA CCl
+EVA with stop loss indicz
+ors’ picks
+& ALMA Strategy ~
+SECOND. Trend
+nding
+Double with colored backgr
+EMA + SMA
+
+[12.55s frame 03-0012.55s.jpg]
+TRADING
+UT Bot Alerts
+Inputs
+Style
+Visibility
+Key Vaule. 'This changes the sensitivity’
+1
+ATR Period
+Signals from Heikin Ashi Candles
+INPU
+VALUES
+Inputs in status line
+Defaults
+CHANGE
+
+[16.73s frame 04-0016.73s.jpg]
+TRADING
+DEMA
+Inputs
+Style
+Visibility
+Length
+Source
+Close
+CALCULATION
+Timeframe
+Chart
+w
+Wait for timeframe closes
+INPUT VALUES
+inputs in status line
+Defaults ~ DOUBLE Cancel |
+
+[20.92s frame 05-0020.92s.jpg]
+ee
+!
+
+[25.10s frame 06-0025.10s.jpg]
+|
+Hill
+KY
+THE ©
+
+[29.28s frame 07-0029.28s.jpg]
+|
+TION

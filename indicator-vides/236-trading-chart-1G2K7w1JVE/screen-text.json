@@ -1,0 +1,433 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Stop: 69.14 (0.29%) 6914, Amount: 750",
+          "confidence": 0.958
+        },
+        {
+          "text": "Open",
+          "confidence": 0.9521
+        },
+        {
+          "text": "14.50, Qty",
+          "confidence": 0.96
+        },
+        {
+          "text": "616",
+          "confidence": 0.9487
+        },
+        {
+          "text": "Risk/Reward Ratio",
+          "confidence": 0.9402
+        },
+        {
+          "text": "10.91",
+          "confidence": 0.9594
+        },
+        {
+          "text": "i",
+          "confidence": 0.7747
+        },
+        {
+          "text": "larget",
+          "confidence": 0.8636
+        },
+        {
+          "text": "754.29 (",
+          "confidence": 0.903
+        },
+        {
+          "text": "15%) 75429, Amount",
+          "confidence": 0.9618
+        },
+        {
+          "text": "©",
+          "confidence": 0.9654
+        },
+        {
+          "text": "Sell",
+          "confidence": 0.9313
+        },
+        {
+          "text": "\\ TRADING",
+          "confidence": 0.8526
+        },
+        {
+          "text": "HERE",
+          "confidence": 0.8742
+        },
+        {
+          "text": "od]",
+          "confidence": 0.6272
+        }
+      ]
+    },
+    {
+      "seconds": 3.89,
+      "frame": "01-0003.89s.jpg",
+      "lines": [
+        {
+          "text": "Stop: 207.42 (0.87%) 20742, Amount: 750",
+          "confidence": 0.9625
+        },
+        {
+          "text": "jit",
+          "confidence": 0.9358
+        },
+        {
+          "text": "TRADING",
+          "confidence": 0.9602
+        },
+        {
+          "text": "Sell",
+          "confidence": 0.9043
+        },
+        {
+          "text": "HERE",
+          "confidence": 0.8583
+        },
+        {
+          "text": "500%",
+          "confidence": 0.9665
+        },
+        {
+          "text": "li",
+          "confidence": 0.6884
+        }
+      ]
+    },
+    {
+      "seconds": 7.79,
+      "frame": "02-0007.79s.jpg",
+      "lines": [
+        {
+          "text": "Indicators, Metrics & Strategies",
+          "confidence": 0.9456
+        },
+        {
+          "text": "Follow",
+          "confidence": 0.9626
+        },
+        {
+          "text": "if",
+          "confidence": 0.5516
+        },
+        {
+          "text": "Favorites",
+          "confidence": 0.9642
+        },
+        {
+          "text": "COMMUNITY SCRIPTS",
+          "confidence": 0.9581
+        },
+        {
+          "text": "Follow Line Indic",
+          "confidence": 0.9643
+        },
+        {
+          "text": "O",
+          "confidence": 0.8405
+        },
+        {
+          "text": "My scripts",
+          "confidence": 0.9639
+        },
+        {
+          "text": "Follow Line MIF",
+          "confidence": 0.883
+        },
+        {
+          "text": "“mm Technicals",
+          "confidence": 0.6053
+        },
+        {
+          "text": "Follow Line Trenc",
+          "confidence": 0.9081
+        },
+        {
+          "text": "if]",
+          "confidence": 0.6036
+        },
+        {
+          "text": "Financials",
+          "confidence": 0.9672
+        },
+        {
+          "text": "Strategy Follow |",
+          "confidence": 0.9041
+        },
+        {
+          "text": "Strategy Follow |",
+          "confidence": 0.8767
+        },
+        {
+          "text": "Community Scripts",
+          "confidence": 0.9624
+        },
+        {
+          "text": "TER",
+          "confidence": 0.9669
+        },
+        {
+          "text": "Angle Attack Fol!",
+          "confidence": 0.8696
+        },
+        {
+          "text": "Sto RSI and kijun",
+          "confidence": 0.9183
+        },
+        {
+          "text": "follow the trend",
+          "confidence": 0.962
+        },
+        {
+          "text": "Linear Tendency",
+          "confidence": 0.9624
+        },
+        {
+          "text": "Teyfik2",
+          "confidence": 0.9166
+        },
+        {
+          "text": "T",
+          "confidence": 0.6729
+        },
+        {
+          "text": "INDICATORS",
+          "confidence": 0.9644
+        },
+        {
+          "text": "Aw",
+          "confidence": 0.577
+        },
+        {
+          "text": "Pad",
+          "confidence": 0.5921
+        }
+      ]
+    },
+    {
+      "seconds": 11.68,
+      "frame": "03-0011.68s.jpg",
+      "lines": [
+        {
+          "text": "ur",
+          "confidence": 0.6957
+        },
+        {
+          "text": "0",
+          "confidence": 0.5508
+        },
+        {
+          "text": "4",
+          "confidence": 0.7513
+        },
+        {
+          "text": "a",
+          "confidence": 0.5582
+        },
+        {
+          "text": "=",
+          "confidence": 0.7468
+        },
+        {
+          "text": "Indicators, Metrics & Strategies",
+          "confidence": 0.946
+        },
+        {
+          "text": "Attack",
+          "confidence": 0.9672
+        },
+        {
+          "text": "il!",
+          "confidence": 0.5681
+        },
+        {
+          "text": "COMMUNITY SCRIPTS",
+          "confidence": 0.963
+        },
+        {
+          "text": "LY Favorites",
+          "confidence": 0.7997
+        },
+        {
+          "text": "O",
+          "confidence": 0.8173
+        },
+        {
+          "text": "Angle Attack Folle",
+          "confidence": 0.9334
+        },
+        {
+          "text": "My scripts",
+          "confidence": 0.9663
+        },
+        {
+          "text": "Panic Attack",
+          "confidence": 0.9324
+        },
+        {
+          "text": "Manic Attack Dian",
+          "confidence": 0.9524
+        },
+        {
+          "text": "di",
+          "confidence": 0.6961
+        },
+        {
+          "text": "Financials",
+          "confidence": 0.966
+        },
+        {
+          "text": "Manic Attack &",
+          "confidence": 0.9128
+        },
+        {
+          "text": "Manic Pren",
+          "confidence": 0.9415
+        },
+        {
+          "text": "[| Community Scripts",
+          "confidence": 0.8468
+        },
+        {
+          "text": "ILTER",
+          "confidence": 0.9318
+        },
+        {
+          "text": "Manic Attack Pren",
+          "confidence": 0.9356
+        },
+        {
+          "text": "Holy Grail",
+          "confidence": 0.9459
+        },
+        {
+          "text": "[blackcat] L1 N-St",
+          "confidence": 0.8344
+        },
+        {
+          "text": "[blackcat] L3 Ban!",
+          "confidence": 0.8148
+        },
+        {
+          "text": "Teyfik2",
+          "confidence": 0.9223
+        },
+        {
+          "text": "TRADING",
+          "confidence": 0.9612
+        },
+        {
+          "text": "ATTACK",
+          "confidence": 0.9633
+        },
+        {
+          "text": "SY",
+          "confidence": 0.7388
+        }
+      ]
+    },
+    {
+      "seconds": 15.57,
+      "frame": "04-0015.57s.jpg",
+      "lines": [
+        {
+          "text": "HERE",
+          "confidence": 0.7955
+        }
+      ]
+    },
+    {
+      "seconds": 19.46,
+      "frame": "05-0019.46s.jpg",
+      "lines": [
+        {
+          "text": "TRADING",
+          "confidence": 0.9572
+        },
+        {
+          "text": "HERE",
+          "confidence": 0.8398
+        }
+      ]
+    },
+    {
+      "seconds": 23.36,
+      "frame": "06-0023.36s.jpg",
+      "lines": [
+        {
+          "text": "69.14 (0.29%) 6914, Am«",
+          "confidence": 0.9202
+        },
+        {
+          "text": "Risk",
+          "confidence": 0.9672
+        },
+        {
+          "text": "©",
+          "confidence": 0.9636
+        },
+        {
+          "text": "OG",
+          "confidence": 0.6427
+        },
+        {
+          "text": "Sel",
+          "confidence": 0.9647
+        },
+        {
+          "text": "TRADING",
+          "confidence": 0.9603
+        },
+        {
+          "text": "HERE",
+          "confidence": 0.9003
+        },
+        {
+          "text": "UF",
+          "confidence": 0.6917
+        }
+      ]
+    },
+    {
+      "seconds": 27.25,
+      "frame": "07-0027.25s.jpg",
+      "lines": [
+        {
+          "text": "Stop: 113.14 (0.47%) 11314,",
+          "confidence": 0.9628
+        },
+        {
+          "text": "i",
+          "confidence": 0.5865
+        },
+        {
+          "text": "at",
+          "confidence": 0.9389
+        },
+        {
+          "text": "|",
+          "confidence": 0.5965
+        },
+        {
+          "text": "A",
+          "confidence": 0.9386
+        },
+        {
+          "text": "TRADING «",
+          "confidence": 0.8559
+        },
+        {
+          "text": "TAGLINE HERE",
+          "confidence": 0.7099
+        }
+      ]
+    }
+  ]
+}

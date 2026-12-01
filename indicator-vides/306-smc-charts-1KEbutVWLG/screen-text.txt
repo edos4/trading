@@ -1,0 +1,47 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+
+[4.19s frame 01-0004.19s.jpg]
+75-minute chart
+1
+il
+
+[8.39s frame 02-0008.39s.jpg]
+75-minute chart
+
+[12.58s frame 03-0012.58s.jpg]
+75-minute chart
+|
+|
+|
+|
+|
+
+[16.77s frame 04-0016.77s.jpg]
+5-minute chart
+inducement
+HTF POI
+
+[20.96s frame 05-0020.96s.jpg]
+5-minute chart
+BSL
+if
+i
+inducemen t
+HTF POI
+LTF POI
+
+[25.16s frame 06-0025.16s.jpg]
+5-minute chart
+S
+if hy
+f
+HTF POI
+
+[29.35s frame 07-0029.35s.jpg]
+5-minute chart
+S
+if hy
+f
+HTF POI

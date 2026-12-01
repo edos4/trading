@@ -1,0 +1,125 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+Professional Trading
+FX PULSE
+TRENDLINE CONFLUENCE
+Move Up
+pe
+LH
+LH
+A
+Break
+‘A
+HL
+form
+HL HL
+HL
+RSI Oversold
+
+[0.70s frame 01-0000.70s.jpg]
+Professional Trading
+FX PULSE
+TRENDLINE CONFLUENCE
+Move Up
+LH
+LH
+Break
+‘A
+HL
+form
+HL HL
+HL
+RSI Oversold
+
+[1.40s frame 02-0001.40s.jpg]
+Professional Trading
+FX PULSE
+TRENDLINE CONFLUENCE
+Move Up
+LH
+LH
+Break
+‘A
+HL
+form
+HL HL
+HL
+RSI Oversold
+
+[2.09s frame 03-0002.09s.jpg]
+Professional Trading
+FX PULSE
+TRENDLINE CONFLUENCE
+Move Up
+pe
+LH
+LH
+Break
+‘A
+HL
+form
+HL HL
+HL
+RSI Oversold
+
+[2.79s frame 04-0002.79s.jpg]
+Professional Trading
+FX PULSE
+TRENDLINE CONFLUENCE
+Move Up
+LH
+LH
+Break
+‘A
+HL
+form
+HL HL
+HL
+RSI Oversold
+
+[3.49s frame 05-0003.49s.jpg]
+Professional Trading
+FX PULSE
+TRENDLINE CONFLUENCE
+Move Up
+pe
+LH
+LH
+Break
+‘A
+HL
+form
+HL HL
+HL
+RSI Oversold
+
+[4.19s frame 06-0004.19s.jpg]
+Professional Trading
+FX PULSE
+TRENDLINE CONFLUENCE
+Move Up
+LH
+LH
+Break
+‘A
+HL
+form
+HL HL
+HL
+stock RSI Oversold
+
+[4.88s frame 07-0004.88s.jpg]
+Professional Trading
+FX PULSE
+TRENDLINE CONFLUENCE
+Move Up
+LH
+LH
+Break
+‘A
+HL
+form
+HL HL
+HL
+stock RSI Oversold

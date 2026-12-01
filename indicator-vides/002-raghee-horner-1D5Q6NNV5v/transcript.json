@@ -1,0 +1,164 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T12:52:58.937662+00:00",
+  "language": "en",
+  "language_probability": 0.9992228746414185,
+  "duration": 55.3813125,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.64,
+      "text": "Anchored volume-weighted average price is so easy and simple.",
+      "avg_logprob": -0.161,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 4.64,
+      "end": 7.48,
+      "text": "I can explain it to you while making my morning coffee.",
+      "avg_logprob": -0.161,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 7.48,
+      "end": 9.2,
+      "text": "First, start with positioning,",
+      "avg_logprob": -0.161,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 9.2,
+      "end": 12.6,
+      "text": "not prediction to see where the bulk of traders are sitting.",
+      "avg_logprob": -0.161,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 12.6,
+      "end": 15.56,
+      "text": "Then anchor the volume-weighted average price or the VWAP",
+      "avg_logprob": -0.161,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 15.56,
+      "end": 19.52,
+      "text": "to meaningful events like earnings, major news, FOMC,",
+      "avg_logprob": -0.161,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 19.52,
+      "end": 21.12,
+      "text": "and capitulation lows.",
+      "avg_logprob": -0.161,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 21.12,
+      "end": 22.16,
+      "text": "Check the volume.",
+      "avg_logprob": -0.161,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 22.16,
+      "end": 23.08,
+      "text": "You want higher volume.",
+      "avg_logprob": -0.161,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 23.08,
+      "end": 25.92,
+      "text": "Next, read psychology from price events",
+      "avg_logprob": -0.161,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 25.92,
+      "end": 28.08,
+      "text": "versus the anchored volume-weighted average price",
+      "avg_logprob": -0.161,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 28.08,
+      "end": 31.48,
+      "text": "to identify who is profitable and who is underwater.",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 31.48,
+      "end": 34.06,
+      "text": "After, use anchored volume weighted average price",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 34.06,
+      "end": 36.36,
+      "text": "as a filter, not necessarily a trigger",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 36.36,
+      "end": 38.48,
+      "text": "to decide which side to trade.",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 38.48,
+      "end": 41.8,
+      "text": "Finally, refine volume candles and re-anchor",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 41.8,
+      "end": 45.36,
+      "text": "after capitulation days that redefine positioning.",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 45.36,
+      "end": 48.24,
+      "text": "This lets you filter bad, low probability trades",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 48.24,
+      "end": 49.32,
+      "text": "with a real edge.",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 49.32,
+      "end": 51.08,
+      "text": "Are you a trader who wants consistent,",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 51.08,
+      "end": 53.68,
+      "text": "profitable account growth while managing risk?",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 53.68,
+      "end": 55.48,
+      "text": "Follow for more trading education.",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.002
+    }
+  ]
+}

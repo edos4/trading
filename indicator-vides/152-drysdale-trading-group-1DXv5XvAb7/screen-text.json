@@ -1,0 +1,247 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 5.33,
+      "frame": "01-0005.33s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 10.65,
+      "frame": "02-0010.65s.jpg",
+      "lines": [
+        {
+          "text": "y",
+          "confidence": 0.8349
+        },
+        {
+          "text": "And here's",
+          "confidence": 0.9597
+        },
+        {
+          "text": "how it",
+          "confidence": 0.9629
+        }
+      ]
+    },
+    {
+      "seconds": 15.98,
+      "frame": "03-0015.98s.jpg",
+      "lines": [
+        {
+          "text": "i |",
+          "confidence": 0.8075
+        },
+        {
+          "text": "ae",
+          "confidence": 0.8088
+        }
+      ]
+    },
+    {
+      "seconds": 21.31,
+      "frame": "04-0021.31s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 26.63,
+      "frame": "05-0026.63s.jpg",
+      "lines": [
+        {
+          "text": ".",
+          "confidence": 0.7215
+        }
+      ]
+    },
+    {
+      "seconds": 31.96,
+      "frame": "06-0031.96s.jpg",
+      "lines": [
+        {
+          "text": "| PREDICTABLE",
+          "confidence": 0.7566
+        },
+        {
+          "text": "wee",
+          "confidence": 0.5544
+        },
+        {
+          "text": "@",
+          "confidence": 0.5795
+        },
+        {
+          "text": "LIQUIDITY",
+          "confidence": 0.9573
+        }
+      ]
+    },
+    {
+      "seconds": 37.29,
+      "frame": "07-0037.29s.jpg",
+      "lines": [
+        {
+          "text": "i",
+          "confidence": 0.7783
+        },
+        {
+          "text": "BEHAVIOR",
+          "confidence": 0.9673
+        },
+        {
+          "text": "\\e",
+          "confidence": 0.6541
+        },
+        {
+          "text": "=",
+          "confidence": 0.8323
+        },
+        {
+          "text": "—",
+          "confidence": 0.6253
+        },
+        {
+          "text": "4",
+          "confidence": 0.9093
+        }
+      ]
+    },
+    {
+      "seconds": 42.61,
+      "frame": "08-0042.61s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.7015
+        },
+        {
+          "text": "eS",
+          "confidence": 0.5537
+        }
+      ]
+    },
+    {
+      "seconds": 47.94,
+      "frame": "09-0047.94s.jpg",
+      "lines": [
+        {
+          "text": "|i!",
+          "confidence": 0.6314
+        }
+      ]
+    },
+    {
+      "seconds": 53.27,
+      "frame": "10-0053.27s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 58.59,
+      "frame": "11-0058.59s.jpg",
+      "lines": [
+        {
+          "text": "it",
+          "confidence": 0.6871
+        },
+        {
+          "text": "f",
+          "confidence": 0.7874
+        }
+      ]
+    },
+    {
+      "seconds": 63.92,
+      "frame": "12-0063.92s.jpg",
+      "lines": [
+        {
+          "text": "eoe",
+          "confidence": 0.6255
+        },
+        {
+          "text": "AUCTION READERS",
+          "confidence": 0.9525
+        },
+        {
+          "text": "LINE DRAWERS",
+          "confidence": 0.9625
+        }
+      ]
+    },
+    {
+      "seconds": 69.25,
+      "frame": "13-0069.25s.jpg",
+      "lines": [
+        {
+          "text": "eee",
+          "confidence": 0.8459
+        },
+        {
+          "text": "AUCTION READERS",
+          "confidence": 0.9669
+        },
+        {
+          "text": "LINE DRAWERS",
+          "confidence": 0.9662
+        }
+      ]
+    },
+    {
+      "seconds": 74.57,
+      "frame": "14-0074.57s.jpg",
+      "lines": [
+        {
+          "text": "Ke",
+          "confidence": 0.6688
+        },
+        {
+          "text": "And the only",
+          "confidence": 0.9183
+        }
+      ]
+    },
+    {
+      "seconds": 79.9,
+      "frame": "15-0079.90s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.6306
+        },
+        {
+          "text": "4",
+          "confidence": 0.6636
+        },
+        {
+          "text": "ig",
+          "confidence": 0.625
+        },
+        {
+          "text": "y :",
+          "confidence": 0.8423
+        },
+        {
+          "text": "If you've been",
+          "confidence": 0.9634
+        }
+      ]
+    },
+    {
+      "seconds": 85.23,
+      "frame": "16-0085.23s.jpg",
+      "lines": [
+        {
+          "text": "how to",
+          "confidence": 0.9666
+        },
+        {
+          "text": "read it",
+          "confidence": 0.9584
+        }
+      ]
+    }
+  ]
+}

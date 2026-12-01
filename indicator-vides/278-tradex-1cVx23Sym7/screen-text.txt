@@ -1,0 +1,137 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+GLOSSARY
+7
+1. Ascending Triangle —>
+2. Descending Triangle >
+>
+3. Bull Flag
+i
+4. Bear Flag
+5. Cup and Handle
+6. Head and Shoulders >
+Double Top
+>
+>
+8. Rounding Bottom
+al
+IMPERIAL FX
+
+[0.70s frame 01-0000.70s.jpg]
+GLOSSARY
+1. Ascending Triangle —>
+2. Descending Triangle >
+>
+3. Bull Flag
+i
+4. Bear Flag
+5. Cup and Handle
+6. Head and Shoulders >
+7. Double Top
+>
+>
+8. Rounding Bottom
+al
+IMPERIAL FX
+
+[1.40s frame 02-0001.40s.jpg]
+GLOSSARY
+1. Ascending Triangle —>
+2. Descending Triangle >
+>
+3. Bull Flag
+i
+4. Bear Flag
+5. Cup and Handle
+6. Head and Shoulders >
+7. Double Top
+>
+>
+8. Rounding Bottom
+al
+IMPERIAL FX
+
+[2.09s frame 03-0002.09s.jpg]
+GLOSSARY
+1. Ascending Triangle —>
+2. Descending Triangle >
+>
+3. Bull Flag
+i
+4. Bear Flag
+5. Cup and Handle
+6. Head and Shoulders >
+7. Double Top
+>
+>
+8. Rounding Bottom
+al
+IMPERIAL FX
+
+[2.79s frame 04-0002.79s.jpg]
+GLOSSARY
+1. Ascending Triangle —>
+2. Descending Triangle >
+>
+3. Bull Flag
+i
+4. Bear Flag
+5. Cup and Handle
+6. Head and Shoulders >
+7. Double Top
+>
+>
+8. Rounding Bottom
+al
+IMPERIAL FX
+
+[3.49s frame 05-0003.49s.jpg]
+GLOSSARY
+1. Ascending Triangle —>
+2. Descending Triangle >
+>
+3. Bull Flag
+i
+4. Bear Flag
+5. Cup and Handle
+6. Head and Shoulders >
+7. Double Top
+>
+>
+8. Rounding Bottom
+al
+IMPERIAL FX
+
+[4.19s frame 06-0004.19s.jpg]
+GLOSSARY
+7
+1. Ascending Triangle —>
+2. Descending Triangle >
+> i!
+3. Bull Flag
+4. Bear Flag
+5. Cup and Handle
+6. Head and Shoulders >
+7. Double Top
+>
+>
+8. Rounding Bottom
+al
+IMPERIAL FX
+
+[4.88s frame 07-0004.88s.jpg]
+GLOSSARY
+1. Ascending Triangle —>
+2. Descending Triangle >
+> i!
+3. Bull Flag
+4. Bear Flag
+5. Cup and Handle
+6. Head and Shoulders >
+7. Double Top
+>
+>
+8. Rounding Bottom
+al
+IMPERIAL FX

@@ -1,0 +1,418 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+iil!
+ul!
+|
+
+[5.39s frame 01-0005.39s.jpg]
+lA,
+579,474 49,
+980 (10.09%)
+16:00
+16:30
+17:00
+17:30
+18:00
+18:30
+19:00
+
+[10.79s frame 02-0010.79s.jpg]
+| |
+i
+= =
+Mh
+Thu 27 Aug 48
+
+[16.18s frame 03-0016.18s.jpg]
+~
+=
+~
+~
+7)
+~
+
+[21.57s frame 04-0021.57s.jpg]
+>
+
+[26.96s frame 05-0026.96s.jpg]
+. Dollar - OANDA 04,579.870
+1
+|
+atte!
+0
+All
+3
+00
+
+[32.36s frame 06-0032.36s.jpg]
+spot / U.S. Dollar 3- OANDA 04,579.870
+li bn
+i
+wi!
+ul
+|
+0
+5
+16:00
+1M 6M 1Y 5
+16:30
+
+[37.75s frame 07-0037.75s.jpg]
+.
+i
+|
+yl
+i
+|
+\
+|
+|
+15330
+16:00
+6M YTD 4
+SY All
+
+[43.14s frame 08-0043.14s.jpg]
+L4,579.375 C4
++3.980 (+0.
+|
+i!
+i!
+|
+i |
+Mt
+|
+|
+0
+15:30
+16:00
+16:30
+17:00
+17:30
+18:00
+5Y All
+18:30
+
+[48.53s frame 09-0048.53s.jpg]
+tH
+|
+ii!
+\
+|
+4
+
+[53.93s frame 10-0053.93s.jpg]
+$12.00
+/
+800.000
+|
+ASSO.
+ASO
+
+[59.32s frame 11-0059.32s.jpg]
+| ©
+(3 ©)
+a
+wu
+USD
+| 5)
+4,616.000
+| |
+|
+4,
+TH
+4,600.000
+4,596.000
+i
+"i
+4,592.000
+4,588.000
+4,584.000
+\
+|
+|
+4,580.000
+|
+lL
+|
+|
+4,576.000
+1
+i
+i
+4,572.000
+4,568.000
+14
+>)
+4.365
+|
+7.698
+20.000
+20:30
+21:00
+21:30
+UTC+5:30 @
+
+[64.71s frame 12-0064.71s.jpg]
+4,616.00
+hh
+I
+4,608.000
+4,600.000
+4,596.000
+4,592.000
+4,588.000
+22:30
+23:00
+21:00
+21:30
+22:00
+10:01:15 UT
+
+[70.10s frame 13-0070.10s.jpg]
+Publish )
+USD
+4,616.000
+at
+4,612.000
+/
+|
+4,608.000
+4,600.000
+4,592,000
+4,588.000
+4,584.000
+4,580.000
+4,576,000
+4,572.000
+4,568.000
+18.799
+23:15
+23.
+22:30
+22:45
+12
+10:01:2'
+
+[75.50s frame 14-0075.50s.jpg]
+©
+Todo
+In
+"
+612.000
+hi
+4,593.5.
+|
+
+[80.89s frame 15-0080.89s.jpg]
+
+[86.28s frame 16-0086.28s.jpg]
+ce XAUUSD
+©) ®
+1m 2m 3m 5m_ 15:
+a4
+ot / U.S. Dollar-3-OANDA @ O
+SSL H
+il
+®
+QQE Mop
+
+[91.67s frame 17-0091.67s.jpg]
+th D v
+|
+|
+”
+00
+71%
+AA
+4
+SSL Hybrid
+Inputs
+Style
+——
+Visibility
+Candle Size =
+4
+lop
+Exit Arrows
+Up
+Down
+MA Baseline
+Color 0
+Color 1
+Color 2
+Color 0
+| =
+Color 1
+=
+Bar Color
+Color 0
+Color 1
+
+[97.07s frame 18-0097.07s.jpg]
+~
+Ne
+AA
+a
+_
+La SSL Hybrid
+Inputs
+Style
+Visibility
+Color |
+Color 2
+Baseline Upper
+Color 0
+Color 1
+Color 2
+Basiline Lower Channel
+Color 0
+|
+Color 1
+Color 2
+|
+SSL2
+Color 0
+Color |
+Color 2
+ATH
+
+[102.46s frame 19-0102.46s.jpg]
+Dv
+ha
+LZ
+00
+AA
+=>
+45 H4,41
+SSL Hybrid
+Inputs
+Style
+Visibility
+Show Baseline
+show
+Show ATR bands
+ATR Period
+ATR Multi
+ATR Smoothing
+SSL1 / Baseline Type
+SSL1 / Baseline Length
+|
+SSL2 / Continuation Type
+SSL 2 Length
+EXIT Type
+EXIT Length
+Source
+
+[107.85s frame 20-0107.85s.jpg]
+( )
+\ |
+
+[113.24s frame 21-0113.24s.jpg]
+1h D v |
+ha
+|
+v
+|
+TX
+AA
+|
+a
+15.945 QQE MOD
+Inputs
+Style
+Visibility
+PRIMARY QQE SETTINGS
+—
+RSI Length
+RSI Smoothing
+5
+QQE Factor
+3
+Threshold
+3
+RSI Source
+Close
+Vv
+SECONDARY QQE SETTINGS
+RSI Length
+6
+RSI Smoothing
+5
+QQE Factor
+1.61
+Threshold
+RSI Source
+Close
+a
+
+[118.64s frame 22-0118.64s.jpg]
+fa
+90
+a
+Aa |
+a
+=>
+$45
+QQE MOD
+Inputs
+Style
+Visibility
+PRIMARY QQE SETTINGS
+RSI Length
+RSI Smoothing
+QQE Factor
+Threshold
+RSI Source
+Close
+!
+SECONDARY QQE SETTINGS
+RSI Length
+6
+|
+RSI Smoothing
+5
+QQE Factor
+1.61
+RSI
+—
+Close
+
+[124.03s frame 23-0124.03s.jpg]
+4415
+QQE MOD
+Inputs Visibility
+=)
+Secondary QQE Trend Line
+Secondary RSI Histogram
+Color 0
+=
+QQE Up Signal
+ale
+QQE Down Signal
+all
+Zero Line
+o
+VALUES
+Precision
+Default
+Ne
+Labels on price scale
+Values in status line
+INPUT VALUES
+@ in
+‘Tn status line
+Defaults
+Cancel
+0:30
+0
+2:00
+bas: 0
+
+[129.42s frame 24-0129.42s.jpg]
+|
+2.115 €4,611.765
+|
+|!
+ug 22:54

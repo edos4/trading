@@ -1,0 +1,59 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:29:15.227821+00:00",
+  "language": "en",
+  "language_probability": 0.9996277093887329,
+  "duration": 27.0976875,
+  "segments": [
+    {
+      "start": 0.14,
+      "end": 4.58,
+      "text": "Here is how I made over $5,000 with simple strategy.",
+      "avg_logprob": -0.175,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 4.58,
+      "end": 9.78,
+      "text": "Go to Trading View and search for the Optimize Trend Tracker indicator and add this one.",
+      "avg_logprob": -0.175,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 9.78,
+      "end": 13.5,
+      "text": "Go to the Trading menu and set the Oct period to 7.",
+      "avg_logprob": -0.175,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 13.5,
+      "end": 17.9,
+      "text": "Also set the moving average type to this one and make sure to check this box.",
+      "avg_logprob": -0.175,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 17.9,
+      "end": 22.46,
+      "text": "The strategy is super easy to follow, when buy signal shows on the chart it is time",
+      "avg_logprob": -0.175,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 22.46,
+      "end": 23.84,
+      "text": "to buy.",
+      "avg_logprob": -0.175,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 23.84,
+      "end": 26.5,
+      "text": "When you see a sell signal it is time to sell or short.",
+      "avg_logprob": -0.175,
+      "no_speech_prob": 0.002
+    }
+  ]
+}

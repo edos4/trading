@@ -1,0 +1,24 @@
+{
+  "index": 309,
+  "creator": "Trader Dhana",
+  "url": "https://www.facebook.com/share/r/1EUQhrUwuc/",
+  "group": "9:10 AM (18)",
+  "directory": "309-trader-dhana-1EUQhrUwuc",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:15:54.976297+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 2875466,
+    "sha256": "6a436cc1036d6bdf28fb0cfa6fd26002c11ca62abeab2ef2aa194d0b56626187",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:15:59.995513+00:00"
+  },
+  "title": "45K views · 612 reactions | Three Valleys & A River Pattern — The Breakout and Bullish Setup Traders Often Miss! 📈🔥 #ThreeValleysAndARiver #ChartPattern #TradingPattern #TechnicalAnalysis #PriceAction #TradingStrategy | Trader Dhana",
+  "video_id": "2125640164968092",
+  "duration": 32.679,
+  "resolved_url": "https://m.facebook.com/watch/?v=2125640164968092&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.318868+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

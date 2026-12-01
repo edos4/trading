@@ -1,0 +1,505 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.9227
+        }
+      ]
+    },
+    {
+      "seconds": 4.22,
+      "frame": "01-0004.22s.jpg",
+      "lines": [
+        {
+          "text": "88)",
+          "confidence": 0.9643
+        },
+        {
+          "text": "Win",
+          "confidence": 0.9681
+        },
+        {
+          "text": "4%",
+          "confidence": 0.8675
+        },
+        {
+          "text": "89)",
+          "confidence": 0.8976
+        },
+        {
+          "text": "Win",
+          "confidence": 0.9683
+        },
+        {
+          "text": "7%",
+          "confidence": 0.9114
+        },
+        {
+          "text": "90)",
+          "confidence": 0.9676
+        },
+        {
+          "text": "Win",
+          "confidence": 0.965
+        },
+        {
+          "text": "9%",
+          "confidence": 0.9536
+        },
+        {
+          "text": "91)",
+          "confidence": 0.9657
+        },
+        {
+          "text": "Loss",
+          "confidence": 0.9677
+        },
+        {
+          "text": "-3%",
+          "confidence": 0.9104
+        },
+        {
+          "text": "Win",
+          "confidence": 0.9666
+        },
+        {
+          "text": "11%",
+          "confidence": 0.9665
+        },
+        {
+          "text": "92)",
+          "confidence": 0.969
+        },
+        {
+          "text": "93)",
+          "confidence": 0.9672
+        },
+        {
+          "text": "Win",
+          "confidence": 0.9676
+        },
+        {
+          "text": "7%",
+          "confidence": 0.9164
+        },
+        {
+          "text": "94)",
+          "confidence": 0.968
+        },
+        {
+          "text": "Win",
+          "confidence": 0.965
+        },
+        {
+          "text": "3%",
+          "confidence": 0.963
+        },
+        {
+          "text": "95)",
+          "confidence": 0.9673
+        },
+        {
+          "text": "Loss",
+          "confidence": 0.9687
+        },
+        {
+          "text": "-4%",
+          "confidence": 0.8784
+        },
+        {
+          "text": "96)",
+          "confidence": 0.9655
+        },
+        {
+          "text": "Win",
+          "confidence": 0.9662
+        },
+        {
+          "text": "7%",
+          "confidence": 0.902
+        },
+        {
+          "text": "97)",
+          "confidence": 0.9686
+        },
+        {
+          "text": "Win",
+          "confidence": 0.9685
+        },
+        {
+          "text": "6%",
+          "confidence": 0.958
+        },
+        {
+          "text": "98)",
+          "confidence": 0.9614
+        },
+        {
+          "text": "Win",
+          "confidence": 0.9669
+        },
+        {
+          "text": "13%",
+          "confidence": 0.9656
+        },
+        {
+          "text": "Win",
+          "confidence": 0.9656
+        },
+        {
+          "text": "4%",
+          "confidence": 0.8641
+        },
+        {
+          "text": "99)",
+          "confidence": 0.9657
+        },
+        {
+          "text": "-",
+          "confidence": 0.6641
+        }
+      ]
+    },
+    {
+      "seconds": 8.44,
+      "frame": "02-0008.44s.jpg",
+      "lines": [
+        {
+          "text": "TradingView",
+          "confidence": 0.9091
+        }
+      ]
+    },
+    {
+      "seconds": 12.66,
+      "frame": "03-0012.66s.jpg",
+      "lines": [
+        {
+          "text": "Indicators, Metrics & Strategies",
+          "confidence": 0.9497
+        },
+        {
+          "text": "Q",
+          "confidence": 0.9232
+        },
+        {
+          "text": "FAVORITES",
+          "confidence": 0.9643
+        },
+        {
+          "text": "LY Favorites",
+          "confidence": 0.7808
+        },
+        {
+          "text": "& V2 Indicator",
+          "confidence": 0.8257
+        },
+        {
+          "text": "2",
+          "confidence": 0.5796
+        },
+        {
+          "text": "3k [RS]Support and Resistance VO",
+          "confidence": 0.8398
+        },
+        {
+          "text": "fii Technicals",
+          "confidence": 0.7245
+        },
+        {
+          "text": "MY SCRIPTS",
+          "confidence": 0.9559
+        },
+        {
+          "text": "dif] Financials",
+          "confidence": 0.712
+        },
+        {
+          "text": "DEMA and",
+          "confidence": 0.92
+        },
+        {
+          "text": "2",
+          "confidence": 0.8082
+        },
+        {
+          "text": "Community Scripts",
+          "confidence": 0.923
+        },
+        {
+          "text": "TECHNICALS",
+          "confidence": 0.7485
+        },
+        {
+          "text": "Supertrend",
+          "confidence": 0.8096
+        },
+        {
+          "text": "Supertrend",
+          "confidence": 0.8613
+        },
+        {
+          "text": "Upside Tasuki Gap - Bullish",
+          "confidence": 0.8522
+        },
+        {
+          "text": "Downside Tasuki Gap - Bearish",
+          "confidence": 0.9355
+        },
+        {
+          "text": "Know Sure Thing",
+          "confidence": 0.9629
+        },
+        {
+          "text": "FINANCIALS",
+          "confidence": 0.8141
+        },
+        {
+          "text": "Sustainable growth rate",
+          "confidence": 0.9204
+        },
+        {
+          "text": "Issuance/retirement of stock, net",
+          "confidence": 0.891
+        }
+      ]
+    },
+    {
+      "seconds": 16.89,
+      "frame": "04-0016.89s.jpg",
+      "lines": [
+        {
+          "text": "Ebix, Inc. : TradingView K",
+          "confidence": 0.8199
+        },
+        {
+          "text": "DEMA 9 close 39.54",
+          "confidence": 0.9534
+        },
+        {
+          "text": "Supertrend 10 hl2 3 38.94 n/a n/a n/a n/a n/a",
+          "confidence": 0.9324
+        },
+        {
+          "text": "Aa",
+          "confidence": 0.6705
+        },
+        {
+          "text": "+",
+          "confidence": 0.6944
+        }
+      ]
+    },
+    {
+      "seconds": 21.11,
+      "frame": "05-0021.11s.jpg",
+      "lines": [
+        {
+          "text": "t",
+          "confidence": 0.9227
+        },
+        {
+          "text": "Replay",
+          "confidence": 0.7008
+        },
+        {
+          "text": ") -0.72 (-1.82%)",
+          "confidence": 0.8262
+        },
+        {
+          "text": "DEMA",
+          "confidence": 0.9118
+        },
+        {
+          "text": "Es Style",
+          "confidence": 0.7404
+        },
+        {
+          "text": "Timeframe Chart",
+          "confidence": 0.8408
+        },
+        {
+          "text": "@",
+          "confidence": 0.6011
+        },
+        {
+          "text": "Length",
+          "confidence": 0.9652
+        },
+        {
+          "text": "9",
+          "confidence": 0.9671
+        },
+        {
+          "text": "Source",
+          "confidence": 0.9643
+        },
+        {
+          "text": "close",
+          "confidence": 0.9575
+        },
+        {
+          "text": "Defaults ~",
+          "confidence": 0.8844
+        },
+        {
+          "text": "Cancel",
+          "confidence": 0.9627
+        },
+        {
+          "text": "10",
+          "confidence": 0.9666
+        },
+        {
+          "text": "Trading Panel",
+          "confidence": 0.9523
+        }
+      ]
+    },
+    {
+      "seconds": 25.33,
+      "frame": "06-0025.33s.jpg",
+      "lines": [
+        {
+          "text": "t",
+          "confidence": 0.9274
+        },
+        {
+          "text": "Replay",
+          "confidence": 0.886
+        },
+        {
+          "text": ") C38.85 -0.72 (-1.82%)",
+          "confidence": 0.8091
+        },
+        {
+          "text": "DEMA",
+          "confidence": 0.9127
+        },
+        {
+          "text": "Inputs",
+          "confidence": 0.9611
+        },
+        {
+          "text": "Style",
+          "confidence": 0.9676
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9562
+        },
+        {
+          "text": "OUTPUTS",
+          "confidence": 0.9592
+        },
+        {
+          "text": "Precision",
+          "confidence": 0.9698
+        },
+        {
+          "text": "B",
+          "confidence": 0.6718
+        },
+        {
+          "text": "Labels o1",
+          "confidence": 0.9114
+        },
+        {
+          "text": "v Values in",
+          "confidence": 0.9033
+        },
+        {
+          "text": "Defaults",
+          "confidence": 0.9678
+        },
+        {
+          "text": ")",
+          "confidence": 0.663
+        },
+        {
+          "text": "100%",
+          "confidence": 0.9541
+        },
+        {
+          "text": "Thickness",
+          "confidence": 0.9389
+        },
+        {
+          "text": "Trading Panel",
+          "confidence": 0.9604
+        }
+      ]
+    },
+    {
+      "seconds": 29.55,
+      "frame": "07-0029.55s.jpg",
+      "lines": [
+        {
+          "text": "AA",
+          "confidence": 0.9247
+        },
+        {
+          "text": "Supertrend",
+          "confidence": 0.9205
+        },
+        {
+          "text": "Inputs",
+          "confidence": 0.968
+        },
+        {
+          "text": "Style",
+          "confidence": 0.9619
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9697
+        },
+        {
+          "text": "Indicator Timeframe Chart",
+          "confidence": 0.9187
+        },
+        {
+          "text": "ATR Periqd",
+          "confidence": 0.9142
+        },
+        {
+          "text": "Source",
+          "confidence": 0.9664
+        },
+        {
+          "text": "ATR Multiplier",
+          "confidence": 0.968
+        },
+        {
+          "text": "2",
+          "confidence": 0.9573
+        },
+        {
+          "text": "Change ATR Calculation Method ?",
+          "confidence": 0.9429
+        },
+        {
+          "text": "Show Buy/Sell Signals ?",
+          "confidence": 0.9255
+        },
+        {
+          "text": "On/Off ?",
+          "confidence": 0.8076
+        },
+        {
+          "text": "Defaults ~",
+          "confidence": 0.8421
+        },
+        {
+          "text": "| Cancel",
+          "confidence": 0.9564
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+bullsmeet.com
+—9EMA —
+May
+9 EMA CROSSED 21
+NOT FINANCIAL ADVICE - DO YOUR OWN RESEARCH
+
+[2.69s frame 01-0002.69s.jpg]
+bullsmeet.com
+—9EMA —
+I.
+»
+| WOULDN'T.
+NOT FINANCIAL ADVICE - DO YOUR OWN RESEARCH
+
+[5.39s frame 02-0005.39s.jpg]
+bullsmeet.com
+—
+»
+PRICE IS EXTENDED
+NOT FINANCIAL ADVICE - DO YOUR OWN RESEARCH
+
+[8.08s frame 03-0008.08s.jpg]
+bullsmeet.com
+—
+WAIT FOR THIS
+NOT FINANCIAL ADVICE - DO YOUR OWN RESEARCH
+
+[10.77s frame 04-0010.77s.jpg]
+bullsmeet.com
+—9EMA —
+I"
+‘TEST ZONE
+y
+NOT FINANCIAL ADVICE - DO YOUR OWN RESEARCH
+
+[13.46s frame 05-0013.46s.jpg]
+bullsmeet.com
+— 21EMA
+RETEST ZONE
+CONTINUATION
+NOT FINANCIAL ADVICE - DO YOUR OWN RESEARCH
+
+[16.16s frame 06-0016.16s.jpg]
+bullsmeet.com
+— 21EMA
+it
+»
+CROSS
+CROSS RETEST
+NOT FINANCIAL ADVICE - DO YOUR OWN RESEARCH
+
+[18.85s frame 07-0018.85s.jpg]
+bullsmeet.com
+— 21EMA
+@)
+RETEST
+I,
+HOLD
+‘
+CROSS RETEST HOLD
+The cross the entry.
+NOT FINANCIAL ADVICE - DO YOUR OWN RESEARCH

@@ -1,0 +1,765 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "BUY NVDA 182.48 A",
+          "confidence": 0.8855
+        },
+        {
+          "text": "SELL TSLA 248.16 ¥",
+          "confidence": 0.897
+        },
+        {
+          "text": "BUY AAPL 231.55 A",
+          "confidence": 0.8909
+        }
+      ]
+    },
+    {
+      "seconds": 4.99,
+      "frame": "01-0004.99s.jpg",
+      "lines": [
+        {
+          "text": "Connectors",
+          "confidence": 0.9621
+        },
+        {
+          "text": "Web search",
+          "confidence": 0.9656
+        },
+        {
+          "text": "(=) DAS Replay cp",
+          "confidence": 0.8716
+        },
+        {
+          "text": "Files",
+          "confidence": 0.9642
+        },
+        {
+          "text": "Lata",
+          "confidence": 0.6153
+        },
+        {
+          "text": "ADD THE",
+          "confidence": 0.9363
+        },
+        {
+          "text": "=>",
+          "confidence": 0.7456
+        },
+        {
+          "text": "te",
+          "confidence": 0.7264
+        },
+        {
+          "text": "J",
+          "confidence": 0.8227
+        },
+        {
+          "text": "=",
+          "confidence": 0.6189
+        },
+        {
+          "text": "<",
+          "confidence": 0.8124
+        }
+      ]
+    },
+    {
+      "seconds": 9.98,
+      "frame": "02-0009.98s.jpg",
+      "lines": [
+        {
+          "text": "49 moverS cc: 2-13",
+          "confidence": 0.8083
+        },
+        {
+          "text": "JBDI",
+          "confidence": 0.8707
+        },
+        {
+          "text": "PFAI",
+          "confidence": 0.9219
+        },
+        {
+          "text": "CLWT",
+          "confidence": 0.6453
+        },
+        {
+          "text": "XHG",
+          "confidence": 0.9228
+        },
+        {
+          "text": "LPCN",
+          "confidence": 0.9157
+        },
+        {
+          "text": "IWFG",
+          "confidence": 0.8892
+        },
+        {
+          "text": "MI",
+          "confidence": 0.9394
+        },
+        {
+          "text": "+100%",
+          "confidence": 0.9142
+        },
+        {
+          "text": "+0%",
+          "confidence": 0.8951
+        },
+        {
+          "text": "+46.3%",
+          "confidence": 0.8939
+        },
+        {
+          "text": "+55.8%",
+          "confidence": 0.8989
+        },
+        {
+          "text": "+40.5%",
+          "confidence": 0.8889
+        },
+        {
+          "text": "-0.7%",
+          "confidence": 0.8044
+        },
+        {
+          "text": "+234.5%",
+          "confidence": 0.8823
+        },
+        {
+          "text": "RVOL 4,75:",
+          "confidence": 0.887
+        },
+        {
+          "text": "RVOL 28,",
+          "confidence": 0.8536
+        },
+        {
+          "text": "RVOL",
+          "confidence": 0.7584
+        },
+        {
+          "text": "1",
+          "confidence": 0.8392
+        },
+        {
+          "text": "RVOL 3,",
+          "confidence": 0.7505
+        },
+        {
+          "text": "VOL",
+          "confidence": 0.5889
+        },
+        {
+          "text": "273%",
+          "confidence": 0.6848
+        },
+        {
+          "text": "RVOL",
+          "confidence": 0.8332
+        },
+        {
+          "text": "8",
+          "confidence": 0.5901
+        },
+        {
+          "text": "RVOL",
+          "confidence": 0.8784
+        },
+        {
+          "text": "ZYBT",
+          "confidence": 0.9146
+        },
+        {
+          "text": "BEAT",
+          "confidence": 0.957
+        },
+        {
+          "text": "GUSA",
+          "confidence": 0.9324
+        },
+        {
+          "text": "NTCL",
+          "confidence": 0.9208
+        },
+        {
+          "text": "ILAG",
+          "confidence": 0.9285
+        },
+        {
+          "text": "MNDR",
+          "confidence": 0.9235
+        },
+        {
+          "text": "+3.5%",
+          "confidence": 0.8511
+        },
+        {
+          "text": "+0.6%",
+          "confidence": 0.8979
+        },
+        {
+          "text": "+3.6%",
+          "confidence": 0.7965
+        },
+        {
+          "text": "+55.8%",
+          "confidence": 0.8979
+        },
+        {
+          "text": "+0.8%",
+          "confidence": 0.8314
+        },
+        {
+          "text": "+204.7%",
+          "confidence": 0.9182
+        },
+        {
+          "text": "RVOL 1",
+          "confidence": 0.7837
+        },
+        {
+          "text": "RVOL",
+          "confidence": 0.7607
+        },
+        {
+          "text": "RVOL",
+          "confidence": 0.8703
+        },
+        {
+          "text": "AMOD",
+          "confidence": 0.904
+        },
+        {
+          "text": "SCKT",
+          "confidence": 0.9148
+        },
+        {
+          "text": "LCFY",
+          "confidence": 0.9084
+        },
+        {
+          "text": "LNKS",
+          "confidence": 0.9247
+        },
+        {
+          "text": "ESLA",
+          "confidence": 0.9059
+        },
+        {
+          "text": "+197.4%",
+          "confidence": 0.9078
+        },
+        {
+          "text": "+11.9%",
+          "confidence": 0.8473
+        },
+        {
+          "text": "NXTS",
+          "confidence": 0.9143
+        },
+        {
+          "text": "PWRZ",
+          "confidence": 0.9304
+        },
+        {
+          "text": "-0.7%",
+          "confidence": 0.8805
+        },
+        {
+          "text": "-15.7%",
+          "confidence": 0.8229
+        },
+        {
+          "text": "+0%",
+          "confidence": 0.6044
+        },
+        {
+          "text": "554x",
+          "confidence": 0.6938
+        },
+        {
+          "text": "RVOL",
+          "confidence": 0.8578
+        },
+        {
+          "text": "VOL",
+          "confidence": 0.6061
+        },
+        {
+          "text": "HOLD",
+          "confidence": 0.9659
+        },
+        {
+          "text": "ZNB",
+          "confidence": 0.9312
+        },
+        {
+          "text": "TFGZ",
+          "confidence": 0.9058
+        },
+        {
+          "text": "JYD",
+          "confidence": 0.9287
+        },
+        {
+          "text": "HKIT",
+          "confidence": 0.9191
+        },
+        {
+          "text": "IRIX",
+          "confidence": 0.907
+        },
+        {
+          "text": "LNKS",
+          "confidence": 0.9155
+        },
+        {
+          "text": "-0.8%",
+          "confidence": 0.8432
+        },
+        {
+          "text": "+6.4%",
+          "confidence": 0.8807
+        },
+        {
+          "text": "-3.3%",
+          "confidence": 0.8375
+        },
+        {
+          "text": "+0.8%",
+          "confidence": 0.8933
+        },
+        {
+          "text": "+34.4%",
+          "confidence": 0.8934
+        },
+        {
+          "text": "RVOL 48:",
+          "confidence": 0.8237
+        },
+        {
+          "text": "242",
+          "confidence": 0.8275
+        },
+        {
+          "text": "RVOL 335%",
+          "confidence": 0.8391
+        },
+        {
+          "text": "HBDC",
+          "confidence": 0.8855
+        },
+        {
+          "text": "CPHI",
+          "confidence": 0.9126
+        },
+        {
+          "text": "YJ",
+          "confidence": 0.951
+        },
+        {
+          "text": "XELB",
+          "confidence": 0.9277
+        },
+        {
+          "text": "USFI",
+          "confidence": 0.827
+        },
+        {
+          "text": "WFF",
+          "confidence": 0.9225
+        },
+        {
+          "text": "BRN",
+          "confidence": 0.9639
+        },
+        {
+          "text": "+0.5%",
+          "confidence": 0.8484
+        },
+        {
+          "text": "+36%",
+          "confidence": 0.8856
+        },
+        {
+          "text": "+0.5%",
+          "confidence": 0.8841
+        },
+        {
+          "text": "+0.1%",
+          "confidence": 0.7769
+        },
+        {
+          "text": "+5.6%",
+          "confidence": 0.8818
+        },
+        {
+          "text": "VOL",
+          "confidence": 0.6633
+        },
+        {
+          "text": "5",
+          "confidence": 0.601
+        },
+        {
+          "text": "R",
+          "confidence": 0.8921
+        },
+        {
+          "text": "RVOL 285%",
+          "confidence": 0.7741
+        },
+        {
+          "text": "284:",
+          "confidence": 0.6456
+        },
+        {
+          "text": "283:",
+          "confidence": 0.8532
+        },
+        {
+          "text": "RVOL 274x",
+          "confidence": 0.7119
+        },
+        {
+          "text": "ARAI",
+          "confidence": 0.9136
+        },
+        {
+          "text": "ABLD",
+          "confidence": 0.9263
+        },
+        {
+          "text": "SBFM",
+          "confidence": 0.9202
+        },
+        {
+          "text": "DDFA",
+          "confidence": 0.9021
+        },
+        {
+          "text": "FLUX",
+          "confidence": 0.9678
+        },
+        {
+          "text": "TOPP",
+          "confidence": 0.9307
+        },
+        {
+          "text": "USE",
+          "confidence": 0.9642
+        },
+        {
+          "text": "+0.7%",
+          "confidence": 0.8545
+        },
+        {
+          "text": "+2.9%",
+          "confidence": 0.7985
+        },
+        {
+          "text": "+0.3%",
+          "confidence": 0.8489
+        },
+        {
+          "text": "+115.2%",
+          "confidence": 0.9077
+        },
+        {
+          "text": "“11%",
+          "confidence": 0.6056
+        },
+        {
+          "text": "RVOL",
+          "confidence": 0.9278
+        },
+        {
+          "text": "RVOL 253%",
+          "confidence": 0.7536
+        },
+        {
+          "text": "RVOL",
+          "confidence": 0.9054
+        },
+        {
+          "text": "RVOL 244x",
+          "confidence": 0.8931
+        },
+        {
+          "text": "RVOL",
+          "confidence": 0.9297
+        },
+        {
+          "text": "RVOL 228%",
+          "confidence": 0.8934
+        },
+        {
+          "text": "RVOL 205%",
+          "confidence": 0.8379
+        },
+        {
+          "text": "DKI",
+          "confidence": 0.9188
+        },
+        {
+          "text": "FTXR",
+          "confidence": 0.9285
+        },
+        {
+          "text": "SMXT",
+          "confidence": 0.9089
+        },
+        {
+          "text": "MMMA",
+          "confidence": 0.8976
+        },
+        {
+          "text": "DDFG",
+          "confidence": 0.9195
+        },
+        {
+          "text": "QETA",
+          "confidence": 0.925
+        },
+        {
+          "text": "DLUX",
+          "confidence": 0.9229
+        },
+        {
+          "text": "+0.4%",
+          "confidence": 0.8989
+        },
+        {
+          "text": "+0%",
+          "confidence": 0.9119
+        },
+        {
+          "text": "+0.4%",
+          "confidence": 0.8884
+        },
+        {
+          "text": "-0.2%",
+          "confidence": 0.8887
+        },
+        {
+          "text": "+22.6%",
+          "confidence": 0.6243
+        },
+        {
+          "text": "+0%",
+          "confidence": 0.8947
+        },
+        {
+          "text": "RVOL",
+          "confidence": 0.9187
+        },
+        {
+          "text": "RVOL 201",
+          "confidence": 0.929
+        },
+        {
+          "text": "RVOL 280%",
+          "confidence": 0.7639
+        },
+        {
+          "text": "RVOL",
+          "confidence": 0.8774
+        },
+        {
+          "text": "9",
+          "confidence": 0.5618
+        },
+        {
+          "text": "RvOL",
+          "confidence": 0.6277
+        },
+        {
+          "text": "at scale",
+          "confidence": 0.9269
+        }
+      ]
+    },
+    {
+      "seconds": 14.96,
+      "frame": "03-0014.96s.jpg",
+      "lines": [
+        {
+          "text": "indicator(\" Momentum Cross",
+          "confidence": 0.8593
+        },
+        {
+          "text": "JBDI",
+          "confidence": 0.9247
+        },
+        {
+          "text": "5m",
+          "confidence": 0.9529
+        },
+        {
+          "text": "Oct 13",
+          "confidence": 0.9595
+        },
+        {
+          "text": "the strategy",
+          "confidence": 0.961
+        }
+      ]
+    },
+    {
+      "seconds": 19.95,
+      "frame": "04-0019.95s.jpg",
+      "lines": [
+        {
+          "text": "@ Pine Editor \"omentum Cross",
+          "confidence": 0.8974
+        },
+        {
+          "text": "/",
+          "confidence": 0.9274
+        },
+        {
+          "text": "version=6",
+          "confidence": 0.9079
+        },
+        {
+          "text": "indicator(\"Momentum Cross\", overlay=true)",
+          "confidence": 0.9233
+        },
+        {
+          "text": "fast",
+          "confidence": 0.9617
+        },
+        {
+          "text": "=",
+          "confidence": 0.967
+        },
+        {
+          "text": "ta.ema(close, 9)",
+          "confidence": 0.9306
+        },
+        {
+          "text": "slow",
+          "confidence": 0.9684
+        },
+        {
+          "text": "=",
+          "confidence": 0.9669
+        },
+        {
+          "text": "ta.ema(close, 20)",
+          "confidence": 0.9393
+        },
+        {
+          "text": "plot(fast, \"Fast EMA\", color.green)",
+          "confidence": 0.9272
+        },
+        {
+          "text": "plot(slow, \"Slow EMA\", color.red)",
+          "confidence": 0.9358
+        },
+        {
+          "text": "buy = ta.crossover(fast, slow)",
+          "confidence": 0.9436
+        },
+        {
+          "text": "sell = ta.crossunder(fast, slow)",
+          "confidence": 0.9422
+        },
+        {
+          "text": "plotshape(buy, \"Buy\", shape.triangleup, location.belowbar, color.green)",
+          "confidence": 0.9207
+        },
+        {
+          "text": "plotshape(sell, \"Sell\", shape.triangledown, location.abovebar, color.red)",
+          "confidence": 0.9064
+        },
+        {
+          "text": "OPEN UP THE PINE SCRIPT EDITOR",
+          "confidence": 0.9636
+        },
+        {
+          "text": "4",
+          "confidence": 0.5749
+        }
+      ]
+    },
+    {
+      "seconds": 24.94,
+      "frame": "05-0024.94s.jpg",
+      "lines": [
+        {
+          "text": "JBDI",
+          "confidence": 0.9106
+        },
+        {
+          "text": "Oct 13",
+          "confidence": 0.9583
+        },
+        {
+          "text": "REPLAY",
+          "confidence": 0.9685
+        },
+        {
+          "text": ">",
+          "confidence": 0.9132
+        },
+        {
+          "text": ">> 13:30:00",
+          "confidence": 0.8787
+        },
+        {
+          "text": "FINALLY, YOU CAN",
+          "confidence": 0.9638
+        },
+        {
+          "text": "=",
+          "confidence": 0.9221
+        },
+        {
+          "text": "a",
+          "confidence": 0.6339
+        }
+      ]
+    },
+    {
+      "seconds": 29.93,
+      "frame": "06-0029.93s.jpg",
+      "lines": [
+        {
+          "text": "down to",
+          "confidence": 0.7347
+        }
+      ]
+    },
+    {
+      "seconds": 34.92,
+      "frame": "07-0034.92s.jpg",
+      "lines": [
+        {
+          "text": "Following",
+          "confidence": 0.9614
+        },
+        {
+          "text": "(A @dasreplay",
+          "confidence": 0.8282
+        },
+        {
+          "text": "HOW DO IT",
+          "confidence": 0.9604
+        },
+        {
+          "text": "=",
+          "confidence": 0.6652
+        }
+      ]
+    }
+  ]
+}

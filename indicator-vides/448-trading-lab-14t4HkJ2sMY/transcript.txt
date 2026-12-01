@@ -1,0 +1,6 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0003.64] pattern, which the indicator will automatically tell you if there is one.
+[0003.64–0006.04] Next you want this green baseline to be green.
+[0006.04–0008.48] If both of these occur, you enter a trade.
+[0008.48–0011.08] You exit the trade when the baseline turns red.
+[0011.08–0011.92] Easy profit.

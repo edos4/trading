@@ -1,0 +1,248 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "i",
+          "confidence": 0.5773
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6282
+        },
+        {
+          "text": "=",
+          "confidence": 0.7183
+        }
+      ]
+    },
+    {
+      "seconds": 3.48,
+      "frame": "01-0003.48s.jpg",
+      "lines": [
+        {
+          "text": "USED",
+          "confidence": 0.9655
+        }
+      ]
+    },
+    {
+      "seconds": 6.96,
+      "frame": "02-0006.96s.jpg",
+      "lines": [
+        {
+          "text": "an",
+          "confidence": 0.955
+        },
+        {
+          "text": "nt: 750",
+          "confidence": 0.9341
+        },
+        {
+          "text": "ONS",
+          "confidence": 0.7156
+        },
+        {
+          "text": "I?",
+          "confidence": 0.6296
+        },
+        {
+          "text": "KRAB",
+          "confidence": 0.9067
+        },
+        {
+          "text": "Y",
+          "confidence": 0.6682
+        },
+        {
+          "text": "a",
+          "confidence": 0.6524
+        }
+      ]
+    },
+    {
+      "seconds": 10.44,
+      "frame": "03-0010.44s.jpg",
+      "lines": [
+        {
+          "text": ", and strategies",
+          "confidence": 0.9231
+        },
+        {
+          "text": "FAVORITES",
+          "confidence": 0.9628
+        },
+        {
+          "text": "W UT Bot Alerts",
+          "confidence": 0.9446
+        },
+        {
+          "text": "TRADING",
+          "confidence": 0.8704
+        },
+        {
+          "text": "COMMUNITY",
+          "confidence": 0.9629
+        },
+        {
+          "text": "UT Bot Alerts",
+          "confidence": 0.8778
+        },
+        {
+          "text": "~",
+          "confidence": 0.6649
+        },
+        {
+          "text": "Strategy for UT Bot Alcs",
+          "confidence": 0.8581
+        },
+        {
+          "text": "St",
+          "confidence": 0.8477
+        },
+        {
+          "text": "Multi-Timeframe 7 Sot",
+          "confidence": 0.7536
+        },
+        {
+          "text": "Cyatophilum Ultimate Trading Bot [ALERTSE...",
+          "confidence": 0.9364
+        },
+        {
+          "text": "&",
+          "confidence": 0.7926
+        },
+        {
+          "text": "UTBOT",
+          "confidence": 0.914
+        }
+      ]
+    },
+    {
+      "seconds": 13.91,
+      "frame": "04-0013.91s.jpg",
+      "lines": [
+        {
+          "text": "UT Bot Alerts",
+          "confidence": 0.9636
+        },
+        {
+          "text": "Inputs",
+          "confidence": 0.9588
+        },
+        {
+          "text": "Style",
+          "confidence": 0.9647
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.965
+        },
+        {
+          "text": "TRADING",
+          "confidence": 0.9526
+        },
+        {
+          "text": "Key Vaule. 'This changes the sensitivity",
+          "confidence": 0.942
+        },
+        {
+          "text": "1",
+          "confidence": 0.9637
+        },
+        {
+          "text": "ATR Period",
+          "confidence": 0.9577
+        },
+        {
+          "text": "10",
+          "confidence": 0.97
+        },
+        {
+          "text": "(_) Signals from Heikin Ashi Candles",
+          "confidence": 0.9364
+        },
+        {
+          "text": "Defaults",
+          "confidence": 0.967
+        },
+        {
+          "text": "Mh",
+          "confidence": 0.6394
+        }
+      ]
+    },
+    {
+      "seconds": 17.39,
+      "frame": "05-0017.39s.jpg",
+      "lines": [
+        {
+          "text": "UT Bot Alerts",
+          "confidence": 0.9655
+        },
+        {
+          "text": "Inputs",
+          "confidence": 0.968
+        },
+        {
+          "text": "Style",
+          "confidence": 0.9673
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9625
+        },
+        {
+          "text": "Key Vaule. 'This chan",
+          "confidence": 0.9324
+        },
+        {
+          "text": "ATR Period",
+          "confidence": 0.9534
+        },
+        {
+          "text": "52",
+          "confidence": 0.9598
+        },
+        {
+          "text": "Signals from Heikin Ashi",
+          "confidence": 0.8929
+        },
+        {
+          "text": "Defaults",
+          "confidence": 0.963
+        },
+        {
+          "text": "vw",
+          "confidence": 0.7283
+        },
+        {
+          "text": "My",
+          "confidence": 0.5827
+        },
+        {
+          "text": "KEY",
+          "confidence": 0.9563
+        }
+      ]
+    },
+    {
+      "seconds": 20.87,
+      "frame": "06-0020.87s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 24.35,
+      "frame": "07-0024.35s.jpg",
+      "lines": [
+        {
+          "text": "hal",
+          "confidence": 0.5724
+        }
+      ]
+    }
+  ]
+}

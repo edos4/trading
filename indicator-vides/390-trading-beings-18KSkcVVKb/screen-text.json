@@ -1,0 +1,291 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 3.46,
+      "frame": "01-0003.46s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 6.92,
+      "frame": "02-0006.92s.jpg",
+      "lines": [
+        {
+          "text": "HUMP",
+          "confidence": 0.9595
+        },
+        {
+          "text": "HEAD",
+          "confidence": 0.9598
+        },
+        {
+          "text": "— —",
+          "confidence": 0.6266
+        },
+        {
+          "text": "A",
+          "confidence": 0.5764
+        }
+      ]
+    },
+    {
+      "seconds": 10.38,
+      "frame": "03-0010.38s.jpg",
+      "lines": [
+        {
+          "text": "1 PAW",
+          "confidence": 0.9454
+        },
+        {
+          "text": "2 PAW",
+          "confidence": 0.9607
+        },
+        {
+          "text": "HUMP",
+          "confidence": 0.9664
+        },
+        {
+          "text": "HEAD",
+          "confidence": 0.9652
+        }
+      ]
+    },
+    {
+      "seconds": 13.84,
+      "frame": "04-0013.84s.jpg",
+      "lines": [
+        {
+          "text": "rrend line",
+          "confidence": 0.8279
+        },
+        {
+          "text": "ormation of th",
+          "confidence": 0.9437
+        },
+        {
+          "text": "e Dragon is 4",
+          "confidence": 0.9341
+        },
+        {
+          "text": "the Dragon",
+          "confidence": 0.9559
+        },
+        {
+          "text": "- Mandatory condition for the f",
+          "confidence": 0.8755
+        },
+        {
+          "text": "(\"Ridge of",
+          "confidence": 0.7442
+        },
+        {
+          "text": "drawn through the head and hum",
+          "confidence": 0.9108
+        },
+        {
+          "text": "p of this model",
+          "confidence": 0.9553
+        },
+        {
+          "text": "all parts of the figure",
+          "confidence": 0.8861
+        },
+        {
+          "text": "- Dragon head - the minimum price of",
+          "confidence": 0.9393
+        },
+        {
+          "text": "- The first paw of the Dra",
+          "confidence": 0.9224
+        },
+        {
+          "text": "gon - the local price maximum",
+          "confidence": 0.9182
+        },
+        {
+          "text": "- the minimum price betwee",
+          "confidence": 0.9257
+        },
+        {
+          "text": "n his",
+          "confidence": 0.5992
+        },
+        {
+          "text": "- hump",
+          "confidence": 0.8553
+        },
+        {
+          "text": "another maximum,",
+          "confidence": 0.9113
+        },
+        {
+          "text": "The second of the Dragon is",
+          "confidence": 0.9602
+        },
+        {
+          "text": "equal to the Maximum 0",
+          "confidence": 0.8947
+        },
+        {
+          "text": "the firs",
+          "confidence": 0.9253
+        },
+        {
+          "text": "below the first pau, in rare cases",
+          "confidence": 0.9249
+        },
+        {
+          "text": "paw",
+          "confidence": 0.5801
+        },
+        {
+          "text": "- is necessary to open 4 positio",
+          "confidence": 0.9032
+        },
+        {
+          "text": "a break of",
+          "confidence": 0.936
+        },
+        {
+          "text": "g you an income",
+          "confidence": 0.9062
+        },
+        {
+          "text": "The Tail of the Dragon is",
+          "confidence": 0.9313
+        },
+        {
+          "text": "rice tha",
+          "confidence": 0.9653
+        },
+        {
+          "text": "=",
+          "confidence": 0.8761
+        },
+        {
+          "text": "\\ine",
+          "confidence": 0.7947
+        },
+        {
+          "text": "Trend",
+          "confidence": 0.8802
+        },
+        {
+          "text": "Breal",
+          "confidence": 0.845
+        },
+        {
+          "text": "100 %",
+          "confidence": 0.9038
+        },
+        {
+          "text": "HUMP",
+          "confidence": 0.8249
+        },
+        {
+          "text": "TAIL",
+          "confidence": 0.9142
+        },
+        {
+          "text": "Trend",
+          "confidence": 0.9698
+        },
+        {
+          "text": "line",
+          "confidence": 0.8324
+        },
+        {
+          "text": "/",
+          "confidence": 0.6808
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.9348
+        },
+        {
+          "text": "Support line",
+          "confidence": 0.9458
+        },
+        {
+          "text": "i",
+          "confidence": 0.7496
+        },
+        {
+          "text": "cAD",
+          "confidence": 0.6493
+        }
+      ]
+    },
+    {
+      "seconds": 17.3,
+      "frame": "05-0017.30s.jpg",
+      "lines": [
+        {
+          "text": "STOP LOSS",
+          "confidence": 0.9662
+        },
+        {
+          "text": "1 PAW",
+          "confidence": 0.9664
+        },
+        {
+          "text": "2 PAW",
+          "confidence": 0.9629
+        },
+        {
+          "text": "HUMP",
+          "confidence": 0.9678
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.9631
+        }
+      ]
+    },
+    {
+      "seconds": 20.76,
+      "frame": "06-0020.76s.jpg",
+      "lines": [
+        {
+          "text": "PAW",
+          "confidence": 0.9657
+        },
+        {
+          "text": "STOP LOSS",
+          "confidence": 0.9557
+        },
+        {
+          "text": "st",
+          "confidence": 0.5579
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.965
+        }
+      ]
+    },
+    {
+      "seconds": 24.22,
+      "frame": "07-0024.22s.jpg",
+      "lines": [
+        {
+          "text": "Trading Book",
+          "confidence": 0.9661
+        },
+        {
+          "text": "in Bio",
+          "confidence": 0.9574
+        },
+        {
+          "text": ">|",
+          "confidence": 0.6192
+        }
+      ]
+    }
+  ]
+}

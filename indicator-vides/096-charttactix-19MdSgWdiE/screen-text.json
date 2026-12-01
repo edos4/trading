@@ -1,0 +1,349 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "LIQUIDITY",
+          "confidence": 0.7792
+        },
+        {
+          "text": "wi",
+          "confidence": 0.5883
+        },
+        {
+          "text": "There are three",
+          "confidence": 0.9635
+        },
+        {
+          "text": "confirmations",
+          "confidence": 0.954
+        }
+      ]
+    },
+    {
+      "seconds": 5.51,
+      "frame": "01-0005.51s.jpg",
+      "lines": [
+        {
+          "text": "LIQUIDITY",
+          "confidence": 0.7167
+        },
+        {
+          "text": "CANDLE FORMATION",
+          "confidence": 0.9643
+        },
+        {
+          "text": "the candle formation.",
+          "confidence": 0.9635
+        }
+      ]
+    },
+    {
+      "seconds": 11.03,
+      "frame": "02-0011.03s.jpg",
+      "lines": [
+        {
+          "text": "LIQUIDITY",
+          "confidence": 0.9657
+        },
+        {
+          "text": "CANDLE FORMATIO! FORMATION",
+          "confidence": 0.9077
+        },
+        {
+          "text": "below a previous low",
+          "confidence": 0.9599
+        }
+      ]
+    },
+    {
+      "seconds": 16.54,
+      "frame": "03-0016.54s.jpg",
+      "lines": [
+        {
+          "text": "LIQUIDITY",
+          "confidence": 0.962
+        },
+        {
+          "text": "CANDLE FORMATION",
+          "confidence": 0.9613
+        },
+        {
+          "text": "usually a good",
+          "confidence": 0.9558
+        },
+        {
+          "text": "indication",
+          "confidence": 0.9625
+        }
+      ]
+    },
+    {
+      "seconds": 22.06,
+      "frame": "04-0022.06s.jpg",
+      "lines": [
+        {
+          "text": "LIQUIDITY",
+          "confidence": 0.9652
+        },
+        {
+          "text": "CANDLE FORMATION",
+          "confidence": 0.9674
+        },
+        {
+          "text": "us that",
+          "confidence": 0.9584
+        }
+      ]
+    },
+    {
+      "seconds": 27.57,
+      "frame": "05-0027.57s.jpg",
+      "lines": [
+        {
+          "text": "LIQUIDITY",
+          "confidence": 0.7997
+        },
+        {
+          "text": "CANDLE FORMATION",
+          "confidence": 0.9646
+        },
+        {
+          "text": "|",
+          "confidence": 0.9634
+        },
+        {
+          "text": "On the other hand,",
+          "confidence": 0.9533
+        }
+      ]
+    },
+    {
+      "seconds": 33.09,
+      "frame": "06-0033.09s.jpg",
+      "lines": [
+        {
+          "text": "LIQUIDITY",
+          "confidence": 0.6948
+        },
+        {
+          "text": "CANDLE FORMATIO! FORMATION",
+          "confidence": 0.878
+        },
+        {
+          "text": "|",
+          "confidence": 0.7678
+        },
+        {
+          "text": "above a high or",
+          "confidence": 0.9065
+        }
+      ]
+    },
+    {
+      "seconds": 38.6,
+      "frame": "07-0038.60s.jpg",
+      "lines": [
+        {
+          "text": "LIQUIDITY",
+          "confidence": 0.8194
+        },
+        {
+          "text": "CANDLE FORMATIO! FORMATION",
+          "confidence": 0.889
+        },
+        {
+          "text": "|",
+          "confidence": 0.711
+        },
+        {
+          "text": "always pay attention",
+          "confidence": 0.9592
+        },
+        {
+          "text": "to",
+          "confidence": 0.9694
+        }
+      ]
+    },
+    {
+      "seconds": 44.12,
+      "frame": "08-0044.12s.jpg",
+      "lines": [
+        {
+          "text": "LIQUIDITY",
+          "confidence": 0.7643
+        },
+        {
+          "text": "CANDLE FORMATIO! FORMATION",
+          "confidence": 0.8899
+        },
+        {
+          "text": "| |",
+          "confidence": 0.7811
+        },
+        {
+          "text": "The second",
+          "confidence": 0.967
+        },
+        {
+          "text": "confirmation is",
+          "confidence": 0.9616
+        }
+      ]
+    },
+    {
+      "seconds": 49.63,
+      "frame": "09-0049.63s.jpg",
+      "lines": [
+        {
+          "text": "LIQUIDITY",
+          "confidence": 0.6446
+        },
+        {
+          "text": "APPROACH",
+          "confidence": 0.9617
+        },
+        {
+          "text": "is something a lot of",
+          "confidence": 0.9505
+        },
+        {
+          "text": "traders overlook.",
+          "confidence": 0.959
+        }
+      ]
+    },
+    {
+      "seconds": 55.14,
+      "frame": "10-0055.14s.jpg",
+      "lines": [
+        {
+          "text": "LIQUIDITY",
+          "confidence": 0.9594
+        },
+        {
+          "text": "APPROACH",
+          "confidence": 0.9635
+        },
+        {
+          "text": "I",
+          "confidence": 0.5572
+        },
+        {
+          "text": "towards that high or",
+          "confidence": 0.9642
+        }
+      ]
+    },
+    {
+      "seconds": 60.66,
+      "frame": "11-0060.66s.jpg",
+      "lines": [
+        {
+          "text": "LIQUIDITY",
+          "confidence": 0.9604
+        },
+        {
+          "text": "APPROACH",
+          "confidence": 0.9638
+        },
+        {
+          "text": "I",
+          "confidence": 0.5548
+        },
+        {
+          "text": "price is aggressively",
+          "confidence": 0.9601
+        }
+      ]
+    },
+    {
+      "seconds": 66.17,
+      "frame": "12-0066.17s.jpg",
+      "lines": [
+        {
+          "text": "LIQUIDITY",
+          "confidence": 0.7437
+        },
+        {
+          "text": "APPROACH",
+          "confidence": 0.9638
+        },
+        {
+          "text": "I",
+          "confidence": 0.5661
+        },
+        {
+          "text": "of price simply",
+          "confidence": 0.9639
+        },
+        {
+          "text": "breaking",
+          "confidence": 0.9653
+        }
+      ]
+    },
+    {
+      "seconds": 71.69,
+      "frame": "13-0071.69s.jpg",
+      "lines": [
+        {
+          "text": "LIQUIDITY",
+          "confidence": 0.9574
+        },
+        {
+          "text": "APPROACH",
+          "confidence": 0.9684
+        },
+        {
+          "text": "i!",
+          "confidence": 0.6144
+        },
+        {
+          "text": "I",
+          "confidence": 0.5837
+        }
+      ]
+    },
+    {
+      "seconds": 77.2,
+      "frame": "14-0077.20s.jpg",
+      "lines": [
+        {
+          "text": "LIQUIDITY",
+          "confidence": 0.96
+        },
+        {
+          "text": "APPROACH",
+          "confidence": 0.9402
+        },
+        {
+          "text": "the probability",
+          "confidence": 0.9599
+        }
+      ]
+    },
+    {
+      "seconds": 82.72,
+      "frame": "15-0082.72s.jpg",
+      "lines": [
+        {
+          "text": "LIQUIDITY",
+          "confidence": 0.9645
+        },
+        {
+          "text": "APPROACH",
+          "confidence": 0.9627
+        },
+        {
+          "text": "I",
+          "confidence": 0.5732
+        }
+      ]
+    }
+  ]
+}

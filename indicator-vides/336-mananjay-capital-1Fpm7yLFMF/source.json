@@ -1,0 +1,24 @@
+{
+  "index": 336,
+  "creator": "Mananjay Capital",
+  "url": "https://www.facebook.com/share/v/1Fpm7yLFMF/",
+  "group": "9:12 AM (16)",
+  "directory": "336-mananjay-capital-1Fpm7yLFMF",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:16:40.336002+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 765700,
+    "sha256": "4efec21ff25383907d1edd3810aab94a803b4045b36cf9b5f82857400befe36f",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:16:46.135051+00:00"
+  },
+  "title": "1.3K reactions · 69 shares | Bulish entry strategy 💸 . . . . #stockmarket #viralreels #trendingreels | Mananjay Capital",
+  "video_id": "2240257760149056",
+  "duration": 5.04,
+  "resolved_url": "https://m.facebook.com/watch/?v=2240257760149056&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.326041+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

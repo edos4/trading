@@ -1,0 +1,11 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0004.76] Here is how I made an insanely large amount of profits using an easy-to-use trading strategy.
+[0004.76–0013.30] First, open your trading view, then go to the Indicators tab, then type SuperTrendAI.
+[0013.30–0014.94] Click this one by Lux Algo.
+[0014.94–0020.42] Next, we are going to the Settings menu, change the ATR length into 13, and then change the
+[0020.42–0024.30] maximum iteration steps to this.
+[0024.30–0026.18] The strategy is very easy.
+[0026.18–0030.38] When the color of the line changed into green, that means it's time to buy.
+[0030.38–0036.95] But when the price breaks below the red line, that is the time to sell.
+[0036.95–0040.87] You can also go to the settings menu again to increase the historical bar's calculation
+[0040.87–0042.47] so the AI can be more accurate.

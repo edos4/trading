@@ -1,0 +1,24 @@
+{
+  "index": 76,
+  "creator": "Scalping Master Trend",
+  "url": "https://www.facebook.com/share/v/1FDJX3NHpm/",
+  "group": "8:43 AM (14)",
+  "directory": "076-scalping-master-trend-1FDJX3NHpm",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:01:23.976289+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 45438418,
+    "sha256": "b910cb8675b13f11f69e097553a4bda87350ef4e6eea3152f47d2a869a28b3b4",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:01:38.564202+00:00"
+  },
+  "title": "22K views · 3.1K reactions | QQE MOD &SSL Hybrid Dual Confirmation Strategy for free tradingview | Scalping Master Trend",
+  "video_id": "1290037729761018",
+  "duration": 129.569,
+  "resolved_url": "https://m.facebook.com/watch/?v=1290037729761018&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.254268+00:00",
+  "review_method": "manual inspection of all timestamped frame samples and visible settings; heavily garbled speech recognition was not treated as a reliable translation"
+}

@@ -1,0 +1,325 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "SWEEP + MSS + FIB + OB = $$$",
+          "confidence": 0.9403
+        },
+        {
+          "text": "Once you master this...",
+          "confidence": 0.9622
+        },
+        {
+          "text": "Trading can never be easier",
+          "confidence": 0.9644
+        },
+        {
+          "text": "igh",
+          "confidence": 0.5782
+        },
+        {
+          "text": "Liquidity sweep",
+          "confidence": 0.9112
+        },
+        {
+          "text": "icture shift",
+          "confidence": 0.7837
+        },
+        {
+          "text": "Liquidity Sweep",
+          "confidence": 0.9661
+        },
+        {
+          "text": "Mss",
+          "confidence": 0.9677
+        },
+        {
+          "text": "hw",
+          "confidence": 0.631
+        },
+        {
+          "text": "A Fibonacci",
+          "confidence": 0.8321
+        },
+        {
+          "text": "Order Block",
+          "confidence": 0.9614
+        },
+        {
+          "text": "|",
+          "confidence": 0.8992
+        }
+      ]
+    },
+    {
+      "seconds": 3.41,
+      "frame": "01-0003.41s.jpg",
+      "lines": [
+        {
+          "text": "SWEEP + MSS + FIB + OB = $$$",
+          "confidence": 0.9328
+        },
+        {
+          "text": "Once you master this...",
+          "confidence": 0.9653
+        },
+        {
+          "text": "Trading can never be easier",
+          "confidence": 0.9651
+        },
+        {
+          "text": "Liquidity sweep",
+          "confidence": 0.9139
+        },
+        {
+          "text": "|",
+          "confidence": 0.8309
+        },
+        {
+          "text": "‘structure shift",
+          "confidence": 0.8406
+        },
+        {
+          "text": "1",
+          "confidence": 0.568
+        },
+        {
+          "text": "A Liquidity Sweep",
+          "confidence": 0.8724
+        },
+        {
+          "text": "Mss",
+          "confidence": 0.9658
+        },
+        {
+          "text": "A Fibonacci",
+          "confidence": 0.8158
+        },
+        {
+          "text": "Order Block",
+          "confidence": 0.9619
+        }
+      ]
+    },
+    {
+      "seconds": 6.81,
+      "frame": "02-0006.81s.jpg",
+      "lines": [
+        {
+          "text": "1: Liquidity Sweep",
+          "confidence": 0.9573
+        },
+        {
+          "text": "This is a fake move before the actual",
+          "confidence": 0.9615
+        },
+        {
+          "text": "expansion",
+          "confidence": 0.9523
+        },
+        {
+          "text": "Sweep",
+          "confidence": 0.9645
+        },
+        {
+          "text": "Sweep",
+          "confidence": 0.821
+        }
+      ]
+    },
+    {
+      "seconds": 10.22,
+      "frame": "03-0010.22s.jpg",
+      "lines": [
+        {
+          "text": "2: Market Structure Shift",
+          "confidence": 0.9613
+        },
+        {
+          "text": "Confirmation that price is shifting from",
+          "confidence": 0.9652
+        },
+        {
+          "text": "bullish to bearish",
+          "confidence": 0.9617
+        },
+        {
+          "text": "Mss",
+          "confidence": 0.9296
+        },
+        {
+          "text": "Liquidity sweep",
+          "confidence": 0.7992
+        },
+        {
+          "text": "\\",
+          "confidence": 0.7965
+        },
+        {
+          "text": "‘Structure shift,",
+          "confidence": 0.8309
+        },
+        {
+          "text": "1,",
+          "confidence": 0.6849
+        }
+      ]
+    },
+    {
+      "seconds": 13.63,
+      "frame": "04-0013.63s.jpg",
+      "lines": [
+        {
+          "text": "3: Fibonacci Retracement",
+          "confidence": 0.9611
+        },
+        {
+          "text": "Key level where price is likely to reverse",
+          "confidence": 0.9612
+        },
+        {
+          "text": "Fibonacci Retracement",
+          "confidence": 0.9655
+        },
+        {
+          "text": "Liquidity Sweep",
+          "confidence": 0.862
+        },
+        {
+          "text": "\\",
+          "confidence": 0.5828
+        },
+        {
+          "text": "Structure shift",
+          "confidence": 0.8147
+        },
+        {
+          "text": "/",
+          "confidence": 0.5783
+        }
+      ]
+    },
+    {
+      "seconds": 17.04,
+      "frame": "05-0017.04s.jpg",
+      "lines": [
+        {
+          "text": "4: Order Block",
+          "confidence": 0.9596
+        },
+        {
+          "text": "Matching with the Fibonacci 0.71",
+          "confidence": 0.9048
+        },
+        {
+          "text": "Retracement level",
+          "confidence": 0.9596
+        },
+        {
+          "text": "Block",
+          "confidence": 0.9577
+        },
+        {
+          "text": "Liquidity Sweep",
+          "confidence": 0.8796
+        },
+        {
+          "text": "OB",
+          "confidence": 0.702
+        },
+        {
+          "text": "‘Structure shift",
+          "confidence": 0.8108
+        }
+      ]
+    },
+    {
+      "seconds": 20.44,
+      "frame": "06-0020.44s.jpg",
+      "lines": [
+        {
+          "text": "5: Set The Limit Order",
+          "confidence": 0.9627
+        },
+        {
+          "text": "Entry on the level, SL at the High, TP at",
+          "confidence": 0.9559
+        },
+        {
+          "text": "the Low",
+          "confidence": 0.9628
+        },
+        {
+          "text": "Limit Set",
+          "confidence": 0.961
+        },
+        {
+          "text": "Ep",
+          "confidence": 0.7736
+        },
+        {
+          "text": "Liquidity sweep",
+          "confidence": 0.8977
+        },
+        {
+          "text": "icture shift",
+          "confidence": 0.7817
+        },
+        {
+          "text": "1",
+          "confidence": 0.5583
+        },
+        {
+          "text": "|",
+          "confidence": 0.8915
+        }
+      ]
+    },
+    {
+      "seconds": 23.85,
+      "frame": "07-0023.85s.jpg",
+      "lines": [
+        {
+          "text": "5: Set The Limit Order",
+          "confidence": 0.9603
+        },
+        {
+          "text": "Entry on the level, SL at the High, TP at",
+          "confidence": 0.9571
+        },
+        {
+          "text": "the Low",
+          "confidence": 0.9564
+        },
+        {
+          "text": "Limit Set",
+          "confidence": 0.9598
+        },
+        {
+          "text": "Ep",
+          "confidence": 0.7623
+        },
+        {
+          "text": "Liquidity sweep",
+          "confidence": 0.8812
+        },
+        {
+          "text": "shift",
+          "confidence": 0.953
+        },
+        {
+          "text": "1",
+          "confidence": 0.5939
+        },
+        {
+          "text": "|",
+          "confidence": 0.9046
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "index": 15,
+  "creator": "Marketmentor0",
+  "url": "https://www.facebook.com/share/r/18hhvPkPhv/",
+  "group": "8:35 AM (8)",
+  "directory": "015-marketmentor0-18hhvPkPhv",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T12:51:50.084242+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 4761104,
+    "sha256": "f7ead04f0928ed46322c318a61c5dbe754b321acf22a782cc766944c5ec3bf6c",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T12:51:55.618299+00:00"
+  },
+  "title": "24K views · 1K reactions | Gold trading Algorithm 🔥 | Marketmentor0",
+  "video_id": "1793469685191125",
+  "duration": 37.863,
+  "resolved_url": "https://m.facebook.com/watch/?v=1793469685191125&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.232963+00:00",
+  "review_method": "manual reading of the complete timestamped diagram sequence; Hindi machine transcript was consulted but is materially garbled"
+}

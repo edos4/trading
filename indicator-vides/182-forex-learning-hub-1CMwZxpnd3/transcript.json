@@ -1,0 +1,24 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:23:04.319347+00:00",
+  "language": "en",
+  "language_probability": 0.9936692118644714,
+  "duration": 16.0914375,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 14.45,
+      "text": "We enter the trade order block with target set sell side.",
+      "avg_logprob": -0.527,
+      "no_speech_prob": 0.114
+    },
+    {
+      "start": 14.45,
+      "end": 16.05,
+      "text": "Follow for more breakdown.",
+      "avg_logprob": -0.527,
+      "no_speech_prob": 0.114
+    }
+  ]
+}

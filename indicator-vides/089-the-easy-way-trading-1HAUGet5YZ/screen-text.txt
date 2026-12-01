@@ -1,0 +1,285 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+BEARISH HARAMI + BOS +
+RETEST
+@
+@TheeasywayTrading
+4,550.00
+4,540.00
+4,530.00
+4,520.00
+4,510.00
+4,500.00
+4,490.00
+4,480.00
+08:00
+09:30
+11:00
+12:30
+14:00
+SAVE THIS SETUP
+not financial advice - simulated chart
+
+[5.64s frame 01-0005.64s.jpg]
+BEARISH HARAMI + BOS +
+RETEST
+@
+@TheeasywayTrading
+O 4,498.00 H4,504.00 L 4,496.00
+C 4,502.00
+4,550.00
+4,540.00
+4,530.00
+4,520.00
+©
+4,510.00
+HH
+4,502.00
+
+[11.28s frame 02-0011.28s.jpg]
+BEARISH HARAMI + BOS +
+RETEST
+@
+@TheeasywayTrading
+fe)
+4,550.00
+4,540.00
+HH
+4,530.00
+|
+4,520.00
+HH
+| |
+4,510.00
+|
+4,500.00
+HL
+HL
+4,490.00
+DEMAND ZONE
+4,480.00
+08:00
+09:30
+11:00
+12:30
+14:00
+SAVE THIS SETUP
+not financial advice - simulated chart
+
+[16.92s frame 03-0016.92s.jpg]
+BEARISH HARAMI + BOS +
+RETEST
+@ 15m
+@TheeasywayTrading
+O 4,521.00 H 4,535.00 C 4,534.00
+4,550.00
+HH
+4,540.00
+SS SS BSS SO
+RESISTANCE
+HH
+4,530.00
+4,520.00
+HH
+A
+©
+4,510.00
+HH
+HL
+a
+4,500.00
+HL
+|
+4,490.00
+DEMAND ZONE
+HL
+4,480.00
+L
+08:00
+09:30
+11:00
+12:30
+14:00
+with a big green
+SAVE THIS SETUP
+not financial advice - simulated chart
+
+[22.56s frame 04-0022.56s.jpg]
+BEARISH HARAMI + BOS +
+RETEST
+@ XAUUSD
+@TheeasywayTrading
+0 4,532.00 L 4,527.00 C 4,528.00
+4,550.00
+if
+=
+REARISH
+£
+Al
+HH
+4,540.00
+RESISTANCE
+SS SS
+HH
+4,530.00
+4,520.00
+HH
+A
+4,510.00
+HL
+Bs
+4,500.00
+|
+HL
+4,490.00
+HL
+DEMAND ZONE
+4,480.00
+08:00
+09:30
+11:00
+12:30
+14:00
+SAVE THIS SETUP
+not financial advice - simulated chart
+
+[28.20s frame 05-0028.20s.jpg]
+BEARISH HARAMI + BOS +
+RETEST
+@
+@TheeasywayTrading
+0 4,528.00 H 4,529.00 L 4,509.00 C 4,510.00
+4,550.00
+PEA
+DEF
+HH
+4,540.00
+RESISTANCE
+SS SS
+SS
+SS SSS SS
+HH
+4,530.00
+4,520.00
+HH
+LAST HIGHER LOW
+HH
+HL
+BOS
+4,500.00
+HL
+4,490.00
+DEMAND ZONE
+HL
+4,480.00
+08:00
+09:30
+11:00
+12:30
+14:00
+SAVE THIS SETUP
+not financial advice - simulated chart
+
+[33.84s frame 06-0033.84s.jpg]
+BEARISH HARAMI + BOS +
+RETEST
+@ XAUUSD
+@TheeasywayTrading
+0 4,519.00 H4,527.00 L 4,518.00 C 4,523.00
+4,550.00
+HH
+4,540.00
+RESISTANCE
+SS
+HH
+4,523.00
+HH
+Al,
+4,520.00
+|
+4,510.00
+HH | |
+| HL
+BOS
+4,500.00
+HL
+Ea
+HL
+Target: 4,490.00 (0.82
+%) 37.0
+DEMAND ZONE
+4,480.00
+08:00
+09:30
+11:00
+12:30
+14:00
+your
+SAVE THIS SETUP
+not financial advice - simulated chart
+
+[39.48s frame 07-0039.48s.jpg]
+BEARISH HARAMI + BOS +
+RETEST
+@ 15m
+@TheeasywayTrading
+O 4,489.00 H 4,489.00 L 4,486.00 C 4,488.23
+4,550.00
+BEARI
+of
+HH
+4,540.00
+RESISTANCE
+RETEST
+HH
+4,530.00
+Ratio:
+4,520.00
+HH
+|
+|
+4,510.00
+HH
+| HL
+il
+BOS
+4,500.00
+HL
+|
+HL
+DEMAND ZONE
+| Target: (0.82%)
+4,480.00
+08:00
+09:30
+11:00
+12:30
+14:00
+SAVE THIS SETUP
+not financial advice - simulated chart
+
+[45.12s frame 08-0045.12s.jpg]
+BEARISH HARAMI + BOS +
+RETEST
+@ XAUUSD
+@TheeasywayTrading
+O 4,489.00 H4,492.00 L 4,486.00 C 4,490.00
+4,550.00
+4,540.00
+4,530.00
+SAVE THIS SETUP
+4,520.00
+Candlestick Setup 10/10
+4,510.00
+Bearish Harami
+4,500.00
+Follow @TheeasywayTrading
+4,480.00
+08:00
+09:30
+11:00
+12:30
+14:00
+SAVE THIS SETUP
+not financial advice - simulated chart

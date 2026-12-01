@@ -1,0 +1,157 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:32:35.704516+00:00",
+  "language": "en",
+  "language_probability": 0.9829521775245667,
+  "duration": 77.0438125,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.24,
+      "text": "You know that feeling when you enter a trade and immediately regret it?",
+      "avg_logprob": -0.183,
+      "no_speech_prob": 0.094
+    },
+    {
+      "start": 3.24,
+      "end": 4.96,
+      "text": "Shit, I shouldn't be in this.",
+      "avg_logprob": -0.183,
+      "no_speech_prob": 0.094
+    },
+    {
+      "start": 4.96,
+      "end": 6.4,
+      "text": "You know it wasn't your setup.",
+      "avg_logprob": -0.183,
+      "no_speech_prob": 0.094
+    },
+    {
+      "start": 6.4,
+      "end": 7.4,
+      "text": "You know you forced it.",
+      "avg_logprob": -0.183,
+      "no_speech_prob": 0.094
+    },
+    {
+      "start": 7.4,
+      "end": 9.16,
+      "text": "You know the entry wasn't there.",
+      "avg_logprob": -0.183,
+      "no_speech_prob": 0.094
+    },
+    {
+      "start": 9.16,
+      "end": 12.68,
+      "text": "And for a second you think, yeah I should just close this.",
+      "avg_logprob": -0.183,
+      "no_speech_prob": 0.094
+    },
+    {
+      "start": 12.68,
+      "end": 18.24,
+      "text": "But then that little glimmer of green, and suddenly your mind shifts, eh, let's just",
+      "avg_logprob": -0.183,
+      "no_speech_prob": 0.094
+    },
+    {
+      "start": 18.24,
+      "end": 19.92,
+      "text": "see how this goes.",
+      "avg_logprob": -0.183,
+      "no_speech_prob": 0.094
+    },
+    {
+      "start": 19.92,
+      "end": 24.84,
+      "text": "Maybe it runs into profit, maybe it hits your stock, maybe it hits your target.",
+      "avg_logprob": -0.183,
+      "no_speech_prob": 0.094
+    },
+    {
+      "start": 24.84,
+      "end": 28.8,
+      "text": "It actually doesn't matter because the outcome has taught you something that wins",
+      "avg_logprob": -0.183,
+      "no_speech_prob": 0.094
+    },
+    {
+      "start": 28.8,
+      "end": 33.76,
+      "text": "your brain learns. Good thing I didn't close that. It loses and then goes your way, your",
+      "avg_logprob": -0.162,
+      "no_speech_prob": 0.138
+    },
+    {
+      "start": 33.76,
+      "end": 38.24,
+      "text": "brain learns. Oh maybe I should have just held a little bit longer. Either way you've reinforced",
+      "avg_logprob": -0.162,
+      "no_speech_prob": 0.138
+    },
+    {
+      "start": 38.24,
+      "end": 42.72,
+      "text": "the behavior of overriding your original decision when the trade gives you something",
+      "avg_logprob": -0.162,
+      "no_speech_prob": 0.138
+    },
+    {
+      "start": 42.72,
+      "end": 46.64,
+      "text": "emotionally reassuring. And that's how bad habits become normal because you're not",
+      "avg_logprob": -0.162,
+      "no_speech_prob": 0.138
+    },
+    {
+      "start": 46.64,
+      "end": 52.28,
+      "text": "trading the setup anymore. You're trading your brain to break the rule, feel uncomfortable,",
+      "avg_logprob": -0.162,
+      "no_speech_prob": 0.138
+    },
+    {
+      "start": 52.28,
+      "end": 56.76,
+      "text": "get a little green, ignore the discomfort and stay in. So next time you get that",
+      "avg_logprob": -0.162,
+      "no_speech_prob": 0.138
+    },
+    {
+      "start": 56.76,
+      "end": 60.6,
+      "text": "immediate I shouldn't be in this. Don't wait for the market to tell you whether",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 60.6,
+      "end": 65.36,
+      "text": "you're right or wrong. Ask yourself, if I know this isn't my trade why am I",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 65.36,
+      "end": 70.28,
+      "text": "waiting for profit to give me permission to exit? Because discipline isn't about",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 70.28,
+      "end": 73.44,
+      "text": "just what you do when you're losing. What you do when the market gives you",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 73.44,
+      "end": 78.48,
+      "text": "reason to justify a decision you already know is wrong.",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.02
+    }
+  ]
+}

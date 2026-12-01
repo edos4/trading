@@ -1,0 +1,389 @@
+[
+  {
+    "index": 316,
+    "title": "Gold5m algorithm/backtest montage with a TP1-only suggestion",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "Forex Gold Algorithm shows five-minute gold charts with buy/sell labels, colored zones, structural tags and a higher-timeframe dashboard. The caption suggests taking the first target for roughly 30–40 pips and leaving the trade.",
+      "How to use or reproduce it": "1. Identify the exact script/version and its inputs; the montage includes LuxAlgo branding but does not uniquely establish the whole stack.\n2. Record the dashboard state and fresh signal before future candles.\n3. Define which condition the caption’s see the condition refers to; it is not mechanically explained.\n4. If studying the TP1-only branch, specify the gold product’s pip/tick convention and actual entry/stop/target prices.\n5. Evaluate every signal and cost rather than the circled Win examples.",
+      "Missing rules and evidence limits": "The caption’s 1m/5m/15m recommendation and all-timeframes claim are not validated. No complete calculation, initial stop, size, confirmation or ledger is supplied.30–40 gold pips is ambiguous without product/price-unit definition, and a drawn target is not a broker fill."
+    },
+    "evidence": "Original samples show GOLD5m, dashboard, buy/sell zones and Win annotations; the caption supplies the TP1 suggestion."
+  },
+  {
+    "index": 317,
+    "title": "Trendline reversal context with Stochastic RSI oversold",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "FX PULSE’s static Trendline Confluence graphic shows a prior decline, a descending-line break, a developing higher-low/rising-support region and an oversold Stochastic RSI pane before a selected upward move.",
+      "How to use or reproduce it": "1. Mark the declining structure and its descending line before the break.\n2. Observe the local bullish break and later higher-low formation.\n3. Mark the rising support/retest confluence.\n4. Check the pictured Stochastic RSI oversold condition.\n5. Define whether an oscillator cross, price rejection or later high break is the entry. The image does not fix it. Add invalidation, objective and size independently.",
+      "Missing rules and evidence limits": "Stochastic RSI and raw RSI are different calculations; the caption specifies Stochastic RSI. Lengths, smoothing, oversold threshold, timeframe, line anchors, stop and target are absent. The favorable rally does not establish calibrated confluence or a guaranteed reversal."
+    },
+    "evidence": "All original samples show Trendline Confluence, the line break/higher lows and Stoch.RSI Oversold."
+  },
+  {
+    "index": 318,
+    "title": "Fake trendline trap versus a bullish BOS and order-block origin retest",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "The static FX PULSE comparison warns against shorting a local trendline fakeout within bullish structure. Its lower solution panel marks bullish BOS, an impulse, new high, pullback and a lower order-block retest area.",
+      "How to use or reproduce it": "1. Establish the broader bullish structure before acting on a small diagonal break.\n2. Distinguish the local fakeout from failure of the protected swing low.\n3. Mark the origin/order block of the bullish impulse that broke structure.\n4. Wait for the pullback into that area under the illustrated continuation branch.\n5. Define confirmation, invalidation, target and size rather than interpreting follow the momentum as an order.",
+      "Missing rules and evidence limits": "No instrument, timeframe, order-block boundary, close rule, buffer, size or performance data is supplied. The graphic cannot prove the first break was knowably fake or that a genuine institutional block exists. The repeated-no ASR is music/noise, not a 112-word instruction."
+    },
+    "evidence": "All samples show the same Trap/Solution panels and BOS/origin/retest labels."
+  },
+  {
+    "index": 319,
+    "title": "Support/resistance with candle rejection, repeated touches, and role reversal",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "MrTrader NK’s notebook sheet defines support/resistance, shows long lower/upper rejection wicks, repeated level tests, breakout/retest behavior and an hourly XAUUSD example. It is a foundational chart-reading reference.",
+      "How to use or reproduce it": "1. Mark prior reaction zones before a new approach.\n2. At support, observe rejection of lower prices; at resistance, rejection of higher prices.\n3. Keep a wick rejection distinct from a completed breakout.\n4. After a break, watch whether former support acts as resistance or former resistance as support.\n5. Use candle confirmation and trend context, then define the actual entry, invalidation, objective and size separately.",
+      "Missing rules and evidence limits": "The sheet asserts more touches make a level stronger, but repeated tests can also precede failure; touch count is a hypothesis to test, not a law. No zone-width rule, minimum separation, candle ratio, order timing, buffer or risk fraction is provided. The XAUUSD1h chart is an example, not current gold guidance."
+    },
+    "evidence": "The full original sheet and OCR show definitions, wick examples, repeated touches, retest/flip and the hourly gold chart."
+  },
+  {
+    "index": 320,
+    "title": "BOS versus CHoCH in bullish and bearish structures",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "MrTrader NK’s four-row reference distinguishes trend-continuation breaks from the first opposing structural break. It pairs schematics with example candles for bullish BOS, bearish BOS, bullish CHoCH and bearish CHoCH.",
+      "How to use or reproduce it": "1. Bullish BOS: an established HH/HL sequence breaks a prior high in its existing direction.\n2. Bearish BOS: an LL/LH sequence breaks a prior low.\n3. Bullish CHoCH: the bearish sequence breaks its relevant lower-high reference upward.\n4. Bearish CHoCH: the bullish sequence breaks its relevant higher-low reference downward.\n5. Declare the swing scale and close/wick confirmation before applying the labels.",
+      "Missing rules and evidence limits": "The image supplies vocabulary, not an entry or full trend-reversal guarantee. Pivot delay, protected-swing selection, timeframe, equality tolerance, stop, objective and size are missing. An internal CHoCH can occur inside an unchanged larger swing."
+    },
+    "evidence": "All original samples show the same four labeled BOS/CHoCH rows."
+  },
+  {
+    "index": 321,
+    "title": "Order-block strength labels based on the subsequent reaction",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "Pips Mastery’s static grid ranks demand and supply examples weak/normal/strong. Demand labels progress from shallow retest to clear engulfing to aggressive impulsive break; supply progresses from slow rejection to decisive rejection to powerful impulsive drop.",
+      "How to use or reproduce it": "1. Mark the candidate demand/supply zone before its return.\n2. Observe and classify the actual reaction using the source’s qualitative labels.\n3. Distinguish a shallow/slow reaction from a decisive engulfing or displacement.\n4. If using reaction strength to filter entries, wait until that evidence completes; do not backdate the strong label to the first touch.\n5. Define the subsequent trigger, stop, target and size separately.",
+      "Missing rules and evidence limits": "No numeric reaction threshold, observation horizon, zone algorithm, timeframe, risk policy or statistical validation is supplied. Strength is illustrated through outcomes already visible, which creates hindsight if used as an earlier signal. An aggressive reaction does not prove remaining institutional orders."
+    },
+    "evidence": "All original samples show Orderblock Strength Levels with six demand/supply illustrations."
+  },
+  {
+    "index": 322,
+    "title": "A failed double-bottom long followed by a reactive short: an overtrading caution",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "The Alpha Trader’s animation labels a double bottom, an early breakout long, a later stop hunt/failure, and a subsequent sell after the opposite breakdown. The text calls the sequence trading without confirmation and overtrading.",
+      "How to use or reproduce it": "1. Record the double-bottom/neckline candidate before the break.\n2. Preserve the early long and its later failure rather than rewriting it as a winning forecast.\n3. Require a separately declared bearish confirmation before any opposite trade.\n4. The later short has its own risk/target drawing; it is not automatic recovery of the long’s loss.\n5. Limit attempts and evaluate the complete decision sequence instead of reacting to every candle.",
+      "Missing rules and evidence limits": "No exact confirmation, instrument, timeframe, stop buffer, size or target formula is supplied. The repeated 1:3 target text does not establish consistent executable prices. A loss does not prove deliberate stop hunting, and immediately reversing is not justified merely because the first trade failed."
+    },
+    "evidence": "Original frames show Trading without confirmation, Double bottom, Breakout, SL hunt, Overtrading and Sell."
+  },
+  {
+    "index": 323,
+    "title": "Nine chart-pattern categories on a notebook reference",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "Trade Vision’s grid shows descending channel, ascending channel, rectangle, symmetrical triangle, ascending triangle, descending triangle, head-and-shoulders, inverse head-and-shoulders and double top.",
+      "How to use or reproduce it": "1. Separate parallel-sided channels/ranges from converging triangles.\n2. In ascending/descending triangles, identify the flat boundary and the sloping opposite boundary.\n3. For head-and-shoulders/double-top patterns, identify the actual neckline/support break.\n4. Treat each small arrow as a conditional illustrated outcome.\n5. Choose a single pattern definition, confirmation, stop, objective and size before testing.",
+      "Missing rules and evidence limits": "The sheet provides no quantitative slope/touch/duration limits, timeframe, instrument, order rule or result sample. Patterns can break in the opposite direction and look more obvious after future candles. The image is a study reference rather than nine validated strategies."
+    },
+    "evidence": "All original samples show the same three-by-three notebook grid."
+  },
+  {
+    "index": 324,
+    "title": "Bullish butterfly-style XABCD drawing and a lower-point long",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "Trader Dhana overlays a five-point harmonic butterfly shape on a selected chart, with the final D point below the earlier X and a later rally. The small reference diagram contains Fibonacci ratios, including a visible.786 reference, but the full leg mapping/tolerances are not explained.",
+      "How to use or reproduce it": "1. Mark the alternating X,A,B,C,D pivots only when confirmed.\n2. Measure each leg with consistent anchors before accepting the named harmonic pattern.\n3. Do not infer exact ratio ranges from a similar textbook butterfly; verify the source diagram/code if implementing this version.\n4. The illustrated long is at the lower D region, risk beneath it and reward toward an upper swing.\n5. Define a reversal trigger, target, buffer and size independently.",
+      "Missing rules and evidence limits": "The 3.53s original frame makes the ratios legible. The reference shows AB/XA 0.786, BC/AB 0.382–0.886, CD/BC 1.618–2.24 and AD/XA 1.27. The worked drawing instead displays 0.848, 0.69, 1.849 and 1.345 respectively, so it is not an exact match to the fixed 0.786/1.27 reference values. No allowed tolerance is stated. Its target is near A, but the clip does not establish a general exit, timeframe, instrument or pivot delay. A five-point drawing can be fitted retrospectively. The selected rally does not prove harmonic completion guarantees reversal."
+    },
+    "evidence": "Original samples show the Bullish Butterfly reference, XABCD overlay, lower Entry Long region and later selected rally."
+  },
+  {
+    "index": 325,
+    "title": "Four-stage bullish reversal: higher low, structure break, consolidation, and final breakout",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "Trading for Beginners explicitly sequences the reversal rather than buying one candle. After a downtrend it requires a higher low, a break of the last lower high, consolidation with another higher low, and a break of the consolidation high with volume.",
+      "How to use or reproduce it": "1. Establish the initial downtrend and its last major lower high.\n2. Observe the first higher low as an early warning, not final confirmation.\n3. Wait for the upward break of the lower-high reference.\n4. Let the new range form and identify its final higher low.\n5. Require the caption’s breakout above the consolidation high with volume before the final confirmed branch.\n6. Define entry timing, stop, target and size separately.",
+      "Missing rules and evidence limits": "Pivot confirmation, range duration, volume threshold, buffer and risk rules are missing. Consolidation does not prove smart-money accumulation, and the claim one will never buy a top/sell a bottom again is unsupported. Confirmed patterns can still fail."
+    },
+    "evidence": "The full caption lists all four stages; the original image labels first/second reversal indication and final confirmation."
+  },
+  {
+    "index": 326,
+    "title": "Third-touch trendline anticipation versus an order-block origin retest",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "Trading for Beginners compares buying rising support blindly on its third touch with waiting for a return to the origin/order block of a bullish BOS. The preferred lower entry is shown beneath the diagonal-line touch.",
+      "How to use or reproduce it": "1. Establish bullish structure and the impulse that broke the prior high.\n2. Mark its origin/order-block area before price returns.\n3. Do not treat the third diagonal touch as an automatic order under this lesson.\n4. Wait for price to reach the lower order-block entry zone.\n5. Define a reaction/confirmation, invalidation, objective and size; the graphic does not specify them.",
+      "Missing rules and evidence limits": "The 90%-of-retail-traders claim is unsupported. A diagonal touch is not inherently bait and a lower block is not guaranteed support. Exact timeframe, block boundaries, stop buffer, trigger and sample performance are absent."
+    },
+    "evidence": "The full caption and original paired charts contrast third touch with BOS/origin/Order Block and Smart Money Entry Zone."
+  },
+  {
+    "index": 327,
+    "title": "CRT plus TBS structure-and-zone schematic with a misleading lifestyle comparison",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "Tradingstockmastery shows a CRT+TBS schematic labeled structure/zones, with CRT high/low, BOS, MSS and FVG references. A lower random-strategy comparison is paired with contrasting lifestyle images. The poster is promotional, not an actual comparative experiment.",
+      "How to use or reproduce it": "1. Define the reference candle/range and save its CRT high/low.\n2. Identify the shown sweep/false-break concept, MSS and FVG as separate events.\n3. The acronym TBS is printed as Turtle Body Soup in the reference; the image does not provide a formal full definition.\n4. Set a precise entry and invalidation only after those definitions exist.\n5. Compare rule sets on the same data, risk and costs instead of using lifestyle pictures as evidence.",
+      "Missing rules and evidence limits": "No timeframe, source candle, quantitative trigger, stop, target, size or test sample is supplied. Deep Dive Study is a title on a short static poster, not a complete lesson. Expensive possessions versus a small house cannot establish strategy quality."
+    },
+    "evidence": "All original samples show the same CRT+TBS/Random Strategy comparison with structural labels."
+  },
+  {
+    "index": 328,
+    "title": "A minor downtrend inside a larger rising channel",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "Tristan Ford contrasts shorting a newly formed minor downtrend with buying its correction inside a larger upward channel. The wider view shows price returning toward lower rising support and a final bullish continuation rectangle.",
+      "How to use or reproduce it": "1. Mark the broad rising-channel anchors and major bullish lows before the pullback.\n2. Identify the smaller descending correction as a separate scale.\n3. Check whether the larger bullish invalidation has actually failed.\n4. The preferred illustration waits for lower-channel/support confluence, then a bullish reaction rather than chasing the minor decline.\n5. Define the exact long trigger, stop, upper objective and size independently.",
+      "Missing rules and evidence limits": "No timeframe, instrument, scale-selection rule, anchor tolerance, confirmation or risk policy is supplied. The broader channel can also break. A final green check and ebook invitation do not validate the pro/beginner distinction across a complete sample."
+    },
+    "evidence": "Original samples show New Trader, wider rising channel, New Formed Minor Downtrend and selected long continuation."
+  },
+  {
+    "index": 329,
+    "title": "Bullish structure with a deep return to a lower POI",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "Zahid FX’s paired schematic/chart shows initial bullish structure, an internal decline/structural interruption and a deeper return to a lower turquoise POI. The final long rectangle places risk beneath the POI and reward above.",
+      "How to use or reproduce it": "1. Distinguish major bullish structure from internal pullback breaks.\n2. Mark the lower POI before the deep retracement.\n3. Wait for the illustrated return and define a reclaim/rejection or local shift before entry.\n4. The drawing uses below-POI invalidation and an upper objective.\n5. Specify the exact pivot scale, zone boundary, buffer and size separately.",
+      "Missing rules and evidence limits": "The silent image does not establish timeframe, product/feed, actual prices, trigger, target multiple or fills. VIP text is promotional and the chart is selected to match the schematic. The lower POI can fail despite prior bullish structure."
+    },
+    "evidence": "All original samples show the same bullish paired schematic/chart and lower-POI long rectangle."
+  },
+  {
+    "index": 330,
+    "title": "A bullish Wolfe-wave construction with point-five entry and a projected target line",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "Zenix Arixon draws alternating pivots in a declining structure and compares them with a Wolf/Wolfe Wave reference. It highlights the final lower pivot for a long, a stop beneath it and a rising upper target line.",
+      "How to use or reproduce it": "1. Confirm the five alternating pivots and preserve the boundary anchors.\n2. Draw the descending pattern boundaries and the illustrated upper target line.\n3. Mark point 5/lower highlighted region as the candidate reversal location.\n4. Define a closing reclaim or rejection trigger independently.\n5. Put the illustrated invalidation below the lower pivot and specify how the sloping target is evaluated over time.",
+      "Missing rules and evidence limits": "Full geometric ratios, time symmetry, timeframe, instrument, pivot delay, buffer, size and expiry are absent. A chart fitted after the rally can look cleaner than a prospective pattern. The selected outcome is not a validated probability."
+    },
+    "evidence": "Original samples show the Wolfe-wave reference, five-point overlay, Entry Long/Stop-loss and upward projection."
+  },
+  {
+    "index": 331,
+    "title": "Five short bodyweight demonstrations promoted as a daily 100-repetition routine",
+    "method": "manual synthesis of full transcript, caption and original chart evidence",
+    "sections": {
+      "What it does": "This URL is a fitness reel, so it is archived as fitness content. Bryan Lee demonstrates kneeling/bodyweight movements and promotes 100 repetitions of each per day, with waist/glute/core claims and a fitness-app invitation. It is not trading material.",
+      "How to use or reproduce it": "1. Kneeling squat/hip extension: from tall kneeling on a padded surface, sit the hips back toward the heels, then extend the hips to return upright without throwing the lower back.\n2. Hands-and-feet-supported bent-knee drive/rotation: the demonstrator brings a bent leg inward beneath the torso, then returns toward the support position. The fast clip does not name the exact variation or establish that it is a full sit-through.\n3. Bird-dog-style reach: from hands/knees, extend one leg backward and the opposite arm forward while keeping the trunk controlled, then return and switch.\n4. Kneeling up/down plank: move between hand support and forearm support with knees down, keeping the trunk steady.\n5. Forearm kneeling rock-back: from forearm/knee support, move the hips back/up and return forward, using a comfortable range.",
+      "Missing rules and evidence limits": "The source does not define cadence, sets, rest, left/right counting, progression or individualized suitability. Its 100-per-move daily target is a promotional prescription, not a required starting dose. The short clips do not establish that this routine is better than 10,000 steps, which trains a different activity pattern. Stop a repetition when control is lost rather than racing to match a headline count.",
+      "How to assess the body-composition claims": "The [American Council on Exercise explanation of common fitness myths](https://www.acefitness.org/about-ace/press-room/press-releases/319/ace-lists-most-common-fitness-myths/) does not support spot reduction. Training the trunk or glutes can challenge those muscles, but this reel does not establish localized belly/arm fat loss from these movements. The before/after photos are not a controlled comparison of this routine. For a reproducible exercise record, note movement variation, controlled repetitions on each side, rest, range of motion and how the next session progresses. Treat the advertised seven-day app access as an external promotion; no signup was performed."
+    },
+    "evidence": "Full 23-second narration plus original frames at 1/4/7/10/13/16/19/21/22s were inspected to distinguish the five movements."
+  },
+  {
+    "index": 332,
+    "title": "Confirmed horizontal breaks and retests in four paired examples",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "FX PULSE’s reference has strong selling/buying-pressure examples above bearish/bullish breakout-plus-retest examples. It illustrates support breaking into resistance and resistance breaking into support.",
+      "How to use or reproduce it": "1. Mark the original support/resistance zone before the break.\n2. Observe the initial directional break and decide a completed-close threshold.\n3. Under the retest branch, wait for price to return to the old boundary.\n4. Require a declared rejection/hold before the candidate continuation order.\n5. Define invalidation, measured/structural objective, size and expiry separately.",
+      "Missing rules and evidence limits": "Pressure is qualitative here, with no volume or candle threshold. No instrument, timeframe, buffer or performance sample is supplied. A retest can fail or never occur, so the four clean pictures cannot establish high probability or maximum reward."
+    },
+    "evidence": "All original samples show Trade Confirmed Breakouts with four selling/buying/bearish-retest/bullish-retest panels."
+  },
+  {
+    "index": 333,
+    "title": "A descending flag/channel breakout shown beside a pattern booklet",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "Glen Whitfiel’s montage shows a small descending channel/flag, a bullish breakout long rectangle and a later upward move, alongside printed candle/pattern references. The caption invites pattern recognition but supplies no detailed rules.",
+      "How to use or reproduce it": "1. Mark the preceding upward impulse and the smaller descending correction.\n2. Preserve both channel boundaries before the break.\n3. The candidate long follows the illustrated upper departure, risk beneath the local flag region and reward higher.\n4. Define a completed-close/retest entry and target measurement separately.\n5. Include false breaks and unfilled retests in evaluation.",
+      "Missing rules and evidence limits": "No timeframe, instrument, exact flag geometry, trigger, stop buffer, target ratio, size or execution record is supplied. The booklet and selected final rise do not demonstrate an edge. The music/exclamation transcript is not a rule set."
+    },
+    "evidence": "Original samples show the filmed descending channel, selected long rectangle, printed flag reference and later rally."
+  },
+  {
+    "index": 334,
+    "title": "Classic entry pictures: double tops/bottoms, flags, and head-and-shoulders at zones",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "ICT Trading Lab’s static six-panel sheet pairs double bottom/top, bullish/bearish flag continuation and inverse/regular head-and-shoulders with lower demand or upper supply regions.",
+      "How to use or reproduce it": "1. Separate the reversal families from flag continuation.\n2. Mark the demand/supply region before the pattern’s final reaction.\n3. Identify the neckline or flag boundary whose break confirms the depicted direction.\n4. Treat the zone and shape as candidate context rather than a guaranteed order.\n5. Define close/retest trigger, invalidation, target and size separately for each family.",
+      "Missing rules and evidence limits": "No timeframe, instrument, zone algorithm, pattern tolerance, stop buffer or performance evidence is supplied. The caption mentions liquidity sweeps generally but the sheet does not make one exact sweep test mandatory across every panel. These are alternative examples."
+    },
+    "evidence": "All original samples show Classic Entry Patterns with six paired demand/supply examples."
+  },
+  {
+    "index": 335,
+    "title": "Six bullish pattern examples for recognition",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "Mananjay Capital’s sheet labels flag, falling wedge, pennant, cup and handle, ascending triangle and inverse head-and-shoulders, all shown with favorable upside completion.",
+      "How to use or reproduce it": "1. Flag/pennant: distinguish a corrective channel from a smaller converging pause after an impulse.\n2. Falling wedge: identify converging descending boundaries.\n3. Cup/handle: separate the rounded base from its smaller near-rim correction.\n4. Ascending triangle: flat resistance with rising lows.\n5. Inverse head-and-shoulders: three troughs and the neckline.\n6. Require a declared completed breakout/confirmation and add risk/exit rules before using a picture as an entry.",
+      "Missing rules and evidence limits": "No duration, touch count, ratio tolerance, volume filter, timeframe, stop or size is supplied. The sheet excludes failed versions and therefore cannot establish reliability. A bullish-family label does not make the next candle bullish."
+    },
+    "evidence": "All original samples show the same six labeled bullish patterns."
+  },
+  {
+    "index": 336,
+    "title": "Four bullish entry templates: structure, Fibonacci, demand, and broken-level retests",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "Mananjay Capital’s reference lists Structure Retest, Fibonacci Retreat, Demand Retest and Break Block Retest. Each pairs a candle example with a schematic, but the wording of the final block template is internally awkward.",
+      "How to use or reproduce it": "1. Structure row: bullish BOS, pullback toward the displayed.618 reference, rejection and continuation.\n2. Fibonacci row: prefer the.50/.618 retracement region, then an upward reaction.\n3. Demand row: price returns sharply to demand and later reacts bullishly.\n4. Break-block row: the drawing shows a bullish break and retest/continuation, while its text says breaks support block. Resolve the exact broken level and direction before implementing.\n5. Keep the four templates separate, selecting exact trigger, invalidation, objective and size for each.",
+      "Missing rules and evidence limits": "No timeframe, instrument, Fibonacci anchor rule, zone width, rejection geometry, buffer or test sample is supplied. The first row’s.618 condition should not be assumed for every structure retest. The source’s inconsistent block wording is not enough to define a breaker algorithm."
+    },
+    "evidence": "All original samples show the four labeled templates and their short checklists."
+  },
+  {
+    "index": 337,
+    "title": "Classic pattern targets: measured objectives are projections rather than minimum guaranteed moves",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "The static SMC Guide pairs familiar chart patterns with arrows labeled Minimum Target. It includes inverse/regular head-and-shoulders, bull/bear flags, ascending/descending/symmetrical triangles, falling/rising wedges and double bottom/top.",
+      "How to use or reproduce it": "1. Identify the actual pattern and its completed boundary break.\n2. Freeze the pattern-height or pole anchors before projecting the depicted objective.\n3. Keep horizontal neckline/range targets distinct from sloping wedge references.\n4. Select one target rule and model actual fills with an independent stop/size policy.\n5. Count partial moves and failures even when the projected target is not reached.",
+      "Missing rules and evidence limits": "Minimum Target is a charting label, not a market obligation or guaranteed lower bound on profit. One lower cell is labeled Rising Wedge despite resembling another triangle variant, so use its geometry rather than silently applying the wrong name. Full ratios, timeframe, entry timing, stop, buffer and sample statistics are absent."
+    },
+    "evidence": "All original samples show Classic Chart Patterns & Targets–SMC Guide and the repeated target projections."
+  },
+  {
+    "index": 338,
+    "title": "Double and triple top/bottom neckline confirmations",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "Prime Order Flow’s static reference pairs schematics and charts for double top, double bottom, triple top and triple bottom. It illustrates the common neckline break rather than giving a complete order-flow strategy.",
+      "How to use or reproduce it": "1. Mark the two or three comparable peaks/troughs before the final break.\n2. For tops, identify the intervening support/neckline and require a declared bearish confirmation.\n3. For bottoms, identify the intervening resistance and require the bullish break.\n4. Choose entry on close or retest as distinct variants.\n5. Add stop, measured/structural target, size and expiry independently.",
+      "Missing rules and evidence limits": "No equality tolerance, required separation, timeframe, volume rule, buffer or measured performance is supplied. More peaks/troughs do not automatically imply a more reliable trade. The bullish promotional caption is broader than the sheet, which includes bearish patterns too."
+    },
+    "evidence": "All original samples show the four paired pattern/neckline examples."
+  },
+  {
+    "index": 339,
+    "title": "Bearish symmetrical-triangle break, retest, and Stochastic RSI context",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "Rahul Singh’s static chart begins in a downtrend, forms a symmetrical triangle, breaks lower, retests a horizontal/diagonal confluence and continues down. A Stochastic RSI pane is labeled as bearish pressure context.",
+      "How to use or reproduce it": "1. Establish the prior downtrend and converging triangle boundaries.\n2. Require the illustrated downside break.\n3. Wait for the return to the broken boundary/old horizontal support region.\n4. Check the pictured bearish oscillator state, but define its exact cross/threshold independently.\n5. The retest inset specifically labels Bearish Engulfing. Define that candle geometry and its completed-bar timing before using it for the short; set invalidation, target and size separately.",
+      "Missing rules and evidence limits": "No Stochastic RSI inputs, thresholds, timeframe, instrument, breakout-close rule, buffer or result sample is supplied. Symmetrical triangles can break upward; prior direction and the eventual selected chart do not guarantee continuation."
+    },
+    "evidence": "All original samples show Symmetrical Triangle, breakout/retest/confluence and the lower Stoch.RSI pane."
+  },
+  {
+    "index": 340,
+    "title": "Supply/demand locations across tops, bottoms, flags, and continuation retests",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "Rahul Singh’s six-panel reference combines double top/bottom, bullish/bearish flag continuation and bullish/bearish retest continuation with upper supply and lower demand regions.",
+      "How to use or reproduce it": "1. Mark the zone independently before the final reaction.\n2. For double tops/bottoms, require a declared neckline break rather than entering on the second touch alone.\n3. For flags, separate initial impulse, corrective channel and continuation break.\n4. For retest continuation, preserve the broken/held level before the return.\n5. Define exact trigger, stop, target and size for one chosen branch before testing.",
+      "Missing rules and evidence limits": "No timeframe, instrument, supply/demand construction, tolerance, confirmation or complete performance evidence is provided. These are alternative pattern contexts, not proof that all demand buys or supply shorts are valid. The page’s external channel is not part of the reviewed file."
+    },
+    "evidence": "All original samples show Supply Demand Patterns with the six labeled panels."
+  },
+  {
+    "index": 341,
+    "title": "Channels, triangles and reversal patterns on a nine-panel reference",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "Royal Fx Trader’s photographed sheet covers descending/ascending channels, a rectangle, symmetrical/ascending/descending triangles, head-and-shoulders, inverse head-and-shoulders and double top.",
+      "How to use or reproduce it": "1. Identify whether the boundaries are parallel, flat or converging.\n2. Mark the actual neckline or breakout edge before the next move.\n3. Keep continuation and reversal hypotheses separate.\n4. Choose a close/retest trigger and preserve anchors prospectively.\n5. Add invalidation, objective and size; the reference does not supply them.",
+      "Missing rules and evidence limits": "The small arrows depict selected outcomes without timeframes, touch requirements, tolerance, costs or failure examples. Pattern recognition is vocabulary, not a sufficient trading system. The promotional success language is unsupported by a sample."
+    },
+    "evidence": "All original samples show the same nine-panel King ICT Master reference."
+  },
+  {
+    "index": 342,
+    "title": "A second buy/sell silhouette sheet for pattern vocabulary",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "Smart FX Traders’ photographed sheet groups many price-action silhouettes into Sell and Buy regions, including multi-peak reversals, diamonds, wedges, triangles, flags and ranges. It is visually similar to other references in the archive but remains a separate source URL.",
+      "How to use or reproduce it": "1. Classify each silhouette by peaks/troughs, boundary slope and convergence.\n2. Identify the boundary whose completed break supports its illustrated direction.\n3. Define one family quantitatively before looking for it in live/replay data.\n4. Record when pivots and pattern completion are actually known.\n5. Supply stop, target, size and failure handling independently.",
+      "Missing rules and evidence limits": "The sheet does not name every variant or establish thresholds, timeframe, instrument or performance. Small drawings can be ambiguous; avoid assigning a precise named algorithm solely from resemblance. Buy/Sell headings are illustrations, not unconditional orders."
+    },
+    "evidence": "All original samples show the same photographed Price Action Patterns sheet and its buy/sell groups."
+  },
+  {
+    "index": 343,
+    "title": "Three returns to demand: balanced, corrective, and a failed-zone reversal",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "The AI Trade Matrix contrasts a simple return, a multi-wave correction and a liquidity-sweep/zone-failure path. The first two are shown as bullish demand reactions; the third breaks demand and is labeled Sell(Break).",
+      "How to use or reproduce it": "1. Mark the bullish BOS and demand origin before the return.\n2. Balanced-return branch: observe the direct retracement and defined bullish reaction.\n3. Corrective branch: track the A/B/C-style waves and internal CHoCH/BOS before the bullish response.\n4. Reversal branch: observe the upper liquidity sweep, later lower structural failure and actual break of demand; do not keep buying solely because the old zone existed.\n5. Define confirmation, invalidation, target and size separately for each branch.",
+      "Missing rules and evidence limits": "Balanced/corrective are qualitative, and wave boundaries, pivot delay, timeframe, close requirement, buffer and execution are not supplied. The green checks/red cross summarize selected paths, not calibrated likelihoods. A demand-zone break can also reclaim, so the bearish branch needs an explicit rule."
+    },
+    "evidence": "All original samples show Different Returns to the Demand Zone and the three labeled paths; the full caption describes the distinction."
+  },
+  {
+    "index": 344,
+    "title": "Twelve bullish and bearish schematic examples, with naming caveats",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "Tradinguniverscity shows a Koinly-branded reference with six bullish and six bearish examples: flag, wedge, triangle, pennant, cup/handle and head-and-shoulders variants. It includes entry/target arrows but no complete trade model.",
+      "How to use or reproduce it": "1. Bullish row families: a pictured converging pause labeled Flag, falling wedge, ascending triangle, pennant, cup/handle and an inverse reversal formation.\n2. Bearish families: flag, rising wedge, descending triangle, pennant, inverse cup/handle and head-and-shoulders.\n3. Judge geometry as well as the label: the bullish Flag and Pennant pictures are very similar, and the inverse-reversal label is garbled.\n4. Require an actual boundary break/confirmation before treating the arrow as eligible.\n5. Set risk and exits independently.",
+      "Missing rules and evidence limits": "No timeframe, instrument, exact pattern tolerance, entry timing, stop, size or validation is supplied. The sheet’s naming inconsistencies should not be converted into precise detector rules. It is a recognition aid, not twelve proven systems."
+    },
+    "evidence": "The original full-size reference was inspected to distinguish all twelve cells and the ambiguous labels."
+  },
+  {
+    "index": 345,
+    "title": "A September 29–30,2026 gold bearish scenario around 4100",
+    "method": "manual synthesis of full transcript, caption and original chart evidence",
+    "sections": {
+      "What it does": "Xauusdgodlive presents an explicitly dated gold analysis. It claims a two-day move from 4400 to 4131, a prior 4690 top at intersecting lines, and failed rising support. The scenario watches 4100, with 4000 and 3942 lower references, while allowing a bounce if 4100 holds.",
+      "How to use or reproduce it": "1. Preserve the archival date and source feed; the narration’s now/today refers to that historical scene.\n2. Mark the broken rising trendline and overhead 4400 region as the author’s resistance.\n3. Observe the daily chart’s simple moving averages, labeled SMA (50), SMA (100) and SMA (200), above price as bearish context.\n4. Separate the two conditional branches: hold 4100 and possibly bounce, or lose it and consider 4000/3942 as reference levels.\n5. Define a completed break/retest, stop, size and expiry before any historical test.",
+      "Missing rules and evidence limits": "The source’s quoted prices, yearly-low label and chronology were not independently verified. The daily chart identifies the MA types, but exact break criteria, buffer, order and target execution are not supplied. Bearish bias is not an unconditional current sell instruction. A line intersection and stacked averages do not establish a guaranteed next destination."
+    },
+    "evidence": "The full 115-second dated narration gives 4690/4400/4131/4100/4000/3942 and the50/100/200 context."
+  },
+  {
+    "index": 346,
+    "title": "Gold long recap with about$10,594 open P&L and a closing dialog",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "Yoforexgold shows a five-minute XAU/USD session with multiple buys near 4150 and a later rise toward 4165. The caption calls it$10,594 profit/TP hit, while the final screen shows roughly$10,594.27 OPEN P&L and a Close All confirmation dialog.",
+      "How to use or reproduce it": "1. Distinguish the initial earlier closed-position notification from the new set of buys.\n2. Record entry prices, quantities and protective-order state for each new position.\n3. Track the changing unrealized P&L during the rally.\n4. A confirmation dialog awaiting action is not a completed closing fill; reconcile the final ledger before treating the amount as realized.\n5. Obtain the setup, stop, size and exit policy before trying to reproduce this recap.",
+      "Missing rules and evidence limits": "No complete strategy, risk budget, verified broker statement or final net ledger is provided. The selected screen cannot establish the caption’s realized profit or a repeatable gold method. Costs/slippage and earlier losses must remain in any account-level evaluation."
+    },
+    "evidence": "Original samples show the new buys, rising open P&L, five-minute gold header and final Close All dialog."
+  },
+  {
+    "index": 347,
+    "title": "Momentum Concepts plus an SMC structure-change illustration",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "AlgoAlpha shows Momentum Concepts in the search, a red price region, a later CHoCH label, a lower momentum pane and a selected bullish long rectangle. It promotes an indicator combination without fully naming/configuring every component.",
+      "How to use or reproduce it": "1. Identify the exact Momentum Concepts script/version and the separate structure/zone overlay.\n2. Record the higher-level zone and lower momentum state before the structural change.\n3. Wait for the illustrated bullish CHoCH rather than buying every momentum turn.\n4. Define how the two signals must coincide and when an entry becomes available.\n5. Add initial stop, target, size and expiry independently.",
+      "Missing rules and evidence limits": "The claim SMC is useless without this combo is unsupported. No complete input set, timeframe policy, signal formula, cost model or test sample is provided. The two displays may be correlated, and a historical CHoCH label may require later confirmation."
+    },
+    "evidence": "Original samples show the Momentum Concepts search, red region, CHoCH and favorable long/momentum illustration."
+  },
+  {
+    "index": 348,
+    "title": "Fifteen-minute prior-day-low sweep and recovery: a turtle-soup-style idea",
+    "method": "manual synthesis of full transcript, caption and original chart evidence",
+    "sections": {
+      "What it does": "Artybryjatma marks the prior day’s high/low on a fifteen-minute chart and looks for a new-day dip beneath the prior low followed by recovery. The source expects upside, calling the approach turtle soup in the caption.",
+      "How to use or reproduce it": "1. Define the daily session/timezone and save the COMPLETED previous day’s high and low.\n2. On the new day, observe a small breach beneath the prior low.\n3. Wait for recovery back above that reference; decide whether a close is required.\n4. Treat it as a candidate long rather than a guaranteed ride.\n5. Define penetration limit, entry, stop, objective, size and expiry separately.",
+      "Missing rules and evidence limits": "Barely dipped and goes back are not numerical conditions. The clip does not provide a full turtle-soup variant, sweep-low stop, target or test record. No sweep guarantees a reversal, and prior-day boundaries differ by product/session."
+    },
+    "evidence": "0–12s timeframe/daily levels/sweep;12–18s upside expectation;18–23s external-learning CTA."
+  },
+  {
+    "index": 349,
+    "title": "Three entry checks: bearish context, pullback location, and an undefined 123 beat",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "Capuchin Money’s animation emphasizes following trend, waiting for a pullback and taking no trade without a setup. Its final checklist says Bearish momentum, Pullback to S/R and 123 beat.",
+      "How to use or reproduce it": "1. Establish the bearish context before the pullback.\n2. Mark the support/resistance reference and descending line shown in the example.\n3. Wait for price to return to that area rather than entering mid-move.\n4. Require the source’s 123 beat only after defining what that phrase means; the clip does not explain its exact pivot/candle sequence.\n5. No completed setup means no order. Add stop, objective, size and expiry separately.",
+      "Missing rules and evidence limits": "The third condition is genuinely printed 123 BEAT, not a reliable ASR substitution for 123 break. Do not silently turn it into a formal 123 pattern. No timeframe, instrument, threshold, entry order or performance sample is supplied."
+    },
+    "evidence": "Original full-size final checklist was inspected; earlier frames show the wait/no-setup and descending-line pullback illustration."
+  },
+  {
+    "index": 350,
+    "title": "Overhead kettlebell-lunge descending ladder with a 20-minute cap",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "This URL is a fitness workout, not trading content. Dan Ford prescribes left and right overhead-lunge blocks in a 21–18–15–12–9–6–3 descending ladder, for time with a 20-minute cap. The demonstration uses one kettlebell held overhead while lunging.",
+      "How to use or reproduce it": "1. Understand the load-free lunge first: take a controlled split stance, lower by bending hips/knees, keep the front foot planted and knee tracking with its foot, then return under control.\n2. For the demonstrated overhead version, establish a stable overhead arm position before the lunge, keeping the trunk controlled rather than compensating with a large back arch.\n3. Perform the left-side block then the right-side block at the chosen rung, following the source’s side order. The caption does not fully resolve whether left/right names the carrying arm or working-leg convention; use the actual demonstration consistently.\n4. Complete 21 each side, then 18,15,12,9,6,3, with the stated 20-minute limit.\n5. One complete ladder totals 84 repetitions per side,168 combined if every rung is completed on both sides.",
+      "Missing rules and evidence limits": "The source does not specify bell weight, warmup, rest, exact rep standard, side-count convention or individual progression. For-time scoring does not justify losing overhead control. An unweighted or front-held lunge is an additional simpler practice option, not the same prescribed workout. The app/trial invitation is promotional and no signup was made.",
+      "Technique and recording reference": "The primary [ACE lunge guide](https://www.acefitness.org/resources/everyone/exercise-library/94/forward-lunge/) supports controlled balance, trunk bracing and a deliberate return in a basic lunge. It does not validate this high-volume overhead ladder for every viewer. Record the bell/load, side convention, completed reps, rest and time, and keep technique consistent when comparing sessions. The claimed lifelong-functional benefit is a training goal, not an outcome demonstrated by this twelve-second clip. The overhead version adds a balance/stability demand beyond the basic lunge, so load and volume are separate progression choices rather than fixed by the video’s physique or speed."
+    },
+    "evidence": "Original samples show the descending-ladder/time-cap text and overhead-lunge demonstration; the full caption supplies both side blocks and all rungs."
+  }
+]

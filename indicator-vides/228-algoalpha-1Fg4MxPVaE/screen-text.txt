@@ -1,0 +1,41 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+h
+(lt | A Indicators
+FOREX.com K @
+|
+
+[2.88s frame 01-0002.88s.jpg]
+Metrics, and Strategies
+Adaptive trend|
+COMMUNITY
+rites
+Self
+Self-Adaptive
+cripts
+Adaptive Con
+>-only
+hased
+nicals
+
+[5.76s frame 02-0005.76s.jpg]
+|
+TREND
+LINES
+
+[8.64s frame 03-0008.64s.jpg]
+
+[11.51s frame 04-0011.51s.jpg]
+
+[14.39s frame 05-0014.39s.jpg]
+SIGNAL
+BEARISH
+TREND
+LINES
+
+[17.27s frame 06-0017.27s.jpg]
+
+[20.15s frame 07-0020.15s.jpg]
+I
+ALGOALPHA.IO

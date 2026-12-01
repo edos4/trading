@@ -1,0 +1,52 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:24:53.085920+00:00",
+  "language": "en",
+  "language_probability": 0.9983084201812744,
+  "duration": 26.3546875,
+  "segments": [
+    {
+      "start": 0.08,
+      "end": 7.36,
+      "text": "I tested this strategy with over 100 trades and found out it gives 237% profit.",
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 7.36,
+      "end": 11.64,
+      "text": "Go to Trading View and search for the Gaussian channel indicator.",
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 11.64,
+      "end": 14.48,
+      "text": "Also make sure your chart is at 30 minutes.",
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 14.48,
+      "end": 17.44,
+      "text": "The strategy is super easy to use.",
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 17.44,
+      "end": 22.76,
+      "text": "When the price makes a quick spike right above the middle green line it is time to buy.",
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 22.76,
+      "end": 25.52,
+      "text": "When it spikes below the red line, it is time to short.",
+      "avg_logprob": -0.284,
+      "no_speech_prob": 0.008
+    }
+  ]
+}

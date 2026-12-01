@@ -1,0 +1,581 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "3 Most Dangerous Websites",
+          "confidence": 0.9626
+        },
+        {
+          "text": "to become a profitable trader",
+          "confidence": 0.9573
+        },
+        {
+          "text": "Three of the ~",
+          "confidence": 0.8549
+        }
+      ]
+    },
+    {
+      "seconds": 3.73,
+      "frame": "01-0003.73s.jpg",
+      "lines": [
+        {
+          "text": "S Most Dangerous Websites",
+          "confidence": 0.7935
+        },
+        {
+          "text": "to become a profitable trad",
+          "confidence": 0.9568
+        },
+        {
+          "text": "-",
+          "confidence": 0.5812
+        },
+        {
+          "text": "er",
+          "confidence": 0.6225
+        },
+        {
+          "text": "|",
+          "confidence": 0.7464
+        },
+        {
+          "text": "ll",
+          "confidence": 0.5635
+        },
+        {
+          "text": "1",
+          "confidence": 0.6389
+        },
+        {
+          "text": "7",
+          "confidence": 0.7394
+        }
+      ]
+    },
+    {
+      "seconds": 7.46,
+      "frame": "02-0007.46s.jpg",
+      "lines": [
+        {
+          "text": "‘",
+          "confidence": 0.7616
+        },
+        {
+          "text": "—",
+          "confidence": 0.8477
+        },
+        {
+          "text": "uso",
+          "confidence": 0.6379
+        },
+        {
+          "text": "usd",
+          "confidence": 0.6768
+        },
+        {
+          "text": "CHF",
+          "confidence": 0.9382
+        },
+        {
+          "text": "USD/CAD",
+          "confidence": 0.9538
+        },
+        {
+          "text": "AUD/USO",
+          "confidence": 0.6779
+        },
+        {
+          "text": "NZD.",
+          "confidence": 0.9025
+        },
+        {
+          "text": "—",
+          "confidence": 0.7326
+        },
+        {
+          "text": "—",
+          "confidence": 0.7859
+        },
+        {
+          "text": "ws",
+          "confidence": 0.8417
+        },
+        {
+          "text": "-",
+          "confidence": 0.7224
+        },
+        {
+          "text": "sneaks",
+          "confidence": 0.5661
+        },
+        {
+          "text": "saves",
+          "confidence": 0.5851
+        },
+        {
+          "text": "ow",
+          "confidence": 0.8915
+        },
+        {
+          "text": "=",
+          "confidence": 0.659
+        },
+        {
+          "text": "om",
+          "confidence": 0.6886
+        },
+        {
+          "text": "“or",
+          "confidence": 0.753
+        },
+        {
+          "text": "—",
+          "confidence": 0.7422
+        }
+      ]
+    },
+    {
+      "seconds": 11.19,
+      "frame": "03-0011.19s.jpg",
+      "lines": [
+        {
+          "text": "Moves",
+          "confidence": 0.8012
+        },
+        {
+          "text": "@ Trending",
+          "confidence": 0.9465
+        },
+        {
+          "text": "& Following",
+          "confidence": 0.8181
+        },
+        {
+          "text": "6",
+          "confidence": 0.9195
+        },
+        {
+          "text": "Win Rate",
+          "confidence": 0.943
+        },
+        {
+          "text": "-",
+          "confidence": 0.6697
+        },
+        {
+          "text": "SKR",
+          "confidence": 0.8774
+        },
+        {
+          "text": "——",
+          "confidence": 0.6107
+        },
+        {
+          "text": "© New Trade",
+          "confidence": 0.7615
+        },
+        {
+          "text": "Opened",
+          "confidence": 0.9267
+        },
+        {
+          "text": "O",
+          "confidence": 0.7209
+        },
+        {
+          "text": "e",
+          "confidence": 0.6597
+        },
+        {
+          "text": "Education",
+          "confidence": 0.9159
+        },
+        {
+          "text": "Mimic Magic",
+          "confidence": 0.9493
+        },
+        {
+          "text": "@ @mimicmagic - 2m",
+          "confidence": 0.8265
+        },
+        {
+          "text": "Profile",
+          "confidence": 0.5874
+        },
+        {
+          "text": "CHIP",
+          "confidence": 0.9125
+        },
+        {
+          "text": "More",
+          "confidence": 0.9668
+        },
+        {
+          "text": "Mimic Trace",
+          "confidence": 0.8783
+        },
+        {
+          "text": "Mew",
+          "confidence": 0.8125
+        },
+        {
+          "text": "Rezi Tsomaia",
+          "confidence": 0.9044
+        },
+        {
+          "text": "=",
+          "confidence": 0.573
+        },
+        {
+          "text": "the trades of",
+          "confidence": 0.9632
+        },
+        {
+          "text": "»",
+          "confidence": 0.6466
+        },
+        {
+          "text": "Search oF VAS",
+          "confidence": 0.7542
+        },
+        {
+          "text": "5",
+          "confidence": 0.9669
+        },
+        {
+          "text": "6",
+          "confidence": 0.9425
+        },
+        {
+          "text": "E",
+          "confidence": 0.9278
+        }
+      ]
+    },
+    {
+      "seconds": 14.92,
+      "frame": "04-0014.92s.jpg",
+      "lines": [
+        {
+          "text": "Q Search",
+          "confidence": 0.7288
+        },
+        {
+          "text": "ivp",
+          "confidence": 0.7292
+        },
+        {
+          "text": "Swings-Fest",
+          "confidence": 0.8984
+        },
+        {
+          "text": "86.45% | 155",
+          "confidence": 0.8907
+        },
+        {
+          "text": "@luxora @",
+          "confidence": 0.8914
+        },
+        {
+          "text": "Win Rate",
+          "confidence": 0.9667
+        },
+        {
+          "text": "Trades",
+          "confidence": 0.9694
+        },
+        {
+          "text": "Profit &",
+          "confidence": 0.9301
+        },
+        {
+          "text": "Crypto",
+          "confidence": 0.9665
+        },
+        {
+          "text": "95.13% |",
+          "confidence": 0.9308
+        },
+        {
+          "text": "@akira @",
+          "confidence": 0.9046
+        },
+        {
+          "text": "Win Rate",
+          "confidence": 0.9639
+        },
+        {
+          "text": "Trades",
+          "confidence": 0.9482
+        },
+        {
+          "text": "Casino®",
+          "confidence": 0.7042
+        },
+        {
+          "text": "93.94% |",
+          "confidence": 0.9321
+        },
+        {
+          "text": "835,",
+          "confidence": 0.7231
+        },
+        {
+          "text": ".",
+          "confidence": 0.6747
+        },
+        {
+          "text": "Win Rate",
+          "confidence": 0.9563
+        },
+        {
+          "text": "Trades",
+          "confidence": 0.9656
+        },
+        {
+          "text": "Profit & Less",
+          "confidence": 0.8812
+        },
+        {
+          "text": "@prateek @",
+          "confidence": 0.9023
+        },
+        {
+          "text": "Swings",
+          "confidence": 0.7825
+        },
+        {
+          "text": "92.76% | 52",
+          "confidence": 0.8578
+        },
+        {
+          "text": "| Trades |",
+          "confidence": 0.9316
+        },
+        {
+          "text": "@ironside @",
+          "confidence": 0.9105
+        },
+        {
+          "text": "View Top 10",
+          "confidence": 0.9529
+        },
+        {
+          "text": "‘Trending Users",
+          "confidence": 0.9035
+        },
+        {
+          "text": "Prince",
+          "confidence": 0.9657
+        },
+        {
+          "text": "Prateek",
+          "confidence": 0.9481
+        },
+        {
+          "text": "Sultan",
+          "confidence": 0.5726
+        },
+        {
+          "text": "=",
+          "confidence": 0.8359
+        },
+        {
+          "text": "me",
+          "confidence": 0.5814
+        },
+        {
+          "text": "Search or VAL",
+          "confidence": 0.7802
+        },
+        {
+          "text": "A",
+          "confidence": 0.9148
+        },
+        {
+          "text": "%",
+          "confidence": 0.9138
+        },
+        {
+          "text": "@",
+          "confidence": 0.9262
+        },
+        {
+          "text": "#",
+          "confidence": 0.9289
+        },
+        {
+          "text": "6",
+          "confidence": 0.9694
+        }
+      ]
+    },
+    {
+      "seconds": 18.65,
+      "frame": "05-0018.65s.jpg",
+      "lines": [
+        {
+          "text": "nee oS",
+          "confidence": 0.5664
+        },
+        {
+          "text": "oa",
+          "confidence": 0.6595
+        },
+        {
+          "text": "e*",
+          "confidence": 0.842
+        },
+        {
+          "text": "e*",
+          "confidence": 0.604
+        },
+        {
+          "text": ", @",
+          "confidence": 0.7166
+        }
+      ]
+    },
+    {
+      "seconds": 22.39,
+      "frame": "06-0022.39s.jpg",
+      "lines": [
+        {
+          "text": "© | | |",
+          "confidence": 0.8225
+        },
+        {
+          "text": "rofessional Services",
+          "confidence": 0.9403
+        },
+        {
+          "text": "Solutions",
+          "confidence": 0.7411
+        },
+        {
+          "text": "==",
+          "confidence": 0.8337
+        },
+        {
+          "text": "2:",
+          "confidence": 0.6252
+        },
+        {
+          "text": "=",
+          "confidence": 0.9561
+        },
+        {
+          "text": "=",
+          "confidence": 0.9135
+        },
+        {
+          "text": "world in full focu",
+          "confidence": 0.9411
+        },
+        {
+          "text": "built on",
+          "confidence": 0.9653
+        },
+        {
+          "text": "The financial",
+          "confidence": 0.9696
+        },
+        {
+          "text": "next gen technology.",
+          "confidence": 0.9646
+        },
+        {
+          "text": "Power your decision making with",
+          "confidence": 0.8904
+        },
+        {
+          "text": "est-in-class ‘data, news, research, analytics and",
+          "confidence": 0.9242
+        },
+        {
+          "text": "from one fully",
+          "confidence": 0.9596
+        },
+        {
+          "text": "access toa global community - all",
+          "confidence": 0.8909
+        },
+        {
+          "text": "=]",
+          "confidence": 0.7819
+        },
+        {
+          "text": "electronic tools to",
+          "confidence": 0.9056
+        },
+        {
+          "text": "analyze site and",
+          "confidence": 0.9313
+        },
+        {
+          "text": "and services,",
+          "confidence": 0.9006
+        },
+        {
+          "text": "deliver advertisements tailored to your",
+          "confidence": 0.9409
+        },
+        {
+          "text": "os, use cookies and",
+          "confidence": 0.7716
+        },
+        {
+          "text": "other",
+          "confidence": 0.9341
+        },
+        {
+          "text": "informed",
+          "confidence": 0.9499
+        },
+        {
+          "text": "about our",
+          "confidence": 0.7728
+        },
+        {
+          "text": "products",
+          "confidence": 0.964
+        },
+        {
+          "text": "agree",
+          "confidence": 0.8782
+        },
+        {
+          "text": "to the use",
+          "confidence": 0.95
+        },
+        {
+          "text": "and",
+          "confidence": 0.957
+        },
+        {
+          "text": "use this data to keep",
+          "confidence": 0.8508
+        },
+        {
+          "text": "By",
+          "confidence": 0.9585
+        }
+      ]
+    },
+    {
+      "seconds": 26.12,
+      "frame": "07-0026.12s.jpg",
+      "lines": [
+        {
+          "text": "just follow for more.",
+          "confidence": 0.9632
+        }
+      ]
+    }
+  ]
+}

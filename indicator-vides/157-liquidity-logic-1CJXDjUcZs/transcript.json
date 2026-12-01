@@ -1,0 +1,52 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:20:37.850482+00:00",
+  "language": "en",
+  "language_probability": 0.9992571473121643,
+  "duration": 29.76,
+  "segments": [
+    {
+      "start": 0.18,
+      "end": 4.18,
+      "text": "Why does price spike through low than reverse?",
+      "avg_logprob": -0.18,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 5.18,
+      "end": 8.18,
+      "text": "Because that low is full of stops.",
+      "avg_logprob": -0.18,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 8.18,
+      "end": 13.18,
+      "text": "Price trades through it, takes them, and closes back inside.",
+      "avg_logprob": -0.18,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 14.18,
+      "end": 16.18,
+      "text": "That's a liquidity sweep.",
+      "avg_logprob": -0.18,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 16.18,
+      "end": 20.18,
+      "text": "A reason to expect a move, not a guarantee.",
+      "avg_logprob": -0.18,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 21.18,
+      "end": 26.18,
+      "text": "Learn the framework free at liquiditylogic.net.",
+      "avg_logprob": -0.18,
+      "no_speech_prob": 0.012
+    }
+  ]
+}

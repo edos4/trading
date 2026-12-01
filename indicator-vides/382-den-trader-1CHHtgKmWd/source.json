@@ -1,0 +1,24 @@
+{
+  "index": 382,
+  "creator": "Den Trader",
+  "url": "https://www.facebook.com/share/r/1CHHtgKmWd/",
+  "group": "9:15 AM (17)",
+  "directory": "382-den-trader-1CHHtgKmWd",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:18:23.304455+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 2907197,
+    "sha256": "83f92acad4860aac1e3b556aec9144a272ed7851cde5f4f6600149c8146d9522",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:18:29.067869+00:00"
+  },
+  "title": "59K views · 317 reactions | Claude + Trading View #Daytrader #tradingtips #claude | Den Trader",
+  "video_id": "1034546166295506",
+  "duration": 13.071,
+  "resolved_url": "https://m.facebook.com/watch/?v=1034546166295506&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.339421+00:00",
+  "review_method": "manual review of the complete saved transcript and caption, original sampled frames and legible on-screen labels; promotional claims distinguished from demonstrated rules"
+}

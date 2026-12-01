@@ -1,0 +1,115 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.5664
+        }
+      ]
+    },
+    {
+      "seconds": 5.53,
+      "frame": "01-0005.53s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 11.05,
+      "frame": "02-0011.05s.jpg",
+      "lines": [
+        {
+          "text": "A",
+          "confidence": 0.5865
+        }
+      ]
+    },
+    {
+      "seconds": 16.57,
+      "frame": "03-0016.57s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 22.1,
+      "frame": "04-0022.10s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 27.62,
+      "frame": "05-0027.62s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.7215
+        }
+      ]
+    },
+    {
+      "seconds": 33.15,
+      "frame": "06-0033.15s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.8957
+        },
+        {
+          "text": "| ‘ I",
+          "confidence": 0.658
+        }
+      ]
+    },
+    {
+      "seconds": 38.67,
+      "frame": "07-0038.67s.jpg",
+      "lines": [
+        {
+          "text": "Nal",
+          "confidence": 0.7604
+        }
+      ]
+    },
+    {
+      "seconds": 44.2,
+      "frame": "08-0044.20s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 49.73,
+      "frame": "09-0049.73s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.8606
+        }
+      ]
+    },
+    {
+      "seconds": 55.25,
+      "frame": "10-0055.25s.jpg",
+      "lines": [
+        {
+          "text": "Trading.master_",
+          "confidence": 0.8827
+        },
+        {
+          "text": "Content Creator }",
+          "confidence": 0.8437
+        },
+        {
+          "text": "© Like",
+          "confidence": 0.925
+        },
+        {
+          "text": "Comment @",
+          "confidence": 0.8829
+        },
+        {
+          "text": "& Follow >",
+          "confidence": 0.9005
+        }
+      ]
+    }
+  ]
+}

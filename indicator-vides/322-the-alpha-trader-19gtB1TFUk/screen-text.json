@@ -1,0 +1,341 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Ne",
+          "confidence": 0.969
+        },
+        {
+          "text": "rp",
+          "confidence": 0.5644
+        },
+        {
+          "text": "|",
+          "confidence": 0.9664
+        },
+        {
+          "text": "|",
+          "confidence": 0.631
+        },
+        {
+          "text": "|",
+          "confidence": 0.9464
+        },
+        {
+          "text": "|",
+          "confidence": 0.6302
+        }
+      ]
+    },
+    {
+      "seconds": 2.77,
+      "frame": "01-0002.77s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.5549
+        },
+        {
+          "text": "o} SYC",
+          "confidence": 0.722
+        },
+        {
+          "text": "‘holo",
+          "confidence": 0.7884
+        },
+        {
+          "text": "without",
+          "confidence": 0.969
+        },
+        {
+          "text": "|",
+          "confidence": 0.9651
+        },
+        {
+          "text": "il",
+          "confidence": 0.7763
+        },
+        {
+          "text": "i!|",
+          "confidence": 0.6015
+        },
+        {
+          "text": "|",
+          "confidence": 0.8497
+        },
+        {
+          "text": "R",
+          "confidence": 0.6198
+        },
+        {
+          "text": "J",
+          "confidence": 0.6083
+        }
+      ]
+    },
+    {
+      "seconds": 5.54,
+      "frame": "02-0005.54s.jpg",
+      "lines": [
+        {
+          "text": "New Trader psychology",
+          "confidence": 0.9643
+        },
+        {
+          "text": "Trading without confirmation",
+          "confidence": 0.9636
+        }
+      ]
+    },
+    {
+      "seconds": 8.31,
+      "frame": "03-0008.31s.jpg",
+      "lines": [
+        {
+          "text": "New Trader psychology",
+          "confidence": 0.9656
+        },
+        {
+          "text": "Trading without confirmation",
+          "confidence": 0.9627
+        },
+        {
+          "text": "|",
+          "confidence": 0.5581
+        },
+        {
+          "text": "Breakout",
+          "confidence": 0.9655
+        },
+        {
+          "text": "|",
+          "confidence": 0.5851
+        },
+        {
+          "text": "Open PnL: 0.31159, Qty: 239",
+          "confidence": 0.8237
+        },
+        {
+          "text": "Risk/reward ratio: 1",
+          "confidence": 0.9271
+        },
+        {
+          "text": "‘Op: (3.316%) 10,452.0, Amount: 750",
+          "confidence": 0.8796
+        },
+        {
+          "text": "Double bottom",
+          "confidence": 0.9655
+        }
+      ]
+    },
+    {
+      "seconds": 11.08,
+      "frame": "04-0011.08s.jpg",
+      "lines": [
+        {
+          "text": "New Trader psychology",
+          "confidence": 0.9635
+        },
+        {
+          "text": "Trading without confirmation",
+          "confidence": 0.9638
+        },
+        {
+          "text": "Target © Target 1:3",
+          "confidence": 0.8912
+        },
+        {
+          "text": "Breakout",
+          "confidence": 0.9687
+        },
+        {
+          "text": "|",
+          "confidence": 0.8269
+        },
+        {
+          "text": "Double bottom",
+          "confidence": 0.9685
+        }
+      ]
+    },
+    {
+      "seconds": 13.85,
+      "frame": "05-0013.85s.jpg",
+      "lines": [
+        {
+          "text": "New Trader psychology",
+          "confidence": 0.965
+        },
+        {
+          "text": "Trading without confirmation",
+          "confidence": 0.9625
+        },
+        {
+          "text": "Target @ Target 1:3",
+          "confidence": 0.8877
+        },
+        {
+          "text": "S",
+          "confidence": 0.702
+        },
+        {
+          "text": "unt",
+          "confidence": 0.9681
+        },
+        {
+          "text": "Breakout",
+          "confidence": 0.9688
+        },
+        {
+          "text": "|",
+          "confidence": 0.774
+        },
+        {
+          "text": "Double",
+          "confidence": 0.9655
+        },
+        {
+          "text": "Opposite breakdown",
+          "confidence": 0.9661
+        }
+      ]
+    },
+    {
+      "seconds": 16.61,
+      "frame": "06-0016.61s.jpg",
+      "lines": [
+        {
+          "text": "New Trader psychology",
+          "confidence": 0.9673
+        },
+        {
+          "text": "Trading without confirmation",
+          "confidence": 0.9645
+        },
+        {
+          "text": "Target @ Target 1:3",
+          "confidence": 0.888
+        },
+        {
+          "text": "SL hunt",
+          "confidence": 0.907
+        },
+        {
+          "text": "Breakout",
+          "confidence": 0.9686
+        },
+        {
+          "text": "Overtrading",
+          "confidence": 0.915
+        },
+        {
+          "text": "|",
+          "confidence": 0.7308
+        },
+        {
+          "text": "Stoploss",
+          "confidence": 0.9187
+        },
+        {
+          "text": "Double bottom",
+          "confidence": 0.965
+        },
+        {
+          "text": "Sell",
+          "confidence": 0.9684
+        },
+        {
+          "text": "Opposite breakdown",
+          "confidence": 0.9587
+        },
+        {
+          "text": "—",
+          "confidence": 0.664
+        },
+        {
+          "text": "Target Target 1:3",
+          "confidence": 0.9614
+        }
+      ]
+    },
+    {
+      "seconds": 19.38,
+      "frame": "07-0019.38s.jpg",
+      "lines": [
+        {
+          "text": "New Trader psychology",
+          "confidence": 0.9542
+        },
+        {
+          "text": "Trading without confirmation",
+          "confidence": 0.9643
+        },
+        {
+          "text": "Target @ Target 1:3",
+          "confidence": 0.8925
+        },
+        {
+          "text": "|",
+          "confidence": 0.6972
+        },
+        {
+          "text": "SL hunt",
+          "confidence": 0.8995
+        },
+        {
+          "text": "ul",
+          "confidence": 0.5595
+        },
+        {
+          "text": "Breakout",
+          "confidence": 0.9636
+        },
+        {
+          "text": "Overtrading",
+          "confidence": 0.9213
+        },
+        {
+          "text": "|",
+          "confidence": 0.7994
+        },
+        {
+          "text": "|",
+          "confidence": 0.8913
+        },
+        {
+          "text": "Stoploss",
+          "confidence": 0.9147
+        },
+        {
+          "text": "By",
+          "confidence": 0.5529
+        },
+        {
+          "text": "Sell",
+          "confidence": 0.9425
+        },
+        {
+          "text": "Double bottom",
+          "confidence": 0.9617
+        },
+        {
+          "text": "Opposite breakdown",
+          "confidence": 0.9662
+        },
+        {
+          "text": "By",
+          "confidence": 0.7393
+        },
+        {
+          "text": "Target Target 1:3",
+          "confidence": 0.9614
+        }
+      ]
+    }
+  ]
+}

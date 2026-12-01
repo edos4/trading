@@ -1,0 +1,138 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.784
+        },
+        {
+          "text": "Ae",
+          "confidence": 0.5611
+        }
+      ]
+    },
+    {
+      "seconds": 3.91,
+      "frame": "01-0003.91s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 7.82,
+      "frame": "02-0007.82s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 11.74,
+      "frame": "03-0011.74s.jpg",
+      "lines": [
+        {
+          "text": "\\",
+          "confidence": 0.7111
+        }
+      ]
+    },
+    {
+      "seconds": 15.65,
+      "frame": "04-0015.65s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 19.56,
+      "frame": "05-0019.56s.jpg",
+      "lines": [
+        {
+          "text": "try",
+          "confidence": 0.9159
+        },
+        {
+          "text": "| eae,",
+          "confidence": 0.5902
+        }
+      ]
+    },
+    {
+      "seconds": 23.47,
+      "frame": "06-0023.47s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.9573
+        },
+        {
+          "text": "qh We",
+          "confidence": 0.7666
+        },
+        {
+          "text": "9)",
+          "confidence": 0.8852
+        },
+        {
+          "text": "4",
+          "confidence": 0.5717
+        },
+        {
+          "text": "cy",
+          "confidence": 0.6606
+        },
+        {
+          "text": "i",
+          "confidence": 0.7093
+        },
+        {
+          "text": "i",
+          "confidence": 0.6091
+        },
+        {
+          "text": "Mora,",
+          "confidence": 0.6617
+        }
+      ]
+    },
+    {
+      "seconds": 27.38,
+      "frame": "07-0027.38s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.5791
+        },
+        {
+          "text": "i",
+          "confidence": 0.6519
+        },
+        {
+          "text": "|",
+          "confidence": 0.9655
+        },
+        {
+          "text": "\\",
+          "confidence": 0.8866
+        },
+        {
+          "text": "wks",
+          "confidence": 0.679
+        },
+        {
+          "text": ")",
+          "confidence": 0.7716
+        },
+        {
+          "text": "|",
+          "confidence": 0.6692
+        },
+        {
+          "text": "Py)",
+          "confidence": 0.6166
+        },
+        {
+          "text": "~f",
+          "confidence": 0.5781
+        }
+      ]
+    }
+  ]
+}

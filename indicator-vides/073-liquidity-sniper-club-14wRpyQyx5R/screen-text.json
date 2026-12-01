@@ -1,0 +1,181 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "i",
+          "confidence": 0.7107
+        },
+        {
+          "text": "|",
+          "confidence": 0.8138
+        },
+        {
+          "text": "LEVI",
+          "confidence": 0.9466
+        },
+        {
+          "text": "|",
+          "confidence": 0.9653
+        },
+        {
+          "text": "BUILD",
+          "confidence": 0.9656
+        },
+        {
+          "text": "I] 7",
+          "confidence": 0.6172
+        },
+        {
+          "text": "f",
+          "confidence": 0.5826
+        }
+      ]
+    },
+    {
+      "seconds": 3.72,
+      "frame": "01-0003.72s.jpg",
+      "lines": [
+        {
+          "text": "BUY SIDE LIQUIDITY",
+          "confidence": 0.9616
+        },
+        {
+          "text": "LEVI",
+          "confidence": 0.9494
+        },
+        {
+          "text": "LIQUIDITY BUILD UP",
+          "confidence": 0.9273
+        },
+        {
+          "text": "|",
+          "confidence": 0.9648
+        }
+      ]
+    },
+    {
+      "seconds": 7.43,
+      "frame": "02-0007.43s.jpg",
+      "lines": [
+        {
+          "text": "BUY SIDE LIQUIDITY",
+          "confidence": 0.9582
+        },
+        {
+          "text": "jh",
+          "confidence": 0.6129
+        }
+      ]
+    },
+    {
+      "seconds": 11.15,
+      "frame": "03-0011.15s.jpg",
+      "lines": [
+        {
+          "text": "BUY SIDE LIQUIDITY",
+          "confidence": 0.9632
+        },
+        {
+          "text": "—",
+          "confidence": 0.657
+        }
+      ]
+    },
+    {
+      "seconds": 14.87,
+      "frame": "04-0014.87s.jpg",
+      "lines": [
+        {
+          "text": "BUY SIDE",
+          "confidence": 0.9687
+        },
+        {
+          "text": "|",
+          "confidence": 0.9617
+        },
+        {
+          "text": "|",
+          "confidence": 0.6048
+        },
+        {
+          "text": "|",
+          "confidence": 0.5696
+        }
+      ]
+    },
+    {
+      "seconds": 18.58,
+      "frame": "05-0018.58s.jpg",
+      "lines": [
+        {
+          "text": "BUY SIDE LIQUIDITY",
+          "confidence": 0.963
+        },
+        {
+          "text": "i",
+          "confidence": 0.9293
+        },
+        {
+          "text": "|",
+          "confidence": 0.963
+        },
+        {
+          "text": "|",
+          "confidence": 0.6281
+        },
+        {
+          "text": "|",
+          "confidence": 0.8971
+        },
+        {
+          "text": "hy",
+          "confidence": 0.56
+        }
+      ]
+    },
+    {
+      "seconds": 22.3,
+      "frame": "06-0022.30s.jpg",
+      "lines": [
+        {
+          "text": "BUY SIDE",
+          "confidence": 0.9684
+        },
+        {
+          "text": "f",
+          "confidence": 0.6612
+        },
+        {
+          "text": "|",
+          "confidence": 0.9458
+        },
+        {
+          "text": "|",
+          "confidence": 0.5724
+        },
+        {
+          "text": "|",
+          "confidence": 0.8999
+        }
+      ]
+    },
+    {
+      "seconds": 26.02,
+      "frame": "07-0026.02s.jpg",
+      "lines": [
+        {
+          "text": "BUY SIDE LIQUIDIT}",
+          "confidence": 0.9251
+        },
+        {
+          "text": "f",
+          "confidence": 0.6798
+        }
+      ]
+    }
+  ]
+}

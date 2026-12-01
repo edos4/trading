@@ -1,0 +1,941 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:18:13.480814+00:00",
+  "language": "en",
+  "language_probability": 0.9987873435020447,
+  "duration": 417.7980625,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.44,
+      "text": "This secret indicator has been hiding in plain sight on TradingView for years and while everyone's",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.054
+    },
+    {
+      "start": 5.44,
+      "end": 10.48,
+      "text": "obsessing over the latest trends, smart traders have been quietly using this indicator to catch",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.054
+    },
+    {
+      "start": 10.48,
+      "end": 15.2,
+      "text": "explosive moves before they happen. And today, I'm going to reveal this indicator to you,",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.054
+    },
+    {
+      "start": 15.2,
+      "end": 19.2,
+      "text": "and the best settings for accurate signals. To add this indicator to your chart, first,",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.054
+    },
+    {
+      "start": 19.2,
+      "end": 22.96,
+      "text": "head over to TradingView and pull up any chart you want. I'm using the 15 minute",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.054
+    },
+    {
+      "start": 22.96,
+      "end": 26.8,
+      "text": "time frame on Eurodollar, but this works on any market, any time frame. Click on",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.054
+    },
+    {
+      "start": 26.8,
+      "end": 32.58,
+      "text": "on indicators and type in WADA ATAR EXPLOSION V2. Make sure you select the one by SHK.",
+      "avg_logprob": -0.145,
+      "no_speech_prob": 0.079
+    },
+    {
+      "start": 32.58,
+      "end": 36.0,
+      "text": "Now this isn't just another one of your momentum indicators you're familiar with. This is",
+      "avg_logprob": -0.145,
+      "no_speech_prob": 0.079
+    },
+    {
+      "start": 36.0,
+      "end": 40.56,
+      "text": "an explosion detector that combines three powerful components into one accurate system.",
+      "avg_logprob": -0.145,
+      "no_speech_prob": 0.079
+    },
+    {
+      "start": 40.56,
+      "end": 45.0,
+      "text": "The original WADA ATAR explosion was created by a legendary trader who wanted to predict",
+      "avg_logprob": -0.145,
+      "no_speech_prob": 0.079
+    },
+    {
+      "start": 45.0,
+      "end": 49.48,
+      "text": "exactly when price would explode in either direction. But the problem with the original",
+      "avg_logprob": -0.145,
+      "no_speech_prob": 0.079
+    },
+    {
+      "start": 49.48,
+      "end": 53.8,
+      "text": "was that it used fixed parameters that didn't work well in crypto and other volatile",
+      "avg_logprob": -0.145,
+      "no_speech_prob": 0.079
+    },
+    {
+      "start": 53.8,
+      "end": 54.8,
+      "text": "markets.",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.192
+    },
+    {
+      "start": 54.8,
+      "end": 55.8,
+      "text": "But you see this V2 version?",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.192
+    },
+    {
+      "start": 55.8,
+      "end": 60.88,
+      "text": "It's been modified to work perfectly across all markets by using ATR based calculations",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.192
+    },
+    {
+      "start": 60.88,
+      "end": 62.44,
+      "text": "instead of fixed numbers.",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.192
+    },
+    {
+      "start": 62.44,
+      "end": 64.56,
+      "text": "Let me show you what makes it so special.",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.192
+    },
+    {
+      "start": 64.56,
+      "end": 68.88,
+      "text": "At the bottom of your chart you'll see colored histogram bars, green for bullish momentum",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.192
+    },
+    {
+      "start": 68.88,
+      "end": 70.52,
+      "text": "and red for bearish momentum.",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.192
+    },
+    {
+      "start": 70.52,
+      "end": 72.84,
+      "text": "But these aren't your regular MACD bars.",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.192
+    },
+    {
+      "start": 72.84,
+      "end": 76.84,
+      "text": "On looking closely, you'll also see the explosion line, the sienna colored line",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.192
+    },
+    {
+      "start": 76.84,
+      "end": 78.52,
+      "text": "that moves up and down.",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.192
+    },
+    {
+      "start": 78.52,
+      "end": 82.16,
+      "text": "When the histogram bars cross above this line, it means price is about to explode",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.192
+    },
+    {
+      "start": 82.16,
+      "end": 83.16,
+      "text": "in that direction.",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.192
+    },
+    {
+      "start": 83.16,
+      "end": 84.52,
+      "text": "But here's the secret sauce.",
+      "avg_logprob": -0.072,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 84.52,
+      "end": 86.32,
+      "text": "You see that background shaded area?",
+      "avg_logprob": -0.072,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 86.32,
+      "end": 87.6,
+      "text": "That's the dead zone,",
+      "avg_logprob": -0.072,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 87.6,
+      "end": 90.0,
+      "text": "and it's the key to this indicator's accuracy.",
+      "avg_logprob": -0.072,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 90.0,
+      "end": 92.64,
+      "text": "So when the histogram bars are inside this dead zone,",
+      "avg_logprob": -0.072,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 92.64,
+      "end": 93.92,
+      "text": "you don't trade, period.",
+      "avg_logprob": -0.072,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 93.92,
+      "end": 97.84,
+      "text": "This simple filter alone eliminates 70% of losing trades.",
+      "avg_logprob": -0.072,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 97.84,
+      "end": 100.48,
+      "text": "However, trading like this with just one indicator",
+      "avg_logprob": -0.072,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 100.48,
+      "end": 101.84,
+      "text": "is how accounts get blown.",
+      "avg_logprob": -0.072,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 101.84,
+      "end": 104.24,
+      "text": "Plus, you'll miss 70% of the best setups",
+      "avg_logprob": -0.072,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 104.24,
+      "end": 106.56,
+      "text": "because they happen while you're at work or asleep.",
+      "avg_logprob": -0.072,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 106.56,
+      "end": 109.04,
+      "text": "That's why we trade with fully automated strategies",
+      "avg_logprob": -0.072,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 109.04,
+      "end": 110.98,
+      "text": "that have proven multi-year performance",
+      "avg_logprob": -0.072,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 110.98,
+      "end": 112.72,
+      "text": "across every market condition.",
+      "avg_logprob": -0.072,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 112.72,
+      "end": 116.04,
+      "text": "This is exactly how traders consistently hit their targets,",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.041
+    },
+    {
+      "start": 116.04,
+      "end": 117.8,
+      "text": "whether passing prop firm challenges",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.041
+    },
+    {
+      "start": 117.8,
+      "end": 120.5,
+      "text": "or scaling personal accounts to six figures.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.041
+    },
+    {
+      "start": 120.5,
+      "end": 122.8,
+      "text": "The best part, experience level doesn't matter.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.041
+    },
+    {
+      "start": 122.8,
+      "end": 124.28,
+      "text": "The strategies work regardless",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.041
+    },
+    {
+      "start": 124.28,
+      "end": 126.72,
+      "text": "if you're a beginner or veteran as it's automated,",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.041
+    },
+    {
+      "start": 126.72,
+      "end": 129.12,
+      "text": "helping traders like Ethan, Doug, and Mia",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.041
+    },
+    {
+      "start": 129.12,
+      "end": 132.36,
+      "text": "build consistent income without being glued to screens.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.041
+    },
+    {
+      "start": 132.36,
+      "end": 135.16,
+      "text": "We work with a limited group of 30 traders each month",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.041
+    },
+    {
+      "start": 135.16,
+      "end": 138.12,
+      "text": "to ensure everyone gets proper guidance and setup support.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.041
+    },
+    {
+      "start": 138.12,
+      "end": 140.68,
+      "text": "If you wanna see how these automated systems perform",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.041
+    },
+    {
+      "start": 140.68,
+      "end": 142.16,
+      "text": "in real market conditions,",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.041
+    },
+    {
+      "start": 142.16,
+      "end": 146.88,
+      "text": "the first link below. Now, to get the most accurate signals possible with it, let's get your settings",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.311
+    },
+    {
+      "start": 146.88,
+      "end": 151.28,
+      "text": "right. Double click the indicator to access the settings panel. You'll see sensitivity, which",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.311
+    },
+    {
+      "start": 151.28,
+      "end": 157.36,
+      "text": "controls how responsive the indicator is to price changes. This sensitivity is set to 150 by default,",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.311
+    },
+    {
+      "start": 157.36,
+      "end": 162.8,
+      "text": "but I've found that 120 works better for most markets, as this gives you slightly faster signals",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.311
+    },
+    {
+      "start": 162.8,
+      "end": 167.6,
+      "text": "without too much noise. The Fast May Length is your Fast Mat D period. You want to keep this",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.311
+    },
+    {
+      "start": 167.6,
+      "end": 170.52,
+      "text": "this at 20 as it's been optimized for explosion detection.",
+      "avg_logprob": -0.147,
+      "no_speech_prob": 0.279
+    },
+    {
+      "start": 170.52,
+      "end": 173.02,
+      "text": "The slow MA length is your slow Massey D period.",
+      "avg_logprob": -0.147,
+      "no_speech_prob": 0.279
+    },
+    {
+      "start": 173.02,
+      "end": 175.82,
+      "text": "Keep this at 40 as it's perfect for the momentum calculations.",
+      "avg_logprob": -0.147,
+      "no_speech_prob": 0.279
+    },
+    {
+      "start": 175.82,
+      "end": 180.26,
+      "text": "For most markets, set the BB channel length, which controls the Bollinger Band calculation",
+      "avg_logprob": -0.147,
+      "no_speech_prob": 0.279
+    },
+    {
+      "start": 180.26,
+      "end": 182.42,
+      "text": "for the explosion line, to 20.",
+      "avg_logprob": -0.147,
+      "no_speech_prob": 0.279
+    },
+    {
+      "start": 182.42,
+      "end": 187.54,
+      "text": "Then drop the BB set dev multiplier from the default 2 to 1.8 for cleaner signals.",
+      "avg_logprob": -0.147,
+      "no_speech_prob": 0.279
+    },
+    {
+      "start": 187.54,
+      "end": 189.3,
+      "text": "Once that's done, click OK.",
+      "avg_logprob": -0.147,
+      "no_speech_prob": 0.279
+    },
+    {
+      "start": 189.3,
+      "end": 192.38,
+      "text": "Now let's put it all together into a complete trading system that's been hidden for",
+      "avg_logprob": -0.147,
+      "no_speech_prob": 0.279
+    },
+    {
+      "start": 192.38,
+      "end": 193.46,
+      "text": "most traders.",
+      "avg_logprob": -0.147,
+      "no_speech_prob": 0.279
+    },
+    {
+      "start": 193.46,
+      "end": 197.54,
+      "text": "For long entries, first you want to wait for the green histogram to start rising.",
+      "avg_logprob": -0.147,
+      "no_speech_prob": 0.279
+    },
+    {
+      "start": 197.54,
+      "end": 200.94,
+      "text": "This shows bullish momentum is building, not just a random spike.",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 200.94,
+      "end": 204.94,
+      "text": "Second, watch for the green histogram to cross above the explosion line, as this confirms",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 204.94,
+      "end": 206.94,
+      "text": "the momentum has enough force behind it.",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 206.94,
+      "end": 211.02,
+      "text": "Third, verify that both the histogram and the explosion line are above the dead zone",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 211.02,
+      "end": 213.66,
+      "text": "to make sure you're not trading in choppy conditions.",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 213.66,
+      "end": 217.82,
+      "text": "Fourth, and this is critical, wait for the explosion line itself to be rising.",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 217.82,
+      "end": 221.42,
+      "text": "It's a signal that volatility is supporting the move, not fighting it.",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 221.42,
+      "end": 225.98,
+      "text": "Now, when all four conditions align, enter long at the next candle open.",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 225.98,
+      "end": 231.02,
+      "text": "Place your stop-loss just below the recent swing low and target 1.5 times your risk.",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.046
+    },
+    {
+      "start": 231.02,
+      "end": 234.06,
+      "text": "Let it run and as you can see, the trade was profitable.",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.046
+    },
+    {
+      "start": 234.06,
+      "end": 237.5,
+      "text": "For short entries, wait for the red histogram to start rising.",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.046
+    },
+    {
+      "start": 237.5,
+      "end": 240.98,
+      "text": "Then watch for the red histogram to cross above the explosion line.",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.046
+    },
+    {
+      "start": 240.98,
+      "end": 243.9,
+      "text": "This confirms the momentum has enough force behind it.",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.046
+    },
+    {
+      "start": 243.9,
+      "end": 247.66,
+      "text": "Third, verify that both the histogram and the explosion line are above the dead",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.046
+    },
+    {
+      "start": 247.66,
+      "end": 248.66,
+      "text": "zone.",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.046
+    },
+    {
+      "start": 248.66,
+      "end": 253.98,
+      "text": "Finally, make sure the explosion line itself is rising.",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.046
+    },
+    {
+      "start": 253.98,
+      "end": 257.7,
+      "text": "Now there are three exit triggers you can follow to get the best out of your",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.046
+    },
+    {
+      "start": 257.7,
+      "end": 260.02,
+      "text": "One is the primary exit.",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.112
+    },
+    {
+      "start": 260.02,
+      "end": 261.98,
+      "text": "This is your main exit signal.",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.112
+    },
+    {
+      "start": 261.98,
+      "end": 266.78,
+      "text": "When the histogram crosses back below the explosion line, it's an indication that the explosion",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.112
+    },
+    {
+      "start": 266.78,
+      "end": 268.14,
+      "text": "is losing momentum.",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.112
+    },
+    {
+      "start": 268.14,
+      "end": 269.82,
+      "text": "Two is the secondary exit.",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.112
+    },
+    {
+      "start": 269.82,
+      "end": 274.54,
+      "text": "Now when the explosion line itself starts falling, it means volatility is contracting,",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.112
+    },
+    {
+      "start": 274.54,
+      "end": 277.34,
+      "text": "reducing the potential for continued explosive moves.",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.112
+    },
+    {
+      "start": 277.34,
+      "end": 279.14,
+      "text": "And three is emergency exit.",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.112
+    },
+    {
+      "start": 279.14,
+      "end": 282.42,
+      "text": "This occurs when the histogram drops back into the dead zone, which means the",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.112
+    },
+    {
+      "start": 282.42,
+      "end": 284.7,
+      "text": "market is returning to choppy conditions.",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.112
+    },
+    {
+      "start": 284.7,
+      "end": 288.54,
+      "text": "The beauty of this system is that it keeps you in explosive moves while getting you out",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 288.54,
+      "end": 290.62,
+      "text": "before the market turns against you.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 290.62,
+      "end": 294.74,
+      "text": "And if you're a more experienced trader, you can use the numerical values shown in the",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 294.74,
+      "end": 297.3,
+      "text": "status line to fine-tune your entries.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 297.3,
+      "end": 302.9,
+      "text": "So when the histogram value is more than 2x, the explosion line value, you've got an extremely",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 302.9,
+      "end": 304.02,
+      "text": "strong signal.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 304.02,
+      "end": 307.82,
+      "text": "But here's the thing about trading manually, you're going to miss like 80% of the best",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 307.82,
+      "end": 309.94,
+      "text": "setups because they happen while you're sleeping.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 309.94,
+      "end": 313.16,
+      "text": "I mean, look at what these algorithms are doing at 3am.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 313.16,
+      "end": 316.1,
+      "text": "This is exactly why the smart traders automate everything.",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 316.1,
+      "end": 317.72,
+      "text": "No watching charts all day.",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 317.72,
+      "end": 319.0,
+      "text": "Not getting emotional.",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 319.0,
+      "end": 320.0,
+      "text": "Just results.",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 320.0,
+      "end": 324.0,
+      "text": "We've got over 600 traders already using these exact same systems.",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 324.0,
+      "end": 328.66,
+      "text": "So if you want strategies that are literally trading for you 24-7, just click that first",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 328.66,
+      "end": 331.28,
+      "text": "link below before we close applications.",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 331.28,
+      "end": 334.7,
+      "text": "Now different markets require different settings for maximum profits.",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 334.7,
+      "end": 340.76,
+      "text": "For forex pairs, set sensitivity to 100, and BB SidDev multiplier to 2.2.",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 340.76,
+      "end": 345.2,
+      "text": "markets have more institutional manipulation, so you need slightly less sensitive settings",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.122
+    },
+    {
+      "start": 345.2,
+      "end": 346.7,
+      "text": "to avoid false signals.",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.122
+    },
+    {
+      "start": 346.7,
+      "end": 351.32,
+      "text": "Ensure you focus on the London and NY sessions overlap when the most explosive moves happen.",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.122
+    },
+    {
+      "start": 351.32,
+      "end": 356.88,
+      "text": "For crypto, bump sensitivity to 180 and reduce BB's state of multiplier to 1.5.",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.122
+    },
+    {
+      "start": 356.88,
+      "end": 360.8,
+      "text": "Crypto moves are naturally more explosive, so you need faster settings to catch them",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.122
+    },
+    {
+      "start": 360.8,
+      "end": 361.8,
+      "text": "early.",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.122
+    },
+    {
+      "start": 361.8,
+      "end": 365.2,
+      "text": "Pay special attention to the dead zone in crypto as it's wider, which means fewer",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.122
+    },
+    {
+      "start": 365.2,
+      "end": 366.76,
+      "text": "but higher quality signals.",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.122
+    },
+    {
+      "start": 366.76,
+      "end": 372.08,
+      "text": "For gold, set sensitivity to 90 and BB said dev, multiplier to 2.5.",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 372.08,
+      "end": 376.04,
+      "text": "Gold has unique volatility patterns that require more conservative settings.",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 376.04,
+      "end": 380.08,
+      "text": "The dead zone filter is especially important in gold trading because it helps you avoid",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 380.08,
+      "end": 382.0,
+      "text": "the notorious false breakouts.",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 382.0,
+      "end": 387.8,
+      "text": "For stocks, keep sensitivity at 120 but bump BB channel length to 25.",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 387.8,
+      "end": 391.84,
+      "text": "Stocks trend more consistently, so you can use slightly longer periods for smoother",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 391.84,
+      "end": 392.84,
+      "text": "signals.",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 392.84,
+      "end": 395.84,
+      "text": "Avoid the first 30 minutes after market open when the indicator can give false",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 395.84,
+      "end": 397.44,
+      "text": "signals due to gap activity.",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.04
+    },
+    {
+      "start": 397.44,
+      "end": 402.76,
+      "text": "Now, while the WADA ATAR explosion by 2 is a powerful secret weapon, even the best indicators",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.04
+    },
+    {
+      "start": 402.76,
+      "end": 404.68,
+      "text": "need a complete system behind them.",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.04
+    },
+    {
+      "start": 404.68,
+      "end": 408.96,
+      "text": "So, if you want to skip years of trial and error and start trading with proven automated",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.04
+    },
+    {
+      "start": 408.96,
+      "end": 413.48,
+      "text": "strategies that work 24-7, click the first link in the description to get access to",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.04
+    },
+    {
+      "start": 413.48,
+      "end": 415.68,
+      "text": "the exact tools top traders are using.",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.04
+    },
+    {
+      "start": 415.68,
+      "end": 417.76,
+      "text": "Thanks for watching, and I'll see you in the next one.",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.04
+    }
+  ]
+}

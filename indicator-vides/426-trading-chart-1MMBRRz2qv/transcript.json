@@ -1,0 +1,66 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:33:58.262023+00:00",
+  "language": "en",
+  "language_probability": 0.8317737579345703,
+  "duration": 46.74175,
+  "segments": [
+    {
+      "start": 0.05,
+      "end": 7.01,
+      "text": "Newest liquidity indicators on trading with.com first indicator is let's go to the indicator step and search for",
+      "avg_logprob": -0.335,
+      "no_speech_prob": 0.135
+    },
+    {
+      "start": 7.71,
+      "end": 11.79,
+      "text": "Monte Carlo and you will see indicator from stevers click that your chart now",
+      "avg_logprob": -0.335,
+      "no_speech_prob": 0.135
+    },
+    {
+      "start": 11.79,
+      "end": 16.67,
+      "text": "Let's go to settings for this indicator and copy everything gets you on my secret",
+      "avg_logprob": -0.335,
+      "no_speech_prob": 0.135
+    },
+    {
+      "start": 16.67,
+      "end": 24.55,
+      "text": "This indicator shows you real-time chances of price going up or down with the beautiful dashboard over here for the second indicator",
+      "avg_logprob": -0.335,
+      "no_speech_prob": 0.135
+    },
+    {
+      "start": 24.55,
+      "end": 30.55,
+      "text": "let's go to indicator stop and search for volume and you will see volume separate analysis from",
+      "avg_logprob": -0.197,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 30.55,
+      "end": 36.55,
+      "text": "training IQ click that your chart now go to settings for this indicator and copy everything",
+      "avg_logprob": -0.197,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 36.55,
+      "end": 42.71,
+      "text": "you see on my screen if you are looking for a best volume indicator this is all you need with",
+      "avg_logprob": -0.197,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 42.71,
+      "end": 46.63,
+      "text": "advanced indicator here and the great news is this is free to use",
+      "avg_logprob": -0.197,
+      "no_speech_prob": 0.013
+    }
+  ]
+}

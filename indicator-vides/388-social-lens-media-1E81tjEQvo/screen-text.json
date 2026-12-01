@@ -1,0 +1,205 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "PATTERNS",
+          "confidence": 0.9053
+        }
+      ]
+    },
+    {
+      "seconds": 2.02,
+      "frame": "01-0002.02s.jpg",
+      "lines": [
+        {
+          "text": "PATTERNS",
+          "confidence": 0.922
+        },
+        {
+          "text": "li",
+          "confidence": 0.7193
+        },
+        {
+          "text": "SUPPORT LEVEL",
+          "confidence": 0.9672
+        }
+      ]
+    },
+    {
+      "seconds": 4.04,
+      "frame": "02-0004.04s.jpg",
+      "lines": [
+        {
+          "text": "PATTERNS",
+          "confidence": 0.92
+        },
+        {
+          "text": "NOT GOOD",
+          "confidence": 0.9629
+        },
+        {
+          "text": "NO REJECTION",
+          "confidence": 0.9367
+        },
+        {
+          "text": "SUPPORT LEVEL",
+          "confidence": 0.9671
+        }
+      ]
+    },
+    {
+      "seconds": 6.06,
+      "frame": "03-0006.06s.jpg",
+      "lines": [
+        {
+          "text": "@",
+          "confidence": 0.711
+        },
+        {
+          "text": "PATTERNS",
+          "confidence": 0.9358
+        },
+        {
+          "text": "NOT GOOD",
+          "confidence": 0.9505
+        },
+        {
+          "text": "NO REJECTION",
+          "confidence": 0.956
+        },
+        {
+          "text": "SUPPORT LEVEL",
+          "confidence": 0.9658
+        }
+      ]
+    },
+    {
+      "seconds": 8.09,
+      "frame": "04-0008.09s.jpg",
+      "lines": [
+        {
+          "text": "PATTERNS",
+          "confidence": 0.9145
+        },
+        {
+          "text": "NOT GOOD",
+          "confidence": 0.9503
+        },
+        {
+          "text": "GOOD",
+          "confidence": 0.9632
+        },
+        {
+          "text": "DECENT REJECTION",
+          "confidence": 0.9636
+        },
+        {
+          "text": "NO REJECTION",
+          "confidence": 0.9489
+        },
+        {
+          "text": "SUPPORT LEVEL",
+          "confidence": 0.9679
+        }
+      ]
+    },
+    {
+      "seconds": 10.11,
+      "frame": "05-0010.11s.jpg",
+      "lines": [
+        {
+          "text": "PATTERNS",
+          "confidence": 0.9258
+        },
+        {
+          "text": "NOT GOOD",
+          "confidence": 0.9586
+        },
+        {
+          "text": "GOOD",
+          "confidence": 0.9607
+        },
+        {
+          "text": "DECENT REJECTION",
+          "confidence": 0.9595
+        },
+        {
+          "text": "NO REJECTION",
+          "confidence": 0.9433
+        },
+        {
+          "text": "SUPPORT LEVEL",
+          "confidence": 0.9679
+        },
+        {
+          "text": "YOU CAN VERY EASLY FINDOUT THE REJECTION PATTERNS",
+          "confidence": 0.9491
+        },
+        {
+          "text": "BY STRENGHT OF CANDLESTICK",
+          "confidence": 0.9181
+        }
+      ]
+    },
+    {
+      "seconds": 12.13,
+      "frame": "06-0012.13s.jpg",
+      "lines": [
+        {
+          "text": "s Pulse",
+          "confidence": 0.7669
+        },
+        {
+          "text": "Soc",
+          "confidence": 0.9646
+        },
+        {
+          "text": "Trading | Trends Mer",
+          "confidence": 0.938
+        }
+      ]
+    },
+    {
+      "seconds": 14.15,
+      "frame": "07-0014.15s.jpg",
+      "lines": [
+        {
+          "text": "P",
+          "confidence": 0.5939
+        },
+        {
+          "text": "ring Society's Pu",
+          "confidence": 0.9652
+        },
+        {
+          "text": "Trading | Trends | Memes",
+          "confidence": 0.9588
+        },
+        {
+          "text": "Follow for daily conter",
+          "confidence": 0.9486
+        },
+        {
+          "text": "and",
+          "confidence": 0.965
+        },
+        {
+          "text": "sights!",
+          "confidence": 0.968
+        },
+        {
+          "text": "® eo",
+          "confidence": 0.7549
+        },
+        {
+          "text": "wz",
+          "confidence": 0.5866
+        }
+      ]
+    }
+  ]
+}

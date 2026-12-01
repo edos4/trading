@@ -1,0 +1,196 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Ta",
+          "confidence": 0.9672
+        },
+        {
+          "text": "et",
+          "confidence": 0.9073
+        },
+        {
+          "text": "Break",
+          "confidence": 0.9662
+        },
+        {
+          "text": "2 valley",
+          "confidence": 0.9588
+        },
+        {
+          "text": "1 valley",
+          "confidence": 0.6144
+        },
+        {
+          "text": "100 %",
+          "confidence": 0.8735
+        },
+        {
+          "text": "100",
+          "confidence": 0.9666
+        }
+      ]
+    },
+    {
+      "seconds": 4.64,
+      "frame": "01-0004.64s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 9.28,
+      "frame": "02-0009.28s.jpg",
+      "lines": [
+        {
+          "text": "4",
+          "confidence": 0.9431
+        }
+      ]
+    },
+    {
+      "seconds": 13.92,
+      "frame": "03-0013.92s.jpg",
+      "lines": [
+        {
+          "text": "Target",
+          "confidence": 0.9637
+        },
+        {
+          "text": "Break",
+          "confidence": 0.9671
+        },
+        {
+          "text": "2 vall",
+          "confidence": 0.8974
+        },
+        {
+          "text": "00",
+          "confidence": 0.9642
+        },
+        {
+          "text": "VALLEY #3",
+          "confidence": 0.9656
+        },
+        {
+          "text": "BREA",
+          "confidence": 0.9645
+        }
+      ]
+    },
+    {
+      "seconds": 18.56,
+      "frame": "04-0018.56s.jpg",
+      "lines": [
+        {
+          "text": "Break",
+          "confidence": 0.9666
+        },
+        {
+          "text": "2 vall",
+          "confidence": 0.8974
+        },
+        {
+          "text": "VALLEY #3",
+          "confidence": 0.9659
+        },
+        {
+          "text": "BREA",
+          "confidence": 0.9692
+        },
+        {
+          "text": "ENTRY LONC",
+          "confidence": 0.9237
+        }
+      ]
+    },
+    {
+      "seconds": 23.2,
+      "frame": "05-0023.20s.jpg",
+      "lines": [
+        {
+          "text": "alley",
+          "confidence": 0.8733
+        },
+        {
+          "text": "ern",
+          "confidence": 0.5903
+        },
+        {
+          "text": "\\B=CD",
+          "confidence": 0.8528
+        },
+        {
+          "text": "EA",
+          "confidence": 0.7287
+        }
+      ]
+    },
+    {
+      "seconds": 27.84,
+      "frame": "06-0027.84s.jpg",
+      "lines": [
+        {
+          "text": "Target",
+          "confidence": 0.9593
+        },
+        {
+          "text": "Break",
+          "confidence": 0.9698
+        },
+        {
+          "text": "ley",
+          "confidence": 0.9595
+        },
+        {
+          "text": "2 valley",
+          "confidence": 0.96
+        },
+        {
+          "text": "00",
+          "confidence": 0.9635
+        },
+        {
+          "text": "ID",
+          "confidence": 0.648
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.9599
+        },
+        {
+          "text": "¥",
+          "confidence": 0.6292
+        },
+        {
+          "text": "STOP-LOSS",
+          "confidence": 0.9188
+        }
+      ]
+    },
+    {
+      "seconds": 32.48,
+      "frame": "07-0032.48s.jpg",
+      "lines": [
+        {
+          "text": "alley",
+          "confidence": 0.9237
+        },
+        {
+          "text": "RG",
+          "confidence": 0.9701
+        },
+        {
+          "text": "|",
+          "confidence": 0.8685
+        },
+        {
+          "text": "og",
+          "confidence": 0.7249
+        }
+      ]
+    }
+  ]
+}

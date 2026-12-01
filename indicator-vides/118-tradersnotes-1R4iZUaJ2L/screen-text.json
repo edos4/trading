@@ -1,0 +1,163 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "y",
+          "confidence": 0.6301
+        },
+        {
+          "text": "alle",
+          "confidence": 0.5717
+        },
+        {
+          "text": "\\",
+          "confidence": 0.7286
+        },
+        {
+          "text": "\"|",
+          "confidence": 0.6165
+        }
+      ]
+    },
+    {
+      "seconds": 3.3,
+      "frame": "01-0003.30s.jpg",
+      "lines": [
+        {
+          "text": "i",
+          "confidence": 0.6563
+        }
+      ]
+    },
+    {
+      "seconds": 6.6,
+      "frame": "02-0006.60s.jpg",
+      "lines": [
+        {
+          "text": "My",
+          "confidence": 0.6035
+        },
+        {
+          "text": "i",
+          "confidence": 0.9065
+        }
+      ]
+    },
+    {
+      "seconds": 9.91,
+      "frame": "03-0009.91s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 13.21,
+      "frame": "04-0013.21s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 16.51,
+      "frame": "05-0016.51s.jpg",
+      "lines": [
+        {
+          "text": "By",
+          "confidence": 0.7317
+        },
+        {
+          "text": "G2 | g 2 |) 9",
+          "confidence": 0.6733
+        },
+        {
+          "text": "als Sy ay jl",
+          "confidence": 0.6114
+        },
+        {
+          "text": "Caml | ~ aw a",
+          "confidence": 0.7844
+        },
+        {
+          "text": "ons E-",
+          "confidence": 0.5945
+        },
+        {
+          "text": "gl P",
+          "confidence": 0.7296
+        },
+        {
+          "text": "(P",
+          "confidence": 0.9263
+        },
+        {
+          "text": "al F",
+          "confidence": 0.5902
+        },
+        {
+          "text": "ald) a5 (0G) P dab |",
+          "confidence": 0.7023
+        },
+        {
+          "text": "9999 - E",
+          "confidence": 0.6187
+        },
+        {
+          "text": "Y - E",
+          "confidence": 0.6955
+        },
+        {
+          "text": "cbse",
+          "confidence": 0.5573
+        }
+      ]
+    },
+    {
+      "seconds": 19.81,
+      "frame": "06-0019.81s.jpg",
+      "lines": [
+        {
+          "text": "3",
+          "confidence": 0.7291
+        },
+        {
+          "text": "Target",
+          "confidence": 0.9633
+        },
+        {
+          "text": "|",
+          "confidence": 0.5962
+        }
+      ]
+    },
+    {
+      "seconds": 23.12,
+      "frame": "07-0023.12s.jpg",
+      "lines": [
+        {
+          "text": "Sad yi",
+          "confidence": 0.5844
+        },
+        {
+          "text": "Target",
+          "confidence": 0.9646
+        },
+        {
+          "text": "|",
+          "confidence": 0.9234
+        },
+        {
+          "text": "|",
+          "confidence": 0.6538
+        },
+        {
+          "text": "|",
+          "confidence": 0.9029
+        },
+        {
+          "text": "StopLoss",
+          "confidence": 0.9269
+        }
+      ]
+    }
+  ]
+}

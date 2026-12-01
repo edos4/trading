@@ -1,0 +1,401 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "REMOVE EVERY INDICATOR",
+          "confidence": 0.9465
+        },
+        {
+          "text": "OFF YOUR CHARTS",
+          "confidence": 0.9649
+        },
+        {
+          "text": "EXCEPT for these 2, let’s break down",
+          "confidence": 0.9508
+        },
+        {
+          "text": "i",
+          "confidence": 0.7321
+        },
+        {
+          "text": "t",
+          "confidence": 0.611
+        },
+        {
+          "text": "t",
+          "confidence": 0.7204
+        },
+        {
+          "text": "|",
+          "confidence": 0.8796
+        },
+        {
+          "text": "I",
+          "confidence": 0.6853
+        },
+        {
+          "text": "iI",
+          "confidence": 0.6059
+        }
+      ]
+    },
+    {
+      "seconds": 5.75,
+      "frame": "01-0005.75s.jpg",
+      "lines": [
+        {
+          "text": "BUT",
+          "confidence": 0.9653
+        },
+        {
+          "text": "“a",
+          "confidence": 0.5562
+        }
+      ]
+    },
+    {
+      "seconds": 11.5,
+      "frame": "02-0011.50s.jpg",
+      "lines": [
+        {
+          "text": "SO",
+          "confidence": 0.9283
+        },
+        {
+          "text": "FIB",
+          "confidence": 0.9152
+        },
+        {
+          "text": "BANDS",
+          "confidence": 0.9564
+        },
+        {
+          "text": "SMAs",
+          "confidence": 0.9219
+        },
+        {
+          "text": "MACD",
+          "confidence": 0.914
+        },
+        {
+          "text": "RSI",
+          "confidence": 0.9571
+        },
+        {
+          "text": "~",
+          "confidence": 0.8744
+        }
+      ]
+    },
+    {
+      "seconds": 17.25,
+      "frame": "03-0017.25s.jpg",
+      "lines": [
+        {
+          "text": "FIB",
+          "confidence": 0.9157
+        },
+        {
+          "text": "BANDS",
+          "confidence": 0.9595
+        },
+        {
+          "text": "SMAs",
+          "confidence": 0.9274
+        },
+        {
+          "text": "1",
+          "confidence": 0.5897
+        },
+        {
+          "text": "MACD",
+          "confidence": 0.9261
+        },
+        {
+          "text": "MACD",
+          "confidence": 0.9135
+        }
+      ]
+    },
+    {
+      "seconds": 23.0,
+      "frame": "04-0023.00s.jpg",
+      "lines": [
+        {
+          "text": "—",
+          "confidence": 0.7512
+        },
+        {
+          "text": "0.000",
+          "confidence": 0.9612
+        },
+        {
+          "text": "LOWER BAND",
+          "confidence": 0.963
+        },
+        {
+          "text": "0.382",
+          "confidence": 0.9584
+        },
+        {
+          "text": "0.500",
+          "confidence": 0.9623
+        },
+        {
+          "text": "ZONE 50-61.8%",
+          "confidence": 0.9103
+        },
+        {
+          "text": "0.618",
+          "confidence": 0.9562
+        },
+        {
+          "text": "0.786",
+          "confidence": 0.9657
+        },
+        {
+          "text": "1.000",
+          "confidence": 0.9521
+        }
+      ]
+    },
+    {
+      "seconds": 28.75,
+      "frame": "05-0028.75s.jpg",
+      "lines": [
+        {
+          "text": "DAILY CHART",
+          "confidence": 0.9605
+        },
+        {
+          "text": "iff",
+          "confidence": 0.5866
+        },
+        {
+          "text": "20",
+          "confidence": 0.9686
+        },
+        {
+          "text": "200",
+          "confidence": 0.9698
+        },
+        {
+          "text": "HELD",
+          "confidence": 0.9602
+        },
+        {
+          "text": "RECLAIMED",
+          "confidence": 0.96
+        }
+      ]
+    },
+    {
+      "seconds": 34.5,
+      "frame": "06-0034.50s.jpg",
+      "lines": [
+        {
+          "text": "ND ONE IS",
+          "confidence": 0.9392
+        },
+        {
+          "text": "\\'",
+          "confidence": 0.5683
+        }
+      ]
+    },
+    {
+      "seconds": 40.25,
+      "frame": "07-0040.25s.jpg",
+      "lines": [
+        {
+          "text": "WHEN BENEATH",
+          "confidence": 0.9481
+        },
+        {
+          "text": "© --- vwap",
+          "confidence": 0.8852
+        },
+        {
+          "text": "||",
+          "confidence": 0.6972
+        },
+        {
+          "text": "i",
+          "confidence": 0.7323
+        },
+        {
+          "text": "iI",
+          "confidence": 0.5845
+        }
+      ]
+    },
+    {
+      "seconds": 46.0,
+      "frame": "08-0046.00s.jpg",
+      "lines": [
+        {
+          "text": "NUMBER TWO",
+          "confidence": 0.9612
+        },
+        {
+          "text": "© --- vwap",
+          "confidence": 0.8943
+        },
+        {
+          "text": "\\'",
+          "confidence": 0.6675
+        },
+        {
+          "text": "t",
+          "confidence": 0.8396
+        },
+        {
+          "text": "it",
+          "confidence": 0.6092
+        }
+      ]
+    },
+    {
+      "seconds": 51.75,
+      "frame": "09-0051.75s.jpg",
+      "lines": [
+        {
+          "text": "Sy,",
+          "confidence": 0.5931
+        },
+        {
+          "text": "WANT TO LOOK",
+          "confidence": 0.9519
+        },
+        {
+          "text": "WAI",
+          "confidence": 0.5926
+        },
+        {
+          "text": "=",
+          "confidence": 0.71
+        }
+      ]
+    },
+    {
+      "seconds": 57.5,
+      "frame": "10-0057.50s.jpg",
+      "lines": [
+        {
+          "text": "BECAUSE ALMOST",
+          "confidence": 0.9384
+        },
+        {
+          "text": "\\'",
+          "confidence": 0.7975
+        },
+        {
+          "text": "\\'",
+          "confidence": 0.7533
+        },
+        {
+          "text": "\\'",
+          "confidence": 0.8054
+        },
+        {
+          "text": "----",
+          "confidence": 0.671
+        },
+        {
+          "text": "\\'",
+          "confidence": 0.666
+        },
+        {
+          "text": "\\'",
+          "confidence": 0.8881
+        }
+      ]
+    },
+    {
+      "seconds": 63.25,
+      "frame": "11-0063.25s.jpg",
+      "lines": [
+        {
+          "text": "Is",
+          "confidence": 0.7578
+        },
+        {
+          "text": "© --- vwap",
+          "confidence": 0.8646
+        },
+        {
+          "text": "© =",
+          "confidence": 0.8881
+        },
+        {
+          "text": "iI",
+          "confidence": 0.6045
+        }
+      ]
+    },
+    {
+      "seconds": 69.0,
+      "frame": "12-0069.00s.jpg",
+      "lines": [
+        {
+          "text": "EN TO’GET OUT",
+          "confidence": 0.844
+        },
+        {
+          "text": "AND wi",
+          "confidence": 0.7616
+        },
+        {
+          "text": "© --- vwap",
+          "confidence": 0.8808
+        },
+        {
+          "text": "© =",
+          "confidence": 0.8981
+        },
+        {
+          "text": "iI",
+          "confidence": 0.6199
+        },
+        {
+          "text": "i",
+          "confidence": 0.6411
+        }
+      ]
+    },
+    {
+      "seconds": 74.75,
+      "frame": "13-0074.75s.jpg",
+      "lines": [
+        {
+          "text": "MOMENTUM",
+          "confidence": 0.6422
+        },
+        {
+          "text": "MORNING",
+          "confidence": 0.9613
+        },
+        {
+          "text": "VWAP",
+          "confidence": 0.9086
+        },
+        {
+          "text": "© =",
+          "confidence": 0.9023
+        },
+        {
+          "text": "\\'",
+          "confidence": 0.7252
+        },
+        {
+          "text": "<>",
+          "confidence": 0.6116
+        }
+      ]
+    }
+  ]
+}

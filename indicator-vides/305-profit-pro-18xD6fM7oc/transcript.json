@@ -1,0 +1,38 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:27:42.369246+00:00",
+  "language": "ko",
+  "language_probability": 0.7751147150993347,
+  "duration": 12.885625,
+  "segments": [
+    {
+      "start": 0.82,
+      "end": 4.42,
+      "text": "오르세옷",
+      "avg_logprob": -0.864,
+      "no_speech_prob": 0.228
+    },
+    {
+      "start": 6.42,
+      "end": 8.96,
+      "text": "오르세옷",
+      "avg_logprob": -0.864,
+      "no_speech_prob": 0.228
+    },
+    {
+      "start": 8.96,
+      "end": 11.1,
+      "text": "오르세옷",
+      "avg_logprob": -0.864,
+      "no_speech_prob": 0.228
+    },
+    {
+      "start": 11.1,
+      "end": 13.1,
+      "text": "오르세옷",
+      "avg_logprob": -0.864,
+      "no_speech_prob": 0.228
+    }
+  ]
+}

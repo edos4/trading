@@ -1,0 +1,31 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:27:31.147291+00:00",
+  "language": "en",
+  "language_probability": 0.8044672608375549,
+  "duration": 15.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.26,
+      "text": "Don't tell your dreams wanna see you down",
+      "avg_logprob": -0.359,
+      "no_speech_prob": 0.436
+    },
+    {
+      "start": 7.26,
+      "end": 10.79,
+      "text": "Don't make a sound",
+      "avg_logprob": -0.359,
+      "no_speech_prob": 0.436
+    },
+    {
+      "start": 10.79,
+      "end": 14.79,
+      "text": "Let your success be what shakes the ground",
+      "avg_logprob": -0.359,
+      "no_speech_prob": 0.436
+    }
+  ]
+}

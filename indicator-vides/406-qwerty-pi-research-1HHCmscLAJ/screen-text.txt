@@ -1,0 +1,339 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+OF
+ENTRY
+ENTRY
+Spider
+ftw
+When 10 EMA
+When 8 EMA
+EMA above
+crosses above il
+i
+i
+EXIT
+EXIT
+I
+il
+When 10 EMA
+When 8 EMA
+crosses below
+crosses below
+50 EMA
+21EMA
+20 & 50 EMA
+ENTRY
+ENTRY
+When 10 EMA
+When 20 EMA
+50 EMA or
+crosses above
+5
+crosses above
+price is trading
+above 100 EMA
+EXIT
+ll
+EXIT
+When 10 EMA
+When 20 EMA
+crosses below
+crosses below
+5
+1
+a
+NX
+Y
+
+[2.12s frame 01-0002.12s.jpg]
+AE
+OF E EMA’S
+ENTRY
+ENTRY
+Spider
+When 10 EMA
+When 8 EMA
+4 Software
+above
+21
+crosses above
+I
+in
+EXIT
+EXIT
+When 10 EMA
+When 8 EMA
+crosses below
+crosses below
+50 EMA
+21EMA
+ENTRY
+ENTRY
+When 10 EMA
+When 20 EMA
+crosses above
+crosses above
+il
+50 EMA or
+i
+5
+above 100 EMA
+price is trading
+EXIT
+EXIT
+When 10 EMA
+al
+When 20 EMA
+crosses below
+crosses below
+5
+—
+Y
+
+[4.24s frame 02-0004.24s.jpg]
+iil!
+EMA’S
+ENTRY
+ENTRY
+Spiders
+When 10 EMA
+When 8 EMA
+Software|
+above
+21
+crosses above
+fis’
+EXIT
+EXIT
+When 10 EMA
+When 8 EMA
+crosses below
+crosses below
+50 EMA
+21EMA
+ENTRY
+ENTRY
+When 10 EMA
+When 20 EMA
+crosses above
+50 EMA or
+above 100 EMA
+price is trading
+crosses above i!
+He
+1
+EXIT
+EXIT
+When 10 EMA
+ail
+When 20 EMA
+crosses below
+crosses below
+5
+Y
+
+[6.36s frame 03-0006.36s.jpg]
+OF
+ENTRY
+ENTRY
+Spider
+When 10 EMA
+ol a
+When 8 EMA
+Software|
+above
+21
+crosses above
+fis’
+EXIT
+EXIT
+When 10 EMA
+When 8 EMA
+crosses below
+crosses below
+50 EMA
+21EMA
+ENTRY
+ENTRY
+When 10 EMA
+When 20 EMA
+crosses above
+
+[8.49s frame 04-0008.49s.jpg]
+OF
+ENTRY
+ENTRY
+Spider
+When 10 EMA
+ol
+When 8 EMA
+Software|
+above
+21
+crosses above
+fis’
+EXIT
+EXIT
+When 10 EMA
+When 8 EMA
+crosses below
+crosses below
+50 EMA
+21EMA
+ENTRY
+ENTRY
+When 10 EMA
+When 20 EMA
+crosses above
+50 EMA or
+i
+above 100 EMA
+price is trading
+w
+crosses above i!
+He
+\
+1
+EXIT
+EXIT
+When 10 EMA
+ll
+When 20 EMA
+crosses below
+crosses below
+50 EMA
+5
+|
+Y
+
+[10.61s frame 05-0010.61s.jpg]
+OF
+ENTRY
+ENTRY
+Spiders
+When 10 EMA
+When 8 EMA
+i} Software|
+cre above
+crosses above
+21
+fis’
+EXIT
+EXIT
+When 10 EMA
+When 8 EMA
+crosses below
+crosses below
+50 EMA
+21EMA
+ENTRY
+ENTRY
+When 10 EMA
+When 20 EMA
+50 EMA or
+crosses above
+price is trading
+uf’
+crosses above i
+above 100 EMA
+He
+\
+EXIT
+ll
+EXIT
+When 10 EMA
+When 20 EMA
+crosses below
+crosses below
+5
+| Li
+
+[12.73s frame 06-0012.73s.jpg]
+OF
+ENTRY
+ENTRY
+When 10 EMA
+When 8 EMA
+Software|
+cre above
+21
+crosses above
+fis’
+EXIT
+EXIT
+When 10 EMA
+When 8 EMA
+crosses below
+crosses below
+50 EMA
+21EMA
+ENTRY
+ENTRY
+When 10 EMA
+When 20 EMA
+crosses above
+50 EMA or
+i
+above 100 EMA
+price is trading
+w
+crosses above i'
+He
+\
+1
+EXIT
+EXIT
+When 10 EMA
+When 20 EMA
+crosses below
+crosses below
+50 EMA
+5
+|
+Y
+
+[14.85s frame 07-0014.85s.jpg]
+OF
+ENTRY
+ENTRY
+When 10 EMA
+ol a
+When 8 EMA
+i} Software|
+cre above
+21
+crosses above
+fis’
+EXIT
+EXIT
+When 10 EMA
+When 8 EMA
+crosses below
+crosses below
+50 EMA
+21EMA
+ENTRY
+ENTRY
+When 10 EMA
+When 20 EMA
+crosses above
+50 EMA or
+i
+above 100 EMA
+price is trading
+w
+crosses above i'
+He
+\
+1
+EXIT
+EXIT
+When 10 EMA
+When 20 EMA
+crosses below
+crosses below
+50 EMA
+5
+|
+Y

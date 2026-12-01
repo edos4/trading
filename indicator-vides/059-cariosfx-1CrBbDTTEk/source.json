@@ -1,0 +1,24 @@
+{
+  "index": 59,
+  "creator": "CariosFx",
+  "url": "https://www.facebook.com/share/r/1CrBbDTTEk/",
+  "group": "8:42 AM (9)",
+  "directory": "059-cariosfx-1CrBbDTTEk",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:00:06.725440+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 1004251,
+    "sha256": "d601b6cce4a3b66611c2f88503534b9017b0c615287840339e86fccca6342ec1",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:00:11.034790+00:00"
+  },
+  "title": "1.8K views · 316 reactions | #forex #cariofx #viral #trading #smc | CariosFx",
+  "video_id": "1635503188208291",
+  "duration": 29.233,
+  "resolved_url": "https://m.facebook.com/watch/?v=1635503188208291&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.248462+00:00",
+  "review_method": "manual synthesis of complete short transcript and direct inspection of all eight timestamped chart samples"
+}

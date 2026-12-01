@@ -1,0 +1,76 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0005.44] This trading strategy I'm about to show you turned me into a consistent, profitable trader.
+[0005.44–0011.28] And the best part? It is simple. Works in almost every single market, and it takes less than 30
+[0011.28–0017.20] minutes from start to finish. Let's get straight into it. A common mistake I see among beginner
+[0017.20–0022.80] traders is trying to catch the exact top or bottom of every move. Sure, it feels great
+[0022.80–0027.84] when it works. But you don't need to catch the whole move to make money in trading.
+[0027.84–0033.28] In this strategy, our goal is simple. Capture small, consistent pieces of a trend.
+[0033.84–0038.88] And it all starts with rule number one, which is to determine if the market is trending.
+[0038.88–0045.12] Here's how to spot a trend. An uptrend happens when the price makes higher highs and higher lows.
+[0045.12–0049.04] A downtrend happens when the price makes lower highs and lower lows.
+[0049.68–0054.80] We only trade when there's a clear direction, not when the price is moving sideways or choppy.
+[0054.80–0060.68] Once you've spotted a clear direction, we move to the next step, and this one filters
+[0060.68–0063.36] out 80% of bad trades.
+[0063.36–0067.84] Now that you've identified the trend visually, let's add a simple confirmation.
+[0067.84–0073.16] We're going to use the 200 EMA, one of the most reliable indicators for spotting trend
+[0073.16–0074.16] direction.
+[0074.16–0075.56] Here's how to add it.
+[0075.56–0080.80] On Trading View, click on Indicators, search for Moving Average Exponential, and add
+[0080.80–0082.20] it to your chart.
+[0082.20–0088.08] Go to settings, inputs, change the length to 200 and click OK.
+[0088.08–0090.32] Now here's how we use it.
+[0090.32–0096.24] If the price is above the 200 EMA line, we only look for buy or long positions.
+[0096.24–0102.10] And if the price is below the 200 EMA, we only look for sell or short positions.
+[0102.10–0105.16] This keeps you trading with the trend, not against it.
+[0105.16–0110.16] And trust me, that one filter alone will save you from a ton of fake setups.
+[0110.16–0115.14] Now that you know the trend and you've confirmed it with the 200 EMA, it's time to pinpoint
+[0115.14–0119.64] your entry using one of my favorite tools, the MACD indicator.
+[0119.64–0125.66] To add it, go to the Indicators tab, search for MACD and add it to your chart.
+[0125.66–0127.78] You don't need to change any settings.
+[0127.78–0130.90] The default setup works perfectly for this strategy.
+[0130.90–0134.14] Now, here's a quick breakdown of how it works.
+[0134.14–0139.58] The MACD Moving Average Convergence Divergence tracks the relationship between two moving
+[0139.58–0147.10] averages to show trend momentum and potential buy or sell signals. It's made up of 4 components.
+[0147.10–0153.10] The MACD line, which is the blue line, a faster moving average, usually 12 period.
+[0153.66–0159.50] The signal line, which is the orange line, a slower moving average, usually 26 period.
+[0160.06–0164.94] Next, we have the histogram, which shows the difference between the two lines. It helps
+[0164.94–0171.82] visualize momentum. And finally, the zero line, the midpoint that separates bullish and bearish
+[0171.82–0178.62] momentum. What we're looking for here is a MACD crossover. When the MACD line crosses above the
+[0178.62–0184.14] signal line, it's a bullish signal. When the MACD line crosses below the signal line, it's a
+[0184.14–0189.98] bearish signal. Those might sound like a lot, but don't worry. Once you see it in action,
+[0189.98–0191.58] it will all click.
+[0191.58–0195.74] So let's jump into a real chart and I'll show you exactly how to apply this step by
+[0195.74–0199.50] step from spotting the trend to taking the entry.
+[0199.50–0205.26] Price is forming higher highs and higher lows, so we can clearly see that we're in an uptrend.
+[0205.26–0212.10] The price is above the 200 EMA, which means we're only looking for buy or long positions.
+[0212.10–0216.10] Now for rule number 3, the MACD confirmation.
+[0216.10–0222.26] spot a bullish MACD crossover happening below the zero line. That's our signal to enter a trade.
+[0222.82–0227.78] We take a long position, place the stop-loss just below the recent swing low,
+[0227.78–0233.38] and set our take profit at two times the stop-loss distance. That's a 2R setup.
+[0233.94–0239.94] Now let's look at another example. Again, prices printing higher highs and higher lows,
+[0239.94–0246.18] so we're still in an uptrend. Price is above the 200 EMA, confirming we're only interested in
+[0246.18–0252.42] long positions. Then we spot a bullish MACD crossover. But notice it's happening above the
+[0252.42–0257.70] zero line. That's a red flag. According to our rules, we only take longs when the MACD
+[0257.70–0263.30] crossover happens below the zero line, so we skip this one, and wait. A bit later,
+[0263.30–0268.50] another bullish crossover appears and this time it's below the zero line. Perfect setup.
+[0268.50–0273.14] All conditions align, so we enter long, set the stop loss below the recent low,
+[0273.14–0278.82] and aim for a 2R take profit. So, as you can see, the strategy worked exactly the way we
+[0278.82–0284.66] wanted it to, but we can still make this strategy even better. By adding one more confirmation
+[0284.66–0289.46] to take this setup to the next level, something that filters out fake signals.
+[0289.46–0294.58] We simply add a 20 EMA to the chart and watch how the price reacts around that line.
+[0294.58–0295.58] line.
+[0295.58–0298.50] This becomes our final confirmation.
+[0298.50–0299.94] It's super simple.
+[0299.94–0304.56] When the price is above the 20 EMA line, it confirms an uptrend.
+[0304.56–0309.86] When the price is below the 20 exponential moving average, it confirms a downtrend.
+[0309.86–0314.34] Now, let me show you one of my recent trades and walk you through all four rules step
+[0314.34–0315.78] by step.
+[0315.78–0320.98] Price is forming lower highs and lower lows, which means we're clearly in a downtrend.
+[0320.98–0325.86] is also below the 200 EMA, so we're only looking for short setups.
+[0325.86–0330.50] Next, the MACD shows a bearish crossover above the zero line.
+[0330.50–0333.60] That's our third confirmation to look for sells.
+[0333.60–0339.82] And finally, a candle closes below the 20 EMA, showing sellers are gaining strength.
+[0339.82–0341.30] That's our entry signal.
+[0341.30–0346.30] So I took a short position, placed my stop-loss just above the recent high, and targeted
+[0346.30–0352.86] two times my risk for take profit. A clean, confident 2R trade. So now, you've got a strategy
+[0352.86–0357.26] that's simple, powerful, and repeatable, even if you're just getting started.

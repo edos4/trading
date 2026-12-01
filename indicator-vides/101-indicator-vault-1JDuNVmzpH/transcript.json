@@ -1,0 +1,73 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:06:16.848984+00:00",
+  "language": "en",
+  "language_probability": 0.9998350143432617,
+  "duration": 40.3548125,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.16,
+      "text": "Even a few bars earlier makes a big difference when you're a trend trader.",
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 4.16,
+      "end": 8.08,
+      "text": "This trend focus indicator could turn a late entry into a safe exit",
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 8.08,
+      "end": 10.88,
+      "text": "and recognize the new trend from its beginning.",
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 10.88,
+      "end": 15.76,
+      "text": "Because lag and noise get eliminated, your chart runs smoothly with timely alerts the",
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 15.76,
+      "end": 19.84,
+      "text": "moment a trend shifts. Compared to a moving average crossover,",
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 19.84,
+      "end": 23.04,
+      "text": "a trend focus entry is three to seven candles in advance.",
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 23.84,
+      "end": 27.92,
+      "text": "Even a choppy chart will become tradable as this indicator turns on.",
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 27.92,
+      "end": 34.16,
+      "text": "Try Trend Focus now for new trend alerts with better timing, powerful trend direction filter,",
+      "avg_logprob": -0.173,
+      "no_speech_prob": 0.046
+    },
+    {
+      "start": 34.72,
+      "end": 40.16,
+      "text": "extra confirmation for other indicators. Click the link in our bio for more.",
+      "avg_logprob": -0.173,
+      "no_speech_prob": 0.046
+    }
+  ]
+}

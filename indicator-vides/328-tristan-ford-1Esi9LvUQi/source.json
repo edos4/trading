@@ -1,0 +1,24 @@
+{
+  "index": 328,
+  "creator": "Tristan Ford",
+  "url": "https://www.facebook.com/share/r/1Esi9LvUQi/",
+  "group": "9:11 AM (15)",
+  "directory": "328-tristan-ford-1Esi9LvUQi",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:16:24.815233+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 2716574,
+    "sha256": "5b3524f9bf0030b509c7a2c826791ab516e5431cc3c9b30d6bc3b76d4754c4ae",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:16:29.465157+00:00"
+  },
+  "title": "78K views · 752 reactions | Can't Find Good Entries? Watch This 👇 #trading #daytrading #trendlines #chartanalysis | Tristan Ford",
+  "video_id": "1010201471936479",
+  "duration": 30.37,
+  "resolved_url": "https://m.facebook.com/watch/?v=1010201471936479&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.323958+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

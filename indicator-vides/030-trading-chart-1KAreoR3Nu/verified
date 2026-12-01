@@ -1,0 +1,16 @@
+{
+  "status": "verified",
+  "reviewed_at": "2026-11-16T06:33:45.095468+08:00",
+  "scope": "Writeup fidelity to the available local video evidence; not strategy validation or integration approval.",
+  "video_sha256": "e18448ec58172b65c9d0064206951b7d038f0a464ff7fe38be3c2ad42fe10455",
+  "writeup_sha256": "18d89086c4e93d46de500ba09d790ae887f2e4144d0b91889e0f45ef1466fe66",
+  "evidence": [
+    "video.mp4",
+    "transcript.txt",
+    "frames/index.json",
+    "frames/contact-sheet.jpg",
+    "video.description"
+  ],
+  "method": "Compared the source-specific writeup with the complete saved speech transcript/caption and directly inspected timestamped video frames. Machine transcription uncertainty and missing strategy rules remain explicit.",
+  "review_notes": "Made the 33 exit threshold explicitly unconfirmed: two ASR passes agree, but visible chart evidence does not corroborate the numerical level. Do not implement it as a confirmed constant."
+}

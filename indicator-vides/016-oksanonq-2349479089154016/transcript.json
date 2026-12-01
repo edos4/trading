@@ -1,0 +1,171 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T12:55:16.565491+00:00",
+  "language": "en",
+  "language_probability": 0.9976931214332581,
+  "duration": 48.1799375,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.48,
+      "text": "If you don't know how to find liquidity, just do this.",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.174
+    },
+    {
+      "start": 2.48,
+      "end": 4.8,
+      "text": "It's two simple steps that I use every single day.",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.174
+    },
+    {
+      "start": 4.8,
+      "end": 7.2,
+      "text": "That way I can make sure I'm never wrong on market direction.",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.174
+    },
+    {
+      "start": 7.2,
+      "end": 9.04,
+      "text": "I'm going to show you those two steps right now.",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.174
+    },
+    {
+      "start": 9.04,
+      "end": 11.04,
+      "text": "Step one, trading view, indicators tab.",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.174
+    },
+    {
+      "start": 11.04,
+      "end": 12.0,
+      "text": "Yes, it's free.",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.174
+    },
+    {
+      "start": 12.0,
+      "end": 14.4,
+      "text": "Now search session liquidity by infinity trading.",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.174
+    },
+    {
+      "start": 14.4,
+      "end": 15.68,
+      "text": "After you've added that to your chart,",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.174
+    },
+    {
+      "start": 15.68,
+      "end": 19.2,
+      "text": "go to the settings and make sure Asia, Europe, and New York sessions are all enabled.",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.174
+    },
+    {
+      "start": 19.2,
+      "end": 20.24,
+      "text": "Now when you look at your chart,",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.174
+    },
+    {
+      "start": 20.24,
+      "end": 22.64,
+      "text": "you'll see all of the different session liquidities labeled.",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.174
+    },
+    {
+      "start": 22.64,
+      "end": 23.2,
+      "text": "Now what?",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.174
+    },
+    {
+      "start": 23.2,
+      "end": 24.96,
+      "text": "Watch for a sweep on one of these levels",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.174
+    },
+    {
+      "start": 24.96,
+      "end": 26.72,
+      "text": "and wait for the market to show a reaction.",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.174
+    },
+    {
+      "start": 26.72,
+      "end": 28.64,
+      "text": "The next step is pure chart analysis.",
+      "avg_logprob": -0.093,
+      "no_speech_prob": 0.174
+    },
+    {
+      "start": 28.64,
+      "end": 32.26,
+      "text": "Go to the 5 minute, 15 minute, 30 minute, or hourly timeframe.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.066
+    },
+    {
+      "start": 32.26,
+      "end": 35.88,
+      "text": "Zoom out and look to the left for obvious swing points that we've once bounced or rejected",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.066
+    },
+    {
+      "start": 35.88,
+      "end": 36.88,
+      "text": "from before.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.066
+    },
+    {
+      "start": 36.88,
+      "end": 40.88,
+      "text": "Mark out these levels, wait for a sweep, then I'm just gonna wait for my 85% win rate trade",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.066
+    },
+    {
+      "start": 40.88,
+      "end": 41.88,
+      "text": "setup to appear.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.066
+    },
+    {
+      "start": 41.88,
+      "end": 44.76,
+      "text": "I didn't talk about the setup in this video, but I still have this free guide that I made",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.066
+    },
+    {
+      "start": 44.76,
+      "end": 45.76,
+      "text": "just for you.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.066
+    },
+    {
+      "start": 45.76,
+      "end": 48.16,
+      "text": "So if you want that guide, comment PDF and I'll DM it to you right now.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.066
+    }
+  ]
+}

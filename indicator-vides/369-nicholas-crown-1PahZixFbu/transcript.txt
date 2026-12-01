@@ -1,0 +1,63 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0001.96] I wish I knew this when I just started trading,
+[0001.96–0004.68] but price is a lagging indicator,
+[0004.68–0007.64] and it's positioning data that really matters.
+[0007.64–0008.48] Let me explain.
+[0008.48–0010.04] And it's not just one source,
+[0010.04–0012.48] it's three sources of positioning data
+[0012.48–0014.84] that traders use to get ahead of every move.
+[0014.84–0016.12] And if you master these three,
+[0016.12–0018.36] you can literally operate like a hedge fund.
+[0018.36–0020.76] The first is the CFTC cot,
+[0020.76–0022.80] and that stands for the commitment of traders.
+[0022.80–0024.52] I'll drop a screenshot right here so you can see it.
+[0024.52–0028.20] The cot is published every single Friday at 3.30 p.m.
+[0028.20–0029.56] It's free, and it's public.
+[0029.56–0034.08] And most importantly, it covers $20 trillion in futures.
+[0034.08–0036.84] And this is everything from agricultural commodities
+[0036.84–0039.36] to net gas, to crude oil, metals,
+[0039.36–0042.64] and most importantly, the E-mini SMP future contract.
+[0042.64–0045.24] The CFTC cot does a really great job
+[0045.24–0047.60] of telling you when a position is getting crowded
+[0047.60–0049.12] or still has room to run.
+[0049.12–0051.48] Number two is prime brokerage data.
+[0051.48–0053.16] Goldman Sachs prime brokerage data
+[0053.16–0054.64] is like the holy grail.
+[0054.64–0058.64] Here, Goldman tracks every hedge fund book they finance.
+[0058.64–0061.44] And this covers gross exposure, net exposure,
+[0061.44–0063.16] and even sector tilts.
+[0063.16–0064.68] So this thing gets pretty granular.
+[0064.68–0066.64] And this isn't just some cheesy survey
+[0066.64–0068.20] they send to hedge fund managers.
+[0068.20–0070.00] This is the actual data.
+[0070.00–0073.58] And this data goes out to Goldman's institutional clients
+[0073.58–0075.16] and it occasionally gets leaked.
+[0075.16–0078.00] If you have several banks prime brokerage data
+[0078.00–0080.76] in your hands, you can spot a short squeeze
+[0080.76–0081.88] from a mile away.
+[0081.88–0083.92] Number three is dealer gamma.
+[0083.92–0086.68] And this is the most important real time data.
+[0086.68–0087.72] You have to keep in mind,
+[0087.72–0090.08] Options dealers have the other side
+[0090.08–0093.16] of every single institutional and retail trade.
+[0093.16–0095.36] So when dealers are short gamma,
+[0095.36–0097.68] moves can get, well, exaggerated,
+[0097.68–0099.90] as dealers often join a rally
+[0099.90–0102.00] or keep selling into a falling market.
+[0102.00–0104.08] And when dealers are long gamma,
+[0104.08–0105.80] moves are suppressed
+[0105.80–0107.72] and gamma buildup can act like a magnet,
+[0107.72–0110.60] as dealers buy dips and sell rallies.
+[0110.60–0113.92] Positive gamma levels are the actual support
+[0113.92–0115.96] and resistance in the market,
+[0115.96–0118.36] not hand-drawn trend lines.
+[0118.36–0119.92] Now, in order for all this to be useful,
+[0119.92–0122.64] you have to compile all this data together.
+[0122.64–0124.96] In isolation, these data points can be noise.
+[0124.96–0127.60] Now, the CFTC data, you can pull that yourself,
+[0127.60–0128.90] but for everything else,
+[0128.90–0131.52] I roll it into the crown macro letter
+[0131.52–0133.96] so you have a composite picture of positioning.
+[0133.96–0136.36] This is how I can help you stay ahead of the next move.
+[0136.36–0137.84] If you wanna get it in your inbox,
+[0137.84–0140.44] just comment letter below and I'll send you the link.

@@ -1,0 +1,205 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+SKIP
+USE
+MOVING AVERAGÉS?
+SPIROGRAPH
+
+[5.58s frame 01-0005.58s.jpg]
+SKIP
+USE
+MY FAVORITES
+FWM,
+SPIROGRAPH
+
+[11.16s frame 02-0011.16s.jpg]
+SKIP
+USE
+I WOULD SKIP
+Crossovers
+False signals
+Profitable
+entry points
+Histogram+
+Histogram-
+Signal line
+MACD
+
+[16.73s frame 03-0016.73s.jpg]
+SKIP
+USE
+EXHAUSTION
+rWM
+SPIROGRAPH
+
+[22.31s frame 04-0022.31s.jpg]
+SKIP
+USE
+IG
+PROFILES
+SPIROGRAPH
+
+[27.89s frame 05-0027.89s.jpg]
+SKIP
+USE
+VOLUME SPIKES?
+SPIROGRAPH
+www.incrediblecharts.com
+50.00
+48.00
+46.00
+44.00
+42.00
+40.00
+38.00
+36.00
+84.00
+32.00
+30.00
+20.00
+12Mar99
+13Har39
+26Mar39
+05/pr39
+12Apr99
+198pr33
+26Apr99
+03May99
+VOLUME DAILY
+
+[33.47s frame 06-0033.47s.jpg]
+SKIP
+USE
+JUST ATTENTION
+SPIROGRAPH
+
+[39.05s frame 07-0039.05s.jpg]
+SKIP
+USE
+TO GIVE YOU
+SPIROGRAPH
+
+[44.62s frame 08-0044.62s.jpg]
+SKIP
+USE
+IG
+OFAHERETIC
+SPIROGRAPH
+0.85
+0.80
+0.75
+0.70
+Total Put/Call Ratio 4 Week Exponential Moving Average
+bottom
+bottom
+Oct. 1998
+(Bullish)
+bottom
+Sept 2001
+0.65
+0.60
+0.55
+0.50
+0.45
+(Bearish)
+0.40
+0.35
+←Historic March 2000 top
+1.05
+1.00
+Total Put/Call Ratio (Weekly)
+0.85
+0.80
+0.75
+0.70
+0.65
+0.60
+0.50
+0.55
+0.45
+0.40
+0.35
+0.30
+1998
+1999
+2000
+2001
+2002
+
+[50.20s frame 09-0050.20s.jpg]
+SKIP
+USE
+500 STOCKS
+SPIROGRAPH
+
+[55.78s frame 10-0055.78s.jpg]
+SKIP
+ESE
+GREATEST AMOUNT
+SPIROGRAPH
+
+[61.36s frame 11-0061.36s.jpg]
+SKIP
+USE
+LIKE A PUT/CALL
+SPIROGRAPH
+
+[66.94s frame 12-0066.94s.jpg]
+SKIP
+USE
+INSIDE THE S&P
+SPIROGRAPH
+
+[72.52s frame 13-0072.52s.jpg]
+SKIP
+USE
+ANALYSISIS 100%
+SPIROGRAPH
+Technology
+Staples
+Finance
+Finance
+Industrials
+Energy
+Utilities
+Cyclicals
+Basic Materials
+Healthcare
+Successful
+Market Top
+Full Recovery
+Sectors
+Market
+Economy
+Market
+Bull
+Market
+Bear
+Recession
+Early
+Early Recovery
+Late
+Bear
+Market
+Market
+Bottom
+Recession
+
+[78.09s frame 14-0078.09s.jpg]
+SKIP
+USE
+INSIDE OF
+SPIROGRAPH
+
+[83.67s frame 15-0083.67s.jpg]
+SKIP
+USE
+OR BEARISH
+SPIROGRAPH
+
+[89.25s frame 16-0089.25s.jpg]
+SKIP
+USE
+TOIT
+SPIROGRAPH

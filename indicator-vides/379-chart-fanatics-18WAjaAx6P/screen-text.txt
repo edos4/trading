@@ -1,0 +1,92 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+& ChartFanatics
+This Pattern Will Make
+You a Millionaire
+j
+RIGHT HERE
+y)
+|
+NG
+A
+|
+Nal
+
+[3.33s frame 01-0003.33s.jpg]
+This Pattern Will Make
+_ Millionaire
+idingView
+Ya
+|
+|.
+fp
+NG
+
+[6.66s frame 02-0006.66s.jpg]
+ChartFanatics
+This Pattern Will Make
+_ You a Millionaire
+~
+i
+UP TO THE
+\
+|
+|
+/
+a
+
+[9.99s frame 03-0009.99s.jpg]
+ChartFanatics
+This Pattern Will Make
+_ You a Millionaire
+6930.02
+|
+f
+K
+LOWEST LOW
+idingView
+|
+i
+Jy
+
+[13.32s frame 04-0013.32s.jpg]
+& ChartFanatics
+This Pattern Will Make
+You a Millionaire
+li
+“|
+YOU
+wy)
+
+[16.65s frame 05-0016.65s.jpg]
+ChartFanatics
+This Pattern Will Make
+You a Millionaire
+i
+OR YOU COULD
+b
+i
+
+[19.99s frame 06-0019.99s.jpg]
+ChartFanatics
+This Pattern Will Make
+You a Millionaire
+i
+|
+“1
+REALITY
+>
+
+[23.32s frame 07-0023.32s.jpg]
+ChartFanatics
+This Pattern Will Make
+You a Millionaire
+i
++h
+li
+THIS CANDLE.
+| |
+MSA
+—
+\\

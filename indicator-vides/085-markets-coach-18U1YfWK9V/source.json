@@ -1,0 +1,24 @@
+{
+  "index": 85,
+  "creator": "Markets Coach",
+  "url": "https://www.facebook.com/share/r/18U1YfWK9V/",
+  "group": "8:44 AM (14)",
+  "directory": "085-markets-coach-18U1YfWK9V",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:02:23.462564+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 2010192,
+    "sha256": "d97dd8b892dc4b079a49b59bcfaea84691956e679e7a19749e4839b62fcd93c4",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:02:29.227919+00:00"
+  },
+  "title": "The Gartley 222: Dr David Paul's Favourite Entry Pattern",
+  "video_id": "1460121472638206",
+  "duration": 33.167,
+  "resolved_url": "https://m.facebook.com/watch/?v=1460121472638206&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.257090+00:00",
+  "review_method": "manual synthesis of complete machine transcript and the detailed saved caption; historical publication details were not independently researched"
+}

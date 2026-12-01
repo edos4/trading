@@ -1,0 +1,1281 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "= SOLUSDT Perpetual v1.1.0",
+          "confidence": 0.9106
+        },
+        {
+          "text": "74.47 +0.55 (+0.74%) |",
+          "confidence": 0.7042
+        },
+        {
+          "text": "Prime Indicator v1.1.0",
+          "confidence": 0.9571
+        },
+        {
+          "text": "ance",
+          "confidence": 0.5587
+        },
+        {
+          "text": "Fritures",
+          "confidence": 0.6178
+        },
+        {
+          "text": "79.50",
+          "confidence": 0.9679
+        },
+        {
+          "text": "Neutral",
+          "confidence": 0.9599
+        },
+        {
+          "text": "Neutral",
+          "confidence": 0.968
+        },
+        {
+          "text": "79.00",
+          "confidence": 0.9619
+        },
+        {
+          "text": "Neutral",
+          "confidence": 0.9603
+        },
+        {
+          "text": "Bearish",
+          "confidence": 0.9683
+        },
+        {
+          "text": "Neutral",
+          "confidence": 0.9676
+        },
+        {
+          "text": "78.50",
+          "confidence": 0.9685
+        },
+        {
+          "text": "78.00",
+          "confidence": 0.9571
+        },
+        {
+          "text": "77.50",
+          "confidence": 0.9648
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6473
+        },
+        {
+          "text": "77.00",
+          "confidence": 0.9642
+        },
+        {
+          "text": "76.50",
+          "confidence": 0.9691
+        },
+        {
+          "text": "76.00",
+          "confidence": 0.9642
+        },
+        {
+          "text": "75.50",
+          "confidence": 0.9687
+        },
+        {
+          "text": "|",
+          "confidence": 0.632
+        },
+        {
+          "text": "75.00",
+          "confidence": 0.9631
+        },
+        {
+          "text": "| |",
+          "confidence": 0.6415
+        },
+        {
+          "text": "»",
+          "confidence": 0.9085
+        },
+        {
+          "text": "17",
+          "confidence": 0.8155
+        },
+        {
+          "text": "74.00",
+          "confidence": 0.9587
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9613
+        },
+        {
+          "text": "14",
+          "confidence": 0.9546
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9672
+        },
+        {
+          "text": "15",
+          "confidence": 0.961
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9659
+        },
+        {
+          "text": "©)",
+          "confidence": 0.8436
+        },
+        {
+          "text": "SOLUSL",
+          "confidence": 0.9192
+        },
+        {
+          "text": "1H",
+          "confidence": 0.9572
+        },
+        {
+          "text": "a",
+          "confidence": 0.6747
+        },
+        {
+          "text": "LJ",
+          "confidence": 0.8099
+        },
+        {
+          "text": "cy",
+          "confidence": 0.7009
+        }
+      ]
+    },
+    {
+      "seconds": 3.84,
+      "frame": "01-0003.84s.jpg",
+      "lines": [
+        {
+          "text": "= SOLUSDT Perpetual v1.1.0",
+          "confidence": 0.9019
+        },
+        {
+          "text": "74.47 +0.55 (+0.74%) |",
+          "confidence": 0.7152
+        },
+        {
+          "text": "Prime Indicator v1.1.0 Ba",
+          "confidence": 0.9609
+        },
+        {
+          "text": "CE",
+          "confidence": 0.9409
+        },
+        {
+          "text": "Fritures",
+          "confidence": 0.6568
+        },
+        {
+          "text": "80.00",
+          "confidence": 0.8579
+        },
+        {
+          "text": "Neutral",
+          "confidence": 0.9573
+        },
+        {
+          "text": "Neutral",
+          "confidence": 0.9661
+        },
+        {
+          "text": "79.50",
+          "confidence": 0.9673
+        },
+        {
+          "text": "Neutral",
+          "confidence": 0.9615
+        },
+        {
+          "text": "Bearish",
+          "confidence": 0.967
+        },
+        {
+          "text": "79.00",
+          "confidence": 0.958
+        },
+        {
+          "text": "Neutral",
+          "confidence": 0.9601
+        },
+        {
+          "text": "78.50",
+          "confidence": 0.9652
+        },
+        {
+          "text": "78.00",
+          "confidence": 0.9507
+        },
+        {
+          "text": "77.50",
+          "confidence": 0.9641
+        },
+        {
+          "text": "77.00",
+          "confidence": 0.9416
+        },
+        {
+          "text": "uf",
+          "confidence": 0.683
+        },
+        {
+          "text": "76.50",
+          "confidence": 0.9688
+        },
+        {
+          "text": "76.00",
+          "confidence": 0.9646
+        },
+        {
+          "text": "a",
+          "confidence": 0.6777
+        },
+        {
+          "text": "75.50",
+          "confidence": 0.9689
+        },
+        {
+          "text": "75.00",
+          "confidence": 0.9615
+        },
+        {
+          "text": "74.00",
+          "confidence": 0.9621
+        },
+        {
+          "text": "73.50",
+          "confidence": 0.9683
+        },
+        {
+          "text": "»",
+          "confidence": 0.918
+        },
+        {
+          "text": "17",
+          "confidence": 0.6589
+        },
+        {
+          "text": "73.00",
+          "confidence": 0.9623
+        },
+        {
+          "text": "16",
+          "confidence": 0.9611
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9672
+        },
+        {
+          "text": "17",
+          "confidence": 0.9664
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9654
+        },
+        {
+          "text": "18",
+          "confidence": 0.9406
+        },
+        {
+          "text": "12:",
+          "confidence": 0.9647
+        },
+        {
+          "text": "©)",
+          "confidence": 0.8436
+        },
+        {
+          "text": "SOLUSL",
+          "confidence": 0.9181
+        },
+        {
+          "text": "1H",
+          "confidence": 0.9602
+        },
+        {
+          "text": "#",
+          "confidence": 0.659
+        },
+        {
+          "text": "a",
+          "confidence": 0.638
+        },
+        {
+          "text": "LJ",
+          "confidence": 0.8099
+        },
+        {
+          "text": "cy",
+          "confidence": 0.7315
+        }
+      ]
+    },
+    {
+      "seconds": 7.67,
+      "frame": "02-0007.67s.jpg",
+      "lines": [
+        {
+          "text": "= SOLUSDT Perpetual v1.1.0",
+          "confidence": 0.9147
+        },
+        {
+          "text": "USDT",
+          "confidence": 0.6229
+        },
+        {
+          "text": "74.47 |",
+          "confidence": 0.8311
+        },
+        {
+          "text": "Prime Indicator v1.1.0 Ba",
+          "confidence": 0.9602
+        },
+        {
+          "text": "81.00",
+          "confidence": 0.9501
+        },
+        {
+          "text": "Neutral",
+          "confidence": 0.9684
+        },
+        {
+          "text": "Neutral",
+          "confidence": 0.9691
+        },
+        {
+          "text": "80.50",
+          "confidence": 0.9623
+        },
+        {
+          "text": "Neutral",
+          "confidence": 0.9544
+        },
+        {
+          "text": "80.00",
+          "confidence": 0.9436
+        },
+        {
+          "text": "Bearish",
+          "confidence": 0.9639
+        },
+        {
+          "text": "Neutral",
+          "confidence": 0.9678
+        },
+        {
+          "text": "79.50",
+          "confidence": 0.968
+        },
+        {
+          "text": "79.00",
+          "confidence": 0.9601
+        },
+        {
+          "text": "78.50",
+          "confidence": 0.9665
+        },
+        {
+          "text": "77.50",
+          "confidence": 0.9612
+        },
+        {
+          "text": "|",
+          "confidence": 0.7397
+        },
+        {
+          "text": "i",
+          "confidence": 0.5707
+        },
+        {
+          "text": "|",
+          "confidence": 0.9209
+        },
+        {
+          "text": "77.00",
+          "confidence": 0.9645
+        },
+        {
+          "text": "76.50",
+          "confidence": 0.9686
+        },
+        {
+          "text": "|",
+          "confidence": 0.8771
+        },
+        {
+          "text": "76.00",
+          "confidence": 0.9592
+        },
+        {
+          "text": "75.50",
+          "confidence": 0.9684
+        },
+        {
+          "text": "75.00",
+          "confidence": 0.9667
+        },
+        {
+          "text": "»",
+          "confidence": 0.9177
+        },
+        {
+          "text": "74.00",
+          "confidence": 0.9629
+        },
+        {
+          "text": "20",
+          "confidence": 0.9694
+        },
+        {
+          "text": "21",
+          "confidence": 0.9673
+        },
+        {
+          "text": "22",
+          "confidence": 0.9663
+        },
+        {
+          "text": "23",
+          "confidence": 0.9651
+        },
+        {
+          "text": "SOLUSL",
+          "confidence": 0.9204
+        },
+        {
+          "text": "1H",
+          "confidence": 0.9616
+        },
+        {
+          "text": "cy",
+          "confidence": 0.6151
+        },
+        {
+          "text": "LJ",
+          "confidence": 0.7676
+        }
+      ]
+    },
+    {
+      "seconds": 11.51,
+      "frame": "03-0011.51s.jpg",
+      "lines": [
+        {
+          "text": "= SOLUSDT Perpetual v1.1.0",
+          "confidence": 0.9295
+        },
+        {
+          "text": "USDT",
+          "confidence": 0.6844
+        },
+        {
+          "text": "Mode",
+          "confidence": 0.9653
+        },
+        {
+          "text": "79.50",
+          "confidence": 0.9409
+        },
+        {
+          "text": "74.46 +0.54 (+0.73%)",
+          "confidence": 0.9165
+        },
+        {
+          "text": "Balanced / Early Entry",
+          "confidence": 0.9469
+        },
+        {
+          "text": "Prime Indicator v1.1.0",
+          "confidence": 0.95
+        },
+        {
+          "text": "la",
+          "confidence": 0.9696
+        },
+        {
+          "text": "Current Trend",
+          "confidence": 0.9616
+        },
+        {
+          "text": "79.00",
+          "confidence": 0.9597
+        },
+        {
+          "text": "Neutral",
+          "confidence": 0.9615
+        },
+        {
+          "text": "Neutral",
+          "confidence": 0.9687
+        },
+        {
+          "text": "78.50",
+          "confidence": 0.9651
+        },
+        {
+          "text": "Neutral",
+          "confidence": 0.957
+        },
+        {
+          "text": "Bearish",
+          "confidence": 0.965
+        },
+        {
+          "text": "78.00",
+          "confidence": 0.9487
+        },
+        {
+          "text": "Neutral",
+          "confidence": 0.9683
+        },
+        {
+          "text": "77.50",
+          "confidence": 0.9628
+        },
+        {
+          "text": "77.00",
+          "confidence": 0.9504
+        },
+        {
+          "text": "76.50",
+          "confidence": 0.9689
+        },
+        {
+          "text": "76.00",
+          "confidence": 0.9629
+        },
+        {
+          "text": "75.50",
+          "confidence": 0.9687
+        },
+        {
+          "text": "75.00",
+          "confidence": 0.9655
+        },
+        {
+          "text": "74.00",
+          "confidence": 0.9628
+        },
+        {
+          "text": "73.50",
+          "confidence": 0.9651
+        },
+        {
+          "text": "73.00",
+          "confidence": 0.9636
+        },
+        {
+          "text": "72.50",
+          "confidence": 0.9547
+        },
+        {
+          "text": "17",
+          "confidence": 0.7513
+        },
+        {
+          "text": "72.00",
+          "confidence": 0.9516
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.96
+        },
+        {
+          "text": "25",
+          "confidence": 0.969
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9664
+        },
+        {
+          "text": "26",
+          "confidence": 0.9685
+        },
+        {
+          "text": "©)",
+          "confidence": 0.8597
+        },
+        {
+          "text": "cy",
+          "confidence": 0.6465
+        },
+        {
+          "text": "SOLUSL",
+          "confidence": 0.9171
+        },
+        {
+          "text": "1H",
+          "confidence": 0.9601
+        },
+        {
+          "text": "on",
+          "confidence": 0.7259
+        },
+        {
+          "text": "LJ",
+          "confidence": 0.8029
+        }
+      ]
+    },
+    {
+      "seconds": 15.34,
+      "frame": "04-0015.34s.jpg",
+      "lines": [
+        {
+          "text": "USDT",
+          "confidence": 0.9175
+        },
+        {
+          "text": "= SOLUSDT Perp",
+          "confidence": 0.9179
+        },
+        {
+          "text": "tual",
+          "confidence": 0.9592
+        },
+        {
+          "text": "74.46 +0.54 (+0.73°",
+          "confidence": 0.8309
+        },
+        {
+          "text": "») Mode Balanced / Early Entry",
+          "confidence": 0.9096
+        },
+        {
+          "text": "80.50",
+          "confidence": 0.9649
+        },
+        {
+          "text": "Prime Indicator v1.1.",
+          "confidence": 0.965
+        },
+        {
+          "text": "Futures",
+          "confidence": 0.6801
+        },
+        {
+          "text": "Current Trend",
+          "confidence": 0.963
+        },
+        {
+          "text": "Bearish",
+          "confidence": 0.9607
+        },
+        {
+          "text": "80.00",
+          "confidence": 0.9261
+        },
+        {
+          "text": "Neutral",
+          "confidence": 0.9686
+        },
+        {
+          "text": "79.50",
+          "confidence": 0.9647
+        },
+        {
+          "text": "Neutral",
+          "confidence": 0.9689
+        },
+        {
+          "text": "Neutral",
+          "confidence": 0.9585
+        },
+        {
+          "text": "79.00",
+          "confidence": 0.9555
+        },
+        {
+          "text": "Bearish",
+          "confidence": 0.9677
+        },
+        {
+          "text": "Neutral",
+          "confidence": 0.9692
+        },
+        {
+          "text": "78.50",
+          "confidence": 0.9649
+        },
+        {
+          "text": "78.00",
+          "confidence": 0.9596
+        },
+        {
+          "text": "77.50",
+          "confidence": 0.9662
+        },
+        {
+          "text": "77.00",
+          "confidence": 0.9442
+        },
+        {
+          "text": "76.50",
+          "confidence": 0.9667
+        },
+        {
+          "text": "76.00",
+          "confidence": 0.9654
+        },
+        {
+          "text": "75.50",
+          "confidence": 0.9683
+        },
+        {
+          "text": "75.00",
+          "confidence": 0.9606
+        },
+        {
+          "text": "72-00",
+          "confidence": 0.5861
+        },
+        {
+          "text": "73.50",
+          "confidence": 0.9668
+        },
+        {
+          "text": "73.00",
+          "confidence": 0.9594
+        },
+        {
+          "text": "72.50",
+          "confidence": 0.9508
+        },
+        {
+          "text": "72.00",
+          "confidence": 0.952
+        },
+        {
+          "text": "71.50",
+          "confidence": 0.9641
+        },
+        {
+          "text": "71.00",
+          "confidence": 0.964
+        },
+        {
+          "text": "70.50",
+          "confidence": 0.9629
+        },
+        {
+          "text": "17",
+          "confidence": 0.8216
+        },
+        {
+          "text": "mm an",
+          "confidence": 0.7333
+        },
+        {
+          "text": "yx)",
+          "confidence": 0.7585
+        },
+        {
+          "text": "25",
+          "confidence": 0.9597
+        },
+        {
+          "text": "27",
+          "confidence": 0.9666
+        },
+        {
+          "text": "cy",
+          "confidence": 0.6654
+        },
+        {
+          "text": "4H",
+          "confidence": 0.9658
+        },
+        {
+          "text": "on",
+          "confidence": 0.6856
+        },
+        {
+          "text": "XY",
+          "confidence": 0.5558
+        },
+        {
+          "text": "a",
+          "confidence": 0.638
+        },
+        {
+          "text": "LJ",
+          "confidence": 0.7332
+        }
+      ]
+    },
+    {
+      "seconds": 19.18,
+      "frame": "05-0019.18s.jpg",
+      "lines": [
+        {
+          "text": "SOLUSDT Perpetual 1.0",
+          "confidence": 0.8201
+        },
+        {
+          "text": "USDT",
+          "confidence": 0.9175
+        },
+        {
+          "text": "74.46 +0.54 (+0.739",
+          "confidence": 0.8718
+        },
+        {
+          "text": "5) Mode Balanced / Early Entry",
+          "confidence": 0.8745
+        },
+        {
+          "text": "Futures",
+          "confidence": 0.8032
+        },
+        {
+          "text": "83.00",
+          "confidence": 0.9663
+        },
+        {
+          "text": "Prime Indicator v1.1",
+          "confidence": 0.9627
+        },
+        {
+          "text": "n",
+          "confidence": 0.6792
+        },
+        {
+          "text": "Bearish",
+          "confidence": 0.9621
+        },
+        {
+          "text": "Neutral",
+          "confidence": 0.9692
+        },
+        {
+          "text": "82.00",
+          "confidence": 0.9633
+        },
+        {
+          "text": "Neutral",
+          "confidence": 0.9662
+        },
+        {
+          "text": "Neutral",
+          "confidence": 0.9677
+        },
+        {
+          "text": "Bearish",
+          "confidence": 0.9636
+        },
+        {
+          "text": "81.00",
+          "confidence": 0.9653
+        },
+        {
+          "text": "Neutral",
+          "confidence": 0.9694
+        },
+        {
+          "text": "80.00",
+          "confidence": 0.9346
+        },
+        {
+          "text": "79.00",
+          "confidence": 0.9671
+        },
+        {
+          "text": "[78.53 |",
+          "confidence": 0.7245
+        },
+        {
+          "text": "78.00",
+          "confidence": 0.9666
+        },
+        {
+          "text": "77.00",
+          "confidence": 0.9578
+        },
+        {
+          "text": "76.00",
+          "confidence": 0.9671
+        },
+        {
+          "text": "75.00",
+          "confidence": 0.9621
+        },
+        {
+          "text": "73.00",
+          "confidence": 0.9685
+        },
+        {
+          "text": "72.00",
+          "confidence": 0.9654
+        },
+        {
+          "text": "71.00",
+          "confidence": 0.9637
+        },
+        {
+          "text": "»",
+          "confidence": 0.9216
+        },
+        {
+          "text": "17",
+          "confidence": 0.7419
+        },
+        {
+          "text": "70.00",
+          "confidence": 0.9554
+        },
+        {
+          "text": "11",
+          "confidence": 0.9634
+        },
+        {
+          "text": "13",
+          "confidence": 0.96
+        },
+        {
+          "text": "15",
+          "confidence": 0.9654
+        },
+        {
+          "text": "19",
+          "confidence": 0.9692
+        },
+        {
+          "text": "21",
+          "confidence": 0.9654
+        },
+        {
+          "text": "SOLUSL",
+          "confidence": 0.9109
+        },
+        {
+          "text": "4H",
+          "confidence": 0.9642
+        },
+        {
+          "text": "LJ",
+          "confidence": 0.7671
+        },
+        {
+          "text": "cy",
+          "confidence": 0.6874
+        }
+      ]
+    },
+    {
+      "seconds": 23.01,
+      "frame": "06-0023.01s.jpg",
+      "lines": [
+        {
+          "text": "= SOLUSDT Perpetual 1.0",
+          "confidence": 0.9074
+        },
+        {
+          "text": "USDT",
+          "confidence": 0.9175
+        },
+        {
+          "text": "74.47 +0.55 (+0.74°",
+          "confidence": 0.8183
+        },
+        {
+          "text": "Mode Balanced / Early Entry",
+          "confidence": 0.9352
+        },
+        {
+          "text": "Futures",
+          "confidence": 0.8624
+        },
+        {
+          "text": "Prime Indicator v1.1.",
+          "confidence": 0.9631
+        },
+        {
+          "text": "86.00",
+          "confidence": 0.9665
+        },
+        {
+          "text": "re",
+          "confidence": 0.6198
+        },
+        {
+          "text": "Bearish",
+          "confidence": 0.9631
+        },
+        {
+          "text": "Neutral",
+          "confidence": 0.964
+        },
+        {
+          "text": "Neutral",
+          "confidence": 0.9685
+        },
+        {
+          "text": "85.00",
+          "confidence": 0.9339
+        },
+        {
+          "text": "Neutral",
+          "confidence": 0.9667
+        },
+        {
+          "text": "Bearish",
+          "confidence": 0.9646
+        },
+        {
+          "text": "Neutral",
+          "confidence": 0.9685
+        },
+        {
+          "text": "84.00",
+          "confidence": 0.9664
+        },
+        {
+          "text": "83.00",
+          "confidence": 0.9638
+        },
+        {
+          "text": "82.00",
+          "confidence": 0.9644
+        },
+        {
+          "text": "81.00",
+          "confidence": 0.9651
+        },
+        {
+          "text": "|",
+          "confidence": 0.6374
+        },
+        {
+          "text": "80.00",
+          "confidence": 0.9579
+        },
+        {
+          "text": "|",
+          "confidence": 0.9462
+        },
+        {
+          "text": "79.00",
+          "confidence": 0.9665
+        },
+        {
+          "text": "78.00",
+          "confidence": 0.9676
+        },
+        {
+          "text": "ti",
+          "confidence": 0.5795
+        },
+        {
+          "text": "77.00",
+          "confidence": 0.9614
+        },
+        {
+          "text": "|",
+          "confidence": 0.891
+        },
+        {
+          "text": "76.00",
+          "confidence": 0.9686
+        },
+        {
+          "text": "75.00",
+          "confidence": 0.9589
+        },
+        {
+          "text": "»",
+          "confidence": 0.9168
+        },
+        {
+          "text": "11",
+          "confidence": 0.9544
+        },
+        {
+          "text": "SOLUSL",
+          "confidence": 0.9055
+        },
+        {
+          "text": "4H",
+          "confidence": 0.9657
+        },
+        {
+          "text": "LJ",
+          "confidence": 0.7602
+        },
+        {
+          "text": "cy",
+          "confidence": 0.6537
+        },
+        {
+          "text": "on",
+          "confidence": 0.6883
+        }
+      ]
+    },
+    {
+      "seconds": 26.85,
+      "frame": "07-0026.85s.jpg",
+      "lines": [
+        {
+          "text": "USDT",
+          "confidence": 0.9141
+        },
+        {
+          "text": "= SOLUSDT Perpetual 1.0",
+          "confidence": 0.8583
+        },
+        {
+          "text": "74.46 +0.54 (+0.73°",
+          "confidence": 0.8249
+        },
+        {
+          "text": "») Mode Balanced / Early Entry",
+          "confidence": 0.9136
+        },
+        {
+          "text": "90.00",
+          "confidence": 0.9622
+        },
+        {
+          "text": "Prime Indicator v1.1.",
+          "confidence": 0.962
+        },
+        {
+          "text": "Futures",
+          "confidence": 0.5506
+        },
+        {
+          "text": "Bearish",
+          "confidence": 0.9629
+        },
+        {
+          "text": "n",
+          "confidence": 0.7541
+        },
+        {
+          "text": "Neutral",
+          "confidence": 0.9678
+        },
+        {
+          "text": "88.00",
+          "confidence": 0.9658
+        },
+        {
+          "text": "Neutral",
+          "confidence": 0.9695
+        },
+        {
+          "text": "Neutral",
+          "confidence": 0.9681
+        },
+        {
+          "text": "Bearish",
+          "confidence": 0.9656
+        },
+        {
+          "text": "86.00",
+          "confidence": 0.9641
+        },
+        {
+          "text": "Neutral",
+          "confidence": 0.9686
+        },
+        {
+          "text": "84.00",
+          "confidence": 0.9643
+        },
+        {
+          "text": "82.00",
+          "confidence": 0.9643
+        },
+        {
+          "text": "80.00",
+          "confidence": 0.9142
+        },
+        {
+          "text": "i",
+          "confidence": 0.6213
+        },
+        {
+          "text": "78.00",
+          "confidence": 0.9614
+        },
+        {
+          "text": "76.00",
+          "confidence": 0.9671
+        },
+        {
+          "text": "72.00",
+          "confidence": 0.9684
+        },
+        {
+          "text": "70.00",
+          "confidence": 0.965
+        },
+        {
+          "text": "68.00",
+          "confidence": 0.9659
+        },
+        {
+          "text": "17",
+          "confidence": 0.7811
+        },
+        {
+          "text": "Jul",
+          "confidence": 0.9642
+        },
+        {
+          "text": "3",
+          "confidence": 0.97
+        },
+        {
+          "text": "7",
+          "confidence": 0.9687
+        },
+        {
+          "text": "9",
+          "confidence": 0.9493
+        },
+        {
+          "text": "©)",
+          "confidence": 0.7086
+        },
+        {
+          "text": "SOLUSL",
+          "confidence": 0.9123
+        },
+        {
+          "text": "4H",
+          "confidence": 0.966
+        },
+        {
+          "text": "LJ",
+          "confidence": 0.7639
+        },
+        {
+          "text": "cy",
+          "confidence": 0.6303
+        },
+        {
+          "text": "#",
+          "confidence": 0.7079
+        }
+      ]
+    }
+  ]
+}

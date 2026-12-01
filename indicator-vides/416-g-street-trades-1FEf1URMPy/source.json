@@ -1,0 +1,24 @@
+{
+  "index": 416,
+  "creator": "G Street Trades",
+  "url": "https://www.facebook.com/share/r/1FEf1URMPy/",
+  "group": "9:17 AM (18)",
+  "directory": "416-g-street-trades-1FEf1URMPy",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:19:35.223815+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 4387272,
+    "sha256": "b07bfd9991a45668979cb7752ddeba38742618201a8c27099a14ddc8b7b0b70d",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:19:55.080195+00:00"
+  },
+  "title": "50K views · 409 reactions | THIS STRATEGY IS SO GOOD PROP FIRMS WANT IT BANNED ❌ | G Street Trades",
+  "video_id": "1647457060222152",
+  "duration": 60.627,
+  "resolved_url": "https://m.facebook.com/watch/?v=1647457060222152&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.347907+00:00",
+  "review_method": "manual synthesis of the complete saved transcript and caption with inspection of original chart frames; OCR checked against the images where material"
+}

@@ -1,0 +1,178 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:19:08.852837+00:00",
+  "language": "en",
+  "language_probability": 0.9996752738952637,
+  "duration": 47.1815,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.36,
+      "text": "Nobody has talked about this, but someone just built a self-improving anti-trading system",
+      "avg_logprob": -0.173,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 3.36,
+      "end": 5.96,
+      "text": "that literally rewrites its own code whenever it loses money.",
+      "avg_logprob": -0.173,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 5.96,
+      "end": 9.08,
+      "text": "Top hedge funds spend millions of dollars a year hiring quantrators to research, test,",
+      "avg_logprob": -0.173,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 9.08,
+      "end": 10.4,
+      "text": "and tweak trading strategies.",
+      "avg_logprob": -0.173,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 10.4,
+      "end": 12.72,
+      "text": "This setup turns the entire cycle into an automated loop.",
+      "avg_logprob": -0.173,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 12.72,
+      "end": 15.68,
+      "text": "First describe the trading idea that agents translate your rules into clean code, hooks",
+      "avg_logprob": -0.173,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 15.68,
+      "end": 18.96,
+      "text": "up your broker API, and runs a five-year market stress test in seconds.",
+      "avg_logprob": -0.173,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 18.96,
+      "end": 22.12,
+      "text": "If the test comes back red, a critic agent runs an automated autopsy.",
+      "avg_logprob": -0.173,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 22.12,
+      "end": 24.24,
+      "text": "Instead of deleting the whole strategy and finding the exact trades where the",
+      "avg_logprob": -0.173,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 24.24,
+      "end": 27.4,
+      "text": "bot lost money, rewrites the entry and exit logic, then reruns the test on",
+      "avg_logprob": -0.173,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 27.4,
+      "end": 28.4,
+      "text": "the spot.",
+      "avg_logprob": -0.173,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 28.4,
+      "end": 30.34,
+      "text": "and deploys it live with hard-coded risk rules.",
+      "avg_logprob": -0.214,
+      "no_speech_prob": 0.048
+    },
+    {
+      "start": 30.34,
+      "end": 31.84,
+      "text": "This allows you to lock your stop-losses",
+      "avg_logprob": -0.214,
+      "no_speech_prob": 0.048
+    },
+    {
+      "start": 31.84,
+      "end": 33.36,
+      "text": "and max drawdown directly so your agent",
+      "avg_logprob": -0.214,
+      "no_speech_prob": 0.048
+    },
+    {
+      "start": 33.36,
+      "end": 34.4,
+      "text": "can never override them.",
+      "avg_logprob": -0.214,
+      "no_speech_prob": 0.048
+    },
+    {
+      "start": 34.4,
+      "end": 35.84,
+      "text": "The best part is every failed strategy",
+      "avg_logprob": -0.214,
+      "no_speech_prob": 0.048
+    },
+    {
+      "start": 35.84,
+      "end": 37.72,
+      "text": "gets saved to a local database where the agent studies",
+      "avg_logprob": -0.214,
+      "no_speech_prob": 0.048
+    },
+    {
+      "start": 37.72,
+      "end": 39.64,
+      "text": "its own mistakes and never makes the same one twice.",
+      "avg_logprob": -0.214,
+      "no_speech_prob": 0.048
+    },
+    {
+      "start": 39.64,
+      "end": 41.04,
+      "text": "I put together a detailed step-by-step guide",
+      "avg_logprob": -0.214,
+      "no_speech_prob": 0.048
+    },
+    {
+      "start": 41.04,
+      "end": 42.44,
+      "text": "with the agent workflow and prompt templates.",
+      "avg_logprob": -0.214,
+      "no_speech_prob": 0.048
+    },
+    {
+      "start": 42.44,
+      "end": 43.56,
+      "text": "If you want it, just like the video,",
+      "avg_logprob": -0.214,
+      "no_speech_prob": 0.048
+    },
+    {
+      "start": 43.56,
+      "end": 44.8,
+      "text": "comment, loop, and I'll send it to you.",
+      "avg_logprob": -0.214,
+      "no_speech_prob": 0.048
+    },
+    {
+      "start": 44.8,
+      "end": 45.88,
+      "text": "Follow for more ways to make money",
+      "avg_logprob": -0.214,
+      "no_speech_prob": 0.048
+    },
+    {
+      "start": 45.88,
+      "end": 47.64,
+      "text": "and run your business with tech and AI.",
+      "avg_logprob": -0.214,
+      "no_speech_prob": 0.048
+    }
+  ]
+}

@@ -1,0 +1,1437 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "The Most POWERFUL",
+          "confidence": 0.9673
+        },
+        {
+          "text": "TradingView Indicator I've",
+          "confidence": 0.9437
+        },
+        {
+          "text": "SEEN",
+          "confidence": 0.9668
+        },
+        {
+          "text": "Metric Value",
+          "confidence": 0.6207
+        },
+        {
+          "text": "‘Momentum",
+          "confidence": 0.6271
+        }
+      ]
+    },
+    {
+      "seconds": 10.54,
+      "frame": "01-0010.54s.jpg",
+      "lines": [
+        {
+          "text": "The Most POWERFUL",
+          "confidence": 0.9667
+        },
+        {
+          "text": "TradingView Indicator I've",
+          "confidence": 0.9468
+        },
+        {
+          "text": "SEEN",
+          "confidence": 0.9647
+        },
+        {
+          "text": "tAlgo)",
+          "confidence": 0.6319
+        },
+        {
+          "text": "SO POWERFU,",
+          "confidence": 0.8962
+        },
+        {
+          "text": "=",
+          "confidence": 0.9384
+        },
+        {
+          "text": "24",
+          "confidence": 0.9374
+        },
+        {
+          "text": "25",
+          "confidence": 0.8832
+        },
+        {
+          "text": "26",
+          "confidence": 0.9627
+        },
+        {
+          "text": "29",
+          "confidence": 0.96
+        },
+        {
+          "text": "Tue 01 Jul'25 01",
+          "confidence": 0.8553
+        }
+      ]
+    },
+    {
+      "seconds": 21.08,
+      "frame": "02-0021.08s.jpg",
+      "lines": [
+        {
+          "text": "The Most POWERFUL",
+          "confidence": 0.9676
+        },
+        {
+          "text": "TradingView Indicator I've",
+          "confidence": 0.944
+        },
+        {
+          "text": "SEEN",
+          "confidence": 0.9659
+        },
+        {
+          "text": "|",
+          "confidence": 0.9106
+        },
+        {
+          "text": "A",
+          "confidence": 0.8501
+        }
+      ]
+    },
+    {
+      "seconds": 31.62,
+      "frame": "03-0031.62s.jpg",
+      "lines": [
+        {
+          "text": "The Most POWERFUL",
+          "confidence": 0.9649
+        },
+        {
+          "text": "TradingView Indicator I've",
+          "confidence": 0.9455
+        },
+        {
+          "text": "SEEN",
+          "confidence": 0.9639
+        }
+      ]
+    },
+    {
+      "seconds": 42.16,
+      "frame": "04-0042.16s.jpg",
+      "lines": [
+        {
+          "text": "The Most POWERFUL",
+          "confidence": 0.9665
+        },
+        {
+          "text": "TradingView Indicator I've",
+          "confidence": 0.9476
+        },
+        {
+          "text": "SEEN",
+          "confidence": 0.9674
+        }
+      ]
+    },
+    {
+      "seconds": 52.7,
+      "frame": "05-0052.70s.jpg",
+      "lines": [
+        {
+          "text": "The Most POWERFUL",
+          "confidence": 0.9663
+        },
+        {
+          "text": "TradingView Indicator I've",
+          "confidence": 0.9454
+        },
+        {
+          "text": "SEEN",
+          "confidence": 0.9648
+        }
+      ]
+    },
+    {
+      "seconds": 63.24,
+      "frame": "06-0063.24s.jpg",
+      "lines": [
+        {
+          "text": "The Most POWERFUL",
+          "confidence": 0.9677
+        },
+        {
+          "text": "TradingView Indicator I've",
+          "confidence": 0.9454
+        },
+        {
+          "text": "SEEN",
+          "confidence": 0.9646
+        },
+        {
+          "text": "Z-SCORE LINE",
+          "confidence": 0.9646
+        }
+      ]
+    },
+    {
+      "seconds": 73.79,
+      "frame": "07-0073.79s.jpg",
+      "lines": [
+        {
+          "text": "The Most POWERFUL",
+          "confidence": 0.9624
+        },
+        {
+          "text": "TradingView Indicator I've",
+          "confidence": 0.9478
+        },
+        {
+          "text": "SEEN",
+          "confidence": 0.9658
+        },
+        {
+          "text": "+",
+          "confidence": 0.9149
+        },
+        {
+          "text": "pa",
+          "confidence": 0.6366
+        },
+        {
+          "text": "Metric",
+          "confidence": 0.6019
+        },
+        {
+          "text": "20",
+          "confidence": 0.9401
+        },
+        {
+          "text": "Momentum",
+          "confidence": 0.703
+        },
+        {
+          "text": "os",
+          "confidence": 0.6993
+        }
+      ]
+    },
+    {
+      "seconds": 84.33,
+      "frame": "08-0084.33s.jpg",
+      "lines": [
+        {
+          "text": "The Most POWERFUL",
+          "confidence": 0.9653
+        },
+        {
+          "text": "TradingView Indicator I've",
+          "confidence": 0.946
+        },
+        {
+          "text": "SEEN",
+          "confidence": 0.9662
+        },
+        {
+          "text": "|",
+          "confidence": 0.7411
+        },
+        {
+          "text": "Ww",
+          "confidence": 0.786
+        },
+        {
+          "text": "MOMENTUM COLUMNS",
+          "confidence": 0.9614
+        },
+        {
+          "text": "~",
+          "confidence": 0.6151
+        }
+      ]
+    },
+    {
+      "seconds": 94.87,
+      "frame": "09-0094.87s.jpg",
+      "lines": [
+        {
+          "text": "The Most POWERFUL",
+          "confidence": 0.9639
+        },
+        {
+          "text": "TradingView Indicator I've",
+          "confidence": 0.947
+        },
+        {
+          "text": "SEEN",
+          "confidence": 0.9638
+        },
+        {
+          "text": "30m 1h 12h Ww",
+          "confidence": 0.7376
+        },
+        {
+          "text": "Rolling Z-Score Trend [QuantAlgo]",
+          "confidence": 0.9036
+        },
+        {
+          "text": "x",
+          "confidence": 0.9011
+        },
+        {
+          "text": "Inputs Style",
+          "confidence": 0.8208
+        },
+        {
+          "text": "Lookback Period",
+          "confidence": 0.9076
+        },
+        {
+          "text": "20",
+          "confidence": 0.9678
+        },
+        {
+          "text": "Entry Threshold",
+          "confidence": 0.9079
+        },
+        {
+          "text": "18",
+          "confidence": 0.6805
+        },
+        {
+          "text": "Preconfigured Input Preset",
+          "confidence": 0.7802
+        },
+        {
+          "text": "Default",
+          "confidence": 0.7235
+        },
+        {
+          "text": "ili?",
+          "confidence": 0.6442
+        },
+        {
+          "text": "Color Preset",
+          "confidence": 0.9627
+        },
+        {
+          "text": "Custom",
+          "confidence": 0.9056
+        },
+        {
+          "text": "Metric Value 7",
+          "confidence": 0.6279
+        },
+        {
+          "text": "Color",
+          "confidence": 0.9132
+        },
+        {
+          "text": "8",
+          "confidence": 0.566
+        },
+        {
+          "text": "ZScore 2.41",
+          "confidence": 0.7351
+        },
+        {
+          "text": "Momentum",
+          "confidence": 0.6904
+        },
+        {
+          "text": "Bearish Color",
+          "confidence": 0.9274
+        },
+        {
+          "text": "|",
+          "confidence": 0.87
+        }
+      ]
+    },
+    {
+      "seconds": 105.41,
+      "frame": "10-0105.41s.jpg",
+      "lines": [
+        {
+          "text": "The Most POWERFUL",
+          "confidence": 0.9667
+        },
+        {
+          "text": "TradingView Indicator I've",
+          "confidence": 0.9439
+        },
+        {
+          "text": "SEEN",
+          "confidence": 0.9662
+        },
+        {
+          "text": "Entry Threshold",
+          "confidence": 0.9687
+        },
+        {
+          "text": "Preconfigured Input Preset",
+          "confidence": 0.9507
+        },
+        {
+          "text": "TION",
+          "confidence": 0.9678
+        },
+        {
+          "text": "|",
+          "confidence": 0.866
+        },
+        {
+          "text": "a",
+          "confidence": 0.8575
+        },
+        {
+          "text": "|",
+          "confidence": 0.8976
+        },
+        {
+          "text": "Color Preset",
+          "confidence": 0.969
+        },
+        {
+          "text": "© @",
+          "confidence": 0.8879
+        },
+        {
+          "text": "Bullish Color",
+          "confidence": 0.9689
+        },
+        {
+          "text": "Bearish Color",
+          "confidence": 0.966
+        }
+      ]
+    },
+    {
+      "seconds": 115.95,
+      "frame": "11-0115.95s.jpg",
+      "lines": [
+        {
+          "text": "The Most POWERFUL",
+          "confidence": 0.9627
+        },
+        {
+          "text": "TradingView Indicator I've",
+          "confidence": 0.9448
+        },
+        {
+          "text": "SEEN",
+          "confidence": 0.9641
+        },
+        {
+          "text": "20",
+          "confidence": 0.5813
+        },
+        {
+          "text": "// Z-Score calculation",
+          "confidence": 0.9327
+        },
+        {
+          "text": "=",
+          "confidence": 0.9242
+        },
+        {
+          "text": "=",
+          "confidence": 0.9699
+        },
+        {
+          "text": "zScore",
+          "confidence": 0.9307
+        },
+        {
+          "text": "stdDev > 0 ? (close — mean",
+          "confidence": 0.8602
+        },
+        {
+          "text": "// Smooth Z-Score for cleaner Signe",
+          "confidence": 0.8924
+        },
+        {
+          "text": "52",
+          "confidence": 0.589
+        },
+        {
+          "text": "smoothZ = ta.ema(zScore, 3)",
+          "confidence": 0.9373
+        },
+        {
+          "text": "// Rate of change of Z-Score (momen",
+          "confidence": 0.8979
+        },
+        {
+          "text": "zMomentum",
+          "confidence": 0.9078
+        },
+        {
+          "text": "=",
+          "confidence": 0.9089
+        },
+        {
+          "text": "=",
+          "confidence": 0.9175
+        },
+        {
+          "text": "smoothZ smoothZ[1]",
+          "confidence": 0.9183
+        },
+        {
+          "text": "=",
+          "confidence": 0.7441
+        }
+      ]
+    },
+    {
+      "seconds": 126.49,
+      "frame": "12-0126.49s.jpg",
+      "lines": [
+        {
+          "text": "The Most POWERFUL",
+          "confidence": 0.9668
+        },
+        {
+          "text": "TradingView Indicator I've",
+          "confidence": 0.9458
+        },
+        {
+          "text": "SEEN",
+          "confidence": 0.9643
+        },
+        {
+          "text": "n",
+          "confidence": 0.7669
+        },
+        {
+          "text": "is,",
+          "confidence": 0.6498
+        },
+        {
+          "text": "ses",
+          "confidence": 0.5568
+        },
+        {
+          "text": "es",
+          "confidence": 0.9485
+        },
+        {
+          "text": "n",
+          "confidence": 0.8577
+        },
+        {
+          "text": "Default",
+          "confidence": 0.9666
+        },
+        {
+          "text": "16",
+          "confidence": 0.9682
+        },
+        {
+          "text": "17",
+          "confidence": 0.9584
+        },
+        {
+          "text": "als on price scale",
+          "confidence": 0.9
+        }
+      ]
+    },
+    {
+      "seconds": 137.03,
+      "frame": "13-0137.03s.jpg",
+      "lines": [
+        {
+          "text": "The Most POWERFUL",
+          "confidence": 0.9668
+        },
+        {
+          "text": "TradingView Indicator I've",
+          "confidence": 0.948
+        },
+        {
+          "text": "SEEN",
+          "confidence": 0.9662
+        },
+        {
+          "text": "Show Risk/Reward ?",
+          "confidence": 0.9151
+        },
+        {
+          "text": "Stop-loss Type:",
+          "confidence": 0.9085
+        },
+        {
+          "text": "ATR Ba.",
+          "confidence": 0.7295
+        },
+        {
+          "text": "ATR Period:",
+          "confidence": 0.896
+        },
+        {
+          "text": "14",
+          "confidence": 0.9183
+        },
+        {
+          "text": "| il",
+          "confidence": 0.6191
+        },
+        {
+          "text": "ATR Multiplier:",
+          "confidence": 0.8728
+        },
+        {
+          "text": "4",
+          "confidence": 0.9664
+        },
+        {
+          "text": "Stop-Loss %:",
+          "confidence": 0.7316
+        },
+        {
+          "text": "4",
+          "confidence": 0.9646
+        },
+        {
+          "text": "9",
+          "confidence": 0.7889
+        },
+        {
+          "text": "Jul",
+          "confidence": 0.8431
+        },
+        {
+          "text": "‘Swing H/L Lookback",
+          "confidence": 0.896
+        },
+        {
+          "text": "5",
+          "confidence": 0.9401
+        },
+        {
+          "text": "‘Trading risk, and no strategy can guarantee results.",
+          "confidence": 0.8444
+        },
+        {
+          "text": "this Ie for educational purposes only.",
+          "confidence": 0.7934
+        }
+      ]
+    },
+    {
+      "seconds": 147.57,
+      "frame": "14-0147.57s.jpg",
+      "lines": [
+        {
+          "text": "The Most POWERFUL",
+          "confidence": 0.9633
+        },
+        {
+          "text": "TradingView Indicator I've",
+          "confidence": 0.9388
+        },
+        {
+          "text": "SEEN",
+          "confidence": 0.9656
+        },
+        {
+          "text": "i",
+          "confidence": 0.8088
+        },
+        {
+          "text": "#1",
+          "confidence": 0.7823
+        },
+        {
+          "text": "20",
+          "confidence": 0.7556
+        },
+        {
+          "text": "Metric",
+          "confidence": 0.7535
+        },
+        {
+          "text": "Val",
+          "confidence": 0.7651
+        },
+        {
+          "text": "Momentum 0.0",
+          "confidence": 0.8744
+        }
+      ]
+    },
+    {
+      "seconds": 158.11,
+      "frame": "15-0158.11s.jpg",
+      "lines": [
+        {
+          "text": "The Most POWERFUL",
+          "confidence": 0.961
+        },
+        {
+          "text": "TradingView Indicator I've",
+          "confidence": 0.9462
+        },
+        {
+          "text": "SEEN",
+          "confidence": 0.9647
+        },
+        {
+          "text": "EXTREME TERRITORY",
+          "confidence": 0.9638
+        },
+        {
+          "text": "1.16",
+          "confidence": 0.9657
+        },
+        {
+          "text": "Metric",
+          "confidence": 0.9618
+        },
+        {
+          "text": "Value Trend Change",
+          "confidence": 0.9627
+        },
+        {
+          "text": "4.00",
+          "confidence": 0.9655
+        },
+        {
+          "text": "+0.03",
+          "confidence": 0.9106
+        },
+        {
+          "text": "3.00",
+          "confidence": 0.9692
+        },
+        {
+          "text": "Momentum 0.03",
+          "confidence": 0.9019
+        },
+        {
+          "text": "+0.11",
+          "confidence": 0.9077
+        },
+        {
+          "text": "2.00",
+          "confidence": 0.9682
+        },
+        {
+          "text": "1.00",
+          "confidence": 0.9598
+        }
+      ]
+    },
+    {
+      "seconds": 168.65,
+      "frame": "16-0168.65s.jpg",
+      "lines": [
+        {
+          "text": "The Most POWERFUL",
+          "confidence": 0.9664
+        },
+        {
+          "text": "TradingView Indicator I've",
+          "confidence": 0.945
+        },
+        {
+          "text": "SEEN",
+          "confidence": 0.964
+        },
+        {
+          "text": "1.16",
+          "confidence": 0.9374
+        },
+        {
+          "text": "1.16",
+          "confidence": 0.9645
+        },
+        {
+          "text": "Metric",
+          "confidence": 0.9593
+        },
+        {
+          "text": "Value Trend Change",
+          "confidence": 0.9616
+        },
+        {
+          "text": "-00",
+          "confidence": 0.5769
+        },
+        {
+          "text": "<",
+          "confidence": 0.9327
+        },
+        {
+          "text": "+0.03",
+          "confidence": 0.9134
+        },
+        {
+          "text": "3.00",
+          "confidence": 0.9694
+        },
+        {
+          "text": "Momentum 0.03",
+          "confidence": 0.908
+        },
+        {
+          "text": "+0.11",
+          "confidence": 0.9052
+        },
+        {
+          "text": "2.00",
+          "confidence": 0.969
+        },
+        {
+          "text": "1.00",
+          "confidence": 0.9639
+        }
+      ]
+    },
+    {
+      "seconds": 179.19,
+      "frame": "17-0179.19s.jpg",
+      "lines": [
+        {
+          "text": "The Most POWERFUL",
+          "confidence": 0.9652
+        },
+        {
+          "text": "TradingView Indicator I've",
+          "confidence": 0.945
+        },
+        {
+          "text": "SEEN",
+          "confidence": 0.9636
+        },
+        {
+          "text": "Metric",
+          "confidence": 0.9607
+        },
+        {
+          "text": "Value Trend Change",
+          "confidence": 0.9569
+        },
+        {
+          "text": "Z-Score",
+          "confidence": 0.9151
+        },
+        {
+          "text": "2.06",
+          "confidence": 0.9564
+        },
+        {
+          "text": "-0.06",
+          "confidence": 0.927
+        },
+        {
+          "text": "Momentum",
+          "confidence": 0.9125
+        },
+        {
+          "text": "0.10",
+          "confidence": 0.9677
+        }
+      ]
+    },
+    {
+      "seconds": 189.73,
+      "frame": "18-0189.73s.jpg",
+      "lines": [
+        {
+          "text": "The Most POWERFUL",
+          "confidence": 0.9654
+        },
+        {
+          "text": "TradingView Indicator I've",
+          "confidence": 0.9452
+        },
+        {
+          "text": "SEEN",
+          "confidence": 0.9641
+        }
+      ]
+    },
+    {
+      "seconds": 200.27,
+      "frame": "19-0200.27s.jpg",
+      "lines": [
+        {
+          "text": "The Most POWERFUL",
+          "confidence": 0.967
+        },
+        {
+          "text": "TradingView Indicator I've",
+          "confidence": 0.9447
+        },
+        {
+          "text": "SEEN",
+          "confidence": 0.964
+        },
+        {
+          "text": "|",
+          "confidence": 0.6989
+        }
+      ]
+    },
+    {
+      "seconds": 210.82,
+      "frame": "20-0210.82s.jpg",
+      "lines": [
+        {
+          "text": "The Most POWERFUL",
+          "confidence": 0.9654
+        },
+        {
+          "text": "TradingView Indicator I've",
+          "confidence": 0.9478
+        },
+        {
+          "text": "SEEN",
+          "confidence": 0.9663
+        },
+        {
+          "text": "wal",
+          "confidence": 0.6301
+        }
+      ]
+    },
+    {
+      "seconds": 221.36,
+      "frame": "21-0221.36s.jpg",
+      "lines": [
+        {
+          "text": "TradingVi",
+          "confidence": 0.9159
+        },
+        {
+          "text": "The Mo",
+          "confidence": 0.9671
+        }
+      ]
+    },
+    {
+      "seconds": 231.9,
+      "frame": "22-0231.90s.jpg",
+      "lines": [
+        {
+          "text": "dingView Ind",
+          "confidence": 0.9367
+        },
+        {
+          "text": "m",
+          "confidence": 0.5614
+        }
+      ]
+    },
+    {
+      "seconds": 242.44,
+      "frame": "23-0242.44s.jpg",
+      "lines": [
+        {
+          "text": "The Most POWERFUL",
+          "confidence": 0.9627
+        },
+        {
+          "text": "TradingView Indicator I've",
+          "confidence": 0.9445
+        },
+        {
+          "text": "SEEN",
+          "confidence": 0.9644
+        },
+        {
+          "text": "in",
+          "confidence": 0.6165
+        },
+        {
+          "text": "IL",
+          "confidence": 0.7533
+        }
+      ]
+    },
+    {
+      "seconds": 252.98,
+      "frame": "24-0252.98s.jpg",
+      "lines": [
+        {
+          "text": "The Most POWERFUL",
+          "confidence": 0.9641
+        },
+        {
+          "text": "TradingView Indicator I've",
+          "confidence": 0.9448
+        },
+        {
+          "text": "SEEN",
+          "confidence": 0.964
+        },
+        {
+          "text": "0.98001",
+          "confidence": 0.7971
+        },
+        {
+          "text": "Metric",
+          "confidence": 0.9623
+        },
+        {
+          "text": "Value Trend Change",
+          "confidence": 0.9493
+        },
+        {
+          "text": "TO QUALIFY",
+          "confidence": 0.9693
+        },
+        {
+          "text": "0.02",
+          "confidence": 0.9496
+        },
+        {
+          "text": "Momentum",
+          "confidence": 0.963
+        },
+        {
+          "text": "-0.02",
+          "confidence": 0.9168
+        },
+        {
+          "text": "+0.15",
+          "confidence": 0.8906
+        },
+        {
+          "text": "2.00001",
+          "confidence": 0.6296
+        },
+        {
+          "text": "0.00001",
+          "confidence": 0.7638
+        },
+        {
+          "text": "@® -0.819",
+          "confidence": 0.7009
+        }
+      ]
+    },
+    {
+      "seconds": 263.52,
+      "frame": "25-0263.52s.jpg",
+      "lines": [
+        {
+          "text": "The Most POWERFUL",
+          "confidence": 0.9639
+        },
+        {
+          "text": "TradingView Indicator I've",
+          "confidence": 0.9478
+        },
+        {
+          "text": "SEEN",
+          "confidence": 0.9677
+        },
+        {
+          "text": "vat",
+          "confidence": 0.6776
+        }
+      ]
+    },
+    {
+      "seconds": 274.06,
+      "frame": "26-0274.06s.jpg",
+      "lines": [
+        {
+          "text": "The Most POWERFUL",
+          "confidence": 0.9656
+        },
+        {
+          "text": "TradingView Indicator I've",
+          "confidence": 0.9455
+        },
+        {
+          "text": "SEEN",
+          "confidence": 0.965
+        },
+        {
+          "text": "uw",
+          "confidence": 0.7266
+        },
+        {
+          "text": "a",
+          "confidence": 0.625
+        }
+      ]
+    },
+    {
+      "seconds": 284.6,
+      "frame": "27-0284.60s.jpg",
+      "lines": [
+        {
+          "text": "The Most POWERFUL",
+          "confidence": 0.9656
+        },
+        {
+          "text": "TradingView Indicator I've",
+          "confidence": 0.9448
+        },
+        {
+          "text": "SEEN",
+          "confidence": 0.9649
+        },
+        {
+          "text": "“|",
+          "confidence": 0.5805
+        }
+      ]
+    },
+    {
+      "seconds": 295.14,
+      "frame": "28-0295.14s.jpg",
+      "lines": [
+        {
+          "text": "The Most POWERFUL",
+          "confidence": 0.9645
+        },
+        {
+          "text": "TradingView Indicator I've",
+          "confidence": 0.9456
+        },
+        {
+          "text": "SEEN",
+          "confidence": 0.9673
+        },
+        {
+          "text": "T",
+          "confidence": 0.7351
+        },
+        {
+          "text": "#3",
+          "confidence": 0.8714
+        },
+        {
+          "text": "Disclalmon: thie for purposes only.",
+          "confidence": 0.8112
+        },
+        {
+          "text": "_Trading rick, oa",
+          "confidence": 0.6488
+        }
+      ]
+    },
+    {
+      "seconds": 305.68,
+      "frame": "29-0305.68s.jpg",
+      "lines": [
+        {
+          "text": "The Most POWERFUL",
+          "confidence": 0.9638
+        },
+        {
+          "text": "TradingView Indicator I've",
+          "confidence": 0.9442
+        },
+        {
+          "text": "SEEN",
+          "confidence": 0.9648
+        },
+        {
+          "text": "Inputs",
+          "confidence": 0.9552
+        },
+        {
+          "text": "Style",
+          "confidence": 0.9601
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9643
+        },
+        {
+          "text": "Hi",
+          "confidence": 0.8585
+        },
+        {
+          "text": "TINGS",
+          "confidence": 0.9636
+        },
+        {
+          "text": "A",
+          "confidence": 0.8681
+        },
+        {
+          "text": "Lookback Period",
+          "confidence": 0.9479
+        },
+        {
+          "text": "h",
+          "confidence": 0.7754
+        },
+        {
+          "text": "20",
+          "confidence": 0.97
+        },
+        {
+          "text": "v",
+          "confidence": 0.5961
+        },
+        {
+          "text": "Entry Threshold",
+          "confidence": 0.9596
+        },
+        {
+          "text": "15",
+          "confidence": 0.9155
+        },
+        {
+          "text": "Preconfigured Default",
+          "confidence": 0.7923
+        }
+      ]
+    },
+    {
+      "seconds": 316.22,
+      "frame": "30-0316.22s.jpg",
+      "lines": [
+        {
+          "text": "The Most POWERFUL",
+          "confidence": 0.9636
+        },
+        {
+          "text": "TradingView Indicator I've",
+          "confidence": 0.9432
+        },
+        {
+          "text": "SEEN",
+          "confidence": 0.9636
+        },
+        {
+          "text": "i",
+          "confidence": 0.6929
+        },
+        {
+          "text": "ae",
+          "confidence": 0.6786
+        }
+      ]
+    },
+    {
+      "seconds": 326.76,
+      "frame": "31-0326.76s.jpg",
+      "lines": [
+        {
+          "text": "The Most POWERFUL",
+          "confidence": 0.9615
+        },
+        {
+          "text": "TradingView Indicator I've",
+          "confidence": 0.9461
+        },
+        {
+          "text": "SEEN",
+          "confidence": 0.9647
+        },
+        {
+          "text": "|",
+          "confidence": 0.9049
+        },
+        {
+          "text": "Lookback Period",
+          "confidence": 0.9325
+        },
+        {
+          "text": "60 ¥",
+          "confidence": 0.8014
+        },
+        {
+          "text": "Entry Threshold",
+          "confidence": 0.9661
+        },
+        {
+          "text": "3",
+          "confidence": 0.9685
+        },
+        {
+          "text": "Preconfigured Input Preset",
+          "confidence": 0.9358
+        },
+        {
+          "text": "Default",
+          "confidence": 0.957
+        },
+        {
+          "text": "Color Preset",
+          "confidence": 0.9481
+        },
+        {
+          "text": "Custom",
+          "confidence": 0.959
+        }
+      ]
+    },
+    {
+      "seconds": 337.31,
+      "frame": "32-0337.31s.jpg",
+      "lines": [
+        {
+          "text": "The Most POWERFUL",
+          "confidence": 0.9664
+        },
+        {
+          "text": "TradingView Indicator I've",
+          "confidence": 0.947
+        },
+        {
+          "text": "SEEN",
+          "confidence": 0.9675
+        },
+        {
+          "text": "\\/",
+          "confidence": 0.5868
+        },
+        {
+          "text": "Mon 08",
+          "confidence": 0.829
+        }
+      ]
+    },
+    {
+      "seconds": 347.85,
+      "frame": "33-0347.85s.jpg",
+      "lines": [
+        {
+          "text": "The Most POWERFUL",
+          "confidence": 0.9669
+        },
+        {
+          "text": "TradingView Indicator I've",
+          "confidence": 0.9463
+        },
+        {
+          "text": "SEEN",
+          "confidence": 0.9645
+        },
+        {
+          "text": "Z-SCORE SETTINGS",
+          "confidence": 0.9665
+        },
+        {
+          "text": "Lookback Period",
+          "confidence": 0.949
+        },
+        {
+          "text": "40",
+          "confidence": 0.9692
+        },
+        {
+          "text": "Preconfigured Input Preset",
+          "confidence": 0.9532
+        },
+        {
+          "text": "Default",
+          "confidence": 0.9665
+        },
+        {
+          "text": "v",
+          "confidence": 0.6482
+        },
+        {
+          "text": "COLOR OPTIONS",
+          "confidence": 0.9588
+        }
+      ]
+    },
+    {
+      "seconds": 358.39,
+      "frame": "34-0358.39s.jpg",
+      "lines": [
+        {
+          "text": "The Most POWERFUL",
+          "confidence": 0.9647
+        },
+        {
+          "text": "TradingView Indicator I've",
+          "confidence": 0.9445
+        },
+        {
+          "text": "SEEN",
+          "confidence": 0.9667
+        },
+        {
+          "text": "Inputs",
+          "confidence": 0.9567
+        },
+        {
+          "text": "Style",
+          "confidence": 0.9606
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9665
+        },
+        {
+          "text": "SCORE SETTINGS",
+          "confidence": 0.9646
+        },
+        {
+          "text": "Lookback Period",
+          "confidence": 0.9476
+        },
+        {
+          "text": "Entry Threshold",
+          "confidence": 0.964
+        },
+        {
+          "text": "2",
+          "confidence": 0.951
+        },
+        {
+          "text": "Preconfigured Input",
+          "confidence": 0.9279
+        },
+        {
+          "text": "Default",
+          "confidence": 0.9659
+        },
+        {
+          "text": "v",
+          "confidence": 0.6404
+        }
+      ]
+    },
+    {
+      "seconds": 368.93,
+      "frame": "35-0368.93s.jpg",
+      "lines": [
+        {
+          "text": "The Most POWERFUL",
+          "confidence": 0.9613
+        },
+        {
+          "text": "TradingView Indicator I've",
+          "confidence": 0.946
+        },
+        {
+          "text": "SEEN",
+          "confidence": 0.9635
+        },
+        {
+          "text": "+",
+          "confidence": 0.5851
+        },
+        {
+          "text": "if",
+          "confidence": 0.7286
+        },
+        {
+          "text": "TH",
+          "confidence": 0.9644
+        }
+      ]
+    }
+  ]
+}

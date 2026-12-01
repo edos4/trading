@@ -1,0 +1,24 @@
+{
+  "index": 361,
+  "creator": "Ahmed On Chart",
+  "url": "https://www.facebook.com/share/r/1FAYWgsaDP/",
+  "group": "9:14 AM (15)",
+  "directory": "361-ahmed-on-chart-1FAYWgsaDP",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:17:41.589854+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 3646671,
+    "sha256": "7c45c7c15c384156e5878f6b41454d881a5583a28cd6a79f343bd7d640b920fd",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:17:45.787686+00:00"
+  },
+  "title": "36K views · 384 reactions | Comment \"Flow\" to get my orderflow & volume profile free course! Follow @ahmedonchart for more! | Ahmed On Chart",
+  "video_id": "1421492906754362",
+  "duration": 17.877,
+  "resolved_url": "https://m.facebook.com/watch/?v=1421492906754362&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.333716+00:00",
+  "review_method": "manual review of the complete saved transcript and caption, original sampled frames and legible chart labels; promotional claims are treated as claims rather than performance evidence"
+}

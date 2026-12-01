@@ -1,0 +1,3017 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "SERIES",
+          "confidence": 0.9665
+        },
+        {
+          "text": "LEARN | PRACTISE | TRADE",
+          "confidence": 0.9493
+        },
+        {
+          "text": "DAY 4 OF 7?",
+          "confidence": 0.9153
+        },
+        {
+          "text": "«Same",
+          "confidence": 0.9167
+        },
+        {
+          "text": "REC",
+          "confidence": 0.7103
+        },
+        {
+          "text": "concepts",
+          "confidence": 0.8407
+        },
+        {
+          "text": "”",
+          "confidence": 0.6268
+        },
+        {
+          "text": "SUF.",
+          "confidence": 0.6507
+        },
+        {
+          "text": "WC",
+          "confidence": 0.6689
+        },
+        {
+          "text": "all",
+          "confidence": 0.7084
+        },
+        {
+          "text": "LE",
+          "confidence": 0.9675
+        },
+        {
+          "text": "RT",
+          "confidence": 0.8486
+        },
+        {
+          "text": "SISTANCE:",
+          "confidence": 0.9488
+        },
+        {
+          "text": "10|",
+          "confidence": 0.5591
+        },
+        {
+          "text": "W",
+          "confidence": 0.8561
+        },
+        {
+          "text": "T IS SUP",
+          "confidence": 0.9331
+        },
+        {
+          "text": "12)",
+          "confidence": 0.7727
+        },
+        {
+          "text": "Support and Resistance are price levels",
+          "confidence": 0.9607
+        },
+        {
+          "text": "where",
+          "confidence": 0.9695
+        },
+        {
+          "text": "Price falls",
+          "confidence": 0.9564
+        },
+        {
+          "text": "Price bounces",
+          "confidence": 0.959
+        },
+        {
+          "text": "no",
+          "confidence": 0.9596
+        },
+        {
+          "text": "0",
+          "confidence": 0.9274
+        },
+        {
+          "text": "slow",
+          "confidence": 0.9568
+        },
+        {
+          "text": "n",
+          "confidence": 0.9084
+        },
+        {
+          "text": "and moves up",
+          "confidence": 0.9566
+        },
+        {
+          "text": "towards support",
+          "confidence": 0.9465
+        },
+        {
+          "text": "Buyers are strong",
+          "confidence": 0.9643
+        },
+        {
+          "text": "at this leve",
+          "confidence": 0.9183
+        },
+        {
+          "text": "Sellers are strong",
+          "confidence": 0.9426
+        },
+        {
+          "text": "at this level",
+          "confidence": 0.9648
+        },
+        {
+          "text": "iit",
+          "confidence": 0.567
+        },
+        {
+          "text": "Price often bounces",
+          "confidence": 0.9666
+        },
+        {
+          "text": "i i",
+          "confidence": 0.6702
+        },
+        {
+          "text": "rom here",
+          "confidence": 0.8563
+        },
+        {
+          "text": "Price often falls",
+          "confidence": 0.961
+        },
+        {
+          "text": "‘rom here",
+          "confidence": 0.9277
+        },
+        {
+          "text": "Buyers reject",
+          "confidence": 0.9576
+        },
+        {
+          "text": "Acts as a demand zone",
+          "confidence": 0.9508
+        },
+        {
+          "text": "Acts as a supply zone",
+          "confidence": 0.9607
+        },
+        {
+          "text": "Support",
+          "confidence": 0.964
+        },
+        {
+          "text": "(Long lower wick)",
+          "confidence": 0.9294
+        },
+        {
+          "text": "HO0",
+          "confidence": 0.6188
+        },
+        {
+          "text": "CANI",
+          "confidence": 0.8257
+        },
+        {
+          "text": "AN",
+          "confidence": 0.8422
+        },
+        {
+          "text": "LESTIC",
+          "confidence": 0.6062
+        },
+        {
+          "text": "KS",
+          "confidence": 0.887
+        },
+        {
+          "text": "OW",
+          "confidence": 0.8504
+        },
+        {
+          "text": "NCE",
+          "confidence": 0.956
+        },
+        {
+          "text": "Price rises",
+          "confidence": 0.9499
+        },
+        {
+          "text": "Sellers reject",
+          "confidence": 0.9326
+        },
+        {
+          "text": "Tou",
+          "confidence": 0.9676
+        },
+        {
+          "text": "towards resistance",
+          "confidence": 0.9681
+        },
+        {
+          "text": "the higher price",
+          "confidence": 0.9693
+        },
+        {
+          "text": "v",
+          "confidence": 0.672
+        },
+        {
+          "text": "(Long upper wick)",
+          "confidence": 0.9595
+        },
+        {
+          "text": "Retest",
+          "confidence": 0.9296
+        },
+        {
+          "text": "Resistance",
+          "confidence": 0.9677
+        },
+        {
+          "text": "Price falls",
+          "confidence": 0.9683
+        },
+        {
+          "text": "level",
+          "confidence": 0.871
+        },
+        {
+          "text": "More touches = stronge",
+          "confidence": 0.9334
+        },
+        {
+          "text": "often retests the level",
+          "confidence": 0.9476
+        },
+        {
+          "text": "After breakout, price",
+          "confidence": 0.9663
+        },
+        {
+          "text": "after rejection",
+          "confidence": 0.9565
+        },
+        {
+          "text": "3. Suy",
+          "confidence": 0.5877
+        },
+        {
+          "text": "Ince",
+          "confidence": 0.6019
+        },
+        {
+          "text": "Old support can become",
+          "confidence": 0.9564
+        },
+        {
+          "text": "Old resistance can become",
+          "confidence": 0.9625
+        },
+        {
+          "text": "new resistance",
+          "confidence": 0.9288
+        },
+        {
+          "text": "ew support",
+          "confidence": 0.8066
+        },
+        {
+          "text": "CHART EXAMPLE (XAUUSD - 1H)",
+          "confidence": 0.9331
+        },
+        {
+          "text": "XAUUSD - 1H",
+          "confidence": 0.9318
+        },
+        {
+          "text": "Resistance",
+          "confidence": 0.9671
+        },
+        {
+          "text": "2450.00",
+          "confidence": 0.6902
+        },
+        {
+          "text": "2440.00",
+          "confidence": 0.9497
+        },
+        {
+          "text": "2430.00",
+          "confidence": 0.9396
+        },
+        {
+          "text": "2420.00",
+          "confidence": 0.7986
+        },
+        {
+          "text": "i",
+          "confidence": 0.6358
+        },
+        {
+          "text": "2410.00",
+          "confidence": 0.9091
+        },
+        {
+          "text": "i it",
+          "confidence": 0.6949
+        },
+        {
+          "text": "ui",
+          "confidence": 0.559
+        },
+        {
+          "text": "2390.00",
+          "confidence": 0.78
+        },
+        {
+          "text": "Support",
+          "confidence": 0.9671
+        },
+        {
+          "text": "2380.00",
+          "confidence": 0.9426
+        },
+        {
+          "text": "12",
+          "confidence": 0.9593
+        },
+        {
+          "text": "13",
+          "confidence": 0.9622
+        },
+        {
+          "text": "14",
+          "confidence": 0.8895
+        },
+        {
+          "text": "©",
+          "confidence": 0.6527
+        },
+        {
+          "text": "(7) next",
+          "confidence": 0.5819
+        },
+        {
+          "text": "Support = buyers, Resistance = sellers.",
+          "confidence": 0.9477
+        },
+        {
+          "text": "Day 5:",
+          "confidence": 0.9669
+        },
+        {
+          "text": "Candlesticks help confirm these levels.",
+          "confidence": 0.9524
+        },
+        {
+          "text": "if",
+          "confidence": 0.5578
+        },
+        {
+          "text": "@",
+          "confidence": 0.8887
+        },
+        {
+          "text": "Long wicks show rejection.",
+          "confidence": 0.9519
+        },
+        {
+          "text": "| CA",
+          "confidence": 0.8188
+        },
+        {
+          "text": "@",
+          "confidence": 0.8049
+        },
+        {
+          "text": "Multiple touches make the level stronger.",
+          "confidence": 0.9585
+        },
+        {
+          "text": "H",
+          "confidence": 0.6642
+        },
+        {
+          "text": "@",
+          "confidence": 0.9107
+        },
+        {
+          "text": "Look for breakout and retest.",
+          "confidence": 0.9658
+        },
+        {
+          "text": "@",
+          "confidence": 0.8983
+        },
+        {
+          "text": "Always analyse in context with trend.",
+          "confidence": 0.962
+        },
+        {
+          "text": "it",
+          "confidence": 0.6889
+        },
+        {
+          "text": "MrTraderNK",
+          "confidence": 0.9089
+        },
+        {
+          "text": "SAME CONCEPT",
+          "confidence": 0.9097
+        },
+        {
+          "text": "A TRADER TODAY",
+          "confidence": 0.9244
+        },
+        {
+          "text": "BETTER TRADERS",
+          "confidence": 0.9451
+        },
+        {
+          "text": "DISCIPLINE | PATIENCE | CONSISTENCY",
+          "confidence": 0.955
+        },
+        {
+          "text": "A BETTER TOMORROW",
+          "confidence": 0.8868
+        }
+      ]
+    },
+    {
+      "seconds": 1.12,
+      "frame": "01-0001.12s.jpg",
+      "lines": [
+        {
+          "text": "SERIES",
+          "confidence": 0.961
+        },
+        {
+          "text": "LEARN | PRACTISE | TRADE",
+          "confidence": 0.9512
+        },
+        {
+          "text": "DAY 4 OF 7?",
+          "confidence": 0.8961
+        },
+        {
+          "text": "«Same",
+          "confidence": 0.8413
+        },
+        {
+          "text": "concept",
+          "confidence": 0.9265
+        },
+        {
+          "text": "Pt",
+          "confidence": 0.6889
+        },
+        {
+          "text": "DL",
+          "confidence": 0.9493
+        },
+        {
+          "text": "portunities",
+          "confidence": 0.6592
+        },
+        {
+          "text": "ICE:",
+          "confidence": 0.689
+        },
+        {
+          "text": "HOW",
+          "confidence": 0.5741
+        },
+        {
+          "text": "Wi",
+          "confidence": 0.6707
+        },
+        {
+          "text": "HAT IS",
+          "confidence": 0.8925
+        },
+        {
+          "text": "RT",
+          "confidence": 0.6491
+        },
+        {
+          "text": "12)",
+          "confidence": 0.7952
+        },
+        {
+          "text": "HOW",
+          "confidence": 0.956
+        },
+        {
+          "text": "10",
+          "confidence": 0.9624
+        },
+        {
+          "text": "ORT?",
+          "confidence": 0.9463
+        },
+        {
+          "text": "Support and Resistance are levels",
+          "confidence": 0.9428
+        },
+        {
+          "text": "where",
+          "confidence": 0.9698
+        },
+        {
+          "text": "or",
+          "confidence": 0.9694
+        },
+        {
+          "text": "ers b",
+          "confidence": 0.9292
+        },
+        {
+          "text": "Price falls",
+          "confidence": 0.9568
+        },
+        {
+          "text": "Price bounces",
+          "confidence": 0.9622
+        },
+        {
+          "text": "10",
+          "confidence": 0.9615
+        },
+        {
+          "text": "and moves up",
+          "confidence": 0.9564
+        },
+        {
+          "text": "towards support",
+          "confidence": 0.9505
+        },
+        {
+          "text": "|",
+          "confidence": 0.7207
+        },
+        {
+          "text": "Buyers are strong",
+          "confidence": 0.9457
+        },
+        {
+          "text": "at this leve",
+          "confidence": 0.9187
+        },
+        {
+          "text": "Sellers are strong",
+          "confidence": 0.9646
+        },
+        {
+          "text": "at this level",
+          "confidence": 0.9651
+        },
+        {
+          "text": "iit",
+          "confidence": 0.5674
+        },
+        {
+          "text": "Price often bounces",
+          "confidence": 0.9692
+        },
+        {
+          "text": "i it",
+          "confidence": 0.6858
+        },
+        {
+          "text": "rom here",
+          "confidence": 0.7597
+        },
+        {
+          "text": "Price often falls",
+          "confidence": 0.9431
+        },
+        {
+          "text": "Acts as a demand zone",
+          "confidence": 0.9507
+        },
+        {
+          "text": "from here",
+          "confidence": 0.9361
+        },
+        {
+          "text": "Buyers reject",
+          "confidence": 0.8767
+        },
+        {
+          "text": "Acts as a supply zone",
+          "confidence": 0.9579
+        },
+        {
+          "text": "Support",
+          "confidence": 0.9641
+        },
+        {
+          "text": "lower price",
+          "confidence": 0.9317
+        },
+        {
+          "text": "(Long lower wick)",
+          "confidence": 0.9455
+        },
+        {
+          "text": "on",
+          "confidence": 0.6033
+        },
+        {
+          "text": "HOW C",
+          "confidence": 0.7852
+        },
+        {
+          "text": "AN",
+          "confidence": 0.939
+        },
+        {
+          "text": "AY",
+          "confidence": 0.5855
+        },
+        {
+          "text": "ESTICKS",
+          "confidence": 0.8175
+        },
+        {
+          "text": "101",
+          "confidence": 0.5962
+        },
+        {
+          "text": "W",
+          "confidence": 0.8052
+        },
+        {
+          "text": "TYPES OF",
+          "confidence": 0.9675
+        },
+        {
+          "text": "> WITH",
+          "confidence": 0.8682
+        },
+        {
+          "text": "1",
+          "confidence": 0.8489
+        },
+        {
+          "text": "Sellers reject",
+          "confidence": 0.936
+        },
+        {
+          "text": "st",
+          "confidence": 0.9257
+        },
+        {
+          "text": "Price rises",
+          "confidence": 0.9525
+        },
+        {
+          "text": "the higher price",
+          "confidence": 0.9695
+        },
+        {
+          "text": "towards resistance",
+          "confidence": 0.9676
+        },
+        {
+          "text": "(Long upper wick)",
+          "confidence": 0.9595
+        },
+        {
+          "text": "v",
+          "confidence": 0.7131
+        },
+        {
+          "text": "+",
+          "confidence": 0.7131
+        },
+        {
+          "text": "‘< Retest",
+          "confidence": 0.7833
+        },
+        {
+          "text": "Resistance",
+          "confidence": 0.9669
+        },
+        {
+          "text": "Price falls",
+          "confidence": 0.9686
+        },
+        {
+          "text": "More touches = stronge",
+          "confidence": 0.9329
+        },
+        {
+          "text": "After breakout, price",
+          "confidence": 0.965
+        },
+        {
+          "text": "after rejection",
+          "confidence": 0.9552
+        },
+        {
+          "text": "level",
+          "confidence": 0.8242
+        },
+        {
+          "text": "often retests the level",
+          "confidence": 0.9383
+        },
+        {
+          "text": "SU",
+          "confidence": 0.8723
+        },
+        {
+          "text": "nc",
+          "confidence": 0.6091
+        },
+        {
+          "text": "4",
+          "confidence": 0.9223
+        },
+        {
+          "text": "Retest",
+          "confidence": 0.9606
+        },
+        {
+          "text": "Old support can become",
+          "confidence": 0.9597
+        },
+        {
+          "text": "Old resistance can become",
+          "confidence": 0.9522
+        },
+        {
+          "text": "new resistance",
+          "confidence": 0.9198
+        },
+        {
+          "text": "ew support",
+          "confidence": 0.8264
+        },
+        {
+          "text": "REAL CHART EXAMPLE (XAUUSD - 1H)",
+          "confidence": 0.8912
+        },
+        {
+          "text": "XAUUSD -",
+          "confidence": 0.9194
+        },
+        {
+          "text": "Resistance",
+          "confidence": 0.9692
+        },
+        {
+          "text": "2450.00",
+          "confidence": 0.6571
+        },
+        {
+          "text": "2440.00",
+          "confidence": 0.9429
+        },
+        {
+          "text": "2430.00",
+          "confidence": 0.9428
+        },
+        {
+          "text": "2420.00",
+          "confidence": 0.7828
+        },
+        {
+          "text": "it Hi,",
+          "confidence": 0.608
+        },
+        {
+          "text": "2410.00",
+          "confidence": 0.8788
+        },
+        {
+          "text": "lait wit!",
+          "confidence": 0.6078
+        },
+        {
+          "text": "i",
+          "confidence": 0.8204
+        },
+        {
+          "text": "0",
+          "confidence": 0.8837
+        },
+        {
+          "text": "2390.00",
+          "confidence": 0.8286
+        },
+        {
+          "text": "2380.00",
+          "confidence": 0.9428
+        },
+        {
+          "text": "12",
+          "confidence": 0.9462
+        },
+        {
+          "text": "13",
+          "confidence": 0.9567
+        },
+        {
+          "text": "14",
+          "confidence": 0.9199
+        },
+        {
+          "text": "©",
+          "confidence": 0.5932
+        },
+        {
+          "text": "(7) w",
+          "confidence": 0.5748
+        },
+        {
+          "text": "Support = buyers, Resistance = sellers.",
+          "confidence": 0.9555
+        },
+        {
+          "text": "Day",
+          "confidence": 0.9674
+        },
+        {
+          "text": "Candlesticks help confirm these levels.",
+          "confidence": 0.956
+        },
+        {
+          "text": "LY.",
+          "confidence": 0.9395
+        },
+        {
+          "text": "Long wicks show rejection.",
+          "confidence": 0.9365
+        },
+        {
+          "text": "Multiple touches make the level stronger.",
+          "confidence": 0.955
+        },
+        {
+          "text": "WITH CA",
+          "confidence": 0.7781
+        },
+        {
+          "text": "Look for breakout and retest.",
+          "confidence": 0.9652
+        },
+        {
+          "text": "Always analyse in context with trend.",
+          "confidence": 0.9665
+        },
+        {
+          "text": "it",
+          "confidence": 0.5648
+        },
+        {
+          "text": "SAME CONCEPT",
+          "confidence": 0.9336
+        },
+        {
+          "text": "MrTraderNK",
+          "confidence": 0.9132
+        },
+        {
+          "text": "A TRADER TODAY",
+          "confidence": 0.9165
+        },
+        {
+          "text": "BETTER TRADERS",
+          "confidence": 0.9595
+        },
+        {
+          "text": "DISCIPLINE | PATIENCE | CONSISTENCY",
+          "confidence": 0.9591
+        },
+        {
+          "text": "A BETTER TOMORROW",
+          "confidence": 0.8869
+        }
+      ]
+    },
+    {
+      "seconds": 2.24,
+      "frame": "02-0002.24s.jpg",
+      "lines": [
+        {
+          "text": "PRICE ACTION SERIES",
+          "confidence": 0.8339
+        },
+        {
+          "text": "LEARN | PRACTISE | TRADE",
+          "confidence": 0.9556
+        },
+        {
+          "text": "DAY 4 OF 7?",
+          "confidence": 0.8911
+        },
+        {
+          "text": "«Same",
+          "confidence": 0.9403
+        },
+        {
+          "text": "concept",
+          "confidence": 0.9317
+        },
+        {
+          "text": "PEC",
+          "confidence": 0.8316
+        },
+        {
+          "text": "”",
+          "confidence": 0.557
+        },
+        {
+          "text": "1A",
+          "confidence": 0.565
+        },
+        {
+          "text": "ORT",
+          "confidence": 0.9293
+        },
+        {
+          "text": "SIST",
+          "confidence": 0.7513
+        },
+        {
+          "text": "HOW",
+          "confidence": 0.8813
+        },
+        {
+          "text": "SH",
+          "confidence": 0.5699
+        },
+        {
+          "text": "Support and are price levels",
+          "confidence": 0.9074
+        },
+        {
+          "text": "where",
+          "confidence": 0.9696
+        },
+        {
+          "text": "Price falls",
+          "confidence": 0.9551
+        },
+        {
+          "text": "Price bounces",
+          "confidence": 0.9588
+        },
+        {
+          "text": "and moves up",
+          "confidence": 0.9534
+        },
+        {
+          "text": "up|",
+          "confidence": 0.7566
+        },
+        {
+          "text": "towards support",
+          "confidence": 0.948
+        },
+        {
+          "text": "|",
+          "confidence": 0.9505
+        },
+        {
+          "text": "Je",
+          "confidence": 0.6102
+        },
+        {
+          "text": "Buyers are strong",
+          "confidence": 0.9618
+        },
+        {
+          "text": "at this leve",
+          "confidence": 0.8993
+        },
+        {
+          "text": "at this level",
+          "confidence": 0.9588
+        },
+        {
+          "text": "Sellers are strong",
+          "confidence": 0.9394
+        },
+        {
+          "text": "iit",
+          "confidence": 0.5718
+        },
+        {
+          "text": "Price often bounces",
+          "confidence": 0.969
+        },
+        {
+          "text": "here",
+          "confidence": 0.9658
+        },
+        {
+          "text": "Price often falls",
+          "confidence": 0.9509
+        },
+        {
+          "text": "Acts as a demand zone",
+          "confidence": 0.9441
+        },
+        {
+          "text": "from here",
+          "confidence": 0.9501
+        },
+        {
+          "text": "Buyers reject",
+          "confidence": 0.8794
+        },
+        {
+          "text": "Acts as a supply zone",
+          "confidence": 0.9592
+        },
+        {
+          "text": "Support",
+          "confidence": 0.9687
+        },
+        {
+          "text": "the lower price",
+          "confidence": 0.9553
+        },
+        {
+          "text": "ex",
+          "confidence": 0.7051
+        },
+        {
+          "text": "(Long lower wick)",
+          "confidence": 0.966
+        },
+        {
+          "text": "HOW",
+          "confidence": 0.7337
+        },
+        {
+          "text": "CAN",
+          "confidence": 0.9656
+        },
+        {
+          "text": "ANY",
+          "confidence": 0.7067
+        },
+        {
+          "text": "SHOW",
+          "confidence": 0.7059
+        },
+        {
+          "text": "ISTANCE",
+          "confidence": 0.8698
+        },
+        {
+          "text": "TYPE",
+          "confidence": 0.8065
+        },
+        {
+          "text": "ITH CANDLESTICKS",
+          "confidence": 0.8688
+        },
+        {
+          "text": "Sellers reject",
+          "confidence": 0.9396
+        },
+        {
+          "text": "ost",
+          "confidence": 0.7799
+        },
+        {
+          "text": "Price rises",
+          "confidence": 0.9467
+        },
+        {
+          "text": "the higher price",
+          "confidence": 0.9695
+        },
+        {
+          "text": "towards resistance",
+          "confidence": 0.9688
+        },
+        {
+          "text": "‘Long upper wick)",
+          "confidence": 0.8494
+        },
+        {
+          "text": "v",
+          "confidence": 0.6425
+        },
+        {
+          "text": "4",
+          "confidence": 0.7413
+        },
+        {
+          "text": "‘< Retest",
+          "confidence": 0.7521
+        },
+        {
+          "text": "Resistance",
+          "confidence": 0.9672
+        },
+        {
+          "text": "Price falls",
+          "confidence": 0.9688
+        },
+        {
+          "text": "More touches = stronge",
+          "confidence": 0.9328
+        },
+        {
+          "text": "After breakout, price",
+          "confidence": 0.9652
+        },
+        {
+          "text": "after rejection",
+          "confidence": 0.9566
+        },
+        {
+          "text": "level",
+          "confidence": 0.8717
+        },
+        {
+          "text": "often retests the level",
+          "confidence": 0.944
+        },
+        {
+          "text": "4",
+          "confidence": 0.825
+        },
+        {
+          "text": "Old support can become",
+          "confidence": 0.9587
+        },
+        {
+          "text": "Old resistance can become",
+          "confidence": 0.9561
+        },
+        {
+          "text": "new resistance",
+          "confidence": 0.9304
+        },
+        {
+          "text": "new support",
+          "confidence": 0.8593
+        },
+        {
+          "text": "(5) REAL CHART E 1H)",
+          "confidence": 0.8347
+        }
+      ]
+    },
+    {
+      "seconds": 3.36,
+      "frame": "03-0003.36s.jpg",
+      "lines": [
+        {
+          "text": "PRICE ACTION SERIES",
+          "confidence": 0.7566
+        },
+        {
+          "text": "LEARN | PRACTISE | TRADE",
+          "confidence": 0.9521
+        },
+        {
+          "text": "DAY 4 OF 7?",
+          "confidence": 0.8724
+        },
+        {
+          "text": "«Same",
+          "confidence": 0.9302
+        },
+        {
+          "text": "”",
+          "confidence": 0.6677
+        },
+        {
+          "text": "PPO!",
+          "confidence": 0.6946
+        },
+        {
+          "text": "gat",
+          "confidence": 0.5965
+        },
+        {
+          "text": "WV",
+          "confidence": 0.7604
+        },
+        {
+          "text": "IS",
+          "confidence": 0.9515
+        },
+        {
+          "text": "ES",
+          "confidence": 0.9559
+        },
+        {
+          "text": "SIST",
+          "confidence": 0.8494
+        },
+        {
+          "text": "NC",
+          "confidence": 0.9695
+        },
+        {
+          "text": "HOt",
+          "confidence": 0.8456
+        },
+        {
+          "text": "ORT §",
+          "confidence": 0.7733
+        },
+        {
+          "text": "12)",
+          "confidence": 0.7944
+        },
+        {
+          "text": "Support and Resistance are price levels",
+          "confidence": 0.9572
+        },
+        {
+          "text": "where",
+          "confidence": 0.9698
+        },
+        {
+          "text": "Price falls",
+          "confidence": 0.9533
+        },
+        {
+          "text": "Price bounces",
+          "confidence": 0.8717
+        },
+        {
+          "text": "towards support",
+          "confidence": 0.9509
+        },
+        {
+          "text": "and moves up",
+          "confidence": 0.9573
+        },
+        {
+          "text": "Resistance",
+          "confidence": 0.6499
+        },
+        {
+          "text": "|",
+          "confidence": 0.866
+        },
+        {
+          "text": "are strong",
+          "confidence": 0.9604
+        },
+        {
+          "text": "at this level",
+          "confidence": 0.9199
+        },
+        {
+          "text": "Sellers are strong",
+          "confidence": 0.9646
+        },
+        {
+          "text": "at this level",
+          "confidence": 0.955
+        },
+        {
+          "text": "Price often bounces",
+          "confidence": 0.9689
+        },
+        {
+          "text": "from here",
+          "confidence": 0.963
+        },
+        {
+          "text": "Price often falls",
+          "confidence": 0.9538
+        },
+        {
+          "text": "from here",
+          "confidence": 0.9444
+        },
+        {
+          "text": "reject",
+          "confidence": 0.6487
+        },
+        {
+          "text": "Acts as a demand zone",
+          "confidence": 0.9461
+        },
+        {
+          "text": "Acts as a supply zone",
+          "confidence": 0.9604
+        },
+        {
+          "text": "Support",
+          "confidence": 0.9669
+        },
+        {
+          "text": "as",
+          "confidence": 0.6395
+        },
+        {
+          "text": "lower price",
+          "confidence": 0.9462
+        },
+        {
+          "text": "(Long lower wick)",
+          "confidence": 0.9666
+        },
+        {
+          "text": "‘HO",
+          "confidence": 0.6325
+        },
+        {
+          "text": "ANY",
+          "confidence": 0.7071
+        },
+        {
+          "text": "SHOW",
+          "confidence": 0.9447
+        },
+        {
+          "text": "ESISTA",
+          "confidence": 0.7972
+        },
+        {
+          "text": "NCE",
+          "confidence": 0.959
+        },
+        {
+          "text": "JITH",
+          "confidence": 0.5882
+        },
+        {
+          "text": "Price rises",
+          "confidence": 0.9509
+        },
+        {
+          "text": "Sellers reject",
+          "confidence": 0.9338
+        },
+        {
+          "text": "ost",
+          "confidence": 0.8805
+        },
+        {
+          "text": "towards resistance",
+          "confidence": 0.968
+        },
+        {
+          "text": "the higher price",
+          "confidence": 0.9692
+        },
+        {
+          "text": "v",
+          "confidence": 0.6491
+        },
+        {
+          "text": "(Long upper wick)",
+          "confidence": 0.9585
+        },
+        {
+          "text": "Retest",
+          "confidence": 0.869
+        },
+        {
+          "text": "Resistance",
+          "confidence": 0.9688
+        },
+        {
+          "text": "Price falls",
+          "confidence": 0.9642
+        },
+        {
+          "text": "level",
+          "confidence": 0.8815
+        },
+        {
+          "text": "More touches = stronger",
+          "confidence": 0.9562
+        },
+        {
+          "text": "often retests the level",
+          "confidence": 0.9417
+        },
+        {
+          "text": "After breakout, price",
+          "confidence": 0.9668
+        },
+        {
+          "text": "after rejection",
+          "confidence": 0.9549
+        },
+        {
+          "text": "Res",
+          "confidence": 0.7281
+        },
+        {
+          "text": "i",
+          "confidence": 0.5842
+        },
+        {
+          "text": "ity",
+          "confidence": 0.6114
+        },
+        {
+          "text": "—",
+          "confidence": 0.7456
+        },
+        {
+          "text": "Old support can become",
+          "confidence": 0.9591
+        },
+        {
+          "text": "Old resistance can become",
+          "confidence": 0.9631
+        },
+        {
+          "text": "new resistance",
+          "confidence": 0.9325
+        },
+        {
+          "text": "support",
+          "confidence": 0.8857
+        },
+        {
+          "text": "LE (XAUUSD - 1H)",
+          "confidence": 0.8262
+        }
+      ]
+    },
+    {
+      "seconds": 4.49,
+      "frame": "04-0004.49s.jpg",
+      "lines": [
+        {
+          "text": "SERIES",
+          "confidence": 0.9612
+        },
+        {
+          "text": "LEARN | PRACTISE | TRADE",
+          "confidence": 0.9575
+        },
+        {
+          "text": "DAY 4 OF 7?",
+          "confidence": 0.895
+        },
+        {
+          "text": "«Same",
+          "confidence": 0.9453
+        },
+        {
+          "text": "PEC",
+          "confidence": 0.7401
+        },
+        {
+          "text": "PPO!",
+          "confidence": 0.7271
+        },
+        {
+          "text": "IDL",
+          "confidence": 0.9257
+        },
+        {
+          "text": "T I",
+          "confidence": 0.8199
+        },
+        {
+          "text": "ESISTA",
+          "confidence": 0.9255
+        },
+        {
+          "text": "HOW CA",
+          "confidence": 0.8739
+        },
+        {
+          "text": "10W",
+          "confidence": 0.8449
+        },
+        {
+          "text": "12)",
+          "confidence": 0.6453
+        },
+        {
+          "text": "Support and Resistance are price levels",
+          "confidence": 0.9552
+        },
+        {
+          "text": "where",
+          "confidence": 0.9698
+        },
+        {
+          "text": "Price falls",
+          "confidence": 0.9513
+        },
+        {
+          "text": "Price bounces",
+          "confidence": 0.9498
+        },
+        {
+          "text": "10",
+          "confidence": 0.9677
+        },
+        {
+          "text": "h",
+          "confidence": 0.9312
+        },
+        {
+          "text": "€ 0",
+          "confidence": 0.8117
+        },
+        {
+          "text": "towards support",
+          "confidence": 0.9484
+        },
+        {
+          "text": "and moves up",
+          "confidence": 0.9512
+        },
+        {
+          "text": "Biers are strong",
+          "confidence": 0.8479
+        },
+        {
+          "text": "at this level",
+          "confidence": 0.9261
+        },
+        {
+          "text": "Sellers are strong",
+          "confidence": 0.9627
+        },
+        {
+          "text": "at this level",
+          "confidence": 0.964
+        },
+        {
+          "text": "iit",
+          "confidence": 0.5622
+        },
+        {
+          "text": "Price often bounces",
+          "confidence": 0.9641
+        },
+        {
+          "text": "from here",
+          "confidence": 0.9646
+        },
+        {
+          "text": "Price often falls",
+          "confidence": 0.9403
+        },
+        {
+          "text": "from here",
+          "confidence": 0.9518
+        },
+        {
+          "text": "Buyers reject",
+          "confidence": 0.8685
+        },
+        {
+          "text": "Acts as a demand zone",
+          "confidence": 0.9489
+        },
+        {
+          "text": "Acts as a supply zone",
+          "confidence": 0.9583
+        },
+        {
+          "text": "Support",
+          "confidence": 0.9664
+        },
+        {
+          "text": "lower price",
+          "confidence": 0.9527
+        },
+        {
+          "text": "(Long lower wick)",
+          "confidence": 0.9326
+        },
+        {
+          "text": "CAN",
+          "confidence": 0.9592
+        },
+        {
+          "text": "CAN",
+          "confidence": 0.949
+        },
+        {
+          "text": "ESTICKS S",
+          "confidence": 0.9178
+        },
+        {
+          "text": "10W",
+          "confidence": 0.7224
+        },
+        {
+          "text": "SISTANCE?",
+          "confidence": 0.8723
+        },
+        {
+          "text": "Price rises",
+          "confidence": 0.95
+        },
+        {
+          "text": "Sellers reject",
+          "confidence": 0.9351
+        },
+        {
+          "text": "hes",
+          "confidence": 0.7866
+        },
+        {
+          "text": "towards resistance",
+          "confidence": 0.9666
+        },
+        {
+          "text": "the higher price",
+          "confidence": 0.9693
+        },
+        {
+          "text": "(Long upper wick)",
+          "confidence": 0.9568
+        },
+        {
+          "text": "‘< Retest",
+          "confidence": 0.7934
+        },
+        {
+          "text": "Price falls",
+          "confidence": 0.9689
+        },
+        {
+          "text": "level",
+          "confidence": 0.9001
+        },
+        {
+          "text": "More touches = stronger",
+          "confidence": 0.9565
+        },
+        {
+          "text": "_often retests the level",
+          "confidence": 0.926
+        },
+        {
+          "text": "After breakout, price",
+          "confidence": 0.9514
+        },
+        {
+          "text": "after rejection",
+          "confidence": 0.9512
+        },
+        {
+          "text": "3. Suy",
+          "confidence": 0.711
+        },
+        {
+          "text": "\\",
+          "confidence": 0.9306
+        },
+        {
+          "text": "Old support can become",
+          "confidence": 0.9577
+        },
+        {
+          "text": "Old resistance can become",
+          "confidence": 0.9544
+        },
+        {
+          "text": "new resistance",
+          "confidence": 0.9237
+        },
+        {
+          "text": "support",
+          "confidence": 0.8933
+        },
+        {
+          "text": "LE (",
+          "confidence": 0.8647
+        },
+        {
+          "text": "4H)",
+          "confidence": 0.598
+        },
+        {
+          "text": "ART",
+          "confidence": 0.8349
+        },
+        {
+          "text": "XAUUSD - 1H",
+          "confidence": 0.9297
+        },
+        {
+          "text": "Resistance",
+          "confidence": 0.9666
+        },
+        {
+          "text": "2450.00",
+          "confidence": 0.6203
+        },
+        {
+          "text": "2440.00",
+          "confidence": 0.9442
+        },
+        {
+          "text": "2430.00",
+          "confidence": 0.9367
+        },
+        {
+          "text": "2420.00",
+          "confidence": 0.8279
+        },
+        {
+          "text": "il",
+          "confidence": 0.9585
+        },
+        {
+          "text": "th",
+          "confidence": 0.7091
+        },
+        {
+          "text": "2410.00",
+          "confidence": 0.8777
+        },
+        {
+          "text": "2398.20 |",
+          "confidence": 0.7257
+        },
+        {
+          "text": "2390.00",
+          "confidence": 0.7462
+        },
+        {
+          "text": "2380.00",
+          "confidence": 0.9412
+        },
+        {
+          "text": "12",
+          "confidence": 0.9421
+        },
+        {
+          "text": "©",
+          "confidence": 0.5648
+        },
+        {
+          "text": "(7) w series",
+          "confidence": 0.6803
+        },
+        {
+          "text": "©@_ Support = buyers, Resistance = sellers.",
+          "confidence": 0.9007
+        },
+        {
+          "text": "Day 5:",
+          "confidence": 0.9567
+        },
+        {
+          "text": "Candlesticks help confirm these levels.",
+          "confidence": 0.959
+        },
+        {
+          "text": "if",
+          "confidence": 0.6308
+        },
+        {
+          "text": "Long wicks show rejection.",
+          "confidence": 0.9468
+        },
+        {
+          "text": "Multiple touches make the level stronger.",
+          "confidence": 0.9627
+        },
+        {
+          "text": "Look for breakout and retest.",
+          "confidence": 0.9632
+        },
+        {
+          "text": "Always analyse in context with trend.",
+          "confidence": 0.9667
+        },
+        {
+          "text": "MrTraderNK",
+          "confidence": 0.912
+        },
+        {
+          "text": "SAME CONCEPT",
+          "confidence": 0.9404
+        },
+        {
+          "text": "A TRADER TODAY",
+          "confidence": 0.924
+        },
+        {
+          "text": "BETTER TRADERS",
+          "confidence": 0.9407
+        },
+        {
+          "text": "DISCIPLINE | PATIENCE | CONSISTENCY",
+          "confidence": 0.9569
+        },
+        {
+          "text": "A BETTER TOMORROW",
+          "confidence": 0.8939
+        }
+      ]
+    },
+    {
+      "seconds": 5.61,
+      "frame": "05-0005.61s.jpg",
+      "lines": [
+        {
+          "text": "PRICE ACTION SERIES",
+          "confidence": 0.7053
+        },
+        {
+          "text": "LEARN | PRACTISE | TRADE",
+          "confidence": 0.9563
+        },
+        {
+          "text": "DAY 4 OF 7?",
+          "confidence": 0.9069
+        },
+        {
+          "text": "«Same",
+          "confidence": 0.9415
+        },
+        {
+          "text": "concept",
+          "confidence": 0.8973
+        },
+        {
+          "text": "”",
+          "confidence": 0.6052
+        },
+        {
+          "text": "Bas",
+          "confidence": 0.6181
+        },
+        {
+          "text": "[6",
+          "confidence": 0.7803
+        },
+        {
+          "text": "portunities",
+          "confidence": 0.6477
+        },
+        {
+          "text": "STANCE?",
+          "confidence": 0.6944
+        },
+        {
+          "text": "WHAT IS",
+          "confidence": 0.7617
+        },
+        {
+          "text": "ORT &",
+          "confidence": 0.8512
+        },
+        {
+          "text": "HOI",
+          "confidence": 0.5884
+        },
+        {
+          "text": "| CAN",
+          "confidence": 0.7295
+        },
+        {
+          "text": "OW",
+          "confidence": 0.9054
+        },
+        {
+          "text": "Support and Resistance are price levels",
+          "confidence": 0.9585
+        },
+        {
+          "text": "where",
+          "confidence": 0.9699
+        },
+        {
+          "text": "Price falls",
+          "confidence": 0.9504
+        },
+        {
+          "text": "Price bounces",
+          "confidence": 0.9571
+        },
+        {
+          "text": "towards support",
+          "confidence": 0.9485
+        },
+        {
+          "text": "and moves up",
+          "confidence": 0.9367
+        },
+        {
+          "text": "|",
+          "confidence": 0.9462
+        },
+        {
+          "text": "Buyers are strong",
+          "confidence": 0.9457
+        },
+        {
+          "text": "at this leve",
+          "confidence": 0.9208
+        },
+        {
+          "text": "|",
+          "confidence": 0.7929
+        },
+        {
+          "text": "Sellers are strong",
+          "confidence": 0.9658
+        },
+        {
+          "text": "at this level",
+          "confidence": 0.9615
+        },
+        {
+          "text": "Price often bounces",
+          "confidence": 0.9686
+        },
+        {
+          "text": "I i",
+          "confidence": 0.6585
+        },
+        {
+          "text": "‘rom here",
+          "confidence": 0.796
+        },
+        {
+          "text": "Price often falls",
+          "confidence": 0.9566
+        },
+        {
+          "text": "Acts as a demand zone",
+          "confidence": 0.9521
+        },
+        {
+          "text": "from here",
+          "confidence": 0.9497
+        },
+        {
+          "text": "Buyers reject",
+          "confidence": 0.8707
+        },
+        {
+          "text": "Acts as a supply zone",
+          "confidence": 0.9617
+        },
+        {
+          "text": "Support",
+          "confidence": 0.9677
+        },
+        {
+          "text": "is",
+          "confidence": 0.551
+        },
+        {
+          "text": "lower price",
+          "confidence": 0.9519
+        },
+        {
+          "text": "(Long lower wick)",
+          "confidence": 0.9666
+        },
+        {
+          "text": "HOW CANDLESTIC",
+          "confidence": 0.9098
+        },
+        {
+          "text": "KS",
+          "confidence": 0.9396
+        },
+        {
+          "text": "HOW RES",
+          "confidence": 0.7947
+        },
+        {
+          "text": "NCE",
+          "confidence": 0.9658
+        },
+        {
+          "text": "TYPES 0",
+          "confidence": 0.9593
+        },
+        {
+          "text": "> WITH.",
+          "confidence": 0.7917
+        },
+        {
+          "text": "tNDLESTICK:",
+          "confidence": 0.7274
+        },
+        {
+          "text": "CK",
+          "confidence": 0.9162
+        },
+        {
+          "text": "Sellers",
+          "confidence": 0.9337
+        },
+        {
+          "text": "1. Multi",
+          "confidence": 0.5992
+        },
+        {
+          "text": "ost",
+          "confidence": 0.7924
+        },
+        {
+          "text": "Price rises",
+          "confidence": 0.9464
+        },
+        {
+          "text": "the higher price",
+          "confidence": 0.9694
+        },
+        {
+          "text": "towards resistance",
+          "confidence": 0.9678
+        },
+        {
+          "text": "‘Long upper wick)",
+          "confidence": 0.8302
+        },
+        {
+          "text": "v",
+          "confidence": 0.7065
+        },
+        {
+          "text": "+",
+          "confidence": 0.8326
+        },
+        {
+          "text": "‘< Retest",
+          "confidence": 0.7812
+        },
+        {
+          "text": "Resistance",
+          "confidence": 0.9698
+        },
+        {
+          "text": "Price falls",
+          "confidence": 0.969
+        },
+        {
+          "text": "More touches = stronge",
+          "confidence": 0.9354
+        },
+        {
+          "text": "After breakout, price",
+          "confidence": 0.9659
+        },
+        {
+          "text": "after rejection",
+          "confidence": 0.951
+        },
+        {
+          "text": "level",
+          "confidence": 0.8672
+        },
+        {
+          "text": "often retests the level",
+          "confidence": 0.9346
+        },
+        {
+          "text": "4",
+          "confidence": 0.569
+        },
+        {
+          "text": "Retest",
+          "confidence": 0.9687
+        },
+        {
+          "text": "Old support can become",
+          "confidence": 0.9557
+        },
+        {
+          "text": "Old resistance can become",
+          "confidence": 0.9537
+        },
+        {
+          "text": "new resistance",
+          "confidence": 0.8854
+        },
+        {
+          "text": "support",
+          "confidence": 0.8903
+        },
+        {
+          "text": "REAL (XAUUSD - 1H)",
+          "confidence": 0.7331
+        },
+        {
+          "text": "XAUUSD -",
+          "confidence": 0.9179
+        },
+        {
+          "text": "Resistance",
+          "confidence": 0.9697
+        },
+        {
+          "text": "2450.00",
+          "confidence": 0.5697
+        },
+        {
+          "text": "2440.00",
+          "confidence": 0.9478
+        },
+        {
+          "text": "2430.00",
+          "confidence": 0.9473
+        },
+        {
+          "text": "2420.00",
+          "confidence": 0.8213
+        },
+        {
+          "text": "2410.00",
+          "confidence": 0.9041
+        },
+        {
+          "text": "My",
+          "confidence": 0.607
+        },
+        {
+          "text": "2390.00",
+          "confidence": 0.7859
+        },
+        {
+          "text": "2380.00",
+          "confidence": 0.9376
+        },
+        {
+          "text": "12",
+          "confidence": 0.9427
+        },
+        {
+          "text": "13",
+          "confidence": 0.9574
+        },
+        {
+          "text": "14",
+          "confidence": 0.8801
+        },
+        {
+          "text": "©",
+          "confidence": 0.6131
+        },
+        {
+          "text": "IN",
+          "confidence": 0.8129
+        },
+        {
+          "text": "Support = buyers, Resistance = sellers.",
+          "confidence": 0.9476
+        },
+        {
+          "text": "Day",
+          "confidence": 0.9582
+        },
+        {
+          "text": "Candlesticks help confirm these levels.",
+          "confidence": 0.9511
+        },
+        {
+          "text": "LY.",
+          "confidence": 0.8762
+        },
+        {
+          "text": "Long wicks show rejection.",
+          "confidence": 0.9428
+        },
+        {
+          "text": "Multiple touches make the level stronger.",
+          "confidence": 0.9582
+        },
+        {
+          "text": "WITH",
+          "confidence": 0.7137
+        },
+        {
+          "text": "Look for breakout and retest.",
+          "confidence": 0.9651
+        },
+        {
+          "text": "Always analyse in context with trend.",
+          "confidence": 0.9662
+        },
+        {
+          "text": "SAME CONCEPT",
+          "confidence": 0.9313
+        },
+        {
+          "text": "MrTraderNK",
+          "confidence": 0.91
+        },
+        {
+          "text": "A TRADER TODAY",
+          "confidence": 0.9275
+        },
+        {
+          "text": "BETTER TRADERS",
+          "confidence": 0.9279
+        },
+        {
+          "text": "DISCIPLINE | PATIENCE | CONSISTENCY",
+          "confidence": 0.9601
+        },
+        {
+          "text": "A BETTER TOMORROW",
+          "confidence": 0.8953
+        }
+      ]
+    },
+    {
+      "seconds": 6.73,
+      "frame": "06-0006.73s.jpg",
+      "lines": [
+        {
+          "text": "PRICE ACTION SERIES",
+          "confidence": 0.7292
+        },
+        {
+          "text": "LEARN | PRACTISE | TRADE",
+          "confidence": 0.9561
+        },
+        {
+          "text": "DAY 4 OF 7?",
+          "confidence": 0.9024
+        },
+        {
+          "text": "«Same",
+          "confidence": 0.9483
+        },
+        {
+          "text": "concept",
+          "confidence": 0.9321
+        },
+        {
+          "text": "VDL",
+          "confidence": 0.9392
+        },
+        {
+          "text": "> |",
+          "confidence": 0.7196
+        },
+        {
+          "text": "rIC (",
+          "confidence": 0.7983
+        },
+        {
+          "text": "J",
+          "confidence": 0.6584
+        },
+        {
+          "text": "portunities",
+          "confidence": 0.6472
+        },
+        {
+          "text": "JHAT IS j",
+          "confidence": 0.8481
+        },
+        {
+          "text": "TAN",
+          "confidence": 0.678
+        },
+        {
+          "text": "|@",
+          "confidence": 0.7892
+        },
+        {
+          "text": "CAN",
+          "confidence": 0.9622
+        },
+        {
+          "text": "SH",
+          "confidence": 0.8424
+        },
+        {
+          "text": "10",
+          "confidence": 0.9679
+        },
+        {
+          "text": "Support and Resistance are price levels",
+          "confidence": 0.959
+        },
+        {
+          "text": "where",
+          "confidence": 0.97
+        },
+        {
+          "text": "Price falls",
+          "confidence": 0.9536
+        },
+        {
+          "text": "Price bounces",
+          "confidence": 0.9479
+        },
+        {
+          "text": "towards support",
+          "confidence": 0.9515
+        },
+        {
+          "text": "and moves up",
+          "confidence": 0.9539
+        },
+        {
+          "text": "|",
+          "confidence": 0.9537
+        },
+        {
+          "text": "Buyers are strong",
+          "confidence": 0.9569
+        },
+        {
+          "text": "at this leve",
+          "confidence": 0.9033
+        },
+        {
+          "text": "|",
+          "confidence": 0.837
+        },
+        {
+          "text": "* Sellers are strong",
+          "confidence": 0.8848
+        },
+        {
+          "text": "at this level",
+          "confidence": 0.9568
+        },
+        {
+          "text": "iit",
+          "confidence": 0.554
+        },
+        {
+          "text": "Price often bounces",
+          "confidence": 0.9687
+        },
+        {
+          "text": "i i",
+          "confidence": 0.6482
+        },
+        {
+          "text": "‘rom here",
+          "confidence": 0.8042
+        },
+        {
+          "text": "Price often falls",
+          "confidence": 0.9618
+        },
+        {
+          "text": "Acts as a demand zone",
+          "confidence": 0.9439
+        },
+        {
+          "text": "from here",
+          "confidence": 0.9475
+        },
+        {
+          "text": "Buyers reject",
+          "confidence": 0.8378
+        },
+        {
+          "text": "Acts as a supply zone",
+          "confidence": 0.9597
+        },
+        {
+          "text": "Support",
+          "confidence": 0.9652
+        },
+        {
+          "text": "lower price",
+          "confidence": 0.9359
+        },
+        {
+          "text": "(Long lower wick)",
+          "confidence": 0.9664
+        },
+        {
+          "text": "HOW",
+          "confidence": 0.5711
+        },
+        {
+          "text": "ANY",
+          "confidence": 0.6177
+        },
+        {
+          "text": "TIC",
+          "confidence": 0.6333
+        },
+        {
+          "text": "KS SHOW",
+          "confidence": 0.9586
+        },
+        {
+          "text": "RES",
+          "confidence": 0.8377
+        },
+        {
+          "text": "TANCE",
+          "confidence": 0.9361
+        },
+        {
+          "text": "TYPES 0",
+          "confidence": 0.9643
+        },
+        {
+          "text": "2 WITH CANDLESTICKS",
+          "confidence": 0.9085
+        },
+        {
+          "text": "Sellers reject",
+          "confidence": 0.9276
+        },
+        {
+          "text": "1.",
+          "confidence": 0.7689
+        },
+        {
+          "text": "Ault",
+          "confidence": 0.6947
+        },
+        {
+          "text": "est",
+          "confidence": 0.875
+        },
+        {
+          "text": "Price rises",
+          "confidence": 0.953
+        },
+        {
+          "text": "the higher price",
+          "confidence": 0.969
+        },
+        {
+          "text": "towards resistance",
+          "confidence": 0.9636
+        },
+        {
+          "text": "‘Long upper wick)",
+          "confidence": 0.8782
+        },
+        {
+          "text": "v",
+          "confidence": 0.598
+        },
+        {
+          "text": "+",
+          "confidence": 0.8142
+        },
+        {
+          "text": "‘< Retest",
+          "confidence": 0.7803
+        },
+        {
+          "text": "Resistance",
+          "confidence": 0.9693
+        },
+        {
+          "text": "Price falls",
+          "confidence": 0.9688
+        },
+        {
+          "text": "More touches = stronge",
+          "confidence": 0.934
+        },
+        {
+          "text": "After breakout, price",
+          "confidence": 0.9491
+        },
+        {
+          "text": "after rejection",
+          "confidence": 0.9486
+        },
+        {
+          "text": "level",
+          "confidence": 0.9083
+        },
+        {
+          "text": "often retests the level",
+          "confidence": 0.942
+        },
+        {
+          "text": "4",
+          "confidence": 0.9592
+        },
+        {
+          "text": "Retest",
+          "confidence": 0.9684
+        },
+        {
+          "text": "Old support can become",
+          "confidence": 0.9597
+        },
+        {
+          "text": "Old resistance can become",
+          "confidence": 0.9616
+        },
+        {
+          "text": "new resistance",
+          "confidence": 0.9268
+        },
+        {
+          "text": "support",
+          "confidence": 0.9208
+        },
+        {
+          "text": "REAL CHART AUUSD 1H)",
+          "confidence": 0.7657
+        },
+        {
+          "text": "XAUUSD -",
+          "confidence": 0.9159
+        },
+        {
+          "text": "Resistance",
+          "confidence": 0.9645
+        },
+        {
+          "text": "2450.00",
+          "confidence": 0.7106
+        },
+        {
+          "text": "By",
+          "confidence": 0.644
+        },
+        {
+          "text": "2440.00",
+          "confidence": 0.952
+        },
+        {
+          "text": "2430.00",
+          "confidence": 0.9418
+        },
+        {
+          "text": "2420.00",
+          "confidence": 0.8201
+        },
+        {
+          "text": "it",
+          "confidence": 0.7046
+        },
+        {
+          "text": "ill",
+          "confidence": 0.6462
+        },
+        {
+          "text": "2410.00",
+          "confidence": 0.8972
+        },
+        {
+          "text": "My",
+          "confidence": 0.648
+        },
+        {
+          "text": "2390.00",
+          "confidence": 0.7509
+        },
+        {
+          "text": "2380.00",
+          "confidence": 0.9419
+        },
+        {
+          "text": "12",
+          "confidence": 0.9337
+        },
+        {
+          "text": "13",
+          "confidence": 0.9593
+        },
+        {
+          "text": "14",
+          "confidence": 0.85
+        },
+        {
+          "text": "©",
+          "confidence": 0.6501
+        },
+        {
+          "text": "IN",
+          "confidence": 0.9155
+        },
+        {
+          "text": "Support = buyers, Resistance = sellers.",
+          "confidence": 0.9623
+        },
+        {
+          "text": "Day",
+          "confidence": 0.9691
+        },
+        {
+          "text": "Candlesticks help confirm these levels.",
+          "confidence": 0.956
+        },
+        {
+          "text": "Long wicks show rejection.",
+          "confidence": 0.9111
+        },
+        {
+          "text": "D Al",
+          "confidence": 0.916
+        },
+        {
+          "text": "Multiple touches make the level stronger.",
+          "confidence": 0.9559
+        },
+        {
+          "text": "WITH On!",
+          "confidence": 0.8052
+        },
+        {
+          "text": "Look for breakout and retest.",
+          "confidence": 0.9663
+        },
+        {
+          "text": "Always analyse in context with trend.",
+          "confidence": 0.9656
+        },
+        {
+          "text": "fl",
+          "confidence": 0.5857
+        },
+        {
+          "text": "SAME CONCEPT",
+          "confidence": 0.9307
+        },
+        {
+          "text": "MrTraderNK",
+          "confidence": 0.9139
+        },
+        {
+          "text": "A TRADER TODAY",
+          "confidence": 0.9193
+        },
+        {
+          "text": "BETTER TRADERS",
+          "confidence": 0.9184
+        },
+        {
+          "text": "DISCIPLINE | PATIENCE | CONSISTENCY",
+          "confidence": 0.9543
+        },
+        {
+          "text": "A BETTER TOMORROW",
+          "confidence": 0.9014
+        }
+      ]
+    },
+    {
+      "seconds": 7.85,
+      "frame": "07-0007.85s.jpg",
+      "lines": [
+        {
+          "text": "PRICE ACTION SERIES",
+          "confidence": 0.7629
+        },
+        {
+          "text": "LEARN | PRACTISE | TRADE",
+          "confidence": 0.9548
+        },
+        {
+          "text": "DAY 4 OF 7?",
+          "confidence": 0.9078
+        },
+        {
+          "text": "«Same",
+          "confidence": 0.9426
+        },
+        {
+          "text": "WIT",
+          "confidence": 0.7885
+        },
+        {
+          "text": "Bas",
+          "confidence": 0.5524
+        },
+        {
+          "text": "ru",
+          "confidence": 0.8143
+        },
+        {
+          "text": "£",
+          "confidence": 0.6529
+        },
+        {
+          "text": "IC",
+          "confidence": 0.8354
+        },
+        {
+          "text": "STANCE;",
+          "confidence": 0.751
+        },
+        {
+          "text": "Wi",
+          "confidence": 0.6941
+        },
+        {
+          "text": "T IS",
+          "confidence": 0.8503
+        },
+        {
+          "text": "TAN",
+          "confidence": 0.678
+        },
+        {
+          "text": "|@",
+          "confidence": 0.804
+        },
+        {
+          "text": "HOW CA",
+          "confidence": 0.966
+        },
+        {
+          "text": "AN",
+          "confidence": 0.9537
+        },
+        {
+          "text": "Support and Resistance are price levels",
+          "confidence": 0.9617
+        },
+        {
+          "text": "where",
+          "confidence": 0.97
+        },
+        {
+          "text": "Price falls",
+          "confidence": 0.9531
+        },
+        {
+          "text": "Price bounces",
+          "confidence": 0.9174
+        },
+        {
+          "text": "towards support",
+          "confidence": 0.9509
+        },
+        {
+          "text": "and moves up",
+          "confidence": 0.9596
+        },
+        {
+          "text": "|",
+          "confidence": 0.9537
+        },
+        {
+          "text": "Buyers are strong",
+          "confidence": 0.9524
+        },
+        {
+          "text": "at this leve",
+          "confidence": 0.8888
+        },
+        {
+          "text": "|",
+          "confidence": 0.837
+        },
+        {
+          "text": "* Sellers are strong",
+          "confidence": 0.8709
+        },
+        {
+          "text": "at this level",
+          "confidence": 0.9568
+        },
+        {
+          "text": "Price often bounces",
+          "confidence": 0.968
+        },
+        {
+          "text": "I it",
+          "confidence": 0.6949
+        },
+        {
+          "text": "here",
+          "confidence": 0.9661
+        },
+        {
+          "text": "Price often falls",
+          "confidence": 0.9618
+        },
+        {
+          "text": "Acts as a demand zone",
+          "confidence": 0.9509
+        },
+        {
+          "text": "from here",
+          "confidence": 0.9484
+        },
+        {
+          "text": "Buyers reject",
+          "confidence": 0.8423
+        },
+        {
+          "text": "Acts as a supply zone",
+          "confidence": 0.961
+        },
+        {
+          "text": "Support",
+          "confidence": 0.9621
+        },
+        {
+          "text": "lower price",
+          "confidence": 0.9382
+        },
+        {
+          "text": "(Long lower wick)",
+          "confidence": 0.9655
+        },
+        {
+          "text": "HOW",
+          "confidence": 0.6257
+        },
+        {
+          "text": "ANY",
+          "confidence": 0.7502
+        },
+        {
+          "text": "TIC",
+          "confidence": 0.578
+        },
+        {
+          "text": "KS S|",
+          "confidence": 0.8691
+        },
+        {
+          "text": "HOW RES",
+          "confidence": 0.8333
+        },
+        {
+          "text": "TANCE",
+          "confidence": 0.9312
+        },
+        {
+          "text": "TYPES 0",
+          "confidence": 0.9643
+        },
+        {
+          "text": "2 WITH CANDLESTICKS",
+          "confidence": 0.9085
+        },
+        {
+          "text": "Sellers reject",
+          "confidence": 0.9353
+        },
+        {
+          "text": "1.",
+          "confidence": 0.7689
+        },
+        {
+          "text": "Milt",
+          "confidence": 0.6157
+        },
+        {
+          "text": "est",
+          "confidence": 0.875
+        },
+        {
+          "text": "Price rises",
+          "confidence": 0.9404
+        },
+        {
+          "text": "the higher price",
+          "confidence": 0.9695
+        },
+        {
+          "text": "towards resistance",
+          "confidence": 0.9557
+        },
+        {
+          "text": "‘Long upper wick)",
+          "confidence": 0.8782
+        },
+        {
+          "text": "v",
+          "confidence": 0.6317
+        },
+        {
+          "text": "4",
+          "confidence": 0.6925
+        },
+        {
+          "text": "‘< Retest",
+          "confidence": 0.7803
+        },
+        {
+          "text": "Resistance",
+          "confidence": 0.9693
+        },
+        {
+          "text": "Price falls",
+          "confidence": 0.9688
+        },
+        {
+          "text": "More touches = stronge",
+          "confidence": 0.9355
+        },
+        {
+          "text": "After breakout, price",
+          "confidence": 0.9595
+        },
+        {
+          "text": "after rejection",
+          "confidence": 0.9486
+        },
+        {
+          "text": "level",
+          "confidence": 0.9083
+        },
+        {
+          "text": "often retests the level",
+          "confidence": 0.942
+        },
+        {
+          "text": "4",
+          "confidence": 0.9592
+        },
+        {
+          "text": "Retest",
+          "confidence": 0.9686
+        },
+        {
+          "text": "Old support can become",
+          "confidence": 0.9559
+        },
+        {
+          "text": "Old resistance can become",
+          "confidence": 0.9555
+        },
+        {
+          "text": "new resistance",
+          "confidence": 0.9288
+        },
+        {
+          "text": "support",
+          "confidence": 0.8713
+        },
+        {
+          "text": "(5)",
+          "confidence": 0.8741
+        },
+        {
+          "text": ")",
+          "confidence": 0.8014
+        },
+        {
+          "text": "CHART E. XAUUSD -",
+          "confidence": 0.7532
+        },
+        {
+          "text": "XAUUSD -",
+          "confidence": 0.916
+        },
+        {
+          "text": "Resistance",
+          "confidence": 0.9664
+        },
+        {
+          "text": "2450.00",
+          "confidence": 0.6243
+        },
+        {
+          "text": "By",
+          "confidence": 0.644
+        },
+        {
+          "text": "2440.00",
+          "confidence": 0.9359
+        },
+        {
+          "text": "2430.00",
+          "confidence": 0.9418
+        },
+        {
+          "text": "2420.00",
+          "confidence": 0.8214
+        },
+        {
+          "text": "it",
+          "confidence": 0.7046
+        },
+        {
+          "text": "ill",
+          "confidence": 0.624
+        },
+        {
+          "text": "2410.00",
+          "confidence": 0.8727
+        },
+        {
+          "text": "My",
+          "confidence": 0.6488
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,429 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Pro trader ranks",
+          "confidence": 0.962
+        },
+        {
+          "text": "common strategies",
+          "confidence": 0.9635
+        },
+        {
+          "text": "10",
+          "confidence": 0.9689
+        },
+        {
+          "text": "=",
+          "confidence": 0.5843
+        },
+        {
+          "text": "SOS",
+          "confidence": 0.8022
+        }
+      ]
+    },
+    {
+      "seconds": 4.38,
+      "frame": "01-0004.38s.jpg",
+      "lines": [
+        {
+          "text": "Pro trader ranks",
+          "confidence": 0.9577
+        },
+        {
+          "text": "common strategies",
+          "confidence": 0.9605
+        },
+        {
+          "text": "|",
+          "confidence": 0.7071
+        },
+        {
+          "text": "Overbou;",
+          "confidence": 0.8821
+        },
+        {
+          "text": "Lower",
+          "confidence": 0.9678
+        },
+        {
+          "text": "Oversold",
+          "confidence": 0.9321
+        },
+        {
+          "text": "Bands Narrow",
+          "confidence": 0.9683
+        },
+        {
+          "text": "Bands Far Apart",
+          "confidence": 0.9644
+        },
+        {
+          "text": "Volatility Decreases",
+          "confidence": 0.9652
+        },
+        {
+          "text": "Highly Volatile",
+          "confidence": 0.9644
+        }
+      ]
+    },
+    {
+      "seconds": 8.76,
+      "frame": "02-0008.76s.jpg",
+      "lines": [
+        {
+          "text": "Pro trader ranks",
+          "confidence": 0.9612
+        },
+        {
+          "text": "common strategies",
+          "confidence": 0.9633
+        },
+        {
+          "text": "/",
+          "confidence": 0.6557
+        },
+        {
+          "text": "vWAP",
+          "confidence": 0.9099
+        },
+        {
+          "text": "a",
+          "confidence": 0.8273
+        }
+      ]
+    },
+    {
+      "seconds": 13.14,
+      "frame": "03-0013.14s.jpg",
+      "lines": [
+        {
+          "text": "Pro trader ranks",
+          "confidence": 0.9562
+        },
+        {
+          "text": "common strategies",
+          "confidence": 0.9611
+        },
+        {
+          "text": "0.236",
+          "confidence": 0.9653
+        },
+        {
+          "text": "0.382",
+          "confidence": 0.9664
+        },
+        {
+          "text": "0.5",
+          "confidence": 0.9631
+        },
+        {
+          "text": "0.618",
+          "confidence": 0.9668
+        },
+        {
+          "text": "0.786",
+          "confidence": 0.9689
+        }
+      ]
+    },
+    {
+      "seconds": 17.51,
+      "frame": "04-0017.51s.jpg",
+      "lines": [
+        {
+          "text": "Pro trader ranks",
+          "confidence": 0.9621
+        },
+        {
+          "text": "common strategies",
+          "confidence": 0.9624
+        },
+        {
+          "text": "i",
+          "confidence": 0.5503
+        },
+        {
+          "text": "y",
+          "confidence": 0.8147
+        },
+        {
+          "text": ">",
+          "confidence": 0.6806
+        },
+        {
+          "text": "ll",
+          "confidence": 0.6728
+        },
+        {
+          "text": "%",
+          "confidence": 0.6919
+        }
+      ]
+    },
+    {
+      "seconds": 21.89,
+      "frame": "05-0021.89s.jpg",
+      "lines": [
+        {
+          "text": "Pro trader ranks",
+          "confidence": 0.9607
+        },
+        {
+          "text": "common strategies",
+          "confidence": 0.96
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6298
+        },
+        {
+          "text": "; 16.01.2025",
+          "confidence": 0.7947
+        },
+        {
+          "text": "15:20 |",
+          "confidence": 0.793
+        },
+        {
+          "text": "18",
+          "confidence": 0.9039
+        },
+        {
+          "text": "om",
+          "confidence": 0.6685
+        },
+        {
+          "text": "19",
+          "confidence": 0.8774
+        },
+        {
+          "text": "322",
+          "confidence": 0.604
+        },
+        {
+          "text": "50|",
+          "confidence": 0.6532
+        },
+        {
+          "text": "248",
+          "confidence": 0.598
+        },
+        {
+          "text": "74",
+          "confidence": 0.8661
+        },
+        {
+          "text": "4]",
+          "confidence": 0.7019
+        },
+        {
+          "text": "38)",
+          "confidence": 0.68
+        },
+        {
+          "text": "465",
+          "confidence": 0.8444
+        },
+        {
+          "text": "4]",
+          "confidence": 0.6524
+        },
+        {
+          "text": "15)",
+          "confidence": 0.6644
+        },
+        {
+          "text": "37)",
+          "confidence": 0.6564
+        },
+        {
+          "text": "14",
+          "confidence": 0.8263
+        },
+        {
+          "text": "20)",
+          "confidence": 0.6843
+        },
+        {
+          "text": "8",
+          "confidence": 0.5791
+        },
+        {
+          "text": "348 |",
+          "confidence": 0.7618
+        },
+        {
+          "text": "35",
+          "confidence": 0.5555
+        },
+        {
+          "text": "30",
+          "confidence": 0.9376
+        },
+        {
+          "text": "25",
+          "confidence": 0.6002
+        },
+        {
+          "text": "10",
+          "confidence": 0.8362
+        },
+        {
+          "text": "18",
+          "confidence": 0.6341
+        },
+        {
+          "text": "14",
+          "confidence": 0.9343
+        },
+        {
+          "text": "70",
+          "confidence": 0.763
+        },
+        {
+          "text": "ia]",
+          "confidence": 0.5977
+        },
+        {
+          "text": "82",
+          "confidence": 0.7166
+        },
+        {
+          "text": "332",
+          "confidence": 0.8324
+        },
+        {
+          "text": "2",
+          "confidence": 0.7118
+        },
+        {
+          "text": "298",
+          "confidence": 0.7918
+        },
+        {
+          "text": "3",
+          "confidence": 0.8122
+        },
+        {
+          "text": "x=",
+          "confidence": 0.846
+        },
+        {
+          "text": "301",
+          "confidence": 0.9435
+        },
+        {
+          "text": "35|",
+          "confidence": 0.6339
+        },
+        {
+          "text": "87",
+          "confidence": 0.5773
+        },
+        {
+          "text": "| 759|",
+          "confidence": 0.555
+        },
+        {
+          "text": "34",
+          "confidence": 0.9436
+        },
+        {
+          "text": "18",
+          "confidence": 0.7116
+        },
+        {
+          "text": "41",
+          "confidence": 0.8008
+        },
+        {
+          "text": "19",
+          "confidence": 0.7287
+        },
+        {
+          "text": "38",
+          "confidence": 0.9302
+        },
+        {
+          "text": "42",
+          "confidence": 0.6974
+        }
+      ]
+    },
+    {
+      "seconds": 26.27,
+      "frame": "06-0026.27s.jpg",
+      "lines": [
+        {
+          "text": "Pro trader ranks",
+          "confidence": 0.9564
+        },
+        {
+          "text": "common strategies",
+          "confidence": 0.9621
+        },
+        {
+          "text": "US PMI",
+          "confidence": 0.9577
+        },
+        {
+          "text": "Manufacturing",
+          "confidence": 0.9623
+        },
+        {
+          "text": "6",
+          "confidence": 0.9692
+        },
+        {
+          "text": "all",
+          "confidence": 0.6014
+        },
+        {
+          "text": "a",
+          "confidence": 0.8769
+        },
+        {
+          "text": "—<",
+          "confidence": 0.6336
+        }
+      ]
+    },
+    {
+      "seconds": 30.65,
+      "frame": "07-0030.65s.jpg",
+      "lines": [
+        {
+          "text": "Pro trader ranks",
+          "confidence": 0.9573
+        },
+        {
+          "text": "common strategies",
+          "confidence": 0.963
+        },
+        {
+          "text": "al",
+          "confidence": 0.5858
+        },
+        {
+          "text": "—",
+          "confidence": 0.622
+        },
+        {
+          "text": "10",
+          "confidence": 0.9697
+        },
+        {
+          "text": "7",
+          "confidence": 0.8322
+        }
+      ]
+    }
+  ]
+}

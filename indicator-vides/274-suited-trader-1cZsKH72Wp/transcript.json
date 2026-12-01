@@ -1,0 +1,87 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:26:53.015146+00:00",
+  "language": "en",
+  "language_probability": 0.9975280165672302,
+  "duration": 49.9214375,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.6,
+      "text": "to an unprofitable trader. This is a perfect break of structure. However, if I put my long",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.169
+    },
+    {
+      "start": 5.6,
+      "end": 10.8,
+      "text": "position tool here, cover the low to target the high, I get stopped out. This was a terrible",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.169
+    },
+    {
+      "start": 10.8,
+      "end": 15.68,
+      "text": "break of structure to you. Let me explain. You see, from where we break structure, you want to",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.169
+    },
+    {
+      "start": 15.68,
+      "end": 20.72,
+      "text": "find the first swing low to the left. First swing low to the left is here. And what did we",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.169
+    },
+    {
+      "start": 20.72,
+      "end": 25.92,
+      "text": "notice? Price did not sweep this swing low before expanding to the upside. So therefore,",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.169
+    },
+    {
+      "start": 25.92,
+      "end": 30.2,
+      "text": "this is a bad break of structure whereas this level here we had a break of",
+      "avg_logprob": -0.202,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 30.2,
+      "end": 34.48,
+      "text": "structure and if we look at the low that led to this high price came and swept",
+      "avg_logprob": -0.202,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 34.48,
+      "end": 39.24,
+      "text": "liquidity before expanding to the upside therefore this is a good break of",
+      "avg_logprob": -0.202,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 39.24,
+      "end": 43.0,
+      "text": "structure leaving behind a protected low now I can easily put my long",
+      "avg_logprob": -0.202,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 43.0,
+      "end": 48.36,
+      "text": "position to here cover the protected low target the high price will easily",
+      "avg_logprob": -0.202,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 48.36,
+      "end": 51.8,
+      "text": "hit my take profit target",
+      "avg_logprob": -0.202,
+      "no_speech_prob": 0.002
+    }
+  ]
+}

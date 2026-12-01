@@ -1,0 +1,307 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+SELL
+BUY
+
+[10.21s frame 01-0010.21s.jpg]
+TARZAN
+TRADER
+
+[20.42s frame 02-0020.42s.jpg]
+il
+il
+|
+i
+1
+
+[30.63s frame 03-0030.63s.jpg]
+hy
+
+[40.84s frame 04-0040.84s.jpg]
+TARZAN
+TRADER
+UPTREND
++
+|
+I.
+ul
+
+[51.05s frame 05-0051.05s.jpg]
+TARZAN
+TRADER
+r
+!
+ul
+
+[61.26s frame 06-0061.26s.jpg]
+TARZAN
+3-STEP SCALPING STRATEGY
+| RULE SPOT
+| RULE #2: 200 EMA CONFIRMATION
+|
+
+[71.47s frame 07-0071.47s.jpg]
+TARZAN
+hyn il! \
+al
+Ma, i
+i
+
+[81.68s frame 08-0081.68s.jpg]
+1
+1
+Hak
+Ihe
+TARZAN
+TRADER
+Indicators, metrics, and strategies
+x
+;
+Q ema
+Clear
+PERSONAL
+MY SCRIPTS
+EMA Trend Analyzer
+Favorites
+2
+TECHNICALS
+Moving Average Exponential
+Double
+BUILT-IN
+Triple EMA
+Technicals
+Moving Average Ribbon
+dif] Financials
+COMMUNITY
+COMMUNITY.
+EMA 20/50/100/200
+17.2K
+EMA Wave Indicator [LazyBear]
+9K
+picks
+EMA Enveloper Indicator & a crazy predi_
+6.8K
+a
+all
+Tep
+ENA Slope + EMA Cross Strategy (by —
+¥
+6.3K
+Trending
+5.3K
+Ribbon [krypt]
+EMA & MA Crossover
+4.8K
+
+[91.88s frame 09-0091.88s.jpg]
+TARZAN
+TRADER
+| IM
+|
+uh
+
+[102.09s frame 10-0102.09s.jpg]
+TARZAN
+TRADER
+i!
+a
+i
+
+[112.30s frame 11-0112.30s.jpg]
+TARZAN
+TRADER
+3-STEP SCALPING STRATEGY
+
+[122.51s frame 12-0122.51s.jpg]
+TARZAN
+TRADER
+hy
+Indicators, metrics, and strategies
+x |
+Q m4
+Clear
+PERSONAL
+SCRIPT
+Favorites
+‘he CME Gap Detector [Cryptosea]
+256
+A Myscripts
+Global Liquidity index
+Quantitativea_
+9.2K
+Inevitrade Position Calc
+39.1K
+craig_percoco
+INEVITRADE Pro +
+craig_percoco
+35K
+Foundation
+craig_percoco
+38.3K
+4% Technicals
+‘he Moving Average Convergence Divergence
+i] Financials
+Relative Strength Index
+‘COMMUNITY
+Volume
+Editors’ picks
+Le |
+4) Top
+Trending
+
+[132.72s frame 13-0132.72s.jpg]
+SOLUSDT 15 -Bybit © 0769.68
+TARZAN
+TRADER
+|
+i!
+pe
+Hu
+me
+L
+jo
+a0
+By
+‘on
+
+[142.93s frame 14-0142.93s.jpg]
+TARZAN
+MOVING AVERAGE CONVERGENCE
+The MACD indicator tracks the relationship between two moving averages to show
+trend momentum and potential buy or sell signals.
+all ll Mh...
+
+[153.14s frame 15-0153.14s.jpg]
+TARZAN
+TRADER
+NE
+
+[163.35s frame 16-0163.35s.jpg]
+TARZAN
+TRADER
+
+[173.56s frame 17-0173.56s.jpg]
+TARZAN
+TRADER
+il
+
+[183.77s frame 18-0183.77s.jpg]
+TARZAN
+TRADER
+BEARISH CROSSOVER
+Wh.
+Xe
+BULLISH CROSSOVER
+
+[193.98s frame 19-0193.98s.jpg]
+TARZAN
+TRADER
+jul
+rl
+
+[204.19s frame 20-0204.19s.jpg]
+TARZAN
+TRADER
+)
+HIGHER HIGH,
+| | i
+|
+i
+|
+HIGH
+HIGHER LOW
+ral
+7
+!
+LOW
+INN
+~
+
+[214.40s frame 21-0214.40s.jpg]
+TARZAN
+TRADER
+
+[224.61s frame 22-0224.61s.jpg]
+TARZAN
+TRADER
+|
+|
+
+[234.82s frame 23-0234.82s.jpg]
+TARZAN
+TRADER
+LG
+
+[245.03s frame 24-0245.03s.jpg]
+TARZAN
+TRADER
+ai!
+i
+i
+
+[255.24s frame 25-0255.24s.jpg]
+TARZAN
+TRADER
+
+[265.45s frame 26-0265.45s.jpg]
+TARZAN
+TRADER
+
+[275.65s frame 27-0275.65s.jpg]
+TARZAN
+TRADER
+i
+
+[285.86s frame 28-0285.86s.jpg]
+TARZAN
+3-STEP SCALPING STRATEGY+
+[ RULE #1: SPOT A TREND
+[ RULE #2: 200 EMA CONFIRMATION
+[ RULE #3: MACD CONFIRMATION
+|
+
+[296.07s frame 29-0296.07s.jpg]
+TARZAN
+3-STEP SCALPING STRATEGY+
+RULE #1: SPOT A TREND
+RULE #2: 200 EMA CONFIRMATION
+| RULE #3: MACD CONFIRMATION
+| RULE EMA CONFIRMATION
+
+[306.28s frame 30-0306.28s.jpg]
+TARZAN
+TRADER
+a
+| h
+|
+|
+| ila
+i
+
+[316.49s frame 31-0316.49s.jpg]
+TARZAN
+TRADER
+HIGH
+I
+
+[326.70s frame 32-0326.70s.jpg]
+TARZAN
+TRADER
+We
+
+[336.91s frame 33-0336.91s.jpg]
+TRADER
+II
+| ,
+
+[347.12s frame 34-0347.12s.jpg]
+TRADER
+
+[357.33s frame 35-0357.33s.jpg]
+TARZAN
+3-STEP SCALPING STRATEGY+
+| RULE #1: SPOT A TREND
+[ RULE #2: 200 EMA CONFIRMATION
+RULE #3: MACD CONFIRMATION
+| RULE #4:20 EMA CONFIRMATION

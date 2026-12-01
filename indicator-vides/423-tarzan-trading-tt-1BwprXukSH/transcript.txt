@@ -1,0 +1,191 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.98–0009.70] This is the volume profile and it can give you entries so precise that the moment I started implementing this into my own personal trading strategy
+[0009.70–0014.18] I instantly saw my win rates start to skyrocket and after watching this video
+[0014.18–0017.14] You will not only know how to use the volume profile
+[0017.14–0024.62] But and we're gonna look at a real AMD trade that resulted in a 300% move all because the volume profile
+[0024.62–0026.94] flagged it before it even happened.
+[0026.94–0029.02] Sure, most of you have heard of normal volume.
+[0029.02–0031.42] It's easily one of the most downloaded indicators
+[0031.42–0032.26] on the internet.
+[0032.26–0034.58] You get a big volume bar on a big candle,
+[0034.58–0036.18] must mean something important happened.
+[0036.18–0038.70] Cool, super helpful, except it's not.
+[0038.70–0040.46] Here's the thing with normal volume.
+[0040.46–0042.54] Well, yes, it can be somewhat useful.
+[0042.54–0045.30] Normal volume is based on just time intervals.
+[0045.30–0047.58] The default volume bar at the bottom of your chart
+[0047.58–0049.94] tells you how much was traded that day,
+[0049.94–0052.38] but it has no idea what prices
+[0052.38–0054.94] though real buying and selling pressure is occurring.
+[0054.94–0056.74] That means every single day,
+[0056.74–0060.06] you're likely entering trades at the exact price levels
+[0060.06–0062.34] where institutions are offloading.
+[0062.34–0063.62] So the question becomes,
+[0063.62–0066.04] what if you could see where the volume happened,
+[0066.04–0067.42] not just when?
+[0067.42–0069.18] What if every single price level
+[0069.18–0071.42] had its own volume bar attached to it?
+[0071.42–0073.26] So you could instantly see
+[0073.26–0077.06] which prices institutions were actually interested in.
+[0077.06–0079.82] That's where the volume profile comes in.
+[0079.82–0084.58] The volume profile is basically just a normal volume indicator, but flipped on its side.
+[0084.58–0089.34] So now instead of seeing volume over time, you now see volume per price level, and see
+[0089.34–0092.74] which price levels had the highest amount of volume.
+[0092.74–0097.02] And if you're thinking like I'm thinking, we can use this to our advantage.
+[0097.02–0098.86] First things first, go to Trading View.
+[0098.86–0101.62] If you don't yet have it, I'll leave a link in my description.
+[0101.62–0105.58] Go to the Indicators tab, search Volume Profile, make sure you choose this fixed
+[0105.58–0107.02] one right here.
+[0107.02–0111.52] Once you have selected it, draw a line from a recent swing low to a recent swing high.
+[0111.52–0116.10] Next, go to the settings of the indicator, and enable the volume area high and the volume
+[0116.10–0117.10] area low.
+[0117.10–0118.94] This is very important.
+[0118.94–0122.70] Now throughout this uptrend, we can easily see where the strong points of interest
+[0122.70–0123.70] are.
+[0123.70–0127.22] In this uptrend, we can see areas with high distributions of volume, and we can see
+[0127.22–0130.02] areas with low distributions of volume.
+[0130.02–0134.46] In other words, a lot of trading happened in these areas, and less trading happened
+[0134.46–0135.94] in these areas.
+[0135.94–0140.90] areas with low amounts of volume means one side of the market is dominating the other.
+[0140.90–0146.32] So either buyers or sellers are clearly winning by a landslide and price isn't there for
+[0146.32–0149.26] very long, which is why there is low amounts of volume.
+[0149.26–0153.38] In areas with high amounts of volume means there isn't such a clear winner and there's
+[0153.38–0156.30] a big ongoing fight between the buyers and sellers.
+[0156.30–0160.40] To give you some sort of price action example, it'll often look like this.
+[0160.40–0163.70] So here we have low amounts of volume, then we get high amounts of volume, then
+[0163.70–0165.34] low amounts of volume again.
+[0165.34–0169.66] So price will most likely look like this, where it's going up fast without a lot of
+[0169.66–0172.38] hesitation during these low volume areas.
+[0172.38–0177.10] Then the moment we start hitting high volume areas, price will likely consolidate and start
+[0177.10–0182.06] moving sideways, bending a lot of time here, which is why there's a lot of volume.
+[0182.06–0186.66] Then we start hitting the low volume areas again, where price again moves freely without
+[0186.66–0187.98] a lot of hesitation.
+[0187.98–0192.50] So to put it simple, price will have big spikes in low volume areas and will consolidate
+[0192.50–0197.82] more in high volume areas, which if you used just this in itself, you could easily predict
+[0197.82–0199.54] what price was about to do.
+[0199.54–0203.32] When using the volume profile, you'll have three main lines you'll need to pay attention
+[0203.32–0207.86] to, this red line which is what's called the point of control, or in other words,
+[0207.86–0212.52] the point in this uptrend that had the most amount of volume or where the most amount
+[0212.52–0213.98] of trades were active.
+[0213.98–0219.04] Then you have the volume area high represented by this line and the volume area low represented
+[0219.04–0220.04] by this line.
+[0220.04–0222.64] And between these lines creates this zone.
+[0222.64–0226.80] And this zone is where 70% of all volume was traded.
+[0226.80–0231.84] And if you use it correctly, it can show you exactly where big money is likely entering
+[0231.84–0232.84] and exiting.
+[0232.84–0236.84] So an example, say we have this volume profile, we have the point of interest, we have the
+[0236.84–0239.28] volume area high and the volume area low.
+[0239.28–0243.84] Which means 70% of all trades happened within this area.
+[0243.84–0246.80] Anything outside this range would be considered an anomaly.
+[0246.80–0251.46] Or in other words, very cheap prices where smart money wants to buy, or very expensive
+[0251.46–0256.26] prices where smart money wants to sell, based on this trend's historical statistics.
+[0256.26–0261.62] So often times, price will go below the value area low for a short period of time and will
+[0261.62–0265.74] want to mean revert back to the point of interest and spend more time there, making
+[0265.74–0269.10] this spot a great opportunity to buy.
+[0269.10–0270.10] Same goes the other way.
+[0270.10–0273.90] Price will go above the volume area high for a short period of time, big money
+[0273.90–0278.74] we'll want to sell here because prices are very expensive based on past chart history
+[0278.74–0282.46] and will eventually mean revert again back to the point of interest.
+[0282.46–0288.34] So a very easy high performing strategy would be to buy whenever prices become cheap, i.e.
+[0288.34–0293.18] going below the value area low, take partial profits when it hits the point of interest,
+[0293.18–0298.26] take full profits when it gets expensive, or short whenever price goes above the
+[0298.26–0302.66] volume area high, partial profits when price hits the point of interest, full profits
+[0302.66–0303.74] when it becomes cheap.
+[0303.74–0306.78] So this is the basics of what the volume profile is
+[0306.78–0309.26] and I even gave some hints on how to use it.
+[0309.26–0311.98] But now it's time to go over an actual strategy
+[0311.98–0314.14] that you can use right now.
+[0314.14–0316.94] And for this example, we'll use AMD
+[0316.94–0318.74] as it's been pumping recently
+[0318.74–0320.66] and a lot of people are trading it.
+[0320.66–0322.56] And if you use the volume profile,
+[0322.56–0325.38] you could have entered in before everyone else.
+[0325.38–0328.22] Now the volume profile will work on any timeframe.
+[0328.22–0331.86] The one minute, hour, daily, literally every timeframe.
+[0331.86–0333.38] so you can really implement it
+[0333.38–0335.74] with whatever strategy you're currently using.
+[0335.74–0338.96] But how I like to use it is on larger timeframes
+[0338.96–0340.78] to create a strong bias.
+[0340.78–0343.34] As these higher timeframe volume profiles
+[0343.34–0345.26] will give clear strong levels
+[0345.26–0348.24] that institutions are watching very closely.
+[0348.24–0349.62] So for this example,
+[0349.62–0351.66] we're gonna be using the weekly timeframe.
+[0351.66–0354.34] Now here AMD had a strong uptrend.
+[0354.34–0356.86] Now if you're using normal technical analysis,
+[0356.86–0358.30] say supply and demand,
+[0358.30–0359.62] you would have a demand zone,
+[0359.62–0364.18] Or in other words, a support here, here, here, and here.
+[0364.18–0366.86] And you really wouldn't know which levels would hold
+[0366.86–0368.42] or which ones to trade.
+[0368.42–0370.42] So you'd basically be guessing.
+[0370.42–0372.38] But if we add the volume profile,
+[0372.38–0375.34] it'll tell you exactly where you need to be entering.
+[0375.34–0377.18] So grab your volume profile,
+[0377.18–0379.74] mark it from the low to the high of this move.
+[0379.74–0381.74] Again, we have our three main levels,
+[0381.74–0384.30] our volume area high, our point of control
+[0384.30–0385.94] and our volume area low.
+[0385.94–0388.98] Next, you can easily see that price consolidated
+[0388.98–0391.08] a lot at our high volume nodes.
+[0391.08–0394.08] You can see we had high volume down here, price consolidated.
+[0394.08–0396.00] We had high volume at this point of control,
+[0396.00–0396.96] price consolidated.
+[0396.96–0399.72] We had somewhat high volume here, price consolidated.
+[0399.72–0402.28] Then you can also see price spiked up fast
+[0402.28–0403.56] at the low volume nodes.
+[0403.56–0407.96] Also a key reminder, 70% of all trades happened
+[0407.96–0410.80] between the volume area high and the volume area low.
+[0410.80–0413.48] So in order for prices to be attractive,
+[0413.48–0416.40] we would want to buy either at the volume area low
+[0416.40–0419.78] or below it, as that is signaling prices are cheap.
+[0419.78–0421.10] And it just so happens,
+[0421.10–0424.24] there's a demand zone right at our volume area low,
+[0424.24–0425.82] which is literally textbook.
+[0425.82–0428.14] We wait for price to come to our area of demand
+[0428.14–0430.58] at our volume area low, we enter the trade here.
+[0430.58–0433.02] And just look at this, price spikes up fast here
+[0433.02–0435.54] with a huge 300% move.
+[0435.54–0436.86] And if you look closely,
+[0436.86–0440.42] it literally started right here where we entered,
+[0440.42–0442.10] but it keeps getting better.
+[0442.10–0445.06] So now currently we're above our volume area high,
+[0445.06–0447.66] meaning prices are really expensive right now,
+[0447.66–0450.34] which means prices will likely want to revert
+[0450.34–0452.30] back to our previous point of control.
+[0452.30–0453.70] And what do you think happens?
+[0453.70–0456.38] Price literally goes all the way back down
+[0456.38–0458.58] exactly to the point of control,
+[0458.58–0460.06] stops exactly there,
+[0460.06–0462.66] then proceeds to start heading higher again.
+[0462.66–0464.70] Hopefully you guys are starting to understand
+[0464.70–0466.26] the power of this tool.
+[0466.26–0468.14] If you use it on higher timeframes
+[0468.14–0470.94] and are patient enough to wait for the levels to get hit,
+[0470.94–0473.38] this tool can be insanely accurate.
+[0473.38–0474.82] Let's do one more example.
+[0474.82–0476.14] This time we'll do paramount.
+[0476.14–0477.82] First, we go to the weekly timeframe,
+[0477.82–0479.26] grab your fixed volume profile,
+[0479.26–0481.54] mark from the low of the trend to the high of the trend.
+[0481.54–0484.06] We instantly see our volume area high,
+[0484.06–0486.62] point of control and our volume area low.
+[0486.62–0489.34] Right now, price is above our volume area high.
+[0489.34–0492.18] So we can now assume price is expensive
+[0492.18–0494.94] based on past volume and we'll want to mean revert
+[0494.94–0496.70] back down to our point of control.
+[0496.70–0498.94] So we enter a short trade, wait a bit
+[0498.94–0500.54] and that's exactly what happened.
+[0500.54–0502.62] But since price came all the way down
+[0502.62–0504.82] and has now passed our volume area low,
+[0504.82–0507.98] we now know price is considered cheap based on past volume.
+[0507.98–0510.82] So this time we enter along and yet again,
+[0510.82–0514.58] price spikes up immediately exactly from this point
+[0514.58–0517.86] with the 888% move.
+[0517.86–0519.26] I am not making this up,
+[0519.26–0521.30] this tool works extremely well
+[0521.30–0523.70] and that's exactly why I'm sharing it with you.
+[0523.70–0526.78] And right now we're using this tool just by itself.
+[0526.78–0528.70] It becomes even more powerful
+[0528.70–0530.54] when you add other confluences
+[0530.54–0534.18] like supply and demand, normal volume, and price action tactic.

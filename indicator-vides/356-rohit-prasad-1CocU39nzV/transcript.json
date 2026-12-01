@@ -1,0 +1,262 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:30:21.568491+00:00",
+  "language": "hi",
+  "language_probability": 0.9990069270133972,
+  "duration": 99.7050625,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "यह सर्फ एक तूल है, लेकिन अगर इसे सही से समज लो,",
+      "avg_logprob": -0.332,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 4.0,
+      "end": 7.0,
+      "text": "तो मुल्टिपल जोंज मेसे सही अंट्री जों चूँस करना",
+      "avg_logprob": -0.332,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 7.0,
+      "end": 10.0,
+      "text": "हमेशा किलिए एजी हो जाएगा. दियान से सुनो.",
+      "avg_logprob": -0.332,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 10.0,
+      "end": 13.0,
+      "text": "जब चाट पे मुल्टिपल फेर वालु गआप्स,",
+      "avg_logprob": -0.332,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 13.0,
+      "end": 16.0,
+      "text": "या point of interest बन जाते है, तो सबसे बड़ा",
+      "avg_logprob": -0.332,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 16.0,
+      "end": 19.0,
+      "text": "यही होता है, प्राइस आखिर किस जोन पे रियक्त करेगा.",
+      "avg_logprob": -0.382,
+      "no_speech_prob": 0.055
+    },
+    {
+      "start": 19.68,
+      "end": 20.56,
+      "text": "अब ये समचते हैं.",
+      "avg_logprob": -0.382,
+      "no_speech_prob": 0.055
+    },
+    {
+      "start": 21.16,
+      "end": 23.08,
+      "text": "प्राइस ने स्ट्रोंगली उपर मूव किया,",
+      "avg_logprob": -0.382,
+      "no_speech_prob": 0.055
+    },
+    {
+      "start": 23.32,
+      "end": 26.2,
+      "text": "जिस से इस जगगेपे मुल्टिपल फेर वालुग आप्स बन गई.",
+      "avg_logprob": -0.382,
+      "no_speech_prob": 0.055
+    },
+    {
+      "start": 26.72,
+      "end": 29.0,
+      "text": "साथ में एक स्ट्रोंग अड़ा ब्लोग भी अगेल है.",
+      "avg_logprob": -0.382,
+      "no_speech_prob": 0.055
+    },
+    {
+      "start": 29.0,
+      "end": 33.0,
+      "text": "अब इंद सब जोंज में से सही जों चूँस करना जरूरी है.",
+      "avg_logprob": -0.329,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 33.0,
+      "end": 35.0,
+      "text": "इसके लिए चार्ट के तूल सेक्षन में जाओ,",
+      "avg_logprob": -0.329,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 35.0,
+      "end": 38.0,
+      "text": "फिक्स्ट रेंज वोल्युम प्रोफायल सेलेक्त करो.",
+      "avg_logprob": -0.329,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 38.0,
+      "end": 40.0,
+      "text": "और क्युकी प्राइस अप ट्रेंड में है,",
+      "avg_logprob": -0.329,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 40.0,
+      "end": 43.0,
+      "text": "इस तूल को स्विंग लोग से स्विंग हाई तक द्रोग करो.",
+      "avg_logprob": -0.373,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 43.2,
+      "end": 45.2,
+      "text": "चार्ट पे वल्युम बार्ज दिख चाएंगे.",
+      "avg_logprob": -0.373,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 45.4,
+      "end": 47.4,
+      "text": "और यहा से सब क्लिर हो जाएगा.",
+      "avg_logprob": -0.373,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 47.8,
+      "end": 49.6,
+      "text": "फेर वल्यु गाप्स के पास देखो,",
+      "avg_logprob": -0.373,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 49.8,
+      "end": 51.3,
+      "text": "वहां वल्युम बहुत चोते हैं.",
+      "avg_logprob": -0.373,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 51.3,
+      "end": 54.3,
+      "text": "मतलब उस एर्या में लिक्विरिती बहुत कम है.",
+      "avg_logprob": -0.323,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 54.3,
+      "end": 58.3,
+      "text": "और जहां लिक्विरिती कम हो, प्राइस उस दोन को असानी से ब्रेएक कर देता है.",
+      "avg_logprob": -0.323,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 58.3,
+      "end": 61.3,
+      "text": "यहां त्रेट नहीं लेनी, बिलकुल नहीं.",
+      "avg_logprob": -0.323,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 61.3,
+      "end": 64.3,
+      "text": "लिकिन अड़ ब्लोक के पास देख हो, वहां वोलिम काफी जादा है.",
+      "avg_logprob": -0.323,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 64.3,
+      "end": 67.3,
+      "text": "मतलब इस पोईंट पे लिक्विटिटी बहुत जाडा है,",
+      "avg_logprob": -0.309,
+      "no_speech_prob": 0.15
+    },
+    {
+      "start": 67.3,
+      "end": 69.3,
+      "text": "और जहां लिक्विटिटी जाडा हो,",
+      "avg_logprob": -0.309,
+      "no_speech_prob": 0.15
+    },
+    {
+      "start": 69.3,
+      "end": 72.3,
+      "text": "प्राइस वहां वापस आने के चान्सिस हाँई होते हैं.",
+      "avg_logprob": -0.309,
+      "no_speech_prob": 0.15
+    },
+    {
+      "start": 72.3,
+      "end": 75.3,
+      "text": "अब वेट करो, प्राइस अड़ा बलोग तक वापस आएगा,",
+      "avg_logprob": -0.309,
+      "no_speech_prob": 0.15
+    },
+    {
+      "start": 75.3,
+      "end": 78.3,
+      "text": "या तो 50% ZONE से रिजक्षन लेगा,",
+      "avg_logprob": -0.309,
+      "no_speech_prob": 0.15
+    },
+    {
+      "start": 78.3,
+      "end": 80.3,
+      "text": "तोडा नेचे जाके लिक्विरिती स्वीप करेगा.",
+      "avg_logprob": -0.34,
+      "no_speech_prob": 0.069
+    },
+    {
+      "start": 80.3,
+      "end": 82.3,
+      "text": "और अगर प्राइस यहारेवर्सल पाटरन बनाए,",
+      "avg_logprob": -0.34,
+      "no_speech_prob": 0.069
+    },
+    {
+      "start": 82.3,
+      "end": 84.3,
+      "text": "लों अंट्री लो,",
+      "avg_logprob": -0.34,
+      "no_speech_prob": 0.069
+    },
+    {
+      "start": 84.3,
+      "end": 86.3,
+      "text": "स्तोप लोस अडर बलोक के नीचे रख हो.",
+      "avg_logprob": -0.34,
+      "no_speech_prob": 0.069
+    },
+    {
+      "start": 86.3,
+      "end": 88.3,
+      "text": "और प्राइस गई,",
+      "avg_logprob": -0.34,
+      "no_speech_prob": 0.069
+    },
+    {
+      "start": 88.3,
+      "end": 89.3,
+      "text": "सीथा तागेट तक,",
+      "avg_logprob": -0.34,
+      "no_speech_prob": 0.069
+    },
+    {
+      "start": 89.3,
+      "end": 91.3,
+      "text": "परफेट्ली आस प्लन्ट.",
+      "avg_logprob": -0.34,
+      "no_speech_prob": 0.069
+    },
+    {
+      "start": 91.3,
+      "end": 99.3,
+      "text": "और अगर इस फिक्स्ट रेंज वोल्युम प्रुफाल की पूरी Pdf चाहीगे, तो फोलो करो और कोमेंट करो Pdf, link आपके पास अभी पहुट जाएगा.",
+      "avg_logprob": -0.368,
+      "no_speech_prob": 0.003
+    }
+  ]
+}

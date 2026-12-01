@@ -1,0 +1,132 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+
+[6.00s frame 01-0006.00s.jpg]
+
+[12.00s frame 02-0012.00s.jpg]
+Indicators, metrics, and strategies
+PERSONAL
+Indicators
+Stra
+My scripts
+SCRIPT NAME
+24-hour Volume
+Purchased
+BUILT-IN
+Accumulation/Distri
+Advance Decline Line
+Technicals
+Advance Decline
+di] Fundamentals
+Advance/Decline Rati
+COMMUNITY
+Arnaud Legoux
+[] picks
+Aroon Oscillator
+Auto Fib Extension
+Trending
+Auto Fib Retracement|
+Store
+Auto Key Levels sem”
+Auto Pitchfork
+uto
+ine
+
+[17.99s frame 03-0017.99s.jpg]
+v
+024,205.70 H24,209.70 C24,208.60 +3.30 (+0.01%)
+
+[23.99s frame 04-0023.99s.jpg]
+LuxAlgo - Smart Money Concepts
+Inputs
+Style
+Visibility
+SMART MON
+INCEP
+Mode
+Style
+Candies
+REA
+R
+A
+TRUCT
+Show Internal Structure
+Bullish Structure All
+v
+Bearish Structure All
+~
+Defaults
+v
+
+[29.99s frame 05-0029.99s.jpg]
+LuxAlgo - Smart Money Concepts
+Inputs
+Style
+Visibility
+Swing Label Size
+small
+(_] Bhow Swings Points 50
+Show Strong/Weak High/Low
+ORDER BLOCKS
+Internat Order Blocks
+Swing Order Blocks
+Order Block Filter
+Atr
+v
+Order Block Mitigation
+Defaults
+v
+
+[35.99s frame 06-0035.99s.jpg]
+LuxAlgo - Smart Money
+Inputs
+Style
+Visibility
+small
+Swing Label Size
+50
+Show Strong/Weak High/Low
+ORDER BLOCKS
+3%
+Order Block Filter
+Atr
+v
+Order Block Mitigation
+High/Low
+Defaults
+v
+
+[41.99s frame 07-0041.99s.jpg]
+LuxAlgo - Smart Money Concepts X
+Inputs
+Style
+Visibility
+Label Size
+tiny
+FAIR VALU
+Ar
+Auto Threshold
+Timeframe
+Chart
+v
+Bullish FVG
+Bearish FVG
+Defaults
+v
+
+[47.98s frame 08-0047.98s.jpg]
+LuxAlgo - Smart Money Concepts
+Inputs
+Style
+Visibility
+HIGHS & LOWS
+[Weekly
+a
+a
+REMIUM & DISCOUNT
+Premium Zone
+a
+Equilibrium Zone
+Defaults
+v

@@ -1,0 +1,215 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "XAUUSD - 5M",
+          "confidence": 0.8305
+        }
+      ]
+    },
+    {
+      "seconds": 5.87,
+      "frame": "01-0005.87s.jpg",
+      "lines": [
+        {
+          "text": "XAUUSD - 5)",
+          "confidence": 0.8144
+        },
+        {
+          "text": "M RA",
+          "confidence": 0.9445
+        },
+        {
+          "text": "IGNORE THE",
+          "confidence": 0.9557
+        }
+      ]
+    },
+    {
+      "seconds": 11.74,
+      "frame": "02-0011.74s.jpg",
+      "lines": [
+        {
+          "text": "XAUUSD - 5",
+          "confidence": 0.8217
+        },
+        {
+          "text": "LD HIGH",
+          "confidence": 0.9256
+        },
+        {
+          "text": "|",
+          "confidence": 0.9615
+        }
+      ]
+    },
+    {
+      "seconds": 17.61,
+      "frame": "03-0017.61s.jpg",
+      "lines": [
+        {
+          "text": "XAUUSD - 5",
+          "confidence": 0.8
+        },
+        {
+          "text": "WICKS TOOK THE",
+          "confidence": 0.9598
+        },
+        {
+          "text": "BUY-SIDE LIQUIDIT",
+          "confidence": 0.9077
+        }
+      ]
+    },
+    {
+      "seconds": 23.48,
+      "frame": "04-0023.48s.jpg",
+      "lines": [
+        {
+          "text": "XAUUSD - 5M",
+          "confidence": 0.8198
+        },
+        {
+          "text": "BUT HERE'S WHAT",
+          "confidence": 0.9589
+        },
+        {
+          "text": "NOBODY TELLS YOU",
+          "confidence": 0.9654
+        }
+      ]
+    },
+    {
+      "seconds": 29.34,
+      "frame": "05-0029.34s.jpg",
+      "lines": [
+        {
+          "text": "XAUUSD - 5)",
+          "confidence": 0.8308
+        },
+        {
+          "text": "=",
+          "confidence": 0.6006
+        }
+      ]
+    },
+    {
+      "seconds": 35.21,
+      "frame": "06-0035.21s.jpg",
+      "lines": [
+        {
+          "text": "XAUUSD - 5)",
+          "confidence": 0.8374
+        },
+        {
+          "text": "SHORT",
+          "confidence": 0.9673
+        }
+      ]
+    },
+    {
+      "seconds": 41.08,
+      "frame": "07-0041.08s.jpg",
+      "lines": [
+        {
+          "text": "KEEPSSY.",
+          "confidence": 0.9167
+        },
+        {
+          "text": "REJECTION",
+          "confidence": 0.9565
+        },
+        {
+          "text": "STOP LOSS 2370.20",
+          "confidence": 0.835
+        },
+        {
+          "text": "| +4.1R |",
+          "confidence": 0.8212
+        },
+        {
+          "text": "|",
+          "confidence": 0.8979
+        }
+      ]
+    },
+    {
+      "seconds": 46.95,
+      "frame": "08-0046.95s.jpg",
+      "lines": [
+        {
+          "text": "HI",
+          "confidence": 0.6998
+        },
+        {
+          "text": "7",
+          "confidence": 0.6127
+        },
+        {
+          "text": "JOIN OUR",
+          "confidence": 0.9475
+        },
+        {
+          "text": "oon",
+          "confidence": 0.6088
+        },
+        {
+          "text": "TRADING",
+          "confidence": 0.9682
+        },
+        {
+          "text": "Grab Your",
+          "confidence": 0.9655
+        },
+        {
+          "text": "if",
+          "confidence": 0.7058
+        },
+        {
+          "text": "EB OK",
+          "confidence": 0.9253
+        },
+        {
+          "text": "E",
+          "confidence": 0.7315
+        },
+        {
+          "text": "k",
+          "confidence": 0.9131
+        },
+        {
+          "text": "\\\\",
+          "confidence": 0.919
+        },
+        {
+          "text": "‘n",
+          "confidence": 0.5702
+        },
+        {
+          "text": "S",
+          "confidence": 0.868
+        },
+        {
+          "text": "tart Tr",
+          "confidence": 0.9335
+        },
+        {
+          "text": "ading",
+          "confidence": 0.9261
+        },
+        {
+          "text": "~",
+          "confidence": 0.5879
+        },
+        {
+          "text": "( 7",
+          "confidence": 0.8452
+        }
+      ]
+    }
+  ]
+}

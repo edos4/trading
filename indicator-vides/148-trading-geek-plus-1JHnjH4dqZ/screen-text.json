@@ -1,0 +1,161 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "The first thing",
+          "confidence": 0.9648
+        },
+        {
+          "text": "Mey",
+          "confidence": 0.602
+        },
+        {
+          "text": "|",
+          "confidence": 0.7583
+        },
+        {
+          "text": "|",
+          "confidence": 0.8483
+        }
+      ]
+    },
+    {
+      "seconds": 4.38,
+      "frame": "01-0004.38s.jpg",
+      "lines": [
+        {
+          "text": "or down",
+          "confidence": 0.9409
+        },
+        {
+          "text": "|",
+          "confidence": 0.9265
+        }
+      ]
+    },
+    {
+      "seconds": 8.76,
+      "frame": "02-0008.76s.jpg",
+      "lines": [
+        {
+          "text": "move",
+          "confidence": 0.9584
+        },
+        {
+          "text": "| My",
+          "confidence": 0.5878
+        },
+        {
+          "text": "|",
+          "confidence": 0.8665
+        },
+        {
+          "text": "j",
+          "confidence": 0.8981
+        },
+        {
+          "text": ")",
+          "confidence": 0.5828
+        }
+      ]
+    },
+    {
+      "seconds": 13.14,
+      "frame": "03-0013.14s.jpg",
+      "lines": [
+        {
+          "text": "=",
+          "confidence": 0.8453
+        },
+        {
+          "text": "and imbalance",
+          "confidence": 0.9653
+        },
+        {
+          "text": "\\",
+          "confidence": 0.8999
+        }
+      ]
+    },
+    {
+      "seconds": 17.51,
+      "frame": "04-0017.51s.jpg",
+      "lines": [
+        {
+          "text": "gonna",
+          "confidence": 0.9692
+        },
+        {
+          "text": "Magy",
+          "confidence": 0.5504
+        },
+        {
+          "text": "|",
+          "confidence": 0.8852
+        }
+      ]
+    },
+    {
+      "seconds": 21.89,
+      "frame": "05-0021.89s.jpg",
+      "lines": [
+        {
+          "text": "liquidity",
+          "confidence": 0.9675
+        },
+        {
+          "text": "|",
+          "confidence": 0.8232
+        },
+        {
+          "text": "|",
+          "confidence": 0.9453
+        }
+      ]
+    },
+    {
+      "seconds": 26.27,
+      "frame": "06-0026.27s.jpg",
+      "lines": [
+        {
+          "text": "will always",
+          "confidence": 0.9645
+        }
+      ]
+    },
+    {
+      "seconds": 30.65,
+      "frame": "07-0030.65s.jpg",
+      "lines": [
+        {
+          "text": "=",
+          "confidence": 0.8578
+        },
+        {
+          "text": "value",
+          "confidence": 0.9557
+        },
+        {
+          "text": "hin",
+          "confidence": 0.6402
+        },
+        {
+          "text": "Full breakdown: |",
+          "confidence": 0.753
+        },
+        {
+          "text": "Find playlist in bio",
+          "confidence": 0.9552
+        },
+        {
+          "text": "ill | i",
+          "confidence": 0.7537
+        }
+      ]
+    }
+  ]
+}

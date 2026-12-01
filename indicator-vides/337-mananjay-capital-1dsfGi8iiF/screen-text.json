@@ -1,0 +1,1045 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "CLASSIC CHART PATTERNS & TARGETS - SMC GUIDE",
+          "confidence": 0.928
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.961
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.9656
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.6409
+        },
+        {
+          "text": "Li",
+          "confidence": 0.632
+        },
+        {
+          "text": "|",
+          "confidence": 0.8939
+        },
+        {
+          "text": "Inv. Head & Shoulders",
+          "confidence": 0.947
+        },
+        {
+          "text": "Bullish Flag",
+          "confidence": 0.9691
+        },
+        {
+          "text": "Triangle",
+          "confidence": 0.9686
+        },
+        {
+          "text": "Head & Shoulders",
+          "confidence": 0.9441
+        },
+        {
+          "text": "Bearish",
+          "confidence": 0.961
+        },
+        {
+          "text": "Descending Triangle",
+          "confidence": 0.9662
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.9684
+        },
+        {
+          "text": "MINIMUM",
+          "confidence": 0.9633
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.9479
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.9641
+        },
+        {
+          "text": "i",
+          "confidence": 0.606
+        },
+        {
+          "text": "|",
+          "confidence": 0.9112
+        },
+        {
+          "text": "i",
+          "confidence": 0.7465
+        },
+        {
+          "text": "|",
+          "confidence": 0.8192
+        },
+        {
+          "text": "Falling Wedge",
+          "confidence": 0.9664
+        },
+        {
+          "text": "Symmetrical Triangle",
+          "confidence": 0.9643
+        },
+        {
+          "text": "Double Bottom",
+          "confidence": 0.967
+        },
+        {
+          "text": "MINIMUM.",
+          "confidence": 0.7552
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.9686
+        },
+        {
+          "text": "Rising Wedge",
+          "confidence": 0.9698
+        },
+        {
+          "text": "Rising",
+          "confidence": 0.9674
+        },
+        {
+          "text": "Double Top",
+          "confidence": 0.9686
+        }
+      ]
+    },
+    {
+      "seconds": 0.7,
+      "frame": "01-0000.70s.jpg",
+      "lines": [
+        {
+          "text": "CLASSIC CHART PATTERNS & TARGETS - SMC GUIDE",
+          "confidence": 0.928
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.961
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.9656
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.6409
+        },
+        {
+          "text": "Li",
+          "confidence": 0.632
+        },
+        {
+          "text": "|",
+          "confidence": 0.8939
+        },
+        {
+          "text": "Inv. Head & Shoulders",
+          "confidence": 0.947
+        },
+        {
+          "text": "Bullish Flag",
+          "confidence": 0.9691
+        },
+        {
+          "text": "Triangle",
+          "confidence": 0.9686
+        },
+        {
+          "text": "Head & Shoulders",
+          "confidence": 0.9441
+        },
+        {
+          "text": "Bearish",
+          "confidence": 0.961
+        },
+        {
+          "text": "Descending Triangle",
+          "confidence": 0.9662
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.9684
+        },
+        {
+          "text": "MINIMUM",
+          "confidence": 0.9633
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.9479
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.9641
+        },
+        {
+          "text": "i",
+          "confidence": 0.606
+        },
+        {
+          "text": "|",
+          "confidence": 0.9112
+        },
+        {
+          "text": "i",
+          "confidence": 0.7465
+        },
+        {
+          "text": "|",
+          "confidence": 0.8192
+        },
+        {
+          "text": "Falling Wedge",
+          "confidence": 0.9664
+        },
+        {
+          "text": "Symmetrical Triangle",
+          "confidence": 0.9643
+        },
+        {
+          "text": "Double Bottom",
+          "confidence": 0.967
+        },
+        {
+          "text": "MINIMUM.",
+          "confidence": 0.7552
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.9686
+        },
+        {
+          "text": "Rising Wedge",
+          "confidence": 0.9698
+        },
+        {
+          "text": "Rising",
+          "confidence": 0.9674
+        },
+        {
+          "text": "Double Top",
+          "confidence": 0.9686
+        }
+      ]
+    },
+    {
+      "seconds": 1.4,
+      "frame": "02-0001.40s.jpg",
+      "lines": [
+        {
+          "text": "CLASSIC CHART PATTERNS & TARGETS - SMC GUIDE",
+          "confidence": 0.9312
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.9616
+        },
+        {
+          "text": "MINIMUM",
+          "confidence": 0.8695
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.9599
+        },
+        {
+          "text": "TARGET i",
+          "confidence": 0.8476
+        },
+        {
+          "text": "Inv. Head & Shoulders",
+          "confidence": 0.9452
+        },
+        {
+          "text": "Bullish Flag",
+          "confidence": 0.9699
+        },
+        {
+          "text": "Ascending Triangle",
+          "confidence": 0.9637
+        },
+        {
+          "text": "Head & Shoulders",
+          "confidence": 0.9435
+        },
+        {
+          "text": "Bearish",
+          "confidence": 0.9586
+        },
+        {
+          "text": "Descending Triangle",
+          "confidence": 0.9684
+        },
+        {
+          "text": "MINIMUM,",
+          "confidence": 0.6071
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.968
+        },
+        {
+          "text": "MINIMUM.",
+          "confidence": 0.8034
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.9637
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.9609
+        },
+        {
+          "text": "|",
+          "confidence": 0.8754
+        },
+        {
+          "text": "i",
+          "confidence": 0.7993
+        },
+        {
+          "text": "|",
+          "confidence": 0.9043
+        },
+        {
+          "text": "Falling Wedge",
+          "confidence": 0.9655
+        },
+        {
+          "text": "Symmetrical Triangle",
+          "confidence": 0.9622
+        },
+        {
+          "text": "Double Bottom",
+          "confidence": 0.9689
+        },
+        {
+          "text": "MINIMUM.",
+          "confidence": 0.7267
+        },
+        {
+          "text": "MINIMUM",
+          "confidence": 0.9063
+        },
+        {
+          "text": "para",
+          "confidence": 0.5671
+        },
+        {
+          "text": "MINIMUM.",
+          "confidence": 0.6292
+        },
+        {
+          "text": "TARGET —",
+          "confidence": 0.8791
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.9682
+        },
+        {
+          "text": "\\,",
+          "confidence": 0.6992
+        },
+        {
+          "text": "Rising Wedge",
+          "confidence": 0.9669
+        },
+        {
+          "text": "Rising",
+          "confidence": 0.9676
+        },
+        {
+          "text": "Double Top",
+          "confidence": 0.9683
+        }
+      ]
+    },
+    {
+      "seconds": 2.09,
+      "frame": "03-0002.09s.jpg",
+      "lines": [
+        {
+          "text": "CLASSIC CHART PATTERNS & TARGETS - SMC GUIDE",
+          "confidence": 0.9277
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.9622
+        },
+        {
+          "text": "MINIMUM",
+          "confidence": 0.8912
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.9661
+        },
+        {
+          "text": "Li",
+          "confidence": 0.6116
+        },
+        {
+          "text": "TARGET i",
+          "confidence": 0.8539
+        },
+        {
+          "text": "Inv. Head & Shoulders",
+          "confidence": 0.9453
+        },
+        {
+          "text": "Bullish Flag",
+          "confidence": 0.9699
+        },
+        {
+          "text": "Ascending Triangle",
+          "confidence": 0.9685
+        },
+        {
+          "text": "Head & Shoulders",
+          "confidence": 0.9444
+        },
+        {
+          "text": "Bearish",
+          "confidence": 0.9583
+        },
+        {
+          "text": "Descending Triangle",
+          "confidence": 0.9671
+        },
+        {
+          "text": "MINIMUM,",
+          "confidence": 0.5865
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.9673
+        },
+        {
+          "text": "MINIMUM.",
+          "confidence": 0.7897
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.9661
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.9642
+        },
+        {
+          "text": "|",
+          "confidence": 0.9093
+        },
+        {
+          "text": "i",
+          "confidence": 0.7554
+        },
+        {
+          "text": "|",
+          "confidence": 0.7534
+        },
+        {
+          "text": "Falling Wedge",
+          "confidence": 0.9665
+        },
+        {
+          "text": "Symmetrical Triangle",
+          "confidence": 0.965
+        },
+        {
+          "text": "Double Bottom",
+          "confidence": 0.9687
+        },
+        {
+          "text": "MINIMUM.",
+          "confidence": 0.7454
+        },
+        {
+          "text": "MINIMUM",
+          "confidence": 0.8869
+        },
+        {
+          "text": "MINIMUM.",
+          "confidence": 0.6248
+        },
+        {
+          "text": "TARGET —",
+          "confidence": 0.8854
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.968
+        },
+        {
+          "text": "\\,",
+          "confidence": 0.671
+        },
+        {
+          "text": "Rising Wedge",
+          "confidence": 0.9672
+        },
+        {
+          "text": "Rising",
+          "confidence": 0.9685
+        },
+        {
+          "text": "Double Top",
+          "confidence": 0.9679
+        }
+      ]
+    },
+    {
+      "seconds": 2.79,
+      "frame": "04-0002.79s.jpg",
+      "lines": [
+        {
+          "text": "CLASSIC CHART PATTERNS & TARGETS - SMC GUIDE",
+          "confidence": 0.9277
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.9622
+        },
+        {
+          "text": "MINIMUM",
+          "confidence": 0.8912
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.9661
+        },
+        {
+          "text": "Li",
+          "confidence": 0.6116
+        },
+        {
+          "text": "TARGET i",
+          "confidence": 0.8539
+        },
+        {
+          "text": "Inv. Head & Shoulders",
+          "confidence": 0.9453
+        },
+        {
+          "text": "Bullish Flag",
+          "confidence": 0.9699
+        },
+        {
+          "text": "Ascending Triangle",
+          "confidence": 0.9685
+        },
+        {
+          "text": "Head & Shoulders",
+          "confidence": 0.9444
+        },
+        {
+          "text": "Bearish",
+          "confidence": 0.9583
+        },
+        {
+          "text": "Descending Triangle",
+          "confidence": 0.9671
+        },
+        {
+          "text": "MINIMUM,",
+          "confidence": 0.5865
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.9673
+        },
+        {
+          "text": "MINIMUM.",
+          "confidence": 0.7897
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.9661
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.9642
+        },
+        {
+          "text": "|",
+          "confidence": 0.9093
+        },
+        {
+          "text": "i",
+          "confidence": 0.7554
+        },
+        {
+          "text": "|",
+          "confidence": 0.7534
+        },
+        {
+          "text": "Falling Wedge",
+          "confidence": 0.9665
+        },
+        {
+          "text": "Symmetrical Triangle",
+          "confidence": 0.965
+        },
+        {
+          "text": "Double Bottom",
+          "confidence": 0.9687
+        },
+        {
+          "text": "MINIMUM.",
+          "confidence": 0.7454
+        },
+        {
+          "text": "MINIMUM",
+          "confidence": 0.8869
+        },
+        {
+          "text": "MINIMUM.",
+          "confidence": 0.6248
+        },
+        {
+          "text": "TARGET —",
+          "confidence": 0.8854
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.968
+        },
+        {
+          "text": "\\,",
+          "confidence": 0.671
+        },
+        {
+          "text": "Rising Wedge",
+          "confidence": 0.9672
+        },
+        {
+          "text": "Rising",
+          "confidence": 0.9685
+        },
+        {
+          "text": "Double Top",
+          "confidence": 0.9679
+        }
+      ]
+    },
+    {
+      "seconds": 3.49,
+      "frame": "05-0003.49s.jpg",
+      "lines": [
+        {
+          "text": "CLASSIC CHART PATTERNS & TARGETS - SMC GUIDE",
+          "confidence": 0.9344
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.9603
+        },
+        {
+          "text": "MINIMUM",
+          "confidence": 0.8324
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.9609
+        },
+        {
+          "text": "‘",
+          "confidence": 0.5859
+        },
+        {
+          "text": "TARGET i",
+          "confidence": 0.869
+        },
+        {
+          "text": "Inv. Head & Shoulders",
+          "confidence": 0.9462
+        },
+        {
+          "text": "Bullish Flag",
+          "confidence": 0.9698
+        },
+        {
+          "text": "Ascending Triangle",
+          "confidence": 0.9671
+        },
+        {
+          "text": "Head & Shoulders",
+          "confidence": 0.944
+        },
+        {
+          "text": "Bearish",
+          "confidence": 0.9586
+        },
+        {
+          "text": "Descending Triangle",
+          "confidence": 0.9672
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.9675
+        },
+        {
+          "text": "MINIMUM",
+          "confidence": 0.9653
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.9636
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.961
+        },
+        {
+          "text": "|",
+          "confidence": 0.8471
+        },
+        {
+          "text": "i",
+          "confidence": 0.7601
+        },
+        {
+          "text": "|",
+          "confidence": 0.8813
+        },
+        {
+          "text": "Falling Wedge",
+          "confidence": 0.9676
+        },
+        {
+          "text": "Symmetrical Triangle",
+          "confidence": 0.9661
+        },
+        {
+          "text": "Double Bottom",
+          "confidence": 0.9693
+        },
+        {
+          "text": "f",
+          "confidence": 0.7153
+        },
+        {
+          "text": "MINIMUM.",
+          "confidence": 0.7449
+        },
+        {
+          "text": "MINIMUM",
+          "confidence": 0.9436
+        },
+        {
+          "text": "MINIMUM.",
+          "confidence": 0.7178
+        },
+        {
+          "text": "TARGET —",
+          "confidence": 0.8815
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.9683
+        },
+        {
+          "text": "Rising Wedge",
+          "confidence": 0.966
+        },
+        {
+          "text": "Rising",
+          "confidence": 0.9687
+        },
+        {
+          "text": "Double Top",
+          "confidence": 0.9681
+        }
+      ]
+    },
+    {
+      "seconds": 4.19,
+      "frame": "06-0004.19s.jpg",
+      "lines": [
+        {
+          "text": "CLASSIC CHART PATTERNS & TARGETS - SMC GUIDE",
+          "confidence": 0.9298
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.9641
+        },
+        {
+          "text": "MINIMUM",
+          "confidence": 0.8322
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.9658
+        },
+        {
+          "text": "TARGET i",
+          "confidence": 0.8235
+        },
+        {
+          "text": "Inv. Head & Shoulders",
+          "confidence": 0.9474
+        },
+        {
+          "text": "Bullish Flag",
+          "confidence": 0.9699
+        },
+        {
+          "text": "Ascending Triangle",
+          "confidence": 0.9616
+        },
+        {
+          "text": "Head & Shoulders",
+          "confidence": 0.944
+        },
+        {
+          "text": "Bearish",
+          "confidence": 0.9583
+        },
+        {
+          "text": "Descending Triangle",
+          "confidence": 0.9679
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.9666
+        },
+        {
+          "text": "MINIMUM",
+          "confidence": 0.9661
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.9666
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.963
+        },
+        {
+          "text": "|",
+          "confidence": 0.8659
+        },
+        {
+          "text": "i",
+          "confidence": 0.7582
+        },
+        {
+          "text": "|",
+          "confidence": 0.8942
+        },
+        {
+          "text": "Falling Wedge",
+          "confidence": 0.9655
+        },
+        {
+          "text": "Symmetrical Triangle",
+          "confidence": 0.9612
+        },
+        {
+          "text": "Double Bottom",
+          "confidence": 0.9689
+        },
+        {
+          "text": "f",
+          "confidence": 0.6068
+        },
+        {
+          "text": "er",
+          "confidence": 0.5507
+        },
+        {
+          "text": "MINIMUM.",
+          "confidence": 0.7415
+        },
+        {
+          "text": "Wa",
+          "confidence": 0.5517
+        },
+        {
+          "text": "MINIMUM.",
+          "confidence": 0.6453
+        },
+        {
+          "text": "MINIMUM.",
+          "confidence": 0.675
+        },
+        {
+          "text": "TARGET —",
+          "confidence": 0.8613
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.9683
+        },
+        {
+          "text": "Rising Wedge",
+          "confidence": 0.9665
+        },
+        {
+          "text": "Rising",
+          "confidence": 0.9652
+        },
+        {
+          "text": "Double Top",
+          "confidence": 0.9681
+        }
+      ]
+    },
+    {
+      "seconds": 4.88,
+      "frame": "07-0004.88s.jpg",
+      "lines": [
+        {
+          "text": "CLASSIC CHART PATTERNS & TARGETS - SMC GUIDE",
+          "confidence": 0.9284
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.9641
+        },
+        {
+          "text": "MINIMUM",
+          "confidence": 0.8322
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.9658
+        },
+        {
+          "text": "ui",
+          "confidence": 0.5632
+        },
+        {
+          "text": "TARGET i",
+          "confidence": 0.8177
+        },
+        {
+          "text": "Inv. Head & Shoulders",
+          "confidence": 0.9474
+        },
+        {
+          "text": "Bullish Flag",
+          "confidence": 0.9699
+        },
+        {
+          "text": "Ascending Triangle",
+          "confidence": 0.9599
+        },
+        {
+          "text": "Head & Shoulders",
+          "confidence": 0.944
+        },
+        {
+          "text": "Bearish",
+          "confidence": 0.9583
+        },
+        {
+          "text": "Descending Triangle",
+          "confidence": 0.9679
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.9666
+        },
+        {
+          "text": "MINIMUM",
+          "confidence": 0.9661
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.9666
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.963
+        },
+        {
+          "text": "|",
+          "confidence": 0.8659
+        },
+        {
+          "text": "i",
+          "confidence": 0.7582
+        },
+        {
+          "text": "|",
+          "confidence": 0.8942
+        },
+        {
+          "text": "Falling Wedge",
+          "confidence": 0.9655
+        },
+        {
+          "text": "Symmetrical Triangle",
+          "confidence": 0.9612
+        },
+        {
+          "text": "Double Bottom",
+          "confidence": 0.9689
+        },
+        {
+          "text": "f",
+          "confidence": 0.6068
+        },
+        {
+          "text": "er",
+          "confidence": 0.5507
+        },
+        {
+          "text": "MINIMUM.",
+          "confidence": 0.7415
+        },
+        {
+          "text": "Wa",
+          "confidence": 0.5517
+        },
+        {
+          "text": "MINIMUM.",
+          "confidence": 0.6453
+        },
+        {
+          "text": "MINIMUM.",
+          "confidence": 0.675
+        },
+        {
+          "text": "TARGET —",
+          "confidence": 0.8613
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.9683
+        },
+        {
+          "text": "Rising Wedge",
+          "confidence": 0.9665
+        },
+        {
+          "text": "Rising",
+          "confidence": 0.9652
+        },
+        {
+          "text": "Double Top",
+          "confidence": 0.9683
+        }
+      ]
+    }
+  ]
+}

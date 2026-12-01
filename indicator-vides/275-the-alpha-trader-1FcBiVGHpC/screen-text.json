@@ -1,0 +1,224 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 2.79,
+      "frame": "01-0002.79s.jpg",
+      "lines": [
+        {
+          "text": "‘",
+          "confidence": 0.5502
+        }
+      ]
+    },
+    {
+      "seconds": 5.59,
+      "frame": "02-0005.59s.jpg",
+      "lines": [
+        {
+          "text": "Triple Bottom",
+          "confidence": 0.9649
+        },
+        {
+          "text": "|",
+          "confidence": 0.8519
+        },
+        {
+          "text": "i i i]",
+          "confidence": 0.6693
+        }
+      ]
+    },
+    {
+      "seconds": 8.38,
+      "frame": "03-0008.38s.jpg",
+      "lines": [
+        {
+          "text": "Triple Bottom",
+          "confidence": 0.9626
+        },
+        {
+          "text": "-",
+          "confidence": 0.6517
+        },
+        {
+          "text": "{ ik",
+          "confidence": 0.7972
+        },
+        {
+          "text": "iM",
+          "confidence": 0.5765
+        },
+        {
+          "text": "@",
+          "confidence": 0.5757
+        },
+        {
+          "text": "|",
+          "confidence": 0.939
+        }
+      ]
+    },
+    {
+      "seconds": 11.17,
+      "frame": "04-0011.17s.jpg",
+      "lines": [
+        {
+          "text": "Triple | Bottom",
+          "confidence": 0.8687
+        },
+        {
+          "text": "|",
+          "confidence": 0.7906
+        },
+        {
+          "text": "ly",
+          "confidence": 0.5505
+        },
+        {
+          "text": "j i",
+          "confidence": 0.6816
+        },
+        {
+          "text": "i",
+          "confidence": 0.5875
+        },
+        {
+          "text": "Breakd",
+          "confidence": 0.9301
+        },
+        {
+          "text": "|",
+          "confidence": 0.9385
+        },
+        {
+          "text": "y |",
+          "confidence": 0.7121
+        }
+      ]
+    },
+    {
+      "seconds": 13.96,
+      "frame": "05-0013.96s.jpg",
+      "lines": [
+        {
+          "text": "Triple Bottom",
+          "confidence": 0.9479
+        },
+        {
+          "text": "|",
+          "confidence": 0.8003
+        },
+        {
+          "text": "|",
+          "confidence": 0.9387
+        },
+        {
+          "text": "|",
+          "confidence": 0.8689
+        },
+        {
+          "text": "Wait for confirmation",
+          "confidence": 0.9657
+        },
+        {
+          "text": "@",
+          "confidence": 0.6532
+        }
+      ]
+    },
+    {
+      "seconds": 16.76,
+      "frame": "06-0016.76s.jpg",
+      "lines": [
+        {
+          "text": "Triple Bottom",
+          "confidence": 0.964
+        },
+        {
+          "text": "|",
+          "confidence": 0.889
+        },
+        {
+          "text": "Confirm breakdown",
+          "confidence": 0.9672
+        },
+        {
+          "text": "a",
+          "confidence": 0.7516
+        },
+        {
+          "text": ")",
+          "confidence": 0.7964
+        }
+      ]
+    },
+    {
+      "seconds": 19.55,
+      "frame": "07-0019.55s.jpg",
+      "lines": [
+        {
+          "text": "Triple Bottom",
+          "confidence": 0.9571
+        },
+        {
+          "text": "F",
+          "confidence": 0.9121
+        },
+        {
+          "text": "|",
+          "confidence": 0.7809
+        },
+        {
+          "text": "i",
+          "confidence": 0.6736
+        },
+        {
+          "text": "|",
+          "confidence": 0.9382
+        },
+        {
+          "text": "|",
+          "confidence": 0.9262
+        },
+        {
+          "text": "i",
+          "confidence": 0.5775
+        },
+        {
+          "text": "ly",
+          "confidence": 0.6102
+        },
+        {
+          "text": "|",
+          "confidence": 0.6789
+        },
+        {
+          "text": "Stoplos",
+          "confidence": 0.9115
+        },
+        {
+          "text": "ij",
+          "confidence": 0.7451
+        },
+        {
+          "text": "|",
+          "confidence": 0.7868
+        },
+        {
+          "text": "Confirm",
+          "confidence": 0.9691
+        },
+        {
+          "text": "Target 22 Target",
+          "confidence": 0.8606
+        }
+      ]
+    }
+  ]
+}

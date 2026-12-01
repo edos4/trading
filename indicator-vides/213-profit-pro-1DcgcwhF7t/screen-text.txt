@@ -1,0 +1,35 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+POV: The best indicator..
+|
+
+[1.50s frame 01-0001.50s.jpg]
+POV: The best indicator..
+
+[3.00s frame 02-0003.00s.jpg]
+POV: The best indicator..
+a
+—
+NasDAQ 100 E-mini
+ProScalper @ {}
+30s - CME D
+
+[4.51s frame 03-0004.51s.jpg]
+POV: The best indicator..
+© |
+NASDAQ 100 E-mini Futures
+
+[6.01s frame 04-0006.01s.jpg]
+I
+
+[7.51s frame 05-0007.51s.jpg]
+J
+
+[9.01s frame 06-0009.01s.jpg]
+j
+VA,
+|
+
+[10.52s frame 07-0010.52s.jpg]
+i]

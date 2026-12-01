@@ -1,0 +1,38 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:23:51.140468+00:00",
+  "language": "es",
+  "language_probability": 0.6741982102394104,
+  "duration": 16.8345,
+  "segments": [
+    {
+      "start": 0.72,
+      "end": 2.72,
+      "text": "Se la pasan bien siendo casi mala",
+      "avg_logprob": -0.449,
+      "no_speech_prob": 0.716
+    },
+    {
+      "start": 2.72,
+      "end": 4.72,
+      "text": "Porque no me aguanto la madre no anda",
+      "avg_logprob": -0.449,
+      "no_speech_prob": 0.716
+    },
+    {
+      "start": 4.72,
+      "end": 6.72,
+      "text": "Más y bien es a mi conmo",
+      "avg_logprob": -0.449,
+      "no_speech_prob": 0.716
+    },
+    {
+      "start": 6.72,
+      "end": 8.72,
+      "text": "A mi conmo",
+      "avg_logprob": -0.449,
+      "no_speech_prob": 0.716
+    }
+  ]
+}

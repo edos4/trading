@@ -1,0 +1,24 @@
+{
+  "index": 173,
+  "creator": "Tarzan Trading TT",
+  "url": "https://www.facebook.com/share/v/1kv9AcKJZf/",
+  "group": "8:50 AM (10)",
+  "directory": "173-tarzan-trading-tt-1kv9AcKJZf",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:10:39.817215+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 65130983,
+    "sha256": "f8f2476919db2a2c77084ea735544d77f56e9a23f91e14b57edbe66324238156",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:11:00.239100+00:00"
+  },
+  "title": "602K views · 14K reactions | Supply and Demand Zones Explained #supplyanddemand #demandandsupply #liquidity #liquiditysweep | Tarzan Trading TT",
+  "video_id": "853966607743922",
+  "duration": 635.415,
+  "resolved_url": "https://m.facebook.com/watch/?v=853966607743922&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.282938+00:00",
+  "review_method": "manual synthesis of the complete machine transcript and saved source material"
+}

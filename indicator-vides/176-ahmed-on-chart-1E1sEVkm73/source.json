@@ -1,0 +1,24 @@
+{
+  "index": 176,
+  "creator": "Ahmed On Chart",
+  "url": "https://www.facebook.com/share/r/1E1sEVkm73/",
+  "group": "8:51 AM (14)",
+  "directory": "176-ahmed-on-chart-1E1sEVkm73",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:10:42.721691+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 1781561,
+    "sha256": "ed8a19bda5e88599e777a3fdeb31dab50b1f74bf600b76112cd285571f1e2462",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:10:48.886280+00:00"
+  },
+  "title": "148K views · 2.2K reactions | Easiest Volume Profile Setup 👀🔥 | Ahmed On Chart",
+  "video_id": "1025270959883948",
+  "duration": 10.816,
+  "resolved_url": "https://m.facebook.com/watch/?v=1025270959883948&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.283781+00:00",
+  "review_method": "manual reading of the full short narration and inspection of original sampled chart frames"
+}

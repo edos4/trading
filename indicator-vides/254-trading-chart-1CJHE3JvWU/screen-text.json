@@ -1,0 +1,401 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "-=",
+          "confidence": 0.7256
+        },
+        {
+          "text": "|",
+          "confidence": 0.8003
+        }
+      ]
+    },
+    {
+      "seconds": 4.18,
+      "frame": "01-0004.18s.jpg",
+      "lines": [
+        {
+          "text": "rs, metrics, and strategies",
+          "confidence": 0.9422
+        },
+        {
+          "text": "SCRIPT NAME",
+          "confidence": 0.9552
+        },
+        {
+          "text": "rites",
+          "confidence": 0.5775
+        },
+        {
+          "text": "Average Directional Index",
+          "confidence": 0.9472
+        },
+        {
+          "text": "® Bollinger + RSI, Double Strategy (",
+          "confidence": 0.9016
+        },
+        {
+          "text": "scripts",
+          "confidence": 0.5649
+        },
+        {
+          "text": "Easy SR",
+          "confidence": 0.9474
+        },
+        {
+          "text": "e-only",
+          "confidence": 0.9224
+        },
+        {
+          "text": "Fibonacci Bollinger Bands",
+          "confidence": 0.9634
+        },
+        {
+          "text": "inicals",
+          "confidence": 0.867
+        },
+        {
+          "text": "Linear Regression Candles",
+          "confidence": 0.9532
+        },
+        {
+          "text": "Market Structure Break & Order B",
+          "confidence": 0.9425
+        },
+        {
+          "text": "Moving Average Cross Alert, Mult",
+          "confidence": 0.9628
+        },
+        {
+          "text": "TY",
+          "confidence": 0.7866
+        },
+        {
+          "text": "Moving Average Exponential",
+          "confidence": 0.9624
+        },
+        {
+          "text": "picks",
+          "confidence": 0.9608
+        },
+        {
+          "text": "Optimized Trend Tracker ©",
+          "confidence": 0.8853
+        },
+        {
+          "text": "TRADING + EMA 200 + MAC!",
+          "confidence": 0.9248
+        },
+        {
+          "text": "ding",
+          "confidence": 0.9654
+        },
+        {
+          "text": "Range Filter & Labels",
+          "confidence": 0.9429
+        },
+        {
+          "text": "% RSI Divergence",
+          "confidence": 0.8927
+        },
+        {
+          "text": "® S/D Boring-Explosive (Nephew_S:",
+          "confidence": 0.7873
+        }
+      ]
+    },
+    {
+      "seconds": 8.37,
+      "frame": "02-0008.37s.jpg",
+      "lines": [
+        {
+          "text": "TRADING",
+          "confidence": 0.883
+        },
+        {
+          "text": "metrics, and strategies",
+          "confidence": 0.9133
+        },
+        {
+          "text": "ible EMA",
+          "confidence": 0.9652
+        },
+        {
+          "text": "L",
+          "confidence": 0.9091
+        },
+        {
+          "text": "TECHNICALS",
+          "confidence": 0.9067
+        },
+        {
+          "text": "orites",
+          "confidence": 0.914
+        },
+        {
+          "text": "Double EMA",
+          "confidence": 0.9652
+        },
+        {
+          "text": "COMMUNITY",
+          "confidence": 0.9603
+        },
+        {
+          "text": "scripts",
+          "confidence": 0.9683
+        },
+        {
+          "text": "EMA",
+          "confidence": 0.9689
+        },
+        {
+          "text": "te-only",
+          "confidence": 0.9223
+        },
+        {
+          "text": "Double EMA",
+          "confidence": 0.9646
+        },
+        {
+          "text": "EVA With Pullback Buy §",
+          "confidence": 0.8292
+        },
+        {
+          "text": "hnicals",
+          "confidence": 0.8754
+        },
+        {
+          "text": "Double EMACROSS *",
+          "confidence": 0.875
+        },
+        {
+          "text": "+ ATR Trend Followe",
+          "confidence": 0.9314
+        },
+        {
+          "text": "ITY",
+          "confidence": 0.9528
+        },
+        {
+          "text": "DOUBLE EMA CCl",
+          "confidence": 0.8556
+        },
+        {
+          "text": "EVA with stop loss indicz",
+          "confidence": 0.8623
+        },
+        {
+          "text": "ors’ picks",
+          "confidence": 0.7578
+        },
+        {
+          "text": "& ALMA Strategy ~",
+          "confidence": 0.8971
+        },
+        {
+          "text": "SECOND. Trend",
+          "confidence": 0.9123
+        },
+        {
+          "text": "nding",
+          "confidence": 0.9392
+        },
+        {
+          "text": "Double with colored backgr",
+          "confidence": 0.9393
+        },
+        {
+          "text": "EMA + SMA",
+          "confidence": 0.7246
+        }
+      ]
+    },
+    {
+      "seconds": 12.55,
+      "frame": "03-0012.55s.jpg",
+      "lines": [
+        {
+          "text": "TRADING",
+          "confidence": 0.963
+        },
+        {
+          "text": "UT Bot Alerts",
+          "confidence": 0.9575
+        },
+        {
+          "text": "Inputs",
+          "confidence": 0.9663
+        },
+        {
+          "text": "Style",
+          "confidence": 0.9648
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9636
+        },
+        {
+          "text": "Key Vaule. 'This changes the sensitivity’",
+          "confidence": 0.908
+        },
+        {
+          "text": "1",
+          "confidence": 0.9671
+        },
+        {
+          "text": "ATR Period",
+          "confidence": 0.9658
+        },
+        {
+          "text": "Signals from Heikin Ashi Candles",
+          "confidence": 0.9474
+        },
+        {
+          "text": "INPU",
+          "confidence": 0.8995
+        },
+        {
+          "text": "VALUES",
+          "confidence": 0.9677
+        },
+        {
+          "text": "Inputs in status line",
+          "confidence": 0.95
+        },
+        {
+          "text": "Defaults",
+          "confidence": 0.9669
+        },
+        {
+          "text": "CHANGE",
+          "confidence": 0.9627
+        }
+      ]
+    },
+    {
+      "seconds": 16.73,
+      "frame": "04-0016.73s.jpg",
+      "lines": [
+        {
+          "text": "TRADING",
+          "confidence": 0.965
+        },
+        {
+          "text": "DEMA",
+          "confidence": 0.9293
+        },
+        {
+          "text": "Inputs",
+          "confidence": 0.9578
+        },
+        {
+          "text": "Style",
+          "confidence": 0.9688
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9694
+        },
+        {
+          "text": "Length",
+          "confidence": 0.9554
+        },
+        {
+          "text": "Source",
+          "confidence": 0.9642
+        },
+        {
+          "text": "Close",
+          "confidence": 0.9669
+        },
+        {
+          "text": "CALCULATION",
+          "confidence": 0.9595
+        },
+        {
+          "text": "Timeframe",
+          "confidence": 0.9558
+        },
+        {
+          "text": "Chart",
+          "confidence": 0.9683
+        },
+        {
+          "text": "w",
+          "confidence": 0.8715
+        },
+        {
+          "text": "Wait for timeframe closes",
+          "confidence": 0.9598
+        },
+        {
+          "text": "INPUT VALUES",
+          "confidence": 0.9655
+        },
+        {
+          "text": "inputs in status line",
+          "confidence": 0.9288
+        },
+        {
+          "text": "Defaults ~ DOUBLE Cancel |",
+          "confidence": 0.9052
+        }
+      ]
+    },
+    {
+      "seconds": 20.92,
+      "frame": "05-0020.92s.jpg",
+      "lines": [
+        {
+          "text": "ee",
+          "confidence": 0.6039
+        },
+        {
+          "text": "!",
+          "confidence": 0.6518
+        }
+      ]
+    },
+    {
+      "seconds": 25.1,
+      "frame": "06-0025.10s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.7905
+        },
+        {
+          "text": "Hill",
+          "confidence": 0.6018
+        },
+        {
+          "text": "KY",
+          "confidence": 0.7427
+        },
+        {
+          "text": "THE ©",
+          "confidence": 0.7318
+        }
+      ]
+    },
+    {
+      "seconds": 29.28,
+      "frame": "07-0029.28s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.8038
+        },
+        {
+          "text": "TION",
+          "confidence": 0.969
+        }
+      ]
+    }
+  ]
+}

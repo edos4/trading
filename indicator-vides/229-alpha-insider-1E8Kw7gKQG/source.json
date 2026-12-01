@@ -1,0 +1,24 @@
+{
+  "index": 229,
+  "creator": "Alpha Insider",
+  "url": "https://www.facebook.com/share/r/1E8Kw7gKQG/",
+  "group": "9:06 AM (17)",
+  "directory": "229-alpha-insider-1E8Kw7gKQG",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:12:19.155717+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 17926622,
+    "sha256": "3525cba19f2f863085ead30f8f7ee879d08a428e1f52d9497e0e28d94570adc4",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:12:29.429049+00:00"
+  },
+  "title": "12K views · 94 reactions | I built and backtested a full trading strategy without touching a single line of Pine Script. You install the skill, answer a few questions, and it builds the strategy, backtests it, then runs on a schedule. Track it live and hit Auto Trade to connect your broker. No repainting, no guessing. Comment “VIDEO” and I’ll DM you the full walkthrough. #algotrading #tradingbot #aitrading | Alpha Insider",
+  "video_id": "1090453267283824",
+  "duration": 49.34,
+  "resolved_url": "https://m.facebook.com/watch/?v=1090453267283824&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.297518+00:00",
+  "review_method": "manual synthesis of the complete transcript, saved caption, and original chart evidence"
+}

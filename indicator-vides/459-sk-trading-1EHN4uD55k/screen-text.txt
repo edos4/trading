@@ -1,0 +1,254 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+Market
+BEAUTIFUL '
+Future chain
+# GIULIO CERCATO
+30m
+ie te
+30
+"4
+C
+CRUDEOILM 17Aug26 7950CE @
+540.50 +7.20 (+1.35%)
+800.00
+v2
+700.00
+474.18
+400.00
+300.00
+AL
+70.00
+58.80
+50.00
+41.01
+7
+31
+16:30
+Auc
+Date Range v
+15:37:25 (UTC+5:30)
+log auto
+
+[1.59s frame 01-0001.59s.jpg]
+Market
+BEAUTIFUL '
+Future chain
+# GIULIO CERCATO
+30m
+io te
+4
+S
+CRUDEOILM 17Aug26 7950CE @
+540.50 +7.20 (+1.35%)
+800.00
+v2
+700.00
+50
+474.18
+400.00
+300.00
+70.00
+58.80
+50.00
+41.01
+7
+31
+16:30
+Auc
+Date Range v
+15:37:27 (UTC+5:30)
+log auto
+
+[3.17s frame 02-0003.17s.jpg]
+Market
+BEAUTIFUL '
+Future chain
+# GIULIO CERCATO
+30m
+ie te
+30
+4
+S
+CRUDEOILM 17Aug26 7950CE @
+541.00 +7.70 (+1.44%)
+800.00
+v2
+700.00
+\
+474.21
+400.00
+300.00
+AL
+70.00
+58.87
+50.00
+41.01
+7
+31
+16:30
+Auc
+©)
+Date Range v
+15:37:29 (UTC+5:30)
+log auto
+
+[4.76s frame 03-0004.76s.jpg]
+Market
+BEAUTIFUL '
+Future chain
+# GIULIO CERCATO
+30m
+ie te
+30
+4
+S
+CRUDEOILM 17Aug26 7950CE @
+541.00 +7.70 (+1.44%)
+800.00
+v2
+700.00
+474.21
+1
+Ay,
+400.00
+300.00
+AL
+70.00
+58.87
+50.00
+41.01
+7
+31
+16:30
+Auc
+©)
+Date Range v
+15:37:30 (UTC+5:30)
+log auto
+
+[6.35s frame 04-0006.35s.jpg]
+Market
+BEAUTIFUL '
+Future chain
+# GIULIO CERCATO
+30m
+io te
+30
+4
+C
+CRUDEOILM 17Aug26 7950CE @
+541.00 +7.70 (+1.44%)
+800.00
+v2
+700.00
+474.21
+400.00
+300.00
+AL
+70.00
+58.87
+50.00
+41.01
+7
+31
+16:30
+Auc
+Date Range ~
+15:37:32 (UTC+5:30)
+log auto
+
+[7.93s frame 05-0007.93s.jpg]
+Market
+BEAUTIFUL '
+Future chain
+# GIULIO CERCATO
+30m
+io te
+30
+4
+C
+CRUDEOILM 17Aug26 7950CE @
+541.00 +7.70 (+1.44%)
+800.00
+v2
+700.00
+474.21
+400.00
+300.00
+AL
+70.00
+58.87
+50.00
+41.01
+7
+31
+16:30
+Auc
+Date Range v
+15:37:33 (UTC+5:30)
+log auto
+
+[9.52s frame 06-0009.52s.jpg]
+Market
+BEAUTIFUL '
+Future chain
+# GIULIO CERCATO
+30m
+io te
+30
+4
+C
+CRUDEOILM 17Aug26 7950CE @
+541.00 +7.70 (+1.44%)
+800.00
+v2
+700.00
+474.21
+400.00
+300.00
+AL
+70.00
+58.87
+50.00
+41.01
+7
+31
+16:30
+Auc
+Date Range v
+15:37:35 (UTC+5:30)
+log auto
+
+[11.11s frame 07-0011.11s.jpg]
+Market
+BEAUTIFUL '
+Future chain
+# GIULIO CERCATO
+30m
+io
+4
+C
+CRUDEOILM 17Aug26 7950CE @
+540.00 +6.70 (+1.26%)
+800.00
+v2
+700.00
+474.16
+Ay,
+400.00
+300.00
+AL
+70.00
+58.73
+50.00
+41.00
+7
+31
+16:30
+Auc
+©)
+Date Range v
+15:37:37 (UTC+5:30)
+log auto

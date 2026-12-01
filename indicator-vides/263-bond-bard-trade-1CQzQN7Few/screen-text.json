@@ -1,0 +1,513 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "\\",
+          "confidence": 0.7407
+        },
+        {
+          "text": "| Was an Idiot With My",
+          "confidence": 0.9208
+        },
+        {
+          "text": "x",
+          "confidence": 0.5674
+        },
+        {
+          "text": "Stop-Loss — Here's the Rule",
+          "confidence": 0.9478
+        },
+        {
+          "text": "That Saved Me",
+          "confidence": 0.9553
+        }
+      ]
+    },
+    {
+      "seconds": 3.91,
+      "frame": "01-0003.91s.jpg",
+      "lines": [
+        {
+          "text": "| Was an Idiot With My",
+          "confidence": 0.9437
+        },
+        {
+          "text": "Stop-Loss — Here's the Rule",
+          "confidence": 0.9501
+        },
+        {
+          "text": "That Saved Me",
+          "confidence": 0.9561
+        },
+        {
+          "text": "Break of Structure",
+          "confidence": 0.9608
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9308
+        },
+        {
+          "text": "|",
+          "confidence": 0.8704
+        }
+      ]
+    },
+    {
+      "seconds": 7.81,
+      "frame": "02-0007.81s.jpg",
+      "lines": [
+        {
+          "text": "_",
+          "confidence": 0.7839
+        },
+        {
+          "text": "| Was an Idiot With My",
+          "confidence": 0.9417
+        },
+        {
+          "text": "Stop-Loss — Here's the Rule",
+          "confidence": 0.9488
+        },
+        {
+          "text": "That Saved Me",
+          "confidence": 0.9535
+        },
+        {
+          "text": "Break of Structure",
+          "confidence": 0.9628
+        },
+        {
+          "text": "Liquidity Grab",
+          "confidence": 0.9134
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9222
+        },
+        {
+          "text": "|",
+          "confidence": 0.9084
+        },
+        {
+          "text": "|",
+          "confidence": 0.7207
+        },
+        {
+          "text": "|",
+          "confidence": 0.6031
+        },
+        {
+          "text": "i",
+          "confidence": 0.6096
+        },
+        {
+          "text": "|",
+          "confidence": 0.9504
+        },
+        {
+          "text": "ik",
+          "confidence": 0.5619
+        },
+        {
+          "text": "o",
+          "confidence": 0.6971
+        },
+        {
+          "text": "CHoCH",
+          "confidence": 0.9195
+        },
+        {
+          "text": "Change of Character",
+          "confidence": 0.9594
+        },
+        {
+          "text": "i",
+          "confidence": 0.6637
+        }
+      ]
+    },
+    {
+      "seconds": 11.72,
+      "frame": "03-0011.72s.jpg",
+      "lines": [
+        {
+          "text": "| Was an Idiot With My",
+          "confidence": 0.914
+        },
+        {
+          "text": "Stop-Loss — Here's the Rule",
+          "confidence": 0.949
+        },
+        {
+          "text": "That Saved Me",
+          "confidence": 0.9623
+        },
+        {
+          "text": "Break of Structure",
+          "confidence": 0.9619
+        },
+        {
+          "text": "D Liquidity Grab",
+          "confidence": 0.7677
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9357
+        },
+        {
+          "text": "ln",
+          "confidence": 0.6053
+        },
+        {
+          "text": "|",
+          "confidence": 0.9401
+        },
+        {
+          "text": "CHoCH",
+          "confidence": 0.9163
+        },
+        {
+          "text": "4",
+          "confidence": 0.6668
+        },
+        {
+          "text": "Change of Character",
+          "confidence": 0.9615
+        }
+      ]
+    },
+    {
+      "seconds": 15.63,
+      "frame": "04-0015.63s.jpg",
+      "lines": [
+        {
+          "text": "| Was an Idiot With My",
+          "confidence": 0.944
+        },
+        {
+          "text": "Stop-Loss — Here's the Rule",
+          "confidence": 0.9491
+        },
+        {
+          "text": "That Saved Me",
+          "confidence": 0.9638
+        },
+        {
+          "text": "Break of Structure",
+          "confidence": 0.9632
+        },
+        {
+          "text": "Liquidity Grab",
+          "confidence": 0.7986
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.901
+        },
+        {
+          "text": "il",
+          "confidence": 0.6729
+        },
+        {
+          "text": "|",
+          "confidence": 0.9483
+        },
+        {
+          "text": "ja",
+          "confidence": 0.6608
+        },
+        {
+          "text": "|",
+          "confidence": 0.7749
+        },
+        {
+          "text": "|",
+          "confidence": 0.8641
+        },
+        {
+          "text": "CHoCH",
+          "confidence": 0.911
+        },
+        {
+          "text": "Change of Character",
+          "confidence": 0.9684
+        },
+        {
+          "text": "|",
+          "confidence": 0.676
+        }
+      ]
+    },
+    {
+      "seconds": 19.54,
+      "frame": "05-0019.54s.jpg",
+      "lines": [
+        {
+          "text": "_",
+          "confidence": 0.6846
+        },
+        {
+          "text": "| Was an Idiot With My",
+          "confidence": 0.9469
+        },
+        {
+          "text": "Stop-Loss — Here's the Rule",
+          "confidence": 0.9481
+        },
+        {
+          "text": "That Saved Me",
+          "confidence": 0.964
+        },
+        {
+          "text": "Break of Structure",
+          "confidence": 0.9626
+        },
+        {
+          "text": "Liquidity Grab",
+          "confidence": 0.7733
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9362
+        },
+        {
+          "text": "=",
+          "confidence": 0.742
+        },
+        {
+          "text": "|",
+          "confidence": 0.946
+        },
+        {
+          "text": "1",
+          "confidence": 0.8023
+        },
+        {
+          "text": "|",
+          "confidence": 0.9116
+        },
+        {
+          "text": "|",
+          "confidence": 0.8992
+        },
+        {
+          "text": "|",
+          "confidence": 0.9373
+        },
+        {
+          "text": "Wi!",
+          "confidence": 0.6974
+        },
+        {
+          "text": "|",
+          "confidence": 0.5932
+        },
+        {
+          "text": "|",
+          "confidence": 0.7855
+        },
+        {
+          "text": "|",
+          "confidence": 0.9369
+        },
+        {
+          "text": "CHoCH",
+          "confidence": 0.9223
+        },
+        {
+          "text": "Change of Character",
+          "confidence": 0.9659
+        }
+      ]
+    },
+    {
+      "seconds": 23.44,
+      "frame": "06-0023.44s.jpg",
+      "lines": [
+        {
+          "text": "€",
+          "confidence": 0.6545
+        },
+        {
+          "text": "| Was an idiot With My =|",
+          "confidence": 0.8656
+        },
+        {
+          "text": "Stop-Loss — Here's the Rule",
+          "confidence": 0.9497
+        },
+        {
+          "text": "That Saved Me",
+          "confidence": 0.9537
+        },
+        {
+          "text": "Break of Structure",
+          "confidence": 0.9638
+        },
+        {
+          "text": "| Liquidity Grab",
+          "confidence": 0.9168
+        },
+        {
+          "text": "|",
+          "confidence": 0.9076
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9262
+        },
+        {
+          "text": "lj",
+          "confidence": 0.584
+        },
+        {
+          "text": "|,",
+          "confidence": 0.5913
+        },
+        {
+          "text": "\"|",
+          "confidence": 0.8504
+        },
+        {
+          "text": "ll!",
+          "confidence": 0.718
+        },
+        {
+          "text": "|",
+          "confidence": 0.9047
+        },
+        {
+          "text": "[",
+          "confidence": 0.7332
+        },
+        {
+          "text": "|",
+          "confidence": 0.5775
+        },
+        {
+          "text": "CHoCH",
+          "confidence": 0.9194
+        },
+        {
+          "text": "|",
+          "confidence": 0.9073
+        },
+        {
+          "text": "Change of Character",
+          "confidence": 0.9687
+        },
+        {
+          "text": "il",
+          "confidence": 0.5596
+        },
+        {
+          "text": "i",
+          "confidence": 0.6588
+        },
+        {
+          "text": "| |",
+          "confidence": 0.7542
+        }
+      ]
+    },
+    {
+      "seconds": 27.35,
+      "frame": "07-0027.35s.jpg",
+      "lines": [
+        {
+          "text": "—",
+          "confidence": 0.5709
+        },
+        {
+          "text": "4",
+          "confidence": 0.9602
+        },
+        {
+          "text": "|",
+          "confidence": 0.7528
+        },
+        {
+          "text": "| Was an Idiot With My",
+          "confidence": 0.8889
+        },
+        {
+          "text": "Stop-Loss — Here's the Rule",
+          "confidence": 0.9527
+        },
+        {
+          "text": "That Saved Me",
+          "confidence": 0.9642
+        },
+        {
+          "text": "Break of Structure",
+          "confidence": 0.9636
+        },
+        {
+          "text": "Liquidity Grab",
+          "confidence": 0.9643
+        },
+        {
+          "text": "|",
+          "confidence": 0.7684
+        },
+        {
+          "text": "BOS i",
+          "confidence": 0.8886
+        },
+        {
+          "text": "|",
+          "confidence": 0.9397
+        },
+        {
+          "text": "i",
+          "confidence": 0.5642
+        },
+        {
+          "text": "|",
+          "confidence": 0.8767
+        },
+        {
+          "text": "|",
+          "confidence": 0.9466
+        },
+        {
+          "text": "if",
+          "confidence": 0.85
+        },
+        {
+          "text": "LE",
+          "confidence": 0.7901
+        },
+        {
+          "text": "CHoCH",
+          "confidence": 0.9127
+        },
+        {
+          "text": "|",
+          "confidence": 0.6116
+        },
+        {
+          "text": "|",
+          "confidence": 0.7179
+        },
+        {
+          "text": "Change of Character",
+          "confidence": 0.967
+        },
+        {
+          "text": "i",
+          "confidence": 0.6596
+        },
+        {
+          "text": "| |",
+          "confidence": 0.7713
+        }
+      ]
+    }
+  ]
+}

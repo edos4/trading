@@ -1,0 +1,553 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "NOBODY TEACHES THIS",
+          "confidence": 0.9619
+        },
+        {
+          "text": "ENTER",
+          "confidence": 0.968
+        },
+        {
+          "text": "HERE",
+          "confidence": 0.9694
+        }
+      ]
+    },
+    {
+      "seconds": 15.26,
+      "frame": "01-0015.26s.jpg",
+      "lines": [
+        {
+          "text": "TRADER",
+          "confidence": 0.9648
+        },
+        {
+          "text": "|",
+          "confidence": 0.637
+        }
+      ]
+    },
+    {
+      "seconds": 30.52,
+      "frame": "02-0030.52s.jpg",
+      "lines": [
+        {
+          "text": "When does volume tend to",
+          "confidence": 0.9592
+        },
+        {
+          "text": "In general, volume is highest right after the mark",
+          "confidence": 0.963
+        },
+        {
+          "text": "be higher on Mondays and Fridays and lower mic",
+          "confidence": 0.9493
+        },
+        {
+          "text": "lunchtime and before holidays. However, these a",
+          "confidence": 0.9605
+        }
+      ]
+    },
+    {
+      "seconds": 45.78,
+      "frame": "03-0045.78s.jpg",
+      "lines": [
+        {
+          "text": "TRADER",
+          "confidence": 0.962
+        }
+      ]
+    },
+    {
+      "seconds": 61.04,
+      "frame": "04-0061.04s.jpg",
+      "lines": [
+        {
+          "text": "if",
+          "confidence": 0.6139
+        }
+      ]
+    },
+    {
+      "seconds": 76.3,
+      "frame": "05-0076.30s.jpg",
+      "lines": [
+        {
+          "text": "y\"",
+          "confidence": 0.6393
+        }
+      ]
+    },
+    {
+      "seconds": 91.56,
+      "frame": "06-0091.56s.jpg",
+      "lines": [
+        {
+          "text": "=",
+          "confidence": 0.622
+        }
+      ]
+    },
+    {
+      "seconds": 106.82,
+      "frame": "07-0106.82s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 122.08,
+      "frame": "08-0122.08s.jpg",
+      "lines": [
+        {
+          "text": "pal",
+          "confidence": 0.7092
+        }
+      ]
+    },
+    {
+      "seconds": 137.34,
+      "frame": "09-0137.34s.jpg",
+      "lines": [
+        {
+          "text": "TRADER",
+          "confidence": 0.9628
+        },
+        {
+          "text": "ay",
+          "confidence": 0.729
+        }
+      ]
+    },
+    {
+      "seconds": 152.6,
+      "frame": "10-0152.60s.jpg",
+      "lines": [
+        {
+          "text": "@ ®",
+          "confidence": 0.8136
+        }
+      ]
+    },
+    {
+      "seconds": 167.86,
+      "frame": "11-0167.86s.jpg",
+      "lines": [
+        {
+          "text": "TRADER",
+          "confidence": 0.9631
+        },
+        {
+          "text": "A",
+          "confidence": 0.6589
+        }
+      ]
+    },
+    {
+      "seconds": 183.12,
+      "frame": "12-0183.12s.jpg",
+      "lines": [
+        {
+          "text": "=",
+          "confidence": 0.8375
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9636
+        }
+      ]
+    },
+    {
+      "seconds": 198.38,
+      "frame": "13-0198.38s.jpg",
+      "lines": [
+        {
+          "text": "wi",
+          "confidence": 0.6336
+        },
+        {
+          "text": "|",
+          "confidence": 0.5632
+        }
+      ]
+    },
+    {
+      "seconds": 213.64,
+      "frame": "14-0213.64s.jpg",
+      "lines": [
+        {
+          "text": "AEN",
+          "confidence": 0.6459
+        },
+        {
+          "text": "|",
+          "confidence": 0.5797
+        },
+        {
+          "text": "i",
+          "confidence": 0.6332
+        },
+        {
+          "text": "i",
+          "confidence": 0.6303
+        },
+        {
+          "text": "i",
+          "confidence": 0.8356
+        },
+        {
+          "text": "ul",
+          "confidence": 0.572
+        }
+      ]
+    },
+    {
+      "seconds": 228.9,
+      "frame": "15-0228.90s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 244.16,
+      "frame": "16-0244.16s.jpg",
+      "lines": [
+        {
+          "text": "TRADER",
+          "confidence": 0.9659
+        },
+        {
+          "text": "|",
+          "confidence": 0.6977
+        }
+      ]
+    },
+    {
+      "seconds": 259.42,
+      "frame": "17-0259.42s.jpg",
+      "lines": [
+        {
+          "text": "TRADER",
+          "confidence": 0.9646
+        },
+        {
+          "text": "ZA",
+          "confidence": 0.5743
+        },
+        {
+          "text": "=",
+          "confidence": 0.609
+        },
+        {
+          "text": "=",
+          "confidence": 0.5506
+        }
+      ]
+    },
+    {
+      "seconds": 274.67,
+      "frame": "18-0274.67s.jpg",
+      "lines": [
+        {
+          "text": "TRADER",
+          "confidence": 0.965
+        }
+      ]
+    },
+    {
+      "seconds": 289.93,
+      "frame": "19-0289.93s.jpg",
+      "lines": [
+        {
+          "text": "TRADER",
+          "confidence": 0.9651
+        },
+        {
+          "text": "|",
+          "confidence": 0.6654
+        },
+        {
+          "text": "|",
+          "confidence": 0.5627
+        },
+        {
+          "text": "|",
+          "confidence": 0.5667
+        }
+      ]
+    },
+    {
+      "seconds": 305.19,
+      "frame": "20-0305.19s.jpg",
+      "lines": [
+        {
+          "text": "=",
+          "confidence": 0.6862
+        },
+        {
+          "text": "|",
+          "confidence": 0.6506
+        }
+      ]
+    },
+    {
+      "seconds": 320.45,
+      "frame": "21-0320.45s.jpg",
+      "lines": [
+        {
+          "text": "Intel |",
+          "confidence": 0.8451
+        },
+        {
+          "text": "108.7",
+          "confidence": 0.9312
+        },
+        {
+          "text": "Micrc",
+          "confidence": 0.5949
+        }
+      ]
+    },
+    {
+      "seconds": 335.71,
+      "frame": "22-0335.71s.jpg",
+      "lines": [
+        {
+          "text": ".",
+          "confidence": 0.6301
+        }
+      ]
+    },
+    {
+      "seconds": 350.97,
+      "frame": "23-0350.97s.jpg",
+      "lines": [
+        {
+          "text": "DAYS",
+          "confidence": 0.9603
+        },
+        {
+          "text": "1 day",
+          "confidence": 0.9637
+        },
+        {
+          "text": "1 week",
+          "confidence": 0.9583
+        },
+        {
+          "text": "A.",
+          "confidence": 0.6137
+        },
+        {
+          "text": "1 month",
+          "confidence": 0.9537
+        }
+      ]
+    },
+    {
+      "seconds": 366.23,
+      "frame": "24-0366.23s.jpg",
+      "lines": [
+        {
+          "text": "i =",
+          "confidence": 0.8209
+        }
+      ]
+    },
+    {
+      "seconds": 381.49,
+      "frame": "25-0381.49s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.7985
+        },
+        {
+          "text": "i {",
+          "confidence": 0.8014
+        },
+        {
+          "text": "if\"",
+          "confidence": 0.7298
+        },
+        {
+          "text": "‘",
+          "confidence": 0.6106
+        }
+      ]
+    },
+    {
+      "seconds": 396.75,
+      "frame": "26-0396.75s.jpg",
+      "lines": [
+        {
+          "text": "]",
+          "confidence": 0.6291
+        },
+        {
+          "text": "|",
+          "confidence": 0.8046
+        },
+        {
+          "text": ">",
+          "confidence": 0.6745
+        }
+      ]
+    },
+    {
+      "seconds": 412.01,
+      "frame": "27-0412.01s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 427.27,
+      "frame": "28-0427.27s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.9432
+        },
+        {
+          "text": "i",
+          "confidence": 0.5652
+        },
+        {
+          "text": "|",
+          "confidence": 0.7108
+        },
+        {
+          "text": "|",
+          "confidence": 0.6819
+        },
+        {
+          "text": "i",
+          "confidence": 0.6714
+        },
+        {
+          "text": "1 |",
+          "confidence": 0.6162
+        }
+      ]
+    },
+    {
+      "seconds": 442.53,
+      "frame": "29-0442.53s.jpg",
+      "lines": [
+        {
+          "text": "i",
+          "confidence": 0.674
+        },
+        {
+          "text": "|",
+          "confidence": 0.5856
+        },
+        {
+          "text": "vf",
+          "confidence": 0.7459
+        }
+      ]
+    },
+    {
+      "seconds": 457.79,
+      "frame": "30-0457.79s.jpg",
+      "lines": [
+        {
+          "text": "\\",
+          "confidence": 0.5664
+        },
+        {
+          "text": "|",
+          "confidence": 0.7268
+        },
+        {
+          "text": "|",
+          "confidence": 0.6604
+        },
+        {
+          "text": "a",
+          "confidence": 0.6697
+        },
+        {
+          "text": "ut",
+          "confidence": 0.5705
+        }
+      ]
+    },
+    {
+      "seconds": 473.05,
+      "frame": "31-0473.05s.jpg",
+      "lines": [
+        {
+          "text": "TRADER",
+          "confidence": 0.9643
+        },
+        {
+          "text": "| \\ |",
+          "confidence": 0.73
+        },
+        {
+          "text": "|",
+          "confidence": 0.6662
+        }
+      ]
+    },
+    {
+      "seconds": 488.31,
+      "frame": "32-0488.31s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 503.57,
+      "frame": "33-0503.57s.jpg",
+      "lines": [
+        {
+          "text": "TARZAN",
+          "confidence": 0.9608
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9612
+        },
+        {
+          "text": "i",
+          "confidence": 0.6582
+        },
+        {
+          "text": "|",
+          "confidence": 0.8252
+        },
+        {
+          "text": "i",
+          "confidence": 0.7516
+        },
+        {
+          "text": "\\h",
+          "confidence": 0.6315
+        }
+      ]
+    },
+    {
+      "seconds": 518.83,
+      "frame": "34-0518.83s.jpg",
+      "lines": [
+        {
+          "text": "\\",
+          "confidence": 0.7356
+        }
+      ]
+    },
+    {
+      "seconds": 534.09,
+      "frame": "35-0534.09s.jpg",
+      "lines": [
+        {
+          "text": "TRADER",
+          "confidence": 0.9653
+        }
+      ]
+    }
+  ]
+}

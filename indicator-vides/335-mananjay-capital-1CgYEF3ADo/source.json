@@ -1,0 +1,24 @@
+{
+  "index": 335,
+  "creator": "Mananjay Capital",
+  "url": "https://www.facebook.com/share/v/1CgYEF3ADo/",
+  "group": "9:12 AM (16)",
+  "directory": "335-mananjay-capital-1CgYEF3ADo",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:16:39.121572+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 469691,
+    "sha256": "fbb533078ba1731fbe262e4e311b398074fc4cf4c26182cc23b1a25866d610cb",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:16:43.861961+00:00"
+  },
+  "title": "1.6K views · 258 reactions | Bullish chart pattern 📊 . . . #stockmarket #viralreels #trendingnow | Mananjay Capital",
+  "video_id": "1084311070844149",
+  "duration": 5.04,
+  "resolved_url": "https://m.facebook.com/watch/?v=1084311070844149&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.325785+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

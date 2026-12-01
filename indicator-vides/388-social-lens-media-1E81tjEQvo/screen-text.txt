@@ -1,0 +1,55 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+PATTERNS
+
+[2.02s frame 01-0002.02s.jpg]
+PATTERNS
+li
+SUPPORT LEVEL
+
+[4.04s frame 02-0004.04s.jpg]
+PATTERNS
+NOT GOOD
+NO REJECTION
+SUPPORT LEVEL
+
+[6.06s frame 03-0006.06s.jpg]
+@
+PATTERNS
+NOT GOOD
+NO REJECTION
+SUPPORT LEVEL
+
+[8.09s frame 04-0008.09s.jpg]
+PATTERNS
+NOT GOOD
+GOOD
+DECENT REJECTION
+NO REJECTION
+SUPPORT LEVEL
+
+[10.11s frame 05-0010.11s.jpg]
+PATTERNS
+NOT GOOD
+GOOD
+DECENT REJECTION
+NO REJECTION
+SUPPORT LEVEL
+YOU CAN VERY EASLY FINDOUT THE REJECTION PATTERNS
+BY STRENGHT OF CANDLESTICK
+
+[12.13s frame 06-0012.13s.jpg]
+s Pulse
+Soc
+Trading | Trends Mer
+
+[14.15s frame 07-0014.15s.jpg]
+P
+ring Society's Pu
+Trading | Trends | Memes
+Follow for daily conter
+and
+sights!
+® eo
+wz

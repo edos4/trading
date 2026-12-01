@@ -1,0 +1,245 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "bullsmeet.com",
+          "confidence": 0.9214
+        },
+        {
+          "text": "—9EMA —",
+          "confidence": 0.7485
+        },
+        {
+          "text": "May",
+          "confidence": 0.635
+        },
+        {
+          "text": "9 EMA CROSSED 21",
+          "confidence": 0.9559
+        },
+        {
+          "text": "NOT FINANCIAL ADVICE - DO YOUR OWN RESEARCH",
+          "confidence": 0.9224
+        }
+      ]
+    },
+    {
+      "seconds": 2.69,
+      "frame": "01-0002.69s.jpg",
+      "lines": [
+        {
+          "text": "bullsmeet.com",
+          "confidence": 0.9214
+        },
+        {
+          "text": "—9EMA —",
+          "confidence": 0.724
+        },
+        {
+          "text": "I.",
+          "confidence": 0.572
+        },
+        {
+          "text": "»",
+          "confidence": 0.7614
+        },
+        {
+          "text": "| WOULDN'T.",
+          "confidence": 0.9122
+        },
+        {
+          "text": "NOT FINANCIAL ADVICE - DO YOUR OWN RESEARCH",
+          "confidence": 0.9152
+        }
+      ]
+    },
+    {
+      "seconds": 5.39,
+      "frame": "02-0005.39s.jpg",
+      "lines": [
+        {
+          "text": "bullsmeet.com",
+          "confidence": 0.9262
+        },
+        {
+          "text": "—",
+          "confidence": 0.7088
+        },
+        {
+          "text": "»",
+          "confidence": 0.8173
+        },
+        {
+          "text": "PRICE IS EXTENDED",
+          "confidence": 0.9574
+        },
+        {
+          "text": "NOT FINANCIAL ADVICE - DO YOUR OWN RESEARCH",
+          "confidence": 0.9223
+        }
+      ]
+    },
+    {
+      "seconds": 8.08,
+      "frame": "03-0008.08s.jpg",
+      "lines": [
+        {
+          "text": "bullsmeet.com",
+          "confidence": 0.9262
+        },
+        {
+          "text": "—",
+          "confidence": 0.7088
+        },
+        {
+          "text": "WAIT FOR THIS",
+          "confidence": 0.9462
+        },
+        {
+          "text": "NOT FINANCIAL ADVICE - DO YOUR OWN RESEARCH",
+          "confidence": 0.9176
+        }
+      ]
+    },
+    {
+      "seconds": 10.77,
+      "frame": "04-0010.77s.jpg",
+      "lines": [
+        {
+          "text": "bullsmeet.com",
+          "confidence": 0.913
+        },
+        {
+          "text": "—9EMA —",
+          "confidence": 0.7004
+        },
+        {
+          "text": "I\"",
+          "confidence": 0.5617
+        },
+        {
+          "text": "‘TEST ZONE",
+          "confidence": 0.8122
+        },
+        {
+          "text": "y",
+          "confidence": 0.5571
+        },
+        {
+          "text": "NOT FINANCIAL ADVICE - DO YOUR OWN RESEARCH",
+          "confidence": 0.9326
+        }
+      ]
+    },
+    {
+      "seconds": 13.46,
+      "frame": "05-0013.46s.jpg",
+      "lines": [
+        {
+          "text": "bullsmeet.com",
+          "confidence": 0.9218
+        },
+        {
+          "text": "— 21EMA",
+          "confidence": 0.7123
+        },
+        {
+          "text": "RETEST ZONE",
+          "confidence": 0.9628
+        },
+        {
+          "text": "CONTINUATION",
+          "confidence": 0.9631
+        },
+        {
+          "text": "NOT FINANCIAL ADVICE - DO YOUR OWN RESEARCH",
+          "confidence": 0.9283
+        }
+      ]
+    },
+    {
+      "seconds": 16.16,
+      "frame": "06-0016.16s.jpg",
+      "lines": [
+        {
+          "text": "bullsmeet.com",
+          "confidence": 0.9244
+        },
+        {
+          "text": "— 21EMA",
+          "confidence": 0.7257
+        },
+        {
+          "text": "it",
+          "confidence": 0.6283
+        },
+        {
+          "text": "»",
+          "confidence": 0.559
+        },
+        {
+          "text": "CROSS",
+          "confidence": 0.9622
+        },
+        {
+          "text": "CROSS RETEST",
+          "confidence": 0.948
+        },
+        {
+          "text": "NOT FINANCIAL ADVICE - DO YOUR OWN RESEARCH",
+          "confidence": 0.9224
+        }
+      ]
+    },
+    {
+      "seconds": 18.85,
+      "frame": "07-0018.85s.jpg",
+      "lines": [
+        {
+          "text": "bullsmeet.com",
+          "confidence": 0.9244
+        },
+        {
+          "text": "— 21EMA",
+          "confidence": 0.7257
+        },
+        {
+          "text": "@)",
+          "confidence": 0.6882
+        },
+        {
+          "text": "RETEST",
+          "confidence": 0.9658
+        },
+        {
+          "text": "I,",
+          "confidence": 0.5672
+        },
+        {
+          "text": "HOLD",
+          "confidence": 0.9608
+        },
+        {
+          "text": "‘",
+          "confidence": 0.6135
+        },
+        {
+          "text": "CROSS RETEST HOLD",
+          "confidence": 0.9427
+        },
+        {
+          "text": "The cross the entry.",
+          "confidence": 0.9595
+        },
+        {
+          "text": "NOT FINANCIAL ADVICE - DO YOUR OWN RESEARCH",
+          "confidence": 0.9181
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:23:01.164577+00:00",
+  "language": "ru",
+  "language_probability": 0.1820090264081955,
+  "duration": 10.6811875,
+  "segments": [
+    {
+      "start": 1.17,
+      "end": 2.17,
+      "text": "Наста!",
+      "avg_logprob": -0.943,
+      "no_speech_prob": 0.578
+    }
+  ]
+}

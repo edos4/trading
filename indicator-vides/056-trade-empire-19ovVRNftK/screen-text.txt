@@ -1,0 +1,377 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+The Most POWERFUL
+TradingView Indicator I've
+SEEN
+Metric Value
+‘Momentum
+
+[10.54s frame 01-0010.54s.jpg]
+The Most POWERFUL
+TradingView Indicator I've
+SEEN
+tAlgo)
+SO POWERFU,
+=
+24
+25
+26
+29
+Tue 01 Jul'25 01
+
+[21.08s frame 02-0021.08s.jpg]
+The Most POWERFUL
+TradingView Indicator I've
+SEEN
+|
+A
+
+[31.62s frame 03-0031.62s.jpg]
+The Most POWERFUL
+TradingView Indicator I've
+SEEN
+
+[42.16s frame 04-0042.16s.jpg]
+The Most POWERFUL
+TradingView Indicator I've
+SEEN
+
+[52.70s frame 05-0052.70s.jpg]
+The Most POWERFUL
+TradingView Indicator I've
+SEEN
+
+[63.24s frame 06-0063.24s.jpg]
+The Most POWERFUL
+TradingView Indicator I've
+SEEN
+Z-SCORE LINE
+
+[73.79s frame 07-0073.79s.jpg]
+The Most POWERFUL
+TradingView Indicator I've
+SEEN
++
+pa
+Metric
+20
+Momentum
+os
+
+[84.33s frame 08-0084.33s.jpg]
+The Most POWERFUL
+TradingView Indicator I've
+SEEN
+|
+Ww
+MOMENTUM COLUMNS
+~
+
+[94.87s frame 09-0094.87s.jpg]
+The Most POWERFUL
+TradingView Indicator I've
+SEEN
+30m 1h 12h Ww
+Rolling Z-Score Trend [QuantAlgo]
+x
+Inputs Style
+Lookback Period
+20
+Entry Threshold
+18
+Preconfigured Input Preset
+Default
+ili?
+Color Preset
+Custom
+Metric Value 7
+Color
+8
+ZScore 2.41
+Momentum
+Bearish Color
+|
+
+[105.41s frame 10-0105.41s.jpg]
+The Most POWERFUL
+TradingView Indicator I've
+SEEN
+Entry Threshold
+Preconfigured Input Preset
+TION
+|
+a
+|
+Color Preset
+© @
+Bullish Color
+Bearish Color
+
+[115.95s frame 11-0115.95s.jpg]
+The Most POWERFUL
+TradingView Indicator I've
+SEEN
+20
+// Z-Score calculation
+=
+=
+zScore
+stdDev > 0 ? (close — mean
+// Smooth Z-Score for cleaner Signe
+52
+smoothZ = ta.ema(zScore, 3)
+// Rate of change of Z-Score (momen
+zMomentum
+=
+=
+smoothZ smoothZ[1]
+=
+
+[126.49s frame 12-0126.49s.jpg]
+The Most POWERFUL
+TradingView Indicator I've
+SEEN
+n
+is,
+ses
+es
+n
+Default
+16
+17
+als on price scale
+
+[137.03s frame 13-0137.03s.jpg]
+The Most POWERFUL
+TradingView Indicator I've
+SEEN
+Show Risk/Reward ?
+Stop-loss Type:
+ATR Ba.
+ATR Period:
+14
+| il
+ATR Multiplier:
+4
+Stop-Loss %:
+4
+9
+Jul
+‘Swing H/L Lookback
+5
+‘Trading risk, and no strategy can guarantee results.
+this Ie for educational purposes only.
+
+[147.57s frame 14-0147.57s.jpg]
+The Most POWERFUL
+TradingView Indicator I've
+SEEN
+i
+#1
+20
+Metric
+Val
+Momentum 0.0
+
+[158.11s frame 15-0158.11s.jpg]
+The Most POWERFUL
+TradingView Indicator I've
+SEEN
+EXTREME TERRITORY
+1.16
+Metric
+Value Trend Change
+4.00
++0.03
+3.00
+Momentum 0.03
++0.11
+2.00
+1.00
+
+[168.65s frame 16-0168.65s.jpg]
+The Most POWERFUL
+TradingView Indicator I've
+SEEN
+1.16
+1.16
+Metric
+Value Trend Change
+-00
+<
++0.03
+3.00
+Momentum 0.03
++0.11
+2.00
+1.00
+
+[179.19s frame 17-0179.19s.jpg]
+The Most POWERFUL
+TradingView Indicator I've
+SEEN
+Metric
+Value Trend Change
+Z-Score
+2.06
+-0.06
+Momentum
+0.10
+
+[189.73s frame 18-0189.73s.jpg]
+The Most POWERFUL
+TradingView Indicator I've
+SEEN
+
+[200.27s frame 19-0200.27s.jpg]
+The Most POWERFUL
+TradingView Indicator I've
+SEEN
+|
+
+[210.82s frame 20-0210.82s.jpg]
+The Most POWERFUL
+TradingView Indicator I've
+SEEN
+wal
+
+[221.36s frame 21-0221.36s.jpg]
+TradingVi
+The Mo
+
+[231.90s frame 22-0231.90s.jpg]
+dingView Ind
+m
+
+[242.44s frame 23-0242.44s.jpg]
+The Most POWERFUL
+TradingView Indicator I've
+SEEN
+in
+IL
+
+[252.98s frame 24-0252.98s.jpg]
+The Most POWERFUL
+TradingView Indicator I've
+SEEN
+0.98001
+Metric
+Value Trend Change
+TO QUALIFY
+0.02
+Momentum
+-0.02
++0.15
+2.00001
+0.00001
+@® -0.819
+
+[263.52s frame 25-0263.52s.jpg]
+The Most POWERFUL
+TradingView Indicator I've
+SEEN
+vat
+
+[274.06s frame 26-0274.06s.jpg]
+The Most POWERFUL
+TradingView Indicator I've
+SEEN
+uw
+a
+
+[284.60s frame 27-0284.60s.jpg]
+The Most POWERFUL
+TradingView Indicator I've
+SEEN
+“|
+
+[295.14s frame 28-0295.14s.jpg]
+The Most POWERFUL
+TradingView Indicator I've
+SEEN
+T
+#3
+Disclalmon: thie for purposes only.
+_Trading rick, oa
+
+[305.68s frame 29-0305.68s.jpg]
+The Most POWERFUL
+TradingView Indicator I've
+SEEN
+Inputs
+Style
+Visibility
+Hi
+TINGS
+A
+Lookback Period
+h
+20
+v
+Entry Threshold
+15
+Preconfigured Default
+
+[316.22s frame 30-0316.22s.jpg]
+The Most POWERFUL
+TradingView Indicator I've
+SEEN
+i
+ae
+
+[326.76s frame 31-0326.76s.jpg]
+The Most POWERFUL
+TradingView Indicator I've
+SEEN
+|
+Lookback Period
+60 ¥
+Entry Threshold
+3
+Preconfigured Input Preset
+Default
+Color Preset
+Custom
+
+[337.31s frame 32-0337.31s.jpg]
+The Most POWERFUL
+TradingView Indicator I've
+SEEN
+\/
+Mon 08
+
+[347.85s frame 33-0347.85s.jpg]
+The Most POWERFUL
+TradingView Indicator I've
+SEEN
+Z-SCORE SETTINGS
+Lookback Period
+40
+Preconfigured Input Preset
+Default
+v
+COLOR OPTIONS
+
+[358.39s frame 34-0358.39s.jpg]
+The Most POWERFUL
+TradingView Indicator I've
+SEEN
+Inputs
+Style
+Visibility
+SCORE SETTINGS
+Lookback Period
+Entry Threshold
+2
+Preconfigured Input
+Default
+v
+
+[368.93s frame 35-0368.93s.jpg]
+The Most POWERFUL
+TradingView Indicator I've
+SEEN
++
+if
+TH

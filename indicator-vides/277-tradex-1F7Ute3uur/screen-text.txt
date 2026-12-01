@@ -1,0 +1,161 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+Types Of Retest
+TRADE X BLACK + ORANGE + STEEL
+Support Retest
+Resistance Retest
+rt
+i"
+Profile Bullish R. Profile ay, R.
+Volume Profile Bearish R.
+Volume Profile
+Bullish R.
+Bearish R.
+Trendline Bullish R.
+re
+ndline Bearish R.
+4,
+TRADE
+
+[0.70s frame 01-0000.70s.jpg]
+Types Of Retest
+TRADE X BLACK + ORANGE + STEEL
+Support Retest
+Resistance Retest
+rt
+i"
+Profile Bullish R. Profile ay, R.
+Volume Profile Bearish R.
+Volume Profile
+Bullish R.
+Bearish R.
+Trendline Bullish R.
+re
+ndline Bearish R.
+4,
+TRADE
+
+[1.40s frame 02-0001.40s.jpg]
+Types Of Retest
+TRADE X BLACK + ORANGE + STEEL
+Support Retest
+Resistance Retest
+a
+Profile Profile Bullish R.
+Volume Profile Bearish R.
+Bullish R.
+| Profile
+Trendline Bullish R.
+Trendline Bearish R.
+TRADE
+
+[2.09s frame 03-0002.09s.jpg]
+Types Of Retest
+TRADE X BLACK + ORANGE + STEEL
+Support Retest
+Resistance Retest
+it
+"ey
+Supply Retest
+I,
+4
+i
+—
+Profile Bullish R.
+Profile Bearish R
+|
+Bullish R.
+Volume Profile
+Bearish R.
+Trendline Bullish R.
+Trendline Bearish R.
+TRADE
+
+[2.79s frame 04-0002.79s.jpg]
+Types Of Retest
+TRADE X BLACK + ORANGE + STEEL
+Support Retest
+Resistance Retest
+it
+"ey
+Supply Retest
+I,
+4
+i
+—
+Profile Bullish R.
+Profile Bearish R
+|
+Bullish R.
+Volume Profile
+Bearish R.
+Trendline Bullish R.
+Trendline Bearish R.
+TRADE
+
+[3.49s frame 05-0003.49s.jpg]
+Types Of Retest
+TRADE X BLACK + ORANGE + STEEL
+Support Retest
+Resistance Retest
+it
+Supply Retest
+I,
+4
+i
+—
+Profile Bullish R. Profile Bullish R.
+Profile Bearish R.
+=
+Profile
+Bullish R.
+Volume Profile
+Bearish R.
+Trendline Bullish R.
+Trendline Bearish R.
+TRADE
+
+[4.19s frame 06-0004.19s.jpg]
+Types Of Retest
+TRADE X BLACK + ORANGE + STEEL
+Support Retest
+Resistance Retest
+it
+Supply Retest
+I,
+4
+i
+—
+Profile Bullish R. Profile Bullish R.
+Profile Bearish R.
+=
+Profile
+Bullish R.
+Volume Profile
+Bearish R.
+Trendline Bullish R.
+Trendline Bearish R.
+TRADE
+
+[4.88s frame 07-0004.88s.jpg]
+Types Of Retest
+TRADE X BLACK + ORANGE + STEEL
+Support Retest
+Resistance Retest
+it
+Supply Retest
+I,
+4
+i
+—
+Profile Bullish R. Profile Bullish R.
+Profile Bearish R.
+=
+Profile
+Bullish R.
+Volume Profile
+Bearish R.
+Trendline Bullish R.
+Trendline Bearish R.
+TRADE

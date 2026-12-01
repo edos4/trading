@@ -1,0 +1,24 @@
+{
+  "index": 281,
+  "creator": "Ashish Kumar",
+  "url": "https://www.facebook.com/share/r/1HCKCQssap/",
+  "group": "9:09 AM (18)",
+  "directory": "281-ashish-kumar-1HCKCQssap",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:15:06.107801+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 919030,
+    "sha256": "c03791742fe34de0183701dd173245491979af7cdc5a28bc1ee70ab94f0a5a2d",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:15:12.936686+00:00"
+  },
+  "title": "98K views · 402 reactions | Powerful indicator #reels #trading #stockmarket #cryptocurrency #trader | Ashish Kumar",
+  "video_id": "1037425005716968",
+  "duration": 6.477,
+  "resolved_url": "https://m.facebook.com/watch/?v=1037425005716968&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.311791+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

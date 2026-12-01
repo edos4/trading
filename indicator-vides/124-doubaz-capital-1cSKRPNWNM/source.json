@@ -1,0 +1,24 @@
+{
+  "index": 124,
+  "creator": "Doubaz Capital",
+  "url": "https://www.facebook.com/share/v/1cSKRPNWNM/",
+  "group": "8:47 AM (17)",
+  "directory": "124-doubaz-capital-1cSKRPNWNM",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:07:41.520833+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 4770225,
+    "sha256": "ba2597496d889aebbc0e86562997a590b26429cabb44d46b3c82fed999a19b0d",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:07:47.491345+00:00"
+  },
+  "title": "21 reactions | Stopped out by ONE tick. Then the market went exactly where you said it would. 🎯 Real NQ 1-min short (6 Oct 2026): 📍 Fixed 8-pt stop → hit at 11:28 by 0.25 pts (one tick) 📍 Stop 2 pts above the 11:15 high → never touched, and the trade reached 2× its risk 41 minutes later Why? That day the average 1-minute candle was 10.6 pts. An 8-pt stop was smaller than one normal candle. That’s not a stop, that’s noise. “But a wider stop is more risk!” Not if you size it: $500 budget → 31 MNQ with the 8-pt stop, 12 MNQ with the structure stop. Almost the same dollars at risk. Avoid: stops exactly on the obvious high, on round numbers, or at a random number of points. 💾 Save this and follow for Episode 10. DOUBAZ Academy · Episode 09 ⚠️ Educational content only. Not financial advice. Futures trading involves substantial risk of loss. Past examples do not guarantee future results. #stoploss #crypto #daytrading #futurestrading #trader nqfuture tradingeducation tradingtips doubazcapital | Doubaz Capital - Independent day trading operation",
+  "video_id": "1624744959057016",
+  "duration": 110.92,
+  "resolved_url": "https://m.facebook.com/watch/?v=1624744959057016&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.269773+00:00",
+  "review_method": "manual synthesis of the complete machine transcript, saved caption, and timestamped chart evidence"
+}

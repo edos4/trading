@@ -1,0 +1,75 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+AMD ENTRY MODEL
+THE MODEL
+—
+1 ACCUM.
+2 MANIP.
+3 POC
+XAUUSD-10m 1 Oct real example
+ul il
+
+[2.49s frame 01-0002.49s.jpg]
+AMD ENTRY MODEL
+THE MODEL
+1 ACCUM. | 2 MANIP.
+3 POC
+XAUUSD-10m 1 Oct 2026-one real example
+|
+|
++
+
+[4.99s frame 02-0004.99s.jpg]
+AMD ENTRY MODEL
+THE MODEL
+2 MANIP.
+3 POC
+XAUUSD-10m 1 Oct 2026
+mpl
+|
+| 4
+4148.292
+janipulation
+
+[7.48s frame 03-0007.48s.jpg]
+AMD ENTRY MODEL
+THE MODEL
+3 POC
+2 MANIP.
+1 Oct 2026-one real example
+4148.292
+
+[9.97s frame 04-0009.97s.jpg]
+AMD ENTRY MODEL
+THE MODEL
+1 Oct 2026-one real example
+4,155.180
+
+[12.46s frame 05-0012.46s.jpg]
+AMD ENTRY MODEL
+THE MODEL
+=
+XAUUSD-10m_ 1 Oct 2026-one real example
+4,180.716
+jal
+| Al
+Ail
+if
+
+[14.96s frame 06-0014.96s.jpg]
+AMD ENTRY MODEL
+THE MODEL
+XAUUSD-10m_ 1 Oct 2026-one real example
+I
+|
+| 4,180.850
+y
+
+[17.45s frame 07-0017.45s.jpg]
+AMD ENTRY MODEL
+THE MODEL
+1 ACCUM.
+2 MANIP.
+3 POC
+1 Oct 2026-one real example

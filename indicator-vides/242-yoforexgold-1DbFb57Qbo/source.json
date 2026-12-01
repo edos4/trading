@@ -1,0 +1,24 @@
+{
+  "index": 242,
+  "creator": "Yoforexgold",
+  "url": "https://www.facebook.com/share/r/1DbFb57Qbo/",
+  "group": "9:06 AM (17)",
+  "directory": "242-yoforexgold-1DbFb57Qbo",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:12:51.177771+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 3012481,
+    "sha256": "146af2d08c675e3d9f3b0029625a05704f57532135e7f9ddfe286a8dde6ba84a",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:12:56.761981+00:00"
+  },
+  "title": "16 reactions | VRVP Support and the Rejection Candle Explained #XAUUSD #GoldTrading #technicalanalysis #Priceaction #tradingeducation #MarketStructure #volumeprofile #ForexAnalysis #tradingsetups #RiskManagement | Yoforexgold",
+  "video_id": "3998997847073346",
+  "duration": 23.061,
+  "resolved_url": "https://m.facebook.com/watch/?v=3998997847073346&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.300843+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

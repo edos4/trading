@@ -1,0 +1,24 @@
+{
+  "index": 387,
+  "creator": "SD Trading Hub",
+  "url": "https://www.facebook.com/share/r/19yEWYoN8G/",
+  "group": "9:15 AM (17)",
+  "directory": "387-sd-trading-hub-19yEWYoN8G",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:18:35.748280+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 3310897,
+    "sha256": "717652c3d0b74888c5f94b4a868625b93d8a21327eb4dc5234f3c135ac49e216",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:18:41.051999+00:00"
+  },
+  "title": "📊 Best Time Frames for Smart Trading | FVG, IFVG, Order Block & Liquidity 🔥",
+  "video_id": "1977652336231354",
+  "duration": 20.28,
+  "resolved_url": "https://m.facebook.com/watch/?v=1977652336231354&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.340719+00:00",
+  "review_method": "manual review of full caption/transcript, original samples and additional original frames at 7.50 and 8.00 seconds; readable on-screen settings override unreliable ASR"
+}

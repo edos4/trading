@@ -1,0 +1,1245 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "This NEW Indicator Predicts",
+          "confidence": 0.9608
+        },
+        {
+          "text": "Both The Direction & Speed",
+          "confidence": 0.9497
+        },
+        {
+          "text": "of Trends",
+          "confidence": 0.9674
+        },
+        {
+          "text": "|",
+          "confidence": 0.7802
+        },
+        {
+          "text": "\"",
+          "confidence": 0.6832
+        },
+        {
+          "text": "i]",
+          "confidence": 0.6426
+        }
+      ]
+    },
+    {
+      "seconds": 15.24,
+      "frame": "01-0015.24s.jpg",
+      "lines": [
+        {
+          "text": "This NEW Indicator Predicts",
+          "confidence": 0.9591
+        },
+        {
+          "text": "Both The Direction & Speed",
+          "confidence": 0.9482
+        },
+        {
+          "text": "of Trends",
+          "confidence": 0.9663
+        },
+        {
+          "text": "tw!",
+          "confidence": 0.5752
+        },
+        {
+          "text": "Wi",
+          "confidence": 0.6671
+        }
+      ]
+    },
+    {
+      "seconds": 30.48,
+      "frame": "02-0030.48s.jpg",
+      "lines": [
+        {
+          "text": "This NEW Indicator Predicts",
+          "confidence": 0.9577
+        },
+        {
+          "text": "Both The Direction & Speed",
+          "confidence": 0.9516
+        },
+        {
+          "text": "of Trends",
+          "confidence": 0.9661
+        },
+        {
+          "text": "\\",
+          "confidence": 0.7326
+        }
+      ]
+    },
+    {
+      "seconds": 45.72,
+      "frame": "03-0045.72s.jpg",
+      "lines": [
+        {
+          "text": "This NEW Indicator Predicts",
+          "confidence": 0.96
+        },
+        {
+          "text": "Both The Direction & Speed",
+          "confidence": 0.9501
+        },
+        {
+          "text": "of Trends",
+          "confidence": 0.9683
+        },
+        {
+          "text": "o Stocks",
+          "confidence": 0.9249
+        },
+        {
+          "text": "Funds",
+          "confidence": 0.9655
+        },
+        {
+          "text": "Futures",
+          "confidence": 0.963
+        },
+        {
+          "text": "Forex",
+          "confidence": 0.9701
+        },
+        {
+          "text": "BRITISH POUND STERLING / JAP",
+          "confidence": 0.9528
+        },
+        {
+          "text": "a",
+          "confidence": 0.5583
+        },
+        {
+          "text": "BRITISH YEN",
+          "confidence": 0.9389
+        },
+        {
+          "text": "a",
+          "confidence": 0.6458
+        },
+        {
+          "text": "BRITISH POUND / JAPANESE YE?",
+          "confidence": 0.9028
+        }
+      ]
+    },
+    {
+      "seconds": 60.96,
+      "frame": "04-0060.96s.jpg",
+      "lines": [
+        {
+          "text": "This NEW Indicator Predicts",
+          "confidence": 0.9588
+        },
+        {
+          "text": "Both The Direction & Speed",
+          "confidence": 0.9514
+        },
+        {
+          "text": "of Trends",
+          "confidence": 0.969
+        },
+        {
+          "text": "wave",
+          "confidence": 0.9489
+        },
+        {
+          "text": "Tl",
+          "confidence": 0.5783
+        },
+        {
+          "text": "i",
+          "confidence": 0.6313
+        },
+        {
+          "text": "I |",
+          "confidence": 0.8059
+        }
+      ]
+    },
+    {
+      "seconds": 76.2,
+      "frame": "05-0076.20s.jpg",
+      "lines": [
+        {
+          "text": "This NEW Indicator Predicts",
+          "confidence": 0.9609
+        },
+        {
+          "text": "Both The Direction & Speed",
+          "confidence": 0.9493
+        },
+        {
+          "text": "of Trends",
+          "confidence": 0.9679
+        },
+        {
+          "text": "|",
+          "confidence": 0.6044
+        },
+        {
+          "text": "pp",
+          "confidence": 0.6041
+        }
+      ]
+    },
+    {
+      "seconds": 91.44,
+      "frame": "06-0091.44s.jpg",
+      "lines": [
+        {
+          "text": "This NEW Indicator Predicts",
+          "confidence": 0.9603
+        },
+        {
+          "text": "Both The Direction & Speed",
+          "confidence": 0.9499
+        },
+        {
+          "text": "of Trends",
+          "confidence": 0.9648
+        }
+      ]
+    },
+    {
+      "seconds": 106.69,
+      "frame": "07-0106.69s.jpg",
+      "lines": [
+        {
+          "text": "This NEW Indicator Predicts",
+          "confidence": 0.9598
+        },
+        {
+          "text": "Both The Direction & Speed",
+          "confidence": 0.9484
+        },
+        {
+          "text": "of Trends",
+          "confidence": 0.9663
+        },
+        {
+          "text": "Current Wave Ratio",
+          "confidence": 0.9519
+        },
+        {
+          "text": "Dominance",
+          "confidence": 0.9629
+        },
+        {
+          "text": "Average Wave",
+          "confidence": 0.9467
+        },
+        {
+          "text": "-1.38x",
+          "confidence": 0.9046
+        },
+        {
+          "text": "Bearish -1.13x",
+          "confidence": 0.9173
+        },
+        {
+          "text": "196.800",
+          "confidence": 0.9647
+        },
+        {
+          "text": "Max Wave",
+          "confidence": 0.9653
+        },
+        {
+          "text": "-0.1x",
+          "confidence": 0.5854
+        },
+        {
+          "text": "Bearish -1.65x",
+          "confidence": 0.9275
+        },
+        {
+          "text": "196.600",
+          "confidence": 0.9627
+        },
+        {
+          "text": "196.400",
+          "confidence": 0.9646
+        },
+        {
+          "text": "196.200",
+          "confidence": 0.9647
+        },
+        {
+          "text": "196.000",
+          "confidence": 0.9513
+        },
+        {
+          "text": "195.800",
+          "confidence": 0.9591
+        }
+      ]
+    },
+    {
+      "seconds": 121.93,
+      "frame": "08-0121.93s.jpg",
+      "lines": [
+        {
+          "text": "This NEW Indicator Predicts",
+          "confidence": 0.9594
+        },
+        {
+          "text": "Both The Direction & Speed",
+          "confidence": 0.9503
+        },
+        {
+          "text": "of Trends",
+          "confidence": 0.9676
+        },
+        {
+          "text": "=",
+          "confidence": 0.9488
+        },
+        {
+          "text": "NO OTHER",
+          "confidence": 0.9615
+        },
+        {
+          "text": "PR",
+          "confidence": 0.9494
+        },
+        {
+          "text": ")",
+          "confidence": 0.5504
+        }
+      ]
+    },
+    {
+      "seconds": 137.17,
+      "frame": "09-0137.17s.jpg",
+      "lines": [
+        {
+          "text": "This NEW Indicator Predicts",
+          "confidence": 0.96
+        },
+        {
+          "text": "Both The Direction & Speed",
+          "confidence": 0.9525
+        },
+        {
+          "text": "of Trends",
+          "confidence": 0.9621
+        },
+        {
+          "text": "5",
+          "confidence": 0.5784
+        },
+        {
+          "text": "a",
+          "confidence": 0.6395
+        }
+      ]
+    },
+    {
+      "seconds": 152.41,
+      "frame": "10-0152.41s.jpg",
+      "lines": [
+        {
+          "text": "This NEW Indicator Predicts",
+          "confidence": 0.9609
+        },
+        {
+          "text": "Both The Direction & Speed",
+          "confidence": 0.9516
+        },
+        {
+          "text": "of Trends",
+          "confidence": 0.9634
+        },
+        {
+          "text": "al",
+          "confidence": 0.7564
+        }
+      ]
+    },
+    {
+      "seconds": 167.65,
+      "frame": "11-0167.65s.jpg",
+      "lines": [
+        {
+          "text": "This NEW Indicator Predicts",
+          "confidence": 0.959
+        },
+        {
+          "text": "Both The Direction & Speed",
+          "confidence": 0.9515
+        },
+        {
+          "text": "of Trends",
+          "confidence": 0.9678
+        }
+      ]
+    },
+    {
+      "seconds": 182.89,
+      "frame": "12-0182.89s.jpg",
+      "lines": [
+        {
+          "text": "This NEW Indicator Predicts",
+          "confidence": 0.9591
+        },
+        {
+          "text": "Both The Direction & Speed",
+          "confidence": 0.9501
+        },
+        {
+          "text": "of Trends",
+          "confidence": 0.9674
+        }
+      ]
+    },
+    {
+      "seconds": 198.13,
+      "frame": "13-0198.13s.jpg",
+      "lines": [
+        {
+          "text": "This NEW Indicator Predicts",
+          "confidence": 0.9589
+        },
+        {
+          "text": "Both The Direction & Speed",
+          "confidence": 0.9487
+        },
+        {
+          "text": "of Trends",
+          "confidence": 0.9674
+        }
+      ]
+    },
+    {
+      "seconds": 213.37,
+      "frame": "14-0213.37s.jpg",
+      "lines": [
+        {
+          "text": "This NEW Indicator Predicts",
+          "confidence": 0.9608
+        },
+        {
+          "text": "Both The Direction & Speed",
+          "confidence": 0.9496
+        },
+        {
+          "text": "of Trends",
+          "confidence": 0.9662
+        },
+        {
+          "text": "REN!",
+          "confidence": 0.552
+        },
+        {
+          "text": "Enable",
+          "confidence": 0.9693
+        },
+        {
+          "text": "2ed Analyzer (Zeiierman) 150 5 100 100 From start",
+          "confidence": 0.9184
+        },
+        {
+          "text": "Collection |",
+          "confidence": 0.961
+        },
+        {
+          "text": "Dynamic Ti",
+          "confidence": 0.9095
+        },
+        {
+          "text": "Trend Spee",
+          "confidence": 0.9586
+        }
+      ]
+    },
+    {
+      "seconds": 228.61,
+      "frame": "15-0228.61s.jpg",
+      "lines": [
+        {
+          "text": "This NEW Indicator Predicts",
+          "confidence": 0.9605
+        },
+        {
+          "text": "Both The Direction & Speed",
+          "confidence": 0.9499
+        },
+        {
+          "text": "of Trends",
+          "confidence": 0.9652
+        },
+        {
+          "text": "if",
+          "confidence": 0.6985
+        },
+        {
+          "text": "fu!",
+          "confidence": 0.7201
+        },
+        {
+          "text": "DYNAMIC TREND FOLLOWING",
+          "confidence": 0.9505
+        }
+      ]
+    },
+    {
+      "seconds": 243.85,
+      "frame": "16-0243.85s.jpg",
+      "lines": [
+        {
+          "text": "This NEW Indicator Predicts",
+          "confidence": 0.9612
+        },
+        {
+          "text": "Both The Direction & Speed",
+          "confidence": 0.951
+        },
+        {
+          "text": "of Trends",
+          "confidence": 0.9656
+        },
+        {
+          "text": "100",
+          "confidence": 0.8822
+        }
+      ]
+    },
+    {
+      "seconds": 259.09,
+      "frame": "17-0259.09s.jpg",
+      "lines": [
+        {
+          "text": "This NEW Indicator Predicts",
+          "confidence": 0.9583
+        },
+        {
+          "text": "Both The Direction & Speed",
+          "confidence": 0.9483
+        },
+        {
+          "text": "of Trends",
+          "confidence": 0.9682
+        },
+        {
+          "text": "18100",
+          "confidence": 0.8378
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.8098
+        },
+        {
+          "text": "21:00",
+          "confidence": 0.7928
+        },
+        {
+          "text": "03:00",
+          "confidence": 0.8709
+        },
+        {
+          "text": "06:00",
+          "confidence": 0.8942
+        },
+        {
+          "text": "09.00",
+          "confidence": 0.9349
+        }
+      ]
+    },
+    {
+      "seconds": 274.33,
+      "frame": "18-0274.33s.jpg",
+      "lines": [
+        {
+          "text": "This NEW Indicator Predicts",
+          "confidence": 0.9597
+        },
+        {
+          "text": "Both The Direction & Speed",
+          "confidence": 0.9502
+        },
+        {
+          "text": "of Trends",
+          "confidence": 0.9687
+        }
+      ]
+    },
+    {
+      "seconds": 289.57,
+      "frame": "19-0289.57s.jpg",
+      "lines": [
+        {
+          "text": "This NEW Indicator Predicts",
+          "confidence": 0.9565
+        },
+        {
+          "text": "Both The Direction & Speed",
+          "confidence": 0.9492
+        },
+        {
+          "text": "of Trends",
+          "confidence": 0.9681
+        },
+        {
+          "text": "tart",
+          "confidence": 0.8557
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.9456
+        },
+        {
+          "text": "21:00",
+          "confidence": 0.9111
+        },
+        {
+          "text": "18",
+          "confidence": 0.9151
+        },
+        {
+          "text": "03:00",
+          "confidence": 0.7486
+        },
+        {
+          "text": "Wed 18 07:45",
+          "confidence": 0.8829
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9056
+        },
+        {
+          "text": "18",
+          "confidence": 0.7739
+        }
+      ]
+    },
+    {
+      "seconds": 304.81,
+      "frame": "20-0304.81s.jpg",
+      "lines": [
+        {
+          "text": "This NEW Indicator Predicts",
+          "confidence": 0.9602
+        },
+        {
+          "text": "Both The Direction & Speed",
+          "confidence": 0.9499
+        },
+        {
+          "text": "of Trends",
+          "confidence": 0.967
+        }
+      ]
+    },
+    {
+      "seconds": 320.06,
+      "frame": "21-0320.06s.jpg",
+      "lines": [
+        {
+          "text": "This NEW Indicator Predicts",
+          "confidence": 0.9602
+        },
+        {
+          "text": "Both The Direction & Speed",
+          "confidence": 0.9519
+        },
+        {
+          "text": "of Trends",
+          "confidence": 0.9678
+        },
+        {
+          "text": "(1.07%) 1813.23)",
+          "confidence": 0.6762
+        },
+        {
+          "text": "‘Average Wave",
+          "confidence": 0.8869
+        },
+        {
+          "text": "Max We",
+          "confidence": 0.7714
+        },
+        {
+          "text": "0.62:",
+          "confidence": 0.8135
+        },
+        {
+          "text": "6.57",
+          "confidence": 0.8298
+        }
+      ]
+    },
+    {
+      "seconds": 335.3,
+      "frame": "22-0335.30s.jpg",
+      "lines": [
+        {
+          "text": "This NEW Indicator Predicts",
+          "confidence": 0.9605
+        },
+        {
+          "text": "Both The Direction & Speed",
+          "confidence": 0.9503
+        },
+        {
+          "text": "of Trends",
+          "confidence": 0.9679
+        },
+        {
+          "text": "I",
+          "confidence": 0.9143
+        },
+        {
+          "text": "Oe",
+          "confidence": 0.612
+        },
+        {
+          "text": "Current Wave Ratio Dominance",
+          "confidence": 0.9306
+        },
+        {
+          "text": "Average Wave",
+          "confidence": 0.9549
+        },
+        {
+          "text": "Bullish +1.07x",
+          "confidence": 0.9198
+        },
+        {
+          "text": "Max Wave",
+          "confidence": 0.9572
+        },
+        {
+          "text": "0.38x",
+          "confidence": 0.91
+        },
+        {
+          "text": "Bullish +1.51x",
+          "confidence": 0.8917
+        },
+        {
+          "text": ">1X",
+          "confidence": 0.8191
+        }
+      ]
+    },
+    {
+      "seconds": 350.54,
+      "frame": "23-0350.54s.jpg",
+      "lines": [
+        {
+          "text": "This NEW Indicator Predicts",
+          "confidence": 0.9592
+        },
+        {
+          "text": "Both The Direction & Speed",
+          "confidence": 0.9491
+        },
+        {
+          "text": "of Trends",
+          "confidence": 0.9671
+        }
+      ]
+    },
+    {
+      "seconds": 365.78,
+      "frame": "24-0365.78s.jpg",
+      "lines": [
+        {
+          "text": "This NEW Indicator Predicts",
+          "confidence": 0.9608
+        },
+        {
+          "text": "Both The Direction & Speed",
+          "confidence": 0.9496
+        },
+        {
+          "text": "of Trends",
+          "confidence": 0.9685
+        },
+        {
+          "text": "T",
+          "confidence": 0.881
+        },
+        {
+          "text": "—",
+          "confidence": 0.6866
+        },
+        {
+          "text": "—",
+          "confidence": 0.7145
+        },
+        {
+          "text": "—",
+          "confidence": 0.736
+        },
+        {
+          "text": "1",
+          "confidence": 0.5689
+        },
+        {
+          "text": "©)",
+          "confidence": 0.7661
+        },
+        {
+          "text": "Current Wave Rati",
+          "confidence": 0.9482
+        },
+        {
+          "text": "Dominance",
+          "confidence": 0.9588
+        },
+        {
+          "text": "/e",
+          "confidence": 0.8695
+        },
+        {
+          "text": "6.13x",
+          "confidence": 0.8998
+        },
+        {
+          "text": "Bullish +1.83x",
+          "confidence": 0.9209
+        },
+        {
+          "text": "3,500.000",
+          "confidence": 0.9277
+        },
+        {
+          "text": "0.91x",
+          "confidence": 0.9212
+        },
+        {
+          "text": "Bullish +2.16x",
+          "confidence": 0.9223
+        },
+        {
+          "text": "3,400.000",
+          "confidence": 0.9273
+        }
+      ]
+    },
+    {
+      "seconds": 381.02,
+      "frame": "25-0381.02s.jpg",
+      "lines": [
+        {
+          "text": "This NEW Indicator Predicts",
+          "confidence": 0.9591
+        },
+        {
+          "text": "Both The Direction & Speed",
+          "confidence": 0.9494
+        },
+        {
+          "text": "of Trends",
+          "confidence": 0.9689
+        },
+        {
+          "text": "T",
+          "confidence": 0.8934
+        },
+        {
+          "text": "—",
+          "confidence": 0.7665
+        },
+        {
+          "text": "—",
+          "confidence": 0.8576
+        },
+        {
+          "text": "—",
+          "confidence": 0.8121
+        },
+        {
+          "text": "©",
+          "confidence": 0.9643
+        },
+        {
+          "text": "1",
+          "confidence": 0.6078
+        },
+        {
+          "text": "Current Wave Ratio",
+          "confidence": 0.965
+        },
+        {
+          "text": "Dominance",
+          "confidence": 0.9642
+        },
+        {
+          "text": "/e",
+          "confidence": 0.8806
+        },
+        {
+          "text": "6.13x",
+          "confidence": 0.9158
+        },
+        {
+          "text": "Bullish +1.83x",
+          "confidence": 0.9199
+        },
+        {
+          "text": "3,500.000",
+          "confidence": 0.9298
+        },
+        {
+          "text": "0.91x",
+          "confidence": 0.9201
+        },
+        {
+          "text": "Bullish +2.16x",
+          "confidence": 0.9198
+        },
+        {
+          "text": "BULLISH",
+          "confidence": 0.9612
+        },
+        {
+          "text": "3,400.000",
+          "confidence": 0.9278
+        }
+      ]
+    },
+    {
+      "seconds": 396.26,
+      "frame": "26-0396.26s.jpg",
+      "lines": [
+        {
+          "text": "This NEW Indicator Predicts",
+          "confidence": 0.9604
+        },
+        {
+          "text": "Both The Direction & Speed",
+          "confidence": 0.9519
+        },
+        {
+          "text": "of Trends",
+          "confidence": 0.9673
+        },
+        {
+          "text": "Average Wé",
+          "confidence": 0.8416
+        },
+        {
+          "text": "8.82)",
+          "confidence": 0.8972
+        },
+        {
+          "text": "Max Wave",
+          "confidence": 0.9598
+        },
+        {
+          "text": "1.31",
+          "confidence": 0.914
+        },
+        {
+          "text": "[",
+          "confidence": 0.6027
+        },
+        {
+          "text": "I\"",
+          "confidence": 0.6351
+        },
+        {
+          "text": "AG",
+          "confidence": 0.8839
+        },
+        {
+          "text": "\\ VA",
+          "confidence": 0.6034
+        }
+      ]
+    },
+    {
+      "seconds": 411.5,
+      "frame": "27-0411.50s.jpg",
+      "lines": [
+        {
+          "text": "This NEW Indicator Predicts",
+          "confidence": 0.961
+        },
+        {
+          "text": "Both The Direction & Speed",
+          "confidence": 0.9494
+        },
+        {
+          "text": "of Trends",
+          "confidence": 0.9673
+        },
+        {
+          "text": "Hy Mth",
+          "confidence": 0.5832
+        }
+      ]
+    },
+    {
+      "seconds": 426.74,
+      "frame": "28-0426.74s.jpg",
+      "lines": [
+        {
+          "text": "This NEW Indicator Predicts",
+          "confidence": 0.9599
+        },
+        {
+          "text": "Both The Direction & Speed",
+          "confidence": 0.9503
+        },
+        {
+          "text": "of Trends",
+          "confidence": 0.967
+        },
+        {
+          "text": "i!",
+          "confidence": 0.7395
+        },
+        {
+          "text": "ul",
+          "confidence": 0.5633
+        },
+        {
+          "text": "|",
+          "confidence": 0.9444
+        }
+      ]
+    },
+    {
+      "seconds": 441.98,
+      "frame": "29-0441.98s.jpg",
+      "lines": [
+        {
+          "text": "This NEW Indicator Predicts",
+          "confidence": 0.9589
+        },
+        {
+          "text": "Both The Direction & Speed",
+          "confidence": 0.9494
+        },
+        {
+          "text": "of Trends",
+          "confidence": 0.9687
+        },
+        {
+          "text": "nan",
+          "confidence": 0.7037
+        },
+        {
+          "text": "Trend Speed Analyzer (Zeiierman)",
+          "confidence": 0.9341
+        },
+        {
+          "text": "Inputs Style",
+          "confidence": 0.7179
+        },
+        {
+          "text": "i}",
+          "confidence": 0.6189
+        },
+        {
+          "text": "Accelerator Multiplier",
+          "confidence": 0.8204
+        },
+        {
+          "text": "5",
+          "confidence": 0.8984
+        },
+        {
+          "text": "h",
+          "confidence": 0.7243
+        },
+        {
+          "text": "|",
+          "confidence": 0.781
+        },
+        {
+          "text": "|",
+          "confidence": 0.7242
+        },
+        {
+          "text": "Enable Table",
+          "confidence": 0.9663
+        }
+      ]
+    },
+    {
+      "seconds": 457.22,
+      "frame": "30-0457.22s.jpg",
+      "lines": [
+        {
+          "text": "This NEW Indicator Predicts",
+          "confidence": 0.9608
+        },
+        {
+          "text": "Both The Direction & Speed",
+          "confidence": 0.9509
+        },
+        {
+          "text": "of Trends",
+          "confidence": 0.9675
+        }
+      ]
+    },
+    {
+      "seconds": 472.46,
+      "frame": "31-0472.46s.jpg",
+      "lines": [
+        {
+          "text": "This NEW Indicator Predicts",
+          "confidence": 0.9614
+        },
+        {
+          "text": "Both The Direction & Speed",
+          "confidence": 0.9506
+        },
+        {
+          "text": "of Trends",
+          "confidence": 0.9665
+        }
+      ]
+    },
+    {
+      "seconds": 487.7,
+      "frame": "32-0487.70s.jpg",
+      "lines": [
+        {
+          "text": "This NEW Indicator Predicts",
+          "confidence": 0.9601
+        },
+        {
+          "text": "Both The Direction & Speed",
+          "confidence": 0.9515
+        },
+        {
+          "text": "of Trends",
+          "confidence": 0.9683
+        }
+      ]
+    },
+    {
+      "seconds": 502.94,
+      "frame": "33-0502.94s.jpg",
+      "lines": [
+        {
+          "text": "This NEW Indicator Predicts",
+          "confidence": 0.9612
+        },
+        {
+          "text": "Both The Direction & Speed",
+          "confidence": 0.9484
+        },
+        {
+          "text": "of Trends",
+          "confidence": 0.9663
+        },
+        {
+          "text": "|",
+          "confidence": 0.6806
+        }
+      ]
+    },
+    {
+      "seconds": 518.18,
+      "frame": "34-0518.18s.jpg",
+      "lines": [
+        {
+          "text": "This NEW Indicator Predicts",
+          "confidence": 0.9597
+        },
+        {
+          "text": "Both The Direction & Speed",
+          "confidence": 0.9492
+        },
+        {
+          "text": "of Trends",
+          "confidence": 0.9681
+        },
+        {
+          "text": "Inputs Style",
+          "confidence": 0.6534
+        },
+        {
+          "text": "Maximum Length,",
+          "confidence": 0.8068
+        },
+        {
+          "text": "150",
+          "confidence": 0.9274
+        },
+        {
+          "text": "|",
+          "confidence": 0.8139
+        },
+        {
+          "text": "1",
+          "confidence": 0.7834
+        },
+        {
+          "text": "Lookback Period",
+          "confidence": 0.9301
+        },
+        {
+          "text": "100",
+          "confidence": 0.8998
+        }
+      ]
+    },
+    {
+      "seconds": 533.43,
+      "frame": "35-0533.43s.jpg",
+      "lines": [
+        {
+          "text": "This NEW Indicator Predicts",
+          "confidence": 0.9605
+        },
+        {
+          "text": "Both The Direction & Speed",
+          "confidence": 0.9516
+        },
+        {
+          "text": "of Trends",
+          "confidence": 0.9673
+        },
+        {
+          "text": "il",
+          "confidence": 0.6394
+        },
+        {
+          "text": "|",
+          "confidence": 0.8914
+        },
+        {
+          "text": "|",
+          "confidence": 0.9368
+        },
+        {
+          "text": "I",
+          "confidence": 0.7595
+        },
+        {
+          "text": "4",
+          "confidence": 0.7224
+        },
+        {
+          "text": "|",
+          "confidence": 0.6378
+        },
+        {
+          "text": "A",
+          "confidence": 0.5554
+        }
+      ]
+    }
+  ]
+}

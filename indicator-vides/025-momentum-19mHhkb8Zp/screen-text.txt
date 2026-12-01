@@ -1,0 +1,116 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+Chart Setup
+Everything on.
+RSI14
+==
+EXAMPLE CHART
+hi ll il
+INDICATORS ON
+© RSI x
+MACD = @ Bollinger =
+EMA3
+e EMAS «
+e
+e EMA 34
+e EMA100
+
+[6.23s frame 01-0006.23s.jpg]
+VWAP
+SESSION OPEN
+Volume-weighted average price
+@ VWAP 10.19
+EXAMPLE CHART
+ll
+VWAP
+$10.19
+LINE ONE:
+
+[12.45s frame 02-0012.45s.jpg]
+VWAP
+SESSION OPEN
+Volume-weighted average price
+@ VWAP 10.20
+EXAMPLE CHART
+ll
+VWAP = x volume) =
+volume
+VWAP
+$10.20
+PULL
+8K vol
+BUT ONLY
+
+[18.68s frame 03-0018.68s.jpg]
+VWAP
+Volume-weighted average price
+@ VWAP 10.32
+"
+EXAMPLE CHART
+VWAP
+=
+=
+x volume) = = volume
+VWAP
+LIGHT
+$10.32
++$0.03
+SAME CLIMB ON HEAVY
+
+[24.91s frame 04-0024.91s.jpg]
+VWAP
+Volume-weighted average price
+@ VWAP 10.65
+BUYERS
+LLER
+EXAMPLE CHART
+VWAP = =(price x volume) = volume
+VWAP
+LIGHT
+$10.65
+UNDER IT,
+
+[31.14s frame 05-0031.14s.jpg]
+EMA
+Exponential moving average
+@912.26
+-+
+EXAMPLE CHART
+VOLUME
+@ )
+e 20EMA @ )
+e 50EMA )
+LOOKBACK
+WEIGHT PER CANDLE
+9 candles
+OFF
+
+[37.36s frame 06-0037.36s.jpg]
+EMA
+Exponential moving average
+@912.28 2012.37 12.92
+a.
+EXAMPLE CHART
+EMA WEIGHT
+@ )
+e 20EMA )
+e 50EMA @ )
+LOOKBACK
+WEIGHT PER CANDLE
+50 candles
+THE 50 LOOKS BACK
+
+[43.59s frame 07-0043.59s.jpg]
+Chart Setup
+Two lines.
+@913.52 © VWAP 13.08
+i
+I,
+I
+EXAMPLE CHART
+ll
+THAT'S IT.
+
+[49.82s frame 08-0049.82s.jpg]
+FOLLOW FOR MORE

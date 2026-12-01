@@ -1,0 +1,977 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+A
+USD
+EOD
+
+[5.46s frame 01-0005.46s.jpg]
+XAUUSD 1 DAY
+L
+\
+|
+|
+|
+|
+t
+(4,132.19
+|
+| |
+ProRealTime
+
+[10.93s frame 02-0010.93s.jpg]
+f XAUUSD 1 DAY
+|
+|
+Ny
+|
+i
+|
+ProRealTime
+$4,400
+
+[16.39s frame 03-0016.39s.jpg]
+XAUUSD 1 DAY
+Gop
+|
+|
+,400
+hail
+That
+
+[21.85s frame 04-0021.85s.jpg]
+XAUUSD 1 DAY
+p=
+Price
+SMA (200)
+SMA (100)
+SMA (50)
+OO
+Year: High 5,598.16 Low 3,942.78
+5,000
+4,900
+4,800
+4,700
+4,600
+th
+i
+4,500
+|
+4,400
+4,300
+|
+4,200
+4,100
+|
+4,000
+3,900
+ProR
+Apr
+May
+Jun
+Jul
+Aug
+Sep
+Oct
+coming
+FOF
+LY GOLI
+ADING UF T
+LI
+AMENT
+
+[27.31s frame 05-0027.31s.jpg]
+XAUUSD 1 DAY
+LIVE
+Price
+SMA (200)
+SMA (100)
+SMA (50
+OO
+Year: High 5,598.16 Low 3,942.78
+5,000
+4,900
+4,800
+&
+=
+4,700
+4,600
+4,544.39
+4,500
+ij
+4,400
+4,300
+hi
+A
+4,200
+4,100
+4,000
+3,900
+Apr
+May
+Jun
+Jul
+Aug
+Sep
+Oc
+where two major
+LOW FOF
+GOLL
+DING UF
+LIKE
+OM
+RE
+
+[32.78s frame 06-0032.78s.jpg]
+XAUUSD 1 DAY
+LIVE
+Price
+SMA (200)
+SMA (100)
+SMA (50
+OO
+Year: High 5,598.16 Low 3,942.78
+5,000
+4,900
+4,800
+4,700
+4,600
+4,544.39
+4,500
+ij
+4,400
+hi
+—
+4,200
+4,100
+4,000
+3,900
+jo? —
+Apr
+May
+Jun
+Jul
+Aug
+Sep
+Oc
+That
+OW FOF
+DAILY
+DING UPDATES
+RE
+
+[38.24s frame 07-0038.24s.jpg]
+f XAUUSD 1 DAY
+OO
+@ Pric
+(200
+)
+SMA (100)
+SMA (50)
+Year: High 5,598.16 Low 3,942.78
+5,000
+4,900
+4,800
+SHOOTING
+h
+\
+4,700
+i
+N
+4,600
+4,544.39
+4,500
+i
+a
+4,400
+OJ
+\
+4,200
+4,100
+\
+4,000
+3,900
+Apr
+May
+Jun
+Jul
+Aug
+Sep
+Oct
+clean
+LOW FOR DAI
+GOLD ANAL
+VET
+UF
+LI
+
+[43.70s frame 08-0043.70s.jpg]
+f XAUUSD 1 DAY
+n=
+Livi
+OU
+@ Pric
+MA (200
+)
+SMA (100)
+SMA (50)
+CB CONSUMER
+Year: High 5,598.16 Low 3,942.78
+JOLTS JOB OPENINGS
+KEY LEVELS
+5,000
+R2: 4405
+Rl: 4271
+4,900
+PP: 4128
+S1: 4110
+4,800
+HOC
+NC
+ING
+4,700
+i"
+4,600
+4,544.39
+4,500
+i
+4
+4,400
+4,324.22
+|
+4,200
+—
+— BULI
+4,100
+| |
+4,000
+3,900
+Apr
+May
+Jun
+Jul
+Aug
+Sep
+Oct
+that breaks with this
+LOW FOR DAILY
+TRA
+NG
+LIKE
+RE
+
+[49.16s frame 09-0049.16s.jpg]
+| XAUUSD 1 DAY
+Price
+SMA
+(200)
+SMA (100)
+SMA (50)
+OU
+CB CONSUMER CONFIDENCE
+Year: High 5,598.16 Low 3,942.78
+JOLTS JOB OPENINGS
+KEY LEVELS
+5,000
+R2:
+4405
+Rl:
+4271
+4,900
+PP:
+4128
+SH
+NC
+SI:
+4110
+4,800
+\
+3986 |
+_—
+SHOC
+NC
+4,700
+AR
+|
+4,600
+4,544.39
+4,500
+i
+4,400
+\ IN
+—
+|
+4,200
+—
+BULLISH
+4,100
+4,000
+3,900
+Apr
+May
+Jun
+Jul
+Aug
+Sep
+Oct
+The $4,400
+OW FOR DAILY GOLD
+GU
+LIKE
+RE
+
+[54.63s frame 10-0054.63s.jpg]
+| XAUUSD 1 DAY
+|
+SMA
+(200)
+SMA (100)
+SMA (50)
+OU
+CB CONSUMER
+Year: High 5,598.16 Low 3,942.78
+JOLTS JOB OPENINGS
+=
+KEY LEVELS
+5,000
+R2:
+4405
+Rl:
+4271
+4,900
+PP:
+4128
+SI:
+4110
+4,800
+AF
+3986
+4,700
+4,600
+4,544.39
+|
+4,500
+4,400
+4 324 22
+4
+DOJI
+|
+1 4,200
+BULLISH
+|
+4,100
+—
+4,000
+3,900
+Apr
+May
+Jun
+Jul
+Aug
+Sep
+Oct
+$300
+LOW FOR DAILY GOLD AN
+; UPD
+LIKE
+RE
+
+[60.09s frame 11-0060.09s.jpg]
+XAUUSD 1 DAY
+Vl
+OU
+@ Price
+SMA (200)
+SMA (100)
+CB CONSUMER CONFIDENCE
+Year: High 5,598.16 Low 3,942.78
+JOLTS JOB
+KEY LEVELS
+5,000
+R2: 4405
+4,900
+Rl: 4271
+—
+PP: 4128
+4,800
+3986
+ING
+4,700
+AR
+ONY
+4,600
+4,544.39
+4,500
+i
+a
+Iti
+4,400
+IN
+324.22
+1)
+DOJI
+TER
+=
+4,200
+J BULLISH
+4,100
+| |
+4,000
+3,900
+Apr
+May
+Jun
+Jul
+Aug
+Sep
+Oct
+line, |
+LOW FOR D
+ILY GOLL
+TRADING UP
+LI
+
+[65.55s frame 12-0065.55s.jpg]
+XAUUSD 1 DAY
+OU
+Price
+SMA (200)
+SMA (100)
+CB CONSUMER
+Year: High 5,598.16 Low 3,942.78
+JOLTS JOB
+KEY LEVELS
+5,000
+R2: 4405
+4,900
+Rl: 4271
+PP: 4128
+$1: 4110
+4,800
+OOTING
+STAR
+$2: 3986
+4,700
+|
+4,600
+1
+4,544.39
+4,500
+a
+4,400
+Cl:
+4,324.22
+=
+429
+/
+| CLUSTER
+4,200
+\ |
+BULLISH
+4,100
+|
+\
+4,000
+— =
+3,900
+ProRe
+Apr
+May
+Jun
+Jul
+Aug
+Sep
+Oct
+OF
+IL
+GOLL
+\N
+ADING UF
+Lik
+RE
+
+[71.02s frame 13-0071.02s.jpg]
+f XAUUSD 1 DAY
+LIVE
+OU
+@ Pri
+(200
+)
+SMA (100)
+SMA (50)
+CB CONSUMER CONFIDENCE
+Year: High 5,598.16 Low 3,942.78
+JOLTS JOB
+KEY LEVELS
+5,000
+R2: 4405
+4,900
+Rl: 4271
+PP: 4128
+4110
+4,800
+SHC
+FING
+\
+SHO!
+ING
+4,700
+4,600
+4,544.39
+4,500
+4,400
+OJ!
+4,324
+DOJI
+cL
+1 4,200
+BUL
+4,100
+\M
+| |
+4,000
+3,900
+Apr
+May
+Jun
+Jul
+Aug
+Sep
+Oct
+And if that
+LOW FOR DAILY GOLD A
+LIVE TF
+NG UF
+LIKE
+
+[76.48s frame 14-0076.48s.jpg]
+XAUUSD 1 DAY
+44
+OU
+@ Pri
+(200
+)
+SMA (100)
+SMA (50)
+CB CONSUMER CONFIDENCE
+Year: High 5,598.16 Low 3,942.78
+JOLTS JOB
+KEY LEVELS
+5,000
+R2: 4405
+4,900
+Rl: 4271
+PP: 4128
+4,800
+SHO:
+N\
+5986 |
+SHO!
+ING
+4,700
+|
+4,600
+4,544.39
+4,500
+i
+4,400
+4
+4 324 22
+DOII
+cL
+1 4,200
+\M
+BUL
+4,100
+| |
+4,000
+3,900
+Apr
+May
+Jun
+Jul
+Aug
+Sep
+Oct
+And
+LOW FOF
+GOLD ANAL
+DING UF
+LIKE
+
+[81.94s frame 15-0081.94s.jpg]
+( XAUUSD 1 DAY
+Price
+SMA
+(200)
+SMA (100)
+SMA (50)
+OU
+CB CONSUMER CONFIDENCE
+Year: High 5,598.16 Low 3,942.78
+JOLTS JOB OPENINGS
+5,000
+KEY LEVELS
+R2: 4405
+Rl: 4271
+4,900
+PP: 4128
+HO:
+4,800
+hoo
+5986 |
+SHOC
+NC
+4,700
+AR
+\
+|
+4,600
+4,544.39
+4,500
+i
+4
+iM)
+4,400
+DOII
+4,200
+BUL
+4,100
+\MAR
+| |
+4,000
+3,900
+Apr
+May
+Jun
+Jul
+Aug
+Sep
+Oct
+average, the 50,
+LOW FOF
+GOLD A
+IPE
+LIKE
+
+[87.40s frame 16-0087.40s.jpg]
+f XAUUSD 1 DAY
+LIV
+a Price
+(200
+)
+SMA (100)
+SMA (50)
+OU
+CB CONSUMER CONFIDENCE
+Year: High 5,598.16 Low 3,942.78
+JOLTS JOB OPENINGS
+5,000
+KEY LEVELS
+R2:
+4405
+RI:
+4271
+4,900
+PP:
+4128
+4,800
+INC Sosa
+|
+SHOOTING
+4,700
+R
+4,600
+4,544.39
+4,500
+—
+4,400
+4
+j
+ER
+1 4,200
+H
+4,100
+| |
+4,000
+3,900
+Apr
+May
+Jun
+Jul
+Aug
+Sep
+Oct
+This is not a healthy
+LOW FOR DAILY GOLD A
+i |
+LI
+
+[92.87s frame 17-0092.87s.jpg]
+f XAUUSD 1 DAY
+“
+OU
+@ Pri
+SMA (200)
+SMA (100)
+SMA (50)
+CB CONSUMER CONFIDENCE
+Year: High 5,598.16 Low 3,942.78
+JOLTS JOB
+=
+KEY LEVELS
+5,000
+R2: 4405
+4,900
+Rl: 4271
+PP: 4128
+4110
+4,800
+< SHOOTING
+A
+$2: 3986
+L
+4,700
+4,600
+4,544.39
+|
+4,500
+4,400
+OJ!
+IN
+4
+fe
+5
+[
+1 4,200
+BUL
+H
+4,100
+4,000
+3,900
+Apr
+May
+Jun
+Jul
+Aug
+Sep
+Oct
+same thing
+LOW FOR DAILY GOLD Ah
+NG UF
+LIKE
+0
+
+[98.33s frame 18-0098.33s.jpg]
+XAUUSD 1 DAY
+ane
+Price
+SMA (200)
+SMA (100)
+OU
+CB CONSUMER CONFIDENCE
+Year: High 5,598.16 Low 3,942.78
+JOLTS JOB OPENINGS
+5,000
+=
+KEY LEVELS
+R2: 4405
+4271
+4,900
+PP: 4128
+=
+TING
+4110
+4,800
+=
+$2: 3986
+HC
+NC
+4,700
+4,600
+4,544.39
+|
+4,500
+i
+4,400
+4,324.22
+=
+4,29
+CLUSTE
+4,200
+~ BULLISH
+4,100
+\MARUB
+| |
+4,000
+3,900
+Apr
+May
+Jun
+Jul
+Aug
+Sep
+Oct
+is $4,100
+FOR D
+OLD ANAL
+TRA
+NGU
+LI
+RE
+
+[103.79s frame 19-0103.79s.jpg]
+| XAUUSD 1 DAY
+|
+SMA (200)
+SMA (100)
+SMA (50)
+OU
+CB CONSUMER CONFIDENCE
+Year: High 5,598.16 Low 3,942.78
+JOLTS JOB
+KEY LEVELS
+5,000
+R2: 4405
+Rl: 4271
+4,900
+PP: 4128
+NG
+$1: 4110
+4,800
+NC
+4,700
+| 7
+4,600
+4,544.39
+4,500
+i
+a
+Iti
+4,400
+OJ
+4,324.22
+ER
+1 4,200
+BULLISH
+4,100
+|
+| |
+My
+4,000
+3,900
+Apr
+May
+Jun
+Jul
+Aug
+Sep
+Oct
+comes into play
+LC
+| FOR DAILY GOLL
+GU
+LIKE
+ENT
+RE
+
+[109.25s frame 20-0109.25s.jpg]
+XAUUSD 1 DAY
+"SMA
+(200)
+SMA (100)
+SMA (50)
+OU
+CB CONSUMER CONFIDENCE
+Year: High 5,598.16 Low 3,942.78
+JOLTS JOB OPENINGS
+KEY LEVELS
+5,000
+R2: 4405
+Rl: 4271
+4,900
+PP: 4128
+SH
+$1: 4110
+4,800
+3986
+J SH
+NG
+4,700
+4,600
+4,544.39
+4,500
+4,400
+4,2
+67
+=
+| CLUSTER
+~
+| 4,200
+BULLISH
+4,100
+4,000
+3,900
+Apr
+May
+Jun
+Jul
+Aug
+Sep
+Oct
+time
+LOW FOF
+\ILY GOLD AN
+iU
+LI
+RE
+
+[114.72s frame 21-0114.72s.jpg]
+| XAUUSD 1 DAY
+| Price
+SMA
+(200)
+SMA (100)
+SMA (50)
+OU
+CB CONSUMER
+Year: High 5,598.16 Low 3,942.78
+JOLTS JOB OPENINGS
+5,000
+KEY LEVELS
+R2: 4405
+Rl: 4271
+4,900
+PP: 4128
+4,800
+3986
+i SHOC
+4,700
+R
+4,600
+4,544.39
+|
+4,500
+iM)
+4,400
+|
+a
+=
+ER—
+4,200
+—
+4,100
+\MAI
+4,000
+3,900
+Apr
+May
+Jun
+Jul
+Aug
+Sep
+Oct
+Downward trend fire
+LOW FOR DA
+GOLDA
+LIKE

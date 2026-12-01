@@ -1,0 +1,651 @@
+1
+00:00:00,000 --> 00:00:03,201
+Chiến lược giao dịch này tôi sắp cho bạn thấy đã biến tôi thành một
+
+2
+00:00:03,201 --> 00:00:06,881
+nhà giao dịch nhất quán, có lợi nhuận và phần tốt nhất, nó thật
+
+3
+00:00:06,881 --> 00:00:07,305
+đơn giản.
+
+4
+00:00:07,366 --> 00:00:10,640
+Hoạt động trong hầu như tất cả các thị trường và mất chưa đầy
+
+5
+00:00:10,641 --> 00:00:12,700
+30 phút kể từ khi bắt đầu đến khi kết thúc.
+
+6
+00:00:12,754 --> 00:00:14,000
+Hãy đi thẳng vào
+
+7
+00:00:14,001 --> 00:00:14,213
+nó.
+
+8
+00:00:14,284 --> 00:00:17,760
+Một sai lầm phổ biến mà tôi thấy ở những nhà giao dịch mới bắt
+
+9
+00:00:17,761 --> 00:00:21,511
+đầu là cố gắng nắm bắt chính xác trên hoặc dưới của mỗi bước di chuyển.
+
+10
+00:00:21,580 --> 00:00:21,920
+Chắc
+
+11
+00:00:21,921 --> 00:00:25,521
+chắn, cảm thấy tuyệt vời khi nó hoạt động nhưng bạn không cần phải nắm bắt
+
+12
+00:00:25,521 --> 00:00:27,728
+toàn bộ động thái để kiếm tiền trong giao dịch.
+
+13
+00:00:27,788 --> 00:00:29,040
+Trong chiến lược này, mục tiêu
+
+14
+00:00:29,041 --> 00:00:30,036
+của chúng ta rất đơn giản.
+
+15
+00:00:30,102 --> 00:00:33,020
+Nắm bắt những mảnh nhỏ, nhất quán của một xu hướng
+
+16
+00:00:33,021 --> 00:00:36,861
+và tất cả đều bắt đầu bằng quy tắc số một là xác định
+
+17
+00:00:36,861 --> 00:00:38,749
+liệu thị trường có đang là xu hướng hay không.
+
+18
+00:00:38,800 --> 00:00:39,820
+Đây là cách tìm ra xu
+
+19
+00:00:39,821 --> 00:00:40,189
+hướng.
+
+20
+00:00:40,250 --> 00:00:43,500
+Một xu hướng tăng tiến xảy ra khi giá tăng
+
+21
+00:00:43,501 --> 00:00:44,494
+cao và thấp hơn.
+
+22
+00:00:44,556 --> 00:00:47,100
+Một xu hướng giảm xảy ra khi giá
+
+23
+00:00:47,101 --> 00:00:48,781
+làm thấp và thấp hơn.
+
+24
+00:00:48,843 --> 00:00:51,020
+Chúng ta chỉ đánh đổi khi có hướng
+
+25
+00:00:51,021 --> 00:00:54,941
+đi rõ ràng, chứ không phải khi giá chuyển ngang hay choppy.
+
+26
+00:00:54,941 --> 00:00:58,621
+Một khi bạn đã tìm ra hướng đi rõ ràng, chúng ta sẽ chuyển sang bước
+
+27
+00:00:58,621 --> 00:00:58,986
+tiếp theo.
+
+28
+00:00:59,052 --> 00:01:02,787
+Và cái này lọc ra 80% các giao dịch tồi tệ.
+
+29
+00:01:02,861 --> 00:01:03,080
+Bây
+
+30
+00:01:03,081 --> 00:01:06,121
+giờ bạn đã xác định được xu hướng một cách trực quan, hãy thêm
+
+31
+00:01:06,121 --> 00:01:07,552
+một xác nhận đơn giản.
+
+32
+00:01:07,624 --> 00:01:10,200
+Chúng tôi sẽ sử dụng 200 EMA, một trong
+
+33
+00:01:10,201 --> 00:01:13,641
+những chỉ số đáng tin cậy nhất để phát hiện hướng xu hướng.
+
+34
+00:01:13,641 --> 00:01:15,006
+Đây là cách thêm nó.
+
+35
+00:01:15,071 --> 00:01:16,760
+Đang xem giao dịch, nhấp vào
+
+36
+00:01:16,761 --> 00:01:17,496
+các chỉ báo.
+
+37
+00:01:17,563 --> 00:01:20,840
+Tìm kiếm số nhân vật trung bình di chuyển và thêm nó vào
+
+38
+00:01:20,841 --> 00:01:21,942
+biểu đồ của bạn.
+
+39
+00:01:21,982 --> 00:01:23,200
+Đi đến phần cài đặt.
+
+40
+00:01:23,358 --> 00:01:25,560
+Đầu vào, thay đổi chiều dài
+
+41
+00:01:25,561 --> 00:01:27,117
+thành 200 và bấm okay.
+
+42
+00:01:27,168 --> 00:01:29,536
+Bây giờ, đây là cách chúng ta sử dụng nó.
+
+43
+00:01:29,624 --> 00:01:30,920
+Nếu giá trên
+
+44
+00:01:30,921 --> 00:01:35,641
+dòng 200 EMA chúng tôi chỉ tìm kiếm những vị trí mua hoặc lâu dài.
+
+45
+00:01:35,641 --> 00:01:39,721
+Và nếu giá dưới 2 trăm EMA chúng tôi chỉ tìm kiếm các
+
+46
+00:01:39,721 --> 00:01:41,203
+vị trí bán hoặc ngắn.
+
+47
+00:01:41,264 --> 00:01:43,240
+Điều này giúp bạn giao dịch theo xu hướng
+
+48
+00:01:43,241 --> 00:01:44,622
+chứ không phải chống lại nó.
+
+49
+00:01:44,688 --> 00:01:47,320
+Và hãy tin tôi rằng chỉ một bộ lọc thôi sẽ cứu
+
+50
+00:01:47,321 --> 00:01:49,456
+bạn khỏi hàng tấn những thiết lập giả mạo.
+
+51
+00:01:49,515 --> 00:01:50,760
+Bây giờ bạn đã biết xu
+
+52
+00:01:50,761 --> 00:01:54,601
+hướng và bạn đã xác nhận nó với 200 EMA, đã đến lúc xác định mục
+
+53
+00:01:54,601 --> 00:01:58,071
+nhập của bạn bằng một trong những công cụ yêu thích của tôi.
+
+54
+00:01:58,137 --> 00:01:58,660
+Chỉ
+
+55
+00:01:58,661 --> 00:01:59,461
+báo MACD.
+
+56
+00:01:59,541 --> 00:02:03,781
+Để thêm nó, hãy truy cập tab chỉ báo, tìm kiếm MACD và thêm
+
+57
+00:02:03,781 --> 00:02:05,053
+nó vào biểu đồ của bạn.
+
+58
+00:02:05,104 --> 00:02:06,580
+Bạn không cần thay đổi bất kỳ
+
+59
+00:02:06,581 --> 00:02:07,137
+cài đặt nào.
+
+60
+00:02:07,199 --> 00:02:09,860
+Cách thiết lập mặc định hoạt động hoàn hảo cho chiến
+
+61
+00:02:09,861 --> 00:02:10,462
+lược này.
+
+62
+00:02:10,518 --> 00:02:13,672
+Bây giờ, đây là một sự chia nhỏ nhanh về cách hoạt động của nó.
+
+63
+00:02:13,740 --> 00:02:13,940
+MACD
+
+64
+00:02:13,941 --> 00:02:18,021
+chuyển động sự hội tụ trung bình theo dõi mối quan hệ
+
+65
+00:02:18,021 --> 00:02:21,381
+giữa hai điểm trung bình chuyển động để thể hiện động lực xu
+
+66
+00:02:21,381 --> 00:02:24,081
+hướng và tín hiệu mua hoặc bán tiềm năng.
+
+67
+00:02:24,158 --> 00:02:25,700
+Nó được tạo thành từ
+
+68
+00:02:25,701 --> 00:02:26,547
+bốn thành phần.
+
+69
+00:02:26,606 --> 00:02:29,547
+Dòng MACD là dòng màu xanh.
+
+70
+00:02:29,625 --> 00:02:30,240
+Trung bình
+
+71
+00:02:30,241 --> 00:02:33,009
+di chuyển nhanh hơn thường là 12 kỳ.
+
+72
+00:02:33,091 --> 00:02:34,801
+Dây tín hiệu
+
+73
+00:02:34,801 --> 00:02:36,210
+là dây cam.
+
+74
+00:02:36,284 --> 00:02:38,880
+Trung bình di chuyển chậm hơn thường là 26
+
+75
+00:02:38,881 --> 00:02:39,353
+giai đoạn.
+
+76
+00:02:39,420 --> 00:02:42,320
+Tiếp theo chúng ta có biểu đồ cho thấy
+
+77
+00:02:42,321 --> 00:02:44,373
+sự khác biệt giữa hai dòng.
+
+78
+00:02:44,434 --> 00:02:45,520
+Nó giúp hình dung
+
+79
+00:02:45,521 --> 00:02:46,267
+động lực.
+
+80
+00:02:46,328 --> 00:02:48,587
+Và cuối cùng là dòng không.
+
+81
+00:02:48,671 --> 00:02:50,080
+Điểm giữa ngăn
+
+82
+00:02:50,081 --> 00:02:52,413
+cách động lực bullish và mang lại.
+
+83
+00:02:52,471 --> 00:02:53,520
+Điều chúng ta đang tìm
+
+84
+00:02:53,521 --> 00:02:55,831
+kiếm ở đây là một chiếc MacD crossover.
+
+85
+00:02:55,990 --> 00:02:58,140
+Khi dòng D tối đa vượt qua
+
+86
+00:02:58,141 --> 00:03:00,735
+dòng tín hiệu, đó là một tín hiệu nhảm nhí.
+
+87
+00:03:00,791 --> 00:03:01,580
+Khi dòng D tối
+
+88
+00:03:01,581 --> 00:03:05,021
+đa vượt qua dưới dòng tín hiệu, đó là một tín hiệu bi.
+
+89
+00:03:05,021 --> 00:03:08,861
+Những điều đó có vẻ có vẻ rất nhiều nhưng đừng lo, một khi bạn thấy
+
+90
+00:03:08,861 --> 00:03:11,117
+nó trong hành động, tất cả sẽ nhấp vào.
+
+91
+00:03:11,185 --> 00:03:12,620
+Vì vậy, hãy nhảy vào một
+
+92
+00:03:12,621 --> 00:03:15,581
+biểu đồ thực sự và tôi sẽ chỉ cho bạn chính xác cách áp dụng điều
+
+93
+00:03:15,581 --> 00:03:19,068
+này từng bước từ phát hiện xu hướng cho đến khi đi vào.
+
+94
+00:03:19,134 --> 00:03:19,660
+Giá đang
+
+95
+00:03:19,661 --> 00:03:21,903
+hình thành cao hơn và thấp hơn.
+
+96
+00:03:21,962 --> 00:03:23,260
+Vì vậy, chúng ta có thể thấy rõ ràng
+
+97
+00:03:23,261 --> 00:03:25,287
+rằng chúng ta đang ở trong một xu hướng lên.
+
+98
+00:03:25,368 --> 00:03:27,880
+Giá trên hai EMA có nghĩa là
+
+99
+00:03:27,881 --> 00:03:31,784
+chúng ta chỉ tìm kiếm những vị trí mua hoặc lâu dài.
+
+100
+00:03:31,851 --> 00:03:32,120
+Bây
+
+101
+00:03:32,121 --> 00:03:35,628
+giờ, cho quy tắc thứ ba, xác nhận MacD.
+
+102
+00:03:35,704 --> 00:03:37,000
+Chúng tôi phát hiện
+
+103
+00:03:37,001 --> 00:03:40,035
+một chiếc MacD crossover đang diễn ra dưới vạch không.
+
+104
+00:03:40,101 --> 00:03:40,760
+Đó là tín hiệu
+
+105
+00:03:40,761 --> 00:03:42,457
+của chúng ta để tham gia một giao dịch.
+
+106
+00:03:42,527 --> 00:03:45,000
+Chúng tôi có một vị trí dài, đặt sự
+
+107
+00:03:45,001 --> 00:03:48,521
+lỗ dừng ngay dưới mức dao động gần đây và tạo ra lợi nhuận
+
+108
+00:03:48,521 --> 00:03:51,793
+của chúng tôi ở hai lần khoảng cách dừng lỗ.
+
+109
+00:03:51,868 --> 00:03:52,760
+Đó là thiết
+
+110
+00:03:52,761 --> 00:03:53,230
+lập 2 R.
+
+111
+00:03:53,296 --> 00:03:56,124
+Bây giờ, hãy xem một ví dụ khác.
+
+112
+00:03:56,203 --> 00:03:57,220
+Một lần nữa,
+
+113
+00:03:57,221 --> 00:04:00,741
+giá in cao hơn và thấp hơn nên chúng ta vẫn đang trong một xu
+
+114
+00:04:00,741 --> 00:04:01,606
+hướng tăng cao.
+
+115
+00:04:01,684 --> 00:04:05,380
+Giá trên 200 EMA xác nhận rằng chúng tôi chỉ
+
+116
+00:04:05,381 --> 00:04:07,381
+quan tâm đến các vị trí dài.
+
+117
+00:04:07,518 --> 00:04:09,380
+Sau đó chúng tôi phát hiện một chiếc
+
+118
+00:04:09,381 --> 00:04:10,043
+MACD crossover.
+
+119
+00:04:10,109 --> 00:04:13,220
+Nhưng hãy chú ý rằng nó đang xảy ra trên vạch không.
+
+120
+00:04:13,221 --> 00:04:14,330
+Đó là cờ đỏ.
+
+121
+00:04:14,392 --> 00:04:16,980
+Theo các quy tắc của chúng tôi, chúng tôi chỉ mất
+
+122
+00:04:16,981 --> 00:04:20,821
+nhiều thời gian khi MACD crossover xảy ra dưới vạch không, vì vậy chúng tôi bỏ
+
+123
+00:04:20,821 --> 00:04:21,983
+qua điều này và chờ đợi.
+
+124
+00:04:22,047 --> 00:04:24,500
+Một chút sau, một cuộc giao dịch khác
+
+125
+00:04:24,501 --> 00:04:26,952
+xuất hiện và lần này nó nằm dưới vạch số 0.
+
+126
+00:04:27,003 --> 00:04:27,360
+Thiết lập
+
+127
+00:04:27,361 --> 00:04:27,792
+hoàn hảo.
+
+128
+00:04:27,864 --> 00:04:31,600
+Tất cả các điều kiện đều hợp nhau vì vậy chúng ta sẽ tham gia lâu
+
+129
+00:04:31,601 --> 00:04:35,041
+dài, đặt lỗ dừng dưới mức thấp gần đây và nhắm đến hai R thu lợi nhuận.
+
+130
+00:04:35,041 --> 00:04:38,721
+Như bạn có thể thấy, chiến lược đã hoạt động chính xác theo cách
+
+131
+00:04:38,721 --> 00:04:42,001
+chúng ta muốn nhưng chúng ta vẫn có thể làm cho chiến lược này tốt
+
+132
+00:04:42,001 --> 00:04:42,425
+hơn nữa.
+
+133
+00:04:42,486 --> 00:04:45,520
+Bằng cách thêm một xác nhận nữa để nâng cách thiết lập
+
+134
+00:04:45,521 --> 00:04:46,601
+lên một tầm cao mới.
+
+135
+00:04:46,661 --> 00:04:49,121
+Thứ gì đó lọc ra các tín hiệu giả.
+
+136
+00:04:49,121 --> 00:04:52,881
+Chúng tôi đơn giản chỉ cần thêm hai mươi EMA vào biểu đồ và xem giá
+
+137
+00:04:52,881 --> 00:04:55,025
+phản ứng xung quanh dòng đó như thế nào.
+
+138
+00:04:55,168 --> 00:04:56,740
+Đây là lời xác nhận cuối
+
+139
+00:04:56,741 --> 00:04:57,625
+cùng của chúng tôi.
+
+140
+00:04:57,665 --> 00:04:58,986
+Siêu đơn giản.
+
+141
+00:04:59,055 --> 00:05:00,620
+Khi giá trên hai mươi
+
+142
+00:05:00,621 --> 00:05:03,954
+dòng EMA, nó khẳng định một xu hướng tăng cao.
+
+143
+00:05:04,028 --> 00:05:04,620
+Khi giá
+
+144
+00:05:04,621 --> 00:05:07,741
+dưới mức trung bình hai mươi, nó xác nhận một
+
+145
+00:05:07,741 --> 00:05:09,085
+xu hướng giảm.
+
+146
+00:05:09,149 --> 00:05:11,581
+Bây giờ, hãy để tôi chỉ cho bạn một trong những giao
+
+147
+00:05:11,581 --> 00:05:15,344
+dịch gần đây của tôi và hướng dẫn bạn từng bước trải qua tất cả bốn quy tắc.
+
+148
+00:05:15,410 --> 00:05:15,740
+Giá cả
+
+149
+00:05:15,741 --> 00:05:18,781
+đang hình thành mức cao thấp và thấp có nghĩa là chúng ta rõ ràng đang
+
+150
+00:05:18,781 --> 00:05:20,560
+ở trong một xu hướng giảm.
+
+151
+00:05:20,605 --> 00:05:23,190
+Giá cũng dưới 200 EMA.
+
+152
+00:05:23,268 --> 00:05:23,500
+Vì
+
+153
+00:05:23,501 --> 00:05:25,967
+vậy, chúng tôi chỉ tìm kiếm những thiết lập ngắn.
+
+154
+00:05:26,034 --> 00:05:27,500
+Tiếp theo, MACD cho thấy
+
+155
+00:05:27,501 --> 00:05:29,841
+một cú crossover gấu trên dòng không.
+
+156
+00:05:29,901 --> 00:05:30,861
+Đó là xác nhận thứ
+
+157
+00:05:30,861 --> 00:05:35,581
+ba của chúng tôi để tìm kiếm việc bán hàng và cuối cùng một ngọn nến
+
+158
+00:05:35,581 --> 00:05:39,901
+đóng cửa dưới 20 EMA cho thấy những người bán hàng đang tăng sức mạnh đó
+
+159
+00:05:39,901 --> 00:05:44,061
+là tín hiệu vào cuộc của chúng tôi vì vậy tôi đã giành một vị trí ngắn
+
+160
+00:05:44,061 --> 00:05:47,581
+để dừng sự lỗ của tôi ngay trên mức cao gần đây và nhắm mục tiêu hai lần
+
+161
+00:05:47,581 --> 00:05:52,301
+rủi ro của tôi để giành lợi nhuận một giao dịch 2 R tự tin sạch sẽ vì vậy
+
+162
+00:05:52,301 --> 00:05:56,061
+bây giờ bạn đã có một chiến lược đơn giản mạnh mẽ và có thể lặp lại
+
+163
+00:05:56,061 --> 00:05:58,701
+ngay cả khi bạn mới bắt đầu

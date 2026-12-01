@@ -1,0 +1,1013 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "EMA + BoS",
+          "confidence": 0.774
+        },
+        {
+          "text": "Trade Wi",
+          "confidence": 0.7858
+        },
+        {
+          "text": "ay Wi",
+          "confidence": 0.9601
+        },
+        {
+          "text": "i",
+          "confidence": 0.8948
+        },
+        {
+          "text": "BoS",
+          "confidence": 0.9296
+        },
+        {
+          "text": "|",
+          "confidence": 0.6242
+        },
+        {
+          "text": "BoS",
+          "confidence": 0.9292
+        },
+        {
+          "text": "200 ry",
+          "confidence": 0.797
+        },
+        {
+          "text": "ir",
+          "confidence": 0.6262
+        },
+        {
+          "text": "BoS",
+          "confidence": 0.9189
+        },
+        {
+          "text": "2nd",
+          "confidence": 0.9597
+        },
+        {
+          "text": "ENTRY",
+          "confidence": 0.9639
+        },
+        {
+          "text": "ix",
+          "confidence": 0.8662
+        },
+        {
+          "text": "BoS",
+          "confidence": 0.9261
+        },
+        {
+          "text": "So",
+          "confidence": 0.831
+        },
+        {
+          "text": "BoS (Break of Structure) shows a change",
+          "confidence": 0.9581
+        },
+        {
+          "text": "| it",
+          "confidence": 0.6633
+        },
+        {
+          "text": "in market structure.",
+          "confidence": 0.9564
+        },
+        {
+          "text": "BoS",
+          "confidence": 0.9247
+        },
+        {
+          "text": "@",
+          "confidence": 0.6787
+        },
+        {
+          "text": "EMA Crossover confirms the trend direction.",
+          "confidence": 0.9532
+        },
+        {
+          "text": "Take entries on pullbacks after BoS",
+          "confidence": 0.9118
+        },
+        {
+          "text": "in the direction of trend.",
+          "confidence": 0.9557
+        },
+        {
+          "text": "Keep adding positions until structure",
+          "confidence": 0.9675
+        },
+        {
+          "text": "|",
+          "confidence": 0.9372
+        },
+        {
+          "text": "@",
+          "confidence": 0.8405
+        },
+        {
+          "text": "break in opposite direction.",
+          "confidence": 0.9651
+        },
+        {
+          "text": "THE BREAK OF STRUCTURE SHOWS THAT THE TREND IS LIKELY TO CONTINUE",
+          "confidence": 0.9569
+        },
+        {
+          "text": "THE PRICE MOVEMENT TOWARDS THE BROKEN STRUCTURE.",
+          "confidence": 0.9614
+        },
+        {
+          "text": "USING THE EMA WE CAN DETERMINE THE EXACT ENTRY POINT.",
+          "confidence": 0.9611
+        },
+        {
+          "text": "AND THEN ADD ITEMS UNTIL STRUCTURE BREAK IN OPPOSITE DIRECTION.",
+          "confidence": 0.9607
+        }
+      ]
+    },
+    {
+      "seconds": 0.7,
+      "frame": "01-0000.70s.jpg",
+      "lines": [
+        {
+          "text": "EMA + BoS",
+          "confidence": 0.774
+        },
+        {
+          "text": "Trade Wi",
+          "confidence": 0.7858
+        },
+        {
+          "text": "ay Wi",
+          "confidence": 0.9601
+        },
+        {
+          "text": "i",
+          "confidence": 0.8948
+        },
+        {
+          "text": "BoS",
+          "confidence": 0.9296
+        },
+        {
+          "text": "|",
+          "confidence": 0.6242
+        },
+        {
+          "text": "BoS",
+          "confidence": 0.9292
+        },
+        {
+          "text": "200 ry",
+          "confidence": 0.797
+        },
+        {
+          "text": "ir",
+          "confidence": 0.6262
+        },
+        {
+          "text": "BoS",
+          "confidence": 0.9189
+        },
+        {
+          "text": "2nd",
+          "confidence": 0.9597
+        },
+        {
+          "text": "ENTRY",
+          "confidence": 0.9639
+        },
+        {
+          "text": "ix",
+          "confidence": 0.8662
+        },
+        {
+          "text": "BoS",
+          "confidence": 0.9261
+        },
+        {
+          "text": "So",
+          "confidence": 0.831
+        },
+        {
+          "text": "BoS (Break of Structure) shows a change",
+          "confidence": 0.9581
+        },
+        {
+          "text": "| it",
+          "confidence": 0.6633
+        },
+        {
+          "text": "in market structure.",
+          "confidence": 0.9564
+        },
+        {
+          "text": "BoS",
+          "confidence": 0.9247
+        },
+        {
+          "text": "@",
+          "confidence": 0.6787
+        },
+        {
+          "text": "EMA Crossover confirms the trend direction.",
+          "confidence": 0.9532
+        },
+        {
+          "text": "Take entries on pullbacks after BoS",
+          "confidence": 0.9118
+        },
+        {
+          "text": "in the direction of trend.",
+          "confidence": 0.9557
+        },
+        {
+          "text": "Keep adding positions until structure",
+          "confidence": 0.9675
+        },
+        {
+          "text": "|",
+          "confidence": 0.9372
+        },
+        {
+          "text": "@",
+          "confidence": 0.8405
+        },
+        {
+          "text": "break in opposite direction.",
+          "confidence": 0.9651
+        },
+        {
+          "text": "THE BREAK OF STRUCTURE SHOWS THAT THE TREND IS LIKELY TO CONTINUE",
+          "confidence": 0.9569
+        },
+        {
+          "text": "THE PRICE MOVEMENT TOWARDS THE BROKEN STRUCTURE.",
+          "confidence": 0.9614
+        },
+        {
+          "text": "USING THE EMA WE CAN DETERMINE THE EXACT ENTRY POINT.",
+          "confidence": 0.9611
+        },
+        {
+          "text": "AND THEN ADD ITEMS UNTIL STRUCTURE BREAK IN OPPOSITE DIRECTION.",
+          "confidence": 0.9607
+        }
+      ]
+    },
+    {
+      "seconds": 1.4,
+      "frame": "02-0001.40s.jpg",
+      "lines": [
+        {
+          "text": "EMA + BoS",
+          "confidence": 0.9258
+        },
+        {
+          "text": "Trade Wi",
+          "confidence": 0.7858
+        },
+        {
+          "text": "ay Wi",
+          "confidence": 0.9601
+        },
+        {
+          "text": "i",
+          "confidence": 0.8924
+        },
+        {
+          "text": "BoS",
+          "confidence": 0.9288
+        },
+        {
+          "text": "|",
+          "confidence": 0.6389
+        },
+        {
+          "text": "BoS",
+          "confidence": 0.9297
+        },
+        {
+          "text": "200 ry Mg",
+          "confidence": 0.7382
+        },
+        {
+          "text": "BoS",
+          "confidence": 0.9171
+        },
+        {
+          "text": "2nd",
+          "confidence": 0.9622
+        },
+        {
+          "text": "ENTRY",
+          "confidence": 0.9666
+        },
+        {
+          "text": "ix",
+          "confidence": 0.8429
+        },
+        {
+          "text": "BoS",
+          "confidence": 0.9205
+        },
+        {
+          "text": "So",
+          "confidence": 0.8421
+        },
+        {
+          "text": "BoS (Break of Structure) shows a change",
+          "confidence": 0.954
+        },
+        {
+          "text": "| it",
+          "confidence": 0.6647
+        },
+        {
+          "text": "in market structure.",
+          "confidence": 0.9583
+        },
+        {
+          "text": "BoS",
+          "confidence": 0.9234
+        },
+        {
+          "text": "EMA Crossover confirms the trend direction.",
+          "confidence": 0.9556
+        },
+        {
+          "text": "Take entries on pullbacks after BoS",
+          "confidence": 0.913
+        },
+        {
+          "text": ":",
+          "confidence": 0.722
+        },
+        {
+          "text": "in the direction of trend.",
+          "confidence": 0.9558
+        },
+        {
+          "text": "Keep adding positions until structure",
+          "confidence": 0.9683
+        },
+        {
+          "text": "break in opposite direction.",
+          "confidence": 0.9659
+        },
+        {
+          "text": "THE BREAK OF STRUCTURE SHOWS THAT THE TREND IS LIKELY TO CONTINUE",
+          "confidence": 0.9561
+        },
+        {
+          "text": "THE PRICE MOVEMENT TOWARDS THE BROKEN STRUCTURE.",
+          "confidence": 0.9626
+        },
+        {
+          "text": "USING THE EMA WE CAN DETERMINE THE EXACT ENTRY POINT.",
+          "confidence": 0.962
+        },
+        {
+          "text": "AND THEN ADD ITEMS UNTIL STRUCTURE BREAK IN OPPOSITE DIRECTION.",
+          "confidence": 0.9621
+        }
+      ]
+    },
+    {
+      "seconds": 2.09,
+      "frame": "03-0002.09s.jpg",
+      "lines": [
+        {
+          "text": "EMA + BoS",
+          "confidence": 0.842
+        },
+        {
+          "text": "Trade Wi",
+          "confidence": 0.7858
+        },
+        {
+          "text": "ay Wi",
+          "confidence": 0.9601
+        },
+        {
+          "text": "i",
+          "confidence": 0.8811
+        },
+        {
+          "text": "BoS",
+          "confidence": 0.9299
+        },
+        {
+          "text": "|",
+          "confidence": 0.5546
+        },
+        {
+          "text": "BoS",
+          "confidence": 0.9308
+        },
+        {
+          "text": "200 ry",
+          "confidence": 0.829
+        },
+        {
+          "text": "i",
+          "confidence": 0.5834
+        },
+        {
+          "text": "BoS",
+          "confidence": 0.9195
+        },
+        {
+          "text": "2nd",
+          "confidence": 0.9607
+        },
+        {
+          "text": "ENTRY",
+          "confidence": 0.9664
+        },
+        {
+          "text": "i",
+          "confidence": 0.6757
+        },
+        {
+          "text": "ix",
+          "confidence": 0.8744
+        },
+        {
+          "text": "BoS",
+          "confidence": 0.9205
+        },
+        {
+          "text": "So",
+          "confidence": 0.8127
+        },
+        {
+          "text": "BoS (Break of Structure) shows a change",
+          "confidence": 0.9549
+        },
+        {
+          "text": "| ft",
+          "confidence": 0.657
+        },
+        {
+          "text": "in market structure.",
+          "confidence": 0.9547
+        },
+        {
+          "text": "BoS",
+          "confidence": 0.9255
+        },
+        {
+          "text": "@",
+          "confidence": 0.6971
+        },
+        {
+          "text": "EMA Crossover confirms the trend direction.",
+          "confidence": 0.952
+        },
+        {
+          "text": "Take entries on pullbacks after BoS",
+          "confidence": 0.9198
+        },
+        {
+          "text": "in the direction of trend.",
+          "confidence": 0.9486
+        },
+        {
+          "text": "Keep adding positions until structure",
+          "confidence": 0.9664
+        },
+        {
+          "text": "©",
+          "confidence": 0.7751
+        },
+        {
+          "text": "break in opposite direction.",
+          "confidence": 0.9644
+        },
+        {
+          "text": "THE BREAK OF STRUCTURE SHOWS THAT THE TREND IS LIKELY TO CONTINUE",
+          "confidence": 0.9575
+        },
+        {
+          "text": "THE PRICE MOVEMENT TOWARDS THE BROKEN STRUCTURE.",
+          "confidence": 0.9603
+        },
+        {
+          "text": "USING THE EMA WE CAN DETERMINE THE EXACT ENTRY POINT.",
+          "confidence": 0.9637
+        },
+        {
+          "text": "AND THEN ADD ITEMS UNTIL STRUCTURE BREAK IN OPPOSITE DIRECTION.",
+          "confidence": 0.963
+        }
+      ]
+    },
+    {
+      "seconds": 2.79,
+      "frame": "04-0002.79s.jpg",
+      "lines": [
+        {
+          "text": "EMA + BoS",
+          "confidence": 0.842
+        },
+        {
+          "text": "Trade Wi",
+          "confidence": 0.7858
+        },
+        {
+          "text": "ay Wi",
+          "confidence": 0.9601
+        },
+        {
+          "text": "i",
+          "confidence": 0.8811
+        },
+        {
+          "text": "BoS",
+          "confidence": 0.9299
+        },
+        {
+          "text": "|",
+          "confidence": 0.5546
+        },
+        {
+          "text": "BoS",
+          "confidence": 0.9308
+        },
+        {
+          "text": "200 ry",
+          "confidence": 0.829
+        },
+        {
+          "text": "i",
+          "confidence": 0.5834
+        },
+        {
+          "text": "BoS",
+          "confidence": 0.9195
+        },
+        {
+          "text": "2nd",
+          "confidence": 0.9607
+        },
+        {
+          "text": "ENTRY",
+          "confidence": 0.9664
+        },
+        {
+          "text": "i",
+          "confidence": 0.6757
+        },
+        {
+          "text": "ix",
+          "confidence": 0.8744
+        },
+        {
+          "text": "BoS",
+          "confidence": 0.9205
+        },
+        {
+          "text": "So",
+          "confidence": 0.8127
+        },
+        {
+          "text": "BoS (Break of Structure) shows a change",
+          "confidence": 0.9549
+        },
+        {
+          "text": "| ft",
+          "confidence": 0.657
+        },
+        {
+          "text": "in market structure.",
+          "confidence": 0.9547
+        },
+        {
+          "text": "BoS",
+          "confidence": 0.9255
+        },
+        {
+          "text": "@",
+          "confidence": 0.6971
+        },
+        {
+          "text": "EMA Crossover confirms the trend direction.",
+          "confidence": 0.952
+        },
+        {
+          "text": "Take entries on pullbacks after BoS",
+          "confidence": 0.9198
+        },
+        {
+          "text": "in the direction of trend.",
+          "confidence": 0.9486
+        },
+        {
+          "text": "Keep adding positions until structure",
+          "confidence": 0.9664
+        },
+        {
+          "text": "©",
+          "confidence": 0.7751
+        },
+        {
+          "text": "break in opposite direction.",
+          "confidence": 0.9644
+        },
+        {
+          "text": "THE BREAK OF STRUCTURE SHOWS THAT THE TREND IS LIKELY TO CONTINUE",
+          "confidence": 0.9575
+        },
+        {
+          "text": "THE PRICE MOVEMENT TOWARDS THE BROKEN STRUCTURE.",
+          "confidence": 0.9603
+        },
+        {
+          "text": "USING THE EMA WE CAN DETERMINE THE EXACT ENTRY POINT.",
+          "confidence": 0.9637
+        },
+        {
+          "text": "AND THEN ADD ITEMS UNTIL STRUCTURE BREAK IN OPPOSITE DIRECTION.",
+          "confidence": 0.963
+        }
+      ]
+    },
+    {
+      "seconds": 3.49,
+      "frame": "05-0003.49s.jpg",
+      "lines": [
+        {
+          "text": "EMA + BoS",
+          "confidence": 0.725
+        },
+        {
+          "text": "Trade Wi",
+          "confidence": 0.853
+        },
+        {
+          "text": "ay W",
+          "confidence": 0.8934
+        },
+        {
+          "text": "==",
+          "confidence": 0.5918
+        },
+        {
+          "text": "i",
+          "confidence": 0.9054
+        },
+        {
+          "text": "BoS",
+          "confidence": 0.9298
+        },
+        {
+          "text": "BoS",
+          "confidence": 0.9296
+        },
+        {
+          "text": "200 ry",
+          "confidence": 0.8101
+        },
+        {
+          "text": "ir",
+          "confidence": 0.5782
+        },
+        {
+          "text": "BoS",
+          "confidence": 0.9217
+        },
+        {
+          "text": "2nd",
+          "confidence": 0.9619
+        },
+        {
+          "text": "ENTRY",
+          "confidence": 0.9599
+        },
+        {
+          "text": "i",
+          "confidence": 0.5941
+        },
+        {
+          "text": "ix",
+          "confidence": 0.8371
+        },
+        {
+          "text": "BoS",
+          "confidence": 0.9254
+        },
+        {
+          "text": "So",
+          "confidence": 0.7511
+        },
+        {
+          "text": "*",
+          "confidence": 0.5717
+        },
+        {
+          "text": "BoS (Break of Structure) shows a change",
+          "confidence": 0.9384
+        },
+        {
+          "text": "=",
+          "confidence": 0.7299
+        },
+        {
+          "text": "in market structure.",
+          "confidence": 0.9559
+        },
+        {
+          "text": "BoS",
+          "confidence": 0.919
+        },
+        {
+          "text": "EMA Crossover confirms the trend direction.",
+          "confidence": 0.9567
+        },
+        {
+          "text": "Take entries on pullbacks after BoS",
+          "confidence": 0.9254
+        },
+        {
+          "text": "in the direction of trend.",
+          "confidence": 0.9553
+        },
+        {
+          "text": "Keep adding positions until structure",
+          "confidence": 0.9677
+        },
+        {
+          "text": "8",
+          "confidence": 0.5984
+        },
+        {
+          "text": "break in opposite direction.",
+          "confidence": 0.9651
+        },
+        {
+          "text": "THE BREAK OF STRUCTURE SHOWS THAT THE TREND IS LIKELY TO CONTINUE",
+          "confidence": 0.9577
+        },
+        {
+          "text": "THE PRICE MOVEMENT TOWARDS THE BROKEN STRUCTURE.",
+          "confidence": 0.9632
+        },
+        {
+          "text": "USING THE EMA WE CAN DETERMINE THE EXACT ENTRY POINT.",
+          "confidence": 0.9622
+        },
+        {
+          "text": "AND THEN ADD ITEMS UNTIL STRUCTURE BREAK IN OPPOSITE DIRECTION.",
+          "confidence": 0.9569
+        }
+      ]
+    },
+    {
+      "seconds": 4.19,
+      "frame": "06-0004.19s.jpg",
+      "lines": [
+        {
+          "text": "EMA + BoS",
+          "confidence": 0.7811
+        },
+        {
+          "text": "Trade Wi",
+          "confidence": 0.8367
+        },
+        {
+          "text": "ay W",
+          "confidence": 0.9056
+        },
+        {
+          "text": "==",
+          "confidence": 0.6608
+        },
+        {
+          "text": "i",
+          "confidence": 0.8781
+        },
+        {
+          "text": "BoS",
+          "confidence": 0.9283
+        },
+        {
+          "text": "BoS",
+          "confidence": 0.9273
+        },
+        {
+          "text": "200",
+          "confidence": 0.9576
+        },
+        {
+          "text": "i",
+          "confidence": 0.6295
+        },
+        {
+          "text": "BoS",
+          "confidence": 0.9184
+        },
+        {
+          "text": "2nd",
+          "confidence": 0.9653
+        },
+        {
+          "text": "ENTRY",
+          "confidence": 0.9654
+        },
+        {
+          "text": "i",
+          "confidence": 0.6168
+        },
+        {
+          "text": "ix",
+          "confidence": 0.861
+        },
+        {
+          "text": "BoS",
+          "confidence": 0.9284
+        },
+        {
+          "text": "So",
+          "confidence": 0.8217
+        },
+        {
+          "text": "*",
+          "confidence": 0.6435
+        },
+        {
+          "text": "BoS (Break of Structure) shows a change",
+          "confidence": 0.9396
+        },
+        {
+          "text": "in market structure.",
+          "confidence": 0.9569
+        },
+        {
+          "text": "BoS",
+          "confidence": 0.9227
+        },
+        {
+          "text": "EMA Crossover confirms the trend direction.",
+          "confidence": 0.9584
+        },
+        {
+          "text": "Take entries on pullbacks after BoS",
+          "confidence": 0.9227
+        },
+        {
+          "text": "in the direction of trend.",
+          "confidence": 0.9555
+        },
+        {
+          "text": "Keep adding positions until structure",
+          "confidence": 0.9678
+        },
+        {
+          "text": "break in opposite direction.",
+          "confidence": 0.9662
+        },
+        {
+          "text": "THE BREAK OF STRUCTURE SHOWS THAT THE TREND IS LIKELY TO CONTINUE",
+          "confidence": 0.9573
+        },
+        {
+          "text": "THE PRICE MOVEMENT TOWARDS THE BROKEN STRUCTURE.",
+          "confidence": 0.9617
+        },
+        {
+          "text": "USING THE EMA WE CAN DETERMINE THE EXACT ENTRY POINT.",
+          "confidence": 0.9622
+        },
+        {
+          "text": "AND THEN ADD ITEMS UNTIL STRUCTURE BREAK IN OPPOSITE DIRECTION.",
+          "confidence": 0.9603
+        }
+      ]
+    },
+    {
+      "seconds": 4.88,
+      "frame": "07-0004.88s.jpg",
+      "lines": [
+        {
+          "text": "EMA + BoS",
+          "confidence": 0.7941
+        },
+        {
+          "text": "Trade Wi",
+          "confidence": 0.8677
+        },
+        {
+          "text": "tay W",
+          "confidence": 0.9275
+        },
+        {
+          "text": "i",
+          "confidence": 0.8862
+        },
+        {
+          "text": "BoS",
+          "confidence": 0.9296
+        },
+        {
+          "text": "BoS",
+          "confidence": 0.9299
+        },
+        {
+          "text": "200 ry",
+          "confidence": 0.8255
+        },
+        {
+          "text": "BoS",
+          "confidence": 0.9141
+        },
+        {
+          "text": "2nd",
+          "confidence": 0.962
+        },
+        {
+          "text": "ENTRY",
+          "confidence": 0.9647
+        },
+        {
+          "text": "i",
+          "confidence": 0.6936
+        },
+        {
+          "text": "ix",
+          "confidence": 0.855
+        },
+        {
+          "text": "BoS",
+          "confidence": 0.9249
+        },
+        {
+          "text": "So",
+          "confidence": 0.7993
+        },
+        {
+          "text": "*",
+          "confidence": 0.5613
+        },
+        {
+          "text": "BoS (Break of Structure) shows a change",
+          "confidence": 0.9594
+        },
+        {
+          "text": "@",
+          "confidence": 0.5847
+        },
+        {
+          "text": "in market structure.",
+          "confidence": 0.9548
+        },
+        {
+          "text": "BoS",
+          "confidence": 0.9277
+        },
+        {
+          "text": "EMA Crossover confirms the trend direction.",
+          "confidence": 0.961
+        },
+        {
+          "text": "in the direction of trend.",
+          "confidence": 0.9548
+        },
+        {
+          "text": "Take entries on pullbacks after BoS",
+          "confidence": 0.9195
+        },
+        {
+          "text": "Keep adding positions until structure",
+          "confidence": 0.9679
+        },
+        {
+          "text": "break in opposite direction.",
+          "confidence": 0.9665
+        },
+        {
+          "text": "THE BREAK OF STRUCTURE SHOWS THAT THE TREND IS LIKELY TO CONTINUE",
+          "confidence": 0.9554
+        },
+        {
+          "text": "THE PRICE MOVEMENT TOWARDS THE BROKEN STRUCTURE.",
+          "confidence": 0.9619
+        },
+        {
+          "text": "USING THE EMA WE CAN DETERMINE THE EXACT ENTRY POINT.",
+          "confidence": 0.9627
+        },
+        {
+          "text": "AND THEN ADD ITEMS UNTIL STRUCTURE BREAK IN OPPOSITE DIRECTION.",
+          "confidence": 0.961
+        }
+      ]
+    }
+  ]
+}

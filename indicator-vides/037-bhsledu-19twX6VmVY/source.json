@@ -1,0 +1,24 @@
+{
+  "index": 37,
+  "creator": "bhsledu",
+  "url": "https://www.facebook.com/share/v/19twX6VmVY/",
+  "group": "8:39 AM (8)",
+  "directory": "037-bhsledu-19twX6VmVY",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T12:55:50.506719+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 5865947,
+    "sha256": "5c36ccec3318214ccc8ea11aff92e94f3125f22d7d2a193bbcbed3acca7f8322",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T12:55:55.176402+00:00"
+  },
+  "title": "Fourth Touch. Still Support? | Price Action",
+  "video_id": "1835669880901079",
+  "duration": 127.221,
+  "resolved_url": "https://m.facebook.com/watch/?v=1835669880901079&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.241892+00:00",
+  "review_method": "manual synthesis of complete machine transcript, page caption, and timestamped visible text"
+}

@@ -1,0 +1,1597 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Real YoForex Zero",
+          "confidence": 0.8607
+        },
+        {
+          "text": "e",
+          "confidence": 0.5731
+        },
+        {
+          "text": "eee",
+          "confidence": 0.7155
+        },
+        {
+          "text": "eee",
+          "confidence": 0.7769
+        },
+        {
+          "text": "44,581.62 USD ~",
+          "confidence": 0.6688
+        },
+        {
+          "text": "Q",
+          "confidence": 0.81
+        },
+        {
+          "text": "eee",
+          "confidence": 0.5755
+        },
+        {
+          "text": "Om +",
+          "confidence": 0.7704
+        },
+        {
+          "text": "th D",
+          "confidence": 0.8566
+        },
+        {
+          "text": "S",
+          "confidence": 0.7361
+        },
+        {
+          "text": "Save",
+          "confidence": 0.9643
+        },
+        {
+          "text": "O",
+          "confidence": 0.6167
+        },
+        {
+          "text": "Save",
+          "confidence": 0.9653
+        },
+        {
+          "text": "IS Dollar - 5 -",
+          "confidence": 0.6291
+        },
+        {
+          "text": "4,212.500",
+          "confidence": 0.9089
+        },
+        {
+          "text": "L4,187.873 €4,190.258 -0.250 (-0.01%)",
+          "confidence": 0.9017
+        },
+        {
+          "text": "4,210.000",
+          "confidence": 0.9197
+        },
+        {
+          "text": "4,207.500",
+          "confidence": 0.9256
+        },
+        {
+          "text": "4,205.000",
+          "confidence": 0.9218
+        },
+        {
+          "text": "4,200.000",
+          "confidence": 0.908
+        },
+        {
+          "text": "TP",
+          "confidence": 0.9532
+        },
+        {
+          "text": "4,187.500",
+          "confidence": 0.8963
+        },
+        {
+          "text": "4,185.000",
+          "confidence": 0.9007
+        },
+        {
+          "text": "4,182.500",
+          "confidence": 0.8895
+        },
+        {
+          "text": "4,180.000",
+          "confidence": 0.9225
+        },
+        {
+          "text": "il",
+          "confidence": 0.6611
+        },
+        {
+          "text": "4.177.500",
+          "confidence": 0.9482
+        },
+        {
+          "text": "DO",
+          "confidence": 0.575
+        },
+        {
+          "text": "15:30",
+          "confidence": 0.9657
+        },
+        {
+          "text": "16:00",
+          "confidence": 0.9688
+        },
+        {
+          "text": "16:30",
+          "confidence": 0.9673
+        },
+        {
+          "text": "17:00",
+          "confidence": 0.9648
+        },
+        {
+          "text": "17:30",
+          "confidence": 0.9687
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.9691
+        },
+        {
+          "text": "18:30",
+          "confidence": 0.9659
+        },
+        {
+          "text": "19:00",
+          "confidence": 0.9685
+        },
+        {
+          "text": "19:30 ©)",
+          "confidence": 0.8325
+        },
+        {
+          "text": "17:58:10 UTC+5:30",
+          "confidence": 0.9236
+        },
+        {
+          "text": "auto",
+          "confidence": 0.9673
+        },
+        {
+          "text": ".",
+          "confidence": 0.7981
+        },
+        {
+          "text": "Closed",
+          "confidence": 0.9566
+        },
+        {
+          "text": "8",
+          "confidence": 0.9547
+        },
+        {
+          "text": "nS",
+          "confidence": 0.8029
+        },
+        {
+          "text": "44,581.62 USD Margin: USD -",
+          "confidence": 0.912
+        }
+      ]
+    },
+    {
+      "seconds": 2.45,
+      "frame": "01-0002.45s.jpg",
+      "lines": [
+        {
+          "text": "Real YoForex Zero",
+          "confidence": 0.8852
+        },
+        {
+          "text": "eee",
+          "confidence": 0.7714
+        },
+        {
+          "text": "Q",
+          "confidence": 0.6747
+        },
+        {
+          "text": "eee",
+          "confidence": 0.6452
+        },
+        {
+          "text": "eee",
+          "confidence": 0.6626
+        },
+        {
+          "text": "44,381.25 USD ~",
+          "confidence": 0.7621
+        },
+        {
+          "text": "Om +",
+          "confidence": 0.7945
+        },
+        {
+          "text": ">",
+          "confidence": 0.7438
+        },
+        {
+          "text": "Save",
+          "confidence": 0.966
+        },
+        {
+          "text": "th D v",
+          "confidence": 0.8382
+        },
+        {
+          "text": "&",
+          "confidence": 0.6096
+        },
+        {
+          "text": "O",
+          "confidence": 0.6627
+        },
+        {
+          "text": "Save",
+          "confidence": 0.961
+        },
+        {
+          "text": "206",
+          "confidence": 0.7082
+        },
+        {
+          "text": "Dollar - 5 -",
+          "confidence": 0.6218
+        },
+        {
+          "text": "L4,187.873 €4,190.181 -0.327 (-0.01%)",
+          "confidence": 0.8955
+        },
+        {
+          "text": "4,208,000",
+          "confidence": 0.7175
+        },
+        {
+          "text": "4,204.000",
+          "confidence": 0.9025
+        },
+        {
+          "text": "4,200.000",
+          "confidence": 0.9286
+        },
+        {
+          "text": "4,196.000",
+          "confidence": 0.889
+        },
+        {
+          "text": "USD | X",
+          "confidence": 0.8139
+        },
+        {
+          "text": "|",
+          "confidence": 0.8337
+        },
+        {
+          "text": "i",
+          "confidence": 0.7291
+        },
+        {
+          "text": "4,180.000",
+          "confidence": 0.8976
+        },
+        {
+          "text": "4,176.000",
+          "confidence": 0.9088
+        },
+        {
+          "text": "15:30",
+          "confidence": 0.966
+        },
+        {
+          "text": "16:00",
+          "confidence": 0.969
+        },
+        {
+          "text": "16:30",
+          "confidence": 0.9687
+        },
+        {
+          "text": "17:00",
+          "confidence": 0.9639
+        },
+        {
+          "text": "17:30",
+          "confidence": 0.9685
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.9688
+        },
+        {
+          "text": "18:30",
+          "confidence": 0.9689
+        },
+        {
+          "text": "19:00",
+          "confidence": 0.9688
+        },
+        {
+          "text": "19:30 ©)",
+          "confidence": 0.7988
+        },
+        {
+          "text": "17:58:26 UTC+5:30",
+          "confidence": 0.9233
+        },
+        {
+          "text": "auto",
+          "confidence": 0.9662
+        },
+        {
+          "text": "Closed",
+          "confidence": 0.9525
+        },
+        {
+          "text": ".",
+          "confidence": 0.7981
+        },
+        {
+          "text": "ng",
+          "confidence": 0.9645
+        },
+        {
+          "text": "8",
+          "confidence": 0.8356
+        },
+        {
+          "text": "pe",
+          "confidence": 0.9695
+        },
+        {
+          "text": "Open price",
+          "confidence": 0.9687
+        },
+        {
+          "text": "Curren",
+          "confidence": 0.9667
+        },
+        {
+          "text": "P/L, USD",
+          "confidence": 0.9294
+        },
+        {
+          "text": "Buy",
+          "confidence": 0.9624
+        },
+        {
+          "text": "90.166",
+          "confidence": 0.9616
+        },
+        {
+          "text": "4,18",
+          "confidence": 0.953
+        },
+        {
+          "text": "-23.40",
+          "confidence": 0.9049
+        },
+        {
+          "text": "@",
+          "confidence": 0.7508
+        },
+        {
+          "text": "9.064",
+          "confidence": 0.6356
+        },
+        {
+          "text": "4,18",
+          "confidence": 0.9432
+        },
+        {
+          "text": "-12.79",
+          "confidence": 0.8904
+        },
+        {
+          "text": "4,18",
+          "confidence": 0.963
+        },
+        {
+          "text": "+13.10",
+          "confidence": 0.7646
+        },
+        {
+          "text": "@",
+          "confidence": 0.6524
+        },
+        {
+          "text": "Hate",
+          "confidence": 0.5704
+        },
+        {
+          "text": "4.18",
+          "confidence": 0.9476
+        },
+        {
+          "text": "®",
+          "confidence": 0.7458
+        },
+        {
+          "text": "44,581.62 USD Total P/L,USD: -200.37",
+          "confidence": 0.8866
+        },
+        {
+          "text": "Close all",
+          "confidence": 0.9553
+        }
+      ]
+    },
+    {
+      "seconds": 4.9,
+      "frame": "02-0004.90s.jpg",
+      "lines": [
+        {
+          "text": "Real YoForex Zero",
+          "confidence": 0.8772
+        },
+        {
+          "text": "eee",
+          "confidence": 0.7714
+        },
+        {
+          "text": "Q",
+          "confidence": 0.6747
+        },
+        {
+          "text": "eee",
+          "confidence": 0.6452
+        },
+        {
+          "text": "eee",
+          "confidence": 0.6626
+        },
+        {
+          "text": "45,011.81 USD ~",
+          "confidence": 0.888
+        },
+        {
+          "text": "Om +",
+          "confidence": 0.7696
+        },
+        {
+          "text": ">",
+          "confidence": 0.7438
+        },
+        {
+          "text": "Save",
+          "confidence": 0.9653
+        },
+        {
+          "text": "th D v",
+          "confidence": 0.8049
+        },
+        {
+          "text": "&",
+          "confidence": 0.6096
+        },
+        {
+          "text": "O",
+          "confidence": 0.637
+        },
+        {
+          "text": "Save",
+          "confidence": 0.961
+        },
+        {
+          "text": "+431",
+          "confidence": 0.7079
+        },
+        {
+          "text": "4,215.000",
+          "confidence": 0.9044
+        },
+        {
+          "text": "Dollar",
+          "confidence": 0.7763
+        },
+        {
+          "text": "L4,187.873 +0.232 (+0.01%)",
+          "confidence": 0.9213
+        },
+        {
+          "text": "4,210.000",
+          "confidence": 0.9173
+        },
+        {
+          "text": "4,207.500",
+          "confidence": 0.8542
+        },
+        {
+          "text": "4,205.000",
+          "confidence": 0.9052
+        },
+        {
+          "text": "4,202.500",
+          "confidence": 0.9069
+        },
+        {
+          "text": "4,200.000",
+          "confidence": 0.9126
+        },
+        {
+          "text": "4,197.500",
+          "confidence": 0.9052
+        },
+        {
+          "text": "4,192.500",
+          "confidence": 0.8998
+        },
+        {
+          "text": "|",
+          "confidence": 0.6272
+        },
+        {
+          "text": "15:30",
+          "confidence": 0.9685
+        },
+        {
+          "text": "16:00",
+          "confidence": 0.9697
+        },
+        {
+          "text": "16:30",
+          "confidence": 0.9522
+        },
+        {
+          "text": "17:00",
+          "confidence": 0.9685
+        },
+        {
+          "text": "17:30",
+          "confidence": 0.9631
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.9673
+        },
+        {
+          "text": "18:30",
+          "confidence": 0.969
+        },
+        {
+          "text": "19:00",
+          "confidence": 0.9688
+        },
+        {
+          "text": "17:59:03 UTC+5:30",
+          "confidence": 0.9254
+        },
+        {
+          "text": "auto",
+          "confidence": 0.9665
+        },
+        {
+          "text": "Closed",
+          "confidence": 0.9562
+        },
+        {
+          "text": ".",
+          "confidence": 0.7981
+        },
+        {
+          "text": "ng",
+          "confidence": 0.9636
+        },
+        {
+          "text": "8",
+          "confidence": 0.8396
+        },
+        {
+          "text": "pe",
+          "confidence": 0.9695
+        },
+        {
+          "text": "Open price",
+          "confidence": 0.9689
+        },
+        {
+          "text": "Curren",
+          "confidence": 0.9659
+        },
+        {
+          "text": "P/L, USD",
+          "confidence": 0.938
+        },
+        {
+          "text": "Buy",
+          "confidence": 0.967
+        },
+        {
+          "text": "90.166",
+          "confidence": 0.9658
+        },
+        {
+          "text": "4,19",
+          "confidence": 0.6697
+        },
+        {
+          "text": "@",
+          "confidence": 0.715
+        },
+        {
+          "text": "py",
+          "confidence": 0.6609
+        },
+        {
+          "text": "0.064",
+          "confidence": 0.8751
+        },
+        {
+          "text": "4,19",
+          "confidence": 0.8261
+        },
+        {
+          "text": "+45.34",
+          "confidence": 0.7604
+        },
+        {
+          "text": "815",
+          "confidence": 0.9596
+        },
+        {
+          "text": "4,19",
+          "confidence": 0.9065
+        },
+        {
+          "text": "+71.24",
+          "confidence": 0.7876
+        },
+        {
+          "text": "@",
+          "confidence": 0.6389
+        },
+        {
+          "text": "190.027",
+          "confidence": 0.9075
+        },
+        {
+          "text": "4.19",
+          "confidence": 0.9216
+        },
+        {
+          "text": "+96.49",
+          "confidence": 0.9123
+        },
+        {
+          "text": "®",
+          "confidence": 0.7577
+        },
+        {
+          "text": "<>",
+          "confidence": 0.8036
+        },
+        {
+          "text": "44,581.62 USD Total P/L, USD: +430.19",
+          "confidence": 0.8442
+        },
+        {
+          "text": "Close all",
+          "confidence": 0.9507
+        }
+      ]
+    },
+    {
+      "seconds": 7.36,
+      "frame": "03-0007.36s.jpg",
+      "lines": [
+        {
+          "text": "Real YoForex Zero",
+          "confidence": 0.9019
+        },
+        {
+          "text": "e",
+          "confidence": 0.5777
+        },
+        {
+          "text": "EUR:",
+          "confidence": 0.8968
+        },
+        {
+          "text": "eee",
+          "confidence": 0.7887
+        },
+        {
+          "text": "eee",
+          "confidence": 0.7707
+        },
+        {
+          "text": "+",
+          "confidence": 0.9595
+        },
+        {
+          "text": "46,574.09 USD ~",
+          "confidence": 0.9286
+        },
+        {
+          "text": "eee",
+          "confidence": 0.6371
+        },
+        {
+          "text": "Om",
+          "confidence": 0.7465
+        },
+        {
+          "text": "th D",
+          "confidence": 0.8395
+        },
+        {
+          "text": "v",
+          "confidence": 0.6715
+        },
+        {
+          "text": "S",
+          "confidence": 0.6296
+        },
+        {
+          "text": "Save",
+          "confidence": 0.9686
+        },
+        {
+          "text": "0",
+          "confidence": 0.6748
+        },
+        {
+          "text": "Save",
+          "confidence": 0.9671
+        },
+        {
+          "text": "(6)",
+          "confidence": 0.6388
+        },
+        {
+          "text": "Dollar -",
+          "confidence": 0.7052
+        },
+        {
+          "text": "4,215.000",
+          "confidence": 0.9009
+        },
+        {
+          "text": "L4,187.873 €4,192.125 +1.617 (+0.04%)",
+          "confidence": 0.9001
+        },
+        {
+          "text": "4,210.000",
+          "confidence": 0.9207
+        },
+        {
+          "text": "4,207.500",
+          "confidence": 0.894
+        },
+        {
+          "text": "4,205.000",
+          "confidence": 0.9293
+        },
+        {
+          "text": "4,202.500",
+          "confidence": 0.9235
+        },
+        {
+          "text": "4,200.000",
+          "confidence": 0.9177
+        },
+        {
+          "text": "4,197.500",
+          "confidence": 0.899
+        },
+        {
+          "text": "4,195,000",
+          "confidence": 0.7041
+        },
+        {
+          "text": "00",
+          "confidence": 0.9378
+        },
+        {
+          "text": "15:30",
+          "confidence": 0.9685
+        },
+        {
+          "text": "16:00",
+          "confidence": 0.9684
+        },
+        {
+          "text": "16:30",
+          "confidence": 0.9692
+        },
+        {
+          "text": "17:00",
+          "confidence": 0.9561
+        },
+        {
+          "text": "17:30",
+          "confidence": 0.9674
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.9688
+        },
+        {
+          "text": "18:30",
+          "confidence": 0.9699
+        },
+        {
+          "text": "19:00",
+          "confidence": 0.9673
+        },
+        {
+          "text": "©",
+          "confidence": 0.8282
+        },
+        {
+          "text": "T",
+          "confidence": 0.9251
+        },
+        {
+          "text": "17:59:40 UTC+5:30",
+          "confidence": 0.9288
+        },
+        {
+          "text": "auto",
+          "confidence": 0.9659
+        },
+        {
+          "text": ".",
+          "confidence": 0.8011
+        },
+        {
+          "text": "ng",
+          "confidence": 0.9639
+        },
+        {
+          "text": "Closed",
+          "confidence": 0.9642
+        },
+        {
+          "text": "8",
+          "confidence": 0.8325
+        },
+        {
+          "text": "pe",
+          "confidence": 0.9698
+        },
+        {
+          "text": "Open price",
+          "confidence": 0.9662
+        },
+        {
+          "text": "Curren",
+          "confidence": 0.9691
+        },
+        {
+          "text": "P/L, USD",
+          "confidence": 0.8591
+        },
+        {
+          "text": "Buy",
+          "confidence": 0.9673
+        },
+        {
+          "text": "90.166",
+          "confidence": 0.9617
+        },
+        {
+          "text": "4,19",
+          "confidence": 0.8113
+        },
+        {
+          "text": "+178.78",
+          "confidence": 0.9082
+        },
+        {
+          "text": "@",
+          "confidence": 0.6707
+        },
+        {
+          "text": "9.064",
+          "confidence": 0.6223
+        },
+        {
+          "text": "4,19",
+          "confidence": 0.6807
+        },
+        {
+          "text": "+189.38",
+          "confidence": 0.8649
+        },
+        {
+          "text": "@",
+          "confidence": 0.5713
+        },
+        {
+          "text": "<",
+          "confidence": 0.7914
+        },
+        {
+          "text": "4,19",
+          "confidence": 0.9025
+        },
+        {
+          "text": "+215.28",
+          "confidence": 0.7122
+        },
+        {
+          "text": "@",
+          "confidence": 0.7552
+        },
+        {
+          "text": "90.027",
+          "confidence": 0.9626
+        },
+        {
+          "text": "4.19",
+          "confidence": 0.947
+        },
+        {
+          "text": "+379.03",
+          "confidence": 0.8299
+        },
+        {
+          "text": "®",
+          "confidence": 0.6642
+        },
+        {
+          "text": "Total P/L, USD: +1,992.47",
+          "confidence": 0.9138
+        },
+        {
+          "text": "Close all",
+          "confidence": 0.9517
+        }
+      ]
+    },
+    {
+      "seconds": 9.81,
+      "frame": "04-0009.81s.jpg",
+      "lines": [
+        {
+          "text": "Real YoForex Zero",
+          "confidence": 0.8868
+        },
+        {
+          "text": "eee",
+          "confidence": 0.7707
+        },
+        {
+          "text": "eee",
+          "confidence": 0.6371
+        },
+        {
+          "text": "eee",
+          "confidence": 0.7887
+        },
+        {
+          "text": "62,193.51 USD ~",
+          "confidence": 0.9016
+        }
+      ]
+    },
+    {
+      "seconds": 12.26,
+      "frame": "05-0012.26s.jpg",
+      "lines": [
+        {
+          "text": "Real YoForex Zero",
+          "confidence": 0.8905
+        },
+        {
+          "text": "eee",
+          "confidence": 0.7948
+        },
+        {
+          "text": "eee",
+          "confidence": 0.7725
+        },
+        {
+          "text": "& EUR,",
+          "confidence": 0.6319
+        },
+        {
+          "text": "63,808.80 USD ~",
+          "confidence": 0.926
+        },
+        {
+          "text": "ral",
+          "confidence": 0.6124
+        },
+        {
+          "text": "eee",
+          "confidence": 0.6582
+        },
+        {
+          "text": "@",
+          "confidence": 0.7597
+        },
+        {
+          "text": "oo",
+          "confidence": 0.6778
+        },
+        {
+          "text": "Save",
+          "confidence": 0.968
+        },
+        {
+          "text": "oo",
+          "confidence": 0.7607
+        },
+        {
+          "text": "44",
+          "confidence": 0.6151
+        },
+        {
+          "text": "Save",
+          "confidence": 0.9662
+        },
+        {
+          "text": "@ XAU/USD",
+          "confidence": 0.7989
+        },
+        {
+          "text": "4,217.500",
+          "confidence": 0.9052
+        },
+        {
+          "text": "Regular form",
+          "confidence": 0.9228
+        },
+        {
+          "text": "6 €4,207.424 +14.113",
+          "confidence": 0.8438
+        },
+        {
+          "text": "+0.34",
+          "confidence": 0.9051
+        },
+        {
+          "text": "4,215.000",
+          "confidence": 0.9249
+        },
+        {
+          "text": "4,212.500",
+          "confidence": 0.9017
+        },
+        {
+          "text": "4,210.000",
+          "confidence": 0.9238
+        },
+        {
+          "text": "31%",
+          "confidence": 0.9658
+        },
+        {
+          "text": "Market",
+          "confidence": 0.9613
+        },
+        {
+          "text": "4,205.000",
+          "confidence": 0.907
+        },
+        {
+          "text": "Volume",
+          "confidence": 0.9586
+        },
+        {
+          "text": "4,202.500",
+          "confidence": 0.9212
+        },
+        {
+          "text": "1.04",
+          "confidence": 0.9597
+        },
+        {
+          "text": "4,200.000",
+          "confidence": 0.925
+        },
+        {
+          "text": "Take Profit",
+          "confidence": 0.9677
+        },
+        {
+          "text": "4,197.500",
+          "confidence": 0.9275
+        },
+        {
+          "text": "4,195.000",
+          "confidence": 0.9096
+        },
+        {
+          "text": "Stop Loss",
+          "confidence": 0.9681
+        },
+        {
+          "text": "|",
+          "confidence": 0.64
+        },
+        {
+          "text": "USD",
+          "confidence": 0.9664
+        },
+        {
+          "text": "x",
+          "confidence": 0.9453
+        },
+        {
+          "text": "Close all positions at the market",
+          "confidence": 0.9656
+        },
+        {
+          "text": "|",
+          "confidence": 0.7646
+        },
+        {
+          "text": "prices?",
+          "confidence": 0.9616
+        },
+        {
+          "text": "17:00",
+          "confidence": 0.9679
+        },
+        {
+          "text": "17:3",
+          "confidence": 0.9633
+        },
+        {
+          "text": "@ 7",
+          "confidence": 0.8316
+        },
+        {
+          "text": "+19,227.18",
+          "confidence": 0.8298
+        },
+        {
+          "text": "Close all profitable 7",
+          "confidence": 0.9527
+        },
+        {
+          "text": "+19,227.18",
+          "confidence": 0.9034
+        },
+        {
+          "text": "Close all losing",
+          "confidence": 0.9397
+        },
+        {
+          "text": "lose all Buy 7",
+          "confidence": 0.9401
+        },
+        {
+          "text": "+19,227.18",
+          "confidence": 0.8893
+        },
+        {
+          "text": "1.04",
+          "confidence": 0.96
+        },
+        {
+          "text": "ncel",
+          "confidence": 0.8944
+        },
+        {
+          "text": "5D: +19,227.18",
+          "confidence": 0.7973
+        },
+        {
+          "text": "Close all v",
+          "confidence": 0.8229
+        }
+      ]
+    },
+    {
+      "seconds": 14.71,
+      "frame": "06-0014.71s.jpg",
+      "lines": [
+        {
+          "text": "EUR",
+          "confidence": 0.6252
+        },
+        {
+          "text": "4",
+          "confidence": 0.7938
+        },
+        {
+          "text": "63,806.55 USD ~",
+          "confidence": 0.8903
+        },
+        {
+          "text": "eee",
+          "confidence": 0.6543
+        },
+        {
+          "text": "oo",
+          "confidence": 0.8176
+        },
+        {
+          "text": "Save",
+          "confidence": 0.9609
+        },
+        {
+          "text": "00",
+          "confidence": 0.7826
+        },
+        {
+          "text": "44",
+          "confidence": 0.784
+        },
+        {
+          "text": "O",
+          "confidence": 0.6328
+        },
+        {
+          "text": "@ xAU/USD",
+          "confidence": 0.6886
+        },
+        {
+          "text": "Regular form",
+          "confidence": 0.9626
+        },
+        {
+          "text": "422",
+          "confidence": 0.6738
+        },
+        {
+          "text": "4.111",
+          "confidence": 0.9587
+        },
+        {
+          "text": "4,215.000",
+          "confidence": 0.9276
+        },
+        {
+          "text": "4,212.500",
+          "confidence": 0.9208
+        },
+        {
+          "text": "4,210.000",
+          "confidence": 0.9242
+        },
+        {
+          "text": "214",
+          "confidence": 0.5707
+        },
+        {
+          "text": "Market",
+          "confidence": 0.969
+        },
+        {
+          "text": "4,205.000",
+          "confidence": 0.9244
+        },
+        {
+          "text": "Volume",
+          "confidence": 0.9534
+        },
+        {
+          "text": "4,202.500",
+          "confidence": 0.9263
+        },
+        {
+          "text": "1.04",
+          "confidence": 0.963
+        },
+        {
+          "text": "4,200.000",
+          "confidence": 0.92
+        },
+        {
+          "text": "Take Profit",
+          "confidence": 0.968
+        },
+        {
+          "text": "4,197.500",
+          "confidence": 0.9298
+        },
+        {
+          "text": "4,195.000",
+          "confidence": 0.9041
+        },
+        {
+          "text": "Stop Loss",
+          "confidence": 0.9583
+        },
+        {
+          "text": "“",
+          "confidence": 0.664
+        },
+        {
+          "text": "SL",
+          "confidence": 0.908
+        },
+        {
+          "text": "Close all positions at the market",
+          "confidence": 0.9662
+        },
+        {
+          "text": "prices?",
+          "confidence": 0.9671
+        },
+        {
+          "text": "16:30",
+          "confidence": 0.9641
+        },
+        {
+          "text": "17:00",
+          "confidence": 0.9689
+        },
+        {
+          "text": "17",
+          "confidence": 0.9662
+        },
+        {
+          "text": "@ Closeall 7",
+          "confidence": 0.805
+        },
+        {
+          "text": "+19,224.93",
+          "confidence": 0.9117
+        },
+        {
+          "text": "+19,224.93",
+          "confidence": 0.917
+        },
+        {
+          "text": "Close all profitable 7",
+          "confidence": 0.9297
+        },
+        {
+          "text": "lose a",
+          "confidence": 0.9561
+        },
+        {
+          "text": "sing",
+          "confidence": 0.9697
+        },
+        {
+          "text": "+19,224.93",
+          "confidence": 0.9025
+        },
+        {
+          "text": "all Buy 7",
+          "confidence": 0.9541
+        },
+        {
+          "text": "1.04",
+          "confidence": 0.9508
+        },
+        {
+          "text": "=",
+          "confidence": 0.6972
+        },
+        {
+          "text": "ncel",
+          "confidence": 0.9133
+        },
+        {
+          "text": "ex",
+          "confidence": 0.6586
+        },
+        {
+          "text": "=",
+          "confidence": 0.8311
+        },
+        {
+          "text": "+19,224.93",
+          "confidence": 0.8801
+        },
+        {
+          "text": "Close all v",
+          "confidence": 0.6964
+        }
+      ]
+    },
+    {
+      "seconds": 17.17,
+      "frame": "07-0017.17s.jpg",
+      "lines": [
+        {
+          "text": "nea",
+          "confidence": 0.584
+        },
+        {
+          "text": "Q",
+          "confidence": 0.6522
+        },
+        {
+          "text": "eee",
+          "confidence": 0.5859
+        },
+        {
+          "text": "eee",
+          "confidence": 0.7385
+        },
+        {
+          "text": "@",
+          "confidence": 0.68
+        },
+        {
+          "text": "EUR,",
+          "confidence": 0.8567
+        },
+        {
+          "text": "63,806.55 USD ~",
+          "confidence": 0.9263
+        },
+        {
+          "text": "O",
+          "confidence": 0.6883
+        },
+        {
+          "text": "Save",
+          "confidence": 0.9625
+        },
+        {
+          "text": "Save",
+          "confidence": 0.9679
+        },
+        {
+          "text": "+19 @ xAU/USD",
+          "confidence": 0.677
+        },
+        {
+          "text": "4,217,500",
+          "confidence": 0.5799
+        },
+        {
+          "text": "+14",
+          "confidence": 0.9539
+        },
+        {
+          "text": "11 (+",
+          "confidence": 0.8994
+        },
+        {
+          "text": "0.34",
+          "confidence": 0.9586
+        },
+        {
+          "text": "Regular form",
+          "confidence": 0.9421
+        },
+        {
+          "text": "4,215.000",
+          "confidence": 0.9087
+        },
+        {
+          "text": "4,212.500",
+          "confidence": 0.9275
+        },
+        {
+          "text": "4,210.000",
+          "confidence": 0.9285
+        },
+        {
+          "text": "31%",
+          "confidence": 0.9646
+        },
+        {
+          "text": "Market",
+          "confidence": 0.957
+        },
+        {
+          "text": "4,205.000",
+          "confidence": 0.9169
+        },
+        {
+          "text": "Volume",
+          "confidence": 0.9599
+        },
+        {
+          "text": "4,202.500",
+          "confidence": 0.9235
+        },
+        {
+          "text": "1.04",
+          "confidence": 0.9639
+        },
+        {
+          "text": "4,200.000",
+          "confidence": 0.9178
+        },
+        {
+          "text": "Take Profit",
+          "confidence": 0.968
+        },
+        {
+          "text": "4,197.500",
+          "confidence": 0.9135
+        },
+        {
+          "text": "4,195,000",
+          "confidence": 0.8475
+        },
+        {
+          "text": "Stop Loss",
+          "confidence": 0.9675
+        },
+        {
+          "text": "Close all positions at the market",
+          "confidence": 0.9652
+        },
+        {
+          "text": "6:30",
+          "confidence": 0.9278
+        },
+        {
+          "text": "17:00",
+          "confidence": 0.9658
+        },
+        {
+          "text": "17:3",
+          "confidence": 0.9559
+        },
+        {
+          "text": "prices?",
+          "confidence": 0.9643
+        },
+        {
+          "text": "Cy",
+          "confidence": 0.6941
+        },
+        {
+          "text": "@ 7",
+          "confidence": 0.9003
+        },
+        {
+          "text": "+19,224.93",
+          "confidence": 0.8895
+        },
+        {
+          "text": "Close all profitable 7",
+          "confidence": 0.9399
+        },
+        {
+          "text": "+19,224.93",
+          "confidence": 0.8178
+        },
+        {
+          "text": "ose all losing",
+          "confidence": 0.8819
+        },
+        {
+          "text": "lose all Buy 7",
+          "confidence": 0.9035
+        },
+        {
+          "text": "+19,224.93",
+          "confidence": 0.9186
+        },
+        {
+          "text": "1.04",
+          "confidence": 0.9602
+        },
+        {
+          "text": "=",
+          "confidence": 0.7494
+        },
+        {
+          "text": "ncel",
+          "confidence": 0.7946
+        },
+        {
+          "text": "=",
+          "confidence": 0.6956
+        },
+        {
+          "text": ">",
+          "confidence": 0.5546
+        },
+        {
+          "text": "Close all v",
+          "confidence": 0.9266
+        }
+      ]
+    }
+  ]
+}

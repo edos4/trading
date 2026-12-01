@@ -1,0 +1,867 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "ow to build",
+          "confidence": 0.9629
+        },
+        {
+          "text": "ia",
+          "confidence": 0.5959
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6089
+        },
+        {
+          "text": "|",
+          "confidence": 0.9313
+        },
+        {
+          "text": "\\\\",
+          "confidence": 0.9116
+        }
+      ]
+    },
+    {
+      "seconds": 5.88,
+      "frame": "01-0005.88s.jpg",
+      "lines": [
+        {
+          "text": "BRIDGEWATER",
+          "confidence": 0.9004
+        },
+        {
+          "text": "4% BRIGADE",
+          "confidence": 0.9563
+        },
+        {
+          "text": "| CAMPBELL",
+          "confidence": 0.9353
+        },
+        {
+          "text": "& COMPANY",
+          "confidence": 0.9219
+        },
+        {
+          "text": "|",
+          "confidence": 0.8406
+        },
+        {
+          "text": "CITADEL",
+          "confidence": 0.9368
+        },
+        {
+          "text": "&Co",
+          "confidence": 0.6499
+        },
+        {
+          "text": "Ns",
+          "confidence": 0.6671
+        },
+        {
+          "text": "EISNERAMPER",
+          "confidence": 0.9207
+        },
+        {
+          "text": "DIFESA",
+          "confidence": 0.9077
+        },
+        {
+          "text": "—",
+          "confidence": 0.8137
+        },
+        {
+          "text": "Part",
+          "confidence": 0.9643
+        },
+        {
+          "text": "(a) GoldenTree",
+          "confidence": 0.6996
+        },
+        {
+          "text": "Goldman",
+          "confidence": 0.9685
+        },
+        {
+          "text": "4",
+          "confidence": 0.9401
+        },
+        {
+          "text": "funds spend",
+          "confidence": 0.9419
+        },
+        {
+          "text": "of dollars a year",
+          "confidence": 0.9054
+        }
+      ]
+    },
+    {
+      "seconds": 11.75,
+      "frame": "02-0011.75s.jpg",
+      "lines": [
+        {
+          "text": "Self-improving loop - overnight run",
+          "confidence": 0.9214
+        },
+        {
+          "text": "Running",
+          "confidence": 0.9623
+        },
+        {
+          "text": "Research",
+          "confidence": 0.9684
+        },
+        {
+          "text": "Generation",
+          "confidence": 0.9693
+        },
+        {
+          "text": "Code rewrites",
+          "confidence": 0.9689
+        },
+        {
+          "text": "Best Sharpe",
+          "confidence": 0.9652
+        },
+        {
+          "text": "Last result",
+          "confidence": 0.9489
+        },
+        {
+          "text": "4",
+          "confidence": 0.9632
+        },
+        {
+          "text": "1.77",
+          "confidence": 0.9557
+        },
+        {
+          "text": "+13.5%",
+          "confidence": 0.901
+        },
+        {
+          "text": "Code",
+          "confidence": 0.9587
+        },
+        {
+          "text": "Deploy",
+          "confidence": 0.9677
+        },
+        {
+          "text": "Lost money > rewrite",
+          "confidence": 0.9333
+        },
+        {
+          "text": "@ Profitable @ Best so far",
+          "confidence": 0.8706
+        },
+        {
+          "text": "GENERATION",
+          "confidence": 0.9646
+        },
+        {
+          "text": "11",
+          "confidence": 0.962
+        },
+        {
+          "text": "Rewrite",
+          "confidence": 0.9694
+        },
+        {
+          "text": "running...",
+          "confidence": 0.9632
+        },
+        {
+          "text": "Backtest",
+          "confidence": 0.9297
+        },
+        {
+          "text": "1",
+          "confidence": 0.6968
+        },
+        {
+          "text": "ee",
+          "confidence": 0.8628
+        },
+        {
+          "text": "Autopsy",
+          "confidence": 0.9551
+        },
+        {
+          "text": "aeneration >",
+          "confidence": 0.7788
+        },
+        {
+          "text": "+5",
+          "confidence": 0.8297
+        },
+        {
+          "text": "tune Lookback 14+12",
+          "confidence": 0.8868
+        },
+        {
+          "text": "7% v keep",
+          "confidence": 0.9317
+        },
+        {
+          "text": "-2",
+          "confidence": 0.9213
+        },
+        {
+          "text": "xX",
+          "confidence": 0.6115
+        },
+        {
+          "text": "size = risk / atr_pct",
+          "confidence": 0.9444
+        },
+        {
+          "text": "+1",
+          "confidence": 0.9431
+        },
+        {
+          "text": "v keep",
+          "confidence": 0.8752
+        },
+        {
+          "text": "widen trail",
+          "confidence": 0.9459
+        },
+        {
+          "text": "+11.8% v keep",
+          "confidence": 0.9315
+        },
+        {
+          "text": "promote candidate to paper",
+          "confidence": 0.9645
+        },
+        {
+          "text": "+7.0% v keep",
+          "confidence": 0.8909
+        },
+        {
+          "text": "tune Lookh=",
+          "confidence": 0.8026
+        },
+        {
+          "text": "+6.6% v keep",
+          "confidence": 0.9352
+        },
+        {
+          "text": "widen",
+          "confidence": 0.9623
+        },
+        {
+          "text": "_",
+          "confidence": 0.5564
+        },
+        {
+          "text": "‘ale",
+          "confidence": 0.7683
+        },
+        {
+          "text": "Urns thatentire cy",
+          "confidence": 0.8863
+        },
+        {
+          "text": "loop",
+          "confidence": 0.9515
+        }
+      ]
+    },
+    {
+      "seconds": 17.63,
+      "frame": "03-0017.63s.jpg",
+      "lines": [
+        {
+          "text": "Five-year stress test",
+          "confidence": 0.9666
+        },
+        {
+          "text": "Passed",
+          "confidence": 0.9647
+        },
+        {
+          "text": "Total return",
+          "confidence": 0.9669
+        },
+        {
+          "text": "Max drawdown",
+          "confidence": 0.9661
+        },
+        {
+          "text": "Sharpe",
+          "confidence": 0.9311
+        },
+        {
+          "text": "vs S&P-like bench",
+          "confidence": 0.9158
+        },
+        {
+          "text": "+112%",
+          "confidence": 0.8357
+        },
+        {
+          "text": "-16.9%",
+          "confidence": 0.9041
+        },
+        {
+          "text": "1.38",
+          "confidence": 0.9418
+        },
+        {
+          "text": "+158 pts",
+          "confidence": 0.9635
+        },
+        {
+          "text": "= Strategy Benchmark",
+          "confidence": 0.7919
+        },
+        {
+          "text": "2022 rate shock",
+          "confidence": 0.9657
+        },
+        {
+          "text": "Banking stress",
+          "confidence": 0.9613
+        },
+        {
+          "text": "Tariff selloff",
+          "confidence": 0.9411
+        },
+        {
+          "text": "1]",
+          "confidence": 0.6202
+        },
+        {
+          "text": "Jv",
+          "confidence": 0.5708
+        },
+        {
+          "text": "pon",
+          "confidence": 0.5692
+        },
+        {
+          "text": "=",
+          "confidence": 0.8826
+        },
+        {
+          "text": "021",
+          "confidence": 0.6735
+        },
+        {
+          "text": "022",
+          "confidence": 0.9068
+        },
+        {
+          "text": "2023",
+          "confidence": 0.9433
+        },
+        {
+          "text": "2025",
+          "confidence": 0.9353
+        },
+        {
+          "text": "21",
+          "confidence": 0.6518
+        },
+        {
+          "text": "@ Connected to Alpaca - paper account verified",
+          "confidence": 0.9338
+        },
+        {
+          "text": "@",
+          "confidence": 0.8491
+        },
+        {
+          "text": "q",
+          "confidence": 0.8645
+        },
+        {
+          "text": "2",
+          "confidence": 0.6745
+        },
+        {
+          "text": "yCar",
+          "confidence": 0.5785
+        },
+        {
+          "text": "market",
+          "confidence": 0.9533
+        },
+        {
+          "text": "TY",
+          "confidence": 0.6209
+        },
+        {
+          "text": "«",
+          "confidence": 0.8368
+        },
+        {
+          "text": "my",
+          "confidence": 0.6967
+        },
+        {
+          "text": "AS",
+          "confidence": 0.8374
+        },
+        {
+          "text": "N",
+          "confidence": 0.6836
+        }
+      ]
+    },
+    {
+      "seconds": 23.51,
+      "frame": "04-0023.51s.jpg",
+      "lines": [
+        {
+          "text": "@ Loaded 214 trades - 126 losers",
+          "confidence": 0.9319
+        },
+        {
+          "text": "@ Found the 5 worst losses",
+          "confidence": 0.9496
+        },
+        {
+          "text": "Symbol",
+          "confidence": 0.9606
+        },
+        {
+          "text": "Date",
+          "confidence": 0.9667
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9693
+        },
+        {
+          "text": "Context",
+          "confidence": 0.9657
+        },
+        {
+          "text": "P&L",
+          "confidence": 0.9167
+        },
+        {
+          "text": "NVDA",
+          "confidence": 0.8985
+        },
+        {
+          "text": "May 9, 2022",
+          "confidence": 0.9673
+        },
+        {
+          "text": "RSI 28",
+          "confidence": 0.8935
+        },
+        {
+          "text": "Bought as price broke below 200-",
+          "confidence": 0.9514
+        },
+        {
+          "text": "-11.2%",
+          "confidence": 0.8352
+        },
+        {
+          "text": "day",
+          "confidence": 0.9685
+        },
+        {
+          "text": "TSLA",
+          "confidence": 0.9206
+        },
+        {
+          "text": "Sep 26, 2022",
+          "confidence": 0.9646
+        },
+        {
+          "text": "RSI 27",
+          "confidence": 0.8401
+        },
+        {
+          "text": "Entry 2 days before earnings gap",
+          "confidence": 0.9686
+        },
+        {
+          "text": "-9.8%",
+          "confidence": 0.8864
+        },
+        {
+          "text": "AMZN",
+          "confidence": 0.9666
+        },
+        {
+          "text": "Nov 3, 2022",
+          "confidence": 0.9686
+        },
+        {
+          "text": "RSI 29",
+          "confidence": 0.8947
+        },
+        {
+          "text": "-8.7%",
+          "confidence": 0.8786
+        },
+        {
+          "text": "ATR 6.1% - RSI still falling",
+          "confidence": 0.9264
+        },
+        {
+          "text": "AAPL",
+          "confidence": 0.9577
+        },
+        {
+          "text": "RSI 24",
+          "confidence": 0.8246
+        },
+        {
+          "text": "Bank-stre",
+          "confidence": 0.8602
+        },
+        {
+          "text": "-7.9%",
+          "confidence": 0.889
+        },
+        {
+          "text": "Mar 13, 2023",
+          "confidence": 0.9665
+        },
+        {
+          "text": "op slipped",
+          "confidence": 0.8381
+        },
+        {
+          "text": "i",
+          "confidence": 0.8391
+        },
+        {
+          "text": "TSLA",
+          "confidence": 0.9057
+        },
+        {
+          "text": "Apr 3, 2025",
+          "confidence": 0.9586
+        },
+        {
+          "text": "RSI 22",
+          "confidence": 0.8061
+        },
+        {
+          "text": "knife",
+          "confidence": 0.969
+        },
+        {
+          "text": "-12.4%",
+          "confidence": 0.7652
+        },
+        {
+          "text": "Clustering failure modes across all 126 losers...",
+          "confidence": 0.9617
+        },
+        {
+          "text": "q",
+          "confidence": 0.8273
+        },
+        {
+          "text": "|",
+          "confidence": 0.5509
+        },
+        {
+          "text": "<",
+          "confidence": 0.9259
+        },
+        {
+          "text": "t",
+          "confidence": 0.8881
+        },
+        {
+          "text": "d",
+          "confidence": 0.8748
+        },
+        {
+          "text": "he",
+          "confidence": 0.9663
+        },
+        {
+          "text": "Swherethe bot",
+          "confidence": 0.7121
+        },
+        {
+          "text": "we",
+          "confidence": 0.6991
+        },
+        {
+          "text": ">",
+          "confidence": 0.8319
+        },
+        {
+          "text": "4",
+          "confidence": 0.8326
+        },
+        {
+          "text": "wi",
+          "confidence": 0.9311
+        },
+        {
+          "text": "rig",
+          "confidence": 0.6335
+        },
+        {
+          "text": "=",
+          "confidence": 0.6759
+        },
+        {
+          "text": "ar",
+          "confidence": 0.593
+        }
+      ]
+    },
+    {
+      "seconds": 29.39,
+      "frame": "05-0029.39s.jpg",
+      "lines": [
+        {
+          "text": "Looks good. Deploy v2 live, but hard-code the risk rules so the model can never touch",
+          "confidence": 0.9503
+        },
+        {
+          "text": "them.",
+          "confidence": 0.9501
+        },
+        {
+          "text": "Done. I'm writing the limits as frozen constants in a separate risk layer:",
+          "confidence": 0.9357
+        },
+        {
+          "text": "risk_rules.py",
+          "confidence": 0.8548
+        },
+        {
+          "text": "#",
+          "confidence": 0.9213
+        },
+        {
+          "text": "ealed, read-only, outside the model sandbox",
+          "confidence": 0.9527
+        },
+        {
+          "text": "@dataclass(Frozen=True)",
+          "confidence": 0.6893
+        },
+        {
+          "text": "4",
+          "confidence": 0.6126
+        },
+        {
+          "text": "&",
+          "confidence": 0.7563
+        },
+        {
+          "text": "the agentthendeploysit",
+          "confidence": 0.7773
+        },
+        {
+          "text": "live with hardcoded",
+          "confidence": 0.936
+        },
+        {
+          "text": "air",
+          "confidence": 0.6768
+        },
+        {
+          "text": "wor",
+          "confidence": 0.968
+        },
+        {
+          "text": "New",
+          "confidence": 0.9486
+        },
+        {
+          "text": "09 2°",
+          "confidence": 0.7765
+        }
+      ]
+    },
+    {
+      "seconds": 35.26,
+      "frame": "06-0035.26s.jpg",
+      "lines": [
+        {
+          "text": "© 27 failed strategies on disk - 6 failure patterns",
+          "confidence": 0.8878
+        },
+        {
+          "text": "strategies.db failures",
+          "confidence": 0.7571
+        },
+        {
+          "text": "SELECT",
+          "confidence": 0.9322
+        },
+        {
+          "text": "COUNT(*),",
+          "confidence": 0.7272
+        },
+        {
+          "text": "dd) FROM failures GROUP BY patti",
+          "confidence": 0.9475
+        },
+        {
+          "text": "ORDER BY 2 DESC,",
+          "confidence": 0.8853
+        },
+        {
+          "text": "Patte",
+          "confidence": 0.8271
+        },
+        {
+          "text": "Count",
+          "confidence": 0.9339
+        },
+        {
+          "text": "Avg",
+          "confidence": 0.8314
+        },
+        {
+          "text": "Last seen",
+          "confidence": 0.9052
+        },
+        {
+          "text": "Falling-knife entries",
+          "confidence": 0.9309
+        },
+        {
+          "text": "27.",
+          "confidence": 0.9313
+        },
+        {
+          "text": "#35",
+          "confidence": 0.7371
+        },
+        {
+          "text": "Chasing earnings gaps",
+          "confidence": 0.9533
+        },
+        {
+          "text": "19.6",
+          "confidence": 0.8538
+        },
+        {
+          "text": "#28",
+          "confidence": 0.801
+        },
+        {
+          "text": "Whipsaw in range regimes",
+          "confidence": 0.9157
+        },
+        {
+          "text": "#25",
+          "confidence": 0.693
+        },
+        {
+          "text": "t",
+          "confidence": 0.7714
+        },
+        {
+          "text": "A",
+          "confidence": 0.6748
+        },
+        {
+          "text": "“",
+          "confidence": 0.6023
+        },
+        {
+          "text": "local",
+          "confidence": 0.9678
+        },
+        {
+          "text": "|",
+          "confidence": 0.9497
+        },
+        {
+          "text": "iw",
+          "confidence": 0.6146
+        },
+        {
+          "text": "wy",
+          "confidence": 0.7838
+        },
+        {
+          "text": "\\",
+          "confidence": 0.5617
+        },
+        {
+          "text": "al",
+          "confidence": 0.6167
+        },
+        {
+          "text": "\\",
+          "confidence": 0.9318
+        }
+      ]
+    },
+    {
+      "seconds": 41.14,
+      "frame": "07-0041.14s.jpg",
+      "lines": [
+        {
+          "text": "4",
+          "confidence": 0.8267
+        },
+        {
+          "text": ">",
+          "confidence": 0.7511
+        },
+        {
+          "text": "Sth",
+          "confidence": 0.8219
+        },
+        {
+          "text": "\\",
+          "confidence": 0.8951
+        },
+        {
+          "text": "\\\\",
+          "confidence": 0.6123
+        }
+      ]
+    },
+    {
+      "seconds": 47.02,
+      "frame": "08-0047.02s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.5672
+        },
+        {
+          "text": "-",
+          "confidence": 0.7008
+        },
+        {
+          "text": "W",
+          "confidence": 0.8246
+        },
+        {
+          "text": "with tec",
+          "confidence": 0.9275
+        },
+        {
+          "text": "and Al",
+          "confidence": 0.8644
+        },
+        {
+          "text": "Sth",
+          "confidence": 0.7585
+        }
+      ]
+    }
+  ]
+}

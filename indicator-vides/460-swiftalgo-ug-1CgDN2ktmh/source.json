@@ -1,0 +1,24 @@
+{
+  "index": 460,
+  "creator": "SwiftAlgo UG",
+  "url": "https://www.facebook.com/share/r/1CgDN2ktmh/",
+  "group": "9:20 AM (13)",
+  "directory": "460-swiftalgo-ug-1CgDN2ktmh",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:21:36.489102+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 1350541,
+    "sha256": "ee8d38918f7b5eeef8d96b351aed45d90c8fa123a744b563ac1883fcf064e886",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:21:40.777906+00:00"
+  },
+  "title": "80K views · 570 reactions | This AI feels illegal to know 🫨 #stocks #crypto #forex #tradingview | SwiftAlgo UG",
+  "video_id": "1034375039413865",
+  "duration": 13.42,
+  "resolved_url": "https://m.facebook.com/watch/?v=1034375039413865&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.359911+00:00",
+  "review_method": "manual reading of the complete saved caption and machine transcript, with direct inspection of original sampled frames; visually legible settings take precedence over ASR/OCR"
+}

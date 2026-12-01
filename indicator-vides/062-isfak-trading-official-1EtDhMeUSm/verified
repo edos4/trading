@@ -1,0 +1,16 @@
+{
+  "status": "verified",
+  "reviewed_at": "2026-11-16T06:37:21.542181+08:00",
+  "scope": "Writeup fidelity to the available local video evidence; not strategy validation or integration approval.",
+  "video_sha256": "4b44846b76594a309b1ffec977951aa05066bce516017f652954f137b04d3ae2",
+  "writeup_sha256": "1014d200b9179f851a8aebb822da9d2ac2c84b99b6880484ec7d9f625ee409dd",
+  "evidence": [
+    "video.mp4",
+    "transcript.txt",
+    "frames/index.json",
+    "frames/contact-sheet.jpg",
+    "video.description"
+  ],
+  "method": "Compared the source-specific writeup with the complete saved speech transcript/caption and directly inspected timestamped video frames. Machine transcription uncertainty and missing strategy rules remain explicit.",
+  "review_notes": "Recorded the legible RR1:5 example annotation, correcting the earlier claim that it was unreadable; retained the missing trigger and sizing limitations."
+}

@@ -1,0 +1,1157 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "SELL",
+          "confidence": 0.9677
+        },
+        {
+          "text": "BUY",
+          "confidence": 0.9661
+        }
+      ]
+    },
+    {
+      "seconds": 10.21,
+      "frame": "01-0010.21s.jpg",
+      "lines": [
+        {
+          "text": "TARZAN",
+          "confidence": 0.9642
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9647
+        }
+      ]
+    },
+    {
+      "seconds": 20.42,
+      "frame": "02-0020.42s.jpg",
+      "lines": [
+        {
+          "text": "il",
+          "confidence": 0.7242
+        },
+        {
+          "text": "il",
+          "confidence": 0.5953
+        },
+        {
+          "text": "|",
+          "confidence": 0.9039
+        },
+        {
+          "text": "i",
+          "confidence": 0.6451
+        },
+        {
+          "text": "1",
+          "confidence": 0.6213
+        }
+      ]
+    },
+    {
+      "seconds": 30.63,
+      "frame": "03-0030.63s.jpg",
+      "lines": [
+        {
+          "text": "hy",
+          "confidence": 0.5591
+        }
+      ]
+    },
+    {
+      "seconds": 40.84,
+      "frame": "04-0040.84s.jpg",
+      "lines": [
+        {
+          "text": "TARZAN",
+          "confidence": 0.9638
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9672
+        },
+        {
+          "text": "UPTREND",
+          "confidence": 0.9172
+        },
+        {
+          "text": "+",
+          "confidence": 0.889
+        },
+        {
+          "text": "|",
+          "confidence": 0.9211
+        },
+        {
+          "text": "I.",
+          "confidence": 0.5688
+        },
+        {
+          "text": "ul",
+          "confidence": 0.7377
+        }
+      ]
+    },
+    {
+      "seconds": 51.05,
+      "frame": "05-0051.05s.jpg",
+      "lines": [
+        {
+          "text": "TARZAN",
+          "confidence": 0.9602
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9659
+        },
+        {
+          "text": "r",
+          "confidence": 0.7263
+        },
+        {
+          "text": "!",
+          "confidence": 0.5854
+        },
+        {
+          "text": "ul",
+          "confidence": 0.8503
+        }
+      ]
+    },
+    {
+      "seconds": 61.26,
+      "frame": "06-0061.26s.jpg",
+      "lines": [
+        {
+          "text": "TARZAN",
+          "confidence": 0.9622
+        },
+        {
+          "text": "3-STEP SCALPING STRATEGY",
+          "confidence": 0.9285
+        },
+        {
+          "text": "| RULE SPOT",
+          "confidence": 0.8767
+        },
+        {
+          "text": "| RULE #2: 200 EMA CONFIRMATION",
+          "confidence": 0.909
+        },
+        {
+          "text": "|",
+          "confidence": 0.6934
+        }
+      ]
+    },
+    {
+      "seconds": 71.47,
+      "frame": "07-0071.47s.jpg",
+      "lines": [
+        {
+          "text": "TARZAN",
+          "confidence": 0.969
+        },
+        {
+          "text": "hyn il! \\",
+          "confidence": 0.6737
+        },
+        {
+          "text": "al",
+          "confidence": 0.7131
+        },
+        {
+          "text": "Ma, i",
+          "confidence": 0.7547
+        },
+        {
+          "text": "i",
+          "confidence": 0.8914
+        }
+      ]
+    },
+    {
+      "seconds": 81.68,
+      "frame": "08-0081.68s.jpg",
+      "lines": [
+        {
+          "text": "1",
+          "confidence": 0.7661
+        },
+        {
+          "text": "1",
+          "confidence": 0.6986
+        },
+        {
+          "text": "Hak",
+          "confidence": 0.5502
+        },
+        {
+          "text": "Ihe",
+          "confidence": 0.6279
+        },
+        {
+          "text": "TARZAN",
+          "confidence": 0.9659
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9661
+        },
+        {
+          "text": "Indicators, metrics, and strategies",
+          "confidence": 0.9621
+        },
+        {
+          "text": "x",
+          "confidence": 0.9148
+        },
+        {
+          "text": ";",
+          "confidence": 0.6584
+        },
+        {
+          "text": "Q ema",
+          "confidence": 0.8757
+        },
+        {
+          "text": "Clear",
+          "confidence": 0.9641
+        },
+        {
+          "text": "PERSONAL",
+          "confidence": 0.9666
+        },
+        {
+          "text": "MY SCRIPTS",
+          "confidence": 0.7896
+        },
+        {
+          "text": "EMA Trend Analyzer",
+          "confidence": 0.9169
+        },
+        {
+          "text": "Favorites",
+          "confidence": 0.857
+        },
+        {
+          "text": "2",
+          "confidence": 0.7248
+        },
+        {
+          "text": "TECHNICALS",
+          "confidence": 0.6957
+        },
+        {
+          "text": "Moving Average Exponential",
+          "confidence": 0.9551
+        },
+        {
+          "text": "Double",
+          "confidence": 0.9516
+        },
+        {
+          "text": "BUILT-IN",
+          "confidence": 0.9257
+        },
+        {
+          "text": "Triple EMA",
+          "confidence": 0.8443
+        },
+        {
+          "text": "Technicals",
+          "confidence": 0.8037
+        },
+        {
+          "text": "Moving Average Ribbon",
+          "confidence": 0.9571
+        },
+        {
+          "text": "dif] Financials",
+          "confidence": 0.8124
+        },
+        {
+          "text": "COMMUNITY",
+          "confidence": 0.9363
+        },
+        {
+          "text": "COMMUNITY.",
+          "confidence": 0.5835
+        },
+        {
+          "text": "EMA 20/50/100/200",
+          "confidence": 0.8015
+        },
+        {
+          "text": "17.2K",
+          "confidence": 0.9032
+        },
+        {
+          "text": "EMA Wave Indicator [LazyBear]",
+          "confidence": 0.8964
+        },
+        {
+          "text": "9K",
+          "confidence": 0.5853
+        },
+        {
+          "text": "picks",
+          "confidence": 0.8445
+        },
+        {
+          "text": "EMA Enveloper Indicator & a crazy predi_",
+          "confidence": 0.8873
+        },
+        {
+          "text": "6.8K",
+          "confidence": 0.9557
+        },
+        {
+          "text": "a",
+          "confidence": 0.5798
+        },
+        {
+          "text": "all",
+          "confidence": 0.7727
+        },
+        {
+          "text": "Tep",
+          "confidence": 0.8928
+        },
+        {
+          "text": "ENA Slope + EMA Cross Strategy (by —",
+          "confidence": 0.9057
+        },
+        {
+          "text": "¥",
+          "confidence": 0.6967
+        },
+        {
+          "text": "6.3K",
+          "confidence": 0.9574
+        },
+        {
+          "text": "Trending",
+          "confidence": 0.9278
+        },
+        {
+          "text": "5.3K",
+          "confidence": 0.9641
+        },
+        {
+          "text": "Ribbon [krypt]",
+          "confidence": 0.838
+        },
+        {
+          "text": "EMA & MA Crossover",
+          "confidence": 0.8882
+        },
+        {
+          "text": "4.8K",
+          "confidence": 0.7915
+        }
+      ]
+    },
+    {
+      "seconds": 91.88,
+      "frame": "09-0091.88s.jpg",
+      "lines": [
+        {
+          "text": "TARZAN",
+          "confidence": 0.9639
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9662
+        },
+        {
+          "text": "| IM",
+          "confidence": 0.7624
+        },
+        {
+          "text": "|",
+          "confidence": 0.7995
+        },
+        {
+          "text": "uh",
+          "confidence": 0.5529
+        }
+      ]
+    },
+    {
+      "seconds": 102.09,
+      "frame": "10-0102.09s.jpg",
+      "lines": [
+        {
+          "text": "TARZAN",
+          "confidence": 0.9603
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9681
+        },
+        {
+          "text": "i!",
+          "confidence": 0.7859
+        },
+        {
+          "text": "a",
+          "confidence": 0.5576
+        },
+        {
+          "text": "i",
+          "confidence": 0.5887
+        }
+      ]
+    },
+    {
+      "seconds": 112.3,
+      "frame": "11-0112.30s.jpg",
+      "lines": [
+        {
+          "text": "TARZAN",
+          "confidence": 0.9648
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.964
+        },
+        {
+          "text": "3-STEP SCALPING STRATEGY",
+          "confidence": 0.9357
+        }
+      ]
+    },
+    {
+      "seconds": 122.51,
+      "frame": "12-0122.51s.jpg",
+      "lines": [
+        {
+          "text": "TARZAN",
+          "confidence": 0.966
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9647
+        },
+        {
+          "text": "hy",
+          "confidence": 0.6679
+        },
+        {
+          "text": "Indicators, metrics, and strategies",
+          "confidence": 0.9679
+        },
+        {
+          "text": "x |",
+          "confidence": 0.7089
+        },
+        {
+          "text": "Q m4",
+          "confidence": 0.8039
+        },
+        {
+          "text": "Clear",
+          "confidence": 0.9501
+        },
+        {
+          "text": "PERSONAL",
+          "confidence": 0.9258
+        },
+        {
+          "text": "SCRIPT",
+          "confidence": 0.8409
+        },
+        {
+          "text": "Favorites",
+          "confidence": 0.9222
+        },
+        {
+          "text": "‘he CME Gap Detector [Cryptosea]",
+          "confidence": 0.7898
+        },
+        {
+          "text": "256",
+          "confidence": 0.886
+        },
+        {
+          "text": "A Myscripts",
+          "confidence": 0.6122
+        },
+        {
+          "text": "Global Liquidity index",
+          "confidence": 0.8359
+        },
+        {
+          "text": "Quantitativea_",
+          "confidence": 0.5987
+        },
+        {
+          "text": "9.2K",
+          "confidence": 0.9088
+        },
+        {
+          "text": "Inevitrade Position Calc",
+          "confidence": 0.9056
+        },
+        {
+          "text": "39.1K",
+          "confidence": 0.6193
+        },
+        {
+          "text": "craig_percoco",
+          "confidence": 0.7803
+        },
+        {
+          "text": "INEVITRADE Pro +",
+          "confidence": 0.8301
+        },
+        {
+          "text": "craig_percoco",
+          "confidence": 0.6887
+        },
+        {
+          "text": "35K",
+          "confidence": 0.8596
+        },
+        {
+          "text": "Foundation",
+          "confidence": 0.6932
+        },
+        {
+          "text": "craig_percoco",
+          "confidence": 0.5865
+        },
+        {
+          "text": "38.3K",
+          "confidence": 0.7219
+        },
+        {
+          "text": "4% Technicals",
+          "confidence": 0.6198
+        },
+        {
+          "text": "‘he Moving Average Convergence Divergence",
+          "confidence": 0.8507
+        },
+        {
+          "text": "i] Financials",
+          "confidence": 0.624
+        },
+        {
+          "text": "Relative Strength Index",
+          "confidence": 0.9042
+        },
+        {
+          "text": "‘COMMUNITY",
+          "confidence": 0.6537
+        },
+        {
+          "text": "Volume",
+          "confidence": 0.9659
+        },
+        {
+          "text": "Editors’ picks",
+          "confidence": 0.6862
+        },
+        {
+          "text": "Le |",
+          "confidence": 0.6963
+        },
+        {
+          "text": "4) Top",
+          "confidence": 0.6313
+        },
+        {
+          "text": "Trending",
+          "confidence": 0.8918
+        }
+      ]
+    },
+    {
+      "seconds": 132.72,
+      "frame": "13-0132.72s.jpg",
+      "lines": [
+        {
+          "text": "SOLUSDT 15 -Bybit © 0769.68",
+          "confidence": 0.7432
+        },
+        {
+          "text": "TARZAN",
+          "confidence": 0.9637
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9672
+        },
+        {
+          "text": "|",
+          "confidence": 0.7005
+        },
+        {
+          "text": "i!",
+          "confidence": 0.6416
+        },
+        {
+          "text": "pe",
+          "confidence": 0.6901
+        },
+        {
+          "text": "Hu",
+          "confidence": 0.5727
+        },
+        {
+          "text": "me",
+          "confidence": 0.6542
+        },
+        {
+          "text": "L",
+          "confidence": 0.6014
+        },
+        {
+          "text": "jo",
+          "confidence": 0.5512
+        },
+        {
+          "text": "a0",
+          "confidence": 0.5855
+        },
+        {
+          "text": "By",
+          "confidence": 0.719
+        },
+        {
+          "text": "‘on",
+          "confidence": 0.5579
+        }
+      ]
+    },
+    {
+      "seconds": 142.93,
+      "frame": "14-0142.93s.jpg",
+      "lines": [
+        {
+          "text": "TARZAN",
+          "confidence": 0.9606
+        },
+        {
+          "text": "MOVING AVERAGE CONVERGENCE",
+          "confidence": 0.9491
+        },
+        {
+          "text": "The MACD indicator tracks the relationship between two moving averages to show",
+          "confidence": 0.9539
+        },
+        {
+          "text": "trend momentum and potential buy or sell signals.",
+          "confidence": 0.9622
+        },
+        {
+          "text": "all ll Mh...",
+          "confidence": 0.6004
+        }
+      ]
+    },
+    {
+      "seconds": 153.14,
+      "frame": "15-0153.14s.jpg",
+      "lines": [
+        {
+          "text": "TARZAN",
+          "confidence": 0.9614
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9637
+        },
+        {
+          "text": "NE",
+          "confidence": 0.667
+        }
+      ]
+    },
+    {
+      "seconds": 163.35,
+      "frame": "16-0163.35s.jpg",
+      "lines": [
+        {
+          "text": "TARZAN",
+          "confidence": 0.9625
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9679
+        }
+      ]
+    },
+    {
+      "seconds": 173.56,
+      "frame": "17-0173.56s.jpg",
+      "lines": [
+        {
+          "text": "TARZAN",
+          "confidence": 0.9611
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9673
+        },
+        {
+          "text": "il",
+          "confidence": 0.6294
+        }
+      ]
+    },
+    {
+      "seconds": 183.77,
+      "frame": "18-0183.77s.jpg",
+      "lines": [
+        {
+          "text": "TARZAN",
+          "confidence": 0.9607
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9647
+        },
+        {
+          "text": "BEARISH CROSSOVER",
+          "confidence": 0.9601
+        },
+        {
+          "text": "Wh.",
+          "confidence": 0.5886
+        },
+        {
+          "text": "Xe",
+          "confidence": 0.8144
+        },
+        {
+          "text": "BULLISH CROSSOVER",
+          "confidence": 0.9561
+        }
+      ]
+    },
+    {
+      "seconds": 193.98,
+      "frame": "19-0193.98s.jpg",
+      "lines": [
+        {
+          "text": "TARZAN",
+          "confidence": 0.9645
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9653
+        },
+        {
+          "text": "jul",
+          "confidence": 0.6856
+        },
+        {
+          "text": "rl",
+          "confidence": 0.5747
+        }
+      ]
+    },
+    {
+      "seconds": 204.19,
+      "frame": "20-0204.19s.jpg",
+      "lines": [
+        {
+          "text": "TARZAN",
+          "confidence": 0.9626
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.964
+        },
+        {
+          "text": ")",
+          "confidence": 0.8995
+        },
+        {
+          "text": "HIGHER HIGH,",
+          "confidence": 0.8469
+        },
+        {
+          "text": "| | i",
+          "confidence": 0.674
+        },
+        {
+          "text": "|",
+          "confidence": 0.8006
+        },
+        {
+          "text": "i",
+          "confidence": 0.6708
+        },
+        {
+          "text": "|",
+          "confidence": 0.7917
+        },
+        {
+          "text": "HIGH",
+          "confidence": 0.9673
+        },
+        {
+          "text": "HIGHER LOW",
+          "confidence": 0.9097
+        },
+        {
+          "text": "ral",
+          "confidence": 0.6331
+        },
+        {
+          "text": "7",
+          "confidence": 0.6252
+        },
+        {
+          "text": "!",
+          "confidence": 0.6608
+        },
+        {
+          "text": "LOW",
+          "confidence": 0.5732
+        },
+        {
+          "text": "INN",
+          "confidence": 0.7482
+        },
+        {
+          "text": "~",
+          "confidence": 0.8368
+        }
+      ]
+    },
+    {
+      "seconds": 214.4,
+      "frame": "21-0214.40s.jpg",
+      "lines": [
+        {
+          "text": "TARZAN",
+          "confidence": 0.9633
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9669
+        }
+      ]
+    },
+    {
+      "seconds": 224.61,
+      "frame": "22-0224.61s.jpg",
+      "lines": [
+        {
+          "text": "TARZAN",
+          "confidence": 0.9637
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9644
+        },
+        {
+          "text": "|",
+          "confidence": 0.9371
+        },
+        {
+          "text": "|",
+          "confidence": 0.9362
+        }
+      ]
+    },
+    {
+      "seconds": 234.82,
+      "frame": "23-0234.82s.jpg",
+      "lines": [
+        {
+          "text": "TARZAN",
+          "confidence": 0.9613
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9677
+        },
+        {
+          "text": "LG",
+          "confidence": 0.5921
+        }
+      ]
+    },
+    {
+      "seconds": 245.03,
+      "frame": "24-0245.03s.jpg",
+      "lines": [
+        {
+          "text": "TARZAN",
+          "confidence": 0.9625
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9665
+        },
+        {
+          "text": "ai!",
+          "confidence": 0.6356
+        },
+        {
+          "text": "i",
+          "confidence": 0.6312
+        },
+        {
+          "text": "i",
+          "confidence": 0.5848
+        }
+      ]
+    },
+    {
+      "seconds": 255.24,
+      "frame": "25-0255.24s.jpg",
+      "lines": [
+        {
+          "text": "TARZAN",
+          "confidence": 0.9607
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9678
+        }
+      ]
+    },
+    {
+      "seconds": 265.45,
+      "frame": "26-0265.45s.jpg",
+      "lines": [
+        {
+          "text": "TARZAN",
+          "confidence": 0.9618
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9673
+        }
+      ]
+    },
+    {
+      "seconds": 275.65,
+      "frame": "27-0275.65s.jpg",
+      "lines": [
+        {
+          "text": "TARZAN",
+          "confidence": 0.9613
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9667
+        },
+        {
+          "text": "i",
+          "confidence": 0.7345
+        }
+      ]
+    },
+    {
+      "seconds": 285.86,
+      "frame": "28-0285.86s.jpg",
+      "lines": [
+        {
+          "text": "TARZAN",
+          "confidence": 0.9615
+        },
+        {
+          "text": "3-STEP SCALPING STRATEGY+",
+          "confidence": 0.8127
+        },
+        {
+          "text": "[ RULE #1: SPOT A TREND",
+          "confidence": 0.9221
+        },
+        {
+          "text": "[ RULE #2: 200 EMA CONFIRMATION",
+          "confidence": 0.8899
+        },
+        {
+          "text": "[ RULE #3: MACD CONFIRMATION",
+          "confidence": 0.8902
+        },
+        {
+          "text": "|",
+          "confidence": 0.7176
+        }
+      ]
+    },
+    {
+      "seconds": 296.07,
+      "frame": "29-0296.07s.jpg",
+      "lines": [
+        {
+          "text": "TARZAN",
+          "confidence": 0.9661
+        },
+        {
+          "text": "3-STEP SCALPING STRATEGY+",
+          "confidence": 0.8419
+        },
+        {
+          "text": "RULE #1: SPOT A TREND",
+          "confidence": 0.954
+        },
+        {
+          "text": "RULE #2: 200 EMA CONFIRMATION",
+          "confidence": 0.9512
+        },
+        {
+          "text": "| RULE #3: MACD CONFIRMATION",
+          "confidence": 0.9172
+        },
+        {
+          "text": "| RULE EMA CONFIRMATION",
+          "confidence": 0.8732
+        }
+      ]
+    },
+    {
+      "seconds": 306.28,
+      "frame": "30-0306.28s.jpg",
+      "lines": [
+        {
+          "text": "TARZAN",
+          "confidence": 0.9629
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9627
+        },
+        {
+          "text": "a",
+          "confidence": 0.7685
+        },
+        {
+          "text": "| h",
+          "confidence": 0.7067
+        },
+        {
+          "text": "|",
+          "confidence": 0.6361
+        },
+        {
+          "text": "|",
+          "confidence": 0.7277
+        },
+        {
+          "text": "| ila",
+          "confidence": 0.7809
+        },
+        {
+          "text": "i",
+          "confidence": 0.7758
+        }
+      ]
+    },
+    {
+      "seconds": 316.49,
+      "frame": "31-0316.49s.jpg",
+      "lines": [
+        {
+          "text": "TARZAN",
+          "confidence": 0.9645
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9669
+        },
+        {
+          "text": "HIGH",
+          "confidence": 0.9663
+        },
+        {
+          "text": "I",
+          "confidence": 0.5522
+        }
+      ]
+    },
+    {
+      "seconds": 326.7,
+      "frame": "32-0326.70s.jpg",
+      "lines": [
+        {
+          "text": "TARZAN",
+          "confidence": 0.9626
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.968
+        },
+        {
+          "text": "We",
+          "confidence": 0.641
+        }
+      ]
+    },
+    {
+      "seconds": 336.91,
+      "frame": "33-0336.91s.jpg",
+      "lines": [
+        {
+          "text": "TRADER",
+          "confidence": 0.9651
+        },
+        {
+          "text": "II",
+          "confidence": 0.641
+        },
+        {
+          "text": "| ,",
+          "confidence": 0.8912
+        }
+      ]
+    },
+    {
+      "seconds": 347.12,
+      "frame": "34-0347.12s.jpg",
+      "lines": [
+        {
+          "text": "TRADER",
+          "confidence": 0.968
+        }
+      ]
+    },
+    {
+      "seconds": 357.33,
+      "frame": "35-0357.33s.jpg",
+      "lines": [
+        {
+          "text": "TARZAN",
+          "confidence": 0.9618
+        },
+        {
+          "text": "3-STEP SCALPING STRATEGY+",
+          "confidence": 0.84
+        },
+        {
+          "text": "| RULE #1: SPOT A TREND",
+          "confidence": 0.916
+        },
+        {
+          "text": "[ RULE #2: 200 EMA CONFIRMATION",
+          "confidence": 0.8849
+        },
+        {
+          "text": "RULE #3: MACD CONFIRMATION",
+          "confidence": 0.9442
+        },
+        {
+          "text": "| RULE #4:20 EMA CONFIRMATION",
+          "confidence": 0.8922
+        }
+      ]
+    }
+  ]
+}

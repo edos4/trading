@@ -1,0 +1,24 @@
+{
+  "index": 258,
+  "creator": "Trading Lab",
+  "url": "https://www.facebook.com/share/r/1525X9Ay4NY/",
+  "group": "9:07 AM (16)",
+  "directory": "258-trading-lab-1525X9Ay4NY",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:13:09.191525+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 1296045,
+    "sha256": "299ed6d8bb5065fcd9a63fc8cca3210f49000070b590ba9cc4da0df5a6e9a51b",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:13:17.063275+00:00"
+  },
+  "title": "37K views · 180 reactions | I found a trading strategy that profited 130% in 100 trades 🔥📈 #stocks #daytrading #tradingstrategy | Trading Lab",
+  "video_id": "1103044732181806",
+  "duration": 29.72,
+  "resolved_url": "https://m.facebook.com/watch/?v=1103044732181806&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.305281+00:00",
+  "review_method": "manual synthesis of complete machine transcript, caption and original chart evidence"
+}

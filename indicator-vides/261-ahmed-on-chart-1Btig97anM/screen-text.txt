@@ -1,0 +1,61 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+N
+UME
+one
+if
+
+[1.93s frame 01-0001.93s.jpg]
+0 H84,381.30 L83,256.00 C83,831.62 +461.62 (+0.55%)
+>»
+u
+
+[3.85s frame 02-0003.85s.jpg]
+—
+|
+83,831.62
+%
+Number three
+
+[5.78s frame 03-0005.78s.jpg]
+we
+* bit
+83,831.61
+831.62
+SELL
+0.01
+83,
+BUY
+FORECASTING
+<
+—- Long position
+~s_ Short position
+Position forecast
+Bars pattern
+Ghost feed
+Sector
+VOLUME-BASED
+5
+Fixed range volume profile
+>
+Anchored volume profile
+MEASURERS
+and put it from
+Price range
+Hi Date range
+Date and price range
+g Y
+
+[7.70s frame 04-0007.70s.jpg]
+of the trend
+hy
+
+[9.63s frame 05-0009.63s.jpg]
+
+[11.56s frame 06-0011.56s.jpg]
+I
+And number six
+
+[13.48s frame 07-0013.48s.jpg]
+A

@@ -1,0 +1,132 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.14–0005.50] If you're marking supply and demand zones just because price touched a level multiple times,
+[0005.50–0008.30] then you're not trading with logic, you're just guessing.
+[0008.30–0012.62] And the market loves traders who guess, but today, we fix that.
+[0012.62–0015.82] Welcome to the supply and demand zones mastery class,
+[0016.38–0020.78] where you finally learn why a zone works, not just where it is.
+[0020.78–0025.74] In this video, I'm going to break down supply and demand the way institutions
+[0025.74–0032.30] actually use it. No indicators, no guessing, just pure price action logic. And make sure you watch
+[0032.30–0038.06] till the end, because I'll reveal the three biggest mistakes traders make while drawing zones.
+[0038.06–0044.54] The secret to improve your zone validation. And most important, how to avoid fake zones on
+[0044.54–0050.46] any time frame. So grab your chart, stay focused, and let's decode how real smart money
+[0050.46–0051.98] mark supply and demand.
+[0058.66–0063.70] Before we start marking zones, let's get one thing 100% clear.
+[0063.70–0068.10] What actually is a supply zone? And what actually is a demand zone?
+[0068.90–0072.74] A supply zone is an area where aggressive selling started from,
+[0072.74–0076.26] and a demand zone is where aggressive buying started from.
+[0076.26–0082.02] These zones exist because institutions never get all their orders filled in one move.
+[0082.02–0086.82] So when price returns to that area, the unfilled orders push price again.
+[0086.82–0090.26] Now before we start drawing real supply and demand zones,
+[0090.26–0093.46] let's fix the biggest mistakes beginners make.
+[0093.46–0098.42] Because if your foundation is wrong, every trade you take will feel like gambling.
+[0098.42–0102.26] Mistake one, marking every candle as a zone.
+[0102.26–0108.02] Most beginners think every sharp candle or small rejection is a demand or supply zone.
+[0108.58–0111.22] But a zone is not just a candle.
+[0111.22–0114.90] It's the area where institutional orders were placed.
+[0114.90–0121.54] If there's no strong displacement, no imbalance, and no follow-through, it's not a zone.
+[0121.54–0122.90] It's just noise.
+[0123.70–0124.82] Mistake 2.
+[0124.82–0127.54] Trading a zone without confirmation.
+[0127.54–0131.70] Just because price touched a zone doesn't mean it will react again.
+[0131.70–0133.78] Zones are not entry signals.
+[0133.78–0135.22] They are areas of interest.
+[0136.02–0138.66] Professional traders wait for confirmation,
+[0138.66–0143.86] structure break, candle shift, or liquidity sweep first, then they enter.
+[0143.86–0147.54] Mistake 3, ignoring higher time frame context.
+[0147.54–0153.22] A zone on the 5 minute chart is useless if the higher time frame is moving in the opposite direction.
+[0153.78–0158.02] Supply and demand always work better when aligned with the bigger picture.
+[0158.02–0162.26] So now the real question is, how do you mark a zone perfectly,
+[0162.26–0164.18] and when is the right time to trade it?
+[0164.74–0167.46] That's exactly what we're going to break down next.
+[0167.46–0173.82] Step by step. Alright, let's start with the supply zone. Before you ever mark a
+[0173.82–0179.38] zone on the chart, you need to understand why that zone exists, not just where it
+[0179.38–0184.82] is. Because most beginners simply draw a box wherever they see price touching a
+[0184.82–0190.02] level three to four times, and then they call it a supply zone. But that's not
+[0190.02–0195.54] supply. That's just guessing. Real supply is created when big money sells
+[0195.54–0200.98] aggressively and the chart shows proof of that move. So here's the first thing you look for.
+[0201.62–0208.98] A strong aggressive move down, not a slow retracement. When the market falls with big candles,
+[0208.98–0216.02] back to back, that move tells you institutions placed heavy sell orders. Now go one candle back,
+[0216.02–0222.50] the last bullish candle right before that aggressive drop. That is the origin of supply.
+[0222.50–0228.90] That candle is not random. That candle is where smart money filled their sell orders.
+[0229.54–0235.54] And that is the candle we use to mark the zone. So what do we mark? We take the high of that last
+[0235.54–0241.70] bullish candle and the low of the same candle. And that becomes our supply zone. You can draw it
+[0241.70–0247.78] wick to body or body to wick depending on your style. But the idea is simple. We're marking
+[0247.78–0253.22] the exact price range where the sellers entered the market. But the zone is not valid until the
+[0253.22–0259.46] market breaks structure. If price drops from the zone, but does not break a previous higher low,
+[0259.46–0265.54] that means the move was weak. No institutional power behind it. So every time you mark a supply
+[0265.54–0273.06] zone, ask yourself, did this drop break structure? If yes, the zone is valid. If not, ignore it.
+[0273.06–0278.34] Now listen carefully. This is where most traders lose money. You do not sell during the drop.
+[0278.90–0283.94] You wait for price to return to the zone because that's when the unfilled orders get triggered
+[0283.94–0290.50] again. So once price revisits the zone, then we look for confirmation, rejection wick, bearish
+[0290.50–0296.26] engulfing, imbalance fill, whatever your confirmation model is. Stop loss goes above the
+[0296.26–0303.14] zone target the previous low the imbalance below or a one to three to one to five risk
+[0303.14–0311.65] reward depending on volatility. A strong supply zone creates an explosive drop clean candles
+[0311.65–0318.77] no hesitation a weak zone forms when candles are small choppy or the level is retested too many
+[0318.77–0324.77] times the more times price touches the zone the weaker it becomes institutional zones don't
+[0324.77–0330.93] give multiple chances. They hit once, maybe twice, and then disappear. So now you understand how to
+[0330.93–0337.97] identify a real supply zone, the logic, the formation, and the right way to enter. Now that you
+[0337.97–0344.77] clearly understand supply, once you learn both sides, you'll finally be able to trade with
+[0344.77–0351.41] logic instead of luck. Before we move ahead, let me ask you something. What if the market already
+[0351.41–0356.97] formed one valid supply zone. But later, it creates another impulsive move and forms
+[0356.97–0361.29] a new one above it. Should you still trade the old zone or the new one?
+[0361.29–0367.05] The correct answer is, yes, you can mark the new zone. But only if it follows all the
+[0367.05–0373.51] same rules. Impulsive move, clear origin candle, break of structure, and a strong
+[0373.51–0379.81] rejection when price returns. Look here. This first zone worked perfectly. Price
+[0379.81–0386.81] came back, tapped the zone, and dropped sharply. But later, the market created another swing,
+[0386.81–0392.25] another strong drop. And just before that fall, there was one small bullish candle. That's
+[0392.25–0398.41] our new Origin candle. So we mark its high and low, extend the zone forward, and wait
+[0398.41–0404.37] for price to return again. The entry logic stays the same. Wait for price to return,
+[0404.37–0408.47] look for confirmation candle. Place your stop loss above the zone, and set your
+[0408.47–0415.83] target based on previous lows, ideally a 1-3 or 1-5 risk reward setup.
+[0415.83–0419.11] Let's flip the chart and talk about the demand zone.
+[0419.11–0423.67] The area where institutions place aggressive buy orders.
+[0423.67–0428.63] Most retail traders think demand is just any level where price bounced before, but real
+[0428.63–0431.19] demand is not just a bounce.
+[0431.19–0438.23] It is where the market reversed with power because big money stepped in to buy.
+[0438.23–0443.95] A strong demand zone creates a sharp V-shaped reversal, not slow choppy candles.
+[0443.95–0449.47] If price ranges inside the zone, forms too many wicks, or comes back again and again,
+[0449.47–0450.71] the zone is weak.
+[0450.71–0455.15] Strong demand equals aggressive move plus clean structure break.
+[0455.15–0457.31] Weak demand equals slow move.
+[0457.31–0462.23] Too many retests, no real volume.
+[0462.23–0463.23] So here's the rule.
+[0463.23–0467.99] Take the high and the low of the last bearish candle before the impulsive move.
+[0467.99–0470.65] And that becomes your demand zone.
+[0470.65–0474.85] Mark it, extend it forward, and wait for price to come back.
+[0474.85–0479.21] Because remember, institutions don't always get all their orders filled in one move.
+[0479.21–0484.37] So when price returns to that zone, those unfilled buy orders get activated again.
+[0484.37–0485.93] And that's where we enter.
+[0485.93–0487.49] Same rule as supply.
+[0487.49–0489.77] The move must break structure.
+[0489.77–0495.37] If price goes up but doesn't break a previous high, it's not a real demand zone.
+[0495.37–0497.17] It's just a pullback.
+[0497.17–0501.95] Only mark a demand zone if the bullish move breaks the previous swing high.
+[0501.95–0506.47] Break of structure equals confirmation that institutions were actually involved.
+[0506.47–0511.77] Once price returns to the zone, look for confirmation, liquidity sweep, rejection
+[0511.77–0515.03] wick, engulfing candle, imbalance fill.
+[0515.03–0519.91] Whatever fits your entry model, stop loss goes below the demand zone.
+[0519.91–0527.59] balance, previous high, imbalance above, or 1-3-1-5RR depending on the mood.
+[0527.59–0532.79] Now that you understand how to draw zones, let's talk about something that separates
+[0532.79–0538.63] average traders from smart traders because anyone can draw rectangles on a chart but
+[0538.63–0542.39] only few know which zones are worth trusting.
+[0542.39–0547.83] The first thing you need to check is how the price approaches your demand zone.
+[0547.83–0553.11] If the price is coming slowly and gradually into the zone, that's a good sign.
+[0553.11–0558.03] It means the market is absorbing liquidity and preparing for a reaction.
+[0558.03–0562.71] But if the price is aggressively falling straight into the zone, avoid entering.
+[0562.71–0566.99] Because in that case, buyers don't even get time to defend that level.
+[0566.99–0570.89] And the probability of reversal drops significantly.
+[0570.89–0577.19] So remember, slow approach, stronger bounce, fast approach, weaker reaction.
+[0577.19–0579.37] Now this one is a game changer.
+[0579.37–0585.51] If you spot a fair value gap, FVG connected to your zone candle, that's a strong confirmation.
+[0585.51–0591.59] For example, after your zone candle, if price shoots up very fast and creates an imbalance,
+[0591.59–0593.75] that's exactly what we want.
+[0593.75–0598.35] It shows institutional activity and gives your zone more power.
+[0598.35–0603.15] Because when price later returns to fill that gap and tap into your zone, it often
+[0603.15–0606.31] gives a high probability entry setup.
+[0606.31–0612.03] But if price just slowly creeps back with small candles and no imbalance, it might still work.
+[0612.03–0614.97] But it's not a high quality zone.
+[0614.97–0620.43] So your best setups are always when a clean zone is backed by a clear imbalance.
+[0620.43–0624.23] Once price touches your zone, don't jump in blindly.
+[0624.23–0629.99] Wait for confirmation like a rejection wick, engulfing candle, or strong reversal pattern
+[0629.99–0632.03] on lower time frame.
+[0632.03–0635.27] That's where your low risk, high reward trade begins.

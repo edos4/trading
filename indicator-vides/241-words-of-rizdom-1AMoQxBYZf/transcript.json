@@ -1,0 +1,297 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:24:26.128694+00:00",
+  "language": "en",
+  "language_probability": 0.996421217918396,
+  "duration": 102.4,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.08,
+      "text": "You hear a lot of traders say trade less, trade less, trade less.",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 3.08,
+      "end": 5.0,
+      "text": "I think it's more appropriate to say trade better.",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 5.0,
+      "end": 6.76,
+      "text": "You want to make money in the markets,",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 6.76,
+      "end": 8.76,
+      "text": "you have to study how the biggest winners move.",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 8.76,
+      "end": 10.64,
+      "text": "The very first interview that I watched",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 10.64,
+      "end": 11.84,
+      "text": "was the one by Ryan Pierpock.",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 11.84,
+      "end": 13.84,
+      "text": "I believe in those two years,",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 13.84,
+      "end": 16.88,
+      "text": "he was able to rack up a cumulative return of over 1,000%.",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 16.88,
+      "end": 18.52,
+      "text": "My first thought back then was,",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 18.52,
+      "end": 20.32,
+      "text": "this is crazy, this is impossible.",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 20.32,
+      "end": 23.4,
+      "text": "To be able to be successful in this business,",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 23.4,
+      "end": 25.44,
+      "text": "well, number one, you have to treat it as a business.",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 25.44,
+      "end": 27.6,
+      "text": "Know your own trading stats, know yourself.",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 27.6,
+      "end": 30.08,
+      "text": "This trader ranked in back-to-back years",
+      "avg_logprob": -0.157,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 30.08,
+      "end": 33.16,
+      "text": "in the largest trading competition in the world,",
+      "avg_logprob": -0.157,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 33.16,
+      "end": 36.24,
+      "text": "in the $1 million real-money division.",
+      "avg_logprob": -0.157,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 36.24,
+      "end": 40.08,
+      "text": "With a combined return of 522%,",
+      "avg_logprob": -0.157,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 40.08,
+      "end": 42.28,
+      "text": "it's the one and only lemon tank.",
+      "avg_logprob": -0.157,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 42.28,
+      "end": 44.44,
+      "text": "If you're getting stopped out on all your trades,",
+      "avg_logprob": -0.157,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 44.44,
+      "end": 46.12,
+      "text": "it's the market telling you something.",
+      "avg_logprob": -0.157,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 46.12,
+      "end": 48.48,
+      "text": "You're not going to make it in a year or two years",
+      "avg_logprob": -0.157,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 48.48,
+      "end": 49.8,
+      "text": "just by reading a couple of books",
+      "avg_logprob": -0.157,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 49.8,
+      "end": 51.4,
+      "text": "and then placing a few trades.",
+      "avg_logprob": -0.157,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 51.4,
+      "end": 52.68,
+      "text": "You're going to go through a lot.",
+      "avg_logprob": -0.157,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 52.68,
+      "end": 54.08,
+      "text": "There will be instances where",
+      "avg_logprob": -0.157,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 54.08,
+      "end": 55.76,
+      "text": "it does look like an A-plus setup.",
+      "avg_logprob": -0.157,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 55.76,
+      "end": 57.48,
+      "text": "You try it and it fails on you.",
+      "avg_logprob": -0.157,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 57.48,
+      "end": 62.8,
+      "text": "then the question for that is, can you withstand that psychological pressure when it doesn't work on you?",
+      "avg_logprob": -0.196,
+      "no_speech_prob": 0.068
+    },
+    {
+      "start": 62.8,
+      "end": 67.04,
+      "text": "If the market is going lower, but somehow that stock is going sideways or up,",
+      "avg_logprob": -0.196,
+      "no_speech_prob": 0.068
+    },
+    {
+      "start": 67.04,
+      "end": 70.48,
+      "text": "it's not your An-Suzi buying, it's institutions piling in.",
+      "avg_logprob": -0.196,
+      "no_speech_prob": 0.068
+    },
+    {
+      "start": 70.48,
+      "end": 74.96,
+      "text": "Words of wisdom traveled all the way to Hong Kong to speak to now a professional trader",
+      "avg_logprob": -0.196,
+      "no_speech_prob": 0.068
+    },
+    {
+      "start": 74.96,
+      "end": 80.2,
+      "text": "to reveal the exact processes he follows to achieve world-class results.",
+      "avg_logprob": -0.196,
+      "no_speech_prob": 0.068
+    },
+    {
+      "start": 80.2,
+      "end": 83.36,
+      "text": "In the stock market, it's an unlimited stream of opportunities.",
+      "avg_logprob": -0.196,
+      "no_speech_prob": 0.068
+    },
+    {
+      "start": 83.36,
+      "end": 87.36,
+      "text": "I'd be dead 50, 70 years from now, but the markets will be open.",
+      "avg_logprob": -0.196,
+      "no_speech_prob": 0.068
+    },
+    {
+      "start": 87.36,
+      "end": 89.0,
+      "text": "This is my seventh year trading.",
+      "avg_logprob": -0.185,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 89.0,
+      "end": 90.56,
+      "text": "I feel like I've only just started.",
+      "avg_logprob": -0.185,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 90.56,
+      "end": 92.72,
+      "text": "The reality is a lot of traders will not make it.",
+      "avg_logprob": -0.185,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 92.72,
+      "end": 95.52,
+      "text": "You really have to kind of dig deep and ask yourself,",
+      "avg_logprob": -0.185,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 95.52,
+      "end": 97.16,
+      "text": "what is your why in trading?",
+      "avg_logprob": -0.185,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 97.16,
+      "end": 98.72,
+      "text": "And your why have to be strong enough",
+      "avg_logprob": -0.185,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 98.72,
+      "end": 99.56,
+      "text": "to be able to.",
+      "avg_logprob": -0.185,
+      "no_speech_prob": 0.008
+    }
+  ]
+}

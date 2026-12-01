@@ -1,0 +1,51 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+@ SAPP
+MASTER THE MARKET
+
+[2.87s frame 01-0002.87s.jpg]
+a SAPP
+MASTER THE MARKET
+
+[5.75s frame 02-0005.75s.jpg]
+,
+& SAPP
+MASTER THE MARKET
+
+[8.62s frame 03-0008.62s.jpg]
+& SAPP
+MASTER THE MARKET
+
+[11.50s frame 04-0011.50s.jpg]
+SAPP
+MASTER THE MARKET
+
+[14.37s frame 05-0014.37s.jpg]
+MASTER THE MARKE
+Target: 13.455 (0.796%) 1,345.5, Amount: 12
+BOS
+DEMAND
+Open PnL: 10.100, 18
+Risk/ reward ra
+O
+EXECUTION & TARGETS
+e Entry: Demand Zone + Trendline
+Support confluence @
+e Stop Loss: Protected safely below
+Demand Zone @
+¢ Target: Buy-Side Liquidity /
+
+[17.24s frame 06-0017.24s.jpg]
+Target: 23.650 (1.399%) 2,365.0, Amount: 2118.3
+BOS
+O
+SArr
+THE MARKET —
+
+[20.12s frame 07-0020.12s.jpg]
+i
+MASTER THE MARKET
+l
+SAPP
+MASTER THE MARKET

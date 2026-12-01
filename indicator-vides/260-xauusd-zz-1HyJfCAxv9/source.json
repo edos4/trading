@@ -1,0 +1,24 @@
+{
+  "index": 260,
+  "creator": "Xauusd.zz",
+  "url": "https://www.facebook.com/share/r/1HyJfCAxv9/",
+  "group": "9:07 AM (16)",
+  "directory": "260-xauusd-zz-1HyJfCAxv9",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:13:13.482322+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 324873,
+    "sha256": "92e82ae2e67d42cad6fb2b704116baaff55430c2d4bde4b40ef414d1db0a0095",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:13:18.315110+00:00"
+  },
+  "title": "139K views · 1.6K reactions | Discover a new trading insight every day. 7/17/2026 | Xauusd.zz",
+  "video_id": "2491781591320808",
+  "duration": 14.302,
+  "resolved_url": "https://m.facebook.com/watch/?v=2491781591320808&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.305818+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

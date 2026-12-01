@@ -1,0 +1,209 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Sia",
+          "confidence": 0.5675
+        },
+        {
+          "text": "a",
+          "confidence": 0.7563
+        },
+        {
+          "text": "if",
+          "confidence": 0.5545
+        },
+        {
+          "text": "se",
+          "confidence": 0.5835
+        }
+      ]
+    },
+    {
+      "seconds": 2.87,
+      "frame": "01-0002.87s.jpg",
+      "lines": [
+        {
+          "text": "TIME FRAME ANALYSIS",
+          "confidence": 0.9569
+        },
+        {
+          "text": "ICT CONCEPT",
+          "confidence": 0.9618
+        },
+        {
+          "text": "F a",
+          "confidence": 0.8004
+        }
+      ]
+    },
+    {
+      "seconds": 5.75,
+      "frame": "02-0005.75s.jpg",
+      "lines": [
+        {
+          "text": "TIME FRAME ANALYSIS",
+          "confidence": 0.9565
+        },
+        {
+          "text": "ICT CONCEPT",
+          "confidence": 0.9594
+        },
+        {
+          "text": "F a 15 MTS",
+          "confidence": 0.6721
+        }
+      ]
+    },
+    {
+      "seconds": 8.62,
+      "frame": "03-0008.62s.jpg",
+      "lines": [
+        {
+          "text": "TIME FRAME ANALYSIS",
+          "confidence": 0.9525
+        },
+        {
+          "text": "ICT CONCEPT",
+          "confidence": 0.9594
+        },
+        {
+          "text": "ORDER BLOCK",
+          "confidence": 0.9649
+        },
+        {
+          "text": "uf",
+          "confidence": 0.6263
+        }
+      ]
+    },
+    {
+      "seconds": 11.5,
+      "frame": "04-0011.50s.jpg",
+      "lines": [
+        {
+          "text": "TIME FRAME ANALYSIS",
+          "confidence": 0.9549
+        },
+        {
+          "text": "ICT CONCEPT",
+          "confidence": 0.9578
+        },
+        {
+          "text": "ORDER",
+          "confidence": 0.9656
+        },
+        {
+          "text": "ler Block",
+          "confidence": 0.8975
+        }
+      ]
+    },
+    {
+      "seconds": 14.37,
+      "frame": "05-0014.37s.jpg",
+      "lines": [
+        {
+          "text": "TIME FRAME ANALYSIS",
+          "confidence": 0.9599
+        },
+        {
+          "text": "ICT CONCEPT",
+          "confidence": 0.9578
+        },
+        {
+          "text": "ORDER",
+          "confidence": 0.9655
+        },
+        {
+          "text": "i",
+          "confidence": 0.6096
+        },
+        {
+          "text": "Order Block",
+          "confidence": 0.965
+        },
+        {
+          "text": "15M/1H",
+          "confidence": 0.8892
+        },
+        {
+          "text": "LIQUIDITY",
+          "confidence": 0.9597
+        }
+      ]
+    },
+    {
+      "seconds": 17.24,
+      "frame": "06-0017.24s.jpg",
+      "lines": [
+        {
+          "text": "TIME FRAME ANALYSIS",
+          "confidence": 0.959
+        },
+        {
+          "text": "ICT CONCEPT",
+          "confidence": 0.9588
+        },
+        {
+          "text": "ORDER",
+          "confidence": 0.9655
+        },
+        {
+          "text": "A",
+          "confidence": 0.615
+        },
+        {
+          "text": "Order Block",
+          "confidence": 0.9644
+        },
+        {
+          "text": "15M/1H",
+          "confidence": 0.8871
+        },
+        {
+          "text": "LIQUIDITY",
+          "confidence": 0.9613
+        },
+        {
+          "text": "Liquidity",
+          "confidence": 0.9595
+        }
+      ]
+    },
+    {
+      "seconds": 20.12,
+      "frame": "07-0020.12s.jpg",
+      "lines": [
+        {
+          "text": "TIME FRAME ANALYSIS",
+          "confidence": 0.9562
+        },
+        {
+          "text": "ICT CONCEPT",
+          "confidence": 0.9589
+        },
+        {
+          "text": "ORDER",
+          "confidence": 0.9648
+        },
+        {
+          "text": "Al",
+          "confidence": 0.6767
+        },
+        {
+          "text": "Order Block",
+          "confidence": 0.9603
+        },
+        {
+          "text": "1H",
+          "confidence": 0.9493
+        }
+      ]
+    }
+  ]
+}

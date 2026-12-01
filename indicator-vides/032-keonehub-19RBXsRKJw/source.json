@@ -1,0 +1,24 @@
+{
+  "index": 32,
+  "creator": "Keonehub",
+  "url": "https://www.facebook.com/share/r/19RBXsRKJw/",
+  "group": "8:38 AM (5)",
+  "directory": "032-keonehub-19RBXsRKJw",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T12:55:22.085123+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 2702610,
+    "sha256": "dc2b2ff0f5fc5a2ca6f45a37892dab46c5a2cb7124ef041029386ce4ec169c9b",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T12:55:27.309529+00:00"
+  },
+  "title": "Comment IV Wall for the free guide! | Keonehub",
+  "video_id": "3811404339025954",
+  "duration": 24.287,
+  "resolved_url": "https://m.facebook.com/watch/?v=3811404339025954&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.238679+00:00",
+  "review_method": "manual synthesis of complete machine transcript, saved description, and direct inspection of all eight sampled frames"
+}

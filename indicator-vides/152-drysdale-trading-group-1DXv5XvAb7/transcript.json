@@ -1,0 +1,269 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:20:14.586998+00:00",
+  "language": "en",
+  "language_probability": 0.9993757605552673,
+  "duration": 85.3798125,
+  "segments": [
+    {
+      "start": 0.02,
+      "end": 5.46,
+      "text": "The market is literally designed to stop you out before it moves in your direction.",
+      "avg_logprob": -0.157,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 5.46,
+      "end": 7.62,
+      "text": "Now, this isn't some conspiracy theory.",
+      "avg_logprob": -0.157,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 7.62,
+      "end": 10.06,
+      "text": "It's just auction market mechanics.",
+      "avg_logprob": -0.157,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 10.06,
+      "end": 11.46,
+      "text": "And here's how it works.",
+      "avg_logprob": -0.157,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 11.46,
+      "end": 14.54,
+      "text": "Big players need liquidity to fill their positions.",
+      "avg_logprob": -0.157,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 14.54,
+      "end": 15.7,
+      "text": "Where's the liquidity?",
+      "avg_logprob": -0.157,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 15.7,
+      "end": 18.06,
+      "text": "Well, it's generally right below your stop loss",
+      "avg_logprob": -0.157,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 18.06,
+      "end": 19.46,
+      "text": "and it's right above your entry.",
+      "avg_logprob": -0.157,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 19.46,
+      "end": 21.86,
+      "text": "So they push price to those levels,",
+      "avg_logprob": -0.157,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 21.86,
+      "end": 24.02,
+      "text": "they trigger all the retail stops,",
+      "avg_logprob": -0.157,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 24.02,
+      "end": 26.74,
+      "text": "they collect the liquidity and then move the market",
+      "avg_logprob": -0.157,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 26.74,
+      "end": 28.42,
+      "text": "where they were going all along.",
+      "avg_logprob": -0.157,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 28.42,
+      "end": 30.82,
+      "text": "Now you're not losing because you're bad at trading.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 30.82,
+      "end": 32.86,
+      "text": "You're losing because you're predictable.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 32.86,
+      "end": 35.22,
+      "text": "And I was too for years.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 35.22,
+      "end": 38.42,
+      "text": "This is why I trade view app value behavior",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 38.42,
+      "end": 40.22,
+      "text": "instead of drawing random levels.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 40.22,
+      "end": 41.54,
+      "text": "I want you to watch this.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 41.54,
+      "end": 43.94,
+      "text": "When price breaks below the value area",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 43.94,
+      "end": 47.54,
+      "text": "and immediately reclaims, that's not a failed breakdown.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 47.54,
+      "end": 49.1,
+      "text": "That's a liquidity grab.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 49.1,
+      "end": 51.78,
+      "text": "The smart money is just filling their longs",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 51.78,
+      "end": 55.22,
+      "text": "and that reclaim, well, this is your entry,",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 55.22,
+      "end": 56.26,
+      "text": "not the breakdown.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 56.26,
+      "end": 58.54,
+      "text": "I learned to stop chasing the breakdown",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 58.54,
+      "end": 60.9,
+      "text": "and start waiting for that reclaim.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 60.9,
+      "end": 62.42,
+      "text": "So here's what I know is coming.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 62.42,
+      "end": 65.58,
+      "text": "Retail traders who understand auction market theory",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 65.58,
+      "end": 68.1,
+      "text": "are going to start consistently taking money",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 68.1,
+      "end": 69.5,
+      "text": "from the traders who don't.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 69.5,
+      "end": 71.78,
+      "text": "The gap between those two groups",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 71.78,
+      "end": 74.06,
+      "text": "is going to get wider every single year.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 74.06,
+      "end": 77.66,
+      "text": "And the only question is which side do you want to be on?",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 77.66,
+      "end": 79.26,
+      "text": "So just comment the word trap",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 79.26,
+      "end": 81.78,
+      "text": "if you've been stopped out right before",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 81.78,
+      "end": 83.26,
+      "text": "the move you knew was coming.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 83.26,
+      "end": 85.54,
+      "text": "I'll show you exactly how to read it.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.002
+    }
+  ]
+}

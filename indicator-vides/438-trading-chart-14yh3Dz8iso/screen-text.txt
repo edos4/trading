@@ -1,0 +1,109 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+TRADING
+Target: 1010 00 (1.48
+%
+) 101000 Amount 1375.8
+Closed P&L: 7
+10
+ty: 0.372
+—
+——
+Stop: 671.90 (0.99%
+) 67190 Amount: 759
+
+[4.21s frame 01-0004.21s.jpg]
+mount 1
+7.46360 A
+60 (3 62
+get 72.463
+AGLINE
+Qty 0.37
+AS
+Rati
+9: 3-67
+Closed
+|
+0 Amoun
+99%) 6719
+Sto
+671.90 (0
+
+[8.42s frame 02-0008.42s.jpg]
+Inputs
+Style
+Visibility
+SETTINGS
+Gh)
+TRADING
+TAGLINE HERE
+¥
+ZigZag Length
+Show Zigzag
+Fib Factor for breakout confirmati\n
+Text Size
+tiny v
+Delete Old/Broken Boxes
+BU-OB DISPLAY SETTINGS
+Color Border Color CJ Text Color C}
+BE-OB DISPLAY SETTINGS
+Color Border Color [ ] Text Color (]
+BU-BB & BU-MB DISPLAY SETTINGS
+Color Border Color Text Color
+MICDIAV SETTINGS
+
+[12.64s frame 03-0012.64s.jpg]
+Inputs
+Style
+Visibility
+SETTINGS
+TR DING
+TAGLINE
+ZigZag Length
+Y) Show Zigzag
+Fib Factor for breakout
+‘on
+Text Size
+tiny v
+Y) Delete
+BU-OB DISP
+Color
+BE
+Border Color
+text cotor
+STE EP
+BU-BB & BU-MB DISPLAY SETTINGS
+Color Border Color Text Color
+RE BPR 2 RE AAR AV CETTINGS
+
+[16.85s frame 04-0016.85s.jpg]
+TAGLINE HERE
+|
+Bu-OB
+
+[21.06s frame 05-0021.06s.jpg]
+TRADING
+TAGLINE HERE
+Bu-OB
+Bu-OB
+BLOCK
+
+[25.27s frame 06-0025.27s.jpg]
+TR
+TAGLINE HERE
+NG
+Target: 1866.02 (2.73%) 186602, Amount: 1666.
+=. {-
+open P&L: 1380.34, Qty: 0.357
+Risk/Reward Ratio: 2.67
+©
+|
+|
+O
+Stop: 699.76 (1.03%) 69976, Amount: 750
+Bu-OB
+
+[29.48s frame 07-0029.48s.jpg]
+TAGLINE HERE
+‘3

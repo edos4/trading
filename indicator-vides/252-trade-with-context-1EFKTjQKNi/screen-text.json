@@ -1,0 +1,95 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 4.06,
+      "frame": "01-0004.06s.jpg",
+      "lines": [
+        {
+          "text": "ME SETU",
+          "confidence": 0.9031
+        }
+      ]
+    },
+    {
+      "seconds": 8.13,
+      "frame": "02-0008.13s.jpg",
+      "lines": [
+        {
+          "text": "TO ANGE",
+          "confidence": 0.9595
+        },
+        {
+          "text": "it |",
+          "confidence": 0.7178
+        },
+        {
+          "text": "|",
+          "confidence": 0.7945
+        }
+      ]
+    },
+    {
+      "seconds": 12.19,
+      "frame": "03-0012.19s.jpg",
+      "lines": [
+        {
+          "text": "i |",
+          "confidence": 0.682
+        },
+        {
+          "text": "|",
+          "confidence": 0.9484
+        }
+      ]
+    },
+    {
+      "seconds": 16.26,
+      "frame": "04-0016.26s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 20.32,
+      "frame": "05-0020.32s.jpg",
+      "lines": [
+        {
+          "text": "Lat\"",
+          "confidence": 0.5606
+        }
+      ]
+    },
+    {
+      "seconds": 24.39,
+      "frame": "06-0024.39s.jpg",
+      "lines": [
+        {
+          "text": "ot",
+          "confidence": 0.5947
+        },
+        {
+          "text": "i",
+          "confidence": 0.7492
+        },
+        {
+          "text": "4",
+          "confidence": 0.831
+        }
+      ]
+    },
+    {
+      "seconds": 28.45,
+      "frame": "07-0028.45s.jpg",
+      "lines": [
+        {
+          "text": "Full breakdown on YouTube",
+          "confidence": 0.9559
+        }
+      ]
+    }
+  ]
+}

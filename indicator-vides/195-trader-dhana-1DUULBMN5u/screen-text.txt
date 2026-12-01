@@ -1,0 +1,66 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+Bull Cup & Handle pattern
+Resistance line
+if
+
+[2.74s frame 01-0002.74s.jpg]
+Bull Cup & Handle pattern
+Resistance line
+i
+al
+"
+Ih
+|
+
+[5.47s frame 02-0005.47s.jpg]
+Bull Cup & Handle pattern
+Resistance line
+3
+~
+RESISTANCE LINE
+|
+to?
+| |
+|
+|
+|
+
+[8.21s frame 03-0008.21s.jpg]
+Bull Cup & Handle pattern
+Resistance line
+S
+RESISTANCE LINE
+lb
+
+[10.94s frame 04-0010.94s.jpg]
+Bull Cup & Handle pattern
+Resistance line
+BREAKOUT
+
+[13.68s frame 05-0013.68s.jpg]
+Bull Cup & Handle pattern
+Resistance line
+TARGET
+@
+OUT
+—
+YA
+
+[16.41s frame 06-0016.41s.jpg]
+Bull Cup & Handle pattern
+Resistance line
+TARGET
+7 \
+\/
+oe
+BR
+OUT
+|
+
+[19.15s frame 07-0019.15s.jpg]
+Bull Cup & Handle pattern
+Resistance line
+S
+i

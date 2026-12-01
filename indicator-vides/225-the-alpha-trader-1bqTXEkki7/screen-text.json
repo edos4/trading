@@ -1,0 +1,209 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "New Trader X",
+          "confidence": 0.9282
+        },
+        {
+          "text": "—",
+          "confidence": 0.7161
+        },
+        {
+          "text": "i",
+          "confidence": 0.5533
+        }
+      ]
+    },
+    {
+      "seconds": 2.84,
+      "frame": "01-0002.84s.jpg",
+      "lines": [
+        {
+          "text": "New Trader",
+          "confidence": 0.9671
+        },
+        {
+          "text": "|",
+          "confidence": 0.9379
+        },
+        {
+          "text": "|",
+          "confidence": 0.8154
+        }
+      ]
+    },
+    {
+      "seconds": 5.68,
+      "frame": "02-0005.68s.jpg",
+      "lines": [
+        {
+          "text": "New",
+          "confidence": 0.9681
+        },
+        {
+          "text": "—",
+          "confidence": 0.6176
+        },
+        {
+          "text": "HL",
+          "confidence": 0.954
+        }
+      ]
+    },
+    {
+      "seconds": 8.52,
+      "frame": "03-0008.52s.jpg",
+      "lines": [
+        {
+          "text": "New Trader X",
+          "confidence": 0.9237
+        },
+        {
+          "text": "Hh",
+          "confidence": 0.9681
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9517
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9657
+        }
+      ]
+    },
+    {
+      "seconds": 11.36,
+      "frame": "04-0011.36s.jpg",
+      "lines": [
+        {
+          "text": "New Trader X",
+          "confidence": 0.9195
+        },
+        {
+          "text": "Hh",
+          "confidence": 0.9598
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9613
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9609
+        }
+      ]
+    },
+    {
+      "seconds": 14.2,
+      "frame": "05-0014.20s.jpg",
+      "lines": [
+        {
+          "text": "Professional",
+          "confidence": 0.965
+        },
+        {
+          "text": "Hh",
+          "confidence": 0.9676
+        },
+        {
+          "text": "HL",
+          "confidence": 0.956
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9645
+        }
+      ]
+    },
+    {
+      "seconds": 17.04,
+      "frame": "06-0017.04s.jpg",
+      "lines": [
+        {
+          "text": "Professional Trader",
+          "confidence": 0.938
+        },
+        {
+          "text": "Shooting star",
+          "confidence": 0.9645
+        },
+        {
+          "text": "Hh",
+          "confidence": 0.9676
+        },
+        {
+          "text": "Pull back",
+          "confidence": 0.7976
+        },
+        {
+          "text": "\\",
+          "confidence": 0.9172
+        },
+        {
+          "text": "toplo",
+          "confidence": 0.8285
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9592
+        },
+        {
+          "text": "h",
+          "confidence": 0.9092
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9649
+        },
+        {
+          "text": "Target “ Target 1:3",
+          "confidence": 0.9158
+        }
+      ]
+    },
+    {
+      "seconds": 19.88,
+      "frame": "07-0019.88s.jpg",
+      "lines": [
+        {
+          "text": "Professional Trader",
+          "confidence": 0.9376
+        },
+        {
+          "text": "Shooting star",
+          "confidence": 0.9645
+        },
+        {
+          "text": "Pull, back",
+          "confidence": 0.7105
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9542
+        },
+        {
+          "text": "|",
+          "confidence": 0.7579
+        },
+        {
+          "text": "h",
+          "confidence": 0.8979
+        },
+        {
+          "text": "|",
+          "confidence": 0.8709
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9652
+        }
+      ]
+    }
+  ]
+}

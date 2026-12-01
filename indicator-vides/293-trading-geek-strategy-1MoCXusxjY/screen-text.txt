@@ -1,0 +1,63 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+Millionaire Reveals Elon Musk's
+5-Step Success Algorithm
+Elon
+Yar
+2
+—
+
+[3.39s frame 01-0003.39s.jpg]
+Millionaire Reveals Elon Musk's
+5-Step Success Algorithm
+-
+search
+200
+ure |
+ome
+calls
+/ US Dar
+11406"
+
+[6.78s frame 02-0006.78s.jpg]
+Millionaire Reveals Elon Musk's
+»
+yourrequirements
+»
+en
+th
+
+[10.16s frame 03-0010.16s.jpg]
+Reveals Elon Musk's
+=
+
+[13.55s frame 04-0013.55s.jpg]
+Millionaire Reveals Elon Musk's
+rithm
+; Alga
+\
+IS
+‘2
+
+[16.94s frame 05-0016.94s.jpg]
+Millionaire Reveals Elon Musk's
+5-Step Success Algorithm
+=
+A
+)
+Wa
+AY
+
+[20.33s frame 06-0020.33s.jpg]
+Millionaire Reveals Elon Musk's
+5-Step Success Algorithm
+~
+me alm
+
+[23.72s frame 07-0023.72s.jpg]
+Millionaire Reveals Elon Musk's
+5-Step Success Algorithm
+La
+\
+‘

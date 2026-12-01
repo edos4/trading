@@ -1,0 +1,24 @@
+{
+  "index": 337,
+  "creator": "Mananjay Capital",
+  "url": "https://www.facebook.com/share/v/1dsfGi8iiF/",
+  "group": "9:12 AM (16)",
+  "directory": "337-mananjay-capital-1dsfGi8iiF",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:16:42.288039+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 755501,
+    "sha256": "4858877a009885d815449f8d17198ec4e16b8ca0da8341ba8e96d406fe02f154",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:17:11.098712+00:00"
+  },
+  "title": "2.2K views · 1.7K reactions | Classes chart pattern 📊 . . . #stockmarket #viralreels #trendingreels | Mananjay Capital",
+  "video_id": "1448236867236121",
+  "duration": 5.04,
+  "resolved_url": "https://m.facebook.com/watch/?v=1448236867236121&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.326289+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

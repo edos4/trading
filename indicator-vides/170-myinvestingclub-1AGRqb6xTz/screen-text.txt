@@ -1,0 +1,66 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+DryShips Inc.
+|
+— —
+prs
+=
+\ i
+THERE;SSA\
+CONGRESS MEMBERS JUST
+BEAT THE S&P 500!
+
+[4.56s frame 01-0004.56s.jpg]
+DryShips Inc.
+pe
+qi
+|
+=
+Les
+—
+TH ERE'S
+CONGRESS MEMBERS JUST
+BEAT THE S&P 500!
+
+[9.13s frame 02-0009.13s.jpg]
+> DryShips Inc.
+pel,
+|
+=
+IS ONLY UPM2%
+r
+
+[13.69s frame 03-0013.69s.jpg]
+|
+
+[18.26s frame 04-0018.26s.jpg]
+Inc.
+Uf
+=
+|
+4
+WHEN TH GHT IT
+
+[22.82s frame 05-0022.82s.jpg]
+€
+|
+A
+f
+=
+
+[27.39s frame 06-0027.39s.jpg]
+ryShips Inc.
+—
+a
+[
+|
+J!
+COM M
+
+[31.95s frame 07-0031.95s.jpg]
+ DryShips Inc.
+=
+=
+|
+TO

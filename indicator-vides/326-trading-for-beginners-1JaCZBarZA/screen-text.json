@@ -1,0 +1,505 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "The Trendline Trap",
+          "confidence": 0.9361
+        },
+        {
+          "text": "Why Smart Traders",
+          "confidence": 0.9644
+        },
+        {
+          "text": "Wait for the Order Block",
+          "confidence": 0.9653
+        },
+        {
+          "text": "ire",
+          "confidence": 0.7085
+        },
+        {
+          "text": "|",
+          "confidence": 0.9234
+        },
+        {
+          "text": "3RD TOUCH BLINDLY",
+          "confidence": 0.9543
+        },
+        {
+          "text": "AVOID BUYING THE",
+          "confidence": 0.9639
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9518
+        },
+        {
+          "text": "Impul \"by",
+          "confidence": 0.7511
+        },
+        {
+          "text": "Pull Back",
+          "confidence": 0.9691
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9618
+        },
+        {
+          "text": "|",
+          "confidence": 0.6753
+        },
+        {
+          "text": "‘Order Block",
+          "confidence": 0.8146
+        },
+        {
+          "text": "SMART MONEY",
+          "confidence": 0.9659
+        },
+        {
+          "text": "ENTRY ZONE",
+          "confidence": 0.9669
+        }
+      ]
+    },
+    {
+      "seconds": 2.12,
+      "frame": "01-0002.12s.jpg",
+      "lines": [
+        {
+          "text": "The Trendline Trap",
+          "confidence": 0.9361
+        },
+        {
+          "text": "Why Smart Traders",
+          "confidence": 0.9641
+        },
+        {
+          "text": "Wait for the Order Block",
+          "confidence": 0.9632
+        },
+        {
+          "text": "(",
+          "confidence": 0.5606
+        },
+        {
+          "text": "Ag",
+          "confidence": 0.6528
+        },
+        {
+          "text": "3RD TOUCH BLINDLY",
+          "confidence": 0.9538
+        },
+        {
+          "text": "AVOID BUYING THE",
+          "confidence": 0.963
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9538
+        },
+        {
+          "text": "Pull Back",
+          "confidence": 0.9692
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9595
+        },
+        {
+          "text": "Order Block",
+          "confidence": 0.7557
+        },
+        {
+          "text": "SMART MONEY",
+          "confidence": 0.9643
+        },
+        {
+          "text": "ENTRY ZONE",
+          "confidence": 0.9673
+        },
+        {
+          "text": "haf",
+          "confidence": 0.6242
+        }
+      ]
+    },
+    {
+      "seconds": 4.24,
+      "frame": "02-0004.24s.jpg",
+      "lines": [
+        {
+          "text": "The Trendline Trap",
+          "confidence": 0.9409
+        },
+        {
+          "text": "Why Smart Traders",
+          "confidence": 0.9665
+        },
+        {
+          "text": "Wait for the Order Block",
+          "confidence": 0.9607
+        },
+        {
+          "text": "| \"|",
+          "confidence": 0.6472
+        },
+        {
+          "text": "3RD TOUCH BLINDLY",
+          "confidence": 0.9546
+        },
+        {
+          "text": "AVOID BUYING THE",
+          "confidence": 0.9627
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9598
+        },
+        {
+          "text": "Pull Back",
+          "confidence": 0.9694
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9664
+        },
+        {
+          "text": "ite",
+          "confidence": 0.5971
+        },
+        {
+          "text": "Order Bl Block",
+          "confidence": 0.7872
+        },
+        {
+          "text": "SMART MONEY",
+          "confidence": 0.9666
+        },
+        {
+          "text": "ENTRY ZONE",
+          "confidence": 0.9674
+        }
+      ]
+    },
+    {
+      "seconds": 6.36,
+      "frame": "03-0006.36s.jpg",
+      "lines": [
+        {
+          "text": "The Trendline Trap",
+          "confidence": 0.941
+        },
+        {
+          "text": "Why Smart Traders",
+          "confidence": 0.9641
+        },
+        {
+          "text": "Wait for the Order Block",
+          "confidence": 0.9644
+        },
+        {
+          "text": "|",
+          "confidence": 0.6924
+        },
+        {
+          "text": "i",
+          "confidence": 0.6554
+        },
+        {
+          "text": "3RD TOUCH BLINDLY",
+          "confidence": 0.9551
+        },
+        {
+          "text": "AVOID BUYING THE",
+          "confidence": 0.9597
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9577
+        },
+        {
+          "text": "Pull Back",
+          "confidence": 0.9663
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9609
+        },
+        {
+          "text": "ite",
+          "confidence": 0.6113
+        },
+        {
+          "text": "_ Order BI Block",
+          "confidence": 0.7837
+        },
+        {
+          "text": "SMART MONEY",
+          "confidence": 0.9619
+        },
+        {
+          "text": "ENTRY ZONE",
+          "confidence": 0.9662
+        }
+      ]
+    },
+    {
+      "seconds": 8.49,
+      "frame": "04-0008.49s.jpg",
+      "lines": [
+        {
+          "text": "The Trendline Trap",
+          "confidence": 0.9413
+        },
+        {
+          "text": "Why Smart Traders",
+          "confidence": 0.9662
+        },
+        {
+          "text": "Wait for the Order Block",
+          "confidence": 0.9636
+        },
+        {
+          "text": "|",
+          "confidence": 0.7179
+        },
+        {
+          "text": "3RD TOUCH BLINDLY",
+          "confidence": 0.9534
+        },
+        {
+          "text": "AVOID BUYING THE",
+          "confidence": 0.9608
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9548
+        },
+        {
+          "text": "Pull Back",
+          "confidence": 0.9695
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9648
+        },
+        {
+          "text": "ite",
+          "confidence": 0.5504
+        },
+        {
+          "text": "Bl Block",
+          "confidence": 0.8483
+        },
+        {
+          "text": "SMART MONEY",
+          "confidence": 0.9669
+        },
+        {
+          "text": "ENTRY ZONE",
+          "confidence": 0.9671
+        }
+      ]
+    },
+    {
+      "seconds": 10.61,
+      "frame": "05-0010.61s.jpg",
+      "lines": [
+        {
+          "text": "The Trendline Trap",
+          "confidence": 0.9421
+        },
+        {
+          "text": "Why Smart Traders",
+          "confidence": 0.966
+        },
+        {
+          "text": "Wait for the Order Block",
+          "confidence": 0.9636
+        },
+        {
+          "text": "Hy",
+          "confidence": 0.5792
+        },
+        {
+          "text": "|",
+          "confidence": 0.7497
+        },
+        {
+          "text": "3RD TOUCH BLINDLY",
+          "confidence": 0.9557
+        },
+        {
+          "text": "AVOID BUYING THE",
+          "confidence": 0.9604
+        },
+        {
+          "text": "Pull Back",
+          "confidence": 0.9694
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.967
+        },
+        {
+          "text": "Bl",
+          "confidence": 0.726
+        },
+        {
+          "text": "SMART MONEY",
+          "confidence": 0.9656
+        },
+        {
+          "text": "|",
+          "confidence": 0.6039
+        },
+        {
+          "text": "ENTRY ZONE",
+          "confidence": 0.9659
+        },
+        {
+          "text": "-",
+          "confidence": 0.5733
+        }
+      ]
+    },
+    {
+      "seconds": 12.73,
+      "frame": "06-0012.73s.jpg",
+      "lines": [
+        {
+          "text": "The Trendline Trap",
+          "confidence": 0.9419
+        },
+        {
+          "text": "Why Smart Traders",
+          "confidence": 0.9646
+        },
+        {
+          "text": "Wait for the Order Block",
+          "confidence": 0.9615
+        },
+        {
+          "text": "(",
+          "confidence": 0.6284
+        },
+        {
+          "text": "Ang",
+          "confidence": 0.6173
+        },
+        {
+          "text": "3RD TOUCH BLINDLY",
+          "confidence": 0.9526
+        },
+        {
+          "text": "AVOID BUYING THE",
+          "confidence": 0.9611
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9555
+        },
+        {
+          "text": "Pull Back",
+          "confidence": 0.9661
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9624
+        },
+        {
+          "text": "ite",
+          "confidence": 0.6376
+        },
+        {
+          "text": "Order Block",
+          "confidence": 0.9666
+        },
+        {
+          "text": "SMART MONEY",
+          "confidence": 0.964
+        },
+        {
+          "text": "ENTRY ZONE",
+          "confidence": 0.9671
+        },
+        {
+          "text": "-",
+          "confidence": 0.6052
+        }
+      ]
+    },
+    {
+      "seconds": 14.85,
+      "frame": "07-0014.85s.jpg",
+      "lines": [
+        {
+          "text": "The Trendline Trap",
+          "confidence": 0.9346
+        },
+        {
+          "text": "Why Smart Traders",
+          "confidence": 0.9668
+        },
+        {
+          "text": "Wait for the Order Block",
+          "confidence": 0.9641
+        },
+        {
+          "text": "|",
+          "confidence": 0.7531
+        },
+        {
+          "text": "i",
+          "confidence": 0.6965
+        },
+        {
+          "text": "3RD TOUCH BLINDLY",
+          "confidence": 0.9444
+        },
+        {
+          "text": "AVOID BUYING THE",
+          "confidence": 0.9609
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9571
+        },
+        {
+          "text": "Pull Back",
+          "confidence": 0.9661
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9607
+        },
+        {
+          "text": "ite",
+          "confidence": 0.6677
+        },
+        {
+          "text": "Order",
+          "confidence": 0.9653
+        },
+        {
+          "text": "SMART MONEY",
+          "confidence": 0.9633
+        },
+        {
+          "text": "ENTRY ZONE",
+          "confidence": 0.967
+        },
+        {
+          "text": "laf -",
+          "confidence": 0.5682
+        }
+      ]
+    }
+  ]
+}

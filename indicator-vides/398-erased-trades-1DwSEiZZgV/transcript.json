@@ -1,0 +1,66 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:32:26.213256+00:00",
+  "language": "en",
+  "language_probability": 0.9971364736557007,
+  "duration": 26.1224375,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "No one understands this pattern.",
+      "avg_logprob": -0.199,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 2.0,
+      "end": 6.0,
+      "text": "When price reaches a high time frame resistance level and leaves the swing low, then price",
+      "avg_logprob": -0.199,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 6.0,
+      "end": 10.36,
+      "text": "fails to revisit it and runs through the high creating a shift in market structure.",
+      "avg_logprob": -0.199,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 10.36,
+      "end": 13.0,
+      "text": "The last up close candle is your mitigation block.",
+      "avg_logprob": -0.199,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 13.0,
+      "end": 17.24,
+      "text": "The theory behind it is that institutional traders are selling the trend but once it",
+      "avg_logprob": -0.199,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 17.24,
+      "end": 20.36,
+      "text": "shifts bullish they want to cover their losses at that level.",
+      "avg_logprob": -0.199,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 20.36,
+      "end": 24.48,
+      "text": "If you pair this with an imbalance, time of day and a strong drone liquidity,",
+      "avg_logprob": -0.199,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 24.48,
+      "end": 26.08,
+      "text": "have a high probability trade.",
+      "avg_logprob": -0.409,
+      "no_speech_prob": 0.004
+    }
+  ]
+}

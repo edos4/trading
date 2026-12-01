@@ -1,0 +1,709 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "BREAKER BLOCK ENTRY SETUP",
+          "confidence": 0.9081
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.9694
+        },
+        {
+          "text": "Smart Money Concept |",
+          "confidence": 0.9037
+        },
+        {
+          "text": "DATE: October 26, 2023",
+          "confidence": 0.9673
+        },
+        {
+          "text": "CLEAN BEARISH",
+          "confidence": 0.9652
+        },
+        {
+          "text": "MOVE",
+          "confidence": 0.9691
+        },
+        {
+          "text": "FVG",
+          "confidence": 0.9055
+        },
+        {
+          "text": "FVG",
+          "confidence": 0.9014
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9556
+        },
+        {
+          "text": "BREAKOUT",
+          "confidence": 0.964
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9123
+        },
+        {
+          "text": "CHOCH",
+          "confidence": 0.9171
+        },
+        {
+          "text": "NTRY",
+          "confidence": 0.908
+        },
+        {
+          "text": "RESISTANCE",
+          "confidence": 0.9675
+        },
+        {
+          "text": "J",
+          "confidence": 0.6326
+        },
+        {
+          "text": "AREA",
+          "confidence": 0.9687
+        },
+        {
+          "text": "2",
+          "confidence": 0.6219
+        },
+        {
+          "text": "—",
+          "confidence": 0.6854
+        },
+        {
+          "text": "SUPPORT",
+          "confidence": 0.9697
+        },
+        {
+          "text": "DI",
+          "confidence": 0.9098
+        },
+        {
+          "text": "King SMC Master",
+          "confidence": 0.9662
+        }
+      ]
+    },
+    {
+      "seconds": 0.7,
+      "frame": "01-0000.70s.jpg",
+      "lines": [
+        {
+          "text": "BREAKER BLOCK ENTRY SETUP",
+          "confidence": 0.9081
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.9694
+        },
+        {
+          "text": "Smart Money Concept |",
+          "confidence": 0.9037
+        },
+        {
+          "text": "DATE: October 26, 2023",
+          "confidence": 0.9673
+        },
+        {
+          "text": "CLEAN BEARISH",
+          "confidence": 0.9652
+        },
+        {
+          "text": "MOVE",
+          "confidence": 0.9691
+        },
+        {
+          "text": "FVG",
+          "confidence": 0.9055
+        },
+        {
+          "text": "FVG",
+          "confidence": 0.9014
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9556
+        },
+        {
+          "text": "BREAKOUT",
+          "confidence": 0.964
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9123
+        },
+        {
+          "text": "CHOCH",
+          "confidence": 0.9171
+        },
+        {
+          "text": "NTRY",
+          "confidence": 0.908
+        },
+        {
+          "text": "RESISTANCE",
+          "confidence": 0.9675
+        },
+        {
+          "text": "J",
+          "confidence": 0.6326
+        },
+        {
+          "text": "AREA",
+          "confidence": 0.9687
+        },
+        {
+          "text": "2",
+          "confidence": 0.6219
+        },
+        {
+          "text": "—",
+          "confidence": 0.6854
+        },
+        {
+          "text": "SUPPORT",
+          "confidence": 0.9697
+        },
+        {
+          "text": "DI",
+          "confidence": 0.9098
+        },
+        {
+          "text": "King SMC Master",
+          "confidence": 0.9662
+        }
+      ]
+    },
+    {
+      "seconds": 1.4,
+      "frame": "02-0001.40s.jpg",
+      "lines": [
+        {
+          "text": "BREAKER ENTRY SETUP",
+          "confidence": 0.9569
+        },
+        {
+          "text": "Smart Money Concept",
+          "confidence": 0.9589
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.9689
+        },
+        {
+          "text": "DATE: October 26, 2023",
+          "confidence": 0.964
+        },
+        {
+          "text": "CLEAN BEARISH",
+          "confidence": 0.966
+        },
+        {
+          "text": "MOVE",
+          "confidence": 0.9687
+        },
+        {
+          "text": "FVG",
+          "confidence": 0.8984
+        },
+        {
+          "text": "FVG",
+          "confidence": 0.9108
+        },
+        {
+          "text": "f",
+          "confidence": 0.553
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.961
+        },
+        {
+          "text": "BREAKOUT",
+          "confidence": 0.9576
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9251
+        },
+        {
+          "text": "CHOCH",
+          "confidence": 0.9251
+        },
+        {
+          "text": "NTRY",
+          "confidence": 0.9222
+        },
+        {
+          "text": "RESISTANCE",
+          "confidence": 0.9608
+        },
+        {
+          "text": "egal",
+          "confidence": 0.5573
+        },
+        {
+          "text": "AREA",
+          "confidence": 0.9695
+        },
+        {
+          "text": "SUPPORT",
+          "confidence": 0.9695
+        },
+        {
+          "text": "DI",
+          "confidence": 0.6686
+        },
+        {
+          "text": "King SMC Master",
+          "confidence": 0.9651
+        }
+      ]
+    },
+    {
+      "seconds": 2.09,
+      "frame": "03-0002.09s.jpg",
+      "lines": [
+        {
+          "text": "BREAKER BLOCK ENTRY SETUP",
+          "confidence": 0.9062
+        },
+        {
+          "text": "Smart Money Concept",
+          "confidence": 0.9628
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.9689
+        },
+        {
+          "text": "DATE: October 26, 2023",
+          "confidence": 0.9637
+        },
+        {
+          "text": "CLEAN BEARISH",
+          "confidence": 0.9665
+        },
+        {
+          "text": "CLEAN BULLISH",
+          "confidence": 0.7866
+        },
+        {
+          "text": "MOVE",
+          "confidence": 0.9691
+        },
+        {
+          "text": "FVG",
+          "confidence": 0.9245
+        },
+        {
+          "text": "FVG",
+          "confidence": 0.908
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9609
+        },
+        {
+          "text": "BREAKOUT",
+          "confidence": 0.9646
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9117
+        },
+        {
+          "text": "CHOCH",
+          "confidence": 0.9187
+        },
+        {
+          "text": "NTRY",
+          "confidence": 0.9195
+        },
+        {
+          "text": "RESISTANCE",
+          "confidence": 0.9653
+        },
+        {
+          "text": "J",
+          "confidence": 0.5725
+        },
+        {
+          "text": "sTOP-LOSS AREA",
+          "confidence": 0.8307
+        },
+        {
+          "text": "SUPPORT",
+          "confidence": 0.9698
+        },
+        {
+          "text": "DN",
+          "confidence": 0.5706
+        },
+        {
+          "text": "King SMC Master",
+          "confidence": 0.9647
+        }
+      ]
+    },
+    {
+      "seconds": 2.79,
+      "frame": "04-0002.79s.jpg",
+      "lines": [
+        {
+          "text": "BREAKER BLOCK ENTRY SETUP",
+          "confidence": 0.9062
+        },
+        {
+          "text": "Smart Money Concept",
+          "confidence": 0.9628
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.9689
+        },
+        {
+          "text": "DATE: October 26, 2023",
+          "confidence": 0.9637
+        },
+        {
+          "text": "CLEAN BEARISH",
+          "confidence": 0.9665
+        },
+        {
+          "text": "CLEAN BULLISH",
+          "confidence": 0.7866
+        },
+        {
+          "text": "MOVE",
+          "confidence": 0.9691
+        },
+        {
+          "text": "FVG",
+          "confidence": 0.9245
+        },
+        {
+          "text": "FVG",
+          "confidence": 0.908
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9609
+        },
+        {
+          "text": "BREAKOUT",
+          "confidence": 0.9646
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9117
+        },
+        {
+          "text": "CHOCH",
+          "confidence": 0.9187
+        },
+        {
+          "text": "NTRY",
+          "confidence": 0.9195
+        },
+        {
+          "text": "RESISTANCE",
+          "confidence": 0.9653
+        },
+        {
+          "text": "J",
+          "confidence": 0.5725
+        },
+        {
+          "text": "sTOP-LOSS AREA",
+          "confidence": 0.8307
+        },
+        {
+          "text": "SUPPORT",
+          "confidence": 0.9698
+        },
+        {
+          "text": "DN",
+          "confidence": 0.5706
+        },
+        {
+          "text": "King SMC Master",
+          "confidence": 0.9647
+        }
+      ]
+    },
+    {
+      "seconds": 3.49,
+      "frame": "05-0003.49s.jpg",
+      "lines": [
+        {
+          "text": "BREAKER BLOCK ENTRY SETUP",
+          "confidence": 0.8919
+        },
+        {
+          "text": "Smart Money Concept",
+          "confidence": 0.9625
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.9689
+        },
+        {
+          "text": "DATE: October 26, 2023",
+          "confidence": 0.9654
+        },
+        {
+          "text": "CLEAN BEARISH",
+          "confidence": 0.9655
+        },
+        {
+          "text": "CLEAN BULLISH",
+          "confidence": 0.7923
+        },
+        {
+          "text": "MOVE",
+          "confidence": 0.9689
+        },
+        {
+          "text": "|",
+          "confidence": 0.68
+        },
+        {
+          "text": "FVG",
+          "confidence": 0.9232
+        },
+        {
+          "text": "FVG",
+          "confidence": 0.9088
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9594
+        },
+        {
+          "text": "f",
+          "confidence": 0.5523
+        },
+        {
+          "text": "BREAKOUT",
+          "confidence": 0.965
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.8966
+        },
+        {
+          "text": "CHOCH",
+          "confidence": 0.9217
+        },
+        {
+          "text": "NTRY",
+          "confidence": 0.9239
+        },
+        {
+          "text": "RESISTANCE",
+          "confidence": 0.9658
+        },
+        {
+          "text": "J",
+          "confidence": 0.7413
+        },
+        {
+          "text": "sTOP-LOSS AREA",
+          "confidence": 0.8661
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6934
+        },
+        {
+          "text": "SUPPORT",
+          "confidence": 0.9697
+        },
+        {
+          "text": "King SMC Master",
+          "confidence": 0.9662
+        }
+      ]
+    },
+    {
+      "seconds": 4.19,
+      "frame": "06-0004.19s.jpg",
+      "lines": [
+        {
+          "text": "BREAKER BLOCK ENTRY SETUP",
+          "confidence": 0.8772
+        },
+        {
+          "text": "Smart Money Concept",
+          "confidence": 0.9652
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.9692
+        },
+        {
+          "text": "DATE: October 26, 2023",
+          "confidence": 0.968
+        },
+        {
+          "text": "CLEAN BEARISH",
+          "confidence": 0.9661
+        },
+        {
+          "text": "CLEAN BULLISH",
+          "confidence": 0.7953
+        },
+        {
+          "text": "MOVE",
+          "confidence": 0.9688
+        },
+        {
+          "text": "|",
+          "confidence": 0.68
+        },
+        {
+          "text": "FVG",
+          "confidence": 0.9247
+        },
+        {
+          "text": "FVG",
+          "confidence": 0.9097
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9618
+        },
+        {
+          "text": "BREAKOUT",
+          "confidence": 0.9612
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.8772
+        },
+        {
+          "text": "CHOCH",
+          "confidence": 0.9188
+        },
+        {
+          "text": "NTRY",
+          "confidence": 0.9214
+        },
+        {
+          "text": "RESISTANCE",
+          "confidence": 0.9633
+        },
+        {
+          "text": "J",
+          "confidence": 0.6862
+        },
+        {
+          "text": "AREA",
+          "confidence": 0.9691
+        },
+        {
+          "text": "SUPPORT",
+          "confidence": 0.9695
+        },
+        {
+          "text": "King SMC Master",
+          "confidence": 0.9662
+        }
+      ]
+    },
+    {
+      "seconds": 4.88,
+      "frame": "07-0004.88s.jpg",
+      "lines": [
+        {
+          "text": "BREAKER BLOCK ENTRY SETUP",
+          "confidence": 0.8772
+        },
+        {
+          "text": "Smart Money Concept",
+          "confidence": 0.9652
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.9692
+        },
+        {
+          "text": "DATE: October 26, 2023",
+          "confidence": 0.968
+        },
+        {
+          "text": "CLEAN BEARISH",
+          "confidence": 0.9661
+        },
+        {
+          "text": "CLEAN BULLISH",
+          "confidence": 0.7953
+        },
+        {
+          "text": "MOVE",
+          "confidence": 0.9688
+        },
+        {
+          "text": "|",
+          "confidence": 0.68
+        },
+        {
+          "text": "FVG",
+          "confidence": 0.9247
+        },
+        {
+          "text": "FVG",
+          "confidence": 0.9097
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9618
+        },
+        {
+          "text": "BREAKOUT",
+          "confidence": 0.9612
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.8772
+        },
+        {
+          "text": "CHOCH",
+          "confidence": 0.9188
+        },
+        {
+          "text": "NTRY",
+          "confidence": 0.9214
+        },
+        {
+          "text": "RESISTANCE",
+          "confidence": 0.9633
+        },
+        {
+          "text": "J",
+          "confidence": 0.6862
+        },
+        {
+          "text": "AREA",
+          "confidence": 0.9691
+        },
+        {
+          "text": "SUPPORT",
+          "confidence": 0.9695
+        },
+        {
+          "text": "King SMC Master",
+          "confidence": 0.9662
+        }
+      ]
+    }
+  ]
+}

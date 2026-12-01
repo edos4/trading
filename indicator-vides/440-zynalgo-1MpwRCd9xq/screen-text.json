@@ -1,0 +1,247 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Indicators, metrics, and strategies",
+          "confidence": 0.9569
+        },
+        {
+          "text": "FAVORITES",
+          "confidence": 0.9611
+        },
+        {
+          "text": "W Scalper Pro v4.1 |",
+          "confidence": 0.8347
+        },
+        {
+          "text": "MAY SCRIPTS",
+          "confidence": 0.7829
+        },
+        {
+          "text": "Co",
+          "confidence": 0.8083
+        },
+        {
+          "text": "Scalper Pro v4 [Te",
+          "confidence": 0.8892
+        },
+        {
+          "text": "What",
+          "confidence": 0.9675
+        },
+        {
+          "text": "if You",
+          "confidence": 0.8683
+        },
+        {
+          "text": "Catch Pr",
+          "confidence": 0.8983
+        },
+        {
+          "text": "The Move",
+          "confidence": 0.9634
+        },
+        {
+          "text": "di]",
+          "confidence": 0.8361
+        },
+        {
+          "text": "picks",
+          "confidence": 0.9698
+        },
+        {
+          "text": "ai] Top",
+          "confidence": 0.8315
+        },
+        {
+          "text": "Cy",
+          "confidence": 0.7122
+        }
+      ]
+    },
+    {
+      "seconds": 2.64,
+      "frame": "01-0002.64s.jpg",
+      "lines": [
+        {
+          "text": "Scalper Pro v4.1 [ZynAlgo]",
+          "confidence": 0.931
+        },
+        {
+          "text": "What If You Could Catch",
+          "confidence": 0.9605
+        },
+        {
+          "text": "The Move Before Everyone Else",
+          "confidence": 0.9638
+        },
+        {
+          "text": "tb im",
+          "confidence": 0.6138
+        }
+      ]
+    },
+    {
+      "seconds": 5.27,
+      "frame": "02-0005.27s.jpg",
+      "lines": [
+        {
+          "text": "Indicators ~",
+          "confidence": 0.6138
+        },
+        {
+          "text": "oo",
+          "confidence": 0.651
+        },
+        {
+          "text": "00",
+          "confidence": 0.8109
+        },
+        {
+          "text": "What If You Could Catch",
+          "confidence": 0.9566
+        },
+        {
+          "text": "The Move Before Everyone Else",
+          "confidence": 0.9628
+        }
+      ]
+    },
+    {
+      "seconds": 7.91,
+      "frame": "03-0007.91s.jpg",
+      "lines": [
+        {
+          "text": "What If You Could Catch",
+          "confidence": 0.9605
+        },
+        {
+          "text": "The Move Before Everyone Else",
+          "confidence": 0.9642
+        }
+      ]
+    },
+    {
+      "seconds": 10.54,
+      "frame": "04-0010.54s.jpg",
+      "lines": [
+        {
+          "text": "What! If You Could Catch",
+          "confidence": 0.8727
+        },
+        {
+          "text": "THe [Everyone Else",
+          "confidence": 0.7601
+        }
+      ]
+    },
+    {
+      "seconds": 13.18,
+      "frame": "05-0013.18s.jpg",
+      "lines": [
+        {
+          "text": "Position",
+          "confidence": 0.9676
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9655
+        },
+        {
+          "text": "5,400",
+          "confidence": 0.9579
+        },
+        {
+          "text": "Stop Loss",
+          "confidence": 0.9618
+        },
+        {
+          "text": "-",
+          "confidence": 0.562
+        },
+        {
+          "text": "PERFORMANCE",
+          "confidence": 0.9603
+        },
+        {
+          "text": "|",
+          "confidence": 0.8022
+        },
+        {
+          "text": "5,300",
+          "confidence": 0.9685
+        },
+        {
+          "text": "Prof. Factor",
+          "confidence": 0.9547
+        },
+        {
+          "text": "4.23 GOOD",
+          "confidence": 0.8331
+        },
+        {
+          "text": "|",
+          "confidence": 0.9582
+        },
+        {
+          "text": "|",
+          "confidence": 0.612
+        },
+        {
+          "text": "5,200",
+          "confidence": 0.963
+        },
+        {
+          "text": "What If You Could",
+          "confidence": 0.9586
+        },
+        {
+          "text": "The Move Before Everyone Else; joo",
+          "confidence": 0.9205
+        },
+        {
+          "text": "5,000",
+          "confidence": 0.962
+        },
+        {
+          "text": "4,900.",
+          "confidence": 0.9648
+        },
+        {
+          "text": "a",
+          "confidence": 0.5526
+        },
+        {
+          "text": "4,800.",
+          "confidence": 0.7007
+        },
+        {
+          "text": "4,700.(",
+          "confidence": 0.9136
+        },
+        {
+          "text": "4,400.0",
+          "confidence": 0.9671
+        },
+        {
+          "text": "300.01",
+          "confidence": 0.822
+        }
+      ]
+    },
+    {
+      "seconds": 15.81,
+      "frame": "06-0015.81s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 18.45,
+      "frame": "07-0018.45s.jpg",
+      "lines": []
+    }
+  ]
+}

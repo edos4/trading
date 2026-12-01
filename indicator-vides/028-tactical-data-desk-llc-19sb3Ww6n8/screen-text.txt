@@ -1,0 +1,167 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+T TACTICAL DATA DESK
+One indicator. turns
+T.
+29,988
+Ny
+29,808
+|
+4
+|
+10:42
+11:04
+11:25
+11:46
+12:68
+
+[4.65s frame 01-0004.65s.jpg]
+T TACTICAL DATA DESK
+One indicator. turns.
+NQ
+TICK
++26
+aft
+29,908
+iff
+a
+29,808
+VWAP
+29,708
+29,608
+TOD MACD DIVERGEN
+12
+26
+9)
+10:35
+10:44
+10:52
+11:61
+11:89
+A HIGHER HIGH
+
+[9.31s frame 02-0009.31s.jpg]
+T TACTICAL DATA DESK
+One indicator. turns.
++26
+al
+wie
+29,908
++16
+a
+29,808
+VWAP
+29,708
+29,608
+TOD MACD DIVERGEN
+2
+26,
+9)
+LL
+“ny
+10:35
+10:44
+10:52
+11:61
+11:89
+AND PRICE SELLS
+
+[13.96s frame 03-0013.96s.jpg]
+T TACTICAL DATA DESK
+One indicator. turns
+Na
+50@ TICK
++26
+29,908
++16
+29,808
+29,708
+i,
+VWAP
+259,608
+TOD MACD DIVERGENCE
+(12
+26
+9)
+10:59
+11:08
+11:16
+MACD
+
+[18.62s frame 04-0018.62s.jpg]
+T TACTICAL DATA DESK
+One indicator. turns.
+TICK
++26
+29,908
+29,808
++6
+5
++
++
+I
+et
+29,708
+VWAP
+29,608
+TOD MACD DIVERGENCE (12,
+26,
+9)
+TT
+11:13
+11:22
+11:32
+11:42
+1141
+THEN ONE MORE
+
+[23.27s frame 05-0023.27s.jpg]
+T TACTICAL DATA DESK
+One indicator. turns.
+TICK
++26
+29,908
+29,808
++82 PTS
+29,708
+124 PIS
+VWAP
+29,608
+TOD MACD DIVERGE
+12
+26
+9)
+lin.
+
+[27.93s frame 06-0027.93s.jpg]
+ACTICAL DATA DESK
+=
+—
+?
+N
+Se
+=<
+TACTIC.
+GEX
+OPERATED.
+U.S. VETERAN
+©
+INTEGRITY * SERVICE EXCELLENCE
+EDUCATIONAL ONLY - NOT FINANCIAL ADVICE
+
+[32.58s frame 07-0032.58s.jpg]
+T TACTICAL DATA DESK
+DAT:
+lm
+ay
+\
+iF
+fl
+S. VETERAN
+TEGRITY
+SERVICE
+EXCELLEN
+/SYSTEM AT
+www.tacticaldatadesk.com
+EDUCATIONAL ONLY - NOT FINANCIAL ADVICE

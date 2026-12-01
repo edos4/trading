@@ -1,0 +1,24 @@
+{
+  "index": 418,
+  "creator": "Mark Cogar",
+  "url": "https://www.facebook.com/share/r/1DgQSNtvkm/",
+  "group": "9:17 AM (18)",
+  "directory": "418-mark-cogar-1DgQSNtvkm",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:19:42.673458+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 7366127,
+    "sha256": "ac954140ecc61ebddd49a0ce6a8afb6894cc0f1cacdec9d5dc9e6c93b26f62e1",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:21:07.860184+00:00"
+  },
+  "title": "516K views · 6.2K reactions | A little motion, a lot of personality—Mark Cogar keeping it fresh and moving. What do you think of this style? #MarkCogar #MotionStyle #CreativeContent #ReelInspiration | Mark Cogar",
+  "video_id": "2356879365058387",
+  "duration": 15.041,
+  "resolved_url": "https://m.facebook.com/watch/?v=2356879365058387&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.348425+00:00",
+  "review_method": "manual inspection of every original sampled fitness frame and saved caption; silent/garbled ASR is not treated as coaching"
+}

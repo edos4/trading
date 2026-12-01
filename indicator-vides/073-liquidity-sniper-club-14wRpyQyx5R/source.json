@@ -1,0 +1,24 @@
+{
+  "index": 73,
+  "creator": "Liquidity Sniper Club",
+  "url": "https://www.facebook.com/share/r/14wRpyQyx5R/",
+  "group": "8:43 AM (14)",
+  "directory": "073-liquidity-sniper-club-14wRpyQyx5R",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:00:57.748567+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 479685,
+    "sha256": "7bdd45c1ffdd84b955299a7700775158426ed1c16ed2a768257356d6584a0823",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:01:23.975691+00:00"
+  },
+  "title": "3.2K views · 53 reactions | Better Trading Begins With Better Knowledge and Daily Practice. Follow for more — Link in Bio 🔥💫💥 . . . #SMC #ICT #ForexLearning #TradingEducation #TradingMotivation | Liquidity Sniper Club",
+  "video_id": "2978570282502541",
+  "duration": 26.167,
+  "resolved_url": "https://m.facebook.com/watch/?v=2978570282502541&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.253265+00:00",
+  "review_method": "manual inspection of all eight sampled chart frames; no useful instructional speech was detected"
+}

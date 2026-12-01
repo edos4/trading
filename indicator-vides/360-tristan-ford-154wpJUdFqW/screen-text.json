@@ -1,0 +1,229 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "i",
+          "confidence": 0.5511
+        }
+      ]
+    },
+    {
+      "seconds": 4.31,
+      "frame": "01-0004.31s.jpg",
+      "lines": [
+        {
+          "text": "T",
+          "confidence": 0.7545
+        },
+        {
+          "text": "E",
+          "confidence": 0.927
+        },
+        {
+          "text": "TRADING STRATEGY",
+          "confidence": 0.9621
+        },
+        {
+          "text": "\\",
+          "confidence": 0.5689
+        }
+      ]
+    },
+    {
+      "seconds": 8.62,
+      "frame": "02-0008.62s.jpg",
+      "lines": [
+        {
+          "text": "TRADING STRATEGY",
+          "confidence": 0.9607
+        },
+        {
+          "text": "TRENDLINE",
+          "confidence": 0.905
+        },
+        {
+          "text": "Bearish",
+          "confidence": 0.966
+        },
+        {
+          "text": "Impulse",
+          "confidence": 0.9507
+        },
+        {
+          "text": "Bullish",
+          "confidence": 0.9677
+        },
+        {
+          "text": "Impulse",
+          "confidence": 0.9417
+        },
+        {
+          "text": "Bearish",
+          "confidence": 0.9679
+        },
+        {
+          "text": "Impulse",
+          "confidence": 0.9478
+        },
+        {
+          "text": "wave",
+          "confidence": 0.9643
+        },
+        {
+          "text": "i",
+          "confidence": 0.5802
+        },
+        {
+          "text": "Correcti",
+          "confidence": 0.9302
+        }
+      ]
+    },
+    {
+      "seconds": 12.94,
+      "frame": "03-0012.94s.jpg",
+      "lines": [
+        {
+          "text": "TRADING STRATEGY",
+          "confidence": 0.9622
+        }
+      ]
+    },
+    {
+      "seconds": 17.25,
+      "frame": "04-0017.25s.jpg",
+      "lines": [
+        {
+          "text": "TRENDLINE",
+          "confidence": 0.9112
+        },
+        {
+          "text": "TRADING STRATEGY",
+          "confidence": 0.9634
+        },
+        {
+          "text": "h",
+          "confidence": 0.775
+        },
+        {
+          "text": "{|",
+          "confidence": 0.601
+        },
+        {
+          "text": "I",
+          "confidence": 0.5586
+        }
+      ]
+    },
+    {
+      "seconds": 21.56,
+      "frame": "05-0021.56s.jpg",
+      "lines": [
+        {
+          "text": "\\ TRADING STRATEGY",
+          "confidence": 0.895
+        },
+        {
+          "text": "|",
+          "confidence": 0.5564
+        },
+        {
+          "text": "|",
+          "confidence": 0.6967
+        },
+        {
+          "text": "Minor Cbtline",
+          "confidence": 0.9205
+        },
+        {
+          "text": "Support",
+          "confidence": 0.9668
+        },
+        {
+          "text": "|",
+          "confidence": 0.8048
+        }
+      ]
+    },
+    {
+      "seconds": 25.87,
+      "frame": "06-0025.87s.jpg",
+      "lines": [
+        {
+          "text": "TRENDLINE",
+          "confidence": 0.9051
+        },
+        {
+          "text": "TRADING STRATEGY",
+          "confidence": 0.9641
+        },
+        {
+          "text": "Take Profit",
+          "confidence": 0.9605
+        },
+        {
+          "text": "|",
+          "confidence": 0.5654
+        },
+        {
+          "text": "itl",
+          "confidence": 0.6917
+        },
+        {
+          "text": "|",
+          "confidence": 0.9545
+        },
+        {
+          "text": "Stoploss",
+          "confidence": 0.9302
+        }
+      ]
+    },
+    {
+      "seconds": 30.18,
+      "frame": "07-0030.18s.jpg",
+      "lines": [
+        {
+          "text": "TRENDLINE",
+          "confidence": 0.9133
+        },
+        {
+          "text": "TRADING STRATEGY",
+          "confidence": 0.9613
+        },
+        {
+          "text": "!",
+          "confidence": 0.5565
+        },
+        {
+          "text": "i| ¥",
+          "confidence": 0.6464
+        },
+        {
+          "text": "|",
+          "confidence": 0.7602
+        },
+        {
+          "text": "|",
+          "confidence": 0.731
+        },
+        {
+          "text": "wl \\",
+          "confidence": 0.6409
+        },
+        {
+          "text": "i",
+          "confidence": 0.596
+        },
+        {
+          "text": "Link in BIO",
+          "confidence": 0.8261
+        }
+      ]
+    }
+  ]
+}

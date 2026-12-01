@@ -1,0 +1,421 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "=",
+          "confidence": 0.6155
+        },
+        {
+          "text": "Trader",
+          "confidence": 0.8219
+        },
+        {
+          "text": ") =.",
+          "confidence": 0.6845
+        },
+        {
+          "text": "=",
+          "confidence": 0.9186
+        },
+        {
+          "text": "J",
+          "confidence": 0.8001
+        },
+        {
+          "text": "NS",
+          "confidence": 0.6777
+        }
+      ]
+    },
+    {
+      "seconds": 3.3,
+      "frame": "01-0003.30s.jpg",
+      "lines": [
+        {
+          "text": "Price Action Trading: How to Identify",
+          "confidence": 0.9674
+        },
+        {
+          "text": "and Follow the Trend (My Secret Tec...",
+          "confidence": 0.9672
+        },
+        {
+          "text": "Za",
+          "confidence": 0.6322
+        },
+        {
+          "text": "Rayner Teo D416K 7y ago",
+          "confidence": 0.7818
+        },
+        {
+          "text": "a",
+          "confidence": 0.6495
+        },
+        {
+          "text": "+",
+          "confidence": 0.8044
+        },
+        {
+          "text": "—",
+          "confidence": 0.8063
+        },
+        {
+          "text": "om | W|",
+          "confidence": 0.6413
+        },
+        {
+          "text": "=",
+          "confidence": 0.6952
+        },
+        {
+          "text": "[=",
+          "confidence": 0.5777
+        },
+        {
+          "text": "|",
+          "confidence": 0.9101
+        },
+        {
+          "text": "f",
+          "confidence": 0.8141
+        },
+        {
+          "text": "Syd",
+          "confidence": 0.6694
+        },
+        {
+          "text": "|",
+          "confidence": 0.8974
+        },
+        {
+          "text": "ence",
+          "confidence": 0.652
+        },
+        {
+          "text": "| 10 au $9",
+          "confidence": 0.79
+        },
+        {
+          "text": "Rayner",
+          "confidence": 0.9276
+        },
+        {
+          "text": "°",
+          "confidence": 0.7132
+        },
+        {
+          "text": "w",
+          "confidence": 0.9273
+        },
+        {
+          "text": "R",
+          "confidence": 0.8768
+        },
+        {
+          "text": "°",
+          "confidence": 0.8055
+        },
+        {
+          "text": "Q",
+          "confidence": 0.8433
+        },
+        {
+          "text": "aps tock",
+          "confidence": 0.5766
+        },
+        {
+          "text": "A",
+          "confidence": 0.8459
+        },
+        {
+          "text": "smite",
+          "confidence": 0.5641
+        },
+        {
+          "text": "c",
+          "confidence": 0.6767
+        },
+        {
+          "text": "v",
+          "confidence": 0.6427
+        },
+        {
+          "text": "controt",
+          "confidence": 0.7353
+        },
+        {
+          "text": "commana",
+          "confidence": 0.7602
+        }
+      ]
+    },
+    {
+      "seconds": 6.6,
+      "frame": "02-0006.60s.jpg",
+      "lines": [
+        {
+          "text": "Price Action Trading: How to Identify",
+          "confidence": 0.9636
+        },
+        {
+          "text": "e",
+          "confidence": 0.5876
+        },
+        {
+          "text": "and Follow the Trend (My Secret Tec.",
+          "confidence": 0.9616
+        },
+        {
+          "text": "Y",
+          "confidence": 0.6817
+        },
+        {
+          "text": "Rayner Teo D416K 7y ago",
+          "confidence": 0.8699
+        },
+        {
+          "text": "_",
+          "confidence": 0.7234
+        },
+        {
+          "text": "+",
+          "confidence": 0.8013
+        },
+        {
+          "text": "=",
+          "confidence": 0.7092
+        },
+        {
+          "text": "|",
+          "confidence": 0.6396
+        },
+        {
+          "text": "|",
+          "confidence": 0.888
+        },
+        {
+          "text": "| tm au vo Toe | $9",
+          "confidence": 0.6799
+        },
+        {
+          "text": "market structure",
+          "confidence": 0.9583
+        },
+        {
+          "text": "°",
+          "confidence": 0.7001
+        },
+        {
+          "text": "w",
+          "confidence": 0.9265
+        },
+        {
+          "text": "R",
+          "confidence": 0.9008
+        },
+        {
+          "text": "°",
+          "confidence": 0.6799
+        },
+        {
+          "text": "Q",
+          "confidence": 0.8346
+        },
+        {
+          "text": "A",
+          "confidence": 0.7692
+        }
+      ]
+    },
+    {
+      "seconds": 9.91,
+      "frame": "03-0009.91s.jpg",
+      "lines": [
+        {
+          "text": "AQ",
+          "confidence": 0.6246
+        },
+        {
+          "text": ">)",
+          "confidence": 0.7247
+        },
+        {
+          "text": "vl",
+          "confidence": 0.5527
+        },
+        {
+          "text": "Brooks Price Action: Trading Opening",
+          "confidence": 0.965
+        },
+        {
+          "text": "Breakouts & Reversals",
+          "confidence": 0.9368
+        },
+        {
+          "text": "Brooks Trading Course 8y ago",
+          "confidence": 0.8897
+        },
+        {
+          "text": ";",
+          "confidence": 0.8688
+        },
+        {
+          "text": "hj",
+          "confidence": 0.5709
+        },
+        {
+          "text": "i",
+          "confidence": 0.6659
+        },
+        {
+          "text": "Es",
+          "confidence": 0.5618
+        },
+        {
+          "text": "4",
+          "confidence": 0.5737
+        },
+        {
+          "text": "=",
+          "confidence": 0.5705
+        },
+        {
+          "text": "Al Brooks",
+          "confidence": 0.9689
+        },
+        {
+          "text": "breakouts",
+          "confidence": 0.9622
+        }
+      ]
+    },
+    {
+      "seconds": 13.21,
+      "frame": "04-0013.21s.jpg",
+      "lines": [
+        {
+          "text": "4",
+          "confidence": 0.6589
+        },
+        {
+          "text": "yt",
+          "confidence": 0.5983
+        },
+        {
+          "text": ">",
+          "confidence": 0.855
+        },
+        {
+          "text": "Brooks Price Action: Trading Opening",
+          "confidence": 0.9641
+        },
+        {
+          "text": "Breakouts & Reversals",
+          "confidence": 0.9327
+        },
+        {
+          "text": "Brooks Trading Course 8y ago",
+          "confidence": 0.9323
+        },
+        {
+          "text": "if",
+          "confidence": 0.6027
+        },
+        {
+          "text": "4",
+          "confidence": 0.6577
+        },
+        {
+          "text": "—",
+          "confidence": 0.7319
+        },
+        {
+          "text": "ts",
+          "confidence": 0.6029
+        },
+        {
+          "text": "~",
+          "confidence": 0.8869
+        },
+        {
+          "text": "traders get trapped",
+          "confidence": 0.9652
+        },
+        {
+          "text": "chasing",
+          "confidence": 0.9685
+        }
+      ]
+    },
+    {
+      "seconds": 16.51,
+      "frame": "05-0016.51s.jpg",
+      "lines": [
+        {
+          "text": "Market",
+          "confidence": 0.9667
+        },
+        {
+          "text": "How To Filter THE BEST Trades - Price",
+          "confidence": 0.9549
+        },
+        {
+          "text": "Action Guide",
+          "confidence": 0.9623
+        },
+        {
+          "text": "Thomas Wade",
+          "confidence": 0.9203
+        },
+        {
+          "text": "|",
+          "confidence": 0.7011
+        },
+        {
+          "text": "This",
+          "confidence": 0.8599
+        }
+      ]
+    },
+    {
+      "seconds": 19.81,
+      "frame": "06-0019.81s.jpg",
+      "lines": [
+        {
+          "text": "Market",
+          "confidence": 0.9667
+        },
+        {
+          "text": "How To Filter THE BEST Trades - Price",
+          "confidence": 0.9558
+        },
+        {
+          "text": "Action Guide",
+          "confidence": 0.9613
+        },
+        {
+          "text": "Thomas Wade",
+          "confidence": 0.9203
+        },
+        {
+          "text": "a",
+          "confidence": 0.6197
+        }
+      ]
+    },
+    {
+      "seconds": 23.12,
+      "frame": "07-0023.12s.jpg",
+      "lines": [
+        {
+          "text": "Follow for more videos",
+          "confidence": 0.9577
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "index": 79,
+  "creator": "Trade with Insiders",
+  "url": "https://www.facebook.com/share/r/1DWUL3DAxG/",
+  "group": "8:43 AM (14)",
+  "directory": "079-trade-with-insiders-1DWUL3DAxG",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:01:48.994109+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 648156,
+    "sha256": "6991d1048584128d2f93a4ce285121d1c85fcc92fb35b71c0e70520f27a0f9de",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:01:52.947833+00:00"
+  },
+  "title": "125K views · 1K reactions | The AMD Entry Model in 18 seconds . . . #trading #daytrading #trader #volumetrading #smartmoney | Trade with Insiders",
+  "video_id": "1534029388523201",
+  "duration": 17.6,
+  "resolved_url": "https://m.facebook.com/watch/?v=1534029388523201&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.255252+00:00",
+  "review_method": "manual inspection of all eight sampled frames and saved caption; no instructional narration was detected"
+}

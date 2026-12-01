@@ -1,0 +1,24 @@
+{
+  "index": 158,
+  "creator": "Manisha Fx",
+  "url": "https://www.facebook.com/share/r/18T16HyYZe/",
+  "group": "8:49 AM (15)",
+  "directory": "158-manisha-fx-18T16HyYZe",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:10:11.079911+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 962456,
+    "sha256": "f02acb916db9395c07809487b469887c944351b9df90fdf6c63a51b0860f17d5",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:10:19.124134+00:00"
+  },
+  "title": "172K views · 5.7K reactions | Only Forex Trader Can Understand this Concept. Follow - Manisha #forextrading #manishafx #tlctrading #uae❤️ #tradingstrategy | Manisha Fx",
+  "video_id": "2623750988056865",
+  "duration": 10.1,
+  "resolved_url": "https://m.facebook.com/watch/?v=2623750988056865&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.279266+00:00",
+  "review_method": "manual inspection of original sampled frames and saved caption; no speech"
+}

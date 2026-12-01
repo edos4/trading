@@ -1,0 +1,38 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:27:37.820877+00:00",
+  "language": "en",
+  "language_probability": 0.998893678188324,
+  "duration": 17.9490625,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.8,
+      "text": "If you're a trader and you know what any of these are, heatmap, volume profile,",
+      "avg_logprob": -0.164,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 4.8,
+      "end": 10.72,
+      "text": "neck gamma exposure, footprint, big trades, delta, then you have zero competition.",
+      "avg_logprob": -0.164,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 11.36,
+      "end": 14.88,
+      "text": "If you still think that fair value gaps and order blocks were on the market,",
+      "avg_logprob": -0.164,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 14.88,
+      "end": 17.76,
+      "text": "you're not late to the party, you're just still waiting outside.",
+      "avg_logprob": -0.164,
+      "no_speech_prob": 0.003
+    }
+  ]
+}

@@ -1,0 +1,837 @@
+{
+  "method": "RapidOCR; sampled frames; confidence >= 0.70",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "TIME TO TRADE",
+          "confidence": 0.9353
+        },
+        {
+          "text": "LIVE CHART LESSON",
+          "confidence": 0.9899
+        },
+        {
+          "text": "ME TO TRAT",
+          "confidence": 0.9016
+        },
+        {
+          "text": "CHANGE OF CHARACTER",
+          "confidence": 0.9789
+        },
+        {
+          "text": "LIVE CHART",
+          "confidence": 0.9954
+        },
+        {
+          "text": "EXAMPLE CHART·15M",
+          "confidence": 0.9981
+        },
+        {
+          "text": "1.0940",
+          "confidence": 0.9999
+        },
+        {
+          "text": "1.0920",
+          "confidence": 0.9999
+        },
+        {
+          "text": "1.0900",
+          "confidence": 0.9998
+        },
+        {
+          "text": "1.0892",
+          "confidence": 1.0
+        },
+        {
+          "text": "1.0880",
+          "confidence": 0.9999
+        },
+        {
+          "text": "1.0860",
+          "confidence": 1.0
+        },
+        {
+          "text": "1.0840",
+          "confidence": 1.0
+        },
+        {
+          "text": "CHANGE OF CHARACTER (CHoCH)",
+          "confidence": 0.9852
+        },
+        {
+          "text": "— the first sign a trend is about to",
+          "confidence": 0.9975
+        },
+        {
+          "text": "reverse",
+          "confidence": 1.0
+        },
+        {
+          "text": "Example chart for education · Not financial advice",
+          "confidence": 0.9894
+        }
+      ]
+    },
+    {
+      "seconds": 5.68,
+      "frame": "01-0005.68s.jpg",
+      "lines": [
+        {
+          "text": "TIME TO TRADE",
+          "confidence": 0.9849
+        },
+        {
+          "text": "LIVE CHART LESSON",
+          "confidence": 0.9837
+        },
+        {
+          "text": "ME TO TRAT",
+          "confidence": 0.9031
+        },
+        {
+          "text": "CHANGE OF CHARACTER",
+          "confidence": 0.9784
+        },
+        {
+          "text": "LIVE CHART",
+          "confidence": 0.9948
+        },
+        {
+          "text": "EXAMPLE CHART·15M",
+          "confidence": 0.9971
+        },
+        {
+          "text": "1.0940",
+          "confidence": 0.9999
+        },
+        {
+          "text": "1.0920",
+          "confidence": 0.9999
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9996
+        },
+        {
+          "text": "1.0900",
+          "confidence": 0.9999
+        },
+        {
+          "text": "1.0881",
+          "confidence": 1.0
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9997
+        },
+        {
+          "text": "1.0860",
+          "confidence": 1.0
+        },
+        {
+          "text": "1.0840",
+          "confidence": 1.0
+        },
+        {
+          "text": "CHANGE OF CHARACTER (CHoCH)",
+          "confidence": 0.9853
+        },
+        {
+          "text": "— the first sign a trend is about to",
+          "confidence": 0.9881
+        },
+        {
+          "text": "reverse",
+          "confidence": 1.0
+        },
+        {
+          "text": "Example chart for education · Not financial advice",
+          "confidence": 0.9893
+        }
+      ]
+    },
+    {
+      "seconds": 11.35,
+      "frame": "02-0011.35s.jpg",
+      "lines": [
+        {
+          "text": "TIME TO TRADE",
+          "confidence": 0.9851
+        },
+        {
+          "text": "LIVE CHART LESSON",
+          "confidence": 0.9923
+        },
+        {
+          "text": "ME TO TRAF",
+          "confidence": 0.8656
+        },
+        {
+          "text": "CHANGE OF CHARACTER",
+          "confidence": 0.9959
+        },
+        {
+          "text": "UPTREND·HH&HL",
+          "confidence": 0.9991
+        },
+        {
+          "text": "EXAMPLE CHART·15M",
+          "confidence": 0.9964
+        },
+        {
+          "text": "LETOT",
+          "confidence": 0.7038
+        },
+        {
+          "text": "1.0940",
+          "confidence": 0.9999
+        },
+        {
+          "text": "1.0917",
+          "confidence": 1.0
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9997
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9999
+        },
+        {
+          "text": "1.0900",
+          "confidence": 0.9997
+        },
+        {
+          "text": "1.0880",
+          "confidence": 0.9998
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9997
+        },
+        {
+          "text": "1.0860",
+          "confidence": 0.9999
+        },
+        {
+          "text": "1.0840",
+          "confidence": 0.9999
+        },
+        {
+          "text": "UPTREND: HIGHER HIGHS and",
+          "confidence": 0.982
+        },
+        {
+          "text": "HIGHER LOWS — each BOS means",
+          "confidence": 0.9626
+        },
+        {
+          "text": "the trend CONTINUES",
+          "confidence": 0.9988
+        },
+        {
+          "text": "Example chart for education · Not financial advice",
+          "confidence": 0.9909
+        }
+      ]
+    },
+    {
+      "seconds": 17.03,
+      "frame": "03-0017.03s.jpg",
+      "lines": [
+        {
+          "text": "TIME TO TRADE",
+          "confidence": 0.9906
+        },
+        {
+          "text": "LIVE CHART LESSON",
+          "confidence": 0.9953
+        },
+        {
+          "text": "ME TO TRAF",
+          "confidence": 0.8889
+        },
+        {
+          "text": "CHANGE OF CHARACTER",
+          "confidence": 0.9883
+        },
+        {
+          "text": "CHoCH",
+          "confidence": 0.9998
+        },
+        {
+          "text": "EXAMPLE CHART·15M",
+          "confidence": 0.997
+        },
+        {
+          "text": "NETOT",
+          "confidence": 0.8755
+        },
+        {
+          "text": "1.0940",
+          "confidence": 0.9999
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9997
+        },
+        {
+          "text": "1.0920",
+          "confidence": 0.9999
+        },
+        {
+          "text": "1.0911",
+          "confidence": 1.0
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9997
+        },
+        {
+          "text": "1.0900",
+          "confidence": 0.9997
+        },
+        {
+          "text": "1.0880",
+          "confidence": 0.9999
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9997
+        },
+        {
+          "text": "1.0860",
+          "confidence": 0.9999
+        },
+        {
+          "text": "1.0840",
+          "confidence": 1.0
+        },
+        {
+          "text": "Price fails to make a new high and",
+          "confidence": 0.9975
+        },
+        {
+          "text": "breaks BELOW the last HIGHER LOW",
+          "confidence": 0.9899
+        },
+        {
+          "text": "— that's the CHoCH",
+          "confidence": 0.9849
+        },
+        {
+          "text": "Example chart for education · Not financial advice",
+          "confidence": 0.991
+        }
+      ]
+    },
+    {
+      "seconds": 22.7,
+      "frame": "04-0022.70s.jpg",
+      "lines": [
+        {
+          "text": "TIME TO TRADE",
+          "confidence": 0.9584
+        },
+        {
+          "text": "LIVE CHART LESSON",
+          "confidence": 0.9994
+        },
+        {
+          "text": "ME TO TRAF",
+          "confidence": 0.897
+        },
+        {
+          "text": "CHANGE OF CHARACTER",
+          "confidence": 0.9772
+        },
+        {
+          "text": "CHoCH",
+          "confidence": 0.9999
+        },
+        {
+          "text": "EXAMPLE CHART·15M",
+          "confidence": 0.9977
+        },
+        {
+          "text": "1.0940",
+          "confidence": 0.9999
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9998
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9998
+        },
+        {
+          "text": "1.0920",
+          "confidence": 0.9999
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9996
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9998
+        },
+        {
+          "text": "CHoCH",
+          "confidence": 0.9998
+        },
+        {
+          "text": "1.0900",
+          "confidence": 0.9902
+        },
+        {
+          "text": "1.0896",
+          "confidence": 1.0
+        },
+        {
+          "text": "1.0880",
+          "confidence": 0.9998
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9997
+        },
+        {
+          "text": "1.0860",
+          "confidence": 1.0
+        },
+        {
+          "text": "1.0840",
+          "confidence": 1.0
+        },
+        {
+          "text": "Price fails to make a new high and",
+          "confidence": 0.9972
+        },
+        {
+          "text": "breaks BELOW the last HIGHER LOW",
+          "confidence": 0.9896
+        },
+        {
+          "text": "—that's the CHoCH",
+          "confidence": 0.9924
+        },
+        {
+          "text": "Example chart for education · Not financial advice",
+          "confidence": 0.9926
+        }
+      ]
+    },
+    {
+      "seconds": 28.38,
+      "frame": "05-0028.38s.jpg",
+      "lines": [
+        {
+          "text": "TIME TO TRADE",
+          "confidence": 0.9626
+        },
+        {
+          "text": "LIVE CHART LESSON",
+          "confidence": 0.9994
+        },
+        {
+          "text": "ME TO TRAP",
+          "confidence": 0.9091
+        },
+        {
+          "text": "CHANGE OF CHARACTER",
+          "confidence": 0.9806
+        },
+        {
+          "text": "BOS vs CHoCH",
+          "confidence": 0.9957
+        },
+        {
+          "text": "EXAMPLE CHART·15M",
+          "confidence": 0.9958
+        },
+        {
+          "text": "BOS = trend CONTINUES",
+          "confidence": 0.9987
+        },
+        {
+          "text": "1.0940",
+          "confidence": 0.9999
+        },
+        {
+          "text": "CHoCH = trend may REVERSE",
+          "confidence": 0.9927
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9999
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9999
+        },
+        {
+          "text": "1.0920",
+          "confidence": 0.9999
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9997
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9998
+        },
+        {
+          "text": "CHoCH",
+          "confidence": 0.9998
+        },
+        {
+          "text": "1.0900",
+          "confidence": 0.9976
+        },
+        {
+          "text": "1.0896",
+          "confidence": 1.0
+        },
+        {
+          "text": "1.0880",
+          "confidence": 0.9998
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9997
+        },
+        {
+          "text": "1.0860",
+          "confidence": 1.0
+        },
+        {
+          "text": "1.0840",
+          "confidence": 1.0
+        },
+        {
+          "text": "BOS = the trend CONTINUES.",
+          "confidence": 0.9874
+        },
+        {
+          "text": "CHoCH = the trend may be",
+          "confidence": 0.9971
+        },
+        {
+          "text": "REVERSING",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Example chart for education · Not financial advice",
+          "confidence": 0.9915
+        }
+      ]
+    },
+    {
+      "seconds": 34.06,
+      "frame": "06-0034.06s.jpg",
+      "lines": [
+        {
+          "text": "TIME TO TRADE",
+          "confidence": 0.9552
+        },
+        {
+          "text": "LIVE CHART LESSON",
+          "confidence": 0.9992
+        },
+        {
+          "text": "ME TO TRAP",
+          "confidence": 0.886
+        },
+        {
+          "text": "CHANGE OF CHARACTER",
+          "confidence": 0.9775
+        },
+        {
+          "text": "WAIT FOR PULLBACK",
+          "confidence": 0.9723
+        },
+        {
+          "text": "EXAMPLE CHART·15M",
+          "confidence": 0.9967
+        },
+        {
+          "text": "VE TOT",
+          "confidence": 0.7596
+        },
+        {
+          "text": "1.0940",
+          "confidence": 0.9999
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9997
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9998
+        },
+        {
+          "text": "1.0920",
+          "confidence": 0.9999
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9997
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9998
+        },
+        {
+          "text": "1.0900",
+          "confidence": 0.9998
+        },
+        {
+          "text": "1.0889",
+          "confidence": 1.0
+        },
+        {
+          "text": "1.0880",
+          "confidence": 0.9999
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9997
+        },
+        {
+          "text": "1.0860",
+          "confidence": 1.0
+        },
+        {
+          "text": "1.0840",
+          "confidence": 1.0
+        },
+        {
+          "text": "Don't SELL right away — WAIT for a",
+          "confidence": 0.9866
+        },
+        {
+          "text": "PULLBACK. The broken LOW is now",
+          "confidence": 0.992
+        },
+        {
+          "text": "RESISTANCE",
+          "confidence": 0.9997
+        },
+        {
+          "text": "Example chart for education · Not financial advice",
+          "confidence": 0.9912
+        }
+      ]
+    },
+    {
+      "seconds": 39.73,
+      "frame": "07-0039.73s.jpg",
+      "lines": [
+        {
+          "text": "TIME TO TRADE",
+          "confidence": 0.9624
+        },
+        {
+          "text": "LIVE CHART LESSON",
+          "confidence": 0.9695
+        },
+        {
+          "text": "ME TO TRAT",
+          "confidence": 0.8895
+        },
+        {
+          "text": "CHANGE OF CHARACTER",
+          "confidence": 0.9785
+        },
+        {
+          "text": "SELL ENTRY",
+          "confidence": 0.9549
+        },
+        {
+          "text": "EXAMPLE CHART·15M",
+          "confidence": 0.9966
+        },
+        {
+          "text": "1.0940",
+          "confidence": 0.9999
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9998
+        },
+        {
+          "text": "STOP LOSS",
+          "confidence": 0.9716
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9997
+        },
+        {
+          "text": "1.0920",
+          "confidence": 0.9999
+        },
+        {
+          "text": "REJECTION",
+          "confidence": 0.9999
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9997
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9997
+        },
+        {
+          "text": "1.0898",
+          "confidence": 1.0
+        },
+        {
+          "text": "SELLENTRY",
+          "confidence": 1.0
+        },
+        {
+          "text": "1.0880",
+          "confidence": 0.9999
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9997
+        },
+        {
+          "text": "1.0860",
+          "confidence": 1.0
+        },
+        {
+          "text": "1.0840",
+          "confidence": 1.0
+        },
+        {
+          "text": "Price rejects the level: SELL ENTRY",
+          "confidence": 0.9998
+        },
+        {
+          "text": "— STOP LOSS above the lower high",
+          "confidence": 0.9881
+        },
+        {
+          "text": "Example chart for education · Not financial advice",
+          "confidence": 0.991
+        }
+      ]
+    },
+    {
+      "seconds": 45.41,
+      "frame": "08-0045.41s.jpg",
+      "lines": [
+        {
+          "text": "TIME TO TRADE",
+          "confidence": 0.9834
+        },
+        {
+          "text": "LIVE CHART LESSON",
+          "confidence": 0.998
+        },
+        {
+          "text": "ME TO TRAT",
+          "confidence": 0.9207
+        },
+        {
+          "text": "CHANGE OF CHARACTER",
+          "confidence": 0.985
+        },
+        {
+          "text": "FOLLOW",
+          "confidence": 1.0
+        },
+        {
+          "text": "EXAMPLE CHART·15M",
+          "confidence": 0.9744
+        },
+        {
+          "text": "1.0940",
+          "confidence": 0.9999
+        },
+        {
+          "text": "STOP LOSS",
+          "confidence": 0.9636
+        },
+        {
+          "text": "1.0920",
+          "confidence": 1.0
+        },
+        {
+          "text": "1.0900",
+          "confidence": 0.9998
+        },
+        {
+          "text": "SELL ENTRY",
+          "confidence": 0.9735
+        },
+        {
+          "text": "1.0880",
+          "confidence": 0.9999
+        },
+        {
+          "text": "+ FOLLOW",
+          "confidence": 0.9896
+        },
+        {
+          "text": "For more trading lessons",
+          "confidence": 0.9736
+        },
+        {
+          "text": "1.0858",
+          "confidence": 1.0
+        },
+        {
+          "text": "1.0840",
+          "confidence": 1.0
+        },
+        {
+          "text": "FOLLOW TIME TO TRADE — join our",
+          "confidence": 0.9701
+        },
+        {
+          "text": "TELEGRAM, link in BIO",
+          "confidence": 0.9842
+        }
+      ]
+    },
+    {
+      "seconds": 51.08,
+      "frame": "09-0051.08s.jpg",
+      "lines": [
+        {
+          "text": "TIME TO TRADE",
+          "confidence": 0.9607
+        },
+        {
+          "text": "+ FOLLOW",
+          "confidence": 0.9705
+        },
+        {
+          "text": "For more trading lessons",
+          "confidence": 0.992
+        },
+        {
+          "text": "JOIN TELEGRAM",
+          "confidence": 0.9819
+        },
+        {
+          "text": "Link in Bio ↑",
+          "confidence": 0.976
+        }
+      ]
+    }
+  ]
+}

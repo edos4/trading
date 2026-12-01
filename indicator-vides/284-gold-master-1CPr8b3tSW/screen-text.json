@@ -1,0 +1,161 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Order block model",
+          "confidence": 0.9667
+        },
+        {
+          "text": "| i",
+          "confidence": 0.8039
+        }
+      ]
+    },
+    {
+      "seconds": 2.37,
+      "frame": "01-0002.37s.jpg",
+      "lines": [
+        {
+          "text": "Order block model",
+          "confidence": 0.9672
+        },
+        {
+          "text": "ld",
+          "confidence": 0.5881
+        }
+      ]
+    },
+    {
+      "seconds": 4.74,
+      "frame": "02-0004.74s.jpg",
+      "lines": [
+        {
+          "text": "Order block model",
+          "confidence": 0.9672
+        }
+      ]
+    },
+    {
+      "seconds": 7.11,
+      "frame": "03-0007.11s.jpg",
+      "lines": [
+        {
+          "text": "Order block model",
+          "confidence": 0.9672
+        },
+        {
+          "text": "| |",
+          "confidence": 0.7608
+        },
+        {
+          "text": "|",
+          "confidence": 0.561
+        },
+        {
+          "text": "|",
+          "confidence": 0.5732
+        }
+      ]
+    },
+    {
+      "seconds": 9.48,
+      "frame": "04-0009.48s.jpg",
+      "lines": [
+        {
+          "text": "Order block model",
+          "confidence": 0.9672
+        },
+        {
+          "text": "|",
+          "confidence": 0.6561
+        },
+        {
+          "text": "—",
+          "confidence": 0.7031
+        },
+        {
+          "text": "1",
+          "confidence": 0.5711
+        },
+        {
+          "text": "i",
+          "confidence": 0.6552
+        }
+      ]
+    },
+    {
+      "seconds": 11.85,
+      "frame": "05-0011.85s.jpg",
+      "lines": [
+        {
+          "text": "Order block model",
+          "confidence": 0.9672
+        },
+        {
+          "text": "f",
+          "confidence": 0.7756
+        },
+        {
+          "text": "|",
+          "confidence": 0.783
+        },
+        {
+          "text": "|",
+          "confidence": 0.5732
+        },
+        {
+          "text": "i",
+          "confidence": 0.7145
+        }
+      ]
+    },
+    {
+      "seconds": 14.21,
+      "frame": "06-0014.21s.jpg",
+      "lines": [
+        {
+          "text": "Order block model",
+          "confidence": 0.9672
+        },
+        {
+          "text": "|",
+          "confidence": 0.9438
+        }
+      ]
+    },
+    {
+      "seconds": 16.58,
+      "frame": "07-0016.58s.jpg",
+      "lines": [
+        {
+          "text": "Order block model",
+          "confidence": 0.7568
+        },
+        {
+          "text": "|",
+          "confidence": 0.8478
+        },
+        {
+          "text": "i",
+          "confidence": 0.6642
+        },
+        {
+          "text": "|",
+          "confidence": 0.9565
+        },
+        {
+          "text": "|",
+          "confidence": 0.9511
+        },
+        {
+          "text": "i",
+          "confidence": 0.7317
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "index": 459,
+  "creator": "SK Trading",
+  "url": "https://www.facebook.com/share/r/1EHN4uD55k/",
+  "group": "9:20 AM (13)",
+  "directory": "459-sk-trading-1EHN4uD55k",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:21:31.822287+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 515801,
+    "sha256": "d956af0c23961f64b574b684821b7d330ef7206e3034fc59ad2e5ae313b73bb0",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:21:36.488593+00:00"
+  },
+  "title": "170 reactions · 16 shares | Crudeoil mini option stratgy | SK Trading",
+  "video_id": "889162087595731",
+  "duration": 11.259,
+  "resolved_url": "https://m.facebook.com/watch/?v=889162087595731&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.359655+00:00",
+  "review_method": "manual reading of the complete saved caption and machine transcript, with direct inspection of original sampled frames; visually legible settings take precedence over ASR/OCR"
+}

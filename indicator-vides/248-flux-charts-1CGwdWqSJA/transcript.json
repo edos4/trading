@@ -1,0 +1,87 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:24:41.219398+00:00",
+  "language": "en",
+  "language_probability": 0.9992204904556274,
+  "duration": 46.8266875,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.24,
+      "text": "Imagine having a tool that shows you exactly when to buy, sell, and take profits.",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.026
+    },
+    {
+      "start": 4.24,
+      "end": 8.4,
+      "text": "That's exactly what this indicator does, and believe it or not, it's completely free.",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.026
+    },
+    {
+      "start": 8.4,
+      "end": 13.04,
+      "text": "The indicator is based on the popular trading strategy called the Opening Range Breakout.",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.026
+    },
+    {
+      "start": 13.04,
+      "end": 17.84,
+      "text": "For those who don't know how this strategy works, basically, every day after the first 15 or 30",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.026
+    },
+    {
+      "start": 17.84,
+      "end": 22.4,
+      "text": "minutes of the day, mark out the low and high. If price breaks through the high, enter long.",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.026
+    },
+    {
+      "start": 22.4,
+      "end": 26.32,
+      "text": "If it breaks past the low, enter short. Pretty easy, right? However, if you want the",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.026
+    },
+    {
+      "start": 26.32,
+      "end": 30.56,
+      "text": "best entries, you should wait for a retest of the level after the break, and that's exactly",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 30.56,
+      "end": 35.2,
+      "text": "what this indicator looks for. Once price breaks through a level, it won't print a signal just",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 35.2,
+      "end": 39.2,
+      "text": "yet. It'll wait for price to pull back and retest the level and then plot a signal. If you",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 39.2,
+      "end": 43.68,
+      "text": "want to use this indicator for free, open up Trading View, open the Indicators tab,",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 43.68,
+      "end": 46.64,
+      "text": "and search for the ORB ALGO by Flux Charts.",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.017
+    }
+  ]
+}

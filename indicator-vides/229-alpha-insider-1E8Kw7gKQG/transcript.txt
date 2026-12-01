@@ -1,0 +1,26 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0003.16] This skill might've just killed TradingView.
+[0003.16–0004.76] I've never seen anything this easy.
+[0004.76–0007.72] The skill is called the Alpha Insider Strategy Creator,
+[0007.72–0010.48] which lets you build out trading strategies
+[0010.48–0013.24] without using code and without having to use TradingView.
+[0013.24–0014.28] You install the skill,
+[0014.28–0016.44] then ask it to build you a trading strategy.
+[0016.44–0019.12] It asks you all the questions it needs to build it out.
+[0019.12–0020.12] Before you take it live,
+[0020.12–0022.48] it'll do its best work on back-testing the data
+[0022.48–0023.32] and the strategy.
+[0023.32–0025.24] This V2 RAW is clearly the better one.
+[0025.24–0027.28] Then it creates a routine or scheduled tasks
+[0027.28–0030.40] so that the strategy runs for you all the time through AI
+[0030.40–0032.80] and then you can track the strategy right here
+[0032.80–0034.60] and then go up here and click on auto trade
+[0034.60–0036.04] which lets you connect to your broker.
+[0036.04–0039.36] No pine script code, no guessing, repainting,
+[0039.36–0040.20] none of that.
+[0040.20–0041.64] You build what you want, back test
+[0041.64–0043.00] and then watch it trade live.
+[0043.00–0044.16] If you want a full video
+[0044.16–0045.88] where I cover how to install the skill,
+[0045.88–0047.88] get it set up and do an entire walkthrough,
+[0047.88–0049.88] comment video and I'll send it over.

@@ -1,0 +1,16 @@
+{
+  "status": "verified",
+  "reviewed_at": "2026-11-16T06:34:47.151674+08:00",
+  "scope": "Writeup fidelity to the available local video evidence; not strategy validation or integration approval.",
+  "video_sha256": "55757d6f76bd348f3346511cb63ff8c18d4abf9dd061c2e92add440554474c1e",
+  "writeup_sha256": "5f3942132ad35fe6b5f706df7ad4a26b13555597aa52d446bd508a47fdeedb6d",
+  "evidence": [
+    "video.mp4",
+    "transcript.txt",
+    "frames/index.json",
+    "frames/contact-sheet.jpg",
+    "video.description"
+  ],
+  "method": "Compared the source-specific writeup with the complete saved speech transcript/caption and directly inspected timestamped video frames. Machine transcription uncertainty and missing strategy rules remain explicit.",
+  "review_notes": "Corrected rounded speech arithmetic using the displayed 29.4% target first, 25.5% stop first and 45.1% unresolved table."
+}

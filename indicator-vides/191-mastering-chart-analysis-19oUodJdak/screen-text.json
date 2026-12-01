@@ -1,0 +1,108 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 2.19,
+      "frame": "01-0002.19s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.5631
+        },
+        {
+          "text": "|",
+          "confidence": 0.9339
+        }
+      ]
+    },
+    {
+      "seconds": 4.38,
+      "frame": "02-0004.38s.jpg",
+      "lines": [
+        {
+          "text": "I |",
+          "confidence": 0.6811
+        },
+        {
+          "text": "} |",
+          "confidence": 0.7456
+        },
+        {
+          "text": "|",
+          "confidence": 0.9206
+        }
+      ]
+    },
+    {
+      "seconds": 6.56,
+      "frame": "03-0006.56s.jpg",
+      "lines": [
+        {
+          "text": "ORDE",
+          "confidence": 0.9287
+        },
+        {
+          "text": "| |",
+          "confidence": 0.8599
+        },
+        {
+          "text": "|",
+          "confidence": 0.9538
+        }
+      ]
+    },
+    {
+      "seconds": 8.75,
+      "frame": "04-0008.75s.jpg",
+      "lines": [
+        {
+          "text": "X",
+          "confidence": 0.7558
+        }
+      ]
+    },
+    {
+      "seconds": 10.94,
+      "frame": "05-0010.94s.jpg",
+      "lines": [
+        {
+          "text": "X",
+          "confidence": 0.7161
+        },
+        {
+          "text": "|",
+          "confidence": 0.8736
+        },
+        {
+          "text": "|",
+          "confidence": 0.9396
+        }
+      ]
+    },
+    {
+      "seconds": 13.13,
+      "frame": "06-0013.13s.jpg",
+      "lines": [
+        {
+          "text": "(\"",
+          "confidence": 0.6452
+        }
+      ]
+    },
+    {
+      "seconds": 15.32,
+      "frame": "07-0015.32s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.9291
+        }
+      ]
+    }
+  ]
+}

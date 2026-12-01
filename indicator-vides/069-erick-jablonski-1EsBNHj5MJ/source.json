@@ -1,0 +1,24 @@
+{
+  "index": 69,
+  "creator": "Erick Jablonski",
+  "url": "https://www.facebook.com/share/r/1EsBNHj5MJ/",
+  "group": "8:43 AM (14)",
+  "directory": "069-erick-jablonski-1EsBNHj5MJ",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:00:39.604385+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 4651727,
+    "sha256": "b5b33468bf6034036e564cdbc4388c0264876ec97c36f0ba94f211f2526608f3",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:00:47.613444+00:00"
+  },
+  "title": "149K views · 10K reactions | Me explain day trading for caveman 💀😭 #daytrader #wifimoney #daytrading #tradezella | Erick Jablonski",
+  "video_id": "1035536096186997",
+  "duration": 43.033,
+  "resolved_url": "https://m.facebook.com/watch/?v=1035536096186997&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.251916+00:00",
+  "review_method": "manual synthesis of the complete machine transcript and timestamped recognized chart text"
+}

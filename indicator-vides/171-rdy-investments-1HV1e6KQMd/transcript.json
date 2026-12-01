@@ -1,0 +1,668 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:22:11.978608+00:00",
+  "language": "en",
+  "language_probability": 0.9967371821403503,
+  "duration": 342.70475,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.6,
+      "text": "How do you spot the exact moment a trend dies?",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.162
+    },
+    {
+      "start": 3.6,
+      "end": 7.8,
+      "text": "Most traders try to guess the top and they get crushed.",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.162
+    },
+    {
+      "start": 7.8,
+      "end": 10.1,
+      "text": "But a reversal isn't random.",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.162
+    },
+    {
+      "start": 10.1,
+      "end": 14.3,
+      "text": "It follows a specific structure, a specific story.",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.162
+    },
+    {
+      "start": 14.3,
+      "end": 18.5,
+      "text": "In this video, we're breaking down the anatomy of a reversal.",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.162
+    },
+    {
+      "start": 18.5,
+      "end": 22.7,
+      "text": "I'm going to show you how to read the shift in control step by step",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.162
+    },
+    {
+      "start": 22.7,
+      "end": 26.9,
+      "text": "so you can stop guessing and start trading the turn with confidence.",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.162
+    },
+    {
+      "start": 26.9,
+      "end": 28.5,
+      "text": "Let's get into it.",
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.162
+    },
+    {
+      "start": 28.5,
+      "end": 34.5,
+      "text": "Before you can predict where the market is headed, you absolutely have to understand where it has been.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.074
+    },
+    {
+      "start": 34.5,
+      "end": 39.5,
+      "text": "Our first job is to figure out the story. Who was calling the shots before the shift?",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.074
+    },
+    {
+      "start": 39.5,
+      "end": 42.5,
+      "text": "To do that, we need to look at the uptrend.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.074
+    },
+    {
+      "start": 42.5,
+      "end": 51.5,
+      "text": "Think of it like a staircase. Price steps up, making a new high, pulling back, and then making a higher high.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.074
+    },
+    {
+      "start": 51.5,
+      "end": 57.5,
+      "text": "When you see this pattern of higher highs and higher lows, you know the buyers are in complete control.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.074
+    },
+    {
+      "start": 57.5,
+      "end": 60.38,
+      "text": "It feels effortless.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.279
+    },
+    {
+      "start": 60.38,
+      "end": 62.74,
+      "text": "Every dip is bought up instantly.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.279
+    },
+    {
+      "start": 62.74,
+      "end": 66.98,
+      "text": "The sentiment is bullish and traders are getting comfortable.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.279
+    },
+    {
+      "start": 66.98,
+      "end": 70.86,
+      "text": "Looking at our chart, that is exactly what was happening.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.279
+    },
+    {
+      "start": 70.86,
+      "end": 74.06,
+      "text": "It was a classic textbook uptrend.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.279
+    },
+    {
+      "start": 74.06,
+      "end": 78.8,
+      "text": "Buyers were firmly in the driver's seat, pushing price up to a new peak.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.279
+    },
+    {
+      "start": 78.8,
+      "end": 81.3,
+      "text": "But this is where the story changes.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.279
+    },
+    {
+      "start": 81.3,
+      "end": 86.62,
+      "text": "The market is a battlefield, and control can change hands in a heartbeat.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.279
+    },
+    {
+      "start": 86.62,
+      "end": 89.1,
+      "text": "Notice what happens at that new high.",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.264
+    },
+    {
+      "start": 89.1,
+      "end": 90.5,
+      "text": "Buyer momentum fades.",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.264
+    },
+    {
+      "start": 90.5,
+      "end": 95.02,
+      "text": "It's like a sprinter breaking a record and immediately collapsing.",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.264
+    },
+    {
+      "start": 95.02,
+      "end": 99.26,
+      "text": "This hesitation is our first clue that the buying pressure is disappearing.",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.264
+    },
+    {
+      "start": 99.26,
+      "end": 104.18,
+      "text": "The smart money is taking profit, and the amateur bulls are running out of energy.",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.264
+    },
+    {
+      "start": 104.18,
+      "end": 106.46,
+      "text": "And I just look at the difference here.",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.264
+    },
+    {
+      "start": 106.46,
+      "end": 110.66,
+      "text": "While the buyers are hesitating, the sellers see their chance.",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.264
+    },
+    {
+      "start": 110.66,
+      "end": 115.42,
+      "text": "They don't just step in gently, they come in with overwhelming force.",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.264
+    },
+    {
+      "start": 115.42,
+      "end": 118.24,
+      "text": "It is a strong, impulsive move down.",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.117
+    },
+    {
+      "start": 118.24,
+      "end": 121.38,
+      "text": "And here is the hidden psychology behind this move.",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.117
+    },
+    {
+      "start": 121.38,
+      "end": 125.66,
+      "text": "Think about the traders who bought the very top, hoping for a breakout.",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.117
+    },
+    {
+      "start": 125.66,
+      "end": 127.26,
+      "text": "They are now trapped.",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.117
+    },
+    {
+      "start": 127.26,
+      "end": 128.92,
+      "text": "They are underwater.",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.117
+    },
+    {
+      "start": 128.92,
+      "end": 133.06,
+      "text": "As that impulsive move drops lower, their fear kicks in.",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.117
+    },
+    {
+      "start": 133.06,
+      "end": 135.94,
+      "text": "They rush to close their losing trades.",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.117
+    },
+    {
+      "start": 135.94,
+      "end": 140.54,
+      "text": "And when a buyer closes a position, they are effectively selling.",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.117
+    },
+    {
+      "start": 140.54,
+      "end": 145.1,
+      "text": "This panic adds fuel to the fire, accelerating the drop.",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.117
+    },
+    {
+      "start": 145.1,
+      "end": 150.02,
+      "text": "This aggressive takeover leads us to the single most important event in this sequence.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 150.02,
+      "end": 153.86,
+      "text": "The moment of truth that confirms power has shifted.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 153.86,
+      "end": 156.94,
+      "text": "We call this a break in market structure.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 156.94,
+      "end": 159.24,
+      "text": "Remember that staircase of higher lows?",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 159.24,
+      "end": 165.92,
+      "text": "A break is when a powerful move smashes through that last step, the previous higher low.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 165.92,
+      "end": 169.66,
+      "text": "It violates the very pattern that defined the uptrend.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 169.66,
+      "end": 171.68,
+      "text": "You have to understand this.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 171.68,
+      "end": 173.66,
+      "text": "This isn't just a minor dip.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 173.66,
+      "end": 176.82,
+      "text": "A break like this is a massive signal flare.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 176.82,
+      "end": 182.0,
+      "text": "It is the market telling you loud and clear that the game has changed.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 182.0,
+      "end": 186.58,
+      "text": "This kind of structure shift is where traders either make money or lose it.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 186.58,
+      "end": 191.1,
+      "text": "That's why in my price action course I teach why it happens, how to trade it, and how",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 191.1,
+      "end": 192.9,
+      "text": "to manage your risk around it.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 192.9,
+      "end": 197.14,
+      "text": "The link is in the description and in the pinned comment below.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 197.14,
+      "end": 200.06,
+      "text": "Sellers have wrestled control away from buyers.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 200.06,
+      "end": 202.38,
+      "text": "But a quick technical note here.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 202.38,
+      "end": 206.24,
+      "text": "When we look for this break, we aren't looking for a wick.",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.06
+    },
+    {
+      "start": 206.24,
+      "end": 209.58,
+      "text": "We need to see a candle body closing below that structural level.",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.06
+    },
+    {
+      "start": 209.58,
+      "end": 212.06,
+      "text": "A wick is just a rejection.",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.06
+    },
+    {
+      "start": 212.06,
+      "end": 214.08,
+      "text": "A close is a statement.",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.06
+    },
+    {
+      "start": 214.08,
+      "end": 217.26,
+      "text": "It tells us the sellers are holding the ground.",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.06
+    },
+    {
+      "start": 217.26,
+      "end": 220.7,
+      "text": "Okay, so we've spotted the shift.",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.06
+    },
+    {
+      "start": 220.7,
+      "end": 223.94,
+      "text": "But a smart trader doesn't just chase the move.",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.06
+    },
+    {
+      "start": 223.94,
+      "end": 229.7,
+      "text": "If you enter right at the break, your stop loss has to be huge, and that ruins your",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.06
+    },
+    {
+      "start": 229.7,
+      "end": 231.86,
+      "text": "risk to reward.",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.06
+    },
+    {
+      "start": 231.86,
+      "end": 236.34,
+      "text": "We wait for one final piece of the puzzle, confirmation.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.167
+    },
+    {
+      "start": 236.34,
+      "end": 239.46,
+      "text": "This is how we move from guessing to executing.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.167
+    },
+    {
+      "start": 239.46,
+      "end": 240.82,
+      "text": "The plan is simple.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.167
+    },
+    {
+      "start": 240.82,
+      "end": 245.46,
+      "text": "First, we let the price pull back to the level that was just broken.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.167
+    },
+    {
+      "start": 245.46,
+      "end": 247.34,
+      "text": "This is the retest.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.167
+    },
+    {
+      "start": 247.34,
+      "end": 250.3,
+      "text": "Price often acts like a rubber band.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.167
+    },
+    {
+      "start": 250.3,
+      "end": 255.9,
+      "text": "After a violent move down, it needs to snap back to verify the level.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.167
+    },
+    {
+      "start": 255.9,
+      "end": 261.18,
+      "text": "Second, we watch to see if sellers show up to defend this new territory.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.167
+    },
+    {
+      "start": 261.18,
+      "end": 264.7,
+      "text": "We want to see that old support has flipped into new resistance.",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.048
+    },
+    {
+      "start": 264.7,
+      "end": 268.14,
+      "text": "Third, we look for a clear rejection.",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.048
+    },
+    {
+      "start": 268.14,
+      "end": 270.96,
+      "text": "That moment of rejection is everything.",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.048
+    },
+    {
+      "start": 270.96,
+      "end": 275.26,
+      "text": "When you see price starting to reject the level with conviction, that's your short",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.048
+    },
+    {
+      "start": 275.26,
+      "end": 276.7,
+      "text": "entry trigger.",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.048
+    },
+    {
+      "start": 276.7,
+      "end": 280.28,
+      "text": "This setup also gives you a clear line in the sand for risk.",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.048
+    },
+    {
+      "start": 280.28,
+      "end": 283.34,
+      "text": "Your stop loss goes just above that retest level.",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.048
+    },
+    {
+      "start": 283.34,
+      "end": 288.28,
+      "text": "If price breaks back above, the thesis is wrong, and we get out.",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.048
+    },
+    {
+      "start": 288.28,
+      "end": 292.28,
+      "text": "But if it holds, the reward potential is massive.",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 292.28,
+      "end": 293.78,
+      "text": "So let's recap.",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 293.78,
+      "end": 299.88,
+      "text": "We identified the trend, spotted the momentum shift, waited for the structural break, and",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 299.88,
+      "end": 302.28,
+      "text": "confirmed the retest.",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 302.28,
+      "end": 307.2,
+      "text": "When you put all these pieces together, it paints a very clear picture.",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 307.2,
+      "end": 312.0,
+      "text": "This is a high probability setup where the sellers have taken over and the path",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 312.0,
+      "end": 316.0,
+      "text": "of least resistance is now to the downside.",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 316.0,
+      "end": 320.16,
+      "text": "All that initial chaos suddenly makes perfect sense.",
+      "avg_logprob": -0.149,
+      "no_speech_prob": 0.075
+    },
+    {
+      "start": 320.16,
+      "end": 323.04,
+      "text": "And I really want this to sink in.",
+      "avg_logprob": -0.149,
+      "no_speech_prob": 0.075
+    },
+    {
+      "start": 323.04,
+      "end": 328.44,
+      "text": "Being able to see this specific pattern play out is one of the most fundamental skills in",
+      "avg_logprob": -0.149,
+      "no_speech_prob": 0.075
+    },
+    {
+      "start": 328.44,
+      "end": 329.44,
+      "text": "trading.",
+      "avg_logprob": -0.149,
+      "no_speech_prob": 0.075
+    },
+    {
+      "start": 329.44,
+      "end": 332.0,
+      "text": "Really understanding this flow is a game changer.",
+      "avg_logprob": -0.149,
+      "no_speech_prob": 0.075
+    },
+    {
+      "start": 332.0,
+      "end": 337.08,
+      "text": "If you enjoyed this video and learned something valuable today, make sure to hit that like",
+      "avg_logprob": -0.149,
+      "no_speech_prob": 0.075
+    },
+    {
+      "start": 337.08,
+      "end": 338.08,
+      "text": "button.",
+      "avg_logprob": -0.149,
+      "no_speech_prob": 0.075
+    },
+    {
+      "start": 338.08,
+      "end": 342.52,
+      "text": "Drop a comment below and let me know if you want to see more deep dives like this.",
+      "avg_logprob": -0.149,
+      "no_speech_prob": 0.075
+    }
+  ]
+}

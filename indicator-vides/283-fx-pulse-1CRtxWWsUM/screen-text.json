@@ -1,0 +1,969 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "FX PULSE",
+          "confidence": 0.9614
+        },
+        {
+          "text": "Professional Trading",
+          "confidence": 0.9339
+        },
+        {
+          "text": "MASTERING",
+          "confidence": 0.967
+        },
+        {
+          "text": "BREAKOUT TRADING.",
+          "confidence": 0.9617
+        },
+        {
+          "text": "High",
+          "confidence": 0.9642
+        },
+        {
+          "text": "Double Top",
+          "confidence": 0.9666
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9693
+        },
+        {
+          "text": "il",
+          "confidence": 0.5679
+        },
+        {
+          "text": "Breakout",
+          "confidence": 0.6645
+        },
+        {
+          "text": "Neckline",
+          "confidence": 0.966
+        },
+        {
+          "text": "[yr",
+          "confidence": 0.7867
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9604
+        },
+        {
+          "text": "Move",
+          "confidence": 0.969
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9601
+        },
+        {
+          "text": "Up",
+          "confidence": 0.9701
+        },
+        {
+          "text": "Distribution",
+          "confidence": 0.9676
+        },
+        {
+          "text": "|",
+          "confidence": 0.722
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9584
+        },
+        {
+          "text": "Breakout",
+          "confidence": 0.9701
+        },
+        {
+          "text": "~_Strong",
+          "confidence": 0.6871
+        },
+        {
+          "text": "Break",
+          "confidence": 0.9661
+        },
+        {
+          "text": "|",
+          "confidence": 0.7082
+        },
+        {
+          "text": "Hi",
+          "confidence": 0.6632
+        },
+        {
+          "text": "igher",
+          "confidence": 0.9161
+        },
+        {
+          "text": "Low",
+          "confidence": 0.9683
+        },
+        {
+          "text": "Continuation",
+          "confidence": 0.9615
+        },
+        {
+          "text": "(1) BREAKOUT",
+          "confidence": 0.9316
+        },
+        {
+          "text": "(2) DOUBLE TOP",
+          "confidence": 0.9624
+        },
+        {
+          "text": "(3) DISTRIBUTION",
+          "confidence": 0.9657
+        },
+        {
+          "text": "BREAKOUT",
+          "confidence": 0.9634
+        },
+        {
+          "text": "Reversal of downtrend",
+          "confidence": 0.9401
+        },
+        {
+          "text": "Top formation break",
+          "confidence": 0.9647
+        },
+        {
+          "text": "REVERSAL",
+          "confidence": 0.9649
+        },
+        {
+          "text": "Consolidation break",
+          "confidence": 0.9549
+        },
+        {
+          "text": "line to Higher Low",
+          "confidence": 0.9662
+        },
+        {
+          "text": "for continuation",
+          "confidence": 0.9678
+        },
+        {
+          "text": "FX PULSE",
+          "confidence": 0.9487
+        },
+        {
+          "text": "iti",
+          "confidence": 0.5686
+        }
+      ]
+    },
+    {
+      "seconds": 0.7,
+      "frame": "01-0000.70s.jpg",
+      "lines": [
+        {
+          "text": "FX PULSE",
+          "confidence": 0.96
+        },
+        {
+          "text": "Professional Trading",
+          "confidence": 0.9675
+        },
+        {
+          "text": "MASTERING",
+          "confidence": 0.967
+        },
+        {
+          "text": "BREAKOUT TRADING.",
+          "confidence": 0.9616
+        },
+        {
+          "text": "High",
+          "confidence": 0.9642
+        },
+        {
+          "text": "Double Top",
+          "confidence": 0.9685
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9694
+        },
+        {
+          "text": "Breakout",
+          "confidence": 0.7406
+        },
+        {
+          "text": "Neckline",
+          "confidence": 0.966
+        },
+        {
+          "text": "[yr",
+          "confidence": 0.7673
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9606
+        },
+        {
+          "text": "Move",
+          "confidence": 0.9688
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9643
+        },
+        {
+          "text": "Up",
+          "confidence": 0.9701
+        },
+        {
+          "text": "Distribution",
+          "confidence": 0.9627
+        },
+        {
+          "text": "|",
+          "confidence": 0.6436
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9584
+        },
+        {
+          "text": "Breakout",
+          "confidence": 0.9701
+        },
+        {
+          "text": "~_Strong",
+          "confidence": 0.6858
+        },
+        {
+          "text": "Break",
+          "confidence": 0.9641
+        },
+        {
+          "text": "|",
+          "confidence": 0.6418
+        },
+        {
+          "text": "Hi",
+          "confidence": 0.6632
+        },
+        {
+          "text": "igher",
+          "confidence": 0.9161
+        },
+        {
+          "text": "Low",
+          "confidence": 0.9683
+        },
+        {
+          "text": "Continuation",
+          "confidence": 0.9602
+        },
+        {
+          "text": "(1) BREAKOUT",
+          "confidence": 0.9303
+        },
+        {
+          "text": "(2) DOUBLE TOP",
+          "confidence": 0.9594
+        },
+        {
+          "text": "(3) DISTRIBUTION",
+          "confidence": 0.9657
+        },
+        {
+          "text": "BREAKOUT",
+          "confidence": 0.9634
+        },
+        {
+          "text": "Reversal of downtrend",
+          "confidence": 0.9398
+        },
+        {
+          "text": "Top formation break",
+          "confidence": 0.9653
+        },
+        {
+          "text": "REVERSAL",
+          "confidence": 0.9654
+        },
+        {
+          "text": "Consolidation break",
+          "confidence": 0.9549
+        },
+        {
+          "text": "line to Higher Low",
+          "confidence": 0.9662
+        },
+        {
+          "text": "for continuation",
+          "confidence": 0.9678
+        },
+        {
+          "text": "FX PULSE",
+          "confidence": 0.9545
+        },
+        {
+          "text": "iti",
+          "confidence": 0.5686
+        }
+      ]
+    },
+    {
+      "seconds": 1.4,
+      "frame": "02-0001.40s.jpg",
+      "lines": [
+        {
+          "text": "FX PULSE",
+          "confidence": 0.9633
+        },
+        {
+          "text": "Professional Trading",
+          "confidence": 0.9658
+        },
+        {
+          "text": "MASTERING",
+          "confidence": 0.9604
+        },
+        {
+          "text": "BREAKOUT TRADING.",
+          "confidence": 0.9643
+        },
+        {
+          "text": "High",
+          "confidence": 0.9632
+        },
+        {
+          "text": "Double Top",
+          "confidence": 0.9686
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9695
+        },
+        {
+          "text": "il",
+          "confidence": 0.5536
+        },
+        {
+          "text": "Neckline",
+          "confidence": 0.9674
+        },
+        {
+          "text": "[yr",
+          "confidence": 0.7325
+        },
+        {
+          "text": "LH",
+          "confidence": 0.959
+        },
+        {
+          "text": "Move",
+          "confidence": 0.9693
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9636
+        },
+        {
+          "text": "Up",
+          "confidence": 0.9701
+        },
+        {
+          "text": "Distribution",
+          "confidence": 0.9624
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9553
+        },
+        {
+          "text": "Breakout",
+          "confidence": 0.9701
+        },
+        {
+          "text": "~_Strong",
+          "confidence": 0.6015
+        },
+        {
+          "text": "Break",
+          "confidence": 0.9654
+        },
+        {
+          "text": "|",
+          "confidence": 0.6674
+        },
+        {
+          "text": "Hi",
+          "confidence": 0.7733
+        },
+        {
+          "text": "igher",
+          "confidence": 0.9096
+        },
+        {
+          "text": "Low",
+          "confidence": 0.9674
+        },
+        {
+          "text": "Continuation",
+          "confidence": 0.9616
+        },
+        {
+          "text": "(1) BREAKOUT",
+          "confidence": 0.929
+        },
+        {
+          "text": "(2) DOUBLE TOP",
+          "confidence": 0.9602
+        },
+        {
+          "text": "(3) DISTRIBUTION",
+          "confidence": 0.9657
+        },
+        {
+          "text": "BREAKOUT",
+          "confidence": 0.9589
+        },
+        {
+          "text": "Reversal of downtrend",
+          "confidence": 0.9381
+        },
+        {
+          "text": "Top formation break",
+          "confidence": 0.9669
+        },
+        {
+          "text": "REVERSAL",
+          "confidence": 0.9647
+        },
+        {
+          "text": "Consolidation break",
+          "confidence": 0.9672
+        },
+        {
+          "text": "line to Higher Low",
+          "confidence": 0.9669
+        },
+        {
+          "text": "for continuation",
+          "confidence": 0.9665
+        },
+        {
+          "text": "FX PULSE",
+          "confidence": 0.9601
+        }
+      ]
+    },
+    {
+      "seconds": 2.09,
+      "frame": "03-0002.09s.jpg",
+      "lines": [
+        {
+          "text": "FX PULSE",
+          "confidence": 0.9633
+        },
+        {
+          "text": "Professional Trading",
+          "confidence": 0.9648
+        },
+        {
+          "text": "MASTERING",
+          "confidence": 0.9582
+        },
+        {
+          "text": "BREAKOUT TRADING.",
+          "confidence": 0.9605
+        },
+        {
+          "text": "High",
+          "confidence": 0.9634
+        },
+        {
+          "text": "Double Top",
+          "confidence": 0.967
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9691
+        },
+        {
+          "text": "il",
+          "confidence": 0.5658
+        },
+        {
+          "text": "Neckline",
+          "confidence": 0.966
+        },
+        {
+          "text": "[yr",
+          "confidence": 0.6655
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9524
+        },
+        {
+          "text": "Move",
+          "confidence": 0.9693
+        },
+        {
+          "text": "LH",
+          "confidence": 0.962
+        },
+        {
+          "text": "Up",
+          "confidence": 0.9701
+        },
+        {
+          "text": "Distribution",
+          "confidence": 0.9655
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9514
+        },
+        {
+          "text": "Breakout",
+          "confidence": 0.9701
+        },
+        {
+          "text": "if",
+          "confidence": 0.5797
+        },
+        {
+          "text": "~_Strong",
+          "confidence": 0.652
+        },
+        {
+          "text": "Break |",
+          "confidence": 0.7323
+        },
+        {
+          "text": ",",
+          "confidence": 0.6428
+        },
+        {
+          "text": "|",
+          "confidence": 0.7105
+        },
+        {
+          "text": "Hi",
+          "confidence": 0.7641
+        },
+        {
+          "text": "igher",
+          "confidence": 0.9081
+        },
+        {
+          "text": "Low",
+          "confidence": 0.9673
+        }
+      ]
+    },
+    {
+      "seconds": 2.79,
+      "frame": "04-0002.79s.jpg",
+      "lines": [
+        {
+          "text": "FX PULSE",
+          "confidence": 0.9633
+        },
+        {
+          "text": "Professional Trading",
+          "confidence": 0.9648
+        },
+        {
+          "text": "MASTERING",
+          "confidence": 0.9582
+        },
+        {
+          "text": "BREAKOUT TRADING.",
+          "confidence": 0.9605
+        },
+        {
+          "text": "High",
+          "confidence": 0.9634
+        },
+        {
+          "text": "Double Top",
+          "confidence": 0.967
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9691
+        },
+        {
+          "text": "il",
+          "confidence": 0.5658
+        },
+        {
+          "text": "Neckline",
+          "confidence": 0.966
+        },
+        {
+          "text": "[yr",
+          "confidence": 0.6655
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9524
+        },
+        {
+          "text": "Move",
+          "confidence": 0.9693
+        },
+        {
+          "text": "LH",
+          "confidence": 0.962
+        },
+        {
+          "text": "Up",
+          "confidence": 0.9701
+        },
+        {
+          "text": "Distribution",
+          "confidence": 0.9655
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9514
+        },
+        {
+          "text": "Breakout",
+          "confidence": 0.9701
+        },
+        {
+          "text": "if",
+          "confidence": 0.5797
+        },
+        {
+          "text": "~_Strong",
+          "confidence": 0.652
+        },
+        {
+          "text": "Break |",
+          "confidence": 0.7323
+        },
+        {
+          "text": ",",
+          "confidence": 0.6428
+        },
+        {
+          "text": "|",
+          "confidence": 0.7105
+        },
+        {
+          "text": "Hi",
+          "confidence": 0.7641
+        },
+        {
+          "text": "igher",
+          "confidence": 0.9081
+        },
+        {
+          "text": "Low",
+          "confidence": 0.9673
+        }
+      ]
+    },
+    {
+      "seconds": 3.49,
+      "frame": "05-0003.49s.jpg",
+      "lines": [
+        {
+          "text": "FX PULSE",
+          "confidence": 0.9631
+        },
+        {
+          "text": "Professional Trading",
+          "confidence": 0.9582
+        },
+        {
+          "text": "MASTERING",
+          "confidence": 0.9667
+        },
+        {
+          "text": "BREAKOUT TRADING.",
+          "confidence": 0.9635
+        },
+        {
+          "text": "High",
+          "confidence": 0.965
+        },
+        {
+          "text": "Double Top",
+          "confidence": 0.9682
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9695
+        },
+        {
+          "text": "Breakout",
+          "confidence": 0.559
+        },
+        {
+          "text": "Neckline",
+          "confidence": 0.966
+        },
+        {
+          "text": "[yr",
+          "confidence": 0.567
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9593
+        },
+        {
+          "text": "Move",
+          "confidence": 0.9684
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9551
+        },
+        {
+          "text": "Up",
+          "confidence": 0.9701
+        },
+        {
+          "text": "Distribution",
+          "confidence": 0.9678
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9547
+        },
+        {
+          "text": "Breakout",
+          "confidence": 0.9701
+        },
+        {
+          "text": "if",
+          "confidence": 0.6451
+        },
+        {
+          "text": "~_Strong",
+          "confidence": 0.6425
+        },
+        {
+          "text": "Break |",
+          "confidence": 0.7198
+        },
+        {
+          "text": ",",
+          "confidence": 0.5502
+        },
+        {
+          "text": "|",
+          "confidence": 0.6535
+        },
+        {
+          "text": "Hi",
+          "confidence": 0.6986
+        },
+        {
+          "text": "igher",
+          "confidence": 0.907
+        },
+        {
+          "text": "Low",
+          "confidence": 0.9671
+        }
+      ]
+    },
+    {
+      "seconds": 4.19,
+      "frame": "06-0004.19s.jpg",
+      "lines": [
+        {
+          "text": "FX PULSE",
+          "confidence": 0.9628
+        },
+        {
+          "text": "Professional Trading",
+          "confidence": 0.9628
+        },
+        {
+          "text": "MASTERING",
+          "confidence": 0.9632
+        },
+        {
+          "text": "BREAKOUT TRADING.",
+          "confidence": 0.964
+        },
+        {
+          "text": "High",
+          "confidence": 0.9656
+        },
+        {
+          "text": "Double Top",
+          "confidence": 0.9682
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9696
+        },
+        {
+          "text": "Breakout",
+          "confidence": 0.7204
+        },
+        {
+          "text": "Neckline",
+          "confidence": 0.9662
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9593
+        },
+        {
+          "text": "Move",
+          "confidence": 0.9684
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9551
+        },
+        {
+          "text": "Up",
+          "confidence": 0.9701
+        },
+        {
+          "text": "Distribution",
+          "confidence": 0.9623
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9582
+        },
+        {
+          "text": "Breakout",
+          "confidence": 0.9701
+        },
+        {
+          "text": "~_Strong",
+          "confidence": 0.5924
+        },
+        {
+          "text": "Break |",
+          "confidence": 0.702
+        },
+        {
+          "text": "|",
+          "confidence": 0.6974
+        },
+        {
+          "text": "Hi",
+          "confidence": 0.7617
+        },
+        {
+          "text": "igher",
+          "confidence": 0.9157
+        },
+        {
+          "text": "Low",
+          "confidence": 0.9679
+        }
+      ]
+    },
+    {
+      "seconds": 4.88,
+      "frame": "07-0004.88s.jpg",
+      "lines": [
+        {
+          "text": "FX PULSE",
+          "confidence": 0.9628
+        },
+        {
+          "text": "Professional Trading",
+          "confidence": 0.9628
+        },
+        {
+          "text": "MASTERING",
+          "confidence": 0.9632
+        },
+        {
+          "text": "BREAKOUT TRADING.",
+          "confidence": 0.964
+        },
+        {
+          "text": "High",
+          "confidence": 0.9656
+        },
+        {
+          "text": "Double Top",
+          "confidence": 0.9682
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9696
+        },
+        {
+          "text": "Breakout",
+          "confidence": 0.7204
+        },
+        {
+          "text": "Neckline",
+          "confidence": 0.9662
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9593
+        },
+        {
+          "text": "Move",
+          "confidence": 0.9684
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9551
+        },
+        {
+          "text": "Up",
+          "confidence": 0.9701
+        },
+        {
+          "text": "Distribution",
+          "confidence": 0.9623
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9582
+        },
+        {
+          "text": "Breakout",
+          "confidence": 0.9701
+        },
+        {
+          "text": "~_Strong",
+          "confidence": 0.5924
+        },
+        {
+          "text": "Break |",
+          "confidence": 0.702
+        },
+        {
+          "text": "|",
+          "confidence": 0.6974
+        },
+        {
+          "text": "Hi",
+          "confidence": 0.7617
+        },
+        {
+          "text": "igher",
+          "confidence": 0.9157
+        },
+        {
+          "text": "Low",
+          "confidence": 0.9679
+        }
+      ]
+    }
+  ]
+}

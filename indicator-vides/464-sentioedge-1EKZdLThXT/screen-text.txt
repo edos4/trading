@@ -1,0 +1,39 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+| | Gf indicators ~ | GP atore
+\
+
+[2.17s frame 01-0002.17s.jpg]
+This indicator
+is brutal =@
+@ | a»
+|
+
+[4.34s frame 02-0004.34s.jpg]
+§ Indicator
+rutal
+
+[6.51s frame 03-0006.51s.jpg]
+This indicator
+is brutal S@
+
+[8.68s frame 04-0008.68s.jpg]
+This indicato
+is brutal &
+
+[10.85s frame 05-0010.85s.jpg]
+This indicator
+is brutal S@
+—_ =e
+
+[13.01s frame 06-0013.01s.jpg]
+This iIndieator
+is brutal S@
+
+[15.18s frame 07-0015.18s.jpg]
+tor
+is brutal
+| &
+en
+UTC+2

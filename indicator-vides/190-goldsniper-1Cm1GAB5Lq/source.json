@@ -1,0 +1,24 @@
+{
+  "index": 190,
+  "creator": "goldsniper",
+  "url": "https://www.facebook.com/share/r/1Cm1GAB5Lq/",
+  "group": "8:52 AM (8)",
+  "directory": "190-goldsniper-1Cm1GAB5Lq",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:11:09.115203+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 1505871,
+    "sha256": "9b7f9b883298f8d9199244d4b8d847338454c940ae57d31846eac3f37711327a",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:11:15.524477+00:00"
+  },
+  "title": "39K views · 907 reactions | Liquidity sweep + order block #bitcoin #forex #crypto #trading #smartmoney | goldsniper",
+  "video_id": "1116718404363919",
+  "duration": 23.753,
+  "resolved_url": "https://m.facebook.com/watch/?v=1116718404363919&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.287732+00:00",
+  "review_method": "manual reading of the complete short transcript and caption, with original chart evidence"
+}

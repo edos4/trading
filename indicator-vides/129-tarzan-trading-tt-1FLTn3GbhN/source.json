@@ -1,0 +1,24 @@
+{
+  "index": 129,
+  "creator": "Tarzan Trading TT",
+  "url": "https://www.facebook.com/share/v/1FLTn3GbhN/",
+  "group": "8:47 AM (17)",
+  "directory": "129-tarzan-trading-tt-1FLTn3GbhN",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:08:11.755786+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 14578453,
+    "sha256": "97725038ef29cecee884029cda2b749ff84a545e4094a17867aa6ba6b3f56065",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:08:43.286034+00:00"
+  },
+  "title": "252K views · 2.3K reactions | This Indicator PREDICTS Market Bottoms with HIGH Accuracy #volumeindicator #priceAction #SMC #volume | Tarzan Trading TT",
+  "video_id": "26316062784701481",
+  "duration": 551.693,
+  "resolved_url": "https://m.facebook.com/watch/?v=26316062784701481&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.271358+00:00",
+  "review_method": "manual reading of the complete timestamped machine transcript and saved source material"
+}

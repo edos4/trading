@@ -1,0 +1,313 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "FY",
+          "confidence": 0.7706
+        },
+        {
+          "text": "WEAL",
+          "confidence": 0.9177
+        },
+        {
+          "text": "4 Rel",
+          "confidence": 0.6354
+        },
+        {
+          "text": "oo",
+          "confidence": 0.7435
+        },
+        {
+          "text": "oo",
+          "confidence": 0.8538
+        },
+        {
+          "text": "gicat™",
+          "confidence": 0.6747
+        },
+        {
+          "text": "eM",
+          "confidence": 0.5503
+        },
+        {
+          "text": "N\\",
+          "confidence": 0.7035
+        },
+        {
+          "text": "(J",
+          "confidence": 0.7644
+        },
+        {
+          "text": "un 9023)",
+          "confidence": 0.6835
+        },
+        {
+          "text": "RES",
+          "confidence": 0.7571
+        },
+        {
+          "text": "go",
+          "confidence": 0.5966
+        },
+        {
+          "text": "\\*",
+          "confidence": 0.8121
+        },
+        {
+          "text": "\\",
+          "confidence": 0.9193
+        },
+        {
+          "text": "\\s",
+          "confidence": 0.7494
+        },
+        {
+          "text": "‘",
+          "confidence": 0.7079
+        },
+        {
+          "text": "\\\"",
+          "confidence": 0.7199
+        }
+      ]
+    },
+    {
+      "seconds": 2.81,
+      "frame": "01-0002.81s.jpg",
+      "lines": [
+        {
+          "text": "SZ",
+          "confidence": 0.6489
+        },
+        {
+          "text": "MAX",
+          "confidence": 0.9598
+        },
+        {
+          "text": "CAPITAL",
+          "confidence": 0.9353
+        },
+        {
+          "text": "5m 15m",
+          "confidence": 0.9575
+        },
+        {
+          "text": "Vv",
+          "confidence": 0.7523
+        },
+        {
+          "text": "Indicator",
+          "confidence": 0.9645
+        },
+        {
+          "text": "a",
+          "confidence": 0.5566
+        },
+        {
+          "text": "/",
+          "confidence": 0.605
+        },
+        {
+          "text": "Indicators, Metrics & Strate:",
+          "confidence": 0.9357
+        },
+        {
+          "text": "sig|",
+          "confidence": 0.9129
+        },
+        {
+          "text": "Favorites",
+          "confidence": 0.9602
+        },
+        {
+          "text": "SCRIPT",
+          "confidence": 0.9188
+        },
+        {
+          "text": "[FTA]",
+          "confidence": 0.95
+        },
+        {
+          "text": "My scripts",
+          "confidence": 0.9652
+        },
+        {
+          "text": "ltl",
+          "confidence": 0.7168
+        },
+        {
+          "text": "Technicals",
+          "confidence": 0.9651
+        },
+        {
+          "text": "Break",
+          "confidence": 0.6395
+        },
+        {
+          "text": "dl]",
+          "confidence": 0.6288
+        },
+        {
+          "text": "Buys",
+          "confidence": 0.7908
+        },
+        {
+          "text": "yw Currer",
+          "confidence": 0.6475
+        },
+        {
+          "text": "Community Scripts",
+          "confidence": 0.9651
+        },
+        {
+          "text": "Diverc",
+          "confidence": 0.8585
+        },
+        {
+          "text": "Invite-only scripts",
+          "confidence": 0.9457
+        },
+        {
+          "text": "A",
+          "confidence": 0.9615
+        }
+      ]
+    },
+    {
+      "seconds": 5.62,
+      "frame": "02-0005.62s.jpg",
+      "lines": [
+        {
+          "text": "+) Sm 15m ~",
+          "confidence": 0.6898
+        },
+        {
+          "text": "Gh inc",
+          "confidence": 0.7125
+        },
+        {
+          "text": "10 FUTURES (JUN 2023) CMI",
+          "confidence": 0.8255
+        },
+        {
+          "text": "Overlays [6.0.2]",
+          "confidence": 0.9595
+        }
+      ]
+    },
+    {
+      "seconds": 8.44,
+      "frame": "03-0008.44s.jpg",
+      "lines": [
+        {
+          "text": "Swing Trader [Preset]",
+          "confidence": 0.9657
+        },
+        {
+          "text": "MA",
+          "confidence": 0.9658
+        },
+        {
+          "text": "CAPITA",
+          "confidence": 0.9078
+        },
+        {
+          "text": "Contrarian Trader [Pre",
+          "confidence": 0.9227
+        },
+        {
+          "text": "Smart Trail [Filter]",
+          "confidence": 0.958
+        },
+        {
+          "text": "Neo Cloud [Filter]",
+          "confidence": 0.9615
+        },
+        {
+          "text": "Trend Tracer [Filter]",
+          "confidence": 0.9619
+        },
+        {
+          "text": "Trend Strength [Filter]",
+          "confidence": 0.9048
+        },
+        {
+          "text": "Y) Dashboard",
+          "confidence": 0.7977
+        },
+        {
+          "text": "Ke",
+          "confidence": 0.6369
+        }
+      ]
+    },
+    {
+      "seconds": 11.25,
+      "frame": "04-0011.25s.jpg",
+      "lines": [
+        {
+          "text": "SMART",
+          "confidence": 0.9593
+        },
+        {
+          "text": "TRAIL",
+          "confidence": 0.9123
+        }
+      ]
+    },
+    {
+      "seconds": 14.06,
+      "frame": "05-0014.06s.jpg",
+      "lines": [
+        {
+          "text": "MAX",
+          "confidence": 0.9593
+        },
+        {
+          "text": "CONFIRMATION",
+          "confidence": 0.96
+        }
+      ]
+    },
+    {
+      "seconds": 16.87,
+      "frame": "06-0016.87s.jpg",
+      "lines": [
+        {
+          "text": "a,",
+          "confidence": 0.5556
+        },
+        {
+          "text": "WEA",
+          "confidence": 0.9647
+        },
+        {
+          "text": "MAX—",
+          "confidence": 0.9023
+        },
+        {
+          "text": "SELL",
+          "confidence": 0.9484
+        }
+      ]
+    },
+    {
+      "seconds": 19.68,
+      "frame": "07-0019.68s.jpg",
+      "lines": [
+        {
+          "text": "EN",
+          "confidence": 0.6094
+        },
+        {
+          "text": "ml",
+          "confidence": 0.565
+        }
+      ]
+    }
+  ]
+}

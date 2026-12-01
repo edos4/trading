@@ -1,0 +1,24 @@
+{
+  "index": 179,
+  "creator": "Araf Traders",
+  "url": "https://www.facebook.com/share/r/1Da5dqmb54/",
+  "group": "8:51 AM (14)",
+  "directory": "179-araf-traders-1Da5dqmb54",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:10:51.560877+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 860441,
+    "sha256": "3e9f07ec2b2ba9921e205e95daa0951af5977a2e679e1112d3bb11055798aa70",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:11:01.455721+00:00"
+  },
+  "title": "61K views · 1.4K reactions | Araf Traders on Reels",
+  "video_id": "875680765535565",
+  "duration": 10.667,
+  "resolved_url": "https://m.facebook.com/watch/?v=875680765535565&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.284613+00:00",
+  "review_method": "manual inspection of original sampled chart frames; the single music-like transcript token is not instructional"
+}

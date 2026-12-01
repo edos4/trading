@@ -1,0 +1,12 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0006.00] Those long wicks at the top aren't noise. They're a cell zone, and most traders ignore them.
+[0006.00–0014.00] On the 5 minute chart, XAUUSD runs into the old high and leaves long upper wicks while the bodies close lower.
+[0014.00–0018.00] Those wicks took the buy side liquidity above the high.
+[0018.00–0023.00] Mark from the highest body to the top of the wicks. That's the rejection block.
+[0023.00–0029.00] But here's what nobody tells you. Price usually comes back to the wicks one more time before it falls.
+[0029.00–0030.52] So where do you get in?
+[0030.52–0034.60] At the middle of the rejection block, when price taps back into it.
+[0034.60–0035.40] Short.
+[0035.40–0037.56] Stop loss above the wick high.
+[0037.56–0040.84] Take profit at the sell side liquidity below the low.
+[0040.84–0042.20] Take profit hit.

@@ -1,0 +1,24 @@
+{
+  "index": 70,
+  "creator": "FX Smart Trade",
+  "url": "https://www.facebook.com/share/r/18jv5o2V9i/",
+  "group": "8:43 AM (14)",
+  "directory": "070-fx-smart-trade-18jv5o2V9i",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:00:47.613827+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 380285,
+    "sha256": "af167041ef0cc251aff48f1c4f513600c01762222185a8098b0b927e3e38e088",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:00:52.473569+00:00"
+  },
+  "title": "ssstik.io @the smarts risk 1789817855303",
+  "video_id": "2154336325478162",
+  "duration": 28.885,
+  "resolved_url": "https://m.facebook.com/watch/?v=2154336325478162&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.252250+00:00",
+  "review_method": "manual synthesis of complete machine transcript, saved caption, and timestamped recognized chart text"
+}

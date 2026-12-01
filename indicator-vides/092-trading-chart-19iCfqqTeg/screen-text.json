@@ -1,0 +1,457 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "TRADING",
+          "confidence": 0.9238
+        },
+        {
+          "text": "i",
+          "confidence": 0.7142
+        },
+        {
+          "text": "=",
+          "confidence": 0.5593
+        }
+      ]
+    },
+    {
+      "seconds": 3.54,
+      "frame": "01-0003.54s.jpg",
+      "lines": [
+        {
+          "text": "TRADING",
+          "confidence": 0.949
+        },
+        {
+          "text": "|",
+          "confidence": 0.7907
+        },
+        {
+          "text": "Aya",
+          "confidence": 0.6928
+        },
+        {
+          "text": "qi",
+          "confidence": 0.6735
+        },
+        {
+          "text": "|",
+          "confidence": 0.8199
+        },
+        {
+          "text": "I",
+          "confidence": 0.6724
+        },
+        {
+          "text": "|",
+          "confidence": 0.6974
+        },
+        {
+          "text": "|",
+          "confidence": 0.9651
+        }
+      ]
+    },
+    {
+      "seconds": 7.07,
+      "frame": "02-0007.07s.jpg",
+      "lines": [
+        {
+          "text": "Indicators, Metrics &",
+          "confidence": 0.943
+        },
+        {
+          "text": "Pp",
+          "confidence": 0.6162
+        },
+        {
+          "text": "=",
+          "confidence": 0.9638
+        },
+        {
+          "text": "A",
+          "confidence": 0.9545
+        },
+        {
+          "text": "E",
+          "confidence": 0.8244
+        },
+        {
+          "text": "Favorites",
+          "confidence": 0.961
+        },
+        {
+          "text": "We [M] MTF Fi",
+          "confidence": 0.8394
+        },
+        {
+          "text": "My scripts",
+          "confidence": 0.9657
+        },
+        {
+          "text": "W Fi",
+          "confidence": 0.8497
+        },
+        {
+          "text": "Ww [RS]ZigZag",
+          "confidence": 0.7241
+        },
+        {
+          "text": "di] Financials",
+          "confidence": 0.6446
+        },
+        {
+          "text": "Abandonec",
+          "confidence": 0.909
+        },
+        {
+          "text": "W Abandonec",
+          "confidence": 0.8044
+        },
+        {
+          "text": "Community Scripts",
+          "confidence": 0.8585
+        },
+        {
+          "text": "Adaptive C",
+          "confidence": 0.9167
+        },
+        {
+          "text": "Invite-only scripts",
+          "confidence": 0.9464
+        },
+        {
+          "text": "W ADX and DI",
+          "confidence": 0.8436
+        },
+        {
+          "text": "W ADX and DI",
+          "confidence": 0.8056
+        },
+        {
+          "text": "FOR",
+          "confidence": 0.9669
+        },
+        {
+          "text": "Arnaud Les",
+          "confidence": 0.8952
+        },
+        {
+          "text": "Auto Fib",
+          "confidence": 0.9193
+        },
+        {
+          "text": "W Auto Fibon",
+          "confidence": 0.8691
+        },
+        {
+          "text": "Automatic",
+          "confidence": 0.9662
+        }
+      ]
+    },
+    {
+      "seconds": 10.61,
+      "frame": "03-0010.61s.jpg",
+      "lines": [
+        {
+          "text": "r",
+          "confidence": 0.7552
+        },
+        {
+          "text": "rics & Strategies",
+          "confidence": 0.9436
+        },
+        {
+          "text": "FibBand, Perfect",
+          "confidence": 0.9064
+        },
+        {
+          "text": "ne Trader and Target Sys_",
+          "confidence": 0.7866
+        },
+        {
+          "text": "oS with Breaks",
+          "confidence": 0.838
+        },
+        {
+          "text": "=",
+          "confidence": 0.933
+        },
+        {
+          "text": "=",
+          "confidence": 0.6265
+        },
+        {
+          "text": "Paars [Deep Search)",
+          "confidence": 0.8647
+        },
+        {
+          "text": "function - JD",
+          "confidence": 0.9058
+        },
+        {
+          "text": "2s, Support, Resistance and Fibonacc_",
+          "confidence": 0.8378
+        },
+        {
+          "text": "“Zt",
+          "confidence": 0.7136
+        },
+        {
+          "text": "=",
+          "confidence": 0.8544
+        },
+        {
+          "text": "Ss",
+          "confidence": 0.5673
+        },
+        {
+          "text": "=",
+          "confidence": 0.9328
+        },
+        {
+          "text": "=",
+          "confidence": 0.9626
+        },
+        {
+          "text": "THAT",
+          "confidence": 0.7274
+        },
+        {
+          "text": "os Stratesy",
+          "confidence": 0.8081
+        }
+      ]
+    },
+    {
+      "seconds": 14.14,
+      "frame": "04-0014.14s.jpg",
+      "lines": [
+        {
+          "text": "idicators, Metrics & Strategies @",
+          "confidence": 0.8543
+        },
+        {
+          "text": "ALPHAT|",
+          "confidence": 0.7828
+        },
+        {
+          "text": "—",
+          "confidence": 0.8338
+        },
+        {
+          "text": "Favorites",
+          "confidence": 0.9681
+        },
+        {
+          "text": ">",
+          "confidence": 0.8135
+        },
+        {
+          "text": "My scripts",
+          "confidence": 0.968
+        },
+        {
+          "text": "Strategy “4",
+          "confidence": 0.8302
+        },
+        {
+          "text": "Technicals",
+          "confidence": 0.9656
+        },
+        {
+          "text": "Alphairend Strategy",
+          "confidence": 0.8563
+        },
+        {
+          "text": "Financials",
+          "confidence": 0.9682
+        },
+        {
+          "text": "Alpha Trend For",
+          "confidence": 0.7746
+        },
+        {
+          "text": "Community Scripts",
+          "confidence": 0.9648
+        },
+        {
+          "text": "Alpha Trend Option Trade",
+          "confidence": 0.7788
+        },
+        {
+          "text": "Alpha Strategy with",
+          "confidence": 0.8705
+        },
+        {
+          "text": "Invite-only scripts",
+          "confidence": 0.9443
+        },
+        {
+          "text": "Alphatrend [Eric] &",
+          "confidence": 0.9028
+        },
+        {
+          "text": "Oscillato",
+          "confidence": 0.8886
+        },
+        {
+          "text": "VI by Alpha",
+          "confidence": 0.8591
+        },
+        {
+          "text": "Compression Bar - alphat",
+          "confidence": 0.8927
+        },
+        {
+          "text": "Alpha Max",
+          "confidence": 0.9653
+        }
+      ]
+    },
+    {
+      "seconds": 17.68,
+      "frame": "05-0017.68s.jpg",
+      "lines": [
+        {
+          "text": "TRADING",
+          "confidence": 0.9285
+        },
+        {
+          "text": "ws EE",
+          "confidence": 0.5602
+        },
+        {
+          "text": "THAT",
+          "confidence": 0.9652
+        }
+      ]
+    },
+    {
+      "seconds": 21.21,
+      "frame": "06-0021.21s.jpg",
+      "lines": [
+        {
+          "text": "Indicators, Metrics &",
+          "confidence": 0.941
+        },
+        {
+          "text": "Q SMART MON",
+          "confidence": 0.9047
+        },
+        {
+          "text": "AY SCRIPTS",
+          "confidence": 0.9503
+        },
+        {
+          "text": "Favorites",
+          "confidence": 0.9665
+        },
+        {
+          "text": "Smart Money",
+          "confidence": 0.9479
+        },
+        {
+          "text": "My scripts",
+          "confidence": 0.9676
+        },
+        {
+          "text": "COMMUNITY SCRI",
+          "confidence": 0.7289
+        },
+        {
+          "text": "Technicals",
+          "confidence": 0.5513
+        },
+        {
+          "text": "Smart Money C",
+          "confidence": 0.8736
+        },
+        {
+          "text": "di] Financials",
+          "confidence": 0.741
+        },
+        {
+          "text": "Smart Money C",
+          "confidence": 0.9088
+        },
+        {
+          "text": "[J Community Scripts",
+          "confidence": 0.7958
+        },
+        {
+          "text": "Smart Money Ii",
+          "confidence": 0.9145
+        },
+        {
+          "text": "Invite-only scripts",
+          "confidence": 0.9475
+        },
+        {
+          "text": "Smart Money C",
+          "confidence": 0.9381
+        },
+        {
+          "text": "Smart Money",
+          "confidence": 0.9458
+        },
+        {
+          "text": "Smart Money I",
+          "confidence": 0.9246
+        },
+        {
+          "text": "Smart Money",
+          "confidence": 0.9493
+        },
+        {
+          "text": "CONCEPT",
+          "confidence": 0.9565
+        },
+        {
+          "text": "SMART money",
+          "confidence": 0.9044
+        },
+        {
+          "text": "Smart Money E",
+          "confidence": 0.9407
+        },
+        {
+          "text": "Smart Money",
+          "confidence": 0.9481
+        },
+        {
+          "text": "Smart Money A",
+          "confidence": 0.9163
+        }
+      ]
+    },
+    {
+      "seconds": 24.75,
+      "frame": "07-0024.75s.jpg",
+      "lines": [
+        {
+          "text": "TRADING",
+          "confidence": 0.5773
+        },
+        {
+          "text": "—",
+          "confidence": 0.6042
+        },
+        {
+          "text": "—",
+          "confidence": 0.6616
+        },
+        {
+          "text": "=",
+          "confidence": 0.7864
+        }
+      ]
+    }
+  ]
+}

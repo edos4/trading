@@ -1,0 +1,24 @@
+{
+  "index": 296,
+  "creator": "ZynAlgo",
+  "url": "https://www.facebook.com/share/r/16YeAJutvY7/",
+  "group": "9:09 AM (18)",
+  "directory": "296-zynalgo-16YeAJutvY7",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:15:31.012109+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 1272711,
+    "sha256": "33f666a7fec91c5bdb17c1d6578b8aa6d240427984a964d5e8171872877e99e3",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:15:36.348843+00:00"
+  },
+  "title": "73K views · 776 reactions | This Is The ‘Holy Grail’ I Keep coming Back to | ZynAlgo",
+  "video_id": "963412649485457",
+  "duration": 15.466,
+  "resolved_url": "https://m.facebook.com/watch/?v=963412649485457&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.315543+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

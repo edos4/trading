@@ -1,0 +1,24 @@
+{
+  "index": 175,
+  "creator": "Urban Forex",
+  "url": "https://www.facebook.com/share/v/1CoSxrW6Ki/",
+  "group": "8:50 AM (10)",
+  "directory": "175-urban-forex-1CoSxrW6Ki",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:10:42.390832+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 8626575,
+    "sha256": "b86ec0d6d3820c3563cb132e789c8c3f14bd98fa65325ee27b479673d8033c6d",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:10:51.559516+00:00"
+  },
+  "title": "162K views · 1.4K reactions | The Only Skill You Need If there's one thing you need to master in trading, it's this. Sign up for my next webinar here: https://www.urbanforex.com/webinar-notifications | Urban Forex",
+  "video_id": "1431932148675326",
+  "duration": 115.281,
+  "resolved_url": "https://m.facebook.com/watch/?v=1431932148675326&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.283505+00:00",
+  "review_method": "manual synthesis of the complete machine transcript and saved source material"
+}

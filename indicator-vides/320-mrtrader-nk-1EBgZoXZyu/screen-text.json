@@ -1,0 +1,1313 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "BOS vs CHOCH",
+          "confidence": 0.9408
+        },
+        {
+          "text": "UNDERSTANDING MARKET STRUCTURE",
+          "confidence": 0.9621
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9665
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9644
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9639
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9635
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9458
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9441
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9321
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9164
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9558
+        },
+        {
+          "text": "LL",
+          "confidence": 0.7885
+        },
+        {
+          "text": "Bos",
+          "confidence": 0.746
+        },
+        {
+          "text": "LL",
+          "confidence": 0.5963
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.7307
+        },
+        {
+          "text": "3. BULLISH CHOCH |",
+          "confidence": 0.8117
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9539
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9379
+        },
+        {
+          "text": "LH",
+          "confidence": 0.7674
+        },
+        {
+          "text": "CHOCH",
+          "confidence": 0.9309
+        },
+        {
+          "text": "LL",
+          "confidence": 0.6488
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9424
+        },
+        {
+          "text": "CHOCH",
+          "confidence": 0.56
+        },
+        {
+          "text": "LL",
+          "confidence": 0.7794
+        },
+        {
+          "text": "ii!",
+          "confidence": 0.5831
+        },
+        {
+          "text": "BEARISH CHOCH",
+          "confidence": 0.7806
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9601
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9617
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9484
+        },
+        {
+          "text": "CHOCH",
+          "confidence": 0.9263
+        },
+        {
+          "text": "CHOCH",
+          "confidence": 0.9316
+        },
+        {
+          "text": "H",
+          "confidence": 0.7825
+        },
+        {
+          "text": "ii!",
+          "confidence": 0.7415
+        },
+        {
+          "text": "Hy",
+          "confidence": 0.8503
+        },
+        {
+          "text": "MrTraderNK",
+          "confidence": 0.9087
+        }
+      ]
+    },
+    {
+      "seconds": 1.12,
+      "frame": "01-0001.12s.jpg",
+      "lines": [
+        {
+          "text": "BOS vs CHOCH",
+          "confidence": 0.9405
+        },
+        {
+          "text": "UNDERSTANDING MARKET STRUCTURE",
+          "confidence": 0.9623
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9664
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9644
+        },
+        {
+          "text": "HH",
+          "confidence": 0.962
+        },
+        {
+          "text": "BOs",
+          "confidence": 0.5681
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9604
+        },
+        {
+          "text": "Bos",
+          "confidence": 0.5841
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9502
+        },
+        {
+          "text": "i'",
+          "confidence": 0.8015
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9404
+        },
+        {
+          "text": "LH",
+          "confidence": 0.936
+        },
+        {
+          "text": "LH",
+          "confidence": 0.924
+        },
+        {
+          "text": "LH",
+          "confidence": 0.949
+        },
+        {
+          "text": "LL",
+          "confidence": 0.7664
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.7968
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.7614
+        },
+        {
+          "text": "3. BULLISH CHOCH |",
+          "confidence": 0.8718
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9496
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9368
+        },
+        {
+          "text": "CHOCH",
+          "confidence": 0.9313
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9513
+        },
+        {
+          "text": "LL",
+          "confidence": 0.8076
+        },
+        {
+          "text": "BEARISH CHOCH |",
+          "confidence": 0.8634
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9588
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9521
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9622
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9601
+        },
+        {
+          "text": "i!",
+          "confidence": 0.8499
+        },
+        {
+          "text": "CHOCH",
+          "confidence": 0.9231
+        },
+        {
+          "text": "CHOCH",
+          "confidence": 0.9317
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9005
+        },
+        {
+          "text": "wt",
+          "confidence": 0.6131
+        },
+        {
+          "text": "Hy",
+          "confidence": 0.6906
+        },
+        {
+          "text": "MrTraderNK",
+          "confidence": 0.9066
+        }
+      ]
+    },
+    {
+      "seconds": 2.24,
+      "frame": "02-0002.24s.jpg",
+      "lines": [
+        {
+          "text": "BOS vs CHOCH",
+          "confidence": 0.9398
+        },
+        {
+          "text": "UNDERSTANDING MARKET STRUCTURE",
+          "confidence": 0.9614
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9665
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9656
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9615
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.6722
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9628
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.7008
+        },
+        {
+          "text": "i'",
+          "confidence": 0.8037
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9386
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9398
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9502
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9154
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9219
+        },
+        {
+          "text": "i",
+          "confidence": 0.5882
+        },
+        {
+          "text": "‘",
+          "confidence": 0.761
+        },
+        {
+          "text": "LL",
+          "confidence": 0.7608
+        },
+        {
+          "text": "Bos",
+          "confidence": 0.7083
+        },
+        {
+          "text": "er",
+          "confidence": 0.5537
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.8199
+        },
+        {
+          "text": "\"ha",
+          "confidence": 0.6139
+        },
+        {
+          "text": "3. BULLISH CHOCH |",
+          "confidence": 0.8713
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9199
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9379
+        },
+        {
+          "text": "LH",
+          "confidence": 0.6645
+        },
+        {
+          "text": "CHOCH",
+          "confidence": 0.9301
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9491
+        },
+        {
+          "text": "LL",
+          "confidence": 0.7584
+        },
+        {
+          "text": "BEARISH CHOCH |",
+          "confidence": 0.8375
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9573
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9565
+        },
+        {
+          "text": "HH",
+          "confidence": 0.963
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9626
+        },
+        {
+          "text": "i!",
+          "confidence": 0.7397
+        },
+        {
+          "text": "CHOCH",
+          "confidence": 0.925
+        },
+        {
+          "text": "CHOCH",
+          "confidence": 0.9317
+        },
+        {
+          "text": "HL",
+          "confidence": 0.8926
+        },
+        {
+          "text": "wl",
+          "confidence": 0.6156
+        },
+        {
+          "text": "‘a",
+          "confidence": 0.5586
+        },
+        {
+          "text": "Hy",
+          "confidence": 0.8433
+        },
+        {
+          "text": "MrTraderNK",
+          "confidence": 0.9056
+        }
+      ]
+    },
+    {
+      "seconds": 3.36,
+      "frame": "03-0003.36s.jpg",
+      "lines": [
+        {
+          "text": "BOS vs CHOCH",
+          "confidence": 0.9408
+        },
+        {
+          "text": "UNDERSTANDING MARKET STRUCTURE",
+          "confidence": 0.9612
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9668
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9658
+        },
+        {
+          "text": "HH",
+          "confidence": 0.964
+        },
+        {
+          "text": "Bos",
+          "confidence": 0.7123
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9637
+        },
+        {
+          "text": "Bos",
+          "confidence": 0.5975
+        },
+        {
+          "text": "i'",
+          "confidence": 0.7977
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9426
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9511
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9553
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9315
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9233
+        },
+        {
+          "text": "LL",
+          "confidence": 0.7839
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.7808
+        },
+        {
+          "text": "LL",
+          "confidence": 0.8154
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.7229
+        },
+        {
+          "text": "3. BULLISH CHOCH |",
+          "confidence": 0.8382
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9291
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9377
+        },
+        {
+          "text": "LH",
+          "confidence": 0.7219
+        },
+        {
+          "text": "CHOCH",
+          "confidence": 0.9304
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9501
+        },
+        {
+          "text": "LL",
+          "confidence": 0.7685
+        },
+        {
+          "text": "iit",
+          "confidence": 0.5726
+        },
+        {
+          "text": "BEARISH CHOCH",
+          "confidence": 0.8964
+        },
+        {
+          "text": "HH",
+          "confidence": 0.962
+        },
+        {
+          "text": "HH",
+          "confidence": 0.956
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9621
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9547
+        },
+        {
+          "text": "i!",
+          "confidence": 0.8643
+        },
+        {
+          "text": "CHOCH",
+          "confidence": 0.9283
+        },
+        {
+          "text": "CHOCH",
+          "confidence": 0.9318
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9029
+        },
+        {
+          "text": "wt",
+          "confidence": 0.6508
+        },
+        {
+          "text": "Hy",
+          "confidence": 0.8489
+        },
+        {
+          "text": "MrTraderNK",
+          "confidence": 0.9049
+        }
+      ]
+    },
+    {
+      "seconds": 4.49,
+      "frame": "04-0004.49s.jpg",
+      "lines": [
+        {
+          "text": "BOS vs CHOCH",
+          "confidence": 0.9418
+        },
+        {
+          "text": "UNDERSTANDING MARKET STRUCTURE",
+          "confidence": 0.9616
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9673
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9639
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9631
+        },
+        {
+          "text": "BOs",
+          "confidence": 0.591
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9646
+        },
+        {
+          "text": "BOs",
+          "confidence": 0.6427
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9461
+        },
+        {
+          "text": "i'",
+          "confidence": 0.7903
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9437
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9537
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9297
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9445
+        },
+        {
+          "text": "i",
+          "confidence": 0.5789
+        },
+        {
+          "text": "‘",
+          "confidence": 0.8039
+        },
+        {
+          "text": "LL",
+          "confidence": 0.7296
+        },
+        {
+          "text": "Bos",
+          "confidence": 0.7254
+        },
+        {
+          "text": "LL",
+          "confidence": 0.7937
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.7134
+        },
+        {
+          "text": "\"ha",
+          "confidence": 0.5847
+        },
+        {
+          "text": "3. BULLISH CHOCH |",
+          "confidence": 0.8473
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9512
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9226
+        },
+        {
+          "text": "LH",
+          "confidence": 0.718
+        },
+        {
+          "text": "CHOCH",
+          "confidence": 0.931
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9376
+        },
+        {
+          "text": "CHOCH",
+          "confidence": 0.6316
+        },
+        {
+          "text": "LL",
+          "confidence": 0.8104
+        },
+        {
+          "text": "iit",
+          "confidence": 0.5943
+        },
+        {
+          "text": "4. BEARISH CHOCH |",
+          "confidence": 0.7933
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9562
+        },
+        {
+          "text": "HH",
+          "confidence": 0.955
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9636
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9597
+        },
+        {
+          "text": "i!",
+          "confidence": 0.8579
+        },
+        {
+          "text": "CHOCH",
+          "confidence": 0.9264
+        },
+        {
+          "text": "CHOCH",
+          "confidence": 0.932
+        },
+        {
+          "text": "HL",
+          "confidence": 0.8954
+        },
+        {
+          "text": "wt",
+          "confidence": 0.5812
+        },
+        {
+          "text": "Hy",
+          "confidence": 0.7999
+        },
+        {
+          "text": "MrTraderNK",
+          "confidence": 0.9065
+        }
+      ]
+    },
+    {
+      "seconds": 5.61,
+      "frame": "05-0005.61s.jpg",
+      "lines": [
+        {
+          "text": "BOS vs CHOCH",
+          "confidence": 0.9399
+        },
+        {
+          "text": "UNDERSTANDING MARKET STRUCTURE",
+          "confidence": 0.9626
+        },
+        {
+          "text": "HH",
+          "confidence": 0.967
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9641
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9638
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9636
+        },
+        {
+          "text": "BOs",
+          "confidence": 0.5645
+        },
+        {
+          "text": "i'",
+          "confidence": 0.7958
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9474
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9434
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9421
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9413
+        },
+        {
+          "text": "LH",
+          "confidence": 0.916
+        },
+        {
+          "text": "‘",
+          "confidence": 0.7296
+        },
+        {
+          "text": "LL",
+          "confidence": 0.7304
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.7856
+        },
+        {
+          "text": "LL",
+          "confidence": 0.8466
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.7763
+        },
+        {
+          "text": "LL",
+          "confidence": 0.6338
+        },
+        {
+          "text": "3. BULLISH CHOCH |",
+          "confidence": 0.8415
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9553
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9326
+        },
+        {
+          "text": "LH",
+          "confidence": 0.6606
+        },
+        {
+          "text": "wal",
+          "confidence": 0.6004
+        },
+        {
+          "text": "CHOCH",
+          "confidence": 0.9315
+        },
+        {
+          "text": "LL",
+          "confidence": 0.5821
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9451
+        },
+        {
+          "text": "LL",
+          "confidence": 0.7484
+        },
+        {
+          "text": "iit HL",
+          "confidence": 0.7538
+        },
+        {
+          "text": "| 4. BEARISH CHOCH |",
+          "confidence": 0.8533
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9554
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9551
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9587
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9606
+        },
+        {
+          "text": "CHOCH",
+          "confidence": 0.9222
+        },
+        {
+          "text": "CHOCH",
+          "confidence": 0.9319
+        },
+        {
+          "text": "HL",
+          "confidence": 0.915
+        },
+        {
+          "text": "iit",
+          "confidence": 0.5723
+        },
+        {
+          "text": "i",
+          "confidence": 0.7744
+        },
+        {
+          "text": "Hy",
+          "confidence": 0.8446
+        },
+        {
+          "text": "MrTraderNK",
+          "confidence": 0.9067
+        }
+      ]
+    },
+    {
+      "seconds": 6.73,
+      "frame": "06-0006.73s.jpg",
+      "lines": [
+        {
+          "text": "BOS vs CHOCH",
+          "confidence": 0.9407
+        },
+        {
+          "text": "UNDERSTANDING MARKET STRUCTURE",
+          "confidence": 0.9623
+        },
+        {
+          "text": "HH",
+          "confidence": 0.967
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9643
+        },
+        {
+          "text": "Sal",
+          "confidence": 0.5803
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9623
+        },
+        {
+          "text": "BOs",
+          "confidence": 0.5878
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9636
+        },
+        {
+          "text": "BOs",
+          "confidence": 0.5645
+        },
+        {
+          "text": "i'",
+          "confidence": 0.7733
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9474
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9369
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9421
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9383
+        },
+        {
+          "text": "LH",
+          "confidence": 0.916
+        },
+        {
+          "text": "‘",
+          "confidence": 0.7296
+        },
+        {
+          "text": "LL",
+          "confidence": 0.7373
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.8628
+        },
+        {
+          "text": "LL",
+          "confidence": 0.8466
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.7754
+        },
+        {
+          "text": "LL",
+          "confidence": 0.6338
+        },
+        {
+          "text": "3. BULLISH CHOCH |",
+          "confidence": 0.825
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9553
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9467
+        },
+        {
+          "text": "LH",
+          "confidence": 0.7053
+        },
+        {
+          "text": "tat!",
+          "confidence": 0.6044
+        },
+        {
+          "text": "CHOCH",
+          "confidence": 0.9305
+        },
+        {
+          "text": "ub",
+          "confidence": 0.5604
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9521
+        },
+        {
+          "text": "LL",
+          "confidence": 0.7356
+        },
+        {
+          "text": "BEARISH CHOCH |",
+          "confidence": 0.8934
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9554
+        },
+        {
+          "text": "HH",
+          "confidence": 0.955
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9572
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9639
+        },
+        {
+          "text": "CHOCH",
+          "confidence": 0.9275
+        },
+        {
+          "text": "CHOCH",
+          "confidence": 0.9318
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9124
+        },
+        {
+          "text": "i",
+          "confidence": 0.7672
+        },
+        {
+          "text": "Hy",
+          "confidence": 0.8446
+        },
+        {
+          "text": "MrTraderNK",
+          "confidence": 0.9107
+        }
+      ]
+    },
+    {
+      "seconds": 7.85,
+      "frame": "07-0007.85s.jpg",
+      "lines": [
+        {
+          "text": "BOS vs CHOCH",
+          "confidence": 0.9388
+        },
+        {
+          "text": "UNDERSTANDING MARKET STRUCTURE",
+          "confidence": 0.9626
+        },
+        {
+          "text": "HH",
+          "confidence": 0.967
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9658
+        },
+        {
+          "text": "Sal",
+          "confidence": 0.5803
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9622
+        },
+        {
+          "text": "BOs",
+          "confidence": 0.607
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9636
+        },
+        {
+          "text": "BOs",
+          "confidence": 0.5645
+        },
+        {
+          "text": "i'",
+          "confidence": 0.7958
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9474
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9369
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9421
+        },
+        {
+          "text": "LH",
+          "confidence": 0.932
+        },
+        {
+          "text": "LH",
+          "confidence": 0.8994
+        },
+        {
+          "text": "‘",
+          "confidence": 0.7296
+        },
+        {
+          "text": "LL",
+          "confidence": 0.7627
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.7761
+        },
+        {
+          "text": "LL",
+          "confidence": 0.8466
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.7799
+        },
+        {
+          "text": "LL",
+          "confidence": 0.6338
+        },
+        {
+          "text": "3. BULLISH CHOCH |",
+          "confidence": 0.8289
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9553
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9358
+        },
+        {
+          "text": "LH",
+          "confidence": 0.6391
+        },
+        {
+          "text": "CHOCH",
+          "confidence": 0.931
+        },
+        {
+          "text": "ub",
+          "confidence": 0.5604
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9498
+        },
+        {
+          "text": "LL",
+          "confidence": 0.8091
+        },
+        {
+          "text": "4. BEARISH CHOCH |",
+          "confidence": 0.8381
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9554
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9568
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9603
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9591
+        },
+        {
+          "text": "CHOCH",
+          "confidence": 0.9267
+        },
+        {
+          "text": "CHOCH",
+          "confidence": 0.932
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9125
+        },
+        {
+          "text": "iit",
+          "confidence": 0.5551
+        },
+        {
+          "text": "i",
+          "confidence": 0.7813
+        },
+        {
+          "text": "i\"",
+          "confidence": 0.7281
+        },
+        {
+          "text": "Hy",
+          "confidence": 0.8446
+        },
+        {
+          "text": "MrTraderNK",
+          "confidence": 0.9065
+        }
+      ]
+    }
+  ]
+}

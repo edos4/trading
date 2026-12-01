@@ -1,0 +1,24 @@
+{
+  "index": 245,
+  "creator": "Adam Trades",
+  "url": "https://www.facebook.com/share/r/18faQYv6Po/",
+  "group": "9:07 AM (16)",
+  "directory": "245-adam-trades-18faQYv6Po",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:12:55.238762+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 2258625,
+    "sha256": "5a861bafb463481b52d4bae6c1aec1de06aec877d346eed1c8e3409232caa622",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:13:00.458052+00:00"
+  },
+  "title": "1.1K views · 132 reactions | Slow Asia session today. . . #explore #fyp #nasdaq #daytrader #ict | Adam Trades",
+  "video_id": "1411294270384847",
+  "duration": 25.285,
+  "resolved_url": "https://m.facebook.com/watch/?v=1411294270384847&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.301615+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

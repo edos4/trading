@@ -1,0 +1,580 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "oo",
+          "confidence": 0.8145
+        },
+        {
+          "text": "00",
+          "confidence": 0.7517
+        },
+        {
+          "text": "@ Aler",
+          "confidence": 0.841
+        },
+        {
+          "text": "second",
+          "confidence": 0.9557
+        },
+        {
+          "text": "etherUS",
+          "confidence": 0.9302
+        },
+        {
+          "text": "7 H25250.00 L21351",
+          "confidence": 0.8369
+        },
+        {
+          "text": "0.44",
+          "confidence": 0.9637
+        },
+        {
+          "text": "245",
+          "confidence": 0.97
+        },
+        {
+          "text": "5 seconds",
+          "confidence": 0.9679
+        },
+        {
+          "text": "10 seconds",
+          "confidence": 0.9594
+        },
+        {
+          "text": "15 seconds",
+          "confidence": 0.9606
+        },
+        {
+          "text": "30 seconds",
+          "confidence": 0.9638
+        },
+        {
+          "text": "1 minute",
+          "confidence": 0.9566
+        },
+        {
+          "text": "3 minutes",
+          "confidence": 0.9625
+        },
+        {
+          "text": "5 minutes",
+          "confidence": 0.9631
+        },
+        {
+          "text": "15 minutes",
+          "confidence": 0.961
+        },
+        {
+          "text": "30 minutes",
+          "confidence": 0.9656
+        },
+        {
+          "text": "45 minutes",
+          "confidence": 0.9659
+        },
+        {
+          "text": "1 hour",
+          "confidence": 0.9658
+        },
+        {
+          "text": "i",
+          "confidence": 0.67
+        },
+        {
+          "text": "ah",
+          "confidence": 0.5778
+        },
+        {
+          "text": "2 hours",
+          "confidence": 0.9603
+        },
+        {
+          "text": "TRADING",
+          "confidence": 0.9467
+        },
+        {
+          "text": "TAGLINE HERE",
+          "confidence": 0.8811
+        },
+        {
+          "text": "3 hours",
+          "confidence": 0.9643
+        },
+        {
+          "text": "ct",
+          "confidence": 0.6262
+        },
+        {
+          "text": "4 hours",
+          "confidence": 0.9591
+        },
+        {
+          "text": "Jul",
+          "confidence": 0.9682
+        },
+        {
+          "text": "1 day",
+          "confidence": 0.9594
+        },
+        {
+          "text": "M 3M 6",
+          "confidence": 0.9443
+        },
+        {
+          "text": "eo",
+          "confidence": 0.7086
+        },
+        {
+          "text": "ee",
+          "confidence": 0.7748
+        },
+        {
+          "text": "ener",
+          "confidence": 0.6219
+        },
+        {
+          "text": "v",
+          "confidence": 0.7486
+        },
+        {
+          "text": "a4",
+          "confidence": 0.5723
+        },
+        {
+          "text": "Tradino Panel",
+          "confidence": 0.7375
+        }
+      ]
+    },
+    {
+      "seconds": 3.33,
+      "frame": "01-0003.33s.jpg",
+      "lines": [
+        {
+          "text": "FACM",
+          "confidence": 0.8315
+        },
+        {
+          "text": "551 H1.19551 L1.19551 C1.19551 0.00000 (0.00%)",
+          "confidence": 0.8657
+        },
+        {
+          "text": "1-minute",
+          "confidence": 0.8972
+        },
+        {
+          "text": "TRADING",
+          "confidence": 0.9583
+        },
+        {
+          "text": "Lots of detail",
+          "confidence": 0.9631
+        },
+        {
+          "text": "TAGLINE HERE",
+          "confidence": 0.8852
+        },
+        {
+          "text": "Lots of",
+          "confidence": 0.964
+        },
+        {
+          "text": "p",
+          "confidence": 0.8308
+        },
+        {
+          "text": "ortunities",
+          "confidence": 0.9091
+        },
+        {
+          "text": "(can be goo",
+          "confidence": 0.9624
+        },
+        {
+          "text": "or bad depending on",
+          "confidence": 0.965
+        },
+        {
+          "text": "trading costs and profitability of",
+          "confidence": 0.9629
+        },
+        {
+          "text": "the strategy)",
+          "confidence": 0.9661
+        },
+        {
+          "text": "Can look erratic",
+          "confidence": 0.9666
+        }
+      ]
+    },
+    {
+      "seconds": 6.65,
+      "frame": "02-0006.65s.jpg",
+      "lines": [
+        {
+          "text": "10009 ( )",
+          "confidence": 0.8951
+        },
+        {
+          "text": "|",
+          "confidence": 0.5699
+        },
+        {
+          "text": "V | i a",
+          "confidence": 0.6747
+        },
+        {
+          "text": "5-minute",
+          "confidence": 0.9242
+        },
+        {
+          "text": "TRADING",
+          "confidence": 0.9573
+        },
+        {
+          "text": "TAGLINE HERE",
+          "confidence": 0.8079
+        },
+        {
+          "text": "rtunitie",
+          "confidence": 0.9319
+        },
+        {
+          "text": "Les",
+          "confidence": 0.9702
+        },
+        {
+          "text": "make qu ality tr ades with less",
+          "confidence": 0.8878
+        },
+        {
+          "text": "ratic looking - some may find it",
+          "confidence": 0.9509
+        }
+      ]
+    },
+    {
+      "seconds": 9.98,
+      "frame": "03-0009.98s.jpg",
+      "lines": [
+        {
+          "text": "30 seconds",
+          "confidence": 0.9658
+        },
+        {
+          "text": "1 minute",
+          "confidence": 0.9625
+        },
+        {
+          "text": "3 minutes",
+          "confidence": 0.9654
+        },
+        {
+          "text": "5 minutes",
+          "confidence": 0.9637
+        },
+        {
+          "text": "15 minutes",
+          "confidence": 0.9653
+        },
+        {
+          "text": "30 minutes",
+          "confidence": 0.9667
+        },
+        {
+          "text": "45 minutes",
+          "confidence": 0.967
+        },
+        {
+          "text": "1 hour",
+          "confidence": 0.9651
+        },
+        {
+          "text": "a*",
+          "confidence": 0.5822
+        },
+        {
+          "text": "2 hours",
+          "confidence": 0.9601
+        },
+        {
+          "text": "Gay",
+          "confidence": 0.712
+        },
+        {
+          "text": "3 hours",
+          "confidence": 0.9629
+        },
+        {
+          "text": "TRADING",
+          "confidence": 0.9523
+        },
+        {
+          "text": "TAGLINE HERE",
+          "confidence": 0.7554
+        },
+        {
+          "text": "Oct",
+          "confidence": 0.9658
+        },
+        {
+          "text": "4 hours",
+          "confidence": 0.919
+        },
+        {
+          "text": "I",
+          "confidence": 0.8672
+        },
+        {
+          "text": "FRAMES",
+          "confidence": 0.9664
+        },
+        {
+          "text": "1 day ¥",
+          "confidence": 0.8699
+        },
+        {
+          "text": "»)",
+          "confidence": 0.8226
+        },
+        {
+          "text": "IM 3M 6",
+          "confidence": 0.8919
+        },
+        {
+          "text": "Screener",
+          "confidence": 0.9603
+        },
+        {
+          "text": "14 manth",
+          "confidence": 0.7857
+        }
+      ]
+    },
+    {
+      "seconds": 13.3,
+      "frame": "04-0013.30s.jpg",
+      "lines": [
+        {
+          "text": "30 seconds",
+          "confidence": 0.9666
+        },
+        {
+          "text": "TES",
+          "confidence": 0.9671
+        },
+        {
+          "text": "1 minute",
+          "confidence": 0.9643
+        },
+        {
+          "text": "3 minutes",
+          "confidence": 0.966
+        },
+        {
+          "text": "5 minutes",
+          "confidence": 0.9658
+        },
+        {
+          "text": "15 minutes",
+          "confidence": 0.9647
+        },
+        {
+          "text": "30 minutes",
+          "confidence": 0.9669
+        },
+        {
+          "text": "45 minutes",
+          "confidence": 0.9596
+        },
+        {
+          "text": "i",
+          "confidence": 0.7056
+        },
+        {
+          "text": "1 hour",
+          "confidence": 0.9577
+        },
+        {
+          "text": "2 hours",
+          "confidence": 0.9626
+        },
+        {
+          "text": "a",
+          "confidence": 0.6847
+        },
+        {
+          "text": "3 hours",
+          "confidence": 0.9627
+        },
+        {
+          "text": "TRADING",
+          "confidence": 0.9515
+        },
+        {
+          "text": "TAGLINE HERE",
+          "confidence": 0.8565
+        },
+        {
+          "text": "Oct",
+          "confidence": 0.9665
+        },
+        {
+          "text": "4 hours",
+          "confidence": 0.9572
+        },
+        {
+          "text": "AY",
+          "confidence": 0.9296
+        },
+        {
+          "text": "1 day",
+          "confidence": 0.9472
+        },
+        {
+          "text": "D 1M 3M 6",
+          "confidence": 0.8134
+        },
+        {
+          "text": "1 week",
+          "confidence": 0.959
+        },
+        {
+          "text": "Screener",
+          "confidence": 0.951
+        },
+        {
+          "text": "w",
+          "confidence": 0.8387
+        },
+        {
+          "text": "4 manth",
+          "confidence": 0.853
+        }
+      ]
+    },
+    {
+      "seconds": 16.63,
+      "frame": "05-0016.63s.jpg",
+      "lines": [
+        {
+          "text": "10 seconds",
+          "confidence": 0.9623
+        },
+        {
+          "text": "15 seconds",
+          "confidence": 0.9597
+        },
+        {
+          "text": "30 seconds",
+          "confidence": 0.9661
+        },
+        {
+          "text": "|",
+          "confidence": 0.872
+        },
+        {
+          "text": "f",
+          "confidence": 0.7807
+        },
+        {
+          "text": "3 minutes",
+          "confidence": 0.961
+        },
+        {
+          "text": "5 minutes",
+          "confidence": 0.955
+        },
+        {
+          "text": "if",
+          "confidence": 0.8258
+        },
+        {
+          "text": "15 minutes",
+          "confidence": 0.9551
+        },
+        {
+          "text": "30 minutes",
+          "confidence": 0.9639
+        },
+        {
+          "text": "45 minutes",
+          "confidence": 0.9663
+        },
+        {
+          "text": "TRADING",
+          "confidence": 0.9515
+        },
+        {
+          "text": "TAGLINE HERE",
+          "confidence": 0.8575
+        },
+        {
+          "text": "|",
+          "confidence": 0.7669
+        },
+        {
+          "text": "1 hour",
+          "confidence": 0.9523
+        },
+        {
+          "text": "MINUTES",
+          "confidence": 0.9621
+        },
+        {
+          "text": "2 hours",
+          "confidence": 0.9637
+        },
+        {
+          "text": "3 hours",
+          "confidence": 0.9622
+        },
+        {
+          "text": "4 hours",
+          "confidence": 0.9461
+        }
+      ]
+    },
+    {
+      "seconds": 19.96,
+      "frame": "06-0019.96s.jpg",
+      "lines": [
+        {
+          "text": "so",
+          "confidence": 0.564
+        },
+        {
+          "text": "|",
+          "confidence": 0.6648
+        },
+        {
+          "text": "Lat",
+          "confidence": 0.6201
+        },
+        {
+          "text": "ly",
+          "confidence": 0.8068
+        },
+        {
+          "text": "TRADING",
+          "confidence": 0.9509
+        },
+        {
+          "text": "TAGLINE HERE",
+          "confidence": 0.8387
+        }
+      ]
+    },
+    {
+      "seconds": 23.28,
+      "frame": "07-0023.28s.jpg",
+      "lines": []
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "index": 353,
+  "creator": "Nemo Fx Pro",
+  "url": "https://www.facebook.com/share/r/1W8y63Jqeg/",
+  "group": "9:13 AM (14)",
+  "directory": "353-nemo-fx-pro-1W8y63Jqeg",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:17:24.167143+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 402261,
+    "sha256": "f56173e60538c3fef7924e2db5211649ed11f12ba5b6ac1aa2a413a89cf359e5",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:17:28.225256+00:00"
+  },
+  "title": "241 reactions · 16 shares | https://t.me/+YJMCXDj1H91iZWY8 Ride the market momentum smoothly by aligning multiple EMAs. 📊 Trend-following made simple and effective for higher timeframes. #nemofxpro #movingaverage #trendfollowing #forexstrategy📉 | Nemo Fx Pro",
+  "video_id": "2066100650681190",
+  "duration": 5.038,
+  "resolved_url": "https://m.facebook.com/watch/?v=2066100650681190&_rdr",
+  "reviewed_at": "2026-12-01T14:31:44+08:00",
+  "review_method": "fresh chronological frames decoded from the local MP4, full video/audio decode, the page caption, the poster text and this folder’s independent Python implementation"
+}

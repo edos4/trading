@@ -1,0 +1,165 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "CONTINUATION",
+          "confidence": 0.9625
+        },
+        {
+          "text": "ENTRIES",
+          "confidence": 0.9599
+        },
+        {
+          "text": "OB",
+          "confidence": 0.9513
+        },
+        {
+          "text": "——",
+          "confidence": 0.8856
+        }
+      ]
+    },
+    {
+      "seconds": 2.84,
+      "frame": "01-0002.84s.jpg",
+      "lines": [
+        {
+          "text": "CONTINUATION",
+          "confidence": 0.9619
+        },
+        {
+          "text": "ENTRIES",
+          "confidence": 0.9622
+        },
+        {
+          "text": "OB",
+          "confidence": 0.9296
+        }
+      ]
+    },
+    {
+      "seconds": 5.67,
+      "frame": "02-0005.67s.jpg",
+      "lines": [
+        {
+          "text": "CONTINUATION",
+          "confidence": 0.9641
+        },
+        {
+          "text": "ENTRIES",
+          "confidence": 0.9587
+        }
+      ]
+    },
+    {
+      "seconds": 8.51,
+      "frame": "03-0008.51s.jpg",
+      "lines": [
+        {
+          "text": "CONTINUATION",
+          "confidence": 0.9635
+        },
+        {
+          "text": "ENTRIES",
+          "confidence": 0.9627
+        },
+        {
+          "text": "OB",
+          "confidence": 0.9257
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.9087
+        }
+      ]
+    },
+    {
+      "seconds": 11.34,
+      "frame": "04-0011.34s.jpg",
+      "lines": [
+        {
+          "text": "CONTINUATION",
+          "confidence": 0.9662
+        },
+        {
+          "text": "ENTRIES",
+          "confidence": 0.9628
+        },
+        {
+          "text": "OB",
+          "confidence": 0.9552
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.8937
+        }
+      ]
+    },
+    {
+      "seconds": 14.18,
+      "frame": "05-0014.18s.jpg",
+      "lines": [
+        {
+          "text": "7",
+          "confidence": 0.6086
+        },
+        {
+          "text": "—",
+          "confidence": 0.8934
+        },
+        {
+          "text": "<—— FVG",
+          "confidence": 0.799
+        }
+      ]
+    },
+    {
+      "seconds": 17.01,
+      "frame": "06-0017.01s.jpg",
+      "lines": [
+        {
+          "text": "il",
+          "confidence": 0.6455
+        },
+        {
+          "text": "|",
+          "confidence": 0.6639
+        },
+        {
+          "text": "|",
+          "confidence": 0.6701
+        }
+      ]
+    },
+    {
+      "seconds": 19.85,
+      "frame": "07-0019.85s.jpg",
+      "lines": [
+        {
+          "text": "USD/JPY",
+          "confidence": 0.9278
+        },
+        {
+          "text": "|",
+          "confidence": 0.7841
+        },
+        {
+          "text": "i",
+          "confidence": 0.8257
+        },
+        {
+          "text": "—Fv",
+          "confidence": 0.581
+        },
+        {
+          "text": "|",
+          "confidence": 0.7829
+        }
+      ]
+    }
+  ]
+}

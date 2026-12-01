@@ -1,0 +1,317 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Number 1",
+          "confidence": 0.8679
+        },
+        {
+          "text": "i",
+          "confidence": 0.6691
+        },
+        {
+          "text": "CAN",
+          "confidence": 0.7154
+        },
+        {
+          "text": "a",
+          "confidence": 0.6627
+        },
+        {
+          "text": "|",
+          "confidence": 0.6771
+        },
+        {
+          "text": "|",
+          "confidence": 0.687
+        }
+      ]
+    },
+    {
+      "seconds": 1.52,
+      "frame": "01-0001.52s.jpg",
+      "lines": [
+        {
+          "text": "TradingView",
+          "confidence": 0.9186
+        },
+        {
+          "text": "1)",
+          "confidence": 0.657
+        },
+        {
+          "text": "i}",
+          "confidence": 0.5547
+        },
+        {
+          "text": "~",
+          "confidence": 0.8605
+        }
+      ]
+    },
+    {
+      "seconds": 3.04,
+      "frame": "02-0003.04s.jpg",
+      "lines": [
+        {
+          "text": "Market",
+          "confidence": 0.6235
+        },
+        {
+          "text": "=",
+          "confidence": 0.6263
+        },
+        {
+          "text": "+",
+          "confidence": 0.8109
+        },
+        {
+          "text": "it",
+          "confidence": 0.7978
+        },
+        {
+          "text": "Finda",
+          "confidence": 0.8119
+        },
+        {
+          "text": "“4",
+          "confidence": 0.5544
+        },
+        {
+          "text": "we",
+          "confidence": 0.5915
+        },
+        {
+          "text": "|",
+          "confidence": 0.7683
+        },
+        {
+          "text": "I",
+          "confidence": 0.6871
+        }
+      ]
+    },
+    {
+      "seconds": 4.56,
+      "frame": "03-0004.56s.jpg",
+      "lines": [
+        {
+          "text": "i'r",
+          "confidence": 0.5753
+        },
+        {
+          "text": "|",
+          "confidence": 0.9127
+        },
+        {
+          "text": "|",
+          "confidence": 0.6001
+        },
+        {
+          "text": "AL",
+          "confidence": 0.6343
+        },
+        {
+          "text": "i",
+          "confidence": 0.6991
+        },
+        {
+          "text": "i",
+          "confidence": 0.7046
+        },
+        {
+          "text": "il",
+          "confidence": 0.7963
+        }
+      ]
+    },
+    {
+      "seconds": 6.09,
+      "frame": "04-0006.09s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.5991
+        },
+        {
+          "text": "ij",
+          "confidence": 0.5763
+        },
+        {
+          "text": "Il",
+          "confidence": 0.6966
+        },
+        {
+          "text": "1",
+          "confidence": 0.574
+        },
+        {
+          "text": "|",
+          "confidence": 0.8279
+        },
+        {
+          "text": "|",
+          "confidence": 0.8733
+        }
+      ]
+    },
+    {
+      "seconds": 7.61,
+      "frame": "05-0007.61s.jpg",
+      "lines": [
+        {
+          "text": "Number",
+          "confidence": 0.9656
+        },
+        {
+          "text": "|",
+          "confidence": 0.8209
+        },
+        {
+          "text": "|",
+          "confidence": 0.7775
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6334
+        },
+        {
+          "text": "ace",
+          "confidence": 0.5737
+        },
+        {
+          "text": "3009",
+          "confidence": 0.5697
+        },
+        {
+          "text": "wie",
+          "confidence": 0.5683
+        }
+      ]
+    },
+    {
+      "seconds": 9.13,
+      "frame": "06-0009.13s.jpg",
+      "lines": [
+        {
+          "text": "Pl",
+          "confidence": 0.7105
+        },
+        {
+          "text": "\\",
+          "confidence": 0.5802
+        },
+        {
+          "text": "Take the",
+          "confidence": 0.9623
+        },
+        {
+          "text": "Wl",
+          "confidence": 0.6864
+        },
+        {
+          "text": "1}",
+          "confidence": 0.7845
+        },
+        {
+          "text": "|",
+          "confidence": 0.8625
+        },
+        {
+          "text": "|",
+          "confidence": 0.7408
+        }
+      ]
+    },
+    {
+      "seconds": 10.65,
+      "frame": "07-0010.65s.jpg",
+      "lines": [
+        {
+          "text": "<",
+          "confidence": 0.9036
+        },
+        {
+          "text": "ahmedonchart @",
+          "confidence": 0.8571
+        },
+        {
+          "text": "a",
+          "confidence": 0.611
+        },
+        {
+          "text": "Ahmed | Champs Crypto",
+          "confidence": 0.9673
+        },
+        {
+          "text": "211",
+          "confidence": 0.7011
+        },
+        {
+          "text": "20.6K",
+          "confidence": 0.9248
+        },
+        {
+          "text": "0",
+          "confidence": 0.8523
+        },
+        {
+          "text": "followers",
+          "confidence": 0.9636
+        },
+        {
+          "text": "posts",
+          "confidence": 0.9672
+        },
+        {
+          "text": "following",
+          "confidence": 0.9668
+        },
+        {
+          "text": "Helping traders master markets & risk",
+          "confidence": 0.9552
+        },
+        {
+          "text": "Founder @champscrypto1 | Host @themoon",
+          "confidence": 0.8541
+        },
+        {
+          "text": "FREE LIVE EDUCATION DAILY @",
+          "confidence": 0.9134
+        },
+        {
+          "text": "@ youtube.com/@champscryptoeng",
+          "confidence": 0.8004
+        },
+        {
+          "text": "for more.",
+          "confidence": 0.9656
+        },
+        {
+          "text": "1",
+          "confidence": 0.8183
+        },
+        {
+          "text": "qT",
+          "confidence": 0.6105
+        },
+        {
+          "text": "Vie",
+          "confidence": 0.656
+        },
+        {
+          "text": "|",
+          "confidence": 0.8159
+        },
+        {
+          "text": "|",
+          "confidence": 0.8395
+        }
+      ]
+    }
+  ]
+}

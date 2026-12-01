@@ -1,0 +1,24 @@
+{
+  "index": 322,
+  "creator": "The Alpha Trader",
+  "url": "https://www.facebook.com/share/r/19gtB1TFUk/",
+  "group": "9:11 AM (15)",
+  "directory": "322-the-alpha-trader-19gtB1TFUk",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:16:12.809247+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 2752580,
+    "sha256": "0532baec505e5f708d3f82f57738e36ae2992fb9c6ba53f0c024b8dd89d05f4b",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:16:21.984080+00:00"
+  },
+  "title": "76K views · 753 reactions | Price action trading for beginner vs professional trader #forex #crypro #trading #motivation #stockmarket #viralreels | The Alpha Trader",
+  "video_id": "2328324674647101",
+  "duration": 19.533,
+  "resolved_url": "https://m.facebook.com/watch/?v=2328324674647101&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.322402+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

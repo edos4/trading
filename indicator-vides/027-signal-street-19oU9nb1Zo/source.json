@@ -1,0 +1,24 @@
+{
+  "index": 27,
+  "creator": "Signal Street",
+  "url": "https://www.facebook.com/share/r/19oU9nb1Zo/",
+  "group": "8:37 AM (9)",
+  "directory": "027-signal-street-19oU9nb1Zo",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T12:54:30.898244+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 1061962,
+    "sha256": "a32a8f9e69ce31d6bc9a6a7744f7af321e24d957e37092084aad3fe80084db3f",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T12:54:34.258522+00:00"
+  },
+  "title": "334K views · 7.6K reactions | Simple trading strategy anyone can learn! 🚀 | Signal Street",
+  "video_id": "1435379298118682",
+  "duration": 26.213,
+  "resolved_url": "https://m.facebook.com/watch/?v=1435379298118682&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.240434+00:00",
+  "review_method": "manual inspection of all eight timestamped visual samples and saved page description; no useful speech was detected"
+}

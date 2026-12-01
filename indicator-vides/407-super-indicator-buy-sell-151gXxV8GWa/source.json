@@ -1,0 +1,24 @@
+{
+  "index": 407,
+  "creator": "Super Indicator Buy Sell",
+  "url": "https://www.facebook.com/share/r/151gXxV8GWa/",
+  "group": "9:16 AM (17)",
+  "directory": "407-super-indicator-buy-sell-151gXxV8GWa",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:19:22.890374+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 907511,
+    "sha256": "8e9cb196a716d29a394f1be43268fccf8fcb1fda148cd329d41309cbc9216391",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:19:27.043498+00:00"
+  },
+  "title": "31K views · 260 reactions | Super Indicator Buy Sell on Reels",
+  "video_id": "1664194145042795",
+  "duration": 11.475,
+  "resolved_url": "https://m.facebook.com/watch/?v=1664194145042795&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.346080+00:00",
+  "review_method": "manual inspection of original silent chart frames, dashboard numbers and caption"
+}

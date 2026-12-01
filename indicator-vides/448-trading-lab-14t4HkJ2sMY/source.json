@@ -1,0 +1,24 @@
+{
+  "index": 448,
+  "creator": "Trading Lab",
+  "url": "https://www.facebook.com/share/r/14t4HkJ2sMY/",
+  "group": "9:19 AM (10)",
+  "directory": "448-trading-lab-14t4HkJ2sMY",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:21:06.260041+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 582757,
+    "sha256": "efd9a76d5feb44f23b9297adb0e547753338da1fcca0aabc644bf009daf7554c",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:21:10.172949+00:00"
+  },
+  "title": "37K views · 203 reactions | This indicator is over powered 🔥 #stocks #stockmarket #daytrading #tradingstrategy #tradingtips #ind | Trading Lab",
+  "video_id": "2294896317938544",
+  "duration": 12.561,
+  "resolved_url": "https://m.facebook.com/watch/?v=2294896317938544&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.356774+00:00",
+  "review_method": "manual reading of the complete saved caption and machine transcript, with direct inspection of original sampled frames; visually legible settings take precedence over ASR/OCR"
+}

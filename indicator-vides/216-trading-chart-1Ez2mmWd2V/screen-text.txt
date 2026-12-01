@@ -1,0 +1,65 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+TRADING
+TAGLINE HERE
+.
+SUPER
+RARE STRATEGY
+
+[3.69s frame 01-0003.69s.jpg]
+*
+THAT ONLY, 4% OF
+
+[7.38s frame 02-0007.38s.jpg]
+RADING
+i
+T
+TAGLINE HERE
+
+[11.06s frame 03-0011.06s.jpg]
+Pivots
+Inputs
+Style
+Visibility
+—
+Number of Pivots Back
+15
+TAGLINE HERE
+Use Daily-based Values
+LABELS
+Show Labels
+v Show Prices
+Labels Position
+Left
+LEVELS
+Line Width
+$2
+SET.TING,
+$3
+S5
+
+[14.75s frame 04-0014.75s.jpg]
+\
+TRADING
+
+[18.44s frame 05-0018.44s.jpg]
+@
+TAGLINE HERE
+— —
+
+[22.13s frame 06-0022.13s.jpg]
+B
+TRADING
+TAGLINE HERE
+Stop: 0.0216 (2.45%) 216, Amount: 750
+Pg
+Qt
+Target
+1.959
+)4
+Amou
+
+[25.82s frame 07-0025.82s.jpg]
+TRADING
+TAGLINE HERE

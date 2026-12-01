@@ -1,0 +1,16 @@
+{
+  "status": "verified",
+  "reviewed_at": "2026-11-16T06:32:06.033025+08:00",
+  "scope": "Writeup fidelity to the available local video evidence; not strategy validation or integration approval.",
+  "video_sha256": "e4946abc81673cf7631fff9ed91fdfae85b864166abd040789b4eb5b41f10e10",
+  "writeup_sha256": "17b37355c52ae33be3a67106392406a98d5883012b9a864a043d7c4c00d7015c",
+  "evidence": [
+    "video.mp4",
+    "transcript.txt",
+    "frames/index.json",
+    "frames/contact-sheet.jpg",
+    "video.description"
+  ],
+  "method": "Compared the source-specific writeup with the complete saved speech transcript/caption and directly inspected timestamped video frames. Machine transcription uncertainty and missing strategy rules remain explicit.",
+  "review_notes": "Corrected the CHoCH break to require a close below the higher low, as explicitly specified by the saved caption; retest confirmation remains unspecified."
+}

@@ -1,0 +1,1237 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate",
+          "confidence": 0.9608
+        },
+        {
+          "text": "Momentum Indicator on",
+          "confidence": 0.9564
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.9148
+        },
+        {
+          "text": "jut",
+          "confidence": 0.6858
+        },
+        {
+          "text": "\"",
+          "confidence": 0.635
+        },
+        {
+          "text": "|",
+          "confidence": 0.8187
+        },
+        {
+          "text": "i",
+          "confidence": 0.5893
+        }
+      ]
+    },
+    {
+      "seconds": 11.73,
+      "frame": "01-0011.73s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate",
+          "confidence": 0.9639
+        },
+        {
+          "text": "Momentum Indicator on",
+          "confidence": 0.9538
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.9156
+        },
+        {
+          "text": "I",
+          "confidence": 0.5965
+        },
+        {
+          "text": "~3.775",
+          "confidence": 0.6199
+        },
+        {
+          "text": ";",
+          "confidence": 0.5784
+        },
+        {
+          "text": "li",
+          "confidence": 0.5797
+        },
+        {
+          "text": "iT",
+          "confidence": 0.5546
+        }
+      ]
+    },
+    {
+      "seconds": 23.47,
+      "frame": "02-0023.47s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate",
+          "confidence": 0.9603
+        },
+        {
+          "text": "Momentum Indicator on",
+          "confidence": 0.959
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.9021
+        },
+        {
+          "text": "30 minutes",
+          "confidence": 0.963
+        },
+        {
+          "text": "*",
+          "confidence": 0.8824
+        },
+        {
+          "text": "45 minutes",
+          "confidence": 0.9544
+        },
+        {
+          "text": "HOURS",
+          "confidence": 0.9138
+        },
+        {
+          "text": "1 hour",
+          "confidence": 0.9565
+        },
+        {
+          "text": "2 hours",
+          "confidence": 0.9515
+        },
+        {
+          "text": "3 hours",
+          "confidence": 0.9531
+        },
+        {
+          "text": "4 hours",
+          "confidence": 0.9399
+        }
+      ]
+    },
+    {
+      "seconds": 35.2,
+      "frame": "03-0035.20s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate",
+          "confidence": 0.9631
+        },
+        {
+          "text": "Momentum Indicator on",
+          "confidence": 0.961
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.9192
+        },
+        {
+          "text": "ihe",
+          "confidence": 0.6703
+        },
+        {
+          "text": "K",
+          "confidence": 0.6303
+        },
+        {
+          "text": "ISN’T REGULAR",
+          "confidence": 0.9422
+        },
+        {
+          "text": "MOMENTUM INDICATOR",
+          "confidence": 0.9643
+        },
+        {
+          "text": "|",
+          "confidence": 0.6951
+        }
+      ]
+    },
+    {
+      "seconds": 46.94,
+      "frame": "04-0046.94s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate",
+          "confidence": 0.9573
+        },
+        {
+          "text": "Momentum Indicator on",
+          "confidence": 0.9599
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.9211
+        }
+      ]
+    },
+    {
+      "seconds": 58.67,
+      "frame": "05-0058.67s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate",
+          "confidence": 0.9646
+        },
+        {
+          "text": "Momentum Indicator on",
+          "confidence": 0.9618
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.9159
+        },
+        {
+          "text": "A",
+          "confidence": 0.9642
+        },
+        {
+          "text": "BD",
+          "confidence": 0.9551
+        },
+        {
+          "text": "RBR",
+          "confidence": 0.9165
+        },
+        {
+          "text": "RBD",
+          "confidence": 0.9261
+        },
+        {
+          "text": "DBR",
+          "confidence": 0.9641
+        }
+      ]
+    },
+    {
+      "seconds": 70.4,
+      "frame": "06-0070.40s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate",
+          "confidence": 0.9595
+        },
+        {
+          "text": "Momentum Indicator on",
+          "confidence": 0.9597
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.9141
+        },
+        {
+          "text": "L|",
+          "confidence": 0.6639
+        },
+        {
+          "text": "A",
+          "confidence": 0.9563
+        },
+        {
+          "text": "RBR",
+          "confidence": 0.9193
+        },
+        {
+          "text": "f",
+          "confidence": 0.5574
+        }
+      ]
+    },
+    {
+      "seconds": 82.14,
+      "frame": "07-0082.14s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate",
+          "confidence": 0.96
+        },
+        {
+          "text": "Momentum Indicator on",
+          "confidence": 0.9584
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.9183
+        },
+        {
+          "text": "RBD",
+          "confidence": 0.9309
+        },
+        {
+          "text": "DBD",
+          "confidence": 0.9681
+        },
+        {
+          "text": "j",
+          "confidence": 0.8862
+        },
+        {
+          "text": "v",
+          "confidence": 0.8687
+        },
+        {
+          "text": "|",
+          "confidence": 0.9562
+        },
+        {
+          "text": "|",
+          "confidence": 0.9453
+        }
+      ]
+    },
+    {
+      "seconds": 93.87,
+      "frame": "08-0093.87s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate",
+          "confidence": 0.9657
+        },
+        {
+          "text": "Momentum Indicator on",
+          "confidence": 0.9614
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.9156
+        },
+        {
+          "text": "i",
+          "confidence": 0.753
+        },
+        {
+          "text": "|",
+          "confidence": 0.5915
+        }
+      ]
+    },
+    {
+      "seconds": 105.61,
+      "frame": "09-0105.61s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate",
+          "confidence": 0.9578
+        },
+        {
+          "text": "Momentum Indicator on",
+          "confidence": 0.96
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.9099
+        }
+      ]
+    },
+    {
+      "seconds": 117.34,
+      "frame": "10-0117.34s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate",
+          "confidence": 0.9618
+        },
+        {
+          "text": "Momentum Indicator on",
+          "confidence": 0.9583
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.9058
+        },
+        {
+          "text": "1",
+          "confidence": 0.5508
+        },
+        {
+          "text": "DBR",
+          "confidence": 0.9661
+        },
+        {
+          "text": "RBR",
+          "confidence": 0.8365
+        },
+        {
+          "text": "RBR",
+          "confidence": 0.915
+        },
+        {
+          "text": "IDBR",
+          "confidence": 0.8225
+        },
+        {
+          "text": "Ih",
+          "confidence": 0.6141
+        }
+      ]
+    },
+    {
+      "seconds": 129.07,
+      "frame": "11-0129.07s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate",
+          "confidence": 0.9575
+        },
+        {
+          "text": "Momentum Indicator on",
+          "confidence": 0.9576
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.9054
+        },
+        {
+          "text": "NO GUESSw",
+          "confidence": 0.805
+        }
+      ]
+    },
+    {
+      "seconds": 140.81,
+      "frame": "12-0140.81s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate",
+          "confidence": 0.9577
+        },
+        {
+          "text": "Momentum Indicator on",
+          "confidence": 0.9593
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.9164
+        },
+        {
+          "text": "SEQU",
+          "confidence": 0.7352
+        },
+        {
+          "text": "Rally | Base | Drop",
+          "confidence": 0.9646
+        },
+        {
+          "text": "Rally | Base | Rally",
+          "confidence": 0.9646
+        },
+        {
+          "text": "Drop | Base | Drop",
+          "confidence": 0.9635
+        },
+        {
+          "text": "Drop | Base | Rally",
+          "confidence": 0.9687
+        }
+      ]
+    },
+    {
+      "seconds": 152.54,
+      "frame": "13-0152.54s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate",
+          "confidence": 0.9643
+        },
+        {
+          "text": "Momentum Indicator on",
+          "confidence": 0.958
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.9155
+        },
+        {
+          "text": "SEQUENCES",
+          "confidence": 0.9626
+        },
+        {
+          "text": "Rally | Bare | Drop",
+          "confidence": 0.8899
+        },
+        {
+          "text": "a",
+          "confidence": 0.6316
+        },
+        {
+          "text": "REVERSAL",
+          "confidence": 0.9637
+        },
+        {
+          "text": "D",
+          "confidence": 0.822
+        },
+        {
+          "text": "O Drop | Base | Rally",
+          "confidence": 0.9183
+        }
+      ]
+    },
+    {
+      "seconds": 164.28,
+      "frame": "14-0164.28s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate",
+          "confidence": 0.959
+        },
+        {
+          "text": "Momentum Indicator on",
+          "confidence": 0.9544
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.9143
+        },
+        {
+          "text": "Drop | Base | Rally",
+          "confidence": 0.9623
+        },
+        {
+          "text": "R",
+          "confidence": 0.9308
+        },
+        {
+          "text": "STYLE",
+          "confidence": 0.9642
+        },
+        {
+          "text": "Bar Color |",
+          "confidence": 0.9221
+        },
+        {
+          "text": "Rally Color",
+          "confidence": 0.9687
+        },
+        {
+          "text": "Base Color",
+          "confidence": 0.9679
+        }
+      ]
+    },
+    {
+      "seconds": 176.01,
+      "frame": "15-0176.01s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate",
+          "confidence": 0.9582
+        },
+        {
+          "text": "Momentum Indicator on",
+          "confidence": 0.9567
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.9184
+        },
+        {
+          "text": "STYLE",
+          "confidence": 0.965
+        },
+        {
+          "text": "|",
+          "confidence": 0.5685
+        },
+        {
+          "text": "Bar Color Logic",
+          "confidence": 0.9684
+        },
+        {
+          "text": "|",
+          "confidence": 0.7012
+        },
+        {
+          "text": "DBD.",
+          "confidence": 0.873
+        },
+        {
+          "text": "Rally Color",
+          "confidence": 0.9625
+        },
+        {
+          "text": "Base Color",
+          "confidence": 0.9698
+        },
+        {
+          "text": "DBR",
+          "confidence": 0.9523
+        },
+        {
+          "text": "A",
+          "confidence": 0.7515
+        },
+        {
+          "text": "Drop Color",
+          "confidence": 0.9623
+        },
+        {
+          "text": "|",
+          "confidence": 0.8117
+        }
+      ]
+    },
+    {
+      "seconds": 187.74,
+      "frame": "16-0187.74s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate",
+          "confidence": 0.9615
+        },
+        {
+          "text": "Momentum Indicator on",
+          "confidence": 0.9597
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.9199
+        },
+        {
+          "text": "RBD",
+          "confidence": 0.6673
+        },
+        {
+          "text": "BR",
+          "confidence": 0.8363
+        },
+        {
+          "text": "Drop | Base | Rally",
+          "confidence": 0.9555
+        },
+        {
+          "text": "STYLE",
+          "confidence": 0.9601
+        },
+        {
+          "text": "Full Color ~",
+          "confidence": 0.8744
+        },
+        {
+          "text": "Bar Color Logic",
+          "confidence": 0.9677
+        },
+        {
+          "text": "Rally Color",
+          "confidence": 0.9668
+        },
+        {
+          "text": "h",
+          "confidence": 0.8867
+        },
+        {
+          "text": "Base Color",
+          "confidence": 0.9642
+        }
+      ]
+    },
+    {
+      "seconds": 199.48,
+      "frame": "17-0199.48s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate",
+          "confidence": 0.9622
+        },
+        {
+          "text": "Momentum Indicator on",
+          "confidence": 0.9614
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.916
+        },
+        {
+          "text": "Label Size",
+          "confidence": 0.9696
+        },
+        {
+          "text": "Tiny",
+          "confidence": 0.9642
+        },
+        {
+          "text": "Defaults",
+          "confidence": 0.9654
+        },
+        {
+          "text": "Small",
+          "confidence": 0.9568
+        },
+        {
+          "text": "+ Se",
+          "confidence": 0.8791
+        },
+        {
+          "text": "Large",
+          "confidence": 0.9692
+        },
+        {
+          "text": "Huge",
+          "confidence": 0.9628
+        }
+      ]
+    },
+    {
+      "seconds": 211.21,
+      "frame": "18-0211.21s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate",
+          "confidence": 0.9624
+        },
+        {
+          "text": "Momentum Indicator on",
+          "confidence": 0.96
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.9173
+        },
+        {
+          "text": "|",
+          "confidence": 0.6062
+        },
+        {
+          "text": "|",
+          "confidence": 0.8645
+        },
+        {
+          "text": "I",
+          "confidence": 0.5642
+        },
+        {
+          "text": "|",
+          "confidence": 0.7689
+        },
+        {
+          "text": "RBD & DBR",
+          "confidence": 0.9376
+        }
+      ]
+    },
+    {
+      "seconds": 222.95,
+      "frame": "19-0222.95s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate",
+          "confidence": 0.9621
+        },
+        {
+          "text": "Momentum Indicator on",
+          "confidence": 0.9616
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.9151
+        },
+        {
+          "text": "—",
+          "confidence": 0.8318
+        },
+        {
+          "text": "|",
+          "confidence": 0.8524
+        }
+      ]
+    },
+    {
+      "seconds": 234.68,
+      "frame": "20-0234.68s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate",
+          "confidence": 0.9584
+        },
+        {
+          "text": "Momentum Indicator on",
+          "confidence": 0.9583
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.9159
+        },
+        {
+          "text": "i",
+          "confidence": 0.5535
+        }
+      ]
+    },
+    {
+      "seconds": 246.41,
+      "frame": "21-0246.41s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate",
+          "confidence": 0.961
+        },
+        {
+          "text": "Momentum Indicator on",
+          "confidence": 0.9546
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.9187
+        },
+        {
+          "text": "18.437 (0.459%) 1,843.7, Amount: 1",
+          "confidence": 0.8623
+        },
+        {
+          "text": "RBD",
+          "confidence": 0.925
+        }
+      ]
+    },
+    {
+      "seconds": 258.15,
+      "frame": "22-0258.15s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate",
+          "confidence": 0.9636
+        },
+        {
+          "text": "Momentum Indicator on",
+          "confidence": 0.9568
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.9113
+        }
+      ]
+    },
+    {
+      "seconds": 269.88,
+      "frame": "23-0269.88s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate",
+          "confidence": 0.9622
+        },
+        {
+          "text": "Momentum Indicator on",
+          "confidence": 0.9551
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.8954
+        },
+        {
+          "text": "BD",
+          "confidence": 0.9482
+        },
+        {
+          "text": "|",
+          "confidence": 0.878
+        },
+        {
+          "text": "i",
+          "confidence": 0.893
+        },
+        {
+          "text": "DEMAND > SUPPLY",
+          "confidence": 0.9639
+        }
+      ]
+    },
+    {
+      "seconds": 281.62,
+      "frame": "24-0281.62s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate",
+          "confidence": 0.9582
+        },
+        {
+          "text": "Momentum Indicator on",
+          "confidence": 0.9618
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.9263
+        }
+      ]
+    },
+    {
+      "seconds": 293.35,
+      "frame": "25-0293.35s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate",
+          "confidence": 0.9632
+        },
+        {
+          "text": "Momentum Indicator on",
+          "confidence": 0.9612
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.9052
+        },
+        {
+          "text": "I",
+          "confidence": 0.7468
+        },
+        {
+          "text": "|",
+          "confidence": 0.8281
+        },
+        {
+          "text": "|",
+          "confidence": 0.8762
+        },
+        {
+          "text": "|",
+          "confidence": 0.6083
+        }
+      ]
+    },
+    {
+      "seconds": 305.08,
+      "frame": "26-0305.08s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate",
+          "confidence": 0.9616
+        },
+        {
+          "text": "Momentum Indicator on",
+          "confidence": 0.9588
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.9144
+        },
+        {
+          "text": "—",
+          "confidence": 0.8269
+        },
+        {
+          "text": "J",
+          "confidence": 0.886
+        },
+        {
+          "text": "fo)",
+          "confidence": 0.5692
+        }
+      ]
+    },
+    {
+      "seconds": 316.82,
+      "frame": "27-0316.82s.jpg",
+      "lines": [
+        {
+          "text": "TradingVie",
+          "confidence": 0.9102
+        }
+      ]
+    },
+    {
+      "seconds": 328.55,
+      "frame": "28-0328.55s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate",
+          "confidence": 0.9647
+        },
+        {
+          "text": "Momentum Indicator on",
+          "confidence": 0.9627
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.9135
+        }
+      ]
+    },
+    {
+      "seconds": 340.29,
+      "frame": "29-0340.29s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate",
+          "confidence": 0.9604
+        },
+        {
+          "text": "Momentum Indicator on",
+          "confidence": 0.963
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.9131
+        },
+        {
+          "text": "30.944 (0.727%) 3,094.4, Amount: 18)",
+          "confidence": 0.8491
+        },
+        {
+          "text": "ie)",
+          "confidence": 0.5945
+        },
+        {
+          "text": "|",
+          "confidence": 0.8606
+        },
+        {
+          "text": "DBD",
+          "confidence": 0.9624
+        }
+      ]
+    },
+    {
+      "seconds": 352.02,
+      "frame": "30-0352.02s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate",
+          "confidence": 0.9664
+        },
+        {
+          "text": "Momentum Indicator on",
+          "confidence": 0.9623
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.9173
+        },
+        {
+          "text": "|",
+          "confidence": 0.9416
+        },
+        {
+          "text": "is}",
+          "confidence": 0.8127
+        },
+        {
+          "text": "BD",
+          "confidence": 0.7438
+        },
+        {
+          "text": "|",
+          "confidence": 0.894
+        },
+        {
+          "text": "|",
+          "confidence": 0.7559
+        },
+        {
+          "text": "i",
+          "confidence": 0.7078
+        },
+        {
+          "text": "|",
+          "confidence": 0.9373
+        },
+        {
+          "text": "@ NOT STRUCTURED",
+          "confidence": 0.8865
+        },
+        {
+          "text": "|",
+          "confidence": 0.6388
+        }
+      ]
+    },
+    {
+      "seconds": 363.75,
+      "frame": "31-0363.75s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate",
+          "confidence": 0.9613
+        },
+        {
+          "text": "Momentum Indicator on",
+          "confidence": 0.9567
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.9149
+        },
+        {
+          "text": "»",
+          "confidence": 0.5589
+        },
+        {
+          "text": "Download",
+          "confidence": 0.6762
+        },
+        {
+          "text": "15252 views 19",
+          "confidence": 0.757
+        },
+        {
+          "text": "Find Out Our ame",
+          "confidence": 0.6703
+        },
+        {
+          "text": "Inthis a most powerful indicator ve come t's designed tend",
+          "confidence": 0.6973
+        },
+        {
+          "text": "and ext pont with i",
+          "confidence": 0.7043
+        },
+        {
+          "text": "|",
+          "confidence": 0.5512
+        },
+        {
+          "text": "LINK IN THE",
+          "confidence": 0.9533
+        },
+        {
+          "text": "Trading risk, and no strategy can",
+          "confidence": 0.8621
+        },
+        {
+          "text": "this for eduoational purposes only.",
+          "confidence": 0.8165
+        },
+        {
+          "text": "rantee results.",
+          "confidence": 0.6338
+        }
+      ]
+    },
+    {
+      "seconds": 375.49,
+      "frame": "32-0375.49s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate",
+          "confidence": 0.9618
+        },
+        {
+          "text": "Momentum Indicator on",
+          "confidence": 0.9546
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.919
+        },
+        {
+          "text": "M",
+          "confidence": 0.8816
+        },
+        {
+          "text": "|",
+          "confidence": 0.7427
+        },
+        {
+          "text": "|",
+          "confidence": 0.9023
+        },
+        {
+          "text": "|",
+          "confidence": 0.9399
+        }
+      ]
+    },
+    {
+      "seconds": 387.22,
+      "frame": "33-0387.22s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate",
+          "confidence": 0.9619
+        },
+        {
+          "text": "Momentum Indicator on",
+          "confidence": 0.9593
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.9212
+        },
+        {
+          "text": "RBR",
+          "confidence": 0.9298
+        },
+        {
+          "text": "i hi",
+          "confidence": 0.7198
+        },
+        {
+          "text": "RBR",
+          "confidence": 0.9162
+        },
+        {
+          "text": "RBR & DBD",
+          "confidence": 0.9369
+        },
+        {
+          "text": "Aue",
+          "confidence": 0.5665
+        }
+      ]
+    },
+    {
+      "seconds": 398.96,
+      "frame": "34-0398.96s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate",
+          "confidence": 0.9575
+        },
+        {
+          "text": "Momentum Indicator on",
+          "confidence": 0.9621
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.9071
+        },
+        {
+          "text": "5M TF",
+          "confidence": 0.6013
+        }
+      ]
+    },
+    {
+      "seconds": 410.69,
+      "frame": "35-0410.69s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate",
+          "confidence": 0.9627
+        },
+        {
+          "text": "Momentum Indicator on",
+          "confidence": 0.9611
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.9215
+        },
+        {
+          "text": "|",
+          "confidence": 0.9058
+        },
+        {
+          "text": "|",
+          "confidence": 0.9039
+        },
+        {
+          "text": "|",
+          "confidence": 0.6613
+        }
+      ]
+    }
+  ]
+}

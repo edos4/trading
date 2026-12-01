@@ -1,0 +1,212 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "TRADING",
+          "confidence": 0.9528
+        },
+        {
+          "text": "HERE",
+          "confidence": 0.9333
+        },
+        {
+          "text": "49",
+          "confidence": 0.6361
+        }
+      ]
+    },
+    {
+      "seconds": 3.92,
+      "frame": "01-0003.92s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 7.83,
+      "frame": "02-0007.83s.jpg",
+      "lines": [
+        {
+          "text": "Metncs & TRADING",
+          "confidence": 0.9067
+        },
+        {
+          "text": "TAGLINE HERE",
+          "confidence": 0.9338
+        },
+        {
+          "text": "PS",
+          "confidence": 0.9694
+        },
+        {
+          "text": "FIRST",
+          "confidence": 0.956
+        }
+      ]
+    },
+    {
+      "seconds": 11.75,
+      "frame": "03-0011.75s.jpg",
+      "lines": [
+        {
+          "text": "oh",
+          "confidence": 0.5522
+        },
+        {
+          "text": "LinReg Candles",
+          "confidence": 0.939
+        },
+        {
+          "text": "TRADING",
+          "confidence": 0.9641
+        },
+        {
+          "text": "TAGLINE HERE",
+          "confidence": 0.886
+        },
+        {
+          "text": "Visib",
+          "confidence": 0.9311
+        },
+        {
+          "text": "Inputs",
+          "confidence": 0.9466
+        },
+        {
+          "text": "Style",
+          "confidence": 0.9664
+        },
+        {
+          "text": "ility",
+          "confidence": 0.9095
+        },
+        {
+          "text": "Signal Smoothing",
+          "confidence": 0.9643
+        },
+        {
+          "text": "v Simple MA (Signa",
+          "confidence": 0.9141
+        },
+        {
+          "text": "Linear",
+          "confidence": 0.9688
+        },
+        {
+          "text": "11",
+          "confidence": 0.9651
+        },
+        {
+          "text": "sion Length",
+          "confidence": 0.9361
+        }
+      ]
+    },
+    {
+      "seconds": 15.67,
+      "frame": "04-0015.67s.jpg",
+      "lines": [
+        {
+          "text": "TAGLINE HERE",
+          "confidence": 0.8823
+        },
+        {
+          "text": "IPS",
+          "confidence": 0.9624
+        },
+        {
+          "text": "UT Bot Alerts",
+          "confidence": 0.9653
+        },
+        {
+          "text": "Inputs",
+          "confidence": 0.9513
+        },
+        {
+          "text": "Style",
+          "confidence": 0.9604
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9648
+        },
+        {
+          "text": "=",
+          "confidence": 0.7323
+        },
+        {
+          "text": "Key Vaule. 'This changes the sensitivity’",
+          "confidence": 0.903
+        },
+        {
+          "text": "ATR Period",
+          "confidence": 0.9604
+        },
+        {
+          "text": "11",
+          "confidence": 0.954
+        },
+        {
+          "text": "Signals from Heikin Ashi Candles",
+          "confidence": 0.9487
+        },
+        {
+          "text": "Defaults",
+          "confidence": 0.9671
+        },
+        {
+          "text": "Cancel |",
+          "confidence": 0.9095
+        }
+      ]
+    },
+    {
+      "seconds": 19.58,
+      "frame": "05-0019.58s.jpg",
+      "lines": [
+        {
+          "text": "TRADING",
+          "confidence": 0.9555
+        },
+        {
+          "text": "TAGLINE HERE",
+          "confidence": 0.9428
+        }
+      ]
+    },
+    {
+      "seconds": 23.5,
+      "frame": "06-0023.50s.jpg",
+      "lines": [
+        {
+          "text": "TAGLINE HERE",
+          "confidence": 0.9259
+        }
+      ]
+    },
+    {
+      "seconds": 27.42,
+      "frame": "07-0027.42s.jpg",
+      "lines": [
+        {
+          "text": "HERE",
+          "confidence": 0.917
+        },
+        {
+          "text": "]",
+          "confidence": 0.6709
+        },
+        {
+          "text": "i",
+          "confidence": 0.698
+        },
+        {
+          "text": "HIGH",
+          "confidence": 0.9628
+        }
+      ]
+    }
+  ]
+}

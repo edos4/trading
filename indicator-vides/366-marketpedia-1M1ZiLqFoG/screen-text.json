@@ -1,0 +1,1177 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "MARKET MENTOR",
+          "confidence": 0.9633
+        },
+        {
+          "text": "LEARN | ANALYSE | TRADE | GROW",
+          "confidence": 0.9631
+        },
+        {
+          "text": "FREED",
+          "confidence": 0.7348
+        },
+        {
+          "text": "DOWNTREND ANALYSIS",
+          "confidence": 0.9286
+        },
+        {
+          "text": "—",
+          "confidence": 0.7725
+        },
+        {
+          "text": "High",
+          "confidence": 0.9644
+        },
+        {
+          "text": "Double Top",
+          "confidence": 0.9672
+        },
+        {
+          "text": "Low",
+          "confidence": 0.9685
+        },
+        {
+          "text": "Neckline",
+          "confidence": 0.9656
+        },
+        {
+          "text": "Break and",
+          "confidence": 0.9653
+        },
+        {
+          "text": "Move Down",
+          "confidence": 0.9641
+        },
+        {
+          "text": "Ga",
+          "confidence": 0.9692
+        },
+        {
+          "text": "filled",
+          "confidence": 0.9676
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9699
+        },
+        {
+          "text": "LL",
+          "confidence": 0.9617
+        },
+        {
+          "text": "Support",
+          "confidence": 0.9676
+        },
+        {
+          "text": "Break",
+          "confidence": 0.9679
+        },
+        {
+          "text": "LL",
+          "confidence": 0.9558
+        },
+        {
+          "text": "Identify the overall downtrend (lower highs and lower lows).",
+          "confidence": 0.9562
+        },
+        {
+          "text": "Move Down",
+          "confidence": 0.968
+        },
+        {
+          "text": "Watch for a double top and neckline.",
+          "confidence": 0.9435
+        },
+        {
+          "text": "Look for a break and move down (confirmation).",
+          "confidence": 0.9684
+        },
+        {
+          "text": "Notice the gap and how price later fills it.",
+          "confidence": 0.9482
+        },
+        {
+          "text": "Look for a retest at support turned resistance (LH).",
+          "confidence": 0.9609
+        },
+        {
+          "text": "After the break, look for continuation to the downside.",
+          "confidence": 0.9684
+        },
+        {
+          "text": "Always manage your risk.",
+          "confidence": 0.9639
+        },
+        {
+          "text": "“Trade the",
+          "confidence": 0.9308
+        },
+        {
+          "text": "~ MARKET",
+          "confidence": 0.8743
+        },
+        {
+          "text": "not the emouon.",
+          "confidence": 0.8858
+        },
+        {
+          "text": "LEARN | ANALYSE | TRADE | GROW",
+          "confidence": 0.9634
+        },
+        {
+          "text": "al KNOWLEDGE | DISCIPLINE | ill",
+          "confidence": 0.7833
+        },
+        {
+          "text": "SMALL STEPS | BIGGER RESULTS",
+          "confidence": 0.9616
+        }
+      ]
+    },
+    {
+      "seconds": 2.98,
+      "frame": "01-0002.98s.jpg",
+      "lines": [
+        {
+          "text": "MARKET MENTOR",
+          "confidence": 0.9633
+        },
+        {
+          "text": "LEARN | ANALYSE | TRADE | GROW",
+          "confidence": 0.9631
+        },
+        {
+          "text": "FREED",
+          "confidence": 0.7348
+        },
+        {
+          "text": "DOWNTREND ANALYSIS",
+          "confidence": 0.9286
+        },
+        {
+          "text": "—",
+          "confidence": 0.7725
+        },
+        {
+          "text": "High",
+          "confidence": 0.9644
+        },
+        {
+          "text": "Double Top",
+          "confidence": 0.9672
+        },
+        {
+          "text": "Low",
+          "confidence": 0.9685
+        },
+        {
+          "text": "Neckline",
+          "confidence": 0.9656
+        },
+        {
+          "text": "Break and",
+          "confidence": 0.9653
+        },
+        {
+          "text": "Move Down",
+          "confidence": 0.9641
+        },
+        {
+          "text": "Ga",
+          "confidence": 0.9692
+        },
+        {
+          "text": "filled",
+          "confidence": 0.9676
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9699
+        },
+        {
+          "text": "LL",
+          "confidence": 0.9617
+        },
+        {
+          "text": "Support",
+          "confidence": 0.9676
+        },
+        {
+          "text": "Break",
+          "confidence": 0.9679
+        },
+        {
+          "text": "LL",
+          "confidence": 0.9558
+        },
+        {
+          "text": "Identify the overall downtrend (lower highs and lower lows).",
+          "confidence": 0.9562
+        },
+        {
+          "text": "Move Down",
+          "confidence": 0.968
+        },
+        {
+          "text": "Watch for a double top and neckline.",
+          "confidence": 0.9435
+        },
+        {
+          "text": "Look for a break and move down (confirmation).",
+          "confidence": 0.9682
+        },
+        {
+          "text": "Notice the gap and how price later fills it.",
+          "confidence": 0.9482
+        },
+        {
+          "text": "Look for a retest at support turned resistance (LH).",
+          "confidence": 0.9609
+        },
+        {
+          "text": "After the break, look for continuation to the downside.",
+          "confidence": 0.9684
+        },
+        {
+          "text": "Always manage your risk.",
+          "confidence": 0.9639
+        },
+        {
+          "text": "“Trade the",
+          "confidence": 0.9298
+        },
+        {
+          "text": "~ MARKET",
+          "confidence": 0.8743
+        },
+        {
+          "text": "not the emouon.",
+          "confidence": 0.8858
+        },
+        {
+          "text": "LEARN | ANALYSE | TRADE | GROW",
+          "confidence": 0.9634
+        },
+        {
+          "text": "al KNOWLEDGE | DISCIPLINE | ill",
+          "confidence": 0.7833
+        },
+        {
+          "text": "SMALL STEPS | BIGGER RESULTS",
+          "confidence": 0.9612
+        }
+      ]
+    },
+    {
+      "seconds": 5.96,
+      "frame": "02-0005.96s.jpg",
+      "lines": [
+        {
+          "text": "MARKET MENTOR",
+          "confidence": 0.947
+        },
+        {
+          "text": "Di",
+          "confidence": 0.5847
+        },
+        {
+          "text": "SCIPLINE",
+          "confidence": 0.5961
+        },
+        {
+          "text": "il",
+          "confidence": 0.6414
+        },
+        {
+          "text": "LEARN | ANALYSE | TRADE | GROW",
+          "confidence": 0.9622
+        },
+        {
+          "text": "OM",
+          "confidence": 0.5776
+        },
+        {
+          "text": "FREED",
+          "confidence": 0.5795
+        },
+        {
+          "text": "DOWNTREND ANALYSIS",
+          "confidence": 0.9307
+        },
+        {
+          "text": "High",
+          "confidence": 0.9634
+        },
+        {
+          "text": "Double Top",
+          "confidence": 0.9668
+        },
+        {
+          "text": "ir",
+          "confidence": 0.5701
+        },
+        {
+          "text": "Low",
+          "confidence": 0.9693
+        },
+        {
+          "text": "Neckline",
+          "confidence": 0.9653
+        },
+        {
+          "text": "Break and",
+          "confidence": 0.9658
+        },
+        {
+          "text": "Move Down",
+          "confidence": 0.9648
+        },
+        {
+          "text": "Ga",
+          "confidence": 0.9692
+        },
+        {
+          "text": "filled",
+          "confidence": 0.9661
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9699
+        },
+        {
+          "text": "LL",
+          "confidence": 0.9611
+        },
+        {
+          "text": "Support",
+          "confidence": 0.9668
+        },
+        {
+          "text": "Break",
+          "confidence": 0.967
+        },
+        {
+          "text": "LL",
+          "confidence": 0.9671
+        },
+        {
+          "text": "Identify the overall downtrend (lower highs and lower lows).",
+          "confidence": 0.9412
+        },
+        {
+          "text": "Move Down",
+          "confidence": 0.9677
+        },
+        {
+          "text": "Watch for a double top and neckline.",
+          "confidence": 0.9445
+        },
+        {
+          "text": "Look for a break and move down (confirmation).",
+          "confidence": 0.9681
+        },
+        {
+          "text": "Notice the gap and how price later fills it.",
+          "confidence": 0.9617
+        },
+        {
+          "text": "Look for a retest at support turned resistance (LH).",
+          "confidence": 0.9613
+        },
+        {
+          "text": "After the break, look for continuation to the downside.",
+          "confidence": 0.9661
+        },
+        {
+          "text": "Always manage your risk.",
+          "confidence": 0.9663
+        },
+        {
+          "text": "“Trade the plan.,",
+          "confidence": 0.7567
+        },
+        {
+          "text": "~ MARKET",
+          "confidence": 0.8518
+        },
+        {
+          "text": "not the",
+          "confidence": 0.951
+        },
+        {
+          "text": "LEARN | ANALYSE | TRADE | GROW",
+          "confidence": 0.9628
+        },
+        {
+          "text": "al KNOWLEDGE | DISCIPLINE | ill",
+          "confidence": 0.7428
+        },
+        {
+          "text": "SMALL STEPS | BIGGER RESULTS",
+          "confidence": 0.9606
+        }
+      ]
+    },
+    {
+      "seconds": 8.94,
+      "frame": "03-0008.94s.jpg",
+      "lines": [
+        {
+          "text": "MARKET MENTOR",
+          "confidence": 0.9626
+        },
+        {
+          "text": "pi",
+          "confidence": 0.681
+        },
+        {
+          "text": "SCIPLINE",
+          "confidence": 0.6777
+        },
+        {
+          "text": "LEARN | ANALYSE | TRADE | GROW",
+          "confidence": 0.9589
+        },
+        {
+          "text": "OM",
+          "confidence": 0.6027
+        },
+        {
+          "text": "FREED",
+          "confidence": 0.5932
+        },
+        {
+          "text": "DOWNTREND ANALYSIS",
+          "confidence": 0.9251
+        },
+        {
+          "text": "High",
+          "confidence": 0.9646
+        },
+        {
+          "text": "Double Top",
+          "confidence": 0.9656
+        },
+        {
+          "text": "ir",
+          "confidence": 0.5734
+        },
+        {
+          "text": "Low",
+          "confidence": 0.9691
+        },
+        {
+          "text": "Neckline",
+          "confidence": 0.9666
+        },
+        {
+          "text": "Break and",
+          "confidence": 0.9672
+        },
+        {
+          "text": "Move Down",
+          "confidence": 0.9627
+        },
+        {
+          "text": "Ga",
+          "confidence": 0.9696
+        },
+        {
+          "text": "filled",
+          "confidence": 0.9671
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9698
+        },
+        {
+          "text": "|",
+          "confidence": 0.5747
+        },
+        {
+          "text": "LL",
+          "confidence": 0.9612
+        },
+        {
+          "text": "Support",
+          "confidence": 0.9679
+        },
+        {
+          "text": "Break",
+          "confidence": 0.9691
+        },
+        {
+          "text": "LL",
+          "confidence": 0.9678
+        },
+        {
+          "text": "Identify the overall downtrend (lower highs and lower lows).",
+          "confidence": 0.9549
+        },
+        {
+          "text": "Move Down",
+          "confidence": 0.9682
+        },
+        {
+          "text": "Watch for a double top and neckline.",
+          "confidence": 0.9469
+        },
+        {
+          "text": "Look for a break and move down (confirmation).",
+          "confidence": 0.9662
+        },
+        {
+          "text": "Notice the gap and how price later fills it.",
+          "confidence": 0.9655
+        },
+        {
+          "text": "Look for a retest at support turned resistance (LH).",
+          "confidence": 0.9629
+        },
+        {
+          "text": "After the break, look for continuation to the downside.",
+          "confidence": 0.9668
+        },
+        {
+          "text": "Always manage your risk.",
+          "confidence": 0.9654
+        },
+        {
+          "text": "“Trade the",
+          "confidence": 0.8061
+        },
+        {
+          "text": "~ MARKET",
+          "confidence": 0.8726
+        },
+        {
+          "text": "not the emouon.",
+          "confidence": 0.8925
+        },
+        {
+          "text": "LEARN | ANALYSE | TRADE | GROW",
+          "confidence": 0.9636
+        },
+        {
+          "text": "al KNOWLEDGE | DISCIPLINE il red",
+          "confidence": 0.7662
+        },
+        {
+          "text": "SMALL STEPS | BIGGER RESULTS",
+          "confidence": 0.9599
+        }
+      ]
+    },
+    {
+      "seconds": 11.91,
+      "frame": "04-0011.91s.jpg",
+      "lines": [
+        {
+          "text": "MARKET MENTOR",
+          "confidence": 0.9364
+        },
+        {
+          "text": "il",
+          "confidence": 0.6232
+        },
+        {
+          "text": "LEARN | ANALYSE | TRADE | GROW",
+          "confidence": 0.9563
+        },
+        {
+          "text": "DOWNTREND ANALYSIS",
+          "confidence": 0.9213
+        },
+        {
+          "text": "High",
+          "confidence": 0.9632
+        },
+        {
+          "text": "tru",
+          "confidence": 0.9605
+        },
+        {
+          "text": "Double Top",
+          "confidence": 0.9654
+        },
+        {
+          "text": "A",
+          "confidence": 0.6241
+        },
+        {
+          "text": "ir",
+          "confidence": 0.5587
+        },
+        {
+          "text": "Low",
+          "confidence": 0.9693
+        },
+        {
+          "text": "\\",
+          "confidence": 0.5533
+        },
+        {
+          "text": "Neckline",
+          "confidence": 0.965
+        },
+        {
+          "text": "Break and",
+          "confidence": 0.966
+        },
+        {
+          "text": "Move Down",
+          "confidence": 0.9643
+        },
+        {
+          "text": "Ga",
+          "confidence": 0.9692
+        },
+        {
+          "text": "filled",
+          "confidence": 0.9654
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9699
+        },
+        {
+          "text": "|",
+          "confidence": 0.7756
+        },
+        {
+          "text": "LL",
+          "confidence": 0.9623
+        },
+        {
+          "text": "Support",
+          "confidence": 0.9654
+        },
+        {
+          "text": "Break",
+          "confidence": 0.965
+        },
+        {
+          "text": "LL",
+          "confidence": 0.9481
+        },
+        {
+          "text": "Identify the overall downtrend (lower highs and lower lows).",
+          "confidence": 0.9406
+        },
+        {
+          "text": "Move Down",
+          "confidence": 0.9681
+        },
+        {
+          "text": "Watch for a double top and neckline.",
+          "confidence": 0.9447
+        },
+        {
+          "text": "Look for a break and move down (confirmation).",
+          "confidence": 0.9675
+        },
+        {
+          "text": "Notice the gap and how price later fills it.",
+          "confidence": 0.963
+        },
+        {
+          "text": "Look for a retest at support turned resistance (LH).",
+          "confidence": 0.9657
+        },
+        {
+          "text": "After the break, look for continuation to the downside.",
+          "confidence": 0.9684
+        },
+        {
+          "text": "Always manage your risk.",
+          "confidence": 0.9532
+        },
+        {
+          "text": "“Trade the",
+          "confidence": 0.9317
+        },
+        {
+          "text": "~ MARKET",
+          "confidence": 0.8484
+        },
+        {
+          "text": "not the emouon.",
+          "confidence": 0.8301
+        },
+        {
+          "text": "LEARN | ANALYSE | TRADE | GROW",
+          "confidence": 0.9622
+        },
+        {
+          "text": "al KNOWLEDGE | DISCIPLINE | ill",
+          "confidence": 0.7449
+        },
+        {
+          "text": "SMALL STEPS | BIGGER RESULTS",
+          "confidence": 0.961
+        }
+      ]
+    },
+    {
+      "seconds": 14.89,
+      "frame": "05-0014.89s.jpg",
+      "lines": [
+        {
+          "text": "MARKET MENTOR",
+          "confidence": 0.9364
+        },
+        {
+          "text": "il",
+          "confidence": 0.6232
+        },
+        {
+          "text": "LEARN | ANALYSE | TRADE | GROW",
+          "confidence": 0.9563
+        },
+        {
+          "text": "DOWNTREND ANALYSIS",
+          "confidence": 0.9213
+        },
+        {
+          "text": "High",
+          "confidence": 0.9632
+        },
+        {
+          "text": "tru",
+          "confidence": 0.9605
+        },
+        {
+          "text": "Double Top",
+          "confidence": 0.9654
+        },
+        {
+          "text": "A",
+          "confidence": 0.6241
+        },
+        {
+          "text": "ir",
+          "confidence": 0.5587
+        },
+        {
+          "text": "Low",
+          "confidence": 0.9693
+        },
+        {
+          "text": "\\",
+          "confidence": 0.5533
+        },
+        {
+          "text": "Neckline",
+          "confidence": 0.965
+        },
+        {
+          "text": "Break and",
+          "confidence": 0.966
+        },
+        {
+          "text": "Move Down",
+          "confidence": 0.9643
+        },
+        {
+          "text": "Ga",
+          "confidence": 0.9692
+        },
+        {
+          "text": "filled",
+          "confidence": 0.9654
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9699
+        },
+        {
+          "text": "|",
+          "confidence": 0.7756
+        },
+        {
+          "text": "LL",
+          "confidence": 0.9623
+        },
+        {
+          "text": "Support",
+          "confidence": 0.9654
+        },
+        {
+          "text": "Break",
+          "confidence": 0.965
+        },
+        {
+          "text": "LL",
+          "confidence": 0.9481
+        },
+        {
+          "text": "Identify the overall downtrend (lower highs and lower lows).",
+          "confidence": 0.9406
+        },
+        {
+          "text": "Move Down",
+          "confidence": 0.9681
+        },
+        {
+          "text": "Watch for a double top and neckline.",
+          "confidence": 0.9447
+        },
+        {
+          "text": "Look for a break and move down (confirmation).",
+          "confidence": 0.9675
+        },
+        {
+          "text": "Notice the gap and how price later fills it.",
+          "confidence": 0.963
+        },
+        {
+          "text": "Look for a retest at support turned resistance (LH).",
+          "confidence": 0.9657
+        },
+        {
+          "text": "After the break, look for continuation to the downside.",
+          "confidence": 0.9684
+        },
+        {
+          "text": "Always manage your risk.",
+          "confidence": 0.9532
+        },
+        {
+          "text": "“Trade the",
+          "confidence": 0.9317
+        },
+        {
+          "text": "~ MARKET",
+          "confidence": 0.8484
+        },
+        {
+          "text": "not the emouon.",
+          "confidence": 0.8301
+        },
+        {
+          "text": "LEARN | ANALYSE | TRADE | GROW",
+          "confidence": 0.9622
+        },
+        {
+          "text": "al KNOWLEDGE | DISCIPLINE | ill",
+          "confidence": 0.7449
+        },
+        {
+          "text": "SMALL STEPS | BIGGER RESULTS",
+          "confidence": 0.961
+        }
+      ]
+    },
+    {
+      "seconds": 17.87,
+      "frame": "06-0017.87s.jpg",
+      "lines": [
+        {
+          "text": "MARKET MENTOR",
+          "confidence": 0.9528
+        },
+        {
+          "text": "Di",
+          "confidence": 0.6698
+        },
+        {
+          "text": "SCIPLINE",
+          "confidence": 0.6006
+        },
+        {
+          "text": "LEARN | ANALYSE | TRADE | GROW",
+          "confidence": 0.963
+        },
+        {
+          "text": "FREED",
+          "confidence": 0.6118
+        },
+        {
+          "text": "DOWNTREND ANALYSIS",
+          "confidence": 0.9394
+        },
+        {
+          "text": "High",
+          "confidence": 0.9642
+        },
+        {
+          "text": "I",
+          "confidence": 0.582
+        },
+        {
+          "text": "Double Top",
+          "confidence": 0.9665
+        },
+        {
+          "text": "ir",
+          "confidence": 0.6172
+        },
+        {
+          "text": "Low",
+          "confidence": 0.9689
+        },
+        {
+          "text": "Neckline",
+          "confidence": 0.9662
+        },
+        {
+          "text": "Break and",
+          "confidence": 0.9671
+        },
+        {
+          "text": "Move Down",
+          "confidence": 0.9614
+        },
+        {
+          "text": "Ga",
+          "confidence": 0.9691
+        },
+        {
+          "text": "la,",
+          "confidence": 0.5548
+        },
+        {
+          "text": "filled",
+          "confidence": 0.9677
+        },
+        {
+          "text": "LH",
+          "confidence": 0.97
+        },
+        {
+          "text": "|",
+          "confidence": 0.7719
+        },
+        {
+          "text": "LL",
+          "confidence": 0.9641
+        },
+        {
+          "text": "Support",
+          "confidence": 0.9644
+        },
+        {
+          "text": "Break",
+          "confidence": 0.9627
+        },
+        {
+          "text": "LL",
+          "confidence": 0.9676
+        },
+        {
+          "text": "Identify the overall downtrend (lower highs and lower lows).",
+          "confidence": 0.9388
+        },
+        {
+          "text": "Move Down",
+          "confidence": 0.9684
+        },
+        {
+          "text": "Watch for a double top and neckline.",
+          "confidence": 0.9458
+        },
+        {
+          "text": "Look for a break and move down (confirmation).",
+          "confidence": 0.9674
+        },
+        {
+          "text": "Notice the gap and how price later fills it.",
+          "confidence": 0.9543
+        },
+        {
+          "text": "Look for a retest at support turned resistance (LH).",
+          "confidence": 0.9637
+        },
+        {
+          "text": "After the break, look for continuation to the downside.",
+          "confidence": 0.9677
+        },
+        {
+          "text": "Always manage your risk.",
+          "confidence": 0.9651
+        },
+        {
+          "text": "“Trade the",
+          "confidence": 0.9325
+        },
+        {
+          "text": "~ MARKET",
+          "confidence": 0.8561
+        },
+        {
+          "text": "not the emouon.",
+          "confidence": 0.8892
+        },
+        {
+          "text": "LEARN | ANALYSE | TRADE | GROW",
+          "confidence": 0.9623
+        },
+        {
+          "text": "| OF DISCIPLINE | il",
+          "confidence": 0.7735
+        },
+        {
+          "text": "SMALL STEPS | BIGGER RESULTS",
+          "confidence": 0.963
+        }
+      ]
+    },
+    {
+      "seconds": 20.85,
+      "frame": "07-0020.85s.jpg",
+      "lines": [
+        {
+          "text": "MARKET MENTOR",
+          "confidence": 0.9585
+        },
+        {
+          "text": "pi",
+          "confidence": 0.692
+        },
+        {
+          "text": "SCIPLINE",
+          "confidence": 0.5636
+        },
+        {
+          "text": "il",
+          "confidence": 0.6364
+        },
+        {
+          "text": "LEARN | ANALYSE | TRADE | GROW",
+          "confidence": 0.9634
+        },
+        {
+          "text": "FREED",
+          "confidence": 0.5527
+        },
+        {
+          "text": "DOWNTREND ANALYSIS",
+          "confidence": 0.929
+        },
+        {
+          "text": "High",
+          "confidence": 0.9627
+        },
+        {
+          "text": "pl",
+          "confidence": 0.7657
+        },
+        {
+          "text": "Double Top",
+          "confidence": 0.9665
+        },
+        {
+          "text": "ir",
+          "confidence": 0.5538
+        },
+        {
+          "text": "Low",
+          "confidence": 0.9676
+        },
+        {
+          "text": "Neckline",
+          "confidence": 0.9663
+        },
+        {
+          "text": "Break and",
+          "confidence": 0.9668
+        },
+        {
+          "text": "Move Down",
+          "confidence": 0.965
+        },
+        {
+          "text": "Ga",
+          "confidence": 0.9698
+        },
+        {
+          "text": "filled",
+          "confidence": 0.968
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9699
+        },
+        {
+          "text": "LL",
+          "confidence": 0.956
+        },
+        {
+          "text": "Support",
+          "confidence": 0.9635
+        },
+        {
+          "text": "Break",
+          "confidence": 0.9655
+        },
+        {
+          "text": "LL",
+          "confidence": 0.9667
+        },
+        {
+          "text": "Identify the overall downtrend (lower highs and lower lows).",
+          "confidence": 0.9401
+        },
+        {
+          "text": "Move Down",
+          "confidence": 0.9685
+        },
+        {
+          "text": "Watch for a double top and neckline.",
+          "confidence": 0.944
+        },
+        {
+          "text": "Look for a break and move down (confirmation).",
+          "confidence": 0.9662
+        },
+        {
+          "text": "Notice the gap and how price later fills it.",
+          "confidence": 0.9671
+        },
+        {
+          "text": "Look for a retest at support turned resistance (LH).",
+          "confidence": 0.9617
+        },
+        {
+          "text": "After the break, look for continuation to the downside.",
+          "confidence": 0.968
+        },
+        {
+          "text": "Always manage your risk.",
+          "confidence": 0.9647
+        },
+        {
+          "text": "“Trade the",
+          "confidence": 0.8414
+        },
+        {
+          "text": "~ MARKET",
+          "confidence": 0.8397
+        },
+        {
+          "text": "not the emouon.",
+          "confidence": 0.901
+        },
+        {
+          "text": "LEARN | ANALYSE | TRADE | GROW",
+          "confidence": 0.9627
+        },
+        {
+          "text": "| OF DISCIPLINE | ill FREEDOM",
+          "confidence": 0.8075
+        },
+        {
+          "text": "SMALL STEPS | BIGGER RESULTS",
+          "confidence": 0.9617
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,234 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:30:37.061292+00:00",
+  "language": "en",
+  "language_probability": 0.9998316764831543,
+  "duration": 94.1013125,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.56,
+      "text": "This metal predicted the 08 crash three months before it happened.",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 4.56,
+      "end": 8.24,
+      "text": "And nobody's picking up on the fact that it's happening again right now.",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 8.24,
+      "end": 13.36,
+      "text": "One AI data center requires 50,000 tons of copper.",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 13.36,
+      "end": 18.24,
+      "text": "And every EV uses four times the amount of copper of a regular car.",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 18.24,
+      "end": 20.88,
+      "text": "The entire global power grid runs on copper.",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 20.88,
+      "end": 25.92,
+      "text": "So much so that the US government declared it vital to national security just last year.",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 25.92,
+      "end": 26.88,
+      "text": "And here's the funny thing.",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 26.88,
+      "end": 31.0,
+      "text": "No central bank buys copper, and no one holds copper as a safe haven.",
+      "avg_logprob": -0.191,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 31.0,
+      "end": 34.12,
+      "text": "Copper moves for one reason and one reason only.",
+      "avg_logprob": -0.191,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 34.12,
+      "end": 35.58,
+      "text": "People use it to build stuff.",
+      "avg_logprob": -0.191,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 35.58,
+      "end": 40.84,
+      "text": "Copper is such a great indicator that Wall Street calls it Dr. Copper, because as the",
+      "avg_logprob": -0.191,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 40.84,
+      "end": 43.44,
+      "text": "joke goes, it has a PhD in economics.",
+      "avg_logprob": -0.191,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 43.44,
+      "end": 45.68,
+      "text": "Copper falls before GDP turns negative.",
+      "avg_logprob": -0.191,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 45.68,
+      "end": 49.24,
+      "text": "In 2008, copper peaked at 408 in July.",
+      "avg_logprob": -0.191,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 49.24,
+      "end": 51.96,
+      "text": "Crude also hit 147 in the same month.",
+      "avg_logprob": -0.191,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 51.96,
+      "end": 56.28,
+      "text": "And of course, Lehman Brothers collapsed in September of 2008.",
+      "avg_logprob": -0.191,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 56.28,
+      "end": 57.68,
+      "text": "Welcome to the financial crisis.",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 57.68,
+      "end": 60.28,
+      "text": "Every single time, three months before GDP,",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 60.28,
+      "end": 61.32,
+      "text": "you'll see copper fall.",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 61.32,
+      "end": 62.88,
+      "text": "Copper is even better than the Fed.",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 62.88,
+      "end": 67.88,
+      "text": "And right now, copper has fallen 17% from its January peak.",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 68.44,
+      "end": 71.56,
+      "text": "Last week alone, it dropped 6.7%.",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 71.56,
+      "end": 75.48,
+      "text": "That's copper's steepest weekly loss in nearly a year.",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 75.48,
+      "end": 78.78,
+      "text": "When energy costs run hot and they damage growth,",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 78.78,
+      "end": 81.44,
+      "text": "we will see that peak and decline in copper",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 81.44,
+      "end": 83.08,
+      "text": "well before a GDP print.",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 83.08,
+      "end": 85.28,
+      "text": "So just remember what copper is doing right now.",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 85.28,
+      "end": 86.8,
+      "text": "Dr. Copper doesn't miss.",
+      "avg_logprob": -0.169,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 86.8,
+      "end": 88.56,
+      "text": "If you wanna see my full metals framework,",
+      "avg_logprob": -0.169,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 88.56,
+      "end": 90.36,
+      "text": "including copper, gold, and silver,",
+      "avg_logprob": -0.169,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 90.36,
+      "end": 92.06,
+      "text": "and all the signals we're watching,",
+      "avg_logprob": -0.169,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 92.06,
+      "end": 94.76,
+      "text": "just comment letter below and I'll send you the link.",
+      "avg_logprob": -0.169,
+      "no_speech_prob": 0.002
+    }
+  ]
+}

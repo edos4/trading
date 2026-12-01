@@ -1,0 +1,68 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+—
+-
+|
+
+[2.83s frame 01-0002.83s.jpg]
+Beg
+|
+f
+|
+|
+
+[5.66s frame 02-0005.66s.jpg]
+Beginner trader
+.
+(4
+
+[8.49s frame 03-0008.49s.jpg]
+g
+N
+|
+
+[11.32s frame 04-0011.32s.jpg]
+|
+Professional Trader
+Ko
+Ut —
+\
+| |
+Wait for confirmation
+}
+
+[14.15s frame 05-0014.15s.jpg]
+|
+Professional Trader
+Liquidity sweep
+|
+— —-—
+|
+Wait for
+}
+
+[16.99s frame 06-0016.99s.jpg]
+Professional Trader
+Liquidity sweep
+Ut
+i
+|
+|
+u
+Pull back fail
+=
+All beginner trap
+|
+
+[19.82s frame 07-0019.82s.jpg]
+Professional Trader
+Liquidity sweep
+Bre a
+Stoploss
+ly
+Sell
+Pull
+|
+All beginner trap
+Target 6 T. rget (oF

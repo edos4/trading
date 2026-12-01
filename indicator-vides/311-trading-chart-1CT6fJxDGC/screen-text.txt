@@ -1,0 +1,98 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+TRADING
+TRELINE HERE
+
+[3.64s frame 01-0003.64s.jpg]
+TRADING
+
+[7.27s frame 02-0007.27s.jpg]
+UU
+ndicators
+Gf Alert <q Replay
+Indicators, Metrics & Strategies
+Q Demal
+if
+FAVORITES
+LW Favorites
+W Average Directional Index
+My scripts
+Volume Buy and Sell Mor
+Technicals
+W Linear Regression
+dH] Financials
+TECHNICALS
+[| Community Scripts
+Detrended Price Oscillator
+Directional Movement Index
+Divergence Indicator
+Donchian Channels
+Double EMA
+Dark Cloud Cover - Bearish
+Doji
+Star - Bearish
+AN
+Doji Star - Bullish
+Downside Tasuki Gap - Bearish
+tegy Tester
+Trading Panel
+
+[10.91s frame 03-0010.91s.jpg]
+Alert Replay
+rics & Strategies
+TECHNICALS
+Supertrend
+Supertrend Strategy
+COMMUNITY SCRIPTS
+SuperTrend
+its
+SuperTrend
+SuperTrend
+Supertrend V1.0 - Buy or Sell Signal
+SuperTrend STRATEGY
+EXPLORER / SCREENER
+Moving Averages
+SuperTrend ATR + RSI
+supertrend MTF
+Supertrend V1.0 - Buy or Sell Signal
+Supertrend - Ladder ATR (&)
+Panel
+
+[14.54s frame 04-0014.54s.jpg]
+ad
+9.47 C1317.25 +7.09 (+0.54%)
+Gay
+TRADING
+DEMA
+Style
+Visibility
+Timeframe Chart
+Gaps
+Length
+200
+Source
+close
+Vv
+Ok
+Defaults
+11
+12
+LTO
+10x
+D DI
+Dll
+
+[18.18s frame 05-0018.18s.jpg]
+TRADING
+TRELINE HERE
+
+[21.81s frame 06-0021.81s.jpg]
+TRADING
+TRELINE HERE
+i
+
+[25.45s frame 07-0025.45s.jpg]
+&
+TRADING
+WERE

@@ -1,0 +1,24 @@
+{
+  "index": 378,
+  "creator": "Arthur Feyman",
+  "url": "https://www.facebook.com/share/r/1AyB8o3i9Y/",
+  "group": "9:15 AM (17)",
+  "directory": "378-arthur-feyman-1AyB8o3i9Y",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:18:16.123733+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 3744944,
+    "sha256": "15db00652c9ce6bfcee719086e7a78b44c24cf574114ec00ada886957b688c97",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:18:47.467055+00:00"
+  },
+  "title": "11K views · 167 reactions | How to Trade Previous Day POC #trader #volumetrading #smartmoney | Arthur Feyman",
+  "video_id": "1890999811879841",
+  "duration": 27.446,
+  "resolved_url": "https://m.facebook.com/watch/?v=1890999811879841&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.338385+00:00",
+  "review_method": "manual review of the complete saved transcript and caption, original sampled frames and legible on-screen labels; no trading rules inferred from music"
+}

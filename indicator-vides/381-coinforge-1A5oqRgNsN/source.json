@@ -1,0 +1,24 @@
+{
+  "index": 381,
+  "creator": "CoinForge",
+  "url": "https://www.facebook.com/share/r/1A5oqRgNsN/",
+  "group": "9:15 AM (17)",
+  "directory": "381-coinforge-1A5oqRgNsN",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:18:22.652565+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 3523999,
+    "sha256": "855a4d7bf743a01d1125a576286f7bde3e61698425b5ddcba5e9db2e45e421dd",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:18:26.857424+00:00"
+  },
+  "title": "262K views · 2K reactions | Pro trader ranks trading strategies honestly | CoinForge",
+  "video_id": "1370123251870408",
+  "duration": 30.811,
+  "resolved_url": "https://m.facebook.com/watch/?v=1370123251870408&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.339174+00:00",
+  "review_method": "manual review of the complete saved transcript and caption, original sampled frames and legible on-screen labels; promotional claims distinguished from demonstrated rules"
+}

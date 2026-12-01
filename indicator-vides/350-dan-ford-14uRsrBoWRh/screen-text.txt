@@ -1,0 +1,62 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+Wy
+ra
+ow build leg t
+through
+—
+—
+<
+
+[1.74s frame 01-0001.74s.jpg]
+jat
+le
+carry
+gh li
+ON
+=
+|
+‘
+
+[3.47s frame 02-0003.47s.jpg]
+ey
+te
+SIC
+AMO
+i
+myn
+a:
+a)
+
+[5.21s frame 03-0005.21s.jpg]
+OH Lun
+ges
+\
+Te
+
+[6.94s frame 04-0006.94s.jpg]
+unges (L)
+Mo
+
+[8.68s frame 05-0008.68s.jpg]
+OH Lun
+(R)
+Te
+|
+tu, | WA
+
+[10.41s frame 06-0010.41s.jpg]
+OH Lu
+(R)
+Te
+ry
+*#
+4
+
+[12.15s frame 07-0012.15s.jpg]
+OH Lu
+s (R)
+M19
+a
+—

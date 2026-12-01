@@ -1,0 +1,24 @@
+{
+  "index": 34,
+  "creator": "The Trading Apprentice",
+  "url": "https://www.facebook.com/share/v/19gTYpeiaK/",
+  "group": "8:38 AM (5)",
+  "directory": "034-the-trading-apprentice-19gTYpeiaK",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T12:55:34.437229+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 3657496,
+    "sha256": "d229832cacf60b6723c38e0f099b38211972d7d0ea07763c7b0dbdda6b7451a3",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T12:56:17.514520+00:00"
+  },
+  "title": "116K views · 17K reactions | This took me 14 years to master. But I’ll share it with you in under 60 seconds. This is the strategy behind my world record payout. | The Trading Apprentice",
+  "video_id": "879811841489631",
+  "duration": 91.95,
+  "resolved_url": "https://m.facebook.com/watch/?v=879811841489631&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.241547+00:00",
+  "review_method": "manual synthesis of the complete machine transcript and timestamped screen-text observations"
+}

@@ -1,0 +1,545 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "> If Bullish, buy BELOW",
+          "confidence": 0.8738
+        },
+        {
+          "text": "the hourly open using",
+          "confidence": 0.9657
+        },
+        {
+          "text": "the 15/5 minute.",
+          "confidence": 0.966
+        },
+        {
+          "text": "=> If Bullish, buy BELOW the hourly open",
+          "confidence": 0.9111
+        },
+        {
+          "text": "using the 15/5 minute.",
+          "confidence": 0.9654
+        },
+        {
+          "text": "Hourly",
+          "confidence": 0.9657
+        },
+        {
+          "text": "|",
+          "confidence": 0.7998
+        },
+        {
+          "text": "|",
+          "confidence": 0.9546
+        },
+        {
+          "text": "|",
+          "confidence": 0.9376
+        },
+        {
+          "text": "|",
+          "confidence": 0.9415
+        },
+        {
+          "text": "\\u",
+          "confidence": 0.5905
+        },
+        {
+          "text": "t",
+          "confidence": 0.7597
+        },
+        {
+          "text": "|",
+          "confidence": 0.7165
+        },
+        {
+          "text": "FX SMC",
+          "confidence": 0.9522
+        },
+        {
+          "text": "MASTER",
+          "confidence": 0.9674
+        }
+      ]
+    },
+    {
+      "seconds": 0.7,
+      "frame": "01-0000.70s.jpg",
+      "lines": [
+        {
+          "text": "> If Bullish, buy BELOW",
+          "confidence": 0.8738
+        },
+        {
+          "text": "the hourly open using",
+          "confidence": 0.9657
+        },
+        {
+          "text": "the 15/5 minute.",
+          "confidence": 0.966
+        },
+        {
+          "text": "=> If Bullish, buy BELOW the hourly open",
+          "confidence": 0.9111
+        },
+        {
+          "text": "using the 15/5 minute.",
+          "confidence": 0.9654
+        },
+        {
+          "text": "Hourly",
+          "confidence": 0.9657
+        },
+        {
+          "text": "|",
+          "confidence": 0.7998
+        },
+        {
+          "text": "|",
+          "confidence": 0.9546
+        },
+        {
+          "text": "|",
+          "confidence": 0.9376
+        },
+        {
+          "text": "|",
+          "confidence": 0.9415
+        },
+        {
+          "text": "\\u",
+          "confidence": 0.5905
+        },
+        {
+          "text": "t",
+          "confidence": 0.7597
+        },
+        {
+          "text": "|",
+          "confidence": 0.7165
+        },
+        {
+          "text": "FX SMC",
+          "confidence": 0.9522
+        },
+        {
+          "text": "MASTER",
+          "confidence": 0.9674
+        }
+      ]
+    },
+    {
+      "seconds": 1.4,
+      "frame": "02-0001.40s.jpg",
+      "lines": [
+        {
+          "text": "> If Bullish, buy BELOW",
+          "confidence": 0.8984
+        },
+        {
+          "text": "the hourly open using",
+          "confidence": 0.9658
+        },
+        {
+          "text": "the 15/5 minute.",
+          "confidence": 0.9636
+        },
+        {
+          "text": "If Bullish, buy BELOW the hourly open",
+          "confidence": 0.9534
+        },
+        {
+          "text": "using the 15/5 minute.",
+          "confidence": 0.9675
+        },
+        {
+          "text": "Hourly",
+          "confidence": 0.9653
+        },
+        {
+          "text": "|",
+          "confidence": 0.9255
+        },
+        {
+          "text": "Candle",
+          "confidence": 0.6364
+        },
+        {
+          "text": "|",
+          "confidence": 0.9564
+        },
+        {
+          "text": "|",
+          "confidence": 0.9421
+        },
+        {
+          "text": "|",
+          "confidence": 0.7038
+        },
+        {
+          "text": "q",
+          "confidence": 0.8133
+        },
+        {
+          "text": "Fa",
+          "confidence": 0.6299
+        },
+        {
+          "text": "|",
+          "confidence": 0.9378
+        },
+        {
+          "text": "“a",
+          "confidence": 0.7063
+        },
+        {
+          "text": "FX SMC",
+          "confidence": 0.96
+        },
+        {
+          "text": "MASTER",
+          "confidence": 0.9656
+        }
+      ]
+    },
+    {
+      "seconds": 2.09,
+      "frame": "03-0002.09s.jpg",
+      "lines": [
+        {
+          "text": "> If Bullish, buy BELOW",
+          "confidence": 0.8871
+        },
+        {
+          "text": "the hourly open using",
+          "confidence": 0.9663
+        },
+        {
+          "text": "the 15/5 minute.",
+          "confidence": 0.9611
+        },
+        {
+          "text": "If Bullish, buy BELOW the hourly open",
+          "confidence": 0.9574
+        },
+        {
+          "text": "using the 15/5 minute.",
+          "confidence": 0.966
+        },
+        {
+          "text": "Hourly",
+          "confidence": 0.9648
+        },
+        {
+          "text": "Candle",
+          "confidence": 0.6006
+        },
+        {
+          "text": "|",
+          "confidence": 0.931
+        },
+        {
+          "text": "|",
+          "confidence": 0.9557
+        },
+        {
+          "text": "|",
+          "confidence": 0.9345
+        },
+        {
+          "text": "|",
+          "confidence": 0.7108
+        },
+        {
+          "text": "j",
+          "confidence": 0.7757
+        },
+        {
+          "text": "|",
+          "confidence": 0.8544
+        },
+        {
+          "text": "a",
+          "confidence": 0.6034
+        },
+        {
+          "text": "FX SMC",
+          "confidence": 0.9598
+        },
+        {
+          "text": "MASTER",
+          "confidence": 0.9669
+        }
+      ]
+    },
+    {
+      "seconds": 2.79,
+      "frame": "04-0002.79s.jpg",
+      "lines": [
+        {
+          "text": "> If Bullish, buy BELOW",
+          "confidence": 0.8871
+        },
+        {
+          "text": "the hourly open using",
+          "confidence": 0.9663
+        },
+        {
+          "text": "the 15/5 minute.",
+          "confidence": 0.9611
+        },
+        {
+          "text": "If Bullish, buy BELOW the hourly open",
+          "confidence": 0.9574
+        },
+        {
+          "text": "using the 15/5 minute.",
+          "confidence": 0.966
+        },
+        {
+          "text": "Hourly",
+          "confidence": 0.9648
+        },
+        {
+          "text": "Candle",
+          "confidence": 0.6006
+        },
+        {
+          "text": "|",
+          "confidence": 0.931
+        },
+        {
+          "text": "|",
+          "confidence": 0.9557
+        },
+        {
+          "text": "|",
+          "confidence": 0.9345
+        },
+        {
+          "text": "|",
+          "confidence": 0.7108
+        },
+        {
+          "text": "j",
+          "confidence": 0.7757
+        },
+        {
+          "text": "|",
+          "confidence": 0.8544
+        },
+        {
+          "text": "a",
+          "confidence": 0.6034
+        },
+        {
+          "text": "FX SMC",
+          "confidence": 0.9598
+        },
+        {
+          "text": "MASTER",
+          "confidence": 0.9669
+        }
+      ]
+    },
+    {
+      "seconds": 3.49,
+      "frame": "05-0003.49s.jpg",
+      "lines": [
+        {
+          "text": "> If Bullish, buy BELOW",
+          "confidence": 0.8908
+        },
+        {
+          "text": "the hourly open using",
+          "confidence": 0.9652
+        },
+        {
+          "text": "the 15/5 minute.",
+          "confidence": 0.9632
+        },
+        {
+          "text": "=> If Bullish, buy BELOW the hourly open",
+          "confidence": 0.9093
+        },
+        {
+          "text": "using the 15/5 minute.",
+          "confidence": 0.9665
+        },
+        {
+          "text": "Hourly",
+          "confidence": 0.965
+        },
+        {
+          "text": "Candle",
+          "confidence": 0.966
+        },
+        {
+          "text": "|",
+          "confidence": 0.9213
+        },
+        {
+          "text": "|",
+          "confidence": 0.7895
+        },
+        {
+          "text": "|",
+          "confidence": 0.9447
+        },
+        {
+          "text": "|",
+          "confidence": 0.7741
+        },
+        {
+          "text": "Fa",
+          "confidence": 0.6638
+        },
+        {
+          "text": "|",
+          "confidence": 0.9621
+        },
+        {
+          "text": "FX SMC",
+          "confidence": 0.957
+        },
+        {
+          "text": "MASTER",
+          "confidence": 0.9647
+        }
+      ]
+    },
+    {
+      "seconds": 4.19,
+      "frame": "06-0004.19s.jpg",
+      "lines": [
+        {
+          "text": "> if Bullish, buy BELOW",
+          "confidence": 0.8545
+        },
+        {
+          "text": "the hourly open using",
+          "confidence": 0.9647
+        },
+        {
+          "text": "the 15/5 minute.",
+          "confidence": 0.9635
+        },
+        {
+          "text": "> If Bullish, buy BELOW the hourly open",
+          "confidence": 0.9067
+        },
+        {
+          "text": "using the 15/5 minute.",
+          "confidence": 0.9672
+        },
+        {
+          "text": "Hourly",
+          "confidence": 0.9683
+        },
+        {
+          "text": "Candle",
+          "confidence": 0.9612
+        },
+        {
+          "text": "\\|",
+          "confidence": 0.7043
+        },
+        {
+          "text": "|",
+          "confidence": 0.8714
+        },
+        {
+          "text": "i",
+          "confidence": 0.6967
+        },
+        {
+          "text": "RS",
+          "confidence": 0.6791
+        },
+        {
+          "text": "|",
+          "confidence": 0.8423
+        },
+        {
+          "text": "FX SMC",
+          "confidence": 0.9605
+        },
+        {
+          "text": "MASTER",
+          "confidence": 0.966
+        }
+      ]
+    },
+    {
+      "seconds": 4.88,
+      "frame": "07-0004.88s.jpg",
+      "lines": [
+        {
+          "text": "If Bullish, buy BELOW",
+          "confidence": 0.8927
+        },
+        {
+          "text": "the hourly open using",
+          "confidence": 0.9664
+        },
+        {
+          "text": "the 15/5 minute.",
+          "confidence": 0.9624
+        },
+        {
+          "text": "If Bullish, buy BELOW the hourly open",
+          "confidence": 0.9518
+        },
+        {
+          "text": "using the 15/5 minute.",
+          "confidence": 0.9679
+        },
+        {
+          "text": "Candle",
+          "confidence": 0.9634
+        },
+        {
+          "text": "Hourly",
+          "confidence": 0.9677
+        },
+        {
+          "text": "Clo:",
+          "confidence": 0.8503
+        },
+        {
+          "text": "|",
+          "confidence": 0.7837
+        },
+        {
+          "text": "|",
+          "confidence": 0.8758
+        },
+        {
+          "text": "|",
+          "confidence": 0.9434
+        },
+        {
+          "text": "|",
+          "confidence": 0.9107
+        },
+        {
+          "text": "|",
+          "confidence": 0.8002
+        },
+        {
+          "text": "FX SMC",
+          "confidence": 0.9575
+        },
+        {
+          "text": "MASTER",
+          "confidence": 0.9676
+        }
+      ]
+    }
+  ]
+}

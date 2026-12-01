@@ -1,0 +1,17 @@
+{
+  "status": "verified",
+  "reviewed_at": "2026-12-01T14:31:44+08:00",
+  "scope": "Writeup fidelity to the available local video evidence; not strategy validation or integration approval.",
+  "video_sha256": "668bb518c9f1d1e98a075cab3fc36bcfece7cc83b3c6d2e5aef1d3c1dceb1993",
+  "writeup_sha256": "db64a0218607c60ecf94bd0383e3938d37cc374f5e4338cf71b8fe02a5384477",
+  "evidence": [
+    "video.mp4",
+    "transcript.txt",
+    "frames/index.json",
+    "frames/contact-sheet.jpg",
+    "video.description",
+    "../../core/independent_experiments/exp_406_ema_panels.py"
+  ],
+  "method": "fresh chronological frames decoded from the local MP4, full video/audio decode, the page caption, the poster text and this folder’s independent Python implementation",
+  "review_notes": "The same poster remains on screen throughout 0:00–0:15. At 0:07 the lower-left entry and exit are legible together. The diagrams have no time or price axes from which to recover exact fills."
+}

@@ -1,0 +1,14 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0002.50] Delete every indicator on your chart.
+[0002.50–0005.30] I only use two, every single day.
+[0005.30–0009.50] Line 1, VWAP, the volume-weighted average price.
+[0009.50–0013.80] Every candle pulls the line toward it, but only as hard as its volume.
+[0013.80–0017.30] Price climbs on light volume, VWAP barely moves.
+[0017.30–0021.10] Same climb on heavy volume, and VWAP chases it up.
+[0021.10–0024.10] Price over VWAP, buyers are in control.
+[0024.10–0026.00] Under it, sellers are.
+[0026.00–0030.00] Line 2. The 9, the 20, and the 50 EMA.
+[0030.00–0034.00] The 9 is built off the last 9 candles. The newest counting most.
+[0034.00–0038.00] The 20 looks back 20. The 50 looks back 50.
+[0038.00–0042.00] 9 over 20? Uptrend. That's when you hunt the pullbacks.
+[0042.00–0046.00] Two lines. That's it. Everything else was just something to stare at.

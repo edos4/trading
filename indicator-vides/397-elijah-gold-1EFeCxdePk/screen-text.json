@@ -1,0 +1,293 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "410.000",
+          "confidence": 0.7486
+        },
+        {
+          "text": "TP",
+          "confidence": 0.9184
+        },
+        {
+          "text": "on",
+          "confidence": 0.6239
+        },
+        {
+          "text": "Monday Setup 21",
+          "confidence": 0.9615
+        },
+        {
+          "text": "September",
+          "confidence": 0.9681
+        },
+        {
+          "text": "STOP LOSS",
+          "confidence": 0.9028
+        },
+        {
+          "text": "7",
+          "confidence": 0.6455
+        }
+      ]
+    },
+    {
+      "seconds": 3.15,
+      "frame": "01-0003.15s.jpg",
+      "lines": [
+        {
+          "text": "410.000",
+          "confidence": 0.7556
+        },
+        {
+          "text": "7",
+          "confidence": 0.5594
+        },
+        {
+          "text": "on",
+          "confidence": 0.6542
+        },
+        {
+          "text": "Monday Setup 21",
+          "confidence": 0.9556
+        },
+        {
+          "text": "September",
+          "confidence": 0.9687
+        },
+        {
+          "text": "STOP LOSS",
+          "confidence": 0.8994
+        },
+        {
+          "text": "7",
+          "confidence": 0.6455
+        }
+      ]
+    },
+    {
+      "seconds": 6.31,
+      "frame": "02-0006.31s.jpg",
+      "lines": [
+        {
+          "text": "1",
+          "confidence": 0.5673
+        },
+        {
+          "text": "4a",
+          "confidence": 0.5536
+        },
+        {
+          "text": "on",
+          "confidence": 0.6374
+        },
+        {
+          "text": "f",
+          "confidence": 0.5681
+        },
+        {
+          "text": "y Setup 21,",
+          "confidence": 0.9462
+        },
+        {
+          "text": "150,000",
+          "confidence": 0.5658
+        },
+        {
+          "text": "September",
+          "confidence": 0.9655
+        },
+        {
+          "text": "STOP LOSS",
+          "confidence": 0.9116
+        }
+      ]
+    },
+    {
+      "seconds": 9.46,
+      "frame": "03-0009.46s.jpg",
+      "lines": [
+        {
+          "text": "1",
+          "confidence": 0.5873
+        },
+        {
+          "text": "on",
+          "confidence": 0.5739
+        },
+        {
+          "text": "f",
+          "confidence": 0.5681
+        },
+        {
+          "text": "y Setup 21,",
+          "confidence": 0.9462
+        },
+        {
+          "text": "150,000",
+          "confidence": 0.5658
+        },
+        {
+          "text": "September",
+          "confidence": 0.9655
+        },
+        {
+          "text": "STOP LOSS",
+          "confidence": 0.8967
+        }
+      ]
+    },
+    {
+      "seconds": 12.62,
+      "frame": "04-0012.62s.jpg",
+      "lines": [
+        {
+          "text": "1",
+          "confidence": 0.5673
+        },
+        {
+          "text": "4a",
+          "confidence": 0.5536
+        },
+        {
+          "text": "on",
+          "confidence": 0.5628
+        },
+        {
+          "text": "f",
+          "confidence": 0.5963
+        },
+        {
+          "text": "y Setup 21,",
+          "confidence": 0.9462
+        },
+        {
+          "text": "150,000",
+          "confidence": 0.5658
+        },
+        {
+          "text": "September",
+          "confidence": 0.967
+        },
+        {
+          "text": "STOP LOSS",
+          "confidence": 0.9116
+        }
+      ]
+    },
+    {
+      "seconds": 15.77,
+      "frame": "05-0015.77s.jpg",
+      "lines": [
+        {
+          "text": "4",
+          "confidence": 0.6385
+        },
+        {
+          "text": "4390.00",
+          "confidence": 0.582
+        },
+        {
+          "text": "on",
+          "confidence": 0.5583
+        },
+        {
+          "text": "Monday Setup 21,",
+          "confidence": 0.9659
+        },
+        {
+          "text": "150,000",
+          "confidence": 0.5658
+        },
+        {
+          "text": "September",
+          "confidence": 0.9673
+        },
+        {
+          "text": "STOP LOSS",
+          "confidence": 0.8676
+        }
+      ]
+    },
+    {
+      "seconds": 18.93,
+      "frame": "06-0018.93s.jpg",
+      "lines": [
+        {
+          "text": "1",
+          "confidence": 0.5673
+        },
+        {
+          "text": "4",
+          "confidence": 0.6385
+        },
+        {
+          "text": "4390.00",
+          "confidence": 0.582
+        },
+        {
+          "text": "on",
+          "confidence": 0.5583
+        },
+        {
+          "text": "Monday Setup 21,",
+          "confidence": 0.9659
+        },
+        {
+          "text": "150,000",
+          "confidence": 0.5658
+        },
+        {
+          "text": "September",
+          "confidence": 0.9674
+        },
+        {
+          "text": "STOP LOSS",
+          "confidence": 0.8676
+        }
+      ]
+    },
+    {
+      "seconds": 22.08,
+      "frame": "07-0022.08s.jpg",
+      "lines": [
+        {
+          "text": "1",
+          "confidence": 0.6347
+        },
+        {
+          "text": "4",
+          "confidence": 0.6815
+        },
+        {
+          "text": "on",
+          "confidence": 0.6115
+        },
+        {
+          "text": "f",
+          "confidence": 0.5963
+        },
+        {
+          "text": "y Setup 21,",
+          "confidence": 0.9463
+        },
+        {
+          "text": "150,000",
+          "confidence": 0.5658
+        },
+        {
+          "text": "September",
+          "confidence": 0.9666
+        },
+        {
+          "text": "STOP LOSS",
+          "confidence": 0.908
+        }
+      ]
+    }
+  ]
+}

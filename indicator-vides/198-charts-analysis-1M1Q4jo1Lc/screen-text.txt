@@ -1,0 +1,28 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+
+[2.94s frame 01-0002.94s.jpg]
+\
+
+[5.88s frame 02-0005.88s.jpg]
+N
+
+[8.82s frame 03-0008.82s.jpg]
+| N
+Choch
+
+[11.76s frame 04-0011.76s.jpg]
+Choch
+
+[14.70s frame 05-0014.70s.jpg]
+Bos
+Idm
+Choch
+
+[17.64s frame 06-0017.64s.jpg]
+\
+|
+
+[20.58s frame 07-0020.58s.jpg]
+hoch

@@ -1,0 +1,1233 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "The Only Smart Money",
+          "confidence": 0.9562
+        },
+        {
+          "text": "Trading Strategy You Need",
+          "confidence": 0.9638
+        },
+        {
+          "text": "to Beat the Banks",
+          "confidence": 0.9644
+        }
+      ]
+    },
+    {
+      "seconds": 13.62,
+      "frame": "01-0013.62s.jpg",
+      "lines": [
+        {
+          "text": "The Only Smart Money",
+          "confidence": 0.9607
+        },
+        {
+          "text": "Trading Strategy You Need",
+          "confidence": 0.9598
+        },
+        {
+          "text": "to Beat the Banks",
+          "confidence": 0.9651
+        }
+      ]
+    },
+    {
+      "seconds": 27.24,
+      "frame": "02-0027.24s.jpg",
+      "lines": [
+        {
+          "text": "The Only Smart Money",
+          "confidence": 0.9644
+        },
+        {
+          "text": "Trading Strategy You Need",
+          "confidence": 0.9661
+        },
+        {
+          "text": "to Beat the Banks",
+          "confidence": 0.959
+        },
+        {
+          "text": "What",
+          "confidence": 0.9328
+        },
+        {
+          "text": "o1",
+          "confidence": 0.6762
+        },
+        {
+          "text": "02",
+          "confidence": 0.9119
+        },
+        {
+          "text": "03",
+          "confidence": 0.8102
+        },
+        {
+          "text": "os",
+          "confidence": 0.8637
+        },
+        {
+          "text": "04",
+          "confidence": 0.8693
+        }
+      ]
+    },
+    {
+      "seconds": 40.87,
+      "frame": "03-0040.87s.jpg",
+      "lines": [
+        {
+          "text": "The Only Smart Money",
+          "confidence": 0.9652
+        },
+        {
+          "text": "Trading Strategy You Need",
+          "confidence": 0.9598
+        },
+        {
+          "text": "to Beat the Banks",
+          "confidence": 0.9571
+        },
+        {
+          "text": "WYCKOFF MARKET STAGES",
+          "confidence": 0.9643
+        },
+        {
+          "text": "v1. Accumulation stage",
+          "confidence": 0.9042
+        },
+        {
+          "text": "v2 it",
+          "confidence": 0.7493
+        },
+        {
+          "text": "ju",
+          "confidence": 0.5884
+        },
+        {
+          "text": "v3.",
+          "confidence": 0.8171
+        },
+        {
+          "text": "a",
+          "confidence": 0.9435
+        },
+        {
+          "text": "CHANNEL",
+          "confidence": 0.7548
+        }
+      ]
+    },
+    {
+      "seconds": 54.49,
+      "frame": "04-0054.49s.jpg",
+      "lines": [
+        {
+          "text": "The Only Smart Money",
+          "confidence": 0.9651
+        },
+        {
+          "text": "Trading Strategy You Need",
+          "confidence": 0.9624
+        },
+        {
+          "text": "to the Banks",
+          "confidence": 0.9677
+        },
+        {
+          "text": "=",
+          "confidence": 0.9288
+        },
+        {
+          "text": "|",
+          "confidence": 0.819
+        },
+        {
+          "text": "|",
+          "confidence": 0.5775
+        }
+      ]
+    },
+    {
+      "seconds": 68.11,
+      "frame": "05-0068.11s.jpg",
+      "lines": [
+        {
+          "text": "The Only Smart Money",
+          "confidence": 0.9658
+        },
+        {
+          "text": "Trading Strategy You Need",
+          "confidence": 0.9611
+        },
+        {
+          "text": "to Beat the Banks",
+          "confidence": 0.9585
+        }
+      ]
+    },
+    {
+      "seconds": 81.73,
+      "frame": "06-0081.73s.jpg",
+      "lines": [
+        {
+          "text": "The Only Smart Money",
+          "confidence": 0.9647
+        },
+        {
+          "text": "Trading Strategy You Need",
+          "confidence": 0.9637
+        },
+        {
+          "text": "to Beat the Banks",
+          "confidence": 0.8674
+        },
+        {
+          "text": "d i le hk",
+          "confidence": 0.679
+        },
+        {
+          "text": "|",
+          "confidence": 0.8114
+        },
+        {
+          "text": "fal a",
+          "confidence": 0.5851
+        },
+        {
+          "text": "W",
+          "confidence": 0.7307
+        },
+        {
+          "text": "Nil",
+          "confidence": 0.6147
+        },
+        {
+          "text": "sideways.",
+          "confidence": 0.9578
+        }
+      ]
+    },
+    {
+      "seconds": 95.36,
+      "frame": "07-0095.36s.jpg",
+      "lines": [
+        {
+          "text": "The Only Smart Money",
+          "confidence": 0.9648
+        },
+        {
+          "text": "Trading Strategy You Need",
+          "confidence": 0.9653
+        },
+        {
+          "text": "to Beat the Banks",
+          "confidence": 0.9546
+        },
+        {
+          "text": "| i |",
+          "confidence": 0.7474
+        },
+        {
+          "text": "W\\,",
+          "confidence": 0.5612
+        },
+        {
+          "text": "new higher",
+          "confidence": 0.9632
+        }
+      ]
+    },
+    {
+      "seconds": 108.98,
+      "frame": "08-0108.98s.jpg",
+      "lines": [
+        {
+          "text": "The Only Smart Money",
+          "confidence": 0.963
+        },
+        {
+          "text": "Trading Strategy You Need",
+          "confidence": 0.9644
+        },
+        {
+          "text": "to Beat the Banks",
+          "confidence": 0.9116
+        },
+        {
+          "text": "d le",
+          "confidence": 0.7584
+        },
+        {
+          "text": "Ly",
+          "confidence": 0.6175
+        },
+        {
+          "text": "hase.",
+          "confidence": 0.7028
+        }
+      ]
+    },
+    {
+      "seconds": 122.6,
+      "frame": "09-0122.60s.jpg",
+      "lines": [
+        {
+          "text": "The Only Smart Money",
+          "confidence": 0.9623
+        },
+        {
+          "text": "Trading Strategy You Need",
+          "confidence": 0.9575
+        },
+        {
+          "text": "to Beat the Banks",
+          "confidence": 0.9586
+        },
+        {
+          "text": "dil’",
+          "confidence": 0.6773
+        },
+        {
+          "text": "STABE",
+          "confidence": 0.7952
+        },
+        {
+          "text": "al",
+          "confidence": 0.5533
+        },
+        {
+          "text": "own",
+          "confidence": 0.6231
+        },
+        {
+          "text": "WAL",
+          "confidence": 0.5602
+        },
+        {
+          "text": "‘higher",
+          "confidence": 0.8595
+        }
+      ]
+    },
+    {
+      "seconds": 136.22,
+      "frame": "10-0136.22s.jpg",
+      "lines": [
+        {
+          "text": "The Only Smart Money",
+          "confidence": 0.9595
+        },
+        {
+          "text": "Trading Strategy You Need",
+          "confidence": 0.9631
+        },
+        {
+          "text": "to Beat the Banks",
+          "confidence": 0.9136
+        },
+        {
+          "text": "Ji",
+          "confidence": 0.6499
+        },
+        {
+          "text": "STAG",
+          "confidence": 0.8411
+        },
+        {
+          "text": "accumulation",
+          "confidence": 0.9641
+        }
+      ]
+    },
+    {
+      "seconds": 149.85,
+      "frame": "11-0149.85s.jpg",
+      "lines": [
+        {
+          "text": "The Only Smart Money",
+          "confidence": 0.9657
+        },
+        {
+          "text": "Trading Strategy You Need",
+          "confidence": 0.9636
+        },
+        {
+          "text": "to Beat the Banks",
+          "confidence": 0.9615
+        },
+        {
+          "text": "ft",
+          "confidence": 0.7905
+        },
+        {
+          "text": "ff",
+          "confidence": 0.68
+        },
+        {
+          "text": "\\",
+          "confidence": 0.9162
+        },
+        {
+          "text": "often",
+          "confidence": 0.9552
+        }
+      ]
+    },
+    {
+      "seconds": 163.47,
+      "frame": "12-0163.47s.jpg",
+      "lines": [
+        {
+          "text": "The Only Smart Money",
+          "confidence": 0.9649
+        },
+        {
+          "text": "Trading Strategy You Need",
+          "confidence": 0.959
+        },
+        {
+          "text": "to Beat the Banks",
+          "confidence": 0.9654
+        },
+        {
+          "text": "ft",
+          "confidence": 0.6779
+        },
+        {
+          "text": "ff",
+          "confidence": 0.7302
+        },
+        {
+          "text": "Nts,",
+          "confidence": 0.5608
+        },
+        {
+          "text": "Ky",
+          "confidence": 0.6232
+        },
+        {
+          "text": "\\",
+          "confidence": 0.9088
+        },
+        {
+          "text": "This manipulation",
+          "confidence": 0.9603
+        }
+      ]
+    },
+    {
+      "seconds": 177.09,
+      "frame": "13-0177.09s.jpg",
+      "lines": [
+        {
+          "text": "The Only Smart Money",
+          "confidence": 0.9601
+        },
+        {
+          "text": "Trading Strategy You Need",
+          "confidence": 0.9654
+        },
+        {
+          "text": "to Beat the Banks",
+          "confidence": 0.9634
+        },
+        {
+          "text": "ft",
+          "confidence": 0.8836
+        },
+        {
+          "text": "it",
+          "confidence": 0.6499
+        },
+        {
+          "text": "thn,",
+          "confidence": 0.564
+        },
+        {
+          "text": "hy",
+          "confidence": 0.6427
+        },
+        {
+          "text": "however, the",
+          "confidence": 0.9647
+        }
+      ]
+    },
+    {
+      "seconds": 190.71,
+      "frame": "14-0190.71s.jpg",
+      "lines": [
+        {
+          "text": "The Only Smart Money",
+          "confidence": 0.9646
+        },
+        {
+          "text": "Trading Strategy You Need",
+          "confidence": 0.9652
+        },
+        {
+          "text": "to Beat the Banks",
+          "confidence": 0.9649
+        },
+        {
+          "text": "ft",
+          "confidence": 0.71
+        },
+        {
+          "text": "iy",
+          "confidence": 0.7172
+        },
+        {
+          "text": "if",
+          "confidence": 0.7331
+        },
+        {
+          "text": "[",
+          "confidence": 0.6512
+        },
+        {
+          "text": "traders",
+          "confidence": 0.9675
+        }
+      ]
+    },
+    {
+      "seconds": 204.34,
+      "frame": "15-0204.34s.jpg",
+      "lines": [
+        {
+          "text": "The Only Smart Money",
+          "confidence": 0.9643
+        },
+        {
+          "text": "Trading Strategy You Need",
+          "confidence": 0.963
+        },
+        {
+          "text": "to Beat the Banks",
+          "confidence": 0.9643
+        },
+        {
+          "text": "effectively he",
+          "confidence": 0.7639
+        },
+        {
+          "text": "Wy",
+          "confidence": 0.588
+        }
+      ]
+    },
+    {
+      "seconds": 217.96,
+      "frame": "16-0217.96s.jpg",
+      "lines": [
+        {
+          "text": "The Only Smart Money",
+          "confidence": 0.9589
+        },
+        {
+          "text": "Trading Strategy You Need",
+          "confidence": 0.9633
+        },
+        {
+          "text": "to Beat the Banks",
+          "confidence": 0.9609
+        },
+        {
+          "text": "vf",
+          "confidence": 0.7019
+        },
+        {
+          "text": "inside",
+          "confidence": 0.9569
+        }
+      ]
+    },
+    {
+      "seconds": 231.58,
+      "frame": "17-0231.58s.jpg",
+      "lines": [
+        {
+          "text": "The Only Smart Money",
+          "confidence": 0.964
+        },
+        {
+          "text": "Trading Strategy You Need",
+          "confidence": 0.9644
+        },
+        {
+          "text": "to Beat the Banks",
+          "confidence": 0.9548
+        }
+      ]
+    },
+    {
+      "seconds": 245.2,
+      "frame": "18-0245.20s.jpg",
+      "lines": [
+        {
+          "text": "The Only Smart Money",
+          "confidence": 0.9622
+        },
+        {
+          "text": "Trading Strategy You Need",
+          "confidence": 0.9637
+        },
+        {
+          "text": "to Beat the Banks",
+          "confidence": 0.9594
+        },
+        {
+          "text": "1",
+          "confidence": 0.6288
+        },
+        {
+          "text": "‘il",
+          "confidence": 0.5626
+        },
+        {
+          "text": "—|",
+          "confidence": 0.5928
+        },
+        {
+          "text": "my",
+          "confidence": 0.5514
+        },
+        {
+          "text": "Set your stop",
+          "confidence": 0.964
+        }
+      ]
+    },
+    {
+      "seconds": 258.83,
+      "frame": "19-0258.83s.jpg",
+      "lines": [
+        {
+          "text": "The Only Smart Money",
+          "confidence": 0.9654
+        },
+        {
+          "text": "Trading Strategy You Need",
+          "confidence": 0.9642
+        },
+        {
+          "text": "to Beat the Banks",
+          "confidence": 0.9581
+        },
+        {
+          "text": "1",
+          "confidence": 0.6759
+        },
+        {
+          "text": "fw",
+          "confidence": 0.5845
+        },
+        {
+          "text": "1",
+          "confidence": 0.5625
+        },
+        {
+          "text": "my",
+          "confidence": 0.6889
+        },
+        {
+          "text": "the spring",
+          "confidence": 0.9617
+        }
+      ]
+    },
+    {
+      "seconds": 272.45,
+      "frame": "20-0272.45s.jpg",
+      "lines": [
+        {
+          "text": "The Only Smart Money",
+          "confidence": 0.9641
+        },
+        {
+          "text": "Trading Strategy You Need",
+          "confidence": 0.9652
+        },
+        {
+          "text": "to Beat the Banks",
+          "confidence": 0.9539
+        },
+        {
+          "text": "J | i",
+          "confidence": 0.6863
+        },
+        {
+          "text": "fi",
+          "confidence": 0.6393
+        },
+        {
+          "text": "i\"",
+          "confidence": 0.5683
+        },
+        {
+          "text": "reverses",
+          "confidence": 0.965
+        }
+      ]
+    },
+    {
+      "seconds": 286.07,
+      "frame": "21-0286.07s.jpg",
+      "lines": [
+        {
+          "text": "The Only Smart Money",
+          "confidence": 0.9659
+        },
+        {
+          "text": "Trading Strategy You Need",
+          "confidence": 0.9613
+        },
+        {
+          "text": "to Beat the Banks",
+          "confidence": 0.9653
+        },
+        {
+          "text": "fil\"",
+          "confidence": 0.6239
+        },
+        {
+          "text": "ENTRY",
+          "confidence": 0.9645
+        },
+        {
+          "text": "STOP",
+          "confidence": 0.9408
+        },
+        {
+          "text": "SPRING PA",
+          "confidence": 0.6863
+        },
+        {
+          "text": "for",
+          "confidence": 0.8558
+        }
+      ]
+    },
+    {
+      "seconds": 299.69,
+      "frame": "22-0299.69s.jpg",
+      "lines": [
+        {
+          "text": "The Only Smart Money",
+          "confidence": 0.9635
+        },
+        {
+          "text": "Trading Strategy You Need",
+          "confidence": 0.9553
+        },
+        {
+          "text": "to Beat the Banks",
+          "confidence": 0.9627
+        },
+        {
+          "text": "|",
+          "confidence": 0.6712
+        },
+        {
+          "text": "trading",
+          "confidence": 0.928
+        },
+        {
+          "text": "WITHOUT",
+          "confidence": 0.9052
+        },
+        {
+          "text": "m",
+          "confidence": 0.6993
+        }
+      ]
+    },
+    {
+      "seconds": 313.32,
+      "frame": "23-0313.32s.jpg",
+      "lines": [
+        {
+          "text": "The Only Smart Money",
+          "confidence": 0.9658
+        },
+        {
+          "text": "Trading Strategy You Need",
+          "confidence": 0.963
+        },
+        {
+          "text": "to Beat the Banks",
+          "confidence": 0.9289
+        },
+        {
+          "text": "\\",
+          "confidence": 0.5586
+        },
+        {
+          "text": "\\",
+          "confidence": 0.885
+        },
+        {
+          "text": "WTHOUT PULLBACK",
+          "confidence": 0.6324
+        },
+        {
+          "text": "\\",
+          "confidence": 0.7663
+        },
+        {
+          "text": "wad",
+          "confidence": 0.6618
+        },
+        {
+          "text": "|",
+          "confidence": 0.6551
+        }
+      ]
+    },
+    {
+      "seconds": 326.94,
+      "frame": "24-0326.94s.jpg",
+      "lines": [
+        {
+          "text": "The Only Smart Money",
+          "confidence": 0.9639
+        },
+        {
+          "text": "Trading Strategy You Need",
+          "confidence": 0.9645
+        },
+        {
+          "text": "to Beat the Banks",
+          "confidence": 0.9675
+        },
+        {
+          "text": "fa",
+          "confidence": 0.6437
+        },
+        {
+          "text": "[|",
+          "confidence": 0.6045
+        },
+        {
+          "text": "it",
+          "confidence": 0.6107
+        },
+        {
+          "text": "| |",
+          "confidence": 0.7111
+        },
+        {
+          "text": "|",
+          "confidence": 0.9224
+        },
+        {
+          "text": "occurs",
+          "confidence": 0.9596
+        }
+      ]
+    },
+    {
+      "seconds": 340.56,
+      "frame": "25-0340.56s.jpg",
+      "lines": [
+        {
+          "text": "The Only Smart Money",
+          "confidence": 0.9652
+        },
+        {
+          "text": "Trading Strategy You Need",
+          "confidence": 0.9623
+        },
+        {
+          "text": "to Beat the Banks",
+          "confidence": 0.9653
+        },
+        {
+          "text": "| y i",
+          "confidence": 0.754
+        },
+        {
+          "text": "|",
+          "confidence": 0.9147
+        },
+        {
+          "text": "iy.",
+          "confidence": 0.5731
+        },
+        {
+          "text": "inside the",
+          "confidence": 0.9625
+        }
+      ]
+    },
+    {
+      "seconds": 354.18,
+      "frame": "26-0354.18s.jpg",
+      "lines": [
+        {
+          "text": "The Only Smart Money",
+          "confidence": 0.9651
+        },
+        {
+          "text": "Trading Strategy You Need",
+          "confidence": 0.9641
+        },
+        {
+          "text": "t",
+          "confidence": 0.9313
+        },
+        {
+          "text": "Beat the Banks",
+          "confidence": 0.9619
+        },
+        {
+          "text": "|",
+          "confidence": 0.7659
+        },
+        {
+          "text": "A",
+          "confidence": 0.6048
+        },
+        {
+          "text": "Here,",
+          "confidence": 0.9647
+        },
+        {
+          "text": "\\",
+          "confidence": 0.9226
+        }
+      ]
+    },
+    {
+      "seconds": 367.81,
+      "frame": "27-0367.81s.jpg",
+      "lines": [
+        {
+          "text": "The Only Smart Money",
+          "confidence": 0.9658
+        },
+        {
+          "text": "Trading Strategy You Need",
+          "confidence": 0.9649
+        },
+        {
+          "text": "to Beat the Banks",
+          "confidence": 0.9627
+        },
+        {
+          "text": "H",
+          "confidence": 0.7032
+        },
+        {
+          "text": "|",
+          "confidence": 0.7231
+        },
+        {
+          "text": "Ih",
+          "confidence": 0.5541
+        },
+        {
+          "text": "A",
+          "confidence": 0.7011
+        },
+        {
+          "text": "example.",
+          "confidence": 0.9651
+        }
+      ]
+    },
+    {
+      "seconds": 381.43,
+      "frame": "28-0381.43s.jpg",
+      "lines": [
+        {
+          "text": "The Only Smart Money",
+          "confidence": 0.962
+        },
+        {
+          "text": "Trading Strategy You Need",
+          "confidence": 0.9652
+        },
+        {
+          "text": "to Beat the Banks",
+          "confidence": 0.958
+        },
+        {
+          "text": "|",
+          "confidence": 0.846
+        },
+        {
+          "text": "uf",
+          "confidence": 0.5511
+        },
+        {
+          "text": "|",
+          "confidence": 0.5894
+        },
+        {
+          "text": "i",
+          "confidence": 0.6763
+        },
+        {
+          "text": "i",
+          "confidence": 0.607
+        },
+        {
+          "text": "in this",
+          "confidence": 0.9661
+        },
+        {
+          "text": "I",
+          "confidence": 0.7376
+        }
+      ]
+    },
+    {
+      "seconds": 395.05,
+      "frame": "29-0395.05s.jpg",
+      "lines": [
+        {
+          "text": "The Only Smart Money",
+          "confidence": 0.9649
+        },
+        {
+          "text": "Trading Strategy You Need",
+          "confidence": 0.9649
+        },
+        {
+          "text": "to Beat the Banks",
+          "confidence": 0.9596
+        },
+        {
+          "text": "|",
+          "confidence": 0.8584
+        },
+        {
+          "text": "th",
+          "confidence": 0.5603
+        },
+        {
+          "text": "ae",
+          "confidence": 0.8023
+        },
+        {
+          "text": "a",
+          "confidence": 0.5538
+        },
+        {
+          "text": "i",
+          "confidence": 0.6546
+        },
+        {
+          "text": "breakout",
+          "confidence": 0.9691
+        }
+      ]
+    },
+    {
+      "seconds": 408.67,
+      "frame": "30-0408.67s.jpg",
+      "lines": [
+        {
+          "text": "The Only Smart Money",
+          "confidence": 0.9637
+        },
+        {
+          "text": "Trading Strategy You Need",
+          "confidence": 0.9644
+        },
+        {
+          "text": "to Beat the Banks",
+          "confidence": 0.9647
+        },
+        {
+          "text": "wl |",
+          "confidence": 0.6454
+        },
+        {
+          "text": "‘",
+          "confidence": 0.5639
+        },
+        {
+          "text": "uf",
+          "confidence": 0.5858
+        },
+        {
+          "text": "i",
+          "confidence": 0.7017
+        },
+        {
+          "text": "you're unsure",
+          "confidence": 0.9519
+        },
+        {
+          "text": "it",
+          "confidence": 0.6015
+        }
+      ]
+    },
+    {
+      "seconds": 422.3,
+      "frame": "31-0422.30s.jpg",
+      "lines": [
+        {
+          "text": "The Only Smart Money",
+          "confidence": 0.9634
+        },
+        {
+          "text": "Trading Strategy You Need",
+          "confidence": 0.9652
+        },
+        {
+          "text": "to Beat the Banks",
+          "confidence": 0.9662
+        },
+        {
+          "text": "|",
+          "confidence": 0.6814
+        },
+        {
+          "text": "|",
+          "confidence": 0.7695
+        },
+        {
+          "text": "ivil",
+          "confidence": 0.5986
+        },
+        {
+          "text": "pullback.",
+          "confidence": 0.9611
+        },
+        {
+          "text": "it",
+          "confidence": 0.5572
+        }
+      ]
+    },
+    {
+      "seconds": 435.92,
+      "frame": "32-0435.92s.jpg",
+      "lines": [
+        {
+          "text": "The Only Smart Money",
+          "confidence": 0.9643
+        },
+        {
+          "text": "Trading Strategy You Need",
+          "confidence": 0.965
+        },
+        {
+          "text": "to Beat the Banks",
+          "confidence": 0.9633
+        },
+        {
+          "text": "a!",
+          "confidence": 0.6128
+        },
+        {
+          "text": "/",
+          "confidence": 0.6713
+        },
+        {
+          "text": "through",
+          "confidence": 0.9666
+        }
+      ]
+    },
+    {
+      "seconds": 449.54,
+      "frame": "33-0449.54s.jpg",
+      "lines": [
+        {
+          "text": "The Only Smart Money",
+          "confidence": 0.9649
+        },
+        {
+          "text": "Trading Strategy You Need",
+          "confidence": 0.9647
+        },
+        {
+          "text": "to Beat the Banks",
+          "confidence": 0.963
+        },
+        {
+          "text": "a",
+          "confidence": 0.5792
+        },
+        {
+          "text": "Nj",
+          "confidence": 0.7302
+        },
+        {
+          "text": "\\\\",
+          "confidence": 0.6993
+        },
+        {
+          "text": "alt",
+          "confidence": 0.5736
+        },
+        {
+          "text": "is abundant",
+          "confidence": 0.9634
+        }
+      ]
+    },
+    {
+      "seconds": 463.16,
+      "frame": "34-0463.16s.jpg",
+      "lines": [
+        {
+          "text": "The Only Smart Money",
+          "confidence": 0.9641
+        },
+        {
+          "text": "Trading Strategy You Need",
+          "confidence": 0.9654
+        },
+        {
+          "text": "to Beat the Banks",
+          "confidence": 0.9628
+        },
+        {
+          "text": "\\\\",
+          "confidence": 0.5655
+        },
+        {
+          "text": "this strategy",
+          "confidence": 0.9646
+        }
+      ]
+    },
+    {
+      "seconds": 476.79,
+      "frame": "35-0476.79s.jpg",
+      "lines": [
+        {
+          "text": "The Only Smart Money",
+          "confidence": 0.9649
+        },
+        {
+          "text": "Trading Strategy You Need",
+          "confidence": 0.9641
+        },
+        {
+          "text": "to Beat the Banks",
+          "confidence": 0.9604
+        },
+        {
+          "text": "i",
+          "confidence": 0.5695
+        }
+      ]
+    }
+  ]
+}

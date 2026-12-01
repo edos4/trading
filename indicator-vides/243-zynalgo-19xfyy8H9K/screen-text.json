@@ -1,0 +1,337 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "oo",
+          "confidence": 0.7404
+        },
+        {
+          "text": "@Q",
+          "confidence": 0.6308
+        },
+        {
+          "text": "This Indicator Should",
+          "confidence": 0.9616
+        },
+        {
+          "text": "NOT exist...@",
+          "confidence": 0.8504
+        },
+        {
+          "text": "Indicators, metrics, and strategies",
+          "confidence": 0.9662
+        },
+        {
+          "text": "Q",
+          "confidence": 0.9309
+        },
+        {
+          "text": "PERSONAL",
+          "confidence": 0.9657
+        },
+        {
+          "text": "Na",
+          "confidence": 0.5698
+        },
+        {
+          "text": "wW Favorites",
+          "confidence": 0.8327
+        },
+        {
+          "text": "ZynAlgo Scalper Pro",
+          "confidence": 0.898
+        },
+        {
+          "text": "ie)",
+          "confidence": 0.6049
+        },
+        {
+          "text": "My scripts",
+          "confidence": 0.9666
+        },
+        {
+          "text": "Invite-only",
+          "confidence": 0.9132
+        },
+        {
+          "text": "Purchased",
+          "confidence": 0.9668
+        },
+        {
+          "text": "BUILT-IN",
+          "confidence": 0.9665
+        },
+        {
+          "text": "Technicals",
+          "confidence": 0.6611
+        },
+        {
+          "text": "dH] Fundamentals",
+          "confidence": 0.8521
+        },
+        {
+          "text": "COMMUNITY",
+          "confidence": 0.9611
+        },
+        {
+          "text": "Editors' picks",
+          "confidence": 0.9011
+        }
+      ]
+    },
+    {
+      "seconds": 1.82,
+      "frame": "01-0001.82s.jpg",
+      "lines": [
+        {
+          "text": "oo",
+          "confidence": 0.6998
+        },
+        {
+          "text": "This Indicator Should",
+          "confidence": 0.9595
+        },
+        {
+          "text": "NOT exist...@",
+          "confidence": 0.8379
+        },
+        {
+          "text": "Indicators, metrics, and strategies",
+          "confidence": 0.9657
+        },
+        {
+          "text": "Q. ZynAlgo Scalper",
+          "confidence": 0.8232
+        },
+        {
+          "text": "PERSONAL",
+          "confidence": 0.9677
+        },
+        {
+          "text": "TES",
+          "confidence": 0.9429
+        },
+        {
+          "text": "Favorites",
+          "confidence": 0.9633
+        },
+        {
+          "text": "ZynAlgo Scalper Pro",
+          "confidence": 0.9115
+        },
+        {
+          "text": "My scripts",
+          "confidence": 0.9639
+        },
+        {
+          "text": "Invite-only",
+          "confidence": 0.9164
+        },
+        {
+          "text": "Purchased",
+          "confidence": 0.9625
+        },
+        {
+          "text": "BUILT-IN",
+          "confidence": 0.9666
+        },
+        {
+          "text": "Technicals",
+          "confidence": 0.6927
+        },
+        {
+          "text": "dH] Fundamentals",
+          "confidence": 0.8679
+        },
+        {
+          "text": "COMMUNITY",
+          "confidence": 0.9611
+        },
+        {
+          "text": "Editors' picks",
+          "confidence": 0.9161
+        },
+        {
+          "text": "ail] Top",
+          "confidence": 0.5691
+        }
+      ]
+    },
+    {
+      "seconds": 3.64,
+      "frame": "02-0003.64s.jpg",
+      "lines": [
+        {
+          "text": "v4.2 [ZynAlgo}",
+          "confidence": 0.7155
+        },
+        {
+          "text": "» This Indicator",
+          "confidence": 0.7604
+        },
+        {
+          "text": "NOT exist...",
+          "confidence": 0.9295
+        }
+      ]
+    },
+    {
+      "seconds": 5.46,
+      "frame": "03-0005.46s.jpg",
+      "lines": [
+        {
+          "text": "Indicator Should",
+          "confidence": 0.9633
+        },
+        {
+          "text": "OT",
+          "confidence": 0.9489
+        },
+        {
+          "text": "|",
+          "confidence": 0.7758
+        },
+        {
+          "text": "|",
+          "confidence": 0.863
+        },
+        {
+          "text": "|",
+          "confidence": 0.6585
+        },
+        {
+          "text": "|",
+          "confidence": 0.7187
+        },
+        {
+          "text": "|",
+          "confidence": 0.8518
+        },
+        {
+          "text": "|",
+          "confidence": 0.891
+        },
+        {
+          "text": "|",
+          "confidence": 0.6401
+        },
+        {
+          "text": "|",
+          "confidence": 0.634
+        },
+        {
+          "text": "|",
+          "confidence": 0.8215
+        }
+      ]
+    },
+    {
+      "seconds": 7.29,
+      "frame": "04-0007.29s.jpg",
+      "lines": [
+        {
+          "text": "This Indicator Should",
+          "confidence": 0.9536
+        },
+        {
+          "text": "NOT",
+          "confidence": 0.9191
+        }
+      ]
+    },
+    {
+      "seconds": 9.11,
+      "frame": "05-0009.11s.jpg",
+      "lines": [
+        {
+          "text": "This Indicator Should",
+          "confidence": 0.9574
+        },
+        {
+          "text": "NOT",
+          "confidence": 0.9184
+        },
+        {
+          "text": "aa",
+          "confidence": 0.5992
+        }
+      ]
+    },
+    {
+      "seconds": 10.93,
+      "frame": "06-0010.93s.jpg",
+      "lines": [
+        {
+          "text": "This Indicator Should",
+          "confidence": 0.9561
+        },
+        {
+          "text": "NOT",
+          "confidence": 0.9237
+        },
+        {
+          "text": "|",
+          "confidence": 0.8589
+        },
+        {
+          "text": "|",
+          "confidence": 0.6285
+        },
+        {
+          "text": "|",
+          "confidence": 0.9402
+        },
+        {
+          "text": "} |",
+          "confidence": 0.8249
+        },
+        {
+          "text": "|",
+          "confidence": 0.7023
+        },
+        {
+          "text": "i",
+          "confidence": 0.5589
+        },
+        {
+          "text": "|",
+          "confidence": 0.8435
+        },
+        {
+          "text": "|",
+          "confidence": 0.7831
+        },
+        {
+          "text": "| |",
+          "confidence": 0.748
+        },
+        {
+          "text": "@ @",
+          "confidence": 0.87
+        },
+        {
+          "text": "@e",
+          "confidence": 0.6159
+        }
+      ]
+    },
+    {
+      "seconds": 12.75,
+      "frame": "07-0012.75s.jpg",
+      "lines": [
+        {
+          "text": "This Indicator Should",
+          "confidence": 0.9599
+        },
+        {
+          "text": "NOT exist...@",
+          "confidence": 0.8514
+        }
+      ]
+    }
+  ]
+}

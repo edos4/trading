@@ -1,0 +1,40 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+se ”
+
+[2.66s frame 01-0002.66s.jpg]
+Lh
+>)
+\
+\
+
+[5.32s frame 02-0005.32s.jpg]
+ment
+
+[7.98s frame 03-0007.98s.jpg]
+|
+)
+model
+d
+|
+
+[10.64s frame 04-0010.64s.jpg]
+\
+\
+Vy
+A
+=
+
+[13.30s frame 05-0013.30s.jpg]
+A €
+it will shorten
+
+[15.96s frame 06-0015.96s.jpg]
+—
+—
+~
+Ui)
+take the actio
+
+[18.62s frame 07-0018.62s.jpg]

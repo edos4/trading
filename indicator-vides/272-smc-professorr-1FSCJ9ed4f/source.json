@@ -1,0 +1,24 @@
+{
+  "index": 272,
+  "creator": "SMC Professorr",
+  "url": "https://www.facebook.com/share/r/1FSCJ9ed4f/",
+  "group": "9:08 AM (19)",
+  "directory": "272-smc-professorr-1FSCJ9ed4f",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:14:32.312464+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 1973645,
+    "sha256": "19f76b39dde5d977f0cb7b67467262a86805494b5cd72cad1b268ec87e34f7dd",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:14:37.086474+00:00"
+  },
+  "title": "Eyes got something to see, #EURUSD created a clear MSS now we are waiting to see if it'll bounce back to the POI before it takes off. Stay tuned. #forextips #forexsignals #mdass #daytrading | SMC Professorr",
+  "video_id": "923505513896814",
+  "duration": 34.22,
+  "resolved_url": "https://m.facebook.com/watch/?v=923505513896814&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.309120+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

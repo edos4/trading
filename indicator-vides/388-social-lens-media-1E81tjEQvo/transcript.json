@@ -1,0 +1,38 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:31:33.227063+00:00",
+  "language": "en",
+  "language_probability": 0.7072486877441406,
+  "duration": 14.2933125,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Fuckin' up asses every second",
+      "avg_logprob": -0.681,
+      "no_speech_prob": 0.675
+    },
+    {
+      "start": 2.0,
+      "end": 4.5,
+      "text": "Pursuit to your final message",
+      "avg_logprob": -0.681,
+      "no_speech_prob": 0.675
+    },
+    {
+      "start": 4.5,
+      "end": 6.5,
+      "text": "Mind to seek to seek death",
+      "avg_logprob": -0.681,
+      "no_speech_prob": 0.675
+    },
+    {
+      "start": 6.5,
+      "end": 9.0,
+      "text": "To both the motherfuckin' asses",
+      "avg_logprob": -0.681,
+      "no_speech_prob": 0.675
+    }
+  ]
+}

@@ -1,0 +1,489 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 5.53,
+      "frame": "01-0005.53s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.9548
+        }
+      ]
+    },
+    {
+      "seconds": 11.06,
+      "frame": "02-0011.06s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 16.59,
+      "frame": "03-0016.59s.jpg",
+      "lines": [
+        {
+          "text": "\"",
+          "confidence": 0.7787
+        },
+        {
+          "text": "FVG1",
+          "confidence": 0.8873
+        },
+        {
+          "text": "FVG2",
+          "confidence": 0.8153
+        },
+        {
+          "text": "S",
+          "confidence": 0.8036
+        },
+        {
+          "text": "ON'GEMS",
+          "confidence": 0.76
+        }
+      ]
+    },
+    {
+      "seconds": 22.12,
+      "frame": "04-0022.12s.jpg",
+      "lines": [
+        {
+          "text": "i",
+          "confidence": 0.7091
+        }
+      ]
+    },
+    {
+      "seconds": 27.65,
+      "frame": "05-0027.65s.jpg",
+      "lines": [
+        {
+          "text": "FVG1",
+          "confidence": 0.8991
+        },
+        {
+          "text": "Vy",
+          "confidence": 0.553
+        },
+        {
+          "text": "S",
+          "confidence": 0.7855
+        },
+        {
+          "text": "ON'GEMS",
+          "confidence": 0.693
+        },
+        {
+          "text": "FVG2",
+          "confidence": 0.8058
+        }
+      ]
+    },
+    {
+      "seconds": 33.18,
+      "frame": "06-0033.18s.jpg",
+      "lines": [
+        {
+          "text": "ETHUSDT © @ 4h",
+          "confidence": 0.7423
+        },
+        {
+          "text": "(jo",
+          "confidence": 0.6802
+        },
+        {
+          "text": "@ Ethereum 4h. Binance K",
+          "confidence": 0.7969
+        },
+        {
+          "text": "EMA Sniper — SpyOnGems",
+          "confidence": 0.8498
+        },
+        {
+          "text": "Aa",
+          "confidence": 0.7212
+        },
+        {
+          "text": "»",
+          "confidence": 0.738
+        },
+        {
+          "text": "SPY I",
+          "confidence": 0.8344
+        },
+        {
+          "text": "|",
+          "confidence": 0.6041
+        },
+        {
+          "text": "ll",
+          "confidence": 0.5792
+        }
+      ]
+    },
+    {
+      "seconds": 38.71,
+      "frame": "07-0038.71s.jpg",
+      "lines": [
+        {
+          "text": "ETHUSDT",
+          "confidence": 0.9104
+        },
+        {
+          "text": "©",
+          "confidence": 0.5639
+        },
+        {
+          "text": "4h",
+          "confidence": 0.9583
+        },
+        {
+          "text": "(jo",
+          "confidence": 0.6426
+        },
+        {
+          "text": "@ Ethereum / TetherUS",
+          "confidence": 0.8328
+        },
+        {
+          "text": "Aa",
+          "confidence": 0.6851
+        },
+        {
+          "text": "a",
+          "confidence": 0.7496
+        },
+        {
+          "text": "FORECASTING",
+          "confidence": 0.9664
+        },
+        {
+          "text": "L",
+          "confidence": 0.8651
+        },
+        {
+          "text": "Long position",
+          "confidence": 0.9624
+        },
+        {
+          "text": "s",
+          "confidence": 0.6819
+        },
+        {
+          "text": "Short position",
+          "confidence": 0.9681
+        },
+        {
+          "text": "Position forecast",
+          "confidence": 0.9644
+        },
+        {
+          "text": "Bars pattern",
+          "confidence": 0.9701
+        },
+        {
+          "text": "Ghost feed",
+          "confidence": 0.9644
+        },
+        {
+          "text": "D Sector",
+          "confidence": 0.8366
+        },
+        {
+          "text": "VOLUME-BASED",
+          "confidence": 0.9159
+        },
+        {
+          "text": "Anchored VWAP",
+          "confidence": 0.9195
+        },
+        {
+          "text": "Fixed range volume profile",
+          "confidence": 0.9625
+        },
+        {
+          "text": "Anchored volume profile",
+          "confidence": 0.965
+        },
+        {
+          "text": "MEASURERS",
+          "confidence": 0.9135
+        },
+        {
+          "text": "Driea ranna",
+          "confidence": 0.7823
+        }
+      ]
+    },
+    {
+      "seconds": 44.24,
+      "frame": "08-0044.24s.jpg",
+      "lines": [
+        {
+          "text": "Swing High",
+          "confidence": 0.9671
+        },
+        {
+          "text": "FVG1",
+          "confidence": 0.8903
+        },
+        {
+          "text": "FVG2",
+          "confidence": 0.7935
+        },
+        {
+          "text": "Order block",
+          "confidence": 0.9637
+        },
+        {
+          "text": "Swing Low",
+          "confidence": 0.9655
+        }
+      ]
+    },
+    {
+      "seconds": 49.77,
+      "frame": "09-0049.77s.jpg",
+      "lines": [
+        {
+          "text": "Swing High",
+          "confidence": 0.9657
+        },
+        {
+          "text": "FVG1",
+          "confidence": 0.8915
+        },
+        {
+          "text": "FVG 2",
+          "confidence": 0.9471
+        },
+        {
+          "text": "Order block",
+          "confidence": 0.9635
+        },
+        {
+          "text": "Swing Low",
+          "confidence": 0.9653
+        }
+      ]
+    },
+    {
+      "seconds": 55.31,
+      "frame": "10-0055.31s.jpg",
+      "lines": [
+        {
+          "text": "Swing High",
+          "confidence": 0.9675
+        },
+        {
+          "text": "Low",
+          "confidence": 0.968
+        },
+        {
+          "text": "Volume",
+          "confidence": 0.9616
+        },
+        {
+          "text": "FVG1",
+          "confidence": 0.8937
+        },
+        {
+          "text": "Low",
+          "confidence": 0.9661
+        },
+        {
+          "text": "Volume",
+          "confidence": 0.9657
+        },
+        {
+          "text": "FVG2",
+          "confidence": 0.8029
+        },
+        {
+          "text": "Order block",
+          "confidence": 0.9644
+        },
+        {
+          "text": "Swing Low",
+          "confidence": 0.9664
+        }
+      ]
+    },
+    {
+      "seconds": 60.84,
+      "frame": "11-0060.84s.jpg",
+      "lines": [
+        {
+          "text": "Swing High",
+          "confidence": 0.9664
+        },
+        {
+          "text": "Low",
+          "confidence": 0.9676
+        },
+        {
+          "text": "Volume",
+          "confidence": 0.9557
+        },
+        {
+          "text": "FVG1",
+          "confidence": 0.8774
+        },
+        {
+          "text": "Low",
+          "confidence": 0.966
+        },
+        {
+          "text": "Volume",
+          "confidence": 0.9665
+        },
+        {
+          "text": "FVG2",
+          "confidence": 0.7649
+        },
+        {
+          "text": "al",
+          "confidence": 0.6161
+        },
+        {
+          "text": "Order block",
+          "confidence": 0.9571
+        },
+        {
+          "text": "Swing Low",
+          "confidence": 0.9665
+        }
+      ]
+    },
+    {
+      "seconds": 66.37,
+      "frame": "12-0066.37s.jpg",
+      "lines": [
+        {
+          "text": "FVG1",
+          "confidence": 0.8976
+        },
+        {
+          "text": "FVG 2",
+          "confidence": 0.9474
+        },
+        {
+          "text": "Order block",
+          "confidence": 0.9615
+        }
+      ]
+    },
+    {
+      "seconds": 71.9,
+      "frame": "13-0071.90s.jpg",
+      "lines": [
+        {
+          "text": "FVG1",
+          "confidence": 0.894
+        },
+        {
+          "text": "FVG2",
+          "confidence": 0.8084
+        },
+        {
+          "text": "Order block",
+          "confidence": 0.964
+        }
+      ]
+    },
+    {
+      "seconds": 77.43,
+      "frame": "14-0077.43s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.9561
+        },
+        {
+          "text": "1",
+          "confidence": 0.8629
+        },
+        {
+          "text": "rder block",
+          "confidence": 0.9377
+        }
+      ]
+    },
+    {
+      "seconds": 82.96,
+      "frame": "15-0082.96s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.7248
+        },
+        {
+          "text": "rder block",
+          "confidence": 0.9453
+        }
+      ]
+    },
+    {
+      "seconds": 88.49,
+      "frame": "16-0088.49s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.9567
+        }
+      ]
+    },
+    {
+      "seconds": 94.02,
+      "frame": "17-0094.02s.jpg",
+      "lines": [
+        {
+          "text": "PDF",
+          "confidence": 0.9647
+        },
+        {
+          "text": "»",
+          "confidence": 0.8691
+        },
+        {
+          "text": "Rohit Prasad",
+          "confidence": 0.9663
+        },
+        {
+          "text": "Follow",
+          "confidence": 0.9635
+        },
+        {
+          "text": "@thetraderboy_99",
+          "confidence": 0.9271
+        }
+      ]
+    },
+    {
+      "seconds": 99.55,
+      "frame": "18-0099.55s.jpg",
+      "lines": [
+        {
+          "text": "PDF",
+          "confidence": 0.9635
+        },
+        {
+          "text": "Rohit P",
+          "confidence": 0.9015
+        },
+        {
+          "text": "@thetra",
+          "confidence": 0.9181
+        },
+        {
+          "text": "Comment \"PDF\"",
+          "confidence": 0.9512
+        }
+      ]
+    }
+  ]
+}

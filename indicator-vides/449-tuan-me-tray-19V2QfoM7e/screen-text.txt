@@ -1,0 +1,128 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+Indicators, Metrics & Strategies
+Q
+(
+-=
+NAME
+|
+O
+My scripts
+| W Average Directional Index
+|
+| Divergence for many indica
+Technicals
+Lux Algo Premium &
+ci]
+Financials
+Lux Oscillator Premium &
+Community Scripts
+Lux Statistics Premium
+Moving Average
+Invite-only scripts
+Moving Average Converger
+Rainbow Adaptive RS! [LUX
+Relative Strength Index GEE
+[LUX]
+Supertrend Channels [LUX
+Swing Highs/Lows &
+¥ Trend Direction Force
+w& UG EntryExit 5 Minute
+
+[3.35s frame 01-0003.35s.jpg]
+i
+ategies
+=
+NS
+FAVORITES
+LuxAl
+|
+| LUX]
+i
+Lux
+if
+Sup
+|
+|
+cl
+|
+4 N
+\
+Full
+
+[6.70s frame 02-0006.70s.jpg]
+| i
+i
+i
+(
+
+[10.05s frame 03-0010.05s.jpg]
+C29256.07 -1034.26 (-3.41%)
+6.76
+Superlchi [LUX]
+Inputs
+Visibility
+|
+AY
+Ee
+9
+Ten
+Kijun
+4
+|
+“y
+Senkou Span B
+.
+Displacement
+Defaults |
+Ve
+Feb
+15
+Mar
+15
+Ap
+
+[13.40s frame 04-0013.40s.jpg]
+|
+itt \
+Superlchi [LUX]
+Inputs
+Style
+Visibility
+_
+|
+Tenkan
+|
+Kijun
+=
+Senkou Span B
+Displacement
+
+[16.75s frame 05-0016.75s.jpg]
+|
+ERM
+
+[20.10s frame 06-0020.10s.jpg]
+ators) ~ | Alert
+6;
+1 TradingView 029239.20 H29239.20 L29122.58 78
+i
+|
+tt
+i
+12:00
+18:00
+06:00
+
+[23.45s frame 07-0023.45s.jpg]
+ators] ~ | Alert Replay
+1 Ashi 0.29239.20 H29239.20 L29122.58 C29166.71
+29315.79
+| |
+|
+RKET
+12:00
+18:00
+15
+06:00

@@ -1,0 +1,519 @@
+{
+  "method": "RapidOCR; sampled frames; confidence >= 0.70",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "UNSEXY BUT PRACTICAL THINGS TO",
+          "confidence": 0.9931
+        },
+        {
+          "text": "DO BEFORE YOU START DAYTRADING",
+          "confidence": 0.9974
+        },
+        {
+          "text": "WELCOME TO",
+          "confidence": 0.9676
+        },
+        {
+          "text": "GOOD",
+          "confidence": 0.9999
+        },
+        {
+          "text": "SMPLER",
+          "confidence": 0.9282
+        }
+      ]
+    },
+    {
+      "seconds": 5.64,
+      "frame": "01-0005.64s.jpg",
+      "lines": [
+        {
+          "text": "TO WORK",
+          "confidence": 0.9978
+        },
+        {
+          "text": "1",
+          "confidence": 0.9999
+        },
+        {
+          "text": "234567",
+          "confidence": 0.9981
+        }
+      ]
+    },
+    {
+      "seconds": 11.27,
+      "frame": "02-0011.27s.jpg",
+      "lines": [
+        {
+          "text": "LAST SESSION'S",
+          "confidence": 0.9889
+        },
+        {
+          "text": "1",
+          "confidence": 0.9999
+        },
+        {
+          "text": "REVIEW YESTERDAY",
+          "confidence": 0.9998
+        },
+        {
+          "text": "2",
+          "confidence": 1.0
+        },
+        {
+          "text": "j3.4.5.6.",
+          "confidence": 0.7964
+        },
+        {
+          "text": "1.",
+          "confidence": 0.7714
+        }
+      ]
+    },
+    {
+      "seconds": 16.91,
+      "frame": "03-0016.91s.jpg",
+      "lines": [
+        {
+          "text": "THEN SCAN",
+          "confidence": 0.9714
+        },
+        {
+          "text": "REVIEW YESTERDAY",
+          "confidence": 0.9998
+        },
+        {
+          "text": "2",
+          "confidence": 0.8456
+        },
+        {
+          "text": "SCAN OVERNIGHT ACTION",
+          "confidence": 0.9999
+        },
+        {
+          "text": "3.45.6.",
+          "confidence": 0.8771
+        },
+        {
+          "text": "7.",
+          "confidence": 0.9776
+        }
+      ]
+    },
+    {
+      "seconds": 22.55,
+      "frame": "04-0022.55s.jpg",
+      "lines": [
+        {
+          "text": "SIGNIFICANT",
+          "confidence": 0.9998
+        },
+        {
+          "text": "1",
+          "confidence": 0.9999
+        },
+        {
+          "text": "REVIEW YESTERDAY",
+          "confidence": 0.9998
+        },
+        {
+          "text": "2",
+          "confidence": 0.8823
+        },
+        {
+          "text": "SCAN OVERNIGHT ACTION",
+          "confidence": 0.9998
+        },
+        {
+          "text": "3.45.6.",
+          "confidence": 0.9147
+        },
+        {
+          "text": "7.",
+          "confidence": 0.9675
+        }
+      ]
+    },
+    {
+      "seconds": 28.18,
+      "frame": "05-0028.18s.jpg",
+      "lines": [
+        {
+          "text": "THESE ARE",
+          "confidence": 0.9965
+        },
+        {
+          "text": "1",
+          "confidence": 0.9999
+        },
+        {
+          "text": "REVIEW YESTERDAY",
+          "confidence": 0.9999
+        },
+        {
+          "text": "2",
+          "confidence": 0.893
+        },
+        {
+          "text": "SCAN OVERNIGHT ACTION",
+          "confidence": 0.9947
+        },
+        {
+          "text": "3.456.",
+          "confidence": 0.9206
+        },
+        {
+          "text": "MARK KEY LEVELS",
+          "confidence": 0.9494
+        },
+        {
+          "text": "7.",
+          "confidence": 0.9414
+        }
+      ]
+    },
+    {
+      "seconds": 33.82,
+      "frame": "06-0033.82s.jpg",
+      "lines": [
+        {
+          "text": "CALENDAR",
+          "confidence": 0.9999
+        },
+        {
+          "text": "1",
+          "confidence": 0.9999
+        },
+        {
+          "text": "REVIEW YESTERDAY",
+          "confidence": 0.9999
+        },
+        {
+          "text": "2",
+          "confidence": 0.8866
+        },
+        {
+          "text": "SCAN OVERNIGHT ACTION",
+          "confidence": 0.9948
+        },
+        {
+          "text": "3.45.6.",
+          "confidence": 0.9011
+        },
+        {
+          "text": "MARK KEY LEVELS",
+          "confidence": 0.9929
+        },
+        {
+          "text": "CHECK THE CALENDAR",
+          "confidence": 0.9998
+        },
+        {
+          "text": "7.",
+          "confidence": 0.9828
+        }
+      ]
+    },
+    {
+      "seconds": 39.46,
+      "frame": "07-0039.46s.jpg",
+      "lines": [
+        {
+          "text": "YOU WANT-TO KNOW",
+          "confidence": 0.9683
+        },
+        {
+          "text": "REVIEW YESTERDAY",
+          "confidence": 0.9999
+        },
+        {
+          "text": "2",
+          "confidence": 0.8951
+        },
+        {
+          "text": "SCAN OVERNIGHT ACTION",
+          "confidence": 0.9999
+        },
+        {
+          "text": "3.45.6.",
+          "confidence": 0.9008
+        },
+        {
+          "text": "MARK KEY LEVELS",
+          "confidence": 0.9718
+        },
+        {
+          "text": "CHECK THE CALENDAR",
+          "confidence": 0.9997
+        },
+        {
+          "text": "7.",
+          "confidence": 0.9637
+        }
+      ]
+    },
+    {
+      "seconds": 45.1,
+      "frame": "08-0045.10s.jpg",
+      "lines": [
+        {
+          "text": "ECONOMIC EVENTS",
+          "confidence": 0.9959
+        },
+        {
+          "text": "REVIEW YESTERDAY",
+          "confidence": 0.9999
+        },
+        {
+          "text": "2",
+          "confidence": 0.8915
+        },
+        {
+          "text": "SCAN OVERNIGHT ACTION",
+          "confidence": 0.9998
+        },
+        {
+          "text": "3.45.6.",
+          "confidence": 0.8876
+        },
+        {
+          "text": "MARK KEY LEVELS",
+          "confidence": 0.973
+        },
+        {
+          "text": "CHECK THE CALENDAR",
+          "confidence": 0.9998
+        },
+        {
+          "text": "7.",
+          "confidence": 0.973
+        }
+      ]
+    },
+    {
+      "seconds": 50.73,
+      "frame": "09-0050.73s.jpg",
+      "lines": [
+        {
+          "text": "IS IT AN UPTREND",
+          "confidence": 0.9906
+        },
+        {
+          "text": "REVIEW YESTERDAY",
+          "confidence": 0.9998
+        },
+        {
+          "text": "2",
+          "confidence": 0.8956
+        },
+        {
+          "text": "SCAN OVERNIGHT ACTION",
+          "confidence": 0.9998
+        },
+        {
+          "text": "3.456.",
+          "confidence": 0.9134
+        },
+        {
+          "text": "MARK KEY LEVELS",
+          "confidence": 0.9746
+        },
+        {
+          "text": "CHECK THE CALENDAR",
+          "confidence": 0.9998
+        },
+        {
+          "text": "WRITE YOUR TRADE PLAN",
+          "confidence": 0.9994
+        },
+        {
+          "text": "7.",
+          "confidence": 0.9785
+        }
+      ]
+    },
+    {
+      "seconds": 56.37,
+      "frame": "10-0056.37s.jpg",
+      "lines": [
+        {
+          "text": "二",
+          "confidence": 0.7998
+        },
+        {
+          "text": "IDEALLY ENTER IN",
+          "confidence": 0.9809
+        },
+        {
+          "text": "1",
+          "confidence": 0.9999
+        },
+        {
+          "text": "REVIEW YESTERDAY",
+          "confidence": 0.9998
+        },
+        {
+          "text": "2",
+          "confidence": 0.8818
+        },
+        {
+          "text": "SCAN OVERNIGHT ACTION",
+          "confidence": 0.9999
+        },
+        {
+          "text": "3.45.6.",
+          "confidence": 0.9061
+        },
+        {
+          "text": "MARK KEY LEVELS",
+          "confidence": 0.975
+        },
+        {
+          "text": "CHECK THE CALENDAR",
+          "confidence": 0.9998
+        },
+        {
+          "text": "WRITE YOUR TRADE PLAN",
+          "confidence": 0.9988
+        },
+        {
+          "text": "7.",
+          "confidence": 0.9867
+        }
+      ]
+    },
+    {
+      "seconds": 62.01,
+      "frame": "11-0062.01s.jpg",
+      "lines": [
+        {
+          "text": "IWM",
+          "confidence": 0.9777
+        },
+        {
+          "text": "A NO-TRADE RULE",
+          "confidence": 0.9856
+        },
+        {
+          "text": "REVIEW YESTERDAY",
+          "confidence": 0.9998
+        },
+        {
+          "text": "2",
+          "confidence": 0.9046
+        },
+        {
+          "text": "SCAN OVERNIGHT ACTION",
+          "confidence": 0.9998
+        },
+        {
+          "text": "3.456.",
+          "confidence": 0.9208
+        },
+        {
+          "text": "MARK KEY LEVELS",
+          "confidence": 0.9721
+        },
+        {
+          "text": "CHECK THE CALENDAR",
+          "confidence": 0.9998
+        },
+        {
+          "text": "WRITE YOUR TRADE PLAN",
+          "confidence": 0.9993
+        },
+        {
+          "text": "SET NO-TRADE RULES",
+          "confidence": 0.9997
+        },
+        {
+          "text": "7.",
+          "confidence": 0.9963
+        }
+      ]
+    },
+    {
+      "seconds": 67.64,
+      "frame": "12-0067.64s.jpg",
+      "lines": [
+        {
+          "text": "FINALLY",
+          "confidence": 0.9999
+        },
+        {
+          "text": "1",
+          "confidence": 0.9999
+        },
+        {
+          "text": "REVIEW YESTERDAY",
+          "confidence": 0.9998
+        },
+        {
+          "text": "2",
+          "confidence": 0.91
+        },
+        {
+          "text": "SCAN OVERNIGHT ACTION",
+          "confidence": 0.9999
+        },
+        {
+          "text": "3.456.",
+          "confidence": 0.93
+        },
+        {
+          "text": "MARK KEY LEVELS",
+          "confidence": 0.989
+        },
+        {
+          "text": "CHECK THE CALENDAR",
+          "confidence": 0.997
+        },
+        {
+          "text": "WRITE YOUR TRADE PLAN",
+          "confidence": 0.9981
+        },
+        {
+          "text": "SET NO-TRADE RULES",
+          "confidence": 0.9997
+        },
+        {
+          "text": "7.",
+          "confidence": 0.9947
+        },
+        {
+          "text": "RESET BEFORE TRADING",
+          "confidence": 0.9892
+        }
+      ]
+    },
+    {
+      "seconds": 73.28,
+      "frame": "13-0073.28s.jpg",
+      "lines": [
+        {
+          "text": "WANT TO BECOME",
+          "confidence": 0.9983
+        }
+      ]
+    },
+    {
+      "seconds": 78.92,
+      "frame": "14-0078.92s.jpg",
+      "lines": [
+        {
+          "text": "BREAKDOWNS",
+          "confidence": 0.9999
+        },
+        {
+          "text": "二",
+          "confidence": 0.8779
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+CONT
+
+[1.41s frame 01-0001.41s.jpg]
+CONTROL W
+
+[2.81s frame 02-0002.81s.jpg]
+CONTROL WICKS
+BUYERS
+CONTROL
+
+[4.22s frame 03-0004.22s.jpg]
+CONTROL WICKS
+|
+'_»
+BUYERS
+CONTROL
+
+[5.63s frame 04-0005.63s.jpg]
+CONTROL WICKS
+'_»
+—
+BUYERS
+SE
+CONTROL WICK
+CONT
+
+[7.04s frame 05-0007.04s.jpg]
+CONTROL WICKS
+|
+CONTROL WICK
+BUYERS
+CONTR
+SELL
+
+[8.44s frame 06-0008.44s.jpg]
+CONTROL WICKS
+|
+BUYERS
+SELLER
+CONTROL WICK
+CONTROL WICK
+
+[9.85s frame 07-0009.85s.jpg]
+CONTROL WICKS
+BUYERS
+SELLER
+|
+CONTROL WICK
+CONTROL WICK

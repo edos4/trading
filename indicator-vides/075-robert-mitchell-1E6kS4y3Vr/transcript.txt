@@ -1,0 +1,27 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0004.80] This one minute scalping strategy works every single day, and it's so stupid simple that
+[0004.80–0007.08] even a complete beginner couldn't mess it up.
+[0007.08–0010.76] I've tested it over thousands of trades and it consistently gives me winning days like
+[0010.76–0013.12] this, this, and this.
+[0013.12–0016.84] And the best part is that it takes less than 90 minutes of work per day.
+[0016.84–0017.84] Let me explain.
+[0017.84–0019.72] This is called the first candle rule.
+[0019.72–0023.68] And all you need to execute it is the first five minute candle of the day.
+[0023.68–0027.36] Each day, after the 9.30 am open, you're going to wait for the first five minute
+[0027.36–0028.68] candle to close.
+[0028.68–0033.80] And after that candle closes, you mark out the high and the low, and then you drop down
+[0033.80–0037.92] to the one minute chart and wait for the market to break one of these levels.
+[0037.92–0043.28] But we need a very specific type of behavior to confirm a break and no, it is not just
+[0043.28–0046.80] a candle closure and most certainly not just a wick.
+[0046.80–0051.00] And what we're looking for is a displacement and the pattern we use to confirm this
+[0051.00–0052.68] is a fair value gap.
+[0052.68–0054.80] Now fair value gaps are really simple.
+[0054.80–0057.72] There's just three candle patterns that are created when the market moves with
+[0057.72–0062.20] a lot of force and leaves a gap between the first and the third candle's wick.
+[0062.20–0066.60] Now once the Fair Value Gap forms, we still need to wait for our confirmation, which is
+[0066.60–0072.20] a candle digging and retesting the Fair Value Gap followed by an engulfing candle.
+[0072.20–0076.92] Once this engulfing candle closes, we enter the trade and target a fixed 3-to-1 risk
+[0076.92–0077.92] to reward.
+[0077.92–0081.08] This means that on your winning trades, you're going to make three times as much
+[0081.08–0083.52] as you lose on the losing trades.
+[0083.52–0085.52] Simple, mechanical, and repeatable.

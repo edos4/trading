@@ -1,0 +1,38 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:23:41.649326+00:00",
+  "language": "en",
+  "language_probability": 0.8367776274681091,
+  "duration": 10.6565,
+  "segments": [
+    {
+      "start": 2.29,
+      "end": 4.29,
+      "text": "My Oscar minds are streaming",
+      "avg_logprob": -0.433,
+      "no_speech_prob": 0.629
+    },
+    {
+      "start": 4.29,
+      "end": 6.29,
+      "text": "I love you so much",
+      "avg_logprob": -0.433,
+      "no_speech_prob": 0.629
+    },
+    {
+      "start": 6.29,
+      "end": 8.29,
+      "text": "That it's dripping, dripping",
+      "avg_logprob": -0.433,
+      "no_speech_prob": 0.629
+    },
+    {
+      "start": 8.29,
+      "end": 10.29,
+      "text": "Put my heart inside, I'm sorry",
+      "avg_logprob": -0.433,
+      "no_speech_prob": 0.629
+    }
+  ]
+}

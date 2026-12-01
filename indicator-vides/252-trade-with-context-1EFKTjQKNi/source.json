@@ -1,0 +1,24 @@
+{
+  "index": 252,
+  "creator": "Trade With Context",
+  "url": "https://www.facebook.com/share/r/1EFKTjQKNi/",
+  "group": "9:07 AM (16)",
+  "directory": "252-trade-with-context-1EFKTjQKNi",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:13:02.574421+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 894954,
+    "sha256": "94a806abb524a2f214925be825ea7f30b025b1e29377fcdb16745741ff19df35",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:13:07.729413+00:00"
+  },
+  "title": "64K views · 712 reactions | The setup might look similar. The context isn't. A breakout at the top of a range isn't the same as a breakout in the middle. A reversal after expansion isn't the same as a reversal at support. Location changes expectations. Expectations change decisions. More on this in my latest YouTube video. #TradingWithContext #PriceAction #DayTrading #TradingPsychology #MarketStructure | Trade With Context",
+  "video_id": "2512537889168498",
+  "duration": 28.606,
+  "resolved_url": "https://m.facebook.com/watch/?v=2512537889168498&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.303741+00:00",
+  "review_method": "manual synthesis of complete machine transcript, caption and original chart evidence"
+}

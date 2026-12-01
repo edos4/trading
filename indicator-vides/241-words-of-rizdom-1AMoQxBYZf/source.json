@@ -1,0 +1,24 @@
+{
+  "index": 241,
+  "creator": "Words of Rizdom",
+  "url": "https://www.facebook.com/share/v/1AMoQxBYZf/",
+  "group": "9:06 AM (17)",
+  "directory": "241-words-of-rizdom-1AMoQxBYZf",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:12:49.579854+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 28399851,
+    "sha256": "4d1cffacf7a7e4bb54db3bdc3d10526c4ab6b641c784f0487c0aac65b9cc0af4",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:12:59.785256+00:00"
+  },
+  "title": "50K views · 342 reactions | He Made 522% Competing Against The World’s Best Traders 🚨 Clement breaks down the process, psychology and institutional clues behind achieving world-class results and why trading better matters more than simply trading less. Full Episode Out NOW! | Words of Rizdom",
+  "video_id": "4649425052042598",
+  "duration": 102.4,
+  "resolved_url": "https://m.facebook.com/watch/?v=4649425052042598&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.300590+00:00",
+  "review_method": "manual synthesis of the complete transcript, saved caption, and original chart evidence"
+}

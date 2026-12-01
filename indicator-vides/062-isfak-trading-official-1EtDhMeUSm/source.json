@@ -1,0 +1,24 @@
+{
+  "index": 62,
+  "creator": "isfak trading official",
+  "url": "https://www.facebook.com/share/r/1EtDhMeUSm/",
+  "group": "8:42 AM (9)",
+  "directory": "062-isfak-trading-official-1EtDhMeUSm",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:00:14.368332+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 273613,
+    "sha256": "4b44846b76594a309b1ffec977951aa05066bce516017f652954f137b04d3ae2",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:00:22.567315+00:00"
+  },
+  "title": "14K views · 239 reactions | isfak trading official on Reels",
+  "video_id": "1997262517610422",
+  "duration": 15.033,
+  "resolved_url": "https://m.facebook.com/watch/?v=1997262517610422&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.249458+00:00",
+  "review_method": "manual inspection of all eight timestamped visual samples; no meaningful speech or descriptive caption was available"
+}

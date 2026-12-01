@@ -1,0 +1,237 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Millionaire Reveals Elon Musk's",
+          "confidence": 0.8707
+        },
+        {
+          "text": "5-Step Success Algorithm",
+          "confidence": 0.9461
+        },
+        {
+          "text": "Elon",
+          "confidence": 0.9596
+        },
+        {
+          "text": "Yar",
+          "confidence": 0.5582
+        },
+        {
+          "text": "2",
+          "confidence": 0.8415
+        },
+        {
+          "text": "—",
+          "confidence": 0.691
+        }
+      ]
+    },
+    {
+      "seconds": 3.39,
+      "frame": "01-0003.39s.jpg",
+      "lines": [
+        {
+          "text": "Millionaire Reveals Elon Musk's",
+          "confidence": 0.8606
+        },
+        {
+          "text": "5-Step Success Algorithm",
+          "confidence": 0.951
+        },
+        {
+          "text": "-",
+          "confidence": 0.5876
+        },
+        {
+          "text": "search",
+          "confidence": 0.6954
+        },
+        {
+          "text": "200",
+          "confidence": 0.5525
+        },
+        {
+          "text": "ure |",
+          "confidence": 0.7248
+        },
+        {
+          "text": "ome",
+          "confidence": 0.5614
+        },
+        {
+          "text": "calls",
+          "confidence": 0.9635
+        },
+        {
+          "text": "/ US Dar",
+          "confidence": 0.6164
+        },
+        {
+          "text": "11406\"",
+          "confidence": 0.5683
+        }
+      ]
+    },
+    {
+      "seconds": 6.78,
+      "frame": "02-0006.78s.jpg",
+      "lines": [
+        {
+          "text": "Millionaire Reveals Elon Musk's",
+          "confidence": 0.9068
+        },
+        {
+          "text": "»",
+          "confidence": 0.8454
+        },
+        {
+          "text": "yourrequirements",
+          "confidence": 0.9058
+        },
+        {
+          "text": "»",
+          "confidence": 0.6333
+        },
+        {
+          "text": "en",
+          "confidence": 0.6047
+        },
+        {
+          "text": "th",
+          "confidence": 0.6668
+        }
+      ]
+    },
+    {
+      "seconds": 10.16,
+      "frame": "03-0010.16s.jpg",
+      "lines": [
+        {
+          "text": "Reveals Elon Musk's",
+          "confidence": 0.8416
+        },
+        {
+          "text": "=",
+          "confidence": 0.5577
+        }
+      ]
+    },
+    {
+      "seconds": 13.55,
+      "frame": "04-0013.55s.jpg",
+      "lines": [
+        {
+          "text": "Millionaire Reveals Elon Musk's",
+          "confidence": 0.8772
+        },
+        {
+          "text": "rithm",
+          "confidence": 0.9676
+        },
+        {
+          "text": "; Alga",
+          "confidence": 0.7747
+        },
+        {
+          "text": "\\",
+          "confidence": 0.5727
+        },
+        {
+          "text": "IS",
+          "confidence": 0.9386
+        },
+        {
+          "text": "‘2",
+          "confidence": 0.6913
+        }
+      ]
+    },
+    {
+      "seconds": 16.94,
+      "frame": "05-0016.94s.jpg",
+      "lines": [
+        {
+          "text": "Millionaire Reveals Elon Musk's",
+          "confidence": 0.8556
+        },
+        {
+          "text": "5-Step Success Algorithm",
+          "confidence": 0.9496
+        },
+        {
+          "text": "=",
+          "confidence": 0.7499
+        },
+        {
+          "text": "A",
+          "confidence": 0.5657
+        },
+        {
+          "text": ")",
+          "confidence": 0.7529
+        },
+        {
+          "text": "Wa",
+          "confidence": 0.5925
+        },
+        {
+          "text": "AY",
+          "confidence": 0.6598
+        }
+      ]
+    },
+    {
+      "seconds": 20.33,
+      "frame": "06-0020.33s.jpg",
+      "lines": [
+        {
+          "text": "Millionaire Reveals Elon Musk's",
+          "confidence": 0.8733
+        },
+        {
+          "text": "5-Step Success Algorithm",
+          "confidence": 0.9462
+        },
+        {
+          "text": "~",
+          "confidence": 0.8209
+        },
+        {
+          "text": "me alm",
+          "confidence": 0.864
+        }
+      ]
+    },
+    {
+      "seconds": 23.72,
+      "frame": "07-0023.72s.jpg",
+      "lines": [
+        {
+          "text": "Millionaire Reveals Elon Musk's",
+          "confidence": 0.886
+        },
+        {
+          "text": "5-Step Success Algorithm",
+          "confidence": 0.9492
+        },
+        {
+          "text": "La",
+          "confidence": 0.6492
+        },
+        {
+          "text": "\\",
+          "confidence": 0.7211
+        },
+        {
+          "text": "‘",
+          "confidence": 0.6898
+        }
+      ]
+    }
+  ]
+}

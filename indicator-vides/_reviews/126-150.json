@@ -1,0 +1,285 @@
+[
+  {
+    "index": 126,
+    "title": "Dealer gamma as a conditional regime filter for fades versus breakouts",
+    "method": "manual reading of the complete timestamped machine transcript and saved source material",
+    "sections": {
+      "What it does": "HataTrades distinguishes long-gamma dealer hedging, which can oppose price moves, from short-gamma hedging, which can reinforce them. The source uses the gamma regime as context for deciding whether to consider fading a zone or joining a breakout; order flow supplies timing and the zone supplies location.",
+      "How to use or reproduce the lesson": "1. Obtain a timestamped estimate of dealer NET gamma for the relevant underlying and options universe. The clip does not identify a data provider or estimator.\n2. Positive estimated dealer gamma suggests that delta rebalancing may buy weakness and sell strength; negative gamma suggests the reverse.\n3. Use that regime as context for a separately defined zone and order-flow trigger.\n4. Reassess when the estimate changes rather than treating one morning label as permanent.\n5. Define risk, exit, and eligibility independently; none is specified in this short lesson.",
+      "Missing rules and limitations": "Gamma is not an up/down forecast, and positive gamma does not guarantee pinning or a successful fade. Dealer exposure is an estimate requiring inventory assumptions, expiries, strikes, and a timestamp. The clip supplies no exact setup, stop, target, or tested performance.",
+      "Primary-source clarification": "[Research hosted by Cboe](https://cdn.cboe.com/resources/education/research_publications/gammasqueezes.pdf) describes the conditional hedge mechanism: negative-gamma delta hedging can amplify moves and positive gamma can attenuate them. It also emphasizes that the strength depends on exposure magnitude and whether dealers rebalance. This supports a conditional mechanism, not the clip’s certainty about what every day must do."
+    },
+    "evidence": "The 66-second narration explains positive and negative gamma, then calls location the where, order flow the when, and gamma the why."
+  },
+  {
+    "index": 127,
+    "title": "Divergence for Many Indicators V4: three-way regular divergence plus a support spring",
+    "method": "manual reading of the complete timestamped machine transcript and saved source material",
+    "sections": {
+      "What it does": "Mind Math Money configures a multi-indicator divergence script on daily Bitcoin. It reduces the clutter by requiring three concurrent divergences, then illustrates a long where that signal coincides with repeatedly tested support, a spring/failed breakdown, and a hammer-like candle.",
+      "How to use or reproduce the lesson": "1. Search for Divergence for Many Indicators and select the intended V4/editor-selected script.\n2. Set pivot period 10, pivot source Close, divergence type Regular for this example, name display Full, and minimum divergences 3.\n3. Show divergence numbers and lines; pivot markers are optional. Enable MACD, MACD histogram, RSI, and Stochastic; disable the other listed oscillators and optional moving averages for this demonstration.\n4. Read the labels to see which three or four studies actually diverged. The source uses purple for bearish and yellow for bullish signals.\n5. For the detailed long, locate the prior repeated support, a dip beneath it and recovery, and the bullish divergence. The illustrated entry is the candle close, stop below the swing low, and target 2R just under nearby resistance; 3R is mentioned as another choice.",
+      "Missing rules and limitations": "A pivot-based label may be drawn on an earlier swing after later bars confirm it. Before reproducing the candle-close entry, establish the actual signal-availability bar, not merely its plotted location. MACD and its histogram are closely related; three labels are not three independent probability estimates. Exact oscillator inputs, script version, unconfirmed-signal settings, buffer, and size are not fully fixed."
+    },
+    "evidence": "30–208s configures the script; 218–286s interprets labels; 294–406s combines support, spring, hammer, entry, and risk."
+  },
+  {
+    "index": 128,
+    "title": "A static guide to bullish breakouts and bearish breakdown retests",
+    "method": "manual inspection of sampled original frames and the saved caption; no speech",
+    "sections": {
+      "What it does": "The ten-second image contrasts consolidation beneath resistance with a bullish breakout and later confirmation, and consolidation above support with a bearish breakdown and retest. It teaches the shape of a level break; the saved caption mainly advertises training.",
+      "How to use or reproduce the lesson": "1. Mark the upper resistance and lower support of the preceding consolidation before the move.\n2. For the bullish example, observe price breaking above resistance and later holding near it as support.\n3. For the bearish example, observe the break below support and return toward it as resistance.\n4. Treat the labeled confirmation/retest as a location concept. The image does not define a specific candle or order.\n5. Add a precise close/touch rule, invalidation, target, and sizing policy for any executable version.",
+      "Missing rules and limitations": "No timeframe, instrument, minimum range duration, breakout distance, retest tolerance, stop, or target is supplied. Both examples are clean illustrations; false breaks, missed retests, and failed role reversals remain possible. The training/broker links are promotions and add no trading rules to this file."
+    },
+    "evidence": "All sampled frames show the same How Breakouts Work graphic with resistance, consolidation, breakout, support, breakdown, and retest labels."
+  },
+  {
+    "index": 129,
+    "title": "Williams Vix Fix with stochastic confirmation and an optional order-block filter",
+    "method": "manual reading of the complete timestamped machine transcript and saved source material",
+    "sections": {
+      "What it does": "Tarzan Trading TT demonstrates CM Williams Vix Fix Finds Market Bottoms by Chris Moody, initially on four-hour Ethereum, using default Vix Fix inputs. A green volatility-extreme flash is a candidate bottom, not an immediate buy. Stochastic confirmation is added to handle repeated flashes and failed first signals.",
+      "How to use or reproduce the lesson": "1. Add the original Chris Moody bottom-focused script. The narrator prefers H4 or daily and leaves its inputs at default.\n2. Add Stochastic. Custom values are referenced but not reliably established in the reviewed source evidence.\n3. Require a green Vix Fix flash and the blue stochastic line to reach oversold.\n4. Wait for a completed bullish stochastic cross above the orange line, then use the illustrated long. Stop below the recent swing low, target 2R.\n5. The optional order-block version adds LuxAlgo Order Blocks Detector and requires the pullback to enter a block before the Vix Fix/stochastic conditions. Its stop is the block MIDLINE, with either 2R or an overhead block as objective.",
+      "Missing rules and limitations": "Do not merge the swing-low stop with the optional midpoint stop. Repeated green flashes do not reveal which will precede the final low. One continuation example verbally reverses the line-cross wording, while the main long definition consistently uses blue over orange. Exact oscillator settings, signal coincidence window, stop buffer, size, and script versions remain open.",
+      "Separate top-detection variant": "The narrator also names a modified CM Williams Vix Fix Find Market Tops and Bottoms credited to Aaron Stone. In that version the shown colors differ: green marks a candidate top and red a bottom. Its short example requires overbought stochastic followed by blue crossing below orange, a stop above the swing high, and 2R. The author says they prefer the original bottom method. Do not apply the original green-means-bottom rule to the modified color scheme, and do not treat Vix Fix as the exchange VIX itself."
+    },
+    "evidence": "63–155s original tool/H4/defaults; 165–295s repeated flashes and stochastic; 301–341s continuation; 350–473s tops-and-bottoms variation; 493–550s order-block variant."
+  },
+  {
+    "index": 130,
+    "title": "Supertrend Confluence Signals: ATR trend, volume filter, and a cross-market table",
+    "method": "manual reading of the complete timestamped machine transcript and saved source material",
+    "sections": {
+      "What it does": "The tutorial uses Supertrend Confluence Signals [AlgoAlpha] on fifteen-minute EUR/USD. It combines a trend line, volume visualization, retracement markers, and a multi-asset/timeframe table. The source calls it a complete system, but important execution and directional-confluence details are unresolved.",
+      "How to use or reproduce the lesson": "1. Baseline inputs: ATR length 10, multiplier 2.0, volume scale 4, volume TP threshold 2, retracement sensitivity .5.\n2. Favor longs with a green line and price above it, shorts with a red line and price below. The line is the illustrated stop/trailing reference.\n3. Require strong, bright volume bars in the chosen direction and avoid weak/dim bars. Diamond markers flag extreme volume in the demonstration.\n4. Configure five relevant assets and require at least three to support the intended direction across the considered timeframes; 15m, 30m and 1h are examples.\n5. Treat the retracement arrow as an entry candidate at a pullback to the line; freeze exact entry/close timing separately.",
+      "Missing rules and limitations": "The example groups bullish EUR/USD, GBP/USD, and DXY as confirmation of USD strength. That is directionally inconsistent: rising EUR/USD and GBP/USD conventionally indicate stronger quote-currency alternatives relative to USD, whereas rising DXY indicates a stronger dollar basket. A valid multi-asset filter needs explicit sign mapping. Volume brightness does not identify institutional participants. Fixed exit, sizing, and objective definitions are absent.",
+      "Alternative market settings": "Forex: ATR 8, multiplier 1.8; indices: 12/2.2; crypto: 6/1.5. These are narrated alternatives, not independently optimized results. ATR-based Supertrend already depends on changing volatility; the claim that ordinary Supertrend is simply static does not establish a unique predictive advantage."
+    },
+    "evidence": "28–93s components; 114–152s baseline; 164–248s trend and volume; 256–297s multi-asset table; 318–348s market presets."
+  },
+  {
+    "index": 131,
+    "title": "Probability Grid: historical swing distributions, three trading variants, and a probability-reading error",
+    "method": "manual reading of the complete timestamped machine transcript and saved source material",
+    "sections": {
+      "What it does": "Trade Empire introduces Probability Grid [LuxAlgo] on fifteen-minute EUR/USD. It projects a ten-by-ten grid from past swing statistics. The narration repeatedly treats extreme-zone numbers as exact reversal odds; that interpretation needs correction before its trade rules can be reproduced.",
+      "How to use or reproduce the lesson": "1. Baseline: Normalize Data on; swing length 20; maximum reversals 50; Beyond Each Cell mode; show grid and top-right dashboard.\n2. Narrated trend-pullback branch: look for an 80–90% area against an established trend, then require rejection/engulfing or volume confirmation; stop beyond the grid boundary and target next resistance/support with about 1.5R.\n3. Narrated range branch: first observe 20–30 consolidation bars, then seek an 85%+ extreme with rejection; stop beyond the zone, target opposite boundary, with midpoint partial profits offered.\n4. Narrated breakout branch: a strong-volume close past the claimed 95%+ extreme triggers continuation; stop at the prior probability zone and use a range/pattern measured move.\n5. Before implementing any branch, resolve how those percentages map to the script’s chosen probability mode.",
+      "Missing rules and limitations": "A displayed beyond-cell probability is not the chance of reversing on the next bar and not a win rate. Historical swing sampling, pivot delay, changing distributions, and small samples matter. More reversals do not automatically establish statistical significance. The narration does not fully define rejection candles, volume, measured-move multiplier, size, or how stops map to grid prices.",
+      "Primary-source correction and presets": "The [script author’s description](https://www.tradingview.com/script/9royDOd6-Probability-Grid-LuxAlgo/) says Beyond Each Cell displays the estimated mass OUTSIDE the rectangle from the last reversal to the cell. Its 9% example corresponds to 91% within that rectangle, not a 91% immediate reversal or profitable-trade probability. Within Each Cell is a different quantity; default decile cells have approximately 1% each. The video’s threshold language therefore cannot be coded literally without checking the mode. Its alternative swing-length/reversal-count presets are Forex 25/75, crypto 15/40, stocks 30/60, futures 20/50. None is independently validated here."
+    },
+    "evidence": "32–85s grid modes; 104–153s baseline; 162–288s three trade branches; 312–354s alternative settings."
+  },
+  {
+    "index": 132,
+    "title": "Waddah Attar Explosion V2: momentum above an expanding volatility threshold",
+    "method": "manual reading of the complete timestamped machine transcript and saved source material",
+    "sections": {
+      "What it does": "The lesson demonstrates Waddah Attar Explosion V2, credited to SHK, on fifteen-minute EUR/USD. A colored directional momentum histogram is compared with an explosion line and a dead-zone threshold. The actual entry is reactive at the next candle open after the four conditions align.",
+      "How to use or reproduce the lesson": "1. Baseline settings: sensitivity 120, fast MA 20, slow MA 40, Bollinger channel length 20, standard-deviation multiplier 1.8.\n2. Long: green histogram rising, crossing above the explosion line; both histogram and explosion line above the dead zone; explosion line itself rising.\n3. Short: red histogram magnitude rising above the explosion line, with the same dead-zone and rising-line conditions. Red bars rising in magnitude are bearish momentum, not a bullish signed-value increase.\n4. Enter at the next open after confirmation. The example stop is beyond the recent swing and the target 1.5R.\n5. The narration also offers histogram back below explosion as a primary exit, explosion line turning down as a secondary exit, and histogram falling into the dead zone as an emergency exit.",
+      "Missing rules and limitations": "The ordering of the 1.5R target and three indicator exits needs a declared policy. Swing lookback, buffers, size, and exact definition of rising are absent. A histogram above twice the explosion value is called especially strong, but no calibrated probability is supplied. Claims of eliminating 70% of losses and automated profits are marketing assertions without a complete audit.",
+      "Narrated alternative presets": "Forex: sensitivity 100 and BB multiplier 2.2, favoring London/New York overlap. Crypto: 180/1.5. Gold: 90/2.5. Stocks: sensitivity 120 and BB length 25, avoiding the first thirty minutes after the open. Keep these variants separate from the baseline and test them on later data; the word best does not establish optimization quality."
+    },
+    "evidence": "19–94s tool/components; 146–188s baseline; 193–282s entries and exits; 291–303s ratio; 331–396s presets."
+  },
+  {
+    "index": 133,
+    "title": "A five-indicator stack with unresolved confluence and exit rules",
+    "method": "manual reading of the complete timestamped machine transcript and saved source material",
+    "sections": {
+      "What it does": "The video lists five tools as a 2025 collection, then suggests combining trend age, zero-lag trend entries, candle-volume delta, QQE momentum, and two MACD speeds. It is a broad tool survey with an inconsistent final checklist rather than a fully specified strategy.",
+      "How to use or reproduce the lesson": "1. Trend Reversal Probability [AlgoAlpha]: observe duration histogram and percentile bands 14/50/84/98/99; the narrated reversal branch waits for probability above 90% and a color shift.\n2. Zero Lag Trend Signals [AlgoAlpha]: distinguish large direction-change arrows from smaller pullback arrows. Suggested lengths: Forex 15, stocks 20, crypto 10.\n3. Volumatic Variable Index [BigBeluga]: read cloud direction and delta; above 30% is called strong, above 50% especially strong, near/below 10% a skip. Short-side sign handling needs explicit definition.\n4. QQE MOD, credited in speech to Mihkel00: add a fresh matching momentum signal. The narration refers to a white line around 50 and colored dots; confirm those exact plots in the actual script version.\n5. Double MACD Buy Sell [Dreadblitz]: use slow 12/26 and fast 5/15 components, disable signal lines, show white/yellow columns. Both crossing zero in the same direction is the described signal; faster yellow diverging from white is an early tightening warning.",
+      "Missing rules and limitations": "The final checklist unexpectedly says Funded Algo aligned timeframes, although that is not one of the five tools just taught. No exact combined time window, stop, target, size, tightening formula, or full QQE/MACD inputs is supplied. Trend-age percentiles are not guaranteed reversal probabilities, zero lag is not foreknowledge, and candle-color delta does not prove institutional trades. Multiple correlated indicators do not create independent confirmation."
+    },
+    "evidence": "29–117s trend-reversal probability; 127–192s zero-lag; 231–311s Volumatic; 331–412s QQE and the inconsistent checklist; 438–493s double MACD/exit discussion."
+  },
+  {
+    "index": 134,
+    "title": "Linear Regression Candles plus UT Bot: a downtrend-filtered short recipe",
+    "method": "manual comparison of the full short transcript and original settings frames",
+    "sections": {
+      "What it does": "The reel combines Linear Regression Candles with UT Bot Alerts and says to restrict shorts to a downtrend. It supplies more input detail than exit detail, and one ATR value differs between spoken instruction and the visible input field.",
+      "How to use or reproduce the lesson": "1. Add Linear Regression Candles. Set signal smoothing to 7; the inspected frame also shows Simple MA enabled, Lin Reg enabled, and regression length 11.\n2. Add UT Bot Alerts. Key value is 2. The narration says ATR period 1, while inspected settings frames around 15.7–17s show 11 selected in the field. Record this conflict and verify the intended final value before implementing.\n3. The Signals from Heikin Ashi Candles option is unchecked in the shown settings.\n4. Use a sell signal only with a separately defined downward market context.\n5. The narration puts the short stop at the recent swing high; it does not give a full target or sizing rule.",
+      "Missing rules and limitations": "Do not borrow the later thirty-minute Heikin-Ashi recipe from another reel without labeling it a separate variant. This clip does not fix timeframe, instrument, trend algorithm, whether a regression-candle close is required, entry timing, stop buffer, or exit. A pair of generated overlays does not establish profitability."
+    },
+    "evidence": "8–18s names the tools and inputs; 22–27s gives the downtrend restriction and swing-high stop. Original settings frames and an extra frame at 17s were inspected."
+  },
+  {
+    "index": 135,
+    "title": "Bearish continuation after a supply reaction and a retest of the displacement origin",
+    "method": "manual inspection of sampled original diagrams and chart frames plus the saved caption; no speech",
+    "sections": {
+      "What it does": "Twin Tulips illustrates a bearish continuation model with structure breaks and an overhead order block. The later USD/JPY example combines higher-timeframe supply, a bearish change of character, a lower break, and a return toward the upper block before another decline.",
+      "How to use or reproduce the lesson": "1. Mark the higher-timeframe supply and the local bearish structure change.\n2. Identify the subsequent bearish break and the origin/order-block region of that displacement.\n3. Wait for price to return to that upper region instead of chasing the earlier large decline.\n4. The drawing shows risk above the upper area and a target at the prior lower extreme.\n5. Define the actual rejection, lower-timeframe shift, or order placement independently; the animation does not provide exact confirmation mechanics.",
+      "Missing rules and limitations": "No numeric timeframe pair, zone boundary algorithm, pivot delay, stop buffer, entry price, target ratio, or size is established. The schematic path and favorable USD/JPY chart are selected illustrations. The marked FVG in the prior upward leg is contextual; it is not sufficient evidence of a mandatory separate entry rule."
+    },
+    "evidence": "The original sampled frames progress from a continuation schematic to a USD/JPY supply/CHoCH/BOS example and its selected decline."
+  },
+  {
+    "index": 136,
+    "title": "A failed local breakout long versus a broader channel short",
+    "method": "manual inspection of sampled original frames, chart labels, and the short promotional narration",
+    "sections": {
+      "What it does": "The animation contrasts a novice local breakout long that is stopped with a later bearish setup considered in the broader down-channel. The novice risk/reward drawing has the target above entry and the stop below it; the pro drawing reverses that orientation for a short. It highlights how selecting a different structural scale and resistance location changes the trade, while using psychology/risk/strategy labels as general framing.",
+      "How to use or reproduce the lesson": "1. Mark the larger descending channel and relevant overhead resistance before selecting a local entry.\n2. Separate that context from the smaller descending trendline breakout that tempts the first long into overhead resistance.\n3. The novice illustration is explicitly marked Hit Stoploss. Preserve it as a failed example.\n4. The later pro illustration returns toward the upper area and draws a short with risk above resistance and a lower objective.\n5. Specify a confirmation and order rule separately; the favorable illustration does not itself define one.",
+      "Missing rules and limitations": "No instrument, timeframe, anchor algorithm, confirmation candle, buffer, target multiple, or sizing policy is disclosed. The clip cannot prove the second setup was knowably superior in advance. The ebook invitation at the end does not supply the missing rules and was not followed."
+    },
+    "evidence": "Original samples at 0–22.7s show the first trade and stop-out; 28.4–51.1s show the broader channel and selected later short."
+  },
+  {
+    "index": 137,
+    "title": "An F-INVEST-branded indicator montage with an unsupported 80% win-rate claim",
+    "method": "manual inspection of original sampled frames and saved caption; music-only transcript is disregarded",
+    "sections": {
+      "What it does": "The reel shows a person at a monitor, a script-selection screen, and selected trade charts with colored entry/stop/target regions, a dashboard, monetary figures, and 80% WIN RATE text. It is a product montage, not a disclosed method.",
+      "How to use or reproduce the lesson": "1. Establish the exact product/script/version before attempting to reproduce its labels.\n2. Identify what each colored region and dashboard quantity means from actual documentation; the montage does not explain them.\n3. Capture signal time, intended entry, invalidation, and targets prospectively rather than measuring a completed price path.\n4. Evaluate every generated signal, including losses and unfilled orders.\n5. Treat the shown cash figures as screenshots whose account, costs, and execution history are not established.",
+      "Missing rules and limitations": "The settings panel at 13.75s shows F-INVEST, Heikin Ashi Trend unchecked, Confirmation Bars 3, Max Shadow Ratio 0.1, SL 10, and TP1/TP2/TP3 5/10/20. Units and how those values generate prices are not explained. No complete algorithm, input set, timeframe, order policy, sample size, or independently verified ledger supports the 80% claim. Music transcription is not instructional speech. Branding and selected winning charts cannot establish institutional data or achievable net returns."
+    },
+    "evidence": "Sampled original frames show the branded presentation, indicator search, 80% headline, and selected result screens."
+  },
+  {
+    "index": 138,
+    "title": "AlphaInsider Strategy Creator: a promoted natural-language-to-automation workflow",
+    "method": "manual reading of the complete timestamped machine transcript and saved source material",
+    "sections": {
+      "What it does": "Alpha Insider advertises an agent skill that asks questions about an idea, generates strategy logic, backtests it, and creates an automation connected to a broker or existing bot. This is a description of a third-party product workflow, not an instruction that was executed in this archive task.",
+      "How to use or reproduce the lesson": "1. The demonstrated navigation is AlphaInsider API docs, then Agent Skills, then the Strategy Creator material.\n2. The proposed user supplies a trading idea and answers clarifying questions so entry, exit, data, and timing can become explicit.\n3. The system is said to produce a backtest and create an automation.\n4. The final advertised step is Auto Trade and broker connection. No account was connected and no trading skill was installed here.\n5. An independent implementation would first inspect the generated rules, data assumptions, code/version, and complete simulation results before considering any live stage.",
+      "Missing rules and limitations": "The clip contains no concrete strategy, test dataset, broker list, account result, or proof of the no-repainting/no-alert problems claim. Natural-language generation does not itself remove future-data leakage, execution errors, or changing-bar signals. The fuller walkthrough is promised externally and is not part of this downloaded file."
+    },
+    "evidence": "0–26s product claim; 27–50s docs/skill/questions/backtest/automation; 53–60s Auto Trade/broker connection; 63–69s external walkthrough invitation."
+  },
+  {
+    "index": 139,
+    "title": "A trading-journal lesson about impatience, size, and reactions to losses",
+    "method": "manual reading of the complete timestamped machine transcript and saved source material",
+    "sections": {
+      "What it does": "The speaker attributes their early losses to impatient execution, oversized positions, overtrading, and a loss of self-control after a losing trade. It is a process reflection, not evidence that the underlying strategy had positive expectancy.",
+      "How to use or reproduce the lesson": "1. Write the intended setup and allowable size before each decision.\n2. Record whether an entry followed the plan or was driven by urgency/FOMO.\n3. Record position size, number of attempts, and behavior after losses.\n4. Review rule-following and rule-breaking trades separately, without excluding valid strategy losses.\n5. Use any process changes prospectively and compare the later record. These journal steps are additional practical applications of the reflection.",
+      "Missing rules and limitations": "The source supplies no setup, entry/exit rules, validated strategy, or measured psychological intervention. The claim that external results always reveal internal state is too broad: market randomness, costs, and strategy quality also affect outcomes. A loss alone does not diagnose a personal failing."
+    },
+    "evidence": "The full 34-second reflection names impatience, lot size, overtrading, and reactions to a loss."
+  },
+  {
+    "index": 140,
+    "title": "A personal-agency motivational statement, without a trading method",
+    "method": "manual reading of the complete timestamped machine transcript and saved source material",
+    "sections": {
+      "What it does": "This very short clip uses blame-based language to claim that being broke, unprofitable, lonely, or depressed is entirely a person’s fault and therefore changeable. It supplies motivational rhetoric, not a technical or clinical explanation.",
+      "How to use or reproduce the lesson": "1. Extract the limited actionable idea: identify a controllable next behavior.\n2. For trading, that might mean keeping records, respecting a declared risk limit, or studying a specific gap in knowledge; these are added examples, not rules from the clip.\n3. Separate those actions from outcomes affected by market conditions, resources, or health.\n4. Judge progress through observable behavior rather than using a profit/loss figure as a verdict on personal worth.",
+      "Missing rules and limitations": "No chart setup, indicator, entry, stop, target, or evidence supports the sweeping blame claim. Financial hardship and mental-health conditions cannot be explained by this thirteen-second assertion. The clip does not establish that a particular action will make someone profitable."
+    },
+    "evidence": "The entire thirteen-second statement is motivational and contains no trading procedure."
+  },
+  {
+    "index": 141,
+    "title": "A proprietary signal ad filtered by chop and directional bias",
+    "method": "manual reading of the complete timestamped machine transcript and saved source material",
+    "sections": {
+      "What it does": "Grace Jia shows a proprietary indicator generating entry, stop, and take-profit levels, then says to check that the market is not choppy and that the signal aligns with the day’s bullish/bearish bias. A selected 150-point move and a seven-figure income claim are promotional examples without an auditable full record.",
+      "How to use or reproduce the lesson": "1. The displayed script is Bman Studios Buy Sell Indicator; establish its version and actual formula. Its institutional-algorithm label is not a formula.\n2. At a new signal, apply a predefined chop classification and directional-bias rule. The clip names these checks but does not define them.\n3. Record the displayed entry, stop and TP as they existed when the signal appeared.\n4. Reject signals that violate the declared checks, retaining those rejections in the record.\n5. Verify whether generated levels change before bar close or after subsequent data.",
+      "Missing rules and limitations": "The selection screen at 6.01s names Bman Studios Buy Sell Indicator. Its version, inputs, timeframe, institutional data source, chop algorithm, bias algorithm, sizing, and cost model are not provided. Displaying several winning examples does not show how often signals fail. The free checklist and access invitation were not followed."
+    },
+    "evidence": "0–18s gives the signal/chop/bias example; 19–32s selected additional signals and generated levels; 34–48s performance/access promotion."
+  },
+  {
+    "index": 142,
+    "title": "Wait for the higher-timeframe long location before searching for a lower-timeframe trigger",
+    "method": "manual reading of the complete timestamped machine transcript and saved source material",
+    "sections": {
+      "What it does": "The speaker says price is too early/far from a chosen lower long area and advocates waiting until it reaches that location, then dropping to a lower chart for entry criteria. They also describe a possible short through the interim pullback.",
+      "How to use or reproduce the lesson": "1. Mark the intended higher-level long area before price approaches.\n2. Do not declare a long merely because the broader idea is bullish when the source’s location condition has not occurred.\n3. At that area, switch to the lower chart and evaluate an explicit entry model. The clip does not teach that model.\n4. Treat a short through the pullback as a separate setup requiring its own conditions and risk. Waiting is also a valid decision; the absence of a long does not logically require a short.",
+      "Missing rules and limitations": "The location’s construction, timeframe pair, lower-timeframe confirmation, invalidation, target, and size are absent. The narration’s statement that one must short current action if longs are not eligible is an overreach. Opposite-direction trading is not automatically justified by a preferred long zone being lower."
+    },
+    "evidence": "The 24-second narration contrasts the current price with the lower entry area and mentions switching charts only after arrival."
+  },
+  {
+    "index": 143,
+    "title": "A self-revising trading-agent loop advertisement and its evaluation problem",
+    "method": "manual reading of the complete timestamped machine transcript and saved source material",
+    "sections": {
+      "What it does": "Raycfu describes a proposed system that translates an idea into code, tests five years of history, uses a critic to rewrite losing entry/exit logic, retests, and saves failed versions. It then advertises automatic live deployment with fixed risk limits. No working code, dataset, or reproducible results are shown.",
+      "How to use or reproduce the lesson": "1. Specify a strategy and preserve the original implementation/version.\n2. Evaluate it on a declared training period and record errors and trade outcomes.\n3. Let proposed revisions form new versions rather than overwriting the evidence.\n4. Use independent validation periods and a final untouched holdout; repeatedly optimizing on the same losses is not new evidence.\n5. Test execution and risk controls outside the model’s editable strategy logic before considering any deployment. These validation steps are additional implementation guidance, not demonstrated product behavior.",
+      "Missing rules and limitations": "The claims of a five-year stress test in seconds, never repeating a mistake, and risk limits an agent can never override are not established by the reel. Saving failed strategies does not prevent overfitting. Hard-coded limits also need a trusted enforcement boundary and cannot guarantee fill prices or a drawdown cap through gaps."
+    },
+    "evidence": "0–18s idea/code/backtest; 19–38s critic/rewrite/deploy/history loop; 40–47s promised external guide."
+  },
+  {
+    "index": 144,
+    "title": "Volumatic VIDYA: cloud pullback with signed candle-volume delta",
+    "method": "manual reading of the complete timestamped machine transcript and saved source material",
+    "sections": {
+      "What it does": "Trade Empire demonstrates the BigBeluga Volumatic Variable Index/VIDYA tool on fifteen-minute GBP/JPY. A cloud supplies direction, while delta compares volume assigned to bullish versus bearish candles. The final template waits for a pullback to the cloud rather than buying its color change immediately.",
+      "How to use or reproduce the lesson": "1. Add the specific BigBeluga script and record its version.\n2. Long template: green cloud, delta above +30%, then price returns to test the cloud. The stop is below the recent low and the target 2R.\n3. Short template: red cloud, delta below −30%, then a bounce into the cloud; stop beyond the recent high and target 2R.\n4. The source describes weak delta near 10% as a skip condition. For signed shorts, this must mean low magnitude/near zero rather than literally every value below +10%; otherwise its own −30% shorts would be banned.\n5. Define the pullback trigger and completed-bar timing before execution.",
+      "Missing rules and limitations": "The source’s 65,000 versus 49,000 example produces about 28.1% if divided by their average, close to its 27.9% claim; dividing by their sum gives about 14.0%. The actual denominator must come from the script, not an assumed generic delta formula. Candle-color volume is not authenticated buyer/seller-initiated order flow and cannot establish institutional identity. No-lag and fake-breakout claims are unvalidated.",
+      "Alternative presets and incomplete settings": "Narrated Forex: VIDYA length 20, delta threshold 30%; gold: length 15, threshold 40%; crypto: length 10, threshold 25%. The final generic template returns to ±30%, so keep market-specific variants separate. Other VIDYA momentum/band parameters, delta reset, stop buffer, and size are not fully specified. A first cloud test, a touch order, and a confirmed rejection would be different entry policies."
+    },
+    "evidence": "34–109s cloud/delta example; 140–164s general sensitivity; 166–272s direction/strength/skip; 282–355s presets; 356–404s final long/short template."
+  },
+  {
+    "index": 145,
+    "title": "Rolling Z-Score Trend: mean reversion, divergence, and trend qualification",
+    "method": "fresh chronological frames decoded from the local MP4, full video/audio decode, the page caption, the complete saved transcript and this folder’s independent Python implementation",
+    "sections": {
+      "What it does": "The lesson uses Rolling Z-Score Trend [QuantAlgo] on four-hour EUR/USD. It standardizes the current close against a rolling mean and standard deviation, then uses momentum columns. Its mean-reversion, divergence, and trend-following applications are separate hypotheses and should not be mixed after an outcome is known.",
+      "How to use or reproduce the lesson": "1. The dialog starts at lookback 20 and threshold 1.5. At 1:45 it shows 50 with threshold still 1.5 and preset Default. The narrated reversion threshold is ±2. The lesson enables the information table and shows Momentum Background checked under Style. EMA smoothing is fixed at 3 in the displayed code.\n2. Mean-reversion short: Z above +2 and red/decelerating momentum columns. Long: Z below −2 and green/improving momentum. The speaker says a 2.5-Z level or higher for the stop and zero for the first objective. Exact signed buffers and how to execute a price exit are unspecified.\n3. Divergence: compare price highs with Z-score peaks, and price lows with Z-score troughs, using weakening momentum columns as context. The source mistakenly calls lower price lows/higher Z lows bearish; that geometry is conventionally bullish divergence.\n4. Trend qualification: sustained Z above +1 with green momentum is the bullish example. A separate confluence suggestion compares 1h and 4h extremes.\n5. Convert any Z-based exit into a declared dynamic signal/price execution policy; a Z coordinate is not a fixed market stop price.\n\nAt 4:38 the two examples are directionally aligned (+1.35 and +2.43), although only the second reading exceeds +2. Likewise the +1.08 table at 4:13 shows negative momentum. The level or arrow alone does not satisfy the spoken trend rule.",
+      "Missing rules and limitations": "A rolling-price Z-score above two standard deviations does not itself prove a less-than-5% event frequency or a high reversal probability. Such probability statements require distributional assumptions and empirical calibration. The lookback mean/deviation changes each bar, so a Z-level stop can move even if price does not. No complete divergence pivot rule, trend exit, position size, or order policy is supplied.",
+      "Formula and alternative presets": "At 1:55–1:58 the Pine editor shows `ta.sma(close, lookback_period)` and `ta.stdev(close, lookback_period)`, the population-deviation form. The raw score is `(close − mean) / deviation` for positive deviation and otherwise zero. The plotted score is EMA3 of raw Z. Momentum is current smoothed Z minus the preceding smoothed Z. The table shows level, sign and one-bar change for both metrics, so positive Z can have a negative change. The supplied QuantAlgo Pine for the matching 056 lesson plots columns at 3× momentum and reports raw momentum in the table. [Supplied indicator](../../core/independent_experiments/exp_056_rolling_z.pine)\n\nNarrated lookback/threshold pairs are 60/±1.8 for major FX, 30/±2.5 for crypto, 40/±2 for gold and 50/±1.6 for SPY/QQQ. At 5:27 the crypto-labeled edit still shows 60 and 3. These are suggested manual settings. The claimed 10–15-bar advantage and reversal frequency have no supporting trial in the recording.",
+      "Custom code": "The independent 145 Python module plots **unscaled** momentum columns. The same raw first difference drives its table and decisions. Thus a +0.6 change in smoothed Z produces a +0.6 column in 145 and a +1.8 column in 056. Each module evaluates reversion and trend on completed 4h bars. In 145, a fresh reversion enters strictly between the selected extreme and max(2.5, extreme + 0.5) in absolute Z units when momentum turns against the extension. Zero or the adverse boundary on a completed bar triggers the exit. The long trend book requires three successive Z readings above +1 with positive momentum on all three and exits at Z ≤ +1. The 20-session cap is a replay choice. Divergence (supplied anchors or one-neighbor confirmed price pivots) and same-direction 1h/4h extremes are diagnostics. [Python implementation](../../core/independent_experiments/exp_145_z_trend.py)"
+    },
+    "evidence": "This recording shows 20/1.5 in the opening settings and 50/1.5 at 1:45. Its own 1:55–1:58 editor shows SMA, standard deviation, zero fallback, EMA3 and first difference. At 4:13 the table reads Z +1.08 (change −0.02) and momentum −0.02 (change +0.15). At 4:38 the two tables read +1.35 and +2.43. The settings edits and market suggestions occupy 5:04–6:07."
+  },
+  {
+    "index": 146,
+    "title": "Thirty-minute Heikin-Ashi UT Bot signals with a regression signal-line stop",
+    "method": "manual reading of the short transcript and direct inspection of original setting frames",
+    "sections": {
+      "What it does": "The reel proposes a thirty-minute Heikin-Ashi chart with UT Bot Alerts and Linear Regression Candles. It says to follow the buy/sell signals and put stops at the black line. The headline’s 97% success claim is not supported by a full result history.",
+      "How to use or reproduce the lesson": "1. Set interval to 30 minutes and chart type to Heikin-Ashi.\n2. Add UT Bot Alerts with key value 2 and ATR period 1; the shown internal Heikin-Ashi-signal checkbox is unchecked.\n3. Add Linear Regression Candles. The inspected Style panel hides the colored regression candles and keeps the black Plot/signal line visible. Numerical regression inputs are not established.\n4. Read UT buy/sell signals in this displayed context.\n5. The source places stops at the black line, but does not say whether that is an initial fixed price or a trailing value. Declare that distinction, entry timing, and a target policy separately.",
+      "Missing rules and limitations": "Heikin-Ashi prices are transformed chart values; they are not automatically executable OHLC prices. Evaluate fills against the underlying real market series. No reliable support for 97%, no complete stop-update rule, no profit-taking rule, instrument, or sizing is supplied. Do not silently copy numeric regression settings from a different reel."
+    },
+    "evidence": "6–13s chart setup; 15–21s tools/settings; 23–29s signals/black-line stops. Original UT and regression-style frames were inspected."
+  },
+  {
+    "index": 147,
+    "title": "Market Structure Break and order-block zones with a .273 breakout factor",
+    "method": "manual comparison of full short narration and original settings frames",
+    "sections": {
+      "What it does": "The reel shows a Market Structure Break/order-block script with ZigZag connections and colored zones. Its simplified instruction is to favor buying above a green area and selling below a red area. It does not provide a complete trade lifecycle.",
+      "How to use or reproduce the lesson": "1. Select the exact intended Market Structure Break/order-block script; similar names may differ.\n2. The original input frame shows ZigZag length 9, Show Zigzag enabled, and Fib Factor for breakout confirmation changed from .33 to .273. Delete Old/Broken Boxes is checked.\n3. A green bullish zone is the long reference; a red bearish zone is the short reference.\n4. Distinguish a first close beyond a boundary from merely remaining above/below it. The narration does not specify which generates an order.\n5. Define stop, target, size, and order expiry independently.",
+      "Missing rules and limitations": "The .273 value belongs to the breakout-confirmation factor, not a probability or universal Fibonacci entry price. ZigZag endpoints and order blocks may be confirmed late, and deleting broken boxes can hide past failures on a static chart. A prospective record is needed to evaluate what was available at each decision. Huge daily-profit language is unsupported."
+    },
+    "evidence": "4–14s script selection/input change; 18–23s green/red area instructions. Original input frames at 10.12 and 13.50s were inspected."
+  },
+  {
+    "index": 148,
+    "title": "Imbalance and balance as a descriptive cycle, without an execution model",
+    "method": "manual reading of the complete timestamped machine transcript and saved source material",
+    "sections": {
+      "What it does": "Trading Geek Plus describes directional expansion alternating with consolidation and uses a car refueling analogy for liquidity. It is a broad market-state metaphor, not an observable law requiring every move to stop at a particular area.",
+      "How to use or reproduce the lesson": "1. Describe the currently observed state using a fixed definition of expansion versus balance.\n2. Mark a range only after enough evidence forms; do not retroactively label every pause as accumulation.\n3. Treat a later break or rejection as a separate event requiring confirmation.\n4. Add an explicit entry, invalidation, objective, and size before using the state description for a trade. These steps are practical extensions, not a complete strategy taught in the clip.",
+      "Missing rules and limitations": "No range duration, volatility threshold, liquidity metric, instrument, timeframe, or risk rules are provided. Price can gap, trend, or resume without the neat pictured cycle. The market is not an agent that must refuel or seek one knowable fair-value destination."
+    },
+    "evidence": "The full thirty-one-second narration alternates imbalance/balance and supplies the fuel analogy."
+  },
+  {
+    "index": 149,
+    "title": "Learning from a mentor’s process rather than collecting more trading slogans",
+    "method": "manual interpretation of sampled original English subtitles, with machine-transcript uncertainty explicitly accounted for",
+    "sections": {
+      "What it does": "The clip recommends finding a mentor with a demonstrated record and modeling their behavior to shorten the learning process. On-screen English captions clarify the message because the machine transcript misidentified portions of the speech.",
+      "How to use or reproduce the lesson": "1. Specify the skill you want to learn, such as setup definition, risk, or execution review.\n2. Ask for a transparent process and a complete, relevant track record, including losses and costs; a lifestyle montage is insufficient.\n3. Study the reasoning and repeatable behavior rather than copying position size or an isolated trade.\n4. Practice on recorded/replayed decisions and document whether the rule was understood.\n5. Evaluate whether your own application improves on later examples. These are added study steps, not a promised result.",
+      "Missing rules and limitations": "No mentor-selection standard, chart strategy, entry, exit, size, or measured learning benefit is supplied. The recommendation does not guarantee that a particular instructor is competent or that another person’s results can be replicated. The unseen external material is not summarized here."
+    },
+    "evidence": "Original caption samples and extra frames at 8, 11 and 17s show model him, behavior, and actions/skills language."
+  },
+  {
+    "index": 150,
+    "title": "Trendline liquidity sweep, a gap retracement, and a Fibonacci-location illustration",
+    "method": "manual inspection of sampled original frames and saved caption; no useful speech",
+    "sections": {
+      "What it does": "Tristan Ford’s silent animation labels a combination of trendline liquidity sweep, FVG, and Fibonacci. It contrasts an early local setup with a broader descending-line/channel context, then illustrates a long after a lower sweep and retracement into a small gap/discount area.",
+      "How to use or reproduce the lesson": "1. Mark the broad descending references and the smaller local line separately.\n2. Observe the local break and later sweep below the nearby low rather than assuming the initial breakout completes the trade.\n3. Mark the bullish recovery leg and its displayed FVG/retracement area.\n4. The final drawing locates a long near that lower area, risk beneath the local low, and an objective at the upper descending reference.\n5. The original 19.27s frame labels the lower retracement line 0.786 inside the FVG region. Specify the exact Fibonacci anchors, gap boundaries, and confirmation before implementing; the drawing alone does not establish whether a touch of 0.786 is a mandatory entry trigger.",
+      "Missing rules and limitations": "No instrument, timeframe, price scale, fully specified retracement/entry rule, stop buffer, position size, or expiry is disclosed. The final check mark is a selected outcome. A sweep and attractive Fibonacci alignment do not establish a complete order rule or make the later upper-line touch inevitable."
+    },
+    "evidence": "The original sampled sequence shows the combination subtitle, local/broader lines, sweep/recovery, small retracement box, and final long-position illustration."
+  }
+]

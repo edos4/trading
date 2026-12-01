@@ -19,7 +19,7 @@ REQUIREMENTS: tuple[Interval, ...] = ("4h", "1h", "15m")
 SOURCE = {
     "id": SOURCE_ID, "version": "048-fvg-retest-v6", "code_sha256": file_digest(__file__),
     "video_sha256": "85ff8a81454f8105098fe1c133c39d1c23cb7dd0cbe9c8887fb19ec189fdaf4b",
-    "writeup_sha256": "37927be228fa5e3501801c29a8775edc3dd77605b5a90909e12c0d9997054ad5",
+    "writeup_sha256": "be23d7d9abddee0705cb595e3255ed981cacc54c6f06b01bc6126c0a1e55c92f",
     "example_instrument": "Gold lesson (illustrated examples)",
 }
 FORMATION = "frames/04-0021.11s.jpg"

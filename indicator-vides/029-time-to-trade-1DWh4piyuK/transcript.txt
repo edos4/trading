@@ -1,0 +1,7 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0007.36] Anchored VWAP. The average price of the big players. Let's see it on a live chart. First,
+[0007.36–0014.32] find a major swing low where the new move started. Anchor the VWAP right there. This line shows the
+[0014.32–0019.68] average price buyers have paid since that low. While price stays above the line, buyers are in
+[0019.68–0026.80] control. Now price pulls back to the anchored VWAP. It holds and buyers step back in. That's
+[0026.80–0034.00] our buy. Stop loss goes below the VWAP and the target is the recent high. And look, target hit!
+[0034.00–0039.92] For more trading lessons, follow Time2Trade and join our Telegram channel. The link is in the bio.

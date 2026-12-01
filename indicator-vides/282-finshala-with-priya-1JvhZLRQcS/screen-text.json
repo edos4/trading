@@ -1,0 +1,781 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": ">",
+          "confidence": 0.9229
+        },
+        {
+          "text": "if",
+          "confidence": 0.7667
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9648
+        },
+        {
+          "text": "i. Breakout is more of an",
+          "confidence": 0.9516
+        },
+        {
+          "text": "i. Pullback is more of a",
+          "confidence": 0.9064
+        },
+        {
+          "text": "aggressive entry.",
+          "confidence": 0.9637
+        },
+        {
+          "text": "conservative trade entry.",
+          "confidence": 0.9668
+        },
+        {
+          "text": "ii, Breakouts with less",
+          "confidence": 0.9215
+        },
+        {
+          "text": "ii. Pullback may not happen",
+          "confidence": 0.9243
+        },
+        {
+          "text": "momentum can be a",
+          "confidence": 0.9561
+        },
+        {
+          "text": "always after a breakout.",
+          "confidence": 0.9668
+        },
+        {
+          "text": "false signal.",
+          "confidence": 0.9638
+        },
+        {
+          "text": "Higher momentum",
+          "confidence": 0.9649
+        },
+        {
+          "text": "1",
+          "confidence": 0.7344
+        },
+        {
+          "text": "Wait for confirmation",
+          "confidence": 0.9652
+        },
+        {
+          "text": "and strong volume",
+          "confidence": 0.9653
+        },
+        {
+          "text": "and look for strong",
+          "confidence": 0.9691
+        },
+        {
+          "text": "increase the chances",
+          "confidence": 0.969
+        },
+        {
+          "text": "=",
+          "confidence": 0.9549
+        },
+        {
+          "text": "of a successful breakout.",
+          "confidence": 0.9591
+        },
+        {
+          "text": "support levels.",
+          "confidence": 0.9655
+        },
+        {
+          "text": "Finshala",
+          "confidence": 0.9168
+        }
+      ]
+    },
+    {
+      "seconds": 0.7,
+      "frame": "01-0000.70s.jpg",
+      "lines": [
+        {
+          "text": ">",
+          "confidence": 0.9229
+        },
+        {
+          "text": "if",
+          "confidence": 0.7667
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9648
+        },
+        {
+          "text": "i. Breakout is more of an",
+          "confidence": 0.9516
+        },
+        {
+          "text": "i. Pullback is more of a",
+          "confidence": 0.9064
+        },
+        {
+          "text": "aggressive entry.",
+          "confidence": 0.9637
+        },
+        {
+          "text": "conservative trade entry.",
+          "confidence": 0.9668
+        },
+        {
+          "text": "ii, Breakouts with less",
+          "confidence": 0.9215
+        },
+        {
+          "text": "ii. Pullback may not happen",
+          "confidence": 0.9243
+        },
+        {
+          "text": "momentum can be a",
+          "confidence": 0.9561
+        },
+        {
+          "text": "always after a breakout.",
+          "confidence": 0.9668
+        },
+        {
+          "text": "false signal.",
+          "confidence": 0.9638
+        },
+        {
+          "text": "Higher momentum",
+          "confidence": 0.9649
+        },
+        {
+          "text": "1",
+          "confidence": 0.7344
+        },
+        {
+          "text": "Wait for confirmation",
+          "confidence": 0.9652
+        },
+        {
+          "text": "and strong volume",
+          "confidence": 0.9653
+        },
+        {
+          "text": "and look for strong",
+          "confidence": 0.9691
+        },
+        {
+          "text": "increase the chances",
+          "confidence": 0.969
+        },
+        {
+          "text": "=",
+          "confidence": 0.9549
+        },
+        {
+          "text": "of a successful breakout.",
+          "confidence": 0.9591
+        },
+        {
+          "text": "support levels.",
+          "confidence": 0.9655
+        },
+        {
+          "text": "Finshala",
+          "confidence": 0.9168
+        }
+      ]
+    },
+    {
+      "seconds": 1.4,
+      "frame": "02-0001.40s.jpg",
+      "lines": [
+        {
+          "text": ">",
+          "confidence": 0.9162
+        },
+        {
+          "text": "if",
+          "confidence": 0.7667
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9666
+        },
+        {
+          "text": "i. Breakout is more of an",
+          "confidence": 0.9499
+        },
+        {
+          "text": "i, Pullback is more of a",
+          "confidence": 0.9309
+        },
+        {
+          "text": "aggressive entry.",
+          "confidence": 0.9682
+        },
+        {
+          "text": "conservative trade entry.",
+          "confidence": 0.9681
+        },
+        {
+          "text": "ii, Breakouts with less",
+          "confidence": 0.914
+        },
+        {
+          "text": "ii. Pullback may not happen",
+          "confidence": 0.9312
+        },
+        {
+          "text": "momentum can be a",
+          "confidence": 0.956
+        },
+        {
+          "text": "always after a breakout.",
+          "confidence": 0.9667
+        },
+        {
+          "text": "false signal.",
+          "confidence": 0.9638
+        },
+        {
+          "text": "Higher momentum",
+          "confidence": 0.966
+        },
+        {
+          "text": "1",
+          "confidence": 0.7452
+        },
+        {
+          "text": "Wait for confirmation",
+          "confidence": 0.965
+        },
+        {
+          "text": "and strong volume",
+          "confidence": 0.9653
+        },
+        {
+          "text": "and look for strong",
+          "confidence": 0.9691
+        },
+        {
+          "text": "=",
+          "confidence": 0.8649
+        },
+        {
+          "text": "increase the chances",
+          "confidence": 0.9694
+        },
+        {
+          "text": "=",
+          "confidence": 0.9507
+        },
+        {
+          "text": "of a successful breakout.",
+          "confidence": 0.9603
+        },
+        {
+          "text": "support levels.",
+          "confidence": 0.9663
+        },
+        {
+          "text": "Finshala",
+          "confidence": 0.9192
+        }
+      ]
+    },
+    {
+      "seconds": 2.09,
+      "frame": "03-0002.09s.jpg",
+      "lines": [
+        {
+          "text": ">",
+          "confidence": 0.9247
+        },
+        {
+          "text": "if",
+          "confidence": 0.7667
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.969
+        },
+        {
+          "text": "i. Breakout is more of an",
+          "confidence": 0.9504
+        },
+        {
+          "text": "i, Pullback is more of a",
+          "confidence": 0.9255
+        },
+        {
+          "text": "aggressive entry.",
+          "confidence": 0.9631
+        },
+        {
+          "text": "conservative trade entry.",
+          "confidence": 0.9671
+        },
+        {
+          "text": "ii, Breakouts with less",
+          "confidence": 0.9258
+        },
+        {
+          "text": "ii. Pullback may not happen",
+          "confidence": 0.928
+        },
+        {
+          "text": "momentum can be a",
+          "confidence": 0.9588
+        },
+        {
+          "text": "always after a breakout.",
+          "confidence": 0.9667
+        },
+        {
+          "text": "false signal.",
+          "confidence": 0.9638
+        },
+        {
+          "text": "Higher momentum",
+          "confidence": 0.965
+        },
+        {
+          "text": "1",
+          "confidence": 0.7724
+        },
+        {
+          "text": "Wait for confirmation",
+          "confidence": 0.9654
+        },
+        {
+          "text": "and strong volume",
+          "confidence": 0.967
+        },
+        {
+          "text": "and look for strong",
+          "confidence": 0.9689
+        },
+        {
+          "text": "=",
+          "confidence": 0.8649
+        },
+        {
+          "text": "increase the chances",
+          "confidence": 0.9689
+        },
+        {
+          "text": "=",
+          "confidence": 0.9629
+        },
+        {
+          "text": "of a successful breakout.",
+          "confidence": 0.946
+        },
+        {
+          "text": "support levels.",
+          "confidence": 0.9655
+        },
+        {
+          "text": "Finshala",
+          "confidence": 0.9194
+        }
+      ]
+    },
+    {
+      "seconds": 2.79,
+      "frame": "04-0002.79s.jpg",
+      "lines": [
+        {
+          "text": ">",
+          "confidence": 0.9267
+        },
+        {
+          "text": "if",
+          "confidence": 0.7667
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.969
+        },
+        {
+          "text": "i. Breakout is more of an",
+          "confidence": 0.9504
+        },
+        {
+          "text": "i, Pullback is more of a",
+          "confidence": 0.9255
+        },
+        {
+          "text": "aggressive entry.",
+          "confidence": 0.9631
+        },
+        {
+          "text": "conservative trade entry.",
+          "confidence": 0.9671
+        },
+        {
+          "text": "ii, Breakouts with less",
+          "confidence": 0.9258
+        },
+        {
+          "text": "ii. Pullback may not happen",
+          "confidence": 0.928
+        },
+        {
+          "text": "momentum can be a",
+          "confidence": 0.9588
+        },
+        {
+          "text": "always after a breakout.",
+          "confidence": 0.9667
+        },
+        {
+          "text": "false signal.",
+          "confidence": 0.9638
+        },
+        {
+          "text": "Higher momentum",
+          "confidence": 0.965
+        },
+        {
+          "text": "1",
+          "confidence": 0.7724
+        },
+        {
+          "text": "Wait for confirmation",
+          "confidence": 0.9654
+        },
+        {
+          "text": "and strong volume",
+          "confidence": 0.967
+        },
+        {
+          "text": "and look for strong",
+          "confidence": 0.9689
+        },
+        {
+          "text": "=",
+          "confidence": 0.8649
+        },
+        {
+          "text": "increase the chances",
+          "confidence": 0.9689
+        },
+        {
+          "text": "=",
+          "confidence": 0.9629
+        },
+        {
+          "text": "of a successful breakout.",
+          "confidence": 0.946
+        },
+        {
+          "text": "support levels.",
+          "confidence": 0.9655
+        },
+        {
+          "text": "Finshala",
+          "confidence": 0.9194
+        }
+      ]
+    },
+    {
+      "seconds": 3.49,
+      "frame": "05-0003.49s.jpg",
+      "lines": [
+        {
+          "text": "> TRADE <",
+          "confidence": 0.9146
+        },
+        {
+          "text": "if",
+          "confidence": 0.6509
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9679
+        },
+        {
+          "text": "i. Breakout is more of an",
+          "confidence": 0.9498
+        },
+        {
+          "text": "i, Pullback is more of a",
+          "confidence": 0.9243
+        },
+        {
+          "text": "aggressive entry.",
+          "confidence": 0.9603
+        },
+        {
+          "text": "conservative trade entry.",
+          "confidence": 0.9668
+        },
+        {
+          "text": "ii, Breakouts with less",
+          "confidence": 0.924
+        },
+        {
+          "text": "ii. Pullback may not happen",
+          "confidence": 0.9194
+        },
+        {
+          "text": "momentum can be a",
+          "confidence": 0.9526
+        },
+        {
+          "text": "always after a breakout.",
+          "confidence": 0.9665
+        },
+        {
+          "text": "false signal.",
+          "confidence": 0.9676
+        },
+        {
+          "text": "Higher momentum",
+          "confidence": 0.9662
+        },
+        {
+          "text": "1",
+          "confidence": 0.7336
+        },
+        {
+          "text": "Wait for confirmation",
+          "confidence": 0.9636
+        },
+        {
+          "text": "and strong volume",
+          "confidence": 0.9654
+        },
+        {
+          "text": "and look for strong",
+          "confidence": 0.9689
+        },
+        {
+          "text": "=",
+          "confidence": 0.8474
+        },
+        {
+          "text": "increase the chances",
+          "confidence": 0.9691
+        },
+        {
+          "text": "=",
+          "confidence": 0.95
+        },
+        {
+          "text": "of a successful breakout.",
+          "confidence": 0.9553
+        },
+        {
+          "text": "support levels.",
+          "confidence": 0.9646
+        },
+        {
+          "text": "ai Finshala",
+          "confidence": 0.745
+        }
+      ]
+    },
+    {
+      "seconds": 4.19,
+      "frame": "06-0004.19s.jpg",
+      "lines": [
+        {
+          "text": "> TRADE <",
+          "confidence": 0.9153
+        },
+        {
+          "text": "if",
+          "confidence": 0.7593
+        },
+        {
+          "text": "i. Breakout is more of an",
+          "confidence": 0.9486
+        },
+        {
+          "text": "i, Pullback is more of a",
+          "confidence": 0.9238
+        },
+        {
+          "text": "aggressive entry.",
+          "confidence": 0.964
+        },
+        {
+          "text": "conservative trade entry.",
+          "confidence": 0.9669
+        },
+        {
+          "text": "ii, Breakouts with less",
+          "confidence": 0.9324
+        },
+        {
+          "text": "ii. Pullback may not happen",
+          "confidence": 0.9236
+        },
+        {
+          "text": "momentum can be a",
+          "confidence": 0.9506
+        },
+        {
+          "text": "always after a breakout.",
+          "confidence": 0.9671
+        },
+        {
+          "text": "false signal.",
+          "confidence": 0.9686
+        },
+        {
+          "text": "Higher momentum",
+          "confidence": 0.9658
+        },
+        {
+          "text": "1",
+          "confidence": 0.7003
+        },
+        {
+          "text": "Wait for confirmation",
+          "confidence": 0.9631
+        },
+        {
+          "text": "and strong volume",
+          "confidence": 0.9662
+        },
+        {
+          "text": "and look for strong",
+          "confidence": 0.9684
+        },
+        {
+          "text": "=",
+          "confidence": 0.8474
+        },
+        {
+          "text": "increase the chances",
+          "confidence": 0.9683
+        },
+        {
+          "text": "=",
+          "confidence": 0.9376
+        },
+        {
+          "text": "of a successful breakout.",
+          "confidence": 0.9563
+        },
+        {
+          "text": "support levels.",
+          "confidence": 0.9651
+        },
+        {
+          "text": "4i Finshala",
+          "confidence": 0.7791
+        }
+      ]
+    },
+    {
+      "seconds": 4.88,
+      "frame": "07-0004.88s.jpg",
+      "lines": [
+        {
+          "text": "> TRADE <",
+          "confidence": 0.92
+        },
+        {
+          "text": "if",
+          "confidence": 0.7535
+        },
+        {
+          "text": "i",
+          "confidence": 0.5639
+        },
+        {
+          "text": "i. Breakout is more of an",
+          "confidence": 0.9438
+        },
+        {
+          "text": "i, Pullback is more of a",
+          "confidence": 0.9343
+        },
+        {
+          "text": "aggressive entry.",
+          "confidence": 0.9642
+        },
+        {
+          "text": "conservative trade entry.",
+          "confidence": 0.9676
+        },
+        {
+          "text": "ii, Breakouts with less",
+          "confidence": 0.9295
+        },
+        {
+          "text": "ii. Pullback may not happen",
+          "confidence": 0.8985
+        },
+        {
+          "text": "momentum can be a",
+          "confidence": 0.9513
+        },
+        {
+          "text": "always after a breakout.",
+          "confidence": 0.967
+        },
+        {
+          "text": "false signal.",
+          "confidence": 0.9638
+        },
+        {
+          "text": "Higher momentum",
+          "confidence": 0.9649
+        },
+        {
+          "text": "1",
+          "confidence": 0.6948
+        },
+        {
+          "text": "Wait for confirmation",
+          "confidence": 0.9663
+        },
+        {
+          "text": "and strong volume",
+          "confidence": 0.9655
+        },
+        {
+          "text": "and look for strong",
+          "confidence": 0.969
+        },
+        {
+          "text": "=",
+          "confidence": 0.7961
+        },
+        {
+          "text": "=",
+          "confidence": 0.7712
+        },
+        {
+          "text": "increase the chances",
+          "confidence": 0.9693
+        },
+        {
+          "text": "=",
+          "confidence": 0.9484
+        },
+        {
+          "text": "of a successful breakout.",
+          "confidence": 0.9596
+        },
+        {
+          "text": "support levels.",
+          "confidence": 0.9644
+        },
+        {
+          "text": "Finshala",
+          "confidence": 0.9201
+        }
+      ]
+    }
+  ]
+}

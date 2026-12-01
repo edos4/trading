@@ -1,0 +1,1303 @@
+1
+00:00:00,000 --> 00:00:03,201
+Trend lines are one of the most
+powerful tools in trading. But
+
+2
+00:00:03,201 --> 00:00:06,161
+the problem is, most traders
+are still using them completely
+
+3
+00:00:06,161 --> 00:00:10,241
+wrong. The most confusing part
+about trading trend lines is
+
+4
+00:00:10,241 --> 00:00:13,521
+that every trader seems to draw
+them differently. Take this
+
+5
+00:00:13,521 --> 00:00:17,121
+chart for example. Some traders
+might prefer to draw the trend
+
+6
+00:00:17,121 --> 00:00:20,321
+line connecting the wicks of
+the candles. While others might
+
+7
+00:00:20,321 --> 00:00:23,681
+prefer to draw it connecting
+the bodies of the candles. So
+
+8
+00:00:23,681 --> 00:00:27,601
+which one is correct? Now even
+if we figured out how to draw
+
+9
+00:00:27,601 --> 00:00:30,961
+them, the next big question is,
+how do we actually trade them?
+
+10
+00:00:30,961 --> 00:00:34,421
+Should we wait the price to
+touch the trend line and enter
+
+11
+00:00:34,421 --> 00:00:38,581
+by anticipating a bounce or
+should we wait for the price to
+
+12
+00:00:38,581 --> 00:00:41,381
+break the trend line
+anticipating a trend reversal
+
+13
+00:00:41,381 --> 00:00:44,741
+to short it the truth is I've
+tried all of these approaches
+
+14
+00:00:44,741 --> 00:00:47,861
+but throughout my trading
+career I've discovered the best
+
+15
+00:00:47,861 --> 00:00:51,301
+way to trade trend lines which
+to this day have made me a lot
+
+16
+00:00:51,301 --> 00:00:55,301
+of profit so in this video I'll
+reveal the best strategy for
+
+17
+00:00:55,301 --> 00:00:58,661
+trading trend lines including
+an in-depth tutorial on how to
+
+18
+00:00:58,661 --> 00:01:02,561
+actually draw them properly on
+your chart and first What is a
+
+19
+00:01:02,561 --> 00:01:06,801
+trend line? A trend line is a
+straight line drawn on a chart
+
+20
+00:01:06,801 --> 00:01:10,881
+that connects two or more swing
+points in price. Let's look at
+
+21
+00:01:10,881 --> 00:01:14,161
+an example. In this chart, we
+can see that price is
+
+22
+00:01:14,161 --> 00:01:18,161
+fluctuating, moving up and down
+repeatedly. So, with all these
+
+23
+00:01:18,161 --> 00:01:21,041
+movements happening, how can we
+tell where the market is
+
+24
+00:01:21,041 --> 00:01:25,601
+actually heading? Simple, we
+draw a trend line. By drawing a
+
+25
+00:01:25,601 --> 00:01:28,401
+straight line connecting the
+swing lows on the chart, we can
+
+26
+00:01:28,401 --> 00:01:31,041
+see that the trend line is
+heading in an upward slope.
+
+27
+00:01:31,041 --> 00:01:35,381
+This tells us that these short
+term fluctuations in price, the
+
+28
+00:01:35,381 --> 00:01:39,021
+overall market trend is up. Now
+let's look at the opposite
+
+29
+00:01:39,021 --> 00:01:43,221
+scenario. Here's another chart.
+Again, we can see that price is
+
+30
+00:01:43,221 --> 00:01:47,461
+fluctuating moving both up and
+down. However, when we apply a
+
+31
+00:01:47,461 --> 00:01:50,341
+trend line, this time
+connecting the swing highs, we
+
+32
+00:01:50,341 --> 00:01:53,461
+can see that the trend line is
+sloping downwards, meaning that
+
+33
+00:01:53,461 --> 00:01:56,181
+despite the short term
+fluctuations, the overall
+
+34
+00:01:56,181 --> 00:02:00,261
+market trend is down. Now, a
+question you might be asking
+
+35
+00:02:00,261 --> 00:02:03,541
+is, can't we already tell where
+the overall market is heading
+
+36
+00:02:03,541 --> 00:02:07,201
+just by looking at it? Why do
+we even need trend lines. The
+
+37
+00:02:07,201 --> 00:02:10,481
+answer is simple. Trend lines
+do more than just show the
+
+38
+00:02:10,481 --> 00:02:13,601
+trend. They also help us spot
+trade setups that we otherwise
+
+39
+00:02:13,601 --> 00:02:16,241
+wouldn't have spotted if we
+looked at the charts with the
+
+40
+00:02:16,241 --> 00:02:20,241
+naked eye. For example, in this
+chart, we've applied a trend
+
+41
+00:02:20,241 --> 00:02:24,001
+line by connecting the swing
+lows. Now, notice that in the
+
+42
+00:02:24,001 --> 00:02:27,361
+past, price tends to bounce off
+the trend line every time it
+
+43
+00:02:27,361 --> 00:02:31,121
+touches it. This tells us that
+in the future, if price ever
+
+44
+00:02:31,121 --> 00:02:33,601
+approaches the trend line
+again, there is a high
+
+45
+00:02:33,601 --> 00:02:37,661
+probability that we can expect
+another bounce. So, a possible
+
+46
+00:02:37,661 --> 00:02:41,261
+trade setup here would be to
+take a buy trade if price
+
+47
+00:02:41,261 --> 00:02:45,821
+retraces to the trend line.
+Now, the second reason why
+
+48
+00:02:45,821 --> 00:02:49,181
+trend lines are useful is that
+if price breaks a trend line,
+
+49
+00:02:49,181 --> 00:02:53,181
+it could signal a possible
+change in trend direction. For
+
+50
+00:02:53,181 --> 00:02:56,541
+example, in this chart, we've
+applied a trend line by
+
+51
+00:02:56,541 --> 00:02:59,501
+connecting the swing highs and
+it clearly shows that the
+
+52
+00:02:59,501 --> 00:03:03,581
+market is in the downtrend but
+right here, price broke above
+
+53
+00:03:03,581 --> 00:03:07,761
+the trend line and soon after,
+Trend shifts from a downtrend
+
+54
+00:03:07,761 --> 00:03:11,681
+to an uptrend. Knowing this,
+the next time price breaks out
+
+55
+00:03:11,681 --> 00:03:14,561
+of a trend line during the
+downtrend, we could set up a
+
+56
+00:03:14,561 --> 00:03:18,961
+possible buy trade. But keep in
+mind, the examples I showed you
+
+57
+00:03:18,961 --> 00:03:22,401
+are just ideal scenarios. In
+real trading, we can't just
+
+58
+00:03:22,401 --> 00:03:25,841
+blindly enter a trade every
+time price touches or breaks a
+
+59
+00:03:25,841 --> 00:03:28,561
+trend line. Because these
+patterns rarely work by
+
+60
+00:03:28,561 --> 00:03:32,081
+themselves. We need to combine
+other concepts such as price
+
+61
+00:03:32,081 --> 00:03:35,661
+action to increase our chances
+of getting successful trades.
+
+62
+00:03:35,661 --> 00:03:38,781
+Which will get into later in
+the video. Now, before we start
+
+63
+00:03:38,781 --> 00:03:41,341
+trading with trend lines, we
+first need to know how to
+
+64
+00:03:41,341 --> 00:03:44,061
+actually draw them properly
+because if you get this wrong,
+
+65
+00:03:44,061 --> 00:03:47,581
+the strategies won't work
+anyway. So, here's an in-depth
+
+66
+00:03:47,581 --> 00:03:51,421
+guide on how I draw trend
+lines. To draw a trend line, we
+
+67
+00:03:51,421 --> 00:03:54,301
+first need to identify
+something called swing points
+
+68
+00:03:54,301 --> 00:03:58,221
+in the price. A swing point is
+when price moves into an area
+
+69
+00:03:58,221 --> 00:04:02,861
+and then moves away from it.
+For example, here we can see
+
+70
+00:04:02,861 --> 00:04:07,161
+that price went down and then
+reverses back up. Now, this low
+
+71
+00:04:07,161 --> 00:04:10,761
+point before the price moves
+away is called a swing low. Our
+
+72
+00:04:10,761 --> 00:04:13,961
+job is to find as many of these
+swing points as possible on the
+
+73
+00:04:13,961 --> 00:04:17,801
+chart. And in this case we can
+see multiple swing lows right
+
+74
+00:04:17,801 --> 00:04:22,121
+here. However, the key here is
+to only mark the swing points
+
+75
+00:04:22,121 --> 00:04:26,681
+that are major and obvious to
+spot. So, only mark the ones
+
+76
+00:04:26,681 --> 00:04:30,121
+that stand out. Now, there
+needs to be at least two major
+
+77
+00:04:30,121 --> 00:04:33,161
+swing points in order for us to
+be able to draw a trend line.
+
+78
+00:04:33,161 --> 00:04:37,481
+In this case, we have more than
+enough. So, once you identified
+
+79
+00:04:37,481 --> 00:04:41,161
+them, simply draw a straight
+line connecting them. So that's
+
+80
+00:04:41,161 --> 00:04:44,281
+going to be your trend line.
+Now, a common question people
+
+81
+00:04:44,281 --> 00:04:47,401
+ask when drawing a trend line
+is, should I draw them touching
+
+82
+00:04:47,401 --> 00:04:50,441
+the wicks of the candles? Or
+should I draw them touching the
+
+83
+00:04:50,441 --> 00:04:53,641
+bodies of the candles? The
+answer is, whichever gets you
+
+84
+00:04:53,641 --> 00:04:57,321
+the most touch points. For
+example, looking at this chart,
+
+85
+00:04:57,321 --> 00:05:00,361
+if we draw a trend line by
+touching the wicks, we get a
+
+86
+00:05:00,361 --> 00:05:04,041
+total of three touch points.
+However, if we draw it touching
+
+87
+00:05:04,041 --> 00:05:07,861
+the candle bodies. We get a
+total of five touch points. So
+
+88
+00:05:07,861 --> 00:05:10,901
+for this specific chart since
+the goal is to get as many
+
+89
+00:05:10,901 --> 00:05:13,861
+touch points as possible we'll
+draw it touching the bodies.
+
+90
+00:05:13,861 --> 00:05:17,781
+Now an important thing to keep
+in mind is that trend line
+
+91
+00:05:17,781 --> 00:05:21,781
+should be treated like areas or
+zones instead of fixed lines.
+
+92
+00:05:21,781 --> 00:05:25,301
+So when drawing them as long as
+the trend line is still within
+
+93
+00:05:25,301 --> 00:05:28,661
+the general area of the swing
+points the trend line is still
+
+94
+00:05:28,661 --> 00:05:31,701
+valid. It doesn't matter if you
+draw it slightly higher like
+
+95
+00:05:31,701 --> 00:05:35,301
+this or slightly lower like
+this. As long as it's still
+
+96
+00:05:35,301 --> 00:05:38,501
+within that area the trend line
+is still valid. So don't
+
+97
+00:05:38,501 --> 00:05:42,681
+overthink it too much. Now we
+look at the price action on top
+
+98
+00:05:42,681 --> 00:05:46,761
+we can also see multiple major
+swing points so let's try
+
+99
+00:05:46,761 --> 00:05:50,601
+drawing a trend line if we draw
+it like this notice that some
+
+100
+00:05:50,601 --> 00:05:54,201
+swing points overlap the trend
+line meaning this isn't the
+
+101
+00:05:54,201 --> 00:05:57,241
+right way to do it but if we
+draw it like this instead
+
+102
+00:05:57,241 --> 00:06:00,761
+notice that the swing points
+are now touching properly so
+
+103
+00:06:00,761 --> 00:06:03,881
+this is how I'll draw the trend
+line let's look at another
+
+104
+00:06:03,881 --> 00:06:07,801
+example to make this even
+clearer. Again the first step
+
+105
+00:06:07,801 --> 00:06:11,401
+is to identify major swing
+points and here we can
+
+106
+00:06:11,401 --> 00:06:14,601
+immediately see multiple
+obvious swing points. We have
+
+107
+00:06:14,601 --> 00:06:19,161
+multiple swing highs here and
+swing lows here. Next, we
+
+108
+00:06:19,161 --> 00:06:22,041
+simply draw the trend line by
+connecting these swing points.
+
+109
+00:06:22,041 --> 00:06:25,961
+So, this will be our trend
+line. To recap, the key to
+
+110
+00:06:25,961 --> 00:06:29,161
+drawing trend lines is simply
+identifying major swing points
+
+111
+00:06:29,161 --> 00:06:31,721
+and connecting them to get as
+many touch points as possible
+
+112
+00:06:31,721 --> 00:06:34,601
+and don't worry if you don't
+get it right the first time
+
+113
+00:06:34,601 --> 00:06:37,321
+because the more you practice
+drawing them yourself, the
+
+114
+00:06:37,321 --> 00:06:41,001
+easier it will get. Alright,
+now that you know how to draw
+
+115
+00:06:41,001 --> 00:06:43,881
+trend lines the right way, I'm
+going to reveal the high win
+
+116
+00:06:43,881 --> 00:06:48,341
+rate strategy that I use. So,
+the way this strategy works is
+
+117
+00:06:48,341 --> 00:06:52,581
+we treat trend lines as key
+levels. Let's say you have an
+
+118
+00:06:52,581 --> 00:06:56,181
+existing trend line drawn on a
+chart. Now, when drawing a
+
+119
+00:06:56,181 --> 00:06:59,061
+trend line, we can see that
+price is bounced from it every
+
+120
+00:06:59,061 --> 00:07:02,901
+time it touches in the past.
+So, in the future, we could
+
+121
+00:07:02,901 --> 00:07:06,821
+possibly expect another bounce.
+However, that doesn't mean we
+
+122
+00:07:06,821 --> 00:07:09,861
+can just enter by every time
+price touches the trend line
+
+123
+00:07:09,861 --> 00:07:12,901
+because this pattern won't
+always work. Like in this
+
+124
+00:07:12,901 --> 00:07:16,581
+example, here, you can see that
+price has rejected the trend
+
+125
+00:07:16,581 --> 00:07:20,521
+line in the past and now, it
+can seen touching it again. So
+
+126
+00:07:20,521 --> 00:07:23,881
+you might expect another
+bounce. However, instead of
+
+127
+00:07:23,881 --> 00:07:27,401
+bouncing. Price instead breaks
+right through. So if you
+
+128
+00:07:27,401 --> 00:07:30,281
+blindly bought at this trend
+line, you would have taken a
+
+129
+00:07:30,281 --> 00:07:34,201
+loss. And that's exactly why
+you need a better approach. So,
+
+130
+00:07:34,201 --> 00:07:37,001
+here's the strategy I use
+that's made me a lot of money.
+
+131
+00:07:37,001 --> 00:07:41,161
+The first step is to spot a
+valid trend line setup. Like in
+
+132
+00:07:41,161 --> 00:07:43,881
+this chart, we can see that
+price is on an uptrend and we
+
+133
+00:07:43,881 --> 00:07:47,081
+also have swing lows here that
+we can connect. So we can just
+
+134
+00:07:47,081 --> 00:07:50,881
+draw a trend line right here.
+Now, since market is in an
+
+135
+00:07:50,881 --> 00:07:54,401
+uptrend, we expect the price to
+bounce off upwards. So the only
+
+136
+00:07:54,401 --> 00:07:58,641
+trend line that we need to draw
+is this one below. Next, I use
+
+137
+00:07:58,641 --> 00:08:02,321
+an indicator called the
+stalkastic. To apply it, go to
+
+138
+00:08:02,321 --> 00:08:05,361
+the indicator section on your
+charting platform. Type in
+
+139
+00:08:05,361 --> 00:08:09,761
+stelcastic. Click this one to
+apply it on your chart. Once
+
+140
+00:08:09,761 --> 00:08:12,401
+it's applied, we need to change
+the settings to the custom
+
+141
+00:08:12,401 --> 00:08:16,721
+settings I normally use. So, go
+to its settings and just copy
+
+142
+00:08:16,721 --> 00:08:19,521
+these values. This will help
+the indicator give better
+
+143
+00:08:19,521 --> 00:08:23,441
+signals. Now that all the tools
+are set, we can start looking
+
+144
+00:08:23,441 --> 00:08:27,681
+for entries. So, what I look
+for is price approaching the
+
+145
+00:08:27,681 --> 00:08:30,161
+trend line. But I also want to
+make sure that the blue
+
+146
+00:08:30,161 --> 00:08:33,361
+stochastic line crosses into
+the oversold level, which is
+
+147
+00:08:33,361 --> 00:08:36,321
+this bottom level here. So that
+would look something like this.
+
+148
+00:08:36,321 --> 00:08:39,921
+But keep in mind, as I
+mentioned earlier, we treat
+
+149
+00:08:39,921 --> 00:08:43,601
+trend lines as zones instead of
+fixed lines. This means that
+
+150
+00:08:43,601 --> 00:08:46,561
+price doesn't have to touch the
+trend line perfectly. As long
+
+151
+00:08:46,561 --> 00:08:48,961
+as it's within the zone of the
+trend line, while the
+
+152
+00:08:48,961 --> 00:08:53,021
+stochastic crossed over sold,
+the setup is valid. For our
+
+153
+00:08:53,021 --> 00:08:56,381
+last entry confirmation, wait
+for the stelcastic line to
+
+154
+00:08:56,381 --> 00:09:01,421
+cross back inside the oversold
+levels again. So, to recap,
+
+155
+00:09:01,421 --> 00:09:04,141
+first, we want to see price
+approaching the trend line
+
+156
+00:09:04,141 --> 00:09:07,501
+area. Next, we want to see the
+stelcastic crosses into
+
+157
+00:09:07,501 --> 00:09:11,981
+oversold then crosses back
+inside again. Once these
+
+158
+00:09:11,981 --> 00:09:15,341
+signals are met, I open a buy
+position. For the risk
+
+159
+00:09:15,341 --> 00:09:18,621
+management, we set our stop
+loss slightly below the swing
+
+160
+00:09:18,621 --> 00:09:22,681
+low in this area and for take
+profit we target two times the
+
+161
+00:09:22,681 --> 00:09:27,321
+size of our stop loss. And as
+you can see price bounced
+
+162
+00:09:27,321 --> 00:09:30,601
+hitting our take profit. So the
+key to this strategy is simply
+
+163
+00:09:30,601 --> 00:09:34,121
+using stochastic as extra
+confirmation for our trade. So
+
+164
+00:09:34,121 --> 00:09:37,081
+that we don't blindly enter
+trades when price touches the
+
+165
+00:09:37,081 --> 00:09:40,681
+trend line. Let's look at
+another example. In this chart
+
+166
+00:09:40,681 --> 00:09:43,721
+we already have our stochastic
+with the custom settings
+
+167
+00:09:43,721 --> 00:09:47,001
+applied. Next we can see an
+obvious trend line that we can
+
+168
+00:09:47,001 --> 00:09:50,441
+draw at these swing highs. So
+just draw it right there. Now
+
+169
+00:09:50,441 --> 00:09:53,641
+since the overall trend is
+heading down, the setup we're
+
+170
+00:09:53,641 --> 00:09:56,441
+looking for is price bouncing
+off this trend line to the
+
+171
+00:09:56,441 --> 00:09:59,321
+downside. That's why we only
+draw the trend line above and
+
+172
+00:09:59,321 --> 00:10:03,001
+didn't need to draw the one
+below. Next, we wait for price
+
+173
+00:10:03,001 --> 00:10:06,121
+to approach the trend line
+while the stochastic crosses
+
+174
+00:10:06,121 --> 00:10:09,881
+the over bought line. Now in
+this example, notice that the
+
+175
+00:10:09,881 --> 00:10:12,521
+price didn't touch the trend
+line perfectly and instead
+
+176
+00:10:12,521 --> 00:10:16,521
+slightly broke above it.
+However, this still counts as a
+
+177
+00:10:16,521 --> 00:10:20,661
+valid setup because it's still
+within the trend line zone.
+
+178
+00:10:20,661 --> 00:10:23,701
+Now, an interesting thing about
+this specific setup is that
+
+179
+00:10:23,701 --> 00:10:26,981
+this area where price touches
+the trend line also seems to
+
+180
+00:10:26,981 --> 00:10:30,181
+align with the support turned
+resistance level here. This is
+
+181
+00:10:30,181 --> 00:10:34,261
+called confluence and usually
+it's a sign that price has a
+
+182
+00:10:34,261 --> 00:10:37,141
+higher chance of bouncing off
+that key level because of the
+
+183
+00:10:37,141 --> 00:10:41,141
+two key levels converging. For
+the final entry confirmation,
+
+184
+00:10:41,141 --> 00:10:44,421
+we wait for the stochastic line
+to cross back inside the
+
+185
+00:10:44,421 --> 00:10:47,701
+overbought level. Once that
+happens, we take a short
+
+186
+00:10:47,701 --> 00:10:51,681
+position. Next, we can place a
+stop loss slightly above the
+
+187
+00:10:51,681 --> 00:10:54,961
+swing high and the take profit
+at two times the size of our
+
+188
+00:10:54,961 --> 00:10:59,521
+stop loss. And as you can see
+price dropped perfectly and
+
+189
+00:10:59,521 --> 00:11:03,521
+hits our take profit. Now there
+is actually another trend line
+
+190
+00:11:03,521 --> 00:11:06,481
+strategy that I use and this
+one can potentially bring in
+
+191
+00:11:06,481 --> 00:11:10,321
+even more profits. So let's
+move on to strategy number two.
+
+192
+00:11:10,321 --> 00:11:14,481
+The way this strategy works is
+simple. Let's say we have an
+
+193
+00:11:14,481 --> 00:11:18,481
+established trend line during a
+downtrend. Normally if price
+
+194
+00:11:18,481 --> 00:11:21,921
+breaks out of a trend line it
+signals a trend change to an
+
+195
+00:11:21,921 --> 00:11:25,121
+uptrend. Because a trend line
+break tells us that the
+
+196
+00:11:25,121 --> 00:11:29,441
+existing down structure has
+been broken. However, you can't
+
+197
+00:11:29,441 --> 00:11:32,161
+just blindly enter positions
+when a trend line breaks.
+
+198
+00:11:32,161 --> 00:11:36,401
+Because price could form what's
+called a false breakout. This
+
+199
+00:11:36,401 --> 00:11:39,361
+is when price breaks a trend
+line making you think a trend
+
+200
+00:11:39,361 --> 00:11:43,121
+change is happening. But it
+reverses back down instead. If
+
+201
+00:11:43,121 --> 00:11:46,321
+you enter the buy position
+you'll end up taking a loss.
+
+202
+00:11:46,321 --> 00:11:50,721
+Now there's actually a way to
+avoid this. So here's the trend
+
+203
+00:11:50,721 --> 00:11:54,001
+line breakout strategy I use
+that's made me a lot of money.
+
+204
+00:11:54,001 --> 00:11:57,981
+The first step of strategy is
+to find an existing trend line.
+
+205
+00:11:57,981 --> 00:12:01,661
+And in this chart we can see
+that price is in a downtrend.
+
+206
+00:12:01,661 --> 00:12:04,781
+And we have swing points right
+here that we can connect to
+
+207
+00:12:04,781 --> 00:12:08,781
+draw a trend line. Next we wait
+for price to break out of that
+
+208
+00:12:08,781 --> 00:12:12,541
+trend line. Now in order to
+know whether this breakout is
+
+209
+00:12:12,541 --> 00:12:15,981
+likely a real breakout or a
+false breakout. We need to look
+
+210
+00:12:15,981 --> 00:12:19,181
+for signs that the downtrend is
+getting weaker. And the way I
+
+211
+00:12:19,181 --> 00:12:23,341
+do that is by analyzing market
+structure. Here's how it works.
+
+212
+00:12:23,341 --> 00:12:27,561
+In this example price makes a
+low then it breaks that low
+
+213
+00:12:27,561 --> 00:12:31,561
+forming what's called a lower
+low shortly after it happens
+
+214
+00:12:31,561 --> 00:12:35,641
+again price breaks the previous
+low forming another lower low
+
+215
+00:12:35,641 --> 00:12:39,641
+and then once more price breaks
+the low and forms yet another
+
+216
+00:12:39,641 --> 00:12:43,721
+lower low this shows that price
+keeps forming lower lows which
+
+217
+00:12:43,721 --> 00:12:47,881
+tells us the downtrend is still
+strong but now look at what
+
+218
+00:12:47,881 --> 00:12:51,721
+happens before the breakout we
+notice that price fails to form
+
+219
+00:12:51,721 --> 00:12:56,661
+another lower low and instead
+forms higher low this tells us
+
+220
+00:12:56,661 --> 00:12:59,381
+this down trend structure was
+already getting weaker before
+
+221
+00:12:59,381 --> 00:13:03,221
+the price broke out. Another
+key confirmation is making sure
+
+222
+00:13:03,221 --> 00:13:06,101
+that when price broke out the
+candle should close well above
+
+223
+00:13:06,101 --> 00:13:10,501
+the trend line. Because again
+we treat trend lines as zones.
+
+224
+00:13:10,501 --> 00:13:13,461
+So we want to see a strong
+close above the trend line to
+
+225
+00:13:13,461 --> 00:13:16,901
+confirm that price has actually
+shifted into an uptrend. So
+
+226
+00:13:16,901 --> 00:13:20,981
+this is what I look for before
+entering a trade. Now it's
+
+227
+00:13:20,981 --> 00:13:23,861
+important that we find higher
+lows that's also followed by a
+
+228
+00:13:23,861 --> 00:13:27,061
+trend line breakout. Because in
+this example we see multiple
+
+229
+00:13:27,061 --> 00:13:30,421
+higher lows earlier. But since
+they were not followed by a
+
+230
+00:13:30,421 --> 00:13:35,061
+trend line breakout they were
+not entry points. So to recap,
+
+231
+00:13:35,061 --> 00:13:38,421
+first, we want to see the
+existing trend getting weaker.
+
+232
+00:13:38,421 --> 00:13:42,421
+In this case, price shifts from
+lower low structure to a higher
+
+233
+00:13:42,421 --> 00:13:46,661
+low structure. Next, we wait
+for price to break out and
+
+234
+00:13:46,661 --> 00:13:50,341
+close well above the trend
+line. Once these signals are
+
+235
+00:13:50,341 --> 00:13:54,341
+confirmed, we take a buy
+position. For stop loss, place
+
+236
+00:13:54,341 --> 00:13:57,461
+it slightly below the trend
+line rate and set a take profit
+
+237
+00:13:57,461 --> 00:14:01,541
+at two times the stop loss
+size. And as you can see, price
+
+238
+00:14:01,541 --> 00:14:05,221
+went up and hits take profit
+target. Now, let's look at
+
+239
+00:14:05,221 --> 00:14:08,581
+another example. Again, the
+first step is finding an
+
+240
+00:14:08,581 --> 00:14:12,421
+established trend line. In this
+case, it's an uptrend, meaning
+
+241
+00:14:12,421 --> 00:14:16,021
+we're looking for a trend
+change to a downtrend. Next, we
+
+242
+00:14:16,021 --> 00:14:18,501
+identify momentum loss by
+looking at the market
+
+243
+00:14:18,501 --> 00:14:21,941
+structure. And here we can see
+that price shifted from making
+
+244
+00:14:21,941 --> 00:14:25,701
+higher highs to lower highs.
+Signalling that this existing
+
+245
+00:14:25,701 --> 00:14:29,381
+uptrend is getting weaker. Once
+this happens, we wait for the
+
+246
+00:14:29,381 --> 00:14:32,261
+price to close well below the
+trend line, confirming the
+
+247
+00:14:32,261 --> 00:14:36,261
+trend change. And because this
+a bearish setup, we take a
+
+248
+00:14:36,261 --> 00:14:40,101
+short position. Next, a stop
+loss could be placed slightly
+
+249
+00:14:40,101 --> 00:14:43,621
+above the trend line break. And
+a take profit at two times the
+
+250
+00:14:43,621 --> 00:14:47,541
+stop loss size. And as you can
+see, price went down and hits
+
+251
+00:14:47,541 --> 00:14:51,061
+our take profit. Now, if you
+watch the tutorial this far, I
+
+252
+00:14:51,061 --> 00:14:53,541
+assume you're one of the few
+people who are actually serious
+
+253
+00:14:53,541 --> 00:14:56,741
+about learning how to trade. So
+if you got value from this
+
+254
+00:14:56,741 --> 00:14:59,781
+video and want to learn even
+more, I've put together a free
+
+255
+00:14:59,781 --> 00:15:02,581
+guide that compiles all the
+trend line strategies from this
+
+256
+00:15:02,581 --> 00:15:06,561
+video into one document Inside,
+you'll find a step-by-step
+
+257
+00:15:06,561 --> 00:15:09,921
+guide exactly how to identify
+and trade trend lines. You can
+
+258
+00:15:09,921 --> 00:15:12,561
+use this guide as reference
+whenever you're trading next.
+
+259
+00:15:12,561 --> 00:15:15,921
+If it analysis regularly. So,
+if you're serious about
+
+260
+00:15:15,921 --> 00:15:18,321
+leveling up your trading
+skills, join the free
+
+261
+00:15:18,321 --> 00:15:21,841
+community. I'll see you there.

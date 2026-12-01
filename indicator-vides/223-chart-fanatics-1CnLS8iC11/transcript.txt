@@ -1,0 +1,24 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0004.56] This is the model that took me from a losing trader to a world champion trader at 22.
+[0004.56–0006.40] Let's compare two traders.
+[0006.40–0009.44] The first one is trading with a 200k account.
+[0009.44–0012.56] Me, instead, I have 450k account.
+[0012.56–0015.68] I will still risk 1% in every account.
+[0015.68–0017.44] But the difference is this.
+[0017.44–0020.24] I will trade 1 account per week.
+[0020.24–0023.12] Let's assume I closed a month at minus 4,
+[0023.12–0025.52] because my strategy went in drawdown at month.
+[0025.52–0030.32] I add minus 7%, plus 3%, minus 4, and plus 4.
+[0030.32–0033.28] Here, instead, I just gain a minus 4.
+[0033.28–0040.48] In a losing month, I made 2.8k$ and I still have true account that I am safe.
+[0040.48–0044.64] Instead, here, I will be at 192k$.
+[0044.64–0046.24] How much did I earn that month?
+[0046.24–0046.84] Zero.
+[0046.84–0050.68] Of course, this will reward me just if the strategy lose.
+[0050.68–0053.12] If the strategy wins, here I will get my money.
+[0053.12–0055.92] But what is the interesting thing about this method?
+[0055.92–0060.00] What is the power of B of making money the next month?
+[0060.00–0060.80] Slower.
+[0060.80–0063.88] Slower, because it needs to recover through down first.
+[0063.88–0066.72] The trader A still left through accounting break even.
+[0066.72–0070.00] So he has no chance to make money the other month.

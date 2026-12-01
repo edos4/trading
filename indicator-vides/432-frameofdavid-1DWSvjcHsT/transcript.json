@@ -1,0 +1,31 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:34:15.340770+00:00",
+  "language": "en",
+  "language_probability": 0.9976373910903931,
+  "duration": 12.0265,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.08,
+      "text": "Want bigger, stronger arms with one kettlebell? Try these for movements.",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 4.08,
+      "end": 7.2,
+      "text": "They train your biceps, forearms and grip from different angles,",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 7.2,
+      "end": 11.84,
+      "text": "while adding some shoulders and upper body work. Control every rep and progress gradually.",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.002
+    }
+  ]
+}

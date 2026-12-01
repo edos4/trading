@@ -1,0 +1,24 @@
+{
+  "index": 454,
+  "creator": "DTC_trading_club",
+  "url": "https://www.facebook.com/share/r/1FbZXLPvoZ/",
+  "group": "9:20 AM (13)",
+  "directory": "454-dtc-trading-club-1FbZXLPvoZ",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:21:17.847540+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 3511199,
+    "sha256": "13e0b697e32a5a71e6e2495bc3cc4a59a0dfa4713f5ab85d0127a2c96d64a1cc",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:21:24.975623+00:00"
+  },
+  "title": "DTC1.3.6 indicator unstoppable",
+  "video_id": "1680666766330145",
+  "duration": 21.013,
+  "resolved_url": "https://m.facebook.com/watch/?v=1680666766330145&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.358350+00:00",
+  "review_method": "manual reading of the complete saved caption and machine transcript, with direct inspection of original sampled frames; visually legible settings take precedence over ASR/OCR"
+}

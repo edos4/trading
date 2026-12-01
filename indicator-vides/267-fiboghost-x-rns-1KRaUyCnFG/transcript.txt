@@ -1,0 +1,114 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.24–0005.24] In this video, I'll be sharing a simple yet profitable smart money trading strategy.
+[0006.24–0011.24] This trading strategy was utilized by Richard Weckoff, one of the greatest traders in history.
+[0012.24–0016.24] If you search online, you'll come across numerous blog posts about him,
+[0016.24–0019.24] but very few explain the strategy in a straightforward manner.
+[0020.24–0024.24] That's because many who discuss it don't truly grasp it or even implement it themselves.
+[0024.24–0030.84] So, if you're keen on adopting Richard Weckoff's trading strategy and viewing the market through
+[0030.84–0036.28] the lens of a seasoned trader, I highly recommend watching this video until the end.
+[0036.28–0040.82] Richard Weckoff divides the market into four stages.
+[0040.82–0047.44] Accumulation stage, advancing stage, distribution stage, declining stage.
+[0047.44–0049.98] Let me explain.
+[0049.98–0055.40] stage. In this phase, the market is characterized by relatively low volatility and a lack of
+[0055.40–0061.98] clear trend or direction. Prices may move within a range or consolidate in a sideways pattern.
+[0061.98–0066.82] Traders may use range-bound strategies, such as support and resistance levels, to identify
+[0066.82–0073.34] potential entry and exit points. Advancing stage, once a breakout occurs, the market
+[0073.34–0078.34] may enter a trending phase, characterized by a sustained movement in a particular
+[0078.34–0082.66] Trends can be bullish, bearish, or sideways.
+[0082.66–0088.14] Traders may use various trend following strategies and technical indicators to identify and participate
+[0088.14–0090.90] in trending markets.
+[0090.90–0091.90] Distribution phase
+[0091.90–0095.90] The distribution phase begins as sellers take profits and charts fail to make new higher
+[0095.90–0098.70] highs and begin to go sideways.
+[0098.70–0102.46] Profit taking dominates this part of the cycle as charts reach their peak and bearish
+[0102.46–0106.22] chart patterns form like the head and shoulders or a double top.
+[0106.22–0109.90] What is the primary thinking during this phase?
+[0109.90–0110.90] Downtrend phase.
+[0110.90–0114.62] The downtrend phase occurs when the price on the chart is making lower highs and lower
+[0114.62–0118.14] lows due to relentless selling pressure.
+[0118.14–0122.00] This is the phase where stop losses are triggered causing lower and lower prices and rallies
+[0122.00–0126.86] fail to go higher and are used as selling opportunities for holders.
+[0126.86–0130.70] Fear is the primary emotion during this phase.
+[0130.70–0135.22] When you open your chart, you should be able to identify these market stages.
+[0135.22–0140.82] Remember, an accumulation phase occurs after an extended downtrend, while a distribution
+[0140.82–0144.82] phase occurs after an extended uptrend.
+[0144.82–0149.10] When the market enters an accumulation phase or consolidation, this is where institutional
+[0149.10–0153.22] investors often begin to manipulate the market.
+[0153.22–0157.22] One of the strategies identified by Richard Weikoff is that the market undergoes clear
+[0157.22–0161.80] manipulation during the accumulation phase, before reversing and experiencing a strong
+[0161.80–0163.74] upward movement.
+[0163.74–0167.78] This manipulation is referred to as the spring pattern.
+[0167.78–0172.86] A spring-in trading occurs when the price sharply drops below a certain level of support, tricking
+[0172.86–0176.74] sellers into believing a new downtrend is starting.
+[0176.74–0182.08] However, the price quickly reverses and closes back above that support level.
+[0182.08–0186.42] This sudden reversal catches those sellers off-guard, triggering their stop losses
+[0186.42–0188.90] and causing them to lose money.
+[0188.90–0194.22] Meanwhile, institutional traders recognize this trap and enter the market heavily, leading
+[0194.22–0196.38] to a strong upward movement.
+[0196.38–0200.74] So in essence, a spring is like a false breakout designed to trap sellers before a significant
+[0200.74–0203.10] upward move.
+[0203.10–0207.70] To trade the spring pattern effectively, start by identifying an accumulation phase
+[0207.70–0210.70] or a ranging market.
+[0210.70–0213.70] Wait for the false breakout at the support level.
+[0213.70–0217.46] On the chart, you'll see the market breaking below support and then closing
+[0217.46–0220.56] back inside the range.
+[0220.56–0223.34] This clear false breakout is your signal.
+[0223.34–0227.18] Place your entry at the close of the candle that closed inside the range, with a stop
+[0227.18–0233.06] loss placed just below the last candle and aim for the next level as your target.
+[0233.06–0237.90] Here's another example, the market breaks below support, creating a breakout trap and
+[0237.90–0241.82] then reverses to close inside the range again.
+[0241.82–0245.74] In this case, place your entry at the close of the breakout candle, set your
+[0245.74–0250.38] Your stop loss just below it and target the next level.
+[0250.38–0254.70] This strategy tends to be profitable because your risk is typically smaller than your reward
+[0254.70–0258.02] when the market moves in your favor.
+[0258.02–0263.38] But what if you miss the spring pattern and the market closes inside the range?
+[0263.38–0269.18] Don't worry, simply wait for the market to break out of the range and then pull back.
+[0269.18–0273.90] For instance, if the market breaks below support and then reverses inside the range
+[0273.90–0277.90] you miss the initial trade, wait for the market to break above the resistance level.
+[0278.70–0285.02] Then look for a pullback. Enter at the pullback, set your stop loss below the pullback candle,
+[0285.02–0288.06] and aim for a reward that's at least twice the size of your risk.
+[0289.26–0293.74] Sometimes you might miss the spring pattern altogether, and the market breaks above the
+[0293.74–0296.78] resistance level without giving you a chance to enter on the pullback.
+[0297.42–0301.98] Don't be discouraged, this is part of trading. It's not an exact science.
+[0301.98–0306.82] sometimes pullbacks happen and sometimes they don't. When they do you can
+[0306.82–0311.30] enter the market but when they don't it's best to stay out. Remember your
+[0311.30–0315.94] goal in trading is not just to be in the market it's to win and to win you need
+[0315.94–0321.34] to focus on high probability trading setups. The second strategy identified
+[0321.34–0326.94] by Richard Weckoff is the upthrust trading strategy. An upthrust occurs
+[0326.94–0330.30] when the price sharply breaks above the trading range before quickly
+[0330.30–0334.78] reversing and closing below the violated resistance.
+[0334.78–0339.56] This false breakout traps buyers who believe the market will continue to rise, but instead,
+[0339.56–0343.90] the market closes back inside the range and reverses its trend.
+[0343.90–0347.06] Take a look at this chart example.
+[0347.06–0351.68] The market was trending upwards, then it started ranging, forming a nice distribution
+[0351.68–0353.18] phase.
+[0353.18–0358.10] Here, you should wait for a false breakout to happen at the resistance level.
+[0358.10–0362.62] Once the false breakout occurs, enter at the close of the candle that made the breakout,
+[0362.62–0366.06] place a stop-loss above it, and target the next level.
+[0366.06–0368.74] Let's take another example.
+[0368.74–0373.86] Here, the market was trading sideways, with clear candlestick patterns breaking through
+[0373.86–0378.86] resistance and then reversing within the range, forming a breakout trap, also known
+[0378.86–0381.58] as an upthrust.
+[0381.58–0385.50] In this scenario, buyers found themselves trapped by sellers.
+[0385.50–0389.54] What you should do is enter immediately at the close of the candle that made the breakout,
+[0389.54–0394.12] set a stop loss above the candle, and target the next level.
+[0394.12–0397.14] But what if you missed this breakout trap?
+[0397.14–0401.84] If you missed this trading opportunity, simply wait for a pullback which frequently occurs
+[0401.84–0403.70] after a range breakout.
+[0403.70–0406.62] So why wait for a pullback?
+[0406.62–0410.26] Waiting for a pullback is essential because you're unsure of the intentions of the
+[0410.26–0411.98] major players.
+[0411.98–0415.92] Will they push through the support and reverse the market trend, or will they keep the market
+[0415.92–0417.64] within this range?
+[0417.64–0423.64] So, it's best to wait for the breakout and then wait for a pullback.
+[0423.64–0427.68] The pullback acts as another opportunity provided by the major players to join the
+[0427.68–0430.12] new downward trend.
+[0430.12–0432.64] Let me provide an example.
+[0432.64–0436.64] In this scenario, the market clearly made an upthrust, broke through the support
+[0436.64–0439.08] level and then pulled back.
+[0439.08–0444.60] best entry point would be during the pullback if you missed the upthrust. Remember, sometimes
+[0444.60–0450.40] the pullback doesn't occur, but don't let that discourage you. The market is abundant
+[0450.40–0455.52] and there will always be great trading opportunities available. The spring and upthrust trading
+[0455.52–0460.52] strategy works on all time frames and in all financial markets. So whether you trade
+[0460.52–0465.88] forex the stock market or cryptocurrencies, this strategy is for you. All you need
+[0465.88–0476.52] is some screen time and practice to master it.

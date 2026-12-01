@@ -1,0 +1,139 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+OksanoNQ
+Code: OKNQ Most Firms
+NY
+Asia
+London
+London
+Asia
+NY
+IF YOU CAN'T FIND
+LIQUIDTY WATCH THIS
+
+[6.00s frame 01-0006.00s.jpg]
+OksanoNQ
+Code: OKNQ Most Firms
+London
+London
+NEVER
+
+[12.00s frame 02-0012.00s.jpg]
+OksanoNQ
+Code: OKNQMost Firms
+s, metrics, and strategies
+h
+NAME
+AUTHOR
+BOOSTS
+ites
+AG FX - Watermark
+AGFXTRADING
+7.3K
+Equal Highs and Lows
+outofoptions
+2.2K
+ripts
+HTF Power of Three°
+toodegrees
+26.1K
+-only
+OksanoNQ Model
+fluxchart
+0
+ased
+S3 Checklist
+Jayzik
+29
+Session Levels + FVGs [Multi-TF]
+UncleManny
+31
+Session Liquidity
+Infinity_Tradi...
+5.4K
+icals
+mentals
+s' picks
+ing
+tplace
+FREE
+
+[18.01s frame 03-0018.01s.jpg]
+Inputs
+Style
+Visibility
+High Line On/Off
+High Label On/Off
+Low Line On/Off
+Low Label On/Off
+Line Start Day Timezone
+Europe/...
+Line Start & End Times
+03:00
+08:00
+Text Style
+London
+Normal
+Line Style - High
+2
+Line Style - Low
+2
+THIRD SESSION LINES
+High Line On/Off
+High Label On/Off
+Low Line On/Off
+Low Label On/Off
+Line Start Day Timezone
+America...
+Line Start & End Times
+09:30
+15:59
+Lo
+Text Style
+NY
+Normal
+Line Style - High
+2
+Line Style - Low
+solid (-)
+2
+NEW
+
+[24.01s frame 04-0024.01s.jpg]
+OksanoNQ
+Code: OKNQMost Firms
+London
+London
+WHAT
+
+[30.01s frame 05-0030.01s.jpg]
+OksanoNQ
+Code: OKNQMost Firms
+Asia
+London
+Asia
+London
+15
+
+[36.01s frame 06-0036.01s.jpg]
+OksanoNQ
+Code: OKNQMost Firms
+FROM
+
+[42.01s frame 07-0042.01s.jpg]
+LIQUIDITY SWEEP
+DELIVERY
+FVG SIZE
+TARGETS
+DIDN'T
+
+[48.02s frame 08-0048.02s.jpg]
+for a sweep on a 5
+ime frame allows me
+tient and ignore lower
+ity setups that may
+ninute example
+see the trade
+ecurred but failed.
+NOW

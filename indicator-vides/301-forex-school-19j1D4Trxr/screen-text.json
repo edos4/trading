@@ -1,0 +1,161 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "The Breakout Pattern Traders Love",
+          "confidence": 0.9654
+        },
+        {
+          "text": "Bullish Fl",
+          "confidence": 0.8077
+        },
+        {
+          "text": "ih",
+          "confidence": 0.5816
+        },
+        {
+          "text": "ent",
+          "confidence": 0.9679
+        },
+        {
+          "text": "|",
+          "confidence": 0.6066
+        }
+      ]
+    },
+    {
+      "seconds": 2.12,
+      "frame": "01-0002.12s.jpg",
+      "lines": [
+        {
+          "text": "The Breakout Pattern Traders Love",
+          "confidence": 0.9647
+        },
+        {
+          "text": "Bullish Fl",
+          "confidence": 0.7978
+        },
+        {
+          "text": "ent",
+          "confidence": 0.9659
+        },
+        {
+          "text": "|",
+          "confidence": 0.5635
+        }
+      ]
+    },
+    {
+      "seconds": 4.24,
+      "frame": "02-0004.24s.jpg",
+      "lines": [
+        {
+          "text": "The Breakout Pattern Traders Love",
+          "confidence": 0.9655
+        },
+        {
+          "text": "Bullish FI",
+          "confidence": 0.8009
+        },
+        {
+          "text": "ent",
+          "confidence": 0.9666
+        }
+      ]
+    },
+    {
+      "seconds": 6.36,
+      "frame": "03-0006.36s.jpg",
+      "lines": [
+        {
+          "text": "The Breakout Pattern Traders Love",
+          "confidence": 0.9648
+        },
+        {
+          "text": "Bullish Fl",
+          "confidence": 0.793
+        },
+        {
+          "text": "ent",
+          "confidence": 0.9657
+        }
+      ]
+    },
+    {
+      "seconds": 8.49,
+      "frame": "04-0008.49s.jpg",
+      "lines": [
+        {
+          "text": "The Breakout Pattern Traders Love",
+          "confidence": 0.9648
+        },
+        {
+          "text": "Bullish Fl",
+          "confidence": 0.793
+        },
+        {
+          "text": "ent",
+          "confidence": 0.9657
+        }
+      ]
+    },
+    {
+      "seconds": 10.61,
+      "frame": "05-0010.61s.jpg",
+      "lines": [
+        {
+          "text": "The Breakout Pattern Traders Love",
+          "confidence": 0.9648
+        },
+        {
+          "text": "Bullish Fl",
+          "confidence": 0.793
+        },
+        {
+          "text": "ent",
+          "confidence": 0.9657
+        }
+      ]
+    },
+    {
+      "seconds": 12.73,
+      "frame": "06-0012.73s.jpg",
+      "lines": [
+        {
+          "text": "The Breakout Pattern Traders Love",
+          "confidence": 0.9648
+        },
+        {
+          "text": "Bullish Fl",
+          "confidence": 0.793
+        },
+        {
+          "text": "ent",
+          "confidence": 0.9657
+        }
+      ]
+    },
+    {
+      "seconds": 14.85,
+      "frame": "07-0014.85s.jpg",
+      "lines": [
+        {
+          "text": "The Breakout Pattern Traders Love",
+          "confidence": 0.9648
+        },
+        {
+          "text": "Bullish Fl",
+          "confidence": 0.793
+        },
+        {
+          "text": "ent",
+          "confidence": 0.9657
+        }
+      ]
+    }
+  ]
+}

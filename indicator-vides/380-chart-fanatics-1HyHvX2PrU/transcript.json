@@ -1,0 +1,73 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:31:05.314391+00:00",
+  "language": "en",
+  "language_probability": 0.9936805963516235,
+  "duration": 20.0746875,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.48,
+      "text": "Late November here is when chatGPT launched.",
+      "avg_logprob": -0.237,
+      "no_speech_prob": 0.041
+    },
+    {
+      "start": 2.48,
+      "end": 5.24,
+      "text": "And everyone in institutions realized to power chatGPT,",
+      "avg_logprob": -0.237,
+      "no_speech_prob": 0.041
+    },
+    {
+      "start": 5.24,
+      "end": 7.56,
+      "text": "to power GROC, Gemini, Claude,",
+      "avg_logprob": -0.237,
+      "no_speech_prob": 0.041
+    },
+    {
+      "start": 7.56,
+      "end": 10.08,
+      "text": "you need these huge data centers with a lot of GPUs.",
+      "avg_logprob": -0.237,
+      "no_speech_prob": 0.041
+    },
+    {
+      "start": 10.08,
+      "end": 12.2,
+      "text": "NVIDIA perfectly was in prime position",
+      "avg_logprob": -0.237,
+      "no_speech_prob": 0.041
+    },
+    {
+      "start": 12.2,
+      "end": 15.32,
+      "text": "to take advantage of this AI bull market and AI revolution.",
+      "avg_logprob": -0.237,
+      "no_speech_prob": 0.041
+    },
+    {
+      "start": 15.32,
+      "end": 16.68,
+      "text": "Just being in the right place at the right time",
+      "avg_logprob": -0.237,
+      "no_speech_prob": 0.041
+    },
+    {
+      "start": 16.68,
+      "end": 17.72,
+      "text": "with the right technology,",
+      "avg_logprob": -0.237,
+      "no_speech_prob": 0.041
+    },
+    {
+      "start": 17.72,
+      "end": 20.32,
+      "text": "look at the stage to uptrend NVIDIA made so far.",
+      "avg_logprob": -0.237,
+      "no_speech_prob": 0.041
+    }
+  ]
+}

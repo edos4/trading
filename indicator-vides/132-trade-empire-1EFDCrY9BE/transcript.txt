@@ -1,0 +1,134 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0005.44] This secret indicator has been hiding in plain sight on TradingView for years and while everyone's
+[0005.44–0010.48] obsessing over the latest trends, smart traders have been quietly using this indicator to catch
+[0010.48–0015.20] explosive moves before they happen. And today, I'm going to reveal this indicator to you,
+[0015.20–0019.20] and the best settings for accurate signals. To add this indicator to your chart, first,
+[0019.20–0022.96] head over to TradingView and pull up any chart you want. I'm using the 15 minute
+[0022.96–0026.80] time frame on Eurodollar, but this works on any market, any time frame. Click on
+[0026.80–0032.58] on indicators and type in WADA ATAR EXPLOSION V2. Make sure you select the one by SHK.
+[0032.58–0036.00] Now this isn't just another one of your momentum indicators you're familiar with. This is
+[0036.00–0040.56] an explosion detector that combines three powerful components into one accurate system.
+[0040.56–0045.00] The original WADA ATAR explosion was created by a legendary trader who wanted to predict
+[0045.00–0049.48] exactly when price would explode in either direction. But the problem with the original
+[0049.48–0053.80] was that it used fixed parameters that didn't work well in crypto and other volatile
+[0053.80–0054.80] markets.
+[0054.80–0055.80] But you see this V2 version?
+[0055.80–0060.88] It's been modified to work perfectly across all markets by using ATR based calculations
+[0060.88–0062.44] instead of fixed numbers.
+[0062.44–0064.56] Let me show you what makes it so special.
+[0064.56–0068.88] At the bottom of your chart you'll see colored histogram bars, green for bullish momentum
+[0068.88–0070.52] and red for bearish momentum.
+[0070.52–0072.84] But these aren't your regular MACD bars.
+[0072.84–0076.84] On looking closely, you'll also see the explosion line, the sienna colored line
+[0076.84–0078.52] that moves up and down.
+[0078.52–0082.16] When the histogram bars cross above this line, it means price is about to explode
+[0082.16–0083.16] in that direction.
+[0083.16–0084.52] But here's the secret sauce.
+[0084.52–0086.32] You see that background shaded area?
+[0086.32–0087.60] That's the dead zone,
+[0087.60–0090.00] and it's the key to this indicator's accuracy.
+[0090.00–0092.64] So when the histogram bars are inside this dead zone,
+[0092.64–0093.92] you don't trade, period.
+[0093.92–0097.84] This simple filter alone eliminates 70% of losing trades.
+[0097.84–0100.48] However, trading like this with just one indicator
+[0100.48–0101.84] is how accounts get blown.
+[0101.84–0104.24] Plus, you'll miss 70% of the best setups
+[0104.24–0106.56] because they happen while you're at work or asleep.
+[0106.56–0109.04] That's why we trade with fully automated strategies
+[0109.04–0110.98] that have proven multi-year performance
+[0110.98–0112.72] across every market condition.
+[0112.72–0116.04] This is exactly how traders consistently hit their targets,
+[0116.04–0117.80] whether passing prop firm challenges
+[0117.80–0120.50] or scaling personal accounts to six figures.
+[0120.50–0122.80] The best part, experience level doesn't matter.
+[0122.80–0124.28] The strategies work regardless
+[0124.28–0126.72] if you're a beginner or veteran as it's automated,
+[0126.72–0129.12] helping traders like Ethan, Doug, and Mia
+[0129.12–0132.36] build consistent income without being glued to screens.
+[0132.36–0135.16] We work with a limited group of 30 traders each month
+[0135.16–0138.12] to ensure everyone gets proper guidance and setup support.
+[0138.12–0140.68] If you wanna see how these automated systems perform
+[0140.68–0142.16] in real market conditions,
+[0142.16–0146.88] the first link below. Now, to get the most accurate signals possible with it, let's get your settings
+[0146.88–0151.28] right. Double click the indicator to access the settings panel. You'll see sensitivity, which
+[0151.28–0157.36] controls how responsive the indicator is to price changes. This sensitivity is set to 150 by default,
+[0157.36–0162.80] but I've found that 120 works better for most markets, as this gives you slightly faster signals
+[0162.80–0167.60] without too much noise. The Fast May Length is your Fast Mat D period. You want to keep this
+[0167.60–0170.52] this at 20 as it's been optimized for explosion detection.
+[0170.52–0173.02] The slow MA length is your slow Massey D period.
+[0173.02–0175.82] Keep this at 40 as it's perfect for the momentum calculations.
+[0175.82–0180.26] For most markets, set the BB channel length, which controls the Bollinger Band calculation
+[0180.26–0182.42] for the explosion line, to 20.
+[0182.42–0187.54] Then drop the BB set dev multiplier from the default 2 to 1.8 for cleaner signals.
+[0187.54–0189.30] Once that's done, click OK.
+[0189.30–0192.38] Now let's put it all together into a complete trading system that's been hidden for
+[0192.38–0193.46] most traders.
+[0193.46–0197.54] For long entries, first you want to wait for the green histogram to start rising.
+[0197.54–0200.94] This shows bullish momentum is building, not just a random spike.
+[0200.94–0204.94] Second, watch for the green histogram to cross above the explosion line, as this confirms
+[0204.94–0206.94] the momentum has enough force behind it.
+[0206.94–0211.02] Third, verify that both the histogram and the explosion line are above the dead zone
+[0211.02–0213.66] to make sure you're not trading in choppy conditions.
+[0213.66–0217.82] Fourth, and this is critical, wait for the explosion line itself to be rising.
+[0217.82–0221.42] It's a signal that volatility is supporting the move, not fighting it.
+[0221.42–0225.98] Now, when all four conditions align, enter long at the next candle open.
+[0225.98–0231.02] Place your stop-loss just below the recent swing low and target 1.5 times your risk.
+[0231.02–0234.06] Let it run and as you can see, the trade was profitable.
+[0234.06–0237.50] For short entries, wait for the red histogram to start rising.
+[0237.50–0240.98] Then watch for the red histogram to cross above the explosion line.
+[0240.98–0243.90] This confirms the momentum has enough force behind it.
+[0243.90–0247.66] Third, verify that both the histogram and the explosion line are above the dead
+[0247.66–0248.66] zone.
+[0248.66–0253.98] Finally, make sure the explosion line itself is rising.
+[0253.98–0257.70] Now there are three exit triggers you can follow to get the best out of your
+[0257.70–0260.02] One is the primary exit.
+[0260.02–0261.98] This is your main exit signal.
+[0261.98–0266.78] When the histogram crosses back below the explosion line, it's an indication that the explosion
+[0266.78–0268.14] is losing momentum.
+[0268.14–0269.82] Two is the secondary exit.
+[0269.82–0274.54] Now when the explosion line itself starts falling, it means volatility is contracting,
+[0274.54–0277.34] reducing the potential for continued explosive moves.
+[0277.34–0279.14] And three is emergency exit.
+[0279.14–0282.42] This occurs when the histogram drops back into the dead zone, which means the
+[0282.42–0284.70] market is returning to choppy conditions.
+[0284.70–0288.54] The beauty of this system is that it keeps you in explosive moves while getting you out
+[0288.54–0290.62] before the market turns against you.
+[0290.62–0294.74] And if you're a more experienced trader, you can use the numerical values shown in the
+[0294.74–0297.30] status line to fine-tune your entries.
+[0297.30–0302.90] So when the histogram value is more than 2x, the explosion line value, you've got an extremely
+[0302.90–0304.02] strong signal.
+[0304.02–0307.82] But here's the thing about trading manually, you're going to miss like 80% of the best
+[0307.82–0309.94] setups because they happen while you're sleeping.
+[0309.94–0313.16] I mean, look at what these algorithms are doing at 3am.
+[0313.16–0316.10] This is exactly why the smart traders automate everything.
+[0316.10–0317.72] No watching charts all day.
+[0317.72–0319.00] Not getting emotional.
+[0319.00–0320.00] Just results.
+[0320.00–0324.00] We've got over 600 traders already using these exact same systems.
+[0324.00–0328.66] So if you want strategies that are literally trading for you 24-7, just click that first
+[0328.66–0331.28] link below before we close applications.
+[0331.28–0334.70] Now different markets require different settings for maximum profits.
+[0334.70–0340.76] For forex pairs, set sensitivity to 100, and BB SidDev multiplier to 2.2.
+[0340.76–0345.20] markets have more institutional manipulation, so you need slightly less sensitive settings
+[0345.20–0346.70] to avoid false signals.
+[0346.70–0351.32] Ensure you focus on the London and NY sessions overlap when the most explosive moves happen.
+[0351.32–0356.88] For crypto, bump sensitivity to 180 and reduce BB's state of multiplier to 1.5.
+[0356.88–0360.80] Crypto moves are naturally more explosive, so you need faster settings to catch them
+[0360.80–0361.80] early.
+[0361.80–0365.20] Pay special attention to the dead zone in crypto as it's wider, which means fewer
+[0365.20–0366.76] but higher quality signals.
+[0366.76–0372.08] For gold, set sensitivity to 90 and BB said dev, multiplier to 2.5.
+[0372.08–0376.04] Gold has unique volatility patterns that require more conservative settings.
+[0376.04–0380.08] The dead zone filter is especially important in gold trading because it helps you avoid
+[0380.08–0382.00] the notorious false breakouts.
+[0382.00–0387.80] For stocks, keep sensitivity at 120 but bump BB channel length to 25.
+[0387.80–0391.84] Stocks trend more consistently, so you can use slightly longer periods for smoother
+[0391.84–0392.84] signals.
+[0392.84–0395.84] Avoid the first 30 minutes after market open when the indicator can give false
+[0395.84–0397.44] signals due to gap activity.
+[0397.44–0402.76] Now, while the WADA ATAR explosion by 2 is a powerful secret weapon, even the best indicators
+[0402.76–0404.68] need a complete system behind them.
+[0404.68–0408.96] So, if you want to skip years of trial and error and start trading with proven automated
+[0408.96–0413.48] strategies that work 24-7, click the first link in the description to get access to
+[0413.48–0415.68] the exact tools top traders are using.
+[0415.68–0417.76] Thanks for watching, and I'll see you in the next one.

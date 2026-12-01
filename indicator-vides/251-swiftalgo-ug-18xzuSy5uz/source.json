@@ -1,0 +1,24 @@
+{
+  "index": 251,
+  "creator": "SwiftAlgo UG",
+  "url": "https://www.facebook.com/share/r/18xzuSy5uz/",
+  "group": "9:07 AM (16)",
+  "directory": "251-swiftalgo-ug-18xzuSy5uz",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:13:00.458484+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 1454045,
+    "sha256": "d5beb8ab998f053947c49c53cb492ee36634eafa86353cb71a6ed1ec32d3432d",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:13:05.611410+00:00"
+  },
+  "title": "65K views · 626 reactions | This AI = a game changer 🫣 #stocks #crypto #forex #tradingview | SwiftAlgo UG",
+  "video_id": "4469255916659545",
+  "duration": 12.468,
+  "resolved_url": "https://m.facebook.com/watch/?v=4469255916659545&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.303483+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

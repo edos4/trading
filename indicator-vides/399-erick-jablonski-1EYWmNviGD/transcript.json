@@ -1,0 +1,143 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:32:29.414017+00:00",
+  "language": "en",
+  "language_probability": 0.9987321496009827,
+  "duration": 37.33625,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.36,
+      "text": "Oh, how much easier can I make this?",
+      "avg_logprob": -0.164,
+      "no_speech_prob": 0.07
+    },
+    {
+      "start": 2.36,
+      "end": 3.84,
+      "text": "Start on the 15 minute chart.",
+      "avg_logprob": -0.164,
+      "no_speech_prob": 0.07
+    },
+    {
+      "start": 3.84,
+      "end": 5.88,
+      "text": "If price is going up, we want to buy.",
+      "avg_logprob": -0.164,
+      "no_speech_prob": 0.07
+    },
+    {
+      "start": 5.88,
+      "end": 7.88,
+      "text": "If price is going down, we want to sell.",
+      "avg_logprob": -0.164,
+      "no_speech_prob": 0.07
+    },
+    {
+      "start": 7.88,
+      "end": 9.52,
+      "text": "Here the chart is going up, so we're gonna buy.",
+      "avg_logprob": -0.164,
+      "no_speech_prob": 0.07
+    },
+    {
+      "start": 9.52,
+      "end": 12.84,
+      "text": "Wait until 9.30 a.m. Eastern and mark that opening price.",
+      "avg_logprob": -0.164,
+      "no_speech_prob": 0.07
+    },
+    {
+      "start": 12.84,
+      "end": 14.08,
+      "text": "Then wait for two things to happen.",
+      "avg_logprob": -0.164,
+      "no_speech_prob": 0.07
+    },
+    {
+      "start": 14.08,
+      "end": 15.44,
+      "text": "Since we know the chart is going up,",
+      "avg_logprob": -0.164,
+      "no_speech_prob": 0.07
+    },
+    {
+      "start": 15.44,
+      "end": 17.44,
+      "text": "we're going to wait for at least one more red candle",
+      "avg_logprob": -0.164,
+      "no_speech_prob": 0.07
+    },
+    {
+      "start": 17.44,
+      "end": 18.8,
+      "text": "to form, like it did right here.",
+      "avg_logprob": -0.164,
+      "no_speech_prob": 0.07
+    },
+    {
+      "start": 18.8,
+      "end": 20.24,
+      "text": "And we're gonna wait for it to touch",
+      "avg_logprob": -0.164,
+      "no_speech_prob": 0.07
+    },
+    {
+      "start": 20.24,
+      "end": 21.28,
+      "text": "this opening price again.",
+      "avg_logprob": -0.164,
+      "no_speech_prob": 0.07
+    },
+    {
+      "start": 21.28,
+      "end": 22.4,
+      "text": "Now you just wait for price to break",
+      "avg_logprob": -0.164,
+      "no_speech_prob": 0.07
+    },
+    {
+      "start": 22.4,
+      "end": 24.72,
+      "text": "above that red candle to enter your trade and buy.",
+      "avg_logprob": -0.164,
+      "no_speech_prob": 0.07
+    },
+    {
+      "start": 24.72,
+      "end": 26.76,
+      "text": "The stop loss would go underneath the swing loan.",
+      "avg_logprob": -0.164,
+      "no_speech_prob": 0.07
+    },
+    {
+      "start": 26.76,
+      "end": 28.0,
+      "text": "And for take profit, we would aim for",
+      "avg_logprob": -0.164,
+      "no_speech_prob": 0.07
+    },
+    {
+      "start": 28.0,
+      "end": 32.64,
+      "text": "1 to 2.5 per squad ratio. And then that's it. Just let the trade play out. This is a variation",
+      "avg_logprob": -0.275,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 32.64,
+      "end": 35.88,
+      "text": "of a strategy I learned from rake trades, which has gotten me three payouts. So go try",
+      "avg_logprob": -0.275,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 35.88,
+      "end": 37.28,
+      "text": "it out for yourself and see. Peace.",
+      "avg_logprob": -0.275,
+      "no_speech_prob": 0.042
+    }
+  ]
+}

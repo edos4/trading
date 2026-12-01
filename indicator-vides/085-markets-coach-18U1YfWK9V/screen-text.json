@@ -1,0 +1,256 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 4.72,
+      "frame": "01-0004.72s.jpg",
+      "lines": [
+        {
+          "text": "e",
+          "confidence": 0.8168
+        },
+        {
+          "text": "PATTERN SCANNER",
+          "confidence": 0.9656
+        },
+        {
+          "text": "scanning",
+          "confidence": 0.9366
+        },
+        {
+          "text": "ELLIOTT",
+          "confidence": 0.9579
+        },
+        {
+          "text": "Wave 5 count",
+          "confidence": 0.9611
+        },
+        {
+          "text": "COUNT",
+          "confidence": 0.9688
+        },
+        {
+          "text": "FIB 61.8",
+          "confidence": 0.9428
+        },
+        {
+          "text": "Retracement",
+          "confidence": 0.9625
+        },
+        {
+          "text": "RATIO",
+          "confidence": 0.9518
+        },
+        {
+          "text": "MA CROSS",
+          "confidence": 0.9513
+        },
+        {
+          "text": "50 / 200",
+          "confidence": 0.9436
+        },
+        {
+          "text": "TREND",
+          "confidence": 0.9574
+        },
+        {
+          "text": "STRUCTURE",
+          "confidence": 0.9674
+        },
+        {
+          "text": "WYCKOFF",
+          "confidence": 0.9577
+        },
+        {
+          "text": "Up thrust",
+          "confidence": 0.9619
+        },
+        {
+          "text": "GARTLEY 222",
+          "confidence": 0.9451
+        },
+        {
+          "text": "Thrust - 3 waves",
+          "confidence": 0.8303
+        },
+        {
+          "text": "PATTERN",
+          "confidence": 0.9643
+        },
+        {
+          "text": "if | was going",
+          "confidence": 0.9112
+        },
+        {
+          "text": "to pick one",
+          "confidence": 0.9595
+        }
+      ]
+    },
+    {
+      "seconds": 9.43,
+      "frame": "02-0009.43s.jpg",
+      "lines": [
+        {
+          "text": "e",
+          "confidence": 0.9061
+        },
+        {
+          "text": "PATTERN SCANNER",
+          "confidence": 0.9605
+        },
+        {
+          "text": "1 selected",
+          "confidence": 0.7796
+        },
+        {
+          "text": "THE AUTHOR",
+          "confidence": 0.9642
+        },
+        {
+          "text": "HM Gartley",
+          "confidence": 0.9149
+        },
+        {
+          "text": "by the name of",
+          "confidence": 0.9673
+        },
+        {
+          "text": "|",
+          "confidence": 0.5933
+        }
+      ]
+    },
+    {
+      "seconds": 14.15,
+      "frame": "03-0014.15s.jpg",
+      "lines": [
+        {
+          "text": "=) ue",
+          "confidence": 0.6254
+        },
+        {
+          "text": "it’s an absolute gem",
+          "confidence": 0.9612
+        }
+      ]
+    },
+    {
+      "seconds": 18.87,
+      "frame": "04-0018.87s.jpg",
+      "lines": [
+        {
+          "text": "e",
+          "confidence": 0.827
+        },
+        {
+          "text": "PATTERN SCANNER",
+          "confidence": 0.9594
+        },
+        {
+          "text": "1 selected",
+          "confidence": 0.8199
+        },
+        {
+          "text": "Source Profits in the Stock Market, page 222, Figure 27",
+          "confidence": 0.9628
+        },
+        {
+          "text": "B",
+          "confidence": 0.9174
+        },
+        {
+          "text": "is calleda",
+          "confidence": 0.8145
+        },
+        {
+          "text": "222",
+          "confidence": 0.9163
+        },
+        {
+          "text": "|",
+          "confidence": 0.6417
+        }
+      ]
+    },
+    {
+      "seconds": 23.58,
+      "frame": "05-0023.58s.jpg",
+      "lines": [
+        {
+          "text": "SAME FAMILY - 2 SELECTED",
+          "confidence": 0.8846
+        },
+        {
+          "text": "UP THRUST",
+          "confidence": 0.7624
+        },
+        {
+          "text": "UP THRUST",
+          "confidence": 0.9592
+        },
+        {
+          "text": "BREAK J",
+          "confidence": 0.8742
+        },
+        {
+          "text": "CE STOPS",
+          "confidence": 0.9602
+        }
+      ]
+    },
+    {
+      "seconds": 28.3,
+      "frame": "06-0028.30s.jpg",
+      "lines": [
+        {
+          "text": "e",
+          "confidence": 0.8089
+        },
+        {
+          "text": "GARTLEY 222 - THE TRADE",
+          "confidence": 0.921
+        },
+        {
+          "text": "SELL SHORT",
+          "confidence": 0.9634
+        },
+        {
+          "text": "and thena",
+          "confidence": 0.5676
+        },
+        {
+          "text": "three-wave pullback",
+          "confidence": 0.9396
+        },
+        {
+          "text": "|",
+          "confidence": 0.5561
+        }
+      ]
+    },
+    {
+      "seconds": 33.02,
+      "frame": "07-0033.02s.jpg",
+      "lines": [
+        {
+          "text": "—",
+          "confidence": 0.7169
+        },
+        {
+          "text": "TRADING PSYCHOLOGY BY GUY LEVY",
+          "confidence": 0.9627
+        },
+        {
+          "text": "Markets Coach",
+          "confidence": 0.9649
+        }
+      ]
+    }
+  ]
+}

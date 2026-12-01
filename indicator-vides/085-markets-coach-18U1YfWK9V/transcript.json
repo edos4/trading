@@ -1,0 +1,52 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:05:17.018621+00:00",
+  "language": "en",
+  "language_probability": 0.9917446970939636,
+  "duration": 33.152,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.28,
+      "text": "What are your favorite entry and exit methods?",
+      "avg_logprob": -0.176,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 3.28,
+      "end": 8.88,
+      "text": "If I was going to pick one methodology, I would look at a gentleman by the name of H. M.",
+      "avg_logprob": -0.176,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 8.88,
+      "end": 14.64,
+      "text": "Garkley. He wrote a book in 1930 called Profits in the Stock Market. It's an absolute gem.",
+      "avg_logprob": -0.176,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 14.64,
+      "end": 20.88,
+      "text": "On page 222, there's a pattern and the pattern is called a Gartley 222. Very,",
+      "avg_logprob": -0.176,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 20.88,
+      "end": 27.44,
+      "text": "very similar to Richard Wyckoff's upthrust. A Gartley 222 is a thrust up the page",
+      "avg_logprob": -0.176,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 27.44,
+      "end": 31.6,
+      "text": "and then a three-wave pullback. That's my favorite entry tool.",
+      "avg_logprob": -0.34,
+      "no_speech_prob": 0.012
+    }
+  ]
+}

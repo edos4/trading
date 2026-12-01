@@ -1,0 +1,789 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "TRADING",
+          "confidence": 0.963
+        },
+        {
+          "text": "i",
+          "confidence": 0.6342
+        },
+        {
+          "text": "{",
+          "confidence": 0.8435
+        }
+      ]
+    },
+    {
+      "seconds": 25.39,
+      "frame": "01-0025.39s.jpg",
+      "lines": [
+        {
+          "text": "TRADING",
+          "confidence": 0.9649
+        },
+        {
+          "text": "i Vi",
+          "confidence": 0.5734
+        },
+        {
+          "text": "|",
+          "confidence": 0.8253
+        },
+        {
+          "text": "| il |",
+          "confidence": 0.8135
+        },
+        {
+          "text": "connecting the",
+          "confidence": 0.9629
+        },
+        {
+          "text": "Ht",
+          "confidence": 0.7012
+        },
+        {
+          "text": "bodies of candles??",
+          "confidence": 0.9428
+        },
+        {
+          "text": "y",
+          "confidence": 0.7719
+        }
+      ]
+    },
+    {
+      "seconds": 50.77,
+      "frame": "02-0050.77s.jpg",
+      "lines": [
+        {
+          "text": "RADING",
+          "confidence": 0.8998
+        },
+        {
+          "text": "i",
+          "confidence": 0.5648
+        },
+        {
+          "text": "ie",
+          "confidence": 0.639
+        },
+        {
+          "text": "i",
+          "confidence": 0.5902
+        },
+        {
+          "text": "f",
+          "confidence": 0.7367
+        },
+        {
+          "text": "i",
+          "confidence": 0.6052
+        }
+      ]
+    },
+    {
+      "seconds": 76.16,
+      "frame": "03-0076.16s.jpg",
+      "lines": [
+        {
+          "text": "TRADING",
+          "confidence": 0.9595
+        },
+        {
+          "text": "ll",
+          "confidence": 0.8587
+        }
+      ]
+    },
+    {
+      "seconds": 101.54,
+      "frame": "04-0101.54s.jpg",
+      "lines": [
+        {
+          "text": "TRADING",
+          "confidence": 0.9625
+        },
+        {
+          "text": "ij",
+          "confidence": 0.7263
+        }
+      ]
+    },
+    {
+      "seconds": 126.93,
+      "frame": "05-0126.93s.jpg",
+      "lines": [
+        {
+          "text": "ir?",
+          "confidence": 0.7558
+        }
+      ]
+    },
+    {
+      "seconds": 152.31,
+      "frame": "06-0152.31s.jpg",
+      "lines": [
+        {
+          "text": "TRADING",
+          "confidence": 0.9633
+        }
+      ]
+    },
+    {
+      "seconds": 177.7,
+      "frame": "07-0177.70s.jpg",
+      "lines": [
+        {
+          "text": "TRADING",
+          "confidence": 0.9621
+        },
+        {
+          "text": "My,",
+          "confidence": 0.6425
+        }
+      ]
+    },
+    {
+      "seconds": 203.08,
+      "frame": "08-0203.08s.jpg",
+      "lines": [
+        {
+          "text": "enter",
+          "confidence": 0.967
+        },
+        {
+          "text": "rade",
+          "confidence": 0.9605
+        },
+        {
+          "text": "ches",
+          "confidence": 0.9234
+        }
+      ]
+    },
+    {
+      "seconds": 228.47,
+      "frame": "09-0228.47s.jpg",
+      "lines": [
+        {
+          "text": "TRADING",
+          "confidence": 0.9573
+        },
+        {
+          "text": "HOW TO DRAW",
+          "confidence": 0.9606
+        },
+        {
+          "text": "TREND LINES",
+          "confidence": 0.9653
+        }
+      ]
+    },
+    {
+      "seconds": 253.85,
+      "frame": "10-0253.85s.jpg",
+      "lines": [
+        {
+          "text": "TRADING",
+          "confidence": 0.9453
+        },
+        {
+          "text": "lt",
+          "confidence": 0.5904
+        },
+        {
+          "text": "ii",
+          "confidence": 0.7298
+        },
+        {
+          "text": "| Wl uf",
+          "confidence": 0.6182
+        },
+        {
+          "text": "il",
+          "confidence": 0.7263
+        },
+        {
+          "text": "swing low",
+          "confidence": 0.9681
+        },
+        {
+          "text": "|",
+          "confidence": 0.8866
+        }
+      ]
+    },
+    {
+      "seconds": 279.24,
+      "frame": "11-0279.24s.jpg",
+      "lines": [
+        {
+          "text": "TRADING",
+          "confidence": 0.9525
+        },
+        {
+          "text": "li",
+          "confidence": 0.7642
+        },
+        {
+          "text": "|",
+          "confidence": 0.6257
+        },
+        {
+          "text": "til",
+          "confidence": 0.585
+        }
+      ]
+    },
+    {
+      "seconds": 304.62,
+      "frame": "12-0304.62s.jpg",
+      "lines": [
+        {
+          "text": "RADING",
+          "confidence": 0.9076
+        },
+        {
+          "text": "if",
+          "confidence": 0.5507
+        },
+        {
+          "text": "pill",
+          "confidence": 0.6994
+        },
+        {
+          "text": "I",
+          "confidence": 0.626
+        }
+      ]
+    },
+    {
+      "seconds": 330.01,
+      "frame": "13-0330.01s.jpg",
+      "lines": [
+        {
+          "text": "RADING",
+          "confidence": 0.9069
+        },
+        {
+          "text": "if",
+          "confidence": 0.5596
+        },
+        {
+          "text": "|",
+          "confidence": 0.93
+        },
+        {
+          "text": "\"|",
+          "confidence": 0.601
+        },
+        {
+          "text": "iit",
+          "confidence": 0.7847
+        },
+        {
+          "text": "it",
+          "confidence": 0.823
+        },
+        {
+          "text": ",",
+          "confidence": 0.6409
+        }
+      ]
+    },
+    {
+      "seconds": 355.39,
+      "frame": "14-0355.39s.jpg",
+      "lines": [
+        {
+          "text": "TRADING",
+          "confidence": 0.9626
+        },
+        {
+          "text": "if",
+          "confidence": 0.5544
+        },
+        {
+          "text": "|",
+          "confidence": 0.7588
+        },
+        {
+          "text": "i il",
+          "confidence": 0.6256
+        },
+        {
+          "text": "if",
+          "confidence": 0.773
+        },
+        {
+          "text": "|",
+          "confidence": 0.6718
+        },
+        {
+          "text": "i",
+          "confidence": 0.6439
+        }
+      ]
+    },
+    {
+      "seconds": 380.78,
+      "frame": "15-0380.78s.jpg",
+      "lines": [
+        {
+          "text": "step 2: connect the swing points",
+          "confidence": 0.9633
+        },
+        {
+          "text": "TRADING",
+          "confidence": 0.9578
+        },
+        {
+          "text": "ul",
+          "confidence": 0.558
+        },
+        {
+          "text": "Mg",
+          "confidence": 0.5671
+        },
+        {
+          "text": "Ny",
+          "confidence": 0.5666
+        },
+        {
+          "text": "i",
+          "confidence": 0.6081
+        },
+        {
+          "text": "!",
+          "confidence": 0.7912
+        }
+      ]
+    },
+    {
+      "seconds": 406.16,
+      "frame": "16-0406.16s.jpg",
+      "lines": [
+        {
+          "text": "HIGH WINRATE",
+          "confidence": 0.9195
+        },
+        {
+          "text": "LINE STRATEG",
+          "confidence": 0.859
+        }
+      ]
+    },
+    {
+      "seconds": 431.55,
+      "frame": "17-0431.55s.jpg",
+      "lines": [
+        {
+          "text": "TRADING",
+          "confidence": 0.958
+        },
+        {
+          "text": "i",
+          "confidence": 0.5582
+        },
+        {
+          "text": "this pattern",
+          "confidence": 0.9437
+        },
+        {
+          "text": "i",
+          "confidence": 0.826
+        },
+        {
+          "text": "always work",
+          "confidence": 0.966
+        }
+      ]
+    },
+    {
+      "seconds": 456.93,
+      "frame": "18-0456.93s.jpg",
+      "lines": [
+        {
+          "text": "at",
+          "confidence": 0.5584
+        },
+        {
+          "text": "| |",
+          "confidence": 0.6574
+        }
+      ]
+    },
+    {
+      "seconds": 482.32,
+      "frame": "19-0482.32s.jpg",
+      "lines": [
+        {
+          "text": "an",
+          "confidence": 0.8472
+        },
+        {
+          "text": "tors ~ oo | 44 Replay |",
+          "confidence": 0.8169
+        },
+        {
+          "text": "el",
+          "confidence": 0.5575
+        },
+        {
+          "text": "TRADING",
+          "confidence": 0.955
+        },
+        {
+          "text": "|",
+          "confidence": 0.6207
+        },
+        {
+          "text": "i",
+          "confidence": 0.5645
+        },
+        {
+          "text": "i |",
+          "confidence": 0.7751
+        },
+        {
+          "text": "L,",
+          "confidence": 0.5919
+        }
+      ]
+    },
+    {
+      "seconds": 507.7,
+      "frame": "20-0507.70s.jpg",
+      "lines": [
+        {
+          "text": "TRADING",
+          "confidence": 0.963
+        }
+      ]
+    },
+    {
+      "seconds": 533.09,
+      "frame": "21-0533.09s.jpg",
+      "lines": [
+        {
+          "text": "TRADING",
+          "confidence": 0.9622
+        },
+        {
+          "text": "we treat trend |",
+          "confidence": 0.96
+        },
+        {
+          "text": "|",
+          "confidence": 0.8842
+        },
+        {
+          "text": "Id",
+          "confidence": 0.9631
+        }
+      ]
+    },
+    {
+      "seconds": 558.48,
+      "frame": "22-0558.48s.jpg",
+      "lines": [
+        {
+          "text": "TRADING",
+          "confidence": 0.9621
+        },
+        {
+          "text": "|",
+          "confidence": 0.6777
+        },
+        {
+          "text": "|",
+          "confidence": 0.8794
+        }
+      ]
+    },
+    {
+      "seconds": 583.86,
+      "frame": "23-0583.86s.jpg",
+      "lines": [
+        {
+          "text": "TRADING",
+          "confidence": 0.9591
+        },
+        {
+          "text": "custom settings",
+          "confidence": 0.9634
+        },
+        {
+          "text": "/X,",
+          "confidence": 0.6064
+        },
+        {
+          "text": "WAN",
+          "confidence": 0.7054
+        }
+      ]
+    },
+    {
+      "seconds": 609.25,
+      "frame": "24-0609.25s.jpg",
+      "lines": [
+        {
+          "text": "TRADING",
+          "confidence": 0.9592
+        },
+        {
+          "text": "ull",
+          "confidence": 0.5786
+        }
+      ]
+    },
+    {
+      "seconds": 634.63,
+      "frame": "25-0634.63s.jpg",
+      "lines": [
+        {
+          "text": "confluence",
+          "confidence": 0.9691
+        },
+        {
+          "text": "TRADING",
+          "confidence": 0.9613
+        },
+        {
+          "text": "alll",
+          "confidence": 0.7808
+        },
+        {
+          "text": "pri",
+          "confidence": 0.6359
+        },
+        {
+          "text": "=",
+          "confidence": 0.6719
+        }
+      ]
+    },
+    {
+      "seconds": 660.02,
+      "frame": "26-0660.02s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.5942
+        }
+      ]
+    },
+    {
+      "seconds": 685.4,
+      "frame": "27-0685.40s.jpg",
+      "lines": [
+        {
+          "text": "TRADING",
+          "confidence": 0.9618
+        },
+        {
+          "text": "i",
+          "confidence": 0.8315
+        },
+        {
+          "text": "|",
+          "confidence": 0.7245
+        },
+        {
+          "text": "\\",
+          "confidence": 0.5543
+        },
+        {
+          "text": "|",
+          "confidence": 0.9633
+        }
+      ]
+    },
+    {
+      "seconds": 710.79,
+      "frame": "28-0710.79s.jpg",
+      "lines": [
+        {
+          "text": "TRADING",
+          "confidence": 0.9666
+        },
+        {
+          "text": "TREND LINE",
+          "confidence": 0.9634
+        },
+        {
+          "text": "REAKO",
+          "confidence": 0.9019
+        }
+      ]
+    },
+    {
+      "seconds": 736.17,
+      "frame": "29-0736.17s.jpg",
+      "lines": [
+        {
+          "text": "the downtren¢",
+          "confidence": 0.788
+        },
+        {
+          "text": "TRADING",
+          "confidence": 0.9429
+        },
+        {
+          "text": "real or false?",
+          "confidence": 0.9648
+        },
+        {
+          "text": "ly",
+          "confidence": 0.6015
+        }
+      ]
+    },
+    {
+      "seconds": 761.56,
+      "frame": "30-0761.56s.jpg",
+      "lines": [
+        {
+          "text": "TRADING",
+          "confidence": 0.9471
+        },
+        {
+          "text": "Y",
+          "confidence": 0.6315
+        },
+        {
+          "text": "Lower low",
+          "confidence": 0.9643
+        }
+      ]
+    },
+    {
+      "seconds": 786.94,
+      "frame": "31-0786.94s.jpg",
+      "lines": [
+        {
+          "text": "ery",
+          "confidence": 0.6236
+        },
+        {
+          "text": "TRADING",
+          "confidence": 0.9643
+        },
+        {
+          "text": "broke out well",
+          "confidence": 0.9636
+        },
+        {
+          "text": "th",
+          "confidence": 0.7609
+        },
+        {
+          "text": "above trend line",
+          "confidence": 0.9593
+        }
+      ]
+    },
+    {
+      "seconds": 812.33,
+      "frame": "32-0812.33s.jpg",
+      "lines": [
+        {
+          "text": "| ‘Wr",
+          "confidence": 0.7312
+        },
+        {
+          "text": "TRADING",
+          "confidence": 0.9609
+        },
+        {
+          "text": "they were",
+          "confidence": 0.9623
+        },
+        {
+          "text": "Higher Ic low",
+          "confidence": 0.8784
+        },
+        {
+          "text": "|",
+          "confidence": 0.6257
+        },
+        {
+          "text": "entry points",
+          "confidence": 0.9658
+        },
+        {
+          "text": "low L,",
+          "confidence": 0.8482
+        },
+        {
+          "text": "her",
+          "confidence": 0.9688
+        }
+      ]
+    },
+    {
+      "seconds": 837.71,
+      "frame": "33-0837.71s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.9115
+        },
+        {
+          "text": "|",
+          "confidence": 0.9302
+        },
+        {
+          "text": "|",
+          "confidence": 0.5981
+        }
+      ]
+    },
+    {
+      "seconds": 863.1,
+      "frame": "34-0863.10s.jpg",
+      "lines": [
+        {
+          "text": "Higher high",
+          "confidence": 0.9648
+        },
+        {
+          "text": "Higher high",
+          "confidence": 0.9628
+        },
+        {
+          "text": "TRADING",
+          "confidence": 0.9649
+        },
+        {
+          "text": "|",
+          "confidence": 0.9321
+        },
+        {
+          "text": "“a",
+          "confidence": 0.5503
+        },
+        {
+          "text": "i |",
+          "confidence": 0.9208
+        }
+      ]
+    },
+    {
+      "seconds": 888.48,
+      "frame": "35-0888.48s.jpg",
+      "lines": [
+        {
+          "text": "I\"",
+          "confidence": 0.6363
+        }
+      ]
+    }
+  ]
+}

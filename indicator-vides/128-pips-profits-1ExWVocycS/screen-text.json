@@ -1,0 +1,461 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "HOW BREA",
+          "confidence": 0.9636
+        },
+        {
+          "text": "The Ultimate Guide to Bullish",
+          "confidence": 0.9653
+        },
+        {
+          "text": "ofits",
+          "confidence": 0.9399
+        },
+        {
+          "text": "Pips & Pr",
+          "confidence": 0.8922
+        },
+        {
+          "text": "RESISTANCE",
+          "confidence": 0.9582
+        },
+        {
+          "text": "4",
+          "confidence": 0.5967
+        },
+        {
+          "text": "CONFIRMATION",
+          "confidence": 0.9675
+        },
+        {
+          "text": "CONSOLIDATION",
+          "confidence": 0.9626
+        },
+        {
+          "text": "a",
+          "confidence": 0.5748
+        },
+        {
+          "text": "SUPPORT",
+          "confidence": 0.9614
+        },
+        {
+          "text": "CONFIRMATION",
+          "confidence": 0.9674
+        },
+        {
+          "text": "CONSOLIDATION",
+          "confidence": 0.9655
+        },
+        {
+          "text": "( \\",
+          "confidence": 0.6461
+        },
+        {
+          "text": "BREAKDOWN",
+          "confidence": 0.9596
+        },
+        {
+          "text": "Dupein",
+          "confidence": 0.8234
+        }
+      ]
+    },
+    {
+      "seconds": 1.41,
+      "frame": "01-0001.41s.jpg",
+      "lines": [
+        {
+          "text": "HOW BREA",
+          "confidence": 0.9654
+        },
+        {
+          "text": "The Ultimate Guide to Bullish",
+          "confidence": 0.9631
+        },
+        {
+          "text": "ofits",
+          "confidence": 0.9311
+        },
+        {
+          "text": "Pips & Pr",
+          "confidence": 0.8466
+        },
+        {
+          "text": "RESISTANCE",
+          "confidence": 0.9623
+        },
+        {
+          "text": "4",
+          "confidence": 0.6092
+        },
+        {
+          "text": "CONFIRMATION",
+          "confidence": 0.9646
+        },
+        {
+          "text": "CONSOLIDATION",
+          "confidence": 0.9628
+        },
+        {
+          "text": "a",
+          "confidence": 0.6525
+        },
+        {
+          "text": "SUPPORT",
+          "confidence": 0.9625
+        },
+        {
+          "text": "CONFIRMATION",
+          "confidence": 0.9676
+        },
+        {
+          "text": "CONSOLIDATION",
+          "confidence": 0.9648
+        },
+        {
+          "text": "BREAKDOWN",
+          "confidence": 0.9607
+        },
+        {
+          "text": "Dupein",
+          "confidence": 0.8645
+        }
+      ]
+    },
+    {
+      "seconds": 2.81,
+      "frame": "02-0002.81s.jpg",
+      "lines": [
+        {
+          "text": "HOW BREA",
+          "confidence": 0.9646
+        },
+        {
+          "text": "The Ultimate Guide to Bullish",
+          "confidence": 0.9641
+        },
+        {
+          "text": "ofits",
+          "confidence": 0.9311
+        },
+        {
+          "text": "Pips & Pr",
+          "confidence": 0.8466
+        },
+        {
+          "text": "ih,",
+          "confidence": 0.5604
+        },
+        {
+          "text": "RESISTANCE",
+          "confidence": 0.9646
+        },
+        {
+          "text": "4",
+          "confidence": 0.5565
+        },
+        {
+          "text": "CONFIRMATION",
+          "confidence": 0.9646
+        },
+        {
+          "text": "CONSOLIDATION",
+          "confidence": 0.9633
+        },
+        {
+          "text": "a",
+          "confidence": 0.628
+        },
+        {
+          "text": "SUPPORT",
+          "confidence": 0.9631
+        },
+        {
+          "text": "CONFIRMATION",
+          "confidence": 0.961
+        },
+        {
+          "text": "CONSOLIDATION",
+          "confidence": 0.9619
+        },
+        {
+          "text": "BREAKDOWN",
+          "confidence": 0.9605
+        },
+        {
+          "text": "Dupein",
+          "confidence": 0.8547
+        }
+      ]
+    },
+    {
+      "seconds": 4.22,
+      "frame": "03-0004.22s.jpg",
+      "lines": [
+        {
+          "text": "HOW BREA",
+          "confidence": 0.9651
+        },
+        {
+          "text": "The Ultimate Guide to Bullish",
+          "confidence": 0.9641
+        },
+        {
+          "text": "ofits",
+          "confidence": 0.9311
+        },
+        {
+          "text": "Pips & Pr",
+          "confidence": 0.8466
+        },
+        {
+          "text": "ih,",
+          "confidence": 0.5604
+        },
+        {
+          "text": "RESISTANCE",
+          "confidence": 0.961
+        },
+        {
+          "text": "4",
+          "confidence": 0.5565
+        },
+        {
+          "text": "CONFIRMATION",
+          "confidence": 0.9646
+        },
+        {
+          "text": "CONSOLIDATION",
+          "confidence": 0.9633
+        },
+        {
+          "text": "a",
+          "confidence": 0.6537
+        },
+        {
+          "text": "SUPPORT",
+          "confidence": 0.9631
+        },
+        {
+          "text": "CONFIRMATION",
+          "confidence": 0.961
+        },
+        {
+          "text": "A",
+          "confidence": 0.5501
+        },
+        {
+          "text": "CONSOLIDATION",
+          "confidence": 0.9619
+        },
+        {
+          "text": "BREAKDOWN",
+          "confidence": 0.9605
+        },
+        {
+          "text": "Dupein",
+          "confidence": 0.8547
+        }
+      ]
+    },
+    {
+      "seconds": 5.63,
+      "frame": "04-0005.63s.jpg",
+      "lines": [
+        {
+          "text": "HOW BREAKOUTS WORK",
+          "confidence": 0.9403
+        },
+        {
+          "text": "The Ultimate Guide",
+          "confidence": 0.9654
+        },
+        {
+          "text": "ps & Profits",
+          "confidence": 0.8184
+        },
+        {
+          "text": "RESISTANCE",
+          "confidence": 0.9678
+        },
+        {
+          "text": "= it,",
+          "confidence": 0.696
+        },
+        {
+          "text": "SUPPORT",
+          "confidence": 0.9632
+        },
+        {
+          "text": "att",
+          "confidence": 0.8605
+        },
+        {
+          "text": "CONFIRMATION",
+          "confidence": 0.9613
+        },
+        {
+          "text": "CONSOLIDATION",
+          "confidence": 0.9669
+        },
+        {
+          "text": "Dupein",
+          "confidence": 0.8098
+        }
+      ]
+    },
+    {
+      "seconds": 7.04,
+      "frame": "05-0007.04s.jpg",
+      "lines": [
+        {
+          "text": "HOW BREAKOUTS WORK",
+          "confidence": 0.9403
+        },
+        {
+          "text": "The Ultimate Guide",
+          "confidence": 0.9654
+        },
+        {
+          "text": "ps & Profits",
+          "confidence": 0.8184
+        },
+        {
+          "text": "RESISTANCE",
+          "confidence": 0.9678
+        },
+        {
+          "text": "= it,",
+          "confidence": 0.6946
+        },
+        {
+          "text": "SUPPORT",
+          "confidence": 0.9646
+        },
+        {
+          "text": "att",
+          "confidence": 0.8605
+        },
+        {
+          "text": "CONFIRMATION",
+          "confidence": 0.9613
+        },
+        {
+          "text": "CONSOLIDATION",
+          "confidence": 0.9669
+        },
+        {
+          "text": "Dupein",
+          "confidence": 0.8098
+        }
+      ]
+    },
+    {
+      "seconds": 8.44,
+      "frame": "06-0008.44s.jpg",
+      "lines": [
+        {
+          "text": "HOW BREAKOUTS WORK",
+          "confidence": 0.9403
+        },
+        {
+          "text": "The Ultimate Guide",
+          "confidence": 0.9654
+        },
+        {
+          "text": "ps & Profits",
+          "confidence": 0.8184
+        },
+        {
+          "text": "RESISTANCE",
+          "confidence": 0.9678
+        },
+        {
+          "text": "= it,",
+          "confidence": 0.6946
+        },
+        {
+          "text": "ma",
+          "confidence": 0.6351
+        },
+        {
+          "text": "SUPPORT",
+          "confidence": 0.9646
+        },
+        {
+          "text": "att",
+          "confidence": 0.8605
+        },
+        {
+          "text": "CONFIRMATION",
+          "confidence": 0.9613
+        },
+        {
+          "text": "CONSOLIDATION",
+          "confidence": 0.9669
+        },
+        {
+          "text": "Dupein",
+          "confidence": 0.8098
+        }
+      ]
+    },
+    {
+      "seconds": 9.85,
+      "frame": "07-0009.85s.jpg",
+      "lines": [
+        {
+          "text": "HOW BREAKOUTS WORK",
+          "confidence": 0.9403
+        },
+        {
+          "text": "The Ultimate Guide",
+          "confidence": 0.9654
+        },
+        {
+          "text": "ps & Profits",
+          "confidence": 0.8184
+        },
+        {
+          "text": "RESISTANCE",
+          "confidence": 0.9678
+        },
+        {
+          "text": "= it,",
+          "confidence": 0.6946
+        },
+        {
+          "text": "ma",
+          "confidence": 0.6351
+        },
+        {
+          "text": "SUPPORT",
+          "confidence": 0.9646
+        },
+        {
+          "text": "att",
+          "confidence": 0.8605
+        },
+        {
+          "text": "CONFIRMATION",
+          "confidence": 0.9613
+        },
+        {
+          "text": "CONSOLIDATION",
+          "confidence": 0.9669
+        },
+        {
+          "text": "Dupein",
+          "confidence": 0.8098
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "index": 207,
+  "creator": "forex master",
+  "url": "https://www.facebook.com/share/r/16XbRnLYafR/",
+  "group": "9:04 AM (17)",
+  "directory": "207-forex-master-16XbRnLYafR",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:11:32.096508+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 386301,
+    "sha256": "b11676bfd766eb74a387d196a667b5d656dc0b3383e4c0696da2312b495c5334",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:11:36.611628+00:00"
+  },
+  "title": "1.3K views · 15 reactions | #smctrading #tradingsetup #Priceaction #GoldTrading #tradinglife | forex master",
+  "video_id": "1095693810111489",
+  "duration": 15.0,
+  "resolved_url": "https://m.facebook.com/watch/?v=1095693810111489&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.291915+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text, and saved caption; no useful spoken rule set"
+}

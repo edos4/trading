@@ -1,0 +1,130 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+|
+
+[4.22s frame 01-0004.22s.jpg]
+88)
+Win
+4%
+89)
+Win
+7%
+90)
+Win
+9%
+91)
+Loss
+-3%
+Win
+11%
+92)
+93)
+Win
+7%
+94)
+Win
+3%
+95)
+Loss
+-4%
+96)
+Win
+7%
+97)
+Win
+6%
+98)
+Win
+13%
+Win
+4%
+99)
+-
+
+[8.44s frame 02-0008.44s.jpg]
+TradingView
+
+[12.66s frame 03-0012.66s.jpg]
+Indicators, Metrics & Strategies
+Q
+FAVORITES
+LY Favorites
+& V2 Indicator
+2
+3k [RS]Support and Resistance VO
+fii Technicals
+MY SCRIPTS
+dif] Financials
+DEMA and
+2
+Community Scripts
+TECHNICALS
+Supertrend
+Supertrend
+Upside Tasuki Gap - Bullish
+Downside Tasuki Gap - Bearish
+Know Sure Thing
+FINANCIALS
+Sustainable growth rate
+Issuance/retirement of stock, net
+
+[16.89s frame 04-0016.89s.jpg]
+Ebix, Inc. : TradingView K
+DEMA 9 close 39.54
+Supertrend 10 hl2 3 38.94 n/a n/a n/a n/a n/a
+Aa
++
+
+[21.11s frame 05-0021.11s.jpg]
+t
+Replay
+) -0.72 (-1.82%)
+DEMA
+Es Style
+Timeframe Chart
+@
+Length
+9
+Source
+close
+Defaults ~
+Cancel
+10
+Trading Panel
+
+[25.33s frame 06-0025.33s.jpg]
+t
+Replay
+) C38.85 -0.72 (-1.82%)
+DEMA
+Inputs
+Style
+Visibility
+OUTPUTS
+Precision
+B
+Labels o1
+v Values in
+Defaults
+)
+100%
+Thickness
+Trading Panel
+
+[29.55s frame 07-0029.55s.jpg]
+AA
+Supertrend
+Inputs
+Style
+Visibility
+Indicator Timeframe Chart
+ATR Periqd
+Source
+ATR Multiplier
+2
+Change ATR Calculation Method ?
+Show Buy/Sell Signals ?
+On/Off ?
+Defaults ~
+| Cancel

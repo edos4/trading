@@ -1,0 +1,73 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:26:34.376599+00:00",
+  "language": "en",
+  "language_probability": 0.9996644258499146,
+  "duration": 23.7226875,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.8,
+      "text": "Stop trading the little moves inside of a price range.",
+      "avg_logprob": -0.158,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 3.8,
+      "end": 6.04,
+      "text": "It's the fastest way to lose.",
+      "avg_logprob": -0.158,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 6.04,
+      "end": 8.28,
+      "text": "Price dips to a small lower low.",
+      "avg_logprob": -0.158,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 8.28,
+      "end": 10.68,
+      "text": "You panic, you call it bearish and you're sure.",
+      "avg_logprob": -0.158,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 10.68,
+      "end": 14.48,
+      "text": "But that was internal structure, not your real swing.",
+      "avg_logprob": -0.158,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 14.48,
+      "end": 16.0,
+      "text": "The trend never changed.",
+      "avg_logprob": -0.158,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 16.0,
+      "end": 18.44,
+      "text": "You just shorted a healthy up trend.",
+      "avg_logprob": -0.158,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 18.44,
+      "end": 21.52,
+      "text": "Mark only the external swings and ignore the rest",
+      "avg_logprob": -0.158,
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 21.52,
+      "end": 23.28,
+      "text": "and you stop fighting the trend.",
+      "avg_logprob": -0.158,
+      "no_speech_prob": 0.0
+    }
+  ]
+}

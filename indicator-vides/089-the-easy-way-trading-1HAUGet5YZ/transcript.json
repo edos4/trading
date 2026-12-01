@@ -1,0 +1,59 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:05:31.886975+00:00",
+  "language": "en",
+  "language_probability": 0.9996281862258911,
+  "duration": 43.955375,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.84,
+      "text": "bearish harami. But don't sell it right away. First, read the structure. Higher low, higher",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.034
+    },
+    {
+      "start": 7.84,
+      "end": 15.76,
+      "text": "high. Higher low, higher high. Buyers are in control. The last high taps resistance with",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.034
+    },
+    {
+      "start": 15.76,
+      "end": 22.72,
+      "text": "a big green candle. Then a small red candle forms inside it. That's the bearish harami.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.034
+    },
+    {
+      "start": 23.44,
+      "end": 29.2,
+      "text": "Then price breaks the last higher low. That's your break of structure. Now wait for price",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.034
+    },
+    {
+      "start": 29.2,
+      "end": 35.68,
+      "text": "to come back and retest the small inside candle. That's your entry, with your stop above its high.",
+      "avg_logprob": -0.203,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 36.8,
+      "end": 43.36,
+      "text": "Target the demand zone where the rally started. Save this setup and follow for one candlestick pattern",
+      "avg_logprob": -0.203,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 43.36,
+      "end": 51.36,
+      "text": "a day.",
+      "avg_logprob": -0.203,
+      "no_speech_prob": 0.011
+    }
+  ]
+}

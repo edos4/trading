@@ -1,0 +1,308 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+2m
+15m
+2h
+4h
+ID
+IW
+00 Charts v
+/
+® XAUUSD am
+A
+0: 4,4
+44
+4
+4
+4
+>
+E
+ONE
+USD
+1Hr
+f
+Target 1
+(")
+12:30
+29
+1
+30
+Sep
+12:30
+12:30
+A
+1D
+§D
+IM
+3M
+6M
+Y
+A
+10:16:17
+
+[2.93s frame 01-0002.93s.jpg]
+lh v
+Im
+om
+m
+15m
+2h
+4h
+ID
+W
+® XAUUSD
+OO Charts v
+/
+44
+44
+2
+L
+2.
+2.2
+>
+1Hr
+BOS
+>
+Sep
+12:30
+12:30
+ID
+D
+IM
+3M
+M
+Y
+A
+TC+
+To
+
+[5.86s frame 02-0005.86s.jpg]
+lh v
+Im
+om
+2m
+15m
+|
+2h
+4h
+ID
+l
+® XAUUSD
+O00 Charts v
+/
+44
+4,44
+44
+3
+2
+>
+1Hr
+)
+12:30
+12:30
+31 130
+ID
+5D
+IM
+3M
+M
+Y
+A
+10:14
+
+[8.79s frame 03-0008.79s.jpg]
+lh v
+Im
+3m
+5m
+15m
+|
+2h
+4h
+ID
+® XAUUSD
+IW Charts
+4,44
+4,441.74
+4
+2.
+45
+2.2
+1Hr
+bri
+\
+i|
+’
+\|
+BOS
+BOS
++t
+29
+12:30
+sp 26183
+ID
+IM
+3M
+6M
+Y
+5Y
+A
+10:14:25
+UTC+05:30
+GoTo
+
+[11.72s frame 04-0011.72s.jpg]
+® XAUUSD Im 3m 5m 2h 4h ID W OO charts v
+4,44
+44
+4,44
+444
+>
+ONE
+C
+1Hr
+Supply OB
+|
+BOS
++ Bos
+Target |
+>
+12:30
+29
+12:30
+12:30
+ie
+A
+ID
+5D
+6D
+IM
+3M
+6M
+Y
+5Y
+A
+10:15:56 (UTC+
+GoTo.
+
+[14.65s frame 05-0014.65s.jpg]
+5m
+15m
+2h
+4h
+ID
+® Im 3m
+Iw charts v
+44
+4,449.13
+é
+> 06
+ONE
+4,455.98 L: 4,446.25
+2
+1Hr
+Stop: 15.63 (0.35%), Amount: 750
+Risk/Return: 3.78
+BOS
+0S
+12:30
+29
+12:30
+Z
+12:30
+12:30
+ID
+5D
+15D
+IM
+3M
+6M
+Y
+5Y
+A
+10:16:04 (UTC+05:30
+GoTo
+
+[17.59s frame 06-0017.59s.jpg]
+5m
+15m
+2h
+4h
+ID
+IW Charts v j
+® XAUUSD am
+444414
+AA
+(
+44
+K
+> 06
+ONE
+0: 4,443.14
+L
+1Hr
+|
+BOS
+i}
+Target 1
+12:30
+29
+12:30
+Sep
+12:30
+12:30
+A
+ID
+5D
+15D
+IM
+3M
+6M
+Y
+A
+10:16:11
+5:3
+GoTo.
+
+[20.52s frame 07-0020.52s.jpg]
+5m
+15m
+2h
+4h
+ID
+IW charts v F
+® XAUUSD Im 3m
+44
+44
+4
+4
+4
+>
+88 L
+369.1
+1Hr
+|
+BOS
+OS
+i}
+Target 1
+(")
+12:30
+29
+12:30
+Sep
+12:30
+12:30
+A
+1D
+§D
+15D
+IM
+3M
+6M
+Y
+5Y
+A
+10:16:18
+GoTo.

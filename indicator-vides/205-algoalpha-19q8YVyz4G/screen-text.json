@@ -1,0 +1,85 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "W",
+          "confidence": 0.7086
+        }
+      ]
+    },
+    {
+      "seconds": 2.25,
+      "frame": "01-0002.25s.jpg",
+      "lines": [
+        {
+          "text": "| strategies",
+          "confidence": 0.8384
+        },
+        {
+          "text": "lity Signals",
+          "confidence": 0.9595
+        },
+        {
+          "text": "FAVORITES",
+          "confidence": 0.9631
+        },
+        {
+          "text": "Wy VWAP Signals",
+          "confidence": 0.8346
+        },
+        {
+          "text": "COMMUNITY",
+          "confidence": 0.9626
+        },
+        {
+          "text": "VWAP Reversal Probability Signals",
+          "confidence": 0.9283
+        }
+      ]
+    },
+    {
+      "seconds": 4.49,
+      "frame": "02-0004.49s.jpg",
+      "lines": [
+        {
+          "text": "75.3%",
+          "confidence": 0.9454
+        }
+      ]
+    },
+    {
+      "seconds": 6.74,
+      "frame": "03-0006.74s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 8.98,
+      "frame": "04-0008.98s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 11.23,
+      "frame": "05-0011.23s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 13.47,
+      "frame": "06-0013.47s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 15.72,
+      "frame": "07-0015.72s.jpg",
+      "lines": [
+        {
+          "text": "algoalpha.io",
+          "confidence": 0.9054
+        }
+      ]
+    }
+  ]
+}

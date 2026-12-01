@@ -1,0 +1,1401 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "LEARN | PLAN | TRADE | GROW",
+          "confidence": 0.9551
+        },
+        {
+          "text": "TRADING WITH",
+          "confidence": 0.9609
+        },
+        {
+          "text": "VWAP&EMA",
+          "confidence": 0.9088
+        },
+        {
+          "text": "For Indices VWAP Is Applicable Only On Futures Chart",
+          "confidence": 0.9514
+        },
+        {
+          "text": "But Not On Spot Charts",
+          "confidence": 0.965
+        },
+        {
+          "text": "ENTRY (SHORT)",
+          "confidence": 0.9687
+        },
+        {
+          "text": "When price",
+          "confidence": 0.9647
+        },
+        {
+          "text": "i",
+          "confidence": 0.7749
+        },
+        {
+          "text": "tt",
+          "confidence": 0.8803
+        },
+        {
+          "text": "closes below",
+          "confidence": 0.9642
+        },
+        {
+          "text": "VWAP & EMA",
+          "confidence": 0.8474
+        },
+        {
+          "text": "=",
+          "confidence": 0.7459
+        },
+        {
+          "text": "VWAP",
+          "confidence": 0.9209
+        },
+        {
+          "text": "EXIT (SHORT)",
+          "confidence": 0.9662
+        },
+        {
+          "text": "When price",
+          "confidence": 0.9683
+        },
+        {
+          "text": "Mi",
+          "confidence": 0.562
+        },
+        {
+          "text": "closes above",
+          "confidence": 0.9654
+        },
+        {
+          "text": "EMA",
+          "confidence": 0.9691
+        },
+        {
+          "text": "VWAP & EMA",
+          "confidence": 0.9118
+        },
+        {
+          "text": "@",
+          "confidence": 0.901
+        },
+        {
+          "text": "@ EMA",
+          "confidence": 0.9263
+        },
+        {
+          "text": "Volume Weighted",
+          "confidence": 0.9616
+        },
+        {
+          "text": "Exponential",
+          "confidence": 0.9663
+        },
+        {
+          "text": "Average Price",
+          "confidence": 0.9648
+        },
+        {
+          "text": "|",
+          "confidence": 0.9467
+        },
+        {
+          "text": "Moving Average",
+          "confidence": 0.9639
+        },
+        {
+          "text": "ooo",
+          "confidence": 0.7253
+        },
+        {
+          "text": "oo!",
+          "confidence": 0.6853
+        },
+        {
+          "text": "Live Market Updates",
+          "confidence": 0.965
+        },
+        {
+          "text": "¢",
+          "confidence": 0.8655
+        },
+        {
+          "text": "% il Y",
+          "confidence": 0.7071
+        },
+        {
+          "text": "I'LL SEND",
+          "confidence": 0.9281
+        },
+        {
+          "text": "Trade Setups",
+          "confidence": 0.9632
+        },
+        {
+          "text": "Position",
+          "confidence": 0.9453
+        },
+        {
+          "text": "Size",
+          "confidence": 0.9528
+        },
+        {
+          "text": "Risk% Risk Stop Loss",
+          "confidence": 0.8787
+        },
+        {
+          "text": "FOR",
+          "confidence": 0.9654
+        },
+        {
+          "text": "©",
+          "confidence": 0.6248
+        },
+        {
+          "text": "e Learning Resources",
+          "confidence": 0.8361
+        },
+        {
+          "text": "Q8A with Me",
+          "confidence": 0.8679
+        },
+        {
+          "text": "EDUCATIONAL PURPOSES ONLY.",
+          "confidence": 0.9669
+        },
+        {
+          "text": "TECHITRADING",
+          "confidence": 0.9174
+        },
+        {
+          "text": "THIS IS NOT FINANCIAL ADVICE.",
+          "confidence": 0.9512
+        },
+        {
+          "text": "SERIES",
+          "confidence": 0.7705
+        }
+      ]
+    },
+    {
+      "seconds": 0.94,
+      "frame": "01-0000.94s.jpg",
+      "lines": [
+        {
+          "text": "LEARN | PLAN | TRADE | GROW",
+          "confidence": 0.9548
+        },
+        {
+          "text": "TRADING WITH",
+          "confidence": 0.9651
+        },
+        {
+          "text": "VWAP&EMA",
+          "confidence": 0.7679
+        },
+        {
+          "text": "For Indices VWAP Is Applicable Only On Futures Chart",
+          "confidence": 0.9559
+        },
+        {
+          "text": "But Not On Spot Charts",
+          "confidence": 0.9647
+        },
+        {
+          "text": "ENTRY (SHORT)",
+          "confidence": 0.9686
+        },
+        {
+          "text": "|",
+          "confidence": 0.6554
+        },
+        {
+          "text": "When price",
+          "confidence": 0.9678
+        },
+        {
+          "text": "closes below",
+          "confidence": 0.9669
+        },
+        {
+          "text": "VWAP & EMA.",
+          "confidence": 0.876
+        },
+        {
+          "text": "VWAP",
+          "confidence": 0.9181
+        },
+        {
+          "text": "EXIT (SHORT)",
+          "confidence": 0.9686
+        },
+        {
+          "text": "e When price",
+          "confidence": 0.8804
+        },
+        {
+          "text": "closes above",
+          "confidence": 0.9678
+        },
+        {
+          "text": "EMA",
+          "confidence": 0.9683
+        },
+        {
+          "text": "VWAP & EMA",
+          "confidence": 0.9242
+        },
+        {
+          "text": "@",
+          "confidence": 0.8895
+        },
+        {
+          "text": "@ EMA",
+          "confidence": 0.9245
+        },
+        {
+          "text": "Volume Weighted",
+          "confidence": 0.9658
+        },
+        {
+          "text": "Exponential",
+          "confidence": 0.9643
+        },
+        {
+          "text": "Average Price",
+          "confidence": 0.9639
+        },
+        {
+          "text": "|",
+          "confidence": 0.946
+        },
+        {
+          "text": "Moving Average",
+          "confidence": 0.9665
+        },
+        {
+          "text": "—",
+          "confidence": 0.6666
+        },
+        {
+          "text": "ooo",
+          "confidence": 0.6813
+        },
+        {
+          "text": "Sod",
+          "confidence": 0.7269
+        },
+        {
+          "text": "Live Market Updates",
+          "confidence": 0.9366
+        },
+        {
+          "text": "% all",
+          "confidence": 0.797
+        },
+        {
+          "text": "I'LL SEND",
+          "confidence": 0.8895
+        },
+        {
+          "text": "Trade Setups",
+          "confidence": 0.9552
+        },
+        {
+          "text": "Position",
+          "confidence": 0.924
+        },
+        {
+          "text": "Risk %",
+          "confidence": 0.9224
+        },
+        {
+          "text": "Reward Stop Loss",
+          "confidence": 0.9088
+        },
+        {
+          "text": "o]",
+          "confidence": 0.5572
+        },
+        {
+          "text": "Learning Resources",
+          "confidence": 0.9652
+        },
+        {
+          "text": "Size",
+          "confidence": 0.97
+        },
+        {
+          "text": "FOR",
+          "confidence": 0.97
+        },
+        {
+          "text": "© Me",
+          "confidence": 0.9114
+        },
+        {
+          "text": "EDUCATIONAL PURPOSES ONLY.",
+          "confidence": 0.9678
+        },
+        {
+          "text": "TECHITRADING",
+          "confidence": 0.5661
+        },
+        {
+          "text": "THIS IS NOT FINANCIAL ADVICE",
+          "confidence": 0.9564
+        },
+        {
+          "text": "40",
+          "confidence": 0.9439
+        }
+      ]
+    },
+    {
+      "seconds": 1.88,
+      "frame": "02-0001.88s.jpg",
+      "lines": [
+        {
+          "text": "LEARN | PLAN | TRADE | GROW",
+          "confidence": 0.959
+        },
+        {
+          "text": "TRADING WITH",
+          "confidence": 0.9635
+        },
+        {
+          "text": "foe",
+          "confidence": 0.5708
+        },
+        {
+          "text": "For Indices VWAP Is Applicable Only On Futures Chart",
+          "confidence": 0.9544
+        },
+        {
+          "text": "But Not On Spot Charts",
+          "confidence": 0.9637
+        },
+        {
+          "text": "ENTRY (SHORT)",
+          "confidence": 0.968
+        },
+        {
+          "text": "|",
+          "confidence": 0.6018
+        },
+        {
+          "text": "When price",
+          "confidence": 0.9692
+        },
+        {
+          "text": "closes below",
+          "confidence": 0.9657
+        },
+        {
+          "text": "VWAP & EMA.",
+          "confidence": 0.9286
+        },
+        {
+          "text": "VWAP",
+          "confidence": 0.9159
+        },
+        {
+          "text": "EXIT (SHORT)",
+          "confidence": 0.9665
+        },
+        {
+          "text": "e When price",
+          "confidence": 0.8995
+        },
+        {
+          "text": "closes above",
+          "confidence": 0.9661
+        },
+        {
+          "text": "EMA",
+          "confidence": 0.9691
+        },
+        {
+          "text": "VWAP & EMA",
+          "confidence": 0.9295
+        },
+        {
+          "text": "@ vwap",
+          "confidence": 0.8034
+        },
+        {
+          "text": "@ EMA",
+          "confidence": 0.9259
+        },
+        {
+          "text": "Volume Weighted",
+          "confidence": 0.9682
+        },
+        {
+          "text": "|",
+          "confidence": 0.9406
+        },
+        {
+          "text": "Exponential",
+          "confidence": 0.9616
+        },
+        {
+          "text": "Average Price",
+          "confidence": 0.9647
+        },
+        {
+          "text": "Moving Average",
+          "confidence": 0.9646
+        },
+        {
+          "text": "coo",
+          "confidence": 0.6522
+        },
+        {
+          "text": "EEF",
+          "confidence": 0.5628
+        },
+        {
+          "text": "Live Market Updates",
+          "confidence": 0.9542
+        },
+        {
+          "text": "%",
+          "confidence": 0.9289
+        },
+        {
+          "text": "I'LL SEND",
+          "confidence": 0.9476
+        },
+        {
+          "text": "Trade Setups",
+          "confidence": 0.9453
+        },
+        {
+          "text": "Position",
+          "confidence": 0.9649
+        },
+        {
+          "text": "Learning Resources",
+          "confidence": 0.9573
+        },
+        {
+          "text": "Size",
+          "confidence": 0.9658
+        },
+        {
+          "text": "Risk% Reward to Risk Stop Loss",
+          "confidence": 0.8204
+        },
+        {
+          "text": "FOR",
+          "confidence": 0.9701
+        },
+        {
+          "text": "©",
+          "confidence": 0.6769
+        },
+        {
+          "text": "Q8A with Me",
+          "confidence": 0.8667
+        },
+        {
+          "text": "EDUCATIONAL PURPOSES ONLY.",
+          "confidence": 0.9681
+        },
+        {
+          "text": "TECHITRADING",
+          "confidence": 0.8882
+        },
+        {
+          "text": "THIS IS NOT FINANCIAL ADVICE.",
+          "confidence": 0.9558
+        }
+      ]
+    },
+    {
+      "seconds": 2.82,
+      "frame": "03-0002.82s.jpg",
+      "lines": [
+        {
+          "text": "LEARN | PLAN | TRADE | GROW",
+          "confidence": 0.9592
+        },
+        {
+          "text": "TRADING WITH",
+          "confidence": 0.9583
+        },
+        {
+          "text": "VWAP&EMA",
+          "confidence": 0.9029
+        },
+        {
+          "text": "For Indices VWAP Is Applicable Only On Futures Chart",
+          "confidence": 0.9476
+        },
+        {
+          "text": "But Not On Spot Charts",
+          "confidence": 0.9629
+        },
+        {
+          "text": "ENTRY (SHORT)",
+          "confidence": 0.9658
+        },
+        {
+          "text": "When price",
+          "confidence": 0.9676
+        },
+        {
+          "text": "i!",
+          "confidence": 0.5751
+        },
+        {
+          "text": "closes below",
+          "confidence": 0.9672
+        },
+        {
+          "text": "VWAP & EMA",
+          "confidence": 0.925
+        },
+        {
+          "text": "=",
+          "confidence": 0.9174
+        },
+        {
+          "text": "VWAP",
+          "confidence": 0.9174
+        },
+        {
+          "text": "EXIT (SHORT)",
+          "confidence": 0.9657
+        },
+        {
+          "text": "When price",
+          "confidence": 0.9675
+        },
+        {
+          "text": "Mi",
+          "confidence": 0.6057
+        },
+        {
+          "text": "closes above",
+          "confidence": 0.9682
+        },
+        {
+          "text": "EMA",
+          "confidence": 0.9692
+        },
+        {
+          "text": "VWAP & EMA,",
+          "confidence": 0.8657
+        },
+        {
+          "text": "Ry",
+          "confidence": 0.6485
+        },
+        {
+          "text": "@",
+          "confidence": 0.9001
+        },
+        {
+          "text": "@ EMA",
+          "confidence": 0.9314
+        },
+        {
+          "text": "Volume Weighted",
+          "confidence": 0.9648
+        },
+        {
+          "text": "Exponential",
+          "confidence": 0.9647
+        },
+        {
+          "text": "Average Price",
+          "confidence": 0.9622
+        },
+        {
+          "text": "|",
+          "confidence": 0.9465
+        },
+        {
+          "text": "Moving Average",
+          "confidence": 0.9633
+        },
+        {
+          "text": "EET",
+          "confidence": 0.6354
+        },
+        {
+          "text": "coo",
+          "confidence": 0.7447
+        },
+        {
+          "text": "Live Market Updates",
+          "confidence": 0.9615
+        },
+        {
+          "text": "¢",
+          "confidence": 0.7883
+        },
+        {
+          "text": "%",
+          "confidence": 0.8945
+        },
+        {
+          "text": "all",
+          "confidence": 0.7148
+        },
+        {
+          "text": "I'LL SEND",
+          "confidence": 0.9499
+        },
+        {
+          "text": "e Trade Setups",
+          "confidence": 0.8537
+        },
+        {
+          "text": "Position",
+          "confidence": 0.9685
+        },
+        {
+          "text": "Risk% Reward Stop Loss",
+          "confidence": 0.8592
+        },
+        {
+          "text": "Learning Resources",
+          "confidence": 0.968
+        },
+        {
+          "text": "Size",
+          "confidence": 0.9641
+        },
+        {
+          "text": "=",
+          "confidence": 0.8624
+        },
+        {
+          "text": "FOR",
+          "confidence": 0.97
+        },
+        {
+          "text": "©",
+          "confidence": 0.5551
+        },
+        {
+          "text": "Q8A with Me",
+          "confidence": 0.8876
+        },
+        {
+          "text": "EDUCATIONAL PURPOSES ONLY.",
+          "confidence": 0.966
+        },
+        {
+          "text": "TECHITRADING",
+          "confidence": 0.9137
+        },
+        {
+          "text": "THIS IS NOT FINANCIAL ADVICE.",
+          "confidence": 0.9568
+        },
+        {
+          "text": "40",
+          "confidence": 0.7526
+        }
+      ]
+    },
+    {
+      "seconds": 3.76,
+      "frame": "04-0003.76s.jpg",
+      "lines": [
+        {
+          "text": "LEARN | PLAN | TRADE | GROW",
+          "confidence": 0.963
+        },
+        {
+          "text": "TRADING WITH",
+          "confidence": 0.9612
+        },
+        {
+          "text": "—",
+          "confidence": 0.6882
+        },
+        {
+          "text": "VWAP&EMA",
+          "confidence": 0.9099
+        },
+        {
+          "text": "For Indices VWAP Is Applicable Only On Futures Chart",
+          "confidence": 0.9482
+        },
+        {
+          "text": "But Not On Spot Charts",
+          "confidence": 0.9668
+        },
+        {
+          "text": "ENTRY (SHORT)",
+          "confidence": 0.9667
+        },
+        {
+          "text": "|",
+          "confidence": 0.6377
+        },
+        {
+          "text": "When price",
+          "confidence": 0.9675
+        },
+        {
+          "text": "closes below",
+          "confidence": 0.9617
+        },
+        {
+          "text": "=",
+          "confidence": 0.8612
+        },
+        {
+          "text": "VWAP & EMA",
+          "confidence": 0.9255
+        },
+        {
+          "text": "VWAP",
+          "confidence": 0.9149
+        },
+        {
+          "text": "EXIT (SHORT)",
+          "confidence": 0.9677
+        },
+        {
+          "text": "When price",
+          "confidence": 0.9657
+        },
+        {
+          "text": "Mi",
+          "confidence": 0.662
+        },
+        {
+          "text": "closes above",
+          "confidence": 0.9675
+        },
+        {
+          "text": "EMA",
+          "confidence": 0.9693
+        },
+        {
+          "text": "VWAP & EMA.",
+          "confidence": 0.8852
+        },
+        {
+          "text": "@ vwap",
+          "confidence": 0.771
+        },
+        {
+          "text": "@ EMA",
+          "confidence": 0.9152
+        },
+        {
+          "text": "Volume Weighted",
+          "confidence": 0.9635
+        },
+        {
+          "text": "Exponential",
+          "confidence": 0.9598
+        },
+        {
+          "text": "Average Price",
+          "confidence": 0.9659
+        },
+        {
+          "text": "|",
+          "confidence": 0.9512
+        },
+        {
+          "text": "Moving Average",
+          "confidence": 0.9661
+        },
+        {
+          "text": "|",
+          "confidence": 0.8864
+        },
+        {
+          "text": "ooo",
+          "confidence": 0.833
+        },
+        {
+          "text": "Live Market Updates",
+          "confidence": 0.9657
+        },
+        {
+          "text": "e",
+          "confidence": 0.8272
+        },
+        {
+          "text": "% ail",
+          "confidence": 0.8008
+        },
+        {
+          "text": "I'LL SEND",
+          "confidence": 0.9502
+        },
+        {
+          "text": "Trade Setups",
+          "confidence": 0.9637
+        },
+        {
+          "text": "Position",
+          "confidence": 0.9637
+        },
+        {
+          "text": "Risk %",
+          "confidence": 0.9326
+        },
+        {
+          "text": "Learning Resources",
+          "confidence": 0.9645
+        },
+        {
+          "text": "Size",
+          "confidence": 0.9698
+        },
+        {
+          "text": "Reward to Risk Stop Loss",
+          "confidence": 0.9035
+        },
+        {
+          "text": "FOR",
+          "confidence": 0.9674
+        },
+        {
+          "text": "©",
+          "confidence": 0.5556
+        },
+        {
+          "text": "© Q&A with Me",
+          "confidence": 0.7218
+        },
+        {
+          "text": "EDUCATIONAL PURPOSES ONLY.",
+          "confidence": 0.9661
+        },
+        {
+          "text": "THIS IS NOT FINANCIAL ADVICE",
+          "confidence": 0.9277
+        },
+        {
+          "text": "TECHITRADING",
+          "confidence": 0.9133
+        }
+      ]
+    },
+    {
+      "seconds": 4.7,
+      "frame": "05-0004.70s.jpg",
+      "lines": [
+        {
+          "text": "LEARN | PLAN | TRADE | GROW",
+          "confidence": 0.9626
+        },
+        {
+          "text": "TRADING WITH",
+          "confidence": 0.9642
+        },
+        {
+          "text": "VWAP&EMA",
+          "confidence": 0.8243
+        },
+        {
+          "text": "For Indices VWAP Is Applicable Only On Futures Chart",
+          "confidence": 0.9506
+        },
+        {
+          "text": "But Not On Spot Charts",
+          "confidence": 0.9648
+        },
+        {
+          "text": "ENTRY (SHORT)",
+          "confidence": 0.9691
+        },
+        {
+          "text": "|",
+          "confidence": 0.614
+        },
+        {
+          "text": "When price",
+          "confidence": 0.9681
+        },
+        {
+          "text": "closes below",
+          "confidence": 0.9687
+        },
+        {
+          "text": "VWAP & EMA",
+          "confidence": 0.9385
+        },
+        {
+          "text": "VWAP",
+          "confidence": 0.9229
+        },
+        {
+          "text": "EXIT (SHORT)",
+          "confidence": 0.9666
+        },
+        {
+          "text": "¢ When price",
+          "confidence": 0.8539
+        },
+        {
+          "text": "Mi",
+          "confidence": 0.5764
+        },
+        {
+          "text": "closes above",
+          "confidence": 0.9663
+        },
+        {
+          "text": "EMA",
+          "confidence": 0.9693
+        },
+        {
+          "text": "VWAP & EMA",
+          "confidence": 0.9009
+        },
+        {
+          "text": "@ vwap",
+          "confidence": 0.7476
+        },
+        {
+          "text": "Volume Weighted",
+          "confidence": 0.9645
+        },
+        {
+          "text": "@ EMA",
+          "confidence": 0.9189
+        },
+        {
+          "text": "Exponential",
+          "confidence": 0.9624
+        },
+        {
+          "text": "Average Price",
+          "confidence": 0.9673
+        },
+        {
+          "text": "Moving Average",
+          "confidence": 0.9655
+        },
+        {
+          "text": "ooo",
+          "confidence": 0.879
+        },
+        {
+          "text": "EE)",
+          "confidence": 0.5926
+        },
+        {
+          "text": "Live Market Updates",
+          "confidence": 0.9179
+        },
+        {
+          "text": "Trade Setups",
+          "confidence": 0.9662
+        },
+        {
+          "text": "I'LL SEND",
+          "confidence": 0.7986
+        },
+        {
+          "text": "e Learning Resources",
+          "confidence": 0.8905
+        },
+        {
+          "text": "FOR",
+          "confidence": 0.9669
+        },
+        {
+          "text": "© Q&A with Me",
+          "confidence": 0.7855
+        },
+        {
+          "text": "Risk% Stop Loss |",
+          "confidence": 0.8391
+        },
+        {
+          "text": "_",
+          "confidence": 0.5825
+        },
+        {
+          "text": "—",
+          "confidence": 0.7791
+        },
+        {
+          "text": "THIS IS NOT FINANCIAL ADVICE.",
+          "confidence": 0.966
+        },
+        {
+          "text": "EDUCATIONAL PURPOSES ONLY.",
+          "confidence": 0.9682
+        },
+        {
+          "text": "TECHITRADING",
+          "confidence": 0.8837
+        },
+        {
+          "text": "SERIES",
+          "confidence": 0.7419
+        }
+      ]
+    },
+    {
+      "seconds": 5.64,
+      "frame": "06-0005.64s.jpg",
+      "lines": [
+        {
+          "text": "LEARN | PLAN | TRADE | GROW",
+          "confidence": 0.9606
+        },
+        {
+          "text": "TRADING WITH",
+          "confidence": 0.9654
+        },
+        {
+          "text": "—",
+          "confidence": 0.598
+        },
+        {
+          "text": "VWAP&EMA",
+          "confidence": 0.8959
+        },
+        {
+          "text": "For Indices VWAP Is Applicable Only On Futures Chart",
+          "confidence": 0.9517
+        },
+        {
+          "text": "But Not On Spot Charts",
+          "confidence": 0.9678
+        },
+        {
+          "text": "ENTRY (SHORT)",
+          "confidence": 0.9657
+        },
+        {
+          "text": "|",
+          "confidence": 0.559
+        },
+        {
+          "text": "+",
+          "confidence": 0.5855
+        },
+        {
+          "text": "e When price",
+          "confidence": 0.8258
+        },
+        {
+          "text": "closes below",
+          "confidence": 0.9673
+        },
+        {
+          "text": "VWAP & EMA,",
+          "confidence": 0.868
+        },
+        {
+          "text": "VWAP",
+          "confidence": 0.9266
+        },
+        {
+          "text": "EXIT (SHORT)",
+          "confidence": 0.968
+        },
+        {
+          "text": "¢ When price",
+          "confidence": 0.8364
+        },
+        {
+          "text": "Mi",
+          "confidence": 0.6081
+        },
+        {
+          "text": "closes above",
+          "confidence": 0.9679
+        },
+        {
+          "text": "EMA",
+          "confidence": 0.9688
+        },
+        {
+          "text": "VWAP & EMA",
+          "confidence": 0.9331
+        },
+        {
+          "text": "@ vwap",
+          "confidence": 0.8261
+        },
+        {
+          "text": "@ EMA",
+          "confidence": 0.8885
+        },
+        {
+          "text": "Volume Weighted",
+          "confidence": 0.9634
+        },
+        {
+          "text": "Exponential",
+          "confidence": 0.9692
+        },
+        {
+          "text": "Average Price",
+          "confidence": 0.9663
+        },
+        {
+          "text": "|",
+          "confidence": 0.949
+        },
+        {
+          "text": "Moving Average",
+          "confidence": 0.9631
+        },
+        {
+          "text": "|",
+          "confidence": 0.8817
+        },
+        {
+          "text": "coo",
+          "confidence": 0.8439
+        },
+        {
+          "text": "EE)",
+          "confidence": 0.6197
+        },
+        {
+          "text": "Live Market Updates",
+          "confidence": 0.9667
+        },
+        {
+          "text": "¢",
+          "confidence": 0.793
+        },
+        {
+          "text": "%",
+          "confidence": 0.9285
+        },
+        {
+          "text": "I'LL SEND",
+          "confidence": 0.8485
+        },
+        {
+          "text": "Trade Setups",
+          "confidence": 0.9624
+        },
+        {
+          "text": "Position",
+          "confidence": 0.9661
+        },
+        {
+          "text": "Risk %",
+          "confidence": 0.918
+        },
+        {
+          "text": "Reward to Risk Stop Loss",
+          "confidence": 0.8751
+        },
+        {
+          "text": "e Learning Resources",
+          "confidence": 0.8755
+        },
+        {
+          "text": "Size",
+          "confidence": 0.9699
+        },
+        {
+          "text": "FOR",
+          "confidence": 0.9662
+        },
+        {
+          "text": "Q8A with Me",
+          "confidence": 0.881
+        },
+        {
+          "text": "—",
+          "confidence": 0.674
+        },
+        {
+          "text": "EDUCATIONAL PURPOSES ONLY.",
+          "confidence": 0.9671
+        },
+        {
+          "text": "THIS IS NOT FINANCIAL ADVICE.",
+          "confidence": 0.9538
+        },
+        {
+          "text": "TECHITRADING",
+          "confidence": 0.8897
+        },
+        {
+          "text": "pow",
+          "confidence": 0.5644
+        }
+      ]
+    },
+    {
+      "seconds": 6.58,
+      "frame": "07-0006.58s.jpg",
+      "lines": [
+        {
+          "text": "LEARN | PLAN | TRADE | GROW",
+          "confidence": 0.9574
+        },
+        {
+          "text": "TRADING WITH",
+          "confidence": 0.9636
+        },
+        {
+          "text": "VWAP&EMA",
+          "confidence": 0.8957
+        },
+        {
+          "text": "For Indices VWAP Is Applicable Only On Futures Chart",
+          "confidence": 0.9557
+        },
+        {
+          "text": "But Not On Spot Charts",
+          "confidence": 0.9673
+        },
+        {
+          "text": "ENTRY (SHORT)",
+          "confidence": 0.9655
+        },
+        {
+          "text": "When price",
+          "confidence": 0.9593
+        },
+        {
+          "text": "closes below",
+          "confidence": 0.965
+        },
+        {
+          "text": "VWAP & EMA.",
+          "confidence": 0.8685
+        },
+        {
+          "text": "=",
+          "confidence": 0.6979
+        },
+        {
+          "text": "VWAP",
+          "confidence": 0.9244
+        },
+        {
+          "text": "EXIT (SHORT)",
+          "confidence": 0.9669
+        },
+        {
+          "text": "When price",
+          "confidence": 0.9671
+        },
+        {
+          "text": "closes above",
+          "confidence": 0.9681
+        },
+        {
+          "text": "EMA",
+          "confidence": 0.9697
+        },
+        {
+          "text": "VWAP & EMA",
+          "confidence": 0.9405
+        },
+        {
+          "text": "@ vwap",
+          "confidence": 0.8228
+        },
+        {
+          "text": "|",
+          "confidence": 0.9353
+        },
+        {
+          "text": "@ EMA",
+          "confidence": 0.9146
+        },
+        {
+          "text": "Volume Weighted",
+          "confidence": 0.9547
+        },
+        {
+          "text": "Exponential",
+          "confidence": 0.9681
+        },
+        {
+          "text": "Average Price",
+          "confidence": 0.9672
+        },
+        {
+          "text": "Moving Average",
+          "confidence": 0.968
+        },
+        {
+          "text": "Live Market Updates",
+          "confidence": 0.9613
+        },
+        {
+          "text": "Position",
+          "confidence": 0.9687
+        },
+        {
+          "text": "¢",
+          "confidence": 0.5587
+        },
+        {
+          "text": "% all om",
+          "confidence": 0.7694
+        },
+        {
+          "text": "I'LL SEND",
+          "confidence": 0.9182
+        },
+        {
+          "text": "Trade Setups",
+          "confidence": 0.9672
+        },
+        {
+          "text": "e Learning Resources",
+          "confidence": 0.8707
+        },
+        {
+          "text": "Size",
+          "confidence": 0.9698
+        },
+        {
+          "text": "FOR",
+          "confidence": 0.9632
+        },
+        {
+          "text": "Q&A with Me",
+          "confidence": 0.8572
+        },
+        {
+          "text": "=",
+          "confidence": 0.9563
+        },
+        {
+          "text": "Stop Loss",
+          "confidence": 0.8727
+        },
+        {
+          "text": "EDUCATIONAL PURPOSES ONLY.",
+          "confidence": 0.9671
+        },
+        {
+          "text": "TECHITRADING",
+          "confidence": 0.8493
+        },
+        {
+          "text": "THIS IS NOT FINANCIAL ADVICE",
+          "confidence": 0.9647
+        }
+      ]
+    }
+  ]
+}

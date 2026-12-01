@@ -1,0 +1,24 @@
+{
+  "index": 348,
+  "creator": "Artybryjatma",
+  "url": "https://www.facebook.com/share/r/14u9bfifLBY/",
+  "group": "9:13 AM (14)",
+  "directory": "348-artybryjatma-14u9bfifLBY",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:17:16.400744+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 1612986,
+    "sha256": "43b23c2d9fa2f238eb60792dec3e6a0c548e453e5811517de4ff64c4cab76858",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:17:20.154184+00:00"
+  },
+  "title": "turtle soup day trading | Artybryjatma",
+  "video_id": "1473038844652246",
+  "duration": 22.848,
+  "resolved_url": "https://m.facebook.com/watch/?v=1473038844652246&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.329761+00:00",
+  "review_method": "manual synthesis of full transcript, caption and original chart evidence"
+}

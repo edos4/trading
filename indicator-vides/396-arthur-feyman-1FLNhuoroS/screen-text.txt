@@ -1,0 +1,68 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+I
+i
+(i
+|
+|
+|
+|
+i
+i
+Bl
+
+[3.58s frame 01-0003.58s.jpg]
++
+|
+i
+il
+|
+|
+‘to POC
+ae
+|
+
+[7.16s frame 02-0007.16s.jpg]
+|
+|
+|
+|
+
+[10.74s frame 03-0010.74s.jpg]
+|
+| | |
+A
+\
+|
+
+[14.31s frame 04-0014.31s.jpg]
+|
+|
+|
+|
+|
+if
+POC
+
+[17.89s frame 05-0017.89s.jpg]
+lat!
+|
+
+[21.47s frame 06-0021.47s.jpg]
+i
+|
+|
+| |
+|
+| |
+i |
+i
+|
+
+[25.05s frame 07-0025.05s.jpg]
+|
+it | |
+|
+|
+i

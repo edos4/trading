@@ -1,0 +1,165 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Rising wedge",
+          "confidence": 0.9672
+        },
+        {
+          "text": "| hy",
+          "confidence": 0.6559
+        }
+      ]
+    },
+    {
+      "seconds": 2.1,
+      "frame": "01-0002.10s.jpg",
+      "lines": [
+        {
+          "text": "Rising",
+          "confidence": 0.9634
+        },
+        {
+          "text": "|",
+          "confidence": 0.6912
+        },
+        {
+          "text": "|",
+          "confidence": 0.6095
+        }
+      ]
+    },
+    {
+      "seconds": 4.2,
+      "frame": "02-0004.20s.jpg",
+      "lines": [
+        {
+          "text": "Rising wedge",
+          "confidence": 0.7943
+        },
+        {
+          "text": "Ni",
+          "confidence": 0.7313
+        },
+        {
+          "text": "| |",
+          "confidence": 0.9208
+        },
+        {
+          "text": "&",
+          "confidence": 0.8853
+        }
+      ]
+    },
+    {
+      "seconds": 6.29,
+      "frame": "03-0006.29s.jpg",
+      "lines": [
+        {
+          "text": "Rising wedge",
+          "confidence": 0.83
+        },
+        {
+          "text": "we",
+          "confidence": 0.8094
+        }
+      ]
+    },
+    {
+      "seconds": 8.39,
+      "frame": "04-0008.39s.jpg",
+      "lines": [
+        {
+          "text": "Rising",
+          "confidence": 0.9624
+        },
+        {
+          "text": "wt",
+          "confidence": 0.7126
+        },
+        {
+          "text": "wt",
+          "confidence": 0.6753
+        },
+        {
+          "text": "ew",
+          "confidence": 0.6144
+        },
+        {
+          "text": "|",
+          "confidence": 0.8713
+        },
+        {
+          "text": "Ij",
+          "confidence": 0.604
+        },
+        {
+          "text": "SS",
+          "confidence": 0.7844
+        },
+        {
+          "text": "- EN",
+          "confidence": 0.6973
+        }
+      ]
+    },
+    {
+      "seconds": 10.49,
+      "frame": "05-0010.49s.jpg",
+      "lines": [
+        {
+          "text": "Rising",
+          "confidence": 0.9634
+        },
+        {
+          "text": "STOP-LOSS",
+          "confidence": 0.9152
+        },
+        {
+          "text": "‘|",
+          "confidence": 0.5838
+        },
+        {
+          "text": "=~",
+          "confidence": 0.5552
+        }
+      ]
+    },
+    {
+      "seconds": 12.59,
+      "frame": "06-0012.59s.jpg",
+      "lines": [
+        {
+          "text": "Rising",
+          "confidence": 0.9636
+        },
+        {
+          "text": "STOP-LOSS",
+          "confidence": 0.9254
+        },
+        {
+          "text": "9 |",
+          "confidence": 0.7554
+        }
+      ]
+    },
+    {
+      "seconds": 14.68,
+      "frame": "07-0014.68s.jpg",
+      "lines": [
+        {
+          "text": "Rising",
+          "confidence": 0.9634
+        },
+        {
+          "text": "\\",
+          "confidence": 0.9298
+        }
+      ]
+    }
+  ]
+}

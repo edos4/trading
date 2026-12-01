@@ -1,0 +1,136 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:21:56.235082+00:00",
+  "language": "en",
+  "language_probability": 0.9990264177322388,
+  "duration": 32.042125,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.48,
+      "text": "There's a free website that shows you exactly what members",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 2.48,
+      "end": 4.04,
+      "text": "of Congress are buying and selling.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 4.04,
+      "end": 5.72,
+      "text": "There's a bot that copies their trades",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 5.72,
+      "end": 7.68,
+      "text": "and it's up 46% for the year.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 7.68,
+      "end": 9.72,
+      "text": "The S&P 500 is only up 12%.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 9.72,
+      "end": 11.32,
+      "text": "Every member of Congress has to report",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 11.32,
+      "end": 12.64,
+      "text": "their stock trades by law.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 12.64,
+      "end": 13.6,
+      "text": "Most people don't know that.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 13.6,
+      "end": 15.84,
+      "text": "Websites like QuiverQuant and CapitalTrades",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 15.84,
+      "end": 17.3,
+      "text": "track every trade for free.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 17.3,
+      "end": 18.72,
+      "text": "What they bought, when they bought it,",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 18.72,
+      "end": 19.56,
+      "text": "and how much they spent.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 19.56,
+      "end": 20.8,
+      "text": "You wanna know the top five stocks",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 20.8,
+      "end": 22.08,
+      "text": "that Congress traded last year?",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 22.08,
+      "end": 25.8,
+      "text": "Alphabet, NVIDIA, Microsoft, Amazon, and Apple.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 25.8,
+      "end": 27.6,
+      "text": "These are the people who sit on committees",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 27.6,
+      "end": 30.0,
+      "text": "and regulate the companies that they're investing in.",
+      "avg_logprob": -0.26,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 30.0,
+      "end": 32.4,
+      "text": "Now, the best part is you know where to look for it.",
+      "avg_logprob": -0.26,
+      "no_speech_prob": 0.023
+    }
+  ]
+}

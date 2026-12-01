@@ -1,0 +1,227 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0006.72] Trend lines are one of the most powerful tools in trading, but the problem is most traders are still using them completely wrong
+[0007.28–0012.56] The most confusing part about trading trend lines is that every trader seems to draw them differently
+[0012.84–0014.76] Take this chart for example
+[0014.76–0021.34] Some traders might prefer to draw the trend line connecting the wicks of the candles while others might prefer to draw it
+[0021.34–0023.34] Connecting the bodies of the candles
+[0023.36–0025.36] So which one is correct?
+[0025.36–0029.86] Now, even if we've figured out how to draw them, the next big question is, how do we
+[0029.86–0032.06] actually trade them?
+[0032.06–0036.94] Should we wait for the price to touch the trend line and enter by, anticipating a bounce?
+[0036.94–0041.50] Or should we wait for the price to break the trend line, anticipating a trend reversal to
+[0041.50–0042.50] short it?
+[0042.50–0045.42] The truth is, I've tried all of these approaches.
+[0045.42–0049.54] But throughout my trading career, I've discovered the best way to trade trend lines, which
+[0049.54–0052.62] to this day have made me a lot of profit.
+[0052.62–0057.58] So in this video, I'll reveal the best strategy for trading trendlines, including an in-depth
+[0057.58–0061.30] tutorial on how to actually draw them properly on your chart.
+[0061.30–0064.42] First, what is a trendline?
+[0064.42–0069.18] A trendline is a straight line drawn on a chart that connects two or more swing points in
+[0069.18–0070.18] price.
+[0070.18–0072.40] Let's look at an example.
+[0072.40–0077.30] In this chart, we can see that price is fluctuating, moving up and down repeatedly.
+[0077.30–0081.78] So with all these movements happening, how can we tell where the market is actually
+[0081.78–0086.98] trading. Simple, we draw a trend line. By drawing a straight line connecting the swing
+[0086.98–0091.94] lows on the chart, we can see that the trend line is heading in an upward slope. This tells
+[0091.94–0098.02] us that despite these short-term fluctuations in price, the overall market trend is up.
+[0098.02–0102.48] Now let's look at the opposite scenario. Here's another chart. Again, we can see
+[0102.48–0107.30] that price is fluctuating, moving both up and down. However, when we apply a
+[0107.30–0112.06] a trend line, this time connecting the swing highs, we can see that the trend line is sloping
+[0112.06–0117.34] downwards, meaning that despite the short-term fluctuations, the overall market trend is
+[0117.34–0118.34] down.
+[0118.34–0123.02] Now, a question you might be asking is, can't we already tell where the overall market
+[0123.02–0124.98] is heading just by looking at it?
+[0124.98–0127.30] Why do we even need trend lines?
+[0127.30–0128.94] The answer is simple.
+[0128.94–0131.26] Trend lines do more than just show the trend.
+[0131.26–0134.98] They also help us spot trade setups that we otherwise wouldn't have spotted if
+[0134.98–0139.86] we looked at the charts with the naked eye. For example, in this chart, we've applied
+[0139.86–0145.28] a trend line by connecting the swing lows. Now, notice that in the past, price tends
+[0145.28–0150.52] to bounce off the trend line every time it touches it. This tells us that in the future,
+[0150.52–0154.70] if price ever approaches the trend line again, there's a high probability that we can
+[0154.70–0160.90] expect another bounce. So, a possible trade setup here would be to take a buy trade
+[0160.90–0164.58] if price retraces to the trend line.
+[0164.58–0169.68] Now the second reason why trend lines are useful is that if price breaks a trend line, it could
+[0169.68–0173.30] signal a possible change in trend direction.
+[0173.30–0178.18] For example, in this chart, we've applied a trend line by connecting the swing highs
+[0178.18–0181.66] and it clearly shows that the market is in the downtrend.
+[0181.66–0186.82] But right here, price broke above the trend line and soon after the trend shifts
+[0186.82–0189.58] from a downtrend to an uptrend.
+[0189.58–0194.08] Knowing this, the next time price breaks out of a trend line during the downtrend, we could
+[0194.08–0196.84] set up a possible buy trade.
+[0196.84–0201.00] But keep in mind, the examples I showed you are just ideal scenarios.
+[0201.00–0205.58] In real trading, we can't just blindly enter a trade every time price touches or breaks
+[0205.58–0209.82] a trend line, because these patterns rarely work by themselves.
+[0209.82–0213.88] We need to combine other concepts, such as price action, to increase our chances
+[0213.88–0217.66] of getting successful trades, which we'll get into later in the video.
+[0217.66–0222.06] Now, before we start trading with trend lines, we first need to know how to actually draw them
+[0222.06–0227.10] properly. Because if you get this wrong, the strategies won't work anyway. So here's an
+[0227.10–0232.62] in-depth guide on how I draw trend lines. To draw a trend line, we first need to identify
+[0232.62–0238.54] something called swing points in the price. A swing point is when price moves into an area
+[0238.54–0244.46] and then moves away from it. For example, here we can see that price went down and then
+[0244.46–0250.70] reverses back up. Now this lowest point before the price moves away is called a swing low.
+[0250.70–0254.22] Our job is to find as many of these swing points as possible on the chart.
+[0255.02–0258.06] And in this case we can see multiple swing lows right here.
+[0258.86–0264.06] However, the key here is to only mark the swing points that are major and obvious to spot.
+[0264.86–0267.34] So only mark the ones that stand out.
+[0268.22–0272.14] Now there needs to be at least two major swing points in order for us to be able
+[0272.14–0278.06] to draw a trend line. In this case, we have more than enough. So, once you identified them,
+[0278.06–0282.14] simply draw a straight line connecting them. So that's going to be your trend line.
+[0282.94–0286.30] Now, a common question people ask when drawing a trend line is,
+[0286.30–0290.22] should I draw them touching the wicks of the candles? Or, should I draw them touching
+[0290.22–0294.70] the bodies of the candles? The answer is, whichever gets you the most touch points.
+[0295.26–0299.90] For example, looking at this chart, if we draw a trend line by touching the wicks,
+[0299.90–0305.42] we get a total of three touch points. However, if we draw it touching the candle bodies,
+[0305.42–0311.02] we get a total of five touch points. So for this specific chart, since the goal is to get as many
+[0311.02–0316.30] touch points as possible, we'll draw it touching the bodies. Now, an important thing to keep in
+[0316.30–0322.70] mind is that trend lines should be treated like areas or zones instead of fixed lines. So when
+[0322.70–0327.10] drawing them, as long as the trend line is still within the general area of the swing
+[0327.10–0331.54] points, the trend line is still valid. It doesn't matter if you draw it slightly higher
+[0331.54–0337.06] like this, or slightly lower like this. As long as it's still within that area, the trend
+[0337.06–0340.82] line is still valid, so don't overthink it too much.
+[0340.82–0346.10] Now if we look at the price action on top, we can also see multiple major swing points.
+[0346.10–0351.02] So let's try drawing a trend line. If we draw it like this, notice that some swing
+[0351.02–0356.02] points overlap the trend line, meaning this isn't the right way to do it. But
+[0356.02–0360.96] But if we draw it like this instead, notice that the swing points are now touching properly,
+[0360.96–0363.08] so this is how I'll draw the trend line.
+[0363.08–0366.44] Let's look at another example to make this even clearer.
+[0366.44–0370.56] Again, the first step is to identify major swing points.
+[0370.56–0374.56] And here, we can immediately see multiple obvious swing points.
+[0374.56–0379.08] We have multiple swing highs here, and multiple swing lows here.
+[0379.08–0382.52] Next we simply draw the trend line by connecting these swing points.
+[0382.52–0384.76] So this will be our trend line.
+[0384.76–0389.48] To recap, the key to drawing trend lines is simply identifying major swing points and
+[0389.48–0392.52] connecting them to get as many touch points as possible.
+[0392.52–0396.04] And don't worry if you don't get it right the first time, because the more you practice
+[0396.04–0398.84] drawing them yourself, the easier it will get.
+[0398.84–0403.26] Alright, now that you know how to draw trend lines the right way, I'm going to reveal
+[0403.26–0406.24] the high win rate strategy that I use.
+[0406.24–0411.40] So the way this strategy works is we treat trend lines as key levels.
+[0411.40–0415.44] Let's say you have an existing trend line drawn on a chart.
+[0415.44–0419.48] Now when drawing a trend line, we can see that price has bounced from it every time
+[0419.48–0421.52] it touches in the past.
+[0421.52–0425.16] So in the future, we could possibly expect another bounce.
+[0425.16–0430.36] However, that doesn't mean we can just enter buy every time price touches the trend line,
+[0430.36–0432.72] because this pattern won't always work.
+[0432.72–0434.00] Like in this example.
+[0434.00–0438.28] Here, you can see that price has rejected the trend line in the past.
+[0438.28–0442.72] And now, it can be seen touching it again, so you might expect another bounce.
+[0442.72–0447.20] However, instead of bouncing, price instead breaks right through.
+[0447.20–0451.32] So if you blindly bought at this trend line, you would have taken a loss.
+[0451.32–0454.12] And that's exactly why you need a better approach.
+[0454.12–0457.98] So here's the strategy I use that's made me a lot of money.
+[0457.98–0461.08] The first step is to spot a valid trend line setup.
+[0461.08–0464.72] Like in this chart, we can see that price is on an uptrend, and we also have swing
+[0464.72–0466.70] lows here that we can connect.
+[0466.70–0469.18] So we can just draw a trend line right here.
+[0469.18–0474.22] Now, since the market is in an uptrend, we expect the price to bounce off upwards, so
+[0474.22–0477.38] the only trend line that we need to draw is this one below.
+[0477.38–0481.30] Next, I use an indicator called the Stelcastic.
+[0481.30–0486.86] To apply it, go to the Indicators section on your charting platform, type in Stelcastic,
+[0486.86–0490.02] click this one to apply it on your chart.
+[0490.02–0493.10] Once it's applied, we need to change the settings to the custom settings I
+[0493.10–0494.46] normally use.
+[0494.46–0498.18] So go to its settings and just copy these values.
+[0498.18–0501.22] This will help the indicator give better signals.
+[0501.22–0505.42] Now that all the tools are set, we can start looking for entries.
+[0505.42–0510.02] So what I look for is price approaching the trend line, but I also want to make sure that
+[0510.02–0514.46] the blue stochastic line crosses into the oversold level, which is this bottom level
+[0514.46–0515.46] here.
+[0515.46–0517.60] So that would look something like this.
+[0517.60–0522.02] But keep in mind, as I mentioned earlier, we treat trend lines as zones instead
+[0522.02–0523.30] of fixed lines.
+[0523.30–0526.62] This means that price doesn't have to touch the trend line perfectly.
+[0526.62–0531.18] As long as it's within the zone of the trend line, while the stochastic crossed oversold,
+[0531.18–0533.02] the setup is still valid.
+[0533.02–0537.54] For our last entry confirmation, wait for the stochastic line to cross back inside
+[0537.54–0539.78] the oversold levels again.
+[0539.78–0544.98] So, to recap, first we want to see price approaching the trend line area.
+[0544.98–0550.74] Next, we want to see the stochastic crosses into oversold, then crosses back inside
+[0550.74–0551.94] again.
+[0551.94–0555.22] Once these signals are met, I open a buy position.
+[0555.22–0560.42] For the risk management, we set our stop loss slightly below the swing low in this area.
+[0560.42–0564.74] And for take profit, we target two times the size of our stop loss.
+[0564.74–0569.18] And as you can see, price bounced hitting our take profit.
+[0569.18–0573.58] So the key to this strategy is simply using Stelcastic as extra confirmation for our
+[0573.58–0578.54] trade so that we don't blindly enter trades when price touches the trendline.
+[0578.54–0580.44] Let's look at another example.
+[0580.44–0584.92] In this chart, we already have our stochastic with the custom settings applied.
+[0584.92–0588.76] Next we can see an obvious trend line that we can draw at these swing highs.
+[0588.76–0590.76] So just draw it right there.
+[0590.76–0595.24] Now since the overall trend is heading down, the setup we're looking for is price bouncing
+[0595.24–0599.64] off this trend line to the downside, that's why we only draw the trend line above and
+[0599.64–0602.00] didn't need to draw the one below.
+[0602.00–0606.28] Next we wait for price to approach the trend line while the stochastic crosses
+[0606.28–0608.20] the overbought line.
+[0608.20–0612.60] Now in this example, notice that the price didn't touch the trend line perfectly and
+[0612.60–0614.88] instead slightly broke above it.
+[0614.88–0620.52] However, this still counts as a valid setup because it's still within the trend line zone.
+[0620.52–0625.38] Now, an interesting thing about this specific setup is that this area where price touches
+[0625.38–0630.20] the trend line also seems to align with a support turned resistance level here.
+[0630.20–0634.96] This is called confluence, and usually it's a sign that price has a higher chance
+[0634.96–0639.70] of bouncing off that key level because of the two key levels converging.
+[0639.70–0644.50] For the final entry confirmation, we wait for the stochastic line to cross back inside
+[0644.50–0646.54] the overbought level.
+[0646.54–0649.52] Once that happens, we take a short position.
+[0649.52–0654.08] Next we can place a stop loss slightly above the swing high, and the take profit at two
+[0654.08–0656.62] times the size of our stop loss.
+[0656.62–0661.58] And as you can see, price dropped perfectly and hits our take profit.
+[0661.58–0666.22] Now there's actually another trend line strategy that I use, and this one can potentially
+[0666.22–0668.50] bring in even more profits.
+[0668.50–0671.38] So let's move on to strategy number two.
+[0671.38–0673.42] The way this strategy works is simple.
+[0673.42–0677.30] Let's say we have an established trend line during a downtrend.
+[0677.30–0683.06] Normally, if price breaks out of a trend line, it signals a trend change to an uptrend,
+[0683.06–0687.34] because a trend line break tells us that the existing downtrend structure has been
+[0687.34–0688.34] broken.
+[0688.34–0692.10] However, you can't just blindly enter positions when a trend line breaks.
+[0692.90–0695.86] Because price could form what's called a false breakout.
+[0696.42–0700.58] This is when price breaks a trend line making you think a trend change is happening,
+[0700.58–0706.26] but it reverses back down instead. If you enter to buy position, you'll end up taking a loss.
+[0707.14–0709.14] Now, there's actually a way to avoid this.
+[0710.02–0714.02] So here's the trend line breakout strategy I use that's made me a lot of money.
+[0714.74–0717.86] The first step of this strategy is to find an existing trend line.
+[0718.34–0723.00] And in this chart, we can see that price is in a downtrend and we have swing points
+[0723.00–0727.20] right here that we can connect to draw a trend line.
+[0727.20–0730.04] Next we wait for price to break out of that trend line.
+[0730.04–0735.72] Now, in order to know whether this breakout is likely a real breakout or a false breakout,
+[0735.72–0740.04] we need to look for signs that the downtrend is getting weaker and the way I do that
+[0740.04–0742.72] is by analyzing market structure.
+[0742.72–0744.40] Here's how it works.
+[0744.40–0749.08] In this example, price makes a low, then it breaks that low, forming what's called a
+[0749.08–0751.04] lower low.
+[0751.04–0756.92] Shortly after it happens again, price breaks the previous low, forming another lower low.
+[0756.92–0761.60] And then once more, price breaks the low and forms yet another lower low.
+[0761.60–0765.40] This shows that price keeps forming lower lows, which tells us the downtrend is
+[0765.40–0767.16] still strong.
+[0767.16–0770.40] But now, look at what happens before the breakout.
+[0770.40–0776.24] We notice that price fails to form another lower low, and instead forms higher low.
+[0776.24–0780.32] This tells us that this downtrend structure was already getting weaker before the price
+[0780.32–0781.96] broke out.
+[0781.96–0785.92] Another key confirmation is making sure that when price broke out, the candle should close
+[0785.92–0788.32] well above the trend line.
+[0788.32–0792.80] Because again, we treat trend lines as zones, so we want to see a strong close above
+[0792.80–0797.36] the trend line to confirm that price has actually shifted into an uptrend.
+[0797.36–0800.32] So this is what I look for before entering a trade.
+[0800.32–0805.88] Now, it's important that we find higher lows that's also followed by a trend line breakout.
+[0805.88–0810.32] Because in this example we see multiple higher lows earlier, but since they were not followed
+[0810.32–0814.38] by a trend line breakout, they were not valid entry points.
+[0814.38–0819.24] So to recap, first, we want to see the existing trend getting weaker.
+[0819.24–0824.20] In this case, price shifts from lower-low structure to a higher-low structure.
+[0824.20–0829.80] Next, we wait for price to break out and close well above the trend line.
+[0829.80–0833.48] Once these signals are confirmed, we take a buy position.
+[0833.48–0838.02] For stop loss, place it slightly below the trend line grade and set a take profit at
+[0838.02–0840.68] two times the stop loss size.
+[0840.68–0844.32] And as you can see, price went up and hits our take profit target.
+[0844.32–0846.76] Now, let's look at another example.
+[0846.76–0850.84] Again, the first step is finding an established trend line.
+[0850.84–0855.44] In this case, it's an uptrend, meaning we're looking for a trend change to a downtrend.
+[0855.44–0860.32] Next, we identify momentum loss by looking at the market structure.
+[0860.32–0865.08] And here we can see that price shifted from making higher highs to lower highs, signaling
+[0865.08–0868.24] that this existing uptrend is getting weaker.
+[0868.24–0872.32] Once this happens, we wait for the price to close well below the trend line, confirming
+[0872.32–0874.16] the trend change.
+[0874.16–0877.80] And because this is a bearish setup, we take a short position.
+[0877.80–0883.04] Next, a stop loss could be placed slightly above the trend line break, and a take profit
+[0883.04–0885.64] at two times the stop loss size.
+[0885.64–0888.48] And as you can see, price went down and hits our take profit.

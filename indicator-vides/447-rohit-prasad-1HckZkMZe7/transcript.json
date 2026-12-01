@@ -1,0 +1,122 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:34:46.785487+00:00",
+  "language": "hi",
+  "language_probability": 0.998256266117096,
+  "duration": 52.0809375,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.0,
+      "text": "अड़ब्लोग क्या होता है? ये होता है, ब्रेख अफ स्त्रक्छर से पहले अपपोज़े दिरेक्षन में आख्री मुव. बस इतना.",
+      "avg_logprob": -0.337,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 7.0,
+      "end": 13.0,
+      "text": "लेकिन ये जानना काफी नहीं, वालिट अड़ब्लोग पहचानना आना चाहिये.",
+      "avg_logprob": -0.337,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 13.0,
+      "end": 16.16,
+      "text": "अब समचते हैं कुंसा अड़ब्लोक वालेड होता हैं?",
+      "avg_logprob": -0.367,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 16.76,
+      "end": 18.64,
+      "text": "तीनो चीजे एक साथ होनी चाहीं?",
+      "avg_logprob": -0.367,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 18.96,
+      "end": 23.4,
+      "text": "पहली, अड़ब्लोक के साथ या उसके अंदर एक इंबालेंस,",
+      "avg_logprob": -0.367,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 23.6,
+      "end": 25.36,
+      "text": "फेर वाल्यो गआप होना चाहीं?",
+      "avg_logprob": -0.367,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 25.56,
+      "end": 28.4,
+      "text": "तुस्री, वालेड अड़ब्लोक वो होता है,",
+      "avg_logprob": -0.367,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 28.4,
+      "end": 30.4,
+      "text": "जो स्त्रोंग मुमेंटम के साथ हाजा हो",
+      "avg_logprob": -0.397,
+      "no_speech_prob": 0.046
+    },
+    {
+      "start": 30.4,
+      "end": 34.4,
+      "text": "वीक और स्लो मूव वाला अड़ब लोग रही देता",
+      "avg_logprob": -0.397,
+      "no_speech_prob": 0.046
+    },
+    {
+      "start": 34.4,
+      "end": 38.4,
+      "text": "टीस्री, अड़ब लोग के पास लिक्विटिटी अवेलेबल होनी चाहीए",
+      "avg_logprob": -0.397,
+      "no_speech_prob": 0.046
+    },
+    {
+      "start": 38.4,
+      "end": 41.4,
+      "text": "यानी रीटेल ट्रेटरेदर्स के स्तोप लोसिज वहां",
+      "avg_logprob": -0.397,
+      "no_speech_prob": 0.046
+    },
+    {
+      "start": 41.4,
+      "end": 43.4,
+      "text": "क्लस्टरड होने चाहीए",
+      "avg_logprob": -0.397,
+      "no_speech_prob": 0.046
+    },
+    {
+      "start": 43.4,
+      "end": 45.4,
+      "text": "वहाँ स्मात मनी इंट्रस्त नहीं दिखाता.",
+      "avg_logprob": -0.378,
+      "no_speech_prob": 0.084
+    },
+    {
+      "start": 45.4,
+      "end": 47.4,
+      "text": "और एसे और कुन्सेप्त समझने है,",
+      "avg_logprob": -0.378,
+      "no_speech_prob": 0.084
+    },
+    {
+      "start": 47.4,
+      "end": 49.4,
+      "text": "तो फोलो ज़रूर करो.",
+      "avg_logprob": -0.378,
+      "no_speech_prob": 0.084
+    },
+    {
+      "start": 49.4,
+      "end": 51.4,
+      "text": "रोज एसे ही वाल्यो मिलती रहेगी.",
+      "avg_logprob": -0.378,
+      "no_speech_prob": 0.084
+    }
+  ]
+}

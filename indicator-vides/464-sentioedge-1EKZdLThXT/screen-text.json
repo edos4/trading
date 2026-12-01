@@ -1,0 +1,141 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "| | Gf indicators ~ | GP atore",
+          "confidence": 0.7615
+        },
+        {
+          "text": "\\",
+          "confidence": 0.7917
+        }
+      ]
+    },
+    {
+      "seconds": 2.17,
+      "frame": "01-0002.17s.jpg",
+      "lines": [
+        {
+          "text": "This indicator",
+          "confidence": 0.9539
+        },
+        {
+          "text": "is brutal =@",
+          "confidence": 0.8805
+        },
+        {
+          "text": "@ | a»",
+          "confidence": 0.7822
+        },
+        {
+          "text": "|",
+          "confidence": 0.6451
+        }
+      ]
+    },
+    {
+      "seconds": 4.34,
+      "frame": "02-0004.34s.jpg",
+      "lines": [
+        {
+          "text": "§ Indicator",
+          "confidence": 0.832
+        },
+        {
+          "text": "rutal",
+          "confidence": 0.881
+        }
+      ]
+    },
+    {
+      "seconds": 6.51,
+      "frame": "03-0006.51s.jpg",
+      "lines": [
+        {
+          "text": "This indicator",
+          "confidence": 0.956
+        },
+        {
+          "text": "is brutal S@",
+          "confidence": 0.8865
+        }
+      ]
+    },
+    {
+      "seconds": 8.68,
+      "frame": "04-0008.68s.jpg",
+      "lines": [
+        {
+          "text": "This indicato",
+          "confidence": 0.9178
+        },
+        {
+          "text": "is brutal &",
+          "confidence": 0.8979
+        }
+      ]
+    },
+    {
+      "seconds": 10.85,
+      "frame": "05-0010.85s.jpg",
+      "lines": [
+        {
+          "text": "This indicator",
+          "confidence": 0.9579
+        },
+        {
+          "text": "is brutal S@",
+          "confidence": 0.838
+        },
+        {
+          "text": "—_ =e",
+          "confidence": 0.5831
+        }
+      ]
+    },
+    {
+      "seconds": 13.01,
+      "frame": "06-0013.01s.jpg",
+      "lines": [
+        {
+          "text": "This iIndieator",
+          "confidence": 0.8196
+        },
+        {
+          "text": "is brutal S@",
+          "confidence": 0.899
+        }
+      ]
+    },
+    {
+      "seconds": 15.18,
+      "frame": "07-0015.18s.jpg",
+      "lines": [
+        {
+          "text": "tor",
+          "confidence": 0.9661
+        },
+        {
+          "text": "is brutal",
+          "confidence": 0.9453
+        },
+        {
+          "text": "| &",
+          "confidence": 0.8062
+        },
+        {
+          "text": "en",
+          "confidence": 0.6332
+        },
+        {
+          "text": "UTC+2",
+          "confidence": 0.6377
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0001.80] If you can't read market structure,
+[0001.80–0003.28] you can't win in trading.
+[0003.28–0004.72] It's that simple.
+[0004.72–0006.80] This is the first and most important skill
+[0006.80–0008.52] every trader must master,
+[0008.52–0010.88] because it's the real key to consistent success
+[0010.88–0012.44] and profitability.
+[0012.44–0014.96] And that's exactly what we're covering today.
+[0014.96–0016.92] I'm going to break down four essential hacks
+[0016.92–0018.70] to mastering market structure.
+[0018.70–0020.96] The ones most traders completely overlook,
+[0020.96–0023.06] but every new trader must know and apply
+[0023.06–0024.94] when sitting behind the charts.
+[0024.94–0028.22] Plus, I'll share advanced market structure mapping tips
+[0028.22–0030.10] that can put you one step ahead of the market
+[0030.10–0031.50] and your competition.
+[0031.50–0036.39] So, make sure you watch this video all the way through.
+[0036.39–0039.59] Welcome back traders, so let's get started.
+[0039.59–0041.27] The first and most important hack
+[0041.27–0042.47] in market structure mapping
+[0042.47–0044.93] is identifying the current price direction.
+[0044.93–0046.43] In other words, figuring out
+[0046.43–0048.83] whether the market is trending or consolidating.
+[0049.95–0052.47] The market generally moves in two ways.
+[0052.47–0055.35] In a trend, either upward or downward,
+[0055.35–0056.95] or in a consolidation phase,
+[0056.95–0059.79] moving sideways and building up liquidity.
+[0059.79–0063.07] Price typically needs to consolidate between trend moves.
+[0063.07–0064.71] Think of it like a continuous cycle
+[0064.71–0067.95] where the market rotates between uptrends, downtrends,
+[0067.95–0069.39] and range-bound phases
+[0069.39–0072.73] that accumulate institutional orders and liquidity.
+[0072.73–0076.23] So the first thing to check when you open a chart is this.
+[0076.23–0079.25] Is the market in an uptrend, a downtrend,
+[0079.25–0081.63] or a sideways consolidation?
+[0081.63–0084.75] Now, let's break down exactly how to determine that.
+[0084.75–0091.23] In an uptrend, price consistently forms higher highs and higher lows.
+[0091.23–0095.43] This means buyers are in control, steadily pushing the market upward.
+[0095.43–0099.31] The price typically breaks previous highs while protecting the lows.
+[0099.31–0104.01] So, during an uptrend, your main focus should be on buying.
+[0104.01–0108.03] The uptrend remains intact as long as the most recent low holds.
+[0108.03–0112.31] Once sellers gain momentum and the price breaks below that low, the trend is considered
+[0112.31–0113.31] broken.
+[0113.31–0117.91] Well, if price breaks this key low right here, the uptrend could be over.
+[0117.91–0121.75] Now, the exact opposite applies to a downtrend.
+[0121.75–0125.99] In a downtrend, price forms lower lows and lower highs.
+[0125.99–0130.81] This time, sellers are in control, pushing price down by breaking previous lows, while
+[0130.81–0132.81] holding the highs.
+[0132.81–0136.23] During a downtrend, your focus should be on selling.
+[0136.23–0141.03] The downtrend ends only when buyers regain control, and price finally breaks above
+[0141.03–0143.43] the most recent high to the upside.
+[0143.43–0149.59] Now, you might be wondering, why is identifying the trend direction so important in trading?
+[0149.59–0154.15] Well, there's a reason traders say, the trend is your friend.
+[0154.15–0158.79] One of the golden rules in trading is to avoid going against the markets dominant trend.
+[0158.79–0162.79] And that's exactly why recognizing the overall trend is crucial.
+[0162.79–0167.83] It helps you stay on the right side of the market and avoid unnecessary losses.
+[0167.83–0172.11] But what if it's not clear whether the market is trending up or down, that usually means
+[0172.11–0179.19] the price is in a consolidation phase, also known as a ranging or sideways market?
+[0179.19–0183.47] This happens when the market takes a temporary pause to gather liquidity and decide its
+[0183.47–0188.97] next move, either to continue in the same direction or to reverse once the battle between
+[0188.97–0191.99] buyers and sellers reaches a tipping point.
+[0191.99–0196.11] At this point, you could technically buy or sell, but the smarter move is to
+[0196.11–0199.31] to stay out of the market and simply just observe.
+[0199.31–0200.67] Why?
+[0200.67–0203.19] Because this is when most manipulations happen,
+[0203.19–0204.55] and if you're not careful,
+[0204.55–0207.23] there's a high chance you'll get trapped.
+[0207.23–0208.83] The second hack on the checklist
+[0208.83–0211.91] is identifying valid pullbacks on the chart.
+[0211.91–0214.71] So let's break down exactly how to do that.
+[0214.71–0216.83] First, you need to be able to recognize
+[0216.83–0219.91] candlestick-based uptrends and downtrends.
+[0219.91–0221.91] A candlestick uptrend is identified
+[0221.91–0224.87] when the price consistently prints bullish candles
+[0224.87–0228.03] With each one breaking the high of the previous candle,
+[0228.03–0231.07] this pattern shows strong upward momentum.
+[0231.07–0232.71] But there's one more thing.
+[0232.71–0235.65] For a bullish, impulsive move to remain valid,
+[0235.65–0238.23] the lowest point of each candle should be equal to
+[0238.23–0240.47] or higher than the one before it.
+[0240.47–0242.87] This confirms that bearish pressure is limited
+[0242.87–0245.75] and the trend is still strong to the upside.
+[0245.75–0249.15] The exact opposite applies in a bearish scenario.
+[0249.15–0251.47] A candlestick-based downtrend is formed
+[0251.47–0254.11] when the price prints a series of bearish candles
+[0254.11–0259.83] with each one breaking the low of the previous candle, showing strong downward momentum.
+[0259.83–0264.39] For a single bearish impulsive move to remain valid, the highest point of each candle should
+[0264.39–0267.69] be equal to or lower than the one before it.
+[0267.69–0274.94] This indicates that bullish pressure is limited, and the overall trend remains clearly bearish.
+[0274.94–0279.54] In a bullish scenario, a valid pullback occurs when a candle breaks below the lowest point
+[0279.54–0283.24] of the previous candle, effectively sweeping its liquidity.
+[0283.24–0288.76] For example, here, this last red candle dips below the low of the third green candle, confirming
+[0288.76–0290.56] a valid pullback.
+[0290.56–0295.28] However, if the price fails to break below the low of the last green candle, then it's
+[0295.28–0296.84] not a valid pullback.
+[0296.84–0302.12] Also, remember, the color of the candle doesn't matter when identifying pullbacks,
+[0302.12–0304.32] what matters is the structure.
+[0304.32–0309.52] Likewise, in a bearish scenario, a valid pullback forms when the price breaks
+[0309.52–0312.52] above the highest point of the previous candles.
+[0312.52–0317.48] Now, let's look at more examples to solidify your understanding of how valid pullbacks
+[0317.48–0320.24] actually form on the chart.
+[0320.24–0323.68] Consider a series of bullish candles, as shown here.
+[0323.68–0328.92] After forming three consecutive bullish candles, the price enters a temporary pause, indicated
+[0328.92–0333.24] by three consecutive bearish candles, before pushing upward again.
+[0333.24–0339.64] Now, as we discussed earlier, in a bullish scenario, a valid pullback must occur only
+[0339.64–0344.36] if the price breaks below the lowest point of the last bullish candle before the bearish pause.
+[0345.16–0350.92] However, in this case, none of the bearish candles broke the low of that last bullish candle,
+[0350.92–0356.68] or swept its liquidity. Therefore, this sequence does not qualify as a valid pullback.
+[0357.24–0361.32] Instead, we classify it as part of a bullish single-impulsive move.
+[0362.20–0365.32] In a similar example, take a look at the second candle series.
+[0365.32–0371.92] After forming several strong bullish candles, the market pauses with a single bearish candle.
+[0371.92–0377.04] But notice, this bearish candle doesn't break the low of any previous candle in the sequence,
+[0377.04–0379.88] so it doesn't count as a valid pullback either.
+[0379.88–0382.76] Now, here's where it gets interesting.
+[0382.76–0387.40] If that bearish candle forms an equal high with the last bullish candle, and the next
+[0387.40–0393.08] candle breaks below its low sweeping liquidity, then we do have a valid pullback.
+[0393.08–0398.52] In this case, we've got a bullish impulse wave, a clear correction, and then a solid
+[0398.52–0400.72] bullish continuation move.
+[0400.72–0405.68] Now, the next hack on our list is understanding the different types of price behavior from
+[0405.68–0408.64] the market structure perspective.
+[0408.64–0415.80] Price movement is made up of three main sub-movements, impulse, corrective, and continuation.
+[0415.80–0419.40] And each of these is formed by internal candlestick patterns.
+[0419.40–0423.00] So, let's break each one down.
+[0423.00–0429.00] with impulse moves. Impulse movements are strong directional pushes in the dominant trend. They
+[0429.00–0433.72] show up when price moves decisively, either pushing fast in a bullish move or dropping
+[0433.72–0438.56] hard in a bearish one. This phase is usually driven by strong market sentiment and clear
+[0438.56–0444.06] control by either buyers or sellers. For example, take a look at this bullish series
+[0444.06–0449.16] of candles. We can see price pushing upward through a series of smaller impulses and
+[0449.16–0454.84] corrective moves. These form the internal structure of what we consider a single bullish impulse leg.
+[0456.44–0462.44] Why do we treat it as one unified move? Because along this entire path, price hasn't taken out,
+[0462.44–0466.44] or even swept, the liquidity beneath any of the previous internal lows.
+[0467.40–0472.44] That's the key detail that keeps this entire leg classified as a clean, uninterrupted bullish
+[0472.44–0478.04] impulse. Now from the candlestick perspective, we identify this internal movement as our
+[0478.04–0483.32] impulse leg. Then comes a valid pullback, confirmed by this red bearish candle that
+[0483.32–0489.00] breaks and closes below the previous bullish candle. This marks our minor correction.
+[0489.00–0493.88] Next, price forms another bullish impulse, which we refer to as a minor continuation.
+[0494.52–0500.12] We see this pattern repeat consistently. Impulse, correction, continuation.
+[0500.76–0505.24] Until price reaches this swing high, and finally begins a deeper corrective phase.
+[0505.24–0511.34] Now let's move on to the corrective movement. A corrective move is essentially a countertrend
+[0511.34–0516.22] or retracement phase that temporarily goes against the main price direction. We identify
+[0516.22–0520.98] a correction when price breaks below the most recent pullback or internal low, or sweeps
+[0520.98–0525.74] its liquidity using a candle's shadow. In this example we can see three red candles
+[0525.74–0530.92] forming the correction, clearly breaking and sweeping the low of the previous pullback.
+[0530.92–0535.80] After that, price resumes its upward movement and eventually breaks above the latest swing
+[0535.80–0536.80] high.
+[0536.80–0539.88] This marks the start of the continuation phase.
+[0539.88–0545.16] However, in this scenario, if price doesn't break the most recent pullback or internal
+[0545.16–0551.00] low and instead continues pushing to the upside, then we don't have a valid corrective movement.
+[0551.00–0556.32] So this price action should be considered a single impulsive move without any correction.
+[0556.32–0560.64] It's important to remember that these principles work across all timeframes and on any price
+[0560.64–0562.84] action-based chart.
+[0562.84–0567.36] Now let's move on to the next and final hack on our checklist, one of the most important
+[0567.36–0572.44] and crucial elements, the market structure shift.
+[0572.44–0576.84] Let's say the higher timeframe market profile is bearish, as price has been forming a
+[0576.84–0582.60] series of lower lows and lower highs, through successive impulse and corrective legs.
+[0582.60–0587.40] Now if we zoom into the most recent retracement or corrective leg on a lower timeframe,
+[0587.40–0592.56] We can see that price begins to form a short-term bullish market structure like this.
+[0592.56–0598.02] So, during this retracement leg, what we need to do is wait for price to reach a key higher
+[0598.02–0603.66] timeframe resistance area, or supply zone, and show signs of rejection.
+[0603.66–0608.22] This resistance level could be a bearish fair value gap, an order block, a bearish
+[0608.22–0611.16] breaker, or a mitigation block.
+[0611.16–0614.74] If the price then breaks below the most recent pullback that formed just before
+[0614.74–0619.94] For the resistance level, it creates a market structure shift on the lower time frame.
+[0619.94–0624.60] This shift signals that the temporary bullish trend is likely ending and that bearish momentum
+[0624.60–0625.98] is returning.
+[0625.98–0630.38] At this point, price is expected to realign with the higher time frame's dominant bearish
+[0630.38–0631.66] trend.
+[0631.66–0635.90] And it's important to note that for a market structure shift to be valid, we need a clear
+[0635.90–0640.10] break and close below the swing low of the most recent pullback.
+[0640.10–0644.06] Just a wick penetration isn't enough, price must close below that level to confirm
+[0644.06–0646.14] the shift.
+[0646.14–0652.22] Now you might be wondering, how can we tell if this bearish move is a true structure shift,
+[0652.22–0655.98] and not just a typical bearish correction before the next leg up?
+[0655.98–0660.34] Well, the key reason we treat this corrective move as a market structure shift is because
+[0660.34–0665.50] price tapped into an unmitigated resistance level, such as a supply zone, fair value
+[0665.50–0670.58] gap or breaker, and then reversed sharply from that area.
+[0670.58–0675.84] It's important to note, not every corrective leg qualifies as a market structure shift.
+[0675.84–0680.42] For it to be valid, the move must originate from a key, unmitigated level on the higher
+[0680.42–0682.06] time frame.
+[0682.06–0685.86] This is why a deep understanding of market structure is essential.
+[0685.86–0690.38] Without it, you're more likely to misread the chart and take unnecessary losses.
+[0690.38–0695.46] Now, once the bearish market structure is confirmed, and we expect price to move
+[0695.46–0698.96] lower, the next step is to look for a selling opportunity.
+[0698.96–0704.36] At this point, you'll want to identify a bearish Fair Value Gap, Order Block, or Inversed
+[0704.36–0708.16] Fair Value Gap, formed within the Structure Shift leg.
+[0708.16–0713.12] These areas often act as magnetic zones, where price is likely to retrace before continuing
+[0713.12–0714.76] downward.
+[0714.76–0719.00] In this case, you'd place a cell limit order and look to target the nearest liquidity
+[0719.00–0723.60] pool on the current time frame, or aim for higher time frame key levels if you're
+[0723.60–0726.92] going for a larger move.
+[0726.92–0727.68] That's it traders.

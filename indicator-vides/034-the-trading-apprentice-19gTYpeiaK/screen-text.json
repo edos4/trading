@@ -1,0 +1,388 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.88
+        }
+      ]
+    },
+    {
+      "seconds": 5.4,
+      "frame": "01-0005.40s.jpg",
+      "lines": [
+        {
+          "text": "id",
+          "confidence": 0.588
+        },
+        {
+          "text": "|",
+          "confidence": 0.8945
+        }
+      ]
+    },
+    {
+      "seconds": 10.8,
+      "frame": "02-0010.80s.jpg",
+      "lines": [
+        {
+          "text": "OVERALL PAYOUTS",
+          "confidence": 0.9689
+        },
+        {
+          "text": "kyleNg",
+          "confidence": 0.8527
+        },
+        {
+          "text": "Your rom shore",
+          "confidence": 0.6369
+        },
+        {
+          "text": "$191,168.40",
+          "confidence": 0.9599
+        },
+        {
+          "text": "=",
+          "confidence": 0.9451
+        },
+        {
+          "text": "FEDWIRE CREDIT VIA: FROST BANK/114000093 B/O:",
+          "confidence": 0.9372
+        },
+        {
+          "text": "APEX TRADER FUNDING INC BOYD TX 76023 REF: CHASE",
+          "confidence": 0.9603
+        },
+        {
+          "text": "Apr",
+          "confidence": 0.9589
+        },
+        {
+          "text": "2025",
+          "confidence": 0.967
+        },
+        {
+          "text": "$2,",
+          "confidence": 0.9481
+        },
+        {
+          "text": "$2,552,800.50",
+          "confidence": 0.9158
+        }
+      ]
+    },
+    {
+      "seconds": 16.2,
+      "frame": "03-0016.20s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 21.6,
+      "frame": "04-0021.60s.jpg",
+      "lines": [
+        {
+          "text": "Higher High",
+          "confidence": 0.9671
+        },
+        {
+          "text": "Higher High",
+          "confidence": 0.9635
+        },
+        {
+          "text": "High",
+          "confidence": 0.9594
+        },
+        {
+          "text": "Higher Low",
+          "confidence": 0.9673
+        },
+        {
+          "text": "Higher Low",
+          "confidence": 0.9643
+        },
+        {
+          "text": "a",
+          "confidence": 0.7672
+        }
+      ]
+    },
+    {
+      "seconds": 27.0,
+      "frame": "05-0027.00s.jpg",
+      "lines": [
+        {
+          "text": "Higher High",
+          "confidence": 0.9619
+        },
+        {
+          "text": "PDH",
+          "confidence": 0.9688
+        },
+        {
+          "text": "Higher High",
+          "confidence": 0.9643
+        },
+        {
+          "text": "High",
+          "confidence": 0.9583
+        },
+        {
+          "text": "]",
+          "confidence": 0.5679
+        },
+        {
+          "text": "Low",
+          "confidence": 0.9684
+        },
+        {
+          "text": "I",
+          "confidence": 0.6067
+        },
+        {
+          "text": "Higher Low",
+          "confidence": 0.9643
+        }
+      ]
+    },
+    {
+      "seconds": 32.39,
+      "frame": "06-0032.39s.jpg",
+      "lines": [
+        {
+          "text": "High",
+          "confidence": 0.9611
+        },
+        {
+          "text": "Lower High",
+          "confidence": 0.9672
+        },
+        {
+          "text": "Low",
+          "confidence": 0.9635
+        },
+        {
+          "text": "=",
+          "confidence": 0.9042
+        },
+        {
+          "text": "Lower Low",
+          "confidence": 0.9676
+        },
+        {
+          "text": "Lower Low",
+          "confidence": 0.9682
+        },
+        {
+          "text": "ay",
+          "confidence": 0.6423
+        },
+        {
+          "text": "ai",
+          "confidence": 0.5508
+        }
+      ]
+    },
+    {
+      "seconds": 37.79,
+      "frame": "07-0037.79s.jpg",
+      "lines": [
+        {
+          "text": "D",
+          "confidence": 0.9326
+        }
+      ]
+    },
+    {
+      "seconds": 43.19,
+      "frame": "08-0043.19s.jpg",
+      "lines": [
+        {
+          "text": "H1",
+          "confidence": 0.8298
+        },
+        {
+          "text": "NY",
+          "confidence": 0.956
+        }
+      ]
+    },
+    {
+      "seconds": 48.59,
+      "frame": "09-0048.59s.jpg",
+      "lines": [
+        {
+          "text": "H1",
+          "confidence": 0.8409
+        },
+        {
+          "text": "NY",
+          "confidence": 0.9585
+        },
+        {
+          "text": "|",
+          "confidence": 0.7287
+        },
+        {
+          "text": "|",
+          "confidence": 0.8759
+        }
+      ]
+    },
+    {
+      "seconds": 53.99,
+      "frame": "10-0053.99s.jpg",
+      "lines": [
+        {
+          "text": "H1",
+          "confidence": 0.8289
+        },
+        {
+          "text": "NY",
+          "confidence": 0.956
+        },
+        {
+          "text": "|",
+          "confidence": 0.9101
+        }
+      ]
+    },
+    {
+      "seconds": 59.39,
+      "frame": "11-0059.39s.jpg",
+      "lines": [
+        {
+          "text": "M5",
+          "confidence": 0.9555
+        }
+      ]
+    },
+    {
+      "seconds": 64.79,
+      "frame": "12-0064.79s.jpg",
+      "lines": [
+        {
+          "text": "Ms",
+          "confidence": 0.9179
+        },
+        {
+          "text": "|",
+          "confidence": 0.6348
+        },
+        {
+          "text": "|",
+          "confidence": 0.9616
+        }
+      ]
+    },
+    {
+      "seconds": 70.19,
+      "frame": "13-0070.19s.jpg",
+      "lines": [
+        {
+          "text": "Ms",
+          "confidence": 0.9066
+        },
+        {
+          "text": "| I",
+          "confidence": 0.7538
+        },
+        {
+          "text": "|",
+          "confidence": 0.8125
+        },
+        {
+          "text": "|",
+          "confidence": 0.6641
+        },
+        {
+          "text": "|",
+          "confidence": 0.8666
+        },
+        {
+          "text": "|",
+          "confidence": 0.9531
+        }
+      ]
+    },
+    {
+      "seconds": 75.59,
+      "frame": "14-0075.59s.jpg",
+      "lines": [
+        {
+          "text": "Ms",
+          "confidence": 0.8714
+        },
+        {
+          "text": "|",
+          "confidence": 0.7956
+        },
+        {
+          "text": "|",
+          "confidence": 0.6838
+        }
+      ]
+    },
+    {
+      "seconds": 80.99,
+      "frame": "15-0080.99s.jpg",
+      "lines": [
+        {
+          "text": "Ms",
+          "confidence": 0.8883
+        },
+        {
+          "text": "il",
+          "confidence": 0.6457
+        },
+        {
+          "text": "|",
+          "confidence": 0.8503
+        }
+      ]
+    },
+    {
+      "seconds": 86.38,
+      "frame": "16-0086.38s.jpg",
+      "lines": [
+        {
+          "text": "Ms",
+          "confidence": 0.9014
+        },
+        {
+          "text": "|",
+          "confidence": 0.7565
+        }
+      ]
+    },
+    {
+      "seconds": 91.78,
+      "frame": "17-0091.78s.jpg",
+      "lines": [
+        {
+          "text": "M5",
+          "confidence": 0.8599
+        },
+        {
+          "text": "Previous Day’s Level |",
+          "confidence": 0.9395
+        },
+        {
+          "text": "1",
+          "confidence": 0.8022
+        },
+        {
+          "text": "|",
+          "confidence": 0.9119
+        },
+        {
+          "text": "7",
+          "confidence": 0.5805
+        }
+      ]
+    }
+  ]
+}

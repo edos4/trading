@@ -1,0 +1,9 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0003.72] Profrums don't want you to know about this quant strategy because it had a 100% win rate
+[0003.72–0004.72] in these four days.
+[0004.72–0008.72] It made me $26,000 and in the next 30 seconds I'm going to show you exactly how it consistently
+[0008.72–0010.44] catches high of day and low of day.
+[0010.44–0013.72] Inside the Quant software we look at contract pricing and historical volatility which gives
+[0013.72–0017.68] us our IV walls shown in the last 30 days prices closed in the IV walls.
+[0017.68–0021.04] Wait to test with stops below or above and ride the reversal.
+[0021.04–0024.24] If you guys want access to the free guide comment IV walls down below.

@@ -1,0 +1,220 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "\\",
+          "confidence": 0.8234
+        },
+        {
+          "text": "ay",
+          "confidence": 0.6632
+        },
+        {
+          "text": "A",
+          "confidence": 0.7786
+        },
+        {
+          "text": "ik",
+          "confidence": 0.66
+        },
+        {
+          "text": ">",
+          "confidence": 0.9272
+        },
+        {
+          "text": "=",
+          "confidence": 0.8823
+        },
+        {
+          "text": "=",
+          "confidence": 0.5665
+        },
+        {
+          "text": "=",
+          "confidence": 0.9588
+        },
+        {
+          "text": "3",
+          "confidence": 0.6234
+        }
+      ]
+    },
+    {
+      "seconds": 3.51,
+      "frame": "01-0003.51s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 7.01,
+      "frame": "02-0007.01s.jpg",
+      "lines": [
+        {
+          "text": "We,",
+          "confidence": 0.553
+        },
+        {
+          "text": "Primary Target",
+          "confidence": 0.9679
+        },
+        {
+          "text": "i",
+          "confidence": 0.6014
+        },
+        {
+          "text": "DH",
+          "confidence": 0.7801
+        },
+        {
+          "text": "aN",
+          "confidence": 0.5766
+        },
+        {
+          "text": "NS",
+          "confidence": 0.7306
+        }
+      ]
+    },
+    {
+      "seconds": 10.52,
+      "frame": "03-0010.52s.jpg",
+      "lines": [
+        {
+          "text": "Entry",
+          "confidence": 0.9634
+        },
+        {
+          "text": "|",
+          "confidence": 0.6222
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9558
+        },
+        {
+          "text": "Sell",
+          "confidence": 0.8594
+        },
+        {
+          "text": "—",
+          "confidence": 0.7975
+        },
+        {
+          "text": "—",
+          "confidence": 0.8574
+        },
+        {
+          "text": "ATMOS,",
+          "confidence": 0.7298
+        }
+      ]
+    },
+    {
+      "seconds": 14.03,
+      "frame": "04-0014.03s.jpg",
+      "lines": [
+        {
+          "text": "5",
+          "confidence": 0.8039
+        }
+      ]
+    },
+    {
+      "seconds": 17.54,
+      "frame": "05-0017.54s.jpg",
+      "lines": [
+        {
+          "text": "\\",
+          "confidence": 0.8035
+        },
+        {
+          "text": "MP:",
+          "confidence": 0.605
+        },
+        {
+          "text": "Primary Target",
+          "confidence": 0.9044
+        },
+        {
+          "text": "Breakout",
+          "confidence": 0.9438
+        },
+        {
+          "text": "\\",
+          "confidence": 0.9317
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9505
+        },
+        {
+          "text": "6 cor!",
+          "confidence": 0.8219
+        },
+        {
+          "text": "144)",
+          "confidence": 0.7132
+        },
+        {
+          "text": "5 |",
+          "confidence": 0.8098
+        },
+        {
+          "text": "=",
+          "confidence": 0.8695
+        },
+        {
+          "text": "y",
+          "confidence": 0.8337
+        }
+      ]
+    },
+    {
+      "seconds": 21.04,
+      "frame": "06-0021.04s.jpg",
+      "lines": [
+        {
+          "text": "i",
+          "confidence": 0.5711
+        },
+        {
+          "text": "rimary 7",
+          "confidence": 0.6551
+        },
+        {
+          "text": "KZN",
+          "confidence": 0.6255
+        }
+      ]
+    },
+    {
+      "seconds": 24.55,
+      "frame": "07-0024.55s.jpg",
+      "lines": [
+        {
+          "text": "ul!",
+          "confidence": 0.6277
+        },
+        {
+          "text": "7s",
+          "confidence": 0.7598
+        },
+        {
+          "text": "14-",
+          "confidence": 0.7634
+        },
+        {
+          "text": "ee",
+          "confidence": 0.5633
+        },
+        {
+          "text": "co",
+          "confidence": 0.5581
+        }
+      ]
+    }
+  ]
+}

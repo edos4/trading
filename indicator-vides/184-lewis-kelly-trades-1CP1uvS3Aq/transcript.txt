@@ -1,0 +1,11 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0001.90] What is a fair value gap?
+[0001.90–0004.32] A fair value gap is an imbalance left behind
+[0004.32–0006.16] when price moves too fast.
+[0006.16–0009.00] Normally buyers and sellers trade evenly back and forth
+[0009.00–0011.36] in equal amounts, but sometimes one side
+[0011.36–0013.36] completely takes over the auction.
+[0013.36–0017.36] Price rips in one direction and leaves orders unfilled.
+[0017.36–0020.32] That pocket of unfilled orders is the fair value gap.
+[0020.32–0022.64] And because those orders are still sitting there,
+[0022.64–0026.04] price often comes back to fill it before carrying on.

@@ -1,0 +1,137 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "FUNDEDNEXT (Futures",
+          "confidence": 0.9139
+        }
+      ]
+    },
+    {
+      "seconds": 4.1,
+      "frame": "01-0004.10s.jpg",
+      "lines": [
+        {
+          "text": "FUNDEDNEXT (Futures",
+          "confidence": 0.8491
+        }
+      ]
+    },
+    {
+      "seconds": 8.19,
+      "frame": "02-0008.19s.jpg",
+      "lines": [
+        {
+          "text": "FUNDEDNEXT (Futures",
+          "confidence": 0.8457
+        },
+        {
+          "text": "Closing",
+          "confidence": 0.5845
+        },
+        {
+          "text": "‘Candle",
+          "confidence": 0.8728
+        },
+        {
+          "text": "Range",
+          "confidence": 0.8932
+        }
+      ]
+    },
+    {
+      "seconds": 12.29,
+      "frame": "03-0012.29s.jpg",
+      "lines": [
+        {
+          "text": "FUNDEDNEXT (Futures",
+          "confidence": 0.9206
+        },
+        {
+          "text": "‘Candle",
+          "confidence": 0.7297
+        },
+        {
+          "text": "‘Candle Range",
+          "confidence": 0.7277
+        }
+      ]
+    },
+    {
+      "seconds": 16.39,
+      "frame": "04-0016.39s.jpg",
+      "lines": [
+        {
+          "text": "FUNDEDNEXT (Futures",
+          "confidence": 0.8419
+        },
+        {
+          "text": "‘Candle",
+          "confidence": 0.747
+        },
+        {
+          "text": "‘Candle",
+          "confidence": 0.768
+        }
+      ]
+    },
+    {
+      "seconds": 20.48,
+      "frame": "05-0020.48s.jpg",
+      "lines": [
+        {
+          "text": "FUNDEDNEXT (Futures",
+          "confidence": 0.9051
+        },
+        {
+          "text": "‘Candle",
+          "confidence": 0.6833
+        },
+        {
+          "text": "‘Candle Range",
+          "confidence": 0.8649
+        }
+      ]
+    },
+    {
+      "seconds": 24.58,
+      "frame": "06-0024.58s.jpg",
+      "lines": [
+        {
+          "text": "FUNDEDNEXT (Futures",
+          "confidence": 0.9125
+        },
+        {
+          "text": "‘Candle",
+          "confidence": 0.7535
+        },
+        {
+          "text": "Candle Range",
+          "confidence": 0.8035
+        }
+      ]
+    },
+    {
+      "seconds": 28.68,
+      "frame": "07-0028.68s.jpg",
+      "lines": [
+        {
+          "text": "FUNDEDNEXT (Futures",
+          "confidence": 0.8162
+        },
+        {
+          "text": "@",
+          "confidence": 0.7642
+        },
+        {
+          "text": "--Candle Range",
+          "confidence": 0.6949
+        }
+      ]
+    }
+  ]
+}

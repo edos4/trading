@@ -1,0 +1,120 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.7999
+        },
+        {
+          "text": "|",
+          "confidence": 0.8885
+        },
+        {
+          "text": "|",
+          "confidence": 0.954
+        },
+        {
+          "text": "i",
+          "confidence": 0.8157
+        },
+        {
+          "text": "|",
+          "confidence": 0.8998
+        }
+      ]
+    },
+    {
+      "seconds": 2.28,
+      "frame": "01-0002.28s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.7451
+        }
+      ]
+    },
+    {
+      "seconds": 4.56,
+      "frame": "02-0004.56s.jpg",
+      "lines": [
+        {
+          "text": "of interest setup",
+          "confidence": 0.9501
+        },
+        {
+          "text": "\\",
+          "confidence": 0.87
+        }
+      ]
+    },
+    {
+      "seconds": 6.84,
+      "frame": "03-0006.84s.jpg",
+      "lines": [
+        {
+          "text": "Point of",
+          "confidence": 0.9617
+        }
+      ]
+    },
+    {
+      "seconds": 9.11,
+      "frame": "04-0009.11s.jpg",
+      "lines": [
+        {
+          "text": "of interest setup",
+          "confidence": 0.956
+        },
+        {
+          "text": "¢ ) ‘Amc",
+          "confidence": 0.797
+        },
+        {
+          "text": ") Am",
+          "confidence": 0.7928
+        },
+        {
+          "text": "|",
+          "confidence": 0.5851
+        }
+      ]
+    },
+    {
+      "seconds": 11.39,
+      "frame": "05-0011.39s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 13.67,
+      "frame": "06-0013.67s.jpg",
+      "lines": [
+        {
+          "text": "Point of",
+          "confidence": 0.962
+        }
+      ]
+    },
+    {
+      "seconds": 15.95,
+      "frame": "07-0015.95s.jpg",
+      "lines": [
+        {
+          "text": "Point of nt",
+          "confidence": 0.9238
+        },
+        {
+          "text": "POINT OF INTREST",
+          "confidence": 0.95
+        },
+        {
+          "text": "if",
+          "confidence": 0.9035
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,772 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "TOP 3 BEST",
+          "confidence": 0.8865
+        }
+      ]
+    },
+    {
+      "seconds": 3.86,
+      "frame": "01-0003.86s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 7.73,
+      "frame": "02-0007.73s.jpg",
+      "lines": [
+        {
+          "text": "Indicators, metrics, and strategies",
+          "confidence": 0.9644
+        },
+        {
+          "text": "Q machine",
+          "confidence": 0.9017
+        },
+        {
+          "text": "PERSONAL",
+          "confidence": 0.9655
+        },
+        {
+          "text": "FAVORITES",
+          "confidence": 0.9536
+        },
+        {
+          "text": "Favorites",
+          "confidence": 0.9548
+        },
+        {
+          "text": "Machine Learning Supertrend [Aslan]",
+          "confidence": 0.9454
+        },
+        {
+          "text": "TECHNICALS",
+          "confidence": 0.9252
+        },
+        {
+          "text": "My scripts",
+          "confidence": 0.8265
+        },
+        {
+          "text": "Oo",
+          "confidence": 0.876
+        },
+        {
+          "text": "Moving Average Convergence Divergence Post",
+          "confidence": 0.8799
+        },
+        {
+          "text": "Invite-only",
+          "confidence": 0.9099
+        },
+        {
+          "text": "MACD Strategy",
+          "confidence": 0.9425
+        },
+        {
+          "text": "nw",
+          "confidence": 0.6839
+        },
+        {
+          "text": "+",
+          "confidence": 0.5779
+        },
+        {
+          "text": "Purchased",
+          "confidence": 0.8484
+        },
+        {
+          "text": "COMMUNITY",
+          "confidence": 0.9434
+        },
+        {
+          "text": "BUILT-IN",
+          "confidence": 0.968
+        },
+        {
+          "text": "MacD Custom Indicator-Multiple Time Fr.",
+          "confidence": 0.9376
+        },
+        {
+          "text": "Technicals",
+          "confidence": 0.9598
+        },
+        {
+          "text": "Machine Learning: Lorentzian Classif.",
+          "confidence": 0.9461
+        },
+        {
+          "text": "di] Fundamentals",
+          "confidence": 0.8192
+        },
+        {
+          "text": "MACD + SMA 200 Strategy (by ChartA",
+          "confidence": 0.8966
+        },
+        {
+          "text": "Ep",
+          "confidence": 0.5583
+        },
+        {
+          "text": "COMMUNITY",
+          "confidence": 0.9015
+        },
+        {
+          "text": "Machine Learning Adaptive SuperTre.",
+          "confidence": 0.9236
+        },
+        {
+          "text": "MACD 4C",
+          "confidence": 0.7632
+        },
+        {
+          "text": "[A] Editors’ picks",
+          "confidence": 0.7444
+        },
+        {
+          "text": "MACD Bull Crossover and RSI Oversol.",
+          "confidence": 0.8833
+        },
+        {
+          "text": "Top",
+          "confidence": 0.5547
+        },
+        {
+          "text": "MACD Crossover",
+          "confidence": 0.9287
+        },
+        {
+          "text": "Trending",
+          "confidence": 0.9357
+        },
+        {
+          "text": "MACD Leader [LazyBear]",
+          "confidence": 0.9253
+        },
+        {
+          "text": "Ce (TORYS]",
+          "confidence": 0.7442
+        },
+        {
+          "text": "LE",
+          "confidence": 0.9214
+        },
+        {
+          "text": "+",
+          "confidence": 0.9289
+        }
+      ]
+    },
+    {
+      "seconds": 11.59,
+      "frame": "03-0011.59s.jpg",
+      "lines": [
+        {
+          "text": "Mi",
+          "confidence": 0.8357
+        },
+        {
+          "text": "Indicators, metrics, and strategies",
+          "confidence": 0.965
+        },
+        {
+          "text": "Search",
+          "confidence": 0.9629
+        },
+        {
+          "text": "PERSONAL",
+          "confidence": 0.9678
+        },
+        {
+          "text": "@ Indicators Strategies",
+          "confidence": 0.946
+        },
+        {
+          "text": "Favorites",
+          "confidence": 0.9608
+        },
+        {
+          "text": "NAME",
+          "confidence": 0.9601
+        },
+        {
+          "text": "AL",
+          "confidence": 0.9608
+        },
+        {
+          "text": "My scripts",
+          "confidence": 0.964
+        },
+        {
+          "text": "Care Package [BORSA 321] &",
+          "confidence": 0.9069
+        },
+        {
+          "text": "fl",
+          "confidence": 0.794
+        },
+        {
+          "text": "Flux Charts - PAT Automation +",
+          "confidence": 0.8785
+        },
+        {
+          "text": "fl",
+          "confidence": 0.8266
+        },
+        {
+          "text": "Invite-only",
+          "confidence": 0.9242
+        },
+        {
+          "text": "Flux Charts - S&D Automation + &",
+          "confidence": 0.8956
+        },
+        {
+          "text": "fl",
+          "confidence": 0.7831
+        },
+        {
+          "text": "fq Purchased",
+          "confidence": 0.8421
+        },
+        {
+          "text": "Flux Charts - S&D Screener &",
+          "confidence": 0.8447
+        },
+        {
+          "text": "fl",
+          "confidence": 0.7305
+        },
+        {
+          "text": "BUILT-IN",
+          "confidence": 0.9636
+        },
+        {
+          "text": "Flux Charts - SFX Automation + &",
+          "confidence": 0.8783
+        },
+        {
+          "text": "fl",
+          "confidence": 0.6653
+        },
+        {
+          "text": "Technicals",
+          "confidence": 0.6076
+        },
+        {
+          "text": "Flux Charts - SFX Screener",
+          "confidence": 0.9285
+        },
+        {
+          "text": "fl",
+          "confidence": 0.8173
+        },
+        {
+          "text": "dif] Fundamentals",
+          "confidence": 0.6817
+        },
+        {
+          "text": "Wk Flux Charts MTF Supply and Demand... ©",
+          "confidence": 0.8441
+        },
+        {
+          "text": "fli",
+          "confidence": 0.6436
+        },
+        {
+          "text": "Flux Charts SFX Algo (Premium) &",
+          "confidence": 0.9279
+        },
+        {
+          "text": "fl",
+          "confidence": 0.7744
+        },
+        {
+          "text": "COMMUNITY",
+          "confidence": 0.9566
+        },
+        {
+          "text": "HTF Volume Delta Candlesticks [BORS... 8",
+          "confidence": 0.8718
+        },
+        {
+          "text": "fl",
+          "confidence": 0.7522
+        },
+        {
+          "text": "Editors’ picks",
+          "confidence": 0.9381
+        },
+        {
+          "text": "In Time [BORSA 321] &",
+          "confidence": 0.9
+        },
+        {
+          "text": "fl",
+          "confidence": 0.7526
+        },
+        {
+          "text": "i] Top",
+          "confidence": 0.6428
+        },
+        {
+          "text": "In Time Screener [BORSA 321] &",
+          "confidence": 0.9011
+        },
+        {
+          "text": "fl",
+          "confidence": 0.8924
+        },
+        {
+          "text": "Machine Learning Supertrend [Aslan]",
+          "confidence": 0.914
+        },
+        {
+          "text": "Zi",
+          "confidence": 0.956
+        },
+        {
+          "text": "Cy Trending",
+          "confidence": 0.852
+        },
+        {
+          "text": "‘ora.",
+          "confidence": 0.7059
+        },
+        {
+          "text": "ORB + VWAP + RSI + TP Levels + Order FL...",
+          "confidence": 0.9238
+        },
+        {
+          "text": "pl",
+          "confidence": 0.9663
+        },
+        {
+          "text": "st",
+          "confidence": 0.852
+        },
+        {
+          "text": "INDICATOR IS",
+          "confidence": 0.9363
+        },
+        {
+          "text": "|)",
+          "confidence": 0.6449
+        },
+        {
+          "text": "fl",
+          "confidence": 0.8933
+        },
+        {
+          "text": "|",
+          "confidence": 0.9105
+        }
+      ]
+    },
+    {
+      "seconds": 15.46,
+      "frame": "04-0015.46s.jpg",
+      "lines": [
+        {
+          "text": "ics, and strategies",
+          "confidence": 0.9618
+        },
+        {
+          "text": "FAVORITES",
+          "confidence": 0.9573
+        },
+        {
+          "text": "2.2K",
+          "confidence": 0.9619
+        },
+        {
+          "text": "ORB + VWAP + RSI + TP Levels + | FL...",
+          "confidence": 0.9129
+        },
+        {
+          "text": "COMMUNITY",
+          "confidence": 0.9667
+        },
+        {
+          "text": "ORB",
+          "confidence": 0.9097
+        },
+        {
+          "text": "Maila91",
+          "confidence": 0.8761
+        },
+        {
+          "text": "585",
+          "confidence": 0.93
+        },
+        {
+          "text": "ORB Algo | Flux Charts",
+          "confidence": 0.9451
+        },
+        {
+          "text": "fluxchart",
+          "confidence": 0.9256
+        },
+        {
+          "text": "13.2K",
+          "confidence": 0.9151
+        },
+        {
+          "text": "ORB - Opening Range Breakout",
+          "confidence": 0.9493
+        },
+        {
+          "text": "zzzcrypto123",
+          "confidence": 0.9005
+        },
+        {
+          "text": "9.9K",
+          "confidence": 0.965
+        },
+        {
+          "text": "ORB with Price Targets",
+          "confidence": 0.9523
+        },
+        {
+          "text": "getthatcashm.",
+          "confidence": 0.8472
+        },
+        {
+          "text": "3.7K",
+          "confidence": 0.9671
+        },
+        {
+          "text": "ORB 15 Min By EquityDurai",
+          "confidence": 0.9425
+        },
+        {
+          "text": "equitydurai81",
+          "confidence": 0.9078
+        },
+        {
+          "text": "2.3K",
+          "confidence": 0.9623
+        },
+        {
+          "text": "ORB + VWAP + RSI + TP Levels + Order Fl...",
+          "confidence": 0.9297
+        },
+        {
+          "text": "plmnlo1",
+          "confidence": 0.5774
+        },
+        {
+          "text": "2.2K",
+          "confidence": 0.9508
+        },
+        {
+          "text": "ORB Heikin Ashi SPY 5min Correlatio...",
+          "confidence": 0.9309
+        },
+        {
+          "text": "nN",
+          "confidence": 0.6255
+        },
+        {
+          "text": "exlux",
+          "confidence": 0.8976
+        },
+        {
+          "text": "2K",
+          "confidence": 0.9647
+        },
+        {
+          "text": "Orb breakout",
+          "confidence": 0.9565
+        },
+        {
+          "text": "Shauryam_or",
+          "confidence": 0.9234
+        },
+        {
+          "text": "1.7K",
+          "confidence": 0.9586
+        },
+        {
+          "text": "ORB with ATR Trailing SL [Bluechip Algos]",
+          "confidence": 0.9375
+        },
+        {
+          "text": "BlueChip_Algos",
+          "confidence": 0.9178
+        },
+        {
+          "text": "1.6K",
+          "confidence": 0.96
+        },
+        {
+          "text": "ORB - Opening Range Breakout + Alerts",
+          "confidence": 0.9547
+        },
+        {
+          "text": "VeroTradeX",
+          "confidence": 0.8391
+        },
+        {
+          "text": "1.4K",
+          "confidence": 0.9526
+        },
+        {
+          "text": "ORB Current Timeframe",
+          "confidence": 0.9283
+        },
+        {
+          "text": "SushilKothawa..",
+          "confidence": 0.8721
+        },
+        {
+          "text": "1K",
+          "confidence": 0.9601
+        },
+        {
+          "text": "ORB with Range Context",
+          "confidence": 0.964
+        },
+        {
+          "text": "VishalSubandh",
+          "confidence": 0.9135
+        },
+        {
+          "text": "1K",
+          "confidence": 0.9533
+        },
+        {
+          "text": "ORB Strategy er TradesLuci",
+          "confidence": 0.8475
+        },
+        {
+          "text": "896",
+          "confidence": 0.9673
+        }
+      ]
+    },
+    {
+      "seconds": 19.32,
+      "frame": "05-0019.32s.jpg",
+      "lines": [
+        {
+          "text": "'",
+          "confidence": 0.7547
+        },
+        {
+          "text": "! A",
+          "confidence": 0.7572
+        },
+        {
+          "text": "s, metrics, and strategies",
+          "confidence": 0.9304
+        },
+        {
+          "text": "FAVORITES",
+          "confidence": 0.9585
+        },
+        {
+          "text": "es",
+          "confidence": 0.9536
+        },
+        {
+          "text": "Entry Engine",
+          "confidence": 0.9622
+        },
+        {
+          "text": "trade_w_samet",
+          "confidence": 0.9043
+        },
+        {
+          "text": "W ORB + VWAP + RS| + TP Levels + Order Fl",
+          "confidence": 0.9088
+        },
+        {
+          "text": "pts",
+          "confidence": 0.9669
+        },
+        {
+          "text": "TECHNICALS",
+          "confidence": 0.9225
+        },
+        {
+          "text": "only",
+          "confidence": 0.9503
+        },
+        {
+          "text": "Relative Strength Index",
+          "confidence": 0.8608
+        },
+        {
+          "text": "sed",
+          "confidence": 0.9653
+        },
+        {
+          "text": "Divergence Indicator",
+          "confidence": 0.9574
+        },
+        {
+          "text": "RSI Strategy",
+          "confidence": 0.7853
+        },
+        {
+          "text": "nN",
+          "confidence": 0.5736
+        },
+        {
+          "text": "cals",
+          "confidence": 0.5966
+        },
+        {
+          "text": "Connors RS!",
+          "confidence": 0.961
+        },
+        {
+          "text": "Stochastic RS!",
+          "confidence": 0.9093
+        },
+        {
+          "text": "nentals",
+          "confidence": 0.9226
+        },
+        {
+          "text": "picks",
+          "confidence": 0.9685
+        },
+        {
+          "text": "1g",
+          "confidence": 0.6335
+        },
+        {
+          "text": "FINAL. INDICATOR IS",
+          "confidence": 0.9313
+        }
+      ]
+    },
+    {
+      "seconds": 23.19,
+      "frame": "06-0023.19s.jpg",
+      "lines": [
+        {
+          "text": "ics, and strategies",
+          "confidence": 0.9615
+        },
+        {
+          "text": "FAVORITES",
+          "confidence": 0.9566
+        },
+        {
+          "text": "RS! Entry",
+          "confidence": 0.8298
+        },
+        {
+          "text": "trade_w_:",
+          "confidence": 0.6035
+        },
+        {
+          "text": "W ORB + VWAP + RS! + TP Levels + Order FL...",
+          "confidence": 0.9265
+        },
+        {
+          "text": "TECHNICALS",
+          "confidence": 0.916
+        },
+        {
+          "text": "Relative Strength |ndex",
+          "confidence": 0.8514
+        },
+        {
+          "text": "Divergence Indicator",
+          "confidence": 0.9629
+        },
+        {
+          "text": "RS! Strategy",
+          "confidence": 0.9427
+        },
+        {
+          "text": "+",
+          "confidence": 0.918
+        },
+        {
+          "text": "Connors RS!",
+          "confidence": 0.9342
+        },
+        {
+          "text": "Stochastic RS!",
+          "confidence": 0.9584
+        },
+        {
+          "text": "COMMUNITY",
+          "confidence": 0.9567
+        },
+        {
+          "text": "RS! Candles",
+          "confidence": 0.9636
+        },
+        {
+          "text": "glaz",
+          "confidence": 0.9244
+        },
+        {
+          "text": "T YOUR CHART",
+          "confidence": 0.9396
+        },
+        {
+          "text": "RS| Divergence",
+          "confidence": 0.7671
+        },
+        {
+          "text": "Shizaru",
+          "confidence": 0.9236
+        },
+        {
+          "text": "cyclic smoothed v2",
+          "confidence": 0.8299
+        },
+        {
+          "text": "StockMark",
+          "confidence": 0.9219
+        },
+        {
+          "text": "RS! (Kernel Optimized) | Flux Charts",
+          "confidence": 0.9436
+        },
+        {
+          "text": "fluxchart",
+          "confidence": 0.9202
+        },
+        {
+          "text": "RS! Bands, RSI %B and RSI Bandwidth",
+          "confidence": 0.8722
+        },
+        {
+          "text": "LazyBear",
+          "confidence": 0.9168
+        },
+        {
+          "text": "DS! v7",
+          "confidence": 0.7584
+        }
+      ]
+    },
+    {
+      "seconds": 27.05,
+      "frame": "07-0027.05s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.8744
+        },
+        {
+          "text": "—",
+          "confidence": 0.7357
+        }
+      ]
+    }
+  ]
+}

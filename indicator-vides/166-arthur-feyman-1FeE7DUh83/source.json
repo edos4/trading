@@ -1,0 +1,24 @@
+{
+  "index": 166,
+  "creator": "Arthur Feyman",
+  "url": "https://www.facebook.com/share/r/1FeE7DUh83/",
+  "group": "8:50 AM (10)",
+  "directory": "166-arthur-feyman-1FeE7DUh83",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:10:21.901778+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 4989389,
+    "sha256": "b41be3fa9836296d0b56f0df29ffc78ff6b2d9d9f0cc416ce465cf5b3b755dc9",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:10:32.006734+00:00"
+  },
+  "title": "4.5K views · 68 reactions | This pattern works over and over again #trader #volumetrading #smartmoney | Arthur Feyman",
+  "video_id": "2046589342659271",
+  "duration": 40.728,
+  "resolved_url": "https://m.facebook.com/watch/?v=2046589342659271&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.281080+00:00",
+  "review_method": "manual synthesis of the complete machine transcript and saved source material"
+}

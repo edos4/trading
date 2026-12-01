@@ -1,0 +1,405 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Someone",
+          "confidence": 0.9669
+        }
+      ]
+    },
+    {
+      "seconds": 5.81,
+      "frame": "01-0005.81s.jpg",
+      "lines": [
+        {
+          "text": "It’s called the Day",
+          "confidence": 0.957
+        },
+        {
+          "text": "Trader skill.",
+          "confidence": 0.927
+        },
+        {
+          "text": "e",
+          "confidence": 0.9028
+        },
+        {
+          "text": "@ day-trader-skill",
+          "confidence": 0.8638
+        },
+        {
+          "text": "github.com/Jakeschincariol/day-trader-skill",
+          "confidence": 0.8612
+        },
+        {
+          "text": "Q Notifications",
+          "confidence": 0.9235
+        },
+        {
+          "text": "Fork",
+          "confidence": 0.9542
+        },
+        {
+          "text": "gs",
+          "confidence": 0.9674
+        },
+        {
+          "text": "Q Goto file",
+          "confidence": 0.9103
+        },
+        {
+          "text": "About",
+          "confidence": 0.963
+        },
+        {
+          "text": "11 Claude skills",
+          "confidence": 0.949
+        },
+        {
+          "text": "- last week",
+          "confidence": 0.9166
+        },
+        {
+          "text": "thousands of cl",
+          "confidence": 0.9265
+        },
+        {
+          "text": "Trader skill v2: 11 day-trading skills",
+          "confidence": 0.9451
+        },
+        {
+          "text": "news, time evet",
+          "confidence": 0.9055
+        },
+        {
+          "text": "The Trader skill v2: 11 day-trading skills",
+          "confidence": 0.9527
+        },
+        {
+          "text": "last week",
+          "confidence": 0.965
+        },
+        {
+          "text": "replay every ou",
+          "confidence": 0.9669
+        },
+        {
+          "text": "a dollar.",
+          "confidence": 0.7782
+        },
+        {
+          "text": "The Trader skill v2: 11 day-trading skills",
+          "confidence": 0.9224
+        },
+        {
+          "text": "last week",
+          "confidence": 0.9532
+        },
+        {
+          "text": "backtesting",
+          "confidence": 0.8946
+        },
+        {
+          "text": "last week",
+          "confidence": 0.9655
+        },
+        {
+          "text": "The Trader skill v2: 11 day-trading skills",
+          "confidence": 0.9522
+        },
+        {
+          "text": "day-trading",
+          "confidence": 0.9189
+        },
+        {
+          "text": "last week",
+          "confidence": 0.9664
+        },
+        {
+          "text": "The Trader skill v2: 11 day-trading skills",
+          "confidence": 0.9367
+        },
+        {
+          "text": "1 Readme",
+          "confidence": 0.8519
+        },
+        {
+          "text": "MIT license",
+          "confidence": 0.9478
+        },
+        {
+          "text": "The Trader skill v2: 11 day",
+          "confidence": 0.9161
+        },
+        {
+          "text": "skills",
+          "confidence": 0.9525
+        },
+        {
+          "text": "last week",
+          "confidence": 0.9668
+        }
+      ]
+    },
+    {
+      "seconds": 11.61,
+      "frame": "02-0011.61s.jpg",
+      "lines": [
+        {
+          "text": "One times",
+          "confidence": 0.9638
+        },
+        {
+          "text": "Chart",
+          "confidence": 0.97
+        },
+        {
+          "text": "News Monitor",
+          "confidence": 0.9645
+        },
+        {
+          "text": "Scanner",
+          "confidence": 0.9665
+        },
+        {
+          "text": "8:04",
+          "confidence": 0.7496
+        },
+        {
+          "text": "Tesla-SpaceX Merger Mania Strikes Wall Street",
+          "confidence": 0.9581
+        },
+        {
+          "text": "Ahead of Earnings",
+          "confidence": 0.9587
+        },
+        {
+          "text": "News",
+          "confidence": 0.9677
+        },
+        {
+          "text": "Monitor",
+          "confidence": 0.9628
+        },
+        {
+          "text": "8241",
+          "confidence": 0.6261
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9575
+        },
+        {
+          "text": "Timer",
+          "confidence": 0.9623
+        },
+        {
+          "text": "9212",
+          "confidence": 0.8164
+        },
+        {
+          "text": "Exit",
+          "confidence": 0.9691
+        },
+        {
+          "text": "Planner",
+          "confidence": 0.9658
+        },
+        {
+          "text": "9:37",
+          "confidence": 0.9162
+        },
+        {
+          "text": "Cre) Cow) GD",
+          "confidence": 0.614
+        }
+      ]
+    },
+    {
+      "seconds": 17.42,
+      "frame": "03-0017.42s.jpg",
+      "lines": [
+        {
+          "text": "It even reads",
+          "confidence": 0.9515
+        },
+        {
+          "text": "Congress’s stock",
+          "confidence": 0.9277
+        },
+        {
+          "text": "Pelosi",
+          "confidence": 0.9594
+        },
+        {
+          "text": "Tracker",
+          "confidence": 0.9682
+        },
+        {
+          "text": "Periodic Transaction Report",
+          "confidence": 0.9638
+        },
+        {
+          "text": "Hows:",
+          "confidence": 0.7167
+        },
+        {
+          "text": "of Representatives",
+          "confidence": 0.9301
+        },
+        {
+          "text": "Asset",
+          "confidence": 0.9049
+        },
+        {
+          "text": "Type",
+          "confidence": 0.857
+        },
+        {
+          "text": "Amount:",
+          "confidence": 0.7675
+        }
+      ]
+    },
+    {
+      "seconds": 23.23,
+      "frame": "04-0023.23s.jpg",
+      "lines": [
+        {
+          "text": "day",
+          "confidence": 0.9587
+        },
+        {
+          "text": "Time",
+          "confidence": 0.9643
+        },
+        {
+          "text": "Machine",
+          "confidence": 0.9683
+        },
+        {
+          "text": "TSLA GD",
+          "confidence": 0.7969
+        },
+        {
+          "text": "replays",
+          "confidence": 0.8671
+        },
+        {
+          "text": "| now",
+          "confidence": 0.7071
+        }
+      ]
+    },
+    {
+      "seconds": 29.04,
+      "frame": "05-0029.04s.jpg",
+      "lines": [
+        {
+          "text": "twenty-five percent",
+          "confidence": 0.8804
+        },
+        {
+          "text": "Time",
+          "confidence": 0.9675
+        },
+        {
+          "text": "Machine",
+          "confidence": 0.9552
+        },
+        {
+          "text": "TSLA GD",
+          "confidence": 0.7822
+        },
+        {
+          "text": "10 900 replays",
+          "confidence": 0.8266
+        },
+        {
+          "text": "target first",
+          "confidence": 0.9152
+        },
+        {
+          "text": "stop first",
+          "confidence": 0.9462
+        },
+        {
+          "text": "open:",
+          "confidence": 0.7584
+        }
+      ]
+    },
+    {
+      "seconds": 34.84,
+      "frame": "06-0034.84s.jpg",
+      "lines": [
+        {
+          "text": "To set it up,",
+          "confidence": 0.9575
+        },
+        {
+          "text": ".",
+          "confidence": 0.7805
+        }
+      ]
+    },
+    {
+      "seconds": 40.65,
+      "frame": "07-0040.65s.jpg",
+      "lines": [
+        {
+          "text": "the full setup.",
+          "confidence": 0.9649
+        },
+        {
+          "text": "Comments",
+          "confidence": 0.9622
+        },
+        {
+          "text": "(TRADE )",
+          "confidence": 0.8233
+        },
+        {
+          "text": "5s",
+          "confidence": 0.921
+        },
+        {
+          "text": "TRADE",
+          "confidence": 0.9605
+        },
+        {
+          "text": "TRADE",
+          "confidence": 0.9646
+        },
+        {
+          "text": "AQ",
+          "confidence": 0.6689
+        },
+        {
+          "text": "comme",
+          "confidence": 0.9664
+        },
+        {
+          "text": "t",
+          "confidence": 0.923
+        },
+        {
+          "text": "Post",
+          "confidence": 0.9693
+        },
+        {
+          "text": "@ new message",
+          "confidence": 0.9382
+        },
+        {
+          "text": "sent you the link",
+          "confidence": 0.9593
+        }
+      ]
+    }
+  ]
+}

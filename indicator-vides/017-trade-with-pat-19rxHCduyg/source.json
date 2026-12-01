@@ -1,0 +1,24 @@
+{
+  "index": 17,
+  "creator": "Trade with Pat",
+  "url": "https://www.facebook.com/share/r/19rxHCduyg/",
+  "group": "8:35 AM (8)",
+  "directory": "017-trade-with-pat-19rxHCduyg",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T12:51:58.984167+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 4198670,
+    "sha256": "2d8c88957efb3d87b79cd7e55cbffe4ee5af71e409905c011e3829a80370dbc5",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T12:52:04.296656+00:00"
+  },
+  "title": "5.3K views · 160 reactions | STOP Trading this way.. #trading #tradewithpat #forex #daytrading | Trade with Pat",
+  "video_id": "1468233375282021",
+  "duration": 43.45,
+  "resolved_url": "https://m.facebook.com/watch/?v=1468233375282021&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.233667+00:00",
+  "review_method": "manual synthesis of complete machine transcript and all eight timestamped chart samples"
+}

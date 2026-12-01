@@ -1,0 +1,329 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "@",
+          "confidence": 0.838
+        },
+        {
+          "text": "|",
+          "confidence": 0.6366
+        },
+        {
+          "text": "é",
+          "confidence": 0.8045
+        },
+        {
+          "text": "S",
+          "confidence": 0.6505
+        },
+        {
+          "text": "AS",
+          "confidence": 0.5677
+        },
+        {
+          "text": "ot",
+          "confidence": 0.7406
+        }
+      ]
+    },
+    {
+      "seconds": 4.94,
+      "frame": "01-0004.94s.jpg",
+      "lines": [
+        {
+          "text": "ini!",
+          "confidence": 0.5577
+        },
+        {
+          "text": "Trendline",
+          "confidence": 0.9254
+        },
+        {
+          "text": "|",
+          "confidence": 0.7263
+        },
+        {
+          "text": "OU",
+          "confidence": 0.9462
+        },
+        {
+          "text": "we",
+          "confidence": 0.5658
+        },
+        {
+          "text": "Za",
+          "confidence": 0.6399
+        },
+        {
+          "text": "as",
+          "confidence": 0.561
+        },
+        {
+          "text": "|",
+          "confidence": 0.8882
+        },
+        {
+          "text": "—",
+          "confidence": 0.6795
+        },
+        {
+          "text": "—",
+          "confidence": 0.654
+        }
+      ]
+    },
+    {
+      "seconds": 9.87,
+      "frame": "02-0009.87s.jpg",
+      "lines": [
+        {
+          "text": "In",
+          "confidence": 0.5611
+        },
+        {
+          "text": "| Break Out",
+          "confidence": 0.9449
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.918
+        },
+        {
+          "text": "outs",
+          "confidence": 0.9599
+        },
+        {
+          "text": "—|",
+          "confidence": 0.7634
+        },
+        {
+          "text": "A",
+          "confidence": 0.5567
+        },
+        {
+          "text": "@",
+          "confidence": 0.6207
+        },
+        {
+          "text": "wo",
+          "confidence": 0.7018
+        },
+        {
+          "text": "mad",
+          "confidence": 0.931
+        },
+        {
+          "text": "letla",
+          "confidence": 0.6249
+        }
+      ]
+    },
+    {
+      "seconds": 14.81,
+      "frame": "03-0014.81s.jpg",
+      "lines": [
+        {
+          "text": "OU",
+          "confidence": 0.9283
+        },
+        {
+          "text": "Step",
+          "confidence": 0.7601
+        },
+        {
+          "text": "4",
+          "confidence": 0.7741
+        },
+        {
+          "text": "f",
+          "confidence": 0.7428
+        },
+        {
+          "text": "Bull",
+          "confidence": 0.7259
+        },
+        {
+          "text": "run al",
+          "confidence": 0.7497
+        },
+        {
+          "text": "and |",
+          "confidence": 0.7677
+        }
+      ]
+    },
+    {
+      "seconds": 19.74,
+      "frame": "04-0019.74s.jpg",
+      "lines": [
+        {
+          "text": "Distribution",
+          "confidence": 0.9629
+        },
+        {
+          "text": "|",
+          "confidence": 0.6716
+        },
+        {
+          "text": "| yin",
+          "confidence": 0.6573
+        },
+        {
+          "text": "OU",
+          "confidence": 0.943
+        },
+        {
+          "text": "Buying",
+          "confidence": 0.9511
+        },
+        {
+          "text": "|",
+          "confidence": 0.9624
+        },
+        {
+          "text": "% |",
+          "confidence": 0.7664
+        },
+        {
+          "text": "=",
+          "confidence": 0.5784
+        },
+        {
+          "text": "J",
+          "confidence": 0.6731
+        },
+        {
+          "text": "|",
+          "confidence": 0.8554
+        },
+        {
+          "text": "Me",
+          "confidence": 0.9527
+        },
+        {
+          "text": "ul run and Bear",
+          "confidence": 0.828
+        }
+      ]
+    },
+    {
+      "seconds": 24.68,
+      "frame": "05-0024.68s.jpg",
+      "lines": [
+        {
+          "text": "Break",
+          "confidence": 0.9284
+        },
+        {
+          "text": "r",
+          "confidence": 0.6305
+        },
+        {
+          "text": "|",
+          "confidence": 0.936
+        },
+        {
+          "text": "|",
+          "confidence": 0.8212
+        },
+        {
+          "text": "OU",
+          "confidence": 0.9471
+        },
+        {
+          "text": "\\",
+          "confidence": 0.7209
+        },
+        {
+          "text": "7",
+          "confidence": 0.5909
+        },
+        {
+          "text": "LONG",
+          "confidence": 0.5848
+        },
+        {
+          "text": "ta",
+          "confidence": 0.7322
+        },
+        {
+          "text": "Ahmad Metla Bull run and Bearish Ana",
+          "confidence": 0.941
+        }
+      ]
+    },
+    {
+      "seconds": 29.61,
+      "frame": "06-0029.61s.jpg",
+      "lines": [
+        {
+          "text": "o Entry",
+          "confidence": 0.8252
+        },
+        {
+          "text": "|",
+          "confidence": 0.8823
+        },
+        {
+          "text": "OU",
+          "confidence": 0.9153
+        },
+        {
+          "text": "Stop)",
+          "confidence": 0.8982
+        },
+        {
+          "text": "Buyine ake)",
+          "confidence": 0.8132
+        },
+        {
+          "text": "a",
+          "confidence": 0.5564
+        },
+        {
+          "text": "‘jaz Al",
+          "confidence": 0.8318
+        },
+        {
+          "text": "tla Bull | and",
+          "confidence": 0.8492
+        }
+      ]
+    },
+    {
+      "seconds": 34.55,
+      "frame": "07-0034.55s.jpg",
+      "lines": [
+        {
+          "text": "%",
+          "confidence": 0.7705
+        },
+        {
+          "text": "at",
+          "confidence": 0.5742
+        },
+        {
+          "text": "a",
+          "confidence": 0.6528
+        },
+        {
+          "text": "Ahm",
+          "confidence": 0.7963
+        },
+        {
+          "text": "au",
+          "confidence": 0.5968
+        },
+        {
+          "text": "=",
+          "confidence": 0.8812
+        }
+      ]
+    }
+  ]
+}

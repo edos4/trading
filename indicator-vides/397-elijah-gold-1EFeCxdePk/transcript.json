@@ -1,0 +1,17 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:38:26.677840+00:00",
+  "language": "en",
+  "language_probability": 0.9629406332969666,
+  "duration": 22.2679375,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 22.0,
+      "text": "Gold Traders Monday Setup. Buy Gold at $4,360. Stop Loss $4,320. TP-1 $4,377. TP-2 $4,400. TP-3 $4,415. Telegram Link in Bio",
+      "avg_logprob": -0.211,
+      "no_speech_prob": 0.369
+    }
+  ]
+}

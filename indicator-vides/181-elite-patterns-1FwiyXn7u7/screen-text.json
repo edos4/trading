@@ -1,0 +1,429 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "i",
+          "confidence": 0.6911
+        },
+        {
+          "text": "x",
+          "confidence": 0.6426
+        },
+        {
+          "text": "77",
+          "confidence": 0.8015
+        },
+        {
+          "text": "™~",
+          "confidence": 0.7045
+        },
+        {
+          "text": "RIX",
+          "confidence": 0.6046
+        }
+      ]
+    },
+    {
+      "seconds": 2.83,
+      "frame": "01-0002.83s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.7078
+        },
+        {
+          "text": "|",
+          "confidence": 0.6067
+        },
+        {
+          "text": "|",
+          "confidence": 0.779
+        },
+        {
+          "text": "|",
+          "confidence": 0.9342
+        },
+        {
+          "text": "+",
+          "confidence": 0.9154
+        },
+        {
+          "text": "1st Bottom",
+          "confidence": 0.9562
+        }
+      ]
+    },
+    {
+      "seconds": 5.65,
+      "frame": "02-0005.65s.jpg",
+      "lines": [
+        {
+          "text": "Breakout",
+          "confidence": 0.9692
+        },
+        {
+          "text": "fl",
+          "confidence": 0.5527
+        },
+        {
+          "text": "om",
+          "confidence": 0.9557
+        },
+        {
+          "text": "2nd Bottom",
+          "confidence": 0.9645
+        }
+      ]
+    },
+    {
+      "seconds": 8.48,
+      "frame": "03-0008.48s.jpg",
+      "lines": [
+        {
+          "text": "a",
+          "confidence": 0.5752
+        },
+        {
+          "text": "3",
+          "confidence": 0.7022
+        },
+        {
+          "text": "Breakout",
+          "confidence": 0.9629
+        },
+        {
+          "text": "1\")",
+          "confidence": 0.5925
+        },
+        {
+          "text": "‘|",
+          "confidence": 0.6723
+        },
+        {
+          "text": "_ Retest",
+          "confidence": 0.9345
+        },
+        {
+          "text": "Support",
+          "confidence": 0.9676
+        },
+        {
+          "text": "1st Bottom",
+          "confidence": 0.9587
+        },
+        {
+          "text": "2nd Bottom",
+          "confidence": 0.9634
+        },
+        {
+          "text": "RGNN",
+          "confidence": 0.6805
+        }
+      ]
+    },
+    {
+      "seconds": 11.3,
+      "frame": "04-0011.30s.jpg",
+      "lines": [
+        {
+          "text": "aA",
+          "confidence": 0.6411
+        },
+        {
+          "text": "aX",
+          "confidence": 0.5744
+        },
+        {
+          "text": "ut",
+          "confidence": 0.6163
+        },
+        {
+          "text": "Breakout",
+          "confidence": 0.9675
+        },
+        {
+          "text": "|",
+          "confidence": 0.8581
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9685
+        },
+        {
+          "text": "4",
+          "confidence": 0.9211
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9676
+        },
+        {
+          "text": "| Retest",
+          "confidence": 0.9064
+        },
+        {
+          "text": "Support",
+          "confidence": 0.9672
+        },
+        {
+          "text": "1st Bottom",
+          "confidence": 0.9679
+        },
+        {
+          "text": "2nd Bottom",
+          "confidence": 0.9665
+        }
+      ]
+    },
+    {
+      "seconds": 14.13,
+      "frame": "05-0014.13s.jpg",
+      "lines": [
+        {
+          "text": "DOUBLE BOTTOM",
+          "confidence": 0.9031
+        },
+        {
+          "text": "Breakout & Retest",
+          "confidence": 0.8549
+        },
+        {
+          "text": "Ideal Entry",
+          "confidence": 0.842
+        },
+        {
+          "text": "|",
+          "confidence": 0.8977
+        },
+        {
+          "text": "Support",
+          "confidence": 0.9613
+        },
+        {
+          "text": "‘Support",
+          "confidence": 0.7055
+        },
+        {
+          "text": "Breakout",
+          "confidence": 0.9641
+        },
+        {
+          "text": "|",
+          "confidence": 0.8765
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9066
+        },
+        {
+          "text": "r",
+          "confidence": 0.9219
+        },
+        {
+          "text": "li,",
+          "confidence": 0.6032
+        },
+        {
+          "text": "13t",
+          "confidence": 0.5909
+        },
+        {
+          "text": "near the",
+          "confidence": 0.9042
+        },
+        {
+          "text": "ward reversal",
+          "confidence": 0.8217
+        },
+        {
+          "text": "Take afook at ths practical",
+          "confidence": 0.7257
+        },
+        {
+          "text": "broke ut and then",
+          "confidence": 0.6281
+        },
+        {
+          "text": "DOUBLE Top.",
+          "confidence": 0.7337
+        },
+        {
+          "text": "Top",
+          "confidence": 0.9487
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.7844
+        },
+        {
+          "text": "Resistance",
+          "confidence": 0.966
+        },
+        {
+          "text": "deat",
+          "confidence": 0.6418
+        },
+        {
+          "text": "=|",
+          "confidence": 0.6952
+        },
+        {
+          "text": "Resistance",
+          "confidence": 0.9622
+        },
+        {
+          "text": "Breakout",
+          "confidence": 0.875
+        },
+        {
+          "text": "‘Support or Neckline (",
+          "confidence": 0.8352
+        },
+        {
+          "text": "Breakout",
+          "confidence": 0.8795
+        },
+        {
+          "text": "when",
+          "confidence": 0.5707
+        },
+        {
+          "text": "So. watch for",
+          "confidence": 0.7815
+        }
+      ]
+    },
+    {
+      "seconds": 16.96,
+      "frame": "06-0016.96s.jpg",
+      "lines": [
+        {
+          "text": "4)",
+          "confidence": 0.6463
+        },
+        {
+          "text": "Breakout",
+          "confidence": 0.9674
+        },
+        {
+          "text": "I",
+          "confidence": 0.5906
+        },
+        {
+          "text": "Retest",
+          "confidence": 0.9661
+        },
+        {
+          "text": "Support",
+          "confidence": 0.9645
+        },
+        {
+          "text": "1",
+          "confidence": 0.6565
+        },
+        {
+          "text": "2nd Bottom",
+          "confidence": 0.9633
+        },
+        {
+          "text": "Fe",
+          "confidence": 0.5993
+        },
+        {
+          "text": "—",
+          "confidence": 0.8411
+        }
+      ]
+    },
+    {
+      "seconds": 19.78,
+      "frame": "07-0019.78s.jpg",
+      "lines": [
+        {
+          "text": "reakout ll",
+          "confidence": 0.8493
+        },
+        {
+          "text": "|",
+          "confidence": 0.8014
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9547
+        },
+        {
+          "text": "yl",
+          "confidence": 0.6381
+        },
+        {
+          "text": "|",
+          "confidence": 0.8469
+        },
+        {
+          "text": "a",
+          "confidence": 0.583
+        },
+        {
+          "text": "i]",
+          "confidence": 0.5537
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.964
+        },
+        {
+          "text": "Retest",
+          "confidence": 0.9507
+        },
+        {
+          "text": "an",
+          "confidence": 0.7395
+        },
+        {
+          "text": "> T",
+          "confidence": 0.5819
+        },
+        {
+          "text": "120",
+          "confidence": 0.6426
+        },
+        {
+          "text": "K",
+          "confidence": 0.7884
+        },
+        {
+          "text": "Aw",
+          "confidence": 0.5765
+        },
+        {
+          "text": "—",
+          "confidence": 0.6306
+        },
+        {
+          "text": "IS",
+          "confidence": 0.738
+        },
+        {
+          "text": "IE",
+          "confidence": 0.5712
+        },
+        {
+          "text": "y",
+          "confidence": 0.7204
+        },
+        {
+          "text": "H",
+          "confidence": 0.9051
+        },
+        {
+          "text": "Jl",
+          "confidence": 0.6966
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1543 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:05:12.570876+00:00",
+  "language": "en",
+  "language_probability": 0.9996743202209473,
+  "duration": 681.7843125,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.84,
+      "text": "I took 100 trades on this trading strategy across Gold, Bitcoin, and Euro-US Dollar,",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 5.84,
+      "end": 8.56,
+      "text": "and 68 of them closed as winners.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 8.56,
+      "end": 12.4,
+      "text": "But those results did not come from trading every EMA crossover.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 12.4,
+      "end": 15.44,
+      "text": "Most of them I had to leave alone, including this one.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 15.44,
+      "end": 17.28,
+      "text": "It looks like a perfect signal.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 17.28,
+      "end": 19.44,
+      "text": "The 9 has crossed above the 20.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 19.44,
+      "end": 22.8,
+      "text": "The candle has closed, and momentum looks like it's turning.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 22.8,
+      "end": 24.0,
+      "text": "Watch what happens next.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 24.8,
+      "end": 27.36,
+      "text": "Price rolls over and takes out the stop-loss.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 27.36,
+      "end": 28.72,
+      "text": "Now, look at this one instead.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 28.72,
+      "end": 34.6,
+      "text": "same two lines, same trigger, same candle close, and this trade runs all the way to",
+      "avg_logprob": -0.149,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 34.6,
+      "end": 40.28,
+      "text": "its profit target. The difference isn't the shape of the cross, it's where on the chart it appeared.",
+      "avg_logprob": -0.149,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 40.28,
+      "end": 45.6,
+      "text": "That's the rule behind those hundred trades. There are three steps to this strategy. Step",
+      "avg_logprob": -0.149,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 45.6,
+      "end": 49.04,
+      "text": "one gives you the signal, and the other two decide whether you're allowed to take it.",
+      "avg_logprob": -0.149,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 49.04,
+      "end": 53.32,
+      "text": "I'll walk you through all three steps with live trade examples on every one of them,",
+      "avg_logprob": -0.149,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 53.32,
+      "end": 57.96,
+      "text": "including a trade that lost. So let's start with step one. Look at these two lines,",
+      "avg_logprob": -0.149,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 57.96,
+      "end": 62.96,
+      "text": "The green one is a 9 EMA, the white one is a 20 EMA.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.062
+    },
+    {
+      "start": 62.96,
+      "end": 66.96,
+      "text": "That's the entire 9-20 EMA strategy on the chart right now, nothing else.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.062
+    },
+    {
+      "start": 66.96,
+      "end": 70.96,
+      "text": "If you don't have them yet, open the Indicators tab in Trading View,",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.062
+    },
+    {
+      "start": 70.96,
+      "end": 74.96,
+      "text": "or whatever platform you're on, search EMA, and add it twice.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.062
+    },
+    {
+      "start": 74.96,
+      "end": 76.96,
+      "text": "Then open the settings on each one.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.062
+    },
+    {
+      "start": 76.96,
+      "end": 79.96,
+      "text": "First goes to 9 and green.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.062
+    },
+    {
+      "start": 79.96,
+      "end": 81.96,
+      "text": "Second goes to 20 and white.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.062
+    },
+    {
+      "start": 81.96,
+      "end": 84.96,
+      "text": "Match my colors because I'm going to be calling them green and white",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.062
+    },
+    {
+      "start": 84.96,
+      "end": 86.96,
+      "text": "for the rest of this video.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.062
+    },
+    {
+      "start": 86.96,
+      "end": 88.96,
+      "text": "Now here's why those two numbers matter",
+      "avg_logprob": -0.187,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 89.76,
+      "end": 96.52,
+      "text": "The green line is fast. It's only reading the last nine candles. The white line is slower. It's reading 20",
+      "avg_logprob": -0.187,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 97.12,
+      "end": 99.32,
+      "text": "So when the green line crosses above the white",
+      "avg_logprob": -0.187,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 99.8,
+      "end": 103.84,
+      "text": "Momentum is shifting bullish and we look for buys when it crosses below",
+      "avg_logprob": -0.187,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 104.4,
+      "end": 106.9,
+      "text": "Momentum is shifting bearish and we look for sells",
+      "avg_logprob": -0.187,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 107.64,
+      "end": 113.88,
+      "text": "That's the entire trigger two lines one cross and you're in so how often does that cross actually work?",
+      "avg_logprob": -0.187,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 113.88,
+      "end": 117.0,
+      "text": "Let's find out on Bitcoin 5 minute chart.",
+      "avg_logprob": -0.163,
+      "no_speech_prob": 0.099
+    },
+    {
+      "start": 117.0,
+      "end": 121.26,
+      "text": "There are 4 crossovers on this screen, and if we had taken every one of them, all 4 would",
+      "avg_logprob": -0.163,
+      "no_speech_prob": 0.099
+    },
+    {
+      "start": 121.26,
+      "end": 123.42,
+      "text": "have paid out, let's go through them.",
+      "avg_logprob": -0.163,
+      "no_speech_prob": 0.099
+    },
+    {
+      "start": 123.42,
+      "end": 125.52,
+      "text": "The first one is a short trade.",
+      "avg_logprob": -0.163,
+      "no_speech_prob": 0.099
+    },
+    {
+      "start": 125.52,
+      "end": 127.68,
+      "text": "Green line crosses below the white line here.",
+      "avg_logprob": -0.163,
+      "no_speech_prob": 0.099
+    },
+    {
+      "start": 127.68,
+      "end": 131.76,
+      "text": "So we're selling, and price drops all the way down into the target, without ever",
+      "avg_logprob": -0.163,
+      "no_speech_prob": 0.099
+    },
+    {
+      "start": 131.76,
+      "end": 133.96,
+      "text": "coming back for our stop.",
+      "avg_logprob": -0.163,
+      "no_speech_prob": 0.099
+    },
+    {
+      "start": 133.96,
+      "end": 135.16,
+      "text": "Then it flips.",
+      "avg_logprob": -0.163,
+      "no_speech_prob": 0.099
+    },
+    {
+      "start": 135.16,
+      "end": 137.44,
+      "text": "Green line crosses back above white line here.",
+      "avg_logprob": -0.163,
+      "no_speech_prob": 0.099
+    },
+    {
+      "start": 137.44,
+      "end": 141.84,
+      "text": "So now we're buying, and price climbs straight up into the target.",
+      "avg_logprob": -0.163,
+      "no_speech_prob": 0.099
+    },
+    {
+      "start": 141.84,
+      "end": 144.12,
+      "text": "Then third one is another short.",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.031
+    },
+    {
+      "start": 144.12,
+      "end": 148.26,
+      "text": "Same cross, same entry, and price rolls over and pays out again.",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.031
+    },
+    {
+      "start": 148.26,
+      "end": 150.14,
+      "text": "And then this last one is a buy.",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.031
+    },
+    {
+      "start": 150.14,
+      "end": 152.06,
+      "text": "And look how far this one runs.",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.031
+    },
+    {
+      "start": 152.06,
+      "end": 155.82,
+      "text": "It clears the target and just keeps climbing way past where we got out.",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.031
+    },
+    {
+      "start": 155.82,
+      "end": 157.98,
+      "text": "Which is the trade you replay in your head.",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.031
+    },
+    {
+      "start": 157.98,
+      "end": 160.22,
+      "text": "All week, wishing you'd held.",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.031
+    },
+    {
+      "start": 160.22,
+      "end": 162.24,
+      "text": "So look at these four crossovers.",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.031
+    },
+    {
+      "start": 162.24,
+      "end": 166.62,
+      "text": "We took an entry on every single one, and every single one hit its profit target.",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.031
+    },
+    {
+      "start": 166.62,
+      "end": 169.74,
+      "text": "But does it really work like this every time?",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.031
+    },
+    {
+      "start": 169.74,
+      "end": 174.5,
+      "text": "Because if it were that simple, every trader taking these crosses would already be a millionaire.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 174.5,
+      "end": 175.74,
+      "text": "But they're not.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 175.74,
+      "end": 179.74,
+      "text": "Because every one of these successful crosses came while Bitcoin was trending.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 179.74,
+      "end": 181.44,
+      "text": "That's the only reason they worked.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 181.44,
+      "end": 183.86,
+      "text": "So now, look at this chart instead.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 183.86,
+      "end": 185.54,
+      "text": "Price isn't going anywhere here.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 185.54,
+      "end": 187.14,
+      "text": "It's just moving sideways.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 187.14,
+      "end": 190.36,
+      "text": "And I've drawn every crossover trade the same way I did before.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 190.36,
+      "end": 193.36,
+      "text": "This first one is a buy, and it hits the stop.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 193.36,
+      "end": 196.86,
+      "text": "This second one is a sell, and it hits the stop too.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 196.86,
+      "end": 200.66,
+      "text": "There's a third one, another buy, and you can see it does the same thing.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 200.66,
+      "end": 202.66,
+      "text": "And this fourth one is a sell.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 202.66,
+      "end": 204.42,
+      "text": "And that one stops out as well.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 204.42,
+      "end": 209.12,
+      "text": "So that's four crossovers and four stop losses, using exactly the same rule that just gave",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 209.12,
+      "end": 210.96,
+      "text": "us four winners.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 210.96,
+      "end": 214.22,
+      "text": "The only thing that changed was that price stopped trending.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 214.22,
+      "end": 215.78,
+      "text": "And the reason is simple.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 215.78,
+      "end": 218.62,
+      "text": "The cross only tells you what price has already done.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 218.62,
+      "end": 222.54,
+      "text": "It can't tell you whether there's enough momentum left to carry it any further.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 222.54,
+      "end": 225.54,
+      "text": "In a trend, that momentum is still there.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 225.54,
+      "end": 229.9,
+      "text": "In the sideways market it isn't, and the same signal that paid you earlier is now the",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 229.9,
+      "end": 232.26,
+      "text": "one taking your stop.",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 232.26,
+      "end": 236.54,
+      "text": "So that EMA crosses step one, and on its own it's a coin flip.",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 236.54,
+      "end": 238.5,
+      "text": "It tells you momentum has shifted.",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 238.5,
+      "end": 241.1,
+      "text": "It doesn't tell you whether that shift is worth anything.",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 241.1,
+      "end": 245.22,
+      "text": "If that already cleared something up for you, hit like and subscribe.",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 245.22,
+      "end": 248.06,
+      "text": "It takes a second and it genuinely helps the channel.",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 248.06,
+      "end": 252.34,
+      "text": "So how do you know before you enter whether this market is going to trend or chop?",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 252.34,
+      "end": 253.86,
+      "text": "Step one can't tell you.",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 253.86,
+      "end": 258.38,
+      "text": "The EMA indicator can't tell you either, but the chart can.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 258.38,
+      "end": 262.22,
+      "text": "When I'm looking for a cross to trade, I'm only taking it from a level of support or",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 262.22,
+      "end": 263.38,
+      "text": "resistance.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 263.38,
+      "end": 267.62,
+      "text": "And to get that level, I need price to push out of an area, then come back and hold that",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 267.62,
+      "end": 269.38,
+      "text": "same area again.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 269.38,
+      "end": 273.58,
+      "text": "You can see it building right here, price reverses off this point and moves up.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 273.58,
+      "end": 276.04,
+      "text": "So this is where we draw our support zone.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 276.04,
+      "end": 280.82,
+      "text": "And then price comes back down to that same zone, and it moves up a second time.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 280.82,
+      "end": 285.94,
+      "text": "two touches, and it's telling me buyers are defending this price, not sellers. Which means,",
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 285.94,
+      "end": 289.7,
+      "text": "if price comes back a third time, there's a decent chance it bounces again.",
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 290.5,
+      "end": 295.06,
+      "text": "So that's what I'm waiting for. And look right here. Price drops into the zone,",
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 295.06,
+      "end": 299.38,
+      "text": "and it bounces up off at a third time. But that bounce on its own isn't enough for me,",
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 299.38,
+      "end": 301.62,
+      "text": "because I've got no way of knowing yet whether it holds.",
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 302.5,
+      "end": 305.62,
+      "text": "Then green crosses above white, and that's my confirmation.",
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 306.18,
+      "end": 309.62,
+      "text": "The bounce is real, and buyers are actually in control of this move.",
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 309.62,
+      "end": 310.88,
+      "text": "move.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.136
+    },
+    {
+      "start": 310.88,
+      "end": 315.3,
+      "text": "And if price had cut straight down through this zone instead, the setup is invalid and I simply",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.136
+    },
+    {
+      "start": 315.3,
+      "end": 316.8,
+      "text": "don't take the entry.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.136
+    },
+    {
+      "start": 316.8,
+      "end": 320.68,
+      "text": "So I enter my buy on the close of that cross candle just above the zone.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.136
+    },
+    {
+      "start": 320.68,
+      "end": 325.4,
+      "text": "My stop goes below the zone I marked out, and for my target you've got two choices.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.136
+    },
+    {
+      "start": 325.4,
+      "end": 329.64,
+      "text": "You can take the last swing high, or you can measure out 1 to 1.5.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.136
+    },
+    {
+      "start": 329.64,
+      "end": 333.44,
+      "text": "I'm going with the 1 to 1.5 here but that part is up to you.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.136
+    },
+    {
+      "start": 333.44,
+      "end": 334.84,
+      "text": "Now watch it play out.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.136
+    },
+    {
+      "start": 334.84,
+      "end": 338.62,
+      "text": "It doesn't even dip against me, it just climbs the whole way up, runs straight",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.136
+    },
+    {
+      "start": 338.62,
+      "end": 342.06,
+      "text": "through my target and the market keeps pushing higher from there.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 342.06,
+      "end": 343.54,
+      "text": "That was a great entry.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 343.54,
+      "end": 344.78,
+      "text": "That's step two.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 344.78,
+      "end": 348.66,
+      "text": "The cross tells you when to enter, the level tells you if you should enter or not.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 348.66,
+      "end": 350.26,
+      "text": "But not every level is worth the same.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 350.26,
+      "end": 354.7,
+      "text": "Some of them barely hold, and some of them trap half the market on the wrong side.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 354.7,
+      "end": 359.22,
+      "text": "That trapping kind is the one I wait for, and this is what it looks like.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 359.22,
+      "end": 360.54,
+      "text": "Look at this area.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 360.54,
+      "end": 363.1,
+      "text": "Price comes up into it and gets pushed down.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 363.1,
+      "end": 365.54,
+      "text": "Comes up again, pushed down again.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 365.54,
+      "end": 368.94,
+      "text": "Sellers own this thing, and everybody watching can see it.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 368.94,
+      "end": 373.34,
+      "text": "And then price breaks straight through it, and this is where it gets interesting.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 373.34,
+      "end": 377.18,
+      "text": "Because everyone who sold that level is now sitting in a losing position, and every single",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 377.18,
+      "end": 379.9,
+      "text": "one of them wants out at the same price.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 379.9,
+      "end": 384.22,
+      "text": "So when price comes back down and taps that level from above, those sellers aren't",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 384.22,
+      "end": 385.22,
+      "text": "selling anymore.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 385.22,
+      "end": 387.46,
+      "text": "They're buying, just to get themselves out.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 387.46,
+      "end": 389.62,
+      "text": "That's what I call a flip zone.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 389.62,
+      "end": 393.64,
+      "text": "The level that was pushing price down is now the level holding price up.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 393.64,
+      "end": 398.2,
+      "text": "So price is dropping back into it right here, and I'm just waiting on my trigger.",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 398.2,
+      "end": 402.96,
+      "text": "And I get it right there, green crossing above white, so I enter on that candle close.",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 402.96,
+      "end": 404.68,
+      "text": "Now watch this one play out.",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 404.68,
+      "end": 408.24,
+      "text": "It doesn't dip against me at all, it just runs straight through my target and keeps",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 408.24,
+      "end": 409.68,
+      "text": "going from there.",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 409.68,
+      "end": 413.16,
+      "text": "But every level I've shown you so far has been support, and every trade has been",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 413.16,
+      "end": 414.16,
+      "text": "a buy.",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 414.16,
+      "end": 416.08,
+      "text": "So, let's flip it.",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 416.08,
+      "end": 419.08,
+      "text": "Everything I just showed you works the same way on the short side.",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 419.08,
+      "end": 423.0,
+      "text": "You can see price running up into this area right here, and getting slapped straight",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 423.0,
+      "end": 427.8,
+      "text": "back down and then coming back and getting slapped down a second time.",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.027
+    },
+    {
+      "start": 427.8,
+      "end": 431.7,
+      "text": "That's two touches on the way up, so now I've got my resistance.",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.027
+    },
+    {
+      "start": 431.7,
+      "end": 435.62,
+      "text": "So price is coming back up into this resistance a third time.",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.027
+    },
+    {
+      "start": 435.62,
+      "end": 437.66,
+      "text": "And here's a question for you.",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.027
+    },
+    {
+      "start": 437.66,
+      "end": 441.98,
+      "text": "Is this a flip zone, or is it just plain support and resistance?",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.027
+    },
+    {
+      "start": 441.98,
+      "end": 445.24,
+      "text": "It's support and resistance, and the reason is simple.",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.027
+    },
+    {
+      "start": 445.24,
+      "end": 447.52,
+      "text": "Price has never broken through this level.",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.027
+    },
+    {
+      "start": 447.52,
+      "end": 452.8,
+      "text": "It came up, got rejected, came up again, got rejected again, and now it's getting",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.027
+    },
+    {
+      "start": 452.8,
+      "end": 458.48,
+      "text": "rejected a third time. It's holding from the same side every single time. If price had pushed up",
+      "avg_logprob": -0.077,
+      "no_speech_prob": 0.025
+    },
+    {
+      "start": 458.48,
+      "end": 463.52,
+      "text": "through this zone instead and closed above it, then it becomes a flip zone, and I'd be waiting for",
+      "avg_logprob": -0.077,
+      "no_speech_prob": 0.025
+    },
+    {
+      "start": 463.52,
+      "end": 468.32,
+      "text": "price to come back down and retest it from above for a long. But that's not what happened here,",
+      "avg_logprob": -0.077,
+      "no_speech_prob": 0.025
+    },
+    {
+      "start": 468.32,
+      "end": 474.4,
+      "text": "so I'm looking for a short. And there it is! I get the cross right there, green crossing",
+      "avg_logprob": -0.077,
+      "no_speech_prob": 0.025
+    },
+    {
+      "start": 474.4,
+      "end": 479.84,
+      "text": "below white, and I enter on that candle close. Same rule as before, just upside down.",
+      "avg_logprob": -0.077,
+      "no_speech_prob": 0.025
+    },
+    {
+      "start": 479.84,
+      "end": 484.84,
+      "text": "My stop goes above the zone, I marked out, and I'm taking my target at 1 to 1.5.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.075
+    },
+    {
+      "start": 484.84,
+      "end": 486.84,
+      "text": "Now, watch this one play out.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.075
+    },
+    {
+      "start": 486.84,
+      "end": 488.84,
+      "text": "It doesn't hesitate at all.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.075
+    },
+    {
+      "start": 488.84,
+      "end": 490.84,
+      "text": "It just drops straight into my target.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.075
+    },
+    {
+      "start": 490.84,
+      "end": 493.84,
+      "text": "So that's three trades now, and all three of them worked.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.075
+    },
+    {
+      "start": 493.84,
+      "end": 495.84,
+      "text": "But 32 out of my 100 trades didn't.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.075
+    },
+    {
+      "start": 495.84,
+      "end": 497.84,
+      "text": "And this is one of them.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.075
+    },
+    {
+      "start": 497.84,
+      "end": 499.84,
+      "text": "Because there's no point showing you a strategy",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.075
+    },
+    {
+      "start": 499.84,
+      "end": 502.84,
+      "text": "without showing you what it looks like when it fails.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.075
+    },
+    {
+      "start": 502.84,
+      "end": 505.84,
+      "text": "You can see Price pushing down off this area right here,",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.075
+    },
+    {
+      "start": 505.84,
+      "end": 508.84,
+      "text": "so I marked it as my resistance and waited for Price to come back.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.075
+    },
+    {
+      "start": 508.84,
+      "end": 514.78,
+      "text": "back, and it does come back, I get my cross, green crossing below white, and I enter short",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.109
+    },
+    {
+      "start": 514.78,
+      "end": 516.8,
+      "text": "on that candle close.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.109
+    },
+    {
+      "start": 516.8,
+      "end": 518.64,
+      "text": "Now watch what happens.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.109
+    },
+    {
+      "start": 518.64,
+      "end": 522.72,
+      "text": "It goes my way for a few candles, and then it turns around, runs straight back through",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.109
+    },
+    {
+      "start": 522.72,
+      "end": 525.38,
+      "text": "my entry, and takes out my stop.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.109
+    },
+    {
+      "start": 525.38,
+      "end": 527.12,
+      "text": "So what did I get wrong here?",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.109
+    },
+    {
+      "start": 527.12,
+      "end": 529.08,
+      "text": "Go back and look at that level again.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.109
+    },
+    {
+      "start": 529.08,
+      "end": 533.76,
+      "text": "It only had one touch, one rejection, and I called it resistance, when my own rule",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.109
+    },
+    {
+      "start": 533.76,
+      "end": 537.6,
+      "text": "says price has to leave that area, and hold it a second time before I'll trust",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.109
+    },
+    {
+      "start": 537.6,
+      "end": 538.6,
+      "text": "it.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.109
+    },
+    {
+      "start": 538.6,
+      "end": 543.6,
+      "text": "I skipped my own filter because the cross looked good, and that's the whole reason this trade lost.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 543.6,
+      "end": 547.6,
+      "text": "Now, to be clear, not all 32 losses were mistakes like this one.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 547.6,
+      "end": 553.6,
+      "text": "Plenty of them followed every rule perfectly and still lost, because no strategy wins every trade.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 553.6,
+      "end": 556.6,
+      "text": "But this one was avoidable, and that's why I picked it.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 556.6,
+      "end": 558.6,
+      "text": "So that's step two done.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 558.6,
+      "end": 560.6,
+      "text": "Level, then cross.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 560.6,
+      "end": 563.6,
+      "text": "And that combination is carrying most of the results in this video.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 563.6,
+      "end": 565.6,
+      "text": "But there's still a hole in it.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 565.6,
+      "end": 568.6,
+      "text": "A level can be real, a cross can be clean,",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 568.6,
+      "end": 572.6,
+      "text": "and you can still be taking that trade straight into the bigger move on the chart.",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 572.6,
+      "end": 575.6,
+      "text": "You'd be selling right where the market is loading up to buy.",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 575.6,
+      "end": 577.6,
+      "text": "So what's the third step actually checking?",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 577.6,
+      "end": 580.1,
+      "text": "Whether the rest of the chart agrees with you.",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 580.1,
+      "end": 583.6,
+      "text": "And I'll show you on this last trade, starting with the level.",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 583.6,
+      "end": 585.6,
+      "text": "Look at this area right here.",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 585.6,
+      "end": 589.1,
+      "text": "Price bounced up off it, and then it bounced up off it a second time.",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 589.1,
+      "end": 591.1,
+      "text": "So, at this point, it's support.",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 591.1,
+      "end": 593.6,
+      "text": "But then price breaks down straight through it,",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 593.6,
+      "end": 595.6,
+      "text": "and now watch what happens.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 595.6,
+      "end": 598.1,
+      "text": "Price comes back up to that same area,",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 598.1,
+      "end": 600.1,
+      "text": "and this time it gets rejected.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 600.1,
+      "end": 601.6,
+      "text": "So that's another flip zone,",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 601.6,
+      "end": 603.6,
+      "text": "except this one flipped the other way.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 603.6,
+      "end": 606.6,
+      "text": "What used to be support is now resistance.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 606.6,
+      "end": 608.6,
+      "text": "So price is back at that level,",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 608.6,
+      "end": 610.1,
+      "text": "and we're waiting on the cross.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 610.1,
+      "end": 611.6,
+      "text": "But before I take it,",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 611.6,
+      "end": 613.6,
+      "text": "I zoom out on this same 5-minute chart",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 613.6,
+      "end": 615.6,
+      "text": "to see what price is actually doing.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 615.6,
+      "end": 617.6,
+      "text": "And you can see it right here.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 617.6,
+      "end": 620.1,
+      "text": "Lower highs and lower lows the whole way down.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 620.1,
+      "end": 621.6,
+      "text": "We're in a downtrend,",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 621.6,
+      "end": 623.1,
+      "text": "and I'm about to sell into a downtrend,",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 623.1,
+      "end": 627.34,
+      "text": "which is exactly what I want. Now, here's the second half of step 3.",
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.088
+    },
+    {
+      "start": 628.14,
+      "end": 633.26,
+      "text": "I take the Fibonacci tool, and I mark out the last big leg down, swing high to swing low.",
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.088
+    },
+    {
+      "start": 633.9,
+      "end": 638.7,
+      "text": "Anything above that 50% line is premium, and premium is where you want to be selling.",
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.088
+    },
+    {
+      "start": 639.66,
+      "end": 644.54,
+      "text": "Anything below it is discount, and that's where buyers are getting their price, not sellers.",
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.088
+    },
+    {
+      "start": 644.54,
+      "end": 649.5,
+      "text": "So, price has climbed all the way back up into premium. My level is sitting right there,",
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.088
+    },
+    {
+      "start": 649.5,
+      "end": 652.0,
+      "text": "and the trend is still pointing down.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 652.0,
+      "end": 655.1,
+      "text": "Then I get my cross, green crossing below white,",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 655.1,
+      "end": 657.5,
+      "text": "and I enter short on that candle close.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 657.5,
+      "end": 660.5,
+      "text": "And there it goes, straight down into my target.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 660.5,
+      "end": 661.7,
+      "text": "So that's the whole thing.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 661.7,
+      "end": 663.8,
+      "text": "Wait for the level, wait for the cross,",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 663.8,
+      "end": 665.8,
+      "text": "and check you're on the right side of the 50.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 665.8,
+      "end": 668.3,
+      "text": "Miss the third step, and you'll still win some.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 668.3,
+      "end": 671.0,
+      "text": "Miss the second one, and you're back to a coin flip.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 671.0,
+      "end": 673.1,
+      "text": "If this helped, hit like and subscribe.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 673.1,
+      "end": 675.0,
+      "text": "It genuinely helps the channel.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 675.0,
+      "end": 677.4,
+      "text": "And everything here is for educational purposes only,",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 677.4,
+      "end": 679.3,
+      "text": "not financial advice.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 679.3,
+      "end": 681.54,
+      "text": "Go test it on your own charts before you use it.",
+      "avg_logprob": -0.218,
+      "no_speech_prob": 0.006
+    }
+  ]
+}

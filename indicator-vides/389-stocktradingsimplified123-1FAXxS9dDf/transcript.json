@@ -1,0 +1,31 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:31:34.695276+00:00",
+  "language": "en",
+  "language_probability": 0.9311537742614746,
+  "duration": 25.5419375,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 13.0,
+      "text": "Bullish trend, retracement, break of structure, break of structure, liquidity sweep, order",
+      "avg_logprob": -0.295,
+      "no_speech_prob": 0.184
+    },
+    {
+      "start": 13.0,
+      "end": 21.66,
+      "text": "block, fair value gap, change of character, retest of order, sell trade, risk reward 1",
+      "avg_logprob": -0.295,
+      "no_speech_prob": 0.184
+    },
+    {
+      "start": 21.66,
+      "end": 25.34,
+      "text": "is to 3, break of structure, target achieve.",
+      "avg_logprob": -0.295,
+      "no_speech_prob": 0.184
+    }
+  ]
+}

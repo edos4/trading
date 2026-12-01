@@ -1,0 +1,201 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "This Al feels illegal",
+          "confidence": 0.9624
+        },
+        {
+          "text": "to know @",
+          "confidence": 0.8566
+        },
+        {
+          "text": "he | _— | i 90",
+          "confidence": 0.7151
+        }
+      ]
+    },
+    {
+      "seconds": 1.89,
+      "frame": "01-0001.89s.jpg",
+      "lines": [
+        {
+          "text": "This Al feels illegal",
+          "confidence": 0.9617
+        },
+        {
+          "text": "to know",
+          "confidence": 0.9624
+        },
+        {
+          "text": "@=",
+          "confidence": 0.6418
+        },
+        {
+          "text": "me «(|",
+          "confidence": 0.6555
+        }
+      ]
+    },
+    {
+      "seconds": 3.79,
+      "frame": "02-0003.79s.jpg",
+      "lines": [
+        {
+          "text": "This Al feels illegal",
+          "confidence": 0.9585
+        },
+        {
+          "text": "to know",
+          "confidence": 0.9569
+        },
+        {
+          "text": "© sm",
+          "confidence": 0.8273
+        },
+        {
+          "text": "@ Euro / U.S.",
+          "confidence": 0.8192
+        },
+        {
+          "text": "Swift Algo X",
+          "confidence": 0.9284
+        },
+        {
+          "text": "LA |",
+          "confidence": 0.7713
+        },
+        {
+          "text": "=",
+          "confidence": 0.9635
+        },
+        {
+          "text": "t",
+          "confidence": 0.5867
+        }
+      ]
+    },
+    {
+      "seconds": 5.68,
+      "frame": "03-0005.68s.jpg",
+      "lines": [
+        {
+          "text": "This Al feels illegal",
+          "confidence": 0.9613
+        },
+        {
+          "text": "to know",
+          "confidence": 0.9622
+        },
+        {
+          "text": "—",
+          "confidence": 0.6281
+        },
+        {
+          "text": "af",
+          "confidence": 0.6039
+        }
+      ]
+    },
+    {
+      "seconds": 7.57,
+      "frame": "04-0007.57s.jpg",
+      "lines": [
+        {
+          "text": "This Al feels illegal",
+          "confidence": 0.9603
+        },
+        {
+          "text": "to know",
+          "confidence": 0.9638
+        },
+        {
+          "text": "88 | @ Replay i",
+          "confidence": 0.7636
+        },
+        {
+          "text": "i",
+          "confidence": 0.5831
+        },
+        {
+          "text": "‘Shore",
+          "confidence": 0.7607
+        }
+      ]
+    },
+    {
+      "seconds": 9.46,
+      "frame": "05-0009.46s.jpg",
+      "lines": [
+        {
+          "text": "This Al feels illegal",
+          "confidence": 0.9628
+        },
+        {
+          "text": "to know",
+          "confidence": 0.9421
+        },
+        {
+          "text": ">,",
+          "confidence": 0.5742
+        },
+        {
+          "text": "ii!",
+          "confidence": 0.5597
+        },
+        {
+          "text": "{",
+          "confidence": 0.8162
+        }
+      ]
+    },
+    {
+      "seconds": 11.36,
+      "frame": "06-0011.36s.jpg",
+      "lines": [
+        {
+          "text": "This Al feels illegal",
+          "confidence": 0.9645
+        },
+        {
+          "text": "fe.",
+          "confidence": 0.6642
+        }
+      ]
+    },
+    {
+      "seconds": 13.25,
+      "frame": "07-0013.25s.jpg",
+      "lines": [
+        {
+          "text": "Al",
+          "confidence": 0.7449
+        },
+        {
+          "text": "to know @@",
+          "confidence": 0.8113
+        },
+        {
+          "text": "i",
+          "confidence": 0.7449
+        },
+        {
+          "text": "H",
+          "confidence": 0.5568
+        },
+        {
+          "text": "i I",
+          "confidence": 0.6437
+        },
+        {
+          "text": "15:30",
+          "confidence": 0.9394
+        }
+      ]
+    }
+  ]
+}

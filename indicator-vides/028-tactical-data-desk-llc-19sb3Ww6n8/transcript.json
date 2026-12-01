@@ -1,0 +1,45 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T12:58:09.962299+00:00",
+  "language": "en",
+  "language_probability": 0.9994620680809021,
+  "duration": 32.7466875,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.52,
+      "text": "One indicator. Three turns. One morning. First, a higher high on price but a lower high on a MACD.",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.05
+    },
+    {
+      "start": 7.52,
+      "end": 13.6,
+      "text": "Bearish divergence and price sells off hard. Then the flip. A lower low on price but a higher low",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.05
+    },
+    {
+      "start": 13.6,
+      "end": 20.48,
+      "text": "on a MACD. Bullish divergence and price bounces 80 points. Then one more bearish signal at the",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.05
+    },
+    {
+      "start": 20.48,
+      "end": 30.5,
+      "text": "highs and another leg down. That's the TDD MACD Divergent System. Get it at TacticalDataDest.com",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.05
+    },
+    {
+      "start": 30.5,
+      "end": 32.5,
+      "text": "and subscribe for more.",
+      "avg_logprob": -0.434,
+      "no_speech_prob": 0.109
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "index": 120,
+  "creator": "TRADING CHART",
+  "url": "https://www.facebook.com/share/v/19zDRs1Ced/",
+  "group": "8:46 AM (13)",
+  "directory": "120-trading-chart-19zDRs1Ced",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:07:19.533532+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 58660950,
+    "sha256": "5698e2bc1abc009f886cd78355f776771409f9a535bcc566a5b7a1e8c8bf1cce",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:07:41.520351+00:00"
+  },
+  "title": "58K views · 708 reactions | The BEST Trend Line Trading Guide You'll EVER FIND Gold Trading profitable Strategy with indicators #Trendlines #USATrading #OptionsTrading #daytrading #intraday #crypto #forex #Priceaction #MarketAnalysis #technicalanalysis #Trader | TRADING CHART",
+  "video_id": "985841641196472",
+  "duration": 889.005,
+  "resolved_url": "https://m.facebook.com/watch/?v=985841641196472&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.268648+00:00",
+  "review_method": "manual synthesis of the complete machine transcript, saved caption, and timestamped chart evidence"
+}

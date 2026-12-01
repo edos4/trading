@@ -1,0 +1,83 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+©
+4
+OTC setup
+
+[1.41s frame 01-0001.41s.jpg]
+Transfinding |
+x
+Unaded - Pont
+x
++ Exnvate
+Spinning Top
+Red
+Spinning
+Ke
+Sm
+
+[2.81s frame 02-0002.81s.jpg]
+|
+- Pont
+RESISTANCE
+Red
+“Toe
+Hammer
+
+[4.22s frame 03-0004.22s.jpg]
+Leaded - Pont
+RESISTANCE
+Red
+Hammer
+= Rejection
+Te
+?
+7
+Hammer
+a
+
+[5.63s frame 04-0005.63s.jpg]
+Inding | Qu
+Laaded - Pont
+RESISTANCE
+Inverted
+Red
+Ham
+Spinning
+Toe
+—
+Hammer
+
+[7.04s frame 05-0007.04s.jpg]
+RESISTANCE
+Top
+Tnve
+EN
+Hamm
+
+[8.44s frame 06-0008.44s.jpg]
+Inding | Queters
+Linaded- Pont
+RESISTANCE
+Inverted
+Re ov)
+nning
+PUT
+Tnve
+ENTRY
+Hamm
+Wait for
+4
+Ke
+&
+
+[9.85s frame 07-0009.85s.jpg]
+RESISTANCE
+Inverted
+— Reje chon
+PUT
+Tnve
+ENTRY
+Hamm
+Wait for

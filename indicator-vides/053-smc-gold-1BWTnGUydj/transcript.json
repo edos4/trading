@@ -1,0 +1,59 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:00:03.965720+00:00",
+  "language": "en",
+  "language_probability": 0.9914621114730835,
+  "duration": 16.7880625,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.12,
+      "text": "Let's start 15 minutes breakdown analysis.",
+      "avg_logprob": -0.236,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 3.12,
+      "end": 5.76,
+      "text": "Break of structure, change of character.",
+      "avg_logprob": -0.236,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 5.76,
+      "end": 7.92,
+      "text": "Use Fibonacci tolls.",
+      "avg_logprob": -0.236,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 7.92,
+      "end": 9.96,
+      "text": "Point of interest.",
+      "avg_logprob": -0.236,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 9.96,
+      "end": 11.64,
+      "text": "We enter trader from point of interest",
+      "avg_logprob": -0.236,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 11.64,
+      "end": 13.76,
+      "text": "and target set by side liquidity.",
+      "avg_logprob": -0.236,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 13.76,
+      "end": 16.6,
+      "text": "Follow for more trading strategies.",
+      "avg_logprob": -0.236,
+      "no_speech_prob": 0.019
+    }
+  ]
+}

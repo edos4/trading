@@ -1,0 +1,151 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "—",
+          "confidence": 0.6803
+        },
+        {
+          "text": "‘a",
+          "confidence": 0.6762
+        },
+        {
+          "text": "——",
+          "confidence": 0.5903
+        },
+        {
+          "text": "Most Accurate Trading Indicator",
+          "confidence": 0.9529
+        },
+        {
+          "text": "|",
+          "confidence": 0.8572
+        },
+        {
+          "text": "|",
+          "confidence": 0.5681
+        },
+        {
+          "text": "|",
+          "confidence": 0.6533
+        },
+        {
+          "text": "|",
+          "confidence": 0.7675
+        }
+      ]
+    },
+    {
+      "seconds": 1.49,
+      "frame": "01-0001.49s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.869
+        },
+        {
+          "text": "-",
+          "confidence": 0.7233
+        },
+        {
+          "text": "Most Accurate Trading Indicator",
+          "confidence": 0.9456
+        },
+        {
+          "text": "1",
+          "confidence": 0.7196
+        }
+      ]
+    },
+    {
+      "seconds": 2.98,
+      "frame": "02-0002.98s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 4.46,
+      "frame": "03-0004.46s.jpg",
+      "lines": [
+        {
+          "text": "Most Accurate Trading Indicator",
+          "confidence": 0.9496
+        },
+        {
+          "text": "i",
+          "confidence": 0.7556
+        },
+        {
+          "text": "i",
+          "confidence": 0.7353
+        }
+      ]
+    },
+    {
+      "seconds": 5.95,
+      "frame": "04-0005.95s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 7.44,
+      "frame": "05-0007.44s.jpg",
+      "lines": [
+        {
+          "text": "4",
+          "confidence": 0.7126
+        },
+        {
+          "text": "Most Accurate Trading Indicator:",
+          "confidence": 0.9326
+        },
+        {
+          "text": "wit",
+          "confidence": 0.5659
+        },
+        {
+          "text": "tt",
+          "confidence": 0.587
+        }
+      ]
+    },
+    {
+      "seconds": 8.93,
+      "frame": "06-0008.93s.jpg",
+      "lines": [
+        {
+          "text": "ZynAlgo",
+          "confidence": 0.882
+        },
+        {
+          "text": "Profit Factor",
+          "confidence": 0.9678
+        },
+        {
+          "text": "Most Accurate te Trading Indicator,",
+          "confidence": 0.7572
+        }
+      ]
+    },
+    {
+      "seconds": 10.42,
+      "frame": "07-0010.42s.jpg",
+      "lines": [
+        {
+          "text": "Oc",
+          "confidence": 0.7584
+        },
+        {
+          "text": "Most Accurate Trading indicator",
+          "confidence": 0.8449
+        },
+        {
+          "text": "NX",
+          "confidence": 0.5846
+        }
+      ]
+    }
+  ]
+}

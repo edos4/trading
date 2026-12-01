@@ -1,0 +1,54 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+
+[5.84s frame 01-0005.84s.jpg]
+mn
+INDICATOR
+A
+4
+a
+8 8 4
+ORB Algo | Flux Charts
+GENERAL OVERVIEW Introducing our new Algo
+indicator! ORB stands for “Opening Range Breakout" whi...
+by fluxchart
+{=) 120
+
+[11.67s frame 02-0011.67s.jpg]
+o
+
+[17.51s frame 03-0017.51s.jpg]
+15 OR 30
+
+[23.34s frame 04-0023.34s.jpg]
+le
+
+[29.18s frame 05-0029.18s.jpg]
+i
+FTER
+
+[35.01s frame 06-0035.01s.jpg]
+PRICE BREAKS
+NO BUY SIGNAL
+JUST
+
+[40.85s frame 07-0040.85s.jpg]
+Uy
+INDICATOR
+tae 33
+ita
+8
+'
+ow
+“ou
+ry
+ORB Algo | Flux Charts
+GENERAL OVERVIEW Introducing our new ORB Algo
+indicator! ORB stands for “Opening Range Breakout" whi...
+by fluxchart
+(=) 120
+Updated Dec 13, 2025
+FREE
+
+[46.68s frame 08-0046.68s.jpg]

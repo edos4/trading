@@ -1,0 +1,177 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+a?
+ND«ND«
+so
+ND.
+Ns
+-
+\/
+00 1.00
+NEWEST
+10
+
+[5.82s frame 01-0005.82s.jpg]
+Indicators, metrics, and strategies
+PERSONAL
+@ Indicators
+Favorites
+NAME
+My scripts
+Adaptive MTF Trend
+Oo
+¥%& Al Predictive Flow (Zeii
+Invite-only
+Auto Pattern Detector’
+(q Purchased
+W& Care Package [BORSA 3
+BUILT-IN
+CVD Profiles [TradinglQ
+Technicals
+Fair Value Gap Profile
+dH] Fundamentals
+Flux Charts - PAT Auton
+Flux Charts - S&D Autor
+COMMUNITY
+Flux Charts - S&D Screg
+Editors’ picks
+Flux Charts - SFX Auton
+INDICATOR'S T
+AB
+Ail Top
+Ww Flux Charts - SFX Scree
+W& Flux Charts MTF Supply
+ee
+O Trending
+Flux Charts SFX Algo (P
+Store
+Heatmap Liquidity
+
+[11.65s frame 02-0011.65s.jpg]
+) |
+@NQ
+=
+
+[17.47s frame 03-0017.47s.jpg]
+95%: 30053.25
+75%:
+MD: 29716.75
+25%: 29563.75
+Va
+as
+05%: 29277.75
+02:00
+03:00
+04:00
+05:00
+06:00
+07:00
+D> DI
+10x
+5m
+|
+INDICATOR SHOWS
+
+[23.29s frame 04-0023.29s.jpg]
+FOR THE SECOND INDICATOR
+
+[29.11s frame 05-0029.11s.jpg]
+ND«
+UT
+Da
+ics, and strategies
+FAVORITES
+Bubbles
+QuantAlgo
+HTF Volume Delta Candlesticks [BOR... &
+fluxchart
+MY SCRIPTS
+BORSA 321 - HTF Volume Delta Highlighter
+TECHNICALS
+Volume Delta
+Net Volume
+Volume
+Volume Weighted Average Price
+Volume Weighted Moving Average
+Price Volume Trend
+ATE ANALYSIS
+24-hour Volume
+Up/Down Volume
+Session Volume Profile
+
+[34.94s frame 06-0034.94s.jpg]
+00 |
+dicators
+Volume Spread Analysis IQ
+Inputs
+Style
+Visibility
+—
+MAIN SETTINGS
+Effort Dot Color
+ND
+TRADING
+Result Dot Color
+MD:
+NS«
+Effort > Result
+Result > Effort
+—
+=
+=
+[_) Show Volume Line Transp | 50
+25%: 29563.
+Fill Transp | 75
+Show Mismatches Only
+No Neon
+Show Effort MA
+Show Result MA
+MA Length
+14
+SMA
+v
+Should trend influence background bias? @
+dard Sta
+v
+VSA Lookback
+Medium
+eee
+OPEN INTEREST DELTA
+show cla
+50
+75
+5
+Line Transp
+Fill Transp
+Binance USDT.P Binance USD.P
+CORY THING
+BitMEX USDT.P @ Kraken USD.P
+CANDLE LABELS
+Defaults
+v
+
+[40.76s frame 07-0040.76s.jpg]
+eo
+10
+ce
+@
+6
+Je © ce
+2 0 oc oe oo o
+>
+3
+VOLUME INDICATOR
+© 1
+@
+eo
+
+[46.58s frame 08-0046.58s.jpg]
+10
+8
+c
+6
+cc
+o o@e oc o
+2)
+IS FREE TO USE

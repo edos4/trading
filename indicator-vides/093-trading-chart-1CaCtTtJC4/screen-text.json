@@ -1,0 +1,489 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "i",
+          "confidence": 0.5696
+        },
+        {
+          "text": "it",
+          "confidence": 0.6478
+        }
+      ]
+    },
+    {
+      "seconds": 4.02,
+      "frame": "01-0004.02s.jpg",
+      "lines": [
+        {
+          "text": "I Iw",
+          "confidence": 0.6559
+        },
+        {
+          "text": "COM",
+          "confidence": 0.719
+        }
+      ]
+    },
+    {
+      "seconds": 8.03,
+      "frame": "02-0008.03s.jpg",
+      "lines": [
+        {
+          "text": "TRADING",
+          "confidence": 0.9588
+        },
+        {
+          "text": "|",
+          "confidence": 0.9256
+        },
+        {
+          "text": "|",
+          "confidence": 0.8879
+        },
+        {
+          "text": "Indicators, metrics, and",
+          "confidence": 0.9638
+        },
+        {
+          "text": "© machine",
+          "confidence": 0.6491
+        },
+        {
+          "text": "Favorites",
+          "confidence": 0.9356
+        },
+        {
+          "text": "Personal",
+          "confidence": 0.962
+        },
+        {
+          "text": "LEARNING",
+          "confidence": 0.9629
+        },
+        {
+          "text": "A. Community",
+          "confidence": 0.7513
+        },
+        {
+          "text": "(2) Invite-only",
+          "confidence": 0.8041
+        }
+      ]
+    },
+    {
+      "seconds": 12.05,
+      "frame": "03-0012.05s.jpg",
+      "lines": [
+        {
+          "text": "TRADING",
+          "confidence": 0.9641
+        },
+        {
+          "text": "nd strategies",
+          "confidence": 0.9642
+        },
+        {
+          "text": "FAVORITES",
+          "confidence": 0.9449
+        },
+        {
+          "text": "1K",
+          "confidence": 0.9573
+        },
+        {
+          "text": "* Machine Learning Adaptive",
+          "confidence": 0.8689
+        },
+        {
+          "text": "COMMUNITY",
+          "confidence": 0.9553
+        },
+        {
+          "text": "Machine Learning: Lorentzian Classification",
+          "confidence": 0.9596
+        },
+        {
+          "text": "jdehorty",
+          "confidence": 0.918
+        },
+        {
+          "text": "26.1K",
+          "confidence": 0.8931
+        },
+        {
+          "text": "%& Learning Adaptive SuperTrend",
+          "confidence": 0.8223
+        },
+        {
+          "text": "EP",
+          "confidence": 0.5975
+        },
+        {
+          "text": "AlgoAlpha",
+          "confidence": 0.9017
+        },
+        {
+          "text": "23.1K",
+          "confidence": 0.9029
+        },
+        {
+          "text": "Machine Learning: KNN-based Strategy ©",
+          "confidence": 0.9063
+        },
+        {
+          "text": "capissimo",
+          "confidence": 0.7975
+        },
+        {
+          "text": "6.2K",
+          "confidence": 0.9657
+        },
+        {
+          "text": "Machine Learning & Optimization Moving Avera...",
+          "confidence": 0.9491
+        },
+        {
+          "text": "Zelierman",
+          "confidence": 0.8292
+        },
+        {
+          "text": "5.4K",
+          "confidence": 0.9503
+        },
+        {
+          "text": "5.4K",
+          "confidence": 0.9577
+        },
+        {
+          "text": "Machine Learning Moving Average [LuxAlgo]",
+          "confidence": 0.942
+        },
+        {
+          "text": "Machine Learning: Logistic Regression ©",
+          "confidence": 0.8792
+        },
+        {
+          "text": "Capissimo",
+          "confidence": 0.7851
+        },
+        {
+          "text": "5K",
+          "confidence": 0.9622
+        },
+        {
+          "text": "Machine Learning: Gaussian Process Regressio...",
+          "confidence": 0.9401
+        },
+        {
+          "text": "LuxAlgo",
+          "confidence": 0.793
+        },
+        {
+          "text": "4.6K",
+          "confidence": 0.9609
+        },
+        {
+          "text": "4k",
+          "confidence": 0.9205
+        },
+        {
+          "text": "Machine Learning Momentum Index (MLMI) [Ze...",
+          "confidence": 0.9386
+        },
+        {
+          "text": "Machine Learning / Longs [Experimental]",
+          "confidence": 0.9273
+        },
+        {
+          "text": "LonesomeTh",
+          "confidence": 0.9191
+        },
+        {
+          "text": "3.5K",
+          "confidence": 0.9665
+        },
+        {
+          "text": "Machine Learning Price Target Prediction Sianal",
+          "confidence": 0.9494
+        },
+        {
+          "text": "AlgoAlpha",
+          "confidence": 0.7713
+        },
+        {
+          "text": "3.4K",
+          "confidence": 0.9573
+        },
+        {
+          "text": "Machine Learning Regress",
+          "confidence": 0.9378
+        },
+        {
+          "text": "2.9K",
+          "confidence": 0.9624
+        },
+        {
+          "text": "Machine Learning: KNN (New Approach)",
+          "confidence": 0.9432
+        },
+        {
+          "text": "Capissimo",
+          "confidence": 0.9164
+        },
+        {
+          "text": "2.6K",
+          "confidence": 0.9616
+        }
+      ]
+    },
+    {
+      "seconds": 16.07,
+      "frame": "04-0016.07s.jpg",
+      "lines": [
+        {
+          "text": "~",
+          "confidence": 0.6922
+        },
+        {
+          "text": "=",
+          "confidence": 0.679
+        },
+        {
+          "text": "=",
+          "confidence": 0.694
+        },
+        {
+          "text": "Indicators, metrics, and",
+          "confidence": 0.9639
+        },
+        {
+          "text": "Q",
+          "confidence": 0.9199
+        },
+        {
+          "text": "Favorites",
+          "confidence": 0.9643
+        },
+        {
+          "text": "oO",
+          "confidence": 0.5743
+        },
+        {
+          "text": "Personal",
+          "confidence": 0.9596
+        },
+        {
+          "text": "x |",
+          "confidence": 0.7082
+        },
+        {
+          "text": "x |",
+          "confidence": 0.6885
+        },
+        {
+          "text": "x |",
+          "confidence": 0.7049
+        },
+        {
+          "text": "|",
+          "confidence": 0.9374
+        },
+        {
+          "text": "x |",
+          "confidence": 0.7022
+        },
+        {
+          "text": "Community",
+          "confidence": 0.9663
+        },
+        {
+          "text": "x |",
+          "confidence": 0.741
+        },
+        {
+          "text": "(2) Invite-only",
+          "confidence": 0.7193
+        },
+        {
+          "text": "|",
+          "confidence": 0.9008
+        }
+      ]
+    },
+    {
+      "seconds": 20.08,
+      "frame": "05-0020.08s.jpg",
+      "lines": [
+        {
+          "text": "TRADING",
+          "confidence": 0.9573
+        },
+        {
+          "text": "nd strategies",
+          "confidence": 0.9651
+        },
+        {
+          "text": "COMMUNITY",
+          "confidence": 0.9679
+        },
+        {
+          "text": "3.7K",
+          "confidence": 0.9606
+        },
+        {
+          "text": "Ultimate Moving Average-Multi-TimeFrame-7 M",
+          "confidence": 0.904
+        },
+        {
+          "text": "ChrisMoody",
+          "confidence": 0.9094
+        },
+        {
+          "text": "79",
+          "confidence": 0.9607
+        },
+        {
+          "text": "Ultimate_MA_MTF_CM",
+          "confidence": 0.8827
+        },
+        {
+          "text": "jatingera",
+          "confidence": 0.9319
+        },
+        {
+          "text": "249",
+          "confidence": 0.9556
+        },
+        {
+          "text": "Ultimate Moving Average with EMA 50,100,200",
+          "confidence": 0.9609
+        },
+        {
+          "text": "jatingera",
+          "confidence": 0.9149
+        },
+        {
+          "text": "218",
+          "confidence": 0.9531
+        },
+        {
+          "text": "CryptoSimmons SMA and Trend",
+          "confidence": 0.952
+        },
+        {
+          "text": "CryptoSimmo..",
+          "confidence": 0.9086
+        },
+        {
+          "text": "59",
+          "confidence": 0.9699
+        },
+        {
+          "text": "CHRIS",
+          "confidence": 0.9567
+        }
+      ]
+    },
+    {
+      "seconds": 24.1,
+      "frame": "06-0024.10s.jpg",
+      "lines": [
+        {
+          "text": "Indicators, metrics, and strategies",
+          "confidence": 0.9618
+        },
+        {
+          "text": "Q",
+          "confidence": 0.9104
+        },
+        {
+          "text": "Favorites",
+          "confidence": 0.9586
+        },
+        {
+          "text": "SCRIPT NAME",
+          "confidence": 0.9531
+        },
+        {
+          "text": "BORSA 321 - Care",
+          "confidence": 0.9319
+        },
+        {
+          "text": "Personal",
+          "confidence": 0.9647
+        },
+        {
+          "text": "BORSA 321 - HIF Vc",
+          "confidence": 0.842
+        },
+        {
+          "text": "Technicals",
+          "confidence": 0.9632
+        },
+        {
+          "text": "BORSA 321 - In Time",
+          "confidence": 0.9366
+        },
+        {
+          "text": "ci]",
+          "confidence": 0.6499
+        },
+        {
+          "text": "Financials",
+          "confidence": 0.9688
+        },
+        {
+          "text": "BORSA 321 - Screen",
+          "confidence": 0.9466
+        },
+        {
+          "text": "Community",
+          "confidence": 0.9622
+        },
+        {
+          "text": "Deviation Trend Profi",
+          "confidence": 0.962
+        },
+        {
+          "text": "harts - PAT Aut",
+          "confidence": 0.9375
+        },
+        {
+          "text": "DE VIA TIO,",
+          "confidence": 0.9235
+        },
+        {
+          "text": "Fiux Charts - S&D Au",
+          "confidence": 0.812
+        },
+        {
+          "text": "Flux Charts - S&D Sc",
+          "confidence": 0.9199
+        },
+        {
+          "text": "Flux Charts - SFX Au",
+          "confidence": 0.8866
+        },
+        {
+          "text": "Flux Charts - SFX",
+          "confidence": 0.9412
+        }
+      ]
+    },
+    {
+      "seconds": 28.12,
+      "frame": "07-0028.12s.jpg",
+      "lines": [
+        {
+          "text": "\\",
+          "confidence": 0.9018
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "index": 406,
+  "creator": "Qwerty Pi Research",
+  "url": "https://www.facebook.com/share/r/1HHCmscLAJ/",
+  "group": "9:16 AM (17)",
+  "directory": "406-qwerty-pi-research-1HHCmscLAJ",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:19:19.966403+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 546193,
+    "sha256": "668bb518c9f1d1e98a075cab3fc36bcfece7cc83b3c6d2e5aef1d3c1dceb1993",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:19:23.325780+00:00"
+  },
+  "title": "1K views | From 8 & 21 EMA to 20 & 50 EMA, understanding EMA crossovers can help traders identify potential trend changes, entries, and exits. 📈 ⚠️ For educational purposes only. Not financial advice. #EMA #EMACrossover #TechnicalAnalysis #StockTrading #TradingEducation #StockMarket #DayTrading #SwingTrading #QwertyPiResearch | Qwerty Pi Research",
+  "video_id": "2005078770310058",
+  "duration": 15.0,
+  "resolved_url": "https://m.facebook.com/watch/?v=2005078770310058&_rdr",
+  "reviewed_at": "2026-12-01T14:31:44+08:00",
+  "review_method": "fresh chronological frames decoded from the local MP4, full video/audio decode, the page caption, the poster text and this folder’s independent Python implementation"
+}

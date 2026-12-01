@@ -1,0 +1,122 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:33:08.512030+00:00",
+  "language": "en",
+  "language_probability": 0.997554361820221,
+  "duration": 26.2835625,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.04,
+      "text": "Three of the most dangerous websites for trading.",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 2.04,
+      "end": 3.88,
+      "text": "Also don't even think about looking them up later.",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 3.88,
+      "end": 4.96,
+      "text": "This website tells you the news",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 4.96,
+      "end": 6.56,
+      "text": "before the TV news even comes out.",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 6.56,
+      "end": 8.2,
+      "text": "So if you're actually serious about trading,",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 8.2,
+      "end": 9.44,
+      "text": "this site is a gold mine.",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 9.44,
+      "end": 11.44,
+      "text": "This site lets you copy and mimic the trades",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 11.44,
+      "end": 13.48,
+      "text": "of the most profitable crypto millionaires.",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 13.48,
+      "end": 15.28,
+      "text": "All you have to do is find a trade to copy",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 15.28,
+      "end": 17.0,
+      "text": "and the website will literally do it for you.",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 17.0,
+      "end": 18.72,
+      "text": "The app is literally gonna open, close,",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 18.72,
+      "end": 20.2,
+      "text": "take all of it for you.",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 20.2,
+      "end": 22.2,
+      "text": "This site puts everything you need in one place",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 22.2,
+      "end": 23.64,
+      "text": "and it also scales your trades.",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 23.64,
+      "end": 25.4,
+      "text": "If you wanna get rich through trading this year,",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 25.4,
+      "end": 26.6,
+      "text": "just follow for more.",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.021
+    }
+  ]
+}

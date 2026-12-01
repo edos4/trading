@@ -1,0 +1,24 @@
+{
+  "index": 288,
+  "creator": "Smart Money Legends",
+  "url": "https://www.facebook.com/share/r/1bjzBGGm3n/",
+  "group": "9:09 AM (18)",
+  "directory": "288-smart-money-legends-1bjzBGGm3n",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:15:21.128326+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 290171,
+    "sha256": "1dc25ae069c7043d13b93bcbcbd6ff90871021017d15a887bfe4403570f96864",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:15:25.307311+00:00"
+  },
+  "title": "1.2K views · 44 reactions | SMC TRADING LESSONS | FREE 📚🔥 Discover how liquidity grabs, FVGs and market structure work together in price delivery. 💎📈 #SMC #ICT #Forex | Smart Money Legends",
+  "video_id": "1483306376954938",
+  "duration": 12.466,
+  "resolved_url": "https://m.facebook.com/watch/?v=1483306376954938&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.313689+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

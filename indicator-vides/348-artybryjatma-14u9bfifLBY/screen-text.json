@@ -1,0 +1,129 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.8142
+        },
+        {
+          "text": "I i",
+          "confidence": 0.6921
+        }
+      ]
+    },
+    {
+      "seconds": 3.23,
+      "frame": "01-0003.23s.jpg",
+      "lines": [
+        {
+          "text": "YOU",
+          "confidence": 0.8205
+        }
+      ]
+    },
+    {
+      "seconds": 6.47,
+      "frame": "02-0006.47s.jpg",
+      "lines": [
+        {
+          "text": "J",
+          "confidence": 0.7367
+        },
+        {
+          "text": "|",
+          "confidence": 0.8023
+        }
+      ]
+    },
+    {
+      "seconds": 9.7,
+      "frame": "03-0009.70s.jpg",
+      "lines": [
+        {
+          "text": "=",
+          "confidence": 0.5749
+        }
+      ]
+    },
+    {
+      "seconds": 12.94,
+      "frame": "04-0012.94s.jpg",
+      "lines": [
+        {
+          "text": "We",
+          "confidence": 0.7786
+        },
+        {
+          "text": "ACK!",
+          "confidence": 0.7744
+        }
+      ]
+    },
+    {
+      "seconds": 16.17,
+      "frame": "05-0016.17s.jpg",
+      "lines": [
+        {
+          "text": "RIDE",
+          "confidence": 0.9653
+        },
+        {
+          "text": "i",
+          "confidence": 0.8281
+        },
+        {
+          "text": "|",
+          "confidence": 0.7306
+        }
+      ]
+    },
+    {
+      "seconds": 19.41,
+      "frame": "06-0019.41s.jpg",
+      "lines": [
+        {
+          "text": "\\",
+          "confidence": 0.9321
+        },
+        {
+          "text": "premit",
+          "confidence": 0.9105
+        },
+        {
+          "text": "=",
+          "confidence": 0.6496
+        }
+      ]
+    },
+    {
+      "seconds": 22.64,
+      "frame": "07-0022.64s.jpg",
+      "lines": [
+        {
+          "text": "premit",
+          "confidence": 0.9107
+        },
+        {
+          "text": "LOOR",
+          "confidence": 0.9237
+        },
+        {
+          "text": "i",
+          "confidence": 0.7057
+        },
+        {
+          "text": "uA",
+          "confidence": 0.5616
+        },
+        {
+          "text": "Jud wi",
+          "confidence": 0.8349
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,274 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "shoulder",
+          "confidence": 0.9649
+        },
+        {
+          "text": "shoulde",
+          "confidence": 0.9218
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9386
+        },
+        {
+          "text": "—PRIZHAK.AI SI",
+          "confidence": 0.7887
+        },
+        {
+          "text": "uf",
+          "confidence": 0.5701
+        }
+      ]
+    },
+    {
+      "seconds": 5.25,
+      "frame": "01-0005.25s.jpg",
+      "lines": [
+        {
+          "text": "on ?",
+          "confidence": 0.704
+        }
+      ]
+    },
+    {
+      "seconds": 10.49,
+      "frame": "02-0010.49s.jpg",
+      "lines": [
+        {
+          "text": "(BUY) on",
+          "confidence": 0.8554
+        },
+        {
+          "text": "ri!",
+          "confidence": 0.6641
+        }
+      ]
+    },
+    {
+      "seconds": 15.74,
+      "frame": "03-0015.74s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.8047
+        }
+      ]
+    },
+    {
+      "seconds": 20.99,
+      "frame": "04-0020.99s.jpg",
+      "lines": [
+        {
+          "text": "j",
+          "confidence": 0.7121
+        },
+        {
+          "text": "|",
+          "confidence": 0.5909
+        },
+        {
+          "text": "Io!",
+          "confidence": 0.5866
+        },
+        {
+          "text": "i",
+          "confidence": 0.5763
+        }
+      ]
+    },
+    {
+      "seconds": 26.24,
+      "frame": "05-0026.24s.jpg",
+      "lines": [
+        {
+          "text": "HEAD",
+          "confidence": 0.9657
+        },
+        {
+          "text": "|",
+          "confidence": 0.9062
+        },
+        {
+          "text": "1,",
+          "confidence": 0.7208
+        },
+        {
+          "text": "PRIZRAK.AI SIGNALS",
+          "confidence": 0.9427
+        },
+        {
+          "text": "AUTO TRADE",
+          "confidence": 0.963
+        }
+      ]
+    },
+    {
+      "seconds": 31.48,
+      "frame": "06-0031.48s.jpg",
+      "lines": [
+        {
+          "text": "HEAD",
+          "confidence": 0.9654
+        },
+        {
+          "text": "shoulder",
+          "confidence": 0.9611
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.964
+        },
+        {
+          "text": "ih",
+          "confidence": 0.5689
+        }
+      ]
+    },
+    {
+      "seconds": 36.73,
+      "frame": "07-0036.73s.jpg",
+      "lines": [
+        {
+          "text": "——",
+          "confidence": 0.6008
+        },
+        {
+          "text": "|",
+          "confidence": 0.6057
+        }
+      ]
+    },
+    {
+      "seconds": 41.98,
+      "frame": "08-0041.98s.jpg",
+      "lines": [
+        {
+          "text": "J",
+          "confidence": 0.9019
+        }
+      ]
+    },
+    {
+      "seconds": 47.23,
+      "frame": "09-0047.23s.jpg",
+      "lines": [
+        {
+          "text": "BOS",
+          "confidence": 0.9607
+        },
+        {
+          "text": "HAG",
+          "confidence": 0.5607
+        },
+        {
+          "text": "|",
+          "confidence": 0.9384
+        }
+      ]
+    },
+    {
+      "seconds": 52.48,
+      "frame": "10-0052.48s.jpg",
+      "lines": [
+        {
+          "text": "}",
+          "confidence": 0.8544
+        }
+      ]
+    },
+    {
+      "seconds": 57.72,
+      "frame": "11-0057.72s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 62.97,
+      "frame": "12-0062.97s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 68.22,
+      "frame": "13-0068.22s.jpg",
+      "lines": [
+        {
+          "text": "wD",
+          "confidence": 0.7267
+        },
+        {
+          "text": "IGNALS",
+          "confidence": 0.8787
+        },
+        {
+          "text": "|",
+          "confidence": 0.9329
+        }
+      ]
+    },
+    {
+      "seconds": 73.46,
+      "frame": "14-0073.46s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.897
+        }
+      ]
+    },
+    {
+      "seconds": 78.71,
+      "frame": "15-0078.71s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.8752
+        }
+      ]
+    },
+    {
+      "seconds": 83.96,
+      "frame": "16-0083.96s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 89.21,
+      "frame": "17-0089.21s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 94.45,
+      "frame": "18-0094.45s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 99.7,
+      "frame": "19-0099.70s.jpg",
+      "lines": [
+        {
+          "text": "i",
+          "confidence": 0.7386
+        },
+        {
+          "text": "far,",
+          "confidence": 0.5575
+        }
+      ]
+    },
+    {
+      "seconds": 104.95,
+      "frame": "20-0104.95s.jpg",
+      "lines": [
+        {
+          "text": "AL”",
+          "confidence": 0.8172
+        }
+      ]
+    }
+  ]
+}

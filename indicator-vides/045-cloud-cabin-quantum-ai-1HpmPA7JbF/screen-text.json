@@ -1,0 +1,231 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "MASTER THESE 5 SMART MONEY CONCEPTS",
+          "confidence": 0.9623
+        },
+        {
+          "text": "(SMC)",
+          "confidence": 0.9676
+        }
+      ]
+    },
+    {
+      "seconds": 6.22,
+      "frame": "01-0006.22s.jpg",
+      "lines": [
+        {
+          "text": "FVG",
+          "confidence": 0.9289
+        },
+        {
+          "text": "A Fair Value Gap (FVG) refers to a state of market imbalance that",
+          "confidence": 0.9581
+        },
+        {
+          "text": "eriods of sharp",
+          "confidence": 0.9525
+        },
+        {
+          "text": "occurs during",
+          "confidence": 0.9659
+        },
+        {
+          "text": "between can",
+          "confidence": 0.9638
+        },
+        {
+          "text": "dt",
+          "confidence": 0.563
+        },
+        {
+          "text": "th",
+          "confidence": 0.9664
+        },
+        {
+          "text": "rice movement; this creates a gap",
+          "confidence": 0.962
+        },
+        {
+          "text": "esticks—a gap",
+          "confidence": 0.9371
+        },
+        {
+          "text": "at is highly likely to be filled later",
+          "confidence": 0.966
+        }
+      ]
+    },
+    {
+      "seconds": 12.44,
+      "frame": "02-0012.44s.jpg",
+      "lines": [
+        {
+          "text": "Liquidity Sweeps",
+          "confidence": 0.967
+        },
+        {
+          "text": "sweep\" occurs when the price breaks through a",
+          "confidence": 0.9634
+        },
+        {
+          "text": "key high or low to capture liquidity—thereby triggering",
+          "confidence": 0.9557
+        },
+        {
+          "text": "stop-loss orders—and subsequently reversed",
+          "confidence": 0.9385
+        }
+      ]
+    },
+    {
+      "seconds": 18.66,
+      "frame": "03-0018.66s.jpg",
+      "lines": [
+        {
+          "text": "Liquidity Sweeps",
+          "confidence": 0.9654
+        },
+        {
+          "text": "A \"liquidity sweep\" occurs when the price breaks through a",
+          "confidence": 0.9435
+        },
+        {
+          "text": "key high or low to capture liquidity—thereby triggering",
+          "confidence": 0.9529
+        },
+        {
+          "text": "stop-loss orders—and subsequently reversed",
+          "confidence": 0.9378
+        },
+        {
+          "text": "|",
+          "confidence": 0.79
+        }
+      ]
+    },
+    {
+      "seconds": 24.88,
+      "frame": "04-0024.88s.jpg",
+      "lines": [
+        {
+          "text": "Higher High / Higher low",
+          "confidence": 0.9475
+        },
+        {
+          "text": "An uptrend structure in which each swing forms a higher hi",
+          "confidence": 0.9589
+        },
+        {
+          "text": "HH) anda",
+          "confidence": 0.9602
+        },
+        {
+          "text": "higher low (HL), indicating that the market is in a state of bul",
+          "confidence": 0.9652
+        },
+        {
+          "text": "ish",
+          "confidence": 0.91
+        },
+        {
+          "text": "momentum",
+          "confidence": 0.961
+        },
+        {
+          "text": "it",
+          "confidence": 0.558
+        }
+      ]
+    },
+    {
+      "seconds": 31.09,
+      "frame": "05-0031.09s.jpg",
+      "lines": [
+        {
+          "text": "BOS",
+          "confidence": 0.9617
+        }
+      ]
+    },
+    {
+      "seconds": 37.31,
+      "frame": "06-0037.31s.jpg",
+      "lines": [
+        {
+          "text": "BOS",
+          "confidence": 0.9627
+        },
+        {
+          "text": "When the price breaks through a key level (a previous high or low), a\"",
+          "confidence": 0.9571
+        },
+        {
+          "text": "Break of Structure\" (BOS) occurs, confirming a shift in market structure",
+          "confidence": 0.9609
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9622
+        },
+        {
+          "text": "i",
+          "confidence": 0.8656
+        }
+      ]
+    },
+    {
+      "seconds": 43.53,
+      "frame": "07-0043.53s.jpg",
+      "lines": [
+        {
+          "text": "OB",
+          "confidence": 0.9324
+        },
+        {
+          "text": "An Order Block (OB) refers to the final bullish or bearish",
+          "confidence": 0.9645
+        },
+        {
+          "text": "candlestick that appears before the onset of a strong market move",
+          "confidence": 0.9643
+        }
+      ]
+    },
+    {
+      "seconds": 49.75,
+      "frame": "08-0049.75s.jpg",
+      "lines": [
+        {
+          "text": "OB",
+          "confidence": 0.8529
+        },
+        {
+          "text": "An Order Block (OB) refers to the final bullish or bearish",
+          "confidence": 0.9628
+        },
+        {
+          "text": "candlestick that appears before the onset of a strong market move",
+          "confidence": 0.9637
+        },
+        {
+          "text": "It acts as a key support or resistance level,",
+          "confidence": 0.9419
+        },
+        {
+          "text": "to which the price may react upon contact",
+          "confidence": 0.9642
+        },
+        {
+          "text": "|",
+          "confidence": 0.7382
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,529 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "4",
+          "confidence": 0.5745
+        },
+        {
+          "text": "il",
+          "confidence": 0.6312
+        },
+        {
+          "text": "Prop firms are trying to",
+          "confidence": 0.9651
+        },
+        {
+          "text": "keep this quant software",
+          "confidence": 0.9669
+        },
+        {
+          "text": "secret",
+          "confidence": 0.9565
+        },
+        {
+          "text": "==",
+          "confidence": 0.6981
+        },
+        {
+          "text": "fn",
+          "confidence": 0.6224
+        },
+        {
+          "text": "|",
+          "confidence": 0.8887
+        },
+        {
+          "text": "vill |",
+          "confidence": 0.7662
+        },
+        {
+          "text": "|",
+          "confidence": 0.6513
+        },
+        {
+          "text": "|",
+          "confidence": 0.7752
+        }
+      ]
+    },
+    {
+      "seconds": 3.45,
+      "frame": "01-0003.45s.jpg",
+      "lines": [
+        {
+          "text": "Gua",
+          "confidence": 0.6625
+        },
+        {
+          "text": "Prop firms are trying to",
+          "confidence": 0.9618
+        },
+        {
+          "text": "keep this quant software",
+          "confidence": 0.9674
+        },
+        {
+          "text": "Secrel",
+          "confidence": 0.7241
+        },
+        {
+          "text": "Lit",
+          "confidence": 0.6846
+        },
+        {
+          "text": "i",
+          "confidence": 0.6223
+        },
+        {
+          "text": "WA",
+          "confidence": 0.7048
+        },
+        {
+          "text": "i \"",
+          "confidence": 0.6166
+        },
+        {
+          "text": "|",
+          "confidence": 0.7977
+        }
+      ]
+    },
+    {
+      "seconds": 6.89,
+      "frame": "02-0006.89s.jpg",
+      "lines": [
+        {
+          "text": "a",
+          "confidence": 0.5586
+        },
+        {
+          "text": "(",
+          "confidence": 0.9
+        },
+        {
+          "text": "30",
+          "confidence": 0.9155
+        },
+        {
+          "text": "J",
+          "confidence": 0.9019
+        },
+        {
+          "text": "|",
+          "confidence": 0.6124
+        }
+      ]
+    },
+    {
+      "seconds": 10.34,
+      "frame": "03-0010.34s.jpg",
+      "lines": [
+        {
+          "text": "ae",
+          "confidence": 0.5852
+        },
+        {
+          "text": "\\",
+          "confidence": 0.8163
+        },
+        {
+          "text": "NY",
+          "confidence": 0.9576
+        },
+        {
+          "text": "11/7/2026 5:49:03 PM",
+          "confidence": 0.9429
+        },
+        {
+          "text": "Sinusoidal Wave",
+          "confidence": 0.9546
+        },
+        {
+          "text": "Option Dats Shown 261109",
+          "confidence": 0.9206
+        },
+        {
+          "text": "Traded Volume",
+          "confidence": 0.8703
+        },
+        {
+          "text": "PUT CONTRACTS",
+          "confidence": 0.9621
+        },
+        {
+          "text": "Laat Update Nov 06-2026 17:00:38 ES",
+          "confidence": 0.9055
+        },
+        {
+          "text": "dealer invento",
+          "confidence": 0.8859
+        },
+        {
+          "text": "iv",
+          "confidence": 0.9584
+        },
+        {
+          "text": "ask",
+          "confidence": 0.9626
+        },
+        {
+          "text": "BE",
+          "confidence": 0.9605
+        },
+        {
+          "text": "range",
+          "confidence": 0.9567
+        },
+        {
+          "text": "0.23000",
+          "confidence": 0.9152
+        },
+        {
+          "text": "1549",
+          "confidence": 0.9248
+        },
+        {
+          "text": "671.00",
+          "confidence": 0.8961
+        },
+        {
+          "text": "0.23000",
+          "confidence": 0.9396
+        },
+        {
+          "text": "1463",
+          "confidence": 0.9464
+        },
+        {
+          "text": "0.73",
+          "confidence": 0.8426
+        },
+        {
+          "text": "670.00",
+          "confidence": 0.9645
+        },
+        {
+          "text": "13.83",
+          "confidence": 0.7425
+        },
+        {
+          "text": "093",
+          "confidence": 0.9189
+        },
+        {
+          "text": "669.00",
+          "confidence": 0.7921
+        },
+        {
+          "text": "7 L",
+          "confidence": 0.7642
+        },
+        {
+          "text": "10.0%",
+          "confidence": 0.8939
+        },
+        {
+          "text": "“10.",
+          "confidence": 0.6726
+        },
+        {
+          "text": "10.",
+          "confidence": 0.9467
+        },
+        {
+          "text": "35",
+          "confidence": 0.8491
+        },
+        {
+          "text": "3%",
+          "confidence": 0.9309
+        },
+        {
+          "text": "11.0%",
+          "confidence": 0.666
+        },
+        {
+          "text": "‘1123",
+          "confidence": 0.5875
+        },
+        {
+          "text": "13.09",
+          "confidence": 0.6882
+        },
+        {
+          "text": "148%",
+          "confidence": 0.7437
+        },
+        {
+          "text": "10.7%",
+          "confidence": 0.6956
+        },
+        {
+          "text": "=",
+          "confidence": 0.8601
+        },
+        {
+          "text": "|",
+          "confidence": 0.7189
+        },
+        {
+          "text": "200",
+          "confidence": 0.5585
+        },
+        {
+          "text": "0.31000",
+          "confidence": 0.8845
+        },
+        {
+          "text": "175",
+          "confidence": 0.812
+        },
+        {
+          "text": "0.32000",
+          "confidence": 0.9046
+        },
+        {
+          "text": "1.60",
+          "confidence": 0.8899
+        },
+        {
+          "text": "-19.70",
+          "confidence": 0.718
+        },
+        {
+          "text": "0.32000",
+          "confidence": 0.8817
+        },
+        {
+          "text": "148",
+          "confidence": 0.8102
+        },
+        {
+          "text": "0.32000",
+          "confidence": 0.8937
+        },
+        {
+          "text": "136",
+          "confidence": 0.9188
+        },
+        {
+          "text": "2146",
+          "confidence": 0.6037
+        },
+        {
+          "text": "0.33000",
+          "confidence": 0.8866
+        },
+        {
+          "text": "126",
+          "confidence": 0.9585
+        },
+        {
+          "text": "0.33000",
+          "confidence": 0.9545
+        },
+        {
+          "text": "1.16",
+          "confidence": 0.6873
+        },
+        {
+          "text": "-23.26",
+          "confidence": 0.8832
+        },
+        {
+          "text": "0.33000",
+          "confidence": 0.8833
+        },
+        {
+          "text": "1.06",
+          "confidence": 0.9256
+        },
+        {
+          "text": "0.33000",
+          "confidence": 0.9457
+        },
+        {
+          "text": "0.96",
+          "confidence": 0.9548
+        },
+        {
+          "text": "0.33000",
+          "confidence": 0.632
+        },
+        {
+          "text": "0.89",
+          "confidence": 0.7432
+        },
+        {
+          "text": "0.33000",
+          "confidence": 0.9103
+        },
+        {
+          "text": "080",
+          "confidence": 0.8824
+        },
+        {
+          "text": "-26.90",
+          "confidence": 0.8733
+        },
+        {
+          "text": "0.34000",
+          "confidence": 0.8517
+        },
+        {
+          "text": "-27.87",
+          "confidence": 0.6355
+        },
+        {
+          "text": "VOLUME",
+          "confidence": 0.8838
+        },
+        {
+          "text": "0.28442",
+          "confidence": 0.8061
+        },
+        {
+          "text": "543",
+          "confidence": 0.9496
+        },
+        {
+          "text": "11.53",
+          "confidence": 0.7675
+        },
+        {
+          "text": "17.634",
+          "confidence": 0.8842
+        },
+        {
+          "text": "100,109",
+          "confidence": 0.9542
+        },
+        {
+          "text": "al",
+          "confidence": 0.6767
+        },
+        {
+          "text": "22,817",
+          "confidence": 0.5591
+        },
+        {
+          "text": "300.875",
+          "confidence": 0.8411
+        },
+        {
+          "text": "341.379",
+          "confidence": 0.7431
+        }
+      ]
+    },
+    {
+      "seconds": 13.78,
+      "frame": "04-0013.78s.jpg",
+      "lines": [
+        {
+          "text": "—",
+          "confidence": 0.6667
+        },
+        {
+          "text": "GIVES.",
+          "confidence": 0.8417
+        },
+        {
+          "text": "i",
+          "confidence": 0.7014
+        },
+        {
+          "text": "Ay",
+          "confidence": 0.6092
+        },
+        {
+          "text": "i\"",
+          "confidence": 0.5981
+        },
+        {
+          "text": "—",
+          "confidence": 0.6933
+        }
+      ]
+    },
+    {
+      "seconds": 17.23,
+      "frame": "05-0017.23s.jpg",
+      "lines": [
+        {
+          "text": "}",
+          "confidence": 0.6235
+        },
+        {
+          "text": "W/ALLS",
+          "confidence": 0.8323
+        },
+        {
+          "text": "|",
+          "confidence": 0.8631
+        },
+        {
+          "text": "i i",
+          "confidence": 0.579
+        },
+        {
+          "text": "ae",
+          "confidence": 0.7371
+        },
+        {
+          "text": "Vv",
+          "confidence": 0.6669
+        },
+        {
+          "text": "MAX RAN",
+          "confidence": 0.9667
+        }
+      ]
+    },
+    {
+      "seconds": 20.67,
+      "frame": "06-0020.67s.jpg",
+      "lines": [
+        {
+          "text": "REVERSAL",
+          "confidence": 0.9557
+        }
+      ]
+    },
+    {
+      "seconds": 24.12,
+      "frame": "07-0024.12s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.9535
+        },
+        {
+          "text": "KEONE",
+          "confidence": 0.9274
+        },
+        {
+          "text": "A =",
+          "confidence": 0.7936
+        },
+        {
+          "text": "i!",
+          "confidence": 0.6074
+        },
+        {
+          "text": "|",
+          "confidence": 0.9464
+        },
+        {
+          "text": "KEONE",
+          "confidence": 0.9258
+        }
+      ]
+    }
+  ]
+}

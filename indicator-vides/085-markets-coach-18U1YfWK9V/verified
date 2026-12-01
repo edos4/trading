@@ -1,0 +1,16 @@
+{
+  "status": "verified",
+  "reviewed_at": "2026-11-16T06:39:48.835157+08:00",
+  "scope": "Writeup fidelity to the available local video evidence; not strategy validation or integration approval.",
+  "video_sha256": "d97dd8b892dc4b079a49b59bcfaea84691956e679e7a19749e4839b62fcd93c4",
+  "writeup_sha256": "3739eee02734e4d8c9a8fd16f0dbb90a801a18dbee67b7085dfaa69f0d74755a",
+  "evidence": [
+    "video.mp4",
+    "transcript.txt",
+    "frames/index.json",
+    "frames/contact-sheet.jpg",
+    "video.description"
+  ],
+  "method": "Compared the source-specific writeup with the complete saved speech transcript/caption and directly inspected timestamped video frames. Machine transcription uncertainty and missing strategy rules remain explicit.",
+  "review_notes": "Flagged the added SELL SHORT overlay versus the interview’s upward-thrust/three-wave-pullback description; no consistent directional execution rule is established."
+}

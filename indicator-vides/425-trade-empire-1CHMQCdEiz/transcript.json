@@ -1,0 +1,871 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:33:55.688779+00:00",
+  "language": "en",
+  "language_probability": 0.9995023012161255,
+  "duration": 356.0794375,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.24,
+      "text": "This indicator is so accurate at predicting breakouts that several prop firms actually",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 4.24,
+      "end": 8.64,
+      "text": "banned their traders from using it. They said it gave an unfair advantage in identifying",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 8.64,
+      "end": 13.92,
+      "text": "consolidation zones before explosive moves, but now it's back, completely rebuilt and stronger",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 13.92,
+      "end": 18.4,
+      "text": "than ever. And in this video, I'm going to reveal exactly how this controversial indicator",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 18.4,
+      "end": 22.88,
+      "text": "works. Show you the advanced detection methods that made it so feared and give you the complete",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 22.88,
+      "end": 26.56,
+      "text": "trading system to profit from range breakouts. Let's get into it. First, head over to",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 26.56,
+      "end": 28.8,
+      "text": "Create a trading view and pull up any chart you want.",
+      "avg_logprob": -0.174,
+      "no_speech_prob": 0.077
+    },
+    {
+      "start": 28.8,
+      "end": 33.42,
+      "text": "I'm using the 1 hour time frame on Pound Yen, but this works on any market, any time frame.",
+      "avg_logprob": -0.174,
+      "no_speech_prob": 0.077
+    },
+    {
+      "start": 33.42,
+      "end": 36.36,
+      "text": "Click on indicators and type in consolidation range with signals.",
+      "avg_logprob": -0.174,
+      "no_speech_prob": 0.077
+    },
+    {
+      "start": 36.36,
+      "end": 38.2,
+      "text": "Make sure you select the one by Zierman.",
+      "avg_logprob": -0.174,
+      "no_speech_prob": 0.077
+    },
+    {
+      "start": 38.2,
+      "end": 40.32,
+      "text": "Now this isn't your typical support and resistance tool.",
+      "avg_logprob": -0.174,
+      "no_speech_prob": 0.077
+    },
+    {
+      "start": 40.32,
+      "end": 42.06,
+      "text": "No, this is much more sophisticated.",
+      "avg_logprob": -0.174,
+      "no_speech_prob": 0.077
+    },
+    {
+      "start": 42.06,
+      "end": 45.0,
+      "text": "Most indicators only show you ranges after they've already formed.",
+      "avg_logprob": -0.174,
+      "no_speech_prob": 0.077
+    },
+    {
+      "start": 45.0,
+      "end": 49.52,
+      "text": "But this one predicts consolidation zones in real time using advanced mathematical detection.",
+      "avg_logprob": -0.174,
+      "no_speech_prob": 0.077
+    },
+    {
+      "start": 49.52,
+      "end": 52.12,
+      "text": "You've got two powerful detection methods working together.",
+      "avg_logprob": -0.174,
+      "no_speech_prob": 0.077
+    },
+    {
+      "start": 52.12,
+      "end": 54.82,
+      "text": "First is the ADX based trend strength analysis.",
+      "avg_logprob": -0.174,
+      "no_speech_prob": 0.077
+    },
+    {
+      "start": 54.82,
+      "end": 59.46,
+      "text": "When the average directional index falls below your threshold, it signals weak trend conditions,",
+      "avg_logprob": -0.157,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 59.46,
+      "end": 61.02,
+      "text": "perfect for range formation.",
+      "avg_logprob": -0.157,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 61.02,
+      "end": 65.46,
+      "text": "Second is the volatility compression detection, which analyzes standard deviation, variance,",
+      "avg_logprob": -0.157,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 65.46,
+      "end": 69.58,
+      "text": "and ATR simultaneously to identify periods of extreme low volatility.",
+      "avg_logprob": -0.157,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 69.58,
+      "end": 72.7,
+      "text": "But the dynamic rangeband system is where it gets really powerful.",
+      "avg_logprob": -0.157,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 72.7,
+      "end": 76.7,
+      "text": "It builds adaptive boxes around these zones with automatic take-profit and stop-loss",
+      "avg_logprob": -0.157,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 76.7,
+      "end": 80.16,
+      "text": "projections, so when price breaks these ranges, you get instant breakout signals",
+      "avg_logprob": -0.157,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 80.16,
+      "end": 81.9,
+      "text": "with pre-calculated TP levels.",
+      "avg_logprob": -0.157,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 81.9,
+      "end": 83.82,
+      "text": "Now, to get maximum accuracy with it,",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 83.82,
+      "end": 85.26,
+      "text": "let's optimize your settings.",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 85.26,
+      "end": 87.74,
+      "text": "Double-click on the indicator to access the settings panel.",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 87.74,
+      "end": 89.34,
+      "text": "You'll see the range detection method.",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 89.34,
+      "end": 92.3,
+      "text": "For most markets, I recommend starting with volatility mode",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 92.3,
+      "end": 94.42,
+      "text": "as it catches the tightest compression zones.",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 94.42,
+      "end": 96.66,
+      "text": "Next, set the range period to 14,",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 96.66,
+      "end": 98.84,
+      "text": "as this determines how many bars are analyzed",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 98.84,
+      "end": 100.68,
+      "text": "for trend and volatility calculations.",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 100.68,
+      "end": 101.78,
+      "text": "For the range multiplier,",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 101.78,
+      "end": 103.42,
+      "text": "you want to set this to 1.8",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 103.42,
+      "end": 105.94,
+      "text": "to scale the consolidation zone width perfectly,",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 105.94,
+      "end": 108.7,
+      "text": "because too low and you'll miss valid ranges, too high,",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 108.7,
+      "end": 110.98,
+      "text": "and you'll get massive boxes that never break.",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 110.98,
+      "end": 112.72,
+      "text": "Now here's the controversial part.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 112.72,
+      "end": 120.88,
+      "text": "Enable the SLTP system with these exact settings, TP1, Multiplier 1.0, TP2, Multiplier 2.0, TP3,",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 120.88,
+      "end": 123.92,
+      "text": "Multiplier 3.5 SL, Multiplier 0.8.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 123.92,
+      "end": 126.72,
+      "text": "This creates tight stops with massive reward potential.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 126.72,
+      "end": 130.56,
+      "text": "Set the cooldown to 5 bars to prevent signal spam during choppy breakouts.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 130.56,
+      "end": 134.54,
+      "text": "For ADX settings, keep the threshold at 25 with smoothing at 14.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 134.54,
+      "end": 137.88,
+      "text": "This filters out strong trending periods where ranges are unlikely to form.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 137.88,
+      "end": 144.68,
+      "text": "The STD Dev, Variance, and ATR multipliers should be set to 0.8, 0.7, and 0.9 respectively",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.167
+    },
+    {
+      "start": 144.68,
+      "end": 147.52,
+      "text": "as these fine-tune the compression detection logic.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.167
+    },
+    {
+      "start": 147.52,
+      "end": 151.32,
+      "text": "Most traders struggle because they rely on random signals without a clear system.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.167
+    },
+    {
+      "start": 151.32,
+      "end": 154.82,
+      "text": "That's why we focus on structured strategies and automation, so you can study how these",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.167
+    },
+    {
+      "start": 154.82,
+      "end": 158.08,
+      "text": "tools work step-by-step, without guesswork or emotions.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.167
+    },
+    {
+      "start": 158.08,
+      "end": 161.72,
+      "text": "If you want to learn more and see exactly how these strategies are applied in real",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.167
+    },
+    {
+      "start": 161.72,
+      "end": 164.52,
+      "text": "market conditions, click the first link in the description.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.167
+    },
+    {
+      "start": 164.52,
+      "end": 168.98,
+      "text": "Disclaimer, this is for educational purposes only, trading carries risk and no strategy",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 168.98,
+      "end": 170.4,
+      "text": "can guarantee results.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 170.4,
+      "end": 173.46,
+      "text": "Now, let me show you the two main ways to profit from this tool.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 173.46,
+      "end": 177.56,
+      "text": "For breakout trades, this is where the indicator made prop firms nervous because it catches",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 177.56,
+      "end": 179.38,
+      "text": "breakouts at the very beginning.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 179.38,
+      "end": 182.88,
+      "text": "Wait for the algorithm to draw a consolidation box around price action.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 182.88,
+      "end": 185.94,
+      "text": "You'll see clean horizontal lines marking the range boundaries.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 185.94,
+      "end": 187.38,
+      "text": "But you want to be patient here.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 187.38,
+      "end": 191.4,
+      "text": "You want to let the range mature for at least 8 to 10 bars inside the box as",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 191.4,
+      "end": 195.0,
+      "text": "this ensures genuine accumulation or distribution is occurring.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 195.0,
+      "end": 198.92,
+      "text": "Next, monitor the range quality by watching how price behaves at the boundaries.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 198.92,
+      "end": 202.2,
+      "text": "Clean bounces from the edges indicate strong institutional interest.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 202.2,
+      "end": 206.0,
+      "text": "When price finally breaks above or below the range with volume, you'll get an immediate",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 206.0,
+      "end": 209.32,
+      "text": "breakout signal with all three TP levels automatically calculated.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 209.32,
+      "end": 213.08,
+      "text": "For perfect entry, wait for the candle to close outside the range boundary to prevent",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 213.08,
+      "end": 214.56,
+      "text": "false breakout entries.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 214.56,
+      "end": 217.08,
+      "text": "Enter on the next candle open in the direction of the break.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 217.08,
+      "end": 218.16,
+      "text": "Let the trade run.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 218.16,
+      "end": 219.92,
+      "text": "And as you can see, it was profitable.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 219.92,
+      "end": 224.12,
+      "text": "For mean reversion trades, this strategy uses the range boundaries as high probability",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.052
+    },
+    {
+      "start": 224.12,
+      "end": 225.28,
+      "text": "reversal zones.",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.052
+    },
+    {
+      "start": 225.28,
+      "end": 228.84,
+      "text": "When price approaches the upper or lower range boundary but hasn't broken out yet, you're",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.052
+    },
+    {
+      "start": 228.84,
+      "end": 230.8,
+      "text": "looking at potential fade opportunities.",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.052
+    },
+    {
+      "start": 230.8,
+      "end": 233.72,
+      "text": "The key here is waiting for rejection signals at these levels.",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.052
+    },
+    {
+      "start": 233.72,
+      "end": 238.08,
+      "text": "Doji candles, long wicks, or volume spikes without follow-through, enter counter-trend",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.052
+    },
+    {
+      "start": 238.08,
+      "end": 240.56,
+      "text": "positions targeting the opposite range boundary.",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.052
+    },
+    {
+      "start": 240.56,
+      "end": 244.64,
+      "text": "This works especially well when the ADX is below 20, confirming weak trending",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.052
+    },
+    {
+      "start": 244.64,
+      "end": 245.64,
+      "text": "conditions.",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.052
+    },
+    {
+      "start": 245.64,
+      "end": 249.28,
+      "text": "Your stop goes just outside the range boundary with targets at the middle of the range",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.052
+    },
+    {
+      "start": 249.28,
+      "end": 250.44,
+      "text": "and the opposite boundary.",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.083
+    },
+    {
+      "start": 250.44,
+      "end": 252.44,
+      "text": "The beauty of mean reversion range trading",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.083
+    },
+    {
+      "start": 252.44,
+      "end": 255.16,
+      "text": "is the high win rate because ranges hold more often",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.083
+    },
+    {
+      "start": 255.16,
+      "end": 255.88,
+      "text": "than they break.",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.083
+    },
+    {
+      "start": 255.88,
+      "end": 257.44,
+      "text": "But when they do break, your stops",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.083
+    },
+    {
+      "start": 257.44,
+      "end": 259.04,
+      "text": "are tight enough that the losses don't",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.083
+    },
+    {
+      "start": 259.04,
+      "end": 260.52,
+      "text": "hurt your overall profitability.",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.083
+    },
+    {
+      "start": 260.52,
+      "end": 263.28,
+      "text": "Here's a pro tip that made this system so controversial.",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.083
+    },
+    {
+      "start": 263.28,
+      "end": 265.32,
+      "text": "Watch for multiple time frame confluence.",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.083
+    },
+    {
+      "start": 265.32,
+      "end": 267.48,
+      "text": "When you see range formation on both the one hour",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.083
+    },
+    {
+      "start": 267.48,
+      "end": 269.32,
+      "text": "and four hour charts simultaneously,",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.083
+    },
+    {
+      "start": 269.32,
+      "end": 272.16,
+      "text": "the eventual breakout is almost guaranteed to be massive.",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.083
+    },
+    {
+      "start": 272.16,
+      "end": 274.68,
+      "text": "The algorithm detects these multi time frame compression",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.083
+    },
+    {
+      "start": 274.68,
+      "end": 277.36,
+      "text": "zones automatically, giving you setups that institutions",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.083
+    },
+    {
+      "start": 277.36,
+      "end": 278.44,
+      "text": "pay millions for.",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.083
+    },
+    {
+      "start": 278.44,
+      "end": 281.12,
+      "text": "That's exactly why some firms tried to restrict access.",
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.192
+    },
+    {
+      "start": 281.12,
+      "end": 283.64,
+      "text": "Retail traders were getting institutional grade analysis",
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.192
+    },
+    {
+      "start": 283.64,
+      "end": 284.48,
+      "text": "for free.",
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.192
+    },
+    {
+      "start": 284.48,
+      "end": 286.44,
+      "text": "Before I show you the next strategy, remember this.",
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.192
+    },
+    {
+      "start": 286.44,
+      "end": 288.0,
+      "text": "Learning indicators is one thing,",
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.192
+    },
+    {
+      "start": 288.0,
+      "end": 290.12,
+      "text": "but applying them within a structured process",
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.192
+    },
+    {
+      "start": 290.12,
+      "end": 291.32,
+      "text": "is what really matters.",
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.192
+    },
+    {
+      "start": 291.32,
+      "end": 293.24,
+      "text": "That's exactly why we've created a place",
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.192
+    },
+    {
+      "start": 293.24,
+      "end": 294.96,
+      "text": "where you can review these strategies,",
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.192
+    },
+    {
+      "start": 294.96,
+      "end": 296.04,
+      "text": "see live examples,",
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.192
+    },
+    {
+      "start": 296.04,
+      "end": 298.24,
+      "text": "and study them in real market conditions.",
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.192
+    },
+    {
+      "start": 298.24,
+      "end": 299.96,
+      "text": "Just click the first link in the description",
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.192
+    },
+    {
+      "start": 299.96,
+      "end": 301.68,
+      "text": "whenever you're ready to explore further.",
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.192
+    },
+    {
+      "start": 301.68,
+      "end": 304.16,
+      "text": "Disclaimer, this is for educational purposes only.",
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.192
+    },
+    {
+      "start": 304.16,
+      "end": 305.36,
+      "text": "Trading carries risk",
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.192
+    },
+    {
+      "start": 305.36,
+      "end": 307.28,
+      "text": "and no strategy can guarantee results.",
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.192
+    },
+    {
+      "start": 307.28,
+      "end": 311.76,
+      "text": "Different markets have unique consolidation characteristics, so let's optimize for each one.",
+      "avg_logprob": -0.147,
+      "no_speech_prob": 0.087
+    },
+    {
+      "start": 311.76,
+      "end": 316.6,
+      "text": "For forex pairs, set range period to 20 and range multiplier to 2.2 for major pairs.",
+      "avg_logprob": -0.147,
+      "no_speech_prob": 0.087
+    },
+    {
+      "start": 316.6,
+      "end": 320.92,
+      "text": "Forex ranges often form during session overlaps, so longer periods capture these institutional",
+      "avg_logprob": -0.147,
+      "no_speech_prob": 0.087
+    },
+    {
+      "start": 320.92,
+      "end": 322.44,
+      "text": "accumulation zones better.",
+      "avg_logprob": -0.147,
+      "no_speech_prob": 0.087
+    },
+    {
+      "start": 322.44,
+      "end": 326.92,
+      "text": "For crypto, drop range period to 10 and increase range multiplier to 2.5.",
+      "avg_logprob": -0.147,
+      "no_speech_prob": 0.087
+    },
+    {
+      "start": 326.92,
+      "end": 330.44,
+      "text": "Crypto forms tighter, faster ranges, but with wider breakout potential.",
+      "avg_logprob": -0.147,
+      "no_speech_prob": 0.087
+    },
+    {
+      "start": 330.44,
+      "end": 335.84,
+      "text": "Use volatility mode exclusively as crypto's 24x7 nature makes ADX less reliable.",
+      "avg_logprob": -0.147,
+      "no_speech_prob": 0.087
+    },
+    {
+      "start": 335.84,
+      "end": 341.84,
+      "text": "Tp3 multiplier to 5.0 because crypto breakouts can be absolutely explosive. For gold increase",
+      "avg_logprob": -0.161,
+      "no_speech_prob": 0.088
+    },
+    {
+      "start": 341.84,
+      "end": 347.92,
+      "text": "range period to 25 and set range multiplier to 1.5. Gold has unique accumulation patterns during",
+      "avg_logprob": -0.161,
+      "no_speech_prob": 0.088
+    },
+    {
+      "start": 347.92,
+      "end": 352.48,
+      "text": "Asian sessions that require longer detection periods. Gold responds to both trend weakness",
+      "avg_logprob": -0.161,
+      "no_speech_prob": 0.088
+    },
+    {
+      "start": 352.48,
+      "end": 355.92,
+      "text": "and volatility compression. Thanks for watching, and I'll see you in the next one.",
+      "avg_logprob": -0.161,
+      "no_speech_prob": 0.088
+    }
+  ]
+}

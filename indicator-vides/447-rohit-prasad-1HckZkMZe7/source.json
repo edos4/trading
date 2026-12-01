@@ -1,0 +1,24 @@
+{
+  "index": 447,
+  "creator": "Rohit Prasad",
+  "url": "https://www.facebook.com/share/r/1HckZkMZe7/",
+  "group": "9:19 AM (10)",
+  "directory": "447-rohit-prasad-1HckZkMZe7",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:21:04.275635+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 1098872,
+    "sha256": "e7eb34241daa81b2289d3c1615308f21a5543a7ed41a26988d0f0d6182be792c",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:21:08.669079+00:00"
+  },
+  "title": "26K views · 448 reactions | 📊 Order Block | FVG | Liquidity | Smart Money Valid OB = FVG + Momentum + Liquidity. 🎯 Weak zone ko ignore karo. Strong move ke Order Block ko trade karo. | Rohit Prasad",
+  "video_id": "1078050974774241",
+  "duration": 52.08,
+  "resolved_url": "https://m.facebook.com/watch/?v=1078050974774241&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.356503+00:00",
+  "review_method": "manual reading of the complete saved caption and machine transcript, with direct inspection of original sampled frames; visually legible settings take precedence over ASR/OCR"
+}

@@ -1,0 +1,24 @@
+{
+  "index": 151,
+  "creator": "Create Academy",
+  "url": "https://www.facebook.com/share/r/14te3BqTY6F/",
+  "group": "8:49 AM (15)",
+  "directory": "151-create-academy-14te3BqTY6F",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:09:57.571092+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 1731316,
+    "sha256": "f7e36c5b52db91f61b358cd68d65a5b8efd323597418ef5e83556e214cd625f5",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:10:06.054442+00:00"
+  },
+  "title": "\"How does day trading actually work? Watch this before the next open. Check order flow, confirm structure, wait for the session to commit. Skip a step and you're guessing, not trading. Comment WIN and I'll send you the free trading models PDF and video training. Educational purposes only. Not financial advice. Past results do not guarantee future performance. #traderecap #daytrading #spx500 #stockmarket #marketanalysis\" | Create Academy",
+  "video_id": "1530518192174216",
+  "duration": 13.072,
+  "resolved_url": "https://m.facebook.com/watch/?v=1530518192174216&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.277436+00:00",
+  "review_method": "manual synthesis of the complete machine transcript and saved source material"
+}

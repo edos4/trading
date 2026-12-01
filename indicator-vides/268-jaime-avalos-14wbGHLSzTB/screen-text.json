@@ -1,0 +1,277 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "A a",
+          "confidence": 0.8178
+        },
+        {
+          "text": "F",
+          "confidence": 0.6293
+        },
+        {
+          "text": "|",
+          "confidence": 0.838
+        }
+      ]
+    },
+    {
+      "seconds": 5.64,
+      "frame": "01-0005.64s.jpg",
+      "lines": [
+        {
+          "text": "el precio primero debe barrer",
+          "confidence": 0.9464
+        },
+        {
+          "text": "un minimo anterior",
+          "confidence": 0.9263
+        },
+        {
+          "text": "|",
+          "confidence": 0.9613
+        }
+      ]
+    },
+    {
+      "seconds": 11.29,
+      "frame": "02-0011.29s.jpg",
+      "lines": [
+        {
+          "text": "a",
+          "confidence": 0.5548
+        },
+        {
+          "text": "i",
+          "confidence": 0.6573
+        },
+        {
+          "text": "minimo genera liquidez para el",
+          "confidence": 0.9354
+        },
+        {
+          "text": "movimiento alcista",
+          "confidence": 0.928
+        },
+        {
+          "text": "|",
+          "confidence": 0.9646
+        }
+      ]
+    },
+    {
+      "seconds": 16.93,
+      "frame": "03-0016.93s.jpg",
+      "lines": [
+        {
+          "text": "2)",
+          "confidence": 0.7175
+        }
+      ]
+    },
+    {
+      "seconds": 22.58,
+      "frame": "04-0022.58s.jpg",
+      "lines": [
+        {
+          "text": "después de la manipulacion",
+          "confidence": 0.85
+        },
+        {
+          "text": "I",
+          "confidence": 0.924
+        }
+      ]
+    },
+    {
+      "seconds": 28.22,
+      "frame": "05-0028.22s.jpg",
+      "lines": [
+        {
+          "text": "7 -",
+          "confidence": 0.5941
+        },
+        {
+          "text": "vow",
+          "confidence": 0.8327
+        },
+        {
+          "text": "\\A",
+          "confidence": 0.8844
+        },
+        {
+          "text": "mira como este maximo",
+          "confidence": 0.954
+        },
+        {
+          "text": "supera al anterior",
+          "confidence": 0.9466
+        },
+        {
+          "text": "High",
+          "confidence": 0.97
+        },
+        {
+          "text": "kk",
+          "confidence": 0.6819
+        }
+      ]
+    },
+    {
+      "seconds": 33.86,
+      "frame": "06-0033.86s.jpg",
+      "lines": [
+        {
+          "text": "(\\",
+          "confidence": 0.5686
+        },
+        {
+          "text": "v",
+          "confidence": 0.8672
+        },
+        {
+          "text": "a @",
+          "confidence": 0.6639
+        },
+        {
+          "text": "y que el impulso ahora apunte",
+          "confidence": 0.9242
+        },
+        {
+          "text": "hacia arriba",
+          "confidence": 0.9654
+        },
+        {
+          "text": "HH",
+          "confidence": 0.955
+        }
+      ]
+    },
+    {
+      "seconds": 39.51,
+      "frame": "07-0039.51s.jpg",
+      "lines": [
+        {
+          "text": "nunca vayas a perseguir la",
+          "confidence": 0.9224
+        },
+        {
+          "text": "ruptura inicial",
+          "confidence": 0.9085
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9476
+        },
+        {
+          "text": "High",
+          "confidence": 0.968
+        },
+        {
+          "text": "2.break",
+          "confidence": 0.8923
+        },
+        {
+          "text": "3.Retest",
+          "confidence": 0.8946
+        },
+        {
+          "text": "1",
+          "confidence": 0.7317
+        },
+        {
+          "text": "['",
+          "confidence": 0.5839
+        }
+      ]
+    },
+    {
+      "seconds": 45.15,
+      "frame": "08-0045.15s.jpg",
+      "lines": [
+        {
+          "text": "ese retroceso es tu entrada",
+          "confidence": 0.9447
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9487
+        },
+        {
+          "text": "|",
+          "confidence": 0.8561
+        },
+        {
+          "text": "|",
+          "confidence": 0.7048
+        }
+      ]
+    },
+    {
+      "seconds": 50.8,
+      "frame": "09-0050.80s.jpg",
+      "lines": [
+        {
+          "text": "ganar tres veces lo que",
+          "confidence": 0.9596
+        },
+        {
+          "text": "arriesgas ahora",
+          "confidence": 0.9421
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9508
+        },
+        {
+          "text": "cal",
+          "confidence": 0.5665
+        },
+        {
+          "text": "|",
+          "confidence": 0.8551
+        },
+        {
+          "text": "test",
+          "confidence": 0.9697
+        },
+        {
+          "text": "|",
+          "confidence": 0.9257
+        }
+      ]
+    },
+    {
+      "seconds": 56.44,
+      "frame": "10-0056.44s.jpg",
+      "lines": [
+        {
+          "text": "1",
+          "confidence": 0.7656
+        }
+      ]
+    },
+    {
+      "seconds": 62.08,
+      "frame": "11-0062.08s.jpg",
+      "lines": [
+        {
+          "text": "L",
+          "confidence": 0.8508
+        },
+        {
+          "text": "fi",
+          "confidence": 0.709
+        },
+        {
+          "text": "master de la operativa",
+          "confidence": 0.9451
+        }
+      ]
+    }
+  ]
+}

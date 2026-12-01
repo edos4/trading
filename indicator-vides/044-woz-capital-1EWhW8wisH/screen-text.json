@@ -1,0 +1,289 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "DEDICATED TO PROVIDING",
+          "confidence": 0.9626
+        },
+        {
+          "text": "ALPHA AND WISDOM",
+          "confidence": 0.9643
+        },
+        {
+          "text": "FOR TRADERS",
+          "confidence": 0.9654
+        },
+        {
+          "text": "ALPHAFORTRADERS",
+          "confidence": 0.9132
+        }
+      ]
+    },
+    {
+      "seconds": 3.29,
+      "frame": "01-0003.29s.jpg",
+      "lines": [
+        {
+          "text": "DEDICATED TO PROVIDING",
+          "confidence": 0.9627
+        },
+        {
+          "text": "ALPHA AND WISDOM",
+          "confidence": 0.9617
+        },
+        {
+          "text": "uw",
+          "confidence": 0.7213
+        },
+        {
+          "text": "uw",
+          "confidence": 0.6688
+        },
+        {
+          "text": "FOR TRADERS",
+          "confidence": 0.957
+        },
+        {
+          "text": "—",
+          "confidence": 0.7014
+        },
+        {
+          "text": "ALPHAFORTRADER",
+          "confidence": 0.9181
+        },
+        {
+          "text": "|",
+          "confidence": 0.8965
+        },
+        {
+          "text": "|",
+          "confidence": 0.8973
+        },
+        {
+          "text": "es",
+          "confidence": 0.6263
+        },
+        {
+          "text": "YOU TURN",
+          "confidence": 0.964
+        },
+        {
+          "text": "/",
+          "confidence": 0.8015
+        },
+        {
+          "text": "oF",
+          "confidence": 0.659
+        }
+      ]
+    },
+    {
+      "seconds": 6.59,
+      "frame": "02-0006.59s.jpg",
+      "lines": [
+        {
+          "text": "DEDICATED TO PROVIDING",
+          "confidence": 0.9616
+        },
+        {
+          "text": "ALPHA AND WISDOM",
+          "confidence": 0.961
+        },
+        {
+          "text": "=",
+          "confidence": 0.919
+        },
+        {
+          "text": "FOR TRADERS",
+          "confidence": 0.9683
+        },
+        {
+          "text": "«",
+          "confidence": 0.8397
+        },
+        {
+          "text": "=",
+          "confidence": 0.7798
+        },
+        {
+          "text": "ALPHAFORTRADE",
+          "confidence": 0.9169
+        },
+        {
+          "text": "|",
+          "confidence": 0.5956
+        },
+        {
+          "text": "C3",
+          "confidence": 0.5738
+        },
+        {
+          "text": "REVENGE TRADING",
+          "confidence": 0.9602
+        }
+      ]
+    },
+    {
+      "seconds": 9.88,
+      "frame": "03-0009.88s.jpg",
+      "lines": [
+        {
+          "text": "DEDICATED TO PROVIDING",
+          "confidence": 0.9622
+        },
+        {
+          "text": "ALPHA AND WISDOM",
+          "confidence": 0.9637
+        },
+        {
+          "text": "FOR TRADERS",
+          "confidence": 0.9587
+        },
+        {
+          "text": "=",
+          "confidence": 0.6876
+        },
+        {
+          "text": "R",
+          "confidence": 0.9275
+        },
+        {
+          "text": "|",
+          "confidence": 0.8105
+        },
+        {
+          "text": "1",
+          "confidence": 0.6262
+        },
+        {
+          "text": "|",
+          "confidence": 0.5671
+        },
+        {
+          "text": "YOU START TRADING",
+          "confidence": 0.9609
+        },
+        {
+          "text": "IRRESPONSIBLY",
+          "confidence": 0.9206
+        }
+      ]
+    },
+    {
+      "seconds": 13.17,
+      "frame": "04-0013.17s.jpg",
+      "lines": [
+        {
+          "text": "DEDICATED TO PROVIDING",
+          "confidence": 0.9628
+        },
+        {
+          "text": "ALPHA AND WISDOM",
+          "confidence": 0.9625
+        },
+        {
+          "text": "FOR TRADERS",
+          "confidence": 0.9549
+        },
+        {
+          "text": "FORTRADERS",
+          "confidence": 0.9133
+        },
+        {
+          "text": "NOT 150",
+          "confidence": 0.9646
+        }
+      ]
+    },
+    {
+      "seconds": 16.46,
+      "frame": "05-0016.46s.jpg",
+      "lines": [
+        {
+          "text": "DEDICATED TO PROVIDING",
+          "confidence": 0.9615
+        },
+        {
+          "text": "ALPHA AND WISDOM",
+          "confidence": 0.9575
+        },
+        {
+          "text": "FOR TRADERS",
+          "confidence": 0.9618
+        },
+        {
+          "text": "IF YOU TURNED THE",
+          "confidence": 0.957
+        },
+        {
+          "text": "MACHINE OFF",
+          "confidence": 0.9658
+        },
+        {
+          "text": "§",
+          "confidence": 0.7667
+        }
+      ]
+    },
+    {
+      "seconds": 19.76,
+      "frame": "06-0019.76s.jpg",
+      "lines": [
+        {
+          "text": "DEDICATED TO PROVIDING",
+          "confidence": 0.9644
+        },
+        {
+          "text": "ALPHA AND WISDOM",
+          "confidence": 0.9594
+        },
+        {
+          "text": "FOR TRADERS",
+          "confidence": 0.9623
+        },
+        {
+          "text": "TR",
+          "confidence": 0.9677
+        },
+        {
+          "text": "»",
+          "confidence": 0.5604
+        }
+      ]
+    },
+    {
+      "seconds": 23.05,
+      "frame": "07-0023.05s.jpg",
+      "lines": [
+        {
+          "text": "DEDICATED TO PROVIDING",
+          "confidence": 0.9635
+        },
+        {
+          "text": "ALPHA AND WISDOM",
+          "confidence": 0.9626
+        },
+        {
+          "text": "FOR TRADERS",
+          "confidence": 0.9647
+        },
+        {
+          "text": "ALPHAFORTRADERS",
+          "confidence": 0.911
+        },
+        {
+          "text": "YOU'LL COME BACK FROM",
+          "confidence": 0.9643
+        },
+        {
+          "text": "A BAD DAY",
+          "confidence": 0.9529
+        }
+      ]
+    }
+  ]
+}

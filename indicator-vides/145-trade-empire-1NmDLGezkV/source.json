@@ -1,0 +1,24 @@
+{
+  "index": 145,
+  "creator": "Trade Empire",
+  "url": "https://www.facebook.com/share/v/1NmDLGezkV/",
+  "group": "8:48 AM (13)",
+  "directory": "145-trade-empire-1NmDLGezkV",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:09:40.338701+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 11042614,
+    "sha256": "0491eef6da2e2495e74b58d753f0745ebf3950d7b4a5031e577ce4275f41c341",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:09:48.960748+00:00"
+  },
+  "title": "26K views · 197 reactions | 📲 Join FREE on WhatsApp: https://whatsapp.com/channel/0029Vb7LbWm2v1IzFklglE0S 🔥 Want daily Forex & Crypto setups? 🔥 📊 Daily Forex & Crypto trade setups 📈 Clear price action analysis 🎯 Entry, SL & TP levels 🧠 Free trading education every day 👉 Tap the link above and join 100% FREE! ✅ Follow @Alpha FX Trading for daily market insights. 💬 Comment \"SETUP\" and I'll point you to the channel! ⚠️ Disclaimer: Educational content only. Not financial advice. Trading involves risk. #ForexTrading #CryptoTrading #PriceAction #TradingStrategy #AlphaFX #Forex #Crypto #Bitcoin #LearnForex #ForexPakistan | Trade Empire",
+  "video_id": "2295406714549465",
+  "duration": 369.058,
+  "resolved_url": "https://m.facebook.com/watch/?v=2295406714549465&_rdr",
+  "reviewed_at": "2026-12-01T14:31:44+08:00",
+  "review_method": "fresh chronological frames decoded from the local MP4, full video/audio decode, the page caption, the complete saved transcript and this folder’s independent Python implementation"
+}

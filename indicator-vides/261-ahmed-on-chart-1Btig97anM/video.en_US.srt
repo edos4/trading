@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:02,881
+Number one, open trading view.
+Number two, go to the left
+
+2
+00:00:02,881 --> 00:00:06,001
+toolbar. Number three, grab the
+anchored view up and put it
+
+3
+00:00:06,001 --> 00:00:08,961
+from the beginning of the
+trend. Number four, wait for
+
+4
+00:00:08,961 --> 00:00:12,241
+price to touch it. Number 5,
+take the trade and number six,
+
+5
+00:00:12,241 --> 00:00:15,569
+boom, here's the result.

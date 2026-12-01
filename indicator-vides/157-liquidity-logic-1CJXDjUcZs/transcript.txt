@@ -1,0 +1,7 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.18–0004.18] Why does price spike through low than reverse?
+[0005.18–0008.18] Because that low is full of stops.
+[0008.18–0013.18] Price trades through it, takes them, and closes back inside.
+[0014.18–0016.18] That's a liquidity sweep.
+[0016.18–0020.18] A reason to expect a move, not a guarantee.
+[0021.18–0026.18] Learn the framework free at liquiditylogic.net.

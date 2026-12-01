@@ -1,0 +1,24 @@
+{
+  "index": 304,
+  "creator": "Nemo Fx Pro",
+  "url": "https://www.facebook.com/share/r/19j8rbTviL/",
+  "group": "9:10 AM (18)",
+  "directory": "304-nemo-fx-pro-19j8rbTviL",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:15:46.298973+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 533653,
+    "sha256": "d5e5e340a659a334f1e7ce728a1cb994bff3da14c5a7b7f5730484729c500ea6",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:15:49.840977+00:00"
+  },
+  "title": "1K views · 1.4K reactions | Master the blueprint of market reversals. When you understand the base, you understand the trend. #ICTTrading #OrderBlock #MarketStructure #PriceAction | Nemo Fx Pro",
+  "video_id": "3022307651305610",
+  "duration": 5.038,
+  "resolved_url": "https://m.facebook.com/watch/?v=3022307651305610&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.317576+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

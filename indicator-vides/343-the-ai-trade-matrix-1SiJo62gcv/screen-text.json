@@ -1,0 +1,613 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "DEMAND ZONE",
+          "confidence": 0.9665
+        },
+        {
+          "text": "DIFFERENT RETURNS TO THE DEMAND ZONE",
+          "confidence": 0.9649
+        },
+        {
+          "text": "BALANCED",
+          "confidence": 0.9646
+        },
+        {
+          "text": "RETURN",
+          "confidence": 0.9637
+        },
+        {
+          "text": "CORRECTIVE",
+          "confidence": 0.962
+        },
+        {
+          "text": "ETURN",
+          "confidence": 0.9181
+        },
+        {
+          "text": "REVERSAL",
+          "confidence": 0.9671
+        },
+        {
+          "text": "RETURN",
+          "confidence": 0.961
+        },
+        {
+          "text": "LIQUIDITY",
+          "confidence": 0.9679
+        },
+        {
+          "text": "LIQUIDI",
+          "confidence": 0.9152
+        },
+        {
+          "text": "OS",
+          "confidence": 0.8081
+        },
+        {
+          "text": "1 DEMAND",
+          "confidence": 0.8019
+        },
+        {
+          "text": "DEMAND",
+          "confidence": 0.9664
+        },
+        {
+          "text": "4",
+          "confidence": 0.6471
+        },
+        {
+          "text": "ZONE",
+          "confidence": 0.9688
+        },
+        {
+          "text": "BUY",
+          "confidence": 0.9651
+        },
+        {
+          "text": "BUY",
+          "confidence": 0.9647
+        },
+        {
+          "text": "a DREAM PROFIT TRADER",
+          "confidence": 0.8792
+        },
+        {
+          "text": "(BREAK)",
+          "confidence": 0.967
+        }
+      ]
+    },
+    {
+      "seconds": 0.7,
+      "frame": "01-0000.70s.jpg",
+      "lines": [
+        {
+          "text": "DEMAND ZONE",
+          "confidence": 0.9665
+        },
+        {
+          "text": "DIFFERENT RETURNS TO THE DEMAND ZONE",
+          "confidence": 0.9649
+        },
+        {
+          "text": "BALANCED",
+          "confidence": 0.9646
+        },
+        {
+          "text": "RETURN",
+          "confidence": 0.9637
+        },
+        {
+          "text": "CORRECTIVE",
+          "confidence": 0.962
+        },
+        {
+          "text": "ETURN",
+          "confidence": 0.9181
+        },
+        {
+          "text": "REVERSAL",
+          "confidence": 0.9671
+        },
+        {
+          "text": "RETURN",
+          "confidence": 0.961
+        },
+        {
+          "text": "LIQUIDITY",
+          "confidence": 0.9679
+        },
+        {
+          "text": "LIQUIDI",
+          "confidence": 0.9152
+        },
+        {
+          "text": "OS",
+          "confidence": 0.8081
+        },
+        {
+          "text": "1 DEMAND",
+          "confidence": 0.8019
+        },
+        {
+          "text": "DEMAND",
+          "confidence": 0.9664
+        },
+        {
+          "text": "4",
+          "confidence": 0.6471
+        },
+        {
+          "text": "ZONE",
+          "confidence": 0.9688
+        },
+        {
+          "text": "BUY",
+          "confidence": 0.9651
+        },
+        {
+          "text": "BUY",
+          "confidence": 0.9647
+        },
+        {
+          "text": "a DREAM PROFIT TRADER",
+          "confidence": 0.8792
+        },
+        {
+          "text": "(BREAK)",
+          "confidence": 0.967
+        }
+      ]
+    },
+    {
+      "seconds": 1.4,
+      "frame": "02-0001.40s.jpg",
+      "lines": [
+        {
+          "text": "DEMAND ZONE",
+          "confidence": 0.9676
+        },
+        {
+          "text": "DIFFERENT RETURNS TO THE DEMAND ZONE",
+          "confidence": 0.9649
+        },
+        {
+          "text": "BALANCED",
+          "confidence": 0.965
+        },
+        {
+          "text": "RETU",
+          "confidence": 0.9268
+        },
+        {
+          "text": "RN",
+          "confidence": 0.9638
+        },
+        {
+          "text": "REVERSAL",
+          "confidence": 0.968
+        },
+        {
+          "text": "ETURN",
+          "confidence": 0.9135
+        },
+        {
+          "text": "LIQUIDI ITY",
+          "confidence": 0.8453
+        },
+        {
+          "text": "WAVE C",
+          "confidence": 0.9048
+        },
+        {
+          "text": "LIQUIDI ITY",
+          "confidence": 0.8357
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9597
+        },
+        {
+          "text": "ir",
+          "confidence": 0.7196
+        },
+        {
+          "text": "DEMAND",
+          "confidence": 0.9652
+        },
+        {
+          "text": "DEMAND",
+          "confidence": 0.9618
+        },
+        {
+          "text": "BUY",
+          "confidence": 0.9658
+        },
+        {
+          "text": "A DREAM PROFIT TRADER",
+          "confidence": 0.9565
+        },
+        {
+          "text": "(BREAK)",
+          "confidence": 0.9638
+        }
+      ]
+    },
+    {
+      "seconds": 2.09,
+      "frame": "03-0002.09s.jpg",
+      "lines": [
+        {
+          "text": "DEMAND ZONE",
+          "confidence": 0.9672
+        },
+        {
+          "text": "DIFFERENT RETURNS TO THE DEMAND ZONE",
+          "confidence": 0.9631
+        },
+        {
+          "text": "BALANCED",
+          "confidence": 0.965
+        },
+        {
+          "text": "RETU",
+          "confidence": 0.9268
+        },
+        {
+          "text": "RN",
+          "confidence": 0.9638
+        },
+        {
+          "text": "REVERSAL",
+          "confidence": 0.968
+        },
+        {
+          "text": "ETURN",
+          "confidence": 0.9166
+        },
+        {
+          "text": "LIQUIDI ITY",
+          "confidence": 0.8453
+        },
+        {
+          "text": "WAVE C",
+          "confidence": 0.8988
+        },
+        {
+          "text": "LIQUIDI ITY",
+          "confidence": 0.8357
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9597
+        },
+        {
+          "text": "ir",
+          "confidence": 0.7196
+        },
+        {
+          "text": "DEMAND",
+          "confidence": 0.9652
+        },
+        {
+          "text": "DEMAND",
+          "confidence": 0.9618
+        },
+        {
+          "text": "BUY",
+          "confidence": 0.9658
+        },
+        {
+          "text": "A DREAM PROFIT TRADER",
+          "confidence": 0.9565
+        },
+        {
+          "text": "(BREAK)",
+          "confidence": 0.9638
+        }
+      ]
+    },
+    {
+      "seconds": 2.79,
+      "frame": "04-0002.79s.jpg",
+      "lines": [
+        {
+          "text": "DEMAND ZONE",
+          "confidence": 0.9672
+        },
+        {
+          "text": "DIFFERENT RETURNS TO THE DEMAND ZONE",
+          "confidence": 0.9631
+        },
+        {
+          "text": "BALANCED",
+          "confidence": 0.965
+        },
+        {
+          "text": "RETU",
+          "confidence": 0.9268
+        },
+        {
+          "text": "RN",
+          "confidence": 0.9638
+        },
+        {
+          "text": "REVERSAL",
+          "confidence": 0.968
+        },
+        {
+          "text": "ETURN",
+          "confidence": 0.9166
+        },
+        {
+          "text": "LIQUIDI ITY",
+          "confidence": 0.8453
+        },
+        {
+          "text": "WAVE C",
+          "confidence": 0.9078
+        },
+        {
+          "text": "LIQUIDI ITY",
+          "confidence": 0.8357
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9597
+        },
+        {
+          "text": "ir",
+          "confidence": 0.7196
+        },
+        {
+          "text": "DEMAND",
+          "confidence": 0.9652
+        },
+        {
+          "text": "DEMAND",
+          "confidence": 0.9618
+        },
+        {
+          "text": "BUY",
+          "confidence": 0.9658
+        },
+        {
+          "text": "A DREAM PROFIT TRADER",
+          "confidence": 0.9565
+        },
+        {
+          "text": "(BREAK)",
+          "confidence": 0.9638
+        }
+      ]
+    },
+    {
+      "seconds": 3.49,
+      "frame": "05-0003.49s.jpg",
+      "lines": [
+        {
+          "text": "DEMAND ZONE",
+          "confidence": 0.9672
+        },
+        {
+          "text": "DIFFERENT RETURNS TO THE DEMAND ZONE",
+          "confidence": 0.9631
+        },
+        {
+          "text": "BALANCED",
+          "confidence": 0.965
+        },
+        {
+          "text": "RETU",
+          "confidence": 0.9268
+        },
+        {
+          "text": "RN",
+          "confidence": 0.9638
+        },
+        {
+          "text": "REVERSAL",
+          "confidence": 0.968
+        },
+        {
+          "text": "ETURN",
+          "confidence": 0.9166
+        },
+        {
+          "text": "LIQUIDI ITY",
+          "confidence": 0.8453
+        },
+        {
+          "text": "WAVE C",
+          "confidence": 0.9078
+        },
+        {
+          "text": "LIQUIDI ITY",
+          "confidence": 0.8357
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9597
+        },
+        {
+          "text": "ir",
+          "confidence": 0.7196
+        },
+        {
+          "text": "DEMAND",
+          "confidence": 0.9652
+        },
+        {
+          "text": "DEMAND",
+          "confidence": 0.9618
+        },
+        {
+          "text": "BUY",
+          "confidence": 0.9658
+        },
+        {
+          "text": "A DREAM PROFIT TRADER",
+          "confidence": 0.9565
+        },
+        {
+          "text": "(BREAK)",
+          "confidence": 0.9638
+        }
+      ]
+    },
+    {
+      "seconds": 4.19,
+      "frame": "06-0004.19s.jpg",
+      "lines": [
+        {
+          "text": "DEMAND ZONE",
+          "confidence": 0.9672
+        },
+        {
+          "text": "DIFFERENT RETURNS TO THE DEMAND ZONE",
+          "confidence": 0.9631
+        },
+        {
+          "text": "BALANCED",
+          "confidence": 0.965
+        },
+        {
+          "text": "RETU",
+          "confidence": 0.9268
+        },
+        {
+          "text": "RN",
+          "confidence": 0.9638
+        },
+        {
+          "text": "REVERSAL",
+          "confidence": 0.968
+        },
+        {
+          "text": "ETURN",
+          "confidence": 0.9166
+        },
+        {
+          "text": "LIQUIDI ITY",
+          "confidence": 0.8453
+        },
+        {
+          "text": "WAVE C",
+          "confidence": 0.9078
+        },
+        {
+          "text": "LIQUIDI ITY",
+          "confidence": 0.8357
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9597
+        },
+        {
+          "text": "ir",
+          "confidence": 0.7196
+        },
+        {
+          "text": "DEMAND",
+          "confidence": 0.9652
+        },
+        {
+          "text": "DEMAND",
+          "confidence": 0.9618
+        },
+        {
+          "text": "BUY",
+          "confidence": 0.9658
+        },
+        {
+          "text": "A DREAM PROFIT TRADER",
+          "confidence": 0.9565
+        },
+        {
+          "text": "(BREAK)",
+          "confidence": 0.9638
+        }
+      ]
+    },
+    {
+      "seconds": 4.88,
+      "frame": "07-0004.88s.jpg",
+      "lines": [
+        {
+          "text": "DEMAND ZONE",
+          "confidence": 0.9672
+        },
+        {
+          "text": "DIFFERENT RETURNS TO THE DEMAND ZONE",
+          "confidence": 0.9631
+        },
+        {
+          "text": "BALANCED",
+          "confidence": 0.965
+        },
+        {
+          "text": "RETU",
+          "confidence": 0.9268
+        },
+        {
+          "text": "RN",
+          "confidence": 0.9638
+        },
+        {
+          "text": "REVERSAL",
+          "confidence": 0.968
+        },
+        {
+          "text": "ETURN",
+          "confidence": 0.9166
+        },
+        {
+          "text": "LIQUIDI ITY",
+          "confidence": 0.8453
+        },
+        {
+          "text": "WAVE C",
+          "confidence": 0.9078
+        },
+        {
+          "text": "LIQUIDI ITY",
+          "confidence": 0.8357
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9597
+        },
+        {
+          "text": "ir",
+          "confidence": 0.7196
+        },
+        {
+          "text": "DEMAND",
+          "confidence": 0.9652
+        },
+        {
+          "text": "DEMAND",
+          "confidence": 0.9618
+        },
+        {
+          "text": "BUY",
+          "confidence": 0.9658
+        },
+        {
+          "text": "A DREAM PROFIT TRADER",
+          "confidence": 0.9565
+        },
+        {
+          "text": "(BREAK)",
+          "confidence": 0.9638
+        }
+      ]
+    }
+  ]
+}

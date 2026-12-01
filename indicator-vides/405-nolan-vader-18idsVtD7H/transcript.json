@@ -1,0 +1,262 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:32:47.180970+00:00",
+  "language": "en",
+  "language_probability": 0.9977085590362549,
+  "duration": 101.3086875,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.8,
+      "text": "All right. What's going on right here? Price moving sideways.",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.163
+    },
+    {
+      "start": 2.8,
+      "end": 7.6,
+      "text": "Excellent. And what do we call it when price keeps trading inside the same range like this?",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.163
+    },
+    {
+      "start": 7.6,
+      "end": 11.6,
+      "text": "Consolidation. Very good. Now, during this consolidation,",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.163
+    },
+    {
+      "start": 11.6,
+      "end": 14.4,
+      "text": "where do you think most of the trading actually happened?",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.163
+    },
+    {
+      "start": 14.4,
+      "end": 19.6,
+      "text": "Inside the range? Exactly. But we want to know the exact price where the most volume was traded.",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.163
+    },
+    {
+      "start": 19.6,
+      "end": 22.08,
+      "text": "So what are we going to use? Volume profile.",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.163
+    },
+    {
+      "start": 22.08,
+      "end": 27.36,
+      "text": "Beautiful. We take our fixed range volume profile and drag it across the entire consolidation.",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.163
+    },
+    {
+      "start": 27.36,
+      "end": 28.96,
+      "text": "Now what's this level right here?",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.386
+    },
+    {
+      "start": 28.96,
+      "end": 29.76,
+      "text": "A POC.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.386
+    },
+    {
+      "start": 29.76,
+      "end": 30.48,
+      "text": "Excellent job.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.386
+    },
+    {
+      "start": 30.48,
+      "end": 32.24,
+      "text": "And what does the POC tell us?",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.386
+    },
+    {
+      "start": 32.24,
+      "end": 34.0,
+      "text": "Where the most volume was traded?",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.386
+    },
+    {
+      "start": 34.0,
+      "end": 34.56,
+      "text": "Exactly.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.386
+    },
+    {
+      "start": 34.56,
+      "end": 37.44,
+      "text": "So now we have the price where the most trading took place",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.386
+    },
+    {
+      "start": 37.44,
+      "end": 39.28,
+      "text": "during this entire consolidation.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.386
+    },
+    {
+      "start": 39.28,
+      "end": 41.12,
+      "text": "But are we entering a trade yet?",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.386
+    },
+    {
+      "start": 41.12,
+      "end": 41.6,
+      "text": "No.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.386
+    },
+    {
+      "start": 41.6,
+      "end": 42.16,
+      "text": "Exactly.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.386
+    },
+    {
+      "start": 42.16,
+      "end": 45.36,
+      "text": "First we wait for price to move outside of the consolidation",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.386
+    },
+    {
+      "start": 45.36,
+      "end": 47.28,
+      "text": "and sweep one side of the range.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.386
+    },
+    {
+      "start": 47.28,
+      "end": 48.32,
+      "text": "What do we call that?",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.386
+    },
+    {
+      "start": 48.32,
+      "end": 49.2,
+      "text": "Manipulation.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.386
+    },
+    {
+      "start": 49.2,
+      "end": 49.92,
+      "text": "Exactly.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.386
+    },
+    {
+      "start": 49.92,
+      "end": 51.76,
+      "text": "Now look what happens immediately after.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.386
+    },
+    {
+      "start": 51.76,
+      "end": 53.28,
+      "text": "Price comes back through the range",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.386
+    },
+    {
+      "start": 53.28,
+      "end": 56.48,
+      "text": "and starts expanding aggressively in the opposite direction.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.386
+    },
+    {
+      "start": 56.48,
+      "end": 61.36,
+      "text": "What do we call this part? Distribution. Excellent job. So now we've had our consolidation,",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.091
+    },
+    {
+      "start": 61.36,
+      "end": 66.24,
+      "text": "we've had our manipulation, and we've had our distribution. Are we going to chase price after",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.091
+    },
+    {
+      "start": 66.24,
+      "end": 71.52,
+      "text": "this move? No. Exactly. So where are we going to wait for price to come back to? The POC.",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.091
+    },
+    {
+      "start": 71.52,
+      "end": 75.2,
+      "text": "Beautiful. We wait for price to pull back into the point of control from the original",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.091
+    },
+    {
+      "start": 75.2,
+      "end": 79.52,
+      "text": "consolidation. And once price gets back there and gives us the reaction we're looking for,",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.091
+    },
+    {
+      "start": 79.52,
+      "end": 84.96,
+      "text": "what do we have? An entry. Excellent job. So remember this. First, find the consolidation.",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.091
+    },
+    {
+      "start": 84.96,
+      "end": 89.12,
+      "text": "Mark the POC. Wait for the manipulation. Wait for the distribution.",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.027
+    },
+    {
+      "start": 89.12,
+      "end": 93.84,
+      "text": "And instead of chasing the move, let price pull back into the POC for your entry.",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.027
+    },
+    {
+      "start": 93.84,
+      "end": 99.36,
+      "text": "And if you want the 90% win rate gold signals we give every day, join the GenWealth community.",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.027
+    },
+    {
+      "start": 99.36,
+      "end": 101.2,
+      "text": "Link in the pinned comment below.",
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.027
+    }
+  ]
+}

@@ -1,0 +1,1085 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "DAY 195",
+          "confidence": 0.9681
+        },
+        {
+          "text": "VOLUME PROFILE",
+          "confidence": 0.9595
+        },
+        {
+          "text": "— POC",
+          "confidence": 0.9177
+        },
+        {
+          "text": "@ POC BREAKOUT",
+          "confidence": 0.8769
+        },
+        {
+          "text": "SETUP",
+          "confidence": 0.9688
+        },
+        {
+          "text": "Price breaks above",
+          "confidence": 0.9668
+        },
+        {
+          "text": "POC with strong volume",
+          "confidence": 0.9686
+        },
+        {
+          "text": "Sustains above POC",
+          "confidence": 0.9679
+        },
+        {
+          "text": "and moves higher",
+          "confidence": 0.9669
+        },
+        {
+          "text": "=",
+          "confidence": 0.6987
+        },
+        {
+          "text": "poc Breakout",
+          "confidence": 0.9456
+        },
+        {
+          "text": "WHY IT WORKS",
+          "confidence": 0.9628
+        },
+        {
+          "text": "@ Break above POC",
+          "confidence": 0.9585
+        },
+        {
+          "text": "ial",
+          "confidence": 0.576
+        },
+        {
+          "text": "signals shift in",
+          "confidence": 0.9647
+        },
+        {
+          "text": "market control",
+          "confidence": 0.9633
+        },
+        {
+          "text": "¢ High volume",
+          "confidence": 0.9045
+        },
+        {
+          "text": "Volume Spike",
+          "confidence": 0.9624
+        },
+        {
+          "text": "on Breakout",
+          "confidence": 0.9646
+        },
+        {
+          "text": "confirms strength",
+          "confidence": 0.967
+        },
+        {
+          "text": "behind the move",
+          "confidence": 0.9682
+        },
+        {
+          "text": "BULLISH SIGNALS:",
+          "confidence": 0.9602
+        },
+        {
+          "text": "BEARISH SIGNALS:",
+          "confidence": 0.9656
+        },
+        {
+          "text": "Price breaks above POC",
+          "confidence": 0.963
+        },
+        {
+          "text": "Price fails to break above POC",
+          "confidence": 0.9685
+        },
+        {
+          "text": "Strong volume on breakout",
+          "confidence": 0.9662
+        },
+        {
+          "text": "Low volume on breakout",
+          "confidence": 0.964
+        },
+        {
+          "text": "Price sustains above POC",
+          "confidence": 0.9644
+        },
+        {
+          "text": "Price gets rejected and falls",
+          "confidence": 0.9581
+        },
+        {
+          "text": "back below POC",
+          "confidence": 0.9684
+        },
+        {
+          "text": "Anand J Chaudhari",
+          "confidence": 0.96
+        },
+        {
+          "text": "SEBI Reg. No: INH000025151",
+          "confidence": 0.9149
+        }
+      ]
+    },
+    {
+      "seconds": 0.7,
+      "frame": "01-0000.70s.jpg",
+      "lines": [
+        {
+          "text": "DAY 195",
+          "confidence": 0.9681
+        },
+        {
+          "text": "VOLUME PROFILE",
+          "confidence": 0.9595
+        },
+        {
+          "text": "— POC",
+          "confidence": 0.9177
+        },
+        {
+          "text": "@ POC BREAKOUT",
+          "confidence": 0.8769
+        },
+        {
+          "text": "SETUP",
+          "confidence": 0.9688
+        },
+        {
+          "text": "Price breaks above",
+          "confidence": 0.9672
+        },
+        {
+          "text": "POC with strong volume",
+          "confidence": 0.9685
+        },
+        {
+          "text": "Sustains above POC",
+          "confidence": 0.9679
+        },
+        {
+          "text": "and moves higher",
+          "confidence": 0.9669
+        },
+        {
+          "text": "=",
+          "confidence": 0.6987
+        },
+        {
+          "text": "poc Breakout",
+          "confidence": 0.9456
+        },
+        {
+          "text": "WHY IT WORKS",
+          "confidence": 0.9628
+        },
+        {
+          "text": "@ Break above POC",
+          "confidence": 0.9585
+        },
+        {
+          "text": "ial",
+          "confidence": 0.576
+        },
+        {
+          "text": "signals shift in",
+          "confidence": 0.9647
+        },
+        {
+          "text": "market control",
+          "confidence": 0.9654
+        },
+        {
+          "text": "¢ High volume",
+          "confidence": 0.9045
+        },
+        {
+          "text": "Volume Spike",
+          "confidence": 0.9624
+        },
+        {
+          "text": "on Breakout",
+          "confidence": 0.9646
+        },
+        {
+          "text": "confirms strength",
+          "confidence": 0.967
+        },
+        {
+          "text": "behind the move",
+          "confidence": 0.9688
+        },
+        {
+          "text": "BULLISH SIGNALS:",
+          "confidence": 0.9602
+        },
+        {
+          "text": "BEARISH SIGNALS:",
+          "confidence": 0.9656
+        },
+        {
+          "text": "Price breaks above POC",
+          "confidence": 0.963
+        },
+        {
+          "text": "Price fails to break above POC",
+          "confidence": 0.9685
+        },
+        {
+          "text": "Strong volume on breakout",
+          "confidence": 0.9662
+        },
+        {
+          "text": "Low volume on breakout",
+          "confidence": 0.964
+        },
+        {
+          "text": "Price sustains above POC",
+          "confidence": 0.9644
+        },
+        {
+          "text": "Price gets rejected and falls",
+          "confidence": 0.9581
+        },
+        {
+          "text": "back below POC",
+          "confidence": 0.9684
+        },
+        {
+          "text": "Anand J Chaudhari",
+          "confidence": 0.96
+        },
+        {
+          "text": "SEBI Reg. No: INH000025151",
+          "confidence": 0.9174
+        }
+      ]
+    },
+    {
+      "seconds": 1.4,
+      "frame": "02-0001.40s.jpg",
+      "lines": [
+        {
+          "text": "DAY 195",
+          "confidence": 0.9681
+        },
+        {
+          "text": "VOLUME PROFILE",
+          "confidence": 0.9595
+        },
+        {
+          "text": "— POC",
+          "confidence": 0.9177
+        },
+        {
+          "text": "@ POC BREAKOUT",
+          "confidence": 0.8769
+        },
+        {
+          "text": "SETUP",
+          "confidence": 0.9688
+        },
+        {
+          "text": "Price breaks above",
+          "confidence": 0.9672
+        },
+        {
+          "text": "POC with strong volume",
+          "confidence": 0.9685
+        },
+        {
+          "text": "Sustains above POC",
+          "confidence": 0.9679
+        },
+        {
+          "text": "and moves higher",
+          "confidence": 0.9669
+        },
+        {
+          "text": "=",
+          "confidence": 0.6987
+        },
+        {
+          "text": "poc Breakout",
+          "confidence": 0.9456
+        },
+        {
+          "text": "WHY IT WORKS",
+          "confidence": 0.9628
+        },
+        {
+          "text": "@ Break above POC",
+          "confidence": 0.9585
+        },
+        {
+          "text": "ial",
+          "confidence": 0.576
+        },
+        {
+          "text": "signals shift in",
+          "confidence": 0.9647
+        },
+        {
+          "text": "market control",
+          "confidence": 0.9644
+        },
+        {
+          "text": "¢ High volume",
+          "confidence": 0.9045
+        },
+        {
+          "text": "Volume Spike",
+          "confidence": 0.9624
+        },
+        {
+          "text": "on Breakout",
+          "confidence": 0.9646
+        },
+        {
+          "text": "confirms strength",
+          "confidence": 0.967
+        },
+        {
+          "text": "behind the move",
+          "confidence": 0.9682
+        },
+        {
+          "text": "BULLISH SIGNALS:",
+          "confidence": 0.9602
+        },
+        {
+          "text": "BEARISH SIGNALS:",
+          "confidence": 0.9656
+        },
+        {
+          "text": "Price breaks above POC",
+          "confidence": 0.963
+        },
+        {
+          "text": "Price fails to break above POC",
+          "confidence": 0.9685
+        },
+        {
+          "text": "Strong volume on breakout",
+          "confidence": 0.9662
+        },
+        {
+          "text": "Low volume on breakout",
+          "confidence": 0.964
+        },
+        {
+          "text": "Price sustains above POC",
+          "confidence": 0.9644
+        },
+        {
+          "text": "Price gets rejected and falls",
+          "confidence": 0.9581
+        },
+        {
+          "text": "back below POC",
+          "confidence": 0.9684
+        },
+        {
+          "text": "Anand J Chaudhari",
+          "confidence": 0.96
+        },
+        {
+          "text": "SEBI Reg. No: INH000025151",
+          "confidence": 0.9134
+        }
+      ]
+    },
+    {
+      "seconds": 2.09,
+      "frame": "03-0002.09s.jpg",
+      "lines": [
+        {
+          "text": "DAY 195",
+          "confidence": 0.9681
+        },
+        {
+          "text": "VOLUME PROFILE",
+          "confidence": 0.9595
+        },
+        {
+          "text": "— POC",
+          "confidence": 0.9177
+        },
+        {
+          "text": "@ POC BREAKOUT",
+          "confidence": 0.8769
+        },
+        {
+          "text": "SETUP",
+          "confidence": 0.9688
+        },
+        {
+          "text": "Price breaks above",
+          "confidence": 0.9672
+        },
+        {
+          "text": "POC with strong volume",
+          "confidence": 0.9685
+        },
+        {
+          "text": "Sustains above POC",
+          "confidence": 0.9679
+        },
+        {
+          "text": "and moves higher",
+          "confidence": 0.9669
+        },
+        {
+          "text": "=",
+          "confidence": 0.6987
+        },
+        {
+          "text": "poc Breakout",
+          "confidence": 0.9456
+        },
+        {
+          "text": "WHY IT WORKS",
+          "confidence": 0.9628
+        },
+        {
+          "text": "@ Break above POC",
+          "confidence": 0.9585
+        },
+        {
+          "text": "ial",
+          "confidence": 0.576
+        },
+        {
+          "text": "signals shift in",
+          "confidence": 0.9647
+        },
+        {
+          "text": "market control",
+          "confidence": 0.9644
+        },
+        {
+          "text": "¢ High volume",
+          "confidence": 0.9045
+        },
+        {
+          "text": "Volume Spike",
+          "confidence": 0.9624
+        },
+        {
+          "text": "on Breakout",
+          "confidence": 0.9646
+        },
+        {
+          "text": "confirms strength",
+          "confidence": 0.967
+        },
+        {
+          "text": "behind the move",
+          "confidence": 0.9682
+        },
+        {
+          "text": "BULLISH SIGNALS:",
+          "confidence": 0.9602
+        },
+        {
+          "text": "BEARISH SIGNALS:",
+          "confidence": 0.9656
+        },
+        {
+          "text": "Price breaks above POC",
+          "confidence": 0.963
+        },
+        {
+          "text": "Price fails to break above POC",
+          "confidence": 0.9685
+        },
+        {
+          "text": "Strong volume on breakout",
+          "confidence": 0.9662
+        },
+        {
+          "text": "Low volume on breakout",
+          "confidence": 0.964
+        },
+        {
+          "text": "Price sustains above POC",
+          "confidence": 0.9644
+        },
+        {
+          "text": "Price gets rejected and falls",
+          "confidence": 0.9581
+        },
+        {
+          "text": "back below POC",
+          "confidence": 0.9684
+        },
+        {
+          "text": "Anand J Chaudhari",
+          "confidence": 0.96
+        },
+        {
+          "text": "SEBI Reg. No: INH000025151",
+          "confidence": 0.9134
+        }
+      ]
+    },
+    {
+      "seconds": 2.79,
+      "frame": "04-0002.79s.jpg",
+      "lines": [
+        {
+          "text": "DAY 195",
+          "confidence": 0.9681
+        },
+        {
+          "text": "VOLUME PROFILE",
+          "confidence": 0.9619
+        },
+        {
+          "text": "— POC",
+          "confidence": 0.9248
+        },
+        {
+          "text": "@ POC BREAKOUT",
+          "confidence": 0.8742
+        },
+        {
+          "text": "SETUP",
+          "confidence": 0.9688
+        },
+        {
+          "text": "Price breaks above",
+          "confidence": 0.9672
+        },
+        {
+          "text": "i",
+          "confidence": 0.6193
+        },
+        {
+          "text": "POC with strong volume",
+          "confidence": 0.9685
+        },
+        {
+          "text": "Sustains above POC",
+          "confidence": 0.9677
+        },
+        {
+          "text": "and moves higher",
+          "confidence": 0.9669
+        },
+        {
+          "text": "=",
+          "confidence": 0.6987
+        },
+        {
+          "text": "poc Breakout",
+          "confidence": 0.945
+        },
+        {
+          "text": "WHY IT WORKS",
+          "confidence": 0.9636
+        },
+        {
+          "text": "@ Break above POC",
+          "confidence": 0.9588
+        },
+        {
+          "text": "il",
+          "confidence": 0.6312
+        },
+        {
+          "text": "signals shift in",
+          "confidence": 0.9607
+        },
+        {
+          "text": "market control",
+          "confidence": 0.9645
+        },
+        {
+          "text": "¢ High volume",
+          "confidence": 0.9022
+        },
+        {
+          "text": "Volume Spike",
+          "confidence": 0.9624
+        },
+        {
+          "text": "on Breakout",
+          "confidence": 0.9646
+        },
+        {
+          "text": "confirms strength",
+          "confidence": 0.9679
+        },
+        {
+          "text": "behind the move",
+          "confidence": 0.9682
+        },
+        {
+          "text": "BULLISH SIGNALS:",
+          "confidence": 0.958
+        },
+        {
+          "text": "BEARISH SIGNALS:",
+          "confidence": 0.9355
+        },
+        {
+          "text": "Price breaks above POC",
+          "confidence": 0.9637
+        },
+        {
+          "text": "Price fails to break above POC",
+          "confidence": 0.9679
+        },
+        {
+          "text": "Strong volume on breakout",
+          "confidence": 0.966
+        },
+        {
+          "text": "Low volume on breakout",
+          "confidence": 0.9652
+        },
+        {
+          "text": "Price sustains above POC",
+          "confidence": 0.9619
+        },
+        {
+          "text": "Price gets rejected and falls",
+          "confidence": 0.9553
+        },
+        {
+          "text": "back below POC",
+          "confidence": 0.9684
+        },
+        {
+          "text": "Anand J Chaudhari",
+          "confidence": 0.96
+        },
+        {
+          "text": "SEBI Reg. No: INH000025151",
+          "confidence": 0.9134
+        }
+      ]
+    },
+    {
+      "seconds": 3.49,
+      "frame": "05-0003.49s.jpg",
+      "lines": [
+        {
+          "text": "DAY 195",
+          "confidence": 0.9681
+        },
+        {
+          "text": "VOLUME PROFILE",
+          "confidence": 0.9592
+        },
+        {
+          "text": "— POC",
+          "confidence": 0.9219
+        },
+        {
+          "text": "@ POC BREAKOUT",
+          "confidence": 0.8725
+        },
+        {
+          "text": "SETUP",
+          "confidence": 0.9688
+        },
+        {
+          "text": "Price breaks above",
+          "confidence": 0.9676
+        },
+        {
+          "text": "POC with strong volume",
+          "confidence": 0.9688
+        },
+        {
+          "text": "¢ Sustains above POC",
+          "confidence": 0.8686
+        },
+        {
+          "text": "and moves higher",
+          "confidence": 0.9669
+        },
+        {
+          "text": "=",
+          "confidence": 0.6987
+        },
+        {
+          "text": "poc Breakout",
+          "confidence": 0.9431
+        },
+        {
+          "text": "WHY IT WORKS",
+          "confidence": 0.9618
+        },
+        {
+          "text": "@ Break above POC",
+          "confidence": 0.9587
+        },
+        {
+          "text": "signals shift in",
+          "confidence": 0.9578
+        },
+        {
+          "text": "market control",
+          "confidence": 0.9637
+        },
+        {
+          "text": "¢ High volume",
+          "confidence": 0.898
+        },
+        {
+          "text": "Volume Spike",
+          "confidence": 0.9589
+        },
+        {
+          "text": "on Breakout",
+          "confidence": 0.9617
+        },
+        {
+          "text": "confirms strength",
+          "confidence": 0.9682
+        },
+        {
+          "text": "behind the move",
+          "confidence": 0.9682
+        },
+        {
+          "text": "BULLISH SIGNALS:",
+          "confidence": 0.9607
+        },
+        {
+          "text": "BEARISH SIGNALS:",
+          "confidence": 0.9428
+        },
+        {
+          "text": "Price breaks above POC",
+          "confidence": 0.9622
+        },
+        {
+          "text": "¢ Price fails to break above POC",
+          "confidence": 0.9108
+        },
+        {
+          "text": "Strong volume on breakout",
+          "confidence": 0.9653
+        },
+        {
+          "text": "Low volume on breakout",
+          "confidence": 0.9649
+        },
+        {
+          "text": "Price sustains above POC",
+          "confidence": 0.9621
+        },
+        {
+          "text": "Price gets rejected and falls",
+          "confidence": 0.963
+        },
+        {
+          "text": "back below POC",
+          "confidence": 0.9686
+        },
+        {
+          "text": "Anand J Chaudhari",
+          "confidence": 0.9536
+        },
+        {
+          "text": "SEBI Reg. No: INH000025151",
+          "confidence": 0.9134
+        }
+      ]
+    },
+    {
+      "seconds": 4.19,
+      "frame": "06-0004.19s.jpg",
+      "lines": [
+        {
+          "text": "DAY 195",
+          "confidence": 0.9681
+        },
+        {
+          "text": "VOLUME PROFILE",
+          "confidence": 0.9547
+        },
+        {
+          "text": "— POC",
+          "confidence": 0.9219
+        },
+        {
+          "text": "@ POC BREAKOUT",
+          "confidence": 0.8781
+        },
+        {
+          "text": "SETUP",
+          "confidence": 0.9688
+        },
+        {
+          "text": "Price breaks above",
+          "confidence": 0.9676
+        },
+        {
+          "text": "i",
+          "confidence": 0.5824
+        },
+        {
+          "text": "POC with strong volume",
+          "confidence": 0.9687
+        },
+        {
+          "text": "¢ Sustains above POC",
+          "confidence": 0.8686
+        },
+        {
+          "text": "and moves higher",
+          "confidence": 0.9669
+        },
+        {
+          "text": "=",
+          "confidence": 0.6987
+        },
+        {
+          "text": "poc Breakout",
+          "confidence": 0.9436
+        },
+        {
+          "text": "WHY IT WORKS",
+          "confidence": 0.9618
+        },
+        {
+          "text": "@ Break above POC",
+          "confidence": 0.9587
+        },
+        {
+          "text": "signals shift in",
+          "confidence": 0.9578
+        },
+        {
+          "text": "market control",
+          "confidence": 0.9637
+        },
+        {
+          "text": "¢ High volume",
+          "confidence": 0.898
+        },
+        {
+          "text": "Volume Spike",
+          "confidence": 0.9611
+        },
+        {
+          "text": "on Breakout",
+          "confidence": 0.9606
+        },
+        {
+          "text": "confirms strength",
+          "confidence": 0.9682
+        },
+        {
+          "text": "behind the move",
+          "confidence": 0.9682
+        },
+        {
+          "text": "BULLISH SIGNALS:",
+          "confidence": 0.9607
+        },
+        {
+          "text": "BEARISH SIGNALS:",
+          "confidence": 0.9463
+        },
+        {
+          "text": "Price breaks above POC",
+          "confidence": 0.9622
+        },
+        {
+          "text": "¢ Price fails to break above POC",
+          "confidence": 0.909
+        },
+        {
+          "text": "Strong volume on breakout",
+          "confidence": 0.9653
+        },
+        {
+          "text": "Low volume on breakout",
+          "confidence": 0.964
+        },
+        {
+          "text": "Price sustains above POC",
+          "confidence": 0.9621
+        },
+        {
+          "text": "Price gets rejected and falls",
+          "confidence": 0.963
+        },
+        {
+          "text": "back below POC",
+          "confidence": 0.9686
+        },
+        {
+          "text": "Anand J Chaudhari",
+          "confidence": 0.9568
+        },
+        {
+          "text": "SEBI Reg. No: INH000025151",
+          "confidence": 0.9134
+        }
+      ]
+    },
+    {
+      "seconds": 4.88,
+      "frame": "07-0004.88s.jpg",
+      "lines": [
+        {
+          "text": "DAY 195",
+          "confidence": 0.9681
+        },
+        {
+          "text": "VOLUME PROFILE",
+          "confidence": 0.9614
+        },
+        {
+          "text": "— POC",
+          "confidence": 0.919
+        },
+        {
+          "text": "@ POC BREAKOUT",
+          "confidence": 0.88
+        },
+        {
+          "text": "SETUP",
+          "confidence": 0.9688
+        },
+        {
+          "text": "Price breaks above",
+          "confidence": 0.9676
+        },
+        {
+          "text": "POC with strong volume",
+          "confidence": 0.9683
+        },
+        {
+          "text": "¢ Sustains above POC",
+          "confidence": 0.8686
+        },
+        {
+          "text": "and moves higher",
+          "confidence": 0.9669
+        },
+        {
+          "text": "=",
+          "confidence": 0.6987
+        },
+        {
+          "text": "poc Breakout",
+          "confidence": 0.9433
+        },
+        {
+          "text": "WHY IT WORKS",
+          "confidence": 0.9629
+        },
+        {
+          "text": "Th",
+          "confidence": 0.5581
+        },
+        {
+          "text": "@ Break above POC",
+          "confidence": 0.9588
+        },
+        {
+          "text": "il",
+          "confidence": 0.5925
+        },
+        {
+          "text": "signals shift in",
+          "confidence": 0.9638
+        },
+        {
+          "text": "market control",
+          "confidence": 0.9637
+        },
+        {
+          "text": "¢ High volume",
+          "confidence": 0.898
+        },
+        {
+          "text": "Volume Spike",
+          "confidence": 0.9615
+        },
+        {
+          "text": "on Breakout",
+          "confidence": 0.9599
+        },
+        {
+          "text": "confirms strength",
+          "confidence": 0.9682
+        },
+        {
+          "text": "behind the move",
+          "confidence": 0.9682
+        },
+        {
+          "text": "=",
+          "confidence": 0.6103
+        },
+        {
+          "text": "BULLISH SIGNALS:",
+          "confidence": 0.9602
+        },
+        {
+          "text": "BEARISH SIGNALS:",
+          "confidence": 0.9522
+        },
+        {
+          "text": "Price breaks above POC",
+          "confidence": 0.9622
+        },
+        {
+          "text": "¢ Price fails to break above POC",
+          "confidence": 0.9142
+        },
+        {
+          "text": "Strong volume on breakout",
+          "confidence": 0.9653
+        },
+        {
+          "text": "Low volume on breakout",
+          "confidence": 0.9638
+        },
+        {
+          "text": "Price sustains above POC",
+          "confidence": 0.9621
+        },
+        {
+          "text": "Price gets rejected and falls",
+          "confidence": 0.9518
+        },
+        {
+          "text": "back below POC",
+          "confidence": 0.9686
+        },
+        {
+          "text": "Anand J Chaudhari",
+          "confidence": 0.9532
+        },
+        {
+          "text": "SEBI Reg. No: INH000025151",
+          "confidence": 0.9134
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,727 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 5.64,
+      "frame": "01-0005.64s.jpg",
+      "lines": [
+        {
+          "text": "29,350",
+          "confidence": 0.9658
+        },
+        {
+          "text": "PRICE OVER TIME",
+          "confidence": 0.9636
+        },
+        {
+          "text": "29,325",
+          "confidence": 0.9681
+        },
+        {
+          "text": "29,300",
+          "confidence": 0.9575
+        },
+        {
+          "text": "29,275",
+          "confidence": 0.9599
+        },
+        {
+          "text": "&",
+          "confidence": 0.5976
+        },
+        {
+          "text": "29,250",
+          "confidence": 0.9615
+        },
+        {
+          "text": "|",
+          "confidence": 0.9248
+        },
+        {
+          "text": "the other half",
+          "confidence": 0.9621
+        },
+        {
+          "text": "|",
+          "confidence": 0.9345
+        },
+        {
+          "text": "29,225",
+          "confidence": 0.9636
+        }
+      ]
+    },
+    {
+      "seconds": 11.27,
+      "frame": "02-0011.27s.jpg",
+      "lines": [
+        {
+          "text": "29,350",
+          "confidence": 0.9645
+        },
+        {
+          "text": "PRICE OVER TIME",
+          "confidence": 0.958
+        },
+        {
+          "text": "29,300",
+          "confidence": 0.964
+        },
+        {
+          "text": "29,275",
+          "confidence": 0.9609
+        },
+        {
+          "text": "29,250",
+          "confidence": 0.9628
+        },
+        {
+          "text": "the other half",
+          "confidence": 0.9609
+        },
+        {
+          "text": "29,225",
+          "confidence": 0.968
+        },
+        {
+          "text": "©",
+          "confidence": 0.9377
+        }
+      ]
+    },
+    {
+      "seconds": 16.91,
+      "frame": "03-0016.91s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 22.55,
+      "frame": "04-0022.55s.jpg",
+      "lines": [
+        {
+          "text": "©",
+          "confidence": 0.6363
+        },
+        {
+          "text": "29,350",
+          "confidence": 0.9651
+        },
+        {
+          "text": "PRICE OVER TIME",
+          "confidence": 0.9646
+        },
+        {
+          "text": "VOLUME AT PRICE",
+          "confidence": 0.9568
+        },
+        {
+          "text": "29,325",
+          "confidence": 0.9643
+        },
+        {
+          "text": "29,300",
+          "confidence": 0.9695
+        },
+        {
+          "text": "ee",
+          "confidence": 0.8732
+        },
+        {
+          "text": "29,289",
+          "confidence": 0.9582
+        },
+        {
+          "text": "|",
+          "confidence": 0.9421
+        },
+        {
+          "text": "29,275",
+          "confidence": 0.9599
+        },
+        {
+          "text": "29,250",
+          "confidence": 0.9642
+        },
+        {
+          "text": "|",
+          "confidence": 0.9001
+        },
+        {
+          "text": "|",
+          "confidence": 0.9374
+        },
+        {
+          "text": "29,225",
+          "confidence": 0.9656
+        }
+      ]
+    },
+    {
+      "seconds": 28.19,
+      "frame": "05-0028.19s.jpg",
+      "lines": [
+        {
+          "text": "O%",
+          "confidence": 0.7897
+        },
+        {
+          "text": "29,350",
+          "confidence": 0.9666
+        },
+        {
+          "text": "PRICE OVER TIME",
+          "confidence": 0.9491
+        },
+        {
+          "text": "VOLUME AT PRICE",
+          "confidence": 0.9577
+        },
+        {
+          "text": "31%",
+          "confidence": 0.9492
+        },
+        {
+          "text": "29,325",
+          "confidence": 0.9642
+        },
+        {
+          "text": "of the day's volume",
+          "confidence": 0.9631
+        },
+        {
+          "text": "29,300",
+          "confidence": 0.9682
+        },
+        {
+          "text": "|",
+          "confidence": 0.5966
+        },
+        {
+          "text": "=== = POC 29,289",
+          "confidence": 0.8108
+        },
+        {
+          "text": "=",
+          "confidence": 0.665
+        },
+        {
+          "text": "29,275",
+          "confidence": 0.9626
+        },
+        {
+          "text": "29,250",
+          "confidence": 0.9639
+        },
+        {
+          "text": "29,225",
+          "confidence": 0.9687
+        }
+      ]
+    },
+    {
+      "seconds": 33.82,
+      "frame": "06-0033.82s.jpg",
+      "lines": [
+        {
+          "text": "Ot",
+          "confidence": 0.8829
+        },
+        {
+          "text": "29,350",
+          "confidence": 0.9636
+        },
+        {
+          "text": "PRICE OVER TIME",
+          "confidence": 0.9462
+        },
+        {
+          "text": "VOLUME AT PRICE",
+          "confidence": 0.9595
+        },
+        {
+          "text": "70%",
+          "confidence": 0.9016
+        },
+        {
+          "text": "29,325",
+          "confidence": 0.9617
+        },
+        {
+          "text": "of the day's volume",
+          "confidence": 0.9628
+        },
+        {
+          "text": "29,300 ——",
+          "confidence": 0.8627
+        },
+        {
+          "text": "VAH 29,300",
+          "confidence": 0.6778
+        },
+        {
+          "text": "—",
+          "confidence": 0.5762
+        },
+        {
+          "text": "eos",
+          "confidence": 0.605
+        },
+        {
+          "text": "— POC 29,289",
+          "confidence": 0.8667
+        },
+        {
+          "text": "|",
+          "confidence": 0.7227
+        },
+        {
+          "text": "VAL 29,278",
+          "confidence": 0.9646
+        },
+        {
+          "text": "29,275",
+          "confidence": 0.9644
+        },
+        {
+          "text": "29,250",
+          "confidence": 0.9662
+        },
+        {
+          "text": "|",
+          "confidence": 0.9094
+        },
+        {
+          "text": "29,225",
+          "confidence": 0.9679
+        },
+        {
+          "text": "|",
+          "confidence": 0.9207
+        }
+      ]
+    },
+    {
+      "seconds": 39.46,
+      "frame": "07-0039.46s.jpg",
+      "lines": [
+        {
+          "text": "pushe",
+          "confidence": 0.8623
+        },
+        {
+          "text": "29,350",
+          "confidence": 0.9647
+        },
+        {
+          "text": "PRICE OVER TIME",
+          "confidence": 0.9462
+        },
+        {
+          "text": "VOLUME AT PRICE",
+          "confidence": 0.9405
+        },
+        {
+          "text": "29,325",
+          "confidence": 0.9636
+        },
+        {
+          "text": "29,300 ——",
+          "confidence": 0.8203
+        },
+        {
+          "text": "VAH 29,300",
+          "confidence": 0.688
+        },
+        {
+          "text": "— POC 29,289",
+          "confidence": 0.9031
+        },
+        {
+          "text": "|",
+          "confidence": 0.6337
+        },
+        {
+          "text": "VAL 29,278",
+          "confidence": 0.9654
+        },
+        {
+          "text": "29,275 =",
+          "confidence": 0.9424
+        },
+        {
+          "text": "29,250",
+          "confidence": 0.9652
+        },
+        {
+          "text": "29,225",
+          "confidence": 0.967
+        }
+      ]
+    },
+    {
+      "seconds": 45.1,
+      "frame": "08-0045.10s.jpg",
+      "lines": [
+        {
+          "text": "29,350",
+          "confidence": 0.9655
+        },
+        {
+          "text": "PRICE OVER TIME",
+          "confidence": 0.9577
+        },
+        {
+          "text": "VOLUME AT PRICE",
+          "confidence": 0.9392
+        },
+        {
+          "text": "back toward old value",
+          "confidence": 0.9643
+        },
+        {
+          "text": "REJECTED",
+          "confidence": 0.9192
+        },
+        {
+          "text": "29,325",
+          "confidence": 0.9655
+        },
+        {
+          "text": "LOW",
+          "confidence": 0.9589
+        },
+        {
+          "text": "VOLUME",
+          "confidence": 0.9622
+        },
+        {
+          "text": "29,300 ——",
+          "confidence": 0.833
+        },
+        {
+          "text": "VAH",
+          "confidence": 0.5695
+        },
+        {
+          "text": "=",
+          "confidence": 0.6792
+        },
+        {
+          "text": "— POC 29,289",
+          "confidence": 0.8764
+        },
+        {
+          "text": "|",
+          "confidence": 0.688
+        },
+        {
+          "text": "—",
+          "confidence": 0.6262
+        },
+        {
+          "text": "VAL 29,278",
+          "confidence": 0.9651
+        },
+        {
+          "text": "29,275 =",
+          "confidence": 0.964
+        },
+        {
+          "text": "29,250",
+          "confidence": 0.962
+        },
+        {
+          "text": "29,225",
+          "confidence": 0.9681
+        }
+      ]
+    },
+    {
+      "seconds": 50.73,
+      "frame": "09-0050.73s.jpg",
+      "lines": [
+        {
+          "text": "“3",
+          "confidence": 0.7548
+        },
+        {
+          "text": "a",
+          "confidence": 0.7705
+        },
+        {
+          "text": "29,350",
+          "confidence": 0.9649
+        },
+        {
+          "text": "PRICE OVER TIME",
+          "confidence": 0.9572
+        },
+        {
+          "text": "VOLUME AT PRICE",
+          "confidence": 0.9379
+        },
+        {
+          "text": "29,325",
+          "confidence": 0.9637
+        },
+        {
+          "text": "DEVELOPING",
+          "confidence": 0.965
+        },
+        {
+          "text": "VALUE",
+          "confidence": 0.9673
+        },
+        {
+          "text": "|",
+          "confidence": 0.9066
+        },
+        {
+          "text": "29,300 ——",
+          "confidence": 0.8481
+        },
+        {
+          "text": "=",
+          "confidence": 0.5714
+        },
+        {
+          "text": "— POC 29,289",
+          "confidence": 0.9079
+        },
+        {
+          "text": "=",
+          "confidence": 0.92
+        },
+        {
+          "text": "|",
+          "confidence": 0.7138
+        },
+        {
+          "text": "—",
+          "confidence": 0.5641
+        },
+        {
+          "text": "VAL 29,278",
+          "confidence": 0.9642
+        },
+        {
+          "text": "29,250",
+          "confidence": 0.9621
+        },
+        {
+          "text": "29,225",
+          "confidence": 0.9676
+        }
+      ]
+    },
+    {
+      "seconds": 56.37,
+      "frame": "10-0056.37s.jpg",
+      "lines": [
+        {
+          "text": "ad",
+          "confidence": 0.5559
+        },
+        {
+          "text": "29,350",
+          "confidence": 0.9658
+        },
+        {
+          "text": "PRICE OVER TIME",
+          "confidence": 0.9592
+        },
+        {
+          "text": "VOLUME AT PRICE",
+          "confidence": 0.9578
+        },
+        {
+          "text": "— >",
+          "confidence": 0.5597
+        },
+        {
+          "text": "DEVELOPING",
+          "confidence": 0.967
+        },
+        {
+          "text": "VALUE",
+          "confidence": 0.9597
+        },
+        {
+          "text": "29,325 above old value |",
+          "confidence": 0.9264
+        },
+        {
+          "text": "= NEW LEVELS",
+          "confidence": 0.9594
+        },
+        {
+          "text": "29,300 ——",
+          "confidence": 0.788
+        },
+        {
+          "text": "POC 29,289",
+          "confidence": 0.9639
+        },
+        {
+          "text": "|",
+          "confidence": 0.713
+        },
+        {
+          "text": "=",
+          "confidence": 0.9031
+        },
+        {
+          "text": "-",
+          "confidence": 0.7939
+        },
+        {
+          "text": "=",
+          "confidence": 0.8943
+        },
+        {
+          "text": "VAL 29,278",
+          "confidence": 0.9653
+        },
+        {
+          "text": "29,275 =",
+          "confidence": 0.8404
+        },
+        {
+          "text": "29,250",
+          "confidence": 0.9641
+        },
+        {
+          "text": "29,225",
+          "confidence": 0.9662
+        }
+      ]
+    },
+    {
+      "seconds": 62.01,
+      "frame": "11-0062.01s.jpg",
+      "lines": [
+        {
+          "text": "@ CAN",
+          "confidence": 0.8615
+        },
+        {
+          "text": "CAN'T",
+          "confidence": 0.9625
+        },
+        {
+          "text": "Show where",
+          "confidence": 0.966
+        },
+        {
+          "text": "trading",
+          "confidence": 0.9629
+        },
+        {
+          "text": "happened",
+          "confidence": 0.9643
+        },
+        {
+          "text": "Mark levels",
+          "confidence": 0.9469
+        },
+        {
+          "text": "worth watching",
+          "confidence": 0.9644
+        }
+      ]
+    },
+    {
+      "seconds": 67.65,
+      "frame": "12-0067.65s.jpg",
+      "lines": [
+        {
+          "text": "“",
+          "confidence": 0.7135
+        },
+        {
+          "text": "@ CAN",
+          "confidence": 0.8092
+        },
+        {
+          "text": "© CAN'T",
+          "confidence": 0.7924
+        },
+        {
+          "text": "Show where",
+          "confidence": 0.9651
+        },
+        {
+          "text": "Predict",
+          "confidence": 0.9634
+        },
+        {
+          "text": "trading",
+          "confidence": 0.9613
+        },
+        {
+          "text": "direction",
+          "confidence": 0.959
+        },
+        {
+          "text": "happened",
+          "confidence": 0.9654
+        },
+        {
+          "text": "Mark levels",
+          "confidence": 0.9554
+        },
+        {
+          "text": "4 Promise price",
+          "confidence": 0.7497
+        },
+        {
+          "text": "worth watching",
+          "confidence": 0.9665
+        },
+        {
+          "text": "Z",
+          "confidence": 0.6498
+        },
+        {
+          "text": "returns to value",
+          "confidence": 0.9498
+        },
+        {
+          "text": "Give you targets",
+          "confidence": 0.967
+        },
+        {
+          "text": "to plan around",
+          "confidence": 0.9578
+        }
+      ]
+    },
+    {
+      "seconds": 73.28,
+      "frame": "13-0073.28s.jpg",
+      "lines": [
+        {
+          "text": "NEXT",
+          "confidence": 0.9676
+        },
+        {
+          "text": "LOW VOLUME AREAS",
+          "confidence": 0.9639
+        },
+        {
+          "text": "where price tends to move fast",
+          "confidence": 0.9652
+        },
+        {
+          "text": "Follow for part 2",
+          "confidence": 0.9638
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "OO",
+          "confidence": 0.673
+        },
+        {
+          "text": "Indicators ~",
+          "confidence": 0.7318
+        },
+        {
+          "text": "00",
+          "confidence": 0.7908
+        },
+        {
+          "text": "Best indicator for intraday....",
+          "confidence": 0.9439
+        },
+        {
+          "text": "-",
+          "confidence": 0.6639
+        }
+      ]
+    },
+    {
+      "seconds": 2.42,
+      "frame": "01-0002.42s.jpg",
+      "lines": [
+        {
+          "text": "Indicators, Metrics & Str:",
+          "confidence": 0.9089
+        },
+        {
+          "text": "Multi Kel",
+          "confidence": 0.9401
+        },
+        {
+          "text": "Best indicator for intraday.",
+          "confidence": 0.9646
+        },
+        {
+          "text": "O",
+          "confidence": 0.7923
+        },
+        {
+          "text": "My scripts",
+          "confidence": 0.9632
+        },
+        {
+          "text": "S|",
+          "confidence": 0.6496
+        },
+        {
+          "text": "Technicals",
+          "confidence": 0.9484
+        },
+        {
+          "text": "KI",
+          "confidence": 0.8422
+        },
+        {
+          "text": "dH] Financials",
+          "confidence": 0.7421
+        },
+        {
+          "text": "[.] Community Scripts",
+          "confidence": 0.8766
+        },
+        {
+          "text": "Ke",
+          "confidence": 0.5965
+        },
+        {
+          "text": "Invite-only scripts",
+          "confidence": 0.8461
+        }
+      ]
+    },
+    {
+      "seconds": 4.84,
+      "frame": "02-0004.84s.jpg",
+      "lines": [
+        {
+          "text": "strategies",
+          "confidence": 0.9243
+        },
+        {
+          "text": "Best indicator for",
+          "confidence": 0.9621
+        },
+        {
+          "text": "Multi Kernel {ChartPrime]",
+          "confidence": 0.8194
+        }
+      ]
+    },
+    {
+      "seconds": 7.26,
+      "frame": "03-0007.26s.jpg",
+      "lines": [
+        {
+          "text": "Best ind",
+          "confidence": 0.9504
+        },
+        {
+          "text": "day",
+          "confidence": 0.9388
+        },
+        {
+          "text": ":",
+          "confidence": 0.6264
+        },
+        {
+          "text": "FREE",
+          "confidence": 0.9237
+        }
+      ]
+    },
+    {
+      "seconds": 9.69,
+      "frame": "04-0009.69s.jpg",
+      "lines": [
+        {
+          "text": "Best indicator for",
+          "confidence": 0.9585
+        },
+        {
+          "text": "— —",
+          "confidence": 0.6961
+        }
+      ]
+    },
+    {
+      "seconds": 12.11,
+      "frame": "05-0012.11s.jpg",
+      "lines": [
+        {
+          "text": "Best indicator for intraday....",
+          "confidence": 0.942
+        }
+      ]
+    },
+    {
+      "seconds": 14.53,
+      "frame": "06-0014.53s.jpg",
+      "lines": [
+        {
+          "text": "| Multi Kernel Regression",
+          "confidence": 0.9469
+        },
+        {
+          "text": "| Inputs",
+          "confidence": 0.9557
+        },
+        {
+          "text": "Style",
+          "confidence": 0.9682
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9697
+        },
+        {
+          "text": "| Repaint",
+          "confidence": 0.8631
+        },
+        {
+          "text": "Kernel Select",
+          "confidence": 0.9461
+        },
+        {
+          "text": "Gaussian",
+          "confidence": 0.9673
+        },
+        {
+          "text": "Ww",
+          "confidence": 0.6371
+        },
+        {
+          "text": "Bandwidth",
+          "confidence": 0.9624
+        },
+        {
+          "text": "25",
+          "confidence": 0.9698
+        },
+        {
+          "text": "Source",
+          "confidence": 0.9656
+        },
+        {
+          "text": "Best indicator for intraday....",
+          "confidence": 0.944
+        },
+        {
+          "text": "Deviation 2",
+          "confidence": 0.9438
+        },
+        {
+          "text": "Line Style",
+          "confidence": 0.9643
+        },
+        {
+          "text": "Solid",
+          "confidence": 0.9648
+        },
+        {
+          "text": "Labels",
+          "confidence": 0.9696
+        },
+        {
+          "text": "Normal",
+          "confidence": 0.9588
+        },
+        {
+          "text": "Colors",
+          "confidence": 0.9647
+        }
+      ]
+    },
+    {
+      "seconds": 16.95,
+      "frame": "07-0016.95s.jpg",
+      "lines": [
+        {
+          "text": "Bes",
+          "confidence": 0.9684
+        },
+        {
+          "text": "be",
+          "confidence": 0.6822
+        },
+        {
+          "text": "trad",
+          "confidence": 0.9678
+        }
+      ]
+    }
+  ]
+}

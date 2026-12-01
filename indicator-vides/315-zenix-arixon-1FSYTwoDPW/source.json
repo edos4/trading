@@ -1,0 +1,24 @@
+{
+  "index": 315,
+  "creator": "Zenix Arixon",
+  "url": "https://www.facebook.com/share/r/1FSYTwoDPW/",
+  "group": "9:10 AM (18)",
+  "directory": "315-zenix-arixon-1FSYTwoDPW",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:16:04.001533+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 850542,
+    "sha256": "9410bc340b6bba01b1f1f12b8e7fcc257fa7867833ba7b743658627882bfe366",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:16:07.229774+00:00"
+  },
+  "title": "75K views · 696 reactions | 🚨 Rising Wedge Pattern — BIG Breakdown Coming? 📉⚠️ Don’t Ignore This Setup! #RisingWedge #TradingPattern #ChartPattern #TechnicalAnalysis #tradingtips #PriceAction | Zenix Arixon",
+  "video_id": "950714447321404",
+  "duration": 14.845,
+  "resolved_url": "https://m.facebook.com/watch/?v=950714447321404&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.320403+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

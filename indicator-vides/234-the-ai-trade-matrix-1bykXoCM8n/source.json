@@ -1,0 +1,24 @@
+{
+  "index": 234,
+  "creator": "The AI Trade Matrix",
+  "url": "https://www.facebook.com/share/r/1bykXoCM8n/",
+  "group": "9:06 AM (17)",
+  "directory": "234-the-ai-trade-matrix-1bykXoCM8n",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:12:40.390918+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 160373,
+    "sha256": "7f7d5ed7596567525640820c00fcd1da2740d0a9f8b6cf218947d14589292ab3",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:12:44.681165+00:00"
+  },
+  "title": "2.9K views · 48 reactions | Master Order Block Sweeps for High-Probability Shorts ​https://t.me/+56rsrXHEgfRiOGY8 ​#ForexTrading #OrderBlock #PriceAction #SmartMoneyConcepts #TechnicalAnalysis | The AI Trade Matrix",
+  "video_id": "1426493532890516",
+  "duration": 5.038,
+  "resolved_url": "https://m.facebook.com/watch/?v=1426493532890516&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.298813+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

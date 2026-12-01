@@ -1,0 +1,1830 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T12:57:37.790458+00:00",
+  "language": "en",
+  "language_probability": 0.9985775947570801,
+  "duration": 898.72975,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.76,
+      "text": "If you've ever looked at a price chart and felt lost not knowing whether the market is",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.025
+    },
+    {
+      "start": 3.76,
+      "end": 7.12,
+      "text": "about to trend, reverse, or range, then this video is for you.",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.025
+    },
+    {
+      "start": 7.12,
+      "end": 10.64,
+      "text": "Understanding market structure is the foundation of profitable trading.",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.025
+    },
+    {
+      "start": 10.64,
+      "end": 14.16,
+      "text": "It's what separates winning traders from those who constantly get stopped out.",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.025
+    },
+    {
+      "start": 14.88,
+      "end": 18.64,
+      "text": "In this video, I'm going to teach you three powerful methods to read market",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.025
+    },
+    {
+      "start": 18.64,
+      "end": 23.2,
+      "text": "structure like smart money, so you can stop guessing and start trading with confidence.",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.025
+    },
+    {
+      "start": 23.84,
+      "end": 27.76,
+      "text": "If that sounds valuable to you, make sure to hit the like button to support the channel",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.025
+    },
+    {
+      "start": 27.76,
+      "end": 31.68,
+      "text": "and subscribe so you don't miss future videos that will take your trading to the next level.",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.084
+    },
+    {
+      "start": 31.68,
+      "end": 35.92,
+      "text": "Now, let's dive in. When you look at a price chart, the first thing you'll notice is that",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.084
+    },
+    {
+      "start": 35.92,
+      "end": 40.88,
+      "text": "price isn't just moving randomly. It follows a structure. To read market structure there are",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.084
+    },
+    {
+      "start": 40.88,
+      "end": 44.16,
+      "text": "different theories and in this video we'll cover some of the most important ones.",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.084
+    },
+    {
+      "start": 44.8,
+      "end": 48.88,
+      "text": "Let's start with the first one. According to Dow theory, the market can only move in",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.084
+    },
+    {
+      "start": 48.88,
+      "end": 54.48,
+      "text": "three ways, uptrend, downtrend, and sideways. Let's break these down in a way that actually",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.084
+    },
+    {
+      "start": 54.48,
+      "end": 56.8,
+      "text": "make sense to you as a trader.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.189
+    },
+    {
+      "start": 56.8,
+      "end": 60.84,
+      "text": "An uptrend is when price keeps making higher highs and higher lows.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.189
+    },
+    {
+      "start": 60.84,
+      "end": 62.96,
+      "text": "Think of it like climbing a staircase.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.189
+    },
+    {
+      "start": 62.96,
+      "end": 66.9,
+      "text": "Each step higher shows that buyers are in control, pushing the market up.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.189
+    },
+    {
+      "start": 66.9,
+      "end": 68.88,
+      "text": "The logic behind this is simple.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.189
+    },
+    {
+      "start": 68.88,
+      "end": 71.12,
+      "text": "Demand outweighs supply.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.189
+    },
+    {
+      "start": 71.12,
+      "end": 74.64,
+      "text": "Buyers are willing to pay higher prices, and sellers aren't strong enough to stop",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.189
+    },
+    {
+      "start": 74.64,
+      "end": 75.64,
+      "text": "them.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.189
+    },
+    {
+      "start": 75.64,
+      "end": 78.36,
+      "text": "In an uptrend, price moves in two phases.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.189
+    },
+    {
+      "start": 78.36,
+      "end": 81.64,
+      "text": "First we have the impulsive move, where buyers push the market higher, creating",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.189
+    },
+    {
+      "start": 81.64,
+      "end": 83.56,
+      "text": "a strong upward movement.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.189
+    },
+    {
+      "start": 83.56,
+      "end": 87.68,
+      "text": "Then comes the retracement move, a temporary pullback as traders take profits before the",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.211
+    },
+    {
+      "start": 87.68,
+      "end": 88.84,
+      "text": "next leg up.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.211
+    },
+    {
+      "start": 88.84,
+      "end": 92.64,
+      "text": "A downtrend is just the opposite, it's like walking down an escalator that's going",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.211
+    },
+    {
+      "start": 92.64,
+      "end": 94.72,
+      "text": "faster than you expected.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.211
+    },
+    {
+      "start": 94.72,
+      "end": 99.08,
+      "text": "Price keeps making lower highs and lower lows, meaning sellers are stronger than buyers.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.211
+    },
+    {
+      "start": 99.08,
+      "end": 103.0,
+      "text": "A downtrend follows the same structure as an uptrend, but in reverse.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.211
+    },
+    {
+      "start": 103.0,
+      "end": 105.84,
+      "text": "It consists of two key movements.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.211
+    },
+    {
+      "start": 105.84,
+      "end": 109.08,
+      "text": "Impulsive move, a strong drop where sellers dominate.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.211
+    },
+    {
+      "start": 109.08,
+      "end": 113.36,
+      "text": "Retracement move, a temporary pullback before price continues lower.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.211
+    },
+    {
+      "start": 113.36,
+      "end": 115.82,
+      "text": "Now here's where most traders make mistakes.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.095
+    },
+    {
+      "start": 115.82,
+      "end": 117.42,
+      "text": "The sideways market.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.095
+    },
+    {
+      "start": 117.42,
+      "end": 121.86,
+      "text": "It's the phase where price moves between flat highs and flat lows, meaning buyers and sellers",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.095
+    },
+    {
+      "start": 121.86,
+      "end": 123.26,
+      "text": "are evenly matched.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.095
+    },
+    {
+      "start": 123.26,
+      "end": 128.22,
+      "text": "This is the waiting game phase, where the market is gathering energy for the next big move.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.095
+    },
+    {
+      "start": 128.22,
+      "end": 129.86,
+      "text": "Think of it like a tug of war.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.095
+    },
+    {
+      "start": 129.86,
+      "end": 133.46,
+      "text": "Buyers pull, then sellers pull, but neither side wins.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.095
+    },
+    {
+      "start": 133.46,
+      "end": 137.62,
+      "text": "The key to trading a sideways market isn't chasing breakouts too early.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.095
+    },
+    {
+      "start": 137.62,
+      "end": 141.22,
+      "text": "It's waiting for confirmation of which side takes control.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.095
+    },
+    {
+      "start": 141.22,
+      "end": 146.34,
+      "text": "Now that you understand the three market movements, uptrend, downtrend and range, there's a simple",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 146.34,
+      "end": 149.62,
+      "text": "checklist you should go through every time you open your chart.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 149.62,
+      "end": 151.94,
+      "text": "Ask yourself, is the market trending up?",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 151.94,
+      "end": 153.66,
+      "text": "Is the market trending down?",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 153.66,
+      "end": 155.42,
+      "text": "Is the market ranging?",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 155.42,
+      "end": 156.58,
+      "text": "This is your foundation.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 156.58,
+      "end": 160.18,
+      "text": "If you get this wrong, every trade decision that follows will be based on the wrong",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 160.18,
+      "end": 161.82,
+      "text": "context.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 161.82,
+      "end": 162.82,
+      "text": "Let's look at an example.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 162.82,
+      "end": 164.94,
+      "text": "As you can see here, the market is trending up.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 164.94,
+      "end": 169.72,
+      "text": "So the next question is, is price in an impulsive move or a retracement move?",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 169.72,
+      "end": 173.34,
+      "text": "This question is critical because if you know the answer, you make money.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.136
+    },
+    {
+      "start": 173.34,
+      "end": 176.06,
+      "text": "As you can see, the market is in a retracement move.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.136
+    },
+    {
+      "start": 176.06,
+      "end": 177.66,
+      "text": "That means you won't buy yet.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.136
+    },
+    {
+      "start": 177.66,
+      "end": 181.86,
+      "text": "You know buyers have already taken profits and price is temporarily pulling back.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.136
+    },
+    {
+      "start": 181.86,
+      "end": 191.88,
+      "text": "Instead, you wait for the retracement to end before looking for an entry.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.136
+    },
+    {
+      "start": 191.88,
+      "end": 194.16,
+      "text": "Now, let's look at another example.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.136
+    },
+    {
+      "start": 194.16,
+      "end": 196.24,
+      "text": "This time, the market is trending down.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.136
+    },
+    {
+      "start": 196.24,
+      "end": 201.48,
+      "text": "So the first question to ask is, is price in an impulsive move or a retracement move?",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.136
+    },
+    {
+      "start": 201.48,
+      "end": 204.7,
+      "text": "As you can see, the market is already in an impulsive move.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.136
+    },
+    {
+      "start": 204.7,
+      "end": 208.78,
+      "text": "That means a retracement move can happen if sellers decide to take profits and exit",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.07
+    },
+    {
+      "start": 208.78,
+      "end": 215.57,
+      "text": "the market.",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.07
+    },
+    {
+      "start": 215.57,
+      "end": 218.97,
+      "text": "Understanding whether the market is in an uptrend or a downtrend helps you decide what",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.07
+    },
+    {
+      "start": 218.97,
+      "end": 222.21,
+      "text": "type of trade to take, whether to buy or sell.",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.07
+    },
+    {
+      "start": 222.21,
+      "end": 226.33,
+      "text": "But more importantly, if you can answer the question, is the market making an impulsive",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.07
+    },
+    {
+      "start": 226.33,
+      "end": 228.37,
+      "text": "move or a retracement move?",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.07
+    },
+    {
+      "start": 228.37,
+      "end": 230.77,
+      "text": "This will help you decide when to enter.",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.07
+    },
+    {
+      "start": 230.77,
+      "end": 234.89,
+      "text": "And that brings us to the next key concept, how to identify the beginning of an impulsive",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.07
+    },
+    {
+      "start": 234.89,
+      "end": 237.01,
+      "text": "move and the end of a retracement move.",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.07
+    },
+    {
+      "start": 237.01,
+      "end": 240.07,
+      "text": "To do that, we need to understand support and resistance.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 240.07,
+      "end": 241.51,
+      "text": "Let's break it down next.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 241.51,
+      "end": 245.67,
+      "text": "Support is a price level where demand is strong enough to prevent price from falling further.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 245.67,
+      "end": 248.95,
+      "text": "It's where buyers step in and push the market higher.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 248.95,
+      "end": 252.19,
+      "text": "Resistance is a price level where selling pressure is strong enough to stop price",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 252.19,
+      "end": 253.19,
+      "text": "from rising.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 253.19,
+      "end": 256.11,
+      "text": "It's where sellers enter and push the market lower.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 256.11,
+      "end": 260.27,
+      "text": "These levels help us identify the end of an impulsive move and the beginning of",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 260.27,
+      "end": 261.91,
+      "text": "a retracement move.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 261.91,
+      "end": 264.11,
+      "text": "Now, let me give you an example.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 264.11,
+      "end": 267.63,
+      "text": "The market is in an uptrend, forming higher highs and higher lows.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 267.63,
+      "end": 271.91,
+      "text": "As price moves higher, it eventually reaches a resistance level, a zone where sellers",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 271.91,
+      "end": 273.35,
+      "text": "start stepping in.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 273.35,
+      "end": 277.29,
+      "text": "At this point, traders who bought earlier begin to take profits and new sellers enter",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 277.29,
+      "end": 279.31,
+      "text": "anticipating a reversal.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 279.31,
+      "end": 282.55,
+      "text": "At resistance, the market starts showing signs of weakness.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 282.55,
+      "end": 286.11,
+      "text": "Price slows down, candlestick wicks form, indicating rejection.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 286.11,
+      "end": 289.95,
+      "text": "This signals that the impulsive move may be ending and a retracement move is likely",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 289.95,
+      "end": 291.25,
+      "text": "to begin.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 291.25,
+      "end": 295.45,
+      "text": "Once price starts pulling back, we now focus on identifying where the retracement might",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 295.45,
+      "end": 296.45,
+      "text": "end.",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 296.45,
+      "end": 300.65,
+      "text": "A logical area is a previous resistance level that now acts as support.",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 300.65,
+      "end": 304.99,
+      "text": "At support, buyers step back in and the next impulsive move begins.",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 304.99,
+      "end": 310.01,
+      "text": "This is where traders look for buying opportunities to rejoin the trend.",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 310.01,
+      "end": 311.77,
+      "text": "Look at another chart example.",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 311.77,
+      "end": 316.03,
+      "text": "The market is now in a downtrend, forming lower highs and lower lows.",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 316.03,
+      "end": 320.17,
+      "text": "As price moves lower, it eventually reaches a support level where some sellers take",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 320.17,
+      "end": 323.53,
+      "text": "profits and buyers attempt to push price higher.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.099
+    },
+    {
+      "start": 323.53,
+      "end": 328.05,
+      "text": "At support, the market starts showing signs of temporary relief, price slows down, bullish",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.099
+    },
+    {
+      "start": 328.05,
+      "end": 332.95,
+      "text": "rejection wicks appear, this suggests that the impulsive move may be ending, and a retracement",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.099
+    },
+    {
+      "start": 332.95,
+      "end": 334.97,
+      "text": "move is about to begin.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.099
+    },
+    {
+      "start": 334.97,
+      "end": 339.51,
+      "text": "As price retraces higher, we look for the next resistance level, a previous support",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.099
+    },
+    {
+      "start": 339.51,
+      "end": 341.93,
+      "text": "level that may now act as resistance.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.099
+    },
+    {
+      "start": 341.93,
+      "end": 346.49,
+      "text": "Once price reaches this resistance level, it breaks above but then closes back below,",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.099
+    },
+    {
+      "start": 346.49,
+      "end": 348.37,
+      "text": "forming a clear liquidity sweep.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.099
+    },
+    {
+      "start": 348.37,
+      "end": 352.29,
+      "text": "This liquidity sweep signals the end of the retracement and the start of a new impulsive",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.047
+    },
+    {
+      "start": 352.29,
+      "end": 353.65,
+      "text": "move.",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.047
+    },
+    {
+      "start": 353.65,
+      "end": 357.73,
+      "text": "When the market is about to stop trending, it sends us a message in the form of chart",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.047
+    },
+    {
+      "start": 357.73,
+      "end": 358.73,
+      "text": "patterns.",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.047
+    },
+    {
+      "start": 358.73,
+      "end": 362.61,
+      "text": "These patterns are created by shifts in buying and selling pressure, and if you can recognize",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.047
+    },
+    {
+      "start": 362.61,
+      "end": 366.37,
+      "text": "them early, you can anticipate trend reversals before they happen.",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.047
+    },
+    {
+      "start": 366.37,
+      "end": 372.45,
+      "text": "The four main reversal patterns will cover are double top, head and shoulders, triple",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.047
+    },
+    {
+      "start": 372.45,
+      "end": 376.37,
+      "text": "top, double bottom, and triple bottom.",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.047
+    },
+    {
+      "start": 376.37,
+      "end": 380.45,
+      "text": "Let's start with an uptrend that reverses into a downtrend with a double-top pattern.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.056
+    },
+    {
+      "start": 380.45,
+      "end": 384.29,
+      "text": "The market is in a strong uptrend, forming higher highs and higher lows.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.056
+    },
+    {
+      "start": 384.29,
+      "end": 388.91,
+      "text": "Buyers are in control, and impulsive moves are stronger than retracement moves.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.056
+    },
+    {
+      "start": 388.91,
+      "end": 393.01,
+      "text": "Price makes a new high, then retraces, finding support at a higher low.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.056
+    },
+    {
+      "start": 393.01,
+      "end": 395.61,
+      "text": "Buyers step back in and push price up again.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.056
+    },
+    {
+      "start": 395.61,
+      "end": 399.33,
+      "text": "Instead of breaking above the previous high, price reaches the same resistance level",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.056
+    },
+    {
+      "start": 399.33,
+      "end": 401.09,
+      "text": "but fails to go higher.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.056
+    },
+    {
+      "start": 401.09,
+      "end": 403.85,
+      "text": "This creates the second peak of the double-top pattern.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.056
+    },
+    {
+      "start": 403.85,
+      "end": 409.15,
+      "text": "The fact that price fails to make a new high tells us, buyers are losing strength, sellers",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.047
+    },
+    {
+      "start": 409.15,
+      "end": 415.49,
+      "text": "are stepping in earlier, the uptrend is weakening, when price breaks below the previous low,",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.047
+    },
+    {
+      "start": 415.49,
+      "end": 419.49,
+      "text": "the double top is confirmed, signalling a potential downtrend.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.047
+    },
+    {
+      "start": 419.49,
+      "end": 421.91,
+      "text": "What this tells us about market structure.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.047
+    },
+    {
+      "start": 421.91,
+      "end": 425.05,
+      "text": "The market was trending up, but buyers failed twice to push higher.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.047
+    },
+    {
+      "start": 425.05,
+      "end": 429.13,
+      "text": "This shift in power marks the transition from an uptrend to a downtrend.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.047
+    },
+    {
+      "start": 429.13,
+      "end": 430.53,
+      "text": "Look at another chart example.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.047
+    },
+    {
+      "start": 430.53,
+      "end": 435.27,
+      "text": "The market is in a steady uptrend making higher highs and higher loads, buyers are in control",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 435.27,
+      "end": 440.81,
+      "text": "and every pullback is being bought up, price moves up, forms a high, then retraces, finding",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 440.81,
+      "end": 442.15,
+      "text": "support.",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 442.15,
+      "end": 445.09,
+      "text": "The market pushes higher forming a new higher high.",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 445.09,
+      "end": 449.29,
+      "text": "But here's the problem, this breakout lacks strong momentum, selling pressure kicks in",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 449.29,
+      "end": 452.75,
+      "text": "aggressively causing a deeper retracement.",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 452.75,
+      "end": 456.49,
+      "text": "The market attempts to push higher again but this time it struggles to break past",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 456.49,
+      "end": 458.05,
+      "text": "the previous high.",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 458.05,
+      "end": 461.93,
+      "text": "That price stalls near the level of the left shoulder, forming the right shoulder.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 461.93,
+      "end": 465.93,
+      "text": "When price finally drops below the neckline, selling pressure takes over, confirming the",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 465.93,
+      "end": 466.93,
+      "text": "reversal.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 466.93,
+      "end": 471.33,
+      "text": "A head and shoulders pattern shows that the market was trending up, but each push higher",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 471.33,
+      "end": 473.13,
+      "text": "was weaker than the last.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 473.13,
+      "end": 476.77,
+      "text": "The right shoulder confirms that sellers have taken control, marking the beginning",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 476.77,
+      "end": 478.37,
+      "text": "of a downtrend.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 478.37,
+      "end": 479.97,
+      "text": "Look at another chart example.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 479.97,
+      "end": 484.25,
+      "text": "The market is trending up, forming higher highs and higher lows, price reaches",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 484.25,
+      "end": 488.87,
+      "text": "a resistance level, retraces, then tests the resistance again.",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.076
+    },
+    {
+      "start": 488.87,
+      "end": 493.55,
+      "text": "Buyers push price up a third time, but once again they fail to break above resistance.",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.076
+    },
+    {
+      "start": 493.55,
+      "end": 496.87,
+      "text": "Price drops below the neckline, confirming the reversal.",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.076
+    },
+    {
+      "start": 496.87,
+      "end": 501.91,
+      "text": "The triple top pattern shows buyers attempted to break resistance three times and failed.",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.076
+    },
+    {
+      "start": 501.91,
+      "end": 505.67,
+      "text": "This signals seller dominance and a transition into a downtrend.",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.076
+    },
+    {
+      "start": 505.67,
+      "end": 509.91,
+      "text": "Now, let's take a look at a downtrend that reverses into an uptrend.",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.076
+    },
+    {
+      "start": 509.91,
+      "end": 515.03,
+      "text": "The market is in a strong downtrend, consistently making lower highs and lower lows.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 515.03,
+      "end": 519.71,
+      "text": "Selling pressure dominates, and impulsive moves are much stronger than the retracement.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 519.71,
+      "end": 524.07,
+      "text": "Price makes a new low, then retraces to form a lower high before continuing down.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 524.07,
+      "end": 527.91,
+      "text": "But this time, when price reaches support, it doesn't break lower.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 527.91,
+      "end": 532.03,
+      "text": "Price bounces off support and retraces upward again, but sellers push it back down to",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 532.03,
+      "end": 534.19,
+      "text": "the same support level.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 534.19,
+      "end": 537.95,
+      "text": "Once price breaks above the neckline, buyers take control, confirming the reversal",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 537.95,
+      "end": 539.63,
+      "text": "into an uptrend.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.035
+    },
+    {
+      "start": 539.63,
+      "end": 543.45,
+      "text": "A double bottom shows that sellers were in control, but buyers defended the same level",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 543.45,
+      "end": 545.67,
+      "text": "twice signaling strength.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 545.67,
+      "end": 550.57,
+      "text": "Once the neckline breaks, the market structure shifts from a downtrend to an uptrend.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 550.57,
+      "end": 551.77,
+      "text": "Look at this chart.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 551.77,
+      "end": 556.23,
+      "text": "The market is in a steady downtrend, making lower highs and lower lows.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 556.23,
+      "end": 561.27,
+      "text": "Price tests a support level and bounces, retraces, then tests it again.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 561.27,
+      "end": 566.07,
+      "text": "Sellers push prices down a third time, but once again, they fail to break lower.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 566.07,
+      "end": 570.11,
+      "text": "breaks above the neckline, confirming the reversal into an uptrend.",
+      "avg_logprob": -0.147,
+      "no_speech_prob": 0.142
+    },
+    {
+      "start": 570.11,
+      "end": 574.71,
+      "text": "A triple bottom pattern shows sellers attempted to break support three times and failed.",
+      "avg_logprob": -0.147,
+      "no_speech_prob": 0.142
+    },
+    {
+      "start": 574.71,
+      "end": 578.33,
+      "text": "This signals biodominance and a transition into an uptrend.",
+      "avg_logprob": -0.147,
+      "no_speech_prob": 0.142
+    },
+    {
+      "start": 578.33,
+      "end": 581.39,
+      "text": "So this is DAO theory, but with an important update.",
+      "avg_logprob": -0.147,
+      "no_speech_prob": 0.142
+    },
+    {
+      "start": 581.39,
+      "end": 586.27,
+      "text": "I've incorporated chart patterns, impulsive and retracement moves to make it more relevant",
+      "avg_logprob": -0.147,
+      "no_speech_prob": 0.142
+    },
+    {
+      "start": 586.27,
+      "end": 588.57,
+      "text": "to today's market conditions.",
+      "avg_logprob": -0.147,
+      "no_speech_prob": 0.142
+    },
+    {
+      "start": 588.57,
+      "end": 592.63,
+      "text": "If you can apply this method, you won't just understand what is happening in the",
+      "avg_logprob": -0.147,
+      "no_speech_prob": 0.142
+    },
+    {
+      "start": 592.63,
+      "end": 593.63,
+      "text": "market.",
+      "avg_logprob": -0.147,
+      "no_speech_prob": 0.142
+    },
+    {
+      "start": 593.63,
+      "end": 598.67,
+      "text": "determine the market direction with clarity and time your entries based on the next likely move.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.071
+    },
+    {
+      "start": 599.39,
+      "end": 602.75,
+      "text": "Instead of reacting to price movements, you'll start anticipating them,",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.071
+    },
+    {
+      "start": 602.75,
+      "end": 605.95,
+      "text": "which is what separates professional traders from the rest.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.071
+    },
+    {
+      "start": 605.95,
+      "end": 610.19,
+      "text": "Now that you have a solid foundation, let's move on to the next market structure method that",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.071
+    },
+    {
+      "start": 610.19,
+      "end": 615.71,
+      "text": "smart money uses, the Wycoff method. According to Wycoff, the price of any traded asset",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.071
+    },
+    {
+      "start": 615.71,
+      "end": 620.11,
+      "text": "moves through four distinct phases, each revealing the intentions of smart money.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.071
+    },
+    {
+      "start": 620.11,
+      "end": 624.75,
+      "text": "Let's break down these four stages of the Wycoff price cycle and how they shape market trends.",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.043
+    },
+    {
+      "start": 625.39,
+      "end": 630.43,
+      "text": "Accumulation phase. In this stage, the market stops trending downward and enters a period of",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.043
+    },
+    {
+      "start": 630.43,
+      "end": 636.11,
+      "text": "sideways movement we call a range market. At this point, big players start quietly accumulating",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.043
+    },
+    {
+      "start": 636.11,
+      "end": 641.31,
+      "text": "by positions. They want to enter the market at the lowest possible prices, but they can't do it",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.043
+    },
+    {
+      "start": 641.31,
+      "end": 646.03,
+      "text": "all at once. If they did, the price would skyrocket before they've finished accumulating.",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.043
+    },
+    {
+      "start": 646.03,
+      "end": 649.63,
+      "text": "To complete their buying, they need liquidity, which means they need sellers.",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.043
+    },
+    {
+      "start": 649.63,
+      "end": 654.11,
+      "text": "To make retail traders believe the market is going lower, they trigger a false breakout to the",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 654.11,
+      "end": 659.87,
+      "text": "downside. Many traders panic and sell thinking a new downtrend is starting, but in reality this is",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 659.87,
+      "end": 664.67,
+      "text": "exactly what smart money wants, a flood of sell orders that they can buy into at cheap prices.",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 665.31,
+      "end": 669.87,
+      "text": "Once institutions have accumulated enough positions, they reverse the price direction,",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 669.87,
+      "end": 674.11,
+      "text": "breaking out of the range to the upside and shifting into the next phase, the markup.",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 674.75,
+      "end": 678.75,
+      "text": "During this period, price starts forming higher highs and higher lows,",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 678.75,
+      "end": 681.31,
+      "text": "a clear sign that buyers are in control.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.064
+    },
+    {
+      "start": 681.31,
+      "end": 685.39,
+      "text": "The breakout attracts more buyers, including retail traders who missed the accumulation",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.064
+    },
+    {
+      "start": 685.39,
+      "end": 686.39,
+      "text": "phase.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.064
+    },
+    {
+      "start": 686.39,
+      "end": 692.07,
+      "text": "Momentum builds up, fueled by positive sentiment, economic news, or technical breakouts.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.064
+    },
+    {
+      "start": 692.07,
+      "end": 696.27,
+      "text": "During this stage, many traders rushed to buy, not realizing that the best time to",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.064
+    },
+    {
+      "start": 696.27,
+      "end": 701.07,
+      "text": "enter was during accumulation, when smart money was buying at the lowest prices.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.064
+    },
+    {
+      "start": 701.07,
+      "end": 705.39,
+      "text": "After a prolonged uptrend, the market starts to slow down and move sideways again,",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.064
+    },
+    {
+      "start": 705.39,
+      "end": 708.63,
+      "text": "this time forming a range at the top of the trend.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.064
+    },
+    {
+      "start": 708.63,
+      "end": 711.91,
+      "text": "At this stage, institutions start selling off their positions.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.055
+    },
+    {
+      "start": 711.91,
+      "end": 715.79,
+      "text": "Retail traders seeing the recent uptrend continue buying, thinking the market will keep going",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.055
+    },
+    {
+      "start": 715.79,
+      "end": 716.79,
+      "text": "up.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.055
+    },
+    {
+      "start": 716.79,
+      "end": 720.19,
+      "text": "Price struggles to break higher, forming equal highs or a tight range.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.055
+    },
+    {
+      "start": 720.19,
+      "end": 722.99,
+      "text": "Why don't institutions just sell everything at once?",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.055
+    },
+    {
+      "start": 722.99,
+      "end": 727.07,
+      "text": "Unlike retail traders, banks and hedge funds manage massive amounts of money.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.055
+    },
+    {
+      "start": 727.07,
+      "end": 731.21,
+      "text": "If they sold all at once, it would cause a sharp drop in price, leading to losses",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.055
+    },
+    {
+      "start": 731.21,
+      "end": 732.83,
+      "text": "on their remaining positions.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.055
+    },
+    {
+      "start": 732.83,
+      "end": 737.31,
+      "text": "Instead, they exit their trades gradually, distributing their holdings to late buyers",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.055
+    },
+    {
+      "start": 737.31,
+      "end": 740.09,
+      "text": "who are still optimistic about the uptrend.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.082
+    },
+    {
+      "start": 740.09,
+      "end": 744.19,
+      "text": "Just like in the accumulation phase, smart money sets traps before fully committing to",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.082
+    },
+    {
+      "start": 744.19,
+      "end": 745.95,
+      "text": "the markdown phase.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.082
+    },
+    {
+      "start": 745.95,
+      "end": 750.31,
+      "text": "They might allow one last push upward, making it look like the uptrend is resuming, just",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.082
+    },
+    {
+      "start": 750.31,
+      "end": 752.19,
+      "text": "enough to lure in more buyers.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.082
+    },
+    {
+      "start": 752.19,
+      "end": 756.39,
+      "text": "Then, once they've trapped enough long traders, they aggressively sell off, breaking below",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.082
+    },
+    {
+      "start": 756.39,
+      "end": 759.23,
+      "text": "key support levels and accelerating the downtrend.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.082
+    },
+    {
+      "start": 759.23,
+      "end": 762.79,
+      "text": "So the market shifts in to the next phase, which is the market down.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.082
+    },
+    {
+      "start": 762.79,
+      "end": 766.83,
+      "text": "Now, let's analyze a real chart example and see how we can read market structure",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.082
+    },
+    {
+      "start": 766.83,
+      "end": 769.09,
+      "text": "using the Wycoff method.",
+      "avg_logprob": -0.163,
+      "no_speech_prob": 0.122
+    },
+    {
+      "start": 769.09,
+      "end": 771.21,
+      "text": "First we have the accumulation phase.",
+      "avg_logprob": -0.163,
+      "no_speech_prob": 0.122
+    },
+    {
+      "start": 771.21,
+      "end": 775.37,
+      "text": "As you can see here, the market was moving sideways, indicating that buyers were accumulating",
+      "avg_logprob": -0.163,
+      "no_speech_prob": 0.122
+    },
+    {
+      "start": 775.37,
+      "end": 778.01,
+      "text": "positions to prepare for an upward move.",
+      "avg_logprob": -0.163,
+      "no_speech_prob": 0.122
+    },
+    {
+      "start": 778.01,
+      "end": 782.25,
+      "text": "But before the real breakout happens, notice what occurs at the support level, a false",
+      "avg_logprob": -0.163,
+      "no_speech_prob": 0.122
+    },
+    {
+      "start": 782.25,
+      "end": 783.39,
+      "text": "breakout.",
+      "avg_logprob": -0.163,
+      "no_speech_prob": 0.122
+    },
+    {
+      "start": 783.39,
+      "end": 785.69,
+      "text": "This false breakout is called a spring.",
+      "avg_logprob": -0.163,
+      "no_speech_prob": 0.122
+    },
+    {
+      "start": 785.69,
+      "end": 789.29,
+      "text": "It's a liquidity sweep designed to hunt stop losses and trap sellers who think the",
+      "avg_logprob": -0.163,
+      "no_speech_prob": 0.122
+    },
+    {
+      "start": 789.29,
+      "end": 791.17,
+      "text": "market is about to break down.",
+      "avg_logprob": -0.163,
+      "no_speech_prob": 0.122
+    },
+    {
+      "start": 791.17,
+      "end": 795.09,
+      "text": "However, instead of continuing lower, the market closes back inside the range",
+      "avg_logprob": -0.163,
+      "no_speech_prob": 0.122
+    },
+    {
+      "start": 795.09,
+      "end": 799.41,
+      "text": "signaling that smart money is absorbing liquidity before the real move begins.",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.156
+    },
+    {
+      "start": 799.41,
+      "end": 803.25,
+      "text": "Right after that, the market explodes upward, confirming the start of the next phase.",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.156
+    },
+    {
+      "start": 803.89,
+      "end": 805.73,
+      "text": "Now we enter the markup phase.",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.156
+    },
+    {
+      "start": 805.73,
+      "end": 809.49,
+      "text": "This is where buyers take full control of the market, pushing prices higher.",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.156
+    },
+    {
+      "start": 809.49,
+      "end": 813.73,
+      "text": "The trend is strong, momentum builds, and traders who recognize this phase early",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.156
+    },
+    {
+      "start": 813.73,
+      "end": 815.17,
+      "text": "can ride the trend with confidence.",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.156
+    },
+    {
+      "start": 815.81,
+      "end": 817.41,
+      "text": "But trends don't last forever.",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.156
+    },
+    {
+      "start": 817.41,
+      "end": 820.05,
+      "text": "Eventually buyers stop pushing higher, why?",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.156
+    },
+    {
+      "start": 820.05,
+      "end": 822.53,
+      "text": "Because they start selling their positions to take profits.",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.156
+    },
+    {
+      "start": 822.53,
+      "end": 827.57,
+      "text": "This leads to the distribution phase. In this phase, buyers begin to sell gradually,",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.306
+    },
+    {
+      "start": 827.57,
+      "end": 831.93,
+      "text": "but instead of exiting all at once, they create liquidity traps to maximize profits.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.306
+    },
+    {
+      "start": 831.93,
+      "end": 836.49,
+      "text": "A liquidity sweep at resistance occurs, triggering stop losses and trapping new",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.306
+    },
+    {
+      "start": 836.49,
+      "end": 841.17,
+      "text": "buyers who are still optimistic. The market closes back inside the range just like in",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.306
+    },
+    {
+      "start": 841.17,
+      "end": 845.09,
+      "text": "the accumulation phase, but this time, it signals that the uptrend is weakening.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.306
+    },
+    {
+      "start": 845.09,
+      "end": 849.45,
+      "text": "When the support level finally breaks, the market transitions into the final phase.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.306
+    },
+    {
+      "start": 849.45,
+      "end": 852.53,
+      "text": "Now, the markdown phase begins.",
+      "avg_logprob": -0.153,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 852.53,
+      "end": 856.85,
+      "text": "With smart money out of the market, selling pressure dominates and price starts to fall,",
+      "avg_logprob": -0.153,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 856.85,
+      "end": 858.49,
+      "text": "and look at what happens next.",
+      "avg_logprob": -0.153,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 858.49,
+      "end": 861.77,
+      "text": "The market drops exactly as expected.",
+      "avg_logprob": -0.153,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 861.77,
+      "end": 865.01,
+      "text": "By applying the Wycoff method, you can read the market with precision.",
+      "avg_logprob": -0.153,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 865.01,
+      "end": 869.13,
+      "text": "Is the market accumulating, is the market in markup, is the market distributing or",
+      "avg_logprob": -0.153,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 869.13,
+      "end": 871.25,
+      "text": "is the market in markdown?",
+      "avg_logprob": -0.153,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 871.25,
+      "end": 875.17,
+      "text": "If you can identify where the market is in this cycle, you'll know exactly what",
+      "avg_logprob": -0.153,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 875.17,
+      "end": 876.17,
+      "text": "to do.",
+      "avg_logprob": -0.153,
+      "no_speech_prob": 0.021
+    },
+    {
+      "start": 876.17,
+      "end": 879.81,
+      "text": "to enter, when to exit, and when to avoid getting trapped.",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.085
+    },
+    {
+      "start": 879.81,
+      "end": 883.49,
+      "text": "Now that you understand how to read market structure like smart money, it's time to apply",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.085
+    },
+    {
+      "start": 883.49,
+      "end": 885.21,
+      "text": "it to your charts.",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.085
+    },
+    {
+      "start": 885.21,
+      "end": 889.13,
+      "text": "If you found this video helpful, hit the like button, subscribe, and turn on notifications",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.085
+    },
+    {
+      "start": 889.13,
+      "end": 892.41,
+      "text": "so you never miss out on powerful trading insights.",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.085
+    },
+    {
+      "start": 892.41,
+      "end": 896.45,
+      "text": "Drop a comment below and let me know which market structure method do you prefer.",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.085
+    },
+    {
+      "start": 896.45,
+      "end": 898.65,
+      "text": "Thanks for watching and I'll see you in the next video.",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.085
+    }
+  ]
+}

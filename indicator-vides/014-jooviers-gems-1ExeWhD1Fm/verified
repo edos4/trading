@@ -1,0 +1,16 @@
+{
+  "status": "verified",
+  "reviewed_at": "2026-11-16T06:36:07.954896+08:00",
+  "scope": "Writeup fidelity to the available local video evidence; not strategy validation or integration approval.",
+  "video_sha256": "d5a40eb3a92125d6042ecd8c66f61a0a40fdc822c6637e508bb214c8ea8f7bda",
+  "writeup_sha256": "df211b17fc3b70c6eb1f78b96e38fa72effd5bde4ec9e5ab9892a48869c3f7ae",
+  "evidence": [
+    "video.mp4",
+    "transcript.txt",
+    "frames/index.json",
+    "frames/contact-sheet.jpg",
+    "video.description"
+  ],
+  "method": "Compared the source-specific writeup with the complete saved speech transcript/caption and directly inspected timestamped video frames. Machine transcription uncertainty and missing strategy rules remain explicit.",
+  "review_notes": "Confirmed the upload ends at the start of candle anatomy and is explicitly Part 1; the promised entry strategy and funded-account instructions are absent from this file."
+}

@@ -1,0 +1,59 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:24:18.208737+00:00",
+  "language": "en",
+  "language_probability": 0.9996243715286255,
+  "duration": 29.8144375,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.08,
+      "text": "Here are three of my favorite smart money indicators that I use every single day.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.036
+    },
+    {
+      "start": 4.08,
+      "end": 7.92,
+      "text": "First, go to Trading View. If you don't yet have it, I'll leave a link in my bio.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.036
+    },
+    {
+      "start": 7.92,
+      "end": 13.6,
+      "text": "Click the Indicators tab and type in HTF Power 3. What this indicator will do is put the daily",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.036
+    },
+    {
+      "start": 13.6,
+      "end": 18.24,
+      "text": "candle on your chart no matter what time frame you're on. So say if you're on the 15 minute",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.036
+    },
+    {
+      "start": 18.24,
+      "end": 22.48,
+      "text": "chart it'll show you what the daily candle looks like right beside it so you don't have",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.036
+    },
+    {
+      "start": 22.48,
+      "end": 27.04,
+      "text": "to move back and forth with the time frame. Pretty useful. Moving on to number two. Our",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.036
+    },
+    {
+      "start": 27.04,
+      "end": 29.8,
+      "text": "Our second indicator is called ICT Seeking Dis...",
+      "avg_logprob": -0.484,
+      "no_speech_prob": 0.07
+    }
+  ]
+}

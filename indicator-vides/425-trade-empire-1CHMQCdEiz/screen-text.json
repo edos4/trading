@@ -1,0 +1,901 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "This TradingView Indicator",
+          "confidence": 0.936
+        },
+        {
+          "text": "Was Banned... Now It's Back",
+          "confidence": 0.9648
+        },
+        {
+          "text": "and Stronger",
+          "confidence": 0.9643
+        },
+        {
+          "text": "|",
+          "confidence": 0.9288
+        },
+        {
+          "text": "|",
+          "confidence": 0.9591
+        },
+        {
+          "text": "|",
+          "confidence": 0.9426
+        }
+      ]
+    },
+    {
+      "seconds": 10.17,
+      "frame": "01-0010.17s.jpg",
+      "lines": [
+        {
+          "text": "This TradingView Indicator",
+          "confidence": 0.9384
+        },
+        {
+          "text": "Was Banned... Now It's Back",
+          "confidence": 0.9629
+        },
+        {
+          "text": "and Stronger",
+          "confidence": 0.965
+        }
+      ]
+    },
+    {
+      "seconds": 20.34,
+      "frame": "02-0020.34s.jpg",
+      "lines": [
+        {
+          "text": "This TradingView Indicator",
+          "confidence": 0.9403
+        },
+        {
+          "text": "Was Banned... Now It's Back",
+          "confidence": 0.9636
+        },
+        {
+          "text": "and Stronger",
+          "confidence": 0.9642
+        },
+        {
+          "text": "|",
+          "confidence": 0.8122
+        }
+      ]
+    },
+    {
+      "seconds": 30.5,
+      "frame": "03-0030.50s.jpg",
+      "lines": [
+        {
+          "text": "This TradingView Indicator",
+          "confidence": 0.9364
+        },
+        {
+          "text": "Was Banned... Now It's Back",
+          "confidence": 0.9631
+        },
+        {
+          "text": "and Stronger",
+          "confidence": 0.9661
+        },
+        {
+          "text": "‘Symbol",
+          "confidence": 0.5606
+        },
+        {
+          "text": "i",
+          "confidence": 0.5635
+        },
+        {
+          "text": "ow",
+          "confidence": 0.6488
+        },
+        {
+          "text": "em",
+          "confidence": 0.554
+        },
+        {
+          "text": "-",
+          "confidence": 0.6181
+        }
+      ]
+    },
+    {
+      "seconds": 40.67,
+      "frame": "04-0040.67s.jpg",
+      "lines": [
+        {
+          "text": "This TradingView Indicator",
+          "confidence": 0.9395
+        },
+        {
+          "text": "Was Banned... Now It's Back",
+          "confidence": 0.9634
+        },
+        {
+          "text": "and Stronger",
+          "confidence": 0.9679
+        }
+      ]
+    },
+    {
+      "seconds": 50.84,
+      "frame": "05-0050.84s.jpg",
+      "lines": [
+        {
+          "text": "This TradingView Indicator",
+          "confidence": 0.9415
+        },
+        {
+          "text": "Was Banned... Now It's Back",
+          "confidence": 0.9624
+        },
+        {
+          "text": "and Stronger",
+          "confidence": 0.9656
+        }
+      ]
+    },
+    {
+      "seconds": 61.01,
+      "frame": "06-0061.01s.jpg",
+      "lines": [
+        {
+          "text": "This TradingView Indicator",
+          "confidence": 0.9381
+        },
+        {
+          "text": "Was Banned... Now It's Back",
+          "confidence": 0.9621
+        },
+        {
+          "text": "and Stronger",
+          "confidence": 0.9663
+        }
+      ]
+    },
+    {
+      "seconds": 71.18,
+      "frame": "07-0071.18s.jpg",
+      "lines": [
+        {
+          "text": "This TradingView Indicator",
+          "confidence": 0.9327
+        },
+        {
+          "text": "Was Banned... Now It's Back",
+          "confidence": 0.9653
+        },
+        {
+          "text": "and Stronger",
+          "confidence": 0.9634
+        },
+        {
+          "text": "La",
+          "confidence": 0.6433
+        },
+        {
+          "text": "|",
+          "confidence": 0.9621
+        },
+        {
+          "text": "|",
+          "confidence": 0.5986
+        },
+        {
+          "text": "“",
+          "confidence": 0.5916
+        },
+        {
+          "text": "|",
+          "confidence": 0.9234
+        }
+      ]
+    },
+    {
+      "seconds": 81.34,
+      "frame": "08-0081.34s.jpg",
+      "lines": [
+        {
+          "text": "This TradingView Indicator",
+          "confidence": 0.937
+        },
+        {
+          "text": "Was Banned... Now It's Back",
+          "confidence": 0.9632
+        },
+        {
+          "text": "and Stronger",
+          "confidence": 0.9671
+        }
+      ]
+    },
+    {
+      "seconds": 91.51,
+      "frame": "09-0091.51s.jpg",
+      "lines": [
+        {
+          "text": "This TradingView Indicator",
+          "confidence": 0.9398
+        },
+        {
+          "text": "Was Banned... Now It's Back",
+          "confidence": 0.9634
+        },
+        {
+          "text": "and Stronger",
+          "confidence": 0.967
+        },
+        {
+          "text": "~",
+          "confidence": 0.9273
+        },
+        {
+          "text": "aoe",
+          "confidence": 0.5991
+        },
+        {
+          "text": "iy",
+          "confidence": 0.5597
+        },
+        {
+          "text": "ul",
+          "confidence": 0.657
+        }
+      ]
+    },
+    {
+      "seconds": 101.68,
+      "frame": "10-0101.68s.jpg",
+      "lines": [
+        {
+          "text": "This TradingView Indicator",
+          "confidence": 0.9402
+        },
+        {
+          "text": "Was Banned... Now It's Back",
+          "confidence": 0.9607
+        },
+        {
+          "text": "and Stronger",
+          "confidence": 0.9615
+        },
+        {
+          "text": "ie",
+          "confidence": 0.6358
+        }
+      ]
+    },
+    {
+      "seconds": 111.85,
+      "frame": "11-0111.85s.jpg",
+      "lines": [
+        {
+          "text": "This TradingView Indicator",
+          "confidence": 0.938
+        },
+        {
+          "text": "Was Banned... Now It's Back",
+          "confidence": 0.9626
+        },
+        {
+          "text": "and Stronger",
+          "confidence": 0.9676
+        }
+      ]
+    },
+    {
+      "seconds": 122.02,
+      "frame": "12-0122.02s.jpg",
+      "lines": [
+        {
+          "text": "This TradingView Indicator",
+          "confidence": 0.938
+        },
+        {
+          "text": "Was Banned... Now It's Back",
+          "confidence": 0.9626
+        },
+        {
+          "text": "and Stronger",
+          "confidence": 0.9669
+        },
+        {
+          "text": "(os",
+          "confidence": 0.6117
+        },
+        {
+          "text": "De",
+          "confidence": 0.7989
+        },
+        {
+          "text": "De",
+          "confidence": 0.8143
+        }
+      ]
+    },
+    {
+      "seconds": 132.19,
+      "frame": "13-0132.19s.jpg",
+      "lines": [
+        {
+          "text": "This TradingView Indicator",
+          "confidence": 0.9378
+        },
+        {
+          "text": "Was Banned... Now It's Back",
+          "confidence": 0.9621
+        },
+        {
+          "text": "and Stronger",
+          "confidence": 0.9622
+        },
+        {
+          "text": "4",
+          "confidence": 0.8453
+        }
+      ]
+    },
+    {
+      "seconds": 142.35,
+      "frame": "14-0142.35s.jpg",
+      "lines": [
+        {
+          "text": "This TradingView Indicator",
+          "confidence": 0.938
+        },
+        {
+          "text": "Was Banned... Now It's Back",
+          "confidence": 0.9642
+        },
+        {
+          "text": "and Stronger",
+          "confidence": 0.9618
+        },
+        {
+          "text": "ADX Threshold",
+          "confidence": 0.69
+        },
+        {
+          "text": "28",
+          "confidence": 0.5674
+        },
+        {
+          "text": "“4",
+          "confidence": 0.846
+        },
+        {
+          "text": "Smoothing",
+          "confidence": 0.8607
+        },
+        {
+          "text": "jo",
+          "confidence": 0.8581
+        },
+        {
+          "text": "1800",
+          "confidence": 0.9345
+        },
+        {
+          "text": "09",
+          "confidence": 0.7231
+        }
+      ]
+    },
+    {
+      "seconds": 152.52,
+      "frame": "15-0152.52s.jpg",
+      "lines": [
+        {
+          "text": "This TradingView Indicator",
+          "confidence": 0.9382
+        },
+        {
+          "text": "Was Banned... Now It's Back",
+          "confidence": 0.9638
+        },
+        {
+          "text": "and Stronger",
+          "confidence": 0.9672
+        }
+      ]
+    },
+    {
+      "seconds": 162.69,
+      "frame": "16-0162.69s.jpg",
+      "lines": [
+        {
+          "text": "This TradingView Indicator",
+          "confidence": 0.9368
+        },
+        {
+          "text": "Was Banned... Now It's Back",
+          "confidence": 0.9618
+        },
+        {
+          "text": "and Stronger",
+          "confidence": 0.9654
+        }
+      ]
+    },
+    {
+      "seconds": 172.86,
+      "frame": "17-0172.86s.jpg",
+      "lines": [
+        {
+          "text": "This TradingView Indicator",
+          "confidence": 0.9393
+        },
+        {
+          "text": "Was Banned... Now It's Back",
+          "confidence": 0.9631
+        },
+        {
+          "text": "and Stronger",
+          "confidence": 0.9639
+        },
+        {
+          "text": "i",
+          "confidence": 0.688
+        }
+      ]
+    },
+    {
+      "seconds": 183.03,
+      "frame": "18-0183.03s.jpg",
+      "lines": [
+        {
+          "text": "This TradingView Indicator",
+          "confidence": 0.9395
+        },
+        {
+          "text": "Was Banned... Now It's Back",
+          "confidence": 0.9635
+        },
+        {
+          "text": "and Stronger",
+          "confidence": 0.9651
+        }
+      ]
+    },
+    {
+      "seconds": 193.19,
+      "frame": "19-0193.19s.jpg",
+      "lines": [
+        {
+          "text": "This TradingView Indicator",
+          "confidence": 0.9386
+        },
+        {
+          "text": "Was Banned... Now It's Back",
+          "confidence": 0.9628
+        },
+        {
+          "text": "and Stronger",
+          "confidence": 0.9655
+        },
+        {
+          "text": "i!",
+          "confidence": 0.7061
+        }
+      ]
+    },
+    {
+      "seconds": 203.36,
+      "frame": "20-0203.36s.jpg",
+      "lines": [
+        {
+          "text": "This TradingView Indicator",
+          "confidence": 0.9391
+        },
+        {
+          "text": "Was Banned... Now It's Back",
+          "confidence": 0.9633
+        },
+        {
+          "text": "and Stronger",
+          "confidence": 0.9676
+        }
+      ]
+    },
+    {
+      "seconds": 213.53,
+      "frame": "21-0213.53s.jpg",
+      "lines": [
+        {
+          "text": "This TradingView Indicator",
+          "confidence": 0.9374
+        },
+        {
+          "text": "Was Banned... Now It's Back",
+          "confidence": 0.9638
+        },
+        {
+          "text": "and Stronger",
+          "confidence": 0.965
+        },
+        {
+          "text": "a",
+          "confidence": 0.8302
+        },
+        {
+          "text": "|",
+          "confidence": 0.824
+        },
+        {
+          "text": "|",
+          "confidence": 0.8011
+        },
+        {
+          "text": "|",
+          "confidence": 0.7794
+        }
+      ]
+    },
+    {
+      "seconds": 223.7,
+      "frame": "22-0223.70s.jpg",
+      "lines": [
+        {
+          "text": "This TradingView Indicator",
+          "confidence": 0.9397
+        },
+        {
+          "text": "Was Banned... Now It's Back",
+          "confidence": 0.9634
+        },
+        {
+          "text": "and Stronger",
+          "confidence": 0.9674
+        }
+      ]
+    },
+    {
+      "seconds": 233.87,
+      "frame": "23-0233.87s.jpg",
+      "lines": [
+        {
+          "text": "This TradingView Indicator",
+          "confidence": 0.9389
+        },
+        {
+          "text": "Was Banned... Now It's Back",
+          "confidence": 0.9631
+        },
+        {
+          "text": "and Stronger",
+          "confidence": 0.9659
+        },
+        {
+          "text": "we",
+          "confidence": 0.6859
+        }
+      ]
+    },
+    {
+      "seconds": 244.03,
+      "frame": "24-0244.03s.jpg",
+      "lines": [
+        {
+          "text": "This TradingView Indicator",
+          "confidence": 0.9368
+        },
+        {
+          "text": "Was Banned... Now It's Back",
+          "confidence": 0.964
+        },
+        {
+          "text": "and Stronger",
+          "confidence": 0.9669
+        },
+        {
+          "text": "—",
+          "confidence": 0.6317
+        }
+      ]
+    },
+    {
+      "seconds": 254.2,
+      "frame": "25-0254.20s.jpg",
+      "lines": [
+        {
+          "text": "This TradingView Indicator",
+          "confidence": 0.9398
+        },
+        {
+          "text": "Was Banned... Now It's Back",
+          "confidence": 0.9621
+        },
+        {
+          "text": "and Stronger",
+          "confidence": 0.9632
+        },
+        {
+          "text": "i",
+          "confidence": 0.9586
+        },
+        {
+          "text": "i",
+          "confidence": 0.5676
+        },
+        {
+          "text": "|",
+          "confidence": 0.9633
+        },
+        {
+          "text": "|",
+          "confidence": 0.9239
+        }
+      ]
+    },
+    {
+      "seconds": 264.37,
+      "frame": "26-0264.37s.jpg",
+      "lines": [
+        {
+          "text": "This TradingView Indicator",
+          "confidence": 0.9374
+        },
+        {
+          "text": "Was Banned... Now It's Back",
+          "confidence": 0.9626
+        },
+        {
+          "text": "and Stronger",
+          "confidence": 0.968
+        }
+      ]
+    },
+    {
+      "seconds": 274.54,
+      "frame": "27-0274.54s.jpg",
+      "lines": [
+        {
+          "text": "This TradingView Indicator",
+          "confidence": 0.9394
+        },
+        {
+          "text": "Was Banned... Now It's Back",
+          "confidence": 0.9631
+        },
+        {
+          "text": "and Stronger",
+          "confidence": 0.9656
+        },
+        {
+          "text": "v",
+          "confidence": 0.571
+        },
+        {
+          "text": "-",
+          "confidence": 0.5973
+        }
+      ]
+    },
+    {
+      "seconds": 284.71,
+      "frame": "28-0284.71s.jpg",
+      "lines": [
+        {
+          "text": "This TradingView Indicator",
+          "confidence": 0.9392
+        },
+        {
+          "text": "Was Banned... Now It's Back",
+          "confidence": 0.9635
+        },
+        {
+          "text": "and Stronger",
+          "confidence": 0.9647
+        }
+      ]
+    },
+    {
+      "seconds": 294.87,
+      "frame": "29-0294.87s.jpg",
+      "lines": [
+        {
+          "text": "This TradingView Indicator",
+          "confidence": 0.9405
+        },
+        {
+          "text": "Was Banned... Now It's Back",
+          "confidence": 0.9635
+        },
+        {
+          "text": "and Stronger",
+          "confidence": 0.9672
+        },
+        {
+          "text": "f",
+          "confidence": 0.5964
+        }
+      ]
+    },
+    {
+      "seconds": 305.04,
+      "frame": "30-0305.04s.jpg",
+      "lines": [
+        {
+          "text": "This TradingView Indicator",
+          "confidence": 0.9403
+        },
+        {
+          "text": "Was Banned... Now It's Back",
+          "confidence": 0.9607
+        },
+        {
+          "text": "and Stronger",
+          "confidence": 0.9662
+        },
+        {
+          "text": "DISCLAIMER:",
+          "confidence": 0.9657
+        }
+      ]
+    },
+    {
+      "seconds": 315.21,
+      "frame": "31-0315.21s.jpg",
+      "lines": [
+        {
+          "text": "This TradingView Indicator",
+          "confidence": 0.939
+        },
+        {
+          "text": "Was Banned... Now It's Back",
+          "confidence": 0.9633
+        },
+        {
+          "text": "and Stronger",
+          "confidence": 0.9643
+        },
+        {
+          "text": "TION",
+          "confidence": 0.6087
+        },
+        {
+          "text": "Range Detection Method.",
+          "confidence": 0.8357
+        },
+        {
+          "text": "Range Period,",
+          "confidence": 0.8255
+        },
+        {
+          "text": "Range Multiplier",
+          "confidence": 0.9524
+        },
+        {
+          "text": "=:",
+          "confidence": 0.7423
+        },
+        {
+          "text": "vend",
+          "confidence": 0.5634
+        },
+        {
+          "text": "show st/1P Levels",
+          "confidence": 0.7996
+        }
+      ]
+    },
+    {
+      "seconds": 325.38,
+      "frame": "32-0325.38s.jpg",
+      "lines": [
+        {
+          "text": "This TradingView Indicator",
+          "confidence": 0.9381
+        },
+        {
+          "text": "Was Banned... Now It's Back",
+          "confidence": 0.9624
+        },
+        {
+          "text": "and Stronger",
+          "confidence": 0.9663
+        },
+        {
+          "text": "RANGE DETECTION",
+          "confidence": 0.9068
+        },
+        {
+          "text": "Range Detection",
+          "confidence": 0.9574
+        },
+        {
+          "text": "Volatiity v @",
+          "confidence": 0.7543
+        },
+        {
+          "text": "Range Period.",
+          "confidence": 0.8021
+        },
+        {
+          "text": "Range Multiplier",
+          "confidence": 0.9528
+        },
+        {
+          "text": "show Levels @",
+          "confidence": 0.8106
+        }
+      ]
+    },
+    {
+      "seconds": 335.55,
+      "frame": "33-0335.55s.jpg",
+      "lines": [
+        {
+          "text": "This TradingView Indicator",
+          "confidence": 0.9385
+        },
+        {
+          "text": "Was Banned... Now It's Back",
+          "confidence": 0.9627
+        },
+        {
+          "text": "and Stronger",
+          "confidence": 0.9654
+        }
+      ]
+    },
+    {
+      "seconds": 345.72,
+      "frame": "34-0345.72s.jpg",
+      "lines": [
+        {
+          "text": "This TradingView Indicator",
+          "confidence": 0.9318
+        },
+        {
+          "text": "Was Banned... Now It's Back",
+          "confidence": 0.9651
+        },
+        {
+          "text": "and Stronger",
+          "confidence": 0.9678
+        },
+        {
+          "text": "|",
+          "confidence": 0.7076
+        },
+        {
+          "text": "|",
+          "confidence": 0.8453
+        }
+      ]
+    },
+    {
+      "seconds": 355.88,
+      "frame": "35-0355.88s.jpg",
+      "lines": [
+        {
+          "text": "This TradingView Indicator",
+          "confidence": 0.94
+        },
+        {
+          "text": "Was Banned... Now It's Back",
+          "confidence": 0.9634
+        },
+        {
+          "text": "and Stronger",
+          "confidence": 0.9683
+        },
+        {
+          "text": "ONE",
+          "confidence": 0.614
+        }
+      ]
+    }
+  ]
+}

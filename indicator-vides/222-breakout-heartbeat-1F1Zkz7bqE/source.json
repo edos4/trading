@@ -1,0 +1,24 @@
+{
+  "index": 222,
+  "creator": "Breakout Heartbeat",
+  "url": "https://www.facebook.com/share/r/1F1Zkz7bqE/",
+  "group": "9:05 AM (7)",
+  "directory": "222-breakout-heartbeat-1F1Zkz7bqE",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:12:04.456600+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 2434158,
+    "sha256": "d36e8c2d7fcd2713dc525533c690a26214546389da3b761dfb25101b44a12a6f",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:12:09.541344+00:00"
+  },
+  "title": "137 reactions · 21 comments | Indicator name: breakout heartbeat | Breakout Heartbeat",
+  "video_id": "2333622237463456",
+  "duration": 18.11,
+  "resolved_url": "https://m.facebook.com/watch/?v=2333622237463456&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.295692+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

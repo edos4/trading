@@ -1,0 +1,86 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+Trading Setup (RECREATION)
+Target
+i"
+No,
+i
+CT
+|
+try
+Bos
+Stop-Loss
+@FX SMC MASTER™
+
+[2.13s frame 01-0002.13s.jpg]
+Trading Setup (RECREATION)
+Target
+2.
+i
+|
+Entry
+Bos
+Stop-Loss
+|
+@FX SMC MASTER™
+
+[4.25s frame 02-0004.25s.jpg]
+Trading Setup
+Target
+2.
+i"
+No,
+i
+|
+Entry
+Bos
+Stop-Loss
+|
+@FX SMC MASTER™
+
+[6.38s frame 03-0006.38s.jpg]
+Trading Setup
+Target
+i
+
+[8.50s frame 04-0008.50s.jpg]
+Trading Setup
+Target
+i
+
+[10.63s frame 05-0010.63s.jpg]
+Trading Setup
+Target
+i
+|
+Entry
+Bos
+\
+Stop-Loss
+|
+@FX SMC MASTER™
+
+[12.76s frame 06-0012.76s.jpg]
+Trading Setup
+Target
+i
+|
+Entry
+Bos
+\
+Stop-Loss
+|
+@FX SMC MASTER™
+
+[14.88s frame 07-0014.88s.jpg]
+Trading Setup
+Target
+i
+|
+Entry
+Bos
+\
+Stop-Loss
+|
+@FX SMC MASTER™

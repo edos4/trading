@@ -1,0 +1,24 @@
+{
+  "index": 289,
+  "creator": "SMC Lab Fx",
+  "url": "https://www.facebook.com/share/r/1Fkj6YhmiY/",
+  "group": "9:09 AM (18)",
+  "directory": "289-smc-lab-fx-1Fkj6YhmiY",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:15:22.615086+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 370877,
+    "sha256": "6fd9b2a1af23f4abc5b0db81e47925b4c1ea17132f68566d901b879d7e9ac897",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:15:26.989246+00:00"
+  },
+  "title": "1.5K views · 55 reactions | SMC ICT Free Education Smart Money Structure — focus on liquidity, displacement, BOS and CHoCH to understand the story behind price action. | SMC Lab Fx",
+  "video_id": "1424236169102922",
+  "duration": 14.968,
+  "resolved_url": "https://m.facebook.com/watch/?v=1424236169102922&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.313945+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

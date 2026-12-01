@@ -1,0 +1,785 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "BAD SETUP vs. GOOD SETUP",
+          "confidence": 0.9636
+        },
+        {
+          "text": "unattractive risk to reward",
+          "confidence": 0.9334
+        },
+        {
+          "text": "attractive risk to reward",
+          "confidence": 0.945
+        },
+        {
+          "text": "=3",
+          "confidence": 0.8264
+        },
+        {
+          "text": "chasing price",
+          "confidence": 0.952
+        },
+        {
+          "text": "confluences",
+          "confidence": 0.9245
+        },
+        {
+          "text": "late entry",
+          "confidence": 0.9647
+        },
+        {
+          "text": "retail pattern",
+          "confidence": 0.9481
+        },
+        {
+          "text": "demand",
+          "confidence": 0.9616
+        },
+        {
+          "text": "good timing",
+          "confidence": 0.9526
+        },
+        {
+          "text": "=]",
+          "confidence": 0.6357
+        },
+        {
+          "text": "=)",
+          "confidence": 0.5886
+        },
+        {
+          "text": "3",
+          "confidence": 0.6063
+        },
+        {
+          "text": "=3",
+          "confidence": 0.6613
+        },
+        {
+          "text": "unattractive risk to reward",
+          "confidence": 0.8819
+        },
+        {
+          "text": "attractive risk to reward",
+          "confidence": 0.9391
+        },
+        {
+          "text": "chasing price",
+          "confidence": 0.9414
+        },
+        {
+          "text": "confluences",
+          "confidence": 0.9302
+        },
+        {
+          "text": "late entry",
+          "confidence": 0.9653
+        },
+        {
+          "text": "retail pattern",
+          "confidence": 0.904
+        },
+        {
+          "text": "demand",
+          "confidence": 0.9669
+        },
+        {
+          "text": "good timing",
+          "confidence": 0.9539
+        },
+        {
+          "text": "=)",
+          "confidence": 0.7062
+        }
+      ]
+    },
+    {
+      "seconds": 0.7,
+      "frame": "01-0000.70s.jpg",
+      "lines": [
+        {
+          "text": "BAD SETUP vs. GOOD SETUP",
+          "confidence": 0.9636
+        },
+        {
+          "text": "unattractive risk to reward",
+          "confidence": 0.9334
+        },
+        {
+          "text": "attractive risk to reward",
+          "confidence": 0.945
+        },
+        {
+          "text": "=3",
+          "confidence": 0.8264
+        },
+        {
+          "text": "chasing price",
+          "confidence": 0.952
+        },
+        {
+          "text": "confluences",
+          "confidence": 0.9245
+        },
+        {
+          "text": "late entry",
+          "confidence": 0.9647
+        },
+        {
+          "text": "retail pattern",
+          "confidence": 0.9481
+        },
+        {
+          "text": "demand",
+          "confidence": 0.9616
+        },
+        {
+          "text": "good timing",
+          "confidence": 0.9526
+        },
+        {
+          "text": "=]",
+          "confidence": 0.6357
+        },
+        {
+          "text": "=)",
+          "confidence": 0.5886
+        },
+        {
+          "text": "3",
+          "confidence": 0.6063
+        },
+        {
+          "text": "=3",
+          "confidence": 0.6613
+        },
+        {
+          "text": "unattractive risk to reward",
+          "confidence": 0.8819
+        },
+        {
+          "text": "attractive risk to reward",
+          "confidence": 0.9391
+        },
+        {
+          "text": "chasing price",
+          "confidence": 0.9414
+        },
+        {
+          "text": "confluences",
+          "confidence": 0.9302
+        },
+        {
+          "text": "late entry",
+          "confidence": 0.9653
+        },
+        {
+          "text": "retail pattern",
+          "confidence": 0.904
+        },
+        {
+          "text": "demand",
+          "confidence": 0.9669
+        },
+        {
+          "text": "good timing",
+          "confidence": 0.9539
+        },
+        {
+          "text": "=)",
+          "confidence": 0.7062
+        }
+      ]
+    },
+    {
+      "seconds": 1.4,
+      "frame": "02-0001.40s.jpg",
+      "lines": [
+        {
+          "text": "BAD SETUP vs. GOOD SETUP",
+          "confidence": 0.965
+        },
+        {
+          "text": "=",
+          "confidence": 0.7506
+        },
+        {
+          "text": "unattractive risk to reward",
+          "confidence": 0.9412
+        },
+        {
+          "text": "attractive risk to reward",
+          "confidence": 0.942
+        },
+        {
+          "text": "=3",
+          "confidence": 0.7253
+        },
+        {
+          "text": "chasing price",
+          "confidence": 0.9548
+        },
+        {
+          "text": "confluences",
+          "confidence": 0.9289
+        },
+        {
+          "text": "late entry",
+          "confidence": 0.9677
+        },
+        {
+          "text": "retail pattern",
+          "confidence": 0.941
+        },
+        {
+          "text": "demand",
+          "confidence": 0.9631
+        },
+        {
+          "text": "good timing",
+          "confidence": 0.9581
+        },
+        {
+          "text": "=]",
+          "confidence": 0.6274
+        },
+        {
+          "text": "=)",
+          "confidence": 0.6171
+        },
+        {
+          "text": "=3",
+          "confidence": 0.6322
+        },
+        {
+          "text": "—",
+          "confidence": 0.7161
+        },
+        {
+          "text": "unattractive risk to reward",
+          "confidence": 0.875
+        },
+        {
+          "text": "attractive risk to reward",
+          "confidence": 0.9367
+        },
+        {
+          "text": "chasing price",
+          "confidence": 0.9438
+        },
+        {
+          "text": "confluences",
+          "confidence": 0.9238
+        },
+        {
+          "text": "late entry",
+          "confidence": 0.9546
+        },
+        {
+          "text": "retail pattern",
+          "confidence": 0.9088
+        },
+        {
+          "text": "demand",
+          "confidence": 0.9661
+        },
+        {
+          "text": "good timing",
+          "confidence": 0.9426
+        },
+        {
+          "text": "|",
+          "confidence": 0.5693
+        },
+        {
+          "text": "=)",
+          "confidence": 0.7463
+        }
+      ]
+    },
+    {
+      "seconds": 2.09,
+      "frame": "03-0002.09s.jpg",
+      "lines": [
+        {
+          "text": "BAD SETUP vs. GOOD SETUP",
+          "confidence": 0.9659
+        },
+        {
+          "text": "= )",
+          "confidence": 0.7014
+        },
+        {
+          "text": "unattractive risk to reward",
+          "confidence": 0.9385
+        },
+        {
+          "text": "attractive risk to reward",
+          "confidence": 0.9449
+        },
+        {
+          "text": "chasing price",
+          "confidence": 0.9537
+        },
+        {
+          "text": "confluences",
+          "confidence": 0.8949
+        },
+        {
+          "text": "late entry",
+          "confidence": 0.9666
+        },
+        {
+          "text": "retail pattern",
+          "confidence": 0.934
+        },
+        {
+          "text": "demand",
+          "confidence": 0.9625
+        },
+        {
+          "text": "good timing",
+          "confidence": 0.9588
+        },
+        {
+          "text": "!",
+          "confidence": 0.5625
+        },
+        {
+          "text": "=",
+          "confidence": 0.8679
+        },
+        {
+          "text": "=",
+          "confidence": 0.5629
+        },
+        {
+          "text": "=3",
+          "confidence": 0.7411
+        },
+        {
+          "text": "unattractive risk to reward",
+          "confidence": 0.9013
+        },
+        {
+          "text": "attractive risk to reward",
+          "confidence": 0.9277
+        },
+        {
+          "text": "chasing price",
+          "confidence": 0.9394
+        },
+        {
+          "text": "confluences",
+          "confidence": 0.928
+        },
+        {
+          "text": "late entry",
+          "confidence": 0.9617
+        },
+        {
+          "text": "retail pattern",
+          "confidence": 0.9076
+        },
+        {
+          "text": "demand",
+          "confidence": 0.9687
+        },
+        {
+          "text": "good timing",
+          "confidence": 0.9439
+        },
+        {
+          "text": "=)",
+          "confidence": 0.7457
+        }
+      ]
+    },
+    {
+      "seconds": 2.79,
+      "frame": "04-0002.79s.jpg",
+      "lines": [
+        {
+          "text": "BAD SETUP vs. GOOD SETUP",
+          "confidence": 0.9659
+        },
+        {
+          "text": "= )",
+          "confidence": 0.7014
+        },
+        {
+          "text": "unattractive risk to reward",
+          "confidence": 0.9385
+        },
+        {
+          "text": "attractive risk to reward",
+          "confidence": 0.9449
+        },
+        {
+          "text": "chasing price",
+          "confidence": 0.9537
+        },
+        {
+          "text": "confluences",
+          "confidence": 0.8949
+        },
+        {
+          "text": "late entry",
+          "confidence": 0.9666
+        },
+        {
+          "text": "retail pattern",
+          "confidence": 0.934
+        },
+        {
+          "text": "demand",
+          "confidence": 0.9625
+        },
+        {
+          "text": "good timing",
+          "confidence": 0.9588
+        },
+        {
+          "text": "!",
+          "confidence": 0.5625
+        },
+        {
+          "text": "=",
+          "confidence": 0.8679
+        },
+        {
+          "text": "=",
+          "confidence": 0.5629
+        },
+        {
+          "text": "=3",
+          "confidence": 0.7411
+        },
+        {
+          "text": "unattractive risk to reward",
+          "confidence": 0.9013
+        },
+        {
+          "text": "attractive risk to reward",
+          "confidence": 0.9277
+        },
+        {
+          "text": "chasing price",
+          "confidence": 0.9394
+        },
+        {
+          "text": "confluences",
+          "confidence": 0.928
+        },
+        {
+          "text": "late entry",
+          "confidence": 0.9617
+        },
+        {
+          "text": "retail pattern",
+          "confidence": 0.9076
+        },
+        {
+          "text": "demand",
+          "confidence": 0.9687
+        },
+        {
+          "text": "good timing",
+          "confidence": 0.9439
+        },
+        {
+          "text": "=)",
+          "confidence": 0.7457
+        }
+      ]
+    },
+    {
+      "seconds": 3.49,
+      "frame": "05-0003.49s.jpg",
+      "lines": [
+        {
+          "text": "BAD SETUP vs. GOOD SETUP",
+          "confidence": 0.9644
+        },
+        {
+          "text": "=",
+          "confidence": 0.6832
+        },
+        {
+          "text": "unattractive risk to reward",
+          "confidence": 0.9379
+        },
+        {
+          "text": "attractive risk to reward",
+          "confidence": 0.9418
+        },
+        {
+          "text": "chasing price",
+          "confidence": 0.9518
+        },
+        {
+          "text": "confluences",
+          "confidence": 0.8853
+        },
+        {
+          "text": "late entry",
+          "confidence": 0.9665
+        },
+        {
+          "text": "retail pattern",
+          "confidence": 0.9194
+        },
+        {
+          "text": "demand",
+          "confidence": 0.9634
+        },
+        {
+          "text": "good timing",
+          "confidence": 0.954
+        },
+        {
+          "text": "=",
+          "confidence": 0.8954
+        },
+        {
+          "text": "—",
+          "confidence": 0.6866
+        },
+        {
+          "text": "=3",
+          "confidence": 0.7571
+        },
+        {
+          "text": "unattractive risk to reward",
+          "confidence": 0.9232
+        },
+        {
+          "text": "attractive risk to reward",
+          "confidence": 0.925
+        },
+        {
+          "text": "chasing price",
+          "confidence": 0.9382
+        },
+        {
+          "text": "confluences",
+          "confidence": 0.9154
+        },
+        {
+          "text": "late entry",
+          "confidence": 0.9536
+        },
+        {
+          "text": "retail pattern",
+          "confidence": 0.9039
+        },
+        {
+          "text": "demand",
+          "confidence": 0.9685
+        },
+        {
+          "text": "good timing",
+          "confidence": 0.9477
+        },
+        {
+          "text": "=)",
+          "confidence": 0.7297
+        }
+      ]
+    },
+    {
+      "seconds": 4.19,
+      "frame": "06-0004.19s.jpg",
+      "lines": [
+        {
+          "text": "BAD SETUP vs. GOOD SETUP",
+          "confidence": 0.965
+        },
+        {
+          "text": "=",
+          "confidence": 0.6832
+        },
+        {
+          "text": "unattractive risk to reward",
+          "confidence": 0.9362
+        },
+        {
+          "text": "attractive risk to reward",
+          "confidence": 0.9444
+        },
+        {
+          "text": "chasing price",
+          "confidence": 0.949
+        },
+        {
+          "text": "confluences",
+          "confidence": 0.9111
+        },
+        {
+          "text": "late entry",
+          "confidence": 0.9666
+        },
+        {
+          "text": "retail pattern",
+          "confidence": 0.918
+        },
+        {
+          "text": "demand",
+          "confidence": 0.964
+        },
+        {
+          "text": "good timing",
+          "confidence": 0.9605
+        },
+        {
+          "text": "=",
+          "confidence": 0.8954
+        },
+        {
+          "text": "—",
+          "confidence": 0.6866
+        },
+        {
+          "text": "=3",
+          "confidence": 0.7571
+        },
+        {
+          "text": "unattractive risk to reward",
+          "confidence": 0.9232
+        },
+        {
+          "text": "attractive risk to reward",
+          "confidence": 0.925
+        },
+        {
+          "text": "chasing price",
+          "confidence": 0.9382
+        },
+        {
+          "text": "confluences",
+          "confidence": 0.9164
+        },
+        {
+          "text": "late entry",
+          "confidence": 0.9536
+        },
+        {
+          "text": "retail pattern",
+          "confidence": 0.9039
+        },
+        {
+          "text": "demand",
+          "confidence": 0.9677
+        },
+        {
+          "text": "good timing",
+          "confidence": 0.9445
+        },
+        {
+          "text": "=)",
+          "confidence": 0.7297
+        }
+      ]
+    },
+    {
+      "seconds": 4.88,
+      "frame": "07-0004.88s.jpg",
+      "lines": [
+        {
+          "text": "BAD SETUP vs. GOOD SETUP",
+          "confidence": 0.965
+        },
+        {
+          "text": "=",
+          "confidence": 0.6832
+        },
+        {
+          "text": "unattractive risk to reward",
+          "confidence": 0.9362
+        },
+        {
+          "text": "attractive risk to reward",
+          "confidence": 0.9444
+        },
+        {
+          "text": "chasing price",
+          "confidence": 0.949
+        },
+        {
+          "text": "confluences",
+          "confidence": 0.9111
+        },
+        {
+          "text": "late entry",
+          "confidence": 0.9666
+        },
+        {
+          "text": "retail pattern",
+          "confidence": 0.918
+        },
+        {
+          "text": "demand",
+          "confidence": 0.964
+        },
+        {
+          "text": "good timing",
+          "confidence": 0.9605
+        },
+        {
+          "text": "=",
+          "confidence": 0.8954
+        },
+        {
+          "text": "—",
+          "confidence": 0.6866
+        },
+        {
+          "text": "=3",
+          "confidence": 0.7571
+        },
+        {
+          "text": "unattractive risk to reward",
+          "confidence": 0.9232
+        },
+        {
+          "text": "attractive risk to reward",
+          "confidence": 0.925
+        },
+        {
+          "text": "chasing price",
+          "confidence": 0.9382
+        },
+        {
+          "text": "confluences",
+          "confidence": 0.9164
+        },
+        {
+          "text": "late entry",
+          "confidence": 0.9536
+        },
+        {
+          "text": "retail pattern",
+          "confidence": 0.9039
+        },
+        {
+          "text": "demand",
+          "confidence": 0.9677
+        },
+        {
+          "text": "good timing",
+          "confidence": 0.9445
+        },
+        {
+          "text": "=)",
+          "confidence": 0.7297
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,761 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "MS",
+          "confidence": 0.7303
+        },
+        {
+          "text": "|",
+          "confidence": 0.9076
+        },
+        {
+          "text": "XAUUSD M5",
+          "confidence": 0.9216
+        },
+        {
+          "text": "Gold vs US Dollar",
+          "confidence": 0.9668
+        },
+        {
+          "text": "4187.65",
+          "confidence": 0.9682
+        },
+        {
+          "text": "4180.00",
+          "confidence": 0.9644
+        },
+        {
+          "text": "4185.55",
+          "confidence": 0.9636
+        },
+        {
+          "text": "4184.50",
+          "confidence": 0.9651
+        },
+        {
+          "text": "4183.45",
+          "confidence": 0.9636
+        },
+        {
+          "text": "4182.40",
+          "confidence": 0.9587
+        },
+        {
+          "text": "4181.35",
+          "confidence": 0.9634
+        },
+        {
+          "text": "4180.30",
+          "confidence": 0.9657
+        },
+        {
+          "text": "+",
+          "confidence": 0.7317
+        },
+        {
+          "text": "4178.20",
+          "confidence": 0.9677
+        },
+        {
+          "text": "4178.15",
+          "confidence": 0.9574
+        },
+        {
+          "text": "41 76:00",
+          "confidence": 0.7663
+        },
+        {
+          "text": "Volumes 250",
+          "confidence": 0.968
+        },
+        {
+          "text": "686",
+          "confidence": 0.9589
+        },
+        {
+          "text": "479.50",
+          "confidence": 0.961
+        },
+        {
+          "text": "480.00",
+          "confidence": 0.9655
+        },
+        {
+          "text": "489.00",
+          "confidence": 0.9689
+        },
+        {
+          "text": "457.00",
+          "confidence": 0.9652
+        },
+        {
+          "text": "VW",
+          "confidence": 0.5709
+        },
+        {
+          "text": "1",
+          "confidence": 0.7287
+        },
+        {
+          "text": "418.00",
+          "confidence": 0.9647
+        },
+        {
+          "text": "0",
+          "confidence": 0.8688
+        },
+        {
+          "text": "ep 02:00",
+          "confidence": 0.9689
+        },
+        {
+          "text": "30 Sep 02:20",
+          "confidence": 0.963
+        },
+        {
+          "text": "30 Sep 02:45",
+          "confidence": 0.9588
+        }
+      ]
+    },
+    {
+      "seconds": 1.41,
+      "frame": "01-0001.41s.jpg",
+      "lines": [
+        {
+          "text": "MS",
+          "confidence": 0.9445
+        },
+        {
+          "text": "|",
+          "confidence": 0.8245
+        },
+        {
+          "text": "» MS",
+          "confidence": 0.7124
+        },
+        {
+          "text": "4187.65",
+          "confidence": 0.9543
+        },
+        {
+          "text": "sold vs US Dollar",
+          "confidence": 0.9413
+        },
+        {
+          "text": "4180.00",
+          "confidence": 0.9662
+        },
+        {
+          "text": "4185.55",
+          "confidence": 0.9388
+        },
+        {
+          "text": "4184.50",
+          "confidence": 0.9638
+        },
+        {
+          "text": "4183.45",
+          "confidence": 0.9508
+        },
+        {
+          "text": "4182.40",
+          "confidence": 0.9675
+        },
+        {
+          "text": "4181.35",
+          "confidence": 0.956
+        },
+        {
+          "text": "4180.30",
+          "confidence": 0.9686
+        },
+        {
+          "text": "4178.20",
+          "confidence": 0.9675
+        },
+        {
+          "text": "4178.15",
+          "confidence": 0.965
+        },
+        {
+          "text": "4176.00",
+          "confidence": 0.9601
+        },
+        {
+          "text": "oe",
+          "confidence": 0.6637
+        },
+        {
+          "text": "/olumes 250",
+          "confidence": 0.9244
+        },
+        {
+          "text": "686",
+          "confidence": 0.9665
+        },
+        {
+          "text": "479.50",
+          "confidence": 0.9622
+        },
+        {
+          "text": "480.00",
+          "confidence": 0.9695
+        },
+        {
+          "text": "489.00",
+          "confidence": 0.9619
+        },
+        {
+          "text": "457.00",
+          "confidence": 0.9507
+        },
+        {
+          "text": "418.00",
+          "confidence": 0.9446
+        },
+        {
+          "text": "17",
+          "confidence": 0.9523
+        },
+        {
+          "text": "0",
+          "confidence": 0.8749
+        }
+      ]
+    },
+    {
+      "seconds": 2.81,
+      "frame": "02-0002.81s.jpg",
+      "lines": [
+        {
+          "text": "A",
+          "confidence": 0.7528
+        },
+        {
+          "text": "7",
+          "confidence": 0.8744
+        },
+        {
+          "text": "Mo",
+          "confidence": 0.9239
+        },
+        {
+          "text": "|",
+          "confidence": 0.7322
+        },
+        {
+          "text": "UUSD » MS",
+          "confidence": 0.8752
+        },
+        {
+          "text": "id vs US Dollar",
+          "confidence": 0.8836
+        },
+        {
+          "text": "4187.65",
+          "confidence": 0.9629
+        },
+        {
+          "text": "4180.00",
+          "confidence": 0.9675
+        },
+        {
+          "text": "4185.55",
+          "confidence": 0.9658
+        },
+        {
+          "text": "4184.50",
+          "confidence": 0.9636
+        },
+        {
+          "text": "4183.45",
+          "confidence": 0.9674
+        },
+        {
+          "text": "4182.40",
+          "confidence": 0.9612
+        },
+        {
+          "text": "4181.35",
+          "confidence": 0.9591
+        },
+        {
+          "text": "4180.30",
+          "confidence": 0.9672
+        },
+        {
+          "text": "Li",
+          "confidence": 0.656
+        },
+        {
+          "text": "4178.20",
+          "confidence": 0.9671
+        },
+        {
+          "text": "4178.15",
+          "confidence": 0.964
+        },
+        {
+          "text": "4176.00",
+          "confidence": 0.9666
+        },
+        {
+          "text": "ee",
+          "confidence": 0.77
+        },
+        {
+          "text": "250",
+          "confidence": 0.9621
+        },
+        {
+          "text": "686",
+          "confidence": 0.9698
+        },
+        {
+          "text": "479.50",
+          "confidence": 0.9649
+        },
+        {
+          "text": "480.00",
+          "confidence": 0.968
+        },
+        {
+          "text": "489.00",
+          "confidence": 0.9669
+        },
+        {
+          "text": "457.00",
+          "confidence": 0.9621
+        },
+        {
+          "text": "418.00",
+          "confidence": 0.9668
+        },
+        {
+          "text": "7",
+          "confidence": 0.6674
+        },
+        {
+          "text": "~",
+          "confidence": 0.7311
+        }
+      ]
+    },
+    {
+      "seconds": 4.22,
+      "frame": "03-0004.22s.jpg",
+      "lines": [
+        {
+          "text": "ae",
+          "confidence": 0.7458
+        },
+        {
+          "text": "USD » MS",
+          "confidence": 0.7838
+        },
+        {
+          "text": "vs US Dollar",
+          "confidence": 0.9346
+        },
+        {
+          "text": "4185.00",
+          "confidence": 0.9272
+        },
+        {
+          "text": "_ 4188.00",
+          "confidence": 0.607
+        },
+        {
+          "text": "4187.55",
+          "confidence": 0.6972
+        },
+        {
+          "text": "| AP1: 4183.00",
+          "confidence": 0.7945
+        },
+        {
+          "text": "4187.00",
+          "confidence": 0.9688
+        },
+        {
+          "text": "4185.35",
+          "confidence": 0.9642
+        },
+        {
+          "text": "4182.60",
+          "confidence": 0.9671
+        },
+        {
+          "text": "4181.35",
+          "confidence": 0.9631
+        },
+        {
+          "text": "4178.00",
+          "confidence": 0.9688
+        },
+        {
+          "text": "4179.25",
+          "confidence": 0.9664
+        },
+        {
+          "text": "4179.00",
+          "confidence": 0.965
+        },
+        {
+          "text": "4178.15",
+          "confidence": 0.9616
+        },
+        {
+          "text": "4179.00",
+          "confidence": 0.9657
+        },
+        {
+          "text": "4175.00",
+          "confidence": 0.9623
+        },
+        {
+          "text": "Volumes 250",
+          "confidence": 0.9639
+        },
+        {
+          "text": "665.00",
+          "confidence": 0.9677
+        }
+      ]
+    },
+    {
+      "seconds": 5.63,
+      "frame": "04-0005.63s.jpg",
+      "lines": [
+        {
+          "text": "SD*M5",
+          "confidence": 0.7182
+        },
+        {
+          "text": "s US Dollar",
+          "confidence": 0.9376
+        },
+        {
+          "text": "| TP1 TP1: 4185. 185.00",
+          "confidence": 0.8067
+        },
+        {
+          "text": "00 ---",
+          "confidence": 0.7871
+        },
+        {
+          "text": "4187.55",
+          "confidence": 0.967
+        },
+        {
+          "text": "| AP1: 4183.00",
+          "confidence": 0.9245
+        },
+        {
+          "text": "4187.00",
+          "confidence": 0.9658
+        },
+        {
+          "text": "4185.35",
+          "confidence": 0.9665
+        },
+        {
+          "text": "4182.60",
+          "confidence": 0.9654
+        },
+        {
+          "text": "4181.35",
+          "confidence": 0.9587
+        },
+        {
+          "text": "4178.00",
+          "confidence": 0.9672
+        },
+        {
+          "text": "4179.25",
+          "confidence": 0.9609
+        },
+        {
+          "text": "4179.00",
+          "confidence": 0.9668
+        },
+        {
+          "text": "4178.15",
+          "confidence": 0.9648
+        },
+        {
+          "text": "4179.00",
+          "confidence": 0.9659
+        },
+        {
+          "text": "4175.00",
+          "confidence": 0.9653
+        },
+        {
+          "text": "Volumes 250",
+          "confidence": 0.966
+        },
+        {
+          "text": "665.00",
+          "confidence": 0.9635
+        }
+      ]
+    },
+    {
+      "seconds": 7.04,
+      "frame": "05-0007.04s.jpg",
+      "lines": [
+        {
+          "text": "4185.35",
+          "confidence": 0.9672
+        },
+        {
+          "text": "4182.60",
+          "confidence": 0.9662
+        },
+        {
+          "text": "4184.35",
+          "confidence": 0.9545
+        },
+        {
+          "text": "4181.00",
+          "confidence": 0.9644
+        },
+        {
+          "text": "4189.25",
+          "confidence": 0.9562
+        },
+        {
+          "text": "4179.00",
+          "confidence": 0.9676
+        },
+        {
+          "text": "4178.25",
+          "confidence": 0.9548
+        },
+        {
+          "text": "4175.00",
+          "confidence": 0.9642
+        },
+        {
+          "text": "4175.00",
+          "confidence": 0.9638
+        },
+        {
+          "text": "665.00",
+          "confidence": 0.9698
+        },
+        {
+          "text": "Volumes 250",
+          "confidence": 0.964
+        },
+        {
+          "text": "4100.00",
+          "confidence": 0.9686
+        },
+        {
+          "text": "4500.00",
+          "confidence": 0.9657
+        },
+        {
+          "text": "|",
+          "confidence": 0.8727
+        },
+        {
+          "text": "4150.10",
+          "confidence": 0.9679
+        },
+        {
+          "text": "30 Sep 02:25",
+          "confidence": 0.9669
+        },
+        {
+          "text": "30 Sep 02:45",
+          "confidence": 0.9652
+        },
+        {
+          "text": "SY",
+          "confidence": 0.8465
+        },
+        {
+          "text": "16:23:35 (UTC)",
+          "confidence": 0.9695
+        },
+        {
+          "text": "% atito",
+          "confidence": 0.7854
+        }
+      ]
+    },
+    {
+      "seconds": 8.44,
+      "frame": "06-0008.44s.jpg",
+      "lines": [
+        {
+          "text": "13:15",
+          "confidence": 0.9231
+        },
+        {
+          "text": "al Ge",
+          "confidence": 0.6348
+        },
+        {
+          "text": "XAUUSD M5",
+          "confidence": 0.9434
+        },
+        {
+          "text": "Gold vs US Dollar",
+          "confidence": 0.9633
+        },
+        {
+          "text": "QB",
+          "confidence": 0.8745
+        },
+        {
+          "text": "—",
+          "confidence": 0.6745
+        },
+        {
+          "text": "XAUUSD M5",
+          "confidence": 0.9475
+        },
+        {
+          "text": "Gold vs US Dollar",
+          "confidence": 0.9681
+        },
+        {
+          "text": "4188.50",
+          "confidence": 0.96
+        },
+        {
+          "text": "4188.00",
+          "confidence": 0.9655
+        },
+        {
+          "text": "4187.00",
+          "confidence": 0.963
+        },
+        {
+          "text": "4185.35",
+          "confidence": 0.9653
+        },
+        {
+          "text": "4182.60",
+          "confidence": 0.9674
+        },
+        {
+          "text": "4184.35",
+          "confidence": 0.958
+        },
+        {
+          "text": "4184.00",
+          "confidence": 0.9613
+        },
+        {
+          "text": "4189.25",
+          "confidence": 0.9641
+        },
+        {
+          "text": "4179.00",
+          "confidence": 0.967
+        },
+        {
+          "text": "J",
+          "confidence": 0.6716
+        },
+        {
+          "text": "4178.15",
+          "confidence": 0.9602
+        }
+      ]
+    },
+    {
+      "seconds": 9.85,
+      "frame": "07-0009.85s.jpg",
+      "lines": [
+        {
+          "text": "13:16",
+          "confidence": 0.7962
+        },
+        {
+          "text": "Bu all",
+          "confidence": 0.7577
+        },
+        {
+          "text": "XAUUSD M5",
+          "confidence": 0.945
+        },
+        {
+          "text": "—",
+          "confidence": 0.7353
+        },
+        {
+          "text": "Gold vs US Dollar",
+          "confidence": 0.9637
+        },
+        {
+          "text": "Q",
+          "confidence": 0.8692
+        },
+        {
+          "text": "XAUUSD M5",
+          "confidence": 0.9391
+        },
+        {
+          "text": "Gold vs US Dollar",
+          "confidence": 0.9636
+        },
+        {
+          "text": "Analyze next resistance?",
+          "confidence": 0.9659
+        },
+        {
+          "text": "50",
+          "confidence": 0.8959
+        },
+        {
+          "text": "Set trailing stop? 4139.90",
+          "confidence": 0.8142
+        },
+        {
+          "text": "4187.00",
+          "confidence": 0.9669
+        },
+        {
+          "text": "4185.35",
+          "confidence": 0.9539
+        },
+        {
+          "text": "4182.60",
+          "confidence": 0.9676
+        },
+        {
+          "text": "4184.35",
+          "confidence": 0.9631
+        },
+        {
+          "text": "4184.00",
+          "confidence": 0.9587
+        },
+        {
+          "text": "4189.25",
+          "confidence": 0.9605
+        },
+        {
+          "text": "4179.00",
+          "confidence": 0.9625
+        },
+        {
+          "text": "4178.15",
+          "confidence": 0.9536
+        }
+      ]
+    }
+  ]
+}

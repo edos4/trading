@@ -1,0 +1,295 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+USD ~
+11.60
+11.40
+The best indicator on
+11.20
+TradingView is available for a
+11.00
+3-day free trial.
+10.80
+10.60
+10.40
+10.20
+10.00
+9.80
+9.60
+9.40
+9.20
+|
+8.80
+8.60
+BUY
+8.40
+8.20
+8.00
+12
+15
+16
+17
+18
+19
+
+[1.51s frame 01-0001.51s.jpg]
+USD ~
+11.60
+11.40
+The best indicator on
+11.20
+TradingView is available for a
+11.00
+3-day free trial
+10.80
+10.60
+10.40
+10.20
+10.00
+9.80
+9.60
+9.20
+ih
+8.99 |
+8.80
+8.60
+UY
+8.40
+8.20
+UNIVERSAL
+|
+8.00
+ULTIMATE Al
+| 16.18K
+12
+15
+16
+17
+18
+19
+
+[3.02s frame 02-0003.02s.jpg]
+USD ~
+11.60
+11.40
+The best indicator on
+11.20
+TradingView is available for a
+11.00
+3-day free trial.
+10.80
+10.60
+10.40
+10.20
+10.00
+9.80
+9.60
+9.00
+8.80
+8.60
+UY
+8.40
+8.20
+8.00
+12
+15
+16
+17
+18
+19
+
+[4.54s frame 03-0004.54s.jpg]
+USD ~
+11.60
+11.40
+The best indicator on
+11.20
+TradingView is available for a
+11.00
+3-day free trial
+10.80
+10.60
+10.40
+!
+10.00
+ii!
+9.60
+9.40
+9.20
+9.00
+8.80
+UY
+8.60
+BUY
+8.40
+ent
+8.20
+UNIVERSA\
+8.00
+ULTIMATE. Al
+12
+15
+16
+17
+18
+19
+
+[6.05s frame 04-0006.05s.jpg]
+USD ~
+11.60
+11.40
+The best indicator on
+11.20
+TradingView is available for a
+11.00
+3-day free trial.
+10.80
+10.60
+10.40
+10.16
+y
+10.00
+9.80
+|
+9.60
+ii!
+9.40
+9.20
+9.00
+8.80
+|
+BUY
+8.60
+BUY
+40
+8.20
+8.00
+Volume
+er
+12
+15
+16
+17
+18
+19
+2
+©)
+
+[7.56s frame 05-0007.56s.jpg]
+USD ~
+11.60
+11.40
+The best indicator on
+11.20
+TradingView is available for a
+11.00
+3-day free trial.
+10.80
+10.60
+10.40
+i
+10.00
+9.80
+ii!
+9.60
+ill
+9.40
+9.20
+9.00
+|
+8.80
+BUY
+8.60
+BUY
+8.40
+|
+8.20
+8.00
+Volume
+Non
+ef
+12
+15
+16
+17
+18
+19
+22
+©)
+
+[9.07s frame 06-0009.07s.jpg]
+USD ~
+11.60
+11.40
+The best indicator on
+11.20
+TradingView is available for a
+11.00
+3-day free trial.
+10.80
+10.60
+10.40
+tf
+10.08
+10.06
+U.UU
+9.80
+|
+ii!
+9.60
+9.40
+9.20
+9.00
+8.80
+BUY
+8.60
+8.20
+8.00
+i
+15
+16
+17
+18
+19
+22
+2
+©)
+
+[10.58s frame 07-0010.58s.jpg]
+USD ~
+11.60
+11.40
+The best indicator on
+11.20
+TradingView is available for a
+11.00
+3-day free trial.
+10.80
+10.60
+10.40
+10.20
+i!
+10.07
+10.02
+y'
+19:37
+9.80
+9.60
+9.40
+9.20
+9.00
+8.80
+BUY
+8.60
+8.20
+A
+8.00
+Volume = G
+15
+16
+17
+18
+19
+22
+23
+©)

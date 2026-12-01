@@ -1,0 +1,38 @@
+1
+00:00:00,000 --> 00:00:02,881
+Is also what we call a supply
+zone. So when there's a huge
+
+2
+00:00:02,881 --> 00:00:05,601
+amount of sell orders in the
+market just like this. What
+
+3
+00:00:05,601 --> 00:00:08,401
+happens is that there is
+going to be some remaining sell
+
+4
+00:00:08,401 --> 00:00:11,921
+orders within this area itself.
+Remaining sell orders which
+
+5
+00:00:11,921 --> 00:00:14,881
+haven't been triggered yet. So
+the next time price come back
+
+6
+00:00:14,881 --> 00:00:18,081
+to the same zone the remaining
+sell orders will get executed
+
+7
+00:00:18,081 --> 00:00:20,321
+and that's what allow price to
+actually move down
+
+8
+00:00:20,321 --> 00:00:24,161
+significantly just like this.

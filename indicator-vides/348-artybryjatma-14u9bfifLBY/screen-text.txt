@@ -1,0 +1,36 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+|
+I i
+
+[3.23s frame 01-0003.23s.jpg]
+YOU
+
+[6.47s frame 02-0006.47s.jpg]
+J
+|
+
+[9.70s frame 03-0009.70s.jpg]
+=
+
+[12.94s frame 04-0012.94s.jpg]
+We
+ACK!
+
+[16.17s frame 05-0016.17s.jpg]
+RIDE
+i
+|
+
+[19.41s frame 06-0019.41s.jpg]
+\
+premit
+=
+
+[22.64s frame 07-0022.64s.jpg]
+premit
+LOOR
+i
+uA
+Jud wi

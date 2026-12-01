@@ -1,0 +1,44 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+The Breakout Pattern Traders Love
+Bullish Fl
+ih
+ent
+|
+
+[2.12s frame 01-0002.12s.jpg]
+The Breakout Pattern Traders Love
+Bullish Fl
+ent
+|
+
+[4.24s frame 02-0004.24s.jpg]
+The Breakout Pattern Traders Love
+Bullish FI
+ent
+
+[6.36s frame 03-0006.36s.jpg]
+The Breakout Pattern Traders Love
+Bullish Fl
+ent
+
+[8.49s frame 04-0008.49s.jpg]
+The Breakout Pattern Traders Love
+Bullish Fl
+ent
+
+[10.61s frame 05-0010.61s.jpg]
+The Breakout Pattern Traders Love
+Bullish Fl
+ent
+
+[12.73s frame 06-0012.73s.jpg]
+The Breakout Pattern Traders Love
+Bullish Fl
+ent
+
+[14.85s frame 07-0014.85s.jpg]
+The Breakout Pattern Traders Love
+Bullish Fl
+ent

@@ -1,0 +1,210 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+i
+|
+i
+|
+| | |
+
+[3.98s frame 01-0003.98s.jpg]
+ris
+bottom 3
+10:30
+11:00
+11:30
+12:00
+12:30
+13:00
+13:30
+14:00
+14:30
+15:00
+15:30
+16:00
+1
+TS
+
+[7.97s frame 02-0007.97s.jpg]
+RESISTANCE
+é i
+SUPPORT
+bottom 1
+2
+View
+6M YTD 5Y AU
+
+[11.95s frame 03-0011.95s.jpg]
+USDT
+2
+2,495.00
+2,492.50
+2,490.00
+2,487.50
+2,485.00
+Ly
+2,482.50
+2,480.00
+2,477.50
+2,475.00
+2,472.50
+2,470.00
+2,467.50
+2,465.00
+2,462.50
+2,460.00
+2,457.50
+2,455.00
+2,452.50
+2,450.00
+2,447.50
+2,445.00
+2,442.50
+2,440.00
+2,437.50
+2,435.00
+2,432.50
+2,430.00
+2,427.50
+2,425.00
+bottom 3
+2,422.50
+12:00
+12:30
+13:00
+13:30
+14:00
+15:00
+15:30
+16:00
+16:
+
+[15.93s frame 04-0015.93s.jpg]
+USOT
+2,495.00
+2,492.50
+TAR
+2,490.00
+2,487.50
+2,485.00
+2,482.50
+2,480.00
+2,477.50
+2,475.00
+2,472.50
+2,470.00
+2,467.50
+2,465.00
+2,462.50
+2,460.00
+2,457.50
+2,455.00
+2,452.50
+2,450.00
+2,447.50
+2,445.00
+2,442.50
+2,440.00
+2,437.50
+2,435.00
+2,432.50
+2,430.00
+2,427.50
+2,425.00
+‘tom 3
+2,422.50
+00
+12:30
+13:00
+13:30
+14:00
+14:30
+15:00
+15:30
+16:00
+16:
+®
+
+[19.92s frame 05-0019.92s.jpg]
+TRADING BOOK
+Triple Bottom
+- The downtrend is necessary for the formation of the “Triple Bottom”.
+The longer is its duration, the more reliable will be the signal for the
+formation of this model
+- Three lows should form a clear line of support
+- The trading volume decreases as the figure is formed, but the growth
+of trading volume is possible on the peaks. But with each peak the
+volume is less.
+- Confirmation of the figure occurs only after the resistance line
+(neck) is broken.
+- You can open a position using two entry options
+- TARGET - (the place where you want to close an open position)
+econd
+io
+m
+5
+
+[23.90s frame 06-0023.90s.jpg]
+TARGET
+STOP-LOSS
+3
+00
+11:30
+12:00
+12:30
+13:00
+13:30
+14:00
+14:30
+15:00
+15:30
+16:00
+
+[27.88s frame 07-0027.88s.jpg]
+2,495.00
+2,492.50
+RGET
+2,490.00
+2,487.50
+2,485.00
+2,482.50
+|
+2,480.00
+2,477.50
+ul
+2,475.00
+2,472.50
+2,470.00
+2,467.50
+fl
+2,465.00
+2,462.50
+2,460.00
+2,457.50
+2,455.00
+2,452.50
+2,450.00
+STOP-LOSS
+2,447.50
+2,445.00
+2,442.50
+2,440.00
+2,437.50
+2,435.00
+2,432.50
+2,430.00
+2,427.50
+2,425.00
+bottom 3
+2,422.50
+12:00
+12:30
+13:00
+13:30
+14:00
+14:30
+15:00
+15:30
+16:00
+16:
+®

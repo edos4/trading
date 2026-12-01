@@ -1,0 +1,24 @@
+{
+  "index": 210,
+  "creator": "Mrr Daady",
+  "url": "https://www.facebook.com/share/r/19vUM2dekU/",
+  "group": "9:04 AM (17)",
+  "directory": "210-mrr-daady-19vUM2dekU",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:11:38.765950+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 1222571,
+    "sha256": "306874b2ffaecda0288a08b13667e8427701b2393aa075a51f1f7f343965010c",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:11:43.524918+00:00"
+  },
+  "title": "66K views · 259 reactions | 🥸Put your trading knowledge to the test right now. Would you enter a buy or sell position here? #CryptoTrading #PriceAction #LearnToTrade | Mrr Daady",
+  "video_id": "28409948705339641",
+  "duration": 10.16,
+  "resolved_url": "https://m.facebook.com/watch/?v=28409948705339641&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.292659+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text, and saved caption; no useful spoken rule set"
+}

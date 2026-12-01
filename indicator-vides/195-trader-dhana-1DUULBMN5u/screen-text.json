@@ -1,0 +1,249 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Bull Cup & Handle pattern",
+          "confidence": 0.9508
+        },
+        {
+          "text": "Resistance line",
+          "confidence": 0.9677
+        },
+        {
+          "text": "if",
+          "confidence": 0.6031
+        }
+      ]
+    },
+    {
+      "seconds": 2.74,
+      "frame": "01-0002.74s.jpg",
+      "lines": [
+        {
+          "text": "Bull Cup & Handle pattern",
+          "confidence": 0.9496
+        },
+        {
+          "text": "Resistance line",
+          "confidence": 0.9642
+        },
+        {
+          "text": "i",
+          "confidence": 0.801
+        },
+        {
+          "text": "al",
+          "confidence": 0.7375
+        },
+        {
+          "text": "\"",
+          "confidence": 0.8024
+        },
+        {
+          "text": "Ih",
+          "confidence": 0.5959
+        },
+        {
+          "text": "|",
+          "confidence": 0.578
+        }
+      ]
+    },
+    {
+      "seconds": 5.47,
+      "frame": "02-0005.47s.jpg",
+      "lines": [
+        {
+          "text": "Bull Cup & Handle pattern",
+          "confidence": 0.9533
+        },
+        {
+          "text": "Resistance line",
+          "confidence": 0.963
+        },
+        {
+          "text": "3",
+          "confidence": 0.5789
+        },
+        {
+          "text": "~",
+          "confidence": 0.8508
+        },
+        {
+          "text": "RESISTANCE LINE",
+          "confidence": 0.9559
+        },
+        {
+          "text": "|",
+          "confidence": 0.6961
+        },
+        {
+          "text": "to?",
+          "confidence": 0.6039
+        },
+        {
+          "text": "| |",
+          "confidence": 0.7443
+        },
+        {
+          "text": "|",
+          "confidence": 0.7747
+        },
+        {
+          "text": "|",
+          "confidence": 0.8648
+        },
+        {
+          "text": "|",
+          "confidence": 0.9154
+        }
+      ]
+    },
+    {
+      "seconds": 8.21,
+      "frame": "03-0008.21s.jpg",
+      "lines": [
+        {
+          "text": "Bull Cup & Handle pattern",
+          "confidence": 0.9531
+        },
+        {
+          "text": "Resistance line",
+          "confidence": 0.9583
+        },
+        {
+          "text": "S",
+          "confidence": 0.7905
+        },
+        {
+          "text": "RESISTANCE LINE",
+          "confidence": 0.9623
+        },
+        {
+          "text": "lb",
+          "confidence": 0.6179
+        }
+      ]
+    },
+    {
+      "seconds": 10.94,
+      "frame": "04-0010.94s.jpg",
+      "lines": [
+        {
+          "text": "Bull Cup & Handle pattern",
+          "confidence": 0.9514
+        },
+        {
+          "text": "Resistance line",
+          "confidence": 0.9649
+        },
+        {
+          "text": "BREAKOUT",
+          "confidence": 0.647
+        }
+      ]
+    },
+    {
+      "seconds": 13.68,
+      "frame": "05-0013.68s.jpg",
+      "lines": [
+        {
+          "text": "Bull Cup & Handle pattern",
+          "confidence": 0.9505
+        },
+        {
+          "text": "Resistance line",
+          "confidence": 0.9631
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.9604
+        },
+        {
+          "text": "@",
+          "confidence": 0.7706
+        },
+        {
+          "text": "OUT",
+          "confidence": 0.8522
+        },
+        {
+          "text": "—",
+          "confidence": 0.5948
+        },
+        {
+          "text": "YA",
+          "confidence": 0.7473
+        }
+      ]
+    },
+    {
+      "seconds": 16.41,
+      "frame": "06-0016.41s.jpg",
+      "lines": [
+        {
+          "text": "Bull Cup & Handle pattern",
+          "confidence": 0.9534
+        },
+        {
+          "text": "Resistance line",
+          "confidence": 0.9644
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.8974
+        },
+        {
+          "text": "7 \\",
+          "confidence": 0.6706
+        },
+        {
+          "text": "\\/",
+          "confidence": 0.8778
+        },
+        {
+          "text": "oe",
+          "confidence": 0.598
+        },
+        {
+          "text": "BR",
+          "confidence": 0.8035
+        },
+        {
+          "text": "OUT",
+          "confidence": 0.9216
+        },
+        {
+          "text": "|",
+          "confidence": 0.6826
+        }
+      ]
+    },
+    {
+      "seconds": 19.15,
+      "frame": "07-0019.15s.jpg",
+      "lines": [
+        {
+          "text": "Bull Cup & Handle pattern",
+          "confidence": 0.9533
+        },
+        {
+          "text": "Resistance line",
+          "confidence": 0.9598
+        },
+        {
+          "text": "S",
+          "confidence": 0.7257
+        },
+        {
+          "text": "i",
+          "confidence": 0.6982
+        }
+      ]
+    }
+  ]
+}

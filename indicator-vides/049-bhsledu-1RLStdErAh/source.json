@@ -1,0 +1,24 @@
+{
+  "index": 49,
+  "creator": "bhsledu",
+  "url": "https://www.facebook.com/share/v/1RLStdErAh/",
+  "group": "8:41 AM (10)",
+  "directory": "049-bhsledu-1RLStdErAh",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 2,
+  "last_attempt_at": "2026-11-15T13:23:59.731407+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 14422125,
+    "sha256": "26942452c7ccb09f9d61bbd8844e22f66d70eb940a87c02c81d44af2a48b47d7",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:24:06.249396+00:00"
+  },
+  "title": "Triangles | Elliott Wave Corrections Pt 4",
+  "video_id": "1759308425328638",
+  "duration": 171.5,
+  "resolved_url": "https://m.facebook.com/watch/?v=1759308425328638&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.235496+00:00",
+  "review_method": "manual synthesis of the complete machine transcript, saved caption, and timestamped recognized diagram text"
+}

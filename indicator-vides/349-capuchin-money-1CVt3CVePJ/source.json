@@ -1,0 +1,24 @@
+{
+  "index": 349,
+  "creator": "Capuchin Money",
+  "url": "https://www.facebook.com/share/r/1CVt3CVePJ/",
+  "group": "9:13 AM (14)",
+  "directory": "349-capuchin-money-1CVt3CVePJ",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:17:17.713747+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 962348,
+    "sha256": "b4cfb7a826098a95594d85389a01233c50467da54e27bcb07364384298896944",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:17:23.205822+00:00"
+  },
+  "title": "466K views · 4.3K reactions | Trading Mindset Trading Psychology #riskmanagement #fomo #investing | Capuchin Money",
+  "video_id": "1454951129851657",
+  "duration": 16.601,
+  "resolved_url": "https://m.facebook.com/watch/?v=1454951129851657&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.330052+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

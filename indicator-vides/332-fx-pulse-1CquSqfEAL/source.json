@@ -1,0 +1,24 @@
+{
+  "index": 332,
+  "creator": "FX PULSE",
+  "url": "https://www.facebook.com/share/r/1CquSqfEAL/",
+  "group": "9:12 AM (16)",
+  "directory": "332-fx-pulse-1CquSqfEAL",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:16:32.124538+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 351772,
+    "sha256": "cc9fad50cb9f43d81bbb182878f351cd149f80138b09a2e8e10a516d2094dc20",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:16:39.121162+00:00"
+  },
+  "title": "5.3K views · 30 reactions | https://t.me/+YJMCXDj1H91iZWY8 Confirmed breakouts offer high-probability trade setups when paired with proper patience. Wait for the retest to manage risk effectively and maximize reward. #BreakoutTrading #PriceAction #ForexEducation #TradingStrategy | FX PULSE",
+  "video_id": "1639775034224733",
+  "duration": 5.04,
+  "resolved_url": "https://m.facebook.com/watch/?v=1639775034224733&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.325003+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

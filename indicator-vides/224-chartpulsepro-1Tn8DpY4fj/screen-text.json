@@ -1,0 +1,172 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 1.33,
+      "frame": "01-0001.33s.jpg",
+      "lines": [
+        {
+          "text": "INVERTED H&S >",
+          "confidence": 0.8501
+        },
+        {
+          "text": "BULL",
+          "confidence": 0.9276
+        },
+        {
+          "text": "|",
+          "confidence": 0.8518
+        },
+        {
+          "text": "\\",
+          "confidence": 0.7992
+        }
+      ]
+    },
+    {
+      "seconds": 2.65,
+      "frame": "02-0002.65s.jpg",
+      "lines": [
+        {
+          "text": "INVERTED H&S >",
+          "confidence": 0.8501
+        },
+        {
+          "text": "BULL TRAP{VA",
+          "confidence": 0.7414
+        },
+        {
+          "text": "|",
+          "confidence": 0.8518
+        }
+      ]
+    },
+    {
+      "seconds": 3.98,
+      "frame": "03-0003.98s.jpg",
+      "lines": [
+        {
+          "text": "INVERTED H&S >",
+          "confidence": 0.8501
+        },
+        {
+          "text": "BULL TRAP{VA",
+          "confidence": 0.7414
+        },
+        {
+          "text": "|",
+          "confidence": 0.8518
+        }
+      ]
+    },
+    {
+      "seconds": 5.3,
+      "frame": "04-0005.30s.jpg",
+      "lines": [
+        {
+          "text": "INVERTED H&S >",
+          "confidence": 0.8496
+        },
+        {
+          "text": "BULL TRAP{VA",
+          "confidence": 0.7738
+        },
+        {
+          "text": "\\",
+          "confidence": 0.79
+        }
+      ]
+    },
+    {
+      "seconds": 6.63,
+      "frame": "05-0006.63s.jpg",
+      "lines": [
+        {
+          "text": "INVERTED H&S >",
+          "confidence": 0.8496
+        },
+        {
+          "text": "BULL TRAP{VA",
+          "confidence": 0.7738
+        },
+        {
+          "text": "|",
+          "confidence": 0.7766
+        },
+        {
+          "text": "|",
+          "confidence": 0.834
+        },
+        {
+          "text": "ENTRY CANDLE",
+          "confidence": 0.9524
+        },
+        {
+          "text": "|",
+          "confidence": 0.9142
+        },
+        {
+          "text": "|",
+          "confidence": 0.9375
+        }
+      ]
+    },
+    {
+      "seconds": 7.96,
+      "frame": "06-0007.96s.jpg",
+      "lines": [
+        {
+          "text": "INVERTED H&S",
+          "confidence": 0.7797
+        },
+        {
+          "text": "BULL",
+          "confidence": 0.9296
+        },
+        {
+          "text": "|",
+          "confidence": 0.6725
+        },
+        {
+          "text": "ENTRY CANDLE",
+          "confidence": 0.9656
+        },
+        {
+          "text": ">",
+          "confidence": 0.758
+        },
+        {
+          "text": "|",
+          "confidence": 0.9422
+        },
+        {
+          "text": "ChartPulsePro",
+          "confidence": 0.917
+        },
+        {
+          "text": "|",
+          "confidence": 0.869
+        }
+      ]
+    },
+    {
+      "seconds": 9.28,
+      "frame": "07-0009.28s.jpg",
+      "lines": [
+        {
+          "text": "Learn More With",
+          "confidence": 0.9648
+        },
+        {
+          "text": "ChartPulsePro",
+          "confidence": 0.9153
+        }
+      ]
+    }
+  ]
+}

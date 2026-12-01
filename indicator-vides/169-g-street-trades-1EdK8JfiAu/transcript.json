@@ -1,0 +1,157 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:21:53.432088+00:00",
+  "language": "en",
+  "language_probability": 0.9992719292640686,
+  "duration": 78.181625,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.8,
+      "text": "All the best traders in the world are hiding this one strategy.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 2.8,
+      "end": 6.48,
+      "text": "I'm not here to waste your time so give me 60 seconds and I'll expose it to you.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 6.48,
+      "end": 8.32,
+      "text": "Step one is the indicators.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 8.32,
+      "end": 10.0,
+      "text": "VWAP and the 9 EMA.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 10.0,
+      "end": 12.48,
+      "text": "Pull up your trading view, type in VWAP and select.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 12.48,
+      "end": 15.2,
+      "text": "Then type in EMA and set the value to 9.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 15.2,
+      "end": 17.68,
+      "text": "We're going to execute on the 5 minute time frame.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 17.68,
+      "end": 21.2,
+      "text": "So once price starts stretching away from the 9 EMA and VWAP,",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 21.2,
+      "end": 22.8,
+      "text": "that's when we start watching.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 22.8,
+      "end": 25.76,
+      "text": "Wait for a candle that wicks hard and then stalls out.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 25.76,
+      "end": 27.44,
+      "text": "That's your exhaustion candle.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 27.44,
+      "end": 29.6,
+      "text": "When the next candle breaks the low of it,",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 29.6,
+      "end": 35.12,
+      "text": "go short. And if price was dumping instead, just flip it. Break of the high, go long.",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.068
+    },
+    {
+      "start": 35.12,
+      "end": 39.92,
+      "text": "Stop goes just above the wick and target is right back at VWAP. Do not enter on the exhaustion",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.068
+    },
+    {
+      "start": 39.92,
+      "end": 45.92,
+      "text": "candle itself. Wait for the break. That one rule will save you a ton of money. Look here,",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.068
+    },
+    {
+      "start": 45.92,
+      "end": 51.52,
+      "text": "price ripped way above VWAP. This candle wicks and stalls, and this next one breaks the low.",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.068
+    },
+    {
+      "start": 51.52,
+      "end": 55.6,
+      "text": "That's your entry. As you can see, you could have caught this entire move back down.",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.068
+    },
+    {
+      "start": 55.6,
+      "end": 61.84,
+      "text": "and your exit would have been right here at VWAP. Same thing here, stretched, stalled, break, entry,",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 61.84,
+      "end": 66.96,
+      "text": "straight back to the mean. It's a pretty simple method. It's called EMT or Exhaustion Mean Theory",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 66.96,
+      "end": 72.8,
+      "text": "and it's how I've passed over 60 prop firm evals and secured multiple payouts. And if you want my",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 72.8,
+      "end": 78.0,
+      "text": "free full five step EMT entry checklist, just comment EMT and I'll DM it right to you.",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.011
+    }
+  ]
+}

@@ -1,0 +1,509 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 6.0,
+      "frame": "01-0006.00s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 12.0,
+      "frame": "02-0012.00s.jpg",
+      "lines": [
+        {
+          "text": "Indicators, metrics, and strategies",
+          "confidence": 0.9637
+        },
+        {
+          "text": "PERSONAL",
+          "confidence": 0.9616
+        },
+        {
+          "text": "Indicators",
+          "confidence": 0.9469
+        },
+        {
+          "text": "Stra",
+          "confidence": 0.9517
+        },
+        {
+          "text": "My scripts",
+          "confidence": 0.7647
+        },
+        {
+          "text": "SCRIPT NAME",
+          "confidence": 0.9619
+        },
+        {
+          "text": "24-hour Volume",
+          "confidence": 0.9638
+        },
+        {
+          "text": "Purchased",
+          "confidence": 0.9632
+        },
+        {
+          "text": "BUILT-IN",
+          "confidence": 0.9552
+        },
+        {
+          "text": "Accumulation/Distri",
+          "confidence": 0.7062
+        },
+        {
+          "text": "Advance Decline Line",
+          "confidence": 0.9636
+        },
+        {
+          "text": "Technicals",
+          "confidence": 0.9618
+        },
+        {
+          "text": "Advance Decline",
+          "confidence": 0.9568
+        },
+        {
+          "text": "di] Fundamentals",
+          "confidence": 0.7849
+        },
+        {
+          "text": "Advance/Decline Rati",
+          "confidence": 0.9298
+        },
+        {
+          "text": "COMMUNITY",
+          "confidence": 0.944
+        },
+        {
+          "text": "Arnaud Legoux",
+          "confidence": 0.9225
+        },
+        {
+          "text": "[] picks",
+          "confidence": 0.7683
+        },
+        {
+          "text": "Aroon Oscillator",
+          "confidence": 0.9343
+        },
+        {
+          "text": "Auto Fib Extension",
+          "confidence": 0.9413
+        },
+        {
+          "text": "Trending",
+          "confidence": 0.9627
+        },
+        {
+          "text": "Auto Fib Retracement|",
+          "confidence": 0.9257
+        },
+        {
+          "text": "Store",
+          "confidence": 0.9688
+        },
+        {
+          "text": "Auto Key Levels sem”",
+          "confidence": 0.8591
+        },
+        {
+          "text": "Auto Pitchfork",
+          "confidence": 0.9655
+        },
+        {
+          "text": "uto",
+          "confidence": 0.735
+        },
+        {
+          "text": "ine",
+          "confidence": 0.6257
+        }
+      ]
+    },
+    {
+      "seconds": 17.99,
+      "frame": "03-0017.99s.jpg",
+      "lines": [
+        {
+          "text": "v",
+          "confidence": 0.5723
+        },
+        {
+          "text": "024,205.70 H24,209.70 C24,208.60 +3.30 (+0.01%)",
+          "confidence": 0.8985
+        }
+      ]
+    },
+    {
+      "seconds": 23.99,
+      "frame": "04-0023.99s.jpg",
+      "lines": [
+        {
+          "text": "LuxAlgo - Smart Money Concepts",
+          "confidence": 0.8995
+        },
+        {
+          "text": "Inputs",
+          "confidence": 0.9455
+        },
+        {
+          "text": "Style",
+          "confidence": 0.9657
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9632
+        },
+        {
+          "text": "SMART MON",
+          "confidence": 0.9621
+        },
+        {
+          "text": "INCEP",
+          "confidence": 0.7049
+        },
+        {
+          "text": "Mode",
+          "confidence": 0.9606
+        },
+        {
+          "text": "Style",
+          "confidence": 0.9596
+        },
+        {
+          "text": "Candies",
+          "confidence": 0.623
+        },
+        {
+          "text": "REA",
+          "confidence": 0.9639
+        },
+        {
+          "text": "R",
+          "confidence": 0.9281
+        },
+        {
+          "text": "A",
+          "confidence": 0.7383
+        },
+        {
+          "text": "TRUCT",
+          "confidence": 0.9194
+        },
+        {
+          "text": "Show Internal Structure",
+          "confidence": 0.9651
+        },
+        {
+          "text": "Bullish Structure All",
+          "confidence": 0.8408
+        },
+        {
+          "text": "v",
+          "confidence": 0.8447
+        },
+        {
+          "text": "Bearish Structure All",
+          "confidence": 0.8967
+        },
+        {
+          "text": "~",
+          "confidence": 0.8023
+        },
+        {
+          "text": "Defaults",
+          "confidence": 0.9613
+        },
+        {
+          "text": "v",
+          "confidence": 0.8443
+        }
+      ]
+    },
+    {
+      "seconds": 29.99,
+      "frame": "05-0029.99s.jpg",
+      "lines": [
+        {
+          "text": "LuxAlgo - Smart Money Concepts",
+          "confidence": 0.8779
+        },
+        {
+          "text": "Inputs",
+          "confidence": 0.9383
+        },
+        {
+          "text": "Style",
+          "confidence": 0.9673
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9697
+        },
+        {
+          "text": "Swing Label Size",
+          "confidence": 0.9525
+        },
+        {
+          "text": "small",
+          "confidence": 0.5989
+        },
+        {
+          "text": "(_] Bhow Swings Points 50",
+          "confidence": 0.7988
+        },
+        {
+          "text": "Show Strong/Weak High/Low",
+          "confidence": 0.9331
+        },
+        {
+          "text": "ORDER BLOCKS",
+          "confidence": 0.9617
+        },
+        {
+          "text": "Internat Order Blocks",
+          "confidence": 0.9186
+        },
+        {
+          "text": "Swing Order Blocks",
+          "confidence": 0.965
+        },
+        {
+          "text": "Order Block Filter",
+          "confidence": 0.9672
+        },
+        {
+          "text": "Atr",
+          "confidence": 0.9243
+        },
+        {
+          "text": "v",
+          "confidence": 0.8874
+        },
+        {
+          "text": "Order Block Mitigation",
+          "confidence": 0.9668
+        },
+        {
+          "text": "Defaults",
+          "confidence": 0.9654
+        },
+        {
+          "text": "v",
+          "confidence": 0.8734
+        }
+      ]
+    },
+    {
+      "seconds": 35.99,
+      "frame": "06-0035.99s.jpg",
+      "lines": [
+        {
+          "text": "LuxAlgo - Smart Money",
+          "confidence": 0.944
+        },
+        {
+          "text": "Inputs",
+          "confidence": 0.941
+        },
+        {
+          "text": "Style",
+          "confidence": 0.9684
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9697
+        },
+        {
+          "text": "small",
+          "confidence": 0.9544
+        },
+        {
+          "text": "Swing Label Size",
+          "confidence": 0.9541
+        },
+        {
+          "text": "50",
+          "confidence": 0.9694
+        },
+        {
+          "text": "Show Strong/Weak High/Low",
+          "confidence": 0.9402
+        },
+        {
+          "text": "ORDER BLOCKS",
+          "confidence": 0.9566
+        },
+        {
+          "text": "3%",
+          "confidence": 0.9605
+        },
+        {
+          "text": "Order Block Filter",
+          "confidence": 0.9668
+        },
+        {
+          "text": "Atr",
+          "confidence": 0.9125
+        },
+        {
+          "text": "v",
+          "confidence": 0.8792
+        },
+        {
+          "text": "Order Block Mitigation",
+          "confidence": 0.966
+        },
+        {
+          "text": "High/Low",
+          "confidence": 0.8596
+        },
+        {
+          "text": "Defaults",
+          "confidence": 0.9677
+        },
+        {
+          "text": "v",
+          "confidence": 0.8998
+        }
+      ]
+    },
+    {
+      "seconds": 41.99,
+      "frame": "07-0041.99s.jpg",
+      "lines": [
+        {
+          "text": "LuxAlgo - Smart Money Concepts X",
+          "confidence": 0.8863
+        },
+        {
+          "text": "Inputs",
+          "confidence": 0.9263
+        },
+        {
+          "text": "Style",
+          "confidence": 0.9671
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9697
+        },
+        {
+          "text": "Label Size",
+          "confidence": 0.966
+        },
+        {
+          "text": "tiny",
+          "confidence": 0.9699
+        },
+        {
+          "text": "FAIR VALU",
+          "confidence": 0.8204
+        },
+        {
+          "text": "Ar",
+          "confidence": 0.8458
+        },
+        {
+          "text": "Auto Threshold",
+          "confidence": 0.9662
+        },
+        {
+          "text": "Timeframe",
+          "confidence": 0.9648
+        },
+        {
+          "text": "Chart",
+          "confidence": 0.9677
+        },
+        {
+          "text": "v",
+          "confidence": 0.8769
+        },
+        {
+          "text": "Bullish FVG",
+          "confidence": 0.9134
+        },
+        {
+          "text": "Bearish FVG",
+          "confidence": 0.9276
+        },
+        {
+          "text": "Defaults",
+          "confidence": 0.9686
+        },
+        {
+          "text": "v",
+          "confidence": 0.8599
+        }
+      ]
+    },
+    {
+      "seconds": 47.98,
+      "frame": "08-0047.98s.jpg",
+      "lines": [
+        {
+          "text": "LuxAlgo - Smart Money Concepts",
+          "confidence": 0.8652
+        },
+        {
+          "text": "Inputs",
+          "confidence": 0.9365
+        },
+        {
+          "text": "Style",
+          "confidence": 0.9679
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9663
+        },
+        {
+          "text": "HIGHS & LOWS",
+          "confidence": 0.9436
+        },
+        {
+          "text": "[Weekly",
+          "confidence": 0.559
+        },
+        {
+          "text": "a",
+          "confidence": 0.7815
+        },
+        {
+          "text": "a",
+          "confidence": 0.5512
+        },
+        {
+          "text": "REMIUM & DISCOUNT",
+          "confidence": 0.9337
+        },
+        {
+          "text": "Premium Zone",
+          "confidence": 0.9676
+        },
+        {
+          "text": "a",
+          "confidence": 0.5506
+        },
+        {
+          "text": "Equilibrium Zone",
+          "confidence": 0.9662
+        },
+        {
+          "text": "Defaults",
+          "confidence": 0.9641
+        },
+        {
+          "text": "v",
+          "confidence": 0.8936
+        }
+      ]
+    }
+  ]
+}

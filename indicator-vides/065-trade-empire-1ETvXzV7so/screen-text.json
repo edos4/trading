@@ -1,0 +1,1101 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate Buy & Sell",
+          "confidence": 0.9546
+        },
+        {
+          "text": "TradingView Indicator I’ve",
+          "confidence": 0.8502
+        },
+        {
+          "text": "Tried",
+          "confidence": 0.9675
+        },
+        {
+          "text": "fe",
+          "confidence": 0.575
+        },
+        {
+          "text": "a",
+          "confidence": 0.7535
+        },
+        {
+          "text": "|",
+          "confidence": 0.8255
+        }
+      ]
+    },
+    {
+      "seconds": 9.61,
+      "frame": "01-0009.61s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate Buy & Sell",
+          "confidence": 0.9547
+        },
+        {
+          "text": "TradingView Indicator I’ve",
+          "confidence": 0.8489
+        },
+        {
+          "text": "Tried",
+          "confidence": 0.9661
+        }
+      ]
+    },
+    {
+      "seconds": 19.21,
+      "frame": "02-0019.21s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate Buy & Sell",
+          "confidence": 0.9516
+        },
+        {
+          "text": "TradingView Indicator I’ve",
+          "confidence": 0.8216
+        },
+        {
+          "text": "Tried",
+          "confidence": 0.9677
+        },
+        {
+          "text": "—>",
+          "confidence": 0.5693
+        },
+        {
+          "text": "| i j",
+          "confidence": 0.7143
+        },
+        {
+          "text": "rl",
+          "confidence": 0.7456
+        },
+        {
+          "text": "|",
+          "confidence": 0.8853
+        }
+      ]
+    },
+    {
+      "seconds": 28.82,
+      "frame": "03-0028.82s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate Buy & Sell",
+          "confidence": 0.9531
+        },
+        {
+          "text": "TradingView Indicator I’ve",
+          "confidence": 0.8184
+        },
+        {
+          "text": "Tried",
+          "confidence": 0.9674
+        },
+        {
+          "text": "|",
+          "confidence": 0.9402
+        },
+        {
+          "text": "BUYER vs SELLE |",
+          "confidence": 0.8355
+        },
+        {
+          "text": "|",
+          "confidence": 0.902
+        }
+      ]
+    },
+    {
+      "seconds": 38.42,
+      "frame": "04-0038.42s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate Buy & Sell",
+          "confidence": 0.9545
+        },
+        {
+          "text": "TradingView Indicator",
+          "confidence": 0.9388
+        },
+        {
+          "text": "Tried",
+          "confidence": 0.9669
+        },
+        {
+          "text": "if",
+          "confidence": 0.6014
+        },
+        {
+          "text": "L",
+          "confidence": 0.5501
+        },
+        {
+          "text": "COM Ph",
+          "confidence": 0.8805
+        }
+      ]
+    },
+    {
+      "seconds": 48.03,
+      "frame": "05-0048.03s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate Buy & Sell",
+          "confidence": 0.9542
+        },
+        {
+          "text": "TradingView Indicator",
+          "confidence": 0.9435
+        },
+        {
+          "text": "Tried",
+          "confidence": 0.9683
+        },
+        {
+          "text": "Funds",
+          "confidence": 0.9689
+        },
+        {
+          "text": "Futures",
+          "confidence": 0.9606
+        },
+        {
+          "text": "Forex",
+          "confidence": 0.9673
+        },
+        {
+          "text": "@ Stocks",
+          "confidence": 0.9448
+        },
+        {
+          "text": "Euro vs United States Dollar",
+          "confidence": 0.9655
+        },
+        {
+          "text": "@",
+          "confidence": 0.8504
+        },
+        {
+          "text": "Euro/US Dollar",
+          "confidence": 0.9414
+        },
+        {
+          "text": "EUR/USD",
+          "confidence": 0.9621
+        }
+      ]
+    },
+    {
+      "seconds": 57.64,
+      "frame": "06-0057.64s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate Buy & Sell",
+          "confidence": 0.9548
+        },
+        {
+          "text": "TradingView Indicator",
+          "confidence": 0.9385
+        },
+        {
+          "text": "Tried",
+          "confidence": 0.9681
+        }
+      ]
+    },
+    {
+      "seconds": 67.24,
+      "frame": "07-0067.24s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate Buy & Sell",
+          "confidence": 0.9543
+        },
+        {
+          "text": "TradingView Indicator I’ve",
+          "confidence": 0.8484
+        },
+        {
+          "text": "Tried",
+          "confidence": 0.968
+        }
+      ]
+    },
+    {
+      "seconds": 76.85,
+      "frame": "08-0076.85s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate Buy & Sell",
+          "confidence": 0.9551
+        },
+        {
+          "text": "TradingView Indicator",
+          "confidence": 0.9432
+        },
+        {
+          "text": "Tried",
+          "confidence": 0.9683
+        },
+        {
+          "text": "b",
+          "confidence": 0.6657
+        }
+      ]
+    },
+    {
+      "seconds": 86.45,
+      "frame": "09-0086.45s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate Buy & Sell",
+          "confidence": 0.9523
+        },
+        {
+          "text": "TradingView Indicator",
+          "confidence": 0.9431
+        },
+        {
+          "text": "Tried",
+          "confidence": 0.9677
+        },
+        {
+          "text": "if",
+          "confidence": 0.9371
+        }
+      ]
+    },
+    {
+      "seconds": 96.06,
+      "frame": "10-0096.06s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate Buy & Sell",
+          "confidence": 0.9555
+        },
+        {
+          "text": "TradingView Indicator",
+          "confidence": 0.9424
+        },
+        {
+          "text": "Tried",
+          "confidence": 0.9665
+        },
+        {
+          "text": "a",
+          "confidence": 0.5684
+        }
+      ]
+    },
+    {
+      "seconds": 105.67,
+      "frame": "11-0105.67s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate Buy & Sell",
+          "confidence": 0.955
+        },
+        {
+          "text": "TradingView Indicator",
+          "confidence": 0.9394
+        },
+        {
+          "text": "Tried",
+          "confidence": 0.9667
+        },
+        {
+          "text": "PROMOTED PIVOT LEVELS",
+          "confidence": 0.9598
+        }
+      ]
+    },
+    {
+      "seconds": 115.27,
+      "frame": "12-0115.27s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate Buy & Sell",
+          "confidence": 0.9522
+        },
+        {
+          "text": "TradingView Indicator",
+          "confidence": 0.9445
+        },
+        {
+          "text": "Tried",
+          "confidence": 0.9681
+        },
+        {
+          "text": "POINT OF",
+          "confidence": 0.9611
+        },
+        {
+          "text": "CON",
+          "confidence": 0.896
+        }
+      ]
+    },
+    {
+      "seconds": 124.88,
+      "frame": "13-0124.88s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate Buy & Sell",
+          "confidence": 0.955
+        },
+        {
+          "text": "TradingView Indicator",
+          "confidence": 0.9372
+        },
+        {
+          "text": "Tried",
+          "confidence": 0.9671
+        }
+      ]
+    },
+    {
+      "seconds": 134.48,
+      "frame": "14-0134.48s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate Buy & Sell",
+          "confidence": 0.9548
+        },
+        {
+          "text": "TradingView Indicator I've",
+          "confidence": 0.8156
+        },
+        {
+          "text": "Tried",
+          "confidence": 0.965
+        },
+        {
+          "text": "q",
+          "confidence": 0.8549
+        },
+        {
+          "text": "@ Use TA Veritied Setups?",
+          "confidence": 0.8835
+        },
+        {
+          "text": "Select Setup:",
+          "confidence": 0.9518
+        },
+        {
+          "text": "‘Automation Setups:",
+          "confidence": 0.8114
+        },
+        {
+          "text": "Setups",
+          "confidence": 0.7618
+        },
+        {
+          "text": "Manual Opti",
+          "confidence": 0.9622
+        },
+        {
+          "text": "d Set",
+          "confidence": 0.7939
+        },
+        {
+          "text": "Manual Optimized Setups:",
+          "confidence": 0.9688
+        },
+        {
+          "text": "XAGUS.",
+          "confidence": 0.924
+        },
+        {
+          "text": "+ AUTOMATION",
+          "confidence": 0.9669
+        },
+        {
+          "text": "I",
+          "confidence": 0.632
+        },
+        {
+          "text": "end can",
+          "confidence": 0.649
+        },
+        {
+          "text": "for",
+          "confidence": 0.6872
+        }
+      ]
+    },
+    {
+      "seconds": 144.09,
+      "frame": "15-0144.09s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate Buy & Sell",
+          "confidence": 0.9543
+        },
+        {
+          "text": "TradingView Indicator I’ve",
+          "confidence": 0.8339
+        },
+        {
+          "text": "Tried",
+          "confidence": 0.9677
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6523
+        }
+      ]
+    },
+    {
+      "seconds": 153.7,
+      "frame": "16-0153.70s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate Buy & Sell",
+          "confidence": 0.952
+        },
+        {
+          "text": "TradingView Indicator I’ve",
+          "confidence": 0.8492
+        },
+        {
+          "text": "Tried",
+          "confidence": 0.9679
+        },
+        {
+          "text": "Inputs",
+          "confidence": 0.8794
+        },
+        {
+          "text": "Style",
+          "confidence": 0.967
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9675
+        },
+        {
+          "text": "OLU",
+          "confidence": 0.61
+        },
+        {
+          "text": "Period",
+          "confidence": 0.9173
+        },
+        {
+          "text": "200",
+          "confidence": 0.9601
+        },
+        {
+          "text": "Volume Profile Resolution",
+          "confidence": 0.9625
+        },
+        {
+          "text": "50",
+          "confidence": 0.9466
+        },
+        {
+          "text": "PoC",
+          "confidence": 0.8836
+        }
+      ]
+    },
+    {
+      "seconds": 163.3,
+      "frame": "17-0163.30s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate Buy & Sell",
+          "confidence": 0.9557
+        },
+        {
+          "text": "TradingView Indicator I’ve",
+          "confidence": 0.8489
+        },
+        {
+          "text": "Tried",
+          "confidence": 0.9672
+        },
+        {
+          "text": "Inputs",
+          "confidence": 0.8268
+        },
+        {
+          "text": "Style",
+          "confidence": 0.9683
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9693
+        },
+        {
+          "text": "VOLUME PROFILE",
+          "confidence": 0.9694
+        },
+        {
+          "text": "|",
+          "confidence": 0.7633
+        },
+        {
+          "text": "Volume Profile Resolution",
+          "confidence": 0.9408
+        },
+        {
+          "text": "50",
+          "confidence": 0.96
+        },
+        {
+          "text": "PoC",
+          "confidence": 0.9367
+        }
+      ]
+    },
+    {
+      "seconds": 172.91,
+      "frame": "18-0172.91s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate Buy & Sell",
+          "confidence": 0.9531
+        },
+        {
+          "text": "TradingView Indicator",
+          "confidence": 0.9389
+        },
+        {
+          "text": "=",
+          "confidence": 0.5752
+        }
+      ]
+    },
+    {
+      "seconds": 182.51,
+      "frame": "19-0182.51s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate Buy & Sell",
+          "confidence": 0.9553
+        },
+        {
+          "text": "TradingView Indicator I’ve",
+          "confidence": 0.8375
+        },
+        {
+          "text": "Tried",
+          "confidence": 0.9677
+        },
+        {
+          "text": "gth",
+          "confidence": 0.7627
+        },
+        {
+          "text": "10",
+          "confidence": 0.9443
+        },
+        {
+          "text": "0-100",
+          "confidence": 0.8779
+        },
+        {
+          "text": "20",
+          "confidence": 0.9114
+        },
+        {
+          "text": "Inputs In status line",
+          "confidence": 0.8852
+        },
+        {
+          "text": "faults",
+          "confidence": 0.7052
+        },
+        {
+          "text": "el",
+          "confidence": 0.6685
+        }
+      ]
+    },
+    {
+      "seconds": 192.12,
+      "frame": "20-0192.12s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate Buy & Sell",
+          "confidence": 0.9536
+        },
+        {
+          "text": "TradingView Indicator I’ve",
+          "confidence": 0.8243
+        },
+        {
+          "text": "Tried",
+          "confidence": 0.9681
+        },
+        {
+          "text": "KR",
+          "confidence": 0.6274
+        },
+        {
+          "text": "i",
+          "confidence": 0.684
+        },
+        {
+          "text": "|",
+          "confidence": 0.8904
+        }
+      ]
+    },
+    {
+      "seconds": 201.73,
+      "frame": "21-0201.73s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate Buy & Sell",
+          "confidence": 0.9543
+        },
+        {
+          "text": "TradingView Indicator I’ve",
+          "confidence": 0.8204
+        },
+        {
+          "text": "Tried",
+          "confidence": 0.9661
+        },
+        {
+          "text": "2,",
+          "confidence": 0.8166
+        },
+        {
+          "text": ">",
+          "confidence": 0.9697
+        },
+        {
+          "text": "NET SELLERS",
+          "confidence": 0.8478
+        }
+      ]
+    },
+    {
+      "seconds": 211.33,
+      "frame": "22-0211.33s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate Buy & Sell",
+          "confidence": 0.9539
+        },
+        {
+          "text": "TradingView Indicator",
+          "confidence": 0.9377
+        },
+        {
+          "text": "Tried",
+          "confidence": 0.9661
+        },
+        {
+          "text": "|",
+          "confidence": 0.905
+        }
+      ]
+    },
+    {
+      "seconds": 220.94,
+      "frame": "23-0220.94s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate Buy & Sell",
+          "confidence": 0.9542
+        },
+        {
+          "text": "TradingView Indicator I’ve",
+          "confidence": 0.8231
+        },
+        {
+          "text": "Tried",
+          "confidence": 0.9671
+        },
+        {
+          "text": "m",
+          "confidence": 0.7002
+        }
+      ]
+    },
+    {
+      "seconds": 230.54,
+      "frame": "24-0230.54s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate Buy & Sell",
+          "confidence": 0.9542
+        },
+        {
+          "text": "TradingView Indicator",
+          "confidence": 0.9393
+        },
+        {
+          "text": "Tried",
+          "confidence": 0.9681
+        }
+      ]
+    },
+    {
+      "seconds": 240.15,
+      "frame": "25-0240.15s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate Buy & Sell",
+          "confidence": 0.9531
+        },
+        {
+          "text": "TradingView Indicator I’ve",
+          "confidence": 0.8161
+        },
+        {
+          "text": "Tried",
+          "confidence": 0.9675
+        },
+        {
+          "text": "(|| =",
+          "confidence": 0.8379
+        }
+      ]
+    },
+    {
+      "seconds": 249.76,
+      "frame": "26-0249.76s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate Buy & Sell",
+          "confidence": 0.955
+        },
+        {
+          "text": "TradingView Indicator I’ve",
+          "confidence": 0.8412
+        },
+        {
+          "text": "Tried",
+          "confidence": 0.9678
+        },
+        {
+          "text": "SKIP SHORTS",
+          "confidence": 0.9555
+        },
+        {
+          "text": "| \\",
+          "confidence": 0.7096
+        },
+        {
+          "text": "h",
+          "confidence": 0.7343
+        }
+      ]
+    },
+    {
+      "seconds": 259.36,
+      "frame": "27-0259.36s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate Buy & Sell",
+          "confidence": 0.9517
+        },
+        {
+          "text": "TradingView Indicator I've",
+          "confidence": 0.8104
+        },
+        {
+          "text": "Tried",
+          "confidence": 0.968
+        },
+        {
+          "text": "il",
+          "confidence": 0.5825
+        }
+      ]
+    },
+    {
+      "seconds": 268.97,
+      "frame": "28-0268.97s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate Buy & Sell",
+          "confidence": 0.9549
+        },
+        {
+          "text": "TradingView Indicator I’ve",
+          "confidence": 0.8264
+        },
+        {
+          "text": "Tried",
+          "confidence": 0.9677
+        },
+        {
+          "text": "—",
+          "confidence": 0.6185
+        },
+        {
+          "text": "|",
+          "confidence": 0.7121
+        },
+        {
+          "text": "|",
+          "confidence": 0.9116
+        },
+        {
+          "text": "ih",
+          "confidence": 0.6292
+        }
+      ]
+    },
+    {
+      "seconds": 278.57,
+      "frame": "29-0278.57s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate Buy & Sell",
+          "confidence": 0.9513
+        },
+        {
+          "text": "TradingView Indicator I’ve",
+          "confidence": 0.822
+        },
+        {
+          "text": "Tried",
+          "confidence": 0.9678
+        },
+        {
+          "text": "Inputs",
+          "confidence": 0.9642
+        },
+        {
+          "text": "Style",
+          "confidence": 0.9629
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9627
+        },
+        {
+          "text": "iod",
+          "confidence": 0.7927
+        },
+        {
+          "text": "REMEMBER THIS !",
+          "confidence": 0.7421
+        },
+        {
+          "text": "Volume Profile Resolution",
+          "confidence": 0.9452
+        },
+        {
+          "text": "PoC",
+          "confidence": 0.8453
+        }
+      ]
+    },
+    {
+      "seconds": 288.18,
+      "frame": "30-0288.18s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate Buy & Sell",
+          "confidence": 0.9551
+        },
+        {
+          "text": "TradingView Indicator I’ve",
+          "confidence": 0.8386
+        },
+        {
+          "text": "Tried",
+          "confidence": 0.9674
+        },
+        {
+          "text": "REV",
+          "confidence": 0.9465
+        },
+        {
+          "text": "ik can guarentee",
+          "confidence": 0.6886
+        }
+      ]
+    },
+    {
+      "seconds": 297.79,
+      "frame": "31-0297.79s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate Buy & Sell",
+          "confidence": 0.9557
+        },
+        {
+          "text": "TradingView Indicator",
+          "confidence": 0.9414
+        },
+        {
+          "text": "Tried",
+          "confidence": 0.9677
+        },
+        {
+          "text": "Search",
+          "confidence": 0.9579
+        },
+        {
+          "text": "Y",
+          "confidence": 0.5911
+        },
+        {
+          "text": "All",
+          "confidence": 0.8477
+        },
+        {
+          "text": "Stocks",
+          "confidence": 0.9554
+        },
+        {
+          "text": "Funds",
+          "confidence": 0.9679
+        },
+        {
+          "text": "Futures:",
+          "confidence": 0.6338
+        },
+        {
+          "text": "Bonds",
+          "confidence": 0.9562
+        },
+        {
+          "text": "Econ",
+          "confidence": 0.9385
+        },
+        {
+          "text": "eee Indices",
+          "confidence": 0.8295
+        },
+        {
+          "text": "Allsources",
+          "confidence": 0.7512
+        },
+        {
+          "text": "EURUSD",
+          "confidence": 0.6849
+        },
+        {
+          "text": "EURO / UNITED STATES DOLLAR",
+          "confidence": 0.9212
+        },
+        {
+          "text": "EURUSD",
+          "confidence": 0.8962
+        },
+        {
+          "text": "EURO/US DOLLAR",
+          "confidence": 0.9408
+        }
+      ]
+    },
+    {
+      "seconds": 307.39,
+      "frame": "32-0307.39s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate Buy & Sell",
+          "confidence": 0.952
+        },
+        {
+          "text": "TradingView Indicator I’ve",
+          "confidence": 0.8196
+        },
+        {
+          "text": "Tried",
+          "confidence": 0.9677
+        }
+      ]
+    },
+    {
+      "seconds": 317.0,
+      "frame": "33-0317.00s.jpg",
+      "lines": [
+        {
+          "text": "The Most Acc",
+          "confidence": 0.9607
+        },
+        {
+          "text": "Wh",
+          "confidence": 0.6386
+        }
+      ]
+    },
+    {
+      "seconds": 326.6,
+      "frame": "34-0326.60s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate Buy & Sell",
+          "confidence": 0.9555
+        },
+        {
+          "text": "TradingView Indicator",
+          "confidence": 0.9426
+        },
+        {
+          "text": "Tried",
+          "confidence": 0.9672
+        },
+        {
+          "text": "l|",
+          "confidence": 0.6885
+        },
+        {
+          "text": "\"",
+          "confidence": 0.6825
+        },
+        {
+          "text": "PoC",
+          "confidence": 0.9371
+        },
+        {
+          "text": "10",
+          "confidence": 0.908
+        },
+        {
+          "text": "Length",
+          "confidence": 0.9627
+        },
+        {
+          "text": "a",
+          "confidence": 0.5704
+        }
+      ]
+    },
+    {
+      "seconds": 336.21,
+      "frame": "35-0336.21s.jpg",
+      "lines": [
+        {
+          "text": "The Most Accurate Buy & Sell",
+          "confidence": 0.9562
+        },
+        {
+          "text": "TradingView Indicator I’ve",
+          "confidence": 0.8639
+        },
+        {
+          "text": "Tried",
+          "confidence": 0.968
+        },
+        {
+          "text": "ngth",
+          "confidence": 0.7925
+        },
+        {
+          "text": "ine",
+          "confidence": 0.9393
+        }
+      ]
+    }
+  ]
+}

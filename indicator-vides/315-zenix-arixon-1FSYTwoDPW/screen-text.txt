@@ -1,0 +1,45 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+Rising wedge
+| hy
+
+[2.10s frame 01-0002.10s.jpg]
+Rising
+|
+|
+
+[4.20s frame 02-0004.20s.jpg]
+Rising wedge
+Ni
+| |
+&
+
+[6.29s frame 03-0006.29s.jpg]
+Rising wedge
+we
+
+[8.39s frame 04-0008.39s.jpg]
+Rising
+wt
+wt
+ew
+|
+Ij
+SS
+- EN
+
+[10.49s frame 05-0010.49s.jpg]
+Rising
+STOP-LOSS
+‘|
+=~
+
+[12.59s frame 06-0012.59s.jpg]
+Rising
+STOP-LOSS
+9 |
+
+[14.68s frame 07-0014.68s.jpg]
+Rising
+\

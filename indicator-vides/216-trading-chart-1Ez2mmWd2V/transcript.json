@@ -1,0 +1,66 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:23:46.465753+00:00",
+  "language": "en",
+  "language_probability": 0.9983812570571899,
+  "duration": 25.9599375,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.84,
+      "text": "This is a super rare strategy that only 4% of all traders use.",
+      "avg_logprob": -0.177,
+      "no_speech_prob": 0.046
+    },
+    {
+      "start": 4.84,
+      "end": 7.76,
+      "text": "Go to Trading View Indicators tab.",
+      "avg_logprob": -0.177,
+      "no_speech_prob": 0.046
+    },
+    {
+      "start": 7.76,
+      "end": 10.44,
+      "text": "Add the Pivot Point Standard Indicator.",
+      "avg_logprob": -0.177,
+      "no_speech_prob": 0.046
+    },
+    {
+      "start": 10.44,
+      "end": 15.28,
+      "text": "Go to the setting and change the color of PS1 and R to blue-green and red.",
+      "avg_logprob": -0.177,
+      "no_speech_prob": 0.046
+    },
+    {
+      "start": 15.28,
+      "end": 17.3,
+      "text": "Now you will see three lines on the chart.",
+      "avg_logprob": -0.177,
+      "no_speech_prob": 0.046
+    },
+    {
+      "start": 17.3,
+      "end": 20.76,
+      "text": "The red and the green one act as a support and resistance.",
+      "avg_logprob": -0.177,
+      "no_speech_prob": 0.046
+    },
+    {
+      "start": 20.76,
+      "end": 25.28,
+      "text": "What I do is when the price is on the blue line, I enter a trade with Stop Loss,",
+      "avg_logprob": -0.177,
+      "no_speech_prob": 0.046
+    },
+    {
+      "start": 25.28,
+      "end": 25.92,
+      "text": "one of the other lines.",
+      "avg_logprob": -0.177,
+      "no_speech_prob": 0.046
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+Liquidity Sweep
+VS.
+Real Breakout:
+How to Tell the Difference ?
+
+[2.09s frame 01-0002.09s.jpg]
+The Trap
+What most traders see as a breakout
+is often just a liquidity sweep.
+Liquidity Sweep
+Buy-side Liquidity
+Most traders
+see this and enter
+Previous High
+here
+
+[4.18s frame 02-0004.18s.jpg]
+Most traders see
+the breakout.
+But what if it's just a liquidity sweep?
+Liquidity Sweep
+Buy-side Liquidity
+Most traders
+see this and enter
+Previous High
+here
+
+[6.26s frame 03-0006.26s.jpg]
+So how do you
+tell them apart?
+Don't just look at the break.
+Look at what price does after the break.
+LIQUIDITY SWEEP
+REAL BREAKOUT
+Buy-side Liquidity
+Previous High–
+Retest
+Breaks the level
+Breaks the level
+↓
+Holds above/below
+Rejects
+↑
+Retests or consolidates
+Returns below the level
+Continues in the same direction
+FALSE BREAKOUT
+VALID BREAKOUT
+
+[8.35s frame 04-0008.35s.jpg]
+So how do you
+tell them apart?
+Don't just look at the break.
+Look at what price does after the break.
+LIQUIDITY SWEEP
+REAL BREAKOUT
+Buy-side Liquidity
+Previous High–
+Retest
+Breaks the level
+Breaks the level
+↓
+Holds above/below
+Rejects
+↑
+Retests or consolidates
+Returns below the level
+Continues in the same direction
+FALSE BREAKOUT
+VALID BREAKOUT
+
+[10.44s frame 05-0010.44s.jpg]
+Aep
+takes liquidity,
+then fails to hold.
+It looks like a breakout, but it's a trap.
+1. Sweeps liquidity
+Buy-side Liquidity
+2. Traps breakout
+entries
+Previous High_
+3. Fails to hold
+the level
+Key takeaway:
+A sweep breaks the level,
+but quickly returns back inside.
+
+[12.53s frame 06-0012.53s.jpg]
+A Real Breakout
+doesn't just break.
+It shows acceptance.
+4. Continues
+in the same direction
+2. Holds above
+1. Breaks the level
+Previous High
+3. Retests / consolidates
+Key takeaway:
+A real breakout breaks the level,
+holds above it, and continues.
+
+[14.62s frame 07-0014.62s.jpg]
+Same start,
+different outcome.
+Both break the level, but what happens next is different.
+LIQUIDITY SWEEP
+REAL BREAKOUT
+Sweeps liquidity
+Buy-side Liquidity
+Breaks the level
+Previous
+High
+Retest of
+broken zone
+Key takeaway:
+Key takeaway:
+Breaks the level, rejects,
+Breaks the level, holds above,
+and returns back inside.
+retests the zone, and continues
+in the same direction.

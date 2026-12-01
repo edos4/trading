@@ -1,0 +1,24 @@
+{
+  "index": 142,
+  "creator": "notbradgohadvice",
+  "url": "https://www.facebook.com/share/r/1EAeuBQkGg/",
+  "group": "8:48 AM (13)",
+  "directory": "142-notbradgohadvice-1EAeuBQkGg",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:09:33.860716+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 1750647,
+    "sha256": "2afa2425b5039b6c42b456017e86325d3d52a2c243cac15816c648348547094e",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:09:38.888880+00:00"
+  },
+  "title": "12K views · 197 reactions | Trading Shorts vs. Longs explained.📈 | notbradgohadvice",
+  "video_id": "980370257651057",
+  "duration": 24.31,
+  "resolved_url": "https://m.facebook.com/watch/?v=980370257651057&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.274893+00:00",
+  "review_method": "manual reading of the complete timestamped machine transcript and saved source material"
+}

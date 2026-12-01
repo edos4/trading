@@ -1,0 +1,29 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+f
+
+[4.45s frame 01-0004.45s.jpg]
+,
+
+[8.90s frame 02-0008.90s.jpg]
+|
+
+[13.35s frame 03-0013.35s.jpg]
+Ss
+i
+
+[17.80s frame 04-0017.80s.jpg]
+i
+\
+
+[22.25s frame 05-0022.25s.jpg]
+|
+\
+
+[26.70s frame 06-0026.70s.jpg]
+|
+|
+\
+
+[31.15s frame 07-0031.15s.jpg]

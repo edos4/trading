@@ -1,0 +1,49 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0005.68] is this trade going up or down? Now if you said down, congratulations to you. You understand the
+[0005.68–0011.76] box theory. Now what about this one right here? Now if you said up, congratulations. You understand
+[0011.76–0016.40] the box theory. So let's break it down. The first thing we want to do every day is box in the
+[0016.40–0020.40] previous day's high price, with the previous day's low price. We want to draw a line right
+[0020.40–0024.64] there in the middle. If the price is at the bottom of the box, it's simple. We're only
+[0024.64–0028.96] looking to buy. If the price of the asset we're trading is at the top of the box,
+[0028.96–0034.40] We're only looking to sell, and if the asset is anywhere near the middle line that we've drawn,
+[0034.40–0038.56] we don't want to do anything at all. Now when the price gets to the top of the box,
+[0038.56–0043.60] all we really need to do to hit the button to get in on the trade is just look for a John Wick
+[0043.60–0048.40] candle. When the price gets to the bottom of the box, all we need to do is look for that same
+[0048.40–0053.60] John Wick candle to appear at the bottom of that box. And as always, we must stay out of the
+[0053.60–0057.44] middle of the chart because that's where all the false signals are. Okay, so this is the
+[0057.44–0061.76] box theory. It's actually really good using the previous daily high and low and trading away from
+[0061.76–0065.92] the median at either the higher low looking for reversals. And the nice part is we can build this
+[0065.92–0071.36] exact visual with Lux Algo Quant. Now Quant by Lux Algo is actually better than Claude or Codex
+[0071.36–0076.64] or GPT because specifically designed around PineScript and trained by Lux Algo has been developing
+[0076.64–0082.16] PineScript indicators for over six years and is the most followed developer on TradingView.
+[0082.16–0085.76] And all we have to do to create this indicator is just describe exactly what he said.
+[0085.76–0088.88] So that's exactly what we did. I provided a screenshot and I said this indicator should
+[0088.88–0094.00] display the previous candle is high and low to the right of price. Plot the box with a median
+[0094.00–0099.52] and then we're looking for reversal patterns in the lower and upper half of the box. Then from here
+[0099.52–0103.44] it generated the code. We were able to copy that code, bring it into trading view and it looks
+[0103.44–0107.28] something like this. Now as you can see here, this is the previous day candle. It's plotted
+[0107.28–0111.52] the highs and lows by the box. The dotted line marks the middle. Also plot the active
+[0111.52–0114.88] daily candle to the right of the previous daily candle. So we can see in comparison to the
+[0114.88–0117.08] the previous daily candle, how we're trading today.
+[0117.08–0119.80] I've been plotting hammer candles and engulfing patterns
+[0119.80–0122.20] with a two times volume multiplier,
+[0122.20–0124.64] so I'm gonna make sure there's good volume behind that.
+[0124.64–0125.80] And here's a few tips I would recommend
+[0125.80–0128.16] when trading this theory or with this indicator,
+[0128.16–0130.24] is first look for price to open
+[0130.24–0132.16] within the previous daily's range.
+[0132.16–0134.52] And then second, touch that 50% level
+[0134.52–0135.88] of the previous day's range.
+[0135.88–0137.22] Third, if you've hit that range,
+[0137.22–0139.96] wait for price to pull away in either direction
+[0139.96–0141.56] and then wait for a signal.
+[0141.56–0143.48] As you can see, we get a signal right here,
+[0143.48–0147.96] happen at the top of the range. Very large engulfing candle. I would take a short either
+[0147.96–0153.32] back to the middle of the range or a two to one. That's my favorite. As you can see, it
+[0153.32–0158.04] played out very nicely. Here's a great example of when we've touched that 50% level into
+[0158.04–0162.04] a signal versus when we haven't opened up and then extended away. So this would be
+[0162.04–0165.12] a day you wouldn't trade. This would be a day you would trade. So guys, I'm going
+[0165.12–0168.44] to share the code to this indicator with you completely free. Just comment the word
+[0168.44–0174.48] box and I'll send you a link. With that link, you're going to open up a chat like this and
+[0174.48–0178.28] all you're going to do is go to the Cove view, copy that code, head over to Trading
+[0178.28–0179.84] View and create a new indicator.

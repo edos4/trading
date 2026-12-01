@@ -1,0 +1,44 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+Order block model
+| i
+
+[2.37s frame 01-0002.37s.jpg]
+Order block model
+ld
+
+[4.74s frame 02-0004.74s.jpg]
+Order block model
+
+[7.11s frame 03-0007.11s.jpg]
+Order block model
+| |
+|
+|
+
+[9.48s frame 04-0009.48s.jpg]
+Order block model
+|
+—
+1
+i
+
+[11.85s frame 05-0011.85s.jpg]
+Order block model
+f
+|
+|
+i
+
+[14.21s frame 06-0014.21s.jpg]
+Order block model
+|
+
+[16.58s frame 07-0016.58s.jpg]
+Order block model
+|
+i
+|
+|
+i

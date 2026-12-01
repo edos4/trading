@@ -1,0 +1,983 @@
+{
+  "method": "RapidOCR; sampled frames; confidence >= 0.70",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "MSFT",
+          "confidence": 0.9999
+        },
+        {
+          "text": "MICROSOFT...",
+          "confidence": 0.964
+        },
+        {
+          "text": "310.65",
+          "confidence": 1.0
+        },
+        {
+          "text": "Share",
+          "confidence": 0.9998
+        },
+        {
+          "text": "Wk",
+          "confidence": 0.9802
+        },
+        {
+          "text": " Style",
+          "confidence": 0.8973
+        },
+        {
+          "text": "生Drawings",
+          "confidence": 0.9728
+        },
+        {
+          "text": "Studies",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Patterns",
+          "confidence": 1.0
+        },
+        {
+          "text": "MSFT 2 Y W [NASDAQ]",
+          "confidence": 0.9752
+        },
+        {
+          "text": "D: 5/1/23",
+          "confidence": 0.9743
+        },
+        {
+          "text": "O: 306.97",
+          "confidence": 0.9232
+        },
+        {
+          "text": "H:311.97",
+          "confidence": 0.9999
+        },
+        {
+          "text": "L:303.4",
+          "confidence": 0.9995
+        },
+        {
+          "text": "C: 310.65",
+          "confidence": 0.9881
+        },
+        {
+          "text": "R: 8.57 TB_AnchoredVWAP (20211122, 730) 273.41",
+          "confidence": 0.991
+        },
+        {
+          "text": "360",
+          "confidence": 1.0
+        },
+        {
+          "text": "Hi: 349.67",
+          "confidence": 0.9511
+        },
+        {
+          "text": "340",
+          "confidence": 1.0
+        },
+        {
+          "text": "320",
+          "confidence": 1.0
+        },
+        {
+          "text": "310.65",
+          "confidence": 0.9996
+        },
+        {
+          "text": "300",
+          "confidence": 1.0
+        },
+        {
+          "text": "280",
+          "confidence": 1.0
+        },
+        {
+          "text": "273.41",
+          "confidence": 1.0
+        },
+        {
+          "text": "260",
+          "confidence": 1.0
+        },
+        {
+          "text": "240",
+          "confidence": 1.0
+        },
+        {
+          "text": "220",
+          "confidence": 1.0
+        },
+        {
+          "text": "Lo: 213.43",
+          "confidence": 0.966
+        },
+        {
+          "text": "Volume",
+          "confidence": 0.9999
+        },
+        {
+          "text": "120,776,259",
+          "confidence": 1.0
+        },
+        {
+          "text": "200",
+          "confidence": 1.0
+        },
+        {
+          "text": "Oct",
+          "confidence": 0.9995
+        },
+        {
+          "text": "22",
+          "confidence": 1.0
+        },
+        {
+          "text": "Apr",
+          "confidence": 0.9999
+        },
+        {
+          "text": "23",
+          "confidence": 1.0
+        },
+        {
+          "text": "Apr",
+          "confidence": 1.0
+        },
+        {
+          "text": "Drawing set: CLEAN",
+          "confidence": 0.9879
+        },
+        {
+          "text": "ANCHORED VOLUME",
+          "confidence": 0.9864
+        },
+        {
+          "text": "ANTC,",
+          "confidence": 0.9458
+        },
+        {
+          "text": "Intel Corporatio",
+          "confidence": 0.9746
+        }
+      ]
+    },
+    {
+      "seconds": 5.52,
+      "frame": "01-0005.52s.jpg",
+      "lines": [
+        {
+          "text": "MSFT",
+          "confidence": 0.9999
+        },
+        {
+          "text": "MICROSOFT...",
+          "confidence": 0.9955
+        },
+        {
+          "text": "310.65",
+          "confidence": 0.999
+        },
+        {
+          "text": "Share",
+          "confidence": 0.9998
+        },
+        {
+          "text": "Wk",
+          "confidence": 0.987
+        },
+        {
+          "text": " Style",
+          "confidence": 0.912
+        },
+        {
+          "text": "生Drawings",
+          "confidence": 0.9523
+        },
+        {
+          "text": "Studies",
+          "confidence": 0.9998
+        },
+        {
+          "text": "Patterns",
+          "confidence": 1.0
+        },
+        {
+          "text": "MSFT 2 Y W [NASDAQ]",
+          "confidence": 0.9962
+        },
+        {
+          "text": "D: 5/1/23",
+          "confidence": 0.9586
+        },
+        {
+          "text": "O: 306.97",
+          "confidence": 0.9129
+        },
+        {
+          "text": "H: 311.97",
+          "confidence": 0.9561
+        },
+        {
+          "text": "L:303.4",
+          "confidence": 0.9993
+        },
+        {
+          "text": "C: 310.65",
+          "confidence": 0.9841
+        },
+        {
+          "text": "R: 8.57 TB_AnchoredVWAP (20211122, 730) 273.41",
+          "confidence": 0.9731
+        },
+        {
+          "text": "360",
+          "confidence": 1.0
+        },
+        {
+          "text": "Hi: 349.67",
+          "confidence": 0.9846
+        },
+        {
+          "text": "340",
+          "confidence": 1.0
+        },
+        {
+          "text": "320",
+          "confidence": 1.0
+        },
+        {
+          "text": "310.65",
+          "confidence": 0.9997
+        },
+        {
+          "text": "300",
+          "confidence": 1.0
+        },
+        {
+          "text": "280",
+          "confidence": 1.0
+        },
+        {
+          "text": "273.41",
+          "confidence": 1.0
+        },
+        {
+          "text": "260",
+          "confidence": 1.0
+        },
+        {
+          "text": "240",
+          "confidence": 1.0
+        },
+        {
+          "text": "220",
+          "confidence": 1.0
+        },
+        {
+          "text": "Lo: 213.43",
+          "confidence": 0.9849
+        },
+        {
+          "text": "Volume",
+          "confidence": 0.9999
+        },
+        {
+          "text": "120,776,259",
+          "confidence": 0.9999
+        },
+        {
+          "text": "200",
+          "confidence": 1.0
+        },
+        {
+          "text": "Oct",
+          "confidence": 0.9997
+        },
+        {
+          "text": "22",
+          "confidence": 1.0
+        },
+        {
+          "text": "Apr",
+          "confidence": 0.9999
+        },
+        {
+          "text": "23",
+          "confidence": 1.0
+        },
+        {
+          "text": "Apr",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Drawing set: CLEAN",
+          "confidence": 0.9997
+        },
+        {
+          "text": "Jul",
+          "confidence": 0.93
+        },
+        {
+          "text": "TO YOU",
+          "confidence": 0.9937
+        },
+        {
+          "text": "ANTC,",
+          "confidence": 0.9254
+        },
+        {
+          "text": "Intel Corporatio",
+          "confidence": 0.9632
+        }
+      ]
+    },
+    {
+      "seconds": 11.04,
+      "frame": "02-0011.04s.jpg",
+      "lines": [
+        {
+          "text": "64,575.0",
+          "confidence": 0.9549
+        },
+        {
+          "text": "64,550.0",
+          "confidence": 0.9943
+        },
+        {
+          "text": "64,525.0",
+          "confidence": 0.9566
+        },
+        {
+          "text": "64,500.0",
+          "confidence": 0.9967
+        },
+        {
+          "text": "64,4750",
+          "confidence": 0.958
+        },
+        {
+          "text": "64,450.0",
+          "confidence": 0.9427
+        },
+        {
+          "text": "64,425.0",
+          "confidence": 0.955
+        },
+        {
+          "text": "64,375.8",
+          "confidence": 0.9089
+        },
+        {
+          "text": "64,350.0",
+          "confidence": 0.9968
+        },
+        {
+          "text": "64,325.0",
+          "confidence": 0.9603
+        },
+        {
+          "text": "64,300.0",
+          "confidence": 0.9961
+        },
+        {
+          "text": "64,275.0",
+          "confidence": 0.9764
+        },
+        {
+          "text": "64,250.0",
+          "confidence": 0.9824
+        },
+        {
+          "text": "64,225.0",
+          "confidence": 0.9772
+        },
+        {
+          "text": "64,200.0",
+          "confidence": 0.9968
+        },
+        {
+          "text": "64,175.0",
+          "confidence": 0.9616
+        },
+        {
+          "text": "64,150.0",
+          "confidence": 0.9954
+        },
+        {
+          "text": "64,125.8",
+          "confidence": 0.7843
+        },
+        {
+          "text": "64,100.0",
+          "confidence": 0.9928
+        },
+        {
+          "text": "64,050.0",
+          "confidence": 0.9923
+        },
+        {
+          "text": "second buy level",
+          "confidence": 0.9996
+        },
+        {
+          "text": "64,025.0",
+          "confidence": 0.9741
+        },
+        {
+          "text": "61,975.0",
+          "confidence": 0.7698
+        },
+        {
+          "text": "64,000.0",
+          "confidence": 0.9919
+        },
+        {
+          "text": "63,950.0",
+          "confidence": 0.9958
+        },
+        {
+          "text": "perfect buy level",
+          "confidence": 0.9991
+        },
+        {
+          "text": "613,025.0",
+          "confidence": 0.8207
+        },
+        {
+          "text": "63,900.0",
+          "confidence": 0.9848
+        },
+        {
+          "text": "63,875.0",
+          "confidence": 0.9596
+        },
+        {
+          "text": "erdensedat",
+          "confidence": 1.0
+        },
+        {
+          "text": "61,825.0",
+          "confidence": 0.8482
+        },
+        {
+          "text": "63,850.0",
+          "confidence": 0.9633
+        },
+        {
+          "text": "14:00 15:00 18:00",
+          "confidence": 0.9236
+        },
+        {
+          "text": "17:00",
+          "confidence": 0.9776
+        },
+        {
+          "text": "0100",
+          "confidence": 0.9902
+        },
+        {
+          "text": "3:0L 0060 00:80 0020 00:90 00:90 00.30",
+          "confidence": 0.8794
+        },
+        {
+          "text": "THE BULK",
+          "confidence": 0.9589
+        },
+        {
+          "text": "ANTC,",
+          "confidence": 0.932
+        }
+      ]
+    },
+    {
+      "seconds": 16.57,
+      "frame": "03-0016.57s.jpg",
+      "lines": [
+        {
+          "text": "EVENTS",
+          "confidence": 0.9997
+        },
+        {
+          "text": "Intel C",
+          "confidence": 0.9191
+        }
+      ]
+    },
+    {
+      "seconds": 22.09,
+      "frame": "04-0022.09s.jpg",
+      "lines": [
+        {
+          "text": "0.4%",
+          "confidence": 0.9773
+        },
+        {
+          "text": "40.4",
+          "confidence": 0.9746
+        },
+        {
+          "text": "40.04",
+          "confidence": 0.8226
+        },
+        {
+          "text": "51.9",
+          "confidence": 0.9512
+        },
+        {
+          "text": "51.8+",
+          "confidence": 0.8724
+        },
+        {
+          "text": "53.9",
+          "confidence": 0.9881
+        },
+        {
+          "text": "53.7+",
+          "confidence": 0.9079
+        },
+        {
+          "text": "0-09",
+          "confidence": 0.8514
+        },
+        {
+          "text": "0-0-9",
+          "confidence": 0.976
+        },
+        {
+          "text": "0.6%",
+          "confidence": 0.9423
+        },
+        {
+          "text": "455K",
+          "confidence": 0.9357
+        },
+        {
+          "text": "110.5",
+          "confidence": 0.9249
+        },
+        {
+          "text": "110.7",
+          "confidence": 0.9417
+        },
+        {
+          "text": "0.6%",
+          "confidence": 0.9543
+        },
+        {
+          "text": "0.1%+",
+          "confidence": 0.8713
+        },
+        {
+          "text": "EARNINGS",
+          "confidence": 0.9999
+        },
+        {
+          "text": "MAJOR NEWS CHART",
+          "confidence": 0.9998
+        },
+        {
+          "text": "FOMC MEETING",
+          "confidence": 0.9965
+        },
+        {
+          "text": "CAPITULATION LOWS",
+          "confidence": 0.9945
+        },
+        {
+          "text": "YOU WANT",
+          "confidence": 0.9665
+        },
+        {
+          "text": "ANTC,1",
+          "confidence": 0.9194
+        },
+        {
+          "text": "Intel Corporatic",
+          "confidence": 0.9871
+        }
+      ]
+    },
+    {
+      "seconds": 27.61,
+      "frame": "05-0027.61s.jpg",
+      "lines": [
+        {
+          "text": "Intraday Candlestick Chart vs. VWAP",
+          "confidence": 0.9993
+        },
+        {
+          "text": "105",
+          "confidence": 1.0
+        },
+        {
+          "text": "WWAP",
+          "confidence": 0.9322
+        },
+        {
+          "text": "Profitable Zone (Bullish Bias)",
+          "confidence": 0.9865
+        },
+        {
+          "text": "100",
+          "confidence": 1.0
+        },
+        {
+          "text": "Underwater Zone (Bearish Bias)",
+          "confidence": 0.9995
+        },
+        {
+          "text": "95",
+          "confidence": 1.0
+        },
+        {
+          "text": "90",
+          "confidence": 1.0
+        },
+        {
+          "text": "Price ($)",
+          "confidence": 0.9994
+        },
+        {
+          "text": "85",
+          "confidence": 1.0
+        },
+        {
+          "text": "80",
+          "confidence": 1.0
+        },
+        {
+          "text": "75",
+          "confidence": 1.0
+        },
+        {
+          "text": "70",
+          "confidence": 0.9998
+        },
+        {
+          "text": "5",
+          "confidence": 1.0
+        },
+        {
+          "text": "10",
+          "confidence": 0.9999
+        },
+        {
+          "text": "15",
+          "confidence": 1.0
+        },
+        {
+          "text": "20",
+          "confidence": 1.0
+        },
+        {
+          "text": "25",
+          "confidence": 1.0
+        },
+        {
+          "text": "30",
+          "confidence": 1.0
+        },
+        {
+          "text": "Time of Day (Trading Periods)",
+          "confidence": 0.9911
+        },
+        {
+          "text": "AVERAGE PRICE",
+          "confidence": 0.9861
+        },
+        {
+          "text": "ANTC,1",
+          "confidence": 0.9162
+        },
+        {
+          "text": "Intel Corporatic",
+          "confidence": 0.9724
+        }
+      ]
+    },
+    {
+      "seconds": 33.13,
+      "frame": "06-0033.13s.jpg",
+      "lines": [
+        {
+          "text": "224.50",
+          "confidence": 0.9921
+        },
+        {
+          "text": "224.00",
+          "confidence": 0.9676
+        },
+        {
+          "text": "223.50",
+          "confidence": 0.9359
+        },
+        {
+          "text": "223.00",
+          "confidence": 0.8946
+        },
+        {
+          "text": "222.50",
+          "confidence": 0.9316
+        },
+        {
+          "text": "122.00",
+          "confidence": 0.8303
+        },
+        {
+          "text": "221.50",
+          "confidence": 0.9855
+        },
+        {
+          "text": "221.00",
+          "confidence": 0.9355
+        },
+        {
+          "text": "220.50",
+          "confidence": 0.9054
+        },
+        {
+          "text": "220.00",
+          "confidence": 0.9032
+        },
+        {
+          "text": "200.50",
+          "confidence": 0.7456
+        },
+        {
+          "text": "278.00",
+          "confidence": 0.8599
+        },
+        {
+          "text": "218.50",
+          "confidence": 0.9279
+        },
+        {
+          "text": "218.00",
+          "confidence": 0.9554
+        },
+        {
+          "text": "207.50",
+          "confidence": 0.8841
+        },
+        {
+          "text": "217.00",
+          "confidence": 0.9133
+        },
+        {
+          "text": "716.00",
+          "confidence": 0.9259
+        },
+        {
+          "text": "215.50",
+          "confidence": 0.9469
+        },
+        {
+          "text": "215.00",
+          "confidence": 0.7853
+        },
+        {
+          "text": "Price above VWAP",
+          "confidence": 0.9969
+        },
+        {
+          "text": "VWAP retest as",
+          "confidence": 0.9645
+        },
+        {
+          "text": "214.50",
+          "confidence": 0.9679
+        },
+        {
+          "text": "214.00",
+          "confidence": 0.9124
+        },
+        {
+          "text": "support is successful",
+          "confidence": 0.9999
+        },
+        {
+          "text": "213.50",
+          "confidence": 0.8942
+        },
+        {
+          "text": "213.00",
+          "confidence": 0.8946
+        },
+        {
+          "text": "212.50",
+          "confidence": 0.9568
+        },
+        {
+          "text": "202.00",
+          "confidence": 0.9035
+        },
+        {
+          "text": "WEIGHTED",
+          "confidence": 0.9998
+        },
+        {
+          "text": "ANTC,",
+          "confidence": 0.8958
+        },
+        {
+          "text": "Intel Corporatic",
+          "confidence": 0.9511
+        }
+      ]
+    },
+    {
+      "seconds": 38.65,
+      "frame": "07-0038.65s.jpg",
+      "lines": [
+        {
+          "text": "FINALLY",
+          "confidence": 0.9998
+        },
+        {
+          "text": "VAINTC, 1",
+          "confidence": 0.8311
+        },
+        {
+          "text": "Intel Corporatio",
+          "confidence": 0.9953
+        }
+      ]
+    },
+    {
+      "seconds": 44.17,
+      "frame": "08-0044.17s.jpg",
+      "lines": [
+        {
+          "text": "CLEQ20",
+          "confidence": 1.0
+        },
+        {
+          "text": "40.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "+Study",
+          "confidence": 0.9998
+        },
+        {
+          "text": "39.80",
+          "confidence": 1.0
+        },
+        {
+          "text": "39.60",
+          "confidence": 1.0
+        },
+        {
+          "text": "39.40",
+          "confidence": 1.0
+        },
+        {
+          "text": "39.20",
+          "confidence": 1.0
+        },
+        {
+          "text": "39.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "38.80",
+          "confidence": 1.0
+        },
+        {
+          "text": "38.60",
+          "confidence": 1.0
+        },
+        {
+          "text": "38.40",
+          "confidence": 1.0
+        },
+        {
+          "text": "38.20",
+          "confidence": 1.0
+        },
+        {
+          "text": "38.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "11:00",
+          "confidence": 1.0
+        },
+        {
+          "text": "12:00",
+          "confidence": 1.0
+        },
+        {
+          "text": "13:00",
+          "confidence": 1.0
+        },
+        {
+          "text": "14:00",
+          "confidence": 1.0
+        },
+        {
+          "text": "15:00",
+          "confidence": 0.9999
+        },
+        {
+          "text": "16:00",
+          "confidence": 1.0
+        },
+        {
+          "text": "17:00",
+          "confidence": 1.0
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.9999
+        },
+        {
+          "text": "19:00",
+          "confidence": 0.9999
+        },
+        {
+          "text": "THAT REDEFINE",
+          "confidence": 0.9757
+        },
+        {
+          "text": "ANTC,",
+          "confidence": 0.9385
+        },
+        {
+          "text": "Intel Corporatio",
+          "confidence": 0.9715
+        }
+      ]
+    },
+    {
+      "seconds": 49.7,
+      "frame": "09-0049.70s.jpg",
+      "lines": [
+        {
+          "text": "ARE YOU A TRADER",
+          "confidence": 0.9422
+        },
+        {
+          "text": "MNTC,",
+          "confidence": 0.9374
+        }
+      ]
+    },
+    {
+      "seconds": 55.22,
+      "frame": "10-0055.22s.jpg",
+      "lines": [
+        {
+          "text": "EDUCATION",
+          "confidence": 0.9987
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:24:44.721227+00:00",
+  "language": "en",
+  "language_probability": 0.9990984201431274,
+  "duration": 28.6055625,
+  "segments": [
+    {
+      "start": 0.21,
+      "end": 5.41,
+      "text": "I think one of the biggest mistakes traders make is expecting the same thing from every",
+      "avg_logprob": -0.178,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 5.41,
+      "end": 6.41,
+      "text": "setup.",
+      "avg_logprob": -0.178,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 6.41,
+      "end": 11.49,
+      "text": "A breakout at the top of range isn't the same as a breakout in the middle.",
+      "avg_logprob": -0.178,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 11.49,
+      "end": 16.25,
+      "text": "A reversal at support isn't the same as a reversal after an expansion.",
+      "avg_logprob": -0.178,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 16.25,
+      "end": 17.89,
+      "text": "The setup might look similar.",
+      "avg_logprob": -0.178,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 17.89,
+      "end": 19.85,
+      "text": "The context isn't.",
+      "avg_logprob": -0.178,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 19.85,
+      "end": 22.85,
+      "text": "Location changes expectations.",
+      "avg_logprob": -0.178,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 22.85,
+      "end": 24.29,
+      "text": "Expectations change decisions.",
+      "avg_logprob": -0.178,
+      "no_speech_prob": 0.008
+    }
+  ]
+}

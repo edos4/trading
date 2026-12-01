@@ -1,0 +1,63 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+New Trader Vs Pro Trader
+|
+/
+|
+\
+IF YOU CAN'T FIND GOOD
+ENTRIES, WATCH THIS
+
+[5.79s frame 01-0005.79s.jpg]
+New Trader Vs Pro Trader
+New Trader
+A
+
+[11.58s frame 02-0011.58s.jpg]
+New Trader Vs Pro Trader
+New Trader
+Stoploss
+|
+\
+i 7 i
+Takeprofit
+
+[17.36s frame 03-0017.36s.jpg]
+New Trader Vs Pro Trader
+Pro Trader
+H4
+|
+i
+|
+|
+|
+
+[23.15s frame 04-0023.15s.jpg]
+New Trader Vs Pro Trader
+Pro Trader
+H1
+i
+CBTline
+Resistance
+|
+
+[28.94s frame 05-0028.94s.jpg]
+New Trader Vs Pro Trader
+Pro Trader
+|
+
+[34.73s frame 06-0034.73s.jpg]
+New Trader Vs Pro Trader
+Pro Trader
+i
+|
+
+[40.52s frame 07-0040.52s.jpg]
+New Trader Vs Pro Trader
+Pro Trader
+|
+|
+1
+|
+Is My

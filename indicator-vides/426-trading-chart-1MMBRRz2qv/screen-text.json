@@ -1,0 +1,691 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "a?",
+          "confidence": 0.7193
+        },
+        {
+          "text": "ND«ND«",
+          "confidence": 0.7208
+        },
+        {
+          "text": "so",
+          "confidence": 0.8713
+        },
+        {
+          "text": "ND.",
+          "confidence": 0.5538
+        },
+        {
+          "text": "Ns",
+          "confidence": 0.8563
+        },
+        {
+          "text": "-",
+          "confidence": 0.8076
+        },
+        {
+          "text": "\\/",
+          "confidence": 0.5571
+        },
+        {
+          "text": "00 1.00",
+          "confidence": 0.9422
+        },
+        {
+          "text": "NEWEST",
+          "confidence": 0.9321
+        },
+        {
+          "text": "10",
+          "confidence": 0.9548
+        }
+      ]
+    },
+    {
+      "seconds": 5.82,
+      "frame": "01-0005.82s.jpg",
+      "lines": [
+        {
+          "text": "Indicators, metrics, and strategies",
+          "confidence": 0.9639
+        },
+        {
+          "text": "PERSONAL",
+          "confidence": 0.9685
+        },
+        {
+          "text": "@ Indicators",
+          "confidence": 0.9388
+        },
+        {
+          "text": "Favorites",
+          "confidence": 0.9687
+        },
+        {
+          "text": "NAME",
+          "confidence": 0.9666
+        },
+        {
+          "text": "My scripts",
+          "confidence": 0.9636
+        },
+        {
+          "text": "Adaptive MTF Trend",
+          "confidence": 0.954
+        },
+        {
+          "text": "Oo",
+          "confidence": 0.8173
+        },
+        {
+          "text": "¥%& Al Predictive Flow (Zeii",
+          "confidence": 0.8609
+        },
+        {
+          "text": "Invite-only",
+          "confidence": 0.9105
+        },
+        {
+          "text": "Auto Pattern Detector’",
+          "confidence": 0.9174
+        },
+        {
+          "text": "(q Purchased",
+          "confidence": 0.7657
+        },
+        {
+          "text": "W& Care Package [BORSA 3",
+          "confidence": 0.8915
+        },
+        {
+          "text": "BUILT-IN",
+          "confidence": 0.9654
+        },
+        {
+          "text": "CVD Profiles [TradinglQ",
+          "confidence": 0.897
+        },
+        {
+          "text": "Technicals",
+          "confidence": 0.7155
+        },
+        {
+          "text": "Fair Value Gap Profile",
+          "confidence": 0.8595
+        },
+        {
+          "text": "dH] Fundamentals",
+          "confidence": 0.743
+        },
+        {
+          "text": "Flux Charts - PAT Auton",
+          "confidence": 0.9515
+        },
+        {
+          "text": "Flux Charts - S&D Autor",
+          "confidence": 0.874
+        },
+        {
+          "text": "COMMUNITY",
+          "confidence": 0.9631
+        },
+        {
+          "text": "Flux Charts - S&D Screg",
+          "confidence": 0.9059
+        },
+        {
+          "text": "Editors’ picks",
+          "confidence": 0.93
+        },
+        {
+          "text": "Flux Charts - SFX Auton",
+          "confidence": 0.9398
+        },
+        {
+          "text": "INDICATOR'S T",
+          "confidence": 0.913
+        },
+        {
+          "text": "AB",
+          "confidence": 0.936
+        },
+        {
+          "text": "Ail Top",
+          "confidence": 0.8014
+        },
+        {
+          "text": "Ww Flux Charts - SFX Scree",
+          "confidence": 0.8791
+        },
+        {
+          "text": "W& Flux Charts MTF Supply",
+          "confidence": 0.9293
+        },
+        {
+          "text": "ee",
+          "confidence": 0.5531
+        },
+        {
+          "text": "O Trending",
+          "confidence": 0.7683
+        },
+        {
+          "text": "Flux Charts SFX Algo (P",
+          "confidence": 0.8761
+        },
+        {
+          "text": "Store",
+          "confidence": 0.9667
+        },
+        {
+          "text": "Heatmap Liquidity",
+          "confidence": 0.8998
+        }
+      ]
+    },
+    {
+      "seconds": 11.65,
+      "frame": "02-0011.65s.jpg",
+      "lines": [
+        {
+          "text": ") |",
+          "confidence": 0.9118
+        },
+        {
+          "text": "@NQ",
+          "confidence": 0.81
+        },
+        {
+          "text": "=",
+          "confidence": 0.8425
+        }
+      ]
+    },
+    {
+      "seconds": 17.47,
+      "frame": "03-0017.47s.jpg",
+      "lines": [
+        {
+          "text": "95%: 30053.25",
+          "confidence": 0.8975
+        },
+        {
+          "text": "75%:",
+          "confidence": 0.7474
+        },
+        {
+          "text": "MD: 29716.75",
+          "confidence": 0.9063
+        },
+        {
+          "text": "25%: 29563.75",
+          "confidence": 0.9035
+        },
+        {
+          "text": "Va",
+          "confidence": 0.7955
+        },
+        {
+          "text": "as",
+          "confidence": 0.7162
+        },
+        {
+          "text": "05%: 29277.75",
+          "confidence": 0.9295
+        },
+        {
+          "text": "02:00",
+          "confidence": 0.9688
+        },
+        {
+          "text": "03:00",
+          "confidence": 0.9554
+        },
+        {
+          "text": "04:00",
+          "confidence": 0.9427
+        },
+        {
+          "text": "05:00",
+          "confidence": 0.9693
+        },
+        {
+          "text": "06:00",
+          "confidence": 0.9684
+        },
+        {
+          "text": "07:00",
+          "confidence": 0.9682
+        },
+        {
+          "text": "D> DI",
+          "confidence": 0.7454
+        },
+        {
+          "text": "10x",
+          "confidence": 0.9567
+        },
+        {
+          "text": "5m",
+          "confidence": 0.9547
+        },
+        {
+          "text": "|",
+          "confidence": 0.8704
+        },
+        {
+          "text": "INDICATOR SHOWS",
+          "confidence": 0.9347
+        }
+      ]
+    },
+    {
+      "seconds": 23.29,
+      "frame": "04-0023.29s.jpg",
+      "lines": [
+        {
+          "text": "FOR THE SECOND INDICATOR",
+          "confidence": 0.9542
+        }
+      ]
+    },
+    {
+      "seconds": 29.11,
+      "frame": "05-0029.11s.jpg",
+      "lines": [
+        {
+          "text": "ND«",
+          "confidence": 0.846
+        },
+        {
+          "text": "UT",
+          "confidence": 0.9634
+        },
+        {
+          "text": "Da",
+          "confidence": 0.8706
+        },
+        {
+          "text": "ics, and strategies",
+          "confidence": 0.9653
+        },
+        {
+          "text": "FAVORITES",
+          "confidence": 0.9628
+        },
+        {
+          "text": "Bubbles",
+          "confidence": 0.9319
+        },
+        {
+          "text": "QuantAlgo",
+          "confidence": 0.9179
+        },
+        {
+          "text": "HTF Volume Delta Candlesticks [BOR... &",
+          "confidence": 0.9178
+        },
+        {
+          "text": "fluxchart",
+          "confidence": 0.9156
+        },
+        {
+          "text": "MY SCRIPTS",
+          "confidence": 0.9582
+        },
+        {
+          "text": "BORSA 321 - HTF Volume Delta Highlighter",
+          "confidence": 0.948
+        },
+        {
+          "text": "TECHNICALS",
+          "confidence": 0.9239
+        },
+        {
+          "text": "Volume Delta",
+          "confidence": 0.9646
+        },
+        {
+          "text": "Net Volume",
+          "confidence": 0.9602
+        },
+        {
+          "text": "Volume",
+          "confidence": 0.9574
+        },
+        {
+          "text": "Volume Weighted Average Price",
+          "confidence": 0.9593
+        },
+        {
+          "text": "Volume Weighted Moving Average",
+          "confidence": 0.9273
+        },
+        {
+          "text": "Price Volume Trend",
+          "confidence": 0.9304
+        },
+        {
+          "text": "ATE ANALYSIS",
+          "confidence": 0.9286
+        },
+        {
+          "text": "24-hour Volume",
+          "confidence": 0.8426
+        },
+        {
+          "text": "Up/Down Volume",
+          "confidence": 0.9618
+        },
+        {
+          "text": "Session Volume Profile",
+          "confidence": 0.9596
+        }
+      ]
+    },
+    {
+      "seconds": 34.94,
+      "frame": "06-0034.94s.jpg",
+      "lines": [
+        {
+          "text": "00 |",
+          "confidence": 0.5937
+        },
+        {
+          "text": "dicators",
+          "confidence": 0.7452
+        },
+        {
+          "text": "Volume Spread Analysis IQ",
+          "confidence": 0.9534
+        },
+        {
+          "text": "Inputs",
+          "confidence": 0.9653
+        },
+        {
+          "text": "Style",
+          "confidence": 0.966
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9691
+        },
+        {
+          "text": "—",
+          "confidence": 0.7878
+        },
+        {
+          "text": "MAIN SETTINGS",
+          "confidence": 0.9555
+        },
+        {
+          "text": "Effort Dot Color",
+          "confidence": 0.9535
+        },
+        {
+          "text": "ND",
+          "confidence": 0.9492
+        },
+        {
+          "text": "TRADING",
+          "confidence": 0.9415
+        },
+        {
+          "text": "Result Dot Color",
+          "confidence": 0.9666
+        },
+        {
+          "text": "MD:",
+          "confidence": 0.932
+        },
+        {
+          "text": "NS«",
+          "confidence": 0.831
+        },
+        {
+          "text": "Effort > Result",
+          "confidence": 0.962
+        },
+        {
+          "text": "Result > Effort",
+          "confidence": 0.9649
+        },
+        {
+          "text": "—",
+          "confidence": 0.6629
+        },
+        {
+          "text": "=",
+          "confidence": 0.8793
+        },
+        {
+          "text": "=",
+          "confidence": 0.8288
+        },
+        {
+          "text": "[_) Show Volume Line Transp | 50",
+          "confidence": 0.9143
+        },
+        {
+          "text": "25%: 29563.",
+          "confidence": 0.9106
+        },
+        {
+          "text": "Fill Transp | 75",
+          "confidence": 0.8931
+        },
+        {
+          "text": "Show Mismatches Only",
+          "confidence": 0.941
+        },
+        {
+          "text": "No Neon",
+          "confidence": 0.9527
+        },
+        {
+          "text": "Show Effort MA",
+          "confidence": 0.9651
+        },
+        {
+          "text": "Show Result MA",
+          "confidence": 0.9696
+        },
+        {
+          "text": "MA Length",
+          "confidence": 0.9612
+        },
+        {
+          "text": "14",
+          "confidence": 0.968
+        },
+        {
+          "text": "SMA",
+          "confidence": 0.8498
+        },
+        {
+          "text": "v",
+          "confidence": 0.5969
+        },
+        {
+          "text": "Should trend influence background bias? @",
+          "confidence": 0.8672
+        },
+        {
+          "text": "dard Sta",
+          "confidence": 0.9351
+        },
+        {
+          "text": "v",
+          "confidence": 0.7559
+        },
+        {
+          "text": "VSA Lookback",
+          "confidence": 0.9173
+        },
+        {
+          "text": "Medium",
+          "confidence": 0.9608
+        },
+        {
+          "text": "eee",
+          "confidence": 0.6183
+        },
+        {
+          "text": "OPEN INTEREST DELTA",
+          "confidence": 0.9654
+        },
+        {
+          "text": "show cla",
+          "confidence": 0.7997
+        },
+        {
+          "text": "50",
+          "confidence": 0.9658
+        },
+        {
+          "text": "75",
+          "confidence": 0.9032
+        },
+        {
+          "text": "5",
+          "confidence": 0.9623
+        },
+        {
+          "text": "Line Transp",
+          "confidence": 0.9624
+        },
+        {
+          "text": "Fill Transp",
+          "confidence": 0.9634
+        },
+        {
+          "text": "Binance USDT.P Binance USD.P",
+          "confidence": 0.9165
+        },
+        {
+          "text": "CORY THING",
+          "confidence": 0.751
+        },
+        {
+          "text": "BitMEX USDT.P @ Kraken USD.P",
+          "confidence": 0.8512
+        },
+        {
+          "text": "CANDLE LABELS",
+          "confidence": 0.9262
+        },
+        {
+          "text": "Defaults",
+          "confidence": 0.9679
+        },
+        {
+          "text": "v",
+          "confidence": 0.5987
+        }
+      ]
+    },
+    {
+      "seconds": 40.76,
+      "frame": "07-0040.76s.jpg",
+      "lines": [
+        {
+          "text": "eo",
+          "confidence": 0.555
+        },
+        {
+          "text": "10",
+          "confidence": 0.9685
+        },
+        {
+          "text": "ce",
+          "confidence": 0.5945
+        },
+        {
+          "text": "@",
+          "confidence": 0.5568
+        },
+        {
+          "text": "6",
+          "confidence": 0.9681
+        },
+        {
+          "text": "Je © ce",
+          "confidence": 0.6108
+        },
+        {
+          "text": "2 0 oc oe oo o",
+          "confidence": 0.6147
+        },
+        {
+          "text": ">",
+          "confidence": 0.6326
+        },
+        {
+          "text": "3",
+          "confidence": 0.97
+        },
+        {
+          "text": "VOLUME INDICATOR",
+          "confidence": 0.9543
+        },
+        {
+          "text": "© 1",
+          "confidence": 0.763
+        },
+        {
+          "text": "@",
+          "confidence": 0.6778
+        },
+        {
+          "text": "eo",
+          "confidence": 0.7688
+        }
+      ]
+    },
+    {
+      "seconds": 46.58,
+      "frame": "08-0046.58s.jpg",
+      "lines": [
+        {
+          "text": "10",
+          "confidence": 0.9665
+        },
+        {
+          "text": "8",
+          "confidence": 0.9585
+        },
+        {
+          "text": "c",
+          "confidence": 0.6354
+        },
+        {
+          "text": "6",
+          "confidence": 0.9678
+        },
+        {
+          "text": "cc",
+          "confidence": 0.6966
+        },
+        {
+          "text": "o o@e oc o",
+          "confidence": 0.6866
+        },
+        {
+          "text": "2)",
+          "confidence": 0.6701
+        },
+        {
+          "text": "IS FREE TO USE",
+          "confidence": 0.9475
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+gt
+¢
+
+[5.38s frame 01-0005.38s.jpg]
+VOLUME PROFILE SHAPES
+WHICH ONE SAYS NEVER FIGHT THE MOVE?
+——
+
+[10.75s frame 02-0010.75s.jpg]
+THE FOUR SHAPES
+—
+D SHAPE
+P SHAPE
+b SHAPE
+THIN PROFILE
+
+[16.13s frame 03-0016.13s.jpg]
+D SHAPE
+|
+|
+|
+
+[21.50s frame 04-0021.50s.jpg]
+D SHAPE
+BALANCED MARKET
+i
+M
+
+[26.88s frame 05-0026.88s.jpg]
+ve
+| |
+P SHAPE
+|
+
+[32.26s frame 06-0032.26s.jpg]
+P SHAPE
+B
+>
+IN
+IC
+ONTROL
+ly
+——
+MID
+F THE
+RANGE
+|
+PRICE MUST CLOSE ABOVE THE MIDDLE
+
+[37.63s frame 07-0037.63s.jpg]
+(
+b SHAPE
+
+[43.01s frame 08-0043.01s.jpg]
+a
+b SHAPE
+
+[48.38s frame 09-0048.38s.jpg]
+ve
+b SHAPE
+SELLERS IN CONTROL
+|
+UPTREND |
+AFTER A LONG RALLY, BUYING MAY BE ENDING
+
+[53.76s frame 10-0053.76s.jpg]
+-
+ve
+THIN PROFILE
+VOLUME
+
+[59.14s frame 11-0059.14s.jpg]
+ve
+NEWS
+THIN PROFILE
+
+[64.51s frame 12-0064.51s.jpg]
+ve
+behind
+THIN PROFILE
+ONE SIDE IN CONTROL
+
+[69.89s frame 13-0069.89s.jpg]
+VOLUME PROFILE CAN
+Show whois
+
+[75.26s frame 14-0075.26s.jpg]
+ve
+predict
+VOLUME PROFILE CAN
+Separate balanced days
+from trending days
+too fast to build volume
+Flag where price moved
+IT CAN'T
+
+[80.64s frame 15-0080.64s.jpg]
+(
+NEXT UP
+My favorite trading setups
+using volume profile
+
+[86.02s frame 16-0086.02s.jpg]
+\
+NEXT UP
+My favorite trading setups
+LIKE AND FOLLOW
+W
+for more content like this
+(_
+COMMENT
+what you want covered next

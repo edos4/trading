@@ -1,0 +1,24 @@
+{
+  "index": 451,
+  "creator": "Abdokofficial",
+  "url": "https://www.facebook.com/share/r/1C3rzQirMz/",
+  "group": "9:20 AM (13)",
+  "directory": "451-abdokofficial-1C3rzQirMz",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 2,
+  "last_attempt_at": "2026-11-15T13:24:15.148968+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 1806107,
+    "sha256": "eb9b8b24a5b147f10525f1d94f776125069c11e8f57d1ec8ee7d35dbc78eeea0",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:24:18.205138+00:00"
+  },
+  "title": "184 reactions · 15 shares | No Structure = No execution, your entry will determine if your SL gets triggered or not even if your trade is right 📈 Comment the word “STRIKE” and I’ll DM you a breakdown of the 3 steps | Abdokofficial",
+  "video_id": "1369477848446567",
+  "duration": 28.373,
+  "resolved_url": "https://m.facebook.com/watch/?v=1369477848446567&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.357586+00:00",
+  "review_method": "manual reading of the complete saved caption and machine transcript, with direct inspection of original sampled frames; visually legible settings take precedence over ASR/OCR"
+}

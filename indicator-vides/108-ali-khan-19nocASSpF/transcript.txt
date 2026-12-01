@@ -1,0 +1,29 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0004.00] If you're not using fair value gaps, you're literally throwing money away.
+[0004.00–0007.36] First, let me show you exactly what a fair value gap is.
+[0007.36–0009.84] It takes three candles to make one.
+[0009.84–0015.28] This is candle one, here's candle two, the displacement candle, and here's candle three.
+[0015.28–0016.48] Now watch this.
+[0016.48–0022.40] Between candle one's wick and candle three's wick, price only delivered in one direction.
+[0022.40–0025.36] Buy side, there was no sell side delivery.
+[0025.36–0028.48] We refer to this as an inefficient area of price.
+[0028.48–0034.56] Think of it like a scale. One side is buy side, the other is sell side. When only buy side is
+[0034.56–0040.64] delivered the scale becomes unbalanced and the market needs sell side to restore efficiency.
+[0040.64–0048.08] Efficiency equals balance. Now watch what price does here. It moves higher but the imbalance
+[0048.08–0054.16] is still sitting below and this is the part that most traders miss. Price is drawn back
+[0054.16–0060.00] into the fair value gap like a magnet. See how price retraces right into the gap? This fills
+[0060.00–0065.76] the imbalance. As a side note, if we're bullish, we want to ideally see part of this gap remain
+[0065.76–0071.84] open. The red dotted line is called the consequent encroachment or midpoint of the fair value gap.
+[0071.84–0078.00] And look at this. Price respects it here, supports it again here and again every time
+[0078.00–0083.36] it taps it refuses to close below. I call this a level 2 bullish fair value gap.
+[0083.36–0086.24] So how do you actually use this to trade?
+[0086.24–0087.60] Well it's simple.
+[0087.60–0091.44] We pair the fair value gap with one other PD array.
+[0091.44–0095.92] These three down close candles before the gap forms a bullish order block.
+[0095.92–0099.04] We set a limit order at the high of the fair value gap
+[0099.04–0103.76] inside of that order block and our target is the equal highs above.
+[0103.76–0107.92] Price returns to the fair value gap, taps our entry perfectly
+[0107.92–0110.80] and then rallies straight for the equal highs.
+[0110.80–0115.36] This is why fair value gaps are one of the cleanest and most accurate entry models you
+[0115.36–0120.48] can use. If you would like more information, comment fair value gap below and I will send
+[0120.48–0123.20] you a free beginner's guide on algorithmic price action.

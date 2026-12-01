@@ -1,0 +1,92 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+
+[4.23s frame 01-0004.23s.jpg]
+42 amount
+3.679%) 2438
+Gay
+et
+TRADING
+TAGLINE HERE
+2,Q
+y 0.372
+43
+3.62
+67 1
+0,
+sto
+2
+
+[8.45s frame 02-0008.45s.jpg]
+Inputs
+Style
+Visibility
+\PS
+TM
+ZigZag Length
+Show Zigzag
+Fib Factor for breakout
+Text Size
+tiny
+Delete Old/Broken Boxes
+Color
+Border Color Text Color
+Color
+Border Color Text Color
+Color
+Border Color Text Color
+
+[12.68s frame 03-0012.68s.jpg]
+Inputs
+Style
+Visibility
+SET
+IN
+TRADING
+ZigZag Length
+Show Zigzag
+Fib Factor for breakout
+Text Size
+Vv
+tiny
+Delete Old/
+BU-OB DISF
+Color
+BE
+Color
+Border Color Text Color
+BU-BB
+& BU-MB DISPLAY SETTINGS
+Color
+Border Color Text Color
+
+[16.90s frame 04-0016.90s.jpg]
+TRADING
+TAGLINE HERE
+
+[21.13s frame 05-0021.13s.jpg]
+TRADING
+TAGLINE HERE
+
+[25.36s frame 06-0025.36s.jpg]
+TR
+TAGLINE HERE
+NG
+id
+je
+‘| C)
+en
+SK
+al
+Rati
+Z.0
+Stop: 699.76 (1.03%) 69976, Amount: 750
+Bu-OB
+
+[29.58s frame 07-0029.58s.jpg]
+TRADING
+TAGLINE HERE
+q
+é
+GUN
