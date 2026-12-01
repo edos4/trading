@@ -56,15 +56,17 @@ def rolling_scores(bars: Iterable[Bar], settings: Settings, cancelled: Callable[
     return points
 
 
-def oscillator(points: list[ZPoint], extreme: float) -> dict:
+def oscillator(points: list[ZPoint], extreme: float, *, momentum_scale: float = 1) -> dict:
     bands = {"upper": extreme, "lower": -extreme, "positive": "#32ffd1", "negative": "#ff4551",
              "up_column": "#1d977d", "down_column": "#c72c43", "zero": "#8892a8"}
     bars = [point.bar for point in points]
     return {
         "unit": "Z", "bands": bands,
         "line": line("Z-Score", bands["positive"], bars, [point.z for point in points], unit="Z"),
-        "histogram": line("Momentum", bands["up_column"], bars, [point.momentum for point in points],
-                          unit="Z difference"),
+        "histogram": line("Momentum", bands["up_column"], bars,
+                          [point.momentum * momentum_scale if point.momentum is not None else None
+                           for point in points],
+                          unit="Z difference" if momentum_scale == 1 else f"{momentum_scale:g} × Z difference"),
         "table": {"columns": ["Metric", "Value", "Trend", "Change"],
                   "rows": [{"time": point.bar.opened_at, "first_known_at": point.bar.available_at,
                             "ready": point.ready,

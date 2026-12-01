@@ -80,6 +80,18 @@ def test_changed_source_revision_is_blocked_until_adapter_review():
     assert "re-review" in entry["blocker"]
 
 
+def test_custom_code_with_unmatched_writeup_is_blocked():
+    from core.independent_experiments.registry import DESCRIPTORS
+
+    source = next(entry for entry in sources() if entry["number"] == 406)
+    descriptor = {**DESCRIPTORS[source["id"]], "writeup_sha256": "older-writeup"}
+    with patch.dict(DESCRIPTORS, {source["id"]: descriptor}):
+        entry = next(entry for entry in catalog() if entry["id"] == source["id"])
+
+    assert entry["availability"] == "blocked"
+    assert entry["blocker"] == "Custom code must be reviewed against the current writeup"
+
+
 @pytest.mark.parametrize("values", [{"start_date":"2022-01-01","end_date":"2021-01-01"},
                                    {"initial_capital":float("nan")}, {"market":"both"},
                                    {"symbols":["bad\nticker"]}, {"unexpected":True},

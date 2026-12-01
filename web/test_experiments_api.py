@@ -653,7 +653,7 @@ def test_start_all_forms_include_native_ordinary_and_blocked_rows(app_client, tm
         assert chart["implementation"] == "custom code"
         assert _unannotated(chart) == _unannotated(current.store.result(batch_id, key, "SPY")["custom_chart"])
         records = client.get(folder + "/records", params={"kind": "signals"}).json()["rows"]
-        assert by_id[key]["summary"]["kind"] == "trades"
+        assert by_id[key]["summary"]["kind"] == manifest[key]["native"]["kind"]
         assert all(row["first_known_at"] for row in records)
 
 
@@ -736,33 +736,31 @@ def test_048_resting_limit_chart_and_shared_cash_keep_the_touch_bar(app_client):
     assert limit["closed"] == 1 and limit["realized_pnl"] == pytest.approx(trade["pnl"])
 
 
-def test_110_selected_trade_chart_uses_its_replayed_target(app_client):
+def test_110_selected_signal_chart(app_client):
     from core.independent_experiments.exp_110_prior_day_box import SOURCE_ID
-    from core.test_independent_experiments import fixture_inputs
+    from core.test_independent_experiments import qualified_box_inputs
 
     client, _, service = app_client
-    inputs = fixture_inputs("110")
+    inputs, _ = qualified_box_inputs()
     service.loader = lambda *_: []
     service.stream_loader = lambda _, __, intervals, **kwargs: tuple(inputs.stream(i) for i in intervals)
     request = BatchRequest(start_date=inputs.start_date, end_date=inputs.end_date, source_ids=[SOURCE_ID],
-                           idempotency_key="prior-day-box-chart", short_policy="assume-borrow",
-                           position_notional=500, participation=0.1)
+                           idempotency_key="prior-day-box-chart")
     batch = service.submit(request, background=False)
     root = f"/api/experiments/runs/{batch['id']}/folders/{SOURCE_ID}"
-    seen = set()
-    for kind in ("trades", "positions"):
-        for row in client.get(root + "/records", params={"kind": kind}).json()["rows"]:
-            response = client.get(root + "/chart", params={"symbol": row["symbol"], "record": row["cursor"]})
-            assert response.status_code == 200, response.text
-            chart = response.json()
-            panel, = chart["custom_chart"]["panels"]
-            record = chart["record"]
-            variant = record["variant"]
-            assert panel["show_trade_bracket"] and variant in panel["trade_variants"]
-            target = 110 if variant == "box-edge-rejection" else 3 * record["entry_price"] - 2 * record["stop_loss"]
-            assert record["take_profit"] == pytest.approx(target)
-            seen.add(variant)
-    assert seen == {"box-edge-rejection", "box-edge-rejection-2r"}
+    records = client.get(root + "/records", params={"kind": "signals"}).json()["rows"]
+    summary = client.get(root).json()["run"]["summary"]
+    assert summary["kind"] == "trades" and summary["signal_count"] == 4
+    assert summary["trade_count"] == 2
+    assert sum(record["status"] == "ineligible" for record in records) == 2
+    for name in ("daily-range-reversal", "daily-range-reversal-2r"):
+        assert summary["variants"][name]["net_pnl"] > 0
+        assert summary["variants"][name]["win_rate"] == 1.0
+    row = next(record for record in records if record["status"] == "entry-queued")
+    response = client.get(root + "/chart", params={"symbol": row["symbol"], "record": row["cursor"]})
+    assert response.status_code == 200, response.text
+    panel, = response.json()["custom_chart"]["panels"]
+    assert any(m["time"] == row["time"] and m["text"] == "Video long setup" for m in panel["markers"])
 
 
 def test_353_pullback_chart_keeps_the_research_signal_and_fill_timestamps(app_client):

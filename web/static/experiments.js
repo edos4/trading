@@ -102,7 +102,8 @@
     const market = state.batch?.request.market || $("exp-market").value;
     const borrow = state.batch?.request.short_policy || $("exp-shorts").value || "exclude";
     if (source.requires_borrow && borrow === "exclude") return "blocked";
-    return source.availability === "ready" && source.markets.includes(market) ? "ready" : "blocked";
+    const markets = source.native?.markets || source.markets;
+    return source.availability === "ready" && markets.includes(market) ? "ready" : "blocked";
   }
   function badge(status) {
     const el = node("span", label(status), "exp-badge"); el.dataset.state = status; return el;
@@ -269,12 +270,17 @@
     $("exp-folder-id").textContent = source.id;
     $("exp-implementation").textContent = source.native?.label || "";
     $("exp-implementation").hidden = !source.native;
-    const historicalProxy = source.policy_id === "research-hold20-v3" && ["experiments-v3", "experiments-v5"].includes(source.adapter_version) && !source.revision;
+    const historicalProxy = !source.native && !source.revision && source.policy_id === "research-hold20-v3" &&
+      ["experiments-v3", "experiments-v5"].includes(source.adapter_version);
     $("exp-scope").textContent = (historicalProxy ? "Historical proxy · " : "") +
-      (source.native?.scope || source.tested_label || source.scope || source.overview);
+      (source.native?.scope || source.tested_label || source.scope || source.overview) +
+      (source.native?.kind === "trades" ? " · Trade entries and exits follow this folder’s strategy code." : "");
     $("exp-folder-state").textContent = label(run?.state || availability(source));
     $("exp-folder-state").dataset.state = run?.state || availability(source);
-    const blocker = run?.error || source.blocker || (availability(source) === "blocked" ? "Source universe is unsupported in this market." : "");
+    const market = state.batch?.request.market || $("exp-market").value;
+    const marketBlocker = source.native && !hasCustomCode(source, market) ?
+      "Custom code is unavailable for the selected market" : "Source universe is unsupported in this market.";
+    const blocker = run?.error || source.blocker || (availability(source) === "blocked" ? marketBlocker : "");
     $("exp-blocker").textContent = blocker; $("exp-blocker").hidden = !blocker;
     const nativeParameters = source.native && {timeframes: source.native.requirements, code_version: source.native.version,
       example_instrument: source.native.example_instrument};
@@ -840,7 +846,7 @@
       (state.detail?.run?.state === "blocked" ? " · Blocked: see the requirements above." :
         state.tab === "outcomes" && scope === "trades" && !state.detail?.source.parameters?.outcome_basis ? " · No trigger outcomes were recorded for this run." :
         state.tab === "outcomes" && scope === "trades" ? " · Gross open-to-open moves for all eligible triggers, including overlaps." :
-        state.detail?.run && scope !== "trades" ? " · This saved run predates trade simulation for this folder." :
+        state.detail?.run && scope !== "trades" && scope !== "indicator" ? " · This saved run predates trade simulation for this folder." :
         " · Click a symbol for the saved chart.");
     $("exp-more").hidden = state.next == null;
   }
@@ -902,7 +908,9 @@
     for (const [name, metrics] of Object.entries(summary.variants || {})) {
       const section = node("div", null, "exp-metric-group");
       section.append(node("h3", name));
-      if (metrics.kind !== "trades") {
+      if (metrics.kind === "indicator") {
+        section.append(node("p", `${metrics.funnel.raw} indicator signals`, "muted"));
+      } else if (metrics.kind !== "trades") {
         section.append(node("p", `${metrics.signal_count} saved signal records. This run predates trade simulation for this folder.`, "muted"));
         for(const [horizon,outcome] of Object.entries(metrics.outcomes || {})) {
           section.append(node("p", `${horizon} sessions · ${outcome.complete} complete / ${outcome.censored} censored · Mean return ${percent(outcome.mean_return_pct)} · Mean MAE ${percent(outcome.mean_mae_pct)} · Mean MFE ${percent(outcome.mean_mfe_pct)} · Positive outcomes ${percent(outcome.positive_fraction == null ? null : outcome.positive_fraction*100)}`, "muted small"));

@@ -619,4 +619,33 @@ charts.at(-1).allSeries[0].primitives[0].paneViews()[0].renderer().draw({useMedi
 assert.equal(gapRectangles, 1);
 window.TVChart.unmount();
 
+const lastBar = fvgBars.at(-1);
+const priorCandle = {open: 100, high: 110, low: 90, close: 105};
+window.TVChart.mountCustom(host, {
+  layout: "price", session_tz: "America/New_York", candles: {"15m": fvgBars},
+  panels: [{id: "daily-range-reversal", title: "Pine v4", interval: "15m", palette,
+    zones: [{start: fvgBars[0].time, end: lastBar.time, low: 90, high: 110, middle: 100, color: "#9c27b0"}],
+    midpoint_style: "dashed", daily_pairs: {offset: 20, width: 30, continuous_box: true,
+      snapshots: [{time: lastBar.time, previous: priorCandle, developing: lastBar}]}}],
+}, {time: touch});
+flushLayouts();
+const boxPane = charts.at(-1);
+const boxRects = [], dashes = [];
+boxPane.allSeries[0].primitives[0].paneViews()[0].renderer().draw({useMediaCoordinateSpace(draw) {
+  draw({context: {save() {}, restore() {}, beginPath() {}, moveTo() {}, lineTo() {}, stroke() {},
+    strokeRect() {}, setLineDash(value) { dashes.push(value); },
+    fillRect(x, y, w) { boxRects.push({x, w, color: this.fillStyle}); }}});
+}});
+const spacing = boxPane.scale.options().barSpacing, lastX = boxPane.scale.timeToCoordinate(lastBar.time);
+assert.equal(boxRects.length, 3);
+assert.equal(boxRects[0].color, "#9c27b00d");
+close(boxRects[0].x + boxRects[0].w, lastX + 50 * spacing);
+for (const [index, offset] of [29, 41].entries()) {
+  const body = boxRects[index + 1];
+  close(body.x + body.w / 2, lastX + offset * spacing);
+  close(body.w, 4 * spacing);
+}
+assert.ok(dashes.some(value => value.join() === "6,4"));
+window.TVChart.unmount();
+
 console.log('Bundled-library rail geometry, fill markers, risk and target areas, and pane lifecycle checks passed');

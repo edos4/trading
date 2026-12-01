@@ -316,10 +316,10 @@ window.TVChart = (function createTVChart(preferences = {}) {
     const y = price => series.priceToCoordinate(price);
     const width = time.options().barSpacing;
     const labels = [];
-    const rectangle = (left, right, low, high, color, middle, label) => {
+    const rectangle = (left, right, low, high, color, middle, label, alpha = "2b") => {
       const bottom = y(low), top = y(high);
       if ([left, right, bottom, top].some(value => value == null)) return;
-      context.fillStyle = color + "2b";
+      context.fillStyle = color + alpha;
       context.strokeStyle = color;
       context.setLineDash([]);
       context.fillRect(left, top, right-left, bottom-top);
@@ -344,38 +344,46 @@ window.TVChart = (function createTVChart(preferences = {}) {
       }
     };
     context.font = "11px sans-serif";
+    const pair = panel.daily_pairs;
+    const rows = pair?.snapshots;
+    const snapshot = pair?.continuous_box || selectedTime == null ? rows?.at(-1) :
+      rows?.findLast(item => item.time <= selectedTime);
     for (const zone of [...(panel.zones || []), ...tradeZones]) {
       const left = x(zone.start), right = x(zone.end);
-      if (left != null && right != null) rectangle(left-width/2, right+width/2, zone.low, zone.high,
-                                                   zone.color, zone.middle, zone.label);
+      if (left == null || right == null) continue;
+      if (pair?.continuous_box && zone.middle != null) {
+        const extension = snapshot?.time === zone.end ? (pair.offset + pair.width) * width : 0;
+        rectangle(left, right + extension, zone.low, zone.high, zone.color, zone.middle, zone.label, "0d");
+      } else {
+        rectangle(left-width/2, right+width/2, zone.low, zone.high, zone.color, zone.middle, zone.label);
+      }
     }
-    const pair = panel.daily_pairs;
-    if (pair?.snapshots.length) {
-      const rows = pair.snapshots;
-      const snapshot = selectedTime == null ? rows.at(-1) : rows.findLast(item => item.time <= selectedTime);
-      if (snapshot?.previous) {
-        const anchor = x(snapshot.time);
-        const left = anchor == null ? null : anchor+pair.offset*width;
-        const right = left == null ? null : left+pair.width*width;
-        const prior = snapshot.previous;
-        const zone = (panel.zones || []).find(item => item.start <= snapshot.time && snapshot.time <= item.end);
-        rectangle(left, right, prior.low, prior.high, pair.border, snapshot.midpoint ?? zone?.middle, "");
-        if (left != null) {
-          [prior, snapshot.developing].forEach((bar, index) => {
-            const center = left+(index+1)*pair.width*width/3;
-            const color = bar.close >= bar.open ? pair.up : pair.down;
-            context.setLineDash([]);
-            context.fillStyle = context.strokeStyle = color;
-            context.beginPath();
-            context.moveTo(center, y(bar.high));
-            context.lineTo(center, y(bar.low));
-            context.stroke();
-            context.fillRect(center-width*1.4, y(Math.max(bar.open,bar.close)),
-                             width*2.8, Math.max(1, y(Math.min(bar.open,bar.close))-y(Math.max(bar.open,bar.close))));
-            const label = !index ? "Previous" : snapshot.complete_so_far === false ? "Developing (partial)" : "Developing";
-            context.fillText(label, center-width*3, y(bar.high)-7);
-          });
-        }
+    if (snapshot?.previous) {
+      const anchor = x(snapshot.time);
+      const left = anchor == null ? null : anchor+pair.offset*width;
+      const right = left == null ? null : left+pair.width*width;
+      const prior = snapshot.previous;
+      const zone = (panel.zones || []).find(item => item.start <= snapshot.time && snapshot.time <= item.end);
+      if (!pair.continuous_box) rectangle(left, right, prior.low, prior.high, pair.border, snapshot.midpoint ?? zone?.middle, "");
+      if (left != null) {
+        [prior, snapshot.developing].forEach((bar, index) => {
+          const offset = pair.continuous_box ? Math.round(pair.width * (index ? .7 : .3)) : (index+1)*pair.width/3;
+          const center = left + offset * width;
+          const halfBody = width * (pair.continuous_box ? 2 : 1.4);
+          const color = bar.close >= bar.open ? pair.up : pair.down;
+          context.setLineDash([]);
+          context.fillStyle = context.strokeStyle = color;
+          context.beginPath();
+          context.lineWidth = pair.continuous_box ? 2 : 1;
+          context.moveTo(center, y(bar.high));
+          context.lineTo(center, y(bar.low));
+          context.stroke();
+          context.lineWidth = 1;
+          context.fillRect(center-halfBody, y(Math.max(bar.open,bar.close)),
+                           2*halfBody, Math.max(1, y(Math.min(bar.open,bar.close))-y(Math.max(bar.open,bar.close))));
+          const label = !index ? "Previous" : snapshot.complete_so_far === false ? "Developing (partial)" : "Developing";
+          if (!pair.continuous_box) context.fillText(label, center-width*3, y(bar.high)-7);
+        });
       }
     }
     for (const item of panel.markers || []) {
@@ -402,7 +410,7 @@ window.TVChart = (function createTVChart(preferences = {}) {
         context.arc(center, level, item.shape === "ring" ? 7 : 4, 0, 2*Math.PI);
         context.stroke();
       }
-      if (item.text && item.shape !== "number") context.fillText(item.text, center+8, level-6);
+      if (item.text && item.shape !== "number" && !pair?.continuous_box) context.fillText(item.text, center+8, level-6);
     }
   }
 
@@ -559,7 +567,7 @@ window.TVChart = (function createTVChart(preferences = {}) {
             low: Math.min(level, record.entry_price), high: Math.max(level, record.entry_price), label, color,
           })) : [];
       const pair = panel.daily_pairs?.snapshots;
-      const snapshot = pair && (record.time == null ? pair.at(-1) : pair.findLast(item => item.time <= record.time));
+      const snapshot = pair && (panel.daily_pairs.continuous_box || record.time == null ? pair.at(-1) : pair.findLast(item => item.time <= record.time));
       const overlays = [...(panel.zones || []), ...tradeZones, snapshot?.previous, snapshot?.developing].filter(Boolean);
       const low = overlays.reduce((level, item) => Math.min(level, item.low), Infinity);
       const high = overlays.reduce((level, item) => Math.max(level, item.high), -Infinity);

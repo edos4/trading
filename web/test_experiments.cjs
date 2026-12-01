@@ -402,6 +402,7 @@ vm.runInNewContext(fs.readFileSync(__dirname+'/static/experiments.js','utf8'),co
   await folder('406-ema').events.click();
   assert.ok(descendants(folder('406-ema')).some(el=>el.textContent==='custom code'));
   assert.equal(get('exp-implementation').textContent,'custom code');
+  assert.match(get('exp-scope').textContent,/Trade entries and exits follow this folder’s strategy code/);
   assert.equal(get('exp-native-chart').hidden,false);
   const openSaved = get('exp-chart-open').events.click(); await flush();
   assert.match(calls.at(-1).url, /chart\?symbol=SPY&sample=training$/);
@@ -438,5 +439,7 @@ vm.runInNewContext(fs.readFileSync(__dirname+'/static/experiments.js','utf8'),co
   assert.deepEqual(folderIds(),custom.map(item=>item.id));
   get('exp-market').value='ph'; get('exp-market').events.change();
   assert.deepEqual(folderIds(),['406-custom']);
+  get('exp-filter').value='blocked'; get('exp-filter').events.change();
+  assert.ok(custom.filter(item => item.number !== 406).every(item => folderIds().includes(item.id)));
   console.log('Experiments client: archive, URL generation/retry, selected replay, workspace and stale-response checks passed');
 })().catch(error=>{console.error(error);process.exitCode=1;});

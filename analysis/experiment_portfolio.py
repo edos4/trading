@@ -88,8 +88,14 @@ def _allocate(entries: list, request: BatchRequest) -> dict:
     return _allocate_events(events, request)
 
 
-def _allocate_events(events: list, request: BatchRequest) -> dict:
+def _allocate_events(events: list, request: BatchRequest, *,
+                     marks: dict[int, dict[str, float]] | None = None) -> dict:
     events.sort(key=lambda event: event[:3])
+    if marks is not None:
+        mark_events = ((timestamp, 4, None, None, prices) for timestamp, prices in sorted(marks.items()))
+        timeline = sorted(chain(events, mark_events), key=lambda event: event[:2])
+    else:
+        timeline = events
 
     ticket = Decimal(str(request.position_notional))
     # Fills originate in floating-point replay. Allow its rounding at the budget boundary.
@@ -98,9 +104,23 @@ def _allocate_events(events: list, request: BatchRequest) -> dict:
     cash = capital
     reserved = set()
     held = {}
+    last_price = {}
+    peak_equity = capital
+    drawdown = Decimal(0)
+    drawdown_pct = Decimal(0)
     realized = Decimal(0)
     closed = skipped = unfilled = 0
-    for _, _, key, phase, fill in events:
+    for _, _, key, phase, fill in timeline:
+        if phase is None:
+            last_price.update(fill)
+            equity = cash + ticket * len(reserved) + sum(
+                row["qty"] * Decimal(str(last_price.get(row["symbol"], row["entry_price"])))
+                for row, _ in held.values()
+            )
+            peak_equity = max(peak_equity, equity)
+            drawdown = max(drawdown, peak_equity - equity)
+            drawdown_pct = max(drawdown_pct, 100 * (peak_equity - equity) / peak_equity)
+            continue
         if phase == DECISION:
             if cash < ticket - tolerance:
                 skipped += 1
@@ -118,6 +138,8 @@ def _allocate_events(events: list, request: BatchRequest) -> dict:
                 raise ValueError("A saved entry costs more than its reserved order budget")
             cash -= cost
             held[key] = (fill, cost)
+            if marks is not None:
+                last_price[fill["symbol"]] = fill["entry_price"]
         elif phase == EXIT and key in held:
             _, cost = held.pop(key)
             exit_fee = Decimal(str(fill["fees"])) - Decimal(str(fill["entry_fee"]))
@@ -128,7 +150,16 @@ def _allocate_events(events: list, request: BatchRequest) -> dict:
     open_value = sum(p["qty"] * Decimal(str(p["current"])) for p, _ in held.values())
     unrealized = open_value - sum(cost for _, cost in held.values())
     net = realized + unrealized
-    return {"initial_capital": request.initial_capital, "ending_cash": float(cash), "open_value": float(open_value),
-            "ending_equity": float(cash + open_value), "net_pnl": float(net), "return_pct": float(100 * net / capital),
+    if marks is not None:
+        equity = cash + ticket * len(reserved) + open_value
+        peak_equity = max(peak_equity, equity)
+        drawdown = max(drawdown, peak_equity - equity)
+        drawdown_pct = max(drawdown_pct, 100 * (peak_equity - equity) / peak_equity)
+        ending_cash = cash + ticket * len(reserved)
+    else:
+        ending_cash = cash
+    return {"initial_capital": request.initial_capital, "ending_cash": float(ending_cash), "open_value": float(open_value),
+            "ending_equity": float(ending_cash + open_value), "net_pnl": float(net), "return_pct": float(100 * net / capital),
             "realized_pnl": float(realized), "unrealized_pnl": float(unrealized), "closed": closed, "open": len(held),
-            "skipped_cash": skipped, "unfilled": unfilled}
+            "skipped_cash": skipped, "unfilled": unfilled,
+            **({"max_drawdown_cash": float(drawdown), "max_drawdown_pct": float(drawdown_pct)} if marks is not None else {})}
