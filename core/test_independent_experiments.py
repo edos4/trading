@@ -282,133 +282,48 @@ def _change_bar(inputs, interval, opened_at, **changes):
     return inputs.model_copy(update={"streams": tuple(edited if s.interval == interval else s for s in inputs.streams)})
 
 
-def test_110_session_sequence_and_volume():
+def test_110_pine_signals():
     from core.independent_experiments import exp_110_prior_day_box as program
 
     inputs = fixture_inputs("110")
-    output = program.run(inputs, cancelled=lambda: False)
     opening, _ = history.cash_bounds("us", inputs.start_date)
-    first, later = [row for row in output["signals"] if row["variant"] == "box-edge-rejection"]
-    candidate = next(row for row in output["signals"] if row["variant"] == "box-edge-rejection-2r")
-    assert candidate["time"] == first["time"]
-    setup = candidate["evidence"]
-    assert setup["target_r"] == 2 and setup["take_profit"] is None
-    assert [first["time"], later["time"]] == [opening+2700, opening+6300]
-    assert first["action"] == "SELL" and first["status"] == "ineligible"
-    reading = dict(first["evidence"])
-    assert reading.pop("patterns") == ["bearish-engulfing"]
-    assert reading == pytest.approx({
-        "prior_high": 120.0, "prior_low": 100.0, "midpoint": 110.0, "midpoint_visit_time": opening+1800,
-        "session_open": 112.0, "edge": 115.0, "volume": 191.0, "volume_sma20": 95.05,
-        "stop_loss": 120.12, "take_profit": 110.0,
-    })
-    assert not output["trades"] and output["performance"]["box-edge-rejection"]["net_pnl"] == 0
+    # Upper-edge shooting stars: small body, long upper wick, short lower wick.
+    inputs = _change_bar(inputs, "15m", opening, open=121, high=125, low=119.3, close=120)
+    inputs = _change_bar(inputs, "15m", opening + 900, open=120, high=125, low=118.3, close=119)
+    output = program.run(inputs, cancelled=lambda: False)
+    signals = output["signals"]
+    assert [(row["time"], row["action"]) for row in signals[:2]] == [(opening, "SELL"), (opening + 900, "SELL")]
+    assert signals[0]["evidence"]["volume_sma20"] == pytest.approx((19 * 90 + 91) / 20)
+    assert signals[0]["first_known_at"] == opening + 900
+    variant = output["variants"]["daily-range-reversal"]
+    assert variant["kind"] == "trades" and variant["status"] == "completed"
+    # The session opened outside yesterday's range. Its raw Pine markers still appear.
+    assert not output["trades"] and variant["funnel"]["raw"] == 0
     panel, = output["custom_chart"]["panels"]
-    assert (panel["daily_pairs"]["offset"], panel["daily_pairs"]["width"]) == (20, 30)
-    assert panel["daily_pairs"]["snapshots"][3]["midpoint"] == 110
-    assert panel["daily_pairs"]["snapshots"][3]["developing"]["high"] == 116
-    assert panel["daily_pairs"]["snapshots"][8]["developing"]["high"] == 125
-    equality = _change_bar(inputs, "15m", first["time"], volume=190)
-    assert all(row["time"] != first["time"] for row in program.run(equality, cancelled=lambda: False)["signals"])
-    delayed = _change_bar(inputs, "15m", opening + 900, available_at=first["time"] + 1)
-    assert all(row["time"] != first["time"] for row in program.run(delayed, cancelled=lambda: False)["signals"])
-    no_midpoint = _change_bar(inputs, "15m", opening+900, low=111)
-    reordered = program.run(no_midpoint, cancelled=lambda: False)
-    assert all(row["time"] != first["time"] for row in reordered["signals"])
-    assert any(row["status"] == "ambiguous" and row["time"] == first["time"] for row in reordered["logs"])
-    for offset in (2700, 3600, 4500, 6300, 7200):
-        no_midpoint = _change_bar(no_midpoint, "15m", opening + offset, low=111)
-    assert not program.run(no_midpoint, cancelled=lambda: False)["signals"]
-    outside_open = _change_bar(inputs, "15m", opening, open=121, high=121)
-    assert not program.run(outside_open, cancelled=lambda: False)["signals"]
+    assert panel["midpoint_style"] == "dashed" and panel["daily_pairs"]["continuous_box"]
+    assert panel["markers"][0]["text"] == "Bearish Reversal"
+    assert panel["daily_pairs"]["snapshots"][0]["developing"]["close"] == 120
+    equal = program.run(_change_bar(inputs, "15m", opening, volume=90), cancelled=lambda: False)
+    assert all(row["time"] != opening for row in equal["signals"])
     _assert_cli_parity(program, "110")
 
 
-def test_110_wicks_and_engulfing():
-    from core.independent_experiments import exp_110_prior_day_box as program
-    from core.independent_experiments.contracts import Bar
+def test_110_pine_patterns():
+    from core.independent_experiments.exp_110_prior_day_box import _patterns
 
-    baseline = fixture_inputs("110").stream("15m").bars[0].model_dump()
+    base = fixture_inputs("110").stream("15m").bars[0]
 
-    def bar(open_, high, low, close):
-        return Bar.model_validate(dict(baseline, open=open_, high=high, low=low, close=close))
+    def bar(o, h, l, c):
+        return base.model_copy(update={"open": o, "high": h, "low": l, "close": c})
 
-    assert program._patterns(bar(102, 103, 97, 103), None) == (["hammer"], [])
-    assert program._patterns(bar(102, 103, 100, 103), None) == ([], [])
-    assert program._patterns(bar(103, 108, 102, 102), None) == ([], ["shooting-star"])
-    assert "bullish-engulfing" in program._patterns(bar(102, 104, 101, 104), bar(104, 105, 101, 102))[0]
-    assert "bearish-engulfing" in program._patterns(bar(104, 105, 102, 102), bar(102, 104, 101, 104))[1]
-
-
-def test_110_final_bar_setup_expires_before_the_next_session():
-    from core.experiments.history import shift_session
-    from core.independent_experiments.exp_110_prior_day_box import run
-
-    inputs = fixture_inputs("110")
-    opening, _ = history.cash_bounds("us", inputs.start_date)
-    for offset in (2700, 4500, 6300):
-        inputs = _change_bar(inputs, "15m", opening + offset, volume=90)
-    end = shift_session("us", inputs.start_date, 1)
-    next_open, _ = history.cash_bounds("us", end)
-    stream = inputs.stream("15m")
-    final = stream.bars[-1].model_copy(update={"open": 116., "high": 119., "low": 110.,
-                                              "close": 111., "volume": 200.})
-    next_bar = final.model_copy(update={"session_date": end, "opened_at": next_open,
-                                        "closed_at": next_open + 900, "available_at": next_open + 900,
-                                        "open": 113., "high": 114., "low": 112., "close": 113.})
-    extended = inputs.model_copy(update={"end_date": end,
-        "streams": (stream.model_copy(update={"bars": (*stream.bars[:-1], final, next_bar)}), inputs.stream("1d")),
-        "execution": inputs.execution.model_copy(update={"short_policy": "assume-borrow"})})
-    output = run(extended, cancelled=lambda: False)
-    assert len(output["signals"]) == 2
-    assert all(row["status"] == "entry-queued" and row["first_known_at"] == final.closed_at
-               for row in output["signals"])
-    expired = [row for row in output["logs"] if row["status"] == "expired"]
-    assert len(expired) == 2
-    assert all(row["signal_time"] == final.closed_at and row["timestamp"] == next_open for row in expired)
-    assert not output["positions"] and not output["trades"]
-
-
-@pytest.mark.parametrize("mirror", [False, True])
-def test_110_opposite_edges_can_both_fill_to_the_midpoint(mirror):
-    from core.independent_experiments.exp_110_prior_day_box import run
-
-    inputs = fixture_inputs("110")
-    opening, _ = history.cash_bounds("us", inputs.start_date)
-    inputs = _change_bar(inputs, "15m", opening + 6300, volume=90)
-    if mirror:
-        streams = tuple(stream.model_copy(update={"bars": tuple(bar.model_copy(update={
-            "open": 220 - bar.open, "high": 220 - bar.low, "low": 220 - bar.high, "close": 220 - bar.close,
-        }) for bar in stream.bars)}) for stream in inputs.streams)
-        inputs = inputs.model_copy(update={"streams": streams})
-    inputs = inputs.model_copy(update={"execution": inputs.execution.model_copy(update={
-        "short_policy": "assume-borrow", "participation": 0.1, "position_notional": 500,
-    })})
-    output = run(inputs, cancelled=lambda: False)
-    closed, = [row for row in output["trades"] if row["variant"] == "box-edge-rejection"]
-    assert closed["action"] == ("BUY" if mirror else "SELL")
-    assert closed["entry_time"] == opening + 3600
-    assert closed["exit_reason"] == "setup-target" and closed["exit_reference_price"] == 110
-    panel, = output["custom_chart"]["panels"]
-    assert panel["show_trade_bracket"]
-    assert panel["midpoint_style"] == "dotted" and panel["midpoint_color"] == "#9c27b080"
-    two_r, = [row for kind in ("trades", "positions") for row in output[kind]
-              if row["variant"] == "box-edge-rejection-2r"]
-    assert two_r["take_profit"] == pytest.approx(
-        two_r["entry_price"] + 2 * (two_r["entry_price"] - two_r["stop_loss"]))
-    assert set(panel["trade_variants"]) == {closed["variant"], two_r["variant"]}
-
-
-def test_110_two_r_can_qualify_after_midpoint_target_has_passed():
-    from core.independent_experiments.exp_110_prior_day_box import run
-
-    inputs = fixture_inputs("110")
-    opening, _ = history.cash_bounds("us", inputs.start_date)
-    rejection = opening + 2700
-    inputs = _change_bar(inputs, "15m", rejection, low=109, close=109)
-    output = run(inputs, cancelled=lambda: False)
-    assert [row["variant"] for row in output["signals"] if row["time"] == rejection] == [
-        "box-edge-rejection-2r"]
+    assert _patterns(bar(100, 103, 99, 103), None, None) == ([], [])
+    assert _patterns(bar(102, 103, 96, 103), None, None) == ([], [])
+    assert _patterns(bar(102, 110, 90, 103), None, None) == ([], ["shooting-star"])
+    assert _patterns(bar(98, 104, 98, 98), None, None) == ([], ["shooting-star"])
+    prev, earlier = bar(100, 103, 98, 102), bar(101, 102, 99, 100)
+    assert _patterns(bar(103, 104, 100, 104), prev, earlier) == (["three-bar-bull"], [])
+    assert _patterns(bar(98, 98, 96, 97), prev, earlier) == ([], ["three-bar-bear"])
+    assert _patterns(bar(102.5, 104, 101.5, 102.5), prev, earlier) == ([], ["shooting-star"])
 
 
 @pytest.fixture
@@ -429,6 +344,10 @@ def test_z_population_reversion_and_causality(number, program):
     assert flat["ready"] and flat["readings"]["raw_z"] == flat["readings"]["z"] == 0
     assert spike["readings"]["raw_z"] == pytest.approx(7)
     assert spike["readings"]["z"] == pytest.approx(3.5)
+    assert spike["metrics"][1]["value"] == pytest.approx(3.5)
+    histogram = output["custom_chart"]["panels"][0]["oscillator"]["histogram"]["data"]
+    spike_column, = [point["value"] for point in histogram if point["time"] == spike["time"]]
+    assert spike_column == pytest.approx(10.5 if number == "056" else 3.5)
     contexts = {r["variant"]: r for r in output["signals"]}
     short = contexts["z-reversion-short"]["evidence"]
     long = contexts["z-reversion-long"]["evidence"]
@@ -482,10 +401,13 @@ def _assert_optional_momentum_confirmation(inputs, run):
     inputs = _change_bar(inputs, "4h", bars[66].opened_at, low=80, close=85)
     output = run(inputs, cancelled=lambda: False)
     panel = output["custom_chart"]["panels"][0]
-    histogram = {point["time"]: point for point in panel["oscillator"]["histogram"]["data"]}
+    readings = {row["time"]: row["readings"] for row in panel["oscillator"]["table"]["rows"]}
     for index in (54, 66):
         guide, = [g for g in panel["guides"] if g["price"][-1]["time"] == bars[index].opened_at]
-        assert guide["momentum"] == [histogram[anchor["time"]] for anchor in guide["price"]]
+        assert guide["momentum"] == [
+            {"time": anchor["time"], "value": readings[anchor["time"]]["momentum"]}
+            for anchor in guide["price"]
+        ]
         assert guide["momentum_confirms"] is True
 
     changed = _change_bar(inputs, "4h", bars[54].opened_at, close=110)
@@ -578,7 +500,10 @@ def test_z_programs_are_independent(monkeypatch):
     assert one["source_id"] != two["source_id"] and one["evidence_version"] != two["evidence_version"]
     assert one["evidence"]["video_sha256"] != two["evidence"]["video_sha256"]
     assert one["signals"] == two["signals"]
-    assert one["custom_chart"]["panels"][0]["oscillator"] == two["custom_chart"]["panels"][0]["oscillator"]
+    first_oscillator = one["custom_chart"]["panels"][0]["oscillator"]
+    second_oscillator = two["custom_chart"]["panels"][0]["oscillator"]
+    assert first_oscillator["line"] == second_oscillator["line"]
+    assert first_oscillator["table"] == second_oscillator["table"]
     assert one["custom_chart"]["frames"] != two["custom_chart"]["frames"]
     monkeypatch.setattr(second, "PRESETS", {**second.PRESETS, "baseline": Settings(40, 2, 1.8)})
     changed = second.run(inputs, cancelled=lambda: False)
@@ -857,6 +782,29 @@ def test_selected_service_uses_the_same_standalone_result(tmp_path, monkeypatch,
     assert store.result(retest["id"], key, inputs.symbol) == saved
 
 
+def test_unsupported_custom_market_blocks_legacy_trade_fallback(tmp_path):
+    from core.experiments.contracts import BatchRequest
+    from core.experiments.service import ExperimentService
+
+    def forbidden(*_):
+        pytest.fail("A blocked custom folder attempted to load history")
+
+    service = ExperimentService(ExperimentStore(tmp_path), enumerate_symbols=forbidden, loader=forbidden)
+    source_ids = [source["id"] for source in service.catalog()
+                  if source["number"] in {48, 56, 110, 145, 353}]
+    assert len(source_ids) == 5
+    request = BatchRequest(market="ph", start_date="2021-06-01", end_date="2021-11-30",
+                           source_ids=source_ids, idempotency_key="unsupported-custom-market")
+    batch = service.submit(request, background=False)
+
+    assert batch["state"] == "completed-with-blockers"
+    for source_id in source_ids:
+        detail = service.detail(batch["id"], source_id)
+        assert detail["run"]["state"] == "blocked"
+        assert detail["source"]["native"]["label"] == "custom code"
+        assert detail["source"]["blocker"] == "Custom code is unavailable for the selected market"
+
+
 def test_intraday_cash_portfolio_recycles_fills_from_the_same_symbol_and_session(tmp_path):
     from analysis.experiment_portfolio import cash_portfolios
     from core.experiments.contracts import BatchRequest
@@ -883,6 +831,128 @@ def test_intraday_cash_portfolio_recycles_fills_from_the_same_symbol_and_session
     account = cash_portfolios(store, "batch", SOURCE["id"], [name], request)[name]
     assert account["closed"] == 2 and account["skipped_cash"] == 0
     assert account["realized_pnl"] == 600
+
+
+def test_cash_limited_review_marks_only_held_trades_and_counts_reserved_cash():
+    from analysis.experiment_portfolio import DECISION, ENTRY, EXIT, _allocate_events
+    from core.experiments.contracts import BatchRequest
+
+    day = date(2025, 1, 2)
+    request = BatchRequest(start_date=day, end_date=day, idempotency_key="mark-test",
+                           initial_capital=100, position_notional=100)
+    fill = {"symbol": "AAA", "qty": 1, "entry_price": 100, "entry_fee": 0, "exit_price": 95, "fees": 0}
+    skipped = {**fill, "symbol": "BBB", "exit_price": 1000}
+    events = [(1, 1, ("AAA", 1), DECISION, None), (1, 1, ("BBB", 1), DECISION, None),
+              (3, 2, ("AAA", 1), ENTRY, fill), (3, 2, ("BBB", 1), ENTRY, skipped),
+              (6, 0, ("AAA", 1), EXIT, fill), (6, 0, ("BBB", 1), EXIT, skipped),
+              (7, 1, ("AAA", 7), DECISION, None)]
+    account = _allocate_events(events, request, marks={2: {"AAA": 1}, 4: {"AAA": 120}, 5: {"AAA": 80}})
+    assert account["skipped_cash"] == 2
+    assert account["ending_equity"] == 95
+    assert account["max_drawdown_cash"] == 40
+    assert account["max_drawdown_pct"] == pytest.approx(100 / 3)
+
+
+def test_056_forward_plan_freezes_complete_future_sessions_and_rejects_early_scoring():
+    import sqlite3
+
+    from core.experiments.store import packed
+    from scripts.review_experiment_056 import experiment, freeze, forward_review
+
+    stream = fixture_inputs("056").stream("4h")
+    assert len(stream.bars) >= 50
+    last = stream.bars[-1].session_date
+    daily = FrozenStream(interval="1d", bars=stream.bars)
+    request = {"start_date": str(stream.bars[0].session_date), "end_date": str(last),
+               "idempotency_key": "seed"}
+    now = datetime(2026, 11, 30, 12, tzinfo=timezone.utc)
+    with sqlite3.connect(":memory:") as db:
+        db.execute("CREATE TABLE batches(id TEXT, request BLOB, progress BLOB, state TEXT)")
+        db.execute("CREATE TABLE experiment_streams(batch TEXT, symbol TEXT, interval TEXT, payload BLOB)")
+        db.execute("INSERT INTO batches VALUES (?, ?, ?, 'completed')",
+                   ("seed", packed(request), packed({"effective_last_session": str(last), "dataset_sha256": "seed-digest"})))
+        db.executemany("INSERT INTO experiment_streams VALUES ('seed', ?, ?, ?)", [
+            ("AAA", "4h", packed(stream.model_dump(mode="json"))),
+            ("AAA", "1d", packed(daily.model_dump(mode="json"))),
+            ("BBB", "4h", packed(stream.model_dump(mode="json"))),
+        ])
+        plan = freeze(db, "seed", 2, now=now)
+        assert plan["batch_request"]["symbols"] == ["AAA"]
+        assert plan["batch_request"]["source_ids"] == [experiment.SOURCE_ID]
+        assert plan["batch_request"]["start_date"] == "2026-12-01"
+        assert plan["batch_request"]["end_date"] == "2026-12-02"
+        assert "BBB" in plan["excluded_at_registration"]
+        with pytest.raises(ValueError, match="registered sample ends"):
+            forward_review(db, "missing", plan, now=now)
+        forward_request = plan["batch_request"]
+        bars = []
+        for day in (date(2026, 12, 1), date(2026, 12, 2)):
+            opened, _ = history.cash_bounds("us", day)
+            closed = opened + 14_400
+            bars.append(stream.bars[-1].model_copy(update={
+                "session_date": day, "opened_at": opened, "closed_at": closed, "available_at": closed,
+            }))
+        db.execute("INSERT INTO batches VALUES (?, ?, ?, 'completed')",
+                   ("forward", packed(forward_request),
+                    packed({"effective_last_session": "2026-12-02", "dataset_sha256": "forward-digest"})))
+        for interval in ("4h", "1d"):
+            tape = FrozenStream(interval=interval, bars=tuple(bars))
+            db.execute("INSERT INTO experiment_streams VALUES ('forward', 'AAA', ?, ?)",
+                       (interval, packed(tape.model_dump(mode="json"))))
+        outcome = forward_review(db, "forward", plan, now=datetime(2026, 12, 3, tzinfo=timezone.utc))
+        assert not outcome["missing_forward_data"]
+        assert set(plan["variants"]).issubset(outcome["results"])
+        for name in plan["variants"]:
+            assert outcome["results"][name]["cash_limited"]["initial_capital"] == 100_000
+
+
+def test_056_source_confirmation_does_not_read_late_or_prior_session_hour():
+    from dataclasses import replace
+
+    from core.independent_experiments.z_math import ZPoint
+    from scripts.review_experiment_056_source import confirmation
+
+    inputs = fixture_inputs("056")
+    primary = inputs.stream("4h").bars[55]
+    hourly = inputs.stream("1h").bars
+    before = next(bar for bar in hourly if bar.closed_at == primary.closed_at - 3600)
+    same_close = next(bar for bar in hourly if bar.closed_at == primary.closed_at)
+    prior = next(bar for bar in reversed(hourly) if bar.session_date < primary.session_date)
+    point = ZPoint(primary, True, None, None, 2.5, 2.5, 0.1, None)
+    weak = replace(point, bar=before, z=1.9)
+    delayed = same_close.model_copy(update={"available_at": primary.available_at + 1})
+    strong = replace(point, bar=delayed)
+    assert confirmation(point, [weak, strong], [before.available_at, delayed.available_at], 2.0) is None
+    assert confirmation(point, [replace(strong, bar=prior)], [prior.available_at], 2.0) is None
+    aligned = confirmation(point, [replace(strong, bar=same_close)], [same_close.available_at], 2.0)
+    assert aligned == {"z_1h": 2.5, "1h_first_known_at": same_close.available_at, "extreme_z": 2.0}
+
+
+def test_056_source_reversion_requires_locate_known_at_signal_and_charges_frozen_rate():
+    from core.experiments.contracts import BatchRequest
+    from scripts.review_experiment_056_source import BorrowTape, Locate, StudyExecution, evaluate
+
+    inputs = fixture_inputs("056").model_copy(update={"symbol": "QQQ"})
+    request = BatchRequest(start_date=inputs.start_date, end_date=inputs.end_date, borrow_rate=.12,
+                           idempotency_key="056-locate")
+    inputs = inputs.model_copy(update={"execution": StudyExecution(borrow_rate=.12, short_policy="assume-borrow")})
+    expiry = inputs.stream("4h").bars[-1].available_at + 86400
+    locate = Locate(inputs.stream("4h").bars[0].opened_at, expiry, 1000, .10)
+    output, blocked = evaluate(inputs, request, BorrowTape([locate]), include_trend=False, include_etf=True)
+    assert not blocked
+    short, = [trade for trade in output["trades"] if trade["variant"] == "reversion-lesson-short"]
+    expected = short["qty"] * short["entry_price"] * .12
+    elapsed = (date.fromisoformat(short["exit_date"]) - date.fromisoformat(short["entry_date"])).days
+    assert short["borrow_fee"] == pytest.approx(expected * elapsed / 365)
+    assert short["exit_trigger"]["z_exit"] == "zero-objective"
+    assert short["evidence"]["borrow_known_at"] <= short["signal_time"]
+
+    late = Locate(short["signal_time"] + 1, expiry, 1000, .10)
+    late_output, blocked = evaluate(inputs, request, BorrowTape([late]), include_trend=False, include_etf=True)
+    assert blocked["reversion-lesson-short"] == 1
+    assert all(trade["variant"] != "reversion-lesson-short" for trade in late_output["trades"])
+    assert BorrowTape([locate, late]).at(short["signal_time"], short["entry_time"], 1001, .12) is None
+    assert BorrowTape([locate]).at(short["signal_time"], short["entry_time"], 1, .09) is None
 
 
 def _mixed_tape():
@@ -1122,40 +1192,190 @@ def test_048_retains_live_pre_window_zone_origin_bars():
     assert evaluated["variants"]["fvg-1h"]["status"] == "completed"
 
 
-def test_110_marks_missing_session_bars_and_respects_market_eligibility():
+def qualified_box_inputs():
+    inputs = fixture_inputs("110")
+    opening, _ = history.cash_bounds("us", inputs.start_date)
+    # Prior box 100–120. Touch 110, then engulf the preceding body at the lower edge.
+    for i, (o, h, l, c, v) in enumerate([
+        (111, 112, 110, 111, 90), (105, 106, 103, 104, 90), (104, 108, 104, 105, 400),
+        (106, 109, 105, 108, 90), (108, 122, 107, 115, 90),
+    ]):
+        inputs = _change_bar(inputs, "15m", opening + 900 * i, open=o, high=h, low=l, close=c, volume=v)
+    return inputs, opening
+
+
+def test_110_video_trade_targets():
+    from core.independent_experiments.exp_110_prior_day_box import run
+
+    inputs, opening = qualified_box_inputs()
+    output = run(inputs, cancelled=lambda: False)
+    queued = [row for row in output["signals"] if row["status"] == "entry-queued"]
+    assert len(queued) == 2
+    assert all(row["time"] == opening + 1800 and row["evidence"]["patterns"] == ["bullish-engulfing"]
+               for row in queued)
+    assert not any(row["variant"] == "pine-reversal" and row["time"] == opening + 1800
+                   for row in output["signals"])
+    trades = {row["variant"]: row for row in output["trades"]}
+    midpoint, two_r = trades["daily-range-reversal"], trades["daily-range-reversal-2r"]
+    assert midpoint["entry_time"] == two_r["entry_time"] == opening + 2700
+    assert midpoint["stop_loss"] == pytest.approx(104 * .999) and midpoint["take_profit"] == 110
+    assert two_r["take_profit"] == pytest.approx(3 * two_r["entry_price"] - 2 * two_r["stop_loss"])
+    for name, trade in trades.items():
+        assert trade["pnl"] > 0 and trade["exit_reason"] == "setup-target"
+        assert output["performance"][name] == {"net_pnl": trade["pnl"], "win_rate": 1.0}
+
+
+@pytest.mark.parametrize("ohlc, expected", [
+    ((103, 104.5, 99.5, 104), (["hammer"], [])),
+    ((117, 120.5, 115.5, 116), ([], ["shooting-star"])),
+    ((117, 120.5, 114.5, 116), ([], [])),
+])
+def test_110_lesson_wick_patterns(ohlc, expected):
+    from core.independent_experiments.exp_110_prior_day_box import _video_patterns
+
+    bar = fixture_inputs("110").stream("15m").bars[0]
+    candle = bar.model_copy(update=dict(zip(("open", "high", "low", "close"), ohlc, strict=True)))
+    assert _video_patterns(candle, None) == expected
+
+
+def test_110_lesson_hammer_can_open_a_long():
+    from core.independent_experiments.exp_110_prior_day_box import run
+
+    inputs, opening = qualified_box_inputs()
+    signal_open = opening + 1800
+    inputs = _change_bar(inputs, "15m", signal_open, open=103, high=104.5, low=99.5, close=104)
+    output = run(inputs, cancelled=lambda: False)
+    trades = [trade for trade in output["trades"] if trade["signal_time"] == signal_open + 900]
+    assert len(trades) == 2
+    assert all(trade["action"] == "BUY" and trade["evidence"]["patterns"] == ["hammer"] for trade in trades)
+
+
+@pytest.mark.parametrize("close", [110, 111])
+def test_110_signal_at_or_across_midpoint_is_skipped_in_both_books(close):
+    from core.independent_experiments.exp_110_prior_day_box import run
+
+    inputs, opening = qualified_box_inputs()
+    signal_open = opening + 1800
+    inputs = _change_bar(inputs, "15m", signal_open, open=104, high=112, low=104, close=close)
+    output = run(inputs, cancelled=lambda: False)
+    assert not any(row["status"] == "entry-queued" and row["time"] == signal_open for row in output["signals"])
+    skipped, = [row for row in output["logs"] if row["status"] == "midpoint-setup-skipped"]
+    assert skipped["time"] == signal_open and skipped["evidence"]["patterns"] == ["bullish-engulfing"]
+
+
+def test_110_next_open_at_midpoint_rejects_both_entries():
+    from core.independent_experiments.exp_110_prior_day_box import run
+
+    inputs, opening = qualified_box_inputs()
+    fill_time = opening + 2700
+    inputs = _change_bar(inputs, "15m", fill_time, open=110, high=110)
+    output = run(inputs, cancelled=lambda: False)
+    rejected = [row for row in output["logs"] if row["status"] == "rejected" and row["time"] == fill_time]
+    assert {row["variant"] for row in rejected} == {"daily-range-reversal", "daily-range-reversal-2r"}
+    assert all(row["reason"] == "Open outside setup levels" for row in rejected)
+
+
+def test_110_stop_losses_count_in_win_rate():
+    from core.independent_experiments.exp_110_prior_day_box import run
+
+    inputs, opening = qualified_box_inputs()
+    # Enough entry-bar capacity to fill both the entry and its protective stop.
+    inputs = inputs.model_copy(update={"execution": inputs.execution.model_copy(update={
+        "position_notional": 150, "participation": .1})})
+    inputs = _change_bar(inputs, "15m", opening + 2700, low=102)
+    output = run(inputs, cancelled=lambda: False)
+    assert len(output["trades"]) == 2
+    for trade in output["trades"]:
+        assert trade["exit_reason"] == "setup-stop" and trade["pnl"] < 0
+        assert output["performance"][trade["variant"]] == {"net_pnl": trade["pnl"], "win_rate": 0.0}
+
+
+def test_110_bracket_stays_active_across_sessions():
+    from core.experiments.history import shift_session
+    from core.independent_experiments.exp_110_prior_day_box import run
+
+    inputs, opening = qualified_box_inputs()
+    stream = inputs.stream("15m")
+    bars = tuple(bar.model_copy(update={"open": 108., "high": 109., "low": 107., "close": 108., "volume": 1000.})
+                 if bar.opened_at >= opening + 3600 else bar for bar in stream.bars)
+    tape = inputs.model_copy(update={"streams": (stream.model_copy(update={"bars": bars}), inputs.stream("1d"))})
+    result = run(tape, cancelled=lambda: False)
+    assert not result["trades"] and len(result["positions"]) == 2
+
+    next_session = shift_session(inputs.market, inputs.end_date, 1)
+    following = history.intraday_stream(quarters(next_session), next_session, next_session,
+                                       now=AFTER_SESSIONS, symbol=inputs.symbol)
+    first, second = following.bars[:2]
+    first = first.model_copy(update={"open": 108., "high": 109., "low": 107., "close": 108., "volume": 90.})
+    second = second.model_copy(update={"open": 108., "high": 112., "low": 107., "close": 111., "volume": 90.})
+    extended = stream.model_copy(update={"bars": (*bars, first, second)})
+    tape = tape.model_copy(update={"end_date": next_session, "streams": (extended, inputs.stream("1d"))})
+    result = run(tape, cancelled=lambda: False)
+    assert not result["positions"] and len(result["trades"]) == 2
+    assert all(trade["exit_reason"] == "setup-target" and trade["exit_time"] == second.closed_at
+               for trade in result["trades"])
+
+
+@pytest.mark.parametrize("offset, changes", [
+    (0, {"open": 121, "high": 121}), (0, {"low": 111}), (1800, {"volume": 190}),
+])
+def test_110_video_trade_filters(offset, changes):
+    from core.independent_experiments.exp_110_prior_day_box import run
+
+    inputs, opening = qualified_box_inputs()
+    inputs = _change_bar(inputs, "15m", opening + offset, **changes)
+    signals = run(inputs, cancelled=lambda: False)["signals"]
+    assert not any(row["status"] == "entry-queued" for row in signals)
+
+
+def test_110_three_bar_observation_does_not_open_a_video_trade():
+    from core.independent_experiments.exp_110_prior_day_box import run
+
+    inputs, opening = qualified_box_inputs()
+    inputs = _change_bar(inputs, "15m", opening + 1800, open=105, high=108, low=104, close=107)
+    signals = run(inputs, cancelled=lambda: False)["signals"]
+    signal, = [row for row in signals if row["time"] == opening + 1800]
+    assert signal["variant"] == "pine-reversal" and signal["evidence"]["patterns"] == ["three-bar-bull"]
+
+
+def test_110_video_signal_before_midpoint_confirmation_starts_cooldown():
+    from core.independent_experiments.exp_110_prior_day_box import run
+
+    inputs, opening = qualified_box_inputs()
+    # This shooting star touches the midpoint on its own bar, so it starts
+    # the indicator cooldown without opening a trade.
+    inputs = _change_bar(inputs, "15m", opening, high=117, close=112, volume=400)
+    signals = run(inputs, cancelled=lambda: False)["signals"]
+    assert not any(row["status"] == "entry-queued" for row in signals)
+
+
+def test_110_video_bearish_engulfing_opens_a_short():
+    from core.independent_experiments.exp_110_prior_day_box import run
+
+    inputs, opening = qualified_box_inputs()
+    for bar in inputs.stream("15m").bars:
+        if opening <= bar.opened_at <= opening + 3600:
+            inputs = _change_bar(inputs, "15m", bar.opened_at, open=220 - bar.open,
+                                 high=220 - bar.low, low=220 - bar.high, close=220 - bar.close)
+    inputs = inputs.model_copy(update={"execution": inputs.execution.model_copy(update={"short_policy": "assume-borrow"})})
+    trades = [trade for trade in run(inputs, cancelled=lambda: False)["trades"]
+              if trade["signal_time"] == opening + 2700]
+    assert len(trades) == 2
+    assert all(trade["action"] == "SELL" and trade["entry_time"] == opening + 2700
+               and trade["evidence"]["patterns"] == ["bearish-engulfing"] for trade in trades)
+
+
+def test_110_partial_session_and_simultaneous_plotshapes():
     from core.independent_experiments.exp_110_prior_day_box import run
 
     inputs = fixture_inputs("110")
-    intraday = inputs.stream("15m")
-    open_stamp = history.cash_bounds("us", inputs.start_date)[0]
-    incomplete = intraday.model_copy(update={"bars": tuple(
-        bar for bar in intraday.bars if bar.opened_at != open_stamp)})
-    partial = inputs.model_copy(update={"streams": (incomplete, inputs.stream("1d"))})
-    evaluated = run(partial, cancelled=lambda: False)
-    assert not evaluated["signals"]
-    pairs = evaluated["custom_chart"]["panels"][0]["daily_pairs"]["snapshots"]
-    assert not any(row["complete_so_far"] for row in pairs)
-
-    borrowed = inputs.model_copy(update={"execution": inputs.execution.model_copy(update={"short_policy": "assume-borrow"})})
-    borrowed_output = run(borrowed, cancelled=lambda: False)
-    assert borrowed_output["signals"][0]["status"] == "entry-queued"
-    closed, = [row for row in borrowed_output["trades"] if row["variant"] == "box-edge-rejection"]
-    assert closed["action"] == "SELL" and closed["entry_time"] >= closed["signal_time"]
-
-    def ph_bar(bar, *, daily=False):
-        us_open, _ = history.cash_bounds("us", bar.session_date)
-        ph_open, ph_close = history.cash_bounds("ph", bar.session_date)
-        offset = ph_open - us_open
-        closed = ph_close if daily else bar.closed_at + offset
-        return bar.model_copy(update={"opened_at": bar.opened_at + offset, "closed_at": closed, "available_at": closed})
-
-    ph_quarters = tuple(ph_bar(bar) for bar in intraday.bars
-                        if (bar.opened_at - history.cash_bounds("us", bar.session_date)[0]) // 900 in
-                        {*range(10), *range(14, 22)})
-    ph_daily = tuple(ph_bar(bar, daily=True) for bar in inputs.stream("1d").bars)
-    ph = RunInputs(market="ph", symbol="BDO.PS", session_tz="Asia/Manila", calendar="pse-cash-v1",
-                   start_date=inputs.start_date, end_date=inputs.end_date, execution=borrowed.execution,
-                   streams=(FrozenStream(interval="1d", bars=ph_daily), FrozenStream(interval="15m", bars=ph_quarters)))
-    ph_output = run(ph, cancelled=lambda: False)
-    assert ph_output["signals"][0]["reason"] == "PH book is long-only"
-    assert ph_output["trades"] == []
+    opening, _ = history.cash_bounds("us", inputs.start_date)
+    stream = inputs.stream("15m")
+    partial = stream.model_copy(update={"bars": tuple(b for b in stream.bars if b.opened_at != opening)})
+    inputs = inputs.model_copy(update={"streams": (partial, inputs.stream("1d"))})
+    inputs = _change_bar(inputs, "15m", opening + 1800, open=107, high=110, low=104, close=108)
+    inputs = _change_bar(inputs, "15m", opening + 2700, open=111, high=115, low=105, close=112)
+    output = run(inputs, cancelled=lambda: False)
+    panel, = output["custom_chart"]["panels"]
+    assert not any(row["complete_so_far"] for row in panel["daily_pairs"]["snapshots"])
+    assert [row["action"] for row in output["signals"] if row["time"] == opening + 2700] == ["BUY", "SELL"]

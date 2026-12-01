@@ -17,7 +17,7 @@ PROGRAMS = {
 _DESCRIPTIONS = (
     (exp_048_fvg_retest, "1h and 4h fair-value gap geometry with separate midpoint-limit and 15m rejection replays. Sweep, structure and trend filters are unspecified."),
     (exp_056_rolling_z, "4h Rolling Z-score reversion and trend trades with divergence guides"),
-    (exp_110_prior_day_box, "15m prior-day range rejection with midpoint and 2R targets"),
+    (exp_110_prior_day_box, "Daily Range Reversals · 15m tutorial engulfing and wick entries, midpoint and 2R exits"),
     (exp_145_z_trend, "4h Rolling Z-Score Trend reversion and trend trades with divergence guides"),
     (exp_353_ema_pullback, "Bullish EMA20 > EMA50 > EMA100 alignment on 1h or 4h bars. Research replay tests pullback entries and compares EMA50 and EMA20 exits."),
     (exp_406_ema_panels, "Four long-only EMA books and an EMA100 entry-filter comparison"),

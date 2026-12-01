@@ -1,0 +1,93 @@
+// This Pine Script® code is subject to the terms of the Mozilla Public License 2.0 at https://mozilla.org/MPL/2.0/
+//@version=6
+indicator("Daily Range Reversal Strategy v4", overlay = true, max_boxes_count = 500, max_lines_count = 500)
+
+// --- Inputs ---
+groupVisual = "Visual Settings"
+boxColor    = input.color(color.new(#9c27b0, 0), "Daily Box Color", group = groupVisual)
+midLineColor = input.color(color.new(#9c27b0, 50), "Midpoint Line Color", group = groupVisual)
+offset      = input.int(20, "Visual Offset (Bars)", minval = 0, group = groupVisual)
+displaySize = input.int(30, "Display Width", minval = 10, group = groupVisual)
+
+groupSignal = "Reversal Pattern Logic"
+volMA       = input.int(20, "Volume Average Length", minval = 1, group = groupSignal)
+bullColor   = input.color(#089981, "Bullish Signal Color", group = groupSignal)
+bearColor   = input.color(#f23645, "Bearish Signal Color", group = groupSignal)
+
+// --- Data Fetching ---
+[prevHigh, prevLow, prevOpen, prevClose] = request.security(syminfo.tickerid, "D", [high[1], low[1], open[1], close[1]], lookahead = barmerge.lookahead_on)
+[currOpen, currHigh, currLow, currClose] = request.security(syminfo.tickerid, "D", [open, high, low, close])
+
+// --- Logic ---
+float rangeDaily = prevHigh - prevLow
+float midLevel   = prevLow + rangeDaily * 0.5
+float upper25    = prevHigh - rangeDaily * 0.25
+float lower25    = prevLow + rangeDaily * 0.25
+
+// Volume Logic
+avgVol  = ta.sma(volume, volMA)
+highVol = volume > avgVol
+
+// Detect Daily Start
+bool isNewDay = ta.change(time("D")) != 0
+
+// --- Reversal Pattern Detection ---
+bodySize   = math.abs(close - open)
+upperWick  = high - math.max(open, close)
+lowerWick  = low - math.min(open, close)
+
+// Hammer / Star
+isHammer   = lowerWick > bodySize * 2 and upperWick < lowerWick * 0.2
+isStar     = upperWick > bodySize * 2 and lowerWick < upperWick * 0.2
+
+// 3-Bar Reversal
+is3BarBull = low[1] < low[2] and close > high[1]
+is3BarBear = high[1] > high[2] and close < low[1]
+
+// Combine with Zone logic and Volume filter
+bool bullSignal = (isHammer or is3BarBull) and low <= lower25 and highVol
+bool bearSignal = (isStar or is3BarBear) and high >= upper25 and highVol
+
+// --- Visuals ---
+var box overlayBox = na
+var line overlayMid = na
+
+// Start the box at the beginning of each day
+if isNewDay
+    overlayBox := box.new(bar_index, prevHigh, bar_index, prevLow, border_color = boxColor, border_width = 1, bgcolor = color.new(boxColor, 95))
+    overlayMid := line.new(bar_index, midLevel, bar_index, midLevel, color = midLineColor, width = 1, style = line.style_dashed)
+
+// Right-side Visualization (PO3 Style)
+var box pBody = na, line pWick = na
+var box cBody = na, line cWick = na
+
+if barstate.islast
+    int rLeft  = bar_index + offset
+    int rRight = rLeft + displaySize
+    int pX     = rLeft + math.round(displaySize * 0.3)
+    int cX     = rLeft + math.round(displaySize * 0.7)
+    // Update the single main box to extend through the entire display area
+    if not na(overlayBox)
+        box.set_right(overlayBox, rRight)
+        line.set_x2(overlayMid, rRight)
+    // Clean up previous PO3 candles
+    box.delete(pBody), line.delete(pWick)
+    box.delete(cBody), line.delete(cWick)
+    // Previous Day Candle
+    color pColor = prevClose >= prevOpen ? #089981 : #f23645
+    pWick := line.new(pX, prevHigh, pX, prevLow, color = pColor, width = 2)
+    pBody := box.new(pX - 2, math.max(prevOpen, prevClose), pX + 2, math.min(prevOpen, prevClose), bgcolor = pColor, border_color = pColor)
+
+    // Current Day Candle
+    color currColor = currClose >= currOpen ? #089981 : #f23645
+    cWick := line.new(cX, currHigh, cX, currLow, color = currColor, width = 2)
+    cBody := box.new(cX - 2, math.max(currOpen, currClose), cX + 2, math.min(currOpen, currClose), bgcolor = currColor, border_color = currColor)
+else
+    // Update the box end position to the current bar on historical bars
+    if not na(overlayBox)
+        box.set_right(overlayBox, bar_index)
+        line.set_x2(overlayMid, bar_index)
+
+// --- Signals ---
+plotshape(bullSignal, "Bullish Reversal", shape.triangleup, location.belowbar, bullColor, size = size.small)
+plotshape(bearSignal, "Bearish Reversal", shape.triangledown, location.abovebar, bearColor, size = size.small)

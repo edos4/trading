@@ -3,6 +3,7 @@ from __future__ import annotations
 
 from bisect import bisect_right
 from dataclasses import asdict
+from pathlib import Path
 from typing import Callable
 
 from core.experiments.replay import Cancelled
@@ -17,9 +18,11 @@ from core.independent_experiments.z_math import (
 SOURCE_ID = "056-trade-empire-19ovVRNftK"
 REQUIREMENTS: tuple[Interval, ...] = ("4h", "1h")
 SOURCE = {
-    "id": SOURCE_ID, "version": "056-rolling-z-v5", "code_sha256": file_digest(__file__),
+    "id": SOURCE_ID, "version": "056-rolling-z-v6", "code_sha256": file_digest(__file__),
     "video_sha256": "55ae753d464464ccd27507828891b80a04308b156148e1f5f8de62a3a56427bf",
-    "writeup_sha256": "b5069b6991f8468514cfb11bd82d82d3121c7020a3d7b9b3d3e44769f0039b98",
+    "writeup_sha256": "86ca041eede6e08196d4948d0a9fd18ffbc22f485e1f6024644adfeca53bbbb7",
+    "pine_sha256": file_digest(str(Path(__file__).with_suffix(".pine"))),
+    "indicator": "Rolling Z-Score Trend [QuantAlgo] (Pine v6)",
     "example_instrument": "EUR/USD (4h)",
 }
 FORMULA = "frames/11-0115.95s.jpg"
@@ -34,8 +37,8 @@ PRESETS = {
     "spy-qqq": Settings(50, 3, 1.6),
 }
 EVIDENCE = (
-    evidence_row("056.formula", "Verified", FORMULA + " and video 117.25–117.78s",
-                 "Close SMA, population deviation, zero fallback, EMA3 and first difference.",
+    evidence_row("056.formula", "Verified", "Supplied Pine source and video 117.25–117.78s",
+                 "Close SMA, population deviation, zero fallback, EMA3 and first difference. Columns plot 3× momentum.",
                  "rolling_scores", "test_z_population_reversion_and_causality"),
     evidence_row("056.reversion", "Verified", "Application 1: mean reversion",
                  "Short above +2 with negative momentum, long below −2 with positive momentum. Zero first objective and adverse ±2.5 in Z units.",
@@ -64,7 +67,6 @@ EVIDENCE = (
 )
 ASSUMPTIONS = (
     "Pine zero fallback seeds EMA before lookback readiness. Signals wait for a populated window.",
-    "Smoothing 3 carries over to crypto, gold and SPY/QQQ presets.",
     "Confluence compares a completed 1h close to the latest 4h reading already available.",
     "Use a fresh turning signal between the selected extreme and the adverse boundary, the greater of 2.5 or the extreme plus 0.5 in absolute Z units. "
     "Exit a reversion on a 4h close at or past zero or the adverse boundary.",
@@ -78,7 +80,8 @@ ASSUMPTIONS = (
 
 
 def _trade_rules(inputs: RunInputs, output: ExperimentOutput, primary: list[ZPoint],
-                 hourly: list[ZPoint], settings: Settings, cancelled: Callable[[], bool]) -> None:
+                 hourly: list[ZPoint], settings: Settings, cancelled: Callable[[], bool], *,
+                 trend_exit_z: float = 1.0) -> None:
     bars = tuple(point.bar for point in primary)
     long_entries, short_entries, trend_entries = {}, {}, {}
     long_exits, short_exits, trend_exits = {}, {}, {}
@@ -110,7 +113,7 @@ def _trade_rules(inputs: RunInputs, output: ExperimentOutput, primary: list[ZPoi
                 short_exits[at] = {**reading, "z_exit": "zero-objective", "trigger_z": 0.0}
             elif z >= adverse:
                 short_exits[at] = {**reading, "z_exit": "adverse-boundary", "trigger_z": adverse}
-            if z <= 1:
+            if z <= trend_exit_z:
                 trend_exits[at] = reading
         previous = qualifies
 
@@ -177,7 +180,7 @@ def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput
         panel = {"id": "z-reversion", "title": "Rolling Z-Score Trend", "interval": "4h",
                  "palette": {"background": "#1a223d", "up": "#52e735", "down": "#db3450"},
                  "trade_variants": ["z-reversion-long", "z-reversion-short", "z-trend"],
-                 "oscillator": oscillator(visible, settings.extreme), "guides": guides}
+                 "oscillator": oscillator(visible, settings.extreme, momentum_scale=3), "guides": guides}
         output["custom_chart"] = chart_spec(output, layout="oscillator", frames=[PANE, FORMULA, TABLE, DIVERGENCE],
                                             series={"4h": candles(point.bar for point in visible)}, panels=[panel])
         output["result_kinds"].append("chart")
