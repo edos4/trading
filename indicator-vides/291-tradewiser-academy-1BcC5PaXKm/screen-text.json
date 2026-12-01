@@ -1,0 +1,197 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "“PRICE ACTION PATTERNS",
+          "confidence": 0.8262
+        },
+        {
+          "text": "/\\",
+          "confidence": 0.7496
+        },
+        {
+          "text": "BUY",
+          "confidence": 0.9592
+        },
+        {
+          "text": "\\/",
+          "confidence": 0.5699
+        }
+      ]
+    },
+    {
+      "seconds": 1.55,
+      "frame": "01-0001.55s.jpg",
+      "lines": [
+        {
+          "text": "/\\",
+          "confidence": 0.7766
+        },
+        {
+          "text": "SELL",
+          "confidence": 0.9654
+        },
+        {
+          "text": "BUY",
+          "confidence": 0.9603
+        },
+        {
+          "text": "\\/",
+          "confidence": 0.6109
+        }
+      ]
+    },
+    {
+      "seconds": 3.11,
+      "frame": "02-0003.11s.jpg",
+      "lines": [
+        {
+          "text": "/\\",
+          "confidence": 0.7766
+        },
+        {
+          "text": "SELL",
+          "confidence": 0.9654
+        },
+        {
+          "text": "BUY",
+          "confidence": 0.9603
+        },
+        {
+          "text": "\\/",
+          "confidence": 0.6109
+        }
+      ]
+    },
+    {
+      "seconds": 4.66,
+      "frame": "03-0004.66s.jpg",
+      "lines": [
+        {
+          "text": "PRICE ACTION PATTERNS",
+          "confidence": 0.8907
+        },
+        {
+          "text": "/\\",
+          "confidence": 0.7591
+        },
+        {
+          "text": "SELL",
+          "confidence": 0.9659
+        },
+        {
+          "text": "BUY",
+          "confidence": 0.9566
+        },
+        {
+          "text": "\\/",
+          "confidence": 0.6763
+        }
+      ]
+    },
+    {
+      "seconds": 6.22,
+      "frame": "04-0006.22s.jpg",
+      "lines": [
+        {
+          "text": "PRICE ACTION PATTERNS",
+          "confidence": 0.9031
+        },
+        {
+          "text": "/\\",
+          "confidence": 0.7685
+        },
+        {
+          "text": "SELL",
+          "confidence": 0.9652
+        },
+        {
+          "text": "BUY",
+          "confidence": 0.9589
+        },
+        {
+          "text": "\\/",
+          "confidence": 0.6501
+        }
+      ]
+    },
+    {
+      "seconds": 7.77,
+      "frame": "05-0007.77s.jpg",
+      "lines": [
+        {
+          "text": "PRICE ACTION PATTERNS",
+          "confidence": 0.9031
+        },
+        {
+          "text": "/\\",
+          "confidence": 0.7685
+        },
+        {
+          "text": "SELL",
+          "confidence": 0.9652
+        },
+        {
+          "text": "BUY",
+          "confidence": 0.9589
+        },
+        {
+          "text": "\\/",
+          "confidence": 0.6501
+        }
+      ]
+    },
+    {
+      "seconds": 9.33,
+      "frame": "06-0009.33s.jpg",
+      "lines": [
+        {
+          "text": "PRICE ACTION PATTERNS",
+          "confidence": 0.9031
+        },
+        {
+          "text": "/\\",
+          "confidence": 0.7685
+        },
+        {
+          "text": "SELL",
+          "confidence": 0.9652
+        },
+        {
+          "text": "BUY",
+          "confidence": 0.9589
+        },
+        {
+          "text": "\\/",
+          "confidence": 0.6501
+        }
+      ]
+    },
+    {
+      "seconds": 10.88,
+      "frame": "07-0010.88s.jpg",
+      "lines": [
+        {
+          "text": "/\\",
+          "confidence": 0.7896
+        },
+        {
+          "text": "SELL",
+          "confidence": 0.9646
+        },
+        {
+          "text": "BUY",
+          "confidence": 0.9592
+        },
+        {
+          "text": "WW",
+          "confidence": 0.6241
+        }
+      ]
+    }
+  ]
+}

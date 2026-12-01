@@ -1,0 +1,24 @@
+{
+  "index": 214,
+  "creator": "The Alpha Trader",
+  "url": "https://www.facebook.com/share/r/1Po8Djsa4f/",
+  "group": "9:04 AM (17)",
+  "directory": "214-the-alpha-trader-1Po8Djsa4f",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:11:48.938269+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 1818768,
+    "sha256": "76ff648e6c48c7b2aff1459cc9e0ae55c1c1e0ea89eeddbd0c9c7a6d6ca50617",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:11:55.074834+00:00"
+  },
+  "title": "79K views · 1.6K reactions | Intraday trading strategy price action for beginners #nifty #trending #trading #forex | The Alpha Trader",
+  "video_id": "2229720667573224",
+  "duration": 15.5,
+  "resolved_url": "https://m.facebook.com/watch/?v=2229720667573224&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.293889+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

@@ -1,0 +1,24 @@
+{
+  "index": 232,
+  "creator": "Scarlett Downey",
+  "url": "https://www.facebook.com/share/r/1ADUGEU9uV/",
+  "group": "9:06 AM (17)",
+  "directory": "232-scarlett-downey-1ADUGEU9uV",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:12:34.800140+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 1175090,
+    "sha256": "aca375b9ec856835e043a2a7f0a7af4d4aff5aa833efc826ee7c6baa93c02fc6",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:12:40.390478+00:00"
+  },
+  "title": "116K views · 783 reactions | Wanna know how to trade like a pro？ #stocks #trading #crypto | Scarlett Downey",
+  "video_id": "1033158289536414",
+  "duration": 23.916,
+  "resolved_url": "https://m.facebook.com/watch/?v=1033158289536414&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.298312+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

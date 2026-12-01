@@ -1,0 +1,16 @@
+{
+  "status": "verified",
+  "reviewed_at": "2026-11-16T10:11:51.546955+08:00",
+  "scope": "Writeup fidelity to the available local video evidence; not strategy validation or integration approval.",
+  "video_sha256": "a688c1d1f7f94162f80a4eca8210b6ddd248f2578350fa5dc05b17754e5751bc",
+  "writeup_sha256": "9c6945393208a6b600a8079adffcd1ec53ee2fd411e9feb7bf576ba6d163764f",
+  "evidence": [
+    "video.mp4",
+    "transcript.txt",
+    "frames/index.json",
+    "frames/contact-sheet.jpg",
+    "video.description"
+  ],
+  "method": "Compared the source-specific writeup with the complete saved speech transcript/caption and directly inspected timestamped video frames. Machine transcription uncertainty and missing strategy rules remain explicit.",
+  "review_notes": "Source-specific explanation agrees with the available evidence; unspecified settings remain unspecified."
+}

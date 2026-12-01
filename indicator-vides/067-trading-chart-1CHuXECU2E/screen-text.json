@@ -1,0 +1,340 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "17",
+          "confidence": 0.606
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.907
+        }
+      ]
+    },
+    {
+      "seconds": 6.32,
+      "frame": "01-0006.32s.jpg",
+      "lines": [
+        {
+          "text": "A",
+          "confidence": 0.9338
+        },
+        {
+          "text": "TRADING",
+          "confidence": 0.9065
+        },
+        {
+          "text": "N",
+          "confidence": 0.7136
+        },
+        {
+          "text": "f",
+          "confidence": 0.7285
+        },
+        {
+          "text": "40%",
+          "confidence": 0.9667
+        },
+        {
+          "text": "]",
+          "confidence": 0.5571
+        }
+      ]
+    },
+    {
+      "seconds": 12.63,
+      "frame": "02-0012.63s.jpg",
+      "lines": [
+        {
+          "text": "Strategies",
+          "confidence": 0.9645
+        },
+        {
+          "text": "A",
+          "confidence": 0.707
+        },
+        {
+          "text": "Supertrend V1.0 - Buy or Sell Signal",
+          "confidence": 0.9311
+        },
+        {
+          "text": "mejialucas",
+          "confidence": 0.8785
+        },
+        {
+          "text": "W Double ATR",
+          "confidence": 0.8642
+        },
+        {
+          "text": "NomadandTra...",
+          "confidence": 0.8559
+        },
+        {
+          "text": "Supertrend Strategy",
+          "confidence": 0.9473
+        },
+        {
+          "text": "SuperTrend",
+          "confidence": 0.9165
+        },
+        {
+          "text": "Supertrend V1.0 - Buy or Sell Signal",
+          "confidence": 0.9412
+        },
+        {
+          "text": "mejialucas",
+          "confidence": 0.9171
+        },
+        {
+          "text": "Supertrend STRATEGY %+",
+          "confidence": 0.7616
+        },
+        {
+          "text": "KivancOzbilgic",
+          "confidence": 0.8508
+        },
+        {
+          "text": "‘Trend EXPLORER / SCREENER",
+          "confidence": 0.9302
+        },
+        {
+          "text": "KivancOzbilgic",
+          "confidence": 0.9144
+        },
+        {
+          "text": "INDICA TOR",
+          "confidence": 0.8135
+        },
+        {
+          "text": "KivancOzbilgic",
+          "confidence": 0.753
+        },
+        {
+          "text": "ATR +",
+          "confidence": 0.848
+        },
+        {
+          "text": "+",
+          "confidence": 0.9697
+        },
+        {
+          "text": "<",
+          "confidence": 0.9301
+        },
+        {
+          "text": ">",
+          "confidence": 0.9629
+        },
+        {
+          "text": "Mar",
+          "confidence": 0.964
+        },
+        {
+          "text": "14",
+          "confidence": 0.9488
+        },
+        {
+          "text": "22",
+          "confidence": 0.9571
+        },
+        {
+          "text": "Apr",
+          "confidence": 0.9662
+        },
+        {
+          "text": "11",
+          "confidence": 0.6091
+        }
+      ]
+    },
+    {
+      "seconds": 18.95,
+      "frame": "03-0018.95s.jpg",
+      "lines": [
+        {
+          "text": "©",
+          "confidence": 0.8106
+        },
+        {
+          "text": "rics & Strategies",
+          "confidence": 0.9435
+        },
+        {
+          "text": "Elliot Wave Oscillator",
+          "confidence": 0.8264
+        },
+        {
+          "text": "W",
+          "confidence": 0.7799
+        },
+        {
+          "text": "Wave - Impulse",
+          "confidence": 0.9388
+        },
+        {
+          "text": "Elliot wave : Wave 3 finder",
+          "confidence": 0.9174
+        },
+        {
+          "text": "Wave Oscillator - EWO SSTEAM",
+          "confidence": 0.9326
+        },
+        {
+          "text": "Elliot Wave Oscillator [River]",
+          "confidence": 0.9255
+        },
+        {
+          "text": "Elliot wave oscillator with bands",
+          "confidence": 0.9118
+        },
+        {
+          "text": "Elliot Wave - Impulse Strategy",
+          "confidence": 0.9327
+        },
+        {
+          "text": "Wizrd - Elliot Wave Strategy v1.0 7+",
+          "confidence": 0.8736
+        },
+        {
+          "text": "PPSignal Elliot Wave Oscillator",
+          "confidence": 0.9045
+        },
+        {
+          "text": "Normalised Wave Oscillator [Unelma]",
+          "confidence": 0.8578
+        },
+        {
+          "text": "BullTrading Elliot Oscillator",
+          "confidence": 0.8031
+        },
+        {
+          "text": "TB! Fibonacci",
+          "confidence": 0.9629
+        },
+        {
+          "text": "Indicator: ElliotWave Oscillator [EWO]",
+          "confidence": 0.9054
+        },
+        {
+          "text": "Wave Oscillator Signals by DGT",
+          "confidence": 0.9406
+        },
+        {
+          "text": "<",
+          "confidence": 0.9258
+        },
+        {
+          "text": ">",
+          "confidence": 0.9669
+        },
+        {
+          "text": "5",
+          "confidence": 0.8356
+        }
+      ]
+    },
+    {
+      "seconds": 25.27,
+      "frame": "04-0025.27s.jpg",
+      "lines": [
+        {
+          "text": "TRADING",
+          "confidence": 0.7771
+        },
+        {
+          "text": "f",
+          "confidence": 0.7046
+        },
+        {
+          "text": "| I \\",
+          "confidence": 0.7475
+        },
+        {
+          "text": "|",
+          "confidence": 0.8509
+        },
+        {
+          "text": "ih",
+          "confidence": 0.6425
+        },
+        {
+          "text": "|",
+          "confidence": 0.7323
+        },
+        {
+          "text": "= = «",
+          "confidence": 0.7293
+        },
+        {
+          "text": "©",
+          "confidence": 0.746
+        },
+        {
+          "text": "THE",
+          "confidence": 0.9672
+        }
+      ]
+    },
+    {
+      "seconds": 31.58,
+      "frame": "05-0031.58s.jpg",
+      "lines": [
+        {
+          "text": "Be",
+          "confidence": 0.6203
+        },
+        {
+          "text": "ITION",
+          "confidence": 0.8877
+        },
+        {
+          "text": "= =",
+          "confidence": 0.721
+        },
+        {
+          "text": "LONG",
+          "confidence": 0.9595
+        }
+      ]
+    },
+    {
+      "seconds": 37.9,
+      "frame": "06-0037.90s.jpg",
+      "lines": [
+        {
+          "text": "h",
+          "confidence": 0.9283
+        },
+        {
+          "text": "indicators",
+          "confidence": 0.7189
+        },
+        {
+          "text": "C367.10 +0.79 Vol93.351K ©",
+          "confidence": 0.8586
+        },
+        {
+          "text": "ee",
+          "confidence": 0.5712
+        },
+        {
+          "text": "/",
+          "confidence": 0.672
+        },
+        {
+          "text": "THE",
+          "confidence": 0.9666
+        }
+      ]
+    },
+    {
+      "seconds": 44.22,
+      "frame": "07-0044.22s.jpg",
+      "lines": []
+    }
+  ]
+}

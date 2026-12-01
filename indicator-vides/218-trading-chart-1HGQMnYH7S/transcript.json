@@ -1,0 +1,59 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:23:49.896304+00:00",
+  "language": "en",
+  "language_probability": 0.9937999844551086,
+  "duration": 24.4970625,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.2,
+      "text": "You have to try this trading strategy that Mr. Krabs used to make so much dollars while",
+      "avg_logprob": -0.195,
+      "no_speech_prob": 0.135
+    },
+    {
+      "start": 5.2,
+      "end": 7.76,
+      "text": "he was a CEO of the Krusty Krab.",
+      "avg_logprob": -0.195,
+      "no_speech_prob": 0.135
+    },
+    {
+      "start": 7.76,
+      "end": 11.52,
+      "text": "First go to Trading View Indicators tab and search for UT Bottle Arts.",
+      "avg_logprob": -0.195,
+      "no_speech_prob": 0.135
+    },
+    {
+      "start": 11.52,
+      "end": 13.92,
+      "text": "Now change your candle type to Hyken Ashi.",
+      "avg_logprob": -0.195,
+      "no_speech_prob": 0.135
+    },
+    {
+      "start": 13.92,
+      "end": 18.68,
+      "text": "Go to the settings and change the ATR period to 52 and the key value to 4.",
+      "avg_logprob": -0.195,
+      "no_speech_prob": 0.135
+    },
+    {
+      "start": 18.68,
+      "end": 21.64,
+      "text": "Now you have reliable buy and sell signals on your chart.",
+      "avg_logprob": -0.195,
+      "no_speech_prob": 0.135
+    },
+    {
+      "start": 21.64,
+      "end": 24.44,
+      "text": "They are not too often, but they are above 90% reliable.",
+      "avg_logprob": -0.195,
+      "no_speech_prob": 0.135
+    }
+  ]
+}

@@ -1,0 +1,1217 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "| BULLISH ENTRY STRATEGIES |",
+          "confidence": 0.8245
+        },
+        {
+          "text": "New High -------------",
+          "confidence": 0.8917
+        },
+        {
+          "text": "structure retest",
+          "confidence": 0.8095
+        },
+        {
+          "text": "New High",
+          "confidence": 0.9692
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9552
+        },
+        {
+          "text": "il",
+          "confidence": 0.6342
+        },
+        {
+          "text": "Breaks previous high (BOS)",
+          "confidence": 0.8646
+        },
+        {
+          "text": "0.618",
+          "confidence": 0.9368
+        },
+        {
+          "text": "Pullback to 0.618 level",
+          "confidence": 0.8831
+        },
+        {
+          "text": "ih,",
+          "confidence": 0.6496
+        },
+        {
+          "text": "and",
+          "confidence": 0.9331
+        },
+        {
+          "text": "Buy Here",
+          "confidence": 0.959
+        },
+        {
+          "text": "New High",
+          "confidence": 0.962
+        },
+        {
+          "text": "New High",
+          "confidence": 0.9686
+        },
+        {
+          "text": "(2) FIBONACCI RETREAT",
+          "confidence": 0.8245
+        },
+        {
+          "text": "Uses Fibonacci levels",
+          "confidence": 0.7715
+        },
+        {
+          "text": "0.5",
+          "confidence": 0.839
+        },
+        {
+          "text": "Prefer 0.5 / 0.618 zone",
+          "confidence": 0.8826
+        },
+        {
+          "text": "0.618",
+          "confidence": 0.9582
+        },
+        {
+          "text": "Buy Here",
+          "confidence": 0.967
+        },
+        {
+          "text": "Rejection and up move",
+          "confidence": 0.9173
+        },
+        {
+          "text": "New High",
+          "confidence": 0.9668
+        },
+        {
+          "text": "New High",
+          "confidence": 0.968
+        },
+        {
+          "text": "DEMAND RETEST",
+          "confidence": 0.9687
+        },
+        {
+          "text": "Bos",
+          "confidence": 0.8905
+        },
+        {
+          "text": "Strong down move",
+          "confidence": 0.8745
+        },
+        {
+          "text": "Hits demand zone",
+          "confidence": 0.8763
+        },
+        {
+          "text": "and bullish move",
+          "confidence": 0.9684
+        },
+        {
+          "text": "New High",
+          "confidence": 0.963
+        },
+        {
+          "text": "New High",
+          "confidence": 0.9681
+        },
+        {
+          "text": "BREAK BLOCK RETEST",
+          "confidence": 0.965
+        },
+        {
+          "text": "BOs",
+          "confidence": 0.7211
+        },
+        {
+          "text": "support block",
+          "confidence": 0.9676
+        },
+        {
+          "text": "Retests the broken level",
+          "confidence": 0.8797
+        },
+        {
+          "text": "itt",
+          "confidence": 0.6556
+        },
+        {
+          "text": "v Continues upward",
+          "confidence": 0.7873
+        },
+        {
+          "text": "Buy Here",
+          "confidence": 0.9677
+        }
+      ]
+    },
+    {
+      "seconds": 0.7,
+      "frame": "01-0000.70s.jpg",
+      "lines": [
+        {
+          "text": "| BULLISH ENTRY STRATEGIES |",
+          "confidence": 0.8245
+        },
+        {
+          "text": "New High -------------",
+          "confidence": 0.8917
+        },
+        {
+          "text": "structure retest",
+          "confidence": 0.8095
+        },
+        {
+          "text": "New High",
+          "confidence": 0.9692
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9552
+        },
+        {
+          "text": "il",
+          "confidence": 0.6342
+        },
+        {
+          "text": "Breaks previous high (BOS)",
+          "confidence": 0.8646
+        },
+        {
+          "text": "0.618",
+          "confidence": 0.9368
+        },
+        {
+          "text": "Pullback to 0.618 level",
+          "confidence": 0.8831
+        },
+        {
+          "text": "ih,",
+          "confidence": 0.6496
+        },
+        {
+          "text": "and",
+          "confidence": 0.9331
+        },
+        {
+          "text": "Buy Here",
+          "confidence": 0.959
+        },
+        {
+          "text": "New High",
+          "confidence": 0.962
+        },
+        {
+          "text": "New High",
+          "confidence": 0.9686
+        },
+        {
+          "text": "(2) FIBONACCI RETREAT",
+          "confidence": 0.8245
+        },
+        {
+          "text": "Uses Fibonacci levels",
+          "confidence": 0.7715
+        },
+        {
+          "text": "0.5",
+          "confidence": 0.839
+        },
+        {
+          "text": "Prefer 0.5 / 0.618 zone",
+          "confidence": 0.8826
+        },
+        {
+          "text": "0.618",
+          "confidence": 0.9582
+        },
+        {
+          "text": "Buy Here",
+          "confidence": 0.967
+        },
+        {
+          "text": "Rejection and up move",
+          "confidence": 0.9173
+        },
+        {
+          "text": "New High",
+          "confidence": 0.9668
+        },
+        {
+          "text": "New High",
+          "confidence": 0.968
+        },
+        {
+          "text": "DEMAND RETEST",
+          "confidence": 0.9687
+        },
+        {
+          "text": "Bos",
+          "confidence": 0.8905
+        },
+        {
+          "text": "Strong down move",
+          "confidence": 0.8745
+        },
+        {
+          "text": "Hits demand zone",
+          "confidence": 0.8763
+        },
+        {
+          "text": "and bullish move",
+          "confidence": 0.9684
+        },
+        {
+          "text": "New High",
+          "confidence": 0.963
+        },
+        {
+          "text": "New High",
+          "confidence": 0.9681
+        },
+        {
+          "text": "BREAK BLOCK RETEST",
+          "confidence": 0.965
+        },
+        {
+          "text": "BOs",
+          "confidence": 0.7211
+        },
+        {
+          "text": "support block",
+          "confidence": 0.9676
+        },
+        {
+          "text": "Retests the broken level",
+          "confidence": 0.8797
+        },
+        {
+          "text": "itt",
+          "confidence": 0.6556
+        },
+        {
+          "text": "v Continues upward",
+          "confidence": 0.7873
+        },
+        {
+          "text": "Buy Here",
+          "confidence": 0.9677
+        }
+      ]
+    },
+    {
+      "seconds": 1.4,
+      "frame": "02-0001.40s.jpg",
+      "lines": [
+        {
+          "text": "| BULLISH ENTRY STRATEGIES |",
+          "confidence": 0.8621
+        },
+        {
+          "text": "New High -------------",
+          "confidence": 0.9086
+        },
+        {
+          "text": "structure retest",
+          "confidence": 0.8165
+        },
+        {
+          "text": "New High",
+          "confidence": 0.9643
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9593
+        },
+        {
+          "text": "MM",
+          "confidence": 0.5731
+        },
+        {
+          "text": "Breaks previous high (BOS)",
+          "confidence": 0.9366
+        },
+        {
+          "text": "0.618",
+          "confidence": 0.9282
+        },
+        {
+          "text": "Pullback to 0.618 level",
+          "confidence": 0.8736
+        },
+        {
+          "text": "|",
+          "confidence": 0.6091
+        },
+        {
+          "text": "Rejection and",
+          "confidence": 0.9495
+        },
+        {
+          "text": "Buy Here",
+          "confidence": 0.9634
+        },
+        {
+          "text": "it il",
+          "confidence": 0.6322
+        },
+        {
+          "text": "New High",
+          "confidence": 0.9677
+        },
+        {
+          "text": "(2) FIBONACCI RETREAT",
+          "confidence": 0.8384
+        },
+        {
+          "text": "New High",
+          "confidence": 0.9659
+        },
+        {
+          "text": "Uses Fibonacci levels",
+          "confidence": 0.7987
+        },
+        {
+          "text": "0.5",
+          "confidence": 0.9056
+        },
+        {
+          "text": "i",
+          "confidence": 0.6565
+        },
+        {
+          "text": "0.618",
+          "confidence": 0.9688
+        },
+        {
+          "text": "Prefer 0.5 / 0.618 zone",
+          "confidence": 0.9394
+        },
+        {
+          "text": "Buy Here",
+          "confidence": 0.9647
+        },
+        {
+          "text": "Rejection and up move",
+          "confidence": 0.9654
+        },
+        {
+          "text": "New High",
+          "confidence": 0.9649
+        },
+        {
+          "text": "New High",
+          "confidence": 0.9665
+        },
+        {
+          "text": "DEMAND RETEST",
+          "confidence": 0.9668
+        },
+        {
+          "text": "BOs",
+          "confidence": 0.7818
+        },
+        {
+          "text": "Strong down move",
+          "confidence": 0.9556
+        },
+        {
+          "text": "Hits demand zone",
+          "confidence": 0.8675
+        },
+        {
+          "text": "Rejection and bullish move",
+          "confidence": 0.8889
+        },
+        {
+          "text": "New High",
+          "confidence": 0.9606
+        },
+        {
+          "text": "New High",
+          "confidence": 0.966
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.7546
+        },
+        {
+          "text": "BREAK BLOCK RETEST",
+          "confidence": 0.9694
+        },
+        {
+          "text": "Breaks support block",
+          "confidence": 0.8505
+        },
+        {
+          "text": "i",
+          "confidence": 0.8654
+        },
+        {
+          "text": "the broken level",
+          "confidence": 0.9688
+        },
+        {
+          "text": "Continues upward",
+          "confidence": 0.9566
+        },
+        {
+          "text": "Buy Here",
+          "confidence": 0.9645
+        }
+      ]
+    },
+    {
+      "seconds": 2.09,
+      "frame": "03-0002.09s.jpg",
+      "lines": [
+        {
+          "text": "| BULLISH ENTRY STRATEGIES |",
+          "confidence": 0.8275
+        },
+        {
+          "text": "New High -------------",
+          "confidence": 0.9025
+        },
+        {
+          "text": "structure retest",
+          "confidence": 0.8211
+        },
+        {
+          "text": "New High",
+          "confidence": 0.964
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9561
+        },
+        {
+          "text": "I\"",
+          "confidence": 0.5563
+        },
+        {
+          "text": "Breaks previous high (BOS)",
+          "confidence": 0.9274
+        },
+        {
+          "text": "0.618",
+          "confidence": 0.9688
+        },
+        {
+          "text": "Pullback to 0.618 level",
+          "confidence": 0.8785
+        },
+        {
+          "text": "and",
+          "confidence": 0.933
+        },
+        {
+          "text": "Buy Here",
+          "confidence": 0.963
+        },
+        {
+          "text": "i",
+          "confidence": 0.7013
+        },
+        {
+          "text": "New High",
+          "confidence": 0.9656
+        },
+        {
+          "text": "(2) FIBONACCI RETREAT",
+          "confidence": 0.8271
+        },
+        {
+          "text": "New High",
+          "confidence": 0.968
+        },
+        {
+          "text": "Uses Fibonacci levels",
+          "confidence": 0.7863
+        },
+        {
+          "text": "0.5",
+          "confidence": 0.9145
+        },
+        {
+          "text": "0.618",
+          "confidence": 0.9688
+        },
+        {
+          "text": "Prefer 0.5 / 0.618 zone",
+          "confidence": 0.9415
+        },
+        {
+          "text": "Buy Here",
+          "confidence": 0.9662
+        },
+        {
+          "text": "Rejection and up move",
+          "confidence": 0.9046
+        },
+        {
+          "text": "em",
+          "confidence": 0.5561
+        },
+        {
+          "text": "New High",
+          "confidence": 0.9647
+        },
+        {
+          "text": "New High",
+          "confidence": 0.9671
+        },
+        {
+          "text": "DEMAND RETEST",
+          "confidence": 0.968
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.6554
+        },
+        {
+          "text": "Strong down move",
+          "confidence": 0.9551
+        },
+        {
+          "text": "Hits demand zone",
+          "confidence": 0.8633
+        },
+        {
+          "text": "and bullish move",
+          "confidence": 0.9685
+        },
+        {
+          "text": "New High",
+          "confidence": 0.9639
+        },
+        {
+          "text": "New High",
+          "confidence": 0.9665
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.6931
+        },
+        {
+          "text": "BREAK BLOCK RETEST",
+          "confidence": 0.9564
+        },
+        {
+          "text": "Breaks support block",
+          "confidence": 0.8541
+        },
+        {
+          "text": "the broken level",
+          "confidence": 0.9639
+        },
+        {
+          "text": "Continues upward",
+          "confidence": 0.9587
+        },
+        {
+          "text": "Buy Here",
+          "confidence": 0.965
+        }
+      ]
+    },
+    {
+      "seconds": 2.79,
+      "frame": "04-0002.79s.jpg",
+      "lines": [
+        {
+          "text": "| BULLISH ENTRY STRATEGIES |",
+          "confidence": 0.8275
+        },
+        {
+          "text": "New High -------------",
+          "confidence": 0.9025
+        },
+        {
+          "text": "structure retest",
+          "confidence": 0.8211
+        },
+        {
+          "text": "New High",
+          "confidence": 0.964
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9561
+        },
+        {
+          "text": "I\"",
+          "confidence": 0.5563
+        },
+        {
+          "text": "Breaks previous high (BOS)",
+          "confidence": 0.9274
+        },
+        {
+          "text": "0.618",
+          "confidence": 0.9688
+        },
+        {
+          "text": "Pullback to 0.618 level",
+          "confidence": 0.8785
+        },
+        {
+          "text": "and",
+          "confidence": 0.933
+        },
+        {
+          "text": "Buy Here",
+          "confidence": 0.963
+        },
+        {
+          "text": "i",
+          "confidence": 0.7013
+        },
+        {
+          "text": "New High",
+          "confidence": 0.9656
+        },
+        {
+          "text": "(2) FIBONACCI RETREAT",
+          "confidence": 0.8271
+        },
+        {
+          "text": "New High",
+          "confidence": 0.968
+        },
+        {
+          "text": "Uses Fibonacci levels",
+          "confidence": 0.7863
+        },
+        {
+          "text": "0.5",
+          "confidence": 0.9145
+        },
+        {
+          "text": "0.618",
+          "confidence": 0.9688
+        },
+        {
+          "text": "Prefer 0.5 / 0.618 zone",
+          "confidence": 0.9415
+        },
+        {
+          "text": "Buy Here",
+          "confidence": 0.9662
+        },
+        {
+          "text": "Rejection and up move",
+          "confidence": 0.9046
+        },
+        {
+          "text": "em",
+          "confidence": 0.5561
+        },
+        {
+          "text": "New High",
+          "confidence": 0.9647
+        },
+        {
+          "text": "New High",
+          "confidence": 0.9671
+        },
+        {
+          "text": "DEMAND RETEST",
+          "confidence": 0.968
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.6554
+        },
+        {
+          "text": "Strong down move",
+          "confidence": 0.9551
+        },
+        {
+          "text": "Hits demand zone",
+          "confidence": 0.8633
+        },
+        {
+          "text": "and bullish move",
+          "confidence": 0.9685
+        },
+        {
+          "text": "New High",
+          "confidence": 0.9639
+        },
+        {
+          "text": "New High",
+          "confidence": 0.9665
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.6931
+        },
+        {
+          "text": "BREAK BLOCK RETEST",
+          "confidence": 0.9564
+        },
+        {
+          "text": "Breaks support block",
+          "confidence": 0.8541
+        },
+        {
+          "text": "the broken level",
+          "confidence": 0.9639
+        },
+        {
+          "text": "Continues upward",
+          "confidence": 0.9587
+        },
+        {
+          "text": "Buy Here",
+          "confidence": 0.965
+        }
+      ]
+    },
+    {
+      "seconds": 3.49,
+      "frame": "05-0003.49s.jpg",
+      "lines": [
+        {
+          "text": "| BULLISH ENTRY STRATEGIES |",
+          "confidence": 0.8353
+        },
+        {
+          "text": "New High -------------,",
+          "confidence": 0.859
+        },
+        {
+          "text": "@ structure retest",
+          "confidence": 0.7458
+        },
+        {
+          "text": "New High",
+          "confidence": 0.962
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9593
+        },
+        {
+          "text": "Breaks previous high (BOS)",
+          "confidence": 0.929
+        },
+        {
+          "text": "0.618",
+          "confidence": 0.9533
+        },
+        {
+          "text": "Pullback to 0.618 level",
+          "confidence": 0.8957
+        },
+        {
+          "text": "Rejection and contiuation",
+          "confidence": 0.8571
+        },
+        {
+          "text": "Buy Here",
+          "confidence": 0.9637
+        },
+        {
+          "text": "il",
+          "confidence": 0.6507
+        },
+        {
+          "text": "New High",
+          "confidence": 0.9611
+        },
+        {
+          "text": "New High",
+          "confidence": 0.9675
+        },
+        {
+          "text": "(2) FIBONACCI RETREAT",
+          "confidence": 0.8336
+        },
+        {
+          "text": "Uses Fibonacci levels",
+          "confidence": 0.7828
+        },
+        {
+          "text": "0.5",
+          "confidence": 0.9081
+        },
+        {
+          "text": "Prefer 0.5 / 0.618 zone",
+          "confidence": 0.8052
+        },
+        {
+          "text": "0.618",
+          "confidence": 0.9651
+        },
+        {
+          "text": "Buy Here",
+          "confidence": 0.9611
+        },
+        {
+          "text": "om",
+          "confidence": 0.6224
+        },
+        {
+          "text": "Rejection and up move",
+          "confidence": 0.9039
+        },
+        {
+          "text": "New High",
+          "confidence": 0.966
+        },
+        {
+          "text": "New High",
+          "confidence": 0.9661
+        },
+        {
+          "text": "DEMAND RETEST",
+          "confidence": 0.9682
+        },
+        {
+          "text": "BOs",
+          "confidence": 0.7092
+        },
+        {
+          "text": "Strong down move",
+          "confidence": 0.9508
+        },
+        {
+          "text": "Hits demand zone",
+          "confidence": 0.8755
+        },
+        {
+          "text": "Rejection and bullish move",
+          "confidence": 0.9156
+        },
+        {
+          "text": "New High",
+          "confidence": 0.9631
+        },
+        {
+          "text": "©) retest",
+          "confidence": 0.6249
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.836
+        },
+        {
+          "text": "Breaks support block",
+          "confidence": 0.845
+        },
+        {
+          "text": "i \"",
+          "confidence": 0.7491
+        },
+        {
+          "text": "the broken level",
+          "confidence": 0.9667
+        },
+        {
+          "text": "Continues upward",
+          "confidence": 0.9591
+        },
+        {
+          "text": "Buy Here",
+          "confidence": 0.9658
+        }
+      ]
+    },
+    {
+      "seconds": 4.19,
+      "frame": "06-0004.19s.jpg",
+      "lines": [
+        {
+          "text": "| BULLISH ENTRY STRATEGIES",
+          "confidence": 0.8791
+        },
+        {
+          "text": "New High",
+          "confidence": 0.9468
+        },
+        {
+          "text": "structure RETEST |",
+          "confidence": 0.704
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.953
+        },
+        {
+          "text": "Breaks previous high (BOS)",
+          "confidence": 0.9279
+        },
+        {
+          "text": "0.618",
+          "confidence": 0.9688
+        },
+        {
+          "text": "Pullback to 0.618 level",
+          "confidence": 0.9152
+        },
+        {
+          "text": "Rejection and",
+          "confidence": 0.8969
+        },
+        {
+          "text": "Buy Here",
+          "confidence": 0.9623
+        },
+        {
+          "text": "it il",
+          "confidence": 0.6109
+        },
+        {
+          "text": "New High",
+          "confidence": 0.9687
+        },
+        {
+          "text": "RETREAT |",
+          "confidence": 0.6933
+        },
+        {
+          "text": "Uses Fibonacci levels",
+          "confidence": 0.7771
+        },
+        {
+          "text": "0.5",
+          "confidence": 0.8941
+        },
+        {
+          "text": "0.618",
+          "confidence": 0.9692
+        },
+        {
+          "text": "Prefer 0.5 / 0.618 zone",
+          "confidence": 0.9433
+        },
+        {
+          "text": "Buy Here",
+          "confidence": 0.9684
+        },
+        {
+          "text": "Rejection and up move",
+          "confidence": 0.923
+        },
+        {
+          "text": "om",
+          "confidence": 0.5583
+        },
+        {
+          "text": "New High",
+          "confidence": 0.966
+        },
+        {
+          "text": "New High",
+          "confidence": 0.9677
+        },
+        {
+          "text": "DEMAND RETEST",
+          "confidence": 0.9676
+        },
+        {
+          "text": "BOs",
+          "confidence": 0.783
+        },
+        {
+          "text": "Zee",
+          "confidence": 0.582
+        },
+        {
+          "text": "Strong down move",
+          "confidence": 0.9551
+        },
+        {
+          "text": "Hits demand zone",
+          "confidence": 0.8561
+        },
+        {
+          "text": "and bullish move",
+          "confidence": 0.9689
+        },
+        {
+          "text": "New High",
+          "confidence": 0.963
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.757
+        },
+        {
+          "text": "BREAK BLOCK RETEST |",
+          "confidence": 0.8116
+        },
+        {
+          "text": "Breaks support block",
+          "confidence": 0.8484
+        },
+        {
+          "text": "the broken level",
+          "confidence": 0.9497
+        },
+        {
+          "text": "Continues upward",
+          "confidence": 0.9598
+        },
+        {
+          "text": "Buy Here",
+          "confidence": 0.9667
+        }
+      ]
+    },
+    {
+      "seconds": 4.88,
+      "frame": "07-0004.88s.jpg",
+      "lines": [
+        {
+          "text": "| BULLISH ENTRY STRATEGIES |",
+          "confidence": 0.8105
+        },
+        {
+          "text": "New High",
+          "confidence": 0.9468
+        },
+        {
+          "text": "structure RETEST |",
+          "confidence": 0.704
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.953
+        },
+        {
+          "text": "Breaks previous high (BOS)",
+          "confidence": 0.9279
+        },
+        {
+          "text": "0.618",
+          "confidence": 0.9688
+        },
+        {
+          "text": "Pullback to 0.618 level",
+          "confidence": 0.9152
+        },
+        {
+          "text": "Rejection and",
+          "confidence": 0.8969
+        },
+        {
+          "text": "Buy Here",
+          "confidence": 0.9623
+        },
+        {
+          "text": "it il",
+          "confidence": 0.6109
+        },
+        {
+          "text": "New High",
+          "confidence": 0.9687
+        },
+        {
+          "text": "RETREAT |",
+          "confidence": 0.6933
+        },
+        {
+          "text": "Uses Fibonacci levels",
+          "confidence": 0.7771
+        },
+        {
+          "text": "0.5",
+          "confidence": 0.8941
+        },
+        {
+          "text": "0.618",
+          "confidence": 0.9692
+        },
+        {
+          "text": "Prefer 0.5 / 0.618 zone",
+          "confidence": 0.9433
+        },
+        {
+          "text": "Buy Here",
+          "confidence": 0.9684
+        },
+        {
+          "text": "Rejection and up move",
+          "confidence": 0.923
+        },
+        {
+          "text": "om",
+          "confidence": 0.5583
+        },
+        {
+          "text": "New High",
+          "confidence": 0.966
+        },
+        {
+          "text": "New High",
+          "confidence": 0.9677
+        },
+        {
+          "text": "DEMAND RETEST",
+          "confidence": 0.9676
+        },
+        {
+          "text": "BOs",
+          "confidence": 0.783
+        },
+        {
+          "text": "Zee",
+          "confidence": 0.582
+        },
+        {
+          "text": "Strong down move",
+          "confidence": 0.9551
+        },
+        {
+          "text": "Hits demand zone",
+          "confidence": 0.8561
+        },
+        {
+          "text": "and bullish move",
+          "confidence": 0.9689
+        },
+        {
+          "text": "New High",
+          "confidence": 0.963
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.757
+        },
+        {
+          "text": "BREAK BLOCK RETEST |",
+          "confidence": 0.8372
+        },
+        {
+          "text": "Breaks support block",
+          "confidence": 0.8484
+        },
+        {
+          "text": "the broken level",
+          "confidence": 0.9497
+        },
+        {
+          "text": "Continues upward",
+          "confidence": 0.9598
+        },
+        {
+          "text": "Buy Here",
+          "confidence": 0.9667
+        }
+      ]
+    }
+  ]
+}

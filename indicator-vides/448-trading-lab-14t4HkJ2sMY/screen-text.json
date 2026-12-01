@@ -1,0 +1,74 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "A",
+          "confidence": 0.6208
+        }
+      ]
+    },
+    {
+      "seconds": 1.77,
+      "frame": "01-0001.77s.jpg",
+      "lines": [
+        {
+          "text": "=",
+          "confidence": 0.9383
+        }
+      ]
+    },
+    {
+      "seconds": 3.54,
+      "frame": "02-0003.54s.jpg",
+      "lines": [
+        {
+          "text": "Bullish",
+          "confidence": 0.8322
+        },
+        {
+          "text": "Engulf",
+          "confidence": 0.9071
+        }
+      ]
+    },
+    {
+      "seconds": 5.31,
+      "frame": "03-0005.31s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 7.08,
+      "frame": "04-0007.08s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 8.85,
+      "frame": "05-0008.85s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 10.61,
+      "frame": "06-0010.61s.jpg",
+      "lines": [
+        {
+          "text": "L",
+          "confidence": 0.7725
+        }
+      ]
+    },
+    {
+      "seconds": 12.38,
+      "frame": "07-0012.38s.jpg",
+      "lines": [
+        {
+          "text": "=~",
+          "confidence": 0.7848
+        }
+      ]
+    }
+  ]
+}

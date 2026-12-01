@@ -1,0 +1,24 @@
+{
+  "index": 7,
+  "creator": "Time To Trade",
+  "url": "https://www.facebook.com/share/r/19zUgo18Vf/",
+  "group": "8:34 AM (5)",
+  "directory": "007-time-to-trade-19zUgo18Vf",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T12:50:56.424405+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 1206575,
+    "sha256": "e4946abc81673cf7631fff9ed91fdfae85b864166abd040789b4eb5b41f10e10",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T12:51:00.481230+00:00"
+  },
+  "title": "49K views · 520 reactions | Change of Character (CHoCH): The First Sign of a Reversal What it is In an uptrend, price makes Higher Highs (HH) and Higher Lows (HL). Each break above a high is a Break of Structure (BOS), which means the trend is continuing. A Change of Character (CHoCH) happens when price breaks against the trend. In an uptrend, that means closing below the last Higher Low. It’s the first sign the trend may be reversing. What happened on the chart Uptrend: Price made a Higher Low at 1.0877, broke above 1.0895 (BOS), and made a Higher High at 1.0925. Last Higher Low: Price pulled back to 1.0905 and bounced. Lower High: The next push up stopped at 1.0919 and failed to make a new high. Buyers were getting weaker. CHoCH: A strong red candle broke below the last Higher Low (1.0905) and closed at 1.0896. The uptrend structure was broken. Pullback: Price came back up to 1.0907. The old low (1.0905) now acted as resistance, and price rejected it. #forextrading #ForexEducation #ForexMarket #ForexLife #timetotrade | Time To Trade",
+  "video_id": "1424980922677087",
+  "duration": 51.28,
+  "resolved_url": "https://m.facebook.com/watch/?v=1424980922677087&_rdr",
+  "reviewed_at": "2026-11-15T12:57:46.901411+00:00",
+  "review_method": "page description, machine transcript, timestamped sampled frames; manual synthesis"
+}

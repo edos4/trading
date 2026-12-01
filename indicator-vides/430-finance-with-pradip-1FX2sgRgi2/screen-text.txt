@@ -1,0 +1,128 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+=
+i"
+|
+|
+|
+a
+i
+|
+28
+06:0:
+12
+8 Aug
+16:00
+9
+06:00
+12:00
+18:00
+
+[2.60s frame 01-0002.60s.jpg]
+ard
+tt
+| 1
+All’
+\
+|
+|
+28
+09:00
+15-00
+8:0
+1:00
+12:00
+18:00
+
+[5.20s frame 02-0005.20s.jpg]
+*
+\=
+i}
+| |
+|
+if
+ut
+ill
+i"
+|
+li
+|
+
+[7.81s frame 03-0007.81s.jpg]
+«
+th
+| |
+ij
+| |
+Ny
+| A
+|
+|
+|
+|
+
+[10.41s frame 04-0010.41s.jpg]
+qe *
+It |
+|
+|
+|
+I
+|
+|
+|
+31 Avg"26 19:15 |
+Si
+
+[13.01s frame 05-0013.01s.jpg]
+qe
+JN
+i)
+|
+i!
+|
+|
+I
+|
+|
+|
+|
+ly
+|
+11:45
+21:01
+
+[15.61s frame 06-0015.61s.jpg]
+qe *
+—
+&
+u IL
+|
+i
+alt
+i ly Wh
+|
+I
+|
+ll
+Sep
+3
+06:00
+
+[18.22s frame 07-0018.22s.jpg]
+Ya
+qe *
+w=
+\ Aww
+|
+i
+i Wh
+|
+|
+|
+ll
+}
+Sep
+03:30 06:00
+09:00

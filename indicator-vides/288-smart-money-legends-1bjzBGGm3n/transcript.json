@@ -1,0 +1,9 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:27:22.485444+00:00",
+  "language": "en",
+  "language_probability": 0.32940661907196045,
+  "duration": 12.48,
+  "segments": []
+}

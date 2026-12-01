@@ -1,0 +1,24 @@
+{
+  "index": 174,
+  "creator": "Trade Vision",
+  "url": "https://www.facebook.com/share/r/1FBJuPHSnk/",
+  "group": "8:50 AM (10)",
+  "directory": "174-trade-vision-1FBJuPHSnk",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:10:41.661666+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 559621,
+    "sha256": "3f5406dfd88c8707f8307c19fa94983a17774e82f35e860d8d5cb781962bab2a",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:10:45.823495+00:00"
+  },
+  "title": "616 reactions · 43 shares | Mastering the mechanics of Breakout Trading 📈 Understanding market structure—from lower highs to distribution phases—is essential for timing your entries and managing risk effectively. Save this chart for your next trading session! #forex #forextrading #forexsignals #forexmarket #forextrader | Trade Vision",
+  "video_id": "2367015234114303",
+  "duration": 5.04,
+  "resolved_url": "https://m.facebook.com/watch/?v=2367015234114303&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.283211+00:00",
+  "review_method": "manual inspection of original static-frame samples and recognized chart text; no speech"
+}

@@ -1,0 +1,1877 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Bullish",
+          "confidence": 0.9596
+        },
+        {
+          "text": "Bearish",
+          "confidence": 0.966
+        },
+        {
+          "text": "Bullish",
+          "confidence": 0.97
+        },
+        {
+          "text": "Continuation",
+          "confidence": 0.962
+        },
+        {
+          "text": "Continuation",
+          "confidence": 0.9625
+        },
+        {
+          "text": "Reversal",
+          "confidence": 0.9595
+        },
+        {
+          "text": "--- TP",
+          "confidence": 0.728
+        },
+        {
+          "text": "-— Entry",
+          "confidence": 0.8656
+        },
+        {
+          "text": "——",
+          "confidence": 0.6474
+        },
+        {
+          "text": "SL",
+          "confidence": 0.9644
+        },
+        {
+          "text": "SL",
+          "confidence": 0.9682
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9697
+        },
+        {
+          "text": "— Entry",
+          "confidence": 0.9281
+        },
+        {
+          "text": "---- SL",
+          "confidence": 0.6449
+        },
+        {
+          "text": "i",
+          "confidence": 0.7145
+        },
+        {
+          "text": "Ascending Triangle",
+          "confidence": 0.9665
+        },
+        {
+          "text": "Descending Triangle",
+          "confidence": 0.9667
+        },
+        {
+          "text": "Double Bottom",
+          "confidence": 0.9662
+        },
+        {
+          "text": "--- TP",
+          "confidence": 0.8909
+        },
+        {
+          "text": "|",
+          "confidence": 0.7235
+        },
+        {
+          "text": "f",
+          "confidence": 0.8438
+        },
+        {
+          "text": "i Entry",
+          "confidence": 0.7796
+        },
+        {
+          "text": "SL",
+          "confidence": 0.9622
+        },
+        {
+          "text": "TP",
+          "confidence": 0.8883
+        },
+        {
+          "text": "|",
+          "confidence": 0.5941
+        },
+        {
+          "text": "SL",
+          "confidence": 0.8147
+        },
+        {
+          "text": "|",
+          "confidence": 0.5791
+        },
+        {
+          "text": "Bullish Wedge",
+          "confidence": 0.9613
+        },
+        {
+          "text": "Bearish Wedge",
+          "confidence": 0.9695
+        },
+        {
+          "text": "Triple Bottom",
+          "confidence": 0.9572
+        },
+        {
+          "text": "TP",
+          "confidence": 0.9451
+        },
+        {
+          "text": "-~- SL",
+          "confidence": 0.5798
+        },
+        {
+          "text": "f",
+          "confidence": 0.6447
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9696
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9694
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9693
+        },
+        {
+          "text": "—",
+          "confidence": 0.7839
+        },
+        {
+          "text": "SL",
+          "confidence": 0.9674
+        },
+        {
+          "text": "1p",
+          "confidence": 0.746
+        },
+        {
+          "text": "Bullish Flag",
+          "confidence": 0.9682
+        },
+        {
+          "text": "Bearish Flag",
+          "confidence": 0.9516
+        },
+        {
+          "text": "Inverted H&S",
+          "confidence": 0.9673
+        },
+        {
+          "text": "TP",
+          "confidence": 0.855
+        },
+        {
+          "text": "SL",
+          "confidence": 0.9632
+        },
+        {
+          "text": "TP",
+          "confidence": 0.7904
+        },
+        {
+          "text": "<-~~ Entry",
+          "confidence": 0.7874
+        },
+        {
+          "text": "\\",
+          "confidence": 0.7775
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9693
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9642
+        },
+        {
+          "text": "SL",
+          "confidence": 0.9528
+        },
+        {
+          "text": "--- SL",
+          "confidence": 0.8039
+        },
+        {
+          "text": "TP",
+          "confidence": 0.8878
+        },
+        {
+          "text": "Bullish Symmetrical",
+          "confidence": 0.9595
+        },
+        {
+          "text": "Bearish Symmetrical",
+          "confidence": 0.9636
+        },
+        {
+          "text": "Falling Wedge",
+          "confidence": 0.9636
+        },
+        {
+          "text": "Triangle",
+          "confidence": 0.9696
+        },
+        {
+          "text": "Triangle",
+          "confidence": 0.9686
+        },
+        {
+          "text": "ig.laxon",
+          "confidence": 0.9107
+        }
+      ]
+    },
+    {
+      "seconds": 0.7,
+      "frame": "01-0000.70s.jpg",
+      "lines": [
+        {
+          "text": "Bullish",
+          "confidence": 0.9596
+        },
+        {
+          "text": "Bearish",
+          "confidence": 0.966
+        },
+        {
+          "text": "Bullish",
+          "confidence": 0.97
+        },
+        {
+          "text": "Continuation",
+          "confidence": 0.962
+        },
+        {
+          "text": "Continuation",
+          "confidence": 0.9625
+        },
+        {
+          "text": "Reversal",
+          "confidence": 0.9595
+        },
+        {
+          "text": "--- TP",
+          "confidence": 0.728
+        },
+        {
+          "text": "-— Entry",
+          "confidence": 0.8656
+        },
+        {
+          "text": "——",
+          "confidence": 0.6474
+        },
+        {
+          "text": "SL",
+          "confidence": 0.9644
+        },
+        {
+          "text": "SL",
+          "confidence": 0.9682
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9697
+        },
+        {
+          "text": "— Entry",
+          "confidence": 0.9281
+        },
+        {
+          "text": "---- SL",
+          "confidence": 0.6449
+        },
+        {
+          "text": "i",
+          "confidence": 0.7145
+        },
+        {
+          "text": "Ascending Triangle",
+          "confidence": 0.9665
+        },
+        {
+          "text": "Descending Triangle",
+          "confidence": 0.9667
+        },
+        {
+          "text": "Double Bottom",
+          "confidence": 0.9662
+        },
+        {
+          "text": "--- TP",
+          "confidence": 0.8909
+        },
+        {
+          "text": "|",
+          "confidence": 0.7235
+        },
+        {
+          "text": "f",
+          "confidence": 0.8438
+        },
+        {
+          "text": "i Entry",
+          "confidence": 0.7796
+        },
+        {
+          "text": "SL",
+          "confidence": 0.9622
+        },
+        {
+          "text": "TP",
+          "confidence": 0.8883
+        },
+        {
+          "text": "|",
+          "confidence": 0.5941
+        },
+        {
+          "text": "SL",
+          "confidence": 0.8147
+        },
+        {
+          "text": "|",
+          "confidence": 0.5791
+        },
+        {
+          "text": "Bullish Wedge",
+          "confidence": 0.9613
+        },
+        {
+          "text": "Bearish Wedge",
+          "confidence": 0.9695
+        },
+        {
+          "text": "Triple Bottom",
+          "confidence": 0.9572
+        },
+        {
+          "text": "TP",
+          "confidence": 0.9451
+        },
+        {
+          "text": "-~- SL",
+          "confidence": 0.5798
+        },
+        {
+          "text": "f",
+          "confidence": 0.6447
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9696
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9694
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9693
+        },
+        {
+          "text": "—",
+          "confidence": 0.7839
+        },
+        {
+          "text": "SL",
+          "confidence": 0.9674
+        },
+        {
+          "text": "1p",
+          "confidence": 0.746
+        },
+        {
+          "text": "Bullish Flag",
+          "confidence": 0.9682
+        },
+        {
+          "text": "Bearish Flag",
+          "confidence": 0.9516
+        },
+        {
+          "text": "Inverted H&S",
+          "confidence": 0.9673
+        },
+        {
+          "text": "TP",
+          "confidence": 0.855
+        },
+        {
+          "text": "SL",
+          "confidence": 0.9632
+        },
+        {
+          "text": "TP",
+          "confidence": 0.7904
+        },
+        {
+          "text": "<-~~ Entry",
+          "confidence": 0.7874
+        },
+        {
+          "text": "\\",
+          "confidence": 0.7775
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9693
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9642
+        },
+        {
+          "text": "SL",
+          "confidence": 0.9528
+        },
+        {
+          "text": "--- SL",
+          "confidence": 0.8039
+        },
+        {
+          "text": "TP",
+          "confidence": 0.8878
+        },
+        {
+          "text": "Bullish Symmetrical",
+          "confidence": 0.9595
+        },
+        {
+          "text": "Bearish Symmetrical",
+          "confidence": 0.9636
+        },
+        {
+          "text": "Falling Wedge",
+          "confidence": 0.9636
+        },
+        {
+          "text": "Triangle",
+          "confidence": 0.9696
+        },
+        {
+          "text": "Triangle",
+          "confidence": 0.9686
+        },
+        {
+          "text": "ig.laxon",
+          "confidence": 0.9107
+        }
+      ]
+    },
+    {
+      "seconds": 1.4,
+      "frame": "02-0001.40s.jpg",
+      "lines": [
+        {
+          "text": "Bullish",
+          "confidence": 0.961
+        },
+        {
+          "text": "Bearish",
+          "confidence": 0.9657
+        },
+        {
+          "text": "Bullish",
+          "confidence": 0.9585
+        },
+        {
+          "text": "Continuation",
+          "confidence": 0.9674
+        },
+        {
+          "text": "Continuation",
+          "confidence": 0.9652
+        },
+        {
+          "text": "Reversal",
+          "confidence": 0.9642
+        },
+        {
+          "text": "--- TP",
+          "confidence": 0.7254
+        },
+        {
+          "text": "-— Entry",
+          "confidence": 0.8359
+        },
+        {
+          "text": "SL",
+          "confidence": 0.9635
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.968
+        },
+        {
+          "text": "SL",
+          "confidence": 0.968
+        },
+        {
+          "text": "— Entry",
+          "confidence": 0.9301
+        },
+        {
+          "text": "SL",
+          "confidence": 0.832
+        },
+        {
+          "text": "i",
+          "confidence": 0.688
+        },
+        {
+          "text": "Double Bottom",
+          "confidence": 0.9667
+        },
+        {
+          "text": "Ascending Triangle",
+          "confidence": 0.9678
+        },
+        {
+          "text": "Descending Triangle",
+          "confidence": 0.9667
+        },
+        {
+          "text": "--- TP",
+          "confidence": 0.8778
+        },
+        {
+          "text": "f",
+          "confidence": 0.8432
+        },
+        {
+          "text": "a",
+          "confidence": 0.6125
+        },
+        {
+          "text": "i Entry",
+          "confidence": 0.7812
+        },
+        {
+          "text": "NG",
+          "confidence": 0.6063
+        },
+        {
+          "text": "SL",
+          "confidence": 0.9641
+        },
+        {
+          "text": "|",
+          "confidence": 0.5764
+        },
+        {
+          "text": "---- SL",
+          "confidence": 0.708
+        },
+        {
+          "text": "Bullish Wedge",
+          "confidence": 0.9653
+        },
+        {
+          "text": "Bearish Wedge",
+          "confidence": 0.9694
+        },
+        {
+          "text": "Triple Bottom",
+          "confidence": 0.9597
+        },
+        {
+          "text": "TP",
+          "confidence": 0.946
+        },
+        {
+          "text": "-~-",
+          "confidence": 0.5553
+        },
+        {
+          "text": "f",
+          "confidence": 0.735
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9692
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9662
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9678
+        },
+        {
+          "text": "—",
+          "confidence": 0.6435
+        },
+        {
+          "text": "SL",
+          "confidence": 0.9656
+        },
+        {
+          "text": "Tp",
+          "confidence": 0.5901
+        },
+        {
+          "text": "Bullish Flag",
+          "confidence": 0.9683
+        },
+        {
+          "text": "Bearish Flag",
+          "confidence": 0.9626
+        },
+        {
+          "text": "Inverted H&S",
+          "confidence": 0.968
+        },
+        {
+          "text": "TP",
+          "confidence": 0.9035
+        },
+        {
+          "text": "SL",
+          "confidence": 0.964
+        },
+        {
+          "text": "TP",
+          "confidence": 0.718
+        },
+        {
+          "text": "\\",
+          "confidence": 0.602
+        },
+        {
+          "text": "==== Entry",
+          "confidence": 0.7333
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9411
+        },
+        {
+          "text": "SL",
+          "confidence": 0.9567
+        },
+        {
+          "text": "--- SL",
+          "confidence": 0.7884
+        },
+        {
+          "text": "TP",
+          "confidence": 0.8731
+        },
+        {
+          "text": "Bullish Symmetrical",
+          "confidence": 0.9607
+        },
+        {
+          "text": "Bearish Symmetrical",
+          "confidence": 0.9653
+        },
+        {
+          "text": "Falling Wedge",
+          "confidence": 0.9643
+        },
+        {
+          "text": "Triangle",
+          "confidence": 0.9696
+        },
+        {
+          "text": "Triangle",
+          "confidence": 0.9693
+        },
+        {
+          "text": "ig.laxon",
+          "confidence": 0.9127
+        }
+      ]
+    },
+    {
+      "seconds": 2.09,
+      "frame": "03-0002.09s.jpg",
+      "lines": [
+        {
+          "text": "Bullish",
+          "confidence": 0.9589
+        },
+        {
+          "text": "Bearish",
+          "confidence": 0.9654
+        },
+        {
+          "text": "Bullish",
+          "confidence": 0.9623
+        },
+        {
+          "text": "Continuation",
+          "confidence": 0.9573
+        },
+        {
+          "text": "Continuation",
+          "confidence": 0.9677
+        },
+        {
+          "text": "Reversal",
+          "confidence": 0.9618
+        },
+        {
+          "text": "--- TP",
+          "confidence": 0.6238
+        },
+        {
+          "text": "-— Entry",
+          "confidence": 0.85
+        },
+        {
+          "text": "——",
+          "confidence": 0.6493
+        },
+        {
+          "text": "SL",
+          "confidence": 0.9619
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9656
+        },
+        {
+          "text": "SL",
+          "confidence": 0.9677
+        },
+        {
+          "text": "— Entry",
+          "confidence": 0.9185
+        },
+        {
+          "text": "-TP",
+          "confidence": 0.6635
+        },
+        {
+          "text": "SL",
+          "confidence": 0.7341
+        },
+        {
+          "text": "i",
+          "confidence": 0.7687
+        },
+        {
+          "text": "Ascending Triangle",
+          "confidence": 0.9652
+        },
+        {
+          "text": "Descending Triangle",
+          "confidence": 0.9672
+        },
+        {
+          "text": "Double Bottom",
+          "confidence": 0.9661
+        },
+        {
+          "text": "TP",
+          "confidence": 0.8982
+        },
+        {
+          "text": "|",
+          "confidence": 0.778
+        },
+        {
+          "text": "| i ----- Entry",
+          "confidence": 0.7771
+        },
+        {
+          "text": "|,",
+          "confidence": 0.6872
+        },
+        {
+          "text": "--TP",
+          "confidence": 0.5569
+        },
+        {
+          "text": "SL",
+          "confidence": 0.844
+        },
+        {
+          "text": "Bullish Wedge",
+          "confidence": 0.9618
+        },
+        {
+          "text": "Bearish Wedge",
+          "confidence": 0.9643
+        },
+        {
+          "text": "Triple Bottom",
+          "confidence": 0.9557
+        },
+        {
+          "text": "TP",
+          "confidence": 0.9343
+        },
+        {
+          "text": "SL",
+          "confidence": 0.6807
+        },
+        {
+          "text": "TP",
+          "confidence": 0.9581
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9695
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9693
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9694
+        },
+        {
+          "text": "—",
+          "confidence": 0.7565
+        },
+        {
+          "text": "SL",
+          "confidence": 0.9647
+        },
+        {
+          "text": "Tp",
+          "confidence": 0.654
+        },
+        {
+          "text": "Bullish Flag",
+          "confidence": 0.9645
+        },
+        {
+          "text": "Bearish Flag",
+          "confidence": 0.9629
+        },
+        {
+          "text": "Inverted H&S",
+          "confidence": 0.9679
+        },
+        {
+          "text": "TP",
+          "confidence": 0.8589
+        },
+        {
+          "text": "SL",
+          "confidence": 0.9636
+        },
+        {
+          "text": "=",
+          "confidence": 0.6017
+        },
+        {
+          "text": "TP",
+          "confidence": 0.7341
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9518
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6664
+        },
+        {
+          "text": "==== Entry",
+          "confidence": 0.767
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9599
+        },
+        {
+          "text": "SL",
+          "confidence": 0.9563
+        },
+        {
+          "text": "Wag.",
+          "confidence": 0.6181
+        },
+        {
+          "text": "TP",
+          "confidence": 0.7618
+        },
+        {
+          "text": "--- SL",
+          "confidence": 0.6532
+        },
+        {
+          "text": "Bullish Symmetrical",
+          "confidence": 0.958
+        },
+        {
+          "text": "Bearish Symmetrical",
+          "confidence": 0.9618
+        },
+        {
+          "text": "Falling Wedge",
+          "confidence": 0.964
+        },
+        {
+          "text": "Triangle",
+          "confidence": 0.9697
+        },
+        {
+          "text": "Triangle",
+          "confidence": 0.9643
+        },
+        {
+          "text": "ig.laxon",
+          "confidence": 0.9071
+        }
+      ]
+    },
+    {
+      "seconds": 2.79,
+      "frame": "04-0002.79s.jpg",
+      "lines": [
+        {
+          "text": "Bullish",
+          "confidence": 0.9589
+        },
+        {
+          "text": "Bearish",
+          "confidence": 0.9654
+        },
+        {
+          "text": "Bullish",
+          "confidence": 0.965
+        },
+        {
+          "text": "Continuation",
+          "confidence": 0.9573
+        },
+        {
+          "text": "Continuation",
+          "confidence": 0.9677
+        },
+        {
+          "text": "Reversal",
+          "confidence": 0.9618
+        },
+        {
+          "text": "--- TP",
+          "confidence": 0.6238
+        },
+        {
+          "text": "-— Entry",
+          "confidence": 0.85
+        },
+        {
+          "text": "——",
+          "confidence": 0.6493
+        },
+        {
+          "text": "SL",
+          "confidence": 0.9619
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9656
+        },
+        {
+          "text": "SL",
+          "confidence": 0.9677
+        },
+        {
+          "text": "— Entry",
+          "confidence": 0.9185
+        },
+        {
+          "text": "-TP",
+          "confidence": 0.6635
+        },
+        {
+          "text": "SL",
+          "confidence": 0.7341
+        },
+        {
+          "text": "i",
+          "confidence": 0.7687
+        },
+        {
+          "text": "Ascending Triangle",
+          "confidence": 0.9652
+        },
+        {
+          "text": "Descending Triangle",
+          "confidence": 0.9672
+        },
+        {
+          "text": "Double Bottom",
+          "confidence": 0.9661
+        },
+        {
+          "text": "TP",
+          "confidence": 0.8982
+        },
+        {
+          "text": "|",
+          "confidence": 0.778
+        },
+        {
+          "text": "| i ----- Entry",
+          "confidence": 0.7771
+        },
+        {
+          "text": "|,",
+          "confidence": 0.6872
+        },
+        {
+          "text": "--TP",
+          "confidence": 0.5569
+        },
+        {
+          "text": "SL",
+          "confidence": 0.844
+        },
+        {
+          "text": "Bullish Wedge",
+          "confidence": 0.9618
+        },
+        {
+          "text": "Bearish Wedge",
+          "confidence": 0.9643
+        },
+        {
+          "text": "Triple Bottom",
+          "confidence": 0.9557
+        },
+        {
+          "text": "TP",
+          "confidence": 0.9343
+        },
+        {
+          "text": "SL",
+          "confidence": 0.6807
+        },
+        {
+          "text": "TP",
+          "confidence": 0.9581
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9695
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9693
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9694
+        },
+        {
+          "text": "—",
+          "confidence": 0.7565
+        },
+        {
+          "text": "SL",
+          "confidence": 0.9647
+        },
+        {
+          "text": "Tp",
+          "confidence": 0.654
+        },
+        {
+          "text": "Bullish Flag",
+          "confidence": 0.9645
+        },
+        {
+          "text": "Bearish Flag",
+          "confidence": 0.9629
+        },
+        {
+          "text": "Inverted H&S",
+          "confidence": 0.9679
+        },
+        {
+          "text": "TP",
+          "confidence": 0.8589
+        },
+        {
+          "text": "SL",
+          "confidence": 0.9636
+        },
+        {
+          "text": "=",
+          "confidence": 0.6017
+        },
+        {
+          "text": "TP",
+          "confidence": 0.7341
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9518
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6664
+        },
+        {
+          "text": "==== Entry",
+          "confidence": 0.767
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9599
+        },
+        {
+          "text": "SL",
+          "confidence": 0.9563
+        },
+        {
+          "text": "Wag.",
+          "confidence": 0.6181
+        },
+        {
+          "text": "TP",
+          "confidence": 0.7618
+        },
+        {
+          "text": "--- SL",
+          "confidence": 0.6532
+        },
+        {
+          "text": "Bullish Symmetrical",
+          "confidence": 0.9576
+        },
+        {
+          "text": "Bearish Symmetrical",
+          "confidence": 0.9618
+        },
+        {
+          "text": "Falling Wedge",
+          "confidence": 0.964
+        },
+        {
+          "text": "Triangle",
+          "confidence": 0.9697
+        },
+        {
+          "text": "Triangle",
+          "confidence": 0.9643
+        },
+        {
+          "text": "ig.laxon",
+          "confidence": 0.9071
+        }
+      ]
+    },
+    {
+      "seconds": 3.49,
+      "frame": "05-0003.49s.jpg",
+      "lines": [
+        {
+          "text": "Bullish",
+          "confidence": 0.9692
+        },
+        {
+          "text": "Bearish",
+          "confidence": 0.9663
+        },
+        {
+          "text": "Bullish",
+          "confidence": 0.9701
+        },
+        {
+          "text": "Continuation",
+          "confidence": 0.9582
+        },
+        {
+          "text": "Continuation",
+          "confidence": 0.958
+        },
+        {
+          "text": "Reversal",
+          "confidence": 0.9658
+        },
+        {
+          "text": "--- TP",
+          "confidence": 0.6676
+        },
+        {
+          "text": "-— Entry",
+          "confidence": 0.8676
+        },
+        {
+          "text": "——",
+          "confidence": 0.6493
+        },
+        {
+          "text": "SL",
+          "confidence": 0.9618
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9672
+        },
+        {
+          "text": "SL",
+          "confidence": 0.9673
+        },
+        {
+          "text": "— Entry",
+          "confidence": 0.9272
+        },
+        {
+          "text": "-TP",
+          "confidence": 0.6318
+        },
+        {
+          "text": "SL",
+          "confidence": 0.8511
+        },
+        {
+          "text": "i",
+          "confidence": 0.7561
+        },
+        {
+          "text": "Ascending Triangle",
+          "confidence": 0.9681
+        },
+        {
+          "text": "Descending Triangle",
+          "confidence": 0.9683
+        },
+        {
+          "text": "Double Bottom",
+          "confidence": 0.9676
+        },
+        {
+          "text": "TP",
+          "confidence": 0.8558
+        },
+        {
+          "text": "TP",
+          "confidence": 0.5759
+        },
+        {
+          "text": "| i Entry",
+          "confidence": 0.836
+        },
+        {
+          "text": "SL",
+          "confidence": 0.9613
+        },
+        {
+          "text": "|",
+          "confidence": 0.5564
+        },
+        {
+          "text": "---- SL",
+          "confidence": 0.6869
+        },
+        {
+          "text": "Bullish Wedge",
+          "confidence": 0.9654
+        },
+        {
+          "text": "Bearish Wedge",
+          "confidence": 0.9658
+        },
+        {
+          "text": "Triple Bottom",
+          "confidence": 0.9582
+        },
+        {
+          "text": "TP",
+          "confidence": 0.9513
+        },
+        {
+          "text": "SL",
+          "confidence": 0.6807
+        },
+        {
+          "text": "TP",
+          "confidence": 0.9577
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9693
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9694
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9695
+        },
+        {
+          "text": "—",
+          "confidence": 0.7092
+        },
+        {
+          "text": "SL",
+          "confidence": 0.9662
+        },
+        {
+          "text": "Bullish Flag",
+          "confidence": 0.9679
+        },
+        {
+          "text": "Bearish Flag",
+          "confidence": 0.9675
+        },
+        {
+          "text": "Inverted H&S",
+          "confidence": 0.9685
+        },
+        {
+          "text": "TP",
+          "confidence": 0.8954
+        },
+        {
+          "text": "SL",
+          "confidence": 0.9636
+        },
+        {
+          "text": "TP",
+          "confidence": 0.7341
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9591
+        },
+        {
+          "text": "\\",
+          "confidence": 0.8324
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9678
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9599
+        },
+        {
+          "text": "SL",
+          "confidence": 0.9613
+        },
+        {
+          "text": "TP",
+          "confidence": 0.8641
+        },
+        {
+          "text": "--- SL",
+          "confidence": 0.688
+        },
+        {
+          "text": "Bullish Symmetrical",
+          "confidence": 0.9622
+        },
+        {
+          "text": "Bearish Symmetrical",
+          "confidence": 0.9653
+        },
+        {
+          "text": "Falling Wedge",
+          "confidence": 0.9605
+        },
+        {
+          "text": "Triangle",
+          "confidence": 0.9693
+        },
+        {
+          "text": "Triangle",
+          "confidence": 0.9665
+        },
+        {
+          "text": "ig.laxon",
+          "confidence": 0.9122
+        }
+      ]
+    },
+    {
+      "seconds": 4.19,
+      "frame": "06-0004.19s.jpg",
+      "lines": [
+        {
+          "text": "Bullish",
+          "confidence": 0.9694
+        },
+        {
+          "text": "Bearish",
+          "confidence": 0.9676
+        },
+        {
+          "text": "Bullish",
+          "confidence": 0.9696
+        },
+        {
+          "text": "Continuation",
+          "confidence": 0.9602
+        },
+        {
+          "text": "Continuation",
+          "confidence": 0.9653
+        },
+        {
+          "text": "Reversal",
+          "confidence": 0.9603
+        },
+        {
+          "text": "--- TP",
+          "confidence": 0.6027
+        },
+        {
+          "text": "-— Entry",
+          "confidence": 0.8676
+        },
+        {
+          "text": "——",
+          "confidence": 0.6493
+        },
+        {
+          "text": "SL",
+          "confidence": 0.9592
+        },
+        {
+          "text": "=.",
+          "confidence": 0.8658
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9672
+        },
+        {
+          "text": "SL",
+          "confidence": 0.9686
+        },
+        {
+          "text": "— Entry",
+          "confidence": 0.9217
+        },
+        {
+          "text": "-TP",
+          "confidence": 0.6318
+        },
+        {
+          "text": "SL",
+          "confidence": 0.8511
+        },
+        {
+          "text": "i",
+          "confidence": 0.7561
+        },
+        {
+          "text": "Ascending Triangle",
+          "confidence": 0.9681
+        },
+        {
+          "text": "Descending Triangle",
+          "confidence": 0.9667
+        },
+        {
+          "text": "Double Bottom",
+          "confidence": 0.9631
+        },
+        {
+          "text": "TP",
+          "confidence": 0.8904
+        },
+        {
+          "text": "$1",
+          "confidence": 0.5945
+        },
+        {
+          "text": "| i Entry",
+          "confidence": 0.7931
+        },
+        {
+          "text": "entry",
+          "confidence": 0.6574
+        },
+        {
+          "text": "SL",
+          "confidence": 0.9618
+        },
+        {
+          "text": "|",
+          "confidence": 0.606
+        },
+        {
+          "text": "---- SL",
+          "confidence": 0.6681
+        },
+        {
+          "text": "Bullish Wedge",
+          "confidence": 0.9584
+        },
+        {
+          "text": "Bearish Wedge",
+          "confidence": 0.9658
+        },
+        {
+          "text": "Triple Bottom",
+          "confidence": 0.9582
+        },
+        {
+          "text": "TP",
+          "confidence": 0.9513
+        },
+        {
+          "text": "SL",
+          "confidence": 0.6807
+        },
+        {
+          "text": "TP",
+          "confidence": 0.9507
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9694
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9694
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9695
+        },
+        {
+          "text": "—",
+          "confidence": 0.7092
+        },
+        {
+          "text": "SL",
+          "confidence": 0.9661
+        },
+        {
+          "text": "Bullish Flag",
+          "confidence": 0.9659
+        },
+        {
+          "text": "Bearish Flag",
+          "confidence": 0.9675
+        },
+        {
+          "text": "Inverted H&S",
+          "confidence": 0.9684
+        },
+        {
+          "text": "TP",
+          "confidence": 0.8954
+        },
+        {
+          "text": "SL",
+          "confidence": 0.9601
+        },
+        {
+          "text": "TP",
+          "confidence": 0.7341
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9636
+        },
+        {
+          "text": "\\",
+          "confidence": 0.8327
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9692
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9681
+        },
+        {
+          "text": "SL",
+          "confidence": 0.9613
+        },
+        {
+          "text": "TP",
+          "confidence": 0.8461
+        },
+        {
+          "text": "--- SL",
+          "confidence": 0.688
+        },
+        {
+          "text": "Bullish Symmetrical",
+          "confidence": 0.9558
+        },
+        {
+          "text": "Bearish Symmetrical",
+          "confidence": 0.9639
+        },
+        {
+          "text": "Falling Wedge",
+          "confidence": 0.9579
+        },
+        {
+          "text": "Triangle",
+          "confidence": 0.969
+        },
+        {
+          "text": "Triangle",
+          "confidence": 0.967
+        },
+        {
+          "text": "ig.laxon",
+          "confidence": 0.9076
+        }
+      ]
+    },
+    {
+      "seconds": 4.88,
+      "frame": "07-0004.88s.jpg",
+      "lines": [
+        {
+          "text": "Bullish",
+          "confidence": 0.9694
+        },
+        {
+          "text": "Bearish",
+          "confidence": 0.9676
+        },
+        {
+          "text": "Bullish",
+          "confidence": 0.9696
+        },
+        {
+          "text": "Continuation",
+          "confidence": 0.9602
+        },
+        {
+          "text": "Continuation",
+          "confidence": 0.9653
+        },
+        {
+          "text": "Reversal",
+          "confidence": 0.9603
+        },
+        {
+          "text": "--- TP",
+          "confidence": 0.6027
+        },
+        {
+          "text": "-— Entry",
+          "confidence": 0.8676
+        },
+        {
+          "text": "——",
+          "confidence": 0.6493
+        },
+        {
+          "text": "SL",
+          "confidence": 0.9592
+        },
+        {
+          "text": "=.",
+          "confidence": 0.8658
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9664
+        },
+        {
+          "text": "SL",
+          "confidence": 0.9686
+        },
+        {
+          "text": "— Entry",
+          "confidence": 0.9217
+        },
+        {
+          "text": "-TP",
+          "confidence": 0.6318
+        },
+        {
+          "text": "SL",
+          "confidence": 0.8511
+        },
+        {
+          "text": "i",
+          "confidence": 0.7561
+        },
+        {
+          "text": "Ascending Triangle",
+          "confidence": 0.9681
+        },
+        {
+          "text": "Descending Triangle",
+          "confidence": 0.9683
+        },
+        {
+          "text": "Double Bottom",
+          "confidence": 0.9631
+        },
+        {
+          "text": "TP",
+          "confidence": 0.8277
+        },
+        {
+          "text": "$1",
+          "confidence": 0.5945
+        },
+        {
+          "text": "| i Entry",
+          "confidence": 0.7931
+        },
+        {
+          "text": "entry",
+          "confidence": 0.6022
+        },
+        {
+          "text": "SL",
+          "confidence": 0.9617
+        },
+        {
+          "text": "|",
+          "confidence": 0.606
+        },
+        {
+          "text": "---- SL",
+          "confidence": 0.6681
+        },
+        {
+          "text": "Bullish Wedge",
+          "confidence": 0.9584
+        },
+        {
+          "text": "Bearish Wedge",
+          "confidence": 0.9658
+        },
+        {
+          "text": "Triple Bottom",
+          "confidence": 0.9582
+        },
+        {
+          "text": "TP",
+          "confidence": 0.9513
+        },
+        {
+          "text": "SL",
+          "confidence": 0.6807
+        },
+        {
+          "text": "TP",
+          "confidence": 0.9507
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9694
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9694
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9695
+        },
+        {
+          "text": "—",
+          "confidence": 0.6553
+        },
+        {
+          "text": "SL",
+          "confidence": 0.9661
+        },
+        {
+          "text": "Bullish Flag",
+          "confidence": 0.9659
+        },
+        {
+          "text": "Bearish Flag",
+          "confidence": 0.9675
+        },
+        {
+          "text": "Inverted H&S",
+          "confidence": 0.9684
+        },
+        {
+          "text": "TP",
+          "confidence": 0.8954
+        },
+        {
+          "text": "SL",
+          "confidence": 0.9601
+        },
+        {
+          "text": "TP",
+          "confidence": 0.7341
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9636
+        },
+        {
+          "text": "\\",
+          "confidence": 0.8327
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9692
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9681
+        },
+        {
+          "text": "SL",
+          "confidence": 0.9613
+        },
+        {
+          "text": "TP",
+          "confidence": 0.8461
+        },
+        {
+          "text": "--- SL",
+          "confidence": 0.688
+        },
+        {
+          "text": "Bullish Symmetrical",
+          "confidence": 0.9558
+        },
+        {
+          "text": "Bearish Symmetrical",
+          "confidence": 0.9605
+        },
+        {
+          "text": "Falling Wedge",
+          "confidence": 0.9579
+        },
+        {
+          "text": "Triangle",
+          "confidence": 0.969
+        },
+        {
+          "text": "Triangle",
+          "confidence": 0.967
+        },
+        {
+          "text": "ig.laxon",
+          "confidence": 0.9076
+        }
+      ]
+    }
+  ]
+}

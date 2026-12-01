@@ -1,0 +1,16 @@
+{
+  "status": "verified",
+  "reviewed_at": "2026-11-16T09:43:35.559256+08:00",
+  "scope": "Writeup fidelity to the available local video evidence; not strategy validation or integration approval.",
+  "video_sha256": "ba2597496d889aebbc0e86562997a590b26429cabb44d46b3c82fed999a19b0d",
+  "writeup_sha256": "c14cf8f092a05e943b959eb7b260a12127cb734e7c89b9f4328a8e96d43b8cc2",
+  "evidence": [
+    "video.mp4",
+    "transcript.txt",
+    "frames/index.json",
+    "frames/contact-sheet.jpg",
+    "video.description"
+  ],
+  "method": "Compared the source-specific writeup with the complete saved speech transcript/caption and directly inspected timestamped video frames. Machine transcription uncertainty and missing strategy rules remain explicit.",
+  "review_notes": "Recovered the visible 31,618.50 structure stop and 20.5-point distance; verified 12 MNQ × 20.5 × $2 = $492, correcting the earlier claim that the wider-stop arithmetic could not be checked."
+}

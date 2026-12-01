@@ -1,0 +1,279 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "AlgoVistra",
+          "confidence": 0.9081
+        },
+        {
+          "text": "A LEVEL CAN HOLD AND STILL BE WEAK",
+          "confidence": 0.8877
+        },
+        {
+          "text": "ILLUSTRATIVE - 15M",
+          "confidence": 0.94
+        }
+      ]
+    },
+    {
+      "seconds": 5.96,
+      "frame": "01-0005.96s.jpg",
+      "lines": [
+        {
+          "text": "PX AlgoVistra",
+          "confidence": 0.7461
+        },
+        {
+          "text": "OVERVIEW",
+          "confidence": 0.9528
+        },
+        {
+          "text": "CAN HOLD AND STILL BE WEAK",
+          "confidence": 0.9584
+        },
+        {
+          "text": "ILLUSTRATIVE - 15M",
+          "confidence": 0.9398
+        },
+        {
+          "text": "RESISTANCE",
+          "confidence": 0.964
+        },
+        {
+          "text": "|",
+          "confidence": 0.7327
+        },
+        {
+          "text": "WATCH THE REACTION",
+          "confidence": 0.9625
+        },
+        {
+          "text": "ILLUSTRATIVE DATA - EDUCATION ONLY - NOT FINANCIAL ADVICE",
+          "confidence": 0.9449
+        }
+      ]
+    },
+    {
+      "seconds": 11.92,
+      "frame": "02-0011.92s.jpg",
+      "lines": [
+        {
+          "text": "AlgoVistra",
+          "confidence": 0.9162
+        },
+        {
+          "text": "CAN HOLD AND STILL BE WEAK",
+          "confidence": 0.9615
+        },
+        {
+          "text": "SECOND REACTION",
+          "confidence": 0.9625
+        },
+        {
+          "text": "ILLUSTRATIVE - 15M",
+          "confidence": 0.9402
+        },
+        {
+          "text": "RESISTANCE",
+          "confidence": 0.9633
+        },
+        {
+          "text": "ILLUSTRATIVE DATA - EDUCATION ONLY - NOT FINANCIAL ADVICE",
+          "confidence": 0.9437
+        }
+      ]
+    },
+    {
+      "seconds": 17.88,
+      "frame": "03-0017.88s.jpg",
+      "lines": [
+        {
+          "text": "PS AlgoVistra",
+          "confidence": 0.8619
+        },
+        {
+          "text": "CAN HOLD AND STILL BE WEAK",
+          "confidence": 0.9609
+        },
+        {
+          "text": "THIRD REACTION",
+          "confidence": 0.9669
+        },
+        {
+          "text": "ILLUSTRATIVE - 15M",
+          "confidence": 0.9408
+        },
+        {
+          "text": "RESISTANCE",
+          "confidence": 0.9626
+        },
+        {
+          "text": "ILLUSTRATIVE DATA - EDUCATION ONLY - NOT FINANCIAL ADVICE",
+          "confidence": 0.9435
+        }
+      ]
+    },
+    {
+      "seconds": 23.84,
+      "frame": "04-0023.84s.jpg",
+      "lines": [
+        {
+          "text": "kK AlgoVistra",
+          "confidence": 0.7391
+        },
+        {
+          "text": "CAN HOLD AND STILL BE WEAK",
+          "confidence": 0.9623
+        },
+        {
+          "text": "STILL HOLDS",
+          "confidence": 0.9611
+        },
+        {
+          "text": "ILLUSTRATIVE - 15M",
+          "confidence": 0.9403
+        },
+        {
+          "text": "RESISTANCE",
+          "confidence": 0.9652
+        }
+      ]
+    },
+    {
+      "seconds": 29.8,
+      "frame": "05-0029.80s.jpg",
+      "lines": [
+        {
+          "text": "kK AlgoVistra",
+          "confidence": 0.7785
+        },
+        {
+          "text": "CAN HOLD AND STILL BE WEAK",
+          "confidence": 0.9614
+        },
+        {
+          "text": "PRESSURE BUILDS",
+          "confidence": 0.9539
+        },
+        {
+          "text": "ILLUSTRATIVE - 15M",
+          "confidence": 0.9405
+        },
+        {
+          "text": "RESISTANCE",
+          "confidence": 0.9651
+        },
+        {
+          "text": "ILLUSTRATIVE DATA - EDUCATION ONLY - NOT FINANCIAL ADVICE",
+          "confidence": 0.9276
+        }
+      ]
+    },
+    {
+      "seconds": 35.76,
+      "frame": "06-0035.76s.jpg",
+      "lines": [
+        {
+          "text": "K AlgoVistra",
+          "confidence": 0.7586
+        },
+        {
+          "text": "LOSING STRENGTH",
+          "confidence": 0.968
+        },
+        {
+          "text": "CAN HOLD AND STILL BE WEAK",
+          "confidence": 0.9592
+        },
+        {
+          "text": "ILLUSTRATIVE - 15M",
+          "confidence": 0.9419
+        },
+        {
+          "text": "RESISTANCE",
+          "confidence": 0.962
+        },
+        {
+          "text": "WHILE LOSING STRENGTH",
+          "confidence": 0.9618
+        },
+        {
+          "text": "ILLUSTRATIVE DATA - EDUCATION ONLY - NOT FINANCIAL ADVICE",
+          "confidence": 0.9437
+        }
+      ]
+    },
+    {
+      "seconds": 41.72,
+      "frame": "07-0041.72s.jpg",
+      "lines": [
+        {
+          "text": "K AlgoVistra",
+          "confidence": 0.7733
+        },
+        {
+          "text": "NEXT TEST",
+          "confidence": 0.9636
+        },
+        {
+          "text": "CAN HOLD AND STILL BE WEAK",
+          "confidence": 0.9606
+        },
+        {
+          "text": "ILLUSTRATIVE - 15M",
+          "confidence": 0.9411
+        },
+        {
+          "text": "NEXT TEST = MORE DANGEROUS",
+          "confidence": 0.9611
+        },
+        {
+          "text": "RESISTANCE",
+          "confidence": 0.9627
+        },
+        {
+          "text": "ILLUSTRATIVE DATA - EDUCATION ONLY - NOT FINANCIAL ADVICE",
+          "confidence": 0.9447
+        }
+      ]
+    },
+    {
+      "seconds": 47.68,
+      "frame": "08-0047.68s.jpg",
+      "lines": [
+        {
+          "text": "AlgoVistra",
+          "confidence": 0.9174
+        },
+        {
+          "text": "CAN HOLD AND STILL BE WEAK",
+          "confidence": 0.9605
+        },
+        {
+          "text": "NEXT TEST",
+          "confidence": 0.9627
+        },
+        {
+          "text": "ILLUSTRATIVE - 15M",
+          "confidence": 0.9412
+        },
+        {
+          "text": "RESISTANCE",
+          "confidence": 0.9633
+        },
+        {
+          "text": "1",
+          "confidence": 0.633
+        },
+        {
+          "text": "ILLUSTRATIVE DATA - EDUCATION ONLY - NOT FINANCIAL ADVICE",
+          "confidence": 0.9453
+        }
+      ]
+    }
+  ]
+}

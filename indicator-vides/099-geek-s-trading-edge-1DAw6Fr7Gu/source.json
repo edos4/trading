@@ -1,0 +1,24 @@
+{
+  "index": 99,
+  "creator": "Geek's Trading Edge",
+  "url": "https://www.facebook.com/share/r/1DAw6Fr7Gu/",
+  "group": "8:45 AM (12)",
+  "directory": "099-geek-s-trading-edge-1DAw6Fr7Gu",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:05:01.522079+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 2219258,
+    "sha256": "8bf41d9d596c5f426cd3655be24ab3a2e8037078837037d33f3158de290fa1ca",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:05:34.787166+00:00"
+  },
+  "title": "5.6K views · 116 reactions | ORDER FLOW AND DIRECTIONAL BIAS EXPLAINED IN 30 SECONDS BY MILLIONAIRE TRADER Market Mechanics playlist 🔗 in bio | Geek's Trading Edge",
+  "video_id": "1078140155036431",
+  "duration": 31.138,
+  "resolved_url": "https://m.facebook.com/watch/?v=1078140155036431&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.261525+00:00",
+  "review_method": "manual synthesis of complete short transcript, saved caption, and timestamped recognized chart text"
+}

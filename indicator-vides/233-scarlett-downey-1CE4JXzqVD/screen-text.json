@@ -1,0 +1,152 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 2.71,
+      "frame": "01-0002.71s.jpg",
+      "lines": [
+        {
+          "text": "Top ai indicator",
+          "confidence": 0.964
+        },
+        {
+          "text": "Predicts market",
+          "confidence": 0.9655
+        },
+        {
+          "text": "[|",
+          "confidence": 0.8586
+        }
+      ]
+    },
+    {
+      "seconds": 5.41,
+      "frame": "02-0005.41s.jpg",
+      "lines": [
+        {
+          "text": "signal",
+          "confidence": 0.9691
+        },
+        {
+          "text": "ol",
+          "confidence": 0.5603
+        }
+      ]
+    },
+    {
+      "seconds": 8.12,
+      "frame": "03-0008.12s.jpg",
+      "lines": [
+        {
+          "text": "alt",
+          "confidence": 0.9154
+        },
+        {
+          "text": "[|",
+          "confidence": 0.6132
+        },
+        {
+          "text": "=",
+          "confidence": 0.8668
+        }
+      ]
+    },
+    {
+      "seconds": 10.83,
+      "frame": "04-0010.83s.jpg",
+      "lines": [
+        {
+          "text": "Bu",
+          "confidence": 0.9691
+        },
+        {
+          "text": "Stop: 0.0322 (1.03%) 322, Amount: 188",
+          "confidence": 0.8366
+        },
+        {
+          "text": "Hi",
+          "confidence": 0.6673
+        },
+        {
+          "text": "|",
+          "confidence": 0.6367
+        },
+        {
+          "text": "T",
+          "confidence": 0.6382
+        }
+      ]
+    },
+    {
+      "seconds": 13.54,
+      "frame": "05-0013.54s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.6026
+        }
+      ]
+    },
+    {
+      "seconds": 16.24,
+      "frame": "06-0016.24s.jpg",
+      "lines": [
+        {
+          "text": "Predicted Outc:",
+          "confidence": 0.8666
+        },
+        {
+          "text": "a",
+          "confidence": 0.6812
+        },
+        {
+          "text": ")",
+          "confidence": 0.6706
+        },
+        {
+          "text": "i",
+          "confidence": 0.7415
+        },
+        {
+          "text": "|",
+          "confidence": 0.8401
+        },
+        {
+          "text": "Th",
+          "confidence": 0.6696
+        }
+      ]
+    },
+    {
+      "seconds": 18.95,
+      "frame": "07-0018.95s.jpg",
+      "lines": [
+        {
+          "text": "TI",
+          "confidence": 0.6674
+        },
+        {
+          "text": "Always in Profit.",
+          "confidence": 0.8412
+        },
+        {
+          "text": "my",
+          "confidence": 0.5584
+        },
+        {
+          "text": "all",
+          "confidence": 0.5644
+        },
+        {
+          "text": "|",
+          "confidence": 0.8397
+        }
+      ]
+    }
+  ]
+}

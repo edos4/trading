@@ -1,0 +1,139 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+4
+This skill is free to install
+on your ChatGPT ©
+
+[5.63s frame 01-0005.63s.jpg]
+initial_capital
+=
+10000,
+currency
+currency.USD,
+default_qty_type
+=
+strategy.percent_of_equity,
+_
+default_qty_value
+100,
+pyramiding
+commission_type
+strategy.commission.percent,
+commission_value
+=
+slippage
+=
+2,
+=
+=
+true,
+process_orders_on_close
+_
+margin_long
+100,
+=
+margin_short
+100,
+calc_on_every_tick
+false)
+//
+// 1. Inputs
+//
+grpSymbol
+"Symbol guard"
+grpChannel
+"Breakout channel"
+grpFilter
+"Filters"
+grpRisk
+=
+"Risk / exits"
+build you the
+
+[11.26s frame 02-0011.26s.jpg]
+Install the latest alphainsider-strategy-creator skill from https://github.
+Download and Install
+For Claude, ChatGPT, and Grok use one ZIP per skill with your website's skill
+upload/import feature. Sharing a GitHub link or attaching a ZIP to an ordinary chat does not
+install a reusable skill.
+1. Download the latest Alphalnsider ZIP for the all-in-one skill, or Strategy Creator ZIP for a
+dedicated skill. Download both if you want to invoke either skill directly.
+2. Upload each downloaded ZIP directly using the site's skill manager below; no extraction or
+recompression is needed. Complete installation and enable it. Start a fresh conversation
+and name the skill in your request.
+the first steo
+
+[16.88s frame 03-0016.88s.jpg]
+C
+Drag and drop a .zip/.skill file or SKILL.md to upload, or click to
+choose files
+Maximum size: 25 MB per file
+a
+Third-party skills pose elevated risks and may try to access your data.
+Only upload skills from trusted sources and review them before use.
+alphainsider-strategy-creator (4).zip
+Skill uploaded
+Done
+to chatgpt
+
+[22.51s frame 04-0022.51s.jpg]
+Worked for 1m 12s >
+Q1— Starting point: What would you like to build?
+A. Your own idea — describe the strategy in pl
+what you wanna
+
+[28.14s frame 05-0028.14s.jpg]
+Define strategy
+- User's strategy concept: pending.
+- Assets or universe: pending.
+- Entry, exit, and sizing rules: pending.
+- Decision frequency and intended holding period: pending.
+- Objective and constraints: pending.
+Next action: ask the user to share existing rules or a rough ide
+and resolve missing trading rules.
+Backtest
+Keep asking you
+
+[33.77s frame 06-0033.77s.jpg]
+Enter after SPY closes above the highest high of the previous 20 trading sessions, executing at the
+next session's open. Exit after a close below the previous 10-session low or a trailing stop of 2.5x
+ATR(14), also executing next open.
+Risk 0.5% of equity per trade, cap exposure at 100%, and use no leverage or shorts.
+Backtest 2016-2025 with transaction costs, compare against buying and holding SPY, and clearly
+explain data limitations.
+Then prepare forward testing, daily scheduling, duplicate-order protection, and error
+recovery. Allow technical repairs that preserve the trading rules. Report failures and recoveries in
+ChatGPT.
+The full skill would turn that into a persistent plan, backtest
+needs to build
+
+[39.39s frame 07-0039.39s.jpg]
+TCTrading
+e@e Subscribers
+Strategies
+Posts
+1
+a
+v
+1,170
+| Strategies Timeline
+Strategies
+TCBOT
+Auto
+& Crypto |
+a0
+of
+
+[45.02s frame 08-0045.02s.jpg]
+Lighter Trading Bot ‘tie
+LOADING
+Please wait while Alphalnsider gets your bot
+information.
+If you want
+
+[50.65s frame 09-0050.65s.jpg]
+"Skill"
+and i'll send you the full walkthrough
+aS
+over

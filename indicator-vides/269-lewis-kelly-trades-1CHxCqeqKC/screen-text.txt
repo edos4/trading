@@ -1,0 +1,54 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+stop trading
+
+[3.37s frame 01-0003.37s.jpg]
+—
+inside of a
+price range
+
+[6.73s frame 02-0006.73s.jpg]
+Cow
+—
+price dips toa
+\
+A
+
+[10.10s frame 03-0010.10s.jpg]
+lo
+—
+Short
+and you short
+
+[13.47s frame 04-0013.47s.jpg]
+—
+wl “a,
+a minor r dip
+M
+the rang)
+Hi ;
+Real
+not your real swing
+J
+
+[16.84s frame 05-0016.84s.jpg]
+You Shor”
+\
+f
+al
+=
+|
+you just shorted
+
+[20.20s frame 06-0020.20s.jpg]
+Swing high
+Guing high i “a,
+jh |
+Swi
+E xte
+low
+and ignore the rest
+
+[23.57s frame 07-0023.57s.jpg]
+the trend

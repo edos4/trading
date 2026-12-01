@@ -1,0 +1,172 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 3.68,
+      "frame": "01-0003.68s.jpg",
+      "lines": [
+        {
+          "text": "=",
+          "confidence": 0.5621
+        },
+        {
+          "text": "=?",
+          "confidence": 0.5505
+        }
+      ]
+    },
+    {
+      "seconds": 7.37,
+      "frame": "02-0007.37s.jpg",
+      "lines": [
+        {
+          "text": "14888 -0.00004 (-0.00%)",
+          "confidence": 0.7793
+        },
+        {
+          "text": "{ )",
+          "confidence": 0.6641
+        },
+        {
+          "text": "y",
+          "confidence": 0.6202
+        },
+        {
+          "text": "trading",
+          "confidence": 0.7318
+        },
+        {
+          "text": "fix range",
+          "confidence": 0.9547
+        },
+        {
+          "text": "cog",
+          "confidence": 0.6319
+        },
+        {
+          "text": "\\",
+          "confidence": 0.9241
+        }
+      ]
+    },
+    {
+      "seconds": 11.05,
+      "frame": "03-0011.05s.jpg",
+      "lines": [
+        {
+          "text": "wait for breakdown",
+          "confidence": 0.9631
+        },
+        {
+          "text": "--",
+          "confidence": 0.6988
+        },
+        {
+          "text": "|",
+          "confidence": 0.5858
+        },
+        {
+          "text": "||",
+          "confidence": 0.7753
+        },
+        {
+          "text": "il",
+          "confidence": 0.5661
+        },
+        {
+          "text": "= =",
+          "confidence": 0.9313
+        },
+        {
+          "text": "|",
+          "confidence": 0.9381
+        }
+      ]
+    },
+    {
+      "seconds": 14.73,
+      "frame": "04-0014.73s.jpg",
+      "lines": [
+        {
+          "text": ">",
+          "confidence": 0.5819
+        }
+      ]
+    },
+    {
+      "seconds": 18.42,
+      "frame": "05-0018.42s.jpg",
+      "lines": [
+        {
+          "text": "\\",
+          "confidence": 0.8172
+        },
+        {
+          "text": "=",
+          "confidence": 0.8969
+        },
+        {
+          "text": "\\",
+          "confidence": 0.8763
+        }
+      ]
+    },
+    {
+      "seconds": 22.1,
+      "frame": "06-0022.10s.jpg",
+      "lines": [
+        {
+          "text": "=",
+          "confidence": 0.6863
+        },
+        {
+          "text": "i",
+          "confidence": 0.7384
+        },
+        {
+          "text": "full target",
+          "confidence": 0.9612
+        }
+      ]
+    },
+    {
+      "seconds": 25.78,
+      "frame": "07-0025.78s.jpg",
+      "lines": [
+        {
+          "text": "—",
+          "confidence": 0.7212
+        },
+        {
+          "text": "i",
+          "confidence": 0.6659
+        },
+        {
+          "text": "|",
+          "confidence": 0.9306
+        },
+        {
+          "text": "a",
+          "confidence": 0.5654
+        },
+        {
+          "text": "FOREF GOLD",
+          "confidence": 0.7401
+        },
+        {
+          "text": "full target",
+          "confidence": 0.9591
+        },
+        {
+          "text": "Br",
+          "confidence": 0.6645
+        }
+      ]
+    }
+  ]
+}

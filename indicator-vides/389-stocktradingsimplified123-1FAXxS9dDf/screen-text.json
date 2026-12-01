@@ -1,0 +1,193 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "CHoCH TRADING STRATEGY",
+          "confidence": 0.941
+        },
+        {
+          "text": "CHoCH Bearish Reversal",
+          "confidence": 0.9328
+        },
+        {
+          "text": "Trading Strategy",
+          "confidence": 0.9626
+        }
+      ]
+    },
+    {
+      "seconds": 3.63,
+      "frame": "01-0003.63s.jpg",
+      "lines": [
+        {
+          "text": "CHoCH TRADING STRATEGY",
+          "confidence": 0.9419
+        },
+        {
+          "text": "CHoCH Bearish Reversal",
+          "confidence": 0.9348
+        },
+        {
+          "text": "Trading Strategy",
+          "confidence": 0.9633
+        }
+      ]
+    },
+    {
+      "seconds": 7.25,
+      "frame": "02-0007.25s.jpg",
+      "lines": [
+        {
+          "text": "CHoCH TRADING STRATEGY",
+          "confidence": 0.9436
+        },
+        {
+          "text": "CHoCH Bearish Reversal",
+          "confidence": 0.9321
+        },
+        {
+          "text": "Trading Strategy",
+          "confidence": 0.9638
+        },
+        {
+          "text": "i",
+          "confidence": 0.6619
+        }
+      ]
+    },
+    {
+      "seconds": 10.88,
+      "frame": "03-0010.88s.jpg",
+      "lines": [
+        {
+          "text": "CHoCH TRADING STRATEGY",
+          "confidence": 0.9441
+        },
+        {
+          "text": "CHoCH Bearish Reversal",
+          "confidence": 0.9366
+        },
+        {
+          "text": "Trading Strategy",
+          "confidence": 0.9676
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.8051
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9384
+        }
+      ]
+    },
+    {
+      "seconds": 14.5,
+      "frame": "04-0014.50s.jpg",
+      "lines": [
+        {
+          "text": "CHoCH TRADING STRATEGY",
+          "confidence": 0.9473
+        },
+        {
+          "text": "CHoCH Bearish Reversal",
+          "confidence": 0.9294
+        },
+        {
+          "text": "Trading Strategy",
+          "confidence": 0.9626
+        }
+      ]
+    },
+    {
+      "seconds": 18.13,
+      "frame": "05-0018.13s.jpg",
+      "lines": [
+        {
+          "text": "CHoCH TRADING STRATEGY",
+          "confidence": 0.9453
+        },
+        {
+          "text": "CHoCH Bearish Reversal",
+          "confidence": 0.9322
+        },
+        {
+          "text": "Trading Strategy",
+          "confidence": 0.962
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.8946
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9291
+        },
+        {
+          "text": "FVG",
+          "confidence": 0.9048
+        },
+        {
+          "text": "CHoCH",
+          "confidence": 0.9211
+        },
+        {
+          "text": "1:3 TAR",
+          "confidence": 0.9682
+        }
+      ]
+    },
+    {
+      "seconds": 21.76,
+      "frame": "06-0021.76s.jpg",
+      "lines": [
+        {
+          "text": "CHoCH TRADING STRATEGY",
+          "confidence": 0.9457
+        },
+        {
+          "text": "CHoCH Bearish Reversal",
+          "confidence": 0.9217
+        },
+        {
+          "text": "Trading Strategy",
+          "confidence": 0.9628
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.923
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9205
+        },
+        {
+          "text": "A",
+          "confidence": 0.559
+        },
+        {
+          "text": "CHoCH",
+          "confidence": 0.9289
+        }
+      ]
+    },
+    {
+      "seconds": 25.38,
+      "frame": "07-0025.38s.jpg",
+      "lines": [
+        {
+          "text": "CHoCH TRADING STRATEG",
+          "confidence": 0.9145
+        },
+        {
+          "text": "@ TARGET ACHIEVED",
+          "confidence": 0.924
+        }
+      ]
+    }
+  ]
+}

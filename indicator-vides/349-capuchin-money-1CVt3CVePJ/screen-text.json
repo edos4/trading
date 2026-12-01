@@ -1,0 +1,265 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "3 ENTRY CHECKS",
+          "confidence": 0.9519
+        },
+        {
+          "text": "PULLBACK",
+          "confidence": 0.9192
+        },
+        {
+          "text": "FOLLOW TREND",
+          "confidence": 0.9642
+        },
+        {
+          "text": "NO SETUP = NO TRABE",
+          "confidence": 0.8532
+        },
+        {
+          "text": "if ii",
+          "confidence": 0.6746
+        },
+        {
+          "text": "\\ |",
+          "confidence": 0.8332
+        },
+        {
+          "text": "|",
+          "confidence": 0.6181
+        },
+        {
+          "text": "OO",
+          "confidence": 0.8865
+        },
+        {
+          "text": "=",
+          "confidence": 0.667
+        },
+        {
+          "text": "Educational only Not financial advice",
+          "confidence": 0.9627
+        }
+      ]
+    },
+    {
+      "seconds": 2.35,
+      "frame": "01-0002.35s.jpg",
+      "lines": [
+        {
+          "text": "3 ENTRY CHECKS",
+          "confidence": 0.9494
+        },
+        {
+          "text": "PULLBACK",
+          "confidence": 0.9077
+        },
+        {
+          "text": "FOLLOW TREND",
+          "confidence": 0.9615
+        },
+        {
+          "text": "| |",
+          "confidence": 0.6875
+        }
+      ]
+    },
+    {
+      "seconds": 4.7,
+      "frame": "02-0004.70s.jpg",
+      "lines": [
+        {
+          "text": "3 ENTRY CHECKS",
+          "confidence": 0.9519
+        },
+        {
+          "text": "PULLBACK",
+          "confidence": 0.9077
+        },
+        {
+          "text": "FOLLOW TREND",
+          "confidence": 0.9636
+        },
+        {
+          "text": "FOR A SETUP",
+          "confidence": 0.9486
+        },
+        {
+          "text": "\"",
+          "confidence": 0.7953
+        },
+        {
+          "text": "|",
+          "confidence": 0.5932
+        },
+        {
+          "text": "—",
+          "confidence": 0.8187
+        }
+      ]
+    },
+    {
+      "seconds": 7.05,
+      "frame": "03-0007.05s.jpg",
+      "lines": [
+        {
+          "text": "3 ENTRY CHECKS",
+          "confidence": 0.9579
+        },
+        {
+          "text": "BUT NO SETUP.",
+          "confidence": 0.9554
+        }
+      ]
+    },
+    {
+      "seconds": 9.4,
+      "frame": "04-0009.40s.jpg",
+      "lines": [
+        {
+          "text": "3 ENTRY CHECKS",
+          "confidence": 0.9543
+        },
+        {
+          "text": "PULLBACK",
+          "confidence": 0.9142
+        },
+        {
+          "text": "FOLLOW TREND",
+          "confidence": 0.9636
+        },
+        {
+          "text": "T",
+          "confidence": 0.8538
+        },
+        {
+          "text": "2",
+          "confidence": 0.9646
+        },
+        {
+          "text": "|",
+          "confidence": 0.9377
+        },
+        {
+          "text": "itl",
+          "confidence": 0.5988
+        }
+      ]
+    },
+    {
+      "seconds": 11.75,
+      "frame": "05-0011.75s.jpg",
+      "lines": [
+        {
+          "text": "3 ENTRY CHECKS",
+          "confidence": 0.9508
+        },
+        {
+          "text": "PULLBACK",
+          "confidence": 0.9107
+        },
+        {
+          "text": "FOLLOW TREND",
+          "confidence": 0.9581
+        },
+        {
+          "text": "\\",
+          "confidence": 0.5533
+        },
+        {
+          "text": "Educational only. Not financial advice",
+          "confidence": 0.9606
+        }
+      ]
+    },
+    {
+      "seconds": 14.1,
+      "frame": "06-0014.10s.jpg",
+      "lines": [
+        {
+          "text": "3 ENTRY CHECKS",
+          "confidence": 0.9508
+        },
+        {
+          "text": "PULLBACK",
+          "confidence": 0.9249
+        },
+        {
+          "text": "FOLLOW TREND",
+          "confidence": 0.9654
+        },
+        {
+          "text": "CHECKLIST",
+          "confidence": 0.9633
+        },
+        {
+          "text": "- BEARISH HOHENTUM",
+          "confidence": 0.814
+        },
+        {
+          "text": "- PULLBACK TO S/R",
+          "confidence": 0.9359
+        },
+        {
+          "text": "- 123 BEAT",
+          "confidence": 0.9468
+        },
+        {
+          "text": "OO",
+          "confidence": 0.8529
+        },
+        {
+          "text": "Educational only. Not financial advice",
+          "confidence": 0.9586
+        }
+      ]
+    },
+    {
+      "seconds": 16.45,
+      "frame": "07-0016.45s.jpg",
+      "lines": [
+        {
+          "text": "3 ENTRY CHECKS",
+          "confidence": 0.9521
+        },
+        {
+          "text": "PULLBACK",
+          "confidence": 0.9162
+        },
+        {
+          "text": "FOLLOW TREND",
+          "confidence": 0.9627
+        },
+        {
+          "text": "NO SETUP = NO TRABE",
+          "confidence": 0.8606
+        },
+        {
+          "text": "|",
+          "confidence": 0.5761
+        },
+        {
+          "text": "\\",
+          "confidence": 0.8337
+        },
+        {
+          "text": "i",
+          "confidence": 0.6696
+        },
+        {
+          "text": "OO",
+          "confidence": 0.8845
+        },
+        {
+          "text": "Educational only Not financial advice",
+          "confidence": 0.9623
+        }
+      ]
+    }
+  ]
+}

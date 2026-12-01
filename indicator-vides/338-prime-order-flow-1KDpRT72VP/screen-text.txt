@@ -1,0 +1,200 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+PATTERNS
+Second Top
+—Neck Line
+in,
+Double Top
+he
+Neck Line
+=
+1
+First Bottom:
+!
+Second Bottom
+Double Bottom
+|
+‘wh
+!
+Triple Top
+First Bottom
+Third Bottom
+Triple Bottom
+Second Bottom
+‘IMPERIAL |
+
+[0.70s frame 01-0000.70s.jpg]
+PATTERNS
+First Top
+Second Top
+—Neck Line
+in,
+Double Top
+he
+Neck Line
+=
+1
+First Bottom:
+!
+Second Bottom
+Double Bottom
+|
+‘wh
+!
+Triple Top
+First Bottom
+Third Bottom
+Triple Bottom
+Second Bottom
+‘IMPERIAL |
+
+[1.40s frame 02-0001.40s.jpg]
+PATTERNS
+First Top
+Second Top
+—Neck Line
+in,
+Double Top
+he
+Neck Line
+=
+1
+First Bottom:
+!
+Second Bottom
+Double Bottom
+|
+‘wh
+!
+Triple Top
+First Bottom
+Third Bottom
+Triple Bottom
+Second Bottom
+‘IMPERIAL |
+
+[2.09s frame 03-0002.09s.jpg]
+PATTERNS
+First Top
+Second Top
+—Neck Line
+in,
+Double Top
+he
+Neck Line
+=
+1
+First Bottom:
+!
+Second Bottom
+Double Bottom
+|
+‘wh
+!
+Triple Top
+First Bottom
+Third Bottom
+Triple Bottom
+Second Bottom
+‘IMPERIAL |
+
+[2.79s frame 04-0002.79s.jpg]
+PATTERNS
+First Top
+Second Top
+—Neck Line
+in,
+Double Top
+he
+Neck Line
+=
+1
+First Bottom:
+!
+Second Bottom
+Double Bottom
+|
+‘wh
+!
+Triple Top
+First Bottom
+Third Bottom
+Triple Bottom
+Second Bottom
+‘IMPERIAL |
+
+[3.49s frame 05-0003.49s.jpg]
+PATTERNS
+First Top
+Second Top
+—Neck Line
+in,
+Double Top
+he
+Neck Line
+=
+1
+First Bottom:
+!
+Second Bottom
+Double Bottom
+|
+‘wh
+!
+Triple Top
+First Bottom
+Third Bottom
+Triple Bottom
+Second Bottom
+‘IMPERIAL |
+
+[4.19s frame 06-0004.19s.jpg]
+PATTERNS
+First Top
+Second Top
+—Neck Line
+in,
+Double Top
+he
+Neck Line
+=
+1
+First Bottom:
+!
+Second Bottom
+Double Bottom
+|
+‘wh
+!
+Triple Top
+First Bottom
+Third Bottom
+Triple Bottom
+Second Bottom
+‘IMPERIAL |
+
+[4.88s frame 07-0004.88s.jpg]
+PATTERNS
+First Top
+Second Top
+—Neck Line
+in,
+Double Top
+he
+Neck Line
+=
+1
+First Bottom:
+!
+Second Bottom
+Double Bottom
+|
+‘wh
+!
+Triple Top
+First Bottom
+Third Bottom
+Triple Bottom
+Second Bottom
+‘IMPERIAL |

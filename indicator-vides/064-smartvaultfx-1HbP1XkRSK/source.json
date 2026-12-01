@@ -1,0 +1,24 @@
+{
+  "index": 64,
+  "creator": "Smartvaultfx",
+  "url": "https://www.facebook.com/share/r/1HbP1XkRSK/",
+  "group": "8:42 AM (9)",
+  "directory": "064-smartvaultfx-1HbP1XkRSK",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:00:22.567729+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 969984,
+    "sha256": "64147331ba5a4d43fdb24ef740b1c7f6c83644a046f71b2c9c9037102e19c8a6",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:00:27.761395+00:00"
+  },
+  "title": "ssstik.io @smartvaultfx 1791965214337",
+  "video_id": "2446284962562697",
+  "duration": 46.833,
+  "resolved_url": "https://m.facebook.com/watch/?v=2446284962562697&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.250113+00:00",
+  "review_method": "manual synthesis of the complete machine transcript and direct inspection of all timestamped chart samples"
+}

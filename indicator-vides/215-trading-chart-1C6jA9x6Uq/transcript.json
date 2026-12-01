@@ -1,0 +1,73 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:23:44.697452+00:00",
+  "language": "en",
+  "language_probability": 0.9959214925765991,
+  "duration": 38.0110625,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.0,
+      "text": "If you want to become better at scalping, here's the indicator you definitely don't want to miss.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.19
+    },
+    {
+      "start": 6.0,
+      "end": 9.0,
+      "text": "This script is called the Trade IQ Toolkit.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.19
+    },
+    {
+      "start": 9.0,
+      "end": 15.0,
+      "text": "Once applied to the chart, access its settings and enable one-hour supply and demand levels.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.19
+    },
+    {
+      "start": 15.0,
+      "end": 18.0,
+      "text": "Signals with a filter and a trend dashboard.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.19
+    },
+    {
+      "start": 18.0,
+      "end": 21.0,
+      "text": "For a long trade, three confluences must be met.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.19
+    },
+    {
+      "start": 21.0,
+      "end": 24.0,
+      "text": "First, the price must retest the demand level.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.19
+    },
+    {
+      "start": 24.0,
+      "end": 29.0,
+      "text": "Second, market momentum must be positive in all time frames.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.19
+    },
+    {
+      "start": 29.0,
+      "end": 34.36,
+      "text": "Third, the indicator must give a buy alert, set the stop loss at the recommended price",
+      "avg_logprob": -0.236,
+      "no_speech_prob": 0.026
+    },
+    {
+      "start": 34.36,
+      "end": 37.88,
+      "text": "and once the first TP is hit, adjust it to the entry price.",
+      "avg_logprob": -0.236,
+      "no_speech_prob": 0.026
+    }
+  ]
+}

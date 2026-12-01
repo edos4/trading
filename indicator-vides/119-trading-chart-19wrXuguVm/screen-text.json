@@ -1,0 +1,177 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Stop: 0.090 (0.06",
+          "confidence": 0.9618
+        },
+        {
+          "text": "») 9.0, Amount: 750",
+          "confidence": 0.9311
+        },
+        {
+          "text": "Sell",
+          "confidence": 0.9623
+        },
+        {
+          "text": "ts",
+          "confidence": 0.5863
+        },
+        {
+          "text": "Closed P&L: 0.558, Qty: 2777",
+          "confidence": 0.9659
+        },
+        {
+          "text": "Risk/Reward Ratio: 6",
+          "confidence": 0.9457
+        },
+        {
+          "text": "TRADING",
+          "confidence": 0.959
+        },
+        {
+          "text": "TAGLINE HERE",
+          "confidence": 0.9024
+        },
+        {
+          "text": "I",
+          "confidence": 0.5628
+        },
+        {
+          "text": "Target: 0.558 (0.38%) 55.8, Amount: 2550",
+          "confidence": 0.963
+        }
+      ]
+    },
+    {
+      "seconds": 4.07,
+      "frame": "01-0004.07s.jpg",
+      "lines": [
+        {
+          "text": "TAGLINE HERE",
+          "confidence": 0.9257
+        }
+      ]
+    },
+    {
+      "seconds": 8.14,
+      "frame": "02-0008.14s.jpg",
+      "lines": [
+        {
+          "text": "TRADING",
+          "confidence": 0.9416
+        },
+        {
+          "text": "TAGLINE HERE",
+          "confidence": 0.8809
+        },
+        {
+          "text": "|",
+          "confidence": 0.6092
+        }
+      ]
+    },
+    {
+      "seconds": 12.21,
+      "frame": "03-0012.21s.jpg",
+      "lines": [
+        {
+          "text": "TRADING",
+          "confidence": 0.9649
+        },
+        {
+          "text": "TAGLINE HERE",
+          "confidence": 0.9339
+        },
+        {
+          "text": "W/o!",
+          "confidence": 0.5605
+        },
+        {
+          "text": "4, OSE",
+          "confidence": 0.8922
+        }
+      ]
+    },
+    {
+      "seconds": 16.28,
+      "frame": "04-0016.28s.jpg",
+      "lines": [
+        {
+          "text": "TRADING",
+          "confidence": 0.9447
+        },
+        {
+          "text": "TAGLINE HERE",
+          "confidence": 0.9275
+        }
+      ]
+    },
+    {
+      "seconds": 20.35,
+      "frame": "05-0020.35s.jpg",
+      "lines": [
+        {
+          "text": "if",
+          "confidence": 0.5503
+        },
+        {
+          "text": "TAGLINE HERE",
+          "confidence": 0.9199
+        },
+        {
+          "text": "iu",
+          "confidence": 0.6533
+        },
+        {
+          "text": "|",
+          "confidence": 0.8728
+        }
+      ]
+    },
+    {
+      "seconds": 24.41,
+      "frame": "06-0024.41s.jpg",
+      "lines": [
+        {
+          "text": "@ 148.06",
+          "confidence": 0.9244
+        },
+        {
+          "text": "TRADING",
+          "confidence": 0.9455
+        },
+        {
+          "text": "TAGLINE HERE",
+          "confidence": 0.9438
+        }
+      ]
+    },
+    {
+      "seconds": 28.48,
+      "frame": "07-0028.48s.jpg",
+      "lines": [
+        {
+          "text": "TRADING",
+          "confidence": 0.9462
+        },
+        {
+          "text": "TAGLINE HERE",
+          "confidence": 0.9143
+        },
+        {
+          "text": "—",
+          "confidence": 0.7229
+        },
+        {
+          "text": "EE.",
+          "confidence": 0.7123
+        }
+      ]
+    }
+  ]
+}

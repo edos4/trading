@@ -1,0 +1,427 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "gt",
+          "confidence": 0.5984
+        },
+        {
+          "text": "¢",
+          "confidence": 0.9154
+        }
+      ]
+    },
+    {
+      "seconds": 5.38,
+      "frame": "01-0005.38s.jpg",
+      "lines": [
+        {
+          "text": "VOLUME PROFILE SHAPES",
+          "confidence": 0.964
+        },
+        {
+          "text": "WHICH ONE SAYS NEVER FIGHT THE MOVE?",
+          "confidence": 0.9621
+        },
+        {
+          "text": "——",
+          "confidence": 0.6109
+        }
+      ]
+    },
+    {
+      "seconds": 10.75,
+      "frame": "02-0010.75s.jpg",
+      "lines": [
+        {
+          "text": "THE FOUR SHAPES",
+          "confidence": 0.9649
+        },
+        {
+          "text": "—",
+          "confidence": 0.7207
+        },
+        {
+          "text": "D SHAPE",
+          "confidence": 0.9333
+        },
+        {
+          "text": "P SHAPE",
+          "confidence": 0.9486
+        },
+        {
+          "text": "b SHAPE",
+          "confidence": 0.9357
+        },
+        {
+          "text": "THIN PROFILE",
+          "confidence": 0.9615
+        }
+      ]
+    },
+    {
+      "seconds": 16.13,
+      "frame": "03-0016.13s.jpg",
+      "lines": [
+        {
+          "text": "D SHAPE",
+          "confidence": 0.9466
+        },
+        {
+          "text": "|",
+          "confidence": 0.6737
+        },
+        {
+          "text": "|",
+          "confidence": 0.5814
+        },
+        {
+          "text": "|",
+          "confidence": 0.7638
+        }
+      ]
+    },
+    {
+      "seconds": 21.5,
+      "frame": "04-0021.50s.jpg",
+      "lines": [
+        {
+          "text": "D SHAPE",
+          "confidence": 0.9473
+        },
+        {
+          "text": "BALANCED MARKET",
+          "confidence": 0.963
+        },
+        {
+          "text": "i",
+          "confidence": 0.5666
+        },
+        {
+          "text": "M",
+          "confidence": 0.9309
+        }
+      ]
+    },
+    {
+      "seconds": 26.88,
+      "frame": "05-0026.88s.jpg",
+      "lines": [
+        {
+          "text": "ve",
+          "confidence": 0.6044
+        },
+        {
+          "text": "| |",
+          "confidence": 0.6369
+        },
+        {
+          "text": "P SHAPE",
+          "confidence": 0.9353
+        },
+        {
+          "text": "|",
+          "confidence": 0.8446
+        }
+      ]
+    },
+    {
+      "seconds": 32.26,
+      "frame": "06-0032.26s.jpg",
+      "lines": [
+        {
+          "text": "P SHAPE",
+          "confidence": 0.947
+        },
+        {
+          "text": "B",
+          "confidence": 0.9325
+        },
+        {
+          "text": ">",
+          "confidence": 0.9367
+        },
+        {
+          "text": "IN",
+          "confidence": 0.9154
+        },
+        {
+          "text": "IC",
+          "confidence": 0.7665
+        },
+        {
+          "text": "ONTROL",
+          "confidence": 0.9106
+        },
+        {
+          "text": "ly",
+          "confidence": 0.6085
+        },
+        {
+          "text": "——",
+          "confidence": 0.5769
+        },
+        {
+          "text": "MID",
+          "confidence": 0.9689
+        },
+        {
+          "text": "F THE",
+          "confidence": 0.9362
+        },
+        {
+          "text": "RANGE",
+          "confidence": 0.9659
+        },
+        {
+          "text": "|",
+          "confidence": 0.8443
+        },
+        {
+          "text": "PRICE MUST CLOSE ABOVE THE MIDDLE",
+          "confidence": 0.9608
+        }
+      ]
+    },
+    {
+      "seconds": 37.63,
+      "frame": "07-0037.63s.jpg",
+      "lines": [
+        {
+          "text": "(",
+          "confidence": 0.7127
+        },
+        {
+          "text": "b SHAPE",
+          "confidence": 0.9472
+        }
+      ]
+    },
+    {
+      "seconds": 43.01,
+      "frame": "08-0043.01s.jpg",
+      "lines": [
+        {
+          "text": "a",
+          "confidence": 0.6504
+        },
+        {
+          "text": "b SHAPE",
+          "confidence": 0.9461
+        }
+      ]
+    },
+    {
+      "seconds": 48.38,
+      "frame": "09-0048.38s.jpg",
+      "lines": [
+        {
+          "text": "ve",
+          "confidence": 0.833
+        },
+        {
+          "text": "b SHAPE",
+          "confidence": 0.9455
+        },
+        {
+          "text": "SELLERS IN CONTROL",
+          "confidence": 0.6947
+        },
+        {
+          "text": "|",
+          "confidence": 0.9507
+        },
+        {
+          "text": "UPTREND |",
+          "confidence": 0.9405
+        },
+        {
+          "text": "AFTER A LONG RALLY, BUYING MAY BE ENDING",
+          "confidence": 0.9595
+        }
+      ]
+    },
+    {
+      "seconds": 53.76,
+      "frame": "10-0053.76s.jpg",
+      "lines": [
+        {
+          "text": "-",
+          "confidence": 0.6269
+        },
+        {
+          "text": "ve",
+          "confidence": 0.5772
+        },
+        {
+          "text": "THIN PROFILE",
+          "confidence": 0.9598
+        },
+        {
+          "text": "VOLUME",
+          "confidence": 0.9635
+        }
+      ]
+    },
+    {
+      "seconds": 59.14,
+      "frame": "11-0059.14s.jpg",
+      "lines": [
+        {
+          "text": "ve",
+          "confidence": 0.7144
+        },
+        {
+          "text": "NEWS",
+          "confidence": 0.8871
+        },
+        {
+          "text": "THIN PROFILE",
+          "confidence": 0.9609
+        }
+      ]
+    },
+    {
+      "seconds": 64.51,
+      "frame": "12-0064.51s.jpg",
+      "lines": [
+        {
+          "text": "ve",
+          "confidence": 0.8117
+        },
+        {
+          "text": "behind",
+          "confidence": 0.9661
+        },
+        {
+          "text": "THIN PROFILE",
+          "confidence": 0.9627
+        },
+        {
+          "text": "ONE SIDE IN CONTROL",
+          "confidence": 0.959
+        }
+      ]
+    },
+    {
+      "seconds": 69.89,
+      "frame": "13-0069.89s.jpg",
+      "lines": [
+        {
+          "text": "VOLUME PROFILE CAN",
+          "confidence": 0.9635
+        },
+        {
+          "text": "Show whois",
+          "confidence": 0.8538
+        }
+      ]
+    },
+    {
+      "seconds": 75.26,
+      "frame": "14-0075.26s.jpg",
+      "lines": [
+        {
+          "text": "ve",
+          "confidence": 0.8048
+        },
+        {
+          "text": "predict",
+          "confidence": 0.6772
+        },
+        {
+          "text": "VOLUME PROFILE CAN",
+          "confidence": 0.9608
+        },
+        {
+          "text": "Separate balanced days",
+          "confidence": 0.9614
+        },
+        {
+          "text": "from trending days",
+          "confidence": 0.9614
+        },
+        {
+          "text": "too fast to build volume",
+          "confidence": 0.9567
+        },
+        {
+          "text": "Flag where price moved",
+          "confidence": 0.9648
+        },
+        {
+          "text": "IT CAN'T",
+          "confidence": 0.9524
+        }
+      ]
+    },
+    {
+      "seconds": 80.64,
+      "frame": "15-0080.64s.jpg",
+      "lines": [
+        {
+          "text": "(",
+          "confidence": 0.8714
+        },
+        {
+          "text": "NEXT UP",
+          "confidence": 0.9603
+        },
+        {
+          "text": "My favorite trading setups",
+          "confidence": 0.9625
+        },
+        {
+          "text": "using volume profile",
+          "confidence": 0.9604
+        }
+      ]
+    },
+    {
+      "seconds": 86.02,
+      "frame": "16-0086.02s.jpg",
+      "lines": [
+        {
+          "text": "\\",
+          "confidence": 0.7369
+        },
+        {
+          "text": "NEXT UP",
+          "confidence": 0.9647
+        },
+        {
+          "text": "My favorite trading setups",
+          "confidence": 0.9585
+        },
+        {
+          "text": "LIKE AND FOLLOW",
+          "confidence": 0.9615
+        },
+        {
+          "text": "W",
+          "confidence": 0.8202
+        },
+        {
+          "text": "for more content like this",
+          "confidence": 0.9636
+        },
+        {
+          "text": "(_",
+          "confidence": 0.6732
+        },
+        {
+          "text": "COMMENT",
+          "confidence": 0.9664
+        },
+        {
+          "text": "what you want covered next",
+          "confidence": 0.9625
+        }
+      ]
+    }
+  ]
+}

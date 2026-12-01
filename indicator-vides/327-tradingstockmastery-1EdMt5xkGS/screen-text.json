@@ -1,0 +1,809 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "CRT - Deep Dive Study",
+          "confidence": 0.9214
+        },
+        {
+          "text": "CRT + TBS Strategy (Structure & Zones)",
+          "confidence": 0.955
+        },
+        {
+          "text": "BOS (Break of Structure)",
+          "confidence": 0.9675
+        },
+        {
+          "text": "TBS (Turtle Body Soup)",
+          "confidence": 0.9677
+        },
+        {
+          "text": "Model #1",
+          "confidence": 0.9634
+        },
+        {
+          "text": "CRT High",
+          "confidence": 0.9638
+        },
+        {
+          "text": "il",
+          "confidence": 0.5974
+        },
+        {
+          "text": "\\",
+          "confidence": 0.5873
+        },
+        {
+          "text": "i",
+          "confidence": 0.5682
+        },
+        {
+          "text": "(\\",
+          "confidence": 0.682
+        },
+        {
+          "text": "FVG (Fair Value Gap)",
+          "confidence": 0.9467
+        },
+        {
+          "text": "CRT Low",
+          "confidence": 0.9674
+        },
+        {
+          "text": "MSS (Market Structure Shift)",
+          "confidence": 0.9654
+        },
+        {
+          "text": "Random Strategy (Comparison",
+          "confidence": 0.9655
+        },
+        {
+          "text": "Va BOS (Break of Structure)",
+          "confidence": 0.9181
+        },
+        {
+          "text": "3 =",
+          "confidence": 0.772
+        },
+        {
+          "text": "MSS (Market Structure Shift)",
+          "confidence": 0.9654
+        },
+        {
+          "text": "wy,",
+          "confidence": 0.5607
+        },
+        {
+          "text": "hr",
+          "confidence": 0.5719
+        },
+        {
+          "text": "|",
+          "confidence": 0.674
+        }
+      ]
+    },
+    {
+      "seconds": 1.46,
+      "frame": "01-0001.46s.jpg",
+      "lines": [
+        {
+          "text": "CRT + TBS Strategy - Deep Dive Study",
+          "confidence": 0.9306
+        },
+        {
+          "text": "CRT + TBS Strategy (Structure & Zones)",
+          "confidence": 0.955
+        },
+        {
+          "text": "BOS (Break of Structure)",
+          "confidence": 0.9675
+        },
+        {
+          "text": "TBS (Turtle Body Soup)",
+          "confidence": 0.9677
+        },
+        {
+          "text": "Ey,",
+          "confidence": 0.5538
+        },
+        {
+          "text": "Model #1",
+          "confidence": 0.9603
+        },
+        {
+          "text": "4",
+          "confidence": 0.7641
+        },
+        {
+          "text": "CRT High",
+          "confidence": 0.9596
+        },
+        {
+          "text": "Ul",
+          "confidence": 0.6073
+        },
+        {
+          "text": "a",
+          "confidence": 0.6846
+        },
+        {
+          "text": "—",
+          "confidence": 0.6228
+        },
+        {
+          "text": "i",
+          "confidence": 0.6677
+        },
+        {
+          "text": "FVG (Fair Value Gap)",
+          "confidence": 0.9561
+        },
+        {
+          "text": "r",
+          "confidence": 0.7983
+        },
+        {
+          "text": "CRT Low",
+          "confidence": 0.9669
+        },
+        {
+          "text": "MSS (Market Structure Shift)",
+          "confidence": 0.9662
+        },
+        {
+          "text": "Random Strategy (Comparison)",
+          "confidence": 0.9636
+        },
+        {
+          "text": "BOS (Break of Structure)",
+          "confidence": 0.9653
+        },
+        {
+          "text": "Fi",
+          "confidence": 0.8134
+        },
+        {
+          "text": "da",
+          "confidence": 0.5827
+        },
+        {
+          "text": "MSS (Market Structure Shift)",
+          "confidence": 0.9654
+        }
+      ]
+    },
+    {
+      "seconds": 2.92,
+      "frame": "02-0002.92s.jpg",
+      "lines": [
+        {
+          "text": "CRT - Deep Dive Study",
+          "confidence": 0.9459
+        },
+        {
+          "text": "CRT + TBS Strategy (Structure & Zones)",
+          "confidence": 0.9551
+        },
+        {
+          "text": "BOS (Break of Structure)",
+          "confidence": 0.9675
+        },
+        {
+          "text": "00",
+          "confidence": 0.5869
+        },
+        {
+          "text": "TBS (Turtle Body Soup)",
+          "confidence": 0.9679
+        },
+        {
+          "text": "|",
+          "confidence": 0.7238
+        },
+        {
+          "text": "Model #1",
+          "confidence": 0.9624
+        },
+        {
+          "text": "CRT High",
+          "confidence": 0.9614
+        },
+        {
+          "text": "S",
+          "confidence": 0.6516
+        },
+        {
+          "text": "—",
+          "confidence": 0.6683
+        },
+        {
+          "text": "i",
+          "confidence": 0.5793
+        },
+        {
+          "text": "|",
+          "confidence": 0.9307
+        },
+        {
+          "text": "r",
+          "confidence": 0.8456
+        },
+        {
+          "text": "| FVG (Fair Value Gap)",
+          "confidence": 0.9216
+        },
+        {
+          "text": "(7",
+          "confidence": 0.5529
+        },
+        {
+          "text": "1)",
+          "confidence": 0.6116
+        },
+        {
+          "text": "CRT Low",
+          "confidence": 0.9671
+        },
+        {
+          "text": "ES",
+          "confidence": 0.6521
+        },
+        {
+          "text": "MSS (Market Structure Shift)",
+          "confidence": 0.9663
+        },
+        {
+          "text": "Random Strategy (Comparison",
+          "confidence": 0.9652
+        },
+        {
+          "text": "Wa BOS (Break of Structure)",
+          "confidence": 0.889
+        },
+        {
+          "text": "Fi",
+          "confidence": 0.5774
+        },
+        {
+          "text": "re",
+          "confidence": 0.5607
+        },
+        {
+          "text": "MSS (Market Structure Shift)",
+          "confidence": 0.9662
+        }
+      ]
+    },
+    {
+      "seconds": 4.38,
+      "frame": "03-0004.38s.jpg",
+      "lines": [
+        {
+          "text": "CRT - Deep Dive Study",
+          "confidence": 0.9459
+        },
+        {
+          "text": "CRT + TBS Strategy (Structure & Zones)",
+          "confidence": 0.9548
+        },
+        {
+          "text": "BOS (Break of Structure)",
+          "confidence": 0.9675
+        },
+        {
+          "text": "00",
+          "confidence": 0.5869
+        },
+        {
+          "text": "TBS (Turtle Body Soup)",
+          "confidence": 0.9681
+        },
+        {
+          "text": "a",
+          "confidence": 0.6236
+        },
+        {
+          "text": "|",
+          "confidence": 0.7238
+        },
+        {
+          "text": "Model #1",
+          "confidence": 0.9624
+        },
+        {
+          "text": "CRT High",
+          "confidence": 0.9614
+        },
+        {
+          "text": "—",
+          "confidence": 0.6683
+        },
+        {
+          "text": "i",
+          "confidence": 0.5793
+        },
+        {
+          "text": "|",
+          "confidence": 0.9203
+        },
+        {
+          "text": "r",
+          "confidence": 0.8456
+        },
+        {
+          "text": "| FVG (Fair Value Gap)",
+          "confidence": 0.919
+        },
+        {
+          "text": "(7",
+          "confidence": 0.5529
+        },
+        {
+          "text": "1)",
+          "confidence": 0.6116
+        },
+        {
+          "text": "CRT Low",
+          "confidence": 0.9671
+        },
+        {
+          "text": "ES",
+          "confidence": 0.6521
+        },
+        {
+          "text": "MSS (Market Structure Shift)",
+          "confidence": 0.9643
+        },
+        {
+          "text": "Random Strategy (Comparison",
+          "confidence": 0.9656
+        },
+        {
+          "text": "Wa BOS (Break of Structure)",
+          "confidence": 0.894
+        },
+        {
+          "text": "Fi",
+          "confidence": 0.5774
+        },
+        {
+          "text": "re",
+          "confidence": 0.5607
+        },
+        {
+          "text": "MSS (Market Structure Shift)",
+          "confidence": 0.9649
+        }
+      ]
+    },
+    {
+      "seconds": 5.84,
+      "frame": "04-0005.84s.jpg",
+      "lines": [
+        {
+          "text": "CRT - Deep Dive Study",
+          "confidence": 0.9445
+        },
+        {
+          "text": "CRT + TBS Strategy (Structure & Zones)",
+          "confidence": 0.9556
+        },
+        {
+          "text": "BOS (Break of Structure)",
+          "confidence": 0.967
+        },
+        {
+          "text": "TBS (Turtle Body Soup)",
+          "confidence": 0.9672
+        },
+        {
+          "text": "Model #1",
+          "confidence": 0.9601
+        },
+        {
+          "text": "CRT High",
+          "confidence": 0.9569
+        },
+        {
+          "text": "|",
+          "confidence": 0.6075
+        },
+        {
+          "text": "a",
+          "confidence": 0.7556
+        },
+        {
+          "text": "S",
+          "confidence": 0.6324
+        },
+        {
+          "text": "—",
+          "confidence": 0.6526
+        },
+        {
+          "text": "r",
+          "confidence": 0.7946
+        },
+        {
+          "text": "| FVG (Fair Value Gap)",
+          "confidence": 0.9067
+        },
+        {
+          "text": "1)",
+          "confidence": 0.5575
+        },
+        {
+          "text": "CRT Low",
+          "confidence": 0.968
+        },
+        {
+          "text": "ES",
+          "confidence": 0.6529
+        },
+        {
+          "text": "MSS (Market Structure Shift)",
+          "confidence": 0.9648
+        },
+        {
+          "text": "Random Strategy (Comparison",
+          "confidence": 0.9652
+        },
+        {
+          "text": "Va BOS (Break of Structure)",
+          "confidence": 0.893
+        },
+        {
+          "text": "ON",
+          "confidence": 0.6601
+        },
+        {
+          "text": "Ni",
+          "confidence": 0.6132
+        },
+        {
+          "text": "Ag",
+          "confidence": 0.6494
+        },
+        {
+          "text": "07",
+          "confidence": 0.5767
+        },
+        {
+          "text": "ery",
+          "confidence": 0.6661
+        },
+        {
+          "text": "MSS (Market Structure Shift)",
+          "confidence": 0.9657
+        },
+        {
+          "text": "|",
+          "confidence": 0.9216
+        }
+      ]
+    },
+    {
+      "seconds": 7.3,
+      "frame": "05-0007.30s.jpg",
+      "lines": [
+        {
+          "text": "CRT - Deep Dive Study",
+          "confidence": 0.9445
+        },
+        {
+          "text": "CRT + TBS Strategy (Structure & Zones)",
+          "confidence": 0.9556
+        },
+        {
+          "text": "BOS (Break of Structure)",
+          "confidence": 0.967
+        },
+        {
+          "text": "TBS (Turtle Body Soup)",
+          "confidence": 0.9672
+        },
+        {
+          "text": "Model #1",
+          "confidence": 0.9601
+        },
+        {
+          "text": "CRT High",
+          "confidence": 0.9569
+        },
+        {
+          "text": "|",
+          "confidence": 0.6075
+        },
+        {
+          "text": "a",
+          "confidence": 0.7556
+        },
+        {
+          "text": "S",
+          "confidence": 0.6324
+        },
+        {
+          "text": "—",
+          "confidence": 0.6526
+        },
+        {
+          "text": "r",
+          "confidence": 0.7946
+        },
+        {
+          "text": "| FVG (Fair Value Gap)",
+          "confidence": 0.9067
+        },
+        {
+          "text": "1)",
+          "confidence": 0.5575
+        },
+        {
+          "text": "CRT Low",
+          "confidence": 0.968
+        },
+        {
+          "text": "ES",
+          "confidence": 0.6529
+        },
+        {
+          "text": "MSS (Market Structure Shift)",
+          "confidence": 0.9648
+        },
+        {
+          "text": "Random Strategy (Comparison",
+          "confidence": 0.9652
+        },
+        {
+          "text": "Va BOS (Break of Structure)",
+          "confidence": 0.893
+        },
+        {
+          "text": "ON",
+          "confidence": 0.6601
+        },
+        {
+          "text": "Ni",
+          "confidence": 0.6132
+        },
+        {
+          "text": "Ag",
+          "confidence": 0.6494
+        },
+        {
+          "text": "07",
+          "confidence": 0.5767
+        },
+        {
+          "text": "ery",
+          "confidence": 0.6661
+        },
+        {
+          "text": "MSS (Market Structure Shift)",
+          "confidence": 0.9657
+        },
+        {
+          "text": "|",
+          "confidence": 0.9216
+        }
+      ]
+    },
+    {
+      "seconds": 8.76,
+      "frame": "06-0008.76s.jpg",
+      "lines": [
+        {
+          "text": "CRT - Deep Dive Study",
+          "confidence": 0.9445
+        },
+        {
+          "text": "CRT + TBS Strategy (Structure & Zones)",
+          "confidence": 0.9556
+        },
+        {
+          "text": "BOS (Break of Structure)",
+          "confidence": 0.967
+        },
+        {
+          "text": "TBS (Turtle Body Soup)",
+          "confidence": 0.9672
+        },
+        {
+          "text": "Model #1",
+          "confidence": 0.9601
+        },
+        {
+          "text": "CRT High",
+          "confidence": 0.9569
+        },
+        {
+          "text": "|",
+          "confidence": 0.6075
+        },
+        {
+          "text": "a",
+          "confidence": 0.7556
+        },
+        {
+          "text": "S",
+          "confidence": 0.6324
+        },
+        {
+          "text": "—",
+          "confidence": 0.6526
+        },
+        {
+          "text": "r",
+          "confidence": 0.7946
+        },
+        {
+          "text": "| FVG (Fair Value Gap)",
+          "confidence": 0.9067
+        },
+        {
+          "text": "1)",
+          "confidence": 0.5575
+        },
+        {
+          "text": "CRT Low",
+          "confidence": 0.968
+        },
+        {
+          "text": "ES",
+          "confidence": 0.6529
+        },
+        {
+          "text": "MSS (Market Structure Shift)",
+          "confidence": 0.9648
+        },
+        {
+          "text": "Random Strategy (Comparison",
+          "confidence": 0.9652
+        },
+        {
+          "text": "Va BOS (Break of Structure)",
+          "confidence": 0.893
+        },
+        {
+          "text": "ON",
+          "confidence": 0.6601
+        },
+        {
+          "text": "Ni",
+          "confidence": 0.6132
+        },
+        {
+          "text": "Ag",
+          "confidence": 0.6494
+        },
+        {
+          "text": "07",
+          "confidence": 0.5767
+        },
+        {
+          "text": "ery",
+          "confidence": 0.6661
+        },
+        {
+          "text": "MSS (Market Structure Shift)",
+          "confidence": 0.9657
+        },
+        {
+          "text": "|",
+          "confidence": 0.9216
+        }
+      ]
+    },
+    {
+      "seconds": 10.22,
+      "frame": "07-0010.22s.jpg",
+      "lines": [
+        {
+          "text": "CRT - Deep Dive Study",
+          "confidence": 0.9393
+        },
+        {
+          "text": "CRT + TBS Strategy (Structure & Zones)",
+          "confidence": 0.9537
+        },
+        {
+          "text": "BOS (Break of Structure)",
+          "confidence": 0.9638
+        },
+        {
+          "text": "00",
+          "confidence": 0.5565
+        },
+        {
+          "text": "TBS (Turtle Body Soup)",
+          "confidence": 0.968
+        },
+        {
+          "text": "Model #1",
+          "confidence": 0.9652
+        },
+        {
+          "text": "|",
+          "confidence": 0.957
+        },
+        {
+          "text": "4",
+          "confidence": 0.7973
+        },
+        {
+          "text": "CRT High",
+          "confidence": 0.9593
+        },
+        {
+          "text": "|",
+          "confidence": 0.7869
+        },
+        {
+          "text": "—",
+          "confidence": 0.6726
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6421
+        },
+        {
+          "text": "i",
+          "confidence": 0.6499
+        },
+        {
+          "text": "FVG (Fair Value Gap)",
+          "confidence": 0.9582
+        },
+        {
+          "text": "r",
+          "confidence": 0.7734
+        },
+        {
+          "text": "1)",
+          "confidence": 0.5512
+        },
+        {
+          "text": "CRT Low",
+          "confidence": 0.9687
+        },
+        {
+          "text": "ES",
+          "confidence": 0.6076
+        },
+        {
+          "text": "MSS (Market Structure Shift)",
+          "confidence": 0.9664
+        },
+        {
+          "text": "Random Strategy (Comparison",
+          "confidence": 0.9658
+        },
+        {
+          "text": "ZZ",
+          "confidence": 0.7255
+        },
+        {
+          "text": "Va BOS (Break of Structure)",
+          "confidence": 0.9291
+        },
+        {
+          "text": "08,",
+          "confidence": 0.5841
+        },
+        {
+          "text": "MSS (Market Structure Shift)",
+          "confidence": 0.9655
+        },
+        {
+          "text": "|",
+          "confidence": 0.8598
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,889 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "The Only TradingView",
+          "confidence": 0.9384
+        },
+        {
+          "text": "Indicator You'll Ever Need",
+          "confidence": 0.9298
+        },
+        {
+          "text": "WHAT IF",
+          "confidence": 0.9545
+        }
+      ]
+    },
+    {
+      "seconds": 10.1,
+      "frame": "01-0010.10s.jpg",
+      "lines": [
+        {
+          "text": "The Only TradingView",
+          "confidence": 0.9413
+        },
+        {
+          "text": "Indicator You’ll Ever Need",
+          "confidence": 0.9082
+        },
+        {
+          "text": "|",
+          "confidence": 0.7806
+        },
+        {
+          "text": "1",
+          "confidence": 0.9604
+        }
+      ]
+    },
+    {
+      "seconds": 20.21,
+      "frame": "02-0020.21s.jpg",
+      "lines": [
+        {
+          "text": "The Only TradingView",
+          "confidence": 0.938
+        },
+        {
+          "text": "Indicator You'll Ever Need",
+          "confidence": 0.9251
+        },
+        {
+          "text": "‘OPEN-SOURCE SCRIPT",
+          "confidence": 0.8293
+        },
+        {
+          "text": "Updated Jun 9",
+          "confidence": 0.9529
+        },
+        {
+          "text": "Source code",
+          "confidence": 0.8922
+        },
+        {
+          "text": "x",
+          "confidence": 0.8622
+        },
+        {
+          "text": "@ U.S. Dollar - 4h - INDEX 022,957.86 H23,058.16 C23,00",
+          "confidence": 0.7747
+        }
+      ]
+    },
+    {
+      "seconds": 30.31,
+      "frame": "03-0030.31s.jpg",
+      "lines": [
+        {
+          "text": "The Only TradingView",
+          "confidence": 0.9361
+        },
+        {
+          "text": "Indicator You'll Ever Need",
+          "confidence": 0.9185
+        },
+        {
+          "text": "3 minutes",
+          "confidence": 0.9563
+        },
+        {
+          "text": "5 minutes",
+          "confidence": 0.8821
+        },
+        {
+          "text": "15 minutes",
+          "confidence": 0.9543
+        },
+        {
+          "text": "30 minutes",
+          "confidence": 0.9659
+        },
+        {
+          "text": "45 minutes",
+          "confidence": 0.9154
+        },
+        {
+          "text": "1 hour",
+          "confidence": 0.7838
+        }
+      ]
+    },
+    {
+      "seconds": 40.42,
+      "frame": "04-0040.42s.jpg",
+      "lines": [
+        {
+          "text": "The Only TradingView",
+          "confidence": 0.9331
+        },
+        {
+          "text": "Indicator You'll Ever Need",
+          "confidence": 0.9273
+        },
+        {
+          "text": "rics, and strategies",
+          "confidence": 0.9537
+        },
+        {
+          "text": "fluence signal",
+          "confidence": 0.8722
+        },
+        {
+          "text": "Cont",
+          "confidence": 0.9659
+        },
+        {
+          "text": "ce",
+          "confidence": 0.863
+        },
+        {
+          "text": "Signals",
+          "confidence": 0.8253
+        },
+        {
+          "text": "AlgoAipha",
+          "confidence": 0.7432
+        }
+      ]
+    },
+    {
+      "seconds": 50.52,
+      "frame": "05-0050.52s.jpg",
+      "lines": [
+        {
+          "text": "The Only TradingView",
+          "confidence": 0.9382
+        },
+        {
+          "text": "Indicator You'll Ever Need",
+          "confidence": 0.932
+        },
+        {
+          "text": "ONE POWERFUL TOOL",
+          "confidence": 0.9644
+        }
+      ]
+    },
+    {
+      "seconds": 60.63,
+      "frame": "06-0060.63s.jpg",
+      "lines": [
+        {
+          "text": "The Only TradingView",
+          "confidence": 0.9391
+        },
+        {
+          "text": "Indicator You'll Ever Need",
+          "confidence": 0.9301
+        },
+        {
+          "text": "if",
+          "confidence": 0.6652
+        },
+        {
+          "text": "|",
+          "confidence": 0.9594
+        }
+      ]
+    },
+    {
+      "seconds": 70.73,
+      "frame": "07-0070.73s.jpg",
+      "lines": [
+        {
+          "text": "The Only TradingView",
+          "confidence": 0.9388
+        },
+        {
+          "text": "Indicator You’ll Ever Need",
+          "confidence": 0.9155
+        }
+      ]
+    },
+    {
+      "seconds": 80.83,
+      "frame": "08-0080.83s.jpg",
+      "lines": [
+        {
+          "text": "The Only TradingView",
+          "confidence": 0.9387
+        },
+        {
+          "text": "Indicator You'll Ever Need",
+          "confidence": 0.9274
+        }
+      ]
+    },
+    {
+      "seconds": 90.94,
+      "frame": "09-0090.94s.jpg",
+      "lines": [
+        {
+          "text": "The Only TradingView",
+          "confidence": 0.9373
+        },
+        {
+          "text": "Indicator You'll Ever Need",
+          "confidence": 0.9248
+        },
+        {
+          "text": "| AAPL] MSFT] GOOGL | NVDA",
+          "confidence": 0.7457
+        },
+        {
+          "text": "15",
+          "confidence": 0.8482
+        },
+        {
+          "text": "of",
+          "confidence": 0.586
+        },
+        {
+          "text": "iM",
+          "confidence": 0.6132
+        },
+        {
+          "text": "—",
+          "confidence": 0.7277
+        }
+      ]
+    },
+    {
+      "seconds": 101.04,
+      "frame": "10-0101.04s.jpg",
+      "lines": [
+        {
+          "text": "The Only TradingView",
+          "confidence": 0.9387
+        },
+        {
+          "text": "Indicator You'll Ever Need",
+          "confidence": 0.922
+        },
+        {
+          "text": "STRUCTURED",
+          "confidence": 0.9663
+        },
+        {
+          "text": "STRATEGIES",
+          "confidence": 0.9602
+        },
+        {
+          "text": "strategy rete",
+          "confidence": 0.6489
+        },
+        {
+          "text": "for purposes",
+          "confidence": 0.5984
+        }
+      ]
+    },
+    {
+      "seconds": 111.15,
+      "frame": "11-0111.15s.jpg",
+      "lines": [
+        {
+          "text": "The Only TradingView",
+          "confidence": 0.9368
+        },
+        {
+          "text": "Indicator You'll Ever Need",
+          "confidence": 0.9252
+        },
+        {
+          "text": "ry",
+          "confidence": 0.5917
+        },
+        {
+          "text": "Pe",
+          "confidence": 0.7028
+        },
+        {
+          "text": "FILTER SIDEWA,",
+          "confidence": 0.8157
+        },
+        {
+          "text": "ca",
+          "confidence": 0.6062
+        },
+        {
+          "text": "purposes ony",
+          "confidence": 0.6889
+        }
+      ]
+    },
+    {
+      "seconds": 121.25,
+      "frame": "12-0121.25s.jpg",
+      "lines": [
+        {
+          "text": "The Only TradingView",
+          "confidence": 0.9361
+        },
+        {
+          "text": "Indicator You'll Ever Need",
+          "confidence": 0.9312
+        },
+        {
+          "text": "—",
+          "confidence": 0.7321
+        },
+        {
+          "text": "Inputs",
+          "confidence": 0.9654
+        },
+        {
+          "text": "Style",
+          "confidence": 0.9661
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9675
+        },
+        {
+          "text": "Multiplier",
+          "confidence": 0.9553
+        },
+        {
+          "text": "3",
+          "confidence": 0.969
+        },
+        {
+          "text": "4",
+          "confidence": 0.8957
+        }
+      ]
+    },
+    {
+      "seconds": 131.36,
+      "frame": "13-0131.36s.jpg",
+      "lines": [
+        {
+          "text": "The Only TradingView",
+          "confidence": 0.9349
+        },
+        {
+          "text": "Indicator You'll Ever Need",
+          "confidence": 0.9224
+        },
+        {
+          "text": "Volume Scale",
+          "confidence": 0.8675
+        },
+        {
+          "text": "Volume TP",
+          "confidence": 0.9477
+        },
+        {
+          "text": "Retracement Sensitivity",
+          "confidence": 0.893
+        }
+      ]
+    },
+    {
+      "seconds": 141.46,
+      "frame": "14-0141.46s.jpg",
+      "lines": [
+        {
+          "text": "The Only TradingView",
+          "confidence": 0.9281
+        },
+        {
+          "text": "Indicator You'll Ever Need",
+          "confidence": 0.9329
+        }
+      ]
+    },
+    {
+      "seconds": 151.56,
+      "frame": "15-0151.56s.jpg",
+      "lines": [
+        {
+          "text": "The Only TradingView",
+          "confidence": 0.9306
+        },
+        {
+          "text": "Indicator You'll Ever Need",
+          "confidence": 0.9111
+        },
+        {
+          "text": "Retracement Sensitivity",
+          "confidence": 0.9571
+        },
+        {
+          "text": "0.5",
+          "confidence": 0.8638
+        },
+        {
+          "text": "Max Level Age",
+          "confidence": 0.9441
+        },
+        {
+          "text": "1000",
+          "confidence": 0.9684
+        },
+        {
+          "text": "Sweep Type",
+          "confidence": 0.9261
+        },
+        {
+          "text": "body",
+          "confidence": 0.967
+        },
+        {
+          "text": "LJ Allow Rejection",
+          "confidence": 0.7151
+        }
+      ]
+    },
+    {
+      "seconds": 161.67,
+      "frame": "16-0161.67s.jpg",
+      "lines": [
+        {
+          "text": "The Only TradingView",
+          "confidence": 0.9425
+        },
+        {
+          "text": "Indicator You'll Ever Need",
+          "confidence": 0.9263
+        },
+        {
+          "text": "|",
+          "confidence": 0.5778
+        },
+        {
+          "text": "4,",
+          "confidence": 0.7054
+        },
+        {
+          "text": "| My)",
+          "confidence": 0.6061
+        },
+        {
+          "text": "me:",
+          "confidence": 0.584
+        }
+      ]
+    },
+    {
+      "seconds": 171.77,
+      "frame": "17-0171.77s.jpg",
+      "lines": [
+        {
+          "text": "Indicator You'll Ever Need",
+          "confidence": 0.9223
+        },
+        {
+          "text": "The Only TradingView",
+          "confidence": 0.9391
+        }
+      ]
+    },
+    {
+      "seconds": 181.88,
+      "frame": "18-0181.88s.jpg",
+      "lines": [
+        {
+          "text": "The Only TradingView",
+          "confidence": 0.9386
+        },
+        {
+          "text": "Indicator You'll Ever Need",
+          "confidence": 0.9256
+        },
+        {
+          "text": "%",
+          "confidence": 0.8164
+        },
+        {
+          "text": "=",
+          "confidence": 0.8736
+        }
+      ]
+    },
+    {
+      "seconds": 191.98,
+      "frame": "19-0191.98s.jpg",
+      "lines": [
+        {
+          "text": "The Only TradingView",
+          "confidence": 0.9399
+        },
+        {
+          "text": "Indicator You'll Ever Need",
+          "confidence": 0.9281
+        },
+        {
+          "text": "<",
+          "confidence": 0.6266
+        }
+      ]
+    },
+    {
+      "seconds": 202.09,
+      "frame": "20-0202.09s.jpg",
+      "lines": [
+        {
+          "text": "The Only TradingView",
+          "confidence": 0.9371
+        },
+        {
+          "text": "Indicator You’ll Ever Need",
+          "confidence": 0.9174
+        },
+        {
+          "text": "A",
+          "confidence": 0.7077
+        }
+      ]
+    },
+    {
+      "seconds": 212.19,
+      "frame": "21-0212.19s.jpg",
+      "lines": [
+        {
+          "text": "The Only TradingView",
+          "confidence": 0.9369
+        },
+        {
+          "text": "Indicator You'll Ever Need",
+          "confidence": 0.9289
+        },
+        {
+          "text": "|",
+          "confidence": 0.6698
+        },
+        {
+          "text": "5",
+          "confidence": 0.7394
+        }
+      ]
+    },
+    {
+      "seconds": 222.29,
+      "frame": "22-0222.29s.jpg",
+      "lines": [
+        {
+          "text": "The Only TradingView",
+          "confidence": 0.9407
+        },
+        {
+          "text": "Indicator You'll Ever Need",
+          "confidence": 0.9213
+        },
+        {
+          "text": "i",
+          "confidence": 0.779
+        },
+        {
+          "text": "il",
+          "confidence": 0.8375
+        }
+      ]
+    },
+    {
+      "seconds": 232.4,
+      "frame": "23-0232.40s.jpg",
+      "lines": [
+        {
+          "text": "The Only TradingView",
+          "confidence": 0.9406
+        },
+        {
+          "text": "Indicator You'll Ever Need",
+          "confidence": 0.9366
+        },
+        {
+          "text": "ol",
+          "confidence": 0.5906
+        },
+        {
+          "text": "|",
+          "confidence": 0.5507
+        },
+        {
+          "text": "t!",
+          "confidence": 0.6469
+        },
+        {
+          "text": "a",
+          "confidence": 0.9003
+        }
+      ]
+    },
+    {
+      "seconds": 242.5,
+      "frame": "24-0242.50s.jpg",
+      "lines": [
+        {
+          "text": "The Only TradingView",
+          "confidence": 0.938
+        },
+        {
+          "text": "Indicator You'll Ever Need",
+          "confidence": 0.9225
+        },
+        {
+          "text": "hi",
+          "confidence": 0.5757
+        }
+      ]
+    },
+    {
+      "seconds": 252.61,
+      "frame": "25-0252.61s.jpg",
+      "lines": [
+        {
+          "text": "The Only TradingView",
+          "confidence": 0.9371
+        },
+        {
+          "text": "Indicator You'll Ever Need",
+          "confidence": 0.9255
+        }
+      ]
+    },
+    {
+      "seconds": 262.71,
+      "frame": "26-0262.71s.jpg",
+      "lines": [
+        {
+          "text": "The Only TradingView",
+          "confidence": 0.9376
+        },
+        {
+          "text": "Indicator You'll Ever Need",
+          "confidence": 0.9089
+        },
+        {
+          "text": "|",
+          "confidence": 0.5672
+        },
+        {
+          "text": "—",
+          "confidence": 0.6956
+        }
+      ]
+    },
+    {
+      "seconds": 272.82,
+      "frame": "27-0272.82s.jpg",
+      "lines": [
+        {
+          "text": "The Only TradingView",
+          "confidence": 0.9396
+        },
+        {
+          "text": "Indicator You'll Ever Need",
+          "confidence": 0.9307
+        },
+        {
+          "text": "—",
+          "confidence": 0.7454
+        },
+        {
+          "text": "=",
+          "confidence": 0.7783
+        },
+        {
+          "text": "DXY | TSLA | SPY",
+          "confidence": 0.8849
+        },
+        {
+          "text": "set EURUSD GBPUSD",
+          "confidence": 0.8507
+        },
+        {
+          "text": "|",
+          "confidence": 0.565
+        },
+        {
+          "text": "Ea",
+          "confidence": 0.5628
+        }
+      ]
+    },
+    {
+      "seconds": 282.92,
+      "frame": "28-0282.92s.jpg",
+      "lines": [
+        {
+          "text": "The Only TradingView",
+          "confidence": 0.9411
+        },
+        {
+          "text": "Indicator You'll Ever Need",
+          "confidence": 0.9159
+        },
+        {
+          "text": "1D",
+          "confidence": 0.9664
+        }
+      ]
+    },
+    {
+      "seconds": 293.02,
+      "frame": "29-0293.02s.jpg",
+      "lines": [
+        {
+          "text": "The Only TradingView",
+          "confidence": 0.9368
+        },
+        {
+          "text": "Indicator You'll Ever Need",
+          "confidence": 0.9262
+        },
+        {
+          "text": "ji",
+          "confidence": 0.6212
+        },
+        {
+          "text": "iL",
+          "confidence": 0.5874
+        }
+      ]
+    },
+    {
+      "seconds": 303.13,
+      "frame": "30-0303.13s.jpg",
+      "lines": [
+        {
+          "text": "The Only TradingView",
+          "confidence": 0.9339
+        },
+        {
+          "text": "Indicator You'll Ever Need",
+          "confidence": 0.9225
+        },
+        {
+          "text": "|",
+          "confidence": 0.5948
+        },
+        {
+          "text": "|",
+          "confidence": 0.6097
+        }
+      ]
+    },
+    {
+      "seconds": 313.23,
+      "frame": "31-0313.23s.jpg",
+      "lines": [
+        {
+          "text": "The Only TradingView",
+          "confidence": 0.9358
+        },
+        {
+          "text": "Indicator You’ll Ever Need",
+          "confidence": 0.8827
+        },
+        {
+          "text": "purposes",
+          "confidence": 0.7485
+        },
+        {
+          "text": "can guarentee",
+          "confidence": 0.727
+        }
+      ]
+    },
+    {
+      "seconds": 323.34,
+      "frame": "32-0323.34s.jpg",
+      "lines": [
+        {
+          "text": "The Only TradingView",
+          "confidence": 0.9353
+        },
+        {
+          "text": "Indicator You’ll Ever Need",
+          "confidence": 0.9152
+        },
+        {
+          "text": "Inputs",
+          "confidence": 0.9543
+        },
+        {
+          "text": "Style",
+          "confidence": 0.9639
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9626
+        },
+        {
+          "text": "ATR Length",
+          "confidence": 0.9615
+        },
+        {
+          "text": "Multiplier",
+          "confidence": 0.9512
+        }
+      ]
+    },
+    {
+      "seconds": 333.44,
+      "frame": "33-0333.44s.jpg",
+      "lines": [
+        {
+          "text": "The Only TradingView",
+          "confidence": 0.9395
+        },
+        {
+          "text": "Indicator You'll Ever Need",
+          "confidence": 0.9291
+        },
+        {
+          "text": "zo",
+          "confidence": 0.7584
+        }
+      ]
+    },
+    {
+      "seconds": 343.55,
+      "frame": "34-0343.55s.jpg",
+      "lines": [
+        {
+          "text": "The Only TradingView",
+          "confidence": 0.9374
+        },
+        {
+          "text": "Indicator You'll Ever Need",
+          "confidence": 0.9168
+        }
+      ]
+    },
+    {
+      "seconds": 353.65,
+      "frame": "35-0353.65s.jpg",
+      "lines": [
+        {
+          "text": "The Only TradingView",
+          "confidence": 0.9369
+        },
+        {
+          "text": "Indicator You'll Ever Need",
+          "confidence": 0.9308
+        },
+        {
+          "text": "|",
+          "confidence": 0.7409
+        },
+        {
+          "text": "1",
+          "confidence": 0.7559
+        },
+        {
+          "text": "|",
+          "confidence": 0.9107
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,373 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Bu-MB",
+          "confidence": 0.9145
+        }
+      ]
+    },
+    {
+      "seconds": 3.37,
+      "frame": "01-0003.37s.jpg",
+      "lines": [
+        {
+          "text": "Tradi",
+          "confidence": 0.866
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.9028
+        },
+        {
+          "text": "Trading 212",
+          "confidence": 0.9626
+        },
+        {
+          "text": "traductor",
+          "confidence": 0.9264
+        },
+        {
+          "text": "trading",
+          "confidence": 0.9659
+        },
+        {
+          "text": "traderie",
+          "confidence": 0.908
+        },
+        {
+          "text": "trad",
+          "confidence": 0.9596
+        },
+        {
+          "text": "traduction",
+          "confidence": 0.9623
+        },
+        {
+          "text": "traditional bulgarian food",
+          "confidence": 0.9635
+        },
+        {
+          "text": "trade in",
+          "confidence": 0.9525
+        }
+      ]
+    },
+    {
+      "seconds": 6.75,
+      "frame": "02-0006.75s.jpg",
+      "lines": [
+        {
+          "text": "Indicators, Metrics & Strate",
+          "confidence": 0.9482
+        },
+        {
+          "text": "Q Market Si",
+          "confidence": 0.9124
+        },
+        {
+          "text": "Favorites",
+          "confidence": 0.9621
+        },
+        {
+          "text": "FAVORITES",
+          "confidence": 0.9638
+        },
+        {
+          "text": "je)",
+          "confidence": 0.7054
+        },
+        {
+          "text": "Personal",
+          "confidence": 0.9674
+        },
+        {
+          "text": "Market Structur",
+          "confidence": 0.9204
+        },
+        {
+          "text": "COMMUNITY",
+          "confidence": 0.9683
+        },
+        {
+          "text": "Technicals",
+          "confidence": 0.6307
+        },
+        {
+          "text": "Market Structur",
+          "confidence": 0.9262
+        },
+        {
+          "text": "dH] Financials",
+          "confidence": 0.8163
+        },
+        {
+          "text": "Market Structur",
+          "confidence": 0.9229
+        },
+        {
+          "text": "A",
+          "confidence": 0.9584
+        },
+        {
+          "text": "Community",
+          "confidence": 0.9406
+        },
+        {
+          "text": "Market sessions",
+          "confidence": 0.9555
+        },
+        {
+          "text": "Market Structur",
+          "confidence": 0.9249
+        },
+        {
+          "text": "Market Session:",
+          "confidence": 0.9622
+        },
+        {
+          "text": "Market Structur",
+          "confidence": 0.9224
+        },
+        {
+          "text": "Market Structur",
+          "confidence": 0.9277
+        },
+        {
+          "text": "MARKET",
+          "confidence": 0.965
+        },
+        {
+          "text": "Market Sentime",
+          "confidence": 0.9223
+        },
+        {
+          "text": "Market Structur",
+          "confidence": 0.9262
+        },
+        {
+          "text": "Market Structur",
+          "confidence": 0.9276
+        },
+        {
+          "text": "Market Structur",
+          "confidence": 0.9204
+        }
+      ]
+    },
+    {
+      "seconds": 10.12,
+      "frame": "03-0010.12s.jpg",
+      "lines": [
+        {
+          "text": "Inputs",
+          "confidence": 0.9562
+        },
+        {
+          "text": "Style",
+          "confidence": 0.9683
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9604
+        },
+        {
+          "text": "TRADING",
+          "confidence": 0.9693
+        },
+        {
+          "text": "SETTINGS",
+          "confidence": 0.9598
+        },
+        {
+          "text": "ZigZag Length",
+          "confidence": 0.9487
+        },
+        {
+          "text": "Show Zigzag",
+          "confidence": 0.9689
+        },
+        {
+          "text": "Fib Factor for breakout",
+          "confidence": 0.9515
+        },
+        {
+          "text": "0.33",
+          "confidence": 0.9677
+        },
+        {
+          "text": "Vv",
+          "confidence": 0.5805
+        },
+        {
+          "text": "Vv",
+          "confidence": 0.5681
+        },
+        {
+          "text": "Text Size",
+          "confidence": 0.9659
+        },
+        {
+          "text": "tiny",
+          "confidence": 0.9619
+        },
+        {
+          "text": "Delete Old/Broken Boxes",
+          "confidence": 0.9412
+        },
+        {
+          "text": "BU-OB DISPLAY SETTINGS",
+          "confidence": 0.9477
+        },
+        {
+          "text": "Color",
+          "confidence": 0.9695
+        },
+        {
+          "text": "Border Color Text Color [|",
+          "confidence": 0.8942
+        },
+        {
+          "text": "BE-OB DISPLAY SETTINGS THE",
+          "confidence": 0.9576
+        },
+        {
+          "text": "Color",
+          "confidence": 0.9684
+        },
+        {
+          "text": "Border Color Text Color B",
+          "confidence": 0.9311
+        },
+        {
+          "text": "BU-BB & BU-MB DISPLAY SETTING",
+          "confidence": 0.9313
+        }
+      ]
+    },
+    {
+      "seconds": 13.5,
+      "frame": "04-0013.50s.jpg",
+      "lines": [
+        {
+          "text": "Inputs",
+          "confidence": 0.9559
+        },
+        {
+          "text": "Style",
+          "confidence": 0.9665
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9623
+        },
+        {
+          "text": "SETTINGS",
+          "confidence": 0.9563
+        },
+        {
+          "text": "ZigZag Length",
+          "confidence": 0.9433
+        },
+        {
+          "text": "Show Zigzag",
+          "confidence": 0.9667
+        },
+        {
+          "text": "0.273",
+          "confidence": 0.9654
+        },
+        {
+          "text": "Text Size",
+          "confidence": 0.9643
+        },
+        {
+          "text": "tiny",
+          "confidence": 0.9644
+        },
+        {
+          "text": "Vv",
+          "confidence": 0.5743
+        },
+        {
+          "text": "Delete Old/Broken Boxes",
+          "confidence": 0.9423
+        },
+        {
+          "text": "BU-OB DISPLAY SETTINGS",
+          "confidence": 0.9449
+        },
+        {
+          "text": "Color",
+          "confidence": 0.9685
+        },
+        {
+          "text": "Border Color a Text Color [|",
+          "confidence": 0.8556
+        },
+        {
+          "text": "BE-OB DISPLAY SETTINGS 273",
+          "confidence": 0.9577
+        },
+        {
+          "text": "Color",
+          "confidence": 0.9685
+        },
+        {
+          "text": "Border Color Text Color B",
+          "confidence": 0.9383
+        },
+        {
+          "text": "BU-BB & BU-MB DISPLAY SETTINGS",
+          "confidence": 0.9394
+        }
+      ]
+    },
+    {
+      "seconds": 16.87,
+      "frame": "05-0016.87s.jpg",
+      "lines": [
+        {
+          "text": "@",
+          "confidence": 0.8771
+        },
+        {
+          "text": "|",
+          "confidence": 0.9441
+        },
+        {
+          "text": "Is",
+          "confidence": 0.8466
+        }
+      ]
+    },
+    {
+      "seconds": 20.24,
+      "frame": "06-0020.24s.jpg",
+      "lines": [
+        {
+          "text": "SIGNAL",
+          "confidence": 0.9663
+        }
+      ]
+    },
+    {
+      "seconds": 23.62,
+      "frame": "07-0023.62s.jpg",
+      "lines": [
+        {
+          "text": "a",
+          "confidence": 0.5549
+        },
+        {
+          "text": "SELLISHORT",
+          "confidence": 0.9136
+        }
+      ]
+    }
+  ]
+}

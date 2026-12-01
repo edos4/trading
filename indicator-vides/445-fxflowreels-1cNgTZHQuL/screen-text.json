@@ -1,0 +1,329 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Trading Setup (RECREATION)",
+          "confidence": 0.9505
+        },
+        {
+          "text": "Target",
+          "confidence": 0.9684
+        },
+        {
+          "text": "i\"",
+          "confidence": 0.5811
+        },
+        {
+          "text": "No,",
+          "confidence": 0.6099
+        },
+        {
+          "text": "i",
+          "confidence": 0.6387
+        },
+        {
+          "text": "CT",
+          "confidence": 0.5566
+        },
+        {
+          "text": "|",
+          "confidence": 0.8264
+        },
+        {
+          "text": "try",
+          "confidence": 0.621
+        },
+        {
+          "text": "Bos",
+          "confidence": 0.6982
+        },
+        {
+          "text": "Stop-Loss",
+          "confidence": 0.9679
+        },
+        {
+          "text": "@FX SMC MASTER™",
+          "confidence": 0.9257
+        }
+      ]
+    },
+    {
+      "seconds": 2.13,
+      "frame": "01-0002.13s.jpg",
+      "lines": [
+        {
+          "text": "Trading Setup (RECREATION)",
+          "confidence": 0.8436
+        },
+        {
+          "text": "Target",
+          "confidence": 0.9655
+        },
+        {
+          "text": "2.",
+          "confidence": 0.6821
+        },
+        {
+          "text": "i",
+          "confidence": 0.7452
+        },
+        {
+          "text": "|",
+          "confidence": 0.8004
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9694
+        },
+        {
+          "text": "Bos",
+          "confidence": 0.9196
+        },
+        {
+          "text": "Stop-Loss",
+          "confidence": 0.9568
+        },
+        {
+          "text": "|",
+          "confidence": 0.6622
+        },
+        {
+          "text": "@FX SMC MASTER™",
+          "confidence": 0.9245
+        }
+      ]
+    },
+    {
+      "seconds": 4.25,
+      "frame": "02-0004.25s.jpg",
+      "lines": [
+        {
+          "text": "Trading Setup",
+          "confidence": 0.961
+        },
+        {
+          "text": "Target",
+          "confidence": 0.9647
+        },
+        {
+          "text": "2.",
+          "confidence": 0.7119
+        },
+        {
+          "text": "i\"",
+          "confidence": 0.5762
+        },
+        {
+          "text": "No,",
+          "confidence": 0.5676
+        },
+        {
+          "text": "i",
+          "confidence": 0.6869
+        },
+        {
+          "text": "|",
+          "confidence": 0.8224
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9698
+        },
+        {
+          "text": "Bos",
+          "confidence": 0.9507
+        },
+        {
+          "text": "Stop-Loss",
+          "confidence": 0.9597
+        },
+        {
+          "text": "|",
+          "confidence": 0.619
+        },
+        {
+          "text": "@FX SMC MASTER™",
+          "confidence": 0.9267
+        }
+      ]
+    },
+    {
+      "seconds": 6.38,
+      "frame": "03-0006.38s.jpg",
+      "lines": [
+        {
+          "text": "Trading Setup",
+          "confidence": 0.9614
+        },
+        {
+          "text": "Target",
+          "confidence": 0.9686
+        },
+        {
+          "text": "i",
+          "confidence": 0.934
+        }
+      ]
+    },
+    {
+      "seconds": 8.5,
+      "frame": "04-0008.50s.jpg",
+      "lines": [
+        {
+          "text": "Trading Setup",
+          "confidence": 0.9614
+        },
+        {
+          "text": "Target",
+          "confidence": 0.9686
+        },
+        {
+          "text": "i",
+          "confidence": 0.934
+        }
+      ]
+    },
+    {
+      "seconds": 10.63,
+      "frame": "05-0010.63s.jpg",
+      "lines": [
+        {
+          "text": "Trading Setup",
+          "confidence": 0.96
+        },
+        {
+          "text": "Target",
+          "confidence": 0.9632
+        },
+        {
+          "text": "i",
+          "confidence": 0.9325
+        },
+        {
+          "text": "|",
+          "confidence": 0.8473
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9695
+        },
+        {
+          "text": "Bos",
+          "confidence": 0.906
+        },
+        {
+          "text": "\\",
+          "confidence": 0.8198
+        },
+        {
+          "text": "Stop-Loss",
+          "confidence": 0.9681
+        },
+        {
+          "text": "|",
+          "confidence": 0.6959
+        },
+        {
+          "text": "@FX SMC MASTER™",
+          "confidence": 0.9255
+        }
+      ]
+    },
+    {
+      "seconds": 12.76,
+      "frame": "06-0012.76s.jpg",
+      "lines": [
+        {
+          "text": "Trading Setup",
+          "confidence": 0.96
+        },
+        {
+          "text": "Target",
+          "confidence": 0.9632
+        },
+        {
+          "text": "i",
+          "confidence": 0.9325
+        },
+        {
+          "text": "|",
+          "confidence": 0.8473
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9695
+        },
+        {
+          "text": "Bos",
+          "confidence": 0.906
+        },
+        {
+          "text": "\\",
+          "confidence": 0.8198
+        },
+        {
+          "text": "Stop-Loss",
+          "confidence": 0.9681
+        },
+        {
+          "text": "|",
+          "confidence": 0.6959
+        },
+        {
+          "text": "@FX SMC MASTER™",
+          "confidence": 0.9255
+        }
+      ]
+    },
+    {
+      "seconds": 14.88,
+      "frame": "07-0014.88s.jpg",
+      "lines": [
+        {
+          "text": "Trading Setup",
+          "confidence": 0.96
+        },
+        {
+          "text": "Target",
+          "confidence": 0.9632
+        },
+        {
+          "text": "i",
+          "confidence": 0.9325
+        },
+        {
+          "text": "|",
+          "confidence": 0.8473
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9695
+        },
+        {
+          "text": "Bos",
+          "confidence": 0.906
+        },
+        {
+          "text": "\\",
+          "confidence": 0.8198
+        },
+        {
+          "text": "Stop-Loss",
+          "confidence": 0.9681
+        },
+        {
+          "text": "|",
+          "confidence": 0.6959
+        },
+        {
+          "text": "@FX SMC MASTER™",
+          "confidence": 0.9255
+        }
+      ]
+    }
+  ]
+}

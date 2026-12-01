@@ -1,0 +1,24 @@
+{
+  "index": 331,
+  "creator": "Bryan Lee",
+  "url": "https://www.facebook.com/share/r/1GgNZPcfLx/",
+  "group": "9:12 AM (16)",
+  "directory": "331-bryan-lee-1GgNZPcfLx",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:16:29.465994+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 4856730,
+    "sha256": "f8d85199d5ed42104e0472cd2d7b845711ec1067542a7b9929ac715e7c9aab8b",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:16:34.575470+00:00"
+  },
+  "title": "Beginner level routine to get fit from home",
+  "video_id": "1717446126006970",
+  "duration": 22.84,
+  "resolved_url": "https://m.facebook.com/watch/?v=1717446126006970&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.324756+00:00",
+  "review_method": "manual synthesis of full transcript, caption and original chart evidence"
+}

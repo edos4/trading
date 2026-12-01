@@ -1,0 +1,3867 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T12:54:33.043163+00:00",
+  "language": "en",
+  "language_probability": 0.9992110729217529,
+  "duration": 1258.0353125,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.8,
+      "text": "In this video, I'm going to be breaking down the easiest way to start day trading from scratch,",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 4.8,
+      "end": 9.36,
+      "text": "even if you're a complete beginner. And this is the same exact approach that took me from",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 9.36,
+      "end": 14.24,
+      "text": "blowing accounts and losing money to where I'm at today, consistently making over a hundred",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 14.24,
+      "end": 19.2,
+      "text": "thousand dollars every single month from trading. Now look, I know that all sounds so amazing,",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 19.2,
+      "end": 23.36,
+      "text": "but it's important that you first understand that trading is not a get rich quick thing.",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 23.36,
+      "end": 27.92,
+      "text": "It honestly took me over three years of trial and error to get to the point I'm at now.",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 27.92,
+      "end": 31.52,
+      "text": "But if I just had this guide when I first started,",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.043
+    },
+    {
+      "start": 31.52,
+      "end": 34.24,
+      "text": "I'm sure I would have gotten here a whole lot faster.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.043
+    },
+    {
+      "start": 34.24,
+      "end": 36.88,
+      "text": "With that being said, let's dive right into this.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.043
+    },
+    {
+      "start": 38.72,
+      "end": 41.28,
+      "text": "Now, first of all, what the heck even is date trading?",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.043
+    },
+    {
+      "start": 41.28,
+      "end": 42.92,
+      "text": "So you probably heard like your parents",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.043
+    },
+    {
+      "start": 42.92,
+      "end": 44.44,
+      "text": "or like grandparents or stuff,",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.043
+    },
+    {
+      "start": 44.44,
+      "end": 46.96,
+      "text": "tend to go buy stocks or you probably see in movies",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.043
+    },
+    {
+      "start": 46.96,
+      "end": 48.84,
+      "text": "like Wolf of Wall Street, people buying stocks",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.043
+    },
+    {
+      "start": 48.84,
+      "end": 51.8,
+      "text": "and holding it for months or years at a time.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.043
+    },
+    {
+      "start": 51.8,
+      "end": 54.2,
+      "text": "That's cool and all, but it's super boring",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.043
+    },
+    {
+      "start": 54.2,
+      "end": 56.04,
+      "text": "and it takes a really long amount of time",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.043
+    },
+    {
+      "start": 56.04,
+      "end": 57.92,
+      "text": "and you have to have a bunch of money",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.104
+    },
+    {
+      "start": 57.92,
+      "end": 60.4,
+      "text": "to actually be able to see any type of profits.",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.104
+    },
+    {
+      "start": 60.4,
+      "end": 61.96,
+      "text": "Day trading is completely different.",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.104
+    },
+    {
+      "start": 61.96,
+      "end": 64.04,
+      "text": "With day trading, you're honestly able to get",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.104
+    },
+    {
+      "start": 64.04,
+      "end": 65.64,
+      "text": "in and out of trades very fast,",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.104
+    },
+    {
+      "start": 65.64,
+      "end": 68.24,
+      "text": "sometimes within a few seconds, a few minutes,",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.104
+    },
+    {
+      "start": 68.24,
+      "end": 69.92,
+      "text": "at max a few hours.",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.104
+    },
+    {
+      "start": 69.92,
+      "end": 71.24,
+      "text": "And the reason why that's great",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.104
+    },
+    {
+      "start": 71.24,
+      "end": 73.6,
+      "text": "is because it allows you to actually make money",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.104
+    },
+    {
+      "start": 73.6,
+      "end": 74.44,
+      "text": "a lot faster.",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.104
+    },
+    {
+      "start": 74.44,
+      "end": 76.44,
+      "text": "You don't have to wait for three months",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.104
+    },
+    {
+      "start": 76.44,
+      "end": 78.56,
+      "text": "just for a stock to go up a little bit.",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.104
+    },
+    {
+      "start": 78.56,
+      "end": 80.0,
+      "text": "You can get in and out of trades",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.104
+    },
+    {
+      "start": 80.0,
+      "end": 81.76,
+      "text": "and make a good amount of money",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.104
+    },
+    {
+      "start": 81.76,
+      "end": 84.08,
+      "text": "without having to spend a whole lot of time",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.104
+    },
+    {
+      "start": 84.08,
+      "end": 86.08,
+      "text": "looking at the charts or waiting around.",
+      "avg_logprob": -0.08,
+      "no_speech_prob": 0.211
+    },
+    {
+      "start": 86.08,
+      "end": 88.68,
+      "text": "Another amazing reason that day trading is so good",
+      "avg_logprob": -0.08,
+      "no_speech_prob": 0.211
+    },
+    {
+      "start": 88.68,
+      "end": 90.16,
+      "text": "is because you don't need a bunch of money",
+      "avg_logprob": -0.08,
+      "no_speech_prob": 0.211
+    },
+    {
+      "start": 90.16,
+      "end": 92.52,
+      "text": "to make decent money with day trading.",
+      "avg_logprob": -0.08,
+      "no_speech_prob": 0.211
+    },
+    {
+      "start": 92.52,
+      "end": 93.72,
+      "text": "And later on inside this video,",
+      "avg_logprob": -0.08,
+      "no_speech_prob": 0.211
+    },
+    {
+      "start": 93.72,
+      "end": 95.52,
+      "text": "I'm gonna give you guys a hack",
+      "avg_logprob": -0.08,
+      "no_speech_prob": 0.211
+    },
+    {
+      "start": 95.52,
+      "end": 97.24,
+      "text": "that allows you to actually be able",
+      "avg_logprob": -0.08,
+      "no_speech_prob": 0.211
+    },
+    {
+      "start": 97.24,
+      "end": 99.52,
+      "text": "to use other people's money to trade with",
+      "avg_logprob": -0.08,
+      "no_speech_prob": 0.211
+    },
+    {
+      "start": 99.52,
+      "end": 100.96,
+      "text": "so you don't have to risk your rent money,",
+      "avg_logprob": -0.08,
+      "no_speech_prob": 0.211
+    },
+    {
+      "start": 100.96,
+      "end": 103.04,
+      "text": "your college tuition, your chipotle money,",
+      "avg_logprob": -0.08,
+      "no_speech_prob": 0.211
+    },
+    {
+      "start": 103.04,
+      "end": 104.04,
+      "text": "whatever it is for you.",
+      "avg_logprob": -0.08,
+      "no_speech_prob": 0.211
+    },
+    {
+      "start": 104.04,
+      "end": 105.72,
+      "text": "Like I said, we'll dive deep into that",
+      "avg_logprob": -0.08,
+      "no_speech_prob": 0.211
+    },
+    {
+      "start": 105.72,
+      "end": 107.16,
+      "text": "later on inside of this video.",
+      "avg_logprob": -0.08,
+      "no_speech_prob": 0.211
+    },
+    {
+      "start": 107.16,
+      "end": 108.04,
+      "text": "Now, I'll be honest,",
+      "avg_logprob": -0.08,
+      "no_speech_prob": 0.211
+    },
+    {
+      "start": 108.04,
+      "end": 110.72,
+      "text": "I think there's a few myths around day trading",
+      "avg_logprob": -0.08,
+      "no_speech_prob": 0.211
+    },
+    {
+      "start": 110.72,
+      "end": 112.12,
+      "text": "and I just want to clear them out",
+      "avg_logprob": -0.08,
+      "no_speech_prob": 0.211
+    },
+    {
+      "start": 112.12,
+      "end": 114.04,
+      "text": "before we even get into this video.",
+      "avg_logprob": -0.08,
+      "no_speech_prob": 0.211
+    },
+    {
+      "start": 114.04,
+      "end": 116.34,
+      "text": "First of all, people say day trading is hard.",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 116.34,
+      "end": 119.28,
+      "text": "Day trading is really not as hard as you think it is.",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 119.28,
+      "end": 120.56,
+      "text": "Yes, it is a journey.",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 120.56,
+      "end": 123.2,
+      "text": "Yes, it is something that you have to dedicate time to,",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 123.2,
+      "end": 124.12,
+      "text": "but it's not that hard.",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 124.12,
+      "end": 125.4,
+      "text": "It's actually very simple.",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 125.4,
+      "end": 126.88,
+      "text": "And when you finish this video,",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 126.88,
+      "end": 128.68,
+      "text": "you're gonna see exactly how simple it is",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 128.68,
+      "end": 130.7,
+      "text": "and how easy it is to actually implement",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 130.7,
+      "end": 132.72,
+      "text": "all the things that I talk about inside this video.",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 132.72,
+      "end": 134.4,
+      "text": "I've also heard a bunch that trading",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 134.4,
+      "end": 135.48,
+      "text": "is just like gambling,",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 135.48,
+      "end": 137.36,
+      "text": "and that couldn't be further from the truth.",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 137.36,
+      "end": 139.54,
+      "text": "With gambling, you're just hoping",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 139.54,
+      "end": 140.56,
+      "text": "that something happens.",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 140.56,
+      "end": 142.36,
+      "text": "With trading, you have a system",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 142.36,
+      "end": 145.62,
+      "text": "that has proven data that over a period of time,",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.12
+    },
+    {
+      "start": 145.62,
+      "end": 147.82,
+      "text": "this will play out in your favor.",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.12
+    },
+    {
+      "start": 147.82,
+      "end": 150.58,
+      "text": "It's more so like you're the casino at that point",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.12
+    },
+    {
+      "start": 150.58,
+      "end": 152.58,
+      "text": "versus the gambler when it comes to day trading,",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.12
+    },
+    {
+      "start": 152.58,
+      "end": 154.18,
+      "text": "when you're trading with the right system.",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.12
+    },
+    {
+      "start": 154.18,
+      "end": 156.7,
+      "text": "Now, we'll get into systems and strategies later on",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.12
+    },
+    {
+      "start": 156.7,
+      "end": 157.54,
+      "text": "inside this video.",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.12
+    },
+    {
+      "start": 157.54,
+      "end": 159.86,
+      "text": "I'll actually share with you guys my favorite strategy",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.12
+    },
+    {
+      "start": 159.86,
+      "end": 161.28,
+      "text": "to use when I'm day trading.",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.12
+    },
+    {
+      "start": 161.28,
+      "end": 162.78,
+      "text": "So you don't have to worry about that.",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.12
+    },
+    {
+      "start": 162.78,
+      "end": 165.06,
+      "text": "People also think that you need like some crazy",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.12
+    },
+    {
+      "start": 165.06,
+      "end": 167.42,
+      "text": "type of setup, like a $10,000 computer",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.12
+    },
+    {
+      "start": 167.42,
+      "end": 170.26,
+      "text": "and 13 different screens on your table.",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.12
+    },
+    {
+      "start": 170.26,
+      "end": 171.78,
+      "text": "That is a lie.",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.12
+    },
+    {
+      "start": 171.78,
+      "end": 174.38,
+      "text": "when I'm traveling and I'm trading from like Dubai",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.359
+    },
+    {
+      "start": 174.38,
+      "end": 176.76,
+      "text": "or Thailand or any of these places,",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.359
+    },
+    {
+      "start": 176.76,
+      "end": 178.66,
+      "text": "I simply have a laptop or my phone.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.359
+    },
+    {
+      "start": 178.66,
+      "end": 180.5,
+      "text": "I have a lot of traders that trade",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.359
+    },
+    {
+      "start": 180.5,
+      "end": 181.82,
+      "text": "straight from this thing right here.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.359
+    },
+    {
+      "start": 181.82,
+      "end": 183.98,
+      "text": "Now, I'll be honest, I wouldn't suggest you learning",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.359
+    },
+    {
+      "start": 183.98,
+      "end": 185.18,
+      "text": "how to trade with your phone",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.359
+    },
+    {
+      "start": 185.18,
+      "end": 186.94,
+      "text": "because the screen is so small,",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.359
+    },
+    {
+      "start": 186.94,
+      "end": 189.34,
+      "text": "but if you need to, you can trade from your phone.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.359
+    },
+    {
+      "start": 189.34,
+      "end": 192.3,
+      "text": "I've made tens, if not hundreds of thousands of dollars",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.359
+    },
+    {
+      "start": 192.3,
+      "end": 193.7,
+      "text": "trading from my phone.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.359
+    },
+    {
+      "start": 193.7,
+      "end": 194.74,
+      "text": "I'm saying all this to say,",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.359
+    },
+    {
+      "start": 194.74,
+      "end": 196.42,
+      "text": "you don't need a crazy setup.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.359
+    },
+    {
+      "start": 196.42,
+      "end": 198.82,
+      "text": "You don't need a super expensive computer",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.359
+    },
+    {
+      "start": 198.82,
+      "end": 201.26,
+      "text": "or 13 different TV screens",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.359
+    },
+    {
+      "start": 201.26,
+      "end": 204.9,
+      "text": "As long as your laptop or your PC has Wi-Fi, you are good.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.116
+    },
+    {
+      "start": 204.9,
+      "end": 206.66,
+      "text": "And as long as it's not super laggy,",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.116
+    },
+    {
+      "start": 206.66,
+      "end": 210.74,
+      "text": "like it's a fucking 1993 PC, you're good.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.116
+    },
+    {
+      "start": 210.74,
+      "end": 213.78,
+      "text": "But it doesn't have to be anything crazy expensive",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.116
+    },
+    {
+      "start": 213.78,
+      "end": 216.38,
+      "text": "or any type of gaming computer or anything like that.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.116
+    },
+    {
+      "start": 216.38,
+      "end": 219.1,
+      "text": "Another huge myth is that it's way too risky",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.116
+    },
+    {
+      "start": 219.1,
+      "end": 221.66,
+      "text": "and like you need a whole bunch of money to trade with.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.116
+    },
+    {
+      "start": 221.66,
+      "end": 223.5,
+      "text": "And as I mentioned later on inside this video,",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.116
+    },
+    {
+      "start": 223.5,
+      "end": 225.22,
+      "text": "I'm gonna not just discredit that",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.116
+    },
+    {
+      "start": 225.22,
+      "end": 226.78,
+      "text": "but show you guys how you don't have",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.116
+    },
+    {
+      "start": 226.78,
+      "end": 228.12,
+      "text": "to have a whole bunch of money.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.116
+    },
+    {
+      "start": 228.12,
+      "end": 230.52,
+      "text": "But the whole risk part where people say it's risky,",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.116
+    },
+    {
+      "start": 230.52,
+      "end": 233.62,
+      "text": "Anything can be risky if you don't know what you're doing.",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.157
+    },
+    {
+      "start": 233.62,
+      "end": 235.42,
+      "text": "That's the point of you watching this video.",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.157
+    },
+    {
+      "start": 235.42,
+      "end": 238.86,
+      "text": "That's the point of me sharing my nine years worth of data",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.157
+    },
+    {
+      "start": 238.86,
+      "end": 241.18,
+      "text": "and nine years worth of knowledge that I've gotten",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.157
+    },
+    {
+      "start": 241.18,
+      "end": 242.38,
+      "text": "from trading these markets.",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.157
+    },
+    {
+      "start": 242.38,
+      "end": 246.18,
+      "text": "That way you don't have to have a risky trading career.",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.157
+    },
+    {
+      "start": 246.18,
+      "end": 249.5,
+      "text": "You are in complete control of how much money you're risking,",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.157
+    },
+    {
+      "start": 249.5,
+      "end": 251.78,
+      "text": "therefore making day trading not risky.",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.157
+    },
+    {
+      "start": 251.78,
+      "end": 252.9,
+      "text": "Especially with the system",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.157
+    },
+    {
+      "start": 252.9,
+      "end": 255.02,
+      "text": "that we're gonna go over later on inside this video,",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.157
+    },
+    {
+      "start": 255.02,
+      "end": 257.4,
+      "text": "you're gonna see just how not risky",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.157
+    },
+    {
+      "start": 257.4,
+      "end": 258.7,
+      "text": "trading can actually be.",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.157
+    },
+    {
+      "start": 258.7,
+      "end": 259.86,
+      "text": "Now when it comes to day trading,",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.157
+    },
+    {
+      "start": 259.86,
+      "end": 262.14,
+      "text": "there's so many things that you can actually day trade.",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.168
+    },
+    {
+      "start": 262.14,
+      "end": 264.9,
+      "text": "You can day trade crypto, you can day trade stocks,",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.168
+    },
+    {
+      "start": 264.9,
+      "end": 267.1,
+      "text": "you can trade options, Forex,",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.168
+    },
+    {
+      "start": 267.1,
+      "end": 268.9,
+      "text": "and then there's something called futures.",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.168
+    },
+    {
+      "start": 268.9,
+      "end": 270.94,
+      "text": "Futures is what I personally trade",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.168
+    },
+    {
+      "start": 270.94,
+      "end": 273.66,
+      "text": "and what I use you recommend for beginners to trade.",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.168
+    },
+    {
+      "start": 273.66,
+      "end": 276.06,
+      "text": "Reason being, it's extremely simple.",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.168
+    },
+    {
+      "start": 276.06,
+      "end": 278.38,
+      "text": "It's easy to manage your risk.",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.168
+    },
+    {
+      "start": 278.38,
+      "end": 281.34,
+      "text": "Strategies work very well trading futures",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.168
+    },
+    {
+      "start": 281.34,
+      "end": 284.3,
+      "text": "and it's not a whole complicated system for you to learn.",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.168
+    },
+    {
+      "start": 284.3,
+      "end": 285.38,
+      "text": "So throughout this video,",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.168
+    },
+    {
+      "start": 285.38,
+      "end": 287.64,
+      "text": "we're gonna be focusing on futures trading,",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.168
+    },
+    {
+      "start": 287.64,
+      "end": 289.78,
+      "text": "but keep in mind, anything you learn in this,",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.168
+    },
+    {
+      "start": 289.78,
+      "end": 290.9,
+      "text": "besides like the platforms,",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.111
+    },
+    {
+      "start": 290.9,
+      "end": 292.1,
+      "text": "because there'll be different platforms",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.111
+    },
+    {
+      "start": 292.1,
+      "end": 294.14,
+      "text": "if you wanna trade other instruments.",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.111
+    },
+    {
+      "start": 294.14,
+      "end": 295.9,
+      "text": "But everything you learn in this video",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.111
+    },
+    {
+      "start": 295.9,
+      "end": 298.16,
+      "text": "can be applied across other fields.",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.111
+    },
+    {
+      "start": 298.16,
+      "end": 300.74,
+      "text": "If you wanna use it to trade crypto, you can.",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.111
+    },
+    {
+      "start": 300.74,
+      "end": 302.42,
+      "text": "If you wanna use the straight options, you can.",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.111
+    },
+    {
+      "start": 302.42,
+      "end": 303.26,
+      "text": "And I know all this",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.111
+    },
+    {
+      "start": 303.26,
+      "end": 306.02,
+      "text": "because originally I actually started trading crypto",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.111
+    },
+    {
+      "start": 306.02,
+      "end": 308.5,
+      "text": "and then I traded Forex, then I traded futures,",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.111
+    },
+    {
+      "start": 308.5,
+      "end": 309.7,
+      "text": "I trade options as well.",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.111
+    },
+    {
+      "start": 309.7,
+      "end": 312.02,
+      "text": "I trade every single market at this point",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.111
+    },
+    {
+      "start": 312.02,
+      "end": 312.94,
+      "text": "and they're all the same.",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.111
+    },
+    {
+      "start": 312.94,
+      "end": 314.58,
+      "text": "Once you learn the foundation,",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.111
+    },
+    {
+      "start": 314.58,
+      "end": 317.02,
+      "text": "the things that we're gonna go over inside this video,",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.111
+    },
+    {
+      "start": 317.02,
+      "end": 319.5,
+      "text": "you can use it in any market at all.",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.111
+    },
+    {
+      "start": 319.5,
+      "end": 322.42,
+      "text": "Now before we get into the platforms and strategies to use,",
+      "avg_logprob": -0.089,
+      "no_speech_prob": 0.078
+    },
+    {
+      "start": 322.42,
+      "end": 325.02,
+      "text": "there's one important thing that we need to go over",
+      "avg_logprob": -0.089,
+      "no_speech_prob": 0.078
+    },
+    {
+      "start": 325.02,
+      "end": 327.66,
+      "text": "and that is the psychology when it comes to trading.",
+      "avg_logprob": -0.089,
+      "no_speech_prob": 0.078
+    },
+    {
+      "start": 327.66,
+      "end": 329.58,
+      "text": "Trust me, don't skip this part.",
+      "avg_logprob": -0.089,
+      "no_speech_prob": 0.078
+    },
+    {
+      "start": 329.58,
+      "end": 331.1,
+      "text": "If you don't know what I'm talking about,",
+      "avg_logprob": -0.089,
+      "no_speech_prob": 0.078
+    },
+    {
+      "start": 331.1,
+      "end": 332.98,
+      "text": "it is the mental part of trading.",
+      "avg_logprob": -0.089,
+      "no_speech_prob": 0.078
+    },
+    {
+      "start": 332.98,
+      "end": 335.26,
+      "text": "I'll be honest, you can learn how to read charts",
+      "avg_logprob": -0.089,
+      "no_speech_prob": 0.078
+    },
+    {
+      "start": 335.26,
+      "end": 336.54,
+      "text": "which we're gonna get into in this video.",
+      "avg_logprob": -0.089,
+      "no_speech_prob": 0.078
+    },
+    {
+      "start": 336.54,
+      "end": 338.1,
+      "text": "You can learn a strategy",
+      "avg_logprob": -0.089,
+      "no_speech_prob": 0.078
+    },
+    {
+      "start": 338.1,
+      "end": 339.26,
+      "text": "which we're gonna get into in this video.",
+      "avg_logprob": -0.089,
+      "no_speech_prob": 0.078
+    },
+    {
+      "start": 339.26,
+      "end": 342.82,
+      "text": "You can learn literally all the things about trading",
+      "avg_logprob": -0.089,
+      "no_speech_prob": 0.078
+    },
+    {
+      "start": 342.82,
+      "end": 344.78,
+      "text": "in a week or two weeks.",
+      "avg_logprob": -0.089,
+      "no_speech_prob": 0.078
+    },
+    {
+      "start": 344.78,
+      "end": 347.2,
+      "text": "The hard part that takes people sometimes years",
+      "avg_logprob": -0.089,
+      "no_speech_prob": 0.078
+    },
+    {
+      "start": 347.2,
+      "end": 349.64,
+      "text": "to master is the mental game with trading.",
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.364
+    },
+    {
+      "start": 349.64,
+      "end": 352.6,
+      "text": "And people think that this is some easy thing",
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.364
+    },
+    {
+      "start": 352.6,
+      "end": 354.76,
+      "text": "where you're just like, no, I'm pretty strong.",
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.364
+    },
+    {
+      "start": 354.76,
+      "end": 355.72,
+      "text": "I'm really disciplined.",
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.364
+    },
+    {
+      "start": 355.72,
+      "end": 357.36,
+      "text": "I hear that all the time from my students.",
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.364
+    },
+    {
+      "start": 357.36,
+      "end": 359.24,
+      "text": "I'm like, yeah, I'm really disciplined person.",
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.364
+    },
+    {
+      "start": 359.24,
+      "end": 360.68,
+      "text": "I'm not gonna struggle with this.",
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.364
+    },
+    {
+      "start": 360.68,
+      "end": 363.18,
+      "text": "Everybody struggles with the mental part of trading.",
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.364
+    },
+    {
+      "start": 363.18,
+      "end": 365.68,
+      "text": "But we're about to dive into the key things",
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.364
+    },
+    {
+      "start": 365.68,
+      "end": 367.72,
+      "text": "that if you could just focus on and remember",
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.364
+    },
+    {
+      "start": 367.72,
+      "end": 369.32,
+      "text": "throughout your trading career,",
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.364
+    },
+    {
+      "start": 369.32,
+      "end": 372.36,
+      "text": "you will skip so many years of failure,",
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.364
+    },
+    {
+      "start": 372.36,
+      "end": 374.56,
+      "text": "so many years of losing money,",
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.364
+    },
+    {
+      "start": 374.56,
+      "end": 377.56,
+      "text": "so many years of just trial and tribulations",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.12
+    },
+    {
+      "start": 377.56,
+      "end": 379.12,
+      "text": "that you don't wanna have to go through.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.12
+    },
+    {
+      "start": 379.12,
+      "end": 381.52,
+      "text": "So that being said, this is a very important part.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.12
+    },
+    {
+      "start": 381.52,
+      "end": 383.64,
+      "text": "Please pay attention, let's get into it.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.12
+    },
+    {
+      "start": 383.64,
+      "end": 386.04,
+      "text": "So as I mentioned, we're about to go through my eight",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.12
+    },
+    {
+      "start": 386.04,
+      "end": 388.36,
+      "text": "principles that have allowed me to teach this",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.12
+    },
+    {
+      "start": 388.36,
+      "end": 391.56,
+      "text": "not only for myself to master the mental game of trading,",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.12
+    },
+    {
+      "start": 391.56,
+      "end": 393.52,
+      "text": "but also this is exactly what I teach people",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.12
+    },
+    {
+      "start": 393.52,
+      "end": 396.44,
+      "text": "inside of my inner circle to go from being unprofitable",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.12
+    },
+    {
+      "start": 396.44,
+      "end": 399.32,
+      "text": "into actual consistent traders.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.12
+    },
+    {
+      "start": 399.32,
+      "end": 400.52,
+      "text": "So let's get into it.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.12
+    },
+    {
+      "start": 400.52,
+      "end": 402.6,
+      "text": "This all started with five years of failure.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.12
+    },
+    {
+      "start": 402.6,
+      "end": 405.08,
+      "text": "Realistically, I never knew that the mental game",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 405.08,
+      "end": 406.94,
+      "text": "was such a huge part of trading.",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 406.94,
+      "end": 410.4,
+      "text": "But realistically, in order to be successful in trading,",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 410.4,
+      "end": 412.84,
+      "text": "you have to focus 80% of your efforts",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 412.84,
+      "end": 415.72,
+      "text": "on the mental part of trading and the psychology of trading",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 415.72,
+      "end": 417.92,
+      "text": "and only 20% of it on technical,",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 417.92,
+      "end": 420.52,
+      "text": "which technical is simply just like the charts",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 420.52,
+      "end": 422.6,
+      "text": "or the candlesticks or the different strategies.",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 422.6,
+      "end": 424.36,
+      "text": "Now before we hop into the principles,",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 424.36,
+      "end": 425.52,
+      "text": "this is what I've noticed",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 425.52,
+      "end": 428.32,
+      "text": "from teaching over 40,000 people how to trade.",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 428.32,
+      "end": 430.4,
+      "text": "This is why most beginners fail.",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 430.4,
+      "end": 432.72,
+      "text": "Number one, they fail because of their emotions.",
+      "avg_logprob": -0.092,
+      "no_speech_prob": 0.058
+    },
+    {
+      "start": 432.72,
+      "end": 437.12,
+      "text": "Their emotions cause them to cut their trades way too short.",
+      "avg_logprob": -0.092,
+      "no_speech_prob": 0.058
+    },
+    {
+      "start": 437.12,
+      "end": 438.72,
+      "text": "It causes them to be too greedy",
+      "avg_logprob": -0.092,
+      "no_speech_prob": 0.058
+    },
+    {
+      "start": 438.72,
+      "end": 441.4,
+      "text": "and try and make way more money than they were supposed to.",
+      "avg_logprob": -0.092,
+      "no_speech_prob": 0.058
+    },
+    {
+      "start": 441.4,
+      "end": 444.4,
+      "text": "It causes them to revenge trade and blow up their account,",
+      "avg_logprob": -0.092,
+      "no_speech_prob": 0.058
+    },
+    {
+      "start": 444.4,
+      "end": 446.48,
+      "text": "simply put, when they lose a trade,",
+      "avg_logprob": -0.092,
+      "no_speech_prob": 0.058
+    },
+    {
+      "start": 446.48,
+      "end": 447.96,
+      "text": "they try and make the money back,",
+      "avg_logprob": -0.092,
+      "no_speech_prob": 0.058
+    },
+    {
+      "start": 447.96,
+      "end": 450.08,
+      "text": "lose more trade, try and make the money back again,",
+      "avg_logprob": -0.092,
+      "no_speech_prob": 0.058
+    },
+    {
+      "start": 450.08,
+      "end": 451.6,
+      "text": "lose more trade, and they end up losing",
+      "avg_logprob": -0.092,
+      "no_speech_prob": 0.058
+    },
+    {
+      "start": 451.6,
+      "end": 453.08,
+      "text": "all of the money inside of their account.",
+      "avg_logprob": -0.092,
+      "no_speech_prob": 0.058
+    },
+    {
+      "start": 453.08,
+      "end": 454.56,
+      "text": "These are all the things that I noticed",
+      "avg_logprob": -0.092,
+      "no_speech_prob": 0.058
+    },
+    {
+      "start": 454.56,
+      "end": 456.08,
+      "text": "with most beginners.",
+      "avg_logprob": -0.092,
+      "no_speech_prob": 0.058
+    },
+    {
+      "start": 456.08,
+      "end": 457.32,
+      "text": "It's that emotional part",
+      "avg_logprob": -0.092,
+      "no_speech_prob": 0.058
+    },
+    {
+      "start": 457.32,
+      "end": 459.4,
+      "text": "that absolutely has them in a choke hold.",
+      "avg_logprob": -0.092,
+      "no_speech_prob": 0.058
+    },
+    {
+      "start": 459.4,
+      "end": 461.08,
+      "text": "But don't worry, eight Pinchables",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.09
+    },
+    {
+      "start": 461.08,
+      "end": 463.4,
+      "text": "are about to dive through that and fix all that.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.09
+    },
+    {
+      "start": 463.4,
+      "end": 466.72,
+      "text": "Now, the next thing I notice is that they have no plan.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.09
+    },
+    {
+      "start": 466.72,
+      "end": 469.12,
+      "text": "They think this is gambling, like I was mentioning before,",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.09
+    },
+    {
+      "start": 469.12,
+      "end": 470.46,
+      "text": "they think you can come in here,",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.09
+    },
+    {
+      "start": 470.46,
+      "end": 472.38,
+      "text": "just press buttons and make a bunch of money.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.09
+    },
+    {
+      "start": 472.38,
+      "end": 473.36,
+      "text": "That's not how it works.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.09
+    },
+    {
+      "start": 473.36,
+      "end": 476.56,
+      "text": "You need to treat trading like it is a business.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.09
+    },
+    {
+      "start": 476.56,
+      "end": 478.0,
+      "text": "You need to have a plan.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.09
+    },
+    {
+      "start": 478.0,
+      "end": 480.04,
+      "text": "Most beginners, they have no plan,",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.09
+    },
+    {
+      "start": 480.04,
+      "end": 482.94,
+      "text": "no entry, no exit, no risk.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.09
+    },
+    {
+      "start": 482.94,
+      "end": 485.16,
+      "text": "Every trade, they're literally just guessing on.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.09
+    },
+    {
+      "start": 485.16,
+      "end": 487.88,
+      "text": "They're just doing things sporadically.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.09
+    },
+    {
+      "start": 487.88,
+      "end": 490.5,
+      "text": "And then the third thing is that they're over trading.",
+      "avg_logprob": -0.076,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 490.5,
+      "end": 494.1,
+      "text": "They confuse the amount of trades that they take",
+      "avg_logprob": -0.076,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 494.1,
+      "end": 496.18,
+      "text": "with the amount of money that they're going to make.",
+      "avg_logprob": -0.076,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 496.18,
+      "end": 497.74,
+      "text": "That's not the case.",
+      "avg_logprob": -0.076,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 497.74,
+      "end": 498.78,
+      "text": "The more trades you take,",
+      "avg_logprob": -0.076,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 498.78,
+      "end": 501.06,
+      "text": "it does not mean the more money you are going to make.",
+      "avg_logprob": -0.076,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 501.06,
+      "end": 503.1,
+      "text": "But a lot of new traders think that,",
+      "avg_logprob": -0.076,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 503.1,
+      "end": 505.54,
+      "text": "but as I mentioned, that is a trap.",
+      "avg_logprob": -0.076,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 505.54,
+      "end": 507.26,
+      "text": "That's not how it works.",
+      "avg_logprob": -0.076,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 507.26,
+      "end": 509.82,
+      "text": "All right, so here are my eight principles.",
+      "avg_logprob": -0.076,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 509.82,
+      "end": 511.86,
+      "text": "Number one is to follow your plan.",
+      "avg_logprob": -0.076,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 511.86,
+      "end": 514.62,
+      "text": "Number two is to trade trading like a business.",
+      "avg_logprob": -0.076,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 514.62,
+      "end": 516.86,
+      "text": "Number three, you have to manage your risk.",
+      "avg_logprob": -0.076,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 516.86,
+      "end": 519.94,
+      "text": "Number four, you have to actually detach from money.",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.134
+    },
+    {
+      "start": 519.94,
+      "end": 522.78,
+      "text": "Number five is the law of large numbers.",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.134
+    },
+    {
+      "start": 522.78,
+      "end": 525.02,
+      "text": "Number six is patience and discipline.",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.134
+    },
+    {
+      "start": 525.02,
+      "end": 527.18,
+      "text": "Number seven is you have to back test.",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.134
+    },
+    {
+      "start": 527.18,
+      "end": 529.06,
+      "text": "Number eight is you need to find your people",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.134
+    },
+    {
+      "start": 529.06,
+      "end": 530.42,
+      "text": "and have a community.",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.134
+    },
+    {
+      "start": 530.42,
+      "end": 532.82,
+      "text": "Now I'm gonna deep dive into all of these right now,",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.134
+    },
+    {
+      "start": 532.82,
+      "end": 535.34,
+      "text": "but what I want you guys to do is screenshot this.",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.134
+    },
+    {
+      "start": 535.34,
+      "end": 536.62,
+      "text": "This is your cheat sheet.",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.134
+    },
+    {
+      "start": 536.62,
+      "end": 539.58,
+      "text": "Put this on your wall, put this on a sticky note",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.134
+    },
+    {
+      "start": 539.58,
+      "end": 541.38,
+      "text": "on your computer or something like that.",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.134
+    },
+    {
+      "start": 541.38,
+      "end": 543.62,
+      "text": "Have this so you are reminded of the things",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.134
+    },
+    {
+      "start": 543.62,
+      "end": 545.46,
+      "text": "that you have to watch out for",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.134
+    },
+    {
+      "start": 545.46,
+      "end": 547.34,
+      "text": "and the things you have to focus on.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.208
+    },
+    {
+      "start": 547.34,
+      "end": 548.94,
+      "text": "So just deep diving into number one,",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.208
+    },
+    {
+      "start": 548.94,
+      "end": 550.3,
+      "text": "which is following your plan.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.208
+    },
+    {
+      "start": 550.3,
+      "end": 552.58,
+      "text": "A lot of people, as I mentioned, just come into this",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.208
+    },
+    {
+      "start": 552.58,
+      "end": 554.76,
+      "text": "and they think they can trade however they want.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.208
+    },
+    {
+      "start": 554.76,
+      "end": 556.82,
+      "text": "No, you need to have a plan.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.208
+    },
+    {
+      "start": 556.82,
+      "end": 559.06,
+      "text": "A plan looks like knowing exactly what strategy",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.208
+    },
+    {
+      "start": 559.06,
+      "end": 560.26,
+      "text": "you're going through trade.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.208
+    },
+    {
+      "start": 560.26,
+      "end": 561.62,
+      "text": "We're gonna go over a strategy later on",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.208
+    },
+    {
+      "start": 561.62,
+      "end": 562.64,
+      "text": "inside this video.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.208
+    },
+    {
+      "start": 562.64,
+      "end": 564.62,
+      "text": "You know exactly what strategy you're gonna trade.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.208
+    },
+    {
+      "start": 564.62,
+      "end": 566.5,
+      "text": "You know exactly what time of the day",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.208
+    },
+    {
+      "start": 566.5,
+      "end": 568.14,
+      "text": "you're gonna be looking for trades.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.208
+    },
+    {
+      "start": 568.14,
+      "end": 569.82,
+      "text": "You know exactly how much money",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.208
+    },
+    {
+      "start": 569.82,
+      "end": 571.64,
+      "text": "you're gonna risk per trade.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.208
+    },
+    {
+      "start": 571.64,
+      "end": 573.54,
+      "text": "You know exactly how many trades",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.208
+    },
+    {
+      "start": 573.54,
+      "end": 574.78,
+      "text": "you're gonna take per day.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.208
+    },
+    {
+      "start": 574.78,
+      "end": 577.66,
+      "text": "You have all of this planned around and you have structure",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.069
+    },
+    {
+      "start": 577.66,
+      "end": 579.54,
+      "text": "around the way that you trade.",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.069
+    },
+    {
+      "start": 579.54,
+      "end": 582.22,
+      "text": "This stops you from just making impulsive decisions",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.069
+    },
+    {
+      "start": 582.22,
+      "end": 584.06,
+      "text": "and impulsive moves.",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.069
+    },
+    {
+      "start": 584.06,
+      "end": 586.28,
+      "text": "Number two, trade like a business.",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.069
+    },
+    {
+      "start": 586.28,
+      "end": 587.6,
+      "text": "Now, what do I mean by this?",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.069
+    },
+    {
+      "start": 587.6,
+      "end": 588.7,
+      "text": "This is not a hobby.",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.069
+    },
+    {
+      "start": 588.7,
+      "end": 591.18,
+      "text": "This is not something that you just do on the side",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.069
+    },
+    {
+      "start": 591.18,
+      "end": 592.98,
+      "text": "and you hope to make a lot of money with.",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.069
+    },
+    {
+      "start": 592.98,
+      "end": 594.12,
+      "text": "That's not how this works.",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.069
+    },
+    {
+      "start": 594.12,
+      "end": 596.26,
+      "text": "You need to treat it like a business",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.069
+    },
+    {
+      "start": 596.26,
+      "end": 599.58,
+      "text": "that goes into the whole aspect of you showing up",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.069
+    },
+    {
+      "start": 599.58,
+      "end": 601.62,
+      "text": "on the charts at the same time every day.",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.069
+    },
+    {
+      "start": 601.62,
+      "end": 604.5,
+      "text": "You trading the exact same way every single day.",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.069
+    },
+    {
+      "start": 604.5,
+      "end": 606.9,
+      "text": "you having structure in the way that you trade",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.087
+    },
+    {
+      "start": 606.9,
+      "end": 609.22,
+      "text": "and not just lolly-dollying around.",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.087
+    },
+    {
+      "start": 609.22,
+      "end": 610.66,
+      "text": "I think lolly-dollying is the word.",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.087
+    },
+    {
+      "start": 610.66,
+      "end": 614.46,
+      "text": "Lolly-gagging, whatever the heck it is, don't do that.",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.087
+    },
+    {
+      "start": 614.46,
+      "end": 617.22,
+      "text": "Now, step number three or cheat sheet number three",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.087
+    },
+    {
+      "start": 617.22,
+      "end": 618.62,
+      "text": "is to manage your risk.",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.087
+    },
+    {
+      "start": 618.62,
+      "end": 621.98,
+      "text": "As I mentioned earlier, trading can be risky",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.087
+    },
+    {
+      "start": 621.98,
+      "end": 623.5,
+      "text": "if you don't control your risk.",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.087
+    },
+    {
+      "start": 623.5,
+      "end": 625.42,
+      "text": "You have complete and total control",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.087
+    },
+    {
+      "start": 625.42,
+      "end": 628.02,
+      "text": "of the amount of money that you are risking per trade.",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.087
+    },
+    {
+      "start": 628.02,
+      "end": 630.06,
+      "text": "You need to have set parameters",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.087
+    },
+    {
+      "start": 630.06,
+      "end": 632.18,
+      "text": "on how much money you're allowing yourself",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.087
+    },
+    {
+      "start": 632.18,
+      "end": 634.86,
+      "text": "to risk per trade and that's based off the person.",
+      "avg_logprob": -0.092,
+      "no_speech_prob": 0.231
+    },
+    {
+      "start": 634.86,
+      "end": 636.22,
+      "text": "A lot of people will come to me and say,",
+      "avg_logprob": -0.092,
+      "no_speech_prob": 0.231
+    },
+    {
+      "start": 636.22,
+      "end": 639.02,
+      "text": "oh, how much is a good amount to risk per trade?",
+      "avg_logprob": -0.092,
+      "no_speech_prob": 0.231
+    },
+    {
+      "start": 639.02,
+      "end": 641.5,
+      "text": "I can't tell you that, same way I can't tell you",
+      "avg_logprob": -0.092,
+      "no_speech_prob": 0.231
+    },
+    {
+      "start": 641.5,
+      "end": 643.86,
+      "text": "how much you should, I don't know,",
+      "avg_logprob": -0.092,
+      "no_speech_prob": 0.231
+    },
+    {
+      "start": 643.86,
+      "end": 646.26,
+      "text": "give your grandma for Christmas or something.",
+      "avg_logprob": -0.092,
+      "no_speech_prob": 0.231
+    },
+    {
+      "start": 646.26,
+      "end": 647.5,
+      "text": "I'm not pocket watching you,",
+      "avg_logprob": -0.092,
+      "no_speech_prob": 0.231
+    },
+    {
+      "start": 647.5,
+      "end": 649.02,
+      "text": "I don't know how much money you have.",
+      "avg_logprob": -0.092,
+      "no_speech_prob": 0.231
+    },
+    {
+      "start": 649.02,
+      "end": 651.98,
+      "text": "What I tell people is never risk more",
+      "avg_logprob": -0.092,
+      "no_speech_prob": 0.231
+    },
+    {
+      "start": 651.98,
+      "end": 654.18,
+      "text": "than you are happy losing.",
+      "avg_logprob": -0.092,
+      "no_speech_prob": 0.231
+    },
+    {
+      "start": 654.18,
+      "end": 656.62,
+      "text": "Imagine every single time you enter a trade",
+      "avg_logprob": -0.092,
+      "no_speech_prob": 0.231
+    },
+    {
+      "start": 656.62,
+      "end": 658.14,
+      "text": "that the risk amount that you set,",
+      "avg_logprob": -0.092,
+      "no_speech_prob": 0.231
+    },
+    {
+      "start": 658.14,
+      "end": 660.14,
+      "text": "let's say it's $200 on that trade,",
+      "avg_logprob": -0.092,
+      "no_speech_prob": 0.231
+    },
+    {
+      "start": 660.14,
+      "end": 661.88,
+      "text": "meaning if that trade loses,",
+      "avg_logprob": -0.092,
+      "no_speech_prob": 0.231
+    },
+    {
+      "start": 661.88,
+      "end": 663.28,
+      "text": "You'll lose $200.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.251
+    },
+    {
+      "start": 663.28,
+      "end": 665.36,
+      "text": "Just imagine every time you enter the trade",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.251
+    },
+    {
+      "start": 665.36,
+      "end": 667.32,
+      "text": "that you just burned $200.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.251
+    },
+    {
+      "start": 667.32,
+      "end": 669.04,
+      "text": "That doesn't mean that you lost the trade automatically.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.251
+    },
+    {
+      "start": 669.04,
+      "end": 671.48,
+      "text": "Just imagine if you, at that moment,",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.251
+    },
+    {
+      "start": 671.48,
+      "end": 674.0,
+      "text": "to enter the trade, you burned $200.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.251
+    },
+    {
+      "start": 674.0,
+      "end": 676.36,
+      "text": "If you burning $200 hurts your heart,",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.251
+    },
+    {
+      "start": 676.36,
+      "end": 677.8,
+      "text": "makes you stutter a little bit,",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.251
+    },
+    {
+      "start": 677.8,
+      "end": 680.56,
+      "text": "makes you get all sweaty and your heart start racing,",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.251
+    },
+    {
+      "start": 680.56,
+      "end": 681.68,
+      "text": "that's too much.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.251
+    },
+    {
+      "start": 681.68,
+      "end": 684.32,
+      "text": "If you cut it down and you're like,",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.251
+    },
+    {
+      "start": 684.32,
+      "end": 686.64,
+      "text": "okay, I'm only risking $50 per trade.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.251
+    },
+    {
+      "start": 686.64,
+      "end": 689.16,
+      "text": "If $50 doesn't hurt you, that's a good number.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.251
+    },
+    {
+      "start": 689.16,
+      "end": 693.6,
+      "text": "Now number four principle number four is to detach from the money",
+      "avg_logprob": -0.173,
+      "no_speech_prob": 0.451
+    },
+    {
+      "start": 693.6,
+      "end": 695.84,
+      "text": "I know we just talked about risk and things like that",
+      "avg_logprob": -0.173,
+      "no_speech_prob": 0.451
+    },
+    {
+      "start": 695.96,
+      "end": 699.6,
+      "text": "But it's the flip side of it when you don't attach to the money",
+      "avg_logprob": -0.173,
+      "no_speech_prob": 0.451
+    },
+    {
+      "start": 700.32,
+      "end": 706.68,
+      "text": "That allows you to trade the system trade the strategy because what a lot of beginners will end up doing",
+      "avg_logprob": -0.173,
+      "no_speech_prob": 0.451
+    },
+    {
+      "start": 706.84,
+      "end": 710.92,
+      "text": "They will end up looking at the trade that they're in they'll see it's up",
+      "avg_logprob": -0.173,
+      "no_speech_prob": 0.451
+    },
+    {
+      "start": 710.92,
+      "end": 714.32,
+      "text": "Let's say a hundred bucks or 200 bucks and then they're like dang",
+      "avg_logprob": -0.173,
+      "no_speech_prob": 0.451
+    },
+    {
+      "start": 714.32,
+      "end": 722.08,
+      "text": "With that $200 I can go buy a new pair of sneakers and impress that girl or take my girl out on a date or go by this bracelet",
+      "avg_logprob": -0.212,
+      "no_speech_prob": 0.681
+    },
+    {
+      "start": 722.08,
+      "end": 725.02,
+      "text": "Or something like that and they stop looking at the fact that yes",
+      "avg_logprob": -0.212,
+      "no_speech_prob": 0.681
+    },
+    {
+      "start": 725.02,
+      "end": 728.58,
+      "text": "It's up $200 but if this trade wins all the way",
+      "avg_logprob": -0.212,
+      "no_speech_prob": 0.681
+    },
+    {
+      "start": 728.58,
+      "end": 733.96,
+      "text": "I can win $2,000 and they they make themselves cut their trades short",
+      "avg_logprob": -0.212,
+      "no_speech_prob": 0.681
+    },
+    {
+      "start": 734.48,
+      "end": 738.04,
+      "text": "Therefore losing out on the rest of the trades because they're so attached to the money",
+      "avg_logprob": -0.212,
+      "no_speech_prob": 0.681
+    },
+    {
+      "start": 738.32,
+      "end": 741.72,
+      "text": "Don't attach yourself to the money be detached from the money",
+      "avg_logprob": -0.212,
+      "no_speech_prob": 0.681
+    },
+    {
+      "start": 741.72,
+      "end": 745.16,
+      "text": "that way you can just trade the system.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.498
+    },
+    {
+      "start": 745.16,
+      "end": 747.44,
+      "text": "Number five is the law of large numbers.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.498
+    },
+    {
+      "start": 747.44,
+      "end": 748.46,
+      "text": "What does this mean?",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.498
+    },
+    {
+      "start": 748.46,
+      "end": 751.12,
+      "text": "So you'll hear probably on social media",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.498
+    },
+    {
+      "start": 751.12,
+      "end": 753.0,
+      "text": "or if you haven't seen any trading videos,",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.498
+    },
+    {
+      "start": 753.0,
+      "end": 755.36,
+      "text": "you'll hear this word a lot, win rate.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.498
+    },
+    {
+      "start": 755.36,
+      "end": 757.0,
+      "text": "Win rate simply means, okay,",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.498
+    },
+    {
+      "start": 757.0,
+      "end": 758.42,
+      "text": "if it has 80% win rate,",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.498
+    },
+    {
+      "start": 758.42,
+      "end": 761.04,
+      "text": "you should win eight out of 10 trades.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.498
+    },
+    {
+      "start": 761.04,
+      "end": 762.32,
+      "text": "But that's not the case.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.498
+    },
+    {
+      "start": 762.32,
+      "end": 764.76,
+      "text": "Most of the time, if you have an 80% win rate,",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.498
+    },
+    {
+      "start": 764.76,
+      "end": 766.92,
+      "text": "you're not gonna win eight out of 10 trades.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.498
+    },
+    {
+      "start": 766.92,
+      "end": 768.76,
+      "text": "You'll win 80 out of 100 trades",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.498
+    },
+    {
+      "start": 768.76,
+      "end": 771.12,
+      "text": "or you'll win 800 out of 1,000 trades.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.498
+    },
+    {
+      "start": 771.12,
+      "end": 774.34,
+      "text": "And what I'm saying is that law of large numbers",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 774.34,
+      "end": 777.14,
+      "text": "means that percentages or win rates",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 777.14,
+      "end": 779.94,
+      "text": "show up over a large period of time,",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 779.94,
+      "end": 781.6,
+      "text": "not a small sample size.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 781.6,
+      "end": 784.66,
+      "text": "A great analogy for you is if you flip a coin,",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 784.66,
+      "end": 785.86,
+      "text": "there's only heads and tails.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 785.86,
+      "end": 788.26,
+      "text": "You have a 50% chance of landing on heads",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 788.26,
+      "end": 790.5,
+      "text": "and a 50% chance of landing on tails.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 790.5,
+      "end": 792.58,
+      "text": "But if you were to go flip a coin right now,",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 792.58,
+      "end": 795.06,
+      "text": "I can almost guarantee you're not gonna land on heads",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 795.06,
+      "end": 797.18,
+      "text": "five times and tails five times.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 797.18,
+      "end": 798.66,
+      "text": "That's not how it works.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 798.66,
+      "end": 803.38,
+      "text": "You're probably learning on heads eight times and tails two times or heads three times and",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.118
+    },
+    {
+      "start": 803.38,
+      "end": 805.46,
+      "text": "tails seven times, whatever it is.",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.118
+    },
+    {
+      "start": 805.46,
+      "end": 811.86,
+      "text": "But the closer or the more flips you do, the closer it's going to get to that 50% ratio.",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.118
+    },
+    {
+      "start": 811.86,
+      "end": 815.7,
+      "text": "Like if you flip the coin 10 times, it's not going to be 50-50.",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.118
+    },
+    {
+      "start": 815.7,
+      "end": 819.8,
+      "text": "If you flip it 100 times, it's still not going to be 50-50, but it might be closer.",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.118
+    },
+    {
+      "start": 819.8,
+      "end": 825.3,
+      "text": "If you flip it 10,000 times, it's going to be very close to 5,000 times was heads",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.118
+    },
+    {
+      "start": 825.3,
+      "end": 827.7,
+      "text": "and 5,000 times was tails.",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.118
+    },
+    {
+      "start": 827.7,
+      "end": 830.82,
+      "text": "The reason that's so important is because us as traders,",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.039
+    },
+    {
+      "start": 830.82,
+      "end": 833.82,
+      "text": "we have to be able to trade long enough",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.039
+    },
+    {
+      "start": 833.82,
+      "end": 836.14,
+      "text": "to realize that win rate,",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.039
+    },
+    {
+      "start": 836.14,
+      "end": 838.9,
+      "text": "meaning if we blow our account after 10 trades,",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.039
+    },
+    {
+      "start": 838.9,
+      "end": 842.04,
+      "text": "we're never gonna get to see the actual benefit",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.039
+    },
+    {
+      "start": 842.04,
+      "end": 843.18,
+      "text": "of a high win rate,",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.039
+    },
+    {
+      "start": 843.18,
+      "end": 846.38,
+      "text": "because 10 trades doesn't give us our actual win rate,",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.039
+    },
+    {
+      "start": 846.38,
+      "end": 847.22,
+      "text": "if that makes sense.",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.039
+    },
+    {
+      "start": 847.22,
+      "end": 848.62,
+      "text": "Principle number six,",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.039
+    },
+    {
+      "start": 848.62,
+      "end": 851.42,
+      "text": "is you need to have patience and discipline.",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.039
+    },
+    {
+      "start": 851.42,
+      "end": 853.82,
+      "text": "Trading most of the time is sitting on your hands",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.039
+    },
+    {
+      "start": 853.82,
+      "end": 855.4,
+      "text": "and doing absolutely nothing.",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.039
+    },
+    {
+      "start": 855.4,
+      "end": 858.56,
+      "text": "Most of the time, just like a surfer, right?",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.152
+    },
+    {
+      "start": 858.56,
+      "end": 859.76,
+      "text": "If you've ever surfed before,",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.152
+    },
+    {
+      "start": 859.76,
+      "end": 863.48,
+      "text": "I surfed one time almost died, so I don't surf anymore.",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.152
+    },
+    {
+      "start": 863.48,
+      "end": 865.84,
+      "text": "But most of the time, you're sitting there",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.152
+    },
+    {
+      "start": 865.84,
+      "end": 867.68,
+      "text": "waiting for a wave to come.",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.152
+    },
+    {
+      "start": 867.68,
+      "end": 871.0,
+      "text": "There's only like 6% of the time",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.152
+    },
+    {
+      "start": 871.0,
+      "end": 873.44,
+      "text": "when you're actually riding the wave.",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.152
+    },
+    {
+      "start": 873.44,
+      "end": 875.34,
+      "text": "Now, same thing when it comes to trading.",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.152
+    },
+    {
+      "start": 875.34,
+      "end": 876.6,
+      "text": "Most of the time, you're sitting",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.152
+    },
+    {
+      "start": 876.6,
+      "end": 878.88,
+      "text": "and waiting for your setup to happen.",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.152
+    },
+    {
+      "start": 878.88,
+      "end": 881.32,
+      "text": "You need to have the patience to wait for it to happen",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.152
+    },
+    {
+      "start": 881.32,
+      "end": 883.76,
+      "text": "versus trying to jump into a trade",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.152
+    },
+    {
+      "start": 883.76,
+      "end": 886.16,
+      "text": "that's not even part of your strategy.",
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.146
+    },
+    {
+      "start": 886.16,
+      "end": 888.4,
+      "text": "And you need to have the discipline to do that",
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.146
+    },
+    {
+      "start": 888.4,
+      "end": 889.56,
+      "text": "and have that patience.",
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.146
+    },
+    {
+      "start": 889.56,
+      "end": 891.5,
+      "text": "Also, you need to have the discipline",
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.146
+    },
+    {
+      "start": 891.5,
+      "end": 893.08,
+      "text": "to follow your training plan.",
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.146
+    },
+    {
+      "start": 893.08,
+      "end": 895.56,
+      "text": "You need to have the discipline to manage your risk,",
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.146
+    },
+    {
+      "start": 895.56,
+      "end": 897.72,
+      "text": "the discipline to treat trading like a business.",
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.146
+    },
+    {
+      "start": 897.72,
+      "end": 899.64,
+      "text": "You need patience and discipline",
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.146
+    },
+    {
+      "start": 899.64,
+      "end": 901.12,
+      "text": "to be a successful day trader.",
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.146
+    },
+    {
+      "start": 901.12,
+      "end": 903.52,
+      "text": "Principle number seven is you have to back test",
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.146
+    },
+    {
+      "start": 903.52,
+      "end": 905.24,
+      "text": "and we'll get into how to back test later on",
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.146
+    },
+    {
+      "start": 905.24,
+      "end": 906.68,
+      "text": "inside this video as well.",
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.146
+    },
+    {
+      "start": 906.68,
+      "end": 909.92,
+      "text": "But think of back testing as just practice for trading.",
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.146
+    },
+    {
+      "start": 909.92,
+      "end": 910.76,
+      "text": "And like I said,",
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.146
+    },
+    {
+      "start": 910.76,
+      "end": 912.24,
+      "text": "we're gonna dive into how to do that later on",
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.146
+    },
+    {
+      "start": 912.24,
+      "end": 915.24,
+      "text": "but it's very important that you put time into backtesting.",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.089
+    },
+    {
+      "start": 915.24,
+      "end": 917.76,
+      "text": "I prefer 30 minutes to an hour a day.",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.089
+    },
+    {
+      "start": 917.76,
+      "end": 920.84,
+      "text": "You'll see drastic changes in how confident you are",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.089
+    },
+    {
+      "start": 920.84,
+      "end": 924.76,
+      "text": "as a trader and how easy it is for you to actually trade.",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.089
+    },
+    {
+      "start": 924.76,
+      "end": 927.64,
+      "text": "Step number eight is to find your people.",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.089
+    },
+    {
+      "start": 927.64,
+      "end": 929.92,
+      "text": "Trading can be extremely lonely.",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.089
+    },
+    {
+      "start": 929.92,
+      "end": 931.98,
+      "text": "I always suggest every single person",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.089
+    },
+    {
+      "start": 931.98,
+      "end": 932.88,
+      "text": "that watches these videos,",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.089
+    },
+    {
+      "start": 932.88,
+      "end": 935.36,
+      "text": "if you're interested in getting into day trading,",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.089
+    },
+    {
+      "start": 935.36,
+      "end": 938.16,
+      "text": "send this video to your friend, to your family,",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.089
+    },
+    {
+      "start": 938.16,
+      "end": 940.72,
+      "text": "to somebody you know that will lock in with you.",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.089
+    },
+    {
+      "start": 940.72,
+      "end": 942.32,
+      "text": "And I'm not just saying that so you can share it",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.107
+    },
+    {
+      "start": 942.32,
+      "end": 943.4,
+      "text": "and I'll get more views.",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.107
+    },
+    {
+      "start": 943.4,
+      "end": 944.8,
+      "text": "Obviously I'll get more views,",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.107
+    },
+    {
+      "start": 944.8,
+      "end": 947.04,
+      "text": "but I promise you having somebody else",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.107
+    },
+    {
+      "start": 947.04,
+      "end": 948.62,
+      "text": "that's learning this with you,",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.107
+    },
+    {
+      "start": 948.62,
+      "end": 951.64,
+      "text": "it makes trading way easier, way less lonely,",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.107
+    },
+    {
+      "start": 951.64,
+      "end": 953.88,
+      "text": "because you can bounce ideas off of each other.",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.107
+    },
+    {
+      "start": 953.88,
+      "end": 956.24,
+      "text": "You guys can send trades to each other",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.107
+    },
+    {
+      "start": 956.24,
+      "end": 959.28,
+      "text": "and look over each other's trading plans,",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.107
+    },
+    {
+      "start": 959.28,
+      "end": 961.6,
+      "text": "help each other with different strategies.",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.107
+    },
+    {
+      "start": 961.6,
+      "end": 964.24,
+      "text": "Like it's so much better to trade with other people.",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.107
+    },
+    {
+      "start": 964.24,
+      "end": 966.68,
+      "text": "I wish when I was first started off trading",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.107
+    },
+    {
+      "start": 966.68,
+      "end": 968.72,
+      "text": "that I had other people to do it with.",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.107
+    },
+    {
+      "start": 968.72,
+      "end": 970.6,
+      "text": "And that's why I've always said in my videos,",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.107
+    },
+    {
+      "start": 970.6,
+      "end": 973.54,
+      "text": "if you're trying to get into trading, share the video,",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.26
+    },
+    {
+      "start": 973.54,
+      "end": 976.64,
+      "text": "even if it's not my video, share the video with your friend,",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.26
+    },
+    {
+      "start": 976.64,
+      "end": 980.2,
+      "text": "share it with your sibling, your fricking cousin,",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.26
+    },
+    {
+      "start": 980.2,
+      "end": 982.88,
+      "text": "your uncle, your grandma, whoever the heck you know",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.26
+    },
+    {
+      "start": 982.88,
+      "end": 984.92,
+      "text": "would lock in on it with you",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.26
+    },
+    {
+      "start": 984.92,
+      "end": 986.16,
+      "text": "so you guys can learn it together.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.26
+    },
+    {
+      "start": 986.16,
+      "end": 987.96,
+      "text": "You can also go and get a mentor",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.26
+    },
+    {
+      "start": 987.96,
+      "end": 990.32,
+      "text": "or join different communities like my inner circle.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.26
+    },
+    {
+      "start": 990.32,
+      "end": 991.52,
+      "text": "There's many different places",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.26
+    },
+    {
+      "start": 991.52,
+      "end": 993.4,
+      "text": "where you can get a community of people",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.26
+    },
+    {
+      "start": 993.4,
+      "end": 995.76,
+      "text": "who understand what it is that you're trying to do",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.26
+    },
+    {
+      "start": 995.76,
+      "end": 997.28,
+      "text": "versus you trading by yourself",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.26
+    },
+    {
+      "start": 997.28,
+      "end": 999.92,
+      "text": "and you're trying to talk to your friend about it",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.26
+    },
+    {
+      "start": 999.92,
+      "end": 1001.08,
+      "text": "and they don't know what the heck you're saying.",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.216
+    },
+    {
+      "start": 1001.08,
+      "end": 1003.28,
+      "text": "They think you're out here, I don't know,",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.216
+    },
+    {
+      "start": 1003.28,
+      "end": 1004.84,
+      "text": "scamming or something, I don't know.",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.216
+    },
+    {
+      "start": 1004.84,
+      "end": 1008.08,
+      "text": "But it's just great having somebody else",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.216
+    },
+    {
+      "start": 1008.08,
+      "end": 1009.6,
+      "text": "that understands what you're going through.",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.216
+    },
+    {
+      "start": 1009.6,
+      "end": 1011.28,
+      "text": "So you guys can bounce ideas off of",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.216
+    },
+    {
+      "start": 1011.28,
+      "end": 1013.16,
+      "text": "and it makes trading a lot less lonely.",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.216
+    },
+    {
+      "start": 1013.16,
+      "end": 1014.8,
+      "text": "So this is the eight principles",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.216
+    },
+    {
+      "start": 1014.8,
+      "end": 1017.52,
+      "text": "that if you can follow these and remember these",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.216
+    },
+    {
+      "start": 1017.52,
+      "end": 1019.12,
+      "text": "and always look back on,",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.216
+    },
+    {
+      "start": 1019.12,
+      "end": 1021.0,
+      "text": "you'll save yourself so much trial and error,",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.216
+    },
+    {
+      "start": 1021.0,
+      "end": 1023.76,
+      "text": "so much losses, so much headaches",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.216
+    },
+    {
+      "start": 1023.76,
+      "end": 1025.16,
+      "text": "when it comes to trading.",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.216
+    },
+    {
+      "start": 1025.16,
+      "end": 1027.36,
+      "text": "So that's why I said, take this screenshot it,",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.216
+    },
+    {
+      "start": 1027.36,
+      "end": 1029.4,
+      "text": "put it on your wall somewhere",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.216
+    },
+    {
+      "start": 1029.4,
+      "end": 1031.76,
+      "text": "just so you remember the things that you're not supposed to do",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.162
+    },
+    {
+      "start": 1031.76,
+      "end": 1033.84,
+      "text": "and also the things that you are supposed to do.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.162
+    },
+    {
+      "start": 1033.84,
+      "end": 1035.92,
+      "text": "All right, so now that we've went the mental part",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.162
+    },
+    {
+      "start": 1035.92,
+      "end": 1037.96,
+      "text": "of trading, which is extremely important,",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.162
+    },
+    {
+      "start": 1037.96,
+      "end": 1039.32,
+      "text": "now let's get into the fun stuff.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.162
+    },
+    {
+      "start": 1039.32,
+      "end": 1041.28,
+      "text": "Let's dive into the platforms that you're gonna need,",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.162
+    },
+    {
+      "start": 1041.28,
+      "end": 1043.46,
+      "text": "the different equipment that you're gonna need,",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.162
+    },
+    {
+      "start": 1043.46,
+      "end": 1044.84,
+      "text": "which isn't much at all.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.162
+    },
+    {
+      "start": 1044.84,
+      "end": 1046.44,
+      "text": "But anyways, let's dive into it.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.162
+    },
+    {
+      "start": 1046.44,
+      "end": 1047.68,
+      "text": "All right, so here we are.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.162
+    },
+    {
+      "start": 1047.68,
+      "end": 1050.36,
+      "text": "There's really only two websites that you need.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.162
+    },
+    {
+      "start": 1050.36,
+      "end": 1053.2,
+      "text": "The first website is tradingview.com.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.162
+    },
+    {
+      "start": 1053.2,
+      "end": 1056.2,
+      "text": "The second website is tradeovate.com.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.162
+    },
+    {
+      "start": 1056.2,
+      "end": 1058.92,
+      "text": "Now these two websites do two different things.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.162
+    },
+    {
+      "start": 1058.92,
+      "end": 1062.6,
+      "text": "Trading view is where you go and plan out your trades.",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.061
+    },
+    {
+      "start": 1062.6,
+      "end": 1064.36,
+      "text": "This is where you'll see your charts,",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.061
+    },
+    {
+      "start": 1064.36,
+      "end": 1066.72,
+      "text": "this is where you'll be able to draw your lines,",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.061
+    },
+    {
+      "start": 1066.72,
+      "end": 1069.08,
+      "text": "where you'll look for your different strategies.",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.061
+    },
+    {
+      "start": 1069.08,
+      "end": 1072.92,
+      "text": "This is where you do all the planning out of your trade.",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.061
+    },
+    {
+      "start": 1072.92,
+      "end": 1075.16,
+      "text": "Now, trade debate is a broker.",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.061
+    },
+    {
+      "start": 1075.16,
+      "end": 1077.68,
+      "text": "A broker simply means that this is where you're actually",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.061
+    },
+    {
+      "start": 1077.68,
+      "end": 1079.56,
+      "text": "going to execute your trades on,",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.061
+    },
+    {
+      "start": 1079.56,
+      "end": 1081.8,
+      "text": "meaning this is where you're gonna press buy or sell,",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.061
+    },
+    {
+      "start": 1081.8,
+      "end": 1084.72,
+      "text": "this is where you're gonna have your trading account on,",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.061
+    },
+    {
+      "start": 1084.72,
+      "end": 1087.2,
+      "text": "meaning the account that you hold money in,",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.061
+    },
+    {
+      "start": 1087.2,
+      "end": 1089.12,
+      "text": "and the account that you're gonna withdraw money out",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.065
+    },
+    {
+      "start": 1089.12,
+      "end": 1090.96,
+      "text": "or withdraw your profits out of,",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.065
+    },
+    {
+      "start": 1090.96,
+      "end": 1092.44,
+      "text": "that's what trade-a-vate is.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.065
+    },
+    {
+      "start": 1092.44,
+      "end": 1093.84,
+      "text": "Now, trade-a-vate does allow you",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.065
+    },
+    {
+      "start": 1093.84,
+      "end": 1096.52,
+      "text": "to plan out your trades on their system,",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.065
+    },
+    {
+      "start": 1096.52,
+      "end": 1098.0,
+      "text": "but I'm not gonna lie to you, it's very ugly,",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.065
+    },
+    {
+      "start": 1098.0,
+      "end": 1100.12,
+      "text": "I don't like it, this is what it looks like right here.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.065
+    },
+    {
+      "start": 1100.12,
+      "end": 1101.9,
+      "text": "So, I just go on the platform",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.065
+    },
+    {
+      "start": 1101.9,
+      "end": 1105.84,
+      "text": "to actually just execute my trades, press buy and sell.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.065
+    },
+    {
+      "start": 1105.84,
+      "end": 1108.4,
+      "text": "We spend most of our time as day traders",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.065
+    },
+    {
+      "start": 1108.4,
+      "end": 1109.96,
+      "text": "right here on TradingView.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.065
+    },
+    {
+      "start": 1109.96,
+      "end": 1111.84,
+      "text": "And keep in mind, TradingView and trade-a-vate",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.065
+    },
+    {
+      "start": 1111.84,
+      "end": 1113.44,
+      "text": "do have apps on your phones,",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.065
+    },
+    {
+      "start": 1113.44,
+      "end": 1114.64,
+      "text": "you can get on your phone,",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.065
+    },
+    {
+      "start": 1114.64,
+      "end": 1117.04,
+      "text": "on your laptop, they have apps as well.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.065
+    },
+    {
+      "start": 1117.04,
+      "end": 1120.12,
+      "text": "But as I mentioned, you don't need any crazy type of equipment.",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 1120.12,
+      "end": 1123.0,
+      "text": "If you have a regular computer, one screen,",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 1123.0,
+      "end": 1124.16,
+      "text": "that's perfectly fine.",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 1124.16,
+      "end": 1126.16,
+      "text": "If you have an iPad, that's fine.",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 1126.16,
+      "end": 1127.8,
+      "text": "Like I said, I don't suggest you learning",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 1127.8,
+      "end": 1128.92,
+      "text": "how to trade on your phone",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 1128.92,
+      "end": 1130.96,
+      "text": "just because the screen is so small.",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 1130.96,
+      "end": 1133.28,
+      "text": "But once you learned it and you know your strategy",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 1133.28,
+      "end": 1135.48,
+      "text": "and you know exactly when to buy and sell,",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 1135.48,
+      "end": 1138.6,
+      "text": "there is no reason you can't trade straight from your phone.",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 1138.6,
+      "end": 1140.84,
+      "text": "Now keep in mind, I'll leave links for all of these",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 1140.84,
+      "end": 1142.68,
+      "text": "inside the description of this video",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 1142.68,
+      "end": 1144.16,
+      "text": "so you guys can go straight to them.",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 1144.16,
+      "end": 1146.0,
+      "text": "All right, so once you've created your trading view",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 1146.0,
+      "end": 1149.68,
+      "text": "account. This is how you get to the charts. You just hover over products over here and",
+      "avg_logprob": -0.162,
+      "no_speech_prob": 0.419
+    },
+    {
+      "start": 1149.68,
+      "end": 1154.36,
+      "text": "press super charts. You can do that and it's going to take you to your charting platform",
+      "avg_logprob": -0.162,
+      "no_speech_prob": 0.419
+    },
+    {
+      "start": 1154.36,
+      "end": 1159.2,
+      "text": "over here. Now I'll put this in full screen right now just you guys can see it very clearly.",
+      "avg_logprob": -0.162,
+      "no_speech_prob": 0.419
+    },
+    {
+      "start": 1159.2,
+      "end": 1165.12,
+      "text": "What I'm going to do I'm actually going to default this to the defaults. Okay, so this",
+      "avg_logprob": -0.162,
+      "no_speech_prob": 0.419
+    },
+    {
+      "start": 1165.12,
+      "end": 1169.04,
+      "text": "is probably what your chart looks like. You might have an indicator down here or something",
+      "avg_logprob": -0.162,
+      "no_speech_prob": 0.419
+    },
+    {
+      "start": 1169.04,
+      "end": 1172.64,
+      "text": "that has like green or red bars. You can just press it and delete it if you want",
+      "avg_logprob": -0.162,
+      "no_speech_prob": 0.419
+    },
+    {
+      "start": 1172.64,
+      "end": 1177.2,
+      "text": "to look exactly like this, but there's something you need to do first before you actually start",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.288
+    },
+    {
+      "start": 1177.2,
+      "end": 1181.52,
+      "text": "trading. If you come to your settings over here in the top left corner, you'll click it, hover over",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.288
+    },
+    {
+      "start": 1181.52,
+      "end": 1186.24,
+      "text": "your name and go to settings and billing. When it comes to trading futures, you need to purchase",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.288
+    },
+    {
+      "start": 1186.24,
+      "end": 1190.88,
+      "text": "something called the market data subscription. If you don't, all your candlesticks, these are",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.288
+    },
+    {
+      "start": 1190.88,
+      "end": 1196.48,
+      "text": "candlesticks, all your candlesticks will be behind, meaning if you're looking at the chart",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.288
+    },
+    {
+      "start": 1196.48,
+      "end": 1199.36,
+      "text": "at 11 a.m., you're only gonna be seeing CanoSix",
+      "avg_logprob": -0.156,
+      "no_speech_prob": 0.304
+    },
+    {
+      "start": 1199.36,
+      "end": 1202.82,
+      "text": "that happened at 10.45, so be delayed.",
+      "avg_logprob": -0.156,
+      "no_speech_prob": 0.304
+    },
+    {
+      "start": 1202.82,
+      "end": 1204.8,
+      "text": "Now how you fix that is you're just going to your settings",
+      "avg_logprob": -0.156,
+      "no_speech_prob": 0.304
+    },
+    {
+      "start": 1204.8,
+      "end": 1206.48,
+      "text": "like I was showing you, and then you're gonna go",
+      "avg_logprob": -0.156,
+      "no_speech_prob": 0.304
+    },
+    {
+      "start": 1206.48,
+      "end": 1210.76,
+      "text": "to subscriptions right here, and under real-time market data,",
+      "avg_logprob": -0.156,
+      "no_speech_prob": 0.304
+    },
+    {
+      "start": 1210.76,
+      "end": 1213.8,
+      "text": "you want to get the CME Group Bundle.",
+      "avg_logprob": -0.156,
+      "no_speech_prob": 0.304
+    },
+    {
+      "start": 1213.8,
+      "end": 1215.28,
+      "text": "It's gonna be like seven bucks a month",
+      "avg_logprob": -0.156,
+      "no_speech_prob": 0.304
+    },
+    {
+      "start": 1215.28,
+      "end": 1218.0,
+      "text": "or something like that, but that is what you need",
+      "avg_logprob": -0.156,
+      "no_speech_prob": 0.304
+    },
+    {
+      "start": 1218.0,
+      "end": 1220.64,
+      "text": "to get that way your CanoSix are not delayed.",
+      "avg_logprob": -0.156,
+      "no_speech_prob": 0.304
+    },
+    {
+      "start": 1220.64,
+      "end": 1222.8,
+      "text": "A lot of new students that I have kind of struggled",
+      "avg_logprob": -0.156,
+      "no_speech_prob": 0.304
+    },
+    {
+      "start": 1222.8,
+      "end": 1223.84,
+      "text": "with that, so I wanted to make sure",
+      "avg_logprob": -0.156,
+      "no_speech_prob": 0.304
+    },
+    {
+      "start": 1223.84,
+      "end": 1226.16,
+      "text": "that I show you guys that you have to do that,",
+      "avg_logprob": -0.156,
+      "no_speech_prob": 0.304
+    },
+    {
+      "start": 1226.16,
+      "end": 1228.16,
+      "text": "that way your charts are not delayed.",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.166
+    },
+    {
+      "start": 1228.16,
+      "end": 1230.16,
+      "text": "Now I know all this might look super confusing.",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.166
+    },
+    {
+      "start": 1230.16,
+      "end": 1232.36,
+      "text": "You've probably never seen these things",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.166
+    },
+    {
+      "start": 1232.36,
+      "end": 1233.72,
+      "text": "ever in your entire life.",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.166
+    },
+    {
+      "start": 1233.72,
+      "end": 1235.16,
+      "text": "These are called candlesticks.",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.166
+    },
+    {
+      "start": 1235.16,
+      "end": 1236.36,
+      "text": "They're not complicated.",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.166
+    },
+    {
+      "start": 1236.36,
+      "end": 1238.44,
+      "text": "Trust me, I was in the same predicament as you",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.166
+    },
+    {
+      "start": 1238.44,
+      "end": 1240.32,
+      "text": "when I first got into trading.",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.166
+    },
+    {
+      "start": 1240.32,
+      "end": 1243.28,
+      "text": "Everybody made this whole candlestick chart",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.166
+    },
+    {
+      "start": 1243.28,
+      "end": 1244.88,
+      "text": "look so, so complicated,",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.166
+    },
+    {
+      "start": 1244.88,
+      "end": 1246.52,
+      "text": "but I'm about to break it down for you guys",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.166
+    },
+    {
+      "start": 1246.52,
+      "end": 1248.2,
+      "text": "in a very, very simple way",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.166
+    },
+    {
+      "start": 1248.2,
+      "end": 1251.32,
+      "text": "that if you show this to a freaking five-year-old,",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.166
+    },
+    {
+      "start": 1251.32,
+      "end": 1253.28,
+      "text": "they'll be able to start reading charts as well.",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.166
+    },
+    {
+      "start": 1253.28,
+      "end": 1254.36,
+      "text": "Let's get into it.",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.166
+    },
+    {
+      "start": 1254.36,
+      "end": 1257.96,
+      "text": "Alright so you have to realize that one candle is simply just telling you the",
+      "avg_logprob": -0.246,
+      "no_speech_prob": 0.044
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0004.64] This Trading View Indicator predicts the exact reversals in the market.
+[0004.64–0010.64] And yes guys, the indicator is free and it also received an award from Trading View themselves.
+[0010.64–0015.20] So in this video, I will show you guys exactly how to find the indicator in Trading View.
+[0015.20–0019.52] I will also show you guys how to change the settings because the initial settings for
+[0019.52–0023.44] this indicator can be super confusing. And last but not least, I will of course also
+[0023.44–0028.88] show you guys how to actually use the indicator. Sounds good? Let's get started right away here.
+[0030.00–0034.48] All right, so first of all, you want to open up a clean chart in TradingView.
+[0034.48–0038.18] Right now, as I'm speaking, I'm looking at Bitcoin on a daily timeframe.
+[0038.18–0041.24] The next thing we want to do here is, of course, to open up the indicators.
+[0041.24–0044.28] So we navigate up here to the Indicators tab.
+[0044.28–0052.16] And what we want to search for here is Divergence and then for many indicators.
+[0052.16–0055.84] And as you can see, three different indicators should appear here, but the indicator
+[0055.84–0061.44] we want to use is the indicator that received an editor's pick award from TradingView so you
+[0061.44–0067.12] want to choose the indicator at the top right here and press on that one and as you can see now
+[0067.12–0072.88] multiple multiple signals appeared here on the chart and right now the indicator looks very confusing
+[0072.88–0078.64] and with the standard settings this indicator will provide many false signals so now guys we
+[0078.64–0084.32] have to change the settings so we go up here to the indicators tab and we navigate here to
+[0084.32–0088.92] this settings tab and as you can see guys this indicator has tons of settings
+[0088.92–0092.48] and it's very important to get the settings right so make sure to really pay
+[0092.48–0097.40] attention now. The first setting is the pivot period and in very simple terms the
+[0097.40–0101.96] pivot period will decide how sensitive the indicator is so let's move the
+[0101.96–0104.76] indicator a bit to the side here and let me show you guys if you for
+[0104.76–0109.00] example choose 2 right here you can see that the indicator will produce even
+[0109.00–0112.84] more signals but unfortunately this will also mean that the indicator will
+[0112.84–0117.60] provide much more false signals as well. So what I want to do here is that they
+[0117.60–0121.84] actually want to change the pivot period to 10 and as you can see this already
+[0121.84–0127.64] reduces the amount of signals by a lot. The next setting is the source for pivot
+[0127.64–0131.56] points. You can either choose high low or close. I recommend to keep this one
+[0131.56–0135.52] at close. As for the divergence type you can see that we have the regular
+[0135.52–0139.48] and we have the hidden divergence and you can also show both regular and
+[0139.48–0144.30] hidden and this indicator works well for both regular and hidden but for this
+[0144.30–0148.98] particular example let's just stick with the regular divergence. You want to keep
+[0148.98–0153.26] the next setting here at full and now when it comes to the minimum number of
+[0153.26–0158.54] divergence this one is very important. I actually want to change this number to
+[0158.54–0162.58] three right here because if we only have one on this setting this means
+[0162.58–0167.74] that we only need one divergence in order for the signal to appear. Now
+[0167.74–0172.78] Now when we choose three instead, we need to have three divergences happening at the
+[0172.78–0176.98] same time in order for the indicator to produce a signal.
+[0176.98–0180.38] And the next settings we want to change are the boxes right here.
+[0180.38–0184.94] And the boxes you want to check here is first of all show divergence number.
+[0184.94–0188.18] You also want to show divergence lines.
+[0188.18–0192.14] You can also if you want to show the pivot points of the indicator.
+[0192.14–0197.90] And after that we want to check the MACD, the MACD Histogram, the RSI and the Stochastic.
+[0197.90–0201.38] For the other boxes here I recommend to just keep them unchecked.
+[0201.38–0205.58] If you want to you can also show the moving averages by selecting the last option here
+[0205.58–0207.54] but I will keep this one unchecked.
+[0207.54–0212.58] You can of course also change the style tab here but now we are ready to press OK.
+[0212.58–0217.78] So now let's take a look at what this indicator actually does and how to use this indicator.
+[0217.78–0221.18] So first one you can see that we have a signal right here.
+[0221.18–0226.06] It says HIST, it says RSI and it says STOCASTIC.
+[0226.06–0230.78] And you can also see that we have a line here in between this pivot point right here and
+[0230.78–0232.50] this pivot point right here.
+[0232.50–0238.66] What this signal basically means is that we have a bearish divergence on the MACD histogram,
+[0238.66–0242.34] the RSI and the STOCASTIC at the same time.
+[0242.34–0248.26] So we have three bearish divergences happening at the same time on this point and this
+[0248.26–0251.84] This indicates a potential reversal to the downside.
+[0251.84–0255.80] And when we have a yellow signal, like for example right here, you can see that it once
+[0255.80–0257.96] again says MACD.
+[0257.96–0260.72] So now we have the MACD lines instead of the histograms.
+[0260.72–0263.02] We also have RSI and stochastic.
+[0263.02–0268.00] So in this case, we have also three divergences happening at the same time.
+[0268.00–0273.68] But in this case, we have a bullish divergence indicating a reversal to the upside.
+[0273.68–0275.20] And here, yet another example.
+[0275.20–0279.84] We have a purple sign which indicates a bearish divergence and here you can see that we have
+[0279.84–0286.36] the MACD, the MACD Histogram, RSI and Stochastic so we have four divergences happening at
+[0286.36–0289.92] the same time indicating a reversal to the downside.
+[0289.92–0293.84] So now then, how do we use this indicator in our trading strategy?
+[0293.84–0299.64] Well as always when we use indicators we want to improve the win rate even more and
+[0299.64–0305.16] to improve the win rate we want to combine the indicator with other technical variables.
+[0305.16–0310.00] So for example, if you take a look at this signal right here, what we can notice is that
+[0310.00–0314.80] before this signal happened, we actually had a key support area.
+[0314.80–0319.80] You can see we saw support coming in one time, two time, and three time before this
+[0319.80–0320.80] signal.
+[0320.80–0326.24] And as you guys can see, on this candlestick, where the signal appeared, something very
+[0326.24–0327.64] interesting happened.
+[0327.64–0333.16] You can see that the price actually pushed below this support right here and quickly
+[0333.16–0334.66] reversed.
+[0334.66–0340.18] This right here is what we call a failure test pattern or another name for it is a wike
+[0340.18–0341.34] of spring.
+[0341.34–0346.14] What you can also notice about this candle is that it's pretty much a bullish hammer.
+[0346.14–0351.82] So we have a bullish hammer, we have a wike of spring and we also have a key support
+[0351.82–0357.74] level and at the same time we are seeing the indicator producing a bullish divergence.
+[0357.74–0362.34] So depending on how you look at this we have at least three or even four bullish
+[0362.34–0367.70] variables happening at the same time. So this right here is where we enter the trade. So we go up
+[0367.70–0373.70] here we enter our long position we enter at the candle close of the candle. Now to set the stop
+[0373.70–0379.30] loss I want to quickly hide the indicator so I can see more clearly. We set the stop loss just
+[0379.30–0384.98] below the lowest point of the swing low so we set the stop loss below this point right here
+[0384.98–0390.82] and we can keep it simple with a 2 to 1 or 3 to 1 risk to reward ratio. In this case
+[0390.82–0396.22] Let's actually use a 2 to 1 risk-to-ward ratio because you can see we had some resistance right here
+[0396.22–0399.78] So setting your profit target used below the resistance makes sense
+[0399.78–0402.34] And as you can see this trade played out nicely
+[0402.34–0405.50] We did actually come down and test the support once again
+[0405.50–0411.54] But eventually we locked in some very nice profits, but all right case so now when you know about this amazing
+[0411.94–0415.10] Divergence indicator to improve your trading even further
+[0415.10–0419.50] I recommend you guys to check out this video about an indicator that
+[0419.50–0423.20] automatically finds trend channels in the market.
+[0423.20–0425.14] I hope to see you guys over there.
+[0425.14–0426.14] Take care.
+[0426.14–0426.16] Ciao.

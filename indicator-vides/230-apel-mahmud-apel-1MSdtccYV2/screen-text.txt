@@ -1,0 +1,341 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+- Mss+boss3
+=take profit next boss &
+4,155,000
+4,154,000
+S146 271
+|
+4,174) 000
+140.000
+D
+4,136,000
+17:00
+18:00
+16:30
+19:00
+20:00
+©
+UTC
+
+[5.32s frame 01-0005.32s.jpg]
+=take profit next boss
+4,155.00
+051
+0.03
+USD) x
+4,14
+4,145.458
+146.221
+|
+4.143.828
+4,138.8
+4,134,000
+18:00
+18:30
+20;00
+17:41:05 UTC | auto
+a
+
+[10.65s frame 02-0010.65s.jpg]
+7 =take profit next boss &
+4,155,000
+|
+4,154.000
+4.152.000
+TP
+:
+4,741,000
+18:00
+16:30
+19200
+4,134,000
+©
+17:41:10 UTC
+t
+A
+nr
+
+[15.97s frame 03-0015.97s.jpg]
+_ Mss+tboss3
+=take profit next boss @
+4,155.00
+4,154.00
+|
+1,751
+4151.1
+0.03 4,972 SD x
+145.000
+TP
+9.42 USD
+415458
+eee
+18:00
+15:30
+19:00
+13:30
+20:00
+©
+UTC
+t
+
+[21.30s frame 04-0021.30s.jpg]
+—
+Mss+boss3
+=take profit next boss
+4,154,000
+4151.1
+4.92 USD
+4155,
+4
+4,145.458
+4,152 298
+4,141,000
+1,138,000
+0
+4,134,000
+18:00
+16:30
+19:00
+20:00
+
+[26.62s frame 05-0026.62s.jpg]
+_ Mss+tboss3 +tretest+entry
+=take profit next boss {,
+4.151.000
+150
+Pal -
+Te
+|
+|
+(0.1285) 5.779, 1918
+000
+4.135.879
+7.000
+34.000
+29 18:30
+9.8.
+Close all
+
+[31.94s frame 06-0031.94s.jpg]
+- Msstboss3
+=take profit next boss
+|
+|
+—
+6:30
+00
+30
+20:00
+
+[37.27s frame 07-0037.27s.jpg]
+-
+=take profit next
+4,15
+415
+|
+—
+4,124
+153,
+SSS SS
+4,141
+4,140,
+418.
+4,138.4
+17:00
+18:00
+20:00
+17:41:37 UTC
+Total P/L, USD:
+Cl
+
+[42.59s frame 08-0042.59s.jpg]
+Msstboss3 +retesttentry
+| =take profit next boss
+|
+|
+20:00
+
+[47.92s frame 09-0047.92s.jpg]
+Mss+boss3
+| =take profit next
+5,000
+Take Pro
+jot se
+Stop Los
+45.458
+44.085,
+il
+4
+
+[53.24s frame 10-0053.24s.jpg]
+Mss+tboss3
+next boss
+—
+|
+
+[58.56s frame 11-0058.56s.jpg]
++retest+entry
+=take profit next boss
+—
+
+[63.89s frame 12-0063.89s.jpg]
+=take profit next boss
+|
+iy
+|
+"
+| |
+
+[69.21s frame 13-0069.21s.jpg]
+=take profit next boss
+26
+24 50
+4, 159.000
+Market
+54
+52 6
+
+[74.53s frame 14-0074.53s.jpg]
+|
++retesttentry
+) =take profit next boss ©
+|
+| |
+|
+=
+
+[79.86s frame 15-0079.86s.jpg]
+| Mss+boss3 +retest+entry
+=take profit next boss
+—
+|
+|
+|
+|
+a
+i |
+
+[85.18s frame 16-0085.18s.jpg]
+Mss+tboss3
+=take profit next boss |
+| |
+i
+|
+|
+4.141.835
+
+[90.51s frame 17-0090.51s.jpg]
+Mss+tboss3
+=take profit next boss
+0.03
+Not set
+Stop Loss
+Not set
+52.000
+ip
+5.000
+140.000
+38.000
+000
+16.000
+10-00
+Cli
+
+[95.83s frame 18-0095.83s.jpg]
+Msstboss3 tretesttentry
+=take profit next boss
+|
+0.03
+Take Profit
+Not set
+4,154,000
+Loss
+Not ser
+|
+=4.92 USD
+x
+1
+—
+4146 458
+|
+|
+|
+4,144.
+|
+4,143.000
+4,141,000
+4,140.000
+4,137,000
+16:30
+18:30
+17:42:35 UTC
+auto
+T
+tal USD.
+Close all
+
+[101.15s frame 19-0101.15s.jpg]
+-
+|
+take profit next boss
+|
+49.000
+|
+|
+141.000
+
+[106.48s frame 20-0106.48s.jpg]
+=take profit next boss @
+|
+1
+| |
+
+[111.80s frame 21-0111.80s.jpg]
+| +retesttentry
+=take profit next boss @
+|
+| |
+4.105.458
+4,743.000
+4,141.000
+4,
+4,137,000
+4,136,000
+17.00
+17:30
+1B;00
+18:30
+19:30
+20:00
+auto
+A
+|
+il
+i
+i
+m
+
+[117.13s frame 22-0117.13s.jpg]
+| Mss+boss3
+=take profit next boss
+155.000
+|
+il
+}
+4,141 000
+40,000
+
+[122.45s frame 23-0122.45s.jpg]
++retest+entry
+=take profit next boss @
+55.000
+\|
+|
+Te
+|
+42.000
+(40.000
+346.000
+10-00

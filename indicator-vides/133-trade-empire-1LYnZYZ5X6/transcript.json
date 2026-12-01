@@ -1,0 +1,885 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:18:41.085289+00:00",
+  "language": "en",
+  "language_probability": 0.9993104934692383,
+  "duration": 509.4704375,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.16,
+      "text": "In 2025's volatile markets, using outdated indicators means you're essentially trading",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 6.16,
+      "end": 12.32,
+      "text": "blindfolded while institutional traders see every move before it happens. And after personally",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 12.32,
+      "end": 18.4,
+      "text": "testing over 1000 indicators across every major market condition for nearly a decade.",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 18.4,
+      "end": 23.6,
+      "text": "In this video, I'm going to show you the 5 most accurate trading indicators you need",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 23.6,
+      "end": 29.44,
+      "text": "in 2025. In fact, one of them is so powerful that almost no one knows about it yet.",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 29.44,
+      "end": 34.32,
+      "text": "The first indicator on our list is the Trend Reversal Probability Indicator. To add it to",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 34.32,
+      "end": 39.12,
+      "text": "your chart, simply head over to Trading View and click the Indicator tab. Search for Trend",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 39.12,
+      "end": 44.96,
+      "text": "Reversal Probability and select the one by Algo Alpha. Now what makes this indicator so powerful?",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 44.96,
+      "end": 50.08,
+      "text": "It's the ability to calculate the exact statistical probability of a Trend Reversal.",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 50.08,
+      "end": 55.36,
+      "text": "First, you've got the Trend Duration Histogram, Green bars for uptrends, Red bars for down",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 55.36,
+      "end": 61.44,
+      "text": "trends. But the real game changer is the standard deviation levels. These horizontal lines show",
+      "avg_logprob": -0.077,
+      "no_speech_prob": 0.153
+    },
+    {
+      "start": 61.44,
+      "end": 66.8,
+      "text": "you exactly when a trend is statistically overextended. Look at this closely. You've got key",
+      "avg_logprob": -0.077,
+      "no_speech_prob": 0.153
+    },
+    {
+      "start": 66.8,
+      "end": 76.08,
+      "text": "probability zones at 14%, 50%, 84%, 98%, and 99%. When the histogram reaches these upper zones,",
+      "avg_logprob": -0.077,
+      "no_speech_prob": 0.153
+    },
+    {
+      "start": 76.08,
+      "end": 80.72,
+      "text": "you know the market has an extremely high probability of reversing. To make it even",
+      "avg_logprob": -0.077,
+      "no_speech_prob": 0.153
+    },
+    {
+      "start": 80.72,
+      "end": 86.96,
+      "text": "clearer, the indicator includes a reversal probability table that shows you the exact percentage chances",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 86.96,
+      "end": 88.92,
+      "text": "of a reversal in real time.",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 88.92,
+      "end": 89.92,
+      "text": "Here's how to use it.",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 89.92,
+      "end": 96.48,
+      "text": "When the red histogram reaches the 99% level, it means the downtrend is statistically overextended",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 96.48,
+      "end": 99.36,
+      "text": "with a high probability of reversing upward.",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 99.36,
+      "end": 105.72,
+      "text": "Similarly, when the green histogram hits that 99% zone, the uptrend is likely ending.",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 105.72,
+      "end": 107.84,
+      "text": "Wait for the histogram to shift color.",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 107.84,
+      "end": 110.08,
+      "text": "That's your signal that the reversal is starting.",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 110.08,
+      "end": 111.08,
+      "text": "The rule is simple.",
+      "avg_logprob": -0.189,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 111.08,
+      "end": 116.68,
+      "text": "For high probability trades, only enter when the probability exceeds 90%.",
+      "avg_logprob": -0.189,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 116.68,
+      "end": 119.1,
+      "text": "Anything less, and you're fighting the odds.",
+      "avg_logprob": -0.189,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 119.1,
+      "end": 121.04,
+      "text": "But knowing the trend isn't enough.",
+      "avg_logprob": -0.189,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 121.04,
+      "end": 126.12,
+      "text": "You need a tool to catch precise entry points with Zero Lag, which brings us to our second",
+      "avg_logprob": -0.189,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 126.12,
+      "end": 127.12,
+      "text": "indicator.",
+      "avg_logprob": -0.189,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 127.12,
+      "end": 129.22,
+      "text": "Zero Lag Trend, Signals.",
+      "avg_logprob": -0.189,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 129.22,
+      "end": 133.44,
+      "text": "To add it to your chart, simply go back to Trading View and search for Zero Lag",
+      "avg_logprob": -0.189,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 133.44,
+      "end": 134.74,
+      "text": "Trend Signals.",
+      "avg_logprob": -0.189,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 134.74,
+      "end": 137.16,
+      "text": "Make sure you select the one by Algo Alpha.",
+      "avg_logprob": -0.189,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 137.16,
+      "end": 141.16,
+      "text": "Here's why this indicator is different from anything else on Trading View.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.072
+    },
+    {
+      "start": 141.16,
+      "end": 145.24,
+      "text": "Most entry indicators out there suffer from one fatal flaw, lag.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.072
+    },
+    {
+      "start": 145.24,
+      "end": 150.04,
+      "text": "They only signal after a move has already started, costing you valuable pips.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.072
+    },
+    {
+      "start": 150.04,
+      "end": 151.52,
+      "text": "Zero lag trend.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.072
+    },
+    {
+      "start": 151.52,
+      "end": 155.8,
+      "text": "Signals on the other hand use a proprietary algorithm that mathematically eliminates",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.072
+    },
+    {
+      "start": 155.8,
+      "end": 158.72,
+      "text": "this lag, giving you signals right at the turning point.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.072
+    },
+    {
+      "start": 158.72,
+      "end": 162.6,
+      "text": "The indicator gives you two distinct types of entry signals.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.072
+    },
+    {
+      "start": 162.6,
+      "end": 164.8,
+      "text": "First are the major reversal signals.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.072
+    },
+    {
+      "start": 164.8,
+      "end": 169.46,
+      "text": "These big arrows appear at key trend change points, green for buy opportunities, and red",
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.076
+    },
+    {
+      "start": 169.46,
+      "end": 170.46,
+      "text": "for sells.",
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.076
+    },
+    {
+      "start": 170.46,
+      "end": 172.38,
+      "text": "Second are the pullback signals.",
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.076
+    },
+    {
+      "start": 172.38,
+      "end": 176.02,
+      "text": "These smaller arrows appear during corrections in the main trend.",
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.076
+    },
+    {
+      "start": 176.02,
+      "end": 180.82,
+      "text": "They're perfect for adding to winning positions or getting in if you miss the initial move.",
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.076
+    },
+    {
+      "start": 180.82,
+      "end": 183.02,
+      "text": "Here's how to optimize it for different markets.",
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.076
+    },
+    {
+      "start": 183.02,
+      "end": 187.96,
+      "text": "For Forex, set length to 15 for the perfect balance of signal quality and timing.",
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.076
+    },
+    {
+      "start": 187.96,
+      "end": 191.74,
+      "text": "For stocks, increase length to 20 to filter out market noise.",
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.076
+    },
+    {
+      "start": 191.74,
+      "end": 195.76,
+      "text": "For crypto, reduce to 10 to catch those explosive moves early.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 195.76,
+      "end": 200.72,
+      "text": "Now, while the perfect entry signal is important, if you're trading just with entries, you're",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 200.72,
+      "end": 205.64,
+      "text": "gambling with your account, because you have no idea if it actually works long term.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 205.64,
+      "end": 212.12,
+      "text": "Instead, you need proven strategies like this, tested, refined, and designed to win.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 212.12,
+      "end": 216.28,
+      "text": "Strategies that tell you exactly where to enter and exit, so you're not wasting",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 216.28,
+      "end": 218.76,
+      "text": "months testing random indicators.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 218.76,
+      "end": 219.76,
+      "text": "And the best part?",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 219.76,
+      "end": 221.72,
+      "text": "You don't even have to trade manually.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 221.72,
+      "end": 225.88,
+      "text": "These strategies can be fully automated, so you're making profits even while you're",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.025
+    },
+    {
+      "start": 225.88,
+      "end": 227.6,
+      "text": "at work or sleeping.",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.025
+    },
+    {
+      "start": 227.6,
+      "end": 230.96,
+      "text": "To get access now, click the first link in the description.",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.025
+    },
+    {
+      "start": 230.96,
+      "end": 235.88,
+      "text": "Now, some of the smartest traders I know validate their entries with our third indicator,",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.025
+    },
+    {
+      "start": 235.88,
+      "end": 238.14,
+      "text": "the Volumatic Variable Index.",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.025
+    },
+    {
+      "start": 238.14,
+      "end": 243.64,
+      "text": "To add it to your chart, head over to Trading View and type in Volumatic Variable Index.",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.025
+    },
+    {
+      "start": 243.64,
+      "end": 245.96,
+      "text": "Make sure you select the one by Big Beluga.",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.025
+    },
+    {
+      "start": 245.96,
+      "end": 249.74,
+      "text": "Now most indicators just show you price movement, but this one shows you the",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.025
+    },
+    {
+      "start": 249.74,
+      "end": 253.32,
+      "text": "actual buying and selling pressure behind every move.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.098
+    },
+    {
+      "start": 253.32,
+      "end": 256.32,
+      "text": "Let me show you what makes this indicator so special.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.098
+    },
+    {
+      "start": 256.32,
+      "end": 261.84,
+      "text": "You've got the video line forming a trend cloud, green for bullish and red for bearish.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.098
+    },
+    {
+      "start": 261.84,
+      "end": 263.44,
+      "text": "But here's where it gets interesting.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.098
+    },
+    {
+      "start": 263.44,
+      "end": 265.4,
+      "text": "See this volume table right here?",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.098
+    },
+    {
+      "start": 265.4,
+      "end": 267.62,
+      "text": "This is where the real magic happens.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.098
+    },
+    {
+      "start": 267.62,
+      "end": 273.04,
+      "text": "The buy volume for all the bullish candles is compared to the sell volume for all the",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.098
+    },
+    {
+      "start": 273.04,
+      "end": 274.36,
+      "text": "bearish candles.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.098
+    },
+    {
+      "start": 274.36,
+      "end": 278.6,
+      "text": "Now if you take the difference between the buy volume and the sell volume expressed",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.098
+    },
+    {
+      "start": 278.6,
+      "end": 282.1,
+      "text": "Just as a percentage, you get what's called the Delta Volume.",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.194
+    },
+    {
+      "start": 282.1,
+      "end": 285.56,
+      "text": "This number tells you exactly how strong the trend is.",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.194
+    },
+    {
+      "start": 285.56,
+      "end": 291.16,
+      "text": "When Delta Volume goes above 30%, you've got a strong trend with real money behind it.",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.194
+    },
+    {
+      "start": 291.16,
+      "end": 294.28,
+      "text": "And when it bumps over 50%, great.",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.194
+    },
+    {
+      "start": 294.28,
+      "end": 297.1,
+      "text": "That's institutional traders making their move.",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.194
+    },
+    {
+      "start": 297.1,
+      "end": 301.8,
+      "text": "But when it drops below 10%, even if price still looks strong.",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.194
+    },
+    {
+      "start": 301.8,
+      "end": 304.16,
+      "text": "That's your warning sign that the trend's getting weak.",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.194
+    },
+    {
+      "start": 304.16,
+      "end": 305.32,
+      "text": "The rule is simple.",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.194
+    },
+    {
+      "start": 305.32,
+      "end": 311.64,
+      "text": "No matter what other indicators say, if Delta volumes below 10%, stay out, period.",
+      "avg_logprob": -0.143,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 311.64,
+      "end": 316.92,
+      "text": "Now while validating your entries with strong volume is critical, volume without momentum",
+      "avg_logprob": -0.143,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 316.92,
+      "end": 321.84,
+      "text": "is like a car with a full tank, but no engine, not going to get you anywhere.",
+      "avg_logprob": -0.143,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 321.84,
+      "end": 326.84,
+      "text": "That's why you need to know if the market has enough directional strength to sustain",
+      "avg_logprob": -0.143,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 326.84,
+      "end": 331.44,
+      "text": "the move, or you'll end up stuck in trades that go nowhere for days, which is why",
+      "avg_logprob": -0.143,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 331.44,
+      "end": 337.12,
+      "text": "Why we need to add this momentum indicator, Q, Q, E mod to our system.",
+      "avg_logprob": -0.184,
+      "no_speech_prob": 0.13
+    },
+    {
+      "start": 337.12,
+      "end": 341.34,
+      "text": "Simply head back over to Trading View and type in Q, Q, E mod.",
+      "avg_logprob": -0.184,
+      "no_speech_prob": 0.13
+    },
+    {
+      "start": 341.34,
+      "end": 344.24,
+      "text": "Make sure you select the one by Michael00.",
+      "avg_logprob": -0.184,
+      "no_speech_prob": 0.13
+    },
+    {
+      "start": 344.24,
+      "end": 347.76,
+      "text": "Now this isn't your regular RSI, no this is better.",
+      "avg_logprob": -0.184,
+      "no_speech_prob": 0.13
+    },
+    {
+      "start": 347.76,
+      "end": 353.72,
+      "text": "While other momentum indicators lag behind, Q, Q, E mod catches shifts in momentum before",
+      "avg_logprob": -0.184,
+      "no_speech_prob": 0.13
+    },
+    {
+      "start": 353.72,
+      "end": 355.68,
+      "text": "price even starts to move.",
+      "avg_logprob": -0.184,
+      "no_speech_prob": 0.13
+    },
+    {
+      "start": 355.68,
+      "end": 359.28,
+      "text": "Let me show you what makes it so effective, you've got the colored histogram at the",
+      "avg_logprob": -0.184,
+      "no_speech_prob": 0.13
+    },
+    {
+      "start": 359.28,
+      "end": 364.88,
+      "text": "bottom blue for bullish momentum and red for bearish but that's not all see this white signal line",
+      "avg_logprob": -0.076,
+      "no_speech_prob": 0.156
+    },
+    {
+      "start": 364.88,
+      "end": 371.52,
+      "text": "when it crosses above 50 you know bullish momentum is building and when it crosses below 50 you know",
+      "avg_logprob": -0.076,
+      "no_speech_prob": 0.156
+    },
+    {
+      "start": 371.52,
+      "end": 377.2,
+      "text": "bearish pressure is taking over but it gets better see those colored dots above and below the",
+      "avg_logprob": -0.076,
+      "no_speech_prob": 0.156
+    },
+    {
+      "start": 377.2,
+      "end": 383.36,
+      "text": "histogram those are your exact entry and exit signals blue dots mark the start of bullish",
+      "avg_logprob": -0.076,
+      "no_speech_prob": 0.156
+    },
+    {
+      "start": 383.36,
+      "end": 388.32,
+      "text": "momentum red dots mark the start of bearish pressure and when you combine it with our",
+      "avg_logprob": -0.076,
+      "no_speech_prob": 0.156
+    },
+    {
+      "start": 388.32,
+      "end": 393.68,
+      "text": "previous indicators, your win rate goes through the roof. Let me walk you through the perfect",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.089
+    },
+    {
+      "start": 393.68,
+      "end": 400.8,
+      "text": "setup for this. First, you want funded algo showing aligned timeframes. Second, you need a zero lag",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.089
+    },
+    {
+      "start": 400.8,
+      "end": 406.16,
+      "text": "signal in the same direction. Third, check that the delta volume is above 30% from our",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.089
+    },
+    {
+      "start": 406.16,
+      "end": 412.32,
+      "text": "volumatic indicator. And fourth, confirm with a fresh QQE mod signal dot. When all",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.089
+    },
+    {
+      "start": 412.32,
+      "end": 417.04,
+      "text": "four conditions are met, that's your high probability setup. At this point, you have",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.089
+    },
+    {
+      "start": 417.04,
+      "end": 422.36,
+      "text": "have a powerful system for finding high probability trades, but even perfect entries can become",
+      "avg_logprob": -0.157,
+      "no_speech_prob": 0.068
+    },
+    {
+      "start": 422.36,
+      "end": 427.92,
+      "text": "losing trades without a proper management. Without systematic exit rules, emotions will",
+      "avg_logprob": -0.157,
+      "no_speech_prob": 0.068
+    },
+    {
+      "start": 427.92,
+      "end": 432.64,
+      "text": "creep in, causing you to take profits too early or hold losers too long.",
+      "avg_logprob": -0.157,
+      "no_speech_prob": 0.068
+    },
+    {
+      "start": 432.64,
+      "end": 437.68,
+      "text": "The two biggest account killers in trading. This is precisely why we complete our system",
+      "avg_logprob": -0.157,
+      "no_speech_prob": 0.068
+    },
+    {
+      "start": 437.68,
+      "end": 443.12,
+      "text": "with our fifth and most powerful indicator. Double MACD buy sell. Head over to Trading",
+      "avg_logprob": -0.157,
+      "no_speech_prob": 0.068
+    },
+    {
+      "start": 443.12,
+      "end": 446.96,
+      "text": "view and search for double MACD by cell by dreadblitz.",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.058
+    },
+    {
+      "start": 446.96,
+      "end": 450.96,
+      "text": "Let me show you what makes this tool the final piece of our trading puzzle.",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.058
+    },
+    {
+      "start": 450.96,
+      "end": 456.92,
+      "text": "You've got two MACD histograms working together, the white one with settings of 12 and 26 for",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.058
+    },
+    {
+      "start": 456.92,
+      "end": 461.72,
+      "text": "catching bigger moves, and the yellow one at 5 and 15 for faster signals.",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.058
+    },
+    {
+      "start": 461.72,
+      "end": 466.12,
+      "text": "In the settings, make sure to disable both signal lines and change the histograms",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.058
+    },
+    {
+      "start": 466.12,
+      "end": 469.4,
+      "text": "to columns, white for the back and yellow for the front.",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.058
+    },
+    {
+      "start": 469.4,
+      "end": 474.74,
+      "text": "The real power comes from how these two momentum indicators interact with each other.",
+      "avg_logprob": -0.09,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 474.74,
+      "end": 479.62,
+      "text": "When both histograms cross above zero together, that's your strongest buy signal.",
+      "avg_logprob": -0.09,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 479.62,
+      "end": 483.46,
+      "text": "When they cross below zero together, that's your perfect sell signal.",
+      "avg_logprob": -0.09,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 483.46,
+      "end": 486.06,
+      "text": "But here's where it truly shines for exits.",
+      "avg_logprob": -0.09,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 486.06,
+      "end": 490.26,
+      "text": "When the faster yellow histogram starts diverging from the white one, that's your",
+      "avg_logprob": -0.09,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 490.26,
+      "end": 493.14,
+      "text": "early warning to start tightening your stops.",
+      "avg_logprob": -0.09,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 493.14,
+      "end": 498.08,
+      "text": "This five indicator system doesn't just find trades, it manages them from entry",
+      "avg_logprob": -0.09,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 498.08,
+      "end": 500.52,
+      "text": "to exit with surgical precision.",
+      "avg_logprob": -0.153,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 500.52,
+      "end": 505.16,
+      "text": "If you found this helpful, smash that like button and hit subscribe for more trading",
+      "avg_logprob": -0.153,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 505.16,
+      "end": 507.0,
+      "text": "tips that actually work.",
+      "avg_logprob": -0.153,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 507.0,
+      "end": 509.24,
+      "text": "Thanks for watching and I'll see you in the next one.",
+      "avg_logprob": -0.153,
+      "no_speech_prob": 0.007
+    }
+  ]
+}

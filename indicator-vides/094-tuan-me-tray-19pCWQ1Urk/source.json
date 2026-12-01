@@ -1,0 +1,24 @@
+{
+  "index": 94,
+  "creator": "Tuấn Mê Trây.",
+  "url": "https://www.facebook.com/share/r/19pCWQ1Urk/",
+  "group": "8:44 AM (14)",
+  "directory": "094-tuan-me-tray-19pCWQ1Urk",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:04:35.715831+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 2964195,
+    "sha256": "a77a4b1fb3b6bca51105e1246fb0cd4c8e7b09dd4287dc646e5b1ce277ca8b98",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:04:41.250931+00:00"
+  },
+  "title": "133K views · 916 reactions | #bitcoin #forex #crypto #gold #XAUUSD #tuanmetray #Indicator | Tuấn Mê Trây.",
+  "video_id": "1581223060456591",
+  "duration": 12.033,
+  "resolved_url": "https://m.facebook.com/watch/?v=1581223060456591&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.260182+00:00",
+  "review_method": "manual inspection of all eight configuration/chart samples; no useful narration or method-specific caption was available"
+}

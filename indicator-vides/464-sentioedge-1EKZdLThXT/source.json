@@ -1,0 +1,24 @@
+{
+  "index": 464,
+  "creator": "Sentioedge",
+  "url": "https://www.facebook.com/share/r/1EKZdLThXT/",
+  "group": "9:21 AM (1)",
+  "directory": "464-sentioedge-1EKZdLThXT",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:21:45.101651+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 3701872,
+    "sha256": "397eff6b73f794ce7cb76e22ca7ad21db94fe2a645ba2e6ecf0a0c80a208341b",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:21:49.681209+00:00"
+  },
+  "title": "3K views · 388 reactions | I haven’t found anything better 🫣 #tradingview #stocks #forex #daytrader | Sentioedge",
+  "video_id": "1409788897783430",
+  "duration": 15.323,
+  "resolved_url": "https://m.facebook.com/watch/?v=1409788897783430&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.360928+00:00",
+  "review_method": "manual reading of the complete saved caption and machine transcript, with direct inspection of original sampled frames; visually legible settings take precedence over ASR/OCR"
+}

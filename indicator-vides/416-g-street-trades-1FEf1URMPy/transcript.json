@@ -1,0 +1,248 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:33:02.536789+00:00",
+  "language": "en",
+  "language_probability": 0.999769389629364,
+  "duration": 60.6273125,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.52,
+      "text": "This strategy is so good that prop firm rules",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 2.52,
+      "end": 3.88,
+      "text": "literally try to ban it.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 3.88,
+      "end": 6.56,
+      "text": "I've used it to generate over $3.4 million",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 6.56,
+      "end": 9.08,
+      "text": "in prop firm funding and achieve multiple payouts.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 9.08,
+      "end": 10.36,
+      "text": "In the next 60 seconds,",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 10.36,
+      "end": 12.6,
+      "text": "I'm gonna show you how you can use it to rinse them too.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 12.6,
+      "end": 14.12,
+      "text": "Over 90% of traders lose",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 14.12,
+      "end": 15.64,
+      "text": "because they try to chase the move.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 15.64,
+      "end": 18.32,
+      "text": "This strategy puts you immediately in the 10%",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 18.32,
+      "end": 19.54,
+      "text": "looking at the other side.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 19.54,
+      "end": 21.96,
+      "text": "It's called EMT or exhaustion mean theory.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 21.96,
+      "end": 23.8,
+      "text": "And these five steps I'm about to show you",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 23.8,
+      "end": 25.08,
+      "text": "are basically the blueprints",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 25.08,
+      "end": 26.2,
+      "text": "that they don't want you to have.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 26.2,
+      "end": 27.8,
+      "text": "One, acceleration.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 27.8,
+      "end": 29.92,
+      "text": "Price makes a sharp move away from the mean.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 29.92,
+      "end": 31.6,
+      "text": "That's the trap being set.",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 31.6,
+      "end": 32.96,
+      "text": "Two, exhaustion.",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 32.96,
+      "end": 34.18,
+      "text": "The move starts to stall.",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 34.18,
+      "end": 35.52,
+      "text": "You'll see a rejection wick,",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 35.52,
+      "end": 37.24,
+      "text": "a candle that can't hold its high.",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 37.24,
+      "end": 39.04,
+      "text": "Three, footprint confirmation.",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 39.04,
+      "end": 41.16,
+      "text": "Buyers keep pushing but get nothing for it.",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 41.16,
+      "end": 42.4,
+      "text": "Effort without result.",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 42.4,
+      "end": 44.12,
+      "text": "Four, distance from the mean.",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 44.12,
+      "end": 45.88,
+      "text": "Price needs to be stretched far enough",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 45.88,
+      "end": 47.92,
+      "text": "that your risk is small and your reward is big.",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 47.92,
+      "end": 50.8,
+      "text": "Point five to one hour risk for three plus hour reward.",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 50.8,
+      "end": 52.2,
+      "text": "Five, liquidity sweep.",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 52.2,
+      "end": 53.96,
+      "text": "The breakout traders just got trapped",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 53.96,
+      "end": 56.6,
+      "text": "and their stop losses are about to fuel your reversal.",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 56.6,
+      "end": 57.56,
+      "text": "So if you want me to send you",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 57.56,
+      "end": 59.56,
+      "text": "this full breakdown completely free,",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 59.56,
+      "end": 60.56,
+      "text": "Common EMT.",
+      "avg_logprob": -0.604,
+      "no_speech_prob": 0.072
+    }
+  ]
+}

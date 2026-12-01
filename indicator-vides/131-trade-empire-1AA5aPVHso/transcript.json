@@ -1,0 +1,829 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:17:47.360512+00:00",
+  "language": "en",
+  "language_probability": 0.99959796667099,
+  "duration": 360.07325,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.56,
+      "text": "Right here is a market reversal that happened at exactly 91% probability,",
+      "avg_logprob": -0.079,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 4.56,
+      "end": 7.76,
+      "text": "and while other traders were guessing where the next turning point would be,",
+      "avg_logprob": -0.079,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 7.76,
+      "end": 12.48,
+      "text": "this indicator showed the precise mathematical odds of where price would reverse. What's even",
+      "avg_logprob": -0.079,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 12.48,
+      "end": 16.64,
+      "text": "more impressive is how this indicator doesn't just predict if a reversal will happen, but also",
+      "avg_logprob": -0.079,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 16.64,
+      "end": 21.68,
+      "text": "calculates the exact probability of where and when it will occur using a 10 by 10 statistical",
+      "avg_logprob": -0.079,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 21.68,
+      "end": 25.36,
+      "text": "grid. And in this video, I'm going to reveal this special indicator to you, show you the",
+      "avg_logprob": -0.079,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 25.36,
+      "end": 29.04,
+      "text": "best settings to use, and give you three powerful strategies that'll transform your",
+      "avg_logprob": -0.079,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 29.04,
+      "end": 30.52,
+      "text": "your reversal trading forever.",
+      "avg_logprob": -0.147,
+      "no_speech_prob": 0.103
+    },
+    {
+      "start": 30.52,
+      "end": 31.52,
+      "text": "Let's get into it.",
+      "avg_logprob": -0.147,
+      "no_speech_prob": 0.103
+    },
+    {
+      "start": 31.52,
+      "end": 35.2,
+      "text": "To add this indicator to your chat, head over to Trading View and pull up any market you",
+      "avg_logprob": -0.147,
+      "no_speech_prob": 0.103
+    },
+    {
+      "start": 35.2,
+      "end": 36.2,
+      "text": "want.",
+      "avg_logprob": -0.147,
+      "no_speech_prob": 0.103
+    },
+    {
+      "start": 36.2,
+      "end": 40.54,
+      "text": "I'm using the 15 minute time frame on Eurodollar, but this works on any market, any time frame.",
+      "avg_logprob": -0.147,
+      "no_speech_prob": 0.103
+    },
+    {
+      "start": 40.54,
+      "end": 43.0,
+      "text": "Click on indicators and type in Probability Grid.",
+      "avg_logprob": -0.147,
+      "no_speech_prob": 0.103
+    },
+    {
+      "start": 43.0,
+      "end": 44.76,
+      "text": "Make sure you select the one by Luxalgo.",
+      "avg_logprob": -0.147,
+      "no_speech_prob": 0.103
+    },
+    {
+      "start": 44.76,
+      "end": 47.82,
+      "text": "Now this isn't just another support and resistance indicator you already know.",
+      "avg_logprob": -0.147,
+      "no_speech_prob": 0.103
+    },
+    {
+      "start": 47.82,
+      "end": 51.14,
+      "text": "Most indicators just show you where reversals happened in the past, but the probability",
+      "avg_logprob": -0.147,
+      "no_speech_prob": 0.103
+    },
+    {
+      "start": 51.14,
+      "end": 55.04,
+      "text": "grid uses advanced statistical analysis to calculate exactly where the next reversal",
+      "avg_logprob": -0.147,
+      "no_speech_prob": 0.103
+    },
+    {
+      "start": 55.04,
+      "end": 57.12,
+      "text": "will occur based on historical swing data.",
+      "avg_logprob": -0.147,
+      "no_speech_prob": 0.103
+    },
+    {
+      "start": 57.12,
+      "end": 60.84,
+      "text": "What makes this indicator so good is its 10x10 probability grid system.",
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.036
+    },
+    {
+      "start": 60.84,
+      "end": 64.72,
+      "text": "Each cell in the grid represents a specific price in time zone, with the exact probability",
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.036
+    },
+    {
+      "start": 64.72,
+      "end": 66.64,
+      "text": "of a reversal occurring in that area.",
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.036
+    },
+    {
+      "start": 66.64,
+      "end": 69.96,
+      "text": "So the further price moves into the grid, the higher the probability becomes that smart",
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.036
+    },
+    {
+      "start": 69.96,
+      "end": 71.52,
+      "text": "money will step in for a reversal.",
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.036
+    },
+    {
+      "start": 71.52,
+      "end": 73.04,
+      "text": "But here's where it gets really interesting.",
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.036
+    },
+    {
+      "start": 73.04,
+      "end": 75.14,
+      "text": "You can choose between two probability modes.",
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.036
+    },
+    {
+      "start": 75.14,
+      "end": 78.68,
+      "text": "The default beyond each cell mode shows you the probability of price moving",
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.036
+    },
+    {
+      "start": 78.68,
+      "end": 82.44,
+      "text": "beyond each zone, but the within each cell mode shows you the exact probability",
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.036
+    },
+    {
+      "start": 82.44,
+      "end": 84.78,
+      "text": "of the reversal happening in that specific area.",
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.036
+    },
+    {
+      "start": 84.78,
+      "end": 87.08,
+      "text": "This gives you surgical precision for your entries.",
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.036
+    },
+    {
+      "start": 87.08,
+      "end": 90.72,
+      "text": "Most traders struggle because they rely on random signals without a clear system.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.117
+    },
+    {
+      "start": 90.72,
+      "end": 94.2,
+      "text": "That's why we focus on structured strategies and automation, so you can study how these",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.117
+    },
+    {
+      "start": 94.2,
+      "end": 97.82,
+      "text": "tools work step by step without guesswork or emotions.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.117
+    },
+    {
+      "start": 97.82,
+      "end": 101.76,
+      "text": "If you want to learn more and see exactly how these strategies are applied in real market",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.117
+    },
+    {
+      "start": 101.76,
+      "end": 103.64,
+      "text": "conditions, click the first link in the description.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.117
+    },
+    {
+      "start": 103.64,
+      "end": 106.84,
+      "text": "Now to get the most accurate predictions, let's optimize your settings.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.117
+    },
+    {
+      "start": 106.84,
+      "end": 109.08,
+      "text": "Double click on the indicator to access the settings panel.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.117
+    },
+    {
+      "start": 109.08,
+      "end": 110.32,
+      "text": "You'll see the normalized data.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.117
+    },
+    {
+      "start": 110.32,
+      "end": 113.72,
+      "text": "I recommend you keep this enabled as it ensures fair comparison across different",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.117
+    },
+    {
+      "start": 113.72,
+      "end": 117.64,
+      "text": "market conditions by using returns between swings instead of raw price deltas.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.051
+    },
+    {
+      "start": 117.64,
+      "end": 121.56,
+      "text": "Because without normalization, recent high volatility periods would dominate the calculations,",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.051
+    },
+    {
+      "start": 121.56,
+      "end": 124.0,
+      "text": "making your probabilities inaccurate for current conditions.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.051
+    },
+    {
+      "start": 124.0,
+      "end": 126.68,
+      "text": "Next, set your swing length to 20 for most time frames.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.051
+    },
+    {
+      "start": 126.68,
+      "end": 130.04,
+      "text": "This determines how the algorithm identifies reversal points for its calculations.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.051
+    },
+    {
+      "start": 130.04,
+      "end": 133.78,
+      "text": "For maximum reversals, use 50 for enough statistical significance because the more",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.051
+    },
+    {
+      "start": 133.78,
+      "end": 137.44,
+      "text": "historical reversals you include, the more reliable your probability calculations",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.051
+    },
+    {
+      "start": 137.44,
+      "end": 138.44,
+      "text": "become.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.051
+    },
+    {
+      "start": 138.44,
+      "end": 141.66,
+      "text": "Now, under probability mode, keep it on beyond each cell for reversal trading.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.051
+    },
+    {
+      "start": 141.66,
+      "end": 144.9,
+      "text": "This shows you the cumulative probability of price not reaching certain zones.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 144.9,
+      "end": 148.54,
+      "text": "Next, enable the dashboard and position it in the top right corner for quick probability",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 148.54,
+      "end": 149.54,
+      "text": "reference.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 149.54,
+      "end": 152.78,
+      "text": "Finally, make sure Show Grid is enabled so you can see the complete probability map on",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 152.78,
+      "end": 153.78,
+      "text": "your chart.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 153.78,
+      "end": 156.98,
+      "text": "These settings give you reversal predictions based on historical analysis with insane",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 156.98,
+      "end": 157.98,
+      "text": "accuracy.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 157.98,
+      "end": 161.46,
+      "text": "Now, there are three ways the top 1% traders use this indicator, each one more profitable",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 161.46,
+      "end": 162.46,
+      "text": "than the last.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 162.46,
+      "end": 165.86,
+      "text": "For trending markets, the probability grid excels at identifying high probability",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 165.86,
+      "end": 166.86,
+      "text": "pullback zones.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 166.86,
+      "end": 170.26,
+      "text": "Look for trends where price is consistently making higher highs and higher lows,",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 170.26,
+      "end": 171.86,
+      "text": "lower highs and lower lows.",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 171.86,
+      "end": 175.88,
+      "text": "When price enters the 80-90% probability zone against the trend direction, that's your",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 175.88,
+      "end": 176.88,
+      "text": "reversal signal.",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 176.88,
+      "end": 180.1,
+      "text": "For example, let's say you're in an uptrend, you'll first wait for price to pull back into",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 180.1,
+      "end": 183.92,
+      "text": "the high probability reversal zone, then look for rejection candles or engulfing patterns.",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 183.92,
+      "end": 187.08,
+      "text": "The beauty of this tool is that it tells you exactly where institutional buying will",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 187.08,
+      "end": 188.08,
+      "text": "likely emerge.",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 188.08,
+      "end": 191.44,
+      "text": "Enter your long position when price shows rejection from the high probability zone",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 191.44,
+      "end": 194.04,
+      "text": "with confirmation from volume or candlestick patterns.",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 194.04,
+      "end": 197.68,
+      "text": "Set your stop loss just beyond the grid boundary and target the next resistance level,",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 197.68,
+      "end": 202.8,
+      "text": "use a 1.5 times risk-reward ratio. For ranging markets this is where the probability grid truly",
+      "avg_logprob": -0.083,
+      "no_speech_prob": 0.04
+    },
+    {
+      "start": 202.8,
+      "end": 206.88,
+      "text": "shines because in sideways markets price tends to bounce between established boundaries making",
+      "avg_logprob": -0.083,
+      "no_speech_prob": 0.04
+    },
+    {
+      "start": 206.88,
+      "end": 210.96,
+      "text": "the probability calculations extremely accurate. First you want to look for markets that have",
+      "avg_logprob": -0.083,
+      "no_speech_prob": 0.04
+    },
+    {
+      "start": 210.96,
+      "end": 215.52,
+      "text": "been consolidating for at least 20 to 30 bars to establish reliable probability zones. The",
+      "avg_logprob": -0.083,
+      "no_speech_prob": 0.04
+    },
+    {
+      "start": 215.52,
+      "end": 220.0,
+      "text": "grid will show you high probability reversal areas at both the upper and lower boundaries",
+      "avg_logprob": -0.083,
+      "no_speech_prob": 0.04
+    },
+    {
+      "start": 220.0,
+      "end": 225.04,
+      "text": "of the range. So when price reaches the 85% plus probability zone at range extremes",
+      "avg_logprob": -0.083,
+      "no_speech_prob": 0.04
+    },
+    {
+      "start": 225.04,
+      "end": 227.2,
+      "text": "That's when you prepare for reversal entries.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 227.2,
+      "end": 231.08,
+      "text": "For range trading, wait for price to reach the high probability zone and show immediate",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 231.08,
+      "end": 234.32,
+      "text": "rejection through wicks, doji patterns, or engulfing candles.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 234.32,
+      "end": 238.08,
+      "text": "Then enter your position in the direction of the reversal with tight stops just beyond",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 238.08,
+      "end": 241.64,
+      "text": "the probability zone, target the opposite side of the range, or use the midpoint for",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 241.64,
+      "end": 242.72,
+      "text": "partial profits.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 242.72,
+      "end": 246.76,
+      "text": "The mathematical precision of the grid makes range trading significantly more predictable",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 246.76,
+      "end": 248.48,
+      "text": "than traditional support and resistance.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 248.48,
+      "end": 251.68,
+      "text": "Now, the most powerful application of this indicator is using it to anticipate",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 251.68,
+      "end": 253.08,
+      "text": "breakouts before they happen.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 253.08,
+      "end": 257.76,
+      "text": "When price approaches the extreme probability zones, 95% plus areas, and fails to reverse.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 257.76,
+      "end": 260.64,
+      "text": "It's a signal that the normal probability patterns are breaking down.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 260.64,
+      "end": 265.08,
+      "text": "This often happened before significant breakouts as it shows unusual institutional activity.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 265.08,
+      "end": 268.78,
+      "text": "First, you want to monitor price behavior when it reaches the highest probability reversal",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 268.78,
+      "end": 271.08,
+      "text": "zones without showing typical rejection patterns.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 271.08,
+      "end": 275.52,
+      "text": "If price continues beyond the 95% probability zone with strong volume, this suggests",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 275.52,
+      "end": 277.76,
+      "text": "a high probability breakout is developing.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 277.76,
+      "end": 281.28,
+      "text": "Enter breakout positions when price closes beyond the extreme probability zone with",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 281.28,
+      "end": 282.52,
+      "text": "volume confirmation.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 282.52,
+      "end": 286.28,
+      "text": "Set your stop loss at the previous probability zone and target measured moves based on the",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 286.28,
+      "end": 287.52,
+      "text": "range or pattern height.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 287.52,
+      "end": 291.2,
+      "text": "The grid essentially tells you when normal market behavior is being overridden by institutional",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 291.2,
+      "end": 294.52,
+      "text": "accumulation or distribution, giving you early breakout signals.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 294.52,
+      "end": 298.16,
+      "text": "Before I show you the next strategy, remember this, learning indicators is one thing, but",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 298.16,
+      "end": 301.72,
+      "text": "applying them within a structured process is what really matters.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 301.72,
+      "end": 305.4,
+      "text": "That's exactly why we've created a place where you can review these strategies,",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 305.4,
+      "end": 308.44,
+      "text": "see live examples and study them in real market conditions.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 308.44,
+      "end": 311.8,
+      "text": "Just click the first link in the description whenever you're ready to explore further.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.024
+    },
+    {
+      "start": 311.8,
+      "end": 315.66,
+      "text": "Now, different markets require different settings for maximum momentum accuracy.",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 315.66,
+      "end": 321.12,
+      "text": "For forex pairs, especially majors, set swing length to 25 and maximum reversals to 75.",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 321.12,
+      "end": 324.68,
+      "text": "Forex markets have longer cycles and more institutional manipulation, so you need more",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 324.68,
+      "end": 326.92,
+      "text": "data points for reliable probabilities.",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 326.92,
+      "end": 330.64,
+      "text": "Focus on major pairs during London and New York overlaps when the probability calculations",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 330.64,
+      "end": 331.64,
+      "text": "are most accurate.",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 331.64,
+      "end": 336.2,
+      "text": "For crypto, use swing length of 15 and maximum reversals of 40 because crypto moves faster",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 336.2,
+      "end": 340.12,
+      "text": "with more violent reversals, so shorter swing detection catches the relevant patterns.",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 340.12,
+      "end": 343.8,
+      "text": "For stocks, set swing length to 30 and maximum reversals to 60.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 343.8,
+      "end": 347.2,
+      "text": "Stocks trend more consistently, so longer swing detection filters out noise while the",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 347.2,
+      "end": 349.96,
+      "text": "higher reversal count improves statistical significance.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 349.96,
+      "end": 354.24,
+      "text": "Finally, for futures, use swing length of 20 and maximum reversals of 50 with special",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 354.24,
+      "end": 358.32,
+      "text": "attention to session opens and closes when probability calculations are most reliable.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 358.32,
+      "end": 359.96,
+      "text": "Thanks for watching and I'll see you in the next one.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.004
+    }
+  ]
+}

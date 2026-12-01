@@ -1,0 +1,24 @@
+{
+  "index": 106,
+  "creator": "Waqar Younas",
+  "url": "https://www.facebook.com/share/r/19qmRBLtm4/",
+  "group": "8:45 AM (12)",
+  "directory": "106-waqar-younas-19qmRBLtm4",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:05:59.820660+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 1772888,
+    "sha256": "284bfcb64a835a735828dddacc8b5cdcb46e43eb64acc2625f1d536dc952c474",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:06:05.975578+00:00"
+  },
+  "title": "15K views · 146 reactions | How to Identify the market structure | Waqar Younas",
+  "video_id": "1123539080606925",
+  "duration": 10.005,
+  "resolved_url": "https://m.facebook.com/watch/?v=1123539080606925&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.263743+00:00",
+  "review_method": "manual synthesis of the complete machine transcript, saved caption, and timestamped chart evidence"
+}

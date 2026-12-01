@@ -1,0 +1,24 @@
+{
+  "index": 96,
+  "creator": "ChartTactix",
+  "url": "https://www.facebook.com/share/r/19MdSgWdiE/",
+  "group": "8:45 AM (12)",
+  "directory": "096-charttactix-19MdSgWdiE",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:04:43.170050+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 5646091,
+    "sha256": "33ca38894c4b6f65ac67bf6b1f7eeb2dbac386cc0d93ea9024988229b2c13ba3",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:04:51.340910+00:00"
+  },
+  "title": "187K views · 4.1K reactions | How to identify a Liquidity Sweep and a Breakout #forextips #forexeducation #tradingeducation #forextradingforbeginners | ChartTactix",
+  "video_id": "1899531524088405",
+  "duration": 82.895,
+  "resolved_url": "https://m.facebook.com/watch/?v=1899531524088405&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.260517+00:00",
+  "review_method": "manual synthesis of the complete machine transcript and saved caption, supported by timestamped recognized screen text"
+}

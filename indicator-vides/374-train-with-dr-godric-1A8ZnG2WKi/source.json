@@ -1,0 +1,24 @@
+{
+  "index": 374,
+  "creator": "Train With Dr. Godric",
+  "url": "https://www.facebook.com/share/r/1A8ZnG2WKi/",
+  "group": "9:14 AM (15)",
+  "directory": "374-train-with-dr-godric-1A8ZnG2WKi",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:18:07.072848+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 8030954,
+    "sha256": "8808293b4c244101274675bf6f363d71d2ac301a001e7d5a5cb8d2a587101463",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:18:12.636179+00:00"
+  },
+  "title": "1M views · 10K reactions | Abs and Core Workout 🔥 complete 3x30 Reps Each. #goviral #absworkout #foryoupage #CoreWorkout #trendingvideo | Train With Dr. Godric",
+  "video_id": "1773157834007621",
+  "duration": 27.433,
+  "resolved_url": "https://m.facebook.com/watch/?v=1773157834007621&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.337306+00:00",
+  "review_method": "manual review of the complete caption, original sampled frames and additional original video frames at two-second intervals; music was not treated as exercise instruction"
+}

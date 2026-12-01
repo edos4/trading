@@ -1,0 +1,24 @@
+{
+  "index": 113,
+  "creator": "SMC Professorr",
+  "url": "https://www.facebook.com/share/r/19SkpApg4U/",
+  "group": "8:46 AM (13)",
+  "directory": "113-smc-professorr-19SkpApg4U",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:06:47.696159+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 1602452,
+    "sha256": "502d26431b032d3397c141af707acc923e5611672b335b1b9e09b4eeec4a35b0",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:06:53.666400+00:00"
+  },
+  "title": "9K views · 103 reactions | It was a nice lookin setup, unfortunately it never confirmed, however no worries... 'A flower blooms more than once ' we'll get the next ones. #mdass #forextips #forex #daytrading #fypシ゚viralシ #viralreelschallenge #viralreels | SMC Professorr",
+  "video_id": "1424587943100034",
+  "duration": 26.732,
+  "resolved_url": "https://m.facebook.com/watch/?v=1424587943100034&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.266068+00:00",
+  "review_method": "manual inspection of sampled original frames, recognized chart text, and saved caption; no useful speech"
+}

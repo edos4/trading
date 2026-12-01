@@ -1,0 +1,2585 @@
+{
+  "method": "RapidOCR; sampled frames; confidence >= 0.70",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "This Simple Scalping",
+          "confidence": 0.9956
+        },
+        {
+          "text": "Strategy Works on",
+          "confidence": 1.0
+        },
+        {
+          "text": "ANY Market",
+          "confidence": 0.9462
+        },
+        {
+          "text": "(1-Minute",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Timeframe).",
+          "confidence": 1.0
+        },
+        {
+          "text": "08:00",
+          "confidence": 0.8835
+        },
+        {
+          "text": "09.00",
+          "confidence": 0.817
+        },
+        {
+          "text": "10:00",
+          "confidence": 0.9983
+        },
+        {
+          "text": "11:00",
+          "confidence": 0.9898
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9689
+        },
+        {
+          "text": "13:00",
+          "confidence": 0.9153
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.9437
+        },
+        {
+          "text": "10:00",
+          "confidence": 0.9654
+        },
+        {
+          "text": "20:00",
+          "confidence": 0.9971
+        }
+      ]
+    },
+    {
+      "seconds": 54.54,
+      "frame": "01-0054.54s.jpg",
+      "lines": [
+        {
+          "text": "This Simple Scalping",
+          "confidence": 1.0
+        },
+        {
+          "text": "Strategy Works on",
+          "confidence": 0.9774
+        },
+        {
+          "text": "ANY Market",
+          "confidence": 0.9819
+        },
+        {
+          "text": "(1-Minute",
+          "confidence": 0.9998
+        },
+        {
+          "text": "Timeframe).",
+          "confidence": 1.0
+        },
+        {
+          "text": "What You'll Learn in This Video :",
+          "confidence": 0.9984
+        },
+        {
+          "text": "How to Read Market Structure Through Charles Dow's Vision",
+          "confidence": 0.9893
+        },
+        {
+          "text": "How to Spot the Exact Moment Smart Money Enters",
+          "confidence": 0.9918
+        },
+        {
+          "text": "How to Identify Where Smart Money Takes Profits",
+          "confidence": 0.9869
+        },
+        {
+          "text": "How to Know Exactly When the Next Move Will Begin",
+          "confidence": 0.9827
+        },
+        {
+          "text": "How to Confirm Your Entries Using Munehisa Homma's Candlestick Method",
+          "confidence": 0.999
+        },
+        {
+          "text": "A Deadly Scalping Strategy Using the Charles Dow and Munehisa Homma Method",
+          "confidence": 0.9892
+        },
+        {
+          "text": "Real Chart Examples and Trade Breakdowns",
+          "confidence": 0.9806
+        },
+        {
+          "text": "This Strategy Works on the 1-Minute and 5-Minute Timeframes",
+          "confidence": 0.9944
+        },
+        {
+          "text": "This Strategy Works on All Markets: Forex, Stocks, Crypto, Indices",
+          "confidence": 0.9926
+        }
+      ]
+    },
+    {
+      "seconds": 109.08,
+      "frame": "02-0109.08s.jpg",
+      "lines": [
+        {
+          "text": "This Simple Scalping",
+          "confidence": 0.9997
+        },
+        {
+          "text": "Strategy Works on",
+          "confidence": 0.9759
+        },
+        {
+          "text": "ANY Market",
+          "confidence": 0.9972
+        },
+        {
+          "text": "(1-Minute",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Timeframe).",
+          "confidence": 1.0
+        },
+        {
+          "text": "You don't need to follow",
+          "confidence": 0.9979
+        },
+        {
+          "text": "the news",
+          "confidence": 0.9998
+        },
+        {
+          "text": "You don't need to predict the",
+          "confidence": 0.9938
+        },
+        {
+          "text": "economy",
+          "confidence": 0.9999
+        }
+      ]
+    },
+    {
+      "seconds": 163.62,
+      "frame": "03-0163.62s.jpg",
+      "lines": [
+        {
+          "text": "This Simple Scalping",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Strategy Works on",
+          "confidence": 1.0
+        },
+        {
+          "text": "ANY Market",
+          "confidence": 0.9631
+        },
+        {
+          "text": "(1-Minute",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Timeframe).",
+          "confidence": 1.0
+        },
+        {
+          "text": "Distribution",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Phase",
+          "confidence": 0.9998
+        },
+        {
+          "text": "Markdown",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Phase",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Markup",
+          "confidence": 0.9996
+        },
+        {
+          "text": "Phase",
+          "confidence": 1.0
+        },
+        {
+          "text": "Accumulation Phase",
+          "confidence": 0.9999
+        }
+      ]
+    },
+    {
+      "seconds": 218.15,
+      "frame": "04-0218.15s.jpg",
+      "lines": [
+        {
+          "text": "This Simple Scalping",
+          "confidence": 0.9996
+        },
+        {
+          "text": "Strategy Works on",
+          "confidence": 0.9998
+        },
+        {
+          "text": "ANY Market",
+          "confidence": 0.9885
+        },
+        {
+          "text": "(1-Minute",
+          "confidence": 0.9998
+        },
+        {
+          "text": "Timeframe).",
+          "confidence": 1.0
+        },
+        {
+          "text": "Okay, let me ask you a real question...",
+          "confidence": 0.9964
+        }
+      ]
+    },
+    {
+      "seconds": 272.69,
+      "frame": "05-0272.69s.jpg",
+      "lines": [
+        {
+          "text": "This Simple Scalping",
+          "confidence": 0.999
+        },
+        {
+          "text": "Strategy Works on",
+          "confidence": 1.0
+        },
+        {
+          "text": "ANY Market",
+          "confidence": 0.9998
+        },
+        {
+          "text": "(1-Minute",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Timeframe).",
+          "confidence": 1.0
+        },
+        {
+          "text": "Upthrust",
+          "confidence": 0.9993
+        },
+        {
+          "text": "Distribution",
+          "confidence": 1.0
+        },
+        {
+          "text": "Phase",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Markup",
+          "confidence": 0.9997
+        },
+        {
+          "text": "Phase",
+          "confidence": 0.9997
+        },
+        {
+          "text": "Accumulation Phase",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Spring",
+          "confidence": 0.9983
+        },
+        {
+          "text": "AL",
+          "confidence": 0.7686
+        },
+        {
+          "text": "2025",
+          "confidence": 0.9992
+        }
+      ]
+    },
+    {
+      "seconds": 327.23,
+      "frame": "06-0327.23s.jpg",
+      "lines": [
+        {
+          "text": "This Simple Scalping",
+          "confidence": 0.9964
+        },
+        {
+          "text": "Strategy Works on",
+          "confidence": 1.0
+        },
+        {
+          "text": "ANY Market",
+          "confidence": 0.972
+        },
+        {
+          "text": "(1-Minute",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Timeframe).",
+          "confidence": 1.0
+        },
+        {
+          "text": "How to combine:",
+          "confidence": 0.9688
+        },
+        {
+          "text": "to read market structure with ahsehites clarity",
+          "confidence": 0.8962
+        }
+      ]
+    },
+    {
+      "seconds": 381.77,
+      "frame": "07-0381.77s.jpg",
+      "lines": [
+        {
+          "text": "This Simple Scalping",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Strategy Works on",
+          "confidence": 1.0
+        },
+        {
+          "text": "ANY Market",
+          "confidence": 0.9869
+        },
+        {
+          "text": "(1-Minute",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Timeframe).",
+          "confidence": 1.0
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9995
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9999
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9997
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9993
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9985
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9998
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9995
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9996
+        },
+        {
+          "text": "06:00",
+          "confidence": 0.9878
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9987
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.9995
+        },
+        {
+          "text": "10",
+          "confidence": 0.9996
+        },
+        {
+          "text": "06:00",
+          "confidence": 0.9974
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9924
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.9944
+        },
+        {
+          "text": "11",
+          "confidence": 0.9994
+        },
+        {
+          "text": "06:00",
+          "confidence": 0.8981
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9429
+        },
+        {
+          "text": "06:00",
+          "confidence": 0.9959
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9988
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.9913
+        },
+        {
+          "text": "15",
+          "confidence": 0.9994
+        },
+        {
+          "text": "06:00",
+          "confidence": 0.9894
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9925
+        }
+      ]
+    },
+    {
+      "seconds": 436.31,
+      "frame": "08-0436.31s.jpg",
+      "lines": [
+        {
+          "text": "This Simple Scalping",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Strategy Works on",
+          "confidence": 0.9812
+        },
+        {
+          "text": "ANY Market",
+          "confidence": 0.9996
+        },
+        {
+          "text": "(1-Minute",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Timeframe).",
+          "confidence": 1.0
+        },
+        {
+          "text": "Retracement",
+          "confidence": 1.0
+        },
+        {
+          "text": "Move",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Retracement",
+          "confidence": 1.0
+        },
+        {
+          "text": "Move",
+          "confidence": 0.9689
+        },
+        {
+          "text": "Retracement",
+          "confidence": 1.0
+        },
+        {
+          "text": "Move",
+          "confidence": 0.9999
+        },
+        {
+          "text": "03:00",
+          "confidence": 0.9895
+        },
+        {
+          "text": "06:00",
+          "confidence": 0.9996
+        },
+        {
+          "text": "09:00",
+          "confidence": 0.9725
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9996
+        },
+        {
+          "text": "15:00",
+          "confidence": 0.9993
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.9954
+        },
+        {
+          "text": "21:00",
+          "confidence": 0.9998
+        },
+        {
+          "text": "03:00",
+          "confidence": 0.9955
+        },
+        {
+          "text": "06:00 09:00",
+          "confidence": 0.9129
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9993
+        },
+        {
+          "text": "15:00",
+          "confidence": 0.9994
+        },
+        {
+          "text": "18:00 21:00",
+          "confidence": 0.981
+        },
+        {
+          "text": "03:00",
+          "confidence": 0.9986
+        },
+        {
+          "text": "06:00 09:00 12:00",
+          "confidence": 0.9389
+        },
+        {
+          "text": "15:00",
+          "confidence": 0.9969
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.9986
+        }
+      ]
+    },
+    {
+      "seconds": 490.85,
+      "frame": "09-0490.85s.jpg",
+      "lines": [
+        {
+          "text": "This Simple Scalping",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Strategy Works on",
+          "confidence": 1.0
+        },
+        {
+          "text": "ANY Market",
+          "confidence": 0.9997
+        },
+        {
+          "text": "(1-Minute",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Timeframe).",
+          "confidence": 1.0
+        },
+        {
+          "text": "06:00",
+          "confidence": 0.9931
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9987
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.9959
+        },
+        {
+          "text": "22",
+          "confidence": 0.7849
+        },
+        {
+          "text": "06:00 12:00",
+          "confidence": 0.9632
+        },
+        {
+          "text": "06:00",
+          "confidence": 0.9991
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9587
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.9777
+        },
+        {
+          "text": "06:00",
+          "confidence": 0.9992
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9983
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.9998
+        },
+        {
+          "text": "06:00",
+          "confidence": 0.9337
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9997
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.9987
+        },
+        {
+          "text": "06:00",
+          "confidence": 0.9849
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.997
+        }
+      ]
+    },
+    {
+      "seconds": 545.39,
+      "frame": "10-0545.39s.jpg",
+      "lines": [
+        {
+          "text": "This Simple Scalping",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Strategy Works on",
+          "confidence": 1.0
+        },
+        {
+          "text": "ANY Market",
+          "confidence": 0.9996
+        },
+        {
+          "text": "(1-Minute",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Timeframe).",
+          "confidence": 1.0
+        },
+        {
+          "text": "Impulsive",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Move",
+          "confidence": 0.9927
+        },
+        {
+          "text": "Impulsive",
+          "confidence": 1.0
+        },
+        {
+          "text": "Move",
+          "confidence": 0.9997
+        },
+        {
+          "text": "Retracement",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Move",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Impulsive",
+          "confidence": 0.9998
+        },
+        {
+          "text": "Move",
+          "confidence": 0.9998
+        },
+        {
+          "text": "Impulsive",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Retracement",
+          "confidence": 1.0
+        },
+        {
+          "text": "Move",
+          "confidence": 0.9983
+        },
+        {
+          "text": "Move",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Retracement",
+          "confidence": 1.0
+        },
+        {
+          "text": "Move",
+          "confidence": 0.9999
+        },
+        {
+          "text": "06:00 12:00 18:00",
+          "confidence": 0.9556
+        },
+        {
+          "text": "12",
+          "confidence": 0.9999
+        },
+        {
+          "text": "06:00 12:00",
+          "confidence": 0.9705
+        },
+        {
+          "text": "06:00 12:00",
+          "confidence": 0.9522
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.9703
+        },
+        {
+          "text": "06:00 12:00",
+          "confidence": 0.9927
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.9996
+        },
+        {
+          "text": "06:00",
+          "confidence": 0.9076
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9996
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.9992
+        },
+        {
+          "text": "06:00",
+          "confidence": 0.9968
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9989
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.9991
+        }
+      ]
+    },
+    {
+      "seconds": 599.92,
+      "frame": "11-0599.92s.jpg",
+      "lines": [
+        {
+          "text": "This Simple Scalping",
+          "confidence": 0.9912
+        },
+        {
+          "text": "Strategy Works on",
+          "confidence": 1.0
+        },
+        {
+          "text": "ANY Market",
+          "confidence": 0.9997
+        },
+        {
+          "text": "(1-Minute",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Timeframe).",
+          "confidence": 1.0
+        },
+        {
+          "text": "Sellers",
+          "confidence": 1.0
+        },
+        {
+          "text": "Sellers",
+          "confidence": 1.0
+        },
+        {
+          "text": "11",
+          "confidence": 0.8023
+        },
+        {
+          "text": "Buyers",
+          "confidence": 0.9998
+        },
+        {
+          "text": "7",
+          "confidence": 0.8207
+        },
+        {
+          "text": "2020",
+          "confidence": 0.9979
+        }
+      ]
+    },
+    {
+      "seconds": 654.46,
+      "frame": "12-0654.46s.jpg",
+      "lines": [
+        {
+          "text": "This Simple Scalping",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Strategy Works on",
+          "confidence": 1.0
+        },
+        {
+          "text": "ANY Market",
+          "confidence": 0.9839
+        },
+        {
+          "text": "(1-Minute",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Timeframe).",
+          "confidence": 1.0
+        },
+        {
+          "text": "03:00 12:00",
+          "confidence": 0.8708
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9504
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9978
+        },
+        {
+          "text": "19",
+          "confidence": 0.9933
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.95
+        },
+        {
+          "text": "20",
+          "confidence": 0.9809
+        },
+        {
+          "text": "22",
+          "confidence": 0.9996
+        },
+        {
+          "text": "05:05 12:00",
+          "confidence": 0.8964
+        },
+        {
+          "text": "24",
+          "confidence": 0.9984
+        },
+        {
+          "text": "12:06",
+          "confidence": 0.8137
+        },
+        {
+          "text": "25",
+          "confidence": 0.9404
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.997
+        },
+        {
+          "text": "26",
+          "confidence": 0.9635
+        }
+      ]
+    },
+    {
+      "seconds": 709.0,
+      "frame": "13-0709.00s.jpg",
+      "lines": [
+        {
+          "text": "This Simple Scalping",
+          "confidence": 1.0
+        },
+        {
+          "text": "Strategy Works on",
+          "confidence": 1.0
+        },
+        {
+          "text": "ANY Market",
+          "confidence": 0.9995
+        },
+        {
+          "text": "(1-Minute",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Timeframe).",
+          "confidence": 1.0
+        },
+        {
+          "text": "Apr",
+          "confidence": 0.9923
+        },
+        {
+          "text": "Pa",
+          "confidence": 0.7988
+        },
+        {
+          "text": "Aug",
+          "confidence": 0.9765
+        }
+      ]
+    },
+    {
+      "seconds": 763.54,
+      "frame": "14-0763.54s.jpg",
+      "lines": [
+        {
+          "text": "This Simple Scalping",
+          "confidence": 1.0
+        },
+        {
+          "text": "Strategy Works on",
+          "confidence": 0.9811
+        },
+        {
+          "text": "ANY Market",
+          "confidence": 0.9938
+        },
+        {
+          "text": "(1-Minute",
+          "confidence": 0.9854
+        },
+        {
+          "text": "Timeframe).",
+          "confidence": 1.0
+        },
+        {
+          "text": "Euro / Japanese Yen",
+          "confidence": 0.9416
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9997
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9993
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9996
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9997
+        },
+        {
+          "text": "21:00",
+          "confidence": 0.9841
+        },
+        {
+          "text": "21",
+          "confidence": 0.9997
+        },
+        {
+          "text": "03:00",
+          "confidence": 0.9794
+        },
+        {
+          "text": "06:00",
+          "confidence": 0.906
+        },
+        {
+          "text": "09:00",
+          "confidence": 0.9053
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9936
+        },
+        {
+          "text": "15:00",
+          "confidence": 0.9499
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.9324
+        },
+        {
+          "text": "21:00",
+          "confidence": 0.9596
+        },
+        {
+          "text": "22",
+          "confidence": 0.9707
+        },
+        {
+          "text": "03:00",
+          "confidence": 0.7797
+        },
+        {
+          "text": "00:90",
+          "confidence": 0.8289
+        },
+        {
+          "text": "09:00",
+          "confidence": 0.9061
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9474
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.8782
+        }
+      ]
+    },
+    {
+      "seconds": 818.08,
+      "frame": "15-0818.08s.jpg",
+      "lines": [
+        {
+          "text": "This Simple Scalping",
+          "confidence": 0.9998
+        },
+        {
+          "text": "Strategy Works on",
+          "confidence": 1.0
+        },
+        {
+          "text": "ANY Market",
+          "confidence": 0.9994
+        },
+        {
+          "text": "(1-Minute",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Timeframe).",
+          "confidence": 1.0
+        },
+        {
+          "text": "Level",
+          "confidence": 0.9999
+        }
+      ]
+    },
+    {
+      "seconds": 872.62,
+      "frame": "16-0872.62s.jpg",
+      "lines": [
+        {
+          "text": "This Simple Scalping",
+          "confidence": 0.9923
+        },
+        {
+          "text": "Strategy Works on",
+          "confidence": 1.0
+        },
+        {
+          "text": "ANY Market",
+          "confidence": 0.9995
+        },
+        {
+          "text": "(1-Minute",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Timeframe).",
+          "confidence": 1.0
+        }
+      ]
+    },
+    {
+      "seconds": 927.16,
+      "frame": "17-0927.16s.jpg",
+      "lines": [
+        {
+          "text": "This Simple Scalping",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Strategy Works on",
+          "confidence": 1.0
+        },
+        {
+          "text": "ANY Market",
+          "confidence": 0.9886
+        },
+        {
+          "text": "(1-Minute",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Timeframe).",
+          "confidence": 1.0
+        },
+        {
+          "text": "LH",
+          "confidence": 1.0
+        },
+        {
+          "text": "0.915",
+          "confidence": 0.959
+        },
+        {
+          "text": "0.915",
+          "confidence": 0.843
+        },
+        {
+          "text": "CAD",
+          "confidence": 0.9429
+        },
+        {
+          "text": "0.915",
+          "confidence": 0.9757
+        },
+        {
+          "text": "0.915",
+          "confidence": 0.9347
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9999
+        },
+        {
+          "text": "0.915",
+          "confidence": 0.8378
+        },
+        {
+          "text": "0.910",
+          "confidence": 0.9899
+        },
+        {
+          "text": "0.910",
+          "confidence": 0.9013
+        },
+        {
+          "text": "0.910",
+          "confidence": 0.9941
+        },
+        {
+          "text": "0.910",
+          "confidence": 0.9465
+        },
+        {
+          "text": "0.910",
+          "confidence": 0.9923
+        },
+        {
+          "text": "0.00%",
+          "confidence": 0.7431
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9999
+        },
+        {
+          "text": "0.909",
+          "confidence": 0.9261
+        },
+        {
+          "text": "0.009",
+          "confidence": 0.9185
+        },
+        {
+          "text": "0.902",
+          "confidence": 0.8427
+        },
+        {
+          "text": "0.909",
+          "confidence": 0.984
+        },
+        {
+          "text": "0.008",
+          "confidence": 0.9595
+        },
+        {
+          "text": "0.008",
+          "confidence": 0.9018
+        },
+        {
+          "text": "0.908",
+          "confidence": 0.9762
+        },
+        {
+          "text": "0.008",
+          "confidence": 0.8949
+        },
+        {
+          "text": "0.908",
+          "confidence": 0.9315
+        },
+        {
+          "text": "0.907",
+          "confidence": 0.9479
+        },
+        {
+          "text": "0.907",
+          "confidence": 0.9561
+        },
+        {
+          "text": "0.907",
+          "confidence": 0.9897
+        },
+        {
+          "text": "0.007",
+          "confidence": 0.978
+        },
+        {
+          "text": "18:30",
+          "confidence": 0.9454
+        },
+        {
+          "text": "20:00",
+          "confidence": 0.8902
+        },
+        {
+          "text": "21:30",
+          "confidence": 0.996
+        },
+        {
+          "text": "22:18",
+          "confidence": 0.939
+        },
+        {
+          "text": "2300",
+          "confidence": 0.9471
+        },
+        {
+          "text": "23:30",
+          "confidence": 0.9608
+        },
+        {
+          "text": "00:50",
+          "confidence": 0.84
+        },
+        {
+          "text": "01:00",
+          "confidence": 0.9811
+        },
+        {
+          "text": "01:30",
+          "confidence": 0.9732
+        },
+        {
+          "text": "02:00",
+          "confidence": 0.9789
+        },
+        {
+          "text": "02:30",
+          "confidence": 0.9363
+        },
+        {
+          "text": "03:00",
+          "confidence": 0.8928
+        },
+        {
+          "text": "03:30",
+          "confidence": 0.9881
+        },
+        {
+          "text": "04:00",
+          "confidence": 0.9649
+        },
+        {
+          "text": "04:30",
+          "confidence": 0.9041
+        },
+        {
+          "text": "05:00",
+          "confidence": 0.9476
+        },
+        {
+          "text": "05:30",
+          "confidence": 0.9904
+        },
+        {
+          "text": "08:00",
+          "confidence": 0.9887
+        },
+        {
+          "text": "06:30",
+          "confidence": 0.9424
+        }
+      ]
+    },
+    {
+      "seconds": 981.69,
+      "frame": "18-0981.69s.jpg",
+      "lines": [
+        {
+          "text": "This Simple Scalping",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Strategy Works on",
+          "confidence": 1.0
+        },
+        {
+          "text": "ANY Market",
+          "confidence": 0.9995
+        },
+        {
+          "text": "(1-Minute",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Timeframe).",
+          "confidence": 1.0
+        }
+      ]
+    },
+    {
+      "seconds": 1036.23,
+      "frame": "19-1036.23s.jpg",
+      "lines": [
+        {
+          "text": "This Simple Scalping",
+          "confidence": 0.9984
+        },
+        {
+          "text": "Strategy Works on",
+          "confidence": 0.9999
+        },
+        {
+          "text": "ANY Market",
+          "confidence": 0.9502
+        },
+        {
+          "text": "(1-Minute",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Timeframe).",
+          "confidence": 1.0
+        },
+        {
+          "text": "√ The end of a retracement",
+          "confidence": 0.9614
+        },
+        {
+          "text": " The beginning of an impulsive move",
+          "confidence": 0.9714
+        }
+      ]
+    },
+    {
+      "seconds": 1090.77,
+      "frame": "20-1090.77s.jpg",
+      "lines": [
+        {
+          "text": "This Simple Scalping",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Strategy Works on",
+          "confidence": 1.0
+        },
+        {
+          "text": "ANY Market",
+          "confidence": 0.978
+        },
+        {
+          "text": "(1-Minute",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Timeframe).",
+          "confidence": 1.0
+        },
+        {
+          "text": "Tonkachi(トンカチ)",
+          "confidence": 0.9952
+        }
+      ]
+    },
+    {
+      "seconds": 1145.31,
+      "frame": "21-1145.31s.jpg",
+      "lines": [
+        {
+          "text": "This Simple Scalping",
+          "confidence": 0.9992
+        },
+        {
+          "text": "Strategy Works on",
+          "confidence": 0.9971
+        },
+        {
+          "text": "ANY Market",
+          "confidence": 0.9889
+        },
+        {
+          "text": "(1-Minute",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Timeframe).",
+          "confidence": 1.0
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9995
+        },
+        {
+          "text": "Resistance becomes",
+          "confidence": 0.9868
+        },
+        {
+          "text": "new support",
+          "confidence": 0.9787
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9998
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9996
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9994
+        },
+        {
+          "text": "77",
+          "confidence": 0.7285
+        },
+        {
+          "text": "03:00",
+          "confidence": 0.9759
+        },
+        {
+          "text": "06:00",
+          "confidence": 0.9864
+        },
+        {
+          "text": "09000",
+          "confidence": 0.928
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.985
+        },
+        {
+          "text": "15:00",
+          "confidence": 0.9434
+        },
+        {
+          "text": "1800",
+          "confidence": 0.9301
+        },
+        {
+          "text": "21:00",
+          "confidence": 0.889
+        },
+        {
+          "text": "00:00",
+          "confidence": 0.8461
+        },
+        {
+          "text": "06:00",
+          "confidence": 0.9933
+        },
+        {
+          "text": "0900",
+          "confidence": 0.9488
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9703
+        },
+        {
+          "text": "95:00",
+          "confidence": 0.8666
+        },
+        {
+          "text": "1800",
+          "confidence": 0.9982
+        },
+        {
+          "text": "03:00",
+          "confidence": 0.9303
+        },
+        {
+          "text": "06100",
+          "confidence": 0.972
+        },
+        {
+          "text": "09:00",
+          "confidence": 0.9503
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9947
+        },
+        {
+          "text": "15/00",
+          "confidence": 0.9188
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.8833
+        },
+        {
+          "text": "21:00",
+          "confidence": 0.9048
+        }
+      ]
+    },
+    {
+      "seconds": 1199.85,
+      "frame": "22-1199.85s.jpg",
+      "lines": [
+        {
+          "text": "This Simple Scalping",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Strategy Works on",
+          "confidence": 1.0
+        },
+        {
+          "text": "ANY Market",
+          "confidence": 0.9995
+        },
+        {
+          "text": "(1-Minute",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Timeframe).",
+          "confidence": 1.0
+        },
+        {
+          "text": "Nagareboshi",
+          "confidence": 0.9999
+        }
+      ]
+    },
+    {
+      "seconds": 1254.39,
+      "frame": "23-1254.39s.jpg",
+      "lines": [
+        {
+          "text": "This Simple Scalping",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Strategy Works on",
+          "confidence": 1.0
+        },
+        {
+          "text": "ANY Market",
+          "confidence": 0.9996
+        },
+        {
+          "text": "(1-Minute",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Timeframe).",
+          "confidence": 1.0
+        },
+        {
+          "text": "Nagareboshi",
+          "confidence": 0.9994
+        }
+      ]
+    },
+    {
+      "seconds": 1308.93,
+      "frame": "24-1308.93s.jpg",
+      "lines": [
+        {
+          "text": "This Simple Scalping",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Strategy Works on",
+          "confidence": 1.0
+        },
+        {
+          "text": "ANY Market",
+          "confidence": 0.9977
+        },
+        {
+          "text": "(1-Minute",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Timeframe).",
+          "confidence": 1.0
+        },
+        {
+          "text": "Nagareboshi",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Support Level",
+          "confidence": 0.9999
+        },
+        {
+          "text": "LL",
+          "confidence": 0.7326
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9755
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.9407
+        },
+        {
+          "text": "06:00",
+          "confidence": 0.9915
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9811
+        },
+        {
+          "text": "2025",
+          "confidence": 0.9996
+        },
+        {
+          "text": "06:00",
+          "confidence": 0.9663
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9931
+        },
+        {
+          "text": "16:00",
+          "confidence": 0.9122
+        },
+        {
+          "text": "06:00",
+          "confidence": 0.9543
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9772
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.9481
+        }
+      ]
+    },
+    {
+      "seconds": 1363.46,
+      "frame": "25-1363.46s.jpg",
+      "lines": [
+        {
+          "text": "This Simple Scalping",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Strategy Works on",
+          "confidence": 1.0
+        },
+        {
+          "text": "ANY Market",
+          "confidence": 0.9998
+        },
+        {
+          "text": "(1-Minute",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Timeframe).",
+          "confidence": 1.0
+        },
+        {
+          "text": "Doji",
+          "confidence": 0.9995
+        }
+      ]
+    },
+    {
+      "seconds": 1418.0,
+      "frame": "26-1418.00s.jpg",
+      "lines": [
+        {
+          "text": "This Simple Scalping",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Strategy Works on",
+          "confidence": 1.0
+        },
+        {
+          "text": "ANY Market",
+          "confidence": 0.9997
+        },
+        {
+          "text": "(1-Minute",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Timeframe).",
+          "confidence": 1.0
+        },
+        {
+          "text": "Doji",
+          "confidence": 0.9993
+        },
+        {
+          "text": "Doji",
+          "confidence": 0.9985
+        }
+      ]
+    },
+    {
+      "seconds": 1472.54,
+      "frame": "27-1472.54s.jpg",
+      "lines": [
+        {
+          "text": "This Simple Scalping",
+          "confidence": 1.0
+        },
+        {
+          "text": "Strategy Works on",
+          "confidence": 1.0
+        },
+        {
+          "text": "ANY Market",
+          "confidence": 0.9996
+        },
+        {
+          "text": "(1-Minute",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Timeframe).",
+          "confidence": 1.0
+        }
+      ]
+    },
+    {
+      "seconds": 1527.08,
+      "frame": "28-1527.08s.jpg",
+      "lines": [
+        {
+          "text": "This Simple Scalping",
+          "confidence": 1.0
+        },
+        {
+          "text": "Strategy Works on",
+          "confidence": 1.0
+        },
+        {
+          "text": "ANY Market",
+          "confidence": 0.9996
+        },
+        {
+          "text": "(1-Minute",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Timeframe).",
+          "confidence": 1.0
+        },
+        {
+          "text": "Tsutsumi",
+          "confidence": 0.9996
+        }
+      ]
+    },
+    {
+      "seconds": 1581.62,
+      "frame": "29-1581.62s.jpg",
+      "lines": [
+        {
+          "text": "This Simple Scalping",
+          "confidence": 0.9991
+        },
+        {
+          "text": "Strategy Works on",
+          "confidence": 0.9999
+        },
+        {
+          "text": "ANY Market",
+          "confidence": 0.943
+        },
+        {
+          "text": "(1-Minute",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Timeframe).",
+          "confidence": 1.0
+        },
+        {
+          "text": "√ It works on the 1-minute and",
+          "confidence": 0.9738
+        },
+        {
+          "text": "5-minute timeframes",
+          "confidence": 0.9999
+        },
+        {
+          "text": "√ It works on every financial market—",
+          "confidence": 0.9569
+        },
+        {
+          "text": "Forex, Crypto, Indices, Stocks",
+          "confidence": 0.9963
+        }
+      ]
+    },
+    {
+      "seconds": 1636.16,
+      "frame": "30-1636.16s.jpg",
+      "lines": [
+        {
+          "text": "This Simple Scalping",
+          "confidence": 0.9997
+        },
+        {
+          "text": "Strategy Works on",
+          "confidence": 1.0
+        },
+        {
+          "text": "ANY Market",
+          "confidence": 0.9754
+        },
+        {
+          "text": "(1-Minute",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Timeframe).",
+          "confidence": 1.0
+        },
+        {
+          "text": "② Step Two — Switch to the 15",
+          "confidence": 0.9412
+        },
+        {
+          "text": "The 1-Minute Chart",
+          "confidence": 0.9997
+        },
+        {
+          "text": "Minute Chart",
+          "confidence": 0.9648
+        }
+      ]
+    },
+    {
+      "seconds": 1690.7,
+      "frame": "31-1690.70s.jpg",
+      "lines": [
+        {
+          "text": "This Simple Scalping",
+          "confidence": 0.9998
+        },
+        {
+          "text": "Strategy Works on",
+          "confidence": 1.0
+        },
+        {
+          "text": "ANY Market",
+          "confidence": 0.9566
+        },
+        {
+          "text": "(1-Minute",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Timeframe).",
+          "confidence": 1.0
+        },
+        {
+          "text": "Doji",
+          "confidence": 0.9987
+        },
+        {
+          "text": "77",
+          "confidence": 0.7876
+        },
+        {
+          "text": "7:00",
+          "confidence": 0.9751
+        },
+        {
+          "text": "07:15",
+          "confidence": 0.9897
+        },
+        {
+          "text": "07:30",
+          "confidence": 0.9964
+        },
+        {
+          "text": "07:45",
+          "confidence": 0.9958
+        },
+        {
+          "text": "08:00",
+          "confidence": 0.984
+        },
+        {
+          "text": "08:15",
+          "confidence": 0.9928
+        },
+        {
+          "text": "08:30",
+          "confidence": 0.937
+        },
+        {
+          "text": "08:45",
+          "confidence": 0.9646
+        },
+        {
+          "text": "09:00",
+          "confidence": 0.9758
+        }
+      ]
+    },
+    {
+      "seconds": 1745.23,
+      "frame": "32-1745.23s.jpg",
+      "lines": [
+        {
+          "text": "This Simple Scalping",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Strategy Works on",
+          "confidence": 1.0
+        },
+        {
+          "text": "ANY Market",
+          "confidence": 0.9983
+        },
+        {
+          "text": "(1-Minute",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Timeframe).",
+          "confidence": 1.0
+        },
+        {
+          "text": "07:30",
+          "confidence": 0.9584
+        },
+        {
+          "text": "07:40",
+          "confidence": 0.8459
+        },
+        {
+          "text": "07:45",
+          "confidence": 0.9262
+        },
+        {
+          "text": "07:50",
+          "confidence": 0.9182
+        },
+        {
+          "text": "07:55",
+          "confidence": 0.9929
+        },
+        {
+          "text": "08:00",
+          "confidence": 0.9768
+        },
+        {
+          "text": "08:05",
+          "confidence": 0.9941
+        },
+        {
+          "text": "08:15",
+          "confidence": 0.932
+        },
+        {
+          "text": "08:15",
+          "confidence": 0.9934
+        },
+        {
+          "text": "Thu 20 hov 25 08.25",
+          "confidence": 0.8665
+        },
+        {
+          "text": "09:00",
+          "confidence": 0.9403
+        },
+        {
+          "text": "00:05",
+          "confidence": 0.8514
+        },
+        {
+          "text": "09:15",
+          "confidence": 0.9386
+        },
+        {
+          "text": "09:15",
+          "confidence": 0.968
+        }
+      ]
+    },
+    {
+      "seconds": 1799.77,
+      "frame": "33-1799.77s.jpg",
+      "lines": [
+        {
+          "text": "This Simple Scalping",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Strategy Works on",
+          "confidence": 1.0
+        },
+        {
+          "text": "ANY Market",
+          "confidence": 0.9869
+        },
+        {
+          "text": "(1-Minute",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Timeframe).",
+          "confidence": 1.0
+        },
+        {
+          "text": "0.560",
+          "confidence": 0.9058
+        },
+        {
+          "text": "0.540",
+          "confidence": 0.735
+        },
+        {
+          "text": "0.56",
+          "confidence": 0.8563
+        },
+        {
+          "text": "0.566",
+          "confidence": 0.7769
+        },
+        {
+          "text": "0.506",
+          "confidence": 0.752
+        },
+        {
+          "text": "0.505",
+          "confidence": 0.8636
+        },
+        {
+          "text": "Tsutsumi",
+          "confidence": 0.9997
+        },
+        {
+          "text": "0.565",
+          "confidence": 0.9038
+        },
+        {
+          "text": "0.505",
+          "confidence": 0.8969
+        },
+        {
+          "text": "0.505",
+          "confidence": 0.8601
+        },
+        {
+          "text": "0.56",
+          "confidence": 0.8588
+        },
+        {
+          "text": "0.560",
+          "confidence": 0.8407
+        },
+        {
+          "text": "0.540",
+          "confidence": 0.8105
+        },
+        {
+          "text": "0.560",
+          "confidence": 0.8499
+        },
+        {
+          "text": "0.565",
+          "confidence": 0.7547
+        },
+        {
+          "text": "0.565",
+          "confidence": 0.8968
+        },
+        {
+          "text": "0.565",
+          "confidence": 0.9563
+        },
+        {
+          "text": "0.565",
+          "confidence": 0.9902
+        },
+        {
+          "text": "0.505",
+          "confidence": 0.9061
+        },
+        {
+          "text": "0.500",
+          "confidence": 0.8961
+        },
+        {
+          "text": "0.564",
+          "confidence": 0.9305
+        },
+        {
+          "text": "0.564",
+          "confidence": 0.946
+        },
+        {
+          "text": "06:50",
+          "confidence": 0.8817
+        },
+        {
+          "text": "06 55",
+          "confidence": 0.8492
+        },
+        {
+          "text": "07:00",
+          "confidence": 0.9965
+        },
+        {
+          "text": "07.05",
+          "confidence": 0.9667
+        },
+        {
+          "text": "07:90",
+          "confidence": 0.8293
+        },
+        {
+          "text": "07:15",
+          "confidence": 0.9984
+        },
+        {
+          "text": "07:20",
+          "confidence": 0.9602
+        },
+        {
+          "text": "07:25",
+          "confidence": 0.9958
+        },
+        {
+          "text": "07:30",
+          "confidence": 0.9948
+        },
+        {
+          "text": "07:35",
+          "confidence": 0.9989
+        },
+        {
+          "text": "07:40",
+          "confidence": 0.9509
+        },
+        {
+          "text": "07:45",
+          "confidence": 0.8988
+        },
+        {
+          "text": "07:50",
+          "confidence": 0.9831
+        },
+        {
+          "text": "07:55",
+          "confidence": 0.9699
+        },
+        {
+          "text": "08:00",
+          "confidence": 0.8874
+        },
+        {
+          "text": "08:05",
+          "confidence": 0.8797
+        },
+        {
+          "text": "08:10",
+          "confidence": 0.9459
+        },
+        {
+          "text": "08:15",
+          "confidence": 0.9545
+        },
+        {
+          "text": "08:20",
+          "confidence": 0.8097
+        },
+        {
+          "text": "0.504",
+          "confidence": 0.9319
+        }
+      ]
+    },
+    {
+      "seconds": 1854.31,
+      "frame": "34-1854.31s.jpg",
+      "lines": [
+        {
+          "text": "This Simple Scalping",
+          "confidence": 0.9992
+        },
+        {
+          "text": "Strategy Works on",
+          "confidence": 1.0
+        },
+        {
+          "text": "ANY Market",
+          "confidence": 0.9909
+        },
+        {
+          "text": "(1-Minute",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Timeframe).",
+          "confidence": 1.0
+        },
+        {
+          "text": "Upthrust",
+          "confidence": 0.9807
+        },
+        {
+          "text": "0.563",
+          "confidence": 0.8784
+        },
+        {
+          "text": "0.561",
+          "confidence": 0.9153
+        },
+        {
+          "text": "0.563",
+          "confidence": 0.8726
+        },
+        {
+          "text": "0.66",
+          "confidence": 0.8531
+        },
+        {
+          "text": "Distribution Phase",
+          "confidence": 0.9998
+        },
+        {
+          "text": "0.500",
+          "confidence": 0.8504
+        },
+        {
+          "text": "0.500",
+          "confidence": 0.8841
+        },
+        {
+          "text": "Resistance",
+          "confidence": 0.9999
+        },
+        {
+          "text": "0.560",
+          "confidence": 0.8704
+        },
+        {
+          "text": "Level",
+          "confidence": 1.0
+        },
+        {
+          "text": "0.500",
+          "confidence": 0.9741
+        },
+        {
+          "text": "0.565",
+          "confidence": 0.9267
+        },
+        {
+          "text": "Accumulation",
+          "confidence": 0.9999
+        },
+        {
+          "text": "0.500",
+          "confidence": 0.8701
+        },
+        {
+          "text": "Phase",
+          "confidence": 0.9999
+        },
+        {
+          "text": "0.566",
+          "confidence": 0.8179
+        },
+        {
+          "text": "0.50",
+          "confidence": 0.8835
+        },
+        {
+          "text": "0.564",
+          "confidence": 0.9684
+        },
+        {
+          "text": "0.866",
+          "confidence": 0.8772
+        },
+        {
+          "text": "0.566",
+          "confidence": 0.8642
+        },
+        {
+          "text": "Spring",
+          "confidence": 1.0
+        },
+        {
+          "text": "0.564",
+          "confidence": 0.9833
+        },
+        {
+          "text": "0.566",
+          "confidence": 0.8984
+        },
+        {
+          "text": "0.563",
+          "confidence": 0.8106
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9564
+        },
+        {
+          "text": "13:30",
+          "confidence": 0.9372
+        },
+        {
+          "text": "15:00",
+          "confidence": 0.9938
+        },
+        {
+          "text": "16:30",
+          "confidence": 0.8996
+        },
+        {
+          "text": "8:15",
+          "confidence": 0.7096
+        },
+        {
+          "text": "19:30",
+          "confidence": 0.9945
+        },
+        {
+          "text": "21:00",
+          "confidence": 0.9976
+        },
+        {
+          "text": "22:30",
+          "confidence": 0.9848
+        },
+        {
+          "text": "01:30",
+          "confidence": 0.9678
+        },
+        {
+          "text": "03:00",
+          "confidence": 0.9549
+        },
+        {
+          "text": "04:30",
+          "confidence": 0.9668
+        },
+        {
+          "text": "06:00",
+          "confidence": 0.9752
+        },
+        {
+          "text": "07.30",
+          "confidence": 0.9214
+        },
+        {
+          "text": "09:00",
+          "confidence": 0.9618
+        },
+        {
+          "text": "10:30",
+          "confidence": 0.9103
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9858
+        },
+        {
+          "text": "13:30",
+          "confidence": 0.9669
+        },
+        {
+          "text": "15:00",
+          "confidence": 0.9959
+        },
+        {
+          "text": "16:30",
+          "confidence": 0.9941
+        }
+      ]
+    },
+    {
+      "seconds": 1908.85,
+      "frame": "35-1908.85s.jpg",
+      "lines": [
+        {
+          "text": "This Simple Scalping",
+          "confidence": 0.9985
+        },
+        {
+          "text": "Strategy Works on",
+          "confidence": 1.0
+        },
+        {
+          "text": "ANY Market",
+          "confidence": 0.9999
+        },
+        {
+          "text": "(1-Minute",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Timeframe).",
+          "confidence": 1.0
+        },
+        {
+          "text": "0.500",
+          "confidence": 0.8474
+        },
+        {
+          "text": "0.565",
+          "confidence": 0.8627
+        },
+        {
+          "text": "0.565",
+          "confidence": 0.8738
+        },
+        {
+          "text": "0.505",
+          "confidence": 0.9306
+        },
+        {
+          "text": "0.565",
+          "confidence": 0.9698
+        },
+        {
+          "text": "0.565",
+          "confidence": 0.9525
+        },
+        {
+          "text": "0.560",
+          "confidence": 0.8596
+        },
+        {
+          "text": "0.564",
+          "confidence": 0.9378
+        },
+        {
+          "text": "0.564",
+          "confidence": 0.8138
+        },
+        {
+          "text": "6.50",
+          "confidence": 0.9257
+        },
+        {
+          "text": "0655 07:00 07:05 07:10 07:15 07:30",
+          "confidence": 0.9532
+        },
+        {
+          "text": "The 18 Nov 25 07:31 07:43",
+          "confidence": 0.887
+        },
+        {
+          "text": "Tue 18 Nov '25 07:50",
+          "confidence": 0.8691
+        },
+        {
+          "text": "06:00",
+          "confidence": 0.991
+        },
+        {
+          "text": "08:05",
+          "confidence": 0.9372
+        },
+        {
+          "text": "08:10 08.:15 08:20",
+          "confidence": 0.8773
+        },
+        {
+          "text": "08:35",
+          "confidence": 0.8354
+        },
+        {
+          "text": "08:30",
+          "confidence": 0.8281
+        },
+        {
+          "text": "08:35",
+          "confidence": 0.994
+        },
+        {
+          "text": "D0:40",
+          "confidence": 0.779
+        },
+        {
+          "text": "08:45",
+          "confidence": 0.8853
+        },
+        {
+          "text": "08:50",
+          "confidence": 0.9687
+        }
+      ]
+    }
+  ]
+}

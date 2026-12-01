@@ -1,0 +1,45 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T12:59:55.682677+00:00",
+  "language": "en",
+  "language_probability": 0.9982011318206787,
+  "duration": 28.142625,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.48,
+      "text": "Stop buying tops buy from the demand zone. Step one find a drop a small pause than a strong rally.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.03
+    },
+    {
+      "start": 6.48,
+      "end": 11.84,
+      "text": "Step two box the pause that is your demand zone. Step three wait for price to come back to the",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.03
+    },
+    {
+      "start": 11.84,
+      "end": 17.28,
+      "text": "fresh zone. Step four buy in the zone with your stop below it. Target the last high.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.03
+    },
+    {
+      "start": 17.28,
+      "end": 25.84,
+      "text": "Comment buy or sell. Price rallies to the target. Follow for more our course launches January 1st",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.03
+    },
+    {
+      "start": 25.84,
+      "end": 26.96,
+      "text": "2027.",
+      "avg_logprob": -0.756,
+      "no_speech_prob": 0.345
+    }
+  ]
+}

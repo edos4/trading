@@ -1,0 +1,2877 @@
+{
+  "method": "RapidOCR; sampled frames; confidence >= 0.70",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Easiest Way To Start Day",
+          "confidence": 0.9954
+        },
+        {
+          "text": "Trading From Scratch (Exactly",
+          "confidence": 0.9908
+        },
+        {
+          "text": "What I Did)",
+          "confidence": 0.9138
+        },
+        {
+          "text": "Part 1",
+          "confidence": 0.9244
+        }
+      ]
+    },
+    {
+      "seconds": 35.94,
+      "frame": "01-0035.94s.jpg",
+      "lines": [
+        {
+          "text": "Easiest Way To Start Day",
+          "confidence": 0.9945
+        },
+        {
+          "text": "Trading From Scratch (Exactly",
+          "confidence": 0.9997
+        },
+        {
+          "text": "What I Did)",
+          "confidence": 0.9361
+        },
+        {
+          "text": "Part1",
+          "confidence": 1.0
+        }
+      ]
+    },
+    {
+      "seconds": 71.88,
+      "frame": "02-0071.88s.jpg",
+      "lines": [
+        {
+          "text": "Easiest Way To Start Day",
+          "confidence": 0.9945
+        },
+        {
+          "text": "Trading From Scratch (Exactly",
+          "confidence": 0.9997
+        },
+        {
+          "text": "What I Did)",
+          "confidence": 0.9371
+        },
+        {
+          "text": "Part 1",
+          "confidence": 0.9188
+        }
+      ]
+    },
+    {
+      "seconds": 107.82,
+      "frame": "03-0107.82s.jpg",
+      "lines": [
+        {
+          "text": "Easiest Way To Start Day",
+          "confidence": 0.9945
+        },
+        {
+          "text": "Trading From Scratch (Exactly",
+          "confidence": 0.9997
+        },
+        {
+          "text": "What I Did)",
+          "confidence": 0.9358
+        },
+        {
+          "text": "Part 1",
+          "confidence": 0.919
+        }
+      ]
+    },
+    {
+      "seconds": 143.75,
+      "frame": "04-0143.75s.jpg",
+      "lines": [
+        {
+          "text": "Easiest Way To Start Day",
+          "confidence": 0.9945
+        },
+        {
+          "text": "Trading From Scratch (Exactly",
+          "confidence": 0.9997
+        },
+        {
+          "text": "What I Did)",
+          "confidence": 0.935
+        },
+        {
+          "text": "Part 1",
+          "confidence": 0.9204
+        }
+      ]
+    },
+    {
+      "seconds": 179.69,
+      "frame": "05-0179.69s.jpg",
+      "lines": [
+        {
+          "text": "Easiest Way To Start Day",
+          "confidence": 0.9945
+        },
+        {
+          "text": "Trading From Scratch (Exactly",
+          "confidence": 0.9997
+        },
+        {
+          "text": "What I Did)",
+          "confidence": 0.9401
+        },
+        {
+          "text": "Part 1",
+          "confidence": 0.919
+        }
+      ]
+    },
+    {
+      "seconds": 215.63,
+      "frame": "06-0215.63s.jpg",
+      "lines": [
+        {
+          "text": "Easiest Way To Start Day",
+          "confidence": 0.9945
+        },
+        {
+          "text": "Trading From Scratch (Exactly",
+          "confidence": 0.9997
+        },
+        {
+          "text": "What I Did)",
+          "confidence": 0.9348
+        },
+        {
+          "text": "Part 1",
+          "confidence": 0.921
+        }
+      ]
+    },
+    {
+      "seconds": 251.57,
+      "frame": "07-0251.57s.jpg",
+      "lines": [
+        {
+          "text": "Easiest Way To Start Day",
+          "confidence": 0.9945
+        },
+        {
+          "text": "Trading From Scratch (Exactly",
+          "confidence": 0.9997
+        },
+        {
+          "text": "What I Did)",
+          "confidence": 0.9401
+        },
+        {
+          "text": "Part 1",
+          "confidence": 0.919
+        }
+      ]
+    },
+    {
+      "seconds": 287.51,
+      "frame": "08-0287.51s.jpg",
+      "lines": [
+        {
+          "text": "Easiest Way To Start Day",
+          "confidence": 0.9945
+        },
+        {
+          "text": "Trading From Scratch (Exactly",
+          "confidence": 0.9997
+        },
+        {
+          "text": "What I Did)",
+          "confidence": 0.9401
+        },
+        {
+          "text": "Part 1",
+          "confidence": 0.9195
+        }
+      ]
+    },
+    {
+      "seconds": 323.45,
+      "frame": "09-0323.45s.jpg",
+      "lines": [
+        {
+          "text": "Easiest Way To Start Day",
+          "confidence": 0.9945
+        },
+        {
+          "text": "Trading From Scratch (Exactly",
+          "confidence": 0.9997
+        },
+        {
+          "text": "What I Did)",
+          "confidence": 0.9348
+        },
+        {
+          "text": "Part 1",
+          "confidence": 0.921
+        }
+      ]
+    },
+    {
+      "seconds": 359.39,
+      "frame": "10-0359.39s.jpg",
+      "lines": [
+        {
+          "text": "Easiest Way To Start Day",
+          "confidence": 0.9939
+        },
+        {
+          "text": "Trading From Scratch (Exactly",
+          "confidence": 0.9997
+        },
+        {
+          "text": "What I Did)",
+          "confidence": 0.9364
+        },
+        {
+          "text": "Part 1",
+          "confidence": 0.9214
+        }
+      ]
+    },
+    {
+      "seconds": 395.32,
+      "frame": "11-0395.32s.jpg",
+      "lines": [
+        {
+          "text": "Easiest Way To Start Day",
+          "confidence": 0.9994
+        },
+        {
+          "text": "Trading From Scratch (Exactly",
+          "confidence": 0.9974
+        },
+        {
+          "text": "What I Did)",
+          "confidence": 0.9756
+        },
+        {
+          "text": "Part 1",
+          "confidence": 0.9256
+        },
+        {
+          "text": "A TRADER'S GUIDE",
+          "confidence": 0.9986
+        },
+        {
+          "text": "Mastering the",
+          "confidence": 1.0
+        },
+        {
+          "text": "Mental Game.",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Eight principles that turn unprofitable traders into consistent ones.",
+          "confidence": 0.9901
+        }
+      ]
+    },
+    {
+      "seconds": 431.26,
+      "frame": "12-0431.26s.jpg",
+      "lines": [
+        {
+          "text": "Easiest Way To Start Day",
+          "confidence": 0.9796
+        },
+        {
+          "text": "Trading From Scratch (Exactly",
+          "confidence": 0.9921
+        },
+        {
+          "text": "What I Did)",
+          "confidence": 0.9565
+        },
+        {
+          "text": "Part 1",
+          "confidence": 0.9913
+        },
+        {
+          "text": "BEFORE THE PRINCIPLES",
+          "confidence": 0.9994
+        },
+        {
+          "text": "Why most beginners fail.",
+          "confidence": 0.9967
+        },
+        {
+          "text": "01",
+          "confidence": 1.0
+        },
+        {
+          "text": "Emotions",
+          "confidence": 1.0
+        },
+        {
+          "text": "Fear cuts winners short. Greed holds losers too long. Revenge trading blows",
+          "confidence": 0.9839
+        },
+        {
+          "text": "up the account.",
+          "confidence": 0.9998
+        },
+        {
+          "text": "02",
+          "confidence": 1.0
+        },
+        {
+          "text": "No plan",
+          "confidence": 0.9996
+        },
+        {
+          "text": "No defined entry, exit, or risk. Every trade becomes a guess.",
+          "confidence": 0.9851
+        },
+        {
+          "text": "03",
+          "confidence": 1.0
+        },
+        {
+          "text": "Overtrading",
+          "confidence": 1.0
+        },
+        {
+          "text": "Confusing activity with progress. The market rewards patience, not effort.",
+          "confidence": 0.9958
+        }
+      ]
+    },
+    {
+      "seconds": 467.2,
+      "frame": "13-0467.20s.jpg",
+      "lines": [
+        {
+          "text": "Easiest Way To Start Day",
+          "confidence": 0.9796
+        },
+        {
+          "text": "Trading From Scratch (Exactly",
+          "confidence": 0.9922
+        },
+        {
+          "text": "What I Did)",
+          "confidence": 0.9562
+        },
+        {
+          "text": "Part 1",
+          "confidence": 0.9916
+        },
+        {
+          "text": "BEFORE THE PRINCIPLES",
+          "confidence": 0.9997
+        },
+        {
+          "text": "Why most beginners fail.",
+          "confidence": 0.9994
+        },
+        {
+          "text": "01",
+          "confidence": 1.0
+        },
+        {
+          "text": "Emotions",
+          "confidence": 1.0
+        },
+        {
+          "text": "Fear cuts winners short. Greed holds losers too long. Revenge trading blows",
+          "confidence": 0.9899
+        },
+        {
+          "text": "up the account.",
+          "confidence": 0.9997
+        },
+        {
+          "text": "02",
+          "confidence": 1.0
+        },
+        {
+          "text": "No plan",
+          "confidence": 0.9995
+        },
+        {
+          "text": "No defined entry, exit, or risk. Every trade becomes a guess.",
+          "confidence": 0.9872
+        },
+        {
+          "text": "03",
+          "confidence": 1.0
+        },
+        {
+          "text": "Overtrading",
+          "confidence": 1.0
+        },
+        {
+          "text": "Confusing activity with progress. The market rewards patience, not effort.",
+          "confidence": 0.9958
+        }
+      ]
+    },
+    {
+      "seconds": 503.14,
+      "frame": "14-0503.14s.jpg",
+      "lines": [
+        {
+          "text": "Easiest Way To Start Day",
+          "confidence": 0.981
+        },
+        {
+          "text": "Trading From Scratch (Exactly",
+          "confidence": 0.9836
+        },
+        {
+          "text": "What I Did)",
+          "confidence": 0.9523
+        },
+        {
+          "text": "Part 1",
+          "confidence": 0.9911
+        },
+        {
+          "text": "BEFORE THE PRINCIPLES",
+          "confidence": 0.9996
+        },
+        {
+          "text": "Why most beginners fail.",
+          "confidence": 0.9996
+        },
+        {
+          "text": "01",
+          "confidence": 1.0
+        },
+        {
+          "text": "Emotions",
+          "confidence": 1.0
+        },
+        {
+          "text": "Fear cuts winners short. Greed holds losers too long. Revenge trading blows",
+          "confidence": 0.9923
+        },
+        {
+          "text": "up the account.",
+          "confidence": 0.9998
+        },
+        {
+          "text": "02",
+          "confidence": 1.0
+        },
+        {
+          "text": "No plan",
+          "confidence": 0.9997
+        },
+        {
+          "text": "No defined entry, exit, or risk. Every trade becomes a guess.",
+          "confidence": 0.9859
+        },
+        {
+          "text": "03",
+          "confidence": 1.0
+        },
+        {
+          "text": "Overtrading",
+          "confidence": 1.0
+        },
+        {
+          "text": "Confusing activity with progress. The market rewards patience, not effort.",
+          "confidence": 0.9957
+        }
+      ]
+    },
+    {
+      "seconds": 539.08,
+      "frame": "15-0539.08s.jpg",
+      "lines": [
+        {
+          "text": "Easiest Way To Start Day",
+          "confidence": 0.9887
+        },
+        {
+          "text": "Trading From Scratch (Exactly",
+          "confidence": 0.9997
+        },
+        {
+          "text": "What I Did)",
+          "confidence": 0.9896
+        },
+        {
+          "text": "Part 1",
+          "confidence": 0.9908
+        },
+        {
+          "text": "THE CHEAT SHEET",
+          "confidence": 0.9986
+        },
+        {
+          "text": "Eight rules.",
+          "confidence": 1.0
+        },
+        {
+          "text": "Follow your plan.",
+          "confidence": 0.9997
+        },
+        {
+          "text": "Not your emotions.",
+          "confidence": 0.9996
+        },
+        {
+          "text": "02",
+          "confidence": 1.0
+        },
+        {
+          "text": "Trade like a business.",
+          "confidence": 0.9966
+        },
+        {
+          "text": "Not a hobby.",
+          "confidence": 0.9681
+        },
+        {
+          "text": "03",
+          "confidence": 1.0
+        },
+        {
+          "text": "Manage your risk.",
+          "confidence": 0.9966
+        },
+        {
+          "text": "Live to trade again.",
+          "confidence": 0.9769
+        },
+        {
+          "text": "04",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Detach from the money.",
+          "confidence": 0.9885
+        },
+        {
+          "text": "Trade the chart.",
+          "confidence": 0.9999
+        },
+        {
+          "text": "05",
+          "confidence": 1.0
+        },
+        {
+          "text": "Law of Large Numbers.",
+          "confidence": 0.9927
+        },
+        {
+          "text": "Edge shows over 100 trades.",
+          "confidence": 0.9992
+        },
+        {
+          "text": "06",
+          "confidence": 0.9998
+        },
+        {
+          "text": "Patience and discipline.",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Built daily.",
+          "confidence": 0.9971
+        },
+        {
+          "text": "07",
+          "confidence": 1.0
+        },
+        {
+          "text": "Backtest.",
+          "confidence": 1.0
+        },
+        {
+          "text": "Practice like a pro.",
+          "confidence": 0.9609
+        },
+        {
+          "text": "08",
+          "confidence": 1.0
+        },
+        {
+          "text": "Find your people.",
+          "confidence": 0.9908
+        },
+        {
+          "text": "Mentor and community.",
+          "confidence": 0.999
+        },
+        {
+          "text": "Fail traders focus on the 20%. Winners focus on the 80%.",
+          "confidence": 0.9714
+        }
+      ]
+    },
+    {
+      "seconds": 575.02,
+      "frame": "16-0575.02s.jpg",
+      "lines": [
+        {
+          "text": "Easiest Way To Start Day",
+          "confidence": 0.9886
+        },
+        {
+          "text": "Trading From Scratch (Exactly",
+          "confidence": 0.9997
+        },
+        {
+          "text": "What I Did)",
+          "confidence": 0.9895
+        },
+        {
+          "text": "Part 1",
+          "confidence": 0.991
+        },
+        {
+          "text": "THE CHEAT SHEET",
+          "confidence": 0.9986
+        },
+        {
+          "text": "Eight rules.",
+          "confidence": 1.0
+        },
+        {
+          "text": "Follow your plan.",
+          "confidence": 0.9993
+        },
+        {
+          "text": "Not your emotions.",
+          "confidence": 0.9995
+        },
+        {
+          "text": "02",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Trade like a business.",
+          "confidence": 0.9946
+        },
+        {
+          "text": "Not a hobby.",
+          "confidence": 0.9988
+        },
+        {
+          "text": "03",
+          "confidence": 1.0
+        },
+        {
+          "text": "Manage your risk.",
+          "confidence": 0.9969
+        },
+        {
+          "text": "Live to trade again.",
+          "confidence": 0.9989
+        },
+        {
+          "text": "04",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Detach from the money.",
+          "confidence": 0.9883
+        },
+        {
+          "text": "Trade the chart.",
+          "confidence": 0.9721
+        },
+        {
+          "text": "05",
+          "confidence": 1.0
+        },
+        {
+          "text": "Law of Large Numbers.",
+          "confidence": 0.9918
+        },
+        {
+          "text": "Edge shows over 100 trades.",
+          "confidence": 0.9991
+        },
+        {
+          "text": "06",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Patience and discipline.",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Built daily.",
+          "confidence": 0.9993
+        },
+        {
+          "text": "07",
+          "confidence": 1.0
+        },
+        {
+          "text": "Backtest.",
+          "confidence": 1.0
+        },
+        {
+          "text": "Practice like a pro.",
+          "confidence": 0.9987
+        },
+        {
+          "text": "08",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Find your people.",
+          "confidence": 1.0
+        },
+        {
+          "text": "Mentor and community.",
+          "confidence": 0.995
+        },
+        {
+          "text": "Fail traders focus on the 20%. Winners focus on the 80%.",
+          "confidence": 0.9852
+        }
+      ]
+    },
+    {
+      "seconds": 610.96,
+      "frame": "17-0610.96s.jpg",
+      "lines": [
+        {
+          "text": "Easiest Way To Start Day",
+          "confidence": 0.9886
+        },
+        {
+          "text": "Trading From Scratch (Exactly",
+          "confidence": 0.9997
+        },
+        {
+          "text": "What I Did)",
+          "confidence": 0.9896
+        },
+        {
+          "text": "Part 1",
+          "confidence": 0.9908
+        },
+        {
+          "text": "THE CHEAT SHEET",
+          "confidence": 0.9986
+        },
+        {
+          "text": "Eight rules.",
+          "confidence": 1.0
+        },
+        {
+          "text": "Follow your plan.",
+          "confidence": 0.9996
+        },
+        {
+          "text": "Not your emotions.",
+          "confidence": 0.9996
+        },
+        {
+          "text": "02",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Trade like a business.",
+          "confidence": 0.9992
+        },
+        {
+          "text": "Not a hobby.",
+          "confidence": 0.9991
+        },
+        {
+          "text": "03",
+          "confidence": 1.0
+        },
+        {
+          "text": "Manage your risk.",
+          "confidence": 0.9977
+        },
+        {
+          "text": "Live to trade again.",
+          "confidence": 0.9708
+        },
+        {
+          "text": "04",
+          "confidence": 1.0
+        },
+        {
+          "text": "Detach from the money.",
+          "confidence": 0.9853
+        },
+        {
+          "text": "Trade the chart.",
+          "confidence": 0.9873
+        },
+        {
+          "text": "05",
+          "confidence": 1.0
+        },
+        {
+          "text": "Law of Large Numbers.",
+          "confidence": 0.9939
+        },
+        {
+          "text": "Edge shows over 100 trades.",
+          "confidence": 0.9983
+        },
+        {
+          "text": "06",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Patience and discipline.",
+          "confidence": 1.0
+        },
+        {
+          "text": "Built daily.",
+          "confidence": 0.9875
+        },
+        {
+          "text": "07",
+          "confidence": 1.0
+        },
+        {
+          "text": "Backtest.",
+          "confidence": 1.0
+        },
+        {
+          "text": "Practice like a pro.",
+          "confidence": 0.9768
+        },
+        {
+          "text": "08",
+          "confidence": 1.0
+        },
+        {
+          "text": "Find your people.",
+          "confidence": 1.0
+        },
+        {
+          "text": "Mentor and community.",
+          "confidence": 0.9943
+        },
+        {
+          "text": "Fail traders focus on the 20%. Winners focus on the 80%.",
+          "confidence": 0.9848
+        }
+      ]
+    },
+    {
+      "seconds": 646.89,
+      "frame": "18-0646.89s.jpg",
+      "lines": [
+        {
+          "text": "Easiest Way To Start Day",
+          "confidence": 0.9885
+        },
+        {
+          "text": "Trading From Scratch (Exactly",
+          "confidence": 0.9997
+        },
+        {
+          "text": "What I Did)",
+          "confidence": 0.9896
+        },
+        {
+          "text": "Part 1",
+          "confidence": 0.991
+        },
+        {
+          "text": "THE CHEAT SHEET",
+          "confidence": 0.9989
+        },
+        {
+          "text": "Eight rules.",
+          "confidence": 1.0
+        },
+        {
+          "text": "Follow your plan.",
+          "confidence": 0.9989
+        },
+        {
+          "text": "Not your emotions.",
+          "confidence": 0.9996
+        },
+        {
+          "text": "02",
+          "confidence": 1.0
+        },
+        {
+          "text": "Trade like a business.",
+          "confidence": 0.9952
+        },
+        {
+          "text": "Not a hobby.",
+          "confidence": 0.9997
+        },
+        {
+          "text": "03",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Manage your risk.",
+          "confidence": 0.9973
+        },
+        {
+          "text": "Live to trade again.",
+          "confidence": 0.9978
+        },
+        {
+          "text": "04",
+          "confidence": 1.0
+        },
+        {
+          "text": "Detach from the money.",
+          "confidence": 0.9908
+        },
+        {
+          "text": "Trade the chart.",
+          "confidence": 0.9999
+        },
+        {
+          "text": "05",
+          "confidence": 1.0
+        },
+        {
+          "text": "Law of Large Numbers.",
+          "confidence": 0.9927
+        },
+        {
+          "text": "Edge shows over 100 trades.",
+          "confidence": 0.9987
+        },
+        {
+          "text": "06",
+          "confidence": 0.9998
+        },
+        {
+          "text": "Patience and discipline.",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Built daily.",
+          "confidence": 0.9838
+        },
+        {
+          "text": "07",
+          "confidence": 1.0
+        },
+        {
+          "text": "Backtest.",
+          "confidence": 1.0
+        },
+        {
+          "text": "Practice like a pro.",
+          "confidence": 0.9996
+        },
+        {
+          "text": "08",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Find your people.",
+          "confidence": 1.0
+        },
+        {
+          "text": "Mentor and community.",
+          "confidence": 0.999
+        },
+        {
+          "text": "Fall traders focus on the 20%. Winners focus on the 80%.",
+          "confidence": 0.9833
+        }
+      ]
+    },
+    {
+      "seconds": 682.83,
+      "frame": "19-0682.83s.jpg",
+      "lines": [
+        {
+          "text": "Easiest Way To Start Day",
+          "confidence": 0.9886
+        },
+        {
+          "text": "Trading From Scratch (Exactly",
+          "confidence": 0.9997
+        },
+        {
+          "text": "What I Did)",
+          "confidence": 0.9896
+        },
+        {
+          "text": "Part 1",
+          "confidence": 0.9908
+        },
+        {
+          "text": "THE CHEAT SHEET",
+          "confidence": 0.9985
+        },
+        {
+          "text": "Eight rules.",
+          "confidence": 1.0
+        },
+        {
+          "text": "Follow your plan.",
+          "confidence": 0.999
+        },
+        {
+          "text": "Not your emotions.",
+          "confidence": 0.9995
+        },
+        {
+          "text": "02",
+          "confidence": 1.0
+        },
+        {
+          "text": "Trade like a business.",
+          "confidence": 0.9993
+        },
+        {
+          "text": "Not a hobby.",
+          "confidence": 0.9996
+        },
+        {
+          "text": "03",
+          "confidence": 1.0
+        },
+        {
+          "text": "Manage your risk.",
+          "confidence": 0.9904
+        },
+        {
+          "text": "Live to trade again.",
+          "confidence": 0.9992
+        },
+        {
+          "text": "04",
+          "confidence": 1.0
+        },
+        {
+          "text": "Detach from the money.",
+          "confidence": 0.9878
+        },
+        {
+          "text": "Trade the chart.",
+          "confidence": 0.9999
+        },
+        {
+          "text": "05",
+          "confidence": 1.0
+        },
+        {
+          "text": "Law of Large Numbers.",
+          "confidence": 0.9941
+        },
+        {
+          "text": "Edge shows over 100 trades.",
+          "confidence": 0.9985
+        },
+        {
+          "text": "06",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Patience and discipline.",
+          "confidence": 1.0
+        },
+        {
+          "text": "Built daily.",
+          "confidence": 0.9794
+        },
+        {
+          "text": "07",
+          "confidence": 1.0
+        },
+        {
+          "text": "Backtest.",
+          "confidence": 1.0
+        },
+        {
+          "text": "Practice like a pro.",
+          "confidence": 0.9559
+        },
+        {
+          "text": "08",
+          "confidence": 1.0
+        },
+        {
+          "text": "Find your people.",
+          "confidence": 0.9886
+        },
+        {
+          "text": "Mentor and community.",
+          "confidence": 0.9983
+        },
+        {
+          "text": "Fall traders focus on the 20%. Winners focus on the 80%.",
+          "confidence": 0.9701
+        }
+      ]
+    },
+    {
+      "seconds": 718.77,
+      "frame": "20-0718.77s.jpg",
+      "lines": [
+        {
+          "text": "Easiest Way To Start Day",
+          "confidence": 0.9887
+        },
+        {
+          "text": "Trading From Scratch (Exactly",
+          "confidence": 0.9997
+        },
+        {
+          "text": "What I Did)",
+          "confidence": 0.9896
+        },
+        {
+          "text": "Part 1",
+          "confidence": 0.9908
+        },
+        {
+          "text": "THE CHEAT SHEET",
+          "confidence": 0.9985
+        },
+        {
+          "text": "Eight rules.",
+          "confidence": 1.0
+        },
+        {
+          "text": "Follow your plan.",
+          "confidence": 0.9994
+        },
+        {
+          "text": "Not your emotions.",
+          "confidence": 0.9997
+        },
+        {
+          "text": "02",
+          "confidence": 1.0
+        },
+        {
+          "text": "Trade like a business.",
+          "confidence": 0.9954
+        },
+        {
+          "text": "Not a hobby.",
+          "confidence": 0.9978
+        },
+        {
+          "text": "03",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Manage your risk.",
+          "confidence": 0.9978
+        },
+        {
+          "text": "Live to trade again.",
+          "confidence": 0.9959
+        },
+        {
+          "text": "04",
+          "confidence": 1.0
+        },
+        {
+          "text": "Detach from the money.",
+          "confidence": 0.9882
+        },
+        {
+          "text": "Trade the chart.",
+          "confidence": 0.9999
+        },
+        {
+          "text": "05",
+          "confidence": 1.0
+        },
+        {
+          "text": "Law of Large Numbers.",
+          "confidence": 0.9943
+        },
+        {
+          "text": "Edge shows over 100 trades.",
+          "confidence": 0.9994
+        },
+        {
+          "text": "06",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Patience and discipline.",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Built daily.",
+          "confidence": 0.9909
+        },
+        {
+          "text": "07",
+          "confidence": 1.0
+        },
+        {
+          "text": "Backtest.",
+          "confidence": 1.0
+        },
+        {
+          "text": "Practice like a pro.",
+          "confidence": 0.9996
+        },
+        {
+          "text": "08",
+          "confidence": 1.0
+        },
+        {
+          "text": "Find your people.",
+          "confidence": 0.9921
+        },
+        {
+          "text": "Mentor and community.",
+          "confidence": 0.9998
+        },
+        {
+          "text": "Fail traders focus on the 20%. Winners focus on the 80%.",
+          "confidence": 0.9867
+        }
+      ]
+    },
+    {
+      "seconds": 754.71,
+      "frame": "21-0754.71s.jpg",
+      "lines": [
+        {
+          "text": "Easiest Way To Start Day",
+          "confidence": 0.9887
+        },
+        {
+          "text": "Trading From Scratch (Exactly",
+          "confidence": 0.9997
+        },
+        {
+          "text": "What I Did)",
+          "confidence": 0.9895
+        },
+        {
+          "text": "Part 1",
+          "confidence": 0.9913
+        },
+        {
+          "text": "THE CHEAT SHEET",
+          "confidence": 0.9985
+        },
+        {
+          "text": "Eight rules.",
+          "confidence": 1.0
+        },
+        {
+          "text": "Follow your plan.",
+          "confidence": 0.9997
+        },
+        {
+          "text": "Not your emotions.",
+          "confidence": 0.9995
+        },
+        {
+          "text": "02",
+          "confidence": 1.0
+        },
+        {
+          "text": "Trade like a business.",
+          "confidence": 0.9993
+        },
+        {
+          "text": "Not a hobby.",
+          "confidence": 0.9995
+        },
+        {
+          "text": "03",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Manage your risk.",
+          "confidence": 0.9976
+        },
+        {
+          "text": "Live to trade again.",
+          "confidence": 0.9987
+        },
+        {
+          "text": "04",
+          "confidence": 1.0
+        },
+        {
+          "text": "Detach from the money.",
+          "confidence": 0.9848
+        },
+        {
+          "text": "Trade the chart.",
+          "confidence": 0.9765
+        },
+        {
+          "text": "05",
+          "confidence": 1.0
+        },
+        {
+          "text": "Law of Large Numbers.",
+          "confidence": 0.9937
+        },
+        {
+          "text": "Edge shows over 100 trades.",
+          "confidence": 0.9992
+        },
+        {
+          "text": "06",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Patience and discipline.",
+          "confidence": 0.9954
+        },
+        {
+          "text": "Built daily.",
+          "confidence": 0.9998
+        },
+        {
+          "text": "07",
+          "confidence": 1.0
+        },
+        {
+          "text": "Backtest.",
+          "confidence": 1.0
+        },
+        {
+          "text": "Practice like a pro.",
+          "confidence": 0.9994
+        },
+        {
+          "text": "08",
+          "confidence": 1.0
+        },
+        {
+          "text": "Find your people.",
+          "confidence": 0.9895
+        },
+        {
+          "text": "Mentor and community.",
+          "confidence": 0.9978
+        },
+        {
+          "text": "Fall traders focus on the 20%. Winners focus on the 80%.",
+          "confidence": 0.9861
+        }
+      ]
+    },
+    {
+      "seconds": 790.65,
+      "frame": "22-0790.65s.jpg",
+      "lines": [
+        {
+          "text": "Easiest Way To Start Day",
+          "confidence": 0.9885
+        },
+        {
+          "text": "Trading From Scratch (Exactly",
+          "confidence": 0.9997
+        },
+        {
+          "text": "What I Did)",
+          "confidence": 0.9896
+        },
+        {
+          "text": "Part 1",
+          "confidence": 0.991
+        },
+        {
+          "text": "THE CHEAT SHEET",
+          "confidence": 0.9988
+        },
+        {
+          "text": "Eight rules.",
+          "confidence": 1.0
+        },
+        {
+          "text": "Follow your plan.",
+          "confidence": 0.9994
+        },
+        {
+          "text": "Not your emotions.",
+          "confidence": 0.9995
+        },
+        {
+          "text": "02",
+          "confidence": 1.0
+        },
+        {
+          "text": "Trade like a business.",
+          "confidence": 0.999
+        },
+        {
+          "text": "Not a hobby.",
+          "confidence": 0.9994
+        },
+        {
+          "text": "03",
+          "confidence": 1.0
+        },
+        {
+          "text": "Manage your risk.",
+          "confidence": 0.9972
+        },
+        {
+          "text": "Live to trade again.",
+          "confidence": 0.9985
+        },
+        {
+          "text": "04",
+          "confidence": 0.9913
+        },
+        {
+          "text": "Detach from the money.",
+          "confidence": 0.9896
+        },
+        {
+          "text": "Trade the chart.",
+          "confidence": 0.9724
+        },
+        {
+          "text": "05",
+          "confidence": 1.0
+        },
+        {
+          "text": "Law of Large Numbers.",
+          "confidence": 0.9948
+        },
+        {
+          "text": "Edge shows over 100 trades.",
+          "confidence": 0.9991
+        },
+        {
+          "text": "06",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Patience and discipline.",
+          "confidence": 1.0
+        },
+        {
+          "text": "Built daily.",
+          "confidence": 0.9444
+        },
+        {
+          "text": "07",
+          "confidence": 1.0
+        },
+        {
+          "text": "Backtest.",
+          "confidence": 1.0
+        },
+        {
+          "text": "Practice like a pro.",
+          "confidence": 0.9802
+        },
+        {
+          "text": "08",
+          "confidence": 1.0
+        },
+        {
+          "text": "Find your people.",
+          "confidence": 1.0
+        },
+        {
+          "text": "Mentor and community.",
+          "confidence": 0.9994
+        },
+        {
+          "text": "Fail traders focus on the 20%. Winners focus on the 80%.",
+          "confidence": 0.9778
+        }
+      ]
+    },
+    {
+      "seconds": 826.59,
+      "frame": "23-0826.59s.jpg",
+      "lines": [
+        {
+          "text": "Easiest Way To Start Day",
+          "confidence": 0.9885
+        },
+        {
+          "text": "Trading From Scratch (Exactly",
+          "confidence": 0.9997
+        },
+        {
+          "text": "What I Did)",
+          "confidence": 0.9896
+        },
+        {
+          "text": "Part 1",
+          "confidence": 0.9911
+        },
+        {
+          "text": "THE CHEAT SHEET",
+          "confidence": 0.9992
+        },
+        {
+          "text": "Eight rules.",
+          "confidence": 1.0
+        },
+        {
+          "text": "Follow your plan.",
+          "confidence": 0.9996
+        },
+        {
+          "text": "Not your emotions.",
+          "confidence": 0.9997
+        },
+        {
+          "text": "02",
+          "confidence": 1.0
+        },
+        {
+          "text": "Trade like a business.",
+          "confidence": 0.9992
+        },
+        {
+          "text": "Not a hobby.",
+          "confidence": 0.9997
+        },
+        {
+          "text": "03",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Manage your risk.",
+          "confidence": 0.9978
+        },
+        {
+          "text": "Live to trade again.",
+          "confidence": 0.9987
+        },
+        {
+          "text": "04",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Detach from the money.",
+          "confidence": 0.9858
+        },
+        {
+          "text": "Trade the chart.",
+          "confidence": 0.9725
+        },
+        {
+          "text": "05",
+          "confidence": 1.0
+        },
+        {
+          "text": "Law of Large Numbers.",
+          "confidence": 0.9931
+        },
+        {
+          "text": "Edge shows over 100 trades.",
+          "confidence": 0.9984
+        },
+        {
+          "text": "06",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Patience and discipline.",
+          "confidence": 1.0
+        },
+        {
+          "text": "Built daily.",
+          "confidence": 0.9562
+        },
+        {
+          "text": "07",
+          "confidence": 1.0
+        },
+        {
+          "text": "Backtest.",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Practice like a pro.",
+          "confidence": 0.9986
+        },
+        {
+          "text": "08",
+          "confidence": 1.0
+        },
+        {
+          "text": "Find your people.",
+          "confidence": 1.0
+        },
+        {
+          "text": "Mentor and community.",
+          "confidence": 0.9978
+        },
+        {
+          "text": "Fall traders focus on the 20%. Winners focus on the 80%.",
+          "confidence": 0.9938
+        }
+      ]
+    },
+    {
+      "seconds": 862.53,
+      "frame": "24-0862.53s.jpg",
+      "lines": [
+        {
+          "text": "Easiest Way To Start Day",
+          "confidence": 0.9882
+        },
+        {
+          "text": "Trading From Scratch (Exactly",
+          "confidence": 0.9997
+        },
+        {
+          "text": "What I Did)",
+          "confidence": 0.9887
+        },
+        {
+          "text": "Part 1",
+          "confidence": 0.9915
+        },
+        {
+          "text": "THE CHEAT SHEET",
+          "confidence": 0.9977
+        },
+        {
+          "text": "Eight rules.",
+          "confidence": 1.0
+        },
+        {
+          "text": "Follow your plan.",
+          "confidence": 0.9994
+        },
+        {
+          "text": "Not your emotions.",
+          "confidence": 0.9997
+        },
+        {
+          "text": "02",
+          "confidence": 1.0
+        },
+        {
+          "text": "Trade like a business.",
+          "confidence": 0.9953
+        },
+        {
+          "text": "Not a hobby.",
+          "confidence": 0.9996
+        },
+        {
+          "text": "03",
+          "confidence": 1.0
+        },
+        {
+          "text": "Manage your risk.",
+          "confidence": 0.9979
+        },
+        {
+          "text": "Live to trade again.",
+          "confidence": 0.9982
+        },
+        {
+          "text": "04",
+          "confidence": 1.0
+        },
+        {
+          "text": "Detach from the money.",
+          "confidence": 0.9921
+        },
+        {
+          "text": "Trade the chart.",
+          "confidence": 0.9999
+        },
+        {
+          "text": "05",
+          "confidence": 1.0
+        },
+        {
+          "text": "Law of Large Numbers.",
+          "confidence": 0.9944
+        },
+        {
+          "text": "Edge shows over 100 trades.",
+          "confidence": 0.9995
+        },
+        {
+          "text": "06",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Patience and discipline.",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Built daily.",
+          "confidence": 0.9808
+        },
+        {
+          "text": "07",
+          "confidence": 1.0
+        },
+        {
+          "text": "Backtest.",
+          "confidence": 1.0
+        },
+        {
+          "text": "Practice like a pro.",
+          "confidence": 0.9965
+        },
+        {
+          "text": "08",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Find your people.",
+          "confidence": 0.9888
+        },
+        {
+          "text": "Mentor and community.",
+          "confidence": 0.9958
+        },
+        {
+          "text": "Fail traders focus on the 20%. Winners focus on the 80%.",
+          "confidence": 0.9697
+        }
+      ]
+    },
+    {
+      "seconds": 898.46,
+      "frame": "25-0898.46s.jpg",
+      "lines": [
+        {
+          "text": "Easiest Way To Start Day",
+          "confidence": 0.9886
+        },
+        {
+          "text": "Trading From Scratch (Exactly",
+          "confidence": 0.9997
+        },
+        {
+          "text": "What I Did)",
+          "confidence": 0.9896
+        },
+        {
+          "text": "Part 1",
+          "confidence": 0.9908
+        },
+        {
+          "text": "THE CHEAT SHEET",
+          "confidence": 0.9979
+        },
+        {
+          "text": "Eight rules.",
+          "confidence": 1.0
+        },
+        {
+          "text": "Follow your plan.",
+          "confidence": 0.9996
+        },
+        {
+          "text": "Not your emotions.",
+          "confidence": 0.9997
+        },
+        {
+          "text": "02",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Trade like a business.",
+          "confidence": 0.9992
+        },
+        {
+          "text": "Not a hobby.",
+          "confidence": 0.9994
+        },
+        {
+          "text": "03",
+          "confidence": 1.0
+        },
+        {
+          "text": "Manage your risk.",
+          "confidence": 0.9971
+        },
+        {
+          "text": "Live to trade again.",
+          "confidence": 0.9946
+        },
+        {
+          "text": "04",
+          "confidence": 1.0
+        },
+        {
+          "text": "Detach from the money.",
+          "confidence": 0.9877
+        },
+        {
+          "text": "Trade the chart.",
+          "confidence": 0.9723
+        },
+        {
+          "text": "05",
+          "confidence": 1.0
+        },
+        {
+          "text": "Law of Large Numbers.",
+          "confidence": 0.9953
+        },
+        {
+          "text": "Edge shows over 100 trades.",
+          "confidence": 0.9979
+        },
+        {
+          "text": "06",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Patience and discipline.",
+          "confidence": 1.0
+        },
+        {
+          "text": "Built daily.",
+          "confidence": 0.9898
+        },
+        {
+          "text": "07",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Backtest.",
+          "confidence": 1.0
+        },
+        {
+          "text": "Practice like a pro.",
+          "confidence": 0.956
+        },
+        {
+          "text": "08",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Find your people.",
+          "confidence": 1.0
+        },
+        {
+          "text": "Mentor and community.",
+          "confidence": 0.9972
+        },
+        {
+          "text": "Fail traders focus on the 20%. Winners focus on the 80%.",
+          "confidence": 0.9772
+        }
+      ]
+    },
+    {
+      "seconds": 934.4,
+      "frame": "26-0934.40s.jpg",
+      "lines": [
+        {
+          "text": "Easiest Way To Start Day",
+          "confidence": 0.982
+        },
+        {
+          "text": "Trading From Scratch (Exactly",
+          "confidence": 0.9997
+        },
+        {
+          "text": "What I Did)",
+          "confidence": 0.9898
+        },
+        {
+          "text": "Part 1",
+          "confidence": 0.9913
+        },
+        {
+          "text": "THE CHEAT SHEET",
+          "confidence": 0.9985
+        },
+        {
+          "text": "Eight rules.",
+          "confidence": 1.0
+        },
+        {
+          "text": "Follow your plan.",
+          "confidence": 0.9996
+        },
+        {
+          "text": "Not your emotions.",
+          "confidence": 0.9993
+        },
+        {
+          "text": "02",
+          "confidence": 1.0
+        },
+        {
+          "text": "Trade like a business.",
+          "confidence": 0.9945
+        },
+        {
+          "text": "Not a hobby.",
+          "confidence": 0.9995
+        },
+        {
+          "text": "03",
+          "confidence": 1.0
+        },
+        {
+          "text": "Manage your risk.",
+          "confidence": 0.9975
+        },
+        {
+          "text": "Live to trade again.",
+          "confidence": 0.9981
+        },
+        {
+          "text": "04",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Detach from the money.",
+          "confidence": 0.9887
+        },
+        {
+          "text": "Trade the chart.",
+          "confidence": 0.9852
+        },
+        {
+          "text": "05",
+          "confidence": 1.0
+        },
+        {
+          "text": "Law of Large Numbers.",
+          "confidence": 0.9945
+        },
+        {
+          "text": "Edge shows over 100 trades.",
+          "confidence": 0.9979
+        },
+        {
+          "text": "06",
+          "confidence": 1.0
+        },
+        {
+          "text": "Patience and discipline.",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Built daily.",
+          "confidence": 0.9997
+        },
+        {
+          "text": "07",
+          "confidence": 1.0
+        },
+        {
+          "text": "Backtest.",
+          "confidence": 1.0
+        },
+        {
+          "text": "Practice like a pro.",
+          "confidence": 0.9998
+        },
+        {
+          "text": "08",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Find your people.",
+          "confidence": 1.0
+        },
+        {
+          "text": "Mentor and community.",
+          "confidence": 0.9899
+        },
+        {
+          "text": "Fall traders focus on the 20%. Winners focus on the 80%.",
+          "confidence": 0.9729
+        }
+      ]
+    },
+    {
+      "seconds": 970.34,
+      "frame": "27-0970.34s.jpg",
+      "lines": [
+        {
+          "text": "Easiest Way To Start Day",
+          "confidence": 0.9886
+        },
+        {
+          "text": "Trading From Scratch (Exactly",
+          "confidence": 0.9997
+        },
+        {
+          "text": "What I Did)",
+          "confidence": 0.9896
+        },
+        {
+          "text": "Part 1",
+          "confidence": 0.9908
+        },
+        {
+          "text": "THE CHEAT SHEET",
+          "confidence": 0.9989
+        },
+        {
+          "text": "Eight rules.",
+          "confidence": 1.0
+        },
+        {
+          "text": "Follow your plan.",
+          "confidence": 0.9997
+        },
+        {
+          "text": "Not your emotions.",
+          "confidence": 0.9997
+        },
+        {
+          "text": "02",
+          "confidence": 1.0
+        },
+        {
+          "text": "Trade like a business.",
+          "confidence": 0.9966
+        },
+        {
+          "text": "Not a hobby.",
+          "confidence": 0.9997
+        },
+        {
+          "text": "03",
+          "confidence": 1.0
+        },
+        {
+          "text": "Manage your risk.",
+          "confidence": 0.9972
+        },
+        {
+          "text": "Live to trade again.",
+          "confidence": 0.9989
+        },
+        {
+          "text": "04",
+          "confidence": 1.0
+        },
+        {
+          "text": "Detach from the money.",
+          "confidence": 0.9856
+        },
+        {
+          "text": "Trade the chart.",
+          "confidence": 0.9999
+        },
+        {
+          "text": "05",
+          "confidence": 1.0
+        },
+        {
+          "text": "Law of Large Numbers.",
+          "confidence": 0.9945
+        },
+        {
+          "text": "Edge shows over 100 trades.",
+          "confidence": 0.9993
+        },
+        {
+          "text": "06",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Patience and discipline.",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Built daily.",
+          "confidence": 0.9829
+        },
+        {
+          "text": "07",
+          "confidence": 1.0
+        },
+        {
+          "text": "Backtest.",
+          "confidence": 1.0
+        },
+        {
+          "text": "Practice like a pro.",
+          "confidence": 0.9788
+        },
+        {
+          "text": "08",
+          "confidence": 1.0
+        },
+        {
+          "text": "Find your people.",
+          "confidence": 0.992
+        },
+        {
+          "text": "Mentor and community.",
+          "confidence": 0.9964
+        },
+        {
+          "text": "Fail traders focus on the 20%. Winners focus on the 80%.",
+          "confidence": 0.9865
+        }
+      ]
+    },
+    {
+      "seconds": 1006.28,
+      "frame": "28-1006.28s.jpg",
+      "lines": [
+        {
+          "text": "Easiest Way To Start Day",
+          "confidence": 0.9886
+        },
+        {
+          "text": "Trading From Scratch (Exactly",
+          "confidence": 0.9997
+        },
+        {
+          "text": "What I Did)",
+          "confidence": 0.9894
+        },
+        {
+          "text": "Part 1",
+          "confidence": 0.991
+        },
+        {
+          "text": "THE CHEAT SHEET",
+          "confidence": 0.9982
+        },
+        {
+          "text": "Eight rules.",
+          "confidence": 1.0
+        },
+        {
+          "text": "Follow your plan.",
+          "confidence": 0.9992
+        },
+        {
+          "text": "Not your emotions.",
+          "confidence": 0.9986
+        },
+        {
+          "text": "02",
+          "confidence": 1.0
+        },
+        {
+          "text": "Trade like a business.",
+          "confidence": 0.9992
+        },
+        {
+          "text": "Not a hobby.",
+          "confidence": 0.9994
+        },
+        {
+          "text": "03",
+          "confidence": 1.0
+        },
+        {
+          "text": "Manage your risk.",
+          "confidence": 0.9972
+        },
+        {
+          "text": "Live to trade again.",
+          "confidence": 0.9938
+        },
+        {
+          "text": "04",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Detach from the money.",
+          "confidence": 0.9846
+        },
+        {
+          "text": "Trade the chart.",
+          "confidence": 0.9839
+        },
+        {
+          "text": "05",
+          "confidence": 1.0
+        },
+        {
+          "text": "Law of Large Numbers.",
+          "confidence": 0.9944
+        },
+        {
+          "text": "Edge shows over 100 trades.",
+          "confidence": 0.9986
+        },
+        {
+          "text": "06",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Patience and discipline.",
+          "confidence": 1.0
+        },
+        {
+          "text": "Built daily.",
+          "confidence": 0.9861
+        },
+        {
+          "text": "07",
+          "confidence": 1.0
+        },
+        {
+          "text": "Backtest.",
+          "confidence": 1.0
+        },
+        {
+          "text": "Practice like a pro.",
+          "confidence": 0.9979
+        },
+        {
+          "text": "08",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Find your people.",
+          "confidence": 1.0
+        },
+        {
+          "text": "Mentor and community.",
+          "confidence": 0.9829
+        },
+        {
+          "text": "Fail traders focus on the 20%. Winners focus on the 80%.",
+          "confidence": 0.9726
+        }
+      ]
+    },
+    {
+      "seconds": 1042.22,
+      "frame": "29-1042.22s.jpg",
+      "lines": [
+        {
+          "text": "Easiest Way To Start Day",
+          "confidence": 0.9885
+        },
+        {
+          "text": "Trading From Scratch (Exactly",
+          "confidence": 0.9997
+        },
+        {
+          "text": "What I Did)",
+          "confidence": 0.9898
+        },
+        {
+          "text": "Part 1",
+          "confidence": 0.9914
+        },
+        {
+          "text": "THE CHEAT SHEET",
+          "confidence": 0.9983
+        },
+        {
+          "text": "Eight rules.",
+          "confidence": 1.0
+        },
+        {
+          "text": "Follow your plan.",
+          "confidence": 0.9996
+        },
+        {
+          "text": "Not your emotions.",
+          "confidence": 0.9998
+        },
+        {
+          "text": "02",
+          "confidence": 1.0
+        },
+        {
+          "text": "Trade like a business.",
+          "confidence": 0.9943
+        },
+        {
+          "text": "Not a hobby.",
+          "confidence": 0.9999
+        },
+        {
+          "text": "03",
+          "confidence": 1.0
+        },
+        {
+          "text": "Manage your risk.",
+          "confidence": 0.9962
+        },
+        {
+          "text": "Live to trade again.",
+          "confidence": 0.9984
+        },
+        {
+          "text": "04",
+          "confidence": 1.0
+        },
+        {
+          "text": "Detach from the money.",
+          "confidence": 0.9871
+        },
+        {
+          "text": "Trade the chart.",
+          "confidence": 0.9871
+        },
+        {
+          "text": "05",
+          "confidence": 1.0
+        },
+        {
+          "text": "Law of Large Numbers.",
+          "confidence": 0.9938
+        },
+        {
+          "text": "Edge shows over 100 trades.",
+          "confidence": 0.9986
+        },
+        {
+          "text": "06",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Patience and discipline.",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Built daily.",
+          "confidence": 0.9996
+        },
+        {
+          "text": "07",
+          "confidence": 1.0
+        },
+        {
+          "text": "Backtest.",
+          "confidence": 1.0
+        },
+        {
+          "text": "Practice like a pro.",
+          "confidence": 0.9969
+        },
+        {
+          "text": "08",
+          "confidence": 1.0
+        },
+        {
+          "text": "Find your people.",
+          "confidence": 1.0
+        },
+        {
+          "text": "Mentor and community.",
+          "confidence": 0.9998
+        },
+        {
+          "text": "Fail traders focus on the 20%. Winners focus on the 80%.",
+          "confidence": 0.981
+        }
+      ]
+    },
+    {
+      "seconds": 1078.16,
+      "frame": "30-1078.16s.jpg",
+      "lines": [
+        {
+          "text": "Easiest Way To Start Day",
+          "confidence": 0.984
+        },
+        {
+          "text": "Trading From Scratch (Exactly",
+          "confidence": 0.9979
+        },
+        {
+          "text": "What I Did)",
+          "confidence": 0.9416
+        },
+        {
+          "text": "Part 1",
+          "confidence": 0.9911
+        },
+        {
+          "text": "tradovate",
+          "confidence": 1.0
+        },
+        {
+          "text": "PLATFORM",
+          "confidence": 0.9966
+        },
+        {
+          "text": "TRADING",
+          "confidence": 0.9999
+        },
+        {
+          "text": "PROP TRADING",
+          "confidence": 0.9967
+        },
+        {
+          "text": "PRICING",
+          "confidence": 0.9995
+        },
+        {
+          "text": "KNOWLEDGE",
+          "confidence": 0.9949
+        },
+        {
+          "text": "MARKET REPLAY AT",
+          "confidence": 0.9836
+        },
+        {
+          "text": "YOUR OWN SPEED",
+          "confidence": 0.9997
+        },
+        {
+          "text": "Modern Futures Platform",
+          "confidence": 1.0
+        }
+      ]
+    },
+    {
+      "seconds": 1114.1,
+      "frame": "31-1114.10s.jpg",
+      "lines": [
+        {
+          "text": "Easiest Way To Start Day",
+          "confidence": 0.999
+        },
+        {
+          "text": "Trading From Scratch (Exactly",
+          "confidence": 0.9985
+        },
+        {
+          "text": "What I Did)",
+          "confidence": 0.97
+        },
+        {
+          "text": "Part 1",
+          "confidence": 0.9884
+        },
+        {
+          "text": "T7 TrodingView",
+          "confidence": 0.9153
+        },
+        {
+          "text": "Seech (Clol-a)",
+          "confidence": 0.7028
+        },
+        {
+          "text": "Products",
+          "confidence": 0.9856
+        },
+        {
+          "text": "Markets",
+          "confidence": 0.9559
+        },
+        {
+          "text": "Market summary>",
+          "confidence": 0.9807
+        },
+        {
+          "text": "7,525.50",
+          "confidence": 0.7509
+        },
+        {
+          "text": "500",
+          "confidence": 0.9999
+        },
+        {
+          "text": "58P 500 ",
+          "confidence": 0.8579
+        },
+        {
+          "text": "7,509.66=-0.48%",
+          "confidence": 0.9084
+        },
+        {
+          "text": "Major Indices",
+          "confidence": 0.9959
+        },
+        {
+          "text": " 100°",
+          "confidence": 0.8238
+        },
+        {
+          "text": "29,899.83 00",
+          "confidence": 0.7855
+        },
+        {
+          "text": "=1.428",
+          "confidence": 0.8533
+        },
+        {
+          "text": "7,525.79",
+          "confidence": 0.8512
+        },
+        {
+          "text": "50.06",
+          "confidence": 0.7129
+        },
+        {
+          "text": "64,905.87m",
+          "confidence": 0.842
+        },
+        {
+          "text": "-0.258",
+          "confidence": 0.9422
+        },
+        {
+          "text": "4,145.3730vomr",
+          "confidence": 0.8443
+        },
+        {
+          "text": "-0.178",
+          "confidence": 0.7656
+        },
+        {
+          "text": "10,491.39vonr",
+          "confidence": 0.8179
+        },
+        {
+          "text": "+0.24",
+          "confidence": 0.7262
+        },
+        {
+          "text": "25,184.8908",
+          "confidence": 0.8546
+        },
+        {
+          "text": "8,173.11×0",
+          "confidence": 0.8013
+        },
+        {
+          "text": "1100",
+          "confidence": 0.8367
+        },
+        {
+          "text": "m.20",
+          "confidence": 0.8042
+        },
+        {
+          "text": "2.531mm",
+          "confidence": 0.7041
+        },
+        {
+          "text": "US Dollar idex 0",
+          "confidence": 0.8298
+        },
+        {
+          "text": "0.258",
+          "confidence": 0.7652
+        },
+        {
+          "text": "4.493%",
+          "confidence": 0.775
+        },
+        {
+          "text": "us 10 ywar yleld Fi",
+          "confidence": 0.8254
+        }
+      ]
+    },
+    {
+      "seconds": 1150.03,
+      "frame": "32-1150.03s.jpg",
+      "lines": [
+        {
+          "text": "Easiest Way To Start Day",
+          "confidence": 0.9927
+        },
+        {
+          "text": "Trading From Scratch (Exactly",
+          "confidence": 0.9999
+        },
+        {
+          "text": "What I Did)",
+          "confidence": 0.9699
+        },
+        {
+          "text": "Part 1",
+          "confidence": 0.9893
+        },
+        {
+          "text": "T7 TrodingView",
+          "confidence": 0.8957
+        },
+        {
+          "text": "Search (Cot-4)",
+          "confidence": 0.7336
+        },
+        {
+          "text": "Markets",
+          "confidence": 0.9539
+        },
+        {
+          "text": "Brokers",
+          "confidence": 0.973
+        },
+        {
+          "text": "Market summary>",
+          "confidence": 0.9987
+        },
+        {
+          "text": "1,307.",
+          "confidence": 0.7015
+        },
+        {
+          "text": "500",
+          "confidence": 0.9999
+        },
+        {
+          "text": "50P 500 ",
+          "confidence": 0.8322
+        },
+        {
+          "text": "7,510.87=-0.50%",
+          "confidence": 0.9625
+        },
+        {
+          "text": "Major Indices",
+          "confidence": 0.9773
+        },
+        {
+          "text": "29,868.04ins",
+          "confidence": 0.8633
+        },
+        {
+          "text": "+1.3m8",
+          "confidence": 0.7151
+        },
+        {
+          "text": "2.0",
+          "confidence": 0.8011
+        },
+        {
+          "text": "7,5:5",
+          "confidence": 0.7609
+        },
+        {
+          "text": "64,995.87.m",
+          "confidence": 0.7847
+        },
+        {
+          "text": "-0.238",
+          "confidence": 0.8915
+        },
+        {
+          "text": "W- Options",
+          "confidence": 0.7644
+        },
+        {
+          "text": "4,145.3730+oe",
+          "confidence": 0.7884
+        },
+        {
+          "text": "10,491.39vont",
+          "confidence": 0.827
+        },
+        {
+          "text": "0.1%",
+          "confidence": 0.7041
+        },
+        {
+          "text": "Featurns",
+          "confidence": 0.8754
+        },
+        {
+          "text": "25,184.8958",
+          "confidence": 0.9175
+        },
+        {
+          "text": "What's new",
+          "confidence": 0.921
+        },
+        {
+          "text": "Market data",
+          "confidence": 0.9289
+        },
+        {
+          "text": "8,173.11900",
+          "confidence": 0.8017
+        },
+        {
+          "text": "Us Dollar Index [",
+          "confidence": 0.8482
+        },
+        {
+          "text": "us 10 year yeld a0",
+          "confidence": 0.8377
+        },
+        {
+          "text": "2.53Tmm",
+          "confidence": 0.7422
+        },
+        {
+          "text": "99.165m0",
+          "confidence": 0.7892
+        },
+        {
+          "text": "0.158",
+          "confidence": 0.8723
+        },
+        {
+          "text": "4.493%",
+          "confidence": 0.9375
+        },
+        {
+          "text": "-1.30",
+          "confidence": 0.7672
+        }
+      ]
+    },
+    {
+      "seconds": 1185.97,
+      "frame": "33-1185.97s.jpg",
+      "lines": [
+        {
+          "text": "Easiest Way To Start Day",
+          "confidence": 0.9969
+        },
+        {
+          "text": "Trading From Scratch (Exactly",
+          "confidence": 0.9997
+        },
+        {
+          "text": "What I Did)",
+          "confidence": 0.9352
+        },
+        {
+          "text": "Part 1",
+          "confidence": 0.9897
+        },
+        {
+          "text": "17 TradingView",
+          "confidence": 0.938
+        },
+        {
+          "text": "Sewch (Ctt+4)",
+          "confidence": 0.7685
+        },
+        {
+          "text": "Products",
+          "confidence": 0.963
+        },
+        {
+          "text": "Markets",
+          "confidence": 0.9369
+        },
+        {
+          "text": "Settings",
+          "confidence": 0.9916
+        },
+        {
+          "text": "Picture and username",
+          "confidence": 0.9916
+        },
+        {
+          "text": "29.92.00",
+          "confidence": 0.8031
+        },
+        {
+          "text": "1,50F.15",
+          "confidence": 0.7192
+        },
+        {
+          "text": "1,527.35",
+          "confidence": 0.8835
+        },
+        {
+          "text": "30.%",
+          "confidence": 0.8014
+        },
+        {
+          "text": "50.5962",
+          "confidence": 0.7269
+        },
+        {
+          "text": "Soclal and website links ",
+          "confidence": 0.9693
+        }
+      ]
+    },
+    {
+      "seconds": 1221.91,
+      "frame": "34-1221.91s.jpg",
+      "lines": [
+        {
+          "text": "Easiest Way To Start Day",
+          "confidence": 0.9945
+        },
+        {
+          "text": "Trading From Scratch (Exactly",
+          "confidence": 0.9997
+        },
+        {
+          "text": "What I Did)",
+          "confidence": 0.9314
+        },
+        {
+          "text": "Part 1",
+          "confidence": 0.9301
+        },
+        {
+          "text": "又",
+          "confidence": 0.8148
+        }
+      ]
+    },
+    {
+      "seconds": 1257.85,
+      "frame": "35-1257.85s.jpg",
+      "lines": [
+        {
+          "text": "Easiest Way To Start Day",
+          "confidence": 0.9941
+        },
+        {
+          "text": "Trading From Scratch (Exactly",
+          "confidence": 0.9907
+        },
+        {
+          "text": "What I Did)",
+          "confidence": 0.9478
+        },
+        {
+          "text": "Part 1",
+          "confidence": 0.9819
+        },
+        {
+          "text": "THE BASICS",
+          "confidence": 0.9996
+        },
+        {
+          "text": "One candle = one time period.",
+          "confidence": 0.9983
+        },
+        {
+          "text": "Every candle tells you four things: where price opened, where it closed, the",
+          "confidence": 0.9996
+        },
+        {
+          "text": "highest it went, and the lowest it went, during that period.",
+          "confidence": 0.985
+        },
+        {
+          "text": "Bullish",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Bearish",
+          "confidence": 1.0
+        }
+      ]
+    }
+  ]
+}

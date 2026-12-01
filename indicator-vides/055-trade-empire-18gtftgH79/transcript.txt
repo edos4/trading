@@ -1,0 +1,185 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0005.68] If you've ever used the RSI, one of these two things has happened to you, probably both.
+[0005.68–0006.96] Look at this chart.
+[0006.96–0010.72] The RSI keeps moving inside the 30 to 70 range.
+[0010.72–0016.32] It never drops below 30 to give you a long, and it never climbs above 70 to give you a short.
+[0016.32–0019.28] So you wait, and the signal never comes.
+[0019.28–0021.36] And this isn't a sideways market.
+[0021.36–0025.28] Price is trending the whole time, and the move leaves you behind.
+[0025.28–0026.56] Why does this happen?
+[0026.56–0027.92] Now look at this one.
+[0027.92–0034.24] The RSI is under 30. Then this strong green candle appears and pushes it back above 30.
+[0034.24–0038.80] That's exactly the buy signal you were taught, so you buy. A few candles later,
+[0038.80–0044.00] price turns and hits your stop loss, then keeps falling. You didn't break a single rule and
+[0044.00–0050.56] you still lost. So what did you miss? One costs you the entire move, the other costs you money,
+[0050.56–0055.20] and both of them cost you something worse, which is trust. After enough of these,
+[0055.20–0059.84] you stop believing any signal it gives you, and that's usually when traders decide the indicator
+[0059.84–0065.76] is lagging or that it just doesn't work. But the RSI is not broken. Both of those charts had the
+[0065.76–0070.72] same answer, and it was on your screen the whole time. In this video, I'll show you what it was
+[0070.72–0075.36] and how one RSI trading strategy turns both of those mistakes into your entries.
+[0075.36–0080.08] Let's start with that losing trade, because once you see why it failed, the other problem
+[0080.08–0086.56] make sense too. Here it is again on a 15 minute chart. Before we go any further, one setting.
+[0086.56–0091.84] That yellow line running through your RSI is a moving average and we won't be using it. So
+[0091.84–0097.44] open your RSI indicator settings and uncheck RSI based MA. Everything else stays on the
+[0097.44–0102.96] defaults. Back to the chart. Here's that failed trade from the entry all the way to the stop
+[0102.96–0107.60] loss. Now I'm going to hide everything after the entry and go back to that candle.
+[0107.60–0110.14] And here it is.
+[0110.14–0112.50] This green candle is where you went long.
+[0112.50–0116.30] This is all you could see at that moment, and on this chart alone, it still looks like
+[0116.30–0117.58] a good trade.
+[0117.58–0121.78] Now zoom out and look at what was sitting behind that trade the whole time.
+[0121.78–0126.38] It's a downtrend, making lower highs and lower lows all the way down.
+[0126.38–0129.86] Buying against a trend like this is like trying to catch a falling knife.
+[0129.86–0134.30] And that's why I don't recommend or take trades against the trend.
+[0134.30–0135.30] Why not?
+[0135.30–0139.00] Because in a downtrend, sellers win almost every swing.
+[0139.00–0143.70] The RSI can drop under 30 again and again, and it doesn't mean they're done.
+[0143.70–0146.96] Every bounce you buy is just a place for them to sell again.
+[0146.96–0151.58] At this point, you could say, fine, but every downtrend ends somewhere, and this could
+[0151.58–0152.74] have been the bottom.
+[0152.74–0154.58] How was I supposed to know it wasn't?
+[0154.58–0157.40] That's a fair question, and there's a clear answer.
+[0157.40–0159.42] You check the bigger timeframes.
+[0159.42–0163.46] If they're showing the same buy signal as the 15 minute, that bottom had a real
+[0163.46–0164.46] chance.
+[0164.46–0167.26] or not, you were buying against the bigger picture.
+[0167.26–0169.26] So, stay on that entry candle,
+[0169.26–0171.70] go up to the time frame menu at the top of the chart
+[0171.70–0173.30] and switch to one hour.
+[0173.30–0175.54] The RSI here is doing the same thing,
+[0175.54–0177.06] crossing back above 30,
+[0177.06–0179.30] so it looks like the same buy signal.
+[0179.30–0181.06] Now switch to the four hour.
+[0181.06–0184.26] Here, the RSI has been falling all the way from 70
+[0184.26–0187.54] and it's sitting at 41, still well above 30.
+[0187.54–0190.22] On the bigger time frame, sellers are in control
+[0190.22–0192.10] and they still have plenty of strength left
+[0192.10–0193.46] to push price lower.
+[0193.46–0196.66] Look at price too, it's still making lower lows.
+[0196.66–0198.78] When the bigger time frame is below 50,
+[0198.78–0201.34] sellers are in control of the bigger picture
+[0201.34–0203.14] and that's the side you trade on.
+[0203.14–0205.06] You went long on the small time frames
+[0205.06–0207.54] while the big one was falling the whole time.
+[0207.54–0209.38] That's the real reason it failed.
+[0209.38–0211.82] So what do you do in a downtrend like this?
+[0211.82–0213.60] Sit out and watch it fall?
+[0213.60–0215.86] Remember the first chart from the start of this video
+[0215.86–0218.26] where the RSI never gave you a signal?
+[0218.26–0220.90] Look closer, it's this same chart.
+[0220.90–0223.74] So on this same chart, two things went wrong.
+[0223.74–0225.50] First, price kept falling
+[0225.50–0228.38] and you never got a signal to sell or buy.
+[0228.38–0230.42] Then when a signal finally came,
+[0230.42–0232.94] it told you to buy while price was still falling
+[0232.94–0234.14] and you lost.
+[0234.14–0236.98] Let's find out why that happens and how to fix it.
+[0236.98–0238.46] Now I'll take the trend line tool
+[0238.46–0240.22] and connect these lower highs.
+[0240.22–0242.66] Watch what happens every time price rallies back
+[0242.66–0243.62] to that line.
+[0243.62–0245.70] It gets pushed straight back down.
+[0245.70–0248.20] Here, here and here.
+[0248.20–0250.66] And look at the RSI at those same points.
+[0250.66–0253.76] Each time, it climbs to somewhere between 50 and 60
+[0253.76–0255.22] and turns back down.
+[0255.22–0257.16] It never gets near 70.
+[0257.16–0258.80] That's why you never got in.
+[0258.80–0261.96] You were waiting for a number a downtrend doesn't give.
+[0261.96–0263.24] So here's the fix.
+[0263.24–0265.56] Stop waiting for 70 and trade the zone
+[0265.56–0267.50] where the RSI keeps turning.
+[0267.50–0269.92] Every time price pulls back up in a downtrend,
+[0269.92–0271.64] two things happen at once.
+[0271.64–0273.64] Price gets rejected at the trend line
+[0273.64–0276.32] and the RSI gets rejected in that zone.
+[0276.32–0279.48] That's the RSI trading strategy I actually use
+[0279.48–0282.02] And that's why I call it the double rejection.
+[0282.02–0284.34] Now let's see what happens if you short every pullback
+[0284.34–0286.70] on this chart instead of taking that long.
+[0286.70–0287.88] Look at the first one.
+[0287.88–0290.74] Price gets rejected at the trend line, so you go short.
+[0290.74–0292.66] Your stop goes just above the high,
+[0292.66–0294.90] your target is one and a half times your risk,
+[0294.90–0296.14] and price hits it.
+[0296.14–0297.62] You're probably wondering how I knew
+[0297.62–0299.02] to go short right there.
+[0299.02–0300.66] I'll walk you through the rules in a minute.
+[0300.66–0302.54] For now, look at the next one.
+[0302.54–0303.78] It works the same way.
+[0303.78–0306.42] You go short on this red candle, same target,
+[0306.42–0307.38] and it hits.
+[0307.38–0309.66] but look how far this one kept going.
+[0309.66–0311.86] Stretch the tool down and it runs all the way
+[0311.86–0313.90] to six times the risk.
+[0313.90–0315.82] I still take my profit at one and a half,
+[0315.82–0318.14] but this trade could have run to six.
+[0318.14–0320.46] That's the benefit of trading with the trend.
+[0320.46–0321.58] And now look here.
+[0321.58–0323.54] This is the long trade that failed.
+[0323.54–0325.02] What if you'd known this strategy,
+[0325.02–0326.02] skipped that long,
+[0326.02–0328.38] and waited for the next pullback instead?
+[0328.38–0330.50] The short here hits one and a half times the risk
+[0330.50–0333.26] as well and keeps running to about two and a half.
+[0333.26–0335.14] Three shorts on the same chart,
+[0335.14–0336.14] all with the trend
+[0336.14–0338.82] and the only trade you took was the one against it.
+[0338.82–0341.66] Before I show you the exact rules for these entries,
+[0341.66–0345.22] if this is making sense, hit subscribe and drop a like.
+[0345.22–0347.16] This strategy has four rules,
+[0347.16–0349.66] and when all four are there, you go short.
+[0349.66–0353.10] One, price pulls back and touches the trend line.
+[0353.10–0356.78] Two, a red candle shows a clear rejection from it.
+[0356.78–0360.50] Three, the RSI comes up between 50 and 60,
+[0360.50–0363.48] gets rejected and drops back below 50.
+[0363.48–0366.96] And four, the RSI on the one hour and the four hour
+[0366.96–0368.40] is below 50.
+[0368.40–0369.80] It doesn't need to cross there,
+[0369.80–0371.48] it just needs to be below it.
+[0371.48–0373.44] Let's go back to the first pullback,
+[0373.44–0377.12] right to the entry candle and hide everything after it.
+[0377.12–0380.62] Now look here, price rallies up and touches the trend line.
+[0380.62–0381.72] That's rule one.
+[0381.72–0384.00] This large red candle opens at the line
+[0384.00–0386.66] and closes straight back down, well below it.
+[0386.66–0387.80] That's rule two.
+[0387.80–0390.16] A red candle with a long upper wick at the line
+[0390.16–0391.56] counts the same way.
+[0391.56–0397.20] Down on the RSI, it climbed between 50 and 60, turned down, and on this candle it's back
+[0397.20–0398.20] below 50.
+[0398.20–0399.80] That's rule 3.
+[0399.80–0401.20] But why 50?
+[0401.20–0403.24] Why is that the line that matters?
+[0403.24–0406.36] Because 50 is the line between buyers and sellers.
+[0406.36–0410.20] Above it, buyers have been pushing harder over the last few candles.
+[0410.20–0411.84] Below it, sellers have.
+[0411.84–0416.40] So when the RSI drops back under 50, sellers are in control again and the downtrend
+[0416.40–0417.68] can continue.
+[0417.68–0423.22] Now switch to the 1 hour, and the RSI here is below 50, and it's the same on the 4 hour.
+[0423.22–0424.22] That's rule 4.
+[0424.22–0426.66] All 4 are there, so that's the entry.
+[0426.66–0429.90] The stop goes just above the high of that rejection candle.
+[0429.90–0434.42] If price trades back above it, buyers weren't done, and the reason for the trade is gone.
+[0434.42–0437.32] I take profit at 1.5 times my risk.
+[0437.32–0440.78] Some traders hold for 2 or 3 times that, and that's your call.
+[0440.78–0443.02] Two things make this setup invalid.
+[0443.02–0446.98] If a candle closes above the trend line, buyers have broken it, and the downtrend
+[0446.98–0452.42] may be ending. And if the RSI closes above 60, that's not a normal rally in a downtrend
+[0452.42–0457.70] anymore. Buyers are getting stronger, so you skip it. A wick above the line is fine. That's
+[0457.70–0463.22] the rejection we want. It's the close that matters. That's the whole setup in a downtrend.
+[0463.22–0466.26] In an uptrend, it's the same four rules just flipped.
+[0466.82–0472.58] 1. The trend line connects the higher lows under price and price pulls back down to touch it.
+[0472.58–0478.02] Two, a green candle shows a clear rejection from it, a long lower wick or a large green
+[0478.02–0479.94] candle straight off the line.
+[0479.94–0486.56] Three, the RSI pulls back between 40 and 50, turns up and climbs back above 50.
+[0486.56–0491.50] And four, the RSI on the 1 hour and the 4 hour is above 50.
+[0491.50–0496.14] In an uptrend, buyers are strong, so the RSI rarely drops to 30.
+[0496.14–0499.30] The pullback stops between 40 and 50 instead.
+[0499.30–0503.58] Your stop goes just below the low of that rejection candle and the target is still one
+[0503.58–0505.46] and a half times your risk.
+[0505.46–0510.82] It's invalid if a candle closes below the trend line or the RSI closes below 40.
+[0510.82–0516.78] One last thing, not every setup will work and even good ones lose, sometimes.
+[0516.78–0521.02] Before you use this with real money, go back through your own charts and test it.
+[0521.02–0525.10] This isn't financial advice, it's how I trade and what you do with it is up
+[0525.10–0525.60] to you.

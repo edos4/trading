@@ -1,0 +1,24 @@
+{
+  "index": 305,
+  "creator": "Profit Pro",
+  "url": "https://www.facebook.com/share/r/18xD6fM7oc/",
+  "group": "9:10 AM (18)",
+  "directory": "305-profit-pro-18xD6fM7oc",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:15:46.325571+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 805138,
+    "sha256": "03a9ad80915b1f42d5d3031525ae0e464fd7c6c023a8f6fbd2610a9ffdd81835",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:15:49.667399+00:00"
+  },
+  "title": "10K views · 1.4K reactions | Try this strategy on TradingView! #trading #tradingview #tradesetup | Profit Pro",
+  "video_id": "1135891722450271",
+  "duration": 12.9,
+  "resolved_url": "https://m.facebook.com/watch/?v=1135891722450271&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.317842+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

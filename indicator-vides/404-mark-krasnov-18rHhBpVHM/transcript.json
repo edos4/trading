@@ -1,0 +1,115 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:32:41.528706+00:00",
+  "language": "en",
+  "language_probability": 0.9955436587333679,
+  "duration": 48.128,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.44,
+      "text": "Traders, if you add this indicator to TradingView it will automatically plot",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.079
+    },
+    {
+      "start": 3.44,
+      "end": 8.24,
+      "text": "break of structure, change of character, fair value gaps and order blocks on your chart.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.079
+    },
+    {
+      "start": 8.24,
+      "end": 11.12,
+      "text": "Open TradingView and simply click on the indicators option.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.079
+    },
+    {
+      "start": 11.12,
+      "end": 13.12,
+      "text": "Then search for smart money concepts.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.079
+    },
+    {
+      "start": 13.12,
+      "end": 15.92,
+      "text": "Below you'll see smart money concepts by Luxalgo.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.079
+    },
+    {
+      "start": 15.92,
+      "end": 19.28,
+      "text": "If you use click on it, the indicator will now appear on the left side.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.079
+    },
+    {
+      "start": 19.28,
+      "end": 21.84,
+      "text": "Click on its settings and you'll see settings like these.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.079
+    },
+    {
+      "start": 21.84,
+      "end": 24.08,
+      "text": "First, I share my daily trading setups on X,",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.079
+    },
+    {
+      "start": 24.08,
+      "end": 26.96,
+      "text": "set the mode to present and turn on the confluence filter.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.079
+    },
+    {
+      "start": 26.96,
+      "end": 29.76,
+      "text": "Then scroll down a little and turn on show swing points.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.079
+    },
+    {
+      "start": 29.76,
+      "end": 36.26,
+      "text": "Next, enable internal order blocks and set them to 3% and enable swing order blocks and set them to 2%.",
+      "avg_logprob": -0.219,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 36.26,
+      "end": 42.26,
+      "text": "Then scroll down further, turn on the fair value gap filter and set extended fair value gap to 20%.",
+      "avg_logprob": -0.219,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 42.26,
+      "end": 46.26,
+      "text": "Finally, turn on the daily, weekly, premium and discounted zone options.",
+      "avg_logprob": -0.219,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 46.26,
+      "end": 47.26,
+      "text": "That's it traders!",
+      "avg_logprob": -0.219,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 47.26,
+      "end": 48.26,
+      "text": "Now your chart will...",
+      "avg_logprob": -0.219,
+      "no_speech_prob": 0.018
+    }
+  ]
+}

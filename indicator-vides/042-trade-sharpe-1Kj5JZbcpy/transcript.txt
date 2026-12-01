@@ -1,0 +1,248 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0005.36] In this video, I'll reveal a powerful liquidity strategy that's able to generate $500 per day in
+[0005.36–0009.68] profits. The best part? You don't need a large starting capital for this to work. And it's the
+[0009.68–0014.48] exact strategy used by professional traders, yet I'm breaking it down so simple that anyone,
+[0014.48–0019.12] even total beginners, can follow. So if you want to learn the strategy that professional traders
+[0019.12–0025.44] actually use, this is it. Now let's dive in. So the strategy revolves around one key concept,
+[0025.44–0030.48] liquidity. But what exactly is liquidity? In simple terms, they are areas where pending
+[0030.48–0034.40] orders are placed in the market. Let's break this down with a practical example.
+[0034.40–0038.64] Imagine you're looking at a chart and decided to place a buy order at a certain price level.
+[0038.64–0042.88] What you're actually doing here is providing liquidity to the market at that price level.
+[0042.88–0047.52] You're basically telling the market, hey, I'm willing to buy at this exact price. The same
+[0047.52–0051.60] principle applies when you place a sell order. You're basically telling the market, hey,
+[0051.60–0055.84] I'm willing to sell at this exact price, which also creates liquidity at that level.
+[0055.84–0059.12] In most markets, liquidity is present at every price level,
+[0059.12–0063.04] because millions of traders are constantly placing orders at different prices.
+[0063.04–0067.12] These could be retail traders, big banks, or financial institutions.
+[0067.12–0070.80] So at any price point, there's always a market participant willing to buy,
+[0070.80–0073.28] and there's always a market participant willing to sell.
+[0073.28–0077.20] That's the whole concept of liquidity, and it's what makes the markets move every day.
+[0077.20–0081.12] However, there are certain price levels where there's more liquidity than others.
+[0081.12–0085.68] For example, let's say there's a support level on a chart where price is bounced off twice.
+[0085.68–0089.52] As price approaches that level again, what do you think most traders will do when they see
+[0089.52–0094.64] this setup? They'll expect another bounce, so they'll enter a long position right at the support
+[0094.64–0098.40] and place their stop loss just below it. If they're more cautious, they might place it
+[0098.40–0103.12] further down to avoid getting stopped out easily. Now, you've probably experienced this before.
+[0103.12–0107.52] Instead of bouncing, price wicks through the support just enough to trigger the stop loss,
+[0107.52–0109.52] only for it to reverse and come back higher.
+[0109.52–0111.76] You're then left wondering why the setup failed.
+[0111.76–0115.84] The reason this happens is because professional traders, the ones with a lot of capital,
+[0115.84–0118.96] intentionally target the resting liquidity below that support.
+[0118.96–0122.24] They know that a lot of retail traders are watching the same pattern
+[0122.24–0124.72] and are placing stop losses in the same zone.
+[0124.72–0127.28] This creates a lot of liquidity in that area.
+[0127.28–0129.12] So by taking those stop losses out,
+[0129.12–0132.48] they absorb the liquidity needed to fill their own long positions.
+[0132.48–0136.24] That's why you often see price wicking through a T-level before reversing.
+[0136.24–0140.64] And so, I'm going to teach you how to be in the 1% of traders who takes advantage of this,
+[0140.64–0143.60] so you don't end up like the 99% who gets stopped out.
+[0143.60–0147.20] And just so you know, this strategy works best on lower timeframes,
+[0147.20–0150.56] like the 5-15 minute chart, and it can be used on any asset,
+[0150.56–0152.88] whether it's 4x, crypto, or stocks.
+[0152.88–0153.76] Let's begin.
+[0153.76–0157.36] So first, to simplify everything, I'm going to break down the strategy into
+[0157.36–0159.12] four simple steps that you can follow.
+[0159.12–0161.92] Keep in mind that all of these steps are connected to one another,
+[0161.92–0164.96] meaning if you skip any of them, you can't proceed to the next one.
+[0164.96–0166.08] So let's begin.
+[0166.08–0170.72] Step one is identifying something called a break of structure in price. To do this,
+[0170.72–0175.60] we first need to understand how trends actually form. So we all know there are two types of trends
+[0175.60–0180.24] in the market, uptrends and downtrends. Let's take an uptrend for example. During an uptrend,
+[0180.24–0184.96] the markets rarely move straight up. Instead, it moves in a structured way, forming what's
+[0184.96–0188.88] called higher highs and higher lows. On the flip side, during a downtrend,
+[0188.88–0192.64] the structure you'll find is price forming lower highs and lower lows.
+[0192.64–0198.16] Now, in an uptrend structure, whenever the previous high gets broken and price forms a new higher high,
+[0198.16–0201.76] that's what we call a break of structure. Similarly, in a downtrend,
+[0201.76–0206.64] whenever the previous low gets broken and price forms a new lower low, that's also called a break
+[0206.64–0210.64] of structure. Now that you have an idea of what a break of structure is, let's look at a real
+[0210.64–0215.92] chart example. In this chart, we can see that price is forming higher highs and higher lows,
+[0215.92–0220.40] indicating an uptrend. To find the break of structure, we simply look at the moment price
+[0220.40–0224.72] broke above the previous highs and formed higher highs, which is right here.
+[0224.72–0226.80] So this becomes our break of structure.
+[0226.80–0230.60] Now, it's important that you wait for a candle to actually close above the previous
+[0230.60–0233.04] highs for its account as a break of structure.
+[0233.04–0235.00] So wicks alone don't count.
+[0235.00–0239.04] Once a break of structure is identified, we can move on to step two, which is identifying
+[0239.04–0240.92] a supply or demand zone.
+[0240.92–0244.68] These are areas where large buy or sell orders were placed in the market, causing
+[0244.68–0246.20] a sharp move in price.
+[0246.20–0250.16] The easiest way to find these zones is to first spot a break of structure, then
+[0250.16–0254.54] Look at the starting point before the sharp price move which led to that break of structure.
+[0254.54–0258.16] The area right before the sharp move upwards is called a demand zone.
+[0258.16–0262.56] Similarly, in a downtrend, the area right before the sharp drop that led to that break
+[0262.56–0264.92] of structure is called a supply zone.
+[0264.92–0269.36] Returning to our original example, since we've already identified a break of structure,
+[0269.36–0271.28] finding the demand zone becomes easier.
+[0271.28–0275.04] We look at the area right before the sharp move that led to that break of structure.
+[0275.04–0278.40] In this case, price begin its sharp move upwards at this point.
+[0278.40–0282.68] To mark the demand zone, highlight the last candle right before that sharp move.
+[0282.68–0286.60] Use the rectangle tool to draw a zone from the candle's low to its high.
+[0286.60–0288.96] This marked area becomes our demand zone.
+[0288.96–0292.68] Now that we've identified a demand zone, we move on to step three, which is finding
+[0292.68–0296.92] a liquidity level, and this is the most important step in the entire strategy.
+[0296.92–0302.20] To put it simply, liquidity levels are areas where a lot of stop-loss orders are placed.
+[0302.20–0307.40] Examples of liquidity levels are double bottoms, triple bottoms, or even multiple rejections
+[0307.40–0308.62] from the same level.
+[0308.62–0312.92] The point is, when a level looks too obvious for a bounce, a lot of traders enter long
+[0312.92–0316.36] positions there and usually place their stop losses just below it.
+[0316.36–0320.30] This causes a build up of liquidity under that level, which becomes a target for stop
+[0320.30–0321.30] hunts.
+[0321.30–0324.44] So, what we're trying to find is any type of liquidity level that's located above
+[0324.44–0325.52] our demand zone.
+[0325.52–0329.34] What usually happens is that price will break below that level, sweeps the liquidity
+[0329.34–0332.10] below it, and then bounces off our demand zone.
+[0332.10–0334.58] This bounce becomes our long opportunity.
+[0334.58–0337.02] The same logic applies in a bearish structure.
+[0337.02–0341.12] What we're looking for is a liquidity level that's located below our supply zone.
+[0341.12–0345.48] What usually happens is that price will break above that level, sweeps the liquidity above
+[0345.48–0347.84] it, and then rejects off the supply zone.
+[0347.84–0350.56] And that rejection becomes our short opportunity.
+[0350.56–0352.44] Now back to our original example.
+[0352.44–0355.98] Since we've already marked our demand zone, the next step is to find a liquidity level
+[0355.98–0357.08] sitting above it.
+[0357.08–0361.24] And here, we can see that price formed a double bottom, rejecting the same level
+[0361.24–0364.64] twice which creates a pool of liquidity below that level.
+[0364.64–0368.68] Once a liquidity level is identified, we move on to the final step, which is entering
+[0368.68–0370.00] the trade.
+[0370.00–0372.00] Entering the trade with this strategy is simple.
+[0372.00–0374.96] We place a limit buy order on top of the demand zone.
+[0374.96–0379.28] Place a stop loss slightly below the zone, and set a take profit at two times your stop
+[0379.28–0380.40] loss distance.
+[0380.40–0383.92] Or if you want to be more aggressive, you can target the previous highs as your
+[0383.92–0384.92] take profit.
+[0384.92–0388.64] Now, a limit order means you're not entering the trade at the current price.
+[0388.64–0392.32] Instead, you're entering at your desired entry price, along with your stop loss
+[0392.32–0393.88] and take profit targets.
+[0393.88–0397.56] This way, you don't have to sit in front of your charts all day waiting for the entry.
+[0397.56–0399.94] Simply set a limit order and let the price move.
+[0399.94–0404.48] In this example, price actually broke below the liquidity level, wicks into our entry,
+[0404.48–0407.36] and then reverses back up, hitting our take profit target.
+[0407.36–0411.64] Now, this strategy might seem hard at first, as many conditions need to come together
+[0411.64–0412.64] for it to work.
+[0412.64–0416.44] But it's really just about spotting a few key rules, a liquidity level formed
+[0416.44–0418.40] near a supply or demand zone.
+[0418.40–0421.12] It's no different than trying to spot a regular chart pattern.
+[0421.12–0425.76] For example, in a triangle pattern, you're not trying to find this exact price movement
+[0425.76–0428.28] because price don't move like this in a real chart.
+[0428.28–0431.92] Instead, you're focusing on the rules that make up the pattern, which in this case are
+[0431.92–0433.64] the converging trend lines.
+[0433.64–0435.64] It's the same with our liquidity strategy.
+[0435.64–0438.20] Don't try to find this exact price movement on a chart.
+[0438.20–0442.00] Instead, focus on the key rules that make up the pattern, a liquidity level that
+[0442.00–0444.24] formed mere a supply or demand zone.
+[0444.24–0447.64] That's why it's important to understand these rules and not just memorizing the
+[0447.64–0448.64] price sequence.
+[0448.64–0451.16] Now let's look at another example.
+[0451.16–0454.16] So again, the first step is to find a break of structure.
+[0454.16–0455.92] Looking at this overall charge,
+[0455.92–0458.16] we can see that price is forming lower highs
+[0458.16–0460.62] and lower lows, showing a clear downtrend.
+[0460.62–0463.00] And right here, we can spot a break of structure
+[0463.00–0464.72] as price broke below this low
+[0464.72–0466.20] and formed a new lower low.
+[0466.20–0468.80] We can also spot another break of structure here
+[0468.80–0470.84] as price broke the previous low.
+[0470.84–0472.94] Once the break of structure is identified,
+[0472.94–0474.52] we can move on to step two,
+[0474.52–0476.96] which is identifying a supply or demand zone.
+[0476.96–0478.36] since this is a downtrend,
+[0478.36–0480.02] we'll be looking for a supply zone.
+[0480.02–0482.88] To do that, we take the most recent break of structure,
+[0482.88–0484.46] then look at the starting point
+[0484.46–0485.84] right before the sharp move down
+[0485.84–0487.50] that led to that break of structure.
+[0487.50–0489.22] In this case, it's right here,
+[0489.22–0490.70] so we mark our supply zone.
+[0490.70–0492.38] Next, we move on to step three,
+[0492.38–0493.82] which is finding a liquidity level
+[0493.82–0495.98] below that supply zone.
+[0495.98–0498.78] Here, we can see multiple wicks rejecting this level,
+[0498.78–0500.56] making it an area of liquidity.
+[0500.56–0502.82] This makes it a target for a liquidity sweep.
+[0502.82–0504.74] So we now have a supply level
+[0504.74–0506.86] with a liquidity level sitting right below it,
+[0506.86–0508.94] making this a valid liquidity pattern.
+[0508.94–0510.74] Now we can move on to step four,
+[0510.74–0512.98] the final step, which is entering the trade.
+[0512.98–0514.42] Since this is a downtrend,
+[0514.42–0515.86] we're looking to short the market,
+[0515.86–0518.18] meaning we make a profit if price goes down.
+[0518.18–0520.26] For the entry, place a limit short order
+[0520.26–0521.90] at the bottom of the supply zone.
+[0521.90–0523.74] Set a stop loss slightly above it
+[0523.74–0526.50] and set a take profit target at the previous lows.
+[0526.50–0528.42] Then simply let the trade run.
+[0528.42–0530.94] In this example, price sweeps the liquidity level,
+[0530.94–0532.70] hits our entry at the supply zone
+[0532.70–0535.14] and then rejects downward toward our take profit.
+[0535.14–0537.74] So this is one of the most powerful strategies you can learn,
+[0537.74–0541.38] and it's the exact same one that helped me earn $500 per day
+[0541.38–0544.68] just by finding this one setup daily on lower timeframes,
+[0544.68–0546.50] like the five or 15 minute chart.
+[0546.50–0548.86] The best part, it works on any asset.
+[0548.86–0552.06] Sometimes I use it on Forex, Crypto, or the stock market.
+[0552.06–0554.18] Now, the liquidity setup I just showed you
+[0554.18–0556.46] is only the basic version of the strategy.
+[0556.46–0558.30] There's also a more advanced setup,
+[0558.30–0560.12] and knowing this can help you even more
+[0560.12–0562.72] if your goal is to achieve $500 per day.
+[0562.72–0564.80] So let's dive into that right now.
+[0564.80–0569.56] The way this setup works is, first, just like in the basic version, we start by identifying
+[0569.56–0570.96] a break of structure.
+[0570.96–0575.28] This allows us to mark a supply or demand zone by looking at the initial sharp move that
+[0575.28–0576.40] led to the break.
+[0576.40–0579.96] The key difference in this advanced setup lies in the liquidity level.
+[0579.96–0584.40] Instead of being a typical rejection pattern, like a double bottom, or triple bottom, the
+[0584.40–0589.16] liquidity is formed by another demand zone instead, created from a second break of
+[0589.16–0590.16] structure.
+[0590.16–0593.76] However, this second zone must be a minor demand zone, slightly different from the
+[0593.76–0598.72] major zone found below it. So, how do we know whether a supply or demand zone is considered
+[0598.72–0604.24] major or minor? Simple. We look at the break of structure that formed after. If the break came
+[0604.24–0609.76] from a large obvious price swing, it's a major zone. If it came from a small, short-term move,
+[0609.76–0614.16] it's a minor zone. For this strategy, the ideal setup is when we have a minor demand
+[0614.16–0619.20] zone sitting just above a major demand zone. That minor zone becomes our liquidity level,
+[0619.20–0624.16] and we look to enter a long trade once price sweeps the liquidity off that minor zone and
+[0624.16–0627.76] bounces off the major zone right below it. So let's look at an example.
+[0628.48–0633.92] In this chart, we can see that price is forming higher highs and higher lows, clearly in an uptrend.
+[0633.92–0638.48] Right here, we see a break of structure, which means we can draw our demand zone at the
+[0638.48–0642.88] initial move before that break, which is right here. Now if we look closer, we can also
+[0642.88–0647.52] spot another break of structure just above, meaning we can draw another demand zone before
+[0647.52–0651.68] the initial move that led to that break. Since that break came from a small price swing,
+[0651.68–0656.32] we classify the zone as a minor demand zone. Meanwhile, the zone below was formed from a
+[0656.32–0661.04] large price swing, which makes it a major demand zone. So now we have our ideal setup,
+[0661.04–0666.00] a minor demand zone sitting just above a major one, giving us a valid liquidity setup.
+[0666.00–0670.40] For the entry, we place a limit long order at the top of the major demand zone,
+[0670.40–0674.88] a stop loss slightly below it, and a take profit target at the previous highs.
+[0674.88–0680.16] In this case, we can see that price rejected a few times at the minor demand zone before breaking it,
+[0680.16–0682.96] retested the major demand zone which triggers our entry,
+[0682.96–0687.20] and then bouncing up to hit our take profit, a clean and successful trade.
+[0687.20–0689.12] So let's look at another example.
+[0689.12–0692.80] In this chart, we can see that price is forming lower highs and lower lows,
+[0692.80–0694.80] clearly showing a downtrend structure.
+[0694.80–0698.16] There are also multiple break of structures that could be identified,
+[0698.16–0701.20] but we'll focus on the most recent one, which is right here.
+[0701.20–0705.52] From that break, we take the initial move that led to it and draw our supply zone.
+[0705.52–0710.48] Looking closer, we can also spot another break of structure that came from a smaller price swing.
+[0710.48–0714.80] This lets us draw a second supply zone, and since it was formed from a smaller move,
+[0714.80–0719.76] we classify it as a minor supply zone. In contrast, the zone above was formed from
+[0719.76–0723.68] a larger price swing, which makes it a major supply zone. At this point,
+[0723.68–0727.76] we now have a minor supply zone sitting just below a major supply zone,
+[0727.76–0729.92] giving us a valid liquidity setup.
+[0729.92–0734.72] So for the entry, we place a limit sell order at the bottom of the major supply zone,
+[0734.72–0739.28] set a stop loss slightly above, and target the previous lows for take profit.
+[0739.28–0744.56] As we let the price play out, we can see that it showed rejection towards this minor supply zone,
+[0744.56–0747.28] further confirming that this is a strong liquidity level,
+[0747.28–0750.72] breaks through at sweeping the liquidity, hits our entry at the major zone,
+[0750.72–0754.48] and then drops toward our take profit, another clean and profitable trade.
+[0754.48–0759.92] And that was a full tutorial on the liquidity strategy that helped me make $500 per day.
+[0759.92–0763.92] Now, if you're serious about trading this strategy, you'll need a reliable platform that
+[0763.92–0768.32] can execute these trades fast and accurately. That's why I'm partnering with Blowfin,
+[0768.32–0771.28] the official crypto exchange partner for this channel. Right now,
+[0771.28–0775.36] they're offering an exclusive bonus just for my viewers. Depending on how much you deposit
+[0775.36–0779.92] and trade, you can earn up to $100,000 in futures bonuses when you sign up using my
+[0779.92–0783.76] affiliate link. On this chart, you'll see a full breakdown of the rewards you'll
+[0783.76–0788.56] unlock by trading on their platform. Just by depositing $1,000 and reaching the required
+[0788.56–0794.16] trade volume you can get a reward of $450 in futures bonus. Blowfinn is one of the best crypto
+[0794.16–0799.20] exchanges out there. It's user friendly, offers lightning fast executions, and packed with a wide
+[0799.20–0802.96] range of trading pairs. So if you want to start trading on one of the best crypto
+[0802.96–0806.56] platforms available, click the link below and sign up with Blowfinn.

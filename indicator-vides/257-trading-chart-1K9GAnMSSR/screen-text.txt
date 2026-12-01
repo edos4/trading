@@ -1,0 +1,75 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+TRGLINE HERE
+|
+i
+
+[3.75s frame 01-0003.75s.jpg]
+|
+TRADING
+TRGLINE MERE
+
+[7.49s frame 02-0007.49s.jpg]
+Indicators, Metrics & Strategies
+Favorites
+ty
+TRADING
+“mm. Technicals
+dH] Financials
+Community Scripts
+TRADINGVIEW
+Dud
+
+[11.24s frame 03-0011.24s.jpg]
+1 second
+NANCE
+1897 .76
+5 seconds
+10 seconds
+15 seconds
+0 seconds
+thi
+TRADING
+TRGLINE HERE
+1 minute
+3 minutes
+5 minutes
+|
+15 minutes
+e
+45 minutes
+1 hour
+*
+2 hours
+ALSO
+3 hours
+4 May 23 4 hours
+06:00
+(+
+
+[14.98s frame 04-0014.98s.jpg]
+TRADING
+TRGLINE HERE
+
+[18.73s frame 05-0018.73s.jpg]
+TRADING
+TRGLINE HERE
+
+[22.47s frame 06-0022.47s.jpg]
+TRADING
+TRGLINE HERE
+|
+
+[26.22s frame 07-0026.22s.jpg]
+TRADING
+TRGLINE HERE
+Closed P&L
+42.68
+Qty
+12.066
+Risk/ Reward Ratio
+2.06
+42.68 (2.43
+) 4268, Amount
+1914.96

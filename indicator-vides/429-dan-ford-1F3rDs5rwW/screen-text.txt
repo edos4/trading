@@ -1,0 +1,76 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+—
+This ts th
+OU
+ve béen=
+AS
+
+[1.98s frame 01-0001.98s.jpg]
+This is thi
+OU
+ve béen=
+Qin
+=
+Sx
+
+[3.96s frame 02-0003.96s.jpg]
+ook
+CAV
+€\
+Ke
+Al
+
+[5.94s frame 03-0005.94s.jpg]
+ER
+ook
+CAV
+inG avedigge
+f@
+
+[7.91s frame 04-0007.91s.jpg]
+FULL-BODY POW
+ER
+a
+ST
+RENGTH
+te
+we
+ook BY=
+CAV
+at
+S|
+
+[9.89s frame 05-0009.89s.jpg]
+ER
+RO
+@)\
+NGTH
++ OBL
+3é
+ravedigge
+As
+CS
+
+[11.87s frame 06-0011.87s.jpg]
+RO
+SEN
+TH
++ OBLIQU
+ook
+No
+CS
+
+[13.85s frame 07-0013.85s.jpg]
+FULL-BODY
+RO
+ONAI
+ENGTH
+38
+ook BY=
+A
+“ip hi
+[>
+aa!
+y

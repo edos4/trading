@@ -1,0 +1,9 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0004.30] Este es el mejor algoritmo para saber la dirección del precio en todo momento.
+[0004.80–0008.60] Y con esta configuración sabrás exactamente cuál es el próximo movimiento del precio.
+[0009.00–0012.90] Ten en cuenta que el indicador se basa en estructura swing y estructura interna.
+[0013.00–0017.60] Nuestro objetivo es alinear ambas estructuras para tener un trade de alta probabilidad.
+[0017.60–0019.10] Lo haremos gracias al dashboard.
+[0019.30–0023.60] Y tendremos que esperar que la estructura swing y la interna tengan la misma dirección.
+[0023.70–0027.00] Una vez estén alineadas, tomaremos compras con objetivos al swing high.
+[0027.00–0028.60] Mira la descripción para saber más.

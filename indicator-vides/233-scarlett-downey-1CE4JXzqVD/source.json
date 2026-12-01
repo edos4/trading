@@ -1,0 +1,24 @@
+{
+  "index": 233,
+  "creator": "Scarlett Downey",
+  "url": "https://www.facebook.com/share/r/1CE4JXzqVD/",
+  "group": "9:06 AM (17)",
+  "directory": "233-scarlett-downey-1CE4JXzqVD",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:12:37.901339+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 848359,
+    "sha256": "a772d339700401c267767635445e2c1663401b529e40986a93557bac75462630",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:12:41.823192+00:00"
+  },
+  "title": "23K views · 146 reactions | Top TradingView ai indicators 2026 #stocks #trading #crypto | Scarlett Downey",
+  "video_id": "2201426037922721",
+  "duration": 19.11,
+  "resolved_url": "https://m.facebook.com/watch/?v=2201426037922721&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.298566+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

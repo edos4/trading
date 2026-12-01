@@ -1,0 +1,45 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:23:06.260324+00:00",
+  "language": "en",
+  "language_probability": 0.9774011373519897,
+  "duration": 26.51575,
+  "segments": [
+    {
+      "start": 0.24,
+      "end": 8.24,
+      "text": "343 of using this AI indicator beautiful reaction off this bearish breaker block right over here to go into this",
+      "avg_logprob": -0.228,
+      "no_speech_prob": 0.246
+    },
+    {
+      "start": 8.24,
+      "end": 13.56,
+      "text": "bullish breaker block I took this trade on my phone since I could not go live today I was",
+      "avg_logprob": -0.228,
+      "no_speech_prob": 0.246
+    },
+    {
+      "start": 13.56,
+      "end": 18.96,
+      "text": "having some arguments but I will be live every single day from now on you're interested in",
+      "avg_logprob": -0.228,
+      "no_speech_prob": 0.246
+    },
+    {
+      "start": 18.96,
+      "end": 22.48,
+      "text": "getting this indicator or just joining the free discord that has some callouts in there",
+      "avg_logprob": -0.228,
+      "no_speech_prob": 0.246
+    },
+    {
+      "start": 22.48,
+      "end": 26.0,
+      "text": "just comment down below indicator and I'll send you a link see you guys",
+      "avg_logprob": -0.228,
+      "no_speech_prob": 0.246
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+TRADING
+HERE
+49
+
+[3.92s frame 01-0003.92s.jpg]
+
+[7.83s frame 02-0007.83s.jpg]
+Metncs & TRADING
+TAGLINE HERE
+PS
+FIRST
+
+[11.75s frame 03-0011.75s.jpg]
+oh
+LinReg Candles
+TRADING
+TAGLINE HERE
+Visib
+Inputs
+Style
+ility
+Signal Smoothing
+v Simple MA (Signa
+Linear
+11
+sion Length
+
+[15.67s frame 04-0015.67s.jpg]
+TAGLINE HERE
+IPS
+UT Bot Alerts
+Inputs
+Style
+Visibility
+=
+Key Vaule. 'This changes the sensitivity’
+ATR Period
+11
+Signals from Heikin Ashi Candles
+Defaults
+Cancel |
+
+[19.58s frame 05-0019.58s.jpg]
+TRADING
+TAGLINE HERE
+
+[23.50s frame 06-0023.50s.jpg]
+TAGLINE HERE
+
+[27.42s frame 07-0027.42s.jpg]
+HERE
+]
+i
+HIGH

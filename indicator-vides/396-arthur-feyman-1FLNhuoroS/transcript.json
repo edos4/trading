@@ -1,0 +1,59 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:32:23.932883+00:00",
+  "language": "en",
+  "language_probability": 0.998867392539978,
+  "duration": 25.216875,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.0,
+      "text": "Accumulation, VP, breakout, pullback to POC continuation.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 5.0,
+      "end": 10.0,
+      "text": "Accumulation, VP, breakout, pullback to POC continuation.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 10.0,
+      "end": 15.0,
+      "text": "Accumulation, VP, breakout, pullback to POC continuation.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 15.0,
+      "end": 17.0,
+      "text": "The pattern happens over and over.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 17.0,
+      "end": 21.0,
+      "text": "And when you combine the volume profile with your higher timeframe bias,",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 21.0,
+      "end": 23.0,
+      "text": "you get these precise entries.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 23.0,
+      "end": 25.0,
+      "text": "Follow for more professional trading strategies.",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.008
+    }
+  ]
+}

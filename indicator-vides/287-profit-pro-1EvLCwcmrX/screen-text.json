@@ -1,0 +1,433 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "www. tradingview.",
+          "confidence": 0.7943
+        },
+        {
+          "text": "|",
+          "confidence": 0.7598
+        },
+        {
+          "text": "|",
+          "confidence": 0.9291
+        },
+        {
+          "text": "|",
+          "confidence": 0.7375
+        }
+      ]
+    },
+    {
+      "seconds": 2.09,
+      "frame": "01-0002.09s.jpg",
+      "lines": [
+        {
+          "text": "336.62",
+          "confidence": 0.9626
+        },
+        {
+          "text": "|",
+          "confidence": 0.6443
+        },
+        {
+          "text": "BUY",
+          "confidence": 0.9585
+        },
+        {
+          "text": "Indicators, metrics, and strategies",
+          "confidence": 0.9619
+        },
+        {
+          "text": "Q",
+          "confidence": 0.9245
+        },
+        {
+          "text": "I",
+          "confidence": 0.8292
+        },
+        {
+          "text": "PERSONAL",
+          "confidence": 0.9676
+        },
+        {
+          "text": "My scripts",
+          "confidence": 0.9661
+        },
+        {
+          "text": "SCRIPT NAME",
+          "confidence": 0.9592
+        },
+        {
+          "text": "24-hour Volume",
+          "confidence": 0.9617
+        },
+        {
+          "text": "Purchased",
+          "confidence": 0.962
+        },
+        {
+          "text": "BUILT-IN",
+          "confidence": 0.9608
+        },
+        {
+          "text": "Accumulation/Distribut",
+          "confidence": 0.7961
+        },
+        {
+          "text": "Advance Decline Line",
+          "confidence": 0.8983
+        },
+        {
+          "text": "fm Technicals",
+          "confidence": 0.6978
+        },
+        {
+          "text": "Advance Decline Ratio",
+          "confidence": 0.968
+        },
+        {
+          "text": "dH] Fundamentals",
+          "confidence": 0.8206
+        },
+        {
+          "text": "Advance/Decline Ratio",
+          "confidence": 0.943
+        },
+        {
+          "text": "COMMUNITY",
+          "confidence": 0.9443
+        },
+        {
+          "text": "Arnaud Legoux Moving /",
+          "confidence": 0.9239
+        },
+        {
+          "text": "Aroon",
+          "confidence": 0.9188
+        },
+        {
+          "text": "[| Editors’ picks",
+          "confidence": 0.7
+        },
+        {
+          "text": "|",
+          "confidence": 0.6151
+        },
+        {
+          "text": "Aroon Oscillator",
+          "confidence": 0.9369
+        },
+        {
+          "text": "Gil] Top",
+          "confidence": 0.704
+        },
+        {
+          "text": "Auto Fib Extension",
+          "confidence": 0.938
+        },
+        {
+          "text": "Trending",
+          "confidence": 0.9616
+        },
+        {
+          "text": "Auto Fib Retracement",
+          "confidence": 0.9374
+        }
+      ]
+    },
+    {
+      "seconds": 4.19,
+      "frame": "02-0004.19s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.6141
+        },
+        {
+          "text": "Indicators, metrics, and strategies",
+          "confidence": 0.9622
+        },
+        {
+          "text": "Q pro scalper",
+          "confidence": 0.9241
+        },
+        {
+          "text": "PERSONAL",
+          "confidence": 0.9656
+        },
+        {
+          "text": "COMMUNITY",
+          "confidence": 0.943
+        },
+        {
+          "text": "O",
+          "confidence": 0.6856
+        },
+        {
+          "text": "My scripts",
+          "confidence": 0.9651
+        },
+        {
+          "text": "Pro Scalper",
+          "confidence": 0.925
+        },
+        {
+          "text": "Purchased",
+          "confidence": 0.965
+        },
+        {
+          "text": "BUILT-IN",
+          "confidence": 0.967
+        },
+        {
+          "text": "Technicals",
+          "confidence": 0.6388
+        },
+        {
+          "text": "dH] Fundamentals",
+          "confidence": 0.8616
+        },
+        {
+          "text": "COMMUNITY",
+          "confidence": 0.7114
+        },
+        {
+          "text": "picks",
+          "confidence": 0.9574
+        },
+        {
+          "text": "Gil] Top",
+          "confidence": 0.7308
+        },
+        {
+          "text": "Cy Trending",
+          "confidence": 0.8009
+        },
+        {
+          "text": "Store",
+          "confidence": 0.9652
+        }
+      ]
+    },
+    {
+      "seconds": 6.28,
+      "frame": "03-0006.28s.jpg",
+      "lines": [
+        {
+          "text": "X XRP / TetherUS - 45s - Binance",
+          "confidence": 0.9039
+        },
+        {
+          "text": "s",
+          "confidence": 0.6935
+        },
+        {
+          "text": "Pro Scalper",
+          "confidence": 0.9294
+        },
+        {
+          "text": "Entry Pric",
+          "confidence": 0.9276
+        },
+        {
+          "text": "|",
+          "confidence": 0.8567
+        },
+        {
+          "text": "“PRO SCALPER” INDICATOR",
+          "confidence": 0.9354
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.9175
+        }
+      ]
+    },
+    {
+      "seconds": 8.37,
+      "frame": "04-0008.37s.jpg",
+      "lines": [
+        {
+          "text": "X XRP / TetherUS - 45s - Binance",
+          "confidence": 0.9005
+        },
+        {
+          "text": "Pro",
+          "confidence": 0.9689
+        },
+        {
+          "text": "a",
+          "confidence": 0.8432
+        },
+        {
+          "text": "Entry Pric",
+          "confidence": 0.9213
+        },
+        {
+          "text": "Q",
+          "confidence": 0.6083
+        },
+        {
+          "text": "2",
+          "confidence": 0.5644
+        },
+        {
+          "text": "“PRO SCALPER” INDICATOR",
+          "confidence": 0.936
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.9145
+        }
+      ]
+    },
+    {
+      "seconds": 10.46,
+      "frame": "05-0010.46s.jpg",
+      "lines": [
+        {
+          "text": "Entry Pric",
+          "confidence": 0.9231
+        },
+        {
+          "text": "|",
+          "confidence": 0.9301
+        },
+        {
+          "text": "4",
+          "confidence": 0.6791
+        },
+        {
+          "text": "Zs",
+          "confidence": 0.5606
+        },
+        {
+          "text": "oa |",
+          "confidence": 0.6997
+        },
+        {
+          "text": "|",
+          "confidence": 0.9323
+        },
+        {
+          "text": "a",
+          "confidence": 0.6735
+        },
+        {
+          "text": "“PRO SCALPER” INDICATOR",
+          "confidence": 0.9359
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.8916
+        }
+      ]
+    },
+    {
+      "seconds": 12.56,
+      "frame": "06-0012.56s.jpg",
+      "lines": [
+        {
+          "text": "Entry Pric",
+          "confidence": 0.9252
+        },
+        {
+          "text": "ty",
+          "confidence": 0.781
+        },
+        {
+          "text": "|",
+          "confidence": 0.7284
+        },
+        {
+          "text": "|",
+          "confidence": 0.933
+        },
+        {
+          "text": "4",
+          "confidence": 0.7172
+        },
+        {
+          "text": "A",
+          "confidence": 0.735
+        },
+        {
+          "text": "©",
+          "confidence": 0.7128
+        },
+        {
+          "text": "|",
+          "confidence": 0.7593
+        },
+        {
+          "text": "“PRO SCALPER” INDICATOR",
+          "confidence": 0.9348
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.9046
+        }
+      ]
+    },
+    {
+      "seconds": 14.65,
+      "frame": "07-0014.65s.jpg",
+      "lines": [
+        {
+          "text": "XRP / TetherUS - 45s - B",
+          "confidence": 0.9094
+        },
+        {
+          "text": "Scalp",
+          "confidence": 0.9556
+        },
+        {
+          "text": "Entry Pric",
+          "confidence": 0.9283
+        },
+        {
+          "text": "\"wf",
+          "confidence": 0.6517
+        },
+        {
+          "text": "i",
+          "confidence": 0.7169
+        },
+        {
+          "text": "|",
+          "confidence": 0.9259
+        },
+        {
+          "text": "|",
+          "confidence": 0.8433
+        },
+        {
+          "text": "|",
+          "confidence": 0.7284
+        },
+        {
+          "text": "4",
+          "confidence": 0.7089
+        },
+        {
+          "text": "|",
+          "confidence": 0.9213
+        },
+        {
+          "text": "PRO SCALPER” INDICATOR",
+          "confidence": 0.9262
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.7367
+        }
+      ]
+    }
+  ]
+}

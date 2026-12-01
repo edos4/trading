@@ -1,0 +1,20 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.08–0004.76] Stopped out by one tick. Then the market went exactly where you said it would
+[0008.21–0011.81] October 6th NQ one-minute chart
+[0012.37–0020.89] Price made a high at 1115 then rolled over a short at 31,598
+[0022.41–0025.77] Most beginners use a fixed stop say eight points
+[0026.05–0032.65] But that day the average one-minute candle was ten and a half points an eight-point stop
+[0032.77–0040.05] stop was smaller than one normal candle. That's not a stop. That's noise.
+[0040.05–0048.05] Now the same trade twice. The fixed stop got hit at 11.28 by exactly one tick. The structure
+[0048.05–0054.81] stop sat just above the high, where the idea is actually wrong. Price never came
+[0054.81–0061.01] within 12 points of it, and 41 minutes later the trade reached twice its risk.
+[0061.01–0065.71] But a wider stop means more risk, right?
+[0065.71–0067.69] Not if you size it properly.
+[0067.69–0073.25] With a $500 budget, the 8-point stop allows 31 micros.
+[0073.25–0080.41] The structure stop allows 12, almost the same dollars at risk, and only one of them survived
+[0080.41–0082.93] the noise.
+[0082.93–0088.65] Avoid placing stops exactly on the obvious high, on round numbers or at a random number
+[0088.65–0090.09] of points.
+[0090.09–0099.29] the structure a small buffer. So put the stop where the idea is wrong, add a buffer, respect
+[0099.29–0107.56] the noise, size from the stop and never move it further away. Follow Dubas Capital for the
+[0107.56–0108.28] next lesson.

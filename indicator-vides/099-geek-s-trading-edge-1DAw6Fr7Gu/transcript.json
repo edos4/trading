@@ -1,0 +1,94 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:06:12.457728+00:00",
+  "language": "en",
+  "language_probability": 0.9549092054367065,
+  "duration": 31.138,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.1,
+      "text": "So the first step is to identify the higher time frame",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 3.1,
+      "end": 5.16,
+      "text": "order flow and directional bias.",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 5.16,
+      "end": 8.0,
+      "text": "So to put it in English, what you are trying to do",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 8.0,
+      "end": 11.6,
+      "text": "is to determine whether price is bullish or bearish.",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 11.6,
+      "end": 14.88,
+      "text": "Whether the bias or the sellers is in control of price",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 14.88,
+      "end": 18.08,
+      "text": "and where is price most likely trying to go next.",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 18.08,
+      "end": 19.84,
+      "text": "So over here, this is where you can see",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 19.84,
+      "end": 22.04,
+      "text": "a bullish break of structure to the upside,",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 22.04,
+      "end": 24.32,
+      "text": "which means bias are in control of price.",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 24.32,
+      "end": 26.96,
+      "text": "And this is where ideally if we want to treat with",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 26.96,
+      "end": 28.84,
+      "text": "the higher time frame trend direction,",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 28.84,
+      "end": 30.84,
+      "text": "We want to be looking for longs.",
+      "avg_logprob": -0.42,
+      "no_speech_prob": 0.018
+    }
+  ]
+}

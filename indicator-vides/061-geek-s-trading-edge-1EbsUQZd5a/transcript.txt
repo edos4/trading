@@ -1,0 +1,11 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0002.12] This is also what we call a supply zone.
+[0002.12–0004.18] So when there's a huge amount of sell orders
+[0004.18–0005.64] in the market just like this,
+[0005.64–0007.36] what happens is that there is going to be
+[0007.36–0010.92] some remaining sell orders within this area itself.
+[0010.92–0013.38] Remaining sell orders which haven't been triggered yet.
+[0013.38–0016.32] So the next time price come back to the same zone,
+[0016.32–0018.20] the remaining sell orders will be executed.
+[0018.20–0019.60] And that's what allowed price
+[0019.60–0022.36] to actually move down significantly just like this.

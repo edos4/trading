@@ -1,0 +1,24 @@
+{
+  "index": 148,
+  "creator": "Trading Geek Plus",
+  "url": "https://www.facebook.com/share/r/1JHnjH4dqZ/",
+  "group": "8:48 AM (13)",
+  "directory": "148-trading-geek-plus-1JHnjH4dqZ",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:09:48.961162+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 5469257,
+    "sha256": "784acb7903b9fa19df62e4b90fe1e8d76c3288f87bd5282fc3ee1feebca4dedf",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:09:55.139493+00:00"
+  },
+  "title": "45K views · 2.4K reactions | This is how the market really moves📈🎯 | Trading Geek Plus",
+  "video_id": "2369354377155214",
+  "duration": 30.812,
+  "resolved_url": "https://m.facebook.com/watch/?v=2369354377155214&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.276513+00:00",
+  "review_method": "manual reading of the complete timestamped machine transcript and saved source material"
+}

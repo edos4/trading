@@ -1,0 +1,452 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "i",
+          "confidence": 0.5819
+        },
+        {
+          "text": "i 1",
+          "confidence": 0.75
+        },
+        {
+          "text": "| ut",
+          "confidence": 0.6453
+        },
+        {
+          "text": "|",
+          "confidence": 0.6537
+        },
+        {
+          "text": "|",
+          "confidence": 0.8769
+        },
+        {
+          "text": "i,",
+          "confidence": 0.6776
+        }
+      ]
+    },
+    {
+      "seconds": 3.86,
+      "frame": "01-0003.86s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 7.73,
+      "frame": "02-0007.73s.jpg",
+      "lines": [
+        {
+          "text": "4",
+          "confidence": 0.9614
+        },
+        {
+          "text": "il",
+          "confidence": 0.5722
+        },
+        {
+          "text": "il",
+          "confidence": 0.9053
+        }
+      ]
+    },
+    {
+      "seconds": 11.59,
+      "frame": "03-0011.59s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.7402
+        },
+        {
+          "text": "‘",
+          "confidence": 0.5931
+        },
+        {
+          "text": "Entr",
+          "confidence": 0.9168
+        },
+        {
+          "text": "23:00",
+          "confidence": 0.9257
+        },
+        {
+          "text": "23:30",
+          "confidence": 0.9671
+        },
+        {
+          "text": "4",
+          "confidence": 0.97
+        },
+        {
+          "text": "00:30",
+          "confidence": 0.9562
+        },
+        {
+          "text": "01:00",
+          "confidence": 0.9579
+        },
+        {
+          "text": "01:30",
+          "confidence": 0.9554
+        },
+        {
+          "text": "02:00",
+          "confidence": 0.9621
+        },
+        {
+          "text": "02:30",
+          "confidence": 0.959
+        },
+        {
+          "text": "03:00",
+          "confidence": 0.8758
+        },
+        {
+          "text": "03:30",
+          "confidence": 0.9121
+        },
+        {
+          "text": "04:00",
+          "confidence": 0.8909
+        }
+      ]
+    },
+    {
+      "seconds": 15.46,
+      "frame": "04-0015.46s.jpg",
+      "lines": [
+        {
+          "text": "Targ",
+          "confidence": 0.9296
+        },
+        {
+          "text": "G x",
+          "confidence": 0.8108
+        },
+        {
+          "text": "Entry zone",
+          "confidence": 0.88
+        },
+        {
+          "text": "23:30",
+          "confidence": 0.9535
+        },
+        {
+          "text": "4",
+          "confidence": 0.9696
+        },
+        {
+          "text": "00:30",
+          "confidence": 0.9506
+        },
+        {
+          "text": "01:00",
+          "confidence": 0.9423
+        },
+        {
+          "text": "01:30",
+          "confidence": 0.9608
+        },
+        {
+          "text": "02:00",
+          "confidence": 0.9624
+        },
+        {
+          "text": "02:30",
+          "confidence": 0.9613
+        },
+        {
+          "text": "03:00",
+          "confidence": 0.9644
+        },
+        {
+          "text": "03:30",
+          "confidence": 0.9139
+        },
+        {
+          "text": "04:00",
+          "confidence": 0.9053
+        },
+        {
+          "text": "04:30",
+          "confidence": 0.9528
+        },
+        {
+          "text": "05:",
+          "confidence": 0.8813
+        },
+        {
+          "text": "AON",
+          "confidence": 0.5634
+        }
+      ]
+    },
+    {
+      "seconds": 19.32,
+      "frame": "05-0019.32s.jpg",
+      "lines": [
+        {
+          "text": "Bullish pattern ” Wolfe wave”",
+          "confidence": 0.8723
+        },
+        {
+          "text": "f",
+          "confidence": 0.565
+        },
+        {
+          "text": "—",
+          "confidence": 0.8027
+        },
+        {
+          "text": "Entry in this area",
+          "confidence": 0.9606
+        }
+      ]
+    },
+    {
+      "seconds": 23.19,
+      "frame": "06-0023.19s.jpg",
+      "lines": [
+        {
+          "text": "Target",
+          "confidence": 0.9665
+        },
+        {
+          "text": "|",
+          "confidence": 0.6731
+        },
+        {
+          "text": "i",
+          "confidence": 0.8563
+        },
+        {
+          "text": "|",
+          "confidence": 0.8535
+        },
+        {
+          "text": "—",
+          "confidence": 0.7131
+        },
+        {
+          "text": "zone",
+          "confidence": 0.9662
+        },
+        {
+          "text": "Stop-loss",
+          "confidence": 0.9047
+        },
+        {
+          "text": "00:30",
+          "confidence": 0.9686
+        },
+        {
+          "text": "01:00",
+          "confidence": 0.9661
+        },
+        {
+          "text": "01:30",
+          "confidence": 0.9693
+        },
+        {
+          "text": "02:00",
+          "confidence": 0.9689
+        },
+        {
+          "text": "02:30",
+          "confidence": 0.9694
+        },
+        {
+          "text": "03:00",
+          "confidence": 0.9301
+        },
+        {
+          "text": "03:30",
+          "confidence": 0.9691
+        },
+        {
+          "text": "04:00",
+          "confidence": 0.969
+        },
+        {
+          "text": "04:3",
+          "confidence": 0.9556
+        }
+      ]
+    },
+    {
+      "seconds": 27.05,
+      "frame": "07-0027.05s.jpg",
+      "lines": [
+        {
+          "text": "USDT",
+          "confidence": 0.8888
+        },
+        {
+          "text": "64,240.00",
+          "confidence": 0.8999
+        },
+        {
+          "text": "|",
+          "confidence": 0.553
+        },
+        {
+          "text": "64,200.00",
+          "confidence": 0.9641
+        },
+        {
+          "text": "arg",
+          "confidence": 0.955
+        },
+        {
+          "text": "x",
+          "confidence": 0.8476
+        },
+        {
+          "text": "64,160.00",
+          "confidence": 0.9032
+        },
+        {
+          "text": "64,120.00",
+          "confidence": 0.901
+        },
+        {
+          "text": "64,080.00",
+          "confidence": 0.88
+        },
+        {
+          "text": "64,040.00",
+          "confidence": 0.9483
+        },
+        {
+          "text": "64,000.00",
+          "confidence": 0.9647
+        },
+        {
+          "text": "63,960.00",
+          "confidence": 0.9428
+        },
+        {
+          "text": "63,920.00",
+          "confidence": 0.9538
+        },
+        {
+          "text": "63,880.00",
+          "confidence": 0.8998
+        },
+        {
+          "text": "63,840.00",
+          "confidence": 0.9136
+        },
+        {
+          "text": "|",
+          "confidence": 0.9243
+        },
+        {
+          "text": "63,800.00",
+          "confidence": 0.9644
+        },
+        {
+          "text": "63,760.00",
+          "confidence": 0.9323
+        },
+        {
+          "text": "63,720.00",
+          "confidence": 0.9509
+        },
+        {
+          "text": "63,680.00",
+          "confidence": 0.9317
+        },
+        {
+          "text": "63,640.00",
+          "confidence": 0.924
+        },
+        {
+          "text": "63,600.00",
+          "confidence": 0.9662
+        },
+        {
+          "text": "63,560.00",
+          "confidence": 0.9429
+        },
+        {
+          "text": "63,520.00",
+          "confidence": 0.9483
+        },
+        {
+          "text": "63,480.00",
+          "confidence": 0.8831
+        },
+        {
+          "text": "63,440.00",
+          "confidence": 0.9236
+        },
+        {
+          "text": "63,400.00",
+          "confidence": 0.9674
+        },
+        {
+          "text": "63,360.00",
+          "confidence": 0.9253
+        },
+        {
+          "text": "63,320.00",
+          "confidence": 0.9366
+        },
+        {
+          "text": "Stop-loss",
+          "confidence": 0.8572
+        },
+        {
+          "text": "63,280.00",
+          "confidence": 0.9161
+        },
+        {
+          "text": "01:30",
+          "confidence": 0.9585
+        },
+        {
+          "text": "02:00",
+          "confidence": 0.9557
+        },
+        {
+          "text": "02:30",
+          "confidence": 0.9636
+        },
+        {
+          "text": "03:00",
+          "confidence": 0.9649
+        },
+        {
+          "text": "03:30",
+          "confidence": 0.9183
+        },
+        {
+          "text": "04:00",
+          "confidence": 0.9012
+        },
+        {
+          "text": "04:30",
+          "confidence": 0.9277
+        },
+        {
+          "text": "05:00",
+          "confidence": 0.94
+        },
+        {
+          "text": "05:",
+          "confidence": 0.9464
+        },
+        {
+          "text": "®",
+          "confidence": 0.7794
+        }
+      ]
+    }
+  ]
+}

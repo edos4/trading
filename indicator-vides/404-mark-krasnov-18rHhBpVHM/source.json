@@ -1,0 +1,24 @@
+{
+  "index": 404,
+  "creator": "Mark Krasnov",
+  "url": "https://www.facebook.com/share/r/18rHhBpVHM/",
+  "group": "9:16 AM (17)",
+  "directory": "404-mark-krasnov-18rHhBpVHM",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:19:08.356106+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 2006475,
+    "sha256": "064df26f14c55973f602d7e7f11f39bf0b1f13085aca99d18b2a5f689ebfeb6a",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:19:13.829252+00:00"
+  },
+  "title": "3.4K views · 59 reactions | Mark Krasnov on Reels",
+  "video_id": "1912955739676178",
+  "duration": 48.147,
+  "resolved_url": "https://m.facebook.com/watch/?v=1912955739676178&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.345291+00:00",
+  "review_method": "manual synthesis of the complete saved transcript and caption with inspection of original chart frames; OCR checked against the images where material"
+}

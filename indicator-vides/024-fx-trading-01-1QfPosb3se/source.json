@@ -1,0 +1,24 @@
+{
+  "index": 24,
+  "creator": "Fx Trading.01",
+  "url": "https://www.facebook.com/share/v/1QfPosb3se/",
+  "group": "8:37 AM (9)",
+  "directory": "024-fx-trading-01-1QfPosb3se",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T12:53:53.163215+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 1174339,
+    "sha256": "d41494dda8eba26783280a81cf6fab8e953aba7cdb31c34f2bb0971296c3d5c5",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T12:53:56.850802+00:00"
+  },
+  "title": "96K views · 1.5K reactions | chart pattern breakout and one side trade down and Up 📈📉 Fx Trading.01 #financingservice #ForexCommunity #tradinganaylsis #forextraders #tradingtips #foryoupage #newvideo #foryouシ #facebookvideo #XAUUSD #allfollowers | Fx Trading.01",
+  "video_id": "1556874182787540",
+  "duration": 15.999,
+  "resolved_url": "https://m.facebook.com/watch/?v=1556874182787540&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.240069+00:00",
+  "review_method": "manual inspection of all eight timestamped frame samples and saved description; no instructional speech was detected"
+}

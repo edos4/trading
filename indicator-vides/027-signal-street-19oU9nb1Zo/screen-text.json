@@ -1,0 +1,173 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.8406
+        }
+      ]
+    },
+    {
+      "seconds": 3.72,
+      "frame": "01-0003.72s.jpg",
+      "lines": [
+        {
+          "text": "v1",
+          "confidence": 0.6185
+        }
+      ]
+    },
+    {
+      "seconds": 7.44,
+      "frame": "02-0007.44s.jpg",
+      "lines": [
+        {
+          "text": "3 VALLEY",
+          "confidence": 0.9618
+        },
+        {
+          "text": "2 VALLEY",
+          "confidence": 0.9644
+        },
+        {
+          "text": "1 VALLEY",
+          "confidence": 0.9619
+        },
+        {
+          "text": "t",
+          "confidence": 0.7478
+        },
+        {
+          "text": "|",
+          "confidence": 0.9321
+        },
+        {
+          "text": "|",
+          "confidence": 0.908
+        },
+        {
+          "text": "|",
+          "confidence": 0.9187
+        },
+        {
+          "text": "|",
+          "confidence": 0.9486
+        },
+        {
+          "text": "pl",
+          "confidence": 0.6514
+        },
+        {
+          "text": "*",
+          "confidence": 0.5839
+        },
+        {
+          "text": "i",
+          "confidence": 0.9631
+        },
+        {
+          "text": "gt",
+          "confidence": 0.6589
+        }
+      ]
+    },
+    {
+      "seconds": 11.16,
+      "frame": "03-0011.16s.jpg",
+      "lines": [
+        {
+          "text": "3 VALLEY",
+          "confidence": 0.9589
+        },
+        {
+          "text": "2",
+          "confidence": 0.97
+        },
+        {
+          "text": "LEY",
+          "confidence": 0.96
+        },
+        {
+          "text": "REAK",
+          "confidence": 0.9173
+        },
+        {
+          "text": "ort",
+          "confidence": 0.8433
+        }
+      ]
+    },
+    {
+      "seconds": 14.89,
+      "frame": "04-0014.89s.jpg",
+      "lines": [
+        {
+          "text": "3 VALLEY",
+          "confidence": 0.9599
+        },
+        {
+          "text": "a>",
+          "confidence": 0.6257
+        },
+        {
+          "text": "cy",
+          "confidence": 0.8158
+        },
+        {
+          "text": "i,",
+          "confidence": 0.5686
+        }
+      ]
+    },
+    {
+      "seconds": 18.61,
+      "frame": "05-0018.61s.jpg",
+      "lines": [
+        {
+          "text": "TARGET",
+          "confidence": 0.9649
+        },
+        {
+          "text": "AB=CD",
+          "confidence": 0.9291
+        }
+      ]
+    },
+    {
+      "seconds": 22.33,
+      "frame": "06-0022.33s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.8607
+        },
+        {
+          "text": "]",
+          "confidence": 0.6227
+        },
+        {
+          "text": "I",
+          "confidence": 0.6431
+        },
+        {
+          "text": "|",
+          "confidence": 0.8691
+        }
+      ]
+    },
+    {
+      "seconds": 26.05,
+      "frame": "07-0026.05s.jpg",
+      "lines": [
+        {
+          "text": "i",
+          "confidence": 0.6565
+        }
+      ]
+    }
+  ]
+}

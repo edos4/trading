@@ -1,0 +1,17 @@
+{
+  "status": "verified",
+  "reviewed_at": "2026-12-01T14:31:44+08:00",
+  "scope": "Writeup fidelity to the available local video evidence; not strategy validation or integration approval.",
+  "video_sha256": "f56173e60538c3fef7924e2db5211649ed11f12ba5b6ac1aa2a413a89cf359e5",
+  "writeup_sha256": "efe5858789ca9583d2a5c673a94e07c560d3fe1973e8a9ac572a40c315fc4ed1",
+  "evidence": [
+    "video.mp4",
+    "transcript.txt",
+    "frames/index.json",
+    "frames/contact-sheet.jpg",
+    "video.description",
+    "../../core/independent_experiments/exp_353_ema_pullback.py"
+  ],
+  "method": "fresh chronological frames decoded from the local MP4, full video/audio decode, the page caption, the poster text and this folder’s independent Python implementation",
+  "review_notes": "The poster remains on screen throughout 0:00–0:05. At 0:03 the legend, ordering, three BUY labels and footer are readable. The middle marker is near the magenta curve, and the last is near the green one. The chart omits timestamps and price coordinates."
+}

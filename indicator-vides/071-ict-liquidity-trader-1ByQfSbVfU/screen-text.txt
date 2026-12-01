@@ -1,0 +1,45 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+CHOCH
+i,
+|
+| i
+I
+h
+
+[2.04s frame 01-0002.04s.jpg]
+cee
+i,
+|
+hal
+| i
+I
+
+[4.07s frame 02-0004.07s.jpg]
+SWEEP
+i
+\
+
+[6.11s frame 03-0006.11s.jpg]
+SWEEP
+i i
+\
+
+[8.14s frame 04-0008.14s.jpg]
+SWEEP
+i
+\
+
+[10.18s frame 05-0010.18s.jpg]
+cee
+hy
+
+[12.21s frame 06-0012.21s.jpg]
+|
+cee
+|
+
+[14.00s frame 07-0014.00s.jpg]
+CHOCH
+|

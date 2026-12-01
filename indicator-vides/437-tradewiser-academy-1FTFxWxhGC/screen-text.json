@@ -1,0 +1,233 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "15 Min High/Low",
+          "confidence": 0.9626
+        },
+        {
+          "text": "Breakout Strategy",
+          "confidence": 0.9603
+        },
+        {
+          "text": "Best Entry Setup",
+          "confidence": 0.9647
+        }
+      ]
+    },
+    {
+      "seconds": 2.35,
+      "frame": "01-0002.35s.jpg",
+      "lines": [
+        {
+          "text": "15 Min High/Low",
+          "confidence": 0.9602
+        },
+        {
+          "text": "Breakout Strategy",
+          "confidence": 0.9648
+        },
+        {
+          "text": "15 minute high",
+          "confidence": 0.962
+        },
+        {
+          "text": "=",
+          "confidence": 0.882
+        },
+        {
+          "text": "i}",
+          "confidence": 0.5509
+        },
+        {
+          "text": "15 Minute Low",
+          "confidence": 0.9609
+        },
+        {
+          "text": "Best Entry Setup",
+          "confidence": 0.9625
+        }
+      ]
+    },
+    {
+      "seconds": 4.69,
+      "frame": "02-0004.69s.jpg",
+      "lines": [
+        {
+          "text": "15 Min High/Low",
+          "confidence": 0.9592
+        },
+        {
+          "text": "Breakout Strategy",
+          "confidence": 0.9614
+        },
+        {
+          "text": "15 minute high",
+          "confidence": 0.9621
+        },
+        {
+          "text": "|",
+          "confidence": 0.8941
+        },
+        {
+          "text": "Morning Star",
+          "confidence": 0.9647
+        },
+        {
+          "text": "1",
+          "confidence": 0.6807
+        },
+        {
+          "text": "15 Minute Low",
+          "confidence": 0.9574
+        },
+        {
+          "text": "Best Entry Setup",
+          "confidence": 0.9556
+        }
+      ]
+    },
+    {
+      "seconds": 7.04,
+      "frame": "03-0007.04s.jpg",
+      "lines": [
+        {
+          "text": "15 Min High/Low",
+          "confidence": 0.9629
+        },
+        {
+          "text": "Breakout Strategy",
+          "confidence": 0.9668
+        },
+        {
+          "text": "15 minute high",
+          "confidence": 0.9613
+        },
+        {
+          "text": "Bullish Harami",
+          "confidence": 0.9227
+        },
+        {
+          "text": "i}",
+          "confidence": 0.7862
+        },
+        {
+          "text": "15 Minute Low",
+          "confidence": 0.959
+        },
+        {
+          "text": "Best Entry Setup",
+          "confidence": 0.9572
+        }
+      ]
+    },
+    {
+      "seconds": 9.38,
+      "frame": "04-0009.38s.jpg",
+      "lines": [
+        {
+          "text": "15 Minutes High/Low",
+          "confidence": 0.9641
+        },
+        {
+          "text": "Breakout Strategy",
+          "confidence": 0.958
+        },
+        {
+          "text": "15 minute high",
+          "confidence": 0.9662
+        },
+        {
+          "text": "15 Minute Low",
+          "confidence": 0.9645
+        },
+        {
+          "text": "1",
+          "confidence": 0.7009
+        },
+        {
+          "text": "Best Entry Set Up",
+          "confidence": 0.9642
+        }
+      ]
+    },
+    {
+      "seconds": 11.73,
+      "frame": "05-0011.73s.jpg",
+      "lines": [
+        {
+          "text": "15 Minutes High/Low",
+          "confidence": 0.964
+        },
+        {
+          "text": "Breakout Strategy",
+          "confidence": 0.9624
+        },
+        {
+          "text": "15 minute high",
+          "confidence": 0.9599
+        },
+        {
+          "text": "Bearish engulfing",
+          "confidence": 0.9646
+        },
+        {
+          "text": "15 Minute Low",
+          "confidence": 0.962
+        },
+        {
+          "text": "Best Entry Set Up",
+          "confidence": 0.9588
+        }
+      ]
+    },
+    {
+      "seconds": 14.07,
+      "frame": "06-0014.07s.jpg",
+      "lines": [
+        {
+          "text": "15 Minutes High/Low",
+          "confidence": 0.9647
+        },
+        {
+          "text": "Breakout Strategy",
+          "confidence": 0.9672
+        },
+        {
+          "text": "15 minute high",
+          "confidence": 0.9571
+        },
+        {
+          "text": "Evening star",
+          "confidence": 0.9615
+        },
+        {
+          "text": "15 Minute Low",
+          "confidence": 0.9622
+        },
+        {
+          "text": "Best Entry Set Up",
+          "confidence": 0.9615
+        }
+      ]
+    },
+    {
+      "seconds": 16.42,
+      "frame": "07-0016.42s.jpg",
+      "lines": [
+        {
+          "text": "Bearish Harami",
+          "confidence": 0.9207
+        },
+        {
+          "text": "|",
+          "confidence": 0.7249
+        }
+      ]
+    }
+  ]
+}

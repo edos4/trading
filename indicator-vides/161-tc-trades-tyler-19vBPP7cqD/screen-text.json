@@ -1,0 +1,445 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "=_",
+          "confidence": 0.7168
+        },
+        {
+          "text": "|",
+          "confidence": 0.7415
+        },
+        {
+          "text": "—",
+          "confidence": 0.7441
+        },
+        {
+          "text": "To Make Yo",
+          "confidence": 0.9643
+        },
+        {
+          "text": "Good",
+          "confidence": 0.9646
+        },
+        {
+          "text": "wn",
+          "confidence": 0.6123
+        },
+        {
+          "text": "=",
+          "confidence": 0.83
+        },
+        {
+          "text": "i",
+          "confidence": 0.6525
+        },
+        {
+          "text": "My\"",
+          "confidence": 0.8427
+        }
+      ]
+    },
+    {
+      "seconds": 3.51,
+      "frame": "01-0003.51s.jpg",
+      "lines": [
+        {
+          "text": "ORDERFLOW",
+          "confidence": 0.9154
+        },
+        {
+          "text": "41:04",
+          "confidence": 0.96
+        },
+        {
+          "text": "The Only Orderflow Guide You'll Ever",
+          "confidence": 0.9484
+        },
+        {
+          "text": "Nee",
+          "confidence": 0.9634
+        },
+        {
+          "text": "Fabervaale ENG 7mo ago",
+          "confidence": 0.925
+        },
+        {
+          "text": "=",
+          "confidence": 0.9393
+        },
+        {
+          "text": "y",
+          "confidence": 0.5987
+        },
+        {
+          "text": "if",
+          "confidence": 0.7202
+        },
+        {
+          "text": "a",
+          "confidence": 0.829
+        },
+        {
+          "text": "—",
+          "confidence": 0.5686
+        },
+        {
+          "text": "Fabio",
+          "confidence": 0.9684
+        }
+      ]
+    },
+    {
+      "seconds": 7.02,
+      "frame": "02-0007.02s.jpg",
+      "lines": [
+        {
+          "text": "ate",
+          "confidence": 0.5974
+        },
+        {
+          "text": "ORDERFLOW",
+          "confidence": 0.9077
+        },
+        {
+          "text": "=",
+          "confidence": 0.6328
+        },
+        {
+          "text": "41:04",
+          "confidence": 0.9616
+        },
+        {
+          "text": "The Only Orderflow Guide You'll Ever",
+          "confidence": 0.9496
+        },
+        {
+          "text": "N",
+          "confidence": 0.9248
+        },
+        {
+          "text": "|",
+          "confidence": 0.9404
+        },
+        {
+          "text": "=",
+          "confidence": 0.5895
+        },
+        {
+          "text": "Fab",
+          "confidence": 0.9699
+        },
+        {
+          "text": "le ENG 7mo ag",
+          "confidence": 0.9062
+        },
+        {
+          "text": "-",
+          "confidence": 0.6834
+        },
+        {
+          "text": "~",
+          "confidence": 0.798
+        },
+        {
+          "text": "ere the market's",
+          "confidence": 0.9639
+        },
+        {
+          "text": "——",
+          "confidence": 0.5765
+        },
+        {
+          "text": "a",
+          "confidence": 0.594
+        },
+        {
+          "text": "=",
+          "confidence": 0.9298
+        }
+      ]
+    },
+    {
+      "seconds": 10.54,
+      "frame": "03-0010.54s.jpg",
+      "lines": [
+        {
+          "text": "As",
+          "confidence": 0.7116
+        },
+        {
+          "text": "STREAM",
+          "confidence": 0.678
+        },
+        {
+          "text": "“ORDERFLOW TRADING",
+          "confidence": 0.7836
+        },
+        {
+          "text": "PART 4",
+          "confidence": 0.6686
+        },
+        {
+          "text": "4 27:13",
+          "confidence": 0.748
+        },
+        {
+          "text": "A How To Start Using Footprint Charts",
+          "confidence": 0.9606
+        },
+        {
+          "text": "[BEGINNERS]",
+          "confidence": 0.9646
+        },
+        {
+          "text": "Axia Futures 5y ago",
+          "confidence": 0.9319
+        },
+        {
+          "text": "—",
+          "confidence": 0.6318
+        },
+        {
+          "text": "low",
+          "confidence": 0.9587
+        },
+        {
+          "text": "Axia",
+          "confidence": 0.933
+        },
+        {
+          "text": "Cl",
+          "confidence": 0.8208
+        }
+      ]
+    },
+    {
+      "seconds": 14.05,
+      "frame": "04-0014.05s.jpg",
+      "lines": [
+        {
+          "text": "STREAM",
+          "confidence": 0.9645
+        },
+        {
+          "text": "ORDERFLOW TRADING",
+          "confidence": 0.7775
+        },
+        {
+          "text": "PART 4",
+          "confidence": 0.969
+        },
+        {
+          "text": "4 27:13",
+          "confidence": 0.8256
+        },
+        {
+          "text": "How To Start Using Footprint Charts",
+          "confidence": 0.9578
+        },
+        {
+          "text": "An",
+          "confidence": 0.5843
+        },
+        {
+          "text": "Axia Futur",
+          "confidence": 0.9561
+        },
+        {
+          "text": "go",
+          "confidence": 0.7893
+        },
+        {
+          "text": "timing",
+          "confidence": 0.9614
+        }
+      ]
+    },
+    {
+      "seconds": 17.56,
+      "frame": "05-0017.56s.jpg",
+      "lines": [
+        {
+          "text": "M31-Msn",
+          "confidence": 0.6709
+        },
+        {
+          "text": "Toilettes",
+          "confidence": 0.8824
+        },
+        {
+          "text": "Toilets",
+          "confidence": 0.7962
+        },
+        {
+          "text": "& ABSORPTION _",
+          "confidence": 0.8478
+        },
+        {
+          "text": "BOOKMAP",
+          "confidence": 0.9284
+        },
+        {
+          "text": "2:36",
+          "confidence": 0.9528
+        },
+        {
+          "text": "-",
+          "confidence": 0.8717
+        },
+        {
+          "text": "Layering and Absorption",
+          "confidence": 0.9665
+        },
+        {
+          "text": "Bookmap 8y ago",
+          "confidence": 0.9045
+        },
+        {
+          "text": ".",
+          "confidence": 0.6097
+        },
+        {
+          "text": "7",
+          "confidence": 0.6285
+        },
+        {
+          "text": "t",
+          "confidence": 0.7011
+        },
+        {
+          "text": "-",
+          "confidence": 0.8215
+        },
+        {
+          "text": "—",
+          "confidence": 0.6374
+        },
+        {
+          "text": "cos",
+          "confidence": 0.6039
+        },
+        {
+          "text": "coe",
+          "confidence": 0.774
+        },
+        {
+          "text": "po",
+          "confidence": 0.926
+        }
+      ]
+    },
+    {
+      "seconds": 21.07,
+      "frame": "06-0021.07s.jpg",
+      "lines": [
+        {
+          "text": "LAYERING ~",
+          "confidence": 0.7116
+        },
+        {
+          "text": "=",
+          "confidence": 0.6434
+        },
+        {
+          "text": "& ABSORPTION _",
+          "confidence": 0.8729
+        },
+        {
+          "text": "=",
+          "confidence": 0.7941
+        },
+        {
+          "text": "Ill BOOKMAP",
+          "confidence": 0.7451
+        },
+        {
+          "text": "2:36",
+          "confidence": 0.9512
+        },
+        {
+          "text": "Layering and Absorption",
+          "confidence": 0.963
+        },
+        {
+          "text": "Bookmap 8y ago",
+          "confidence": 0.6979
+        },
+        {
+          "text": "~",
+          "confidence": 0.8983
+        },
+        {
+          "text": "you",
+          "confidence": 0.9676
+        },
+        {
+          "text": "an recognize",
+          "confidence": 0.9643
+        },
+        {
+          "text": "potential",
+          "confidence": 0.9686
+        },
+        {
+          "text": "po",
+          "confidence": 0.8981
+        }
+      ]
+    },
+    {
+      "seconds": 24.58,
+      "frame": "07-0024.58s.jpg",
+      "lines": [
+        {
+          "text": "cates",
+          "confidence": 0.6792
+        },
+        {
+          "text": "Toilets",
+          "confidence": 0.7562
+        },
+        {
+          "text": "bine",
+          "confidence": 0.5534
+        },
+        {
+          "text": "ie",
+          "confidence": 0.5942
+        },
+        {
+          "text": "-_",
+          "confidence": 0.5918
+        },
+        {
+          "text": "—",
+          "confidence": 0.6315
+        },
+        {
+          "text": "~",
+          "confidence": 0.5879
+        },
+        {
+          "text": "~",
+          "confidence": 0.7142
+        },
+        {
+          "text": "cos",
+          "confidence": 0.8186
+        },
+        {
+          "text": "Ps",
+          "confidence": 0.5842
+        },
+        {
+          "text": "a coe",
+          "confidence": 0.7852
+        }
+      ]
+    }
+  ]
+}

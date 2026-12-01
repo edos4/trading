@@ -1,0 +1,1921 @@
+{
+  "method": "RapidOCR; sampled frames; confidence >= 0.70",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "HOW TO FIND STOCKS BEFORE",
+          "confidence": 0.9988
+        },
+        {
+          "text": "THEY MAKE EXPLOSIVE MOVES?",
+          "confidence": 0.9851
+        },
+        {
+          "text": "NVIDIA Corp",
+          "confidence": 0.9561
+        },
+        {
+          "text": "AMD:",
+          "confidence": 0.9073
+        },
+        {
+          "text": "Advanced Micro Devices Inc",
+          "confidence": 0.9953
+        },
+        {
+          "text": "NASDAQ: NVDA !",
+          "confidence": 0.9674
+        },
+        {
+          "text": "NASDAQ: AMD",
+          "confidence": 0.9945
+        },
+        {
+          "text": "217.83 uSD",
+          "confidence": 0.9106
+        },
+        {
+          "text": "↑19.37%",
+          "confidence": 0.9705
+        },
+        {
+          "text": "+35.35 past 6 months",
+          "confidence": 0.9974
+        },
+        {
+          "text": "467.94 uSD",
+          "confidence": 0.9211
+        },
+        {
+          "text": "135.60%",
+          "confidence": 0.9999
+        },
+        {
+          "text": "+269.32 past 6 months",
+          "confidence": 0.9995
+        },
+        {
+          "text": "+ Follow",
+          "confidence": 0.9709
+        },
+        {
+          "text": "Aug 31, 2:47 PM EDT · Disclaim",
+          "confidence": 0.8921
+        },
+        {
+          "text": " Why is NVDA up 19.37%?",
+          "confidence": 0.9755
+        },
+        {
+          "text": "Aug 31, 2:49 PM EDT - Disclaim",
+          "confidence": 0.9511
+        },
+        {
+          "text": " Why is AMD up 135.6%?",
+          "confidence": 0.9776
+        },
+        {
+          "text": "1D",
+          "confidence": 0.9896
+        },
+        {
+          "text": "5D",
+          "confidence": 0.999
+        },
+        {
+          "text": "1M",
+          "confidence": 0.9996
+        },
+        {
+          "text": "6M",
+          "confidence": 0.9956
+        },
+        {
+          "text": "YTD",
+          "confidence": 0.9998
+        },
+        {
+          "text": "5Y",
+          "confidence": 0.9984
+        },
+        {
+          "text": "Max",
+          "confidence": 0.9987
+        },
+        {
+          "text": "1D",
+          "confidence": 0.9942
+        },
+        {
+          "text": "5D",
+          "confidence": 0.9992
+        },
+        {
+          "text": "1M",
+          "confidence": 0.9998
+        },
+        {
+          "text": "YTD",
+          "confidence": 0.9999
+        },
+        {
+          "text": "5Y",
+          "confidence": 0.9937
+        },
+        {
+          "text": "Max",
+          "confidence": 0.9983
+        },
+        {
+          "text": "240",
+          "confidence": 1.0
+        },
+        {
+          "text": "220",
+          "confidence": 1.0
+        },
+        {
+          "text": "182.48 USD Mon 2 Mar",
+          "confidence": 0.9735
+        },
+        {
+          "text": "009",
+          "confidence": 0.9996
+        },
+        {
+          "text": "000",
+          "confidence": 0.9448
+        },
+        {
+          "text": "198.62 USD Mon 2 Mar",
+          "confidence": 0.9965
+        },
+        {
+          "text": "400",
+          "confidence": 1.0
+        },
+        {
+          "text": "200",
+          "confidence": 1.0
+        },
+        {
+          "text": "300",
+          "confidence": 0.977
+        },
+        {
+          "text": "180",
+          "confidence": 0.9997
+        },
+        {
+          "text": "200",
+          "confidence": 1.0
+        },
+        {
+          "text": "160",
+          "confidence": 0.9998
+        },
+        {
+          "text": "Apr 2026",
+          "confidence": 0.9964
+        },
+        {
+          "text": "Jun 2026",
+          "confidence": 0.9881
+        },
+        {
+          "text": "Aug 2026",
+          "confidence": 0.9938
+        },
+        {
+          "text": "100",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Apr 2026",
+          "confidence": 0.9957
+        },
+        {
+          "text": "Jun 2026",
+          "confidence": 0.999
+        },
+        {
+          "text": "Aug 2026",
+          "confidence": 0.9977
+        },
+        {
+          "text": "218.87",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Mkt cap",
+          "confidence": 0.9817
+        },
+        {
+          "text": "5.25T",
+          "confidence": 0.9996
+        },
+        {
+          "text": "Dividend",
+          "confidence": 0.9999
+        },
+        {
+          "text": "0.46%",
+          "confidence": 0.9995
+        },
+        {
+          "text": "Open",
+          "confidence": 0.9998
+        },
+        {
+          "text": "466.22",
+          "confidence": 0.99
+        },
+        {
+          "text": "Mkt cap",
+          "confidence": 0.9796
+        },
+        {
+          "text": "763.90B",
+          "confidence": 0.9877
+        },
+        {
+          "text": "Dividend",
+          "confidence": 0.9999
+        },
+        {
+          "text": "High",
+          "confidence": 1.0
+        },
+        {
+          "text": "220.60",
+          "confidence": 0.9999
+        },
+        {
+          "text": "P/E ratio",
+          "confidence": 0.998
+        },
+        {
+          "text": "27.54",
+          "confidence": 0.9998
+        },
+        {
+          "text": "Qtrly Div Amt",
+          "confidence": 0.9593
+        },
+        {
+          "text": "0.25",
+          "confidence": 0.9998
+        },
+        {
+          "text": "High",
+          "confidence": 0.9999
+        },
+        {
+          "text": "475.81",
+          "confidence": 0.9999
+        },
+        {
+          "text": "P/E ratio",
+          "confidence": 0.9914
+        },
+        {
+          "text": "120.07",
+          "confidence": 1.0
+        },
+        {
+          "text": "Qtrly Div Amt",
+          "confidence": 0.9876
+        },
+        {
+          "text": "Low",
+          "confidence": 0.9995
+        },
+        {
+          "text": "216.21",
+          "confidence": 0.9999
+        },
+        {
+          "text": "52-wk high",
+          "confidence": 0.9999
+        },
+        {
+          "text": "236.54",
+          "confidence": 0.9994
+        },
+        {
+          "text": "52-wk low",
+          "confidence": 0.9983
+        },
+        {
+          "text": "164.07",
+          "confidence": 0.9752
+        },
+        {
+          "text": "Low",
+          "confidence": 0.9992
+        },
+        {
+          "text": "463.68",
+          "confidence": 1.0
+        },
+        {
+          "text": "52-wk high",
+          "confidence": 0.9995
+        },
+        {
+          "text": "584.73",
+          "confidence": 1.0
+        },
+        {
+          "text": "52-wk low",
+          "confidence": 0.9565
+        },
+        {
+          "text": "149.22",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Palantir Technologies Inc",
+          "confidence": 0.9998
+        },
+        {
+          "text": "Crowdstrike Holdings Inc",
+          "confidence": 0.9961
+        },
+        {
+          "text": "Palantir",
+          "confidence": 0.987
+        },
+        {
+          "text": "NASDAQ: PLTR ",
+          "confidence": 0.9478
+        },
+        {
+          "text": "NASDAQ: CRWD",
+          "confidence": 0.997
+        },
+        {
+          "text": "187.38",
+          "confidence": 1.0
+        },
+        {
+          "text": "USD",
+          "confidence": 0.9997
+        },
+        {
+          "text": "↑29.08%",
+          "confidence": 0.9432
+        },
+        {
+          "text": "+42.21 past 6 months",
+          "confidence": 0.9759
+        },
+        {
+          "text": "+ Follow",
+          "confidence": 0.9972
+        },
+        {
+          "text": "228.92",
+          "confidence": 1.0
+        },
+        {
+          "text": "USD",
+          "confidence": 0.9996
+        },
+        {
+          "text": "↑137.91%",
+          "confidence": 0.9798
+        },
+        {
+          "text": "+132.70 past 6 months",
+          "confidence": 0.9942
+        },
+        {
+          "text": "Aug 31, 2:50 PM EDT· Disclaimer",
+          "confidence": 0.9557
+        },
+        {
+          "text": " Why is PLTR up 29.08%?",
+          "confidence": 0.9765
+        },
+        {
+          "text": " Why is CRWD up 137.91%?",
+          "confidence": 0.9949
+        },
+        {
+          "text": "1D",
+          "confidence": 0.9975
+        },
+        {
+          "text": "5D",
+          "confidence": 0.9998
+        },
+        {
+          "text": "1M",
+          "confidence": 0.9998
+        },
+        {
+          "text": "6M",
+          "confidence": 0.9997
+        },
+        {
+          "text": "YTD",
+          "confidence": 0.9999
+        },
+        {
+          "text": "1Y",
+          "confidence": 0.9992
+        },
+        {
+          "text": "5Y",
+          "confidence": 0.9998
+        },
+        {
+          "text": "Max",
+          "confidence": 0.9998
+        },
+        {
+          "text": "1D",
+          "confidence": 0.9991
+        },
+        {
+          "text": "5D",
+          "confidence": 0.9992
+        },
+        {
+          "text": "1M",
+          "confidence": 0.9997
+        },
+        {
+          "text": "6M",
+          "confidence": 0.9997
+        },
+        {
+          "text": "YTD",
+          "confidence": 0.9999
+        },
+        {
+          "text": "1Y",
+          "confidence": 0.9744
+        },
+        {
+          "text": "5Y",
+          "confidence": 0.9988
+        },
+        {
+          "text": "Max",
+          "confidence": 0.9998
+        },
+        {
+          "text": "200",
+          "confidence": 1.0
+        },
+        {
+          "text": "250",
+          "confidence": 1.0
+        },
+        {
+          "text": "180",
+          "confidence": 1.0
+        },
+        {
+          "text": "200",
+          "confidence": 1.0
+        },
+        {
+          "text": "160",
+          "confidence": 1.0
+        },
+        {
+          "text": "150",
+          "confidence": 1.0
+        },
+        {
+          "text": "140",
+          "confidence": 1.0
+        },
+        {
+          "text": "120",
+          "confidence": 1.0
+        },
+        {
+          "text": "100",
+          "confidence": 1.0
+        },
+        {
+          "text": "100",
+          "confidence": 1.0
+        },
+        {
+          "text": "145.17 USD Mon 2 Mar",
+          "confidence": 0.9739
+        },
+        {
+          "text": "50",
+          "confidence": 0.9999
+        },
+        {
+          "text": "101.92 USD Wed 4 Mar",
+          "confidence": 0.9971
+        },
+        {
+          "text": "Apr 2026",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Jun 2026",
+          "confidence": 0.9601
+        },
+        {
+          "text": "Aug 2026",
+          "confidence": 0.9996
+        },
+        {
+          "text": "Apr 2026",
+          "confidence": 0.9992
+        },
+        {
+          "text": "Jun 2026",
+          "confidence": 0.9743
+        },
+        {
+          "text": "Aug 2026",
+          "confidence": 0.9836
+        },
+        {
+          "text": "Open",
+          "confidence": 0.9999
+        },
+        {
+          "text": "184.50",
+          "confidence": 0.9977
+        },
+        {
+          "text": "Mkt cap",
+          "confidence": 0.9992
+        },
+        {
+          "text": "450.29B",
+          "confidence": 0.9994
+        },
+        {
+          "text": "Dividend",
+          "confidence": 1.0
+        },
+        {
+          "text": "open",
+          "confidence": 0.7837
+        },
+        {
+          "text": "221.84",
+          "confidence": 1.0
+        },
+        {
+          "text": "Mkt cap",
+          "confidence": 0.999
+        },
+        {
+          "text": "234.39B",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Dividend",
+          "confidence": 0.9999
+        },
+        {
+          "text": "High",
+          "confidence": 0.9998
+        },
+        {
+          "text": "187.94",
+          "confidence": 1.0
+        },
+        {
+          "text": "P/E ratio",
+          "confidence": 0.9608
+        },
+        {
+          "text": "159.68",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Qtrly Div Amt",
+          "confidence": 0.9555
+        },
+        {
+          "text": "High",
+          "confidence": 0.9999
+        },
+        {
+          "text": "233.88",
+          "confidence": 1.0
+        },
+        {
+          "text": "P/E ratio",
+          "confidence": 0.9795
+        },
+        {
+          "text": "4,018.87",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Qtrly Div Amt",
+          "confidence": 0.9995
+        },
+        {
+          "text": "Low",
+          "confidence": 0.9999
+        },
+        {
+          "text": "183.79",
+          "confidence": 1.0
+        },
+        {
+          "text": "52-wk high",
+          "confidence": 0.9997
+        },
+        {
+          "text": "207.52",
+          "confidence": 1.0
+        },
+        {
+          "text": "52-wk low",
+          "confidence": 0.9997
+        },
+        {
+          "text": "106.38",
+          "confidence": 1.0
+        },
+        {
+          "text": "Low",
+          "confidence": 0.9998
+        },
+        {
+          "text": "221.00",
+          "confidence": 1.0
+        },
+        {
+          "text": "52-wk high",
+          "confidence": 0.9976
+        },
+        {
+          "text": "233.88",
+          "confidence": 0.9999
+        },
+        {
+          "text": "52-wk low",
+          "confidence": 0.9823
+        },
+        {
+          "text": "85.68",
+          "confidence": 1.0
+        }
+      ]
+    },
+    {
+      "seconds": 5.99,
+      "frame": "01-0005.99s.jpg",
+      "lines": [
+        {
+          "text": "TUSETO",
+          "confidence": 0.9815
+        }
+      ]
+    },
+    {
+      "seconds": 11.99,
+      "frame": "02-0011.99s.jpg",
+      "lines": [
+        {
+          "text": "THEN LOOK",
+          "confidence": 0.9697
+        },
+        {
+          "text": "SECTORS",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Sector",
+          "confidence": 1.0
+        },
+        {
+          "text": "% Change",
+          "confidence": 0.9702
+        },
+        {
+          "text": "RS Rating",
+          "confidence": 0.9984
+        },
+        {
+          "text": "RS Trend",
+          "confidence": 0.9843
+        },
+        {
+          "text": "Technology",
+          "confidence": 1.0
+        },
+        {
+          "text": "+1.56%",
+          "confidence": 0.9999
+        },
+        {
+          "text": "91",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Strong",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Communication Services",
+          "confidence": 0.9776
+        },
+        {
+          "text": "+1.21%",
+          "confidence": 1.0
+        },
+        {
+          "text": "88",
+          "confidence": 1.0
+        },
+        {
+          "text": "Strong",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Industrials",
+          "confidence": 1.0
+        },
+        {
+          "text": "+0.85%",
+          "confidence": 1.0
+        },
+        {
+          "text": "76",
+          "confidence": 1.0
+        },
+        {
+          "text": "Strong",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Financials",
+          "confidence": 0.9999
+        },
+        {
+          "text": "+0.32%",
+          "confidence": 1.0
+        },
+        {
+          "text": "63",
+          "confidence": 0.9998
+        },
+        {
+          "text": "Neutral",
+          "confidence": 1.0
+        },
+        {
+          "text": "Consumer Discretionary",
+          "confidence": 0.9992
+        },
+        {
+          "text": "+0.26%",
+          "confidence": 0.9999
+        },
+        {
+          "text": "62",
+          "confidence": 1.0
+        },
+        {
+          "text": "Neutral",
+          "confidence": 1.0
+        },
+        {
+          "text": "Utilities",
+          "confidence": 0.9999
+        },
+        {
+          "text": "-0.11%",
+          "confidence": 0.9999
+        },
+        {
+          "text": "48",
+          "confidence": 1.0
+        },
+        {
+          "text": "Weak",
+          "confidence": 1.0
+        },
+        {
+          "text": "Real Estate",
+          "confidence": 0.9549
+        },
+        {
+          "text": "-0.28%",
+          "confidence": 0.9999
+        },
+        {
+          "text": "43",
+          "confidence": 1.0
+        },
+        {
+          "text": "Weak",
+          "confidence": 1.0
+        },
+        {
+          "text": "Basic Materials",
+          "confidence": 1.0
+        },
+        {
+          "text": "-0.45%",
+          "confidence": 1.0
+        },
+        {
+          "text": "37",
+          "confidence": 1.0
+        },
+        {
+          "text": "Weak",
+          "confidence": 1.0
+        },
+        {
+          "text": "Energy",
+          "confidence": 0.9999
+        },
+        {
+          "text": "-1.02%",
+          "confidence": 0.9999
+        },
+        {
+          "text": "28",
+          "confidence": 1.0
+        },
+        {
+          "text": "Weak",
+          "confidence": 1.0
+        },
+        {
+          "text": "Consumer Staples",
+          "confidence": 0.9999
+        },
+        {
+          "text": "-1.15%",
+          "confidence": 0.9999
+        },
+        {
+          "text": "27",
+          "confidence": 1.0
+        },
+        {
+          "text": "Weak",
+          "confidence": 1.0
+        },
+        {
+          "text": "Health Care",
+          "confidence": 0.9965
+        },
+        {
+          "text": "-1.35%",
+          "confidence": 1.0
+        },
+        {
+          "text": "22",
+          "confidence": 1.0
+        },
+        {
+          "text": "Weak",
+          "confidence": 1.0
+        }
+      ]
+    },
+    {
+      "seconds": 17.98,
+      "frame": "03-0017.98s.jpg",
+      "lines": [
+        {
+          "text": "IWM",
+          "confidence": 0.95
+        },
+        {
+          "text": "AND PRICE",
+          "confidence": 0.9968
+        },
+        {
+          "text": "TradesViz",
+          "confidence": 0.9974
+        },
+        {
+          "text": "Note: You can create screener to scan for stocks",
+          "confidence": 0.9969
+        },
+        {
+          "text": "Screener",
+          "confidence": 0.9992
+        },
+        {
+          "text": "Chart",
+          "confidence": 0.9996
+        },
+        {
+          "text": " NY 09:48:44 AM",
+          "confidence": 0.9621
+        },
+        {
+          "text": "onsecutive Red Bars",
+          "confidence": 0.9978
+        },
+        {
+          "text": "New Low of Day Last",
+          "confidence": 0.9967
+        },
+        {
+          "text": "1 min",
+          "confidence": 0.9363
+        },
+        {
+          "text": "Screener Type",
+          "confidence": 0.9975
+        },
+        {
+          "text": "X",
+          "confidence": 0.8011
+        },
+        {
+          "text": "Screener Type",
+          "confidence": 0.9832
+        },
+        {
+          "text": "PBR - 1M",
+          "confidence": 0.9185
+        },
+        {
+          "text": "Maa Votume Range: 1000.0M",
+          "confidence": 0.9368
+        },
+        {
+          "text": "17.10",
+          "confidence": 0.982
+        },
+        {
+          "text": "TICXER",
+          "confidence": 0.8918
+        },
+        {
+          "text": "17.08",
+          "confidence": 0.9111
+        },
+        {
+          "text": "17.06",
+          "confidence": 0.9956
+        },
+        {
+          "text": "100.5050",
+          "confidence": 0.9992
+        },
+        {
+          "text": "11.9000",
+          "confidence": 0.8936
+        },
+        {
+          "text": "14.0300",
+          "confidence": 0.9748
+        },
+        {
+          "text": "13.9000",
+          "confidence": 0.9973
+        },
+        {
+          "text": "72.3500",
+          "confidence": 0.9994
+        },
+        {
+          "text": "14.0100",
+          "confidence": 0.9719
+        },
+        {
+          "text": "14.6800",
+          "confidence": 0.9836
+        },
+        {
+          "text": "43.5350",
+          "confidence": 0.9836
+        },
+        {
+          "text": "87.1700",
+          "confidence": 0.9998
+        },
+        {
+          "text": "43.5350",
+          "confidence": 0.9992
+        },
+        {
+          "text": "43.5350",
+          "confidence": 0.9481
+        },
+        {
+          "text": "09:48:40 ATRO",
+          "confidence": 0.9795
+        },
+        {
+          "text": "09:48:40 TYRA",
+          "confidence": 0.9511
+        },
+        {
+          "text": "H8O 0F8%60",
+          "confidence": 0.7108
+        },
+        {
+          "text": "09:48:40 VELO",
+          "confidence": 0.9443
+        },
+        {
+          "text": "09:48:40 SARO",
+          "confidence": 0.8789
+        },
+        {
+          "text": "09:48:40 SIVR",
+          "confidence": 0.8671
+        },
+        {
+          "text": "09:48:40 PAAS",
+          "confidence": 0.8702
+        },
+        {
+          "text": "09:48:40 XIV",
+          "confidence": 0.8989
+        },
+        {
+          "text": "09:48:40 KMI",
+          "confidence": 0.8508
+        },
+        {
+          "text": "09:4840 NGD",
+          "confidence": 0.7355
+        },
+        {
+          "text": "09:48:40 LUNR",
+          "confidence": 0.9399
+        },
+        {
+          "text": "09A8:40 RDW",
+          "confidence": 0.8361
+        },
+        {
+          "text": "09:4840 DPRO",
+          "confidence": 0.7565
+        },
+        {
+          "text": "09:48:40 RTX",
+          "confidence": 0.9123
+        },
+        {
+          "text": "09:48:40 MRX",
+          "confidence": 0.9201
+        },
+        {
+          "text": "09:4840 LEGN",
+          "confidence": 0.8791
+        },
+        {
+          "text": "09:48:40 NXT",
+          "confidence": 0.9646
+        },
+        {
+          "text": "09:48:35 AG0",
+          "confidence": 0.8585
+        },
+        {
+          "text": "09:48:35 G5K",
+          "confidence": 0.8975
+        },
+        {
+          "text": "09:48:40 RCAT",
+          "confidence": 0.9151
+        },
+        {
+          "text": "09:48:40 ASK",
+          "confidence": 0.9479
+        },
+        {
+          "text": "09:48:40",
+          "confidence": 0.9922
+        },
+        {
+          "text": "09:48:40 PM",
+          "confidence": 0.9919
+        },
+        {
+          "text": "09:48:40 BP",
+          "confidence": 0.8813
+        },
+        {
+          "text": "155.9249",
+          "confidence": 0.9979
+        },
+        {
+          "text": "115.6850",
+          "confidence": 0.9944
+        },
+        {
+          "text": "112.9150",
+          "confidence": 0.9968
+        },
+        {
+          "text": "175.6750",
+          "confidence": 0.9992
+        },
+        {
+          "text": "30.9350",
+          "confidence": 0.9983
+        },
+        {
+          "text": "27.A300",
+          "confidence": 0.9633
+        },
+        {
+          "text": "38.6400",
+          "confidence": 0.9816
+        },
+        {
+          "text": "12.5700",
+          "confidence": 0.982
+        },
+        {
+          "text": "8.8450",
+          "confidence": 0.9374
+        },
+        {
+          "text": "113.2150",
+          "confidence": 0.9986
+        },
+        {
+          "text": "176.1550",
+          "confidence": 0.9908
+        },
+        {
+          "text": "156.3400",
+          "confidence": 0.9525
+        },
+        {
+          "text": "115.7600",
+          "confidence": 0.9982
+        },
+        {
+          "text": "106.8300",
+          "confidence": 0.9739
+        },
+        {
+          "text": "204.9900",
+          "confidence": 0.9931
+        },
+        {
+          "text": "101.9200",
+          "confidence": 0.9363
+        },
+        {
+          "text": "150.7500",
+          "confidence": 0.9951
+        },
+        {
+          "text": "118.8850",
+          "confidence": 0.9924
+        },
+        {
+          "text": "11.5700",
+          "confidence": 0.9397
+        },
+        {
+          "text": "27.5100",
+          "confidence": 0.9595
+        },
+        {
+          "text": "29.6000",
+          "confidence": 0.9967
+        },
+        {
+          "text": "76.1100",
+          "confidence": 0.998
+        },
+        {
+          "text": "80.0450",
+          "confidence": 0.969
+        },
+        {
+          "text": "25.1499",
+          "confidence": 0.9763
+        },
+        {
+          "text": "62.2100",
+          "confidence": 0.9951
+        },
+        {
+          "text": "12.6450",
+          "confidence": 0.9984
+        },
+        {
+          "text": "11.9550",
+          "confidence": 0.9955
+        },
+        {
+          "text": "22.0949",
+          "confidence": 0.997
+        },
+        {
+          "text": "17.8850",
+          "confidence": 0.9297
+        },
+        {
+          "text": "38.6500",
+          "confidence": 0.9908
+        },
+        {
+          "text": "17.9549",
+          "confidence": 0.9941
+        },
+        {
+          "text": "61.0300",
+          "confidence": 0.9874
+        },
+        {
+          "text": "12.1600",
+          "confidence": 0.9691
+        },
+        {
+          "text": "56.6450",
+          "confidence": 0.964
+        },
+        {
+          "text": "33.5800",
+          "confidence": 0.9252
+        },
+        {
+          "text": "08:31:00",
+          "confidence": 0.9974
+        },
+        {
+          "text": "08:42:00",
+          "confidence": 0.9785
+        },
+        {
+          "text": "09:04:00",
+          "confidence": 0.9991
+        },
+        {
+          "text": "09:35:00",
+          "confidence": 0.9923
+        },
+        {
+          "text": "09:45:00",
+          "confidence": 0.9926
+        },
+        {
+          "text": "16.77",
+          "confidence": 0.9173
+        },
+        {
+          "text": "17.04",
+          "confidence": 0.9991
+        },
+        {
+          "text": "17.02",
+          "confidence": 0.9998
+        },
+        {
+          "text": "17.00",
+          "confidence": 0.9975
+        },
+        {
+          "text": "16.98",
+          "confidence": 0.9996
+        },
+        {
+          "text": "16.96",
+          "confidence": 0.999
+        },
+        {
+          "text": "16.94",
+          "confidence": 0.9544
+        },
+        {
+          "text": "16.92",
+          "confidence": 0.9996
+        },
+        {
+          "text": "16.90",
+          "confidence": 0.9983
+        },
+        {
+          "text": "16.88",
+          "confidence": 0.9977
+        },
+        {
+          "text": "16.86",
+          "confidence": 0.9716
+        },
+        {
+          "text": "16.84",
+          "confidence": 0.9999
+        },
+        {
+          "text": "16.82",
+          "confidence": 0.9986
+        },
+        {
+          "text": "16.76",
+          "confidence": 0.9875
+        }
+      ]
+    },
+    {
+      "seconds": 23.98,
+      "frame": "04-0023.98s.jpg",
+      "lines": [
+        {
+          "text": "NEW MONTHLY",
+          "confidence": 0.9837
+        },
+        {
+          "text": "UPTREND - Higher Highs & Higher Lows",
+          "confidence": 0.9931
+        },
+        {
+          "text": "Price action within 52-week range band",
+          "confidence": 0.9992
+        },
+        {
+          "text": "$210",
+          "confidence": 0.9999
+        },
+        {
+          "text": "52-Wk High: $200",
+          "confidence": 0.9939
+        },
+        {
+          "text": "$190",
+          "confidence": 0.9999
+        },
+        {
+          "text": "$170",
+          "confidence": 0.9999
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9998
+        },
+        {
+          "text": "52-WEEK RANGE",
+          "confidence": 0.9998
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9999
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9999
+        },
+        {
+          "text": "$150",
+          "confidence": 0.9998
+        },
+        {
+          "text": "$130",
+          "confidence": 0.9999
+        },
+        {
+          "text": "$110",
+          "confidence": 0.999
+        },
+        {
+          "text": "52-Wk Low: $105",
+          "confidence": 0.9937
+        },
+        {
+          "text": "$90",
+          "confidence": 0.9932
+        }
+      ]
+    },
+    {
+      "seconds": 29.97,
+      "frame": "05-0029.97s.jpg",
+      "lines": [
+        {
+          "text": "IS WHERE",
+          "confidence": 0.9927
+        },
+        {
+          "text": "UPTREND - Higher Highs & Higher Lows",
+          "confidence": 0.9969
+        },
+        {
+          "text": "Price action within 52-week range band",
+          "confidence": 0.9994
+        },
+        {
+          "text": "$210",
+          "confidence": 0.9999
+        },
+        {
+          "text": "52-Wk High: $200",
+          "confidence": 0.9954
+        },
+        {
+          "text": "$190",
+          "confidence": 0.9999
+        },
+        {
+          "text": "$170",
+          "confidence": 0.9999
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9998
+        },
+        {
+          "text": "52-WEEK RANGE",
+          "confidence": 0.9996
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9998
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9999
+        },
+        {
+          "text": "$150",
+          "confidence": 1.0
+        },
+        {
+          "text": "$130",
+          "confidence": 0.9997
+        },
+        {
+          "text": "$110",
+          "confidence": 0.995
+        },
+        {
+          "text": "52-Wk Low: $105",
+          "confidence": 0.9921
+        },
+        {
+          "text": "$90",
+          "confidence": 0.9899
+        }
+      ]
+    },
+    {
+      "seconds": 35.97,
+      "frame": "06-0035.97s.jpg",
+      "lines": [
+        {
+          "text": "CHASE",
+          "confidence": 0.9999
+        },
+        {
+          "text": "532",
+          "confidence": 1.0
+        },
+        {
+          "text": "530",
+          "confidence": 1.0
+        },
+        {
+          "text": "1. STOCK CLIMBS HIGHER",
+          "confidence": 0.9658
+        },
+        {
+          "text": "2. PRICE PULLS BACK",
+          "confidence": 0.9655
+        },
+        {
+          "text": "528",
+          "confidence": 1.0
+        },
+        {
+          "text": "3. VOLATILITY TIGHTENS",
+          "confidence": 0.9964
+        },
+        {
+          "text": "526",
+          "confidence": 1.0
+        },
+        {
+          "text": "524",
+          "confidence": 1.0
+        },
+        {
+          "text": "522",
+          "confidence": 1.0
+        },
+        {
+          "text": "520",
+          "confidence": 1.0
+        },
+        {
+          "text": "518",
+          "confidence": 1.0
+        },
+        {
+          "text": "516",
+          "confidence": 1.0
+        },
+        {
+          "text": "514",
+          "confidence": 1.0
+        },
+        {
+          "text": "512",
+          "confidence": 1.0
+        },
+        {
+          "text": "510",
+          "confidence": 1.0
+        },
+        {
+          "text": "508",
+          "confidence": 1.0
+        },
+        {
+          "text": "Apr 22",
+          "confidence": 0.9989
+        },
+        {
+          "text": "Apr 29",
+          "confidence": 0.9764
+        },
+        {
+          "text": "May 6",
+          "confidence": 0.9914
+        },
+        {
+          "text": "May 13",
+          "confidence": 0.9859
+        },
+        {
+          "text": "May 20",
+          "confidence": 0.9224
+        },
+        {
+          "text": "May 28",
+          "confidence": 0.9889
+        },
+        {
+          "text": "Jun 4",
+          "confidence": 0.9993
+        },
+        {
+          "text": "Jun 11",
+          "confidence": 0.9509
+        },
+        {
+          "text": "Jun 18",
+          "confidence": 0.9898
+        }
+      ]
+    },
+    {
+      "seconds": 41.96,
+      "frame": "07-0041.96s.jpg",
+      "lines": [
+        {
+          "text": "IWM,",
+          "confidence": 0.921
+        },
+        {
+          "text": "DEFINE",
+          "confidence": 0.9999
+        },
+        {
+          "text": "TRADE PLAN",
+          "confidence": 0.9997
+        },
+        {
+          "text": "OPTIONS / EQUITY",
+          "confidence": 0.9807
+        },
+        {
+          "text": "Ticker DATE",
+          "confidence": 0.9981
+        },
+        {
+          "text": "ENTRY",
+          "confidence": 1.0
+        },
+        {
+          "text": "ENTRY PRICE",
+          "confidence": 0.9855
+        },
+        {
+          "text": "DIRECTION",
+          "confidence": 0.9996
+        },
+        {
+          "text": "TIMEFRAME",
+          "confidence": 0.9946
+        },
+        {
+          "text": "SETUP TYPE",
+          "confidence": 0.9966
+        },
+        {
+          "text": "LONG/ SHORT",
+          "confidence": 0.9548
+        },
+        {
+          "text": "Swing /Intraday",
+          "confidence": 0.9937
+        },
+        {
+          "text": "Breakout/Pullback",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Trigger / Confirmation",
+          "confidence": 0.9584
+        },
+        {
+          "text": "STOP, TARGET AND RISK/REWARD",
+          "confidence": 0.973
+        },
+        {
+          "text": "STOP LOSS",
+          "confidence": 0.9946
+        },
+        {
+          "text": "PRICE TARGET",
+          "confidence": 0.9995
+        },
+        {
+          "text": "RISK / REWARD",
+          "confidence": 0.9747
+        },
+        {
+          "text": "$",
+          "confidence": 0.9993
+        },
+        {
+          "text": "6A",
+          "confidence": 0.7772
+        },
+        {
+          "text": ":1",
+          "confidence": 0.9902
+        },
+        {
+          "text": "Max loss per share",
+          "confidence": 0.9894
+        },
+        {
+          "text": "T1 / T2 exit levels",
+          "confidence": 0.9767
+        },
+        {
+          "text": "Min. acceptable 2:1",
+          "confidence": 0.9993
+        },
+        {
+          "text": "POSITION SIZE",
+          "confidence": 0.9997
+        },
+        {
+          "text": "ACCOUNT SIZE",
+          "confidence": 0.9995
+        },
+        {
+          "text": "RISK %",
+          "confidence": 0.9911
+        },
+        {
+          "text": "MAX RISK ($)",
+          "confidence": 0.9618
+        },
+        {
+          "text": "SHARES / CONTRACTS",
+          "confidence": 0.9843
+        },
+        {
+          "text": "$",
+          "confidence": 0.9991
+        },
+        {
+          "text": "% per trade",
+          "confidence": 0.9961
+        },
+        {
+          "text": "S",
+          "confidence": 0.8015
+        },
+        {
+          "text": "units",
+          "confidence": 0.9999
+        },
+        {
+          "text": "TRADE DETAILS",
+          "confidence": 0.9996
+        },
+        {
+          "text": "EXPIRY",
+          "confidence": 0.9999
+        },
+        {
+          "text": "STRIKE",
+          "confidence": 0.9999
+        },
+        {
+          "text": "OPTION TYPE Call/ Put",
+          "confidence": 0.9714
+        },
+        {
+          "text": "PREMIUM",
+          "confidence": 0.9993
+        },
+        {
+          "text": "CATALYST Earnings / Technical/ News",
+          "confidence": 0.9536
+        },
+        {
+          "text": "TRADE NOTES",
+          "confidence": 0.9976
+        }
+      ]
+    },
+    {
+      "seconds": 47.96,
+      "frame": "08-0047.96s.jpg",
+      "lines": [
+        {
+          "text": "IWM,",
+          "confidence": 0.8734
+        },
+        {
+          "text": "MANAGEMENT",
+          "confidence": 0.9999
+        },
+        {
+          "text": "TRADE PLAN",
+          "confidence": 0.9998
+        },
+        {
+          "text": "OPTIONS / EQUITY",
+          "confidence": 0.9813
+        },
+        {
+          "text": "Ticker DATE",
+          "confidence": 0.9985
+        },
+        {
+          "text": "ENTRY",
+          "confidence": 0.9999
+        },
+        {
+          "text": "ENTRY PRICE",
+          "confidence": 0.9817
+        },
+        {
+          "text": "DIRECTION",
+          "confidence": 0.9999
+        },
+        {
+          "text": "TIMEFRAME",
+          "confidence": 0.9999
+        },
+        {
+          "text": "SETUP TYPE",
+          "confidence": 0.9971
+        },
+        {
+          "text": "LONG/SHORT",
+          "confidence": 1.0
+        },
+        {
+          "text": "Swing /Intraday",
+          "confidence": 0.9957
+        },
+        {
+          "text": "Breakout/Pullback",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Trigger / Confirmation",
+          "confidence": 0.9593
+        },
+        {
+          "text": "STOP, TARGET AND RISK/REWARD",
+          "confidence": 0.977
+        },
+        {
+          "text": "STOP LOSS",
+          "confidence": 0.999
+        },
+        {
+          "text": "PRICE TARGET",
+          "confidence": 0.9998
+        },
+        {
+          "text": "RISK / REWARD",
+          "confidence": 0.9838
+        },
+        {
+          "text": "$",
+          "confidence": 0.9999
+        },
+        {
+          "text": ":1",
+          "confidence": 0.9916
+        },
+        {
+          "text": "Max loss per share",
+          "confidence": 0.9956
+        },
+        {
+          "text": "T1 / T2 exit levels",
+          "confidence": 0.9774
+        },
+        {
+          "text": "Min. acceptable 2:1",
+          "confidence": 0.9784
+        },
+        {
+          "text": "POSITION SIZE",
+          "confidence": 0.9997
+        },
+        {
+          "text": "ACCOUNT SIZE",
+          "confidence": 0.9997
+        },
+        {
+          "text": "RISK %",
+          "confidence": 0.9923
+        },
+        {
+          "text": "MAX RISK ($)",
+          "confidence": 0.9567
+        },
+        {
+          "text": "SHARES / CONTRACTS",
+          "confidence": 0.9828
+        },
+        {
+          "text": "$",
+          "confidence": 0.9995
+        },
+        {
+          "text": "% per trade",
+          "confidence": 0.9355
+        },
+        {
+          "text": "units",
+          "confidence": 0.9999
+        },
+        {
+          "text": "TRADE DETAILS",
+          "confidence": 0.9997
+        },
+        {
+          "text": "EXPIRY",
+          "confidence": 0.9999
+        },
+        {
+          "text": "STRIKE",
+          "confidence": 1.0
+        },
+        {
+          "text": "OPTION TYPE Call/ Put",
+          "confidence": 0.9659
+        },
+        {
+          "text": "PREMIUM",
+          "confidence": 0.9977
+        },
+        {
+          "text": "CATALYST Earnings / Technical / News",
+          "confidence": 0.9613
+        },
+        {
+          "text": "TRADE NOTES",
+          "confidence": 0.9994
+        }
+      ]
+    },
+    {
+      "seconds": 53.95,
+      "frame": "09-0053.95s.jpg",
+      "lines": [
+        {
+          "text": "TRADES",
+          "confidence": 0.9999
+        },
+        {
+          "text": "IWM, 5",
+          "confidence": 0.9348
+        }
+      ]
+    }
+  ]
+}

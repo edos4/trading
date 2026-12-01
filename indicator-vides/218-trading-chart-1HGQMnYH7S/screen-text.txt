@@ -1,0 +1,66 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+i
+\
+=
+
+[3.48s frame 01-0003.48s.jpg]
+USED
+
+[6.96s frame 02-0006.96s.jpg]
+an
+nt: 750
+ONS
+I?
+KRAB
+Y
+a
+
+[10.44s frame 03-0010.44s.jpg]
+, and strategies
+FAVORITES
+W UT Bot Alerts
+TRADING
+COMMUNITY
+UT Bot Alerts
+~
+Strategy for UT Bot Alcs
+St
+Multi-Timeframe 7 Sot
+Cyatophilum Ultimate Trading Bot [ALERTSE...
+&
+UTBOT
+
+[13.91s frame 04-0013.91s.jpg]
+UT Bot Alerts
+Inputs
+Style
+Visibility
+TRADING
+Key Vaule. 'This changes the sensitivity
+1
+ATR Period
+10
+(_) Signals from Heikin Ashi Candles
+Defaults
+Mh
+
+[17.39s frame 05-0017.39s.jpg]
+UT Bot Alerts
+Inputs
+Style
+Visibility
+Key Vaule. 'This chan
+ATR Period
+52
+Signals from Heikin Ashi
+Defaults
+vw
+My
+KEY
+
+[20.87s frame 06-0020.87s.jpg]
+
+[24.35s frame 07-0024.35s.jpg]
+hal

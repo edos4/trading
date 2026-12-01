@@ -1,0 +1,174 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0004.72] Most momentum indicators tell you the market is overbought or oversold, but they never tell you
+[0004.72–0009.28] when to actually enter or exit. Now you're stuck waiting, second guessing, and by the time you
+[0009.28–0013.28] act, the opportunity is gone. In this video, I'm going to show you this powerful sequence
+[0013.28–0017.04] detection indicator. Break down when to trade reversals versus continuations,
+[0017.04–0021.28] and give you the exact settings to filter noise and catch clean signals. Let's get into it.
+[0021.28–0024.24] First, head over to TradingView and pull up any chart you want. I'm using the
+[0024.24–0029.56] the one-hour time frame on EURUSD, but this works on any time frame, any market. Click
+[0029.56–0033.36] on indicators and type in rally-based drop signals. Make sure you select the one by
+[0033.36–0037.36] Lux Algo. Now this isn't your regular momentum indicator. No, this is much better. Most
+[0037.36–0043.20] momentum tools like RSI and MACD smooth price data and lag behind the market. But
+[0043.20–0047.48] this one, it reads raw candle sequences in real time, labeling every single candle
+[0047.48–0050.92] and identifying patterns that show momentum shifts as they develop. When you take a
+[0050.92–0055.00] a closer look, you'll notice the indicator categorizes every candle into one of three
+[0055.00–0056.00] types.
+[0056.00–0057.00] 1.
+[0057.00–0058.00] Rally Candles
+[0058.00–0059.00] 2.
+[0059.00–0060.84] Or more consecutive bullish candles, which means demand is in control, and buyers are pushing
+[0060.84–0062.24] price higher with momentum.
+[0062.24–0063.24] 2.
+[0063.24–0064.24] Drop Candles
+[0064.24–0065.24] 2.
+[0065.24–0067.16] Or more consecutive bearish candles, which means supply is dominating, and sellers are
+[0067.16–0068.76] driving price lower with force.
+[0068.76–0069.76] 3.
+[0069.76–0070.76] Base Candles
+[0070.76–0073.68] A single candle that breaks the previous trend direction, which signals consolidation,
+[0073.68–0076.16] meaning the market is catching its breath before the next move.
+[0076.16–0077.56] Now here's where it gets powerful.
+[0077.56–0081.96] The indicator identifies four specific sequence patterns by combining these candle types.
+[0081.96–0087.02] RBD, Rally Base Drop, a reversal pattern showing distribution where price rallies, pauses, then
+[0087.02–0088.80] drops, and sellers took control.
+[0088.80–0094.00] DBR, Drop Base Rally, a reversal pattern showing accumulation where price drops, pauses, then
+[0094.00–0095.88] rallies and buyers took control.
+[0095.88–0100.44] RBR, Rally Base Rally, a continuation pattern where price rallies, takes a brief pause,
+[0100.44–0102.96] then continues rallying with sustained bullish pressure.
+[0102.96–0108.12] DbD, Drop Base Drop, a continuation pattern where price drops, pauses briefly, then continues
+[0108.12–0110.24] dropping with sustained bearish pressure.
+[0110.24–0116.28] Each pattern is labeled directly on your chart with small RbD, DbR, RbR, or DbD tags.
+[0116.28–0119.64] You'll also see bar coloring that makes sequences instantly visible.
+[0119.64–0123.20] Most traders struggle because they rely on random signals without a clear system.
+[0123.20–0126.72] That's why we focus on structured strategies and automation, so you can study how these
+[0126.72–0130.10] tools work step by step, without guesswork or emotions.
+[0130.10–0133.22] If you want to learn more and see exactly how these strategies are applied in real
+[0133.22–0135.94] market conditions, click the first link in the description.
+[0135.94–0139.90] Before we get into the strategy, let's optimize your settings for insane accuracy.
+[0139.90–0142.14] Double click on the indicator to open the settings panel.
+[0142.14–0143.50] First you'll see sequences.
+[0143.50–0146.06] You can toggle any of the four patterns on or off.
+[0146.06–0149.50] This is powerful because you can customize the indicator based on your trading style.
+[0149.50–0155.26] If you only trade reversals, you can disable RBR and DBD and keep only RBD and DBR
+[0155.26–0156.26] enabled.
+[0156.26–0158.54] If you prefer continuation trades, do the opposite.
+[0158.54–0160.46] Enable RBR and DbD.
+[0160.46–0161.46] Disable the reversals.
+[0161.46–0163.80] We'll cover when to use each in the strategy section.
+[0163.80–0165.26] Next is bar color logic.
+[0165.26–0166.50] Here you have three options.
+[0166.50–0170.30] Full color, which paints the entire rally or drop sequence, including the first candle
+[0170.30–0171.30] historically.
+[0171.30–0174.50] This is great when you're learning because it trains your eye to see complete sequences.
+[0174.50–0177.42] Color on detection, which only colors the candle where the sequence is actually
+[0177.42–0178.42] detected.
+[0178.42–0179.86] The second candle of a rally or drop.
+[0179.86–0182.82] This option keeps your chart cleaner and doesn't change historical bars.
+[0182.82–0185.82] No color, which keeps only the labels visible for a minimalist setup.
+[0185.82–0189.22] I recommend starting with full color to build your pattern recognition, then switching to
+[0189.22–0191.38] color on detection once you're comfortable.
+[0191.38–0197.38] Label size, which controls how big the RBD, DBR, RBR, DBD tags appear.
+[0197.38–0201.18] Set this to normal or large for higher time frame charts so you don't miss detections
+[0201.18–0202.42] when zoomed out.
+[0202.42–0204.50] Now let me show you how to trade these sequences.
+[0204.50–0207.38] We're going to break this into two distinct approaches.
+[0207.38–0209.62] Reversal trades and a continuation trades.
+[0209.62–0212.02] For reversal trades, RBD and DBR.
+[0212.02–0215.46] First, head into your settings and disable RBR and DbD,
+[0215.46–0218.70] as we only want to see reversal patterns, RbD and DbR.
+[0218.70–0220.38] Now to trade them, you need context.
+[0220.38–0222.42] These reversal sequences are most powerful
+[0222.42–0223.70] when they appear at key levels.
+[0223.70–0225.28] Support, resistance, order blocks,
+[0225.28–0226.50] or major structure zones.
+[0226.50–0228.26] Look for RbD at resistance,
+[0228.26–0230.70] area where price has been rallying, rally candles,
+[0230.70–0232.18] till it reaches a resistance zone,
+[0232.18–0234.10] prints a base candle showing hesitation,
+[0234.10–0235.92] then starts forming drop candles.
+[0235.92–0238.98] As soon as you see that RbD label appear at resistance,
+[0238.98–0239.82] that's your signal
+[0239.82–0241.90] that supply overwhelmed demand at this level.
+[0241.90–0244.30] You can enter immediately when the RBD prints,
+[0244.30–0246.30] or you can wait for additional confirmation
+[0246.30–0247.66] like a bearish structure change.
+[0247.66–0249.86] Place your stop loss above the resistance zone,
+[0249.86–0251.42] above the highest point of the sequence
+[0251.42–0253.38] and target 1.5 times your risk
+[0253.38–0258.03] or the next major support level.
+[0258.03–0260.29] Now look for DBR at support.
+[0260.29–0262.53] Area where price has been dropping, drop candles,
+[0262.53–0263.77] till it reaches a support zone,
+[0263.77–0264.65] prints a base candle,
+[0264.65–0266.21] then starts forming rally candles.
+[0266.21–0268.69] That DBR label at support is your signal
+[0268.69–0270.25] that demand overwhelmed supply.
+[0270.25–0271.49] This signals accumulation,
+[0271.49–0273.57] which means institutions are buying the dip.
+[0273.57–0276.61] Enter when the DBR prints, or wait for a bullish structure,
+[0276.61–0277.53] change confirmation.
+[0277.53–0279.45] Place your stop loss below the support zone
+[0279.45–0284.05] and target 1.5 times your risk.
+[0284.05–0286.65] For continuation traits, RBR and DbD.
+[0286.65–0288.17] Head back into settings and flip it.
+[0288.17–0290.33] Disable RbD and DbR.
+[0290.33–0292.81] Enable only RBR and DbD,
+[0292.81–0295.01] because continuation sequences work differently.
+[0295.01–0296.55] Here, you're looking for these patterns
+[0296.55–0298.85] after a structure change has already occurred,
+[0298.85–0300.17] as confirmation that momentum
+[0300.17–0301.77] is still building in the trend direction.
+[0301.77–0303.05] For RBR continuation,
+[0303.05–0304.49] wait for a bullish structure change
+[0304.49–0305.55] or break of structure.
+[0305.55–0307.59] This confirms the trend is shifting to bullish.
+[0307.59–0309.47] Now watch for price to print rally candles,
+[0309.47–0311.59] pause with the base, then print more rally candles.
+[0311.59–0314.47] That RBR sequence is your continuation entry,
+[0314.47–0315.99] which means the market took a breath
+[0315.99–0317.43] and is ready to continue higher.
+[0317.43–0318.59] The key here is timing.
+[0318.59–0321.19] You wanna enter before the next break of structure,
+[0321.19–0323.01] not after, because if you wait too long,
+[0323.01–0324.75] you risk buying at the top of the move.
+[0324.75–0326.75] This is where you can layer in a timing filter
+[0326.75–0329.03] like RSI or stochastic.
+[0329.03–0330.67] For DbD continuation,
+[0330.67–0332.23] wait for a bearish structure change
+[0332.23–0334.23] confirming downtrend, watch for drop candles,
+[0334.23–0335.99] base pause, more drop candles.
+[0335.99–0338.71] That DBD label is your continuation entry.
+[0338.71–0340.63] Enter before the next break of structure.
+[0340.63–0342.35] You can use RSI above 50,
+[0342.35–0347.08] as confirmation you're not selling into exhaustion.
+[0347.08–0349.32] Before I show you the next strategy, remember this,
+[0349.32–0350.80] learning indicators is one thing,
+[0350.80–0352.80] but applying them within a structured process
+[0352.80–0353.98] is what really matters.
+[0353.98–0355.92] That's exactly why we've created a place
+[0355.92–0357.44] where you can review these strategies,
+[0357.44–0358.52] see live examples,
+[0358.52–0360.52] and study them in real market conditions.
+[0360.52–0362.40] Just click the first link in the description
+[0362.40–0364.12] whenever you're ready to explore further.
+[0364.12–0366.36] Now, different markets require different settings.
+[0366.36–0367.92] So let's optimize for each one.
+[0367.92–0370.36] For forex pairs, keep all default settings.
+[0370.36–0372.12] Focus on trading sequences during London
+[0372.12–0373.56] and New York session overlaps
+[0373.56–0375.24] when institutional flow is highest.
+[0375.24–0378.44] Also combine RBD, DBR with order blocks
+[0378.44–0379.88] for the cleanest reversal setups.
+[0379.88–0381.46] For crypto, all settings work well.
+[0381.46–0383.18] The five minute to one hour time frames
+[0383.18–0384.44] show the cleanest sequences.
+[0384.44–0386.74] Crypto's volatility makes continuation patterns.
+[0386.74–0390.64] RBR, DBR particularly reliable after structure breaks
+[0390.64–0392.48] because momentum tends to extend further
+[0392.48–0393.72] than in traditional markets.
+[0393.72–0398.14] For stocks, use the daily timeframe for swing trades combining sequences with earnings patterns.
+[0398.14–0400.36] For day trading, the 5-minute chart works well.
+[0400.36–0403.60] For futures, the 15-minute to 1-hour timeframes are optimal.
+[0403.60–0407.02] Pay special attention to sequences forming around major economic releases, as these
+[0407.02–0409.00] often mark the beginning of sustained moves.
+[0409.00–0410.72] Thanks for watching, and see you in the next one.

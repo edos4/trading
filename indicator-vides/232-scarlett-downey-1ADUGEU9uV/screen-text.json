@@ -1,0 +1,177 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "ind strategies",
+          "confidence": 0.9421
+        },
+        {
+          "text": "SCRIPT NAME",
+          "confidence": 0.9554
+        },
+        {
+          "text": "Chart Patterns Pro - Chart Patterns @",
+          "confidence": 0.9303
+        },
+        {
+          "text": "Cloud Band Signals™ - VIP Indicators",
+          "confidence": 0.9453
+        },
+        {
+          "text": "Market Prediction Indicator™ - VIP Ind",
+          "confidence": 0.9416
+        },
+        {
+          "text": "Support & Resistance Matrix™ - VIP Ir",
+          "confidence": 0.9233
+        },
+        {
+          "text": "The Trend Navigator™ - VIP Indicators",
+          "confidence": 0.9436
+        },
+        {
+          "text": "VIP Auto Trend Lines - Chart Patterns",
+          "confidence": 0.9496
+        },
+        {
+          "text": "VIP Breakout Levels - Chart Patterns |",
+          "confidence": 0.9439
+        },
+        {
+          "text": "VIP Market Scanner™ - VIP Indicators",
+          "confidence": 0.9422
+        },
+        {
+          "text": "VIP Market Scanner™ - VIP Indicators",
+          "confidence": 0.943
+        }
+      ]
+    },
+    {
+      "seconds": 3.39,
+      "frame": "01-0003.39s.jpg",
+      "lines": [
+        {
+          "text": "Predicted Outcome",
+          "confidence": 0.9639
+        },
+        {
+          "text": "‘ not ‘an indicator...",
+          "confidence": 0.9006
+        },
+        {
+          "text": "its a MONSTER ©",
+          "confidence": 0.8529
+        },
+        {
+          "text": "‘SELL",
+          "confidence": 0.8081
+        }
+      ]
+    },
+    {
+      "seconds": 6.79,
+      "frame": "02-0006.79s.jpg",
+      "lines": [
+        {
+          "text": "Predicted Outcome",
+          "confidence": 0.964
+        },
+        {
+          "text": "4",
+          "confidence": 0.8734
+        },
+        {
+          "text": "+",
+          "confidence": 0.962
+        },
+        {
+          "text": "<",
+          "confidence": 0.9285
+        },
+        {
+          "text": ">",
+          "confidence": 0.9443
+        },
+        {
+          "text": "o",
+          "confidence": 0.5821
+        }
+      ]
+    },
+    {
+      "seconds": 10.18,
+      "frame": "03-0010.18s.jpg",
+      "lines": [
+        {
+          "text": "“Target: 0.00775 (0.68%) 77.8, Amount: 26.5",
+          "confidence": 0.7773
+        },
+        {
+          "text": "Predicted Outcome",
+          "confidence": 0.9651
+        },
+        {
+          "text": "<",
+          "confidence": 0.9261
+        },
+        {
+          "text": ">",
+          "confidence": 0.955
+        },
+        {
+          "text": "o",
+          "confidence": 0.6912
+        }
+      ]
+    },
+    {
+      "seconds": 13.57,
+      "frame": "04-0013.57s.jpg",
+      "lines": [
+        {
+          "text": "Predicted Outcome",
+          "confidence": 0.9654
+        }
+      ]
+    },
+    {
+      "seconds": 16.96,
+      "frame": "05-0016.96s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.707
+        }
+      ]
+    },
+    {
+      "seconds": 20.36,
+      "frame": "06-0020.36s.jpg",
+      "lines": [
+        {
+          "text": "q",
+          "confidence": 0.7604
+        }
+      ]
+    },
+    {
+      "seconds": 23.75,
+      "frame": "07-0023.75s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.8719
+        },
+        {
+          "text": "|",
+          "confidence": 0.9542
+        }
+      ]
+    }
+  ]
+}

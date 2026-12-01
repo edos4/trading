@@ -1,0 +1,376 @@
+[
+  {
+    "index": 281,
+    "title": "RSI cheat sheet: extreme levels, regular divergence, and trendline breaks",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "The infographic has three paired ideas: RSI below30/above70, bullish/bearish regular divergence, and aligned breaks of price/RSI trendlines. These are different observations, not one automatically validated system.",
+      "How to use or reproduce it": "1. Extreme-level panels call RSI<30 oversold and RSI>70 overbought. Treat them as conditions rather than immediate orders.\n2. Bullish divergence: price makes a lower low while RSI makes a higher low. Bearish: price makes a higher high while RSI makes a lower high. Match the same swing times.\n3. The bottom examples draw trendlines on price and RSI and illustrate a break in the intended direction.\n4. Choose one explicit trigger and define pivot confirmation, stop and exit before testing.\n5. Do not combine all panels after seeing which predicted the selected outcome.",
+      "Missing rules and evidence limits": "RSI length/source, timeframe, pivot lag, trendline anchors, buffer, target and size are absent. RSI can stay extreme during a trend. The slogan about spotting reversals before they happen is not demonstrated by static schematics. A divergence requires later pivot confirmation under many implementations."
+    },
+    "evidence": "The original full-size cheat sheet was inspected for 30/70, the two divergence definitions and the lower price/RSI trendline panels."
+  },
+  {
+    "index": 282,
+    "title": "Breakout entry versus waiting for a pullback",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "FinShala with Priya’s static image compares an immediate resistance breakout with a later return to the broken level. It calls the first more aggressive and the second more conservative, while acknowledging that a pullback may never occur.",
+      "How to use or reproduce it": "1. Mark the prior resistance before the break.\n2. Breakout branch: define a close/penetration trigger above it and act only after that event.\n3. Pullback branch: let the break occur, wait for a return toward old resistance/new support, then require a declared confirmation.\n4. Keep each branch’s missed opportunities and failures separate.\n5. Add invalidation, target, size and expiry; the source does not supply them.",
+      "Missing rules and evidence limits": "The image mentions momentum/volume but gives no thresholds. A pullback is not inherently safe and can continue through support. The training-batch caption is promotional, not an extension of this entry comparison. No instrument, timeframe or performance evidence is provided."
+    },
+    "evidence": "All original samples show Ways to Enter a Trade with Breakout and Pullback panels and the no-pullback caveat."
+  },
+  {
+    "index": 283,
+    "title": "Three breakout contexts: downtrend reversal, double top, and distribution break",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "FX PULSE’s static worksheet combines an upward downtrend-line break/higher low, a later double-top neckline reversal, and a subsequent distribution-range breakdown. Smaller diagrams explicitly separate the three contexts.",
+      "How to use or reproduce it": "1. For the initial bullish reversal, identify the declining structure and the break that later holds a higher low.\n2. For the double top, mark both peaks and the intervening neckline; the bearish break is a different setup.\n3. For distribution continuation, mark the sideways lower range and its eventual downside break.\n4. Preserve each reference before the respective event.\n5. Define separate triggers, stops, targets and sizes instead of treating the whole idealized path as one prediction.",
+      "Missing rules and evidence limits": "No instrument, timeframe, close/retest rule, zone tolerance, buffer or tested sample is supplied. The worksheet compresses selected successful transitions into one story; actual ranges can break either way and a double top can fail."
+    },
+    "evidence": "All original samples show Mastering Breakout Trading and the three labeled lower panels."
+  },
+  {
+    "index": 284,
+    "title": "Order-block short from an upper reaction after a local structure break",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "Gold master’s animation marks an overhead gray supply/order-block area after an advance, highlights the bearish reaction and a lower structure reference, then adds a short rectangle and reveals a decline.",
+      "How to use or reproduce it": "1. Mark the upper gray area and preceding high before the retest.\n2. Observe the bearish departure and relevant lower structural break.\n3. Wait for the illustrated return into the upper region.\n4. The short drawing places risk above the area and reward toward the prior lower structure.\n5. Specify an actual rejection/close trigger, buffer and size independently.",
+      "Missing rules and evidence limits": "The clip gives no reliable instrument/timeframe, origin-candle rule, exact trigger, target ratio, expiry or complete order record. The title Order block model and selected decline do not establish standing institutional sell orders. External Telegram material was not reviewed."
+    },
+    "evidence": "Original frames show the upper gray region, later retest/short rectangle and selected downside move."
+  },
+  {
+    "index": 285,
+    "title": "A 24-picture pattern reference: continuation and reversal families",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "The photographed reference groups eight bullish, eight bearish and eight reversal schematics, with small entry/stop arrows. It is a vocabulary chart rather than twenty-four complete executable strategies.",
+      "How to use or reproduce it": "1. Bullish group: flag, pennant, cup with handle, ascending triangle, symmetrical triangle, measured move up, ascending scallop and three rising valleys.\n2. Bearish group: flag, pennant, inverted cup/handle, descending triangle, symmetrical triangle, measured move down, scallop variant and three descending peaks.\n3. Reversal group: double bottom, diamond bottom, rectangle top, head-and-shoulders top, double top, diamond top, rectangle bottom and inverse/bottom head-and-shoulders.\n4. For any selected family, distinguish a developing shape from its completed boundary break.\n5. Replace tiny schematic arrows with explicit anchor, confirmation, invalidation and target rules before testing.",
+      "Missing rules and evidence limits": "The page supplies no instrument, timeframe, tolerances, durations, cost model or performance sample. A symmetrical triangle is shown in both directional groups, illustrating the importance of context rather than a fixed direction. Printed family names and buy/sell arrows do not guarantee the next move."
+    },
+    "evidence": "All original samples show the same FX King Signals24-schematic reference and its three group headings."
+  },
+  {
+    "index": 286,
+    "title": "Head-and-shoulders reversal after rising support breaks and retests",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "Market Crafted’s diagram and detailed caption trace an uptrend, a large bearish trendline break, a recovery that forms a lower right shoulder, and a later neckline breakdown. The local structure sequence matters more than recognizing three peaks alone.",
+      "How to use or reproduce it": "1. Establish the prior HH/HL sequence and rising support.\n2. Mark the first major bearish departure through that line.\n3. Wait for the return toward broken support and failure below the head; this forms the illustrated right shoulder/lower high.\n4. Mark the neckline from the intervening lows.\n5. The decisive break below it is the caption’s bearish confirmation. Define exact entry/stop/target separately.",
+      "Missing rules and evidence limits": "The graphic appears to place RS left of the head and LS right of it, reversing conventional shoulder names. Follow the chronological peaks and the caption’s post-head lower-high description rather than copying those swapped labels. The caption asserts institutional offloading and high-volume selling but supplies no participant data or quantified volume rule. No timeframe, instrument, neckline tolerance, order timing, stop buffer, size or target formula is provided. A line break or right shoulder can be reclaimed instead of continuing."
+    },
+    "evidence": "Original infographic labels HH/HL, LS/RS, trendline retest, new low and neckline; the full caption explains all four phases."
+  },
+  {
+    "index": 287,
+    "title": "Pro Scalper tool selection and selected signal/target regions",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "Profit Pro searches Pro Scalper, then shows red/green signals, trend bands and boxed risk/reward-style areas on selected charts. The reel invites trying the tool without disclosing its mechanics.",
+      "How to use or reproduce it": "1. Select the exact Pro Scalper version and record inputs.\n2. Establish first signal availability and whether labels revise.\n3. Capture entry, stop and target values prospectively rather than inferring them from completed rectangles.\n4. Define position size, exit priority, repeat-signal handling and expiry.\n5. Evaluate all signals and costs across later data.",
+      "Missing rules and evidence limits": "No formula, full setting set, timeframe policy, executed ledger or audited expectancy is supplied. A historical buy/sell marker and target box are chart objects, not proof of a real filled order. The music token is not instruction."
+    },
+    "evidence": "Original samples show the Pro Scalper search and subsequent selected signal/band/box montage."
+  },
+  {
+    "index": 288,
+    "title": "A bullish block retest and upper-liquidity objective on a selected chart",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "Smart Money Legends displays a lower blue region explicitly labeled Breaker Block, a nearby reaction area, bullish structure labels, an upper horizontal liquidity target and a selected long rectangle. Price is shown after substantial favorable movement.",
+      "How to use or reproduce it": "1. Identify the original bullish break and the lower block that preceded it.\n2. Mark the retest/reaction region before later continuation.\n3. The position drawing places the long near that region with risk below and an upper prior-high/liquidity objective.\n4. Specify a touch, reclaim or local structure trigger independently.\n5. Track the timing of any label changes and actual fills before measuring results.",
+      "Missing rules and evidence limits": "No reliable instrument, timeframe, block construction, trigger candle, stop buffer, size or full trade ledger is supplied. The generic SMC/FVG caption cannot establish an unseen rule. The already-developed rally is a selected example."
+    },
+    "evidence": "Original sampled frames show the lower blue zone, long rectangle, upper reference and favorable continuation."
+  },
+  {
+    "index": 289,
+    "title": "Bullish demand reaction and a prior-high liquidity target",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "SMC Lab Fx shows a lower gray demand/origin area, a bullish rebound through local structure, and a long rectangle aimed at an upper buy-side liquidity line. The selected chart emphasizes displacement after the lower reaction.",
+      "How to use or reproduce it": "1. Mark the lower origin area and the upper swing/liquidity reference before the rebound.\n2. Observe the local recovery/structure change.\n3. The gray region is labeled Breaker Block, and a narrower pink POI sits above/overlaps it. The illustrated long enters at the POI, with the stop below the POI but above the gray block’s full low; do not substitute a stop below the entire breaker block as though that were the pictured trade.\n4. Use the upper horizontal reference as the example objective.\n5. Define exact zone boundaries, confirmation, order type and size independently.",
+      "Missing rules and evidence limits": "The silent source does not supply instrument/timeframe, pivot scale, block formula, buffer, target tolerance or an execution history. The general liquidity/BOS/CHoCH caption is descriptive. A liquidity label does not make the upper target inevitable."
+    },
+    "evidence": "All original samples show essentially the same selected bullish chart, lower gray zone and upper buy-side line."
+  },
+  {
+    "index": 290,
+    "title": "A buy-or-sell quiz resolved with a rising-channel continuation example",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "Trade_the_forex asks viewers to choose a direction from an unfinished upward swing/pullback. The final reveal overlays a rising channel, lower support and a long-position rectangle with an upper target.",
+      "How to use or reproduce it": "1. Identify the upward swing and its current pullback.\n2. Preserve any rising-channel anchors before future bars.\n3. The final example favors continuation from the lower/support area, with risk below and reward higher.\n4. Supply an actual rejection/close trigger rather than treating the countdown as a decision rule.\n5. Include failed channel holds and trades that never trigger when evaluating it.",
+      "Missing rules and evidence limits": "No timeframe, instrument, entry algorithm, stop buffer, target ratio or size is taught. A final channel fitted over a completed chart may use hindsight. The selected favorable answer does not establish that direction was knowable during the quiz."
+    },
+    "evidence": "Original samples show the Buy or Sell countdown and final rising-channel/long reveal; the short speech only poses the question."
+  },
+  {
+    "index": 291,
+    "title": "Price-action pattern silhouettes grouped into buy and sell examples",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "Tradewiser Academy’s static sheet places bearish breakout/reversal silhouettes above a Sell label and bullish mirrors below Buy. It includes multi-peak tops/bottoms, wedges, triangles, flags, diamonds and ranges without naming every shape.",
+      "How to use or reproduce it": "1. Use the sheet to practice distinguishing repeated peaks, converging boundaries, corrective channels and flat ranges.\n2. Identify the boundary that must break before the pictured directional arrow is eligible.\n3. Keep bullish and bearish mirror patterns as separate definitions.\n4. Choose one family and specify pivot delay, tolerance, duration and confirmation before backtesting.\n5. Add stop, objective, size and failure handling; the silhouettes are not complete orders.",
+      "Missing rules and evidence limits": "No instrument, timeframe, quantitative definitions, entry/exit rules or performance evidence is supplied. Similar silhouettes can arise in different contexts, and a boundary break can fail. The graphic should be treated as a recognition aid, not a guaranteed buy/sell map."
+    },
+    "evidence": "All original samples show the same Price Action Patterns silhouettes with Sell and Buy group labels."
+  },
+  {
+    "index": 292,
+    "title": "Volatility Gated Supertrend with ATR 17 and multiplier 4",
+    "method": "manual synthesis of full short transcript, caption and original chart evidence",
+    "sections": {
+      "What it does": "The reel selects Volatility Gated Supertrend [BackQuant], claims it filters chop, and demonstrates buy signals and partial-profit lines. The search screen clarifies the author/name misrecognized in speech.",
+      "How to use or reproduce it": "1. Select the exact BackQuant script/version.\n2. Set ATR multiplier 4 and ATR length 17 as narrated.\n3. The stated action is long on a buy signal.\n4. Take partial profits when price reaches the displayed target lines, but define quantity allocation and what happens to the remaining stop separately.\n5. Supply initial invalidation, exit priority, size and signal timing before testing.",
+      "Missing rules and evidence limits": "The 17.04s panel shows Volatility Gate checked, Fast ATR 7, Slow ATR 50 and Gate Threshold 0.75, with Show Signals, Trend Fill and Show Gate Status checked. The gate formula, target calculations, full inputs, timeframe and complete short mirror are not disclosed. A partial-profit instruction without quantities does not define realized results. The chop-filter and best-indicator claims are not independently validated."
+    },
+    "evidence": "4–19s script/input setup; 23–30s long and partial target lines; original search screen confirms BackQuant."
+  },
+  {
+    "index": 293,
+    "title": "A five-step process simplification framework applied to trading research",
+    "method": "manual synthesis of full short transcript, caption and original chart evidence",
+    "sections": {
+      "What it does": "The speaker attributes a five-stage algorithm to Elon Musk: question requirements, delete unnecessary parts, simplify/optimize, accelerate, then automate. The reel applies the sequence as a general business/trading mental model, not a market signal.",
+      "How to use or reproduce it": "1. Question whether each strategy requirement serves a measurable purpose.\n2. Remove rules only through a versioned comparison, preserving the original baseline.\n3. Simplify the remaining definitions and test whether any added complexity actually contributes.\n4. Improve research/execution speed only after correctness is established.\n5. Automate the stable process with explicit monitoring and risk controls. These are additional practical trading-research examples of the stated sequence.",
+      "Missing rules and evidence limits": "No entry, exit, risk allocation, implementation or empirical trading result is provided. The historical attribution is reported as the speaker’s claim and is not needed to assess the framework. Faster automation does not establish profitability or correct a poorly defined strategy."
+    },
+    "evidence": "The complete twenty-four-second speech lists the five steps and calls them a trading/business/life model."
+  },
+  {
+    "index": 295,
+    "title": "A bearish structure shift and return to an upper POI: a paired schematic/chart",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "Zahid FX’s static SMC Gold Expert image pairs a bearish schematic with a selected chart. It shows initial bullish breaks, a later bearish MSS/BOS, a return toward a high-side POI and a short rectangle aimed lower.",
+      "How to use or reproduce it": "1. Separate the early bullish expansion from the later bearish structure change.\n2. Mark the overhead POI associated with the earlier upper region/departure.\n3. Wait for the illustrated return into that POI after the bearish shift.\n4. The drawing places risk above the POI and reward toward the lower prior extreme.\n5. Define an actual confirmation, stop buffer, size and expiry independently.",
+      "Missing rules and evidence limits": "The silent image does not reliably establish instrument/feed, numeric timeframe, exact prices, pivot algorithm or order timing. VIP emojis and a schematic matching a selected chart do not validate high probability or realized performance."
+    },
+    "evidence": "All original samples show the same paired bearish schematic/chart and upper POI short rectangle."
+  },
+  {
+    "index": 296,
+    "title": "A holy-grail claim over selected indicator risk/reward boxes",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "ZynAlgo displays alternating buy/sell markers and colored entry/stop/target-style boxes while calling the tool a holy grail. It does not provide a mathematical or operational definition of the signals.",
+      "How to use or reproduce it": "1. Identify the exact product/version and inputs.\n2. Record a new signal and all levels before revealing later prices.\n3. Distinguish chart drawings from actual broker orders.\n4. Define size, exit priority, repeat signals and expiry.\n5. Evaluate every eligible signal, with costs and drawdown, rather than only the montage.",
+      "Missing rules and evidence limits": "No complete formula, timeframe policy, execution rules or audited results support holy-grail language. An attractive box covering a favorable historical move is insufficient to establish predictability. Music-derived transcript words are not instruction."
+    },
+    "evidence": "Original samples show the filmed signal/box sequence and the holy-grail headline."
+  },
+  {
+    "index": 297,
+    "title": "A most-accurate-indicator montage without the underlying rules",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "The reel points to selected red/green reversal markers and profit/risk rectangles while claiming the indicator is most accurate. It provides a visual product demonstration, not a reproducible strategy.",
+      "How to use or reproduce it": "1. Identify the exact script/version and inputs.\n2. Establish whether each label was available before the shown move or confirmed later.\n3. Record signal state, intended entry, stop and target prospectively.\n4. Test all signals, including failures, without changing settings afterward.\n5. Include execution costs, size and open-position overlap in results.",
+      "Missing rules and evidence limits": "No benchmark, accuracy definition, sample size, complete ledger or code supports most-accurate wording. Pointing to selected turning points does not establish a forecast. The reel supplies no specific entry or risk policy."
+    },
+    "evidence": "Original sampled frames show the headline, finger-pointed markers and selected risk/reward regions."
+  },
+  {
+    "index": 298,
+    "title": "Trinity Reversal: three-candle reversal advertising and optional EMA filter",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "AlgoAlpha identifies its Trinity Reversal script and shows selected reversal strength/level displays. The caption says it finds reversals in three candles, but the clip does not disclose the exact three-candle pattern formula.",
+      "How to use or reproduce it": "1. Select Trinity Reversal by AlgoAlpha and record the version.\n2. The shown settings include an optional EMA trend filter, fast 21/slow 50 and Close source; the filter is unchecked in the inspected panel.\n3. Signal, level and strength displays are enabled; the panel shows inactive-level transparency 75 and maximum stored levels 500 as display/history controls.\n4. Record the first completed reversal signal and strength value.\n5. Add explicit entry, stop, target and size; they are not provided.",
+      "Missing rules and evidence limits": "Do not assume the optional filter was active merely because its lengths are visible. No strength calibration, signal probability, complete pattern definition, timeframe or audited results is supplied. A three-candle label does not mean the turning point was known before the third candle completed."
+    },
+    "evidence": "Original panel around 12s names Trinity Reversal and shows the optional filter/settings; earlier samples show selected levels and strength."
+  },
+  {
+    "index": 299,
+    "title": "Catching a fakeout: high-side failure, bearish break, and retest",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "Block Chart Signal’s static infographic marks tested resistance, an upper fakeout, a bearish momentum/structure break, a retest of broken support and a new low. A smaller line chart mirrors the sequence.",
+      "How to use or reproduce it": "1. Mark tested resistance and support before the event.\n2. Observe the failed break above resistance.\n3. Require the illustrated bearish departure through support rather than shorting solely because an upper wick exists.\n4. Wait for the retest of broken structure as the candidate short location.\n5. Define confirmation, invalidation above the relevant retest/sweep, target and size separately.",
+      "Missing rules and evidence limits": "No timeframe, instrument, close/touch rule, retest tolerance, stop buffer, target ratio or complete test is supplied. The new low is a selected outcome. The sheet does not prove deliberate manipulation or universal reversals after fakeouts."
+    },
+    "evidence": "All original samples show the same Catching a Fakeout labels and lower schematic."
+  },
+  {
+    "index": 300,
+    "title": "An archived five-minute gold consolidation and upward expansion recap",
+    "method": "manual synthesis of full short transcript, caption and original chart evidence",
+    "sections": {
+      "What it does": "Forex Man Treder shows XAU/USD M5 consolidating near 4180 and then rising rapidly, with higher volume bars and TP-style annotations. The machine speech’s $41.80 is inconsistent with the original roughly 4,180 chart scale.",
+      "How to use or reproduce it": "1. Preserve the historical chart and distinguish its price scale from the ASR decimal error.\n2. Mark the prior consolidation high/low before the expansion.\n3. Record whether a completed breakout or another condition would have produced an actual order; the source does not specify it.\n4. Compare the volume spike with an explicit baseline rather than simply calling it confirmation.\n5. Define an initial stop, size, target/trailing rule and actual fills independently.",
+      "Missing rules and evidence limits": "The final screen asks about next resistance or trailing stops; it does not supply the answer. No complete entry model, volume threshold, protective-order evidence or realized ledger is provided. The dated September 30 chart is an archival example, not current gold guidance."
+    },
+    "evidence": "The full ten-second speech and original frames show M5 gold,4180-scale consolidation, upward expansion and the final resistance/trailing questions."
+  },
+  {
+    "index": 301,
+    "title": "Bull flag: aggressive lower-channel entry versus confirmed upper break",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "Forex School’s silent graphic and detailed caption define an upward flagpole, a smaller descending corrective channel, and an upward breakout. Two entries are explicitly offered, with a flagpole-height objective.",
+      "How to use or reproduce it": "1. Identify the prior impulsive upward leg.\n2. Draw the downward flag channel during the correction.\n3. Aggressive branch: enter near the flag’s lower boundary/retracement. This anticipates the break and needs its own invalidation.\n4. Confirmed branch: wait for price to break the upper trendline, then apply a declared close/retest order rule.\n5. Project the flagpole height upward from the chosen breakout reference for the displayed objective.\n6. Evaluate the two entries separately, retaining different fills, stops and missed opportunities.",
+      "Missing rules and evidence limits": "The caption calls the second safer, but it can still fail and usually has a different price/risk. Instrument, timeframe, flag slope/duration, confirmation, stop, buffer, size and expiry are not specified. The reliability claim is not supported by a full sample."
+    },
+    "evidence": "All original samples show the same Bull Flag diagram with Entry1/Entry2 and pole-based target; the full caption explains both branches."
+  },
+  {
+    "index": 302,
+    "title": "An order-flow vocabulary teaser, without a trading model",
+    "method": "manual synthesis of full short transcript, caption and original chart evidence",
+    "sections": {
+      "What it does": "HataTrades lists heatmap, volume profile, net gamma exposure, footprint, big trades and delta, contrasting them with gap/order-block-only analysis. It is a promotional claim about tools and competition rather than a disclosed execution method.",
+      "How to use or reproduce it": "1. Separate the data types: displayed liquidity heatmap, historical volume-by-price, estimated options gamma, executed-trade footprints and size/delta summaries.\n2. Identify the venue/feed, timestamp and assumptions for each.\n3. Choose a measurable hypothesis before combining them.\n4. Define entry, risk, exit and evaluation separately.\n5. Study whether any added data improves a frozen baseline on later observations.",
+      "Missing rules and evidence limits": "Knowing vocabulary does not mean zero competition or a positive expectancy. Dealer gamma is estimated, footprint coverage depends on feed, and chart gaps/order blocks do not literally run the market. No settings, trade rule, stop, target, size or test sample is supplied."
+    },
+    "evidence": "The entire eighteen-second narration lists tools and contrasts approaches."
+  },
+  {
+    "index": 303,
+    "title": "Twelve chart-pattern pictures, including both symmetrical-triangle outcomes",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "Mananjay Capital’s static sheet contains inverse/regular head-and-shoulders, bull/bear flags, ascending/descending triangles, falling/rising wedges, double bottom/top and two symmetrical-triangle examples with opposite outcomes.",
+      "How to use or reproduce it": "1. Use the paired reversals to compare peak/trough structure and neckline direction.\n2. Use flags to separate an impulse from its smaller correction.\n3. Use triangles/wedges to identify flat versus converging boundaries and their slopes.\n4. Treat each displayed breakout arrow as a condition that must occur, not a prediction from an incomplete silhouette.\n5. Select one family, define quantitative geometry/confirmation, then add risk and exits before testing.",
+      "Missing rules and evidence limits": "No timeframe, instrument, shape tolerance, close rule, buffer, target or size is supplied. Showing symmetrical triangles breaking both ways is a useful reminder that the shape alone does not fix direction. Powerful is a headline rather than measured performance evidence."
+    },
+    "evidence": "All original samples show the same twelve-panel pattern sheet."
+  },
+  {
+    "index": 304,
+    "title": "ICT base-trading vocabulary and a bullish order-block recovery example",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "Nemo Fx Pro’s reference pairs a vocabulary key with a schematic and selected chart: BOS, buy/sell-side liquidity, MSS, order block, entry, stop, reversal and upper displacement/target labels. The illustrated long reacts from a lower order block/liquidity area.",
+      "How to use or reproduce it": "1. Mark the prior high/low references and bullish structure break.\n2. Identify the lower block and liquidity interaction before recovery.\n3. After the bullish MSS, the OB Entry label marks a refined higher location, with its printed SL below that local entry region but above the full low of the older lower OB/sweep. Target is toward upper buy-side liquidity. Do not assume the pictured stop covers the entire original block or swept low.\n4. Define a specific confirmation and order before implementing.\n5. Keep vocabulary definitions separate from proof of who traded.",
+      "Missing rules and evidence limits": "The tiny printed key contains questionable wording, including sell-side liquidity described as above a low in OCR. A sensible chart definition places the sell-stop reference BELOW a prior low; do not reproduce a possible printing/OCR error as a rule. No timeframe, zone algorithm, trigger, buffer or size is supplied. MSS and BOS labels do not verify institutional orders."
+    },
+    "evidence": "All original samples show ICT Base Trading, its key, schematic and lower-block long example."
+  },
+  {
+    "index": 305,
+    "title": "Pro Scalper plus Reversion Zone Index: a visual confluence montage",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "Profit Pro combines the Pro Scalper overlay with a lower Reversion Zone Index oscillator. Selected buy markers align with lower green oscillator regions and sell markers with upper red regions, alongside risk/reward boxes.",
+      "How to use or reproduce it": "1. Identify both exact script versions and their inputs.\n2. Record each overlay signal and oscillator state at the decision time.\n3. Define whether the oscillator is an extreme-level filter, a crossing trigger, or only a display; the reel does not specify it.\n4. Define entry, stop, target, size and signal timing separately.\n5. Compare the overlay alone with the filtered version on later data.",
+      "Missing rules and evidence limits": "The example header is Ethereum/TetherUS, 2-minute. No numeric oscillator levels, confluence window, calculation, general timeframe policy or audited ledger is supplied. Selected visual alignments do not establish a complete strategy. The two outputs may be correlated and can change on an unfinished bar."
+    },
+    "evidence": "Original samples explicitly label Pro Scalper + Reversion Zone Index and show selected overlay/oscillator alignments."
+  },
+  {
+    "index": 306,
+    "title": "Fifteen-minute bullish POI refined to five minutes after an inducement sweep",
+    "method": "manual synthesis of full short transcript, caption and original chart evidence",
+    "sections": {
+      "What it does": "SMC Charts marks a fifteen-minute BOS and liquidity sweep to locate the higher-timeframe POI, then uses a five-minute lower entry region after a nearer inducement low is cleared. The target is upper buy-side liquidity.",
+      "How to use or reproduce it": "1. On 15m identify the bullish break and lower sweep/origin region.\n2. Preserve the higher-timeframe POI before the retracement.\n3. On 5m mark the nearer inducement low and refined lower POI.\n4. Wait for price to clear that low and tap the refined region before the illustrated long.\n5. Use the upper buy-side reference as objective. Define the actual stop, confirmation and size independently.",
+      "Missing rules and evidence limits": "The source does not fix zone edges, pivot delay, close/reclaim rule, stop buffer, order expiry or risk fraction. Its zero-drawdown/institutional-precision claim is not independently established and ignores executable spread/slippage. A selected immediate rally does not eliminate failures."
+    },
+    "evidence": "0–14s15m context;14–24s5m sweep/refined POI/upper target;24–30s selected-result claim."
+  },
+  {
+    "index": 307,
+    "title": "Upper liquidity sweep plus bearish trendline/structure break and retest",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "SMC Traders Society’s static chart places an upper order-block/liquidity zone, a sweep through it, a break of rising support, and a later short below the broken region. The caption and graphic explicitly require confirmation.",
+      "How to use or reproduce it": "1. Mark the upper order-block/liquidity area before price arrives.\n2. Observe the upper sweep.\n3. Require the illustrated trendline break and bearish structure shift/BOS.\n4. Wait for the retest of the broken area before the candidate short.\n5. The rectangle places risk above the retest and reward lower; define exact stop/target and size independently.",
+      "Missing rules and evidence limits": "No timeframe, instrument, pivot/line algorithm, close rule, retest tolerance, buffer or sample statistics is supplied. The formula Sweep+BOS+retest is a process shorthand, not a fully specified high-probability engine. A diagonal break can fail."
+    },
+    "evidence": "All original samples show Sweep+BOS+retest and the short rectangle; the saved caption reinforces sweep and trendline confirmation."
+  },
+  {
+    "index": 308,
+    "title": "Supply, double top, FVG reentry potential, and a bearish trendline MSS",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "The AI Trade Matrix’s static chart marks strong overhead supply, a double top, a rising local support line, FVG reentry potential and a bearish MSS through the line. A short-position drawing targets lower prices.",
+      "How to use or reproduce it": "1. Mark the strong supply zone and double-top resistance before the reversal.\n2. Track the rising support beneath the recovery.\n3. Wait for the bearish structure/trendline break rather than shorting solely because supply exists.\n4. The marked FVG is a possible reentry region; decide whether the initial break or a later gap return is the actual entry branch.\n5. Place risk beyond the chosen invalidation and target the lower objective as illustrated, with explicit sizing.",
+      "Missing rules and evidence limits": "No timeframe, instrument, MSS close requirement, gap geometry, entry priority, stop buffer, target ratio or size is supplied. The caption’s confirmed move describes the selected chart; it does not establish a universal edge or prove institutional intent."
+    },
+    "evidence": "All original samples and full caption show the same supply/double-top/FVG/MSS short model."
+  },
+  {
+    "index": 309,
+    "title": "Three rising valleys and an AB=CD bullish projection",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "Trader Dhana draws three valleys along rising support, then price breaks below that support into a further decline labeled by the river-style projection. The actual circled Entry Long is at the later low C after that break, not at the earlier third-valley support touch. AB=CD and a 100% vertical projection frame the upper objective D.",
+      "How to use or reproduce it": "1. Identify the three valleys and the rising support line before the last reaction.\n2. Mark the intervening peaks and the displayed break/confirmation reference.\n3. The illustration locates entry at the subsequent circled river low C beneath the earlier rising support. Define a reversal confirmation there; the animation does not give a completed candle/close trigger.\n4. Use the displayed AB distance projected from C to D as the measured objective.\n5. The final Stop Loss is below the circled river low C; define its exact buffer and position size.",
+      "Missing rules and evidence limits": "No exact pattern ratios, valley tolerance, duration, timeframe, instrument, order trigger or size is supplied.100% refers to projected distance, not success probability. The final target/meme reveal is a selected result."
+    },
+    "evidence": "Original samples show valley labels/support, AB=CD, Entry Long, Stop-loss and Target."
+  },
+  {
+    "index": 310,
+    "title": "OTT period 7/WWMA with color-change signals enabled",
+    "method": "manual synthesis of full short transcript, caption and original chart evidence",
+    "sections": {
+      "What it does": "The reel uses Optimized Trend Tracker and clarifies its final settings more fully than the speech. It follows buy/sell labels but leaves the risk and exit model incomplete. The $5,000 headline is not an audited result.",
+      "How to use or reproduce it": "1. Add the exact OTT script.\n2. Set Close source, period 7, OTT Percent 1.4 and averaging type WWMA.\n3. The shown support line and support-crossing signals are on; price/OTT crossing and OTT color-change display are off.\n4. At 17s the author turns ON Show OTT Color Change Signals; highlighter remains on. This is the specific box vaguely named in speech.\n5. The directional instruction is buy on buy and sell/short on sell. Define close-long versus open-short behavior, initial stop, target and size separately.",
+      "Missing rules and evidence limits": "Multiple signal streams are enabled, so determine which label type is eligible rather than assuming every label is the same event. No timeframe, costs, stop, exit or complete performance sample is supplied. Period and checkbox settings alone are not a complete strategy."
+    },
+    "evidence": "5–17s tool/input edits;18–27s buy/sell instructions. Original 15.4s panel and an additional 17s frame were inspected to resolve the checkbox."
+  },
+  {
+    "index": 311,
+    "title": "DEMA 200 and Supertrend labels with a signal-location stop",
+    "method": "manual synthesis of full short transcript, caption and original chart evidence",
+    "sections": {
+      "What it does": "The reel adds Double EMA/DEMA and Supertrend, sets the DEMA length to 200, then says to trade signals with the stop at the signal location. Although the speech places the length instruction after naming Supertrend, the original settings panel clearly shows DEMA 200.",
+      "How to use or reproduce it": "1. Add DEMA and the exact selected Supertrend script.\n2. Set DEMA length 200 with Close source.\n3. The narration says long/short on the signal; a same-side-of-DEMA filter is visually plausible but not explicitly established by this clip, so do not silently add it as a mandatory rule.\n4. Define what stop at the signal means: label position, candle extreme and Supertrend line are different prices.\n5. Supply target/exit, size, timeframe and complete Supertrend inputs independently.",
+      "Missing rules and evidence limits": "The source does not establish a mechanically executable stop or final Supertrend settings. The 150%-in-a-month claim has no full cost-aware trade ledger. A moving average plus favorable screenshots is not a validated method."
+    },
+    "evidence": "6–15s tools and DEMA 200 panel;16–25s signal-location stop and long/short statement."
+  },
+  {
+    "index": 312,
+    "title": "AlgoFlow Pro V3: multi-timeframe dashboard and trial advertisement",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "Universal indicator promotes AlgoFlow Pro V3 with a dashboard, RSI and claimed institutional-volume footprints, saying 15m/1h alignment avoids false breakouts. The caption advertises a three-day trial and$29.99/month afterward; these are archived ad terms, not verified current offers.",
+      "How to use or reproduce it": "1. Identify the exact product/version and how dashboard trend, RSI and volume fields are calculated.\n2. Clarify which 15m/1h states must agree and whether the current higher-timeframe candle is allowed.\n3. Record fresh signals and data values prospectively.\n4. Define entry, invalidation, target, size and stop updates separately.\n5. Evaluate the full signal stream and actual feed/costs before attributing results to the product.",
+      "Missing rules and evidence limits": "No proof of raw institutional footprints, formula, calibrated test or ledger is supplied. Claims that a basic chart feeds central-bank algorithms are unsupported. The example header is LightPath Technologies (LPTH), 1H. A visible BUY appears while the table has 15m bullish and 1h bearish, so the montage does not demonstrate mandatory alignment at every signal; the table may also describe a later state rather than signal-time values. No trial, payment or external group action was taken."
+    },
+    "evidence": "Original samples show selected signals and dashboard; the full saved caption supplies product, alignment, data and trial claims."
+  },
+  {
+    "index": 313,
+    "title": "CHoCH, BOS, and FVG retest with below-structure invalidation",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "Vibhu Trading Official’s notebook/caption gives an explicit sequence: first a structural change, then a confirming break in the new direction, then a return to the fair-value gap. Missing any stage means no entry under the caption’s model.",
+      "How to use or reproduce it": "1. Mark the prior structure and the first CHoCH.\n2. Require a later BOS confirming the proposed new direction.\n3. Identify the FVG left by the displacement only after its candles complete.\n4. Wait for the gap retest; do not chase before it occurs.\n5. The illustrated bullish stop is below the relevant structure and the objective must offer a declared logical reward/risk.\n6. The printed page mentions 1–2% risk; that is the source’s suggestion, not a personal allocation recommendation.",
+      "Missing rules and evidence limits": "No instrument, timeframe, pivot hierarchy, close/wick rule, gap threshold, entry depth, buffer or exact target is supplied. Works every day is not demonstrated. A three-bar gap does not prove orders were skipped or must later fill, and a structure change can fail."
+    },
+    "evidence": "All original samples show the notebook sequence and risk line; the full caption supplies no-CHoCH/no-BOS/no-retest exclusions."
+  },
+  {
+    "index": 314,
+    "title": "BOS, range liquidity, a rising liquidity line, and Fibonacci entry refinement",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "Xauusd.zz illustrates an upward BOS, a sideways range whose highs are marked as liquidity, rising local support/liquidity, and a lower Fibonacci-refined long region. The final position drawing targets above the range and reveals a rally.",
+      "How to use or reproduce it": "1. Mark the bullish BOS and range boundaries before the retracement.\n2. Identify the upper range-liquidity objective and lower rising line separately.\n3. Preserve the impulse anchors used by the Fibonacci drawing.\n4. The candidate long is in the lower Entry Long band, stop beneath it and upper target beyond range liquidity.\n5. The original 5.40s frame highlights the lower band between 0.618 and 0.786 on a Fibonacci scale with 0 at the impulse high and 1 at the low. The later Entry Long box occupies that band. The 0.382 line is an intermediate reference, not the entry shown. Choose an exact price within the band and a confirmation policy before implementing.",
+      "Missing rules and evidence limits": "No timeframe, instrument, precise within-band entry, pivot rule, stop buffer, size or expiry is supplied. A line called liquidity does not show actual stop inventory. The final favorable chart does not prove the earlier range would break upward."
+    },
+    "evidence": "Original samples show BOS+Liquidity+Fib, Range Liquidity, rising line, Entry Long/Stop-loss and upper Target."
+  },
+  {
+    "index": 315,
+    "title": "Rising-wedge breakdown with upper invalidation",
+    "method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction",
+    "sections": {
+      "What it does": "Zenix Arixon draws an upward narrowing wedge, then illustrates a short after lower-boundary failure. A printed rising-wedge reference and stop-loss/entry labels accompany the selected decline.",
+      "How to use or reproduce it": "1. Identify converging rising boundaries with repeated swings.\n2. Preserve the anchors before the break.\n3. Wait for the illustrated downside departure, with a declared close/retest policy.\n4. Place the displayed invalidation above the upper/recent wedge swing.\n5. Define the lower target and size separately; the clip does not provide a complete target formula.",
+      "Missing rules and evidence limits": "No timeframe, instrument, minimum touches, convergence threshold, buffer, order type or sample statistics is supplied. A rising wedge is a candidate shape, not proof a big breakdown is coming. False breaks and continued upward trends must remain in any test."
+    },
+    "evidence": "Original samples show the wedge boundaries, Entry Short, Stop-loss and final selected downside move."
+  }
+]

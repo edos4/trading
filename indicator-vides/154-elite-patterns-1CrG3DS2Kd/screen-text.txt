@@ -1,0 +1,41 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+4
+=
+wie
+
+[1.97s frame 01-0001.97s.jpg]
+iit:
+
+[3.94s frame 02-0003.94s.jpg]
+45
+| l
+ll
+Select bar
+o \F
+
+[5.91s frame 03-0005.91s.jpg]
+"
+|
+pe
+
+[7.88s frame 04-0007.88s.jpg]
+4
+ll
+ll
+
+[9.85s frame 05-0009.85s.jpg]
+97
+i
+t
+IG
+stop
+a
+ban
+2
+
+[11.81s frame 06-0011.81s.jpg]
+
+[13.78s frame 07-0013.78s.jpg]
+a

@@ -1,0 +1,291 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0004.30] If you scalp the market and keep losing, it's not because your strategy doesn't work.
+[0004.30–0008.50] It's because you're trading like a small fish, and you don't understand how the sharks trade.
+[0008.50–0012.00] Let me show you what trading like a small fish actually looks like.
+[0012.00–0016.50] Look at this market, it's ranging. Price keeps reacting around a major level.
+[0016.50–0020.30] Now watch what most traders do. Price breaks out of the range.
+[0020.30–0025.30] You think, that's it. The move is starting. You enter. You place your stop loss.
+[0025.30–0027.00] And what happens?
+[0027.00–0028.80] The market goes against you.
+[0028.80–0036.00] loss number one then price breaks below support now you say okay new downtrend you sell and again
+[0036.00–0042.32] the market goes against you loss number two then price breaks above resistance you get excited
+[0042.32–0049.84] you buy and once again the market goes against you loss number three same market same levels
+[0049.84–0055.76] same result this is exactly how 99 percent of traders trade and while you're clicking buy and
+[0055.76–0062.00] sell, the sharks are doing one thing. They're taking your liquidity. Now, at this point,
+[0062.00–0067.68] you might be thinking, okay, this is just another liquidity trading strategy. It's not.
+[0067.68–0074.42] And let me show you why. Look at this market. Price hits this level and reverses. It comes
+[0074.42–0080.68] back again and reverses. This level starts acting as support. If you trade liquidity,
+[0080.68–0084.96] you already know what this means. There's liquidity sitting below this level. So what
+[0084.96–0086.34] What happens next?
+[0086.34–0090.34] The market breaks below support, and then it closes back above it.
+[0090.34–0093.26] This is what most traders call a liquidity sweep.
+[0093.26–0095.62] You think, okay, this is a liquidity sweep.
+[0095.62–0098.14] You enter, you place your stop loss.
+[0098.14–0101.34] And once again, the market goes against you.
+[0101.34–0102.50] Another loss.
+[0102.50–0104.94] So the problem is not spotting liquidity.
+[0104.94–0107.94] The problem is knowing when the sharks are actually committed.
+[0107.94–0111.38] In the next few minutes, I'm going to show you three simple steps.
+[0111.38–0116.18] that help you spot when sharks are actually moving, and avoid fake liquidity sweep traps.
+[0116.18–0118.38] Let's start with the first step.
+[0118.38–0121.38] Step one is identifying the shark move.
+[0121.38–0125.10] Institutional activity is complex, but on the chart it always leaves only two clear
+[0125.10–0126.22] footprints.
+[0126.22–0130.30] An aggressive move up with a pullback, or an aggressive move down with a pullback.
+[0130.30–0133.22] That aggressive move is where institutions enter the market.
+[0133.22–0134.96] That's when real money steps in.
+[0134.96–0137.54] The start of that move is what I call the shark zone.
+[0137.54–0139.04] This zone is not random.
+[0139.04–0143.98] becomes a reference point for institutions. Once sharks reduce part of their positions
+[0143.98–0148.98] to take profit, the market starts pulling back. And the best area for them to re-enter
+[0148.98–0153.82] is that same institutional zone. But when price returns to the shark zone, institutions
+[0153.82–0158.76] need liquidity. They need buyers or sellers to trade against so they can drive price
+[0158.76–0163.54] higher or lower. That's why they create liquidity sweeps. After a strong move up
+[0163.54–0168.32] and a pullback, before the next expansion, sharks sweep liquidity.
+[0168.32–0171.36] The same logic applies after a strong move down.
+[0171.36–0175.02] If you know how to spot this shark behavior, you stop chasing moves.
+[0175.02–0179.08] You know when to wait, and you enter only when the market shows its hand.
+[0179.08–0183.22] If you're losing using liquidity for scalping, it's not because liquidity doesn't work,
+[0183.22–0187.12] it's because you're trading random levels, not institutional zones.
+[0187.12–0188.12] Let me show you.
+[0188.12–0189.12] Look at this chart.
+[0189.12–0190.12] This is a shark move.
+[0190.12–0192.60] A strong move followed by a pullback.
+[0192.60–0196.80] You say, okay, I'll wait for price to come back to the institutional zone.
+[0196.80–0197.80] Price reaches the zone.
+[0197.80–0199.72] A liquidity sweep appears.
+[0199.72–0202.48] You get excited, you enter, and you lose.
+[0202.48–0203.48] Why?
+[0203.48–0205.36] Because that wasn't an institutional zone.
+[0205.36–0206.92] It was a random market move.
+[0206.92–0208.32] Now compare these two charts.
+[0208.32–0209.92] On the right, a random move.
+[0209.92–0212.04] On the left, a real shark move.
+[0212.04–0214.32] They look similar, but they're not the same.
+[0214.32–0218.94] So the real question is this, how do you identify real institutional zones created
+[0218.94–0221.72] by sharks and avoid the fake ones?
+[0221.72–0225.48] That brings us to step 2, shark zone evaluation.
+[0225.48–0229.44] Before you think about entries, you need to know how to evaluate an institutional zone
+[0229.44–0232.88] created by sharks, because this is where most traders get fooled.
+[0232.88–0237.50] At first glance, many zones look clean, they look technical, they look tradable, but most
+[0237.50–0239.80] of them are not institutional.
+[0239.80–0245.36] So here's how you separate a real institutional zone created by sharks from a random market
+[0245.36–0246.36] level.
+[0246.36–0250.88] The first thing you evaluate is how price leaves the institutional zone.
+[0250.88–0255.80] When sharks create a zone, price doesn't drift away, it leaves with strength.
+[0255.80–0260.52] You'll see large, decisive candles, clean bodies, very little hesitation.
+[0260.52–0263.60] That's not randomness, that's institutional commitment.
+[0263.60–0269.76] But if price leaves the zone slowly, small candles, mixed colors, long wicks, stop right
+[0269.76–0270.76] there.
+[0270.76–0275.86] That zone was not created by sharks, it was created by random market activity,
+[0275.86–0278.20] and random zones don't pay scalpers.
+[0278.20–0282.12] Next, you evaluate the integrity of the institutional zone.
+[0282.12–0284.48] A real institutional zone is fresh.
+[0284.48–0286.56] It hasn't been reacted to yet.
+[0286.56–0290.36] The first return is where institutional interest still exists.
+[0290.36–0294.48] Once price has already interacted with the zone, that edge fades.
+[0294.48–0300.60] On lower timeframes, many zones appear, only zones with high institutional integrity matter.
+[0300.60–0306.08] Fresh institutional zones create fast reactions, and fast reactions are where scalpers make
+[0306.08–0307.08] money.
+[0307.08–0309.44] Now this is where most traders get it wrong.
+[0309.44–0313.20] A real institutional zone must cause structural change.
+[0313.20–0316.96] Price must break a previous high or low when leaving the zone.
+[0316.96–0319.44] That's how you know sharks were involved.
+[0319.44–0323.12] If price leaves a zone but doesn't break structure, nothing changed.
+[0323.12–0326.44] And if nothing changed, that zone has no edge.
+[0326.44–0329.56] Institutional zones don't just react, they reshape the market.
+[0329.56–0332.16] Finally, you evaluate asymmetry.
+[0332.16–0335.96] Even if a zone looks perfect, you don't trade it unless the reward clearly outweighs
+[0335.96–0336.96] the risk.
+[0336.96–0338.52] Minimum 3 to 1.
+[0338.52–0340.02] No exceptions.
+[0340.02–0342.78] Sharks don't trade often, they wait for imbalance.
+[0342.78–0345.16] And that's exactly what you're doing here.
+[0345.16–0347.94] Step 3 is timing the entry, not guessing it.
+[0347.94–0349.62] Up to now you know two things.
+[0349.62–0353.14] You know how to identify a real shark move, and you know how to evaluate whether an
+[0353.14–0355.68] institutional zone is real or random.
+[0355.68–0358.60] But none of that makes you money until you know when to enter.
+[0358.60–0360.78] This is where most traders still fail.
+[0360.78–0363.62] Most traders enter as soon as price touches the zone.
+[0363.62–0365.80] They see a clean institutional zone.
+[0365.80–0369.84] They see price coming back and they click buy or sell immediately.
+[0369.84–0371.68] That's not how sharks trade.
+[0371.68–0376.28] When price returns to an institutional zone, sharks don't enter right away.
+[0376.28–0380.64] They need liquidity, they need traders on the wrong side of the market, they need stop
+[0380.64–0382.44] losses to trade against.
+[0382.44–0385.08] And that's why liquidity sweeps exist.
+[0385.08–0386.96] You're not entering on the zone.
+[0386.96–0389.44] You're not entering on the first reaction.
+[0389.44–0393.02] You're waiting for traders to get trapped inside the zone.
+[0393.02–0398.98] trap is what we call a liquidity sweep. And here's the key difference. The sweep is not
+[0398.98–0404.90] the entry. It's the signal. Look at this chart. Price makes a strong move up. A pullback
+[0404.90–0410.22] forms. This looks like a perfect institutional zone. Most traders enter right here, on the
+[0410.22–0415.56] first touch. What happens next? Price dips slightly, hits their stop, and then moves
+[0415.56–0422.02] in the original direction. This is where traders say, my stop was hunted. No. You
+[0422.02–0428.98] entered before liquidity was taken. Now look at this one. Same setup. Strong move. Pull
+[0428.98–0434.26] back into the zone. This time, price dips below the zone a couple of times, then closes
+[0434.26–0444.34] back above it. You think, okay, liquidity sweep, you enter. And again, price moves against
+[0444.34–0449.58] you. Why? Because this was not a strong institutional zone. Remember one of the key criteria of
+[0449.58–0454.10] a shark zone. It must be untouched. Look at this zone carefully. Has price already
+[0454.10–0459.36] reacted here before? Yes. That means this zone has already been used. And once a zone
+[0459.36–0464.30] has been used, institutional interest is reduced. The highest probability is always on the
+[0464.30–0469.78] first return. If price has already interacted with the zone before, you skip the trade.
+[0469.78–0478.67] Now look at this example carefully. Strong move. Clean institutional zone. Price returns.
+[0478.67–0483.19] Liquidity is swept above the zone. A close below is the confirmation. The candles
+[0483.19–0489.83] are strong. The move is fast. Previous support is broken. This is a real shark zone. This
+[0489.83–0500.01] is where you enter. No guessing. No anticipation. And look at the result. The market moves in
+[0500.01–0505.11] your favor. Because when you respect shark rules, the market rewards you. But when you
+[0505.11–0510.19] trade randomly, the market destroys you. Now keep watching. Because if you miss this
+[0510.19–0514.61] part, it's like you never watched the video at all. Everything can look perfect.
+[0514.61–0520.05] institutional zone, the liquidity sweep, the entry confirmation, and the trade can still fail.
+[0520.61–0526.21] Let me show you why. Look at this chart. On the five-minute chart, the setup looks clean.
+[0526.77–0533.65] All the criteria are respected. But now zoom out. Look at the 30-minute chart. The market is ranging.
+[0533.65–0537.73] And inside that range, there is massive liquidity sitting above and below. More
+[0537.73–0541.97] importantly, strong money is positioned right here. That means the higher time frame still
+[0541.97–0546.61] allows price to move up. And that is the opposite of what we're trying to do on the 5-minute chart.
+[0546.61–0552.05] So even though the 5-minute setup looks perfect, it is trading against higher timeframe intent.
+[0552.05–0557.33] And when you trade against higher timeframe intent, liquidity setups fail. This is why top
+[0557.33–0562.61] down alignment is not optional. It's a requirement. If your lower timeframe trade is not aligned
+[0562.61–0567.01] with the higher timeframe, you are not trading with sharks. You are trading into them.
+[0567.01–0572.45] So here's the rule you need to remember. Before you take any entry on the 5 minute chart,
+[0572.45–0576.77] you must ask one question. What is the higher time frame allowing price to do?
+[0577.33–0582.85] Now look at this chart. This is the Australian dollar against the Canadian dollar on the 5 minute
+[0582.85–0587.73] time frame. As you can see, the market makes a strong move here. So the first question is,
+[0587.73–0593.09] is this a shark move? Look at the candles. They're large. The move is fast and a previous
+[0593.09–0598.93] resistance level is clearly broken. So far everything looks perfect. Now watch what happens next.
+[0598.93–0603.89] Price retraces back, dips below the zone and then closes back above it. That's a clear
+[0603.89–0610.05] liquidity sweep. But notice this. We do not enter yet. Before doing anything, we check the higher
+[0610.05–0616.21] time frame. Now switch to the 30 minute chart. Here, price hits this level and reverses,
+[0616.21–0621.17] forming a clear support level. Price retraces, breaks below the level and then closes back
+[0621.17–0626.93] above it. That's a liquidity sweep on the higher time frame. And that tells us something important.
+[0626.93–0631.73] The market is likely to move up after taking liquidity, which means the higher time frame
+[0631.73–0636.77] is supporting our idea on the 5 minute chart. Now we switch back to the 5 minute time frame.
+[0636.77–0640.69] At this point, you know you're trading with higher time frame intent. You enter at the
+[0640.69–0645.17] close of the candle that confirms the liquidity sweep. Your stop loss goes below the zone.
+[0645.17–0649.01] Your target is the next key level. Now look at what happens. As expected,
+[0649.01–0654.13] the market moves directly to the target. What I've shown you so far is only half of the picture,
+[0654.13–0658.85] and honestly, if you stop here, you're still leaving money on the table. Because what I'm about
+[0658.85–0665.01] to show you next is the other 50%. The part most traders never see. So stay with me. The strategy
+[0665.01–0670.37] you're about to learn is called the institutional liquidity reversal framework. Its purpose is
+[0670.37–0675.09] simple. To catch the real move that happens after the fake one. But here's the most
+[0675.09–0679.09] important thing you need to understand. This is not a strategy you trade all day.
+[0679.09–0684.13] Timing matters. Structure matters. This framework is only valid during specific sessions. The
+[0684.13–0689.09] London session and the New York session. Outside of these sessions, the framework does not apply.
+[0689.09–0694.29] To trade this properly, you only need one simple free indicator to mark trading sessions on your
+[0694.29–0699.65] chart. Here's how to set it up. Open Trading View. Click on Indicators. In the search bar,
+[0699.65–0701.01] Type Sessions.
+[0701.01–0705.37] Select the indicator called Sessions, created by JRFXAddict.
+[0705.37–0707.33] Now if your chart background is dark,
+[0707.33–0709.05] you might not see it clearly at first
+[0709.05–0711.05] because the session colors are dark too.
+[0711.05–0713.53] So go to the top right, find the indicator name
+[0713.53–0715.29] and click the settings icon.
+[0715.29–0716.97] Uncheck the Asian Session.
+[0716.97–0719.45] Set the London Session Opacity to 50.
+[0719.45–0722.13] Set the New York Session Opacity to 50.
+[0722.13–0723.09] That's it.
+[0723.09–0724.53] Now your chart is clean.
+[0724.53–0726.29] London is marked in green.
+[0726.29–0728.01] New York is marked in red.
+[0728.01–0729.93] Now here's how the framework works.
+[0729.93–0731.73] First, during the London session,
+[0731.73–0734.09] you identify the most recent key level.
+[0734.09–0736.05] In this example, this resistance level
+[0736.05–0737.53] is the most recent one.
+[0737.53–0739.37] That level becomes your reference.
+[0739.37–0740.37] Then you wait.
+[0740.37–0741.65] During the New York session,
+[0741.65–0743.37] price returns to that level.
+[0743.37–0744.73] Look at what happens.
+[0744.73–0746.13] Price reaches the level,
+[0746.13–0747.13] breaks above it,
+[0747.13–0748.91] and then closes back below.
+[0748.91–0750.73] That is a liquidity sweep.
+[0750.73–0752.57] This behavior repeats in the market
+[0752.57–0754.45] because institutional participants
+[0754.45–0756.45] execute orders this way.
+[0756.45–0758.71] Retail traders react to the break.
+[0758.71–0760.63] Institutions use that liquidity
+[0760.63–0762.63] to position for the real move.
+[0762.63–0765.09] The institutional liquidity reversal framework
+[0765.09–0767.57] is executed on the five minute chart.
+[0767.57–0769.07] That's where entries are taken.
+[0769.07–0770.83] That's where risk is managed.
+[0770.83–0772.03] And in the next part,
+[0772.03–0774.11] I'll break down the exact entry rules,
+[0774.11–0776.59] the stop-loss placement, and the profit targets
+[0776.59–0777.91] step by step.
+[0777.91–0779.37] Now look at this chart example.
+[0779.37–0781.59] This is the euro against the US dollar
+[0781.59–0783.37] on the five minute chart.
+[0783.37–0785.37] As you can see, during the London session,
+[0785.37–0790.57] market was trending upward. And this right here is the most recent major resistance level.
+[0790.57–0794.33] Now watch what happens during the New York session. Price moves up,
+[0794.33–0798.17] breaks above that resistance level, and then closes back below it.
+[0798.17–0802.81] This is a clear liquidity sweep. And this liquidity sweep is valid for one reason.
+[0802.81–0807.37] It happened during the New York session at the most recent resistance level formed during
+[0807.37–0812.09] the London session. Now how would most traders take this trade? You enter at the close of
+[0812.09–0814.97] of the candle that creates the liquidity sweep.
+[0814.97–0817.29] Your stop-loss goes above the level.
+[0817.29–0819.49] Your target is the next key level.
+[0819.49–0824.17] And if you look at what happens next, the market moves directly to the target, exactly
+[0824.17–0825.37] as expected.
+[0825.37–0827.13] But here's the important part.
+[0827.13–0828.69] Is it really this simple?
+[0828.69–0830.57] No, it's not.
+[0830.57–0835.33] And if you trade this setup using only these steps, you will eventually blow up your account.
+[0835.33–0837.13] So keep watching.
+[0837.13–0841.93] Because there's one more condition you must understand before you trade this consistently.
+[0841.93–0843.81] Now look at this chart example.
+[0843.81–0848.29] This is the US dollar against the Japanese yen on the 5 minute chart.
+[0848.29–0852.83] This level here is the most recent major resistance formed during the London session.
+[0852.83–0855.65] Now watch what happens during the New York session.
+[0855.65–0860.37] Price pulls back, tests the level, moves down, then comes back again.
+[0860.37–0864.53] Price approaches the level, breaks above it and then closes back below.
+[0864.53–0868.09] At first glance, this looks like a perfect liquidity sweep.
+[0868.09–0870.17] This is where most traders get excited.
+[0870.17–0873.99] You place your entry, you set your stop loss, you set your target, and then look at what
+[0873.99–0874.99] happens next.
+[0874.99–0876.49] The market moves against you.
+[0876.49–0877.69] Why does this happen?
+[0877.69–0881.55] Because you ignored one critical factor, higher time frame alignment.
+[0881.55–0885.97] If you trade on the 5 minute chart, you must always check the 30 minute chart.
+[0885.97–0890.41] So let's go back to the candle that created the liquidity sweep on the 5 minute chart.
+[0890.41–0892.79] And now switch to the 30 minute time frame.
+[0892.79–0893.93] Look at what's happening here.
+[0893.93–0896.53] On the 30 minute chart, the market was ranging.
+[0896.53–0900.49] price breaks above the range with strength and continues moving upward.
+[0900.49–0902.21] That tells us something important.
+[0902.21–0907.45] The higher timeframe is bullish, which means it is completely against our short setup on
+[0907.45–0909.05] the 5 minute chart.
+[0909.05–0911.33] Now switch back to the 5 minute chart.
+[0911.33–0915.05] At this point, we know the higher timeframe is not aligned.
+[0915.05–0917.69] And because of that, this trade should be ignored.
+[0917.69–0921.97] This is one of the most important conditions you must respect if you want to avoid losing
+[0921.97–0922.97] trades.
+[0922.97–0928.05] Now let's apply this rule to the next trade and see how it works when everything is aligned.
+[0928.05–0929.45] Now look at this chart example.
+[0929.45–0933.05] This is Solana against the US dollar on the 5 minute chart.
+[0933.05–0937.57] As you can see, this is the most recent major support level formed during the London session.
+[0937.57–0942.64] Now watch what happens when price reaches that level.
+[0942.64–0945.72] Price breaks below the support and then closes back above it.
+[0945.72–0949.20] This creates a liquidity sweep and this is exactly what we're looking for.
+[0949.20–0951.84] But before entering, we check the higher time frame.
+[0951.84–0955.64] So now let's switch to the 30-minute chart to see whether the market is aligned with
+[0955.64–0956.84] our trade idea.
+[0956.84–0960.64] As you can see on the 30-minute time frame, the market is moving higher following this
+[0960.64–0962.16] clear uptrend line.
+[0962.16–0965.16] That tells us the higher time frame is aligned with our setup.
+[0965.16–0968.52] Now we switch back to the 5-minute chart and execute the trade.
+[0968.52–0971.92] We enter at the close of the candle that confirms the liquidity sweep.
+[0971.92–0973.78] Our stop-loss goes below the level.
+[0973.78–0976.14] Our target is the next resistance level.
+[0976.14–0979.12] This trade offers a 4-to-1 reward-to-risk ratio.
+[0979.12–0988.98] Now look at what happens next.
+[0988.98–0991.90] As expected, the market moves directly to the target.
+[0991.90–0996.50] This is the power of following clear rules and respecting higher timeframe alignment.
+[0996.50–1000.30] When you do that, you stop guessing and start trading with structure.
+[1000.30–1004.54] If this video helped you, give it a thumbs up, subscribe, and turn on notifications
+[1004.54–1006.14] so you don't miss the next one.
+[1006.14–1008.50] Thanks for watching and I'll see you in the next video.

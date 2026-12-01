@@ -1,0 +1,24 @@
+{
+  "index": 291,
+  "creator": "Tradewiser Academy",
+  "url": "https://www.facebook.com/share/r/1BcC5PaXKm/",
+  "group": "9:09 AM (18)",
+  "directory": "291-tradewiser-academy-1BcC5PaXKm",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:15:25.928980+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 704991,
+    "sha256": "c85d70f7849c870016ed81d91f8fabe6da460ea780b90eccebc553559aaa1444",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:15:34.149427+00:00"
+  },
+  "title": "549K views · 6.7K reactions | Price Action Patterns 📈 . . . #trading #tradingeducation #tradingstrategy #stockmarket #viralreels | Tradewiser Academy",
+  "video_id": "1395095962727568",
+  "duration": 11.08,
+  "resolved_url": "https://m.facebook.com/watch/?v=1395095962727568&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.314483+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

@@ -1,0 +1,24 @@
+{
+  "index": 440,
+  "creator": "ZynAlgo",
+  "url": "https://www.facebook.com/share/r/1MpwRCd9xq/",
+  "group": "9:18 AM (13)",
+  "directory": "440-zynalgo-1MpwRCd9xq",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:20:41.154287+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 2731093,
+    "sha256": "cbe0fd1e2c6256aa2bda3841e6843cc8ab34eca401b95e254af2509322e9db8f",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:20:45.554904+00:00"
+  },
+  "title": "1K views · 14 reactions | What if you could catch the move before everyone else | ZynAlgo",
+  "video_id": "2364600504357459",
+  "duration": 18.6,
+  "resolved_url": "https://m.facebook.com/watch/?v=2364600504357459&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.354586+00:00",
+  "review_method": "manual reading of the complete saved caption and machine transcript, with direct inspection of original sampled frames; visually legible settings take precedence over ASR/OCR"
+}

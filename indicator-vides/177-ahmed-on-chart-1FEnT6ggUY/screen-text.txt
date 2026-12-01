@@ -1,0 +1,28 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+=
+all
+=
+—
+— =
+
+[5.63s frame 01-0005.63s.jpg]
+profile across
+=
+
+[11.26s frame 02-0011.26s.jpg]
+
+[16.90s frame 03-0016.90s.jpg]
+there is no setup
+wa
+3
+
+[22.53s frame 04-0022.53s.jpg]
+
+[28.16s frame 05-0028.16s.jpg]
+the side
+
+[33.79s frame 06-0033.79s.jpg]
+
+[39.42s frame 07-0039.42s.jpg]

@@ -1,0 +1,24 @@
+{
+  "index": 298,
+  "creator": "AlgoAlpha",
+  "url": "https://www.facebook.com/share/r/1EAM6xThYW/",
+  "group": "9:10 AM (18)",
+  "directory": "298-algoalpha-1EAM6xThYW",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:15:36.349370+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 1177546,
+    "sha256": "c7339d99c74b9916cc7b18c7e1f2c43c1da59a9325b35886a3fe5ae4c2dd3205",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:16:00.243987+00:00"
+  },
+  "title": "110K views · 806 reactions | This FREE Indicator Finds Reversals in Just 3 Candles | AlgoAlpha",
+  "video_id": "1081819118028372",
+  "duration": 16.981,
+  "resolved_url": "https://m.facebook.com/watch/?v=1081819118028372&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.316034+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

@@ -1,0 +1,96 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 2.61,
+      "frame": "01-0002.61s.jpg",
+      "lines": [
+        {
+          "text": "Watch how a.i",
+          "confidence": 0.9061
+        },
+        {
+          "text": "works",
+          "confidence": 0.6365
+        }
+      ]
+    },
+    {
+      "seconds": 5.22,
+      "frame": "02-0005.22s.jpg",
+      "lines": [
+        {
+          "text": "/ al",
+          "confidence": 0.8088
+        }
+      ]
+    },
+    {
+      "seconds": 7.84,
+      "frame": "03-0007.84s.jpg",
+      "lines": [
+        {
+          "text": "‘sell",
+          "confidence": 0.711
+        },
+        {
+          "text": "Always accurate",
+          "confidence": 0.8616
+        }
+      ]
+    },
+    {
+      "seconds": 10.45,
+      "frame": "04-0010.45s.jpg",
+      "lines": [
+        {
+          "text": "is",
+          "confidence": 0.6288
+        }
+      ]
+    },
+    {
+      "seconds": 13.06,
+      "frame": "05-0013.06s.jpg",
+      "lines": [
+        {
+          "text": "—",
+          "confidence": 0.5641
+        }
+      ]
+    },
+    {
+      "seconds": 15.67,
+      "frame": "06-0015.67s.jpg",
+      "lines": [
+        {
+          "text": "yi",
+          "confidence": 0.5875
+        },
+        {
+          "text": "h|",
+          "confidence": 0.8659
+        }
+      ]
+    },
+    {
+      "seconds": 18.28,
+      "frame": "07-0018.28s.jpg",
+      "lines": [
+        {
+          "text": "‘Sell",
+          "confidence": 0.5794
+        },
+        {
+          "text": "High profits",
+          "confidence": 0.9685
+        }
+      ]
+    }
+  ]
+}

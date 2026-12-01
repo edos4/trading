@@ -1,0 +1,651 @@
+1
+00:00:00,000 --> 00:00:03,201
+Esta estrategia de comercio que estoy a punto de mostrarles me
+
+2
+00:00:03,201 --> 00:00:06,881
+convirtió en un comerciante consistente y rentable y lo
+
+3
+00:00:06,881 --> 00:00:07,305
+mejor, es simple.
+
+4
+00:00:07,366 --> 00:00:10,640
+Funciona en casi todos los mercados y toma menos
+
+5
+00:00:10,641 --> 00:00:12,700
+de 30 minutos de principio a fin.
+
+6
+00:00:12,754 --> 00:00:14,000
+Vamos a ponernos directamente en
+
+7
+00:00:14,001 --> 00:00:14,213
+ello.
+
+8
+00:00:14,284 --> 00:00:17,760
+Un error común que veo entre los comerciantes principiantes es
+
+9
+00:00:17,761 --> 00:00:21,511
+tratar de atrapar exactamente la parte superior o inferior de cada movimiento.
+
+10
+00:00:21,580 --> 00:00:21,920
+Claro,
+
+11
+00:00:21,921 --> 00:00:25,521
+se siente genial cuando funciona pero no necesitas atrapar todo el
+
+12
+00:00:25,521 --> 00:00:27,728
+movimiento para ganar dinero en el comercio.
+
+13
+00:00:27,788 --> 00:00:29,040
+En esta estrategia, nuestro
+
+14
+00:00:29,041 --> 00:00:30,036
+objetivo es simple.
+
+15
+00:00:30,102 --> 00:00:33,020
+Captura piezas pequeñas y consistentes de una
+
+16
+00:00:33,021 --> 00:00:36,861
+tendencia y todo comienza con la regla número uno que es
+
+17
+00:00:36,861 --> 00:00:38,749
+determinar si el mercado está en tendencia.
+
+18
+00:00:38,800 --> 00:00:39,820
+Así es como detectar una
+
+19
+00:00:39,821 --> 00:00:40,189
+tendencia.
+
+20
+00:00:40,250 --> 00:00:43,500
+Una tendencia alza ocurre cuando el precio hace más altos y
+
+21
+00:00:43,501 --> 00:00:44,494
+más bajos más altos.
+
+22
+00:00:44,556 --> 00:00:47,100
+Una tendencia a la baja ocurre cuando el precio
+
+23
+00:00:47,101 --> 00:00:48,781
+hace más bajos y más bajos.
+
+24
+00:00:48,843 --> 00:00:51,020
+Solo negociamos cuando hay una
+
+25
+00:00:51,021 --> 00:00:54,941
+dirección clara, no cuando el precio se mueve de lado o picado.
+
+26
+00:00:54,941 --> 00:00:58,621
+Una vez que hayas visto una dirección clara, damos el siguiente
+
+27
+00:00:58,621 --> 00:00:58,986
+paso.
+
+28
+00:00:59,052 --> 00:01:02,787
+Y este filtra el 80 por ciento de los malos tratos.
+
+29
+00:01:02,861 --> 00:01:03,080
+Ahora
+
+30
+00:01:03,081 --> 00:01:06,121
+que has identificado la tendencia visualmente, añadamos una
+
+31
+00:01:06,121 --> 00:01:07,552
+simple confirmación.
+
+32
+00:01:07,624 --> 00:01:10,200
+Vamos a usar los 200 EMA, uno de los
+
+33
+00:01:10,201 --> 00:01:13,641
+indicadores más fiables para detectar la dirección de tendencias.
+
+34
+00:01:13,641 --> 00:01:15,006
+Aquí está cómo añadirlo.
+
+35
+00:01:15,071 --> 00:01:16,760
+En la vista de trading, haga clic en
+
+36
+00:01:16,761 --> 00:01:17,496
+los indicadores.
+
+37
+00:01:17,563 --> 00:01:20,840
+Busca un exponencial promedio móvil y agrégalo
+
+38
+00:01:20,841 --> 00:01:21,942
+a tu gráfico.
+
+39
+00:01:21,982 --> 00:01:23,200
+Ir a Settings.
+
+40
+00:01:23,358 --> 00:01:25,560
+Entradas, cambia la longitud a
+
+41
+00:01:25,561 --> 00:01:27,117
+200 y haz clic en okay
+
+42
+00:01:27,168 --> 00:01:29,536
+Ahora, así es como lo usamos.
+
+43
+00:01:29,624 --> 00:01:30,920
+Si el precio está
+
+44
+00:01:30,921 --> 00:01:35,641
+por encima de la línea EMA 200 solo buscamos posiciones largas o de compra.
+
+45
+00:01:35,641 --> 00:01:39,721
+Y si el precio está por debajo de los 2cientos EMA solo buscamos
+
+46
+00:01:39,721 --> 00:01:41,203
+posiciones de venta o cortas.
+
+47
+00:01:41,264 --> 00:01:43,240
+Esto te mantiene negociando con la
+
+48
+00:01:43,241 --> 00:01:44,622
+tendencia, no en contra de ella.
+
+49
+00:01:44,688 --> 00:01:47,320
+Y créeme que un solo filtro te salvará
+
+50
+00:01:47,321 --> 00:01:49,456
+de un montón de montajes falsos.
+
+51
+00:01:49,515 --> 00:01:50,760
+Ahora que conoces la
+
+52
+00:01:50,761 --> 00:01:54,601
+tendencia y lo has confirmado con los 200 EMA es hora de localizar
+
+53
+00:01:54,601 --> 00:01:58,071
+tu entrada usando una de mis herramientas favoritas.
+
+54
+00:01:58,137 --> 00:01:58,660
+El indicador
+
+55
+00:01:58,661 --> 00:01:59,461
+MACD.
+
+56
+00:01:59,541 --> 00:02:03,781
+Para añadirlo, ve a la pestaña de Indicadores, busca
+
+57
+00:02:03,781 --> 00:02:05,053
+MACD y añádelo a tu gráfico.
+
+58
+00:02:05,104 --> 00:02:06,580
+No necesitas cambiar ninguna
+
+59
+00:02:06,581 --> 00:02:07,137
+configuración.
+
+60
+00:02:07,199 --> 00:02:09,860
+La configuración predeterminada funciona perfectamente para
+
+61
+00:02:09,861 --> 00:02:10,462
+esta estrategia.
+
+62
+00:02:10,518 --> 00:02:13,672
+Ahora, aquí hay un rápido análisis de cómo funciona.
+
+63
+00:02:13,740 --> 00:02:13,940
+La
+
+64
+00:02:13,941 --> 00:02:18,021
+divergencia media móvil de MACD sigue la relación entre
+
+65
+00:02:18,021 --> 00:02:21,381
+dos promedios móviles para mostrar el impulso de tendencia y las
+
+66
+00:02:21,381 --> 00:02:24,081
+posibles señales de compra o venta.
+
+67
+00:02:24,158 --> 00:02:25,700
+Está formado por cuatro
+
+68
+00:02:25,701 --> 00:02:26,547
+componentes.
+
+69
+00:02:26,606 --> 00:02:29,547
+La línea MACD que es la línea azul.
+
+70
+00:02:29,625 --> 00:02:30,240
+Un promedio
+
+71
+00:02:30,241 --> 00:02:33,009
+de movimiento más rápido generalmente 12 periodos.
+
+72
+00:02:33,091 --> 00:02:34,801
+La línea de señal que
+
+73
+00:02:34,801 --> 00:02:36,210
+es la línea naranja.
+
+74
+00:02:36,284 --> 00:02:38,880
+Un promedio de movimiento más lento generalmente de
+
+75
+00:02:38,881 --> 00:02:39,353
+26 periodos.
+
+76
+00:02:39,420 --> 00:02:42,320
+A continuación tenemos el histograma que muestra
+
+77
+00:02:42,321 --> 00:02:44,373
+la diferencia entre las dos líneas.
+
+78
+00:02:44,434 --> 00:02:45,520
+Ayuda a visualizar
+
+79
+00:02:45,521 --> 00:02:46,267
+el impulso.
+
+80
+00:02:46,328 --> 00:02:48,587
+Y finalmente la línea cero.
+
+81
+00:02:48,671 --> 00:02:50,080
+El punto medio
+
+82
+00:02:50,081 --> 00:02:52,413
+que separa el impulso bullish y bedish.
+
+83
+00:02:52,471 --> 00:02:53,520
+Lo que estamos
+
+84
+00:02:53,521 --> 00:02:55,831
+buscando aquí es un crossover MacD.
+
+85
+00:02:55,990 --> 00:02:58,140
+Cuando la línea máxima D cruza
+
+86
+00:02:58,141 --> 00:03:00,735
+por encima de la línea de señal, es una señal alcista.
+
+87
+00:03:00,791 --> 00:03:01,580
+Cuando la línea
+
+88
+00:03:01,581 --> 00:03:05,021
+máxima D cruza por debajo de la línea de señal, es una señal de Bearish.
+
+89
+00:03:05,021 --> 00:03:08,861
+Esos pueden sonar como mucho, pero no te preocupes, una vez que
+
+90
+00:03:08,861 --> 00:03:11,117
+lo veas en acción, todo hará clic.
+
+91
+00:03:11,185 --> 00:03:12,620
+Vamos a saltar a una
+
+92
+00:03:12,621 --> 00:03:15,581
+tabla real y te mostraré exactamente cómo aplicar este paso
+
+93
+00:03:15,581 --> 00:03:19,068
+a paso desde detectar la tendencia hasta tomar la entrada.
+
+94
+00:03:19,134 --> 00:03:19,660
+El precio
+
+95
+00:03:19,661 --> 00:03:21,903
+se está formando máximos y más bajos más altos.
+
+96
+00:03:21,962 --> 00:03:23,260
+Así que, podemos ver claramente
+
+97
+00:03:23,261 --> 00:03:25,287
+que estamos en una tendencia.
+
+98
+00:03:25,368 --> 00:03:27,880
+El precio está por encima de los dos
+
+99
+00:03:27,881 --> 00:03:31,784
+EMA, lo que significa que solo estamos buscando posiciones largas o de compra.
+
+100
+00:03:31,851 --> 00:03:32,120
+Ahora,
+
+101
+00:03:32,121 --> 00:03:35,628
+para la regla número tres, la confirmación de MacD.
+
+102
+00:03:35,704 --> 00:03:37,000
+Vimos un crossover
+
+103
+00:03:37,001 --> 00:03:40,035
+alcista MacD pasando por debajo de la línea cero.
+
+104
+00:03:40,101 --> 00:03:40,760
+Esa es nuestra
+
+105
+00:03:40,761 --> 00:03:42,457
+señal para entrar en un comercio.
+
+106
+00:03:42,527 --> 00:03:45,000
+Tomamos una posición larga, colocamos la
+
+107
+00:03:45,001 --> 00:03:48,521
+parada de pérdida justo por debajo del reciente swing bajo y fijamos
+
+108
+00:03:48,521 --> 00:03:51,793
+nuestras ganancias en dos veces la distancia de stop loss.
+
+109
+00:03:51,868 --> 00:03:52,760
+Eso es una configuración
+
+110
+00:03:52,761 --> 00:03:53,230
+de 2 R.
+
+111
+00:03:53,296 --> 00:03:56,124
+Ahora, veamos otro ejemplo.
+
+112
+00:03:56,203 --> 00:03:57,220
+De nuevo, los precios
+
+113
+00:03:57,221 --> 00:04:00,741
+imprimen máximos y más bajos más altos, así que todavía estamos en una
+
+114
+00:04:00,741 --> 00:04:01,606
+tendencia al alza.
+
+115
+00:04:01,684 --> 00:04:05,380
+Precios superiores a los 200 EMA confirmando que solo
+
+116
+00:04:05,381 --> 00:04:07,381
+nos interesan posiciones largas.
+
+117
+00:04:07,518 --> 00:04:09,380
+Entonces vemos un crossover de MACD
+
+118
+00:04:09,381 --> 00:04:10,043
+al aire libre.
+
+119
+00:04:10,109 --> 00:04:13,220
+Pero mira que está pasando por encima de la línea cero.
+
+120
+00:04:13,221 --> 00:04:14,330
+Eso es una bandera roja.
+
+121
+00:04:14,392 --> 00:04:16,980
+De acuerdo con nuestras reglas solo tardamos mucho
+
+122
+00:04:16,981 --> 00:04:20,821
+cuando el crossover de MACD sucede por debajo de la línea cero, así que nos
+
+123
+00:04:20,821 --> 00:04:21,983
+saltamos este y esperamos.
+
+124
+00:04:22,047 --> 00:04:24,500
+Un poco después aparece otro cruce
+
+125
+00:04:24,501 --> 00:04:26,952
+bullish y esta vez está por debajo de la línea cero.
+
+126
+00:04:27,003 --> 00:04:27,360
+Configuración
+
+127
+00:04:27,361 --> 00:04:27,792
+perfecta.
+
+128
+00:04:27,864 --> 00:04:31,600
+Todas las condiciones se alinean, así que entramos a largo plazo,
+
+129
+00:04:31,601 --> 00:04:35,041
+establezca la pérdida por debajo de la reciente baja y aspira a una ganancia de dos
+
+130
+00:04:35,041 --> 00:04:38,721
+Así que, como puedes ver, la estrategia funcionó exactamente de
+
+131
+00:04:38,721 --> 00:04:42,001
+la manera que queríamos pero aún podemos hacer la estrategia
+
+132
+00:04:42,001 --> 00:04:42,425
+aún mejor.
+
+133
+00:04:42,486 --> 00:04:45,520
+Agregando una confirmación más para llevar la configuración
+
+134
+00:04:45,521 --> 00:04:46,601
+al siguiente nivel.
+
+135
+00:04:46,661 --> 00:04:49,121
+Algo que filtra señales falsas.
+
+136
+00:04:49,121 --> 00:04:52,881
+Simplemente añadimos una veinte EMA al gráfico y mira cómo reacciona
+
+137
+00:04:52,881 --> 00:04:55,025
+el precio alrededor de esa línea.
+
+138
+00:04:55,168 --> 00:04:56,740
+Esto se convierte en nuestra
+
+139
+00:04:56,741 --> 00:04:57,625
+confirmación final.
+
+140
+00:04:57,665 --> 00:04:58,986
+Es súper simple.
+
+141
+00:04:59,055 --> 00:05:00,620
+Cuando el precio está por encima
+
+142
+00:05:00,621 --> 00:05:03,954
+de la línea de veinte EMA, confirma una tendencia al alza.
+
+143
+00:05:04,028 --> 00:05:04,620
+Cuando el
+
+144
+00:05:04,621 --> 00:05:07,741
+precio está por debajo del veinte promedio móvil exponencial, confirma
+
+145
+00:05:07,741 --> 00:05:09,085
+una tendencia a la baja.
+
+146
+00:05:09,149 --> 00:05:11,581
+Ahora, déjame mostrarte uno de mis transacciones
+
+147
+00:05:11,581 --> 00:05:15,344
+recientes y guiarte a través de las cuatro reglas paso a paso.
+
+148
+00:05:15,410 --> 00:05:15,740
+El precio
+
+149
+00:05:15,741 --> 00:05:18,781
+se está formando más bajos y más bajos, lo que significa que claramente
+
+150
+00:05:18,781 --> 00:05:20,560
+estamos en una tendencia a la baja.
+
+151
+00:05:20,605 --> 00:05:23,190
+El precio también está por debajo de los 200 EMA.
+
+152
+00:05:23,268 --> 00:05:23,500
+Así
+
+153
+00:05:23,501 --> 00:05:25,967
+que, solo estamos buscando montajes cortos.
+
+154
+00:05:26,034 --> 00:05:27,500
+A continuación, el MACD
+
+155
+00:05:27,501 --> 00:05:29,841
+muestra un cruce bajista sobre la línea cero.
+
+156
+00:05:29,901 --> 00:05:30,861
+Ese es nuestro tercero
+
+157
+00:05:30,861 --> 00:05:35,581
+confirmar a buscar ventas y finalmente una vela se cierra por debajo
+
+158
+00:05:35,581 --> 00:05:39,901
+de los 20 EMA mostrando que los vendedores están ganando fuerza esa
+
+159
+00:05:39,901 --> 00:05:44,061
+es nuestra señal de entrada así que tomé una posición corta lugar
+
+160
+00:05:44,061 --> 00:05:47,581
+mi stop loss justo por encima de la reciente alta y se dirige dos veces
+
+161
+00:05:47,581 --> 00:05:52,301
+mi riesgo de tomar ganancias un comercio limpio seguro de dos R así que
+
+162
+00:05:52,301 --> 00:05:56,061
+ahora tienes una estrategia que es simple poderosa y repetible incluso
+
+163
+00:05:56,061 --> 00:05:58,701
+si estás empezando

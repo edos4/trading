@@ -1,0 +1,129 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:32:15.942588+00:00",
+  "language": "hi",
+  "language_probability": 0.9904137253761292,
+  "duration": 55.44925,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.0,
+      "text": "अगर आप भी अपनी ट्रेटज मे रिस्क तु रिवाट बड़ाना सीक गए तु आप भी अपने इन लोसस को अईसे प्रोफेट्स में बड़ल सकते हैं",
+      "avg_logprob": -0.348,
+      "no_speech_prob": 0.046
+    },
+    {
+      "start": 6.0,
+      "end": 8.6,
+      "text": "क्यसे? आईए इसे स्थब बाई स्थब समझते हैं",
+      "avg_logprob": -0.348,
+      "no_speech_prob": 0.046
+    },
+    {
+      "start": 8.6,
+      "end": 12.3,
+      "text": "बान लेजे आपने वान अवर thyme frame पर आपनी ऐन्च्रटिपाय कई है।",
+      "avg_logprob": -2.308,
+      "no_speech_prob": 0.062
+    },
+    {
+      "start": 12.46,
+      "end": 14.86,
+      "text": "लेकिन वहां अपका RISK Mein Reform próximaदम जीन Sciences jih non bhahin",
+      "avg_logprob": -2.308,
+      "no_speech_prob": 0.062
+    },
+    {
+      "start": 14.96,
+      "end": 22.64,
+      "text": "जोडिजादा गी आपने आप औफाूट लतिए देख Swiss",
+      "avg_logprob": -2.308,
+      "no_speech_prob": 0.062
+    },
+    {
+      "start": 24.32,
+      "end": 25.48,
+      "text": "तृरी bias",
+      "avg_logprob": -2.308,
+      "no_speech_prob": 0.062
+    },
+    {
+      "start": 26.66,
+      "end": 28.72,
+      "text": "भी और को देठा talking about the",
+      "avg_logprob": -2.308,
+      "no_speech_prob": 0.062
+    },
+    {
+      "start": 28.76,
+      "end": 30.62,
+      "text": "रफ शफDepe",
+      "avg_logprob": -2.308,
+      "no_speech_prob": 0.062
+    },
+    {
+      "start": 30.64,
+      "end": 34.12,
+      "text": "यहoney",
+      "avg_logprob": -2.308,
+      "no_speech_prob": 0.062
+    },
+    {
+      "start": 34.12,
+      "end": 36.28,
+      "text": "अज़े इना एकसाएक गईन्ट्री पात्तन बन्ने का अंटिजार करो",
+      "avg_logprob": -0.781,
+      "no_speech_prob": 0.117
+    },
+    {
+      "start": 36.28,
+      "end": 38.92,
+      "text": "जैसेऽी ताए मिन्नट्प पर अपक अपक अंट्ँरी सेटठ मिलता है",
+      "avg_logprob": -0.781,
+      "no_speech_prob": 0.117
+    },
+    {
+      "start": 38.92,
+      "end": 42.96,
+      "text": "वहीसे त्रेट लो, और अपना स्थोप लोस फीव मिनट्चे त्टिटग ळाँए लो के नीचे रख हो",
+      "avg_logprob": -0.781,
+      "no_speech_prob": 0.117
+    },
+    {
+      "start": 42.96,
+      "end": 45.36,
+      "text": "लिकिन आप का टार्गेट अभी भी वन अवर का है रहेगा",
+      "avg_logprob": -0.546,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 45.6,
+      "end": 47.48,
+      "text": "प्राइज ने परफेक्ट्ट टार्गेट हित किया",
+      "avg_logprob": -0.546,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 47.8,
+      "end": 51.4,
+      "text": "इस तरह आपको उसी ट्रेड़ में काफी बहतर रिस्क तो रीवाड मिल सकता है",
+      "avg_logprob": -0.546,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 51.6,
+      "end": 53.6,
+      "text": "आज़े ही और SMC कुँन्सेठ्ट्षट जान्ने किलिए",
+      "avg_logprob": -0.546,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 53.6,
+      "end": 55.6,
+      "text": "मुझे फोलो करना मद्बूलना",
+      "avg_logprob": -0.465,
+      "no_speech_prob": 0.057
+    }
+  ]
+}

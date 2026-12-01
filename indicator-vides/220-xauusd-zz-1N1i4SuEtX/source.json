@@ -1,0 +1,24 @@
+{
+  "index": 220,
+  "creator": "Xauusd.zz",
+  "url": "https://www.facebook.com/share/r/1N1i4SuEtX/",
+  "group": "9:04 AM (17)",
+  "directory": "220-xauusd-zz-1N1i4SuEtX",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:12:02.682793+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 663307,
+    "sha256": "d1387f35987295ff4be90e39e722ea1138d351826f6c7802dac78f231ad27873",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:12:07.948365+00:00"
+  },
+  "title": "31K views · 482 reactions | Something new about trading every day 7/11/2026 | Xauusd.zz",
+  "video_id": "985151071157291",
+  "duration": 16.833,
+  "resolved_url": "https://m.facebook.com/watch/?v=985151071157291&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.295199+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

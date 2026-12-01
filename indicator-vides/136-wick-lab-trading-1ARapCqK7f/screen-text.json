@@ -1,0 +1,329 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "New Trader Vs Pro Trader",
+          "confidence": 0.9596
+        },
+        {
+          "text": "logy |",
+          "confidence": 0.9669
+        },
+        {
+          "text": "ment |",
+          "confidence": 0.7613
+        }
+      ]
+    },
+    {
+      "seconds": 5.68,
+      "frame": "01-0005.68s.jpg",
+      "lines": [
+        {
+          "text": "New Trader Vs Pro Trader",
+          "confidence": 0.9632
+        },
+        {
+          "text": "New Trader",
+          "confidence": 0.9661
+        },
+        {
+          "text": "i",
+          "confidence": 0.6009
+        },
+        {
+          "text": "Psychology | Risk Management | Strategy",
+          "confidence": 0.9419
+        },
+        {
+          "text": "ill",
+          "confidence": 0.763
+        },
+        {
+          "text": "rl",
+          "confidence": 0.7464
+        },
+        {
+          "text": "Resistance",
+          "confidence": 0.9653
+        },
+        {
+          "text": "|",
+          "confidence": 0.7857
+        }
+      ]
+    },
+    {
+      "seconds": 11.36,
+      "frame": "02-0011.36s.jpg",
+      "lines": [
+        {
+          "text": "New Trader Vs Pro Trader",
+          "confidence": 0.9625
+        },
+        {
+          "text": "New Trader",
+          "confidence": 0.9643
+        },
+        {
+          "text": "hy",
+          "confidence": 0.6783
+        },
+        {
+          "text": "Psychology | Risk Management | Strategy",
+          "confidence": 0.9416
+        },
+        {
+          "text": "|",
+          "confidence": 0.8937
+        }
+      ]
+    },
+    {
+      "seconds": 17.04,
+      "frame": "03-0017.04s.jpg",
+      "lines": [
+        {
+          "text": "New Trader Vs Pro Trader",
+          "confidence": 0.9624
+        },
+        {
+          "text": "New Trader",
+          "confidence": 0.964
+        },
+        {
+          "text": "Wall i",
+          "confidence": 0.6189
+        },
+        {
+          "text": "i",
+          "confidence": 0.5597
+        },
+        {
+          "text": "‘| |",
+          "confidence": 0.7212
+        },
+        {
+          "text": "logy |",
+          "confidence": 0.9552
+        },
+        {
+          "text": "| Strategy",
+          "confidence": 0.9269
+        },
+        {
+          "text": "\"",
+          "confidence": 0.6111
+        },
+        {
+          "text": "|",
+          "confidence": 0.7203
+        }
+      ]
+    },
+    {
+      "seconds": 22.72,
+      "frame": "04-0022.72s.jpg",
+      "lines": [
+        {
+          "text": "New Trader Vs Pro Trader",
+          "confidence": 0.9611
+        },
+        {
+          "text": "New Trader",
+          "confidence": 0.9627
+        },
+        {
+          "text": "ill",
+          "confidence": 0.7226
+        },
+        {
+          "text": "ul!",
+          "confidence": 0.8805
+        },
+        {
+          "text": "ill",
+          "confidence": 0.9627
+        },
+        {
+          "text": "|",
+          "confidence": 0.6333
+        },
+        {
+          "text": "|",
+          "confidence": 0.7302
+        },
+        {
+          "text": "Hit Stoploss",
+          "confidence": 0.9484
+        },
+        {
+          "text": "logy |",
+          "confidence": 0.9567
+        },
+        {
+          "text": "ger | teg)",
+          "confidence": 0.7328
+        }
+      ]
+    },
+    {
+      "seconds": 28.4,
+      "frame": "05-0028.40s.jpg",
+      "lines": [
+        {
+          "text": "New Trader Vs Pro Trader",
+          "confidence": 0.9611
+        },
+        {
+          "text": "Pro Trader",
+          "confidence": 0.9556
+        },
+        {
+          "text": "Psychology | Risk Management | Strategy",
+          "confidence": 0.9554
+        },
+        {
+          "text": "4",
+          "confidence": 0.7003
+        }
+      ]
+    },
+    {
+      "seconds": 34.08,
+      "frame": "06-0034.08s.jpg",
+      "lines": [
+        {
+          "text": "New Trader Vs Pro Trader",
+          "confidence": 0.9622
+        },
+        {
+          "text": "Pro Trader",
+          "confidence": 0.9655
+        },
+        {
+          "text": "Psychology",
+          "confidence": 0.9306
+        },
+        {
+          "text": "Risk Management",
+          "confidence": 0.9689
+        },
+        {
+          "text": "Strategy",
+          "confidence": 0.9551
+        },
+        {
+          "text": "|",
+          "confidence": 0.664
+        },
+        {
+          "text": "iy",
+          "confidence": 0.5722
+        },
+        {
+          "text": "well",
+          "confidence": 0.5777
+        },
+        {
+          "text": "lo |",
+          "confidence": 0.6771
+        }
+      ]
+    },
+    {
+      "seconds": 39.76,
+      "frame": "07-0039.76s.jpg",
+      "lines": [
+        {
+          "text": "New Trader Vs Pro Trader",
+          "confidence": 0.9625
+        },
+        {
+          "text": "Pro Trader",
+          "confidence": 0.9642
+        },
+        {
+          "text": "Psychology | Risk Management | Strategy",
+          "confidence": 0.9618
+        },
+        {
+          "text": "i'l",
+          "confidence": 0.6072
+        },
+        {
+          "text": "|",
+          "confidence": 0.8687
+        },
+        {
+          "text": "|",
+          "confidence": 0.805
+        }
+      ]
+    },
+    {
+      "seconds": 45.44,
+      "frame": "08-0045.44s.jpg",
+      "lines": [
+        {
+          "text": "Trader Vs Pro Trader",
+          "confidence": 0.96
+        },
+        {
+          "text": "i",
+          "confidence": 0.808
+        },
+        {
+          "text": "ro Trader",
+          "confidence": 0.9631
+        },
+        {
+          "text": "Psychology | Risk Management | Strategy",
+          "confidence": 0.9652
+        },
+        {
+          "text": "ul",
+          "confidence": 0.7365
+        }
+      ]
+    },
+    {
+      "seconds": 51.12,
+      "frame": "09-0051.12s.jpg",
+      "lines": [
+        {
+          "text": "New Trader Vs Pro Trader",
+          "confidence": 0.9613
+        },
+        {
+          "text": "Pro Trader",
+          "confidence": 0.9598
+        },
+        {
+          "text": "logy | Risk",
+          "confidence": 0.9277
+        },
+        {
+          "text": "Y",
+          "confidence": 0.8512
+        },
+        {
+          "text": "i",
+          "confidence": 0.7298
+        },
+        {
+          "text": "in BIO",
+          "confidence": 0.763
+        },
+        {
+          "text": "TRADING COURSE",
+          "confidence": 0.9674
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+
+[6.35s frame 01-0006.35s.jpg]
+We don't try to
+
+[12.69s frame 02-0012.69s.jpg]
+hink of liquidity
+
+[19.04s frame 03-0019.04s.jpg]
+liquidity
+
+[25.38s frame 04-0025.38s.jpg]
+
+[31.73s frame 05-0031.73s.jpg]
+
+[38.07s frame 06-0038.07s.jpg]
+An order block is usually the last
+bearish before a strong
+\
+Liquidity-Previous Session Lo
+
+[44.42s frame 07-0044.42s.jpg]
+dwel g

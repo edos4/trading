@@ -1,0 +1,445 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "@ 1m 2m 3m",
+          "confidence": 0.7816
+        },
+        {
+          "text": "5m 10m 15m 30m 1h 2h 3h 4h D W 5s",
+          "confidence": 0.9126
+        },
+        {
+          "text": "—",
+          "confidence": 0.7471
+        },
+        {
+          "text": "|",
+          "confidence": 0.6749
+        },
+        {
+          "text": "Ethereum / TetherUS - 2 -",
+          "confidence": 0.9079
+        },
+        {
+          "text": "=",
+          "confidence": 0.8481
+        },
+        {
+          "text": "Pro Scalper",
+          "confidence": 0.9294
+        },
+        {
+          "text": "a",
+          "confidence": 0.9124
+        },
+        {
+          "text": "P",
+          "confidence": 0.5972
+        },
+        {
+          "text": "60 10 17 1",
+          "confidence": 0.7738
+        },
+        {
+          "text": "VW",
+          "confidence": 0.7738
+        }
+      ]
+    },
+    {
+      "seconds": 1.82,
+      "frame": "01-0001.82s.jpg",
+      "lines": [
+        {
+          "text": "© @ 1m 2m 3m",
+          "confidence": 0.8177
+        },
+        {
+          "text": "5m 10m 15m 30m 1h 2h 3h 4h D W 5s",
+          "confidence": 0.9237
+        },
+        {
+          "text": "@ Ethereum / TetherUS - 2",
+          "confidence": 0.8845
+        },
+        {
+          "text": "—",
+          "confidence": 0.5995
+        },
+        {
+          "text": "=",
+          "confidence": 0.5552
+        },
+        {
+          "text": "Pro Scalper",
+          "confidence": 0.9255
+        },
+        {
+          "text": "L&E",
+          "confidence": 0.6135
+        },
+        {
+          "text": "a",
+          "confidence": 0.8614
+        },
+        {
+          "text": "PRO SCALPER + REVERSION ZONE INDEX",
+          "confidence": 0.9452
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.918
+        },
+        {
+          "text": "RZI 60 10",
+          "confidence": 0.93
+        },
+        {
+          "text": "0",
+          "confidence": 0.7689
+        },
+        {
+          "text": "v",
+          "confidence": 0.828
+        },
+        {
+          "text": "/",
+          "confidence": 0.6056
+        },
+        {
+          "text": "VW",
+          "confidence": 0.6841
+        }
+      ]
+    },
+    {
+      "seconds": 3.64,
+      "frame": "02-0003.64s.jpg",
+      "lines": [
+        {
+          "text": "ETHUSDT ©) 1m 2m 3m 5m 10m 15m 30m 1h 2h 3h 4h D W 5s",
+          "confidence": 0.9257
+        },
+        {
+          "text": "@ Ethereum / TetherUS - 2 -",
+          "confidence": 0.8796
+        },
+        {
+          "text": "Pro Scalper",
+          "confidence": 0.9303
+        },
+        {
+          "text": "a",
+          "confidence": 0.9077
+        },
+        {
+          "text": "(",
+          "confidence": 0.5551
+        },
+        {
+          "text": "[ni",
+          "confidence": 0.6111
+        },
+        {
+          "text": "PRO SCALPER + REVERSION ZONE INDEX",
+          "confidence": 0.9453
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.8655
+        },
+        {
+          "text": "RZI 60 10",
+          "confidence": 0.9304
+        },
+        {
+          "text": "0",
+          "confidence": 0.8356
+        },
+        {
+          "text": "AL",
+          "confidence": 0.6858
+        },
+        {
+          "text": "V7",
+          "confidence": 0.5931
+        }
+      ]
+    },
+    {
+      "seconds": 5.46,
+      "frame": "03-0005.46s.jpg",
+      "lines": [
+        {
+          "text": "© @ 1m 2m 3m",
+          "confidence": 0.8061
+        },
+        {
+          "text": "5m 10m 15m 30m 1h 2h 3h 4h D W 5s",
+          "confidence": 0.9208
+        },
+        {
+          "text": "@ Ethereum / TetherUS - 2 -",
+          "confidence": 0.8814
+        },
+        {
+          "text": "=",
+          "confidence": 0.8834
+        },
+        {
+          "text": "Pro Scalper",
+          "confidence": 0.9307
+        },
+        {
+          "text": "L&E",
+          "confidence": 0.6411
+        },
+        {
+          "text": "a",
+          "confidence": 0.934
+        },
+        {
+          "text": "(",
+          "confidence": 0.6251
+        },
+        {
+          "text": "M,",
+          "confidence": 0.6058
+        },
+        {
+          "text": "|",
+          "confidence": 0.9326
+        },
+        {
+          "text": "Ini",
+          "confidence": 0.5738
+        },
+        {
+          "text": "a",
+          "confidence": 0.577
+        },
+        {
+          "text": "PRO SCALPER + REVERSION ZONE INDEX",
+          "confidence": 0.9467
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.8727
+        },
+        {
+          "text": "RZI 60 100 0",
+          "confidence": 0.8837
+        },
+        {
+          "text": "VW",
+          "confidence": 0.6919
+        }
+      ]
+    },
+    {
+      "seconds": 7.29,
+      "frame": "04-0007.29s.jpg",
+      "lines": [
+        {
+          "text": "© @ 1m 2m 3m 5m 10m 15m 30m 1h 2h 3h 4h D W 5s",
+          "confidence": 0.8875
+        },
+        {
+          "text": "@ Ethereum / TetherUS - 2 -",
+          "confidence": 0.8881
+        },
+        {
+          "text": "=",
+          "confidence": 0.869
+        },
+        {
+          "text": "Pro Scalper",
+          "confidence": 0.9305
+        },
+        {
+          "text": "a",
+          "confidence": 0.8849
+        },
+        {
+          "text": "(",
+          "confidence": 0.5658
+        },
+        {
+          "text": "|",
+          "confidence": 0.8255
+        },
+        {
+          "text": "My",
+          "confidence": 0.578
+        },
+        {
+          "text": "/",
+          "confidence": 0.5666
+        },
+        {
+          "text": "In!",
+          "confidence": 0.657
+        },
+        {
+          "text": "i",
+          "confidence": 0.7776
+        },
+        {
+          "text": "Ga",
+          "confidence": 0.5569
+        },
+        {
+          "text": "PRO SCALPER + REVERSION ZONE INDEX",
+          "confidence": 0.9487
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.8526
+        },
+        {
+          "text": "RZI 60 10",
+          "confidence": 0.9321
+        },
+        {
+          "text": "0",
+          "confidence": 0.7927
+        }
+      ]
+    },
+    {
+      "seconds": 9.11,
+      "frame": "05-0009.11s.jpg",
+      "lines": [
+        {
+          "text": "© 1m 2m 3m 5m 10m 15m 30m 1h 2h 3h 4h D W 5:",
+          "confidence": 0.8839
+        },
+        {
+          "text": "@ Ethereum / TetherUS - 2",
+          "confidence": 0.9163
+        },
+        {
+          "text": "Pro",
+          "confidence": 0.9312
+        },
+        {
+          "text": "a",
+          "confidence": 0.8959
+        },
+        {
+          "text": "A |",
+          "confidence": 0.7457
+        },
+        {
+          "text": "| bf |",
+          "confidence": 0.8298
+        },
+        {
+          "text": "i",
+          "confidence": 0.5793
+        },
+        {
+          "text": "PRO SCALPER + REVERSION ZONE INDEX",
+          "confidence": 0.9471
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.8764
+        },
+        {
+          "text": "RZI 60 10 0",
+          "confidence": 0.8985
+        },
+        {
+          "text": "VW",
+          "confidence": 0.6589
+        }
+      ]
+    },
+    {
+      "seconds": 10.93,
+      "frame": "06-0010.93s.jpg",
+      "lines": [
+        {
+          "text": "© @ | 1m 2m 3m 5m 10m 15m 30m 1h 2h 3h 4h D W 5:",
+          "confidence": 0.8517
+        },
+        {
+          "text": "@ Ethereum / TetherUS - 2",
+          "confidence": 0.9028
+        },
+        {
+          "text": "Pro Scalpe",
+          "confidence": 0.9268
+        },
+        {
+          "text": "a",
+          "confidence": 0.9211
+        },
+        {
+          "text": "PRO SCALPER + REVERSION ZONE INDEX",
+          "confidence": 0.9521
+        },
+        {
+          "text": "TradingView",
+          "confidence": 0.8896
+        },
+        {
+          "text": "RZI 60 10 -2 0",
+          "confidence": 0.9208
+        },
+        {
+          "text": "v",
+          "confidence": 0.7114
+        },
+        {
+          "text": "VW",
+          "confidence": 0.751
+        }
+      ]
+    },
+    {
+      "seconds": 12.75,
+      "frame": "07-0012.75s.jpg",
+      "lines": [
+        {
+          "text": "®) @ | 1m 2m 3m 5m 10m 15m 30m 1h 2h 3h 4h D W",
+          "confidence": 0.8884
+        },
+        {
+          "text": "@ Ethereum / TetherUS - 2",
+          "confidence": 0.8742
+        },
+        {
+          "text": "|",
+          "confidence": 0.5553
+        },
+        {
+          "text": "Pro",
+          "confidence": 0.9306
+        },
+        {
+          "text": "a",
+          "confidence": 0.8851
+        },
+        {
+          "text": "|",
+          "confidence": 0.7619
+        },
+        {
+          "text": "is",
+          "confidence": 0.716
+        },
+        {
+          "text": "RZI 60 10",
+          "confidence": 0.7308
+        }
+      ]
+    }
+  ]
+}

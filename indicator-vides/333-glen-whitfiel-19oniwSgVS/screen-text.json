@@ -1,0 +1,264 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "biggest eer",
+          "confidence": 0.7664
+        },
+        {
+          "text": "=",
+          "confidence": 0.8418
+        },
+        {
+          "text": "~",
+          "confidence": 0.7305
+        },
+        {
+          "text": "Y",
+          "confidence": 0.9242
+        },
+        {
+          "text": "jr",
+          "confidence": 0.5849
+        },
+        {
+          "text": "CONFIRMATIONS",
+          "confidence": 0.9038
+        }
+      ]
+    },
+    {
+      "seconds": 1.57,
+      "frame": "01-0001.57s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 3.15,
+      "frame": "02-0003.15s.jpg",
+      "lines": [
+        {
+          "text": "Trader's biggest fear @",
+          "confidence": 0.9339
+        },
+        {
+          "text": "=>",
+          "confidence": 0.639
+        }
+      ]
+    },
+    {
+      "seconds": 4.72,
+      "frame": "03-0004.72s.jpg",
+      "lines": [
+        {
+          "text": "k",
+          "confidence": 0.8467
+        },
+        {
+          "text": "9",
+          "confidence": 0.6741
+        },
+        {
+          "text": "TRADING CANDLESTICKS",
+          "confidence": 0.9007
+        },
+        {
+          "text": "CHEAT SHEET",
+          "confidence": 0.9519
+        },
+        {
+          "text": "PATTERNS",
+          "confidence": 0.9644
+        },
+        {
+          "text": "i!",
+          "confidence": 0.6714
+        },
+        {
+          "text": "\"i,",
+          "confidence": 0.6517
+        },
+        {
+          "text": "aT",
+          "confidence": 0.7685
+        },
+        {
+          "text": "Ddoji",
+          "confidence": 0.5708
+        },
+        {
+          "text": "Bullish Bullish",
+          "confidence": 0.7887
+        },
+        {
+          "text": "Engulfing tine",
+          "confidence": 0.8872
+        },
+        {
+          "text": "»*",
+          "confidence": 0.5981
+        },
+        {
+          "text": "|",
+          "confidence": 0.6954
+        },
+        {
+          "text": "up",
+          "confidence": 0.9211
+        }
+      ]
+    },
+    {
+      "seconds": 6.3,
+      "frame": "04-0006.30s.jpg",
+      "lines": [
+        {
+          "text": "Trader's @X",
+          "confidence": 0.8798
+        },
+        {
+          "text": "BULLISH Patt",
+          "confidence": 0.9581
+        },
+        {
+          "text": "~ |!",
+          "confidence": 0.761
+        },
+        {
+          "text": "i",
+          "confidence": 0.5987
+        },
+        {
+          "text": "_",
+          "confidence": 0.6298
+        },
+        {
+          "text": "|",
+          "confidence": 0.7347
+        },
+        {
+          "text": "fia",
+          "confidence": 0.7593
+        }
+      ]
+    },
+    {
+      "seconds": 7.87,
+      "frame": "05-0007.87s.jpg",
+      "lines": [
+        {
+          "text": "end",
+          "confidence": 0.9526
+        },
+        {
+          "text": "Pg dn",
+          "confidence": 0.7229
+        },
+        {
+          "text": "|",
+          "confidence": 0.9652
+        },
+        {
+          "text": "=",
+          "confidence": 0.7529
+        },
+        {
+          "text": "ins",
+          "confidence": 0.9592
+        },
+        {
+          "text": "dal",
+          "confidence": 0.8065
+        },
+        {
+          "text": "est",
+          "confidence": 0.9297
+        },
+        {
+          "text": "9g",
+          "confidence": 0.593
+        },
+        {
+          "text": "FOR",
+          "confidence": 0.9566
+        },
+        {
+          "text": "by",
+          "confidence": 0.7877
+        },
+        {
+          "text": "Buy",
+          "confidence": 0.9604
+        },
+        {
+          "text": "1",
+          "confidence": 0.6334
+        },
+        {
+          "text": "~ ||",
+          "confidence": 0.8003
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9567
+        },
+        {
+          "text": "\\",
+          "confidence": 0.8756
+        },
+        {
+          "text": "Flag",
+          "confidence": 0.9437
+        }
+      ]
+    },
+    {
+      "seconds": 9.44,
+      "frame": "06-0009.44s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.8276
+        },
+        {
+          "text": "fear @",
+          "confidence": 0.8905
+        },
+        {
+          "text": "uy",
+          "confidence": 0.5521
+        },
+        {
+          "text": "O1 10% 2h |",
+          "confidence": 0.8546
+        }
+      ]
+    },
+    {
+      "seconds": 11.02,
+      "frame": "07-0011.02s.jpg",
+      "lines": [
+        {
+          "text": "Trader",
+          "confidence": 0.9466
+        },
+        {
+          "text": "sibiggest fear @",
+          "confidence": 0.8021
+        },
+        {
+          "text": "‘",
+          "confidence": 0.762
+        },
+        {
+          "text": "’",
+          "confidence": 0.5517
+        }
+      ]
+    }
+  ]
+}

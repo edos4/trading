@@ -1,0 +1,1053 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:17:05.749694+00:00",
+  "language": "en",
+  "language_probability": 0.9995414018630981,
+  "duration": 551.674,
+  "segments": [
+    {
+      "start": 0.72,
+      "end": 6.56,
+      "text": "This indicator could show the exact bottom of every dip with incredible accuracy best part",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.025
+    },
+    {
+      "start": 6.56,
+      "end": 11.36,
+      "text": "It's completely free to use. Let's see how it works here on the Bitcoin chart",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.025
+    },
+    {
+      "start": 11.36,
+      "end": 14.92,
+      "text": "The price is seen dipping then the indicator flashes green",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.025
+    },
+    {
+      "start": 15.16,
+      "end": 21.02,
+      "text": "Signaling that this is likely the bottom and that the price will start to reverse if we let the chart play out. What happens?",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.025
+    },
+    {
+      "start": 21.8,
+      "end": 27.2,
+      "text": "The price reverses upwards as signaled by the indicator if we had taken a buy position here",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.025
+    },
+    {
+      "start": 27.2,
+      "end": 29.2,
+      "text": "That trade would have been very profitable",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.025
+    },
+    {
+      "start": 29.2,
+      "end": 32.28,
+      "text": "Let's look at another example.",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.15
+    },
+    {
+      "start": 32.28,
+      "end": 34.0,
+      "text": "Here we're looking at Tesla stock.",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.15
+    },
+    {
+      "start": 34.0,
+      "end": 38.6,
+      "text": "And again, the price dips and the indicator flashes green, signaling that this is likely",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.15
+    },
+    {
+      "start": 38.6,
+      "end": 39.6,
+      "text": "the bottom.",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.15
+    },
+    {
+      "start": 39.6,
+      "end": 41.36,
+      "text": "What happens next?",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.15
+    },
+    {
+      "start": 41.36,
+      "end": 44.56,
+      "text": "The price reverses upwards, as signaled by the indicator.",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.15
+    },
+    {
+      "start": 44.56,
+      "end": 46.08,
+      "text": "Now I know what you're thinking.",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.15
+    },
+    {
+      "start": 46.08,
+      "end": 48.52,
+      "text": "This looks too good to be true, right?",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.15
+    },
+    {
+      "start": 48.52,
+      "end": 50.6,
+      "text": "But trust me, there's a reason it works.",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.15
+    },
+    {
+      "start": 50.6,
+      "end": 54.4,
+      "text": "And in this video, I'll reveal exactly what this indicator is.",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.15
+    },
+    {
+      "start": 54.4,
+      "end": 58.24,
+      "text": "Not only that, I'll also reveal how you can use it to time the bottom on any",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.15
+    },
+    {
+      "start": 58.24,
+      "end": 62.66,
+      "text": "asset with high accuracy. Let's dive right in.",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 62.66,
+      "end": 66.88,
+      "text": "This video is about an indicator called the Williams Vicks Vicks, created and published",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 66.88,
+      "end": 71.74,
+      "text": "on TradingView by a user named Chris Moody. To add this indicator to your chart, head",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 71.74,
+      "end": 76.64,
+      "text": "over to TradingView, the platform I'm using for this tutorial. Then, load any trading",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 76.64,
+      "end": 81.44,
+      "text": "instrument of your choice. In this example, we're looking at the Ethereum chart.",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 81.44,
+      "end": 85.48,
+      "text": "Next select a time frame. Based on my experience, this indicator works best on",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.017
+    },
+    {
+      "start": 85.48,
+      "end": 88.88,
+      "text": "higher timeframes like the 4-hour or daily chart.",
+      "avg_logprob": -0.187,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 88.88,
+      "end": 92.52,
+      "text": "For this example, I'll be using the 4-hour timeframe.",
+      "avg_logprob": -0.187,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 92.52,
+      "end": 97.96,
+      "text": "Finally click on the Indicators tab and type in C.M. Williams Vix-Vix Fimes Market Bottoms",
+      "avg_logprob": -0.187,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 97.96,
+      "end": 101.44,
+      "text": "and select this one created by Chris Moody.",
+      "avg_logprob": -0.187,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 101.44,
+      "end": 105.36,
+      "text": "Once it's applied, you can also choose to customize the settings, but I found that",
+      "avg_logprob": -0.187,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 105.36,
+      "end": 109.36,
+      "text": "the default settings work best anyway, so just leave it as they are.",
+      "avg_logprob": -0.187,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 109.36,
+      "end": 113.04,
+      "text": "So what exactly is this indicator and how does it work?",
+      "avg_logprob": -0.187,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 113.04,
+      "end": 118.42,
+      "text": "In short, the VIX-VIX is an indicator designed to identify potential market bottoms by analyzing",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 118.42,
+      "end": 120.56,
+      "text": "volatility in the market.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 120.56,
+      "end": 125.12,
+      "text": "It works on any asset, whether it's stocks, crypto, or forex.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 125.12,
+      "end": 127.68,
+      "text": "Looking at it, it's pretty straightforward.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 127.68,
+      "end": 132.0,
+      "text": "The bars on the indicator measures the volatility of each period.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 132.0,
+      "end": 137.26,
+      "text": "Longer bars means higher volatility, while shorter bars means lower volatility.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 137.26,
+      "end": 140.28,
+      "text": "The concept behind this indicator is simple.",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 140.28,
+      "end": 144.96,
+      "text": "It suggests that markets tend to bottom out when volatility is at its highest.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 144.96,
+      "end": 151.44,
+      "text": "So, when the indicator detects that volatility looks overextended, it flashes green, signaling",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 151.44,
+      "end": 155.84,
+      "text": "that the area could be a potential bottom and that the price could bounce upwards.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 155.84,
+      "end": 160.08,
+      "text": "Now, even though it's a really good indicator, you shouldn't take trades based on the",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 160.08,
+      "end": 164.72,
+      "text": "signals alone, as there are a couple of problems when used on its own.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 164.72,
+      "end": 168.48,
+      "text": "First problem is, if you look closely, you'll notice that, while the indicator",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 168.48,
+      "end": 172.94,
+      "text": "succeeds in finding market bottoms in some setups, there are also times where it shows",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 172.94,
+      "end": 174.46,
+      "text": "false signals.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 174.46,
+      "end": 178.3,
+      "text": "But don't worry, I'll show you how to fix this in just a minute.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 178.3,
+      "end": 182.02,
+      "text": "Second problem is, when you're trading it live, you might notice the indicator has",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 182.02,
+      "end": 187.1,
+      "text": "a tendency to display multiple green flashes, signaling that the market is bottoming.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 187.1,
+      "end": 189.98,
+      "text": "Eventually, the price does bounce.",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 189.98,
+      "end": 193.62,
+      "text": "But how are we supposed to know exactly when to buy, if the indicator displays",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 193.62,
+      "end": 195.3,
+      "text": "multiple flashes?",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 195.3,
+      "end": 200.06,
+      "text": "To solve these problems, you have to combine the VIX fix with another indicator.",
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 200.06,
+      "end": 201.38,
+      "text": "Here's how.",
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 201.38,
+      "end": 205.22,
+      "text": "Go to the Indicators tab again and type in Stochastic.",
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 205.22,
+      "end": 207.4,
+      "text": "Click it and apply it to your chart.",
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 207.4,
+      "end": 211.18,
+      "text": "Once it's applied, you'll notice that the default settings for the Stochastic can",
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 211.18,
+      "end": 212.82,
+      "text": "look cluttered and messy.",
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 212.82,
+      "end": 217.74,
+      "text": "That's why I actually have my own custom settings, which makes it look much cleaner.",
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 217.74,
+      "end": 218.9,
+      "text": "Like this.",
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 218.9,
+      "end": 222.58,
+      "text": "And in my experience, the custom settings give more accurate signals compared to",
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 222.58,
+      "end": 223.98,
+      "text": "the default one.",
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 223.98,
+      "end": 229.02,
+      "text": "So here's how you can combine both indicators to create a high win rate strategy.",
+      "avg_logprob": -0.161,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 229.02,
+      "end": 234.94,
+      "text": "First, we want to wait for the VIX fix to show a green signal, like in this example.",
+      "avg_logprob": -0.161,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 234.94,
+      "end": 239.82,
+      "text": "Next, look at the stochastic oscillator and make sure that the blue line crosses into",
+      "avg_logprob": -0.161,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 239.82,
+      "end": 243.62,
+      "text": "the oversold levels, which is marked by this line here.",
+      "avg_logprob": -0.161,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 243.62,
+      "end": 247.9,
+      "text": "Now, for your entry point, wait for the blue stochastic line to cross above the",
+      "avg_logprob": -0.161,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 247.9,
+      "end": 253.7,
+      "text": "orange line, like this, but make sure the candle has closed when the crossover happens.",
+      "avg_logprob": -0.161,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 253.7,
+      "end": 257.9,
+      "text": "Once both signals align, you can enter a buy position.",
+      "avg_logprob": -0.152,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 257.9,
+      "end": 261.42,
+      "text": "For your stop loss, place it slightly below the last swing low.",
+      "avg_logprob": -0.152,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 261.42,
+      "end": 265.1,
+      "text": "Set your take profit at two times your stop loss.",
+      "avg_logprob": -0.152,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 265.1,
+      "end": 268.1,
+      "text": "As you can see, the price bounced and hit our profit target.",
+      "avg_logprob": -0.152,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 268.1,
+      "end": 270.34,
+      "text": "Let's look at another example.",
+      "avg_logprob": -0.152,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 270.34,
+      "end": 275.38,
+      "text": "Here, we see the price moving down and the indicator gives the first green signal.",
+      "avg_logprob": -0.152,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 275.38,
+      "end": 280.02,
+      "text": "However, the stochastic isn't in the oversold zone yet, meaning no entry.",
+      "avg_logprob": -0.152,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 280.02,
+      "end": 282.44,
+      "text": "So, we wait.",
+      "avg_logprob": -0.152,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 282.44,
+      "end": 287.0,
+      "text": "After a couple more green flashes, the blue line of the stochastic finally hits oversold",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 287.0,
+      "end": 290.64,
+      "text": "and crosses above the orange line, confirming our entry.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 290.64,
+      "end": 295.08,
+      "text": "We can take a buy position, place the stop loss near this swing low, and set the take",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 295.08,
+      "end": 297.88,
+      "text": "profit at two times the stop loss.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 297.88,
+      "end": 300.88,
+      "text": "As you can see, this is another profitable trade.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 300.88,
+      "end": 306.56,
+      "text": "Now, keep in mind that this indicator specifically works only for market bottoms.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 306.56,
+      "end": 309.52,
+      "text": "But that doesn't mean it's limited to finding reversals.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 309.52,
+      "end": 312.88,
+      "text": "You can also use it for trend continuations as well.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 312.88,
+      "end": 318.92,
+      "text": "For example, here we can see the price was in an uptrend before forming a minor pullback.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 318.92,
+      "end": 324.04,
+      "text": "Looking at the VIX fix, it flashes green, and the blue stochastic line is in the oversold",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 324.04,
+      "end": 325.04,
+      "text": "zone.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 325.04,
+      "end": 329.8,
+      "text": "Shortly after, the orange line crosses above the blue line, confirming a possible bounce",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 329.8,
+      "end": 335.24,
+      "text": "at this point, and right after that happens, price bounced back upwards, continuing",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 335.24,
+      "end": 336.24,
+      "text": "the trend.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 336.24,
+      "end": 341.36,
+      "text": "So, as long as you spot a downwards movement, whether it's a pure downtrend or just a pullback",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 341.36,
+      "end": 344.2,
+      "text": "in an uptrend, the strategy is still effective.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 344.2,
+      "end": 348.68,
+      "text": "Now, you might be asking yourself, what if we want to detect market tops instead of",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 348.68,
+      "end": 349.68,
+      "text": "bottoms?",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 349.68,
+      "end": 352.0,
+      "text": "Well, there's actually a way to do that too.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 352.0,
+      "end": 357.28,
+      "text": "Remember, I mentioned that market bottoms usually happen during high volatility periods.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 357.28,
+      "end": 360.8,
+      "text": "To find market tops, it's actually the opposite.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 360.8,
+      "end": 366.52,
+      "text": "A sign of a market top is when price goes up, but volatility, or fear, is low.",
+      "avg_logprob": -0.16,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 366.52,
+      "end": 371.56,
+      "text": "The problem is, the VIX-FIX indicator doesn't show signals during low volatility periods.",
+      "avg_logprob": -0.16,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 371.56,
+      "end": 374.84,
+      "text": "However, there's another indicator that could do that.",
+      "avg_logprob": -0.16,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 374.84,
+      "end": 379.96,
+      "text": "Go to the Indicators section and type in CM Williams, VIX-FIX Find Market Tops and",
+      "avg_logprob": -0.16,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 379.96,
+      "end": 380.96,
+      "text": "Bottoms.",
+      "avg_logprob": -0.16,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 380.96,
+      "end": 383.92,
+      "text": "Then select this one by Aaron Stone.",
+      "avg_logprob": -0.16,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 383.92,
+      "end": 387.24,
+      "text": "This indicator is a modified version of the VIX-FIX.",
+      "avg_logprob": -0.16,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 387.24,
+      "end": 390.92,
+      "text": "It's designed to help you find both market tops and bottoms.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 390.92,
+      "end": 394.2,
+      "text": "For this indicator, the default colors are a bit different.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 394.2,
+      "end": 399.28,
+      "text": "A green signal shows possible market tops, while a red signal shows possible market",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 399.28,
+      "end": 401.12,
+      "text": "bottoms.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 401.12,
+      "end": 405.28,
+      "text": "If you compare it with the original VIX fix, you'll notice that the signals for market",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 405.28,
+      "end": 407.16,
+      "text": "bottoms match exactly.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 407.16,
+      "end": 411.48,
+      "text": "Now, if the default colors seem confusing, you can easily change them through the",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 411.48,
+      "end": 413.4,
+      "text": "indicator settings.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 413.4,
+      "end": 417.96,
+      "text": "To use this indicator for finding market tops, the process is pretty much the same as finding",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 417.96,
+      "end": 418.96,
+      "text": "bottoms.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 418.96,
+      "end": 423.6,
+      "text": "First, you'll want to apply the stochastic alongside the indicator, and because we're",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 423.6,
+      "end": 426.88,
+      "text": "finding market tops, you'll want to look for an uptrend.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 426.88,
+      "end": 431.74,
+      "text": "Then, wait for the indicator to display a green signal, which identifies a potential",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 431.74,
+      "end": 432.84,
+      "text": "market top.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 432.84,
+      "end": 437.88,
+      "text": "Next, check the stochastic, and make sure the blue line crosses above the overbought",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 437.88,
+      "end": 441.32,
+      "text": "line, which is this line up here, and then wait for it to cross below the",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 441.32,
+      "end": 442.7,
+      "text": "orange line.",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 442.7,
+      "end": 444.3,
+      "text": "This confirms your entry.",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 444.3,
+      "end": 447.92,
+      "text": "Once you've got the confirmation, you can place a short trade here.",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 447.92,
+      "end": 452.26,
+      "text": "Set your stop loss slightly above the swing high of your entry and aim for a take profit",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 452.26,
+      "end": 454.98,
+      "text": "at twice the size of your stop loss.",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 454.98,
+      "end": 459.14,
+      "text": "After that, price began to reverse and hits our profit target.",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 459.14,
+      "end": 461.18,
+      "text": "Now, here's the thing.",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 461.18,
+      "end": 464.94,
+      "text": "From my experience with this indicator, the signals for market bottoms tend to",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 464.94,
+      "end": 468.26,
+      "text": "work much better than the ones for market tops.",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 468.26,
+      "end": 473.02,
+      "text": "Because of this, I usually stick to the original version of the VIX fix, which focuses on",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 473.02,
+      "end": 475.42,
+      "text": "market bottoms only.",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 475.42,
+      "end": 480.22,
+      "text": "Another thing I really like about this indicator is that you don't have to use it as a standalone",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 480.22,
+      "end": 481.22,
+      "text": "strategy.",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 481.22,
+      "end": 485.3,
+      "text": "You can also combine it with your own strategies to further validate your entries.",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 485.3,
+      "end": 490.26,
+      "text": "For example, one method I like to use is combining it with key levels such as order",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 490.26,
+      "end": 491.26,
+      "text": "blocks.",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 491.26,
+      "end": 492.74,
+      "text": "Let me walk you through how to do that.",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 492.74,
+      "end": 497.64,
+      "text": "First, go to the indicator section and type in order blocks detector.",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 497.64,
+      "end": 502.44,
+      "text": "the one by Lux Algo. As you can see, the indicator automatically",
+      "avg_logprob": -0.145,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 502.44,
+      "end": 506.88,
+      "text": "detects the nearest order blocks, which are essentially areas where the price might potentially",
+      "avg_logprob": -0.145,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 506.88,
+      "end": 510.32,
+      "text": "bounce from. So, here's how we combine the order block",
+      "avg_logprob": -0.145,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 510.32,
+      "end": 516.0,
+      "text": "detector with the VIX fix. First, start by identifying a setup where the price retraces",
+      "avg_logprob": -0.145,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 516.0,
+      "end": 519.56,
+      "text": "into an order block, as shown in this example.",
+      "avg_logprob": -0.145,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 519.56,
+      "end": 524.16,
+      "text": "Next, wait for the VIX fix indicator to display a green signal, which shows a",
+      "avg_logprob": -0.145,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 524.16,
+      "end": 530.0,
+      "text": "potential bottom. After that, check if the stochastic is in the oversold zone and ensure",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 530.0,
+      "end": 535.52,
+      "text": "that the blue stochastic line crosses above the orange line. If all signals are aligned,",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 535.52,
+      "end": 540.16,
+      "text": "you can enter a buy position. Next, set your stop loss at the middle line of the order",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 540.16,
+      "end": 544.72,
+      "text": "block and aim for a take profit that's twice the size of your stop loss, or you",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 544.72,
+      "end": 550.4,
+      "text": "can target another order block above. As you can see, this setup results in a nice",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 550.4,
+      "end": 550.84,
+      "text": "profit.",
+      "avg_logprob": -0.52,
+      "no_speech_prob": 0.187
+    }
+  ]
+}

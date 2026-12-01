@@ -1,0 +1,453 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "pil OF DR",
+          "confidence": 0.7484
+        },
+        {
+          "text": "EAM PROFIT",
+          "confidence": 0.9689
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.946
+        },
+        {
+          "text": "FVG (",
+          "confidence": 0.8828
+        },
+        {
+          "text": "i",
+          "confidence": 0.6057
+        },
+        {
+          "text": "“|",
+          "confidence": 0.5531
+        },
+        {
+          "text": "Take-profit",
+          "confidence": 0.9085
+        },
+        {
+          "text": ") con",
+          "confidence": 0.8554
+        },
+        {
+          "text": "|",
+          "confidence": 0.6055
+        },
+        {
+          "text": "DREAM PROFIT",
+          "confidence": 0.9605
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9453
+        }
+      ]
+    },
+    {
+      "seconds": 0.7,
+      "frame": "01-0000.70s.jpg",
+      "lines": [
+        {
+          "text": "pil OF DR",
+          "confidence": 0.7484
+        },
+        {
+          "text": "EAM PROFIT",
+          "confidence": 0.9689
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.946
+        },
+        {
+          "text": "FVG (",
+          "confidence": 0.8828
+        },
+        {
+          "text": "i",
+          "confidence": 0.6057
+        },
+        {
+          "text": "“|",
+          "confidence": 0.5531
+        },
+        {
+          "text": "Take-profit",
+          "confidence": 0.9085
+        },
+        {
+          "text": ") con",
+          "confidence": 0.8554
+        },
+        {
+          "text": "|",
+          "confidence": 0.6055
+        },
+        {
+          "text": "DREAM PROFIT",
+          "confidence": 0.9605
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9453
+        }
+      ]
+    },
+    {
+      "seconds": 1.4,
+      "frame": "02-0001.40s.jpg",
+      "lines": [
+        {
+          "text": "OF DR",
+          "confidence": 0.8205
+        },
+        {
+          "text": "EAM PROFIT",
+          "confidence": 0.9687
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9418
+        },
+        {
+          "text": "RZ",
+          "confidence": 0.5786
+        },
+        {
+          "text": "bl",
+          "confidence": 0.6195
+        },
+        {
+          "text": "FVG (",
+          "confidence": 0.8549
+        },
+        {
+          "text": "i",
+          "confidence": 0.5885
+        },
+        {
+          "text": "Take-profit",
+          "confidence": 0.9104
+        },
+        {
+          "text": ") con",
+          "confidence": 0.8599
+        },
+        {
+          "text": "|",
+          "confidence": 0.6534
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6347
+        },
+        {
+          "text": "DREAM PROFIT",
+          "confidence": 0.9648
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9474
+        }
+      ]
+    },
+    {
+      "seconds": 2.09,
+      "frame": "03-0002.09s.jpg",
+      "lines": [
+        {
+          "text": "OF DR",
+          "confidence": 0.8205
+        },
+        {
+          "text": "EAM PROFIT",
+          "confidence": 0.9687
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9418
+        },
+        {
+          "text": "RZ",
+          "confidence": 0.6156
+        },
+        {
+          "text": "bl",
+          "confidence": 0.6195
+        },
+        {
+          "text": "FVG (",
+          "confidence": 0.8549
+        },
+        {
+          "text": "i",
+          "confidence": 0.5885
+        },
+        {
+          "text": "Take-profit",
+          "confidence": 0.9104
+        },
+        {
+          "text": ") con",
+          "confidence": 0.8599
+        },
+        {
+          "text": "|",
+          "confidence": 0.6534
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6347
+        },
+        {
+          "text": "DREAM PROFIT",
+          "confidence": 0.9648
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9474
+        }
+      ]
+    },
+    {
+      "seconds": 2.79,
+      "frame": "04-0002.79s.jpg",
+      "lines": [
+        {
+          "text": "OF DR",
+          "confidence": 0.8205
+        },
+        {
+          "text": "EAM PROFIT",
+          "confidence": 0.9687
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9418
+        },
+        {
+          "text": "RZ",
+          "confidence": 0.6156
+        },
+        {
+          "text": "bl",
+          "confidence": 0.6195
+        },
+        {
+          "text": "FVG (",
+          "confidence": 0.8549
+        },
+        {
+          "text": "i",
+          "confidence": 0.5885
+        },
+        {
+          "text": "Take-profit",
+          "confidence": 0.9104
+        },
+        {
+          "text": ") con",
+          "confidence": 0.8599
+        },
+        {
+          "text": "|",
+          "confidence": 0.6534
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6347
+        },
+        {
+          "text": "DREAM PROFIT",
+          "confidence": 0.9648
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9474
+        }
+      ]
+    },
+    {
+      "seconds": 3.49,
+      "frame": "05-0003.49s.jpg",
+      "lines": [
+        {
+          "text": "OF DR",
+          "confidence": 0.8205
+        },
+        {
+          "text": "EAM PROFIT",
+          "confidence": 0.9687
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9418
+        },
+        {
+          "text": "RZ",
+          "confidence": 0.6156
+        },
+        {
+          "text": "bl",
+          "confidence": 0.6195
+        },
+        {
+          "text": "FVG (",
+          "confidence": 0.8549
+        },
+        {
+          "text": "i",
+          "confidence": 0.5885
+        },
+        {
+          "text": "Take-profit",
+          "confidence": 0.9104
+        },
+        {
+          "text": ") con",
+          "confidence": 0.8599
+        },
+        {
+          "text": "|",
+          "confidence": 0.6534
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6347
+        },
+        {
+          "text": "DREAM PROFIT",
+          "confidence": 0.9648
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9474
+        }
+      ]
+    },
+    {
+      "seconds": 4.19,
+      "frame": "06-0004.19s.jpg",
+      "lines": [
+        {
+          "text": "OF DR",
+          "confidence": 0.8205
+        },
+        {
+          "text": "EAM PROFIT",
+          "confidence": 0.9687
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9418
+        },
+        {
+          "text": "RZ",
+          "confidence": 0.6156
+        },
+        {
+          "text": "bl",
+          "confidence": 0.6195
+        },
+        {
+          "text": "FVG (",
+          "confidence": 0.8549
+        },
+        {
+          "text": "i",
+          "confidence": 0.5885
+        },
+        {
+          "text": "Take-profit",
+          "confidence": 0.9104
+        },
+        {
+          "text": ") con",
+          "confidence": 0.8599
+        },
+        {
+          "text": "|",
+          "confidence": 0.6534
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6347
+        },
+        {
+          "text": "DREAM PROFIT",
+          "confidence": 0.9648
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9474
+        }
+      ]
+    },
+    {
+      "seconds": 4.88,
+      "frame": "07-0004.88s.jpg",
+      "lines": [
+        {
+          "text": "OF DR",
+          "confidence": 0.8205
+        },
+        {
+          "text": "EAM PROFIT",
+          "confidence": 0.9687
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9418
+        },
+        {
+          "text": "RZ",
+          "confidence": 0.6156
+        },
+        {
+          "text": "bl",
+          "confidence": 0.6195
+        },
+        {
+          "text": "FVG (",
+          "confidence": 0.8549
+        },
+        {
+          "text": "i",
+          "confidence": 0.5885
+        },
+        {
+          "text": "Take-profit",
+          "confidence": 0.9104
+        },
+        {
+          "text": ") con",
+          "confidence": 0.8599
+        },
+        {
+          "text": "|",
+          "confidence": 0.6534
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6347
+        },
+        {
+          "text": "DREAM PROFIT",
+          "confidence": 0.9648
+        },
+        {
+          "text": "TRADER",
+          "confidence": 0.9474
+        }
+      ]
+    }
+  ]
+}

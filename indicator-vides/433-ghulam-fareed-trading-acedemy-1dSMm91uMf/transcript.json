@@ -1,0 +1,24 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:34:26.802669+00:00",
+  "language": "hi",
+  "language_probability": 0.98395836353302,
+  "duration": 10.0053125,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 8.24,
+      "text": "गर बछ्टो ले�ams.com g chuckling",
+      "avg_logprob": -3.565,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 8.24,
+      "end": 10.04,
+      "text": "सेलर्स के कंट्रोल को शोग करती है",
+      "avg_logprob": -0.476,
+      "no_speech_prob": 0.004
+    }
+  ]
+}

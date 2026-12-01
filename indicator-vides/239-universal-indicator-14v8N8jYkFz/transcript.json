@@ -1,0 +1,17 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:24:19.319501+00:00",
+  "language": "en",
+  "language_probability": 0.44318297505378723,
+  "duration": 16.997,
+  "segments": [
+    {
+      "start": 0.69,
+      "end": 4.64,
+      "text": "Let's level up!",
+      "avg_logprob": -0.888,
+      "no_speech_prob": 0.777
+    }
+  ]
+}

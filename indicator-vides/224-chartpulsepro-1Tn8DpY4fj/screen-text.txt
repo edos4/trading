@@ -1,0 +1,47 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+
+[1.33s frame 01-0001.33s.jpg]
+INVERTED H&S >
+BULL
+|
+\
+
+[2.65s frame 02-0002.65s.jpg]
+INVERTED H&S >
+BULL TRAP{VA
+|
+
+[3.98s frame 03-0003.98s.jpg]
+INVERTED H&S >
+BULL TRAP{VA
+|
+
+[5.30s frame 04-0005.30s.jpg]
+INVERTED H&S >
+BULL TRAP{VA
+\
+
+[6.63s frame 05-0006.63s.jpg]
+INVERTED H&S >
+BULL TRAP{VA
+|
+|
+ENTRY CANDLE
+|
+|
+
+[7.96s frame 06-0007.96s.jpg]
+INVERTED H&S
+BULL
+|
+ENTRY CANDLE
+>
+|
+ChartPulsePro
+|
+
+[9.28s frame 07-0009.28s.jpg]
+Learn More With
+ChartPulsePro

@@ -1,0 +1,37 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+TEST YOUR EYE 45
+Hy
+
+[5.84s frame 01-0005.84s.jpg]
+RETEST ?
+IT LOOKS CLEAN
+IT LOOKS TEXTBOOK
+
+[11.67s frame 02-0011.67s.jpg]
+hy
+VIOLATE
+
+[17.51s frame 03-0017.51s.jpg]
+BOUNCE
+
+[23.34s frame 04-0023.34s.jpg]
+|
+I |
+QUESTION?
+WHERE IS THE HL
+
+[29.18s frame 05-0029.18s.jpg]
+
+[35.01s frame 06-0035.01s.jpg]
+
+[40.85s frame 07-0040.85s.jpg]
+
+[46.68s frame 08-0046.68s.jpg]
+7
+hy,
+INVALID RETEST
+THAT'S WHY YOU
+DON'T WANT FOR A RETEST
+EVEN IF IT LOOKS GOOD

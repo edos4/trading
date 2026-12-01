@@ -1,0 +1,33 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+RESIST,
+i
+
+[2.93s frame 01-0002.93s.jpg]
+1
+RESISTANCE |
+|
+I
+rs
+
+[5.85s frame 02-0005.85s.jpg]
+Sha
+
+[8.78s frame 03-0008.78s.jpg]
+A
+
+[11.70s frame 04-0011.70s.jpg]
+
+[14.63s frame 05-0014.63s.jpg]
+a SHORT
+LINE
+oR'
+
+[17.56s frame 06-0017.56s.jpg]
+=
+a ENTRY SHORT
+TARGET
+
+[20.48s frame 07-0020.48s.jpg]
+GET

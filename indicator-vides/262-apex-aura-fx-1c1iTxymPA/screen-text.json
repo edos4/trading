@@ -1,0 +1,301 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "PIN BAR",
+          "confidence": 0.9668
+        },
+        {
+          "text": "ONFIRMATION",
+          "confidence": 0.9201
+        },
+        {
+          "text": "RALLY",
+          "confidence": 0.9667
+        },
+        {
+          "text": "NEW HIGH",
+          "confidence": 0.9686
+        },
+        {
+          "text": "NFRMAND SV",
+          "confidence": 0.7721
+        },
+        {
+          "text": "DEMAND",
+          "confidence": 0.9577
+        },
+        {
+          "text": "OB",
+          "confidence": 0.9153
+        },
+        {
+          "text": "CONFIRMATION",
+          "confidence": 0.9619
+        }
+      ]
+    },
+    {
+      "seconds": 1.41,
+      "frame": "01-0001.41s.jpg",
+      "lines": [
+        {
+          "text": "PIN BAR",
+          "confidence": 0.9678
+        },
+        {
+          "text": "NFIRMATION",
+          "confidence": 0.896
+        },
+        {
+          "text": "NEW HIGH",
+          "confidence": 0.9549
+        },
+        {
+          "text": "RALLY",
+          "confidence": 0.9694
+        },
+        {
+          "text": "ONFRMAND",
+          "confidence": 0.9024
+        },
+        {
+          "text": "d",
+          "confidence": 0.7192
+        },
+        {
+          "text": "CONFIRMATION",
+          "confidence": 0.9683
+        }
+      ]
+    },
+    {
+      "seconds": 2.81,
+      "frame": "02-0002.81s.jpg",
+      "lines": [
+        {
+          "text": "TWEEZER BOTTOM",
+          "confidence": 0.9474
+        },
+        {
+          "text": "CONFIRMA",
+          "confidence": 0.9206
+        },
+        {
+          "text": "Swit",
+          "confidence": 0.6445
+        },
+        {
+          "text": "NEW HIGH",
+          "confidence": 0.9678
+        },
+        {
+          "text": ">",
+          "confidence": 0.9143
+        },
+        {
+          "text": "DEMAND",
+          "confidence": 0.9676
+        },
+        {
+          "text": "OB",
+          "confidence": 0.7708
+        },
+        {
+          "text": "CONFIRMATION",
+          "confidence": 0.9657
+        },
+        {
+          "text": "WICKS RECECTION",
+          "confidence": 0.9261
+        },
+        {
+          "text": "AA",
+          "confidence": 0.7457
+        }
+      ]
+    },
+    {
+      "seconds": 4.22,
+      "frame": "03-0004.22s.jpg",
+      "lines": [
+        {
+          "text": "TWEEZER BOTTOM",
+          "confidence": 0.9414
+        },
+        {
+          "text": "CONFIRMATION",
+          "confidence": 0.9592
+        },
+        {
+          "text": "Swipe",
+          "confidence": 0.8273
+        },
+        {
+          "text": "RALLY",
+          "confidence": 0.9688
+        },
+        {
+          "text": "NEW HIGH NX",
+          "confidence": 0.8351
+        },
+        {
+          "text": "~>",
+          "confidence": 0.607
+        },
+        {
+          "text": "DEMAND",
+          "confidence": 0.9673
+        },
+        {
+          "text": "CONFIRMATION",
+          "confidence": 0.9656
+        },
+        {
+          "text": "WICKS RECECTION",
+          "confidence": 0.9439
+        }
+      ]
+    },
+    {
+      "seconds": 5.63,
+      "frame": "04-0005.63s.jpg",
+      "lines": [
+        {
+          "text": "OB",
+          "confidence": 0.8658
+        },
+        {
+          "text": "CONFIRMATION",
+          "confidence": 0.9615
+        },
+        {
+          "text": "INVERTED HAMMER",
+          "confidence": 0.9626
+        },
+        {
+          "text": "CONFIRMATION",
+          "confidence": 0.9548
+        },
+        {
+          "text": "RALLY",
+          "confidence": 0.9667
+        },
+        {
+          "text": "DEMAND",
+          "confidence": 0.9673
+        },
+        {
+          "text": "DEMAND",
+          "confidence": 0.9605
+        },
+        {
+          "text": "CONFIRMATION",
+          "confidence": 0.9686
+        },
+        {
+          "text": "/",
+          "confidence": 0.6349
+        }
+      ]
+    },
+    {
+      "seconds": 7.04,
+      "frame": "05-0007.04s.jpg",
+      "lines": [
+        {
+          "text": "CONFIRMATION",
+          "confidence": 0.961
+        },
+        {
+          "text": "INVERTED HAMMER",
+          "confidence": 0.9612
+        },
+        {
+          "text": "CONFIRMATION",
+          "confidence": 0.9601
+        },
+        {
+          "text": "RALLY",
+          "confidence": 0.8541
+        },
+        {
+          "text": "DEMAND",
+          "confidence": 0.9658
+        },
+        {
+          "text": "DEMAND",
+          "confidence": 0.9603
+        },
+        {
+          "text": "Ww",
+          "confidence": 0.6041
+        },
+        {
+          "text": "CONFIRMATION",
+          "confidence": 0.9687
+        },
+        {
+          "text": "|",
+          "confidence": 0.6491
+        }
+      ]
+    },
+    {
+      "seconds": 8.44,
+      "frame": "06-0008.44s.jpg",
+      "lines": [
+        {
+          "text": "RALLY",
+          "confidence": 0.9693
+        },
+        {
+          "text": "CONFIRMATION",
+          "confidence": 0.9661
+        },
+        {
+          "text": "WICKS RECECTION",
+          "confidence": 0.9214
+        },
+        {
+          "text": "CONFIRMATION",
+          "confidence": 0.9642
+        },
+        {
+          "text": "CONFIRMATION",
+          "confidence": 0.9674
+        }
+      ]
+    },
+    {
+      "seconds": 9.85,
+      "frame": "07-0009.85s.jpg",
+      "lines": [
+        {
+          "text": "RALLY",
+          "confidence": 0.966
+        },
+        {
+          "text": "CONFIRMATION",
+          "confidence": 0.9617
+        },
+        {
+          "text": "WICKS RECECTION",
+          "confidence": 0.9303
+        },
+        {
+          "text": "CONFIRMATION",
+          "confidence": 0.9599
+        },
+        {
+          "text": "CONFIRMATION",
+          "confidence": 0.9664
+        }
+      ]
+    }
+  ]
+}

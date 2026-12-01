@@ -1,0 +1,24 @@
+{
+  "index": 78,
+  "creator": "StocksJet Advisory",
+  "url": "https://www.facebook.com/share/r/1EeFoTB75S/",
+  "group": "8:43 AM (14)",
+  "directory": "078-stocksjet-advisory-1EeFoTB75S",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:01:43.244697+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 1313733,
+    "sha256": "36415474505d51f10217bc1b34e6c2e3299324276d01b06fc865b3695d834b00",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:01:48.993634+00:00"
+  },
+  "title": "903 reactions · 69 shares | A Mitigated Zone forms when price creates a zone and later returns to interact with it. 📦 Zone Created = Supply Zone, Order Block, or FVG ↗️ Price Moves Away = Zone remains untouched ↩️ Price Returns = Zone gets mitigated 🧠 Simple Rule: Zone Created → Price Moves Away → Price Returns → Mitigated A zone becomes Mitigated when price returns and interacts with it. Mitigated Zone, Supply Zone, Order Block, FVG, Smart Money Concepts, SMC, Price Action, Forex Trading, Technical Analysis, Trading Education. #MitigatedZone #OrderBlock #FVG #SMC #priceaction | StocksJet Advisory",
+  "video_id": "4037340986575441",
+  "duration": 28.188,
+  "resolved_url": "https://m.facebook.com/watch/?v=4037340986575441&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.254899+00:00",
+  "review_method": "manual synthesis of complete machine transcript and explicit page-caption definition"
+}

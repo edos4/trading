@@ -1,0 +1,481 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Bullish Butterfly pattern",
+          "confidence": 0.9663
+        },
+        {
+          "text": "0,382;",
+          "confidence": 0.9629
+        },
+        {
+          "text": "0,886",
+          "confidence": 0.9531
+        },
+        {
+          "text": "ic",
+          "confidence": 0.7921
+        },
+        {
+          "text": "B",
+          "confidence": 0.9282
+        },
+        {
+          "text": "1618.",
+          "confidence": 0.686
+        },
+        {
+          "text": "2,24",
+          "confidence": 0.8872
+        },
+        {
+          "text": "1,27",
+          "confidence": 0.9594
+        },
+        {
+          "text": "il",
+          "confidence": 0.9076
+        },
+        {
+          "text": "|",
+          "confidence": 0.8589
+        },
+        {
+          "text": "|",
+          "confidence": 0.6416
+        },
+        {
+          "text": "h",
+          "confidence": 0.6765
+        },
+        {
+          "text": "|",
+          "confidence": 0.9179
+        },
+        {
+          "text": "|",
+          "confidence": 0.9009
+        }
+      ]
+    },
+    {
+      "seconds": 1.76,
+      "frame": "01-0001.76s.jpg",
+      "lines": [
+        {
+          "text": "Bullish Butterfly pattern",
+          "confidence": 0.9674
+        },
+        {
+          "text": "0,382;",
+          "confidence": 0.9638
+        },
+        {
+          "text": "0,886",
+          "confidence": 0.9531
+        },
+        {
+          "text": "/",
+          "confidence": 0.5874
+        },
+        {
+          "text": "1618.",
+          "confidence": 0.8442
+        },
+        {
+          "text": "2.24",
+          "confidence": 0.6923
+        },
+        {
+          "text": "1,27",
+          "confidence": 0.9625
+        },
+        {
+          "text": "il",
+          "confidence": 0.9365
+        },
+        {
+          "text": "a! |",
+          "confidence": 0.6174
+        },
+        {
+          "text": "ill",
+          "confidence": 0.6322
+        },
+        {
+          "text": "|",
+          "confidence": 0.645
+        },
+        {
+          "text": "\"4",
+          "confidence": 0.5992
+        }
+      ]
+    },
+    {
+      "seconds": 3.53,
+      "frame": "02-0003.53s.jpg",
+      "lines": [
+        {
+          "text": "Bullish Butterfly pattern",
+          "confidence": 0.9674
+        },
+        {
+          "text": "0,382;",
+          "confidence": 0.9638
+        },
+        {
+          "text": "0,886",
+          "confidence": 0.9531
+        },
+        {
+          "text": "ic",
+          "confidence": 0.7879
+        },
+        {
+          "text": "B",
+          "confidence": 0.9282
+        },
+        {
+          "text": "1618,",
+          "confidence": 0.774
+        },
+        {
+          "text": "2,24",
+          "confidence": 0.8979
+        },
+        {
+          "text": "1,27",
+          "confidence": 0.9605
+        },
+        {
+          "text": "Il",
+          "confidence": 0.5824
+        },
+        {
+          "text": "il",
+          "confidence": 0.9313
+        },
+        {
+          "text": "il",
+          "confidence": 0.6409
+        },
+        {
+          "text": "I'",
+          "confidence": 0.6361
+        },
+        {
+          "text": "|",
+          "confidence": 0.8006
+        },
+        {
+          "text": "ill",
+          "confidence": 0.5748
+        },
+        {
+          "text": "il",
+          "confidence": 0.9341
+        },
+        {
+          "text": "1",
+          "confidence": 0.7213
+        }
+      ]
+    },
+    {
+      "seconds": 5.29,
+      "frame": "03-0005.29s.jpg",
+      "lines": [
+        {
+          "text": "Bullish Butterfly pattern",
+          "confidence": 0.9678
+        },
+        {
+          "text": "A",
+          "confidence": 0.9657
+        },
+        {
+          "text": "0,382;",
+          "confidence": 0.9619
+        },
+        {
+          "text": "0,886",
+          "confidence": 0.9563
+        },
+        {
+          "text": "0,786",
+          "confidence": 0.8282
+        },
+        {
+          "text": "1618,",
+          "confidence": 0.7683
+        },
+        {
+          "text": "2.24",
+          "confidence": 0.7146
+        },
+        {
+          "text": "1,27",
+          "confidence": 0.9605
+        },
+        {
+          "text": "xX",
+          "confidence": 0.6091
+        },
+        {
+          "text": "il",
+          "confidence": 0.937
+        },
+        {
+          "text": "il",
+          "confidence": 0.6072
+        },
+        {
+          "text": "||",
+          "confidence": 0.5792
+        },
+        {
+          "text": "1",
+          "confidence": 0.7433
+        }
+      ]
+    },
+    {
+      "seconds": 7.06,
+      "frame": "04-0007.06s.jpg",
+      "lines": [
+        {
+          "text": "Bullish Butterfly pattern",
+          "confidence": 0.9678
+        },
+        {
+          "text": "A",
+          "confidence": 0.9657
+        },
+        {
+          "text": "0,382;",
+          "confidence": 0.9619
+        },
+        {
+          "text": "0,886",
+          "confidence": 0.9563
+        },
+        {
+          "text": "0,786",
+          "confidence": 0.8282
+        },
+        {
+          "text": "1618,",
+          "confidence": 0.7683
+        },
+        {
+          "text": "2.24",
+          "confidence": 0.7146
+        },
+        {
+          "text": "1,27",
+          "confidence": 0.9605
+        },
+        {
+          "text": "xX",
+          "confidence": 0.6091
+        },
+        {
+          "text": "il",
+          "confidence": 0.9311
+        },
+        {
+          "text": "il",
+          "confidence": 0.7191
+        },
+        {
+          "text": "‘|!",
+          "confidence": 0.6325
+        },
+        {
+          "text": "il]",
+          "confidence": 0.5569
+        },
+        {
+          "text": "1",
+          "confidence": 0.7541
+        }
+      ]
+    },
+    {
+      "seconds": 8.82,
+      "frame": "05-0008.82s.jpg",
+      "lines": [
+        {
+          "text": "Bullish Butterfly pattern",
+          "confidence": 0.9678
+        },
+        {
+          "text": "A",
+          "confidence": 0.9657
+        },
+        {
+          "text": "0,382;",
+          "confidence": 0.9619
+        },
+        {
+          "text": "0,886",
+          "confidence": 0.9563
+        },
+        {
+          "text": "0,786",
+          "confidence": 0.8282
+        },
+        {
+          "text": "1618,",
+          "confidence": 0.7683
+        },
+        {
+          "text": "2.24",
+          "confidence": 0.7146
+        },
+        {
+          "text": "xX",
+          "confidence": 0.6091
+        },
+        {
+          "text": "1,27",
+          "confidence": 0.9605
+        }
+      ]
+    },
+    {
+      "seconds": 10.59,
+      "frame": "06-0010.59s.jpg",
+      "lines": [
+        {
+          "text": "Bullish Butterfly pattern",
+          "confidence": 0.968
+        },
+        {
+          "text": "0,382;",
+          "confidence": 0.9608
+        },
+        {
+          "text": "0,886",
+          "confidence": 0.9599
+        },
+        {
+          "text": "B",
+          "confidence": 0.9275
+        },
+        {
+          "text": "1618,",
+          "confidence": 0.735
+        },
+        {
+          "text": "2.24",
+          "confidence": 0.7142
+        },
+        {
+          "text": "1,27",
+          "confidence": 0.9574
+        },
+        {
+          "text": "WAL",
+          "confidence": 0.6064
+        },
+        {
+          "text": "|",
+          "confidence": 0.5689
+        },
+        {
+          "text": "Ili",
+          "confidence": 0.6051
+        },
+        {
+          "text": "h",
+          "confidence": 0.8067
+        },
+        {
+          "text": "li",
+          "confidence": 0.8763
+        },
+        {
+          "text": "|",
+          "confidence": 0.8458
+        },
+        {
+          "text": "ul",
+          "confidence": 0.5725
+        }
+      ]
+    },
+    {
+      "seconds": 12.35,
+      "frame": "07-0012.35s.jpg",
+      "lines": [
+        {
+          "text": "Bullish Butterfly pattern",
+          "confidence": 0.9667
+        },
+        {
+          "text": "A",
+          "confidence": 0.9657
+        },
+        {
+          "text": "0,382;",
+          "confidence": 0.9614
+        },
+        {
+          "text": "0,886",
+          "confidence": 0.9598
+        },
+        {
+          "text": "c",
+          "confidence": 0.583
+        },
+        {
+          "text": "0,786",
+          "confidence": 0.7979
+        },
+        {
+          "text": "1618,",
+          "confidence": 0.7245
+        },
+        {
+          "text": "2,2",
+          "confidence": 0.7685
+        },
+        {
+          "text": "1,27",
+          "confidence": 0.9519
+        },
+        {
+          "text": "X",
+          "confidence": 0.6536
+        },
+        {
+          "text": "'",
+          "confidence": 0.7607
+        },
+        {
+          "text": "hy",
+          "confidence": 0.5716
+        },
+        {
+          "text": "\"",
+          "confidence": 0.6892
+        },
+        {
+          "text": "ull",
+          "confidence": 0.6664
+        },
+        {
+          "text": "li",
+          "confidence": 0.8401
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:24:47.516583+00:00",
+  "language": "en",
+  "language_probability": 0.7037016749382019,
+  "duration": 47.066875,
+  "segments": [
+    {
+      "start": 0.05,
+      "end": 3.73,
+      "text": "This trading strategy is so simple but so powerful!",
+      "avg_logprob": -0.331,
+      "no_speech_prob": 0.085
+    },
+    {
+      "start": 3.73,
+      "end": 8.77,
+      "text": "To use this strategy go to indicator step and search for supertrend and you will see",
+      "avg_logprob": -0.331,
+      "no_speech_prob": 0.085
+    },
+    {
+      "start": 8.77,
+      "end": 13.49,
+      "text": "indicator from Quanj Özbilgeç, click device to add your chart.",
+      "avg_logprob": -0.331,
+      "no_speech_prob": 0.085
+    },
+    {
+      "start": 13.49,
+      "end": 19.01,
+      "text": "Now go to settings for the first supertrend and change your HR period to 21 and change",
+      "avg_logprob": -0.331,
+      "no_speech_prob": 0.085
+    },
+    {
+      "start": 19.01,
+      "end": 20.51,
+      "text": "multiplier by 1.",
+      "avg_logprob": -0.331,
+      "no_speech_prob": 0.085
+    },
+    {
+      "start": 20.51,
+      "end": 25.49,
+      "text": "Go to settings for the second one change your HR period to 14 and change your multiplier",
+      "avg_logprob": -0.331,
+      "no_speech_prob": 0.085
+    },
+    {
+      "start": 25.49,
+      "end": 26.49,
+      "text": "too.",
+      "avg_logprob": -0.331,
+      "no_speech_prob": 0.085
+    },
+    {
+      "start": 26.49,
+      "end": 31.81,
+      "text": "This strategy is so simple, set your time frame to 5 minutes and when you get buy signal",
+      "avg_logprob": -0.229,
+      "no_speech_prob": 0.06
+    },
+    {
+      "start": 31.81,
+      "end": 36.01,
+      "text": "from the super trend, you will confirm with the other super trend.",
+      "avg_logprob": -0.229,
+      "no_speech_prob": 0.06
+    },
+    {
+      "start": 36.01,
+      "end": 40.77,
+      "text": "If both of them give you a buy signal, you will take a long position.",
+      "avg_logprob": -0.229,
+      "no_speech_prob": 0.06
+    },
+    {
+      "start": 40.77,
+      "end": 45.01,
+      "text": "Put your stop loss to the recent support line and take your profit when you get",
+      "avg_logprob": -0.229,
+      "no_speech_prob": 0.06
+    },
+    {
+      "start": 45.01,
+      "end": 47.01,
+      "text": "sell signal from the super trend.",
+      "avg_logprob": -0.229,
+      "no_speech_prob": 0.06
+    }
+  ]
+}

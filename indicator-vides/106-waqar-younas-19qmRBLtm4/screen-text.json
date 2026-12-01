@@ -1,0 +1,269 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Swing | Swing High |",
+          "confidence": 0.8899
+        },
+        {
+          "text": "1.23000",
+          "confidence": 0.9677
+        },
+        {
+          "text": "|",
+          "confidence": 0.9129
+        },
+        {
+          "text": "1.22500",
+          "confidence": 0.9646
+        },
+        {
+          "text": "h",
+          "confidence": 0.6291
+        },
+        {
+          "text": "1.22000",
+          "confidence": 0.9664
+        },
+        {
+          "text": "OCT",
+          "confidence": 0.9484
+        },
+        {
+          "text": "NOV",
+          "confidence": 0.9672
+        },
+        {
+          "text": "DEC",
+          "confidence": 0.9696
+        },
+        {
+          "text": "JAN",
+          "confidence": 0.9697
+        },
+        {
+          "text": "FEB",
+          "confidence": 0.9623
+        }
+      ]
+    },
+    {
+      "seconds": 1.41,
+      "frame": "01-0001.41s.jpg",
+      "lines": [
+        {
+          "text": "USD",
+          "confidence": 0.9686
+        },
+        {
+          "text": "1.25000",
+          "confidence": 0.7487
+        },
+        {
+          "text": "UNDERSTAND",
+          "confidence": 0.9655
+        },
+        {
+          "text": "MARKET STRUCTURE",
+          "confidence": 0.9639
+        },
+        {
+          "text": "1.23500",
+          "confidence": 0.9633
+        },
+        {
+          "text": "Swing | Swing High |",
+          "confidence": 0.8929
+        },
+        {
+          "text": "1.23000",
+          "confidence": 0.9634
+        },
+        {
+          "text": "| Swing Low]",
+          "confidence": 0.7249
+        },
+        {
+          "text": "1.22500",
+          "confidence": 0.9652
+        },
+        {
+          "text": "| |",
+          "confidence": 0.7933
+        },
+        {
+          "text": "1.22000",
+          "confidence": 0.9682
+        },
+        {
+          "text": "OCT",
+          "confidence": 0.9547
+        },
+        {
+          "text": "NOV",
+          "confidence": 0.9677
+        },
+        {
+          "text": "DEC",
+          "confidence": 0.9696
+        },
+        {
+          "text": "JAN",
+          "confidence": 0.9694
+        },
+        {
+          "text": "FEB",
+          "confidence": 0.9676
+        }
+      ]
+    },
+    {
+      "seconds": 2.81,
+      "frame": "02-0002.81s.jpg",
+      "lines": [
+        {
+          "text": "UNDERSTAND",
+          "confidence": 0.9643
+        },
+        {
+          "text": "23000",
+          "confidence": 0.9641
+        },
+        {
+          "text": "MARKET STRUCTURE",
+          "confidence": 0.961
+        },
+        {
+          "text": "—",
+          "confidence": 0.7727
+        }
+      ]
+    },
+    {
+      "seconds": 4.22,
+      "frame": "03-0004.22s.jpg",
+      "lines": [
+        {
+          "text": "UNDERSTAND",
+          "confidence": 0.9618
+        },
+        {
+          "text": "23000",
+          "confidence": 0.961
+        },
+        {
+          "text": "MARKET STRUCTURE",
+          "confidence": 0.9609
+        },
+        {
+          "text": "BULLISH +HL",
+          "confidence": 0.9195
+        },
+        {
+          "text": "23000",
+          "confidence": 0.9665
+        },
+        {
+          "text": "22500",
+          "confidence": 0.9646
+        },
+        {
+          "text": "HL",
+          "confidence": 0.6052
+        },
+        {
+          "text": "22000",
+          "confidence": 0.9647
+        }
+      ]
+    },
+    {
+      "seconds": 5.63,
+      "frame": "04-0005.63s.jpg",
+      "lines": [
+        {
+          "text": "UNDERSTAND",
+          "confidence": 0.9644
+        },
+        {
+          "text": "|",
+          "confidence": 0.9008
+        },
+        {
+          "text": "MARKET STRUCTURE",
+          "confidence": 0.9564
+        }
+      ]
+    },
+    {
+      "seconds": 7.04,
+      "frame": "05-0007.04s.jpg",
+      "lines": [
+        {
+          "text": "\\",
+          "confidence": 0.8211
+        }
+      ]
+    },
+    {
+      "seconds": 8.44,
+      "frame": "06-0008.44s.jpg",
+      "lines": [
+        {
+          "text": "23000",
+          "confidence": 0.9682
+        },
+        {
+          "text": "22500",
+          "confidence": 0.9691
+        },
+        {
+          "text": "22500",
+          "confidence": 0.9685
+        },
+        {
+          "text": "22000",
+          "confidence": 0.9687
+        }
+      ]
+    },
+    {
+      "seconds": 9.85,
+      "frame": "07-0009.85s.jpg",
+      "lines": [
+        {
+          "text": "FOLLOW THE STRUCTURE",
+          "confidence": 0.9634
+        },
+        {
+          "text": "READ THE SWINGS",
+          "confidence": 0.9601
+        },
+        {
+          "text": "23500",
+          "confidence": 0.9666
+        },
+        {
+          "text": "1.22500",
+          "confidence": 0.9647
+        },
+        {
+          "text": "23000",
+          "confidence": 0.9672
+        },
+        {
+          "text": "23000",
+          "confidence": 0.9614
+        },
+        {
+          "text": "22000",
+          "confidence": 0.9625
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2561 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "FX King signals |",
+          "confidence": 0.8891
+        },
+        {
+          "text": "BULLISH PATTERNS (GOING UP)",
+          "confidence": 0.9572
+        },
+        {
+          "text": "Buy.",
+          "confidence": 0.8231
+        },
+        {
+          "text": "|",
+          "confidence": 0.6467
+        },
+        {
+          "text": "|",
+          "confidence": 0.7573
+        },
+        {
+          "text": "\\",
+          "confidence": 0.8901
+        },
+        {
+          "text": "Tt",
+          "confidence": 0.5506
+        },
+        {
+          "text": "iy",
+          "confidence": 0.6332
+        },
+        {
+          "text": "|",
+          "confidence": 0.8605
+        },
+        {
+          "text": "i",
+          "confidence": 0.9397
+        },
+        {
+          "text": "a Stop",
+          "confidence": 0.653
+        },
+        {
+          "text": "|",
+          "confidence": 0.8189
+        },
+        {
+          "text": "I",
+          "confidence": 0.5523
+        },
+        {
+          "text": "Flag",
+          "confidence": 0.9697
+        },
+        {
+          "text": "Pennant",
+          "confidence": 0.9654
+        },
+        {
+          "text": "Cup With Handle",
+          "confidence": 0.9647
+        },
+        {
+          "text": "Ascending Triangle",
+          "confidence": 0.968
+        },
+        {
+          "text": "an",
+          "confidence": 0.6014
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9567
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9321
+        },
+        {
+          "text": "|",
+          "confidence": 0.8392
+        },
+        {
+          "text": "yf",
+          "confidence": 0.7018
+        },
+        {
+          "text": "Symmetrical Triangle",
+          "confidence": 0.9579
+        },
+        {
+          "text": "Measured Move Up",
+          "confidence": 0.9407
+        },
+        {
+          "text": "Ascending Scallop",
+          "confidence": 0.941
+        },
+        {
+          "text": "3 Rising Valleys",
+          "confidence": 0.9297
+        },
+        {
+          "text": "BEARISH PATTERNS (GOING DOWN)",
+          "confidence": 0.9605
+        },
+        {
+          "text": "|",
+          "confidence": 0.808
+        },
+        {
+          "text": "|",
+          "confidence": 0.7583
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.969
+        },
+        {
+          "text": "|",
+          "confidence": 0.8945
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9604
+        },
+        {
+          "text": "\\",
+          "confidence": 0.7972
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9673
+        },
+        {
+          "text": "Sell",
+          "confidence": 0.9678
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6932
+        },
+        {
+          "text": "Sell",
+          "confidence": 0.8601
+        },
+        {
+          "text": "A",
+          "confidence": 0.6356
+        },
+        {
+          "text": "sell",
+          "confidence": 0.6674
+        },
+        {
+          "text": "Flag",
+          "confidence": 0.9693
+        },
+        {
+          "text": "Pennant",
+          "confidence": 0.9587
+        },
+        {
+          "text": "Inverted Cup With Handle Descending Triangle",
+          "confidence": 0.9307
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9632
+        },
+        {
+          "text": "My",
+          "confidence": 0.7217
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9395
+        },
+        {
+          "text": "stop",
+          "confidence": 0.913
+        },
+        {
+          "text": "|",
+          "confidence": 0.9296
+        },
+        {
+          "text": "Sell",
+          "confidence": 0.9619
+        },
+        {
+          "text": "\"I",
+          "confidence": 0.6356
+        },
+        {
+          "text": "Nic",
+          "confidence": 0.6492
+        },
+        {
+          "text": "Symmetrical Triangle Measured Move Down Scallop",
+          "confidence": 0.9205
+        },
+        {
+          "text": "3 Descending Peaks",
+          "confidence": 0.96
+        },
+        {
+          "text": "REVERSAL PATTERNS",
+          "confidence": 0.9667
+        },
+        {
+          "text": "Buy.",
+          "confidence": 0.8014
+        },
+        {
+          "text": "Bu",
+          "confidence": 0.9693
+        },
+        {
+          "text": "y",
+          "confidence": 0.7344
+        },
+        {
+          "text": "Shoulder",
+          "confidence": 0.9384
+        },
+        {
+          "text": "Shoulder",
+          "confidence": 0.7664
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9006
+        },
+        {
+          "text": "I",
+          "confidence": 0.7279
+        },
+        {
+          "text": "il",
+          "confidence": 0.6365
+        },
+        {
+          "text": "ih",
+          "confidence": 0.5855
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9691
+        },
+        {
+          "text": "Double Bottoms",
+          "confidence": 0.9174
+        },
+        {
+          "text": "Diamond Bottoms",
+          "confidence": 0.9104
+        },
+        {
+          "text": "Rectangle Tops",
+          "confidence": 0.9615
+        },
+        {
+          "text": "Head & Shoulders (Top)",
+          "confidence": 0.9457
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.6185
+        },
+        {
+          "text": "‘hy",
+          "confidence": 0.6005
+        },
+        {
+          "text": "Bye",
+          "confidence": 0.5744
+        },
+        {
+          "text": "hy",
+          "confidence": 0.6193
+        },
+        {
+          "text": "Shoulder",
+          "confidence": 0.964
+        },
+        {
+          "text": "Sell",
+          "confidence": 0.9116
+        },
+        {
+          "text": "AY",
+          "confidence": 0.7591
+        },
+        {
+          "text": "Head",
+          "confidence": 0.9584
+        },
+        {
+          "text": "Shoulder",
+          "confidence": 0.9384
+        },
+        {
+          "text": "Double Tops",
+          "confidence": 0.9156
+        },
+        {
+          "text": "Diamond Tops",
+          "confidence": 0.9237
+        },
+        {
+          "text": "Rectangle Bottoms Head & Shoulders (Bottom)",
+          "confidence": 0.9093
+        }
+      ]
+    },
+    {
+      "seconds": 0.7,
+      "frame": "01-0000.70s.jpg",
+      "lines": [
+        {
+          "text": "FX King signals |",
+          "confidence": 0.8893
+        },
+        {
+          "text": "BULLISH PATTERNS (GOING UP)",
+          "confidence": 0.9567
+        },
+        {
+          "text": "Buy,",
+          "confidence": 0.7269
+        },
+        {
+          "text": "|",
+          "confidence": 0.6467
+        },
+        {
+          "text": "|",
+          "confidence": 0.7573
+        },
+        {
+          "text": "\\",
+          "confidence": 0.8876
+        },
+        {
+          "text": "Tn!",
+          "confidence": 0.5674
+        },
+        {
+          "text": "iy",
+          "confidence": 0.6646
+        },
+        {
+          "text": "|",
+          "confidence": 0.8604
+        },
+        {
+          "text": "|",
+          "confidence": 0.6514
+        },
+        {
+          "text": "i",
+          "confidence": 0.9478
+        },
+        {
+          "text": "a Stop",
+          "confidence": 0.6651
+        },
+        {
+          "text": "|",
+          "confidence": 0.8189
+        },
+        {
+          "text": "I",
+          "confidence": 0.5523
+        },
+        {
+          "text": "Flag",
+          "confidence": 0.9697
+        },
+        {
+          "text": "Pennant",
+          "confidence": 0.9163
+        },
+        {
+          "text": "Cup With Handle",
+          "confidence": 0.9676
+        },
+        {
+          "text": "Ascending Triangle",
+          "confidence": 0.9685
+        },
+        {
+          "text": "an",
+          "confidence": 0.6014
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9567
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9321
+        },
+        {
+          "text": "|",
+          "confidence": 0.8392
+        },
+        {
+          "text": "yf",
+          "confidence": 0.706
+        },
+        {
+          "text": "Symmetrical Triangle",
+          "confidence": 0.9579
+        },
+        {
+          "text": "Measured Move Up",
+          "confidence": 0.9407
+        },
+        {
+          "text": "Ascending Scallop",
+          "confidence": 0.941
+        },
+        {
+          "text": "3 Rising Valleys",
+          "confidence": 0.9297
+        },
+        {
+          "text": "BEARISH PATTERNS (GOING DOWN)",
+          "confidence": 0.9605
+        },
+        {
+          "text": "|",
+          "confidence": 0.808
+        },
+        {
+          "text": "|",
+          "confidence": 0.7583
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.969
+        },
+        {
+          "text": "|",
+          "confidence": 0.8945
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9604
+        },
+        {
+          "text": "\\",
+          "confidence": 0.7972
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9673
+        },
+        {
+          "text": "Sell",
+          "confidence": 0.9678
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6932
+        },
+        {
+          "text": "Sell",
+          "confidence": 0.8601
+        },
+        {
+          "text": "A",
+          "confidence": 0.6356
+        },
+        {
+          "text": "sell",
+          "confidence": 0.6674
+        },
+        {
+          "text": "Flag",
+          "confidence": 0.9693
+        },
+        {
+          "text": "Pennant",
+          "confidence": 0.9587
+        },
+        {
+          "text": "Inverted Cup With Handle Descending Triangle",
+          "confidence": 0.9307
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9632
+        },
+        {
+          "text": "My",
+          "confidence": 0.7217
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9395
+        },
+        {
+          "text": "stop",
+          "confidence": 0.913
+        },
+        {
+          "text": "|",
+          "confidence": 0.9296
+        },
+        {
+          "text": "Sell",
+          "confidence": 0.9619
+        },
+        {
+          "text": "\"I",
+          "confidence": 0.6356
+        },
+        {
+          "text": "Nic",
+          "confidence": 0.6492
+        },
+        {
+          "text": "Symmetrical Triangle Measured Move Down Scallop",
+          "confidence": 0.9205
+        },
+        {
+          "text": "3 Descending Peaks",
+          "confidence": 0.96
+        },
+        {
+          "text": "REVERSAL PATTERNS",
+          "confidence": 0.9667
+        },
+        {
+          "text": "Buy.",
+          "confidence": 0.8014
+        },
+        {
+          "text": "Bu",
+          "confidence": 0.9693
+        },
+        {
+          "text": "y",
+          "confidence": 0.7344
+        },
+        {
+          "text": "Shoulder",
+          "confidence": 0.9384
+        },
+        {
+          "text": "Shoulder",
+          "confidence": 0.7664
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9006
+        },
+        {
+          "text": "I",
+          "confidence": 0.7279
+        },
+        {
+          "text": "il",
+          "confidence": 0.6365
+        },
+        {
+          "text": "ih",
+          "confidence": 0.5855
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9691
+        },
+        {
+          "text": "Double Bottoms",
+          "confidence": 0.9174
+        },
+        {
+          "text": "Diamond Bottoms",
+          "confidence": 0.9104
+        },
+        {
+          "text": "Rectangle Tops",
+          "confidence": 0.9615
+        },
+        {
+          "text": "Head & Shoulders (Top)",
+          "confidence": 0.9457
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.6185
+        },
+        {
+          "text": "‘hy",
+          "confidence": 0.6005
+        },
+        {
+          "text": "Bye",
+          "confidence": 0.5744
+        },
+        {
+          "text": "hy",
+          "confidence": 0.6193
+        },
+        {
+          "text": "Shoulder",
+          "confidence": 0.964
+        },
+        {
+          "text": "Sell",
+          "confidence": 0.9116
+        },
+        {
+          "text": "AY",
+          "confidence": 0.7591
+        },
+        {
+          "text": "Head",
+          "confidence": 0.9584
+        },
+        {
+          "text": "Shoulder",
+          "confidence": 0.9384
+        },
+        {
+          "text": "Double Tops",
+          "confidence": 0.9156
+        },
+        {
+          "text": "Diamond Tops",
+          "confidence": 0.9237
+        },
+        {
+          "text": "Rectangle Bottoms Head & Shoulders (Bottom)",
+          "confidence": 0.9093
+        }
+      ]
+    },
+    {
+      "seconds": 1.4,
+      "frame": "02-0001.40s.jpg",
+      "lines": [
+        {
+          "text": "X King signals |",
+          "confidence": 0.8868
+        },
+        {
+          "text": "BULLISH PATTERNS (GOING UP)",
+          "confidence": 0.9564
+        },
+        {
+          "text": "Buy.",
+          "confidence": 0.7649
+        },
+        {
+          "text": "|",
+          "confidence": 0.6467
+        },
+        {
+          "text": "|",
+          "confidence": 0.8559
+        },
+        {
+          "text": "|",
+          "confidence": 0.859
+        },
+        {
+          "text": "|",
+          "confidence": 0.6317
+        },
+        {
+          "text": "|",
+          "confidence": 0.7365
+        },
+        {
+          "text": "Flag",
+          "confidence": 0.9698
+        },
+        {
+          "text": "Pennant",
+          "confidence": 0.9544
+        },
+        {
+          "text": "Cup With Handle",
+          "confidence": 0.9681
+        },
+        {
+          "text": "Ascending Triangle",
+          "confidence": 0.9668
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9589
+        },
+        {
+          "text": ">",
+          "confidence": 0.6855
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9385
+        },
+        {
+          "text": "a Triangle",
+          "confidence": 0.7862
+        },
+        {
+          "text": "Measured Move Up",
+          "confidence": 0.9455
+        },
+        {
+          "text": "Ascending Scallop",
+          "confidence": 0.9412
+        },
+        {
+          "text": "3 Rising Valleys",
+          "confidence": 0.9355
+        },
+        {
+          "text": "BEARISH PATTERNS (GOING DOWN)",
+          "confidence": 0.9606
+        },
+        {
+          "text": "|",
+          "confidence": 0.728
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9632
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9691
+        },
+        {
+          "text": "|",
+          "confidence": 0.8952
+        },
+        {
+          "text": "Sp",
+          "confidence": 0.7916
+        },
+        {
+          "text": "a",
+          "confidence": 0.5683
+        },
+        {
+          "text": "Sell",
+          "confidence": 0.9674
+        },
+        {
+          "text": "|",
+          "confidence": 0.7313
+        },
+        {
+          "text": "|",
+          "confidence": 0.8607
+        },
+        {
+          "text": "Sell”",
+          "confidence": 0.6823
+        },
+        {
+          "text": "sell” i,",
+          "confidence": 0.6125
+        },
+        {
+          "text": "Flag",
+          "confidence": 0.9695
+        },
+        {
+          "text": "Pennant",
+          "confidence": 0.9605
+        },
+        {
+          "text": "Inverted Cup With Handle Triangle",
+          "confidence": 0.9674
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9574
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.957
+        },
+        {
+          "text": "Sell",
+          "confidence": 0.9673
+        },
+        {
+          "text": "\"I",
+          "confidence": 0.7732
+        },
+        {
+          "text": "mr \\ Sel",
+          "confidence": 0.7372
+        },
+        {
+          "text": "Sell",
+          "confidence": 0.9677
+        },
+        {
+          "text": "Symmetrical Triangle Measured Move Down Ascending Scallop",
+          "confidence": 0.9039
+        },
+        {
+          "text": "3 Descending Peaks",
+          "confidence": 0.9631
+        },
+        {
+          "text": "REVERSAL PATTERNS",
+          "confidence": 0.939
+        },
+        {
+          "text": "Buy",
+          "confidence": 0.565
+        },
+        {
+          "text": "Buy",
+          "confidence": 0.57
+        },
+        {
+          "text": "Shoulder,",
+          "confidence": 0.9539
+        },
+        {
+          "text": "i",
+          "confidence": 0.7494
+        },
+        {
+          "text": "i Stop",
+          "confidence": 0.765
+        },
+        {
+          "text": "My it",
+          "confidence": 0.6561
+        },
+        {
+          "text": "stop",
+          "confidence": 0.6959
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9691
+        },
+        {
+          "text": "(i",
+          "confidence": 0.5812
+        },
+        {
+          "text": "\\y",
+          "confidence": 0.6299
+        },
+        {
+          "text": ":",
+          "confidence": 0.8863
+        },
+        {
+          "text": "Double Bottoms",
+          "confidence": 0.9172
+        },
+        {
+          "text": "Diamond Bottoms",
+          "confidence": 0.928
+        },
+        {
+          "text": "Rectangle Tops",
+          "confidence": 0.969
+        },
+        {
+          "text": "Head & Shoulders (Top)",
+          "confidence": 0.9492
+        },
+        {
+          "text": "Buy",
+          "confidence": 0.9698
+        },
+        {
+          "text": "Sell",
+          "confidence": 0.9157
+        },
+        {
+          "text": "Shoulder Shoulder",
+          "confidence": 0.7579
+        },
+        {
+          "text": "Double Tops",
+          "confidence": 0.9187
+        },
+        {
+          "text": "Rectangle Bottoms Head & Shoulders (Bottom)",
+          "confidence": 0.9114
+        },
+        {
+          "text": "I",
+          "confidence": 0.5557
+        },
+        {
+          "text": "/",
+          "confidence": 0.8722
+        },
+        {
+          "text": "King",
+          "confidence": 0.9691
+        },
+        {
+          "text": "signa",
+          "confidence": 0.9629
+        },
+        {
+          "text": "ils",
+          "confidence": 0.6758
+        }
+      ]
+    },
+    {
+      "seconds": 2.09,
+      "frame": "03-0002.09s.jpg",
+      "lines": [
+        {
+          "text": "King signals |",
+          "confidence": 0.8396
+        },
+        {
+          "text": "BULLISH PATTERNS (GOING UP)",
+          "confidence": 0.9598
+        },
+        {
+          "text": "Buy.",
+          "confidence": 0.7698
+        },
+        {
+          "text": "Buy wnt",
+          "confidence": 0.5831
+        },
+        {
+          "text": "\\ |",
+          "confidence": 0.7707
+        },
+        {
+          "text": "stop",
+          "confidence": 0.7852
+        },
+        {
+          "text": "i",
+          "confidence": 0.6475
+        },
+        {
+          "text": "|",
+          "confidence": 0.6332
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.6272
+        },
+        {
+          "text": "Flag",
+          "confidence": 0.9697
+        },
+        {
+          "text": "Pennant",
+          "confidence": 0.9552
+        },
+        {
+          "text": "Cup With Handle",
+          "confidence": 0.9627
+        },
+        {
+          "text": "Ascending Triangle",
+          "confidence": 0.969
+        },
+        {
+          "text": "Buy",
+          "confidence": 0.8064
+        },
+        {
+          "text": "il!",
+          "confidence": 0.5587
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9572
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.8094
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.933
+        },
+        {
+          "text": "(|",
+          "confidence": 0.5998
+        },
+        {
+          "text": "Symmetrical Triangle",
+          "confidence": 0.9642
+        },
+        {
+          "text": "Measured Move Up",
+          "confidence": 0.9297
+        },
+        {
+          "text": "Ascending Scallop",
+          "confidence": 0.9428
+        },
+        {
+          "text": "3 Rising Valleys",
+          "confidence": 0.9253
+        },
+        {
+          "text": "BEARISH PATTERNS (GOING DOWN)",
+          "confidence": 0.9619
+        },
+        {
+          "text": "|",
+          "confidence": 0.7283
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9671
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9693
+        },
+        {
+          "text": "|",
+          "confidence": 0.8817
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9594
+        },
+        {
+          "text": "\\",
+          "confidence": 0.8062
+        },
+        {
+          "text": "Wal a",
+          "confidence": 0.5752
+        },
+        {
+          "text": "Sell",
+          "confidence": 0.9675
+        },
+        {
+          "text": "|",
+          "confidence": 0.7849
+        },
+        {
+          "text": "|",
+          "confidence": 0.8694
+        },
+        {
+          "text": "|",
+          "confidence": 0.6018
+        },
+        {
+          "text": "Sell”",
+          "confidence": 0.7711
+        },
+        {
+          "text": "sell",
+          "confidence": 0.6192
+        },
+        {
+          "text": "Flag",
+          "confidence": 0.9695
+        },
+        {
+          "text": "Pennant",
+          "confidence": 0.9411
+        },
+        {
+          "text": "Inverted Cup With Handle Triangle",
+          "confidence": 0.9616
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.959
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9547
+        },
+        {
+          "text": "Sell",
+          "confidence": 0.9623
+        },
+        {
+          "text": "\"I",
+          "confidence": 0.7514
+        },
+        {
+          "text": "or sell",
+          "confidence": 0.7529
+        },
+        {
+          "text": "Sell",
+          "confidence": 0.9677
+        },
+        {
+          "text": "Symmetrical Triangle Measured Move Down Ascending Scallop",
+          "confidence": 0.889
+        },
+        {
+          "text": "3 Descending Peaks",
+          "confidence": 0.959
+        },
+        {
+          "text": "REVERSAL PATTERNS",
+          "confidence": 0.9657
+        },
+        {
+          "text": "Buy,",
+          "confidence": 0.7979
+        },
+        {
+          "text": "Buy 1",
+          "confidence": 0.774
+        },
+        {
+          "text": "Shoulder",
+          "confidence": 0.9129
+        },
+        {
+          "text": "Shoulder,",
+          "confidence": 0.9422
+        },
+        {
+          "text": "i ul Stop",
+          "confidence": 0.7845
+        },
+        {
+          "text": "hat",
+          "confidence": 0.5647
+        },
+        {
+          "text": "i",
+          "confidence": 0.7703
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9693
+        },
+        {
+          "text": ":",
+          "confidence": 0.7846
+        },
+        {
+          "text": "sel",
+          "confidence": 0.553
+        },
+        {
+          "text": "i",
+          "confidence": 0.6275
+        },
+        {
+          "text": "Double Bottoms",
+          "confidence": 0.925
+        },
+        {
+          "text": "Diamond Bottoms",
+          "confidence": 0.9167
+        },
+        {
+          "text": "Rectangle Tops",
+          "confidence": 0.9686
+        },
+        {
+          "text": "Head & Shoulders (Top)",
+          "confidence": 0.9493
+        },
+        {
+          "text": "Buy",
+          "confidence": 0.9674
+        },
+        {
+          "text": "‘yl hy",
+          "confidence": 0.572
+        },
+        {
+          "text": "Sell",
+          "confidence": 0.9183
+        },
+        {
+          "text": "Shoulder Shoulder",
+          "confidence": 0.7212
+        },
+        {
+          "text": "Double Tops",
+          "confidence": 0.9155
+        },
+        {
+          "text": "Rectangle Bottoms Head & Shoulders (Bottom)",
+          "confidence": 0.908
+        },
+        {
+          "text": "}",
+          "confidence": 0.6438
+        },
+        {
+          "text": "qd",
+          "confidence": 0.8232
+        },
+        {
+          "text": "alS",
+          "confidence": 0.9049
+        }
+      ]
+    },
+    {
+      "seconds": 2.79,
+      "frame": "04-0002.79s.jpg",
+      "lines": [
+        {
+          "text": "King signals |",
+          "confidence": 0.8396
+        },
+        {
+          "text": "BULLISH PATTERNS (GOING UP)",
+          "confidence": 0.9598
+        },
+        {
+          "text": "Buy.",
+          "confidence": 0.7698
+        },
+        {
+          "text": "Buy wnt",
+          "confidence": 0.5831
+        },
+        {
+          "text": "\\ |",
+          "confidence": 0.7707
+        },
+        {
+          "text": "stop",
+          "confidence": 0.7852
+        },
+        {
+          "text": "i",
+          "confidence": 0.6475
+        },
+        {
+          "text": "|",
+          "confidence": 0.6332
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.6272
+        },
+        {
+          "text": "Flag",
+          "confidence": 0.9697
+        },
+        {
+          "text": "Pennant",
+          "confidence": 0.9552
+        },
+        {
+          "text": "Cup With Handle",
+          "confidence": 0.9627
+        },
+        {
+          "text": "Ascending Triangle",
+          "confidence": 0.969
+        },
+        {
+          "text": "Buy",
+          "confidence": 0.8064
+        },
+        {
+          "text": "il!",
+          "confidence": 0.5587
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9572
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.8094
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.933
+        },
+        {
+          "text": "(|",
+          "confidence": 0.5998
+        },
+        {
+          "text": "Symmetrical Triangle",
+          "confidence": 0.9642
+        },
+        {
+          "text": "Measured Move Up",
+          "confidence": 0.9297
+        },
+        {
+          "text": "Ascending Scallop",
+          "confidence": 0.9428
+        },
+        {
+          "text": "3 Rising Valleys",
+          "confidence": 0.9253
+        },
+        {
+          "text": "BEARISH PATTERNS (GOING DOWN)",
+          "confidence": 0.9619
+        },
+        {
+          "text": "|",
+          "confidence": 0.7283
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9671
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9693
+        },
+        {
+          "text": "|",
+          "confidence": 0.8817
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9594
+        },
+        {
+          "text": "\\",
+          "confidence": 0.8062
+        },
+        {
+          "text": "Wal a",
+          "confidence": 0.5752
+        },
+        {
+          "text": "Sell",
+          "confidence": 0.9675
+        },
+        {
+          "text": "|",
+          "confidence": 0.7849
+        },
+        {
+          "text": "|",
+          "confidence": 0.8694
+        },
+        {
+          "text": "|",
+          "confidence": 0.6018
+        },
+        {
+          "text": "Sell”",
+          "confidence": 0.7711
+        },
+        {
+          "text": "sell",
+          "confidence": 0.6192
+        },
+        {
+          "text": "Flag",
+          "confidence": 0.9695
+        },
+        {
+          "text": "Pennant",
+          "confidence": 0.9411
+        },
+        {
+          "text": "Inverted Cup With Handle Triangle",
+          "confidence": 0.9616
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.959
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9547
+        },
+        {
+          "text": "Sell",
+          "confidence": 0.9623
+        },
+        {
+          "text": "\"I",
+          "confidence": 0.7514
+        },
+        {
+          "text": "or sell",
+          "confidence": 0.7529
+        },
+        {
+          "text": "Sell",
+          "confidence": 0.9677
+        },
+        {
+          "text": "Symmetrical Triangle Measured Move Down Ascending Scallop",
+          "confidence": 0.889
+        },
+        {
+          "text": "3 Descending Peaks",
+          "confidence": 0.959
+        },
+        {
+          "text": "REVERSAL PATTERNS",
+          "confidence": 0.9657
+        },
+        {
+          "text": "Buy,",
+          "confidence": 0.7979
+        },
+        {
+          "text": "Buy 1",
+          "confidence": 0.774
+        },
+        {
+          "text": "Shoulder",
+          "confidence": 0.9129
+        },
+        {
+          "text": "Shoulder,",
+          "confidence": 0.9422
+        },
+        {
+          "text": "i ul Stop",
+          "confidence": 0.7845
+        },
+        {
+          "text": "hat",
+          "confidence": 0.5647
+        },
+        {
+          "text": "i",
+          "confidence": 0.7703
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9693
+        },
+        {
+          "text": ":",
+          "confidence": 0.7846
+        },
+        {
+          "text": "sel",
+          "confidence": 0.553
+        },
+        {
+          "text": "i",
+          "confidence": 0.6275
+        },
+        {
+          "text": "Double Bottoms",
+          "confidence": 0.925
+        },
+        {
+          "text": "Diamond Bottoms",
+          "confidence": 0.9167
+        },
+        {
+          "text": "Rectangle Tops",
+          "confidence": 0.9686
+        },
+        {
+          "text": "Head & Shoulders (Top)",
+          "confidence": 0.9493
+        },
+        {
+          "text": "Buy",
+          "confidence": 0.9674
+        },
+        {
+          "text": "‘yl hy",
+          "confidence": 0.572
+        },
+        {
+          "text": "Sell",
+          "confidence": 0.9183
+        },
+        {
+          "text": "Shoulder Shoulder",
+          "confidence": 0.7212
+        },
+        {
+          "text": "Double Tops",
+          "confidence": 0.9155
+        },
+        {
+          "text": "Rectangle Bottoms Head & Shoulders (Bottom)",
+          "confidence": 0.908
+        },
+        {
+          "text": "}",
+          "confidence": 0.6438
+        },
+        {
+          "text": "qd",
+          "confidence": 0.8232
+        },
+        {
+          "text": "alS",
+          "confidence": 0.9049
+        }
+      ]
+    },
+    {
+      "seconds": 3.49,
+      "frame": "05-0003.49s.jpg",
+      "lines": [
+        {
+          "text": "FX King si",
+          "confidence": 0.9658
+        },
+        {
+          "text": "g",
+          "confidence": 0.9
+        },
+        {
+          "text": "nals",
+          "confidence": 0.9628
+        },
+        {
+          "text": "BULLISH PATTERNS (GOING UP)",
+          "confidence": 0.9534
+        },
+        {
+          "text": "Buy,",
+          "confidence": 0.7698
+        },
+        {
+          "text": "|",
+          "confidence": 0.7515
+        },
+        {
+          "text": "|",
+          "confidence": 0.88
+        },
+        {
+          "text": "Buy wnt",
+          "confidence": 0.634
+        },
+        {
+          "text": "\\",
+          "confidence": 0.8829
+        },
+        {
+          "text": "|",
+          "confidence": 0.6
+        },
+        {
+          "text": "iy",
+          "confidence": 0.62
+        },
+        {
+          "text": "|",
+          "confidence": 0.8547
+        },
+        {
+          "text": "|",
+          "confidence": 0.6178
+        },
+        {
+          "text": "i",
+          "confidence": 0.915
+        },
+        {
+          "text": "|",
+          "confidence": 0.8364
+        },
+        {
+          "text": "Flag",
+          "confidence": 0.9698
+        },
+        {
+          "text": "Pennant",
+          "confidence": 0.9616
+        },
+        {
+          "text": "Cup With Handle",
+          "confidence": 0.968
+        },
+        {
+          "text": "Ascending Triangle",
+          "confidence": 0.9564
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9589
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9181
+        },
+        {
+          "text": "yf",
+          "confidence": 0.696
+        },
+        {
+          "text": "Symmetrical Triangle",
+          "confidence": 0.9654
+        },
+        {
+          "text": "Measured Move Up",
+          "confidence": 0.933
+        },
+        {
+          "text": "Ascending Scallop",
+          "confidence": 0.9411
+        },
+        {
+          "text": "3 Rising Valleys",
+          "confidence": 0.9415
+        },
+        {
+          "text": "BEARISH PATTERNS (GOING DOWN)",
+          "confidence": 0.9648
+        },
+        {
+          "text": "|",
+          "confidence": 0.6163
+        },
+        {
+          "text": "|",
+          "confidence": 0.7434
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9691
+        },
+        {
+          "text": "|",
+          "confidence": 0.8961
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9602
+        },
+        {
+          "text": "\\",
+          "confidence": 0.8117
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9696
+        },
+        {
+          "text": "Sell",
+          "confidence": 0.9674
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6329
+        },
+        {
+          "text": "|",
+          "confidence": 0.6241
+        },
+        {
+          "text": "Sell",
+          "confidence": 0.8745
+        },
+        {
+          "text": "A",
+          "confidence": 0.5675
+        },
+        {
+          "text": "sell” i,",
+          "confidence": 0.5816
+        },
+        {
+          "text": "Flag",
+          "confidence": 0.9694
+        },
+        {
+          "text": "Pennant",
+          "confidence": 0.9515
+        },
+        {
+          "text": "Inverted Cup With Handle Descending Triangle",
+          "confidence": 0.9089
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9611
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9481
+        },
+        {
+          "text": "pul",
+          "confidence": 0.5852
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9444
+        },
+        {
+          "text": "|",
+          "confidence": 0.9242
+        },
+        {
+          "text": "Sell",
+          "confidence": 0.9599
+        },
+        {
+          "text": "\"I",
+          "confidence": 0.7857
+        },
+        {
+          "text": "| Nie ‘all",
+          "confidence": 0.7351
+        },
+        {
+          "text": "3 Descending Peaks",
+          "confidence": 0.9575
+        },
+        {
+          "text": "Symmetrical Triangle Measured Move Down Ascending Scallop",
+          "confidence": 0.88
+        },
+        {
+          "text": "REVERSAL PATTERNS",
+          "confidence": 0.9646
+        },
+        {
+          "text": "|",
+          "confidence": 0.8028
+        },
+        {
+          "text": "Buy.",
+          "confidence": 0.7339
+        },
+        {
+          "text": "Bu",
+          "confidence": 0.9693
+        },
+        {
+          "text": "y",
+          "confidence": 0.7307
+        },
+        {
+          "text": "Shoulder",
+          "confidence": 0.9446
+        },
+        {
+          "text": "Shoulder",
+          "confidence": 0.7174
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9036
+        },
+        {
+          "text": "I",
+          "confidence": 0.7307
+        },
+        {
+          "text": "Al \\",
+          "confidence": 0.7006
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9691
+        },
+        {
+          "text": "'",
+          "confidence": 0.6489
+        },
+        {
+          "text": "Double Bottoms",
+          "confidence": 0.9032
+        },
+        {
+          "text": "Diamond Bottoms",
+          "confidence": 0.928
+        },
+        {
+          "text": "Rectangle Tops",
+          "confidence": 0.9661
+        },
+        {
+          "text": "Head & Shoulders (Top)",
+          "confidence": 0.9494
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9636
+        },
+        {
+          "text": "‘hy",
+          "confidence": 0.6221
+        },
+        {
+          "text": "Buy",
+          "confidence": 0.713
+        },
+        {
+          "text": "|",
+          "confidence": 0.7188
+        },
+        {
+          "text": "‘yl !",
+          "confidence": 0.7245
+        },
+        {
+          "text": "\\",
+          "confidence": 0.8317
+        },
+        {
+          "text": "Sell",
+          "confidence": 0.9205
+        },
+        {
+          "text": "Sell",
+          "confidence": 0.913
+        },
+        {
+          "text": "il",
+          "confidence": 0.5719
+        },
+        {
+          "text": "Shoulder",
+          "confidence": 0.9633
+        },
+        {
+          "text": "lead",
+          "confidence": 0.8977
+        },
+        {
+          "text": "Shoulder",
+          "confidence": 0.9336
+        },
+        {
+          "text": "Double Tops",
+          "confidence": 0.919
+        },
+        {
+          "text": "Diamond Tops Head & Shoulders (Bottom)",
+          "confidence": 0.9205
+        },
+        {
+          "text": "}",
+          "confidence": 0.6438
+        },
+        {
+          "text": "Kin",
+          "confidence": 0.7141
+        },
+        {
+          "text": "lalS",
+          "confidence": 0.7839
+        }
+      ]
+    },
+    {
+      "seconds": 4.19,
+      "frame": "06-0004.19s.jpg",
+      "lines": [
+        {
+          "text": "FX King si",
+          "confidence": 0.9601
+        },
+        {
+          "text": "g",
+          "confidence": 0.8432
+        },
+        {
+          "text": "nals",
+          "confidence": 0.9628
+        },
+        {
+          "text": "BULLISH PATTERNS (GOING UP)",
+          "confidence": 0.9638
+        },
+        {
+          "text": "Buy,",
+          "confidence": 0.7698
+        },
+        {
+          "text": "|",
+          "confidence": 0.7619
+        },
+        {
+          "text": "|",
+          "confidence": 0.9083
+        },
+        {
+          "text": "wnt",
+          "confidence": 0.577
+        },
+        {
+          "text": "\\",
+          "confidence": 0.8756
+        },
+        {
+          "text": "|",
+          "confidence": 0.8547
+        },
+        {
+          "text": "|",
+          "confidence": 0.6178
+        },
+        {
+          "text": "i",
+          "confidence": 0.915
+        },
+        {
+          "text": "|",
+          "confidence": 0.8364
+        },
+        {
+          "text": "Flag",
+          "confidence": 0.9698
+        },
+        {
+          "text": "Pennant",
+          "confidence": 0.9616
+        },
+        {
+          "text": "Cup With Handle",
+          "confidence": 0.968
+        },
+        {
+          "text": "Ascending Triangle",
+          "confidence": 0.9564
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9589
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9226
+        },
+        {
+          "text": "yf",
+          "confidence": 0.7712
+        },
+        {
+          "text": "Symmetrical Triangle",
+          "confidence": 0.9649
+        },
+        {
+          "text": "Measured Move Up",
+          "confidence": 0.933
+        },
+        {
+          "text": "Ascending Scallop",
+          "confidence": 0.9436
+        },
+        {
+          "text": "3 Rising Valleys",
+          "confidence": 0.9357
+        },
+        {
+          "text": "BEARISH PATTERNS (GOING DOWN)",
+          "confidence": 0.9572
+        },
+        {
+          "text": "|",
+          "confidence": 0.6163
+        },
+        {
+          "text": "|",
+          "confidence": 0.7434
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9691
+        },
+        {
+          "text": "|",
+          "confidence": 0.8961
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9602
+        },
+        {
+          "text": "\\",
+          "confidence": 0.8154
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9696
+        },
+        {
+          "text": "Sell",
+          "confidence": 0.9674
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6018
+        },
+        {
+          "text": "|",
+          "confidence": 0.6241
+        },
+        {
+          "text": "Sell",
+          "confidence": 0.8508
+        },
+        {
+          "text": "A",
+          "confidence": 0.5866
+        },
+        {
+          "text": "sell” i,",
+          "confidence": 0.6222
+        },
+        {
+          "text": "Flag",
+          "confidence": 0.9694
+        },
+        {
+          "text": "Pennant",
+          "confidence": 0.9215
+        },
+        {
+          "text": "Inverted Cup With Handle Descending Triangle",
+          "confidence": 0.8944
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6905
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9566
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9571
+        },
+        {
+          "text": "pul",
+          "confidence": 0.5852
+        },
+        {
+          "text": "stop",
+          "confidence": 0.9431
+        },
+        {
+          "text": "|",
+          "confidence": 0.9359
+        },
+        {
+          "text": "Sell",
+          "confidence": 0.9616
+        },
+        {
+          "text": "\"I",
+          "confidence": 0.7857
+        },
+        {
+          "text": "| ‘all",
+          "confidence": 0.7801
+        },
+        {
+          "text": "3 Descending Peaks",
+          "confidence": 0.9631
+        },
+        {
+          "text": "Symmetrical Triangle Measured Move Down Ascending Scallop",
+          "confidence": 0.8817
+        },
+        {
+          "text": "REVERSAL PATTERNS",
+          "confidence": 0.9649
+        },
+        {
+          "text": "|",
+          "confidence": 0.8028
+        },
+        {
+          "text": "Buy.",
+          "confidence": 0.7339
+        },
+        {
+          "text": "Bu",
+          "confidence": 0.9694
+        },
+        {
+          "text": "y",
+          "confidence": 0.7307
+        },
+        {
+          "text": "Shoulder",
+          "confidence": 0.9446
+        },
+        {
+          "text": "Shoulder",
+          "confidence": 0.7174
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9036
+        },
+        {
+          "text": "I",
+          "confidence": 0.7307
+        },
+        {
+          "text": "All \\",
+          "confidence": 0.7313
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9691
+        },
+        {
+          "text": "Double Bottoms",
+          "confidence": 0.9295
+        },
+        {
+          "text": "Diamond Bottoms",
+          "confidence": 0.9184
+        },
+        {
+          "text": "Rectangle Tops",
+          "confidence": 0.9661
+        },
+        {
+          "text": "Head & Shoulders (Top)",
+          "confidence": 0.9481
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9636
+        },
+        {
+          "text": "‘hy",
+          "confidence": 0.6565
+        },
+        {
+          "text": "Buy",
+          "confidence": 0.6725
+        },
+        {
+          "text": "|",
+          "confidence": 0.7188
+        },
+        {
+          "text": "‘yh !",
+          "confidence": 0.7157
+        },
+        {
+          "text": "\\",
+          "confidence": 0.8317
+        },
+        {
+          "text": "Sell",
+          "confidence": 0.9205
+        },
+        {
+          "text": "Sell",
+          "confidence": 0.955
+        },
+        {
+          "text": "il",
+          "confidence": 0.6778
+        },
+        {
+          "text": "Shoulder",
+          "confidence": 0.9633
+        },
+        {
+          "text": "lead",
+          "confidence": 0.8948
+        },
+        {
+          "text": "Shoulder",
+          "confidence": 0.9351
+        },
+        {
+          "text": "Double Tops",
+          "confidence": 0.919
+        },
+        {
+          "text": "Diamond Tops Head & Shoulders (Bottom)",
+          "confidence": 0.9227
+        },
+        {
+          "text": "}",
+          "confidence": 0.6438
+        },
+        {
+          "text": "Kin",
+          "confidence": 0.7141
+        },
+        {
+          "text": "lalS",
+          "confidence": 0.7839
+        }
+      ]
+    },
+    {
+      "seconds": 4.88,
+      "frame": "07-0004.88s.jpg",
+      "lines": [
+        {
+          "text": "FX King si",
+          "confidence": 0.9649
+        },
+        {
+          "text": "g",
+          "confidence": 0.8432
+        },
+        {
+          "text": "nals",
+          "confidence": 0.9628
+        },
+        {
+          "text": "BULLISH PATTERNS (GOING UP)",
+          "confidence": 0.9638
+        },
+        {
+          "text": "Buy,",
+          "confidence": 0.7698
+        },
+        {
+          "text": "|",
+          "confidence": 0.7619
+        },
+        {
+          "text": "|",
+          "confidence": 0.9083
+        },
+        {
+          "text": "wnt",
+          "confidence": 0.577
+        },
+        {
+          "text": "\\",
+          "confidence": 0.8756
+        },
+        {
+          "text": "|",
+          "confidence": 0.8547
+        },
+        {
+          "text": "|",
+          "confidence": 0.6178
+        },
+        {
+          "text": "i",
+          "confidence": 0.915
+        },
+        {
+          "text": "|",
+          "confidence": 0.8364
+        },
+        {
+          "text": "Flag",
+          "confidence": 0.9698
+        },
+        {
+          "text": "Pennant",
+          "confidence": 0.9616
+        },
+        {
+          "text": "Cup With Handle",
+          "confidence": 0.968
+        },
+        {
+          "text": "Ascending Triangle",
+          "confidence": 0.9564
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9589
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9226
+        },
+        {
+          "text": "yf",
+          "confidence": 0.7712
+        },
+        {
+          "text": "Symmetrical Triangle",
+          "confidence": 0.9649
+        },
+        {
+          "text": "Measured Move Up",
+          "confidence": 0.933
+        },
+        {
+          "text": "Ascending Scallop",
+          "confidence": 0.9417
+        },
+        {
+          "text": "3 Rising Valleys",
+          "confidence": 0.9357
+        },
+        {
+          "text": "BEARISH PATTERNS (GOING DOWN)",
+          "confidence": 0.9572
+        },
+        {
+          "text": "|",
+          "confidence": 0.6163
+        },
+        {
+          "text": "|",
+          "confidence": 0.7434
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9691
+        },
+        {
+          "text": "|",
+          "confidence": 0.8961
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9602
+        },
+        {
+          "text": "\\",
+          "confidence": 0.8154
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9696
+        },
+        {
+          "text": "Sell",
+          "confidence": 0.9674
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6018
+        },
+        {
+          "text": "|",
+          "confidence": 0.6241
+        },
+        {
+          "text": "Sell",
+          "confidence": 0.8508
+        },
+        {
+          "text": "A",
+          "confidence": 0.5866
+        },
+        {
+          "text": "sell” i,",
+          "confidence": 0.6222
+        },
+        {
+          "text": "Flag",
+          "confidence": 0.9694
+        },
+        {
+          "text": "Pennant",
+          "confidence": 0.9215
+        },
+        {
+          "text": "Inverted Cup With Handle Descending Triangle",
+          "confidence": 0.8944
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6905
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9566
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9571
+        },
+        {
+          "text": "pul",
+          "confidence": 0.5852
+        },
+        {
+          "text": "stop",
+          "confidence": 0.9431
+        },
+        {
+          "text": "|",
+          "confidence": 0.9359
+        },
+        {
+          "text": "Sell",
+          "confidence": 0.9616
+        },
+        {
+          "text": "\"I",
+          "confidence": 0.7857
+        },
+        {
+          "text": "| ‘all",
+          "confidence": 0.7801
+        },
+        {
+          "text": "3 Descending Peaks",
+          "confidence": 0.9612
+        },
+        {
+          "text": "Symmetrical Triangle Measured Move Down Ascending Scallop",
+          "confidence": 0.8817
+        },
+        {
+          "text": "REVERSAL PATTERNS",
+          "confidence": 0.9649
+        },
+        {
+          "text": "|",
+          "confidence": 0.8028
+        },
+        {
+          "text": "Buy.",
+          "confidence": 0.7339
+        },
+        {
+          "text": "Bu",
+          "confidence": 0.9694
+        },
+        {
+          "text": "y",
+          "confidence": 0.7307
+        },
+        {
+          "text": "Shoulder",
+          "confidence": 0.9446
+        },
+        {
+          "text": "Shoulder",
+          "confidence": 0.7174
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9036
+        },
+        {
+          "text": "I",
+          "confidence": 0.7307
+        },
+        {
+          "text": "All \\",
+          "confidence": 0.7313
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9691
+        },
+        {
+          "text": "Double Bottoms",
+          "confidence": 0.9295
+        },
+        {
+          "text": "Diamond Bottoms",
+          "confidence": 0.9184
+        },
+        {
+          "text": "Rectangle Tops",
+          "confidence": 0.9661
+        },
+        {
+          "text": "Head & Shoulders (Top)",
+          "confidence": 0.9481
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9636
+        },
+        {
+          "text": "‘hy",
+          "confidence": 0.6565
+        },
+        {
+          "text": "Buy",
+          "confidence": 0.6725
+        },
+        {
+          "text": "|",
+          "confidence": 0.7188
+        },
+        {
+          "text": "‘yh !",
+          "confidence": 0.7157
+        },
+        {
+          "text": "\\",
+          "confidence": 0.8317
+        },
+        {
+          "text": "Sell",
+          "confidence": 0.9205
+        },
+        {
+          "text": "Sell",
+          "confidence": 0.955
+        },
+        {
+          "text": "il",
+          "confidence": 0.6778
+        },
+        {
+          "text": "Shoulder",
+          "confidence": 0.9633
+        },
+        {
+          "text": "lead",
+          "confidence": 0.8948
+        },
+        {
+          "text": "Shoulder",
+          "confidence": 0.9351
+        },
+        {
+          "text": "Double Tops",
+          "confidence": 0.919
+        },
+        {
+          "text": "Diamond Tops Head & Shoulders (Bottom)",
+          "confidence": 0.9227
+        },
+        {
+          "text": "}",
+          "confidence": 0.6438
+        },
+        {
+          "text": "Kin",
+          "confidence": 0.7141
+        },
+        {
+          "text": "lalS",
+          "confidence": 0.7839
+        }
+      ]
+    }
+  ]
+}

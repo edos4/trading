@@ -1,0 +1,233 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Wy",
+          "confidence": 0.569
+        },
+        {
+          "text": "ra",
+          "confidence": 0.6566
+        },
+        {
+          "text": "ow build leg t",
+          "confidence": 0.9326
+        },
+        {
+          "text": "through",
+          "confidence": 0.9641
+        },
+        {
+          "text": "—",
+          "confidence": 0.5504
+        },
+        {
+          "text": "—",
+          "confidence": 0.6616
+        },
+        {
+          "text": "<",
+          "confidence": 0.6631
+        }
+      ]
+    },
+    {
+      "seconds": 1.74,
+      "frame": "01-0001.74s.jpg",
+      "lines": [
+        {
+          "text": "jat",
+          "confidence": 0.7372
+        },
+        {
+          "text": "le",
+          "confidence": 0.8069
+        },
+        {
+          "text": "carry",
+          "confidence": 0.9611
+        },
+        {
+          "text": "gh li",
+          "confidence": 0.8181
+        },
+        {
+          "text": "ON",
+          "confidence": 0.7721
+        },
+        {
+          "text": "=",
+          "confidence": 0.7001
+        },
+        {
+          "text": "|",
+          "confidence": 0.6811
+        },
+        {
+          "text": "‘",
+          "confidence": 0.5877
+        }
+      ]
+    },
+    {
+      "seconds": 3.47,
+      "frame": "02-0003.47s.jpg",
+      "lines": [
+        {
+          "text": "ey",
+          "confidence": 0.5838
+        },
+        {
+          "text": "te",
+          "confidence": 0.7357
+        },
+        {
+          "text": "SIC",
+          "confidence": 0.6751
+        },
+        {
+          "text": "AMO",
+          "confidence": 0.6
+        },
+        {
+          "text": "i",
+          "confidence": 0.788
+        },
+        {
+          "text": "myn",
+          "confidence": 0.5586
+        },
+        {
+          "text": "a:",
+          "confidence": 0.5793
+        },
+        {
+          "text": "a)",
+          "confidence": 0.7938
+        }
+      ]
+    },
+    {
+      "seconds": 5.21,
+      "frame": "03-0005.21s.jpg",
+      "lines": [
+        {
+          "text": "OH Lun",
+          "confidence": 0.9689
+        },
+        {
+          "text": "ges",
+          "confidence": 0.9677
+        },
+        {
+          "text": "\\",
+          "confidence": 0.7706
+        },
+        {
+          "text": "Te",
+          "confidence": 0.8754
+        }
+      ]
+    },
+    {
+      "seconds": 6.94,
+      "frame": "04-0006.94s.jpg",
+      "lines": [
+        {
+          "text": "unges (L)",
+          "confidence": 0.92
+        },
+        {
+          "text": "Mo",
+          "confidence": 0.5812
+        }
+      ]
+    },
+    {
+      "seconds": 8.68,
+      "frame": "05-0008.68s.jpg",
+      "lines": [
+        {
+          "text": "OH Lun",
+          "confidence": 0.764
+        },
+        {
+          "text": "(R)",
+          "confidence": 0.9295
+        },
+        {
+          "text": "Te",
+          "confidence": 0.6333
+        },
+        {
+          "text": "|",
+          "confidence": 0.6031
+        },
+        {
+          "text": "tu, | WA",
+          "confidence": 0.7456
+        }
+      ]
+    },
+    {
+      "seconds": 10.41,
+      "frame": "06-0010.41s.jpg",
+      "lines": [
+        {
+          "text": "OH Lu",
+          "confidence": 0.943
+        },
+        {
+          "text": "(R)",
+          "confidence": 0.9287
+        },
+        {
+          "text": "Te",
+          "confidence": 0.801
+        },
+        {
+          "text": "ry",
+          "confidence": 0.5544
+        },
+        {
+          "text": "*#",
+          "confidence": 0.7538
+        },
+        {
+          "text": "4",
+          "confidence": 0.7019
+        }
+      ]
+    },
+    {
+      "seconds": 12.15,
+      "frame": "07-0012.15s.jpg",
+      "lines": [
+        {
+          "text": "OH Lu",
+          "confidence": 0.9623
+        },
+        {
+          "text": "s (R)",
+          "confidence": 0.917
+        },
+        {
+          "text": "M19",
+          "confidence": 0.5975
+        },
+        {
+          "text": "a",
+          "confidence": 0.6444
+        },
+        {
+          "text": "—",
+          "confidence": 0.6551
+        }
+      ]
+    }
+  ]
+}

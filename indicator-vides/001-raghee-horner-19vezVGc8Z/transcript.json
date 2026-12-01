@@ -1,0 +1,101 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T12:57:53.351610+00:00",
+  "language": "en",
+  "language_probability": 0.9998364448547363,
+  "duration": 54.1013125,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.16,
+      "text": "How do you find stocks before the market makes explosive moves?",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 4.16,
+      "end": 9.2,
+      "text": "Here's a five-step process I use to narrow down which stocks are worth watching.",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 9.2,
+      "end": 14.48,
+      "text": "First, find the strongest sectors, then look for stocks outperforming within them,",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 14.48,
+      "end": 18.64,
+      "text": "then build a watch list of liquid stocks within a volume and price movement.",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 18.64,
+      "end": 23.04,
+      "text": "Next, look for stocks making higher highs and trading near key levels.",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 23.04,
+      "end": 28.32,
+      "text": "This could be new monthly highs, new yearly highs, or some sort of breakout.",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 28.32,
+      "end": 32.92,
+      "text": "And that often times is where retail participation starts to get higher.",
+      "avg_logprob": -0.166,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 32.92,
+      "end": 35.52,
+      "text": "After that, wait for volatility to tighten.",
+      "avg_logprob": -0.166,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 35.52,
+      "end": 37.22,
+      "text": "Don't chase those highs.",
+      "avg_logprob": -0.166,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 37.22,
+      "end": 41.22,
+      "text": "Wait for price to pull back or consolidate instead of chasing.",
+      "avg_logprob": -0.166,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 41.22,
+      "end": 47.22,
+      "text": "Finally, define your entry, stop, target, and position size before you enter any trade.",
+      "avg_logprob": -0.166,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 47.22,
+      "end": 48.82,
+      "text": "Always risk management first.",
+      "avg_logprob": -0.166,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 48.82,
+      "end": 54.12,
+      "text": "Follow for more strategies and how to find stronger stocks and sectors to plan better trades.",
+      "avg_logprob": -0.166,
+      "no_speech_prob": 0.002
+    }
+  ]
+}

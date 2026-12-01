@@ -1,0 +1,221 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "fm 2m 3m 5m 10m",
+          "confidence": 0.8574
+        },
+        {
+          "text": "British Pound / U.S. Dollar - 4h - Capital.com",
+          "confidence": 0.8588
+        },
+        {
+          "text": "|",
+          "confidence": 0.6567
+        },
+        {
+          "text": "sesions",
+          "confidence": 0.7391
+        },
+        {
+          "text": "‘",
+          "confidence": 0.7519
+        },
+        {
+          "text": "|",
+          "confidence": 0.9636
+        }
+      ]
+    },
+    {
+      "seconds": 4.47,
+      "frame": "01-0004.47s.jpg",
+      "lines": [
+        {
+          "text": "Don",
+          "confidence": 0.9612
+        },
+        {
+          "text": "ut",
+          "confidence": 0.9565
+        },
+        {
+          "text": "this,tool",
+          "confidence": 0.6035
+        },
+        {
+          "text": "~",
+          "confidence": 0.7007
+        },
+        {
+          "text": "=",
+          "confidence": 0.8748
+        },
+        {
+          "text": "\\-",
+          "confidence": 0.8032
+        },
+        {
+          "text": "—",
+          "confidence": 0.7997
+        },
+        {
+          "text": "=",
+          "confidence": 0.865
+        },
+        {
+          "text": "— =",
+          "confidence": 0.7911
+        },
+        {
+          "text": "Sea",
+          "confidence": 0.5548
+        },
+        {
+          "text": "—",
+          "confidence": 0.6087
+        }
+      ]
+    },
+    {
+      "seconds": 8.94,
+      "frame": "02-0008.94s.jpg",
+      "lines": [
+        {
+          "text": "i strategies",
+          "confidence": 0.8589
+        },
+        {
+          "text": "We 1.4",
+          "confidence": 0.7529
+        },
+        {
+          "text": "lows 12",
+          "confidence": 0.7215
+        },
+        {
+          "text": "DAA",
+          "confidence": 0.6287
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6055
+        },
+        {
+          "text": "Set the ‘First time for",
+          "confidence": 0.9381
+        }
+      ]
+    },
+    {
+      "seconds": 13.41,
+      "frame": "03-0013.41s.jpg",
+      "lines": [
+        {
+          "text": "miss outthisitool",
+          "confidence": 0.7349
+        },
+        {
+          "text": "\\",
+          "confidence": 0.8848
+        },
+        {
+          "text": "3 4",
+          "confidence": 0.8671
+        },
+        {
+          "text": "Select bar ~ |",
+          "confidence": 0.7197
+        }
+      ]
+    },
+    {
+      "seconds": 17.88,
+      "frame": "04-0017.88s.jpg",
+      "lines": [
+        {
+          "text": "Don't",
+          "confidence": 0.7382
+        },
+        {
+          "text": "|",
+          "confidence": 0.9594
+        },
+        {
+          "text": "Candle inside the order block",
+          "confidence": 0.9561
+        },
+        {
+          "text": "—",
+          "confidence": 0.6066
+        },
+        {
+          "text": "—",
+          "confidence": 0.5845
+        },
+        {
+          "text": "|",
+          "confidence": 0.9492
+        }
+      ]
+    },
+    {
+      "seconds": 22.35,
+      "frame": "05-0022.35s.jpg",
+      "lines": [
+        {
+          "text": "My",
+          "confidence": 0.6001
+        },
+        {
+          "text": "\\",
+          "confidence": 0.7261
+        }
+      ]
+    },
+    {
+      "seconds": 26.81,
+      "frame": "06-0026.81s.jpg",
+      "lines": [
+        {
+          "text": "Don’t out this tool",
+          "confidence": 0.8638
+        },
+        {
+          "text": ">",
+          "confidence": 0.6238
+        }
+      ]
+    },
+    {
+      "seconds": 31.28,
+      "frame": "07-0031.28s.jpg",
+      "lines": [
+        {
+          "text": "Comment MONEY",
+          "confidence": 0.9635
+        },
+        {
+          "text": "to receive the link",
+          "confidence": 0.9533
+        },
+        {
+          "text": "| Dl",
+          "confidence": 0.8255
+        },
+        {
+          "text": "——",
+          "confidence": 0.6744
+        },
+        {
+          "text": "=",
+          "confidence": 0.719
+        }
+      ]
+    }
+  ]
+}

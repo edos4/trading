@@ -1,0 +1,213 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:07:48.438459+00:00",
+  "language": "en",
+  "language_probability": 0.9954683780670166,
+  "duration": 93.92325,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.92,
+      "text": "Would you buy or sell?",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.298
+    },
+    {
+      "start": 1.92,
+      "end": 4.48,
+      "text": "This is for the liquidity sweep traders.",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.298
+    },
+    {
+      "start": 4.48,
+      "end": 12.48,
+      "text": "You have five seconds to decide, but you can pause.",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.298
+    },
+    {
+      "start": 12.48,
+      "end": 14.68,
+      "text": "All right, your time is up.",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.298
+    },
+    {
+      "start": 14.68,
+      "end": 17.24,
+      "text": "Let's analyze this trade in a simple way,",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.298
+    },
+    {
+      "start": 17.24,
+      "end": 19.72,
+      "text": "like a professional and profitable trader.",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.298
+    },
+    {
+      "start": 19.72,
+      "end": 23.16,
+      "text": "First, we will notice that this market was in a downtrend",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.298
+    },
+    {
+      "start": 23.16,
+      "end": 26.64,
+      "text": "as prices made lower lows and lower highs.",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.298
+    },
+    {
+      "start": 26.64,
+      "end": 29.24,
+      "text": "Next, we will notice that the price made a rejection",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.298
+    },
+    {
+      "start": 29.24,
+      "end": 31.96,
+      "text": "candle wick at the markdown of that range,",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.298
+    },
+    {
+      "start": 31.96,
+      "end": 35.84,
+      "text": "which typically signifies a liquidity sweep and a reversal.",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.094
+    },
+    {
+      "start": 35.84,
+      "end": 39.06,
+      "text": "Price then moved to the upside, broke structures,",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.094
+    },
+    {
+      "start": 39.06,
+      "end": 41.26,
+      "text": "and got rejected at this order block",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.094
+    },
+    {
+      "start": 41.26,
+      "end": 43.34,
+      "text": "with another long candle wick,",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.094
+    },
+    {
+      "start": 43.34,
+      "end": 46.46,
+      "text": "which shows that sellers have stepped into this market.",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.094
+    },
+    {
+      "start": 46.46,
+      "end": 48.7,
+      "text": "This will be our first sell signal.",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.094
+    },
+    {
+      "start": 48.7,
+      "end": 51.42,
+      "text": "We will place our order within the wick of this candle",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.094
+    },
+    {
+      "start": 51.42,
+      "end": 54.54,
+      "text": "and set the order stop loss just above the order block",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.094
+    },
+    {
+      "start": 54.54,
+      "end": 57.98,
+      "text": "and target a one to three risk to reward.",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.094
+    },
+    {
+      "start": 57.98,
+      "end": 61.38,
+      "text": "Our trade picked and we hit the take profit.",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.094
+    },
+    {
+      "start": 61.38,
+      "end": 65.94,
+      "text": "After hitting the TP, the price moved into our liquidity sweep zone, which leaves us",
+      "avg_logprob": -0.169,
+      "no_speech_prob": 0.306
+    },
+    {
+      "start": 65.94,
+      "end": 67.66,
+      "text": "with a buy opportunity.",
+      "avg_logprob": -0.169,
+      "no_speech_prob": 0.306
+    },
+    {
+      "start": 67.66,
+      "end": 72.78,
+      "text": "We will place our entry immediately, stop loss just below the liquidity zone, and TP",
+      "avg_logprob": -0.169,
+      "no_speech_prob": 0.306
+    },
+    {
+      "start": 72.78,
+      "end": 76.58,
+      "text": "at our last high for a 1-3 risk-to-reward ratio.",
+      "avg_logprob": -0.169,
+      "no_speech_prob": 0.306
+    },
+    {
+      "start": 76.58,
+      "end": 80.98,
+      "text": "Remember, if you're not following us, you might not see us again.",
+      "avg_logprob": -0.169,
+      "no_speech_prob": 0.306
+    },
+    {
+      "start": 80.98,
+      "end": 86.18,
+      "text": "Follow, like, comment, and don't forget to follow our free signal channel on Telegram,",
+      "avg_logprob": -0.169,
+      "no_speech_prob": 0.306
+    },
+    {
+      "start": 86.18,
+      "end": 89.9,
+      "text": "Link in bio, and as you can see, trade picked,",
+      "avg_logprob": -0.279,
+      "no_speech_prob": 0.265
+    },
+    {
+      "start": 89.9,
+      "end": 91.78,
+      "text": "and we hit the take profit.",
+      "avg_logprob": -0.279,
+      "no_speech_prob": 0.265
+    },
+    {
+      "start": 91.78,
+      "end": 93.78,
+      "text": "Like and subscribe.",
+      "avg_logprob": -0.279,
+      "no_speech_prob": 0.265
+    }
+  ]
+}

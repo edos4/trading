@@ -1,0 +1,45 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:32:56.418161+00:00",
+  "language": "en",
+  "language_probability": 0.998816728591919,
+  "duration": 22.151875,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.76,
+      "text": "If you're using TradingView, you have to add this to your favorites.",
+      "avg_logprob": -0.173,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 3.76,
+      "end": 6.84,
+      "text": "First thing you're going to want to do is click the Indicators tab.",
+      "avg_logprob": -0.173,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 6.84,
+      "end": 10.28,
+      "text": "Type in any oscillator, and it's this one right here by TTF.",
+      "avg_logprob": -0.173,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 10.28,
+      "end": 15.6,
+      "text": "This will give you every oscillator you could possibly imagine, all in one indicator.",
+      "avg_logprob": -0.173,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 15.6,
+      "end": 22.08,
+      "text": "And if you want to see the other indicators we have, just click on the trade floor and you will be blown away.",
+      "avg_logprob": -0.173,
+      "no_speech_prob": 0.02
+    }
+  ]
+}

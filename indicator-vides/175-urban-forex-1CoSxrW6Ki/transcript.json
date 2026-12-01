@@ -1,0 +1,143 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:22:49.455081+00:00",
+  "language": "en",
+  "language_probability": 0.9989022016525269,
+  "duration": 115.2853125,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.4,
+      "text": "Once this happens, do we buy the dip? Should I buy it at support? Should I buy it at the next support?",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.026
+    },
+    {
+      "start": 6.4,
+      "end": 11.84,
+      "text": "No, that one also goes down and kills me. You can do all kinds of stuff, but it feels dangerous.",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.026
+    },
+    {
+      "start": 11.84,
+      "end": 16.48,
+      "text": "You ready for the answer? The answer is patience. Now why patience? Because I'm going to show you",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.026
+    },
+    {
+      "start": 16.48,
+      "end": 21.84,
+      "text": "a technique that you're going to feel. I see why he's saying patience. When this thing does a",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.026
+    },
+    {
+      "start": 21.84,
+      "end": 27.52,
+      "text": "sharp reversal and crashes, that happens is there's panic in the market. What you want",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.026
+    },
+    {
+      "start": 27.52,
+      "end": 35.52,
+      "text": "to do in this area is now wait for the first sucker to go first. What does that mean? Prices",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.537
+    },
+    {
+      "start": 35.52,
+      "end": 40.88,
+      "text": "dropped from here to here. It went up this much and it dropped lower and then it went up this much",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.537
+    },
+    {
+      "start": 40.88,
+      "end": 46.4,
+      "text": "but it didn't go higher. It's still lower than before. This what people are going to do is",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.537
+    },
+    {
+      "start": 46.4,
+      "end": 51.84,
+      "text": "they're going to start doing this thing. It's going down. Let it keep going down and then",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.537
+    },
+    {
+      "start": 51.84,
+      "end": 56.4,
+      "text": "you get your first higher low kicks in right there. People start looking at this and saying",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.537
+    },
+    {
+      "start": 56.4,
+      "end": 61.28,
+      "text": "flag pattern. Once you see this flag pattern and prices are starting to move upwards. How do they",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.157
+    },
+    {
+      "start": 61.28,
+      "end": 67.92,
+      "text": "know it's going upwards? It's breaking resistance. They're in all this time. You say I wait. I want",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.157
+    },
+    {
+      "start": 67.92,
+      "end": 74.4,
+      "text": "to see who goes first. That person when he goes first, where does he keep his stop loss here?",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.157
+    },
+    {
+      "start": 74.4,
+      "end": 79.6,
+      "text": "This is going to be their areas of stop loss. Some of the guys might even say I will put it",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.157
+    },
+    {
+      "start": 79.6,
+      "end": 87.68,
+      "text": "below the trap seller. Who's the last trap seller? It's here. SNR. Someone tried to sell there and",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.081
+    },
+    {
+      "start": 87.68,
+      "end": 94.88,
+      "text": "they got killed. So some people will put their stops just here. I want you to mark that price and",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.081
+    },
+    {
+      "start": 94.88,
+      "end": 103.2,
+      "text": "saying I only trade if I come back to that price. I will only get my hands to be free again if",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.081
+    },
+    {
+      "start": 103.2,
+      "end": 110.8,
+      "text": "that price touches. Every FOMO does not exist in your mind until that stage. You do not look at it",
+      "avg_logprob": -0.169,
+      "no_speech_prob": 0.023
+    },
+    {
+      "start": 110.8,
+      "end": 115.04,
+      "text": "and you're waiting. Now, the one key thing that you need is patience.",
+      "avg_logprob": -0.169,
+      "no_speech_prob": 0.023
+    }
+  ]
+}

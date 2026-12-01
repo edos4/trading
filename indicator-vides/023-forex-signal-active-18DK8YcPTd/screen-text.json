@@ -1,0 +1,137 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.9655
+        }
+      ]
+    },
+    {
+      "seconds": 3.0,
+      "frame": "01-0003.00s.jpg",
+      "lines": [
+        {
+          "text": "Se",
+          "confidence": 0.6131
+        }
+      ]
+    },
+    {
+      "seconds": 6.0,
+      "frame": "02-0006.00s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 8.99,
+      "frame": "03-0008.99s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 11.99,
+      "frame": "04-0011.99s.jpg",
+      "lines": [
+        {
+          "text": "Trading \"Three Valleys and the Riv",
+          "confidence": 0.8557
+        },
+        {
+          "text": "er” pattern presents two trading",
+          "confidence": 0.904
+        },
+        {
+          "text": "Setups. First trade: a close above the trend line signals a reversal.",
+          "confidence": 0.9302
+        },
+        {
+          "text": "Open a “long” trade one tick above the high of the breakout bar.",
+          "confidence": 0.893
+        },
+        {
+          "text": "Second trade: after completing 62% of the AB range, open a",
+          "confidence": 0.8983
+        },
+        {
+          "text": "trade at point",
+          "confidence": 0.9509
+        },
+        {
+          "text": "top: For the first trade, if prices close below the trend line,",
+          "confidence": 0.9576
+        },
+        {
+          "text": "For the second trade, if prices close the",
+          "confidence": 0.9509
+        },
+        {
+          "text": "he trade.",
+          "confidence": 0.923
+        },
+        {
+          "text": "arget: target settings for the above two trades. The",
+          "confidence": 0.9235
+        },
+        {
+          "text": "5 the “long” of the three valleys. For this trade",
+          "confidence": 0.8925
+        },
+        {
+          "text": "O18",
+          "confidence": 0.5908
+        },
+        {
+          "text": "62% to 78% of the AB range. The second",
+          "confidence": 0.9162
+        },
+        {
+          "text": "ange correction from point",
+          "confidence": 0.9389
+        },
+        {
+          "text": "alley",
+          "confidence": 0.8641
+        },
+        {
+          "text": "Break",
+          "confidence": 0.9591
+        },
+        {
+          "text": "Target",
+          "confidence": 0.9454
+        }
+      ]
+    },
+    {
+      "seconds": 14.99,
+      "frame": "05-0014.99s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 17.99,
+      "frame": "06-0017.99s.jpg",
+      "lines": [
+        {
+          "text": "‘STOP Loss",
+          "confidence": 0.7584
+        },
+        {
+          "text": "ENTRY SHORT",
+          "confidence": 0.7751
+        },
+        {
+          "text": "3 VALLEY",
+          "confidence": 0.6551
+        }
+      ]
+    },
+    {
+      "seconds": 20.98,
+      "frame": "07-0020.98s.jpg",
+      "lines": []
+    }
+  ]
+}

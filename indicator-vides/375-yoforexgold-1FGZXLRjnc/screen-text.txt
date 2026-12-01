@@ -1,0 +1,47 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+
+[3.68s frame 01-0003.68s.jpg]
+=
+=?
+
+[7.37s frame 02-0007.37s.jpg]
+14888 -0.00004 (-0.00%)
+{ )
+y
+trading
+fix range
+cog
+\
+
+[11.05s frame 03-0011.05s.jpg]
+wait for breakdown
+--
+|
+||
+il
+= =
+|
+
+[14.73s frame 04-0014.73s.jpg]
+>
+
+[18.42s frame 05-0018.42s.jpg]
+\
+=
+\
+
+[22.10s frame 06-0022.10s.jpg]
+=
+i
+full target
+
+[25.78s frame 07-0025.78s.jpg]
+—
+i
+|
+a
+FOREF GOLD
+full target
+Br

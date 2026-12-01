@@ -1,0 +1,402 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+\
+TRADING VIEW DOES
+w
+
+[5.38s frame 01-0005.38s.jpg]
+Getting Started
+@
+Install the hosted API skill and GitHub Strategy Creator; agent
+exact API operations and calculation guides,
+Alphainsider agent skills
+Use the hosted API skill for API Integrations and calculations, The Alpha
+skills repository provides the optional router and Strategy Creator for assistants that
+the | format,
+Install a skill
+Alphainsider
+Use as an optional entry point that routes an explicit requ
+the matching published specialist.
+e
+Routes API integrations and questions to
+strategy projects to alphaineider-etrategy-creator .
+Asks you to choose when a request matches more than one
+one.
+Loads API guidance from the documentation site and Strategy
+GitHub skill.
+e
+Installs a specialist persistently only when you ask It to,
+Choose this skill when you want help selecting the right Alphainsider specialist or
+explicit entry point,
+Install the optional Alphainsider router:
+px add \
+alphainedder
+Alphainsider API
+Use the
+to navigate and WebSecket operations,
+
+[10.76s frame 02-0010.76s.jpg]
+Agent Skills
+Open in
+v
+Install the hosted Alphalnsider API skill and G
+itHub Strategy Creator; agents can
+navigate exact Operations and calculatio
+iN guides,
+Alphalinsider agent skills
+Use the hosted API skill for API int
+and calculations. The
+Skills repository
+Alphainsider
+Provides the optional router and Stra’
+Creator for assistants that support
+the | skills) format.
+Install a skill
+Alphainsider
+Use alphainsider_as an optional entry point that routes an ex
+plicit request to
+the matching published specialist.
+It:
+Routes API integrations and questions to alphainsider-api ) and automated Paper-
+trading
+strategy projects to
+.
+Asks you to choose when a request matches more than one specialist or does
+one.
+Loads API guidance from the documentation site and Strateg
+y Creator from its
+skill.
+Installs a specialist persistently only when you ask it to.
+Choose this skill when you want help selecting the right Alphainsider
+Specialist or prefer one
+explicit entry point,
+the optional Alphainsider THEN YOU
+skille@letest add httpss//github, \
+elpheinsider
+Alphainsider API
+—
+Use the API skill to navigate REST and WebSecket operations,
+
+[16.14s frame 03-0016.14s.jpg]
+SK
+a
+TO BUILD TRADING
+
+[21.52s frame 04-0021.52s.jpg]
+N
+TOUCHING A LINE
+
+[26.90s frame 05-0026.90s.jpg]
+"Sider
+‘ns,
+ac;
+Use th
+lines
+Bots ,
+Se
+SO YOU GO
+Asks You
+b
+Ski
+ho
+Site ane
+Sk
+Wy Whe,
+
+[32.28s frame 06-0032.28s.jpg]
+x
+* |
+AP
+the
+Use the
+ap,
+a
+* Routes apy
+to
+* you
+ne,
+THE URL ap,
+the
+"Outer,
+apy
+
+[37.67s frame 07-0037.67s.jpg]
+(1232) |
+Sewn |
+Skillhelp me build a new
+ice cream
+Strategy for Broken
+tracks this tive,
+Trade MCD sentiment
+Worked >
+ale co
+This is a Grok Project with
+runs can reuse them. Plan
+rjc ed
+alive national “ice cream
+mebroken com/:
+Right now that
+broken” percent at
+“Broken™
+So this is ameme/
+is 14.65%, Soft-serve
+is a tiny slice of
+On that site also includes machines
+Sentiment bet on MCD
+that are just unavailable (
++ NOt a cash-flow
+(cleaning,
+API ourselves. We only
+Consume McBroken’s
+Feasible shape on paper,
+Stock strategy, NCD vs cash (
+optional hedge later)
+Code maps outage level or
+: Rebalance with allocation
+change in outage to a target weight
+targets
+: Grok Automation on weekdays near
+Public paper strategy when we
+the US open (or hourly inside regu
+Create it
+Need five calls from you so the rule is testable.
+What should a high broken rate mean?
+—more
+experience /
+B. Bullish — outage spikes
+/ meme
+flow, lean long
+pressure, so cut or sh.
+C. Mean-revert the change
+fade sharp jumps in
+the broken
+D. Two-sided regime
+— elevated and rising is risk-oft MCD
+%, follow persistent
+A —
+falling from a spike is a bounce
+MCD sentiment off
+direction, and itis the simplest rule to
+broken machines” in the usual joke-s
+Q2 - What is the book?
+A. cash only (long, fiat, or
+short)
+fong/short vs cash (can go net short)
+MCD hedged with GSR or market name o
+‘ve, not
+@ Recommended: — sentiment can be
+A, A hedge can weit until after
+0 first test,
+Negative; a paper book that can,
+[Ask anything
++
+AND LITERALLY
+
+[43.05s frame 08-0043.05s.jpg]
+alphainsider-strategy-creator
+McDonald's ice cream
+skillhelp me build a new trading strategy for Broken
+off it.
+tracks this live. Trade MCD sentiment
+Worked for 1m 53s >
+Alphainsider skills here are v1.0.0,
+keep going.
+Same as the latest published stable release, 60 we can
+This is & Grok Project with Automations available
+(none running yet). Files live in this
+Project folder;
+runs can reuse them. Plan is in plan,
+md
+Wdea: publishes a live national
+“Ice cream machine broken" percent at
+com/stats. json
+'s sales, so this is
+Right now that number is 14.65%. Soft-serve is slice of
+model. “Broken”
+sentiment bet on NCD , not a cash-flow
+On that site also includes machines that are
+just unavailable (cleaning, ete.)
+What we will not do: sc
+rape McDonald’s ordering API
+ourselves. We only consume McBroken’s
+Feasible shape on Alphainsider paper:
+. Stock strategy,
+MCD vs cash (optional hedge later)
+Code maps outage level or change in
+outage to a target weight
+Rebalance with allocation targets
+Grok Automation on weekdays near the US
+open (or hourly inside regular hours)
+Public paper strategy when we create it
+Need five calls from you so the rule is testable.
+What should a high broken rate mean?
+A. Bearish MCD — more outages = worse ex
+perience / joke-stock
+B. Bullish Mcp — outage
+Spikes = attention / meme flow, lea
+in long
+Pressure, so cut or short
+C. Mean-revert
+the change — fade sharp jumps in the bro!
+D. Two-sided
+regime — elevated and rising is risk-off MCD
+ken %, follow persistent trends
+falling from a spike is a bounce
+Recommended: A — matches “
+‘trade MCD sentiment off broken
+direction, and it is the simplest rul
+le to test.
+machines" in the usual joke-stock
+Q2 - What is the book?
+A. NCD cash only (long,
+8B. MCD vs
+cash (can go net short)
+flat, or underweight; no short)
+C, MCD
+market beta
+hedged with a QSR or market name or
+@ Recommended: B ~ sentiment
+expresses A, A hedge can walt
+Can be negative; a paper book that can
+hy
+Until after a first test.
+anything
++
+LOGIC FOR THE
+
+[48.43s frame 09-0048.43s.jpg]
+@ 1c tra
+x
+reel_p
+x
+x
+x
+Septer
+x
+@ (1232) x
+Openir
+x
+x
+AN
+4
+2
+Mai
+IN: -73.014%
+e
+er
+&
+Nar 09, 2026 - Now
+©
+Orde
+Sectors
+USD ALPHAINSIDER
+14, 2026
+Amount
+Purchase Price
+Current
+-89.954%
+$1
+$1
+DO
+-USD COINBASE
+Amount
+Purchase Price
+Current Price
+14.484%
+$0.08
+$0.08
+\
+USD COINBASE
+Amount
+Purchase Price
+Current Price
+10.069%
+$7.62
+$7.33
+D COINBASE
+Max 2x Leverage
+Amount
+Purchase Price
+New Order
+Open Orders
+
+[53.81s frame 10-0053.81s.jpg]
+Open;
+Alpha
+Alpha)
+2
+© Chate
+my:
+AF
+/\ @
+a Madakig2
+36.2280
+@
+e---
+/\
+/
+~
+=
+=
+=
+=
+=
+=
+=
+=
+=
+Aug 15, 2076 - Now
+Day
+Week
+©
+4.82%
+Month
+3.83%
+ear
+5 Year
+66.23%
+118%
+118%
+e
+a
+14
+/
+\
++, 2026
+ISS
+® Aug 15, 2026 Now
+Day
+2026
+Week
+Month
+Year
+5 Year
+“8.44%
+60.09%
+19.75%
+19.75%
+Col
+2
+
+[59.19s frame 11-0059.19s.jpg]
+Controls
+Performance
+ON
+Strategies
+New Allocations
+nas”
+Ve
+Mont
+9.98%
+8.98
+Yea
+
+[64.57s frame 12-0064.57s.jpg]
+\
+OVER EVERY/STEP
+
+[69.95s frame 13-0069.95s.jpg]
+y
+OVER
+Ah

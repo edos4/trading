@@ -1,0 +1,24 @@
+{
+  "index": 149,
+  "creator": "Trading Geek Strategy",
+  "url": "https://www.facebook.com/share/r/1DGdwMog5q/",
+  "group": "8:48 AM (13)",
+  "directory": "149-trading-geek-strategy-1DGdwMog5q",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:09:52.466362+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 10045099,
+    "sha256": "9a1d0dda5ddf2cca4af07b053f87837c98bb312662d30a26bf8983e240d1e9d1",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:09:58.277946+00:00"
+  },
+  "title": "145K views · 7.6K reactions | THE KEY TO BECOMING SUCCESSFUL AT TRADING | Trading Geek Strategy",
+  "video_id": "4574720199424901",
+  "duration": 18.785,
+  "resolved_url": "https://m.facebook.com/watch/?v=4574720199424901&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.276765+00:00",
+  "review_method": "manual interpretation of sampled original English subtitles, with machine-transcript uncertainty explicitly accounted for"
+}

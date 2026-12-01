@@ -1,0 +1,47 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+CAL,
+|
+Exp
+SS
+
+[3.89s frame 01-0003.89s.jpg]
+CAL EDGE
+CONFI
+ON
+Td
+|
+
+[7.78s frame 02-0007.78s.jpg]
+SVACT CAL,
+‘THAT
+
+[11.66s frame 03-0011.66s.jpg]
+CAL,
+eds
+
+[15.55s frame 04-0015.55s.jpg]
+TELL
+£4
+ed
+
+[19.44s frame 05-0019.44s.jpg]
+CAL, EDGE
+be |
+BEING
+WRONG
+£A
+>.
+
+[23.33s frame 06-0023.33s.jpg]
+CAL.
+a7
+AY,
+RICH
+
+[27.22s frame 07-0027.22s.jpg]
+CAL.
+GO
+BROKE
+£4

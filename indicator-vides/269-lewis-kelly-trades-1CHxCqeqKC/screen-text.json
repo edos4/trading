@@ -1,0 +1,201 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "stop trading",
+          "confidence": 0.9516
+        }
+      ]
+    },
+    {
+      "seconds": 3.37,
+      "frame": "01-0003.37s.jpg",
+      "lines": [
+        {
+          "text": "—",
+          "confidence": 0.6827
+        },
+        {
+          "text": "inside of a",
+          "confidence": 0.9638
+        },
+        {
+          "text": "price range",
+          "confidence": 0.9657
+        }
+      ]
+    },
+    {
+      "seconds": 6.73,
+      "frame": "02-0006.73s.jpg",
+      "lines": [
+        {
+          "text": "Cow",
+          "confidence": 0.7703
+        },
+        {
+          "text": "—",
+          "confidence": 0.7706
+        },
+        {
+          "text": "price dips toa",
+          "confidence": 0.9245
+        },
+        {
+          "text": "\\",
+          "confidence": 0.742
+        },
+        {
+          "text": "A",
+          "confidence": 0.5583
+        }
+      ]
+    },
+    {
+      "seconds": 10.1,
+      "frame": "03-0010.10s.jpg",
+      "lines": [
+        {
+          "text": "lo",
+          "confidence": 0.8277
+        },
+        {
+          "text": "—",
+          "confidence": 0.6519
+        },
+        {
+          "text": "Short",
+          "confidence": 0.9653
+        },
+        {
+          "text": "and you short",
+          "confidence": 0.9588
+        }
+      ]
+    },
+    {
+      "seconds": 13.47,
+      "frame": "04-0013.47s.jpg",
+      "lines": [
+        {
+          "text": "—",
+          "confidence": 0.579
+        },
+        {
+          "text": "wl “a,",
+          "confidence": 0.6885
+        },
+        {
+          "text": "a minor r dip",
+          "confidence": 0.8591
+        },
+        {
+          "text": "M",
+          "confidence": 0.5673
+        },
+        {
+          "text": "the rang)",
+          "confidence": 0.9595
+        },
+        {
+          "text": "Hi ;",
+          "confidence": 0.597
+        },
+        {
+          "text": "Real",
+          "confidence": 0.9671
+        },
+        {
+          "text": "not your real swing",
+          "confidence": 0.9672
+        },
+        {
+          "text": "J",
+          "confidence": 0.5642
+        }
+      ]
+    },
+    {
+      "seconds": 16.84,
+      "frame": "05-0016.84s.jpg",
+      "lines": [
+        {
+          "text": "You Shor”",
+          "confidence": 0.7436
+        },
+        {
+          "text": "\\",
+          "confidence": 0.8657
+        },
+        {
+          "text": "f",
+          "confidence": 0.5954
+        },
+        {
+          "text": "al",
+          "confidence": 0.6496
+        },
+        {
+          "text": "=",
+          "confidence": 0.9494
+        },
+        {
+          "text": "|",
+          "confidence": 0.7392
+        },
+        {
+          "text": "you just shorted",
+          "confidence": 0.9656
+        }
+      ]
+    },
+    {
+      "seconds": 20.2,
+      "frame": "06-0020.20s.jpg",
+      "lines": [
+        {
+          "text": "Swing high",
+          "confidence": 0.7093
+        },
+        {
+          "text": "Guing high i “a,",
+          "confidence": 0.6761
+        },
+        {
+          "text": "jh |",
+          "confidence": 0.7981
+        },
+        {
+          "text": "Swi",
+          "confidence": 0.7595
+        },
+        {
+          "text": "E xte",
+          "confidence": 0.8846
+        },
+        {
+          "text": "low",
+          "confidence": 0.9604
+        },
+        {
+          "text": "and ignore the rest",
+          "confidence": 0.9649
+        }
+      ]
+    },
+    {
+      "seconds": 23.57,
+      "frame": "07-0023.57s.jpg",
+      "lines": [
+        {
+          "text": "the trend",
+          "confidence": 0.9628
+        }
+      ]
+    }
+  ]
+}

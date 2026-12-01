@@ -1,0 +1,104 @@
+1
+00:00:00,000 --> 00:00:02,720
+If you're not using volume
+profile, your chart is missing
+
+2
+00:00:02,720 --> 00:00:05,840
+half the story. Candle show you
+where price went but not where
+
+3
+00:00:05,840 --> 00:00:08,800
+most of the trading happened.
+Normal volume bars show you
+
+4
+00:00:08,800 --> 00:00:12,560
+volume over time. Volume
+profile, however, ignores time.
+
+5
+00:00:12,560 --> 00:00:15,760
+Instead, it stacks each bar of
+volume at the price where it
+
+6
+00:00:15,760 --> 00:00:19,840
+traded so you see volume at
+each price. A tall bar means a
+
+7
+00:00:19,840 --> 00:00:23,200
+lot of trading happened at that
+price. The longest bar is the
+
+8
+00:00:23,200 --> 00:00:25,840
+point of control. The price
+where the most trading
+
+9
+00:00:25,840 --> 00:00:30,300
+happened. Around it, about 70%
+of the day's volume forms the
+
+10
+00:00:30,300 --> 00:00:33,580
+value area with the top called
+the value area high and the
+
+11
+00:00:33,580 --> 00:00:36,700
+bottom called the value area
+low. Here are two ways I trade
+
+12
+00:00:36,700 --> 00:00:40,940
+using volume profile. One, when
+price pushes outside value on
+
+13
+00:00:40,940 --> 00:00:45,260
+low volume, I anticipate for it
+to be rejected and for price to
+
+14
+00:00:45,260 --> 00:00:49,340
+drift back inside value toward
+POC. Two, when price stays
+
+15
+00:00:49,340 --> 00:00:53,020
+outside of value and volume
+builds, the market is accepting
+
+16
+00:00:53,020 --> 00:00:56,620
+the new price. So, I don't
+fight it and use that as new
+
+17
+00:00:56,620 --> 00:01:00,040
+levels. Volume profile can show
+you where Trading happened,
+
+18
+00:01:00,040 --> 00:01:03,480
+mark levels worth watching, and
+give you targets to plan
+
+19
+00:01:03,480 --> 00:01:06,440
+around. It can't predict
+direction, promise price
+
+20
+00:01:06,440 --> 00:01:09,880
+returns to value, or tell you
+exactly when to enter. It's
+
+21
+00:01:09,880 --> 00:01:14,600
+context, not a signal. Follow
+for part two.

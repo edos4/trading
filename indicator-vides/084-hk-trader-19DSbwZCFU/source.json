@@ -1,0 +1,24 @@
+{
+  "index": 84,
+  "creator": "HK Trader",
+  "url": "https://www.facebook.com/share/r/19DSbwZCFU/",
+  "group": "8:44 AM (14)",
+  "directory": "084-hk-trader-19DSbwZCFU",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:02:17.060151+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 548887,
+    "sha256": "a449206a0e92d9c8a076efe02a3436aca857b916b6408ab646591a77511edc3b",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:02:23.462178+00:00"
+  },
+  "title": "price action strategy",
+  "video_id": "2591992984594265",
+  "duration": 18.072,
+  "resolved_url": "https://m.facebook.com/watch/?v=2591992984594265&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.256777+00:00",
+  "review_method": "manual inspection of all eight chart samples and the explicit page-caption checklist; unrelated music transcription was excluded"
+}

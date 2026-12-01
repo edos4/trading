@@ -1,0 +1,1025 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:19:31.848428+00:00",
+  "language": "en",
+  "language_probability": 0.9992241859436035,
+  "duration": 424.3925,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.44,
+      "text": "Right here is a bullish trend. Most indicators would tell you to buy. But when I checked this",
+      "avg_logprob": -0.08,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 5.44,
+      "end": 10.16,
+      "text": "powerful trading tool I'm about to show you, it showed something completely different. The",
+      "avg_logprob": -0.08,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 10.16,
+      "end": 15.12,
+      "text": "buying pressure was weak, barely 12%. A few candles later, the price dropped,",
+      "avg_logprob": -0.08,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 15.12,
+      "end": 19.84,
+      "text": "stopping you out if you had taken the trade. Now look at this setup. Same bullish trend,",
+      "avg_logprob": -0.08,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 19.84,
+      "end": 24.8,
+      "text": "but this time the tool showed 65% buying pressure. If you took this trade, you'd",
+      "avg_logprob": -0.08,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 24.8,
+      "end": 29.36,
+      "text": "have caught a clean move up with almost no pullback. So what's this powerful tool that",
+      "avg_logprob": -0.08,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 29.36,
+      "end": 34.32,
+      "text": "made the difference. It's called the volumatic indicator and in this video I'll show you exactly",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.09
+    },
+    {
+      "start": 34.32,
+      "end": 40.0,
+      "text": "how it works. Let's get into it. First, head over to trading view and type in volumatic variable",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.09
+    },
+    {
+      "start": 40.0,
+      "end": 46.48,
+      "text": "index. Make sure you select the one by big beluga. I'm using the 15 minute time frame on GBPJPY,",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.09
+    },
+    {
+      "start": 46.48,
+      "end": 50.96,
+      "text": "but don't worry this works on any market, any time frame. Now this isn't your regular",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.09
+    },
+    {
+      "start": 50.96,
+      "end": 55.76,
+      "text": "trend indicator as most of them just show you the trend. This one shows you the actual",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.09
+    },
+    {
+      "start": 55.76,
+      "end": 58.68,
+      "text": "buying and selling pressure behind every move.",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.047
+    },
+    {
+      "start": 58.68,
+      "end": 61.6,
+      "text": "Let me show you what makes this indicator so special.",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.047
+    },
+    {
+      "start": 61.6,
+      "end": 66.4,
+      "text": "You've got the video line forming a trend cloud, green for bullish, red for bearish.",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.047
+    },
+    {
+      "start": 66.4,
+      "end": 67.84,
+      "text": "Pretty standard stuff, right?",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.047
+    },
+    {
+      "start": 67.84,
+      "end": 69.4,
+      "text": "But here's where it gets interesting.",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.047
+    },
+    {
+      "start": 69.4,
+      "end": 71.48,
+      "text": "See this volume table right here?",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.047
+    },
+    {
+      "start": 71.48,
+      "end": 73.72,
+      "text": "This is where the real magic happens.",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.047
+    },
+    {
+      "start": 73.72,
+      "end": 79.2,
+      "text": "The buy volume for all the bullish candles was 65,000, while the sell volume for",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.047
+    },
+    {
+      "start": 79.2,
+      "end": 82.28,
+      "text": "all the bearish candles was 49,000.",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.047
+    },
+    {
+      "start": 82.28,
+      "end": 86.6,
+      "text": "Now if you take the difference between the buy volume and the sell volume expressed as",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 86.6,
+      "end": 90.16,
+      "text": "a percentage, you'll get something we call the delta volume.",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 90.16,
+      "end": 95.52,
+      "text": "So the delta volume for this particular bullish trend was 27.9%.",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 95.52,
+      "end": 98.9,
+      "text": "This number tells you exactly how strong the trend is.",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 98.9,
+      "end": 103.84,
+      "text": "When delta volume goes above 30%, it's an indicator you've got a strong trend.",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 103.84,
+      "end": 105.08,
+      "text": "Above 50%?",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 105.08,
+      "end": 106.08,
+      "text": "Even better.",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 106.08,
+      "end": 108.86,
+      "text": "But when it drops below 10%, that's your warning sign.",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 108.86,
+      "end": 111.04,
+      "text": "A sign that the trend's getting weak.",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 111.04,
+      "end": 114.08,
+      "text": "Now finding entries like this is a great start.",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.03
+    },
+    {
+      "start": 114.08,
+      "end": 120.24,
+      "text": "But if you want to become a top 1% trader, you need top 1% trading tools.",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.03
+    },
+    {
+      "start": 120.24,
+      "end": 125.52,
+      "text": "Tools that not only avoid bad trades during sideways markets, but also catch the next",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.03
+    },
+    {
+      "start": 125.52,
+      "end": 126.92,
+      "text": "big move early.",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.03
+    },
+    {
+      "start": 126.92,
+      "end": 130.04,
+      "text": "The good news, we built a tool that does exactly that.",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.03
+    },
+    {
+      "start": 130.04,
+      "end": 131.04,
+      "text": "And the best part?",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.03
+    },
+    {
+      "start": 131.04,
+      "end": 132.2,
+      "text": "It's completely free.",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.03
+    },
+    {
+      "start": 132.2,
+      "end": 135.6,
+      "text": "You can claim it now by clicking the top link in the description.",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.03
+    },
+    {
+      "start": 135.6,
+      "end": 140.36,
+      "text": "So before we get to the actual trading strategy, let's nail in your settings perfectly.",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.03
+    },
+    {
+      "start": 140.36,
+      "end": 142.6,
+      "text": "Because this is where most traders get it wrong.",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 142.6,
+      "end": 147.48,
+      "text": "The video line is critical, as it controls how sensitive your indicator is.",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 147.48,
+      "end": 151.0,
+      "text": "Set it too short, you'll get lots of signals, but tons of noise.",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 151.0,
+      "end": 154.88,
+      "text": "Too long, and you'll get cleaner signals, but you'll be late to every move.",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 154.88,
+      "end": 158.96,
+      "text": "And after testing every possible setting, here's what works best.",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 158.96,
+      "end": 162.1,
+      "text": "Find the middle ground, not too quick, and not too slow.",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 162.1,
+      "end": 163.72,
+      "text": "Think of it like tuning a radio.",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 163.72,
+      "end": 165.84,
+      "text": "You want clear signal, no static.",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 165.84,
+      "end": 170.86,
+      "text": "Now, there are three ways to use this tool, and each one's better than the last.",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.102
+    },
+    {
+      "start": 170.86,
+      "end": 173.38,
+      "text": "First is the basic trend identification.",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.102
+    },
+    {
+      "start": 173.38,
+      "end": 176.5,
+      "text": "Green cloud means bullish, red means bearish.",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.102
+    },
+    {
+      "start": 176.5,
+      "end": 177.5,
+      "text": "Simple enough, right?",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.102
+    },
+    {
+      "start": 177.5,
+      "end": 181.14,
+      "text": "So when the trend shifts, the cloud changes color instantly.",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.102
+    },
+    {
+      "start": 181.14,
+      "end": 183.82,
+      "text": "No lag or waiting for confirmations.",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.102
+    },
+    {
+      "start": 183.82,
+      "end": 188.78,
+      "text": "Now when price starts moving up, you'll see that green cloud form before most other",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.102
+    },
+    {
+      "start": 188.78,
+      "end": 191.82,
+      "text": "indicators even register the change.",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.102
+    },
+    {
+      "start": 191.82,
+      "end": 194.1,
+      "text": "Same thing when the market turns bearish.",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.102
+    },
+    {
+      "start": 194.1,
+      "end": 196.78,
+      "text": "cloud appears right at the turning point.",
+      "avg_logprob": -0.152,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 196.78,
+      "end": 200.46,
+      "text": "But don't click away yet, because this is just the beginning.",
+      "avg_logprob": -0.152,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 200.46,
+      "end": 202.7,
+      "text": "Second, we've got trend strength.",
+      "avg_logprob": -0.152,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 202.7,
+      "end": 204.98,
+      "text": "Remember that delta volume we talked about?",
+      "avg_logprob": -0.152,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 204.98,
+      "end": 206.88,
+      "text": "This is where it really shines.",
+      "avg_logprob": -0.152,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 206.88,
+      "end": 211.22,
+      "text": "When you see it climb above 30%, that's your green light for longs.",
+      "avg_logprob": -0.152,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 211.22,
+      "end": 217.34,
+      "text": "For shorts, you want to see it drop below minus 30%, simple but really powerful.",
+      "avg_logprob": -0.152,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 217.34,
+      "end": 220.14,
+      "text": "Anything less and you're just gambling with your money.",
+      "avg_logprob": -0.152,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 220.14,
+      "end": 221.5,
+      "text": "Let me show you what I mean.",
+      "avg_logprob": -0.152,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 221.5,
+      "end": 222.78,
+      "text": "Look at this trend here.",
+      "avg_logprob": -0.152,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 222.78,
+      "end": 228.62,
+      "text": "volumes at 65%. See how the price barely pulls back? That's what a strong trend looks like.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 228.62,
+      "end": 233.58,
+      "text": "Now look at this one, only 20% Delta and price keeps swinging back and forth,",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 233.58,
+      "end": 239.5,
+      "text": "stopping out traders left and right. That's why you wait for at least 30%. It keeps you in the",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 239.5,
+      "end": 245.18,
+      "text": "strongest moves only. But the third use is the game changer, the ranging market detection.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 245.18,
+      "end": 251.02,
+      "text": "When that Delta volume drops below 10%, even if your cloud shows trend, stay out.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 251.02,
+      "end": 254.7,
+      "text": "This one rule alone will save you from losing trades",
+      "avg_logprob": -0.079,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 254.7,
+      "end": 256.06,
+      "text": "more than you can imagine.",
+      "avg_logprob": -0.079,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 256.06,
+      "end": 257.42,
+      "text": "Think about this for a second.",
+      "avg_logprob": -0.079,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 257.42,
+      "end": 260.94,
+      "text": "Even when you see a perfect green cloud and price moving up,",
+      "avg_logprob": -0.079,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 260.94,
+      "end": 263.38,
+      "text": "if that Delta volume's showing 8%,",
+      "avg_logprob": -0.079,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 263.38,
+      "end": 264.98,
+      "text": "the market's telling you something.",
+      "avg_logprob": -0.079,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 264.98,
+      "end": 267.9,
+      "text": "It's saying there's not enough power behind this move.",
+      "avg_logprob": -0.079,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 267.9,
+      "end": 269.94,
+      "text": "I've tested this hundreds of times.",
+      "avg_logprob": -0.079,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 269.94,
+      "end": 272.34,
+      "text": "Almost every fake breakout I've seen",
+      "avg_logprob": -0.079,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 272.34,
+      "end": 274.58,
+      "text": "had Delta volume below 10%.",
+      "avg_logprob": -0.079,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 274.58,
+      "end": 276.46,
+      "text": "This isn't just another indicator.",
+      "avg_logprob": -0.079,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 276.46,
+      "end": 279.3,
+      "text": "It's like having X-ray vision into market strength.",
+      "avg_logprob": -0.079,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 279.3,
+      "end": 282.2,
+      "text": "But most traders fail to understand this.",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 282.2,
+      "end": 284.66,
+      "text": "The volumatic video needs different settings",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 284.66,
+      "end": 285.82,
+      "text": "for different markets.",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 285.82,
+      "end": 288.3,
+      "text": "For forex pairs, especially majors,",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 288.3,
+      "end": 290.74,
+      "text": "you want to set your video length to 20",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 290.74,
+      "end": 293.74,
+      "text": "and keep delta volume threshold at 30%.",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 293.74,
+      "end": 296.62,
+      "text": "This filters out the noise from bank manipulation",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 296.62,
+      "end": 299.14,
+      "text": "and catches real institutional moves.",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 299.14,
+      "end": 301.26,
+      "text": "Most forex pairs are choppy.",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 301.26,
+      "end": 303.34,
+      "text": "So you need these conservative settings",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 303.34,
+      "end": 304.94,
+      "text": "to avoid false signals.",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 304.94,
+      "end": 305.98,
+      "text": "For gold trading,",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 305.98,
+      "end": 307.58,
+      "text": "you'll need something a little different.",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 307.58,
+      "end": 310.02,
+      "text": "You want to drop your video length to 15",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 310.02,
+      "end": 312.94,
+      "text": "and watch for Delta volume above 40%.",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 312.94,
+      "end": 314.86,
+      "text": "Gold moves fast when it moves,",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 314.86,
+      "end": 317.34,
+      "text": "but it also has long periods of chop.",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 317.34,
+      "end": 319.86,
+      "text": "These settings catch the explosive moves",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 319.86,
+      "end": 322.3,
+      "text": "while keeping you out of the ranging periods.",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 322.3,
+      "end": 324.66,
+      "text": "And for crypto, this is where it gets interesting.",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 324.66,
+      "end": 326.94,
+      "text": "You'll want video length at just 10",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 326.94,
+      "end": 330.06,
+      "text": "and delta volume threshold at 25%.",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 330.06,
+      "end": 332.02,
+      "text": "Crypto moves are explosive.",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 332.02,
+      "end": 334.34,
+      "text": "You need faster settings to catch them early.",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 334.34,
+      "end": 336.54,
+      "text": "Plus, lower delta volume threshold",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 336.54,
+      "end": 339.26,
+      "text": "because crypto can reverse hard and fast.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.069
+    },
+    {
+      "start": 339.26,
+      "end": 340.74,
+      "text": "Why these specific settings?",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.069
+    },
+    {
+      "start": 340.74,
+      "end": 343.54,
+      "text": "Simple, each market has its own personality.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.069
+    },
+    {
+      "start": 343.54,
+      "end": 345.22,
+      "text": "Forex needs more filtering",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.069
+    },
+    {
+      "start": 345.22,
+      "end": 347.34,
+      "text": "because of the institutional games.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.069
+    },
+    {
+      "start": 347.34,
+      "end": 350.18,
+      "text": "Gold needs balanced settings for its explosive,",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.069
+    },
+    {
+      "start": 350.18,
+      "end": 351.46,
+      "text": "yet choppy nature.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.069
+    },
+    {
+      "start": 351.46,
+      "end": 354.62,
+      "text": "And crypto, those volatile moves mean you need to be quick,",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.069
+    },
+    {
+      "start": 354.62,
+      "end": 356.18,
+      "text": "both in and out.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.069
+    },
+    {
+      "start": 356.18,
+      "end": 359.14,
+      "text": "Now, let me give you the exact template I use.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.069
+    },
+    {
+      "start": 359.14,
+      "end": 361.98,
+      "text": "Print this out, stick it on your monitor if you have to.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.069
+    },
+    {
+      "start": 361.98,
+      "end": 364.82,
+      "text": "For long trades, first, wait for that green cloud,",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.069
+    },
+    {
+      "start": 364.82,
+      "end": 365.82,
+      "text": "but don't enter yet.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.069
+    },
+    {
+      "start": 365.82,
+      "end": 367.1,
+      "text": "Check your delta volume.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.147
+    },
+    {
+      "start": 367.1,
+      "end": 370.1,
+      "text": "It needs to be above 30%, no exceptions.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.147
+    },
+    {
+      "start": 370.1,
+      "end": 373.02,
+      "text": "Next, wait for price to pull back and test the cloud.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.147
+    },
+    {
+      "start": 373.02,
+      "end": 374.3,
+      "text": "That's your entry trigger.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.147
+    },
+    {
+      "start": 374.3,
+      "end": 376.58,
+      "text": "Stop loss goes under the recent low.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.147
+    },
+    {
+      "start": 376.58,
+      "end": 383.73,
+      "text": "Target twice your risk.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.147
+    },
+    {
+      "start": 383.73,
+      "end": 386.25,
+      "text": "For shorts, just flip everything around.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.147
+    },
+    {
+      "start": 386.25,
+      "end": 387.57,
+      "text": "Wait for the red cloud.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.147
+    },
+    {
+      "start": 387.57,
+      "end": 388.83,
+      "text": "Check your delta volume",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.147
+    },
+    {
+      "start": 388.83,
+      "end": 391.65,
+      "text": "and make sure it's below minus 30%.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.147
+    },
+    {
+      "start": 391.65,
+      "end": 394.21,
+      "text": "Then let price bounce to test the cloud.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.147
+    },
+    {
+      "start": 394.21,
+      "end": 396.57,
+      "text": "Same risk management rules apply.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.147
+    },
+    {
+      "start": 396.57,
+      "end": 398.45,
+      "text": "But here's the most important rule.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.147
+    },
+    {
+      "start": 398.45,
+      "end": 400.45,
+      "text": "I don't care what color your cloud is.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.147
+    },
+    {
+      "start": 400.45,
+      "end": 404.25,
+      "text": "If Delta volumes below 10%, don't even think about trading.",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 404.25,
+      "end": 407.81,
+      "text": "The markets ranging and ranging markets eat traders alive.",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 407.81,
+      "end": 409.09,
+      "text": "Because at the end of the day,",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 409.09,
+      "end": 411.17,
+      "text": "it's not just about spotting trends.",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 411.17,
+      "end": 412.81,
+      "text": "Anyone can spot a trend.",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 412.81,
+      "end": 415.09,
+      "text": "It's about knowing which trends to trade",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 415.09,
+      "end": 416.67,
+      "text": "and which ones to avoid.",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 416.67,
+      "end": 418.01,
+      "text": "If you found this helpful,",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 418.01,
+      "end": 420.61,
+      "text": "smash that like button and subscribe",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 420.61,
+      "end": 423.25,
+      "text": "for more trading tips that actually work.",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.013
+    },
+    {
+      "start": 423.25,
+      "end": 424.65,
+      "text": "See you in the next one.",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.013
+    }
+  ]
+}

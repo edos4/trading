@@ -1,0 +1,16 @@
+{
+  "status": "verified",
+  "reviewed_at": "2026-11-16T06:36:07.896955+08:00",
+  "scope": "Writeup fidelity to the available local video evidence; not strategy validation or integration approval.",
+  "video_sha256": "9df274fcfbbf91b62d7bf500db2b9e73243d9b3e2d97bedbb15bef1c342a60fc",
+  "writeup_sha256": "dd4dcce5982cab16554eb33e4edce924db95eb95766235fad19508bd5e65f9d4",
+  "evidence": [
+    "video.mp4",
+    "transcript.txt",
+    "frames/index.json",
+    "frames/contact-sheet.jpg",
+    "video.description"
+  ],
+  "method": "Compared the source-specific writeup with the complete saved speech transcript/caption and directly inspected timestamped video frames. Machine transcription uncertainty and missing strategy rules remain explicit.",
+  "review_notes": "Confirmed all three branches against the complete narration; identified the visible Gann Box and extracted the 674s timeframe table that uniform sampling missed."
+}

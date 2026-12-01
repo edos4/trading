@@ -1,0 +1,277 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": ">",
+          "confidence": 0.9269
+        },
+        {
+          "text": "-—",
+          "confidence": 0.5682
+        },
+        {
+          "text": "=",
+          "confidence": 0.8696
+        },
+        {
+          "text": "Flat Stomach in 14 days _",
+          "confidence": 0.8676
+        },
+        {
+          "text": "AA",
+          "confidence": 0.804
+        },
+        {
+          "text": "|",
+          "confidence": 0.74
+        },
+        {
+          "text": "q",
+          "confidence": 0.7282
+        },
+        {
+          "text": "x",
+          "confidence": 0.8065
+        }
+      ]
+    },
+    {
+      "seconds": 3.9,
+      "frame": "01-0003.90s.jpg",
+      "lines": [
+        {
+          "text": "a”",
+          "confidence": 0.6882
+        },
+        {
+          "text": "=",
+          "confidence": 0.8132
+        }
+      ]
+    },
+    {
+      "seconds": 7.8,
+      "frame": "02-0007.80s.jpg",
+      "lines": [
+        {
+          "text": "\\",
+          "confidence": 0.7974
+        },
+        {
+          "text": "| Flat Stomach in Us",
+          "confidence": 0.8895
+        },
+        {
+          "text": "|",
+          "confidence": 0.5718
+        },
+        {
+          "text": "|",
+          "confidence": 0.9498
+        }
+      ]
+    },
+    {
+      "seconds": 11.69,
+      "frame": "03-0011.69s.jpg",
+      "lines": [
+        {
+          "text": "—",
+          "confidence": 0.6604
+        },
+        {
+          "text": "= _",
+          "confidence": 0.7727
+        },
+        {
+          "text": "i",
+          "confidence": 0.5578
+        },
+        {
+          "text": "a",
+          "confidence": 0.7997
+        },
+        {
+          "text": "4",
+          "confidence": 0.8525
+        },
+        {
+          "text": "A",
+          "confidence": 0.5518
+        },
+        {
+          "text": "f",
+          "confidence": 0.5831
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6571
+        },
+        {
+          "text": "y’ >",
+          "confidence": 0.7259
+        },
+        {
+          "text": "\\\\",
+          "confidence": 0.6031
+        },
+        {
+          "text": "f",
+          "confidence": 0.8009
+        },
+        {
+          "text": "—",
+          "confidence": 0.6319
+        },
+        {
+          "text": "ol",
+          "confidence": 0.923
+        }
+      ]
+    },
+    {
+      "seconds": 15.59,
+      "frame": "04-0015.59s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.5533
+        },
+        {
+          "text": "4",
+          "confidence": 0.778
+        },
+        {
+          "text": "| Stomach in 14 days",
+          "confidence": 0.9555
+        },
+        {
+          "text": "Ir",
+          "confidence": 0.7565
+        },
+        {
+          "text": "\\\\\\",
+          "confidence": 0.5732
+        },
+        {
+          "text": "-",
+          "confidence": 0.609
+        },
+        {
+          "text": "|",
+          "confidence": 0.8349
+        },
+        {
+          "text": "\\ —",
+          "confidence": 0.6119
+        },
+        {
+          "text": "ly",
+          "confidence": 0.7265
+        },
+        {
+          "text": "——",
+          "confidence": 0.5584
+        },
+        {
+          "text": "M.",
+          "confidence": 0.7813
+        },
+        {
+          "text": "TRIX",
+          "confidence": 0.8081
+        }
+      ]
+    },
+    {
+      "seconds": 19.49,
+      "frame": "05-0019.49s.jpg",
+      "lines": [
+        {
+          "text": "—",
+          "confidence": 0.7265
+        },
+        {
+          "text": "|",
+          "confidence": 0.6177
+        },
+        {
+          "text": "ft",
+          "confidence": 0.6131
+        },
+        {
+          "text": "‘|",
+          "confidence": 0.6658
+        },
+        {
+          "text": "td",
+          "confidence": 0.5551
+        },
+        {
+          "text": "F",
+          "confidence": 0.7533
+        }
+      ]
+    },
+    {
+      "seconds": 23.39,
+      "frame": "06-0023.39s.jpg",
+      "lines": [
+        {
+          "text": "vs",
+          "confidence": 0.9315
+        },
+        {
+          "text": "Ly",
+          "confidence": 0.6211
+        },
+        {
+          "text": "Pa",
+          "confidence": 0.5607
+        },
+        {
+          "text": "~",
+          "confidence": 0.6094
+        },
+        {
+          "text": "@ )",
+          "confidence": 0.735
+        }
+      ]
+    },
+    {
+      "seconds": 27.28,
+      "frame": "07-0027.28s.jpg",
+      "lines": [
+        {
+          "text": "vs",
+          "confidence": 0.9537
+        },
+        {
+          "text": "|",
+          "confidence": 0.7349
+        },
+        {
+          "text": "Flat Stomach i in 14 days —",
+          "confidence": 0.9136
+        },
+        {
+          "text": "|",
+          "confidence": 0.6914
+        },
+        {
+          "text": "—",
+          "confidence": 0.651
+        },
+        {
+          "text": "4",
+          "confidence": 0.6025
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:33:10.999985+00:00",
+  "language": "en",
+  "language_probability": 0.9988695979118347,
+  "duration": 26.6783125,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.16,
+      "text": "This is one of the easiest 2026 profitable strategy.",
+      "avg_logprob": -0.175,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 4.16,
+      "end": 8.72,
+      "text": "Follow just three simple steps. Mark the SRT high and low.",
+      "avg_logprob": -0.175,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 8.72,
+      "end": 19.63,
+      "text": "Wait for the liquidity sweep. Mark the CISD.",
+      "avg_logprob": -0.175,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 19.63,
+      "end": 23.79,
+      "text": "Enter from the CISD. Order filled.",
+      "avg_logprob": -0.175,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 23.79,
+      "end": 28.27,
+      "text": "Here we go. Follow for more breakdowns.",
+      "avg_logprob": -0.175,
+      "no_speech_prob": 0.004
+    }
+  ]
+}

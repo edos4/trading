@@ -1,0 +1,1817 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "—— T1SERIES",
+          "confidence": 0.8673
+        },
+        {
+          "text": "aa RSLINDICATOR",
+          "confidence": 0.7011
+        },
+        {
+          "text": "CHEAT SHEET ————",
+          "confidence": 0.8879
+        },
+        {
+          "text": "OVERSOLD",
+          "confidence": 0.9281
+        },
+        {
+          "text": "OVERBOUGHT",
+          "confidence": 0.9105
+        },
+        {
+          "text": "Software",
+          "confidence": 0.9435
+        },
+        {
+          "text": "ider",
+          "confidence": 0.8967
+        },
+        {
+          "text": "25)",
+          "confidence": 0.6854
+        },
+        {
+          "text": "(RSI reading below 30)",
+          "confidence": 0.9113
+        },
+        {
+          "text": "(RSI reading above 70)",
+          "confidence": 0.9063
+        },
+        {
+          "text": "We",
+          "confidence": 0.7712
+        },
+        {
+          "text": "70",
+          "confidence": 0.9053
+        },
+        {
+          "text": "70",
+          "confidence": 0.9673
+        },
+        {
+          "text": "30",
+          "confidence": 0.9172
+        },
+        {
+          "text": "30",
+          "confidence": 0.9403
+        },
+        {
+          "text": "oversold",
+          "confidence": 0.9274
+        },
+        {
+          "text": "Divergence:",
+          "confidence": 0.9132
+        },
+        {
+          "text": "BULLISH SIGNAL",
+          "confidence": 0.9687
+        },
+        {
+          "text": "SI makes",
+          "confidence": 0.8471
+        },
+        {
+          "text": "Pico makes Lower Low",
+          "confidence": 0.6323
+        },
+        {
+          "text": "BEARISH SIGNAL",
+          "confidence": 0.9524
+        },
+        {
+          "text": "High",
+          "confidence": 0.5971
+        },
+        {
+          "text": "i'",
+          "confidence": 0.7729
+        },
+        {
+          "text": "Lower Low",
+          "confidence": 0.8577
+        },
+        {
+          "text": "70",
+          "confidence": 0.9633
+        },
+        {
+          "text": "30",
+          "confidence": 0.9279
+        },
+        {
+          "text": "BULLISH SIGNAL",
+          "confidence": 0.9682
+        },
+        {
+          "text": "BEARISH SIGNAL",
+          "confidence": 0.9638
+        },
+        {
+          "text": "(ha",
+          "confidence": 0.5641
+        },
+        {
+          "text": "Stoploss",
+          "confidence": 0.8006
+        },
+        {
+          "text": "Breakout",
+          "confidence": 0.8378
+        },
+        {
+          "text": "Stoploss",
+          "confidence": 0.7213
+        },
+        {
+          "text": "RSI",
+          "confidence": 0.7305
+        },
+        {
+          "text": "70",
+          "confidence": 0.7463
+        },
+        {
+          "text": "70",
+          "confidence": 0.7324
+        },
+        {
+          "text": "30",
+          "confidence": 0.9231
+        },
+        {
+          "text": "30",
+          "confidence": 0.8999
+        },
+        {
+          "text": "OVERSOLD",
+          "confidence": 0.652
+        },
+        {
+          "text": "OVERBOUGHT",
+          "confidence": 0.825
+        },
+        {
+          "text": "DIVERGENCE",
+          "confidence": 0.9478
+        },
+        {
+          "text": "BREAKOUT",
+          "confidence": 0.96
+        },
+        {
+          "text": "RSI below 30",
+          "confidence": 0.8948
+        },
+        {
+          "text": "RSI above 70",
+          "confidence": 0.9022
+        },
+        {
+          "text": "Spot reversals",
+          "confidence": 0.9558
+        },
+        {
+          "text": "Trend continuation.",
+          "confidence": 0.9494
+        },
+        {
+          "text": "break",
+          "confidence": 0.9221
+        },
+        {
+          "text": "@",
+          "confidence": 0.6726
+        },
+        {
+          "text": "Potential buy zone.",
+          "confidence": 0.9537
+        },
+        {
+          "text": "|",
+          "confidence": 0.9547
+        },
+        {
+          "text": "Potential sell zone.",
+          "confidence": 0.749
+        },
+        {
+          "text": "@",
+          "confidence": 0.7814
+        },
+        {
+          "text": "happens.",
+          "confidence": 0.8823
+        },
+        {
+          "text": "TRADING CONTENT",
+          "confidence": 0.9503
+        },
+        {
+          "text": "FOLLOW FOR MORE",
+          "confidence": 0.8749
+        },
+        {
+          "text": "TECH 1 TRADING",
+          "confidence": 0.9621
+        },
+        {
+          "text": "FOR EDUCATIONAL.",
+          "confidence": 0.8396
+        },
+        {
+          "text": "PURPOSE ONLY",
+          "confidence": 0.9562
+        },
+        {
+          "text": "— TRADE WITH CONFIDENCE —",
+          "confidence": 0.8556
+        }
+      ]
+    },
+    {
+      "seconds": 0.9,
+      "frame": "01-0000.90s.jpg",
+      "lines": [
+        {
+          "text": "—— T1SERIES ——",
+          "confidence": 0.777
+        },
+        {
+          "text": "aa",
+          "confidence": 0.7521
+        },
+        {
+          "text": "CHEAT SHEET ————",
+          "confidence": 0.9133
+        },
+        {
+          "text": "OVERSOLD",
+          "confidence": 0.9287
+        },
+        {
+          "text": "OVERBOUGHT",
+          "confidence": 0.92
+        },
+        {
+          "text": "Spider",
+          "confidence": 0.9679
+        },
+        {
+          "text": "Software",
+          "confidence": 0.9429
+        },
+        {
+          "text": "(RSI reading below 30)",
+          "confidence": 0.9607
+        },
+        {
+          "text": "(RSI reading above 70)",
+          "confidence": 0.9138
+        },
+        {
+          "text": "Ht",
+          "confidence": 0.5557
+        },
+        {
+          "text": "70",
+          "confidence": 0.966
+        },
+        {
+          "text": "70",
+          "confidence": 0.9629
+        },
+        {
+          "text": "30",
+          "confidence": 0.9388
+        },
+        {
+          "text": "30",
+          "confidence": 0.9452
+        },
+        {
+          "text": "\\ oversold",
+          "confidence": 0.7401
+        },
+        {
+          "text": "Divergence:",
+          "confidence": 0.9245
+        },
+        {
+          "text": "Divergence:",
+          "confidence": 0.9281
+        },
+        {
+          "text": "BULLISH SIGNAL",
+          "confidence": 0.9696
+        },
+        {
+          "text": "11 makes Higher Low",
+          "confidence": 0.7489
+        },
+        {
+          "text": "Price makes",
+          "confidence": 0.7233
+        },
+        {
+          "text": "BEARISH SIGNAL",
+          "confidence": 0.9672
+        },
+        {
+          "text": "Price makes",
+          "confidence": 0.8705
+        },
+        {
+          "text": "makes Lower High",
+          "confidence": 0.8216
+        },
+        {
+          "text": "High",
+          "confidence": 0.7925
+        },
+        {
+          "text": "\\,,",
+          "confidence": 0.6384
+        },
+        {
+          "text": "Low",
+          "confidence": 0.5501
+        }
+      ]
+    },
+    {
+      "seconds": 1.8,
+      "frame": "02-0001.80s.jpg",
+      "lines": [
+        {
+          "text": "—— T1SERIES ——",
+          "confidence": 0.8081
+        },
+        {
+          "text": "RSLINDICATOR",
+          "confidence": 0.7455
+        },
+        {
+          "text": "CHEAT SHEET ————",
+          "confidence": 0.9274
+        },
+        {
+          "text": "OVERSOLD",
+          "confidence": 0.9262
+        },
+        {
+          "text": "OVERBOUGHT",
+          "confidence": 0.9219
+        },
+        {
+          "text": "pider",
+          "confidence": 0.8825
+        },
+        {
+          "text": "(RSI reading below 30)",
+          "confidence": 0.9428
+        },
+        {
+          "text": "+",
+          "confidence": 0.7313
+        },
+        {
+          "text": "(RSI",
+          "confidence": 0.9058
+        },
+        {
+          "text": "bove",
+          "confidence": 0.7663
+        },
+        {
+          "text": ": wt",
+          "confidence": 0.6549
+        },
+        {
+          "text": "High",
+          "confidence": 0.7128
+        },
+        {
+          "text": "iil",
+          "confidence": 0.5633
+        },
+        {
+          "text": "i'",
+          "confidence": 0.6511
+        },
+        {
+          "text": "Lower Low",
+          "confidence": 0.908
+        },
+        {
+          "text": "BULLISH SIGNAL",
+          "confidence": 0.967
+        },
+        {
+          "text": "SIGNAL",
+          "confidence": 0.9054
+        },
+        {
+          "text": "|",
+          "confidence": 0.7158
+        },
+        {
+          "text": "~ Stoploss",
+          "confidence": 0.7643
+        },
+        {
+          "text": "Trendline",
+          "confidence": 0.6536
+        },
+        {
+          "text": "Breakout",
+          "confidence": 0.958
+        },
+        {
+          "text": "Stoploss",
+          "confidence": 0.7867
+        },
+        {
+          "text": "hy",
+          "confidence": 0.6077
+        },
+        {
+          "text": "RSI",
+          "confidence": 0.6793
+        },
+        {
+          "text": "RSI",
+          "confidence": 0.7576
+        },
+        {
+          "text": "70",
+          "confidence": 0.9469
+        },
+        {
+          "text": "7",
+          "confidence": 0.7358
+        },
+        {
+          "text": "20",
+          "confidence": 0.7647
+        },
+        {
+          "text": "30",
+          "confidence": 0.8231
+        },
+        {
+          "text": "OVERSOLD",
+          "confidence": 0.9195
+        },
+        {
+          "text": "OVERBOUGHT",
+          "confidence": 0.7862
+        },
+        {
+          "text": "DIVERGENCE",
+          "confidence": 0.9392
+        },
+        {
+          "text": "BREAKOUT",
+          "confidence": 0.961
+        },
+        {
+          "text": "RSI below 30",
+          "confidence": 0.9041
+        },
+        {
+          "text": "RSI above 70,",
+          "confidence": 0.7145
+        },
+        {
+          "text": "Spot reversals",
+          "confidence": 0.9483
+        },
+        {
+          "text": "Trendline break",
+          "confidence": 0.8813
+        },
+        {
+          "text": "Potential buy zone.",
+          "confidence": 0.9504
+        },
+        {
+          "text": "@",
+          "confidence": 0.8486
+        },
+        {
+          "text": "Potential eell zone.",
+          "confidence": 0.8121
+        },
+        {
+          "text": "@",
+          "confidence": 0.6988
+        },
+        {
+          "text": "happens.",
+          "confidence": 0.6878
+        },
+        {
+          "text": "Trend continuation.",
+          "confidence": 0.8914
+        },
+        {
+          "text": "FOLLOW FOR MORE",
+          "confidence": 0.9638
+        },
+        {
+          "text": "TECH 1 TRADING",
+          "confidence": 0.9655
+        },
+        {
+          "text": "FOR EDUCATIONAL",
+          "confidence": 0.8895
+        },
+        {
+          "text": "‘TRADING CONTENT",
+          "confidence": 0.8748
+        },
+        {
+          "text": "TRADE WITH CONFIDENCE —",
+          "confidence": 0.9347
+        },
+        {
+          "text": "PURPOSE ONLY",
+          "confidence": 0.9447
+        }
+      ]
+    },
+    {
+      "seconds": 2.71,
+      "frame": "03-0002.71s.jpg",
+      "lines": [
+        {
+          "text": "—— T1SERIES",
+          "confidence": 0.6843
+        },
+        {
+          "text": "il",
+          "confidence": 0.8171
+        },
+        {
+          "text": "aa RSLINDICATOR <i",
+          "confidence": 0.6533
+        },
+        {
+          "text": "CHEAT SHEET ————",
+          "confidence": 0.9037
+        },
+        {
+          "text": "OVERSOLD",
+          "confidence": 0.9229
+        },
+        {
+          "text": "OVERBOUGHT",
+          "confidence": 0.9201
+        },
+        {
+          "text": "Spider",
+          "confidence": 0.9678
+        },
+        {
+          "text": "Software",
+          "confidence": 0.9611
+        },
+        {
+          "text": "(RSI reading below 30)",
+          "confidence": 0.9256
+        },
+        {
+          "text": "(Rt reading above 70) 4",
+          "confidence": 0.7259
+        },
+        {
+          "text": "att",
+          "confidence": 0.5713
+        },
+        {
+          "text": "ty i’",
+          "confidence": 0.6682
+        },
+        {
+          "text": "70",
+          "confidence": 0.9671
+        },
+        {
+          "text": "70",
+          "confidence": 0.9651
+        },
+        {
+          "text": "30",
+          "confidence": 0.9107
+        },
+        {
+          "text": "30",
+          "confidence": 0.9268
+        },
+        {
+          "text": "oversold",
+          "confidence": 0.9505
+        },
+        {
+          "text": "BULLISH SIGNAL",
+          "confidence": 0.9686
+        },
+        {
+          "text": "Divergence:",
+          "confidence": 0.7716
+        },
+        {
+          "text": "BEARISH SIGNAL",
+          "confidence": 0.9675
+        },
+        {
+          "text": "makes Higher",
+          "confidence": 0.7947
+        },
+        {
+          "text": "SI makes Lower High",
+          "confidence": 0.8255
+        },
+        {
+          "text": "High",
+          "confidence": 0.9513
+        },
+        {
+          "text": "tow",
+          "confidence": 0.7031
+        },
+        {
+          "text": "Long J",
+          "confidence": 0.5579
+        },
+        {
+          "text": "Tower high",
+          "confidence": 0.6685
+        },
+        {
+          "text": "BULLISH SIGNAL",
+          "confidence": 0.966
+        },
+        {
+          "text": "BEARISH SIGNAL",
+          "confidence": 0.9687
+        },
+        {
+          "text": "Breakout",
+          "confidence": 0.9263
+        },
+        {
+          "text": "Breakout",
+          "confidence": 0.8716
+        },
+        {
+          "text": "70",
+          "confidence": 0.9248
+        },
+        {
+          "text": "30",
+          "confidence": 0.9203
+        },
+        {
+          "text": "DIVERGENCE",
+          "confidence": 0.9662
+        },
+        {
+          "text": "BREAKOUT",
+          "confidence": 0.8939
+        },
+        {
+          "text": "RSI below 30",
+          "confidence": 0.8374
+        },
+        {
+          "text": "RSI above 70,",
+          "confidence": 0.7941
+        },
+        {
+          "text": "Spot reversals",
+          "confidence": 0.9578
+        },
+        {
+          "text": "Trendline break",
+          "confidence": 0.7982
+        },
+        {
+          "text": "@",
+          "confidence": 0.6794
+        },
+        {
+          "text": "Potential buy zone.",
+          "confidence": 0.9113
+        },
+        {
+          "text": "Potential sell zone.",
+          "confidence": 0.784
+        },
+        {
+          "text": "before it happens",
+          "confidence": 0.6824
+        },
+        {
+          "text": "Trend continuation,",
+          "confidence": 0.8601
+        },
+        {
+          "text": "FOLLOW FOR MORE",
+          "confidence": 0.9618
+        },
+        {
+          "text": "TECH 1 TRADING",
+          "confidence": 0.9617
+        },
+        {
+          "text": "FOR EDUCATIONAL",
+          "confidence": 0.9397
+        },
+        {
+          "text": "‘TRADING CONTENT",
+          "confidence": 0.8068
+        },
+        {
+          "text": "—— TRADE WITH CONFIDENCE —",
+          "confidence": 0.8636
+        },
+        {
+          "text": "PURPOSE ONLY",
+          "confidence": 0.9238
+        }
+      ]
+    },
+    {
+      "seconds": 3.61,
+      "frame": "04-0003.61s.jpg",
+      "lines": [
+        {
+          "text": "—— ——",
+          "confidence": 0.6656
+        },
+        {
+          "text": "RSLINDICATOR",
+          "confidence": 0.6471
+        },
+        {
+          "text": "il",
+          "confidence": 0.8738
+        },
+        {
+          "text": "‘null",
+          "confidence": 0.5683
+        },
+        {
+          "text": "CHEAT SHEET ————",
+          "confidence": 0.9196
+        },
+        {
+          "text": "OVERSOLD",
+          "confidence": 0.9249
+        },
+        {
+          "text": "OVERBOUGHT",
+          "confidence": 0.9222
+        },
+        {
+          "text": "Spider",
+          "confidence": 0.9686
+        },
+        {
+          "text": "Software",
+          "confidence": 0.9312
+        },
+        {
+          "text": "25)",
+          "confidence": 0.7975
+        },
+        {
+          "text": "(RSI reading below 30)",
+          "confidence": 0.9549
+        },
+        {
+          "text": "+",
+          "confidence": 0.6474
+        },
+        {
+          "text": "{RSI reading above 70)",
+          "confidence": 0.9117
+        },
+        {
+          "text": "+",
+          "confidence": 0.9669
+        },
+        {
+          "text": "wl",
+          "confidence": 0.6911
+        },
+        {
+          "text": "wt",
+          "confidence": 0.5554
+        },
+        {
+          "text": "70",
+          "confidence": 0.9342
+        },
+        {
+          "text": "70",
+          "confidence": 0.9671
+        },
+        {
+          "text": "30",
+          "confidence": 0.9339
+        },
+        {
+          "text": "30",
+          "confidence": 0.8557
+        },
+        {
+          "text": "oversold",
+          "confidence": 0.9357
+        },
+        {
+          "text": "BULLISH SIGNAL",
+          "confidence": 0.968
+        },
+        {
+          "text": "Divergence:",
+          "confidence": 0.914
+        },
+        {
+          "text": "Divergence:",
+          "confidence": 0.96
+        },
+        {
+          "text": "BEARISH SIGNAL",
+          "confidence": 0.967
+        },
+        {
+          "text": "makes Higher Low",
+          "confidence": 0.7629
+        },
+        {
+          "text": "Price makes Higher",
+          "confidence": 0.7902
+        },
+        {
+          "text": "Price makes Lower Low",
+          "confidence": 0.9056
+        },
+        {
+          "text": "SI makes Lower High",
+          "confidence": 0.8455
+        },
+        {
+          "text": "High",
+          "confidence": 0.892
+        },
+        {
+          "text": "\\",
+          "confidence": 0.9118
+        },
+        {
+          "text": "tow",
+          "confidence": 0.5775
+        },
+        {
+          "text": "be",
+          "confidence": 0.67
+        },
+        {
+          "text": "Lower Lo",
+          "confidence": 0.8392
+        },
+        {
+          "text": "70",
+          "confidence": 0.93
+        },
+        {
+          "text": "30",
+          "confidence": 0.9336
+        },
+        {
+          "text": "high",
+          "confidence": 0.5976
+        },
+        {
+          "text": "BULLISH SIGNAL",
+          "confidence": 0.9663
+        },
+        {
+          "text": "BEARISH SIGNAL",
+          "confidence": 0.9657
+        },
+        {
+          "text": "Stoploss",
+          "confidence": 0.764
+        },
+        {
+          "text": "Trendline",
+          "confidence": 0.7722
+        },
+        {
+          "text": "Breakout",
+          "confidence": 0.9198
+        },
+        {
+          "text": "|",
+          "confidence": 0.8388
+        },
+        {
+          "text": "hay",
+          "confidence": 0.5883
+        },
+        {
+          "text": "Stoploss",
+          "confidence": 0.6621
+        },
+        {
+          "text": "RSI",
+          "confidence": 0.594
+        },
+        {
+          "text": "70",
+          "confidence": 0.785
+        },
+        {
+          "text": "30",
+          "confidence": 0.8077
+        },
+        {
+          "text": "OVERSOLD",
+          "confidence": 0.7787
+        },
+        {
+          "text": "OVERBOUGHT",
+          "confidence": 0.6319
+        },
+        {
+          "text": "DIVERGENCE",
+          "confidence": 0.9674
+        },
+        {
+          "text": "BREAKOUT",
+          "confidence": 0.9519
+        },
+        {
+          "text": "RSI below 30",
+          "confidence": 0.8766
+        },
+        {
+          "text": "RSI above 70",
+          "confidence": 0.8735
+        },
+        {
+          "text": "Spot reversals",
+          "confidence": 0.8306
+        },
+        {
+          "text": "Trendline break",
+          "confidence": 0.8065
+        },
+        {
+          "text": "Potential buy zone,",
+          "confidence": 0.8926
+        },
+        {
+          "text": "@",
+          "confidence": 0.6517
+        },
+        {
+          "text": "Potential sell zone.",
+          "confidence": 0.6509
+        },
+        {
+          "text": "@",
+          "confidence": 0.8517
+        },
+        {
+          "text": "before it happens.",
+          "confidence": 0.8886
+        },
+        {
+          "text": "Trend continuation.",
+          "confidence": 0.8891
+        },
+        {
+          "text": "FOLLOW FOR MORE",
+          "confidence": 0.9677
+        },
+        {
+          "text": "FOR EDUCATIONAL",
+          "confidence": 0.9661
+        },
+        {
+          "text": "TRADING CONTENT",
+          "confidence": 0.9475
+        },
+        {
+          "text": "TECH 1 TRADING",
+          "confidence": 0.9613
+        },
+        {
+          "text": "—— TRADE WITH CONFIDENCE —",
+          "confidence": 0.8842
+        },
+        {
+          "text": "PURPOSE ONLY",
+          "confidence": 0.9394
+        }
+      ]
+    },
+    {
+      "seconds": 4.51,
+      "frame": "05-0004.51s.jpg",
+      "lines": [
+        {
+          "text": "—— ——",
+          "confidence": 0.8244
+        },
+        {
+          "text": "all",
+          "confidence": 0.8525
+        },
+        {
+          "text": "aa RSLINDICATOR",
+          "confidence": 0.7237
+        },
+        {
+          "text": "CHEAT SHEET ————",
+          "confidence": 0.916
+        },
+        {
+          "text": "Spider",
+          "confidence": 0.9631
+        },
+        {
+          "text": "OVERSOLD",
+          "confidence": 0.9215
+        },
+        {
+          "text": "OVERBOUGHT",
+          "confidence": 0.928
+        },
+        {
+          "text": "Software",
+          "confidence": 0.9402
+        },
+        {
+          "text": "(RSI reading below 30)",
+          "confidence": 0.9128
+        },
+        {
+          "text": "(RSI reading above 70)",
+          "confidence": 0.9088
+        },
+        {
+          "text": "#",
+          "confidence": 0.6765
+        },
+        {
+          "text": "ty",
+          "confidence": 0.7866
+        },
+        {
+          "text": "Overbought",
+          "confidence": 0.7264
+        },
+        {
+          "text": "Hy,",
+          "confidence": 0.671
+        },
+        {
+          "text": "70",
+          "confidence": 0.9671
+        },
+        {
+          "text": "70",
+          "confidence": 0.9378
+        },
+        {
+          "text": "30",
+          "confidence": 0.9566
+        },
+        {
+          "text": "30",
+          "confidence": 0.9588
+        },
+        {
+          "text": "oversold",
+          "confidence": 0.9293
+        },
+        {
+          "text": "BULLISH SIGNAL",
+          "confidence": 0.9687
+        },
+        {
+          "text": "Divergence:",
+          "confidence": 0.9454
+        },
+        {
+          "text": "Divergence:",
+          "confidence": 0.9211
+        },
+        {
+          "text": "BEARISH SIGNAL",
+          "confidence": 0.9676
+        },
+        {
+          "text": "Higher Low",
+          "confidence": 0.8935
+        },
+        {
+          "text": "Price makes Higher",
+          "confidence": 0.877
+        },
+        {
+          "text": "Price makes Lower Low",
+          "confidence": 0.6861
+        },
+        {
+          "text": "Lower High",
+          "confidence": 0.6993
+        },
+        {
+          "text": "wit",
+          "confidence": 0.5961
+        },
+        {
+          "text": "70",
+          "confidence": 0.9614
+        },
+        {
+          "text": "30",
+          "confidence": 0.9483
+        },
+        {
+          "text": "high",
+          "confidence": 0.7418
+        },
+        {
+          "text": "BULLISH SIGNAL",
+          "confidence": 0.9643
+        },
+        {
+          "text": "BEARISH SIGNAL",
+          "confidence": 0.9646
+        },
+        {
+          "text": "\\\"",
+          "confidence": 0.7161
+        },
+        {
+          "text": "Trendline",
+          "confidence": 0.7815
+        },
+        {
+          "text": "Stoploss",
+          "confidence": 0.6308
+        },
+        {
+          "text": "Breakout",
+          "confidence": 0.9615
+        },
+        {
+          "text": "J",
+          "confidence": 0.62
+        },
+        {
+          "text": "ry",
+          "confidence": 0.8066
+        },
+        {
+          "text": "RSI",
+          "confidence": 0.6356
+        },
+        {
+          "text": "Stoploss",
+          "confidence": 0.6051
+        },
+        {
+          "text": "70",
+          "confidence": 0.6934
+        },
+        {
+          "text": "OVERSOLD",
+          "confidence": 0.8354
+        },
+        {
+          "text": "DIVERGENCE",
+          "confidence": 0.9649
+        },
+        {
+          "text": "BREAKOUT",
+          "confidence": 0.9687
+        },
+        {
+          "text": "RSI below 30",
+          "confidence": 0.8625
+        },
+        {
+          "text": "above 70",
+          "confidence": 0.7077
+        },
+        {
+          "text": "Spot reversals",
+          "confidence": 0.8382
+        },
+        {
+          "text": "Trendline break",
+          "confidence": 0.7609
+        },
+        {
+          "text": "Potential buy zone.",
+          "confidence": 0.9376
+        },
+        {
+          "text": "@",
+          "confidence": 0.7816
+        },
+        {
+          "text": "Potential",
+          "confidence": 0.88
+        },
+        {
+          "text": "@",
+          "confidence": 0.8538
+        },
+        {
+          "text": "it happens.",
+          "confidence": 0.8361
+        },
+        {
+          "text": "Trend continuation",
+          "confidence": 0.9228
+        },
+        {
+          "text": "FOLLOW FOR MORE",
+          "confidence": 0.9682
+        },
+        {
+          "text": "FOR EDUCATIONAL",
+          "confidence": 0.9669
+        },
+        {
+          "text": "TRADING CONTENT",
+          "confidence": 0.818
+        },
+        {
+          "text": "TECH 1 TRADING",
+          "confidence": 0.96
+        },
+        {
+          "text": "PURPOSE ONLY",
+          "confidence": 0.9523
+        },
+        {
+          "text": "TRADE WITH CONFIDENCE —",
+          "confidence": 0.928
+        }
+      ]
+    },
+    {
+      "seconds": 5.41,
+      "frame": "06-0005.41s.jpg",
+      "lines": [
+        {
+          "text": "—— ——",
+          "confidence": 0.874
+        },
+        {
+          "text": "all",
+          "confidence": 0.8951
+        },
+        {
+          "text": "aa xi",
+          "confidence": 0.6611
+        },
+        {
+          "text": "CHEAT SHEET ————",
+          "confidence": 0.9078
+        },
+        {
+          "text": "OVERSOLD",
+          "confidence": 0.9215
+        },
+        {
+          "text": "OVERBOUGHT",
+          "confidence": 0.9092
+        },
+        {
+          "text": "Spider",
+          "confidence": 0.9686
+        },
+        {
+          "text": "Software",
+          "confidence": 0.9489
+        },
+        {
+          "text": "25)",
+          "confidence": 0.807
+        },
+        {
+          "text": "(RSI reading below 30)",
+          "confidence": 0.9377
+        },
+        {
+          "text": "i*",
+          "confidence": 0.8013
+        },
+        {
+          "text": "(RSI reading above 70)",
+          "confidence": 0.9555
+        },
+        {
+          "text": "at",
+          "confidence": 0.5888
+        },
+        {
+          "text": "Overbought",
+          "confidence": 0.5529
+        },
+        {
+          "text": "70",
+          "confidence": 0.9345
+        },
+        {
+          "text": "70",
+          "confidence": 0.9665
+        },
+        {
+          "text": "30",
+          "confidence": 0.9538
+        },
+        {
+          "text": "30",
+          "confidence": 0.9269
+        },
+        {
+          "text": "oversold",
+          "confidence": 0.9366
+        },
+        {
+          "text": "Divergence:",
+          "confidence": 0.9337
+        },
+        {
+          "text": "BEARISH SIGNAL",
+          "confidence": 0.965
+        },
+        {
+          "text": "BULLISH SIGNAL",
+          "confidence": 0.9679
+        },
+        {
+          "text": "SI makes Higher Low",
+          "confidence": 0.8477
+        },
+        {
+          "text": "makes Higher",
+          "confidence": 0.892
+        },
+        {
+          "text": "makes Lowe",
+          "confidence": 0.5672
+        },
+        {
+          "text": "ow",
+          "confidence": 0.5775
+        },
+        {
+          "text": "i",
+          "confidence": 0.7159
+        },
+        {
+          "text": "SI makes Lower High",
+          "confidence": 0.7113
+        },
+        {
+          "text": "High",
+          "confidence": 0.8599
+        },
+        {
+          "text": "itty",
+          "confidence": 0.5551
+        },
+        {
+          "text": "i!",
+          "confidence": 0.8667
+        },
+        {
+          "text": "70",
+          "confidence": 0.9568
+        },
+        {
+          "text": "30",
+          "confidence": 0.9287
+        },
+        {
+          "text": "BULLISH SIGNAL",
+          "confidence": 0.9664
+        },
+        {
+          "text": "BEARISH SIGNAL",
+          "confidence": 0.9672
+        },
+        {
+          "text": "Trendline",
+          "confidence": 0.6661
+        },
+        {
+          "text": "Stoploss",
+          "confidence": 0.9088
+        },
+        {
+          "text": "Breakout",
+          "confidence": 0.969
+        },
+        {
+          "text": "RSI",
+          "confidence": 0.7356
+        },
+        {
+          "text": "RSI",
+          "confidence": 0.6709
+        },
+        {
+          "text": "70",
+          "confidence": 0.9492
+        },
+        {
+          "text": "70",
+          "confidence": 0.9333
+        },
+        {
+          "text": "30",
+          "confidence": 0.8843
+        },
+        {
+          "text": "Breakout",
+          "confidence": 0.9644
+        },
+        {
+          "text": "OVERSOLD",
+          "confidence": 0.7417
+        },
+        {
+          "text": "OVERBOUGHT",
+          "confidence": 0.593
+        },
+        {
+          "text": "DIVERGENCE",
+          "confidence": 0.9674
+        },
+        {
+          "text": "BREAKOUT",
+          "confidence": 0.8044
+        },
+        {
+          "text": "RSI below 30",
+          "confidence": 0.8318
+        },
+        {
+          "text": "RSI above 70",
+          "confidence": 0.9161
+        },
+        {
+          "text": "Spot reversals",
+          "confidence": 0.8213
+        },
+        {
+          "text": "break",
+          "confidence": 0.9581
+        },
+        {
+          "text": "Potential buy zone.",
+          "confidence": 0.9466
+        },
+        {
+          "text": "@",
+          "confidence": 0.8774
+        },
+        {
+          "text": "Potential sell zone.",
+          "confidence": 0.7606
+        },
+        {
+          "text": "@",
+          "confidence": 0.8461
+        },
+        {
+          "text": "before it happens.",
+          "confidence": 0.9211
+        },
+        {
+          "text": "Trend continuation.",
+          "confidence": 0.9136
+        },
+        {
+          "text": "FOLLOW FOR MORE",
+          "confidence": 0.92
+        },
+        {
+          "text": "FOR EDUCATIONAL",
+          "confidence": 0.9669
+        },
+        {
+          "text": "TRADING CONTENT",
+          "confidence": 0.8577
+        },
+        {
+          "text": "TECH 1 TRADING",
+          "confidence": 0.9629
+        },
+        {
+          "text": "PURPOSE ONLY",
+          "confidence": 0.9181
+        },
+        {
+          "text": "TRADE WITH CONFIDENCE —",
+          "confidence": 0.9376
+        }
+      ]
+    },
+    {
+      "seconds": 6.32,
+      "frame": "07-0006.32s.jpg",
+      "lines": [
+        {
+          "text": "——",
+          "confidence": 0.7965
+        },
+        {
+          "text": "‘null",
+          "confidence": 0.6681
+        },
+        {
+          "text": "CHEAT SHEET ————",
+          "confidence": 0.8926
+        },
+        {
+          "text": "OVERSOLD",
+          "confidence": 0.9279
+        },
+        {
+          "text": "OVERBOUGHT",
+          "confidence": 0.9224
+        },
+        {
+          "text": "Spider",
+          "confidence": 0.9625
+        },
+        {
+          "text": "(RSI reading above 70)",
+          "confidence": 0.9239
+        },
+        {
+          "text": "Software",
+          "confidence": 0.9532
+        },
+        {
+          "text": "reading below 30)",
+          "confidence": 0.9508
+        },
+        {
+          "text": "i!",
+          "confidence": 0.6536
+        },
+        {
+          "text": "at a",
+          "confidence": 0.5664
+        },
+        {
+          "text": "it",
+          "confidence": 0.6978
+        },
+        {
+          "text": "70",
+          "confidence": 0.9327
+        },
+        {
+          "text": "70",
+          "confidence": 0.9663
+        },
+        {
+          "text": "30",
+          "confidence": 0.9077
+        },
+        {
+          "text": "30",
+          "confidence": 0.939
+        },
+        {
+          "text": "oversold",
+          "confidence": 0.9417
+        },
+        {
+          "text": "BULLISH SIGNAL",
+          "confidence": 0.9684
+        },
+        {
+          "text": "Divergence:",
+          "confidence": 0.9457
+        },
+        {
+          "text": "Divergence:",
+          "confidence": 0.9203
+        },
+        {
+          "text": "BEARISH SIGNAL",
+          "confidence": 0.9642
+        },
+        {
+          "text": "SI makes Higher Low",
+          "confidence": 0.7615
+        },
+        {
+          "text": "Price makes Lower Low",
+          "confidence": 0.7307
+        },
+        {
+          "text": "High",
+          "confidence": 0.8819
+        },
+        {
+          "text": "it",
+          "confidence": 0.6552
+        },
+        {
+          "text": "i",
+          "confidence": 0.6319
+        },
+        {
+          "text": "it",
+          "confidence": 0.6572
+        },
+        {
+          "text": "tow",
+          "confidence": 0.7149
+        },
+        {
+          "text": "i",
+          "confidence": 0.5742
+        },
+        {
+          "text": "70",
+          "confidence": 0.9358
+        },
+        {
+          "text": "high",
+          "confidence": 0.71
+        },
+        {
+          "text": "BULLISH SIGNAL",
+          "confidence": 0.9689
+        },
+        {
+          "text": "BEARISH SIGNAL",
+          "confidence": 0.9676
+        },
+        {
+          "text": "Stoploss",
+          "confidence": 0.7234
+        },
+        {
+          "text": "Breakout",
+          "confidence": 0.8336
+        },
+        {
+          "text": "thy",
+          "confidence": 0.6767
+        },
+        {
+          "text": "Trendline",
+          "confidence": 0.7676
+        },
+        {
+          "text": "Breakout",
+          "confidence": 0.8591
+        },
+        {
+          "text": "RSI",
+          "confidence": 0.6363
+        },
+        {
+          "text": "Stoploss",
+          "confidence": 0.58
+        },
+        {
+          "text": "RSI",
+          "confidence": 0.5646
+        },
+        {
+          "text": "70",
+          "confidence": 0.9491
+        },
+        {
+          "text": "70",
+          "confidence": 0.9236
+        },
+        {
+          "text": "30",
+          "confidence": 0.8366
+        },
+        {
+          "text": "30",
+          "confidence": 0.9508
+        },
+        {
+          "text": "Breakout",
+          "confidence": 0.9643
+        },
+        {
+          "text": "OVERSOLD",
+          "confidence": 0.8291
+        },
+        {
+          "text": "OVERBOUGHT",
+          "confidence": 0.8885
+        },
+        {
+          "text": "DIVERGENCE",
+          "confidence": 0.9557
+        },
+        {
+          "text": "BREAKOUT",
+          "confidence": 0.9223
+        },
+        {
+          "text": "RSI below 30",
+          "confidence": 0.8517
+        },
+        {
+          "text": "RSI above 70",
+          "confidence": 0.8306
+        },
+        {
+          "text": "Spot reversals",
+          "confidence": 0.8042
+        },
+        {
+          "text": "Trendline break",
+          "confidence": 0.809
+        },
+        {
+          "text": "@",
+          "confidence": 0.6937
+        },
+        {
+          "text": "Potential buy zone.",
+          "confidence": 0.9579
+        },
+        {
+          "text": "Potential sell zone.",
+          "confidence": 0.6284
+        },
+        {
+          "text": "@",
+          "confidence": 0.5999
+        },
+        {
+          "text": "before it happens.",
+          "confidence": 0.9311
+        },
+        {
+          "text": "Trend continuation.",
+          "confidence": 0.7991
+        },
+        {
+          "text": "FOLLOW FOR MORE",
+          "confidence": 0.9488
+        },
+        {
+          "text": "FOR EDUCATIONAL",
+          "confidence": 0.9451
+        },
+        {
+          "text": "‘TRADING CONTENT",
+          "confidence": 0.8515
+        },
+        {
+          "text": "TECH 1 TRADING",
+          "confidence": 0.9618
+        },
+        {
+          "text": "PURPOSE ONLY",
+          "confidence": 0.9392
+        },
+        {
+          "text": "—— TRADE WITH CONFIDENCE —",
+          "confidence": 0.8819
+        }
+      ]
+    }
+  ]
+}

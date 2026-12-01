@@ -1,0 +1,539 @@
+{
+  "method": "RapidOCR; sampled frames; confidence >= 0.70",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "OksanoNQ",
+          "confidence": 0.9417
+        },
+        {
+          "text": "Code: OKNQ Most Firms",
+          "confidence": 0.9837
+        },
+        {
+          "text": "NY",
+          "confidence": 1.0
+        },
+        {
+          "text": "Asia",
+          "confidence": 0.9988
+        },
+        {
+          "text": "London",
+          "confidence": 1.0
+        },
+        {
+          "text": "London",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Asia",
+          "confidence": 0.9995
+        },
+        {
+          "text": "NY",
+          "confidence": 1.0
+        },
+        {
+          "text": "IF YOU CAN'T FIND",
+          "confidence": 0.9952
+        },
+        {
+          "text": "LIQUIDTY WATCH THIS",
+          "confidence": 0.9994
+        }
+      ]
+    },
+    {
+      "seconds": 6.0,
+      "frame": "01-0006.00s.jpg",
+      "lines": [
+        {
+          "text": "OksanoNQ",
+          "confidence": 0.9995
+        },
+        {
+          "text": "Code: OKNQ Most Firms",
+          "confidence": 0.9768
+        },
+        {
+          "text": "London",
+          "confidence": 1.0
+        },
+        {
+          "text": "London",
+          "confidence": 0.9999
+        },
+        {
+          "text": "NEVER",
+          "confidence": 0.9998
+        }
+      ]
+    },
+    {
+      "seconds": 12.0,
+      "frame": "02-0012.00s.jpg",
+      "lines": [
+        {
+          "text": "OksanoNQ",
+          "confidence": 0.9996
+        },
+        {
+          "text": "Code: OKNQMost Firms",
+          "confidence": 0.9983
+        },
+        {
+          "text": "s, metrics, and strategies",
+          "confidence": 0.994
+        },
+        {
+          "text": "h",
+          "confidence": 0.9987
+        },
+        {
+          "text": "NAME",
+          "confidence": 1.0
+        },
+        {
+          "text": "AUTHOR",
+          "confidence": 1.0
+        },
+        {
+          "text": "BOOSTS",
+          "confidence": 0.998
+        },
+        {
+          "text": "ites",
+          "confidence": 1.0
+        },
+        {
+          "text": "AG FX - Watermark",
+          "confidence": 0.9986
+        },
+        {
+          "text": "AGFXTRADING",
+          "confidence": 0.9999
+        },
+        {
+          "text": "7.3K",
+          "confidence": 1.0
+        },
+        {
+          "text": "Equal Highs and Lows",
+          "confidence": 0.9859
+        },
+        {
+          "text": "outofoptions",
+          "confidence": 1.0
+        },
+        {
+          "text": "2.2K",
+          "confidence": 0.9999
+        },
+        {
+          "text": "ripts",
+          "confidence": 0.9983
+        },
+        {
+          "text": "HTF Power of Three°",
+          "confidence": 0.9804
+        },
+        {
+          "text": "toodegrees",
+          "confidence": 1.0
+        },
+        {
+          "text": "26.1K",
+          "confidence": 0.9999
+        },
+        {
+          "text": "-only",
+          "confidence": 0.9072
+        },
+        {
+          "text": "OksanoNQ Model",
+          "confidence": 0.9973
+        },
+        {
+          "text": "fluxchart",
+          "confidence": 0.9999
+        },
+        {
+          "text": "0",
+          "confidence": 0.9994
+        },
+        {
+          "text": "ased",
+          "confidence": 1.0
+        },
+        {
+          "text": "S3 Checklist",
+          "confidence": 0.9985
+        },
+        {
+          "text": "Jayzik",
+          "confidence": 0.9998
+        },
+        {
+          "text": "29",
+          "confidence": 1.0
+        },
+        {
+          "text": "Session Levels + FVGs [Multi-TF]",
+          "confidence": 0.9821
+        },
+        {
+          "text": "UncleManny",
+          "confidence": 0.9999
+        },
+        {
+          "text": "31",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Session Liquidity",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Infinity_Tradi...",
+          "confidence": 0.993
+        },
+        {
+          "text": "5.4K",
+          "confidence": 0.9999
+        },
+        {
+          "text": "icals",
+          "confidence": 1.0
+        },
+        {
+          "text": "mentals",
+          "confidence": 1.0
+        },
+        {
+          "text": "s' picks",
+          "confidence": 0.9646
+        },
+        {
+          "text": "ing",
+          "confidence": 0.9994
+        },
+        {
+          "text": "tplace",
+          "confidence": 1.0
+        },
+        {
+          "text": "FREE",
+          "confidence": 0.9998
+        }
+      ]
+    },
+    {
+      "seconds": 18.01,
+      "frame": "03-0018.01s.jpg",
+      "lines": [
+        {
+          "text": "Inputs",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Style",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Visibility",
+          "confidence": 1.0
+        },
+        {
+          "text": "High Line On/Off",
+          "confidence": 0.9992
+        },
+        {
+          "text": "High Label On/Off",
+          "confidence": 0.998
+        },
+        {
+          "text": "Low Line On/Off",
+          "confidence": 0.9967
+        },
+        {
+          "text": "Low Label On/Off",
+          "confidence": 0.9996
+        },
+        {
+          "text": "Line Start Day Timezone",
+          "confidence": 0.9998
+        },
+        {
+          "text": "Europe/...",
+          "confidence": 0.9097
+        },
+        {
+          "text": "Line Start & End Times",
+          "confidence": 0.9973
+        },
+        {
+          "text": "03:00",
+          "confidence": 1.0
+        },
+        {
+          "text": "08:00",
+          "confidence": 1.0
+        },
+        {
+          "text": "Text Style",
+          "confidence": 1.0
+        },
+        {
+          "text": "London",
+          "confidence": 1.0
+        },
+        {
+          "text": "Normal",
+          "confidence": 1.0
+        },
+        {
+          "text": "Line Style - High",
+          "confidence": 0.9994
+        },
+        {
+          "text": "2",
+          "confidence": 1.0
+        },
+        {
+          "text": "Line Style - Low",
+          "confidence": 0.9994
+        },
+        {
+          "text": "2",
+          "confidence": 1.0
+        },
+        {
+          "text": "THIRD SESSION LINES",
+          "confidence": 0.992
+        },
+        {
+          "text": "High Line On/Off",
+          "confidence": 0.9994
+        },
+        {
+          "text": "High Label On/Off",
+          "confidence": 0.9998
+        },
+        {
+          "text": "Low Line On/Off",
+          "confidence": 0.9995
+        },
+        {
+          "text": "Low Label On/Off",
+          "confidence": 0.9995
+        },
+        {
+          "text": "Line Start Day Timezone",
+          "confidence": 0.9996
+        },
+        {
+          "text": "America...",
+          "confidence": 0.9938
+        },
+        {
+          "text": "Line Start & End Times",
+          "confidence": 0.9915
+        },
+        {
+          "text": "09:30",
+          "confidence": 1.0
+        },
+        {
+          "text": "15:59",
+          "confidence": 1.0
+        },
+        {
+          "text": "Lo",
+          "confidence": 0.9476
+        },
+        {
+          "text": "Text Style",
+          "confidence": 1.0
+        },
+        {
+          "text": "NY",
+          "confidence": 1.0
+        },
+        {
+          "text": "Normal",
+          "confidence": 1.0
+        },
+        {
+          "text": "Line Style - High",
+          "confidence": 0.9995
+        },
+        {
+          "text": "2",
+          "confidence": 1.0
+        },
+        {
+          "text": "Line Style - Low",
+          "confidence": 0.9989
+        },
+        {
+          "text": "solid (-)",
+          "confidence": 0.9326
+        },
+        {
+          "text": "2",
+          "confidence": 0.9997
+        },
+        {
+          "text": "NEW",
+          "confidence": 1.0
+        }
+      ]
+    },
+    {
+      "seconds": 24.01,
+      "frame": "04-0024.01s.jpg",
+      "lines": [
+        {
+          "text": "OksanoNQ",
+          "confidence": 0.9996
+        },
+        {
+          "text": "Code: OKNQMost Firms",
+          "confidence": 0.9789
+        },
+        {
+          "text": "London",
+          "confidence": 0.9904
+        },
+        {
+          "text": "London",
+          "confidence": 1.0
+        },
+        {
+          "text": "WHAT",
+          "confidence": 0.9999
+        }
+      ]
+    },
+    {
+      "seconds": 30.01,
+      "frame": "05-0030.01s.jpg",
+      "lines": [
+        {
+          "text": "OksanoNQ",
+          "confidence": 0.9994
+        },
+        {
+          "text": "Code: OKNQMost Firms",
+          "confidence": 0.9971
+        },
+        {
+          "text": "Asia",
+          "confidence": 0.9991
+        },
+        {
+          "text": "London",
+          "confidence": 1.0
+        },
+        {
+          "text": "Asia",
+          "confidence": 0.9995
+        },
+        {
+          "text": "London",
+          "confidence": 0.999
+        },
+        {
+          "text": "15",
+          "confidence": 1.0
+        }
+      ]
+    },
+    {
+      "seconds": 36.01,
+      "frame": "06-0036.01s.jpg",
+      "lines": [
+        {
+          "text": "OksanoNQ",
+          "confidence": 0.9996
+        },
+        {
+          "text": "Code: OKNQMost Firms",
+          "confidence": 0.9814
+        },
+        {
+          "text": "FROM",
+          "confidence": 0.9999
+        }
+      ]
+    },
+    {
+      "seconds": 42.01,
+      "frame": "07-0042.01s.jpg",
+      "lines": [
+        {
+          "text": "LIQUIDITY SWEEP",
+          "confidence": 0.9846
+        },
+        {
+          "text": "DELIVERY",
+          "confidence": 0.9999
+        },
+        {
+          "text": "FVG SIZE",
+          "confidence": 0.9998
+        },
+        {
+          "text": "TARGETS",
+          "confidence": 1.0
+        },
+        {
+          "text": "DIDN'T",
+          "confidence": 0.9997
+        }
+      ]
+    },
+    {
+      "seconds": 48.02,
+      "frame": "08-0048.02s.jpg",
+      "lines": [
+        {
+          "text": "for a sweep on a 5",
+          "confidence": 0.9995
+        },
+        {
+          "text": "ime frame allows me",
+          "confidence": 0.9942
+        },
+        {
+          "text": "tient and ignore lower",
+          "confidence": 0.9799
+        },
+        {
+          "text": "ity setups that may",
+          "confidence": 0.9823
+        },
+        {
+          "text": "ninute example",
+          "confidence": 0.9917
+        },
+        {
+          "text": "see the trade",
+          "confidence": 0.9913
+        },
+        {
+          "text": "ecurred but failed.",
+          "confidence": 0.9811
+        },
+        {
+          "text": "NOW",
+          "confidence": 0.9999
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 4.19,
+      "frame": "01-0004.19s.jpg",
+      "lines": [
+        {
+          "text": "75-minute chart",
+          "confidence": 0.893
+        },
+        {
+          "text": "1",
+          "confidence": 0.6564
+        },
+        {
+          "text": "il",
+          "confidence": 0.6273
+        }
+      ]
+    },
+    {
+      "seconds": 8.39,
+      "frame": "02-0008.39s.jpg",
+      "lines": [
+        {
+          "text": "75-minute chart",
+          "confidence": 0.8717
+        }
+      ]
+    },
+    {
+      "seconds": 12.58,
+      "frame": "03-0012.58s.jpg",
+      "lines": [
+        {
+          "text": "75-minute chart",
+          "confidence": 0.8804
+        },
+        {
+          "text": "|",
+          "confidence": 0.9512
+        },
+        {
+          "text": "|",
+          "confidence": 0.9408
+        },
+        {
+          "text": "|",
+          "confidence": 0.6243
+        },
+        {
+          "text": "|",
+          "confidence": 0.9049
+        },
+        {
+          "text": "|",
+          "confidence": 0.6899
+        }
+      ]
+    },
+    {
+      "seconds": 16.77,
+      "frame": "04-0016.77s.jpg",
+      "lines": [
+        {
+          "text": "5-minute chart",
+          "confidence": 0.9458
+        },
+        {
+          "text": "inducement",
+          "confidence": 0.9657
+        },
+        {
+          "text": "HTF POI",
+          "confidence": 0.8221
+        }
+      ]
+    },
+    {
+      "seconds": 20.96,
+      "frame": "05-0020.96s.jpg",
+      "lines": [
+        {
+          "text": "5-minute chart",
+          "confidence": 0.9431
+        },
+        {
+          "text": "BSL",
+          "confidence": 0.9678
+        },
+        {
+          "text": "if",
+          "confidence": 0.5619
+        },
+        {
+          "text": "i",
+          "confidence": 0.5812
+        },
+        {
+          "text": "inducemen t",
+          "confidence": 0.924
+        },
+        {
+          "text": "HTF POI",
+          "confidence": 0.8393
+        },
+        {
+          "text": "LTF POI",
+          "confidence": 0.7943
+        }
+      ]
+    },
+    {
+      "seconds": 25.16,
+      "frame": "06-0025.16s.jpg",
+      "lines": [
+        {
+          "text": "5-minute chart",
+          "confidence": 0.9445
+        },
+        {
+          "text": "S",
+          "confidence": 0.9135
+        },
+        {
+          "text": "if hy",
+          "confidence": 0.6026
+        },
+        {
+          "text": "f",
+          "confidence": 0.5815
+        },
+        {
+          "text": "HTF POI",
+          "confidence": 0.8378
+        }
+      ]
+    },
+    {
+      "seconds": 29.35,
+      "frame": "07-0029.35s.jpg",
+      "lines": [
+        {
+          "text": "5-minute chart",
+          "confidence": 0.9445
+        },
+        {
+          "text": "S",
+          "confidence": 0.9135
+        },
+        {
+          "text": "if hy",
+          "confidence": 0.6026
+        },
+        {
+          "text": "f",
+          "confidence": 0.6088
+        },
+        {
+          "text": "HTF POI",
+          "confidence": 0.8378
+        }
+      ]
+    }
+  ]
+}

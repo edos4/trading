@@ -1,0 +1,24 @@
+{
+  "index": 143,
+  "creator": "Raycfu",
+  "url": "https://www.facebook.com/share/r/1FEjc1YaBA/",
+  "group": "8:48 AM (13)",
+  "directory": "143-raycfu-1FEjc1YaBA",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:09:38.209335+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 16717388,
+    "sha256": "14be3799ff16dd07a6daa0b4eb3e22e33b64e136032baec322ca2e01735286e8",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:09:44.700645+00:00"
+  },
+  "title": "70K views · 923 reactions | How to build a self improving AI trading agent #tech #ai | Raycfu",
+  "video_id": "1097935515928344",
+  "duration": 47.181,
+  "resolved_url": "https://m.facebook.com/watch/?v=1097935515928344&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.275166+00:00",
+  "review_method": "manual reading of the complete timestamped machine transcript and saved source material"
+}

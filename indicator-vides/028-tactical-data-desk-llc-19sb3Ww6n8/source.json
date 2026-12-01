@@ -1,0 +1,24 @@
+{
+  "index": 28,
+  "creator": "Tactical Data Desk, LLC",
+  "url": "https://www.facebook.com/share/r/19sb3Ww6n8/",
+  "group": "8:37 AM (9)",
+  "directory": "028-tactical-data-desk-llc-19sb3Ww6n8",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T12:54:34.258953+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 2132496,
+    "sha256": "f5884d646f7d0f5594deac43661e0e23ea8541d288f0b5392467c173a008fbd5",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T12:56:32.911421+00:00"
+  },
+  "title": "50K views · 342 reactions | TDD MACD Divergence System. Easy set ups, easy profit targets, easy stop loss. #futures #macd #NQ #daytrading #trading #profit | Tactical Data Desk, LLC",
+  "video_id": "1469609055058766",
+  "duration": 32.747,
+  "resolved_url": "https://m.facebook.com/watch/?v=1469609055058766&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.237683+00:00",
+  "review_method": "manual synthesis of the full machine transcript, page text, and timestamped recognized chart labels"
+}

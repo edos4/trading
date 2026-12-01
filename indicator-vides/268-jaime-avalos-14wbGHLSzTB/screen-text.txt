@@ -1,0 +1,75 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+A a
+F
+|
+
+[5.64s frame 01-0005.64s.jpg]
+el precio primero debe barrer
+un minimo anterior
+|
+
+[11.29s frame 02-0011.29s.jpg]
+a
+i
+minimo genera liquidez para el
+movimiento alcista
+|
+
+[16.93s frame 03-0016.93s.jpg]
+2)
+
+[22.58s frame 04-0022.58s.jpg]
+después de la manipulacion
+I
+
+[28.22s frame 05-0028.22s.jpg]
+7 -
+vow
+\A
+mira como este maximo
+supera al anterior
+High
+kk
+
+[33.86s frame 06-0033.86s.jpg]
+(\
+v
+a @
+y que el impulso ahora apunte
+hacia arriba
+HH
+
+[39.51s frame 07-0039.51s.jpg]
+nunca vayas a perseguir la
+ruptura inicial
+HH
+High
+2.break
+3.Retest
+1
+['
+
+[45.15s frame 08-0045.15s.jpg]
+ese retroceso es tu entrada
+HH
+|
+|
+
+[50.80s frame 09-0050.80s.jpg]
+ganar tres veces lo que
+arriesgas ahora
+HH
+cal
+|
+test
+|
+
+[56.44s frame 10-0056.44s.jpg]
+1
+
+[62.08s frame 11-0062.08s.jpg]
+L
+fi
+master de la operativa

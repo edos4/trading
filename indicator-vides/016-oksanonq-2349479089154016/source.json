@@ -1,0 +1,24 @@
+{
+  "index": 16,
+  "creator": "Oksanonq",
+  "url": "https://www.facebook.com/reel/2349479089154016/?mibextid=FcsR0n",
+  "group": "8:35 AM (8)",
+  "directory": "016-oksanonq-2349479089154016",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T12:51:55.618622+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 4684863,
+    "sha256": "7282e9f169537e410c65b2281695d68dc8a1a1d26d9962585ae519b3d89993e9",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T12:51:58.983847+00:00"
+  },
+  "title": "8.8K views · 243 reactions | Most traders make finding liquidity way more complicated than it needs to be. You don’t need 10 different indicators, 5 different timeframes, or to spend hours marking up your chart. I use two simple methods every single day to identify where liquidity is sitting and where price is most likely looking to go next. The first is using session highs and lows to identify obvious liquidity pools. The second is marking out swing highs and lows that price could target. That’s it. Keep it simple, understand where liquidity is resting, and stop randomly guessing where the market is going. If you want to learn exactly how I identify liquidity and use it in my trading, comment “PDF” below and I’ll send you my FREE liquidity guide. Save this post so you can come back to it before your next trading session. | Oksanonq",
+  "video_id": "2349479089154016",
+  "duration": 48.18,
+  "resolved_url": "https://m.facebook.com/watch/?v=2349479089154016&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.233331+00:00",
+  "review_method": "manual synthesis of complete machine transcript, saved description, and timestamped screen samples"
+}

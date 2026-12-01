@@ -1,0 +1,801 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Ff",
+          "confidence": 0.6042
+        },
+        {
+          "text": "8",
+          "confidence": 0.6639
+        },
+        {
+          "text": "1",
+          "confidence": 0.9696
+        },
+        {
+          "text": "-",
+          "confidence": 0.5767
+        },
+        {
+          "text": "XAUUSD v M1, 4468.317 4469.266 4467.529 4468.550",
+          "confidence": 0.8991
+        },
+        {
+          "text": "Gold vs US Dollar",
+          "confidence": 0.9677
+        },
+        {
+          "text": "4421.320",
+          "confidence": 0.9244
+        },
+        {
+          "text": "Pasar ditutup",
+          "confidence": 0.9255
+        },
+        {
+          "text": "4419.450",
+          "confidence": 0.9205
+        },
+        {
+          "text": "4417.580",
+          "confidence": 0.9105
+        },
+        {
+          "text": "1",
+          "confidence": 0.6235
+        },
+        {
+          "text": "4413.840",
+          "confidence": 0.9282
+        },
+        {
+          "text": "4411.970",
+          "confidence": 0.9154
+        },
+        {
+          "text": "4410.100",
+          "confidence": 0.9223
+        },
+        {
+          "text": "4408.230",
+          "confidence": 0.9254
+        }
+      ]
+    },
+    {
+      "seconds": 2.48,
+      "frame": "01-0002.48s.jpg",
+      "lines": [
+        {
+          "text": "Ff",
+          "confidence": 0.6552
+        },
+        {
+          "text": "CL",
+          "confidence": 0.5959
+        },
+        {
+          "text": "A",
+          "confidence": 0.9376
+        },
+        {
+          "text": "Q",
+          "confidence": 0.9248
+        },
+        {
+          "text": "Oo 8",
+          "confidence": 0.7414
+        },
+        {
+          "text": "a",
+          "confidence": 0.7532
+        },
+        {
+          "text": "1",
+          "confidence": 0.9696
+        },
+        {
+          "text": "M1",
+          "confidence": 0.9554
+        },
+        {
+          "text": "XAUUSD v M1, 4468.317 4469.266 4467.529 4468.550",
+          "confidence": 0.9088
+        },
+        {
+          "text": "Gold vs US Dollar",
+          "confidence": 0.9668
+        },
+        {
+          "text": "4421.320",
+          "confidence": 0.9251
+        },
+        {
+          "text": "Pasar ditutup",
+          "confidence": 0.9209
+        },
+        {
+          "text": "4419.450",
+          "confidence": 0.921
+        },
+        {
+          "text": "4417.580",
+          "confidence": 0.912
+        },
+        {
+          "text": "1",
+          "confidence": 0.6583
+        },
+        {
+          "text": "4415.710",
+          "confidence": 0.9166
+        },
+        {
+          "text": "4413.840",
+          "confidence": 0.9272
+        },
+        {
+          "text": "4411.970",
+          "confidence": 0.9183
+        },
+        {
+          "text": "4410.100",
+          "confidence": 0.9234
+        },
+        {
+          "text": "Kita coba entry",
+          "confidence": 0.921
+        },
+        {
+          "text": "4408.230",
+          "confidence": 0.9265
+        },
+        {
+          "text": "| di area ini,",
+          "confidence": 0.7408
+        },
+        {
+          "text": "|",
+          "confidence": 0.6853
+        },
+        {
+          "text": "kira2 gimana yaa",
+          "confidence": 0.929
+        },
+        {
+          "text": "4406.360",
+          "confidence": 0.9205
+        },
+        {
+          "text": "hasilnya",
+          "confidence": 0.9019
+        },
+        {
+          "text": "4404.490",
+          "confidence": 0.908
+        },
+        {
+          "text": "eee",
+          "confidence": 0.7839
+        },
+        {
+          "text": "FULL SELL",
+          "confidence": 0.7432
+        },
+        {
+          "text": "90.00",
+          "confidence": 0.9616
+        },
+        {
+          "text": "85.00",
+          "confidence": 0.964
+        },
+        {
+          "text": "TP",
+          "confidence": 0.9575
+        },
+        {
+          "text": "50.00",
+          "confidence": 0.9677
+        },
+        {
+          "text": "BU.",
+          "confidence": 0.7304
+        },
+        {
+          "text": "UY",
+          "confidence": 0.9442
+        },
+        {
+          "text": "15.00",
+          "confidence": 0.9595
+        },
+        {
+          "text": "10.00",
+          "confidence": 0.962
+        },
+        {
+          "text": "0.00",
+          "confidence": 0.9604
+        },
+        {
+          "text": "7 Sep 02:22",
+          "confidence": 0.9568
+        },
+        {
+          "text": "7 Sep 02:30",
+          "confidence": 0.9645
+        },
+        {
+          "text": "7 Sep 02:38",
+          "confidence": 0.9536
+        },
+        {
+          "text": "7 Sep 02:46",
+          "confidence": 0.965
+        },
+        {
+          "text": "a",
+          "confidence": 0.5897
+        },
+        {
+          "text": "3",
+          "confidence": 0.5906
+        },
+        {
+          "text": "Quotes",
+          "confidence": 0.9632
+        },
+        {
+          "text": "Grafik",
+          "confidence": 0.9695
+        },
+        {
+          "text": "Trade",
+          "confidence": 0.9678
+        },
+        {
+          "text": "Riwayat",
+          "confidence": 0.9252
+        },
+        {
+          "text": "Pengaturan",
+          "confidence": 0.9186
+        }
+      ]
+    },
+    {
+      "seconds": 4.97,
+      "frame": "02-0004.97s.jpg",
+      "lines": [
+        {
+          "text": "Ff",
+          "confidence": 0.6078
+        },
+        {
+          "text": "8",
+          "confidence": 0.8306
+        },
+        {
+          "text": "1",
+          "confidence": 0.9696
+        },
+        {
+          "text": "XAUUSD v M1, 4468.317 4469.266 4467.529 4468.550",
+          "confidence": 0.9046
+        },
+        {
+          "text": "Gold vs US Dollar",
+          "confidence": 0.966
+        },
+        {
+          "text": "4421.320",
+          "confidence": 0.9272
+        },
+        {
+          "text": "Pasar ditutup",
+          "confidence": 0.9264
+        },
+        {
+          "text": "4419.450",
+          "confidence": 0.9192
+        },
+        {
+          "text": "4417.580",
+          "confidence": 0.9169
+        },
+        {
+          "text": "SELL 074 483.19 IDR",
+          "confidence": 0.9495
+        },
+        {
+          "text": "4413.840",
+          "confidence": 0.9249
+        },
+        {
+          "text": "4411.970",
+          "confidence": 0.92
+        },
+        {
+          "text": "i SELL",
+          "confidence": 0.7839
+        },
+        {
+          "text": "4410.100",
+          "confidence": 0.9234
+        },
+        {
+          "text": "4408.230",
+          "confidence": 0.9275
+        }
+      ]
+    },
+    {
+      "seconds": 7.45,
+      "frame": "03-0007.45s.jpg",
+      "lines": [
+        {
+          "text": "ran",
+          "confidence": 0.6955
+        },
+        {
+          "text": "Ff",
+          "confidence": 0.6162
+        },
+        {
+          "text": "8",
+          "confidence": 0.8555
+        },
+        {
+          "text": "1",
+          "confidence": 0.9694
+        },
+        {
+          "text": "XAUUSD ¥ M1, 4468.317 4469.266 4467.529 4468.550",
+          "confidence": 0.8899
+        },
+        {
+          "text": "Gold vs US Dollar",
+          "confidence": 0.9674
+        },
+        {
+          "text": "4421.320",
+          "confidence": 0.9272
+        },
+        {
+          "text": "Pasar ditutup",
+          "confidence": 0.9258
+        },
+        {
+          "text": "4419.450",
+          "confidence": 0.9153
+        },
+        {
+          "text": "4417.580",
+          "confidence": 0.9101
+        },
+        {
+          "text": "4416.057",
+          "confidence": 0.911
+        },
+        {
+          "text": "4413.840",
+          "confidence": 0.9275
+        },
+        {
+          "text": "4411.970",
+          "confidence": 0.9236
+        },
+        {
+          "text": "4410.100",
+          "confidence": 0.9248
+        },
+        {
+          "text": "08.230",
+          "confidence": 0.9532
+        },
+        {
+          "text": "| GAK USAH BANYAK OMONG",
+          "confidence": 0.8456
+        },
+        {
+          "text": "4406.360",
+          "confidence": 0.9253
+        },
+        {
+          "text": "4404.490",
+          "confidence": 0.9081
+        },
+        {
+          "text": "eee",
+          "confidence": 0.7721
+        },
+        {
+          "text": "PULL SELL",
+          "confidence": 0.7701
+        },
+        {
+          "text": "SELL",
+          "confidence": 0.9546
+        },
+        {
+          "text": "90.00",
+          "confidence": 0.9623
+        },
+        {
+          "text": "85.00",
+          "confidence": 0.9626
+        },
+        {
+          "text": "TP",
+          "confidence": 0.9591
+        },
+        {
+          "text": "50.00",
+          "confidence": 0.9578
+        },
+        {
+          "text": "15.00",
+          "confidence": 0.965
+        },
+        {
+          "text": "10.00",
+          "confidence": 0.9595
+        },
+        {
+          "text": "0.00",
+          "confidence": 0.9597
+        },
+        {
+          "text": "7 Sep 02:23",
+          "confidence": 0.9638
+        },
+        {
+          "text": "7 Sep 02:31",
+          "confidence": 0.9586
+        },
+        {
+          "text": "7 Sep 02:39",
+          "confidence": 0.9653
+        },
+        {
+          "text": "7 Sep 02:47",
+          "confidence": 0.9585
+        },
+        {
+          "text": "yt",
+          "confidence": 0.6248
+        },
+        {
+          "text": "Quotes",
+          "confidence": 0.9651
+        },
+        {
+          "text": "Grafik",
+          "confidence": 0.9698
+        },
+        {
+          "text": "Trade",
+          "confidence": 0.9695
+        },
+        {
+          "text": "Riwayat",
+          "confidence": 0.92
+        },
+        {
+          "text": "Pengaturan",
+          "confidence": 0.9138
+        }
+      ]
+    },
+    {
+      "seconds": 9.93,
+      "frame": "04-0009.93s.jpg",
+      "lines": [
+        {
+          "text": "Ff",
+          "confidence": 0.5656
+        },
+        {
+          "text": "oO 8",
+          "confidence": 0.6597
+        },
+        {
+          "text": "1",
+          "confidence": 0.9697
+        },
+        {
+          "text": "XAUUSD M1, 4468.317 4469.266 4467.529 4468.550",
+          "confidence": 0.9179
+        },
+        {
+          "text": "Gold vs US Dollar",
+          "confidence": 0.9684
+        },
+        {
+          "text": "4421.320",
+          "confidence": 0.9026
+        },
+        {
+          "text": "Pasar ditutup",
+          "confidence": 0.9267
+        },
+        {
+          "text": "4419.450",
+          "confidence": 0.9178
+        },
+        {
+          "text": "4417.580",
+          "confidence": 0.9209
+        },
+        {
+          "text": "SELL 1, +2 681 797.13 IDR",
+          "confidence": 0.9386
+        },
+        {
+          "text": "4416.057",
+          "confidence": 0.8945
+        },
+        {
+          "text": "4413.840",
+          "confidence": 0.9261
+        },
+        {
+          "text": "4411.970",
+          "confidence": 0.9236
+        },
+        {
+          "text": "il",
+          "confidence": 0.6825
+        },
+        {
+          "text": "4410.100",
+          "confidence": 0.9192
+        },
+        {
+          "text": "8.230",
+          "confidence": 0.9494
+        },
+        {
+          "text": "GAK USAH BANYAK OMONG",
+          "confidence": 0.9164
+        },
+        {
+          "text": "BIAR HASIL YANG BICARA",
+          "confidence": 0.9138
+        },
+        {
+          "text": "4404.490",
+          "confidence": 0.9027
+        },
+        {
+          "text": "eee",
+          "confidence": 0.7835
+        },
+        {
+          "text": "PULL SELL",
+          "confidence": 0.7527
+        },
+        {
+          "text": "SELL",
+          "confidence": 0.9497
+        },
+        {
+          "text": "90.00",
+          "confidence": 0.9629
+        },
+        {
+          "text": "85.00",
+          "confidence": 0.9673
+        },
+        {
+          "text": "TP",
+          "confidence": 0.9591
+        },
+        {
+          "text": "50.00",
+          "confidence": 0.968
+        },
+        {
+          "text": "15.00",
+          "confidence": 0.9588
+        },
+        {
+          "text": "10.00",
+          "confidence": 0.9629
+        },
+        {
+          "text": "0.00",
+          "confidence": 0.9613
+        },
+        {
+          "text": "7 Sep 02:23",
+          "confidence": 0.9626
+        },
+        {
+          "text": "7 Sep 02:31",
+          "confidence": 0.9586
+        },
+        {
+          "text": "7 Sep 02:39",
+          "confidence": 0.9653
+        },
+        {
+          "text": "7 Sep 02:47",
+          "confidence": 0.9582
+        },
+        {
+          "text": "yt",
+          "confidence": 0.6155
+        },
+        {
+          "text": "Quotes",
+          "confidence": 0.9652
+        },
+        {
+          "text": "Grafik",
+          "confidence": 0.9698
+        },
+        {
+          "text": "Trade",
+          "confidence": 0.969
+        },
+        {
+          "text": "Riwayat",
+          "confidence": 0.92
+        },
+        {
+          "text": "Pengaturan",
+          "confidence": 0.9185
+        }
+      ]
+    },
+    {
+      "seconds": 12.42,
+      "frame": "05-0012.42s.jpg",
+      "lines": [
+        {
+          "text": "3551 616.86 IDR",
+          "confidence": 0.9257
+        },
+        {
+          "text": "3551 616.86",
+          "confidence": 0.9005
+        },
+        {
+          "text": "4416.057 — 4414.044",
+          "confidence": 0.8965
+        },
+        {
+          "text": "GAK USAH BANYAK OMONG,",
+          "confidence": 0.9126
+        },
+        {
+          "text": "BIAR HASIL YANG BICARA",
+          "confidence": 0.9292
+        },
+        {
+          "text": "yt",
+          "confidence": 0.7003
+        },
+        {
+          "text": "uotes",
+          "confidence": 0.7993
+        },
+        {
+          "text": "fik",
+          "confidence": 0.8188
+        },
+        {
+          "text": "Riwayat",
+          "confidence": 0.9257
+        },
+        {
+          "text": "Pengaturan",
+          "confidence": 0.9199
+        }
+      ]
+    },
+    {
+      "seconds": 14.9,
+      "frame": "06-0014.90s.jpg",
+      "lines": [
+        {
+          "text": "2 196 603.57 IDR",
+          "confidence": 0.9287
+        },
+        {
+          "text": "2 196 603.57",
+          "confidence": 0.9275
+        },
+        {
+          "text": "4416.057 — 4414.812",
+          "confidence": 0.9035
+        },
+        {
+          "text": "GAK USAH BANYAK OMONG,",
+          "confidence": 0.9148
+        },
+        {
+          "text": "BIAR HASIL YANG BICARA",
+          "confidence": 0.9307
+        },
+        {
+          "text": "yt",
+          "confidence": 0.6794
+        },
+        {
+          "text": "uotes",
+          "confidence": 0.7993
+        },
+        {
+          "text": "fik",
+          "confidence": 0.8188
+        },
+        {
+          "text": "Riwayat",
+          "confidence": 0.9257
+        },
+        {
+          "text": "Pengaturan",
+          "confidence": 0.9199
+        }
+      ]
+    },
+    {
+      "seconds": 17.38,
+      "frame": "07-0017.38s.jpg",
+      "lines": [
+        {
+          "text": "2 150 730.73 IDR",
+          "confidence": 0.9197
+        },
+        {
+          "text": "sell1",
+          "confidence": 0.8927
+        },
+        {
+          "text": "2 150 730.73",
+          "confidence": 0.932
+        },
+        {
+          "text": "4416.057 — 4414.838",
+          "confidence": 0.9103
+        },
+        {
+          "text": "GAK USAH BANYAK OMONG,",
+          "confidence": 0.9194
+        },
+        {
+          "text": "BIAR HASIL YANG BICARA",
+          "confidence": 0.9308
+        },
+        {
+          "text": "yt",
+          "confidence": 0.7452
+        },
+        {
+          "text": "uotes",
+          "confidence": 0.7828
+        },
+        {
+          "text": "fik",
+          "confidence": 0.7849
+        },
+        {
+          "text": "Riwayat",
+          "confidence": 0.9207
+        },
+        {
+          "text": "Pengaturan",
+          "confidence": 0.9246
+        }
+      ]
+    }
+  ]
+}

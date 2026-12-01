@@ -1,0 +1,195 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+BUY NVDA 182.48 A
+SELL TSLA 248.16 ¥
+BUY AAPL 231.55 A
+
+[4.99s frame 01-0004.99s.jpg]
+Connectors
+Web search
+(=) DAS Replay cp
+Files
+Lata
+ADD THE
+=>
+te
+J
+=
+<
+
+[9.98s frame 02-0009.98s.jpg]
+49 moverS cc: 2-13
+JBDI
+PFAI
+CLWT
+XHG
+LPCN
+IWFG
+MI
++100%
++0%
++46.3%
++55.8%
++40.5%
+-0.7%
++234.5%
+RVOL 4,75:
+RVOL 28,
+RVOL
+1
+RVOL 3,
+VOL
+273%
+RVOL
+8
+RVOL
+ZYBT
+BEAT
+GUSA
+NTCL
+ILAG
+MNDR
++3.5%
++0.6%
++3.6%
++55.8%
++0.8%
++204.7%
+RVOL 1
+RVOL
+RVOL
+AMOD
+SCKT
+LCFY
+LNKS
+ESLA
++197.4%
++11.9%
+NXTS
+PWRZ
+-0.7%
+-15.7%
++0%
+554x
+RVOL
+VOL
+HOLD
+ZNB
+TFGZ
+JYD
+HKIT
+IRIX
+LNKS
+-0.8%
++6.4%
+-3.3%
++0.8%
++34.4%
+RVOL 48:
+242
+RVOL 335%
+HBDC
+CPHI
+YJ
+XELB
+USFI
+WFF
+BRN
++0.5%
++36%
++0.5%
++0.1%
++5.6%
+VOL
+5
+R
+RVOL 285%
+284:
+283:
+RVOL 274x
+ARAI
+ABLD
+SBFM
+DDFA
+FLUX
+TOPP
+USE
++0.7%
++2.9%
++0.3%
++115.2%
+“11%
+RVOL
+RVOL 253%
+RVOL
+RVOL 244x
+RVOL
+RVOL 228%
+RVOL 205%
+DKI
+FTXR
+SMXT
+MMMA
+DDFG
+QETA
+DLUX
++0.4%
++0%
++0.4%
+-0.2%
++22.6%
++0%
+RVOL
+RVOL 201
+RVOL 280%
+RVOL
+9
+RvOL
+at scale
+
+[14.96s frame 03-0014.96s.jpg]
+indicator(" Momentum Cross
+JBDI
+5m
+Oct 13
+the strategy
+
+[19.95s frame 04-0019.95s.jpg]
+@ Pine Editor "omentum Cross
+/
+version=6
+indicator("Momentum Cross", overlay=true)
+fast
+=
+ta.ema(close, 9)
+slow
+=
+ta.ema(close, 20)
+plot(fast, "Fast EMA", color.green)
+plot(slow, "Slow EMA", color.red)
+buy = ta.crossover(fast, slow)
+sell = ta.crossunder(fast, slow)
+plotshape(buy, "Buy", shape.triangleup, location.belowbar, color.green)
+plotshape(sell, "Sell", shape.triangledown, location.abovebar, color.red)
+OPEN UP THE PINE SCRIPT EDITOR
+4
+
+[24.94s frame 05-0024.94s.jpg]
+JBDI
+Oct 13
+REPLAY
+>
+>> 13:30:00
+FINALLY, YOU CAN
+=
+a
+
+[29.93s frame 06-0029.93s.jpg]
+down to
+
+[34.92s frame 07-0034.92s.jpg]
+Following
+(A @dasreplay
+HOW DO IT
+=

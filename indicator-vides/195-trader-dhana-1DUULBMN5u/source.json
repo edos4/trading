@@ -1,0 +1,24 @@
+{
+  "index": 195,
+  "creator": "Trader Dhana",
+  "url": "https://www.facebook.com/share/r/1DUULBMN5u/",
+  "group": "8:52 AM (8)",
+  "directory": "195-trader-dhana-1DUULBMN5u",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:11:15.525064+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 1443146,
+    "sha256": "86d83c9b57e2ea646ff0d46e84ff79b168d43a9b2c2dcc78614816b40e6d28c6",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:11:21.140046+00:00"
+  },
+  "title": "76K views · 518 reactions | 🚀 Bullish Cup & Handle Pattern | 90% Traders Is Powerful Breakout Pattern Ko Ignore Kar Dete Hain! 📈 #BullishCupAndHandle #PriceAction #TechnicalAnalysis #ChartPattern #LearnTrading #tradingstrategy | Trader Dhana",
+  "video_id": "2888598128140783",
+  "duration": 19.39,
+  "resolved_url": "https://m.facebook.com/watch/?v=2888598128140783&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.289021+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text, and saved caption; no useful spoken rule set"
+}

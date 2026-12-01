@@ -1,0 +1,237 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Best FVG",
+          "confidence": 0.9232
+        },
+        {
+          "text": "Trading Strategy",
+          "confidence": 0.965
+        },
+        {
+          "text": "Sell Side",
+          "confidence": 0.838
+        },
+        {
+          "text": "Grab",
+          "confidence": 0.7548
+        }
+      ]
+    },
+    {
+      "seconds": 2.93,
+      "frame": "01-0002.93s.jpg",
+      "lines": [
+        {
+          "text": "Best FVG",
+          "confidence": 0.9163
+        },
+        {
+          "text": "Trading Strategy",
+          "confidence": 0.9629
+        },
+        {
+          "text": "i\"",
+          "confidence": 0.6869
+        },
+        {
+          "text": "Consolidation",
+          "confidence": 0.949
+        }
+      ]
+    },
+    {
+      "seconds": 5.85,
+      "frame": "02-0005.85s.jpg",
+      "lines": [
+        {
+          "text": "Best FVG",
+          "confidence": 0.9239
+        },
+        {
+          "text": "Trading Strategy",
+          "confidence": 0.9641
+        },
+        {
+          "text": "‘Buy Side",
+          "confidence": 0.6543
+        },
+        {
+          "text": "Sell ide",
+          "confidence": 0.7248
+        }
+      ]
+    },
+    {
+      "seconds": 8.78,
+      "frame": "03-0008.78s.jpg",
+      "lines": [
+        {
+          "text": "Best FVG",
+          "confidence": 0.9234
+        },
+        {
+          "text": "Trading Strategy",
+          "confidence": 0.9652
+        },
+        {
+          "text": "i!",
+          "confidence": 0.6265
+        }
+      ]
+    },
+    {
+      "seconds": 11.7,
+      "frame": "04-0011.70s.jpg",
+      "lines": [
+        {
+          "text": "Best FVG",
+          "confidence": 0.9235
+        },
+        {
+          "text": "Trading Strategy",
+          "confidence": 0.9612
+        },
+        {
+          "text": "Fve",
+          "confidence": 0.5505
+        },
+        {
+          "text": "i",
+          "confidence": 0.7819
+        },
+        {
+          "text": "ti i'",
+          "confidence": 0.6773
+        },
+        {
+          "text": "Sell ide",
+          "confidence": 0.8035
+        },
+        {
+          "text": "Liquidity Grab",
+          "confidence": 0.7978
+        }
+      ]
+    },
+    {
+      "seconds": 14.63,
+      "frame": "05-0014.63s.jpg",
+      "lines": [
+        {
+          "text": "Best FVG",
+          "confidence": 0.9243
+        },
+        {
+          "text": "Trading Strategy",
+          "confidence": 0.9607
+        },
+        {
+          "text": "08",
+          "confidence": 0.6391
+        },
+        {
+          "text": "ri",
+          "confidence": 0.7513
+        },
+        {
+          "text": "Fve",
+          "confidence": 0.5955
+        },
+        {
+          "text": "i",
+          "confidence": 0.8141
+        },
+        {
+          "text": "i'",
+          "confidence": 0.8249
+        },
+        {
+          "text": "Sell ide",
+          "confidence": 0.7778
+        },
+        {
+          "text": "Liquidity Grab",
+          "confidence": 0.8438
+        }
+      ]
+    },
+    {
+      "seconds": 17.55,
+      "frame": "06-0017.55s.jpg",
+      "lines": [
+        {
+          "text": "Best FVG",
+          "confidence": 0.9229
+        },
+        {
+          "text": "Trading Strategy",
+          "confidence": 0.9633
+        },
+        {
+          "text": "ri,",
+          "confidence": 0.6308
+        },
+        {
+          "text": "Fve",
+          "confidence": 0.5918
+        },
+        {
+          "text": "i",
+          "confidence": 0.886
+        },
+        {
+          "text": "Sell ide",
+          "confidence": 0.7784
+        },
+        {
+          "text": "Liquidity Grab",
+          "confidence": 0.8506
+        }
+      ]
+    },
+    {
+      "seconds": 20.48,
+      "frame": "07-0020.48s.jpg",
+      "lines": [
+        {
+          "text": "Best FVG",
+          "confidence": 0.9236
+        },
+        {
+          "text": "Trading Strategy",
+          "confidence": 0.9609
+        },
+        {
+          "text": "rast",
+          "confidence": 0.6494
+        },
+        {
+          "text": "r",
+          "confidence": 0.7099
+        },
+        {
+          "text": "i",
+          "confidence": 0.8677
+        },
+        {
+          "text": "i'",
+          "confidence": 0.8136
+        },
+        {
+          "text": "Sell ide",
+          "confidence": 0.8033
+        },
+        {
+          "text": "Liquidity Grab",
+          "confidence": 0.8552
+        }
+      ]
+    }
+  ]
+}

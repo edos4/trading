@@ -1,0 +1,459 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "@chartfanatics",
+          "confidence": 0.8899
+        },
+        {
+          "text": "ChartFanatics &",
+          "confidence": 0.7839
+        },
+        {
+          "text": "Reveals",
+          "confidence": 0.9669
+        },
+        {
+          "text": "His Million Dollar Prop Firm Strategy",
+          "confidence": 0.9669
+        },
+        {
+          "text": "|",
+          "confidence": 0.8021
+        },
+        {
+          "text": "This",
+          "confidence": 0.967
+        }
+      ]
+    },
+    {
+      "seconds": 5.81,
+      "frame": "01-0005.81s.jpg",
+      "lines": [
+        {
+          "text": "@chartfanatics",
+          "confidence": 0.8943
+        },
+        {
+          "text": "ChartFanatics &",
+          "confidence": 0.7671
+        },
+        {
+          "text": "Reveals",
+          "confidence": 0.9675
+        },
+        {
+          "text": "His Million Dollar Prop Firm Strategy",
+          "confidence": 0.9657
+        }
+      ]
+    },
+    {
+      "seconds": 11.62,
+      "frame": "02-0011.62s.jpg",
+      "lines": [
+        {
+          "text": "Reveals",
+          "confidence": 0.9659
+        },
+        {
+          "text": "His Million Dollar Prop Firm Strategy",
+          "confidence": 0.965
+        },
+        {
+          "text": "—4",
+          "confidence": 0.6865
+        },
+        {
+          "text": "50K",
+          "confidence": 0.9669
+        },
+        {
+          "text": "ccounts=",
+          "confidence": 0.8482
+        },
+        {
+          "text": "a",
+          "confidence": 0.8593
+        },
+        {
+          "text": ",",
+          "confidence": 0.6235
+        }
+      ]
+    },
+    {
+      "seconds": 17.43,
+      "frame": "03-0017.43s.jpg",
+      "lines": [
+        {
+          "text": "Reveals",
+          "confidence": 0.9653
+        },
+        {
+          "text": "His Million Dollar Prop Firm Strategy",
+          "confidence": 0.9648
+        },
+        {
+          "text": "ad",
+          "confidence": 0.8597
+        },
+        {
+          "text": "1 will",
+          "confidence": 0.7559
+        },
+        {
+          "text": "\\",
+          "confidence": 0.5936
+        }
+      ]
+    },
+    {
+      "seconds": 23.24,
+      "frame": "04-0023.24s.jpg",
+      "lines": [
+        {
+          "text": "@chartfanatics",
+          "confidence": 0.8964
+        },
+        {
+          "text": "ChartFanatics &",
+          "confidence": 0.8352
+        },
+        {
+          "text": "Reveals",
+          "confidence": 0.9659
+        },
+        {
+          "text": "His Million Dollar Prop Firm Strategy",
+          "confidence": 0.9638
+        },
+        {
+          "text": "pecause",
+          "confidence": 0.8301
+        },
+        {
+          "text": "‘ii",
+          "confidence": 0.7632
+        }
+      ]
+    },
+    {
+      "seconds": 29.05,
+      "frame": "05-0029.05s.jpg",
+      "lines": [
+        {
+          "text": "@chartfanatics",
+          "confidence": 0.9044
+        },
+        {
+          "text": "ChartFanatics &",
+          "confidence": 0.7917
+        },
+        {
+          "text": "Reveals",
+          "confidence": 0.9643
+        },
+        {
+          "text": "His Million Dollar Prop Firm Strategy",
+          "confidence": 0.9655
+        },
+        {
+          "text": "DD",
+          "confidence": 0.9312
+        },
+        {
+          "text": "eae",
+          "confidence": 0.6501
+        },
+        {
+          "text": "&",
+          "confidence": 0.8425
+        },
+        {
+          "text": "-4",
+          "confidence": 0.7113
+        },
+        {
+          "text": "3",
+          "confidence": 0.9681
+        },
+        {
+          "text": "=",
+          "confidence": 0.8041
+        },
+        {
+          "text": "A",
+          "confidence": 0.9273
+        },
+        {
+          "text": "-4",
+          "confidence": 0.7018
+        },
+        {
+          "text": "2",
+          "confidence": 0.6934
+        },
+        {
+          "text": "497,",
+          "confidence": 0.8744
+        },
+        {
+          "text": "~4",
+          "confidence": 0.5929
+        },
+        {
+          "text": "our",
+          "confidence": 0.9579
+        },
+        {
+          "text": "4",
+          "confidence": 0.8566
+        }
+      ]
+    },
+    {
+      "seconds": 34.86,
+      "frame": "06-0034.86s.jpg",
+      "lines": [
+        {
+          "text": "ChartFanatics @",
+          "confidence": 0.7775
+        },
+        {
+          "text": "@chartfanatics",
+          "confidence": 0.8996
+        },
+        {
+          "text": "©",
+          "confidence": 0.57
+        },
+        {
+          "text": "Reveals",
+          "confidence": 0.9672
+        },
+        {
+          "text": "His Million Dollar Prop Firm Strategy",
+          "confidence": 0.9637
+        },
+        {
+          "text": "made",
+          "confidence": 0.6343
+        }
+      ]
+    },
+    {
+      "seconds": 40.67,
+      "frame": "07-0040.67s.jpg",
+      "lines": [
+        {
+          "text": "@chartfanatics",
+          "confidence": 0.8938
+        },
+        {
+          "text": "ChartFanatics &",
+          "confidence": 0.8394
+        },
+        {
+          "text": "Reveals",
+          "confidence": 0.965
+        },
+        {
+          "text": "His Million Dollar Prop Firm Strategy",
+          "confidence": 0.9664
+        },
+        {
+          "text": "nsteac",
+          "confidence": 0.7583
+        },
+        {
+          "text": "=",
+          "confidence": 0.5773
+        },
+        {
+          "text": "|",
+          "confidence": 0.8133
+        },
+        {
+          "text": "abics",
+          "confidence": 0.7154
+        }
+      ]
+    },
+    {
+      "seconds": 46.48,
+      "frame": "08-0046.48s.jpg",
+      "lines": [
+        {
+          "text": "@chartfanatics",
+          "confidence": 0.8649
+        },
+        {
+          "text": "ChartFanatics &",
+          "confidence": 0.7481
+        },
+        {
+          "text": "Reveals",
+          "confidence": 0.9659
+        },
+        {
+          "text": "His Million Dollar Prop Firm Strategy",
+          "confidence": 0.9669
+        },
+        {
+          "text": "\\",
+          "confidence": 0.9264
+        },
+        {
+          "text": "<4 shart:",
+          "confidence": 0.6349
+        }
+      ]
+    },
+    {
+      "seconds": 52.29,
+      "frame": "09-0052.29s.jpg",
+      "lines": [
+        {
+          "text": "@chartfanatics",
+          "confidence": 0.8739
+        },
+        {
+          "text": "ChartFanatics &",
+          "confidence": 0.8249
+        },
+        {
+          "text": "Reveals",
+          "confidence": 0.9666
+        },
+        {
+          "text": "His Million Dollar Prop Firm Strategy",
+          "confidence": 0.9658
+        },
+        {
+          "text": "Tr.",
+          "confidence": 0.6416
+        },
+        {
+          "text": "I will r",
+          "confidence": 0.7523
+        },
+        {
+          "text": "EEE",
+          "confidence": 0.5595
+        }
+      ]
+    },
+    {
+      "seconds": 58.1,
+      "frame": "10-0058.10s.jpg",
+      "lines": [
+        {
+          "text": "ChartFanatics @",
+          "confidence": 0.7429
+        },
+        {
+          "text": "cl inatics",
+          "confidence": 0.8005
+        },
+        {
+          "text": "©",
+          "confidence": 0.6217
+        },
+        {
+          "text": "Reveals",
+          "confidence": 0.9673
+        },
+        {
+          "text": "His Million Dollar Prop Firm Strategy",
+          "confidence": 0.9657
+        },
+        {
+          "text": "—",
+          "confidence": 0.7367
+        },
+        {
+          "text": "Ang",
+          "confidence": 0.8434
+        }
+      ]
+    },
+    {
+      "seconds": 63.91,
+      "frame": "11-0063.91s.jpg",
+      "lines": [
+        {
+          "text": "hat",
+          "confidence": 0.7376
+        },
+        {
+          "text": "inatics",
+          "confidence": 0.7646
+        },
+        {
+          "text": "Reveals",
+          "confidence": 0.9669
+        },
+        {
+          "text": "His Million Dollar Prop Firm Strategy",
+          "confidence": 0.965
+        },
+        {
+          "text": "he",
+          "confidence": 0.9675
+        },
+        {
+          "text": "trader",
+          "confidence": 0.9088
+        },
+        {
+          "text": "\\y",
+          "confidence": 0.7247
+        },
+        {
+          "text": "arG",
+          "confidence": 0.7524
+        },
+        {
+          "text": "qu",
+          "confidence": 0.6079
+        }
+      ]
+    },
+    {
+      "seconds": 69.72,
+      "frame": "12-0069.72s.jpg",
+      "lines": [
+        {
+          "text": "ChartFanatics &",
+          "confidence": 0.8225
+        },
+        {
+          "text": "inatics",
+          "confidence": 0.7545
+        },
+        {
+          "text": "Reveals",
+          "confidence": 0.9659
+        },
+        {
+          "text": "His Million Dollar Prop Firm Strategy",
+          "confidence": 0.9649
+        },
+        {
+          "text": "nonth",
+          "confidence": 0.8861
+        },
+        {
+          "text": "<a",
+          "confidence": 0.7168
+        }
+      ]
+    }
+  ]
+}

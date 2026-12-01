@@ -1,0 +1,115 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:20:59.931824+00:00",
+  "language": "en",
+  "language_probability": 0.9994244575500488,
+  "duration": 40.7278125,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.4,
+      "text": "On the 30 minute, find the accumulation and drag the volume profile across it.",
+      "avg_logprob": -0.09,
+      "no_speech_prob": 0.04
+    },
+    {
+      "start": 4.4,
+      "end": 5.68,
+      "text": "Don't chase the breakout.",
+      "avg_logprob": -0.09,
+      "no_speech_prob": 0.04
+    },
+    {
+      "start": 5.68,
+      "end": 10.0,
+      "text": "Wait for price to pull back to the POC, then enter for the continuation.",
+      "avg_logprob": -0.09,
+      "no_speech_prob": 0.04
+    },
+    {
+      "start": 10.0,
+      "end": 11.04,
+      "text": "Looks simple, right?",
+      "avg_logprob": -0.09,
+      "no_speech_prob": 0.04
+    },
+    {
+      "start": 11.04,
+      "end": 14.16,
+      "text": "Mark the accumulation, grab the volume profile.",
+      "avg_logprob": -0.09,
+      "no_speech_prob": 0.04
+    },
+    {
+      "start": 14.16,
+      "end": 15.44,
+      "text": "Don't chase the breakout.",
+      "avg_logprob": -0.09,
+      "no_speech_prob": 0.04
+    },
+    {
+      "start": 15.44,
+      "end": 19.28,
+      "text": "Wait for the pullback to the POC and enter for the continuation.",
+      "avg_logprob": -0.09,
+      "no_speech_prob": 0.04
+    },
+    {
+      "start": 19.28,
+      "end": 20.4,
+      "text": "Again, same thing.",
+      "avg_logprob": -0.09,
+      "no_speech_prob": 0.04
+    },
+    {
+      "start": 20.4,
+      "end": 22.96,
+      "text": "30 minute accumulation, grab the volume profile.",
+      "avg_logprob": -0.09,
+      "no_speech_prob": 0.04
+    },
+    {
+      "start": 22.96,
+      "end": 24.32,
+      "text": "Don't chase the breakout.",
+      "avg_logprob": -0.09,
+      "no_speech_prob": 0.04
+    },
+    {
+      "start": 24.32,
+      "end": 27.04,
+      "text": "Pull back to the POC, enter for the continuation.",
+      "avg_logprob": -0.09,
+      "no_speech_prob": 0.04
+    },
+    {
+      "start": 27.04,
+      "end": 29.76,
+      "text": "You'll see this same opportunity show up again and again.",
+      "avg_logprob": -0.09,
+      "no_speech_prob": 0.04
+    },
+    {
+      "start": 29.76,
+      "end": 33.92,
+      "text": "You just need to know your higher timeframe bias in combination with the volume profile.",
+      "avg_logprob": -0.156,
+      "no_speech_prob": 0.025
+    },
+    {
+      "start": 33.92,
+      "end": 37.52,
+      "text": "And if you want the 90% win rate gold signals we give every day,",
+      "avg_logprob": -0.156,
+      "no_speech_prob": 0.025
+    },
+    {
+      "start": 37.52,
+      "end": 40.72,
+      "text": "join the GenWealth community. Link in the pinned comment below.",
+      "avg_logprob": -0.156,
+      "no_speech_prob": 0.025
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "index": 171,
+  "creator": "RdY Investments",
+  "url": "https://www.facebook.com/share/v/1HV1e6KQMd/",
+  "group": "8:50 AM (10)",
+  "directory": "171-rdy-investments-1HV1e6KQMd",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:10:36.031217+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 5662613,
+    "sha256": "94e31c37a3d7ba4deb10ebecf99ee604506659d276c467eacd8964974d55765f",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:10:42.720113+00:00"
+  },
+  "title": "269K views · 7.2K reactions | Anatomy of a Reversal 📈📉 | RdY Investments",
+  "video_id": "2057168051493441",
+  "duration": 342.705,
+  "resolved_url": "https://m.facebook.com/watch/?v=2057168051493441&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.282416+00:00",
+  "review_method": "manual synthesis of the complete machine transcript and saved source material"
+}

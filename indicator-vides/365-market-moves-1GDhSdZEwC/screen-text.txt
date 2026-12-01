@@ -1,0 +1,95 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+| haven't lost a
+10 steps
+(js
+»
+3
+WAH
+Z,
+—
+au
+EG
+j
+« &y,
+
+[0.86s frame 01-0000.86s.jpg]
+| havent lost a
+10 steps that |
+few
+“Ly
+\
+(a
+S
+=
+—
+Ke
+
+[1.72s frame 02-0001.72s.jpg]
+| haven't lost a
+10 steps religiously,
+>
+SS
+=
+SS
+ig
+Nf
+\
+~S
+
+[2.58s frame 03-0002.58s.jpg]
+=
+| haven't lost a
+followed
+10 steps
+—
+AN \
+7
+A
+N
+\
+
+[3.44s frame 04-0003.44s.jpg]
+| haven't
+10 steps
+\
+—
+win
+by
+ies
+Z
+Z
+Z
+Sh.
+«
+SS
+
+[4.30s frame 05-0004.30s.jpg]
+| haven't tra
+10 steps that |
+a
+A
+ZZ
+&
+\
+
+[5.16s frame 06-0005.16s.jpg]
+lost a
+10 steps
+—
+(7
+SS
+
+[6.02s frame 07-0006.02s.jpg]
+| haven't lost a
+10 steps religiously,
+1
+4S
+2
+4
+S
+S
+iq
+7
+a

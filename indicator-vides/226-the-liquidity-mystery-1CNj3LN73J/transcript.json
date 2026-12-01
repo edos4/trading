@@ -1,0 +1,17 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:23:58.068375+00:00",
+  "language": "en",
+  "language_probability": 0.3747262954711914,
+  "duration": 23.2431875,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "You",
+      "avg_logprob": -0.882,
+      "no_speech_prob": 0.675
+    }
+  ]
+}

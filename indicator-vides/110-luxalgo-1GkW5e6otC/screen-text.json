@@ -1,0 +1,7811 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "is this trade",
+          "confidence": 0.9598
+        },
+        {
+          "text": "ME)",
+          "confidence": 0.6853
+        },
+        {
+          "text": "Ms:",
+          "confidence": 0.5648
+        },
+        {
+          "text": "S",
+          "confidence": 0.6931
+        },
+        {
+          "text": "S",
+          "confidence": 0.7494
+        }
+      ]
+    },
+    {
+      "seconds": 5.29,
+      "frame": "01-0005.29s.jpg",
+      "lines": [
+        {
+          "text": "H",
+          "confidence": 0.8202
+        },
+        {
+          "text": "you understand",
+          "confidence": 0.964
+        },
+        {
+          "text": "—",
+          "confidence": 0.7977
+        },
+        {
+          "text": "=",
+          "confidence": 0.7195
+        },
+        {
+          "text": "Ws",
+          "confidence": 0.596
+        },
+        {
+          "text": "N",
+          "confidence": 0.7919
+        }
+      ]
+    },
+    {
+      "seconds": 10.57,
+      "frame": "02-0010.57s.jpg",
+      "lines": [
+        {
+          "text": "congratulations",
+          "confidence": 0.9625
+        },
+        {
+          "text": "mS,",
+          "confidence": 0.6528
+        },
+        {
+          "text": "|",
+          "confidence": 0.6273
+        },
+        {
+          "text": "V",
+          "confidence": 0.6044
+        },
+        {
+          "text": "|",
+          "confidence": 0.6459
+        },
+        {
+          "text": "X",
+          "confidence": 0.5999
+        },
+        {
+          "text": "N",
+          "confidence": 0.9228
+        },
+        {
+          "text": "N",
+          "confidence": 0.8737
+        }
+      ]
+    },
+    {
+      "seconds": 15.86,
+      "frame": "03-0015.86s.jpg",
+      "lines": [
+        {
+          "text": "Dai",
+          "confidence": 0.6052
+        },
+        {
+          "text": "is",
+          "confidence": 0.9602
+        },
+        {
+          "text": "V",
+          "confidence": 0.8289
+        },
+        {
+          "text": "S",
+          "confidence": 0.7967
+        },
+        {
+          "text": "NS",
+          "confidence": 0.8153
+        }
+      ]
+    },
+    {
+      "seconds": 21.14,
+      "frame": "04-0021.14s.jpg",
+      "lines": [
+        {
+          "text": "Daily",
+          "confidence": 0.9686
+        },
+        {
+          "text": "in the middle",
+          "confidence": 0.9595
+        },
+        {
+          "text": "=",
+          "confidence": 0.7729
+        },
+        {
+          "text": "\\",
+          "confidence": 0.5857
+        },
+        {
+          "text": "V",
+          "confidence": 0.8712
+        },
+        {
+          "text": "SX",
+          "confidence": 0.6236
+        },
+        {
+          "text": "N",
+          "confidence": 0.8982
+        }
+      ]
+    },
+    {
+      "seconds": 26.43,
+      "frame": "05-0026.43s.jpg",
+      "lines": [
+        {
+          "text": "15m",
+          "confidence": 0.9621
+        },
+        {
+          "text": "Daily",
+          "confidence": 0.9685
+        },
+        {
+          "text": "N",
+          "confidence": 0.7896
+        },
+        {
+          "text": "N",
+          "confidence": 0.8856
+        },
+        {
+          "text": "SJ",
+          "confidence": 0.7764
+        }
+      ]
+    },
+    {
+      "seconds": 31.71,
+      "frame": "06-0031.71s.jpg",
+      "lines": [
+        {
+          "text": "Daily",
+          "confidence": 0.9686
+        },
+        {
+          "text": "15m",
+          "confidence": 0.9592
+        },
+        {
+          "text": "is anywhere",
+          "confidence": 0.9647
+        },
+        {
+          "text": "=",
+          "confidence": 0.8241
+        },
+        {
+          "text": "sz",
+          "confidence": 0.7119
+        },
+        {
+          "text": "a",
+          "confidence": 0.6024
+        },
+        {
+          "text": "N",
+          "confidence": 0.9173
+        },
+        {
+          "text": "N",
+          "confidence": 0.6932
+        }
+      ]
+    },
+    {
+      "seconds": 37.0,
+      "frame": "07-0037.00s.jpg",
+      "lines": [
+        {
+          "text": "15m",
+          "confidence": 0.9593
+        },
+        {
+          "text": "Daily",
+          "confidence": 0.9389
+        },
+        {
+          "text": "gets to the",
+          "confidence": 0.9656
+        },
+        {
+          "text": "ing",
+          "confidence": 0.5993
+        },
+        {
+          "text": "— =",
+          "confidence": 0.7144
+        },
+        {
+          "text": "We",
+          "confidence": 0.7669
+        },
+        {
+          "text": "=",
+          "confidence": 0.7835
+        },
+        {
+          "text": "V",
+          "confidence": 0.9283
+        },
+        {
+          "text": "Cty",
+          "confidence": 0.6768
+        },
+        {
+          "text": "Ay",
+          "confidence": 0.6271
+        },
+        {
+          "text": "7",
+          "confidence": 0.6393
+        },
+        {
+          "text": "N",
+          "confidence": 0.8235
+        },
+        {
+          "text": "S",
+          "confidence": 0.7098
+        }
+      ]
+    },
+    {
+      "seconds": 42.29,
+      "frame": "08-0042.29s.jpg",
+      "lines": [
+        {
+          "text": "Daily",
+          "confidence": 0.9569
+        },
+        {
+          "text": "15m",
+          "confidence": 0.9567
+        },
+        {
+          "text": "is just look",
+          "confidence": 0.9663
+        },
+        {
+          "text": ">",
+          "confidence": 0.6774
+        },
+        {
+          "text": "Wer.",
+          "confidence": 0.6755
+        },
+        {
+          "text": "=",
+          "confidence": 0.6191
+        },
+        {
+          "text": "Le",
+          "confidence": 0.6461
+        },
+        {
+          "text": "N",
+          "confidence": 0.7375
+        },
+        {
+          "text": "S",
+          "confidence": 0.9051
+        }
+      ]
+    },
+    {
+      "seconds": 47.57,
+      "frame": "09-0047.57s.jpg",
+      "lines": [
+        {
+          "text": "Daily",
+          "confidence": 0.9691
+        },
+        {
+          "text": "15m",
+          "confidence": 0.9596
+        },
+        {
+          "text": "look for that",
+          "confidence": 0.966
+        },
+        {
+          "text": "AX",
+          "confidence": 0.796
+        },
+        {
+          "text": "=",
+          "confidence": 0.5651
+        },
+        {
+          "text": "a7",
+          "confidence": 0.5598
+        },
+        {
+          "text": "4",
+          "confidence": 0.8146
+        },
+        {
+          "text": "S",
+          "confidence": 0.8471
+        }
+      ]
+    },
+    {
+      "seconds": 52.86,
+      "frame": "10-0052.86s.jpg",
+      "lines": [
+        {
+          "text": "15m",
+          "confidence": 0.9598
+        },
+        {
+          "text": "Daily",
+          "confidence": 0.9694
+        },
+        {
+          "text": "q",
+          "confidence": 0.6771
+        },
+        {
+          "text": "EE",
+          "confidence": 0.5979
+        },
+        {
+          "text": "S",
+          "confidence": 0.8653
+        },
+        {
+          "text": "S",
+          "confidence": 0.8822
+        }
+      ]
+    },
+    {
+      "seconds": 58.14,
+      "frame": "11-0058.14s.jpg",
+      "lines": [
+        {
+          "text": "15% x | Quant",
+          "confidence": 0.6574
+        },
+        {
+          "text": "Daily",
+          "confidence": 0.9305
+        },
+        {
+          "text": "15m",
+          "confidence": 0.9618
+        },
+        {
+          "text": "a",
+          "confidence": 0.7671
+        },
+        {
+          "text": "now all you gotta do",
+          "confidence": 0.9655
+        },
+        {
+          "text": ">",
+          "confidence": 0.7065
+        },
+        {
+          "text": "—",
+          "confidence": 0.6775
+        },
+        {
+          "text": "i",
+          "confidence": 0.5503
+        },
+        {
+          "text": "Ge",
+          "confidence": 0.621
+        },
+        {
+          "text": "re",
+          "confidence": 0.7133
+        },
+        {
+          "text": "S",
+          "confidence": 0.8955
+        }
+      ]
+    },
+    {
+      "seconds": 63.43,
+      "frame": "12-0063.43s.jpg",
+      "lines": [
+        {
+          "text": "‘vr ESI! 7,419.00 ¥ LuxAigo | Quant",
+          "confidence": 0.7955
+        },
+        {
+          "text": "Daily",
+          "confidence": 0.9609
+        },
+        {
+          "text": "15m",
+          "confidence": 0.9649
+        },
+        {
+          "text": "a",
+          "confidence": 0.7519
+        },
+        {
+          "text": "now all you gotta do",
+          "confidence": 0.9633
+        },
+        {
+          "text": "S@sz.",
+          "confidence": 0.653
+        },
+        {
+          "text": "_",
+          "confidence": 0.5617
+        },
+        {
+          "text": "a",
+          "confidence": 0.5545
+        },
+        {
+          "text": "S",
+          "confidence": 0.8602
+        }
+      ]
+    },
+    {
+      "seconds": 68.72,
+      "frame": "13-0068.72s.jpg",
+      "lines": [
+        {
+          "text": "@ x | LuxAlgo| Quant",
+          "confidence": 0.7274
+        },
+        {
+          "text": "X | @",
+          "confidence": 0.7402
+        },
+        {
+          "text": "Ca @-",
+          "confidence": 0.6259
+        },
+        {
+          "text": "What do you want to create?",
+          "confidence": 0.9576
+        },
+        {
+          "text": "From",
+          "confidence": 0.5786
+        },
+        {
+          "text": "Search Trending Scripts",
+          "confidence": 0.8255
+        },
+        {
+          "text": "Brainstorm",
+          "confidence": 0.8427
+        },
+        {
+          "text": "for an indicator",
+          "confidence": 0.7551
+        },
+        {
+          "text": "|",
+          "confidence": 0.6717
+        },
+        {
+          "text": "|",
+          "confidence": 0.7098
+        },
+        {
+          "text": "13000 AM",
+          "confidence": 0.7908
+        },
+        {
+          "text": "of sure",
+          "confidence": 0.6285
+        },
+        {
+          "text": "“Ti too can ake eros",
+          "confidence": 0.5905
+        },
+        {
+          "text": "a”",
+          "confidence": 0.7502
+        },
+        {
+          "text": "4",
+          "confidence": 0.7465
+        },
+        {
+          "text": "N",
+          "confidence": 0.7725
+        },
+        {
+          "text": "S",
+          "confidence": 0.7975
+        }
+      ]
+    },
+    {
+      "seconds": 74.0,
+      "frame": "14-0074.00s.jpg",
+      "lines": [
+        {
+          "text": "r",
+          "confidence": 0.6607
+        },
+        {
+          "text": "=",
+          "confidence": 0.6104
+        },
+        {
+          "text": "158",
+          "confidence": 0.582
+        },
+        {
+          "text": "h",
+          "confidence": 0.8668
+        },
+        {
+          "text": "\\",
+          "confidence": 0.8682
+        },
+        {
+          "text": "What do you want to create?",
+          "confidence": 0.9593
+        },
+        {
+          "text": "From Image",
+          "confidence": 0.9222
+        },
+        {
+          "text": "Search Trending Scripts",
+          "confidence": 0.8123
+        },
+        {
+          "text": "Ideas",
+          "confidence": 0.6184
+        },
+        {
+          "text": "for an indicator",
+          "confidence": 0.6559
+        },
+        {
+          "text": "|",
+          "confidence": 0.7903
+        },
+        {
+          "text": "|",
+          "confidence": 0.8284
+        },
+        {
+          "text": "|",
+          "confidence": 0.9651
+        },
+        {
+          "text": "|",
+          "confidence": 0.688
+        },
+        {
+          "text": "72028,",
+          "confidence": 0.7172
+        },
+        {
+          "text": "Past performance uur",
+          "confidence": 0.5776
+        },
+        {
+          "text": "‘Thi too can ake Read",
+          "confidence": 0.6326
+        },
+        {
+          "text": "fy",
+          "confidence": 0.5764
+        },
+        {
+          "text": "S",
+          "confidence": 0.7695
+        },
+        {
+          "text": "Igo",
+          "confidence": 0.6634
+        }
+      ]
+    },
+    {
+      "seconds": 79.29,
+      "frame": "15-0079.29s.jpg",
+      "lines": [
+        {
+          "text": "¥",
+          "confidence": 0.675
+        },
+        {
+          "text": "©",
+          "confidence": 0.6079
+        },
+        {
+          "text": "@",
+          "confidence": 0.7094
+        },
+        {
+          "text": "7980000",
+          "confidence": 0.6278
+        },
+        {
+          "text": "\\",
+          "confidence": 0.5787
+        },
+        {
+          "text": "|",
+          "confidence": 0.552
+        },
+        {
+          "text": "What do you want to create?",
+          "confidence": 0.9613
+        },
+        {
+          "text": "|",
+          "confidence": 0.8736
+        },
+        {
+          "text": "From mage",
+          "confidence": 0.6175
+        },
+        {
+          "text": "Search Trending Scripts",
+          "confidence": 0.7864
+        },
+        {
+          "text": "© Brainstorm",
+          "confidence": 0.7764
+        },
+        {
+          "text": "|",
+          "confidence": 0.9103
+        },
+        {
+          "text": "for an indicator",
+          "confidence": 0.6992
+        },
+        {
+          "text": "|",
+          "confidence": 0.9298
+        },
+        {
+          "text": "|",
+          "confidence": 0.9354
+        },
+        {
+          "text": "i",
+          "confidence": 0.7934
+        },
+        {
+          "text": "utr",
+          "confidence": 0.5697
+        },
+        {
+          "text": "“The ake eros",
+          "confidence": 0.6273
+        },
+        {
+          "text": "PM",
+          "confidence": 0.7537
+        },
+        {
+          "text": "My",
+          "confidence": 0.555
+        },
+        {
+          "text": "W:",
+          "confidence": 0.5965
+        },
+        {
+          "text": "4",
+          "confidence": 0.6048
+        }
+      ]
+    },
+    {
+      "seconds": 84.57,
+      "frame": "16-0084.57s.jpg",
+      "lines": [
+        {
+          "text": "west",
+          "confidence": 0.6359
+        },
+        {
+          "text": "12%",
+          "confidence": 0.9358
+        },
+        {
+          "text": "| Quant",
+          "confidence": 0.8069
+        },
+        {
+          "text": "Ask Gemini",
+          "confidence": 0.9335
+        },
+        {
+          "text": "€ >",
+          "confidence": 0.6466
+        },
+        {
+          "text": "My script",
+          "confidence": 0.8759
+        },
+        {
+          "text": "|",
+          "confidence": 0.8829
+        },
+        {
+          "text": "What do you want to create?",
+          "confidence": 0.9647
+        },
+        {
+          "text": "From mage",
+          "confidence": 0.7613
+        },
+        {
+          "text": "Search Trending Scripts",
+          "confidence": 0.8299
+        },
+        {
+          "text": "7500.00",
+          "confidence": 0.6493
+        },
+        {
+          "text": "Brainstorm",
+          "confidence": 0.8074
+        },
+        {
+          "text": "an neat",
+          "confidence": 0.6823
+        },
+        {
+          "text": "|",
+          "confidence": 0.783
+        },
+        {
+          "text": "|",
+          "confidence": 0.6306
+        },
+        {
+          "text": "| |",
+          "confidence": 0.9151
+        },
+        {
+          "text": "|",
+          "confidence": 0.8792
+        },
+        {
+          "text": "0M",
+          "confidence": 0.6335
+        },
+        {
+          "text": "‘51772026, PM",
+          "confidence": 0.6959
+        },
+        {
+          "text": "182026, AM",
+          "confidence": 0.838
+        },
+        {
+          "text": "Past performance",
+          "confidence": 0.5994
+        },
+        {
+          "text": "‘This ake eros",
+          "confidence": 0.6695
+        },
+        {
+          "text": "—",
+          "confidence": 0.6798
+        },
+        {
+          "text": "Zi",
+          "confidence": 0.5607
+        },
+        {
+          "text": "S",
+          "confidence": 0.7822
+        },
+        {
+          "text": "S",
+          "confidence": 0.6347
+        },
+        {
+          "text": "S",
+          "confidence": 0.8891
+        }
+      ]
+    },
+    {
+      "seconds": 89.86,
+      "frame": "17-0089.86s.jpg",
+      "lines": [
+        {
+          "text": "@ @ x",
+          "confidence": 0.9004
+        },
+        {
+          "text": "LuxAigo | Quant",
+          "confidence": 0.9229
+        },
+        {
+          "text": "x",
+          "confidence": 0.9619
+        },
+        {
+          "text": "@ Snapinsta",
+          "confidence": 0.9075
+        },
+        {
+          "text": "o-",
+          "confidence": 0.6448
+        },
+        {
+          "text": "4a",
+          "confidence": 0.6206
+        },
+        {
+          "text": "| want to create an indicator around",
+          "confidence": 0.8835
+        },
+        {
+          "text": "this idea.",
+          "confidence": 0.9492
+        },
+        {
+          "text": "«",
+          "confidence": 0.7737
+        },
+        {
+          "text": "<> Daily Range Rever",
+          "confidence": 0.7967
+        },
+        {
+          "text": "The indicator should display the",
+          "confidence": 0.9656
+        },
+        {
+          "text": "previous daily to the right of",
+          "confidence": 0.9579
+        },
+        {
+          "text": "// This Pine Scripte «",
+          "confidence": 0.9096
+        },
+        {
+          "text": "price. And piot a box. The box should",
+          "confidence": 0.9356
+        },
+        {
+          "text": "//@version=6",
+          "confidence": 0.7604
+        },
+        {
+          "text": "have the high and low as the bounds",
+          "confidence": 0.966
+        },
+        {
+          "text": "indicator{\"Daily Range",
+          "confidence": 0.7114
+        },
+        {
+          "text": "of the box and then a line the",
+          "confidence": 0.9056
+        },
+        {
+          "text": "middle.",
+          "confidence": 0.7947
+        },
+        {
+          "text": "// Inputs —-",
+          "confidence": 0.8492
+        },
+        {
+          "text": "groupVisual = “Visual",
+          "confidence": 0.9297
+        },
+        {
+          "text": "Then | want to plot John wick candies:",
+          "confidence": 0.9279
+        },
+        {
+          "text": "boxColor",
+          "confidence": 0.9128
+        },
+        {
+          "text": "=",
+          "confidence": 0.9591
+        },
+        {
+          "text": "that form only in the lower half of the",
+          "confidence": 0.9444
+        },
+        {
+          "text": "midLineColor = input.«",
+          "confidence": 0.8578
+        },
+        {
+          "text": "bex and the upper half of the box.",
+          "confidence": 0.9509
+        },
+        {
+          "text": "offset",
+          "confidence": 0.9593
+        },
+        {
+          "text": "=",
+          "confidence": 0.9538
+        },
+        {
+          "text": "input. ir",
+          "confidence": 0.7108
+        },
+        {
+          "text": "18",
+          "confidence": 0.7692
+        },
+        {
+          "text": "displaySize",
+          "confidence": 0.9259
+        },
+        {
+          "text": "=",
+          "confidence": 0.9675
+        },
+        {
+          "text": "The strategy is to wait for price to",
+          "confidence": 0.9523
+        },
+        {
+          "text": "11",
+          "confidence": 0.9284
+        },
+        {
+          "text": "extended to either side of the box.",
+          "confidence": 0.8907
+        },
+        {
+          "text": "=",
+          "confidence": 0.8557
+        },
+        {
+          "text": "once its in roughly 25% of the upper",
+          "confidence": 0.9382
+        },
+        {
+          "text": "12",
+          "confidence": 0.964
+        },
+        {
+          "text": "groupSignal",
+          "confidence": 0.9004
+        },
+        {
+          "text": "“Signal",
+          "confidence": 0.7264
+        },
+        {
+          "text": "side or 25% of the lower side of the",
+          "confidence": 0.9625
+        },
+        {
+          "text": "13",
+          "confidence": 0.9602
+        },
+        {
+          "text": "input. it",
+          "confidence": 0.6328
+        },
+        {
+          "text": "previous daily box look for a john",
+          "confidence": 0.9057
+        },
+        {
+          "text": "14",
+          "confidence": 0.9659
+        },
+        {
+          "text": "wick candle to take an entry.",
+          "confidence": 0.9171
+        },
+        {
+          "text": "15",
+          "confidence": 0.968
+        },
+        {
+          "text": "cooldown",
+          "confidence": 0.7471
+        },
+        {
+          "text": "16",
+          "confidence": 0.9644
+        },
+        {
+          "text": "=",
+          "confidence": 0.9574
+        },
+        {
+          "text": "17",
+          "confidence": 0.9459
+        },
+        {
+          "text": "bearColor",
+          "confidence": 0.9123
+        },
+        {
+          "text": "=",
+          "confidence": 0.9034
+        },
+        {
+          "text": "18",
+          "confidence": 0.9586
+        },
+        {
+          "text": "19",
+          "confidence": 0.9662
+        },
+        {
+          "text": "// Data",
+          "confidence": 0.9113
+        },
+        {
+          "text": "Fetching -",
+          "confidence": 0.9251
+        },
+        {
+          "text": "26",
+          "confidence": 0.775
+        },
+        {
+          "text": "prevLow,",
+          "confidence": 0.8347
+        },
+        {
+          "text": "21",
+          "confidence": 0.959
+        },
+        {
+          "text": "currHigh, «",
+          "confidence": 0.8699
+        },
+        {
+          "text": "22",
+          "confidence": 0.9679
+        },
+        {
+          "text": "23",
+          "confidence": 0.9681
+        },
+        {
+          "text": "—= Logic ——",
+          "confidence": 0.7626
+        },
+        {
+          "text": "24",
+          "confidence": 0.969
+        },
+        {
+          "text": "float rangeDaily",
+          "confidence": 0.9203
+        },
+        {
+          "text": "pre",
+          "confidence": 0.9647
+        },
+        {
+          "text": "25",
+          "confidence": 0.969
+        },
+        {
+          "text": "float upper25",
+          "confidence": 0.9058
+        },
+        {
+          "text": "pre",
+          "confidence": 0.9594
+        },
+        {
+          "text": "26",
+          "confidence": 0.9696
+        },
+        {
+          "text": "float",
+          "confidence": 0.9176
+        },
+        {
+          "text": "pre",
+          "confidence": 0.9575
+        },
+        {
+          "text": "27",
+          "confidence": 0.9678
+        },
+        {
+          "text": "float midLevel",
+          "confidence": 0.8936
+        },
+        {
+          "text": "pre",
+          "confidence": 0.9582
+        },
+        {
+          "text": "created the Dally Range Wick",
+          "confidence": 0.92
+        },
+        {
+          "text": "28",
+          "confidence": 0.9692
+        },
+        {
+          "text": "‘Strategy indicator based on your",
+          "confidence": 0.9406
+        },
+        {
+          "text": "\"4",
+          "confidence": 0.6357
+        },
+        {
+          "text": "=",
+          "confidence": 0.8925
+        },
+        {
+          "text": "Ww",
+          "confidence": 0.7576
+        }
+      ]
+    },
+    {
+      "seconds": 95.14,
+      "frame": "18-0095.14s.jpg",
+      "lines": [
+        {
+          "text": "@ @ x",
+          "confidence": 0.8456
+        },
+        {
+          "text": "@ | Quant",
+          "confidence": 0.8944
+        },
+        {
+          "text": "x",
+          "confidence": 0.9635
+        },
+        {
+          "text": "@ Snapinsta",
+          "confidence": 0.8995
+        },
+        {
+          "text": "o-",
+          "confidence": 0.7289
+        },
+        {
+          "text": "4",
+          "confidence": 0.772
+        },
+        {
+          "text": "| want to create an indicator around",
+          "confidence": 0.8724
+        },
+        {
+          "text": "G",
+          "confidence": 0.7193
+        },
+        {
+          "text": "this idea.",
+          "confidence": 0.9523
+        },
+        {
+          "text": "«",
+          "confidence": 0.9138
+        },
+        {
+          "text": "lo",
+          "confidence": 0.6283
+        },
+        {
+          "text": "<> Daily Range Rever",
+          "confidence": 0.8136
+        },
+        {
+          "text": "The indicator should display the",
+          "confidence": 0.9627
+        },
+        {
+          "text": "previous daily to the right of",
+          "confidence": 0.9579
+        },
+        {
+          "text": "// This Pine Scripte «",
+          "confidence": 0.9186
+        },
+        {
+          "text": "price. And plot a box. The box should",
+          "confidence": 0.9331
+        },
+        {
+          "text": "//@version=6",
+          "confidence": 0.7636
+        },
+        {
+          "text": "g",
+          "confidence": 0.6919
+        },
+        {
+          "text": "have the high and low as the bounds",
+          "confidence": 0.9647
+        },
+        {
+          "text": "indicator{\"Daily Range",
+          "confidence": 0.9056
+        },
+        {
+          "text": "of the box and then a line down the",
+          "confidence": 0.9419
+        },
+        {
+          "text": "middle.",
+          "confidence": 0.6596
+        },
+        {
+          "text": "// -—— Inputs",
+          "confidence": 0.7046
+        },
+        {
+          "text": "groupVisual = “Visual",
+          "confidence": 0.9139
+        },
+        {
+          "text": "Then | want to plot John wick candies",
+          "confidence": 0.9223
+        },
+        {
+          "text": "boxColor",
+          "confidence": 0.9127
+        },
+        {
+          "text": "a",
+          "confidence": 0.7923
+        },
+        {
+          "text": "=",
+          "confidence": 0.9222
+        },
+        {
+          "text": "input. cc",
+          "confidence": 0.836
+        },
+        {
+          "text": "‘that form only in the lower half of the",
+          "confidence": 0.9402
+        },
+        {
+          "text": "midLineColor = input.«",
+          "confidence": 0.8202
+        },
+        {
+          "text": "and upper half of the box.",
+          "confidence": 0.9425
+        },
+        {
+          "text": "offset",
+          "confidence": 0.9601
+        },
+        {
+          "text": "=",
+          "confidence": 0.9433
+        },
+        {
+          "text": "input. ir",
+          "confidence": 0.7363
+        },
+        {
+          "text": "18",
+          "confidence": 0.7804
+        },
+        {
+          "text": "displaySize",
+          "confidence": 0.9191
+        },
+        {
+          "text": "=",
+          "confidence": 0.9664
+        },
+        {
+          "text": "The strategy is to wait for price to",
+          "confidence": 0.9455
+        },
+        {
+          "text": "11",
+          "confidence": 0.8219
+        },
+        {
+          "text": "extended to either side of the box.",
+          "confidence": 0.9144
+        },
+        {
+          "text": "once its in roughly 25% of the upper",
+          "confidence": 0.9327
+        },
+        {
+          "text": "12",
+          "confidence": 0.9621
+        },
+        {
+          "text": "groupSignal",
+          "confidence": 0.9144
+        },
+        {
+          "text": "“Signal",
+          "confidence": 0.7204
+        },
+        {
+          "text": "side or 25% of the lower side of the",
+          "confidence": 0.9656
+        },
+        {
+          "text": "13",
+          "confidence": 0.9573
+        },
+        {
+          "text": "previous daily box look for a john",
+          "confidence": 0.9159
+        },
+        {
+          "text": "14",
+          "confidence": 0.9672
+        },
+        {
+          "text": "15",
+          "confidence": 0.9681
+        },
+        {
+          "text": "cooldown",
+          "confidence": 0.7547
+        },
+        {
+          "text": "16",
+          "confidence": 0.9691
+        },
+        {
+          "text": "bullColor",
+          "confidence": 0.6289
+        },
+        {
+          "text": "=",
+          "confidence": 0.9128
+        },
+        {
+          "text": "17",
+          "confidence": 0.9247
+        },
+        {
+          "text": "bearColor",
+          "confidence": 0.8994
+        },
+        {
+          "text": "=",
+          "confidence": 0.8361
+        },
+        {
+          "text": "input.ce",
+          "confidence": 0.7859
+        },
+        {
+          "text": "18",
+          "confidence": 0.9594
+        },
+        {
+          "text": "19",
+          "confidence": 0.9659
+        },
+        {
+          "text": "// Data",
+          "confidence": 0.9251
+        },
+        {
+          "text": "Fetching -",
+          "confidence": 0.9299
+        },
+        {
+          "text": "28",
+          "confidence": 0.7439
+        },
+        {
+          "text": "[prevHigh, prevLow,",
+          "confidence": 0.8547
+        },
+        {
+          "text": "21",
+          "confidence": 0.9606
+        },
+        {
+          "text": "currHigh, «",
+          "confidence": 0.8609
+        },
+        {
+          "text": "22",
+          "confidence": 0.9681
+        },
+        {
+          "text": "23",
+          "confidence": 0.9661
+        },
+        {
+          "text": "24",
+          "confidence": 0.9684
+        },
+        {
+          "text": "float rangeDaily",
+          "confidence": 0.9209
+        },
+        {
+          "text": "pre",
+          "confidence": 0.963
+        },
+        {
+          "text": "25",
+          "confidence": 0.9651
+        },
+        {
+          "text": "float upper25",
+          "confidence": 0.9245
+        },
+        {
+          "text": "pre",
+          "confidence": 0.9577
+        },
+        {
+          "text": "26",
+          "confidence": 0.9697
+        },
+        {
+          "text": "float Lower25",
+          "confidence": 0.7751
+        },
+        {
+          "text": "pre",
+          "confidence": 0.9576
+        },
+        {
+          "text": "27",
+          "confidence": 0.9632
+        },
+        {
+          "text": "float midLevel",
+          "confidence": 0.8698
+        },
+        {
+          "text": "pre",
+          "confidence": 0.9584
+        },
+        {
+          "text": "created the Dally Range Wick",
+          "confidence": 0.9443
+        },
+        {
+          "text": "28",
+          "confidence": 0.9657
+        },
+        {
+          "text": "‘Strategy indicator based on your",
+          "confidence": 0.9384
+        },
+        {
+          "text": "=>",
+          "confidence": 0.8352
+        }
+      ]
+    },
+    {
+      "seconds": 100.43,
+      "frame": "19-0100.43s.jpg",
+      "lines": [
+        {
+          "text": "© ¥",
+          "confidence": 0.6711
+        },
+        {
+          "text": "x",
+          "confidence": 0.9526
+        },
+        {
+          "text": "x",
+          "confidence": 0.9618
+        },
+        {
+          "text": "@",
+          "confidence": 0.7454
+        },
+        {
+          "text": "x",
+          "confidence": 0.9617
+        },
+        {
+          "text": "+",
+          "confidence": 0.9649
+        },
+        {
+          "text": "Ask Gemini",
+          "confidence": 0.9422
+        },
+        {
+          "text": "| Quant",
+          "confidence": 0.9229
+        },
+        {
+          "text": "=",
+          "confidence": 0.8037
+        },
+        {
+          "text": "S",
+          "confidence": 0.6225
+        },
+        {
+          "text": "aw)",
+          "confidence": 0.5505
+        },
+        {
+          "text": "&",
+          "confidence": 0.7432
+        },
+        {
+          "text": "a",
+          "confidence": 0.9334
+        },
+        {
+          "text": "to ereate an indicator around",
+          "confidence": 0.7786
+        },
+        {
+          "text": "this idea.",
+          "confidence": 0.6007
+        },
+        {
+          "text": "«",
+          "confidence": 0.6508
+        },
+        {
+          "text": "°",
+          "confidence": 0.8646
+        },
+        {
+          "text": "Daily Range",
+          "confidence": 0.8478
+        },
+        {
+          "text": "“The indicator should the",
+          "confidence": 0.8065
+        },
+        {
+          "text": "previous daly candle to the right of",
+          "confidence": 0.8525
+        },
+        {
+          "text": "// This Pine Script® code is subject to the terms of the Mozilla Public License 2",
+          "confidence": 0.9039
+        },
+        {
+          "text": "price. And pit a box. The box should",
+          "confidence": 0.865
+        },
+        {
+          "text": "//eversion=6",
+          "confidence": 0.6634
+        },
+        {
+          "text": "have the high and low as the bounds,",
+          "confidence": 0.8624
+        },
+        {
+          "text": "indicator(\"Daily Range Reversals\", overlay = true, max_boxes_count = 500, max_Lines_count = 500)",
+          "confidence": 0.8506
+        },
+        {
+          "text": "‘of the box and then down the",
+          "confidence": 0.8939
+        },
+        {
+          "text": "Inputs —-",
+          "confidence": 0.8297
+        },
+        {
+          "text": "groupVisual",
+          "confidence": 0.6933
+        },
+        {
+          "text": "Settings\"",
+          "confidence": 0.8892
+        },
+        {
+          "text": "“Then | plot John wick candles",
+          "confidence": 0.7518
+        },
+        {
+          "text": "boxColor",
+          "confidence": 0.7493
+        },
+        {
+          "text": "0), \"Daily Box group = groupVisual)",
+          "confidence": 0.9139
+        },
+        {
+          "text": "‘that form ony in the lower half ofthe",
+          "confidence": 0.8101
+        },
+        {
+          "text": "midLineColor = input.color(color.new(#9c27b0, 50),",
+          "confidence": 0.7643
+        },
+        {
+          "text": "‘Midpoint Line Color\", group =",
+          "confidence": 0.9141
+        },
+        {
+          "text": "roupVisual)",
+          "confidence": 0.681
+        },
+        {
+          "text": "box and the upper hal of the box.",
+          "confidence": 0.8279
+        },
+        {
+          "text": "offset",
+          "confidence": 0.9637
+        },
+        {
+          "text": "input.",
+          "confidence": 0.9251
+        },
+        {
+          "text": "\"Visual Offset (Bars)",
+          "confidence": 0.8613
+        },
+        {
+          "text": "©, group = groupVisual)",
+          "confidence": 0.8689
+        },
+        {
+          "text": "“The to walt for price to",
+          "confidence": 0.7812
+        },
+        {
+          "text": "displaySize",
+          "confidence": 0.8899
+        },
+        {
+          "text": "input. int(30,",
+          "confidence": 0.7412
+        },
+        {
+          "text": "“Display Width\", minval",
+          "confidence": 0.8232
+        },
+        {
+          "text": "group = groupVisual)",
+          "confidence": 0.9017
+        },
+        {
+          "text": "‘extended to elther side ofthe box.",
+          "confidence": 0.8044
+        },
+        {
+          "text": "u",
+          "confidence": 0.7749
+        },
+        {
+          "text": "2",
+          "confidence": 0.608
+        },
+        {
+          "text": "groupSignal",
+          "confidence": 0.6394
+        },
+        {
+          "text": "Signal Logic",
+          "confidence": 0.8372
+        },
+        {
+          "text": "& Filterin",
+          "confidence": 0.8072
+        },
+        {
+          "text": "‘once its 25% of the upper",
+          "confidence": 0.9384
+        },
+        {
+          "text": "B",
+          "confidence": 0.7786
+        },
+        {
+          "text": "side ot 25% of the lower side of the",
+          "confidence": 0.7834
+        },
+        {
+          "text": "voIMA",
+          "confidence": 0.6484
+        },
+        {
+          "text": "input. int(2@,",
+          "confidence": 0.7341
+        },
+        {
+          "text": "\"Volume Average Lengt!",
+          "confidence": 0.8219
+        },
+        {
+          "text": "minval",
+          "confidence": 0.7426
+        },
+        {
+          "text": "1, group",
+          "confidence": 0.7503
+        },
+        {
+          "text": "previous daly box look",
+          "confidence": 0.8555
+        },
+        {
+          "text": "4",
+          "confidence": 0.6886
+        },
+        {
+          "text": "input. float (2,",
+          "confidence": 0.7642
+        },
+        {
+          "text": "Volune Multiplier\", minval = 0.1, step =",
+          "confidence": 0.8966
+        },
+        {
+          "text": "1, tooltip = \"Signal volume mu",
+          "confidence": 0.8512
+        },
+        {
+          "text": "‘wick candle to take an entry.",
+          "confidence": 0.8517
+        },
+        {
+          "text": "15",
+          "confidence": 0.6293
+        },
+        {
+          "text": "cooldown",
+          "confidence": 0.8716
+        },
+        {
+          "text": "input. int(3,",
+          "confidence": 0.8688
+        },
+        {
+          "text": "ignal Cooldown (Bars)\",",
+          "confidence": 0.7405
+        },
+        {
+          "text": "1, group",
+          "confidence": 0.8638
+        },
+        {
+          "text": "16",
+          "confidence": 0.8557
+        },
+        {
+          "text": "input. color(#089981, \"Bullish Signal Color\", group",
+          "confidence": 0.7562
+        },
+        {
+          "text": "input.",
+          "confidence": 0.7892
+        },
+        {
+          "text": "\"Bearish Signal Color\", group = groupSignal)",
+          "confidence": 0.909
+        },
+        {
+          "text": "18",
+          "confidence": 0.9168
+        },
+        {
+          "text": "19",
+          "confidence": 0.7222
+        },
+        {
+          "text": "/ data",
+          "confidence": 0.7615
+        },
+        {
+          "text": "Fetching",
+          "confidence": 0.9325
+        },
+        {
+          "text": "20",
+          "confidence": 0.9292
+        },
+        {
+          "text": "prevOpen, prevClose] =",
+          "confidence": 0.8866
+        },
+        {
+          "text": "op",
+          "confidence": 0.8725
+        },
+        {
+          "text": "a",
+          "confidence": 0.8706
+        },
+        {
+          "text": "request. security(syminfo.tickerid,",
+          "confidence": 0.7705
+        },
+        {
+          "text": "5",
+          "confidence": 0.5783
+        },
+        {
+          "text": "high, low, cl",
+          "confidence": 0.9022
+        },
+        {
+          "text": "2",
+          "confidence": 0.9456
+        },
+        {
+          "text": "23",
+          "confidence": 0.7578
+        },
+        {
+          "text": "Logic",
+          "confidence": 0.9599
+        },
+        {
+          "text": "24",
+          "confidence": 0.8577
+        },
+        {
+          "text": "float rangeDaily",
+          "confidence": 0.6863
+        },
+        {
+          "text": "~",
+          "confidence": 0.6074
+        },
+        {
+          "text": "25",
+          "confidence": 0.6037
+        },
+        {
+          "text": "float upper25",
+          "confidence": 0.7445
+        },
+        {
+          "text": "~ rangeDaily + 0.25",
+          "confidence": 0.8027
+        },
+        {
+          "text": "26",
+          "confidence": 0.9596
+        },
+        {
+          "text": "float lower25",
+          "confidence": 0.8497
+        },
+        {
+          "text": "= + rangeDaily + 0.25",
+          "confidence": 0.9115
+        },
+        {
+          "text": "27",
+          "confidence": 0.7875
+        },
+        {
+          "text": "float midLevet",
+          "confidence": 0.7598
+        },
+        {
+          "text": "+ rangeDaily +",
+          "confidence": 0.766
+        },
+        {
+          "text": "5",
+          "confidence": 0.9274
+        },
+        {
+          "text": "created the Dally Range Wick",
+          "confidence": 0.9294
+        },
+        {
+          "text": "28",
+          "confidence": 0.883
+        },
+        {
+          "text": "‘Strategy indicator based on your",
+          "confidence": 0.9333
+        },
+        {
+          "text": "29",
+          "confidence": 0.9578
+        },
+        {
+          "text": "11 Volume",
+          "confidence": 0.6573
+        },
+        {
+          "text": "Logic",
+          "confidence": 0.9492
+        },
+        {
+          "text": "30",
+          "confidence": 0.9331
+        },
+        {
+          "text": "ta.sma(volune,",
+          "confidence": 0.7138
+        },
+        {
+          "text": "31",
+          "confidence": 0.9541
+        },
+        {
+          "text": "highvot",
+          "confidence": 0.5781
+        },
+        {
+          "text": "volume > (avgVol",
+          "confidence": 0.8321
+        },
+        {
+          "text": "Key Features:",
+          "confidence": 0.9649
+        },
+        {
+          "text": "32",
+          "confidence": 0.9473
+        },
+        {
+          "text": "3",
+          "confidence": 0.9248
+        },
+        {
+          "text": "// Detect Daily Start",
+          "confidence": 0.9183
+        },
+        {
+          "text": "4",
+          "confidence": 0.6338
+        },
+        {
+          "text": "Dally Range Box: Displays",
+          "confidence": 0.9308
+        },
+        {
+          "text": "34",
+          "confidence": 0.9508
+        },
+        {
+          "text": "box to the right of the",
+          "confidence": 0.7047
+        },
+        {
+          "text": "bool = ta.change(tine(\"D\")) != 0",
+          "confidence": 0.7925
+        },
+        {
+          "text": "‘current price representing the",
+          "confidence": 0.8856
+        },
+        {
+          "text": "35",
+          "confidence": 0.822
+        },
+        {
+          "text": "36",
+          "confidence": 0.9119
+        },
+        {
+          "text": "Pattern Detection —",
+          "confidence": 0.8985
+        },
+        {
+          "text": "previous day's High-Low range,",
+          "confidence": 0.8057
+        },
+        {
+          "text": "37",
+          "confidence": 0.7776
+        },
+        {
+          "text": "the 50% midpoint ine,",
+          "confidence": 0.7294
+        },
+        {
+          "text": "bodySize",
+          "confidence": 0.8627
+        },
+        {
+          "text": "math.abs(close ~ open)",
+          "confidence": 0.7713
+        },
+        {
+          "text": "38",
+          "confidence": 0.9363
+        },
+        {
+          "text": "= high ~ math.max(open, close)",
+          "confidence": 0.9291
+        },
+        {
+          "text": "Previous Dally Candle: Draws",
+          "confidence": 0.8073
+        },
+        {
+          "text": "39",
+          "confidence": 0.8913
+        },
+        {
+          "text": "low ~ math.min(open, close)",
+          "confidence": 0.8246
+        },
+        {
+          "text": "visual representation of the previous",
+          "confidence": 0.7779
+        },
+        {
+          "text": "40",
+          "confidence": 0.8711
+        },
+        {
+          "text": "candle (body and wicks)",
+          "confidence": 0.8481
+        },
+        {
+          "text": "a",
+          "confidence": 0.7295
+        },
+        {
+          "text": "the box for quick context.",
+          "confidence": 0.8616
+        },
+        {
+          "text": "42",
+          "confidence": 0.7537
+        },
+        {
+          "text": "bool isEngutfingBult",
+          "confidence": 0.7299
+        },
+        {
+          "text": "=",
+          "confidence": 0.8388
+        },
+        {
+          "text": "close > open and < and open <= close[1] and close >=",
+          "confidence": 0.9001
+        },
+        {
+          "text": "John Wiek Detection:",
+          "confidence": 0.7597
+        },
+        {
+          "text": "43",
+          "confidence": 0.7016
+        },
+        {
+          "text": "bool isEngulfingBear",
+          "confidence": 0.7238
+        },
+        {
+          "text": "close < open and > and open >= close[1] and close <=",
+          "confidence": 0.9039
+        },
+        {
+          "text": "44",
+          "confidence": 0.7893
+        },
+        {
+          "text": "bare) where the wick is",
+          "confidence": 0.8426
+        },
+        {
+          "text": "45",
+          "confidence": 0.7949
+        },
+        {
+          "text": "1/2.",
+          "confidence": 0.6375
+        },
+        {
+          "text": "Shooting Stars",
+          "confidence": 0.8905
+        },
+        {
+          "text": "‘significantly the body",
+          "confidence": 0.8336
+        },
+        {
+          "text": "46",
+          "confidence": 0.8942
+        },
+        {
+          "text": "bool isHanmer",
+          "confidence": 0.8267
+        },
+        {
+          "text": "a 2x, but you can adjust",
+          "confidence": 0.8577
+        },
+        {
+          "text": "> bodySize * 2 and upperWick < « 0.",
+          "confidence": 0.8518
+        },
+        {
+          "text": "47",
+          "confidence": 0.6791
+        },
+        {
+          "text": "bool isStar",
+          "confidence": 0.8249
+        },
+        {
+          "text": "upperWick > bodySize 2 and lowerWick < 0.3",
+          "confidence": 0.8276
+        },
+        {
+          "text": "thie in the settings).",
+          "confidence": 0.7598
+        },
+        {
+          "text": "48",
+          "confidence": 0.8904
+        },
+        {
+          "text": "‘Strategle Entry Zonee: Only",
+          "confidence": 0.8212
+        },
+        {
+          "text": "49",
+          "confidence": 0.9592
+        },
+        {
+          "text": "Logic",
+          "confidence": 0.7837
+        },
+        {
+          "text": "‘riggers signals when a John Wick",
+          "confidence": 0.8645
+        },
+        {
+          "text": "50",
+          "confidence": 0.7268
+        },
+        {
+          "text": "var int lastSignalBar =",
+          "confidence": 0.9371
+        },
+        {
+          "text": "‘candle forms within the upper 25%",
+          "confidence": 0.8037
+        },
+        {
+          "text": "51",
+          "confidence": 0.8536
+        },
+        {
+          "text": "bool cooldownActive = (bar_index lastSignalBar) < cooldown",
+          "confidence": 0.873
+        },
+        {
+          "text": "lower 25% ofthe previous",
+          "confidence": 0.8989
+        },
+        {
+          "text": "52",
+          "confidence": 0.888
+        },
+        {
+          "text": "range.",
+          "confidence": 0.7686
+        },
+        {
+          "text": "53",
+          "confidence": 0.8352
+        },
+        {
+          "text": "// Conbine Signals with Zone and Volune",
+          "confidence": 0.8832
+        },
+        {
+          "text": "54",
+          "confidence": 0.7517
+        },
+        {
+          "text": "bool",
+          "confidence": 0.9069
+        },
+        {
+          "text": "or isHamer) and low <= lower25 and highVol and not cooldownActive",
+          "confidence": 0.8457
+        },
+        {
+          "text": "55",
+          "confidence": 0.8358
+        },
+        {
+          "text": "How to use it:",
+          "confidence": 0.9454
+        },
+        {
+          "text": "bool bearSignal",
+          "confidence": 0.8395
+        },
+        {
+          "text": "or isStar) and high >= upper25 and highVol and not",
+          "confidence": 0.9286
+        },
+        {
+          "text": "56",
+          "confidence": 0.9074
+        },
+        {
+          "text": "41 for price",
+          "confidence": 0.8124
+        },
+        {
+          "text": "57",
+          "confidence": 0.5932
+        },
+        {
+          "text": "if bullSignal or bearSignat",
+          "confidence": 0.7369
+        },
+        {
+          "text": "‘to move into the «",
+          "confidence": 0.8096
+        },
+        {
+          "text": "58",
+          "confidence": 0.6635
+        },
+        {
+          "text": "bar_index",
+          "confidence": 0.6762
+        },
+        {
+          "text": "zones ofthe previous",
+          "confidence": 0.8197
+        },
+        {
+          "text": "59",
+          "confidence": 0.8159
+        },
+        {
+          "text": "60",
+          "confidence": 0.823
+        },
+        {
+          "text": "~— Visuals",
+          "confidence": 0.7463
+        },
+        {
+          "text": "Ask for on indicator",
+          "confidence": 0.7312
+        },
+        {
+          "text": "61",
+          "confidence": 0.8708
+        },
+        {
+          "text": "na",
+          "confidence": 0.8613
+        },
+        {
+          "text": "var box",
+          "confidence": 0.9383
+        },
+        {
+          "text": "a",
+          "confidence": 0.8241
+        },
+        {
+          "text": "62",
+          "confidence": 0.9281
+        },
+        {
+          "text": "var Line overlayMid = na",
+          "confidence": 0.8044
+        },
+        {
+          "text": "6",
+          "confidence": 0.7049
+        },
+        {
+          "text": "Past performance ute",
+          "confidence": 0.6263
+        },
+        {
+          "text": "64",
+          "confidence": 0.9337
+        },
+        {
+          "text": "“This Read",
+          "confidence": 0.5992
+        },
+        {
+          "text": "Af",
+          "confidence": 0.6093
+        },
+        {
+          "text": "—",
+          "confidence": 0.7881
+        },
+        {
+          "text": "=",
+          "confidence": 0.9261
+        },
+        {
+          "text": "Pr:",
+          "confidence": 0.6323
+        },
+        {
+          "text": "es",
+          "confidence": 0.6438
+        },
+        {
+          "text": "-",
+          "confidence": 0.5845
+        },
+        {
+          "text": ".",
+          "confidence": 0.6263
+        },
+        {
+          "text": "¥",
+          "confidence": 0.6301
+        },
+        {
+          "text": "|",
+          "confidence": 0.8563
+        },
+        {
+          "text": "{",
+          "confidence": 0.5907
+        }
+      ]
+    },
+    {
+      "seconds": 105.72,
+      "frame": "20-0105.72s.jpg",
+      "lines": [
+        {
+          "text": "© © © x | Quant",
+          "confidence": 0.7344
+        },
+        {
+          "text": "X | @ x +",
+          "confidence": 0.7788
+        },
+        {
+          "text": "Ask Gemini",
+          "confidence": 0.9529
+        },
+        {
+          "text": "€ > tradingview.comjchart/SeikJWsM/",
+          "confidence": 0.7575
+        },
+        {
+          "text": "42>",
+          "confidence": 0.5611
+        },
+        {
+          "text": "IFVG Alerts",
+          "confidence": 0.7197
+        },
+        {
+          "text": "6",
+          "confidence": 0.8745
+        },
+        {
+          "text": "L",
+          "confidence": 0.8349
+        },
+        {
+          "text": "L",
+          "confidence": 0.8144
+        },
+        {
+          "text": "(4)",
+          "confidence": 0.6105
+        },
+        {
+          "text": "rece ED",
+          "confidence": 0.6138
+        },
+        {
+          "text": "© S&P 500 E-mini 15-CME ©",
+          "confidence": 0.8044
+        },
+        {
+          "text": "=|",
+          "confidence": 0.7577
+        },
+        {
+          "text": "=",
+          "confidence": 0.9599
+        },
+        {
+          "text": "Daily Range Reversals",
+          "confidence": 0.9517
+        },
+        {
+          "text": "7,580.00",
+          "confidence": 0.9475
+        },
+        {
+          "text": "7,560.00",
+          "confidence": 0.9445
+        },
+        {
+          "text": "7,540.00",
+          "confidence": 0.8423
+        },
+        {
+          "text": "7,520.00",
+          "confidence": 0.8881
+        },
+        {
+          "text": "7,500.00",
+          "confidence": 0.5803
+        },
+        {
+          "text": "7,480.00",
+          "confidence": 0.7476
+        },
+        {
+          "text": "7,460.00",
+          "confidence": 0.9142
+        },
+        {
+          "text": "7,440.00",
+          "confidence": 0.8854
+        },
+        {
+          "text": "a",
+          "confidence": 0.6919
+        },
+        {
+          "text": "@ 7428.50",
+          "confidence": 0.6458
+        },
+        {
+          "text": "7,400.00",
+          "confidence": 0.9212
+        },
+        {
+          "text": "\"",
+          "confidence": 0.8037
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6339
+        },
+        {
+          "text": "7,380.00",
+          "confidence": 0.7688
+        },
+        {
+          "text": "|",
+          "confidence": 0.746
+        },
+        {
+          "text": "7,360.00",
+          "confidence": 0.9086
+        },
+        {
+          "text": "7,340.00",
+          "confidence": 0.9098
+        },
+        {
+          "text": "7,320.00",
+          "confidence": 0.9203
+        },
+        {
+          "text": "7,300.00",
+          "confidence": 0.9093
+        },
+        {
+          "text": "7,280.00",
+          "confidence": 0.9181
+        },
+        {
+          "text": "7,260.00",
+          "confidence": 0.8914
+        },
+        {
+          "text": "7",
+          "confidence": 0.8054
+        },
+        {
+          "text": "14:30",
+          "confidence": 0.9456
+        },
+        {
+          "text": "7",
+          "confidence": 0.8675
+        },
+        {
+          "text": "21:00",
+          "confidence": 0.8982
+        },
+        {
+          "text": "18",
+          "confidence": 0.9126
+        },
+        {
+          "text": "03:00,",
+          "confidence": 0.7352
+        },
+        {
+          "text": "06:00,",
+          "confidence": 0.7313
+        },
+        {
+          "text": "09:00",
+          "confidence": 0.8784
+        },
+        {
+          "text": "12:00 14:30 18:00",
+          "confidence": 0.7029
+        },
+        {
+          "text": "2 Tue",
+          "confidence": 0.8399
+        },
+        {
+          "text": "06:00",
+          "confidence": 0.7366
+        },
+        {
+          "text": "@",
+          "confidence": 0.6599
+        },
+        {
+          "text": "1D 5D 1M 3M 6M YTD 1Y 5Y All",
+          "confidence": 0.9271
+        },
+        {
+          "text": "=",
+          "confidence": 0.6351
+        },
+        {
+          "text": "eth",
+          "confidence": 0.5654
+        },
+        {
+          "text": "Lik,",
+          "confidence": 0.5962
+        },
+        {
+          "text": "ig",
+          "confidence": 0.5723
+        },
+        {
+          "text": "a¢",
+          "confidence": 0.5575
+        },
+        {
+          "text": "Ww",
+          "confidence": 0.6316
+        },
+        {
+          "text": "~.",
+          "confidence": 0.5761
+        }
+      ]
+    },
+    {
+      "seconds": 111.0,
+      "frame": "21-0111.00s.jpg",
+      "lines": [
+        {
+          "text": "econ",
+          "confidence": 0.5975
+        },
+        {
+          "text": "¥",
+          "confidence": 0.7706
+        },
+        {
+          "text": "x",
+          "confidence": 0.9446
+        },
+        {
+          "text": "x",
+          "confidence": 0.9554
+        },
+        {
+          "text": "©",
+          "confidence": 0.5576
+        },
+        {
+          "text": "x",
+          "confidence": 0.9587
+        },
+        {
+          "text": "Ask Gemini",
+          "confidence": 0.9491
+        },
+        {
+          "text": "| Quant",
+          "confidence": 0.9118
+        },
+        {
+          "text": "=",
+          "confidence": 0.7239
+        },
+        {
+          "text": "&",
+          "confidence": 0.5784
+        },
+        {
+          "text": "267236)",
+          "confidence": 0.9387
+        },
+        {
+          "text": "@-",
+          "confidence": 0.62
+        },
+        {
+          "text": "to me ngnt",
+          "confidence": 0.8594
+        },
+        {
+          "text": "‘round yesterday's high and low,",
+          "confidence": 0.8745
+        },
+        {
+          "text": "«",
+          "confidence": 0.6167
+        },
+        {
+          "text": "°",
+          "confidence": 0.8619
+        },
+        {
+          "text": "Daily Range Reversals:",
+          "confidence": 0.768
+        },
+        {
+          "text": "‘allowing you to exactly where",
+          "confidence": 0.857
+        },
+        {
+          "text": "the current daly candle Is forming",
+          "confidence": 0.7869
+        },
+        {
+          "text": "to yesterdays range.",
+          "confidence": 0.8695
+        },
+        {
+          "text": "// This Pine Script® code is subject to the terms of the Mozilla Public License 2",
+          "confidence": 0.9274
+        },
+        {
+          "text": "//eversion=6",
+          "confidence": 0.7758
+        },
+        {
+          "text": "‘You can find the updated code in",
+          "confidence": 0.88
+        },
+        {
+          "text": "indicator(\"Daily Range Reversals\", overlay = true, max_boxes_count = 500, max_Lines_count = 500)",
+          "confidence": 0.8932
+        },
+        {
+          "text": "Follow-up Suggestions:",
+          "confidence": 0.8627
+        },
+        {
+          "text": "Inputs —-",
+          "confidence": 0.8715
+        },
+        {
+          "text": "Settings\"",
+          "confidence": 0.822
+        },
+        {
+          "text": "Would you Ike the box to",
+          "confidence": 0.8118
+        },
+        {
+          "text": "boxColor",
+          "confidence": 0.6887
+        },
+        {
+          "text": "0), \"Daily Box Color\", group = groupVisual)",
+          "confidence": 0.8695
+        },
+        {
+          "text": "have a different color or",
+          "confidence": 0.7591
+        },
+        {
+          "text": "midLineColor = input.color(color.new(#9c27b0, 50),",
+          "confidence": 0.8148
+        },
+        {
+          "text": "‘Midpoint Line Color\", group =",
+          "confidence": 0.9395
+        },
+        {
+          "text": "than the daplay box",
+          "confidence": 0.8545
+        },
+        {
+          "text": "offset",
+          "confidence": 0.9343
+        },
+        {
+          "text": "input. int(20,",
+          "confidence": 0.9177
+        },
+        {
+          "text": "“visual Offset (Bars):",
+          "confidence": 0.8262
+        },
+        {
+          "text": "©, group = groupVisual)",
+          "confidence": 0.8493
+        },
+        {
+          "text": "‘onthe right?",
+          "confidence": 0.6988
+        },
+        {
+          "text": "displaySize",
+          "confidence": 0.8975
+        },
+        {
+          "text": "input.",
+          "confidence": 0.8189
+        },
+        {
+          "text": "“Display Width\", minval",
+          "confidence": 0.8433
+        },
+        {
+          "text": "group = groupVisual)",
+          "confidence": 0.8885
+        },
+        {
+          "text": "‘Should | add above the",
+          "confidence": 0.7824
+        },
+        {
+          "text": "u",
+          "confidence": 0.8233
+        },
+        {
+          "text": "groupSignal",
+          "confidence": 0.7016
+        },
+        {
+          "text": "Signal Logic",
+          "confidence": 0.9252
+        },
+        {
+          "text": "&",
+          "confidence": 0.9088
+        },
+        {
+          "text": "‘candies inthe display box to",
+          "confidence": 0.8333
+        },
+        {
+          "text": "B",
+          "confidence": 0.8738
+        },
+        {
+          "text": "them as \"Prev\" and \"Curr\"?",
+          "confidence": 0.8607
+        },
+        {
+          "text": "voIMA",
+          "confidence": 0.7029
+        },
+        {
+          "text": "input. int(2@,",
+          "confidence": 0.6998
+        },
+        {
+          "text": "\"Volume Average Lengt!",
+          "confidence": 0.8279
+        },
+        {
+          "text": "minval",
+          "confidence": 0.747
+        },
+        {
+          "text": "1, group",
+          "confidence": 0.8205
+        },
+        {
+          "text": "input. float (2,",
+          "confidence": 0.8335
+        },
+        {
+          "text": "Volune Multiplier\", minval = 0.1, step =",
+          "confidence": 0.876
+        },
+        {
+          "text": "1, tooltip = \"Signal volume mu",
+          "confidence": 0.8445
+        },
+        {
+          "text": "you Ike to see the current",
+          "confidence": 0.8397
+        },
+        {
+          "text": "5",
+          "confidence": 0.6302
+        },
+        {
+          "text": "cooldown",
+          "confidence": 0.7499
+        },
+        {
+          "text": "input. int(3,",
+          "confidence": 0.7971
+        },
+        {
+          "text": "Cooldown",
+          "confidence": 0.7394
+        },
+        {
+          "text": "minval",
+          "confidence": 0.6999
+        },
+        {
+          "text": "1, group",
+          "confidence": 0.8731
+        },
+        {
+          "text": "price extended ae a",
+          "confidence": 0.8472
+        },
+        {
+          "text": "16",
+          "confidence": 0.9211
+        },
+        {
+          "text": "ine across the chart?",
+          "confidence": 0.8419
+        },
+        {
+          "text": "input. color(#089981, “Bullish Signal Color\", group",
+          "confidence": 0.791
+        },
+        {
+          "text": "input. color (#f23645,,",
+          "confidence": 0.6442
+        },
+        {
+          "text": "\"Bearish Signal Color\", group = groupSignal)",
+          "confidence": 0.8703
+        },
+        {
+          "text": "8",
+          "confidence": 0.7084
+        },
+        {
+          "text": "| would the previous box to",
+          "confidence": 0.7836
+        },
+        {
+          "text": "19",
+          "confidence": 0.8788
+        },
+        {
+          "text": "/ data",
+          "confidence": 0.757
+        },
+        {
+          "text": "Fetching —",
+          "confidence": 0.8041
+        },
+        {
+          "text": "20",
+          "confidence": 0.9471
+        },
+        {
+          "text": "[previtigh, prevClose] =",
+          "confidence": 0.8546
+        },
+        {
+          "text": "Fequest.security(syminfo.tickerid, \"0\", op",
+          "confidence": 0.7339
+        },
+        {
+          "text": "plotted entirely across the current",
+          "confidence": 0.8589
+        },
+        {
+          "text": "a",
+          "confidence": 0.9289
+        },
+        {
+          "text": "currClosel",
+          "confidence": 0.6347
+        },
+        {
+          "text": "high, low, cl",
+          "confidence": 0.8649
+        },
+        {
+          "text": "price. Then also show the active",
+          "confidence": 0.9057
+        },
+        {
+          "text": "2",
+          "confidence": 0.9468
+        },
+        {
+          "text": "candle to of the",
+          "confidence": 0.7442
+        },
+        {
+          "text": "previous:",
+          "confidence": 0.607
+        },
+        {
+          "text": "that we are",
+          "confidence": 0.9613
+        },
+        {
+          "text": "23",
+          "confidence": 0.7228
+        },
+        {
+          "text": "Logic",
+          "confidence": 0.9572
+        },
+        {
+          "text": "24",
+          "confidence": 0.776
+        },
+        {
+          "text": "float rangeDaily",
+          "confidence": 0.6193
+        },
+        {
+          "text": "~",
+          "confidence": 0.8012
+        },
+        {
+          "text": "ke",
+          "confidence": 0.6487
+        },
+        {
+          "text": "25",
+          "confidence": 0.6615
+        },
+        {
+          "text": "float upper25",
+          "confidence": 0.6577
+        },
+        {
+          "text": "rangeDaily + 0.25",
+          "confidence": 0.8564
+        },
+        {
+          "text": "remove these 25% lines and ust",
+          "confidence": 0.9001
+        },
+        {
+          "text": "26",
+          "confidence": 0.954
+        },
+        {
+          "text": "float lower25",
+          "confidence": 0.7877
+        },
+        {
+          "text": "= + rangeDaily + 0.25",
+          "confidence": 0.885
+        },
+        {
+          "text": "of reversal base pattems",
+          "confidence": 0.8396
+        },
+        {
+          "text": "27",
+          "confidence": 0.7329
+        },
+        {
+          "text": "float",
+          "confidence": 0.9265
+        },
+        {
+          "text": "+ rangeDaily +",
+          "confidence": 0.7571
+        },
+        {
+          "text": "5",
+          "confidence": 0.9282
+        },
+        {
+          "text": "Instead of your wick",
+          "confidence": 0.9558
+        },
+        {
+          "text": "28",
+          "confidence": 0.861
+        },
+        {
+          "text": "want to look for 3 bar",
+          "confidence": 0.821
+        },
+        {
+          "text": "29",
+          "confidence": 0.9518
+        },
+        {
+          "text": "// Logic",
+          "confidence": 0.8685
+        },
+        {
+          "text": "oc",
+          "confidence": 0.7026
+        },
+        {
+          "text": "30",
+          "confidence": 0.8907
+        },
+        {
+          "text": "=",
+          "confidence": 0.7713
+        },
+        {
+          "text": "px",
+          "confidence": 0.5552
+        },
+        {
+          "text": "ta.sma(volune,",
+          "confidence": 0.636
+        },
+        {
+          "text": "31",
+          "confidence": 0.9541
+        },
+        {
+          "text": "= volume > (avgVol volMult)",
+          "confidence": 0.849
+        },
+        {
+          "text": "32",
+          "confidence": 0.8733
+        },
+        {
+          "text": "3",
+          "confidence": 0.9176
+        },
+        {
+          "text": "// Detect Daily Start",
+          "confidence": 0.8976
+        },
+        {
+          "text": "34",
+          "confidence": 0.9438
+        },
+        {
+          "text": "bool isNewWay = ta. change(tine",
+          "confidence": 0.8391
+        },
+        {
+          "text": "35",
+          "confidence": 0.8225
+        },
+        {
+          "text": "36",
+          "confidence": 0.9253
+        },
+        {
+          "text": "Pattern Detection —",
+          "confidence": 0.8952
+        },
+        {
+          "text": "37",
+          "confidence": 0.6234
+        },
+        {
+          "text": "bodySize",
+          "confidence": 0.8915
+        },
+        {
+          "text": "math.abs(close ~ open)",
+          "confidence": 0.8327
+        },
+        {
+          "text": "38",
+          "confidence": 0.9532
+        },
+        {
+          "text": "= high math.max(open, close)",
+          "confidence": 0.9062
+        },
+        {
+          "text": "39",
+          "confidence": 0.9218
+        },
+        {
+          "text": "Lowerwick",
+          "confidence": 0.6107
+        },
+        {
+          "text": "low ~ math.min(open, close)",
+          "confidence": 0.8497
+        },
+        {
+          "text": "40",
+          "confidence": 0.9213
+        },
+        {
+          "text": "41",
+          "confidence": 0.7496
+        },
+        {
+          "text": "bool iséngulfingBult",
+          "confidence": 0.7451
+        },
+        {
+          "text": "close > open and < and open <= close[1] and close >=",
+          "confidence": 0.92
+        },
+        {
+          "text": "updated the to focus on",
+          "confidence": 0.8311
+        },
+        {
+          "text": "3",
+          "confidence": 0.7128
+        },
+        {
+          "text": "reversal pattems while your",
+          "confidence": 0.8705
+        },
+        {
+          "text": "bool isEngulfingBear",
+          "confidence": 0.7028
+        },
+        {
+          "text": "close < open and > and open >= and close <=",
+          "confidence": 0.9235
+        },
+        {
+          "text": "preferred visual structure.",
+          "confidence": 0.6757
+        },
+        {
+          "text": "44",
+          "confidence": 0.7718
+        },
+        {
+          "text": "45",
+          "confidence": 0.8281
+        },
+        {
+          "text": "1/2.",
+          "confidence": 0.6552
+        },
+        {
+          "text": "&",
+          "confidence": 0.6302
+        },
+        {
+          "text": "Shooting Stars",
+          "confidence": 0.8645
+        },
+        {
+          "text": "46",
+          "confidence": 0.9254
+        },
+        {
+          "text": "bool isHanmer",
+          "confidence": 0.7692
+        },
+        {
+          "text": "Key Changes:",
+          "confidence": 0.9597
+        },
+        {
+          "text": "> bodySize 2 and upperWick < Lowerwick « 0.",
+          "confidence": 0.8386
+        },
+        {
+          "text": "47",
+          "confidence": 0.6501
+        },
+        {
+          "text": "bool isStar",
+          "confidence": 0.859
+        },
+        {
+          "text": "upperWick > bodySize 2 and lowerWick < 0.3",
+          "confidence": 0.8435
+        },
+        {
+          "text": "New Reversal Pattorns:",
+          "confidence": 0.8092
+        },
+        {
+          "text": "48",
+          "confidence": 0.8976
+        },
+        {
+          "text": "49",
+          "confidence": 0.9548
+        },
+        {
+          "text": "+ & Shooting Stars:",
+          "confidence": 0.8556
+        },
+        {
+          "text": "Logic",
+          "confidence": 0.7909
+        },
+        {
+          "text": "Detects single-bar",
+          "confidence": 0.6787
+        },
+        {
+          "text": "50",
+          "confidence": 0.8707
+        },
+        {
+          "text": "var int lastSignalBar =",
+          "confidence": 0.9117
+        },
+        {
+          "text": "‘candlestick reversals with",
+          "confidence": 0.6703
+        },
+        {
+          "text": "51",
+          "confidence": 0.7527
+        },
+        {
+          "text": "bool cooldownActive",
+          "confidence": 0.8214
+        },
+        {
+          "text": "(bar_index lastSignalBar) < cooldown",
+          "confidence": 0.7727
+        },
+        {
+          "text": "52",
+          "confidence": 0.7856
+        },
+        {
+          "text": "long wicks relative to the",
+          "confidence": 0.6905
+        },
+        {
+          "text": "53",
+          "confidence": 0.8477
+        },
+        {
+          "text": "Conbine Signals with Zone and Volune",
+          "confidence": 0.9005
+        },
+        {
+          "text": "54",
+          "confidence": 0.7041
+        },
+        {
+          "text": "bool",
+          "confidence": 0.89
+        },
+        {
+          "text": "or isHamer) and low <= lower25 and highVol and not cooldownActive",
+          "confidence": 0.8606
+        },
+        {
+          "text": "Roversale:",
+          "confidence": 0.6056
+        },
+        {
+          "text": "55",
+          "confidence": 0.8851
+        },
+        {
+          "text": "structural (ag. for",
+          "confidence": 0.7469
+        },
+        {
+          "text": "bool bearSignal",
+          "confidence": 0.8135
+        },
+        {
+          "text": "or isStar) and high >= upper25 and highVol and not",
+          "confidence": 0.921
+        },
+        {
+          "text": "a lower low",
+          "confidence": 0.7236
+        },
+        {
+          "text": "56",
+          "confidence": 0.8799
+        },
+        {
+          "text": "57",
+          "confidence": 0.6144
+        },
+        {
+          "text": "if bullSignal or bearSignat",
+          "confidence": 0.7556
+        },
+        {
+          "text": "previous",
+          "confidence": 0.95
+        },
+        {
+          "text": "38",
+          "confidence": 0.6841
+        },
+        {
+          "text": "bar's high).",
+          "confidence": 0.6968
+        },
+        {
+          "text": "59",
+          "confidence": 0.8596
+        },
+        {
+          "text": "60",
+          "confidence": 0.8914
+        },
+        {
+          "text": "— Visuals",
+          "confidence": 0.8718
+        },
+        {
+          "text": "=",
+          "confidence": 0.7928
+        },
+        {
+          "text": "‘ak for on indicator",
+          "confidence": 0.7603
+        },
+        {
+          "text": "61",
+          "confidence": 0.813
+        },
+        {
+          "text": "na",
+          "confidence": 0.8673
+        },
+        {
+          "text": "var box overlayBox",
+          "confidence": 0.915
+        },
+        {
+          "text": "62",
+          "confidence": 0.912
+        },
+        {
+          "text": "var Line = na",
+          "confidence": 0.851
+        },
+        {
+          "text": "63",
+          "confidence": 0.7138
+        },
+        {
+          "text": "Past performance of ute",
+          "confidence": 0.6359
+        },
+        {
+          "text": "64",
+          "confidence": 0.8927
+        },
+        {
+          "text": "“This too can make eres Read",
+          "confidence": 0.6201
+        },
+        {
+          "text": "Af",
+          "confidence": 0.64
+        },
+        {
+          "text": "a",
+          "confidence": 0.7143
+        },
+        {
+          "text": "A",
+          "confidence": 0.9473
+        },
+        {
+          "text": "GAY,",
+          "confidence": 0.7346
+        }
+      ]
+    },
+    {
+      "seconds": 116.29,
+      "frame": "22-0116.29s.jpg",
+      "lines": [
+        {
+          "text": "@ x",
+          "confidence": 0.7318
+        },
+        {
+          "text": "| Quant",
+          "confidence": 0.9397
+        },
+        {
+          "text": "x",
+          "confidence": 0.959
+        },
+        {
+          "text": "© x",
+          "confidence": 0.6767
+        },
+        {
+          "text": "+ Ask Gemini",
+          "confidence": 0.8059
+        },
+        {
+          "text": "L",
+          "confidence": 0.8353
+        },
+        {
+          "text": "L",
+          "confidence": 0.8315
+        },
+        {
+          "text": "M)(M",
+          "confidence": 0.5905
+        },
+        {
+          "text": "R",
+          "confidence": 0.7482
+        },
+        {
+          "text": "5",
+          "confidence": 0.7657
+        },
+        {
+          "text": "IFVG",
+          "confidence": 0.6869
+        },
+        {
+          "text": "rece GED",
+          "confidence": 0.628
+        },
+        {
+          "text": "=",
+          "confidence": 0.9686
+        },
+        {
+          "text": "S&P 500 E-mini 15-CME",
+          "confidence": 0.8112
+        },
+        {
+          "text": "=",
+          "confidence": 0.89
+        },
+        {
+          "text": "=",
+          "confidence": 0.7001
+        },
+        {
+          "text": "Daily Range Reversals",
+          "confidence": 0.9455
+        },
+        {
+          "text": "7,580.00",
+          "confidence": 0.9472
+        },
+        {
+          "text": "7,560.00",
+          "confidence": 0.9542
+        },
+        {
+          "text": "S",
+          "confidence": 0.663
+        },
+        {
+          "text": "7,540.00",
+          "confidence": 0.9304
+        },
+        {
+          "text": "a",
+          "confidence": 0.6108
+        },
+        {
+          "text": "7,520.00",
+          "confidence": 0.9502
+        },
+        {
+          "text": "7,500.00",
+          "confidence": 0.9078
+        },
+        {
+          "text": "7,480.00",
+          "confidence": 0.9484
+        },
+        {
+          "text": "7,460.00",
+          "confidence": 0.9394
+        },
+        {
+          "text": "7,440.00",
+          "confidence": 0.9325
+        },
+        {
+          "text": "a",
+          "confidence": 0.789
+        },
+        {
+          "text": "@ 7,412.00",
+          "confidence": 0.6997
+        },
+        {
+          "text": "7,400.00",
+          "confidence": 0.9289
+        },
+        {
+          "text": "i",
+          "confidence": 0.6273
+        },
+        {
+          "text": "t",
+          "confidence": 0.5524
+        },
+        {
+          "text": "7,380.00",
+          "confidence": 0.9336
+        },
+        {
+          "text": "7,360.00",
+          "confidence": 0.918
+        },
+        {
+          "text": "7,340.00",
+          "confidence": 0.7022
+        },
+        {
+          "text": "7,320.00",
+          "confidence": 0.9247
+        },
+        {
+          "text": "7,300.00",
+          "confidence": 0.897
+        },
+        {
+          "text": "7,280.00",
+          "confidence": 0.9255
+        },
+        {
+          "text": "7",
+          "confidence": 0.6347
+        },
+        {
+          "text": "14:30",
+          "confidence": 0.9483
+        },
+        {
+          "text": "7",
+          "confidence": 0.7979
+        },
+        {
+          "text": "21:00",
+          "confidence": 0.8969
+        },
+        {
+          "text": "18",
+          "confidence": 0.9188
+        },
+        {
+          "text": "03:00",
+          "confidence": 0.748
+        },
+        {
+          "text": "06:00,",
+          "confidence": 0.7207
+        },
+        {
+          "text": "09:00",
+          "confidence": 0.8542
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9432
+        },
+        {
+          "text": "14:30",
+          "confidence": 0.9505
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.9029
+        },
+        {
+          "text": "21:00",
+          "confidence": 0.792
+        },
+        {
+          "text": "1 Tue 19 May 26 03:30",
+          "confidence": 0.8427
+        },
+        {
+          "text": "©",
+          "confidence": 0.734
+        },
+        {
+          "text": "1D 5D 1M 3M 6M YTD 1Y 5Y All",
+          "confidence": 0.9269
+        },
+        {
+          "text": "= = at 7",
+          "confidence": 0.6726
+        },
+        {
+          "text": "=",
+          "confidence": 0.7844
+        },
+        {
+          "text": "LY © ETH",
+          "confidence": 0.7681
+        },
+        {
+          "text": "z",
+          "confidence": 0.8346
+        },
+        {
+          "text": "CH",
+          "confidence": 0.7205
+        },
+        {
+          "text": "Pe",
+          "confidence": 0.7965
+        }
+      ]
+    },
+    {
+      "seconds": 121.57,
+      "frame": "23-0121.57s.jpg",
+      "lines": [
+        {
+          "text": "© ¥ x",
+          "confidence": 0.7058
+        },
+        {
+          "text": "| Quant",
+          "confidence": 0.8071
+        },
+        {
+          "text": "x",
+          "confidence": 0.9639
+        },
+        {
+          "text": "@",
+          "confidence": 0.7093
+        },
+        {
+          "text": "x",
+          "confidence": 0.9593
+        },
+        {
+          "text": "Ask Gemini",
+          "confidence": 0.9458
+        },
+        {
+          "text": "6",
+          "confidence": 0.9029
+        },
+        {
+          "text": "B",
+          "confidence": 0.5813
+        },
+        {
+          "text": "E",
+          "confidence": 0.6699
+        },
+        {
+          "text": "L",
+          "confidence": 0.8139
+        },
+        {
+          "text": "iL",
+          "confidence": 0.6649
+        },
+        {
+          "text": "M",
+          "confidence": 0.6942
+        },
+        {
+          "text": "R",
+          "confidence": 0.6579
+        },
+        {
+          "text": "T",
+          "confidence": 0.5536
+        },
+        {
+          "text": "O",
+          "confidence": 0.6191
+        },
+        {
+          "text": "rece",
+          "confidence": 0.6086
+        },
+        {
+          "text": "S&P 500 E-mini 15-CME ©",
+          "confidence": 0.7946
+        },
+        {
+          "text": "=",
+          "confidence": 0.5638
+        },
+        {
+          "text": "=",
+          "confidence": 0.9401
+        },
+        {
+          "text": "=",
+          "confidence": 0.8674
+        },
+        {
+          "text": "Daily Range Reversals © @ O",
+          "confidence": 0.9002
+        },
+        {
+          "text": "7,580.00",
+          "confidence": 0.9501
+        },
+        {
+          "text": "©",
+          "confidence": 0.7438
+        },
+        {
+          "text": "7,560.00",
+          "confidence": 0.9394
+        },
+        {
+          "text": "S",
+          "confidence": 0.5616
+        },
+        {
+          "text": "Daily Range Reversals",
+          "confidence": 0.9632
+        },
+        {
+          "text": "7,540.00",
+          "confidence": 0.9388
+        },
+        {
+          "text": "Inputs Style",
+          "confidence": 0.6984
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9231
+        },
+        {
+          "text": "7,520.00",
+          "confidence": 0.9269
+        },
+        {
+          "text": "VISUAL SETTINGS",
+          "confidence": 0.9461
+        },
+        {
+          "text": "7,500.00",
+          "confidence": 0.8627
+        },
+        {
+          "text": "Daily Box Color",
+          "confidence": 0.9678
+        },
+        {
+          "text": "7,480.00",
+          "confidence": 0.9359
+        },
+        {
+          "text": "Midpoint Line Color",
+          "confidence": 0.9649
+        },
+        {
+          "text": "&",
+          "confidence": 0.822
+        },
+        {
+          "text": "7,460.00",
+          "confidence": 0.9547
+        },
+        {
+          "text": "Visual Offset (Bars)",
+          "confidence": 0.9666
+        },
+        {
+          "text": "20",
+          "confidence": 0.9632
+        },
+        {
+          "text": "30",
+          "confidence": 0.9682
+        },
+        {
+          "text": "7,440.00",
+          "confidence": 0.9184
+        },
+        {
+          "text": "Display Width",
+          "confidence": 0.9613
+        },
+        {
+          "text": "a",
+          "confidence": 0.7042
+        },
+        {
+          "text": "SIGNAL LOGIC & FILTERING",
+          "confidence": 0.9489
+        },
+        {
+          "text": "7,400.00",
+          "confidence": 0.9433
+        },
+        {
+          "text": "Volume Average Length",
+          "confidence": 0.9627
+        },
+        {
+          "text": "20",
+          "confidence": 0.9534
+        },
+        {
+          "text": "7,380.00",
+          "confidence": 0.9284
+        },
+        {
+          "text": "Volume Multiplier",
+          "confidence": 0.9501
+        },
+        {
+          "text": "7,360.00",
+          "confidence": 0.9213
+        },
+        {
+          "text": "Signal Cooldown (Bars)",
+          "confidence": 0.9035
+        },
+        {
+          "text": "Bullish Signal Color",
+          "confidence": 0.9579
+        },
+        {
+          "text": "7,340.00",
+          "confidence": 0.8732
+        },
+        {
+          "text": "Bearish Signal Color",
+          "confidence": 0.9627
+        },
+        {
+          "text": "7,320.00",
+          "confidence": 0.9402
+        },
+        {
+          "text": "7,300.00",
+          "confidence": 0.895
+        },
+        {
+          "text": "Defaults",
+          "confidence": 0.871
+        },
+        {
+          "text": "7,280.00",
+          "confidence": 0.9262
+        },
+        {
+          "text": "7,260.00",
+          "confidence": 0.9394
+        },
+        {
+          "text": "14:30",
+          "confidence": 0.7318
+        },
+        {
+          "text": "7",
+          "confidence": 0.8525
+        },
+        {
+          "text": "21:00",
+          "confidence": 0.8323
+        },
+        {
+          "text": "18",
+          "confidence": 0.9107
+        },
+        {
+          "text": "03:00",
+          "confidence": 0.9535
+        },
+        {
+          "text": "06:00",
+          "confidence": 0.8587
+        },
+        {
+          "text": "09:00",
+          "confidence": 0.8553
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.8257
+        },
+        {
+          "text": "14:30",
+          "confidence": 0.94
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.9305
+        },
+        {
+          "text": "21:00",
+          "confidence": 0.9447
+        },
+        {
+          "text": "19",
+          "confidence": 0.9322
+        },
+        {
+          "text": "03:00",
+          "confidence": 0.8426
+        },
+        {
+          "text": "06:00",
+          "confidence": 0.737
+        },
+        {
+          "text": "@",
+          "confidence": 0.6447
+        },
+        {
+          "text": "1D 5D 1M 3M 6M YTD 1Y 5Y All",
+          "confidence": 0.9297
+        },
+        {
+          "text": "=",
+          "confidence": 0.865
+        },
+        {
+          "text": "=",
+          "confidence": 0.8948
+        },
+        {
+          "text": "i",
+          "confidence": 0.8943
+        },
+        {
+          "text": "LY",
+          "confidence": 0.6397
+        }
+      ]
+    },
+    {
+      "seconds": 126.86,
+      "frame": "24-0126.86s.jpg",
+      "lines": [
+        {
+          "text": "x",
+          "confidence": 0.9596
+        },
+        {
+          "text": "© x",
+          "confidence": 0.794
+        },
+        {
+          "text": "| Quant",
+          "confidence": 0.9406
+        },
+        {
+          "text": "@ x",
+          "confidence": 0.761
+        },
+        {
+          "text": "Ask Gemini",
+          "confidence": 0.9401
+        },
+        {
+          "text": "18s 30s 1m 2m 3m 5m 15m 30m th 4h D 4m ~ |",
+          "confidence": 0.8826
+        },
+        {
+          "text": "a",
+          "confidence": 0.7174
+        },
+        {
+          "text": "S&P 500 E-mini Futures @",
+          "confidence": 0.8706
+        },
+        {
+          "text": "7,010.00",
+          "confidence": 0.9302
+        },
+        {
+          "text": "Daily Range Reversals",
+          "confidence": 0.8992
+        },
+        {
+          "text": "El",
+          "confidence": 0.6288
+        },
+        {
+          "text": "A",
+          "confidence": 0.8897
+        },
+        {
+          "text": "7,000.00",
+          "confidence": 0.9234
+        },
+        {
+          "text": "@",
+          "confidence": 0.8288
+        },
+        {
+          "text": "6,990.00",
+          "confidence": 0.9307
+        },
+        {
+          "text": "6,980.00",
+          "confidence": 0.9088
+        },
+        {
+          "text": "6,960.00",
+          "confidence": 0.9511
+        },
+        {
+          "text": "6,950.00",
+          "confidence": 0.9377
+        },
+        {
+          "text": "6,940.00",
+          "confidence": 0.9174
+        },
+        {
+          "text": "a",
+          "confidence": 0.8239
+        },
+        {
+          "text": "6,930.00",
+          "confidence": 0.9069
+        },
+        {
+          "text": "6,920.00",
+          "confidence": 0.9193
+        },
+        {
+          "text": "6,910.00",
+          "confidence": 0.9418
+        },
+        {
+          "text": "6,900.00",
+          "confidence": 0.9359
+        },
+        {
+          "text": "g",
+          "confidence": 0.8341
+        },
+        {
+          "text": "6,890.00",
+          "confidence": 0.9066
+        },
+        {
+          "text": "6,880.00",
+          "confidence": 0.9035
+        },
+        {
+          "text": "6,870.00",
+          "confidence": 0.9377
+        },
+        {
+          "text": "15:00",
+          "confidence": 0.8942
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.9394
+        },
+        {
+          "text": "21:00",
+          "confidence": 0.8758
+        },
+        {
+          "text": "19",
+          "confidence": 0.9494
+        },
+        {
+          "text": "03:00",
+          "confidence": 0.7575
+        },
+        {
+          "text": "06:00",
+          "confidence": 0.8523
+        },
+        {
+          "text": "09:00",
+          "confidence": 0.7299
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9208
+        },
+        {
+          "text": "15:00",
+          "confidence": 0.8441
+        },
+        {
+          "text": "®",
+          "confidence": 0.864
+        },
+        {
+          "text": "[+ Select bar ~",
+          "confidence": 0.7246
+        },
+        {
+          "text": "ol",
+          "confidence": 0.5541
+        },
+        {
+          "text": "10x 15m",
+          "confidence": 0.8211
+        },
+        {
+          "text": "Dll",
+          "confidence": 0.6699
+        },
+        {
+          "text": "x",
+          "confidence": 0.8922
+        },
+        {
+          "text": "1D 5D 1M 3M 6M YTD 1Y 5Y All",
+          "confidence": 0.9311
+        },
+        {
+          "text": "16:02:21 UTC-4 ETH B-AD",
+          "confidence": 0.8154
+        },
+        {
+          "text": "aw",
+          "confidence": 0.5691
+        },
+        {
+          "text": "Gg.",
+          "confidence": 0.6273
+        },
+        {
+          "text": "°",
+          "confidence": 0.81
+        },
+        {
+          "text": "=",
+          "confidence": 0.9043
+        },
+        {
+          "text": "I",
+          "confidence": 0.7754
+        },
+        {
+          "text": "x oO",
+          "confidence": 0.569
+        },
+        {
+          "text": "L",
+          "confidence": 0.7337
+        },
+        {
+          "text": "iy",
+          "confidence": 0.5703
+        },
+        {
+          "text": "4",
+          "confidence": 0.7076
+        },
+        {
+          "text": "(",
+          "confidence": 0.7529
+        },
+        {
+          "text": ".",
+          "confidence": 0.5773
+        }
+      ]
+    },
+    {
+      "seconds": 132.14,
+      "frame": "25-0132.14s.jpg",
+      "lines": [
+        {
+          "text": "x",
+          "confidence": 0.9619
+        },
+        {
+          "text": "© x",
+          "confidence": 0.7771
+        },
+        {
+          "text": "| Quant",
+          "confidence": 0.9462
+        },
+        {
+          "text": "@ x",
+          "confidence": 0.7871
+        },
+        {
+          "text": "Ask Gemini",
+          "confidence": 0.9257
+        },
+        {
+          "text": "155 20s 1m 2m 3m 5m 30m th 4h D am ~| |",
+          "confidence": 0.7546
+        },
+        {
+          "text": "a)",
+          "confidence": 0.6984
+        },
+        {
+          "text": "= |",
+          "confidence": 0.6117
+        },
+        {
+          "text": "7,010.00",
+          "confidence": 0.9386
+        },
+        {
+          "text": "S&P 500 E-mini Futures - @",
+          "confidence": 0.9113
+        },
+        {
+          "text": "Daily Range Reversals",
+          "confidence": 0.9628
+        },
+        {
+          "text": "El",
+          "confidence": 0.645
+        },
+        {
+          "text": "7,000.00",
+          "confidence": 0.9056
+        },
+        {
+          "text": "©",
+          "confidence": 0.7317
+        },
+        {
+          "text": "S",
+          "confidence": 0.6825
+        },
+        {
+          "text": "6,990.00",
+          "confidence": 0.9381
+        },
+        {
+          "text": "6,980.00",
+          "confidence": 0.9005
+        },
+        {
+          "text": "6,960.00",
+          "confidence": 0.9568
+        },
+        {
+          "text": "6,950.00",
+          "confidence": 0.9266
+        },
+        {
+          "text": "6,940.00",
+          "confidence": 0.933
+        },
+        {
+          "text": "a",
+          "confidence": 0.7386
+        },
+        {
+          "text": "6,930.00",
+          "confidence": 0.9157
+        },
+        {
+          "text": "6,910.00",
+          "confidence": 0.9189
+        },
+        {
+          "text": "6,900.00",
+          "confidence": 0.937
+        },
+        {
+          "text": "6,890.00",
+          "confidence": 0.9117
+        },
+        {
+          "text": "6,880.00",
+          "confidence": 0.9183
+        },
+        {
+          "text": "6,870.00",
+          "confidence": 0.9316
+        },
+        {
+          "text": "7",
+          "confidence": 0.6537
+        },
+        {
+          "text": "15:00 Wed 20:30",
+          "confidence": 0.8143
+        },
+        {
+          "text": "19",
+          "confidence": 0.9464
+        },
+        {
+          "text": "03:00",
+          "confidence": 0.7564
+        },
+        {
+          "text": "06:00",
+          "confidence": 0.7233
+        },
+        {
+          "text": "09:00",
+          "confidence": 0.7282
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9301
+        },
+        {
+          "text": "15:00",
+          "confidence": 0.8189
+        },
+        {
+          "text": "®",
+          "confidence": 0.7569
+        },
+        {
+          "text": "Select bar ~",
+          "confidence": 0.877
+        },
+        {
+          "text": "10x 15m",
+          "confidence": 0.7673
+        },
+        {
+          "text": "Dll",
+          "confidence": 0.6843
+        },
+        {
+          "text": "x",
+          "confidence": 0.9147
+        },
+        {
+          "text": "1D 5D 1M 3M 6M YTD 1Y 5Y All",
+          "confidence": 0.933
+        },
+        {
+          "text": "16:02:32 UTC-4 ETH",
+          "confidence": 0.8985
+        },
+        {
+          "text": "a",
+          "confidence": 0.7075
+        },
+        {
+          "text": "°",
+          "confidence": 0.804
+        },
+        {
+          "text": "ie",
+          "confidence": 0.5888
+        },
+        {
+          "text": "=",
+          "confidence": 0.6486
+        },
+        {
+          "text": "EE",
+          "confidence": 0.6337
+        }
+      ]
+    },
+    {
+      "seconds": 137.43,
+      "frame": "26-0137.43s.jpg",
+      "lines": [
+        {
+          "text": "x",
+          "confidence": 0.9619
+        },
+        {
+          "text": "© x",
+          "confidence": 0.7047
+        },
+        {
+          "text": "| Quant",
+          "confidence": 0.9262
+        },
+        {
+          "text": "@ x",
+          "confidence": 0.7659
+        },
+        {
+          "text": "Ask Gemini",
+          "confidence": 0.7953
+        },
+        {
+          "text": "_",
+          "confidence": 0.8452
+        },
+        {
+          "text": "15s 30s 1m 2m 3m 5m |15m 30m 1h 4h D 4m | ~ 88 |",
+          "confidence": 0.8347
+        },
+        {
+          "text": "a5",
+          "confidence": 0.638
+        },
+        {
+          "text": "20",
+          "confidence": 0.6821
+        },
+        {
+          "text": "7,010.00",
+          "confidence": 0.9467
+        },
+        {
+          "text": "S&P 500 E-mini Futures - 15 @",
+          "confidence": 0.8576
+        },
+        {
+          "text": "Daily Range Reversals",
+          "confidence": 0.9426
+        },
+        {
+          "text": "oF",
+          "confidence": 0.7732
+        },
+        {
+          "text": "& © &",
+          "confidence": 0.7554
+        },
+        {
+          "text": "El",
+          "confidence": 0.6059
+        },
+        {
+          "text": "7,000.00",
+          "confidence": 0.9234
+        },
+        {
+          "text": "©",
+          "confidence": 0.6973
+        },
+        {
+          "text": "S",
+          "confidence": 0.6228
+        },
+        {
+          "text": "6,990.00",
+          "confidence": 0.9288
+        },
+        {
+          "text": "6,980.00",
+          "confidence": 0.916
+        },
+        {
+          "text": "I",
+          "confidence": 0.6003
+        },
+        {
+          "text": "6,960.00",
+          "confidence": 0.9551
+        },
+        {
+          "text": "|",
+          "confidence": 0.6958
+        },
+        {
+          "text": "a",
+          "confidence": 0.7825
+        },
+        {
+          "text": "6,930.00",
+          "confidence": 0.9314
+        },
+        {
+          "text": "6,920.00",
+          "confidence": 0.9012
+        },
+        {
+          "text": "6,910.00",
+          "confidence": 0.9412
+        },
+        {
+          "text": "6,900.00",
+          "confidence": 0.8943
+        },
+        {
+          "text": "6,890.00",
+          "confidence": 0.9102
+        },
+        {
+          "text": "6,880.00",
+          "confidence": 0.9436
+        },
+        {
+          "text": "6,870.00",
+          "confidence": 0.9595
+        },
+        {
+          "text": "15:00",
+          "confidence": 0.8868
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.9476
+        },
+        {
+          "text": "21:15 19",
+          "confidence": 0.8384
+        },
+        {
+          "text": "03:00",
+          "confidence": 0.768
+        },
+        {
+          "text": "06:00",
+          "confidence": 0.7867
+        },
+        {
+          "text": "09:00,",
+          "confidence": 0.731
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9267
+        },
+        {
+          "text": "15:00",
+          "confidence": 0.8425
+        },
+        {
+          "text": "®",
+          "confidence": 0.7506
+        },
+        {
+          "text": "[+ Select bar ~",
+          "confidence": 0.6877
+        },
+        {
+          "text": "D ol",
+          "confidence": 0.6622
+        },
+        {
+          "text": "10x 15m",
+          "confidence": 0.8359
+        },
+        {
+          "text": "Dll",
+          "confidence": 0.7748
+        },
+        {
+          "text": "x",
+          "confidence": 0.869
+        },
+        {
+          "text": "1D 5D 1M 3M 6M YTD 1Y 5Y All",
+          "confidence": 0.9298
+        },
+        {
+          "text": "16:05:03 UTC-4 ETH |B-AD",
+          "confidence": 0.867
+        },
+        {
+          "text": "°",
+          "confidence": 0.7486
+        },
+        {
+          "text": "a",
+          "confidence": 0.634
+        },
+        {
+          "text": "Gg.",
+          "confidence": 0.6967
+        },
+        {
+          "text": "°",
+          "confidence": 0.8287
+        },
+        {
+          "text": "é",
+          "confidence": 0.5784
+        },
+        {
+          "text": "a",
+          "confidence": 0.7259
+        },
+        {
+          "text": "—",
+          "confidence": 0.56
+        }
+      ]
+    },
+    {
+      "seconds": 142.72,
+      "frame": "27-0142.72s.jpg",
+      "lines": [
+        {
+          "text": "e",
+          "confidence": 0.9043
+        },
+        {
+          "text": "¥ x",
+          "confidence": 0.7199
+        },
+        {
+          "text": "| Quant",
+          "confidence": 0.9482
+        },
+        {
+          "text": "x",
+          "confidence": 0.9584
+        },
+        {
+          "text": "@",
+          "confidence": 0.6976
+        },
+        {
+          "text": "x",
+          "confidence": 0.9614
+        },
+        {
+          "text": "Ask Gemini",
+          "confidence": 0.8815
+        },
+        {
+          "text": "18s 30s 1m 2m 3m 5m 15m 30m th 4h D 4m ~ | |",
+          "confidence": 0.8934
+        },
+        {
+          "text": "a)",
+          "confidence": 0.6739
+        },
+        {
+          "text": "SaP 500 E-mini @",
+          "confidence": 0.9103
+        },
+        {
+          "text": "7,010.00",
+          "confidence": 0.9247
+        },
+        {
+          "text": "El",
+          "confidence": 0.6378
+        },
+        {
+          "text": "Daily Range Reversals",
+          "confidence": 0.9519
+        },
+        {
+          "text": "A",
+          "confidence": 0.5842
+        },
+        {
+          "text": "©",
+          "confidence": 0.6721
+        },
+        {
+          "text": "7,000.00",
+          "confidence": 0.9307
+        },
+        {
+          "text": "6,990.00",
+          "confidence": 0.9407
+        },
+        {
+          "text": "6,980.00",
+          "confidence": 0.9264
+        },
+        {
+          "text": "a",
+          "confidence": 0.5816
+        },
+        {
+          "text": "@ 6975.26",
+          "confidence": 0.7289
+        },
+        {
+          "text": "6,970.00",
+          "confidence": 0.9395
+        },
+        {
+          "text": "6,960.00",
+          "confidence": 0.9299
+        },
+        {
+          "text": "(16,954.00)",
+          "confidence": 0.5765
+        },
+        {
+          "text": "6,950.00",
+          "confidence": 0.9488
+        },
+        {
+          "text": "|",
+          "confidence": 0.8338
+        },
+        {
+          "text": "6,940.00",
+          "confidence": 0.9101
+        },
+        {
+          "text": "a",
+          "confidence": 0.7343
+        },
+        {
+          "text": "6,930.00",
+          "confidence": 0.932
+        },
+        {
+          "text": "6,920.00",
+          "confidence": 0.9417
+        },
+        {
+          "text": "6,910.00",
+          "confidence": 0.9638
+        },
+        {
+          "text": "6,900.00",
+          "confidence": 0.9375
+        },
+        {
+          "text": "6,890.00",
+          "confidence": 0.9532
+        },
+        {
+          "text": "6,880.00",
+          "confidence": 0.9042
+        },
+        {
+          "text": "6,870.00",
+          "confidence": 0.9206
+        },
+        {
+          "text": "21:00",
+          "confidence": 0.8861
+        },
+        {
+          "text": "19",
+          "confidence": 0.9405
+        },
+        {
+          "text": "03:00",
+          "confidence": 0.8094
+        },
+        {
+          "text": "06:00",
+          "confidence": 0.9422
+        },
+        {
+          "text": "09:00",
+          "confidence": 0.7787
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.8255
+        },
+        {
+          "text": "15:00",
+          "confidence": 0.9237
+        },
+        {
+          "text": "®",
+          "confidence": 0.8133
+        },
+        {
+          "text": "Select bar ~",
+          "confidence": 0.8822
+        },
+        {
+          "text": "10x 15m",
+          "confidence": 0.8312
+        },
+        {
+          "text": "Dll",
+          "confidence": 0.7736
+        },
+        {
+          "text": "x",
+          "confidence": 0.898
+        },
+        {
+          "text": "1D 5D 1M 3M 6M YTD 1Y 5Y All",
+          "confidence": 0.9298
+        },
+        {
+          "text": "16:05:44 UTC-4 ETH B-AD",
+          "confidence": 0.8491
+        },
+        {
+          "text": "aw",
+          "confidence": 0.563
+        },
+        {
+          "text": "L",
+          "confidence": 0.893
+        },
+        {
+          "text": "4",
+          "confidence": 0.8573
+        },
+        {
+          "text": "Ex",
+          "confidence": 0.5519
+        },
+        {
+          "text": "f",
+          "confidence": 0.7215
+        },
+        {
+          "text": "Ww",
+          "confidence": 0.5614
+        },
+        {
+          "text": "=",
+          "confidence": 0.8596
+        },
+        {
+          "text": "S",
+          "confidence": 0.7932
+        },
+        {
+          "text": "S",
+          "confidence": 0.7817
+        }
+      ]
+    },
+    {
+      "seconds": 148.0,
+      "frame": "28-0148.00s.jpg",
+      "lines": [
+        {
+          "text": "© -0.19% x",
+          "confidence": 0.7327
+        },
+        {
+          "text": "| Quant",
+          "confidence": 0.9338
+        },
+        {
+          "text": "x",
+          "confidence": 0.9644
+        },
+        {
+          "text": "x",
+          "confidence": 0.778
+        },
+        {
+          "text": "Ask Gemini",
+          "confidence": 0.9146
+        },
+        {
+          "text": "&",
+          "confidence": 0.6629
+        },
+        {
+          "text": "18s 30s 1m 2m 3m 5m 15m 30m th 4h D 4m ~ |",
+          "confidence": 0.8776
+        },
+        {
+          "text": "a",
+          "confidence": 0.6735
+        },
+        {
+          "text": "i",
+          "confidence": 0.7151
+        },
+        {
+          "text": "S&P 500 E-mini @",
+          "confidence": 0.9195
+        },
+        {
+          "text": "Daily Range Reversals",
+          "confidence": 0.9415
+        },
+        {
+          "text": "7,010.00",
+          "confidence": 0.9199
+        },
+        {
+          "text": "A",
+          "confidence": 0.7892
+        },
+        {
+          "text": "©",
+          "confidence": 0.6523
+        },
+        {
+          "text": "7,000.00",
+          "confidence": 0.9157
+        },
+        {
+          "text": "6,990.00",
+          "confidence": 0.9363
+        },
+        {
+          "text": "6,980.00",
+          "confidence": 0.9211
+        },
+        {
+          "text": "6,970.00",
+          "confidence": 0.9295
+        },
+        {
+          "text": "i",
+          "confidence": 0.6815
+        },
+        {
+          "text": "a",
+          "confidence": 0.6856
+        },
+        {
+          "text": "6,930.00",
+          "confidence": 0.9235
+        },
+        {
+          "text": "6,920.00",
+          "confidence": 0.9366
+        },
+        {
+          "text": "6,910.00",
+          "confidence": 0.9608
+        },
+        {
+          "text": "6,900.00",
+          "confidence": 0.9296
+        },
+        {
+          "text": "6,890.00",
+          "confidence": 0.9465
+        },
+        {
+          "text": "6,880.00",
+          "confidence": 0.8697
+        },
+        {
+          "text": "6,870.00",
+          "confidence": 0.9166
+        },
+        {
+          "text": "15:00",
+          "confidence": 0.8907
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.8202
+        },
+        {
+          "text": "21:00",
+          "confidence": 0.7953
+        },
+        {
+          "text": "19",
+          "confidence": 0.9383
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.8435
+        },
+        {
+          "text": "15:00",
+          "confidence": 0.9043
+        },
+        {
+          "text": "18:0",
+          "confidence": 0.9598
+        },
+        {
+          "text": "®",
+          "confidence": 0.8476
+        },
+        {
+          "text": "Thu",
+          "confidence": 0.8518
+        },
+        {
+          "text": "10x 15m",
+          "confidence": 0.8679
+        },
+        {
+          "text": "[+ Select bar ~",
+          "confidence": 0.7292
+        },
+        {
+          "text": "D I",
+          "confidence": 0.6911
+        },
+        {
+          "text": "Dll",
+          "confidence": 0.7717
+        },
+        {
+          "text": "1D 5D 1M 3M 6M YTD 1Y 5Y All",
+          "confidence": 0.9318
+        },
+        {
+          "text": "16:06:14 UTC-4 ETH",
+          "confidence": 0.9004
+        },
+        {
+          "text": "5",
+          "confidence": 0.6355
+        },
+        {
+          "text": "Gg.",
+          "confidence": 0.7163
+        },
+        {
+          "text": "°",
+          "confidence": 0.8258
+        },
+        {
+          "text": "=",
+          "confidence": 0.8979
+        },
+        {
+          "text": "=",
+          "confidence": 0.891
+        },
+        {
+          "text": "I",
+          "confidence": 0.7463
+        },
+        {
+          "text": "ty",
+          "confidence": 0.6472
+        },
+        {
+          "text": "—",
+          "confidence": 0.8359
+        },
+        {
+          "text": "Pg",
+          "confidence": 0.5732
+        },
+        {
+          "text": "S",
+          "confidence": 0.7802
+        },
+        {
+          "text": "S",
+          "confidence": 0.7841
+        },
+        {
+          "text": "SS",
+          "confidence": 0.8367
+        }
+      ]
+    },
+    {
+      "seconds": 153.29,
+      "frame": "29-0153.29s.jpg",
+      "lines": [
+        {
+          "text": "© x",
+          "confidence": 0.7729
+        },
+        {
+          "text": "| Quant",
+          "confidence": 0.9454
+        },
+        {
+          "text": "x",
+          "confidence": 0.9625
+        },
+        {
+          "text": "© x",
+          "confidence": 0.7024
+        },
+        {
+          "text": "Ask Gemini",
+          "confidence": 0.9495
+        },
+        {
+          "text": "18s 30s 1m 2m 3m 5m 18m 30m 1th 4h D 4m ~ |",
+          "confidence": 0.8669
+        },
+        {
+          "text": "a",
+          "confidence": 0.7484
+        },
+        {
+          "text": "S&P 500 E-mini Futures 15-CME @",
+          "confidence": 0.8568
+        },
+        {
+          "text": "Daily Range Reversals",
+          "confidence": 0.9332
+        },
+        {
+          "text": "7,010.00",
+          "confidence": 0.9133
+        },
+        {
+          "text": "@",
+          "confidence": 0.65
+        },
+        {
+          "text": "7,000.00",
+          "confidence": 0.9184
+        },
+        {
+          "text": "6,990.00",
+          "confidence": 0.9336
+        },
+        {
+          "text": "6,980.00",
+          "confidence": 0.9122
+        },
+        {
+          "text": "a",
+          "confidence": 0.5914
+        },
+        {
+          "text": "6,970.00",
+          "confidence": 0.9624
+        },
+        {
+          "text": "6,960.00",
+          "confidence": 0.9449
+        },
+        {
+          "text": "6,950.00",
+          "confidence": 0.8841
+        },
+        {
+          "text": "6,940.00",
+          "confidence": 0.9474
+        },
+        {
+          "text": "a",
+          "confidence": 0.7317
+        },
+        {
+          "text": "6,930.00",
+          "confidence": 0.9344
+        },
+        {
+          "text": "| 6,925.00]",
+          "confidence": 0.6974
+        },
+        {
+          "text": "6,920.00",
+          "confidence": 0.9304
+        },
+        {
+          "text": "6,910.00",
+          "confidence": 0.9565
+        },
+        {
+          "text": "I",
+          "confidence": 0.6861
+        },
+        {
+          "text": "6,900.00",
+          "confidence": 0.9353
+        },
+        {
+          "text": "6,890.00",
+          "confidence": 0.9391
+        },
+        {
+          "text": "=",
+          "confidence": 0.6181
+        },
+        {
+          "text": "@® 6,884.00",
+          "confidence": 0.6476
+        },
+        {
+          "text": "6,880.00",
+          "confidence": 0.9338
+        },
+        {
+          "text": "=",
+          "confidence": 0.6088
+        },
+        {
+          "text": "6,870.00",
+          "confidence": 0.9121
+        },
+        {
+          "text": "15:00",
+          "confidence": 0.8879
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.8599
+        },
+        {
+          "text": "21:00",
+          "confidence": 0.8126
+        },
+        {
+          "text": "19",
+          "confidence": 0.9418
+        },
+        {
+          "text": "03:00",
+          "confidence": 0.7718
+        },
+        {
+          "text": "Thu 06:15 9:00",
+          "confidence": 0.8096
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.8953
+        },
+        {
+          "text": "15:00",
+          "confidence": 0.8982
+        },
+        {
+          "text": "18:0",
+          "confidence": 0.9411
+        },
+        {
+          "text": "®",
+          "confidence": 0.817
+        },
+        {
+          "text": "[+ Select bar ~",
+          "confidence": 0.7222
+        },
+        {
+          "text": "oI",
+          "confidence": 0.5944
+        },
+        {
+          "text": "10x 15m",
+          "confidence": 0.8425
+        },
+        {
+          "text": "Dll",
+          "confidence": 0.7811
+        },
+        {
+          "text": "x",
+          "confidence": 0.9174
+        },
+        {
+          "text": "1D 5D 1M 3M 6M YTD 1Y 5Y All",
+          "confidence": 0.9256
+        },
+        {
+          "text": "16:06:21 UTC-4 ETH",
+          "confidence": 0.865
+        },
+        {
+          "text": "°",
+          "confidence": 0.7136
+        },
+        {
+          "text": "a",
+          "confidence": 0.6719
+        },
+        {
+          "text": "Gg.",
+          "confidence": 0.6801
+        },
+        {
+          "text": "°",
+          "confidence": 0.8377
+        },
+        {
+          "text": "é",
+          "confidence": 0.6699
+        },
+        {
+          "text": "L",
+          "confidence": 0.6925
+        },
+        {
+          "text": ".",
+          "confidence": 0.704
+        },
+        {
+          "text": "/",
+          "confidence": 0.6535
+        },
+        {
+          "text": "=",
+          "confidence": 0.695
+        },
+        {
+          "text": "A",
+          "confidence": 0.8547
+        },
+        {
+          "text": "W",
+          "confidence": 0.817
+        },
+        {
+          "text": "(",
+          "confidence": 0.7177
+        },
+        {
+          "text": "=",
+          "confidence": 0.9366
+        },
+        {
+          "text": "S",
+          "confidence": 0.8002
+        },
+        {
+          "text": "S",
+          "confidence": 0.7958
+        }
+      ]
+    },
+    {
+      "seconds": 158.57,
+      "frame": "30-0158.57s.jpg",
+      "lines": [
+        {
+          "text": "| Quant",
+          "confidence": 0.9421
+        },
+        {
+          "text": "X | x | +",
+          "confidence": 0.7443
+        },
+        {
+          "text": "155 30s Im 2m 3m sm 30m th 4h D 4m ~ | (0 |",
+          "confidence": 0.8175
+        },
+        {
+          "text": "«aloe",
+          "confidence": 0.7795
+        },
+        {
+          "text": "rece",
+          "confidence": 0.7059
+        },
+        {
+          "text": "6,740.00",
+          "confidence": 0.9549
+        },
+        {
+          "text": "S&P 500 E-mini 15-CME ©",
+          "confidence": 0.8226
+        },
+        {
+          "text": "Daily Range Reversals",
+          "confidence": 0.9467
+        },
+        {
+          "text": "2 & © &",
+          "confidence": 0.738
+        },
+        {
+          "text": "6,720.00",
+          "confidence": 0.9402
+        },
+        {
+          "text": "@",
+          "confidence": 0.765
+        },
+        {
+          "text": "6,700.00",
+          "confidence": 0.9351
+        },
+        {
+          "text": "6,680.00",
+          "confidence": 0.9536
+        },
+        {
+          "text": "6,660.00",
+          "confidence": 0.9185
+        },
+        {
+          "text": "iy!",
+          "confidence": 0.6472
+        },
+        {
+          "text": "yf",
+          "confidence": 0.5535
+        },
+        {
+          "text": "6,600.00",
+          "confidence": 0.9258
+        },
+        {
+          "text": "6,580.00",
+          "confidence": 0.9549
+        },
+        {
+          "text": "Q",
+          "confidence": 0.925
+        },
+        {
+          "text": "it",
+          "confidence": 0.6649
+        },
+        {
+          "text": "6,560.00",
+          "confidence": 0.9454
+        },
+        {
+          "text": "6,540.00",
+          "confidence": 0.9454
+        },
+        {
+          "text": "a",
+          "confidence": 0.8155
+        },
+        {
+          "text": "6,480.00",
+          "confidence": 0.9507
+        },
+        {
+          "text": "6,440.00",
+          "confidence": 0.9201
+        },
+        {
+          "text": "6,420.00",
+          "confidence": 0.9452
+        },
+        {
+          "text": "6,400.00",
+          "confidence": 0.9468
+        },
+        {
+          "text": "6,380.00",
+          "confidence": 0.9477
+        },
+        {
+          "text": "6,360.00",
+          "confidence": 0.9453
+        },
+        {
+          "text": "6,340.00",
+          "confidence": 0.9402
+        },
+        {
+          "text": "#",
+          "confidence": 0.6875
+        },
+        {
+          "text": "6,320.00",
+          "confidence": 0.9438
+        },
+        {
+          "text": "6,300.00",
+          "confidence": 0.9359
+        },
+        {
+          "text": "06:00",
+          "confidence": 0.9579
+        },
+        {
+          "text": "12:00,",
+          "confidence": 0.7429
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.8415
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.7667
+        },
+        {
+          "text": "°",
+          "confidence": 0.6835
+        },
+        {
+          "text": "06:00",
+          "confidence": 0.8611
+        },
+        {
+          "text": "1D &",
+          "confidence": 0.7688
+        },
+        {
+          "text": "19:20 UTC-4 ETH",
+          "confidence": 0.7271
+        },
+        {
+          "text": "7 4",
+          "confidence": 0.7046
+        },
+        {
+          "text": "WZ",
+          "confidence": 0.6074
+        },
+        {
+          "text": "a”",
+          "confidence": 0.8073
+        },
+        {
+          "text": "N",
+          "confidence": 0.784
+        },
+        {
+          "text": "N",
+          "confidence": 0.9169
+        },
+        {
+          "text": "BS",
+          "confidence": 0.6396
+        }
+      ]
+    },
+    {
+      "seconds": 163.86,
+      "frame": "31-0163.86s.jpg",
+      "lines": [
+        {
+          "text": "X | x | +",
+          "confidence": 0.6988
+        },
+        {
+          "text": "1m 2m 15m) 20m th 4h D 4m ~ | (0 | Gh ~",
+          "confidence": 0.7478
+        },
+        {
+          "text": "Trade",
+          "confidence": 0.7787
+        },
+        {
+          "text": "S&P 500 E-mini 15-CME",
+          "confidence": 0.8946
+        },
+        {
+          "text": "6,740.00",
+          "confidence": 0.9637
+        },
+        {
+          "text": "Daily Range Reversals",
+          "confidence": 0.9521
+        },
+        {
+          "text": "6,720.00",
+          "confidence": 0.9621
+        },
+        {
+          "text": "@",
+          "confidence": 0.6838
+        },
+        {
+          "text": "6,700.00",
+          "confidence": 0.9561
+        },
+        {
+          "text": "6,680.00",
+          "confidence": 0.9503
+        },
+        {
+          "text": "6,660.00",
+          "confidence": 0.8993
+        },
+        {
+          "text": "y",
+          "confidence": 0.6483
+        },
+        {
+          "text": "6,640.00",
+          "confidence": 0.9172
+        },
+        {
+          "text": "vv",
+          "confidence": 0.8801
+        },
+        {
+          "text": "yi!",
+          "confidence": 0.7138
+        },
+        {
+          "text": "(i",
+          "confidence": 0.5866
+        },
+        {
+          "text": "6,580.00",
+          "confidence": 0.9562
+        },
+        {
+          "text": "6,560.00",
+          "confidence": 0.9587
+        },
+        {
+          "text": "6,540.00",
+          "confidence": 0.955
+        },
+        {
+          "text": "My,",
+          "confidence": 0.5723
+        },
+        {
+          "text": "%",
+          "confidence": 0.8049
+        },
+        {
+          "text": "6,520.00",
+          "confidence": 0.9563
+        },
+        {
+          "text": "6,500.00",
+          "confidence": 0.8938
+        },
+        {
+          "text": "6,460.00",
+          "confidence": 0.9157
+        },
+        {
+          "text": "6,440.00",
+          "confidence": 0.9174
+        },
+        {
+          "text": "6,420.00",
+          "confidence": 0.9489
+        },
+        {
+          "text": "6,400.00",
+          "confidence": 0.9412
+        },
+        {
+          "text": "6,380.00",
+          "confidence": 0.9443
+        },
+        {
+          "text": "6,360.00",
+          "confidence": 0.9265
+        },
+        {
+          "text": "6,340.00",
+          "confidence": 0.9199
+        },
+        {
+          "text": "#",
+          "confidence": 0.7536
+        },
+        {
+          "text": "6,320.00",
+          "confidence": 0.917
+        },
+        {
+          "text": "6,300.00",
+          "confidence": 0.9199
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.949
+        },
+        {
+          "text": "Apr",
+          "confidence": 0.66
+        },
+        {
+          "text": "06:00",
+          "confidence": 0.9589
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.842
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.8285
+        },
+        {
+          "text": "@ gy —",
+          "confidence": 0.6052
+        },
+        {
+          "text": "16:09:45 UTC-4 ETH",
+          "confidence": 0.9124
+        },
+        {
+          "text": "a”",
+          "confidence": 0.5663
+        },
+        {
+          "text": "ana",
+          "confidence": 0.7374
+        },
+        {
+          "text": "N",
+          "confidence": 0.78
+        },
+        {
+          "text": "NS",
+          "confidence": 0.704
+        }
+      ]
+    },
+    {
+      "seconds": 169.15,
+      "frame": "32-0169.15s.jpg",
+      "lines": [
+        {
+          "text": "© -0.16% x",
+          "confidence": 0.6591
+        },
+        {
+          "text": "| Quant",
+          "confidence": 0.9346
+        },
+        {
+          "text": "x",
+          "confidence": 0.9637
+        },
+        {
+          "text": "© x",
+          "confidence": 0.7332
+        },
+        {
+          "text": "Ask Gemini",
+          "confidence": 0.9466
+        },
+        {
+          "text": "€ >",
+          "confidence": 0.7005
+        },
+        {
+          "text": "90",
+          "confidence": 0.5968
+        },
+        {
+          "text": "155 305 1m 2m 3m 5m 30m 1h 4m ~ | |",
+          "confidence": 0.8333
+        },
+        {
+          "text": "@",
+          "confidence": 0.8188
+        },
+        {
+          "text": "Ja",
+          "confidence": 0.7145
+        },
+        {
+          "text": "Trade",
+          "confidence": 0.8551
+        },
+        {
+          "text": "6,740.00",
+          "confidence": 0.9597
+        },
+        {
+          "text": "=",
+          "confidence": 0.9507
+        },
+        {
+          "text": "S&P 500 E-mini 15-CME ©",
+          "confidence": 0.8274
+        },
+        {
+          "text": "90",
+          "confidence": 0.7975
+        },
+        {
+          "text": "&",
+          "confidence": 0.6784
+        },
+        {
+          "text": "©",
+          "confidence": 0.892
+        },
+        {
+          "text": "=|",
+          "confidence": 0.7274
+        },
+        {
+          "text": "Daily Range Reversals",
+          "confidence": 0.9567
+        },
+        {
+          "text": "6,720.00",
+          "confidence": 0.9312
+        },
+        {
+          "text": "@",
+          "confidence": 0.7199
+        },
+        {
+          "text": "6,700.00",
+          "confidence": 0.94
+        },
+        {
+          "text": "S",
+          "confidence": 0.6148
+        },
+        {
+          "text": "6,680.00",
+          "confidence": 0.9599
+        },
+        {
+          "text": "6,660.00",
+          "confidence": 0.9082
+        },
+        {
+          "text": "y",
+          "confidence": 0.6704
+        },
+        {
+          "text": "6,640.00",
+          "confidence": 0.9455
+        },
+        {
+          "text": "vv",
+          "confidence": 0.852
+        },
+        {
+          "text": "yi!",
+          "confidence": 0.788
+        },
+        {
+          "text": "i",
+          "confidence": 0.5587
+        },
+        {
+          "text": "hy",
+          "confidence": 0.5799
+        },
+        {
+          "text": "J",
+          "confidence": 0.9688
+        },
+        {
+          "text": "6,580.00",
+          "confidence": 0.9145
+        },
+        {
+          "text": "i",
+          "confidence": 0.6082
+        },
+        {
+          "text": "6,560.00",
+          "confidence": 0.9534
+        },
+        {
+          "text": "6,540.00",
+          "confidence": 0.9589
+        },
+        {
+          "text": "ln",
+          "confidence": 0.5658
+        },
+        {
+          "text": "iy",
+          "confidence": 0.6557
+        },
+        {
+          "text": "6,520.00",
+          "confidence": 0.9598
+        },
+        {
+          "text": "a",
+          "confidence": 0.7032
+        },
+        {
+          "text": "6,500.00",
+          "confidence": 0.9332
+        },
+        {
+          "text": "6,480.00",
+          "confidence": 0.9221
+        },
+        {
+          "text": "6,460.00",
+          "confidence": 0.8611
+        },
+        {
+          "text": "6,440.00",
+          "confidence": 0.9398
+        },
+        {
+          "text": "6,420.00",
+          "confidence": 0.9081
+        },
+        {
+          "text": "6,400.00",
+          "confidence": 0.9396
+        },
+        {
+          "text": "6,380.00",
+          "confidence": 0.9515
+        },
+        {
+          "text": "6,360.00",
+          "confidence": 0.9478
+        },
+        {
+          "text": "6,340.00",
+          "confidence": 0.906
+        },
+        {
+          "text": "6,320.00",
+          "confidence": 0.8974
+        },
+        {
+          "text": "6,300.00",
+          "confidence": 0.9289
+        },
+        {
+          "text": "7",
+          "confidence": 0.8293
+        },
+        {
+          "text": "@",
+          "confidence": 0.777
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.9446
+        },
+        {
+          "text": "Apr",
+          "confidence": 0.9167
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.7692
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.7992
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.8901
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.7596
+        },
+        {
+          "text": "@",
+          "confidence": 0.6748
+        },
+        {
+          "text": "1D",
+          "confidence": 0.9556
+        },
+        {
+          "text": "=",
+          "confidence": 0.5989
+        },
+        {
+          "text": "16:10:18 UTC-4 ETH B-ADJ",
+          "confidence": 0.8621
+        },
+        {
+          "text": "a",
+          "confidence": 0.7435
+        },
+        {
+          "text": "v7",
+          "confidence": 0.5917
+        },
+        {
+          "text": "iff",
+          "confidence": 0.7045
+        },
+        {
+          "text": "f",
+          "confidence": 0.7381
+        },
+        {
+          "text": "War",
+          "confidence": 0.6315
+        },
+        {
+          "text": "(",
+          "confidence": 0.8535
+        },
+        {
+          "text": "_",
+          "confidence": 0.6986
+        },
+        {
+          "text": "SN",
+          "confidence": 0.7099
+        },
+        {
+          "text": "N",
+          "confidence": 0.7333
+        },
+        {
+          "text": "BSS",
+          "confidence": 0.7587
+        }
+      ]
+    },
+    {
+      "seconds": 174.43,
+      "frame": "33-0174.43s.jpg",
+      "lines": [
+        {
+          "text": "© -0.16% FV",
+          "confidence": 0.6704
+        },
+        {
+          "text": "x",
+          "confidence": 0.95
+        },
+        {
+          "text": "LuxAigo | Quant",
+          "confidence": 0.8986
+        },
+        {
+          "text": "x",
+          "confidence": 0.9607
+        },
+        {
+          "text": "x",
+          "confidence": 0.9605
+        },
+        {
+          "text": "Ask Gemini",
+          "confidence": 0.9425
+        },
+        {
+          "text": "a",
+          "confidence": 0.9298
+        },
+        {
+          "text": "‘Structural added a smal",
+          "confidence": 0.8612
+        },
+        {
+          "text": "°",
+          "confidence": 0.8419
+        },
+        {
+          "text": "Daily Range",
+          "confidence": 0.8381
+        },
+        {
+          "text": "requrement to the 3-Bar",
+          "confidence": 0.7171
+        },
+        {
+          "text": "Reversal pattern to eneure",
+          "confidence": 0.7262
+        },
+        {
+          "text": "‘some",
+          "confidence": 0.8618
+        },
+        {
+          "text": "// This Pine Script® code is subject to the terms of the Mozilla Public License 2.",
+          "confidence": 0.913
+        },
+        {
+          "text": "rather than Just being a",
+          "confidence": 0.8118
+        },
+        {
+          "text": "indicator(\"Daily Range Reversals\", overlay = true, = 500, max_Lines_count = 500)",
+          "confidence": 0.9016
+        },
+        {
+          "text": "‘The updated ready in your",
+          "confidence": 0.8149
+        },
+        {
+          "text": "-",
+          "confidence": 0.7239
+        },
+        {
+          "text": "Inputs —-",
+          "confidence": 0.8555
+        },
+        {
+          "text": "groupVisual",
+          "confidence": 0.6431
+        },
+        {
+          "text": "“Visual Settings\"",
+          "confidence": 0.8444
+        },
+        {
+          "text": "Final Check:",
+          "confidence": 0.8694
+        },
+        {
+          "text": "boxColor",
+          "confidence": 0.7989
+        },
+        {
+          "text": "0), \"Daily Box Color, group = groupVisual)",
+          "confidence": 0.8946
+        },
+        {
+          "text": "midLineColor = input.color(color.new(#9c27b0, 52),",
+          "confidence": 0.8373
+        },
+        {
+          "text": "Midpoint Line Color\", group",
+          "confidence": 0.8813
+        },
+        {
+          "text": "roupVisual)",
+          "confidence": 0.6244
+        },
+        {
+          "text": "Does the Bar Replay now look",
+          "confidence": 0.8859
+        },
+        {
+          "text": "offset",
+          "confidence": 0.9636
+        },
+        {
+          "text": "input. int(2",
+          "confidence": 0.7977
+        },
+        {
+          "text": "\"Visual Offset (Bars)",
+          "confidence": 0.8882
+        },
+        {
+          "text": "©, group = groupVisual)",
+          "confidence": 0.8741
+        },
+        {
+          "text": "‘emeoth without the",
+          "confidence": 0.7213
+        },
+        {
+          "text": "10",
+          "confidence": 0.5788
+        },
+        {
+          "text": "displaySize",
+          "confidence": 0.8974
+        },
+        {
+          "text": "input. “Display Width\", minval",
+          "confidence": 0.7476
+        },
+        {
+          "text": "group = groupVisual)",
+          "confidence": 0.8994
+        },
+        {
+          "text": "Are the elgnale enough for",
+          "confidence": 0.8385
+        },
+        {
+          "text": "u",
+          "confidence": 0.8111
+        },
+        {
+          "text": "Your styl, or should we increase",
+          "confidence": 0.7697
+        },
+        {
+          "text": "groupSignal",
+          "confidence": 0.5595
+        },
+        {
+          "text": "‘Signal Logic & Filtering\"",
+          "confidence": 0.8116
+        },
+        {
+          "text": "‘the Volume even further?",
+          "confidence": 0.8434
+        },
+        {
+          "text": "B",
+          "confidence": 0.8651
+        },
+        {
+          "text": "‘ane Threshold",
+          "confidence": 0.8283
+        },
+        {
+          "text": "minval",
+          "confidence": 0.6126
+        },
+        {
+          "text": "1",
+          "confidence": 0.7608
+        },
+        {
+          "text": "threshold",
+          "confidence": 0.8239
+        },
+        {
+          "text": "input. float (35.",
+          "confidence": 0.8559
+        },
+        {
+          "text": "50.0, tooltip = \"Signals mus",
+          "confidence": 0.9096
+        },
+        {
+          "text": "Would you Ike an alert",
+          "confidence": 0.8477
+        },
+        {
+          "text": "voIMA",
+          "confidence": 0.5557
+        },
+        {
+          "text": "input.",
+          "confidence": 0.7085
+        },
+        {
+          "text": "‘Volume Average Length”, minval = 1, group = groupSignal)",
+          "confidence": 0.8828
+        },
+        {
+          "text": "{for when the Volume",
+          "confidence": 0.8469
+        },
+        {
+          "text": "5",
+          "confidence": 0.7864
+        },
+        {
+          "text": "\"Volume Multiplier\", minval",
+          "confidence": 0.8065
+        },
+        {
+          "text": "0.1, step",
+          "confidence": 0.8316
+        },
+        {
+          "text": "1, tooltip",
+          "confidence": 0.7682
+        },
+        {
+          "text": "\"Signal",
+          "confidence": 0.9173
+        },
+        {
+          "text": "met?",
+          "confidence": 0.7885
+        },
+        {
+          "text": "16",
+          "confidence": 0.8796
+        },
+        {
+          "text": "cooldown",
+          "confidence": 0.8925
+        },
+        {
+          "text": "input. int(3,",
+          "confidence": 0.8724
+        },
+        {
+          "text": "Cooldown (Bars)\", minval",
+          "confidence": 0.8008
+        },
+        {
+          "text": "1, group",
+          "confidence": 0.8405
+        },
+        {
+          "text": "v7",
+          "confidence": 0.7139
+        },
+        {
+          "text": "(#089981,",
+          "confidence": 0.8211
+        },
+        {
+          "text": "\"BuLLish Signal Color\", group =",
+          "confidence": 0.9032
+        },
+        {
+          "text": "18",
+          "confidence": 0.9313
+        },
+        {
+          "text": "bearColor",
+          "confidence": 0.5928
+        },
+        {
+          "text": "input. color (#f23645,,",
+          "confidence": 0.7308
+        },
+        {
+          "text": "\"Bearish Signal Color\", group",
+          "confidence": 0.9383
+        },
+        {
+          "text": "we for",
+          "confidence": 0.9555
+        },
+        {
+          "text": "19",
+          "confidence": 0.902
+        },
+        {
+          "text": "20",
+          "confidence": 0.8835
+        },
+        {
+          "text": "~",
+          "confidence": 0.7133
+        },
+        {
+          "text": "Data",
+          "confidence": 0.9527
+        },
+        {
+          "text": "Fetching",
+          "confidence": 0.8722
+        },
+        {
+          "text": "a",
+          "confidence": 0.8759
+        },
+        {
+          "text": "prevOpen, prevClose]",
+          "confidence": 0.6328
+        },
+        {
+          "text": "request. security(syminfo.tickerid,",
+          "confidence": 0.8235
+        },
+        {
+          "text": "op",
+          "confidence": 0.925
+        },
+        {
+          "text": "2",
+          "confidence": 0.9277
+        },
+        {
+          "text": "currHigh,",
+          "confidence": 0.6157
+        },
+        {
+          "text": "security(syminfo.tickerid,",
+          "confidence": 0.748
+        },
+        {
+          "text": "high, low, cl",
+          "confidence": 0.8665
+        },
+        {
+          "text": "updated the script to focus exclusively",
+          "confidence": 0.8902
+        },
+        {
+          "text": "2",
+          "confidence": 0.58
+        },
+        {
+          "text": "Enguifing forthe signals.",
+          "confidence": 0.7582
+        },
+        {
+          "text": "24",
+          "confidence": 0.8739
+        },
+        {
+          "text": "Logic ~",
+          "confidence": 0.8769
+        },
+        {
+          "text": "25",
+          "confidence": 0.7252
+        },
+        {
+          "text": "float",
+          "confidence": 0.8149
+        },
+        {
+          "text": "previiigh ~",
+          "confidence": 0.6314
+        },
+        {
+          "text": "Updates:",
+          "confidence": 0.9637
+        },
+        {
+          "text": "26",
+          "confidence": 0.9124
+        },
+        {
+          "text": "float upperThreshold = rangeDaily + threshold",
+          "confidence": 0.8671
+        },
+        {
+          "text": "27",
+          "confidence": 0.7239
+        },
+        {
+          "text": "float lowerThreshold",
+          "confidence": 0.7928
+        },
+        {
+          "text": "+ rangeDaily = threshold",
+          "confidence": 0.8006
+        },
+        {
+          "text": "Logle:| removed the",
+          "confidence": 0.8467
+        },
+        {
+          "text": "28",
+          "confidence": 0.8878
+        },
+        {
+          "text": "‘hammers and 3-bar reversals. The",
+          "confidence": 0.728
+        },
+        {
+          "text": "float",
+          "confidence": 0.9307
+        },
+        {
+          "text": "= + rangeDaily 0.5",
+          "confidence": 0.9141
+        },
+        {
+          "text": "29",
+          "confidence": 0.9556
+        },
+        {
+          "text": "Indicator now looks",
+          "confidence": 0.8883
+        },
+        {
+          "text": "30",
+          "confidence": 0.8615
+        },
+        {
+          "text": "// Volume Logic",
+          "confidence": 0.7834
+        },
+        {
+          "text": "and",
+          "confidence": 0.9677
+        },
+        {
+          "text": "31",
+          "confidence": 0.9128
+        },
+        {
+          "text": "candies the current body",
+          "confidence": 0.8484
+        },
+        {
+          "text": "avgVol",
+          "confidence": 0.5874
+        },
+        {
+          "text": "=",
+          "confidence": 0.847
+        },
+        {
+          "text": "32",
+          "confidence": 0.9015
+        },
+        {
+          "text": "hhighVol = volune > (avgVol",
+          "confidence": 0.8709
+        },
+        {
+          "text": "swallows the previous",
+          "confidence": 0.8847
+        },
+        {
+          "text": "3",
+          "confidence": 0.9179
+        },
+        {
+          "text": "34",
+          "confidence": 0.9451
+        },
+        {
+          "text": "// Detect Daily Start",
+          "confidence": 0.9069
+        },
+        {
+          "text": "Strategy The",
+          "confidence": 0.965
+        },
+        {
+          "text": "35",
+          "confidence": 0.8354
+        },
+        {
+          "text": "bool = != 0",
+          "confidence": 0.8774
+        },
+        {
+          "text": "signals are stil passed",
+          "confidence": 0.8609
+        },
+        {
+          "text": "36",
+          "confidence": 0.925
+        },
+        {
+          "text": "‘through your",
+          "confidence": 0.7226
+        },
+        {
+          "text": "37",
+          "confidence": 0.7778
+        },
+        {
+          "text": "Pattern Detection",
+          "confidence": 0.9599
+        },
+        {
+          "text": "Fiter: Only signals in",
+          "confidence": 0.6155
+        },
+        {
+          "text": "38",
+          "confidence": 0.9426
+        },
+        {
+          "text": "bodySize",
+          "confidence": 0.8845
+        },
+        {
+          "text": "= math.abs(close open)",
+          "confidence": 0.8999
+        },
+        {
+          "text": "the top or bottom 25% of the",
+          "confidence": 0.8861
+        },
+        {
+          "text": "39",
+          "confidence": 0.9481
+        },
+        {
+          "text": "math.max(open, close)",
+          "confidence": 0.9293
+        },
+        {
+          "text": "previous daly range wal plot.",
+          "confidence": 0.7536
+        },
+        {
+          "text": "40",
+          "confidence": 0.8926
+        },
+        {
+          "text": "low math.min(open, close)",
+          "confidence": 0.8436
+        },
+        {
+          "text": "Volume Fitter:",
+          "confidence": 0.6844
+        },
+        {
+          "text": "a1",
+          "confidence": 0.6468
+        },
+        {
+          "text": "‘volume candies",
+          "confidence": 0.8227
+        },
+        {
+          "text": "42",
+          "confidence": 0.7968
+        },
+        {
+          "text": "43",
+          "confidence": 0.7352
+        },
+        {
+          "text": "to the average) re",
+          "confidence": 0.8655
+        },
+        {
+          "text": "bool isEngulfingBull = close > open and < open{1] and open",
+          "confidence": 0.8874
+        },
+        {
+          "text": "Lose[1] and close >=",
+          "confidence": 0.8705
+        },
+        {
+          "text": "44",
+          "confidence": 0.7669
+        },
+        {
+          "text": "bool isEngulfingBear = close < open and > and open >= close[1] and close <=",
+          "confidence": 0.8994
+        },
+        {
+          "text": "Provents",
+          "confidence": 0.6074
+        },
+        {
+          "text": "45",
+          "confidence": 0.825
+        },
+        {
+          "text": "46",
+          "confidence": 0.8918
+        },
+        {
+          "text": "2",
+          "confidence": 0.6358
+        },
+        {
+          "text": "Hamers",
+          "confidence": 0.8448
+        },
+        {
+          "text": "during",
+          "confidence": 0.5732
+        },
+        {
+          "text": "Shooting Stars",
+          "confidence": 0.8985
+        },
+        {
+          "text": "stretches.",
+          "confidence": 0.8116
+        },
+        {
+          "text": "47",
+          "confidence": 0.8352
+        },
+        {
+          "text": "bool",
+          "confidence": 0.8613
+        },
+        {
+          "text": "lowerWick > bodySize + 2 and upperWick < lowerWick * 0.3",
+          "confidence": 0.8195
+        },
+        {
+          "text": "48",
+          "confidence": 0.9275
+        },
+        {
+          "text": "bool isStar",
+          "confidence": 0.7717
+        },
+        {
+          "text": "=",
+          "confidence": 0.8286
+        },
+        {
+          "text": "> bodySize * 2 and lowerWick < upperwick 0.",
+          "confidence": 0.816
+        },
+        {
+          "text": "3. Visualization The",
+          "confidence": 0.7022
+        },
+        {
+          "text": "49",
+          "confidence": 0.9598
+        },
+        {
+          "text": "‘box overiay and POS",
+          "confidence": 0.7611
+        },
+        {
+          "text": "50",
+          "confidence": 0.87
+        },
+        {
+          "text": "Logic",
+          "confidence": 0.759
+        },
+        {
+          "text": "‘are fuly maintained and optimized",
+          "confidence": 0.8005
+        },
+        {
+          "text": "Bt",
+          "confidence": 0.7353
+        },
+        {
+          "text": "var int",
+          "confidence": 0.9462
+        },
+        {
+          "text": "{or both real-time and Bar Replay.",
+          "confidence": 0.9018
+        },
+        {
+          "text": "52",
+          "confidence": 0.8777
+        },
+        {
+          "text": "bool cooldownActive = (bar_index lastSignalBar) < cooldown",
+          "confidence": 0.8587
+        },
+        {
+          "text": "‘The code has been undated in your",
+          "confidence": 0.8764
+        },
+        {
+          "text": "53",
+          "confidence": 0.6263
+        },
+        {
+          "text": "54",
+          "confidence": 0.7439
+        },
+        {
+          "text": "Conbine Signals with Zone (at close) and",
+          "confidence": 0.9492
+        },
+        {
+          "text": "55",
+          "confidence": 0.884
+        },
+        {
+          "text": "‘One final recommendation:",
+          "confidence": 0.6743
+        },
+        {
+          "text": "bool = (isEngulfingBull or and close <= lowerThreshold and highVol and not",
+          "confidence": 0.8551
+        },
+        {
+          "text": "pattems are very",
+          "confidence": 0.8836
+        },
+        {
+          "text": "36",
+          "confidence": 0.7888
+        },
+        {
+          "text": "bool bearSignal = (isEngulfingBear or isStar) and close >= upperThreshold and highVol and not",
+          "confidence": 0.8639
+        },
+        {
+          "text": "these getting",
+          "confidence": 0.8085
+        },
+        {
+          "text": "57",
+          "confidence": 0.7605
+        },
+        {
+          "text": "38",
+          "confidence": 0.7076
+        },
+        {
+          "text": "Volume",
+          "confidence": 0.9248
+        },
+        {
+          "text": "if or bearSignat",
+          "confidence": 0.7995
+        },
+        {
+          "text": "settings (eg. to 10)",
+          "confidence": 0.6862
+        },
+        {
+          "text": "59",
+          "confidence": 0.7804
+        },
+        {
+          "text": "= bar_index",
+          "confidence": 0.8851
+        },
+        {
+          "text": "60",
+          "confidence": 0.8544
+        },
+        {
+          "text": "‘ak for an indicator",
+          "confidence": 0.7946
+        },
+        {
+          "text": "61",
+          "confidence": 0.7707
+        },
+        {
+          "text": "Visuals",
+          "confidence": 0.9313
+        },
+        {
+          "text": "=",
+          "confidence": 0.8212
+        },
+        {
+          "text": "a",
+          "confidence": 0.9308
+        },
+        {
+          "text": "62",
+          "confidence": 0.9464
+        },
+        {
+          "text": "var box overlayBo»",
+          "confidence": 0.824
+        },
+        {
+          "text": "=na",
+          "confidence": 0.7576
+        },
+        {
+          "text": "63",
+          "confidence": 0.7602
+        },
+        {
+          "text": "var line",
+          "confidence": 0.8341
+        },
+        {
+          "text": "na",
+          "confidence": 0.9296
+        },
+        {
+          "text": "Past of utr",
+          "confidence": 0.6515
+        },
+        {
+          "text": "64",
+          "confidence": 0.9205
+        },
+        {
+          "text": "“Thi too can ake eros",
+          "confidence": 0.588
+        },
+        {
+          "text": "--",
+          "confidence": 0.7198
+        },
+        {
+          "text": "=",
+          "confidence": 0.6678
+        },
+        {
+          "text": "7 =",
+          "confidence": 0.7289
+        },
+        {
+          "text": "S",
+          "confidence": 0.8648
+        },
+        {
+          "text": "S",
+          "confidence": 0.8418
+        }
+      ]
+    },
+    {
+      "seconds": 179.72,
+      "frame": "34-0179.72s.jpg",
+      "lines": [
+        {
+          "text": "¥ -0.15% IFVC",
+          "confidence": 0.6886
+        },
+        {
+          "text": "x",
+          "confidence": 0.938
+        },
+        {
+          "text": "x",
+          "confidence": 0.9598
+        },
+        {
+          "text": "x",
+          "confidence": 0.9582
+        },
+        {
+          "text": "+",
+          "confidence": 0.965
+        },
+        {
+          "text": "Ask Gemini",
+          "confidence": 0.9417
+        },
+        {
+          "text": "| Quant",
+          "confidence": 0.7432
+        },
+        {
+          "text": "€",
+          "confidence": 0.6812
+        },
+        {
+          "text": "S",
+          "confidence": 0.6472
+        },
+        {
+          "text": "26717",
+          "confidence": 0.9229
+        },
+        {
+          "text": "7)",
+          "confidence": 0.703
+        },
+        {
+          "text": "|",
+          "confidence": 0.7485
+        },
+        {
+          "text": "@-",
+          "confidence": 0.6056
+        },
+        {
+          "text": "‘Structural added a small",
+          "confidence": 0.8464
+        },
+        {
+          "text": "«",
+          "confidence": 0.6149
+        },
+        {
+          "text": "°",
+          "confidence": 0.8751
+        },
+        {
+          "text": "Daily Range",
+          "confidence": 0.9141
+        },
+        {
+          "text": "ED",
+          "confidence": 0.5798
+        },
+        {
+          "text": "to the 3-Bar",
+          "confidence": 0.775
+        },
+        {
+          "text": "Reversal pattern to eneure",
+          "confidence": 0.6644
+        },
+        {
+          "text": "‘some",
+          "confidence": 0.8568
+        },
+        {
+          "text": "// This Pine Script® code is subject to the terms of the Mozilla Public License 2.",
+          "confidence": 0.9229
+        },
+        {
+          "text": "rather than ust being a small",
+          "confidence": 0.7675
+        },
+        {
+          "text": "indicator(\"Daily Range Reversals\", overlay = true, max_boxes_count = 500, max_Lines_count = 500)",
+          "confidence": 0.8922
+        },
+        {
+          "text": "‘The updated ready in your",
+          "confidence": 0.8338
+        },
+        {
+          "text": "~",
+          "confidence": 0.8193
+        },
+        {
+          "text": "Inputs —-",
+          "confidence": 0.8624
+        },
+        {
+          "text": "groupVisual",
+          "confidence": 0.6079
+        },
+        {
+          "text": "‘Visual Settings!",
+          "confidence": 0.6226
+        },
+        {
+          "text": "Final Check:",
+          "confidence": 0.8681
+        },
+        {
+          "text": "boxColor",
+          "confidence": 0.8628
+        },
+        {
+          "text": "0), \"Daily Box Color, group = groupVisual)",
+          "confidence": 0.8556
+        },
+        {
+          "text": "midLineColor = input.color(color.new(#9c27b0, 52),",
+          "confidence": 0.8319
+        },
+        {
+          "text": "‘Midpoint Line Color\", group =",
+          "confidence": 0.8131
+        },
+        {
+          "text": "roupVisual)",
+          "confidence": 0.6717
+        },
+        {
+          "text": "Does the Bar Replay now look",
+          "confidence": 0.8702
+        },
+        {
+          "text": "offset",
+          "confidence": 0.962
+        },
+        {
+          "text": "input. int(20, \"Visual Offset",
+          "confidence": 0.725
+        },
+        {
+          "text": "©, group = groupVisual)",
+          "confidence": 0.8895
+        },
+        {
+          "text": "‘emeoth without the",
+          "confidence": 0.6825
+        },
+        {
+          "text": "displaySize",
+          "confidence": 0.9132
+        },
+        {
+          "text": "input. “Display Width\",",
+          "confidence": 0.7629
+        },
+        {
+          "text": "group = groupVisual)",
+          "confidence": 0.8953
+        },
+        {
+          "text": "Are the enough for",
+          "confidence": 0.8679
+        },
+        {
+          "text": "u",
+          "confidence": 0.8532
+        },
+        {
+          "text": "should we increase",
+          "confidence": 0.9367
+        },
+        {
+          "text": "groupSignal",
+          "confidence": 0.7089
+        },
+        {
+          "text": "Signal Logic & Filtering",
+          "confidence": 0.8852
+        },
+        {
+          "text": "‘the Volume even further?",
+          "confidence": 0.8357
+        },
+        {
+          "text": "B",
+          "confidence": 0.7972
+        },
+        {
+          "text": "Threshold",
+          "confidence": 0.7652
+        },
+        {
+          "text": "minval",
+          "confidence": 0.559
+        },
+        {
+          "text": "1",
+          "confidence": 0.7816
+        },
+        {
+          "text": "threshold",
+          "confidence": 0.906
+        },
+        {
+          "text": "input. float (35.",
+          "confidence": 0.786
+        },
+        {
+          "text": "50.0, tooltip = \"Signals mus",
+          "confidence": 0.8899
+        },
+        {
+          "text": "Would you Ike an alert",
+          "confidence": 0.8273
+        },
+        {
+          "text": "voIMA",
+          "confidence": 0.615
+        },
+        {
+          "text": "input.",
+          "confidence": 0.7591
+        },
+        {
+          "text": "Average",
+          "confidence": 0.9273
+        },
+        {
+          "text": "minval = 1, group = groupSignal)",
+          "confidence": 0.9011
+        },
+        {
+          "text": "{for when the Volume",
+          "confidence": 0.8631
+        },
+        {
+          "text": "15",
+          "confidence": 0.6598
+        },
+        {
+          "text": "\"Volume",
+          "confidence": 0.8842
+        },
+        {
+          "text": "0.1, step",
+          "confidence": 0.8434
+        },
+        {
+          "text": "1, tooltip",
+          "confidence": 0.8826
+        },
+        {
+          "text": "\"Signal volune",
+          "confidence": 0.8317
+        },
+        {
+          "text": "met?",
+          "confidence": 0.7934
+        },
+        {
+          "text": "16",
+          "confidence": 0.8951
+        },
+        {
+          "text": "cooldown",
+          "confidence": 0.8934
+        },
+        {
+          "text": "input. int(3,",
+          "confidence": 0.9259
+        },
+        {
+          "text": "Cooldown (Bars)\", minval",
+          "confidence": 0.8396
+        },
+        {
+          "text": "1, group",
+          "confidence": 0.8125
+        },
+        {
+          "text": "v7",
+          "confidence": 0.704
+        },
+        {
+          "text": "input. color (#089981,",
+          "confidence": 0.6035
+        },
+        {
+          "text": "\"BuLLish Signal Color\", group =",
+          "confidence": 0.887
+        },
+        {
+          "text": "18",
+          "confidence": 0.6373
+        },
+        {
+          "text": "bearColor",
+          "confidence": 0.6846
+        },
+        {
+          "text": "input. color(#f23645, “Bearish Signal Color\", group",
+          "confidence": 0.8078
+        },
+        {
+          "text": "jroupSignal)",
+          "confidence": 0.6856
+        },
+        {
+          "text": "‘can we [ust for",
+          "confidence": 0.7796
+        },
+        {
+          "text": "19",
+          "confidence": 0.7741
+        },
+        {
+          "text": "20",
+          "confidence": 0.933
+        },
+        {
+          "text": "~",
+          "confidence": 0.6041
+        },
+        {
+          "text": "Data",
+          "confidence": 0.9307
+        },
+        {
+          "text": "Fetching",
+          "confidence": 0.9327
+        },
+        {
+          "text": "a",
+          "confidence": 0.5807
+        },
+        {
+          "text": "previow, prevOpen, prevClose]",
+          "confidence": 0.7954
+        },
+        {
+          "text": "request. security(syminfo.tickerid,",
+          "confidence": 0.7143
+        },
+        {
+          "text": "4",
+          "confidence": 0.7378
+        },
+        {
+          "text": "op",
+          "confidence": 0.9647
+        },
+        {
+          "text": "2",
+          "confidence": 0.9436
+        },
+        {
+          "text": "security(syminfo.tickerid,",
+          "confidence": 0.6597
+        },
+        {
+          "text": "high, low, cl",
+          "confidence": 0.8755
+        },
+        {
+          "text": "updated the script to focus",
+          "confidence": 0.9341
+        },
+        {
+          "text": "23",
+          "confidence": 0.8642
+        },
+        {
+          "text": "Enguifing for the signals.",
+          "confidence": 0.7647
+        },
+        {
+          "text": "24",
+          "confidence": 0.8396
+        },
+        {
+          "text": "Logic ~",
+          "confidence": 0.8782
+        },
+        {
+          "text": "25",
+          "confidence": 0.6151
+        },
+        {
+          "text": "float rangeDaily",
+          "confidence": 0.8601
+        },
+        {
+          "text": "previiigh ~",
+          "confidence": 0.6813
+        },
+        {
+          "text": "Updates:",
+          "confidence": 0.9606
+        },
+        {
+          "text": "26",
+          "confidence": 0.9374
+        },
+        {
+          "text": "float upperThreshold = rangeDaily + threshold",
+          "confidence": 0.8574
+        },
+        {
+          "text": "27",
+          "confidence": 0.7049
+        },
+        {
+          "text": "float lowerThreshold",
+          "confidence": 0.8467
+        },
+        {
+          "text": "previow + rangeDaily * threshold",
+          "confidence": 0.7996
+        },
+        {
+          "text": "Enguifing Logle:| removed the",
+          "confidence": 0.7949
+        },
+        {
+          "text": "28",
+          "confidence": 0.9106
+        },
+        {
+          "text": "and reversals. The",
+          "confidence": 0.7783
+        },
+        {
+          "text": "float",
+          "confidence": 0.9298
+        },
+        {
+          "text": "= + rangeDaily 0.5",
+          "confidence": 0.9119
+        },
+        {
+          "text": "29",
+          "confidence": 0.9586
+        },
+        {
+          "text": "Indicator now looks for",
+          "confidence": 0.8424
+        },
+        {
+          "text": "30",
+          "confidence": 0.8851
+        },
+        {
+          "text": "// Logic",
+          "confidence": 0.8112
+        },
+        {
+          "text": "and Bearish",
+          "confidence": 0.766
+        },
+        {
+          "text": "31",
+          "confidence": 0.9601
+        },
+        {
+          "text": "candies the current body",
+          "confidence": 0.8247
+        },
+        {
+          "text": "= ta.sma(volune,",
+          "confidence": 0.7233
+        },
+        {
+          "text": "32",
+          "confidence": 0.8678
+        },
+        {
+          "text": "hhighVol = > (avgVol",
+          "confidence": 0.8419
+        },
+        {
+          "text": "swallows the previous",
+          "confidence": 0.7692
+        },
+        {
+          "text": "3",
+          "confidence": 0.8507
+        },
+        {
+          "text": "34",
+          "confidence": 0.9509
+        },
+        {
+          "text": "// Detect Daily Start",
+          "confidence": 0.9258
+        },
+        {
+          "text": "Strategy The",
+          "confidence": 0.9609
+        },
+        {
+          "text": "35",
+          "confidence": 0.8814
+        },
+        {
+          "text": "bool isNewWay = ta.change(tine(\"D\")) != 0",
+          "confidence": 0.7772
+        },
+        {
+          "text": "‘engulfing signals are stil passed",
+          "confidence": 0.7716
+        },
+        {
+          "text": "36",
+          "confidence": 0.923
+        },
+        {
+          "text": "through your",
+          "confidence": 0.6267
+        },
+        {
+          "text": "37",
+          "confidence": 0.802
+        },
+        {
+          "text": "Pattern Detection —",
+          "confidence": 0.9148
+        },
+        {
+          "text": "~",
+          "confidence": 0.8107
+        },
+        {
+          "text": "38",
+          "confidence": 0.946
+        },
+        {
+          "text": "bodySize",
+          "confidence": 0.8904
+        },
+        {
+          "text": "= math.abs(close ~ open)",
+          "confidence": 0.8114
+        },
+        {
+          "text": "the top or bottom 25% of the",
+          "confidence": 0.8903
+        },
+        {
+          "text": "39",
+          "confidence": 0.9497
+        },
+        {
+          "text": "upperwick",
+          "confidence": 0.5661
+        },
+        {
+          "text": "~ math.max(open, close)",
+          "confidence": 0.8363
+        },
+        {
+          "text": "previous daly range wal plot.",
+          "confidence": 0.7816
+        },
+        {
+          "text": "40",
+          "confidence": 0.9347
+        },
+        {
+          "text": "low math.min(open, close)",
+          "confidence": 0.852
+        },
+        {
+          "text": "Volume Fitter:",
+          "confidence": 0.7591
+        },
+        {
+          "text": "a",
+          "confidence": 0.6974
+        },
+        {
+          "text": "‘volume candies",
+          "confidence": 0.8221
+        },
+        {
+          "text": "a2",
+          "confidence": 0.7934
+        },
+        {
+          "text": "43",
+          "confidence": 0.7185
+        },
+        {
+          "text": "(felative to the average) are",
+          "confidence": 0.8236
+        },
+        {
+          "text": "bool",
+          "confidence": 0.8823
+        },
+        {
+          "text": "close > open and < and open",
+          "confidence": 0.8895
+        },
+        {
+          "text": "and close >=",
+          "confidence": 0.9368
+        },
+        {
+          "text": "44",
+          "confidence": 0.8745
+        },
+        {
+          "text": "bool isEngulfingBear",
+          "confidence": 0.7452
+        },
+        {
+          "text": "close < open and > and open >= close[1] and close <=",
+          "confidence": 0.8877
+        },
+        {
+          "text": "Cooldown:",
+          "confidence": 0.6874
+        },
+        {
+          "text": "45",
+          "confidence": 0.7882
+        },
+        {
+          "text": "46",
+          "confidence": 0.8988
+        },
+        {
+          "text": "Hamers",
+          "confidence": 0.8763
+        },
+        {
+          "text": "sgnala during",
+          "confidence": 0.607
+        },
+        {
+          "text": "Shooting Stars",
+          "confidence": 0.8804
+        },
+        {
+          "text": "stretches.",
+          "confidence": 0.8329
+        },
+        {
+          "text": "47",
+          "confidence": 0.8291
+        },
+        {
+          "text": "bool",
+          "confidence": 0.853
+        },
+        {
+          "text": "> bodySize + 2 and upperWick < lowerWick * 0.3",
+          "confidence": 0.8331
+        },
+        {
+          "text": "48",
+          "confidence": 0.935
+        },
+        {
+          "text": "bool isStar",
+          "confidence": 0.7091
+        },
+        {
+          "text": "> bodySize 2 and < upperwick 0.",
+          "confidence": 0.8549
+        },
+        {
+          "text": "8. Visualization The single",
+          "confidence": 0.7267
+        },
+        {
+          "text": "49",
+          "confidence": 0.9544
+        },
+        {
+          "text": "overiay and",
+          "confidence": 0.8634
+        },
+        {
+          "text": "50",
+          "confidence": 0.8789
+        },
+        {
+          "text": "Logic",
+          "confidence": 0.7888
+        },
+        {
+          "text": "‘are fuly maintained and optimized",
+          "confidence": 0.8394
+        },
+        {
+          "text": "51",
+          "confidence": 0.8285
+        },
+        {
+          "text": "var int",
+          "confidence": 0.9464
+        },
+        {
+          "text": "{or both real-time and Bar Replay.",
+          "confidence": 0.8977
+        },
+        {
+          "text": "52",
+          "confidence": 0.8338
+        },
+        {
+          "text": "bool cooldownActive = (bar_index lastSignalBar) < cooldown",
+          "confidence": 0.8686
+        },
+        {
+          "text": "‘The code has been undated in your editor.",
+          "confidence": 0.8339
+        },
+        {
+          "text": "53",
+          "confidence": 0.7559
+        },
+        {
+          "text": "54",
+          "confidence": 0.8036
+        },
+        {
+          "text": "Signals with Zone (at close) and Volune",
+          "confidence": 0.9268
+        },
+        {
+          "text": "55",
+          "confidence": 0.9094
+        },
+        {
+          "text": "‘One final recommendation:",
+          "confidence": 0.7497
+        },
+        {
+          "text": "bool = (isEngulfingBull or isHanmer) and close <= lowerThreshold and highVol and not",
+          "confidence": 0.8307
+        },
+        {
+          "text": "pattems are very",
+          "confidence": 0.9047
+        },
+        {
+          "text": "56",
+          "confidence": 0.8708
+        },
+        {
+          "text": "bool bearSignal = (isEngulfingBear or isStar) and close >= upperThreshold and highVol and not",
+          "confidence": 0.8721
+        },
+        {
+          "text": "these getting",
+          "confidence": 0.7918
+        },
+        {
+          "text": "37",
+          "confidence": 0.8707
+        },
+        {
+          "text": "youcan Volume",
+          "confidence": 0.755
+        },
+        {
+          "text": "Af or bearSignat",
+          "confidence": 0.7312
+        },
+        {
+          "text": "the to 10)",
+          "confidence": 0.6393
+        },
+        {
+          "text": "59",
+          "confidence": 0.8824
+        },
+        {
+          "text": "= bar_index",
+          "confidence": 0.8683
+        },
+        {
+          "text": "60",
+          "confidence": 0.8742
+        },
+        {
+          "text": "for on indicator",
+          "confidence": 0.8465
+        },
+        {
+          "text": "61",
+          "confidence": 0.8699
+        },
+        {
+          "text": "~— Visuals",
+          "confidence": 0.7701
+        },
+        {
+          "text": "a",
+          "confidence": 0.9037
+        },
+        {
+          "text": "62",
+          "confidence": 0.9464
+        },
+        {
+          "text": "var box overlayBox = na",
+          "confidence": 0.8797
+        },
+        {
+          "text": "6",
+          "confidence": 0.7333
+        },
+        {
+          "text": "var line",
+          "confidence": 0.7918
+        },
+        {
+          "text": "na",
+          "confidence": 0.9349
+        },
+        {
+          "text": "of utr",
+          "confidence": 0.638
+        },
+        {
+          "text": "64",
+          "confidence": 0.9292
+        },
+        {
+          "text": "“Thi rake eros",
+          "confidence": 0.6116
+        },
+        {
+          "text": "=>",
+          "confidence": 0.5835
+        },
+        {
+          "text": "S=CR=T",
+          "confidence": 0.6444
+        },
+        {
+          "text": "A",
+          "confidence": 0.5716
+        },
+        {
+          "text": "Vv 4",
+          "confidence": 0.59
+        },
+        {
+          "text": "7 =",
+          "confidence": 0.8181
+        },
+        {
+          "text": "S",
+          "confidence": 0.9099
+        },
+        {
+          "text": "S",
+          "confidence": 0.9083
+        },
+        {
+          "text": "S",
+          "confidence": 0.8106
+        }
+      ]
+    }
+  ]
+}

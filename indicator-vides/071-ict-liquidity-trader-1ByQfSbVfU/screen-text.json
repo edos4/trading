@@ -1,0 +1,165 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "CHOCH",
+          "confidence": 0.9085
+        },
+        {
+          "text": "i,",
+          "confidence": 0.6252
+        },
+        {
+          "text": "|",
+          "confidence": 0.8791
+        },
+        {
+          "text": "| i",
+          "confidence": 0.7942
+        },
+        {
+          "text": "I",
+          "confidence": 0.6648
+        },
+        {
+          "text": "h",
+          "confidence": 0.5505
+        }
+      ]
+    },
+    {
+      "seconds": 2.04,
+      "frame": "01-0002.04s.jpg",
+      "lines": [
+        {
+          "text": "cee",
+          "confidence": 0.5785
+        },
+        {
+          "text": "i,",
+          "confidence": 0.5672
+        },
+        {
+          "text": "|",
+          "confidence": 0.8674
+        },
+        {
+          "text": "hal",
+          "confidence": 0.5898
+        },
+        {
+          "text": "| i",
+          "confidence": 0.7972
+        },
+        {
+          "text": "I",
+          "confidence": 0.6697
+        }
+      ]
+    },
+    {
+      "seconds": 4.07,
+      "frame": "02-0004.07s.jpg",
+      "lines": [
+        {
+          "text": "SWEEP",
+          "confidence": 0.7913
+        },
+        {
+          "text": "i",
+          "confidence": 0.6604
+        },
+        {
+          "text": "\\",
+          "confidence": 0.59
+        }
+      ]
+    },
+    {
+      "seconds": 6.11,
+      "frame": "03-0006.11s.jpg",
+      "lines": [
+        {
+          "text": "SWEEP",
+          "confidence": 0.7388
+        },
+        {
+          "text": "i i",
+          "confidence": 0.6037
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6649
+        }
+      ]
+    },
+    {
+      "seconds": 8.14,
+      "frame": "04-0008.14s.jpg",
+      "lines": [
+        {
+          "text": "SWEEP",
+          "confidence": 0.6797
+        },
+        {
+          "text": "i",
+          "confidence": 0.6908
+        },
+        {
+          "text": "\\",
+          "confidence": 0.633
+        }
+      ]
+    },
+    {
+      "seconds": 10.18,
+      "frame": "05-0010.18s.jpg",
+      "lines": [
+        {
+          "text": "cee",
+          "confidence": 0.5852
+        },
+        {
+          "text": "hy",
+          "confidence": 0.5823
+        }
+      ]
+    },
+    {
+      "seconds": 12.21,
+      "frame": "06-0012.21s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.6979
+        },
+        {
+          "text": "cee",
+          "confidence": 0.5559
+        },
+        {
+          "text": "|",
+          "confidence": 0.6031
+        }
+      ]
+    },
+    {
+      "seconds": 14.0,
+      "frame": "07-0014.00s.jpg",
+      "lines": [
+        {
+          "text": "CHOCH",
+          "confidence": 0.8997
+        },
+        {
+          "text": "|",
+          "confidence": 0.6972
+        }
+      ]
+    }
+  ]
+}

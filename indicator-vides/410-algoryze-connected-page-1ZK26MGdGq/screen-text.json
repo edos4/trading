@@ -1,0 +1,209 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Alert:",
+          "confidence": 0.9156
+        }
+      ]
+    },
+    {
+      "seconds": 4.08,
+      "frame": "01-0004.08s.jpg",
+      "lines": [
+        {
+          "text": "Ultimate Bias PRO",
+          "confidence": 0.9627
+        },
+        {
+          "text": "~ @",
+          "confidence": 0.7418
+        },
+        {
+          "text": "_",
+          "confidence": 0.5529
+        },
+        {
+          "text": "—",
+          "confidence": 0.6077
+        },
+        {
+          "text": "|",
+          "confidence": 0.9089
+        },
+        {
+          "text": "|",
+          "confidence": 0.8676
+        }
+      ]
+    },
+    {
+      "seconds": 8.16,
+      "frame": "02-0008.16s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.951
+        },
+        {
+          "text": "iny",
+          "confidence": 0.9112
+        },
+        {
+          "text": "Cancelar",
+          "confidence": 0.9183
+        },
+        {
+          "text": "Aceptar",
+          "confidence": 0.927
+        },
+        {
+          "text": "25",
+          "confidence": 0.968
+        },
+        {
+          "text": "26",
+          "confidence": 0.9696
+        },
+        {
+          "text": "27",
+          "confidence": 0.83
+        },
+        {
+          "text": "28",
+          "confidence": 0.9626
+        },
+        {
+          "text": "del precio",
+          "confidence": 0.9678
+        }
+      ]
+    },
+    {
+      "seconds": 12.24,
+      "frame": "03-0012.24s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.8093
+        },
+        {
+          "text": "|",
+          "confidence": 0.9046
+        },
+        {
+          "text": "|",
+          "confidence": 0.8953
+        },
+        {
+          "text": "||",
+          "confidence": 0.8176
+        },
+        {
+          "text": "| \\",
+          "confidence": 0.7843
+        },
+        {
+          "text": "ill.",
+          "confidence": 0.5583
+        },
+        {
+          "text": "|",
+          "confidence": 0.7432
+        },
+        {
+          "text": "| |",
+          "confidence": 0.8734
+        },
+        {
+          "text": "y estructura",
+          "confidence": 0.9399
+        }
+      ]
+    },
+    {
+      "seconds": 16.31,
+      "frame": "04-0016.31s.jpg",
+      "lines": [
+        {
+          "text": "fixed High",
+          "confidence": 0.9651
+        },
+        {
+          "text": "|",
+          "confidence": 0.95
+        },
+        {
+          "text": "Hl",
+          "confidence": 0.5985
+        },
+        {
+          "text": "| |",
+          "confidence": 0.9081
+        }
+      ]
+    },
+    {
+      "seconds": 20.39,
+      "frame": "05-0020.39s.jpg",
+      "lines": [
+        {
+          "text": "||",
+          "confidence": 0.68
+        },
+        {
+          "text": "|",
+          "confidence": 0.8479
+        },
+        {
+          "text": "|",
+          "confidence": 0.6056
+        },
+        {
+          "text": "|",
+          "confidence": 0.9606
+        }
+      ]
+    },
+    {
+      "seconds": 24.47,
+      "frame": "06-0024.47s.jpg",
+      "lines": [
+        {
+          "text": "I",
+          "confidence": 0.5708
+        },
+        {
+          "text": "|",
+          "confidence": 0.59
+        },
+        {
+          "text": "i",
+          "confidence": 0.6689
+        },
+        {
+          "text": "estén alineadas",
+          "confidence": 0.9175
+        }
+      ]
+    },
+    {
+      "seconds": 28.55,
+      "frame": "07-0028.55s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.8999
+        },
+        {
+          "text": "p",
+          "confidence": 0.8609
+        }
+      ]
+    }
+  ]
+}

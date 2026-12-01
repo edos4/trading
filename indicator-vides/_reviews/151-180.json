@@ -1,0 +1,325 @@
+[
+  {
+    "index": 151,
+    "title": "Order flow, structure, and session commitment: a checklist teaser",
+    "method": "manual synthesis of the complete machine transcript and saved source material",
+    "sections": {
+      "What it does": "Create Academy names three checks—order flow, structure, and session commitment—before day trading. The reel is an invitation to a longer session-read lesson, not the lesson itself.",
+      "How to use or reproduce it": "1. Specify which order-flow data and condition you intend to observe.\n2. Define the structural event and relevant timeframe.\n3. Define what counts as session commitment, such as an independently chosen opening-range or acceptance rule.\n4. Require those declared conditions before an entry.\n5. Add entry, invalidation, target, size, and order management separately. These definitions are required to operationalize the teaser; they are not supplied by the video.",
+      "Missing rules and limitations": "The thirteen-second statement gives no chart example, instrument-specific data rule, settings, or risk policy. Skipping a named check is not proof a trade is random, and including three vague checks is not proof of an edge. The offered PDF/external training was not reviewed."
+    },
+    "evidence": "The whole reel names the three checks and ends with a request to comment for further material."
+  },
+  {
+    "index": 152,
+    "title": "A break below value followed by immediate reclaim",
+    "method": "manual synthesis of the complete machine transcript and saved source material",
+    "sections": {
+      "What it does": "Drysdale Trading Group favors waiting for a failed breakdown/reclaim of a value area rather than chasing the first move beneath it. The narration also mentions VWAP/value behavior, but does not fully specify whether every example uses a volume-profile value boundary, VWAP band, or another reference.",
+      "How to use or reproduce it": "1. Establish the exact value-area/reference calculation and its session before price reaches it.\n2. Observe price moving below the lower reference.\n3. Wait for an immediate reclaim back inside, which the narrator calls the entry rather than the breakdown.\n4. Define immediate and whether reclaim means a trade, bar close, or sustained acceptance. The clip leaves these open.\n5. Set a separate invalidation, target, and sizing policy before testing.",
+      "Missing rules and limitations": "The claim that markets are literally designed to stop a viewer out is not established. A sweep/reclaim does not identify who bought or prove a planned institutional destination. No exact timeframe, value percentage, entry order, stop, target, or complete result sample is supplied."
+    },
+    "evidence": "0–33s liquidity narrative; 35–59s value-area break/reclaim; 61–85s promotional invitation."
+  },
+  {
+    "index": 153,
+    "title": "A descending-channel breakout and prior-high objective",
+    "method": "manual inspection of original sampled chart frames; no speech",
+    "sections": {
+      "What it does": "The silent filmed-monitor demonstration draws a downward corrective channel after an upward move, then a bullish breakout with a long-position rectangle and primary target near the earlier upper region. It is a selected breakout illustration.",
+      "How to use or reproduce it": "1. Mark the preceding upper reference and the lower-high/lower-low corrective channel.\n2. Preserve the channel anchors before the next break.\n3. Observe the illustrated bullish departure above its upper boundary.\n4. The drawing places entry around the break/retest region, risk beneath the nearby corrective low, and a primary objective toward the earlier high.\n5. Specify whether entry requires a close, retest, or rejection; those are not mechanically defined by the drawing.",
+      "Missing rules and limitations": "No instrument, timeframe, channel algorithm, breakout threshold, stop buffer, size, or order timing is established. The final vertical rally is a selected result rather than an audited fill history. The generic WhatsApp caption supplies no extra strategy rules."
+    },
+    "evidence": "Original sampled frames show the downward channel, Breakout/Entry/Primary Target labels, and final upward move."
+  },
+  {
+    "index": 154,
+    "title": "A descending-scallop-style support breakdown demonstration",
+    "method": "manual inspection of original sampled frames and saved caption; no substantive spoken method",
+    "sections": {
+      "What it does": "The reel shows a rounded declining sequence approaching a blue horizontal support band, a printed descending-scallop reference, and a later sharp drop. It contrasts the drawn pattern with a favorable selected price path.",
+      "How to use or reproduce it": "1. Identify the rounded lower-high sequence and its common support area before the break.\n2. Mark the blue band as a zone rather than a guaranteed floor.\n3. Observe the eventual breakdown as the illustrated bearish event.\n4. Decide independently whether execution requires a close below the band or a retest.\n5. Define invalidation beyond the chosen structure and an objective before observing the final decline.",
+      "Missing rules and limitations": "The drawings label an entry just below support, a stop above the small breakdown/retest area, and a downside target measured as 100% of the illustrated pattern height. They do not supply exact pattern geometry, duration, instrument, timeframe, executable prices, buffer, or size. It is not enough to conclude every curved decline will break downward. The short thanks in the transcript adds no operational instruction."
+    },
+    "evidence": "Original samples show the curved decline into support, the printed pattern reference, and the later downside expansion."
+  },
+  {
+    "index": 155,
+    "title": "AI-generated signals still require a risk and execution process",
+    "method": "manual synthesis of the complete machine transcript and saved source material",
+    "sections": {
+      "What it does": "Goh Brad argues that even a statistically useful AI system can lose money when the trader overrides its risk and execution rules. It is a discipline lesson, not proof that any advertised AI system actually has a statistical edge.",
+      "How to use or reproduce it": "1. Separate model validity from operator execution: first require evidence for the model.\n2. Write allowed size, maximum exposure, entry eligibility, and exit rules before trading.\n3. Record discretionary overrides and their reasons.\n4. Compare the complete rule-following simulation with actual decisions to identify execution drift.\n5. Evaluate process changes on later decisions. These are additional applications of the lesson, not a strategy disclosed in the reel.",
+      "Missing rules and limitations": "No AI model, test result, signal, risk limit, or account ledger is provided. One emotional decision can create a large loss, but that does not prove emotion caused every loss or that the proposed model would otherwise succeed. The linked mentorship playlist is external material."
+    },
+    "evidence": "0–20s discusses edge versus risk/execution; 21–28s promotes a playlist."
+  },
+  {
+    "index": 156,
+    "title": "The three M categories: method, money management, and mindset",
+    "method": "manual interpretation of saved caption and sampled original frames, with the unreliable machine transcript treated cautiously",
+    "sections": {
+      "What it does": "The clip organizes trading development into methodology, risk/money management, and self-management. The machine transcript is substantially garbled, so the caption and visible English context support only this broad process summary, not precise unspoken rules.",
+      "How to use or reproduce it": "1. Methodology: describe what you look for on a chart and what would justify a trade.\n2. Money management: define how much can be lost and keep exposure compatible with surviving a sequence of losses.\n3. Mindset: record how you respond to uncertainty and losses rather than equating confidence with a valid setup.\n4. Review the three categories separately so a strategy failure is not automatically blamed on psychology. These operational examples expand the categories; no exact numerical policy is attributed to the clip.",
+      "Missing rules and limitations": "The video does not establish entry/exit rules, a risk fraction, a test sample, or a measured benefit from the categories. The final course/playlist invitation supplies no additional rules in this local file. Misrecognized speech should not be used to infer exact advice."
+    },
+    "evidence": "The saved caption names the 3 M framework; sampled English context shows methodology/management/self-behavior themes and the external-learning invitation."
+  },
+  {
+    "index": 157,
+    "title": "A low-side liquidity sweep is a conditional observation, not a guaranteed reversal",
+    "method": "manual synthesis of the complete machine transcript and saved source material",
+    "sections": {
+      "What it does": "Liquidity Logic defines a sweep as price trading beneath a prior low and closing back inside. Unlike many promotional clips, it explicitly calls the event a reason to expect a move rather than a guarantee.",
+      "How to use or reproduce it": "1. Select a prior low using a fixed structural rule.\n2. Observe a later trade below it.\n3. Require the completed candle to close back above the reference under the source definition.\n4. Mark that bar as a sweep candidate.\n5. Add a separate entry, invalidation, objective, and size; the definition itself is not a full trade.",
+      "Missing rules and limitations": "The source does not provide timeframe, penetration size, maximum age, reaction direction target, stop buffer, or tested expectancy. Stops may cluster near conspicuous lows, but the chart does not reveal their complete inventory or establish deliberate action by a particular participant."
+    },
+    "evidence": "0–16s defines the spike and closing reclaim; 16–21s explicitly qualifies the expectation; the remainder advertises a course."
+  },
+  {
+    "index": 158,
+    "title": "A TLC ebook and selected bearish chart promotion",
+    "method": "manual inspection of original sampled frames and saved caption; no speech",
+    "sections": {
+      "What it does": "The ten-second reel displays a Mastering TLC booklet and points at a selected short-position chart on a monitor. The open page does reveal the outline: LIQUIDITY SWEEP | OB CONFIRM | TRENDLINE BREAK. It depicts a prior-high sweep, bearish structure break, overhead order block, and a rising local trendline breaking down. The monitor example labels Entry below that upper region, Stoploss above it, and Target at the lower extreme. This supplies a model outline, not complete TLC rules.",
+      "How to use or reproduce it": "1. Identify the exact strategy/document and its definitions before relying on the acronym.\n2. In the shown chart, distinguish the entry level, risk rectangle, target region, and subsequent recovery.\n3. Preserve the original timestamps and full price sequence if studying the selected trade.\n4. Use the shown sweep/order-block/trendline-break sequence as a hypothesis; obtain exact confirmation, invalidation, and exit rules before attempting reproduction.\n5. Evaluate complete sequences of eligible setups rather than the selected picture.",
+      "Missing rules and limitations": "The booklet cover and finger-pointing do not establish an algorithm, timeframe, entry order, stop rule, target, size, or complete result. The generic claim that only forex traders understand the concept adds no operational content. No external ebook was obtained."
+    },
+    "evidence": "Original sampled frames show the booklet, the monitor/position drawing, and the final comment-for-ebook invitation."
+  },
+  {
+    "index": 159,
+    "title": "Four-hour structure and imbalance with a 75% retracement limit",
+    "method": "manual synthesis of the complete machine transcript and saved source material",
+    "sections": {
+      "What it does": "Simple Markets describes a swing method using the four-hour trend, a clear bullish structure break, remaining imbalance, and a deep Fibonacci retracement. The displayed template is entry 75, stop 100, target zero, with orientation chosen so the long stop is at the swing low and target at the swing high.",
+      "How to use or reproduce it": "1. Establish the H4 trend.\n2. Require a clear break of structure in that direction.\n3. Identify the imbalance left by the impulse.\n4. Wait for retracement rather than chasing the expansion.\n5. Anchor the Fibonacci to the impulse extremes, checking the actual prices: in the bullish template 100% is the low/invalidation and 0% the high/objective.\n6. The proposed limit is the 75% retracement, with stop at the low and objective at the high. Ignoring costs and buffers, reward is 75% of the range against 25% risk, or 3R.\n7. The caption suggests infrequent review rather than managing every five-minute fluctuation.",
+      "Missing rules and limitations": "Trend/pivot confirmation, minimum imbalance, exact swing anchors, order expiry, partial fills, cost allowance, size, and weekend/overnight policy remain open. The selected winner and claimed payouts are not independently verified. A default drawing-tool orientation may reverse 0 and 100, so verify the economic levels rather than copying the drag direction blindly."
+    },
+    "evidence": "0–26s trend/BOS/imbalance; 26–48s retracement and Fibonacci; 48–58s selected result and CTA. The on-screen checklist confirms entry 75/SL100/TP0."
+  },
+  {
+    "index": 160,
+    "title": "Waiting until after a stop run: a liquidity-timing maxim",
+    "method": "manual synthesis of the complete machine transcript and saved source material",
+    "sections": {
+      "What it does": "The source argues that good entries often occur after crowded traders have been stopped and that discomfort can accompany those entries. It provides an intuition about waiting, not a precise liquidity or order-flow measurement.",
+      "How to use or reproduce it": "1. Identify the obvious prior extreme before it is crossed.\n2. Observe the actual sweep and subsequent behavior.\n3. Require a separately declared reclaim or structure confirmation rather than treating discomfort as a signal.\n4. Set risk and target independently.\n5. Record sweeps that continue in the original direction as well as those that reverse. These steps turn the intuition into a research question; the video does not supply the definitions.",
+      "Missing rules and limitations": "No timeframe, instrument, entry, stop, target, size, or proof of stop inventory is given. The claims that the best trade is always hard and that institutions engineer every sea of liquidity are overgeneralized. Feeling reluctant to buy does not itself establish an edge."
+    },
+    "evidence": "The full thirty-two-second speech discusses entries after stop-outs and the psychological difficulty of taking them."
+  },
+  {
+    "index": 161,
+    "title": "Three order-flow study recommendations without the underlying lessons",
+    "method": "manual synthesis of the complete machine transcript and saved source material",
+    "sections": {
+      "What it does": "TC Trades Tyler recommends an order-flow guide by Fabio Valentini, an Axia Futures order-flow trading special, and a Bookmap layering/absorption video. The reel points toward footprint, liquidity, and absorption study; it does not itself teach those complete methods.",
+      "How to use or reproduce it": "1. Identify the exact intended lessons and canonical authors before relying on similarly titled search results.\n2. Study trade aggressor data, footprint construction, displayed liquidity, and absorption as distinct concepts.\n3. For each actual lesson, record data source, instrument, timeframe, entry condition, invalidation, target, and examples of failure.\n4. Practice on later replay data with the same feed and prospective timing. These are additional study suggestions; the recommended external videos were not downloaded or reviewed as part of this URL.",
+      "Missing rules and limitations": "Promises of seeing the next move first or perfect top/bottom timing are not established. Displayed limit liquidity can change and is different from executed trades. No complete entry or risk rule is supplied by this recommendation reel."
+    },
+    "evidence": "3–8s names Fabio Valentini; 8–14s Axia Futures; 14–23s Bookmap layering/absorption."
+  },
+  {
+    "index": 162,
+    "title": "Demand-zone entry confirmed by Waddah Attar Explosion, despite a 50 EMA caption",
+    "method": "manual synthesis of the complete machine transcript and saved source material",
+    "sections": {
+      "What it does": "The caption says 50 EMA, but the actual narration uses FluidTrades SMC Lite, a Range Filter, and Waddah Attar Explosion V2. The worked entry is a bullish demand-zone retest confirmed by momentum; no 50 EMA rule is taught in the clip.",
+      "How to use or reproduce it": "1. Add FluidTrades SMC Lite and change supply/demand box width from 2.5 to 10.\n2. Add Range Filter Buy and Sell; set multiplier 2.5 and hide the extra visuals as demonstrated. The sample settings also show sampling period 100.\n3. Add Waddah Attar Explosion V2 without changes to its inputs, using the intended script version.\n4. Wait for price to tap a bullish demand/order-block zone.\n5. Require a green Explosion histogram bar to close above the white line. Enter on the next candle.\n6. Put the example stop below the swing low and target the narrated 1:2 reward/risk objective or next supply zone as separate choices.",
+      "Missing rules and limitations": "The Range Filter’s exact role in the final entry is not explained, despite being installed. Script authors/version, chart timeframe, swing rule, stop buffer, size, and target-selection priority remain open. Do not silently add a 50 EMA filter from the caption or interpret a selected chart as consistent profits."
+    },
+    "evidence": "6–30s configures the tools; 32–48s gives demand touch, green-bar confirmation, next-bar entry, stop, and objective."
+  },
+  {
+    "index": 163,
+    "title": "Optimized Trend Tracker signals with period 7 and WWMA",
+    "method": "manual synthesis of the complete machine transcript and saved source material",
+    "sections": {
+      "What it does": "The reel adds Optimized Trend Tracker and changes its period and averaging method, then follows its buy/sell labels. The $3,500 headline is a selected claim without a complete risk-adjusted result record.",
+      "How to use or reproduce it": "1. Select the intended Optimized Trend Tracker script.\n2. Set OTT period 7 and moving-average type WWMA as narrated. The inspected panel also shows source Close and OTT Percent 1.4.\n3. The 9.52s and 12.70s panels show Show Support Line and Show Support Line Crossing Signals checked; Price/OTT Crossing Signals and both OTT Color Change options are unchecked, with Highlighter enabled. The additional 14.7s video frame resolves the final edit: WWMA is selected and Show OTT Color Change Signals is checked, while Show OTT Color Changes remains unchecked. Thus both support-line crossing and color-change signal streams are enabled in the final example.\n4. The stated directional action is buy on a buy label and short on a sell label.\n5. Add stop, target, timing, and size separately; the clip does not provide them.",
+      "Missing rules and limitations": "Different OTT signal checkboxes produce different entry streams. No instrument/timeframe, exit, trade-count sample, costs, or non-repainting validation supports the monetary claim. A generated label on historical data is not a verified live fill."
+    },
+    "evidence": "4–15s shows script and input edits; 18–22s gives the buy/sell rule."
+  },
+  {
+    "index": 164,
+    "title": "Stacked bullish order-block zones and a .273 structure-break factor",
+    "method": "manual synthesis of the complete machine transcript and saved source material",
+    "sections": {
+      "What it does": "The reel uses a Market Structure Break/order-block script and suggests a long when more than one green block exists, entering above the block nearest price. It proposes a 3:1 reward/risk illustration.",
+      "How to use or reproduce it": "1. Add the exact intended script and set Fib Factor to .273.\n2. Identify the active green bullish blocks, distinguishing them from broken/deleted historical boxes.\n3. Require more than one block under the source’s simplified condition.\n4. Use the closest block as the illustrated long-location reference, with entry above it.\n5. The worked position drawing puts the stop below the nearby corrective low, above the top of the green block. Its 25.36s overlay reads 2.64 reward/risk, while the narration suggests 3:1; the opening montage shows 3.62. Keep the suggested ratio separate from the example rectangles.",
+      "Missing rules and limitations": "No exact trigger, timeframe, instrument, box-selection hierarchy, general stop algorithm, buffer, or size is supplied. More than one green block does not make an entry safe. ZigZag/pivot confirmation and historical box deletion need prospective evaluation. Money-printing language is promotional, not evidence."
+    },
+    "evidence": "4–14s names the script and factor; 18–29s gives multiple green blocks, closest-block entry, and 3R."
+  },
+  {
+    "index": 166,
+    "title": "Thirty-minute consolidation volume profile and a POC continuation pullback",
+    "method": "manual synthesis of the complete machine transcript and saved source material",
+    "sections": {
+      "What it does": "Arthur Feyman applies a volume profile to a thirty-minute consolidation, waits for a breakout, then seeks a return to its point of control for continuation in the higher-timeframe bias. The reel repeats this pattern across selected examples.",
+      "How to use or reproduce it": "1. Identify the completed thirty-minute consolidation and freeze its start/end.\n2. Draw a fixed-range volume profile across it.\n3. Mark the POC, the most-traded price bin in that selected profile.\n4. Let price break in the higher-timeframe bias direction rather than chasing.\n5. Wait for a return to the POC and apply a declared entry/confirmation rule. The narration says enter there but does not define touch versus rejection.\n6. The selected long illustration places its stop below the consolidation base and its target well above the breakout. No fixed target formula is stated; define invalidation, objective, size, and order expiry for testing.",
+      "Missing rules and limitations": "No profile row resolution, feed, range algorithm, higher-timeframe pair, general stop/target formula, or complete sample is supplied. POC is not itself an unfilled-order ledger. The closing 90% gold-signal claim concerns an advertised community and is not validated by these examples."
+    },
+    "evidence": "0–27s repeats the range/profile/breakout/POC sequence; 30–40s adds higher-timeframe bias and the signal-service invitation."
+  },
+  {
+    "index": 167,
+    "title": "Trendline bounce and reversal tutorial: a repost with the same two core methods",
+    "method": "manual reading of this complete timestamped transcript and comparison with the independently reviewed tutorial in item 120",
+    "sections": {
+      "What it does": "This tutorial first treats a trendline as a zone, then gives two distinct strategies. The bounce method combines the zone with a stochastic excursion and return. The reversal method combines a weakening swing sequence with a decisive close beyond the trendline.",
+      "How to reproduce the illustrated method": "1. Identify at least two obvious major swing points and connect lows in an uptrend or highs in a downtrend. The source chooses wick/body placement that captures more touches and allows a zone rather than a perfect line.\n2. Bounce long: price approaches rising support, the blue stochastic line enters oversold, then crosses back out into the normal band. Enter the illustrated long, stop slightly below the local swing low, target 2R.\n3. Bounce short: price approaches falling resistance, the line enters overbought and then crosses back down into the band. Stop above the local swing high, target 2R. A support-to-resistance overlap is an example of extra confluence.\n4. Breakout long: an established downtrend stops making lower lows and forms a higher low, then price closes clearly above the descending trendline zone. Stop slightly below the break area and target 2R.\n5. Breakout short: higher highs give way to a lower high, followed by a clear close below rising support. Stop above the break area and target 2R.",
+      "Missing rules and interpretation limits": "The settings panel at 498s shows stochastic %K Length 5, %K Smoothing 3, and %D Smoothing 3, on the chart timeframe with Wait for timeframe closes checked. The numeric overbought/oversold bands are not shown; do not assume 80/20 as source settings. Touch tolerance, major-pivot algorithm, close distance, stop buffer, timeframe, and size are also open. A diagonal-line break alone does not prove a trend reversal.",
+      "How to make the discretionary drawing testable": "Record the anchors and zone width before the next encounter; do not refit the line after a failed trade. A maximum-touch choice over an entire completed chart can introduce hindsight. Declare how many prior bars are eligible and when a swing is confirmed. Keep the bounce and break methods separate, including their different stops. The stochastic trigger is a crossing back out of an extreme zone, not merely a %K/%D crossover anywhere in the pane.",
+      "Relationship to the other archived source": "This repost repeats the same trendline/stochastic tutorial body as item 120 and adds a longer final guide invitation. Both clips show stochastic 5/3/3 in the 498s settings frame. Numeric extreme bands are not established, and the body/wick maximum-touch rule needs a causal anchor policy. No external guide was followed."
+    },
+    "evidence": "61–214s uses; 227–395s drawing; 458–657s stochastic bounce methods; 671–885s weakening structure plus a decisive breakout close; 889–920s external guide/community invitation. The tutorial body matches item 120, but this URL and local media remain independently archived."
+  },
+  {
+    "index": 168,
+    "title": "Ascending-triangle resistance breakout and retest illustration",
+    "method": "manual inspection of original sampled frames and saved caption; no speech",
+    "sections": {
+      "What it does": "The filmed monitor shows rising lows pressing into a horizontal Major Resistance band, a bullish break, a breakout/retest entry drawing, and a later upward expansion. It is an ascending-triangle-style illustration rather than a complete strategy.",
+      "How to use or reproduce it": "1. Mark the horizontal resistance from prior tests and the rising lower boundary before the breakout.\n2. Observe the bullish departure beyond Major Resistance.\n3. The position drawing locates entry near the broken level/retest and risk beneath it.\n4. Treat the projected upper region as an illustration, because no target formula is stated.\n5. Specify close distance, retest tolerance, invalidation and position size before evaluating repetitions.",
+      "Missing rules and limitations": "No instrument, timeframe, exact price, required touch count, volume condition, target multiple, or complete execution record is provided. The preceding unrelated event footage and generic promotional caption do not validate the later chart. Failed triangle breaks must be retained in any study."
+    },
+    "evidence": "Original sampled frames show the rising support, Major R/Major Resistance, break, entry/stop rectangle, and selected rally."
+  },
+  {
+    "index": 169,
+    "title": "Exhaustion Mean Theory: five-minute wick failure back toward VWAP",
+    "method": "manual synthesis of the complete machine transcript and saved source material",
+    "sections": {
+      "What it does": "G Street Trades combines VWAP and a 9 EMA on five-minute charts. After price stretches away from both, it waits for a pronounced exhaustion wick and a break of that candle in the reversal direction, targeting a return to VWAP.",
+      "How to use or reproduce it": "1. Add VWAP and a 9-period EMA; choose and record the VWAP session/anchor.\n2. Wait for price to be stretched away from both references.\n3. After an upward stretch, identify the candle that wicks upward and stalls.\n4. Sell only when the NEXT candle breaks that exhaustion candle’s low, rather than entering on the exhaustion candle itself. Stop above its wick and target VWAP.\n5. After a downward stretch, mirror the method: break of exhaustion-candle high for a long, stop below its lower wick, target VWAP.",
+      "Missing rules and limitations": "Stretch distance, wick/body threshold, stall definition, stop buffer, instrument, session, size, and handling of an unbroken next candle are not specified. VWAP evolves during the session, so decide whether the target is fixed at entry or updated. Claims of sixty prop evaluations and payouts are not independently audited."
+    },
+    "evidence": "6–15s tools/timeframe; 18–40s precise break timing and risk; 46–66s selected examples; 67–78s performance/CTA."
+  },
+  {
+    "index": 170,
+    "title": "Congressional-disclosure copy trading: a data-source idea with material reporting lag",
+    "method": "manual synthesis of the complete machine transcript and saved source material",
+    "sections": {
+      "What it does": "Myinvestingclub advertises websites such as QuiverQuant and Capitol Trades for following reported congressional transactions. It claims an unnamed bot returned 46% while the S&P 500 returned 12%, and lists five large technology companies. No date range, bot definition, or independently auditable return series is supplied.",
+      "How to use or reproduce it": "1. Identify an original filing, the traded security, transaction date, reported amount range, and public disclosure date.\n2. Distinguish that historical transaction from the first time a copying trader could know it.\n3. Freeze a copy policy: eligible filers/assets, execution delay, weighting, holding period, and treatment of amendments.\n4. Test purchases only after public availability, using actual later prices and costs.\n5. Compare with a declared same-period benchmark, dividends, exposure, and drawdown. These are additional research steps, not a strategy specified in the reel.",
+      "Missing rules and limitations": "The legal disclosure regime does not mean every transaction is public immediately or that exact position size/cost basis is known. The bot and top-five-stock claims are undated and unverified. A list of prominent names does not establish causation, privileged knowledge, or a copyable edge.",
+      "Primary-source timing correction": "The [House Ethics transaction-report guidance](https://ethics.house.gov/periodic-transaction-report-calculator/) describes covered transactions above $1,000 and the earlier of thirty days after awareness or forty-five days after the transaction. A backtest using the transaction date instead of the later public filing date would give the follower information they did not have."
+    },
+    "evidence": "The thirty-two-second reel names the sites, gives the 46%/12% claim, and lists Alphabet, Nvidia, Microsoft, Amazon, and Apple."
+  },
+  {
+    "index": 171,
+    "title": "Anatomy of a bearish reversal: close through the higher low, then a failed retest",
+    "method": "manual synthesis of the complete machine transcript and saved source material",
+    "sections": {
+      "What it does": "RdY Investments describes a bullish staircase that loses momentum, breaks its prior higher low with an impulsive downward close, and then retests the broken area as resistance. The short is at the rejection of the retest, not at an arbitrary guessed top.",
+      "How to use or reproduce it": "1. Establish the prior HH/HL sequence and identify the relevant higher low.\n2. Observe fading upward progress and an aggressive bearish leg as context.\n3. Require a candle BODY CLOSE below the higher-low reference; a wick alone does not satisfy the stated break.\n4. Wait for a pullback to that broken support.\n5. Require a clear rejection showing failed recovery of the level, then take the illustrated short.\n6. The source puts the stop just above the retest area and treats recovery above it as invalidation. It does not define an exact target.",
+      "Missing rules and limitations": "No instrument, timeframe, pivot algorithm, rejection geometry, buffer, target formula, or size is supplied. Statements that buyers are trapped and smart money is taking profit are plausible narratives, not observed inventory data. A close below structure can fail, and a retest is not guaranteed to occur."
+    },
+    "evidence": "28–79s prior trend; 87–177s momentum and break; 200–214s close-versus-wick rule; 221–283s retest/rejection entry and stop."
+  },
+  {
+    "index": 172,
+    "title": "Reversal with confirmation: failed high, bearish structure break, and sell-area retest",
+    "method": "manual inspection of original infographic samples and full saved caption; no speech",
+    "sections": {
+      "What it does": "The static infographic asks traders to wait for structural weakness and a break before fading an uptrend. It marks a failed new high, bearish BOS, an upper sell area, a stop above that area, and lower TP1/TP2 references.",
+      "How to use or reproduce it": "1. Identify the existing bullish structure and the failure to make a convincing new high.\n2. Require the illustrated bearish structure break before selecting the reversal trade.\n3. Mark the upper sell/point-of-interest area created around the breakdown origin.\n4. Wait for its retest and apply a declared entry rule.\n5. The stop is above the area; TP1 is near the nearer lower structure, TP2 near the older lower reference. Allocate partial exits explicitly if using both.",
+      "Missing rules and limitations": "The picture and caption do not define pivot confirmation, whether BOS requires a close, exact zone edges, rejection candle, numeric timeframe, stop buffer, size, or partial quantities. Do not invent a fixed R ratio from the rectangle’s appearance. The displayed successful path is an illustration."
+    },
+    "evidence": "All sampled frames show the same Reversal with Confirmation image; the saved caption adds the three-step analysis/BOS/POI sequence."
+  },
+  {
+    "index": 173,
+    "title": "Supply and demand origins validated by displacement and structure, then confirmed on return",
+    "method": "manual synthesis of the complete machine transcript and saved source material",
+    "sections": {
+      "What it does": "Tarzan Trading TT draws zones from the last opposite-color candle before displacement, requires that departure to break structure, and waits for price to return with confirmation. It distinguishes supply/demand origin areas from levels marked merely because price touched them repeatedly.",
+      "How to use or reproduce it": "1. Supply: find an aggressive bearish departure that breaks the previous relevant higher low. Mark the high/low of the last bullish candle before it and extend the area forward.\n2. Demand: find an aggressive bullish departure breaking the previous swing high. Mark the last bearish candle’s high/low.\n3. Favor clean displacement and limited prior retests; do not label every small rejection a zone.\n4. Check higher-timeframe context.\n5. On return, require an explicit entry model such as a rejection wick, engulfing candle, sweep, or lower-timeframe structure shift. The source lists alternatives rather than one mandatory combination.\n6. Supply invalidation is above the zone, demand below. Objectives include previous extremes, an opposing imbalance, or a selected 3R–5R plan.",
+      "Missing rules and limitations": "The source initially says full high/low but also allows wick-to-body variants; choose one boundary model before testing. Displacement, freshness, maximum retests, timeframe pair, stop buffer, size, and choice among confirmation types remain open. A structure break and FVG cannot prove who placed orders or that unfilled institutional orders remain there.",
+      "Approach and imbalance filters": "The final section prefers a gradual return into demand over an aggressive collapse and favors an FVG left by the original departure. Departure speed and return speed are different observations. One later sentence about slow movement without imbalance is ambiguous; do not convert it into a claim that a slow return is always bad after the earlier explicit preference. Freeze the departure-quality and return-quality rules separately. Claims that first/second tests always exhaust institutions are hypotheses rather than verified inventory facts."
+    },
+    "evidence": "59–154s definitions/mistakes; 167–330s supply; 345–408s new-zone example; 416–520s demand; 528–632s approach speed, FVG quality, and lower-timeframe confirmation."
+  },
+  {
+    "index": 174,
+    "title": "A breakout-trading worksheet covering trend breaks, double tops, and distribution",
+    "method": "manual inspection of original static-frame samples and recognized chart text; no speech",
+    "sections": {
+      "What it does": "The five-second static notebook graphic labels lower highs, an upward break and higher low, a later double top/neckline short, and distribution followed by a strong bearish break and continuation. A smaller schematic repeats the idea, with 4H/DAILY printed on the page.",
+      "How to use or reproduce it": "1. Read each phase separately: initial downtrend, failed continuation/upward break, subsequent double-top reversal, and later distribution breakdown.\n2. Mark the structural levels before each depicted entry label.\n3. Treat the BUY after the upward break and SELL below the double-top neckline as different setups.\n4. Treat the later distribution-range break as another continuation example.\n5. Add exact close/retest requirements, invalidation, targets, and sizing; the graphic does not define them.",
+      "Missing rules and limitations": "The 4H/DAILY label is a study context, not a complete timeframe pairing. Instrument, price levels, timing, buffers, range criteria, and results are absent. The worksheet compresses several successful phases into one ideal path; it does not show the frequency of failures or establish any current trade."
+    },
+    "evidence": "All original samples show the same Breakout Trading notebook page, labels, and lower schematic."
+  },
+  {
+    "index": 175,
+    "title": "Patience after a sharp reversal: wait for early entrants’ stop area",
+    "method": "manual synthesis of the complete machine transcript and saved source material",
+    "sections": {
+      "What it does": "Urban Forex advises waiting after a sharp crash rather than buying successive supports. Once early buyers enter a developing flag/upward break, the speaker marks where their stops might lie and says to consider acting only if price later returns there.",
+      "How to use or reproduce it": "1. Observe the sharp reversal and the later sequence of lower reactions.\n2. Wait for the first higher low and an upward break that attracts earlier buyers.\n3. Mark the lower area where those buyers might place stops, including the last failed seller/support-resistance reference described in the narration.\n4. Do not chase the first breakout under this lesson’s rule.\n5. Reassess only if price returns to the marked area. The source does not define the final buy trigger after that touch.",
+      "Missing rules and limitations": "The exact stop inventory is inferred, not observed. The toolbar shows M (monthly) for this example. The ticker is not established, and no required trading timeframe, entry confirmation, invalidation, target, or size is supplied. Price may never return, or may fall through the area. Patience is an eligibility rule here, not proof that the subsequent trade will win."
+    },
+    "evidence": "0–28s sharp drop/support warning; 32–67s early buyers and structure; 68–103s inferred stops and required return; 103–115s patience."
+  },
+  {
+    "index": 176,
+    "title": "Range volume profile plus a sweep: a five-step teaser",
+    "method": "manual reading of the full short narration and inspection of original sampled chart frames",
+    "sections": {
+      "What it does": "Ahmed On Chart rapidly lists opening the chart, identifying a range, applying volume profile, waiting for a liquidity grab, and taking the trade. The chart illustration shows a lower sweep and long-position drawing, but the complete execution rule is absent.",
+      "How to use or reproduce it": "1. Select a bounded range before the sweep.\n2. Apply a fixed-range profile and record its rows, value-area percentage, and data feed.\n3. Mark the relevant low/profile boundary.\n4. Observe the illustrated liquidity grab below the range and recovery.\n5. Define the actual entry and invalidation; the instruction take the trade does not establish a touch, close, acceptance duration, or order type.",
+      "Missing rules and limitations": "The long-position drawing places risk below the sweep low, but the eleven-second clip does not fix the profile’s specific traded reference, timeframe, general stop/target rule, size, or range criteria. The screenshot’s favorable long does not supply a validated result. A profile measures historical volume distribution and does not itself establish who accumulated inventory."
+    },
+    "evidence": "The complete short narration gives five steps; sampled frames show the range, profile lines, lower sweep, and selected long rectangle."
+  },
+  {
+    "index": 177,
+    "title": "Previous-day value-area reentry after an outside open",
+    "method": "manual synthesis of the complete machine transcript and saved source material",
+    "sections": {
+      "What it does": "The method profiles yesterday’s session, requires today to open outside that value area, then looks for acceptance back inside and a rotation toward the opposite side. An open inside the box explicitly produces no setup.",
+      "How to use or reproduce it": "1. Define yesterday’s session and draw its volume profile.\n2. Save the previous-day value-area high and low before today begins.\n3. Require today’s open above the high or below the low. Skip an inside open.\n4. In the narrated above-value example, wait for price to return inside and stay there, then seek a short toward the opposite value boundary.\n5. The below-value long mirror follows the stated above-or-below concept, but the detailed spoken example is short.\n6. The short example places the stop above the outside-open/local high and targets the prior value-area low. Define acceptance duration, the general stop/buffer rule, size and time exit independently.",
+      "Missing rules and limitations": "The value-area percentage, profile resolution/feed, session timezone, acceptance test, entry order, invalidation, and partial policy are not specified. A temporary reentry can fail and resume in the opening direction. Do not substitute the whole prior-day high/low range for the narrower value area."
+    },
+    "evidence": "4–15s profile and outside-open requirement; 18–31s reentry/acceptance/short/opposite-side target."
+  },
+  {
+    "index": 178,
+    "title": "A subjective tool ranking favoring volume profile, VWAP, and order flow",
+    "method": "manual synthesis of the complete machine transcript and saved source material",
+    "sections": {
+      "What it does": "Ahmed On Chart rates volume profile, VWAP, and order flow favorably, treats market structure as a building block rather than a strategy, and dismisses Bollinger Bands, MACD, Elliott waves, ICT, and RSI. The ranking is personal opinion and promotional context, not a controlled comparison.",
+      "How to use or reproduce it": "1. Separate each tool’s data and purpose: volume by price, volume-weighted average price, executed/displayed order flow, and swing structure.\n2. Define a testable entry/exit model around any chosen tool rather than treating the ranking as a signal.\n3. Use the same instrument, dates, timing, and costs when comparing models.\n4. Preserve successful and failed examples across tools. These are additional evaluation steps; the reel supplies no complete system.",
+      "Missing rules and limitations": "VWAP is itself a calculated indicator, and it is not the only indicator using volume. The speaker’s reported losses/wins do not prove a tool is universally fake or profitable. Exchange-level data also requires feed coverage and interpretation; it does not guarantee direction. No settings, entry, stop, target, or full test sample is supplied."
+    },
+    "evidence": "0–47s rankings and VWAP claim; 48–60s structure-as-building-block; 60–98s further rankings/order-flow course invitation."
+  },
+  {
+    "index": 179,
+    "title": "Bullish change of character, rising support, and a small consolidation break",
+    "method": "manual inspection of original sampled chart frames; the single music-like transcript token is not instructional",
+    "sections": {
+      "What it does": "The silent clip marks a bullish CHoCH from a prior decline, a rising support line, and a Side ways zone above the recovered level. It then adds a long-position drawing as price breaks upward from the local consolidation.",
+      "How to use or reproduce it": "1. Mark the prior downward sequence and the bullish break of its local structural reference.\n2. Draw rising support from the recovery lows before the next breakout.\n3. Mark the small consolidation above the CHoCH area.\n4. Observe the illustrated upward departure. The long rectangle places risk below the local support/box region and reward above.\n5. Specify exact breakout close, stop boundary, objective, and size before reproducing it.",
+      "Missing rules and limitations": "The clip provides no reliable instrument, timeframe, price levels, pivot delay, line tolerance, target multiple, or execution history. CHoCH and rising support are chart descriptions; they do not prove the final breakout was predictable or that the displayed fill was obtainable."
+    },
+    "evidence": "Original sampled frames show CHoCH, Side ways zone, rising line, and a favorable long rectangle."
+  },
+  {
+    "index": 180,
+    "title": "Bullish BOS plus demand/trendline intersection with an upper-liquidity target",
+    "method": "manual reading of the full caption and inspection of original sampled chart frames; no speech",
+    "sections": {
+      "What it does": "Bwenaro combines bullish structure, a lower demand zone, and rising support. The caption explicitly calls for entry where the demand zone intersects the trendline, a stop below demand, and a target at upper buy-side liquidity, illustrated as 3R.",
+      "How to use or reproduce it": "1. Identify the initial bullish BOS and the major upper highs used as the objective.\n2. Mark the demand origin beneath the expansion.\n3. Draw the ascending support line from prior valid anchors.\n4. Wait for price to return to the demand/trendline intersection.\n5. The caption’s entry is at that confluence, stop below demand, target upper liquidity/resistance. Check that the actual geometry offers the stated 3:1 reward/risk; do not force it by moving the stop.\n6. If requiring a rejection or lower-timeframe shift, label that as an added confirmation variant rather than a source rule.",
+      "Missing rules and limitations": "No zone-width formula, pivot confirmation, timeframe, tolerance, buffer, order type, size, or expiry is supplied. Demand and trendline may reflect overlapping price information rather than independent confirmations. The selected winner does not validate the high-win-rate claim or prove institutional participation."
+    },
+    "evidence": "The full saved caption states BOS, zone/line intersection, below-zone stop, upper-liquidity target and 3R; original frames show the marked confluence and selected expansion."
+  }
+]

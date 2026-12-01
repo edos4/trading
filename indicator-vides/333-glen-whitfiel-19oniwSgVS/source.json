@@ -1,0 +1,24 @@
+{
+  "index": 333,
+  "creator": "Glen Whitfiel",
+  "url": "https://www.facebook.com/share/r/19oniwSgVS/",
+  "group": "9:12 AM (16)",
+  "directory": "333-glen-whitfiel-19oniwSgVS",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:16:34.252895+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 1327708,
+    "sha256": "0a2a4e9f5f6b1812ffd1b91fa021aeb8b0f9aa463f3587a760322a39ea183176",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:16:40.335501+00:00"
+  },
+  "title": "87K views · 1K reactions | Recognise Patterns and Trade Like a Pro #forextrader #crypto #forex #investing #stockmarket | Glen Whitfiel",
+  "video_id": "1054705467202468",
+  "duration": 11.181,
+  "resolved_url": "https://m.facebook.com/watch/?v=1054705467202468&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.325280+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

@@ -1,0 +1,24 @@
+{
+  "index": 461,
+  "creator": "TV Indicators Studio",
+  "url": "https://www.facebook.com/share/v/1Dqg7qGctK/",
+  "group": "9:20 AM (13)",
+  "directory": "461-tv-indicators-studio-1Dqg7qGctK",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:21:36.627168+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 2516817,
+    "sha256": "e31ac88051d38c6f047db1d137b713e5c887422015a23a1241310eec377b5d4d",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:21:40.498223+00:00"
+  },
+  "title": "3.5K views · 19 reactions | Zero‑drift algorithm technology ensures all analysis results are true and reproducible. #TradingIndicator #TradingTools #TechnicalAnalysis #DayTrading #TradingStrategy | TV Indicators Studio",
+  "video_id": "1713257703237362",
+  "duration": 12.515,
+  "resolved_url": "https://m.facebook.com/watch/?v=1713257703237362&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.360165+00:00",
+  "review_method": "manual reading of the complete saved caption and machine transcript, with direct inspection of original sampled frames; visually legible settings take precedence over ASR/OCR"
+}

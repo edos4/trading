@@ -1,0 +1,308 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+The Most POWERFUL TradingView
+Indicator I've SEEN
+pod
+—
+
+[10.54s frame 01-0010.54s.jpg]
+The Most POWERFUL TradingView
+Indicator I've SEEN
+SO POWERFU,
+Tue 01 Jul'25 01
+
+[21.08s frame 02-0021.08s.jpg]
+The Most POWERFUL TradingView
+Indicator I've SEEN
+wl
+
+[31.62s frame 03-0031.62s.jpg]
+The Most POWERFUL TradingView
+Indicator I've SEEN
+|
+i
+
+[42.16s frame 04-0042.16s.jpg]
+The Most POWERFUL TradingView
+Indicator I've SEEN
+Ir
+d
+OVERBOUG
+
+[52.70s frame 05-0052.70s.jpg]
+The Most POWERFUL TradingView
+Indicator I've SEEN
+—
+
+[63.24s frame 06-0063.24s.jpg]
+The Most POWERFUL TradingView
+Indicator I've SEEN
+LINE
+
+[73.78s frame 07-0073.78s.jpg]
+The Most POWERFUL TradingView
+Indicator I've SEEN
+{
+|
+20
+Momentum 05
+
+[84.32s frame 08-0084.32s.jpg]
+The Most POWERFUL TradingView
+Indicator I've SEEN
+|
+MOMENTUM COLUMNS
+Af.
+|
+
+[94.86s frame 09-0094.86s.jpg]
+The Most POWERFUL TradingView
+Indicator I've SEEN
+30m
+ay
+w
+Rolling Z-Score x
+Inputs Style
+2
+Momentum
+
+[105.40s frame 10-0105.40s.jpg]
+The Most POWERFUL TradingView
+Indicator I've SEEN
+15
+Entry Threshold
+Preconfigured input Preset
+Defa
+|
+Color Preset
+Cust
+0s
+Color
+Color
+
+[115.94s frame 11-0115.94s.jpg]
+The Most POWERFUL TradingView
+Indicator I've SEEN
+// Z-Score calculation
+59
+zScore
+=
+=
+stdDev > 0 ? (close — mean
+// Smooth Z-Score for cleaner
+52
+smoothZ = ta.ema(zScore, 3)
+53
+// Rate of change of Z-Score (momen
+55
+zMomentum
+=
+smoothZ — smoothZ[1]
+
+[126.48s frame 12-0126.48s.jpg]
+The Most POWERFUL TradingView
+Indicator I've SEEN
+n
+B
+es
+n
+Defatilt
+18
+on price scale
+
+[137.01s frame 13-0137.01s.jpg]
+The Most POWERFUL TradingView
+Indicator I've SEEN
+Show ?
+Type:
+14
+ATR Period:
+ATR
+4
+Stop-Loss %:
+4
+Jul
+‘Swing Lookback
+con
+for
+
+[147.55s frame 14-0147.55s.jpg]
+The Most POWERFUL TradingView
+Indicator I've SEEN
+A
+28
+Momentum 0
+
+[158.09s frame 15-0158.09s.jpg]
+The Most POWERFUL TradingView
+Indicator I've SEEN
+1.16
+1.16
+EXTREME TERRITORY
+Metric
+Value Trend Change
+4.00
++0.03
+3.00
+Momentum 0.03
++0.11
+2.00
+1.00
+
+[168.63s frame 16-0168.63s.jpg]
+The Most POWERFUL TradingView
+Indicator I've SEEN
+1.16
+1.16
+Metric
+Value Trend Change
+00
+<
++0.03
+Z-Score 2.07
+3.00
+Momentum 0.03
++0.11
+2.00
+1.00
+
+[179.17s frame 17-0179.17s.jpg]
+The Most POWERFUL TradingView
+Indicator I've SEEN
+Metric
+Value Trend Change
+Z-Score
+2.06
+0.06
+Momentum
+0.06
+0.10
+
+[189.71s frame 18-0189.71s.jpg]
+The Most POWERFUL TradingView
+Indicator I've SEEN
+
+[200.25s frame 19-0200.25s.jpg]
+The Most POWERFUL TradingView
+Indicator I've SEEN
+
+[210.79s frame 20-0210.79s.jpg]
+The Most POWERFUL TradingView
+Indicator I've SEEN
+wal
+
+[221.33s frame 21-0221.33s.jpg]
+The Most POWERFUL TradingView
+Indicator I've SEEN
+
+[231.87s frame 22-0231.87s.jpg]
+The Most POWERFUL TradingView
+Indicator I've SEEN
+
+[242.41s frame 23-0242.41s.jpg]
+The Most POWERFUL TradingView
+Indicator I've SEEN
+|
+sl
+ily
+|
+
+[252.95s frame 24-0252.95s.jpg]
+The Most POWERFUL TradingView
+Indicator I've SEEN
+0.98001
+Metric
+Value Trend Change
+4.00001
+TO QUALIFY
+-0.02
+Momentum
++0.15
+2.00001
+0.00001
+-0.8191
+
+[263.49s frame 25-0263.49s.jpg]
+The Most POWERFUL TradingView
+Indicator I've SEEN
+Ms
+
+[274.03s frame 26-0274.03s.jpg]
+The Most POWERFUL TradingView
+Indicator I've SEEN
+|
+
+[284.57s frame 27-0284.57s.jpg]
+The Most POWERFUL TradingView
+Indicator I've SEEN
+
+[295.11s frame 28-0295.11s.jpg]
+The Most POWERFUL TradingView
+Indicator I've SEEN
+010
+#3
+routs
+
+[305.65s frame 29-0305.65s.jpg]
+The Most POWERFUL TradingView
+Indicator I've SEEN
+Inputs
+Style
+Visibility
+Hi,
+Lookback Period
+Entry Threshold
+1.5
+
+[316.19s frame 30-0316.19s.jpg]
+The Most POWERFUL TradingView
+Indicator I've SEEN
+Al vil!
+i
+
+[326.73s frame 31-0326.73s.jpg]
+The Most POWERFUL TradingView
+Indicator I've SEEN
+4
+Lookback Period
+Entry Threshold
+3
+Preconfigured Input Preset
+Default
+Color Preset
+Custom
+
+[337.27s frame 32-0337.27s.jpg]
+The Most POWERFUL TradingView
+Indicator I've SEEN
+
+[347.81s frame 33-0347.81s.jpg]
+The Most POWERFUL TradingView
+Indicator I've SEEN
+RE
+IN
+Lookback Period
+40
+Preconfigured Input Preset
+Default
+v
+COLOR OPTIONS
+
+[358.35s frame 34-0358.35s.jpg]
+The Most POWERFUL TradingView
+Indicator I've SEEN
+Inputs
+Style
+Visibility
+4
+iy
+Entry Threshold
+2
+Preconfigured Input
+Default
+
+[368.89s frame 35-0368.89s.jpg]
+The Most POWERFUL TradingView
+Indicator I've SEEN
+THAN

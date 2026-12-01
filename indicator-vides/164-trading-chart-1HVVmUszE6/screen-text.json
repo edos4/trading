@@ -1,0 +1,352 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 4.23,
+      "frame": "01-0004.23s.jpg",
+      "lines": [
+        {
+          "text": "42 amount",
+          "confidence": 0.7658
+        },
+        {
+          "text": "3.679%) 2438",
+          "confidence": 0.7658
+        },
+        {
+          "text": "Gay",
+          "confidence": 0.6008
+        },
+        {
+          "text": "et",
+          "confidence": 0.9598
+        },
+        {
+          "text": "TRADING",
+          "confidence": 0.7067
+        },
+        {
+          "text": "TAGLINE HERE",
+          "confidence": 0.913
+        },
+        {
+          "text": "2,Q",
+          "confidence": 0.9052
+        },
+        {
+          "text": "y 0.372",
+          "confidence": 0.8642
+        },
+        {
+          "text": "43",
+          "confidence": 0.966
+        },
+        {
+          "text": "3.62",
+          "confidence": 0.7455
+        },
+        {
+          "text": "67 1",
+          "confidence": 0.9557
+        },
+        {
+          "text": "0,",
+          "confidence": 0.7738
+        },
+        {
+          "text": "sto",
+          "confidence": 0.7622
+        },
+        {
+          "text": "2",
+          "confidence": 0.608
+        }
+      ]
+    },
+    {
+      "seconds": 8.45,
+      "frame": "02-0008.45s.jpg",
+      "lines": [
+        {
+          "text": "Inputs",
+          "confidence": 0.9381
+        },
+        {
+          "text": "Style",
+          "confidence": 0.9688
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9607
+        },
+        {
+          "text": "\\PS",
+          "confidence": 0.5979
+        },
+        {
+          "text": "TM",
+          "confidence": 0.8033
+        },
+        {
+          "text": "ZigZag Length",
+          "confidence": 0.9457
+        },
+        {
+          "text": "Show Zigzag",
+          "confidence": 0.9671
+        },
+        {
+          "text": "Fib Factor for breakout",
+          "confidence": 0.9487
+        },
+        {
+          "text": "Text Size",
+          "confidence": 0.9594
+        },
+        {
+          "text": "tiny",
+          "confidence": 0.9617
+        },
+        {
+          "text": "Delete Old/Broken Boxes",
+          "confidence": 0.9421
+        },
+        {
+          "text": "Color",
+          "confidence": 0.9629
+        },
+        {
+          "text": "Border Color Text Color",
+          "confidence": 0.962
+        },
+        {
+          "text": "Color",
+          "confidence": 0.969
+        },
+        {
+          "text": "Border Color Text Color",
+          "confidence": 0.9623
+        },
+        {
+          "text": "Color",
+          "confidence": 0.9648
+        },
+        {
+          "text": "Border Color Text Color",
+          "confidence": 0.9675
+        }
+      ]
+    },
+    {
+      "seconds": 12.68,
+      "frame": "03-0012.68s.jpg",
+      "lines": [
+        {
+          "text": "Inputs",
+          "confidence": 0.9615
+        },
+        {
+          "text": "Style",
+          "confidence": 0.9684
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9623
+        },
+        {
+          "text": "SET",
+          "confidence": 0.9679
+        },
+        {
+          "text": "IN",
+          "confidence": 0.9691
+        },
+        {
+          "text": "TRADING",
+          "confidence": 0.9546
+        },
+        {
+          "text": "ZigZag Length",
+          "confidence": 0.9483
+        },
+        {
+          "text": "Show Zigzag",
+          "confidence": 0.9668
+        },
+        {
+          "text": "Fib Factor for breakout",
+          "confidence": 0.9544
+        },
+        {
+          "text": "Text Size",
+          "confidence": 0.9615
+        },
+        {
+          "text": "Vv",
+          "confidence": 0.6624
+        },
+        {
+          "text": "tiny",
+          "confidence": 0.96
+        },
+        {
+          "text": "Delete Old/",
+          "confidence": 0.8134
+        },
+        {
+          "text": "BU-OB DISF",
+          "confidence": 0.9076
+        },
+        {
+          "text": "Color",
+          "confidence": 0.9628
+        },
+        {
+          "text": "BE",
+          "confidence": 0.9657
+        },
+        {
+          "text": "Color",
+          "confidence": 0.965
+        },
+        {
+          "text": "Border Color Text Color",
+          "confidence": 0.9639
+        },
+        {
+          "text": "BU-BB",
+          "confidence": 0.9189
+        },
+        {
+          "text": "& BU-MB DISPLAY SETTINGS",
+          "confidence": 0.9252
+        },
+        {
+          "text": "Color",
+          "confidence": 0.9653
+        },
+        {
+          "text": "Border Color Text Color",
+          "confidence": 0.9633
+        }
+      ]
+    },
+    {
+      "seconds": 16.9,
+      "frame": "04-0016.90s.jpg",
+      "lines": [
+        {
+          "text": "TRADING",
+          "confidence": 0.9595
+        },
+        {
+          "text": "TAGLINE HERE",
+          "confidence": 0.7076
+        }
+      ]
+    },
+    {
+      "seconds": 21.13,
+      "frame": "05-0021.13s.jpg",
+      "lines": [
+        {
+          "text": "TRADING",
+          "confidence": 0.9651
+        },
+        {
+          "text": "TAGLINE HERE",
+          "confidence": 0.768
+        }
+      ]
+    },
+    {
+      "seconds": 25.36,
+      "frame": "06-0025.36s.jpg",
+      "lines": [
+        {
+          "text": "TR",
+          "confidence": 0.9582
+        },
+        {
+          "text": "TAGLINE HERE",
+          "confidence": 0.9473
+        },
+        {
+          "text": "NG",
+          "confidence": 0.9497
+        },
+        {
+          "text": "id",
+          "confidence": 0.961
+        },
+        {
+          "text": "je",
+          "confidence": 0.8116
+        },
+        {
+          "text": "‘| C)",
+          "confidence": 0.8421
+        },
+        {
+          "text": "en",
+          "confidence": 0.9225
+        },
+        {
+          "text": "SK",
+          "confidence": 0.9633
+        },
+        {
+          "text": "al",
+          "confidence": 0.6212
+        },
+        {
+          "text": "Rati",
+          "confidence": 0.5923
+        },
+        {
+          "text": "Z.0",
+          "confidence": 0.6749
+        },
+        {
+          "text": "Stop: 699.76 (1.03%) 69976, Amount: 750",
+          "confidence": 0.9622
+        },
+        {
+          "text": "Bu-OB",
+          "confidence": 0.8614
+        }
+      ]
+    },
+    {
+      "seconds": 29.58,
+      "frame": "07-0029.58s.jpg",
+      "lines": [
+        {
+          "text": "TRADING",
+          "confidence": 0.9609
+        },
+        {
+          "text": "TAGLINE HERE",
+          "confidence": 0.9471
+        },
+        {
+          "text": "q",
+          "confidence": 0.6578
+        },
+        {
+          "text": "é",
+          "confidence": 0.6618
+        },
+        {
+          "text": "GUN",
+          "confidence": 0.962
+        }
+      ]
+    }
+  ]
+}

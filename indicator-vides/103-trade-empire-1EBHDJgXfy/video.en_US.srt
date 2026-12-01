@@ -1,0 +1,724 @@
+1
+00:00:00,000 --> 00:00:03,041
+Just took a clean short. Entry
+to target and it covered almost
+
+2
+00:00:03,041 --> 00:00:06,401
+the entire move on its own. One
+signal. No adjustments needed.
+
+3
+00:00:06,401 --> 00:00:09,041
+Entry marks stop, tighten, to
+break even the second it made
+
+4
+00:00:09,041 --> 00:00:12,241
+sense to and all three targets
+ticked off clean. Stick with me
+
+5
+00:00:12,241 --> 00:00:14,561
+because I'm going to show you
+the actual number this thing
+
+6
+00:00:14,561 --> 00:00:17,041
+puts on every single sweep
+before it decides whether to
+
+7
+00:00:17,041 --> 00:00:19,281
+take the trade and near the
+end, I'll give you the settings
+
+8
+00:00:19,281 --> 00:00:21,201
+tweak for when the market
+you're watching is a lot
+
+9
+00:00:21,201 --> 00:00:23,521
+choppier than this one. Head
+over to TradingView, click
+
+10
+00:00:23,521 --> 00:00:26,161
+indicators and search Mirage
+Liquidity Suite Pro. Look for
+
+11
+00:00:26,161 --> 00:00:28,641
+the one by Willie Algo Trader.
+It drops straight on to your
+
+12
+00:00:28,641 --> 00:00:31,261
+chart as an overlay. No
+separate panel and it works the
+
+13
+00:00:31,261 --> 00:00:34,781
+same way on gold on the Nasdaq
+on most major indices. This
+
+14
+00:00:34,781 --> 00:00:37,901
+isn't a gold only setup. Gold's
+just the clearest example to
+
+15
+00:00:37,901 --> 00:00:41,421
+show you today. Most liquidity
+sweep tools just draw an X the
+
+16
+00:00:41,421 --> 00:00:44,781
+second a wick pokes past an old
+high or low and call it a
+
+17
+00:00:44,781 --> 00:00:47,101
+signal. This one doesn't trust
+the wick on its own. It
+
+18
+00:00:47,101 --> 00:00:50,221
+actually grades the sweep zero
+to a 00 before it lets a trade
+
+19
+00:00:50,221 --> 00:00:52,861
+anywhere near it. Look at these
+dotted lines running along the
+
+20
+00:00:52,861 --> 00:00:57,421
+old highs and lows. Those are
+labeled BSL and SSL by side and
+
+21
+00:00:57,421 --> 00:01:00,841
+sell side liquidity. Everyone
+of lines is a swing high or low
+
+22
+00:01:00,841 --> 00:01:03,241
+that's never been touched
+again. The market tends to get
+
+23
+00:01:03,241 --> 00:01:05,161
+pulled toward those levels
+because that's where the
+
+24
+00:01:05,161 --> 00:01:07,321
+resting stop orders are
+sitting. The moment price
+
+25
+00:01:07,321 --> 00:01:10,201
+actually wicks through one of
+them and then closes back on
+
+26
+00:01:10,201 --> 00:01:12,841
+the other side, that's the
+sweep. You can see it marked
+
+27
+00:01:12,841 --> 00:01:15,561
+with a small X right on the
+wick. Sometimes, you'll also
+
+28
+00:01:15,561 --> 00:01:18,761
+see two of those levels
+connected by a line tagged EQH
+
+29
+00:01:18,761 --> 00:01:22,361
+or EQL. That's this tool
+spotting near identical highs
+
+30
+00:01:22,361 --> 00:01:24,921
+or lows sitting close together.
+Two levels that close together
+
+31
+00:01:24,921 --> 00:01:27,641
+are basically a magnet because
+every trader looking at that
+
+32
+00:01:27,641 --> 00:01:30,181
+chart sees the same obvious
+level which means a lot of
+
+33
+00:01:30,181 --> 00:01:32,341
+stops are stacked in the same
+place. Now, here's the part
+
+34
+00:01:32,341 --> 00:01:35,061
+most sweep indicators skip
+entirely. Next to a qualifying
+
+35
+00:01:35,061 --> 00:01:37,221
+sweep, you'll see a number.
+That's a sweep quality score
+
+36
+00:01:37,221 --> 00:01:39,781
+out of a00 and it's the whole
+reason this tool isn't just
+
+37
+00:01:39,781 --> 00:01:42,741
+drawing an X on every random
+wick. Most traders open the
+
+38
+00:01:42,741 --> 00:01:45,141
+settings panel. See a volume
+filter you can toggle on and
+
+39
+00:01:45,141 --> 00:01:47,541
+assume that's the main thing
+deciding whether a sweep
+
+40
+00:01:47,541 --> 00:01:50,741
+counts. Here's the track,
+volume only makes up 15% of
+
+41
+00:01:50,741 --> 00:01:53,061
+that score. The two things
+actually carrying the most
+
+42
+00:01:53,061 --> 00:01:56,181
+weight or how deep the wick
+pierced past the level and how
+
+43
+00:01:56,181 --> 00:01:58,801
+strongly price reclaimed it
+afterward. Between them, those
+
+44
+00:01:58,801 --> 00:02:01,281
+two account for more than half
+the score. In plain terms, a
+
+45
+00:02:01,281 --> 00:02:03,761
+sharp, aggressive stab through
+the level that snaps straight
+
+46
+00:02:03,761 --> 00:02:06,721
+back. Scores far higher than a
+lazy wick that barely pokes
+
+47
+00:02:06,721 --> 00:02:08,961
+through. No matter what the
+volume's doing. There's a min
+
+48
+00:02:08,961 --> 00:02:10,721
+sweep score setting that
+filters on this number
+
+49
+00:02:10,721 --> 00:02:13,441
+directly. Raise it and you get
+far fewer sweeps but the ones
+
+50
+00:02:13,441 --> 00:02:16,321
+that do qualify are the sharp
+aggressive kind. Lower it and
+
+51
+00:02:16,321 --> 00:02:18,641
+you'll see more sweeps fire
+including some of the weaker
+
+52
+00:02:18,641 --> 00:02:21,041
+slower ones. There's a setting
+called require chutch
+
+53
+00:02:21,041 --> 00:02:23,761
+confirmation and it's on by
+default. With it on, a sweep
+
+54
+00:02:23,761 --> 00:02:26,081
+doesn't become a signal by
+itself. Price has to actually
+
+55
+00:02:26,081 --> 00:02:29,501
+break a recent bit of structure
+afterward before the trade
+
+56
+00:02:29,501 --> 00:02:32,141
+fires. Turn it off and the
+trade fires the instant the
+
+57
+00:02:32,141 --> 00:02:34,541
+sweep happens. On means you
+wait a little longer but you're
+
+58
+00:02:34,541 --> 00:02:37,421
+only trading sweeps that price
+is already started confirming.
+
+59
+00:02:37,421 --> 00:02:39,581
+Off means you're faster into
+the move but you'll take some
+
+60
+00:02:39,581 --> 00:02:41,901
+sweeps that never actually
+turn. So here's what actually
+
+61
+00:02:41,901 --> 00:02:45,501
+has to line up. First, an
+unswept high or low needs to
+
+62
+00:02:45,501 --> 00:02:48,061
+get swept within your max sweep
+distance. So it can't be some
+
+63
+00:02:48,061 --> 00:02:50,461
+ancient level from months ago.
+Second, that sweep needs to
+
+64
+00:02:50,461 --> 00:02:52,701
+clear your main sweep score.
+Third, if Chatch confirmation
+
+65
+00:02:52,701 --> 00:02:54,941
+is switched on, price needs to
+break the recent minor
+
+66
+00:02:54,941 --> 00:02:56,861
+structure within your
+confirmation window or the
+
+67
+00:02:56,861 --> 00:03:00,201
+setup quietly expires and it
+only ever opens one trade at a
+
+68
+00:03:00,201 --> 00:03:02,361
+time. If price sweeps both
+sides on the same candle,
+
+69
+00:03:02,361 --> 00:03:04,681
+that's treated as a conflict.
+No clear direction and nothing
+
+70
+00:03:04,681 --> 00:03:07,161
+fires at all. One thing worth
+flagging now because you'll see
+
+71
+00:03:07,161 --> 00:03:09,641
+it in the trade coming up. The
+higher time frame bias only
+
+72
+00:03:09,641 --> 00:03:12,281
+ever nudges the score a little.
+It doesn't block a trade
+
+73
+00:03:12,281 --> 00:03:15,241
+outright. So you can genuinely
+get a long signal while the
+
+74
+00:03:15,241 --> 00:03:17,801
+bias reads bearish and it can
+still work. Keep that in mind
+
+75
+00:03:17,801 --> 00:03:20,281
+because that's exactly what
+happens in the second trade I'm
+
+76
+00:03:20,281 --> 00:03:22,521
+about to show you. So what does
+all of that actually look like
+
+77
+00:03:22,521 --> 00:03:24,601
+once a trade's live. Let's
+watch it happen. Both
+
+78
+00:03:24,601 --> 00:03:27,541
+directions. Quick thing before
+we get into trades properly.
+
+79
+00:03:27,541 --> 00:03:29,941
+Everything I've just shown you
+about the score and the
+
+80
+00:03:29,941 --> 00:03:32,581
+confirmation only matters if
+you're actually watching the
+
+81
+00:03:32,581 --> 00:03:35,301
+chart the second that sweep
+completes and realistically,
+
+82
+00:03:35,301 --> 00:03:37,781
+half the time, that's why
+you're asleep at work or you've
+
+83
+00:03:37,781 --> 00:03:40,181
+just looked away for 10
+minutes. That's the real gap
+
+84
+00:03:40,181 --> 00:03:42,901
+between understanding a setup
+and actually being in it. So,
+
+85
+00:03:42,901 --> 00:03:45,301
+more traders are taking a
+tested strategy like this one
+
+86
+00:03:45,301 --> 00:03:47,141
+and letting it run
+automatically on their own
+
+87
+00:03:47,141 --> 00:03:49,621
+accounts or a prop firm
+challenge. So, the setup still
+
+88
+00:03:49,621 --> 00:03:52,101
+gets taken whether they're
+watching or not and you get
+
+89
+00:03:52,101 --> 00:03:55,061
+one-on-one guidance from X City
+of London traders instead of
+
+90
+00:03:55,061 --> 00:03:57,201
+figuring it out alone. If
+that's you, there's a short
+
+91
+00:03:57,201 --> 00:04:00,161
+video on the site that shows
+exactly how it works. The
+
+92
+00:04:00,161 --> 00:04:02,241
+link's in the description.
+Right, back to the charts. Back
+
+93
+00:04:02,241 --> 00:04:04,721
+to the short from the start of
+this video. Price pushes up,
+
+94
+00:04:04,721 --> 00:04:07,281
+wicks through a buy-side
+liquidity level and closes back
+
+95
+00:04:07,281 --> 00:04:09,681
+below it. That's the sweep.
+Score comes back high on this
+
+96
+00:04:09,681 --> 00:04:12,401
+one comfortably above the mid
+sweep score and confirmation
+
+97
+00:04:12,401 --> 00:04:15,281
+kicks in once price breaks the
+minor structure below. That's
+
+98
+00:04:15,281 --> 00:04:17,761
+when the short label actually
+prints and the trade opens. The
+
+99
+00:04:17,761 --> 00:04:20,321
+stop sits just above the wick
+that took the liquidity. With a
+
+100
+00:04:20,321 --> 00:04:23,281
+small buffer added on top of
+that so ordinary noise doesn't
+
+101
+00:04:23,281 --> 00:04:26,221
+clip it out early. From there,
+targets are set as multiples of
+
+102
+00:04:26,221 --> 00:04:28,861
+that risk. First target lands
+at just over one times the
+
+103
+00:04:28,861 --> 00:04:31,741
+risk. Second at two times third
+at three times. Price drops
+
+104
+00:04:31,741 --> 00:04:34,141
+straight into TP one. The
+moment that touches the stop
+
+105
+00:04:34,141 --> 00:04:36,941
+jumps down to break even. So
+from here this trade genuinely
+
+106
+00:04:36,941 --> 00:04:40,541
+cannot lose money. Worst case
+it just closes flat. Then TP
+
+107
+00:04:40,541 --> 00:04:43,741
+two hits then TP three. And the
+trade closes out having covered
+
+108
+00:04:43,741 --> 00:04:46,781
+the entire drop. Top to bottom
+in one signal. Now the other
+
+109
+00:04:46,781 --> 00:04:49,261
+direction because a tool that
+only shows you the winning side
+
+110
+00:04:49,261 --> 00:04:51,741
+of one market isn't proving
+anything. Here price actually
+
+111
+00:04:51,741 --> 00:04:54,541
+wicks below a sell side level
+and snaps straight back above
+
+112
+00:04:54,541 --> 00:04:57,161
+it. Score comes back solid and
+notice the higher time frame
+
+113
+00:04:57,161 --> 00:04:59,561
+bias on the dashboard is
+reading bearish while this
+
+114
+00:04:59,561 --> 00:05:02,601
+fires long. Like I said
+earlier, that bias only nudges
+
+115
+00:05:02,601 --> 00:05:05,001
+the score, it doesn't block the
+trade and this one still
+
+116
+00:05:05,001 --> 00:05:08,761
+qualifies and fires. Entry goes
+in. Stop sits just below the
+
+117
+00:05:08,761 --> 00:05:11,081
+wick with the same small
+buffer. First targets the
+
+118
+00:05:11,081 --> 00:05:13,881
+closest, second and third stack
+up above it at the same one
+
+119
+00:05:13,881 --> 00:05:17,321
+too. Three times risk spacing
+as before. TP 1 hits, stop
+
+120
+00:05:17,321 --> 00:05:19,881
+jumps to break even again so
+the trade's risk free from
+
+121
+00:05:19,881 --> 00:05:23,481
+here. TP2 hits next. Price does
+pull back hard after that,
+
+122
+00:05:23,481 --> 00:05:26,181
+right down toward where the
+stop now sits at break even but
+
+123
+00:05:26,181 --> 00:05:29,141
+because that stop already moved
+up, the worst that happens here
+
+124
+00:05:29,141 --> 00:05:32,021
+is a flat exit, not a losing
+one. That's the whole point of
+
+125
+00:05:32,021 --> 00:05:35,221
+that break even step. It turns
+this move failed into. This
+
+126
+00:05:35,221 --> 00:05:38,021
+trade just stopped giving
+anything back. Before you go,
+
+127
+00:05:38,021 --> 00:05:40,501
+one settings combo. If you're
+trading something choppier than
+
+128
+00:05:40,501 --> 00:05:42,901
+what you saw here, dump your
+mint sweep score up toward the
+
+129
+00:05:42,901 --> 00:05:46,341
+65 region. That filters out the
+weaker, slower sweeps and only
+
+130
+00:05:46,341 --> 00:05:48,741
+leaves you the sharp aggressive
+ones that this tool actually
+
+131
+00:05:48,741 --> 00:05:51,461
+scores highest and leave Chach
+confirmation switched on
+
+132
+00:05:51,461 --> 00:05:53,941
+because in Chop waiting for
+that extra structure break is
+
+133
+00:05:53,941 --> 00:05:56,241
+what you out of the fake outs.
+One honest thing to say
+
+134
+00:05:56,241 --> 00:05:59,361
+plainly, that win rate on the
+dashboard is genuinely tracking
+
+135
+00:05:59,361 --> 00:06:01,841
+what already happened on this
+specific chart. It's not a
+
+136
+00:06:01,841 --> 00:06:04,081
+promise about what happens
+next. Markets change and a
+
+137
+00:06:04,081 --> 00:06:06,561
+sweep that scores high today
+can still fail tomorrow. This
+
+138
+00:06:06,561 --> 00:06:08,801
+tool grades the setup, it
+doesn't remove the risk. If
+
+139
+00:06:08,801 --> 00:06:10,721
+you're serious about trading
+like this for real but the
+
+140
+00:06:10,721 --> 00:06:13,041
+rules running whether you're at
+the screen or not and ex city
+
+141
+00:06:13,041 --> 00:06:15,761
+of London traders in your
+corner, that's exactly what we
+
+142
+00:06:15,761 --> 00:06:18,001
+help traders set up. There's a
+short video on the site that
+
+143
+00:06:18,001 --> 00:06:20,241
+walks through how the whole
+thing works. The link's right
+
+144
+00:06:20,241 --> 00:06:22,321
+below. Go and watch it now.
+Stay disciplined, keep
+
+145
+00:06:22,321 --> 00:06:25,874
+learning, and I'll see you in
+the next one.

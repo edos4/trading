@@ -1,0 +1,24 @@
+{
+  "index": 167,
+  "creator": "Cryptology",
+  "url": "https://www.facebook.com/share/v/1FQHTLNwzH/",
+  "group": "8:50 AM (10)",
+  "directory": "167-cryptology-1FQHTLNwzH",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:10:22.448100+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 28301788,
+    "sha256": "c0964f2abcbf86abf76d895564984a8870765565bcee36178e2fa4fb184ef7ee",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:10:38.128034+00:00"
+  },
+  "title": "1.7M views · 34K reactions | The BEST Trend line Trading guide you'll ever find #bitcoin #trading #fyp #Tradingprobabilities #trader #riskrewardratio #SmartTrading #ForexEducation #forex #stockmarket | Cryptology",
+  "video_id": "1487340396378988",
+  "duration": 920.425,
+  "resolved_url": "https://m.facebook.com/watch/?v=1487340396378988&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.281353+00:00",
+  "review_method": "manual reading of this complete timestamped transcript and comparison with the independently reviewed tutorial in item 120"
+}

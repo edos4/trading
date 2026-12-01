@@ -1,0 +1,24 @@
+{
+  "index": 110,
+  "creator": "LuxAlgo",
+  "url": "https://www.facebook.com/share/v/1GkW5e6otC/",
+  "group": "8:46 AM (13)",
+  "directory": "110-luxalgo-1GkW5e6otC",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:06:17.595801+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 19387460,
+    "sha256": "9f6faeeb9a8816c0c6cf3b02588ce2877a10c976d917f5dc2b4a5d84d567fb9c",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:07:09.514457+00:00"
+  },
+  "title": "19K views · 1.3K reactions | Stop Guessing Your Trades🚨 Most traders are flying blind. Let our AI find your edge. LuxAlgo’s Quant agent allows you to instantly generate custom strategies and backtest them directly on your charts. Prove what actually works before you risk a single dollar. | LuxAlgo",
+  "video_id": "999163206091265",
+  "duration": 179.85,
+  "resolved_url": "https://m.facebook.com/watch/?v=999163206091265&_rdr",
+  "reviewed_at": "2026-12-01T14:31:44+08:00",
+  "review_method": "fresh chronological frames decoded from the local MP4, full video/audio decode, the page caption, the complete saved transcript, the saved subtitles, the supplied Pine file and this folder’s independent Python implementation"
+}

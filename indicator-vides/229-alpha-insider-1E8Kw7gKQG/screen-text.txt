@@ -1,0 +1,196 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+New skill builds strategies
+faster than TradingView
+\
+‘|
+THIS SKILL MIGHT
+
+[6.15s frame 01-0006.15s.jpg]
+Agent
+© Open i
+Install the hosted API skill and GitHub Strategy Creator;
+age
+navigate exact API operations and calculation guides,
+New Al skill builds strategies
+faster than TradingView
+Use the hosted Alphalnsider API skill for API integrations and calculations. The Alp
+Skills repository provides the optional router and Strategy Creator for assistants th
+the skills format.
+Install a skill
+Alphainsider
+Use _alphainsider as an optional entry point that routes an explicit Alphalnsider req
+the matching published specialist.
+It:
+Routes API integrations and questions to alphainsider-api and automated pape
+strategy projects to
+Asks you to choose when a request matches more than one specialist or does not
+one.
+Loads API guidance from the do
+tion site and Strategy Creator from its pub!
+GitHub skill.
+Installs a specialist persistently or.
+to
+Choose this skill when you want help selec
+specialist or prefer
+explicit entry point.
+Install the optional Alphainsider router:
+CALLED THE ALPHA
+npx skills@latest add
+--skill alphainsider
+API
+Use the hosted API skill to navigate REST and WebSocket operat’
+
+[12.30s frame 02-0012.30s.jpg]
+x x
+x x Dram x © x
+Beno x
+Q Search...
+=
+Onthis
+Getting Started
+@ Open in
+a ok
+Install the hosted API skill and
+GitHub Strategy Creator; agents can
+navigate exact API operations and
+calculation guides,
+Configure c
+Alphainsider agent skills
+Use the
+Use the hosted Alphalnsicer API skil for and calculations, The Alphainsider
+Skils repository provides the optional router and Strategy Creator for assistants that support
+‘Where to go
+the skills format.
+Install a skill
+Alphainsider
+the matching published specialist.
+Use an optional entry point that routes an explicit request to
+tt
+.
+Routes API integrations and questions to
+strategy projects to
+‘Asks you to choose when a request matches more than one specialist or does not identify
+one.
+Loads API guidance from the documentation site and Strategy Creator from its published
+GitHub skill.
+.
+Instalis specialist persistently only when you ask it to.
+Choose this skill when you want help selecting the right Alphainsider specialist or prefer one
+explicit entry point.
+Install the optional Alphainsider router:
+ekille@latest edd \
+~-skill
+Alphainsider AND WITHOUT HAVING
+REST and WebSocket operations, authentication
+Use the hoste,
+
+[18.44s frame 03-0018.44s.jpg]
+w@ — the Teed Sh -
+Inside dally
+Eade
+Grek may vets SF Seale If thers a
+€: = _
+all}: ;
+Backtest Skip
+Ha $
+all: IA
+3 MEB sentiment
+: NB
+Read: higher = sentiment =
+8F Ne in vA:
+10% 3
+48% 18% 3
+3
+= no
+Closed
+state ne trade.
+iy be
+This is &
+the outage
+im Not drive McDonald's earnings: the test is whether
+IT NEEDS
+Ask anything
++
+©
+=
+
+[24.59s frame 04-0024.59s.jpg]
+buy-and-hold MCD, 2X after
+a +2pp outage jump
+Vind |
+Is
+THE
+& Download
+Copy link
+
+[30.74s frame 05-0030.74s.jpg]
+epte
+(1231)
+x
+Open
+x
+Alpha
+x
+A)
+ding
+buy
+nd-ho
+le
+Boost to
+ong
+cen
+stat:
+it
+broken p
+r
+nt jump
+n
+poin
+th
+od
+print
+nttps
+iim
+broken
+od
+on
+n/sti
+Sho
+Da
+!
+ce
+Vo
+nt
+h
+© Sep 15, 2026
+Now
+Holdings
+Ord
+Sectors
+@ USD ALPHAINSIDER
+17 mins
+Amount
+Purchase Price
+Cur
+Pr
+100'
+$1
+$1
+Max 2x Leverage
+Timeline
+
+[36.89s frame 06-0036.89s.jpg]
+\\\
+CODE NO GUESSING
+
+[43.04s frame 07-0043.04s.jpg]
+4
+IF YOU WANT
+
+[49.18s frame 08-0049.18s.jpg]
+OS
+<
+~
+J

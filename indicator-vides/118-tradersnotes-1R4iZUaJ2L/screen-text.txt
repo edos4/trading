@@ -1,0 +1,45 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+y
+alle
+\
+"|
+
+[3.30s frame 01-0003.30s.jpg]
+i
+
+[6.60s frame 02-0006.60s.jpg]
+My
+i
+
+[9.91s frame 03-0009.91s.jpg]
+
+[13.21s frame 04-0013.21s.jpg]
+
+[16.51s frame 05-0016.51s.jpg]
+By
+G2 | g 2 |) 9
+als Sy ay jl
+Caml | ~ aw a
+ons E-
+gl P
+(P
+al F
+ald) a5 (0G) P dab |
+9999 - E
+Y - E
+cbse
+
+[19.81s frame 06-0019.81s.jpg]
+3
+Target
+|
+
+[23.12s frame 07-0023.12s.jpg]
+Sad yi
+Target
+|
+|
+|
+StopLoss

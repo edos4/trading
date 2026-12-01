@@ -1,0 +1,66 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:19:57.643021+00:00",
+  "language": "en",
+  "language_probability": 0.9943811297416687,
+  "duration": 23.754,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.72,
+      "text": "With this secret indicator, you can make huge profits every day.",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.209
+    },
+    {
+      "start": 3.72,
+      "end": 7.68,
+      "text": "First build a trading view and open the indicators tab, search for market structure break and",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.209
+    },
+    {
+      "start": 7.68,
+      "end": 9.44,
+      "text": "click on this one right here.",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.209
+    },
+    {
+      "start": 9.44,
+      "end": 14.12,
+      "text": "Then you have to go to the setting and change this option here to 0.273.",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.209
+    },
+    {
+      "start": 14.12,
+      "end": 16.12,
+      "text": "Also check the show zigzag box.",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.209
+    },
+    {
+      "start": 16.12,
+      "end": 17.96,
+      "text": "The strategy here is really easy.",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.209
+    },
+    {
+      "start": 17.96,
+      "end": 20.7,
+      "text": "When the price is above the green area, this is buy signal.",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.209
+    },
+    {
+      "start": 20.7,
+      "end": 23.44,
+      "text": "When the price is below the red area, you should be selling or shorting.",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.209
+    }
+  ]
+}

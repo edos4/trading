@@ -1,0 +1,481 @@
+{
+  "method": "RapidOCR; sampled frames; confidence >= 0.70",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Liquidity Sweep",
+          "confidence": 0.9996
+        },
+        {
+          "text": "VS.",
+          "confidence": 0.9884
+        },
+        {
+          "text": "Real Breakout:",
+          "confidence": 1.0
+        },
+        {
+          "text": "How to Tell the Difference ?",
+          "confidence": 0.9934
+        }
+      ]
+    },
+    {
+      "seconds": 2.09,
+      "frame": "01-0002.09s.jpg",
+      "lines": [
+        {
+          "text": "The Trap",
+          "confidence": 0.9399
+        },
+        {
+          "text": "What most traders see as a breakout",
+          "confidence": 0.9997
+        },
+        {
+          "text": "is often just a liquidity sweep.",
+          "confidence": 0.9978
+        },
+        {
+          "text": "Liquidity Sweep",
+          "confidence": 0.9973
+        },
+        {
+          "text": "Buy-side Liquidity",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Most traders",
+          "confidence": 1.0
+        },
+        {
+          "text": "see this and enter",
+          "confidence": 1.0
+        },
+        {
+          "text": "Previous High",
+          "confidence": 1.0
+        },
+        {
+          "text": "here",
+          "confidence": 1.0
+        }
+      ]
+    },
+    {
+      "seconds": 4.18,
+      "frame": "02-0004.18s.jpg",
+      "lines": [
+        {
+          "text": "Most traders see",
+          "confidence": 0.9995
+        },
+        {
+          "text": "the breakout.",
+          "confidence": 0.9658
+        },
+        {
+          "text": "But what if it's just a liquidity sweep?",
+          "confidence": 0.9988
+        },
+        {
+          "text": "Liquidity Sweep",
+          "confidence": 0.9746
+        },
+        {
+          "text": "Buy-side Liquidity",
+          "confidence": 0.9981
+        },
+        {
+          "text": "Most traders",
+          "confidence": 1.0
+        },
+        {
+          "text": "see this and enter",
+          "confidence": 0.9997
+        },
+        {
+          "text": "Previous High",
+          "confidence": 1.0
+        },
+        {
+          "text": "here",
+          "confidence": 1.0
+        }
+      ]
+    },
+    {
+      "seconds": 6.26,
+      "frame": "03-0006.26s.jpg",
+      "lines": [
+        {
+          "text": "So how do you",
+          "confidence": 0.9855
+        },
+        {
+          "text": "tell them apart?",
+          "confidence": 0.9982
+        },
+        {
+          "text": "Don't just look at the break.",
+          "confidence": 0.9994
+        },
+        {
+          "text": "Look at what price does after the break.",
+          "confidence": 0.9848
+        },
+        {
+          "text": "LIQUIDITY SWEEP",
+          "confidence": 0.9948
+        },
+        {
+          "text": "REAL BREAKOUT",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Buy-side Liquidity",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Previous High–",
+          "confidence": 0.9775
+        },
+        {
+          "text": "Retest",
+          "confidence": 1.0
+        },
+        {
+          "text": "Breaks the level",
+          "confidence": 1.0
+        },
+        {
+          "text": "Breaks the level",
+          "confidence": 1.0
+        },
+        {
+          "text": "↓",
+          "confidence": 0.9951
+        },
+        {
+          "text": "Holds above/below",
+          "confidence": 1.0
+        },
+        {
+          "text": "Rejects",
+          "confidence": 1.0
+        },
+        {
+          "text": "↑",
+          "confidence": 0.9998
+        },
+        {
+          "text": "Retests or consolidates",
+          "confidence": 1.0
+        },
+        {
+          "text": "Returns below the level",
+          "confidence": 0.9816
+        },
+        {
+          "text": "Continues in the same direction",
+          "confidence": 0.9994
+        },
+        {
+          "text": "FALSE BREAKOUT",
+          "confidence": 0.9986
+        },
+        {
+          "text": "VALID BREAKOUT",
+          "confidence": 0.9997
+        }
+      ]
+    },
+    {
+      "seconds": 8.35,
+      "frame": "04-0008.35s.jpg",
+      "lines": [
+        {
+          "text": "So how do you",
+          "confidence": 0.9496
+        },
+        {
+          "text": "tell them apart?",
+          "confidence": 0.9986
+        },
+        {
+          "text": "Don't just look at the break.",
+          "confidence": 0.9994
+        },
+        {
+          "text": "Look at what price does after the break.",
+          "confidence": 0.9854
+        },
+        {
+          "text": "LIQUIDITY SWEEP",
+          "confidence": 0.9941
+        },
+        {
+          "text": "REAL BREAKOUT",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Buy-side Liquidity",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Previous High–",
+          "confidence": 0.9717
+        },
+        {
+          "text": "Retest",
+          "confidence": 1.0
+        },
+        {
+          "text": "Breaks the level",
+          "confidence": 1.0
+        },
+        {
+          "text": "Breaks the level",
+          "confidence": 0.9998
+        },
+        {
+          "text": "↓",
+          "confidence": 0.994
+        },
+        {
+          "text": "Holds above/below",
+          "confidence": 1.0
+        },
+        {
+          "text": "Rejects",
+          "confidence": 1.0
+        },
+        {
+          "text": "↑",
+          "confidence": 0.9993
+        },
+        {
+          "text": "Retests or consolidates",
+          "confidence": 1.0
+        },
+        {
+          "text": "Returns below the level",
+          "confidence": 0.9851
+        },
+        {
+          "text": "Continues in the same direction",
+          "confidence": 0.9998
+        },
+        {
+          "text": "FALSE BREAKOUT",
+          "confidence": 0.998
+        },
+        {
+          "text": "VALID BREAKOUT",
+          "confidence": 0.9997
+        }
+      ]
+    },
+    {
+      "seconds": 10.44,
+      "frame": "05-0010.44s.jpg",
+      "lines": [
+        {
+          "text": "Aep",
+          "confidence": 0.8085
+        },
+        {
+          "text": "takes liquidity,",
+          "confidence": 0.9801
+        },
+        {
+          "text": "then fails to hold.",
+          "confidence": 0.9948
+        },
+        {
+          "text": "It looks like a breakout, but it's a trap.",
+          "confidence": 0.9875
+        },
+        {
+          "text": "1. Sweeps liquidity",
+          "confidence": 0.9977
+        },
+        {
+          "text": "Buy-side Liquidity",
+          "confidence": 0.9999
+        },
+        {
+          "text": "2. Traps breakout",
+          "confidence": 0.9987
+        },
+        {
+          "text": "entries",
+          "confidence": 1.0
+        },
+        {
+          "text": "Previous High_",
+          "confidence": 0.9914
+        },
+        {
+          "text": "3. Fails to hold",
+          "confidence": 0.9965
+        },
+        {
+          "text": "the level",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Key takeaway:",
+          "confidence": 1.0
+        },
+        {
+          "text": "A sweep breaks the level,",
+          "confidence": 0.9919
+        },
+        {
+          "text": "but quickly returns back inside.",
+          "confidence": 0.9999
+        }
+      ]
+    },
+    {
+      "seconds": 12.53,
+      "frame": "06-0012.53s.jpg",
+      "lines": [
+        {
+          "text": "A Real Breakout",
+          "confidence": 0.9992
+        },
+        {
+          "text": "doesn't just break.",
+          "confidence": 0.9975
+        },
+        {
+          "text": "It shows acceptance.",
+          "confidence": 0.9998
+        },
+        {
+          "text": "4. Continues",
+          "confidence": 0.9994
+        },
+        {
+          "text": "in the same direction",
+          "confidence": 0.9978
+        },
+        {
+          "text": "2. Holds above",
+          "confidence": 0.9921
+        },
+        {
+          "text": "1. Breaks the level",
+          "confidence": 0.9996
+        },
+        {
+          "text": "Previous High",
+          "confidence": 1.0
+        },
+        {
+          "text": "3. Retests / consolidates",
+          "confidence": 0.9977
+        },
+        {
+          "text": "Key takeaway:",
+          "confidence": 0.9998
+        },
+        {
+          "text": "A real breakout breaks the level,",
+          "confidence": 0.9878
+        },
+        {
+          "text": "holds above it, and continues.",
+          "confidence": 0.9897
+        }
+      ]
+    },
+    {
+      "seconds": 14.62,
+      "frame": "07-0014.62s.jpg",
+      "lines": [
+        {
+          "text": "Same start,",
+          "confidence": 0.9999
+        },
+        {
+          "text": "different outcome.",
+          "confidence": 0.9841
+        },
+        {
+          "text": "Both break the level, but what happens next is different.",
+          "confidence": 0.9942
+        },
+        {
+          "text": "LIQUIDITY SWEEP",
+          "confidence": 0.9983
+        },
+        {
+          "text": "REAL BREAKOUT",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Sweeps liquidity",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Buy-side Liquidity",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Breaks the level",
+          "confidence": 0.9813
+        },
+        {
+          "text": "Previous",
+          "confidence": 1.0
+        },
+        {
+          "text": "High",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Retest of",
+          "confidence": 0.9999
+        },
+        {
+          "text": "broken zone",
+          "confidence": 1.0
+        },
+        {
+          "text": "Key takeaway:",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Key takeaway:",
+          "confidence": 0.9998
+        },
+        {
+          "text": "Breaks the level, rejects,",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Breaks the level, holds above,",
+          "confidence": 1.0
+        },
+        {
+          "text": "and returns back inside.",
+          "confidence": 1.0
+        },
+        {
+          "text": "retests the zone, and continues",
+          "confidence": 0.9997
+        },
+        {
+          "text": "in the same direction.",
+          "confidence": 0.9999
+        }
+      ]
+    }
+  ]
+}

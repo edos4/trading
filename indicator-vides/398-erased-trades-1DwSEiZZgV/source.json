@@ -1,0 +1,24 @@
+{
+  "index": 398,
+  "creator": "Erased Trades",
+  "url": "https://www.facebook.com/share/r/1DwSEiZZgV/",
+  "group": "9:16 AM (17)",
+  "directory": "398-erased-trades-1DwSEiZZgV",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:18:54.981864+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 455389,
+    "sha256": "45ddb1bfb8d5993d63e78986e072d052e5fbdddaf565999d1298d01122ac00d5",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:18:59.894812+00:00"
+  },
+  "title": "the trading pattern everyone gets wrong",
+  "video_id": "2140444833576131",
+  "duration": 26.121,
+  "resolved_url": "https://m.facebook.com/watch/?v=2140444833576131&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.343632+00:00",
+  "review_method": "manual synthesis of the complete saved transcript and caption with inspection of original chart frames; OCR checked against the images where material"
+}

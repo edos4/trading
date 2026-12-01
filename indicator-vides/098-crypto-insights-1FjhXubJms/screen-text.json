@@ -1,0 +1,101 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "THE CLEANEST ENTRY",
+          "confidence": 0.9328
+        }
+      ]
+    },
+    {
+      "seconds": 3.17,
+      "frame": "01-0003.17s.jpg",
+      "lines": [
+        {
+          "text": "THE CLEANEST ENTRY",
+          "confidence": 0.9336
+        }
+      ]
+    },
+    {
+      "seconds": 6.35,
+      "frame": "02-0006.35s.jpg",
+      "lines": [
+        {
+          "text": "THE CLEANEST ENTRY",
+          "confidence": 0.9341
+        }
+      ]
+    },
+    {
+      "seconds": 9.52,
+      "frame": "03-0009.52s.jpg",
+      "lines": [
+        {
+          "text": "THE CLEANEST ENTRY",
+          "confidence": 0.9328
+        }
+      ]
+    },
+    {
+      "seconds": 12.7,
+      "frame": "04-0012.70s.jpg",
+      "lines": [
+        {
+          "text": "THE CLEANEST ENTRY",
+          "confidence": 0.9346
+        },
+        {
+          "text": "|",
+          "confidence": 0.9342
+        }
+      ]
+    },
+    {
+      "seconds": 15.87,
+      "frame": "05-0015.87s.jpg",
+      "lines": [
+        {
+          "text": "THE CLEANEST ENTRY",
+          "confidence": 0.9344
+        },
+        {
+          "text": "|",
+          "confidence": 0.9091
+        }
+      ]
+    },
+    {
+      "seconds": 19.04,
+      "frame": "06-0019.04s.jpg",
+      "lines": [
+        {
+          "text": "THE CLEANEST ENTRY",
+          "confidence": 0.9352
+        },
+        {
+          "text": "|",
+          "confidence": 0.9204
+        }
+      ]
+    },
+    {
+      "seconds": 22.22,
+      "frame": "07-0022.22s.jpg",
+      "lines": [
+        {
+          "text": "THE CLEANEST ENTRY",
+          "confidence": 0.9335
+        },
+        {
+          "text": "|",
+          "confidence": 0.9604
+        }
+      ]
+    }
+  ]
+}

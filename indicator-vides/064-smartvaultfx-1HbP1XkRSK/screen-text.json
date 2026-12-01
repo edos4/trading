@@ -1,0 +1,128 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "TEST YOUR EYE 45",
+          "confidence": 0.9019
+        },
+        {
+          "text": "Hy",
+          "confidence": 0.6402
+        }
+      ]
+    },
+    {
+      "seconds": 5.84,
+      "frame": "01-0005.84s.jpg",
+      "lines": [
+        {
+          "text": "RETEST ?",
+          "confidence": 0.9269
+        },
+        {
+          "text": "IT LOOKS CLEAN",
+          "confidence": 0.9614
+        },
+        {
+          "text": "IT LOOKS TEXTBOOK",
+          "confidence": 0.9631
+        }
+      ]
+    },
+    {
+      "seconds": 11.67,
+      "frame": "02-0011.67s.jpg",
+      "lines": [
+        {
+          "text": "hy",
+          "confidence": 0.7154
+        },
+        {
+          "text": "VIOLATE",
+          "confidence": 0.9686
+        }
+      ]
+    },
+    {
+      "seconds": 17.51,
+      "frame": "03-0017.51s.jpg",
+      "lines": [
+        {
+          "text": "BOUNCE",
+          "confidence": 0.9675
+        }
+      ]
+    },
+    {
+      "seconds": 23.34,
+      "frame": "04-0023.34s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.8859
+        },
+        {
+          "text": "I |",
+          "confidence": 0.7016
+        },
+        {
+          "text": "QUESTION?",
+          "confidence": 0.9634
+        },
+        {
+          "text": "WHERE IS THE HL",
+          "confidence": 0.9598
+        }
+      ]
+    },
+    {
+      "seconds": 29.18,
+      "frame": "05-0029.18s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 35.01,
+      "frame": "06-0035.01s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 40.85,
+      "frame": "07-0040.85s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 46.68,
+      "frame": "08-0046.68s.jpg",
+      "lines": [
+        {
+          "text": "7",
+          "confidence": 0.5978
+        },
+        {
+          "text": "hy,",
+          "confidence": 0.7032
+        },
+        {
+          "text": "INVALID RETEST",
+          "confidence": 0.9658
+        },
+        {
+          "text": "THAT'S WHY YOU",
+          "confidence": 0.965
+        },
+        {
+          "text": "DON'T WANT FOR A RETEST",
+          "confidence": 0.9569
+        },
+        {
+          "text": "EVEN IF IT LOOKS GOOD",
+          "confidence": 0.9625
+        }
+      ]
+    }
+  ]
+}

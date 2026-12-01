@@ -1,0 +1,285 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "AMD ENTRY MODEL",
+          "confidence": 0.9595
+        },
+        {
+          "text": "THE MODEL",
+          "confidence": 0.9671
+        },
+        {
+          "text": "—",
+          "confidence": 0.6227
+        },
+        {
+          "text": "1 ACCUM.",
+          "confidence": 0.9568
+        },
+        {
+          "text": "2 MANIP.",
+          "confidence": 0.9022
+        },
+        {
+          "text": "3 POC",
+          "confidence": 0.9499
+        },
+        {
+          "text": "XAUUSD-10m 1 Oct real example",
+          "confidence": 0.8681
+        },
+        {
+          "text": "ul il",
+          "confidence": 0.6591
+        }
+      ]
+    },
+    {
+      "seconds": 2.49,
+      "frame": "01-0002.49s.jpg",
+      "lines": [
+        {
+          "text": "AMD ENTRY MODEL",
+          "confidence": 0.9607
+        },
+        {
+          "text": "THE MODEL",
+          "confidence": 0.9671
+        },
+        {
+          "text": "1 ACCUM. | 2 MANIP.",
+          "confidence": 0.8419
+        },
+        {
+          "text": "3 POC",
+          "confidence": 0.9499
+        },
+        {
+          "text": "XAUUSD-10m 1 Oct 2026-one real example",
+          "confidence": 0.8591
+        },
+        {
+          "text": "|",
+          "confidence": 0.8919
+        },
+        {
+          "text": "|",
+          "confidence": 0.9459
+        },
+        {
+          "text": "+",
+          "confidence": 0.7967
+        }
+      ]
+    },
+    {
+      "seconds": 4.99,
+      "frame": "02-0004.99s.jpg",
+      "lines": [
+        {
+          "text": "AMD ENTRY MODEL",
+          "confidence": 0.9618
+        },
+        {
+          "text": "THE MODEL",
+          "confidence": 0.9665
+        },
+        {
+          "text": "2 MANIP.",
+          "confidence": 0.9046
+        },
+        {
+          "text": "3 POC",
+          "confidence": 0.9491
+        },
+        {
+          "text": "XAUUSD-10m 1 Oct 2026",
+          "confidence": 0.9096
+        },
+        {
+          "text": "mpl",
+          "confidence": 0.9596
+        },
+        {
+          "text": "|",
+          "confidence": 0.9007
+        },
+        {
+          "text": "| 4",
+          "confidence": 0.8359
+        },
+        {
+          "text": "4148.292",
+          "confidence": 0.745
+        },
+        {
+          "text": "janipulation",
+          "confidence": 0.5934
+        }
+      ]
+    },
+    {
+      "seconds": 7.48,
+      "frame": "03-0007.48s.jpg",
+      "lines": [
+        {
+          "text": "AMD ENTRY MODEL",
+          "confidence": 0.9618
+        },
+        {
+          "text": "THE MODEL",
+          "confidence": 0.9665
+        },
+        {
+          "text": "3 POC",
+          "confidence": 0.9491
+        },
+        {
+          "text": "2 MANIP.",
+          "confidence": 0.8163
+        },
+        {
+          "text": "1 Oct 2026-one real example",
+          "confidence": 0.92
+        },
+        {
+          "text": "4148.292",
+          "confidence": 0.745
+        }
+      ]
+    },
+    {
+      "seconds": 9.97,
+      "frame": "04-0009.97s.jpg",
+      "lines": [
+        {
+          "text": "AMD ENTRY MODEL",
+          "confidence": 0.9571
+        },
+        {
+          "text": "THE MODEL",
+          "confidence": 0.9662
+        },
+        {
+          "text": "1 Oct 2026-one real example",
+          "confidence": 0.9044
+        },
+        {
+          "text": "4,155.180",
+          "confidence": 0.7352
+        }
+      ]
+    },
+    {
+      "seconds": 12.46,
+      "frame": "05-0012.46s.jpg",
+      "lines": [
+        {
+          "text": "AMD ENTRY MODEL",
+          "confidence": 0.9593
+        },
+        {
+          "text": "THE MODEL",
+          "confidence": 0.9662
+        },
+        {
+          "text": "=",
+          "confidence": 0.948
+        },
+        {
+          "text": "XAUUSD-10m_ 1 Oct 2026-one real example",
+          "confidence": 0.8426
+        },
+        {
+          "text": "4,180.716",
+          "confidence": 0.7373
+        },
+        {
+          "text": "jal",
+          "confidence": 0.6548
+        },
+        {
+          "text": "| Al",
+          "confidence": 0.6163
+        },
+        {
+          "text": "Ail",
+          "confidence": 0.7366
+        },
+        {
+          "text": "if",
+          "confidence": 0.6335
+        }
+      ]
+    },
+    {
+      "seconds": 14.96,
+      "frame": "06-0014.96s.jpg",
+      "lines": [
+        {
+          "text": "AMD ENTRY MODEL",
+          "confidence": 0.9571
+        },
+        {
+          "text": "THE MODEL",
+          "confidence": 0.9662
+        },
+        {
+          "text": "XAUUSD-10m_ 1 Oct 2026-one real example",
+          "confidence": 0.845
+        },
+        {
+          "text": "I",
+          "confidence": 0.643
+        },
+        {
+          "text": "|",
+          "confidence": 0.9491
+        },
+        {
+          "text": "| 4,180.850",
+          "confidence": 0.9068
+        },
+        {
+          "text": "y",
+          "confidence": 0.5838
+        }
+      ]
+    },
+    {
+      "seconds": 17.45,
+      "frame": "07-0017.45s.jpg",
+      "lines": [
+        {
+          "text": "AMD ENTRY MODEL",
+          "confidence": 0.9563
+        },
+        {
+          "text": "THE MODEL",
+          "confidence": 0.9662
+        },
+        {
+          "text": "1 ACCUM.",
+          "confidence": 0.9506
+        },
+        {
+          "text": "2 MANIP.",
+          "confidence": 0.899
+        },
+        {
+          "text": "3 POC",
+          "confidence": 0.9454
+        },
+        {
+          "text": "1 Oct 2026-one real example",
+          "confidence": 0.9062
+        }
+      ]
+    }
+  ]
+}

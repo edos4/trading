@@ -1,0 +1,94 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:31:13.005018+00:00",
+  "language": "en",
+  "language_probability": 0.9980772733688354,
+  "duration": 74.466375,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.56,
+      "text": "Alright so this morning on gold pre-market analysis was unless we can get over these",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 4.56,
+      "end": 8.0,
+      "text": "areas then we'd be heading down. If we get over these areas I'm looking for",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 8.56,
+      "end": 12.08,
+      "text": "buy side liquidity to be swept above previous day high.",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 12.88,
+      "end": 17.84,
+      "text": "Price is now pulled back down into this level after originally reacting off it which",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 17.84,
+      "end": 22.32,
+      "text": "is very likely to be that we want to liquidate these lows now and come lower.",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 22.32,
+      "end": 25.6,
+      "text": "So just looking for a entry for continuations on that.",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 25.6,
+      "end": 34.24,
+      "text": "got a nice PLI sitting up here. Alright Cole, so we have held that supply now, so that to me signals",
+      "avg_logprob": -0.228,
+      "no_speech_prob": 0.073
+    },
+    {
+      "start": 34.24,
+      "end": 40.4,
+      "text": "that we're going to push straight through this demand. So now I'll be looking for an entry to",
+      "avg_logprob": -0.228,
+      "no_speech_prob": 0.073
+    },
+    {
+      "start": 40.4,
+      "end": 47.44,
+      "text": "continue shorts through this lower level. Alright Cole, price is heading back up to",
+      "avg_logprob": -0.228,
+      "no_speech_prob": 0.073
+    },
+    {
+      "start": 47.44,
+      "end": 55.28,
+      "text": "Tegerson, so we'll grab an entry off here. It's also above PLC. And now the idea is this",
+      "avg_logprob": -0.228,
+      "no_speech_prob": 0.073
+    },
+    {
+      "start": 55.28,
+      "end": 62.92,
+      "text": "should act as internal liquidity, pop up into here and then take out everyone that is currently",
+      "avg_logprob": -0.314,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 62.92,
+      "end": 64.36,
+      "text": "longing off this level.",
+      "avg_logprob": -0.314,
+      "no_speech_prob": 0.01
+    }
+  ]
+}

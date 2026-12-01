@@ -1,0 +1,73 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:20:48.898039+00:00",
+  "language": "en",
+  "language_probability": 0.9969546794891357,
+  "duration": 24.751,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "3 videos that will make you disgustingly good at day trading",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.032
+    },
+    {
+      "start": 3.0,
+      "end": 5.0,
+      "text": "Fabio Valentini's order flow guide",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.032
+    },
+    {
+      "start": 5.0,
+      "end": 8.0,
+      "text": "This will teach you how to see where the market's moving before everyone else knows",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.032
+    },
+    {
+      "start": 8.0,
+      "end": 10.0,
+      "text": "Axia Futures order flow trading special",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.032
+    },
+    {
+      "start": 10.0,
+      "end": 14.0,
+      "text": "You'll learn how to bottom and top tick the markets with perfect entry timing",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.032
+    },
+    {
+      "start": 14.0,
+      "end": 16.0,
+      "text": "Bookmaps layering and absorption video",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.032
+    },
+    {
+      "start": 16.0,
+      "end": 19.0,
+      "text": "This will show you how to spot hidden liquidity absorbing huge orders",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.032
+    },
+    {
+      "start": 19.0,
+      "end": 23.0,
+      "text": "So you can recognize potential reversals while everyone's still chasing the move",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.032
+    },
+    {
+      "start": 23.0,
+      "end": 25.0,
+      "text": "Hit that follow button for more",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.032
+    }
+  ]
+}

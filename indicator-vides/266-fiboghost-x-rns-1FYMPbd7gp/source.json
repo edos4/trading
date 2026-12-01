@@ -1,0 +1,24 @@
+{
+  "index": 266,
+  "creator": "FiboGhost X RNS",
+  "url": "https://www.facebook.com/share/v/1FYMPbd7gp/",
+  "group": "9:08 AM (19)",
+  "directory": "266-fiboghost-x-rns-1FYMPbd7gp",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:13:54.313347+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 9741211,
+    "sha256": "31972c9956e50250a7b63d066e32612c078f07fa3da3757d88eeb3fd2adbd6dd",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:14:00.913582+00:00"
+  },
+  "title": "4.1K views · 32 reactions | The BEST Volume Profile Trading Guide You'll EVER FIND #forextrading #ema #tradingstrategy #viral #fyppppppppppppppppppppppp | FiboGhost X RNS",
+  "video_id": "1076770011630450",
+  "duration": 484.507,
+  "resolved_url": "https://m.facebook.com/watch/?v=1076770011630450&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.307474+00:00",
+  "review_method": "manual synthesis of complete machine transcript, caption and original chart evidence"
+}

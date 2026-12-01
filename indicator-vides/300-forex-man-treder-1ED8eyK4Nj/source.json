@@ -1,0 +1,24 @@
+{
+  "index": 300,
+  "creator": "Forex Man Treder",
+  "url": "https://www.facebook.com/share/r/1ED8eyK4Nj/",
+  "group": "9:10 AM (18)",
+  "directory": "300-forex-man-treder-1ED8eyK4Nj",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:15:41.483856+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 744739,
+    "sha256": "f1d32ccb9275c886f24ec523da5052b90dd29393a2077a6b8382d738af8a6e0d",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:15:46.298580+00:00"
+  },
+  "title": "Mastering XAUUSD",
+  "video_id": "952882507315398",
+  "duration": 10.018,
+  "resolved_url": "https://m.facebook.com/watch/?v=952882507315398&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.316551+00:00",
+  "review_method": "manual synthesis of full short transcript, caption and original chart evidence"
+}

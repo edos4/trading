@@ -1,0 +1,1297 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "NEW Accurate TradingView",
+          "confidence": 0.9332
+        },
+        {
+          "text": "Indicator That Predicts When",
+          "confidence": 0.964
+        },
+        {
+          "text": "To BUY & SELL",
+          "confidence": 0.9472
+        },
+        {
+          "text": "1",
+          "confidence": 0.6732
+        }
+      ]
+    },
+    {
+      "seconds": 8.3,
+      "frame": "01-0008.30s.jpg",
+      "lines": [
+        {
+          "text": "NEW Accurate TradingView",
+          "confidence": 0.9343
+        },
+        {
+          "text": "Indicator That Predicts When",
+          "confidence": 0.9622
+        },
+        {
+          "text": "To BUY & SELL",
+          "confidence": 0.9467
+        },
+        {
+          "text": "if",
+          "confidence": 0.7243
+        },
+        {
+          "text": "per",
+          "confidence": 0.5878
+        },
+        {
+          "text": "|",
+          "confidence": 0.8754
+        }
+      ]
+    },
+    {
+      "seconds": 16.61,
+      "frame": "02-0016.61s.jpg",
+      "lines": [
+        {
+          "text": "NEW Accurate TradingView",
+          "confidence": 0.9332
+        },
+        {
+          "text": "Indicator That Predicts When",
+          "confidence": 0.965
+        },
+        {
+          "text": "To BUY & SELL",
+          "confidence": 0.9473
+        },
+        {
+          "text": "I",
+          "confidence": 0.6477
+        },
+        {
+          "text": "Momentum",
+          "confidence": 0.9629
+        }
+      ]
+    },
+    {
+      "seconds": 24.91,
+      "frame": "03-0024.91s.jpg",
+      "lines": [
+        {
+          "text": "NEW Accurate TradingView",
+          "confidence": 0.9291
+        },
+        {
+          "text": "Indicator That Predicts When",
+          "confidence": 0.9638
+        },
+        {
+          "text": "To BUY & SELL",
+          "confidence": 0.9463
+        },
+        {
+          "text": "@",
+          "confidence": 0.6959
+        }
+      ]
+    },
+    {
+      "seconds": 33.22,
+      "frame": "04-0033.22s.jpg",
+      "lines": [
+        {
+          "text": "NEW Accurate TradingView",
+          "confidence": 0.9354
+        },
+        {
+          "text": "Indicator That Predicts When",
+          "confidence": 0.9632
+        },
+        {
+          "text": "To BUY & SELL",
+          "confidence": 0.9456
+        },
+        {
+          "text": "Q GBPJPY",
+          "confidence": 0.8595
+        },
+        {
+          "text": "@ Stocks",
+          "confidence": 0.9217
+        },
+        {
+          "text": "Funds",
+          "confidence": 0.9675
+        },
+        {
+          "text": "Futures",
+          "confidence": 0.9661
+        },
+        {
+          "text": "Forex",
+          "confidence": 0.9432
+        },
+        {
+          "text": "Crypto",
+          "confidence": 0.9666
+        },
+        {
+          "text": "BRITISH POUND STERLING / JAPANES",
+          "confidence": 0.9346
+        },
+        {
+          "text": "a",
+          "confidence": 0.7254
+        },
+        {
+          "text": "BRITISH POUND/JAPANESE YEN",
+          "confidence": 0.9212
+        },
+        {
+          "text": "BRITISH POUND / JAPANESE YEN",
+          "confidence": 0.9469
+        },
+        {
+          "text": "VEN",
+          "confidence": 0.8012
+        }
+      ]
+    },
+    {
+      "seconds": 41.52,
+      "frame": "05-0041.52s.jpg",
+      "lines": [
+        {
+          "text": "NEW Accurate TradingView",
+          "confidence": 0.9341
+        },
+        {
+          "text": "Indicator That Predicts When",
+          "confidence": 0.9635
+        },
+        {
+          "text": "To BUY & SELL",
+          "confidence": 0.9463
+        },
+        {
+          "text": "m",
+          "confidence": 0.7938
+        },
+        {
+          "text": "i",
+          "confidence": 0.9056
+        },
+        {
+          "text": "i",
+          "confidence": 0.8632
+        },
+        {
+          "text": "|",
+          "confidence": 0.955
+        }
+      ]
+    },
+    {
+      "seconds": 49.83,
+      "frame": "06-0049.83s.jpg",
+      "lines": [
+        {
+          "text": "NEW Accurate TradingView",
+          "confidence": 0.9333
+        },
+        {
+          "text": "Indicator That Predicts When",
+          "confidence": 0.9657
+        },
+        {
+          "text": "To BUY & SELL",
+          "confidence": 0.9455
+        },
+        {
+          "text": "Momentum Up",
+          "confidence": 0.9682
+        }
+      ]
+    },
+    {
+      "seconds": 58.13,
+      "frame": "07-0058.13s.jpg",
+      "lines": [
+        {
+          "text": "NEW Accurate TradingView",
+          "confidence": 0.9347
+        },
+        {
+          "text": "Indicator That Predicts When",
+          "confidence": 0.9623
+        },
+        {
+          "text": "To BUY & SELL",
+          "confidence": 0.9457
+        },
+        {
+          "text": "tt",
+          "confidence": 0.5805
+        }
+      ]
+    },
+    {
+      "seconds": 66.43,
+      "frame": "08-0066.43s.jpg",
+      "lines": [
+        {
+          "text": "NEW Accurate TradingView",
+          "confidence": 0.9325
+        },
+        {
+          "text": "Indicator That Predicts When",
+          "confidence": 0.9633
+        },
+        {
+          "text": "To BUY & SELL",
+          "confidence": 0.9482
+        },
+        {
+          "text": "1",
+          "confidence": 0.559
+        },
+        {
+          "text": "}",
+          "confidence": 0.5874
+        }
+      ]
+    },
+    {
+      "seconds": 74.74,
+      "frame": "09-0074.74s.jpg",
+      "lines": [
+        {
+          "text": "NEW Accurate TradingView",
+          "confidence": 0.9332
+        },
+        {
+          "text": "Indicator That Predicts When",
+          "confidence": 0.9621
+        },
+        {
+          "text": "To BUY & SELL",
+          "confidence": 0.9465
+        },
+        {
+          "text": "4",
+          "confidence": 0.6092
+        }
+      ]
+    },
+    {
+      "seconds": 83.04,
+      "frame": "10-0083.04s.jpg",
+      "lines": [
+        {
+          "text": "NEW Accurate TradingView",
+          "confidence": 0.9332
+        },
+        {
+          "text": "Indicator That Predicts When",
+          "confidence": 0.9631
+        },
+        {
+          "text": "To BUY & SELL",
+          "confidence": 0.9462
+        },
+        {
+          "text": "Hh",
+          "confidence": 0.6528
+        },
+        {
+          "text": "Whi",
+          "confidence": 0.6993
+        }
+      ]
+    },
+    {
+      "seconds": 91.35,
+      "frame": "11-0091.35s.jpg",
+      "lines": [
+        {
+          "text": "NEW Accurate TradingView",
+          "confidence": 0.9371
+        },
+        {
+          "text": "Indicator That Predicts When",
+          "confidence": 0.9634
+        },
+        {
+          "text": "To BUY & SELL",
+          "confidence": 0.946
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6686
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6692
+        },
+        {
+          "text": "WITHOU",
+          "confidence": 0.9208
+        },
+        {
+          "text": "Trading carries:",
+          "confidence": 0.7231
+        },
+        {
+          "text": "strategy can guarantee",
+          "confidence": 0.864
+        }
+      ]
+    },
+    {
+      "seconds": 99.65,
+      "frame": "12-0099.65s.jpg",
+      "lines": [
+        {
+          "text": "NEW Accurate TradingView",
+          "confidence": 0.9336
+        },
+        {
+          "text": "Indicator That Predicts When",
+          "confidence": 0.9618
+        },
+        {
+          "text": "To BUY & SELL",
+          "confidence": 0.9474
+        },
+        {
+          "text": "i \\",
+          "confidence": 0.7084
+        },
+        {
+          "text": "I",
+          "confidence": 0.5752
+        },
+        {
+          "text": "‘|",
+          "confidence": 0.5533
+        }
+      ]
+    },
+    {
+      "seconds": 107.96,
+      "frame": "13-0107.96s.jpg",
+      "lines": [
+        {
+          "text": "NEW Accurate TradingView",
+          "confidence": 0.9353
+        },
+        {
+          "text": "Indicator That Predicts When",
+          "confidence": 0.9649
+        },
+        {
+          "text": "To BUY & SELL",
+          "confidence": 0.9454
+        },
+        {
+          "text": "ls",
+          "confidence": 0.5611
+        },
+        {
+          "text": "Step Channel|!",
+          "confidence": 0.8573
+        },
+        {
+          "text": "i",
+          "confidence": 0.7567
+        },
+        {
+          "text": "Inputs Style",
+          "confidence": 0.7212
+        },
+        {
+          "text": "Length",
+          "confidence": 0.958
+        },
+        {
+          "text": "10",
+          "confidence": 0.9684
+        },
+        {
+          "text": "i",
+          "confidence": 0.5939
+        },
+        {
+          "text": "|",
+          "confidence": 0.9228
+        },
+        {
+          "text": "Multiplier",
+          "confidence": 0.9633
+        },
+        {
+          "text": "0.6",
+          "confidence": 0.9561
+        },
+        {
+          "text": "nt",
+          "confidence": 0.6333
+        },
+        {
+          "text": "MOMENTUM COLORS",
+          "confidence": 0.9689
+        },
+        {
+          "text": "—=",
+          "confidence": 0.5767
+        }
+      ]
+    },
+    {
+      "seconds": 116.26,
+      "frame": "14-0116.26s.jpg",
+      "lines": [
+        {
+          "text": "NEW Accurate TradingView",
+          "confidence": 0.9375
+        },
+        {
+          "text": "Indicator That Predicts When",
+          "confidence": 0.9627
+        },
+        {
+          "text": "To BUY & SELL",
+          "confidence": 0.9459
+        },
+        {
+          "text": "Step Channel Momen",
+          "confidence": 0.9374
+        },
+        {
+          "text": "Inputs Style Visibility",
+          "confidence": 0.8355
+        },
+        {
+          "text": "i",
+          "confidence": 0.6586
+        },
+        {
+          "text": "Length",
+          "confidence": 0.9662
+        },
+        {
+          "text": "Multiplier",
+          "confidence": 0.9176
+        },
+        {
+          "text": "0.6",
+          "confidence": 0.9606
+        },
+        {
+          "text": "id",
+          "confidence": 0.6029
+        },
+        {
+          "text": "| |",
+          "confidence": 0.8217
+        },
+        {
+          "text": "MOMENTUM COLORS",
+          "confidence": 0.8834
+        },
+        {
+          "text": "= ==",
+          "confidence": 0.7933
+        }
+      ]
+    },
+    {
+      "seconds": 124.56,
+      "frame": "15-0124.56s.jpg",
+      "lines": [
+        {
+          "text": "NEW Accurate TradingView",
+          "confidence": 0.9363
+        },
+        {
+          "text": "Indicator That Predicts When",
+          "confidence": 0.9629
+        },
+        {
+          "text": "To BUY & SELL",
+          "confidence": 0.9459
+        },
+        {
+          "text": "MOMENTUM COLORS",
+          "confidence": 0.9106
+        },
+        {
+          "text": "i",
+          "confidence": 0.7195
+        },
+        {
+          "text": "|",
+          "confidence": 0.9413
+        }
+      ]
+    },
+    {
+      "seconds": 132.87,
+      "frame": "16-0132.87s.jpg",
+      "lines": [
+        {
+          "text": "NEW Accurate TradingView",
+          "confidence": 0.934
+        },
+        {
+          "text": "Indicator That Predicts When",
+          "confidence": 0.9624
+        },
+        {
+          "text": "To BUY & SELL",
+          "confidence": 0.946
+        },
+        {
+          "text": "—",
+          "confidence": 0.6237
+        },
+        {
+          "text": "Inputs Style",
+          "confidence": 0.6458
+        },
+        {
+          "text": "Lower",
+          "confidence": 0.968
+        },
+        {
+          "text": "Color 0",
+          "confidence": 0.9414
+        },
+        {
+          "text": "Ae",
+          "confidence": 0.6811
+        },
+        {
+          "text": "i",
+          "confidence": 0.5857
+        },
+        {
+          "text": "Body",
+          "confidence": 0.9696
+        },
+        {
+          "text": "Color 1",
+          "confidence": 0.9473
+        },
+        {
+          "text": "Color 2",
+          "confidence": 0.932
+        },
+        {
+          "text": "a",
+          "confidence": 0.7711
+        }
+      ]
+    },
+    {
+      "seconds": 141.17,
+      "frame": "17-0141.17s.jpg",
+      "lines": [
+        {
+          "text": "NEW Accurate TradingView",
+          "confidence": 0.9318
+        },
+        {
+          "text": "Indicator That Predicts When",
+          "confidence": 0.9636
+        },
+        {
+          "text": "To BUY & SELL",
+          "confidence": 0.9457
+        },
+        {
+          "text": "|",
+          "confidence": 0.7524
+        },
+        {
+          "text": "Mome",
+          "confidence": 0.9222
+        },
+        {
+          "text": "tum",
+          "confidence": 0.9657
+        }
+      ]
+    },
+    {
+      "seconds": 149.48,
+      "frame": "18-0149.48s.jpg",
+      "lines": [
+        {
+          "text": "NEW Accurate TradingView",
+          "confidence": 0.9362
+        },
+        {
+          "text": "Indicator That Predicts When",
+          "confidence": 0.9636
+        },
+        {
+          "text": "To BUY & SELL",
+          "confidence": 0.946
+        },
+        {
+          "text": "Momentum Up",
+          "confidence": 0.9662
+        },
+        {
+          "text": "ull",
+          "confidence": 0.6241
+        }
+      ]
+    },
+    {
+      "seconds": 157.78,
+      "frame": "19-0157.78s.jpg",
+      "lines": [
+        {
+          "text": "NEW Accurate TradingView",
+          "confidence": 0.9299
+        },
+        {
+          "text": "Indicator That Predicts When",
+          "confidence": 0.9615
+        },
+        {
+          "text": "To BUY & SELL",
+          "confidence": 0.9478
+        },
+        {
+          "text": "Momentum Up",
+          "confidence": 0.9512
+        },
+        {
+          "text": "|",
+          "confidence": 0.8052
+        },
+        {
+          "text": "Lit",
+          "confidence": 0.653
+        }
+      ]
+    },
+    {
+      "seconds": 166.09,
+      "frame": "20-0166.09s.jpg",
+      "lines": [
+        {
+          "text": "NEW Accurate TradingView",
+          "confidence": 0.9381
+        },
+        {
+          "text": "Indicator That Predicts When",
+          "confidence": 0.9594
+        },
+        {
+          "text": "To BUY & SELL",
+          "confidence": 0.9454
+        },
+        {
+          "text": "i",
+          "confidence": 0.6713
+        },
+        {
+          "text": "Momentum Up",
+          "confidence": 0.9647
+        }
+      ]
+    },
+    {
+      "seconds": 174.39,
+      "frame": "21-0174.39s.jpg",
+      "lines": [
+        {
+          "text": "Indicator That Predicts When",
+          "confidence": 0.9634
+        },
+        {
+          "text": "NEW Accurate TradingView",
+          "confidence": 0.9296
+        },
+        {
+          "text": "To BUY & SELL",
+          "confidence": 0.9468
+        },
+        {
+          "text": "if",
+          "confidence": 0.7684
+        },
+        {
+          "text": "Momentum Down",
+          "confidence": 0.9556
+        }
+      ]
+    },
+    {
+      "seconds": 182.69,
+      "frame": "22-0182.69s.jpg",
+      "lines": [
+        {
+          "text": "NEW Accurate TradingView",
+          "confidence": 0.9396
+        },
+        {
+          "text": "Indicator That Predicts When",
+          "confidence": 0.9634
+        },
+        {
+          "text": "To BUY & SELL",
+          "confidence": 0.945
+        },
+        {
+          "text": "My",
+          "confidence": 0.6428
+        },
+        {
+          "text": "af",
+          "confidence": 0.6971
+        },
+        {
+          "text": "A 4",
+          "confidence": 0.8747
+        },
+        {
+          "text": "SELL",
+          "confidence": 0.9661
+        },
+        {
+          "text": "i",
+          "confidence": 0.7076
+        }
+      ]
+    },
+    {
+      "seconds": 191.0,
+      "frame": "23-0191.00s.jpg",
+      "lines": [
+        {
+          "text": "NEW Accurate TradingView",
+          "confidence": 0.9361
+        },
+        {
+          "text": "Indicator That Predicts When",
+          "confidence": 0.9625
+        },
+        {
+          "text": "To BUY & SELL",
+          "confidence": 0.9472
+        },
+        {
+          "text": "ty,",
+          "confidence": 0.559
+        },
+        {
+          "text": "wl",
+          "confidence": 0.5625
+        },
+        {
+          "text": "i",
+          "confidence": 0.5669
+        }
+      ]
+    },
+    {
+      "seconds": 199.3,
+      "frame": "24-0199.30s.jpg",
+      "lines": [
+        {
+          "text": "NEW Accurate TradingView",
+          "confidence": 0.9351
+        },
+        {
+          "text": "Indicator That Predicts When",
+          "confidence": 0.9649
+        },
+        {
+          "text": "To BUY & SELL",
+          "confidence": 0.9471
+        },
+        {
+          "text": "Japanese OANDA @",
+          "confidence": 0.8269
+        },
+        {
+          "text": "Range",
+          "confidence": 0.9689
+        },
+        {
+          "text": "i",
+          "confidence": 0.64
+        }
+      ]
+    },
+    {
+      "seconds": 207.61,
+      "frame": "25-0207.61s.jpg",
+      "lines": [
+        {
+          "text": "NEW Accurate TradingView",
+          "confidence": 0.9316
+        },
+        {
+          "text": "Indicator That Predicts When",
+          "confidence": 0.9645
+        },
+        {
+          "text": "To BUY & SELL",
+          "confidence": 0.9453
+        },
+        {
+          "text": "al",
+          "confidence": 0.9517
+        },
+        {
+          "text": "|",
+          "confidence": 0.9182
+        },
+        {
+          "text": "Range",
+          "confidence": 0.9686
+        }
+      ]
+    },
+    {
+      "seconds": 215.91,
+      "frame": "26-0215.91s.jpg",
+      "lines": [
+        {
+          "text": "NEW Accurate TradingView",
+          "confidence": 0.9351
+        },
+        {
+          "text": "Indicator That Predicts When",
+          "confidence": 0.9648
+        },
+        {
+          "text": "To BUY & SELL",
+          "confidence": 0.946
+        },
+        {
+          "text": "Momentum Up",
+          "confidence": 0.9661
+        },
+        {
+          "text": "| |",
+          "confidence": 0.6438
+        },
+        {
+          "text": "iil",
+          "confidence": 0.6499
+        },
+        {
+          "text": "!",
+          "confidence": 0.5525
+        }
+      ]
+    },
+    {
+      "seconds": 224.22,
+      "frame": "27-0224.22s.jpg",
+      "lines": [
+        {
+          "text": "NEW Accurate TradingView",
+          "confidence": 0.9328
+        },
+        {
+          "text": "Indicator That Predicts When",
+          "confidence": 0.9648
+        },
+        {
+          "text": "To BUY & SELL",
+          "confidence": 0.9456
+        },
+        {
+          "text": "Momentum Up",
+          "confidence": 0.9662
+        },
+        {
+          "text": "purposes",
+          "confidence": 0.8933
+        },
+        {
+          "text": "ca",
+          "confidence": 0.8575
+        },
+        {
+          "text": "can",
+          "confidence": 0.9305
+        }
+      ]
+    },
+    {
+      "seconds": 232.52,
+      "frame": "28-0232.52s.jpg",
+      "lines": [
+        {
+          "text": "NEW Accurate TradingView",
+          "confidence": 0.9385
+        },
+        {
+          "text": "Indicator That Predicts When",
+          "confidence": 0.9623
+        },
+        {
+          "text": "To BUY & SELL",
+          "confidence": 0.9463
+        },
+        {
+          "text": "‘and and ext points wth",
+          "confidence": 0.7446
+        },
+        {
+          "text": "LINK IN THE DESCRIPTION",
+          "confidence": 0.9622
+        },
+        {
+          "text": "Disclalmor: this for eduoational purposes only.",
+          "confidence": 0.7773
+        },
+        {
+          "text": "=",
+          "confidence": 0.9494
+        },
+        {
+          "text": "Strona",
+          "confidence": 0.734
+        },
+        {
+          "text": "“Trading carries risk, strategy",
+          "confidence": 0.8479
+        }
+      ]
+    },
+    {
+      "seconds": 240.82,
+      "frame": "29-0240.82s.jpg",
+      "lines": [
+        {
+          "text": "NEW Accurate TradingView",
+          "confidence": 0.9329
+        },
+        {
+          "text": "Indicator That Predicts When",
+          "confidence": 0.9648
+        },
+        {
+          "text": "To BUY & SELL",
+          "confidence": 0.945
+        },
+        {
+          "text": "Step Channel Momentum Trend",
+          "confidence": 0.9594
+        },
+        {
+          "text": "On",
+          "confidence": 0.6055
+        },
+        {
+          "text": "Inputs",
+          "confidence": 0.9598
+        },
+        {
+          "text": "Style",
+          "confidence": 0.9633
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9689
+        },
+        {
+          "text": "Length",
+          "confidence": 0.9679
+        },
+        {
+          "text": "Multiplier",
+          "confidence": 0.9674
+        },
+        {
+          "text": "0.6",
+          "confidence": 0.9646
+        }
+      ]
+    },
+    {
+      "seconds": 249.13,
+      "frame": "30-0249.13s.jpg",
+      "lines": [
+        {
+          "text": "NEW Accurate TradingView",
+          "confidence": 0.9336
+        },
+        {
+          "text": "Indicator That Predicts When",
+          "confidence": 0.9629
+        },
+        {
+          "text": "To BUY & SELL",
+          "confidence": 0.9466
+        },
+        {
+          "text": "B5",
+          "confidence": 0.8077
+        },
+        {
+          "text": "p_l := pl",
+          "confidence": 0.9214
+        },
+        {
+          "text": "36",
+          "confidence": 0.9692
+        },
+        {
+          "text": "label.new(bar_index-len, pl, \"",
+          "confidence": 0.8772
+        },
+        {
+          "text": "38",
+          "confidence": 0.9495
+        },
+        {
+          "text": "39",
+          "confidence": 0.9664
+        },
+        {
+          "text": "40",
+          "confidence": 0.9625
+        },
+        {
+          "text": "41",
+          "confidence": 0.9658
+        },
+        {
+          "text": "42",
+          "confidence": 0.9696
+        },
+        {
+          "text": "upper = avg + atr",
+          "confidence": 0.9493
+        },
+        {
+          "text": "43",
+          "confidence": 0.9675
+        },
+        {
+          "text": "lower = avg - atr",
+          "confidence": 0.9093
+        },
+        {
+          "text": "44",
+          "confidence": 0.9399
+        },
+        {
+          "text": "—",
+          "confidence": 0.6766
+        },
+        {
+          "text": "aA",
+          "confidence": 0.6795
+        }
+      ]
+    },
+    {
+      "seconds": 257.43,
+      "frame": "31-0257.43s.jpg",
+      "lines": [
+        {
+          "text": "NEW Accurate TradingView",
+          "confidence": 0.9338
+        },
+        {
+          "text": "Indicator That Predicts When",
+          "confidence": 0.9624
+        },
+        {
+          "text": "To BUY & SELL",
+          "confidence": 0.947
+        },
+        {
+          "text": "|",
+          "confidence": 0.8651
+        },
+        {
+          "text": "|",
+          "confidence": 0.818
+        }
+      ]
+    },
+    {
+      "seconds": 265.74,
+      "frame": "32-0265.74s.jpg",
+      "lines": [
+        {
+          "text": "NEW Accurate TradingView",
+          "confidence": 0.9341
+        },
+        {
+          "text": "Indicator That Predicts When",
+          "confidence": 0.9641
+        },
+        {
+          "text": "To BUY & SELL",
+          "confidence": 0.9464
+        },
+        {
+          "text": "T",
+          "confidence": 0.6006
+        },
+        {
+          "text": "viomentum irena",
+          "confidence": 0.6748
+        },
+        {
+          "text": "Inputs",
+          "confidence": 0.9671
+        },
+        {
+          "text": "Style",
+          "confidence": 0.966
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9656
+        },
+        {
+          "text": "—",
+          "confidence": 0.646
+        },
+        {
+          "text": "Length",
+          "confidence": 0.9605
+        },
+        {
+          "text": "Multiplier",
+          "confidence": 0.9663
+        },
+        {
+          "text": "0.8",
+          "confidence": 0.9661
+        },
+        {
+          "text": "MOMENTUM COLORS.",
+          "confidence": 0.8485
+        }
+      ]
+    },
+    {
+      "seconds": 274.04,
+      "frame": "33-0274.04s.jpg",
+      "lines": [
+        {
+          "text": "NEW Accurate TradingView",
+          "confidence": 0.9315
+        },
+        {
+          "text": "Indicator That Predicts When",
+          "confidence": 0.9634
+        },
+        {
+          "text": "To BUY & SELL",
+          "confidence": 0.9484
+        },
+        {
+          "text": "Style",
+          "confidence": 0.9572
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.967
+        },
+        {
+          "text": "|",
+          "confidence": 0.6901
+        },
+        {
+          "text": "M COLORS",
+          "confidence": 0.8637
+        },
+        {
+          "text": "a",
+          "confidence": 0.6416
+        },
+        {
+          "text": "=",
+          "confidence": 0.9116
+        }
+      ]
+    },
+    {
+      "seconds": 282.35,
+      "frame": "34-0282.35s.jpg",
+      "lines": [
+        {
+          "text": "NEW Accurate TradingView",
+          "confidence": 0.9321
+        },
+        {
+          "text": "Indicator That Predicts When",
+          "confidence": 0.9614
+        },
+        {
+          "text": "To BUY & SELL",
+          "confidence": 0.946
+        },
+        {
+          "text": "yal",
+          "confidence": 0.6583
+        },
+        {
+          "text": "|",
+          "confidence": 0.9651
+        },
+        {
+          "text": "on",
+          "confidence": 0.5992
+        },
+        {
+          "text": "WM",
+          "confidence": 0.7134
+        }
+      ]
+    },
+    {
+      "seconds": 290.65,
+      "frame": "35-0290.65s.jpg",
+      "lines": [
+        {
+          "text": "NEW Accurate TradingView",
+          "confidence": 0.9309
+        },
+        {
+          "text": "Indicator That Predicts When",
+          "confidence": 0.9646
+        },
+        {
+          "text": "To BUY & SELL",
+          "confidence": 0.9465
+        },
+        {
+          "text": "I\"",
+          "confidence": 0.6154
+        },
+        {
+          "text": "|",
+          "confidence": 0.7379
+        },
+        {
+          "text": "ey",
+          "confidence": 0.5757
+        }
+      ]
+    }
+  ]
+}

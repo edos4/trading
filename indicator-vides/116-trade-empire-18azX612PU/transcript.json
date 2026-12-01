@@ -1,0 +1,1137 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:12:45.481617+00:00",
+  "language": "en",
+  "language_probability": 0.9987412095069885,
+  "duration": 396.0641875,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.04,
+      "text": "This indicator calls every breakout before it happens. It does thus by detecting the exact",
+      "avg_logprob": -0.064,
+      "no_speech_prob": 0.054
+    },
+    {
+      "start": 5.04,
+      "end": 9.84,
+      "text": "moment markets enter compression zones. So while other traders wait for breakouts to occur,",
+      "avg_logprob": -0.064,
+      "no_speech_prob": 0.054
+    },
+    {
+      "start": 9.84,
+      "end": 15.28,
+      "text": "this tool shows you the precise accumulation periods that lead to explosive moves. In this video,",
+      "avg_logprob": -0.064,
+      "no_speech_prob": 0.054
+    },
+    {
+      "start": 15.28,
+      "end": 19.2,
+      "text": "I'm going to reveal this predictive breakout indicator, show you how to spot accumulation",
+      "avg_logprob": -0.064,
+      "no_speech_prob": 0.054
+    },
+    {
+      "start": 19.2,
+      "end": 24.0,
+      "text": "before explosions happen and give you a complete strategy to catch every major move before it",
+      "avg_logprob": -0.064,
+      "no_speech_prob": 0.054
+    },
+    {
+      "start": 24.0,
+      "end": 27.92,
+      "text": "starts. Let's get into it. To add this indicator to your chart, head over to Trading",
+      "avg_logprob": -0.064,
+      "no_speech_prob": 0.054
+    },
+    {
+      "start": 27.92,
+      "end": 33.92,
+      "text": "view and pull up any market you want. I'm using the 5 minute time frame on GBPJPY, but this works",
+      "avg_logprob": -0.092,
+      "no_speech_prob": 0.16
+    },
+    {
+      "start": 33.92,
+      "end": 38.96,
+      "text": "perfectly on any time frame, any market. Click on indicators and search for consolidation range.",
+      "avg_logprob": -0.092,
+      "no_speech_prob": 0.16
+    },
+    {
+      "start": 38.96,
+      "end": 43.12,
+      "text": "Make sure you select the one by Big Beluga. Now this isn't your typical support and resistance",
+      "avg_logprob": -0.092,
+      "no_speech_prob": 0.16
+    },
+    {
+      "start": 43.12,
+      "end": 47.84,
+      "text": "indicator that only shows you where price has been. This is a hybrid volatility volume analyzer",
+      "avg_logprob": -0.092,
+      "no_speech_prob": 0.16
+    },
+    {
+      "start": 47.84,
+      "end": 52.4,
+      "text": "that predicts breakouts by measuring institutional accumulation during compression phases. After",
+      "avg_logprob": -0.092,
+      "no_speech_prob": 0.16
+    },
+    {
+      "start": 52.4,
+      "end": 56.4,
+      "text": "you add it to your chart, you'll see dynamic range boxes that automatically appear during",
+      "avg_logprob": -0.092,
+      "no_speech_prob": 0.16
+    },
+    {
+      "start": 56.4,
+      "end": 57.88,
+      "text": "low volatility periods.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.037
+    },
+    {
+      "start": 57.88,
+      "end": 59.0,
+      "text": "But here's the breakthrough.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.037
+    },
+    {
+      "start": 59.0,
+      "end": 62.76,
+      "text": "Each box doesn't just show the range, it reveals who's controlling the accumulation",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.037
+    },
+    {
+      "start": 62.76,
+      "end": 64.02,
+      "text": "inside that range.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.037
+    },
+    {
+      "start": 64.02,
+      "end": 66.36,
+      "text": "The secret is the three-step detection system.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.037
+    },
+    {
+      "start": 66.36,
+      "end": 68.96,
+      "text": "First is the ADX Volatility Compression.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.037
+    },
+    {
+      "start": 68.96,
+      "end": 73.5,
+      "text": "This is where the indicator uses average directional index to detect when trend strength drops",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.037
+    },
+    {
+      "start": 73.5,
+      "end": 77.6,
+      "text": "below your threshold, signaling the start of institutional accumulation phases.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.037
+    },
+    {
+      "start": 77.6,
+      "end": 80.8,
+      "text": "Second is the dynamic range structure, where it automatically plots upper and",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.037
+    },
+    {
+      "start": 80.8,
+      "end": 84.6,
+      "text": "lower bounds based on recent highs and lows, creating a visual container for",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.037
+    },
+    {
+      "start": 84.6,
+      "end": 85.8,
+      "text": "the compression zone.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.037
+    },
+    {
+      "start": 85.8,
+      "end": 90.6,
+      "text": "is the directional volume delta. During each active range, it calculates the net difference between",
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.089
+    },
+    {
+      "start": 90.6,
+      "end": 94.68,
+      "text": "buying and selling volume, showing you exactly which side institutions are favoring. When the",
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.089
+    },
+    {
+      "start": 94.68,
+      "end": 99.48,
+      "text": "range finally breaks, you see a label displaying the total volume delta with an arrow. Up arrow for",
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.089
+    },
+    {
+      "start": 99.48,
+      "end": 104.12,
+      "text": "bullish, down arrow for bearish, revealing who won the accumulation battle. While this method",
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.089
+    },
+    {
+      "start": 104.12,
+      "end": 109.24,
+      "text": "can be a game changer, most traders still hit the same wall, knowing exactly when to enter",
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.089
+    },
+    {
+      "start": 109.24,
+      "end": 113.64,
+      "text": "and exit, and staying disciplined enough to follow the plan every single time. That's",
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.089
+    },
+    {
+      "start": 113.64,
+      "end": 115.26,
+      "text": "That's exactly why I took it further.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.052
+    },
+    {
+      "start": 115.26,
+      "end": 119.66,
+      "text": "I've built a fully automated version that trades with precision 24-7, removing human",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.052
+    },
+    {
+      "start": 119.66,
+      "end": 120.78,
+      "text": "error completely.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.052
+    },
+    {
+      "start": 120.78,
+      "end": 124.98,
+      "text": "The exact setups that have delivered results like these for our members are now doing the",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.052
+    },
+    {
+      "start": 124.98,
+      "end": 126.26,
+      "text": "heavy lifting for you.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.052
+    },
+    {
+      "start": 126.26,
+      "end": 130.7,
+      "text": "Right now, over 600 traders are running these systems, like Marion, who doubled his small",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.052
+    },
+    {
+      "start": 130.7,
+      "end": 135.1,
+      "text": "account in 14 days, or Ethan, who went from losing trades to passing her first prop",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.052
+    },
+    {
+      "start": 135.1,
+      "end": 136.78,
+      "text": "firm challenge in a single month.",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.052
+    },
+    {
+      "start": 136.78,
+      "end": 141.1,
+      "text": "I'm opening 25 new spots this month, not to create hype, but because I work with",
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.052
+    },
+    {
+      "start": 141.1,
+      "end": 144.0,
+      "text": "every new member personally to fast track their success.",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.049
+    },
+    {
+      "start": 144.0,
+      "end": 145.64,
+      "text": "Click below to join before they're gone.",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.049
+    },
+    {
+      "start": 145.64,
+      "end": 150.16,
+      "text": "Now, to get even more accurate signals with this indicator, let's get your settings right.",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.049
+    },
+    {
+      "start": 150.16,
+      "end": 152.92,
+      "text": "Double click on the indicator to access the settings panel.",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.049
+    },
+    {
+      "start": 152.92,
+      "end": 157.72,
+      "text": "You'll see the volatility threshold, which is critical as it determines when ADX triggers",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.049
+    },
+    {
+      "start": 157.72,
+      "end": 159.2,
+      "text": "compression zone detection.",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.049
+    },
+    {
+      "start": 159.2,
+      "end": 163.4,
+      "text": "For day trading, you want to set this to 15 as you want to catch shorter accumulation",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.049
+    },
+    {
+      "start": 163.4,
+      "end": 165.16,
+      "text": "periods before quick breakouts.",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.049
+    },
+    {
+      "start": 165.16,
+      "end": 169.84,
+      "text": "For swing trading, bump it to 25 as this identifies longer institutional campaigns",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.049
+    },
+    {
+      "start": 169.84,
+      "end": 171.16,
+      "text": "that lead to major moves.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 171.16,
+      "end": 172.88,
+      "text": "Now for the smooth length which controls",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 172.88,
+      "end": 176.28,
+      "text": "how the ADX calculation responds to volatility changes.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 176.28,
+      "end": 179.44,
+      "text": "I found that keeping this at 10 is best for most time frames",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 179.44,
+      "end": 181.88,
+      "text": "as it provides optimal balance between sensitivity",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 181.88,
+      "end": 182.84,
+      "text": "and noise filtration.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 182.84,
+      "end": 184.44,
+      "text": "Once that's done, click okay.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 184.44,
+      "end": 186.84,
+      "text": "Now let me show you the exact strategy smart traders",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 186.84,
+      "end": 189.28,
+      "text": "used to catch 90% of major breakouts.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 189.28,
+      "end": 191.36,
+      "text": "Phase one is the range identification.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 191.36,
+      "end": 193.14,
+      "text": "First, you want to wait for the indicator",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 193.14,
+      "end": 194.76,
+      "text": "to detect volatility compression",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 194.76,
+      "end": 197.04,
+      "text": "and automatically draw a range box on your chart.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 197.04,
+      "end": 199.92,
+      "text": "This means ADX has dropped below your threshold,",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 199.92,
+      "end": 201.56,
+      "text": "a signal that institutional players",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 201.56,
+      "end": 203.4,
+      "text": "are beginning their accumulation phase.",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 203.4,
+      "end": 205.12,
+      "text": "Then, instead of trading immediately,",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 205.12,
+      "end": 206.4,
+      "text": "you want the range to develop",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 206.4,
+      "end": 208.76,
+      "text": "while watching the volume delta accumulation build.",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 208.76,
+      "end": 210.56,
+      "text": "The longer the compression period lasts,",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 210.56,
+      "end": 212.16,
+      "text": "with a minimum of 15 bars,",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 212.16,
+      "end": 214.62,
+      "text": "the more explosive the eventual breakout will become.",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 214.62,
+      "end": 216.92,
+      "text": "After that, monitor how the range develops",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 216.92,
+      "end": 217.96,
+      "text": "and ensure it's creating",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 217.96,
+      "end": 220.22,
+      "text": "a proper institutional accumulation zone.",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 220.22,
+      "end": 222.02,
+      "text": "When you see consistent low volatility",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 222.02,
+      "end": 223.28,
+      "text": "with building volume delta,",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 223.28,
+      "end": 225.4,
+      "text": "you know institutions are quietly positioning",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 225.4,
+      "end": 226.64,
+      "text": "for the next major move.",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 226.64,
+      "end": 229.2,
+      "text": "Phase two is the volume delta analysis.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.112
+    },
+    {
+      "start": 229.2,
+      "end": 231.68,
+      "text": "Here you want to monitor the real time volume delta",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.112
+    },
+    {
+      "start": 231.68,
+      "end": 234.08,
+      "text": "as it builds throughout the entire compression phase.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.112
+    },
+    {
+      "start": 234.08,
+      "end": 235.72,
+      "text": "Watch for bullish accumulation",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.112
+    },
+    {
+      "start": 235.72,
+      "end": 238.2,
+      "text": "showing positive volume delta trending upward",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.112
+    },
+    {
+      "start": 238.2,
+      "end": 240.56,
+      "text": "which indicates institutions are quietly buying",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.112
+    },
+    {
+      "start": 240.56,
+      "end": 241.56,
+      "text": "during the compression.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.112
+    },
+    {
+      "start": 241.56,
+      "end": 243.68,
+      "text": "Then look for bearish distribution patterns",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.112
+    },
+    {
+      "start": 243.68,
+      "end": 246.0,
+      "text": "where negative volume delta builds consistently",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.112
+    },
+    {
+      "start": 246.0,
+      "end": 247.56,
+      "text": "which shows smart money positioning",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.112
+    },
+    {
+      "start": 247.56,
+      "end": 248.84,
+      "text": "for downside breakouts.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.112
+    },
+    {
+      "start": 248.84,
+      "end": 250.6,
+      "text": "If the volume delta stays near zero",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.112
+    },
+    {
+      "start": 250.6,
+      "end": 252.44,
+      "text": "wait for a clearer directional bias",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.112
+    },
+    {
+      "start": 252.44,
+      "end": 254.14,
+      "text": "before considering any positions.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.112
+    },
+    {
+      "start": 254.14,
+      "end": 256.3,
+      "text": "After that confirm the strength of the setup",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.112
+    },
+    {
+      "start": 256.3,
+      "end": 258.94,
+      "text": "by ensuring you see consistent directional volume",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 258.94,
+      "end": 260.74,
+      "text": "throughout the entire compression phase.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 260.74,
+      "end": 263.5,
+      "text": "When volume delta shows clear institutional commitment",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 263.5,
+      "end": 265.42,
+      "text": "in one direction, you're seeing the setup",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 265.42,
+      "end": 267.34,
+      "text": "that precedes explosive breakouts.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 267.34,
+      "end": 269.24,
+      "text": "Phase three, the breakout execution,",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 269.24,
+      "end": 270.78,
+      "text": "is where the real magic happens.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 270.78,
+      "end": 272.34,
+      "text": "First, you want to position yourself",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 272.34,
+      "end": 274.22,
+      "text": "when price approaches range boundaries",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 274.22,
+      "end": 276.02,
+      "text": "with a strong volume delta bias",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 276.02,
+      "end": 278.06,
+      "text": "supporting the expected breakout direction.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 278.06,
+      "end": 280.38,
+      "text": "For bullish breakouts with positive volume delta,",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 280.38,
+      "end": 281.62,
+      "text": "prepare for long entries",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 281.62,
+      "end": 283.26,
+      "text": "as price nears the upper boundary.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 283.26,
+      "end": 284.54,
+      "text": "Then, execute your entry",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 284.54,
+      "end": 286.58,
+      "text": "when price closes definitively above",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.03
+    },
+    {
+      "start": 286.58,
+      "end": 288.38,
+      "text": "the upper range boundary for longs",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.03
+    },
+    {
+      "start": 288.38,
+      "end": 290.46,
+      "text": "or below the lower boundary for shorts.",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.03
+    },
+    {
+      "start": 290.46,
+      "end": 292.42,
+      "text": "Remember, the close must be convincing,",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.03
+    },
+    {
+      "start": 292.42,
+      "end": 294.78,
+      "text": "not just a quick spike that immediately reverses.",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.03
+    },
+    {
+      "start": 294.78,
+      "end": 296.86,
+      "text": "After that, implement proper risk management",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.03
+    },
+    {
+      "start": 296.86,
+      "end": 298.92,
+      "text": "with a stop loss below the range midline",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.03
+    },
+    {
+      "start": 298.92,
+      "end": 301.02,
+      "text": "for longs or above for shorts.",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.03
+    },
+    {
+      "start": 301.02,
+      "end": 303.44,
+      "text": "Target 1.5 to two times the range height",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.03
+    },
+    {
+      "start": 303.44,
+      "end": 304.54,
+      "text": "for your profit objective.",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.03
+    },
+    {
+      "start": 304.54,
+      "end": 306.34,
+      "text": "Now, when all three phases align",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.03
+    },
+    {
+      "start": 306.34,
+      "end": 308.3,
+      "text": "with strong volume delta confirmation,",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.03
+    },
+    {
+      "start": 308.3,
+      "end": 309.78,
+      "text": "you're positioned ahead of the crowd",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.03
+    },
+    {
+      "start": 309.78,
+      "end": 311.78,
+      "text": "before the explosive move becomes obvious.",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.03
+    },
+    {
+      "start": 311.78,
+      "end": 313.36,
+      "text": "The beauty of this three phase approach",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.03
+    },
+    {
+      "start": 313.36,
+      "end": 315.58,
+      "text": "is you're trading with institutional accumulation",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 315.58,
+      "end": 318.3,
+      "text": "instead of chasing breakouts after they've already happened.",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 318.3,
+      "end": 320.1,
+      "text": "But here's the thing about trading manually.",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 320.1,
+      "end": 322.44,
+      "text": "You're going to miss like 80% of the best setups",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 322.44,
+      "end": 323.94,
+      "text": "because they happen while you're sleeping.",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 323.94,
+      "end": 326.8,
+      "text": "I mean, look at what these algorithms are doing at 3 a.m.",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 326.8,
+      "end": 329.7,
+      "text": "This is exactly why the smart traders automate everything.",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 329.7,
+      "end": 332.02,
+      "text": "No watching charts all day, not getting emotional,",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 332.02,
+      "end": 332.86,
+      "text": "just results.",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 332.86,
+      "end": 334.94,
+      "text": "We've got over 600 traders already",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 334.94,
+      "end": 336.98,
+      "text": "using these exact same systems.",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 336.98,
+      "end": 338.22,
+      "text": "So if you want strategies",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 338.22,
+      "end": 340.42,
+      "text": "that are literally trading for you 24 seven,",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 340.42,
+      "end": 342.3,
+      "text": "just click that first link below",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 342.3,
+      "end": 343.9,
+      "text": "before we close applications.",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.057
+    },
+    {
+      "start": 343.9,
+      "end": 346.18,
+      "text": "Now, different markets have unique compression",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.057
+    },
+    {
+      "start": 346.18,
+      "end": 347.74,
+      "text": "and breakout characteristics",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.057
+    },
+    {
+      "start": 347.74,
+      "end": 349.74,
+      "text": "that require specific optimization.",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.057
+    },
+    {
+      "start": 349.74,
+      "end": 351.78,
+      "text": "For forex pairs, set volatility,",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.057
+    },
+    {
+      "start": 351.78,
+      "end": 354.26,
+      "text": "threshold to 20 and smooth length to 12.",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.057
+    },
+    {
+      "start": 354.26,
+      "end": 357.7,
+      "text": "Forex compression zones typically last 20 to 40 bars",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.057
+    },
+    {
+      "start": 357.7,
+      "end": 359.58,
+      "text": "before significant breakouts occur.",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.057
+    },
+    {
+      "start": 359.58,
+      "end": 362.02,
+      "text": "Use minimum 18 bars for range of validity",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.057
+    },
+    {
+      "start": 362.02,
+      "end": 364.02,
+      "text": "as forex accumulation needs time",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.057
+    },
+    {
+      "start": 364.02,
+      "end": 365.46,
+      "text": "to build significant momentum.",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.057
+    },
+    {
+      "start": 365.46,
+      "end": 367.38,
+      "text": "For crypto, use volatility threshold",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.057
+    },
+    {
+      "start": 367.38,
+      "end": 369.12,
+      "text": "of 12 and smooth length of eight.",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.057
+    },
+    {
+      "start": 369.12,
+      "end": 370.78,
+      "text": "Crypto compression happens faster",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.057
+    },
+    {
+      "start": 370.78,
+      "end": 372.9,
+      "text": "due to lower liquidity and whale activity.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 372.9,
+      "end": 376.46,
+      "text": "And compression zones often last only 12 to 25 bars",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 376.46,
+      "end": 377.74,
+      "text": "before explosive moves.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 377.74,
+      "end": 380.66,
+      "text": "Pay special attention to volume delta above 60%",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 380.66,
+      "end": 383.28,
+      "text": "because crypto breakouts need strong directional bias",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 383.28,
+      "end": 384.38,
+      "text": "to overcome volatility.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 384.38,
+      "end": 386.9,
+      "text": "For stock, set volatility threshold to 25",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 386.9,
+      "end": 388.38,
+      "text": "and smooth length to 15.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 388.38,
+      "end": 390.66,
+      "text": "Watch for the strongest setups during pre-market,",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 390.66,
+      "end": 394.26,
+      "text": "seven to nine 30 EST when algorithmic accumulation occurs.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 394.26,
+      "end": 395.14,
+      "text": "But thanks for watching.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 395.14,
+      "end": 396.74,
+      "text": "I'll see you in the next one.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.016
+    }
+  ]
+}

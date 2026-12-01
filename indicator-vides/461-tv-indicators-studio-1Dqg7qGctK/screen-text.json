@@ -1,0 +1,1373 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Quantum Resonance Engine",
+          "confidence": 0.7245
+        },
+        {
+          "text": "Sat",
+          "confidence": 0.5529
+        },
+        {
+          "text": "Volume Profile",
+          "confidence": 0.7616
+        },
+        {
+          "text": "‘Momentum Trend",
+          "confidence": 0.6031
+        },
+        {
+          "text": "Market Bias",
+          "confidence": 0.7372
+        },
+        {
+          "text": "v2",
+          "confidence": 0.8767
+        },
+        {
+          "text": "Quantum Engine",
+          "confidence": 0.7617
+        },
+        {
+          "text": "MIF Matrix Monitor —",
+          "confidence": 0.8054
+        },
+        {
+          "text": "81,000",
+          "confidence": 0.9113
+        },
+        {
+          "text": "‘Momentum Distribution",
+          "confidence": 0.8012
+        },
+        {
+          "text": "80,800",
+          "confidence": 0.751
+        },
+        {
+          "text": ">",
+          "confidence": 0.7768
+        },
+        {
+          "text": "80,600",
+          "confidence": 0.9252
+        },
+        {
+          "text": "— Core Data & Risk —",
+          "confidence": 0.8355
+        },
+        {
+          "text": "Resonance",
+          "confidence": 0.9066
+        },
+        {
+          "text": "ft High Resonance:",
+          "confidence": 0.7296
+        },
+        {
+          "text": "Type",
+          "confidence": 0.9561
+        },
+        {
+          "text": "80,200",
+          "confidence": 0.778
+        },
+        {
+          "text": "Volume Balance",
+          "confidence": 0.7901
+        },
+        {
+          "text": "Bull Lend",
+          "confidence": 0.7249
+        },
+        {
+          "text": "Signats —",
+          "confidence": 0.883
+        },
+        {
+          "text": "80,000",
+          "confidence": 0.8866
+        },
+        {
+          "text": "Latest",
+          "confidence": 0.9414
+        },
+        {
+          "text": "Score",
+          "confidence": 0.9477
+        },
+        {
+          "text": "mt",
+          "confidence": 0.6522
+        },
+        {
+          "text": "79,800",
+          "confidence": 0.8849
+        },
+        {
+          "text": "Momentum",
+          "confidence": 0.689
+        },
+        {
+          "text": "Last Trigger",
+          "confidence": 0.7436
+        },
+        {
+          "text": "(6 Bars Ago",
+          "confidence": 0.7425
+        },
+        {
+          "text": "Fitter Status",
+          "confidence": 0.671
+        },
+        {
+          "text": "79,600",
+          "confidence": 0.9036
+        },
+        {
+          "text": "Position Tracking —",
+          "confidence": 0.7912
+        },
+        {
+          "text": "Status",
+          "confidence": 0.8273
+        },
+        {
+          "text": "79,400",
+          "confidence": 0.9301
+        },
+        {
+          "text": "Current SL.",
+          "confidence": 0.6511
+        },
+        {
+          "text": "79,200",
+          "confidence": 0.9152
+        },
+        {
+          "text": "=",
+          "confidence": 0.6168
+        },
+        {
+          "text": "79,000",
+          "confidence": 0.9657
+        },
+        {
+          "text": "78,800",
+          "confidence": 0.8887
+        },
+        {
+          "text": "78,600",
+          "confidence": 0.6596
+        },
+        {
+          "text": "78,400",
+          "confidence": 0.8688
+        },
+        {
+          "text": "10:00",
+          "confidence": 0.9054
+        },
+        {
+          "text": "11:00",
+          "confidence": 0.939
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9247
+        },
+        {
+          "text": "13:00",
+          "confidence": 0.9469
+        },
+        {
+          "text": "14:00",
+          "confidence": 0.9131
+        },
+        {
+          "text": "15:00",
+          "confidence": 0.9204
+        },
+        {
+          "text": "16:00",
+          "confidence": 0.9371
+        },
+        {
+          "text": "17:00",
+          "confidence": 0.9569
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.916
+        },
+        {
+          "text": "19:00",
+          "confidence": 0.945
+        },
+        {
+          "text": "20:00",
+          "confidence": 0.8712
+        },
+        {
+          "text": "22:00",
+          "confidence": 0.804
+        },
+        {
+          "text": "23:00",
+          "confidence": 0.9497
+        },
+        {
+          "text": "26",
+          "confidence": 0.9117
+        },
+        {
+          "text": "01:00",
+          "confidence": 0.9422
+        },
+        {
+          "text": "2:00",
+          "confidence": 0.6954
+        },
+        {
+          "text": "03:00",
+          "confidence": 0.8837
+        },
+        {
+          "text": "04:00",
+          "confidence": 0.8604
+        },
+        {
+          "text": "05:00",
+          "confidence": 0.8178
+        }
+      ]
+    },
+    {
+      "seconds": 1.76,
+      "frame": "01-0001.76s.jpg",
+      "lines": [
+        {
+          "text": "v2",
+          "confidence": 0.9321
+        },
+        {
+          "text": "© Quantum Al",
+          "confidence": 0.7163
+        },
+        {
+          "text": "MIF Matrix Monitor —",
+          "confidence": 0.822
+        },
+        {
+          "text": "81,000",
+          "confidence": 0.9042
+        },
+        {
+          "text": "Distribution",
+          "confidence": 0.8719
+        },
+        {
+          "text": "1511",
+          "confidence": 0.5686
+        },
+        {
+          "text": "28 1",
+          "confidence": 0.5509
+        },
+        {
+          "text": "80,600",
+          "confidence": 0.8093
+        },
+        {
+          "text": "241 (strong),",
+          "confidence": 0.6148
+        },
+        {
+          "text": "Core Data & Risk —",
+          "confidence": 0.9052
+        },
+        {
+          "text": "Resonance",
+          "confidence": 0.9608
+        },
+        {
+          "text": "ft High Resonance:",
+          "confidence": 0.6515
+        },
+        {
+          "text": "Market Type",
+          "confidence": 0.8752
+        },
+        {
+          "text": "Ranging",
+          "confidence": 0.9419
+        },
+        {
+          "text": "80,200",
+          "confidence": 0.8919
+        },
+        {
+          "text": "‘Volume Balance",
+          "confidence": 0.7818
+        },
+        {
+          "text": "(Bull Lead (29%)",
+          "confidence": 0.6401
+        },
+        {
+          "text": "Signats —",
+          "confidence": 0.8137
+        },
+        {
+          "text": "80,000",
+          "confidence": 0.8659
+        },
+        {
+          "text": "Latest",
+          "confidence": 0.8888
+        },
+        {
+          "text": "Sigpat Score",
+          "confidence": 0.7943
+        },
+        {
+          "text": "79,800",
+          "confidence": 0.953
+        },
+        {
+          "text": "Momentum 15.1 (Weak)",
+          "confidence": 0.7999
+        },
+        {
+          "text": "Last Trigger",
+          "confidence": 0.784
+        },
+        {
+          "text": "Ago",
+          "confidence": 0.9024
+        },
+        {
+          "text": "Status",
+          "confidence": 0.9209
+        },
+        {
+          "text": "79,600",
+          "confidence": 0.9426
+        },
+        {
+          "text": "Position Tracking —",
+          "confidence": 0.8534
+        },
+        {
+          "text": "Current",
+          "confidence": 0.6416
+        },
+        {
+          "text": "79,400",
+          "confidence": 0.9485
+        },
+        {
+          "text": "Current St.",
+          "confidence": 0.747
+        },
+        {
+          "text": "79,200",
+          "confidence": 0.9634
+        },
+        {
+          "text": "=",
+          "confidence": 0.9552
+        },
+        {
+          "text": "79,000",
+          "confidence": 0.9573
+        },
+        {
+          "text": "78,800",
+          "confidence": 0.8513
+        },
+        {
+          "text": "78,600",
+          "confidence": 0.8666
+        },
+        {
+          "text": "78,400",
+          "confidence": 0.9195
+        },
+        {
+          "text": "09:00",
+          "confidence": 0.8362
+        },
+        {
+          "text": "10:00",
+          "confidence": 0.9315
+        },
+        {
+          "text": "11:00",
+          "confidence": 0.7265
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9431
+        },
+        {
+          "text": "13:00",
+          "confidence": 0.927
+        },
+        {
+          "text": "14:00",
+          "confidence": 0.913
+        },
+        {
+          "text": "15:00",
+          "confidence": 0.9634
+        },
+        {
+          "text": "16:00",
+          "confidence": 0.9433
+        },
+        {
+          "text": "17:00",
+          "confidence": 0.9461
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.9155
+        },
+        {
+          "text": "19:00",
+          "confidence": 0.9237
+        },
+        {
+          "text": "21:00",
+          "confidence": 0.9455
+        },
+        {
+          "text": "2:00",
+          "confidence": 0.7694
+        },
+        {
+          "text": "B:00",
+          "confidence": 0.7084
+        },
+        {
+          "text": "26",
+          "confidence": 0.7491
+        },
+        {
+          "text": "01:00",
+          "confidence": 0.9498
+        },
+        {
+          "text": "02:00",
+          "confidence": 0.8248
+        },
+        {
+          "text": "03:00",
+          "confidence": 0.9386
+        },
+        {
+          "text": "04:00",
+          "confidence": 0.8606
+        },
+        {
+          "text": "05:00",
+          "confidence": 0.8915
+        }
+      ]
+    },
+    {
+      "seconds": 3.53,
+      "frame": "02-0003.53s.jpg",
+      "lines": [
+        {
+          "text": "v2",
+          "confidence": 0.951
+        },
+        {
+          "text": "TO",
+          "confidence": 0.6145
+        },
+        {
+          "text": "MIF Matrix Monitor —",
+          "confidence": 0.7331
+        },
+        {
+          "text": "81,000",
+          "confidence": 0.7686
+        },
+        {
+          "text": "Distribution",
+          "confidence": 0.9056
+        },
+        {
+          "text": "=",
+          "confidence": 0.6898
+        },
+        {
+          "text": "80,800",
+          "confidence": 0.6137
+        },
+        {
+          "text": "B= 201",
+          "confidence": 0.594
+        },
+        {
+          "text": "80,600",
+          "confidence": 0.7552
+        },
+        {
+          "text": "— Core Data & Risk —",
+          "confidence": 0.8019
+        },
+        {
+          "text": "80,400",
+          "confidence": 0.7887
+        },
+        {
+          "text": "_",
+          "confidence": 0.8131
+        },
+        {
+          "text": "High _",
+          "confidence": 0.8145
+        },
+        {
+          "text": "Type",
+          "confidence": 0.7409
+        },
+        {
+          "text": "6",
+          "confidence": 0.8182
+        },
+        {
+          "text": "Volume Balance",
+          "confidence": 0.769
+        },
+        {
+          "text": "Lead (27%)",
+          "confidence": 0.7881
+        },
+        {
+          "text": "—",
+          "confidence": 0.6233
+        },
+        {
+          "text": "=",
+          "confidence": 0.7005
+        },
+        {
+          "text": "Latest",
+          "confidence": 0.8434
+        },
+        {
+          "text": "80,000",
+          "confidence": 0.7211
+        },
+        {
+          "text": "Score",
+          "confidence": 0.9234
+        },
+        {
+          "text": "Curent",
+          "confidence": 0.7402
+        },
+        {
+          "text": "Last Trigger",
+          "confidence": 0.6033
+        },
+        {
+          "text": "16 Bars Ago",
+          "confidence": 0.8772
+        }
+      ]
+    },
+    {
+      "seconds": 5.29,
+      "frame": "03-0005.29s.jpg",
+      "lines": [
+        {
+          "text": "© Resonance Engine",
+          "confidence": 0.7608
+        },
+        {
+          "text": "Volume Profile",
+          "confidence": 0.8303
+        },
+        {
+          "text": "Trend",
+          "confidence": 0.9079
+        },
+        {
+          "text": "—",
+          "confidence": 0.7083
+        },
+        {
+          "text": "Market Bias",
+          "confidence": 0.6607
+        },
+        {
+          "text": "v2",
+          "confidence": 0.9483
+        },
+        {
+          "text": "MIF Matrix Monitor —",
+          "confidence": 0.795
+        },
+        {
+          "text": "81,000",
+          "confidence": 0.8372
+        },
+        {
+          "text": "‘Momentum Distribution",
+          "confidence": 0.7798
+        },
+        {
+          "text": "80,800",
+          "confidence": 0.775
+        },
+        {
+          "text": "=",
+          "confidence": 0.5788
+        },
+        {
+          "text": "80,600",
+          "confidence": 0.7676
+        },
+        {
+          "text": "A (Strong)",
+          "confidence": 0.7134
+        },
+        {
+          "text": "— Core Data & Risk —",
+          "confidence": 0.8006
+        },
+        {
+          "text": "80,400",
+          "confidence": 0.7678
+        },
+        {
+          "text": "Resonance",
+          "confidence": 0.8129
+        },
+        {
+          "text": "Resonance",
+          "confidence": 0.564
+        },
+        {
+          "text": "Makar Type",
+          "confidence": 0.6776
+        },
+        {
+          "text": "6",
+          "confidence": 0.6396
+        },
+        {
+          "text": "80,200",
+          "confidence": 0.8601
+        },
+        {
+          "text": "Volume Balance",
+          "confidence": 0.7146
+        },
+        {
+          "text": "(7)",
+          "confidence": 0.6373
+        },
+        {
+          "text": "Bottom",
+          "confidence": 0.7079
+        },
+        {
+          "text": "80,000",
+          "confidence": 0.7419
+        },
+        {
+          "text": "Latest Sigrat",
+          "confidence": 0.7669
+        },
+        {
+          "text": "Score",
+          "confidence": 0.9134
+        },
+        {
+          "text": "79,800",
+          "confidence": 0.9557
+        },
+        {
+          "text": "Last Trigger",
+          "confidence": 0.7339
+        },
+        {
+          "text": "21 Bars Ago",
+          "confidence": 0.703
+        },
+        {
+          "text": "‘Fitter",
+          "confidence": 0.6291
+        },
+        {
+          "text": "— Tracking —",
+          "confidence": 0.7806
+        },
+        {
+          "text": "Status",
+          "confidence": 0.6395
+        },
+        {
+          "text": "Current Sk.",
+          "confidence": 0.7087
+        },
+        {
+          "text": "79,200",
+          "confidence": 0.9126
+        },
+        {
+          "text": "79,000",
+          "confidence": 0.9538
+        },
+        {
+          "text": "78,800",
+          "confidence": 0.957
+        },
+        {
+          "text": "78,600",
+          "confidence": 0.9334
+        },
+        {
+          "text": "78,400",
+          "confidence": 0.9474
+        },
+        {
+          "text": "09:00",
+          "confidence": 0.8423
+        },
+        {
+          "text": "10:00",
+          "confidence": 0.8712
+        },
+        {
+          "text": "11:00",
+          "confidence": 0.9342
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.961
+        },
+        {
+          "text": "13:00",
+          "confidence": 0.9584
+        },
+        {
+          "text": "14:00",
+          "confidence": 0.9217
+        },
+        {
+          "text": "15:00",
+          "confidence": 0.9425
+        },
+        {
+          "text": "16:00",
+          "confidence": 0.89
+        },
+        {
+          "text": "17:00",
+          "confidence": 0.9374
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.8886
+        },
+        {
+          "text": "19:00",
+          "confidence": 0.8963
+        },
+        {
+          "text": "20:00",
+          "confidence": 0.854
+        },
+        {
+          "text": "21:00",
+          "confidence": 0.938
+        },
+        {
+          "text": "23:00",
+          "confidence": 0.9061
+        },
+        {
+          "text": "01:00",
+          "confidence": 0.9128
+        },
+        {
+          "text": "02:00",
+          "confidence": 0.7895
+        },
+        {
+          "text": "05:00",
+          "confidence": 0.8159
+        },
+        {
+          "text": "®",
+          "confidence": 0.9146
+        }
+      ]
+    },
+    {
+      "seconds": 7.06,
+      "frame": "04-0007.06s.jpg",
+      "lines": [
+        {
+          "text": "v2",
+          "confidence": 0.9603
+        },
+        {
+          "text": "MIF Monitor —",
+          "confidence": 0.7472
+        },
+        {
+          "text": "81,000",
+          "confidence": 0.8118
+        },
+        {
+          "text": "2%)",
+          "confidence": 0.8102
+        },
+        {
+          "text": "‘Momentum Distribution",
+          "confidence": 0.7868
+        }
+      ]
+    },
+    {
+      "seconds": 8.82,
+      "frame": "05-0008.82s.jpg",
+      "lines": [
+        {
+          "text": "—",
+          "confidence": 0.589
+        },
+        {
+          "text": "=",
+          "confidence": 0.9101
+        },
+        {
+          "text": "v2",
+          "confidence": 0.9468
+        },
+        {
+          "text": "mutts Engine",
+          "confidence": 0.5724
+        },
+        {
+          "text": "MIF Matrix Monitor —",
+          "confidence": 0.7437
+        },
+        {
+          "text": "81,000",
+          "confidence": 0.8048
+        },
+        {
+          "text": "Distribution",
+          "confidence": 0.8854
+        },
+        {
+          "text": "80,800",
+          "confidence": 0.7025
+        },
+        {
+          "text": "1",
+          "confidence": 0.6983
+        },
+        {
+          "text": "80,600",
+          "confidence": 0.6868
+        },
+        {
+          "text": "+ (serong)",
+          "confidence": 0.648
+        },
+        {
+          "text": "Core Data & Risk —",
+          "confidence": 0.7884
+        },
+        {
+          "text": "80,400",
+          "confidence": 0.7426
+        },
+        {
+          "text": "Resonance",
+          "confidence": 0.7596
+        },
+        {
+          "text": "@ Wo Resonance",
+          "confidence": 0.7375
+        },
+        {
+          "text": "Type",
+          "confidence": 0.6988
+        },
+        {
+          "text": "Ranging",
+          "confidence": 0.8474
+        },
+        {
+          "text": "80,200",
+          "confidence": 0.8216
+        },
+        {
+          "text": "Volume Balance",
+          "confidence": 0.7908
+        },
+        {
+          "text": "(Ball Lead (27%)",
+          "confidence": 0.698
+        },
+        {
+          "text": "Bottom",
+          "confidence": 0.6517
+        },
+        {
+          "text": "80,000",
+          "confidence": 0.8735
+        },
+        {
+          "text": "Latest Sigrat",
+          "confidence": 0.7397
+        },
+        {
+          "text": "Score",
+          "confidence": 0.8594
+        },
+        {
+          "text": "79,800",
+          "confidence": 0.9526
+        },
+        {
+          "text": "127",
+          "confidence": 0.7696
+        },
+        {
+          "text": "Last Trigger",
+          "confidence": 0.8182
+        },
+        {
+          "text": "2 Bars Ago",
+          "confidence": 0.8323
+        },
+        {
+          "text": "‘Fitter Status",
+          "confidence": 0.7593
+        },
+        {
+          "text": "79,600",
+          "confidence": 0.9611
+        },
+        {
+          "text": "Position Tracking —",
+          "confidence": 0.8034
+        },
+        {
+          "text": "Current St.",
+          "confidence": 0.7085
+        },
+        {
+          "text": "= —",
+          "confidence": 0.6725
+        },
+        {
+          "text": "78,800",
+          "confidence": 0.9357
+        },
+        {
+          "text": "|",
+          "confidence": 0.7288
+        },
+        {
+          "text": "78,600",
+          "confidence": 0.6066
+        },
+        {
+          "text": "08",
+          "confidence": 0.6704
+        },
+        {
+          "text": "am",
+          "confidence": 0.6238
+        },
+        {
+          "text": "09:00",
+          "confidence": 0.8337
+        },
+        {
+          "text": "10:00",
+          "confidence": 0.9345
+        },
+        {
+          "text": "11:00",
+          "confidence": 0.936
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9389
+        },
+        {
+          "text": "13:00",
+          "confidence": 0.9461
+        },
+        {
+          "text": "14:00",
+          "confidence": 0.9336
+        },
+        {
+          "text": "15:00",
+          "confidence": 0.9178
+        },
+        {
+          "text": "16:00",
+          "confidence": 0.9517
+        },
+        {
+          "text": "17:00",
+          "confidence": 0.9407
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.896
+        },
+        {
+          "text": "19:00",
+          "confidence": 0.8821
+        },
+        {
+          "text": "20:00",
+          "confidence": 0.6633
+        },
+        {
+          "text": "21:00",
+          "confidence": 0.9198
+        },
+        {
+          "text": "2:00",
+          "confidence": 0.8905
+        },
+        {
+          "text": "01:00",
+          "confidence": 0.9561
+        },
+        {
+          "text": "04:00",
+          "confidence": 0.8177
+        },
+        {
+          "text": "05:00",
+          "confidence": 0.9182
+        }
+      ]
+    },
+    {
+      "seconds": 10.59,
+      "frame": "06-0010.59s.jpg",
+      "lines": [
+        {
+          "text": "=",
+          "confidence": 0.5635
+        },
+        {
+          "text": "v2",
+          "confidence": 0.9546
+        },
+        {
+          "text": "Quantum Mutts Engine:",
+          "confidence": 0.5952
+        },
+        {
+          "text": "Matrix Monitor —",
+          "confidence": 0.8816
+        },
+        {
+          "text": "81,000",
+          "confidence": 0.8683
+        },
+        {
+          "text": "Distribution",
+          "confidence": 0.896
+        },
+        {
+          "text": "80,800",
+          "confidence": 0.7928
+        },
+        {
+          "text": "80,600",
+          "confidence": 0.7942
+        },
+        {
+          "text": "4",
+          "confidence": 0.611
+        },
+        {
+          "text": "80,400",
+          "confidence": 0.7443
+        },
+        {
+          "text": "— Core Data & Risk —",
+          "confidence": 0.8527
+        },
+        {
+          "text": "=",
+          "confidence": 0.7165
+        },
+        {
+          "text": "Resonance",
+          "confidence": 0.8854
+        },
+        {
+          "text": "© Wo Resonance",
+          "confidence": 0.8154
+        },
+        {
+          "text": "‘Volume Balance",
+          "confidence": 0.7542
+        },
+        {
+          "text": "‘Market Type",
+          "confidence": 0.6381
+        },
+        {
+          "text": "80,200",
+          "confidence": 0.8007
+        },
+        {
+          "text": "Signats —",
+          "confidence": 0.6887
+        },
+        {
+          "text": "80,000",
+          "confidence": 0.8712
+        },
+        {
+          "text": "Latest",
+          "confidence": 0.8256
+        },
+        {
+          "text": "Signal Score",
+          "confidence": 0.7388
+        },
+        {
+          "text": "79,800",
+          "confidence": 0.8663
+        },
+        {
+          "text": "Current",
+          "confidence": 0.6321
+        },
+        {
+          "text": "Last Trigger",
+          "confidence": 0.7867
+        },
+        {
+          "text": "Ago",
+          "confidence": 0.9106
+        },
+        {
+          "text": "Fitter Status",
+          "confidence": 0.6666
+        },
+        {
+          "text": "79,600",
+          "confidence": 0.9579
+        },
+        {
+          "text": "— Tracking —",
+          "confidence": 0.779
+        },
+        {
+          "text": "Status",
+          "confidence": 0.7651
+        },
+        {
+          "text": "Current",
+          "confidence": 0.7428
+        },
+        {
+          "text": "i",
+          "confidence": 0.6946
+        },
+        {
+          "text": "—",
+          "confidence": 0.6401
+        },
+        {
+          "text": "78,600",
+          "confidence": 0.9558
+        },
+        {
+          "text": "as",
+          "confidence": 0.5561
+        },
+        {
+          "text": "78,400",
+          "confidence": 0.8803
+        },
+        {
+          "text": "09:00",
+          "confidence": 0.873
+        },
+        {
+          "text": "10:00",
+          "confidence": 0.9076
+        },
+        {
+          "text": "11:00",
+          "confidence": 0.9195
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9396
+        },
+        {
+          "text": "13:00",
+          "confidence": 0.9133
+        },
+        {
+          "text": "14:00",
+          "confidence": 0.9324
+        },
+        {
+          "text": "15:00",
+          "confidence": 0.9517
+        },
+        {
+          "text": "16:00",
+          "confidence": 0.9494
+        },
+        {
+          "text": "17:00",
+          "confidence": 0.9585
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.9467
+        },
+        {
+          "text": "19:00",
+          "confidence": 0.9409
+        },
+        {
+          "text": "20:00",
+          "confidence": 0.9094
+        },
+        {
+          "text": "21:00",
+          "confidence": 0.9503
+        },
+        {
+          "text": "22:00",
+          "confidence": 0.7721
+        },
+        {
+          "text": "23:00",
+          "confidence": 0.919
+        },
+        {
+          "text": "2%",
+          "confidence": 0.7052
+        },
+        {
+          "text": "01:00",
+          "confidence": 0.944
+        },
+        {
+          "text": "02:00",
+          "confidence": 0.9478
+        },
+        {
+          "text": "03:00",
+          "confidence": 0.9162
+        },
+        {
+          "text": "04:00",
+          "confidence": 0.8359
+        },
+        {
+          "text": "05:00",
+          "confidence": 0.8272
+        }
+      ]
+    },
+    {
+      "seconds": 12.35,
+      "frame": "07-0012.35s.jpg",
+      "lines": [
+        {
+          "text": "=I",
+          "confidence": 0.5703
+        },
+        {
+          "text": "2",
+          "confidence": 0.7547
+        },
+        {
+          "text": "Quantum mutts Engine:",
+          "confidence": 0.6209
+        },
+        {
+          "text": "81,000",
+          "confidence": 0.8208
+        },
+        {
+          "text": "Distribution",
+          "confidence": 0.9057
+        },
+        {
+          "text": "121",
+          "confidence": 0.7052
+        },
+        {
+          "text": "80,800",
+          "confidence": 0.8179
+        },
+        {
+          "text": "i",
+          "confidence": 0.5678
+        },
+        {
+          "text": "--",
+          "confidence": 0.7414
+        },
+        {
+          "text": "(strong)",
+          "confidence": 0.6126
+        },
+        {
+          "text": "80,600",
+          "confidence": 0.8014
+        },
+        {
+          "text": "— Core Data & Risk —",
+          "confidence": 0.8156
+        },
+        {
+          "text": "80,400",
+          "confidence": 0.7777
+        },
+        {
+          "text": "Resonance",
+          "confidence": 0.8641
+        },
+        {
+          "text": "=",
+          "confidence": 0.6951
+        },
+        {
+          "text": "High Resonance",
+          "confidence": 0.8625
+        }
+      ]
+    }
+  ]
+}

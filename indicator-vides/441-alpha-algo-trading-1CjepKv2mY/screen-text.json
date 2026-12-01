@@ -1,0 +1,373 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "ance",
+          "confidence": 0.7533
+        },
+        {
+          "text": "05 Min Timeframe Indicator setup link @ in bio",
+          "confidence": 0.933
+        },
+        {
+          "text": "798.90",
+          "confidence": 0.5962
+        },
+        {
+          "text": "Coin",
+          "confidence": 0.719
+        },
+        {
+          "text": "mon",
+          "confidence": 0.5847
+        },
+        {
+          "text": "h",
+          "confidence": 0.7877
+        },
+        {
+          "text": "mo",
+          "confidence": 0.7532
+        },
+        {
+          "text": "mo",
+          "confidence": 0.5894
+        }
+      ]
+    },
+    {
+      "seconds": 2.68,
+      "frame": "01-0002.68s.jpg",
+      "lines": [
+        {
+          "text": "Binance",
+          "confidence": 0.9195
+        },
+        {
+          "text": "05 Min Timeframe Indicator setup link @ in bio",
+          "confidence": 0.9202
+        },
+        {
+          "text": "Binanca Coin",
+          "confidence": 0.562
+        },
+        {
+          "text": "Binance",
+          "confidence": 0.7541
+        },
+        {
+          "text": "or",
+          "confidence": 0.5621
+        },
+        {
+          "text": "mon",
+          "confidence": 0.6305
+        },
+        {
+          "text": "mo",
+          "confidence": 0.7114
+        },
+        {
+          "text": "—",
+          "confidence": 0.6872
+        },
+        {
+          "text": "E",
+          "confidence": 0.6194
+        },
+        {
+          "text": "mo",
+          "confidence": 0.6943
+        },
+        {
+          "text": "=",
+          "confidence": 0.9023
+        },
+        {
+          "text": "me",
+          "confidence": 0.6341
+        },
+        {
+          "text": "=",
+          "confidence": 0.7184
+        }
+      ]
+    },
+    {
+      "seconds": 5.37,
+      "frame": "02-0005.37s.jpg",
+      "lines": [
+        {
+          "text": "Binance",
+          "confidence": 0.9158
+        },
+        {
+          "text": "05 Min Timeframe Indicator setup link @ in bio",
+          "confidence": 0.9182
+        },
+        {
+          "text": "Binance Coin / TetherUS 5  Binance",
+          "confidence": 0.793
+        },
+        {
+          "text": "moo",
+          "confidence": 0.711
+        },
+        {
+          "text": "mo",
+          "confidence": 0.6366
+        },
+        {
+          "text": "4",
+          "confidence": 0.7337
+        },
+        {
+          "text": "m0",
+          "confidence": 0.5579
+        },
+        {
+          "text": "|",
+          "confidence": 0.5522
+        },
+        {
+          "text": "ay",
+          "confidence": 0.5509
+        }
+      ]
+    },
+    {
+      "seconds": 8.05,
+      "frame": "03-0008.05s.jpg",
+      "lines": [
+        {
+          "text": "Binance",
+          "confidence": 0.9158
+        },
+        {
+          "text": "05 Min Timeframe Indicator setup link @ in bio",
+          "confidence": 0.9219
+        }
+      ]
+    },
+    {
+      "seconds": 10.73,
+      "frame": "04-0010.73s.jpg",
+      "lines": [
+        {
+          "text": "Bina",
+          "confidence": 0.9637
+        },
+        {
+          "text": "05",
+          "confidence": 0.9571
+        },
+        {
+          "text": "Coin",
+          "confidence": 0.7133
+        },
+        {
+          "text": "Timeframe Indicator setup link in bio",
+          "confidence": 0.9585
+        },
+        {
+          "text": "000",
+          "confidence": 0.5556
+        },
+        {
+          "text": "mo",
+          "confidence": 0.6428
+        },
+        {
+          "text": "ma",
+          "confidence": 0.6415
+        },
+        {
+          "text": "00",
+          "confidence": 0.6872
+        },
+        {
+          "text": "nm",
+          "confidence": 0.5554
+        },
+        {
+          "text": "“ii",
+          "confidence": 0.7159
+        }
+      ]
+    },
+    {
+      "seconds": 13.42,
+      "frame": "05-0013.42s.jpg",
+      "lines": [
+        {
+          "text": "Binance",
+          "confidence": 0.9199
+        },
+        {
+          "text": "=",
+          "confidence": 0.6989
+        },
+        {
+          "text": "|",
+          "confidence": 0.8321
+        }
+      ]
+    },
+    {
+      "seconds": 16.1,
+      "frame": "06-0016.10s.jpg",
+      "lines": [
+        {
+          "text": "@ Bitcoin/ U.S. Dollar @",
+          "confidence": 0.6563
+        },
+        {
+          "text": "65,805 +185 (+0.28%)",
+          "confidence": 0.8896
+        },
+        {
+          "text": "92,000",
+          "confidence": 0.9113
+        },
+        {
+          "text": "88,000",
+          "confidence": 0.7874
+        },
+        {
+          "text": "84,000",
+          "confidence": 0.8774
+        },
+        {
+          "text": "i",
+          "confidence": 0.8417
+        },
+        {
+          "text": "80,000",
+          "confidence": 0.7186
+        },
+        {
+          "text": "Analysis hub",
+          "confidence": 0.9533
+        },
+        {
+          "text": "&",
+          "confidence": 0.7161
+        },
+        {
+          "text": "Layout setup",
+          "confidence": 0.9436
+        },
+        {
+          "text": "Manage Unnamed.",
+          "confidence": 0.7826
+        },
+        {
+          "text": "6",
+          "confidence": 0.8668
+        },
+        {
+          "text": "New",
+          "confidence": 0.9676
+        },
+        {
+          "text": "Save",
+          "confidence": 0.954
+        },
+        {
+          "text": "Open",
+          "confidence": 0.8972
+        },
+        {
+          "text": "Trade with your broker",
+          "confidence": 0.9691
+        },
+        {
+          "text": "TOOLS",
+          "confidence": 0.9052
+        },
+        {
+          "text": "@",
+          "confidence": 0.8929
+        }
+      ]
+    },
+    {
+      "seconds": 18.78,
+      "frame": "07-0018.78s.jpg",
+      "lines": [
+        {
+          "text": "<",
+          "confidence": 0.9083
+        },
+        {
+          "text": "Search",
+          "confidence": 0.9665
+        },
+        {
+          "text": "( Q Alpha",
+          "confidence": 0.9048
+        },
+        {
+          "text": "Alpha Alg...",
+          "confidence": 0.7167
+        },
+        {
+          "text": "alpha_algo_tra...",
+          "confidence": 0.7764
+        },
+        {
+          "text": "vy IRL Bi...",
+          "confidence": 0.8257
+        },
+        {
+          "text": "Alpha_Aigo_lab",
+          "confidence": 0.7753
+        },
+        {
+          "text": "AlgoAlpha",
+          "confidence": 0.7071
+        },
+        {
+          "text": "Alpha Schaff...",
+          "confidence": 0.9194
+        },
+        {
+          "text": "Cloud",
+          "confidence": 0.9098
+        },
+        {
+          "text": "DjserkanBycall",
+          "confidence": 0.8689
+        },
+        {
+          "text": "OrcChieftain",
+          "confidence": 0.8202
+        },
+        {
+          "text": "Patient",
+          "confidence": 0.8666
+        },
+        {
+          "text": "vy The",
+          "confidence": 0.7205
+        },
+        {
+          "text": "Alpha-Capital",
+          "confidence": 0.8672
+        },
+        {
+          "text": "kt",
+          "confidence": 0.7305
+        },
+        {
+          "text": "@",
+          "confidence": 0.8724
+        }
+      ]
+    }
+  ]
+}

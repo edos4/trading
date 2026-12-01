@@ -1,0 +1,17 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:27:17.082189+00:00",
+  "language": "en",
+  "language_probability": 0.827907919883728,
+  "duration": 6.7555625,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.64,
+      "text": "yeah yeah yeah the sun isn't up and the room is still cold the story of power the shit",
+      "avg_logprob": -0.34,
+      "no_speech_prob": 0.635
+    }
+  ]
+}

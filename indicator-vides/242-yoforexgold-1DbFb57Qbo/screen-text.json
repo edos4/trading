@@ -1,0 +1,112 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "| |",
+          "confidence": 0.824
+        }
+      ]
+    },
+    {
+      "seconds": 3.27,
+      "frame": "01-0003.27s.jpg",
+      "lines": [
+        {
+          "text": "i ha Ah a",
+          "confidence": 0.7618
+        },
+        {
+          "text": "i,",
+          "confidence": 0.6041
+        },
+        {
+          "text": "aA",
+          "confidence": 0.6022
+        }
+      ]
+    },
+    {
+      "seconds": 6.54,
+      "frame": "02-0006.54s.jpg",
+      "lines": [
+        {
+          "text": "=",
+          "confidence": 0.5945
+        },
+        {
+          "text": "tt",
+          "confidence": 0.7741
+        }
+      ]
+    },
+    {
+      "seconds": 9.82,
+      "frame": "03-0009.82s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 13.09,
+      "frame": "04-0013.09s.jpg",
+      "lines": [
+        {
+          "text": "=",
+          "confidence": 0.6129
+        }
+      ]
+    },
+    {
+      "seconds": 16.36,
+      "frame": "05-0016.36s.jpg",
+      "lines": [
+        {
+          "text": "if",
+          "confidence": 0.9317
+        },
+        {
+          "text": "tt",
+          "confidence": 0.6772
+        }
+      ]
+    },
+    {
+      "seconds": 19.63,
+      "frame": "06-0019.63s.jpg",
+      "lines": [
+        {
+          "text": "tt",
+          "confidence": 0.8872
+        }
+      ]
+    },
+    {
+      "seconds": 22.91,
+      "frame": "07-0022.91s.jpg",
+      "lines": [
+        {
+          "text": "i",
+          "confidence": 0.725
+        },
+        {
+          "text": "|",
+          "confidence": 0.882
+        },
+        {
+          "text": "|",
+          "confidence": 0.5971
+        },
+        {
+          "text": "v=",
+          "confidence": 0.8716
+        },
+        {
+          "text": "5.",
+          "confidence": 0.7732
+        }
+      ]
+    }
+  ]
+}

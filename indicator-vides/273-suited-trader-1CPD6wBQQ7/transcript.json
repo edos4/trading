@@ -1,0 +1,101 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:26:50.224510+00:00",
+  "language": "en",
+  "language_probability": 0.9992793202400208,
+  "duration": 57.1893125,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.08,
+      "text": "If you see me on your timeline, you know I'm dropping gems. Check this out.",
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 4.08,
+      "end": 8.72,
+      "text": "So which of these highs is your liquidity? Is it this high? Is it this low? Is it this high?",
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 8.72,
+      "end": 12.8,
+      "text": "Is it this low? You probably don't know, so I'm going to show you. Remember, in a downtrend,",
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 12.8,
+      "end": 17.36,
+      "text": "your internal highs that leads to a low and breaks underneath the low that it came from",
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 17.36,
+      "end": 21.84,
+      "text": "are considered levels of liquidity. So when you have this internal high leads to this low,",
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 21.84,
+      "end": 26.0,
+      "text": "breaking underneath this low that it came from, this becomes your level of liquidity.",
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.028
+    },
+    {
+      "start": 26.0,
+      "end": 30.56,
+      "text": "This low here led to this internal high, but it did not lead to a break, so therefore this",
+      "avg_logprob": -0.143,
+      "no_speech_prob": 0.088
+    },
+    {
+      "start": 30.56,
+      "end": 36.4,
+      "text": "can be liquidity. So if price sweeps this level, you should not look for a sell from this level",
+      "avg_logprob": -0.143,
+      "no_speech_prob": 0.088
+    },
+    {
+      "start": 36.4,
+      "end": 41.12,
+      "text": "because you will get taken out, because this is your level of liquidity, because this was the high",
+      "avg_logprob": -0.143,
+      "no_speech_prob": 0.088
+    },
+    {
+      "start": 41.12,
+      "end": 45.28,
+      "text": "that broke to this low, breaking under this low that led to this high. So therefore,",
+      "avg_logprob": -0.143,
+      "no_speech_prob": 0.088
+    },
+    {
+      "start": 45.28,
+      "end": 50.16,
+      "text": "this needs to be taken and we will sell from this protected high. Short position two,",
+      "avg_logprob": -0.143,
+      "no_speech_prob": 0.088
+    },
+    {
+      "start": 50.16,
+      "end": 54.72,
+      "text": "above liquidity, cover the protected high, just watch price melt from there and hit your",
+      "avg_logprob": -0.143,
+      "no_speech_prob": 0.088
+    },
+    {
+      "start": 54.72,
+      "end": 57.12,
+      "text": "T.P. Hit the link in my bio to learn more.",
+      "avg_logprob": -0.397,
+      "no_speech_prob": 0.059
+    }
+  ]
+}

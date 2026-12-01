@@ -1,0 +1,321 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "This Is Exactly What | Need!",
+          "confidence": 0.9018
+        },
+        {
+          "text": "WWW.THELIQUIDITYMYSTERY.COM",
+          "confidence": 0.9053
+        }
+      ]
+    },
+    {
+      "seconds": 3.3,
+      "frame": "01-0003.30s.jpg",
+      "lines": [
+        {
+          "text": "This Is Exactly What | Need!",
+          "confidence": 0.9195
+        },
+        {
+          "text": "WWW.THELIQUIDITYMYSTERY.COM",
+          "confidence": 0.9022
+        },
+        {
+          "text": "|",
+          "confidence": 0.8329
+        },
+        {
+          "text": "|",
+          "confidence": 0.704
+        }
+      ]
+    },
+    {
+      "seconds": 6.6,
+      "frame": "02-0006.60s.jpg",
+      "lines": [
+        {
+          "text": "This Is Exactly What | Need!",
+          "confidence": 0.9138
+        },
+        {
+          "text": "WWW.THELIQUIDITYMYSTERY.COM",
+          "confidence": 0.9084
+        },
+        {
+          "text": "|",
+          "confidence": 0.6588
+        },
+        {
+          "text": "fos",
+          "confidence": 0.81
+        },
+        {
+          "text": "|",
+          "confidence": 0.9405
+        },
+        {
+          "text": "|",
+          "confidence": 0.8213
+        },
+        {
+          "text": "|",
+          "confidence": 0.7645
+        },
+        {
+          "text": "|",
+          "confidence": 0.8907
+        },
+        {
+          "text": "|!",
+          "confidence": 0.5634
+        },
+        {
+          "text": "|",
+          "confidence": 0.9455
+        }
+      ]
+    },
+    {
+      "seconds": 9.89,
+      "frame": "03-0009.89s.jpg",
+      "lines": [
+        {
+          "text": "This Is Exactly What | Need!",
+          "confidence": 0.9382
+        },
+        {
+          "text": "WWW.THELIQUIDITYMYSTERY.COM",
+          "confidence": 0.9108
+        },
+        {
+          "text": ". |",
+          "confidence": 0.7538
+        },
+        {
+          "text": "|",
+          "confidence": 0.8213
+        },
+        {
+          "text": "|",
+          "confidence": 0.906
+        },
+        {
+          "text": "|",
+          "confidence": 0.9455
+        },
+        {
+          "text": "J",
+          "confidence": 0.5852
+        }
+      ]
+    },
+    {
+      "seconds": 13.19,
+      "frame": "04-0013.19s.jpg",
+      "lines": [
+        {
+          "text": "This Is Exactly What | Need!",
+          "confidence": 0.9053
+        },
+        {
+          "text": "WWW.THELIQUIDITYMYSTERY.COM",
+          "confidence": 0.9106
+        },
+        {
+          "text": "Fol",
+          "confidence": 0.6308
+        },
+        {
+          "text": "h",
+          "confidence": 0.5806
+        },
+        {
+          "text": "|",
+          "confidence": 0.8632
+        },
+        {
+          "text": ",",
+          "confidence": 0.5775
+        },
+        {
+          "text": "|",
+          "confidence": 0.9348
+        },
+        {
+          "text": "|",
+          "confidence": 0.8073
+        },
+        {
+          "text": "|",
+          "confidence": 0.8103
+        },
+        {
+          "text": "|",
+          "confidence": 0.9468
+        },
+        {
+          "text": "|",
+          "confidence": 0.9365
+        },
+        {
+          "text": "Order Block",
+          "confidence": 0.967
+        }
+      ]
+    },
+    {
+      "seconds": 16.49,
+      "frame": "05-0016.49s.jpg",
+      "lines": [
+        {
+          "text": "This Is Exactly What I Need!",
+          "confidence": 0.934
+        },
+        {
+          "text": "WWW.THELIQUIDITYMYSTERY.COM",
+          "confidence": 0.9116
+        },
+        {
+          "text": "BSL",
+          "confidence": 0.9696
+        },
+        {
+          "text": "|!",
+          "confidence": 0.8177
+        },
+        {
+          "text": ",",
+          "confidence": 0.6163
+        },
+        {
+          "text": "|",
+          "confidence": 0.7589
+        },
+        {
+          "text": "I",
+          "confidence": 0.5535
+        },
+        {
+          "text": "|",
+          "confidence": 0.7976
+        },
+        {
+          "text": "|",
+          "confidence": 0.8322
+        },
+        {
+          "text": "il",
+          "confidence": 0.9225
+        },
+        {
+          "text": "|",
+          "confidence": 0.9377
+        }
+      ]
+    },
+    {
+      "seconds": 19.79,
+      "frame": "06-0019.79s.jpg",
+      "lines": [
+        {
+          "text": "This Is Exactly What I Need!",
+          "confidence": 0.934
+        },
+        {
+          "text": "WWW.THELIQUIDITYMYSTERY.COM",
+          "confidence": 0.9116
+        },
+        {
+          "text": ". |",
+          "confidence": 0.7822
+        },
+        {
+          "text": "|",
+          "confidence": 0.7484
+        },
+        {
+          "text": "I",
+          "confidence": 0.5535
+        },
+        {
+          "text": "|",
+          "confidence": 0.7976
+        },
+        {
+          "text": "|",
+          "confidence": 0.9495
+        },
+        {
+          "text": "il",
+          "confidence": 0.9225
+        },
+        {
+          "text": "|",
+          "confidence": 0.9377
+        }
+      ]
+    },
+    {
+      "seconds": 23.08,
+      "frame": "07-0023.08s.jpg",
+      "lines": [
+        {
+          "text": "This Is Exactly What | Need!",
+          "confidence": 0.9361
+        },
+        {
+          "text": "WWW.THELIQUIDITYMYSTERY.COM",
+          "confidence": 0.9019
+        },
+        {
+          "text": "|",
+          "confidence": 0.7862
+        },
+        {
+          "text": ". |",
+          "confidence": 0.6592
+        },
+        {
+          "text": "|",
+          "confidence": 0.6319
+        },
+        {
+          "text": "1",
+          "confidence": 0.5711
+        },
+        {
+          "text": "|",
+          "confidence": 0.7813
+        },
+        {
+          "text": "|",
+          "confidence": 0.6329
+        },
+        {
+          "text": "| |",
+          "confidence": 0.8607
+        },
+        {
+          "text": "PCP",
+          "confidence": 0.8541
+        },
+        {
+          "text": "|",
+          "confidence": 0.6419
+        },
+        {
+          "text": "Order Block",
+          "confidence": 0.9669
+        }
+      ]
+    }
+  ]
+}

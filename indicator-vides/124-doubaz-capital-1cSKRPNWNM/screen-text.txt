@@ -1,0 +1,211 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+—
+
+[5.27s frame 01-0005.27s.jpg]
+yt
+—
+oo
+|
+where you said it would
+
+[10.55s frame 02-0010.55s.jpg]
+01 — THE SETUP
+NQ FUTURES -1 MIN - 6 OCT 2026
+31,620
+31,600
+
+[15.82s frame 03-0015.82s.jpg]
+01 — THE SETUP
+NQ FUTURES -1 6 OCT 2026
+HIGH 11:15
+31,620
+31,580
+31,560
+31,540
+then rolled over.
+
+[21.10s frame 04-0021.10s.jpg]
+O01 — THE SETUP
+NQ FUTURES -1 MIN - 6 OCT 2026
+HIGH 11:15
+31,620
+ORT 31,598.00
+31,580
+31,560
+31,540
+ninety-eight
+
+[26.37s frame 05-0026.37s.jpg]
+02 — THE NOISE PROBLEM
+NQ FUTURES -1 6 OCT 2026 - REGULAR SESSION
+fixed stop
+8 pts
+
+[31.64s frame 06-0031.64s.jpg]
+02 — THE NOISE PROBLEM
+NQ FUTURES -1 MIN - 6 OCT 2026 - REGULAR SESSION
+avg I-min
+fixed stop
+candle
+8 pts
+10.6 pts
+1 eight-point stop
+
+[36.92s frame 07-0036.92s.jpg]
+02 — THE NOISE PROBLEM
+NQ FUTURES -1 MIN - 6 OCT 2026 - REGULAR SESSION
+Smaller than one normal candle
+avg I-min
+fixed stop
+candle
+8 pts
+10.6 pts
+That's not a stop.
+
+[42.19s frame 08-0042.19s.jpg]
+03 — SAME TRADE, TWO STOPS
+NQ FUTURES -1 MIN - 6 OCT 2026
+FIXED 8-PT STOP
+STRUCTURE STOP
+stop 31,606.00
+2 pts above the high - 31,618.50
+il
+trade twice.
+
+[47.46s frame 09-0047.46s.jpg]
+03 — SAME TRADE, TWO STOPS
+NQ FUTURES -1 6 OCT 2026
+FIXED 8-PT STOP
+STRUCTURE STOP
+stop 31,606.00
+2 pts the high - 31,618.50
+i
+-
+ee ee
+|
+|
+tick. The
+
+[52.74s frame 10-0052.74s.jpg]
+03 — SAME TRADE, TWO STOPS
+NQ FUTURES -1 MIN - 6 OCT 2026
+FIXED 8-PT STOP
+STRUCTURE STOP
+stop 31,606.00
+|
+/
+2 pts above the high -
+i
+ee ee
+ee
+|
+actually wrong.
+
+[58.01s frame 11-0058.01s.jpg]
+03 — SAME TRADE, TWO STOPS
+NQ FUTURES -1 MIN - 6 OCT 2026
+FIXED 8-PT STOP
+STRUCTURE STOP
+stop 31,606.00
+2 pts above the high - 31,618.50
+ee
+ee
+=
+|
+|
+|
+M
+highest price after entry 31,606.25 - 12.25 pts from the structure
+stop
+minutes later the
+
+[63.29s frame 12-0063.29s.jpg]
+04 — SAME $, FEWER CONTRACTS
+$500 RISK - MICRO NASDAQ (MNQ $2/PT)
+But a wider stop
+
+[68.56s frame 13-0068.56s.jpg]
+04 — SAME $, FEWER CONTRACTS
+$500 RISK - MICRO NASDAQ (MNQ $2/PT)
+With a five hundred dollar
+
+[73.83s frame 14-0073.83s.jpg]
+04 — SAME $, FEWER CONTRACTS
+$500 RISK - MICRO NASDAQ (MNQ $2/PT)
+8-pt stop
+31MNQ
+$496 at risk
+The structure stop
+
+[79.11s frame 15-0079.11s.jpg]
+04 — SAME $, FEWER CONTRACTS
+$500 RISK - MICRO NASDAQ (MNQ $2/PT)
+8-pt stop
+20.5-pt stop
+31MNQ
+12 MNQ
+$496 at risk
+$492 at risk
+only one of them survived
+
+[84.38s frame 16-0084.38s.jpg]
+— WHERE NOT TO PUT STOPS
+AND WHAT TO DO INSTEAD
+stops exactly
+
+[89.65s frame 17-0089.65s.jpg]
+— WHERE NOT TO PUT STOPS
+AND WHAT TO DO INSTEAD
+Exactly on the obvious high
+x
+everyone's stop sits there
+number
+31,600.00, 31,650.00...
+Arandom number of points
+8 pts says nothing about the chart
+of points. Give
+
+[94.93s frame 18-0094.93s.jpg]
+STOP PLACEMENT CHECKLIST
+SAVE THIS
+So: put
+
+[100.20s frame 19-0100.20s.jpg]
+STOP PLACEMENT CHECKLIST
+SAVE THIS
+Where the idea is wrong
+not where it feels comfortable
+Beyond structure + buffer
+@)
+a few points past the high / low
+Bigger than the noise
+@)
+check the normal candle size
+the noise, size
+
+[105.48s frame 20-0105.48s.jpg]
+STOP PLACEMENT CHECKLIST
+SAVE THIS
+Where
+ide
+not
+G Bevend cture +
+buffer
+a few points pigh
+Bigger than the noise
+check the normal candle size
+Size from the stop
+®
+wider stop — fewer contracts
+Never move it further
+only toward profit, never away
+
+[110.75s frame 21-0110.75s.jpg]
+Follow for Episode 10
+DOUBAZ CAPITAL
+( )
+Educational content only. Not financial advice.
+Futures trading involves substantial risk of loss. Past
+examples do not guarantee future results.

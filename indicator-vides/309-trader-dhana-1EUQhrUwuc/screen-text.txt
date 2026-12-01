@@ -1,0 +1,53 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+Ta
+et
+Break
+2 valley
+1 valley
+100 %
+100
+
+[4.64s frame 01-0004.64s.jpg]
+
+[9.28s frame 02-0009.28s.jpg]
+4
+
+[13.92s frame 03-0013.92s.jpg]
+Target
+Break
+2 vall
+00
+VALLEY #3
+BREA
+
+[18.56s frame 04-0018.56s.jpg]
+Break
+2 vall
+VALLEY #3
+BREA
+ENTRY LONC
+
+[23.20s frame 05-0023.20s.jpg]
+alley
+ern
+\B=CD
+EA
+
+[27.84s frame 06-0027.84s.jpg]
+Target
+Break
+ley
+2 valley
+00
+ID
+TARGET
+¥
+STOP-LOSS
+
+[32.48s frame 07-0032.48s.jpg]
+alley
+RG
+|
+og

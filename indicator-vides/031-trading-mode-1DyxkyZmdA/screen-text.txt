@@ -1,0 +1,32 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+RS! Strategy
+
+[2.16s frame 01-0002.16s.jpg]
+RS! Strategy
+|
+|,
+
+[4.32s frame 02-0004.32s.jpg]
+RS! Strategy
+|
+|,
+
+[6.48s frame 03-0006.48s.jpg]
+RS! Strategy
+
+[8.64s frame 04-0008.64s.jpg]
+RS! Strategy
+
+[10.80s frame 05-0010.80s.jpg]
+RS! Strategy
+
+[12.96s frame 06-0012.96s.jpg]
+RS! Strategy
+\"
+
+[15.12s frame 07-0015.12s.jpg]
+RS! Strategy
+Target
+Bullish RSI Divergence

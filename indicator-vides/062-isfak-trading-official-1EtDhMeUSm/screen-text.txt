@@ -1,0 +1,51 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+TRAP ODEDR BLOCK
+ORDER BLOCK
+af |
+|
+
+[2.13s frame 01-0002.13s.jpg]
+TRAP ODEDR BLOCK
+ORDER BLOCK
+af |
+i
+|
+
+[4.25s frame 02-0004.25s.jpg]
+TRAP ODEDR BLOCK
+ORDER BLOCK
+af |
+i
+|
+
+[6.38s frame 03-0006.38s.jpg]
+TRAP ODEDR BLOCK
+ORDER BLOCK
+af |
+iy
+
+[8.50s frame 04-0008.50s.jpg]
+TRAP ODEDR BLOCK
+ORDER BLOCK
+af |
+iy
+
+[10.63s frame 05-0010.63s.jpg]
+TRAP ODEDR BLOCK
+ORDER BLOCK
+af |
+iy
+
+[12.76s frame 06-0012.76s.jpg]
+TRAP ODEDR BLOCK
+ORDER BLOCK
+af |
+iy
+
+[14.88s frame 07-0014.88s.jpg]
+TRAP ODEDR BLOCK
+ORDER BLOCK
+af |
+iy

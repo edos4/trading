@@ -1,0 +1,146 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0005.44] Right here is a bullish trend. Most indicators would tell you to buy. But when I checked this
+[0005.44–0010.16] powerful trading tool I'm about to show you, it showed something completely different. The
+[0010.16–0015.12] buying pressure was weak, barely 12%. A few candles later, the price dropped,
+[0015.12–0019.84] stopping you out if you had taken the trade. Now look at this setup. Same bullish trend,
+[0019.84–0024.80] but this time the tool showed 65% buying pressure. If you took this trade, you'd
+[0024.80–0029.36] have caught a clean move up with almost no pullback. So what's this powerful tool that
+[0029.36–0034.32] made the difference. It's called the volumatic indicator and in this video I'll show you exactly
+[0034.32–0040.00] how it works. Let's get into it. First, head over to trading view and type in volumatic variable
+[0040.00–0046.48] index. Make sure you select the one by big beluga. I'm using the 15 minute time frame on GBPJPY,
+[0046.48–0050.96] but don't worry this works on any market, any time frame. Now this isn't your regular
+[0050.96–0055.76] trend indicator as most of them just show you the trend. This one shows you the actual
+[0055.76–0058.68] buying and selling pressure behind every move.
+[0058.68–0061.60] Let me show you what makes this indicator so special.
+[0061.60–0066.40] You've got the video line forming a trend cloud, green for bullish, red for bearish.
+[0066.40–0067.84] Pretty standard stuff, right?
+[0067.84–0069.40] But here's where it gets interesting.
+[0069.40–0071.48] See this volume table right here?
+[0071.48–0073.72] This is where the real magic happens.
+[0073.72–0079.20] The buy volume for all the bullish candles was 65,000, while the sell volume for
+[0079.20–0082.28] all the bearish candles was 49,000.
+[0082.28–0086.60] Now if you take the difference between the buy volume and the sell volume expressed as
+[0086.60–0090.16] a percentage, you'll get something we call the delta volume.
+[0090.16–0095.52] So the delta volume for this particular bullish trend was 27.9%.
+[0095.52–0098.90] This number tells you exactly how strong the trend is.
+[0098.90–0103.84] When delta volume goes above 30%, it's an indicator you've got a strong trend.
+[0103.84–0105.08] Above 50%?
+[0105.08–0106.08] Even better.
+[0106.08–0108.86] But when it drops below 10%, that's your warning sign.
+[0108.86–0111.04] A sign that the trend's getting weak.
+[0111.04–0114.08] Now finding entries like this is a great start.
+[0114.08–0120.24] But if you want to become a top 1% trader, you need top 1% trading tools.
+[0120.24–0125.52] Tools that not only avoid bad trades during sideways markets, but also catch the next
+[0125.52–0126.92] big move early.
+[0126.92–0130.04] The good news, we built a tool that does exactly that.
+[0130.04–0131.04] And the best part?
+[0131.04–0132.20] It's completely free.
+[0132.20–0135.60] You can claim it now by clicking the top link in the description.
+[0135.60–0140.36] So before we get to the actual trading strategy, let's nail in your settings perfectly.
+[0140.36–0142.60] Because this is where most traders get it wrong.
+[0142.60–0147.48] The video line is critical, as it controls how sensitive your indicator is.
+[0147.48–0151.00] Set it too short, you'll get lots of signals, but tons of noise.
+[0151.00–0154.88] Too long, and you'll get cleaner signals, but you'll be late to every move.
+[0154.88–0158.96] And after testing every possible setting, here's what works best.
+[0158.96–0162.10] Find the middle ground, not too quick, and not too slow.
+[0162.10–0163.72] Think of it like tuning a radio.
+[0163.72–0165.84] You want clear signal, no static.
+[0165.84–0170.86] Now, there are three ways to use this tool, and each one's better than the last.
+[0170.86–0173.38] First is the basic trend identification.
+[0173.38–0176.50] Green cloud means bullish, red means bearish.
+[0176.50–0177.50] Simple enough, right?
+[0177.50–0181.14] So when the trend shifts, the cloud changes color instantly.
+[0181.14–0183.82] No lag or waiting for confirmations.
+[0183.82–0188.78] Now when price starts moving up, you'll see that green cloud form before most other
+[0188.78–0191.82] indicators even register the change.
+[0191.82–0194.10] Same thing when the market turns bearish.
+[0194.10–0196.78] cloud appears right at the turning point.
+[0196.78–0200.46] But don't click away yet, because this is just the beginning.
+[0200.46–0202.70] Second, we've got trend strength.
+[0202.70–0204.98] Remember that delta volume we talked about?
+[0204.98–0206.88] This is where it really shines.
+[0206.88–0211.22] When you see it climb above 30%, that's your green light for longs.
+[0211.22–0217.34] For shorts, you want to see it drop below minus 30%, simple but really powerful.
+[0217.34–0220.14] Anything less and you're just gambling with your money.
+[0220.14–0221.50] Let me show you what I mean.
+[0221.50–0222.78] Look at this trend here.
+[0222.78–0228.62] volumes at 65%. See how the price barely pulls back? That's what a strong trend looks like.
+[0228.62–0233.58] Now look at this one, only 20% Delta and price keeps swinging back and forth,
+[0233.58–0239.50] stopping out traders left and right. That's why you wait for at least 30%. It keeps you in the
+[0239.50–0245.18] strongest moves only. But the third use is the game changer, the ranging market detection.
+[0245.18–0251.02] When that Delta volume drops below 10%, even if your cloud shows trend, stay out.
+[0251.02–0254.70] This one rule alone will save you from losing trades
+[0254.70–0256.06] more than you can imagine.
+[0256.06–0257.42] Think about this for a second.
+[0257.42–0260.94] Even when you see a perfect green cloud and price moving up,
+[0260.94–0263.38] if that Delta volume's showing 8%,
+[0263.38–0264.98] the market's telling you something.
+[0264.98–0267.90] It's saying there's not enough power behind this move.
+[0267.90–0269.94] I've tested this hundreds of times.
+[0269.94–0272.34] Almost every fake breakout I've seen
+[0272.34–0274.58] had Delta volume below 10%.
+[0274.58–0276.46] This isn't just another indicator.
+[0276.46–0279.30] It's like having X-ray vision into market strength.
+[0279.30–0282.20] But most traders fail to understand this.
+[0282.20–0284.66] The volumatic video needs different settings
+[0284.66–0285.82] for different markets.
+[0285.82–0288.30] For forex pairs, especially majors,
+[0288.30–0290.74] you want to set your video length to 20
+[0290.74–0293.74] and keep delta volume threshold at 30%.
+[0293.74–0296.62] This filters out the noise from bank manipulation
+[0296.62–0299.14] and catches real institutional moves.
+[0299.14–0301.26] Most forex pairs are choppy.
+[0301.26–0303.34] So you need these conservative settings
+[0303.34–0304.94] to avoid false signals.
+[0304.94–0305.98] For gold trading,
+[0305.98–0307.58] you'll need something a little different.
+[0307.58–0310.02] You want to drop your video length to 15
+[0310.02–0312.94] and watch for Delta volume above 40%.
+[0312.94–0314.86] Gold moves fast when it moves,
+[0314.86–0317.34] but it also has long periods of chop.
+[0317.34–0319.86] These settings catch the explosive moves
+[0319.86–0322.30] while keeping you out of the ranging periods.
+[0322.30–0324.66] And for crypto, this is where it gets interesting.
+[0324.66–0326.94] You'll want video length at just 10
+[0326.94–0330.06] and delta volume threshold at 25%.
+[0330.06–0332.02] Crypto moves are explosive.
+[0332.02–0334.34] You need faster settings to catch them early.
+[0334.34–0336.54] Plus, lower delta volume threshold
+[0336.54–0339.26] because crypto can reverse hard and fast.
+[0339.26–0340.74] Why these specific settings?
+[0340.74–0343.54] Simple, each market has its own personality.
+[0343.54–0345.22] Forex needs more filtering
+[0345.22–0347.34] because of the institutional games.
+[0347.34–0350.18] Gold needs balanced settings for its explosive,
+[0350.18–0351.46] yet choppy nature.
+[0351.46–0354.62] And crypto, those volatile moves mean you need to be quick,
+[0354.62–0356.18] both in and out.
+[0356.18–0359.14] Now, let me give you the exact template I use.
+[0359.14–0361.98] Print this out, stick it on your monitor if you have to.
+[0361.98–0364.82] For long trades, first, wait for that green cloud,
+[0364.82–0365.82] but don't enter yet.
+[0365.82–0367.10] Check your delta volume.
+[0367.10–0370.10] It needs to be above 30%, no exceptions.
+[0370.10–0373.02] Next, wait for price to pull back and test the cloud.
+[0373.02–0374.30] That's your entry trigger.
+[0374.30–0376.58] Stop loss goes under the recent low.
+[0376.58–0383.73] Target twice your risk.
+[0383.73–0386.25] For shorts, just flip everything around.
+[0386.25–0387.57] Wait for the red cloud.
+[0387.57–0388.83] Check your delta volume
+[0388.83–0391.65] and make sure it's below minus 30%.
+[0391.65–0394.21] Then let price bounce to test the cloud.
+[0394.21–0396.57] Same risk management rules apply.
+[0396.57–0398.45] But here's the most important rule.
+[0398.45–0400.45] I don't care what color your cloud is.
+[0400.45–0404.25] If Delta volumes below 10%, don't even think about trading.
+[0404.25–0407.81] The markets ranging and ranging markets eat traders alive.
+[0407.81–0409.09] Because at the end of the day,
+[0409.09–0411.17] it's not just about spotting trends.
+[0411.17–0412.81] Anyone can spot a trend.
+[0412.81–0415.09] It's about knowing which trends to trade
+[0415.09–0416.67] and which ones to avoid.
+[0416.67–0418.01] If you found this helpful,
+[0418.01–0420.61] smash that like button and subscribe
+[0420.61–0423.25] for more trading tips that actually work.
+[0423.25–0424.65] See you in the next one.

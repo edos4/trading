@@ -1,0 +1,115 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T12:59:40.334230+00:00",
+  "language": "en",
+  "language_probability": 0.9994754195213318,
+  "duration": 44.580875,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.28,
+      "text": "When price is in the middle of nowhere, there is no reason to enter.",
+      "avg_logprob": -0.089,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 3.28,
+      "end": 5.84,
+      "text": "Price is simply looking for liquidity.",
+      "avg_logprob": -0.089,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 5.84,
+      "end": 8.48,
+      "text": "We don't try to guess if it will go up or down.",
+      "avg_logprob": -0.089,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 8.48,
+      "end": 9.36,
+      "text": "We just wait.",
+      "avg_logprob": -0.089,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 9.36,
+      "end": 11.92,
+      "text": "When price reaches liquidity, it reacts.",
+      "avg_logprob": -0.089,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 11.92,
+      "end": 13.68,
+      "text": "Think of liquidity as fuel.",
+      "avg_logprob": -0.089,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 14.24,
+      "end": 18.0,
+      "text": "Price is like a supercar that slowed down because the tank was almost empty.",
+      "avg_logprob": -0.089,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 18.56,
+      "end": 22.96,
+      "text": "Once liquidity is taken, the tank is full again, and now price is ready to move.",
+      "avg_logprob": -0.089,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 23.6,
+      "end": 25.28,
+      "text": "Here comes the big move.",
+      "avg_logprob": -0.089,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 25.28,
+      "end": 27.28,
+      "text": "We get a strong bullish breakout.",
+      "avg_logprob": -0.089,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 27.28,
+      "end": 28.72,
+      "text": "This move gives us direction.",
+      "avg_logprob": -0.089,
+      "no_speech_prob": 0.015
+    },
+    {
+      "start": 28.72,
+      "end": 33.6,
+      "text": "We don't enter the breakout, we wait for confirmation. Price pulls back into the order block.",
+      "avg_logprob": -0.151,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 33.6,
+      "end": 38.32,
+      "text": "This is our confirmation. An order block is usually the last bearish candle before a strong",
+      "avg_logprob": -0.151,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 38.32,
+      "end": 43.52,
+      "text": "bullish move. That's where we enter long, with stop-loss placed slightly below the order block,",
+      "avg_logprob": -0.151,
+      "no_speech_prob": 0.022
+    },
+    {
+      "start": 43.52,
+      "end": 44.64,
+      "text": "and we let it go.",
+      "avg_logprob": -0.151,
+      "no_speech_prob": 0.022
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+pil OF DR
+EAM PROFIT
+TRADER
+FVG (
+i
+“|
+Take-profit
+) con
+|
+DREAM PROFIT
+TRADER
+
+[0.70s frame 01-0000.70s.jpg]
+pil OF DR
+EAM PROFIT
+TRADER
+FVG (
+i
+“|
+Take-profit
+) con
+|
+DREAM PROFIT
+TRADER
+
+[1.40s frame 02-0001.40s.jpg]
+OF DR
+EAM PROFIT
+TRADER
+RZ
+bl
+FVG (
+i
+Take-profit
+) con
+|
+\
+DREAM PROFIT
+TRADER
+
+[2.09s frame 03-0002.09s.jpg]
+OF DR
+EAM PROFIT
+TRADER
+RZ
+bl
+FVG (
+i
+Take-profit
+) con
+|
+\
+DREAM PROFIT
+TRADER
+
+[2.79s frame 04-0002.79s.jpg]
+OF DR
+EAM PROFIT
+TRADER
+RZ
+bl
+FVG (
+i
+Take-profit
+) con
+|
+\
+DREAM PROFIT
+TRADER
+
+[3.49s frame 05-0003.49s.jpg]
+OF DR
+EAM PROFIT
+TRADER
+RZ
+bl
+FVG (
+i
+Take-profit
+) con
+|
+\
+DREAM PROFIT
+TRADER
+
+[4.19s frame 06-0004.19s.jpg]
+OF DR
+EAM PROFIT
+TRADER
+RZ
+bl
+FVG (
+i
+Take-profit
+) con
+|
+\
+DREAM PROFIT
+TRADER
+
+[4.88s frame 07-0004.88s.jpg]
+OF DR
+EAM PROFIT
+TRADER
+RZ
+bl
+FVG (
+i
+Take-profit
+) con
+|
+\
+DREAM PROFIT
+TRADER

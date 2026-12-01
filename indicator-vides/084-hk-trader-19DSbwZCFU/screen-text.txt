@@ -1,0 +1,35 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+d
+|
+f
+|
+|
+
+[2.55s frame 01-0002.55s.jpg]
+|
+
+[5.11s frame 02-0005.11s.jpg]
+
+[7.66s frame 03-0007.66s.jpg]
+|
+|
+
+[10.22s frame 04-0010.22s.jpg]
+|
+|
+
+[12.77s frame 05-0012.77s.jpg]
+RESISTANCE
+TREND
+a
+|
+
+[15.33s frame 06-0015.33s.jpg]
+RESISTANCE
+TREND
+tees
+|
+
+[17.88s frame 07-0017.88s.jpg]

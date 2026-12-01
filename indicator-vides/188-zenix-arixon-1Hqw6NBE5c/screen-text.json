@@ -1,0 +1,697 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Adam and Eve",
+          "confidence": 0.9622
+        },
+        {
+          "text": "Resi",
+          "confidence": 0.9685
+        },
+        {
+          "text": "lin",
+          "confidence": 0.8752
+        },
+        {
+          "text": "line",
+          "confidence": 0.9685
+        },
+        {
+          "text": "100%",
+          "confidence": 0.9692
+        },
+        {
+          "text": "Break",
+          "confidence": 0.9692
+        },
+        {
+          "text": "ADAM",
+          "confidence": 0.9608
+        },
+        {
+          "text": "Support LINE",
+          "confidence": 0.9662
+        },
+        {
+          "text": "100‘",
+          "confidence": 0.6442
+        },
+        {
+          "text": "Supportline",
+          "confidence": 0.8042
+        },
+        {
+          "text": "Support line",
+          "confidence": 0.9507
+        },
+        {
+          "text": "Target",
+          "confidence": 0.9643
+        },
+        {
+          "text": "~",
+          "confidence": 0.7677
+        },
+        {
+          "text": "ou",
+          "confidence": 0.7527
+        },
+        {
+          "text": "i",
+          "confidence": 0.6983
+        },
+        {
+          "text": "i",
+          "confidence": 0.5548
+        },
+        {
+          "text": "in",
+          "confidence": 0.6449
+        },
+        {
+          "text": "\\",
+          "confidence": 0.7677
+        },
+        {
+          "text": "Ny",
+          "confidence": 0.7373
+        },
+        {
+          "text": "Tester",
+          "confidence": 0.6527
+        }
+      ]
+    },
+    {
+      "seconds": 1.48,
+      "frame": "01-0001.48s.jpg",
+      "lines": [
+        {
+          "text": "Adam and Eve",
+          "confidence": 0.9607
+        },
+        {
+          "text": "line",
+          "confidence": 0.963
+        },
+        {
+          "text": "Re:",
+          "confidence": 0.9281
+        },
+        {
+          "text": "line",
+          "confidence": 0.9685
+        },
+        {
+          "text": "100°",
+          "confidence": 0.745
+        },
+        {
+          "text": "Break",
+          "confidence": 0.9687
+        },
+        {
+          "text": "ADAM",
+          "confidence": 0.9604
+        },
+        {
+          "text": "Support LINE",
+          "confidence": 0.9659
+        },
+        {
+          "text": "100‘",
+          "confidence": 0.6917
+        },
+        {
+          "text": "Suppi",
+          "confidence": 0.5976
+        },
+        {
+          "text": "Supportline",
+          "confidence": 0.8251
+        },
+        {
+          "text": "Target",
+          "confidence": 0.9699
+        },
+        {
+          "text": "8",
+          "confidence": 0.8404
+        },
+        {
+          "text": "RESISTANCE LINE",
+          "confidence": 0.9649
+        },
+        {
+          "text": "iH",
+          "confidence": 0.7032
+        },
+        {
+          "text": ",",
+          "confidence": 0.6043
+        },
+        {
+          "text": "SUPPORT LINE",
+          "confidence": 0.9302
+        },
+        {
+          "text": "INE.",
+          "confidence": 0.5965
+        },
+        {
+          "text": "Tester",
+          "confidence": 0.9319
+        },
+        {
+          "text": "Panet",
+          "confidence": 0.6872
+        }
+      ]
+    },
+    {
+      "seconds": 2.96,
+      "frame": "02-0002.96s.jpg",
+      "lines": [
+        {
+          "text": "Adam and Eve",
+          "confidence": 0.9618
+        },
+        {
+          "text": "line",
+          "confidence": 0.9606
+        },
+        {
+          "text": "Resi",
+          "confidence": 0.5728
+        },
+        {
+          "text": "line",
+          "confidence": 0.9685
+        },
+        {
+          "text": "100%",
+          "confidence": 0.9693
+        },
+        {
+          "text": "Break",
+          "confidence": 0.9687
+        },
+        {
+          "text": "ADAM",
+          "confidence": 0.9604
+        },
+        {
+          "text": "Support LINE",
+          "confidence": 0.9665
+        },
+        {
+          "text": "100‘",
+          "confidence": 0.6917
+        },
+        {
+          "text": "Supportline",
+          "confidence": 0.7897
+        },
+        {
+          "text": "Supportline",
+          "confidence": 0.8251
+        },
+        {
+          "text": "Target",
+          "confidence": 0.9655
+        },
+        {
+          "text": "ou",
+          "confidence": 0.5759
+        },
+        {
+          "text": "RESISTANCE LINE",
+          "confidence": 0.9635
+        },
+        {
+          "text": "SUPPORT LINE",
+          "confidence": 0.9658
+        },
+        {
+          "text": "tegy Tester",
+          "confidence": 0.7375
+        },
+        {
+          "text": "Panet",
+          "confidence": 0.6931
+        }
+      ]
+    },
+    {
+      "seconds": 4.44,
+      "frame": "03-0004.44s.jpg",
+      "lines": [
+        {
+          "text": "Adam and Eve",
+          "confidence": 0.9618
+        },
+        {
+          "text": "line",
+          "confidence": 0.9606
+        },
+        {
+          "text": "Re:",
+          "confidence": 0.9281
+        },
+        {
+          "text": "nce line",
+          "confidence": 0.8645
+        },
+        {
+          "text": "100%",
+          "confidence": 0.9693
+        },
+        {
+          "text": "Break",
+          "confidence": 0.9687
+        },
+        {
+          "text": "ADAM",
+          "confidence": 0.9604
+        },
+        {
+          "text": "Support LINE",
+          "confidence": 0.9665
+        },
+        {
+          "text": "100%",
+          "confidence": 0.9633
+        },
+        {
+          "text": "Supp",
+          "confidence": 0.9281
+        },
+        {
+          "text": "Supportline",
+          "confidence": 0.8251
+        },
+        {
+          "text": "Target",
+          "confidence": 0.9655
+        },
+        {
+          "text": "RESISTANCE LINE",
+          "confidence": 0.9666
+        },
+        {
+          "text": "i",
+          "confidence": 0.75
+        },
+        {
+          "text": "if",
+          "confidence": 0.8044
+        },
+        {
+          "text": "SUPPORT LINE",
+          "confidence": 0.967
+        },
+        {
+          "text": "SUPPORT LINE",
+          "confidence": 0.9621
+        },
+        {
+          "text": "2",
+          "confidence": 0.9419
+        },
+        {
+          "text": "00",
+          "confidence": 0.623
+        },
+        {
+          "text": "500",
+          "confidence": 0.6001
+        },
+        {
+          "text": "Tester Trading Panet",
+          "confidence": 0.7403
+        }
+      ]
+    },
+    {
+      "seconds": 5.91,
+      "frame": "04-0005.91s.jpg",
+      "lines": [
+        {
+          "text": "Adam and Eve",
+          "confidence": 0.963
+        },
+        {
+          "text": "Resi",
+          "confidence": 0.9685
+        },
+        {
+          "text": "ine",
+          "confidence": 0.9135
+        },
+        {
+          "text": "Re:",
+          "confidence": 0.9157
+        },
+        {
+          "text": "line",
+          "confidence": 0.792
+        },
+        {
+          "text": "100%",
+          "confidence": 0.9694
+        },
+        {
+          "text": "Break",
+          "confidence": 0.9602
+        },
+        {
+          "text": "ADAM",
+          "confidence": 0.9611
+        },
+        {
+          "text": "Support LINE",
+          "confidence": 0.965
+        },
+        {
+          "text": "100%",
+          "confidence": 0.9558
+        },
+        {
+          "text": "Suppi",
+          "confidence": 0.6728
+        },
+        {
+          "text": "Supportline",
+          "confidence": 0.8124
+        },
+        {
+          "text": "Target",
+          "confidence": 0.9643
+        },
+        {
+          "text": "~ $3",
+          "confidence": 0.7418
+        },
+        {
+          "text": "RESISTANCE LINE",
+          "confidence": 0.9599
+        },
+        {
+          "text": "{",
+          "confidence": 0.7209
+        },
+        {
+          "text": "SUPPORT LINE",
+          "confidence": 0.9673
+        },
+        {
+          "text": "SUPPORT LINE",
+          "confidence": 0.9637
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.9649
+        },
+        {
+          "text": "Tester",
+          "confidence": 0.864
+        },
+        {
+          "text": "Trading",
+          "confidence": 0.8966
+        }
+      ]
+    },
+    {
+      "seconds": 7.39,
+      "frame": "05-0007.39s.jpg",
+      "lines": [
+        {
+          "text": "Adam and Eve",
+          "confidence": 0.962
+        },
+        {
+          "text": "ince line",
+          "confidence": 0.8637
+        },
+        {
+          "text": "ine",
+          "confidence": 0.935
+        },
+        {
+          "text": "100%",
+          "confidence": 0.9694
+        },
+        {
+          "text": "Break",
+          "confidence": 0.9602
+        },
+        {
+          "text": "ADAM",
+          "confidence": 0.9611
+        },
+        {
+          "text": "Support LINE",
+          "confidence": 0.965
+        },
+        {
+          "text": "100%",
+          "confidence": 0.9558
+        },
+        {
+          "text": "Supportline",
+          "confidence": 0.8088
+        },
+        {
+          "text": "Support line",
+          "confidence": 0.9633
+        },
+        {
+          "text": "Target",
+          "confidence": 0.965
+        },
+        {
+          "text": "8",
+          "confidence": 0.7442
+        },
+        {
+          "text": "RESISTANCE LINE",
+          "confidence": 0.9636
+        },
+        {
+          "text": "{",
+          "confidence": 0.5627
+        },
+        {
+          "text": "\\",
+          "confidence": 0.7288
+        },
+        {
+          "text": "SUPPORT LINE",
+          "confidence": 0.9637
+        },
+        {
+          "text": "SUPPORT LINE",
+          "confidence": 0.9603
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.9666
+        },
+        {
+          "text": "Tester",
+          "confidence": 0.8741
+        },
+        {
+          "text": "rading",
+          "confidence": 0.6418
+        }
+      ]
+    },
+    {
+      "seconds": 8.87,
+      "frame": "06-0008.87s.jpg",
+      "lines": [
+        {
+          "text": "Adam and Eve",
+          "confidence": 0.9627
+        },
+        {
+          "text": "Resi",
+          "confidence": 0.9685
+        },
+        {
+          "text": "ine",
+          "confidence": 0.8962
+        },
+        {
+          "text": "line",
+          "confidence": 0.792
+        },
+        {
+          "text": "100%",
+          "confidence": 0.9694
+        },
+        {
+          "text": "Break",
+          "confidence": 0.9602
+        },
+        {
+          "text": "ADAM",
+          "confidence": 0.9611
+        },
+        {
+          "text": "Support LINE",
+          "confidence": 0.9646
+        },
+        {
+          "text": "100%",
+          "confidence": 0.9553
+        },
+        {
+          "text": "Support",
+          "confidence": 0.9534
+        },
+        {
+          "text": "Supportline",
+          "confidence": 0.8441
+        },
+        {
+          "text": "Target",
+          "confidence": 0.9638
+        },
+        {
+          "text": "icators ~ $3 ©) Alert",
+          "confidence": 0.747
+        },
+        {
+          "text": "RESETAMCE",
+          "confidence": 0.7996
+        },
+        {
+          "text": "i",
+          "confidence": 0.8276
+        },
+        {
+          "text": "|",
+          "confidence": 0.5921
+        },
+        {
+          "text": "y",
+          "confidence": 0.6807
+        },
+        {
+          "text": "\"\\",
+          "confidence": 0.6192
+        },
+        {
+          "text": "SUPPORT",
+          "confidence": 0.9277
+        },
+        {
+          "text": "SUPPORT LINE",
+          "confidence": 0.7099
+        },
+        {
+          "text": "\\)",
+          "confidence": 0.5551
+        },
+        {
+          "text": "toy Tester",
+          "confidence": 0.7821
+        },
+        {
+          "text": "Trading",
+          "confidence": 0.7528
+        }
+      ]
+    },
+    {
+      "seconds": 10.35,
+      "frame": "07-0010.35s.jpg",
+      "lines": [
+        {
+          "text": "Adam and Eve",
+          "confidence": 0.9613
+        },
+        {
+          "text": "Re",
+          "confidence": 0.9702
+        },
+        {
+          "text": "line",
+          "confidence": 0.9656
+        },
+        {
+          "text": "R",
+          "confidence": 0.9181
+        },
+        {
+          "text": "nce line",
+          "confidence": 0.8633
+        },
+        {
+          "text": "x",
+          "confidence": 0.9013
+        },
+        {
+          "text": "100%",
+          "confidence": 0.9688
+        },
+        {
+          "text": "Break",
+          "confidence": 0.9658
+        },
+        {
+          "text": "ADAM",
+          "confidence": 0.9582
+        },
+        {
+          "text": "Support LINE",
+          "confidence": 0.9689
+        },
+        {
+          "text": "100%",
+          "confidence": 0.9612
+        },
+        {
+          "text": "Supportline",
+          "confidence": 0.7996
+        },
+        {
+          "text": "Supportline",
+          "confidence": 0.8262
+        },
+        {
+          "text": "Target",
+          "confidence": 0.9649
+        },
+        {
+          "text": "RESISTANCE",
+          "confidence": 0.7496
+        },
+        {
+          "text": "VW",
+          "confidence": 0.6255
+        },
+        {
+          "text": "SUPPORT",
+          "confidence": 0.9617
+        },
+        {
+          "text": "“",
+          "confidence": 0.5873
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.9647
+        }
+      ]
+    }
+  ]
+}

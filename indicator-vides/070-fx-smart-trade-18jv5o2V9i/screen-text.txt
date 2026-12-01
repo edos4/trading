@@ -1,0 +1,38 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+FUNDEDNEXT (Futures
+
+[4.10s frame 01-0004.10s.jpg]
+FUNDEDNEXT (Futures
+
+[8.19s frame 02-0008.19s.jpg]
+FUNDEDNEXT (Futures
+Closing
+‘Candle
+Range
+
+[12.29s frame 03-0012.29s.jpg]
+FUNDEDNEXT (Futures
+‘Candle
+‘Candle Range
+
+[16.39s frame 04-0016.39s.jpg]
+FUNDEDNEXT (Futures
+‘Candle
+‘Candle
+
+[20.48s frame 05-0020.48s.jpg]
+FUNDEDNEXT (Futures
+‘Candle
+‘Candle Range
+
+[24.58s frame 06-0024.58s.jpg]
+FUNDEDNEXT (Futures
+‘Candle
+Candle Range
+
+[28.68s frame 07-0028.68s.jpg]
+FUNDEDNEXT (Futures
+@
+--Candle Range

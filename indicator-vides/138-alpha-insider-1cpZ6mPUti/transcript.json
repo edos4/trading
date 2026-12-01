@@ -1,0 +1,241 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:18:53.046232+00:00",
+  "language": "en",
+  "language_probability": 0.9996073842048645,
+  "duration": 70.1228125,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.56,
+      "text": "Trading view does not want you to know about this skill and it's super easy to install.",
+      "avg_logprob": -0.228,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 4.56,
+      "end": 8.32,
+      "text": "All you have to do is install this skill into whatever AI you're using.",
+      "avg_logprob": -0.228,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 8.32,
+      "end": 10.28,
+      "text": "Claw GPT grok doesn't matter.",
+      "avg_logprob": -0.228,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 10.32,
+      "end": 11.52,
+      "text": "And then you call upon it.",
+      "avg_logprob": -0.228,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 11.52,
+      "end": 13.4,
+      "text": "It's called the strategy creator skill.",
+      "avg_logprob": -0.228,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 13.44,
+      "end": 18.24,
+      "text": "This lets you use whatever AI you already use to build trading strategies, back",
+      "avg_logprob": -0.228,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 18.24,
+      "end": 22.28,
+      "text": "test them, and then even automate them without touching a line of code,",
+      "avg_logprob": -0.228,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 22.36,
+      "end": 26.72,
+      "text": "without having to worry about training view alerts, repainting any of that.",
+      "avg_logprob": -0.228,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 26.76,
+      "end": 28.28,
+      "text": "So you're in this site alpha insider,",
+      "avg_logprob": -0.228,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 28.28,
+      "end": 30.8,
+      "text": "then you go to the agent skills under their API docs,",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 30.8,
+      "end": 33.68,
+      "text": "then copy the page or grab the URL, paste it into AI,",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 33.68,
+      "end": 37.04,
+      "text": "then ask the skill to help you build a trading strategy",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 37.04,
+      "end": 38.88,
+      "text": "and literally tell it whatever you want.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 38.88,
+      "end": 40.76,
+      "text": "It's going to then grill you with questions",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 40.76,
+      "end": 42.4,
+      "text": "and those questions are gonna build out",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 42.4,
+      "end": 43.64,
+      "text": "the logic for the strategy.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 43.64,
+      "end": 44.92,
+      "text": "Then it'll give you a back test",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 44.92,
+      "end": 46.4,
+      "text": "if it hasn't updated to do so.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 46.4,
+      "end": 48.06,
+      "text": "Then it creates an automation through AI",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 48.06,
+      "end": 50.24,
+      "text": "and sends all of the trades through here",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 50.24,
+      "end": 51.16,
+      "text": "when they fire.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 51.16,
+      "end": 53.0,
+      "text": "This way you don't have to manually do anything.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 53.0,
+      "end": 54.36,
+      "text": "Then all you do is go up to the top,",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 54.36,
+      "end": 55.68,
+      "text": "click on the auto trade button,",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 55.68,
+      "end": 57.36,
+      "text": "go ahead and connect to a verified broker",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.018
+    },
+    {
+      "start": 57.36,
+      "end": 59.24,
+      "text": "or add it to an existing trading bot,",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 59.24,
+      "end": 61.4,
+      "text": "then watch as it places those trades for you",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 61.4,
+      "end": 62.52,
+      "text": "without you having to do anything.",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 62.52,
+      "end": 64.14,
+      "text": "If you want the full walkthrough video",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 64.14,
+      "end": 66.04,
+      "text": "where I go over every step of the process,",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 66.04,
+      "end": 67.04,
+      "text": "installing the skills,",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 67.04,
+      "end": 68.44,
+      "text": "you having the strategy done,",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 68.44,
+      "end": 70.64,
+      "text": "comment the word video and I can send it over.",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.008
+    }
+  ]
+}

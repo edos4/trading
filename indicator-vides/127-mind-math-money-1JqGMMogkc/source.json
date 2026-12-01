@@ -1,0 +1,24 @@
+{
+  "index": 127,
+  "creator": "Mind Math Money",
+  "url": "https://www.facebook.com/share/v/1JqGMMogkc/",
+  "group": "8:47 AM (17)",
+  "directory": "127-mind-math-money-1JqGMMogkc",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 2,
+  "last_attempt_at": "2026-11-15T13:09:21.484235+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 33329907,
+    "sha256": "2b7df0ecf5bd77c5e8fbd061c27080ad375d941022f63be1d58db99450d98802",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:09:57.570349+00:00"
+  },
+  "title": "238K views · 2.7K reactions | This TradingView Indicator Finds Reversals | V4 Divergence Trading Strategy | Mind Math Money",
+  "video_id": "1126114599363985",
+  "duration": 426.388,
+  "resolved_url": "https://www.facebook.com/mindmathmoney.fb/videos/1126114599363985/?rdid=HS1XS7cdFCUy854j&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fv%2F1JqGMMogkc%2F",
+  "reviewed_at": "2026-11-15T20:18:57.270791+00:00",
+  "review_method": "manual reading of the complete timestamped machine transcript and saved source material"
+}

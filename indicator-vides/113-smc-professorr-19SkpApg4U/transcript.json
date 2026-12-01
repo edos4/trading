@@ -1,0 +1,24 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:09:04.736131+00:00",
+  "language": "vi",
+  "language_probability": 0.9085897207260132,
+  "duration": 26.7029375,
+  "segments": [
+    {
+      "start": 1.01,
+      "end": 3.85,
+      "text": "Trói em đa môi nhìn anh",
+      "avg_logprob": -0.875,
+      "no_speech_prob": 0.488
+    },
+    {
+      "start": 3.85,
+      "end": 4.85,
+      "text": "Trói em...",
+      "avg_logprob": -0.875,
+      "no_speech_prob": 0.488
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T12:53:14.481378+00:00",
+  "language": "en",
+  "language_probability": 0.9996433258056641,
+  "duration": 79.0826875,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.52,
+      "text": "Welcome to my morning trading routine. This is what I do every single morning before sitting down",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 5.52,
+      "end": 13.12,
+      "text": "to work and I'm consistently profitable for almost 40 years. First, review last session's trades.",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 13.12,
+      "end": 18.72,
+      "text": "Write down one lesson before checking today's markets. Then scan overnight price action and",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 18.72,
+      "end": 25.52,
+      "text": "mark whether Asia, Europe, or the US made significant moves. Next, mark yesterday's high",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 25.52,
+      "end": 30.56,
+      "text": "and low plus the pre-market high and low. These are just support and resistance levels not setups.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.389
+    },
+    {
+      "start": 30.56,
+      "end": 36.8,
+      "text": "Once you've marked all those levels, check the economic calendar. A great one is forexfactory.com.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.389
+    },
+    {
+      "start": 36.8,
+      "end": 41.68,
+      "text": "You want to know if FOMC speakers are speaking. You want to know if there are earnings releases",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.389
+    },
+    {
+      "start": 41.68,
+      "end": 46.08,
+      "text": "before or after the bell. What are major economic events that are being released?",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.389
+    },
+    {
+      "start": 46.08,
+      "end": 51.04,
+      "text": "Now, write your market bias. You want to know the entry conditions. Is it an uptrend or is",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.389
+    },
+    {
+      "start": 51.04,
+      "end": 57.36,
+      "text": "a bullish chop or maybe it's a downtrend. You also want to know which zone you'd ideally enter in",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 57.36,
+      "end": 64.88,
+      "text": "and also the price that proves that idea can be wrong and add a no trade rule for unclear price",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 64.88,
+      "end": 71.04,
+      "text": "action or major news volatility. Finally, take five minutes away from the screens and start",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 71.04,
+      "end": 75.68,
+      "text": "only when your setup appears. Want to become a more consistent trader? Follow for more trading",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.029
+    },
+    {
+      "start": 75.68,
+      "end": 78.96,
+      "text": "routine strategies and market strategy breakdowns.",
+      "avg_logprob": -0.485,
+      "no_speech_prob": 0.006
+    }
+  ]
+}

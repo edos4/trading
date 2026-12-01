@@ -1,0 +1,24 @@
+{
+  "index": 68,
+  "creator": "Azad trading page",
+  "url": "https://www.facebook.com/share/r/18uxEV8AR3/",
+  "group": "8:43 AM (14)",
+  "directory": "068-azad-trading-page-18uxEV8AR3",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:00:34.131132+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 1128538,
+    "sha256": "7e1dd8728b09d631dc46c85bdd3b88998373b2a2de657dddbcfcd54e9ddc7abb",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:00:39.603823+00:00"
+  },
+  "title": "305 reactions · 26 shares | Azad trading page on Reels",
+  "video_id": "1114842544528763",
+  "duration": 19.721,
+  "resolved_url": "https://m.facebook.com/watch/?v=1114842544528763&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.251572+00:00",
+  "review_method": "manual inspection of all eight mobile-screen samples; no meaningful narration or caption was available"
+}

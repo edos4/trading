@@ -1,0 +1,113 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "RS! Strategy",
+          "confidence": 0.9455
+        }
+      ]
+    },
+    {
+      "seconds": 2.16,
+      "frame": "01-0002.16s.jpg",
+      "lines": [
+        {
+          "text": "RS! Strategy",
+          "confidence": 0.9304
+        },
+        {
+          "text": "|",
+          "confidence": 0.8785
+        },
+        {
+          "text": "|,",
+          "confidence": 0.7098
+        }
+      ]
+    },
+    {
+      "seconds": 4.32,
+      "frame": "02-0004.32s.jpg",
+      "lines": [
+        {
+          "text": "RS! Strategy",
+          "confidence": 0.9231
+        },
+        {
+          "text": "|",
+          "confidence": 0.8739
+        },
+        {
+          "text": "|,",
+          "confidence": 0.7011
+        }
+      ]
+    },
+    {
+      "seconds": 6.48,
+      "frame": "03-0006.48s.jpg",
+      "lines": [
+        {
+          "text": "RS! Strategy",
+          "confidence": 0.9316
+        }
+      ]
+    },
+    {
+      "seconds": 8.64,
+      "frame": "04-0008.64s.jpg",
+      "lines": [
+        {
+          "text": "RS! Strategy",
+          "confidence": 0.9362
+        }
+      ]
+    },
+    {
+      "seconds": 10.8,
+      "frame": "05-0010.80s.jpg",
+      "lines": [
+        {
+          "text": "RS! Strategy",
+          "confidence": 0.9341
+        }
+      ]
+    },
+    {
+      "seconds": 12.96,
+      "frame": "06-0012.96s.jpg",
+      "lines": [
+        {
+          "text": "RS! Strategy",
+          "confidence": 0.942
+        },
+        {
+          "text": "\\\"",
+          "confidence": 0.6985
+        }
+      ]
+    },
+    {
+      "seconds": 15.12,
+      "frame": "07-0015.12s.jpg",
+      "lines": [
+        {
+          "text": "RS! Strategy",
+          "confidence": 0.9452
+        },
+        {
+          "text": "Target",
+          "confidence": 0.9683
+        },
+        {
+          "text": "Bullish RSI Divergence",
+          "confidence": 0.9558
+        }
+      ]
+    }
+  ]
+}

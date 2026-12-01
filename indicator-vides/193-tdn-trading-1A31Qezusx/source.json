@@ -1,0 +1,24 @@
+{
+  "index": 193,
+  "creator": "TDN Trading",
+  "url": "https://www.facebook.com/share/v/1A31Qezusx/",
+  "group": "8:52 AM (8)",
+  "directory": "193-tdn-trading-1A31Qezusx",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:11:13.908715+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 944972,
+    "sha256": "8f4ca493668155b294cf6e9b4ff25e8a0c899daed6faffb132b36acf6d5cf27b",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:11:21.139781+00:00"
+  },
+  "title": "2.2K reactions · 110 shares | How to boost your trading skill Join our team. Link in Bio | TDN Trading",
+  "video_id": "27812472215032069",
+  "duration": 31.381,
+  "resolved_url": "https://m.facebook.com/watch/?v=27812472215032069&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.288518+00:00",
+  "review_method": "manual reading of the complete short transcript and caption, with original chart evidence"
+}

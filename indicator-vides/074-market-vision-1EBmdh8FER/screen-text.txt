@@ -1,0 +1,58 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+ACCUMULATION &
+REVERSAL
+CHOCH
+ti
+Market V
+
+[0.70s frame 01-0000.70s.jpg]
+ACCUMULATION &
+REVERSAL
+CHOCH
+ti
+Market V
+
+[1.40s frame 02-0001.40s.jpg]
+ACCUMULATION &
+REVERSAL
+CHOCH
+ii
+Market V
+
+[2.09s frame 03-0002.09s.jpg]
+ACCUMULATION &
+REVERSAL
+CHOCH
+ii
+Market V
+
+[2.79s frame 04-0002.79s.jpg]
+ACCUMULATION &
+REVERSAL
+CHOCH
+ii
+Market V
+
+[3.49s frame 05-0003.49s.jpg]
+ACCUMULATION &
+REVERSAL
+CHOCH
+ii
+Ny.
+Market V
+
+[4.19s frame 06-0004.19s.jpg]
+ACCUMULATION &
+REVERSAL
+CHOCH
+ii
+Market V
+
+[4.88s frame 07-0004.88s.jpg]
+ACCUMULATION &
+REVERSAL
+CHOCH
+ii
+Market V

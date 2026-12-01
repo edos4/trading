@@ -1,0 +1,196 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+\
+|
+|
+' |
+
+[26.29s frame 01-0026.29s.jpg]
+tt
+\,
+in
+i
+connectin
+
+[52.59s frame 02-0052.59s.jpg]
+\
+al
+|
+
+[78.88s frame 03-0078.88s.jpg]
+
+[105.18s frame 04-0105.18s.jpg]
+
+[131.47s frame 05-0131.47s.jpg]
+|
+
+[157.76s frame 06-0157.76s.jpg]
+|
+
+[184.06s frame 07-0184.06s.jpg]
+bove
+My
+ull
+
+[210.35s frame 08-0210.35s.jpg]
+enter
+I
+trel
+
+[236.64s frame 09-0236.64s.jpg]
+An,
+|
+ay
+i!
+Step 1: identify swing points |
+
+[262.94s frame 10-0262.94s.jpg]
+tt
+the key hi
+only
+mark
+1g po
+i!
+
+[289.23s frame 11-0289.23s.jpg]
+|
+es
+all iy
+|
+
+[315.53s frame 12-0315.53s.jpg]
+adh
+"oy
+"
+|
+I
+
+[341.82s frame 13-0341.82s.jpg]
+|
+
+[368.11s frame 14-0368.11s.jpg]
+Step 1: identify major
+g poi
+Ly
+|
+
+[394.41s frame 15-0394.41s.jpg]
+ey,
+drawing trend lines:
+J hee k
+Identifyin
+major swi
+nit
+‘
+2. connect them to get
+
+[420.70s frame 16-0420.70s.jpg]
+f
+i |
+
+[446.99s frame 17-0446.99s.jpg]
+| |
+
+[473.29s frame 18-0473.29s.jpg]
+|
+
+[499.58s frame 19-0499.58s.jpg]
+Stoch
+Inputs Style
+x
+Length
+Smoothing
+Smoothing
+|
+|
+for closes
+—
+
+[525.88s frame 20-0525.88s.jpg]
+| i
+ll
+we treat trend
+MS
+
+[552.17s frame 21-0552.17s.jpg]
+to,
+(hi |
+4 inl
+tl
+
+[578.46s frame 22-0578.46s.jpg]
+|
+|
+firmat
+KAN
+
+[604.76s frame 23-0604.76s.jpg]
+|
+at
+IO
+
+[631.05s frame 24-0631.05s.jpg]
+fl
+bri
+
+[657.35s frame 25-0657.35s.jpg]
+Wah
+\
+VA \
+
+[683.64s frame 26-0683.64s.jpg]
+i
+|
+
+[709.93s frame 27-0709.93s.jpg]
+a way to avoid this
+>|
+
+[736.23s frame 28-0736.23s.jpg]
+look |
+or false?
+L
+|
+ij
+
+[762.52s frame 29-0762.52s.jpg]
+|
+ib
+Low
+Lower low
+
+[788.81s frame 30-0788.81s.jpg]
+|
+|
+|
+broke well
+bove li
+ty!
+f
+|
+
+[815.11s frame 31-0815.11s.jpg]
+1
+LA,
+i | |
+if
+
+[841.40s frame 32-0841.40s.jpg]
+Ht
+1
+yi
+
+[867.70s frame 33-0867.70s.jpg]
+Higher high
+Lower high
+Higher high
+V
+a
+
+[893.99s frame 34-0893.99s.jpg]
+ud
+Og
+a}
+
+[920.28s frame 35-0920.28s.jpg]

@@ -1,0 +1,12 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0004.56] I tested this trading strategy with a hundred different trades over the span of three months
+[0004.56–0007.72] and made a total profit of 130%.
+[0007.72–0009.20] First you want to get on trading view.
+[0009.20–0012.28] Type in DEMA then click this one double EMA.
+[0012.28–0014.00] Then you want to add the super trend indicator.
+[0014.00–0017.00] I like this one by Kevon, yeah, this guy.
+[0017.00–0020.04] Once you have the indicators added go to the settings of the double exponential
+[0020.04–0021.04] moving average.
+[0021.04–0023.84] Make sure you're on the inputs tab and change the length to 200.
+[0023.84–0026.20] I'm also going to change the color of mine to blue.
+[0026.20–0029.72] Then go to the settings of the supertrend indicator, change the ATR period.

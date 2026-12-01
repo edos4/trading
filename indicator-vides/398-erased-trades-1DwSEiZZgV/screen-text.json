@@ -1,0 +1,120 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Liquidity",
+          "confidence": 0.7168
+        },
+        {
+          "text": "|",
+          "confidence": 0.8648
+        }
+      ]
+    },
+    {
+      "seconds": 3.71,
+      "frame": "01-0003.71s.jpg",
+      "lines": [
+        {
+          "text": "i",
+          "confidence": 0.783
+        },
+        {
+          "text": "ince",
+          "confidence": 0.8879
+        }
+      ]
+    },
+    {
+      "seconds": 7.41,
+      "frame": "02-0007.41s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 11.12,
+      "frame": "03-0011.12s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.8329
+        },
+        {
+          "text": "candle)",
+          "confidence": 0.9151
+        }
+      ]
+    },
+    {
+      "seconds": 14.83,
+      "frame": "04-0014.83s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.6764
+        },
+        {
+          "text": "Daity",
+          "confidence": 0.7655
+        },
+        {
+          "text": "Lig",
+          "confidence": 0.9426
+        }
+      ]
+    },
+    {
+      "seconds": 18.54,
+      "frame": "05-0018.54s.jpg",
+      "lines": [
+        {
+          "text": "ito)",
+          "confidence": 0.9094
+        },
+        {
+          "text": "|",
+          "confidence": 0.674
+        }
+      ]
+    },
+    {
+      "seconds": 22.24,
+      "frame": "06-0022.24s.jpg",
+      "lines": [
+        {
+          "text": "ii",
+          "confidence": 0.6665
+        },
+        {
+          "text": "Beek",
+          "confidence": 0.6187
+        },
+        {
+          "text": "al",
+          "confidence": 0.6142
+        }
+      ]
+    },
+    {
+      "seconds": 25.95,
+      "frame": "07-0025.95s.jpg",
+      "lines": [
+        {
+          "text": "probabilityitrade",
+          "confidence": 0.8508
+        },
+        {
+          "text": "My",
+          "confidence": 0.7123
+        },
+        {
+          "text": "|",
+          "confidence": 0.6381
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1089 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "| Tested The Most Powerful",
+          "confidence": 0.9453
+        },
+        {
+          "text": "Trading Indicator Ever",
+          "confidence": 0.9624
+        },
+        {
+          "text": "Created",
+          "confidence": 0.9625
+        },
+        {
+          "text": "it",
+          "confidence": 0.7715
+        },
+        {
+          "text": "RIGHT HERE IS A BULLISH",
+          "confidence": 0.9651
+        }
+      ]
+    },
+    {
+      "seconds": 12.12,
+      "frame": "01-0012.12s.jpg",
+      "lines": [
+        {
+          "text": "| Tested The Most Powerful",
+          "confidence": 0.9493
+        },
+        {
+          "text": "Trading Indicator Ever",
+          "confidence": 0.9637
+        },
+        {
+          "text": "Created",
+          "confidence": 0.9614
+        },
+        {
+          "text": "Sell: 513.026K",
+          "confidence": 0.7583
+        },
+        {
+          "text": "Delta Volume: 12.74%",
+          "confidence": 0.8859
+        },
+        {
+          "text": "12%",
+          "confidence": 0.9664
+        },
+        {
+          "text": "A FEW CANDLES LATER,",
+          "confidence": 0.9174
+        }
+      ]
+    },
+    {
+      "seconds": 24.24,
+      "frame": "02-0024.24s.jpg",
+      "lines": [
+        {
+          "text": "| Tested The Most Powerful",
+          "confidence": 0.9479
+        },
+        {
+          "text": "Trading Indicator Ever",
+          "confidence": 0.9594
+        },
+        {
+          "text": "Created",
+          "confidence": 0.9654
+        },
+        {
+          "text": "‘",
+          "confidence": 0.6728
+        },
+        {
+          "text": "IF YOU TOOK THIS TRADE,",
+          "confidence": 0.9664
+        },
+        {
+          "text": "|",
+          "confidence": 0.8333
+        }
+      ]
+    },
+    {
+      "seconds": 36.36,
+      "frame": "03-0036.36s.jpg",
+      "lines": [
+        {
+          "text": "| Tested The Most Powerful",
+          "confidence": 0.9475
+        },
+        {
+          "text": "Trading Indicator Ever",
+          "confidence": 0.9603
+        },
+        {
+          "text": "Created",
+          "confidence": 0.9621
+        }
+      ]
+    },
+    {
+      "seconds": 48.48,
+      "frame": "04-0048.48s.jpg",
+      "lines": [
+        {
+          "text": "| Tested The Most Powerful",
+          "confidence": 0.9503
+        },
+        {
+          "text": "Trading Indicator Ever",
+          "confidence": 0.9605
+        },
+        {
+          "text": "Created",
+          "confidence": 0.9634
+        },
+        {
+          "text": "@",
+          "confidence": 0.8479
+        },
+        {
+          "text": "US DOLLAR",
+          "confidence": 0.7588
+        },
+        {
+          "text": "Ow",
+          "confidence": 0.5972
+        },
+        {
+          "text": "SPOR 500 ETF TRUST",
+          "confidence": 0.8548
+        },
+        {
+          "text": "@",
+          "confidence": 0.8787
+        },
+        {
+          "text": "SPOT",
+          "confidence": 0.8868
+        },
+        {
+          "text": "U.S, DOLLAR / Wiss",
+          "confidence": 0.645
+        },
+        {
+          "text": "@",
+          "confidence": 0.7967
+        },
+        {
+          "text": "/ U.S,",
+          "confidence": 0.6617
+        },
+        {
+          "text": "=",
+          "confidence": 0.5953
+        },
+        {
+          "text": "SOLANA / US",
+          "confidence": 0.8162
+        },
+        {
+          "text": "wor",
+          "confidence": 0.6242
+        },
+        {
+          "text": "NVIDIA CORP / US DOLLAR",
+          "confidence": 0.7992
+        },
+        {
+          "text": "INC. US DOLLAR",
+          "confidence": 0.7831
+        },
+        {
+          "text": "/ US DOLLAR",
+          "confidence": 0.7473
+        },
+        {
+          "text": "TETHERUS",
+          "confidence": 0.8294
+        },
+        {
+          "text": "tart",
+          "confidence": 0.5764
+        },
+        {
+          "text": "wii",
+          "confidence": 0.6727
+        }
+      ]
+    },
+    {
+      "seconds": 60.61,
+      "frame": "05-0060.61s.jpg",
+      "lines": [
+        {
+          "text": "| Tested The Most Powerful",
+          "confidence": 0.9473
+        },
+        {
+          "text": "Trading Indicator Ever",
+          "confidence": 0.9631
+        },
+        {
+          "text": "Created",
+          "confidence": 0.964
+        },
+        {
+          "text": "WHAT MAKES:",
+          "confidence": 0.63
+        },
+        {
+          "text": "THIS INDICATOR",
+          "confidence": 0.957
+        },
+        {
+          "text": "SO SPECIAL",
+          "confidence": 0.9465
+        }
+      ]
+    },
+    {
+      "seconds": 72.73,
+      "frame": "06-0072.73s.jpg",
+      "lines": [
+        {
+          "text": "| Tested The Most Powerful",
+          "confidence": 0.9493
+        },
+        {
+          "text": "Trading Indicator Ever",
+          "confidence": 0.9628
+        },
+        {
+          "text": "Created",
+          "confidence": 0.9621
+        },
+        {
+          "text": "|",
+          "confidence": 0.9676
+        },
+        {
+          "text": "REAL MAGIC",
+          "confidence": 0.963
+        }
+      ]
+    },
+    {
+      "seconds": 84.85,
+      "frame": "07-0084.85s.jpg",
+      "lines": [
+        {
+          "text": "| Tested The Most Powerful",
+          "confidence": 0.9486
+        },
+        {
+          "text": "Trading Indicator Ever",
+          "confidence": 0.9637
+        },
+        {
+          "text": "Created",
+          "confidence": 0.9632
+        },
+        {
+          "text": "Deta",
+          "confidence": 0.7729
+        }
+      ]
+    },
+    {
+      "seconds": 96.97,
+      "frame": "08-0096.97s.jpg",
+      "lines": [
+        {
+          "text": "| Tested The Most Powerful",
+          "confidence": 0.9504
+        },
+        {
+          "text": "Trading Indicator Ever",
+          "confidence": 0.9632
+        },
+        {
+          "text": "Created",
+          "confidence": 0.9625
+        },
+        {
+          "text": "Sell: 49.03K",
+          "confidence": 0.9026
+        },
+        {
+          "text": "Buy: 65.34K",
+          "confidence": 0.8088
+        },
+        {
+          "text": "Delta Volume: 27.9%",
+          "confidence": 0.967
+        },
+        {
+          "text": "HOW STRONG THE TREND IS",
+          "confidence": 0.9126
+        }
+      ]
+    },
+    {
+      "seconds": 109.09,
+      "frame": "09-0109.09s.jpg",
+      "lines": [
+        {
+          "text": "| Tested The Most Powerful",
+          "confidence": 0.9501
+        },
+        {
+          "text": "Trading Indicator Ever",
+          "confidence": 0.9655
+        },
+        {
+          "text": "Created",
+          "confidence": 0.9635
+        },
+        {
+          "text": "a",
+          "confidence": 0.8397
+        },
+        {
+          "text": "i 4",
+          "confidence": 0.7206
+        },
+        {
+          "text": "som",
+          "confidence": 0.6475
+        }
+      ]
+    },
+    {
+      "seconds": 121.21,
+      "frame": "10-0121.21s.jpg",
+      "lines": [
+        {
+          "text": "| Tested The Most Powerful",
+          "confidence": 0.947
+        },
+        {
+          "text": "Trading Indicator Ever",
+          "confidence": 0.9615
+        },
+        {
+          "text": "Created",
+          "confidence": 0.9615
+        },
+        {
+          "text": "if",
+          "confidence": 0.6908
+        },
+        {
+          "text": "pod",
+          "confidence": 0.6388
+        }
+      ]
+    },
+    {
+      "seconds": 133.33,
+      "frame": "11-0133.33s.jpg",
+      "lines": [
+        {
+          "text": "| Tested The Most Powerful",
+          "confidence": 0.9419
+        },
+        {
+          "text": "Trading Indicator Ever",
+          "confidence": 0.9601
+        },
+        {
+          "text": "Created",
+          "confidence": 0.9624
+        }
+      ]
+    },
+    {
+      "seconds": 145.45,
+      "frame": "12-0145.45s.jpg",
+      "lines": [
+        {
+          "text": "| Tested The Most Powerful",
+          "confidence": 0.9512
+        },
+        {
+          "text": "Trading Indicator Ever",
+          "confidence": 0.9654
+        },
+        {
+          "text": "Created",
+          "confidence": 0.9621
+        },
+        {
+          "text": "Volumatic VIDYA",
+          "confidence": 0.9304
+        },
+        {
+          "text": "Inputs Style Visibility",
+          "confidence": 0.655
+        },
+        {
+          "text": "|",
+          "confidence": 0.5687
+        },
+        {
+          "text": "factor or",
+          "confidence": 0.7255
+        }
+      ]
+    },
+    {
+      "seconds": 157.57,
+      "frame": "13-0157.57s.jpg",
+      "lines": [
+        {
+          "text": "| Tested The Most Powerful",
+          "confidence": 0.9523
+        },
+        {
+          "text": "Trading Indicator Ever",
+          "confidence": 0.9626
+        },
+        {
+          "text": "Created",
+          "confidence": 0.9658
+        },
+        {
+          "text": "19",
+          "confidence": 0.9304
+        },
+        {
+          "text": "19",
+          "confidence": 0.7444
+        },
+        {
+          "text": "Volumatic VIDYA [BigBeluga]",
+          "confidence": 0.8665
+        },
+        {
+          "text": "Inputs Style Visibility",
+          "confidence": 0.7357
+        },
+        {
+          "text": "191",
+          "confidence": 0.5724
+        },
+        {
+          "text": "jn",
+          "confidence": 0.5723
+        },
+        {
+          "text": "191",
+          "confidence": 0.6423
+        },
+        {
+          "text": "VIDYA Momentum",
+          "confidence": 0.6971
+        },
+        {
+          "text": "20",
+          "confidence": 0.9424
+        },
+        {
+          "text": "191",
+          "confidence": 0.5691
+        },
+        {
+          "text": "191",
+          "confidence": 0.5685
+        },
+        {
+          "text": "Distance factor for upper/lower bands 2",
+          "confidence": 0.8537
+        },
+        {
+          "text": "190",
+          "confidence": 0.7314
+        },
+        {
+          "text": "Source",
+          "confidence": 0.9675
+        },
+        {
+          "text": "close",
+          "confidence": 0.9013
+        },
+        {
+          "text": "190",
+          "confidence": 0.7799
+        }
+      ]
+    },
+    {
+      "seconds": 169.7,
+      "frame": "14-0169.70s.jpg",
+      "lines": [
+        {
+          "text": "| Tested The Most Powerful",
+          "confidence": 0.948
+        },
+        {
+          "text": "Trading Indicator Ever",
+          "confidence": 0.9638
+        },
+        {
+          "text": "Created",
+          "confidence": 0.9634
+        },
+        {
+          "text": "3 WAYS",
+          "confidence": 0.9488
+        },
+        {
+          "text": "TO TRADE",
+          "confidence": 0.9562
+        }
+      ]
+    },
+    {
+      "seconds": 181.82,
+      "frame": "15-0181.82s.jpg",
+      "lines": [
+        {
+          "text": "| Tested The Most Powerful",
+          "confidence": 0.9531
+        },
+        {
+          "text": "Trading Indicator Ever",
+          "confidence": 0.96
+        },
+        {
+          "text": "Created",
+          "confidence": 0.9615
+        },
+        {
+          "text": "we",
+          "confidence": 0.6245
+        },
+        {
+          "text": "MA",
+          "confidence": 0.5979
+        }
+      ]
+    },
+    {
+      "seconds": 193.94,
+      "frame": "16-0193.94s.jpg",
+      "lines": [
+        {
+          "text": "| Tested The Most Powerful",
+          "confidence": 0.9495
+        },
+        {
+          "text": "Trading Indicator Ever",
+          "confidence": 0.9623
+        },
+        {
+          "text": "Created",
+          "confidence": 0.9615
+        },
+        {
+          "text": "i",
+          "confidence": 0.5569
+        },
+        {
+          "text": "i",
+          "confidence": 0.6484
+        }
+      ]
+    },
+    {
+      "seconds": 206.06,
+      "frame": "17-0206.06s.jpg",
+      "lines": [
+        {
+          "text": "| Tested The Most Powerful",
+          "confidence": 0.9439
+        },
+        {
+          "text": "Trading Indicator Ever",
+          "confidence": 0.9693
+        },
+        {
+          "text": "Created",
+          "confidence": 0.9619
+        },
+        {
+          "text": "|",
+          "confidence": 0.5779
+        },
+        {
+          "text": "Delta Volume: 35.07%",
+          "confidence": 0.8602
+        },
+        {
+          "text": "se",
+          "confidence": 0.8381
+        }
+      ]
+    },
+    {
+      "seconds": 218.18,
+      "frame": "18-0218.18s.jpg",
+      "lines": [
+        {
+          "text": "| Tested The Most Powerful",
+          "confidence": 0.9474
+        },
+        {
+          "text": "Trading Indicator Ever",
+          "confidence": 0.9613
+        },
+        {
+          "text": "Created",
+          "confidence": 0.9622
+        }
+      ]
+    },
+    {
+      "seconds": 230.3,
+      "frame": "19-0230.30s.jpg",
+      "lines": [
+        {
+          "text": "| Tested The Most Powerful",
+          "confidence": 0.9524
+        },
+        {
+          "text": "Trading Indicator Ever",
+          "confidence": 0.9638
+        },
+        {
+          "text": "Created",
+          "confidence": 0.963
+        },
+        {
+          "text": "‘\\",
+          "confidence": 0.693
+        }
+      ]
+    },
+    {
+      "seconds": 242.42,
+      "frame": "20-0242.42s.jpg",
+      "lines": [
+        {
+          "text": "| Tested The Most Powerful",
+          "confidence": 0.9526
+        },
+        {
+          "text": "Trading Indicator Ever",
+          "confidence": 0.9636
+        },
+        {
+          "text": "Created",
+          "confidence": 0.9619
+        },
+        {
+          "text": "#3 THE RANGING MARKET DETECTION",
+          "confidence": 0.9591
+        }
+      ]
+    },
+    {
+      "seconds": 254.54,
+      "frame": "21-0254.54s.jpg",
+      "lines": [
+        {
+          "text": "| Tested The Most Powerful",
+          "confidence": 0.9515
+        },
+        {
+          "text": "Trading Indicator Ever",
+          "confidence": 0.9609
+        },
+        {
+          "text": "Created",
+          "confidence": 0.9618
+        }
+      ]
+    },
+    {
+      "seconds": 266.66,
+      "frame": "22-0266.66s.jpg",
+      "lines": [
+        {
+          "text": "| Tested The Most Powerful",
+          "confidence": 0.9496
+        },
+        {
+          "text": "Trading Indicator Ever",
+          "confidence": 0.9643
+        },
+        {
+          "text": "Created",
+          "confidence": 0.9633
+        }
+      ]
+    },
+    {
+      "seconds": 278.78,
+      "frame": "23-0278.78s.jpg",
+      "lines": [
+        {
+          "text": "| Tested The Most Powerful",
+          "confidence": 0.9494
+        },
+        {
+          "text": "Trading Indicator Ever",
+          "confidence": 0.9635
+        },
+        {
+          "text": "Created",
+          "confidence": 0.9635
+        },
+        {
+          "text": "|",
+          "confidence": 0.8179
+        },
+        {
+          "text": "I",
+          "confidence": 0.6232
+        },
+        {
+          "text": "i",
+          "confidence": 0.6095
+        },
+        {
+          "text": "THIS!",
+          "confidence": 0.7786
+        }
+      ]
+    },
+    {
+      "seconds": 290.91,
+      "frame": "24-0290.91s.jpg",
+      "lines": [
+        {
+          "text": "| Tested The Most Powerful",
+          "confidence": 0.9524
+        },
+        {
+          "text": "Trading Indicator Ever",
+          "confidence": 0.9648
+        },
+        {
+          "text": "Created",
+          "confidence": 0.964
+        },
+        {
+          "text": "Volumatic VIDYA [BigBeluga]",
+          "confidence": 0.8297
+        },
+        {
+          "text": "il",
+          "confidence": 0.7616
+        },
+        {
+          "text": "bands",
+          "confidence": 0.5652
+        },
+        {
+          "text": "We",
+          "confidence": 0.5911
+        },
+        {
+          "text": "|",
+          "confidence": 0.8649
+        }
+      ]
+    },
+    {
+      "seconds": 303.03,
+      "frame": "25-0303.03s.jpg",
+      "lines": [
+        {
+          "text": "| Tested The Most Powerful",
+          "confidence": 0.9546
+        },
+        {
+          "text": "Trading Indicator Ever",
+          "confidence": 0.9614
+        },
+        {
+          "text": "Created",
+          "confidence": 0.9637
+        }
+      ]
+    },
+    {
+      "seconds": 315.15,
+      "frame": "26-0315.15s.jpg",
+      "lines": [
+        {
+          "text": "| Tested The Most Powerful",
+          "confidence": 0.9481
+        },
+        {
+          "text": "Trading Indicator Ever",
+          "confidence": 0.9627
+        },
+        {
+          "text": "Created",
+          "confidence": 0.9632
+        }
+      ]
+    },
+    {
+      "seconds": 327.27,
+      "frame": "27-0327.27s.jpg",
+      "lines": [
+        {
+          "text": "| Tested The Most Powerful",
+          "confidence": 0.9495
+        },
+        {
+          "text": "Trading Indicator Ever",
+          "confidence": 0.9638
+        },
+        {
+          "text": "Created",
+          "confidence": 0.9638
+        },
+        {
+          "text": "Volumatic VIDYA [BigBeluga]",
+          "confidence": 0.8847
+        },
+        {
+          "text": "x",
+          "confidence": 0.6776
+        },
+        {
+          "text": "iy",
+          "confidence": 0.6119
+        },
+        {
+          "text": "Inputs",
+          "confidence": 0.8079
+        },
+        {
+          "text": "tor fr",
+          "confidence": 0.672
+        }
+      ]
+    },
+    {
+      "seconds": 339.39,
+      "frame": "28-0339.39s.jpg",
+      "lines": [
+        {
+          "text": "| Tested The Most Powerful",
+          "confidence": 0.9433
+        },
+        {
+          "text": "Trading Indicator Ever",
+          "confidence": 0.9623
+        },
+        {
+          "text": "Created",
+          "confidence": 0.9629
+        },
+        {
+          "text": "{I",
+          "confidence": 0.6398
+        },
+        {
+          "text": "i)",
+          "confidence": 0.6964
+        },
+        {
+          "text": "Wy",
+          "confidence": 0.7034
+        },
+        {
+          "text": "F",
+          "confidence": 0.8181
+        },
+        {
+          "text": "ic",
+          "confidence": 0.8155
+        }
+      ]
+    },
+    {
+      "seconds": 351.51,
+      "frame": "29-0351.51s.jpg",
+      "lines": [
+        {
+          "text": "| Tested The Most Powerful",
+          "confidence": 0.9496
+        },
+        {
+          "text": "Trading Indicator Ever",
+          "confidence": 0.9654
+        },
+        {
+          "text": "Created",
+          "confidence": 0.963
+        },
+        {
+          "text": "my",
+          "confidence": 0.5557
+        },
+        {
+          "text": "}",
+          "confidence": 0.8085
+        },
+        {
+          "text": "if",
+          "confidence": 0.6381
+        },
+        {
+          "text": "it",
+          "confidence": 0.6032
+        }
+      ]
+    },
+    {
+      "seconds": 363.63,
+      "frame": "30-0363.63s.jpg",
+      "lines": [
+        {
+          "text": "| Tested The Most Powerful",
+          "confidence": 0.9508
+        },
+        {
+          "text": "Trading Indicator Ever",
+          "confidence": 0.9626
+        },
+        {
+          "text": "Created",
+          "confidence": 0.9653
+        },
+        {
+          "text": "ity,",
+          "confidence": 0.6995
+        },
+        {
+          "text": "|",
+          "confidence": 0.863
+        }
+      ]
+    },
+    {
+      "seconds": 375.75,
+      "frame": "31-0375.75s.jpg",
+      "lines": [
+        {
+          "text": "| Tested The Most Powerful",
+          "confidence": 0.9495
+        },
+        {
+          "text": "Trading Indicator Ever",
+          "confidence": 0.9621
+        },
+        {
+          "text": "Created",
+          "confidence": 0.9643
+        },
+        {
+          "text": "|",
+          "confidence": 0.9353
+        },
+        {
+          "text": "wy",
+          "confidence": 0.6762
+        },
+        {
+          "text": "i]",
+          "confidence": 0.5775
+        },
+        {
+          "text": "a",
+          "confidence": 0.5601
+        }
+      ]
+    },
+    {
+      "seconds": 387.87,
+      "frame": "32-0387.87s.jpg",
+      "lines": [
+        {
+          "text": "| Tested The Most Powerful",
+          "confidence": 0.9537
+        },
+        {
+          "text": "Trading Indicator Ever",
+          "confidence": 0.964
+        },
+        {
+          "text": "Created",
+          "confidence": 0.962
+        },
+        {
+          "text": "Buy: 16.425K",
+          "confidence": 0.7674
+        },
+        {
+          "text": "Delta Volume: -58.56%",
+          "confidence": 0.9258
+        },
+        {
+          "text": "wi",
+          "confidence": 0.5566
+        }
+      ]
+    },
+    {
+      "seconds": 400.0,
+      "frame": "33-0400.00s.jpg",
+      "lines": [
+        {
+          "text": "| Tested The Most Powerful",
+          "confidence": 0.9522
+        },
+        {
+          "text": "Trading Indicator Ever",
+          "confidence": 0.9606
+        },
+        {
+          "text": "Created",
+          "confidence": 0.9637
+        },
+        {
+          "text": "‘hel!",
+          "confidence": 0.5583
+        },
+        {
+          "text": "buy: 17.171",
+          "confidence": 0.6392
+        }
+      ]
+    },
+    {
+      "seconds": 412.12,
+      "frame": "34-0412.12s.jpg",
+      "lines": [
+        {
+          "text": "| Tested The Most Powerful",
+          "confidence": 0.9502
+        },
+        {
+          "text": "Trading Indicator Ever",
+          "confidence": 0.9618
+        },
+        {
+          "text": "Created",
+          "confidence": 0.964
+        },
+        {
+          "text": "IT’S NOT JUST ABOUT SPOTTING TRE",
+          "confidence": 0.9606
+        }
+      ]
+    },
+    {
+      "seconds": 424.24,
+      "frame": "35-0424.24s.jpg",
+      "lines": [
+        {
+          "text": "| Tested The Most Powerful",
+          "confidence": 0.9497
+        },
+        {
+          "text": "Trading Indicator Ever",
+          "confidence": 0.9618
+        },
+        {
+          "text": "Created",
+          "confidence": 0.9635
+        },
+        {
+          "text": "‘NEXT ONE.",
+          "confidence": 0.7732
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,489 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "— dag",
+          "confidence": 0.6739
+        },
+        {
+          "text": "IX",
+          "confidence": 0.6064
+        },
+        {
+          "text": "@",
+          "confidence": 0.8161
+        },
+        {
+          "text": "trading",
+          "confidence": 0.6588
+        },
+        {
+          "text": "xplained for",
+          "confidence": 0.9413
+        },
+        {
+          "text": "- SL. P&L: -$625 | 1.0 | X",
+          "confidence": 0.9248
+        },
+        {
+          "text": "5,106.00",
+          "confidence": 0.9236
+        },
+        {
+          "text": "5,104.00",
+          "confidence": 0.9532
+        },
+        {
+          "text": "5,102.00",
+          "confidence": 0.9352
+        },
+        {
+          "text": "5,100.00",
+          "confidence": 0.8878
+        },
+        {
+          "text": "5,097.75",
+          "confidence": 0.9585
+        },
+        {
+          "text": "5,095.75",
+          "confidence": 0.9675
+        },
+        {
+          "text": "1 17. P&L: -$12.5",
+          "confidence": 0.8976
+        },
+        {
+          "text": "x}",
+          "confidence": 0.8772
+        },
+        {
+          "text": "5,092.00",
+          "confidence": 0.9677
+        },
+        {
+          "text": "5,090.00",
+          "confidence": 0.9663
+        },
+        {
+          "text": "5,088.00",
+          "confidence": 0.9676
+        },
+        {
+          "text": "5,084.00",
+          "confidence": 0.887
+        },
+        {
+          "text": "5,082.00",
+          "confidence": 0.9669
+        },
+        {
+          "text": "5,080.00",
+          "confidence": 0.9673
+        },
+        {
+          "text": "5,078.00",
+          "confidence": 0.9671
+        }
+      ]
+    },
+    {
+      "seconds": 6.13,
+      "frame": "01-0006.13s.jpg",
+      "lines": [
+        {
+          "text": "GZ",
+          "confidence": 0.7719
+        },
+        {
+          "text": "CAG",
+          "confidence": 0.6531
+        },
+        {
+          "text": "i",
+          "confidence": 0.7108
+        },
+        {
+          "text": "1",
+          "confidence": 0.7091
+        },
+        {
+          "text": "17",
+          "confidence": 0.782
+        },
+        {
+          "text": "07:00",
+          "confidence": 0.9683
+        },
+        {
+          "text": "08:00",
+          "confidence": 0.9558
+        },
+        {
+          "text": "Mon 26 Feb'24 10:00 )",
+          "confidence": 0.8676
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9685
+        },
+        {
+          "text": "13:00",
+          "confidence": 0.9698
+        },
+        {
+          "text": "14:0",
+          "confidence": 0.9664
+        },
+        {
+          "text": "5y tv 3m 1m 5d 1d",
+          "confidence": 0.8576
+        }
+      ]
+    },
+    {
+      "seconds": 12.25,
+      "frame": "02-0012.25s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.7998
+        },
+        {
+          "text": "and",
+          "confidence": 0.9634
+        },
+        {
+          "text": "-15",
+          "confidence": 0.8048
+        },
+        {
+          "text": "it",
+          "confidence": 0.6282
+        },
+        {
+          "text": ",",
+          "confidence": 0.6718
+        }
+      ]
+    },
+    {
+      "seconds": 18.38,
+      "frame": "03-0018.38s.jpg",
+      "lines": [
+        {
+          "text": "we sell.",
+          "confidence": 0.936
+        },
+        {
+          "text": "ES -15 @",
+          "confidence": 0.8084
+        },
+        {
+          "text": "= ee ee",
+          "confidence": 0.6612
+        },
+        {
+          "text": "\\,",
+          "confidence": 0.5741
+        }
+      ]
+    },
+    {
+      "seconds": 24.5,
+      "frame": "04-0024.50s.jpg",
+      "lines": [
+        {
+          "text": "—",
+          "confidence": 0.6554
+        },
+        {
+          "text": "*",
+          "confidence": 0.7152
+        },
+        {
+          "text": "*",
+          "confidence": 0.6379
+        },
+        {
+          "text": "|",
+          "confidence": 0.8201
+        },
+        {
+          "text": "nder therange",
+          "confidence": 0.8857
+        },
+        {
+          "text": "ES -15 @",
+          "confidence": 0.6808
+        }
+      ]
+    },
+    {
+      "seconds": 30.63,
+      "frame": "05-0030.63s.jpg",
+      "lines": [
+        {
+          "text": "| J",
+          "confidence": 0.7023
+        },
+        {
+          "text": "2",
+          "confidence": 0.969
+        },
+        {
+          "text": "5,106.00",
+          "confidence": 0.9439
+        },
+        {
+          "text": "5,104.00",
+          "confidence": 0.9224
+        },
+        {
+          "text": "5,102.00",
+          "confidence": 0.9363
+        },
+        {
+          "text": "5,100.00",
+          "confidence": 0.9201
+        },
+        {
+          "text": "5,095.50",
+          "confidence": 0.9658
+        },
+        {
+          "text": "$0",
+          "confidence": 0.6394
+        },
+        {
+          "text": "5,095.50",
+          "confidence": 0.9639
+        },
+        {
+          "text": "5,094.00",
+          "confidence": 0.9678
+        },
+        {
+          "text": "5,092.00",
+          "confidence": 0.9667
+        },
+        {
+          "text": "5,090.00",
+          "confidence": 0.9652
+        },
+        {
+          "text": "5,088.00",
+          "confidence": 0.9655
+        },
+        {
+          "text": "we",
+          "confidence": 0.6067
+        },
+        {
+          "text": "5,085.50",
+          "confidence": 0.9674
+        },
+        {
+          "text": "5,084.00",
+          "confidence": 0.9673
+        }
+      ]
+    },
+    {
+      "seconds": 36.76,
+      "frame": "06-0036.76s.jpg",
+      "lines": [
+        {
+          "text": "»",
+          "confidence": 0.6028
+        },
+        {
+          "text": "simple",
+          "confidence": 0.9656
+        },
+        {
+          "text": "|",
+          "confidence": 0.7126
+        },
+        {
+          "text": "5,110.00",
+          "confidence": 0.9662
+        },
+        {
+          "text": "5,108.00",
+          "confidence": 0.939
+        },
+        {
+          "text": "5,106.00",
+          "confidence": 0.8926
+        },
+        {
+          "text": "5,104.00",
+          "confidence": 0.9335
+        },
+        {
+          "text": "095.5",
+          "confidence": 0.8657
+        },
+        {
+          "text": "5,102.00",
+          "confidence": 0.9437
+        },
+        {
+          "text": "5,100.00",
+          "confidence": 0.9078
+        },
+        {
+          "text": "5,097.75",
+          "confidence": 0.963
+        },
+        {
+          "text": "5,096.00",
+          "confidence": 0.9645
+        },
+        {
+          "text": "5,094.00",
+          "confidence": 0.9653
+        },
+        {
+          "text": "5,092.00",
+          "confidence": 0.9671
+        },
+        {
+          "text": "|",
+          "confidence": 0.9431
+        },
+        {
+          "text": "5,090.00",
+          "confidence": 0.555
+        },
+        {
+          "text": "5,089.25",
+          "confidence": 0.9655
+        },
+        {
+          "text": "5,088.00",
+          "confidence": 0.9668
+        },
+        {
+          "text": "5,086.00",
+          "confidence": 0.9656
+        },
+        {
+          "text": "5,084.00",
+          "confidence": 0.9657
+        },
+        {
+          "text": "5,082.00",
+          "confidence": 0.9669
+        },
+        {
+          "text": "5,080.00",
+          "confidence": 0.9667
+        },
+        {
+          "text": "5,078.00",
+          "confidence": 0.9674
+        }
+      ]
+    },
+    {
+      "seconds": 42.88,
+      "frame": "07-0042.88s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.8937
+        },
+        {
+          "text": "LE:",
+          "confidence": 0.6783
+        },
+        {
+          "text": "Peace out!",
+          "confidence": 0.9557
+        },
+        {
+          "text": "5,106.00",
+          "confidence": 0.9182
+        },
+        {
+          "text": "5,104.00",
+          "confidence": 0.9361
+        },
+        {
+          "text": "5,102.00",
+          "confidence": 0.9521
+        },
+        {
+          "text": "a.",
+          "confidence": 0.5716
+        },
+        {
+          "text": "5,100.00",
+          "confidence": 0.9113
+        },
+        {
+          "text": "5,096.00",
+          "confidence": 0.9682
+        },
+        {
+          "text": "5,094.00",
+          "confidence": 0.9673
+        },
+        {
+          "text": "5,092.00",
+          "confidence": 0.9685
+        },
+        {
+          "text": "i",
+          "confidence": 0.7017
+        },
+        {
+          "text": "|",
+          "confidence": 0.7177
+        },
+        {
+          "text": "5,090.00",
+          "confidence": 0.9044
+        },
+        {
+          "text": "5,088.00",
+          "confidence": 0.967
+        },
+        {
+          "text": "5,086.00",
+          "confidence": 0.9669
+        },
+        {
+          "text": "=",
+          "confidence": 0.8972
+        },
+        {
+          "text": "5,084.00",
+          "confidence": 0.9662
+        },
+        {
+          "text": "$5085.5",
+          "confidence": 0.8985
+        },
+        {
+          "text": "5,082.00",
+          "confidence": 0.9678
+        },
+        {
+          "text": "5,080.00",
+          "confidence": 0.9677
+        },
+        {
+          "text": "5,078.00",
+          "confidence": 0.9658
+        }
+      ]
+    }
+  ]
+}

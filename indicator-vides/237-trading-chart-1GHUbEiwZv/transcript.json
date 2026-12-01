@@ -1,0 +1,38 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:24:15.343243+00:00",
+  "language": "en",
+  "language_probability": 0.6289747953414917,
+  "duration": 27.1905625,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.4,
+      "text": "Top three best buy and sell indicators on trading with that go first indicator is let's go to indicator step and search for",
+      "avg_logprob": -0.334,
+      "no_speech_prob": 0.253
+    },
+    {
+      "start": 7.6,
+      "end": 14.58,
+      "text": "Machine learning super trend from Z more click that your chart second indicator is or V plus Viva plus",
+      "avg_logprob": -0.334,
+      "no_speech_prob": 0.253
+    },
+    {
+      "start": 14.74,
+      "end": 21.58,
+      "text": "RSI plus TP levels from the PLM click that your chart final indicator is RSI entry engine",
+      "avg_logprob": -0.334,
+      "no_speech_prob": 0.253
+    },
+    {
+      "start": 21.58,
+      "end": 27.2,
+      "text": "This is my favorite click that your chart for more great indicators like this. Don't forget to subscribe to my channel",
+      "avg_logprob": -0.334,
+      "no_speech_prob": 0.253
+    }
+  ]
+}

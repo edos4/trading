@@ -1,0 +1,34 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+|
+|
+|
+i
+|
+
+[2.28s frame 01-0002.28s.jpg]
+|
+
+[4.56s frame 02-0004.56s.jpg]
+of interest setup
+\
+
+[6.84s frame 03-0006.84s.jpg]
+Point of
+
+[9.11s frame 04-0009.11s.jpg]
+of interest setup
+¢ ) ‘Amc
+) Am
+|
+
+[11.39s frame 05-0011.39s.jpg]
+
+[13.67s frame 06-0013.67s.jpg]
+Point of
+
+[15.95s frame 07-0015.95s.jpg]
+Point of nt
+POINT OF INTREST
+if

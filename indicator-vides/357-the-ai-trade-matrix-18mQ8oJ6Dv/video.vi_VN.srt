@@ -1,0 +1,3 @@
+1
+00:00:01,161 --> 00:00:06,461
+Thân hình xung quanh một số người mỉm cười

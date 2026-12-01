@@ -1,0 +1,519 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "| 9",
+          "confidence": 0.6841
+        },
+        {
+          "text": "a",
+          "confidence": 0.6445
+        },
+        {
+          "text": "~!",
+          "confidence": 0.6749
+        },
+        {
+          "text": "IT’S REALLY THAT SIMPLE",
+          "confidence": 0.9526
+        },
+        {
+          "text": "LEARN THE LANGUAGE. TRADE WITH CONFIDENCE",
+          "confidence": 0.9608
+        },
+        {
+          "text": "WHICH IS YOUR ?",
+          "confidence": 0.9349
+        },
+        {
+          "text": "A",
+          "confidence": 0.6707
+        }
+      ]
+    },
+    {
+      "seconds": 5.7,
+      "frame": "01-0005.70s.jpg",
+      "lines": [
+        {
+          "text": "A",
+          "confidence": 0.8679
+        },
+        {
+          "text": "i |",
+          "confidence": 0.7473
+        },
+        {
+          "text": "liquidity,",
+          "confidence": 0.9337
+        },
+        {
+          "text": "GE CHA",
+          "confidence": 0.8261
+        },
+        {
+          "text": "RADE WI",
+          "confidence": 0.859
+        },
+        {
+          "text": "ICH IS YOUR",
+          "confidence": 0.9567
+        },
+        {
+          "text": "i",
+          "confidence": 0.7222
+        },
+        {
+          "text": "i",
+          "confidence": 0.7046
+        }
+      ]
+    },
+    {
+      "seconds": 11.4,
+      "frame": "02-0011.40s.jpg",
+      "lines": [
+        {
+          "text": "a",
+          "confidence": 0.6364
+        },
+        {
+          "text": "9",
+          "confidence": 0.8989
+        },
+        {
+          "text": "CHARTS",
+          "confidence": 0.969
+        },
+        {
+          "text": "LEARN THE TRADE WITH CONFIDENCE",
+          "confidence": 0.9616
+        },
+        {
+          "text": "?",
+          "confidence": 0.9043
+        },
+        {
+          "text": "YOUR:",
+          "confidence": 0.8229
+        }
+      ]
+    },
+    {
+      "seconds": 17.11,
+      "frame": "03-0017.11s.jpg",
+      "lines": [
+        {
+          "text": "it",
+          "confidence": 0.6114
+        },
+        {
+          "text": "9",
+          "confidence": 0.9526
+        },
+        {
+          "text": "g",
+          "confidence": 0.8703
+        },
+        {
+          "text": "from",
+          "confidence": 0.9637
+        },
+        {
+          "text": "LAN",
+          "confidence": 0.9697
+        },
+        {
+          "text": "LEARN THE LANGUAGE. TRADE WITH CONFIDENCE",
+          "confidence": 0.9637
+        },
+        {
+          "text": "WHICH IS YOUR LIQUIDITY",
+          "confidence": 0.9575
+        },
+        {
+          "text": "Bos",
+          "confidence": 0.6227
+        },
+        {
+          "text": "|",
+          "confidence": 0.7192
+        },
+        {
+          "text": "\"",
+          "confidence": 0.6473
+        },
+        {
+          "text": "Bos",
+          "confidence": 0.8994
+        }
+      ]
+    },
+    {
+      "seconds": 22.81,
+      "frame": "04-0022.81s.jpg",
+      "lines": [
+        {
+          "text": "iv",
+          "confidence": 0.6411
+        },
+        {
+          "text": "0",
+          "confidence": 0.6468
+        },
+        {
+          "text": "9",
+          "confidence": 0.9141
+        },
+        {
+          "text": "this",
+          "confidence": 0.9673
+        },
+        {
+          "text": "LANG",
+          "confidence": 0.9646
+        },
+        {
+          "text": "LEARN THE LANGUAGE. TRADE WITH CONFIDENCE",
+          "confidence": 0.9192
+        },
+        {
+          "text": "WHICH IS YOUR LIQUIDITY",
+          "confidence": 0.9599
+        },
+        {
+          "text": "BOS",
+          "confidence": 0.9657
+        },
+        {
+          "text": "i",
+          "confidence": 0.7225
+        },
+        {
+          "text": "©",
+          "confidence": 0.6658
+        }
+      ]
+    },
+    {
+      "seconds": 28.51,
+      "frame": "05-0028.51s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.8281
+        },
+        {
+          "text": "||",
+          "confidence": 0.9357
+        },
+        {
+          "text": "g",
+          "confidence": 0.8066
+        },
+        {
+          "text": "9",
+          "confidence": 0.9238
+        },
+        {
+          "text": "y",
+          "confidence": 0.5673
+        },
+        {
+          "text": "LANGUAGE CHARTS",
+          "confidence": 0.9607
+        },
+        {
+          "text": "LEARN THE LANGUAGE. TRADE WITH CONFIDENCE",
+          "confidence": 0.9495
+        },
+        {
+          "text": "e",
+          "confidence": 0.8013
+        },
+        {
+          "text": "WHICH IS YOUR LIQUIDITY ?",
+          "confidence": 0.9466
+        },
+        {
+          "text": "Bos",
+          "confidence": 0.8489
+        }
+      ]
+    },
+    {
+      "seconds": 34.21,
+      "frame": "06-0034.21s.jpg",
+      "lines": [
+        {
+          "text": "—=",
+          "confidence": 0.6306
+        },
+        {
+          "text": "|",
+          "confidence": 0.5916
+        },
+        {
+          "text": "9",
+          "confidence": 0.9505
+        },
+        {
+          "text": "_",
+          "confidence": 0.6653
+        },
+        {
+          "text": "LANG",
+          "confidence": 0.9681
+        },
+        {
+          "text": "ou",
+          "confidence": 0.8483
+        },
+        {
+          "text": "E CHARTS",
+          "confidence": 0.9452
+        },
+        {
+          "text": "LEARN THE LANGUAGE. TRADE WITH CONFIDENCE",
+          "confidence": 0.9604
+        },
+        {
+          "text": "?",
+          "confidence": 0.9148
+        },
+        {
+          "text": "e",
+          "confidence": 0.6885
+        },
+        {
+          "text": "UR LIQUIDITY ?",
+          "confidence": 0.9327
+        },
+        {
+          "text": "il",
+          "confidence": 0.6447
+        }
+      ]
+    },
+    {
+      "seconds": 39.91,
+      "frame": "07-0039.91s.jpg",
+      "lines": [
+        {
+          "text": "— |",
+          "confidence": 0.6539
+        },
+        {
+          "text": "=.",
+          "confidence": 0.6118
+        },
+        {
+          "text": "liquidity",
+          "confidence": 0.9561
+        },
+        {
+          "text": "LE",
+          "confidence": 0.7574
+        },
+        {
+          "text": "NGUAGE CHAR",
+          "confidence": 0.9385
+        },
+        {
+          "text": "ARN THE LANGUAGE. TRADE WITH CONFIDENCE",
+          "confidence": 0.927
+        },
+        {
+          "text": "?",
+          "confidence": 0.9124
+        },
+        {
+          "text": "WHICH IS YOUR",
+          "confidence": 0.9629
+        },
+        {
+          "text": "i",
+          "confidence": 0.5604
+        }
+      ]
+    },
+    {
+      "seconds": 45.61,
+      "frame": "08-0045.61s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.8986
+        },
+        {
+          "text": "i",
+          "confidence": 0.6049
+        },
+        {
+          "text": "9",
+          "confidence": 0.9293
+        },
+        {
+          "text": "this,",
+          "confidence": 0.8533
+        },
+        {
+          "text": "LANG UAGE CHARTS",
+          "confidence": 0.9546
+        },
+        {
+          "text": "LEARN THE LANGUAGE. TRADE WITH CONFIDENCE",
+          "confidence": 0.9626
+        },
+        {
+          "text": "?",
+          "confidence": 0.9137
+        },
+        {
+          "text": "UR LIQUIDITY",
+          "confidence": 0.9451
+        },
+        {
+          "text": "Bos",
+          "confidence": 0.8715
+        },
+        {
+          "text": "©",
+          "confidence": 0.7655
+        }
+      ]
+    },
+    {
+      "seconds": 51.31,
+      "frame": "09-0051.31s.jpg",
+      "lines": [
+        {
+          "text": "| |",
+          "confidence": 0.7325
+        },
+        {
+          "text": "|",
+          "confidence": 0.6557
+        },
+        {
+          "text": "=|",
+          "confidence": 0.6205
+        },
+        {
+          "text": "G",
+          "confidence": 0.6891
+        },
+        {
+          "text": "9",
+          "confidence": 0.8803
+        },
+        {
+          "text": "cover",
+          "confidence": 0.935
+        },
+        {
+          "text": "LEARN THE LANGUAGE. TRADE WITH CONFIDENCE",
+          "confidence": 0.9584
+        },
+        {
+          "text": "CTED HIGH",
+          "confidence": 0.9229
+        },
+        {
+          "text": "0: (0.00057 (0.050%) 5.7 750] (0: (0.00057 (0.050%) 5.7 750] 5.7 750",
+          "confidence": 0.71
+        },
+        {
+          "text": "\"|",
+          "confidence": 0.6906
+        }
+      ]
+    },
+    {
+      "seconds": 57.02,
+      "frame": "10-0057.02s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.8389
+        },
+        {
+          "text": "al",
+          "confidence": 0.551
+        },
+        {
+          "text": "|",
+          "confidence": 0.845
+        },
+        {
+          "text": "‘",
+          "confidence": 0.878
+        },
+        {
+          "text": "—",
+          "confidence": 0.6023
+        },
+        {
+          "text": "e",
+          "confidence": 0.7164
+        },
+        {
+          "text": ">.",
+          "confidence": 0.7504
+        },
+        {
+          "text": "=",
+          "confidence": 0.5822
+        },
+        {
+          "text": "LANGUAGE CHARTS",
+          "confidence": 0.9684
+        },
+        {
+          "text": "LE.",
+          "confidence": 0.7879
+        },
+        {
+          "text": "GE. TRADE",
+          "confidence": 0.9612
+        },
+        {
+          "text": "ONFIDENCE",
+          "confidence": 0.9217
+        },
+        {
+          "text": "i",
+          "confidence": 0.5938
+        },
+        {
+          "text": "|",
+          "confidence": 0.9003
+        },
+        {
+          "text": "li,",
+          "confidence": 0.7134
+        },
+        {
+          "text": "i",
+          "confidence": 0.7193
+        },
+        {
+          "text": "|",
+          "confidence": 0.9457
+        },
+        {
+          "text": "|",
+          "confidence": 0.9593
+        },
+        {
+          "text": "!",
+          "confidence": 0.8462
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:34:51.804808+00:00",
+  "language": "en",
+  "language_probability": 0.9994072914123535,
+  "duration": 28.373375,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.32,
+      "text": "Most traders blow accounts because they enter too early.",
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 2.32,
+      "end": 4.48,
+      "text": "Here's how to fix it in three simple steps.",
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 4.48,
+      "end": 5.96,
+      "text": "Make sure you see a break up structure.",
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 5.96,
+      "end": 8.64,
+      "text": "If the price doesn't break the level, there's no trade.",
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 8.64,
+      "end": 11.8,
+      "text": "Wait for the price to touch the level and reject it.",
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 11.8,
+      "end": 13.68,
+      "text": "Don't guess, let the market show you.",
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 13.68,
+      "end": 16.28,
+      "text": "Enter in a retest, stop loss above the high,",
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 16.28,
+      "end": 18.2,
+      "text": "take profit is the next support level.",
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 18.2,
+      "end": 21.56,
+      "text": "Breakup structure, retest and rejection, key entry",
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 21.56,
+      "end": 23.96,
+      "text": "and watch this play every single time.",
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 23.96,
+      "end": 25.76,
+      "text": "If you want to break down as a strike method,",
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 25.76,
+      "end": 27.0,
+      "text": "comment or strike down below",
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 27.0,
+      "end": 28.6,
+      "text": "and I'll DM it to you for free.",
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.004
+    }
+  ]
+}

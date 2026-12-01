@@ -1,0 +1,877 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "This NEW TradingView Indicator Calls",
+          "confidence": 0.9509
+        },
+        {
+          "text": "Every Breakout BEFORE It Happens",
+          "confidence": 0.9652
+        },
+        {
+          "text": "\\",
+          "confidence": 0.9114
+        }
+      ]
+    },
+    {
+      "seconds": 11.31,
+      "frame": "01-0011.31s.jpg",
+      "lines": [
+        {
+          "text": "This NEW TradingView Indicator Calls",
+          "confidence": 0.9518
+        },
+        {
+          "text": "Every Breakout BEFORE It Happens",
+          "confidence": 0.9638
+        },
+        {
+          "text": "atl",
+          "confidence": 0.5752
+        }
+      ]
+    },
+    {
+      "seconds": 22.62,
+      "frame": "02-0022.62s.jpg",
+      "lines": [
+        {
+          "text": "This NEW TradingView Indicator Calls",
+          "confidence": 0.9516
+        },
+        {
+          "text": "Every Breakout BEFORE It Happens",
+          "confidence": 0.9655
+        },
+        {
+          "text": "Inputs",
+          "confidence": 0.9447
+        },
+        {
+          "text": "Style Visibility",
+          "confidence": 0.7365
+        },
+        {
+          "text": "i",
+          "confidence": 0.5879
+        },
+        {
+          "text": "Volatility Threshold",
+          "confidence": 0.7159
+        },
+        {
+          "text": "Inputs in status line",
+          "confidence": 0.8298
+        },
+        {
+          "text": "Defaults",
+          "confidence": 0.6526
+        },
+        {
+          "text": "ancel",
+          "confidence": 0.6572
+        }
+      ]
+    },
+    {
+      "seconds": 33.94,
+      "frame": "03-0033.94s.jpg",
+      "lines": [
+        {
+          "text": "This NEW TradingView Indicator Calls",
+          "confidence": 0.9523
+        },
+        {
+          "text": "Every Breakout BEFORE It Happens",
+          "confidence": 0.9656
+        },
+        {
+          "text": "Funds",
+          "confidence": 0.929
+        },
+        {
+          "text": "Futures",
+          "confidence": 0.9672
+        },
+        {
+          "text": "Forex",
+          "confidence": 0.9677
+        },
+        {
+          "text": "Cry",
+          "confidence": 0.9681
+        },
+        {
+          "text": "@ Stocks",
+          "confidence": 0.9384
+        },
+        {
+          "text": "RITISH POUND STERLING / JAP",
+          "confidence": 0.9238
+        },
+        {
+          "text": "GBP/JPY",
+          "confidence": 0.6832
+        },
+        {
+          "text": "BRITISH POUND/JAPANESE YEN",
+          "confidence": 0.9371
+        },
+        {
+          "text": "BRITISH POUND / JAPANESE",
+          "confidence": 0.9457
+        },
+        {
+          "text": "i'l",
+          "confidence": 0.5858
+        },
+        {
+          "text": "ai",
+          "confidence": 0.8254
+        },
+        {
+          "text": "BRITISH POUND VS JAPANESE Y",
+          "confidence": 0.9484
+        }
+      ]
+    },
+    {
+      "seconds": 45.25,
+      "frame": "04-0045.25s.jpg",
+      "lines": [
+        {
+          "text": "This NEW TradingView Indicator Calls",
+          "confidence": 0.9491
+        },
+        {
+          "text": "Every Breakout BEFORE It Happens",
+          "confidence": 0.9657
+        },
+        {
+          "text": "|",
+          "confidence": 0.7944
+        },
+        {
+          "text": "|",
+          "confidence": 0.7201
+        }
+      ]
+    },
+    {
+      "seconds": 56.56,
+      "frame": "05-0056.56s.jpg",
+      "lines": [
+        {
+          "text": "This NEW TradingView Indicator Calls",
+          "confidence": 0.9529
+        },
+        {
+          "text": "Every Breakout BEFORE It Happens",
+          "confidence": 0.9657
+        },
+        {
+          "text": "LOW-VOLATILITy",
+          "confidence": 0.8387
+        }
+      ]
+    },
+    {
+      "seconds": 67.87,
+      "frame": "06-0067.87s.jpg",
+      "lines": [
+        {
+          "text": "This NEW TradingView Indicator Calls",
+          "confidence": 0.9479
+        },
+        {
+          "text": "Every Breakout BEFORE It Happens",
+          "confidence": 0.9657
+        },
+        {
+          "text": "|",
+          "confidence": 0.7807
+        },
+        {
+          "text": "ii",
+          "confidence": 0.6984
+        },
+        {
+          "text": "ADX VOLATILITY COMPRESSION",
+          "confidence": 0.9414
+        }
+      ]
+    },
+    {
+      "seconds": 79.18,
+      "frame": "07-0079.18s.jpg",
+      "lines": [
+        {
+          "text": "This NEW TradingView Indicator Calls",
+          "confidence": 0.9508
+        },
+        {
+          "text": "Every Breakout BEFORE It Happens",
+          "confidence": 0.9651
+        },
+        {
+          "text": "li il",
+          "confidence": 0.6324
+        },
+        {
+          "text": "Ii",
+          "confidence": 0.742
+        },
+        {
+          "text": "DYNAMIC RANGE STRUCTURE",
+          "confidence": 0.961
+        }
+      ]
+    },
+    {
+      "seconds": 90.49,
+      "frame": "08-0090.49s.jpg",
+      "lines": [
+        {
+          "text": "This NEW TradingView Indicator Calls",
+          "confidence": 0.952
+        },
+        {
+          "text": "Every Breakout BEFORE It Happens",
+          "confidence": 0.9662
+        },
+        {
+          "text": "il",
+          "confidence": 0.926
+        },
+        {
+          "text": "4",
+          "confidence": 0.5595
+        },
+        {
+          "text": "i",
+          "confidence": 0.682
+        }
+      ]
+    },
+    {
+      "seconds": 101.81,
+      "frame": "09-0101.81s.jpg",
+      "lines": [
+        {
+          "text": "This NEW TradingView Indicator Calls",
+          "confidence": 0.9497
+        },
+        {
+          "text": "Every Breakout BEFORE It Happens",
+          "confidence": 0.9638
+        }
+      ]
+    },
+    {
+      "seconds": 113.12,
+      "frame": "10-0113.12s.jpg",
+      "lines": [
+        {
+          "text": "This NEW TradingView Indicator Calls",
+          "confidence": 0.9487
+        },
+        {
+          "text": "Every Breakout BEFORE It Happens",
+          "confidence": 0.9653
+        }
+      ]
+    },
+    {
+      "seconds": 124.43,
+      "frame": "11-0124.43s.jpg",
+      "lines": [
+        {
+          "text": "This NEW TradingView Indicator Calls",
+          "confidence": 0.9492
+        },
+        {
+          "text": "Every Breakout BEFORE It Happens",
+          "confidence": 0.9649
+        }
+      ]
+    },
+    {
+      "seconds": 135.74,
+      "frame": "12-0135.74s.jpg",
+      "lines": [
+        {
+          "text": "This NEW TradingView Indicator Calls",
+          "confidence": 0.9511
+        },
+        {
+          "text": "Every Breakout BEFORE It Happens",
+          "confidence": 0.9648
+        }
+      ]
+    },
+    {
+      "seconds": 147.05,
+      "frame": "13-0147.05s.jpg",
+      "lines": [
+        {
+          "text": "This NEW TradingView Indicator Calls",
+          "confidence": 0.951
+        },
+        {
+          "text": "Every Breakout BEFORE It Happens",
+          "confidence": 0.9649
+        },
+        {
+          "text": "i",
+          "confidence": 0.825
+        },
+        {
+          "text": "il",
+          "confidence": 0.6186
+        },
+        {
+          "text": "|",
+          "confidence": 0.9592
+        }
+      ]
+    },
+    {
+      "seconds": 158.37,
+      "frame": "14-0158.37s.jpg",
+      "lines": [
+        {
+          "text": "This NEW TradingView Indicator Calls",
+          "confidence": 0.9522
+        },
+        {
+          "text": "Every Breakout BEFORE It Happens",
+          "confidence": 0.9655
+        },
+        {
+          "text": "|",
+          "confidence": 0.7024
+        }
+      ]
+    },
+    {
+      "seconds": 169.68,
+      "frame": "15-0169.68s.jpg",
+      "lines": [
+        {
+          "text": "This NEW TradingView Indicator Calls",
+          "confidence": 0.9484
+        },
+        {
+          "text": "Every Breakout BEFORE It Happens",
+          "confidence": 0.9661
+        },
+        {
+          "text": "Inputs Style Visibility",
+          "confidence": 0.8005
+        },
+        {
+          "text": "Volatility",
+          "confidence": 0.9542
+        },
+        {
+          "text": "10",
+          "confidence": 0.9585
+        },
+        {
+          "text": "Volatility Threshold",
+          "confidence": 0.9506
+        },
+        {
+          "text": "25",
+          "confidence": 0.956
+        },
+        {
+          "text": "i",
+          "confidence": 0.7365
+        },
+        {
+          "text": "LONGER INSTITUTIONAL",
+          "confidence": 0.939
+        },
+        {
+          "text": "Inputs in status line",
+          "confidence": 0.9665
+        }
+      ]
+    },
+    {
+      "seconds": 180.99,
+      "frame": "16-0180.99s.jpg",
+      "lines": [
+        {
+          "text": "This NEW TradingView Indicator Calls",
+          "confidence": 0.9501
+        },
+        {
+          "text": "Every Breakout BEFORE It Happens",
+          "confidence": 0.9658
+        },
+        {
+          "text": "Inputs Style",
+          "confidence": 0.6811
+        },
+        {
+          "text": "Volatility",
+          "confidence": 0.7738
+        },
+        {
+          "text": "10",
+          "confidence": 0.9589
+        },
+        {
+          "text": "Volatility Threshold",
+          "confidence": 0.9683
+        },
+        {
+          "text": "25",
+          "confidence": 0.9659
+        },
+        {
+          "text": "ih",
+          "confidence": 0.5708
+        },
+        {
+          "text": "Inputs in status line",
+          "confidence": 0.9321
+        }
+      ]
+    },
+    {
+      "seconds": 192.3,
+      "frame": "17-0192.30s.jpg",
+      "lines": [
+        {
+          "text": "This NEW TradingView Indicator Calls",
+          "confidence": 0.9517
+        },
+        {
+          "text": "Every Breakout BEFORE It Happens",
+          "confidence": 0.9649
+        },
+        {
+          "text": "|",
+          "confidence": 0.8893
+        }
+      ]
+    },
+    {
+      "seconds": 203.61,
+      "frame": "18-0203.61s.jpg",
+      "lines": [
+        {
+          "text": "This NEW TradingView Indicator Calls",
+          "confidence": 0.9513
+        },
+        {
+          "text": "Every Breakout BEFORE It Happens",
+          "confidence": 0.966
+        },
+        {
+          "text": "I",
+          "confidence": 0.572
+        },
+        {
+          "text": "i i",
+          "confidence": 0.5971
+        },
+        {
+          "text": "ir",
+          "confidence": 0.5747
+        }
+      ]
+    },
+    {
+      "seconds": 214.92,
+      "frame": "19-0214.92s.jpg",
+      "lines": [
+        {
+          "text": "This NEW TradingView Indicator Calls",
+          "confidence": 0.951
+        },
+        {
+          "text": "Every Breakout BEFORE It Happens",
+          "confidence": 0.9641
+        }
+      ]
+    },
+    {
+      "seconds": 226.24,
+      "frame": "20-0226.24s.jpg",
+      "lines": [
+        {
+          "text": "This NEW TradingView Indicator Calls",
+          "confidence": 0.9507
+        },
+        {
+          "text": "Every Breakout BEFORE It Happens",
+          "confidence": 0.9656
+        },
+        {
+          "text": "|",
+          "confidence": 0.7386
+        },
+        {
+          "text": "|",
+          "confidence": 0.9238
+        },
+        {
+          "text": "— 3.635Ka",
+          "confidence": 0.6166
+        },
+        {
+          "text": "|",
+          "confidence": 0.9184
+        },
+        {
+          "text": "INSTITUTIONS",
+          "confidence": 0.959
+        }
+      ]
+    },
+    {
+      "seconds": 237.55,
+      "frame": "21-0237.55s.jpg",
+      "lines": [
+        {
+          "text": "This NEW TradingView Indicator Calls",
+          "confidence": 0.9505
+        },
+        {
+          "text": "Every Breakout BEFORE It Happens",
+          "confidence": 0.9657
+        },
+        {
+          "text": "i",
+          "confidence": 0.6032
+        }
+      ]
+    },
+    {
+      "seconds": 248.86,
+      "frame": "22-0248.86s.jpg",
+      "lines": [
+        {
+          "text": "This NEW TradingView Indicator Calls",
+          "confidence": 0.9516
+        },
+        {
+          "text": "Every Breakout BEFORE It Happens",
+          "confidence": 0.9662
+        },
+        {
+          "text": "il =",
+          "confidence": 0.6335
+        }
+      ]
+    },
+    {
+      "seconds": 260.17,
+      "frame": "23-0260.17s.jpg",
+      "lines": [
+        {
+          "text": "This NEW TradingView Indicator Calls",
+          "confidence": 0.9501
+        },
+        {
+          "text": "Every Breakout BEFORE It Happens",
+          "confidence": 0.9657
+        }
+      ]
+    },
+    {
+      "seconds": 271.48,
+      "frame": "24-0271.48s.jpg",
+      "lines": [
+        {
+          "text": "This NEW TradingView Indicator Calls",
+          "confidence": 0.9506
+        },
+        {
+          "text": "Every Breakout BEFORE It Happens",
+          "confidence": 0.9656
+        }
+      ]
+    },
+    {
+      "seconds": 282.79,
+      "frame": "25-0282.79s.jpg",
+      "lines": [
+        {
+          "text": "This NEW TradingView Indicator Calls",
+          "confidence": 0.9511
+        },
+        {
+          "text": "Every Breakout BEFORE It Happens",
+          "confidence": 0.9653
+        },
+        {
+          "text": "—",
+          "confidence": 0.6937
+        }
+      ]
+    },
+    {
+      "seconds": 294.11,
+      "frame": "26-0294.11s.jpg",
+      "lines": [
+        {
+          "text": "This NEW TradingView Indicator Calls",
+          "confidence": 0.951
+        },
+        {
+          "text": "Every Breakout BEFORE It Happens",
+          "confidence": 0.9645
+        },
+        {
+          "text": "1",
+          "confidence": 0.6453
+        }
+      ]
+    },
+    {
+      "seconds": 305.42,
+      "frame": "27-0305.42s.jpg",
+      "lines": [
+        {
+          "text": "This NEW TradingView Indicator Calls",
+          "confidence": 0.9487
+        },
+        {
+          "text": "Every Breakout BEFORE It Happens",
+          "confidence": 0.9651
+        }
+      ]
+    },
+    {
+      "seconds": 316.73,
+      "frame": "28-0316.73s.jpg",
+      "lines": [
+        {
+          "text": "This NEW TradingView Indicator Calls",
+          "confidence": 0.9517
+        },
+        {
+          "text": "Every Breakout BEFORE It Happens",
+          "confidence": 0.966
+        },
+        {
+          "text": "|",
+          "confidence": 0.8578
+        },
+        {
+          "text": "inal",
+          "confidence": 0.6135
+        }
+      ]
+    },
+    {
+      "seconds": 328.04,
+      "frame": "29-0328.04s.jpg",
+      "lines": [
+        {
+          "text": "This NEW TradingView Indicator Calls",
+          "confidence": 0.952
+        },
+        {
+          "text": "Every Breakout BEFORE It Happens",
+          "confidence": 0.9659
+        }
+      ]
+    },
+    {
+      "seconds": 339.35,
+      "frame": "30-0339.35s.jpg",
+      "lines": [
+        {
+          "text": "This NEW TradingView Indicator Calls",
+          "confidence": 0.9493
+        },
+        {
+          "text": "Every Breakout BEFORE It Happens",
+          "confidence": 0.964
+        },
+        {
+          "text": "domed",
+          "confidence": 0.6614
+        },
+        {
+          "text": "sche",
+          "confidence": 0.5551
+        },
+        {
+          "text": "eh on",
+          "confidence": 0.6279
+        },
+        {
+          "text": "IN THE DESCRIPTION",
+          "confidence": 0.9665
+        }
+      ]
+    },
+    {
+      "seconds": 350.67,
+      "frame": "31-0350.67s.jpg",
+      "lines": [
+        {
+          "text": "This NEW TradingView Indicator Calls",
+          "confidence": 0.9532
+        },
+        {
+          "text": "Every Breakout BEFORE It Happens",
+          "confidence": 0.9664
+        },
+        {
+          "text": "Inputs Style Visibility",
+          "confidence": 0.7791
+        },
+        {
+          "text": "Volatility",
+          "confidence": 0.9405
+        },
+        {
+          "text": "10",
+          "confidence": 0.9526
+        },
+        {
+          "text": "Volatility Threshold",
+          "confidence": 0.9594
+        },
+        {
+          "text": "| @",
+          "confidence": 0.8463
+        },
+        {
+          "text": "ii in status",
+          "confidence": 0.8378
+        }
+      ]
+    },
+    {
+      "seconds": 361.98,
+      "frame": "32-0361.98s.jpg",
+      "lines": [
+        {
+          "text": "This NEW TradingView Indicator Calls",
+          "confidence": 0.9497
+        },
+        {
+          "text": "Every Breakout BEFORE It Happens",
+          "confidence": 0.9652
+        },
+        {
+          "text": "Pound /",
+          "confidence": 0.8884
+        },
+        {
+          "text": "+; Range",
+          "confidence": 0.7455
+        },
+        {
+          "text": "(|",
+          "confidence": 0.7994
+        },
+        {
+          "text": "6K",
+          "confidence": 0.5681
+        },
+        {
+          "text": "vi (|",
+          "confidence": 0.685
+        },
+        {
+          "text": "va \\",
+          "confidence": 0.6653
+        }
+      ]
+    },
+    {
+      "seconds": 373.29,
+      "frame": "33-0373.29s.jpg",
+      "lines": [
+        {
+          "text": "This NEW TradingView Indicator Calls",
+          "confidence": 0.9499
+        },
+        {
+          "text": "Every Breakout BEFORE It Happens",
+          "confidence": 0.9659
+        },
+        {
+          "text": "i",
+          "confidence": 0.666
+        },
+        {
+          "text": "a",
+          "confidence": 0.79
+        },
+        {
+          "text": "“",
+          "confidence": 0.8204
+        }
+      ]
+    },
+    {
+      "seconds": 384.6,
+      "frame": "34-0384.60s.jpg",
+      "lines": [
+        {
+          "text": "This NEW TradingView Indicator Calls",
+          "confidence": 0.9512
+        },
+        {
+          "text": "Every Breakout BEFORE It Happens",
+          "confidence": 0.9659
+        },
+        {
+          "text": "Consolidation Range",
+          "confidence": 0.9471
+        },
+        {
+          "text": "a",
+          "confidence": 0.9367
+        },
+        {
+          "text": "a",
+          "confidence": 0.6445
+        }
+      ]
+    },
+    {
+      "seconds": 395.91,
+      "frame": "35-0395.91s.jpg",
+      "lines": [
+        {
+          "text": "This NEW TradingView Indicator Calls",
+          "confidence": 0.9496
+        },
+        {
+          "text": "Every Breakout BEFORE It Happens",
+          "confidence": 0.9651
+        },
+        {
+          "text": "qi",
+          "confidence": 0.5659
+        },
+        {
+          "text": "F",
+          "confidence": 0.9256
+        },
+        {
+          "text": "il",
+          "confidence": 0.5743
+        }
+      ]
+    }
+  ]
+}

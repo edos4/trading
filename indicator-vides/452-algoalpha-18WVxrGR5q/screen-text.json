@@ -1,0 +1,120 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Alert <q Replay",
+          "confidence": 0.8167
+        },
+        {
+          "text": "A",
+          "confidence": 0.8023
+        },
+        {
+          "text": "A,",
+          "confidence": 0.7506
+        }
+      ]
+    },
+    {
+      "seconds": 2.77,
+      "frame": "01-0002.77s.jpg",
+      "lines": [
+        {
+          "text": "i strategies",
+          "confidence": 0.9005
+        },
+        {
+          "text": "Breakout Signals",
+          "confidence": 0.9609
+        },
+        {
+          "text": "FAVORITES",
+          "confidence": 0.9621
+        },
+        {
+          "text": "Support and Retest Breakou",
+          "confidence": 0.942
+        },
+        {
+          "text": "COMMUNITY",
+          "confidence": 0.9638
+        },
+        {
+          "text": "Support and Resistance Retest Breakou",
+          "confidence": 0.9478
+        }
+      ]
+    },
+    {
+      "seconds": 5.54,
+      "frame": "02-0005.54s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.7676
+        },
+        {
+          "text": "Show Buy/Sell Balance ©",
+          "confidence": 0.9034
+        }
+      ]
+    },
+    {
+      "seconds": 8.31,
+      "frame": "03-0008.31s.jpg",
+      "lines": [
+        {
+          "text": "MORE BUY",
+          "confidence": 0.9674
+        },
+        {
+          "text": "rtguuwt g",
+          "confidence": 0.912
+        }
+      ]
+    },
+    {
+      "seconds": 11.08,
+      "frame": "04-0011.08s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 13.85,
+      "frame": "05-0013.85s.jpg",
+      "lines": [
+        {
+          "text": "npsf “ip",
+          "confidence": 0.7778
+        }
+      ]
+    },
+    {
+      "seconds": 16.61,
+      "frame": "06-0016.61s.jpg",
+      "lines": [
+        {
+          "text": "»",
+          "confidence": 0.6907
+        }
+      ]
+    },
+    {
+      "seconds": 19.38,
+      "frame": "07-0019.38s.jpg",
+      "lines": [
+        {
+          "text": "algoalpha.io",
+          "confidence": 0.7018
+        },
+        {
+          "text": "FOLLOW.",
+          "confidence": 0.9554
+        }
+      ]
+    }
+  ]
+}

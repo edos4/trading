@@ -1,0 +1,265 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "DEMAND ZONE ENTRY",
+          "confidence": 0.9654
+        },
+        {
+          "text": "DROP",
+          "confidence": 0.9682
+        },
+        {
+          "text": "RALLY",
+          "confidence": 0.8987
+        },
+        {
+          "text": "BASE",
+          "confidence": 0.9698
+        },
+        {
+          "text": "BUY",
+          "confidence": 0.9675
+        },
+        {
+          "text": "DEMAND ZONE",
+          "confidence": 0.9663
+        },
+        {
+          "text": "STOP",
+          "confidence": 0.9598
+        }
+      ]
+    },
+    {
+      "seconds": 4.01,
+      "frame": "01-0004.01s.jpg",
+      "lines": [
+        {
+          "text": "DEMAND ZONE ENTRY",
+          "confidence": 0.9618
+        },
+        {
+          "text": "Drop - base - rally",
+          "confidence": 0.9282
+        },
+        {
+          "text": "DROP",
+          "confidence": 0.9685
+        },
+        {
+          "text": "a",
+          "confidence": 0.932
+        }
+      ]
+    },
+    {
+      "seconds": 8.02,
+      "frame": "02-0008.02s.jpg",
+      "lines": [
+        {
+          "text": "DEMAND ZONE ENTRY",
+          "confidence": 0.9593
+        },
+        {
+          "text": "Demand zone",
+          "confidence": 0.9676
+        },
+        {
+          "text": "RALLY",
+          "confidence": 0.9677
+        },
+        {
+          "text": "DROP",
+          "confidence": 0.969
+        },
+        {
+          "text": "BASE",
+          "confidence": 0.9697
+        },
+        {
+          "text": "the pause. That",
+          "confidence": 0.9624
+        }
+      ]
+    },
+    {
+      "seconds": 12.04,
+      "frame": "03-0012.04s.jpg",
+      "lines": [
+        {
+          "text": "DEMAND ZONE ENTRY",
+          "confidence": 0.9633
+        },
+        {
+          "text": "Wait for the ret",
+          "confidence": 0.9627
+        },
+        {
+          "text": "DROP",
+          "confidence": 0.9688
+        },
+        {
+          "text": "RALLY",
+          "confidence": 0.9145
+        },
+        {
+          "text": "DEMAND ZONE",
+          "confidence": 0.966
+        },
+        {
+          "text": "the fresh zone",
+          "confidence": 0.9598
+        }
+      ]
+    },
+    {
+      "seconds": 16.05,
+      "frame": "04-0016.05s.jpg",
+      "lines": [
+        {
+          "text": "DEMAND ZONE ENTRY",
+          "confidence": 0.9627
+        },
+        {
+          "text": "Entry + stop",
+          "confidence": 0.956
+        },
+        {
+          "text": "|",
+          "confidence": 0.917
+        },
+        {
+          "text": "DROP",
+          "confidence": 0.9688
+        },
+        {
+          "text": "RALLY TARGET",
+          "confidence": 0.9655
+        },
+        {
+          "text": "BASE",
+          "confidence": 0.9698
+        },
+        {
+          "text": "DEMAND ZONE",
+          "confidence": 0.9658
+        },
+        {
+          "text": "STOP",
+          "confidence": 0.9593
+        },
+        {
+          "text": "Target the last",
+          "confidence": 0.9621
+        },
+        {
+          "text": "high.",
+          "confidence": 0.9619
+        }
+      ]
+    },
+    {
+      "seconds": 20.06,
+      "frame": "05-0020.06s.jpg",
+      "lines": [
+        {
+          "text": "Comment BUY or SELL",
+          "confidence": 0.9668
+        },
+        {
+          "text": "Stuck? Ask in the comments",
+          "confidence": 0.9543
+        },
+        {
+          "text": "Entry + stop",
+          "confidence": 0.9562
+        },
+        {
+          "text": "=",
+          "confidence": 0.9521
+        },
+        {
+          "text": "TARGET",
+          "confidence": 0.9662
+        },
+        {
+          "text": "DROP",
+          "confidence": 0.9688
+        },
+        {
+          "text": "RALLY i 0",
+          "confidence": 0.7215
+        },
+        {
+          "text": "BASE",
+          "confidence": 0.9699
+        },
+        {
+          "text": "DEMAND ZONE",
+          "confidence": 0.9663
+        },
+        {
+          "text": "STOP",
+          "confidence": 0.9612
+        }
+      ]
+    },
+    {
+      "seconds": 24.07,
+      "frame": "06-0024.07s.jpg",
+      "lines": [
+        {
+          "text": "DEMAND ZONE ENTRY",
+          "confidence": 0.9628
+        },
+        {
+          "text": "+ FOLLOW",
+          "confidence": 0.9679
+        },
+        {
+          "text": "THE CREEDFX COURSE",
+          "confidence": 0.9305
+        },
+        {
+          "text": "Follow for more. Course",
+          "confidence": 0.9602
+        },
+        {
+          "text": "drops 1 Jan 2027.",
+          "confidence": 0.9585
+        }
+      ]
+    },
+    {
+      "seconds": 28.08,
+      "frame": "07-0028.08s.jpg",
+      "lines": [
+        {
+          "text": "DEMAND ZONE ENTRY",
+          "confidence": 0.9638
+        },
+        {
+          "text": "+ FOLLOW",
+          "confidence": 0.9682
+        },
+        {
+          "text": "THE CREEDFX COURSE",
+          "confidence": 0.9287
+        },
+        {
+          "text": "Follow for more. Course",
+          "confidence": 0.9577
+        },
+        {
+          "text": "drops 1 Jan 2027.",
+          "confidence": 0.9592
+        }
+      ]
+    }
+  ]
+}

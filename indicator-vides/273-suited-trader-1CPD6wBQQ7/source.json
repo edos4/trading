@@ -1,0 +1,24 @@
+{
+  "index": 273,
+  "creator": "Suited Trader",
+  "url": "https://www.facebook.com/share/r/1CPD6wBQQ7/",
+  "group": "9:08 AM (19)",
+  "directory": "273-suited-trader-1CPD6wBQQ7",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:14:37.086895+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 9510594,
+    "sha256": "8ff1587730425f73f481982499662a0d93e93602fcf411271a40b0786e50c869",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:14:42.345921+00:00"
+  },
+  "title": "24K views · 2.3K reactions | Identify the most significant liquidity in price action. - - Click the link in bio to learn more. | Suited Trader",
+  "video_id": "1779754456499878",
+  "duration": 57.19,
+  "resolved_url": "https://m.facebook.com/watch/?v=1779754456499878&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.309393+00:00",
+  "review_method": "manual synthesis of complete machine transcript, caption and original chart evidence"
+}

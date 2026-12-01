@@ -1,0 +1,24 @@
+{
+  "index": 226,
+  "creator": "The Liquidity Mystery",
+  "url": "https://www.facebook.com/share/r/1CNj3LN73J/",
+  "group": "9:05 AM (7)",
+  "directory": "226-the-liquidity-mystery-1CNj3LN73J",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:12:13.604588+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 422521,
+    "sha256": "a9c7c5f05c0b766769916b261ba1821880449013512eb50e14aabaa2361aacbf",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:12:17.717415+00:00"
+  },
+  "title": "58 reactions · 10 comments | The Core Rules of Supply & Demand and SMC. Learn in 15 seconds 💀 Follow for more breakdowns 🔥 The Liquidity Mystery Forex Trading #theliquiditymystery #forexsignals #forextrading #forexeducation #forexmarket | The Liquidity Mystery",
+  "video_id": "1388486503274867",
+  "duration": 23.252,
+  "resolved_url": "https://m.facebook.com/watch/?v=1388486503274867&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.296728+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

@@ -1,0 +1,46 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+Stop: 0.00085 (0.05%) 8.5, Amount: 750
+es
+i!
+Closed 0.00116
+iD
+Qty: 294117
+1341
+Tar get
+0.00116 (0.07%) 11.6, Amount
+
+[3.26s frame 01-0003.26s.jpg]
+Stop: 0.00085 (0.05%) 8.5, Amount: 750
+lll!
+TRADING
+-
+it
+
+[6.53s frame 02-0006.53s.jpg]
+
+[9.79s frame 03-0009.79s.jpg]
+TRADING
+(>
+
+[13.06s frame 04-0013.06s.jpg]
+
+[16.32s frame 05-0016.32s.jpg]
+i
+TRADING
+(2
+
+[19.59s frame 06-0019.59s.jpg]
+Stop: 0.00164 (0.11%) 16.4, Amo
+Closed P&L: Qty: 1
+Risk/ Reward Ratio: 6.71
+As
++-
+71%) 110.1
+Amou
+larget 0.01101 (0
+WHERE
+
+[22.85s frame 07-0022.85s.jpg]
+TRADING

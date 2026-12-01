@@ -1,0 +1,6 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.56–0003.90] Break of structure.
+[0004.90–0006.90] Liquidity sweep.
+[0006.90–0008.90] Cell-side liquidity.
+[0008.90–0011.90] We enter the cell trade from order block.
+[0011.90–0014.90] Follow for more trading strategies.

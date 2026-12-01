@@ -1,0 +1,10 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0006.48] Today, I will share a very profitable trading strategy with over 97% success rate.
+[0006.48–0009.80] First go to Trading View and set your chart to 30 minutes.
+[0009.80–0012.68] Then select the Haiken Ashi candles.
+[0012.68–0014.80] Now you have to add two indicators.
+[0014.80–0016.96] The first is UT Bot Alerts.
+[0016.96–0018.64] Here is how to set the settings.
+[0018.64–0023.40] Now add linear regression candles and copy the settings that I am showing to you.
+[0023.40–0027.36] The strategy gives you easy buy and sell signals to follow.
+[0027.36–0029.52] Please place your stop losses at the black line.

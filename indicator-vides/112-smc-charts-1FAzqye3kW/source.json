@@ -1,0 +1,24 @@
+{
+  "index": 112,
+  "creator": "SMC Charts",
+  "url": "https://www.facebook.com/share/v/1FAzqye3kW/",
+  "group": "8:46 AM (13)",
+  "directory": "112-smc-charts-1FAzqye3kW",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:06:29.676525+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 1389626,
+    "sha256": "b06c119bc0084b2bd6462c976bdd0c7f2b91c446ee440ce6fc50ea657e106052",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:06:47.695670+00:00"
+  },
+  "title": "29K views · 1.4K reactions | Buy or Sell? Don't Trust This Bearish Candle. ⏳ #buyorsell #priceaction #smc #liquiditysweep #marketstructure #daytrading | SMC Charts",
+  "video_id": "1519898456827919",
+  "duration": 105.906,
+  "resolved_url": "https://m.facebook.com/watch/?v=1519898456827919&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.265743+00:00",
+  "review_method": "manual synthesis of the complete machine transcript, saved caption, and timestamped chart evidence"
+}

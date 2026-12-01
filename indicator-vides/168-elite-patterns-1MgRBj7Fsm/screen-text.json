@@ -1,0 +1,189 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "as",
+          "confidence": 0.5611
+        },
+        {
+          "text": "BAN",
+          "confidence": 0.968
+        },
+        {
+          "text": "NK",
+          "confidence": 0.9378
+        },
+        {
+          "text": "K",
+          "confidence": 0.9212
+        },
+        {
+          "text": "XAPO",
+          "confidence": 0.8046
+        },
+        {
+          "text": "NK",
+          "confidence": 0.958
+        },
+        {
+          "text": "| —",
+          "confidence": 0.7374
+        }
+      ]
+    },
+    {
+      "seconds": 4.17,
+      "frame": "01-0004.17s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.9396
+        },
+        {
+          "text": "il |",
+          "confidence": 0.7224
+        },
+        {
+          "text": "if",
+          "confidence": 0.5854
+        },
+        {
+          "text": "fi",
+          "confidence": 0.5788
+        },
+        {
+          "text": "fh |",
+          "confidence": 0.5946
+        },
+        {
+          "text": "|",
+          "confidence": 0.8135
+        }
+      ]
+    },
+    {
+      "seconds": 8.35,
+      "frame": "02-0008.35s.jpg",
+      "lines": [
+        {
+          "text": "| |",
+          "confidence": 0.8103
+        },
+        {
+          "text": "\\ Major R|",
+          "confidence": 0.8972
+        }
+      ]
+    },
+    {
+      "seconds": 12.52,
+      "frame": "03-0012.52s.jpg",
+      "lines": [
+        {
+          "text": "Major Resistance",
+          "confidence": 0.9612
+        }
+      ]
+    },
+    {
+      "seconds": 16.7,
+      "frame": "04-0016.70s.jpg",
+      "lines": [
+        {
+          "text": "@bitcoin2024",
+          "confidence": 0.8063
+        },
+        {
+          "text": "XAP",
+          "confidence": 0.6343
+        },
+        {
+          "text": "apo",
+          "confidence": 0.7714
+        },
+        {
+          "text": "XA",
+          "confidence": 0.8729
+        }
+      ]
+    },
+    {
+      "seconds": 20.87,
+      "frame": "05-0020.87s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.9081
+        },
+        {
+          "text": "Breakout",
+          "confidence": 0.9686
+        },
+        {
+          "text": "I",
+          "confidence": 0.5857
+        },
+        {
+          "text": "Major Resistance",
+          "confidence": 0.9609
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9651
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.966
+        },
+        {
+          "text": "1",
+          "confidence": 0.9049
+        },
+        {
+          "text": "sell",
+          "confidence": 0.7944
+        },
+        {
+          "text": "144)",
+          "confidence": 0.9126
+        }
+      ]
+    },
+    {
+      "seconds": 25.04,
+      "frame": "06-0025.04s.jpg",
+      "lines": [
+        {
+          "text": "i",
+          "confidence": 0.6776
+        }
+      ]
+    },
+    {
+      "seconds": 29.22,
+      "frame": "07-0029.22s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.9074
+        },
+        {
+          "text": "|",
+          "confidence": 0.5758
+        },
+        {
+          "text": "|",
+          "confidence": 0.7368
+        },
+        {
+          "text": "T",
+          "confidence": 0.6726
+        }
+      ]
+    }
+  ]
+}

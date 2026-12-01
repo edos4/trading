@@ -1,0 +1,61 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+i
+
+[4.31s frame 01-0004.31s.jpg]
+T
+E
+TRADING STRATEGY
+\
+
+[8.62s frame 02-0008.62s.jpg]
+TRADING STRATEGY
+TRENDLINE
+Bearish
+Impulse
+Bullish
+Impulse
+Bearish
+Impulse
+wave
+i
+Correcti
+
+[12.94s frame 03-0012.94s.jpg]
+TRADING STRATEGY
+
+[17.25s frame 04-0017.25s.jpg]
+TRENDLINE
+TRADING STRATEGY
+h
+{|
+I
+
+[21.56s frame 05-0021.56s.jpg]
+\ TRADING STRATEGY
+|
+|
+Minor Cbtline
+Support
+|
+
+[25.87s frame 06-0025.87s.jpg]
+TRENDLINE
+TRADING STRATEGY
+Take Profit
+|
+itl
+|
+Stoploss
+
+[30.18s frame 07-0030.18s.jpg]
+TRENDLINE
+TRADING STRATEGY
+!
+i| ¥
+|
+|
+wl \
+i
+Link in BIO

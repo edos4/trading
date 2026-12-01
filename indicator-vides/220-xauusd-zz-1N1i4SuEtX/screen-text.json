@@ -1,0 +1,197 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "FLAG + FIB + LIQUIDITY",
+          "confidence": 0.9485
+        },
+        {
+          "text": "ot",
+          "confidence": 0.6056
+        }
+      ]
+    },
+    {
+      "seconds": 2.38,
+      "frame": "01-0002.38s.jpg",
+      "lines": [
+        {
+          "text": "FLAG + FIB + LIQUIDITY",
+          "confidence": 0.9485
+        },
+        {
+          "text": "i\"",
+          "confidence": 0.5673
+        },
+        {
+          "text": "TradersNotes.ir",
+          "confidence": 0.9028
+        }
+      ]
+    },
+    {
+      "seconds": 4.77,
+      "frame": "02-0004.77s.jpg",
+      "lines": [
+        {
+          "text": "FLAG + FIB + LIQUIDITY",
+          "confidence": 0.9489
+        },
+        {
+          "text": "ii",
+          "confidence": 0.6772
+        },
+        {
+          "text": "0.786",
+          "confidence": 0.9427
+        },
+        {
+          "text": "0.618",
+          "confidence": 0.9652
+        },
+        {
+          "text": "Os",
+          "confidence": 0.6005
+        },
+        {
+          "text": ">",
+          "confidence": 0.58
+        },
+        {
+          "text": "radersNotes.ir",
+          "confidence": 0.9176
+        }
+      ]
+    },
+    {
+      "seconds": 7.15,
+      "frame": "03-0007.15s.jpg",
+      "lines": [
+        {
+          "text": "+ LIQUIDITY",
+          "confidence": 0.9632
+        },
+        {
+          "text": "+ FIB",
+          "confidence": 0.9234
+        },
+        {
+          "text": "0.786",
+          "confidence": 0.9662
+        },
+        {
+          "text": "Stop-Los",
+          "confidence": 0.8962
+        },
+        {
+          "text": "0.61",
+          "confidence": 0.943
+        },
+        {
+          "text": "337",
+          "confidence": 0.6916
+        },
+        {
+          "text": "|",
+          "confidence": 0.7589
+        },
+        {
+          "text": ">",
+          "confidence": 0.7654
+        }
+      ]
+    },
+    {
+      "seconds": 9.53,
+      "frame": "04-0009.53s.jpg",
+      "lines": [
+        {
+          "text": "FLAG + FIB + LIQUIDITY",
+          "confidence": 0.9476
+        },
+        {
+          "text": "i",
+          "confidence": 0.7196
+        },
+        {
+          "text": "0.786",
+          "confidence": 0.9651
+        },
+        {
+          "text": "Stop-Loss",
+          "confidence": 0.969
+        },
+        {
+          "text": "F",
+          "confidence": 0.6457
+        },
+        {
+          "text": ">",
+          "confidence": 0.7368
+        }
+      ]
+    },
+    {
+      "seconds": 11.92,
+      "frame": "05-0011.92s.jpg",
+      "lines": [
+        {
+          "text": "FLAG + FIB + LIQUIDITY",
+          "confidence": 0.9451
+        },
+        {
+          "text": "Stop-Los",
+          "confidence": 0.9184
+        },
+        {
+          "text": "Target",
+          "confidence": 0.9654
+        }
+      ]
+    },
+    {
+      "seconds": 14.3,
+      "frame": "06-0014.30s.jpg",
+      "lines": [
+        {
+          "text": "FLAG + FIB + LIQUIDITY",
+          "confidence": 0.9482
+        },
+        {
+          "text": "1",
+          "confidence": 0.9687
+        },
+        {
+          "text": "Stop",
+          "confidence": 0.9668
+        },
+        {
+          "text": "Target",
+          "confidence": 0.9625
+        }
+      ]
+    },
+    {
+      "seconds": 16.68,
+      "frame": "07-0016.68s.jpg",
+      "lines": [
+        {
+          "text": "FLAG + FIB + LIQUIDITY",
+          "confidence": 0.9472
+        },
+        {
+          "text": "TradersNot",
+          "confidence": 0.749
+        },
+        {
+          "text": "Targ",
+          "confidence": 0.8288
+        }
+      ]
+    }
+  ]
+}

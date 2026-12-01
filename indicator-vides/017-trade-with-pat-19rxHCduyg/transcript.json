@@ -1,0 +1,164 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T12:55:19.371727+00:00",
+  "language": "en",
+  "language_probability": 0.999716579914093,
+  "duration": 43.419875,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.8,
+      "text": "Bro, how much easier can I make this?",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 2.8,
+      "end": 5.36,
+      "text": "Stop trading in the middle of nowhere.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 5.36,
+      "end": 8.56,
+      "text": "Instead, map out your levels of extreme support",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 8.56,
+      "end": 9.56,
+      "text": "and resistance.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 9.56,
+      "end": 11.8,
+      "text": "When price comes down to extreme support,",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 11.8,
+      "end": 12.92,
+      "text": "I'm looking for buys.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 12.92,
+      "end": 15.24,
+      "text": "When price comes up to extreme resistance,",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 15.24,
+      "end": 16.56,
+      "text": "I'm looking for sales.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 16.56,
+      "end": 18.04,
+      "text": "It's really that simple.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 18.04,
+      "end": 19.48,
+      "text": "Now look at this example.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 19.48,
+      "end": 21.72,
+      "text": "Price comes right into my resistance level,",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 21.72,
+      "end": 23.44,
+      "text": "but I don't just blindly sell.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 23.44,
+      "end": 24.96,
+      "text": "I need a reason to enter.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 24.96,
+      "end": 26.52,
+      "text": "My favorite confirmation,",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 26.52,
+      "end": 29.8,
+      "text": "a small candle followed by a big engulfing candle.",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.016
+    },
+    {
+      "start": 29.8,
+      "end": 32.0,
+      "text": "That's momentum coming into the market.",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 32.0,
+      "end": 33.24,
+      "text": "That's my entry.",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 33.24,
+      "end": 36.64,
+      "text": "Stop loss above resistance and look what happens.",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 36.64,
+      "end": 39.36,
+      "text": "Price drops and smashes my take profit.",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 39.36,
+      "end": 40.52,
+      "text": "Just remember this.",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 40.52,
+      "end": 42.12,
+      "text": "I don't wanna trade the middle.",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 42.12,
+      "end": 43.6,
+      "text": "I wanna trade the edges.",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.004
+    }
+  ]
+}

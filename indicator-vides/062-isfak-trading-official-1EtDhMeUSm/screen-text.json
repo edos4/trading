@@ -1,0 +1,189 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "TRAP ODEDR BLOCK",
+          "confidence": 0.939
+        },
+        {
+          "text": "ORDER BLOCK",
+          "confidence": 0.9635
+        },
+        {
+          "text": "af |",
+          "confidence": 0.7665
+        },
+        {
+          "text": "|",
+          "confidence": 0.5916
+        }
+      ]
+    },
+    {
+      "seconds": 2.13,
+      "frame": "01-0002.13s.jpg",
+      "lines": [
+        {
+          "text": "TRAP ODEDR BLOCK",
+          "confidence": 0.939
+        },
+        {
+          "text": "ORDER BLOCK",
+          "confidence": 0.9635
+        },
+        {
+          "text": "af |",
+          "confidence": 0.7665
+        },
+        {
+          "text": "i",
+          "confidence": 0.5559
+        },
+        {
+          "text": "|",
+          "confidence": 0.5916
+        }
+      ]
+    },
+    {
+      "seconds": 4.25,
+      "frame": "02-0004.25s.jpg",
+      "lines": [
+        {
+          "text": "TRAP ODEDR BLOCK",
+          "confidence": 0.939
+        },
+        {
+          "text": "ORDER BLOCK",
+          "confidence": 0.9635
+        },
+        {
+          "text": "af |",
+          "confidence": 0.7665
+        },
+        {
+          "text": "i",
+          "confidence": 0.5559
+        },
+        {
+          "text": "|",
+          "confidence": 0.5916
+        }
+      ]
+    },
+    {
+      "seconds": 6.38,
+      "frame": "03-0006.38s.jpg",
+      "lines": [
+        {
+          "text": "TRAP ODEDR BLOCK",
+          "confidence": 0.94
+        },
+        {
+          "text": "ORDER BLOCK",
+          "confidence": 0.9612
+        },
+        {
+          "text": "af |",
+          "confidence": 0.7378
+        },
+        {
+          "text": "iy",
+          "confidence": 0.6237
+        }
+      ]
+    },
+    {
+      "seconds": 8.5,
+      "frame": "04-0008.50s.jpg",
+      "lines": [
+        {
+          "text": "TRAP ODEDR BLOCK",
+          "confidence": 0.94
+        },
+        {
+          "text": "ORDER BLOCK",
+          "confidence": 0.9612
+        },
+        {
+          "text": "af |",
+          "confidence": 0.7378
+        },
+        {
+          "text": "iy",
+          "confidence": 0.6237
+        }
+      ]
+    },
+    {
+      "seconds": 10.63,
+      "frame": "05-0010.63s.jpg",
+      "lines": [
+        {
+          "text": "TRAP ODEDR BLOCK",
+          "confidence": 0.9393
+        },
+        {
+          "text": "ORDER BLOCK",
+          "confidence": 0.9614
+        },
+        {
+          "text": "af |",
+          "confidence": 0.7296
+        },
+        {
+          "text": "iy",
+          "confidence": 0.6247
+        }
+      ]
+    },
+    {
+      "seconds": 12.76,
+      "frame": "06-0012.76s.jpg",
+      "lines": [
+        {
+          "text": "TRAP ODEDR BLOCK",
+          "confidence": 0.9393
+        },
+        {
+          "text": "ORDER BLOCK",
+          "confidence": 0.9614
+        },
+        {
+          "text": "af |",
+          "confidence": 0.7296
+        },
+        {
+          "text": "iy",
+          "confidence": 0.6247
+        }
+      ]
+    },
+    {
+      "seconds": 14.88,
+      "frame": "07-0014.88s.jpg",
+      "lines": [
+        {
+          "text": "TRAP ODEDR BLOCK",
+          "confidence": 0.9393
+        },
+        {
+          "text": "ORDER BLOCK",
+          "confidence": 0.9614
+        },
+        {
+          "text": "af |",
+          "confidence": 0.7296
+        },
+        {
+          "text": "iy",
+          "confidence": 0.6247
+        }
+      ]
+    }
+  ]
+}

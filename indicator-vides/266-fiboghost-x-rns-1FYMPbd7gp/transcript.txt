@@ -1,0 +1,143 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0003.12] wait for price to move back inside the value area.
+[0004.36–0005.34] Like this.
+[0005.34–0007.68] Now make sure that a candle actually closed
+[0007.68–0011.40] inside the value area and not just wicks into it.
+[0011.40–0013.84] Now let's recap our current setup.
+[0013.84–0015.88] First, the previous session ended
+[0015.88–0018.44] with price being inside the value area.
+[0018.44–0021.72] Next, price crosses below the value area low.
+[0021.72–0024.16] Then it crosses back inside again.
+[0024.16–0025.76] Once all the conditions are met,
+[0025.76–0027.80] we have a valid reversal setup.
+[0027.80–0029.60] So we take a buy position.
+[0029.60–0035.50] The stop loss can be placed near the swing lows and the take profit is set at 2R.
+[0035.50–0039.84] And in this example, price hits our take profit target.
+[0039.84–0043.32] Now the good thing about this strategy is that as long as the current session hasn't
+[0043.32–0046.64] ended, we can keep looking for these reversal setups.
+[0046.64–0052.08] For example, as we let the chart play out, we can see price crossed outside of the
+[0052.08–0056.12] value area once again, but this time it happened at the highs, which means we're
+[0056.12–0058.64] looking for a reversal move downwards.
+[0058.64–0062.00] So we move to the next step, which is to wait for a candle to close back inside the
+[0062.00–0064.44] value area.
+[0064.44–0065.44] Like this.
+[0065.44–0070.32] Once that happens, we have a valid short setup, so we can take a short position.
+[0070.32–0077.80] The stop loss can be placed near the highs, and the take profit is set at 2R.
+[0077.80–0080.86] And as you can see, price hits the take profit target.
+[0080.86–0085.34] So, you can see just how powerful this reversal strategy is.
+[0085.34–0089.58] However, the problem with this setup is we can't keep expecting price to move
+[0089.58–0095.74] back inside the same value area forever. At some point, price will eventually break out and form
+[0095.74–0101.90] new value areas in the future, because that's just the nature of price. So how do we take advantage
+[0101.90–0107.58] of this when it happens? That brings us to strategy number three. For this strategy,
+[0107.58–0112.22] we're looking for setups where price breaks out of the value area. And this is where things
+[0112.22–0116.62] can get really interesting, because once price breaks out and starts gaining momentum,
+[0116.62–0120.38] It's often followed by a larger continuation move right after.
+[0120.38–0124.22] So if we can time our entry right before that continuation move happens,
+[0124.22–0126.70] it can give us a solid risk to reward trade.
+[0126.70–0128.22] So here's how the strategy works.
+[0129.02–0134.14] First, for the breakout strategy, it doesn't matter whether the previous session ended inside
+[0134.14–0138.94] or outside of the value area. Either one can still form a valid setup.
+[0138.94–0142.86] The only thing you need to look for is that price must significantly break
+[0142.86–0149.74] outside of the value area in the current session like this. Once price broke out, we still don't know
+[0149.74–0155.18] whether it will continue breaking out or reverse back inside the value area. So we move to the next
+[0155.18–0160.54] step, which is to wait for price to make a pullback towards the value area and hold near the level
+[0163.79–0168.11] like this. Now it doesn't have to hold the level perfectly. As long as the pullback
+[0168.11–0173.47] doesn't move too deep into the value area, the setup is still valid. Once that happens,
+[0173.47–0176.83] we move to the final step, which is to look for a break of structure.
+[0177.47–0181.87] For those of you who don't know, a break of structure simply means price breaking a previous
+[0181.87–0187.47] higher low and continuing the initial move. So for a bullish setup, we want to see price forming
+[0187.47–0192.35] higher highs. And for a bearish setup, we want to see price forming lower lows.
+[0193.39–0198.67] In this example, since we have a bullish breakout setup, we wait for the price to form higher
+[0198.67–0208.91] highs like this so let's recap the setup first price broke significantly outside of the value
+[0208.91–0215.71] area then it formed a pullback but still managed to hold around the level and finally it formed a
+[0215.71–0221.31] break of structure in the breakout direction once all three conditions are met we have a valid setup
+[0221.31–0226.83] so we can take a buy position stop loss goes slightly below the break of structure and take
+[0226.83–0235.42] profit is set at 2R. And as you can see, price hits our take profit target. Now let's look
+[0235.42–0240.58] at another example. In this chart, we can see that price broke significantly above the
+[0240.58–0248.37] value area high, so we have the first condition. Next, price formed a pullback towards the
+[0248.37–0253.03] value area. However, it did not manage to hold there and instead broke below, which
+[0253.03–0257.97] means this setup is no longer valid. So, we just let the price run and look for
+[0257.97–0266.05] another setup. Later, price crosses below the value area low, then forms another pullback,
+[0266.05–0271.41] but this time it managed to hold there, which means this is a potential bearish setup. So now
+[0271.41–0277.33] we move to the final step, which is to look for a break of structure. Since this is a bearish setup,
+[0277.33–0284.32] we're looking for price to form lower lows. Like this. Once all conditions are met,
+[0284.32–0288.96] we can take a short position. Stop loss goes slightly above the break of structure,
+[0288.96–0290.80] and take profit as set at 2R.
+[0293.15–0298.67] And as you can see, price made a sharp move downwards and smashes through our profit target.
+[0298.67–0301.47] So notice just how powerful the breakout setup can be.
+[0302.19–0304.51] Now, this is where it gets even more interesting.
+[0305.15–0309.71] The three volume profile strategies I just showed you aren't actually separate strategies
+[0309.71–0311.15] where you have to choose only one.
+[0311.95–0316.43] Instead, they all work together as one complete volume profile trading system
+[0316.43–0319.95] where you simply use a different setup depending on what price is doing.
+[0320.59–0322.63] Let me show you an example.
+[0322.63–0324.75] In this setup, the previous session
+[0324.75–0326.67] ended inside the value area.
+[0326.67–0331.03] Then price crossed below the value area low
+[0331.03–0332.99] and then crossed back inside.
+[0332.99–0334.47] Based on the rules we just learned,
+[0334.47–0336.99] this gives us a valid reversal setup.
+[0336.99–0339.43] So we enter a long position here
+[0339.43–0341.57] targeting a one to two risk reward
+[0341.57–0345.96] expecting price to reverse higher.
+[0345.96–0348.50] However, price moved lower instead
+[0348.50–0351.62] so this trade ended in a one R loss.
+[0351.62–0354.38] Now, if we look closer at the current setup,
+[0354.38–0356.04] we can see that price actually formed
+[0356.04–0358.18] a bearish break of structure.
+[0358.18–0359.78] And if we look at the setup again,
+[0359.78–0362.98] price has now crossed below the value area low,
+[0362.98–0365.58] made a pullback and held around the level
+[0365.58–0367.54] and formed lower lows.
+[0367.54–0369.06] Based on the rules we just learned,
+[0369.06–0371.42] this is actually a valid breakout setup.
+[0371.42–0373.90] So we can enter another short position here,
+[0373.90–0380.16] targeting a one to two risk reward.
+[0380.16–0382.80] And this time, price hits our take profit target
+[0382.80–0384.48] for a two R gain.
+[0384.48–0387.76] So even though the first reversal trade lost us one R,
+[0387.76–0389.96] the breakout trade made us two R,
+[0389.96–0393.00] leaving us with a one R gain for the session.
+[0393.00–0394.64] So you can see just how powerful
+[0394.64–0396.74] the volume profile tool can be.
+[0396.74–0399.16] By combining all the strategies I just showed you
+[0399.16–0401.24] into one complete trading system,
+[0401.24–0404.40] you're no longer relying on just one type of setup.
+[0404.40–0406.56] Instead, you're adjusting your setup
+[0406.56–0408.44] depending on what price is showing.
+[0408.44–0410.36] But there's just one problem.
+[0410.36–0412.68] There are a lot of moving parts to remember
+[0412.68–0414.12] when trading the system.
+[0414.12–0416.68] You need to remember how to set up the tool correctly,
+[0416.68–0419.88] which settings to use, and what to look for in each setup,
+[0419.88–0423.92] whether it's a POC bounce setup, a reversal, or a breakout.
+[0423.92–0426.64] And you might remember all of this while watching my videos,
+[0426.64–0427.92] but once you actually sit down
+[0427.92–0429.32] and start trading it yourself,
+[0429.32–0431.56] you might forget some of these steps.
+[0431.56–0433.16] So, to make things easier,
+[0433.16–0435.04] I created something that can help you.
+[0435.04–0437.76] It's called the Volume Profile Trading Blueprint.
+[0437.76–0440.72] This guide compiles everything we covered in this video
+[0440.72–0442.92] and turns them into a simple checklist,
+[0442.92–0445.20] starting from how to draw the tool correctly
+[0445.20–0446.96] to the right settings to use
+[0446.96–0449.34] to identifying each of the different setups.
+[0449.34–0451.34] So before entering a trade,
+[0451.34–0452.92] you can quickly go through this blueprint
+[0452.92–0455.34] to make sure you're following the system correctly.
+[0455.34–0457.48] You can get this blueprint completely for free
+[0457.48–0459.20] inside my Telegram community
+[0459.20–0461.32] where I also shared daily market analysis
+[0461.32–0462.52] with the members there.
+[0462.52–0464.48] For example, just recently,
+[0464.48–0466.84] I pointed out that Gold was sitting at support
+[0466.84–0468.96] and had the potential to move higher.
+[0468.96–0472.52] A few days later, it rallied more than 3000 pips.
+[0472.52–0473.96] If you took that trade with me,
+[0473.96–0475.76] you could have made some nice gains.
+[0475.76–0477.40] So if you wanna get the blueprint
+[0477.40–0479.84] and see my market analysis every single day,
+[0479.84–0481.76] join my free telegram community.
+[0481.76–0483.56] Link is in the description.
+[0483.56–0485.06] I'll see you in the next video.

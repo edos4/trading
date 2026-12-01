@@ -1,0 +1,24 @@
+{
+  "index": 347,
+  "creator": "AlgoAlpha",
+  "url": "https://www.facebook.com/share/r/1ENVEw1rCp/",
+  "group": "9:13 AM (14)",
+  "directory": "347-algoalpha-1ENVEw1rCp",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:17:15.000572+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 1612735,
+    "sha256": "2adac0584ca9226318dc649c505f7db25fa9193c51c6f12373b9f4516581b700",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:17:19.305000+00:00"
+  },
+  "title": "70K views · 1K reactions | SMC is useless without THIS indicator combo... | AlgoAlpha",
+  "video_id": "1021184727693593",
+  "duration": 15.253,
+  "resolved_url": "https://m.facebook.com/watch/?v=1021184727693593&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.328901+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

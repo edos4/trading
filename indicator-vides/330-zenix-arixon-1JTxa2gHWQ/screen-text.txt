@@ -1,0 +1,54 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+Wolf Wave Pattern
+Target
+Entry in this area
+
+[2.36s frame 01-0002.36s.jpg]
+Wolf Wave Pattern
+Target
+Ww
+Entry in this area
+ao
+
+[4.73s frame 02-0004.73s.jpg]
+Wolf Wave Pattern
+Target
+Ww
+Entry in this area
+
+[7.09s frame 03-0007.09s.jpg]
+Wolf Wave Pattern
+Target
+Entry in this area
+/
+a
+3-00
+08-00
+ng Paret
+
+[9.46s frame 04-0009.46s.jpg]
+Wolf Wave Pattern
+Target
+Entry in this area
+ONG
+
+[11.82s frame 05-0011.82s.jpg]
+Wolf Wave Pattern
+Target
+Entry in this area
+STOP-LOSS
+
+[14.19s frame 06-0014.19s.jpg]
+Wolf Wave Pattern
+Target
+Entry in this area
+——  STOP-LOSS
+
+[16.55s frame 07-0016.55s.jpg]
+Wolf Wave Pattern
+Target
+Entry in this area
+—— STOP-LOSS
+Pare

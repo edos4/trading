@@ -1,0 +1,24 @@
+{
+  "index": 88,
+  "creator": "TC Trades Tyler",
+  "url": "https://www.facebook.com/share/r/1bfnKK22FF/",
+  "group": "8:44 AM (14)",
+  "directory": "088-tc-trades-tyler-1bfnKK22FF",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:02:40.240138+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 5602000,
+    "sha256": "139946daa789569acaacc3b45f717d561cdb2ccf2f06c3fadea9169ce040890d",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:02:44.651204+00:00"
+  },
+  "title": "1.3K views · 3.9K reactions | NQ moves fast, which makes entry and exit strategies significantly harder. These 3 videos cover scalping setups, entries, exits, and live examples. Save this so you can come back and study them. Follow Tyler Knutsen | Day Trader for the next edition. #NQFutures #NQScalping #DayTrading #FuturesTrading #tradingeducation | TC Trades Tyler",
+  "video_id": "1095134083444574",
+  "duration": 25.911,
+  "resolved_url": "https://m.facebook.com/watch/?v=1095134083444574&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.258093+00:00",
+  "review_method": "manual synthesis of complete short transcript and direct inspection of all eight recommendation slides"
+}

@@ -1,0 +1,73 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T12:55:12.825268+00:00",
+  "language": "hi",
+  "language_probability": 0.9916490316390991,
+  "duration": 37.8485625,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.28,
+      "text": "ज़ाएव एजटि यानी गुल्ड का अल्गुरितम को समजोग",
+      "avg_logprob": -0.668,
+      "no_speech_prob": 0.081
+    },
+    {
+      "start": 2.5,
+      "end": 4.66,
+      "text": "अगर या एजटिःस यान कों सलिटेट करते है",
+      "avg_logprob": -0.668,
+      "no_speech_prob": 0.081
+    },
+    {
+      "start": 4.82,
+      "end": 6.4,
+      "text": "तो लंदन सेसचन में रिवार्सल जाएगा",
+      "avg_logprob": -0.668,
+      "no_speech_prob": 0.081
+    },
+    {
+      "start": 6.64,
+      "end": 8.46,
+      "text": "और निवाठ सेसचन निसो कंतिनिवोस करेगा",
+      "avg_logprob": -0.668,
+      "no_speech_prob": 0.081
+    },
+    {
+      "start": 8.66,
+      "end": 10.1,
+      "text": "तो अईसे बनता है भीरीष ट्रेईंट",
+      "avg_logprob": -0.668,
+      "no_speech_prob": 0.081
+    },
+    {
+      "start": 10.1,
+      "end": 12.44,
+      "text": "लेकी नहर, आर और एसी एसीशशन मेगें कन्तिए מ�ूँऽ करता है",
+      "avg_logprob": -0.787,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 12.74,
+      "end": 14.56,
+      "text": "तो यह फिर लंदंद्द्ण शशन में कुईं सुलीट करेगा",
+      "avg_logprob": -0.787,
+      "no_speech_prob": 0.006
+    },
+    {
+      "start": 14.56,
+      "end": 32.4,
+      "text": "अर निवा Lives Eat Then it comes back.",
+      "avg_logprob": -2.319,
+      "no_speech_prob": 0.086
+    },
+    {
+      "start": 32.4,
+      "end": 34.0,
+      "text": "असेर रीएख आप लिएख थश perspectives.",
+      "avg_logprob": -2.319,
+      "no_speech_prob": 0.086
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0004.84] This is a super rare strategy that only 4% of all traders use.
+[0004.84–0007.76] Go to Trading View Indicators tab.
+[0007.76–0010.44] Add the Pivot Point Standard Indicator.
+[0010.44–0015.28] Go to the setting and change the color of PS1 and R to blue-green and red.
+[0015.28–0017.30] Now you will see three lines on the chart.
+[0017.30–0020.76] The red and the green one act as a support and resistance.
+[0020.76–0025.28] What I do is when the price is on the blue line, I enter a trade with Stop Loss,
+[0025.28–0025.92] one of the other lines.

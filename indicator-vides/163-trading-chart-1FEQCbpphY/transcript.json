@@ -1,0 +1,66 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:20:53.916173+00:00",
+  "language": "en",
+  "language_probability": 0.9975709319114685,
+  "duration": 22.3840625,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.08,
+      "text": "Here is how I made $3,500 with simple strategy.",
+      "avg_logprob": -0.167,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 4.08,
+      "end": 8.12,
+      "text": "Go to Trading View and search for the Optimized Trend Tracker Indicator and add the first",
+      "avg_logprob": -0.167,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 8.12,
+      "end": 9.12,
+      "text": "one.",
+      "avg_logprob": -0.167,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 9.12,
+      "end": 11.84,
+      "text": "Go to the Indicator settings and change the odd period to 7.",
+      "avg_logprob": -0.167,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 11.84,
+      "end": 16.14,
+      "text": "Also set the Moving Average Type to WWMA and make sure to check this box here.",
+      "avg_logprob": -0.167,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 16.14,
+      "end": 17.72,
+      "text": "The strategy is very easy.",
+      "avg_logprob": -0.167,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 17.72,
+      "end": 20.4,
+      "text": "When you get a buy signal it is time to enter a long trade.",
+      "avg_logprob": -0.167,
+      "no_speech_prob": 0.014
+    },
+    {
+      "start": 20.4,
+      "end": 22.28,
+      "text": "When you see a sell signal you should be shorting.",
+      "avg_logprob": -0.167,
+      "no_speech_prob": 0.014
+    }
+  ]
+}

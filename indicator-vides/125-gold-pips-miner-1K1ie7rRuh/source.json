@@ -1,0 +1,24 @@
+{
+  "index": 125,
+  "creator": "GOLD PIPS MINER",
+  "url": "https://www.facebook.com/share/r/1K1ie7rRuh/",
+  "group": "8:47 AM (17)",
+  "directory": "125-gold-pips-miner-1K1ie7rRuh",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:07:47.491882+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 157632,
+    "sha256": "187ba8b5b3e32e2826a6c4e044abb14c0948b864d7488c2072a5009d02e8d062",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:07:51.649732+00:00"
+  },
+  "title": "83 reactions · 25 comments | Vip setup 🎯🎯🎯🎯 #ForexTrading #XAUUSD #GoldTrading #TradingLife #ForexPakistan | GOLD PIPS MINER",
+  "video_id": "2566401787102808",
+  "duration": 5.04,
+  "resolved_url": "https://m.facebook.com/watch/?v=2566401787102808&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.270058+00:00",
+  "review_method": "manual inspection of the sampled original frames and saved caption; no useful spoken instruction"
+}

@@ -1,0 +1,251 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "+",
+          "confidence": 0.615
+        },
+        {
+          "text": "PRICE ACTION /",
+          "confidence": 0.8671
+        },
+        {
+          "text": "il",
+          "confidence": 0.5783
+        },
+        {
+          "text": "ow)",
+          "confidence": 0.5626
+        },
+        {
+          "text": "” Lal r",
+          "confidence": 0.6292
+        },
+        {
+          "text": "/",
+          "confidence": 0.8131
+        },
+        {
+          "text": "ind the zone. Check the momentu",
+          "confidence": 0.9191
+        }
+      ]
+    },
+    {
+      "seconds": 2.18,
+      "frame": "01-0002.18s.jpg",
+      "lines": [
+        {
+          "text": "VOLUME PROFILE",
+          "confidence": 0.9666
+        },
+        {
+          "text": "The best confluence indicators for your,volume profile are;",
+          "confidence": 0.9162
+        },
+        {
+          "text": "_ =",
+          "confidence": 0.7764
+        },
+        {
+          "text": "Volume Profile",
+          "confidence": 0.9653
+        }
+      ]
+    },
+    {
+      "seconds": 4.36,
+      "frame": "02-0004.36s.jpg",
+      "lines": [
+        {
+          "text": "| / DIRECTION",
+          "confidence": 0.7347
+        }
+      ]
+    },
+    {
+      "seconds": 6.54,
+      "frame": "03-0006.54s.jpg",
+      "lines": [
+        {
+          "text": "Ol",
+          "confidence": 0.6408
+        },
+        {
+          "text": "10",
+          "confidence": 0.5769
+        },
+        {
+          "text": "20",
+          "confidence": 0.9699
+        },
+        {
+          "text": "30",
+          "confidence": 0.9658
+        },
+        {
+          "text": "data",
+          "confidence": 0.9654
+        },
+        {
+          "text": "10",
+          "confidence": 0.7602
+        },
+        {
+          "text": "(0",
+          "confidence": 0.6692
+        },
+        {
+          "text": "30",
+          "confidence": 0.6543
+        },
+        {
+          "text": "03 MACD / DIRECTION",
+          "confidence": 0.9341
+        },
+        {
+          "text": "Find the zone. Check the",
+          "confidence": 0.9464
+        },
+        {
+          "text": "Use volume to see where trading",
+          "confidence": 0.9634
+        }
+      ]
+    },
+    {
+      "seconds": 8.71,
+      "frame": "04-0008.71s.jpg",
+      "lines": [
+        {
+          "text": "rder, Block.finder,",
+          "confidence": 0.854
+        },
+        {
+          "text": "i",
+          "confidence": 0.6537
+        },
+        {
+          "text": "|",
+          "confidence": 0.727
+        },
+        {
+          "text": "data",
+          "confidence": 0.9659
+        }
+      ]
+    },
+    {
+      "seconds": 10.89,
+      "frame": "05-0010.89s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 13.07,
+      "frame": "06-0013.07s.jpg",
+      "lines": [
+        {
+          "text": "Read tn",
+          "confidence": 0.7278
+        },
+        {
+          "text": "Structure * Momentum Participation",
+          "confidence": 0.8907
+        },
+        {
+          "text": "01 PRICE ACTION / XAUUSD",
+          "confidence": 0.8546
+        },
+        {
+          "text": "VOLUME PROFIL!",
+          "confidence": 0.9114
+        },
+        {
+          "text": "This is Pips Beyond Borders",
+          "confidence": 0.9641
+        },
+        {
+          "text": "FAIR VALUE GAP",
+          "confidence": 0.9647
+        },
+        {
+          "text": "BULLISH ORDER BLOCK",
+          "confidence": 0.9606
+        },
+        {
+          "text": "01",
+          "confidence": 0.7314
+        },
+        {
+          "text": "10",
+          "confidence": 0.9645
+        },
+        {
+          "text": "20",
+          "confidence": 0.9683
+        },
+        {
+          "text": "30",
+          "confidence": 0.9637
+        },
+        {
+          "text": "40",
+          "confidence": 0.9676
+        },
+        {
+          "text": "50",
+          "confidence": 0.9673
+        },
+        {
+          "text": "data",
+          "confidence": 0.97
+        },
+        {
+          "text": "70",
+          "confidence": 0.9669
+        },
+        {
+          "text": "50",
+          "confidence": 0.962
+        },
+        {
+          "text": "30",
+          "confidence": 0.966
+        },
+        {
+          "text": "03 MACD / DIRECTION",
+          "confidence": 0.933
+        },
+        {
+          "text": "— MACD",
+          "confidence": 0.7124
+        },
+        {
+          "text": "— Signal",
+          "confidence": 0.8945
+        },
+        {
+          "text": "Find the zone. Check the momentum.",
+          "confidence": 0.9639
+        },
+        {
+          "text": "Use volume to see where trading concentrated.",
+          "confidence": 0.9626
+        },
+        {
+          "text": "only * Zones and signals are not guarantees",
+          "confidence": 0.947
+        }
+      ]
+    },
+    {
+      "seconds": 15.25,
+      "frame": "07-0015.25s.jpg",
+      "lines": []
+    }
+  ]
+}

@@ -1,0 +1,369 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "New Trader Vs Pro Trader",
+          "confidence": 0.963
+        },
+        {
+          "text": "\\",
+          "confidence": 0.7685
+        },
+        {
+          "text": "it",
+          "confidence": 0.7234
+        },
+        {
+          "text": "iM",
+          "confidence": 0.5853
+        },
+        {
+          "text": "i",
+          "confidence": 0.717
+        },
+        {
+          "text": "i",
+          "confidence": 0.6012
+        }
+      ]
+    },
+    {
+      "seconds": 5.47,
+      "frame": "01-0005.47s.jpg",
+      "lines": [
+        {
+          "text": "New Trader Vs Pro Trader",
+          "confidence": 0.9616
+        },
+        {
+          "text": "New Trader",
+          "confidence": 0.9645
+        },
+        {
+          "text": "Psychology | Risk Management | Strategy",
+          "confidence": 0.9635
+        },
+        {
+          "text": "r",
+          "confidence": 0.5972
+        },
+        {
+          "text": "|",
+          "confidence": 0.7716
+        },
+        {
+          "text": ")",
+          "confidence": 0.579
+        },
+        {
+          "text": "f",
+          "confidence": 0.7213
+        }
+      ]
+    },
+    {
+      "seconds": 10.93,
+      "frame": "02-0010.93s.jpg",
+      "lines": [
+        {
+          "text": "New Trader Vs Pro Trader",
+          "confidence": 0.9613
+        },
+        {
+          "text": "New Trader",
+          "confidence": 0.9642
+        },
+        {
+          "text": "Psychology | Risk Management",
+          "confidence": 0.9603
+        },
+        {
+          "text": "Wick Li",
+          "confidence": 0.8702
+        },
+        {
+          "text": "|",
+          "confidence": 0.85
+        },
+        {
+          "text": "|",
+          "confidence": 0.7526
+        },
+        {
+          "text": "|",
+          "confidence": 0.9176
+        },
+        {
+          "text": "|",
+          "confidence": 0.9137
+        },
+        {
+          "text": "|",
+          "confidence": 0.9391
+        },
+        {
+          "text": "|",
+          "confidence": 0.6279
+        }
+      ]
+    },
+    {
+      "seconds": 16.4,
+      "frame": "03-0016.40s.jpg",
+      "lines": [
+        {
+          "text": "New Trader Vs Pro Trader",
+          "confidence": 0.9636
+        },
+        {
+          "text": "Pro Trader",
+          "confidence": 0.96
+        },
+        {
+          "text": "a",
+          "confidence": 0.6408
+        },
+        {
+          "text": "|",
+          "confidence": 0.875
+        },
+        {
+          "text": "logy |",
+          "confidence": 0.7457
+        },
+        {
+          "text": "|",
+          "confidence": 0.9271
+        },
+        {
+          "text": "|",
+          "confidence": 0.6763
+        },
+        {
+          "text": "i",
+          "confidence": 0.5821
+        },
+        {
+          "text": "The trendline just broke",
+          "confidence": 0.962
+        },
+        {
+          "text": "We got a Change of Character",
+          "confidence": 0.9618
+        },
+        {
+          "text": "Price pulled back right into the Golden Zone",
+          "confidence": 0.9652
+        },
+        {
+          "text": "And we got stopped out",
+          "confidence": 0.9633
+        },
+        {
+          "text": "So what are we doing wrong?",
+          "confidence": 0.9652
+        }
+      ]
+    },
+    {
+      "seconds": 21.87,
+      "frame": "04-0021.87s.jpg",
+      "lines": [
+        {
+          "text": "New Trader Vs Pro Trader",
+          "confidence": 0.9612
+        },
+        {
+          "text": "Pro Trader",
+          "confidence": 0.9614
+        },
+        {
+          "text": "Major Chochdsévance",
+          "confidence": 0.8322
+        },
+        {
+          "text": "Until Price Breaks",
+          "confidence": 0.9634
+        },
+        {
+          "text": "This Level, The",
+          "confidence": 0.9625
+        },
+        {
+          "text": "Trend Stays",
+          "confidence": 0.9664
+        },
+        {
+          "text": "Bearish",
+          "confidence": 0.96
+        },
+        {
+          "text": "|",
+          "confidence": 0.8377
+        },
+        {
+          "text": "Support",
+          "confidence": 0.9641
+        },
+        {
+          "text": "| Strategy",
+          "confidence": 0.9449
+        }
+      ]
+    },
+    {
+      "seconds": 27.33,
+      "frame": "05-0027.33s.jpg",
+      "lines": [
+        {
+          "text": "New Trader Vs Pro Trader",
+          "confidence": 0.9625
+        },
+        {
+          "text": "Pro Trader",
+          "confidence": 0.9602
+        },
+        {
+          "text": "i",
+          "confidence": 0.6005
+        },
+        {
+          "text": "|",
+          "confidence": 0.9537
+        },
+        {
+          "text": "|",
+          "confidence": 0.8404
+        },
+        {
+          "text": "| |",
+          "confidence": 0.8474
+        },
+        {
+          "text": "|",
+          "confidence": 0.8651
+        },
+        {
+          "text": "|",
+          "confidence": 0.6176
+        },
+        {
+          "text": "|",
+          "confidence": 0.7077
+        }
+      ]
+    },
+    {
+      "seconds": 32.8,
+      "frame": "06-0032.80s.jpg",
+      "lines": [
+        {
+          "text": "New Trader Vs Pro Trader",
+          "confidence": 0.9618
+        },
+        {
+          "text": "Pro Trader",
+          "confidence": 0.957
+        },
+        {
+          "text": "itrategy",
+          "confidence": 0.7168
+        },
+        {
+          "text": "‘|",
+          "confidence": 0.6884
+        },
+        {
+          "text": "|",
+          "confidence": 0.9219
+        },
+        {
+          "text": "|",
+          "confidence": 0.8015
+        },
+        {
+          "text": "|",
+          "confidence": 0.5782
+        },
+        {
+          "text": "|",
+          "confidence": 0.8181
+        },
+        {
+          "text": "|",
+          "confidence": 0.8957
+        },
+        {
+          "text": "it",
+          "confidence": 0.6886
+        },
+        {
+          "text": "|",
+          "confidence": 0.9527
+        }
+      ]
+    },
+    {
+      "seconds": 38.27,
+      "frame": "07-0038.27s.jpg",
+      "lines": [
+        {
+          "text": "New Trader Vs Pro Trader",
+          "confidence": 0.9618
+        },
+        {
+          "text": "Pro Trader",
+          "confidence": 0.9638
+        },
+        {
+          "text": "Psychology | Risk Management | Strateyy",
+          "confidence": 0.8818
+        },
+        {
+          "text": "Wick Lab",
+          "confidence": 0.946
+        },
+        {
+          "text": "(t",
+          "confidence": 0.6402
+        },
+        {
+          "text": "|",
+          "confidence": 0.9559
+        },
+        {
+          "text": "|",
+          "confidence": 0.9513
+        },
+        {
+          "text": "|",
+          "confidence": 0.9397
+        },
+        {
+          "text": "1 |",
+          "confidence": 0.6381
+        },
+        {
+          "text": "|",
+          "confidence": 0.8834
+        },
+        {
+          "text": "| |",
+          "confidence": 0.9448
+        },
+        {
+          "text": "‘|",
+          "confidence": 0.5605
+        },
+        {
+          "text": "W",
+          "confidence": 0.8992
+        }
+      ]
+    }
+  ]
+}

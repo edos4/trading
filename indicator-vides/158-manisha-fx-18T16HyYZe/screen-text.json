@@ -1,0 +1,348 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "ONLY FOREX TRADERS CAN UNDERSTAND",
+          "confidence": 0.9639
+        }
+      ]
+    },
+    {
+      "seconds": 1.42,
+      "frame": "01-0001.42s.jpg",
+      "lines": [
+        {
+          "text": "_ ONLY FOREX TRADERS CAN UNDERSTAND",
+          "confidence": 0.9392
+        },
+        {
+          "text": "ity",
+          "confidence": 0.5595
+        }
+      ]
+    },
+    {
+      "seconds": 2.84,
+      "frame": "02-0002.84s.jpg",
+      "lines": [
+        {
+          "text": "ONLY FOREX TRADERS CAN UNDERSTAND",
+          "confidence": 0.9625
+        },
+        {
+          "text": "MASTERING",
+          "confidence": 0.8566
+        },
+        {
+          "text": "TRADER LOG",
+          "confidence": 0.7774
+        },
+        {
+          "text": "FOR",
+          "confidence": 0.9663
+        }
+      ]
+    },
+    {
+      "seconds": 4.26,
+      "frame": "03-0004.26s.jpg",
+      "lines": [
+        {
+          "text": "FOREX TRADERS CAN",
+          "confidence": 0.9637
+        },
+        {
+          "text": "DERSTAND",
+          "confidence": 0.9234
+        },
+        {
+          "text": "LIQUIDITY SWEEP",
+          "confidence": 0.9578
+        },
+        {
+          "text": "TRENDLINE BREAK",
+          "confidence": 0.9438
+        },
+        {
+          "text": "Break",
+          "confidence": 0.9549
+        },
+        {
+          "text": "\\",
+          "confidence": 0.9123
+        },
+        {
+          "text": "jow to",
+          "confidence": 0.9003
+        },
+        {
+          "text": "Li",
+          "confidence": 0.9569
+        },
+        {
+          "text": "quic",
+          "confidence": 0.7812
+        },
+        {
+          "text": "p",
+          "confidence": 0.9073
+        },
+        {
+          "text": "ns when price breaks previous",
+          "confidence": 0.9111
+        },
+        {
+          "text": "grab liquidity and tr",
+          "confidence": 0.9199
+        },
+        {
+          "text": "acts as",
+          "confidence": 0.9582
+        },
+        {
+          "text": "astrong",
+          "confidence": 0.8604
+        },
+        {
+          "text": "The Order Block (OB)",
+          "confidence": 0.9635
+        },
+        {
+          "text": "after the",
+          "confidence": 0.9673
+        },
+        {
+          "text": "ply/demand zone,",
+          "confidence": 0.7122
+        },
+        {
+          "text": "omentum,",
+          "confidence": 0.7932
+        },
+        {
+          "text": "and",
+          "confidence": 0.9668
+        },
+        {
+          "text": "the price",
+          "confidence": 0.9623
+        },
+        {
+          "text": "Atrendline breal",
+          "confidence": 0.766
+        },
+        {
+          "text": "confir",
+          "confidence": 0.8903
+        },
+        {
+          "text": "ms the shift in",
+          "confidence": 0.9257
+        },
+        {
+          "text": "continue’",
+          "confidence": 0.6405
+        },
+        {
+          "text": "s in the new direction.",
+          "confidence": 0.7743
+        },
+        {
+          "text": "AN",
+          "confidence": 0.9609
+        },
+        {
+          "text": "\\@",
+          "confidence": 0.88
+        },
+        {
+          "text": "~",
+          "confidence": 0.8958
+        }
+      ]
+    },
+    {
+      "seconds": 5.69,
+      "frame": "04-0005.69s.jpg",
+      "lines": [
+        {
+          "text": "LIQUIDITY SWEEP OB",
+          "confidence": 0.8894
+        },
+        {
+          "text": "TRENDLINE BREAK",
+          "confidence": 0.9487
+        },
+        {
+          "text": "Sweep",
+          "confidence": 0.9647
+        },
+        {
+          "text": "val",
+          "confidence": 0.6895
+        },
+        {
+          "text": "\\",
+          "confidence": 0.9177
+        },
+        {
+          "text": "Break of Struct",
+          "confidence": 0.9668
+        },
+        {
+          "text": "\\\\",
+          "confidence": 0.9205
+        },
+        {
+          "text": "| \\",
+          "confidence": 0.6319
+        },
+        {
+          "text": "Liquidity sweep h",
+          "confidence": 0.9502
+        },
+        {
+          "text": "appens when",
+          "confidence": 0.9263
+        },
+        {
+          "text": "price breaks a previous high/low",
+          "confidence": 0.9277
+        },
+        {
+          "text": "grab liquidity a",
+          "confidence": 0.9395
+        },
+        {
+          "text": "nd trap traders.",
+          "confidence": 0.9384
+        },
+        {
+          "text": "The Order Block (OB)",
+          "confidence": 0.964
+        },
+        {
+          "text": "forms",
+          "confidence": 0.9658
+        },
+        {
+          "text": "he sweep and acts as @",
+          "confidence": 0.8809
+        },
+        {
+          "text": "supply/deman",
+          "confidence": 0.8307
+        },
+        {
+          "text": "dzone.",
+          "confidence": 0.7539
+        },
+        {
+          "text": "k confirms the shift in",
+          "confidence": 0.9294
+        },
+        {
+          "text": "momentum, and the pri",
+          "confidence": 0.8779
+        },
+        {
+          "text": "Atrendline brea",
+          "confidence": 0.9392
+        },
+        {
+          "text": "continues inthe new dire",
+          "confidence": 0.9405
+        },
+        {
+          "text": "ction.",
+          "confidence": 0.9445
+        },
+        {
+          "text": "—",
+          "confidence": 0.7987
+        },
+        {
+          "text": "—",
+          "confidence": 0.7288
+        }
+      ]
+    },
+    {
+      "seconds": 7.11,
+      "frame": "05-0007.11s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 8.53,
+      "frame": "06-0008.53s.jpg",
+      "lines": [
+        {
+          "text": "COMMENT “EBOOK”",
+          "confidence": 0.8185
+        },
+        {
+          "text": "@ Alert 44 Replay",
+          "confidence": 0.7138
+        },
+        {
+          "text": "e",
+          "confidence": 0.5694
+        },
+        {
+          "text": "Ou",
+          "confidence": 0.7142
+        },
+        {
+          "text": "|",
+          "confidence": 0.9684
+        },
+        {
+          "text": "OB",
+          "confidence": 0.9628
+        },
+        {
+          "text": "Hi",
+          "confidence": 0.6229
+        },
+        {
+          "text": "Stoploss",
+          "confidence": 0.9064
+        },
+        {
+          "text": "iM",
+          "confidence": 0.6417
+        },
+        {
+          "text": "| [",
+          "confidence": 0.8357
+        }
+      ]
+    },
+    {
+      "seconds": 9.95,
+      "frame": "07-0009.95s.jpg",
+      "lines": [
+        {
+          "text": "Stoploss",
+          "confidence": 0.9052
+        },
+        {
+          "text": "My",
+          "confidence": 0.5951
+        },
+        {
+          "text": "Entry",
+          "confidence": 0.9561
+        },
+        {
+          "text": "i |",
+          "confidence": 0.7708
+        }
+      ]
+    }
+  ]
+}

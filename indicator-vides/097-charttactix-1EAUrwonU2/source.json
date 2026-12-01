@@ -1,0 +1,24 @@
+{
+  "index": 97,
+  "creator": "ChartTactix",
+  "url": "https://www.facebook.com/share/v/1EAUrwonU2/",
+  "group": "8:45 AM (12)",
+  "directory": "097-charttactix-1EAUrwonU2",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:04:51.341437+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 1525603,
+    "sha256": "c63d24bacb7ad877579129db31d3ab828e9a95d77451debdade2252954ed7889",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:04:56.978355+00:00"
+  },
+  "title": "15K views · 5K reactions | BUY or SELL? #forextips #forextrading #forexbeginner #forex #daytrading #pipgang #forexeducation #tradingmotivation | ChartTactix",
+  "video_id": "1755142791816355",
+  "duration": 126.18,
+  "resolved_url": "https://m.facebook.com/watch/?v=1755142791816355&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.260837+00:00",
+  "review_method": "manual synthesis of complete machine transcript, saved caption, and timestamped recognized chart text"
+}

@@ -1,0 +1,24 @@
+{
+  "index": 155,
+  "creator": "Goh Brad",
+  "url": "https://www.facebook.com/share/r/1CN2atwopQ/",
+  "group": "8:49 AM (15)",
+  "directory": "155-goh-brad-1CN2atwopQ",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:10:06.055315+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 3752363,
+    "sha256": "64071f75602e6452a674b765c10410f7e8de6aab212769640aa16bee2488dcc8",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:10:11.721355+00:00"
+  },
+  "title": "4.2K views · 72 reactions | A Millionaire Reveals Why AI Can’t Save Your Trading Capital #trade #tradinggeek #trading #forextrading | Goh Brad",
+  "video_id": "2171475536816123",
+  "duration": 28.119,
+  "resolved_url": "https://m.facebook.com/watch/?v=2171475536816123&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.278488+00:00",
+  "review_method": "manual synthesis of the complete machine transcript and saved source material"
+}

@@ -1,0 +1,24 @@
+{
+  "index": 61,
+  "creator": "Geek's Trading Edge",
+  "url": "https://www.facebook.com/share/r/1EbsUQZd5a/",
+  "group": "8:42 AM (9)",
+  "directory": "061-geek-s-trading-edge-1EbsUQZd5a",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:00:11.035167+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 1789249,
+    "sha256": "ee46ed873e51bbd76eb3da46aea36abaab8d3395330f5557c7ba813df66e16c8",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:00:20.984193+00:00"
+  },
+  "title": "8.9K views · 118 reactions | SUPPLY ZONE EXPLAINED IN 22 SECONDS See how markets really move: 🔗 in bio | Geek's Trading Edge",
+  "video_id": "855969880908025",
+  "duration": 23.242,
+  "resolved_url": "https://m.facebook.com/watch/?v=855969880908025&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.249144+00:00",
+  "review_method": "manual synthesis of complete short transcript and saved page caption"
+}

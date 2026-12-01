@@ -1,0 +1,206 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:07:42.158529+00:00",
+  "language": "en",
+  "language_probability": 0.9834480285644531,
+  "duration": 123.390875,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "If you're not using fair value gaps, you're literally throwing money away.",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 4.0,
+      "end": 7.36,
+      "text": "First, let me show you exactly what a fair value gap is.",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 7.36,
+      "end": 9.84,
+      "text": "It takes three candles to make one.",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 9.84,
+      "end": 15.28,
+      "text": "This is candle one, here's candle two, the displacement candle, and here's candle three.",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 15.28,
+      "end": 16.48,
+      "text": "Now watch this.",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 16.48,
+      "end": 22.4,
+      "text": "Between candle one's wick and candle three's wick, price only delivered in one direction.",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 22.4,
+      "end": 25.36,
+      "text": "Buy side, there was no sell side delivery.",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 25.36,
+      "end": 28.48,
+      "text": "We refer to this as an inefficient area of price.",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.033
+    },
+    {
+      "start": 28.48,
+      "end": 34.56,
+      "text": "Think of it like a scale. One side is buy side, the other is sell side. When only buy side is",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 34.56,
+      "end": 40.64,
+      "text": "delivered the scale becomes unbalanced and the market needs sell side to restore efficiency.",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 40.64,
+      "end": 48.08,
+      "text": "Efficiency equals balance. Now watch what price does here. It moves higher but the imbalance",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 48.08,
+      "end": 54.16,
+      "text": "is still sitting below and this is the part that most traders miss. Price is drawn back",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 54.16,
+      "end": 60.0,
+      "text": "into the fair value gap like a magnet. See how price retraces right into the gap? This fills",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.098
+    },
+    {
+      "start": 60.0,
+      "end": 65.76,
+      "text": "the imbalance. As a side note, if we're bullish, we want to ideally see part of this gap remain",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.098
+    },
+    {
+      "start": 65.76,
+      "end": 71.84,
+      "text": "open. The red dotted line is called the consequent encroachment or midpoint of the fair value gap.",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.098
+    },
+    {
+      "start": 71.84,
+      "end": 78.0,
+      "text": "And look at this. Price respects it here, supports it again here and again every time",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.098
+    },
+    {
+      "start": 78.0,
+      "end": 83.36,
+      "text": "it taps it refuses to close below. I call this a level 2 bullish fair value gap.",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.098
+    },
+    {
+      "start": 83.36,
+      "end": 86.24,
+      "text": "So how do you actually use this to trade?",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 86.24,
+      "end": 87.6,
+      "text": "Well it's simple.",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 87.6,
+      "end": 91.44,
+      "text": "We pair the fair value gap with one other PD array.",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 91.44,
+      "end": 95.92,
+      "text": "These three down close candles before the gap forms a bullish order block.",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 95.92,
+      "end": 99.04,
+      "text": "We set a limit order at the high of the fair value gap",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 99.04,
+      "end": 103.76,
+      "text": "inside of that order block and our target is the equal highs above.",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 103.76,
+      "end": 107.92,
+      "text": "Price returns to the fair value gap, taps our entry perfectly",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 107.92,
+      "end": 110.8,
+      "text": "and then rallies straight for the equal highs.",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 110.8,
+      "end": 115.36,
+      "text": "This is why fair value gaps are one of the cleanest and most accurate entry models you",
+      "avg_logprob": -0.192,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 115.36,
+      "end": 120.48,
+      "text": "can use. If you would like more information, comment fair value gap below and I will send",
+      "avg_logprob": -0.192,
+      "no_speech_prob": 0.001
+    },
+    {
+      "start": 120.48,
+      "end": 123.2,
+      "text": "you a free beginner's guide on algorithmic price action.",
+      "avg_logprob": -0.192,
+      "no_speech_prob": 0.001
+    }
+  ]
+}

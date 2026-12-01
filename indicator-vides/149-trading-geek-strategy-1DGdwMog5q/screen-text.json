@@ -1,0 +1,144 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "se ”",
+          "confidence": 0.7377
+        }
+      ]
+    },
+    {
+      "seconds": 2.66,
+      "frame": "01-0002.66s.jpg",
+      "lines": [
+        {
+          "text": "Lh",
+          "confidence": 0.612
+        },
+        {
+          "text": ">)",
+          "confidence": 0.5536
+        },
+        {
+          "text": "\\",
+          "confidence": 0.8829
+        },
+        {
+          "text": "\\",
+          "confidence": 0.8966
+        }
+      ]
+    },
+    {
+      "seconds": 5.32,
+      "frame": "02-0005.32s.jpg",
+      "lines": [
+        {
+          "text": "ment",
+          "confidence": 0.9633
+        }
+      ]
+    },
+    {
+      "seconds": 7.98,
+      "frame": "03-0007.98s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.7969
+        },
+        {
+          "text": ")",
+          "confidence": 0.6122
+        },
+        {
+          "text": "model",
+          "confidence": 0.9673
+        },
+        {
+          "text": "d",
+          "confidence": 0.7254
+        },
+        {
+          "text": "|",
+          "confidence": 0.8615
+        }
+      ]
+    },
+    {
+      "seconds": 10.64,
+      "frame": "04-0010.64s.jpg",
+      "lines": [
+        {
+          "text": "\\",
+          "confidence": 0.8162
+        },
+        {
+          "text": "\\",
+          "confidence": 0.595
+        },
+        {
+          "text": "Vy",
+          "confidence": 0.6856
+        },
+        {
+          "text": "A",
+          "confidence": 0.8002
+        },
+        {
+          "text": "=",
+          "confidence": 0.9526
+        }
+      ]
+    },
+    {
+      "seconds": 13.3,
+      "frame": "05-0013.30s.jpg",
+      "lines": [
+        {
+          "text": "A €",
+          "confidence": 0.7668
+        },
+        {
+          "text": "it will shorten",
+          "confidence": 0.9347
+        }
+      ]
+    },
+    {
+      "seconds": 15.96,
+      "frame": "06-0015.96s.jpg",
+      "lines": [
+        {
+          "text": "—",
+          "confidence": 0.6883
+        },
+        {
+          "text": "—",
+          "confidence": 0.8393
+        },
+        {
+          "text": "~",
+          "confidence": 0.9089
+        },
+        {
+          "text": "Ui)",
+          "confidence": 0.5586
+        },
+        {
+          "text": "take the actio",
+          "confidence": 0.9387
+        }
+      ]
+    },
+    {
+      "seconds": 18.62,
+      "frame": "07-0018.62s.jpg",
+      "lines": []
+    }
+  ]
+}

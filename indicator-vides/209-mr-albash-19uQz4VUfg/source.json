@@ -1,0 +1,24 @@
+{
+  "index": 209,
+  "creator": "Mr Albash",
+  "url": "https://www.facebook.com/share/r/19uQz4VUfg/",
+  "group": "9:04 AM (17)",
+  "directory": "209-mr-albash-19uQz4VUfg",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:11:36.612140+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 880288,
+    "sha256": "640ccf99adafc8ad893f3fef14d377a76d6d1ac3412d83baac93be7013192662",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:11:43.391664+00:00"
+  },
+  "title": "83K views · 783 reactions | Smart Money Concept Follow Mr Albash #smartmoneyconcepts #tradingeducation #marketstructure #tradingreels #explorepage | Mr Albash",
+  "video_id": "1769927817382670",
+  "duration": 29.511,
+  "resolved_url": "https://m.facebook.com/watch/?v=1769927817382670&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.292415+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text, and saved caption; no useful spoken rule set"
+}

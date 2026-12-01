@@ -1,0 +1,341 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "3 Types Of Market Trends",
+          "confidence": 0.9453
+        },
+        {
+          "text": "Buyers < Sellers",
+          "confidence": 0.9433
+        },
+        {
+          "text": "Buyers > Sellers i,",
+          "confidence": 0.8658
+        },
+        {
+          "text": "Buyers = Sellers",
+          "confidence": 0.955
+        },
+        {
+          "text": "Range",
+          "confidence": 0.9687
+        },
+        {
+          "text": "Tip: The best time to trade is when there is",
+          "confidence": 0.9191
+        },
+        {
+          "text": "a clear trend. If the market is range",
+          "confidence": 0.9341
+        },
+        {
+          "text": "then its best to stay cash.",
+          "confidence": 0.9636
+        },
+        {
+          "text": "@FX SMC MASTER™",
+          "confidence": 0.8297
+        }
+      ]
+    },
+    {
+      "seconds": 2.13,
+      "frame": "01-0002.13s.jpg",
+      "lines": [
+        {
+          "text": "3 Types Of Market Trends",
+          "confidence": 0.9629
+        },
+        {
+          "text": "Buyers < Sellers",
+          "confidence": 0.9433
+        },
+        {
+          "text": "Buyers > Sellers i,",
+          "confidence": 0.8824
+        },
+        {
+          "text": "Buyers = Sellers",
+          "confidence": 0.9409
+        },
+        {
+          "text": "Range",
+          "confidence": 0.9682
+        },
+        {
+          "text": "Tip: The best time to trade is when there is",
+          "confidence": 0.9322
+        },
+        {
+          "text": "a clear trend. If the market is range",
+          "confidence": 0.9528
+        },
+        {
+          "text": "then its best to Stay cash.",
+          "confidence": 0.9117
+        },
+        {
+          "text": "@FX SMC MASTER™",
+          "confidence": 0.8983
+        }
+      ]
+    },
+    {
+      "seconds": 4.25,
+      "frame": "02-0004.25s.jpg",
+      "lines": [
+        {
+          "text": "3 Types Of Market Trends",
+          "confidence": 0.9627
+        },
+        {
+          "text": "Buyers < Sellers",
+          "confidence": 0.9429
+        },
+        {
+          "text": "Buyers > Sellers i,",
+          "confidence": 0.8882
+        },
+        {
+          "text": "Buyers = Sellers",
+          "confidence": 0.9564
+        },
+        {
+          "text": "Range —=>",
+          "confidence": 0.7728
+        },
+        {
+          "text": "Tip: The best time to trade is when there is",
+          "confidence": 0.9343
+        },
+        {
+          "text": "a clear trend. If the market is range",
+          "confidence": 0.93
+        },
+        {
+          "text": "then its best to ‘Stay | cash.",
+          "confidence": 0.8337
+        },
+        {
+          "text": "@FX SMC MASTER™",
+          "confidence": 0.8971
+        }
+      ]
+    },
+    {
+      "seconds": 6.38,
+      "frame": "03-0006.38s.jpg",
+      "lines": [
+        {
+          "text": "3 Types Of Market Trends",
+          "confidence": 0.9598
+        },
+        {
+          "text": "Buyers < Sellers",
+          "confidence": 0.9435
+        },
+        {
+          "text": "Buyers > Sellers i,",
+          "confidence": 0.8885
+        },
+        {
+          "text": "Buyers = Sellers",
+          "confidence": 0.9484
+        },
+        {
+          "text": "Range ———>",
+          "confidence": 0.7865
+        },
+        {
+          "text": "Tip: The best time to trade is when there is",
+          "confidence": 0.9451
+        },
+        {
+          "text": "a clear trend. If the market is range",
+          "confidence": 0.9396
+        },
+        {
+          "text": "then its best to Stay | cash.",
+          "confidence": 0.8638
+        },
+        {
+          "text": "@FX SMC MASTER™",
+          "confidence": 0.903
+        }
+      ]
+    },
+    {
+      "seconds": 8.5,
+      "frame": "04-0008.50s.jpg",
+      "lines": [
+        {
+          "text": "3 Types Of Market Trends",
+          "confidence": 0.9599
+        },
+        {
+          "text": "Buyers < Sellers",
+          "confidence": 0.9433
+        },
+        {
+          "text": "Buyers > Sellers i,",
+          "confidence": 0.8799
+        },
+        {
+          "text": "Buyers = Sellers",
+          "confidence": 0.9525
+        },
+        {
+          "text": "Range",
+          "confidence": 0.9691
+        },
+        {
+          "text": "Tip: The best time to trade is when there is",
+          "confidence": 0.9536
+        },
+        {
+          "text": "a clear trend. If the market is range",
+          "confidence": 0.9377
+        },
+        {
+          "text": "then its best to Stay cash.",
+          "confidence": 0.9207
+        },
+        {
+          "text": "@FX SMC MASTER™",
+          "confidence": 0.9125
+        }
+      ]
+    },
+    {
+      "seconds": 10.63,
+      "frame": "05-0010.63s.jpg",
+      "lines": [
+        {
+          "text": "3 Types Of Market Trends",
+          "confidence": 0.9587
+        },
+        {
+          "text": "Buyers < Sellers",
+          "confidence": 0.945
+        },
+        {
+          "text": "Buyers > Sellers i,",
+          "confidence": 0.8631
+        },
+        {
+          "text": "Buyers = Sellers",
+          "confidence": 0.9556
+        },
+        {
+          "text": "Range",
+          "confidence": 0.933
+        },
+        {
+          "text": "Tip: The best time to trade is when there is",
+          "confidence": 0.9576
+        },
+        {
+          "text": "a clear trend. If the market is range",
+          "confidence": 0.9374
+        },
+        {
+          "text": "then its best to Stay cash.",
+          "confidence": 0.9341
+        },
+        {
+          "text": "@FX SMC MASTER™",
+          "confidence": 0.9152
+        }
+      ]
+    },
+    {
+      "seconds": 12.76,
+      "frame": "06-0012.76s.jpg",
+      "lines": [
+        {
+          "text": "3 Types Of Market Trends",
+          "confidence": 0.9555
+        },
+        {
+          "text": "Buyers < Sellers",
+          "confidence": 0.9449
+        },
+        {
+          "text": "Buyers > Sellers i,",
+          "confidence": 0.8754
+        },
+        {
+          "text": "Buyers = Sellers",
+          "confidence": 0.9509
+        },
+        {
+          "text": "Range ———>",
+          "confidence": 0.8105
+        },
+        {
+          "text": "Tip: The best time to trade is when there is",
+          "confidence": 0.9594
+        },
+        {
+          "text": "a clear trend. If the market is range",
+          "confidence": 0.932
+        },
+        {
+          "text": "then its best to ‘Stay cash.",
+          "confidence": 0.921
+        },
+        {
+          "text": "@FX SMC MASTER™",
+          "confidence": 0.9091
+        }
+      ]
+    },
+    {
+      "seconds": 14.88,
+      "frame": "07-0014.88s.jpg",
+      "lines": [
+        {
+          "text": "3 Types Of Market Trends",
+          "confidence": 0.9563
+        },
+        {
+          "text": "Buyers < Sellers",
+          "confidence": 0.9442
+        },
+        {
+          "text": "Buyers > Sellers i,",
+          "confidence": 0.8692
+        },
+        {
+          "text": "Buyers = Sellers",
+          "confidence": 0.9406
+        },
+        {
+          "text": "Range ———>",
+          "confidence": 0.875
+        },
+        {
+          "text": "Tip: The best time to trade is when there is",
+          "confidence": 0.9573
+        },
+        {
+          "text": "a clear trend. If the market is range",
+          "confidence": 0.9367
+        },
+        {
+          "text": "then its best to Stay cash.",
+          "confidence": 0.9351
+        },
+        {
+          "text": "@FX SMC MASTER™",
+          "confidence": 0.9104
+        }
+      ]
+    }
+  ]
+}

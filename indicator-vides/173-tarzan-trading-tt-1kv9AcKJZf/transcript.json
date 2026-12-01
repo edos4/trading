@@ -1,0 +1,927 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:22:42.123431+00:00",
+  "language": "en",
+  "language_probability": 0.9976596832275391,
+  "duration": 635.4155,
+  "segments": [
+    {
+      "start": 0.14,
+      "end": 5.5,
+      "text": "If you're marking supply and demand zones just because price touched a level multiple times,",
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.111
+    },
+    {
+      "start": 5.5,
+      "end": 8.3,
+      "text": "then you're not trading with logic, you're just guessing.",
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.111
+    },
+    {
+      "start": 8.3,
+      "end": 12.62,
+      "text": "And the market loves traders who guess, but today, we fix that.",
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.111
+    },
+    {
+      "start": 12.62,
+      "end": 15.82,
+      "text": "Welcome to the supply and demand zones mastery class,",
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.111
+    },
+    {
+      "start": 16.38,
+      "end": 20.78,
+      "text": "where you finally learn why a zone works, not just where it is.",
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.111
+    },
+    {
+      "start": 20.78,
+      "end": 25.74,
+      "text": "In this video, I'm going to break down supply and demand the way institutions",
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.111
+    },
+    {
+      "start": 25.74,
+      "end": 32.3,
+      "text": "actually use it. No indicators, no guessing, just pure price action logic. And make sure you watch",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.05
+    },
+    {
+      "start": 32.3,
+      "end": 38.06,
+      "text": "till the end, because I'll reveal the three biggest mistakes traders make while drawing zones.",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.05
+    },
+    {
+      "start": 38.06,
+      "end": 44.54,
+      "text": "The secret to improve your zone validation. And most important, how to avoid fake zones on",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.05
+    },
+    {
+      "start": 44.54,
+      "end": 50.46,
+      "text": "any time frame. So grab your chart, stay focused, and let's decode how real smart money",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.05
+    },
+    {
+      "start": 50.46,
+      "end": 51.98,
+      "text": "mark supply and demand.",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.162
+    },
+    {
+      "start": 58.66,
+      "end": 63.7,
+      "text": "Before we start marking zones, let's get one thing 100% clear.",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.162
+    },
+    {
+      "start": 63.7,
+      "end": 68.1,
+      "text": "What actually is a supply zone? And what actually is a demand zone?",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.162
+    },
+    {
+      "start": 68.9,
+      "end": 72.74,
+      "text": "A supply zone is an area where aggressive selling started from,",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.162
+    },
+    {
+      "start": 72.74,
+      "end": 76.26,
+      "text": "and a demand zone is where aggressive buying started from.",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.162
+    },
+    {
+      "start": 76.26,
+      "end": 82.02,
+      "text": "These zones exist because institutions never get all their orders filled in one move.",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.162
+    },
+    {
+      "start": 82.02,
+      "end": 86.82,
+      "text": "So when price returns to that area, the unfilled orders push price again.",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 86.82,
+      "end": 90.26,
+      "text": "Now before we start drawing real supply and demand zones,",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 90.26,
+      "end": 93.46,
+      "text": "let's fix the biggest mistakes beginners make.",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 93.46,
+      "end": 98.42,
+      "text": "Because if your foundation is wrong, every trade you take will feel like gambling.",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 98.42,
+      "end": 102.26,
+      "text": "Mistake one, marking every candle as a zone.",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 102.26,
+      "end": 108.02,
+      "text": "Most beginners think every sharp candle or small rejection is a demand or supply zone.",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 108.58,
+      "end": 111.22,
+      "text": "But a zone is not just a candle.",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.045
+    },
+    {
+      "start": 111.22,
+      "end": 114.9,
+      "text": "It's the area where institutional orders were placed.",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.094
+    },
+    {
+      "start": 114.9,
+      "end": 121.54,
+      "text": "If there's no strong displacement, no imbalance, and no follow-through, it's not a zone.",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.094
+    },
+    {
+      "start": 121.54,
+      "end": 122.9,
+      "text": "It's just noise.",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.094
+    },
+    {
+      "start": 123.7,
+      "end": 124.82,
+      "text": "Mistake 2.",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.094
+    },
+    {
+      "start": 124.82,
+      "end": 127.54,
+      "text": "Trading a zone without confirmation.",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.094
+    },
+    {
+      "start": 127.54,
+      "end": 131.7,
+      "text": "Just because price touched a zone doesn't mean it will react again.",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.094
+    },
+    {
+      "start": 131.7,
+      "end": 133.78,
+      "text": "Zones are not entry signals.",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.094
+    },
+    {
+      "start": 133.78,
+      "end": 135.22,
+      "text": "They are areas of interest.",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.094
+    },
+    {
+      "start": 136.02,
+      "end": 138.66,
+      "text": "Professional traders wait for confirmation,",
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.094
+    },
+    {
+      "start": 138.66,
+      "end": 143.86,
+      "text": "structure break, candle shift, or liquidity sweep first, then they enter.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 143.86,
+      "end": 147.54,
+      "text": "Mistake 3, ignoring higher time frame context.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 147.54,
+      "end": 153.22,
+      "text": "A zone on the 5 minute chart is useless if the higher time frame is moving in the opposite direction.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 153.78,
+      "end": 158.02,
+      "text": "Supply and demand always work better when aligned with the bigger picture.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 158.02,
+      "end": 162.26,
+      "text": "So now the real question is, how do you mark a zone perfectly,",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 162.26,
+      "end": 164.18,
+      "text": "and when is the right time to trade it?",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 164.74,
+      "end": 167.46,
+      "text": "That's exactly what we're going to break down next.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 167.46,
+      "end": 173.82,
+      "text": "Step by step. Alright, let's start with the supply zone. Before you ever mark a",
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.639
+    },
+    {
+      "start": 173.82,
+      "end": 179.38,
+      "text": "zone on the chart, you need to understand why that zone exists, not just where it",
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.639
+    },
+    {
+      "start": 179.38,
+      "end": 184.82,
+      "text": "is. Because most beginners simply draw a box wherever they see price touching a",
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.639
+    },
+    {
+      "start": 184.82,
+      "end": 190.02,
+      "text": "level three to four times, and then they call it a supply zone. But that's not",
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.639
+    },
+    {
+      "start": 190.02,
+      "end": 195.54,
+      "text": "supply. That's just guessing. Real supply is created when big money sells",
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.639
+    },
+    {
+      "start": 195.54,
+      "end": 200.98,
+      "text": "aggressively and the chart shows proof of that move. So here's the first thing you look for.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.16
+    },
+    {
+      "start": 201.62,
+      "end": 208.98,
+      "text": "A strong aggressive move down, not a slow retracement. When the market falls with big candles,",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.16
+    },
+    {
+      "start": 208.98,
+      "end": 216.02,
+      "text": "back to back, that move tells you institutions placed heavy sell orders. Now go one candle back,",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.16
+    },
+    {
+      "start": 216.02,
+      "end": 222.5,
+      "text": "the last bullish candle right before that aggressive drop. That is the origin of supply.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.16
+    },
+    {
+      "start": 222.5,
+      "end": 228.9,
+      "text": "That candle is not random. That candle is where smart money filled their sell orders.",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.071
+    },
+    {
+      "start": 229.54,
+      "end": 235.54,
+      "text": "And that is the candle we use to mark the zone. So what do we mark? We take the high of that last",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.071
+    },
+    {
+      "start": 235.54,
+      "end": 241.7,
+      "text": "bullish candle and the low of the same candle. And that becomes our supply zone. You can draw it",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.071
+    },
+    {
+      "start": 241.7,
+      "end": 247.78,
+      "text": "wick to body or body to wick depending on your style. But the idea is simple. We're marking",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.071
+    },
+    {
+      "start": 247.78,
+      "end": 253.22,
+      "text": "the exact price range where the sellers entered the market. But the zone is not valid until the",
+      "avg_logprob": -0.086,
+      "no_speech_prob": 0.236
+    },
+    {
+      "start": 253.22,
+      "end": 259.46,
+      "text": "market breaks structure. If price drops from the zone, but does not break a previous higher low,",
+      "avg_logprob": -0.086,
+      "no_speech_prob": 0.236
+    },
+    {
+      "start": 259.46,
+      "end": 265.54,
+      "text": "that means the move was weak. No institutional power behind it. So every time you mark a supply",
+      "avg_logprob": -0.086,
+      "no_speech_prob": 0.236
+    },
+    {
+      "start": 265.54,
+      "end": 273.06,
+      "text": "zone, ask yourself, did this drop break structure? If yes, the zone is valid. If not, ignore it.",
+      "avg_logprob": -0.086,
+      "no_speech_prob": 0.236
+    },
+    {
+      "start": 273.06,
+      "end": 278.34,
+      "text": "Now listen carefully. This is where most traders lose money. You do not sell during the drop.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.043
+    },
+    {
+      "start": 278.9,
+      "end": 283.94,
+      "text": "You wait for price to return to the zone because that's when the unfilled orders get triggered",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.043
+    },
+    {
+      "start": 283.94,
+      "end": 290.5,
+      "text": "again. So once price revisits the zone, then we look for confirmation, rejection wick, bearish",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.043
+    },
+    {
+      "start": 290.5,
+      "end": 296.26,
+      "text": "engulfing, imbalance fill, whatever your confirmation model is. Stop loss goes above the",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.043
+    },
+    {
+      "start": 296.26,
+      "end": 303.14,
+      "text": "zone target the previous low the imbalance below or a one to three to one to five risk",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.102
+    },
+    {
+      "start": 303.14,
+      "end": 311.65,
+      "text": "reward depending on volatility. A strong supply zone creates an explosive drop clean candles",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.102
+    },
+    {
+      "start": 311.65,
+      "end": 318.77,
+      "text": "no hesitation a weak zone forms when candles are small choppy or the level is retested too many",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.102
+    },
+    {
+      "start": 318.77,
+      "end": 324.77,
+      "text": "times the more times price touches the zone the weaker it becomes institutional zones don't",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.102
+    },
+    {
+      "start": 324.77,
+      "end": 330.93,
+      "text": "give multiple chances. They hit once, maybe twice, and then disappear. So now you understand how to",
+      "avg_logprob": -0.077,
+      "no_speech_prob": 0.054
+    },
+    {
+      "start": 330.93,
+      "end": 337.97,
+      "text": "identify a real supply zone, the logic, the formation, and the right way to enter. Now that you",
+      "avg_logprob": -0.077,
+      "no_speech_prob": 0.054
+    },
+    {
+      "start": 337.97,
+      "end": 344.77,
+      "text": "clearly understand supply, once you learn both sides, you'll finally be able to trade with",
+      "avg_logprob": -0.077,
+      "no_speech_prob": 0.054
+    },
+    {
+      "start": 344.77,
+      "end": 351.41,
+      "text": "logic instead of luck. Before we move ahead, let me ask you something. What if the market already",
+      "avg_logprob": -0.077,
+      "no_speech_prob": 0.054
+    },
+    {
+      "start": 351.41,
+      "end": 356.97,
+      "text": "formed one valid supply zone. But later, it creates another impulsive move and forms",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.051
+    },
+    {
+      "start": 356.97,
+      "end": 361.29,
+      "text": "a new one above it. Should you still trade the old zone or the new one?",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.051
+    },
+    {
+      "start": 361.29,
+      "end": 367.05,
+      "text": "The correct answer is, yes, you can mark the new zone. But only if it follows all the",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.051
+    },
+    {
+      "start": 367.05,
+      "end": 373.51,
+      "text": "same rules. Impulsive move, clear origin candle, break of structure, and a strong",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.051
+    },
+    {
+      "start": 373.51,
+      "end": 379.81,
+      "text": "rejection when price returns. Look here. This first zone worked perfectly. Price",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.051
+    },
+    {
+      "start": 379.81,
+      "end": 386.81,
+      "text": "came back, tapped the zone, and dropped sharply. But later, the market created another swing,",
+      "avg_logprob": -0.167,
+      "no_speech_prob": 0.025
+    },
+    {
+      "start": 386.81,
+      "end": 392.25,
+      "text": "another strong drop. And just before that fall, there was one small bullish candle. That's",
+      "avg_logprob": -0.167,
+      "no_speech_prob": 0.025
+    },
+    {
+      "start": 392.25,
+      "end": 398.41,
+      "text": "our new Origin candle. So we mark its high and low, extend the zone forward, and wait",
+      "avg_logprob": -0.167,
+      "no_speech_prob": 0.025
+    },
+    {
+      "start": 398.41,
+      "end": 404.37,
+      "text": "for price to return again. The entry logic stays the same. Wait for price to return,",
+      "avg_logprob": -0.167,
+      "no_speech_prob": 0.025
+    },
+    {
+      "start": 404.37,
+      "end": 408.47,
+      "text": "look for confirmation candle. Place your stop loss above the zone, and set your",
+      "avg_logprob": -0.167,
+      "no_speech_prob": 0.025
+    },
+    {
+      "start": 408.47,
+      "end": 415.83,
+      "text": "target based on previous lows, ideally a 1-3 or 1-5 risk reward setup.",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 415.83,
+      "end": 419.11,
+      "text": "Let's flip the chart and talk about the demand zone.",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 419.11,
+      "end": 423.67,
+      "text": "The area where institutions place aggressive buy orders.",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 423.67,
+      "end": 428.63,
+      "text": "Most retail traders think demand is just any level where price bounced before, but real",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 428.63,
+      "end": 431.19,
+      "text": "demand is not just a bounce.",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 431.19,
+      "end": 438.23,
+      "text": "It is where the market reversed with power because big money stepped in to buy.",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.044
+    },
+    {
+      "start": 438.23,
+      "end": 443.95,
+      "text": "A strong demand zone creates a sharp V-shaped reversal, not slow choppy candles.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 443.95,
+      "end": 449.47,
+      "text": "If price ranges inside the zone, forms too many wicks, or comes back again and again,",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 449.47,
+      "end": 450.71,
+      "text": "the zone is weak.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 450.71,
+      "end": 455.15,
+      "text": "Strong demand equals aggressive move plus clean structure break.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 455.15,
+      "end": 457.31,
+      "text": "Weak demand equals slow move.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 457.31,
+      "end": 462.23,
+      "text": "Too many retests, no real volume.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 462.23,
+      "end": 463.23,
+      "text": "So here's the rule.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 463.23,
+      "end": 467.99,
+      "text": "Take the high and the low of the last bearish candle before the impulsive move.",
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 467.99,
+      "end": 470.65,
+      "text": "And that becomes your demand zone.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.052
+    },
+    {
+      "start": 470.65,
+      "end": 474.85,
+      "text": "Mark it, extend it forward, and wait for price to come back.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.052
+    },
+    {
+      "start": 474.85,
+      "end": 479.21,
+      "text": "Because remember, institutions don't always get all their orders filled in one move.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.052
+    },
+    {
+      "start": 479.21,
+      "end": 484.37,
+      "text": "So when price returns to that zone, those unfilled buy orders get activated again.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.052
+    },
+    {
+      "start": 484.37,
+      "end": 485.93,
+      "text": "And that's where we enter.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.052
+    },
+    {
+      "start": 485.93,
+      "end": 487.49,
+      "text": "Same rule as supply.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.052
+    },
+    {
+      "start": 487.49,
+      "end": 489.77,
+      "text": "The move must break structure.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.052
+    },
+    {
+      "start": 489.77,
+      "end": 495.37,
+      "text": "If price goes up but doesn't break a previous high, it's not a real demand zone.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.052
+    },
+    {
+      "start": 495.37,
+      "end": 497.17,
+      "text": "It's just a pullback.",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.052
+    },
+    {
+      "start": 497.17,
+      "end": 501.95,
+      "text": "Only mark a demand zone if the bullish move breaks the previous swing high.",
+      "avg_logprob": -0.189,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 501.95,
+      "end": 506.47,
+      "text": "Break of structure equals confirmation that institutions were actually involved.",
+      "avg_logprob": -0.189,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 506.47,
+      "end": 511.77,
+      "text": "Once price returns to the zone, look for confirmation, liquidity sweep, rejection",
+      "avg_logprob": -0.189,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 511.77,
+      "end": 515.03,
+      "text": "wick, engulfing candle, imbalance fill.",
+      "avg_logprob": -0.189,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 515.03,
+      "end": 519.91,
+      "text": "Whatever fits your entry model, stop loss goes below the demand zone.",
+      "avg_logprob": -0.189,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 519.91,
+      "end": 527.59,
+      "text": "balance, previous high, imbalance above, or 1-3-1-5RR depending on the mood.",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.161
+    },
+    {
+      "start": 527.59,
+      "end": 532.79,
+      "text": "Now that you understand how to draw zones, let's talk about something that separates",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.161
+    },
+    {
+      "start": 532.79,
+      "end": 538.63,
+      "text": "average traders from smart traders because anyone can draw rectangles on a chart but",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.161
+    },
+    {
+      "start": 538.63,
+      "end": 542.39,
+      "text": "only few know which zones are worth trusting.",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.161
+    },
+    {
+      "start": 542.39,
+      "end": 547.83,
+      "text": "The first thing you need to check is how the price approaches your demand zone.",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.161
+    },
+    {
+      "start": 547.83,
+      "end": 553.11,
+      "text": "If the price is coming slowly and gradually into the zone, that's a good sign.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.032
+    },
+    {
+      "start": 553.11,
+      "end": 558.03,
+      "text": "It means the market is absorbing liquidity and preparing for a reaction.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.032
+    },
+    {
+      "start": 558.03,
+      "end": 562.71,
+      "text": "But if the price is aggressively falling straight into the zone, avoid entering.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.032
+    },
+    {
+      "start": 562.71,
+      "end": 566.99,
+      "text": "Because in that case, buyers don't even get time to defend that level.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.032
+    },
+    {
+      "start": 566.99,
+      "end": 570.89,
+      "text": "And the probability of reversal drops significantly.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.032
+    },
+    {
+      "start": 570.89,
+      "end": 577.19,
+      "text": "So remember, slow approach, stronger bounce, fast approach, weaker reaction.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.032
+    },
+    {
+      "start": 577.19,
+      "end": 579.37,
+      "text": "Now this one is a game changer.",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.076
+    },
+    {
+      "start": 579.37,
+      "end": 585.51,
+      "text": "If you spot a fair value gap, FVG connected to your zone candle, that's a strong confirmation.",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.076
+    },
+    {
+      "start": 585.51,
+      "end": 591.59,
+      "text": "For example, after your zone candle, if price shoots up very fast and creates an imbalance,",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.076
+    },
+    {
+      "start": 591.59,
+      "end": 593.75,
+      "text": "that's exactly what we want.",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.076
+    },
+    {
+      "start": 593.75,
+      "end": 598.35,
+      "text": "It shows institutional activity and gives your zone more power.",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.076
+    },
+    {
+      "start": 598.35,
+      "end": 603.15,
+      "text": "Because when price later returns to fill that gap and tap into your zone, it often",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.076
+    },
+    {
+      "start": 603.15,
+      "end": 606.31,
+      "text": "gives a high probability entry setup.",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.076
+    },
+    {
+      "start": 606.31,
+      "end": 612.03,
+      "text": "But if price just slowly creeps back with small candles and no imbalance, it might still work.",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 612.03,
+      "end": 614.97,
+      "text": "But it's not a high quality zone.",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 614.97,
+      "end": 620.43,
+      "text": "So your best setups are always when a clean zone is backed by a clear imbalance.",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 620.43,
+      "end": 624.23,
+      "text": "Once price touches your zone, don't jump in blindly.",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 624.23,
+      "end": 629.99,
+      "text": "Wait for confirmation like a rejection wick, engulfing candle, or strong reversal pattern",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 629.99,
+      "end": 632.03,
+      "text": "on lower time frame.",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.002
+    },
+    {
+      "start": 632.03,
+      "end": 635.27,
+      "text": "That's where your low risk, high reward trade begins.",
+      "avg_logprob": -0.253,
+      "no_speech_prob": 0.002
+    }
+  ]
+}

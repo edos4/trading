@@ -1,0 +1,31 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+Indicators
+
+[2.96s frame 01-0002.96s.jpg]
+88
+IcT Tu
+
+[5.93s frame 02-0005.93s.jpg]
+|
+
+[8.89s frame 03-0008.89s.jpg]
+1
+BUY
+SIGNAL
+
+[11.86s frame 04-0011.86s.jpg]
+1
+
+[14.82s frame 05-0014.82s.jpg]
+FR
+U
+Bry
+
+[17.79s frame 06-0017.79s.jpg]
+lat
+
+[20.75s frame 07-0020.75s.jpg]
+sw wut
+ANT ACCESS

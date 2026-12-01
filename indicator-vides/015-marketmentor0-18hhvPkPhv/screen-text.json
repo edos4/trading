@@ -1,0 +1,601 @@
+{
+  "method": "RapidOCR; sampled frames; confidence >= 0.70",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Save",
+          "confidence": 0.9999
+        },
+        {
+          "text": "|Xau/usd Session",
+          "confidence": 0.9549
+        },
+        {
+          "text": "Algorithm|",
+          "confidence": 0.9825
+        },
+        {
+          "text": "ASIt",
+          "confidence": 0.7481
+        },
+        {
+          "text": "LONDON",
+          "confidence": 0.9998
+        },
+        {
+          "text": "New York",
+          "confidence": 0.9995
+        },
+        {
+          "text": "Consolic",
+          "confidence": 0.9997
+        },
+        {
+          "text": "Reversal",
+          "confidence": 1.0
+        },
+        {
+          "text": "Continuous",
+          "confidence": 1.0
+        },
+        {
+          "text": "Continu",
+          "confidence": 0.9906
+        },
+        {
+          "text": "Continuous",
+          "confidence": 1.0
+        },
+        {
+          "text": "Rev",
+          "confidence": 0.9827
+        }
+      ]
+    },
+    {
+      "seconds": 5.38,
+      "frame": "01-0005.38s.jpg",
+      "lines": [
+        {
+          "text": "Gold trading",
+          "confidence": 0.972
+        },
+        {
+          "text": "Algorithm",
+          "confidence": 0.9992
+        },
+        {
+          "text": "Save",
+          "confidence": 0.9999
+        },
+        {
+          "text": "|Xau/usd Session",
+          "confidence": 0.9839
+        },
+        {
+          "text": "Algorithm|",
+          "confidence": 0.9571
+        },
+        {
+          "text": "ASIAN",
+          "confidence": 0.9999
+        },
+        {
+          "text": "LONDON",
+          "confidence": 0.9997
+        },
+        {
+          "text": "New York",
+          "confidence": 0.9975
+        },
+        {
+          "text": "Consolidate",
+          "confidence": 1.0
+        },
+        {
+          "text": "Reversal",
+          "confidence": 1.0
+        },
+        {
+          "text": "Continuous",
+          "confidence": 1.0
+        },
+        {
+          "text": "Bearish trena",
+          "confidence": 0.9961
+        },
+        {
+          "text": "Continuous",
+          "confidence": 1.0
+        },
+        {
+          "text": "Consolidate",
+          "confidence": 1.0
+        },
+        {
+          "text": "Conti",
+          "confidence": 0.9998
+        },
+        {
+          "text": "W",
+          "confidence": 0.8587
+        },
+        {
+          "text": "Bullish trend",
+          "confidence": 0.9998
+        },
+        {
+          "text": "Continuous",
+          "confidence": 1.0
+        },
+        {
+          "text": "Continuous",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Reversal",
+          "confidence": 1.0
+        },
+        {
+          "text": "Reversal",
+          "confidence": 1.0
+        }
+      ]
+    },
+    {
+      "seconds": 10.76,
+      "frame": "02-0010.76s.jpg",
+      "lines": [
+        {
+          "text": "Save",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Xau/usd Session",
+          "confidence": 0.963
+        },
+        {
+          "text": "Algorithm|",
+          "confidence": 0.9468
+        },
+        {
+          "text": "ASIAN",
+          "confidence": 0.9999
+        },
+        {
+          "text": "LONDON",
+          "confidence": 0.9998
+        },
+        {
+          "text": "New York",
+          "confidence": 0.9996
+        },
+        {
+          "text": "Consolidate",
+          "confidence": 1.0
+        },
+        {
+          "text": "Reversal",
+          "confidence": 1.0
+        },
+        {
+          "text": "Continuous",
+          "confidence": 1.0
+        },
+        {
+          "text": "Bearish trend",
+          "confidence": 0.9979
+        },
+        {
+          "text": "Continuous",
+          "confidence": 1.0
+        },
+        {
+          "text": "Consolidate",
+          "confidence": 1.0
+        },
+        {
+          "text": "Continuous",
+          "confidence": 1.0
+        },
+        {
+          "text": "Bullish trend",
+          "confidence": 0.9954
+        },
+        {
+          "text": "Continuous",
+          "confidence": 1.0
+        }
+      ]
+    },
+    {
+      "seconds": 16.14,
+      "frame": "03-0016.14s.jpg",
+      "lines": [
+        {
+          "text": "Save",
+          "confidence": 0.9999
+        },
+        {
+          "text": "|Xau/usd Session",
+          "confidence": 0.9441
+        },
+        {
+          "text": "Algorithm",
+          "confidence": 0.9486
+        },
+        {
+          "text": "ASIAN",
+          "confidence": 0.9999
+        },
+        {
+          "text": "LONDON",
+          "confidence": 0.9998
+        },
+        {
+          "text": "New York",
+          "confidence": 0.9994
+        },
+        {
+          "text": "Consolidate",
+          "confidence": 1.0
+        },
+        {
+          "text": "Reversal",
+          "confidence": 1.0
+        },
+        {
+          "text": "Continuous",
+          "confidence": 1.0
+        },
+        {
+          "text": "Bearish trend",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Continuous",
+          "confidence": 1.0
+        },
+        {
+          "text": "Consolidate",
+          "confidence": 1.0
+        },
+        {
+          "text": "Continuous",
+          "confidence": 0.9999
+        },
+        {
+          "text": "M",
+          "confidence": 0.8067
+        },
+        {
+          "text": "Bullish trend",
+          "confidence": 0.9978
+        },
+        {
+          "text": "Continuous",
+          "confidence": 1.0
+        },
+        {
+          "text": "Continuous",
+          "confidence": 1.0
+        },
+        {
+          "text": "Reversal",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Reversal",
+          "confidence": 1.0
+        }
+      ]
+    },
+    {
+      "seconds": 21.51,
+      "frame": "04-0021.51s.jpg",
+      "lines": [
+        {
+          "text": "Save",
+          "confidence": 0.9998
+        },
+        {
+          "text": "|Xau/usd Session",
+          "confidence": 0.967
+        },
+        {
+          "text": "Algorithm|",
+          "confidence": 0.9497
+        },
+        {
+          "text": "ASIAN",
+          "confidence": 0.9999
+        },
+        {
+          "text": "LONDON",
+          "confidence": 0.9998
+        },
+        {
+          "text": "New York",
+          "confidence": 0.9993
+        },
+        {
+          "text": "Consolidate",
+          "confidence": 1.0
+        },
+        {
+          "text": "Reversal",
+          "confidence": 1.0
+        },
+        {
+          "text": "Continuous",
+          "confidence": 1.0
+        },
+        {
+          "text": "Bearish trend",
+          "confidence": 0.9992
+        },
+        {
+          "text": "Continuous",
+          "confidence": 1.0
+        },
+        {
+          "text": "Consolidate",
+          "confidence": 1.0
+        },
+        {
+          "text": "Continuous",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Bullish trend",
+          "confidence": 0.9994
+        },
+        {
+          "text": "Continuous",
+          "confidence": 1.0
+        },
+        {
+          "text": "Continuous",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Reversal",
+          "confidence": 1.0
+        },
+        {
+          "text": "Re",
+          "confidence": 0.9112
+        },
+        {
+          "text": "sal",
+          "confidence": 0.9993
+        }
+      ]
+    },
+    {
+      "seconds": 26.89,
+      "frame": "05-0026.89s.jpg",
+      "lines": [
+        {
+          "text": "Save",
+          "confidence": 0.9999
+        },
+        {
+          "text": "|Xau/usd Session",
+          "confidence": 0.971
+        },
+        {
+          "text": "Algorithm",
+          "confidence": 0.9972
+        },
+        {
+          "text": "ASIAN",
+          "confidence": 0.9999
+        },
+        {
+          "text": "LONDON",
+          "confidence": 0.9998
+        },
+        {
+          "text": "New York",
+          "confidence": 0.9965
+        },
+        {
+          "text": "Consolidate",
+          "confidence": 1.0
+        },
+        {
+          "text": "Reversal",
+          "confidence": 1.0
+        },
+        {
+          "text": "Continuous",
+          "confidence": 1.0
+        },
+        {
+          "text": "Bearish trend",
+          "confidence": 0.9977
+        },
+        {
+          "text": "Continuous",
+          "confidence": 1.0
+        },
+        {
+          "text": "Consolidate",
+          "confidence": 1.0
+        },
+        {
+          "text": "Continuous",
+          "confidence": 1.0
+        },
+        {
+          "text": "Bullish trend",
+          "confidence": 0.9994
+        },
+        {
+          "text": "Continuous",
+          "confidence": 1.0
+        },
+        {
+          "text": "Continuous",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Reversal",
+          "confidence": 1.0
+        },
+        {
+          "text": "Reversal",
+          "confidence": 0.9955
+        }
+      ]
+    },
+    {
+      "seconds": 32.27,
+      "frame": "06-0032.27s.jpg",
+      "lines": [
+        {
+          "text": "Follow",
+          "confidence": 0.9956
+        },
+        {
+          "text": "Save",
+          "confidence": 0.9999
+        },
+        {
+          "text": "|Xau/usd Session",
+          "confidence": 0.9608
+        },
+        {
+          "text": "Algorithm|",
+          "confidence": 0.9608
+        },
+        {
+          "text": "ASIAN",
+          "confidence": 0.9999
+        },
+        {
+          "text": "LONDON",
+          "confidence": 0.9998
+        },
+        {
+          "text": "New York",
+          "confidence": 0.9996
+        },
+        {
+          "text": "Consolidate",
+          "confidence": 1.0
+        },
+        {
+          "text": "Reversal",
+          "confidence": 1.0
+        },
+        {
+          "text": "Continuous",
+          "confidence": 1.0
+        },
+        {
+          "text": "Bearish trend",
+          "confidence": 0.9971
+        },
+        {
+          "text": "Continuous",
+          "confidence": 1.0
+        },
+        {
+          "text": "Consolidate",
+          "confidence": 1.0
+        },
+        {
+          "text": "Continuous",
+          "confidence": 1.0
+        },
+        {
+          "text": "Bullish trend",
+          "confidence": 0.9677
+        },
+        {
+          "text": "Continuous",
+          "confidence": 1.0
+        },
+        {
+          "text": "Continuous",
+          "confidence": 0.9999
+        },
+        {
+          "text": "Reversal",
+          "confidence": 0.9998
+        },
+        {
+          "text": "Reversal",
+          "confidence": 1.0
+        }
+      ]
+    },
+    {
+      "seconds": 37.65,
+      "frame": "07-0037.65s.jpg",
+      "lines": [
+        {
+          "text": "market_mentor_0",
+          "confidence": 0.9998
+        },
+        {
+          "text": "Gaurav Singh",
+          "confidence": 0.9996
+        },
+        {
+          "text": "135",
+          "confidence": 1.0
+        },
+        {
+          "text": "133K",
+          "confidence": 1.0
+        },
+        {
+          "text": "2",
+          "confidence": 0.9999
+        },
+        {
+          "text": "posts",
+          "confidence": 1.0
+        },
+        {
+          "text": "followers",
+          "confidence": 1.0
+        },
+        {
+          "text": "following",
+          "confidence": 1.0
+        },
+        {
+          "text": "No Bullshit Guide X",
+          "confidence": 0.9791
+        },
+        {
+          "text": "Stocks |Forex|",
+          "confidence": 0.9535
+        },
+        {
+          "text": "Crypto",
+          "confidence": 0.9999
+        },
+        {
+          "text": "7+ years of real-world market experience",
+          "confidence": 0.9897
+        },
+        {
+          "text": "Engineer by profession | Trader & Investor by passion",
+          "confidence": 0.997
+        },
+        {
+          "text": " eiyyiz.on-app.in/app/oc/856448/eiyyiz?utm_sou...",
+          "confidence": 0.9881
+        }
+      ]
+    }
+  ]
+}

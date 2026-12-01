@@ -1,0 +1,241 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T12:53:03.742065+00:00",
+  "language": "en",
+  "language_probability": 0.9993215799331665,
+  "duration": 86.784,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.6,
+      "text": "This is how you're going to master opening range breakout strategies.",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 3.6,
+      "end": 9.2,
+      "text": "So first of all, at 10am Eastern, mark the high and low price between 9.30 and 10.",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 9.2,
+      "end": 11.12,
+      "text": "That's your clearing or opening range.",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 11.12,
+      "end": 17.36,
+      "text": "Then use yesterday's cash close for pm Eastern to know whether or not price is above the previous",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 17.36,
+      "end": 20.48,
+      "text": "session close or below the previous session close.",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 20.48,
+      "end": 23.84,
+      "text": "If price is above it, only look for bullish setups.",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 23.84,
+      "end": 27.12,
+      "text": "If price is below it, only look for bearish setups.",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.01
+    },
+    {
+      "start": 27.12,
+      "end": 29.28,
+      "text": "Next, check the five minute chart",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 29.28,
+      "end": 31.76,
+      "text": "to see if the market is trending or chopping.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 31.76,
+      "end": 34.96,
+      "text": "Then wait for price to break the opening or clearing range.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 34.96,
+      "end": 36.68,
+      "text": "Now, if it's happening in a trend,",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 36.68,
+      "end": 38.68,
+      "text": "there's a higher probability of follow through.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 38.68,
+      "end": 40.68,
+      "text": "But if it's happening in chop,",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 40.68,
+      "end": 43.4,
+      "text": "there's more likely to be a liquidity sweep.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 43.4,
+      "end": 45.06,
+      "text": "You can wait for the pullback",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 45.06,
+      "end": 46.72,
+      "text": "into some sort of support level.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 46.72,
+      "end": 48.48,
+      "text": "The next thing you can do is look for entries",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 48.48,
+      "end": 50.44,
+      "text": "that match your direction.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 50.44,
+      "end": 54.0,
+      "text": "So if price is still above the previous session close",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 54.0,
+      "end": 57.08,
+      "text": "and we're sweeping the lows, that's a nice match.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 57.08,
+      "end": 59.8,
+      "text": "If prices below the previous session close",
+      "avg_logprob": -0.157,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 59.8,
+      "end": 61.32,
+      "text": "and were sweeping resistance,",
+      "avg_logprob": -0.157,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 61.32,
+      "end": 63.04,
+      "text": "again, that could be a great match.",
+      "avg_logprob": -0.157,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 63.04,
+      "end": 66.04,
+      "text": "So use the opening range boundary, the high to low,",
+      "avg_logprob": -0.157,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 66.04,
+      "end": 68.64,
+      "text": "as your entry and the middle of the zone",
+      "avg_logprob": -0.157,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 68.64,
+      "end": 69.76,
+      "text": "as your first target.",
+      "avg_logprob": -0.157,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 69.76,
+      "end": 72.76,
+      "text": "Now, pre-defining your entry, target, and risk",
+      "avg_logprob": -0.157,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 72.76,
+      "end": 76.16,
+      "text": "can be as simple as looking at the top of the clearing",
+      "avg_logprob": -0.157,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 76.16,
+      "end": 78.64,
+      "text": "range, the middle of the clearing range, and the bottom.",
+      "avg_logprob": -0.157,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 78.64,
+      "end": 81.44,
+      "text": "Having those three levels can help you with your entries,",
+      "avg_logprob": -0.157,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 81.44,
+      "end": 83.4,
+      "text": "your first and your second target.",
+      "avg_logprob": -0.157,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 83.4,
+      "end": 85.12,
+      "text": "Follow for more trading strategies",
+      "avg_logprob": -0.157,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 85.12,
+      "end": 86.68,
+      "text": "and market breakdowns.",
+      "avg_logprob": -0.157,
+      "no_speech_prob": 0.004
+    }
+  ]
+}

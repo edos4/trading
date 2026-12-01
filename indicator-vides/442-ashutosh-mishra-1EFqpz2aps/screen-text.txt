@@ -1,0 +1,65 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+OO
+Indicators ~
+00
+Best indicator for intraday....
+-
+
+[2.42s frame 01-0002.42s.jpg]
+Indicators, Metrics & Str:
+Multi Kel
+Best indicator for intraday.
+O
+My scripts
+S|
+Technicals
+KI
+dH] Financials
+[.] Community Scripts
+Ke
+Invite-only scripts
+
+[4.84s frame 02-0004.84s.jpg]
+strategies
+Best indicator for
+Multi Kernel {ChartPrime]
+
+[7.26s frame 03-0007.26s.jpg]
+Best ind
+day
+:
+FREE
+
+[9.69s frame 04-0009.69s.jpg]
+Best indicator for
+— —
+
+[12.11s frame 05-0012.11s.jpg]
+Best indicator for intraday....
+
+[14.53s frame 06-0014.53s.jpg]
+| Multi Kernel Regression
+| Inputs
+Style
+Visibility
+| Repaint
+Kernel Select
+Gaussian
+Ww
+Bandwidth
+25
+Source
+Best indicator for intraday....
+Deviation 2
+Line Style
+Solid
+Labels
+Normal
+Colors
+
+[16.95s frame 07-0016.95s.jpg]
+Bes
+be
+trad

@@ -1,0 +1,47 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+|
+
+[3.72s frame 01-0003.72s.jpg]
+v1
+
+[7.44s frame 02-0007.44s.jpg]
+3 VALLEY
+2 VALLEY
+1 VALLEY
+t
+|
+|
+|
+|
+pl
+*
+i
+gt
+
+[11.16s frame 03-0011.16s.jpg]
+3 VALLEY
+2
+LEY
+REAK
+ort
+
+[14.89s frame 04-0014.89s.jpg]
+3 VALLEY
+a>
+cy
+i,
+
+[18.61s frame 05-0018.61s.jpg]
+TARGET
+AB=CD
+
+[22.33s frame 06-0022.33s.jpg]
+|
+]
+I
+|
+
+[26.05s frame 07-0026.05s.jpg]
+i

@@ -1,0 +1,24 @@
+{
+  "index": 445,
+  "creator": "Fxflowreels",
+  "url": "https://www.facebook.com/share/r/1cNgTZHQuL/",
+  "group": "9:19 AM (10)",
+  "directory": "445-fxflowreels-1cNgTZHQuL",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:21:00.809321+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 1106746,
+    "sha256": "19d0c77721946cb4884ed6e438c4c62f076761fad93000e0b3476a329ebcbbab",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:21:06.259593+00:00"
+  },
+  "title": "68K views · 521 reactions | Fxflowreels on Reels",
+  "video_id": "2105936984133400",
+  "duration": 15.033,
+  "resolved_url": "https://m.facebook.com/watch/?v=2105936984133400&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.355960+00:00",
+  "review_method": "manual reading of the complete saved caption and machine transcript, with direct inspection of original sampled frames; visually legible settings take precedence over ASR/OCR"
+}

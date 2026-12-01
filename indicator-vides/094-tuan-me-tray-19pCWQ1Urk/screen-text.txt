@@ -1,0 +1,90 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+Indicators, Metrics & Strateg
+LY Favorites
+CRYPTO SCRIPT |
+Advanc
+[J Community Scripts
+Advanc
+(2) Invite-only scripts
+|
+Advanc
+Arnaud
+Aroon
+Auto Fil
+Auto Fil
+
+[1.70s frame 01-0001.70s.jpg]
+,
+Nz
+A lart
+AA Danlaw
+x
+Signal Sniper
+Inputs
+Style
+Visibility
+fa
+SIGNAL
+ATR Period
+ATR Multiplier | 2
+Show Buy/Sell Labels?
+Use Close Price for Extremums?
+ZERO LAG MA
+Length
+50
+Offset
+Source
+close
+(| Enable Safe Mode
+ALERT SETTINGS
+
+[3.40s frame 02-0003.40s.jpg]
+SIGNAL
+ATR Period
+ATR Multiplier
+Show Buy/Sell Labels?
+Use Close Price for Extremums?
+ZERO LAG MA
+Length
+“50
+Offset
+0
+Source
+close
+|
+Enable Safe Mode
+ALERT SETTINGS
+Long Signal
+Long signal y
+Short Signal
+signal
+| >
+BG
+_ Defaults
+J
+Ok
+
+[5.09s frame 03-0005.09s.jpg]
+
+[6.79s frame 04-0006.79s.jpg]
+SHORT SIGNAL
+
+[8.49s frame 05-0008.49s.jpg]
+|
+42
+12
+
+[10.19s frame 06-0010.19s.jpg]
+i
+
+[11.88s frame 07-0011.88s.jpg]
+tt
+7,
+Long
+|
+aw
+|
+42
+90979?

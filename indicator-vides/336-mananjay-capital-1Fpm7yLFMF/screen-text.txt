@@ -1,0 +1,308 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+| BULLISH ENTRY STRATEGIES |
+New High -------------
+structure retest
+New High
+BOS
+il
+Breaks previous high (BOS)
+0.618
+Pullback to 0.618 level
+ih,
+and
+Buy Here
+New High
+New High
+(2) FIBONACCI RETREAT
+Uses Fibonacci levels
+0.5
+Prefer 0.5 / 0.618 zone
+0.618
+Buy Here
+Rejection and up move
+New High
+New High
+DEMAND RETEST
+Bos
+Strong down move
+Hits demand zone
+and bullish move
+New High
+New High
+BREAK BLOCK RETEST
+BOs
+support block
+Retests the broken level
+itt
+v Continues upward
+Buy Here
+
+[0.70s frame 01-0000.70s.jpg]
+| BULLISH ENTRY STRATEGIES |
+New High -------------
+structure retest
+New High
+BOS
+il
+Breaks previous high (BOS)
+0.618
+Pullback to 0.618 level
+ih,
+and
+Buy Here
+New High
+New High
+(2) FIBONACCI RETREAT
+Uses Fibonacci levels
+0.5
+Prefer 0.5 / 0.618 zone
+0.618
+Buy Here
+Rejection and up move
+New High
+New High
+DEMAND RETEST
+Bos
+Strong down move
+Hits demand zone
+and bullish move
+New High
+New High
+BREAK BLOCK RETEST
+BOs
+support block
+Retests the broken level
+itt
+v Continues upward
+Buy Here
+
+[1.40s frame 02-0001.40s.jpg]
+| BULLISH ENTRY STRATEGIES |
+New High -------------
+structure retest
+New High
+BOS
+MM
+Breaks previous high (BOS)
+0.618
+Pullback to 0.618 level
+|
+Rejection and
+Buy Here
+it il
+New High
+(2) FIBONACCI RETREAT
+New High
+Uses Fibonacci levels
+0.5
+i
+0.618
+Prefer 0.5 / 0.618 zone
+Buy Here
+Rejection and up move
+New High
+New High
+DEMAND RETEST
+BOs
+Strong down move
+Hits demand zone
+Rejection and bullish move
+New High
+New High
+BOS
+BREAK BLOCK RETEST
+Breaks support block
+i
+the broken level
+Continues upward
+Buy Here
+
+[2.09s frame 03-0002.09s.jpg]
+| BULLISH ENTRY STRATEGIES |
+New High -------------
+structure retest
+New High
+BOS
+I"
+Breaks previous high (BOS)
+0.618
+Pullback to 0.618 level
+and
+Buy Here
+i
+New High
+(2) FIBONACCI RETREAT
+New High
+Uses Fibonacci levels
+0.5
+0.618
+Prefer 0.5 / 0.618 zone
+Buy Here
+Rejection and up move
+em
+New High
+New High
+DEMAND RETEST
+BOS
+Strong down move
+Hits demand zone
+and bullish move
+New High
+New High
+BOS
+BREAK BLOCK RETEST
+Breaks support block
+the broken level
+Continues upward
+Buy Here
+
+[2.79s frame 04-0002.79s.jpg]
+| BULLISH ENTRY STRATEGIES |
+New High -------------
+structure retest
+New High
+BOS
+I"
+Breaks previous high (BOS)
+0.618
+Pullback to 0.618 level
+and
+Buy Here
+i
+New High
+(2) FIBONACCI RETREAT
+New High
+Uses Fibonacci levels
+0.5
+0.618
+Prefer 0.5 / 0.618 zone
+Buy Here
+Rejection and up move
+em
+New High
+New High
+DEMAND RETEST
+BOS
+Strong down move
+Hits demand zone
+and bullish move
+New High
+New High
+BOS
+BREAK BLOCK RETEST
+Breaks support block
+the broken level
+Continues upward
+Buy Here
+
+[3.49s frame 05-0003.49s.jpg]
+| BULLISH ENTRY STRATEGIES |
+New High -------------,
+@ structure retest
+New High
+BOS
+Breaks previous high (BOS)
+0.618
+Pullback to 0.618 level
+Rejection and contiuation
+Buy Here
+il
+New High
+New High
+(2) FIBONACCI RETREAT
+Uses Fibonacci levels
+0.5
+Prefer 0.5 / 0.618 zone
+0.618
+Buy Here
+om
+Rejection and up move
+New High
+New High
+DEMAND RETEST
+BOs
+Strong down move
+Hits demand zone
+Rejection and bullish move
+New High
+©) retest
+BOS
+Breaks support block
+i "
+the broken level
+Continues upward
+Buy Here
+
+[4.19s frame 06-0004.19s.jpg]
+| BULLISH ENTRY STRATEGIES
+New High
+structure RETEST |
+BOS
+Breaks previous high (BOS)
+0.618
+Pullback to 0.618 level
+Rejection and
+Buy Here
+it il
+New High
+RETREAT |
+Uses Fibonacci levels
+0.5
+0.618
+Prefer 0.5 / 0.618 zone
+Buy Here
+Rejection and up move
+om
+New High
+New High
+DEMAND RETEST
+BOs
+Zee
+Strong down move
+Hits demand zone
+and bullish move
+New High
+BOS
+BREAK BLOCK RETEST |
+Breaks support block
+the broken level
+Continues upward
+Buy Here
+
+[4.88s frame 07-0004.88s.jpg]
+| BULLISH ENTRY STRATEGIES |
+New High
+structure RETEST |
+BOS
+Breaks previous high (BOS)
+0.618
+Pullback to 0.618 level
+Rejection and
+Buy Here
+it il
+New High
+RETREAT |
+Uses Fibonacci levels
+0.5
+0.618
+Prefer 0.5 / 0.618 zone
+Buy Here
+Rejection and up move
+om
+New High
+New High
+DEMAND RETEST
+BOs
+Zee
+Strong down move
+Hits demand zone
+and bullish move
+New High
+BOS
+BREAK BLOCK RETEST |
+Breaks support block
+the broken level
+Continues upward
+Buy Here

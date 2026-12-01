@@ -1,0 +1,66 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:24:13.189005+00:00",
+  "language": "en",
+  "language_probability": 0.999248206615448,
+  "duration": 27.3995625,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.96,
+      "text": "This simple but very effective trading strategy makes over 500% profit.",
+      "avg_logprob": -0.166,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 4.96,
+      "end": 8.48,
+      "text": "First you have to go to Trading View and add two indicators.",
+      "avg_logprob": -0.166,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 8.48,
+      "end": 10.64,
+      "text": "The first is Follow Line Indicator.",
+      "avg_logprob": -0.166,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 10.64,
+      "end": 14.56,
+      "text": "Then add the Angle Attack Follow Line and the setup will be ready for using.",
+      "avg_logprob": -0.166,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 14.56,
+      "end": 16.88,
+      "text": "You should look for candles under the red line.",
+      "avg_logprob": -0.166,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 16.88,
+      "end": 21.12,
+      "text": "When that happens the indicator gives an add signal right after the sell signal.",
+      "avg_logprob": -0.166,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 21.12,
+      "end": 25.36,
+      "text": "This is the perfect opportunity to place a stop-loss on the recent swing high",
+      "avg_logprob": -0.166,
+      "no_speech_prob": 0.003
+    },
+    {
+      "start": 25.36,
+      "end": 26.8,
+      "text": "and aim for take profits.",
+      "avg_logprob": -0.166,
+      "no_speech_prob": 0.003
+    }
+  ]
+}

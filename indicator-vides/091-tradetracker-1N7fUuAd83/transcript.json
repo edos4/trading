@@ -1,0 +1,129 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:05:37.219553+00:00",
+  "language": "en",
+  "language_probability": 0.9522416591644287,
+  "duration": 62.5791875,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.96,
+      "text": "This volume profile distribution shows where the market actually cares about price, the",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 3.96,
+      "end": 6.88,
+      "text": "zones where big institutions are defending their positions.",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 6.88,
+      "end": 11.36,
+      "text": "Now these thick areas are high volume nodes where major positions were built and the point",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 11.36,
+      "end": 15.72,
+      "text": "of control marks the single price with the most amount of volume, which is considered",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 15.72,
+      "end": 17.2,
+      "text": "as the market's fair value.",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 17.2,
+      "end": 20.8,
+      "text": "The highest 70% of traded volume forms the value area, with the value area high",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 20.8,
+      "end": 24.24,
+      "text": "acting as resistance and the value area low acting as support.",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 24.24,
+      "end": 27.76,
+      "text": "The thin spots are called the low volume nodes where price was rejected and price",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.004
+    },
+    {
+      "start": 27.76,
+      "end": 31.92,
+      "text": "usually moves fast when it passes through them and traders watch them for breakout zones. Notice",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 31.92,
+      "end": 36.64,
+      "text": "how when price tapped a high volume node and it instantly launched because responsive sellers",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 36.64,
+      "end": 41.28,
+      "text": "were defending their positions. But not every high volume node or a low volume node reacts the same,",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 41.28,
+      "end": 45.52,
+      "text": "which is exactly why I paired it with the footprint chart to see if aggressive buyers or sellers",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 45.52,
+      "end": 49.68,
+      "text": "are actually hitting the market at that level. When you see buy aggression at resistance but",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 49.68,
+      "end": 54.72,
+      "text": "price refuses to break, this is an absorption, a high probability entry signal. Volume profile",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.053
+    },
+    {
+      "start": 54.72,
+      "end": 57.84,
+      "text": "reveals where the major positions are stacked while footprint confirms the",
+      "avg_logprob": -0.254,
+      "no_speech_prob": 0.061
+    },
+    {
+      "start": 57.84,
+      "end": 60.8,
+      "text": "real-time order flow driving the next move. Make sure to follow for more",
+      "avg_logprob": -0.254,
+      "no_speech_prob": 0.061
+    },
+    {
+      "start": 60.8,
+      "end": 64.24,
+      "text": "volume profile and footprint saps.",
+      "avg_logprob": -0.254,
+      "no_speech_prob": 0.061
+    }
+  ]
+}

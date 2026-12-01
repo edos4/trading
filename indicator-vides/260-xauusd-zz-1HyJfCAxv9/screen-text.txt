@@ -1,0 +1,55 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+
+[2.02s frame 01-0002.02s.jpg]
+|
+| |
+|
+|
+|
+| i
+
+[4.04s frame 02-0004.04s.jpg]
+| | |
+|
+|
+|
+| | |
+
+[6.06s frame 03-0006.06s.jpg]
+|
+|
+|
+| |
+
+[8.09s frame 04-0008.09s.jpg]
+\
+|
+|
+i
+
+[10.11s frame 05-0010.11s.jpg]
+|
+| |
+i
+|
+|
+|
+|
+Target
+
+[12.13s frame 06-0012.13s.jpg]
+|
+|
+| |
+|
+|
+|
+
+[14.15s frame 07-0014.15s.jpg]
+|
+|
+| |
+|
+|

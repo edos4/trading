@@ -1,0 +1,24 @@
+{
+  "index": 178,
+  "creator": "Ahmed On Chart",
+  "url": "https://www.facebook.com/share/v/1E4qjhqG76/",
+  "group": "8:51 AM (14)",
+  "directory": "178-ahmed-on-chart-1E4qjhqG76",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:10:48.887820+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 12777048,
+    "sha256": "847b5f0d569d1c9cd473a10bd91f79f3660b9ae451f1fe29c2af311b7fcc4403",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:10:55.802030+00:00"
+  },
+  "title": "102K views · 1K reactions | Comment \"Orderflow\" to get my free orderflow & Volume profile course 🚀 Ranking Most Trading Tools & Trading Strategies that people use everyday! Follow @ahmedonchart for more Trading Education 🔥 | Ahmed On Chart",
+  "video_id": "1114031431315245",
+  "duration": 98.218,
+  "resolved_url": "https://m.facebook.com/watch/?v=1114031431315245&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.284342+00:00",
+  "review_method": "manual synthesis of the complete machine transcript and saved source material"
+}

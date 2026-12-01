@@ -1,0 +1,103 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+Stop: 3.46 (0.27%) 346, Amount: 750
+{_)
+Closed
+39.48, Qty
+72.254
+Risk/Reward Ratio
+11
+41
+Target
+39.48 (3.09%) 3948, Amount
+3852.6
+TRADING
+TROLINE HERE
+
+[3.85s frame 01-0003.85s.jpg]
+top: 3.46 (0.27%) 346, Amount: 750
+| |
+TRADING
+er
+TROLINE HERE
+STRATEGY,
+
+[7.70s frame 02-0007.70s.jpg]
+tors, Metrics & Strategies
+mized Trend Tracker
+orites
+COMMUNITY SCRIPTS
+W Optimized Trend
+scripts
+Optimized Trend Tracker Bands
+hnicals
+Optimized Trend Tracker STRATEG!
+ancials
+Optimized Trend Tracker Oscillator
+Optimized Trend Tracker -
+nmunity Scripts
+Twin Optimized Trend Tracker Stra
+Stochastic Optimized Trend Tracke
+HIGH and LOW Optimized Trend Tr
+Stochastic OTT
+INDICATOR
+Trading Panel
+
+[11.55s frame 03-0011.55s.jpg]
+OTT
+Inputs
+Style
+Visibility
+Source
+close
+Vv
+OTT Period
+OTT Percent
+1.4
+Show Support Line?
+Show Support Line Crossing Signals?
+Show Price/OTT Crossing Signals?
+Show OTT Color Changes?
+Show OTT Color Change Signals?
+Highlighter On/Off ?
+TRADING
+Average Type
+VAR
+PERIOD
+Defaults
+
+[15.40s frame 04-0015.40s.jpg]
+OTT
+Inputs
+Style
+Visibility
+—
+Source
+close
+OTT Period
+OTT Percent
+1.4
+Show Support Line?
+Show Support Line Crossing Signals?
+Show Price/OTT Crossing Signals?
+Show OTT Color Changes?
+Show OTT Color Change Signals?
+Highlighter On/Off ?
+TRADING
+Average Type
+WWMA
+INE
+Defaults
+
+[19.25s frame 05-0019.25s.jpg]
+TRADING
+TROLINE HERE
+
+[23.10s frame 06-0023.10s.jpg]
+TRADING
+TROLINE HERE
+
+[26.95s frame 07-0026.95s.jpg]
+TRADING
+TROLINE HERE

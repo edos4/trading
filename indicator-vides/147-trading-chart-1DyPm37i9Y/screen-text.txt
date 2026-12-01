@@ -1,0 +1,97 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+Bu-MB
+
+[3.37s frame 01-0003.37s.jpg]
+Tradi
+TradingView
+Trading 212
+traductor
+trading
+traderie
+trad
+traduction
+traditional bulgarian food
+trade in
+
+[6.75s frame 02-0006.75s.jpg]
+Indicators, Metrics & Strate
+Q Market Si
+Favorites
+FAVORITES
+je)
+Personal
+Market Structur
+COMMUNITY
+Technicals
+Market Structur
+dH] Financials
+Market Structur
+A
+Community
+Market sessions
+Market Structur
+Market Session:
+Market Structur
+Market Structur
+MARKET
+Market Sentime
+Market Structur
+Market Structur
+Market Structur
+
+[10.12s frame 03-0010.12s.jpg]
+Inputs
+Style
+Visibility
+TRADING
+SETTINGS
+ZigZag Length
+Show Zigzag
+Fib Factor for breakout
+0.33
+Vv
+Vv
+Text Size
+tiny
+Delete Old/Broken Boxes
+BU-OB DISPLAY SETTINGS
+Color
+Border Color Text Color [|
+BE-OB DISPLAY SETTINGS THE
+Color
+Border Color Text Color B
+BU-BB & BU-MB DISPLAY SETTING
+
+[13.50s frame 04-0013.50s.jpg]
+Inputs
+Style
+Visibility
+SETTINGS
+ZigZag Length
+Show Zigzag
+0.273
+Text Size
+tiny
+Vv
+Delete Old/Broken Boxes
+BU-OB DISPLAY SETTINGS
+Color
+Border Color a Text Color [|
+BE-OB DISPLAY SETTINGS 273
+Color
+Border Color Text Color B
+BU-BB & BU-MB DISPLAY SETTINGS
+
+[16.87s frame 05-0016.87s.jpg]
+@
+|
+Is
+
+[20.24s frame 06-0020.24s.jpg]
+SIGNAL
+
+[23.62s frame 07-0023.62s.jpg]
+a
+SELLISHORT

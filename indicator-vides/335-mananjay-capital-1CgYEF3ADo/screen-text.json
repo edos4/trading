@@ -1,0 +1,113 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Bullish Chart Patterns",
+          "confidence": 0.9603
+        },
+        {
+          "text": "ii",
+          "confidence": 0.8254
+        },
+        {
+          "text": "i 7",
+          "confidence": 0.5836
+        }
+      ]
+    },
+    {
+      "seconds": 0.7,
+      "frame": "01-0000.70s.jpg",
+      "lines": [
+        {
+          "text": "Bullish Chart Patterns",
+          "confidence": 0.9603
+        },
+        {
+          "text": "ii",
+          "confidence": 0.8254
+        },
+        {
+          "text": "i 7",
+          "confidence": 0.5836
+        }
+      ]
+    },
+    {
+      "seconds": 1.4,
+      "frame": "02-0001.40s.jpg",
+      "lines": [
+        {
+          "text": "Bullish Chart Patterns",
+          "confidence": 0.9635
+        },
+        {
+          "text": "ii",
+          "confidence": 0.8118
+        },
+        {
+          "text": "7",
+          "confidence": 0.8276
+        },
+        {
+          "text": "|",
+          "confidence": 0.9434
+        }
+      ]
+    },
+    {
+      "seconds": 2.09,
+      "frame": "03-0002.09s.jpg",
+      "lines": [
+        {
+          "text": "Bullish Chart Patterns",
+          "confidence": 0.9645
+        }
+      ]
+    },
+    {
+      "seconds": 2.79,
+      "frame": "04-0002.79s.jpg",
+      "lines": [
+        {
+          "text": "Bullish Chart Patterns",
+          "confidence": 0.9645
+        }
+      ]
+    },
+    {
+      "seconds": 3.49,
+      "frame": "05-0003.49s.jpg",
+      "lines": [
+        {
+          "text": "ullish Chart Patterns",
+          "confidence": 0.9484
+        }
+      ]
+    },
+    {
+      "seconds": 4.19,
+      "frame": "06-0004.19s.jpg",
+      "lines": [
+        {
+          "text": "ullish Chart Patterns",
+          "confidence": 0.9472
+        }
+      ]
+    },
+    {
+      "seconds": 4.88,
+      "frame": "07-0004.88s.jpg",
+      "lines": [
+        {
+          "text": "ullish Chart Patterns",
+          "confidence": 0.947
+        }
+      ]
+    }
+  ]
+}

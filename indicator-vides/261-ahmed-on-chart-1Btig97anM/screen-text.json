@@ -1,0 +1,228 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "N",
+          "confidence": 0.7409
+        },
+        {
+          "text": "UME",
+          "confidence": 0.5938
+        },
+        {
+          "text": "one",
+          "confidence": 0.9655
+        },
+        {
+          "text": "if",
+          "confidence": 0.5926
+        }
+      ]
+    },
+    {
+      "seconds": 1.93,
+      "frame": "01-0001.93s.jpg",
+      "lines": [
+        {
+          "text": "0 H84,381.30 L83,256.00 C83,831.62 +461.62 (+0.55%)",
+          "confidence": 0.9111
+        },
+        {
+          "text": ">»",
+          "confidence": 0.6986
+        },
+        {
+          "text": "u",
+          "confidence": 0.6345
+        }
+      ]
+    },
+    {
+      "seconds": 3.85,
+      "frame": "02-0003.85s.jpg",
+      "lines": [
+        {
+          "text": "—",
+          "confidence": 0.622
+        },
+        {
+          "text": "|",
+          "confidence": 0.7577
+        },
+        {
+          "text": "83,831.62",
+          "confidence": 0.6213
+        },
+        {
+          "text": "%",
+          "confidence": 0.8295
+        },
+        {
+          "text": "Number three",
+          "confidence": 0.9628
+        }
+      ]
+    },
+    {
+      "seconds": 5.78,
+      "frame": "03-0005.78s.jpg",
+      "lines": [
+        {
+          "text": "we",
+          "confidence": 0.5656
+        },
+        {
+          "text": "* bit",
+          "confidence": 0.5802
+        },
+        {
+          "text": "83,831.61",
+          "confidence": 0.9667
+        },
+        {
+          "text": "831.62",
+          "confidence": 0.9652
+        },
+        {
+          "text": "SELL",
+          "confidence": 0.9652
+        },
+        {
+          "text": "0.01",
+          "confidence": 0.9426
+        },
+        {
+          "text": "83,",
+          "confidence": 0.9655
+        },
+        {
+          "text": "BUY",
+          "confidence": 0.965
+        },
+        {
+          "text": "FORECASTING",
+          "confidence": 0.9657
+        },
+        {
+          "text": "<",
+          "confidence": 0.6548
+        },
+        {
+          "text": "—- Long position",
+          "confidence": 0.8457
+        },
+        {
+          "text": "~s_ Short position",
+          "confidence": 0.8331
+        },
+        {
+          "text": "Position forecast",
+          "confidence": 0.9592
+        },
+        {
+          "text": "Bars pattern",
+          "confidence": 0.9672
+        },
+        {
+          "text": "Ghost feed",
+          "confidence": 0.9681
+        },
+        {
+          "text": "Sector",
+          "confidence": 0.9681
+        },
+        {
+          "text": "VOLUME-BASED",
+          "confidence": 0.9166
+        },
+        {
+          "text": "5",
+          "confidence": 0.6865
+        },
+        {
+          "text": "Fixed range volume profile",
+          "confidence": 0.9677
+        },
+        {
+          "text": ">",
+          "confidence": 0.8412
+        },
+        {
+          "text": "Anchored volume profile",
+          "confidence": 0.9641
+        },
+        {
+          "text": "MEASURERS",
+          "confidence": 0.9225
+        },
+        {
+          "text": "and put it from",
+          "confidence": 0.9615
+        },
+        {
+          "text": "Price range",
+          "confidence": 0.9671
+        },
+        {
+          "text": "Hi Date range",
+          "confidence": 0.8792
+        },
+        {
+          "text": "Date and price range",
+          "confidence": 0.9674
+        },
+        {
+          "text": "g Y",
+          "confidence": 0.8079
+        }
+      ]
+    },
+    {
+      "seconds": 7.7,
+      "frame": "04-0007.70s.jpg",
+      "lines": [
+        {
+          "text": "of the trend",
+          "confidence": 0.9541
+        },
+        {
+          "text": "hy",
+          "confidence": 0.5528
+        }
+      ]
+    },
+    {
+      "seconds": 9.63,
+      "frame": "05-0009.63s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 11.56,
+      "frame": "06-0011.56s.jpg",
+      "lines": [
+        {
+          "text": "I",
+          "confidence": 0.5538
+        },
+        {
+          "text": "And number six",
+          "confidence": 0.9502
+        }
+      ]
+    },
+    {
+      "seconds": 13.48,
+      "frame": "07-0013.48s.jpg",
+      "lines": [
+        {
+          "text": "A",
+          "confidence": 0.6251
+        }
+      ]
+    }
+  ]
+}

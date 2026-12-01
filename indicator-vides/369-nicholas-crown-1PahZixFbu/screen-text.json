@@ -1,0 +1,865 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Why did no one",
+          "confidence": 0.9617
+        },
+        {
+          "text": "| tell me this",
+          "confidence": 0.9059
+        },
+        {
+          "text": "|",
+          "confidence": 0.7315
+        },
+        {
+          "text": "0 |",
+          "confidence": 0.8092
+        },
+        {
+          "text": "[",
+          "confidence": 0.874
+        },
+        {
+          "text": "wish I knew this when I just",
+          "confidence": 0.9406
+        },
+        {
+          "text": "‘started trading",
+          "confidence": 0.9044
+        }
+      ]
+    },
+    {
+      "seconds": 5.18,
+      "frame": "01-0005.18s.jpg",
+      "lines": [
+        {
+          "text": "Why did no one",
+          "confidence": 0.9603
+        },
+        {
+          "text": "tell me this",
+          "confidence": 0.9629
+        },
+        {
+          "text": "and it's positioning data",
+          "confidence": 0.956
+        }
+      ]
+    },
+    {
+      "seconds": 10.36,
+      "frame": "02-0010.36s.jpg",
+      "lines": [
+        {
+          "text": "es |",
+          "confidence": 0.9215
+        },
+        {
+          "text": "s three sources of",
+          "confidence": 0.948
+        },
+        {
+          "text": "ositioning data",
+          "confidence": 0.9452
+        }
+      ]
+    },
+    {
+      "seconds": 15.54,
+      "frame": "03-0015.54s.jpg",
+      "lines": [
+        {
+          "text": "nd if you master these three,",
+          "confidence": 0.9617
+        }
+      ]
+    },
+    {
+      "seconds": 20.72,
+      "frame": "04-0020.72s.jpg",
+      "lines": [
+        {
+          "text": "To",
+          "confidence": 0.6572
+        },
+        {
+          "text": "US!",
+          "confidence": 0.8708
+        },
+        {
+          "text": "PATA",
+          "confidence": 0.5645
+        },
+        {
+          "text": "«",
+          "confidence": 0.7127
+        },
+        {
+          "text": "The first is the",
+          "confidence": 0.9604
+        },
+        {
+          "text": "1) CFTC COT)",
+          "confidence": 0.8164
+        }
+      ]
+    },
+    {
+      "seconds": 25.9,
+      "frame": "05-0025.90s.jpg",
+      "lines": [
+        {
+          "text": "VW",
+          "confidence": 0.9057
+        },
+        {
+          "text": "(",
+          "confidence": 0.8322
+        },
+        {
+          "text": "Use",
+          "confidence": 0.8843
+        },
+        {
+          "text": "PATA",
+          "confidence": 0.6181
+        },
+        {
+          "text": "iday at 3:30",
+          "confidence": 0.9477
+        }
+      ]
+    },
+    {
+      "seconds": 31.08,
+      "frame": "06-0031.08s.jpg",
+      "lines": [
+        {
+          "text": "¢",
+          "confidence": 0.7801
+        },
+        {
+          "text": "Vw 7",
+          "confidence": 0.8627
+        },
+        {
+          "text": "|",
+          "confidence": 0.5642
+        },
+        {
+          "text": ">)",
+          "confidence": 0.6462
+        },
+        {
+          "text": "(",
+          "confidence": 0.9004
+        },
+        {
+          "text": "PAT",
+          "confidence": 0.7073
+        },
+        {
+          "text": "| ( U \\",
+          "confidence": 0.8645
+        }
+      ]
+    },
+    {
+      "seconds": 36.26,
+      "frame": "07-0036.26s.jpg",
+      "lines": [
+        {
+          "text": "(",
+          "confidence": 0.898
+        },
+        {
+          "text": "\\ SE",
+          "confidence": 0.6534
+        },
+        {
+          "text": "|",
+          "confidence": 0.8262
+        },
+        {
+          "text": "agricultural commodities",
+          "confidence": 0.9642
+        },
+        {
+          "text": "a",
+          "confidence": 0.5517
+        },
+        {
+          "text": ">",
+          "confidence": 0.7294
+        }
+      ]
+    },
+    {
+      "seconds": 41.44,
+      "frame": "08-0041.44s.jpg",
+      "lines": [
+        {
+          "text": "W",
+          "confidence": 0.9016
+        },
+        {
+          "text": "(",
+          "confidence": 0.8861
+        },
+        {
+          "text": "4 >",
+          "confidence": 0.8275
+        },
+        {
+          "text": "e E-mini S&P futures",
+          "confidence": 0.953
+        },
+        {
+          "text": "4 ‘",
+          "confidence": 0.6712
+        }
+      ]
+    },
+    {
+      "seconds": 46.62,
+      "frame": "09-0046.62s.jpg",
+      "lines": [
+        {
+          "text": "VW",
+          "confidence": 0.8393
+        },
+        {
+          "text": "f",
+          "confidence": 0.71
+        },
+        {
+          "text": "when a position is getting",
+          "confidence": 0.9552
+        },
+        {
+          "text": "crowded",
+          "confidence": 0.9623
+        }
+      ]
+    },
+    {
+      "seconds": 51.8,
+      "frame": "10-0051.80s.jpg",
+      "lines": [
+        {
+          "text": "Mow",
+          "confidence": 0.9115
+        },
+        {
+          "text": "VATA",
+          "confidence": 0.7967
+        }
+      ]
+    },
+    {
+      "seconds": 56.98,
+      "frame": "11-0056.98s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.7597
+        },
+        {
+          "text": "VW",
+          "confidence": 0.9054
+        },
+        {
+          "text": "Use",
+          "confidence": 0.9391
+        },
+        {
+          "text": "CU \\",
+          "confidence": 0.6945
+        },
+        {
+          "text": "tracks every",
+          "confidence": 0.9537
+        },
+        {
+          "text": "book",
+          "confidence": 0.9647
+        },
+        {
+          "text": "ME",
+          "confidence": 0.6261
+        }
+      ]
+    },
+    {
+      "seconds": 62.16,
+      "frame": "12-0062.16s.jpg",
+      "lines": [
+        {
+          "text": "(",
+          "confidence": 0.9083
+        },
+        {
+          "text": "|",
+          "confidence": 0.7795
+        },
+        {
+          "text": "a?",
+          "confidence": 0.634
+        },
+        {
+          "text": "\\",
+          "confidence": 0.869
+        },
+        {
+          "text": "%",
+          "confidence": 0.7009
+        },
+        {
+          "text": "net exposure, and even sector",
+          "confidence": 0.9656
+        },
+        {
+          "text": "tilts.",
+          "confidence": 0.9688
+        },
+        {
+          "text": "\\",
+          "confidence": 0.928
+        }
+      ]
+    },
+    {
+      "seconds": 67.34,
+      "frame": "13-0067.34s.jpg",
+      "lines": [
+        {
+          "text": "Mow",
+          "confidence": 0.9008
+        },
+        {
+          "text": "they fund",
+          "confidence": 0.9674
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6855
+        }
+      ]
+    },
+    {
+      "seconds": 72.52,
+      "frame": "14-0072.52s.jpg",
+      "lines": [
+        {
+          "text": "W",
+          "confidence": 0.8859
+        },
+        {
+          "text": "(",
+          "confidence": 0.8643
+        },
+        {
+          "text": "US]",
+          "confidence": 0.7293
+        },
+        {
+          "text": "\\",
+          "confidence": 0.816
+        },
+        {
+          "text": "—",
+          "confidence": 0.8416
+        },
+        {
+          "text": "institutional",
+          "confidence": 0.9649
+        },
+        {
+          "text": "nts",
+          "confidence": 0.9647
+        }
+      ]
+    },
+    {
+      "seconds": 77.7,
+      "frame": "15-0077.70s.jpg",
+      "lines": [
+        {
+          "text": "A]",
+          "confidence": 0.6467
+        },
+        {
+          "text": "| q",
+          "confidence": 0.7282
+        },
+        {
+          "text": "7D",
+          "confidence": 0.7578
+        },
+        {
+          "text": "data in your hands,",
+          "confidence": 0.9599
+        },
+        {
+          "text": "6)",
+          "confidence": 0.6219
+        }
+      ]
+    },
+    {
+      "seconds": 82.88,
+      "frame": "16-0082.88s.jpg",
+      "lines": [
+        {
+          "text": "Via",
+          "confidence": 0.6342
+        },
+        {
+          "text": "Use",
+          "confidence": 0.9469
+        },
+        {
+          "text": ">,",
+          "confidence": 0.7595
+        },
+        {
+          "text": "CU |",
+          "confidence": 0.6783
+        },
+        {
+          "text": "7D",
+          "confidence": 0.7352
+        },
+        {
+          "text": "J",
+          "confidence": 0.6663
+        },
+        {
+          "text": "mber three is dealer",
+          "confidence": 0.932
+        },
+        {
+          "text": "gamma.",
+          "confidence": 0.9574
+        },
+        {
+          "text": "3) Dealer gamma",
+          "confidence": 0.9548
+        }
+      ]
+    },
+    {
+      "seconds": 88.06,
+      "frame": "17-0088.06s.jpg",
+      "lines": [
+        {
+          "text": "i Vw 7",
+          "confidence": 0.7365
+        },
+        {
+          "text": "|",
+          "confidence": 0.913
+        },
+        {
+          "text": "dealers have the other",
+          "confidence": 0.9652
+        },
+        {
+          "text": "4",
+          "confidence": 0.8416
+        }
+      ]
+    },
+    {
+      "seconds": 93.24,
+      "frame": "18-0093.24s.jpg",
+      "lines": [
+        {
+          "text": "a",
+          "confidence": 0.6068
+        },
+        {
+          "text": "So when dealers are short",
+          "confidence": 0.9576
+        },
+        {
+          "text": "gamma,",
+          "confidence": 0.9499
+        }
+      ]
+    },
+    {
+      "seconds": 98.42,
+      "frame": "19-0098.42s.jpg",
+      "lines": [
+        {
+          "text": "A],",
+          "confidence": 0.682
+        },
+        {
+          "text": "Vl",
+          "confidence": 0.8081
+        },
+        {
+          "text": "p",
+          "confidence": 0.849
+        },
+        {
+          "text": "=",
+          "confidence": 0.5566
+        },
+        {
+          "text": "Cys!",
+          "confidence": 0.5929
+        },
+        {
+          "text": "as dealers often join a rally",
+          "confidence": 0.9045
+        },
+        {
+          "text": "ail",
+          "confidence": 0.5966
+        }
+      ]
+    },
+    {
+      "seconds": 103.6,
+      "frame": "20-0103.60s.jpg",
+      "lines": [
+        {
+          "text": "Uh",
+          "confidence": 0.625
+        },
+        {
+          "text": "¢",
+          "confidence": 0.8623
+        },
+        {
+          "text": "|",
+          "confidence": 0.582
+        },
+        {
+          "text": "\\",
+          "confidence": 0.8733
+        },
+        {
+          "text": "7 2D",
+          "confidence": 0.7238
+        },
+        {
+          "text": "olan",
+          "confidence": 0.5944
+        },
+        {
+          "text": "ers are long",
+          "confidence": 0.9149
+        }
+      ]
+    },
+    {
+      "seconds": 108.78,
+      "frame": "21-0108.78s.jpg",
+      "lines": [
+        {
+          "text": "VW",
+          "confidence": 0.8492
+        },
+        {
+          "text": "(",
+          "confidence": 0.8162
+        },
+        {
+          "text": "| Cc",
+          "confidence": 0.7111
+        },
+        {
+          "text": "US",
+          "confidence": 0.8761
+        },
+        {
+          "text": "l4",
+          "confidence": 0.6782
+        },
+        {
+          "text": "\\",
+          "confidence": 0.9212
+        },
+        {
+          "text": "=",
+          "confidence": 0.8007
+        },
+        {
+          "text": "by dips and sell",
+          "confidence": 0.927
+        },
+        {
+          "text": "rallies.",
+          "confidence": 0.9688
+        }
+      ]
+    },
+    {
+      "seconds": 113.96,
+      "frame": "22-0113.96s.jpg",
+      "lines": [
+        {
+          "text": "(",
+          "confidence": 0.6068
+        },
+        {
+          "text": "Use",
+          "confidence": 0.9407
+        },
+        {
+          "text": "(",
+          "confidence": 0.9277
+        },
+        {
+          "text": "VATE",
+          "confidence": 0.7104
+        },
+        {
+          "text": "( U \\",
+          "confidence": 0.7956
+        },
+        {
+          "text": "( 4",
+          "confidence": 0.756
+        },
+        {
+          "text": "%",
+          "confidence": 0.8733
+        },
+        {
+          "text": "—",
+          "confidence": 0.5769
+        },
+        {
+          "text": "support and",
+          "confidence": 0.903
+        }
+      ]
+    },
+    {
+      "seconds": 119.14,
+      "frame": "23-0119.14s.jpg",
+      "lines": [
+        {
+          "text": "Jy",
+          "confidence": 0.5564
+        },
+        {
+          "text": "VW",
+          "confidence": 0.8624
+        },
+        {
+          "text": "Use",
+          "confidence": 0.9588
+        },
+        {
+          "text": "i",
+          "confidence": 0.6833
+        },
+        {
+          "text": "U>d>",
+          "confidence": 0.8179
+        },
+        {
+          "text": "/",
+          "confidence": 0.9274
+        },
+        {
+          "text": "* 70)",
+          "confidence": 0.8156
+        },
+        {
+          "text": "=",
+          "confidence": 0.9141
+        },
+        {
+          "text": "a, 4",
+          "confidence": 0.7044
+        },
+        {
+          "text": ">",
+          "confidence": 0.6378
+        },
+        {
+          "text": "a",
+          "confidence": 0.8991
+        },
+        {
+          "text": "VN",
+          "confidence": 0.7075
+        },
+        {
+          "text": "n order for all this to be",
+          "confidence": 0.9531
+        },
+        {
+          "text": "useful,",
+          "confidence": 0.9663
+        }
+      ]
+    },
+    {
+      "seconds": 124.32,
+      "frame": "24-0124.32s.jpg",
+      "lines": [
+        {
+          "text": "(",
+          "confidence": 0.864
+        },
+        {
+          "text": "Use",
+          "confidence": 0.9384
+        },
+        {
+          "text": "y",
+          "confidence": 0.6872
+        },
+        {
+          "text": "ae",
+          "confidence": 0.6792
+        },
+        {
+          "text": "ese data points can be",
+          "confidence": 0.9676
+        }
+      ]
+    },
+    {
+      "seconds": 129.5,
+      "frame": "25-0129.50s.jpg",
+      "lines": [
+        {
+          "text": "(",
+          "confidence": 0.8733
+        },
+        {
+          "text": "Use",
+          "confidence": 0.9426
+        },
+        {
+          "text": "( U \\",
+          "confidence": 0.8272
+        },
+        {
+          "text": "~",
+          "confidence": 0.8418
+        },
+        {
+          "text": "4",
+          "confidence": 0.8003
+        },
+        {
+          "text": "own Macro",
+          "confidence": 0.9627
+        }
+      ]
+    },
+    {
+      "seconds": 134.68,
+      "frame": "26-0134.68s.jpg",
+      "lines": [
+        {
+          "text": "| UW",
+          "confidence": 0.6617
+        },
+        {
+          "text": "(",
+          "confidence": 0.759
+        },
+        {
+          "text": "| Cc",
+          "confidence": 0.6119
+        },
+        {
+          "text": "U>d",
+          "confidence": 0.6474
+        },
+        {
+          "text": "l4",
+          "confidence": 0.8231
+        },
+        {
+          "text": "Lys",
+          "confidence": 0.6083
+        },
+        {
+          "text": "|",
+          "confidence": 0.6759
+        },
+        {
+          "text": "=",
+          "confidence": 0.6871
+        },
+        {
+          "text": "This is can \\ you",
+          "confidence": 0.9191
+        }
+      ]
+    },
+    {
+      "seconds": 139.86,
+      "frame": "27-0139.86s.jpg",
+      "lines": [
+        {
+          "text": "he",
+          "confidence": 0.7846
+        },
+        {
+          "text": "VW",
+          "confidence": 0.6492
+        },
+        {
+          "text": "Use",
+          "confidence": 0.9216
+        },
+        {
+          "text": "4",
+          "confidence": 0.9044
+        },
+        {
+          "text": "7)",
+          "confidence": 0.6122
+        },
+        {
+          "text": "and I'll send you",
+          "confidence": 0.8611
+        },
+        {
+          "text": "COMMENT LETTER FOR",
+          "confidence": 0.8894
+        },
+        {
+          "text": "THE LINK TO THE",
+          "confidence": 0.9501
+        },
+        {
+          "text": "Educational purposes only. Not investment advice. Not a recommendation",
+          "confidence": 0.9614
+        },
+        {
+          "text": "or solicitation to buy/sell any security. Investing involves risk, including",
+          "confidence": 0.9671
+        },
+        {
+          "text": "loss of principal. Any examples, tickers, or scenarios are illustrative only.",
+          "confidence": 0.9641
+        },
+        {
+          "text": "Past performance doesn't guarantee future results.",
+          "confidence": 0.9599
+        }
+      ]
+    }
+  ]
+}

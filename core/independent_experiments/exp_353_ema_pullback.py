@@ -15,7 +15,7 @@ REQUIREMENTS: tuple[Interval, ...] = ("1h", "4h")
 SOURCE = {
     "id": SOURCE_ID, "version": "353-ema-pullback-v5", "code_sha256": file_digest(__file__),
     "video_sha256": "f56173e60538c3fef7924e2db5211649ed11f12ba5b6ac1aa2a413a89cf359e5",
-    "writeup_sha256": "13a4d932d60a0a07edd4f48287e3e9d9af8c8f7e70c39b3f0d41dd58a2b4295b",
+    "writeup_sha256": "efe5858789ca9583d2a5c673a94e07c560d3fe1973e8a9ac572a40c315fc4ed1",
     "example_instrument": "Unspecified",
 }
 FRAME = "frames/00-0000.00s.jpg"

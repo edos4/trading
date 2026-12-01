@@ -1,0 +1,18 @@
+{
+  "status": "verified",
+  "reviewed_at": "2026-12-01T14:31:44+08:00",
+  "scope": "Writeup fidelity to the available local video evidence; not strategy validation or integration approval.",
+  "video_sha256": "0491eef6da2e2495e74b58d753f0745ebf3950d7b4a5031e577ce4275f41c341",
+  "writeup_sha256": "1b1f2f8b67a3091718d21d9b257321a6064f66a8753e670476700d55d48fb808",
+  "evidence": [
+    "video.mp4",
+    "transcript.txt",
+    "frames/index.json",
+    "frames/contact-sheet.jpg",
+    "video.description",
+    "../../core/independent_experiments/exp_145_z_trend.py",
+    "../../core/independent_experiments/exp_056_rolling_z.pine"
+  ],
+  "method": "fresh chronological frames decoded from the local MP4, full video/audio decode, the page caption, the complete saved transcript and this folder’s independent Python implementation",
+  "review_notes": "This recording shows 20/1.5 in the opening settings and 50/1.5 at 1:45. Its own 1:55–1:58 editor shows SMA, standard deviation, zero fallback, EMA3 and first difference. At 4:13 the table reads Z +1.08 (change −0.02) and momentum −0.02 (change +0.15). At 4:38 the two tables read +1.35 and +2.43. The settings edits and market suggestions occupy 5:04–6:07."
+}

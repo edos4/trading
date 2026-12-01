@@ -1,0 +1,777 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "NeMO",
+          "confidence": 0.6819
+        },
+        {
+          "text": "FX PRO",
+          "confidence": 0.9536
+        },
+        {
+          "text": "RIDE THE TREND WITH EMA'S",
+          "confidence": 0.8798
+        },
+        {
+          "text": "20 EMA",
+          "confidence": 0.9533
+        },
+        {
+          "text": "50 EMA",
+          "confidence": 0.9624
+        },
+        {
+          "text": "100 EMA",
+          "confidence": 0.9583
+        },
+        {
+          "text": ">> FOR BETTER SIGNALS",
+          "confidence": 0.9527
+        },
+        {
+          "text": "MAKE SURE THE 20 EMA",
+          "confidence": 0.9656
+        },
+        {
+          "text": "AND BOTH OF THESE",
+          "confidence": 0.9651
+        },
+        {
+          "text": "IS ABOVE THE 50 EMA #33",
+          "confidence": 0.915
+        },
+        {
+          "text": "EMA’S ARE ABOVE THE",
+          "confidence": 0.945
+        },
+        {
+          "text": "100 EMA.",
+          "confidence": 0.9593
+        },
+        {
+          "text": "il",
+          "confidence": 0.7439
+        },
+        {
+          "text": "BUY",
+          "confidence": 0.9679
+        },
+        {
+          "text": "THIS IS A SIMPLE SETUP",
+          "confidence": 0.9634
+        },
+        {
+          "text": "BUY",
+          "confidence": 0.6472
+        },
+        {
+          "text": "OF EMA’S TO USE ON",
+          "confidence": 0.908
+        },
+        {
+          "text": "HIGHER TIMEFRAMES",
+          "confidence": 0.9246
+        },
+        {
+          "text": "STARTED FROM THE)IH.",
+          "confidence": 0.8298
+        },
+        {
+          "text": "NEMO FX PRO",
+          "confidence": 0.9611
+        }
+      ]
+    },
+    {
+      "seconds": 0.7,
+      "frame": "01-0000.70s.jpg",
+      "lines": [
+        {
+          "text": "NeMO",
+          "confidence": 0.6974
+        },
+        {
+          "text": "FX PRO",
+          "confidence": 0.9548
+        },
+        {
+          "text": "RIDE THE TREND WITH",
+          "confidence": 0.9531
+        },
+        {
+          "text": "20 EMA",
+          "confidence": 0.9533
+        },
+        {
+          "text": "50 EMA",
+          "confidence": 0.9624
+        },
+        {
+          "text": "100 EMA",
+          "confidence": 0.9583
+        },
+        {
+          "text": ">> FOR BETTER SIGNALS",
+          "confidence": 0.9571
+        },
+        {
+          "text": "MAKE SURE THE 20 EMA",
+          "confidence": 0.9656
+        },
+        {
+          "text": "AND BOTH OF THESE",
+          "confidence": 0.9651
+        },
+        {
+          "text": "IS ABOVE THE 50 EMA #33",
+          "confidence": 0.9284
+        },
+        {
+          "text": "EMA’S ARE ABOVE THE",
+          "confidence": 0.9446
+        },
+        {
+          "text": "100 EMA.",
+          "confidence": 0.9605
+        },
+        {
+          "text": "il",
+          "confidence": 0.7757
+        },
+        {
+          "text": "3U)",
+          "confidence": 0.5556
+        },
+        {
+          "text": "BUY",
+          "confidence": 0.9663
+        },
+        {
+          "text": "THIS IS A SIMPLE SETUP",
+          "confidence": 0.966
+        },
+        {
+          "text": "OF EMA’S TO USE ON",
+          "confidence": 0.9221
+        },
+        {
+          "text": "HIGHER TIMEFRAMES",
+          "confidence": 0.9249
+        },
+        {
+          "text": "STARTED FROM THE)IH.",
+          "confidence": 0.8207
+        },
+        {
+          "text": "NEMO FX PRO",
+          "confidence": 0.9607
+        }
+      ]
+    },
+    {
+      "seconds": 1.4,
+      "frame": "02-0001.40s.jpg",
+      "lines": [
+        {
+          "text": "NeMO",
+          "confidence": 0.7262
+        },
+        {
+          "text": "FX PRO",
+          "confidence": 0.956
+        },
+        {
+          "text": "RIDE THE TREND WITH EMA'S",
+          "confidence": 0.8959
+        },
+        {
+          "text": "20 EMA",
+          "confidence": 0.9404
+        },
+        {
+          "text": "50 EMA",
+          "confidence": 0.9654
+        },
+        {
+          "text": "100 EMA",
+          "confidence": 0.9627
+        },
+        {
+          "text": "»",
+          "confidence": 0.931
+        },
+        {
+          "text": "FOR BETTER SIGNALS",
+          "confidence": 0.9459
+        },
+        {
+          "text": "MAKE SURE THE 20 EMA",
+          "confidence": 0.9648
+        },
+        {
+          "text": "IS ABOVE THE 50 EMA #3",
+          "confidence": 0.9184
+        },
+        {
+          "text": "AND BOTH OF THESE",
+          "confidence": 0.964
+        },
+        {
+          "text": "EMA’S ARE ABOVE THE",
+          "confidence": 0.9422
+        },
+        {
+          "text": "il",
+          "confidence": 0.7511
+        },
+        {
+          "text": "100 EMA.",
+          "confidence": 0.9616
+        },
+        {
+          "text": "3U)",
+          "confidence": 0.7577
+        },
+        {
+          "text": "@) BUY",
+          "confidence": 0.9035
+        },
+        {
+          "text": "THIS IS A SIMPLE SETUP",
+          "confidence": 0.9651
+        },
+        {
+          "text": "OF EMA’S TO USE ON",
+          "confidence": 0.9284
+        },
+        {
+          "text": "@)BUY",
+          "confidence": 0.6769
+        },
+        {
+          "text": "HIGHER TIMEFRAMES",
+          "confidence": 0.9252
+        },
+        {
+          "text": "STARTED FROM THE)IH.",
+          "confidence": 0.8462
+        },
+        {
+          "text": "NEMO FX PRO",
+          "confidence": 0.956
+        },
+        {
+          "text": "“TRADING DISCLAIMER: ONLY NOT BE CIDIRNED TO SHY KNCW ONLY FOR THE PROPOITEL.",
+          "confidence": 0.9303
+        }
+      ]
+    },
+    {
+      "seconds": 2.09,
+      "frame": "03-0002.09s.jpg",
+      "lines": [
+        {
+          "text": "NeMO",
+          "confidence": 0.7359
+        },
+        {
+          "text": "FX PRO",
+          "confidence": 0.9568
+        },
+        {
+          "text": "RIDE THE TREND WITH EMA'S",
+          "confidence": 0.8752
+        },
+        {
+          "text": "20 EMA",
+          "confidence": 0.9604
+        },
+        {
+          "text": "50 EMA",
+          "confidence": 0.9501
+        },
+        {
+          "text": "100 EMA",
+          "confidence": 0.9644
+        },
+        {
+          "text": "»",
+          "confidence": 0.9302
+        },
+        {
+          "text": "FOR BETTER SIGNALS",
+          "confidence": 0.9578
+        },
+        {
+          "text": "MAKE SURE THE 20 EMA",
+          "confidence": 0.9661
+        },
+        {
+          "text": "IS ABOVE THE 50 EMA #33",
+          "confidence": 0.9125
+        },
+        {
+          "text": "AND BOTH OF THESE",
+          "confidence": 0.964
+        },
+        {
+          "text": "EMA’S ARE ABOVE THE",
+          "confidence": 0.9444
+        },
+        {
+          "text": "il",
+          "confidence": 0.7321
+        },
+        {
+          "text": "100 EMA.",
+          "confidence": 0.9619
+        },
+        {
+          "text": "3U)",
+          "confidence": 0.7354
+        },
+        {
+          "text": "©)",
+          "confidence": 0.8207
+        },
+        {
+          "text": "BUY",
+          "confidence": 0.9685
+        },
+        {
+          "text": "THIS IS A SIMPLE SETUP",
+          "confidence": 0.9617
+        },
+        {
+          "text": "OF EMA’S TO USE ON",
+          "confidence": 0.9235
+        },
+        {
+          "text": "BUY",
+          "confidence": 0.9607
+        },
+        {
+          "text": "HIGHER TIMEFRAMES",
+          "confidence": 0.9256
+        },
+        {
+          "text": "STARTED FROM THE)IH.",
+          "confidence": 0.8444
+        },
+        {
+          "text": "NEMO FX PRO",
+          "confidence": 0.9561
+        },
+        {
+          "text": "“TRADING DISCLAIMER: ONLY NOT BE CIDIRNED TO SHY KNCW ONLY FOR THE PROPOITEU.",
+          "confidence": 0.9137
+        }
+      ]
+    },
+    {
+      "seconds": 2.79,
+      "frame": "04-0002.79s.jpg",
+      "lines": [
+        {
+          "text": "NeMO",
+          "confidence": 0.7074
+        },
+        {
+          "text": "FX PRO",
+          "confidence": 0.9557
+        },
+        {
+          "text": "RIDE THE TREND WITH EMA'S",
+          "confidence": 0.8842
+        },
+        {
+          "text": "20 EMA",
+          "confidence": 0.9604
+        },
+        {
+          "text": "50 EMA",
+          "confidence": 0.9501
+        },
+        {
+          "text": "100 EMA",
+          "confidence": 0.9644
+        },
+        {
+          "text": "»",
+          "confidence": 0.9314
+        },
+        {
+          "text": "FOR BETTER SIGNALS",
+          "confidence": 0.9558
+        },
+        {
+          "text": "MAKE SURE THE 20 EMA",
+          "confidence": 0.9634
+        },
+        {
+          "text": "IS ABOVE THE 50 EMA #3",
+          "confidence": 0.922
+        },
+        {
+          "text": "AND BOTH OF THESE",
+          "confidence": 0.964
+        },
+        {
+          "text": "EMA’S ARE ABOVE THE",
+          "confidence": 0.9444
+        },
+        {
+          "text": "il",
+          "confidence": 0.7945
+        },
+        {
+          "text": "100 EMA.",
+          "confidence": 0.9602
+        },
+        {
+          "text": "3U)",
+          "confidence": 0.7475
+        },
+        {
+          "text": "THIS IS A SIMPLE SETUP",
+          "confidence": 0.9641
+        },
+        {
+          "text": "OF EMA’S TO USE ON",
+          "confidence": 0.9238
+        },
+        {
+          "text": "BUY",
+          "confidence": 0.9317
+        },
+        {
+          "text": "HIGHER TIMEFRAMES",
+          "confidence": 0.9257
+        },
+        {
+          "text": "STARTED FROM THE)IH.",
+          "confidence": 0.8541
+        },
+        {
+          "text": "NEMO FX PRO",
+          "confidence": 0.9573
+        },
+        {
+          "text": "“TRADING DISCLAIMER: ONLY NOT BE CIDIRNED TO SHY KNCW ONLY FOR THE",
+          "confidence": 0.9338
+        }
+      ]
+    },
+    {
+      "seconds": 3.49,
+      "frame": "05-0003.49s.jpg",
+      "lines": [
+        {
+          "text": "NeMO",
+          "confidence": 0.7243
+        },
+        {
+          "text": "FX PRO",
+          "confidence": 0.9619
+        },
+        {
+          "text": "RIDE THE TREND WITH EMA'S",
+          "confidence": 0.8927
+        },
+        {
+          "text": "20 EMA",
+          "confidence": 0.9617
+        },
+        {
+          "text": "50 EMA",
+          "confidence": 0.937
+        },
+        {
+          "text": "100 EMA",
+          "confidence": 0.9568
+        },
+        {
+          "text": "»",
+          "confidence": 0.9315
+        },
+        {
+          "text": "FOR BETTER SIGNALS",
+          "confidence": 0.9579
+        },
+        {
+          "text": "MAKE SURE THE 20 EMA",
+          "confidence": 0.9635
+        },
+        {
+          "text": "IS ABOVE THE 50 EMA #3",
+          "confidence": 0.9126
+        },
+        {
+          "text": "AND BOTH OF THESE",
+          "confidence": 0.9652
+        },
+        {
+          "text": "EMA’S ARE ABOVE THE",
+          "confidence": 0.9474
+        },
+        {
+          "text": "il",
+          "confidence": 0.7819
+        },
+        {
+          "text": "100 EMA.",
+          "confidence": 0.9637
+        },
+        {
+          "text": "3U)",
+          "confidence": 0.6513
+        },
+        {
+          "text": "@)BUY",
+          "confidence": 0.7786
+        },
+        {
+          "text": "mt",
+          "confidence": 0.6034
+        },
+        {
+          "text": "THIS IS A SIMPLE SETUP",
+          "confidence": 0.9628
+        },
+        {
+          "text": "OF EMA’S TO USE ON",
+          "confidence": 0.9227
+        },
+        {
+          "text": "@)BUY",
+          "confidence": 0.7653
+        },
+        {
+          "text": "HIGHER TIMEFRAMES",
+          "confidence": 0.9236
+        },
+        {
+          "text": "STARTED FROM THE)IH.",
+          "confidence": 0.8615
+        },
+        {
+          "text": "NEMO FX PRO",
+          "confidence": 0.9598
+        },
+        {
+          "text": "“TRADING DISCLAIMER: ONLY NOT BE CIDIRNED TO SHY KNCW ONLY FOR THE PROPOITEU.",
+          "confidence": 0.9142
+        }
+      ]
+    },
+    {
+      "seconds": 4.19,
+      "frame": "06-0004.19s.jpg",
+      "lines": [
+        {
+          "text": "NeMO",
+          "confidence": 0.7243
+        },
+        {
+          "text": "FX PRO",
+          "confidence": 0.9619
+        },
+        {
+          "text": "RIDE THE TREND WITH EMA'S",
+          "confidence": 0.8777
+        },
+        {
+          "text": "20 EMA",
+          "confidence": 0.9581
+        },
+        {
+          "text": "50 EMA",
+          "confidence": 0.937
+        },
+        {
+          "text": "100 EMA",
+          "confidence": 0.9595
+        },
+        {
+          "text": "»",
+          "confidence": 0.9315
+        },
+        {
+          "text": "FOR BETTER SIGNALS >4",
+          "confidence": 0.8759
+        },
+        {
+          "text": "MAKE SURE THE 20 EMA",
+          "confidence": 0.9605
+        },
+        {
+          "text": "IS ABOVE THE 50 EMA #33",
+          "confidence": 0.9265
+        },
+        {
+          "text": "AND BOTH OF THESE",
+          "confidence": 0.9648
+        },
+        {
+          "text": "EMA’S ARE ABOVE THE",
+          "confidence": 0.9459
+        },
+        {
+          "text": "il",
+          "confidence": 0.7924
+        },
+        {
+          "text": "100 EMA.",
+          "confidence": 0.9587
+        },
+        {
+          "text": "BU)",
+          "confidence": 0.9588
+        },
+        {
+          "text": "BU",
+          "confidence": 0.9677
+        },
+        {
+          "text": "@)BUY",
+          "confidence": 0.7786
+        },
+        {
+          "text": "THIS IS A SIMPLE SETUP",
+          "confidence": 0.963
+        },
+        {
+          "text": "OF EMA’S TO USE ON",
+          "confidence": 0.9186
+        },
+        {
+          "text": "@)BUY",
+          "confidence": 0.7538
+        },
+        {
+          "text": "HIGHER TIMEFRAMES",
+          "confidence": 0.9232
+        },
+        {
+          "text": "STARTED FROM THE)IH.",
+          "confidence": 0.8634
+        },
+        {
+          "text": "NEMO FX PRO",
+          "confidence": 0.9545
+        },
+        {
+          "text": "“TRADING DISCLAIMER: ONLY NOT BE CIDIRNED TO SHY KNCW ONLY FOR THE PROPOITEU.",
+          "confidence": 0.918
+        }
+      ]
+    },
+    {
+      "seconds": 4.88,
+      "frame": "07-0004.88s.jpg",
+      "lines": [
+        {
+          "text": "NeMO",
+          "confidence": 0.7243
+        },
+        {
+          "text": "FX PRO",
+          "confidence": 0.9619
+        },
+        {
+          "text": "RIDE THE TREND WITH EMA'S",
+          "confidence": 0.8777
+        },
+        {
+          "text": "20 EMA",
+          "confidence": 0.9581
+        },
+        {
+          "text": "50 EMA",
+          "confidence": 0.937
+        },
+        {
+          "text": "100 EMA",
+          "confidence": 0.9595
+        },
+        {
+          "text": "»",
+          "confidence": 0.9315
+        },
+        {
+          "text": "FOR BETTER SIGNALS >4",
+          "confidence": 0.8759
+        },
+        {
+          "text": "MAKE SURE THE 20 EMA",
+          "confidence": 0.9605
+        },
+        {
+          "text": "IS ABOVE THE 50 EMA #33",
+          "confidence": 0.9265
+        },
+        {
+          "text": "AND BOTH OF THESE",
+          "confidence": 0.9648
+        },
+        {
+          "text": "EMA’S ARE ABOVE THE",
+          "confidence": 0.9459
+        },
+        {
+          "text": "il",
+          "confidence": 0.7924
+        },
+        {
+          "text": "100 EMA.",
+          "confidence": 0.9587
+        },
+        {
+          "text": "BU)",
+          "confidence": 0.9588
+        },
+        {
+          "text": "BU",
+          "confidence": 0.9677
+        },
+        {
+          "text": "@)BUY",
+          "confidence": 0.7786
+        },
+        {
+          "text": "THIS IS A SIMPLE SETUP",
+          "confidence": 0.963
+        },
+        {
+          "text": "OF EMA’S TO USE ON",
+          "confidence": 0.9186
+        },
+        {
+          "text": "@)BUY",
+          "confidence": 0.7538
+        },
+        {
+          "text": "HIGHER TIMEFRAMES",
+          "confidence": 0.9232
+        },
+        {
+          "text": "STARTED FROM THE)IH.",
+          "confidence": 0.8634
+        },
+        {
+          "text": "NEMO FX PRO",
+          "confidence": 0.9545
+        },
+        {
+          "text": "“TRADING DISCLAIMER: ONLY NOT BE CIDIRNED TO SHY KNCW ONLY FOR THE PROPOITEU.",
+          "confidence": 0.918
+        }
+      ]
+    }
+  ]
+}

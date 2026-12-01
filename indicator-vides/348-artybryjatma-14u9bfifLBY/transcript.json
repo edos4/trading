@@ -1,0 +1,45 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:29:57.204462+00:00",
+  "language": "en",
+  "language_probability": 0.9988929629325867,
+  "duration": 22.8484375,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.04,
+      "text": "If you change your chart on trading view to the 15-minute chart,",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 3.04,
+      "end": 6.24,
+      "text": "you can mark out the high of the day and the low of the day.",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 6.24,
+      "end": 11.84,
+      "text": "Then once the next day opens and you see where price barely dipped below the previous day's low",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 11.84,
+      "end": 17.92,
+      "text": "and then goes back, you know that you are in for a hell of a ride to the upside.",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.009
+    },
+    {
+      "start": 17.92,
+      "end": 22.64,
+      "text": "If you want to learn more about these ICT concepts, head on over to trdfloor.com.",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.009
+    }
+  ]
+}

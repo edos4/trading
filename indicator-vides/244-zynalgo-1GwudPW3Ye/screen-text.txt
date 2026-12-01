@@ -1,0 +1,40 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+XAUUSD
+5m 15m ~
+1.62
+0.00
+Trendline V5.0 [ZynAlgo]
+vil
+yi
+|
+|
+|
+
+[2.05s frame 01-0002.05s.jpg]
+"| this sooner
+
+[4.10s frame 02-0004.10s.jpg]
+| wish
+known this sooner
+|
+
+[6.15s frame 03-0006.15s.jpg]
+| Wish | known'this ‘sooner
+
+[8.20s frame 04-0008.20s.jpg]
+Ish Thad Known this sooner
+=
+
+[10.25s frame 05-0010.25s.jpg]
+——
+| wish known this sooner
+
+[12.30s frame 06-0012.30s.jpg]
+| wish | had known this sooner
+|
+|
+
+[14.35s frame 07-0014.35s.jpg]
+|

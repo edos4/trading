@@ -1,0 +1,16 @@
+{
+  "status": "verified",
+  "reviewed_at": "2026-11-16T09:48:32.936158+08:00",
+  "scope": "Writeup fidelity to the available local video evidence; not strategy validation or integration approval.",
+  "video_sha256": "d47002467977bc7e98447466201aa39121cf76c74d0e364b93e5faed6bec50a9",
+  "writeup_sha256": "1e8c39e7502fb7ec970ea6ef9a6c129a1a305171fbb1b92622482137ef1b66f9",
+  "evidence": [
+    "video.mp4",
+    "transcript.txt",
+    "frames/index.json",
+    "frames/contact-sheet.jpg",
+    "video.description"
+  ],
+  "method": "Compared the source-specific writeup with the complete saved speech transcript/caption and directly inspected timestamped video frames. Machine transcription uncertainty and missing strategy rules remain explicit.",
+  "review_notes": "Compared complete saved speech/caption and sampled video frames; preserved source conflicts and corrected folder 136 novice trade direction. Probability Grid interpretation also checked against the linked script author description."
+}

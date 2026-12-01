@@ -1,0 +1,985 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "The Best Liquidity Sweep",
+          "confidence": 0.9639
+        },
+        {
+          "text": "Indicator I've Ever Seen",
+          "confidence": 0.9544
+        },
+        {
+          "text": "|| |",
+          "confidence": 0.7308
+        }
+      ]
+    },
+    {
+      "seconds": 10.97,
+      "frame": "01-0010.97s.jpg",
+      "lines": [
+        {
+          "text": "The Best Liquidity Sweep",
+          "confidence": 0.9634
+        },
+        {
+          "text": "Indicator I've Ever Seen",
+          "confidence": 0.9589
+        },
+        {
+          "text": "i",
+          "confidence": 0.6107
+        },
+        {
+          "text": "I",
+          "confidence": 0.6121
+        },
+        {
+          "text": "l",
+          "confidence": 0.7525
+        }
+      ]
+    },
+    {
+      "seconds": 21.93,
+      "frame": "02-0021.93s.jpg",
+      "lines": [
+        {
+          "text": "The Best Liquidity Sweep",
+          "confidence": 0.9629
+        },
+        {
+          "text": "Indicator I've Ever Seen",
+          "confidence": 0.9597
+        },
+        {
+          "text": "STAY TUNED",
+          "confidence": 0.9629
+        }
+      ]
+    },
+    {
+      "seconds": 32.9,
+      "frame": "03-0032.90s.jpg",
+      "lines": [
+        {
+          "text": "The Best Liquidity Sweep",
+          "confidence": 0.963
+        },
+        {
+          "text": "Indicator I've Ever Seen",
+          "confidence": 0.9563
+        },
+        {
+          "text": "WORKS ON GOLD, NASDAQ,",
+          "confidence": 0.9559
+        },
+        {
+          "text": "AND MAJOR INDICES",
+          "confidence": 0.962
+        }
+      ]
+    },
+    {
+      "seconds": 43.86,
+      "frame": "04-0043.86s.jpg",
+      "lines": [
+        {
+          "text": "The Best Liquidity Sweep",
+          "confidence": 0.9624
+        },
+        {
+          "text": "Indicator I've Ever Seen",
+          "confidence": 0.9573
+        },
+        {
+          "text": "‘ll",
+          "confidence": 0.6561
+        }
+      ]
+    },
+    {
+      "seconds": 54.83,
+      "frame": "05-0054.83s.jpg",
+      "lines": [
+        {
+          "text": "The Best Liquidity Sweep",
+          "confidence": 0.9621
+        },
+        {
+          "text": "Indicator I've Ever Seen",
+          "confidence": 0.9617
+        },
+        {
+          "text": "BS",
+          "confidence": 0.9619
+        },
+        {
+          "text": "ju",
+          "confidence": 0.7784
+        },
+        {
+          "text": "al",
+          "confidence": 0.7566
+        },
+        {
+          "text": "“ail",
+          "confidence": 0.6859
+        }
+      ]
+    },
+    {
+      "seconds": 65.8,
+      "frame": "06-0065.80s.jpg",
+      "lines": [
+        {
+          "text": "The Best Liquidity Sweep",
+          "confidence": 0.9627
+        },
+        {
+          "text": "Indicator I've Ever Seen",
+          "confidence": 0.9526
+        },
+        {
+          "text": "\"hy",
+          "confidence": 0.676
+        },
+        {
+          "text": "ll",
+          "confidence": 0.8528
+        },
+        {
+          "text": "al",
+          "confidence": 0.7251
+        }
+      ]
+    },
+    {
+      "seconds": 76.76,
+      "frame": "07-0076.76s.jpg",
+      "lines": [
+        {
+          "text": "The Best Liquidity Sweep",
+          "confidence": 0.9625
+        },
+        {
+          "text": "Indicator I've Ever Seen",
+          "confidence": 0.9586
+        },
+        {
+          "text": "hall",
+          "confidence": 0.5556
+        },
+        {
+          "text": "|",
+          "confidence": 0.9252
+        },
+        {
+          "text": "|",
+          "confidence": 0.7951
+        }
+      ]
+    },
+    {
+      "seconds": 87.73,
+      "frame": "08-0087.73s.jpg",
+      "lines": [
+        {
+          "text": "The Best Liquidity Sweep",
+          "confidence": 0.9625
+        },
+        {
+          "text": "Indicator I've Ever Seen",
+          "confidence": 0.9607
+        },
+        {
+          "text": "|",
+          "confidence": 0.8941
+        },
+        {
+          "text": "!",
+          "confidence": 0.7061
+        },
+        {
+          "text": "| |",
+          "confidence": 0.8414
+        },
+        {
+          "text": "1",
+          "confidence": 0.8659
+        }
+      ]
+    },
+    {
+      "seconds": 98.7,
+      "frame": "09-0098.70s.jpg",
+      "lines": [
+        {
+          "text": "The Best Liquidity Sweep",
+          "confidence": 0.9619
+        },
+        {
+          "text": "Indicator I've Ever Seen",
+          "confidence": 0.9562
+        },
+        {
+          "text": "‘i",
+          "confidence": 0.7565
+        }
+      ]
+    },
+    {
+      "seconds": 109.66,
+      "frame": "10-0109.66s.jpg",
+      "lines": [
+        {
+          "text": "The Best Liquidity Sweep",
+          "confidence": 0.9638
+        },
+        {
+          "text": "Indicator I've Ever Seen",
+          "confidence": 0.9579
+        },
+        {
+          "text": "Mirage LSP",
+          "confidence": 0.9641
+        },
+        {
+          "text": "Inputs Style",
+          "confidence": 0.7884
+        },
+        {
+          "text": "Use Volume Filter",
+          "confidence": 0.9279
+        },
+        {
+          "text": "Volume MA Length",
+          "confidence": 0.9479
+        },
+        {
+          "text": "21",
+          "confidence": 0.8646
+        },
+        {
+          "text": "Volume Spike (xMA)",
+          "confidence": 0.9038
+        },
+        {
+          "text": "1.5",
+          "confidence": 0.9372
+        },
+        {
+          "text": "Use HTF Bias (score)",
+          "confidence": 0.945
+        },
+        {
+          "text": "HIF Timeframe",
+          "confidence": 0.82
+        },
+        {
+          "text": "4 hours",
+          "confidence": 0.6961
+        }
+      ]
+    },
+    {
+      "seconds": 120.63,
+      "frame": "11-0120.63s.jpg",
+      "lines": [
+        {
+          "text": "The Best Liquidity Sweep",
+          "confidence": 0.9638
+        },
+        {
+          "text": "Indicator I've Ever Seen",
+          "confidence": 0.9592
+        }
+      ]
+    },
+    {
+      "seconds": 131.59,
+      "frame": "12-0131.59s.jpg",
+      "lines": [
+        {
+          "text": "The Best Liquidity Sweep",
+          "confidence": 0.9643
+        },
+        {
+          "text": "Indicator I've Ever Seen",
+          "confidence": 0.9549
+        },
+        {
+          "text": "*",
+          "confidence": 0.7371
+        },
+        {
+          "text": "SETTINGS",
+          "confidence": 0.8498
+        },
+        {
+          "text": "Swing Length",
+          "confidence": 0.9609
+        },
+        {
+          "text": "Max Sweep Distance (bars)",
+          "confidence": 0.9579
+        },
+        {
+          "text": "80",
+          "confidence": 0.9549
+        },
+        {
+          "text": "Min Sweep Score",
+          "confidence": 0.9062
+        },
+        {
+          "text": "60",
+          "confidence": 0.9665
+        },
+        {
+          "text": "@ Require CHoCH Confirmation",
+          "confidence": 0.8473
+        },
+        {
+          "text": "Structure Pivot Length",
+          "confidence": 0.9534
+        },
+        {
+          "text": "8",
+          "confidence": 0.9113
+        }
+      ]
+    },
+    {
+      "seconds": 142.56,
+      "frame": "13-0142.56s.jpg",
+      "lines": [
+        {
+          "text": "The Best Liquidity Sweep",
+          "confidence": 0.9626
+        },
+        {
+          "text": "Indicator I've Ever Seen",
+          "confidence": 0.9567
+        },
+        {
+          "text": "Mirage",
+          "confidence": 0.9649
+        },
+        {
+          "text": "Inputs Style",
+          "confidence": 0.7995
+        },
+        {
+          "text": "*",
+          "confidence": 0.8619
+        },
+        {
+          "text": "Require CHoCH Confirmation",
+          "confidence": 0.9019
+        },
+        {
+          "text": "Structure Pivot Length",
+          "confidence": 0.9578
+        },
+        {
+          "text": "8",
+          "confidence": 0.8303
+        },
+        {
+          "text": "Confirmation Window",
+          "confidence": 0.9142
+        },
+        {
+          "text": "@",
+          "confidence": 0.62
+        },
+        {
+          "text": "© Use Volume Fitter",
+          "confidence": 0.8579
+        },
+        {
+          "text": "Volume MA Length",
+          "confidence": 0.9393
+        },
+        {
+          "text": "a",
+          "confidence": 0.7216
+        }
+      ]
+    },
+    {
+      "seconds": 153.53,
+      "frame": "14-0153.53s.jpg",
+      "lines": [
+        {
+          "text": "The Best Liquidity Sweep",
+          "confidence": 0.9635
+        },
+        {
+          "text": "Indicator I've Ever Seen",
+          "confidence": 0.958
+        },
+        {
+          "text": "|",
+          "confidence": 0.8912
+        },
+        {
+          "text": "|",
+          "confidence": 0.6223
+        }
+      ]
+    },
+    {
+      "seconds": 164.49,
+      "frame": "15-0164.49s.jpg",
+      "lines": [
+        {
+          "text": "The Best Liquidity Sweep",
+          "confidence": 0.9629
+        },
+        {
+          "text": "Indicator I've Ever Seen",
+          "confidence": 0.9568
+        },
+        {
+          "text": "TRADE REQUIREMENTS",
+          "confidence": 0.961
+        },
+        {
+          "text": "1. UNSWEPT HIGH/LOW WITHIN RANGE",
+          "confidence": 0.9143
+        }
+      ]
+    },
+    {
+      "seconds": 175.46,
+      "frame": "16-0175.46s.jpg",
+      "lines": [
+        {
+          "text": "The Best Liquidity Sweep",
+          "confidence": 0.9619
+        },
+        {
+          "text": "Indicator I've Ever Seen",
+          "confidence": 0.9591
+        },
+        {
+          "text": "TRADE REQUIREMENTS",
+          "confidence": 0.9583
+        },
+        {
+          "text": "1. UNSWEPT HIGH/LOW WITHIN RANGE",
+          "confidence": 0.9162
+        },
+        {
+          "text": "2. MEETS THE MIN SWEEP SCORE",
+          "confidence": 0.9609
+        },
+        {
+          "text": "3. CHOCH CONFIRMATION",
+          "confidence": 0.9285
+        }
+      ]
+    },
+    {
+      "seconds": 186.43,
+      "frame": "17-0186.43s.jpg",
+      "lines": [
+        {
+          "text": "The Best Liquidity Sweep",
+          "confidence": 0.9613
+        },
+        {
+          "text": "Indicator I've Ever Seen",
+          "confidence": 0.9596
+        },
+        {
+          "text": "TRADE REQUIREMENTS",
+          "confidence": 0.9553
+        },
+        {
+          "text": "1, UNSWEPT HIGH/LOW WITHIN RANGE",
+          "confidence": 0.9113
+        },
+        {
+          "text": "2. MEETS THE MIN SWEEP SCORE",
+          "confidence": 0.9578
+        },
+        {
+          "text": "3. CHOCH CONFIRMATION",
+          "confidence": 0.936
+        },
+        {
+          "text": "4. ONLY ONE ACTIVE TRADE",
+          "confidence": 0.9493
+        }
+      ]
+    },
+    {
+      "seconds": 197.39,
+      "frame": "18-0197.39s.jpg",
+      "lines": [
+        {
+          "text": "The Best Liquidity Sweep",
+          "confidence": 0.9619
+        },
+        {
+          "text": "Indicator I've Ever Seen",
+          "confidence": 0.9568
+        },
+        {
+          "text": "TRADE REQUIREMENTS",
+          "confidence": 0.9553
+        },
+        {
+          "text": "1. UNSWEPT HIGH/LOW WITHIN RANGE",
+          "confidence": 0.8926
+        },
+        {
+          "text": "2. MEETS THE MIN SWEEP SCORE",
+          "confidence": 0.9595
+        },
+        {
+          "text": "3. CHOCH CONFIRMATION",
+          "confidence": 0.9324
+        },
+        {
+          "text": "4. ONLY ONE ACTIVE TRADE",
+          "confidence": 0.9545
+        }
+      ]
+    },
+    {
+      "seconds": 208.36,
+      "frame": "19-0208.36s.jpg",
+      "lines": [
+        {
+          "text": "The Best Liquidity Sweep",
+          "confidence": 0.963
+        },
+        {
+          "text": "Indicator I've Ever Seen",
+          "confidence": 0.9564
+        },
+        {
+          "text": "A",
+          "confidence": 0.8104
+        },
+        {
+          "text": "\\",
+          "confidence": 0.7373
+        }
+      ]
+    },
+    {
+      "seconds": 219.32,
+      "frame": "20-0219.32s.jpg",
+      "lines": [
+        {
+          "text": "The Best Liquidity Sweep",
+          "confidence": 0.9632
+        },
+        {
+          "text": "Indicator I've Ever Seen",
+          "confidence": 0.954
+        },
+        {
+          "text": "lar",
+          "confidence": 0.5735
+        },
+        {
+          "text": "T",
+          "confidence": 0.8048
+        },
+        {
+          "text": "|",
+          "confidence": 0.8127
+        }
+      ]
+    },
+    {
+      "seconds": 230.29,
+      "frame": "21-0230.29s.jpg",
+      "lines": [
+        {
+          "text": "The Best Liquidity Sweep",
+          "confidence": 0.9618
+        },
+        {
+          "text": "Indicator I've Ever Seen",
+          "confidence": 0.9595
+        },
+        {
+          "text": "My",
+          "confidence": 0.5508
+        },
+        {
+          "text": "te Templates",
+          "confidence": 0.6523
+        },
+        {
+          "text": "@",
+          "confidence": 0.8864
+        }
+      ]
+    },
+    {
+      "seconds": 241.26,
+      "frame": "22-0241.26s.jpg",
+      "lines": [
+        {
+          "text": "The Best Liquidity Sweep",
+          "confidence": 0.9605
+        },
+        {
+          "text": "Indicator I've Ever Seen",
+          "confidence": 0.9574
+        }
+      ]
+    },
+    {
+      "seconds": 252.22,
+      "frame": "23-0252.22s.jpg",
+      "lines": [
+        {
+          "text": "The Best Liquidity Sweep",
+          "confidence": 0.9648
+        },
+        {
+          "text": "Indicator I've Ever Seen",
+          "confidence": 0.9563
+        }
+      ]
+    },
+    {
+      "seconds": 263.19,
+      "frame": "24-0263.19s.jpg",
+      "lines": [
+        {
+          "text": "The Best Liquidity Sweep",
+          "confidence": 0.9627
+        },
+        {
+          "text": "Indicator I've Ever Seen",
+          "confidence": 0.9616
+        }
+      ]
+    },
+    {
+      "seconds": 274.15,
+      "frame": "25-0274.15s.jpg",
+      "lines": [
+        {
+          "text": "The Best Liquidity Sweep",
+          "confidence": 0.9659
+        },
+        {
+          "text": "Indicator I've Ever Seen",
+          "confidence": 0.9583
+        }
+      ]
+    },
+    {
+      "seconds": 285.12,
+      "frame": "26-0285.12s.jpg",
+      "lines": [
+        {
+          "text": "The Best Liquidity Sweep",
+          "confidence": 0.9644
+        },
+        {
+          "text": "Indicator I've Ever Seen",
+          "confidence": 0.9579
+        },
+        {
+          "text": "“ity",
+          "confidence": 0.642
+        },
+        {
+          "text": "Goa",
+          "confidence": 0.5782
+        },
+        {
+          "text": "|",
+          "confidence": 0.6031
+        }
+      ]
+    },
+    {
+      "seconds": 296.09,
+      "frame": "27-0296.09s.jpg",
+      "lines": [
+        {
+          "text": "The Best Liquidity Sweep",
+          "confidence": 0.9648
+        },
+        {
+          "text": "Indicator I've Ever Seen",
+          "confidence": 0.9592
+        },
+        {
+          "text": "i",
+          "confidence": 0.5624
+        },
+        {
+          "text": "Market",
+          "confidence": 0.897
+        },
+        {
+          "text": "Trend",
+          "confidence": 0.966
+        },
+        {
+          "text": "Bullish",
+          "confidence": 0.9688
+        },
+        {
+          "text": "HTF Bias",
+          "confidence": 0.9052
+        },
+        {
+          "text": "Bearish",
+          "confidence": 0.9669
+        },
+        {
+          "text": "Wait",
+          "confidence": 0.9679
+        },
+        {
+          "text": "Signal",
+          "confidence": 0.9695
+        },
+        {
+          "text": "Bearish 99",
+          "confidence": 0.9567
+        },
+        {
+          "text": "Last sweep",
+          "confidence": 0.9691
+        },
+        {
+          "text": "Timeframe",
+          "confidence": 0.9688
+        },
+        {
+          "text": "240",
+          "confidence": 0.9681
+        },
+        {
+          "text": "Flat - waiting for sweep",
+          "confidence": 0.9456
+        }
+      ]
+    },
+    {
+      "seconds": 307.05,
+      "frame": "28-0307.05s.jpg",
+      "lines": [
+        {
+          "text": "The Best Liquidity Sweep",
+          "confidence": 0.9622
+        },
+        {
+          "text": "Indicator I've Ever Seen",
+          "confidence": 0.9617
+        },
+        {
+          "text": "il",
+          "confidence": 0.8065
+        },
+        {
+          "text": "|",
+          "confidence": 0.5625
+        },
+        {
+          "text": "i",
+          "confidence": 0.6156
+        }
+      ]
+    },
+    {
+      "seconds": 318.02,
+      "frame": "29-0318.02s.jpg",
+      "lines": [
+        {
+          "text": "The Best Liquidity Sweep",
+          "confidence": 0.9613
+        },
+        {
+          "text": "Indicator I've Ever Seen",
+          "confidence": 0.9607
+        }
+      ]
+    },
+    {
+      "seconds": 328.99,
+      "frame": "30-0328.99s.jpg",
+      "lines": [
+        {
+          "text": "The Best Liquidity Sweep",
+          "confidence": 0.9602
+        },
+        {
+          "text": "Indicator I've Ever Seen",
+          "confidence": 0.9602
+        }
+      ]
+    },
+    {
+      "seconds": 339.95,
+      "frame": "31-0339.95s.jpg",
+      "lines": [
+        {
+          "text": "The Best Liquidity Sweep",
+          "confidence": 0.9644
+        },
+        {
+          "text": "Indicator I've Ever Seen",
+          "confidence": 0.9553
+        },
+        {
+          "text": "|",
+          "confidence": 0.7551
+        },
+        {
+          "text": "|",
+          "confidence": 0.7715
+        },
+        {
+          "text": "i, i",
+          "confidence": 0.6837
+        },
+        {
+          "text": "I",
+          "confidence": 0.621
+        },
+        {
+          "text": "hi",
+          "confidence": 0.6763
+        },
+        {
+          "text": "|",
+          "confidence": 0.75
+        },
+        {
+          "text": "|",
+          "confidence": 0.7213
+        },
+        {
+          "text": "a",
+          "confidence": 0.6258
+        }
+      ]
+    },
+    {
+      "seconds": 350.92,
+      "frame": "32-0350.92s.jpg",
+      "lines": [
+        {
+          "text": "The Best Liquidity Sweep",
+          "confidence": 0.9641
+        },
+        {
+          "text": "Indicator I've Ever Seen",
+          "confidence": 0.9534
+        },
+        {
+          "text": "Swing Length",
+          "confidence": 0.9033
+        },
+        {
+          "text": "Max Sweep Distance (bars)",
+          "confidence": 0.8989
+        },
+        {
+          "text": "80",
+          "confidence": 0.8844
+        },
+        {
+          "text": "Min Sweep Score",
+          "confidence": 0.8923
+        },
+        {
+          "text": "65",
+          "confidence": 0.907
+        },
+        {
+          "text": "|",
+          "confidence": 0.6181
+        },
+        {
+          "text": "Confirmation Window (bars)",
+          "confidence": 0.7777
+        },
+        {
+          "text": "Use Volume",
+          "confidence": 0.8979
+        }
+      ]
+    },
+    {
+      "seconds": 361.88,
+      "frame": "33-0361.88s.jpg",
+      "lines": [
+        {
+          "text": "The Best Liquidity Sweep",
+          "confidence": 0.9624
+        },
+        {
+          "text": "Indicator I've Ever Seen",
+          "confidence": 0.9596
+        },
+        {
+          "text": "|",
+          "confidence": 0.9432
+        },
+        {
+          "text": "i",
+          "confidence": 0.6465
+        }
+      ]
+    },
+    {
+      "seconds": 372.85,
+      "frame": "34-0372.85s.jpg",
+      "lines": [
+        {
+          "text": "The Best Liquidity Sweep",
+          "confidence": 0.9638
+        },
+        {
+          "text": "Indicator I've Ever Seen",
+          "confidence": 0.9573
+        },
+        {
+          "text": "$",
+          "confidence": 0.8967
+        },
+        {
+          "text": "‘Account Performance",
+          "confidence": 0.8845
+        }
+      ]
+    },
+    {
+      "seconds": 383.82,
+      "frame": "35-0383.82s.jpg",
+      "lines": [
+        {
+          "text": "The Best Liquidity Sweep",
+          "confidence": 0.9614
+        },
+        {
+          "text": "Indicator I've Ever Seen",
+          "confidence": 0.9613
+        }
+      ]
+    }
+  ]
+}

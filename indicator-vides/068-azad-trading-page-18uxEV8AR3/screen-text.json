@@ -1,0 +1,1345 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "8:27",
+          "confidence": 0.9662
+        },
+        {
+          "text": "al (28)",
+          "confidence": 0.6506
+        },
+        {
+          "text": "81,750.00",
+          "confidence": 0.9634
+        },
+        {
+          "text": "@ Bitcoin/ U.S. Dollar e@",
+          "confidence": 0.8128
+        },
+        {
+          "text": "-48.77 (-0.06%)",
+          "confidence": 0.9032
+        },
+        {
+          "text": "81,700.00",
+          "confidence": 0.9628
+        },
+        {
+          "text": "Vv",
+          "confidence": 0.7386
+        },
+        {
+          "text": "81,650.00",
+          "confidence": 0.966
+        },
+        {
+          "text": "81,600.00",
+          "confidence": 0.9663
+        },
+        {
+          "text": "81,550.00",
+          "confidence": 0.964
+        },
+        {
+          "text": "81,500.00",
+          "confidence": 0.966
+        },
+        {
+          "text": "81,400.00",
+          "confidence": 0.9658
+        },
+        {
+          "text": "81,350.00",
+          "confidence": 0.9595
+        },
+        {
+          "text": "81,300.00",
+          "confidence": 0.9689
+        },
+        {
+          "text": "81,700.00",
+          "confidence": 0.966
+        },
+        {
+          "text": "81,650.00",
+          "confidence": 0.9683
+        },
+        {
+          "text": "81,600.00",
+          "confidence": 0.9677
+        },
+        {
+          "text": "81,550.00",
+          "confidence": 0.9454
+        },
+        {
+          "text": "81,500.00",
+          "confidence": 0.9651
+        },
+        {
+          "text": "81,450.00",
+          "confidence": 0.968
+        },
+        {
+          "text": "81,400.00",
+          "confidence": 0.9678
+        },
+        {
+          "text": "81,350.00",
+          "confidence": 0.9672
+        },
+        {
+          "text": "t",
+          "confidence": 0.6591
+        },
+        {
+          "text": "81,300.00",
+          "confidence": 0.9661
+        },
+        {
+          "text": "17",
+          "confidence": 0.8569
+        },
+        {
+          "text": "»",
+          "confidence": 0.9317
+        },
+        {
+          "text": "09:00 AM",
+          "confidence": 0.9649
+        },
+        {
+          "text": "12:00 PM",
+          "confidence": 0.9661
+        },
+        {
+          "text": "03:00 PM",
+          "confidence": 0.9663
+        },
+        {
+          "text": "BTCUSD",
+          "confidence": 0.9106
+        },
+        {
+          "text": "10m",
+          "confidence": 0.9589
+        },
+        {
+          "text": "2",
+          "confidence": 0.5873
+        },
+        {
+          "text": "000",
+          "confidence": 0.7736
+        },
+        {
+          "text": "—®",
+          "confidence": 0.5744
+        },
+        {
+          "text": "Oo",
+          "confidence": 0.9191
+        },
+        {
+          "text": "El",
+          "confidence": 0.6041
+        },
+        {
+          "text": "®",
+          "confidence": 0.7721
+        },
+        {
+          "text": "Watchlist",
+          "confidence": 0.9689
+        },
+        {
+          "text": "Chart",
+          "confidence": 0.9682
+        },
+        {
+          "text": "Menu",
+          "confidence": 0.9609
+        },
+        {
+          "text": "Explore",
+          "confidence": 0.963
+        },
+        {
+          "text": "Community",
+          "confidence": 0.9611
+        }
+      ]
+    },
+    {
+      "seconds": 2.8,
+      "frame": "01-0002.80s.jpg",
+      "lines": [
+        {
+          "text": "8:27",
+          "confidence": 0.9462
+        },
+        {
+          "text": "81,750.00",
+          "confidence": 0.9668
+        },
+        {
+          "text": "@ Bitcoin/ U.S. Dollar e",
+          "confidence": 0.8649
+        },
+        {
+          "text": "-49.29 (-0.06%)",
+          "confidence": 0.8617
+        },
+        {
+          "text": "81,700.00",
+          "confidence": 0.9642
+        },
+        {
+          "text": "Vv",
+          "confidence": 0.843
+        },
+        {
+          "text": "81,650.00",
+          "confidence": 0.9648
+        },
+        {
+          "text": "81,600.00",
+          "confidence": 0.9658
+        },
+        {
+          "text": "81,550.00",
+          "confidence": 0.9626
+        },
+        {
+          "text": "81,500.00",
+          "confidence": 0.9665
+        },
+        {
+          "text": "81,400.00",
+          "confidence": 0.9592
+        },
+        {
+          "text": "81,350.00",
+          "confidence": 0.9631
+        },
+        {
+          "text": "81,300.00",
+          "confidence": 0.9643
+        },
+        {
+          "text": "81,700.00",
+          "confidence": 0.968
+        },
+        {
+          "text": "81,650.00",
+          "confidence": 0.9679
+        },
+        {
+          "text": "81,600.00",
+          "confidence": 0.9629
+        },
+        {
+          "text": "81,550.00",
+          "confidence": 0.9624
+        },
+        {
+          "text": "81,500.00",
+          "confidence": 0.9672
+        },
+        {
+          "text": "81,450.00",
+          "confidence": 0.9678
+        },
+        {
+          "text": "81,400.00",
+          "confidence": 0.9655
+        },
+        {
+          "text": "81,350.00",
+          "confidence": 0.9588
+        },
+        {
+          "text": "t",
+          "confidence": 0.7815
+        },
+        {
+          "text": "81,300.00",
+          "confidence": 0.9651
+        },
+        {
+          "text": "17",
+          "confidence": 0.7913
+        },
+        {
+          "text": "09:00 AM",
+          "confidence": 0.9639
+        },
+        {
+          "text": "12:00 PM",
+          "confidence": 0.9647
+        },
+        {
+          "text": "03:00 PM",
+          "confidence": 0.9575
+        },
+        {
+          "text": "=",
+          "confidence": 0.7104
+        },
+        {
+          "text": "BTCUSD",
+          "confidence": 0.9139
+        },
+        {
+          "text": "10m",
+          "confidence": 0.9627
+        },
+        {
+          "text": "?",
+          "confidence": 0.6215
+        },
+        {
+          "text": "W4",
+          "confidence": 0.5806
+        },
+        {
+          "text": "000",
+          "confidence": 0.8249
+        },
+        {
+          "text": "q",
+          "confidence": 0.7077
+        },
+        {
+          "text": "El",
+          "confidence": 0.5833
+        },
+        {
+          "text": "Watchlist",
+          "confidence": 0.969
+        },
+        {
+          "text": "Chart",
+          "confidence": 0.967
+        },
+        {
+          "text": "Menu",
+          "confidence": 0.9658
+        },
+        {
+          "text": "Explore",
+          "confidence": 0.9673
+        },
+        {
+          "text": "Community",
+          "confidence": 0.9573
+        },
+        {
+          "text": "cy",
+          "confidence": 0.7948
+        }
+      ]
+    },
+    {
+      "seconds": 5.6,
+      "frame": "02-0005.60s.jpg",
+      "lines": [
+        {
+          "text": "8:27",
+          "confidence": 0.9497
+        },
+        {
+          "text": "ll",
+          "confidence": 0.6776
+        },
+        {
+          "text": "81,750.00",
+          "confidence": 0.967
+        },
+        {
+          "text": "@ Bitcoin/ U.S. Dollar",
+          "confidence": 0.9045
+        },
+        {
+          "text": "-48.12 (-0.06%)",
+          "confidence": 0.9037
+        },
+        {
+          "text": "81,700.00",
+          "confidence": 0.96
+        },
+        {
+          "text": "Vv",
+          "confidence": 0.7854
+        },
+        {
+          "text": "81,650.00",
+          "confidence": 0.9646
+        },
+        {
+          "text": "81,600.00",
+          "confidence": 0.9652
+        },
+        {
+          "text": "81,550.00",
+          "confidence": 0.9588
+        },
+        {
+          "text": "|",
+          "confidence": 0.811
+        },
+        {
+          "text": "81,500.00",
+          "confidence": 0.9655
+        },
+        {
+          "text": "4",
+          "confidence": 0.7015
+        },
+        {
+          "text": "81,400.00",
+          "confidence": 0.9655
+        },
+        {
+          "text": "iV",
+          "confidence": 0.5557
+        },
+        {
+          "text": "81,350.00",
+          "confidence": 0.9642
+        },
+        {
+          "text": "81,300.00",
+          "confidence": 0.9687
+        },
+        {
+          "text": "81,700.00",
+          "confidence": 0.9671
+        },
+        {
+          "text": "81,650.00",
+          "confidence": 0.9659
+        },
+        {
+          "text": "81,600.00",
+          "confidence": 0.9639
+        },
+        {
+          "text": "81,550.00",
+          "confidence": 0.9663
+        },
+        {
+          "text": "SX",
+          "confidence": 0.5513
+        },
+        {
+          "text": "81,450.00",
+          "confidence": 0.9677
+        },
+        {
+          "text": "/",
+          "confidence": 0.7028
+        },
+        {
+          "text": "81,400.00",
+          "confidence": 0.9668
+        },
+        {
+          "text": "81,350.00",
+          "confidence": 0.9589
+        },
+        {
+          "text": "81,300.00",
+          "confidence": 0.9638
+        },
+        {
+          "text": "»",
+          "confidence": 0.7553
+        },
+        {
+          "text": "09:00 AM",
+          "confidence": 0.9678
+        },
+        {
+          "text": "12:00 PM",
+          "confidence": 0.9635
+        },
+        {
+          "text": "03:00 PM",
+          "confidence": 0.9528
+        },
+        {
+          "text": "=",
+          "confidence": 0.7116
+        },
+        {
+          "text": "BTCUSD",
+          "confidence": 0.9101
+        },
+        {
+          "text": "10m",
+          "confidence": 0.9624
+        },
+        {
+          "text": "?",
+          "confidence": 0.6611
+        },
+        {
+          "text": "000",
+          "confidence": 0.8443
+        },
+        {
+          "text": "/",
+          "confidence": 0.919
+        },
+        {
+          "text": "Ion",
+          "confidence": 0.6433
+        },
+        {
+          "text": "El",
+          "confidence": 0.6534
+        },
+        {
+          "text": "Watchlist",
+          "confidence": 0.9687
+        },
+        {
+          "text": "Chart",
+          "confidence": 0.9638
+        },
+        {
+          "text": "Menu",
+          "confidence": 0.9663
+        },
+        {
+          "text": "Explore",
+          "confidence": 0.9686
+        },
+        {
+          "text": "Community",
+          "confidence": 0.9604
+        },
+        {
+          "text": "Vi“",
+          "confidence": 0.5752
+        }
+      ]
+    },
+    {
+      "seconds": 8.4,
+      "frame": "03-0008.40s.jpg",
+      "lines": [
+        {
+          "text": "8:28",
+          "confidence": 0.96
+        },
+        {
+          "text": "@ Bitcoin/ U.S. Dollar",
+          "confidence": 0.8925
+        },
+        {
+          "text": "81,750.00",
+          "confidence": 0.9637
+        },
+        {
+          "text": "-48.11 (-0.06%)",
+          "confidence": 0.9028
+        },
+        {
+          "text": "Vv",
+          "confidence": 0.7645
+        },
+        {
+          "text": "81,700.00",
+          "confidence": 0.9689
+        },
+        {
+          "text": "81,650.00",
+          "confidence": 0.9663
+        },
+        {
+          "text": "81,600.00",
+          "confidence": 0.9657
+        },
+        {
+          "text": "81,550.00",
+          "confidence": 0.9655
+        },
+        {
+          "text": "81,500.00",
+          "confidence": 0.9668
+        },
+        {
+          "text": "81,400.00",
+          "confidence": 0.9616
+        },
+        {
+          "text": "81,350.00",
+          "confidence": 0.967
+        },
+        {
+          "text": "81,700.00",
+          "confidence": 0.9661
+        },
+        {
+          "text": "81,650.00",
+          "confidence": 0.9642
+        },
+        {
+          "text": "81,600.00",
+          "confidence": 0.9617
+        },
+        {
+          "text": "81,550.00",
+          "confidence": 0.9673
+        },
+        {
+          "text": "81,500.00",
+          "confidence": 0.9616
+        },
+        {
+          "text": "81,450.00",
+          "confidence": 0.9672
+        },
+        {
+          "text": "81,400.00",
+          "confidence": 0.9681
+        },
+        {
+          "text": "t",
+          "confidence": 0.8724
+        },
+        {
+          "text": "81,350.00",
+          "confidence": 0.9659
+        },
+        {
+          "text": "81,300.00",
+          "confidence": 0.9644
+        },
+        {
+          "text": "17",
+          "confidence": 0.7415
+        },
+        {
+          "text": "03:00 PM",
+          "confidence": 0.9684
+        },
+        {
+          "text": "06:00 PM",
+          "confidence": 0.9649
+        },
+        {
+          "text": "09:00 PM",
+          "confidence": 0.9621
+        },
+        {
+          "text": "BTCUSD",
+          "confidence": 0.9138
+        },
+        {
+          "text": "10m",
+          "confidence": 0.9647
+        },
+        {
+          "text": "000",
+          "confidence": 0.8294
+        },
+        {
+          "text": "El",
+          "confidence": 0.6776
+        },
+        {
+          "text": "Watchlist",
+          "confidence": 0.9689
+        },
+        {
+          "text": "Chart",
+          "confidence": 0.9629
+        },
+        {
+          "text": "Menu",
+          "confidence": 0.9639
+        },
+        {
+          "text": "Explore",
+          "confidence": 0.9661
+        },
+        {
+          "text": "Community",
+          "confidence": 0.9638
+        }
+      ]
+    },
+    {
+      "seconds": 11.2,
+      "frame": "04-0011.20s.jpg",
+      "lines": [
+        {
+          "text": "8:28",
+          "confidence": 0.9558
+        },
+        {
+          "text": "all",
+          "confidence": 0.6245
+        },
+        {
+          "text": "@ Bitcoin/ U.S. Dollar e",
+          "confidence": 0.8344
+        },
+        {
+          "text": "81,750.00",
+          "confidence": 0.9653
+        },
+        {
+          "text": "-47.80 (-0.06%)",
+          "confidence": 0.9041
+        },
+        {
+          "text": "81,700.00",
+          "confidence": 0.9661
+        },
+        {
+          "text": "81,650.00",
+          "confidence": 0.968
+        },
+        {
+          "text": "81,600.00",
+          "confidence": 0.9672
+        },
+        {
+          "text": "81,550.00",
+          "confidence": 0.9615
+        },
+        {
+          "text": "81,500.00",
+          "confidence": 0.9684
+        },
+        {
+          "text": "81,400.00",
+          "confidence": 0.9692
+        },
+        {
+          "text": "81,350.00",
+          "confidence": 0.9649
+        },
+        {
+          "text": "81,700.00",
+          "confidence": 0.9653
+        },
+        {
+          "text": "81,650.00",
+          "confidence": 0.9657
+        },
+        {
+          "text": "81,600.00",
+          "confidence": 0.9631
+        },
+        {
+          "text": "81,550.00",
+          "confidence": 0.9661
+        },
+        {
+          "text": "81,500.00",
+          "confidence": 0.9619
+        },
+        {
+          "text": "81,450.00",
+          "confidence": 0.9679
+        },
+        {
+          "text": "81,400.00",
+          "confidence": 0.9682
+        },
+        {
+          "text": "t",
+          "confidence": 0.7662
+        },
+        {
+          "text": "81,350.00",
+          "confidence": 0.9636
+        },
+        {
+          "text": "81,300.00",
+          "confidence": 0.9656
+        },
+        {
+          "text": "17",
+          "confidence": 0.7998
+        },
+        {
+          "text": "03:00 PM",
+          "confidence": 0.9656
+        },
+        {
+          "text": "06:00 PM",
+          "confidence": 0.9673
+        },
+        {
+          "text": "09:00 PM",
+          "confidence": 0.9636
+        },
+        {
+          "text": "BTCUSD",
+          "confidence": 0.9129
+        },
+        {
+          "text": "10m",
+          "confidence": 0.9636
+        },
+        {
+          "text": "?",
+          "confidence": 0.6412
+        },
+        {
+          "text": "000",
+          "confidence": 0.8361
+        },
+        {
+          "text": "an.",
+          "confidence": 0.577
+        },
+        {
+          "text": "1c",
+          "confidence": 0.6762
+        },
+        {
+          "text": "El",
+          "confidence": 0.6598
+        },
+        {
+          "text": "Watchlist",
+          "confidence": 0.9675
+        },
+        {
+          "text": "Chart",
+          "confidence": 0.9642
+        },
+        {
+          "text": "Menu",
+          "confidence": 0.9652
+        },
+        {
+          "text": "Explore",
+          "confidence": 0.9651
+        },
+        {
+          "text": "Community",
+          "confidence": 0.9602
+        }
+      ]
+    },
+    {
+      "seconds": 14.0,
+      "frame": "05-0014.00s.jpg",
+      "lines": [
+        {
+          "text": "8:28",
+          "confidence": 0.9567
+        },
+        {
+          "text": "all",
+          "confidence": 0.6271
+        },
+        {
+          "text": "@ Bitcoin/ U.S. Dollar",
+          "confidence": 0.8872
+        },
+        {
+          "text": "81,750.00",
+          "confidence": 0.9668
+        },
+        {
+          "text": "-48.76 (-0.06%)",
+          "confidence": 0.8662
+        },
+        {
+          "text": "81,700.00",
+          "confidence": 0.9654
+        },
+        {
+          "text": "81,650.00",
+          "confidence": 0.9668
+        },
+        {
+          "text": "81,600.00",
+          "confidence": 0.9614
+        },
+        {
+          "text": "81,550.00",
+          "confidence": 0.9667
+        },
+        {
+          "text": "]",
+          "confidence": 0.693
+        },
+        {
+          "text": "81,500.00",
+          "confidence": 0.9663
+        },
+        {
+          "text": "81,400.00",
+          "confidence": 0.9667
+        },
+        {
+          "text": "81,350.00",
+          "confidence": 0.9626
+        },
+        {
+          "text": "81,700.00",
+          "confidence": 0.9671
+        },
+        {
+          "text": "81,650.00",
+          "confidence": 0.9648
+        },
+        {
+          "text": "81,600.00",
+          "confidence": 0.9635
+        },
+        {
+          "text": "81,550.00",
+          "confidence": 0.9646
+        },
+        {
+          "text": "81,500.00",
+          "confidence": 0.9682
+        },
+        {
+          "text": "81,450.00",
+          "confidence": 0.9663
+        },
+        {
+          "text": "81,400.00",
+          "confidence": 0.9682
+        },
+        {
+          "text": "81,350.00",
+          "confidence": 0.9636
+        },
+        {
+          "text": "81,300.00",
+          "confidence": 0.9643
+        },
+        {
+          "text": "17",
+          "confidence": 0.7843
+        },
+        {
+          "text": "03:00 PM",
+          "confidence": 0.9647
+        },
+        {
+          "text": "06:00 PM",
+          "confidence": 0.9666
+        },
+        {
+          "text": ":00 PM",
+          "confidence": 0.9311
+        },
+        {
+          "text": "BTCUSD",
+          "confidence": 0.9094
+        },
+        {
+          "text": "10m",
+          "confidence": 0.9604
+        },
+        {
+          "text": "000",
+          "confidence": 0.7749
+        },
+        {
+          "text": "/",
+          "confidence": 0.9067
+        },
+        {
+          "text": "a",
+          "confidence": 0.6583
+        },
+        {
+          "text": "=",
+          "confidence": 0.5639
+        },
+        {
+          "text": "El",
+          "confidence": 0.6374
+        },
+        {
+          "text": "@",
+          "confidence": 0.5745
+        },
+        {
+          "text": "Watchlist",
+          "confidence": 0.968
+        },
+        {
+          "text": "Chart",
+          "confidence": 0.9693
+        },
+        {
+          "text": "Menu",
+          "confidence": 0.9657
+        },
+        {
+          "text": "Explore",
+          "confidence": 0.966
+        },
+        {
+          "text": "Community",
+          "confidence": 0.9632
+        }
+      ]
+    },
+    {
+      "seconds": 16.8,
+      "frame": "06-0016.80s.jpg",
+      "lines": [
+        {
+          "text": "8:28",
+          "confidence": 0.9493
+        },
+        {
+          "text": "ll",
+          "confidence": 0.6666
+        },
+        {
+          "text": "@ Bitcoin/ U.S. Dollar e",
+          "confidence": 0.8195
+        },
+        {
+          "text": "81,750.00",
+          "confidence": 0.967
+        },
+        {
+          "text": "-49.30 (-0.06%)",
+          "confidence": 0.9036
+        },
+        {
+          "text": "81,700.00",
+          "confidence": 0.9643
+        },
+        {
+          "text": "81,650.00",
+          "confidence": 0.9668
+        },
+        {
+          "text": "81,600.00",
+          "confidence": 0.9645
+        },
+        {
+          "text": "81,550.00",
+          "confidence": 0.9645
+        },
+        {
+          "text": "81,500.00",
+          "confidence": 0.9658
+        },
+        {
+          "text": "81,400.00",
+          "confidence": 0.9691
+        },
+        {
+          "text": "| |",
+          "confidence": 0.7679
+        },
+        {
+          "text": "81,350.00",
+          "confidence": 0.9634
+        },
+        {
+          "text": "81,700.00",
+          "confidence": 0.9663
+        },
+        {
+          "text": "81,650.00",
+          "confidence": 0.9632
+        },
+        {
+          "text": "81,600.00",
+          "confidence": 0.962
+        },
+        {
+          "text": "81,550.00",
+          "confidence": 0.9645
+        },
+        {
+          "text": "81,500.00",
+          "confidence": 0.9673
+        },
+        {
+          "text": "81,450.00",
+          "confidence": 0.9665
+        },
+        {
+          "text": "81,400.00",
+          "confidence": 0.9667
+        },
+        {
+          "text": "81,350.00",
+          "confidence": 0.9596
+        },
+        {
+          "text": "81,300.00",
+          "confidence": 0.9646
+        },
+        {
+          "text": "17",
+          "confidence": 0.8598
+        },
+        {
+          "text": "03:00 PM",
+          "confidence": 0.9616
+        },
+        {
+          "text": "06:00 PM",
+          "confidence": 0.9668
+        },
+        {
+          "text": "00 PM",
+          "confidence": 0.9614
+        },
+        {
+          "text": "BTCUSD",
+          "confidence": 0.9136
+        },
+        {
+          "text": "10m",
+          "confidence": 0.9644
+        },
+        {
+          "text": "?",
+          "confidence": 0.6959
+        },
+        {
+          "text": "W4",
+          "confidence": 0.5552
+        },
+        {
+          "text": "000",
+          "confidence": 0.8805
+        },
+        {
+          "text": "/",
+          "confidence": 0.8755
+        },
+        {
+          "text": "an",
+          "confidence": 0.6364
+        },
+        {
+          "text": "El",
+          "confidence": 0.6616
+        },
+        {
+          "text": "Watchlist",
+          "confidence": 0.9669
+        },
+        {
+          "text": "Chart",
+          "confidence": 0.9694
+        },
+        {
+          "text": "Menu",
+          "confidence": 0.964
+        },
+        {
+          "text": "Explore",
+          "confidence": 0.9687
+        },
+        {
+          "text": "Community",
+          "confidence": 0.9593
+        },
+        {
+          "text": "cy)",
+          "confidence": 0.661
+        }
+      ]
+    },
+    {
+      "seconds": 19.6,
+      "frame": "07-0019.60s.jpg",
+      "lines": [
+        {
+          "text": "8:28",
+          "confidence": 0.9493
+        },
+        {
+          "text": "al 27)",
+          "confidence": 0.7709
+        },
+        {
+          "text": "@ Bitcoin/ U.S. Dollar",
+          "confidence": 0.8939
+        },
+        {
+          "text": "81,750.00",
+          "confidence": 0.9671
+        },
+        {
+          "text": "-48.38 (-0.06%)",
+          "confidence": 0.8882
+        },
+        {
+          "text": "Vv",
+          "confidence": 0.8113
+        },
+        {
+          "text": "81,700.00",
+          "confidence": 0.965
+        },
+        {
+          "text": "81,650.00",
+          "confidence": 0.9657
+        },
+        {
+          "text": "81,600.00",
+          "confidence": 0.9639
+        },
+        {
+          "text": "fi",
+          "confidence": 0.8217
+        },
+        {
+          "text": "i",
+          "confidence": 0.7448
+        },
+        {
+          "text": "81,550.00",
+          "confidence": 0.9666
+        },
+        {
+          "text": "]",
+          "confidence": 0.7289
+        },
+        {
+          "text": "81,500.00",
+          "confidence": 0.9675
+        },
+        {
+          "text": "|",
+          "confidence": 0.5573
+        },
+        {
+          "text": "81,400.00",
+          "confidence": 0.9632
+        },
+        {
+          "text": "A",
+          "confidence": 0.5563
+        },
+        {
+          "text": "1",
+          "confidence": 0.6129
+        },
+        {
+          "text": "81,350.00",
+          "confidence": 0.9631
+        },
+        {
+          "text": "81,700.00",
+          "confidence": 0.9659
+        },
+        {
+          "text": "81,650.00",
+          "confidence": 0.966
+        },
+        {
+          "text": "81,600.00",
+          "confidence": 0.962
+        },
+        {
+          "text": "81,550.00",
+          "confidence": 0.9644
+        },
+        {
+          "text": "81,500.00",
+          "confidence": 0.959
+        },
+        {
+          "text": "81,450.00",
+          "confidence": 0.9647
+        },
+        {
+          "text": "81,400.00",
+          "confidence": 0.9637
+        },
+        {
+          "text": "t",
+          "confidence": 0.6278
+        },
+        {
+          "text": "81,350.00",
+          "confidence": 0.9653
+        },
+        {
+          "text": "81,300.00",
+          "confidence": 0.9664
+        },
+        {
+          "text": "17",
+          "confidence": 0.7327
+        },
+        {
+          "text": "03:00 PM",
+          "confidence": 0.9602
+        },
+        {
+          "text": "06:00 PM",
+          "confidence": 0.9654
+        },
+        {
+          "text": "09:00 PM",
+          "confidence": 0.9633
+        },
+        {
+          "text": "BTCUSD",
+          "confidence": 0.9145
+        },
+        {
+          "text": "10m",
+          "confidence": 0.9596
+        },
+        {
+          "text": "000",
+          "confidence": 0.8714
+        },
+        {
+          "text": "aq",
+          "confidence": 0.5638
+        },
+        {
+          "text": "El",
+          "confidence": 0.6405
+        },
+        {
+          "text": "Watchlist",
+          "confidence": 0.9681
+        },
+        {
+          "text": "Chart",
+          "confidence": 0.9641
+        },
+        {
+          "text": "Menu",
+          "confidence": 0.964
+        },
+        {
+          "text": "Explore",
+          "confidence": 0.9631
+        },
+        {
+          "text": "Community",
+          "confidence": 0.9587
+        }
+      ]
+    }
+  ]
+}

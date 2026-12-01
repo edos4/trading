@@ -1,0 +1,255 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:29:47.933904+00:00",
+  "language": "en",
+  "language_probability": 0.9958756566047668,
+  "duration": 114.8676875,
+  "segments": [
+    {
+      "start": 0.02,
+      "end": 4.62,
+      "text": "Gold traders, if you're not watching this chart right now, you need to pay attention.",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.222
+    },
+    {
+      "start": 4.62,
+      "end": 6.22,
+      "text": "Something important is developing.",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.222
+    },
+    {
+      "start": 6.22,
+      "end": 9.7,
+      "text": "Because what just happened over the last 48 hours is not normal.",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.222
+    },
+    {
+      "start": 9.7,
+      "end": 16.46,
+      "text": "Gold has gone from $4,400 to $4,131 in two days.",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.222
+    },
+    {
+      "start": 16.46,
+      "end": 18.66,
+      "text": "That is a massive, violent breakdown.",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.222
+    },
+    {
+      "start": 18.66,
+      "end": 22.9,
+      "text": "And I'm gonna break down exactly why, level by level, so you know what's coming next.",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.222
+    },
+    {
+      "start": 22.9,
+      "end": 24.34,
+      "text": "First, the trend lines.",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.222
+    },
+    {
+      "start": 24.34,
+      "end": 25.54,
+      "text": "Look at this chart.",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.222
+    },
+    {
+      "start": 25.54,
+      "end": 28.66,
+      "text": "Gold topped out exactly where two major trend lines crossed.",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.222
+    },
+    {
+      "start": 28.66,
+      "end": 34.94,
+      "text": "at $4,690 in September. That was the top, that was the signal. And since then, it's",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.333
+    },
+    {
+      "start": 34.94,
+      "end": 39.26,
+      "text": "been one-way traffic down. Yesterday, gold sliced clean through the rising trendline",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.333
+    },
+    {
+      "start": 39.26,
+      "end": 43.5,
+      "text": "that it held since June. That trendline is gone, and when a trendline like that breaks",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.333
+    },
+    {
+      "start": 43.5,
+      "end": 46.9,
+      "text": "with this much force, it usually doesn't stop at the first level.",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.333
+    },
+    {
+      "start": 46.9,
+      "end": 52.66,
+      "text": "Now, support and resistance. The $4,400 zone, that's dead. That's resistance",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.333
+    },
+    {
+      "start": 52.66,
+      "end": 57.66,
+      "text": "now. Gold is trading nearly $300 below it. The only thing standing between here",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.333
+    },
+    {
+      "start": 57.66,
+      "end": 62.32,
+      "text": "And a much bigger move is this gray line right around $4,100.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.059
+    },
+    {
+      "start": 62.32,
+      "end": 63.32,
+      "text": "And guess what?",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.059
+    },
+    {
+      "start": 63.32,
+      "end": 65.8,
+      "text": "Gold is testing it right now as we speak.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.059
+    },
+    {
+      "start": 65.8,
+      "end": 70.68,
+      "text": "If that breaks, the next stop is the big one, the $4,000 psychological level.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.059
+    },
+    {
+      "start": 70.68,
+      "end": 76.54,
+      "text": "And if that goes, we're talking about the yearly low sitting all the way down at $3,942.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.059
+    },
+    {
+      "start": 76.54,
+      "end": 79.98,
+      "text": "And here's the part that should really get your attention, the moving averages.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.059
+    },
+    {
+      "start": 79.98,
+      "end": 85.2,
+      "text": "Every single moving average, the 50, the 100, the 200 is stacked above price with",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.059
+    },
+    {
+      "start": 85.2,
+      "end": 86.6,
+      "text": "massive separation.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.059
+    },
+    {
+      "start": 86.6,
+      "end": 88.5,
+      "text": "This is not a healthy pullback.",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 88.5,
+      "end": 92.14,
+      "text": "This is a market in a genuine downtrend, and every single technical signal is screaming",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 92.14,
+      "end": 93.22,
+      "text": "the same thing.",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 93.22,
+      "end": 94.7,
+      "text": "So here's the bottom line.",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 94.7,
+      "end": 96.62,
+      "text": "Bias is bearish, full stop.",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 96.62,
+      "end": 99.62,
+      "text": "The key battle right now is $4,100.",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 99.62,
+      "end": 101.58,
+      "text": "Hold it, and we might get a bounce.",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 101.58,
+      "end": 104.62,
+      "text": "Lose it, and $4,000 comes into play fast.",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 104.62,
+      "end": 109.78,
+      "text": "If gold breaks below $4,100 today, you are watching history happen in real time.",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 109.78,
+      "end": 113.02,
+      "text": "Follow now, because tomorrow's update is going to tell you exactly what happened at",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 113.02,
+      "end": 114.02,
+      "text": "this level.",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 114.02,
+      "end": 114.66,
+      "text": "trend fire.",
+      "avg_logprob": -0.716,
+      "no_speech_prob": 0.372
+    }
+  ]
+}

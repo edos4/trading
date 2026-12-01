@@ -1,0 +1,197 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Al Can't Save You From Your",
+          "confidence": 0.9593
+        },
+        {
+          "text": "Own Trading Mistakes",
+          "confidence": 0.961
+        },
+        {
+          "text": "»",
+          "confidence": 0.872
+        },
+        {
+          "text": "—",
+          "confidence": 0.6273
+        },
+        {
+          "text": "==",
+          "confidence": 0.5738
+        },
+        {
+          "text": "=",
+          "confidence": 0.7625
+        },
+        {
+          "text": "|",
+          "confidence": 0.9443
+        },
+        {
+          "text": "|",
+          "confidence": 0.8404
+        },
+        {
+          "text": "|",
+          "confidence": 0.6169
+        }
+      ]
+    },
+    {
+      "seconds": 3.99,
+      "frame": "01-0003.99s.jpg",
+      "lines": [
+        {
+          "text": "Al Can't Save You From Your",
+          "confidence": 0.9593
+        },
+        {
+          "text": "Own Trading Mistakes",
+          "confidence": 0.961
+        },
+        {
+          "text": "~",
+          "confidence": 0.5751
+        },
+        {
+          "text": "not fix",
+          "confidence": 0.9538
+        }
+      ]
+    },
+    {
+      "seconds": 7.99,
+      "frame": "02-0007.99s.jpg",
+      "lines": [
+        {
+          "text": "Al Can't Save You From Your",
+          "confidence": 0.958
+        },
+        {
+          "text": "Own Trading Mistakes",
+          "confidence": 0.961
+        }
+      ]
+    },
+    {
+      "seconds": 11.98,
+      "frame": "03-0011.98s.jpg",
+      "lines": [
+        {
+          "text": "Al Can't Save You From Your",
+          "confidence": 0.9604
+        },
+        {
+          "text": "Own Trading Mistakes",
+          "confidence": 0.9615
+        }
+      ]
+    },
+    {
+      "seconds": 15.97,
+      "frame": "04-0015.97s.jpg",
+      "lines": [
+        {
+          "text": "Al Can't Save You From Your",
+          "confidence": 0.9604
+        },
+        {
+          "text": "Own Trading Mistakes",
+          "confidence": 0.9614
+        },
+        {
+          "text": "ey",
+          "confidence": 0.6451
+        },
+        {
+          "text": "|",
+          "confidence": 0.857
+        }
+      ]
+    },
+    {
+      "seconds": 19.96,
+      "frame": "05-0019.96s.jpg",
+      "lines": [
+        {
+          "text": "Al Can't Save You From Your",
+          "confidence": 0.9604
+        },
+        {
+          "text": "Own Trading Mistakes",
+          "confidence": 0.9611
+        },
+        {
+          "text": "2",
+          "confidence": 0.9602
+        },
+        {
+          "text": "gooc",
+          "confidence": 0.7534
+        },
+        {
+          "text": "4",
+          "confidence": 0.8197
+        }
+      ]
+    },
+    {
+      "seconds": 23.96,
+      "frame": "06-0023.96s.jpg",
+      "lines": [
+        {
+          "text": "Al Can't Save You From Your",
+          "confidence": 0.9571
+        },
+        {
+          "text": "Own Trading Mistakes",
+          "confidence": 0.9631
+        },
+        {
+          "text": "=",
+          "confidence": 0.5853
+        },
+        {
+          "text": "|",
+          "confidence": 0.6114
+        }
+      ]
+    },
+    {
+      "seconds": 27.95,
+      "frame": "07-0027.95s.jpg",
+      "lines": [
+        {
+          "text": "Al Can't Save You From Your",
+          "confidence": 0.9569
+        },
+        {
+          "text": "Own Trading Mistakes",
+          "confidence": 0.9625
+        },
+        {
+          "text": "right now",
+          "confidence": 0.9643
+        },
+        {
+          "text": "1",
+          "confidence": 0.6935
+        },
+        {
+          "text": ")",
+          "confidence": 0.7218
+        },
+        {
+          "text": "/",
+          "confidence": 0.7776
+        }
+      ]
+    }
+  ]
+}

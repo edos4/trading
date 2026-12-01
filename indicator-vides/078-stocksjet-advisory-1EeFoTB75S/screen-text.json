@@ -1,0 +1,137 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "What is a",
+          "confidence": 0.7346
+        },
+        {
+          "text": "|",
+          "confidence": 0.6447
+        }
+      ]
+    },
+    {
+      "seconds": 4.0,
+      "frame": "01-0004.00s.jpg",
+      "lines": [
+        {
+          "text": "When price creates a",
+          "confidence": 0.9574
+        },
+        {
+          "text": "later returns to",
+          "confidence": 0.956
+        }
+      ]
+    },
+    {
+      "seconds": 8.0,
+      "frame": "02-0008.00s.jpg",
+      "lines": [
+        {
+          "text": "that zone is called MITIGATED",
+          "confidence": 0.9555
+        }
+      ]
+    },
+    {
+      "seconds": 12.01,
+      "frame": "03-0012.01s.jpg",
+      "lines": [
+        {
+          "text": "First identify a zone like a",
+          "confidence": 0.9609
+        }
+      ]
+    },
+    {
+      "seconds": 16.01,
+      "frame": "04-0016.01s.jpg",
+      "lines": [
+        {
+          "text": "SUPPLY ZONE",
+          "confidence": 0.9644
+        },
+        {
+          "text": "ORDER BLOCK",
+          "confidence": 0.9587
+        }
+      ]
+    },
+    {
+      "seconds": 20.01,
+      "frame": "05-0020.01s.jpg",
+      "lines": [
+        {
+          "text": "then wait for price to move away",
+          "confidence": 0.9641
+        },
+        {
+          "text": "and later RETURN to that ZONE",
+          "confidence": 0.9625
+        },
+        {
+          "text": "Supply",
+          "confidence": 0.9683
+        },
+        {
+          "text": "FVG",
+          "confidence": 0.9111
+        }
+      ]
+    },
+    {
+      "seconds": 24.01,
+      "frame": "06-0024.01s.jpg",
+      "lines": [
+        {
+          "text": "when price interacts with it",
+          "confidence": 0.9561
+        },
+        {
+          "text": "the zone becomes",
+          "confidence": 0.9633
+        },
+        {
+          "text": "MITIGATED",
+          "confidence": 0.9564
+        },
+        {
+          "text": "Supply",
+          "confidence": 0.9686
+        },
+        {
+          "text": "OB",
+          "confidence": 0.9601
+        },
+        {
+          "text": "FVG",
+          "confidence": 0.9096
+        },
+        {
+          "text": "1",
+          "confidence": 0.5608
+        }
+      ]
+    },
+    {
+      "seconds": 28.02,
+      "frame": "07-0028.02s.jpg",
+      "lines": [
+        {
+          "text": "STOCKSJET",
+          "confidence": 0.9075
+        },
+        {
+          "text": "Follown us on",
+          "confidence": 0.9468
+        }
+      ]
+    }
+  ]
+}

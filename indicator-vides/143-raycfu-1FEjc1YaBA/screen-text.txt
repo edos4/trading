@@ -1,0 +1,221 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+ow to build
+ia
+\
+|
+\\
+
+[5.88s frame 01-0005.88s.jpg]
+BRIDGEWATER
+4% BRIGADE
+| CAMPBELL
+& COMPANY
+|
+CITADEL
+&Co
+Ns
+EISNERAMPER
+DIFESA
+—
+Part
+(a) GoldenTree
+Goldman
+4
+funds spend
+of dollars a year
+
+[11.75s frame 02-0011.75s.jpg]
+Self-improving loop - overnight run
+Running
+Research
+Generation
+Code rewrites
+Best Sharpe
+Last result
+4
+1.77
++13.5%
+Code
+Deploy
+Lost money > rewrite
+@ Profitable @ Best so far
+GENERATION
+11
+Rewrite
+running...
+Backtest
+1
+ee
+Autopsy
+aeneration >
++5
+tune Lookback 14+12
+7% v keep
+-2
+xX
+size = risk / atr_pct
++1
+v keep
+widen trail
++11.8% v keep
+promote candidate to paper
++7.0% v keep
+tune Lookh=
++6.6% v keep
+widen
+_
+‘ale
+Urns thatentire cy
+loop
+
+[17.63s frame 03-0017.63s.jpg]
+Five-year stress test
+Passed
+Total return
+Max drawdown
+Sharpe
+vs S&P-like bench
++112%
+-16.9%
+1.38
++158 pts
+= Strategy Benchmark
+2022 rate shock
+Banking stress
+Tariff selloff
+1]
+Jv
+pon
+=
+021
+022
+2023
+2025
+21
+@ Connected to Alpaca - paper account verified
+@
+q
+2
+yCar
+market
+TY
+«
+my
+AS
+N
+
+[23.51s frame 04-0023.51s.jpg]
+@ Loaded 214 trades - 126 losers
+@ Found the 5 worst losses
+Symbol
+Date
+Entry
+Context
+P&L
+NVDA
+May 9, 2022
+RSI 28
+Bought as price broke below 200-
+-11.2%
+day
+TSLA
+Sep 26, 2022
+RSI 27
+Entry 2 days before earnings gap
+-9.8%
+AMZN
+Nov 3, 2022
+RSI 29
+-8.7%
+ATR 6.1% - RSI still falling
+AAPL
+RSI 24
+Bank-stre
+-7.9%
+Mar 13, 2023
+op slipped
+i
+TSLA
+Apr 3, 2025
+RSI 22
+knife
+-12.4%
+Clustering failure modes across all 126 losers...
+q
+|
+<
+t
+d
+he
+Swherethe bot
+we
+>
+4
+wi
+rig
+=
+ar
+
+[29.39s frame 05-0029.39s.jpg]
+Looks good. Deploy v2 live, but hard-code the risk rules so the model can never touch
+them.
+Done. I'm writing the limits as frozen constants in a separate risk layer:
+risk_rules.py
+#
+ealed, read-only, outside the model sandbox
+@dataclass(Frozen=True)
+4
+&
+the agentthendeploysit
+live with hardcoded
+air
+wor
+New
+09 2°
+
+[35.26s frame 06-0035.26s.jpg]
+© 27 failed strategies on disk - 6 failure patterns
+strategies.db failures
+SELECT
+COUNT(*),
+dd) FROM failures GROUP BY patti
+ORDER BY 2 DESC,
+Patte
+Count
+Avg
+Last seen
+Falling-knife entries
+27.
+#35
+Chasing earnings gaps
+19.6
+#28
+Whipsaw in range regimes
+#25
+t
+A
+“
+local
+|
+iw
+wy
+\
+al
+\
+
+[41.14s frame 07-0041.14s.jpg]
+4
+>
+Sth
+\
+\\
+
+[47.02s frame 08-0047.02s.jpg]
+|
+-
+W
+with tec
+and Al
+Sth

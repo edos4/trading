@@ -1,0 +1,701 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "DESCENDING",
+          "confidence": 0.9668
+        },
+        {
+          "text": "ASCENDING",
+          "confidence": 0.9684
+        },
+        {
+          "text": "CHANNEL",
+          "confidence": 0.9679
+        },
+        {
+          "text": "CHANNEL",
+          "confidence": 0.9657
+        },
+        {
+          "text": "RECTANGLE",
+          "confidence": 0.9639
+        },
+        {
+          "text": "|",
+          "confidence": 0.8738
+        },
+        {
+          "text": "|",
+          "confidence": 0.6647
+        },
+        {
+          "text": "SYMMETRICAL",
+          "confidence": 0.9647
+        },
+        {
+          "text": "TRIANGLE",
+          "confidence": 0.9663
+        },
+        {
+          "text": "ASCENDING",
+          "confidence": 0.9629
+        },
+        {
+          "text": "TRIANGLE",
+          "confidence": 0.9648
+        },
+        {
+          "text": "DESCENDING",
+          "confidence": 0.96
+        },
+        {
+          "text": "TRIANGLE",
+          "confidence": 0.9652
+        },
+        {
+          "text": "|",
+          "confidence": 0.6884
+        },
+        {
+          "text": "HEAD &",
+          "confidence": 0.9261
+        },
+        {
+          "text": "INVERTED",
+          "confidence": 0.9673
+        },
+        {
+          "text": "DOUBLE TOP",
+          "confidence": 0.9528
+        },
+        {
+          "text": "SHOULDER",
+          "confidence": 0.9664
+        },
+        {
+          "text": "SHOULDER",
+          "confidence": 0.9688
+        },
+        {
+          "text": "HEAD &",
+          "confidence": 0.9186
+        }
+      ]
+    },
+    {
+      "seconds": 0.7,
+      "frame": "01-0000.70s.jpg",
+      "lines": [
+        {
+          "text": "DESCENDING",
+          "confidence": 0.9668
+        },
+        {
+          "text": "ASCENDING",
+          "confidence": 0.9684
+        },
+        {
+          "text": "CHANNEL",
+          "confidence": 0.9679
+        },
+        {
+          "text": "CHANNEL",
+          "confidence": 0.9657
+        },
+        {
+          "text": "RECTANGLE",
+          "confidence": 0.9639
+        },
+        {
+          "text": "|",
+          "confidence": 0.8738
+        },
+        {
+          "text": "|",
+          "confidence": 0.6647
+        },
+        {
+          "text": "SYMMETRICAL",
+          "confidence": 0.9647
+        },
+        {
+          "text": "TRIANGLE",
+          "confidence": 0.9663
+        },
+        {
+          "text": "ASCENDING",
+          "confidence": 0.9629
+        },
+        {
+          "text": "TRIANGLE",
+          "confidence": 0.9648
+        },
+        {
+          "text": "DESCENDING",
+          "confidence": 0.96
+        },
+        {
+          "text": "TRIANGLE",
+          "confidence": 0.9652
+        },
+        {
+          "text": "|",
+          "confidence": 0.6884
+        },
+        {
+          "text": "HEAD &",
+          "confidence": 0.9261
+        },
+        {
+          "text": "INVERTED",
+          "confidence": 0.9673
+        },
+        {
+          "text": "DOUBLE TOP",
+          "confidence": 0.9528
+        },
+        {
+          "text": "SHOULDER",
+          "confidence": 0.9664
+        },
+        {
+          "text": "SHOULDER",
+          "confidence": 0.9688
+        },
+        {
+          "text": "HEAD &",
+          "confidence": 0.9186
+        }
+      ]
+    },
+    {
+      "seconds": 1.4,
+      "frame": "02-0001.40s.jpg",
+      "lines": [
+        {
+          "text": "DESCENDING",
+          "confidence": 0.965
+        },
+        {
+          "text": "ASCENDING",
+          "confidence": 0.9626
+        },
+        {
+          "text": "CHANNEL",
+          "confidence": 0.9689
+        },
+        {
+          "text": "CHANNEL",
+          "confidence": 0.966
+        },
+        {
+          "text": "RECTANGLE",
+          "confidence": 0.9626
+        },
+        {
+          "text": "|",
+          "confidence": 0.6007
+        },
+        {
+          "text": "SYMMETRICAL",
+          "confidence": 0.9669
+        },
+        {
+          "text": "TRIANGLE",
+          "confidence": 0.9645
+        },
+        {
+          "text": "ASCENDING",
+          "confidence": 0.9645
+        },
+        {
+          "text": "TRIANGLE",
+          "confidence": 0.9629
+        },
+        {
+          "text": "DESCENDING",
+          "confidence": 0.9636
+        },
+        {
+          "text": "TRIANGLE",
+          "confidence": 0.963
+        },
+        {
+          "text": "|",
+          "confidence": 0.6016
+        },
+        {
+          "text": "|",
+          "confidence": 0.6834
+        },
+        {
+          "text": "HEAD &",
+          "confidence": 0.9177
+        },
+        {
+          "text": "INVERTED",
+          "confidence": 0.9662
+        },
+        {
+          "text": "DOUBLE TOP",
+          "confidence": 0.9526
+        },
+        {
+          "text": "SHOULDER",
+          "confidence": 0.9669
+        },
+        {
+          "text": "SHOULDER",
+          "confidence": 0.9685
+        },
+        {
+          "text": "HEAD &",
+          "confidence": 0.9146
+        }
+      ]
+    },
+    {
+      "seconds": 2.09,
+      "frame": "03-0002.09s.jpg",
+      "lines": [
+        {
+          "text": "DESCENDING",
+          "confidence": 0.9663
+        },
+        {
+          "text": "ASCENDING",
+          "confidence": 0.9651
+        },
+        {
+          "text": "CHANNEL",
+          "confidence": 0.9673
+        },
+        {
+          "text": "CHANNEL",
+          "confidence": 0.9652
+        },
+        {
+          "text": "RECTANGLE",
+          "confidence": 0.9632
+        },
+        {
+          "text": "|",
+          "confidence": 0.9534
+        },
+        {
+          "text": "|",
+          "confidence": 0.9
+        },
+        {
+          "text": "SYMMETRICAL",
+          "confidence": 0.9626
+        },
+        {
+          "text": "ASCENDING",
+          "confidence": 0.9623
+        },
+        {
+          "text": "DESCENDING",
+          "confidence": 0.9239
+        },
+        {
+          "text": "TRIANGLE",
+          "confidence": 0.9639
+        },
+        {
+          "text": "TRIANGLE",
+          "confidence": 0.9653
+        },
+        {
+          "text": "TRIANGLE",
+          "confidence": 0.9608
+        },
+        {
+          "text": "|",
+          "confidence": 0.9638
+        },
+        {
+          "text": "HEAD &",
+          "confidence": 0.9318
+        },
+        {
+          "text": "INVERTED",
+          "confidence": 0.9673
+        },
+        {
+          "text": "DOUBLE TOP",
+          "confidence": 0.951
+        },
+        {
+          "text": "SHOULDER",
+          "confidence": 0.966
+        },
+        {
+          "text": "SHOULDER",
+          "confidence": 0.9688
+        },
+        {
+          "text": "&",
+          "confidence": 0.9316
+        }
+      ]
+    },
+    {
+      "seconds": 2.79,
+      "frame": "04-0002.79s.jpg",
+      "lines": [
+        {
+          "text": "DESCENDING",
+          "confidence": 0.9663
+        },
+        {
+          "text": "ASCENDING",
+          "confidence": 0.9651
+        },
+        {
+          "text": "CHANNEL",
+          "confidence": 0.9673
+        },
+        {
+          "text": "CHANNEL",
+          "confidence": 0.9652
+        },
+        {
+          "text": "RECTANGLE",
+          "confidence": 0.9632
+        },
+        {
+          "text": "|",
+          "confidence": 0.9534
+        },
+        {
+          "text": "|",
+          "confidence": 0.9
+        },
+        {
+          "text": "SYMMETRICAL",
+          "confidence": 0.9626
+        },
+        {
+          "text": "ASCENDING",
+          "confidence": 0.9623
+        },
+        {
+          "text": "DESCENDING",
+          "confidence": 0.9239
+        },
+        {
+          "text": "TRIANGLE",
+          "confidence": 0.9639
+        },
+        {
+          "text": "TRIANGLE",
+          "confidence": 0.9653
+        },
+        {
+          "text": "TRIANGLE",
+          "confidence": 0.9608
+        },
+        {
+          "text": "|",
+          "confidence": 0.9638
+        },
+        {
+          "text": "HEAD &",
+          "confidence": 0.9318
+        },
+        {
+          "text": "INVERTED",
+          "confidence": 0.9673
+        },
+        {
+          "text": "DOUBLE TOP",
+          "confidence": 0.951
+        },
+        {
+          "text": "SHOULDER",
+          "confidence": 0.966
+        },
+        {
+          "text": "SHOULDER",
+          "confidence": 0.9688
+        },
+        {
+          "text": "&",
+          "confidence": 0.9316
+        }
+      ]
+    },
+    {
+      "seconds": 3.49,
+      "frame": "05-0003.49s.jpg",
+      "lines": [
+        {
+          "text": "=",
+          "confidence": 0.7377
+        },
+        {
+          "text": "DESCENDING",
+          "confidence": 0.9661
+        },
+        {
+          "text": "ASCENDING",
+          "confidence": 0.9652
+        },
+        {
+          "text": "CHANNEL",
+          "confidence": 0.9674
+        },
+        {
+          "text": "CHANNEL",
+          "confidence": 0.9658
+        },
+        {
+          "text": "RECTANGLE",
+          "confidence": 0.963
+        },
+        {
+          "text": "SYMMETRICAL",
+          "confidence": 0.9659
+        },
+        {
+          "text": "TRIANGLE",
+          "confidence": 0.964
+        },
+        {
+          "text": "ASCENDING",
+          "confidence": 0.9625
+        },
+        {
+          "text": "TRIANGLE",
+          "confidence": 0.9629
+        },
+        {
+          "text": "DESCENDING",
+          "confidence": 0.9598
+        },
+        {
+          "text": "TRIANGLE",
+          "confidence": 0.9617
+        },
+        {
+          "text": "|",
+          "confidence": 0.8442
+        },
+        {
+          "text": "|",
+          "confidence": 0.6804
+        },
+        {
+          "text": "HEAD &",
+          "confidence": 0.9222
+        },
+        {
+          "text": "INVERTED",
+          "confidence": 0.9659
+        },
+        {
+          "text": "DOUBLE TOP",
+          "confidence": 0.9563
+        },
+        {
+          "text": "SHOULDER",
+          "confidence": 0.9666
+        },
+        {
+          "text": "SHOULDER",
+          "confidence": 0.9686
+        },
+        {
+          "text": "HEAD &",
+          "confidence": 0.9225
+        }
+      ]
+    },
+    {
+      "seconds": 4.19,
+      "frame": "06-0004.19s.jpg",
+      "lines": [
+        {
+          "text": "=",
+          "confidence": 0.7354
+        },
+        {
+          "text": "DESCENDING",
+          "confidence": 0.9661
+        },
+        {
+          "text": "ASCENDING",
+          "confidence": 0.9622
+        },
+        {
+          "text": "CHANNEL",
+          "confidence": 0.9687
+        },
+        {
+          "text": "CHANNEL",
+          "confidence": 0.9654
+        },
+        {
+          "text": "RECTANGLE",
+          "confidence": 0.9643
+        },
+        {
+          "text": "|",
+          "confidence": 0.8968
+        },
+        {
+          "text": "SYMMETRICAL",
+          "confidence": 0.9659
+        },
+        {
+          "text": "ASCENDING",
+          "confidence": 0.961
+        },
+        {
+          "text": "DESCENDING",
+          "confidence": 0.9592
+        },
+        {
+          "text": "TRIANGLE",
+          "confidence": 0.964
+        },
+        {
+          "text": "TRIANGLE",
+          "confidence": 0.9634
+        },
+        {
+          "text": "TRIANGLE",
+          "confidence": 0.9634
+        },
+        {
+          "text": "—— |",
+          "confidence": 0.7012
+        },
+        {
+          "text": "|",
+          "confidence": 0.9646
+        },
+        {
+          "text": "HEAD &",
+          "confidence": 0.9222
+        },
+        {
+          "text": "INVERTED",
+          "confidence": 0.9651
+        },
+        {
+          "text": "SHOULDER",
+          "confidence": 0.9643
+        },
+        {
+          "text": "&",
+          "confidence": 0.9317
+        },
+        {
+          "text": "DOUBLE TOP",
+          "confidence": 0.9534
+        },
+        {
+          "text": "SHOULDER",
+          "confidence": 0.9677
+        }
+      ]
+    },
+    {
+      "seconds": 4.88,
+      "frame": "07-0004.88s.jpg",
+      "lines": [
+        {
+          "text": "=",
+          "confidence": 0.7209
+        },
+        {
+          "text": "DESCENDING",
+          "confidence": 0.9661
+        },
+        {
+          "text": "ASCENDING",
+          "confidence": 0.9622
+        },
+        {
+          "text": "CHANNEL",
+          "confidence": 0.9687
+        },
+        {
+          "text": "CHANNEL",
+          "confidence": 0.9654
+        },
+        {
+          "text": "RECTANGLE",
+          "confidence": 0.9639
+        },
+        {
+          "text": "|",
+          "confidence": 0.8863
+        },
+        {
+          "text": "SYMMETRICAL",
+          "confidence": 0.9659
+        },
+        {
+          "text": "ASCENDING",
+          "confidence": 0.961
+        },
+        {
+          "text": "DESCENDING",
+          "confidence": 0.9592
+        },
+        {
+          "text": "TRIANGLE",
+          "confidence": 0.964
+        },
+        {
+          "text": "TRIANGLE",
+          "confidence": 0.9634
+        },
+        {
+          "text": "TRIANGLE",
+          "confidence": 0.9634
+        },
+        {
+          "text": "—— |",
+          "confidence": 0.7012
+        },
+        {
+          "text": "|",
+          "confidence": 0.9646
+        },
+        {
+          "text": "HEAD &",
+          "confidence": 0.9222
+        },
+        {
+          "text": "INVERTED",
+          "confidence": 0.9651
+        },
+        {
+          "text": "SHOULDER",
+          "confidence": 0.9643
+        },
+        {
+          "text": "&",
+          "confidence": 0.9317
+        },
+        {
+          "text": "DOUBLE TOP",
+          "confidence": 0.9534
+        },
+        {
+          "text": "SHOULDER",
+          "confidence": 0.9677
+        }
+      ]
+    }
+  ]
+}

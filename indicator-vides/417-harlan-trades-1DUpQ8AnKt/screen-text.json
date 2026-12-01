@@ -1,0 +1,173 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Viarkat!",
+          "confidence": 0.7929
+        },
+        {
+          "text": "|",
+          "confidence": 0.8605
+        },
+        {
+          "text": "\\",
+          "confidence": 0.5907
+        }
+      ]
+    },
+    {
+      "seconds": 4.25,
+      "frame": "01-0004.25s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.791
+        }
+      ]
+    },
+    {
+      "seconds": 8.49,
+      "frame": "02-0008.49s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.8497
+        },
+        {
+          "text": "i",
+          "confidence": 0.7659
+        }
+      ]
+    },
+    {
+      "seconds": 12.74,
+      "frame": "03-0012.74s.jpg",
+      "lines": [
+        {
+          "text": "thi",
+          "confidence": 0.8972
+        },
+        {
+          "text": "|",
+          "confidence": 0.5998
+        }
+      ]
+    },
+    {
+      "seconds": 16.98,
+      "frame": "04-0016.98s.jpg",
+      "lines": [
+        {
+          "text": "i!",
+          "confidence": 0.9019
+        },
+        {
+          "text": "i",
+          "confidence": 0.6467
+        }
+      ]
+    },
+    {
+      "seconds": 21.23,
+      "frame": "05-0021.23s.jpg",
+      "lines": [
+        {
+          "text": "A",
+          "confidence": 0.5807
+        },
+        {
+          "text": "|",
+          "confidence": 0.6623
+        },
+        {
+          "text": "/",
+          "confidence": 0.881
+        },
+        {
+          "text": "ry",
+          "confidence": 0.7514
+        },
+        {
+          "text": "i!",
+          "confidence": 0.7144
+        }
+      ]
+    },
+    {
+      "seconds": 25.47,
+      "frame": "06-0025.47s.jpg",
+      "lines": [
+        {
+          "text": "W",
+          "confidence": 0.8495
+        },
+        {
+          "text": "4",
+          "confidence": 0.8363
+        },
+        {
+          "text": "\\ye",
+          "confidence": 0.825
+        },
+        {
+          "text": "2 :",
+          "confidence": 0.8347
+        },
+        {
+          "text": "|",
+          "confidence": 0.638
+        }
+      ]
+    },
+    {
+      "seconds": 29.72,
+      "frame": "07-0029.72s.jpg",
+      "lines": [
+        {
+          "text": "‘4",
+          "confidence": 0.764
+        },
+        {
+          "text": "—",
+          "confidence": 0.8142
+        },
+        {
+          "text": "Most relevant v",
+          "confidence": 0.9302
+        },
+        {
+          "text": "Harlan Trades - 22h -",
+          "confidence": 0.8537
+        },
+        {
+          "text": "©",
+          "confidence": 0.9474
+        },
+        {
+          "text": "(9",
+          "confidence": 0.9391
+        },
+        {
+          "text": "8",
+          "confidence": 0.7305
+        },
+        {
+          "text": "/",
+          "confidence": 0.861
+        },
+        {
+          "text": "Join group chat on Telegram",
+          "confidence": 0.9595
+        },
+        {
+          "text": "t.me",
+          "confidence": 0.9199
+        }
+      ]
+    }
+  ]
+}

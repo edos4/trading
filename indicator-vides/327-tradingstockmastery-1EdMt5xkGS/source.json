@@ -1,0 +1,24 @@
+{
+  "index": 327,
+  "creator": "Tradingstockmastery",
+  "url": "https://www.facebook.com/share/r/1EdMt5xkGS/",
+  "group": "9:11 AM (15)",
+  "directory": "327-tradingstockmastery-1EdMt5xkGS",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:16:21.984595+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 1143831,
+    "sha256": "73d3c3dd0c297939de41e03f7d8f415142b3797e7c133d01065348fa53791a7c",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:16:25.945961+00:00"
+  },
+  "title": "#stockmarketindia #tradingreels #viral #fvg #liquidity | Tradingstockmastery",
+  "video_id": "2556453808191700",
+  "duration": 10.378,
+  "resolved_url": "https://m.facebook.com/watch/?v=2556453808191700&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.323712+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

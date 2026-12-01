@@ -1,0 +1,199 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:00:02.493612+00:00",
+  "language": "en",
+  "language_probability": 0.9997126460075378,
+  "duration": 86.16925,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.0,
+      "text": "One of these four volume profile shapes means never trade against the move and in under 90 seconds you'll know which one.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 6.0,
+      "end": 11.5,
+      "text": "If you can't tell a range day from a trend day you'll keep getting stopped out so let's start with the bell curve.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 11.5,
+      "end": 14.5,
+      "text": "The D shape is a bell curve with volume piled in the middle.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 14.5,
+      "end": 18.8,
+      "text": "The market is balanced so I expect price to keep rotating inside the range.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 18.8,
+      "end": 22.7,
+      "text": "After a strong move a D shape can also mean that the trend is pausing.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 22.7,
+      "end": 26.2,
+      "text": "Second, the P shape, heavy volume at the top with a thin tail below.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 26.2,
+      "end": 29.0,
+      "text": "Price rejected the lower levels and buyers took control.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.007
+    },
+    {
+      "start": 29.0,
+      "end": 32.96,
+      "text": "But I only trust the buyer's control if price closes above the middle of the day's",
+      "avg_logprob": -0.143,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 32.96,
+      "end": 33.96,
+      "text": "range.",
+      "avg_logprob": -0.143,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 33.96,
+      "end": 37.4,
+      "text": "After a long drop, a P-shape profile can also warn that the selling is ending.",
+      "avg_logprob": -0.143,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 37.4,
+      "end": 41.24,
+      "text": "The B-shape is its mirror image, heavy volume at the bottom, and a thin tail above, which",
+      "avg_logprob": -0.143,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 41.24,
+      "end": 43.04,
+      "text": "means sellers are in control.",
+      "avg_logprob": -0.143,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 43.04,
+      "end": 46.28,
+      "text": "Price has to close below the middle of the day's range, for the seller's control",
+      "avg_logprob": -0.143,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 46.28,
+      "end": 47.28,
+      "text": "to count.",
+      "avg_logprob": -0.143,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 47.28,
+      "end": 50.64,
+      "text": "After a long rally, a B-shape can also warn that the buying is ending.",
+      "avg_logprob": -0.143,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 50.64,
+      "end": 51.88,
+      "text": "Finally, the thin profile.",
+      "avg_logprob": -0.143,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 51.88,
+      "end": 55.72,
+      "text": "There's no pile of volume anywhere, just a narrow, spread out profile.",
+      "avg_logprob": -0.143,
+      "no_speech_prob": 0.005
+    },
+    {
+      "start": 55.72,
+      "end": 59.94,
+      "text": "That happens when price moves too fast for volume to build, usually on news or sentiment",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.078
+    },
+    {
+      "start": 59.94,
+      "end": 60.94,
+      "text": "shift.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.078
+    },
+    {
+      "start": 60.94,
+      "end": 64.18,
+      "text": "One side is in complete control, so I never trade against it, and the empty stretch it",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.078
+    },
+    {
+      "start": 64.18,
+      "end": 68.26,
+      "text": "leaves behind is a low volume node where price can move quickly if it returns.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.078
+    },
+    {
+      "start": 68.26,
+      "end": 71.9,
+      "text": "A volume profile shape can show you who is in control, whether the day is balanced or",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.078
+    },
+    {
+      "start": 71.9,
+      "end": 74.94,
+      "text": "trending and where price moved too fast to build volume.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.078
+    },
+    {
+      "start": 74.94,
+      "end": 79.02,
+      "text": "It can't predict the next move, guarantee price follows the shape, or time your entry.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.078
+    },
+    {
+      "start": 79.02,
+      "end": 82.14,
+      "text": "Next time, I'll show you my favorite trading setups using volume profile.",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.078
+    },
+    {
+      "start": 82.14,
+      "end": 84.46,
+      "text": "If you want more content like this, like and follow,",
+      "avg_logprob": -0.203,
+      "no_speech_prob": 0.011
+    },
+    {
+      "start": 84.46,
+      "end": 86.46,
+      "text": "and comment what you want covered next.",
+      "avg_logprob": -0.203,
+      "no_speech_prob": 0.011
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "index": 444,
+  "creator": "Flux Charts",
+  "url": "https://www.facebook.com/share/r/1DJtm6aTpp/",
+  "group": "9:19 AM (10)",
+  "directory": "444-flux-charts-1DJtm6aTpp",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:20:57.094924+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 1407645,
+    "sha256": "795ffca854245a3b235bd28f8408159c06ed479d3c249cfc7aeda0e128baa479",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:21:00.808917+00:00"
+  },
+  "title": "563K views · 7.4K reactions | CRAZY Trading Strategy with Two FREE Indicators | Flux Charts",
+  "video_id": "2245776609538749",
+  "duration": 20.224,
+  "resolved_url": "https://m.facebook.com/watch/?v=2245776609538749&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.355681+00:00",
+  "review_method": "manual reading of the complete saved caption and machine transcript, with direct inspection of original sampled frames; visually legible settings take precedence over ASR/OCR"
+}

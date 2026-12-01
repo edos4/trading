@@ -1,0 +1,24 @@
+{
+  "index": 188,
+  "creator": "Zenix Arixon",
+  "url": "https://www.facebook.com/share/r/1Hqw6NBE5c/",
+  "group": "8:51 AM (14)",
+  "directory": "188-zenix-arixon-1Hqw6NBE5c",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:11:04.506227+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 838130,
+    "sha256": "630f874ec6fd2727d549cc95aa07098af49ebfd4b48931cf6b3ad922c5e4a014",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:11:09.114766+00:00"
+  },
+  "title": "82K views · 671 reactions | 💥 One Pattern, One Warning: Bearish Adam & Eve Could Signal a Drop! #AdamAndEvePattern #ChartPattern #TradingPatterns #TechnicalAnalysis #PriceAction #LearnTrading | Zenix Arixon",
+  "video_id": "2522701121539730",
+  "duration": 10.496,
+  "resolved_url": "https://m.facebook.com/watch/?v=2522701121539730&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.287188+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text, and saved caption; no useful spoken rule set"
+}

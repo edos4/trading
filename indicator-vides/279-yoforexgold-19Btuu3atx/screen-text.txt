@@ -1,0 +1,403 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+Real YoForex Zero
+e
+eee
+eee
+44,581.62 USD ~
+Q
+eee
+Om +
+th D
+S
+Save
+O
+Save
+IS Dollar - 5 -
+4,212.500
+L4,187.873 €4,190.258 -0.250 (-0.01%)
+4,210.000
+4,207.500
+4,205.000
+4,200.000
+TP
+4,187.500
+4,185.000
+4,182.500
+4,180.000
+il
+4.177.500
+DO
+15:30
+16:00
+16:30
+17:00
+17:30
+18:00
+18:30
+19:00
+19:30 ©)
+17:58:10 UTC+5:30
+auto
+.
+Closed
+8
+nS
+44,581.62 USD Margin: USD -
+
+[2.45s frame 01-0002.45s.jpg]
+Real YoForex Zero
+eee
+Q
+eee
+eee
+44,381.25 USD ~
+Om +
+>
+Save
+th D v
+&
+O
+Save
+206
+Dollar - 5 -
+L4,187.873 €4,190.181 -0.327 (-0.01%)
+4,208,000
+4,204.000
+4,200.000
+4,196.000
+USD | X
+|
+i
+4,180.000
+4,176.000
+15:30
+16:00
+16:30
+17:00
+17:30
+18:00
+18:30
+19:00
+19:30 ©)
+17:58:26 UTC+5:30
+auto
+Closed
+.
+ng
+8
+pe
+Open price
+Curren
+P/L, USD
+Buy
+90.166
+4,18
+-23.40
+@
+9.064
+4,18
+-12.79
+4,18
++13.10
+@
+Hate
+4.18
+®
+44,581.62 USD Total P/L,USD: -200.37
+Close all
+
+[4.90s frame 02-0004.90s.jpg]
+Real YoForex Zero
+eee
+Q
+eee
+eee
+45,011.81 USD ~
+Om +
+>
+Save
+th D v
+&
+O
+Save
++431
+4,215.000
+Dollar
+L4,187.873 +0.232 (+0.01%)
+4,210.000
+4,207.500
+4,205.000
+4,202.500
+4,200.000
+4,197.500
+4,192.500
+|
+15:30
+16:00
+16:30
+17:00
+17:30
+18:00
+18:30
+19:00
+17:59:03 UTC+5:30
+auto
+Closed
+.
+ng
+8
+pe
+Open price
+Curren
+P/L, USD
+Buy
+90.166
+4,19
+@
+py
+0.064
+4,19
++45.34
+815
+4,19
++71.24
+@
+190.027
+4.19
++96.49
+®
+<>
+44,581.62 USD Total P/L, USD: +430.19
+Close all
+
+[7.36s frame 03-0007.36s.jpg]
+Real YoForex Zero
+e
+EUR:
+eee
+eee
++
+46,574.09 USD ~
+eee
+Om
+th D
+v
+S
+Save
+0
+Save
+(6)
+Dollar -
+4,215.000
+L4,187.873 €4,192.125 +1.617 (+0.04%)
+4,210.000
+4,207.500
+4,205.000
+4,202.500
+4,200.000
+4,197.500
+4,195,000
+00
+15:30
+16:00
+16:30
+17:00
+17:30
+18:00
+18:30
+19:00
+©
+T
+17:59:40 UTC+5:30
+auto
+.
+ng
+Closed
+8
+pe
+Open price
+Curren
+P/L, USD
+Buy
+90.166
+4,19
++178.78
+@
+9.064
+4,19
++189.38
+@
+<
+4,19
++215.28
+@
+90.027
+4.19
++379.03
+®
+Total P/L, USD: +1,992.47
+Close all
+
+[9.81s frame 04-0009.81s.jpg]
+Real YoForex Zero
+eee
+eee
+eee
+62,193.51 USD ~
+
+[12.26s frame 05-0012.26s.jpg]
+Real YoForex Zero
+eee
+eee
+& EUR,
+63,808.80 USD ~
+ral
+eee
+@
+oo
+Save
+oo
+44
+Save
+@ XAU/USD
+4,217.500
+Regular form
+6 €4,207.424 +14.113
++0.34
+4,215.000
+4,212.500
+4,210.000
+31%
+Market
+4,205.000
+Volume
+4,202.500
+1.04
+4,200.000
+Take Profit
+4,197.500
+4,195.000
+Stop Loss
+|
+USD
+x
+Close all positions at the market
+|
+prices?
+17:00
+17:3
+@ 7
++19,227.18
+Close all profitable 7
++19,227.18
+Close all losing
+lose all Buy 7
++19,227.18
+1.04
+ncel
+5D: +19,227.18
+Close all v
+
+[14.71s frame 06-0014.71s.jpg]
+EUR
+4
+63,806.55 USD ~
+eee
+oo
+Save
+00
+44
+O
+@ xAU/USD
+Regular form
+422
+4.111
+4,215.000
+4,212.500
+4,210.000
+214
+Market
+4,205.000
+Volume
+4,202.500
+1.04
+4,200.000
+Take Profit
+4,197.500
+4,195.000
+Stop Loss
+“
+SL
+Close all positions at the market
+prices?
+16:30
+17:00
+17
+@ Closeall 7
++19,224.93
++19,224.93
+Close all profitable 7
+lose a
+sing
++19,224.93
+all Buy 7
+1.04
+=
+ncel
+ex
+=
++19,224.93
+Close all v
+
+[17.17s frame 07-0017.17s.jpg]
+nea
+Q
+eee
+eee
+@
+EUR,
+63,806.55 USD ~
+O
+Save
+Save
++19 @ xAU/USD
+4,217,500
++14
+11 (+
+0.34
+Regular form
+4,215.000
+4,212.500
+4,210.000
+31%
+Market
+4,205.000
+Volume
+4,202.500
+1.04
+4,200.000
+Take Profit
+4,197.500
+4,195,000
+Stop Loss
+Close all positions at the market
+6:30
+17:00
+17:3
+prices?
+Cy
+@ 7
++19,224.93
+Close all profitable 7
++19,224.93
+ose all losing
+lose all Buy 7
++19,224.93
+1.04
+=
+ncel
+=
+>
+Close all v

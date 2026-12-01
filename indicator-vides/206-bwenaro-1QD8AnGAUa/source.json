@@ -1,0 +1,24 @@
+{
+  "index": 206,
+  "creator": "Bwenaro",
+  "url": "https://www.facebook.com/share/r/1QD8AnGAUa/",
+  "group": "9:04 AM (17)",
+  "directory": "206-bwenaro-1QD8AnGAUa",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:11:30.515977+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 1104084,
+    "sha256": "8c368ea872c20d9a3b6de32cf914cc0c8ec38f723f5595422282fb9509ce211a",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:11:38.765417+00:00"
+  },
+  "title": "196K views · 1.2K reactions | Symetrical triangle was pause before continuation | Bwenaro",
+  "video_id": "2930106927345761",
+  "duration": 13.816,
+  "resolved_url": "https://m.facebook.com/watch/?v=2930106927345761&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.291667+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text, and saved caption; no useful spoken rule set"
+}

@@ -1,0 +1,757 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "GOOD vs",
+          "confidence": 0.9453
+        },
+        {
+          "text": "BREAKOUTS",
+          "confidence": 0.929
+        },
+        {
+          "text": "BULLISH",
+          "confidence": 0.9639
+        },
+        {
+          "text": "WEAK BREAKOUT",
+          "confidence": 0.9667
+        },
+        {
+          "text": "STRONG BREAKOUT",
+          "confidence": 0.9659
+        },
+        {
+          "text": "25%",
+          "confidence": 0.961
+        },
+        {
+          "text": "62%",
+          "confidence": 0.9648
+        },
+        {
+          "text": "DO NOT",
+          "confidence": 0.9419
+        },
+        {
+          "text": "75%",
+          "confidence": 0.9471
+        },
+        {
+          "text": "ENTER",
+          "confidence": 0.9587
+        },
+        {
+          "text": "25%",
+          "confidence": 0.9516
+        },
+        {
+          "text": "ENTER",
+          "confidence": 0.9669
+        },
+        {
+          "text": "BEARISH",
+          "confidence": 0.9658
+        },
+        {
+          "text": "WEAK BREAKOUT",
+          "confidence": 0.9664
+        },
+        {
+          "text": "WEAK BREAKOUT",
+          "confidence": 0.9688
+        },
+        {
+          "text": "75%",
+          "confidence": 0.8697
+        },
+        {
+          "text": "DO NOT",
+          "confidence": 0.9446
+        },
+        {
+          "text": "ENTER",
+          "confidence": 0.9588
+        },
+        {
+          "text": "25%",
+          "confidence": 0.9563
+        },
+        {
+          "text": "=",
+          "confidence": 0.9348
+        }
+      ]
+    },
+    {
+      "seconds": 2.13,
+      "frame": "01-0002.13s.jpg",
+      "lines": [
+        {
+          "text": "GOOD vs",
+          "confidence": 0.9555
+        },
+        {
+          "text": "BREAKOUTS",
+          "confidence": 0.9258
+        },
+        {
+          "text": "BULLISH",
+          "confidence": 0.9675
+        },
+        {
+          "text": "WEAK BREAKOUT",
+          "confidence": 0.9665
+        },
+        {
+          "text": "STRONG BREAKOUT",
+          "confidence": 0.9677
+        },
+        {
+          "text": "25%",
+          "confidence": 0.9559
+        },
+        {
+          "text": "62%",
+          "confidence": 0.9576
+        },
+        {
+          "text": "75%",
+          "confidence": 0.9509
+        },
+        {
+          "text": "DO NOT",
+          "confidence": 0.9407
+        },
+        {
+          "text": "ENTER",
+          "confidence": 0.9616
+        },
+        {
+          "text": "25%",
+          "confidence": 0.9595
+        },
+        {
+          "text": "3",
+          "confidence": 0.7864
+        },
+        {
+          "text": "ENTER",
+          "confidence": 0.9648
+        },
+        {
+          "text": "I'M EATING GRITS",
+          "confidence": 0.9468
+        },
+        {
+          "text": "ouD co",
+          "confidence": 0.7472
+        },
+        {
+          "text": "BEARISH",
+          "confidence": 0.9651
+        },
+        {
+          "text": "WEAK BREAKOUT",
+          "confidence": 0.966
+        },
+        {
+          "text": "WEAK BREAKOUT",
+          "confidence": 0.964
+        },
+        {
+          "text": "62%",
+          "confidence": 0.9664
+        },
+        {
+          "text": "ENTER",
+          "confidence": 0.9637
+        },
+        {
+          "text": "DO NOT",
+          "confidence": 0.9615
+        },
+        {
+          "text": "75%",
+          "confidence": 0.9429
+        },
+        {
+          "text": "ENTER",
+          "confidence": 0.9594
+        },
+        {
+          "text": "x",
+          "confidence": 0.8548
+        },
+        {
+          "text": "62%",
+          "confidence": 0.9645
+        },
+        {
+          "text": "JV",
+          "confidence": 0.5772
+        },
+        {
+          "text": "25%",
+          "confidence": 0.9638
+        },
+        {
+          "text": "EY",
+          "confidence": 0.7242
+        }
+      ]
+    },
+    {
+      "seconds": 4.25,
+      "frame": "02-0004.25s.jpg",
+      "lines": [
+        {
+          "text": "GOOD vs",
+          "confidence": 0.9555
+        },
+        {
+          "text": "BREAKOUTS",
+          "confidence": 0.9258
+        },
+        {
+          "text": "BULLISH",
+          "confidence": 0.9675
+        },
+        {
+          "text": "WEAK BREAKOUT",
+          "confidence": 0.9665
+        },
+        {
+          "text": "STRONG BREAKOUT",
+          "confidence": 0.9677
+        },
+        {
+          "text": "25%",
+          "confidence": 0.9559
+        },
+        {
+          "text": "62%",
+          "confidence": 0.9576
+        },
+        {
+          "text": "75%",
+          "confidence": 0.9509
+        },
+        {
+          "text": "DO NOT",
+          "confidence": 0.9407
+        },
+        {
+          "text": "ENTER",
+          "confidence": 0.9616
+        },
+        {
+          "text": "25%",
+          "confidence": 0.9595
+        },
+        {
+          "text": "3",
+          "confidence": 0.7864
+        },
+        {
+          "text": "ENTER",
+          "confidence": 0.9648
+        },
+        {
+          "text": "I'M EATING GRITS",
+          "confidence": 0.9468
+        },
+        {
+          "text": "ouD co",
+          "confidence": 0.7472
+        },
+        {
+          "text": "BEARISH",
+          "confidence": 0.9651
+        },
+        {
+          "text": "WEAK BREAKOUT",
+          "confidence": 0.966
+        },
+        {
+          "text": "WEAK BREAKOUT",
+          "confidence": 0.964
+        },
+        {
+          "text": "62%",
+          "confidence": 0.9664
+        },
+        {
+          "text": "ENTER",
+          "confidence": 0.9637
+        },
+        {
+          "text": "DO NOT",
+          "confidence": 0.9615
+        },
+        {
+          "text": "75%",
+          "confidence": 0.9429
+        },
+        {
+          "text": "ENTER",
+          "confidence": 0.9594
+        },
+        {
+          "text": "x",
+          "confidence": 0.8548
+        },
+        {
+          "text": "62%",
+          "confidence": 0.9645
+        },
+        {
+          "text": "JV",
+          "confidence": 0.5772
+        },
+        {
+          "text": "25%",
+          "confidence": 0.9638
+        },
+        {
+          "text": "EY",
+          "confidence": 0.7242
+        }
+      ]
+    },
+    {
+      "seconds": 6.38,
+      "frame": "03-0006.38s.jpg",
+      "lines": [
+        {
+          "text": "GOOD vs",
+          "confidence": 0.9335
+        },
+        {
+          "text": "BREAKOUTS",
+          "confidence": 0.9256
+        },
+        {
+          "text": "BULLISH",
+          "confidence": 0.966
+        },
+        {
+          "text": "WEAK BREAKOUT",
+          "confidence": 0.9669
+        },
+        {
+          "text": "STRONG BREAKOUT",
+          "confidence": 0.9663
+        },
+        {
+          "text": "25%",
+          "confidence": 0.9629
+        },
+        {
+          "text": "62%",
+          "confidence": 0.9637
+        },
+        {
+          "text": "75%",
+          "confidence": 0.954
+        },
+        {
+          "text": "DO NOT",
+          "confidence": 0.9416
+        },
+        {
+          "text": "ENTER",
+          "confidence": 0.9604
+        },
+        {
+          "text": "25%",
+          "confidence": 0.9638
+        },
+        {
+          "text": "3",
+          "confidence": 0.8134
+        },
+        {
+          "text": "ENTER",
+          "confidence": 0.9636
+        },
+        {
+          "text": "I'M EATING GRITS",
+          "confidence": 0.9442
+        },
+        {
+          "text": "co",
+          "confidence": 0.8872
+        },
+        {
+          "text": "BEARISH",
+          "confidence": 0.9681
+        },
+        {
+          "text": "WEAK BREAKOUT",
+          "confidence": 0.9656
+        },
+        {
+          "text": "WEAK BREAKOUT",
+          "confidence": 0.9657
+        },
+        {
+          "text": "O NOT",
+          "confidence": 0.7841
+        },
+        {
+          "text": "ENTER",
+          "confidence": 0.9619
+        }
+      ]
+    },
+    {
+      "seconds": 8.5,
+      "frame": "04-0008.50s.jpg",
+      "lines": [
+        {
+          "text": "GOOD vs",
+          "confidence": 0.9335
+        },
+        {
+          "text": "BREAKOUTS",
+          "confidence": 0.9256
+        },
+        {
+          "text": "BULLISH",
+          "confidence": 0.966
+        },
+        {
+          "text": "WEAK BREAKOUT",
+          "confidence": 0.9669
+        },
+        {
+          "text": "STRONG BREAKOUT",
+          "confidence": 0.9663
+        },
+        {
+          "text": "25%",
+          "confidence": 0.9629
+        },
+        {
+          "text": "62%",
+          "confidence": 0.9637
+        },
+        {
+          "text": "75%",
+          "confidence": 0.954
+        },
+        {
+          "text": "DO NOT",
+          "confidence": 0.9416
+        },
+        {
+          "text": "ENTER",
+          "confidence": 0.9604
+        },
+        {
+          "text": "25%",
+          "confidence": 0.9638
+        },
+        {
+          "text": "3",
+          "confidence": 0.8134
+        },
+        {
+          "text": "ENTER",
+          "confidence": 0.9636
+        },
+        {
+          "text": "I'M EATING GRITS",
+          "confidence": 0.9442
+        },
+        {
+          "text": "co",
+          "confidence": 0.8872
+        },
+        {
+          "text": "BEARISH",
+          "confidence": 0.9681
+        },
+        {
+          "text": "WEAK BREAKOUT",
+          "confidence": 0.9656
+        },
+        {
+          "text": "WEAK BREAKOUT",
+          "confidence": 0.9657
+        },
+        {
+          "text": "O NOT",
+          "confidence": 0.7841
+        },
+        {
+          "text": "ENTER",
+          "confidence": 0.9619
+        }
+      ]
+    },
+    {
+      "seconds": 10.63,
+      "frame": "05-0010.63s.jpg",
+      "lines": [
+        {
+          "text": "GOOD vs",
+          "confidence": 0.9174
+        },
+        {
+          "text": "BREAKOUTS",
+          "confidence": 0.9185
+        },
+        {
+          "text": "BULLISH",
+          "confidence": 0.966
+        },
+        {
+          "text": "WEAK BREAKOUT",
+          "confidence": 0.9661
+        },
+        {
+          "text": "STRONG BREAKOUT",
+          "confidence": 0.9647
+        },
+        {
+          "text": "25%",
+          "confidence": 0.9626
+        },
+        {
+          "text": "62%",
+          "confidence": 0.965
+        },
+        {
+          "text": "DO NOT",
+          "confidence": 0.9517
+        },
+        {
+          "text": "75%",
+          "confidence": 0.951
+        },
+        {
+          "text": "ENTER",
+          "confidence": 0.964
+        },
+        {
+          "text": "3",
+          "confidence": 0.7914
+        },
+        {
+          "text": "25%",
+          "confidence": 0.9575
+        },
+        {
+          "text": "ENTER",
+          "confidence": 0.962
+        },
+        {
+          "text": "BEARISH",
+          "confidence": 0.9683
+        },
+        {
+          "text": "WEAK BREAKOUT",
+          "confidence": 0.9657
+        },
+        {
+          "text": "WEAK BREAKOUT",
+          "confidence": 0.9618
+        },
+        {
+          "text": "75%",
+          "confidence": 0.9419
+        },
+        {
+          "text": "DO NOT",
+          "confidence": 0.9591
+        },
+        {
+          "text": "ENTER",
+          "confidence": 0.9666
+        },
+        {
+          "text": "25%",
+          "confidence": 0.9617
+        }
+      ]
+    },
+    {
+      "seconds": 12.76,
+      "frame": "06-0012.76s.jpg",
+      "lines": [
+        {
+          "text": "GOOD vs",
+          "confidence": 0.9174
+        },
+        {
+          "text": "BREAKOUTS",
+          "confidence": 0.9185
+        },
+        {
+          "text": "BULLISH",
+          "confidence": 0.966
+        },
+        {
+          "text": "WEAK BREAKOUT",
+          "confidence": 0.9661
+        },
+        {
+          "text": "STRONG BREAKOUT",
+          "confidence": 0.9647
+        },
+        {
+          "text": "25%",
+          "confidence": 0.9626
+        },
+        {
+          "text": "62%",
+          "confidence": 0.965
+        },
+        {
+          "text": "DO NOT",
+          "confidence": 0.9517
+        },
+        {
+          "text": "75%",
+          "confidence": 0.951
+        },
+        {
+          "text": "ENTER",
+          "confidence": 0.964
+        },
+        {
+          "text": "3",
+          "confidence": 0.7914
+        },
+        {
+          "text": "25%",
+          "confidence": 0.9575
+        },
+        {
+          "text": "ENTER",
+          "confidence": 0.962
+        },
+        {
+          "text": "BEARISH",
+          "confidence": 0.9683
+        },
+        {
+          "text": "WEAK BREAKOUT",
+          "confidence": 0.9657
+        },
+        {
+          "text": "WEAK BREAKOUT",
+          "confidence": 0.9618
+        },
+        {
+          "text": "75%",
+          "confidence": 0.9419
+        },
+        {
+          "text": "DO NOT",
+          "confidence": 0.9591
+        },
+        {
+          "text": "ENTER",
+          "confidence": 0.9666
+        },
+        {
+          "text": "25%",
+          "confidence": 0.9617
+        }
+      ]
+    },
+    {
+      "seconds": 14.88,
+      "frame": "07-0014.88s.jpg",
+      "lines": [
+        {
+          "text": "GOOD vs",
+          "confidence": 0.9174
+        },
+        {
+          "text": "BREAKOUTS",
+          "confidence": 0.9185
+        },
+        {
+          "text": "BULLISH",
+          "confidence": 0.966
+        },
+        {
+          "text": "WEAK BREAKOUT",
+          "confidence": 0.9661
+        },
+        {
+          "text": "STRONG BREAKOUT",
+          "confidence": 0.9647
+        },
+        {
+          "text": "25%",
+          "confidence": 0.9626
+        },
+        {
+          "text": "62%",
+          "confidence": 0.965
+        },
+        {
+          "text": "DO NOT",
+          "confidence": 0.9517
+        },
+        {
+          "text": "75%",
+          "confidence": 0.951
+        },
+        {
+          "text": "ENTER",
+          "confidence": 0.964
+        },
+        {
+          "text": "3",
+          "confidence": 0.7914
+        },
+        {
+          "text": "25%",
+          "confidence": 0.9575
+        },
+        {
+          "text": "ENTER",
+          "confidence": 0.962
+        },
+        {
+          "text": "BEARISH",
+          "confidence": 0.9683
+        },
+        {
+          "text": "WEAK BREAKOUT",
+          "confidence": 0.9657
+        },
+        {
+          "text": "WEAK BREAKOUT",
+          "confidence": 0.9618
+        },
+        {
+          "text": "75%",
+          "confidence": 0.9419
+        },
+        {
+          "text": "DO NOT",
+          "confidence": 0.9591
+        },
+        {
+          "text": "ENTER",
+          "confidence": 0.9666
+        },
+        {
+          "text": "25%",
+          "confidence": 0.9617
+        }
+      ]
+    }
+  ]
+}

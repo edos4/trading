@@ -1,0 +1,955 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "TradersNotes",
+          "confidence": 0.8958
+        },
+        {
+          "text": "by Robert",
+          "confidence": 0.9522
+        },
+        {
+          "text": "pattern anal",
+          "confidence": 0.9055
+        },
+        {
+          "text": "Daily chart breakdowns &",
+          "confidence": 0.9471
+        },
+        {
+          "text": "Hel",
+          "confidence": 0.8152
+        },
+        {
+          "text": "the",
+          "confidence": 0.8751
+        },
+        {
+          "text": "£",
+          "confidence": 0.7252
+        }
+      ]
+    },
+    {
+      "seconds": 5.33,
+      "frame": "01-0005.33s.jpg",
+      "lines": [
+        {
+          "text": "TradersNotes",
+          "confidence": 0.9002
+        },
+        {
+          "text": "by Robert",
+          "confidence": 0.951
+        },
+        {
+          "text": "Daily chart breakdowns &",
+          "confidence": 0.9476
+        },
+        {
+          "text": "pattern analysis.",
+          "confidence": 0.9577
+        },
+        {
+          "text": "*",
+          "confidence": 0.7079
+        },
+        {
+          "text": "i",
+          "confidence": 0.7634
+        },
+        {
+          "text": "Helping traders und",
+          "confidence": 0.9039
+        },
+        {
+          "text": "tive",
+          "confidence": 0.767
+        },
+        {
+          "text": "re",
+          "confidence": 0.5732
+        },
+        {
+          "text": "that even a complete beginner",
+          "confidence": 0.9122
+        },
+        {
+          "text": "y! | Stupid Simple",
+          "confidence": 0.8214
+        }
+      ]
+    },
+    {
+      "seconds": 10.66,
+      "frame": "02-0010.66s.jpg",
+      "lines": [
+        {
+          "text": "ir",
+          "confidence": 0.9194
+        },
+        {
+          "text": "AAC",
+          "confidence": 0.7213
+        },
+        {
+          "text": "Notes",
+          "confidence": 0.9637
+        },
+        {
+          "text": "by Robert",
+          "confidence": 0.9329
+        },
+        {
+          "text": "chart breakdowns &",
+          "confidence": 0.9303
+        },
+        {
+          "text": "pattern analysis.",
+          "confidence": 0.9638
+        },
+        {
+          "text": "i!",
+          "confidence": 0.8884
+        },
+        {
+          "text": "under",
+          "confidence": 0.7701
+        },
+        {
+          "text": "te",
+          "confidence": 0.6948
+        },
+        {
+          "text": "Helping trader",
+          "confidence": 0.8163
+        },
+        {
+          "text": "ing",
+          "confidence": 0.825
+        },
+        {
+          "text": "\\g days like this,",
+          "confidence": 0.8795
+        }
+      ]
+    },
+    {
+      "seconds": 15.98,
+      "frame": "03-0015.98s.jpg",
+      "lines": [
+        {
+          "text": "TradersNotes",
+          "confidence": 0.9081
+        },
+        {
+          "text": "by Robert",
+          "confidence": 0.9428
+        },
+        {
+          "text": "Daily chart breakdowns &",
+          "confidence": 0.951
+        },
+        {
+          "text": "pattern analysis.",
+          "confidence": 0.9484
+        },
+        {
+          "text": "i!",
+          "confidence": 0.7391
+        },
+        {
+          "text": "Helping trader:",
+          "confidence": 0.8215
+        },
+        {
+          "text": "te",
+          "confidence": 0.5827
+        },
+        {
+          "text": "of work per day.",
+          "confidence": 0.9673
+        },
+        {
+          "text": "90",
+          "confidence": 0.681
+        }
+      ]
+    },
+    {
+      "seconds": 21.31,
+      "frame": "04-0021.31s.jpg",
+      "lines": [
+        {
+          "text": "TradersNotes",
+          "confidence": 0.919
+        },
+        {
+          "text": "by Ro",
+          "confidence": 0.8787
+        },
+        {
+          "text": "Daily chart breakdowns &",
+          "confidence": 0.9507
+        },
+        {
+          "text": "pattern anal",
+          "confidence": 0.8854
+        },
+        {
+          "text": "if",
+          "confidence": 0.5798
+        },
+        {
+          "text": "Hel",
+          "confidence": 0.7607
+        },
+        {
+          "text": "the",
+          "confidence": 0.9005
+        },
+        {
+          "text": "ar",
+          "confidence": 0.7072
+        },
+        {
+          "text": "»",
+          "confidence": 0.6214
+        },
+        {
+          "text": "is the first 5 minute candle",
+          "confidence": 0.942
+        },
+        {
+          "text": "|",
+          "confidence": 0.7313
+        },
+        {
+          "text": "1",
+          "confidence": 0.6632
+        }
+      ]
+    },
+    {
+      "seconds": 26.64,
+      "frame": "05-0026.64s.jpg",
+      "lines": [
+        {
+          "text": "TradersNotes",
+          "confidence": 0.9047
+        },
+        {
+          "text": "by Robert",
+          "confidence": 0.9493
+        },
+        {
+          "text": "Daily chart breakdowns &",
+          "confidence": 0.9497
+        },
+        {
+          "text": "pattern analysis.",
+          "confidence": 0.957
+        },
+        {
+          "text": "if",
+          "confidence": 0.574
+        },
+        {
+          "text": "Fo",
+          "confidence": 0.6465
+        },
+        {
+          "text": "Helping trader",
+          "confidence": 0.8384
+        },
+        {
+          "text": "nd",
+          "confidence": 0.5895
+        },
+        {
+          "text": "the marker",
+          "confidence": 0.9225
+        },
+        {
+          "text": "»",
+          "confidence": 0.6337
+        },
+        {
+          "text": "you're gonna wait for the first",
+          "confidence": 0.9325
+        },
+        {
+          "text": "Ms",
+          "confidence": 0.7316
+        }
+      ]
+    },
+    {
+      "seconds": 31.97,
+      "frame": "06-0031.97s.jpg",
+      "lines": [
+        {
+          "text": "TradersNotes",
+          "confidence": 0.8942
+        },
+        {
+          "text": "by Robert",
+          "confidence": 0.9512
+        },
+        {
+          "text": "pattern analy:",
+          "confidence": 0.9495
+        },
+        {
+          "text": "Daily chart breakdowns &",
+          "confidence": 0.9476
+        },
+        {
+          "text": "i!",
+          "confidence": 0.7489
+        },
+        {
+          "text": "Fo",
+          "confidence": 0.6602
+        },
+        {
+          "text": "under",
+          "confidence": 0.7827
+        },
+        {
+          "text": "ar",
+          "confidence": 0.7654
+        },
+        {
+          "text": "the mar",
+          "confidence": 0.8314
+        },
+        {
+          "text": "Helping trad",
+          "confidence": 0.9162
+        },
+        {
+          "text": "you mark out the high and the low,",
+          "confidence": 0.9598
+        },
+        {
+          "text": "|",
+          "confidence": 0.6935
+        },
+        {
+          "text": "Ms",
+          "confidence": 0.7692
+        }
+      ]
+    },
+    {
+      "seconds": 37.3,
+      "frame": "07-0037.30s.jpg",
+      "lines": [
+        {
+          "text": "TradersNotes",
+          "confidence": 0.911
+        },
+        {
+          "text": "by Robert",
+          "confidence": 0.9508
+        },
+        {
+          "text": "Daily chart breakdowns &",
+          "confidence": 0.9437
+        },
+        {
+          "text": "pattern analysis.",
+          "confidence": 0.9532
+        },
+        {
+          "text": "*",
+          "confidence": 0.59
+        },
+        {
+          "text": "Fo",
+          "confidence": 0.6067
+        },
+        {
+          "text": "Helping traders und",
+          "confidence": 0.8662
+        },
+        {
+          "text": "te market",
+          "confidence": 0.6795
+        },
+        {
+          "text": "=",
+          "confidence": 0.7246
+        },
+        {
+          "text": "to break one of these levels.",
+          "confidence": 0.9664
+        },
+        {
+          "text": "‘ow",
+          "confidence": 0.6965
+        },
+        {
+          "text": "Ms",
+          "confidence": 0.7039
+        }
+      ]
+    },
+    {
+      "seconds": 42.62,
+      "frame": "08-0042.62s.jpg",
+      "lines": [
+        {
+          "text": "TradersNotes",
+          "confidence": 0.9053
+        },
+        {
+          "text": "by Robert",
+          "confidence": 0.9513
+        },
+        {
+          "text": "Daily chart breakdowns &",
+          "confidence": 0.947
+        },
+        {
+          "text": "pattern analysis.",
+          "confidence": 0.9421
+        },
+        {
+          "text": "i!",
+          "confidence": 0.7373
+        },
+        {
+          "text": "Fo",
+          "confidence": 0.6067
+        },
+        {
+          "text": "Helping tra",
+          "confidence": 0.9019
+        },
+        {
+          "text": "the",
+          "confidence": 0.71
+        },
+        {
+          "text": "re",
+          "confidence": 0.6742
+        },
+        {
+          "text": "»",
+          "confidence": 0.6531
+        },
+        {
+          "text": "itis not just a candle closure",
+          "confidence": 0.7467
+        },
+        {
+          "text": "I",
+          "confidence": 0.6623
+        },
+        {
+          "text": "‘ow",
+          "confidence": 0.6088
+        },
+        {
+          "text": "Ms",
+          "confidence": 0.6653
+        }
+      ]
+    },
+    {
+      "seconds": 47.95,
+      "frame": "09-0047.95s.jpg",
+      "lines": [
+        {
+          "text": "TradersNotes",
+          "confidence": 0.9103
+        },
+        {
+          "text": "by Robert",
+          "confidence": 0.9504
+        },
+        {
+          "text": "Daily chart breakdowns &",
+          "confidence": 0.9504
+        },
+        {
+          "text": "pattern analysis.",
+          "confidence": 0.9387
+        },
+        {
+          "text": "if",
+          "confidence": 0.6109
+        },
+        {
+          "text": "i!",
+          "confidence": 0.7969
+        },
+        {
+          "text": "Fo",
+          "confidence": 0.6366
+        },
+        {
+          "text": "Helping traders und",
+          "confidence": 0.8692
+        },
+        {
+          "text": "tive",
+          "confidence": 0.7788
+        },
+        {
+          "text": "re",
+          "confidence": 0.5548
+        },
+        {
+          "text": "is and the pattern",
+          "confidence": 0.8418
+        },
+        {
+          "text": "al}",
+          "confidence": 0.5836
+        },
+        {
+          "text": "‘ow",
+          "confidence": 0.5893
+        },
+        {
+          "text": "Ms",
+          "confidence": 0.7278
+        }
+      ]
+    },
+    {
+      "seconds": 53.28,
+      "frame": "10-0053.28s.jpg",
+      "lines": [
+        {
+          "text": "TradersNotes",
+          "confidence": 0.9039
+        },
+        {
+          "text": "by Robert",
+          "confidence": 0.9512
+        },
+        {
+          "text": "Daily chart breakdowns &",
+          "confidence": 0.949
+        },
+        {
+          "text": "pattern analysis.",
+          "confidence": 0.9555
+        },
+        {
+          "text": "i!",
+          "confidence": 0.7643
+        },
+        {
+          "text": "Fo",
+          "confidence": 0.6358
+        },
+        {
+          "text": "Helping tra",
+          "confidence": 0.9067
+        },
+        {
+          "text": "the market",
+          "confidence": 0.8618
+        },
+        {
+          "text": "‘do",
+          "confidence": 0.6821
+        },
+        {
+          "text": "re",
+          "confidence": 0.6553
+        },
+        {
+          "text": "Now, fair value gaps",
+          "confidence": 0.9658
+        },
+        {
+          "text": "|",
+          "confidence": 0.7239
+        },
+        {
+          "text": "Ms",
+          "confidence": 0.777
+        }
+      ]
+    },
+    {
+      "seconds": 58.61,
+      "frame": "11-0058.61s.jpg",
+      "lines": [
+        {
+          "text": "TradersNotes",
+          "confidence": 0.909
+        },
+        {
+          "text": "by Robert",
+          "confidence": 0.9505
+        },
+        {
+          "text": "Daily chart breakdowns &",
+          "confidence": 0.9499
+        },
+        {
+          "text": "pattern analy:",
+          "confidence": 0.9595
+        },
+        {
+          "text": "Helping traders und",
+          "confidence": 0.8908
+        },
+        {
+          "text": "tive market",
+          "confidence": 0.7587
+        },
+        {
+          "text": "nd",
+          "confidence": 0.6194
+        },
+        {
+          "text": "re",
+          "confidence": 0.5732
+        },
+        {
+          "text": "and leaves a gap between",
+          "confidence": 0.9514
+        },
+        {
+          "text": "|",
+          "confidence": 0.7149
+        },
+        {
+          "text": "MS",
+          "confidence": 0.7344
+        }
+      ]
+    },
+    {
+      "seconds": 63.94,
+      "frame": "12-0063.94s.jpg",
+      "lines": [
+        {
+          "text": "TradersNotes",
+          "confidence": 0.9148
+        },
+        {
+          "text": "by Robert",
+          "confidence": 0.9504
+        },
+        {
+          "text": "Daily chart breakdowns &",
+          "confidence": 0.9496
+        },
+        {
+          "text": "pattern analysi",
+          "confidence": 0.7579
+        },
+        {
+          "text": "i!",
+          "confidence": 0.6577
+        },
+        {
+          "text": "under",
+          "confidence": 0.8446
+        },
+        {
+          "text": "and,",
+          "confidence": 0.5731
+        },
+        {
+          "text": "the mar",
+          "confidence": 0.7644
+        },
+        {
+          "text": "Helping trad",
+          "confidence": 0.9019
+        },
+        {
+          "text": "joing—and",
+          "confidence": 0.7224
+        },
+        {
+          "text": "re",
+          "confidence": 0.5548
+        },
+        {
+          "text": "£",
+          "confidence": 0.9281
+        },
+        {
+          "text": "we still need to wait for our",
+          "confidence": 0.9588
+        },
+        {
+          "text": "|",
+          "confidence": 0.792
+        },
+        {
+          "text": "MS",
+          "confidence": 0.7133
+        }
+      ]
+    },
+    {
+      "seconds": 69.27,
+      "frame": "13-0069.27s.jpg",
+      "lines": [
+        {
+          "text": "TradersNotes",
+          "confidence": 0.9058
+        },
+        {
+          "text": "by Robert",
+          "confidence": 0.9504
+        },
+        {
+          "text": "Daily chart breakdowns &",
+          "confidence": 0.9506
+        },
+        {
+          "text": "pattern analysis.",
+          "confidence": 0.9388
+        },
+        {
+          "text": "i!",
+          "confidence": 0.8026
+        },
+        {
+          "text": "Helping traders und",
+          "confidence": 0.8831
+        },
+        {
+          "text": "tive market doar",
+          "confidence": 0.6647
+        },
+        {
+          "text": "re",
+          "confidence": 0.5548
+        },
+        {
+          "text": "fair value gap, followed by an",
+          "confidence": 0.9602
+        },
+        {
+          "text": "ign",
+          "confidence": 0.5666
+        },
+        {
+          "text": "| 1",
+          "confidence": 0.7889
+        },
+        {
+          "text": "| ~",
+          "confidence": 0.6354
+        },
+        {
+          "text": "Ms",
+          "confidence": 0.7562
+        }
+      ]
+    },
+    {
+      "seconds": 74.59,
+      "frame": "14-0074.59s.jpg",
+      "lines": [
+        {
+          "text": "TradersNotes",
+          "confidence": 0.915
+        },
+        {
+          "text": "by Rob",
+          "confidence": 0.8684
+        },
+        {
+          "text": "Daily chart breakdowns &",
+          "confidence": 0.9493
+        },
+        {
+          "text": "pattern",
+          "confidence": 0.9113
+        },
+        {
+          "text": "i!",
+          "confidence": 0.6744
+        },
+        {
+          "text": "under",
+          "confidence": 0.8446
+        },
+        {
+          "text": "and,",
+          "confidence": 0.6057
+        },
+        {
+          "text": "the mar",
+          "confidence": 0.8178
+        },
+        {
+          "text": "Helping trad",
+          "confidence": 0.91
+        },
+        {
+          "text": "joing—and",
+          "confidence": 0.7872
+        },
+        {
+          "text": "we enter the trade,",
+          "confidence": 0.9651
+        },
+        {
+          "text": "i",
+          "confidence": 0.5687
+        },
+        {
+          "text": "wi",
+          "confidence": 0.5617
+        },
+        {
+          "text": "Ms",
+          "confidence": 0.7703
+        }
+      ]
+    },
+    {
+      "seconds": 79.92,
+      "frame": "15-0079.92s.jpg",
+      "lines": [
+        {
+          "text": "TradersNotes",
+          "confidence": 0.9185
+        },
+        {
+          "text": "by Rob",
+          "confidence": 0.8684
+        },
+        {
+          "text": "Daily chart breakdowns &",
+          "confidence": 0.9503
+        },
+        {
+          "text": "pattern",
+          "confidence": 0.9137
+        },
+        {
+          "text": "if",
+          "confidence": 0.6153
+        },
+        {
+          "text": "under",
+          "confidence": 0.8446
+        },
+        {
+          "text": "and",
+          "confidence": 0.6559
+        },
+        {
+          "text": "the mar",
+          "confidence": 0.7644
+        },
+        {
+          "text": "Helping trad",
+          "confidence": 0.9064
+        },
+        {
+          "text": "joing—and",
+          "confidence": 0.7647
+        },
+        {
+          "text": "re",
+          "confidence": 0.5732
+        },
+        {
+          "text": "winning trades you're going to make",
+          "confidence": 0.9307
+        },
+        {
+          "text": "x",
+          "confidence": 0.6264
+        },
+        {
+          "text": "MS",
+          "confidence": 0.6431
+        }
+      ]
+    },
+    {
+      "seconds": 85.25,
+      "frame": "16-0085.25s.jpg",
+      "lines": [
+        {
+          "text": "TradersNotes",
+          "confidence": 0.8991
+        },
+        {
+          "text": "by Robert",
+          "confidence": 0.9462
+        },
+        {
+          "text": "Daily chart breakdowns &",
+          "confidence": 0.9499
+        },
+        {
+          "text": "pattern analysis",
+          "confidence": 0.9048
+        },
+        {
+          "text": "if",
+          "confidence": 0.6278
+        },
+        {
+          "text": "under",
+          "confidence": 0.8596
+        },
+        {
+          "text": "the market",
+          "confidence": 0.8947
+        },
+        {
+          "text": "Helping trader:",
+          "confidence": 0.8711
+        },
+        {
+          "text": "joing—and",
+          "confidence": 0.8119
+        },
+        {
+          "text": "=",
+          "confidence": 0.6823
+        },
+        {
+          "text": "Simple, mecha",
+          "confidence": 0.9388
+        },
+        {
+          "text": "al, and repeatable.",
+          "confidence": 0.8819
+        },
+        {
+          "text": "tion",
+          "confidence": 0.6072
+        },
+        {
+          "text": "|",
+          "confidence": 0.7379
+        },
+        {
+          "text": "|",
+          "confidence": 0.5987
+        },
+        {
+          "text": "Ms",
+          "confidence": 0.7354
+        }
+      ]
+    }
+  ]
+}

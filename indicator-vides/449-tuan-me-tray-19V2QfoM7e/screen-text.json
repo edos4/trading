@@ -1,0 +1,497 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "Indicators, Metrics & Strategies",
+          "confidence": 0.9467
+        },
+        {
+          "text": "Q",
+          "confidence": 0.9269
+        },
+        {
+          "text": "(",
+          "confidence": 0.931
+        },
+        {
+          "text": "-=",
+          "confidence": 0.7791
+        },
+        {
+          "text": "NAME",
+          "confidence": 0.8223
+        },
+        {
+          "text": "|",
+          "confidence": 0.8421
+        },
+        {
+          "text": "O",
+          "confidence": 0.8165
+        },
+        {
+          "text": "My scripts",
+          "confidence": 0.9648
+        },
+        {
+          "text": "| W Average Directional Index",
+          "confidence": 0.8963
+        },
+        {
+          "text": "|",
+          "confidence": 0.7431
+        },
+        {
+          "text": "| Divergence for many indica",
+          "confidence": 0.8959
+        },
+        {
+          "text": "Technicals",
+          "confidence": 0.7692
+        },
+        {
+          "text": "Lux Algo Premium &",
+          "confidence": 0.9225
+        },
+        {
+          "text": "ci]",
+          "confidence": 0.6733
+        },
+        {
+          "text": "Financials",
+          "confidence": 0.9625
+        },
+        {
+          "text": "Lux Oscillator Premium &",
+          "confidence": 0.9007
+        },
+        {
+          "text": "Community Scripts",
+          "confidence": 0.9621
+        },
+        {
+          "text": "Lux Statistics Premium",
+          "confidence": 0.9329
+        },
+        {
+          "text": "Moving Average",
+          "confidence": 0.9355
+        },
+        {
+          "text": "Invite-only scripts",
+          "confidence": 0.9396
+        },
+        {
+          "text": "Moving Average Converger",
+          "confidence": 0.9302
+        },
+        {
+          "text": "Rainbow Adaptive RS! [LUX",
+          "confidence": 0.8945
+        },
+        {
+          "text": "Relative Strength Index GEE",
+          "confidence": 0.9088
+        },
+        {
+          "text": "[LUX]",
+          "confidence": 0.9397
+        },
+        {
+          "text": "Supertrend Channels [LUX",
+          "confidence": 0.9332
+        },
+        {
+          "text": "Swing Highs/Lows &",
+          "confidence": 0.9136
+        },
+        {
+          "text": "¥ Trend Direction Force",
+          "confidence": 0.923
+        },
+        {
+          "text": "w& UG EntryExit 5 Minute",
+          "confidence": 0.8435
+        }
+      ]
+    },
+    {
+      "seconds": 3.35,
+      "frame": "01-0003.35s.jpg",
+      "lines": [
+        {
+          "text": "i",
+          "confidence": 0.5645
+        },
+        {
+          "text": "ategies",
+          "confidence": 0.9156
+        },
+        {
+          "text": "=",
+          "confidence": 0.7033
+        },
+        {
+          "text": "NS",
+          "confidence": 0.6826
+        },
+        {
+          "text": "FAVORITES",
+          "confidence": 0.9593
+        },
+        {
+          "text": "LuxAl",
+          "confidence": 0.691
+        },
+        {
+          "text": "|",
+          "confidence": 0.5841
+        },
+        {
+          "text": "| LUX]",
+          "confidence": 0.8167
+        },
+        {
+          "text": "i",
+          "confidence": 0.6244
+        },
+        {
+          "text": "Lux",
+          "confidence": 0.9519
+        },
+        {
+          "text": "if",
+          "confidence": 0.8026
+        },
+        {
+          "text": "Sup",
+          "confidence": 0.9542
+        },
+        {
+          "text": "|",
+          "confidence": 0.7202
+        },
+        {
+          "text": "|",
+          "confidence": 0.9388
+        },
+        {
+          "text": "cl",
+          "confidence": 0.6497
+        },
+        {
+          "text": "|",
+          "confidence": 0.7346
+        },
+        {
+          "text": "4 N",
+          "confidence": 0.715
+        },
+        {
+          "text": "\\",
+          "confidence": 0.7342
+        },
+        {
+          "text": "Full",
+          "confidence": 0.6003
+        }
+      ]
+    },
+    {
+      "seconds": 6.7,
+      "frame": "02-0006.70s.jpg",
+      "lines": [
+        {
+          "text": "| i",
+          "confidence": 0.7338
+        },
+        {
+          "text": "i",
+          "confidence": 0.7234
+        },
+        {
+          "text": "i",
+          "confidence": 0.7173
+        },
+        {
+          "text": "(",
+          "confidence": 0.5767
+        }
+      ]
+    },
+    {
+      "seconds": 10.05,
+      "frame": "03-0010.05s.jpg",
+      "lines": [
+        {
+          "text": "C29256.07 -1034.26 (-3.41%)",
+          "confidence": 0.8685
+        },
+        {
+          "text": "6.76",
+          "confidence": 0.9162
+        },
+        {
+          "text": "Superlchi [LUX]",
+          "confidence": 0.9384
+        },
+        {
+          "text": "Inputs",
+          "confidence": 0.9592
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9681
+        },
+        {
+          "text": "|",
+          "confidence": 0.9379
+        },
+        {
+          "text": "AY",
+          "confidence": 0.5801
+        },
+        {
+          "text": "Ee",
+          "confidence": 0.5691
+        },
+        {
+          "text": "9",
+          "confidence": 0.8262
+        },
+        {
+          "text": "Ten",
+          "confidence": 0.9696
+        },
+        {
+          "text": "Kijun",
+          "confidence": 0.6298
+        },
+        {
+          "text": "4",
+          "confidence": 0.7468
+        },
+        {
+          "text": "|",
+          "confidence": 0.8857
+        },
+        {
+          "text": "“y",
+          "confidence": 0.6034
+        },
+        {
+          "text": "Senkou Span B",
+          "confidence": 0.9165
+        },
+        {
+          "text": ".",
+          "confidence": 0.5761
+        },
+        {
+          "text": "Displacement",
+          "confidence": 0.9629
+        },
+        {
+          "text": "Defaults |",
+          "confidence": 0.8632
+        },
+        {
+          "text": "Ve",
+          "confidence": 0.6683
+        },
+        {
+          "text": "Feb",
+          "confidence": 0.9691
+        },
+        {
+          "text": "15",
+          "confidence": 0.9693
+        },
+        {
+          "text": "Mar",
+          "confidence": 0.9665
+        },
+        {
+          "text": "15",
+          "confidence": 0.9697
+        },
+        {
+          "text": "Ap",
+          "confidence": 0.9693
+        }
+      ]
+    },
+    {
+      "seconds": 13.4,
+      "frame": "04-0013.40s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.7662
+        },
+        {
+          "text": "itt \\",
+          "confidence": 0.6108
+        },
+        {
+          "text": "Superlchi [LUX]",
+          "confidence": 0.9364
+        },
+        {
+          "text": "Inputs",
+          "confidence": 0.9651
+        },
+        {
+          "text": "Style",
+          "confidence": 0.9637
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9615
+        },
+        {
+          "text": "_",
+          "confidence": 0.727
+        },
+        {
+          "text": "|",
+          "confidence": 0.9445
+        },
+        {
+          "text": "Tenkan",
+          "confidence": 0.9062
+        },
+        {
+          "text": "|",
+          "confidence": 0.7859
+        },
+        {
+          "text": "Kijun",
+          "confidence": 0.918
+        },
+        {
+          "text": "=",
+          "confidence": 0.5735
+        },
+        {
+          "text": "Senkou Span B",
+          "confidence": 0.9141
+        },
+        {
+          "text": "Displacement",
+          "confidence": 0.9666
+        }
+      ]
+    },
+    {
+      "seconds": 16.75,
+      "frame": "05-0016.75s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.7719
+        },
+        {
+          "text": "ERM",
+          "confidence": 0.9461
+        }
+      ]
+    },
+    {
+      "seconds": 20.1,
+      "frame": "06-0020.10s.jpg",
+      "lines": [
+        {
+          "text": "ators) ~ | Alert",
+          "confidence": 0.8519
+        },
+        {
+          "text": "6;",
+          "confidence": 0.624
+        },
+        {
+          "text": "1 TradingView 029239.20 H29239.20 L29122.58 78",
+          "confidence": 0.7917
+        },
+        {
+          "text": "i",
+          "confidence": 0.5602
+        },
+        {
+          "text": "|",
+          "confidence": 0.7656
+        },
+        {
+          "text": "tt",
+          "confidence": 0.5725
+        },
+        {
+          "text": "i",
+          "confidence": 0.7544
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9558
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.9664
+        },
+        {
+          "text": "06:00",
+          "confidence": 0.9658
+        }
+      ]
+    },
+    {
+      "seconds": 23.45,
+      "frame": "07-0023.45s.jpg",
+      "lines": [
+        {
+          "text": "ators] ~ | Alert Replay",
+          "confidence": 0.8978
+        },
+        {
+          "text": "1 Ashi 0.29239.20 H29239.20 L29122.58 C29166.71",
+          "confidence": 0.8369
+        },
+        {
+          "text": "29315.79",
+          "confidence": 0.635
+        },
+        {
+          "text": "| |",
+          "confidence": 0.7809
+        },
+        {
+          "text": "|",
+          "confidence": 0.9239
+        },
+        {
+          "text": "RKET",
+          "confidence": 0.9171
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.963
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.9658
+        },
+        {
+          "text": "15",
+          "confidence": 0.9686
+        },
+        {
+          "text": "06:00",
+          "confidence": 0.9637
+        }
+      ]
+    }
+  ]
+}

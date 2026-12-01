@@ -1,0 +1,9 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0004.08] Here is how I made $3,500 with simple strategy.
+[0004.08–0008.12] Go to Trading View and search for the Optimized Trend Tracker Indicator and add the first
+[0008.12–0009.12] one.
+[0009.12–0011.84] Go to the Indicator settings and change the odd period to 7.
+[0011.84–0016.14] Also set the Moving Average Type to WWMA and make sure to check this box here.
+[0016.14–0017.72] The strategy is very easy.
+[0017.72–0020.40] When you get a buy signal it is time to enter a long trade.
+[0020.40–0022.28] When you see a sell signal you should be shorting.

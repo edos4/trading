@@ -1,0 +1,257 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "SIMPLIFY",
+          "confidence": 0.956
+        },
+        {
+          "text": "PRICE ACTION",
+          "confidence": 0.9648
+        },
+        {
+          "text": "i",
+          "confidence": 0.6088
+        },
+        {
+          "text": "-",
+          "confidence": 0.7731
+        },
+        {
+          "text": "|",
+          "confidence": 0.7005
+        },
+        {
+          "text": "Double Bottom",
+          "confidence": 0.9628
+        },
+        {
+          "text": "Smart! ey",
+          "confidence": 0.8225
+        }
+      ]
+    },
+    {
+      "seconds": 2.12,
+      "frame": "01-0002.12s.jpg",
+      "lines": [
+        {
+          "text": "SIMPLIFY",
+          "confidence": 0.956
+        },
+        {
+          "text": "PRICE ACTION",
+          "confidence": 0.9648
+        },
+        {
+          "text": "i",
+          "confidence": 0.6088
+        },
+        {
+          "text": "-",
+          "confidence": 0.7731
+        },
+        {
+          "text": "|",
+          "confidence": 0.7005
+        },
+        {
+          "text": "Double Bottom",
+          "confidence": 0.9628
+        },
+        {
+          "text": "Smart! ey",
+          "confidence": 0.8225
+        }
+      ]
+    },
+    {
+      "seconds": 4.24,
+      "frame": "02-0004.24s.jpg",
+      "lines": [
+        {
+          "text": "SIMPLIFY",
+          "confidence": 0.956
+        },
+        {
+          "text": "PRICE ACTION",
+          "confidence": 0.9648
+        },
+        {
+          "text": "i",
+          "confidence": 0.6088
+        },
+        {
+          "text": "-",
+          "confidence": 0.7731
+        },
+        {
+          "text": "|",
+          "confidence": 0.7005
+        },
+        {
+          "text": "Double Bottom",
+          "confidence": 0.9628
+        },
+        {
+          "text": "Smart! ey",
+          "confidence": 0.8225
+        }
+      ]
+    },
+    {
+      "seconds": 6.36,
+      "frame": "03-0006.36s.jpg",
+      "lines": [
+        {
+          "text": "SIMPLIFY",
+          "confidence": 0.9587
+        },
+        {
+          "text": "PRICE ACTION",
+          "confidence": 0.9626
+        },
+        {
+          "text": "i",
+          "confidence": 0.6356
+        },
+        {
+          "text": "|",
+          "confidence": 0.6722
+        },
+        {
+          "text": "Double Bottom",
+          "confidence": 0.9626
+        },
+        {
+          "text": "Smart! ey ade",
+          "confidence": 0.8161
+        }
+      ]
+    },
+    {
+      "seconds": 8.49,
+      "frame": "04-0008.49s.jpg",
+      "lines": [
+        {
+          "text": "SIMPLIFY",
+          "confidence": 0.9578
+        },
+        {
+          "text": "PRICE ACTION",
+          "confidence": 0.9653
+        },
+        {
+          "text": "i",
+          "confidence": 0.6623
+        },
+        {
+          "text": "|",
+          "confidence": 0.7205
+        },
+        {
+          "text": "Double Bottom",
+          "confidence": 0.9628
+        },
+        {
+          "text": "Smart! ey ade",
+          "confidence": 0.8681
+        }
+      ]
+    },
+    {
+      "seconds": 10.61,
+      "frame": "05-0010.61s.jpg",
+      "lines": [
+        {
+          "text": "SIMPLIFY",
+          "confidence": 0.9588
+        },
+        {
+          "text": "PRICE ACTION",
+          "confidence": 0.9652
+        },
+        {
+          "text": "i",
+          "confidence": 0.591
+        },
+        {
+          "text": "|",
+          "confidence": 0.7036
+        },
+        {
+          "text": "Double Bottom",
+          "confidence": 0.9637
+        },
+        {
+          "text": "Smart! O ey ade",
+          "confidence": 0.7876
+        }
+      ]
+    },
+    {
+      "seconds": 12.73,
+      "frame": "06-0012.73s.jpg",
+      "lines": [
+        {
+          "text": "SIMPLIFY",
+          "confidence": 0.9588
+        },
+        {
+          "text": "PRICE ACTION",
+          "confidence": 0.9652
+        },
+        {
+          "text": "i",
+          "confidence": 0.591
+        },
+        {
+          "text": "|",
+          "confidence": 0.7036
+        },
+        {
+          "text": "Double Bottom",
+          "confidence": 0.9637
+        },
+        {
+          "text": "Smart! O ey ade",
+          "confidence": 0.7876
+        }
+      ]
+    },
+    {
+      "seconds": 14.85,
+      "frame": "07-0014.85s.jpg",
+      "lines": [
+        {
+          "text": "SIMPLIFY",
+          "confidence": 0.9588
+        },
+        {
+          "text": "PRICE ACTION",
+          "confidence": 0.9652
+        },
+        {
+          "text": "i",
+          "confidence": 0.591
+        },
+        {
+          "text": "|",
+          "confidence": 0.7036
+        },
+        {
+          "text": "Double Bottom",
+          "confidence": 0.9637
+        },
+        {
+          "text": "Smart! O ey ade",
+          "confidence": 0.7876
+        }
+      ]
+    }
+  ]
+}

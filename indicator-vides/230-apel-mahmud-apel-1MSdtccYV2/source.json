@@ -1,0 +1,24 @@
+{
+  "index": 230,
+  "creator": "Apel Mahmud Apel",
+  "url": "https://www.facebook.com/share/v/1MSdtccYV2/",
+  "group": "9:06 AM (17)",
+  "directory": "230-apel-mahmud-apel-1MSdtccYV2",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:12:23.009598+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 56355661,
+    "sha256": "ce788288cd8009877d33bf2aa2b677cb31eb784ff2d7922c8e3acad71ea7663b",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:12:47.448781+00:00"
+  },
+  "title": "Chokh +boss3 +retest+entry=take profit by next boss.#forextrading | Apel Mahmud Apel",
+  "video_id": "2168546450746267",
+  "duration": 122.593,
+  "resolved_url": "https://m.facebook.com/watch/?v=2168546450746267&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.297782+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

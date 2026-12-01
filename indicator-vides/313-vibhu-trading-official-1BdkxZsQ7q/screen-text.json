@@ -1,0 +1,1249 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "VIBHU",
+          "confidence": 0.9127
+        },
+        {
+          "text": "—TRADING—",
+          "confidence": 0.758
+        },
+        {
+          "text": "OFFICIAL",
+          "confidence": 0.9092
+        },
+        {
+          "text": "This Strategy works everyday",
+          "confidence": 0.9486
+        },
+        {
+          "text": "but no one knows",
+          "confidence": 0.9574
+        },
+        {
+          "text": "Bos",
+          "confidence": 0.8444
+        },
+        {
+          "text": "CHoCH",
+          "confidence": 0.9248
+        },
+        {
+          "text": "OS",
+          "confidence": 0.7311
+        },
+        {
+          "text": "if",
+          "confidence": 0.7473
+        },
+        {
+          "text": "CHoCH",
+          "confidence": 0.9289
+        },
+        {
+          "text": "=",
+          "confidence": 0.6744
+        },
+        {
+          "text": "BOS (Break of Structure) : Price High at Low",
+          "confidence": 0.892
+        },
+        {
+          "text": "amt 2, BOS med #1 Trend",
+          "confidence": 0.7464
+        },
+        {
+          "text": "feet FF Continuation",
+          "confidence": 0.7672
+        },
+        {
+          "text": "CHoCH (Change of Character) : Price Structure",
+          "confidence": 0.9373
+        },
+        {
+          "text": "Higher Low @ Lower Low Lower",
+          "confidence": 0.8982
+        },
+        {
+          "text": "High @ Higher High @, CHoCH wed 21",
+          "confidence": 0.8241
+        },
+        {
+          "text": "Trend & sat dda",
+          "confidence": 0.76
+        },
+        {
+          "text": "FVG (Fair Value Gap): qa & Candle & dq",
+          "confidence": 0.8484
+        },
+        {
+          "text": "Gap oi feat Fill @, FVG",
+          "confidence": 0.819
+        },
+        {
+          "text": "Price SH Gap @ Fill sma #1",
+          "confidence": 0.7903
+        },
+        {
+          "text": "Strategy Logic",
+          "confidence": 0.9595
+        },
+        {
+          "text": "CHoCH BOS ww",
+          "confidence": 0.7952
+        },
+        {
+          "text": "FVG & oe Entry Trend Trade",
+          "confidence": 0.8804
+        },
+        {
+          "text": "|",
+          "confidence": 0.9308
+        },
+        {
+          "text": "Risk Management",
+          "confidence": 0.9578
+        },
+        {
+          "text": "Stoploss Structure Low &",
+          "confidence": 0.8864
+        },
+        {
+          "text": "Risk 1-2%",
+          "confidence": 0.9037
+        },
+        {
+          "text": "Instagram :- @vibhutradingofficial",
+          "confidence": 0.8698
+        },
+        {
+          "text": "Plan Discipline Follow al",
+          "confidence": 0.8496
+        },
+        {
+          "text": "Join Telegram :-",
+          "confidence": 0.9329
+        },
+        {
+          "text": "oe Consistency",
+          "confidence": 0.8243
+        },
+        {
+          "text": "Join Live Trading Telegram",
+          "confidence": 0.9656
+        },
+        {
+          "text": "Success",
+          "confidence": 0.9476
+        }
+      ]
+    },
+    {
+      "seconds": 1.12,
+      "frame": "01-0001.12s.jpg",
+      "lines": [
+        {
+          "text": "VIBHU",
+          "confidence": 0.9201
+        },
+        {
+          "text": "Wy",
+          "confidence": 0.5529
+        },
+        {
+          "text": "Wg",
+          "confidence": 0.6675
+        },
+        {
+          "text": "This Strategy works everyday",
+          "confidence": 0.941
+        },
+        {
+          "text": "but no one knows",
+          "confidence": 0.9589
+        },
+        {
+          "text": "=",
+          "confidence": 0.6367
+        },
+        {
+          "text": "Bos",
+          "confidence": 0.8688
+        },
+        {
+          "text": "CHoCH",
+          "confidence": 0.9206
+        },
+        {
+          "text": "OS",
+          "confidence": 0.7668
+        },
+        {
+          "text": "Ay",
+          "confidence": 0.5508
+        },
+        {
+          "text": "i",
+          "confidence": 0.5538
+        },
+        {
+          "text": "if",
+          "confidence": 0.8743
+        },
+        {
+          "text": "i! 4",
+          "confidence": 0.7397
+        },
+        {
+          "text": "=.",
+          "confidence": 0.6267
+        },
+        {
+          "text": "CHoCH",
+          "confidence": 0.9293
+        },
+        {
+          "text": "BOS (Break of Structure) : Price High at Low",
+          "confidence": 0.8736
+        },
+        {
+          "text": "al sit BOS wet aE Trend",
+          "confidence": 0.7874
+        },
+        {
+          "text": "feet FF Continuation a",
+          "confidence": 0.7137
+        },
+        {
+          "text": "CHoCH (Change of Character) : Price Structure",
+          "confidence": 0.9393
+        },
+        {
+          "text": "aed Higher Low @ Lower Low Lower",
+          "confidence": 0.8623
+        },
+        {
+          "text": "High @ Higher High @, CHoCH wed #1",
+          "confidence": 0.8198
+        },
+        {
+          "text": "Trend & dda Aa",
+          "confidence": 0.7677
+        },
+        {
+          "text": "Em.",
+          "confidence": 0.5527
+        },
+        {
+          "text": "FVG (Fair Value Gap): qa & ae Candle & dq",
+          "confidence": 0.8116
+        },
+        {
+          "text": "Gap sit fa Fill @, 3A FVG wea",
+          "confidence": 0.7658
+        },
+        {
+          "text": "Price SH Gap Fill",
+          "confidence": 0.9307
+        },
+        {
+          "text": "Strategy Logic",
+          "confidence": 0.9614
+        },
+        {
+          "text": "CHoCH BOS ue",
+          "confidence": 0.8477
+        },
+        {
+          "text": "FVG @ Entry Trend Trade",
+          "confidence": 0.8915
+        },
+        {
+          "text": "|",
+          "confidence": 0.9106
+        },
+        {
+          "text": "Risk Management",
+          "confidence": 0.9556
+        },
+        {
+          "text": "Stoploss Structure Low &",
+          "confidence": 0.892
+        },
+        {
+          "text": "Risk 1-2% a",
+          "confidence": 0.844
+        },
+        {
+          "text": "Instagram :- @vibhutradingofficial",
+          "confidence": 0.9048
+        },
+        {
+          "text": "Plan Discipline Follow",
+          "confidence": 0.9316
+        },
+        {
+          "text": "Join Telegram :-",
+          "confidence": 0.9267
+        },
+        {
+          "text": "Consistency",
+          "confidence": 0.9283
+        },
+        {
+          "text": "Join Live Trading Telegram",
+          "confidence": 0.9595
+        },
+        {
+          "text": "Success",
+          "confidence": 0.9485
+        }
+      ]
+    },
+    {
+      "seconds": 2.24,
+      "frame": "02-0002.24s.jpg",
+      "lines": [
+        {
+          "text": "~",
+          "confidence": 0.617
+        },
+        {
+          "text": "VIBHU",
+          "confidence": 0.9147
+        },
+        {
+          "text": "—TRADING—",
+          "confidence": 0.56
+        },
+        {
+          "text": "This Strategy works everyday",
+          "confidence": 0.9288
+        },
+        {
+          "text": "but no one knows",
+          "confidence": 0.9579
+        },
+        {
+          "text": "Bos",
+          "confidence": 0.5687
+        },
+        {
+          "text": "CHoCH",
+          "confidence": 0.9182
+        },
+        {
+          "text": "i!",
+          "confidence": 0.737
+        },
+        {
+          "text": "i! 4",
+          "confidence": 0.7581
+        },
+        {
+          "text": "FVG",
+          "confidence": 0.9208
+        },
+        {
+          "text": "|",
+          "confidence": 0.6234
+        },
+        {
+          "text": "CHoCH",
+          "confidence": 0.9299
+        },
+        {
+          "text": "BOS (Break of Structure)",
+          "confidence": 0.9663
+        },
+        {
+          "text": "Price High Low",
+          "confidence": 0.913
+        },
+        {
+          "text": "ol 2,",
+          "confidence": 0.6951
+        },
+        {
+          "text": "BOS wet FE Trend",
+          "confidence": 0.7744
+        },
+        {
+          "text": "feet Continuation a",
+          "confidence": 0.7645
+        },
+        {
+          "text": "CHoCH (Change of Character)",
+          "confidence": 0.9535
+        },
+        {
+          "text": "Price Structure",
+          "confidence": 0.7382
+        },
+        {
+          "text": "aed Higher Low @ Lower Low Lower",
+          "confidence": 0.8593
+        },
+        {
+          "text": "High @ Higher High @, CHoCH wed 21",
+          "confidence": 0.7996
+        },
+        {
+          "text": "Trend & sat dda",
+          "confidence": 0.745
+        },
+        {
+          "text": "FVG (Fair Value Gap)",
+          "confidence": 0.9551
+        },
+        {
+          "text": "aot Wa ae Candle &",
+          "confidence": 0.7025
+        },
+        {
+          "text": "Gap sit Fill we 3M FVG wed",
+          "confidence": 0.8037
+        },
+        {
+          "text": "Price SH Gap @ Fill",
+          "confidence": 0.8575
+        },
+        {
+          "text": "Strategy Logic",
+          "confidence": 0.9599
+        },
+        {
+          "text": "CHoCH BOS ue",
+          "confidence": 0.8594
+        },
+        {
+          "text": "FVG @ Entry Trend Trade",
+          "confidence": 0.8699
+        },
+        {
+          "text": "|",
+          "confidence": 0.9531
+        },
+        {
+          "text": "\\\\",
+          "confidence": 0.5731
+        },
+        {
+          "text": "|",
+          "confidence": 0.9304
+        },
+        {
+          "text": "Risk Management",
+          "confidence": 0.9608
+        },
+        {
+          "text": "Stoploss Structure Low",
+          "confidence": 0.9259
+        },
+        {
+          "text": "Risk 1-2% a",
+          "confidence": 0.8653
+        },
+        {
+          "text": "Instagram :- @vibhutradingofficial",
+          "confidence": 0.8996
+        },
+        {
+          "text": "Plan Discipline Follow",
+          "confidence": 0.9621
+        },
+        {
+          "text": "Join Telegram :-",
+          "confidence": 0.9316
+        },
+        {
+          "text": "oe Consistency",
+          "confidence": 0.7416
+        },
+        {
+          "text": "Join Live Trading Telegram",
+          "confidence": 0.9637
+        },
+        {
+          "text": "Success",
+          "confidence": 0.9486
+        }
+      ]
+    },
+    {
+      "seconds": 3.36,
+      "frame": "03-0003.36s.jpg",
+      "lines": [
+        {
+          "text": "VIBHU",
+          "confidence": 0.9203
+        },
+        {
+          "text": "This Strategy works everyday",
+          "confidence": 0.9379
+        },
+        {
+          "text": "but no one knows",
+          "confidence": 0.9566
+        },
+        {
+          "text": "i",
+          "confidence": 0.5875
+        },
+        {
+          "text": "CHoCH",
+          "confidence": 0.9268
+        },
+        {
+          "text": "!",
+          "confidence": 0.7347
+        },
+        {
+          "text": "0S",
+          "confidence": 0.7282
+        },
+        {
+          "text": "if",
+          "confidence": 0.5556
+        },
+        {
+          "text": "be",
+          "confidence": 0.5921
+        },
+        {
+          "text": "\"",
+          "confidence": 0.7383
+        },
+        {
+          "text": "i!",
+          "confidence": 0.8578
+        },
+        {
+          "text": "|",
+          "confidence": 0.961
+        },
+        {
+          "text": "I",
+          "confidence": 0.5737
+        },
+        {
+          "text": "CHo",
+          "confidence": 0.6799
+        },
+        {
+          "text": "=",
+          "confidence": 0.6602
+        },
+        {
+          "text": "BOS (Break of Structure) : Price High at Low",
+          "confidence": 0.8846
+        },
+        {
+          "text": "al 2, BOS wed #1 Trend",
+          "confidence": 0.7341
+        },
+        {
+          "text": "feet FF Continuation a cal",
+          "confidence": 0.6946
+        },
+        {
+          "text": "CHoCH (Change of Character) : Price Structure",
+          "confidence": 0.941
+        },
+        {
+          "text": "aed Higher Low @ Lower Low Lower",
+          "confidence": 0.8567
+        },
+        {
+          "text": "High @ Higher High @, CHoCH wed 21",
+          "confidence": 0.8096
+        },
+        {
+          "text": "Trend & sat dda",
+          "confidence": 0.7727
+        },
+        {
+          "text": "FVG (Fair Value Gap) : dt Wa & Candle & da",
+          "confidence": 0.8468
+        },
+        {
+          "text": "Gap vit fa Fill FVG wed",
+          "confidence": 0.8186
+        },
+        {
+          "text": "Price Gap a Fill sma",
+          "confidence": 0.8093
+        },
+        {
+          "text": "Strategy Logic",
+          "confidence": 0.9595
+        },
+        {
+          "text": "CHoCH BOS ue",
+          "confidence": 0.8381
+        },
+        {
+          "text": "FVG @ Entry Trend Trade",
+          "confidence": 0.8935
+        },
+        {
+          "text": "|",
+          "confidence": 0.9299
+        },
+        {
+          "text": "Risk Management",
+          "confidence": 0.9616
+        },
+        {
+          "text": "Stoploss Structure Low &",
+          "confidence": 0.8852
+        },
+        {
+          "text": "Risk 1-2%",
+          "confidence": 0.9011
+        },
+        {
+          "text": "Instagram :- @vibhutradingofficial",
+          "confidence": 0.8914
+        },
+        {
+          "text": "Plan Discipline Follow",
+          "confidence": 0.9174
+        },
+        {
+          "text": "Join Telegram :-",
+          "confidence": 0.9318
+        },
+        {
+          "text": "oe Consistency",
+          "confidence": 0.8214
+        },
+        {
+          "text": "Join Live Trading Telegram",
+          "confidence": 0.9625
+        },
+        {
+          "text": "Success",
+          "confidence": 0.9404
+        }
+      ]
+    },
+    {
+      "seconds": 4.49,
+      "frame": "04-0004.49s.jpg",
+      "lines": [
+        {
+          "text": "VIBHU",
+          "confidence": 0.9168
+        },
+        {
+          "text": "—TRADING—",
+          "confidence": 0.6241
+        },
+        {
+          "text": "Orrtretat",
+          "confidence": 0.6124
+        },
+        {
+          "text": "This Strategy works everyday",
+          "confidence": 0.9419
+        },
+        {
+          "text": "but no one knows",
+          "confidence": 0.9598
+        },
+        {
+          "text": "Bos",
+          "confidence": 0.5604
+        },
+        {
+          "text": "CHoCH",
+          "confidence": 0.9234
+        },
+        {
+          "text": "OS",
+          "confidence": 0.6863
+        },
+        {
+          "text": "if",
+          "confidence": 0.7691
+        },
+        {
+          "text": "FVG",
+          "confidence": 0.9163
+        },
+        {
+          "text": "tH",
+          "confidence": 0.5704
+        },
+        {
+          "text": "I",
+          "confidence": 0.5881
+        },
+        {
+          "text": "|",
+          "confidence": 0.8475
+        },
+        {
+          "text": "CHo",
+          "confidence": 0.653
+        },
+        {
+          "text": "|",
+          "confidence": 0.6542
+        },
+        {
+          "text": "BOS (Break of Structure) : Price High at Low",
+          "confidence": 0.8917
+        },
+        {
+          "text": "ol art 2,",
+          "confidence": 0.7931
+        },
+        {
+          "text": "BOS wed FE Trend",
+          "confidence": 0.8129
+        },
+        {
+          "text": "feet FF Continuation a cal",
+          "confidence": 0.6771
+        },
+        {
+          "text": "CHoCH (Change of Character) : Price Structure",
+          "confidence": 0.9368
+        },
+        {
+          "text": "A aed Higher Low @ Lower Low Lower",
+          "confidence": 0.8184
+        },
+        {
+          "text": "High @ Higher High @, CHoCH wed",
+          "confidence": 0.8483
+        },
+        {
+          "text": "Trend & dda",
+          "confidence": 0.8384
+        },
+        {
+          "text": "FVG (Fair Value Gap) : at Wa & Candle & da",
+          "confidence": 0.8206
+        },
+        {
+          "text": "Gap vit Fill oma @, FVG wed",
+          "confidence": 0.788
+        },
+        {
+          "text": "Price SH Gap @ Fill",
+          "confidence": 0.8814
+        },
+        {
+          "text": "Strategy Logic",
+          "confidence": 0.9621
+        },
+        {
+          "text": "CHoCH BOS ue",
+          "confidence": 0.8531
+        },
+        {
+          "text": "FVG @ Entry Trend Trade",
+          "confidence": 0.9156
+        },
+        {
+          "text": "|",
+          "confidence": 0.9521
+        },
+        {
+          "text": "\\",
+          "confidence": 0.7855
+        },
+        {
+          "text": "Risk Management",
+          "confidence": 0.9577
+        },
+        {
+          "text": "Stoploss Structure Low &",
+          "confidence": 0.8432
+        },
+        {
+          "text": "Risk 1-2% @ a",
+          "confidence": 0.7802
+        },
+        {
+          "text": "Instagram :- @vibhutradingofficial",
+          "confidence": 0.8794
+        },
+        {
+          "text": "Plan Discipline Follow",
+          "confidence": 0.9099
+        },
+        {
+          "text": "Join Telegram :-",
+          "confidence": 0.9248
+        },
+        {
+          "text": "oe Consistency",
+          "confidence": 0.7985
+        },
+        {
+          "text": "Join Live Trading Telegram",
+          "confidence": 0.9597
+        },
+        {
+          "text": "Success",
+          "confidence": 0.9367
+        }
+      ]
+    },
+    {
+      "seconds": 5.61,
+      "frame": "05-0005.61s.jpg",
+      "lines": [
+        {
+          "text": "~",
+          "confidence": 0.5603
+        },
+        {
+          "text": "VIBHU",
+          "confidence": 0.9217
+        },
+        {
+          "text": "—TRADING—",
+          "confidence": 0.6595
+        },
+        {
+          "text": "This Strategy works everyday",
+          "confidence": 0.9284
+        },
+        {
+          "text": "but no one knows",
+          "confidence": 0.9577
+        },
+        {
+          "text": "Bos",
+          "confidence": 0.8963
+        },
+        {
+          "text": "CHoCH",
+          "confidence": 0.9187
+        },
+        {
+          "text": "OS",
+          "confidence": 0.7224
+        },
+        {
+          "text": "Ay",
+          "confidence": 0.5718
+        },
+        {
+          "text": "if",
+          "confidence": 0.8254
+        },
+        {
+          "text": "CHoCH",
+          "confidence": 0.9292
+        },
+        {
+          "text": "=",
+          "confidence": 0.6384
+        },
+        {
+          "text": "BOS (Break of Structure) : Price High aT Low",
+          "confidence": 0.8653
+        },
+        {
+          "text": "al amt 2, BOS wed #1 Trend",
+          "confidence": 0.7571
+        },
+        {
+          "text": "feet FF Continuation",
+          "confidence": 0.748
+        },
+        {
+          "text": "CHoCH (Change of Character) : Price Structure",
+          "confidence": 0.9373
+        },
+        {
+          "text": "aed Higher Low @ Lower Low Lower",
+          "confidence": 0.8531
+        },
+        {
+          "text": "High @ Higher High @, CHoCH wed 21",
+          "confidence": 0.8173
+        },
+        {
+          "text": "Trend & dda",
+          "confidence": 0.8246
+        },
+        {
+          "text": "FVG (Fair Value Gap) : dot Wa & ae Candle & da",
+          "confidence": 0.8636
+        },
+        {
+          "text": "Gap sit fam Fill @, 3A FVG wea",
+          "confidence": 0.7969
+        },
+        {
+          "text": "Price SH Gap Fill",
+          "confidence": 0.8769
+        },
+        {
+          "text": "Strategy Logic",
+          "confidence": 0.9617
+        },
+        {
+          "text": "CHoCH BOS",
+          "confidence": 0.9359
+        },
+        {
+          "text": "FVG & oe Entry Trend OT Trade",
+          "confidence": 0.8425
+        },
+        {
+          "text": "|",
+          "confidence": 0.9612
+        },
+        {
+          "text": "Risk Management",
+          "confidence": 0.954
+        },
+        {
+          "text": "Stoploss Structure Low &",
+          "confidence": 0.8998
+        },
+        {
+          "text": "Risk 1-2% ome a",
+          "confidence": 0.7407
+        },
+        {
+          "text": "Instagram :- @vibhutradingofficial",
+          "confidence": 0.8891
+        },
+        {
+          "text": "Plan Discipline Follow al",
+          "confidence": 0.834
+        },
+        {
+          "text": "Join Telegram :-",
+          "confidence": 0.9375
+        },
+        {
+          "text": "Consistency",
+          "confidence": 0.963
+        },
+        {
+          "text": "Join Live Trading Telegram",
+          "confidence": 0.9604
+        },
+        {
+          "text": "Success",
+          "confidence": 0.9444
+        }
+      ]
+    },
+    {
+      "seconds": 6.73,
+      "frame": "06-0006.73s.jpg",
+      "lines": [
+        {
+          "text": "~",
+          "confidence": 0.5644
+        },
+        {
+          "text": "VIBHU",
+          "confidence": 0.9257
+        },
+        {
+          "text": "OFFICIAL",
+          "confidence": 0.9633
+        },
+        {
+          "text": "This Strategy works everyday",
+          "confidence": 0.9445
+        },
+        {
+          "text": "but no one knows",
+          "confidence": 0.9595
+        },
+        {
+          "text": "Bos",
+          "confidence": 0.8317
+        },
+        {
+          "text": "CHoCH",
+          "confidence": 0.9271
+        },
+        {
+          "text": "OS",
+          "confidence": 0.7662
+        },
+        {
+          "text": "if",
+          "confidence": 0.6042
+        },
+        {
+          "text": "i! 4",
+          "confidence": 0.7258
+        },
+        {
+          "text": "|",
+          "confidence": 0.9353
+        },
+        {
+          "text": "CHoCH",
+          "confidence": 0.9285
+        },
+        {
+          "text": "BOS (Break of Structure) : Price High aT Low",
+          "confidence": 0.8827
+        },
+        {
+          "text": "al sit BOS wet aE Trend",
+          "confidence": 0.7343
+        },
+        {
+          "text": "feet FF Continuation a",
+          "confidence": 0.7328
+        },
+        {
+          "text": "CHoCH (Change of Character) : Price Structure",
+          "confidence": 0.9393
+        },
+        {
+          "text": "A aed Higher Low @ Lower Low Lower",
+          "confidence": 0.8309
+        },
+        {
+          "text": "High @ Higher High @, CHoCH wed",
+          "confidence": 0.8597
+        },
+        {
+          "text": "Trend & sat dda Aa",
+          "confidence": 0.7254
+        },
+        {
+          "text": "FVG (Fair Value Gap) : at Wa & ge Candle & da",
+          "confidence": 0.7888
+        },
+        {
+          "text": "Gap sit Fill 3M FVG wed",
+          "confidence": 0.8148
+        },
+        {
+          "text": "Price SH Gap Fill",
+          "confidence": 0.8904
+        },
+        {
+          "text": "Strategy Logic",
+          "confidence": 0.9615
+        },
+        {
+          "text": "CHoCH BOS ue",
+          "confidence": 0.8571
+        },
+        {
+          "text": "FVG & we Entry Trend OT Trade",
+          "confidence": 0.8281
+        },
+        {
+          "text": "|",
+          "confidence": 0.9568
+        },
+        {
+          "text": "Risk Management",
+          "confidence": 0.9546
+        },
+        {
+          "text": "Stoploss Structure Low &",
+          "confidence": 0.898
+        },
+        {
+          "text": "Risk 1-2% a",
+          "confidence": 0.8154
+        },
+        {
+          "text": "Instagram :- @vibhutradingofficial",
+          "confidence": 0.9072
+        },
+        {
+          "text": "Plan Discipline Follow",
+          "confidence": 0.9327
+        },
+        {
+          "text": "Join Telegram :-",
+          "confidence": 0.9319
+        },
+        {
+          "text": "Rig Consistency",
+          "confidence": 0.7842
+        },
+        {
+          "text": "Join Live Trading Telegram",
+          "confidence": 0.9641
+        },
+        {
+          "text": "Success",
+          "confidence": 0.9496
+        }
+      ]
+    },
+    {
+      "seconds": 7.85,
+      "frame": "07-0007.85s.jpg",
+      "lines": [
+        {
+          "text": "~",
+          "confidence": 0.6526
+        },
+        {
+          "text": "VIBHU",
+          "confidence": 0.9253
+        },
+        {
+          "text": "Wy",
+          "confidence": 0.6004
+        },
+        {
+          "text": "OFFICIAL",
+          "confidence": 0.9518
+        },
+        {
+          "text": "This Strategy works everyday",
+          "confidence": 0.9452
+        },
+        {
+          "text": "but no one knows",
+          "confidence": 0.9604
+        },
+        {
+          "text": "Bos",
+          "confidence": 0.8525
+        },
+        {
+          "text": "i",
+          "confidence": 0.6448
+        },
+        {
+          "text": "CHoCH",
+          "confidence": 0.9292
+        },
+        {
+          "text": "OS",
+          "confidence": 0.8047
+        },
+        {
+          "text": "!",
+          "confidence": 0.7192
+        },
+        {
+          "text": "'",
+          "confidence": 0.5851
+        },
+        {
+          "text": "if",
+          "confidence": 0.6709
+        },
+        {
+          "text": "CHoCH",
+          "confidence": 0.9292
+        },
+        {
+          "text": "BOS (Break of Structure) : Price High at Low",
+          "confidence": 0.8855
+        },
+        {
+          "text": "al amt aga 2, BOS med #1 Trend",
+          "confidence": 0.7307
+        },
+        {
+          "text": "feet FF Continuation",
+          "confidence": 0.7501
+        },
+        {
+          "text": "CHoCH (Change of Character) : Price Structure",
+          "confidence": 0.9369
+        },
+        {
+          "text": "aed Higher Low @ Lower Low Lower",
+          "confidence": 0.8554
+        },
+        {
+          "text": "High @ Higher High @, CHoCH wed",
+          "confidence": 0.8612
+        },
+        {
+          "text": "We Trend & sat dda",
+          "confidence": 0.7493
+        },
+        {
+          "text": "FVG (Fair Value Gap) : aot Wa & ae Candle & da",
+          "confidence": 0.8312
+        },
+        {
+          "text": "Gap sit Fill @, 3A FVG wea",
+          "confidence": 0.8376
+        },
+        {
+          "text": "Price SH Gap Fill",
+          "confidence": 0.8668
+        },
+        {
+          "text": "Strategy Logic",
+          "confidence": 0.9609
+        },
+        {
+          "text": "CHoCH BOS ue",
+          "confidence": 0.8437
+        },
+        {
+          "text": "FVG & oe Entry Trend Trade",
+          "confidence": 0.8793
+        },
+        {
+          "text": "|",
+          "confidence": 0.9575
+        },
+        {
+          "text": "Risk Management",
+          "confidence": 0.9589
+        },
+        {
+          "text": "Stoploss Structure Low &",
+          "confidence": 0.8994
+        },
+        {
+          "text": "Risk 1-2% a",
+          "confidence": 0.862
+        },
+        {
+          "text": "Instagram :- @vibhutradingofficial",
+          "confidence": 0.8961
+        },
+        {
+          "text": "Plan Discipline Follow",
+          "confidence": 0.9464
+        },
+        {
+          "text": "Join Telegram :-",
+          "confidence": 0.9298
+        },
+        {
+          "text": "oe Consistency",
+          "confidence": 0.8229
+        },
+        {
+          "text": "Join Live Trading Telegram",
+          "confidence": 0.9612
+        },
+        {
+          "text": "Success",
+          "confidence": 0.9469
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:02:41.884578+00:00",
+  "language": "en",
+  "language_probability": 0.6177608966827393,
+  "duration": 5.03875,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.0,
+      "text": "No chase, Moviestar, no love, got me like",
+      "avg_logprob": -0.744,
+      "no_speech_prob": 0.509
+    }
+  ]
+}

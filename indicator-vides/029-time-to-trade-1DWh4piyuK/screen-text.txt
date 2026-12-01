@@ -1,0 +1,82 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+TIME TO TRADE
+@ LIVE CHART LESSON
+ANCHORED VWAP
+1.0940
+1.0920
+1.0900
+1.0880
+ANCHORED VWAP: the AVERAGE
+price of the big players.
+
+[5.67s frame 01-0005.67s.jpg]
+TIME TO TRADE
+LIVE CHART LESSON
+ANCHORED VWAP
+1.0940
+1.0900
+ANCHORED VWAP: the AVERAGE
+price of the big players.
+
+[11.34s frame 02-0011.34s.jpg]
+TIME TO TRADE
+@ LIVE CHART LESSON
+ANCHORED VWAP
+1.0940
+1.0920
+1.0900
+ANCHOR the VWAP there. The line
+shows the AVERAGE price BUYERS
+paid since that low.
+
+[17.01s frame 03-0017.01s.jpg]
+o> TIME TO TRADE
+@ LIVE CHART LESSON
+ANCHORED VWAP
+1.0940
+1.0920
+1.0900
+1.0880
+ANCHOR the VWAP there. The line
+shows the AVERAGE price BUYERS
+paid since that low.
+
+[22.68s frame 04-0022.68s.jpg]
+= TIME TO TRADE
+LIVE CHART LESSON
+ANCHORED VWAP
+1.0940
+1.0920
+[ avwap |
+1.0900
+1.0880
+Now price PULLS BACK to the
+ANCHORED VWAP
+
+[28.35s frame 05-0028.35s.jpg]
+TIME TO TRADE
+@ LIVE CHART LESSON
+ANCHORED VWAP
+EXAMPLE CHART - 15M
+1.0940
+1.0920
+1.0900
+1.0880
+STOP LOSS below the VWAP.
+TARGET =the recent HIGH.
+advice
+
+[34.01s frame 06-0034.01s.jpg]
+o> TIME TO TRADE
+@ LIVE CHART LESSON
+ANCHORED VWAP
+1.0940
+1.0920
+
+[39.68s frame 07-0039.68s.jpg]
+a
+a
+TIME TO TRADE
+For more trading lessons

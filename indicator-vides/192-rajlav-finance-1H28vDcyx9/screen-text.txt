@@ -1,0 +1,26 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+LIQUIDITY
+SWEEP
+LIQUIDITY SWEEP
+if"
+
+[2.18s frame 01-0002.18s.jpg]
+
+[4.36s frame 02-0004.36s.jpg]
+
+[6.54s frame 03-0006.54s.jpg]
+
+[8.71s frame 04-0008.71s.jpg]
+
+[10.89s frame 05-0010.89s.jpg]
+InN
+A
+if"
+
+[13.07s frame 06-0013.07s.jpg]
+if"
+
+[15.25s frame 07-0015.25s.jpg]
+if"

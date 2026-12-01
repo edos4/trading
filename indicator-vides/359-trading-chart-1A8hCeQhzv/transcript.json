@@ -1,0 +1,38 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:30:24.811145+00:00",
+  "language": "en",
+  "language_probability": 0.9973400235176086,
+  "duration": 23.4521875,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.0,
+      "text": "Here is how to choose your time frame correctly. Your time frame purely depends on the type of trader you want to be.",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.034
+    },
+    {
+      "start": 6.0,
+      "end": 12.0,
+      "text": "If you are swing trading you want to aim for medium-length time frames from one hour all the way up to one day.",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.034
+    },
+    {
+      "start": 12.0,
+      "end": 17.0,
+      "text": "If you are a day trading you want to use 1 minute, 15 minutes or 30 minutes charts.",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.034
+    },
+    {
+      "start": 17.0,
+      "end": 23.0,
+      "text": "These will be the best for you but don't forget to look at some monthly charts so you can see the bigger picture.",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.034
+    }
+  ]
+}

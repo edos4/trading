@@ -1,0 +1,24 @@
+{
+  "index": 101,
+  "creator": "Indicator Vault",
+  "url": "https://www.facebook.com/share/r/1JDuNVmzpH/",
+  "group": "8:45 AM (12)",
+  "directory": "101-indicator-vault-1JDuNVmzpH",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:05:28.438518+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 3280027,
+    "sha256": "e0107b54952b119dbf4a7718c9a556f573f99c1d7b3737cddf9488d59b7f361f",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:05:49.811460+00:00"
+  },
+  "title": "Catch new trends right from the start #shorts",
+  "video_id": "1378716353832355",
+  "duration": 40.355,
+  "resolved_url": "https://m.facebook.com/watch/?v=1378716353832355&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.262370+00:00",
+  "review_method": "manual synthesis of the complete machine transcript, saved caption, and timestamped chart evidence"
+}

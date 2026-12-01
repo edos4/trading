@@ -1,0 +1,48 @@
+1
+00:00:00,000 --> 00:00:02,765
+I want you to know about this
+quant strategy because it had a
+
+2
+00:00:02,765 --> 00:00:05,085
+hundred percent win rate in
+these four days and maybe
+
+3
+00:00:05,085 --> 00:00:07,405
+twenty-six thousand dollars. In
+the next 30 seconds, I'm
+
+4
+00:00:07,405 --> 00:00:09,565
+going to show you exactly how
+it consistently catches high of
+
+5
+00:00:09,565 --> 00:00:11,645
+day and low of day. Inside the
+quant software, we look at
+
+6
+00:00:11,645 --> 00:00:14,125
+contract pricing and historical
+volatility which gives us our
+
+7
+00:00:14,125 --> 00:00:17,245
+IV walls shown in the last 30
+days prices closed in the IV
+
+8
+00:00:17,245 --> 00:00:20,445
+walls. Wait to test with stops
+below or above and ride the
+
+9
+00:00:20,445 --> 00:00:22,685
+reversal. If you guys want
+access to the free guide,
+
+10
+00:00:22,685 --> 00:00:26,287
+comment IV walls down below.

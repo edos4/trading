@@ -1,0 +1,143 @@
+1
+00:00:00,000 --> 00:00:03,841
+Time frame पर अलग-अलग setup दिख
+रहा है तो problem market में
+
+2
+00:00:03,841 --> 00:00:08,161
+नहीं। आप time frames को
+randomly use कर रहे हो। बस ये
+
+3
+00:00:08,161 --> 00:00:12,061
+simple pairing समझ लो। welcome
+today hundred and one हर दिन एक
+
+4
+00:00:12,061 --> 00:00:15,661
+नई trading strategy decode
+करेंगे। इसलिए page को follow
+
+5
+00:00:15,661 --> 00:00:19,141
+जरूर कर लो। trading में time
+frames को correctly use कैसे
+
+6
+00:00:19,141 --> 00:00:23,641
+करना है? आज इसे simple तरीके से
+समझो। market में higher time
+
+7
+00:00:23,641 --> 00:00:27,481
+frame का use direction identify
+करने के लिए करेंगे और lower
+
+8
+00:00:27,481 --> 00:00:31,841
+time frame का use entry ढूंढने
+लिए for example अगर आप four
+
+9
+00:00:31,841 --> 00:00:34,961
+hour time frame से market
+direction identify करते हो तो
+
+10
+00:00:34,961 --> 00:00:38,621
+entry के लिए fifteen minute
+time frame use कर सकते हो और
+
+11
+00:00:38,621 --> 00:00:41,861
+अगर one hour time frame से
+direction identify करते हो तो
+
+12
+00:00:41,861 --> 00:00:45,761
+entry के लिए five minute time
+frame use कर सकते हो अब इसे एक
+
+13
+00:00:45,761 --> 00:00:50,021
+example से समझते है सबसे पहले
+हम one hour time frame पर है
+
+14
+00:00:50,021 --> 00:00:53,501
+यहाँ price ने एक clear
+liquidity sweep दिया और उसके
+
+15
+00:00:53,501 --> 00:00:57,761
+बाद barish reaction मिला इससे
+हमें indication मिलता है कि अब
+
+16
+00:00:57,761 --> 00:01:01,761
+हमें down side trade setup
+ढूँढना है direction मिल गयी अब
+
+17
+00:01:01,761 --> 00:01:05,841
+five minute time frame पर shift
+हो जाओ यहाँ हमें exact entry
+
+18
+00:01:05,841 --> 00:01:10,101
+धुंधनी है अब देखो price ने एक
+clean bull track create किया
+
+19
+00:01:10,101 --> 00:01:14,121
+buyers को break out दिखाया
+लेकिन price immediately reject
+
+20
+00:01:14,121 --> 00:01:17,961
+हो गयी अब इस clear barish
+rejection के बाद short entry
+
+21
+00:01:17,961 --> 00:01:22,281
+plan की जा सकती है बस एक simple
+rule याद रखो higher time frame
+
+22
+00:01:22,281 --> 00:01:26,541
+direction lower time frame
+confirmation plus entry time
+
+23
+00:01:26,541 --> 00:01:30,441
+frames को randomly use मत करो
+उन्हें align करके trade करो
+
+24
+00:01:30,441 --> 00:01:34,341
+इससे आप unnecessary setups को
+filter करके better trade
+
+25
+00:01:34,341 --> 00:01:38,181
+opportunity identify कर सकते हो
+अगर आप देखना चाहते हो कि हम
+
+26
+00:01:38,181 --> 00:01:42,321
+live market में multiple time
+frames को align करके entries
+
+27
+00:01:42,321 --> 00:01:46,761
+कैसे identify करते है तो रोज
+सुबह नौ बजके तीस minute हमारा
+
+28
+00:01:46,761 --> 00:01:50,901
+live market webinar होता है
+link bio में है click करके join
+
+29
+00:01:50,901 --> 00:01:54,821
+करो मिलते है live market में

@@ -1,0 +1,220 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0005.84] I took 100 trades on this trading strategy across Gold, Bitcoin, and Euro-US Dollar,
+[0005.84–0008.56] and 68 of them closed as winners.
+[0008.56–0012.40] But those results did not come from trading every EMA crossover.
+[0012.40–0015.44] Most of them I had to leave alone, including this one.
+[0015.44–0017.28] It looks like a perfect signal.
+[0017.28–0019.44] The 9 has crossed above the 20.
+[0019.44–0022.80] The candle has closed, and momentum looks like it's turning.
+[0022.80–0024.00] Watch what happens next.
+[0024.80–0027.36] Price rolls over and takes out the stop-loss.
+[0027.36–0028.72] Now, look at this one instead.
+[0028.72–0034.60] same two lines, same trigger, same candle close, and this trade runs all the way to
+[0034.60–0040.28] its profit target. The difference isn't the shape of the cross, it's where on the chart it appeared.
+[0040.28–0045.60] That's the rule behind those hundred trades. There are three steps to this strategy. Step
+[0045.60–0049.04] one gives you the signal, and the other two decide whether you're allowed to take it.
+[0049.04–0053.32] I'll walk you through all three steps with live trade examples on every one of them,
+[0053.32–0057.96] including a trade that lost. So let's start with step one. Look at these two lines,
+[0057.96–0062.96] The green one is a 9 EMA, the white one is a 20 EMA.
+[0062.96–0066.96] That's the entire 9-20 EMA strategy on the chart right now, nothing else.
+[0066.96–0070.96] If you don't have them yet, open the Indicators tab in Trading View,
+[0070.96–0074.96] or whatever platform you're on, search EMA, and add it twice.
+[0074.96–0076.96] Then open the settings on each one.
+[0076.96–0079.96] First goes to 9 and green.
+[0079.96–0081.96] Second goes to 20 and white.
+[0081.96–0084.96] Match my colors because I'm going to be calling them green and white
+[0084.96–0086.96] for the rest of this video.
+[0086.96–0088.96] Now here's why those two numbers matter
+[0089.76–0096.52] The green line is fast. It's only reading the last nine candles. The white line is slower. It's reading 20
+[0097.12–0099.32] So when the green line crosses above the white
+[0099.80–0103.84] Momentum is shifting bullish and we look for buys when it crosses below
+[0104.40–0106.90] Momentum is shifting bearish and we look for sells
+[0107.64–0113.88] That's the entire trigger two lines one cross and you're in so how often does that cross actually work?
+[0113.88–0117.00] Let's find out on Bitcoin 5 minute chart.
+[0117.00–0121.26] There are 4 crossovers on this screen, and if we had taken every one of them, all 4 would
+[0121.26–0123.42] have paid out, let's go through them.
+[0123.42–0125.52] The first one is a short trade.
+[0125.52–0127.68] Green line crosses below the white line here.
+[0127.68–0131.76] So we're selling, and price drops all the way down into the target, without ever
+[0131.76–0133.96] coming back for our stop.
+[0133.96–0135.16] Then it flips.
+[0135.16–0137.44] Green line crosses back above white line here.
+[0137.44–0141.84] So now we're buying, and price climbs straight up into the target.
+[0141.84–0144.12] Then third one is another short.
+[0144.12–0148.26] Same cross, same entry, and price rolls over and pays out again.
+[0148.26–0150.14] And then this last one is a buy.
+[0150.14–0152.06] And look how far this one runs.
+[0152.06–0155.82] It clears the target and just keeps climbing way past where we got out.
+[0155.82–0157.98] Which is the trade you replay in your head.
+[0157.98–0160.22] All week, wishing you'd held.
+[0160.22–0162.24] So look at these four crossovers.
+[0162.24–0166.62] We took an entry on every single one, and every single one hit its profit target.
+[0166.62–0169.74] But does it really work like this every time?
+[0169.74–0174.50] Because if it were that simple, every trader taking these crosses would already be a millionaire.
+[0174.50–0175.74] But they're not.
+[0175.74–0179.74] Because every one of these successful crosses came while Bitcoin was trending.
+[0179.74–0181.44] That's the only reason they worked.
+[0181.44–0183.86] So now, look at this chart instead.
+[0183.86–0185.54] Price isn't going anywhere here.
+[0185.54–0187.14] It's just moving sideways.
+[0187.14–0190.36] And I've drawn every crossover trade the same way I did before.
+[0190.36–0193.36] This first one is a buy, and it hits the stop.
+[0193.36–0196.86] This second one is a sell, and it hits the stop too.
+[0196.86–0200.66] There's a third one, another buy, and you can see it does the same thing.
+[0200.66–0202.66] And this fourth one is a sell.
+[0202.66–0204.42] And that one stops out as well.
+[0204.42–0209.12] So that's four crossovers and four stop losses, using exactly the same rule that just gave
+[0209.12–0210.96] us four winners.
+[0210.96–0214.22] The only thing that changed was that price stopped trending.
+[0214.22–0215.78] And the reason is simple.
+[0215.78–0218.62] The cross only tells you what price has already done.
+[0218.62–0222.54] It can't tell you whether there's enough momentum left to carry it any further.
+[0222.54–0225.54] In a trend, that momentum is still there.
+[0225.54–0229.90] In the sideways market it isn't, and the same signal that paid you earlier is now the
+[0229.90–0232.26] one taking your stop.
+[0232.26–0236.54] So that EMA crosses step one, and on its own it's a coin flip.
+[0236.54–0238.50] It tells you momentum has shifted.
+[0238.50–0241.10] It doesn't tell you whether that shift is worth anything.
+[0241.10–0245.22] If that already cleared something up for you, hit like and subscribe.
+[0245.22–0248.06] It takes a second and it genuinely helps the channel.
+[0248.06–0252.34] So how do you know before you enter whether this market is going to trend or chop?
+[0252.34–0253.86] Step one can't tell you.
+[0253.86–0258.38] The EMA indicator can't tell you either, but the chart can.
+[0258.38–0262.22] When I'm looking for a cross to trade, I'm only taking it from a level of support or
+[0262.22–0263.38] resistance.
+[0263.38–0267.62] And to get that level, I need price to push out of an area, then come back and hold that
+[0267.62–0269.38] same area again.
+[0269.38–0273.58] You can see it building right here, price reverses off this point and moves up.
+[0273.58–0276.04] So this is where we draw our support zone.
+[0276.04–0280.82] And then price comes back down to that same zone, and it moves up a second time.
+[0280.82–0285.94] two touches, and it's telling me buyers are defending this price, not sellers. Which means,
+[0285.94–0289.70] if price comes back a third time, there's a decent chance it bounces again.
+[0290.50–0295.06] So that's what I'm waiting for. And look right here. Price drops into the zone,
+[0295.06–0299.38] and it bounces up off at a third time. But that bounce on its own isn't enough for me,
+[0299.38–0301.62] because I've got no way of knowing yet whether it holds.
+[0302.50–0305.62] Then green crosses above white, and that's my confirmation.
+[0306.18–0309.62] The bounce is real, and buyers are actually in control of this move.
+[0309.62–0310.88] move.
+[0310.88–0315.30] And if price had cut straight down through this zone instead, the setup is invalid and I simply
+[0315.30–0316.80] don't take the entry.
+[0316.80–0320.68] So I enter my buy on the close of that cross candle just above the zone.
+[0320.68–0325.40] My stop goes below the zone I marked out, and for my target you've got two choices.
+[0325.40–0329.64] You can take the last swing high, or you can measure out 1 to 1.5.
+[0329.64–0333.44] I'm going with the 1 to 1.5 here but that part is up to you.
+[0333.44–0334.84] Now watch it play out.
+[0334.84–0338.62] It doesn't even dip against me, it just climbs the whole way up, runs straight
+[0338.62–0342.06] through my target and the market keeps pushing higher from there.
+[0342.06–0343.54] That was a great entry.
+[0343.54–0344.78] That's step two.
+[0344.78–0348.66] The cross tells you when to enter, the level tells you if you should enter or not.
+[0348.66–0350.26] But not every level is worth the same.
+[0350.26–0354.70] Some of them barely hold, and some of them trap half the market on the wrong side.
+[0354.70–0359.22] That trapping kind is the one I wait for, and this is what it looks like.
+[0359.22–0360.54] Look at this area.
+[0360.54–0363.10] Price comes up into it and gets pushed down.
+[0363.10–0365.54] Comes up again, pushed down again.
+[0365.54–0368.94] Sellers own this thing, and everybody watching can see it.
+[0368.94–0373.34] And then price breaks straight through it, and this is where it gets interesting.
+[0373.34–0377.18] Because everyone who sold that level is now sitting in a losing position, and every single
+[0377.18–0379.90] one of them wants out at the same price.
+[0379.90–0384.22] So when price comes back down and taps that level from above, those sellers aren't
+[0384.22–0385.22] selling anymore.
+[0385.22–0387.46] They're buying, just to get themselves out.
+[0387.46–0389.62] That's what I call a flip zone.
+[0389.62–0393.64] The level that was pushing price down is now the level holding price up.
+[0393.64–0398.20] So price is dropping back into it right here, and I'm just waiting on my trigger.
+[0398.20–0402.96] And I get it right there, green crossing above white, so I enter on that candle close.
+[0402.96–0404.68] Now watch this one play out.
+[0404.68–0408.24] It doesn't dip against me at all, it just runs straight through my target and keeps
+[0408.24–0409.68] going from there.
+[0409.68–0413.16] But every level I've shown you so far has been support, and every trade has been
+[0413.16–0414.16] a buy.
+[0414.16–0416.08] So, let's flip it.
+[0416.08–0419.08] Everything I just showed you works the same way on the short side.
+[0419.08–0423.00] You can see price running up into this area right here, and getting slapped straight
+[0423.00–0427.80] back down and then coming back and getting slapped down a second time.
+[0427.80–0431.70] That's two touches on the way up, so now I've got my resistance.
+[0431.70–0435.62] So price is coming back up into this resistance a third time.
+[0435.62–0437.66] And here's a question for you.
+[0437.66–0441.98] Is this a flip zone, or is it just plain support and resistance?
+[0441.98–0445.24] It's support and resistance, and the reason is simple.
+[0445.24–0447.52] Price has never broken through this level.
+[0447.52–0452.80] It came up, got rejected, came up again, got rejected again, and now it's getting
+[0452.80–0458.48] rejected a third time. It's holding from the same side every single time. If price had pushed up
+[0458.48–0463.52] through this zone instead and closed above it, then it becomes a flip zone, and I'd be waiting for
+[0463.52–0468.32] price to come back down and retest it from above for a long. But that's not what happened here,
+[0468.32–0474.40] so I'm looking for a short. And there it is! I get the cross right there, green crossing
+[0474.40–0479.84] below white, and I enter on that candle close. Same rule as before, just upside down.
+[0479.84–0484.84] My stop goes above the zone, I marked out, and I'm taking my target at 1 to 1.5.
+[0484.84–0486.84] Now, watch this one play out.
+[0486.84–0488.84] It doesn't hesitate at all.
+[0488.84–0490.84] It just drops straight into my target.
+[0490.84–0493.84] So that's three trades now, and all three of them worked.
+[0493.84–0495.84] But 32 out of my 100 trades didn't.
+[0495.84–0497.84] And this is one of them.
+[0497.84–0499.84] Because there's no point showing you a strategy
+[0499.84–0502.84] without showing you what it looks like when it fails.
+[0502.84–0505.84] You can see Price pushing down off this area right here,
+[0505.84–0508.84] so I marked it as my resistance and waited for Price to come back.
+[0508.84–0514.78] back, and it does come back, I get my cross, green crossing below white, and I enter short
+[0514.78–0516.80] on that candle close.
+[0516.80–0518.64] Now watch what happens.
+[0518.64–0522.72] It goes my way for a few candles, and then it turns around, runs straight back through
+[0522.72–0525.38] my entry, and takes out my stop.
+[0525.38–0527.12] So what did I get wrong here?
+[0527.12–0529.08] Go back and look at that level again.
+[0529.08–0533.76] It only had one touch, one rejection, and I called it resistance, when my own rule
+[0533.76–0537.60] says price has to leave that area, and hold it a second time before I'll trust
+[0537.60–0538.60] it.
+[0538.60–0543.60] I skipped my own filter because the cross looked good, and that's the whole reason this trade lost.
+[0543.60–0547.60] Now, to be clear, not all 32 losses were mistakes like this one.
+[0547.60–0553.60] Plenty of them followed every rule perfectly and still lost, because no strategy wins every trade.
+[0553.60–0556.60] But this one was avoidable, and that's why I picked it.
+[0556.60–0558.60] So that's step two done.
+[0558.60–0560.60] Level, then cross.
+[0560.60–0563.60] And that combination is carrying most of the results in this video.
+[0563.60–0565.60] But there's still a hole in it.
+[0565.60–0568.60] A level can be real, a cross can be clean,
+[0568.60–0572.60] and you can still be taking that trade straight into the bigger move on the chart.
+[0572.60–0575.60] You'd be selling right where the market is loading up to buy.
+[0575.60–0577.60] So what's the third step actually checking?
+[0577.60–0580.10] Whether the rest of the chart agrees with you.
+[0580.10–0583.60] And I'll show you on this last trade, starting with the level.
+[0583.60–0585.60] Look at this area right here.
+[0585.60–0589.10] Price bounced up off it, and then it bounced up off it a second time.
+[0589.10–0591.10] So, at this point, it's support.
+[0591.10–0593.60] But then price breaks down straight through it,
+[0593.60–0595.60] and now watch what happens.
+[0595.60–0598.10] Price comes back up to that same area,
+[0598.10–0600.10] and this time it gets rejected.
+[0600.10–0601.60] So that's another flip zone,
+[0601.60–0603.60] except this one flipped the other way.
+[0603.60–0606.60] What used to be support is now resistance.
+[0606.60–0608.60] So price is back at that level,
+[0608.60–0610.10] and we're waiting on the cross.
+[0610.10–0611.60] But before I take it,
+[0611.60–0613.60] I zoom out on this same 5-minute chart
+[0613.60–0615.60] to see what price is actually doing.
+[0615.60–0617.60] And you can see it right here.
+[0617.60–0620.10] Lower highs and lower lows the whole way down.
+[0620.10–0621.60] We're in a downtrend,
+[0621.60–0623.10] and I'm about to sell into a downtrend,
+[0623.10–0627.34] which is exactly what I want. Now, here's the second half of step 3.
+[0628.14–0633.26] I take the Fibonacci tool, and I mark out the last big leg down, swing high to swing low.
+[0633.90–0638.70] Anything above that 50% line is premium, and premium is where you want to be selling.
+[0639.66–0644.54] Anything below it is discount, and that's where buyers are getting their price, not sellers.
+[0644.54–0649.50] So, price has climbed all the way back up into premium. My level is sitting right there,
+[0649.50–0652.00] and the trend is still pointing down.
+[0652.00–0655.10] Then I get my cross, green crossing below white,
+[0655.10–0657.50] and I enter short on that candle close.
+[0657.50–0660.50] And there it goes, straight down into my target.
+[0660.50–0661.70] So that's the whole thing.
+[0661.70–0663.80] Wait for the level, wait for the cross,
+[0663.80–0665.80] and check you're on the right side of the 50.
+[0665.80–0668.30] Miss the third step, and you'll still win some.
+[0668.30–0671.00] Miss the second one, and you're back to a coin flip.
+[0671.00–0673.10] If this helped, hit like and subscribe.
+[0673.10–0675.00] It genuinely helps the channel.
+[0675.00–0677.40] And everything here is for educational purposes only,
+[0677.40–0679.30] not financial advice.
+[0679.30–0681.54] Go test it on your own charts before you use it.

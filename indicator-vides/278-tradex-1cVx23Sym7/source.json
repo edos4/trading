@@ -1,0 +1,24 @@
+{
+  "index": 278,
+  "creator": "Tradex",
+  "url": "https://www.facebook.com/share/r/1cVx23Sym7/",
+  "group": "9:08 AM (19)",
+  "directory": "278-tradex-1cVx23Sym7",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:14:57.585887+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 257852,
+    "sha256": "a5b83ba637ce32d3547696c917e65f9511c8264d7f306e6277dfec82a0239630",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:15:01.624836+00:00"
+  },
+  "title": "274 reactions · 30 shares | Keep your pattern recognition sharp with this clean and concise glossary of the 8 most essential chart patterns. #ChartPatterns #TechnicalAnalysis #PriceAction #ForexTrading | Tradex",
+  "video_id": "1053992804289470",
+  "duration": 5.038,
+  "resolved_url": "https://m.facebook.com/watch/?v=1053992804289470&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.310788+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

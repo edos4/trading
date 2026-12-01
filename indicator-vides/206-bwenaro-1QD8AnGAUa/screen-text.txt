@@ -1,0 +1,61 @@
+Machine OCR of sampled frames; text and numbers may be wrong.
+
+[0.00s frame 00-0000.00s.jpg]
+SAPP ACADEMY
+— |
+Qty: 4
+3.01
+a"
+LEARN - GROW TRADE - EARN
+
+[1.95s frame 01-0001.95s.jpg]
+SAPP ACADEMY
+=
+is |
+LEARN - GROW TRADE EARN
+
+[3.90s frame 02-0003.90s.jpg]
+“ SAPP ACADEMY
+ay
++.
+S
+LEARN - GROW TRADE - EARN
+AP
+
+[5.85s frame 03-0005.85s.jpg]
+“ SAPP ACADEMY
+i
+=
+ay
+|
+i
+7
+LEARN - GROW « TRADE - EARN
+
+[7.80s frame 04-0007.80s.jpg]
+“ SAPP ACADEMY
+—
+| 7
++.
+LEARN - GROW « TRADE - EARN
+
+[9.75s frame 05-0009.75s.jpg]
+“ SAPP ACADEMY
+—
+iy | 7
++.
+LEARN - GROW « TRADE - EARN
+
+[11.70s frame 06-0011.70s.jpg]
+SAPP ACADEMY
+—
+y |
+TARGET
+LEARN - GROW TRADE - EARN
+
+[13.65s frame 07-0013.65s.jpg]
+SAPP ACADEMY
+|
+=
+y |
+LEARN - GROW TRADE - EARN

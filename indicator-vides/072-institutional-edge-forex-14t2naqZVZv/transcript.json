@@ -1,0 +1,17 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:02:40.256216+00:00",
+  "language": "en",
+  "language_probability": 0.4395119547843933,
+  "duration": 14.187375,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "boing boing boing boing",
+      "avg_logprob": -0.543,
+      "no_speech_prob": 0.323
+    }
+  ]
+}

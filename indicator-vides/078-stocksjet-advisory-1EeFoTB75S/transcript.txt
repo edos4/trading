@@ -1,0 +1,7 @@
+Machine-generated transcript; may contain recognition errors.
+[0000.00–0003.76] What is a mitigated zone? Let's understand it in the simplest way.
+[0003.76–0007.44] When price creates a zone and later returns to interact with it,
+[0007.44–0012.00] that zone is called mitigated. How to identify a mitigated zone?
+[0012.00–0017.84] First, identify a zone like a supply zone, order block or fair value gap.
+[0018.56–0022.40] Then, wait for price to move away and later return to that zone.
+[0022.40–0026.00] When price interacts with it, the zone becomes mitigated.

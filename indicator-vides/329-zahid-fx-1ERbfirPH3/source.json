@@ -1,0 +1,24 @@
+{
+  "index": 329,
+  "creator": "Zahid FX",
+  "url": "https://www.facebook.com/share/v/1ERbfirPH3/",
+  "group": "9:11 AM (15)",
+  "directory": "329-zahid-fx-1ERbfirPH3",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:16:25.946435+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 322357,
+    "sha256": "8900aab1a0467bd5ed292936ce8699a12e962ce74449310b6f42317e7ebb9196",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:16:34.252356+00:00"
+  },
+  "title": "1.4K views · 29 reactions | Vip setup ♥️🎯🎯🎯🎯 #ForexTrading #XAUUSD #GoldTrading #TradingLife #ForexPakistan | Zahid FX",
+  "video_id": "1072850625363032",
+  "duration": 15.0,
+  "resolved_url": "https://m.facebook.com/watch/?v=1072850625363032&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.324225+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

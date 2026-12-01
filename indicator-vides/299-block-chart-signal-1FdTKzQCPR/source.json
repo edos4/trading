@@ -1,0 +1,24 @@
+{
+  "index": 299,
+  "creator": "Block Chart Signal",
+  "url": "https://www.facebook.com/share/r/1FdTKzQCPR/",
+  "group": "9:10 AM (18)",
+  "directory": "299-block-chart-signal-1FdTKzQCPR",
+  "download_status": "verified",
+  "writeup_status": "complete",
+  "attempts": 1,
+  "last_attempt_at": "2026-11-15T13:15:38.476592+00:00",
+  "media": {
+    "file": "video.mp4",
+    "bytes": 414133,
+    "sha256": "ec135e95ef2d45dccf8cc679d82faa21c14ffdc9e1a31ee8102ed1b3dd90a624",
+    "verification": "full video/audio decode with ffmpeg -xerror",
+    "verified_at": "2026-11-15T13:15:43.230804+00:00"
+  },
+  "title": "23K views · 177 reactions | CATCHING A FAKEOUT | Block Chart Signal",
+  "video_id": "2125824204977868",
+  "duration": 15.0,
+  "resolved_url": "https://m.facebook.com/watch/?v=2125824204977868&_rdr",
+  "reviewed_at": "2026-11-15T20:18:57.316298+00:00",
+  "review_method": "manual inspection of original sampled frames, recognized chart text and saved caption; music is not treated as instruction"
+}

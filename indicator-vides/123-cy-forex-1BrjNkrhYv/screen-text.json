@@ -1,0 +1,1749 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "British Pound / Japanese Yen @ L212.928 €212.928 0.000 (0.00%)",
+          "confidence": 0.9169
+        },
+        {
+          "text": "W",
+          "confidence": 0.7714
+        },
+        {
+          "text": "17",
+          "confidence": 0.8726
+        },
+        {
+          "text": "13:00",
+          "confidence": 0.9206
+        },
+        {
+          "text": "14:00",
+          "confidence": 0.8513
+        },
+        {
+          "text": "16:00",
+          "confidence": 0.7412
+        },
+        {
+          "text": "16:00",
+          "confidence": 0.905
+        },
+        {
+          "text": "17:00",
+          "confidence": 0.9262
+        },
+        {
+          "text": "Tue",
+          "confidence": 0.5877
+        },
+        {
+          "text": "23:00",
+          "confidence": 0.7506
+        },
+        {
+          "text": "01:00",
+          "confidence": 0.9331
+        },
+        {
+          "text": "02:00",
+          "confidence": 0.9405
+        },
+        {
+          "text": "03:0",
+          "confidence": 0.8841
+        }
+      ]
+    },
+    {
+      "seconds": 28.82,
+      "frame": "01-0028.82s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.7642
+        }
+      ]
+    },
+    {
+      "seconds": 57.63,
+      "frame": "02-0057.63s.jpg",
+      "lines": [
+        {
+          "text": "SS",
+          "confidence": 0.792
+        },
+        {
+          "text": "i",
+          "confidence": 0.6674
+        },
+        {
+          "text": "4a",
+          "confidence": 0.7276
+        }
+      ]
+    },
+    {
+      "seconds": 86.45,
+      "frame": "03-0086.45s.jpg",
+      "lines": [
+        {
+          "text": "Euro / U.S. @ 01",
+          "confidence": 0.8027
+        },
+        {
+          "text": "H",
+          "confidence": 0.9197
+        },
+        {
+          "text": "L",
+          "confidence": 0.6263
+        },
+        {
+          "text": "c",
+          "confidence": 0.8116
+        },
+        {
+          "text": "}",
+          "confidence": 0.7688
+        }
+      ]
+    },
+    {
+      "seconds": 115.26,
+      "frame": "04-0115.26s.jpg",
+      "lines": [
+        {
+          "text": "In the next few minutes, I’m going to show you three",
+          "confidence": 0.9464
+        },
+        {
+          "text": "simple steps.",
+          "confidence": 0.9604
+        },
+        {
+          "text": "Steps that help you spot when sharks are actually moving.",
+          "confidence": 0.9608
+        },
+        {
+          "text": "and avoid fake liquidity sweep traps.",
+          "confidence": 0.9561
+        },
+        {
+          "text": "a",
+          "confidence": 0.5726
+        },
+        {
+          "text": "OSA",
+          "confidence": 0.6267
+        }
+      ]
+    },
+    {
+      "seconds": 144.08,
+      "frame": "05-0144.08s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 172.89,
+      "frame": "06-0172.89s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 201.71,
+      "frame": "07-0201.71s.jpg",
+      "lines": [
+        {
+          "text": "Do!",
+          "confidence": 0.73
+        },
+        {
+          "text": "active Brokers @",
+          "confidence": 0.8849
+        }
+      ]
+    },
+    {
+      "seconds": 230.53,
+      "frame": "08-0230.53s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 259.34,
+      "frame": "09-0259.34s.jpg",
+      "lines": [
+        {
+          "text": "Australian Dollar/Canadian Dollar 5 - Interactive Brokers @ 00.93224 H0.93235 L0.93212 C0.93235 +0.00011 (+0.01%)",
+          "confidence": 0.8782
+        },
+        {
+          "text": "candle",
+          "confidence": 0.9529
+        },
+        {
+          "text": "hark zone",
+          "confidence": 0.9648
+        },
+        {
+          "text": "| i'",
+          "confidence": 0.8068
+        },
+        {
+          "text": "}",
+          "confidence": 0.7521
+        },
+        {
+          "text": "12:30",
+          "confidence": 0.9549
+        },
+        {
+          "text": "13:00",
+          "confidence": 0.9256
+        },
+        {
+          "text": "13:30",
+          "confidence": 0.8949
+        },
+        {
+          "text": "14:00",
+          "confidence": 0.8982
+        },
+        {
+          "text": "14:30",
+          "confidence": 0.8961
+        },
+        {
+          "text": "15:00",
+          "confidence": 0.7859
+        },
+        {
+          "text": "15:30",
+          "confidence": 0.7696
+        },
+        {
+          "text": "16:00",
+          "confidence": 0.9008
+        },
+        {
+          "text": "16:30",
+          "confidence": 0.8777
+        },
+        {
+          "text": "17:00",
+          "confidence": 0.9444
+        },
+        {
+          "text": "17:30",
+          "confidence": 0.8938
+        },
+        {
+          "text": "18:01",
+          "confidence": 0.8357
+        }
+      ]
+    },
+    {
+      "seconds": 288.16,
+      "frame": "10-0288.16s.jpg",
+      "lines": [
+        {
+          "text": "Dollar/Canadian Dollar - 5 - Interactive Brokers @ °",
+          "confidence": 0.8695
+        },
+        {
+          "text": "H",
+          "confidence": 0.9226
+        },
+        {
+          "text": "L0.92990",
+          "confidence": 0.8036
+        },
+        {
+          "text": "Shark zone",
+          "confidence": 0.9666
+        },
+        {
+          "text": "|",
+          "confidence": 0.9214
+        },
+        {
+          "text": "Fresh zone",
+          "confidence": 0.9575
+        }
+      ]
+    },
+    {
+      "seconds": 316.97,
+      "frame": "11-0316.97s.jpg",
+      "lines": [
+        {
+          "text": "ar / Swiss Franc - 5 - Interactive Brokers @ 00",
+          "confidence": 0.8544
+        },
+        {
+          "text": "400 HO.79",
+          "confidence": 0.8039
+        },
+        {
+          "text": "u",
+          "confidence": 0.6382
+        },
+        {
+          "text": "c",
+          "confidence": 0.7118
+        },
+        {
+          "text": "6",
+          "confidence": 0.9298
+        },
+        {
+          "text": "00031 (",
+          "confidence": 0.8916
+        },
+        {
+          "text": "Shark zone",
+          "confidence": 0.9655
+        },
+        {
+          "text": "|",
+          "confidence": 0.6177
+        },
+        {
+          "text": "Breakout of",
+          "confidence": 0.9658
+        },
+        {
+          "text": "Structure",
+          "confidence": 0.9285
+        },
+        {
+          "text": "5",
+          "confidence": 0.9409
+        },
+        {
+          "text": "18:30",
+          "confidence": 0.7963
+        },
+        {
+          "text": "18:45",
+          "confidence": 0.8817
+        },
+        {
+          "text": "16:00",
+          "confidence": 0.742
+        },
+        {
+          "text": "16:16",
+          "confidence": 0.7861
+        },
+        {
+          "text": "16:30",
+          "confidence": 0.9588
+        },
+        {
+          "text": "16:45",
+          "confidence": 0.9245
+        },
+        {
+          "text": "17:00",
+          "confidence": 0.9301
+        },
+        {
+          "text": "17:15",
+          "confidence": 0.9023
+        },
+        {
+          "text": "17:30",
+          "confidence": 0.9567
+        },
+        {
+          "text": "17:45",
+          "confidence": 0.9004
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.8984
+        },
+        {
+          "text": "18:16",
+          "confidence": 0.795
+        },
+        {
+          "text": "18:30",
+          "confidence": 0.9667
+        },
+        {
+          "text": "18:45",
+          "confidence": 0.9211
+        },
+        {
+          "text": "19:00",
+          "confidence": 0.9468
+        },
+        {
+          "text": "19:16",
+          "confidence": 0.6946
+        },
+        {
+          "text": "19:30",
+          "confidence": 0.9136
+        },
+        {
+          "text": "19:45",
+          "confidence": 0.8751
+        },
+        {
+          "text": "20:00",
+          "confidence": 0.8833
+        }
+      ]
+    },
+    {
+      "seconds": 345.79,
+      "frame": "12-0345.79s.jpg",
+      "lines": [
+        {
+          "text": "Step three is timing the entry — not guessing it.",
+          "confidence": 0.952
+        },
+        {
+          "text": "——",
+          "confidence": 0.6414
+        },
+        {
+          "text": "=",
+          "confidence": 0.8744
+        }
+      ]
+    },
+    {
+      "seconds": 374.6,
+      "frame": "13-0374.60s.jpg",
+      "lines": [
+        {
+          "text": "I",
+          "confidence": 0.7204
+        }
+      ]
+    },
+    {
+      "seconds": 403.42,
+      "frame": "14-0403.42s.jpg",
+      "lines": [
+        {
+          "text": "6",
+          "confidence": 0.9263
+        },
+        {
+          "text": "26 -0.006",
+          "confidence": 0.7455
+        },
+        {
+          "text": "British Pound / US. Dollar-5-FXCM @",
+          "confidence": 0.8593
+        },
+        {
+          "text": "L",
+          "confidence": 0.7891
+        },
+        {
+          "text": "06 C1",
+          "confidence": 0.8781
+        },
+        {
+          "text": "|",
+          "confidence": 0.6634
+        },
+        {
+          "text": "j",
+          "confidence": 0.7864
+        },
+        {
+          "text": "{l",
+          "confidence": 0.6774
+        },
+        {
+          "text": "|",
+          "confidence": 0.627
+        },
+        {
+          "text": "h",
+          "confidence": 0.7219
+        },
+        {
+          "text": "17",
+          "confidence": 0.9276
+        },
+        {
+          "text": "13:00",
+          "confidence": 0.9484
+        },
+        {
+          "text": "13:30",
+          "confidence": 0.935
+        },
+        {
+          "text": "14:00",
+          "confidence": 0.9549
+        },
+        {
+          "text": "14:30",
+          "confidence": 0.9039
+        },
+        {
+          "text": "15:00",
+          "confidence": 0.948
+        },
+        {
+          "text": "15:30",
+          "confidence": 0.8853
+        },
+        {
+          "text": "16:00",
+          "confidence": 0.9582
+        },
+        {
+          "text": "16:30",
+          "confidence": 0.9568
+        },
+        {
+          "text": "17:00",
+          "confidence": 0.9416
+        },
+        {
+          "text": "17:30",
+          "confidence": 0.9609
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.9492
+        },
+        {
+          "text": "18:30",
+          "confidence": 0.9442
+        },
+        {
+          "text": "19:00",
+          "confidence": 0.9542
+        },
+        {
+          "text": "19:30",
+          "confidence": 0.9066
+        }
+      ]
+    },
+    {
+      "seconds": 432.24,
+      "frame": "15-0432.24s.jpg",
+      "lines": [
+        {
+          "text": "0.00002 (-0.00'",
+          "confidence": 0.8817
+        },
+        {
+          "text": "British Pound / U.S. Dollar-5-FXCM @",
+          "confidence": 0.9187
+        },
+        {
+          "text": "|",
+          "confidence": 0.5891
+        },
+        {
+          "text": "!",
+          "confidence": 0.7147
+        },
+        {
+          "text": ",",
+          "confidence": 0.6819
+        },
+        {
+          "text": "il",
+          "confidence": 0.7452
+        },
+        {
+          "text": "17",
+          "confidence": 0.951
+        },
+        {
+          "text": "23:30",
+          "confidence": 0.9329
+        },
+        {
+          "text": "19",
+          "confidence": 0.9579
+        },
+        {
+          "text": "00:30",
+          "confidence": 0.8771
+        },
+        {
+          "text": "01:00",
+          "confidence": 0.8615
+        },
+        {
+          "text": "01:30",
+          "confidence": 0.9016
+        },
+        {
+          "text": "02:00",
+          "confidence": 0.9519
+        },
+        {
+          "text": "02:20",
+          "confidence": 0.8669
+        },
+        {
+          "text": "03:00",
+          "confidence": 0.9456
+        },
+        {
+          "text": "03:30",
+          "confidence": 0.8745
+        },
+        {
+          "text": "04:00",
+          "confidence": 0.9124
+        },
+        {
+          "text": "04:30",
+          "confidence": 0.907
+        },
+        {
+          "text": "05:00",
+          "confidence": 0.8886
+        },
+        {
+          "text": "05:30",
+          "confidence": 0.8783
+        },
+        {
+          "text": "06:00",
+          "confidence": 0.9184
+        },
+        {
+          "text": "06:30",
+          "confidence": 0.8916
+        },
+        {
+          "text": "07:00",
+          "confidence": 0.9255
+        },
+        {
+          "text": "07:",
+          "confidence": 0.9383
+        }
+      ]
+    },
+    {
+      "seconds": 461.05,
+      "frame": "16-0461.05s.jpg",
+      "lines": [
+        {
+          "text": "British Pound / U.S. Dollar-5-FXCM @ H1.33711 L1.33694 €1.33710 +0.00004 (+0.00%)",
+          "confidence": 0.8146
+        },
+        {
+          "text": "(Target: 0.00068 (0.044%) 5.9, Amount: 1526.7",
+          "confidence": 0.7127
+        },
+        {
+          "text": "|",
+          "confidence": 0.6141
+        },
+        {
+          "text": "il",
+          "confidence": 0.6949
+        },
+        {
+          "text": "First touch",
+          "confidence": 0.9659
+        },
+        {
+          "text": "17",
+          "confidence": 0.9603
+        },
+        {
+          "text": "23:30",
+          "confidence": 0.928
+        },
+        {
+          "text": "19",
+          "confidence": 0.9622
+        },
+        {
+          "text": "00:30",
+          "confidence": 0.9096
+        },
+        {
+          "text": "01:00",
+          "confidence": 0.8883
+        },
+        {
+          "text": "01:30",
+          "confidence": 0.8537
+        },
+        {
+          "text": "02:00",
+          "confidence": 0.9513
+        },
+        {
+          "text": "02:30",
+          "confidence": 0.9378
+        },
+        {
+          "text": "05:30",
+          "confidence": 0.8521
+        },
+        {
+          "text": "06:00",
+          "confidence": 0.9445
+        },
+        {
+          "text": "06:30",
+          "confidence": 0.7865
+        },
+        {
+          "text": "07:00",
+          "confidence": 0.9049
+        },
+        {
+          "text": "07:",
+          "confidence": 0.9288
+        }
+      ]
+    },
+    {
+      "seconds": 489.87,
+      "frame": "17-0489.87s.jpg",
+      "lines": [
+        {
+          "text": "New Zealand Dollar /",
+          "confidence": 0.938
+        },
+        {
+          "text": "ollar - - Interactive Brokers @ 00.56486 HO.56500 CO.56470 -0.00016 (-0.03%)",
+          "confidence": 0.8016
+        },
+        {
+          "text": "“i",
+          "confidence": 0.5953
+        },
+        {
+          "text": "|",
+          "confidence": 0.9589
+        },
+        {
+          "text": "sweep",
+          "confidence": 0.9626
+        },
+        {
+          "text": "/",
+          "confidence": 0.671
+        },
+        {
+          "text": "|",
+          "confidence": 0.7448
+        },
+        {
+          "text": "I",
+          "confidence": 0.699
+        },
+        {
+          "text": "17",
+          "confidence": 0.8637
+        },
+        {
+          "text": "08:00 Wed 05 Nov'25 13:10 16:00",
+          "confidence": 0.691
+        }
+      ]
+    },
+    {
+      "seconds": 518.68,
+      "frame": "18-0518.68s.jpg",
+      "lines": [
+        {
+          "text": "SS",
+          "confidence": 0.8131
+        },
+        {
+          "text": "Sharkizone",
+          "confidence": 0.7457
+        },
+        {
+          "text": "Liquidity sweep —>",
+          "confidence": 0.8996
+        },
+        {
+          "text": "AN",
+          "confidence": 0.7641
+        }
+      ]
+    },
+    {
+      "seconds": 547.5,
+      "frame": "19-0547.50s.jpg",
+      "lines": [
+        {
+          "text": "Australian Dollar/Canadian Dollar - 5 - Interactive Brokers @ HO.91213 L0.91144 (-0.05%)",
+          "confidence": 0.8154
+        },
+        {
+          "text": "|",
+          "confidence": 0.7024
+        },
+        {
+          "text": "5",
+          "confidence": 0.597
+        },
+        {
+          "text": "13:00",
+          "confidence": 0.8336
+        },
+        {
+          "text": "13:15",
+          "confidence": 0.7497
+        },
+        {
+          "text": "13:30",
+          "confidence": 0.9595
+        },
+        {
+          "text": "14:00",
+          "confidence": 0.8087
+        },
+        {
+          "text": "14:15",
+          "confidence": 0.7754
+        },
+        {
+          "text": "14:30",
+          "confidence": 0.9579
+        },
+        {
+          "text": "16:30",
+          "confidence": 0.9617
+        },
+        {
+          "text": "16:45",
+          "confidence": 0.9233
+        },
+        {
+          "text": "17:00",
+          "confidence": 0.9631
+        },
+        {
+          "text": "175",
+          "confidence": 0.6552
+        },
+        {
+          "text": "17:30",
+          "confidence": 0.9036
+        },
+        {
+          "text": "17:45",
+          "confidence": 0.8041
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.961
+        },
+        {
+          "text": "18:15",
+          "confidence": 0.8703
+        },
+        {
+          "text": "18:30",
+          "confidence": 0.9
+        },
+        {
+          "text": "1",
+          "confidence": 0.9038
+        }
+      ]
+    },
+    {
+      "seconds": 576.31,
+      "frame": "20-0576.31s.jpg",
+      "lines": [
+        {
+          "text": "Australian Dollar/Canadian Dollar - 5 - Interactive Brokers @ 00.91267 H0.91287 €0.91270 +0.00009 (+0.01%)",
+          "confidence": 0.847
+        },
+        {
+          "text": "0.00095 9.5, 1605.22)",
+          "confidence": 0.7555
+        },
+        {
+          "text": "13:00 13:15 13:30 1945 14:00 1415 1430 6:20 165 17:00 17:30 1745 18:00 1845 18:20 18:",
+          "confidence": 0.7159
+        }
+      ]
+    },
+    {
+      "seconds": 605.13,
+      "frame": "21-0605.13s.jpg",
+      "lines": [
+        {
+          "text": "Australian Dollar/Canadian Dollar - 5 -",
+          "confidence": 0.8635
+        },
+        {
+          "text": "Interactive Brokers @ 00.89",
+          "confidence": 0.8904
+        },
+        {
+          "text": "H",
+          "confidence": 0.8886
+        },
+        {
+          "text": "89016 LO.88999 C0.89015",
+          "confidence": 0.7991
+        },
+        {
+          "text": "| |",
+          "confidence": 0.9194
+        },
+        {
+          "text": "|",
+          "confidence": 0.6595
+        },
+        {
+          "text": "Liquidity",
+          "confidence": 0.9658
+        },
+        {
+          "text": "sweep",
+          "confidence": 0.9619
+        },
+        {
+          "text": "7",
+          "confidence": 0.5529
+        },
+        {
+          "text": "17",
+          "confidence": 0.8877
+        },
+        {
+          "text": "02:00",
+          "confidence": 0.8971
+        },
+        {
+          "text": "02:30",
+          "confidence": 0.9104
+        },
+        {
+          "text": "03:00",
+          "confidence": 0.9443
+        },
+        {
+          "text": "03:30",
+          "confidence": 0.9011
+        },
+        {
+          "text": "04:30",
+          "confidence": 0.903
+        },
+        {
+          "text": "05:00",
+          "confidence": 0.9139
+        },
+        {
+          "text": "06:00",
+          "confidence": 0.9614
+        },
+        {
+          "text": "06:30",
+          "confidence": 0.9132
+        },
+        {
+          "text": "07:00",
+          "confidence": 0.931
+        },
+        {
+          "text": "07:30",
+          "confidence": 0.9015
+        },
+        {
+          "text": "08:00",
+          "confidence": 0.8253
+        }
+      ]
+    },
+    {
+      "seconds": 633.95,
+      "frame": "22-0633.95s.jpg",
+      "lines": [
+        {
+          "text": "Australian Dollar/Canadian Dollar - 30 - interactive Brokers @",
+          "confidence": 0.9076
+        },
+        {
+          "text": "H",
+          "confidence": 0.9096
+        },
+        {
+          "text": "\\",
+          "confidence": 0.8816
+        },
+        {
+          "text": "Liquidity",
+          "confidence": 0.955
+        },
+        {
+          "text": "wa”",
+          "confidence": 0.7434
+        },
+        {
+          "text": "sweep",
+          "confidence": 0.9615
+        },
+        {
+          "text": "06:00",
+          "confidence": 0.6701
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.8586
+        },
+        {
+          "text": "15:00",
+          "confidence": 0.9287
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.8646
+        },
+        {
+          "text": "1:00",
+          "confidence": 0.6432
+        }
+      ]
+    },
+    {
+      "seconds": 662.76,
+      "frame": "23-0662.76s.jpg",
+      "lines": [
+        {
+          "text": "=",
+          "confidence": 0.7649
+        },
+        {
+          "text": "AZ",
+          "confidence": 0.6811
+        },
+        {
+          "text": "What I’ve shown you so far is only half of the picture.",
+          "confidence": 0.9575
+        },
+        {
+          "text": "And honestly... if you stop here, you’re still leaving mon",
+          "confidence": 0.955
+        },
+        {
+          "text": "on the table.",
+          "confidence": 0.9611
+        },
+        {
+          "text": "Because what I’m about to show you next is the other 50",
+          "confidence": 0.9592
+        },
+        {
+          "text": "the part most traders never see.",
+          "confidence": 0.959
+        }
+      ]
+    },
+    {
+      "seconds": 691.58,
+      "frame": "24-0691.58s.jpg",
+      "lines": [
+        {
+          "text": "USDCAD",
+          "confidence": 0.9172
+        },
+        {
+          "text": "In",
+          "confidence": 0.8213
+        },
+        {
+          "text": "30",
+          "confidence": 0.8747
+        },
+        {
+          "text": "Unnan",
+          "confidence": 0.6527
+        },
+        {
+          "text": "U.S. Dollar / Canadian Dollar -5 -OANDA @",
+          "confidence": 0.895
+        },
+        {
+          "text": "“ley",
+          "confidence": 0.5763
+        },
+        {
+          "text": "it",
+          "confidence": 0.5742
+        },
+        {
+          "text": "il",
+          "confidence": 0.7401
+        },
+        {
+          "text": "ha",
+          "confidence": 0.5532
+        },
+        {
+          "text": "h",
+          "confidence": 0.7619
+        },
+        {
+          "text": "ul,",
+          "confidence": 0.7558
+        },
+        {
+          "text": "7",
+          "confidence": 0.8575
+        },
+        {
+          "text": "05:00",
+          "confidence": 0.7578
+        },
+        {
+          "text": "06:00",
+          "confidence": 0.9244
+        },
+        {
+          "text": "07:00",
+          "confidence": 0.9651
+        },
+        {
+          "text": "08:00",
+          "confidence": 0.9067
+        },
+        {
+          "text": "09:00",
+          "confidence": 0.8667
+        },
+        {
+          "text": "10:00",
+          "confidence": 0.9663
+        },
+        {
+          "text": "11:00",
+          "confidence": 0.8746
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9647
+        },
+        {
+          "text": "13:00",
+          "confidence": 0.9509
+        },
+        {
+          "text": "14:00",
+          "confidence": 0.9659
+        },
+        {
+          "text": "15:00",
+          "confidence": 0.9584
+        },
+        {
+          "text": "16:00",
+          "confidence": 0.9639
+        },
+        {
+          "text": "17:00",
+          "confidence": 0.8354
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.8269
+        },
+        {
+          "text": "19:00",
+          "confidence": 0.9626
+        }
+      ]
+    },
+    {
+      "seconds": 720.39,
+      "frame": "25-0720.39s.jpg",
+      "lines": [
+        {
+          "text": "USDCAD",
+          "confidence": 0.9112
+        },
+        {
+          "text": "5m",
+          "confidence": 0.943
+        },
+        {
+          "text": "20",
+          "confidence": 0.6617
+        },
+        {
+          "text": "an",
+          "confidence": 0.8608
+        },
+        {
+          "text": "Ini",
+          "confidence": 0.6016
+        },
+        {
+          "text": "30",
+          "confidence": 0.79
+        },
+        {
+          "text": "H",
+          "confidence": 0.9091
+        },
+        {
+          "text": "U.S. Dollar / Canadian Dollar -5 -OANDA @ 0",
+          "confidence": 0.8665
+        },
+        {
+          "text": "Sessions",
+          "confidence": 0.9053
+        },
+        {
+          "text": "fo}",
+          "confidence": 0.8092
+        },
+        {
+          "text": "Sessions",
+          "confidence": 0.9631
+        },
+        {
+          "text": "Style",
+          "confidence": 0.9654
+        },
+        {
+          "text": "Visibility",
+          "confidence": 0.9609
+        },
+        {
+          "text": "Asia",
+          "confidence": 0.9646
+        },
+        {
+          "text": "Color 0",
+          "confidence": 0.9378
+        },
+        {
+          "text": "lor",
+          "confidence": 0.8908
+        },
+        {
+          "text": "New York",
+          "confidence": 0.9638
+        },
+        {
+          "text": "Color 0",
+          "confidence": 0.9306
+        },
+        {
+          "text": "&",
+          "confidence": 0.5947
+        },
+        {
+          "text": "Pre",
+          "confidence": 0.8165
+        },
+        {
+          "text": "Default",
+          "confidence": 0.9645
+        },
+        {
+          "text": "( Cancel",
+          "confidence": 0.8014
+        },
+        {
+          "text": "05:00",
+          "confidence": 0.8357
+        },
+        {
+          "text": "06:00",
+          "confidence": 0.9225
+        },
+        {
+          "text": "07:00",
+          "confidence": 0.9665
+        },
+        {
+          "text": "08:00",
+          "confidence": 0.9079
+        },
+        {
+          "text": "09:00",
+          "confidence": 0.8986
+        },
+        {
+          "text": "10:00",
+          "confidence": 0.8142
+        },
+        {
+          "text": "11:00",
+          "confidence": 0.9299
+        },
+        {
+          "text": "oo",
+          "confidence": 0.5536
+        },
+        {
+          "text": "6:00",
+          "confidence": 0.9583
+        },
+        {
+          "text": "17:00",
+          "confidence": 0.9644
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.8786
+        },
+        {
+          "text": "19:00",
+          "confidence": 0.9651
+        },
+        {
+          "text": "ct bal",
+          "confidence": 0.7896
+        }
+      ]
+    },
+    {
+      "seconds": 749.21,
+      "frame": "26-0749.21s.jpg",
+      "lines": [
+        {
+          "text": "th D Sm",
+          "confidence": 0.7588
+        },
+        {
+          "text": "Liquidity sweep",
+          "confidence": 0.9618
+        },
+        {
+          "text": "al",
+          "confidence": 0.6675
+        },
+        {
+          "text": "stance",
+          "confidence": 0.9446
+        },
+        {
+          "text": "4",
+          "confidence": 0.9113
+        },
+        {
+          "text": "‘hl",
+          "confidence": 0.5922
+        },
+        {
+          "text": "|",
+          "confidence": 0.7712
+        },
+        {
+          "text": "07:00",
+          "confidence": 0.7376
+        },
+        {
+          "text": "09:00",
+          "confidence": 0.9309
+        },
+        {
+          "text": "10:00",
+          "confidence": 0.8693
+        },
+        {
+          "text": "1:00",
+          "confidence": 0.953
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.965
+        },
+        {
+          "text": "13:00",
+          "confidence": 0.9175
+        },
+        {
+          "text": "00",
+          "confidence": 0.8688
+        },
+        {
+          "text": "5:00",
+          "confidence": 0.6568
+        },
+        {
+          "text": "16:00",
+          "confidence": 0.9648
+        }
+      ]
+    },
+    {
+      "seconds": 778.02,
+      "frame": "27-0778.02s.jpg",
+      "lines": []
+    },
+    {
+      "seconds": 806.84,
+      "frame": "28-0806.84s.jpg",
+      "lines": [
+        {
+          "text": "Euro / U.S. Dollar - Capital.com @ H1.16272",
+          "confidence": 0.7611
+        },
+        {
+          "text": "(-0.05%)",
+          "confidence": 0.5934
+        },
+        {
+          "text": "Liquidity",
+          "confidence": 0.959
+        },
+        {
+          "text": "Resistance",
+          "confidence": 0.9654
+        },
+        {
+          "text": "level",
+          "confidence": 0.9636
+        },
+        {
+          "text": "17",
+          "confidence": 0.9318
+        },
+        {
+          "text": "00",
+          "confidence": 0.8431
+        },
+        {
+          "text": "07:00",
+          "confidence": 0.9552
+        },
+        {
+          "text": "08:00",
+          "confidence": 0.7826
+        },
+        {
+          "text": "09:00",
+          "confidence": 0.9265
+        },
+        {
+          "text": "10:00",
+          "confidence": 0.967
+        },
+        {
+          "text": "11:00",
+          "confidence": 0.8677
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9357
+        },
+        {
+          "text": "13:00",
+          "confidence": 0.9613
+        },
+        {
+          "text": "14:00",
+          "confidence": 0.9053
+        },
+        {
+          "text": "15:00",
+          "confidence": 0.7266
+        },
+        {
+          "text": "16:00",
+          "confidence": 0.9317
+        },
+        {
+          "text": "17:00",
+          "confidence": 0.9104
+        },
+        {
+          "text": "18:0(",
+          "confidence": 0.7672
+        }
+      ]
+    },
+    {
+      "seconds": 835.66,
+      "frame": "29-0835.66s.jpg",
+      "lines": [
+        {
+          "text": "7.15944 L1.15841",
+          "confidence": 0.6733
+        },
+        {
+          "text": "—",
+          "confidence": 0.7405
+        },
+        {
+          "text": "08:00",
+          "confidence": 0.8795
+        }
+      ]
+    },
+    {
+      "seconds": 864.47,
+      "frame": "30-0864.47s.jpg",
+      "lines": [
+        {
+          "text": "5) U.S. Dollar / Japanese Yen. 5-FXCM @ o",
+          "confidence": 0.8049
+        },
+        {
+          "text": "Liquidity sweep",
+          "confidence": 0.9606
+        },
+        {
+          "text": "Resistance",
+          "confidence": 0.9607
+        },
+        {
+          "text": "level",
+          "confidence": 0.954
+        }
+      ]
+    },
+    {
+      "seconds": 893.29,
+      "frame": "31-0893.29s.jpg",
+      "lines": [
+        {
+          "text": "5° U.S. Dollar / Japanese Yen - 30 -FXCM @ 0156.289 H156.347 L156.227 +0.036 (+0.02%)",
+          "confidence": 0.8443
+        },
+        {
+          "text": "!",
+          "confidence": 0.6187
+        },
+        {
+          "text": "|",
+          "confidence": 0.8201
+        },
+        {
+          "text": "17",
+          "confidence": 0.9087
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9571
+        },
+        {
+          "text": "15:00",
+          "confidence": 0.9505
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.9309
+        },
+        {
+          "text": "21:00",
+          "confidence": 0.9554
+        },
+        {
+          "text": "24",
+          "confidence": 0.9596
+        },
+        {
+          "text": "03:00",
+          "confidence": 0.9534
+        },
+        {
+          "text": "06:00 09:00",
+          "confidence": 0.8707
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.965
+        },
+        {
+          "text": "15:00",
+          "confidence": 0.946
+        },
+        {
+          "text": "26",
+          "confidence": 0.9552
+        },
+        {
+          "text": "12:00",
+          "confidence": 0.9489
+        },
+        {
+          "text": "15:00",
+          "confidence": 0.9573
+        },
+        {
+          "text": "18:00",
+          "confidence": 0.9568
+        },
+        {
+          "text": "28",
+          "confidence": 0.932
+        },
+        {
+          "text": "03:00",
+          "confidence": 0.9364
+        },
+        {
+          "text": "06:00",
+          "confidence": 0.9281
+        },
+        {
+          "text": "09:00",
+          "confidence": 0.9434
+        }
+      ]
+    },
+    {
+      "seconds": 922.1,
+      "frame": "32-0922.10s.jpg",
+      "lines": [
+        {
+          "text": "U.S. Dollar / Japanese Yen. @ ©",
+          "confidence": 0.8283
+        },
+        {
+          "text": "H",
+          "confidence": 0.9196
+        },
+        {
+          "text": "u1",
+          "confidence": 0.6824
+        },
+        {
+          "text": "cis",
+          "confidence": 0.6645
+        },
+        {
+          "text": "|",
+          "confidence": 0.8498
+        },
+        {
+          "text": "|",
+          "confidence": 0.9489
+        },
+        {
+          "text": "[",
+          "confidence": 0.6236
+        },
+        {
+          "text": "|",
+          "confidence": 0.9467
+        },
+        {
+          "text": "ut!",
+          "confidence": 0.5578
+        },
+        {
+          "text": "|",
+          "confidence": 0.8843
+        },
+        {
+          "text": "7",
+          "confidence": 0.6596
+        },
+        {
+          "text": "08:00 08:30 09:00 09:30 10:00 10:30 11:00 11:30 12:00 12:30 13:00 13:30 14:00 14:30 15:00 15 17-00",
+          "confidence": 0.8394
+        }
+      ]
+    },
+    {
+      "seconds": 950.92,
+      "frame": "33-0950.92s.jpg",
+      "lines": [
+        {
+          "text": "= Solana Dollar-5-Coinbase @ 0125.57 H125 69 L125.42 C125.56 -0.02 (-0.02%)",
+          "confidence": 0.7846
+        },
+        {
+          "text": "a",
+          "confidence": 0.762
+        },
+        {
+          "text": "rit",
+          "confidence": 0.6743
+        },
+        {
+          "text": "ly",
+          "confidence": 0.7913
+        },
+        {
+          "text": "~",
+          "confidence": 0.8828
+        },
+        {
+          "text": "Liquidity sweep",
+          "confidence": 0.9579
+        },
+        {
+          "text": "-",
+          "confidence": 0.8397
+        },
+        {
+          "text": "02:30 03:00 03:30 04:00 04:30 05:00 05:30 06:00 06:30 07:00 07:30 08:00 08:30 09:00 09:30 10:00 10:30 11:00 11:30 12:00 12:30 13:00",
+          "confidence": 0.9275
+        }
+      ]
+    },
+    {
+      "seconds": 979.73,
+      "frame": "34-0979.73s.jpg",
+      "lines": [
+        {
+          "text": "—",
+          "confidence": 0.6154
+        },
+        {
+          "text": "SW\"",
+          "confidence": 0.7908
+        },
+        {
+          "text": "~",
+          "confidence": 0.7262
+        },
+        {
+          "text": "(Target: 1.64 (1.306%) 164, Amount: 2025",
+          "confidence": 0.9253
+        }
+      ]
+    },
+    {
+      "seconds": 1008.55,
+      "frame": "35-1008.55s.jpg",
+      "lines": [
+        {
+          "text": "@",
+          "confidence": 0.8907
+        },
+        {
+          "text": "‘I",
+          "confidence": 0.6465
+        },
+        {
+          "text": "|",
+          "confidence": 0.9409
+        },
+        {
+          "text": "07:",
+          "confidence": 0.769
+        },
+        {
+          "text": "09:00 09:30 10:00",
+          "confidence": 0.8844
+        }
+      ]
+    }
+  ]
+}

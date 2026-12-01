@@ -1,0 +1,257 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "—",
+          "confidence": 0.6907
+        },
+        {
+          "text": "-",
+          "confidence": 0.6472
+        },
+        {
+          "text": "|",
+          "confidence": 0.8137
+        }
+      ]
+    },
+    {
+      "seconds": 2.83,
+      "frame": "01-0002.83s.jpg",
+      "lines": [
+        {
+          "text": "Beg",
+          "confidence": 0.9678
+        },
+        {
+          "text": "|",
+          "confidence": 0.9064
+        },
+        {
+          "text": "f",
+          "confidence": 0.6563
+        },
+        {
+          "text": "|",
+          "confidence": 0.8677
+        },
+        {
+          "text": "|",
+          "confidence": 0.9314
+        }
+      ]
+    },
+    {
+      "seconds": 5.66,
+      "frame": "02-0005.66s.jpg",
+      "lines": [
+        {
+          "text": "Beginner trader",
+          "confidence": 0.9635
+        },
+        {
+          "text": ".",
+          "confidence": 0.712
+        },
+        {
+          "text": "(4",
+          "confidence": 0.8828
+        }
+      ]
+    },
+    {
+      "seconds": 8.49,
+      "frame": "03-0008.49s.jpg",
+      "lines": [
+        {
+          "text": "g",
+          "confidence": 0.903
+        },
+        {
+          "text": "N",
+          "confidence": 0.7171
+        },
+        {
+          "text": "|",
+          "confidence": 0.868
+        }
+      ]
+    },
+    {
+      "seconds": 11.32,
+      "frame": "04-0011.32s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.7045
+        },
+        {
+          "text": "Professional Trader",
+          "confidence": 0.9645
+        },
+        {
+          "text": "Ko",
+          "confidence": 0.9526
+        },
+        {
+          "text": "Ut —",
+          "confidence": 0.7214
+        },
+        {
+          "text": "\\",
+          "confidence": 0.8484
+        },
+        {
+          "text": "| |",
+          "confidence": 0.789
+        },
+        {
+          "text": "Wait for confirmation",
+          "confidence": 0.9687
+        },
+        {
+          "text": "}",
+          "confidence": 0.5912
+        }
+      ]
+    },
+    {
+      "seconds": 14.15,
+      "frame": "05-0014.15s.jpg",
+      "lines": [
+        {
+          "text": "|",
+          "confidence": 0.7691
+        },
+        {
+          "text": "Professional Trader",
+          "confidence": 0.9615
+        },
+        {
+          "text": "Liquidity sweep",
+          "confidence": 0.9613
+        },
+        {
+          "text": "|",
+          "confidence": 0.6246
+        },
+        {
+          "text": "— —-—",
+          "confidence": 0.6806
+        },
+        {
+          "text": "|",
+          "confidence": 0.8718
+        },
+        {
+          "text": "Wait for",
+          "confidence": 0.9644
+        },
+        {
+          "text": "}",
+          "confidence": 0.5793
+        }
+      ]
+    },
+    {
+      "seconds": 16.99,
+      "frame": "06-0016.99s.jpg",
+      "lines": [
+        {
+          "text": "Professional Trader",
+          "confidence": 0.9615
+        },
+        {
+          "text": "Liquidity sweep",
+          "confidence": 0.9644
+        },
+        {
+          "text": "Ut",
+          "confidence": 0.8529
+        },
+        {
+          "text": "i",
+          "confidence": 0.9104
+        },
+        {
+          "text": "|",
+          "confidence": 0.8391
+        },
+        {
+          "text": "|",
+          "confidence": 0.8536
+        },
+        {
+          "text": "u",
+          "confidence": 0.8182
+        },
+        {
+          "text": "Pull back fail",
+          "confidence": 0.9649
+        },
+        {
+          "text": "=",
+          "confidence": 0.5846
+        },
+        {
+          "text": "All beginner trap",
+          "confidence": 0.9627
+        },
+        {
+          "text": "|",
+          "confidence": 0.8703
+        }
+      ]
+    },
+    {
+      "seconds": 19.82,
+      "frame": "07-0019.82s.jpg",
+      "lines": [
+        {
+          "text": "Professional Trader",
+          "confidence": 0.9631
+        },
+        {
+          "text": "Liquidity sweep",
+          "confidence": 0.9634
+        },
+        {
+          "text": "Bre a",
+          "confidence": 0.7229
+        },
+        {
+          "text": "Stoploss",
+          "confidence": 0.9273
+        },
+        {
+          "text": "ly",
+          "confidence": 0.5885
+        },
+        {
+          "text": "Sell",
+          "confidence": 0.9628
+        },
+        {
+          "text": "Pull",
+          "confidence": 0.9327
+        },
+        {
+          "text": "|",
+          "confidence": 0.8955
+        },
+        {
+          "text": "All beginner trap",
+          "confidence": 0.9636
+        },
+        {
+          "text": "Target 6 T. rget (oF",
+          "confidence": 0.8228
+        }
+      ]
+    }
+  ]
+}

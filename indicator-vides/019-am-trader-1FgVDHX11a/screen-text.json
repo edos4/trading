@@ -1,0 +1,1293 @@
+{
+  "method": "tesseract; sampled frames; machine confidence filtering",
+  "frames": [
+    {
+      "seconds": 0.0,
+      "frame": "00-0000.00s.jpg",
+      "lines": [
+        {
+          "text": "The Ultimate Market",
+          "confidence": 0.9402
+        },
+        {
+          "text": "Structure Trading Strategy",
+          "confidence": 0.9637
+        },
+        {
+          "text": "SMC (FULL COURSE)",
+          "confidence": 0.9572
+        },
+        {
+          "text": "\\",
+          "confidence": 0.8533
+        },
+        {
+          "text": "YOU'VE",
+          "confidence": 0.9474
+        },
+        {
+          "text": "EVER LOOKED",
+          "confidence": 0.9575
+        }
+      ]
+    },
+    {
+      "seconds": 25.67,
+      "frame": "01-0025.67s.jpg",
+      "lines": [
+        {
+          "text": "The Ultimate Market",
+          "confidence": 0.9624
+        },
+        {
+          "text": "Structure Trading Strategy",
+          "confidence": 0.9664
+        },
+        {
+          "text": "SMC (FULL COURSE).",
+          "confidence": 0.8483
+        },
+        {
+          "text": "Here’s what we'll cover :",
+          "confidence": 0.9053
+        },
+        {
+          "text": "Identify market direction in any condition",
+          "confidence": 0.9309
+        },
+        {
+          "text": "Spot trend reversals before they happen",
+          "confidence": 0.9349
+        },
+        {
+          "text": "Time your entries and exits with precision",
+          "confidence": 0.9675
+        },
+        {
+          "text": "Avoid falling into smart money traps",
+          "confidence": 0.9339
+        },
+        {
+          "text": "|",
+          "confidence": 0.8014
+        }
+      ]
+    },
+    {
+      "seconds": 51.35,
+      "frame": "02-0051.35s.jpg",
+      "lines": [
+        {
+          "text": "The Ultimate Market",
+          "confidence": 0.9456
+        },
+        {
+          "text": "Structure Trading Strategy",
+          "confidence": 0.9623
+        },
+        {
+          "text": "SMC (FULL COURSE)",
+          "confidence": 0.9619
+        },
+        {
+          "text": "Ny nul,",
+          "confidence": 0.7695
+        },
+        {
+          "text": "Downtrend",
+          "confidence": 0.921
+        },
+        {
+          "text": "i",
+          "confidence": 0.7184
+        },
+        {
+          "text": "|",
+          "confidence": 0.7527
+        },
+        {
+          "text": "Wy",
+          "confidence": 0.6499
+        },
+        {
+          "text": "il",
+          "confidence": 0.7478
+        },
+        {
+          "text": "Vy",
+          "confidence": 0.5571
+        }
+      ]
+    },
+    {
+      "seconds": 77.02,
+      "frame": "03-0077.02s.jpg",
+      "lines": [
+        {
+          "text": "The Ultimate Market",
+          "confidence": 0.9648
+        },
+        {
+          "text": "Structure Trading Strategy",
+          "confidence": 0.9626
+        },
+        {
+          "text": "SMC (FULL COURSE) .",
+          "confidence": 0.8862
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9518
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9245
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9144
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9454
+        },
+        {
+          "text": "HL",
+          "confidence": 0.905
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9212
+        }
+      ]
+    },
+    {
+      "seconds": 102.69,
+      "frame": "04-0102.69s.jpg",
+      "lines": [
+        {
+          "text": "The Ultimate Market",
+          "confidence": 0.9672
+        },
+        {
+          "text": "Structure Trading Strategy",
+          "confidence": 0.9589
+        },
+        {
+          "text": "SMC (FULL COURSE).",
+          "confidence": 0.884
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9421
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9637
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9402
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9597
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9099
+        },
+        {
+          "text": "LL",
+          "confidence": 0.9663
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9398
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9498
+        },
+        {
+          "text": "HL",
+          "confidence": 0.913
+        },
+        {
+          "text": "LL",
+          "confidence": 0.9567
+        },
+        {
+          "text": "LL",
+          "confidence": 0.9679
+        },
+        {
+          "text": "HL",
+          "confidence": 0.8975
+        }
+      ]
+    },
+    {
+      "seconds": 128.36,
+      "frame": "05-0128.36s.jpg",
+      "lines": [
+        {
+          "text": "The Ultimate Market",
+          "confidence": 0.9646
+        },
+        {
+          "text": "Structure Trading Strategy",
+          "confidence": 0.9618
+        },
+        {
+          "text": "SMC (FULL COURSE).",
+          "confidence": 0.8669
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9558
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9624
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9604
+        },
+        {
+          "text": "A",
+          "confidence": 0.8402
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9122
+        },
+        {
+          "text": "LL",
+          "confidence": 0.9581
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9458
+        },
+        {
+          "text": "HH",
+          "confidence": 0.941
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9203
+        },
+        {
+          "text": "LL",
+          "confidence": 0.9492
+        },
+        {
+          "text": "LL",
+          "confidence": 0.9639
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9147
+        }
+      ]
+    },
+    {
+      "seconds": 154.04,
+      "frame": "06-0154.04s.jpg",
+      "lines": [
+        {
+          "text": "The Ultimate Market",
+          "confidence": 0.9611
+        },
+        {
+          "text": "Structure Trading Strategy",
+          "confidence": 0.9584
+        },
+        {
+          "text": "SMC (FULL COURSE).",
+          "confidence": 0.8544
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9268
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9645
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9557
+        },
+        {
+          "text": "A",
+          "confidence": 0.842
+        },
+        {
+          "text": "LH",
+          "confidence": 0.9641
+        },
+        {
+          "text": "HH",
+          "confidence": 0.9461
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9114
+        },
+        {
+          "text": "LL",
+          "confidence": 0.9579
+        },
+        {
+          "text": "HL",
+          "confidence": 0.9359
+        },
+        {
+          "text": "LL",
+          "confidence": 0.9417
+        },
+        {
+          "text": "HL @ Is the market trending down?",
+          "confidence": 0.8068
+        },
+        {
+          "text": "@ Is the market trending up? L",
+          "confidence": 0.9261
+        },
+        {
+          "text": "@ Is the market ranging?",
+          "confidence": 0.9102
+        }
+      ]
+    },
+    {
+      "seconds": 179.71,
+      "frame": "07-0179.71s.jpg",
+      "lines": [
+        {
+          "text": "The Ultimate Market",
+          "confidence": 0.966
+        },
+        {
+          "text": "Structure Trading Strategy",
+          "confidence": 0.9652
+        },
+        {
+          "text": "SMC (FULL COURSE).",
+          "confidence": 0.8774
+        },
+        {
+          "text": "Retracement move",
+          "confidence": 0.966
+        },
+        {
+          "text": "I",
+          "confidence": 0.6182
+        }
+      ]
+    },
+    {
+      "seconds": 205.38,
+      "frame": "08-0205.38s.jpg",
+      "lines": [
+        {
+          "text": "The Ultimate Market",
+          "confidence": 0.9667
+        },
+        {
+          "text": "Structure Trading Strategy",
+          "confidence": 0.9578
+        },
+        {
+          "text": "SMC (FULL COURSE).",
+          "confidence": 0.8771
+        },
+        {
+          "text": "Impulsive move",
+          "confidence": 0.9646
+        }
+      ]
+    },
+    {
+      "seconds": 231.06,
+      "frame": "09-0231.06s.jpg",
+      "lines": [
+        {
+          "text": "The Ultimate Market",
+          "confidence": 0.967
+        },
+        {
+          "text": "Structure Trading Strategy",
+          "confidence": 0.9643
+        },
+        {
+          "text": "SMC (FULL COURSE) .",
+          "confidence": 0.8633
+        },
+        {
+          "text": "ill",
+          "confidence": 0.6229
+        },
+        {
+          "text": "hg",
+          "confidence": 0.5533
+        }
+      ]
+    },
+    {
+      "seconds": 256.73,
+      "frame": "10-0256.73s.jpg",
+      "lines": [
+        {
+          "text": "The Ultimate Market",
+          "confidence": 0.967
+        },
+        {
+          "text": "Structure Trading Strategy",
+          "confidence": 0.9623
+        },
+        {
+          "text": "SMC (FULL COURSE) .",
+          "confidence": 0.8633
+        },
+        {
+          "text": "Resistance Level",
+          "confidence": 0.9674
+        },
+        {
+          "text": "IN",
+          "confidence": 0.7381
+        },
+        {
+          "text": "Support Level",
+          "confidence": 0.9668
+        }
+      ]
+    },
+    {
+      "seconds": 282.4,
+      "frame": "11-0282.40s.jpg",
+      "lines": [
+        {
+          "text": "The Ultimate Market",
+          "confidence": 0.9667
+        },
+        {
+          "text": "Structure Trading Strategy",
+          "confidence": 0.9616
+        },
+        {
+          "text": "SMC (FULL COURSE).",
+          "confidence": 0.8711
+        },
+        {
+          "text": "Level",
+          "confidence": 0.9408
+        },
+        {
+          "text": "|",
+          "confidence": 0.8855
+        },
+        {
+          "text": "po!",
+          "confidence": 0.6734
+        },
+        {
+          "text": "i",
+          "confidence": 0.7497
+        },
+        {
+          "text": "I",
+          "confidence": 0.8115
+        },
+        {
+          "text": "|",
+          "confidence": 0.6599
+        },
+        {
+          "text": "\",",
+          "confidence": 0.6292
+        },
+        {
+          "text": "\\",
+          "confidence": 0.8312
+        },
+        {
+          "text": "|",
+          "confidence": 0.9009
+        },
+        {
+          "text": "ly WW",
+          "confidence": 0.7151
+        }
+      ]
+    },
+    {
+      "seconds": 308.07,
+      "frame": "12-0308.07s.jpg",
+      "lines": [
+        {
+          "text": "The Ultimate Market",
+          "confidence": 0.955
+        },
+        {
+          "text": "Structure Trading Strategy",
+          "confidence": 0.9638
+        },
+        {
+          "text": "SMC (FULL COURSE)",
+          "confidence": 0.9606
+        },
+        {
+          "text": "I i! I",
+          "confidence": 0.7006
+        },
+        {
+          "text": "|",
+          "confidence": 0.7608
+        }
+      ]
+    },
+    {
+      "seconds": 333.75,
+      "frame": "13-0333.75s.jpg",
+      "lines": [
+        {
+          "text": "The Ultimate Market",
+          "confidence": 0.964
+        },
+        {
+          "text": "Structure Trading Strategy",
+          "confidence": 0.9639
+        },
+        {
+          "text": "SMC (FULL COURSE).",
+          "confidence": 0.8599
+        },
+        {
+          "text": "Ww",
+          "confidence": 0.558
+        },
+        {
+          "text": "|",
+          "confidence": 0.9262
+        }
+      ]
+    },
+    {
+      "seconds": 359.42,
+      "frame": "14-0359.42s.jpg",
+      "lines": [
+        {
+          "text": "The Ultimate Market",
+          "confidence": 0.9632
+        },
+        {
+          "text": "Structure Trading Strategy",
+          "confidence": 0.9614
+        },
+        {
+          "text": "SMC (FULL COURSE) .",
+          "confidence": 0.8828
+        },
+        {
+          "text": "|",
+          "confidence": 0.7038
+        },
+        {
+          "text": "\\ Ii, \\",
+          "confidence": 0.6838
+        }
+      ]
+    },
+    {
+      "seconds": 385.09,
+      "frame": "15-0385.09s.jpg",
+      "lines": [
+        {
+          "text": "The Ultimate Market",
+          "confidence": 0.9638
+        },
+        {
+          "text": "Structure Trading Strategy",
+          "confidence": 0.9651
+        },
+        {
+          "text": "SMC (FULL COURSE) .",
+          "confidence": 0.8817
+        },
+        {
+          "text": "Ih",
+          "confidence": 0.6617
+        },
+        {
+          "text": "W",
+          "confidence": 0.604
+        }
+      ]
+    },
+    {
+      "seconds": 410.77,
+      "frame": "16-0410.77s.jpg",
+      "lines": [
+        {
+          "text": "The Ultimate Market",
+          "confidence": 0.9621
+        },
+        {
+          "text": "Structure Trading Strategy",
+          "confidence": 0.9629
+        },
+        {
+          "text": "SMC (FULL COURSE).",
+          "confidence": 0.8629
+        },
+        {
+          "text": "rl",
+          "confidence": 0.5539
+        },
+        {
+          "text": "@ Buyers are losing strength",
+          "confidence": 0.9436
+        },
+        {
+          "text": "W",
+          "confidence": 0.7207
+        },
+        {
+          "text": "Sellers are stepping in earlier",
+          "confidence": 0.9618
+        }
+      ]
+    },
+    {
+      "seconds": 436.44,
+      "frame": "17-0436.44s.jpg",
+      "lines": [
+        {
+          "text": "The Ultimate Market",
+          "confidence": 0.9509
+        },
+        {
+          "text": "Structure Trading Strategy",
+          "confidence": 0.9642
+        },
+        {
+          "text": "SMC (FULL COURSE)",
+          "confidence": 0.9539
+        },
+        {
+          "text": "al",
+          "confidence": 0.6716
+        },
+        {
+          "text": "|",
+          "confidence": 0.7966
+        },
+        {
+          "text": "th",
+          "confidence": 0.6941
+        },
+        {
+          "text": "Ml",
+          "confidence": 0.5584
+        },
+        {
+          "text": "Uptrend",
+          "confidence": 0.9128
+        }
+      ]
+    },
+    {
+      "seconds": 462.11,
+      "frame": "18-0462.11s.jpg",
+      "lines": [
+        {
+          "text": "The Ultimate Market",
+          "confidence": 0.9523
+        },
+        {
+          "text": "Structure Trading Strategy",
+          "confidence": 0.9646
+        },
+        {
+          "text": "SMC (FULL COURSE)",
+          "confidence": 0.9591
+        },
+        {
+          "text": "uf",
+          "confidence": 0.6028
+        },
+        {
+          "text": "1",
+          "confidence": 0.5626
+        }
+      ]
+    },
+    {
+      "seconds": 487.78,
+      "frame": "19-0487.78s.jpg",
+      "lines": [
+        {
+          "text": "The Ultimate Market",
+          "confidence": 0.9533
+        },
+        {
+          "text": "Structure Trading Strategy",
+          "confidence": 0.9617
+        },
+        {
+          "text": "SMC (FULL COURSE)",
+          "confidence": 0.9619
+        },
+        {
+          "text": "Hl,",
+          "confidence": 0.5714
+        },
+        {
+          "text": "wd",
+          "confidence": 0.6142
+        },
+        {
+          "text": "I i!",
+          "confidence": 0.6282
+        },
+        {
+          "text": "a",
+          "confidence": 0.5676
+        },
+        {
+          "text": "‘fal |",
+          "confidence": 0.6005
+        }
+      ]
+    },
+    {
+      "seconds": 513.46,
+      "frame": "20-0513.46s.jpg",
+      "lines": [
+        {
+          "text": "The Ultimate Market",
+          "confidence": 0.9615
+        },
+        {
+          "text": "Structure Trading Strategy",
+          "confidence": 0.9639
+        },
+        {
+          "text": "SMC (FULL COURSE) .",
+          "confidence": 0.8614
+        },
+        {
+          "text": "Downtrend",
+          "confidence": 0.9113
+        },
+        {
+          "text": "ul",
+          "confidence": 0.6157
+        },
+        {
+          "text": "| \\",
+          "confidence": 0.7666
+        },
+        {
+          "text": "i",
+          "confidence": 0.8598
+        },
+        {
+          "text": "1",
+          "confidence": 0.7282
+        }
+      ]
+    },
+    {
+      "seconds": 539.13,
+      "frame": "21-0539.13s.jpg",
+      "lines": [
+        {
+          "text": "The Ultimate Market",
+          "confidence": 0.964
+        },
+        {
+          "text": "Structure Trading Strategy",
+          "confidence": 0.9622
+        },
+        {
+          "text": "SMC (FULL COURSE).",
+          "confidence": 0.8429
+        },
+        {
+          "text": "ul",
+          "confidence": 0.7504
+        },
+        {
+          "text": "B kout |",
+          "confidence": 0.7069
+        },
+        {
+          "text": "vi",
+          "confidence": 0.558
+        }
+      ]
+    },
+    {
+      "seconds": 564.8,
+      "frame": "22-0564.80s.jpg",
+      "lines": [
+        {
+          "text": "The Ultimate Market",
+          "confidence": 0.9531
+        },
+        {
+          "text": "Structure Trading Strategy",
+          "confidence": 0.9632
+        },
+        {
+          "text": "SMC (FULL COURSE)",
+          "confidence": 0.9609
+        },
+        {
+          "text": "i!",
+          "confidence": 0.8613
+        },
+        {
+          "text": "i!",
+          "confidence": 0.7208
+        }
+      ]
+    },
+    {
+      "seconds": 590.48,
+      "frame": "23-0590.48s.jpg",
+      "lines": [
+        {
+          "text": "The Ultimate Market",
+          "confidence": 0.947
+        },
+        {
+          "text": "Structure Trading Strategy",
+          "confidence": 0.9643
+        },
+        {
+          "text": "SMC (FULL COURSE)",
+          "confidence": 0.9598
+        },
+        {
+          "text": "can apply this method, you won’t just",
+          "confidence": 0.9325
+        },
+        {
+          "text": "stand what is happening in the market",
+          "confidence": 0.9572
+        },
+        {
+          "text": "Breakout |!",
+          "confidence": 0.8485
+        },
+        {
+          "text": "il",
+          "confidence": 0.5584
+        },
+        {
+          "text": "Nyy",
+          "confidence": 0.5575
+        },
+        {
+          "text": "A",
+          "confidence": 0.8832
+        }
+      ]
+    },
+    {
+      "seconds": 616.15,
+      "frame": "24-0616.15s.jpg",
+      "lines": [
+        {
+          "text": "The Ultimate Market",
+          "confidence": 0.9572
+        },
+        {
+          "text": "Structure Trading Strategy",
+          "confidence": 0.9635
+        },
+        {
+          "text": "SMC (FULL COURSE)",
+          "confidence": 0.9547
+        },
+        {
+          "text": "According to Wyckoff, the of any traded asset",
+          "confidence": 0.8522
+        },
+        {
+          "text": "oves through four distinct",
+          "confidence": 0.8799
+        }
+      ]
+    },
+    {
+      "seconds": 641.82,
+      "frame": "25-0641.82s.jpg",
+      "lines": [
+        {
+          "text": "The Ultimate Market",
+          "confidence": 0.964
+        },
+        {
+          "text": "Structure Trading Strategy",
+          "confidence": 0.9634
+        },
+        {
+          "text": "SMC (FULL COURSE) .",
+          "confidence": 0.8598
+        },
+        {
+          "text": "Accumulation",
+          "confidence": 0.7218
+        }
+      ]
+    },
+    {
+      "seconds": 667.49,
+      "frame": "26-0667.49s.jpg",
+      "lines": [
+        {
+          "text": "The Ultimate Market",
+          "confidence": 0.9639
+        },
+        {
+          "text": "Structure Trading Strategy",
+          "confidence": 0.9629
+        },
+        {
+          "text": "SMC (FULL COURSE).",
+          "confidence": 0.8694
+        },
+        {
+          "text": "Liquidity Sweep",
+          "confidence": 0.9668
+        }
+      ]
+    },
+    {
+      "seconds": 693.17,
+      "frame": "27-0693.17s.jpg",
+      "lines": [
+        {
+          "text": "The Ultimate Market",
+          "confidence": 0.9604
+        },
+        {
+          "text": "Structure Trading Strategy",
+          "confidence": 0.9624
+        },
+        {
+          "text": "SMC (FULL COURSE).",
+          "confidence": 0.8695
+        },
+        {
+          "text": "Breakout",
+          "confidence": 0.9615
+        },
+        {
+          "text": "_",
+          "confidence": 0.6337
+        },
+        {
+          "text": "Liquidity Sweep",
+          "confidence": 0.9655
+        }
+      ]
+    },
+    {
+      "seconds": 718.84,
+      "frame": "28-0718.84s.jpg",
+      "lines": [
+        {
+          "text": "The Ultimate Market",
+          "confidence": 0.9662
+        },
+        {
+          "text": "Structure Trading Strategy",
+          "confidence": 0.9639
+        },
+        {
+          "text": "SMC (FULL COURSE) .",
+          "confidence": 0.887
+        },
+        {
+          "text": "Distribution",
+          "confidence": 0.9632
+        },
+        {
+          "text": "Breakout",
+          "confidence": 0.9611
+        },
+        {
+          "text": "_ Mark-Up",
+          "confidence": 0.8068
+        },
+        {
+          "text": "Q",
+          "confidence": 0.6693
+        },
+        {
+          "text": "Liquidity Sweep",
+          "confidence": 0.964
+        }
+      ]
+    },
+    {
+      "seconds": 744.51,
+      "frame": "29-0744.51s.jpg",
+      "lines": [
+        {
+          "text": "The Ultimate Market",
+          "confidence": 0.9614
+        },
+        {
+          "text": "Structure Trading Strategy",
+          "confidence": 0.9642
+        },
+        {
+          "text": "SMC (FULL COURSE).",
+          "confidence": 0.8712
+        },
+        {
+          "text": "Liquidity Se —>",
+          "confidence": 0.765
+        },
+        {
+          "text": "Distribution",
+          "confidence": 0.9446
+        },
+        {
+          "text": "Breakout",
+          "confidence": 0.9661
+        },
+        {
+          "text": "_ Mark-Up",
+          "confidence": 0.8028
+        },
+        {
+          "text": "Liquidity Sweep",
+          "confidence": 0.9677
+        }
+      ]
+    },
+    {
+      "seconds": 770.19,
+      "frame": "30-0770.19s.jpg",
+      "lines": [
+        {
+          "text": "The Ultimate Market",
+          "confidence": 0.9678
+        },
+        {
+          "text": "Structure Trading Strategy",
+          "confidence": 0.9635
+        },
+        {
+          "text": "SMC (FULL COURSE).",
+          "confidence": 0.8856
+        },
+        {
+          "text": "W",
+          "confidence": 0.6918
+        }
+      ]
+    },
+    {
+      "seconds": 795.86,
+      "frame": "31-0795.86s.jpg",
+      "lines": [
+        {
+          "text": "The Ultimate Market",
+          "confidence": 0.9388
+        },
+        {
+          "text": "Structure Trading Strategy",
+          "confidence": 0.9575
+        },
+        {
+          "text": "SMC (FULL COURSE)",
+          "confidence": 0.9551
+        },
+        {
+          "text": "e",
+          "confidence": 0.6564
+        },
+        {
+          "text": "vi",
+          "confidence": 0.6754
+        },
+        {
+          "text": "|",
+          "confidence": 0.6093
+        },
+        {
+          "text": "Me",
+          "confidence": 0.5583
+        },
+        {
+          "text": "Liquidity Sweep",
+          "confidence": 0.9404
+        }
+      ]
+    },
+    {
+      "seconds": 821.53,
+      "frame": "32-0821.53s.jpg",
+      "lines": [
+        {
+          "text": "The Ultimate Market",
+          "confidence": 0.9654
+        },
+        {
+          "text": "Structure Trading Strategy",
+          "confidence": 0.9624
+        },
+        {
+          "text": "SMC (FULL COURSE).",
+          "confidence": 0.8342
+        },
+        {
+          "text": "Accum",
+          "confidence": 0.963
+        },
+        {
+          "text": "Mi,",
+          "confidence": 0.5556
+        },
+        {
+          "text": "i",
+          "confidence": 0.6301
+        },
+        {
+          "text": "\\",
+          "confidence": 0.7397
+        },
+        {
+          "text": "Mark-Up \\",
+          "confidence": 0.8138
+        },
+        {
+          "text": "j",
+          "confidence": 0.5638
+        },
+        {
+          "text": "|",
+          "confidence": 0.5979
+        },
+        {
+          "text": "Liquidity Sweep",
+          "confidence": 0.836
+        }
+      ]
+    },
+    {
+      "seconds": 847.2,
+      "frame": "33-0847.20s.jpg",
+      "lines": [
+        {
+          "text": "The Ultimate Market",
+          "confidence": 0.9511
+        },
+        {
+          "text": "Structure Trading Strategy",
+          "confidence": 0.9638
+        },
+        {
+          "text": "SMC (FULL COURSE)",
+          "confidence": 0.956
+        },
+        {
+          "text": "Liquidity Sweep =>)",
+          "confidence": 0.8157
+        },
+        {
+          "text": "Distribution Phase",
+          "confidence": 0.966
+        },
+        {
+          "text": "il",
+          "confidence": 0.5637
+        },
+        {
+          "text": "Phase",
+          "confidence": 0.9679
+        },
+        {
+          "text": "Mark-Up",
+          "confidence": 0.9204
+        },
+        {
+          "text": "Sweep",
+          "confidence": 0.9647
+        }
+      ]
+    },
+    {
+      "seconds": 872.88,
+      "frame": "34-0872.88s.jpg",
+      "lines": [
+        {
+          "text": "The Ultimate Market",
+          "confidence": 0.9638
+        },
+        {
+          "text": "Structure Trading Strategy",
+          "confidence": 0.9628
+        },
+        {
+          "text": "SMC (FULL COURSE).",
+          "confidence": 0.8377
+        },
+        {
+          "text": "@ Is the market accumulating ?",
+          "confidence": 0.9325
+        },
+        {
+          "text": "@ Is the market in markup ?",
+          "confidence": 0.9191
+        },
+        {
+          "text": "@ 1s the market distributing?",
+          "confidence": 0.8415
+        },
+        {
+          "text": "@ Is the market in markdown ?",
+          "confidence": 0.9442
+        },
+        {
+          "text": "M",
+          "confidence": 0.8591
+        },
+        {
+          "text": "é |",
+          "confidence": 0.6641
+        }
+      ]
+    },
+    {
+      "seconds": 898.55,
+      "frame": "35-0898.55s.jpg",
+      "lines": [
+        {
+          "text": "The Ultimate Market",
+          "confidence": 0.9665
+        },
+        {
+          "text": "Structure Trading Strategy",
+          "confidence": 0.9646
+        },
+        {
+          "text": "SMC (FULL COURSE).",
+          "confidence": 0.8685
+        }
+      ]
+    }
+  ]
+}

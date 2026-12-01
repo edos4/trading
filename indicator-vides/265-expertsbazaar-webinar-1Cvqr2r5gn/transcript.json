@@ -1,0 +1,311 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:25:47.140666+00:00",
+  "language": "hi",
+  "language_probability": 0.9137324094772339,
+  "duration": 113.172625,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.32,
+      "text": "हर time frame पर अलगलग set up दिख़ा है",
+      "avg_logprob": -0.391,
+      "no_speech_prob": 0.103
+    },
+    {
+      "start": 2.32,
+      "end": 4.48,
+      "text": "तो problem मर्कित में नहीं",
+      "avg_logprob": -0.391,
+      "no_speech_prob": 0.103
+    },
+    {
+      "start": 4.48,
+      "end": 7.6,
+      "text": "आप time frames को randomly use कर रहे हो",
+      "avg_logprob": -0.391,
+      "no_speech_prob": 0.103
+    },
+    {
+      "start": 7.6,
+      "end": 9.84,
+      "text": "बस ये simple pairing समज लो",
+      "avg_logprob": -0.391,
+      "no_speech_prob": 0.103
+    },
+    {
+      "start": 9.84,
+      "end": 11.32,
+      "text": "Welcome today 101",
+      "avg_logprob": -0.391,
+      "no_speech_prob": 0.103
+    },
+    {
+      "start": 11.32,
+      "end": 14.44,
+      "text": "हर दिन एक नहीं trading strategy दीखोट करेंगे",
+      "avg_logprob": -0.391,
+      "no_speech_prob": 0.103
+    },
+    {
+      "start": 14.44,
+      "end": 16.72,
+      "text": "इसले page को follow ज़ोड कर लो",
+      "avg_logprob": -0.391,
+      "no_speech_prob": 0.103
+    },
+    {
+      "start": 16.72,
+      "end": 20.04,
+      "text": "trading में time frames को correctly use कैसे करना है",
+      "avg_logprob": -0.391,
+      "no_speech_prob": 0.103
+    },
+    {
+      "start": 20.04,
+      "end": 22.28,
+      "text": "आज इसे simple तरीके समजो",
+      "avg_logprob": -0.391,
+      "no_speech_prob": 0.103
+    },
+    {
+      "start": 22.28,
+      "end": 24.76,
+      "text": "मर्कित में higher time frame का use",
+      "avg_logprob": -0.391,
+      "no_speech_prob": 0.103
+    },
+    {
+      "start": 24.76,
+      "end": 27.22,
+      "text": "सब लाज़्े लिक्टे थी विडिटिया नुट दार्यक्षिन् अदिटाप,",
+      "avg_logprob": -1.632,
+      "no_speech_prob": 0.25
+    },
+    {
+      "start": 27.22,
+      "end": 30.62,
+      "text": "अगर अगर अगर लगा वाले नुट थी।",
+      "avg_logprob": -1.632,
+      "no_speech_prob": 0.25
+    },
+    {
+      "start": 30.62,
+      "end": 33.88,
+      "text": "अगर अगर ताईमझा, फाटला लिक्सा, य्र लेगे ताईमझा奶-",
+      "avg_logprob": -1.632,
+      "no_speech_prob": 0.25
+    },
+    {
+      "start": 33.88,
+      "end": 36.98,
+      "text": "अब अब इसे एग इजमपल से सबजते है,",
+      "avg_logprob": -0.875,
+      "no_speech_prob": 0.333
+    },
+    {
+      "start": 37.06,
+      "end": 40.1,
+      "text": "सब से पहने लग्ठ औंवन अअड ताईमखफ्रेमपर है,",
+      "avg_logprob": -0.875,
+      "no_speech_prob": 0.333
+    },
+    {
+      "start": 40.18,
+      "end": 42.82,
+      "text": "यहा प्रैस ने एक खिल्एर लिक्टिटी स्व्यब दिए,",
+      "avg_logprob": -0.875,
+      "no_speech_prob": 0.333
+    },
+    {
+      "start": 42.92,
+      "end": 45.1,
+      "text": "और उखछ के बात बैरिष र्याकषोन मिला,",
+      "avg_logprob": -0.875,
+      "no_speech_prob": 0.333
+    },
+    {
+      "start": 45.18,
+      "end": 46.9,
+      "text": "इस से हमे अन दिकेछन मिलता है,",
+      "avg_logprob": -0.875,
+      "no_speech_prob": 0.333
+    },
+    {
+      "start": 46.9,
+      "end": 50.5,
+      "text": "सब से पहले हम वान आर टाईम फ्रेम पर है",
+      "avg_logprob": -0.363,
+      "no_speech_prob": 0.505
+    },
+    {
+      "start": 50.5,
+      "end": 53.3,
+      "text": "यहा प्राइस ने एक ख्लिएर लिक्विटिटी स्वीप दिया",
+      "avg_logprob": -0.363,
+      "no_speech_prob": 0.505
+    },
+    {
+      "start": 53.3,
+      "end": 55.7,
+      "text": "और उसके बाद बेरिष रियक्षन मिला",
+      "avg_logprob": -0.363,
+      "no_speech_prob": 0.505
+    },
+    {
+      "start": 55.7,
+      "end": 57.54,
+      "text": "इस से हमें इंटिकेशन मिलता है",
+      "avg_logprob": -0.363,
+      "no_speech_prob": 0.505
+    },
+    {
+      "start": 57.54,
+      "end": 60.7,
+      "text": "कि अब हमें डाउन साइड में ट्रेट सेटब दूनना है",
+      "avg_logprob": -0.363,
+      "no_speech_prob": 0.505
+    },
+    {
+      "start": 60.7,
+      "end": 64.36,
+      "text": "दारेक्षन मिल गई, आप फाइव मिनद ताईम्झेम पर शिफ्ट हो जाओ.",
+      "avg_logprob": -0.469,
+      "no_speech_prob": 0.246
+    },
+    {
+      "start": 64.36,
+      "end": 66.86,
+      "text": "या वह में एक साक्ट एंट्री दूननी है.",
+      "avg_logprob": -0.469,
+      "no_speech_prob": 0.246
+    },
+    {
+      "start": 66.86,
+      "end": 70.62,
+      "text": "आप देखो, प्राइस ने एक क्लीम भुल्ट्राक क्रिएट क्या.",
+      "avg_logprob": -0.469,
+      "no_speech_prob": 0.246
+    },
+    {
+      "start": 70.62,
+      "end": 74.9,
+      "text": "बायर्स को ब्रेकाउत दिखाया, लेकिन प्राइस इम्मीटिटली रिजेक्त हो गया.",
+      "avg_logprob": -0.444,
+      "no_speech_prob": 0.091
+    },
+    {
+      "start": 74.9,
+      "end": 77.34,
+      "text": "अब इस ख्लीर भेरिष रिजेक्छन के बाद,",
+      "avg_logprob": -0.444,
+      "no_speech_prob": 0.091
+    },
+    {
+      "start": 77.34,
+      "end": 79.46,
+      "text": "शोट आंट्री प्लान की जासकती है.",
+      "avg_logprob": -0.444,
+      "no_speech_prob": 0.091
+    },
+    {
+      "start": 79.46,
+      "end": 81.46,
+      "text": "बस एक सिंपल रूल याद रक हो.",
+      "avg_logprob": -0.444,
+      "no_speech_prob": 0.091
+    },
+    {
+      "start": 81.46,
+      "end": 83.26,
+      "text": "हाया ताईम्झेम, दारेक्ष्ट्झन,",
+      "avg_logprob": -0.444,
+      "no_speech_prob": 0.091
+    },
+    {
+      "start": 83.26,
+      "end": 86.26,
+      "text": "लोव ताईम्झेम कुन्फरमेशन प्लुस एंट्री",
+      "avg_logprob": -0.412,
+      "no_speech_prob": 0.262
+    },
+    {
+      "start": 86.26,
+      "end": 89.26,
+      "text": "ताईम्झेमस को रान्टम्ली यूज मत करो",
+      "avg_logprob": -0.412,
+      "no_speech_prob": 0.262
+    },
+    {
+      "start": 89.26,
+      "end": 91.26,
+      "text": "उनहें अलाइन करके ट्रेट करो",
+      "avg_logprob": -0.412,
+      "no_speech_prob": 0.262
+    },
+    {
+      "start": 91.26,
+      "end": 94.26,
+      "text": "इस से अप अननेसेसरी सेटबस को फिल्टर करके",
+      "avg_logprob": -0.412,
+      "no_speech_prob": 0.262
+    },
+    {
+      "start": 94.26,
+      "end": 96.26,
+      "text": "बेटर ट्रेड अप्चुनिटीस अप्टेंटिपाई कर सकते हो",
+      "avg_logprob": -0.412,
+      "no_speech_prob": 0.262
+    },
+    {
+      "start": 96.26,
+      "end": 99.5,
+      "text": "अगर आप देखना चाते हो, कि हम लाईव माक्कित में",
+      "avg_logprob": -0.43,
+      "no_speech_prob": 0.258
+    },
+    {
+      "start": 99.5,
+      "end": 101.58,
+      "text": "मुल्टिपल ताईम फ्रीम्स को अलाईन करके,",
+      "avg_logprob": -0.43,
+      "no_speech_prob": 0.258
+    },
+    {
+      "start": 101.58,
+      "end": 104.08,
+      "text": "अन्ट्रीस कैसे अईटिन्टिफाई करते हैं?",
+      "avg_logprob": -0.43,
+      "no_speech_prob": 0.258
+    },
+    {
+      "start": 104.08,
+      "end": 106.56,
+      "text": "तो रोज सुभा नोवबचके तीस मिनद,",
+      "avg_logprob": -0.43,
+      "no_speech_prob": 0.258
+    },
+    {
+      "start": 106.56,
+      "end": 108.88,
+      "text": "हमारा लाईव माक्कित वेबिनार होताए.",
+      "avg_logprob": -0.43,
+      "no_speech_prob": 0.258
+    },
+    {
+      "start": 108.88,
+      "end": 110.08,
+      "text": "लिंक बायो में हैं.",
+      "avg_logprob": -0.43,
+      "no_speech_prob": 0.258
+    },
+    {
+      "start": 110.08,
+      "end": 113.08,
+      "text": "क्लिक कर के जोईं करो, मिलते हैं लाईब माक्कित में",
+      "avg_logprob": -0.468,
+      "no_speech_prob": 0.133
+    }
+  ]
+}

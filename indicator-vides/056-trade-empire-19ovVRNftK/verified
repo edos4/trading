@@ -1,0 +1,19 @@
+{
+  "status": "verified",
+  "reviewed_at": "2026-12-01T14:31:44+08:00",
+  "scope": "Writeup fidelity to the available local video evidence; not strategy validation or integration approval.",
+  "video_sha256": "55ae753d464464ccd27507828891b80a04308b156148e1f5f8de62a3a56427bf",
+  "writeup_sha256": "064e00108a4d53bcea77ec74cd4aa97a43f463a010a62bfdf363e47d3c15f28e",
+  "evidence": [
+    "video.mp4",
+    "transcript.txt",
+    "frames/index.json",
+    "frames/contact-sheet.jpg",
+    "video.description",
+    "../../core/independent_experiments/exp_056_rolling_z.pine",
+    "../../core/independent_experiments/exp_056_rolling_z.py"
+  ],
+  "method": "fresh chronological frames decoded from the local MP4, full video/audio decode, the page caption, the complete saved transcript, the supplied Pine file and this folder’s independent Python implementation",
+  "review_notes": "0:31–1:29 identifies the indicator on 4h EUR/USD. At 1:35 and 1:45 the dialog shows 20/1.5 and then 50/1.5. At 1:55–1:58 the editor shows EMA3 and the first difference. At 2:57 the table shows Z +2.06 with momentum −0.06. At 4:37 it shows +1.35 and +2.43 for the alignment illustration. At 5:27 the controls are mid-edit, and at 6:02 they read 50/1.6.",
+  "pine_sha256": "6abf4695403b0ea34408a79a6fbc4cb0c53ff5fb410f89f767d64763a8329eb7"
+}

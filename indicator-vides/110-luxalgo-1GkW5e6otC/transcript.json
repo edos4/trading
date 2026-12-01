@@ -1,0 +1,346 @@
+{
+  "method": "faster-whisper small; CPU int8; automatic language detection; VAD",
+  "status": "machine transcript; requires review against frames/audio",
+  "created_at": "2026-11-15T13:08:56.134119+00:00",
+  "language": "en",
+  "language_probability": 0.9984903335571289,
+  "duration": 179.8603125,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.68,
+      "text": "is this trade going up or down? Now if you said down, congratulations to you. You understand the",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.084
+    },
+    {
+      "start": 5.68,
+      "end": 11.76,
+      "text": "box theory. Now what about this one right here? Now if you said up, congratulations. You understand",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.084
+    },
+    {
+      "start": 11.76,
+      "end": 16.4,
+      "text": "the box theory. So let's break it down. The first thing we want to do every day is box in the",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.084
+    },
+    {
+      "start": 16.4,
+      "end": 20.4,
+      "text": "previous day's high price, with the previous day's low price. We want to draw a line right",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.084
+    },
+    {
+      "start": 20.4,
+      "end": 24.64,
+      "text": "there in the middle. If the price is at the bottom of the box, it's simple. We're only",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.084
+    },
+    {
+      "start": 24.64,
+      "end": 28.96,
+      "text": "looking to buy. If the price of the asset we're trading is at the top of the box,",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.084
+    },
+    {
+      "start": 28.96,
+      "end": 34.4,
+      "text": "We're only looking to sell, and if the asset is anywhere near the middle line that we've drawn,",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.221
+    },
+    {
+      "start": 34.4,
+      "end": 38.56,
+      "text": "we don't want to do anything at all. Now when the price gets to the top of the box,",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.221
+    },
+    {
+      "start": 38.56,
+      "end": 43.6,
+      "text": "all we really need to do to hit the button to get in on the trade is just look for a John Wick",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.221
+    },
+    {
+      "start": 43.6,
+      "end": 48.4,
+      "text": "candle. When the price gets to the bottom of the box, all we need to do is look for that same",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.221
+    },
+    {
+      "start": 48.4,
+      "end": 53.6,
+      "text": "John Wick candle to appear at the bottom of that box. And as always, we must stay out of the",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.221
+    },
+    {
+      "start": 53.6,
+      "end": 57.44,
+      "text": "middle of the chart because that's where all the false signals are. Okay, so this is the",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.221
+    },
+    {
+      "start": 57.44,
+      "end": 61.76,
+      "text": "box theory. It's actually really good using the previous daily high and low and trading away from",
+      "avg_logprob": -0.157,
+      "no_speech_prob": 0.095
+    },
+    {
+      "start": 61.76,
+      "end": 65.92,
+      "text": "the median at either the higher low looking for reversals. And the nice part is we can build this",
+      "avg_logprob": -0.157,
+      "no_speech_prob": 0.095
+    },
+    {
+      "start": 65.92,
+      "end": 71.36,
+      "text": "exact visual with Lux Algo Quant. Now Quant by Lux Algo is actually better than Claude or Codex",
+      "avg_logprob": -0.157,
+      "no_speech_prob": 0.095
+    },
+    {
+      "start": 71.36,
+      "end": 76.64,
+      "text": "or GPT because specifically designed around PineScript and trained by Lux Algo has been developing",
+      "avg_logprob": -0.157,
+      "no_speech_prob": 0.095
+    },
+    {
+      "start": 76.64,
+      "end": 82.16,
+      "text": "PineScript indicators for over six years and is the most followed developer on TradingView.",
+      "avg_logprob": -0.157,
+      "no_speech_prob": 0.095
+    },
+    {
+      "start": 82.16,
+      "end": 85.76,
+      "text": "And all we have to do to create this indicator is just describe exactly what he said.",
+      "avg_logprob": -0.157,
+      "no_speech_prob": 0.095
+    },
+    {
+      "start": 85.76,
+      "end": 88.88,
+      "text": "So that's exactly what we did. I provided a screenshot and I said this indicator should",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.065
+    },
+    {
+      "start": 88.88,
+      "end": 94.0,
+      "text": "display the previous candle is high and low to the right of price. Plot the box with a median",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.065
+    },
+    {
+      "start": 94.0,
+      "end": 99.52,
+      "text": "and then we're looking for reversal patterns in the lower and upper half of the box. Then from here",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.065
+    },
+    {
+      "start": 99.52,
+      "end": 103.44,
+      "text": "it generated the code. We were able to copy that code, bring it into trading view and it looks",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.065
+    },
+    {
+      "start": 103.44,
+      "end": 107.28,
+      "text": "something like this. Now as you can see here, this is the previous day candle. It's plotted",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.065
+    },
+    {
+      "start": 107.28,
+      "end": 111.52,
+      "text": "the highs and lows by the box. The dotted line marks the middle. Also plot the active",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.065
+    },
+    {
+      "start": 111.52,
+      "end": 114.88,
+      "text": "daily candle to the right of the previous daily candle. So we can see in comparison to the",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.065
+    },
+    {
+      "start": 114.88,
+      "end": 117.08,
+      "text": "the previous daily candle, how we're trading today.",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.097
+    },
+    {
+      "start": 117.08,
+      "end": 119.8,
+      "text": "I've been plotting hammer candles and engulfing patterns",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.097
+    },
+    {
+      "start": 119.8,
+      "end": 122.2,
+      "text": "with a two times volume multiplier,",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.097
+    },
+    {
+      "start": 122.2,
+      "end": 124.64,
+      "text": "so I'm gonna make sure there's good volume behind that.",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.097
+    },
+    {
+      "start": 124.64,
+      "end": 125.8,
+      "text": "And here's a few tips I would recommend",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.097
+    },
+    {
+      "start": 125.8,
+      "end": 128.16,
+      "text": "when trading this theory or with this indicator,",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.097
+    },
+    {
+      "start": 128.16,
+      "end": 130.24,
+      "text": "is first look for price to open",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.097
+    },
+    {
+      "start": 130.24,
+      "end": 132.16,
+      "text": "within the previous daily's range.",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.097
+    },
+    {
+      "start": 132.16,
+      "end": 134.52,
+      "text": "And then second, touch that 50% level",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.097
+    },
+    {
+      "start": 134.52,
+      "end": 135.88,
+      "text": "of the previous day's range.",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.097
+    },
+    {
+      "start": 135.88,
+      "end": 137.22,
+      "text": "Third, if you've hit that range,",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.097
+    },
+    {
+      "start": 137.22,
+      "end": 139.96,
+      "text": "wait for price to pull away in either direction",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.097
+    },
+    {
+      "start": 139.96,
+      "end": 141.56,
+      "text": "and then wait for a signal.",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.097
+    },
+    {
+      "start": 141.56,
+      "end": 143.48,
+      "text": "As you can see, we get a signal right here,",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.097
+    },
+    {
+      "start": 143.48,
+      "end": 147.96,
+      "text": "happen at the top of the range. Very large engulfing candle. I would take a short either",
+      "avg_logprob": -0.149,
+      "no_speech_prob": 0.193
+    },
+    {
+      "start": 147.96,
+      "end": 153.32,
+      "text": "back to the middle of the range or a two to one. That's my favorite. As you can see, it",
+      "avg_logprob": -0.149,
+      "no_speech_prob": 0.193
+    },
+    {
+      "start": 153.32,
+      "end": 158.04,
+      "text": "played out very nicely. Here's a great example of when we've touched that 50% level into",
+      "avg_logprob": -0.149,
+      "no_speech_prob": 0.193
+    },
+    {
+      "start": 158.04,
+      "end": 162.04,
+      "text": "a signal versus when we haven't opened up and then extended away. So this would be",
+      "avg_logprob": -0.149,
+      "no_speech_prob": 0.193
+    },
+    {
+      "start": 162.04,
+      "end": 165.12,
+      "text": "a day you wouldn't trade. This would be a day you would trade. So guys, I'm going",
+      "avg_logprob": -0.149,
+      "no_speech_prob": 0.193
+    },
+    {
+      "start": 165.12,
+      "end": 168.44,
+      "text": "to share the code to this indicator with you completely free. Just comment the word",
+      "avg_logprob": -0.149,
+      "no_speech_prob": 0.193
+    },
+    {
+      "start": 168.44,
+      "end": 174.48,
+      "text": "box and I'll send you a link. With that link, you're going to open up a chat like this and",
+      "avg_logprob": -0.204,
+      "no_speech_prob": 0.065
+    },
+    {
+      "start": 174.48,
+      "end": 178.28,
+      "text": "all you're going to do is go to the Cove view, copy that code, head over to Trading",
+      "avg_logprob": -0.204,
+      "no_speech_prob": 0.065
+    },
+    {
+      "start": 178.28,
+      "end": 179.84,
+      "text": "View and create a new indicator.",
+      "avg_logprob": -0.204,
+      "no_speech_prob": 0.065
+    }
+  ]
+}
