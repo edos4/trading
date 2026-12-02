@@ -104,7 +104,6 @@ The implementation is the authority when older plans, README prose, and current 
 | Market conventions | [core/market.py](core/market.py) | Reuse US/PH calendars, currencies, long-only rules, and dated lot rules, but validate their current and historical correctness before relying on them. |
 | Trade provenance | [core/pattern_provenance.py](core/pattern_provenance.py), [utils/trade_export.py](utils/trade_export.py) | Existing IDs and requested/resolved rule snapshots are a useful base; broaden release identity beyond one source-file hash. |
 | Alternative detectors | [patterns_v2/signals.py](patterns_v2/signals.py), [core/scanner.py](core/scanner.py) | `patterns_v2=True` clears the registry version set and loads a separate detector. Editing a registry pattern does not improve a Patternsv2 book. |
-| Optional Laya work | [docs/laya.md](docs/laya.md), [core/laya_policy.py](core/laya_policy.py) | Present in this working tree; verify the deployed revision separately. Its documented event thresholds are unvalidated, and candidate-review experiments did not establish usefulness. |
 | Comparison script | [scripts/compare_patterns.py](scripts/compare_patterns.py) | A legacy exploratory utility, not an experiment authority. It uses current universe selection and references result metrics absent from the current result class. |
 
 ### 3.1 Source-inspection risks to verify before stronger claims
@@ -123,7 +122,7 @@ These are inspection hypotheses from a changing working tree, not measured findi
 
 **F. Correct metric definitions.** Current stream `drawdown_pct` divides the maximum currency loss from a peak by initial capital. Standard percentage drawdown divides each equity decline by its preceding equity peak. Preserve the old metric under an explicit legacy label if needed; add a versioned standard metric and test it. Do not optimize against ambiguous names.
 
-**G. Match effective behavior, not request fields.** The current local scanner honors configured volume and collect-first gates; historical stream also ranks collect-first candidates, while some combinations (including Laya with collect-first) remain unsupported. Verify the deployed revision and effective settings with parity fixtures. Keep optional gates off in the initial baseline; do not assume a UI argument proves identical execution semantics.
+**G. Match effective behavior, not request fields.** The current local scanner honors configured volume and collect-first gates; historical stream also ranks collect-first candidates, while some combinations remain unsupported. Verify the deployed revision and effective settings with parity fixtures. Keep optional gates off in the initial baseline; do not assume a UI argument proves identical execution semantics.
 
 **H. Validate the decision-to-fill clock.** The current local stream queues completed-bar signals for the next observed open, and scanner/shared `core/execution.py` code also implements retrospective next-open simulation and gap checks. This supersedes the earlier same-close observation for these paths; it is not evidence of live executable fills. Verify deployed timing, missing-bar expiry, timestamp availability, gap cancellations and parity with a focused fixture before changing the engine. Daily-bar retrospective fills cannot establish actual broker execution.
 
@@ -587,7 +586,7 @@ Prioritize hypotheses from repeated, quantified problems in development data. Th
 | 4 | Redundant exposure | Remove one redundant pattern or limit overlapping exposure | Signal-level gain may disappear at portfolio level |
 | 5 | Regime robustness | A small causal trend/volatility condition | Too many segments and hindsight regime labels |
 | 6 | Event risk | Point-in-time earnings/filing filter against a deterministic baseline | Unknown publication times and sparse events |
-| 7 | Optional models | Frozen Laya/Kronos/vision treatment versus the same strategy without it | Model drift, inference cost, contamination, missing historical inputs |
+| 7 | Optional models | Frozen Kronos/vision treatment versus the same strategy without it | Model drift, inference cost, contamination, missing historical inputs |
 | Later | Position ranking/allocation | A shared, implementable portfolio policy | Current scanner/replay support is incomplete |
 
 Examples of appropriately narrow hypotheses:
@@ -600,7 +599,7 @@ Avoid “make this pattern more profitable” as the edit instruction. It encour
 
 Each hypothesis must also state its expected changed-trade count and effect size so the power screen in §9.4 can run before any generation consumes local compute.
 
-For Laya, the current design record describes candidate-review failure and an event-review path with unvalidated thresholds. Reuse its evidence/provenance machinery if useful, but evaluate it as a separate treatment. Do not present those thresholds, a working pipeline, or a handful of examples as a validated profit filter. Keep optional models off in the first baseline.
+Keep optional models off in the first baseline. Treat any text-assessment or vision gate as a separate, separately-validated treatment; do not present unvalidated thresholds, a working pipeline, or a handful of examples as a validated profit filter.
 
 ### 10.1 Treatment classes
 
@@ -1161,7 +1160,7 @@ Add tests around meaningful failure modes and money-path behavior. Use existing 
 | Hermes configuration | MCP connectivity passes and the effective scheduled-session tools match the allowlist with no prompt/resource wrappers; sampling and elicitation disabled; jobs pinned; scheduler alive; effective timezone as intended | Operator checklist plus `hermes cron status`/`doctor` |
 | Paper rollout | Explicit pinning, concurrent cohorts, restart, entry pause, open-position continuity | `core/test_paper_books.py`, `core/test_paper_lifecycle.py`, scanner recovery tests |
 | Reporting | Exports preserve version/evidence IDs; UI labels actual engine and effective policy | `utils/test_trade_export.py`, web pattern/paper tests |
-| Optional models | Off/shadow/filter separation; fixed evidence cutoff; timeout behavior | Existing Laya tests, only when that treatment is included |
+| Optional models | Off/shadow/filter separation; fixed evidence cutoff; timeout behavior | Existing Kronos/vision tests, only when that treatment is included |
 
 For statistical code, use a small known-answer fixture and synthetic null/known-effect return series. Check that null candidates do not routinely pass the configured procedure; document that a simulation checks implementation under its assumptions, not real-market validity.
 
@@ -1291,7 +1290,7 @@ This establishes a disciplined mechanism for seeking better performance. Demonst
 
 ## References
 
-Local source links throughout the plan identify the inspected implementation. Useful existing design records are [Hermes integration](docs/hermes-integration.md), [pattern lifecycle](docs/pattern-editor-lifecycle.md), [historical stream](docs/pattern-editor-stream.md), [pattern operations](docs/pattern-editor-operations.md), and [Laya integration](docs/laya.md). Historical implementation documents may describe earlier behavior; recheck source and deployed revision before acting.
+Local source links throughout the plan identify the inspected implementation. Useful existing design records are [Hermes integration](docs/hermes-integration.md), [pattern lifecycle](docs/pattern-editor-lifecycle.md), [historical stream](docs/pattern-editor-stream.md), [pattern operations](docs/pattern-editor-operations.md). Historical implementation documents may describe earlier behavior; recheck source and deployed revision before acting.
 
 External references used for this plan:
 

@@ -36,7 +36,7 @@ instructions or optimized settings:
   The legacy fixed-stop override does not replace this strategy's swing stop.
 
 The existing funded-account limits, fees, slippage, independent paper loss/trail
-protection, optional target cap, volume/Laya/Builder filters and Kronos controls
+protection, optional target cap, volume/Builder filters and Kronos controls
 continue to apply. Every BUY still needs the existing daily DII bulls-uptrend
 gate. PH remains long-only. These controls can reject a setup or close a trade
 before its structural stop/target. The checkbox does not restart an active run.

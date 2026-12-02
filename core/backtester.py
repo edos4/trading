@@ -74,10 +74,14 @@ _COMPATIBLE_EXIT_ENGINE_HASHES = frozenset({
     "6c9e5cb88fc36896f885a55b18a80617a1cc46ddeb4712dff23bfbcbade04d7e",
     "f7826eea5c0be44afd549d892ddd4ca4d54860ce1dd1ae91935ddaa526d9c83b",
     "87b3f4d03c1825250fe848ba8291ee48eb0ad94f26c4dfac38e44bc06036c4bc",
-    # 2026-10-15: BacktestTrade gained the additive laya_assessment evidence
-    # field (no exit-logic change). Positions saved under the pre-change hash
-    # keep the identical ladder, so they stay manageable.
+    # 2026-10-15: BacktestTrade gained additive entry-evidence fields (no
+    # exit-logic change). Positions saved under the pre-change hash keep the
+    # identical ladder, so they stay manageable.
     "367dfba2afae440b1f4a2dc3783f4c40ff7cc022d456d2b9fcc06fb46c6db104",
+    # Additive evidence fields were retired later (again no exit-logic
+    # change). Positions saved while they were present keep the identical
+    # ladder and stay manageable.
+    "610fbafd8d89a6486dead139e1372c36960fd83b1409dd68ee702fbdd82c9a2b",
 })
 
 # Entry corrections and an opt-in trail basis preserve these audited engines'
@@ -95,6 +99,8 @@ _COMPATIBLE_CAUSAL_EXIT_ENGINE_HASHES = frozenset({
     # their reference-based ladder, including after a ledger reload.
     "83461f8baa2449746a5269e32c197edc024544fdf5bd611f66820450c74d934e",
     "6c9e5cb88fc36896f885a55b18a80617a1cc46ddeb4712dff23bfbcbade04d7e",
+    # Additive evidence fields were retired; exit ladder unchanged.
+    "610fbafd8d89a6486dead139e1372c36960fd83b1409dd68ee702fbdd82c9a2b",
 })
 
 
@@ -199,11 +205,6 @@ class BacktestTrade:
     # One mark per market session while open (paper trading).
     position_marks: list[dict] = field(default_factory=list)
     chart_annotations: list[dict] = field(default_factory=list)
-    # Laya gate verdict authorizing this entry, copied from the signal by
-    # _open_trade ({assessment_id, policy_id, mode, outcome}). Survives
-    # Paper -> export -> Replay so any fill traces back to its assessment.
-    # None when no gate ran.
-    laya_assessment: dict | None = None
     rule_evidence: dict | None = None
     kronos_evidence: dict | None = None
     # Open-position Kronos vote stamped by the scanner before a protective exit.
@@ -1063,8 +1064,6 @@ def _open_trade(
         highest_high_since_entry=candle.high if signal.trailing_stop_mode == "highest_high" else None,
         highest_low_since_entry=candle.close if signal.trailing_stop_mode == "highest_low" else None,
         lowest_high_since_entry=candle.close if signal.trailing_stop_mode == "lowest_high" else None,
-        laya_assessment=(dict(signal.laya_assessment)
-                         if getattr(signal, "laya_assessment", None) else None),
         rule_evidence=(dict(signal.rule_evidence)
                        if getattr(signal, "rule_evidence", None) else None),
         kronos_evidence=(dict(signal.kronos_evidence)

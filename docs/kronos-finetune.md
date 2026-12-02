@@ -264,7 +264,7 @@ dominate setup, and inference eval is minutes, not the budgeted 30–90 min.
 
 ## 8. Environment: why a separate venv
 
-`requirements.txt` is deliberately torch-free and `docs/laya.md` states the rule: the web
+`requirements.txt` is deliberately torch-free and `docs/kronos-finetune.md` states the rule: the web
 service must stay torch-free and a routine deploy must not pull gigabytes. Upstream Kronos
 also **pins `pandas==2.2.2`**, while this repo's `.venv` runs **pandas 3.0.6** — installing
 Kronos deps into the app venv would fight that pin.

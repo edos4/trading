@@ -69,7 +69,7 @@ sizing, transaction costs, slippage, versions, history window, volume gate and
 collect-first selection. Collect-first ranks all session candidates using the
 scanner's shared R:R/confidence/symbol ordering, then applies the volume gate
 to the selected top-N without backfilling rejections. Non-fixed sizing, vision
-confirmation, and Laya combined with collect-first are explicitly unsupported.
+confirmation, and collect-first are explicitly unsupported.
 Entry commissions reduce equity immediately; closed-trade P&L includes both
 legs, so reported fees must not be subtracted from net P&L again.
 

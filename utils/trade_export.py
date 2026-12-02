@@ -66,10 +66,6 @@ def _open_row(row: dict[str, Any]) -> dict[str, Any]:
         "opened": row.get("opened"),
         "sim_opened": row.get("sim_opened"),
         "daily_marks": [_daily_mark(m) for m in (row.get("daily_marks") or [])],
-        # Additive Laya evidence (docs/laya.md P5). Older snapshots omit it;
-        # Replay renders those as "Laya assessment unavailable" and never
-        # reruns today's model when viewing.
-        "laya_assessment": row.get("laya_assessment"),
         "kronos_evidence": row.get("kronos_evidence"),
         "kronos_exit_evidence": row.get("kronos_exit_evidence"),
     }
@@ -123,8 +119,6 @@ def _closed_row(row: dict[str, Any]) -> dict[str, Any]:
         "sim_opened": row.get("sim_opened"),
         "sim_closed": row.get("sim_closed"),
         "daily_marks": [_daily_mark(m) for m in (row.get("daily_marks") or [])],
-        # Additive Laya evidence; legacy exports omit it ("unavailable").
-        "laya_assessment": row.get("laya_assessment"),
         "kronos_evidence": row.get("kronos_evidence"),
         "kronos_exit_evidence": row.get("kronos_exit_evidence"),
     }
@@ -163,7 +157,7 @@ def _scan_stats(raw: Any) -> Optional[dict[str, Any]]:
         kronos_exit_shadow kronos_exits kronos_exit_deferred collect_first_ranked
         collect_first_selected rule_filter_shadow rule_filter_rejected rule_filter_prefiltered
         short_rejected geometry_rejected price_floor_rejected orders_queued
-        laya_shadow laya_filtered kronos_deferred kronos_symbol_history'''.split())
+        kronos_deferred kronos_symbol_history'''.split())
     return deepcopy({k:v for k,v in raw.items() if k in keep})
 
 
@@ -186,7 +180,6 @@ def _book_export(snap: dict[str, Any]) -> dict[str, Any]:
         "execution_context": execution_context,
         "use_stream": snap.get("use_stream"),
         "duration_days": snap.get("duration_days"),
-        "laya": snap.get("laya"),
         "cash": _round(snap.get("cash"), 2),
         "equity": _round(snap.get("equity"), 2),
         "open_count": snap.get("open_count"),
@@ -263,9 +256,6 @@ def snapshot_from_paper_account(
                 "sim_opened": p.sim_entry_date.isoformat() if p.sim_entry_date else None,
                 "timeframe": p.timeframe,
                 "daily_marks": list(p.position_marks or []),
-                "laya_assessment": (
-                    dict(p.laya_assessment)
-                    if getattr(p, "laya_assessment", None) else None),
                 "kronos_evidence": (
                     dict(p.kronos_evidence)
                     if getattr(p, "kronos_evidence", None) else None),
@@ -308,9 +298,6 @@ def snapshot_from_paper_account(
                 "sim_closed": t.sim_exit_date.isoformat() if t.sim_exit_date else None,
                 "timeframe": t.timeframe,
                 "daily_marks": list(t.position_marks or []),
-                "laya_assessment": (
-                    dict(t.laya_assessment)
-                    if getattr(t, "laya_assessment", None) else None),
                 "kronos_evidence": (
                     dict(t.kronos_evidence)
                     if getattr(t, "kronos_evidence", None) else None),
@@ -334,10 +321,6 @@ def snapshot_from_paper_account(
         "execution_context": snap["execution_context"],
         "use_stream": bool((settings or {}).get("use_stream")),
         "duration_days": (settings or {}).get("duration_days"),
-        "laya": {
-            "mode": (settings or {}).get("laya_mode") or "off",
-            "policy_id": (settings or {}).get("laya_policy_id") or "",
-        },
         "account_model": account.account_model,
         "pending_entries": [{"symbol": s.symbol, "pattern": s.pattern,
                              "decision_date": s.signal_bar_timestamp.isoformat()} for s in account.pending_entries],
@@ -422,7 +405,7 @@ def build_paper_trade_export(
             "Each book's `status` is the desk header verbatim and `settings`"
             " carries the same run filters as structured fields (market,"
             " symbols, pace, stream start, volume gate, pattern-only,"
-            " indicators-only, patternsv2, collect-first, Laya, session).",
+            " indicators-only, patternsv2, collect-first, session).",
             "signal_logs holds every detected signal with its accept/fill/reject"
             " outcome and reason, plus status='exited' rows for Kronos closes,"
             " newest first, as shown in the Paper Logs tab.",

@@ -260,7 +260,7 @@ Use stable source IDs as folder identities and validate every lookup. Store revi
 
 Do not reuse the pattern editor's entire registry/database lifecycle merely to obtain its sandbox. Experiment revisions belong in the existing experiment store. Add only the small contracts needed at that boundary.
 
-Preserve the current **Start selected experiment** behavior and archived source evidence. Do not modify `.env`, `data/`, immutable `/pattern_versions/`, deployment units, daily cron scripts, or gitignored `backtest_*.json` artifacts. Keep Laya dependencies isolated and do not add a formatter or linter.
+Preserve the current **Start selected experiment** behavior and archived source evidence. Do not modify `.env`, `data/`, immutable `/pattern_versions/`, deployment units, daily cron scripts, or gitignored `backtest_*.json` artifacts. Do not add a formatter or linter.
 
 ## 9. Build sequence
 

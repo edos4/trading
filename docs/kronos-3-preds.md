@@ -28,7 +28,7 @@ tie-breaker.
 A new optional scanner gate, `kronos_gate_mode = off | shadow | confirm`:
 
 1. A pattern signal reaches `_finish_signal` on a completed daily bar and clears the
-   existing entry gates (volume, rule filter, vision, Laya).
+   existing entry gates (volume, rule filter, vision).
 2. Before the entry is queued — and therefore before the next session's open — `.venv-kronos`
    runs **3 stochastic 1-day forecast draws** for that symbol.
 3. Each simulated close is classified `up`, `down`, or `flat` against an ATR-scaled band.
@@ -170,7 +170,7 @@ reaches it: a subprocess in `.venv-kronos`.
 | `core/scanner.py` | collect pending entries in `_finish_signal`; one `_flush_kronos_confirm()` per scan |
 | `scripts/kronos_confirm_report.py` | shadow-mode measurement |
 
-Order inside `_finish_signal` (after the Laya check, immediately before the paper entry block
+Order inside `_finish_signal` (after the vision check, immediately before the paper entry block
 at `core/scanner.py:1647`):
 
 ```
@@ -195,7 +195,7 @@ flush loads the model once and runs all pending symbols in that process.
 
 Cost controls, in order:
 
-1. **Late placement first.** Only signals that cleared volume, rule, vision, and Laya reach
+1. **Late placement first.** Only signals that cleared volume, rule, and vision reach
    the pending buffer. Rejected signals never pay for a prediction.
 2. **One batched worker call per flush.** The model load dominates the per-call cost
    (seconds on the GPU host, tens of seconds on CPU), not the N predictions or the number of
@@ -295,7 +295,7 @@ while allowing entries through this gate.
 ## 7. Evidence and measurement
 
 The verdict is stamped on the signal as a new `TradeSignal.kronos_evidence` field, next to
-`laya_assessment` and `rule_evidence`:
+`rule_evidence`:
 
 ```json
 {
@@ -315,7 +315,7 @@ The verdict is stamped on the signal as a new `TradeSignal.kronos_evidence` fiel
 
 `core/execution.py::opening_candidate` builds the fill with `replace(signal, price=price)`, so
 the field travels to the paper position and export without extra plumbing; only
-`utils/trade_export.py` needs the same additive lines it already has for `laya_assessment`.
+`utils/trade_export.py` needs the same additive lines it already has for `rule_evidence`.
 
 `_append_signal_log` also copies it into the row (the JSONL log is schemaless), and the
 rejection classifier gets a `kronos` bucket so `rejection_by_gate` stays readable.

@@ -82,7 +82,7 @@ class WebTasksApiTests(unittest.TestCase):
         self.assertIn("Tasks", r.text)
 
     def test_nav_link_present_on_other_pages(self) -> None:
-        r = self.client.get("/laya")
+        r = self.client.get("/indicators")
         self.assertEqual(r.status_code, 200)
         self.assertIn('href="/tasks"', r.text)
 
@@ -105,7 +105,7 @@ class WebTasksApiTests(unittest.TestCase):
             self.assertEqual(r.status_code, 200)
             self.assertIn("setup_tasks_db.py", r.text)
             # Other tabs keep serving.
-            self.assertEqual(self.client.get("/laya").status_code, 200)
+            self.assertEqual(self.client.get("/indicators").status_code, 200)
         finally:
             config.settings.task_database_url = prev
             ts._store = None

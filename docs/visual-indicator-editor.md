@@ -17,12 +17,12 @@ draggable condition blocks, saves it to PostgreSQL, and uses it two ways:
 
 | Concern | Reality | Consequence |
 |---|---|---|
-| Web stack | **FastAPI + Jinja2**, single `create_app()` in `web/app.py`, no routers/blueprints. Feature routes live in `web/<feature>.py` as `register_<feature>_routes(app, templates, ctx)` (`web/tasks.py:83`, `web/laya.py:142`, `web/rules.py`). | Follow the register-module pattern; one nav link in `base.html:13-24`. |
+| Web stack | **FastAPI + Jinja2**, single `create_app()` in `web/app.py`, no routers/blueprints. Feature routes live in `web/<feature>.py` as `register_<feature>_routes(app, templates, ctx)` (`web/tasks.py:83`, `web/rules.py`). | Follow the register-module pattern; one nav link in `base.html:13-24`. |
 | Frontend | Vanilla JS, no build step, no framework. SortableJS **already vendored** (`web/static/vendor/sortable.min.js`, used by the Kanban board, `web/static/tasks.js:472-490`). | Drag/drop needs **no new dependency**. |
 | Indicator math | `analysis/indicator_engine.py` (pandas in/out): sma, wma, rsi, rsi_wilder, macd, stoch, atr, bollinger, obv, vwap. **No EMA, no ADX, no RVOL.** | Add a thin catalog layer; implement EMA/ADX/RVOL there. |
 | Detector contract | `BaseIndicator` (`indicators/_signal.py:20`) + `emit()` (`:82`). `TvStackIndicator` (`data/tv_stacks.py:379-471`) is the existing precedent for a **JSON-configured** detector plugged into the live scanner. | A rule detector can be a `BaseIndicator` subclass injected exactly like a TV stack. |
 | Paper path | `PaperStartRequest.tv_stack_id` → `web/app.py:_start_book` (`:1117`) → `PaperBook.start` (`core/paper_books.py:502`) → `MarketScanner` (`core/scanner.py:163`) → `_discover_patterns` (`:1688`). | Mirror `tv_stack_id` for `rule_id`; no engine surgery. |
-| Signal gates | `_finish_signal` (`core/scanner.py:1381`): volume gate → vision → Laya → queue. | Insert the rule filter right after the volume gate. |
+| Signal gates | `_finish_signal` (`core/scanner.py:1381`): volume gate → vision → Kronos → queue. | Insert the rule filter right after the volume gate. |
 | DB convention | `core/<feature>_db.py` + `migrations/<schema>/NNNN_*.sql` + `scripts/setup_<feature>_db.py` + `core/<feature>_store.py`, psycopg3, no ORM. Tests skip without `<FEATURE>_TEST_DATABASE_URL`. | Copy the quartet verbatim (kronos is the newest example). |
 | Editable entities | JSONB `payload` + `generation` optimistic concurrency (`core/backtest_service.py:113-136`, `migrations/pattern_editor/0001_registry.sql:87-90`). | Rules are JSONB documents with a generation counter. |
 | Backtester | `core/backtester.py` is coupled to **pinned DB pattern versions** (`_load_patterns:959-970` requires `version:` specs). | Do **not** bend the main Backtester. Give rules their own small replay (`core/rule_backtest.py`). |
@@ -284,9 +284,9 @@ class VisualRuleIndicator(BaseIndicator):
   requires a rule dict. Keep it in `analysis/rule_detector.py` and inject it explicitly from
   `_discover_patterns`, exactly like `TvStackIndicator`.
 - Add `rule_evidence: dict | None = None` to `TradeSignal` (`patterns/base_pattern.py:158`,
-  next to `laya_assessment`) so the fill trace keeps the condition values.
+  next to `kronos_evidence`) so the fill trace keeps the condition values.
   **Persistence needs three more edits**, otherwise the evidence is dropped:
-  1. `BacktestTrade` (`core/backtester.py:144`, beside `laya_assessment`) gains
+  1. `BacktestTrade` (`core/backtester.py:144`, beside `rule_evidence`) gains
      `rule_evidence: dict | None = None`.
   2. `_open_trade` (`core/backtester.py:909-910`) copies
      `rule_evidence=dict(signal.rule_evidence) if getattr(signal, "rule_evidence", None) else None`.
@@ -329,7 +329,7 @@ A rule can be attached to one Patternsv2 pattern (or all of them) in two places:
   signals whose `signal.pattern` matches the attachment (`"all"` matches everything).
 
 - Insert into `_finish_signal` **after** the volume gate (`core/scanner.py:1402`) and before
-  vision/Laya, only for `after` placement. Apply it only when the signal's timeframe matches the
+  vision/Kronos, only for `after` placement. Apply it only when the signal's timeframe matches the
   rule's timeframe; a 1d rule must not be evaluated against 1W bars:
 
 ```python

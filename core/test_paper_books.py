@@ -135,57 +135,6 @@ def test_start_twice_returns_already_running():
         assert "already running" in err.lower()
 
 
-def test_start_laya_filter_refused_when_service_not_ready():
-    with _manager() as mgr:
-        with patch("core.laya_paper.laya_readiness",
-                   return_value=(False, "LAYA_ENABLED is false")):
-            err = mgr.start("us", 10, **{**START_KW, "laya_mode": "filter",
-                                         "laya_policy_id": "laya-candidate-v1-default"})
-        assert err is not None
-        assert "not ready" in err.lower()
-        assert not mgr.books["us"].running
-
-
-def test_start_laya_shadow_refused_when_service_not_ready():
-    with _manager() as mgr:
-        with patch("core.laya_paper.laya_readiness",
-                   return_value=(False, "missing-model")):
-            err = mgr.start("ph", 10, **{**START_KW, "laya_mode": "shadow"})
-        assert err is not None
-        assert "not ready" in err.lower()
-        assert not mgr.books["ph"].running
-
-
-def test_start_laya_shadow_freezes_mode_and_policy():
-    with _manager() as mgr:
-        with patch("core.laya_paper.laya_readiness",
-                   return_value=(True, "ready (fake)")):
-            assert mgr.start("us", 10, **{**START_KW, "laya_mode": "shadow",
-                                          "laya_policy_id": ""}) is None
-        _wait_loop(mgr.books["us"])
-        assert mgr.books["us"].laya_mode == "shadow"
-        snap = mgr.snapshot("us")
-        assert snap["laya"]["mode"] == "shadow"
-        assert snap["laya"]["readiness"] == "shadow-ready"
-
-
-def test_start_laya_rejects_unknown_mode():
-    with _manager() as mgr:
-        err = mgr.start("us", 10, **{**START_KW, "laya_mode": "autotrade"})
-        assert err is not None
-        assert "unsupported laya mode" in err.lower()
-        assert not mgr.books["us"].running
-
-
-def test_start_laya_filter_requires_policy():
-    with _manager() as mgr:
-        err = mgr.start("us", 10, **{**START_KW, "laya_mode": "filter",
-                                     "laya_policy_id": ""})
-        assert err is not None
-        assert "policy" in err.lower()
-        assert not mgr.books["us"].running
-
-
 def test_start_duration_days_freezes_and_rejects_bad_value():
     with _manager() as mgr:
         assert mgr.start("us", 10, **{**START_KW, "duration_days": 30}) is None
@@ -837,7 +786,7 @@ def test_run_settings_header_lists_every_paper_filter():
     assert paper_run_status(cfg) == (
         "Running — US (NASDAQ/NYSE), 2000 symbols, scan-paced replay, "
         "stream from 2025-11-03, Volume gate=OFF, DII=SHADOW, Pattern-only=OFF, "
-        "Indicators-only=OFF, Patternsv2=ON, Collect-first=OFF, Laya=OFF, "
+        "Indicators-only=OFF, Patternsv2=ON, Collect-first=OFF, "
         "Kronos=OFF/3, Kronos exits=OFF, "
         f"session={session_label('us')}"
     )
@@ -848,22 +797,19 @@ def test_run_settings_header_lists_every_paper_filter():
     assert (cfg["volume_gate"], cfg["pattern_only"], cfg["patterns_v2"]) == (
         False, False, True)
     assert cfg["collect_first"] is False
-    assert cfg["laya_mode"] == "off"
 
 
 def test_run_settings_indicators_only_wins_over_pattern_flags():
     cfg = paper_run_settings(
         market="ph", n_symbols=500, use_stream=False, interval_seconds=60,
         pattern_only=True, patterns_v2=True, indicators_only=True,
-        collect_first=True, collect_first_top_n=6, laya_mode="shadow",
-        laya_policy_id="pol-1", duration_days=12,
+        collect_first=True, collect_first_top_n=6, duration_days=12,
     )
     status = paper_run_status(cfg)
     assert "Pattern-only=OFF" in status
     assert "Patternsv2=OFF" in status
     assert "Indicators-only=ON" in status
     assert "Collect-first=ON" in status
-    assert "Laya=SHADOW/pol-1" in status
     assert "Duration=12 sessions" in status
     assert "stream from" not in status
     assert cfg["collect_first_top_n"] == 6

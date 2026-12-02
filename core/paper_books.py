@@ -133,8 +133,6 @@ def paper_run_settings(
     rule_filter_id: str = "",
     rule_filter_mode: str = "off",
     rule_filter_position: str = "after",
-    laya_mode: str = "off",
-    laya_policy_id: str = "",
     duration_days: int | None = None,
     kronos_gate_mode: str | None = None,
     kronos_gate_samples: int | None = None,
@@ -196,8 +194,6 @@ def paper_run_settings(
         "rule_filter_id": rule_filter_id or "",
         "rule_filter_mode": rule_filter_mode or "off",
         "rule_filter_position": rule_filter_position or "after",
-        "laya_mode": laya_mode or "off",
-        "laya_policy_id": laya_policy_id or "",
         "kronos_gate_mode": (settings.kronos_gate_mode if kronos_gate_mode is None else kronos_gate_mode).strip().lower(),
         "kronos_exit_mode": settings.kronos_exit_mode if kronos_exit_mode is None else kronos_exit_mode,
         "kronos_gate_samples": (
@@ -216,11 +212,6 @@ def paper_run_status(cfg: dict[str, Any]) -> str:
     )
     rule_filter_on = bool(
         cfg.get("rule_filter_id") and cfg.get("rule_filter_mode") != "off"
-    )
-    laya_mode = cfg.get("laya_mode") or "off"
-    laya_policy = (
-        "/" + str(cfg["laya_policy_id"])
-        if laya_mode != "off" and cfg.get("laya_policy_id") else ""
     )
     duration = (
         ", Duration=" + str(int(cfg["duration_days"])) + " sessions"
@@ -247,7 +238,6 @@ def paper_run_status(cfg: dict[str, Any]) -> str:
         f"{'/' + str(cfg['rule_filter_position']) if rule_filter_on else ''}"
         f", Patternsv2={'ON' if cfg.get('patterns_v2') else 'OFF'}"
         f", Collect-first={'ON' if cfg.get('collect_first') else 'OFF'}"
-        f", Laya={laya_mode.upper()}{laya_policy}"
         f"{kronos_note}"
         f"{duration}"
         f", session={cfg.get('session') or session_label(cfg['market'])}"
@@ -281,11 +271,6 @@ class PaperBook:
         self._stop_requested = threading.Event()
         self._chart_key: tuple[int, float] | None = None
         self._chart_b64: Optional[str] = None
-        # Laya mode/policy frozen per book start (docs/laya.md section 10).
-        # Mode changes require stopping and restarting the book; no mutable
-        # global threshold while it runs.
-        self.laya_mode: str = "off"
-        self.laya_policy_id: str = ""
         self.duration_days: int | None = None
         # Filters the current/last run was started with (export payload).
         self.run_settings: dict[str, Any] = {}
@@ -343,9 +328,6 @@ class PaperBook:
                     "sim_opened": p.sim_entry_date.isoformat() if p.sim_entry_date else None,
                     "timeframe": p.timeframe,
                     "daily_marks": list(p.position_marks or []),
-                    "laya_assessment": (
-                        dict(p.laya_assessment)
-                        if getattr(p, "laya_assessment", None) else None),
                     "kronos_evidence": (
                         dict(p.kronos_evidence)
                         if getattr(p, "kronos_evidence", None) else None),
@@ -388,9 +370,6 @@ class PaperBook:
                     "sim_closed": t.sim_exit_date.isoformat() if t.sim_exit_date else None,
                     "timeframe": t.timeframe,
                     "daily_marks": list(t.position_marks or []),
-                    "laya_assessment": (
-                        dict(t.laya_assessment)
-                        if getattr(t, "laya_assessment", None) else None),
                     "kronos_evidence": (
                         dict(t.kronos_evidence)
                         if getattr(t, "kronos_evidence", None) else None),
@@ -482,15 +461,6 @@ class PaperBook:
             "tz_name": clock["tz_name"],
             "long_only": profile.long_only,
             "stream_blocked_by": stream_blocked_by,
-            "laya": {
-                "mode": getattr(self, "laya_mode", "off"),
-                "policy_id": getattr(self, "laya_policy_id", ""),
-                "readiness": (
-                    "off" if getattr(self, "laya_mode", "off") == "off"
-                    else "shadow-ready" if getattr(self, "laya_mode", "") == "shadow"
-                    else ("filter-ready" if getattr(self, "laya_policy_id", "") else "filter-missing-policy")
-                ),
-            },
             "defaults": {
                 "volume_gate": settings.volume_gate_enabled,
                 "n_symbols": profile.default_n_symbols,
@@ -721,8 +691,6 @@ class PaperBook:
         collect_first_top_n: int = 4,
         stream_start: Optional[str] = None,
         tv_stack_id: str = "",
-        laya_mode: str = "off",
-        laya_policy_id: str = "",
         duration_days: int | None = None,
         rule_id: str = "",
         rule_filter_id: str = "",
@@ -794,22 +762,6 @@ class PaperBook:
         with self.lock:
             if self.running:
                 return f"{self.market.upper()} paper session already running."
-            laya_mode = (laya_mode or "off").strip().lower()
-            if laya_mode not in ("off", "research", "shadow", "filter"):
-                return f"Unsupported Laya mode: {laya_mode}"
-            if laya_mode == "filter" and not (laya_policy_id or "").strip():
-                return "Laya filter mode requires a policy id."
-            if laya_mode in ("shadow", "filter"):
-                # Book creation must pass readiness: starting a filtered book
-                # without a ready worker would abstain (skip) every entry.
-                from core.laya_paper import laya_readiness
-
-                ready, reason = laya_readiness()
-                if not ready:
-                    return (
-                        f"Laya {laya_mode} requested for {self.market.upper()} "
-                        f"but the assessment service is not ready: {reason}"
-                    )
             if duration_days is not None and duration_days < 1:
                 return "Duration must be at least 1 market session."
             self.running = True
@@ -826,8 +778,6 @@ class PaperBook:
             self.rule_filter_id = rule_filter_id
             self.rule_filter_mode = rule_filter_mode
             self.rule_filter_position = rule_filter_position
-            self.laya_mode = laya_mode
-            self.laya_policy_id = (laya_policy_id or "").strip()
             self.kronos_gate_mode = (settings.kronos_gate_mode if kronos_gate_mode is None else kronos_gate_mode).strip().lower()
             self.kronos_gate_samples = kronos_gate_samples
             self.duration_days = duration_days
@@ -837,7 +787,7 @@ class PaperBook:
             args=(
                 n_symbols, extra_symbols, use_stream, volume_gate, pattern_only,
                 indicators_only, patterns_v2, collect_first, collect_first_top_n,
-                stream_start, tv_stack_id, laya_mode, laya_policy_id,
+                stream_start, tv_stack_id,
                 duration_days, rule_id, rule_filter_id, rule_filter_mode,
                 rule_filter_position, kronos_gate_mode, kronos_gate_samples, dii_gate_mode,
                 rsi_divergence,
@@ -1084,8 +1034,6 @@ class PaperBook:
         collect_first_top_n: int,
         stream_start: Optional[str],
         tv_stack_id: str = "",
-        laya_mode: str = "off",
-        laya_policy_id: str = "",
         duration_days: int | None = None,
         rule_id: str = "",
         rule_filter_id: str = "",
@@ -1145,18 +1093,6 @@ class PaperBook:
 
         loop = asyncio.new_event_loop()
         asyncio.set_event_loop(loop)
-        laya_assess = None
-        if (laya_mode or "off") in ("shadow", "filter"):
-            try:
-                from core.laya_paper import make_assessor
-
-                laya_assess = make_assessor(
-                    market=profile.id, policy_id=laya_policy_id,
-                    mode=laya_mode, book_id=f"paper-{profile.id}",
-                )
-            except Exception:
-                log.exception(f"PaperBook | {profile.id} Laya assessor failed to build")
-                laya_assess = None
         with self.lock:
             self.loop = loop
             self.account = PaperAccount.load(market=profile.id)
@@ -1179,9 +1115,6 @@ class PaperBook:
                 collect_first_top_n=collect_first_top_n,
                 market=profile.id,
                 tv_stack_id=tv_stack_id,
-                laya_mode=(laya_mode or "off"),
-                laya_policy_id=(laya_policy_id or ""),
-                laya_assess=laya_assess,
                 duration_days=duration_days,
                 rule_id=rule_id,
                 rule_filter_id=rule_filter_id,
@@ -1218,8 +1151,6 @@ class PaperBook:
                 rule_filter_id=rule_filter_id,
                 rule_filter_mode=rule_filter_mode,
                 rule_filter_position=rule_filter_position,
-                laya_mode=laya_mode,
-                laya_policy_id=laya_policy_id,
                 duration_days=duration_days,
                 kronos_gate_mode=kronos_gate_mode,
                 kronos_gate_samples=kronos_gate_samples,
@@ -1346,8 +1277,6 @@ class PaperBookManager:
         collect_first_top_n: int = 4,
         stream_start: Optional[str] = None,
         tv_stack_id: str = "",
-        laya_mode: str = "off",
-        laya_policy_id: str = "",
         duration_days: int | None = None,
         rule_id: str = "",
         rule_filter_id: str = "",
@@ -1392,8 +1321,6 @@ class PaperBookManager:
                 collect_first_top_n=collect_first_top_n,
                 stream_start=stream_start,
                 tv_stack_id=tv_stack_id,
-                laya_mode=laya_mode,
-                laya_policy_id=laya_policy_id,
                 duration_days=duration_days,
                 rule_id=rule_id,
                 rule_filter_id=rule_filter_id,
@@ -1425,8 +1352,6 @@ class PaperBookManager:
                 collect_first_top_n=int(payload.get("collect_first_top_n") or 4),
                 stream_start=payload.get("stream_start"),
                 tv_stack_id=payload.get("tv_stack_id") or "",
-                laya_mode=str(payload.get("laya_mode") or "off"),
-                laya_policy_id=str(payload.get("laya_policy_id") or ""),
                 duration_days=payload.get("duration_days"),
                 rule_id=str(payload.get("rule_id") or ""),
                 rule_filter_id=str(payload.get("rule_filter_id") or ""),

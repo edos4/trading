@@ -68,13 +68,13 @@ capabilities.
   `create_app`.
 - **App + nav.** `web/app.py::create_app()` defines `ctx()` / `render()` helpers and all
   page routes. The nav lives in `web/templates/base.html` (`active == ...` classes), and
-  `ctx()` injects shared flags (e.g. `hermes_enabled`). The optional Laya tab is the
+  `ctx()` injects shared flags (e.g. `hermes_enabled`). The optional Tasks tab is the
   template to copy for a self-contained route module:
-  `from web.laya import register_laya_routes; _register_laya(app, templates, ctx)`
-  (`web/app.py:1262`, `web/laya.py:142`).
+  `from web.tasks import register_task_routes; _register_tasks(app, templates, ctx)`
+  (`web/app.py:1549`, `web/tasks.py:83`).
 - **Static assets.** `web/static/app.css` (dark theme CSS variables at the top),
   `web/static/app.js` (shared helpers). Per-tab scripts live in `web/static/*.js`
-  (e.g. `system.js`, `laya.js`, `docs.js`) and are loaded via a `{% block scripts %}`
+  (e.g. `system.js`, `tasks.js`, `docs.js`) and are loaded via a `{% block scripts %}`
   tag with a `?v=` cache-buster.
 - **Login / identity.** `web/auth.py` accepts a set of **named users**:
   `verify_credentials` compares against the primary pair (`config.py:205`
@@ -99,7 +99,7 @@ capabilities.
   `pattern_editor_database_url` (empty ⇒ reuse `data/db.py::build_dsn()`) and
   `pattern_editor_schema` are the model. `.env.example` documents each.
 - **Page/API test precedent.** `web/test_docs_api.py`, `web/test_system_api.py`,
-  `web/test_laya_api.py` use `fastapi.testclient.TestClient` + `unittest`, hitting the
+  `web/test_tasks_api.py` use `fastapi.testclient.TestClient` + `unittest`, hitting the
   page for the nav link and the `/api/*` routes for behavior (these need no PostgreSQL).
   `conftest.py::editor_store_factory` is the model for a PostgreSQL-backed fixture: read
   an explicit `*_TEST_DATABASE_URL` (skip when unset), `migrate()` a disposable
@@ -314,8 +314,8 @@ and comments, and a top-level comment cascades its replies. `author` is stored o
   concurrent readers/writers. No optimistic-concurrency tokens in v1.
 - Server-side validation: non-empty, trimmed `title` (max ~200 chars), `description`
   (max ~20k chars), `text` (max ~500 chars), comment `body` (max ~20k chars). Reject
-  unknown ids with 404, bad bodies with 422/400, mirroring the Laya error shape
-  (`web/laya.py::_err`, `{error_code, detail}`). A reply whose parent is itself a reply,
+  unknown ids with 404, bad bodies with 422/400, using the `{error_code, detail}`
+  error shape. A reply whose parent is itself a reply,
   or belongs to another card, is rejected (422/409) — also enforced by the trigger.
 - `author` is **always** taken from the authenticated session (`require_login`), never
   from the request body; it is written at insert and never updated.
@@ -352,7 +352,7 @@ and safe to run on every deploy.
 
 All routes require login (`Depends(require_login)`) and are registered by a new
 `web/tasks.py::register_task_routes(app, templates, ctx)` called from `create_app`
-next to `_register_laya`. JSON errors use `{error_code, detail}`.
+next to `_register_rules`. JSON errors use `{error_code, detail}`.
 
 | Method | Path | Purpose |
 | --- | --- | --- |
@@ -386,7 +386,7 @@ Notes
 - `author` on a card or comment is set from the session (`Depends(require_login)`), never
   from the request body; `PATCH /api/tasks/cards/{card_id}` does not change a card’s
   `author`.
-- Keep the route module self-contained (like `web/laya.py`) so a board problem cannot
+- Keep the route module self-contained (like `web/rules.py`) so a board problem cannot
   regress other tabs.
 
 ---
@@ -406,7 +406,7 @@ Notes
 - Loads `/api/tasks/board`, renders columns and cards, and owns all mutations.
 - Small `api(path, method, body)` helper that surfaces `{error_code, detail}` to the
   status line and reverts optimistic moves on failure.
-- Rendering is plain DOM (matching `system.js`/`laya.js` style), no framework.
+- Rendering is plain DOM (matching `system.js`/`rules.js` style), no framework.
 - Detail modal handles title/description editing, checklist, timestamps, move-to-list,
   the “Created by <author>” line, and the **Comments** section: comment-count chip on the
   card face; comments listed newest-first with one level of indented replies; **Edit** /
@@ -447,7 +447,7 @@ scrollable and columns a fixed width.
 ## 7. Navigation and app wiring
 
 1. `web/app.py`: `from web.tasks import register_task_routes`; inside `create_app`,
-   after `_register_laya(...)`, call `register_task_routes(app, templates, ctx)` — only
+   after `_register_rules(...)`, call `register_task_routes(app, templates, ctx)` — only
    when `settings.tasks_enabled`.
 2. `web/templates/base.html`: add
    `<a href="/tasks" class="{% if active == 'tasks' %}active{% endif %}">Tasks</a>`

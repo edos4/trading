@@ -171,20 +171,6 @@ class ExecutionSettings(Contract):
     parameters: tuple[Parameter, ...] = ()
 
 
-class LayaExperimentSettings(Contract):
-    """Frozen Laya experiment selection (docs/laya.md P4).
-
-    Deliberate additive extension: old payloads without this block validate
-    with mode off. Off by default; filter needs an explicit policy + readiness.
-    """
-
-    mode: Literal["off", "shadow", "filter"] = "off"
-    policy_id: Identifier | None = None
-    task_id: Identifier = "candidate-review-v1"
-    model_id: str = "pinned"
-    calibration_id: str = "uncalibrated"
-
-
 class EvaluationProtocol(Contract):
     """Operator-declared holdout boundaries; never proof that data was unseen."""
     purpose: Literal["research", "holdout", "final-holdout"] = "research"
@@ -202,7 +188,6 @@ class BacktestSettings(Contract):
     universe: Identifier | None = None
     window: ReplayWindow | None = None
     execution: ExecutionSettings
-    laya: LayaExperimentSettings | None = None
     evaluation: EvaluationProtocol | None = None
 
     @model_validator(mode="after")
@@ -231,11 +216,6 @@ class BacktestSettings(Contract):
                     raise ValueError("Development folds must not enter the reserved final holdout")
                 if protocol.purpose == "final-holdout" and self.window.start_date < protocol.final_holdout_start:
                     raise ValueError("Final holdout starts before its reserved boundary")
-        laya = self.laya
-        if laya is not None and laya.mode != "off" and self.mode != "historical-stream":
-            raise ValueError("Laya experiments require historical-stream mode")
-        if laya is not None and laya.mode == "filter" and not laya.policy_id:
-            raise ValueError("Laya filter mode requires a policy_id")
         return self
 
 

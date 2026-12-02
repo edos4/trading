@@ -82,7 +82,7 @@ button { cursor: pointer; }
 .toolbar .spacer { flex: 1; }
 .check { display: inline-flex; align-items: center; gap: 0.35rem; min-width: 0; max-width: 100%; }
 .check input { width: auto; }
-/* Long size= inputs (e.g. Laya policy id) must shrink inside the flag row
+/* Long size= inputs (e.g. policy ids) must shrink inside the flag row
  * instead of stretching the page — that overflow also widened the fixed
  * chart modal past the phone viewport. */
 .check > input, .check > select { min-width: 0; flex-shrink: 1; }

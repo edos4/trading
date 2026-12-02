@@ -1,6 +1,6 @@
 """Tasks (Kanban) board routes.
 
-Self-contained route module registered by ``web/app.py`` next to the Laya
+Self-contained route module registered by ``web/app.py`` next to the Builder
 routes. Every route requires login. The board is PostgreSQL-backed; when the
 database is unavailable or unmigrated the page renders a readable error naming
 ``scripts/setup_tasks_db.py`` and every other tab keeps serving.
