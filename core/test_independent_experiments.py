@@ -421,6 +421,100 @@ def test_056_divergence_records_optional_momentum_confirmation():
     _assert_optional_momentum_confirmation(fixture_inputs("056"), run)
 
 
+def test_056_video_readings_and_exact_z_exits():
+    from dataclasses import replace
+
+    from core.independent_experiments import exp_056_rolling_z as exp
+    from core.independent_experiments.output import result
+    from core.independent_experiments.z_math import rolling_scores
+
+    inputs = fixture_inputs("056")
+    inputs = inputs.model_copy(update={"execution": inputs.execution.model_copy(update={"short_policy": "assume-borrow"})})
+    settings = exp.PRESETS["baseline"]
+    points = rolling_scores(inputs.stream("4h").bars[:50], settings, lambda: False)
+    hours = []
+    # Feed displayed oscillator readings to the decision layer. The source OHLC tape is unavailable.
+    scores = [2.04, 2.07, 2.08, 2.12, 2.06, 2.0, 0.0, -2.53, -2.23, -2.14, -2.5, -2.0, 1.35, 2.0, 2.25]
+    bars = inputs.stream("4h").bars[50:50 + len(scores)]
+    hourly = {bar.closed_at: bar for bar in inputs.stream("1h").bars}
+    for index, (bar, z) in enumerate(zip(bars, scores, strict=True)):
+        prev = points[-1]
+        momentum = z - prev.z
+        point = replace(prev, bar=bar, z=z, momentum=momentum, acceleration=momentum - prev.momentum)
+        points.append(point)
+        if index >= len(bars) - 3:
+            hours.append(replace(point, bar=hourly[bar.closed_at], z=2.43))
+
+    for index, momentum, change in ((4, -.06, -.10), (9, .09, -.21)):
+        point = points[50 + index]
+        assert (point.momentum, point.acceleration) == pytest.approx((momentum, change))
+    output = result(inputs, exp.SOURCE, exp.REQUIREMENTS, (), ())
+    exp._trade_rules(inputs, output, points, hours, settings, lambda: False)
+    entries = [(s["variant"], s["time"]) for s in output["signals"] if s["status"] == "entry-queued"]
+    assert ("z-trend", bars[-1].opened_at) in entries
+    # The bar before the highlighted long already qualified. No repeat entry on the pictured bar.
+    assert {(name, t) for name, t in entries if "reversion" in name} == {
+        ("z-reversion-long", bars[8].opened_at), ("z-reversion-short", bars[4].opened_at)}
+    trades = {trade["variant"]: trade for trade in output["trades"]}
+    for name, index, trigger, level in (("z-reversion-short", 6, "zero-objective", 0),
+                                         ("z-reversion-long", 10, "adverse-boundary", -2.5)):
+        trade = trades[name]
+        assert trade["exit_trigger"]["z_exit"] == trigger
+        assert trade["exit_trigger"]["z"] == trade["exit_trigger"]["trigger_z"] == level
+        assert trade["exit_trigger"]["first_known_at"] == bars[index].available_at
+        assert trade["exit_time"] == bars[index + 1].opened_at
+    aligned, = [row for row in output["logs"] if row["status"] == "aligned-extremes"]
+    assert aligned["evidence"]["z_4h"] == 2.25 and aligned["evidence"]["z_1h"] == 2.43
+
+
+def test_056_alignment_chart_contains_the_completed_four_hour_reference_before_sample():
+    from core.independent_experiments.exp_056_rolling_z import run
+
+    inputs = fixture_inputs("056")
+    prior, first = inputs.stream("4h").bars[50:52]
+    inputs = inputs.model_copy(update={"start_date": first.session_date})
+    output = run(inputs, cancelled=lambda: False)
+    observation = next(row for row in output["logs"] if row["status"] == "aligned-extremes")
+    evidence = observation["evidence"]
+    assert prior.available_at <= observation["first_known_at"] < first.available_at
+    assert evidence["4h_time"] == prior.opened_at and evidence["4h_first_known_at"] == prior.available_at
+    chart = output["custom_chart"]
+    assert prior.opened_at in {bar["time"] for bar in chart["candles"]["4h"]}
+    table = chart["panels"][0]["oscillator"]["table"]["rows"]
+    reference, = [row for row in table if row["time"] == prior.opened_at]
+    assert reference["readings"]["z"] == evidence["z_4h"] > evidence["extreme_z"]
+    assert all(signal["date"] >= str(first.session_date) for signal in output["signals"])
+
+
+@pytest.mark.parametrize("borrow_rate", [0.0, 0.12])
+def test_056_batch_charges_requested_short_borrow(borrow_rate):
+    from core.experiments.catalog import catalog
+    from core.experiments.contracts import BatchRequest
+    from core.independent_experiments.invocation import invoke
+
+    inputs = fixture_inputs("056")
+    source = next(s for s in catalog() if s["number"] == 56)
+    request = BatchRequest(start_date=inputs.start_date, end_date=inputs.end_date, short_policy="assume-borrow",
+                           borrow_rate=borrow_rate, idempotency_key="056-borrow")
+    output = invoke(source, inputs.symbol, inputs.streams, request, cancelled=lambda: False)
+    assert output["evidence"]["execution"]["borrow_rate"] == borrow_rate
+    short, = [trade for trade in output["trades"] if trade["variant"] == "z-reversion-short"]
+    days = (date.fromisoformat(short["exit_date"]) - date.fromisoformat(short["entry_date"])).days
+    assert days > 0
+    assert short["borrow_fee"] == pytest.approx(short["qty"] * short["entry_price"] * days * borrow_rate / 365)
+
+
+def test_056_reports_why_all_qualifying_entries_were_ineligible():
+    from core.independent_experiments.exp_056_rolling_z import run
+
+    inputs = fixture_inputs("056")
+    for signal in run(inputs, cancelled=lambda: False)["signals"]:
+        inputs = _change_bar(inputs, "4h", signal["time"], volume=0)
+    output = run(inputs, cancelled=lambda: False)
+    assert {s["action"] for s in output["signals"]} == {"BUY", "SELL"}
+    assert output["coverage"]["reason"] == "All qualifying entries were ineligible. No reported signal-bar trades."
+
+
 def test_145_divergence_records_optional_momentum_confirmation():
     from core.independent_experiments.exp_145_z_trend import run
 
@@ -698,15 +792,19 @@ def test_048_limit_and_rejection_fill_separately():
     inputs = fixture_inputs("048")
     first_return, midpoint_bar = inputs.stream("15m").bars[12:14]
     formation = inputs.stream("1h").bars[2]
+    # Keep the zone untouched until the midpoint bar confirms both alternatives.
+    inputs = _change_bar(inputs, "15m", first_return.opened_at, low=104.5)
     result = run(inputs, cancelled=lambda: False)
     limit, = [row for row in result["trades"] if row["variant"] == "fvg-1h-midpoint-limit"]
     assert limit["entry_price"] == limit["entry_reference_price"] == 102
     assert limit["signal_time"] == formation.available_at
     assert limit["entry_bar_time"] == midpoint_bar.opened_at and limit["entry_time"] == midpoint_bar.closed_at
+    rejection, = [row for row in result["trades"] if row["variant"] == "fvg-1h"]
+    assert rejection["signal_time"] == midpoint_bar.available_at
+    assert rejection["entry_reference_price"] == inputs.stream("15m").bars[14].open
 
     # A wick crosses the midpoint and the target, but the close does not confirm a reversal.
-    no_rejection = _change_bar(inputs, "15m", first_return.opened_at, low=104.5)
-    no_rejection = _change_bar(no_rejection, "15m", midpoint_bar.opened_at, low=101, close=101, high=111)
+    no_rejection = _change_bar(inputs, "15m", midpoint_bar.opened_at, low=101, close=101, high=111)
     edited = run(no_rejection, cancelled=lambda: False)
     assert not any(row["variant"] == "fvg-1h" and row["action"] == "BUY" for row in edited["signals"])
     limit, = edited["trades"]
@@ -721,6 +819,83 @@ def test_048_limit_and_rejection_fill_separately():
     short, = run(borrowed, cancelled=lambda: False)["positions"]
     assert short["variant"] == "fvg-1h-midpoint-limit" and short["action"] == "SELL"
     assert short["entry_price"] == short["evidence"]["midpoint"]
+
+
+@pytest.mark.parametrize("bearish", [False, True])
+@pytest.mark.parametrize("delayed", [False, True])
+def test_048_target_uses_only_the_leg_before_the_first_return(bearish, delayed):
+    from core.independent_experiments.exp_048_fvg_retest import run
+
+    inputs = fixture_inputs("048")
+    hourly = inputs.stream("1h").bars[:3]
+    quarters = list(inputs.stream("15m").bars[:17])
+    hourly = (hourly[0], hourly[1].model_copy(update={"high": 150.}), hourly[2])
+    quarters[6] = quarters[6].model_copy(update={"high": 150.})
+    # The leg peaks at 120. The first shallow touch and the subsequent midpoint
+    # rejection have higher wicks whose intrabar timing is unknown.
+    for i, (o, h, l, c) in enumerate([
+        (109, 116, 107, 114), (114, 120, 109, 112), (112, 126, 103, 103.5),
+        (103.5, 144, 101, 103), (103, 122, 101, 118),
+    ], 12):
+        quarters[i] = quarters[i].model_copy(update={"open": o, "high": h, "low": l, "close": c})
+    if delayed:
+        quarters[13] = quarters[13].model_copy(update={"available_at": quarters[14].opened_at + 1})
+    if bearish:
+        def mirror(bar):
+            return bar.model_copy(update={"open": 250 - bar.open, "high": 250 - bar.low,
+                                          "low": 250 - bar.high, "close": 250 - bar.close})
+        hourly = tuple(map(mirror, hourly))
+        quarters = list(map(mirror, quarters))
+    tape = inputs.model_copy(update={
+        "streams": (FrozenStream(interval="1h", bars=hourly), FrozenStream(interval="15m", bars=quarters)),
+        "execution": inputs.execution.model_copy(update={"short_policy": "assume-borrow", "participation": 0.1}),
+    })
+    output = run(tape, cancelled=lambda: False)
+    anchor = quarters[12 if delayed else 13]
+    assert {t["variant"] for t in output["trades"]} == {"fvg-1h", "fvg-1h-midpoint-limit"}
+    for trade in output["trades"]:
+        assert trade["exit_reason"] == "setup-target"
+        assert trade["take_profit"] == (anchor.low if bearish else anchor.high)
+        assert trade["evidence"]["target_bar"] == anchor.opened_at
+        assert trade["evidence"]["target_known_at"] == anchor.available_at <= quarters[14].opened_at
+
+
+@pytest.mark.parametrize("departure", ["close", "open", "missing bar"])
+def test_048_only_the_first_visit_can_trigger_entries(departure):
+    from core.independent_experiments.exp_048_fvg_retest import run
+
+    inputs = fixture_inputs("048")
+    hourly = inputs.stream("1h").model_copy(update={"bars": inputs.stream("1h").bars[:3]})
+    bars = list(inputs.stream("15m").bars[:15])
+    # On a shallow first touch, a close above the objective cannot confirm an entry.
+    bars[12] = bars[12].model_copy(update={"low": 103., "close": 111. if departure == "close" else 103.5})
+    bars[13] = bars[13].model_copy(update={"open": 106. if departure == "open" else 103.5})
+    if departure == "missing bar":
+        del bars[12]
+    output = run(inputs.model_copy(update={"streams": (hourly, FrozenStream(interval="15m", bars=bars))}),
+                 cancelled=lambda: False)
+    assert not output["signals"] and not output["trades"] and not output["positions"]
+    assert any(row["status"] == "midpoint-touch" for row in output["logs"])
+    assert any(row["status"] == "entry-coverage-gap" for row in output["logs"]) == (departure == "missing bar")
+
+
+@pytest.mark.parametrize("already_touched", [False, True])
+def test_048_delayed_formation_requires_an_untouched_gap(already_touched):
+    from core.independent_experiments.exp_048_fvg_retest import run
+
+    inputs = fixture_inputs("048")
+    first, second, third = inputs.stream("1h").bars[:3]
+    third = third.model_copy(update={"available_at": third.closed_at + 1})
+    hourly = FrozenStream(interval="1h", bars=(first, second, third))
+    prior = inputs.stream("15m").bars[12]
+    if not already_touched:
+        inputs = _change_bar(inputs, "15m", prior.opened_at, low=105.)
+    output = run(inputs.model_copy(update={"streams": (hourly, inputs.stream("15m"))}), cancelled=lambda: False)
+    if already_touched:
+        assert not output["signals"]
+    else:
+        assert len(output["trades"]) == 2
+        assert all(t["take_profit"] == prior.high and t["entry_time"] > third.available_at for t in output["trades"])
 
 
 def test_048_4h_formation_cannot_use_a_15m_bar_before_it_is_known():
@@ -1336,6 +1511,22 @@ def test_110_three_bar_observation_does_not_open_a_video_trade():
     signals = run(inputs, cancelled=lambda: False)["signals"]
     signal, = [row for row in signals if row["time"] == opening + 1800]
     assert signal["variant"] == "pine-reversal" and signal["evidence"]["patterns"] == ["three-bar-bull"]
+
+
+@pytest.mark.parametrize("open_, close", [(104, 105), (105, 107)], ids=["engulfing", "three-bar"])
+def test_110_multi_bar_reversals_require_adjacent_candles(open_, close):
+    from core.independent_experiments.exp_110_prior_day_box import run
+
+    inputs, opening = qualified_box_inputs()
+    missing = opening + 1800
+    signal_time = opening + 2700
+    inputs = _change_bar(inputs, "15m", signal_time, open=open_, high=108, low=104, close=close, volume=400)
+    stream = inputs.stream("15m")
+    partial = stream.model_copy(update={"bars": tuple(bar for bar in stream.bars if bar.opened_at != missing),
+                                        "missing_bars": stream.missing_bars + 1})
+    inputs = inputs.model_copy(update={"streams": (partial, inputs.stream("1d"))})
+    output = run(inputs, cancelled=lambda: False)
+    assert not any(row["time"] == signal_time for row in output["signals"])
 
 
 def test_110_video_signal_before_midpoint_confirmation_starts_cooldown():

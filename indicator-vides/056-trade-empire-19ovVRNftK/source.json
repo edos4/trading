@@ -19,6 +19,6 @@
   "video_id": "2000144504005606",
   "duration": 369.08,
   "resolved_url": "https://m.facebook.com/watch/?v=2000144504005606&_rdr",
-  "reviewed_at": "2026-12-01T14:31:44+08:00",
-  "review_method": "fresh chronological frames decoded from the local MP4, full video/audio decode, the page caption, the complete saved transcript, the supplied Pine file and this folder’s independent Python implementation"
+  "reviewed_at": "2026-12-02T14:49:49+08:00",
+  "review_method": "full local video/audio decode, a fresh transcription of the audio, timestamped frames from the MP4, the archived transcript, the supplied Pine indicator and the custom Python replay"
 }

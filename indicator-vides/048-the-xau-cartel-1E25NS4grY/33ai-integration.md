@@ -1,6 +1,6 @@
 # Integration plan: Fair-value gaps: three-bar geometry, midpoint entries, and invalidation ambiguities
 
-Source: [writeup.md](writeup.md). Source snapshot SHA-256: `be23d7d9abddee0705cb595e3255ed981cacc54c6f06b01bc6126c0a1e55c92f`.
+Source: [writeup.md](writeup.md). Source snapshot SHA-256: `d61cfccc5178944227492fc7dcd88f9e945d4655570f24bb4b0300967813e9d0`.
 
 ## Experiment overview
 
@@ -14,7 +14,11 @@ In the bearish example the third high lies below the first low and the return is
 
 ## Custom implementation
 
-The 048 module forms zones independently on completed 4h and 1h bars. It requires strict outer-wick separation and a middle candle moving in the gap direction whose range spans the zone. It runs a midpoint-limit book and a 15m rejection book for each formation interval. A later rejection bar must overlap the zone and close back beyond the midpoint if reached, or beyond the near edge after a shallow touch. The replay places the stop 0.1% beyond candle 1’s extreme and freezes its target at the extreme of up to 20 formation bars ending at candle 3. This target can differ from the post-displacement high illustrated in the video. The replay caps holding at 20 sessions and records inverse zones as chart context. Its trade counts include geometric setups without the video’s discretionary sweep, structure, freshness or trend screening. [Python implementation](../../core/independent_experiments/exp_048_fvg_retest.py)
+The replay checks completed 1h and 4h triples independently. The outer wicks must be strictly separated and the middle candle must move in the gap direction and span the zone. Each timeframe has two books. One rests a limit at the midpoint. The other requires a completed 15m bar that touches the zone and closes back past the midpoint if reached, or past the near edge on a shallow touch. A confirmed rejection queues entry for the next eligible open.
+
+Both books use the first visit. It can span several 15m candles while price stays in the zone. Once a candle closes back outside the near edge or a subsequent candle opens back outside it, the replay retires any unused entry. Missing 15m coverage between formation and entry prevents verification of freshness. Later touches and close-through inversions still appear on the chart.
+
+On the first return the replay freezes the long target at the highest high of candle 3 and the subsequent 15m bars available by the return bar’s open. A higher wick on the return bar cannot move the target. The short research case mirrors this rule using lows and requires assumed borrow. The replay uses the detailed candle-1 stop with a 0.1% buffer and a 20-session holding limit. Displacement strength, sweep, structure break and trend remain discretionary, so the results cover a broader set of gaps than the video’s selected examples. [Python implementation](../../core/independent_experiments/exp_048_fvg_retest.py)
 
 ## Data handling
 
@@ -26,4 +30,4 @@ Check strict separation (touching outer wicks produce no gap), timing after cand
 
 ## Gaps and assumptions
 
-The video’s selective setup requires discretionary context. The replay models gap geometry. Below candle 1 and beyond the gap give different stops. A formation-time target also need not equal the swing high established by the time of the retest.
+The video’s selective setup requires discretionary context. The replay models gap geometry. Below candle 1 and beyond the gap give different stops. The target uses the post-displacement leg through the last 15m bar available before the first return. The return candle cannot establish the target and fill the order from the same wick.

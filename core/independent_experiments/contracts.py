@@ -91,6 +91,7 @@ class Execution(FrozenModel):
     slippage_pct: float = Field(0.0005, ge=0, lt=0.1)
     end_policy: Literal["keep-open", "force-close"] = "keep-open"
     short_policy: Literal["exclude", "assume-borrow"] = "exclude"
+    borrow_rate: float = Field(0.03, ge=0, le=5)
     participation: float = Field(0.01, gt=0, le=1)
 
 
