@@ -12,7 +12,7 @@ from typing import Callable
 from core.experiments.history import shift_session
 from core.experiments.replay import Cancelled
 from core.independent_experiments.cli import main
-from core.independent_experiments.contracts import Bar, ExperimentOutput, Interval, RunInputs
+from core.independent_experiments.contracts import Bar, ExperimentOutput, Interval, Market, RunInputs
 from core.independent_experiments.execution import EXECUTION_ASSUMPTION, replay_intraday, trade_panel
 from core.independent_experiments.history import cash_bounds
 from core.independent_experiments.output import (
@@ -22,7 +22,7 @@ from core.independent_experiments.output import (
 SOURCE_ID = "110-luxalgo-1GkW5e6otC"
 REQUIREMENTS: tuple[Interval, ...] = ("15m", "1d")
 SOURCE = {
-    "id": SOURCE_ID, "version": "110-pine-v4-video-replay-6", "code_sha256": file_digest(__file__),
+    "id": SOURCE_ID, "version": "110-pine-v4-video-replay-7", "code_sha256": file_digest(__file__),
     "video_sha256": "9f6faeeb9a8816c0c6cf3b02588ce2877a10c976d917f5dc2b4a5d84d567fb9c",
     "writeup_sha256": "c70287ac838deacb8c1e7a04c2bb06a73eee57f479ea5faf46337586d9c1dabd",
     "pine_sha256": file_digest(str(Path(__file__).with_name("exp_110_daily_range_reversal.pine"))),
@@ -68,6 +68,7 @@ EVIDENCE = (
 )
 ASSUMPTIONS = (
     "Use 15-minute cash-session bars. The active daily candle develops from available bars.",
+    "Multi-bar patterns require consecutive cash-session candles, including across scheduled session breaks.",
     "Pine v4 observations use the supplied expressions, including the signed lower wick and volume above SMA20.",
     "Trade entries use body engulfing and positive wick lengths with strict volume above 2× SMA20 and a three-bar cooldown. "
     "Each qualifying indicator signal starts the cooldown. After an inside open and an earlier confirmed midpoint touch, "
@@ -77,6 +78,17 @@ ASSUMPTIONS = (
     "and target active across sessions, subject to the selected end-of-backtest policy. Simultaneous opposing signals are ambiguous.",
     EXECUTION_ASSUMPTION,
 )
+
+
+def _adjacent(market: Market, left: Bar, right: Bar) -> bool:
+    if left.session_date == right.session_date:
+        return left.closed_at == right.opened_at
+    if shift_session(market, right.session_date, -1) != left.session_date:
+        return False
+    left_session = cash_bounds(market, left.session_date)
+    right_session = cash_bounds(market, right.session_date)
+    return bool(left_session and right_session and left.closed_at == left_session[1]
+                and right.opened_at == right_session[0])
 
 
 def _wick_patterns(bar: Bar, ratio: float, *, signed_lower: bool = False) -> tuple[list[str], list[str]]:
@@ -156,9 +168,10 @@ def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput
         quarter = (high - low) * .25
         at_lower_edge, at_upper_edge = bar.low <= low + quarter, bar.high >= high - quarter
         average = sum(volumes) / 20 if len(volumes) == 20 else None
+        neighbor = previous if previous is not None and _adjacent(inputs.market, previous, bar) else None
         video_signals = []
         if average is not None and bar.volume > 2 * average and i - last_video_signal >= 3:
-            video_bull, video_bear = _video_patterns(bar, previous)
+            video_bull, video_bear = _video_patterns(bar, neighbor)
             if video_bull and at_lower_edge:
                 video_signals.append((1, video_bull))
             if video_bear and at_upper_edge:
@@ -184,7 +197,10 @@ def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput
         ready = True
         if bar.volume <= average:
             continue
-        bull, bear = _patterns(bar, previous, bars[i - 2] if i >= 2 else None)
+        earlier = bars[i - 2] if i >= 2 else None
+        if earlier is not None and (neighbor is None or not _adjacent(inputs.market, earlier, neighbor)):
+            earlier = None
+        bull, bear = _patterns(bar, neighbor, earlier)
         reading = {"prior_low": low, "prior_high": high, "volume": bar.volume, "volume_sma20": average}
         for patterns, qualifies, action, label, color, shape, position, price in (
             (bull, at_lower_edge, "BUY", "Bullish Reversal", BULL, "triangleUp", "belowBar", bar.low),

@@ -17,9 +17,9 @@ from core.independent_experiments.output import candles, chart_spec, evidence_ro
 SOURCE_ID = "048-the-xau-cartel-1E25NS4grY"
 REQUIREMENTS: tuple[Interval, ...] = ("4h", "1h", "15m")
 SOURCE = {
-    "id": SOURCE_ID, "version": "048-fvg-retest-v6", "code_sha256": file_digest(__file__),
+    "id": SOURCE_ID, "version": "048-fvg-retest-v7", "code_sha256": file_digest(__file__),
     "video_sha256": "85ff8a81454f8105098fe1c133c39d1c23cb7dd0cbe9c8887fb19ec189fdaf4b",
-    "writeup_sha256": "be23d7d9abddee0705cb595e3255ed981cacc54c6f06b01bc6126c0a1e55c92f",
+    "writeup_sha256": "d61cfccc5178944227492fc7dcd88f9e945d4655570f24bb4b0300967813e9d0",
     "example_instrument": "Gold lesson (illustrated examples)",
 }
 FORMATION = "frames/04-0021.11s.jpg"
@@ -50,9 +50,15 @@ EVIDENCE = (
     evidence_row("048.rejection", "Unresolved", "Additional rules and evaluation",
                  "No numerical rejection or inverse-trade trigger. Geometric observations cannot identify an executable order.",
                  "_track", "test_048_geometry_and_later_retests"),
+    evidence_row("048.fresh", "Verified", "video 91.00s",
+                 "The zone is labeled fresh while untouched. Both entry alternatives use its first return.",
+                 "_track", "test_048_only_the_first_visit_can_trigger_entries"),
+    evidence_row("048.target", "Verified", ENTRY,
+                 "The long target is the circled high of the displacement leg before its pullback.",
+                 "_track", "test_048_target_uses_only_the_leg_before_the_first_return"),
     evidence_row("048.context", "Unresolved", QUALITY,
-                 "The source asks for displacement, a sweep followed by a structure break, freshness and trend alignment. "
-                 "The geometry replay does not screen trades by those criteria because the thresholds and anchors are unspecified.",
+                 "Displacement strength, the swept swing, the subsequent structure break and trend alignment "
+                 "have no mechanical thresholds or swing-selection rules. They remain discretionary.",
                  "_gap", "test_048_geometry_and_later_retests"),
     evidence_row("048.stop", "Unresolved", ENTRY + " and video 140.50s",
                  "Detailed stop below candle 1, recap beyond the gap. Buffer and recent-high selection are unspecified. Risk and target boxes require their actual levels.",
@@ -61,14 +67,17 @@ EVIDENCE = (
 ASSUMPTIONS = (
     "Three consecutive completed candles from the declared 4h or 1h stream. "
     "Candle 2 must close in the displacement direction and span the gap with its range.",
-    "A retest uses a 15m bar opening at or after formation availability.",
+    "Use the first return after candle 3 becomes available. One visit can span several 15m bars. "
+    "A close or subsequent open back outside the near edge ends entry eligibility. "
+    "Missing 15m coverage after formation leaves freshness unknown and blocks new entries.",
     "Separate books for a resting 50% limit and a 15m rejection. A rejection must close back through the midpoint after reaching it, "
     "or back beyond the near edge after a shallower return. The bearish branch mirrors the bullish rules and requires assumed borrow.",
     "The limit book attempts the first executable midpoint return after formation. Fill at an eligible opening price or at the limit. "
     "A wick-only fill is recorded at the bar close. On that bar a stop can fill, while the target waits for a later bar. "
     "Shared-cash admission for a limit uses the first observed executable touch.",
     "The replay uses the detailed candle-1 stop reference with a 0.1% buffer. "
-    "For the recent swing objective it uses the extreme of the last 20 formation bars, including candle 3. "
+    "At the first return, freeze the high (shorts: low) of candle 3 and subsequent pre-return 15m bars "
+    "available by the return bar's open. "
     "Skip a rejection if its bar touches the stop or closes at or beyond the target. Exit after at most 20 sessions.",
     "If a bar confirms multiple zones of the same timeframe, use the most recently formed zone. "
     "A close beyond the far edge invalidates the setup. Inverse zones remain chart annotations.",
@@ -93,7 +102,7 @@ def _gap(first: Bar, second: Bar, third: Bar, interval: Interval) -> dict | None
             "displacement_range": second.high - second.low,
             "stop_references": {"candle_1": stop, "far_gap_edge": lower if side == "BULLISH" else upper},
             "stop": None, "target": None, "sweep_anchor": None, "structure_break_anchor": None,
-            "quality": "Displacement, sweep, break of structure, freshness and trend require defined anchors",
+            "quality": "First return required. Displacement strength, sweep, structure break and trend are discretionary.",
             "entry_alternatives": ["midpoint-limit", "15m-rejection"],
             "rejection_rule": None}
 
@@ -109,15 +118,30 @@ def _consecutive(inputs: RunInputs, left: Bar, right: Bar, interval: Interval) -
                 and previous[1] - left.closed_at < INTERVAL_SECONDS[interval])
 
 
-def _track(inputs: RunInputs, output: ExperimentOutput, zone: dict, timing: tuple[Bar, ...],
+def _return_bracket(third: Bar, timing: tuple[Bar, ...], start: int, first_return: int,
+                    bull: bool, stop: float) -> dict:
+    anchor = third
+    # The return candle's favorable wick may have occurred after the fill.
+    for i in range(start, first_return):
+        candidate = timing[i]
+        if candidate.available_at > timing[first_return].opened_at:
+            break
+        if (bull and candidate.high > anchor.high) or (not bull and candidate.low < anchor.low):
+            anchor = candidate
+    return {"stop_loss": stop, "take_profit": anchor.high if bull else anchor.low,
+            "target_bar": anchor.opened_at, "target_known_at": anchor.available_at}
+
+
+def _track(inputs: RunInputs, output: ExperimentOutput, zone: dict, third: Bar, timing: tuple[Bar, ...],
            timestamps: list[int], variant: str, entries: dict[int, tuple[int, dict]], limit_entries: dict[int, tuple[int, dict]],
-           stop: float, target: float, cancelled: Callable[[], bool]) -> tuple[list[dict], list[dict], bool]:
+           stop: float, cancelled: Callable[[], bool]) -> tuple[list[dict], list[dict], bool]:
     lower, upper, midway = zone["gap_low"], zone["gap_high"], zone["midpoint"]
     bull = zone["direction"] == "BULLISH"
     overlays, markers = [], []
     start = bisect_left(timestamps, zone["formed_at"])
     if start == len(timing):
         return overlays, markers, False
+    leg_start = bisect_left(timestamps, third.closed_at, hi=start)
     first = timing[start]
     original = {"start": first.opened_at, "end": timing[-1].opened_at, "low": lower, "high": upper,
                 "middle": midway, "label": "IMBALANCE" if bull else "BEARISH FVG",
@@ -127,8 +151,11 @@ def _track(inputs: RunInputs, output: ExperimentOutput, zone: dict, timing: tupl
     touched = midpoint_touched = inverse_touched = entry_triggered = limit_reached = False
     inverse_start: int | None = None
     side = 1 if bull else -1
+    near = upper if bull else lower
+    entry_eligible = True
+    bracket = None
     settled_before_window = False
-    for index in range(start, len(timing)):
+    for index in range(leg_start, len(timing)):
         bar = timing[index]
         if index % 256 == 0 and cancelled():
             raise Cancelled()
@@ -143,6 +170,21 @@ def _track(inputs: RunInputs, output: ExperimentOutput, zone: dict, timing: tupl
                                           shape="ring", price=min(upper, max(lower, bar.open))))
                 break
             continue
+        adverse = bar.low if bull else bar.high
+        if entry_eligible:
+            previous = third if index == leg_start else timing[index - 1]
+            if not _consecutive(inputs, previous, bar, "15m"):
+                entry_eligible = False
+                if index >= start and inputs.includes(bar):
+                    output["logs"].append(observation(inputs, bar, variant, "OBSERVE", "entry-coverage-gap", zone,
+                                                       reason="Missing 15m bars prevent verifying the first return"))
+            elif touched and (bar.open - near) * side > 0:
+                entry_eligible = False
+        if index < start:
+            # A return before the formation was published consumes freshness.
+            if (adverse - near) * side <= 0:
+                entry_eligible = False
+            continue
         if overlap and not touched:
             touched = True
             if inputs.includes(bar):
@@ -153,23 +195,27 @@ def _track(inputs: RunInputs, output: ExperimentOutput, zone: dict, timing: tupl
             if inputs.includes(bar):
                 output["logs"].append(observation(inputs, bar, variant, zone["direction"], "midpoint-touch", zone))
                 markers.append(marker(bar, "50%", GOLD, shape="ring", price=midway))
-        adverse = bar.low if bull else bar.high
-        if not limit_reached and bar.volume > 0 and (adverse - midway) * side <= 0:
-            limit_reached = True
-            if inputs.includes(bar):
-                order_session = datetime.fromtimestamp(zone["formed_at"], ZoneInfo(inputs.session_tz)).date()
-                limit_entries[bar.opened_at] = (side, {**zone, "stop_loss": stop, "take_profit": target,
-                                                      "entry_rule": "midpoint limit", "limit_price": midway,
-                                                      "armed_at": zone["formed_at"], "order_session": str(order_session)})
-        rejection_level = midway if touches_midpoint else (upper if bull else lower)
-        if (not entry_triggered and bar.volume > 0 and overlap and (bar.close - rejection_level) * side > 0
-                and (adverse - stop) * side > 0 and (target - bar.close) * side > 0):
-            entry_triggered = True
-            if inputs.includes(bar):
-                entries[bar.opened_at] = (side, {
-                    **zone, "stop_loss": stop, "take_profit": target,
-                    "entry_rule": "15m rejection", "rejection_level": rejection_level,
-                })
+        if entry_eligible and bracket is None and (adverse - near) * side <= 0:
+            bracket = _return_bracket(third, timing, leg_start, index, bull, stop)
+        if entry_eligible and bracket is not None and bar.volume > 0:
+            if not limit_reached and (adverse - midway) * side <= 0:
+                limit_reached = True
+                if inputs.includes(bar):
+                    order_session = datetime.fromtimestamp(zone["formed_at"], ZoneInfo(inputs.session_tz)).date()
+                    limit_entries[bar.opened_at] = (side, {
+                        **zone, **bracket, "entry_rule": "midpoint limit", "limit_price": midway,
+                        "armed_at": zone["formed_at"], "order_session": str(order_session),
+                    })
+            rejection_level = midway if touches_midpoint else near
+            if (not entry_triggered and overlap and (bar.close - rejection_level) * side > 0
+                    and (adverse - stop) * side > 0 and (bracket["take_profit"] - bar.close) * side > 0):
+                entry_triggered = True
+                if inputs.includes(bar):
+                    entries[bar.opened_at] = (side, {
+                        **zone, **bracket, "entry_rule": "15m rejection", "rejection_level": rejection_level,
+                    })
+        if touched and (bar.close - near) * side > 0:
+            entry_eligible = False
         if (bull and bar.close < lower) or (not bull and bar.close > upper):
             original["end"] = bar.opened_at
             inverse_start = bisect_left(timestamps, bar.available_at, lo=index + 1)
@@ -221,13 +267,11 @@ def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput
             zone = _gap(first, second, third, interval)
             if not zone:
                 continue
-            recent = bars[max(0, i-17):i+3]
             bull = zone["direction"] == "BULLISH"
             stop = first.low * .999 if bull else first.high * 1.001
-            target = max(bar.high for bar in recent) if bull else min(bar.low for bar in recent)
             before = len(output["logs"])
-            overlays, touches, tracked_in_window = _track(inputs, output, zone, timing, timestamps, name,
-                                                          entries, limit_entries, stop, target, cancelled)
+            overlays, touches, tracked_in_window = _track(inputs, output, zone, third, timing, timestamps, name,
+                                                          entries, limit_entries, stop, cancelled)
             if not in_range and not tracked_in_window and len(output["logs"]) == before:
                 continue
             eligible += int(not in_range)
