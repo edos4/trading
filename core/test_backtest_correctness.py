@@ -274,24 +274,6 @@ def test_changed_engine_is_never_allowlisted_for_causal_positions():
         _check_exit(candle(90,92,85,88,1),position,1)
 
 
-def test_pending_filter_rechecks_at_execution_and_failure_does_not_skip_exits():
-    from core.paper_trader import PaperAccount
-    from data.ohlcv_store import OHLCVStore
-    account=PaperAccount(market='us',txn_cost_pct=0)
-    account.assume_session_open=True
-    store=OHLCVStore()
-    candidate=signal()
-    candidate.laya_assessment={'mode':'filter','outcome':'allow'}
-    assert account.queue_position(candidate,candle(100,100,100,100),store)[0]
-    bar=candle(100,105,99,103,1)
-    def fail(*args):
-        raise RuntimeError('Model unavailable')
-    outcomes=account.fill_pending('TEST','1d',bar,store,recheck=fail)
-    assert len(outcomes)==1 and not outcomes[0][1]
-    assert 'Model unavailable' in outcomes[0][2]
-    assert account.open_count()==0
-
-
 def test_invalid_frozen_prices_are_rejected():
     from core.stream_backtest import rows_to_candles
     from core.pattern_edit_store import EditError

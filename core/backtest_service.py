@@ -195,14 +195,6 @@ class BacktestService:
         if settings.mode == "historical-stream" and any(
                 p.name == "vision_confirmation_enabled" and p.value for p in settings.execution.parameters):
             raise EditError("Historical replay does not support vision confirmation")
-        laya = getattr(settings, "laya", None)
-        if laya is not None and getattr(laya, "mode", "off") != "off":
-            if settings.mode != "historical-stream":
-                raise EditError("Laya experiments require historical-stream mode")
-            if laya.mode == "filter" and not laya.policy_id:
-                raise EditError("Laya filter mode requires a policy_id")
-            if settings.execution.collect_first:
-                raise EditError("Laya experiments do not support collect-first yet")
         return settings
 
     def store_config(self) -> dict:

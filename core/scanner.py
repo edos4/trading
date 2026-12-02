@@ -7,7 +7,7 @@ Every SCAN_INTERVAL_SECONDS it:
   2. Pushes the new candle into OHLCVStore
   3. Runs the selected legacy, indicator, or Patternsv2 detector path
   4. Applies direction/geometry and explicitly configured DII, volume, visual
-     rule, vision, Laya, and Kronos controls; their modes are exported
+     rule, vision, and Kronos controls; their modes are exported
   5. Queues completed-bar decisions for retrospective next-open execution;
      paper admission rechecks the observed open, costs, funding, and V2 budget
 
@@ -98,24 +98,6 @@ def signal_reward_risk(signal) -> float | None:
     return abs(signal.take_profit - signal.price) / risk if risk > 0 else None
 
 
-def _tail_column(store, signal, column: str, limit: int = 60) -> list[float] | None:
-    """Last `limit` values of a store column for the Laya evidence snapshot."""
-    try:
-        df = store.get_df(signal.symbol, signal.timeframe, min_bars=2)
-    except Exception:
-        return None
-    if df is None or len(df) == 0 or column not in df.columns:
-        return None
-    out: list[float] = []
-    for value in df[column].tail(limit).tolist():
-        try:
-            number = float(value)
-        except (TypeError, ValueError):
-            continue
-        if number == number:  # skip NaN
-            out.append(number)
-    return out or None
-
 # TODO: re-enable IBKR when TWS/Gateway is available
 # from broker.ibkr_client import IBKRClient
 # from broker.order_manager import OrderManager
@@ -173,9 +155,6 @@ class MarketScanner:
         collect_first_top_n: int | None = None,
         duration_days: int | None = None,
         tv_stack_id: str = "",
-        laya_mode: str = "off",
-        laya_policy_id: str = "",
-        laya_assess=None,
         rule_id: str = "",
         rule_filter_id: str = "",
         rule_filter_mode: str = "off",
@@ -377,17 +356,6 @@ class MarketScanner:
             load_signal_log(self._market), maxlen=SIGNAL_LOG_MAX,
         )
         self._signal_log_lock = threading.Lock()
-        # Laya paper integration (docs/laya.md P5/P6). Frozen per book start;
-        # mode changes require stopping and restarting that book. Off preserves
-        # baseline behavior. Shadow snapshots eligible candidates and assesses
-        # asynchronously with no effect on fills. Filter requires a valid
-        # assessment under a pinned policy (paper/simulation entries only).
-        if laya_mode not in ("off", "research", "shadow", "filter"):
-            raise ValueError(f"Unsupported Laya mode: {laya_mode}")
-        self._laya_mode = laya_mode
-        self._laya_policy_id = (laya_policy_id or "").strip()
-        self._laya_assess = laya_assess
-        self._laya_shadow: list[dict] = []
         # Visual rule filter (Builder tab). Off unless a rule id + non-off mode
         # were supplied; the rule is loaded once, and per-bar evidence is cached
         # because several pattern families can fire on the same symbol/bar.
@@ -1539,7 +1507,7 @@ class MarketScanner:
             if signal.symbol == symbol and signal.timeframe == timeframe:
                 self._ensure_signal_id(signal)
         for signal,opened,reason in self._paper.fill_pending(
-                symbol,timeframe,candle,self._store,recheck=self._laya_check,
+                symbol,timeframe,candle,self._store,
                 entry_check=self._check_kronos_entry):
             key='trades_opened' if opened else 'signals_rejected'
             self.stats[key]+=1
@@ -2243,43 +2211,6 @@ class MarketScanner:
                 self._append_signal_log(signal, status="rejected", reason=reason)
                 return
 
-        # Laya paper check (docs/laya.md section 10). Runs after the existing
-        # volume/vision requirements and before the paper entry call, scoped
-        # explicitly to paper execution. Shadow snapshots the immutable
-        # candidate context immediately before the entry attempt and enqueues
-        # without awaiting inference (no latency/fill change). Filter rechecks
-        # book liveness, eligibility, and deadline before entry. Mandatory
-        # position management and CLOSE/exit handling continue on model failure.
-        if self._laya_mode in ("shadow", "filter") and self._paper is not None and candle is not None:
-            verdict = self._laya_check(signal, candle,
-                                       closes=_tail_column(self._store, signal, "close"),
-                                       volumes=_tail_column(self._store, signal, "volume"))
-            # Stamp the verdict on the signal: _open_trade copies it onto the
-            # trade, so fills trace back to their assessment in Paper/export.
-            signal.laya_assessment = {
-                "assessment_id": verdict.get("assessment_id"),
-                "policy_id": self._laya_policy_id or "laya-event-v1-default",
-                "mode": self._laya_mode,
-                "outcome": verdict.get("outcome", "abstain"),
-            }
-            if self._laya_mode == "shadow":
-                # Shadow: record only, including on errors. Never affects fills.
-                self._laya_shadow.append(verdict)
-                self.stats["laya_shadow"] = self.stats.get("laya_shadow", 0) + 1
-            else:
-                outcome = verdict.get("outcome", "abstain")
-                if outcome != "allow":
-                    reason = (
-                        f"Laya filter {outcome}: "
-                        + "; ".join(verdict.get("reasons") or ["no reason"])
-                        + f" (assessment {verdict.get('assessment_id') or 'missing'})"
-                    )
-                    log.info(f"Laya FILTER | {signal.symbol} {signal.pattern} | {reason}")
-                    self.stats["signals_rejected"] += 1
-                    self.stats["laya_filtered"] = self.stats.get("laya_filtered", 0) + 1
-                    self._append_signal_log(signal, status="rejected", reason=reason)
-                    return
-
         # Kronos 1-day confirmation (docs/kronos-3-preds.md): every surviving
         # entry waits for the end-of-scan batch so one worker call covers all
         # pending symbols. Shadow stamps evidence and queues anyway; confirm
@@ -2528,59 +2459,6 @@ class MarketScanner:
     def ohlcv_frame(self, symbol: str, timeframe: str, min_bars: int = 2):
         """OHLCV for on-demand chart rendering (open/closed row click)."""
         return self._store.get_df(symbol, timeframe, min_bars=min_bars)
-
-    def _laya_check(self, signal: TradeSignal, candle,
-                    *, closes=None, volumes=None) -> dict:
-        """Synchronous deterministic policy gate for paper entries.
-
-        Captures the immutable candidate context after deterministic
-        eligibility checks. Without a configured assessor, shadow records an
-        operational note (drops the assessment, fills unchanged) while filter
-        must not execute an unaudited entry (abstain → skip). Inference
-        timeout/malformed/stale/missing are abstentions, not positive votes.
-        """
-        ts = getattr(candle, "timestamp", None)
-        snapshot = {
-            "symbol": signal.symbol,
-            "timeframe": signal.timeframe,
-            "market": self._market,
-            "pattern": signal.pattern,
-            "pattern_version_id": getattr(signal, "pattern_version_id", None),
-            "action": signal.action,
-            "price": signal.price,
-            "stop": signal.stop_loss,
-            "target": signal.take_profit,
-            "confidence": signal.confidence,
-            "bar_close": getattr(candle, "close", None),
-            "bar_ts": ts.isoformat() if ts is not None else None,
-            "closes": list(closes) if closes else None,
-            "volumes": list(volumes) if volumes else None,
-            "mode": self._laya_mode,
-            "policy_id": self._laya_policy_id or "laya-candidate-v1-default",
-        }
-        if self._laya_assess is None:
-            if self._laya_mode == "shadow":
-                return {"outcome": "allow", "reasons": ["shadow: no assessor; baseline fill"],
-                        "assessment_id": None, "snapshot": snapshot}
-            return {"outcome": "abstain", "reasons": ["filter: missing Laya assessment"],
-                    "assessment_id": None, "snapshot": snapshot}
-        try:
-            verdict = self._laya_assess(deepcopy(snapshot))
-        except Exception as exc:  # noqa: BLE001 - model failure never blocks exits
-            log.warning(f"Laya | assessor failed for {signal.symbol}: {exc}")
-            if self._laya_mode == "shadow":
-                return {"outcome": "allow", "reasons": [f"shadow assessor error: {exc}"],
-                        "assessment_id": None, "snapshot": snapshot}
-            return {"outcome": "abstain", "reasons": [f"assessor error: {exc}"],
-                    "assessment_id": None, "snapshot": snapshot}
-        if not isinstance(verdict, dict) or verdict.get("outcome") not in ("allow", "veto", "abstain"):
-            if self._laya_mode == "shadow":
-                return {"outcome": "allow", "reasons": ["shadow: malformed verdict; baseline fill"],
-                        "assessment_id": None, "snapshot": snapshot}
-            return {"outcome": "abstain", "reasons": ["malformed Laya verdict"],
-                    "assessment_id": None, "snapshot": snapshot}
-        verdict.setdefault("snapshot", snapshot)
-        return verdict
 
     async def _run_vision_check(
         self, signal: TradeSignal, pattern: BasePattern

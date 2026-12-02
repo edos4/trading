@@ -101,7 +101,6 @@ CHOICES: dict[str, list[str]] = {
     "kronos_gate_model": ["base", "finetuned"],
     "kronos_device": ["auto", "cuda", "cpu"],
     "alpaca_data_feed": ["sip", "iex"],
-    "laya_device": ["cpu", "cuda"],
 }
 
 # group id, title, blurb, ordered field names
@@ -281,16 +280,6 @@ GROUPS: list[tuple[str, str, str, list[str]]] = [
             "task_schema", "rules_database_url", "rules_schema",
             "hermes_dashboard_url", "deepseek_harness_url",
             "deepseek_harness_token_file",
-        ],
-    ),
-    (
-        "laya",
-        "Laya assessment",
-        "Optional local text-assessment worker.",
-        [
-            "laya_enabled", "laya_worker_python", "laya_model_path",
-            "laya_device", "laya_max_pending", "laya_timeout_seconds",
-            "laya_store_path",
         ],
     ),
     (
@@ -479,14 +468,6 @@ INFO: dict[str, tuple[str, str]] = {
     "hermes_dashboard_url": ("Hermes dashboard URL", "Loopback URL of the Hermes Agent dashboard; set to proxy it at /hermes and show the tab. Empty hides it."),
     "deepseek_harness_url": ("DeepSeek Harness URL", "Loopback URL of the DeepSeek Harness (dsh) Web UI, e.g. http://127.0.0.1:3080; set to serve it at /deepseek (by URL, no navbar entry). Empty disables it."),
     "deepseek_harness_token_file": ("DeepSeek launch token file", "File run_dsh.sh writes the harness's launch token to, so the /deepseek tab signs in without the printed tokenized URL. Empty disables automatic sign-in."),
-    # Laya
-    "laya_enabled": ("Enable Laya", "Allow the local text-assessment worker to run. Off by default."),
-    "laya_worker_python": ("Worker interpreter", "Python path of the isolated Laya environment. Empty renders the tab unavailable."),
-    "laya_model_path": ("Model path", "Pinned local checkpoint directory. Empty means no model is loaded."),
-    "laya_device": ("Worker device", "Device used by the Laya worker (cpu is the validated default)."),
-    "laya_max_pending": ("Max pending", "Bound on queued Laya assessments."),
-    "laya_timeout_seconds": ("Timeout (s)", "Deadline for one Laya assessment."),
-    "laya_store_path": ("Store path", "SQLite file for the local Laya research workspace."),
     # MCP
     "mcp_api_url": ("Web API URL", "Base URL of the running web UI that MCP tools call."),
     "mcp_username": ("MCP username", "Basic-auth user for /api/*. Empty falls back to WEB_UI_USERNAME."),

@@ -135,17 +135,6 @@ REPLAY_PARAMS: list[tuple[str, str, str, str, Any, Optional[list[str]]]] = [
         "force-close labels the resulting exits.",
         "combo", "keep-open", ["keep-open", "force-close"],
     ),
-    (
-        "laya_mode", "Laya mode",
-        "off = baseline unchanged. shadow = assess without affecting fills. "
-        "filter = paper/simulation entries only (requires a policy).",
-        "combo", "off", ["off", "shadow", "filter"],
-    ),
-    (
-        "laya_policy_id", "Laya policy",
-        "Frozen Laya policy id for filter mode. Empty = default policy.",
-        "entry", "", None,
-    ),
 ]
 
 ALL_PARAMS: list[tuple[str, str, str, str, Any, Optional[list[str]]]] = PARAMS + REPLAY_PARAMS
@@ -282,18 +271,6 @@ def settings_from_values(values: dict[str, Any]) -> BacktestSettings:
                     Parameter(name="volume_gate_rvol_min", value=app_settings.volume_gate_rvol_min),
                     Parameter(name="volume_gate_obv_bars", value=app_settings.volume_gate_obv_bars)),
     )
-    laya = None
-    laya_mode = str(values.get("laya_mode") or "off").strip().lower()
-    laya_policy_id = str(values.get("laya_policy_id") or "").strip() or None
-    if laya_mode not in ("off", "shadow", "filter"):
-        raise ValueError(f"Unsupported Laya mode: {laya_mode}")
-    if laya_mode != "off" or laya_policy_id:
-        from core.pattern_editor_contracts import LayaExperimentSettings
-
-        laya = LayaExperimentSettings(
-            mode=laya_mode,  # type: ignore[typeddict-item]
-            policy_id=laya_policy_id,
-        )
     return BacktestSettings(
         mode=mode,
         market=str(values.get("market") or default_market().id),
@@ -302,7 +279,6 @@ def settings_from_values(values: dict[str, Any]) -> BacktestSettings:
         universe=universe,
         window=window,
         execution=execution,
-        laya=laya,
         evaluation=values.get("evaluation"),
     )
 
@@ -334,15 +310,6 @@ def effective_parameters(settings: BacktestSettings, extra: dict | None = None) 
     if settings.evaluation is not None:
         values.extend(("evaluation_" + key, value) for key, value in
                       settings.evaluation.model_dump(mode="json").items())
-    laya = getattr(settings, "laya", None)
-    if laya is not None:
-        values.extend([
-            ("laya_mode", laya.mode),
-            ("laya_policy_id", laya.policy_id),
-            ("laya_task_id", laya.task_id),
-            ("laya_model_id", laya.model_id),
-            ("laya_calibration_id", laya.calibration_id),
-        ])
     for param in execution.parameters:
         values.append((param.name, param.value))
     for name, value in (extra or {}).items():

@@ -124,8 +124,6 @@ class PaperStartRequest(BaseModel):
     rule_filter_id: str = ""
     rule_filter_mode: Literal["off", "shadow", "filter"] = "off"
     rule_filter_position: Literal["before", "after"] = "after"
-    laya_mode: Literal["off", "research", "shadow", "filter"] = "off"
-    laya_policy_id: str = ""
     kronos_gate_mode: Optional[Literal["off", "shadow", "confirm"]] = None
     kronos_gate_samples: Optional[int] = Field(None, ge=1, le=9)
     dii_gate_mode: Optional[Literal["shadow", "filter"]] = None
@@ -175,8 +173,6 @@ class BacktestRunRequest(BaseModel):
     collect_first: int = Field(0, ge=0, le=50)
     end_policy: Literal["keep-open", "force-close"] = "keep-open"
     idempotency_key: Optional[str] = None
-    laya_mode: Literal["off", "shadow", "filter"] = "off"
-    laya_policy_id: Optional[str] = None
     evaluation: Optional[dict[str, Any]] = None
     kronos_gate: bool = False
     kronos_rank: bool = False
@@ -1298,8 +1294,6 @@ def create_app() -> FastAPI:
             collect_first_top_n=payload.collect_first_top_n,
             stream_start=payload.stream_start,
             tv_stack_id=payload.tv_stack_id,
-            laya_mode=payload.laya_mode,
-            laya_policy_id=payload.laya_policy_id,
             duration_days=payload.duration_days,
             rule_id=payload.rule_id,
             rule_filter_id=payload.rule_filter_id,
@@ -1549,11 +1543,6 @@ def create_app() -> FastAPI:
         except ValueError as exc:
             return JSONResponse({"detail": str(exc)}, status_code=400)
         return payload
-
-    # ── Laya assessment tab (seventh tab; optional, research-first) ─────────
-    from web.laya import register_laya_routes as _register_laya
-
-    _register_laya(app, templates, ctx)
 
     # ── Tasks (Kanban) tab (optional, PostgreSQL-backed) ────────────────────
     if getattr(settings, "tasks_enabled", True):

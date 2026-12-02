@@ -170,10 +170,10 @@ passed the full non-slow suite in a temporary HEAD checkout without the
 workspace's pre-existing detector/audit edits: **2,403 passed, 154 skipped,
 10 deselected**. Only synthetic market settings and a dummy UI password
 were supplied; no private `.env` or runtime data was copied. The mixed
-workspace's earlier full run reported 2,492 passes and one unrelated Laya
+workspace's earlier full run reported 2,492 passes and one unrelated
 cancellation race (`loading` instead of `cancelled`); unchanged HEAD's
 isolated test and the proposed commit's isolated full suite both passed it.
-Laya code is unchanged. Async scanner/HTTP tests required local socket access.
+Async scanner/HTTP tests required local socket access.
 
 A fresh paper replay can now collect DII-shadow outcomes under the same
 Kronos and protection rules. Compare a separate period with explicit DII

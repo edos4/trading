@@ -11,8 +11,8 @@ stdio MCP server for AI agents.
 - No linter/formatter is configured or in requirements; do not add one.
 
 ## Folder map
-- `core/` — engines: backtester, paper trader, scanner, rules,
-  Laya store. `test_*.py` live here, not in `tests/`.
+- `core/` — engines: backtester, paper trader, scanner, rules.
+  `test_*.py` live here, not in `tests/`.
 - `web/` — FastAPI app, templates/static, tests.
 - `mcp_server/` — MCP tools (tools_*.py).
 - `patterns/`, `patterns_v2/` — detectors
@@ -31,8 +31,6 @@ stdio MCP server for AI agents.
 - `from __future__ import annotations`; type hints on public functions.
 - Dotted module paths in imports; module docstrings; frozen
   pydantic-settings `config.py`; `loguru` logging; .env config.
-- Laya runs in isolated `.venv-laya` (requirements-laya.txt) —
-  never add laya[mcp] to the main venv.
 
 ## Do not touch
 - `.env`, `data/` (gitignored runtime state), `/pattern_versions/`

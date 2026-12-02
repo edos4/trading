@@ -250,7 +250,6 @@ Comments that say `--ui / --web` must become `--web` only:
   `docs/visual-indicator-editor.md:537`, `docs/mcp-plan.md:23, 25, 123, 284`,
   `docs/fix-backtest.md:19, 119`, `docs/indicators-on-indicators.md:5, 48, 54`
   — drop desktop references; where a doc is explicitly a *plan* for P10, mark it superseded.
-- `docs/laya.md:127` — already says the Tkinter app is not the target; update to past tense.
 
 ### Root-level markdown
 `draw_pattern_corrections.md:7, 15, 58, 68, 100` and `patterns-only-sept4.md:259, 286, 378`

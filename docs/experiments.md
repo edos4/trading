@@ -63,7 +63,7 @@ it, while previously saved runs retain their frozen version.
 
 ### Server setup
 
-The downloader/transcriber is isolated from the main application and Laya:
+The downloader/transcriber is isolated from the main application:
 
 ```bash
 python3 -m venv .venv-experiments

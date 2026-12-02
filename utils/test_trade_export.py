@@ -316,8 +316,6 @@ def test_export_from_paper_account():
         qty=10,
         stop_loss=45.0,
         take_profit=60.0,
-        laya_assessment={"assessment_id": "asm-1", "policy_id": "pol-1",
-                         "mode": "filter", "outcome": "allow"},
     )
     acct.positions["MSFT"] = [open_t]
     acct._last_price["MSFT"] = 55.0
@@ -329,7 +327,7 @@ def test_export_from_paper_account():
         payload = build_paper_account_export(
             acct, scan_stats={"trades_opened": 2, "rejection_by_gate": {}},
             settings={"market": "us", "n_symbols": 2000, "use_stream": True,
-                      "volume_gate": False, "laya_mode": "off"},
+                      "volume_gate": False},
             status="Running — US (NASDAQ/NYSE), 2000 symbols",
         )
     assert payload["purpose"] == "paper_trade_evaluation"
@@ -341,17 +339,12 @@ def test_export_from_paper_account():
     assert book["closed_trades"][0]["exit_reason"] == "take_profit"
     assert book["open_positions"][0]["symbol"] == "MSFT"
     assert book["open_positions"][0]["current"] == 55.0
-    assert book["open_positions"][0]["laya_assessment"] == {
-        "assessment_id": "asm-1", "policy_id": "pol-1",
-        "mode": "filter", "outcome": "allow"}
-    assert book["closed_trades"][0]["laya_assessment"] is None
     assert book["scan_stats"]["trades_opened"] == 2
     assert book["signal_logs"][0]["symbol"] == "MSFT"
     assert book["metrics"]["profit_factor"] is None
     assert book["status"] == "Running — US (NASDAQ/NYSE), 2000 symbols"
     assert book["settings"]["n_symbols"] == 2000
     assert book["use_stream"] is True
-    assert book["laya"] == {"mode": "off", "policy_id": ""}
     # The exported clock is the book's total, persisted on the account.
     assert book["scan_timing"]["scan_total_s"] == 10.0
     assert book["scan_timing"]["scans_completed"] == 2

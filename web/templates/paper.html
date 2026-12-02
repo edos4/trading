@@ -89,14 +89,6 @@
         <input type="checkbox" id="{{ book.id }}-collect-first" /> Collect-first
         <input type="number" id="{{ book.id }}-collect-first-top-n" value="4" min="1" max="50" step="1" style="width:3.2em" />
       </label>
-      <label class="check" title="Use Laya text assessment on candidates before paper entry. Filter gates entries (allow/veto/abstain); Shadow only records assessments. Requires a ready Laya worker (see Laya tab).">
-        <input type="checkbox" id="{{ book.id }}-laya" /> Laya
-        <select id="{{ book.id }}-laya-mode">
-          <option value="filter">Filter</option>
-          <option value="shadow">Shadow</option>
-        </select>
-        <input type="text" id="{{ book.id }}-laya-policy" value="laya-event-v1-default" size="24" title="Frozen Laya policy id" />
-      </label>
       <label class="check"><input type="checkbox" id="{{ book.id }}-stream" /> Stream</label>
       <label class="stream-date" id="{{ book.id }}-stream-date-wrap" hidden>Start
         <input type="date" id="{{ book.id }}-stream-start" value="{{ stream_start_default }}" />

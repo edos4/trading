@@ -97,8 +97,7 @@ class StreamReplay:
     """One isolated, causal, session-at-a-time historical replay."""
 
     def __init__(self, *, dataset: dict[str, list[list]], patterns, settings,
-                 session_tz: str, cancel=None, progress=None,
-                 laya_mode: str = "off", laya_assess=None):
+                 session_tz: str, cancel=None, progress=None):
         if settings.mode != "historical-stream":
             raise EditError("StreamReplay requires a historical-stream preset")
         if settings.window is None:
@@ -133,22 +132,6 @@ class StreamReplay:
         self.total_signals = 0
         self._closed_order: list[BacktestTrade] = []
         self.equity_curve: list[dict] = []
-        # Laya historical filtering (docs/laya.md P4). Off by default.
-        # `laya_assess` maps an owned candidate dict -> {"outcome": allow/veto/abstain,
-        # "reasons": [...], "assessment_id": ...}. A missing decision has a defined
-        # failure policy (fail-closed in filter mode), never a silent bypass.
-        laya_setting = getattr(settings, "laya", None)
-        if laya_setting is not None and getattr(laya_setting, "mode", "off") != "off":
-            if laya_mode == "off":
-                laya_mode = str(laya_setting.mode)
-        if laya_mode not in ("off", "shadow", "filter"):
-            raise EditError(f"Unsupported Laya mode: {laya_mode}")
-        if laya_mode != "off" and getattr(settings.execution, "collect_first", 0):
-            raise EditError("Laya experiments do not support collect-first yet")
-        self.laya_mode = laya_mode
-        self.laya_assess = laya_assess
-        self.laya_stats: dict[str, int] = {"assessed": 0, "allowed": 0, "vetoed": 0,
-                                           "abstained": 0, "missing": 0}
 
     # ── setup ────────────────────────────────────────────────────────────
     def _build_series(self, dataset: dict[str, list[list]]) -> dict[str, _SymbolSeries]:
@@ -268,7 +251,7 @@ class StreamReplay:
                     self._queue(series, signal)
 
     def _fill_pending(self, series, candle):
-        from core.execution import opening_candidate, opening_observation
+        from core.execution import opening_candidate
         for signal in list(series.pending_entries):
             try:
                 fill = opening_candidate(signal, candle, self.notional, self.settings.market, self.slippage)
@@ -281,24 +264,6 @@ class StreamReplay:
                 )
                 if reason is not None:
                     raise ValueError(reason)
-                # A historical Laya decision applies to its decision bar only.
-                # Filter assessments must be refreshed at execution, fail closed.
-                if (signal.laya_assessment or {}).get("mode") == "filter":
-                    if self.laya_assess is None:
-                        raise ValueError("Missing Laya execution assessment")
-                    observation = opening_observation(candle, self.settings.market)
-                    verdict = self.laya_assess({"symbol": series.symbol, "signal": fill,
-                                               "session": observation.timestamp.isoformat(),
-                                               "bar_ts": observation.timestamp.isoformat(),
-                                               "bar_close": observation.close,
-                                               "phase": "execution", "price": candle.open,
-                                               "timeframe": signal.timeframe, "market": self.settings.market,
-                                               "pattern": signal.pattern, "pattern_version_id": signal.pattern_version_id,
-                                               "action": signal.action, "stop": signal.stop_loss, "target": signal.take_profit,
-                                               "confidence": signal.confidence, "bar_index": series.pushed - 1})
-                    if not isinstance(verdict, dict) or verdict.get("outcome") != "allow":
-                        raise ValueError("Laya execution assessment did not allow this entry")
-                    fill.laya_assessment = {**signal.laya_assessment, **verdict}
                 price = fill.price
                 cap = (signal.requested_rules or {}).get("max_open_per_symbol")
                 if cap is None:
@@ -379,7 +344,6 @@ class StreamReplay:
 
         if series.store is None:
             return
-        pending = []
         with _ANALYZE_LOCK:
             _dedup.reset()
             try:
@@ -413,90 +377,9 @@ class StreamReplay:
                     if self.settings.execution.collect_first:
                         self._collect_pool.append((signal, series, candle))
                     elif self._gates_allow(signal, series.store):
-                        if self.laya_mode == "off":
-                            self._queue(series, signal)
-                        else:
-                            pending.append({"signal": signal, "pushed": series.pushed,
-                                            "session": candle.timestamp.isoformat()})
+                        self._queue(series, signal)
             finally:
                 _dedup.reset()
-        # Inference never holds the detector lock.
-        for item in pending:
-            self._open_pending_laya(series, candle, item)
-
-    def _open_pending_laya(self, series: _SymbolSeries, candle: OHLCVCandle, item: dict) -> None:
-        """Evaluate one owned candidate outside the analysis lock."""
-        from copy import deepcopy
-
-        signal = item["signal"]
-        outcome = "allow"
-        reasons: list[str] = ["laya off-path (no assessor)"]
-        assessment_id: str | None = None
-        if self.laya_assess is not None:
-            try:
-                verdict = self.laya_assess({
-                    "symbol": series.symbol,
-                    "timeframe": self.settings.timeframe,
-                    "market": self.settings.market,
-                    "pattern": signal.pattern,
-                    "pattern_version_id": signal.pattern_version_id,
-                    "action": signal.action,
-                    "price": signal.price,
-                    "stop": signal.stop_loss,
-                    "target": signal.take_profit,
-                    "confidence": signal.confidence,
-                    "session": item["session"],
-                    "bar_index": item["pushed"],
-                    "signal": deepcopy(signal),
-                })
-            except Exception as exc:  # noqa: BLE001 - failures never bypass filtering
-                verdict = {"outcome": "abstain", "reasons": [f"assessor error: {exc}"]}
-            if isinstance(verdict, dict):
-                outcome = str(verdict.get("outcome") or "abstain")
-                reasons = [str(r) for r in (verdict.get("reasons") or ["no reason"])]
-                assessment_id = verdict.get("assessment_id")
-            else:
-                outcome, reasons = "abstain", ["assessor returned no decision"]
-        else:
-            # No precomputed decision: defined failure policy, never silent bypass.
-            if self.laya_mode == "filter":
-                outcome, reasons = "abstain", ["missing precomputed Laya decision"]
-            else:
-                outcome, reasons = "allow", ["shadow mode without assessor: baseline fill"]
-        self.laya_stats["assessed"] += 1
-        event = {"symbol": series.symbol, "status": f"laya-{outcome}",
-                 "session": item["session"], "pattern": signal.pattern,
-                 "action": signal.action, "mode": self.laya_mode,
-                 "reasons": reasons, "assessment_id": assessment_id}
-        self.events.append(event)
-        # Stamp the verdict on the signal so _open_trade carries it onto the
-        # trade for Paper/export attribution.
-        laya_setting = getattr(self.settings, "laya", None)
-        signal.laya_assessment = {
-            "assessment_id": assessment_id,
-            "policy_id": (getattr(laya_setting, "policy_id", None)
-                          or "laya-event-v1-default"),
-            "mode": self.laya_mode,
-            "outcome": outcome,
-        }
-        if self.laya_mode == "shadow":
-            # Shadow records the decision with no effect on fills.
-            if outcome == "allow":
-                self.laya_stats["allowed"] += 1
-            elif outcome == "veto":
-                self.laya_stats["vetoed"] += 1
-            else:
-                self.laya_stats["abstained"] += 1
-            self._queue(series, signal)
-            return
-        # Filter mode: allow opens, veto/abstain skips the new entry.
-        if outcome == "allow":
-            self.laya_stats["allowed"] += 1
-            self._queue(series, signal)
-        elif outcome == "veto":
-            self.laya_stats["vetoed"] += 1
-        else:
-            self.laya_stats["abstained"] += 1
 
     def _gates_allow(self, signal, store) -> bool:
         from core.entry_policy import describe_buy_entry_rejection
@@ -612,15 +495,9 @@ class StreamReplay:
                      "total_signals": self.total_signals, "trades": len(closed),
                      "open_positions": len(open_positions),
                      "first_session": calendar[0].isoformat(),
-                     "last_session": calendar[-1].isoformat(),
-                     "laya_mode": self.laya_mode,
-                     "laya_stats": dict(self.laya_stats)},
+                     "last_session": calendar[-1].isoformat()},
             "trades": [self._trade_row(t) for t in closed],
         }
-        laya_setting = getattr(self.settings, "laya", None)
-        laya_manifest = None
-        if laya_setting is not None:
-            laya_manifest = laya_setting.model_dump(mode="json")
         return {
             "trades": trades,
             "signals": {"total_signals": self.total_signals, "events": self.events},
@@ -630,8 +507,6 @@ class StreamReplay:
                      "exposure": {"gross_notional": sum(p["position_value"] for p in open_positions),
                                   "net_notional": sum(p["position_value"] * (1 if p["action"] == "BUY" else -1)
                                                       for p in open_positions)}},
-            "laya": {"mode": self.laya_mode, "stats": dict(self.laya_stats),
-                     "manifest": laya_manifest},
             "metrics": {
                 "trade_count": len(closed),
                 "wins": sum(1 for t in closed if t.pnl_pct > 0),

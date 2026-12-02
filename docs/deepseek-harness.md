@@ -15,7 +15,7 @@ it stays out of the operator's way — the Explorer/Backtest/Paper surface keeps
 its usual shape:
 
 ```
-Explorer | Backtest | Paper | Replay | Patterns | Indicators | Builder | Laya |
+Explorer | Backtest | Paper | Replay | Patterns | Indicators | Builder |
 System | Settings | Hermes | Kronos | Documentation | Tasks
 ```
 

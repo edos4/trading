@@ -867,8 +867,8 @@ class PaperAccount:
             self.consumed_anchors.add(key)
             return True, "Queued for the next observed bar open (historical simulation)."
 
-    def fill_pending(self, symbol, timeframe, candle, store, recheck=None, entry_check=None):
-        from core.execution import opening_candidate, opening_observation
+    def fill_pending(self, symbol, timeframe, candle, store, entry_check=None):
+        from core.execution import opening_candidate
         from core.candle_validation import candle_error
         if candle_error(candle):
             return []  # Retry the observation; do not consume a valid pending order.
@@ -887,14 +887,6 @@ class PaperAccount:
                         continue
                     if entry_check is not None:
                         entry_check(candidate)
-                    assessment = signal.laya_assessment or {}
-                    if assessment.get("mode") == "filter":
-                        if recheck is None:
-                            raise ValueError("Laya filter requires a fresh execution assessment")
-                        verdict = recheck(candidate, opening_observation(candle, self.market))
-                        if verdict.get("outcome") != "allow":
-                            raise ValueError("Laya execution assessment did not allow this entry")
-                        candidate.laya_assessment = {**assessment, **verdict}
                     point = replace(candle, open=candle.open, high=candle.open,
                                     low=candle.open, close=candle.open)
                     ok, reason = self._open_position_locked(candidate, point, store, at_open=True)
@@ -905,7 +897,7 @@ class PaperAccount:
                         # returning it to the scanner's filled-event logger.
                         position = self.positions[symbol][-1]
                         for field in ("trade_id", "signal_id", "resolved_rules", "execution_model",
-                                      "decision_date", "entry_fee_paid", "kronos_evidence", "laya_assessment",
+                                      "decision_date", "entry_fee_paid", "kronos_evidence",
                                       "execution_risk"):
                             setattr(signal, field, deepcopy(getattr(position, field, None)))
                         signal.price, signal.qty = position.entry_price, position.qty
@@ -1719,6 +1711,10 @@ class PaperAccount:
             raise ValueError("Unsupported paper execution model")
         # Old positions retain their trade-level legacy model; all new entries use causal rules.
         acct.execution_model = "causal-v1"
+        # Tolerate pending entries saved under a retired TradeSignal schema.
+        import dataclasses
+
+        known = {f.name for f in dataclasses.fields(TradeSignal)}
         for raw in data.get("pending_entries", []):
             raw = dict(raw)
             raw["signal_bar_timestamp"] = datetime.fromisoformat(raw["signal_bar_timestamp"])
@@ -1726,7 +1722,8 @@ class PaperAccount:
                 raise ValueError("Pending entry timestamp must be aware")
             if raw.get("setup_key"):
                 raw["setup_key"] = tuple(raw["setup_key"])
-            acct.pending_entries.append(TradeSignal(**raw))
+            acct.pending_entries.append(
+                TradeSignal(**{k: v for k, v in raw.items() if k in known}))
         acct.consumed_anchors = {(a, b, c, tuple(d)) for a, b, c, d in data.get("consumed_anchors", [])}
         acct.order_events = list(data.get("order_events", []))
         acct.cash = data.get("cash", acct.initial_capital)
