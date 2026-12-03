@@ -1,0 +1,19 @@
+[Unit]
+Description=Prepare the delegated cgroup v2 subtree for the candidate sandbox
+Documentation=file://@ROOT_DIR@/docs/pattern-editor-operations.md
+# NOTE: do NOT add `After=default.target`. This unit is WantedBy=default.target,
+# so ordering after it is circular; combined with trading-web pulling this unit
+# in (Wants/After) and hermes-gateway pulling trading-web in, it forms
+# default.target -> pattern-edit-cgroup -> trading-web -> hermes-gateway ->
+# default.target. systemd breaks that cycle by deleting a start job, which is
+# how the Hermes gateway used to be silently skipped at boot. Re-run
+# scripts/sandbox.sh after each reboot: the cgroup subtree is not persistent.
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+WorkingDirectory=@ROOT_DIR@
+ExecStart=@ROOT_DIR@/scripts/sandbox.sh
+
+[Install]
+WantedBy=default.target
