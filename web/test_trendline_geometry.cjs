@@ -31,6 +31,15 @@ class Element {
   addEventListener() {}
   appendChild(child) { this.children.push(child); child.parentElement = this; }
   append(...children) { children.forEach(child => this.appendChild(child)); }
+  insertSection() {
+    const child = new Element(this.ownerDocument);
+    this.append(child);
+    return child;
+  }
+  createTHead() { return this.insertSection(); }
+  createTBody() { return this.insertSection(); }
+  insertRow() { return this.insertSection(); }
+  insertCell() { return this.insertSection(); }
   replaceChildren(...children) { this.children = []; this.append(...children); }
   get offsetTop() {
     return this.parentElement?.children.slice(0, this.parentElement.children.indexOf(this))
@@ -648,4 +657,43 @@ for (const [index, offset] of [29, 41].entries()) {
 assert.ok(dashes.some(value => value.join() === "6,4"));
 window.TVChart.unmount();
 
-console.log('Bundled-library rail geometry, fill markers, risk and target areas, and pane lifecycle checks passed');
+const bands = {upper: 2, lower: -2, positive: '#32ffd1', negative: '#ff4551',
+  up_column: '#1d977d', down_column: '#c72c43', zero: '#8892a8'};
+const zValues = [0, 2.12, 2.06], momenta = [0, 2.12, -0.06];
+const chartData = values => fvgBars.map(({time}, i) => ({time, value: values[i]}));
+const metrics = fvgBars.map(({time}, i) => ({time, metrics: [
+  {name: "Z-Score", value: zValues[i], change: momenta[i]},
+  {name: "Momentum", value: momenta[i], change: i === 0 ? null : momenta[i] - momenta[i - 1]},
+]}));
+window.TVChart.mountCustom(host, {
+  layout: 'oscillator', session_tz: 'America/New_York', candles: {'4h': fvgBars},
+  panels: [{id: 'z-reversion', interval: '4h', palette, oscillator: {style: 'quantalgo', band_limit: 4, bands,
+    line: {data: chartData(zValues)}, histogram: {data: chartData(momenta.map(n => 3 * n))},
+    table: {columns: ['Metric', 'Value', 'Trend', 'Change'], rows: metrics}}}],
+}, {evidence: {'4h_time': fvgBars[0].time}});
+flushLayouts();
+const oscillatorPane = charts.at(-1), [columns, score] = oscillatorPane.allSeries;
+assert.equal(columns.kind, 'Histogram');
+assert.equal(columns.data.at(-1).value, -0.18);
+assert.equal(score.data[0].color, bands.negative);
+const oscillatorTable = host.children[0].children[0].children.at(-1).children[0];
+const [scoreRow, momentumRow] = oscillatorTable.children[1].children;
+const cellText = row => row.children.map(cell => cell.textContent);
+assert.deepEqual(cellText(scoreRow), ['Z-Score', '0.00', '↓', '+0.00']);
+assert.deepEqual(cellText(momentumRow), ['Momentum', '0.00', '↓', '—']);
+for (const listener of oscillatorPane.crosshairHandlers) listener({time: fvgBars.at(-1).time});
+assert.deepEqual(cellText(scoreRow), ['Z-Score', '2.06', '↑', '-0.06']);
+assert.deepEqual(cellText(momentumRow), ['Momentum', '-0.06', '↓', '-2.18']);
+const gradientStops = [], gradientBounds = [];
+score.primitives[0].paneViews()[0].renderer().draw({useMediaCoordinateSpace(draw) {
+  draw({context: {save() {}, restore() {}, fillRect() {},
+    createLinearGradient(x1, y1, x2, y2) {
+      gradientBounds.push([y1, y2]);
+      return {addColorStop(offset, color) { gradientStops.push(color); }};
+    }}});
+}});
+assert.deepEqual(gradientBounds, [[2, 4], [-2, -4]].map(levels => levels.map(score.priceToCoordinate)));
+assert.deepEqual(gradientStops, [bands.positive + '66', bands.positive + '00', bands.negative + '66', bands.negative + '00']);
+window.TVChart.unmount();
+
+console.log('Bundled-library rail geometry, fill markers, oscillator readings and bands, and pane lifecycle checks passed');

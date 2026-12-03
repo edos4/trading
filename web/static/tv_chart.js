@@ -414,7 +414,7 @@ window.TVChart = (function createTVChart(preferences = {}) {
     }
   }
 
-  function mountOscillator(card, panel, scaleOptions, selectedTime) {
+  function mountOscillator(card, panel, scaleOptions, selectedTime, sessionZone) {
     const osc = panel.oscillator;
     const host = card.ownerDocument.createElement("div");
     host.className = "exp-custom-pane exp-oscillator";
@@ -422,6 +422,9 @@ window.TVChart = (function createTVChart(preferences = {}) {
     const table = card.ownerDocument.createElement("table");
     table.className = "exp-oscillator-table";
     table.setAttribute("aria-label", "Oscillator readings");
+    const caption = panel.trade_focus ? table.createCaption() : null;
+    const formatClose = caption && new Intl.DateTimeFormat(undefined, {timeZone: sessionZone,
+      month: "short", day: "numeric", hour: "numeric", minute: "2-digit", timeZoneName: "short"});
     const headings = table.createTHead().insertRow();
     for (const heading of osc.table.columns) {
       const cell = card.ownerDocument.createElement("th");
@@ -437,23 +440,48 @@ window.TVChart = (function createTVChart(preferences = {}) {
     });
     host.append(table);
     const band = osc.bands;
+    const quantAlgo = osc.style === "quantalgo";
+    const positive = value => quantAlgo ? value > 0 : value >= 0;
     const pane = LightweightCharts.createChart(host, scaleOptions);
-    const z = pane.addLineSeries({color: band.positive, lineWidth: 2, priceLineVisible: false, lastValueVisible: false});
-    const columns = pane.addHistogramSeries({color: band.up_column, priceLineVisible: false, lastValueVisible: false});
-    z.setData(osc.line.data.map(row => ({...row, color: row.value >= 0 ? band.positive : band.negative})));
+    const columnOptions = {color: band.up_column, priceLineVisible: false, lastValueVisible: false};
+    let columns = quantAlgo ? pane.addHistogramSeries(columnOptions) : null;
+    const z = pane.addLineSeries({color: band.positive, lineWidth: quantAlgo ? 3 : 2, priceLineVisible: false, lastValueVisible: false});
+    columns ??= pane.addHistogramSeries(columnOptions);
+    z.setData(osc.line.data.map(row => ({...row, color: positive(row.value) ? band.positive : band.negative})));
     columns.setData(osc.histogram.data.map(row => row.value == null ? {time: row.time} :
-      {...row, color: row.value >= 0 ? band.up_column : band.down_column}));
+      {...row, color: positive(row.value) ? band.up_column : band.down_column}));
     for (const guide of panel.guides || []) {
       pane.addLineSeries({color: "#f1cb70", lineWidth: 2, priceLineVisible: false, lastValueVisible: false})
         .setData(guide.z);
     }
-    for (const [price, color] of [[0, band.zero], [band.upper, band.positive], [band.lower, band.negative]]) {
+    const levels = [[0, band.zero]];
+    if (!quantAlgo) levels.push([band.upper, band.positive], [band.lower, band.negative]);
+    for (const [price, color] of levels) {
       z.createPriceLine({price, color, lineStyle: 2, lineWidth: 1, axisLabelVisible: true});
+    }
+    for (const level of osc.trade_levels || []) {
+      z.createPriceLine({...level, lineStyle: 2, lineWidth: 1, axisLabelVisible: true});
     }
     const overlay = (series, paint) => attachPainter(series, paint, "bottom");
     overlay(z, ({context, mediaSize}) => {
       const upper = z.priceToCoordinate(band.upper), lower = z.priceToCoordinate(band.lower);
       if (upper == null || lower == null) return;
+      if (quantAlgo) {
+        const scale = pane.timeScale();
+        const left = scale.timeToCoordinate(osc.line.data[0].time);
+        const right = scale.timeToCoordinate(osc.line.data.at(-1).time);
+        if (left == null || right == null) return;
+        for (const [edge, limit, color] of [[upper, osc.band_limit, band.positive], [lower, -osc.band_limit, band.negative]]) {
+          const outer = z.priceToCoordinate(limit);
+          if (outer == null || outer === edge) continue;
+          const fade = context.createLinearGradient(0, edge, 0, outer);
+          fade.addColorStop(0, color + "66");
+          fade.addColorStop(1, color + "00");
+          context.fillStyle = fade;
+          context.fillRect(left, edge, right - left, outer - edge);
+        }
+        return;
+      }
       context.fillStyle = band.positive + "18";
       context.fillRect(0, 0, mediaSize.width, upper);
       context.fillStyle = band.negative + "18";
@@ -461,14 +489,22 @@ window.TVChart = (function createTVChart(preferences = {}) {
     });
     const readings = new Map(osc.table.rows.map(row => [row.time, row]));
     const select = time => {
-      const row = readings.get(time) || osc.table.rows.at(-1);
+      const row = readings.get(time) || readings.get(selectedTime) || osc.table.rows.at(-1);
+      if (caption) {
+        const label = row.time === panel.trade_focus.time ? panel.trade_focus.label : "4h close";
+        caption.textContent = label + " · " + formatClose.format(row.first_known_at * 1000);
+      }
       row.metrics.forEach((metric, index) => {
-        const sign = value => value == null || value === 0 ? band.zero : value > 0 ? band.positive : band.negative;
+        const sign = (value, isChange) => {
+          if (value == null || (!quantAlgo && value === 0)) return band.zero;
+          return (isChange ? value >= 0 : value > 0) ? band.positive : band.negative;
+        };
         const value = n => n == null ? "—" : n.toFixed(2);
-        const items = [value(metric.value), metric.value > 0 ? "↑" : metric.value < 0 ? "↓" : "—",
-          (metric.change > 0 ? "+" : "") + value(metric.change)];
+        const trend = metric.value == null || (!quantAlgo && metric.value === 0) ? "—" : metric.value > 0 ? "↑" : "↓";
+        const items = [value(metric.value), trend,
+          (metric.change > 0 || (quantAlgo && metric.change === 0) ? "+" : "") + value(metric.change)];
         cells[index].forEach((cell, column) => {
-          cell.style.color = sign(column === 2 ? metric.change : metric.value);
+          cell.style.color = sign(column === 2 ? metric.change : metric.value, column === 2);
           cell.textContent = items[column];
         });
       });
@@ -485,7 +521,8 @@ window.TVChart = (function createTVChart(preferences = {}) {
     grid.className = spec.layout === "poster-grid" ? "exp-custom-chart exp-custom-poster" : "exp-custom-chart";
     el.replaceChildren(grid);
     const charts = [];
-    const selectedTime = record.evidence?.["4h_time"] ?? record.time ?? record.entry_bar_time ?? record.entry_time;
+    const focus = spec.panels.find(panel => panel.trade_focus)?.trade_focus;
+    const selectedTime = focus?.time ?? record.evidence?.["4h_time"] ?? record.time ?? record.entry_bar_time ?? record.entry_time;
     let gap;
     if (spec.source_id === "048-the-xau-cartel-1E25NS4grY") {
       const gaps = spec.panels.filter(panel => panel.id !== "fvg-retests").flatMap(panel =>
@@ -600,7 +637,16 @@ window.TVChart = (function createTVChart(preferences = {}) {
       const markers = (panel.markers || []).filter(marker => marker.price == null).map(marker => ({
         ...marker, shape: marker.shape === "triangleUp" ? "arrowUp" : marker.shape === "triangleDown" ? "arrowDown" : marker.shape,
       }));
-      if (marksTrade && (record.entry_time || record.exit_time || record.status === "filled")) {
+      if (panel.trade_focus) {
+        for (const marker of markers) {
+          const key = el.ownerDocument.createElement("span");
+          const shape = marker.shape === "circle" ? "●" : marker.shape === "arrowUp" ? "▲" : "▼";
+          key.textContent = shape + " " + marker.text;
+          key.style.color = marker.color;
+          legend.append(key);
+          marker.text = "";
+        }
+      } else if (marksTrade && (record.entry_time || record.exit_time || record.status === "filled")) {
         const entry = entryBar ?? record.timestamp;
         const short = record.action === "SELL";
         if (entry) markers.push({time: entry, shape: "circle", position: short ? "aboveBar" : "belowBar", color: "#77c9ff"});
@@ -634,7 +680,7 @@ window.TVChart = (function createTVChart(preferences = {}) {
       }
       charts.push({pane, series: price, interval: panel.interval,
         levels: new Map(bars.map(bar => [bar.time, bar.close])), bars});
-      if (panel.oscillator) charts.push(mountOscillator(card, panel, options, selectedTime));
+      if (panel.oscillator) charts.push(mountOscillator(card, panel, options, selectedTime, spec.session_tz));
     }
     for (const current of charts) {
       const follow = event => {
