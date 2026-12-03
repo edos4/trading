@@ -21,9 +21,10 @@ from core.experiments.contracts import BatchRequest, CheckpointName, ExpectedPar
 from core.experiments.git_export import GitExporter
 from core.experiments.service import get_service
 from core.experiments.store import Conflict
-from core.independent_experiments import exp_406_ema_panels
+from core.independent_experiments import exp_056_rolling_z, exp_406_ema_panels
 from core.market import default_market, get_market
 from web.auth import require_login
+from web.experiment_z_chart import trade_chart as z_trade_chart
 from utils.logger import log
 
 
@@ -497,6 +498,7 @@ def register_experiment_routes(app, templates, ctx) -> None:
                 if not saved:
                     raise KeyError(f"No saved {chosen} result for {symbol}")
                 digests = detail["provenance"].get("stream_digests", {}).get(symbol, {})
+                four_hour = None
                 for interval, digest in digests.items():
                     if interval not in saved["input_digests"]:
                         continue
@@ -506,7 +508,13 @@ def register_experiment_routes(app, templates, ctx) -> None:
                                                 saved["evidence"]["session_tz"])
                     if stream.digest != saved["input_digests"][interval]:
                         raise ValueError(f"Saved chart input does not match frozen {interval} history for {symbol}")
-                chart = _native_chart(saved, show_all_fills=not evidence, variant=evidence.get("variant"))
+                    if interval == "4h":
+                        four_hour = stream
+                if (source_id == exp_056_rolling_z.SOURCE_ID and saved.get("custom_chart")
+                        and evidence.get("record_kind") in {"trades", "holdout-trades"}):
+                    chart = z_trade_chart(saved, evidence, four_hour)
+                else:
+                    chart = _native_chart(saved, show_all_fills=not evidence, variant=evidence.get("variant"))
                 return {"custom_chart": chart, "coverage": saved["coverage"],
                         "study_label": source["native"]["label"], "replay_id": batch_id,
                         "event_evidence": evidence.get("evidence") or evidence.get("exit_trigger"),
