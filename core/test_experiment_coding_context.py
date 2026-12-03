@@ -123,3 +123,15 @@ def test_fix_and_run_summary_require_exact_revision_and_explicit_request(tmp_pat
         assert '"sample": "holdout"' in with_run["input"] and '"net_pnl": 5' in with_run["input"]
         with pytest.raises(ValueError, match="different revision"):
             freeze_context(service, second, "Include the selected holdout summary", run=reference)
+
+
+def test_every_ready_folder_assembles_its_coding_input(tmp_path):
+    """Excerpt boundaries follow the trusted replay source instead of fixed strings."""
+    service = ExperimentService(ExperimentStore(tmp_path))
+    ready = [entry for entry in service.catalog() if entry["availability"] == "ready"]
+    for entry in ready:
+        expected = parent(service, entry["number"])
+        _, context = frozen(service, expected, "Tighten the entry trigger")
+        assert "core/experiments/replay.py:replay" in context["input"]
+        assert context["manifest"]["items"], entry["id"]
+

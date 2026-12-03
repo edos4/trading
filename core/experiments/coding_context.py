@@ -1,6 +1,7 @@
 """Assemble an immutable, source-scoped input for one strategy coding request."""
 from __future__ import annotations
 
+import ast
 import hashlib
 import inspect
 import json
@@ -15,7 +16,7 @@ from pydantic import BaseModel, ConfigDict, Field
 from core.experiments import adapters, replay, rules
 from core.experiments.contracts import EDITABLE_FILES, ExpectedParent
 from core.experiments.seeds import reviewed_references
-from core.experiments.strategy_validation import PYTHON_CONTRACT, PYTHON_VERSION
+from core.experiments.strategy_validation import PYTHON_CONTRACT, PYTHON_VERSION, RESEARCH_POLICY, SPY_POLICY
 
 if TYPE_CHECKING:
     from core.experiments.service import ExperimentService
@@ -86,20 +87,56 @@ def _checked_document(source: dict, name: str, expected: str, path: str) -> _Ite
     return _Item("Published source evidence", path, text)
 
 
+def _function_nodes(source: str) -> ast.FunctionDef:
+    function, = ast.parse(source).body
+    return function
+
+
+def _assignments(function: ast.FunctionDef, name: str) -> list[ast.Assign]:
+    """Every assignment to a local, in source order, wherever it is nested."""
+    found = [node for node in ast.walk(function) if isinstance(node, ast.Assign)
+             and any(isinstance(target, ast.Name) and target.id == name for target in node.targets)]
+    if not found:
+        raise ValueError(f"Trusted replay no longer assigns {name}")
+    return sorted(found, key=lambda node: node.lineno)
+
+
+def _nested(function: ast.FunctionDef, name: str) -> ast.FunctionDef:
+    for node in ast.walk(function):
+        if isinstance(node, ast.FunctionDef) and node.name == name:
+            return node
+    raise ValueError(f"Trusted replay no longer defines {name}")
+
+
+def _until(source: str, first: ast.AST, stop: ast.AST) -> str:
+    """Whole lines from ``first`` up to, excluding, ``stop``'s first line."""
+    return "\n".join(source.splitlines()[first.lineno - 1:stop.lineno - 1]).rstrip()
+
+
 def _replay_reference() -> str:
     source = inspect.getsource(replay.replay)
-    start = source.index("    common_warmup =")
-    until_controls = source.index("        if variant.policy.get(\"research_execution\")", start)
-    return source[start:until_controls].rstrip()
+    function = _function_nodes(source)
+    control = min((node for node in ast.walk(function) if isinstance(node, ast.If)
+                   and "research_execution" in (ast.get_source_segment(source, node.test) or "")),
+                  key=lambda node: node.lineno)
+    return _until(source, _assignments(function, "common_warmup")[0], control)
+
+
+def _bracket_reference() -> str:
+    """The nested setup/borrow stop-and-target decision owned by trusted replay."""
+    source = inspect.getsource(replay._variant)
+    guard = next(node for node in _nested(_function_nodes(source), "check_bracket").body
+                 if isinstance(node, ast.If)
+                 and "short_bracket" in (ast.get_source_segment(source, node.test) or ""))
+    return "\n".join(source.splitlines()[guard.lineno - 1:guard.end_lineno]).rstrip()
 
 
 def _execution_reference(policy: str) -> str:
     source = inspect.getsource(replay._variant)
-    start = source.index("            exit_signal = bool(variant.exit[i])")
-    exits = source[start:source.index("            can_add =", start)].rstrip()
-    if policy == "spy-breakout-v3":
-        start = source.index("    def decision_quantity(")
-        sizing = source[start:source.index("    def borrow_charge(", start)].rstrip()
+    function = _function_nodes(source)
+    exits = _until(source, _assignments(function, "exit_signal")[0], _assignments(function, "can_add")[0])
+    if policy == SPY_POLICY:
+        sizing = _until(source, _nested(function, "decision_quantity"), _nested(function, "borrow_charge"))
         return sizing + "\n\n" + exits
     return exits
 
@@ -119,12 +156,9 @@ def _format_items(source: dict, bundle_format: str, policy: str | None) -> list[
                      for key, text in reviewed_references(source["number"]).items())
         items.append(_Item("Trusted replay excerpt", "core/experiments/replay.py:replay", _replay_reference()))
         if policy in {adapters.TRADE_DNA_POLICY, adapters.SETUP_POLICY, adapters.PYRAMID_POLICY}:
-            execution = inspect.getsource(replay._variant)
-            start = execution.index("        if (short_bracket or variant.policy.get(")
-            end = execution.index('        if variant.kind == "trades":', start)
-            items.append(_Item("Trusted execution policy excerpt", "core/experiments/replay.py:_variant",
-                               execution[start:end].rstrip()))
-        if policy in {"spy-breakout-v3", "research-hold20-v3"}:
+            items.append(_Item("Trusted execution policy excerpt", "core/experiments/replay.py:check_bracket",
+                               _bracket_reference()))
+        if policy in {SPY_POLICY, RESEARCH_POLICY}:
             items.append(_Item("Trusted execution policy excerpt", "core/experiments/replay.py:_variant",
                                _execution_reference(policy)))
     return items
