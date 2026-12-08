@@ -12,8 +12,8 @@ fetchable symbols still missing, and polling has to continue until a pass
 inserts nothing (bounded by MAX_SESSION_RETRY_PASSES). Saturday is in the
 schedule because this host is 13h ahead of ET: Friday's US cash close (16:30 ET)
 lands on Saturday 05:30 Asia/Manila, where a Mon–Fri server-local schedule has no
-tick at all — Friday's session would then stay missing until the next Tuesday
-tick, and the Saturday weekly Kronos job would fail its US freshness gate.
+tick at all. Weekend ticks continue under `_weekend_due()` so Friday's illiquid
+tail settles before the Tuesday weekly Kronos run rather than leaving it stale.
 Idempotent marked block; flock so a long Yahoo pass cannot overlap the next tick.
 """
 
@@ -32,13 +32,34 @@ MARKER_END = "# --- stocks_history-update-db END ---"
 _NY_TZ = ZoneInfo("America/New_York")
 # Wall-clock is NY inside is_due(); */15 is server-local and DST-safe.
 # Saturday is required on an Asia/Manila host: Friday's US close (16:30 ET) is
-# Saturday 05:30 PHT, the only tick that can ingest Friday's session before the
-# Saturday weekly Kronos run. is_due() still rejects NY weekends and pre-close ticks.
+# Saturday 05:30 PHT, the first tick that can ingest Friday's session. Weekend
+# ticks are then gated by `_weekend_due` (retry ledger), not rejected outright.
 CRON_SCHEDULE = "*/15 * * * 1-6"
 # How many passes may re-poll a session the stamp already reached (see
 # `session_still_filling`): each one must have inserted bars to earn the next.
 MAX_SESSION_RETRY_PASSES = 4
+# Friday's US session is the one the Saturday weekly Kronos job needs, and the
+# provider publishes its illiquid tail only over the following two days. Weekend
+# ticks therefore keep polling the last closed session far past the weekday
+# budget, still bounded: every extra pass must insert a bar to earn the next.
+MAX_WEEKEND_RETRY_PASSES = 30
 _UNSET = object()
+
+
+def _weekend_due(last: date, market: str) -> bool:
+    """True while a weekend/holiday tail has never been polled or is still filling.
+
+    No NY/Manila weekday tick can reach the just-closed Friday session, so a
+    weekend tick is the only chance to finish its tail before Monday. The retry
+    ledger bounds it: a pass that inserted nothing is the provider saying it has
+    nothing more to give.
+    """
+    from data.history_stamp import read_attempt
+
+    state = read_attempt(market)
+    if state is None or state.session != last:
+        return True
+    return state.inserted > 0 and state.passes < MAX_WEEKEND_RETRY_PASSES
 
 
 def _app_root() -> Path:
@@ -51,9 +72,15 @@ def is_due(
     *,
     market: str = "us",
 ) -> bool:
-    """True after that market's close on a weekday when the stamp is behind."""
+    """True after that market's close on a weekday when the stamp is behind.
+
+    Weekend and holiday ticks are due only while the last closed session's tail
+    is still filling (``_weekend_due``): that is when Friday's US tail, which the
+    Saturday weekly job needs, can still be completed before Monday.
+    """
     from data.update import _last_trading_date
 
+    weekend = False
     if market == "ph":
         tz = ZoneInfo("Asia/Manila")
         now = now or datetime.now(tz=tz)
@@ -62,8 +89,8 @@ def is_due(
         else:
             now = now.astimezone(tz)
         if now.weekday() >= 5:
-            return False
-        if now.hour < 15 or (now.hour == 15 and now.minute < 30):
+            weekend = True
+        elif now.hour < 15 or (now.hour == 15 and now.minute < 30):
             return False
     else:
         now = now or datetime.now(tz=_NY_TZ)
@@ -72,14 +99,16 @@ def is_due(
         else:
             now = now.astimezone(_NY_TZ)
         if now.weekday() >= 5:
+            weekend = True
+        elif now.hour < 16 or (now.hour == 16 and now.minute < 30):
             return False
-        if now.hour < 16 or (now.hour == 16 and now.minute < 30):
-            return False
+    last = _last_trading_date(now, market)
+    if weekend:
+        return _weekend_due(last, market)
     if stamp is _UNSET:
         from data.history_stamp import read_stamp
 
         stamp = read_stamp(market=market)
-    last = _last_trading_date(now, market)
     if stamp is not None and stamp >= last:
         return session_still_filling(last, market)
     return True

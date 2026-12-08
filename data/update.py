@@ -29,6 +29,8 @@ from __future__ import annotations
 
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import date, datetime
+import json
+from pathlib import Path
 from zoneinfo import ZoneInfo
 
 from tqdm import tqdm
@@ -38,6 +40,34 @@ from utils.logger import log
 
 # Yahoo chart fetches; 8 keeps the 17k-symbol pass under ~1h without hammering.
 _FETCH_WORKERS = 3
+# A symbol that returned no bar for the session is retried only every Nth pass:
+# the provider publishes its illiquid tail hours later, and re-walking the same
+# misses every pass is what made one full pass take ~2h15m.
+_MISS_RETRY_EVERY = 4
+_MISSES_NAME = "provider_misses.json"
+
+
+def _misses_path() -> Path:
+    return Path(__file__).resolve().parent.parent / "logs" / _MISSES_NAME
+
+
+def _load_misses() -> dict:
+    try:
+        return json.loads(_misses_path().read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
+def _save_misses(state: dict) -> None:
+    """Best-effort write; a cache failure must never break ingestion."""
+    try:
+        path = _misses_path()
+        path.parent.mkdir(parents=True, exist_ok=True)
+        tmp = path.with_suffix(".tmp")
+        tmp.write_text(json.dumps(state), encoding="utf-8")
+        tmp.replace(path)
+    except OSError:
+        pass
 
 
 def _last_trading_date(now: datetime | None = None, market: str = "us") -> date:
@@ -107,6 +137,26 @@ def _fetch_fallback(
             stale.append(s)
     stale.sort(key=lambda s: s["last_bar_ts"] or 0, reverse=True)
 
+    session_key = ",".join(f"{m}:{int(targets[m])}" for m in ("us", "ph"))
+    cache = _load_misses()
+    if cache.get("session") == session_key:
+        passes = int(cache.get("passes", 0)) + 1
+        misses = cache.get("misses") or {}
+    else:
+        passes, misses = 1, {}
+    if misses and passes % _MISS_RETRY_EVERY != 0:
+        before = len(stale)
+        stale = [
+            s for s in stale
+            if s["symbol"] not in set(misses.get((s.get("market") or "us").lower(), ()))
+        ]
+        skipped = before - len(stale)
+        if skipped:
+            log.info(
+                f"update | pass {passes}: skipped {skipped} symbol(s) already missed "
+                f"this session by the provider"
+            )
+
     to_fetch = stale if fetch_limit is None else stale[:fetch_limit]
 
     if not to_fetch:
@@ -132,10 +182,13 @@ def _fetch_fallback(
             own.close()
 
     workers = max(1, min(_FETCH_WORKERS, len(to_fetch)))
+    zero: list[tuple[str, str]] = []
+    filled: list[tuple[str, str]] = []
     with ThreadPoolExecutor(max_workers=workers) as pool:
         futs = {pool.submit(_one, sym): sym for sym in to_fetch}
         for fut in tqdm(as_completed(futs), total=len(futs), desc="Fetch fallback", unit="symbol"):
             sym = futs[fut]
+            market = (sym.get("market") or "us").lower()
             try:
                 n = fut.result()
             except Exception as exc:
@@ -144,8 +197,20 @@ def _fetch_fallback(
             if n:
                 fetched += 1
                 new_bars += n
-                market = (sym.get("market") or "us").lower()
                 inserted_by_market[market] = inserted_by_market.get(market, 0) + n
+                filled.append((market, sym["symbol"]))
+            else:
+                zero.append((market, sym["symbol"]))
+    merged = {m: set(misses.get(m, ())) for m in ("us", "ph")}
+    for market, symbol in zero:
+        merged[market].add(symbol)
+    for market, symbol in filled:
+        merged[market].discard(symbol)
+    _save_misses({
+        "session": session_key,
+        "passes": passes,
+        "misses": {m: sorted(v) for m, v in merged.items()},
+    })
     conn.commit()
     return fetched, new_bars, inserted_by_market
 
