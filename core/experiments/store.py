@@ -15,7 +15,7 @@ import uuid
 import zlib
 from contextlib import contextmanager
 from pathlib import Path
-from typing import Iterator, Sequence
+from typing import Iterator, Literal, Sequence
 
 from pydantic import TypeAdapter
 
@@ -109,6 +109,13 @@ class ExperimentStore:
                 CREATE TABLE IF NOT EXISTS experiment_workspaces (
                     source_id TEXT PRIMARY KEY, draft_id TEXT NOT NULL,
                     baseline_id TEXT NOT NULL);
+                CREATE TABLE IF NOT EXISTS experiment_adjustment_sessions (
+                    source_id TEXT NOT NULL, id TEXT NOT NULL, draft_id TEXT NOT NULL,
+                    baseline_id TEXT NOT NULL, created REAL NOT NULL, PRIMARY KEY(source_id,id));
+                CREATE TABLE IF NOT EXISTS experiment_adjustment_session_jobs (
+                    job_id TEXT PRIMARY KEY, session_id TEXT NOT NULL);
+                CREATE INDEX IF NOT EXISTS experiment_adjustment_session_jobs_lookup
+                    ON experiment_adjustment_session_jobs(session_id, job_id);
                 CREATE TABLE IF NOT EXISTS experiment_revisions (
                     source_id TEXT NOT NULL, revision_id TEXT NOT NULL,
                     parent_id TEXT, notes_md BLOB NOT NULL, strategy_py BLOB,
@@ -171,8 +178,12 @@ class ExperimentStore:
             con.close()
 
     @staticmethod
-    def _workspace(con: sqlite3.Connection, source_id: str) -> ExperimentWorkspace:
-        row = con.execute("SELECT * FROM experiment_workspaces WHERE source_id=?", (source_id,)).fetchone()
+    def _workspace(con: sqlite3.Connection, source_id: str, session_id: str | None = None) -> ExperimentWorkspace:
+        if session_id:
+            row = con.execute("""SELECT source_id,draft_id,baseline_id FROM experiment_adjustment_sessions
+                WHERE source_id=? AND id=?""", (source_id, session_id)).fetchone()
+        else:
+            row = con.execute("SELECT * FROM experiment_workspaces WHERE source_id=?", (source_id,)).fetchone()
         if row is None:
             raise KeyError("Experiment workspace not found")
         return ExperimentWorkspace(**dict(row))
@@ -252,9 +263,42 @@ class ExperimentStore:
                                 (previous_id, revision_id, previous_id, revision_id, source_id))
             return self._workspace(con, source_id)
 
-    def workspace(self, source_id: str) -> ExperimentWorkspace:
+    def workspace(self, source_id: str, session_id: str | None = None) -> ExperimentWorkspace:
         with self.connect() as con:
-            return self._workspace(con, source_id)
+            return self._workspace(con, source_id, session_id)
+
+    def adjustment_sessions(self, source_id: str) -> list[dict]:
+        with self.connect() as con:
+            return [dict(row) for row in con.execute("""SELECT s.id,s.created,(
+                    SELECT substr(m.content,1,320) FROM experiment_adjustment_session_jobs sj
+                    JOIN experiment_coding_jobs j ON j.id=sj.job_id
+                    JOIN experiment_revision_messages m ON m.source_id=j.source_id AND m.revision_id=j.candidate_id
+                    WHERE sj.session_id=s.id AND j.source_id=s.source_id AND j.selected=1 AND m.role='user'
+                    ORDER BY m.message_id LIMIT 1
+                ) AS title FROM experiment_adjustment_sessions s
+                WHERE s.source_id=? ORDER BY s.created, s.id""", (source_id,))]
+
+    def create_adjustment_session(self, source_id: str, from_session: str | None = None) -> str:
+        session_id = uuid.uuid4().hex
+        with self.connect() as con:
+            con.execute("BEGIN IMMEDIATE")
+            baseline = self._workspace(con, source_id, from_session).baseline_id
+            con.execute("INSERT INTO experiment_adjustment_sessions VALUES(?,?,?,?,?)",
+                        (source_id, session_id, baseline, baseline, time.time()))
+        return session_id
+
+    def adjustment_messages(self, source_id: str, revision_id: str,
+                            session_id: str | None = None) -> list[RevisionMessage]:
+        if session_id is None:
+            return self.branch_messages(source_id, revision_id, exclude_sessions=True)
+        with self.connect() as con:
+            rows = con.execute("""SELECT m.message_id,m.revision_id,m.role,m.content
+                FROM experiment_adjustment_session_jobs s
+                JOIN experiment_coding_jobs j ON j.id=s.job_id
+                JOIN experiment_revision_messages m ON m.source_id=j.source_id AND m.revision_id=j.candidate_id
+                WHERE j.source_id=? AND s.session_id=? AND j.selected=1 ORDER BY m.message_id""",
+                (source_id, session_id))
+            return [RevisionMessage(**dict(row)) for row in rows]
 
     def revision(self, source_id: str, revision_id: str) -> ExperimentRevision:
         with self.connect() as con:
@@ -268,7 +312,7 @@ class ExperimentStore:
                 ORDER BY message_id""", (source_id, revision_id))
             return [RevisionMessage(**dict(row)) for row in rows]
 
-    def branch_messages(self, source_id: str, revision_id: str) -> list[RevisionMessage]:
+    def branch_messages(self, source_id: str, revision_id: str, *, exclude_sessions: bool = False) -> list[RevisionMessage]:
         with self.connect() as con:
             rows = con.execute("""WITH RECURSIVE lineage(revision_id, parent_id) AS (
                 SELECT revision_id, parent_id FROM experiment_revisions WHERE source_id=? AND revision_id=?
@@ -277,7 +321,10 @@ class ExperimentStore:
                     JOIN lineage ON r.revision_id=lineage.parent_id WHERE r.source_id=?
             ) SELECT message_id, messages.revision_id, role, content
             FROM experiment_revision_messages messages JOIN lineage USING (revision_id)
-            WHERE messages.source_id=? ORDER BY message_id""", (source_id, revision_id, source_id, source_id))
+            WHERE messages.source_id=? AND (NOT ? OR NOT EXISTS (
+                SELECT 1 FROM experiment_coding_jobs j JOIN experiment_adjustment_session_jobs s ON s.job_id=j.id
+                WHERE j.source_id=messages.source_id AND j.candidate_id=messages.revision_id))
+            ORDER BY message_id""", (source_id, revision_id, source_id, source_id, exclude_sessions))
             return [RevisionMessage(**dict(row)) for row in rows]
 
     def save_strategy_validation(self, report: dict) -> None:
@@ -339,55 +386,71 @@ class ExperimentStore:
 
     def _publish_candidate(self, con: sqlite3.Connection, expected: ExpectedParent, bundle: RevisionBundle, *,
                            model: str | None = None, messages: Sequence[RevisionMessageInput] = (),
-                           revision_id: str | None = None) -> tuple[ExperimentRevision, bool]:
+                           revision_id: str | None = None, session_id: str | None = None) -> tuple[ExperimentRevision, bool]:
         parent = self._revision(con, expected.source_id, expected.revision_id)
         candidate = self._insert_revision(con, parent.source_id, parent.revision_id, bundle, parent.pins,
                                           model=model, messages=messages, revision_id=revision_id)
-        updated = con.execute("""UPDATE experiment_workspaces SET draft_id=?
-            WHERE source_id=? AND draft_id=?""", (candidate.revision_id, parent.source_id, parent.revision_id))
-        return candidate, updated.rowcount == 1
+        selected = self._move_workspace(con, expected, "draft_id", candidate.revision_id, session_id)
+        return candidate, selected
 
-    def _current_workspace(self, con: sqlite3.Connection, expected: ExpectedParent) -> ExperimentWorkspace:
-        workspace = self._workspace(con, expected.source_id)
+    @staticmethod
+    def _move_workspace(con: sqlite3.Connection, expected: ExpectedParent, field: Literal["draft_id", "baseline_id"],
+                        revision_id: str, session_id: str | None) -> bool:
+        if session_id:
+            updated = con.execute(f"""UPDATE experiment_adjustment_sessions SET {field}=?
+                WHERE source_id=? AND draft_id=? AND id=?""",
+                (revision_id, expected.source_id, expected.revision_id, session_id))
+        else:
+            updated = con.execute(f"""UPDATE experiment_workspaces SET {field}=?
+                WHERE source_id=? AND draft_id=?""", (revision_id, expected.source_id, expected.revision_id))
+        return updated.rowcount == 1
+
+    def _current_workspace(self, con: sqlite3.Connection, expected: ExpectedParent, session_id: str | None = None) -> ExperimentWorkspace:
+        workspace = self._workspace(con, expected.source_id, session_id)
         if workspace.draft_id != expected.revision_id:
             raise Conflict("The selected experiment draft changed. Reload the workspace to continue.")
         return workspace
 
-    def save_revision(self, expected: ExpectedParent, name: str) -> ExperimentWorkspace:
+    def save_revision(self, expected: ExpectedParent, name: str, *, session_id: str | None = None) -> ExperimentWorkspace:
         """Name the exact selected revision and advance the saved baseline."""
         name = _checkpoint_name.validate_python(name.strip())
         with self.connect() as con:
             con.execute("BEGIN IMMEDIATE")
-            workspace = self._current_workspace(con, expected)
+            workspace = self._current_workspace(con, expected, session_id)
             con.execute("""INSERT INTO experiment_checkpoints VALUES(?,?,?)
                 ON CONFLICT(source_id, revision_id) DO UPDATE SET name=excluded.name""",
                         (workspace.source_id, workspace.draft_id, name))
-            con.execute("UPDATE experiment_workspaces SET baseline_id=? WHERE source_id=?",
-                        (workspace.draft_id, workspace.source_id))
-            return self._workspace(con, workspace.source_id)
+            self._move_workspace(con, expected, "baseline_id", workspace.draft_id, session_id)
+            return self._workspace(con, workspace.source_id, session_id)
 
-    def discard_draft(self, expected: ExpectedParent) -> ExperimentWorkspace:
+    def discard_draft(self, expected: ExpectedParent, session_id: str | None = None) -> ExperimentWorkspace:
         """Select the saved baseline while retaining the draft and its history."""
         with self.connect() as con:
             con.execute("BEGIN IMMEDIATE")
-            workspace = self._current_workspace(con, expected)
-            con.execute("UPDATE experiment_workspaces SET draft_id=baseline_id WHERE source_id=?",
-                        (workspace.source_id,))
-            return self._workspace(con, workspace.source_id)
+            workspace = self._current_workspace(con, expected, session_id)
+            self._move_workspace(con, expected, "draft_id", workspace.baseline_id, session_id)
+            return self._workspace(con, workspace.source_id, session_id)
 
-    def select_candidate(self, expected: ExpectedParent, revision_id: str) -> ExperimentWorkspace:
+    def select_candidate(self, expected: ExpectedParent, revision_id: str, *, session_id: str | None = None) -> ExperimentWorkspace:
         with self.connect() as con:
             con.execute("BEGIN IMMEDIATE")
-            workspace = self._current_workspace(con, expected)
+            workspace = self._current_workspace(con, expected, session_id)
             self._revision(con, workspace.source_id, revision_id)
-            con.execute("UPDATE experiment_workspaces SET draft_id=? WHERE source_id=?", (revision_id, workspace.source_id))
-            return self._workspace(con, workspace.source_id)
+            job = con.execute("""SELECT j.id,s.session_id FROM experiment_coding_jobs j
+                LEFT JOIN experiment_adjustment_session_jobs s ON s.job_id=j.id
+                WHERE j.source_id=? AND j.candidate_id=?""", (workspace.source_id, revision_id)).fetchone()
+            if (job["session_id"] if job else None) != session_id:
+                raise KeyError("Candidate not found in this adjustment session")
+            self._move_workspace(con, expected, "draft_id", revision_id, session_id)
+            if session_id and job:
+                con.execute("UPDATE experiment_coding_jobs SET selected=1 WHERE id=?", (job["id"],))
+            return self._workspace(con, workspace.source_id, session_id)
 
-    def restore_revision(self, expected: ExpectedParent, checkpoint_id: str) -> ExperimentRevision:
+    def restore_revision(self, expected: ExpectedParent, checkpoint_id: str, *, session_id: str | None = None) -> ExperimentRevision:
         """Branch a new draft from an existing checkpoint, keeping the saved baseline."""
         with self.connect() as con:
             con.execute("BEGIN IMMEDIATE")
-            workspace = self._current_workspace(con, expected)
+            workspace = self._current_workspace(con, expected, session_id)
             if not con.execute("SELECT 1 FROM experiment_checkpoints WHERE source_id=? AND revision_id=?",
                                (workspace.source_id, checkpoint_id)).fetchone():
                 raise KeyError("Saved experiment revision not found")
@@ -399,8 +462,7 @@ class ExperimentStore:
             if validation:
                 report = {**unpacked(validation["report"]), "revision_id": draft.revision_id}
                 self._save_strategy_validation(con, report)
-            con.execute("UPDATE experiment_workspaces SET draft_id=? WHERE source_id=?",
-                        (draft.revision_id, workspace.source_id))
+            self._move_workspace(con, expected, "draft_id", draft.revision_id, session_id)
             return draft
 
     @staticmethod
@@ -462,11 +524,18 @@ class ExperimentStore:
                 ORDER BY created DESC LIMIT 1""", (candidate_batch, source_id)).fetchone()
             return dict(row) if row else None
 
-    def latest_revision_run(self, source_id: str) -> dict | None:
+    def latest_revision_run(self, source_id: str, session_id: str | None = None) -> dict | None:
         with self.connect() as con:
             row = con.execute("""SELECT r.batch_id,r.revision_id,b.state FROM experiment_revision_runs r
                 JOIN batches b ON b.id=r.batch_id LEFT JOIN experiment_comparisons c ON c.baseline_batch=b.id
-                WHERE r.source_id=? AND c.baseline_batch IS NULL ORDER BY b.created DESC LIMIT 1""", (source_id,)).fetchone()
+                WHERE r.source_id=? AND c.baseline_batch IS NULL AND (? IS NULL OR r.revision_id IN (
+                    SELECT draft_id FROM experiment_adjustment_sessions WHERE source_id=r.source_id AND id=?
+                    UNION SELECT baseline_id FROM experiment_adjustment_sessions WHERE source_id=r.source_id AND id=?
+                    UNION SELECT j.candidate_id FROM experiment_coding_jobs j
+                        JOIN experiment_adjustment_session_jobs s ON s.job_id=j.id
+                        WHERE j.source_id=r.source_id AND s.session_id=? AND j.selected=1
+                )) ORDER BY b.created DESC LIMIT 1""",
+                (source_id, session_id, session_id, session_id, session_id)).fetchone()
             return dict(row) if row else None
 
     def completed_revision_runs(self, source_id: str, revision_id: str) -> list[str]:

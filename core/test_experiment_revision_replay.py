@@ -102,7 +102,7 @@ def test_revision_replay_keeps_training_on_its_prefix(tmp_path, reviewed_tape, m
     service = ExperimentService(ExperimentStore(tmp_path))
     reference = _reference(service, 406)
     request = _request(reference, reviewed_tape, "prefix", holdout=reviewed_tape[1320]["date"], revision=reference)
-    source = service._freeze_revision(service.checked_source(reference.source_id), reference, request)["revision"]
+    source = service._freeze_revision(reference.source_id, reference, request)["revision"]
     original = replay(406, "SPY", frame(reviewed_tape), request, revision=source)
     changed = [dict(row) for row in reviewed_tape]
     for row in changed[1320:]:
@@ -197,7 +197,7 @@ def strategy(bars):
     current = service.open_workspace(folder)
     assert current.baseline_id != old.baseline_id
     req = _request(ref, reviewed_tape, "old-ph", market="ph", short_policy="exclude", symbols=["BDO"])
-    frozen = service._freeze_revision(source, ref, req)
+    frozen = service._freeze_revision(folder, ref, req)
     assert frozen["revision"]["files"]["strategy.py"] == strategy.decode()
     assert frozen["revision"]["allowed_sides"] == [-1, 1]
     assert frozen["adapter_version"] == "experiments-v5" and not frozen["requires_borrow"]

@@ -74,6 +74,7 @@ class SourcePins(BaseModel):
     model_config = ConfigDict(extra="forbid", frozen=True)
 
     writeup_sha256: Sha256
+    writeup_version_id: Annotated[int, Field(ge=2, le=2_147_483_647)] | None = None
     plan_sha256: Sha256
     execution_policy: Annotated[str, Field(min_length=1, max_length=160)] | None = None
     family_id: str | None = None

@@ -24,25 +24,32 @@ def sources() -> tuple[dict, ...]:
     return tuple(entries)
 
 
-def catalog(additional: tuple[dict, ...] = ()) -> list[dict]:
+def catalog(additional: tuple[dict, ...] = (), *,
+            writeups: dict[str, dict] | None = None, pinned_revision: bool = False) -> list[dict]:
+    """Resolve review pins for the supplied writeups and their runtime mode."""
     from core.experiments.adapters import definition
     from core.independent_experiments.registry import DESCRIPTORS, checked_descriptor
 
     reviewed = json.loads(MANIFEST.with_name("reviewed_sources.json").read_text())
+    writeups = writeups or {}
     output = []
-    for source in sources():
+    for baseline in sources():
+        source = _with_writeup_head(baseline, writeups)
         implementation = definition(source["number"])
         if implementation["availability"] == "blocked" and source["number"] not in {331,350,374,412,418,429,432,439}:
             gap = source.get("gaps", "").split("\n\n")[0].strip()
             implementation["blocker"] = gap or implementation["blocker"]
         if implementation["availability"] == "ready":
-            pinned = reviewed.get(str(source["number"]), {})
-            if any(pinned.get(name) != source[name] for name in ("writeup_sha256","plan_sha256")):
+            review = reviewed.get(str(source["number"]), {})
+            pinned = review.get("versions", {}).get(source["writeup_sha256"], review)
+            if any(pinned.get(name) != source[name] for name in ("writeup_sha256", "plan_sha256")):
                 implementation.update(availability="blocked", blocker="Writeup or integration plan changed; re-review the adapter and its source pins before running")
-            elif descriptor := checked_descriptor(source):
-                implementation["native"] = descriptor
-            elif source["id"] in DESCRIPTORS:
-                implementation.update(availability="blocked", blocker="Custom code must be reviewed against the current writeup")
+            elif not pinned_revision:
+                # Strategy revisions carry their own code rather than using the live native descriptor.
+                if descriptor := checked_descriptor(source):
+                    implementation["native"] = descriptor
+                elif source["id"] in DESCRIPTORS:
+                    implementation.update(availability="blocked", blocker="Custom code must be reviewed against the current writeup")
         output.append({
             **{key: value for key, value in source.items()
                if key not in {"writeup", "plan"}},
@@ -70,8 +77,21 @@ def catalog(additional: tuple[dict, ...] = ()) -> list[dict]:
         except ValueError:
             implementation = {"availability":"blocked", "kind":"blocked",
                               "blocker":"Generated documents or rules failed integrity/contract checks; regenerate before running"}
-        output.append({**{k:v for k,v in source.items() if k not in {"writeup", "plan"}}, **implementation})
+        current = _with_writeup_head(source, writeups)
+        if (implementation["availability"] == "ready" and source.get("rule_spec")
+                and current["writeup_sha256"] != source["writeup_sha256"]):
+            pinned = reviewed.get(source["id"], {}).get("versions", {}).get(current["writeup_sha256"], {})
+            if any(pinned.get(key) != current[key] for key in ("plan_sha256", "rule_spec_sha256")):
+                implementation.update(availability="blocked", blocker="Writeup edited since review; re-review the generated rules before running")
+        output.append({**{k:v for k,v in current.items() if k not in {"writeup", "plan"}}, **implementation})
     return output
+
+
+def _with_writeup_head(source: dict, writeups: dict[str, dict]) -> dict:
+    head = writeups.get(source["id"])
+    if not head:
+        return source
+    return {**source, "writeup_sha256": head["sha256"], "writeup_version_id": head["version"]}
 
 
 def source_by_id(source_id: str, additional: tuple[dict, ...] = ()) -> dict:

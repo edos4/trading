@@ -13,12 +13,12 @@ _PARTIAL = ("history_failed", "no_history", "no_in_range_bars", "insufficient_hi
 
 
 def start_comparison(service: ExperimentService, candidate_id: str, source_id: str, baseline_id: str,
-                     idempotency_key: str, *, background: bool = True) -> dict:
+                     idempotency_key: str, *, background: bool = True, session_id: str | None = None) -> dict:
     candidate = service.detail(candidate_id, source_id)
     saved = candidate["source"].get("revision")
     if not saved or candidate["run"]["state"] != "completed":
         raise Conflict("Finish a revision backtest before replaying its baseline")
-    workspace = service.store.workspace(source_id)
+    workspace = service.store.workspace(source_id, session_id)
     if baseline_id != workspace.baseline_id:
         raise Conflict("The saved baseline changed. Reload the comparison before retrying.")
     baseline = service.store.revision(source_id, baseline_id)
@@ -32,13 +32,13 @@ def start_comparison(service: ExperimentService, candidate_id: str, source_id: s
     reference = RevisionReference(source_id=source_id, revision_id=baseline_id, bundle_hash=baseline.bundle_hash)
     request = BatchRequest.model_validate({**candidate["request"], "source_ids": [source_id],
                                            "revision": reference.model_dump(), "history_batch_id": None, "idempotency_key": idempotency_key})
-    source = service._freeze_revision(service.checked_source(source_id), reference, request)
+    source = service._freeze_revision(source_id, reference, request)
     source["frozen_inputs"] = {"batch_id": candidate_id, "dataset_sha256": frozen["progress"]["dataset_sha256"]}
     batch_id, created = service.store.create(request.model_dump(mode="json"), [source],
                                               comparison=(candidate_id, source_id, baseline_id))
     if created:
         service._launch(batch_id, background=background)
-    return comparison_detail(service, candidate_id, source_id)
+    return comparison_detail(service, candidate_id, source_id, session_id=session_id)
 
 
 def _sample(summary: dict, name: str) -> dict:
@@ -75,11 +75,12 @@ def _basis_error(service: ExperimentService, candidate: dict, baseline: dict) ->
     return None
 
 
-def comparison_detail(service: ExperimentService, candidate_id: str, source_id: str) -> dict:
+def comparison_detail(service: ExperimentService, candidate_id: str, source_id: str, *,
+                      session_id: str | None = None) -> dict:
     candidate = service.detail(candidate_id, source_id)
     if not candidate["source"].get("revision"):
         raise ValueError("Select a saved revision backtest to compare strategies")
-    workspace = service.store.workspace(source_id)
+    workspace = service.store.workspace(source_id, session_id)
     selected = service.store.revision(source_id, workspace.baseline_id)
     pair = service.store.latest_comparison(candidate_id, source_id)
     baseline = service.detail(pair["baseline_batch"], source_id) if pair else None

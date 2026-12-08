@@ -169,6 +169,7 @@ def workspace_seed(source: dict) -> tuple[RevisionBundle, SourcePins]:
     files["notes.md"] = ("\n\n".join(sections) + "\n").encode()
     return RevisionBundle.from_files(files), SourcePins(
         writeup_sha256=source["writeup_sha256"], plan_sha256=source["plan_sha256"],
+        writeup_version_id=source.get("writeup_version_id"),
         execution_policy=source.get("policy_id") if ready else None,
         family_id=source.get("family_id") if ready else None,
         adapter_version=source.get("adapter_version"),
