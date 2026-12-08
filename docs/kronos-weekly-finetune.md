@@ -26,7 +26,7 @@ unchanged; see sections 10–12 for operational history and verification.
 
 | Item | Decision |
 |---|---|
-| Schedule | Start every Saturday at **06:00 PHT**, explicitly `Asia/Manila` |
+| Schedule | Start every Tuesday at **09:00 PHT**, explicitly `Asia/Manila`, targeting the most recent Saturday boundary |
 | Source | PostgreSQL `stocks_history`, `daily_bars` joined to `symbols` |
 | History | **All available history** before the intended Saturday, with no lower date cutoff |
 | Markets | **One shared model** trained on US and Philippine/PSE stocks |
@@ -87,7 +87,7 @@ included bar dates    = all available bar_date < window_end_exclusive
 recorded window_start = earliest retained bar_date in the frozen corpus
 ```
 
-For Saturday **2026-11-14 06:00 PHT**, include all available history with
+For the Saturday **2026-11-14** boundary, include all available history with
 `bar_date < 2026-11-14`; the latest normal session is Friday 2026-11-13 for each
 market. Newer listings and delisted stocks with sufficient usable training
 history may participate. The dry run prints `history_scope=all_available` and a
@@ -119,9 +119,10 @@ the full universe into DataFrames. Close the snapshot before GPU training.
 
 ### Data readiness and cleaning
 
-- At 06:00 PHT the US Friday regular session has already closed, including
-  during US daylight saving time. Its latest data import may still be pending.
-  Check ingestion freshness independently for US and PH before freezing data.
+- At 09:00 PHT Tuesday the US Friday regular session has long closed, including
+  during US daylight saving time, and the weekend importer has had two extra days
+  to finish its illiquid tail. Still check ingestion freshness independently for
+  US and PH before freezing data.
 - Determine each market's expected last completed session using market-aware
   holiday/session rules. Review the existing `core.market` helpers, including
   their US holiday handling and PH holiday coverage; do not assume Friday is
@@ -342,7 +343,7 @@ The file contains exactly one ISO 8601 timestamp and a trailing newline, using
 ```
 
 This is the **actual successful completion time**, rather than the scheduled
-06:00 start or the date of the latest training bar. Replace the previous value;
+09:00 start or the date of the latest training bar. Replace the previous value;
 do not append a history. A successful manual recovery run uses the same rule.
 
 Write through a temporary sibling named `.kronos-finetuned-at.<unique-id>.tmp`,
@@ -370,8 +371,10 @@ job's final success path.
 
 Use a host-local systemd **user timer** under the account owning the GPU and
 cached weights. This is host maintenance, so no Codex automation is needed.
-The job starts at 06:00; training finishes later, subject to data/GPU readiness.
-PHT is UTC+08:00: Saturday 06:00 PHT is Friday 22:00 UTC.
+The job starts at 09:00 Tuesday; training finishes later, subject to data/GPU
+readiness. PHT is UTC+08:00. The run targets the most recent Saturday boundary:
+Friday's US session is only partly ingested at the cash close, so the weekend
+importer needs the extra days to settle its illiquid tail.
 
 Installed `~/.config/systemd/user/kronos-weekly-finetune.timer` (disabled):
 
@@ -380,7 +383,7 @@ Installed `~/.config/systemd/user/kronos-weekly-finetune.timer` (disabled):
 Description=Weekly shared US and PH Kronos fine-tuning
 
 [Timer]
-OnCalendar=Sat *-*-* 06:00:00 Asia/Manila
+OnCalendar=Tue *-*-* 09:00:00 Asia/Manila
 AccuracySec=1s
 RandomizedDelaySec=0
 Persistent=false
@@ -391,7 +394,7 @@ WantedBy=timers.target
 ```
 
 `Persistent=false` intentionally skips a run while the host/user manager is
-offline, keeping automatic starts on Saturdays. Any manual recovery run must
+offline, keeping automatic starts on Tuesdays. Any manual recovery run must
 name its intended Saturday and record the actual start time. It must not import
 bars after that scheduled snapshot boundary. See the official
 [systemd timer semantics](https://github.com/systemd/systemd/blob/main/man/systemd.timer.xml)
@@ -425,11 +428,11 @@ Validate the schedule before installation:
 
 ```bash
 systemd-analyze calendar --base-time='2026-11-08 00:00:00 UTC' --iterations=3 \
-  'Sat *-*-* 06:00:00 Asia/Manila'
+  'Tue *-*-* 09:00:00 Asia/Manila'
 ```
 
-Verified during planning: the next three occurrences are **November 14, 21, and
-28, 2026, all at 06:00 PHT**. The first is November 13 at 22:00 UTC.
+Verified during planning: the next three occurrences are **November 10, 17, and
+24, 2026, all at 09:00 PHT**. The first is November 10 at 01:00 UTC.
 
 After implementation and a successful manual rehearsal, install only the new
 host user units, verify them with `systemd-analyze --user verify`, reload the user
@@ -493,7 +496,7 @@ Tests are implemented in `core/test_kronos_weekly.py`, alongside existing
    post-activation cleanup failures remain visible and recoverable.
 8. Cache/worker responses change model identity on replacement. Valid historical
    provenance remains enforced, including live-versus-replay date semantics.
-9. Verify the timer's next three Saturday 06:00 PHT occurrences and confirm that
+9. Verify the timer's next three Tuesday 09:00 PHT occurrences and confirm that
    duplicate/manual starts cannot overlap scheduled training.
 10. Successful scheduled/manual runs overwrite the marker with one completion
     timestamp in PHT; failures, rejection, cleanup failure, skips, and dry runs
@@ -512,7 +515,7 @@ new rehearsal and keep the 12-hour service timeout as a hard ceiling.
 
 ## 9. Completion criteria
 
-- [ ] Every scheduled start is Saturday 06:00 PHT regardless of host timezone.
+- [ ] Every scheduled start is Tuesday 09:00 PHT regardless of host timezone.
 - [ ] Each run uses all available `stocks_history.daily_bars` history before the
   intended Saturday, with fresh and usable US **and** PH data.
 - [ ] One shared tokenizer/predictor pair trains from the original base weights

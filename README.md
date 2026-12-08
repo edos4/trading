@@ -349,11 +349,14 @@ collapse. A run that goes to zero trades is not an edge — it is sample death.
 
 The weekly workflow trains **one shared US + PH tokenizer/predictor pair** from
 all available history in `stocks_history.daily_bars`. Each run starts from
-the original base weights. Its production schedule is **Saturday at 06:00 PHT
-(`Asia/Manila`, Friday 22:00 UTC)**, using bars strictly before that Saturday.
-There is no lower date cutoff. The last 16 weeks remain reserved for validation
-and evaluation; training samples eligible windows from all earlier history with
-the existing fixed step budget and equal US/PH market weights.
+the original base weights. Its production schedule is **Tuesday at 09:00 PHT
+(`Asia/Manila`)**, using bars strictly before the preceding Saturday. The extra
+days exist because Friday's US session is only partly ingested at the US cash
+close; the weekend importer finishes the illiquid tail, and the Tuesday run
+targets that settled Saturday boundary. There is no lower date cutoff. The last
+16 weeks remain reserved for validation and evaluation; training samples
+eligible windows from all earlier history with the existing fixed step budget
+and equal US/PH market weights.
 
 Use repeatable `--exclude-symbol SYMBOL` options to omit specific stocks from
 training, validation, and evaluation. For example, add
@@ -399,7 +402,7 @@ training environment with Python 3.12 instead. The app environment stays separat
 ### Update daily bars, then run manually
 
 The weekly trainer **reads the database; it does not update daily bars itself**.
-Keep the existing daily importer running before the Saturday job. For a manual
+Keep the existing daily importer running before the Tuesday job. For a manual
 refresh, run:
 
 ```bash
@@ -411,7 +414,9 @@ once a pass inserts nothing new rather than when the stamp reaches the session:
 the stamp is the *median* last-bar date, so a throttled provider evening can flip
 it while hundreds of still-fetchable symbols are missing. That per-market
 progress lives in `logs/stocks_history_attempts.json` (see
-`data/update_cron.session_still_filling`).
+`data/update_cron.session_still_filling`). Weekend ticks keep polling the last
+closed session under a larger budget (`MAX_WEEKEND_RETRY_PASSES`) so Friday's
+US tail settles before the Tuesday run, and a pass that inserts nothing ends it.
 
 For a deeper historical gap/source audit and repair, use the maintenance command
 below; it can take substantially longer than the regular daily refresh. Set
@@ -451,8 +456,8 @@ The last command performs a full production training/evaluation run. Use the
 separate rehearsal workflow below when preparing automatic scheduling. A
 completed production date is idempotent: running that same date
 again returns the active release. Dates must be Saturdays; future dates are
-accepted only with `--dry-run`. On Saturday itself, omitting `--run-date` uses
-that day's PHT date.
+accepted only with `--dry-run`. The trainer defaults to today's PHT date, so on a
+Tuesday the scheduled wrapper passes the most recent Saturday explicitly.
 
 Readiness requires **95% of each market's prior completed session** to have the
 expected bar. A Philippine name listed as no-trade on that day's official PSE
@@ -480,7 +485,7 @@ does not qualify as a full rehearsal. Training or evaluation failures preserve
 the existing active pair. Historical one-off threshold overrides are not
 scheduled defaults.
 
-### Install and enable Saturday scheduling
+### Install and enable Tuesday scheduling
 
 The scheduler uses **systemd user units**, not a crontab entry. Install the units
 without enabling automatic runs:

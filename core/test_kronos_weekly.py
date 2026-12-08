@@ -313,10 +313,20 @@ def test_exclusion_configuration_is_normalized_and_included_in_dry_run(capsys):
 def test_installer_renders_pht_and_does_not_enable_by_default():
     from scripts.install_kronos_weekly import units, UNIT
     rendered = units(Path('/tmp/a path/100%'))
-    assert 'OnCalendar=Sat *-*-* 06:00:00 Asia/Manila' in rendered[f'{UNIT}.timer']
+    assert 'OnCalendar=Tue *-*-* 09:00:00 Asia/Manila' in rendered[f'{UNIT}.timer']
     assert 'Persistent=false' in rendered[f'{UNIT}.timer']
     assert '100%%' in rendered[f'{UNIT}.service']
     assert 'ExecStart="/tmp/a path/100%%/.venv-kronos/bin/python"' in rendered[f'{UNIT}.service']
+
+
+def test_wrapper_targets_the_most_recent_saturday():
+    from scripts.kronos_weekly_notify import intended_run_date, last_saturday
+    # Tuesday 2026-12-08: the boundary the settled weekend importer just finished.
+    assert last_saturday(date(2026, 12, 8)) == date(2026, 12, 5)
+    assert last_saturday(date(2026, 12, 5)) == date(2026, 12, 5)
+    assert last_saturday(date(2026, 12, 6)) == date(2026, 12, 5)
+    assert intended_run_date(['--run-date', '2026-11-28']) == '2026-11-28'
+    assert intended_run_date(['--run-date=2026-11-28']) == '2026-11-28'
 
 
 def test_frozen_evaluation_uses_confirmation_and_evaluator_forecasts(tmp_path):
