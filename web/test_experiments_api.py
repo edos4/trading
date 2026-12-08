@@ -18,6 +18,7 @@ from core.experiments.service import ExperimentService
 from core.experiments.store import ExperimentStore
 from core.test_experiments import bars
 from core.test_experiment_coding_provider import completion
+from core.test_experiment_writeups import writeup_postgres
 
 
 def _unannotated(chart):
@@ -75,6 +76,7 @@ def test_page_catalog_and_auth(app_client):
     assert f'data-us="{get_market("us").default_n_symbols}"' in page
     assert f'data-ph="{get_market("ph").default_n_symbols}"' in page
     assert 'experiments.js' in response.text
+    assert 0 < page.find('id="exp-chart-entry-jump"') < page.find('id="exp-chart"') < page.find('id="exp-chart-entry"')
     assert len(client.get("/api/experiments/catalog").json()["sources"]) == 449
     anonymous = TestClient(app)
     for path in ("/experiments","/api/experiments/catalog","/api/experiments/runs",
@@ -324,6 +326,7 @@ def test_folder_drilldown_pagination_export_and_frozen_chart(app_client):
     entry_signal, = [s for s in lines if s["kind"] == "signals" and s["status"] == "entry-queued"
                      and s["variant"] == trade["variant"] and s["date"] == trade["signal_date"]]
     assert saved_chart.json()["event_evidence"] == entry_signal["evidence"]
+    assert "entry_conditions" not in saved_chart.json()
     assert any(key.startswith("ema") for key in entry_signal["evidence"])
     for key, value in entry_signal["evidence"].items():
         if key.startswith("ema"):
@@ -587,8 +590,13 @@ def test_native_ema_chart_reads_saved_program_output(app_client):
                                         source_ids=[source], idempotency_key="native-chart"), background=False)
     root = f"/api/experiments/runs/{batch['id']}/folders/{source}"
     saved = service.store.result(batch["id"], source, inputs.symbol)
-    assert client.get(root).json()["source"]["native"]["label"] == "custom code"
-    record, = client.get(root + "/records?kind=trades").json()["rows"]
+    native = client.get(root).json()["source"]["native"]
+    assert native["label"] == "custom code"
+    assert any("3% stop loss" in assumption for assumption in native["assumptions"])
+    records = client.get(root + "/records?kind=trades").json()["rows"]
+    stopped = [row for row in records if row["exit_reason"] == "stop-loss"]
+    assert stopped and all(row["stop_loss"] == pytest.approx(row["entry_price"] * .97) for row in stopped)
+    record, = [row for row in records if row["exit_reason"] == "signal-next-open"]
     assert record["signal_time"] < record["entry_time"] < record["exit_time"]
     with patch("data.history.load_daily_bars", side_effect=AssertionError("Chart must use frozen data")):
         card = client.get(root + f"/chart?symbol=SPY&record={record['cursor']}")
@@ -596,7 +604,15 @@ def test_native_ema_chart_reads_saved_program_output(app_client):
         assert card.json()["custom_chart"] == saved["custom_chart"]
         assert card.json()["record"] == record | {"record_kind": "trades"}
         assert card.json()["event_evidence"] == record["evidence"]
-        assert client.get(root + "/chart?symbol=SPY").json()["custom_chart"] == saved["custom_chart"]
+        crossover, filter_100, fill = card.json()["entry_conditions"]
+        assert crossover["label"] == "Daily EMA crossover"
+        assert "No EMA 10/50 up-cross" in crossover["detail"]
+        assert "was above EMA 100" in filter_100["detail"]
+        assert "Either condition can trigger entry" in filter_100["detail"]
+        assert "later session open" in fill["detail"]
+        overview = client.get(root + "/chart?symbol=SPY").json()
+        assert overview["custom_chart"] == saved["custom_chart"]
+        assert "entry_conditions" not in overview
     signals = client.get(root + "/records?kind=signals").json()["rows"]
     comparison = next(row for row in signals if row["variant"] == exp_406_ema_panels.FILTERED_PANEL)
     chart = client.get(root + f"/chart?symbol=SPY&record={comparison['cursor']}").json()["custom_chart"]
@@ -703,15 +719,17 @@ def test_native_indicator_keeps_chart_without_signals_and_exports_frozen_result(
     assert result["performance"] == saved["performance"] and result["input_digests"] == saved["input_digests"]
 
 
-def test_048_resting_limit_chart_and_shared_cash_keep_the_touch_bar(app_client):
+@pytest.mark.parametrize("at_open", [False, True])
+def test_048_resting_limit_chart_and_shared_cash_keep_the_touch_bar(app_client, at_open):
     from core.independent_experiments.exp_048_fvg_retest import SOURCE_ID
-    from core.test_independent_experiments import _change_bar, fixture_inputs
+    from core.test_independent_experiments import _change_bar, fixture_inputs, with_fvg_swings
 
     client, _, service = app_client
-    inputs = fixture_inputs("048")
+    inputs = with_fvg_swings(fixture_inputs("048"))
     first_return, touch = inputs.stream("15m").bars[12:14]
     inputs = _change_bar(inputs, "15m", first_return.opened_at, low=104.5)
-    inputs = _change_bar(inputs, "15m", touch.opened_at, low=96, close=98, high=111)
+    inputs = _change_bar(inputs, "15m", touch.opened_at, open=101 if at_open else touch.open,
+                         low=96, close=98, high=111)
     service.loader = lambda *_: []
     service.stream_loader = lambda _, __, intervals, **kwargs: tuple(inputs.stream(i) for i in intervals)
     request = BatchRequest(start_date=inputs.start_date, end_date=inputs.end_date,
@@ -719,21 +737,54 @@ def test_048_resting_limit_chart_and_shared_cash_keep_the_touch_bar(app_client):
     batch = service.submit(request, background=False)
     root = f"/api/experiments/runs/{batch['id']}/folders/{SOURCE_ID}"
     trade, = client.get(root + "/records?kind=trades").json()["rows"]
-    assert trade["variant"] == "fvg-1h-midpoint-limit" and trade["exit_reason"] == "setup-stop"
-    assert trade["entry_time"] == trade["exit_time"] == touch.closed_at
+    assert trade["variant"] == "fvg-1h-midpoint-limit-sweep-bos" and trade["exit_reason"] == "stop-loss"
+    assert trade["entry_time"] == (touch.opened_at if at_open else touch.closed_at)
+    assert trade["exit_time"] == touch.closed_at
     response = client.get(root + "/chart", params={"symbol": inputs.symbol, "record": trade["cursor"]})
     assert response.status_code == 200, response.text
     chart = response.json()
     assert chart["record"]["entry_bar_time"] == touch.opened_at
+    entry = {row["label"]: row["detail"] for row in chart["entry_conditions"]}
+    assert "1h candles formed a bullish fair value gap" in entry["Gap formation"]
+    assert "swept the prior swing" in entry["Sweep and structure break"]
+    assert "required >50%" in entry["Lower-timeframe confirmation"]
+    assert "armed at the gap midpoint (102)" in entry["Midpoint limit"]
+    assert ("15m open (101)" if at_open else "during the 15m candle (low 96)") in entry["Midpoint limit"]
     retests = next(panel for panel in chart["custom_chart"]["panels"] if panel["id"] == "fvg-retests")
-    assert set(retests["trade_variants"]) == {"fvg-1h", "fvg-1h-midpoint-limit"}
+    assert set(retests["trade_variants"]) == {"fvg-1h-sweep-bos", "fvg-1h-midpoint-limit-sweep-bos"}
     assert retests["show_trade_bracket"]
     accounts = client.get(root + "/cash-portfolios")
     assert accounts.status_code == 200, accounts.text
     variants = accounts.json()["variants"]
-    assert variants["fvg-1h"]["closed"] == 0
+    assert variants["fvg-1h-sweep-bos"]["closed"] == 0
     limit = variants[trade["variant"]]
     assert limit["closed"] == 1 and limit["realized_pnl"] == pytest.approx(trade["pnl"])
+
+
+def test_048_dale_saved_chart_explains_original_limit(app_client):
+    from core.independent_experiments.exp_048_fvg_retest import DALE, SOURCE_ID
+    from core.test_independent_experiments import dale_inputs
+
+    client, _, service = app_client
+    inputs = dale_inputs()
+    service.loader = lambda *_: []
+    service.stream_loader = lambda _, __, intervals, **kwargs: tuple(inputs.stream(i) for i in intervals)
+    request = BatchRequest(start_date=inputs.start_date, end_date=inputs.end_date,
+                           source_ids=[SOURCE_ID], idempotency_key="dale-chart")
+    batch = service.submit(request, background=False)
+    root = f"/api/experiments/runs/{batch['id']}/folders/{SOURCE_ID}"
+    trade, = client.get(root + "/records?kind=trades").json()["rows"]
+    assert trade["variant"] == DALE
+    response = client.get(root + "/chart", params={"symbol": inputs.symbol, "record": trade["cursor"]})
+    assert response.status_code == 200, response.text
+    chart = response.json()
+    entry = {row["label"]: row["detail"] for row in chart["entry_conditions"]}
+    assert "2 bullish 30m gaps" in entry["Gap formation"]
+    assert "20 bins" in entry["Volume profile estimate"]
+    assert "first candle’s high (100)" in entry["Candle 1 limit"]
+    assert "Midpoint limit" not in entry
+    assert chart["custom_chart"]["candles"]["30m"]
+    assert chart["event_evidence"]["limit_price"] == 100
 
 
 def test_110_selected_signal_chart(app_client):
@@ -759,8 +810,15 @@ def test_110_selected_signal_chart(app_client):
     row = next(record for record in records if record["status"] == "entry-queued")
     response = client.get(root + "/chart", params={"symbol": row["symbol"], "record": row["cursor"]})
     assert response.status_code == 200, response.text
+    assert "entry_conditions" not in response.json()
     panel, = response.json()["custom_chart"]["panels"]
     assert any(m["time"] == row["time"] and m["text"] == "Video long setup" for m in panel["markers"])
+    trade = client.get(root + "/records?kind=trades").json()["rows"][0]
+    chart = client.get(root + "/chart", params={"symbol": trade["symbol"], "record": trade["cursor"]}).json()
+    entry = {item["label"]: item["detail"] for item in chart["entry_conditions"]}
+    assert "opened at 111" in entry["Prior-day range"]
+    assert "bullish engulfing reached the lower quarter (low 104, boundary 105)" in entry["15m reversal"]
+    assert "Volume was 400" in entry["Volume and cooldown"]
 
 
 def test_353_pullback_chart_keeps_the_research_signal_and_fill_timestamps(app_client):
@@ -770,7 +828,7 @@ def test_353_pullback_chart_keeps_the_research_signal_and_fill_timestamps(app_cl
     client, _, service = app_client
     inputs = fixture_inputs("353")
     setup, fill, failure, following = inputs.stream("1h").bars[112:116]
-    inputs = _change_bar(inputs, "1h", failure.opened_at, close=99.9, low=99.4)
+    inputs = _change_bar(inputs, "1h", failure.opened_at, close=99.9, low=99.6)
     service.loader = lambda *_: []
     service.stream_loader = lambda _, __, intervals, **kwargs: tuple(inputs.stream(i) for i in intervals)
     batch = service.submit(BatchRequest(start_date=inputs.start_date, end_date=inputs.end_date,
@@ -785,6 +843,9 @@ def test_353_pullback_chart_keeps_the_research_signal_and_fill_timestamps(app_cl
         setup.available_at, fill.opened_at, following.opened_at,
     )
     assert record["exit_trigger"]["close_below_ema50"]
+    entry = {item["label"]: item["detail"] for item in response.json()["entry_conditions"]}
+    assert "two consecutive 1h candles" in entry["Bullish alignment"]
+    assert f"closed at {setup.close:.8g}, above both its open ({setup.open:.8g})" in entry["Fresh pullback"]
     panel, = response.json()["custom_chart"]["panels"]
     buy, = panel["markers"]
     assert buy["text"] == "Research BUY" and buy["time"] == setup.opened_at
@@ -806,7 +867,8 @@ def test_native_holdout_record_selects_its_frozen_timestamped_chart(app_client, 
     service.loader = lambda *_: []
     service.stream_loader = lambda _, __, intervals, **kwargs: tuple(fixture.stream(i) for i in intervals)
     batch = service.submit(BatchRequest(start_date=fixture.start_date, end_date=fixture.end_date,
-                                        holdout_start=split, source_ids=[source_id], idempotency_key="native-holdout"),
+                                        holdout_start=split, source_ids=[source_id], idempotency_key="native-holdout",
+                                        short_policy="assume-borrow"),
                            background=False)
     root = f"/api/experiments/runs/{batch['id']}/folders/{source_id}"
     saved = service.store.result(batch["id"], source_id, "SPY")
@@ -825,9 +887,66 @@ def test_native_holdout_record_selects_its_frozen_timestamped_chart(app_client, 
     assert _unannotated(response.json()["custom_chart"]) == _unannotated(saved["holdout"]["custom_chart"])
     assert guide not in response.json()["custom_chart"]["panels"][0]["guides"]
     assert client.get(root + f"/chart?symbol=QQQ&record={cursor}").status_code == 400
+    trade, = [row for row in client.get(root + "/records?kind=holdout-trades").json()["rows"]
+              if row["variant"] == "z-reversion-short"]
+    response = client.get(root + f"/chart?symbol=SPY&record={trade['cursor']}")
+    assert response.status_code == 200, response.text
+    assert response.json()["custom_chart"]["sample"] == "holdout"
+    assert response.json()["event_evidence"] == trade["evidence"]
+    reversion = response.json()["entry_conditions"][0]
+    assert reversion["label"] == "Fresh mean-reversion signal"
+    assert "strictly between 2 and 2.5, with negative momentum" in reversion["detail"]
     samples = [json.loads(text) for text in client.get(root + "/export").text.splitlines()]
     exports = [row for row in samples if row["kind"] == "custom-result"]
     assert [row["sample"] for row in exports] == ["training", "holdout"]
     for output in exports:
         expected = saved if output["sample"] == "training" else saved["holdout"]
         assert output["custom_chart"] == expected["custom_chart"]
+
+
+def test_writeup_versions_api(app_client, writeup_postgres):
+    client, app, service = app_client
+    service.writeups = writeup_postgres
+    source, other = service.catalog()[:2]
+    root = f"/api/experiments/sources/{source['id']}/writeup"
+    other_root = f"/api/experiments/sources/{other['id']}/writeup"
+    anon = TestClient(app)
+    for path in ("/versions", "/versions/1", "/diff?from=1&to=1"):
+        assert anon.get(root + path).status_code == 401
+    for path in ("/versions", "/versions/1/restore"):
+        assert anon.post(root + path, json={}).status_code == 401
+    assert client.get(root + "/versions").json()["current_version"] == 1
+    assert client.get("/api/experiments/sources/no-such-source/writeup/versions").status_code == 404
+    assert client.get(root + "/versions/99").status_code == 404
+    assert client.get(root + "/diff?from=1&to=99").status_code == 404
+    assert client.get(root + "/diff?from=0&to=1").status_code == 400
+    baseline = client.get(root + "/versions/1").json()
+    for invalid in ({}, {"content": "  ", "author": "A"}, {"content": "text", "author": ""},
+                    {"content": baseline["content"], "author": "A"}, {"content": "text", "author": "A" * 101},
+                    {"content": "text", "author": "A", "note": "A" * 301}, {"content": "A" * 500_001, "author": "A"}):
+        assert client.post(root + "/versions", json=invalid).status_code == 400
+    assert client.post(root + "/versions", content="plain").status_code == 400
+    assert client.post(root + "/versions", content="{", headers={"content-type": "application/json"}).status_code == 400
+
+    save = client.post(root + "/versions", json={"content": "keep\nremove\nlast", "note": "Edit", "author": "Ada"})
+    assert save.status_code == 201
+    assert save.headers["content-type"] == "application/json"
+    assert save.json()["version"] == 2
+    assert client.get(other_root + "/versions/2").status_code == 404
+    assert client.get(f"/api/experiments/sources/{source['id']}").json()["writeup"] == save.json()["content"]
+    assert client.post(root + "/versions", json={"content": "keep\nadd\nlast\n", "author": "Ada"}).status_code == 201
+    history = client.get(root + "/versions").json()
+    assert history["current_version"] == 3
+    assert [(v["version"], v["lines"]) for v in history["versions"][:2]] == [(3, 3), (2, 3)]
+    assert history["versions"][1]["note"] == "Edit"
+    assert history["versions"][1]["author"] == "Ada" and history["versions"][1]["saved_at"]
+    assert client.get(root + "/diff?from=2&to=3").json()["diff"] == (
+        "--- a/writeup.md\n+++ b/writeup.md\n@@ -1,3 +1,3 @@\n keep\n-remove\n-last\n"
+        "\\ No newline at end of file\n+add\n+last\n"
+    )
+    assert client.post(root + "/versions/99/restore", json={"author": "Ada"}).status_code == 404
+    assert client.post(root + "/versions/3/restore", json={"author": "Ada"}).status_code == 400
+    restored = client.post(root + "/versions/1/restore", json={"author": "Ada"})
+    assert restored.status_code == 201
+    assert restored.json()["version"] == 4 and restored.json()["content"] == baseline["content"]
+    assert client.get(root + "/versions/2").json() == save.json()

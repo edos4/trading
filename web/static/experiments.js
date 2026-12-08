@@ -8,7 +8,7 @@
     recordsKey: null, recordsFinal: false,
     pendingSubmission: null, folderSignature: null, doc: "writeup",
     workspace: null, workspaceEpoch: 0, workspaceBusy: false, workspaceError: null,
-    coding: {jobs: [], account: null, busy: false, check: null}, codingPrompts: new Map(),
+    coding: {jobs: [], account: null, busy: false, check: null}, codingPrompts: new Map(), codingReplies: new Map(), adjustmentSessions: new Map(),
     comparison: {busy: false, data: null, error: null, pendingKey: null},
     gitCapability: null, commit: {busy: false, preview: null, error: null},
     imports: [], importSelected: null, importDetail: null, importEpoch: 0, importBusy: false, importing: false};
@@ -75,6 +75,11 @@
     return unrealized + signed * (price - current) - price * qty * feeRate;
   }
   const paintedDocs = new Map();
+  let writeup = {};
+  const sourcePath = id => "/api/experiments/sources/" + encodeURIComponent(id);
+  const writeupPath = () => sourcePath(state.selected) + "/writeup";
+  const visibleWriteup = source => writeup.view?.content ?? writeup.current?.content ?? source.writeup;
+  const visibleWriteupHash = source => writeup.view?.sha256 ?? writeup.current?.sha256 ?? source.writeup_sha256;
   const videoPositions = new Map();
   const number = (value, digits = 2) => value == null || !Number.isFinite(Number(value)) ? "—" :
     Number(value).toLocaleString(undefined, {maximumFractionDigits: digits});
@@ -93,7 +98,32 @@
     return "/api/experiments/runs/" + encodeURIComponent(state.batch.id) + "/folders/" +
       encodeURIComponent(state.selected) + suffix;
   }
-  function runFor(id) { return state.batch?.runs.find(run => run.source === id); }
+  const xauSource = "048-the-xau-cartel-1E25NS4grY";
+  function performanceLabel(id, name) {
+    if (id !== xauSource) return name;
+    if (name === "fvg-30m-dale-limit") return "30m FVG · Trader Dale · candle 1 limit";
+    const match = /^fvg-(1h|4h)(-midpoint-limit)?-sweep-bos$/.exec(name);
+    return match ? match[1] + " FVG · " + (match[2] ? "50% limit" : "15m rejection") : name;
+  }
+  // Saved 048 runs can include an unfiltered control alongside each qualified setup.
+  // Keep the frozen records intact and use the same subset for all performance figures.
+  function performanceSummary(id, summary) {
+    if (id !== xauSource || !summary?.variants) return summary;
+    const names = Object.keys(summary.variants);
+    const controls = new Set(names.filter(name => /^fvg-(1h|4h)(-midpoint-limit)?$/.test(name) &&
+      Object.hasOwn(summary.variants, name + "-sweep-bos")));
+    if (!controls.size) return summary;
+    const keep = values => Object.fromEntries(Object.entries(values || {}).filter(([name]) => !controls.has(name)));
+    const variants = keep(summary.variants);
+    const sum = read => Object.values(variants).reduce((total, v) => total + (read(v) ?? 0), 0);
+    return {...summary, variants, equity:keep(summary.equity), hiddenControls:controls,
+      signal_count:sum(v => v.funnel?.raw), trade_count:sum(v => v.trade_count), open_count:sum(v => v.open_count)};
+  }
+  function runFor(id) {
+    const run = state.batch?.runs.find(run => run.source === id);
+    const summary = performanceSummary(id, run?.summary);
+    return summary === run?.summary ? run : {...run, summary};
+  }
   function hasCustomCode(source, market) {
     return source.native?.label === "custom code" &&
       (!source.native.markets || source.native.markets.includes(market));
@@ -159,7 +189,7 @@
         " of " + number(best.peakBasis) + " peak concurrent entry cost" : "") +
       (winRate ? " · " + percent(winRate.value) + " win rate on " +
         number(winRate.trades, 0) + " closed" : "") +
-      (multiple ? " · best of " + variantCount(id) + ": " + best.name : "");
+      (multiple ? " · best of " + variantCount(id) + ": " + performanceLabel(id, best.name) : "");
   }
   function renderFolders() {
     const search = $("exp-search").value.toLowerCase();
@@ -260,7 +290,8 @@
   }
   function selectedSummary() {
     const summary = state.detail?.run?.summary || {};
-    return state.batch?.request.holdout_start && $("exp-sample").value === "holdout" ? summary.holdout || {} : summary;
+    const sample = state.batch?.request.holdout_start && $("exp-sample").value === "holdout" ? summary.holdout || {} : summary;
+    return performanceSummary(state.selected, sample);
   }
   function renderDetail(detail) {
     state.detail = detail;
@@ -289,9 +320,7 @@
     $("exp-limitations").replaceChildren(...(source.native?.limitations || source.limitations || []).map(text => node("li", text)));
     renderVideo(source);
     renderDocuments(source);
-    const implementation = source.native ? `Code ${source.native.code_sha256} · Video ${source.native.video_sha256}` :
-      `Adapter ${source.adapter_version || "blocked"}`;
-    $("exp-provenance").textContent = `Writeup ${source.writeup_sha256} · Plan ${source.plan_sha256} · ${implementation}`;
+    renderProvenance(source);
     $("exp-export").hidden = !state.batch || !run || !terminal(run.state);
     $("exp-export").textContent = run?.state === "blocked" ? "Export source and blocker" :
       ["failed","cancelled","interrupted"].includes(run?.state) ? "Export retained partial results" : "Export complete results";
@@ -384,11 +413,164 @@
     el.replaceChildren(...nodes);
     return true;
   }
+  function renderProvenance(source) {
+    const implementation = source.native ? `Code ${source.native.code_sha256} · Video ${source.native.video_sha256}` :
+      `Adapter ${source.adapter_version || "blocked"}`;
+    $("exp-provenance").textContent = `Writeup ${visibleWriteupHash(source)} · Plan ${source.plan_sha256} · ${implementation}`;
+  }
+  function writeupLabel(version) {
+    const saved = version.saved_at ? new Date(version.saved_at).toLocaleString() : "Original source";
+    return [`Version ${version.version}`, version.author, saved].filter(Boolean).join(" · ");
+  }
+  function renderWriteupActions() {
+    const current = writeup.current || state.detail?.source.writeup_version;
+    const view = writeup.view || current;
+    const older = view && current && view.version !== current.version;
+    $("exp-writeup-tools").hidden = state.doc !== "writeup";
+    $("exp-writeup-status").textContent = view ? `${writeupLabel(view)}${older ? " · Read-only" : " · Current"}` : "";
+    $("exp-writeup-edit").hidden = Boolean(writeup.mode || older);
+    $("exp-writeup-edit").disabled = !writeup.current || Boolean(writeup.busy);
+    $("exp-writeup-restore").hidden = !older || Boolean(writeup.mode);
+    $("exp-writeup-restore").disabled = Boolean(writeup.busy);
+    $("exp-writeup-history-toggle").disabled = Boolean(writeup.mode || writeup.busy);
+    $("exp-writeup-history-toggle").setAttribute("aria-expanded", String(Boolean(writeup.historyOpen)));
+    $("exp-writeup-history").hidden = !writeup.historyOpen || Boolean(writeup.mode);
+    $("exp-writeup-form").hidden = !writeup.mode;
+    $("exp-writeup-markdown-label").hidden = writeup.mode !== "edit";
+    $("exp-writeup-save").textContent = writeup.mode === "restore" ? "Restore as new version" : "Save";
+    $("exp-writeup-save").disabled = Boolean(writeup.busy);
+    $("exp-writeup-cancel").disabled = Boolean(writeup.busy);
+    $("exp-writeup-compare").disabled = !writeup.versions || Boolean(writeup.busy);
+    $("exp-writeup-error").textContent = writeup.error || "";
+    $("exp-writeup-error").hidden = !writeup.error;
+  }
+  function renderWriteupHistory() {
+    const versions = writeup.versions || [];
+    const current = writeup.current?.version;
+    const chosen = writeup.view?.version || current;
+    $("exp-writeup-versions").replaceChildren(...versions.map(version => {
+      const row = node("li");
+      const button = node("button", `Version ${version.version}${version.version === current ? " · Current" : ""}`, "btn");
+      button.type = "button";
+      button.setAttribute("aria-pressed", String(version.version === chosen));
+      button.addEventListener("click", () => readWriteupVersion(version.version));
+      const saved = version.saved_at ? new Date(version.saved_at).toLocaleString() : "Original source";
+      row.append(button, node("span", [version.author, saved, version.saved_at && version.note,
+        `${version.chars.toLocaleString()} chars · ${version.lines.toLocaleString()} lines`].filter(Boolean).join(" · "), "small muted"));
+      return row;
+    }));
+    for (const [side, value] of [["from", chosen], ["to", current]]) {
+      const select = $("exp-writeup-" + side);
+      select.replaceChildren(...versions.map(version => {
+        const option = node("option", `Version ${version.version}${version.version === current ? " · Current" : ""}`);
+        option.value = String(version.version);
+        return option;
+      }));
+      select.value = value == null ? "" : String(value);
+    }
+    $("exp-writeup-diff").hidden = true;
+  }
+  async function writeupRequest(action) {
+    const active = writeup;
+    if (!state.detail || active.busy) return;
+    active.busy = true;
+    active.error = null;
+    renderWriteupActions();
+    try { await action(active, writeupPath()); }
+    catch (error) { if (active === writeup) active.error = error.message; }
+    finally {
+      active.busy = false;
+      if (active === writeup && state.detail) {
+        renderDocuments(state.detail.source);
+        renderProvenance(state.detail.source);
+      }
+    }
+  }
+  async function loadWriteup(active, path) {
+    const history = await api(path + "/versions");
+    const current = await api(path + "/versions/" + history.current_version);
+    if (active !== writeup) return;
+    active.versions = history.versions;
+    active.current = current;
+    renderWriteupHistory();
+  }
+  function ensureWriteup() {
+    if (!writeup.current && state.detail) return writeupRequest(loadWriteup);
+  }
+  function readWriteupVersion(version) {
+    return writeupRequest(async (active, path) => {
+      const item = version === active.current?.version ? null : await api(path + "/versions/" + version);
+      if (active !== writeup) return;
+      active.view = item;
+      renderWriteupHistory();
+    });
+  }
+  function editWriteup(mode) {
+    writeup.mode = mode;
+    writeup.error = null;
+    $("exp-writeup-markdown").value = writeup.current.content;
+    $("exp-writeup-note").value = "";
+    renderDocuments(state.detail.source);
+    $(mode === "edit" ? "exp-writeup-markdown" : "exp-writeup-author").focus();
+  }
+  function saveWriteup(event) {
+    event.preventDefault();
+    return writeupRequest(async (active, path) => {
+      const body = {author: $("exp-writeup-author").value, note: $("exp-writeup-note").value};
+      let url = path + "/versions";
+      if (active.mode === "restore") url += `/${active.view.version}/restore`;
+      else body.content = $("exp-writeup-markdown").value;
+      const saved = await api(url, {method:"POST", body:JSON.stringify(body)});
+      if (active !== writeup) return;
+      active.current = saved;
+      active.view = null;
+      active.mode = null;
+      active.versions = null;
+      renderWriteupHistory();
+      await Promise.all([loadWriteup(active, path), refreshCatalog()]);
+      if (active === writeup && !state.batch) {
+        const latest = state.catalogSources.find(source => source.id === state.selected);
+        if (latest) {
+          const source = {...state.detail.source, native: null, ...latest,
+            writeup: active.current.content, writeup_version: active.current};
+          renderDetail({source, run: null});
+        }
+      }
+    });
+  }
+  function compareWriteups() {
+    return writeupRequest(async (active, path) => {
+      const from = $("exp-writeup-from").value, to = $("exp-writeup-to").value;
+      const {diff} = await api(`${path}/diff?from=${from}&to=${to}`);
+      if (active !== writeup) return;
+      const panel = $("exp-writeup-diff");
+      let left = 0, right = 0, inHunk = false;
+      const rows = diff ? diff.slice(0, -1).split("\n").map(line => {
+        const hunk = line.match(/^@@ -(\d+)(?:,\d+)? \+(\d+)(?:,\d+)? @@/);
+        if (hunk) {
+          [left, right] = hunk.slice(1).map(Number);
+          inHunk = true;
+          return node("span", line, "hunk");
+        }
+        const mark = line[0];
+        if (!inHunk || mark === "\\") return node("span", line);
+        const row = node("span", null, mark === "+" ? "added" : mark === "-" ? "removed" : "");
+        const oldLine = mark === "+" ? "" : String(left++);
+        const newLine = mark === "-" ? "" : String(right++);
+        row.append(node("span", `${oldLine.padStart(6)} ${newLine.padStart(6)} `, "exp-writeup-lines"), node("span", line));
+        return row;
+      }) : [node("span", "No differences.")];
+      const fragment = document.createDocumentFragment();
+      for (const row of rows) fragment.append(row);
+      panel.replaceChildren(fragment);
+      panel.hidden = false;
+    });
+  }
   function renderDocStatus() {
     const query = ($("exp-doc-find").value || "").trim();
     const el = $("exp-doc-count");
     if (!query || !state.detail) { el.textContent = ""; return; }
-    const text = state.doc === "plan" ? state.detail.source.plan : state.detail.source.writeup;
+    const text = state.doc === "plan" ? state.detail.source.plan : visibleWriteup(state.detail.source);
     const count = matchCount(text, query);
     el.textContent = count === 0 ? "No matches in this document." :
       count >= 1000 ? "1,000+ matches. Use a longer phrase to jump more precisely." :
@@ -402,23 +584,102 @@
   }
   function showDoc(name) {
     state.doc = name === "plan" ? "plan" : "writeup";
-    const writeup = state.doc === "writeup";
-    $("exp-doc-writeup").classList.toggle("active", writeup);
-    $("exp-doc-writeup").setAttribute("aria-selected", String(writeup));
-    $("exp-doc-plan").classList.toggle("active", !writeup);
-    $("exp-doc-plan").setAttribute("aria-selected", String(!writeup));
-    $("exp-writeup").hidden = !writeup;
-    $("exp-plan").hidden = writeup;
+    const showingWriteup = state.doc === "writeup";
+    $("exp-doc-writeup").classList.toggle("active", showingWriteup);
+    $("exp-doc-writeup").setAttribute("aria-selected", String(showingWriteup));
+    $("exp-doc-plan").classList.toggle("active", !showingWriteup);
+    $("exp-doc-plan").setAttribute("aria-selected", String(!showingWriteup));
+    $("exp-writeup").hidden = !showingWriteup || writeup.mode === "edit";
+    $("exp-plan").hidden = showingWriteup;
     renderDocStatus();
+    renderWriteupActions();
   }
   function renderDocuments(source) {
-    const writeChanged = paintDoc($("exp-writeup"), source.writeup || "");
+    const writeChanged = paintDoc($("exp-writeup"), visibleWriteup(source) || "");
     const planChanged = paintDoc($("exp-plan"), source.plan || "");
     showDoc(state.doc);
     if ((state.doc === "plan" && planChanged) || (state.doc !== "plan" && writeChanged)) revealDocMatch();
   }
   function workspacePath() {
     return `/api/experiments/sources/${encodeURIComponent(state.selected)}/workspace`;
+  }
+  const adjustmentSession = () => state.adjustmentSessions.get(state.selected) || "";
+  const conversationKey = () => `${state.selected}/${adjustmentSession()}`;
+  function sessionEndpoint(path) {
+    const session = adjustmentSession();
+    return session ? `${path}?session_id=${encodeURIComponent(session)}` : path;
+  }
+  function writeSessionUrl(url) {
+    const session = adjustmentSession();
+    if (session) url.searchParams.set("session", session);
+    else url.searchParams.delete("session");
+  }
+  function renderSessions(workspace) {
+    const list = $("exp-adjustment-sessions");
+    const sessions = workspace.sessions || [];
+    const rows = sessions.map((session, index) => {
+      const title = (session.title || "").replace(/\s+/g, " ").trim();
+      return {id: session.id, title: title ? Array.from(title).slice(0, 72).join("") : `Session ${index + 2}`};
+    }).reverse();
+    rows.push({id: "", title: "Original session"});
+    const signature = JSON.stringify(rows);
+    if (list.dataset.sessions !== signature) {
+      list.dataset.sessions = signature;
+      list.replaceChildren(...rows.map(({id, title}) => {
+        const button = node("button", title, "exp-session-button");
+        button.type = "button";
+        button.title = title;
+        button.dataset.session = id;
+        button.addEventListener("click", () => switchSession(id));
+        return button;
+      }));
+    }
+    const activeSession = adjustmentSession();
+    $("exp-chat-title").textContent = rows.find(row => row.id === activeSession)?.title || "Adjustments";
+    for (const button of list.children) {
+      button.setAttribute("aria-current", button.dataset.session === activeSession ? "true" : "false");
+      button.disabled = state.workspaceBusy;
+    }
+    $("exp-adjustment-new-session").disabled = state.workspaceBusy;
+    filterSessions();
+  }
+  function filterSessions() {
+    const query = $("exp-session-search").value.trim().toLowerCase();
+    const buttons = Array.from($("exp-adjustment-sessions").children);
+    for (const button of buttons) button.hidden = !button.textContent.toLowerCase().includes(query);
+    $("exp-session-no-match").hidden = buttons.some(button => !button.hidden);
+  }
+  function showAdjustmentFolders(open) {
+    $("exp-layout").dataset.folderRail = open ? "open" : "closed";
+    $("exp-adjustment-folders").setAttribute("aria-expanded", String(open));
+  }
+  async function switchSession(session, create = false) {
+    if (state.workspaceBusy || (create && !state.workspace) ||
+        (!create && state.workspace && session === adjustmentSession())) return;
+    if (create) {
+      const epoch = state.workspaceEpoch;
+      state.workspaceBusy = true;
+      state.workspaceError = null;
+      renderWorkspace();
+      try {
+        const result = await api(sessionEndpoint(workspacePath() + "/sessions"), {method:"POST"});
+        if (state.workspaceEpoch !== epoch) return;
+        session = result.session_id;
+      } catch (error) {
+        if (state.workspaceEpoch === epoch) state.workspaceError = error.message || String(error);
+        return;
+      } finally {
+        if (state.workspaceEpoch === epoch) { state.workspaceBusy = false; renderWorkspace(); }
+      }
+    }
+    if (create) $("exp-session-search").value = "";
+    state.adjustmentSessions.set(state.selected, session);
+    const url = new URL(window.location.href);
+    writeSessionUrl(url);
+    window.history.replaceState(null, "", url);
+    resetWorkspaceView();
+    renderWorkspace();
+    return workspaceRequest();
   }
   function canEditWorkspace() {
     return Boolean(state.workspace?.source_id === state.selected && !state.workspaceBusy);
@@ -435,6 +696,8 @@
     $("exp-workspace-open").hidden = !saved || Boolean(workspace);
     $("exp-workspace-open").disabled = state.workspaceBusy;
     $("exp-workspace-review").hidden = !workspace;
+    $("exp-adjustment-original").hidden = !adjustmentSession() || Boolean(workspace) ||
+      state.workspaceBusy || !state.workspaceError;
     $("exp-workspace-status").textContent = !valid ? "Select a folder to edit its strategy." :
       state.workspaceBusy ? "Loading workspace…" : saved && !workspace ?
       "Open the workspace to edit this folder's strategy." : "";
@@ -451,6 +714,7 @@
     renderComparison();
     renderCommit();
     if (!workspace) return;
+    renderSessions(workspace);
     const draft = workspace.draft;
     const checkpoint = workspace.checkpoints.find(item => item.revision_id === workspace.baseline_id);
     $("exp-workspace-revision").textContent = `${workspace.source_id} · Draft ${draft.revision_id} · Parent ${draft.parent_id || "Source seed"} · Saved baseline ${checkpoint?.name || "—"}`;
@@ -465,16 +729,61 @@
     }));
     select.value = workspace.checkpoints.some(item => item.revision_id === selected) ? selected : workspace.baseline_id;
     $("exp-workspace-notes").textContent = draft.files["notes.md"];
-    $("exp-workspace-conversation").replaceChildren(...draft.messages.map(item => {
-      const block = node("div", null, "exp-workspace-card");
-      block.append(node("strong", item.role === "user" ? "You" : "Assistant"), node("p", item.content));
-      return block;
-    }));
+    renderConversation(draft);
     const changes = Object.entries(draft.diff).map(([file, patch]) => {
       const block = node("div"); block.append(node("strong", file), node("pre", patch || "Empty file")); return block;
     });
     $("exp-workspace-diff").replaceChildren(...(changes.length ? changes : [node("p", "No changes from the parent.", "muted")]));
     renderCoding();
+  }
+  function renderConversation(draft) {
+    const conversation = $("exp-workspace-conversation");
+    const signature = `${conversationKey()}/${draft.revision_id}/${draft.messages.at(-1)?.message_id || ""}`;
+    if (conversation.dataset.revision === signature) return;
+    const scroll = $("exp-chat-scroll");
+    const key = conversationKey();
+    const follow = conversation.dataset.session !== key || scroll.scrollHeight - scroll.scrollTop - scroll.clientHeight < 80;
+    conversation.dataset.session = key;
+    conversation.dataset.revision = signature;
+    $("exp-chat-empty").hidden = draft.messages.length > 0;
+    const latest = draft.messages.findLast(item => item.role === "assistant");
+    const questionPrefix = "Open question — ";
+    conversation.replaceChildren(...draft.messages.map(item => {
+      const user = item.role === "user";
+      const block = node("article", null, user ? "exp-chat-message exp-chat-user" : "exp-chat-message");
+      block.append(node("strong", user ? "You" : "Assistant"));
+      for (const paragraph of (user ? [item.content] : item.content.split("\n\n"))) {
+        if (!paragraph.startsWith(questionPrefix) || user) {
+          block.append(node("p", paragraph));
+          continue;
+        }
+        const question = paragraph.slice(questionPrefix.length);
+        const card = node("div", null, "exp-chat-question");
+        card.append(node("strong", item === latest ? "Open question" : "Question"), node("p", question));
+        if (item === latest) {
+          const button = node("button", "Reply", "btn");
+          button.type = "button";
+          button.addEventListener("click", () => {
+            state.codingReplies.set(conversationKey(), {revision: draft.revision_id, question});
+            renderCoding();
+            $("exp-coding-prompt").focus();
+          });
+          card.append(button);
+        }
+        block.append(card);
+      }
+      return block;
+    }));
+    if (follow) window.requestAnimationFrame(() => {
+      if (conversation.dataset.revision === signature) scroll.scrollTop = scroll.scrollHeight;
+    });
+  }
+  function renderReply() {
+    const reply = state.codingReplies.get(conversationKey());
+    $("exp-coding-reply").hidden = !reply;
+    $("exp-coding-question").textContent = reply?.question || "";
+    $("exp-coding-prompt").placeholder = reply ? "Write your answer…" : "Ask about the strategy or describe a change…";
+    return reply;
   }
   function renderCommit() {
     const commit = state.commit, workspace = state.workspace, capability = state.gitCapability;
@@ -515,10 +824,10 @@
       if (confirm) {
         const preview = commit.preview;
         const body = {preview_token:preview.preview_token, run_id:preview.backtest.batch_id, message:$("exp-commit-message").value};
-        const result = await api(root + "/commit", {method:"POST",body:JSON.stringify(body)});
+        const result = await api(sessionEndpoint(root + "/commit"), {method:"POST",body:JSON.stringify(body)});
         if (state.commit === commit) commit.preview = {...preview, ...result};
       } else {
-        const preview = await api(root + "/commit-preview");
+        const preview = await api(sessionEndpoint(root + "/commit-preview"));
         if (state.commit === commit) commit.preview = preview;
       }
     } catch (error) {
@@ -618,7 +927,7 @@
         if (compare.pendingKey?.signature !== signature) compare.pendingKey = {signature, key:crypto.randomUUID()};
         options = {method:"POST", body:JSON.stringify({baseline_id:baseline, idempotency_key:compare.pendingKey.key})};
       }
-      const data = await api(path, options);
+      const data = await api(sessionEndpoint(path), options);
       if (state.comparison === compare && target === comparisonTarget()) {
         compare.data = data;
         if (start) compare.pendingKey = null;
@@ -637,10 +946,16 @@
     const coding = state.coding, account = coding.account, validation = state.workspace?.draft.validation;
     const editable = canEditWorkspace() && !coding.busy;
     const permitted = account?.state === "configured";
-    $("exp-coding-prompt").disabled = !editable;
-    $("exp-coding-generate").disabled = !editable || !permitted;
+    const active = coding.jobs.some(jobActive);
+    const reply = renderReply();
+    const staleReply = reply && reply.revision !== state.workspace?.draft_id;
+    $("exp-coding-prompt").disabled = !canEditWorkspace();
+    $("exp-coding-generate").disabled = !editable || !permitted || active || Boolean(staleReply);
+    $("exp-coding-status").textContent = staleReply ? "The draft changed. Clear this reply or select a question from the current thread." :
+      active ? "Assistant is working…" :
+      !account ? "Loading model connection…" : !permitted ? "Configure an OpenAI key in Settings to send messages." : "";
     $("exp-coding-fix").hidden = validation?.status !== "invalid";
-    $("exp-coding-fix").disabled = !editable || !permitted;
+    $("exp-coding-fix").disabled = $("exp-coding-generate").disabled;
     $("exp-workspace-validation").textContent = validation ? `${label(validation.status)}${validation.diagnostic ? ` · ${validation.diagnostic}` : ""}` : "";
     $("exp-coding-check").disabled = coding.busy;
     $("exp-coding-snapshot").disabled = coding.busy || !permitted;
@@ -677,7 +992,7 @@
     const coding = state.coding, old = new Map(coding.jobs.map(job => [job.id, job.state]));
     coding.busy = true; renderCoding();
     try {
-      const result = await api(workspacePath() + "/jobs");
+      const result = await api(sessionEndpoint(workspacePath() + "/jobs"));
       if (state.coding !== coding) return;
       coding.jobs = result.jobs || []; coding.account = result.account;
       if (coding.jobs.some(job => job.state === "completed" && job.selected && old.get(job.id) !== "completed"
@@ -692,7 +1007,9 @@
     const folderBound = !action.startsWith("/");
     if (!state.workspace || state.coding.busy || (folderBound && !canEditWorkspace())) return;
     const coding = state.coding;
-    const endpoint = folderBound ? workspacePath() + "/" + action : "/api/experiments/coding" + action;
+    const submittedPrompt = state.codingPrompts.get(conversationKey());
+    const submittedReply = state.codingReplies.get(conversationKey());
+    const endpoint = folderBound ? sessionEndpoint(workspacePath() + "/" + action) : "/api/experiments/coding" + action;
     coding.busy = true; state.workspaceError = null; renderWorkspace();
     try {
       const result = await api(endpoint, {method:"POST", body:payload ? JSON.stringify(payload) : undefined});
@@ -700,8 +1017,12 @@
       if (action === "/check") coding.check = result;
       else if (action === "/credit-snapshot") $("exp-coding-credit").value = "";
       else if (action === "jobs") {
-        state.codingPrompts.delete(state.selected);
-        $("exp-coding-prompt").value = "";
+        if (state.codingPrompts.get(conversationKey()) === submittedPrompt) {
+          state.codingPrompts.delete(conversationKey());
+          $("exp-coding-prompt").value = "";
+        }
+        if (state.codingReplies.get(conversationKey()) === submittedReply) state.codingReplies.delete(conversationKey());
+        if (jobActive(result)) coding.jobs = [result, ...coding.jobs];
       }
     } catch (error) {
       if (state.coding === coding) state.workspaceError = error.message || String(error);
@@ -711,8 +1032,22 @@
     if (state.coding === coding) await refreshCoding();
   }
   function generateChange(fix) {
-    const instruction = $("exp-coding-prompt").value.trim() || (fix ? "Fix the selected draft's validation issue." : "");
-    if (!instruction) { state.workspaceError = "Describe a change before generating it."; renderWorkspace(); return; }
+    if ($("exp-coding-generate").disabled) return;
+    const message = $("exp-coding-prompt").value.trim();
+    const question = state.codingReplies.get(conversationKey())?.question;
+    if (!message && (!fix || question)) {
+      state.workspaceError = question ? "Write your answer before sending." : "Write a message before sending.";
+      renderWorkspace();
+      $("exp-coding-prompt").focus();
+      return;
+    }
+    const instruction = question ? `Reply to the open question:\n${question}\n\nMy answer:\n${message}` :
+      message || "Fix the selected draft's validation issue.";
+    if (instruction.length > $("exp-coding-prompt").maxLength) {
+      state.workspaceError = "Shorten your message so it fits with the quoted question.";
+      renderWorkspace();
+      return;
+    }
     const payload = {revision_id:state.workspace.draft_id, instruction, fix};
     if ($("exp-coding-run").value) payload.run = JSON.parse($("exp-coding-run").value);
     return codingAction("jobs", payload);
@@ -721,7 +1056,7 @@
     if (state.workspaceBusy) return;
     if (!state.sources.some(source => source.id === state.selected)) { renderWorkspace(); return; }
     const epoch = ++state.workspaceEpoch;
-    const endpoint = workspacePath() + (action ? `/${action}` : "");
+    const endpoint = sessionEndpoint(workspacePath() + (action ? `/${action}` : ""));
     state.workspaceBusy = true; state.workspaceError = null; renderWorkspace();
     try {
       const workspace = await api(endpoint, action ? {method:"POST", body:JSON.stringify(payload)} : undefined);
@@ -748,6 +1083,8 @@
   }
   function showTab(name) {
     state.tab = name;
+    $("exp-layout").dataset.view = name;
+    showAdjustmentFolders(false);
     const url = new URL(window.location.href);
     if (name === "adjustments" || name === "performance") url.searchParams.set("tab", name);
     else url.searchParams.delete("tab");
@@ -763,40 +1100,50 @@
     $("exp-source-text").hidden = state.tab !== "source";
     $("exp-adjustments").hidden = state.tab !== "adjustments";
     refreshCashPortfolios();
+    if (state.tab === "source" && state.doc === "writeup") return ensureWriteup();
     if (state.tab === "performance") drawEquity(selectedSummary().equity || {});
     else if (state.tab === "adjustments") return Promise.all([workspaceRequest(), refreshComparison()]);
     else return loadRows(false);
   }
-  async function selectSource(id) {
-    if (id !== state.selected && $("exp-chart-dialog").open) $("exp-chart-dialog").close();
-    state.selected = id; state.detail = null; state.loadedMore = false;
-    refreshCashPortfolios();
-    const epoch = ++state.epoch; ++state.tableEpoch;
+  function resetWorkspaceView() {
     ++state.workspaceEpoch;
     state.workspace = null; state.workspaceBusy = false; state.workspaceError = null;
     state.coding = {jobs: [], account: null, busy: false, check: null};
     state.comparison = {busy:false, data:null, error:null, pendingKey:null};
     state.commit = {busy:false, preview:null, error:null};
-    $("exp-coding-prompt").value = state.codingPrompts.get(id) || "";
+    $("exp-coding-prompt").value = state.codingPrompts.get(conversationKey()) || "";
     $("exp-coding-connection").textContent = "";
     $("exp-coding-spend").textContent = "";
     $("exp-coding-balance").textContent = "Balance unavailable";
+  }
+  async function selectSource(id) {
+    if (id !== state.selected && $("exp-chart-dialog").open) $("exp-chart-dialog").close();
+    writeup = {};
+    renderWriteupHistory();
+    if (id !== state.selected) $("exp-session-search").value = "";
+    if (state.tab === "adjustments") showAdjustmentFolders(false);
+    state.selected = id; state.detail = null; state.loadedMore = false;
+    refreshCashPortfolios();
+    const epoch = ++state.epoch; ++state.tableEpoch;
+    resetWorkspaceView();
     renderFolders(); message(null);
     if (state.tab === "adjustments") renderWorkspace();
     try {
       let detail;
       if (state.batch) detail = await api(path());
       else {
-        const source = await api("/api/experiments/sources/" + encodeURIComponent(id));
-        detail = {source: {...source, ...state.sources.find(s => s.id === id)}, run: null};
+        const source = await api(sourcePath(id));
+        detail = {source, run: null};
       }
       if (epoch !== state.epoch) return;
       renderDetail(detail);
+      if (state.tab === "source" && state.doc === "writeup") ensureWriteup();
       if (state.tab === "adjustments") await Promise.all([workspaceRequest(), refreshComparison()]);
       else await loadRows(false);
       if (epoch !== state.epoch) return;
       const url = new URL(window.location.href);
       url.searchParams.set("folder", id);
+      writeSessionUrl(url);
       if (state.batch) url.searchParams.set("batch", state.batch.id);
       else url.searchParams.delete("batch");
       window.history.replaceState(null, "", url);
@@ -892,8 +1239,10 @@
         ["Realized","realized_pnl"],["Unrealized","unrealized_pnl"],["Cash","ending_cash"],["Open value","open_value"],
         ["Closed trades","closed"],["Open positions","open"],["Skipped for cash","skipped_cash"],["Reserved, unfilled","unfilled"]];
       heading.append(node("th", "Variant"), ...fields.map(([title]) => node("th", title)));
+      const hiddenControls = selectedSummary().hiddenControls;
       for (const [name, account] of Object.entries(data.variants)) {
-        const row = node("tr"); row.append(node("th", name));
+        if (hiddenControls?.has(name)) continue;
+        const row = node("tr"); row.append(node("th", performanceLabel(state.selected, name)));
         fields.forEach(([,key]) => row.append(node("td", key === "return_pct" ? percent(account[key]) : number(account[key]))));
         body.append(row);
       }
@@ -905,9 +1254,11 @@
   function renderPerformance(summary) {
     refreshCashPortfolios();
     const groups = [];
+    if (summary.hiddenControls) groups.push(node("p",
+      "Performance shows setups with a sweep and structure break. Saved records and exports still include the original controls.", "muted"));
     for (const [name, metrics] of Object.entries(summary.variants || {})) {
       const section = node("div", null, "exp-metric-group");
-      section.append(node("h3", name));
+      section.append(node("h3", performanceLabel(state.selected, name)));
       if (metrics.kind === "indicator") {
         section.append(node("p", `${metrics.funnel.raw} indicator signals`, "muted"));
       } else if (metrics.kind !== "trades") {
@@ -994,7 +1345,7 @@
       points.forEach((p,j) => { if(j) ctx.lineTo(x(p.date),y(p.value)); else ctx.moveTo(x(p.date),y(p.value)); });
       ctx.stroke();
       if (points.length === 1) ctx.fillRect(x(points[0].date)-2,y(points[0].value)-2,4,4);
-      ctx.fillText(name + " · " + unit,75,15+i*14);
+      ctx.fillText(performanceLabel(state.selected, name) + " · " + unit,75,15+i*14);
     });
   }
   let chartRequest = 0;
@@ -1023,8 +1374,18 @@
     const symbol = record.symbol;
     const batch = state.batch.id, folder = state.selected;
     const dialog = $("exp-chart-dialog");
+    const host = $("exp-chart");
+    const entry = $("exp-chart-entry");
+    const entryJump = $("exp-chart-entry-jump");
+    const entryList = $("exp-chart-entry-list");
+    const entryMissing = $("exp-chart-entry-missing");
     experimentChart?.unmount();
-    $("exp-chart").replaceChildren();
+    host.replaceChildren();
+    host.dataset.custom = "false";
+    entry.hidden = true;
+    entryJump.hidden = true;
+    entryList.replaceChildren();
+    entryMissing.hidden = true;
     $("exp-chart-tools").replaceChildren();
     $("exp-chart-title").textContent = `${symbol} · frozen batch history`;
     $("exp-chart-status").textContent = "Loading saved OHLCV…";
@@ -1032,6 +1393,7 @@
     evidence.hidden = true;
     evidence.open = false;
     dialog.showModal();
+    dialog.scrollTop = 0;
     try {
       const query = new URLSearchParams({symbol});
       if (record.cursor) query.set("record", record.cursor);
@@ -1043,13 +1405,24 @@
         const chart = payload.custom_chart;
         $("exp-chart-title").textContent = [symbol, chart.timeframes.join(" / "), chart.sample,
           record.variant, chart.implementation].filter(Boolean).join(" · ");
-        experimentChart.mountCustom($("exp-chart"), chart, payload.record || record);
+        host.dataset.custom = "true";
+        experimentChart.mountCustom(host, chart, payload.record || record);
       } else if (payload.coverage) {
         throw new Error(payload.coverage.reason || "Saved chart is unavailable for this sample.");
       } else {
-        experimentChart.mount($("exp-chart"), payload, {readOnly:true, toolsEl:$("exp-chart-tools")});
+        experimentChart.mount(host, payload, {readOnly:true, toolsEl:$("exp-chart-tools")});
       }
       $("exp-chart-status").textContent = chartStatus(record, payload);
+      if (payload.entry_conditions) {
+        entryList.replaceChildren(...payload.entry_conditions.map(({label, detail}) => {
+          const row = node("div");
+          row.append(node("dt", label), node("dd", detail));
+          return row;
+        }));
+        entryMissing.hidden = payload.entry_conditions.length > 0;
+        entry.hidden = false;
+        entryJump.hidden = false;
+      }
       const readings = Object.entries(payload.event_evidence || {});
       if (readings.length) {
         evidence.querySelector("dl").replaceChildren(...readings.flatMap(([key, value]) => [
@@ -1200,8 +1573,28 @@
     const draft = state.workspace.draft;
     return startExperiment({source_id:state.selected, revision_id:draft.revision_id, bundle_hash:draft.bundle_hash});
   });
-  $("exp-coding-prompt").addEventListener("input", () => state.codingPrompts.set(state.selected, $("exp-coding-prompt").value));
-  $("exp-coding-generate").addEventListener("click", () => generateChange(false));
+  $("exp-adjustment-original").addEventListener("click", () => switchSession(""));
+  $("exp-session-search").addEventListener("input", filterSessions);
+  $("exp-adjustment-folders").addEventListener("click", () => {
+    showAdjustmentFolders($("exp-layout").dataset.folderRail !== "open");
+  });
+  $("exp-adjustment-new-session").addEventListener("click", () => switchSession("", true));
+  $("exp-coding-prompt").addEventListener("input", () => state.codingPrompts.set(conversationKey(), $("exp-coding-prompt").value));
+  $("exp-coding-form").addEventListener("submit", event => {
+    event.preventDefault();
+    return generateChange(false);
+  });
+  $("exp-coding-prompt").addEventListener("keydown", event => {
+    if (event.key === "Enter" && !event.shiftKey && !event.isComposing && !event.repeat) {
+      event.preventDefault();
+      return generateChange(false);
+    }
+  });
+  $("exp-coding-clear-reply").addEventListener("click", () => {
+    state.codingReplies.delete(conversationKey());
+    renderCoding();
+    $("exp-coding-prompt").focus();
+  });
   $("exp-coding-fix").addEventListener("click", () => generateChange(true));
   $("exp-coding-check").addEventListener("click", () => codingAction("/check"));
   $("exp-coding-snapshot").addEventListener("click", () => {
@@ -1214,8 +1607,22 @@
   for (const action of ["save", "discard", "restore"]) {
     $("exp-workspace-" + action).addEventListener("click", () => workspaceAction(action));
   }
-  $("exp-doc-writeup").addEventListener("click", () => { showDoc("writeup"); revealDocMatch(); });
+  $("exp-doc-writeup").addEventListener("click", () => { showDoc("writeup"); revealDocMatch(); return ensureWriteup(); });
   $("exp-doc-plan").addEventListener("click", () => { showDoc("plan"); revealDocMatch(); });
+  $("exp-writeup-history-toggle").addEventListener("click", () => {
+    writeup.historyOpen = !writeup.historyOpen;
+    renderWriteupActions();
+    if (writeup.historyOpen && !writeup.versions) return writeupRequest(loadWriteup);
+  });
+  $("exp-writeup-edit").addEventListener("click", () => editWriteup("edit"));
+  $("exp-writeup-restore").addEventListener("click", () => editWriteup("restore"));
+  $("exp-writeup-cancel").addEventListener("click", () => {
+    writeup.mode = null;
+    writeup.error = null;
+    renderDocuments(state.detail.source);
+  });
+  $("exp-writeup-form").addEventListener("submit", saveWriteup);
+  $("exp-writeup-compare").addEventListener("click", compareWriteups);
   $("exp-doc-find").addEventListener("input", () => { if (state.detail) renderDocuments(state.detail.source); });
   $("exp-watch").addEventListener("click", () => {
     showTab("source");
@@ -1254,6 +1661,11 @@
     if (symbol) return showChart({symbol, sample: $("exp-sample").value || "training"});
   });
   $("exp-more").addEventListener("click",()=>loadRows(true));
+  $("exp-chart-entry-jump").addEventListener("click", () => {
+    const entry = $("exp-chart-entry");
+    entry.focus({preventScroll:true});
+    entry.scrollIntoView({block:"start"});
+  });
   $("exp-chart-close").addEventListener("click",()=>$("exp-chart-dialog").close());
   $("exp-chart-dialog").addEventListener("close",()=>{ if (!$("exp-chart-dialog").open) { ++chartRequest; experimentChart?.unmount(); } });
   window.addEventListener("resize",()=>drawEquity(selectedSummary().equity || {}));
@@ -1369,6 +1781,7 @@
       await refreshCatalog(); $("exp-run").disabled=false;
       const batches=await savedBatches(), params=new URLSearchParams(window.location.search);
       state.selected=params.get("folder");
+      if (state.selected && params.get("session")) state.adjustmentSessions.set(state.selected, params.get("session"));
       const requested = params.get("batch");
       let saved=requested;
       if(!saved) { try { saved=localStorage.getItem("experiments-last-batch"); } catch (_) {} }

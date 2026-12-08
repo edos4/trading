@@ -40,12 +40,21 @@
 #exp-coding-prompt,#exp-commit-message{width:100%;resize:vertical;padding:.8rem;font:inherit;background:#121920;color:var(--text);border:1px solid var(--border);border-radius:6px}
 #exp-workspace-validation:empty{display:none}
 #exp-chart-dialog[open]{display:flex;flex-direction:column;box-sizing:border-box;overflow:auto}
+.exp-chart-actions{display:flex;align-items:center;flex-wrap:wrap;gap:.5rem}
 #exp-chart-dialog #exp-chart{flex:1 0 300px;height:auto;min-width:0}
+#exp-chart-dialog #exp-chart[data-custom=true]{flex:0 0 auto;min-height:0}
 #exp-chart-status{white-space:pre-line;line-height:1.45;margin:.5rem 0}
 #exp-chart-evidence{margin:0 0 .5rem;font-size:.85rem}
 #exp-chart-evidence summary{cursor:pointer}
 #exp-chart-evidence dl{display:grid;grid-template-columns:max-content 1fr;gap:.25rem 1rem;max-height:8rem;overflow:auto}
 #exp-chart-evidence dd{margin:0;overflow-wrap:anywhere}
+#exp-chart-entry{flex:none;margin:.5rem 0 0;padding:.85rem 1rem;border:1px solid var(--border);border-radius:8px;scroll-margin-block-start:1rem}
+#exp-chart-entry h3{margin:0;font-size:1rem}
+#exp-chart-entry dl{display:grid;gap:.65rem;margin:.65rem 0 0;font-size:.85rem;line-height:1.5}
+#exp-chart-entry dl:empty{display:none}
+#exp-chart-entry dt{font-weight:600}
+#exp-chart-entry dd{margin:.15rem 0 0;overflow-wrap:anywhere}
+#exp-chart-entry p{margin:.5rem 0 0}
 
 .exp-custom-label{color:var(--accent)}
 .exp-custom-chart{display:grid;min-width:0;gap:.75rem;padding-bottom:.5rem}
@@ -63,3 +72,65 @@
 #exp-native-chart[hidden]{display:none}
 @media(max-width:760px){.exp-detail-toolbar{align-items:start;flex-wrap:wrap}}
 .exp-custom-panel[data-selected=true]{border-color:#518573}
+
+.exp-writeup-actions{display:flex;align-items:end;gap:.65rem;flex-wrap:wrap;margin:.65rem 0}
+.exp-writeup-actions label,#exp-writeup-form>label{display:grid;gap:.25rem;font-size:.85rem}
+#exp-writeup-markdown{width:100%;min-height:min(72vh,820px);resize:vertical;font:inherit;font-family:var(--mono)}
+.exp-writeup-versions{max-height:15rem;overflow:auto;margin:.5rem 0;padding:0;list-style:none}
+.exp-writeup-versions li{display:flex;align-items:baseline;flex-wrap:wrap;gap:.5rem;padding:.3rem 0;border-bottom:1px solid var(--border)}
+.exp-detail .exp-writeup-diff{padding:.75rem;background:#121920;border:1px solid var(--border);white-space:pre;word-break:normal}
+.exp-writeup-diff>span{display:block;min-width:max-content}
+.exp-writeup-diff .exp-writeup-lines{display:inline-block;min-width:14ch;color:var(--muted);user-select:none}
+.exp-writeup-diff .added{background:#16372c;color:#a5e9c2}
+.exp-writeup-diff .removed{background:#40232b;color:#ffb2ba}
+.exp-writeup-diff .hunk{color:#9ac8f1}
+
+#exp-layout[data-view=adjustments][data-folder-rail=closed]{grid-template-columns:minmax(0,1fr)}
+#exp-layout[data-view=adjustments][data-folder-rail=closed]>.exp-sources{display:none}
+#exp-workspace-status:empty{display:none}
+.exp-workspace-review{grid-template-columns:minmax(13rem,17rem) minmax(0,1fr);align-items:start;gap:1rem}
+.exp-adjustment-main{min-width:0;display:grid;gap:.75rem}
+.exp-adjustment-sidebar,.exp-adjustments-chat{border:1px solid var(--border);border-radius:14px;background:#121b26}
+.exp-adjustment-sidebar{position:sticky;top:.75rem;min-width:0;display:grid;gap:.75rem;padding:.9rem}
+.exp-session-header{display:flex;align-items:center;justify-content:space-between;gap:.5rem}
+.exp-session-header h3,.exp-chat-header h3{margin:0;font-size:.95rem;font-weight:650}
+.exp-session-header .btn{padding:.35rem .65rem;font-size:.8rem}
+.exp-new-session{text-align:left}
+.exp-new-session span{margin-right:.35rem;color:var(--accent)}
+#exp-session-search{width:100%;min-width:0}
+#exp-session-no-match{margin:0}
+.exp-session-list{display:grid;gap:.2rem;max-height:min(56vh,33rem);overflow:auto;scrollbar-width:thin}
+.exp-session-button{width:100%;min-width:0;padding:.6rem .65rem;border:1px solid transparent;border-radius:8px;background:transparent;color:var(--text);text-align:left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.exp-session-button[hidden]{display:none}
+.exp-session-button:hover{background:#202e3d}
+.exp-session-button[aria-current=true]{border-color:var(--border);border-left-color:var(--accent);background:#1c3047}
+
+.exp-adjustments-chat{height:clamp(30rem,72vh,52rem);min-width:0;display:flex;flex-direction:column;overflow:hidden}
+.exp-chat-header{padding:.9rem 1.25rem;border-bottom:1px solid var(--border)}
+.exp-chat-header h3{overflow-wrap:anywhere}
+.exp-chat-scroll{min-height:0;flex:1;overflow:auto;scrollbar-width:thin;padding:1.25rem 1rem}
+#exp-workspace-conversation{max-width:46rem;margin-inline:auto;gap:1.6rem}
+.exp-chat-empty{display:grid;align-content:center;text-align:center;height:100%;color:var(--muted)}
+.exp-chat-empty[hidden]{display:none}
+.exp-chat-empty h3{margin:.25rem 0;color:var(--text);font-size:1.25rem}
+.exp-chat-empty p{margin:.4rem 0;line-height:1.5}
+.exp-chat-message{min-width:0;overflow-wrap:anywhere;line-height:1.65}
+.exp-chat-message>strong{color:var(--muted);font-size:.78rem}
+.exp-chat-message p{white-space:pre-wrap;margin:.35rem 0}
+.exp-chat-user{justify-self:end;max-width:min(85%,40rem);padding:.65rem 1rem;border:1px solid #314864;border-radius:16px 16px 4px 16px;background:#1c3047}
+.exp-chat-question{margin:.7rem 0;padding:.65rem .85rem;border-left:2px solid var(--accent);border-radius:0 8px 8px 0;background:#172433}
+.exp-chat-question .btn{margin-top:.35rem}
+.exp-chat-composer{box-sizing:border-box;width:min(calc(100% - 2rem),46rem);margin:.4rem auto .85rem;display:grid;gap:.4rem;padding:.65rem .8rem;border:1px solid var(--border);border-radius:16px;background:#1b2939}
+#exp-coding-prompt{box-sizing:border-box;border:0;background:transparent;padding:.45rem;min-height:3rem;max-height:24vh}
+.exp-chat-composer .toolbar{justify-content:flex-end;margin:0}
+.exp-chat-reply{display:flex;gap:.6rem;align-items:start;justify-content:space-between;padding:.4rem .55rem;border-left:2px solid var(--accent);overflow:auto;max-height:18vh;overflow-wrap:anywhere}
+.exp-chat-reply[hidden],#exp-coding-status:empty{display:none}
+.exp-chat-reply p,#exp-coding-status{margin:.25rem 0 0}
+.exp-chat-reply button{flex-shrink:0}
+#exp-coding-jobs:not(:empty){margin-top:.75rem}
+@media(max-width:760px){
+  .exp-workspace-review{grid-template-columns:minmax(0,1fr)}
+  .exp-adjustment-sidebar{position:static}
+  .exp-session-list{max-height:8rem}
+  .exp-adjustments-chat{height:clamp(24rem,70vh,42rem)}
+}

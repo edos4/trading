@@ -12,6 +12,8 @@ class Element {
   addEventListener(name, callback) { this.events[name] = callback; }
   append(...children) { this.children.push(...children); }
   replaceChildren(...children) { this.children = children; }
+  focus() { this.focused = true; }
+  scrollIntoView(options) { this.scrollOptions = options; }
   showModal() { this.open = true; }
   close() { this.open = false; this.events.close?.(); }
   get firstChild() { return this.children[0]; }
@@ -48,11 +50,23 @@ const positionRows = [];
 const chartResponses = new Map();
 const codingJobs = [];
 const draftIds = new Map();
+const adjustmentSessions = new Map();
+const question = 'Can the intraday replay and the three formation bars be made available?';
+const writeupVersions = new Map();
 const workspace = id => ({source_id:id,draft_id:draftIds.get(id) || `draft-${id}`,baseline_id:`seed-${id}`,
   checkpoints:[{revision_id:`seed-${id}`,name:'Source seed'}],draft:{revision_id:draftIds.get(id) || `draft-${id}`,parent_id:`seed-${id}`,bundle_hash:'frozen-hash',
-    files:{'notes.md':`Draft for ${id}`},messages:[{role:'user',content:'<script>strategy</script>'}],diff:{'notes.md':'+Draft'}}});
+    files:{'notes.md':`Draft for ${id}`},messages:[{role:'user',content:'<script>strategy</script>'},
+      {role:'assistant',content:'I need more evidence.\n\nOpen question — ' + question}],diff:{'notes.md':'+Draft'}}});
 async function api(url, options={}) {
   calls.push({url,options});
+  const selectedSession = new URL(url, 'http://localhost').searchParams.get('session_id');
+  if (selectedSession) url = url.split('?')[0];
+  if (url.endsWith('/workspace/sessions') && options.method === 'POST') {
+    const sourceId = url.split('/').at(-3);
+    const session = {id:'a'.repeat(32),title:'Review TER replay'};
+    adjustmentSessions.set(sourceId, [session]);
+    return {session_id:session.id};
+  }
   if(url==='/api/experiments/imports' && !options.method) return {imports:importJobs.map(j=>({...j})),capabilities:{ready:true,message:'Ready'}};
   if(url==='/api/experiments/imports' && options.method==='POST') {
     if(!importJobs.length) importJobs.push({id:'url-new',url:JSON.parse(options.body).url,state:'queued',stage:'queued',message:'Waiting',files:[]});
@@ -79,16 +93,39 @@ async function api(url, options={}) {
   if(url.endsWith('/workspace')) {
     const id=url.split('/').at(-2);
     if(pendingWorkspace?.id===id) return pendingWorkspace.promise;
-    return workspace(id);
+    const result = workspace(id);
+    result.sessions = adjustmentSessions.get(id) || [];
+    if (selectedSession) {
+      result.session_id = selectedSession;
+      result.draft.messages = [];
+    }
+    return result;
   }
   if(url.endsWith('/workspace/jobs')) {
     const id=url.split('/').at(-3);
     if(options.method==='POST') {
-      const job={id:'coding-one',source_id:id,state:'queued',attempt:1};
+      const job={id:'coding-one',source_id:id,session_id:selectedSession,state:'queued',attempt:1};
       codingJobs.push(job); return {...job};
     }
-    return {jobs:codingJobs.filter(job=>job.source_id===id).map(job=>({...job})),
+    return {jobs:codingJobs.filter(job=>job.source_id===id && (job.session_id || null)===selectedSession).map(job=>({...job})),
       account:{model:'gpt-6.2-sol',state:'configured',masked_key:'••••1234',balance:{state:'unavailable'}}};
+  }
+  if(url.includes('/writeup/')) {
+    const id=url.split('/')[4];
+    const versions=writeupVersions.get(id) || [{version:1,content:'source text',sha256:'original',chars:11,lines:1}];
+    if(url.includes('/diff?')) return {diff:'--- a/writeup.md\n+++ b/writeup.md\n@@ -1 +1 @@\n-source text\n+Revised\n\\ No newline at end of file\n'};
+    const target=Number(url.split('/')[7]);
+    if(options.method==='POST') {
+      const body=JSON.parse(options.body);
+      const item={...body,version:versions.length+1,sha256:'edited',saved_at:'2026-12-03T00:00:00Z',
+        content:body.content || versions.find(v=>v.version===target).content};
+      item.chars=item.content.length; item.lines=1;
+      versions.unshift(item);
+      writeupVersions.set(id, versions);
+      return item;
+    }
+    if(target) return versions.find(v=>v.version===target);
+    return {current_version:versions[0].version,versions};
   }
   if(url.startsWith('/api/experiments/sources/')) {
     const id=url.split('/').at(-1);
@@ -105,6 +142,7 @@ async function api(url, options={}) {
     if(url.includes('kind=positions')) return {rows: positionRows, next:null, total:positionRows.length};
     return {rows:[{cursor:1,symbol:'SPY',date:'2020-06-01',variant:'ema-10-50',status:'observed',evidence:{}}],next:null,total:1};
   }
+  if(url.includes('/048-the-xau-cartel-1E25NS4grY/cash-portfolios?')) return {variants:batch.runs.at(-1).summary.variants};
   if(url.includes('/cash-portfolios?')) return {variants:{book:{ending_equity:86500,net_pnl:-13500,return_pct:-13.5}}};
   if(url.endsWith('/comparison')) {
     const source_id=url.split('/').at(-2);
@@ -122,7 +160,7 @@ async function api(url, options={}) {
 const context = {
   Date, Intl,
   document:{getElementById:get,createElement:tag=>new Element(tag),createDocumentFragment:()=>new Element('fragment'),querySelectorAll:()=>tabs},
-  window:{location:{href:'http://localhost/experiments',search:''},history:{replaceState(){}},addEventListener(){},devicePixelRatio:1},
+  window:{location:{href:'http://localhost/experiments',search:''},history:{replaceState(){}},addEventListener(){},requestAnimationFrame(callback){callback()},devicePixelRatio:1},
   localStorage:{getItem(){return null;},setItem(){}},
   URL,URLSearchParams,crypto:{randomUUID:()=> 'browser-request-key-'+(++keyCounter)},api,
   setInterval(fn){poll=fn; return 1;},clearInterval(){},console,
@@ -164,6 +202,30 @@ vm.runInNewContext(fs.readFileSync(__dirname+'/static/experiments.js','utf8'),co
   assert.equal(get('exp-doc-count').textContent,'');
   await get('exp-doc-writeup').events.click();
   assert.equal(get('exp-writeup').hidden,false);
+  get('exp-writeup-edit').events.click();
+  assert.equal(get('exp-writeup-markdown').value, 'source text');
+  assert.equal(get('exp-writeup').hidden, true);
+  get('exp-writeup-cancel').events.click();
+  assert.equal(get('exp-writeup').hidden, false);
+  get('exp-writeup-edit').events.click();
+  get('exp-writeup-author').value = 'Ada';
+  get('exp-writeup-markdown').value = 'Revised';
+  await get('exp-writeup-form').events.submit({preventDefault(){}});
+  assert.match(get('exp-writeup-status').textContent, /Version 2 · Ada.*Current/);
+  assert.ok(descendants(get('exp-writeup')).some(el => el.textContent === 'Revised'));
+  await get('exp-writeup-history-toggle').events.click();
+  const original = descendants(get('exp-writeup-versions')).find(el => el.tag==='button' && el.textContent==='Version 1');
+  await original.events.click();
+  assert.match(get('exp-writeup-status').textContent, /Version 1.*Read-only/);
+  assert.equal(get('exp-writeup-from').value, '1');
+  assert.equal(get('exp-writeup-to').value, '2');
+  await get('exp-writeup-compare').events.click();
+  assert.ok(descendants(get('exp-writeup-diff')).some(el=>el.className==='removed'));
+  assert.ok(descendants(get('exp-writeup-diff')).some(el=>el.className==='added'));
+  get('exp-writeup-restore').events.click();
+  await get('exp-writeup-form').events.submit({preventDefault(){}});
+  assert.match(get('exp-writeup-status').textContent, /Version 3.*Current/);
+  assert.ok(descendants(get('exp-writeup')).some(el => el.textContent === 'source text'));
   assert.equal(get('exp-blocker').textContent,'Repainting formula missing');
   assert.equal(get('exp-folder-state').textContent,'blocked');
   await folder('167-stochastic').events.click(); await flush();
@@ -193,17 +255,49 @@ vm.runInNewContext(fs.readFileSync(__dirname+'/static/experiments.js','utf8'),co
   await get('exp-workspace-save').events.click();
   assert.equal(calls.length,beforeSave);
   assert.match(get('exp-workspace-error').textContent,/Enter a revision name/);
-  get('exp-coding-prompt').value='Change this trigger';
-  await get('exp-coding-prompt').events.input();
-  await get('exp-coding-generate').events.click();
+  const reply = descendants(get('exp-workspace-conversation')).find(el=>el.tag==='button' && el.textContent==='Reply');
+  reply.events.click();
+  assert.equal(get('exp-coding-reply').hidden,false);
+  assert.equal(get('exp-coding-question').textContent,question);
+  get('exp-coding-clear-reply').events.click();
+  assert.equal(get('exp-coding-reply').hidden,true);
+  reply.events.click();
+  get('exp-coding-prompt').value='The formation bars are available in the replay export.';
+  get('exp-coding-prompt').events.input();
+  await get('exp-coding-form').events.submit({preventDefault(){}});
   const submitted = calls.find(call=>call.url.endsWith('/workspace/jobs') && call.options.method==='POST');
-  assert.deepEqual(JSON.parse(submitted.options.body),{revision_id:'draft-167-stochastic',instruction:'Change this trigger',fix:false});
+  assert.deepEqual(JSON.parse(submitted.options.body),{revision_id:'draft-167-stochastic',instruction:`Reply to the open question:\n${question}\n\nMy answer:\nThe formation bars are available in the replay export.`,fix:false});
   assert.equal(get('exp-coding-prompt').value,'');
+  assert.equal(get('exp-coding-reply').hidden,true);
+  assert.equal(get('exp-coding-status').textContent,'Assistant is working…');
   Object.assign(codingJobs[0], {state:'completed', selected:1, candidate_id:'generated-167'});
   draftIds.set('167-stochastic','generated-167');
   await poll(); await flush();
   assert.match(get('exp-workspace-revision').textContent,/generated-167/);
   assert.ok(descendants(get('exp-coding-jobs')).some(el=>el.textContent==='Redo'));
+  get('exp-coding-prompt').value='Unsent original draft';
+  get('exp-coding-prompt').events.input();
+  await get('exp-adjustment-new-session').events.click();
+  const sessionList = get('exp-adjustment-sessions');
+  assert.deepEqual(sessionList.children.map(button=>button.textContent),['Review TER replay','Original session']);
+  assert.equal(sessionList.children[0].attributes['aria-current'],'true');
+  assert.equal(get('exp-chat-title').textContent,'Review TER replay');
+  assert.equal(get('exp-chat-empty').hidden,false);
+  get('exp-session-search').value='original';
+  get('exp-session-search').events.input();
+  assert.equal(sessionList.children[0].hidden,true);
+  assert.equal(sessionList.children[1].hidden,false);
+  get('exp-session-search').value='';
+  get('exp-session-search').events.input();
+  assert.equal(get('exp-workspace-conversation').children.length,0);
+  assert.equal(get('exp-coding-jobs').children.length,0);
+  assert.equal(get('exp-coding-prompt').value,'');
+  assert.ok(calls.some(call=>call.url.endsWith('/workspace/jobs?session_id=' + 'a'.repeat(32))));
+  await sessionList.children[1].events.click();
+  assert.equal(sessionList.children[1].attributes['aria-current'],'true');
+  assert.equal(sessionList.children[0].attributes['aria-current'],'false');
+  assert.equal(get('exp-coding-prompt').value,'Unsent original draft');
+  assert.ok(descendants(get('exp-workspace-conversation')).some(el=>el.textContent===question));
   get('exp-run-scope').value='all'; get('exp-run-scope').events.change();
   await folder('406-ema').events.click();
   assert.equal(get('exp-workspace-notes').textContent,'Draft for 406-ema');
@@ -244,11 +338,12 @@ vm.runInNewContext(fs.readFileSync(__dirname+'/static/experiments.js','utf8'),co
     const currentChart=tradeButtons.find(el=>el.textContent==='NVDA').events.click();
     chartResponses.get('NVDA').resolve({symbol:'NVDA',study_label:'Selected NVDA trade',event_evidence:{resistance:26.11000061}}); await currentChart;
     if (lateFailure) chartResponses.get('UNH').reject(new Error('Stale error'));
-    else chartResponses.get('UNH').resolve({symbol:'UNH'});
+    else chartResponses.get('UNH').resolve({symbol:'UNH', entry_conditions:[{label:'Stale', detail:'Stale result'}]});
     await firstChart;
     assert.match(get('exp-chart-title').textContent,/NVDA/);
     assert.match(get('exp-chart-status').textContent, /^Selected NVDA trade/);
     assert.equal(get('exp-chart-evidence').hidden,false);
+    assert.equal(get('exp-chart-entry').hidden,true);
     assert.deepEqual(get('exp-chart-evidence').parts.dl.children.map(c=>c.textContent),['resistance','26.11']);
     get('exp-chart-close').events.click();
   }
@@ -411,6 +506,35 @@ vm.runInNewContext(fs.readFileSync(__dirname+'/static/experiments.js','utf8'),co
   await openSaved;
   assert.deepEqual(customMounted, [{spec, record:{}}]);
   assert.match(get('exp-chart-title').textContent,/SPY · 1h · training · custom code/);
+  assert.equal(get('exp-chart-entry').hidden,true);
+  assert.equal(get('exp-chart-entry-jump').hidden,true);
+  get('exp-chart-dialog').close();
+  await tabs.find(t=>t.dataset.expTab==='trades').events.click(); await flush();
+  const tradeEntry = descendants(get('exp-table').parts.tbody).filter(el=>el.tag==='button');
+  const showTrade = tradeEntry[0].events.click();
+  assert.match(calls.at(-1).url, /chart\?symbol=UNH&record=101$/);
+  chartResponses.get('UNH').resolve({custom_chart:spec, record:{symbol:'UNH'}, coverage:{},
+    entry_conditions:[{label:'Gap formation', detail:'A bullish gap formed.'},
+      {label:'Midpoint limit', detail:'The 15m candle reached the limit.'}]});
+  await showTrade;
+  assert.equal(get('exp-chart-entry').hidden,false);
+  assert.equal(get('exp-chart-entry-jump').hidden,false);
+  get('exp-chart-entry-jump').events.click();
+  assert.equal(get('exp-chart-entry').focused,true);
+  assert.equal(get('exp-chart-entry').scrollOptions.block,'start');
+  assert.equal(get('exp-chart-entry-missing').hidden,true);
+  assert.deepEqual(get('exp-chart-entry-list').children.map(row=>row.children.map(cell=>cell.textContent)), [
+    ['Gap formation','A bullish gap formed.'], ['Midpoint limit','The 15m candle reached the limit.'],
+  ]);
+  get('exp-chart-dialog').close();
+  const missingEntry = tradeEntry[1].events.click();
+  assert.equal(get('exp-chart-entry').hidden,true);
+  assert.equal(get('exp-chart-entry-jump').hidden,true);
+  assert.deepEqual(get('exp-chart-entry-list').children, []);
+  chartResponses.get('NVDA').resolve({custom_chart:spec, record:{symbol:'NVDA'}, coverage:{}, entry_conditions:[]});
+  await missingEntry;
+  assert.equal(get('exp-chart-entry').hidden,false);
+  assert.equal(get('exp-chart-entry-missing').hidden,false);
   get('exp-chart-dialog').close();
   delete sources[0].native;
   get('exp-run-scope').value='custom'; get('exp-run-scope').events.change();
@@ -441,5 +565,30 @@ vm.runInNewContext(fs.readFileSync(__dirname+'/static/experiments.js','utf8'),co
   assert.deepEqual(folderIds(),['406-custom']);
   get('exp-filter').value='blocked'; get('exp-filter').events.change();
   assert.ok(custom.filter(item => item.number !== 406).every(item => folderIds().includes(item.id)));
+  // Older 048 batches retain their raw books, but performance uses the qualified pairs only.
+  const xau = source('048-the-xau-cartel-1E25NS4grY',48);
+  const saved = summary(null);
+  for (const interval of ['1h','4h']) for (const entry of ['','-midpoint-limit']) {
+    const name = 'fvg-' + interval + entry;
+    const qualified = name + '-sweep-bos';
+    saved.variants[name] = {kind:'trades',net_pnl:999,trade_count:9,wins:9};
+    saved.variants[qualified] = {kind:'trades',net_pnl:10,trade_count:2,wins:1,account_model:'independent-fixed-notional'};
+    saved.equity[name] = saved.equity[qualified] = [{date:'2020-06-01',pnl:10}];
+  }
+  sources.push(xau);
+  batch.runs.push({source:xau.id,state:'completed',summary:saved});
+  get('exp-filter').value='all';
+  get('exp-history').value=batch.id; await get('exp-history').events.change(); await flush();
+  await folder(xau.id).events.click(); await flush();
+  await tabs.find(t=>t.dataset.expTab==='performance').events.click(); await flush();
+  const qualifiedNames = Object.keys(saved.variants).filter(n=>n.endsWith('-sweep-bos'));
+  const visibleLabels = ['1h FVG · 15m rejection','1h FVG · 50% limit','4h FVG · 15m rejection','4h FVG · 50% limit'];
+  assert.deepEqual(descendants(get('exp-metrics')).filter(e=>e.tag==='h3').map(e=>e.textContent),visibleLabels);
+  assert.deepEqual(Object.keys(JSON.parse(get('exp-equity-data').textContent)),qualifiedNames);
+  assert.deepEqual(descendants(get('exp-cash-results')).filter(e=>e.tag==='th' && e.textContent.includes(' FVG · ')).map(e=>e.textContent),visibleLabels);
+  assert.equal(statValue('Closed trades'),'8');
+  assert.equal(statValue('Win rate'),'50%');
+  assert.ok(descendants(folder(xau.id)).some(e=>String(e.textContent).includes('best of 4: 1h FVG · 15m rejection')));
+  assert.equal(Object.keys(saved.variants).length,8);
   console.log('Experiments client: archive, URL generation/retry, selected replay, workspace and stale-response checks passed');
 })().catch(error=>{console.error(error);process.exitCode=1;});

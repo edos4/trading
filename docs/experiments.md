@@ -37,6 +37,52 @@ beside the writeup and integration plan, select dates/market and click
 historical run. **All folders** remains available for the original batch flow.
 Saved batches retain frozen source lists and documents when new URLs are added.
 
+## Edit a writeup and compare versions
+
+Open **Source & plan → Writeup → Edit**. Enter your name and an optional change
+note, then save the Markdown. **Version history** lists the newest version first.
+Select a version to read it, use **From** and **To** to compare any pair, or choose
+**Restore as new version** to save an earlier body with a new version number. The
+diff shows line numbers on both sides and marks an unterminated final line.
+
+Before using the Experiments page with this release, apply the PostgreSQL
+migration using the same database configuration as the web process.
+
+```bash
+.venv/bin/python scripts/setup_experiment_writeups_db.py
+```
+
+The `experiment_writeups` schema stores the edit history per source ID. Each
+save or restore appends metadata and reuses an existing body for the same SHA-256
+within that source. The manifest in `core/experiments/sources.json` and the
+published generated-source payload supply version 1 and its provenance.
+`ExperimentService.source()` resolves the latest PostgreSQL row and uses
+version 1 when the source has zero rows. On-disk `writeup.md` exports retain
+the original publication. Back up the PostgreSQL schema alongside the source
+and workspace stores.
+
+Each strategy revision retains its writeup SHA-256 and version ID. Older pins
+without an ID resolve version 1. Coding inputs, strategy validation, and
+revision replay use the pinned body. Saved run exports retain their frozen
+documents. The Writeup pane shows the current document by default, including
+when opened from a saved run.
+
+The catalog checks adapter approval against the current writeup and integration
+plan. A changed hash blocks the previously reviewed adapter until re-review.
+Preserve the original entry in `core/experiments/reviewed_sources.json` and add
+`versions[writeup_sha256]` under the experiment number with the approved
+`writeup_sha256` and `plan_sha256`. For a native evaluator, its checked
+descriptor also needs the approved writeup hash. Generated rules use the
+published writeup as their initial review basis. To explicitly approve the
+existing rules for an edited writeup, record
+`reviewed_sources[source_id].versions[writeup_sha256]` with the reviewed
+`plan_sha256` and `rule_spec_sha256`. Restoring previously approved content
+uses the existing approval for that hash.
+
+For local PostgreSQL integration tests, set `EXPERIMENT_WRITEUPS_TEST_DSN` to
+a test database whose role can create schemas. The tests create and remove an
+isolated schema per test.
+
 ### Automatically runnable scope
 
 Complete sources can generate `rules.json`, a validated data-only specification
