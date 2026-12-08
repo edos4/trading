@@ -108,26 +108,31 @@ def verify_migrations(con, directory=MIGRATIONS):
 def migrate(dsn=None, schema="rules", *, directory=MIGRATIONS):
     """Apply all pending migrations atomically, serializing concurrent commands."""
     schema_name(schema)
-    migrations = migration_files(directory)
     with connection(configured_dsn() if dsn is None else dsn, schema) as con:
-        # Lock before CREATE SCHEMA/table so simultaneous initialization is safe.
-        con.execute("SELECT pg_advisory_xact_lock(hashtextextended(%s, 0))",
-                    ("rules-migrations:" + schema,))
-        con.execute(sql.SQL("CREATE SCHEMA IF NOT EXISTS {}").format(sql.Identifier(schema)))
-        con.execute("""CREATE TABLE IF NOT EXISTS schema_migrations (
-            version INTEGER PRIMARY KEY, name TEXT NOT NULL, sha256 TEXT NOT NULL,
-            applied_at TIMESTAMPTZ NOT NULL DEFAULT clock_timestamp())""")
-        applied = con.execute(
-            "SELECT version,name,sha256 FROM schema_migrations ORDER BY version").fetchall()
-        expected = [(n, name, checksum) for n, name, checksum, _ in migrations]
-        if ([(r["version"], r["name"], r["sha256"]) for r in applied] != expected[:len(applied)]
-                or len(applied) > len(expected)):
-            raise RulesMigrationRequired(
-                "Applied rules migrations differ from source; restore matching migrations")
-        done = []
-        for version, name, checksum, source in migrations[len(applied):]:
-            con.execute(source)
-            con.execute("INSERT INTO schema_migrations(version,name,sha256) VALUES(%s,%s,%s)",
-                        (version, name, checksum))
-            done.append(version)
-        return done
+        return apply_migrations(con, schema, directory, lock_key="rules-migrations:" + schema)
+
+
+def apply_migrations(con, schema: str, directory: Path, *, lock_key: str | None = None) -> list[int]:
+    """Apply checksum-verified migrations to the connection's selected schema."""
+    migrations = migration_files(directory)
+    # Lock before CREATE SCHEMA/table so simultaneous initialization is safe.
+    con.execute("SELECT pg_advisory_xact_lock(hashtextextended(%s, 0))",
+                (lock_key or "schema-migrations:" + schema,))
+    con.execute(sql.SQL("CREATE SCHEMA IF NOT EXISTS {}").format(sql.Identifier(schema)))
+    con.execute("""CREATE TABLE IF NOT EXISTS schema_migrations (
+        version INTEGER PRIMARY KEY, name TEXT NOT NULL, sha256 TEXT NOT NULL,
+        applied_at TIMESTAMPTZ NOT NULL DEFAULT clock_timestamp())""")
+    applied = con.execute(
+        "SELECT version,name,sha256 FROM schema_migrations ORDER BY version").fetchall()
+    expected = [(n, name, checksum) for n, name, checksum, _ in migrations]
+    if ([(r["version"], r["name"], r["sha256"]) for r in applied] != expected[:len(applied)]
+            or len(applied) > len(expected)):
+        raise RulesMigrationRequired(
+            "Applied rules migrations differ from source; restore matching migrations")
+    done = []
+    for version, name, checksum, source in migrations[len(applied):]:
+        con.execute(source)
+        con.execute("INSERT INTO schema_migrations(version,name,sha256) VALUES(%s,%s,%s)",
+                    (version, name, checksum))
+        done.append(version)
+    return done
