@@ -90,9 +90,15 @@ def test_is_due_after_close_when_stamp_behind():
     assert is_due(now=_et(2026, 8, 26, 22, 0), stamp=date(2026, 8, 25)) is True
 
 
-def test_is_due_skips_when_stamp_current_or_weekend():
+def test_is_due_skips_when_stamp_current_and_tail_settled(tmp_path, monkeypatch):
+    history_stamp = _ledger(tmp_path, monkeypatch)
     assert is_due(now=_et(2026, 8, 26, 16, 30), stamp=date(2026, 8, 26)) is False
-    assert is_due(now=_et(2026, 8, 29, 17, 0), stamp=date(2026, 8, 25)) is False
+    # A weekend tick with no ledger entry for the last closed session is a real
+    # catch-up opportunity, not a redundant fetch.
+    assert is_due(now=_et(2026, 8, 29, 17, 0), stamp=date(2026, 8, 25)) is True
+    # Once a pass over that session inserted nothing, the weekend is over.
+    history_stamp.record_attempt(date(2026, 8, 28), 0, covered=True, market="us")
+    assert is_due(now=_et(2026, 8, 29, 17, 0), stamp=date(2026, 8, 28)) is False
     assert is_due(now=_et(2026, 8, 26, 16, 30), stamp=None) is True
 
 
@@ -105,18 +111,25 @@ def test_is_due_ph_after_manila_close():
     assert is_due(now=before, stamp=date(2026, 8, 25), market="ph") is False
 
 
-def test_is_due_on_manila_saturday_ingests_friday_us_session():
+def test_is_due_on_manila_saturday_ingests_friday_us_session(tmp_path, monkeypatch):
     """Friday's US cash close (16:30 ET) is Saturday 05:30 PHT: the Saturday tick
-    is what keeps the weekly Saturday Kronos run from finding Friday missing."""
+    is what keeps the weekly Kronos run from finding Friday missing."""
+    history_stamp = _ledger(tmp_path, monkeypatch)
     manila = ZoneInfo("Asia/Manila")
     now = datetime(2026, 11, 21, 5, 30, tzinfo=manila)
     assert now.astimezone(_NY).weekday() == 4
     assert is_due(now=now, stamp=date(2026, 11, 19)) is True
+    # Friday evening with the median stamp already at Friday and no ledger entry:
+    # nothing says the tail is still filling.
     assert is_due(now=now, stamp=date(2026, 11, 20)) is False
-    # Manila Saturday evening is already the NY weekend, so no redundant fetch.
-    assert is_due(now=datetime(2026, 11, 21, 21, 0, tzinfo=manila), stamp=date(2026, 11, 19)) is False
-    # Manila Sunday is the NY weekend throughout.
-    assert is_due(now=datetime(2026, 11, 22, 5, 30, tzinfo=manila), stamp=date(2026, 11, 19)) is False
+    # Manila Saturday night is the NY weekend; the weekly gate needs that tail,
+    # so polling continues while the session is still gaining bars...
+    history_stamp.record_attempt(date(2026, 11, 20), 412, covered=True, market="us")
+    assert is_due(now=datetime(2026, 11, 21, 21, 0, tzinfo=manila), stamp=date(2026, 11, 20)) is True
+    assert is_due(now=datetime(2026, 11, 22, 5, 30, tzinfo=manila), stamp=date(2026, 11, 20)) is True
+    # ...and stops the moment a pass over it inserts nothing.
+    history_stamp.record_attempt(date(2026, 11, 20), 0, covered=True, market="us")
+    assert is_due(now=datetime(2026, 11, 21, 21, 0, tzinfo=manila), stamp=date(2026, 11, 20)) is False
 
 
 def _ledger(tmp_path, monkeypatch):
@@ -162,10 +175,12 @@ def test_is_due_keeps_polling_while_the_session_still_fills(tmp_path, monkeypatc
     # A ledger about an older session can never resurrect a finished one.
     history_stamp.record_attempt(date(2026, 11, 20), 500, covered=True, market="us")
     assert is_due(now=_et(2026, 11, 23, 23, 15), stamp=session) is False
-    # ...and the gates still win: no polling before the close or on a weekend.
+    # ...and the gates still win: no polling before the close.
     history_stamp.record_attempt(session, 500, covered=True, market="us")
     assert is_due(now=_et(2026, 11, 23, 10, 0), stamp=session) is False
-    assert is_due(now=_et(2026, 11, 28, 22, 0), stamp=session) is False
+    # On the weekend the same ledger keeps polling, because that is the only
+    # window left to finish the session the weekly job needs.
+    assert is_due(now=_et(2026, 11, 28, 22, 0), stamp=session) is True
 
 
 def test_is_due_retry_budget_is_bounded(tmp_path, monkeypatch):
