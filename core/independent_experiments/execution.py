@@ -1,4 +1,4 @@
-"""Apply the shared experiment fill policy to source-specific intraday decisions."""
+"""Apply the shared fill policy to custom experiment trade decisions."""
 from __future__ import annotations
 
 from typing import Callable
@@ -10,6 +10,12 @@ from core.experiments.adapters import Variant
 from core.experiments.contracts import BatchRequest
 from core.experiments.replay import replay_panels
 from core.independent_experiments.contracts import Bar, ExperimentOutput, RunInputs
+
+STOP_LOSS_PCT = 0.03
+STOP_LOSS_ASSUMPTION = (
+    f"A {STOP_LOSS_PCT:.0%} stop loss is measured from the entry fill. "
+    "A tighter strategy stop takes precedence."
+)
 
 EXECUTION_ASSUMPTION = (
     "A completed-bar decision fills at the first available later bar open in the same or next session. "
@@ -37,19 +43,24 @@ def trade_panel(name: str, bars: tuple[Bar, ...], entries: dict[int, tuple[int, 
                            "entry_same_session": entry_same_session, "limit_entries": limit_entries})
 
 
+def replay_trade_panels(inputs: RunInputs, tape: pd.DataFrame, panels: list[Variant], *,
+                        cancelled: Callable[[], bool], intraday: bool = False) -> dict:
+    request = BatchRequest(market=inputs.market, start_date=inputs.start_date, end_date=inputs.end_date,
+                           idempotency_key="native-trade-policy", **inputs.execution.model_dump())
+    return replay_panels(inputs.symbol, tape, request, panels, intraday=intraday,
+                         closed_through=inputs.effective_daily_end, cancel=cancelled, stop_loss_pct=STOP_LOSS_PCT)
+
+
 def replay_intraday(inputs: RunInputs, output: ExperimentOutput, bars: tuple[Bar, ...],
                     panels: list[Variant], *, cancelled: Callable[[], bool]) -> None:
     if not panels:
         return
     output["evidence"]["execution_clock"] = "intraday"
-    request = BatchRequest(market=inputs.market, start_date=inputs.start_date, end_date=inputs.end_date,
-                           idempotency_key="native-intraday-policy", **inputs.execution.model_dump())
     tape = pd.DataFrame.from_records(
         ({"date": bar.session_date.isoformat(), **bar.model_dump(exclude={"session_date"})} for bar in bars),
         columns=("date", "opened_at", "closed_at", "available_at", "open", "high", "low", "close", "volume"),
     )
-    replay = replay_panels(inputs.symbol, tape, request, panels, intraday=True,
-                           closed_through=inputs.effective_daily_end, cancel=cancelled)
+    replay = replay_trade_panels(inputs, tape, panels, intraday=True, cancelled=cancelled)
     for field in ("signals", "trades", "positions", "logs", "outcomes"):
         output[field].extend(replay[field])
     for field in ("variants", "equity", "exposure"):

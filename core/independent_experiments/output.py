@@ -6,6 +6,7 @@ from pathlib import Path
 from typing import Iterable
 
 from core.independent_experiments.contracts import Bar, ExperimentOutput, Interval, RunInputs
+from core.independent_experiments.execution import STOP_LOSS_ASSUMPTION, STOP_LOSS_PCT
 
 
 def evidence_row(rule_id: str, label: str, reference: str, observed: str, symbol: str, check: str) -> dict:
@@ -31,12 +32,12 @@ def result(inputs: RunInputs, source: dict, requirements: tuple[Interval, ...],
                                      "missing_bars": stream.missing_bars, "reason": stream.reason}
                           for interval, stream in streams.items()}
         },
-        "result_kinds": [], "assumptions": list(assumptions),
+        "result_kinds": [], "assumptions": [*assumptions, STOP_LOSS_ASSUMPTION],
         "unresolved": [row for row in evidence if row["label"] == "Unresolved"],
         "evidence": {**source, "rules": list(evidence), "market": inputs.market,
                      "calendar": inputs.calendar, "session_tz": inputs.session_tz,
                      "start_date": str(inputs.start_date), "end_date": str(inputs.end_date),
-                     "execution": inputs.execution.model_dump(mode="json")},
+                     "execution": {**inputs.execution.model_dump(mode="json"), "stop_loss_pct": STOP_LOSS_PCT}},
         "custom_chart": None, "signals": [], "trades": [], "outcomes": [], "positions": [],
         "logs": [], "variants": {}, "equity": {}, "exposure": {}, "performance": None,
     }

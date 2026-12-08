@@ -90,7 +90,7 @@ def _output(symbol: str, length: int) -> dict:
 
 def replay_panels(symbol: str, df: pd.DataFrame, request: BatchRequest,
                   panels: list[Variant], *, cancel: Callable[[], bool], closed_through: date | None = None,
-                  intraday: bool = False) -> dict:
+                  intraday: bool = False, stop_loss_pct: float | None = None) -> dict:
     """Replay caller-supplied decisions on completed daily or intraday bars."""
     effective = evaluable_session(request.market, request.end_date, closed_through=closed_through or request.end_date)
     df = df.loc[df.date <= effective.isoformat()].reset_index(drop=True)
@@ -105,7 +105,8 @@ def replay_panels(symbol: str, df: pd.DataFrame, request: BatchRequest,
         if not in_range.iloc[panel.warmup:].any():
             output["variants"][panel.name] = {"status": "insufficient-history", "required_bars": panel.warmup + 1}
             continue
-        _variant(symbol, df, request, panel, output, cancel, tape, effective, intraday=intraday)
+        _variant(symbol, df, request, panel, output, cancel, tape, effective,
+                 intraday=intraday, stop_loss_pct=stop_loss_pct)
     return output
 
 
@@ -196,12 +197,13 @@ def replay(number: int, symbol: str, df: pd.DataFrame, request: BatchRequest,
 
 def _variant(symbol: str, df: pd.DataFrame, request: BatchRequest, variant: Variant,
              output: dict, cancel: Callable[[], bool], tape: DailyTape, final_session: date, *,
-             intraday: bool = False) -> None:
+             intraday: bool = False, stop_loss_pct: float | None = None) -> None:
     slip, notional = request.slippage_pct, request.position_notional
     two_legs = bool(variant.policy.get("two_short_legs"))
     if two_legs:
         notional /= 2
     short_bracket = bool(variant.policy.get("short_bracket"))
+    setup_exits = bool(variant.policy.get("setup_exits"))
     atr_sized = bool(variant.policy.get("finite_account"))
     finite = atr_sized or bool(variant.policy.get("cash_account"))
     position, pending = None, None
@@ -224,7 +226,8 @@ def _variant(symbol: str, df: pd.DataFrame, request: BatchRequest, variant: Vari
     hold = int(variant.policy.get("hold_bars") or 0)
     opened = df["opened_at"].to_numpy() if "opened_at" in df else None
     available = df["available_at"].to_numpy() if "available_at" in df else None
-    closed = df["closed_at"].to_numpy() if intraday else None
+    timed = opened is not None and available is not None
+    closed = df["closed_at"].to_numpy() if timed and "closed_at" in df else None
     prior_counts = np.searchsorted(available, opened, side="right") if intraday else None
     limit_entries = intraday and variant.policy.get("limit_entries", False)
 
@@ -297,7 +300,7 @@ def _variant(symbol: str, df: pd.DataFrame, request: BatchRequest, variant: Vari
         budget = request.initial_capital + realized if finite else notional
         qty = min(pending_qty, math.floor(budget / (price * (1 + cost))))
         planned_risk, stop, target = 0.0, None, None
-        if variant.policy.get("setup_exits"):
+        if setup_exits:
             setup = variant.evidence(signal_index)
             stop, target = setup.get("stop_loss"), setup.get("take_profit")
             multiple = setup.get("target_r")
@@ -332,6 +335,12 @@ def _variant(symbol: str, df: pd.DataFrame, request: BatchRequest, variant: Vari
             if stop <= 0:
                 output["logs"].append(event(i, "rejected", reason="ATR invalidation is not a positive market price"))
                 return
+        fixed_stop_applied = False
+        if stop_loss_pct is not None:
+            fixed_stop = price * (1 - direction * stop_loss_pct)
+            if stop is None or (fixed_stop - stop) * direction > 0:
+                stop = fixed_stop
+                fixed_stop_applied = True
         requested_qty = pending_qty
         qty = min(qty, capacity(i))
         if request.market == "ph":
@@ -345,6 +354,8 @@ def _variant(symbol: str, df: pd.DataFrame, request: BatchRequest, variant: Vari
             executed[i] = executed.get(i, 0) + qty
             if atr_sized:
                 planned_risk = qty * distance
+            if (stop_loss_pct is not None or setup_exits or short_bracket) and stop is not None:
+                planned_risk = qty * abs(price - stop)
             fee = price * qty * cost
             position = {"symbol": symbol, "variant": variant.name,
                         "action": "SELL" if short else "BUY",
@@ -360,10 +371,10 @@ def _variant(symbol: str, df: pd.DataFrame, request: BatchRequest, variant: Vari
                                 evidence=variant.evidence(signal_index))
                 if limit_order:
                     position["entry_bar_time"] = signal_ref["entry_bar_time"]
-            if variant.policy.get("setup_exits"):
-                position.update(evidence=setup, planned_risk=qty * abs(price-stop) if stop is not None else 0.)
-            if short_bracket:
-                position.update(evidence=setup, planned_risk=qty * (stop-price))
+            if setup_exits or short_bracket:
+                position["evidence"] = setup
+            if fixed_stop_applied:
+                position["stop_loss_reason"] = "stop-loss"
             if two_legs:
                 position["legs"] = [{"signal_date": position["signal_date"], "date": day,
                                      "index": i, "price": price, "qty": qty, "fee": fee}]
@@ -432,20 +443,22 @@ def _variant(symbol: str, df: pd.DataFrame, request: BatchRequest, variant: Vari
             "elapsed_sessions": calendar[dates[index]] - calendar[dates[position["entry_index"]]],
             "r": net / position["planned_risk"] if position.get("planned_risk", 0) > 0 else None,
         }
-        if intraday:
+        if closed is not None:
             exit_time = int(closed[index] if at_close else opened[index])
-            trade.update(exit_time=exit_time, timestamp=exit_time,
-                         first_known_at=int(available[index]) if at_close else exit_time)
+            trade["exit_time"] = exit_time
+            if intraday:
+                trade.update(timestamp=exit_time, first_known_at=int(available[index]) if at_close else exit_time)
         output["trades"].append(trade)
         position = None
         return True
 
     def check_bracket(i: int, o: float, *, intrabar_entry: bool = False) -> None:
         nonlocal pending
-        if volume[i] > 0 and (short_bracket or variant.policy.get("setup_exits")) and position is not None and pending is None:
+        if (volume[i] > 0 and position is not None and pending is None
+                and (short_bracket or setup_exits or stop_loss_pct is not None)):
             stop, target = position["stop_loss"], position["take_profit"]
             side = 1 if position["action"] == "BUY" else -1
-            stop_name = "resistance-stop" if short_bracket else "setup-stop"
+            stop_name = position.get("stop_loss_reason", "resistance-stop" if short_bracket else "setup-stop")
             target_name = "support-target" if short_bracket else "setup-target"
             adverse = df.low.iloc[i] if side > 0 else df.high.iloc[i]
             favorable = df.high.iloc[i] if side > 0 else df.low.iloc[i]
@@ -465,7 +478,7 @@ def _variant(symbol: str, df: pd.DataFrame, request: BatchRequest, variant: Vari
                 position["exit_trigger"] = {"date": str(dates[i]), "reason": reason, "reference_price": fill}
                 output["signals"].append(event(i, "exit-queued", -side, reason=reason,
                                                evidence=position["exit_trigger"]))
-                if intraday:
+                if timed:
                     trigger_time = int(opened[i] if at_open else available[i])
                     position["exit_trigger"]["first_known_at"] = trigger_time
                     output["signals"][-1].update(first_known_at=trigger_time, timestamp=trigger_time)
