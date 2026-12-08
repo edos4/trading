@@ -48,9 +48,10 @@ def _diff(path: str, old: bytes | None, new: bytes | None) -> str:
 
 
 class GitExporter:
-    def __init__(self, service: ExperimentService, root: Path | None = None):
+    def __init__(self, service: ExperimentService, root: Path | None = None, *, session_id: str | None = None):
         self.service = service
         self.store = service.store
+        self.session_id = session_id
         self.root = (root or ROOT).resolve()
 
     def _git(self, *args: str, data: bytes | None = None, index: Path | None = None,
@@ -144,7 +145,7 @@ class GitExporter:
             raise Conflict("The export path has conflicting local edits")
 
     def _eligible(self, source_id: str, revision_id: str, run_id: str | None = None) -> tuple[dict[str, bytes], dict]:
-        workspace = self.store.workspace(source_id)
+        workspace = self.store.workspace(source_id, self.session_id)
         if workspace.baseline_id != revision_id:
             raise Conflict("Commit requires the selected saved baseline revision")
         revision = self.store.revision(source_id, revision_id)

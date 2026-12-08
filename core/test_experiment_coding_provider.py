@@ -166,3 +166,48 @@ def test_known_credential_is_rejected_before_freezing_or_dispatch(tmp_path):
     guarded = provider(lambda _: pytest.fail("Should reject before sending the credential"))
     reply = guarded.generate({"input": KEY, "instructions": "Fixture"}, bundle, client_id="no-dispatch")
     assert reply.status == "credential_in_input" and KEY not in reply.message
+
+
+def test_adjustment_sessions_keep_separate_memory_and_drafts_after_reopening(tmp_path):
+    service = ExperimentService(ExperimentStore(tmp_path))
+    seed = parent(service, 406)
+    source_id = seed.source_id
+    first = service.store.create_adjustment_session(source_id)
+    second = service.store.create_adjustment_session(source_id)
+    inputs = []
+
+    def handle(request):
+        inputs.append(json.loads(request.content)["input"])
+        return httpx.Response(200, json=completion(content=f"Draft notes for turn {len(inputs)}"))
+
+    with patch.object(CodingProvider, "configured", return_value=provider(handle)):
+        initial = service.coding.submit(seed, "Remember the TER replay ref A7.", session_id=first, background=False)
+        assert initial["selected"] == 1, initial
+        assert service.store.workspace(source_id, second).draft_id == seed.revision_id
+        assert service.store.workspace(source_id).draft_id == seed.revision_id
+        assert service.workspace_detail(source_id, second)["draft"]["messages"] == []
+        other = service.coding.submit(seed, "Remember the SPY replay ref B9.", session_id=second, background=False)
+        assert other["selected"] == 1, other
+        assert {session["id"]: session["title"] for session in service.store.adjustment_sessions(source_id)} == {
+            first: "Remember the TER replay ref A7.",
+            second: "Remember the SPY replay ref B9.",
+        }
+
+        reopened = ExperimentService(ExperimentStore(tmp_path))
+        assert [job["id"] for job in reopened.coding.listing(source_id, first)] == [initial["id"]]
+        assert reopened.coding.listing(source_id) == []
+        with pytest.raises(KeyError):
+            reopened.coding.redo(source_id, initial["id"], session_id=second, background=False)
+
+        # Returning to the saved strategy keeps the session conversation.
+        expected = ExpectedParent(source_id=source_id, revision_id=initial["candidate_id"])
+        reopened.store.discard_draft(expected, session_id=first)
+        history = reopened.workspace_detail(source_id, first)["draft"]["messages"]
+        assert [item["content"] for item in history] == ["Remember the TER replay ref A7.", "Updated."]
+        follow_up = reopened.coding.submit(seed, "Which replay did we discuss?", session_id=first, background=False)
+        assert follow_up["selected"] == 1, follow_up
+
+    assert "TER replay ref A7" not in inputs[1]
+    assert "TER replay ref A7" in inputs[2]
+    assert "SPY replay ref B9" not in inputs[2]
+    assert "Earlier assistant conversation" in inputs[2]

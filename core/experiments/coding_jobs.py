@@ -45,12 +45,24 @@ class CodingJobs:
     def _public(row) -> dict:
         return {key: row[key] for key in row.keys() if key not in {"lease_until", "input_id"}}
 
-    def listing(self, source_id: str) -> list[dict]:
-        self.store.workspace(source_id)
+    @staticmethod
+    def _session(con, job_id: str) -> str | None:
+        row = con.execute("SELECT session_id FROM experiment_adjustment_session_jobs WHERE job_id=?", (job_id,)).fetchone()
+        return row["session_id"] if row else None
+
+    def _check_session(self, con, job_id: str, session_id: str | None) -> None:
+        if self._session(con, job_id) != session_id:
+            raise KeyError("Coding job not found in this adjustment session")
+
+    def listing(self, source_id: str, session_id: str | None = None) -> list[dict]:
+        self.store.workspace(source_id, session_id)
         with self.store.connect() as con:
             self._recover(con)
-            rows = con.execute("""SELECT * FROM experiment_coding_jobs WHERE source_id=?
-                ORDER BY state IN ('queued','running') DESC, created DESC LIMIT 30""", (source_id,))
+            rows = con.execute("""SELECT j.* FROM experiment_coding_jobs j
+                LEFT JOIN experiment_adjustment_session_jobs s ON s.job_id=j.id
+                WHERE j.source_id=? AND s.session_id IS ?
+                ORDER BY j.state IN ('queued','running') DESC, j.created DESC LIMIT 30""",
+                (source_id, session_id))
             return [self._public(row) for row in rows]
 
     def get(self, source_id: str, job_id: str) -> dict:
@@ -58,33 +70,39 @@ class CodingJobs:
             self._recover(con)
             return self._public(self._row(con, source_id, job_id))
 
-    def _queue(self, source_id: str, input_id: str, *, background: bool) -> dict:
+    def _queue(self, source_id: str, input_id: str, *, background: bool, session_id: str | None = None) -> dict:
         job_id = uuid.uuid4().hex
         now = time.time()
         with self.store.connect() as con:
             con.execute("""INSERT INTO experiment_coding_jobs
                 (id,source_id,input_id,state,attempt,lease_until,created,updated) VALUES(?,?,?,'queued',1,?,?,?)""",
                         (job_id, source_id, input_id, now + LEASE, now, now))
+            if session_id:
+                con.execute("INSERT INTO experiment_adjustment_session_jobs VALUES(?,?)", (job_id, session_id))
         self._launch(source_id, job_id, 1, background)
         return self.get(source_id, job_id)
 
     def submit(self, expected: ExpectedParent, instruction: str, *, fix: bool = False,
-               run: RunReference | None = None, background: bool = True) -> dict:
-        input_id = freeze_context(self.service, expected, instruction, fix=fix, run=run)
-        return self._queue(expected.source_id, input_id, background=background)
+               run: RunReference | None = None, background: bool = True, session_id: str | None = None) -> dict:
+        if session_id and self.store.workspace(expected.source_id, session_id).draft_id != expected.revision_id:
+            raise Conflict("The selected experiment draft changed. Reload the workspace to continue.")
+        input_id = freeze_context(self.service, expected, instruction, fix=fix, run=run, session_id=session_id)
+        return self._queue(expected.source_id, input_id, background=background, session_id=session_id)
 
-    def redo(self, source_id: str, job_id: str, *, background: bool = True) -> dict:
+    def redo(self, source_id: str, job_id: str, *, background: bool = True, session_id: str | None = None) -> dict:
         with self.store.connect() as con:
             self._recover(con)
+            self._check_session(con, job_id, session_id)
             original = self._row(con, source_id, job_id)
             if original["state"] in ACTIVE:
                 raise Conflict("Wait for this coding job to finish before redoing it")
-        return self._queue(source_id, original["input_id"], background=background)
+        return self._queue(source_id, original["input_id"], background=background, session_id=session_id)
 
-    def retry(self, source_id: str, job_id: str, *, background: bool = True) -> dict:
+    def retry(self, source_id: str, job_id: str, *, background: bool = True, session_id: str | None = None) -> dict:
         with self.store.connect() as con:
             con.execute("BEGIN IMMEDIATE")
             self._recover(con)
+            self._check_session(con, job_id, session_id)
             job = self._row(con, source_id, job_id)
             if job["state"] not in RETRYABLE:
                 raise Conflict("This coding job cannot be retried in its current state")
@@ -95,10 +113,11 @@ class CodingJobs:
         self._launch(source_id, job_id, attempt, background)
         return self.get(source_id, job_id)
 
-    def cancel(self, source_id: str, job_id: str) -> dict:
+    def cancel(self, source_id: str, job_id: str, *, session_id: str | None = None) -> dict:
         with self.store.connect() as con:
             con.execute("BEGIN IMMEDIATE")
             self._recover(con)
+            self._check_session(con, job_id, session_id)
             self._row(con, source_id, job_id)
             con.execute("""UPDATE experiment_coding_jobs SET state='cancelled', updated=?,
                 error='Cancelled by user.' WHERE id=? AND state IN ('queued','running')""", (time.time(), job_id))
@@ -134,14 +153,15 @@ class CodingJobs:
             if candidate is not None:
                 expected = ExpectedParent(source_id=candidate.source_id, revision_id=candidate.parent_id)
                 _, selected = self.store._publish_candidate(con, expected, candidate.bundle, model=candidate.model,
-                                                            messages=messages, revision_id=candidate.revision_id)
+                                                            messages=messages, revision_id=candidate.revision_id,
+                                                            session_id=self._session(con, job_id))
                 self.store._save_strategy_validation(con, report)
             con.execute("""UPDATE experiment_coding_jobs SET state=?, updated=?, candidate_id=?, selected=?, error=?
                 WHERE id=?""", ("completed" if candidate else "failed", now,
                                  candidate.revision_id if candidate else None, int(selected), error, job_id))
 
     def _validate(self, candidate: ExperimentRevision, questions: tuple[str, ...], cancelled: threading.Event) -> dict:
-        current = self.service.checked_source(candidate.source_id)
+        current = self.service.pinned_source(candidate)
         policy, sides, blocker = revision_scope(current, candidate)
         if questions:
             blocker = blocker or "Resolve the strategy's open questions before backtesting."

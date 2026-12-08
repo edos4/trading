@@ -8,7 +8,6 @@ import threading
 import time
 from concurrent.futures import FIRST_COMPLETED, ProcessPoolExecutor, wait
 from concurrent.futures.process import BrokenProcessPool
-from difflib import unified_diff
 from importlib.metadata import version
 from urllib.parse import quote
 
@@ -19,7 +18,7 @@ from datetime import date, timedelta
 
 from core.experiments.adapters import V5_RESEARCH
 from core.experiments.catalog import catalog, source_by_id, sources
-from core.experiments.contracts import BatchRequest, ExperimentWorkspace, RevisionReference
+from core.experiments.contracts import BatchRequest, ExperimentRevision, ExperimentWorkspace, RevisionReference, SourcePins
 from core.experiments.history import evaluable_session, is_session, raw_symbol, resolve_universe
 from core.experiments.replay import Cancelled
 from core.experiments.revision_replay import format_contract
@@ -27,6 +26,8 @@ from core.experiments.scan_worker import load_native_streams, native_requirement
 from core.experiments.seeds import workspace_seed
 from core.experiments.store import Conflict, ExperimentStore
 from core.experiments.strategy_validation import parse_rules, revision_scope, validate_strategy, validation_tape
+from core.experiments.writeups import (WriteupMetadata, WriteupStorageError, WriteupStore,
+                                      baseline_version, document_diff, version_summary)
 from core.independent_experiments.history import load_streams
 from core.market import get_market, last_closed_session_date
 from utils.logger import log
@@ -48,8 +49,9 @@ def _ordinary_worker_budget(total_threads: int, custom_workers: int) -> int:
 
 class ExperimentService:
     def __init__(self, store: ExperimentStore, *, enumerate_symbols=None, loader=None, workers: int = 1,
-                 total_threads: int | None = None, stream_loader=None):
+                 total_threads: int | None = None, stream_loader=None, writeups: WriteupStore | None = None):
         self.store = store
+        self.writeups = writeups
         self.enumerate_symbols = enumerate_symbols or resolve_universe
         self.loader = loader or raw_symbol
         self.workers = max(1, int(workers))
@@ -78,17 +80,63 @@ class ExperimentService:
             return self._coding
 
     def catalog(self) -> list[dict]:
-        return catalog(self.imports.jobs.sources())
+        return catalog(self.imports.jobs.sources(), writeups=self.writeups.heads() if self.writeups else None)
 
     def _source_record(self, source_id: str) -> dict:
-        return source_by_id(source_id, self.imports.jobs.sources())
+        return self.checked_source(source_id)
 
-    def checked_source(self, source_id: str) -> dict:
-        """Join the complete published documents to their checked runtime entry."""
+    @staticmethod
+    def _with_writeup(source: dict, version: dict) -> dict:
+        return {**source, "writeup": version["content"], "writeup_sha256": version["sha256"],
+                "writeup_version_id": version["version"] if version["version"] > 1 else None,
+                "writeup_version": version_summary(version)}
+
+    def checked_source(self, source_id: str, *, pins: SourcePins | None = None) -> dict:
+        """Check either the current source or the exact version pinned to a revision."""
         additional = self.imports.jobs.sources()
-        source = source_by_id(source_id, additional)
-        checked = next(entry for entry in catalog(additional) if entry["id"] == source_id)
-        return {**source, **checked}
+        baseline = source_by_id(source_id, additional)
+        if pins is not None:
+            version = (self._writeup_store().version(baseline, pins.writeup_version_id)
+                       if pins.writeup_version_id is not None else baseline_version(baseline))
+        else:
+            version = self.writeups.current(baseline) if self.writeups else baseline_version(baseline)
+        overrides = {source_id: version} if version["version"] > 1 else None
+        entries = catalog(additional, writeups=overrides, pinned_revision=pins is not None)
+        checked = next(entry for entry in entries if entry["id"] == source_id)
+        return {**self._with_writeup(baseline, version), **checked}
+
+    def pinned_source(self, revision: ExperimentRevision) -> dict:
+        return self.checked_source(revision.source_id, pins=revision.pins)
+
+    def _writeup_store(self) -> WriteupStore:
+        if self.writeups is None:
+            raise WriteupStorageError("PostgreSQL writeup storage is unavailable")
+        return self.writeups
+
+    def writeup_history(self, source_id: str) -> dict:
+        source = source_by_id(source_id, self.imports.jobs.sources())
+        versions = self._writeup_store().history(source)
+        return {"current_version": versions[0]["version"], "versions": versions}
+
+    def writeup_version(self, source_id: str, version: int) -> dict:
+        source = source_by_id(source_id, self.imports.jobs.sources())
+        return self._writeup_store().version(source, version)
+
+    def save_writeup(self, source_id: str, metadata: WriteupMetadata, *,
+                     content: str | None = None, restore: int | None = None) -> dict:
+        source = source_by_id(source_id, self.imports.jobs.sources())
+        store = self._writeup_store()
+        if restore is not None:
+            content = store.version(source, restore)["content"]
+        if content is None:
+            raise ValueError("Writeup content is required")
+        return store.append(source, content, metadata)
+
+    def writeup_diff(self, source_id: str, before: int, after: int) -> dict:
+        left = self.writeup_version(source_id, before)
+        right = self.writeup_version(source_id, after)
+        return {"from": before, "to": after,
+                "diff": document_diff(left["content"], right["content"], "a/writeup.md", "b/writeup.md")}
 
     def open_workspace(self, source_id: str) -> ExperimentWorkspace:
         """Open a published folder or persist its initial seed without loading history."""
@@ -106,19 +154,23 @@ class ExperimentService:
                     return self.store.upgrade_proxy_seed(source_id, *workspace_seed(source))
         return workspace
 
-    def workspace_detail(self, source_id: str) -> dict:
+    def workspace_detail(self, source_id: str, session_id: str | None = None) -> dict:
         workspace = self.open_workspace(source_id)
+        if session_id:
+            workspace = self.store.workspace(source_id, session_id)
         checkpoints = self.store.checkpoints(source_id)
         validation = self.store.strategy_validation(source_id, workspace.baseline_id)
         completed = self.store.completed_revision_runs(source_id, workspace.baseline_id) if validation and validation["status"] == "ready" else []
         recorded = self.store.revision_commit(source_id, workspace.baseline_id)
-        return {**workspace.model_dump(), "draft": self.workspace_revision(source_id, workspace.draft_id),
-                "latest_run": self.store.latest_revision_run(source_id),
+        draft = self.workspace_revision(source_id, workspace.draft_id, session_id=session_id)
+        return {**workspace.model_dump(), "draft": draft, "session_id": session_id,
+                "sessions": self.store.adjustment_sessions(source_id),
+                "latest_run": self.store.latest_revision_run(source_id, session_id),
                 "commit_available": bool(completed or recorded), "commit_sha": recorded.get("sha") if recorded else None,
                 "checkpoints": [{"revision_id": revision_id, "name": name}
                                 for revision_id, name in checkpoints.items()]}
 
-    def workspace_revision(self, source_id: str, revision_id: str) -> dict:
+    def workspace_revision(self, source_id: str, revision_id: str, *, session_id: str | None = None) -> dict:
         revision = self.store.revision(source_id, revision_id)
         files = {name: content.decode() for name, content in revision.bundle.files.items()}
         before = {}
@@ -129,16 +181,13 @@ class ExperimentService:
         for name in sorted(before.keys() | files.keys()):
             if before.get(name) == files.get(name):
                 continue
-            lines = unified_diff(before.get(name, "").splitlines(keepends=True),
-                                 files.get(name, "").splitlines(keepends=True),
-                                 fromfile=f"a/{name}" if name in before else "/dev/null",
-                                 tofile=f"b/{name}" if name in files else "/dev/null")
-            diff[name] = "".join(line if line.endswith("\n") else line + "\n\\ No newline at end of file\n"
-                                 for line in lines)
+            diff[name] = document_diff(before.get(name, ""), files.get(name, ""),
+                                       f"a/{name}" if name in before else "/dev/null",
+                                       f"b/{name}" if name in files else "/dev/null")
         return {**revision.model_dump(exclude={"bundle"}), "bundle_hash": revision.bundle_hash,
                 "format": revision.bundle.format, "files": files, "diff": diff,
                 "validation": self.store.strategy_validation(source_id, revision_id),
-                "messages": [item.model_dump() for item in self.store.branch_messages(source_id, revision_id)]}
+                "messages": [item.model_dump() for item in self.store.adjustment_messages(source_id, revision_id, session_id)]}
 
     def source(self, source_id: str) -> dict:
         found = self._source_record(source_id)
@@ -169,18 +218,18 @@ class ExperimentService:
         return "/api/experiments/sources/" + quote(str(source["id"]), safe="") + "/video"
 
     def source_video(self, source_id: str) -> Path:
-        path = self.locate_video(self._source_record(source_id))
+        path = self.locate_video(source_by_id(source_id, self.imports.jobs.sources()))
         if path is None:
             raise KeyError("No saved video for this folder")
         return path
 
-    def _freeze_revision(self, source: dict, reference: RevisionReference, request: BatchRequest) -> dict:
-        if source["id"] != reference.source_id:
+    def _freeze_revision(self, source_id: str, reference: RevisionReference, request: BatchRequest) -> dict:
+        if source_id != reference.source_id:
             raise ValueError("Selected revision belongs to a different experiment folder")
-        source = {key: value for key, value in source.items() if key != "native"}
-        revision = self.store.revision(source["id"], reference.revision_id)
+        revision = self.store.revision(source_id, reference.revision_id)
         if reference.bundle_hash != revision.bundle_hash:
             raise Conflict("Selected revision hash changed. Reload the workspace.")
+        source = {key: value for key, value in self.pinned_source(revision).items() if key not in {"native", "writeup_version"}}
         policy, sides, blocker = revision_scope(source, revision)
         if blocker:
             raise ValueError(blocker)
@@ -245,16 +294,20 @@ class ExperimentService:
         manifest = []
         additional = self.imports.jobs.sources()
         originals = {s["id"]: s for s in (*sources(), *additional)}
-        available = catalog(additional)
+        available = catalog(additional, writeups=self.writeups.heads() if self.writeups else None)
         if set(request.source_ids) - {s["id"] for s in available}:
             raise ValueError("Unknown selected experiment source")
         for entry in available:
             if request.source_ids and entry["id"] not in request.source_ids:
                 continue
-            entry = {**originals[entry["id"]], **entry}
             if request.revision is not None:
-                manifest.append(self._freeze_revision(entry, request.revision, request))
+                manifest.append(self._freeze_revision(entry["id"], request.revision, request))
                 continue
+            baseline = originals[entry["id"]]
+            if version_id := entry.get("writeup_version_id"):
+                version = self._writeup_store().version(baseline, version_id)
+                baseline = {**baseline, "writeup": version["content"]}
+            entry = {**baseline, **entry}
             if native := entry.get("native"):
                 entry.update(kind=native["kind"], tested_label=native["scope"], scope=native["scope"],
                              markets=native["markets"], assumptions=native["assumptions"],
@@ -1057,5 +1110,5 @@ def get_service() -> ExperimentService:
                 directory = Path(__file__).resolve().parents[2] / directory
             total_threads = _available_threads()
             _service = ExperimentService(ExperimentStore(directory), total_threads=total_threads,
-                                         workers=_ordinary_worker_budget(total_threads, 0))
+                                         workers=_ordinary_worker_budget(total_threads, 0), writeups=WriteupStore())
         return _service
