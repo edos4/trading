@@ -23,7 +23,7 @@ import shutil
 import signal
 import subprocess
 import sys
-from datetime import datetime
+from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -115,13 +115,24 @@ def mode_label(argv: list[str]) -> str:
     return 'manual' if os.environ.get('KRONOS_NOTIFY_MANUAL') else 'scheduled'
 
 
+def last_saturday(today: date | None = None) -> date:
+    """Most recent Saturday, today included.
+
+    The ingest needs two extra days to finish Friday's US tail (the provider
+    publishes the illiquid names over the weekend), so the scheduled timer runs
+    on Tuesday and still targets the Saturday data boundary this returns.
+    """
+    day = today or datetime.now(PHT).date()
+    return day - timedelta(days=(day.weekday() - 5) % 7)
+
+
 def intended_run_date(argv: list[str]) -> str:
     for index, item in enumerate(argv):
         if item == '--run-date' and index + 1 < len(argv):
             return argv[index + 1]
         if item.startswith('--run-date='):
             return item.split('=', 1)[1]
-    return 'today (PHT) ' + datetime.now(PHT).date().isoformat()
+    return last_saturday().isoformat()
 
 
 def human_duration(seconds: float) -> str:
@@ -212,6 +223,11 @@ def main(argv: list[str] | None = None) -> int:
     CURRENT_MODE = mode_label(argv)
     before_marker = marker_value()
     run_date = intended_run_date(argv)
+    has_run_date = any(item == '--run-date' or item.startswith('--run-date=') for item in argv)
+    if not has_run_date and all(flag not in argv for flag in ('--dry-run', '--preflight', '--evaluate', '--recover', '--resume')):
+        # The trainer defaults to today's PHT date and requires a Saturday, so a
+        # Tuesday timer tick must be told the boundary it is catching up.
+        argv = [*argv, '--run-date', run_date]
     notify(f'🟢 **Kronos weekly fine-tune starting**\n'
            f'run-date: {run_date} · mode: {CURRENT_MODE}\n'
            f'started: {started.strftime("%Y-%m-%d %H:%M:%S %Z")}\n'

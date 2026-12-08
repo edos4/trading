@@ -36,10 +36,10 @@ KillMode=control-group
 Restart=no
 '''
     timer = f'''[Unit]
-Description=Saturday 06:00 PHT Kronos fine-tuning
+Description=Tuesday 09:00 PHT Kronos fine-tuning (Friday boundary settled)
 
 [Timer]
-OnCalendar=Sat *-*-* 06:00:00 Asia/Manila
+OnCalendar=Tue *-*-* 09:00:00 Asia/Manila
 AccuracySec=1s
 RandomizedDelaySec=0
 Persistent=false
