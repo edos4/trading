@@ -6,18 +6,18 @@ from typing import Callable
 import numpy as np
 
 from core.experiments.adapters import Variant
-from core.experiments.contracts import BatchRequest
 from core.experiments.history import frame
-from core.experiments.replay import Cancelled, replay_panels
+from core.experiments.replay import Cancelled
 from core.independent_experiments.cli import main
 from core.independent_experiments.contracts import ExperimentOutput, Interval, RunInputs
+from core.independent_experiments.execution import replay_trade_panels
 from core.independent_experiments.output import candles, chart_spec, evidence_row, file_digest, line, result
 from indicators._math import ema
 
 SOURCE_ID = "406-qwerty-pi-research-1HHCmscLAJ"
 REQUIREMENTS: tuple[Interval, ...] = ("1d",)
 SOURCE = {
-    "id": SOURCE_ID, "version": "406-ema-panels-v3", "code_sha256": file_digest(__file__),
+    "id": SOURCE_ID, "version": "406-ema-panels-v4", "code_sha256": file_digest(__file__),
     "video_sha256": "668bb518c9f1d1e98a075cab3fc36bcfece7cc83b3c6d2e5aef1d3c1dceb1993",
     "writeup_sha256": "db64a0218607c60ecf94bd0383e3938d37cc374f5e4338cf71b8fe02a5384477",
     "example_instrument": "Unspecified",
@@ -126,14 +126,12 @@ def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput
     rows = [{"date": str(bar.session_date), "ts": bar.opened_at, **bar.model_dump()} for bar in bars]
     daily = frame(rows)
     daily["opened_at"] = [bar.opened_at for bar in bars]
+    daily["closed_at"] = [bar.closed_at for bar in bars]
     daily["available_at"] = [bar.available_at for bar in bars]
     close = daily.close.to_numpy()
     averages = {period: ema(close, period) for period in (8, 10, 20, 21, 50, 100)}
-    request = BatchRequest(market=inputs.market, start_date=inputs.start_date, end_date=inputs.end_date,
-                           idempotency_key="native-daily-policy", **inputs.execution.model_dump())
-    replay = replay_panels(inputs.symbol, daily, request,
-                           [*_panels(close, averages), _filtered_panel(close, averages)], cancel=cancelled,
-                           closed_through=inputs.effective_daily_end)
+    replay = replay_trade_panels(inputs, daily, [*_panels(close, averages), _filtered_panel(close, averages)],
+                                 cancelled=cancelled)
     output["coverage"].update(replay["coverage"])
     if not replay["coverage"]["in_range_bars"]:
         output["coverage"]["reason"] = "No bars inside the selected dates"
@@ -144,21 +142,19 @@ def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput
     for event in [*output["signals"], *output["logs"]]:
         bar = by_day[event["date"]]
         known_at = bar.opened_at if event["status"] in {"filled", "rejected", "expired"} else bar.available_at
-        event.update(time=bar.opened_at, first_known_at=known_at, timestamp=known_at)
+        event["time"] = bar.opened_at
+        event.setdefault("first_known_at", known_at)
+        event.setdefault("timestamp", known_at)
     decisions = {(row["variant"], row["date"]): row["evidence"]
                  for row in output["signals"] if row["status"] == "entry-queued"}
     for record in [*output["trades"], *output["positions"]]:
         record["signal_time"] = by_day[record["signal_date"]].available_at
         record["entry_time"] = by_day[record["entry_date"]].opened_at
         record["evidence"] = decisions[(record["variant"], record["signal_date"])]
-        if "exit_date" in record:
-            exit_bar = by_day[record["exit_date"]]
-            record["exit_time"] = (exit_bar.closed_at if record["exit_reason"] == "end-date-liquidation"
-                                   else exit_bar.opened_at)
-        elif mark_bar := by_day.get(record.get("mark_date")):
+        if mark_bar := by_day.get(record.get("mark_date")):
             record["mark_time"] = mark_bar.available_at
         if trigger := record.get("exit_trigger"):
-            trigger["first_known_at"] = by_day[trigger["date"]].available_at
+            trigger.setdefault("first_known_at", by_day[trigger["date"]].available_at)
     start = next(i for i, bar in enumerate(bars) if inputs.includes(bar))
     visible = bars[start:]
     panels = []

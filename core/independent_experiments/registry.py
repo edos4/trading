@@ -5,6 +5,7 @@ from core.independent_experiments import (
     exp_048_fvg_retest, exp_056_rolling_z, exp_110_prior_day_box, exp_145_z_trend,
     exp_353_ema_pullback, exp_406_ema_panels,
 )
+from core.independent_experiments.execution import STOP_LOSS_ASSUMPTION
 
 PROGRAMS = {
     exp_048_fvg_retest.SOURCE_ID: exp_048_fvg_retest.run,
@@ -15,7 +16,7 @@ PROGRAMS = {
     exp_406_ema_panels.SOURCE_ID: exp_406_ema_panels.run,
 }
 _DESCRIPTIONS = (
-    (exp_048_fvg_retest, "1h and 4h fair-value gap geometry with separate midpoint-limit and 15m rejection replays. Sweep, structure and trend filters are unspecified."),
+    (exp_048_fvg_retest, "1h and 4h fair-value gaps require lower-timeframe confirmation and a sweep followed by a structure break. Each tests a 50% limit and a 15m rejection. Trader Dale’s separate 30m setup groups nearby gaps and tests a candle 1 limit with size and estimated volume filters."),
     (exp_056_rolling_z, "4h Rolling Z-score reversion and trend trades with divergence guides"),
     (exp_110_prior_day_box, "Daily Range Reversals · 15m tutorial engulfing and wick entries, midpoint and 2R exits"),
     (exp_145_z_trend, "4h Rolling Z-Score Trend reversion and trend trades with divergence guides"),
@@ -27,7 +28,7 @@ DESCRIPTORS = {
         **module.SOURCE, "label": "custom code", "requirements": list(module.REQUIREMENTS),
         "kind": "trades",
         "markets": ["us", "ph"] if module is exp_406_ema_panels else ["us"],
-        "scope": scope, "assumptions": list(module.ASSUMPTIONS),
+        "scope": scope, "assumptions": [*module.ASSUMPTIONS, STOP_LOSS_ASSUMPTION],
         "limitations": [row["observed"] for row in module.EVIDENCE if row["label"] == "Unresolved"],
     }
     for module, scope in _DESCRIPTIONS

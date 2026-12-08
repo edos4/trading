@@ -1,4 +1,4 @@
-"""The Xau Cartel’s timestamped fair-value-gap geometry and return events."""
+"""Fair-value-gap replays for The Xau Cartel and Trader Dale."""
 from __future__ import annotations
 
 from bisect import bisect_left, bisect_right
@@ -17,9 +17,9 @@ from core.independent_experiments.output import candles, chart_spec, evidence_ro
 SOURCE_ID = "048-the-xau-cartel-1E25NS4grY"
 REQUIREMENTS: tuple[Interval, ...] = ("4h", "1h", "15m")
 SOURCE = {
-    "id": SOURCE_ID, "version": "048-fvg-retest-v7", "code_sha256": file_digest(__file__),
+    "id": SOURCE_ID, "version": "048-fvg-retest-v11", "code_sha256": file_digest(__file__),
     "video_sha256": "85ff8a81454f8105098fe1c133c39d1c23cb7dd0cbe9c8887fb19ec189fdaf4b",
-    "writeup_sha256": "d61cfccc5178944227492fc7dcd88f9e945d4655570f24bb4b0300967813e9d0",
+    "writeup_sha256": "06068ce4bfb5cab6f3d84d1f70df6f80b2ba226596908b5e6ddecfeb23f6617a",
     "example_instrument": "Gold lesson (illustrated examples)",
 }
 FORMATION = "frames/04-0021.11s.jpg"
@@ -29,8 +29,12 @@ QUALITY = "frames/17-0089.72s.jpg"
 INTERVALS = "frames/19-0100.27s.jpg"
 ENTRY = "frames/21-0110.83s.jpg"
 FRAMES = [FORMATION, TOUCH, INVERSE, QUALITY, INTERVALS, ENTRY]
+VALIDATION_INTERVAL: dict[Interval, Interval] = {"4h": "1h", "1h": "15m"}
 GOLD, PURPLE, RED, TEAL = "#ffdc57", "#b182ed", "#ff4961", "#19f4b4"
 EVIDENCE = (
+    evidence_row("048.dale", "Alternative", "https://www.youtube.com/watch?v=qsJ6Eymf_5Q (2:19–12:02)",
+                 "Trader Dale uses candle 1’s high or low, groups nearby gaps and favors size and volume confluence.",
+                 "_dale_replay", "test_048_dale_first_edge"),
     evidence_row("048.geometry", "Verified", FORMATION + " and video 140.50s",
                  "Candle 2 drives across the space between the strictly separated outer wicks.",
                  "_gap", "test_048_geometry_and_later_retests"),
@@ -43,6 +47,9 @@ EVIDENCE = (
     evidence_row("048.formation", "Alternative", INTERVALS,
                  "4h or 1h candle formation and 15m timing.",
                  "run", "test_048_geometry_and_later_retests"),
+    evidence_row("048.confirmation", "Alternative", "TradingView lower-timeframe confirmation",
+                 "Check price activity during candle 2 at 4h → 1h or 1h → 15m. Body and range coverage thresholds are replay assumptions.",
+                 "_confirmation", "test_048_confirmation_gates_both_entry_books"),
     evidence_row("048.entry.midpoint", "Alternative", ENTRY,
                  "Midpoint limit shown at 50%, executable separately from rejection.", "_track", "test_048_limit_and_rejection_fill_separately"),
     evidence_row("048.entry.rejection", "Alternative", "How to identify and use the demonstrated bullish case",
@@ -56,10 +63,12 @@ EVIDENCE = (
     evidence_row("048.target", "Verified", ENTRY,
                  "The long target is the circled high of the displacement leg before its pullback.",
                  "_track", "test_048_target_uses_only_the_leg_before_the_first_return"),
-    evidence_row("048.context", "Unresolved", QUALITY,
-                 "Displacement strength, the swept swing, the subsequent structure break and trend alignment "
-                 "have no mechanical thresholds or swing-selection rules. They remain discretionary.",
-                 "_gap", "test_048_geometry_and_later_retests"),
+    evidence_row("048.context", "Alternative", QUALITY,
+                 "Both entry methods require a swept swing on candle 1 and a close through the opposite swing on candle 2.",
+                 "_setup_context", "test_048_sweep_bos_required"),
+    evidence_row("048.trend", "Unresolved", QUALITY,
+                 "The lesson illustrates trend alignment without defining a trend filter.",
+                 "run", "test_048_sweep_bos_required"),
     evidence_row("048.stop", "Unresolved", ENTRY + " and video 140.50s",
                  "Detailed stop below candle 1, recap beyond the gap. Buffer and recent-high selection are unspecified. Risk and target boxes require their actual levels.",
                  "_gap", "test_048_geometry_and_later_retests"),
@@ -67,6 +76,9 @@ EVIDENCE = (
 ASSUMPTIONS = (
     "Three consecutive completed candles from the declared 4h or 1h stream. "
     "Candle 2 must close in the displacement direction and span the gap with its range.",
+    "Confirm each candidate using all four lower-timeframe bars inside candle 2, available by candle 3 publication. "
+    "Candle 2's body must be at least half its range. A single lower-timeframe body in the gap direction "
+    "must cover more than half the zone, and at most half the zone may be covered by multiple lower-timeframe ranges.",
     "Use the first return after candle 3 becomes available. One visit can span several 15m bars. "
     "A close or subsequent open back outside the near edge ends entry eligibility. "
     "Missing 15m coverage after formation leaves freshness unknown and blocks new entries.",
@@ -81,6 +93,15 @@ ASSUMPTIONS = (
     "Skip a rejection if its bar touches the stop or closes at or beyond the target. Exit after at most 20 sessions.",
     "If a bar confirms multiple zones of the same timeframe, use the most recently formed zone. "
     "A close beyond the far edge invalidates the setup. Inverse zones remain chart annotations.",
+    "The required sweep and structure break use the latest strict swing high and low from up to 20 prior consecutive "
+    "formation candles, each confirmed by one candle on either side before candle 1 opens. "
+    "Candle 1 must wick through the swept swing and close back inside. Candle 2 must close beyond the opposite swing.",
+    "Separate Trader Dale book on session-aligned 30m pairs. Use outer wicks alone. Combine consecutive outward "
+    "same-direction gaps separated by at most the preceding gap width. Use the first candle’s high for buys or low for sells. "
+    "Require combined width at least the mean range of 26 consecutive 15m bars through the first candle. "
+    "Spread each bar’s volume uniformly across its range in 20 equal price bins. Require the entry bin to have "
+    "at least 1.5 times mean bin volume. These thresholds and volume estimates are research assumptions. "
+    "Retire the level after a full test or a first visit that reverses out of the zone. Use the same stop and target conventions.",
     EXECUTION_ASSUMPTION,
 )
 
@@ -102,7 +123,7 @@ def _gap(first: Bar, second: Bar, third: Bar, interval: Interval) -> dict | None
             "displacement_range": second.high - second.low,
             "stop_references": {"candle_1": stop, "far_gap_edge": lower if side == "BULLISH" else upper},
             "stop": None, "target": None, "sweep_anchor": None, "structure_break_anchor": None,
-            "quality": "First return required. Displacement strength, sweep, structure break and trend are discretionary.",
+            "quality": "Require lower-timeframe confirmation, a sweep, a structure break and the first return.",
             "entry_alternatives": ["midpoint-limit", "15m-rejection"],
             "rejection_rule": None}
 
@@ -116,6 +137,73 @@ def _consecutive(inputs: RunInputs, left: Bar, right: Bar, interval: Interval) -
     following = cash_bounds(inputs.market, right.session_date)
     return bool(previous and following and right.opened_at == following[0]
                 and previous[1] - left.closed_at < INTERVAL_SECONDS[interval])
+
+
+def _confirmation(zone: dict, middle: Bar, bars: tuple[Bar, ...], opens: list[int]) -> dict:
+    interval = VALIDATION_INTERVAL[zone["formation"]]
+    duration = INTERVAL_SECONDS[interval]
+    start = bisect_left(opens, middle.opened_at)
+    end = bisect_left(opens, middle.closed_at, lo=start)
+    parts = bars[start:end]
+    evidence = {"interval": interval, "status": "unavailable", "candles": opens[start:end],
+                "directional_body_share": None, "repeated_range_share": None}
+    if (len(parts) != 4 or middle.closed_at - middle.opened_at != 4 * duration
+            or any(bar.opened_at != middle.opened_at + i * duration
+                   or bar.closed_at != bar.opened_at + duration
+                   or bar.available_at > zone["formed_at"] for i, bar in enumerate(parts))):
+        return evidence
+
+    lower, upper = zone["gap_low"], zone["gap_high"]
+    side = 1 if zone["direction"] == "BULLISH" else -1
+    directional_body = 0.
+    for bar in parts:
+        if (bar.close - bar.open) * side > 0:
+            body_low, body_high = sorted((bar.open, bar.close))
+            overlap = min(upper, body_high) - max(lower, body_low)
+            directional_body = max(directional_body, overlap)
+    # Split at clipped wick endpoints so each price segment is counted at most once.
+    ranges = [(max(lower, bar.low), min(upper, bar.high)) for bar in parts
+              if bar.high > lower and bar.low < upper]
+    edges = sorted({price for bounds in ranges for price in bounds})
+    repeated = sum(right - left for left, right in zip(edges, edges[1:])
+                   if sum(low <= left and right <= high for low, high in ranges) >= 2)
+    width = zone["gap_width"]
+    strong_middle = 2 * zone["displacement_body"] >= zone["displacement_range"]
+    confirmed = strong_middle and 2 * directional_body > width and 2 * repeated <= width
+    return {**evidence, "status": "confirmed" if confirmed else "rejected",
+            "directional_body_share": directional_body / width, "repeated_range_share": repeated / width}
+
+
+def _setup_context(inputs: RunInputs, bars: tuple[Bar, ...], index: int, zone: dict) -> dict:
+    first, second = bars[index:index + 2]
+    prior = []
+    for j in range(index - 1, max(-1, index - 21), -1):
+        bar = bars[j]
+        if bar.available_at > first.opened_at or not _consecutive(inputs, bar, bars[j + 1], zone["formation"]):
+            break
+        prior.append(bar)
+
+    swings = {}
+    for right, pivot, left in zip(prior, prior[1:], prior[2:]):
+        if pivot.low < min(left.low, right.low):
+            swings.setdefault("low", {"time": pivot.opened_at, "price": pivot.low, "first_known_at": right.available_at})
+        if pivot.high > max(left.high, right.high):
+            swings.setdefault("high", {"time": pivot.opened_at, "price": pivot.high, "first_known_at": right.available_at})
+        if len(swings) == 2:
+            break
+    bull = zone["direction"] == "BULLISH"
+    sweep = swings.get("low" if bull else "high")
+    structure = swings.get("high" if bull else "low")
+    swept = False
+    if sweep:
+        price = sweep["price"]
+        swept = first.low < price < first.close if bull else first.close < price < first.high
+    broke = False
+    if structure:
+        price = structure["price"]
+        broke = first.close <= price < second.close if bull else second.close < price <= first.close
+    return {"qualified": swept and broke, "sweep_anchor": sweep, "structure_break_anchor": structure,
+            "sweep_at": first.opened_at if swept else None, "break_at": second.opened_at if broke else None}
 
 
 def _return_bracket(third: Bar, timing: tuple[Bar, ...], start: int, first_return: int,
@@ -152,7 +240,7 @@ def _track(inputs: RunInputs, output: ExperimentOutput, zone: dict, third: Bar, 
     inverse_start: int | None = None
     side = 1 if bull else -1
     near = upper if bull else lower
-    entry_eligible = True
+    entry_eligible = zone["confirmation"]["status"] == "confirmed" and zone["setup_context"]["qualified"]
     bracket = None
     settled_before_window = False
     for index in range(leg_start, len(timing)):
@@ -238,6 +326,160 @@ def _track(inputs: RunInputs, output: ExperimentOutput, zone: dict, third: Bar, 
     return overlays, markers, tracked_in_window
 
 
+DALE = "fvg-30m-dale-limit"
+PROFILE_BARS = 26
+PROFILE_BINS = 20
+
+
+def _half_hours(inputs: RunInputs, timing: tuple[Bar, ...]) -> list[Bar]:
+    """Build exchange-aligned pairs without bridging a missing quarter."""
+    bars = []
+    for left, right in zip(timing, timing[1:]):
+        bounds = cash_bounds(inputs.market, left.session_date)
+        if (not bounds or (left.opened_at - bounds[0]) % 1800 or left.closed_at != right.opened_at
+                or left.session_date != right.session_date):
+            continue
+        bars.append(Bar(opened_at=left.opened_at, closed_at=right.closed_at, available_at=right.available_at,
+                        session_date=left.session_date, open=left.open, close=right.close,
+                        low=min(left.low, right.low), high=max(left.high, right.high), volume=left.volume + right.volume))
+    return bars
+
+
+def _dale_profile(history: tuple[Bar, ...], level: float, bull: bool) -> dict:
+    """Estimate volume in the price bin immediately behind the proposed entry."""
+    low = min(bar.low for bar in history)
+    high = max(bar.high for bar in history)
+    step = (high - low) / PROFILE_BINS
+    total = sum(bar.volume for bar in history)
+    baseline = sum(bar.high - bar.low for bar in history) / len(history)
+    if not step or not total:
+        return {"volume_ratio": 0., "mean_range": baseline}
+    # On an exact boundary choose support below a buy or resistance above a sell.
+    edges = [low + i * step for i in range(PROFILE_BINS)] + [high]
+    locate = bisect_left if bull else bisect_right
+    index = min(PROFILE_BINS - 1, max(0, locate(edges, level) - 1))
+    bottom, top = edges[index:index + 2]
+    volume = 0.
+    for bar in history:
+        if bar.high == bar.low:
+            if min(PROFILE_BINS - 1, max(0, locate(edges, bar.low) - 1)) == index:
+                volume += bar.volume
+        else:
+            overlap = max(0., min(top, bar.high) - max(bottom, bar.low))
+            volume += bar.volume * overlap / (bar.high - bar.low)
+    return {"volume_ratio": volume * PROFILE_BINS / total, "bin_low": bottom, "bin_high": top,
+            "mean_range": baseline, "profile_start": history[0].opened_at, "profile_end": history[-1].closed_at}
+
+
+def _dale_replay(inputs: RunInputs, output: ExperimentOutput, timing: tuple[Bar, ...], timestamps: list[int],
+                 cancelled: Callable[[], bool]) -> tuple[list[Bar], list[dict], list[dict], dict, bool]:
+    bars = _half_hours(inputs, timing)
+    entries, zones, returns = {}, [], []
+    groups = []
+    half_opens = [bar.opened_at for bar in bars]
+    eligible = False
+    previous = None
+    for i, (first, middle, third) in enumerate(zip(bars, bars[1:], bars[2:])):
+        if i % 256 == 0 and cancelled():
+            raise Cancelled()
+        if first.closed_at != middle.opened_at or middle.closed_at != third.opened_at:
+            continue
+        start = bisect_left(timestamps, first.closed_at)
+        if start < PROFILE_BARS:
+            continue
+        eligible |= inputs.includes(third)
+        bull = first.high < third.low
+        if not bull and first.low <= third.high:
+            continue
+        side = 1 if bull else -1
+        level, near = (first.high, third.low) if bull else (first.low, third.high)
+        width = abs(near - level)
+        # An outward extension's entire new candle lies beyond the previous
+        # near edge. It cannot have touched the earlier order before publication.
+        stacked = (previous is not None and previous["last"] == i - 1 and previous["side"] == side
+                   and (near - previous["near"]) * side > 0
+                   and abs(level - previous["near"]) <= previous["last_width"])
+        if stacked:
+            root = previous["root"]
+            level = previous["limit_price"]
+            profile = previous["profile"]
+        else:
+            root = i
+            history = timing[start - PROFILE_BARS:start]
+            if any(not _consecutive(inputs, a, b, "15m") for a, b in zip(history, history[1:])):
+                continue
+            profile = _dale_profile(history, level, bull)
+        gap_width = abs(near - level)
+        qualified = gap_width >= profile["mean_range"] and profile["volume_ratio"] >= 1.5
+        zone = {"zone_id": f"30m-{bars[root].opened_at}", "formation": "30m", "timing": "15m",
+                "direction": "BULLISH" if bull else "BEARISH", "side": side, "root": root, "last": i,
+                "formed_at": third.available_at, "gap_low": min(level, near), "gap_high": max(level, near),
+                "near": near, "last_width": width, "gap_width": gap_width, "stack_count": i - root + 1,
+                "limit_price": level, "profile": profile, "qualified": qualified,
+                "candles": [bar.opened_at for bar in bars[root:i + 3]]}
+        if inputs.includes(third):
+            output["logs"].append(observation(inputs, third, DALE, zone["direction"],
+                                               "dale-stacked" if stacked else "dale-formed", zone))
+        if stacked:
+            groups[-1] = zone
+        else:
+            groups.append(zone)
+        previous = zone
+
+    for zone in groups:
+        third = bars[zone["last"] + 2]
+        first = bars[zone["root"]]
+        side, near, level = zone["side"], zone["near"], zone["limit_price"]
+        bull = side == 1
+        start = bisect_left(timestamps, third.closed_at)
+        end = len(timing) - 1
+        bracket = None
+        for j in range(start, len(timing)):
+            if j % 256 == 0 and cancelled():
+                raise Cancelled()
+            bar = timing[j]
+            adverse = bar.low if bull else bar.high
+            if not _consecutive(inputs, timing[j - 1], bar, "15m"):
+                status = "dale-coverage-gap"
+            elif bracket and (bar.open - near) * side > 0:
+                status = "dale-spent"
+            elif (adverse - near) * side > 0:
+                continue
+            elif bar.opened_at < zone["formed_at"]:
+                status = "dale-before-publication"
+            else:
+                if bracket is None:
+                    stop = first.low * .999 if bull else first.high * 1.001
+                    bracket = _return_bracket(third, timing, start, j, bull, stop)
+                if (adverse - level) * side <= 0:
+                    status = "dale-filled-zone"
+                    if zone["qualified"] and inputs.includes(bar) and bar.volume > 0:
+                        entries[bar.opened_at] = (side, {
+                            **zone, **bracket, "entry_rule": "candle 1 limit", "armed_at": zone["formed_at"],
+                            "order_session": str(datetime.fromtimestamp(zone["formed_at"], ZoneInfo(inputs.session_tz)).date()),
+                        })
+                elif (bar.close - near) * side > 0:
+                    status = "dale-spent"
+                else:
+                    continue
+            end = j
+            if inputs.includes(bar):
+                output["logs"].append(observation(inputs, bar, DALE, "OBSERVE", status, zone))
+            break
+        if not inputs.includes(third) and not inputs.includes(timing[end]):
+            continue
+        eligible = True
+        box = {"zone_id": zone["zone_id"], "low": zone["gap_low"], "high": zone["gap_high"],
+               "first_known_at": third.available_at, "color": TEAL if bull else RED,
+               "label": f"Dale ×{zone['stack_count']} · {level:g}" + ("" if zone["qualified"] else " · filtered")}
+        last = bars[bisect_right(half_opens, timing[end].opened_at) - 1]
+        zones.append({**box, "start": first.opened_at, "end": last.opened_at})
+        published = bisect_left(timestamps, third.available_at)
+        if published <= end:
+            returns.append({**box, "start": timestamps[published], "end": timestamps[end]})
+    return bars, zones, returns, entries, eligible
+
+
 def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput:
     if cancelled():
         raise Cancelled()
@@ -252,6 +494,8 @@ def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput
     for interval in ("4h", "1h"):
         bars = inputs.stream(interval).bars
         formation_opens = [bar.opened_at for bar in bars]
+        validation_bars = inputs.stream(VALIDATION_INTERVAL[interval]).bars
+        validation_opens = [bar.opened_at for bar in validation_bars]
         name = f"fvg-{interval}"
         zones, numbers = [], []
         entries, limit_entries = {}, {}
@@ -267,6 +511,11 @@ def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput
             zone = _gap(first, second, third, interval)
             if not zone:
                 continue
+            zone["confirmation"] = _confirmation(zone, second, validation_bars, validation_opens)
+            context = _setup_context(inputs, bars, i, zone)
+            zone["setup_context"] = context
+            zone["sweep_anchor"] = context["sweep_anchor"] if context["sweep_at"] is not None else None
+            zone["structure_break_anchor"] = context["structure_break_anchor"] if context["break_at"] is not None else None
             bull = zone["direction"] == "BULLISH"
             stop = first.low * .999 if bull else first.high * 1.001
             before = len(output["logs"])
@@ -281,6 +530,12 @@ def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput
                 label = marker(bar, str(n), GOLD, shape="number", price=bar.low if n < 3 else bar.high)
                 label.update(first_known_at=third.available_at, zone_id=zone["zone_id"])
                 numbers.append(label)
+            if context["qualified"]:
+                sweep = marker(first, "Liquidity sweep", GOLD, price=context["sweep_anchor"]["price"])
+                structure = marker(second, "Structure break", GOLD, price=context["structure_break_anchor"]["price"])
+                for label in (sweep, structure):
+                    label.update(first_known_at=third.available_at, zone_id=zone["zone_id"])
+                numbers.extend((sweep, structure))
             formation_end = bars[-1].opened_at
             if overlays:
                 # Use a timestamp on the formation chart for the last tracked 15m candle.
@@ -305,13 +560,23 @@ def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput
             retest_zones.extend({**item, "label": f"{interval} {item['label']}"} for item in overlays)
             retest_markers.extend(touches)
         if eligible and any(inputs.includes(bar) for bar in timing):
-            trade_panels.append(trade_panel(name, timing, entries, bracket=True, hold_sessions=20))
-            trade_panels.append(trade_panel(f"{name}-midpoint-limit", timing, limit_entries, bracket=True,
+            trade_panels.append(trade_panel(f"{name}-sweep-bos", timing, entries, bracket=True, hold_sessions=20))
+            trade_panels.append(trade_panel(f"{name}-midpoint-limit-sweep-bos", timing, limit_entries, bracket=True,
                                             hold_sessions=20, limit_entries=True))
         if visible:
             series[interval] = candles(visible[stamp] for stamp in sorted(visible))
             panels.append({"id": name, "title": f"{interval} formation", "interval": interval, "trade_variants": [],
                            "palette": palette, "zones": zones, "markers": numbers, "midpoint_color": GOLD})
+    halves, dale_zones, dale_returns, dale_entries, dale_eligible = _dale_replay(
+        inputs, output, timing, timestamps, cancelled)
+    if dale_eligible:
+        trade_panels.append(trade_panel(DALE, timing, dale_entries, bracket=True, hold_sessions=20, limit_entries=True))
+    if dale_zones:
+        origins.extend(box["start"] for box in dale_zones)
+        series["30m"] = candles(bar for bar in halves if bar.opened_at >= min(origins))
+        panels.append({"id": "fvg-30m", "title": "30m Trader Dale formation", "interval": "30m",
+                       "trade_variants": [], "palette": palette, "zones": dale_zones, "markers": []})
+        retest_zones.extend(dale_returns)
     if origins and timing:
         beginning = min(origins)
         series["15m"] = candles(bar for bar in timing if bar.opened_at >= beginning)
@@ -326,7 +591,7 @@ def run(inputs: RunInputs, *, cancelled: Callable[[], bool]) -> ExperimentOutput
     if not output["performance"]:
         output["coverage"]["reason"] = ("No 15m execution bars in the selected dates"
                                         if not any(inputs.includes(bar) for bar in timing)
-                                        else "No qualifying consecutive 4h or 1h formation history")
+                                        else "Insufficient 30m, 1h or 4h formation history")
     output["signals"].sort(key=lambda row: row["first_known_at"])
     return output
 
