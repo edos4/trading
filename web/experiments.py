@@ -10,7 +10,7 @@ from typing import Literal
 
 from fastapi import Depends, HTTPException, Query, Request
 from fastapi.responses import FileResponse, HTMLResponse, JSONResponse, StreamingResponse
-from pydantic import BaseModel, ConfigDict, Field, ValidationError
+from pydantic import BaseModel, ConfigDict, Field, TypeAdapter, ValidationError
 
 from analysis.experiment_portfolio import cash_portfolios
 from core.experiments import adapters
@@ -21,9 +21,11 @@ from core.experiments.contracts import BatchRequest, CheckpointName, ExpectedPar
 from core.experiments.git_export import GitExporter
 from core.experiments.service import get_service
 from core.experiments.store import Conflict
+from core.experiments.writeups import MAX_CONTENT, VersionNumber, WriteupEdit, WriteupMetadata, WriteupStorageError
 from core.independent_experiments import exp_056_rolling_z, exp_406_ema_panels
 from core.market import default_market, get_market
 from web.auth import require_login
+from web.experiment_entry import trade_entry
 from web.experiment_z_chart import trade_chart as z_trade_chart
 from utils.logger import log
 
@@ -158,6 +160,9 @@ def _failure(exc: Exception) -> JSONResponse:
         return JSONResponse({"detail": "; ".join(error["msg"] for error in exc.errors())}, status_code=400)
     if isinstance(exc, ValueError):
         return JSONResponse({"detail": str(exc)}, status_code=400)
+    if isinstance(exc, WriteupStorageError):
+        log.warning("Experiments | {}", exc)
+        return JSONResponse({"detail": str(exc)}, status_code=503)
     log.exception("Experiments | request failed")
     return JSONResponse({"detail": "Experiment storage/service unavailable; check server logs"}, status_code=503)
 
@@ -192,6 +197,65 @@ def register_experiment_routes(app, templates, ctx) -> None:
         except Exception as exc:
             return _failure(exc)
 
+    writeup_version_number = TypeAdapter(VersionNumber)
+    writeup_path = "/api/experiments/sources/{source_id}/writeup"
+
+    async def writeup_payload[T: WriteupMetadata](request: Request, model: type[T]) -> T:
+        media = request.headers.get("content-type", "").split(";", 1)[0].strip().lower()
+        if media != "application/json":
+            raise ValueError("Send an application/json request body")
+        # A non-BMP code point can occupy twelve bytes as a JSON surrogate pair.
+        body = bytearray()
+        async for chunk in request.stream():
+            if len(body) + len(chunk) > 12 * (MAX_CONTENT + 400) + 1024:
+                raise ValueError("Writeup request is too large")
+            body.extend(chunk)
+        try:
+            return model.model_validate_json(body)
+        except ValidationError as exc:
+            raise ValueError(", ".join(error["msg"] for error in exc.errors(include_input=False))) from None
+
+    @app.get(writeup_path + "/versions")
+    def api_writeup_history(source_id: str, _user: str = Depends(require_login)):
+        try:
+            return get_service().writeup_history(source_id)
+        except Exception as exc:
+            return _failure(exc)
+
+    @app.get(writeup_path + "/versions/{version}")
+    def api_writeup_version(source_id: str, version: str, _user: str = Depends(require_login)):
+        try:
+            return get_service().writeup_version(source_id, writeup_version_number.validate_python(version))
+        except Exception as exc:
+            return _failure(exc)
+
+    @app.post(writeup_path + "/versions", status_code=201)
+    async def api_save_writeup(source_id: str, request: Request, _user: str = Depends(require_login)):
+        try:
+            edit = await writeup_payload(request, WriteupEdit)
+            return await asyncio.to_thread(get_service().save_writeup, source_id, edit, content=edit.content)
+        except Exception as exc:
+            return _failure(exc)
+
+    @app.post(writeup_path + "/versions/{version}/restore", status_code=201)
+    async def api_restore_writeup(source_id: str, version: str, request: Request,
+                                  _user: str = Depends(require_login)):
+        try:
+            metadata = await writeup_payload(request, WriteupMetadata)
+            return await asyncio.to_thread(get_service().save_writeup, source_id, metadata,
+                                           restore=writeup_version_number.validate_python(version))
+        except Exception as exc:
+            return _failure(exc)
+
+    @app.get(writeup_path + "/diff")
+    def api_writeup_diff(source_id: str, before: str | None = Query(default=None, alias="from"),
+                         after: str | None = Query(default=None, alias="to"), _user: str = Depends(require_login)):
+        try:
+            return get_service().writeup_diff(source_id, writeup_version_number.validate_python(before),
+                                             writeup_version_number.validate_python(after))
+        except Exception as exc:
+            return _failure(exc)
+
     @app.get("/api/experiments/sources/{source_id}/video")
     async def api_source_video(source_id: str, _user: str = Depends(require_login)):
         try:
@@ -203,9 +267,20 @@ def register_experiment_routes(app, templates, ctx) -> None:
             return _failure(exc)
 
     @app.get("/api/experiments/sources/{source_id}/workspace")
-    def api_workspace(source_id: str, _user: str = Depends(require_login)):
+    def api_workspace(source_id: str, session_id: RevisionId | None = None, _user: str = Depends(require_login)):
         try:
-            return get_service().workspace_detail(source_id)
+            return get_service().workspace_detail(source_id, session_id)
+        except Exception as exc:
+            return _failure(exc)
+
+    @app.post("/api/experiments/sources/{source_id}/workspace/sessions", status_code=201)
+    def api_create_adjustment_session(source_id: str, session_id: RevisionId | None = None,
+                                      _user: str = Depends(require_login)):
+        try:
+            service = get_service()
+            service.open_workspace(source_id)
+            created = service.store.create_adjustment_session(source_id, session_id)
+            return {"session_id": created}
         except Exception as exc:
             return _failure(exc)
 
@@ -223,51 +298,51 @@ def register_experiment_routes(app, templates, ctx) -> None:
         return GitExporter(get_service()).capability()
 
     @app.get("/api/experiments/sources/{source_id}/workspace/revisions/{revision_id}/commit-preview")
-    def api_commit_preview(source_id: str, revision_id: RevisionId, _user: str = Depends(require_login)):
+    def api_commit_preview(source_id: str, revision_id: RevisionId, session_id: RevisionId | None = None, _user: str = Depends(require_login)):
         try:
             service = get_service()
             service.checked_source(source_id)
-            return GitExporter(service).preview(source_id, revision_id)
+            return GitExporter(service, session_id=session_id).preview(source_id, revision_id)
         except Exception as exc:
             return _failure(exc)
 
     @app.post("/api/experiments/sources/{source_id}/workspace/revisions/{revision_id}/commit")
     def api_commit_revision(source_id: str, revision_id: RevisionId, body: CommitRevision,
-                            _user: str = Depends(require_login)):
+                            session_id: RevisionId | None = None, _user: str = Depends(require_login)):
         try:
             service = get_service()
             service.checked_source(source_id)
-            return GitExporter(service).commit(source_id, revision_id, body.preview_token, body.run_id, body.message)
+            return GitExporter(service, session_id=session_id).commit(source_id, revision_id, body.preview_token, body.run_id, body.message)
         except Exception as exc:
             return _failure(exc)
 
     @app.post("/api/experiments/sources/{source_id}/workspace/save")
-    def api_workspace_save(source_id: str, body: SaveRevision, _user: str = Depends(require_login)):
+    def api_workspace_save(source_id: str, body: SaveRevision, session_id: RevisionId | None = None, _user: str = Depends(require_login)):
         try:
             service = get_service()
             service.checked_source(source_id)
-            service.store.save_revision(ExpectedParent(source_id=source_id, revision_id=body.revision_id), body.name)
-            return service.workspace_detail(source_id)
+            service.store.save_revision(ExpectedParent(source_id=source_id, revision_id=body.revision_id), body.name, session_id=session_id)
+            return service.workspace_detail(source_id, session_id)
         except Exception as exc:
             return _failure(exc)
 
     @app.post("/api/experiments/sources/{source_id}/workspace/discard")
-    def api_workspace_discard(source_id: str, body: WorkspaceAction, _user: str = Depends(require_login)):
+    def api_workspace_discard(source_id: str, body: WorkspaceAction, session_id: RevisionId | None = None, _user: str = Depends(require_login)):
         try:
             service = get_service()
             service.checked_source(source_id)
-            service.store.discard_draft(ExpectedParent(source_id=source_id, revision_id=body.revision_id))
-            return service.workspace_detail(source_id)
+            service.store.discard_draft(ExpectedParent(source_id=source_id, revision_id=body.revision_id), session_id=session_id)
+            return service.workspace_detail(source_id, session_id)
         except Exception as exc:
             return _failure(exc)
 
     @app.post("/api/experiments/sources/{source_id}/workspace/restore")
-    def api_workspace_restore(source_id: str, body: RestoreRevision, _user: str = Depends(require_login)):
+    def api_workspace_restore(source_id: str, body: RestoreRevision, session_id: RevisionId | None = None, _user: str = Depends(require_login)):
         try:
             service = get_service()
             service.checked_source(source_id)
-            service.store.restore_revision(ExpectedParent(source_id=source_id, revision_id=body.revision_id), body.checkpoint_id)
-            return service.workspace_detail(source_id)
+            service.store.restore_revision(ExpectedParent(source_id=source_id, revision_id=body.revision_id), body.checkpoint_id, session_id=session_id)
+            return service.workspace_detail(source_id, session_id)
         except Exception as exc:
             return _failure(exc)
 
@@ -282,40 +357,40 @@ def register_experiment_routes(app, templates, ctx) -> None:
             return _failure(exc)
 
     @app.post("/api/experiments/sources/{source_id}/workspace/select")
-    def api_workspace_select(source_id: str, body: SelectCandidate, _user: str = Depends(require_login)):
+    def api_workspace_select(source_id: str, body: SelectCandidate, session_id: RevisionId | None = None, _user: str = Depends(require_login)):
         try:
             service = get_service()
             service.checked_source(source_id)
-            service.store.select_candidate(ExpectedParent(source_id=source_id, revision_id=body.revision_id), body.candidate_id)
-            return service.workspace_detail(source_id)
+            service.store.select_candidate(ExpectedParent(source_id=source_id, revision_id=body.revision_id), body.candidate_id, session_id=session_id)
+            return service.workspace_detail(source_id, session_id)
         except Exception as exc:
             return _failure(exc)
 
     @app.get("/api/experiments/sources/{source_id}/workspace/jobs")
-    def api_coding_jobs(source_id: str, _user: str = Depends(require_login)):
+    def api_coding_jobs(source_id: str, session_id: RevisionId | None = None, _user: str = Depends(require_login)):
         try:
             service = get_service()
             service.checked_source(source_id)
-            return {"jobs": service.coding.listing(source_id), "account": CodingUsage(service.store).summary(source_id)}
+            return {"jobs": service.coding.listing(source_id, session_id), "account": CodingUsage(service.store).summary(source_id)}
         except Exception as exc:
             return _failure(exc)
 
     @app.post("/api/experiments/sources/{source_id}/workspace/jobs", status_code=202)
-    def api_coding_generate(source_id: str, body: CodingRequest, _user: str = Depends(require_login)):
+    def api_coding_generate(source_id: str, body: CodingRequest, session_id: RevisionId | None = None, _user: str = Depends(require_login)):
         try:
             expected = ExpectedParent(source_id=source_id, revision_id=body.revision_id)
-            return get_service().coding.submit(expected, body.instruction, fix=body.fix, run=body.run)
+            return get_service().coding.submit(expected, body.instruction, fix=body.fix, run=body.run, session_id=session_id)
         except Exception as exc:
             return _failure(exc)
 
     @app.post("/api/experiments/sources/{source_id}/workspace/jobs/{job_id}/{action}")
     def api_coding_job_action(source_id: str, job_id: RevisionId, action: Literal["redo", "retry", "cancel"],
-                              _user: str = Depends(require_login)):
+                              session_id: RevisionId | None = None, _user: str = Depends(require_login)):
         try:
             service = get_service()
             service.checked_source(source_id)
             commands = {"redo": service.coding.redo, "retry": service.coding.retry, "cancel": service.coding.cancel}
-            return commands[action](source_id, job_id)
+            return commands[action](source_id, job_id, session_id=session_id)
         except Exception as exc:
             return _failure(exc)
 
@@ -428,9 +503,9 @@ def register_experiment_routes(app, templates, ctx) -> None:
             return _failure(exc)
 
     @app.get("/api/experiments/runs/{batch_id}/folders/{source_id}/comparison")
-    def api_comparison(batch_id: str, source_id: str, _user: str = Depends(require_login)):
+    def api_comparison(batch_id: str, source_id: str, session_id: RevisionId | None = None, _user: str = Depends(require_login)):
         try:
-            return comparison_detail(get_service(), batch_id, source_id)
+            return comparison_detail(get_service(), batch_id, source_id, session_id=session_id)
         except Exception as exc:
             return _failure(exc)
 
@@ -455,9 +530,9 @@ def register_experiment_routes(app, templates, ctx) -> None:
             return _failure(exc)
 
     @app.post("/api/experiments/runs/{batch_id}/folders/{source_id}/comparison", status_code=202)
-    def api_start_comparison(batch_id: str, source_id: str, body: CompareRequest, _user: str = Depends(require_login)):
+    def api_start_comparison(batch_id: str, source_id: str, body: CompareRequest, session_id: RevisionId | None = None, _user: str = Depends(require_login)):
         try:
-            return start_comparison(get_service(), batch_id, source_id, body.baseline_id, body.idempotency_key)
+            return start_comparison(get_service(), batch_id, source_id, body.baseline_id, body.idempotency_key, session_id=session_id)
         except Exception as exc:
             return _failure(exc)
 
@@ -510,14 +585,16 @@ def register_experiment_routes(app, templates, ctx) -> None:
                         raise ValueError(f"Saved chart input does not match frozen {interval} history for {symbol}")
                     if interval == "4h":
                         four_hour = stream
-                if (source_id == exp_056_rolling_z.SOURCE_ID and saved.get("custom_chart")
-                        and evidence.get("record_kind") in {"trades", "holdout-trades"}):
+                is_trade = evidence.get("record_kind") in {"trades", "holdout-trades"}
+                if is_trade and source_id == exp_056_rolling_z.SOURCE_ID and saved.get("custom_chart"):
                     chart = z_trade_chart(saved, evidence, four_hour)
                 else:
                     chart = _native_chart(saved, show_all_fills=not evidence, variant=evidence.get("variant"))
+                conditions = (trade_entry(source_id, saved, evidence) if is_trade else
+                              {"event_evidence": evidence.get("evidence") or evidence.get("exit_trigger")})
                 return {"custom_chart": chart, "coverage": saved["coverage"],
                         "study_label": source["native"]["label"], "replay_id": batch_id,
-                        "event_evidence": evidence.get("evidence") or evidence.get("exit_trigger"),
+                        **conditions,
                         "record": {**evidence, "cursor": record} if evidence else {}}
             rows = service.store.chart(batch_id, symbol)
             if len(rows) < 2:

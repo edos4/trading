@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% block title %}Experiments — Trading Bot{% endblock %}
 {% block content %}
-<link rel="stylesheet" href="/static/experiments.css?v=26" />
+<link rel="stylesheet" href="/static/experiments.css?v=31" />
 <section class="exp-heading">
   <div><p class="exp-eyebrow">Historical research</p><h1>Experiments</h1>
     <p class="muted">One batch, a separate result for every source folder.</p></div>
@@ -54,8 +54,8 @@
   <details id="exp-frozen" hidden><summary>Saved run settings and data coverage</summary><pre id="exp-frozen-settings"></pre><details><summary>Frozen symbol universe</summary><pre id="exp-universe"></pre></details></details>
   <details id="exp-data-errors" hidden><summary>History coverage issues</summary><pre></pre></details>
 </section>
-<div class="exp-layout">
-  <aside class="panel exp-sources" aria-label="Source folders">
+<div id="exp-layout" class="exp-layout">
+  <aside id="exp-source-sidebar" class="panel exp-sources" aria-label="Source folders">
     <div class="exp-source-tools"><label>Find a folder<input id="exp-search" type="search" placeholder="Number, author, indicator…" /></label>
       <label>Show<select id="exp-filter"><option value="all">All folders</option><option value="ready">Runnable</option><option value="source-rules">Runnable · implements source rules</option><option value="blocked">Blocked</option><option value="completed">Completed</option><option value="failed">Failed</option></select></label></div>
     <p id="exp-visible-count" class="muted small"></p>
@@ -112,6 +112,35 @@
               <label class="exp-doc-find">Find in this document<input id="exp-doc-find" type="search" placeholder="Phrase, setting, timestamp…" /></label>
             </div>
             <p id="exp-doc-count" class="muted small" aria-live="polite"></p>
+            <section id="exp-writeup-tools" aria-label="Writeup versions">
+              <div class="exp-writeup-actions">
+                <span id="exp-writeup-status" class="muted small" role="status"></span>
+                <button id="exp-writeup-edit" class="btn" type="button" disabled>Edit</button>
+                <button id="exp-writeup-restore" class="btn" type="button" hidden>Restore as new version</button>
+                <button id="exp-writeup-history-toggle" class="btn" type="button" aria-expanded="false" aria-controls="exp-writeup-history">Version history</button>
+              </div>
+              <p id="exp-writeup-error" class="exp-error small" role="alert" hidden></p>
+              <div id="exp-writeup-history" hidden>
+                <ol id="exp-writeup-versions" class="exp-writeup-versions"></ol>
+                <div class="exp-writeup-actions">
+                  <label>From <select id="exp-writeup-from"></select></label>
+                  <label>To <select id="exp-writeup-to"></select></label>
+                  <button id="exp-writeup-compare" class="btn" type="button">Compare versions</button>
+                </div>
+                <pre id="exp-writeup-diff" class="exp-writeup-diff" aria-label="Unified writeup diff" hidden></pre>
+              </div>
+              <form id="exp-writeup-form" hidden>
+                <label id="exp-writeup-markdown-label">Markdown
+                  <textarea id="exp-writeup-markdown" maxlength="500000" spellcheck="false"></textarea>
+                </label>
+                <div class="exp-writeup-actions">
+                  <label>Editor’s name <input id="exp-writeup-author" maxlength="100" required></label>
+                  <label>Change note (optional) <input id="exp-writeup-note" maxlength="300" placeholder="What changed?"></label>
+                  <button id="exp-writeup-save" class="btn" type="submit">Save</button>
+                  <button id="exp-writeup-cancel" class="btn" type="button">Cancel</button>
+                </div>
+              </form>
+            </section>
             <pre id="exp-writeup" class="exp-doc-body" role="tabpanel"></pre>
             <pre id="exp-plan" class="exp-doc-body" role="tabpanel" hidden></pre>
           </div>
@@ -121,54 +150,85 @@
       <section id="exp-adjustments" role="tabpanel" aria-labelledby="exp-adjustments-tab" hidden>
         <p id="exp-workspace-status" class="muted small" role="status"></p>
         <p id="exp-workspace-error" class="exp-error" role="alert" hidden></p>
+        <button id="exp-adjustment-original" type="button" class="btn" hidden>Open original session</button>
         <div id="exp-workspace-frozen" class="exp-workspace-card" hidden>
           <strong>Saved run source</strong><p id="exp-workspace-frozen-pins" class="muted small"></p>
           <button id="exp-workspace-open" class="btn" type="button">Open current workspace</button>
         </div>
         <div id="exp-workspace-review" class="exp-workspace-review" hidden>
-          <p id="exp-workspace-revision" class="muted small"></p>
-          <div class="exp-workspace-card">
-            <p id="exp-coding-connection" class="muted small" aria-live="polite"></p>
-            <div class="toolbar exp-workspace-actions">
-              <button id="exp-coding-check" type="button" class="btn">Check OpenAI connection</button>
-              <a id="exp-coding-billing" class="btn" href="https://platform.openai.com/settings/organization/billing/overview" target="_blank" rel="noopener">Open billing</a>
+          <nav class="exp-adjustment-sidebar" aria-label="Adjustment sessions">
+            <div class="exp-session-header">
+              <h3>Sessions</h3>
+              <button id="exp-adjustment-folders" type="button" class="btn" aria-controls="exp-source-sidebar" aria-expanded="false">Folders</button>
             </div>
-            <p id="exp-coding-spend" class="muted small"></p>
-            <p id="exp-coding-balance" class="muted small">Balance unavailable</p>
-            <details><summary>Record a manual credit snapshot</summary>
-              <div class="toolbar exp-workspace-actions"><label>Prepaid credits (USD)<input id="exp-coding-credit" type="number" min="0" max="100000000" step="0.01" /></label>
-              <button id="exp-coding-snapshot" type="button" class="btn">Save snapshot</button></div>
+            <button id="exp-adjustment-new-session" type="button" class="btn exp-new-session"><span aria-hidden="true">＋</span> New session</button>
+            <input id="exp-session-search" type="search" aria-label="Search sessions" placeholder="Search sessions" />
+            <div id="exp-adjustment-sessions" class="exp-session-list"></div>
+            <p id="exp-session-no-match" class="small muted" hidden>No matching sessions</p>
+          </nav>
+          <div class="exp-adjustment-main">
+            <div class="exp-adjustments-chat">
+              <header class="exp-chat-header"><h3 id="exp-chat-title"></h3></header>
+              <div id="exp-chat-scroll" class="exp-chat-scroll" tabindex="0" aria-label="Conversation transcript">
+                <div id="exp-chat-empty" class="exp-chat-empty" hidden>
+                  <h3>What would you like to adjust?</h3>
+                  <p>Ask about this strategy or describe a change to test.</p>
+                </div>
+                <div id="exp-workspace-conversation" class="exp-workspace-conversation" aria-label="Revision conversation"></div>
+              </div>
+              <form id="exp-coding-form" class="exp-chat-composer">
+                <div id="exp-coding-reply" class="exp-chat-reply" hidden>
+                  <div><strong>Replying to</strong><p id="exp-coding-question"></p></div>
+                  <button id="exp-coding-clear-reply" type="button" class="btn">Clear reply</button>
+                </div>
+                <textarea id="exp-coding-prompt" rows="3" maxlength="12000" aria-label="Message the strategy assistant" placeholder="Ask about the strategy or describe a change…" disabled></textarea>
+                <div class="toolbar exp-workspace-actions">
+                  <label id="exp-coding-run-label" hidden>Include saved run summary<select id="exp-coding-run"><option value="">No run summary</option></select></label>
+                  <button id="exp-coding-fix" type="button" class="btn" hidden disabled>Fix with AI</button>
+                  <button id="exp-coding-generate" type="submit" class="btn primary" disabled>Send</button>
+                </div>
+                <p id="exp-coding-status" class="muted small" role="status"></p>
+              </form>
+            </div>
+            <details class="exp-workspace-card">
+              <summary>Request history</summary>
+              <div id="exp-coding-jobs" class="exp-workspace-conversation" aria-label="Coding requests" aria-live="polite"></div>
             </details>
+            <p id="exp-workspace-revision" class="muted small"></p>
+            <details class="exp-workspace-card">
+              <summary>Model connection and usage</summary>
+              <p id="exp-coding-connection" class="muted small" aria-live="polite"></p>
+              <div class="toolbar exp-workspace-actions">
+                <button id="exp-coding-check" type="button" class="btn">Check OpenAI connection</button>
+                <a id="exp-coding-billing" class="btn" href="https://platform.openai.com/settings/organization/billing/overview" target="_blank" rel="noopener">Open billing</a>
+              </div>
+              <p id="exp-coding-spend" class="muted small"></p>
+              <p id="exp-coding-balance" class="muted small">Balance unavailable</p>
+              <details><summary>Record a manual credit snapshot</summary>
+                <div class="toolbar exp-workspace-actions"><label>Prepaid credits (USD)<input id="exp-coding-credit" type="number" min="0" max="100000000" step="0.01" /></label>
+                <button id="exp-coding-snapshot" type="button" class="btn">Save snapshot</button></div>
+              </details>
+            </details>
+            <p id="exp-workspace-validation" class="muted small" aria-live="polite"></p>
+            <details class="exp-workspace-card"><summary>Notes</summary><pre id="exp-workspace-notes"></pre></details>
+            <details class="exp-workspace-card"><summary>Changed files and diff</summary><div id="exp-workspace-diff"></div></details>
+            <div class="toolbar exp-workspace-actions">
+              <button id="exp-workspace-backtest" class="btn primary" type="button" disabled>Backtest draft</button>
+              <label>Revision name<input id="exp-workspace-name" maxlength="120" /></label>
+              <button id="exp-workspace-save" class="btn" type="button" disabled>Save revision</button>
+              <button id="exp-workspace-discard" class="btn" type="button" disabled>Discard draft</button>
+              <label>Saved checkpoint<select id="exp-workspace-checkpoint"></select></label>
+              <button id="exp-workspace-restore" class="btn" type="button" disabled>Restore revision</button>
+              <button id="exp-commit-preview" class="btn" type="button" disabled>Preview commit</button>
+            </div>
+            <p id="exp-commit-status" class="muted small" role="status"></p>
+            <section id="exp-commit-review" class="exp-workspace-card" hidden>
+              <p id="exp-commit-provenance" class="muted small"></p>
+              <div id="exp-commit-diff"></div>
+              <label>Commit message<textarea id="exp-commit-message" rows="3" maxlength="4000"></textarea></label>
+              <button id="exp-commit-confirm" class="btn primary" type="button" disabled>Commit saved revision</button>
+            </section>
           </div>
-          <label for="exp-coding-prompt">Describe what you want to change
-            <textarea id="exp-coding-prompt" rows="5" maxlength="12000" disabled></textarea>
-          </label>
-          <div class="toolbar exp-workspace-actions">
-            <button id="exp-coding-generate" type="button" class="btn primary" disabled>Generate change</button>
-            <button id="exp-coding-fix" type="button" class="btn" hidden disabled>Fix with AI</button>
-            <label id="exp-coding-run-label" hidden>Include saved run summary<select id="exp-coding-run"><option value="">No run summary</option></select></label>
-          </div>
-          <div id="exp-coding-jobs" class="exp-workspace-conversation" aria-label="Coding requests" aria-live="polite"></div>
-          <p id="exp-workspace-validation" class="muted small" aria-live="polite"></p>
-          <div id="exp-workspace-conversation" class="exp-workspace-conversation" aria-label="Revision conversation"></div>
-          <div class="exp-workspace-card"><strong>Notes</strong><pre id="exp-workspace-notes"></pre></div>
-          <details class="exp-workspace-card"><summary>Changed files and diff</summary><div id="exp-workspace-diff"></div></details>
-          <div class="toolbar exp-workspace-actions">
-            <button id="exp-workspace-backtest" class="btn primary" type="button" disabled>Backtest draft</button>
-            <label>Revision name<input id="exp-workspace-name" maxlength="120" /></label>
-            <button id="exp-workspace-save" class="btn" type="button" disabled>Save revision</button>
-            <button id="exp-workspace-discard" class="btn" type="button" disabled>Discard draft</button>
-            <label>Saved checkpoint<select id="exp-workspace-checkpoint"></select></label>
-            <button id="exp-workspace-restore" class="btn" type="button" disabled>Restore revision</button>
-            <button id="exp-commit-preview" class="btn" type="button" disabled>Preview commit</button>
-          </div>
-          <p id="exp-commit-status" class="muted small" role="status"></p>
-          <section id="exp-commit-review" class="exp-workspace-card" hidden>
-            <p id="exp-commit-provenance" class="muted small"></p>
-            <div id="exp-commit-diff"></div>
-            <label>Commit message<textarea id="exp-commit-message" rows="3" maxlength="4000"></textarea></label>
-            <button id="exp-commit-confirm" class="btn primary" type="button" disabled>Commit saved revision</button>
-          </section>
         </div>
         <section id="exp-comparison" class="exp-workspace-card" hidden>
           <h3>Revision backtest</h3>
@@ -182,15 +242,26 @@
   </section>
 </div>
 <dialog id="exp-chart-dialog" aria-labelledby="exp-chart-title">
-  <div class="exp-status-line"><strong id="exp-chart-title">Frozen history</strong><button type="button" class="btn" id="exp-chart-close">Close</button></div>
+  <div class="exp-status-line">
+    <strong id="exp-chart-title">Frozen history</strong>
+    <div class="exp-chart-actions">
+      <button type="button" class="btn" id="exp-chart-entry-jump" aria-controls="exp-chart-entry" hidden>Trade entry conditions <span aria-hidden="true">↓</span></button>
+      <button type="button" class="btn" id="exp-chart-close">Close</button>
+    </div>
+  </div>
   <p id="exp-chart-status" aria-live="polite"></p>
   <details id="exp-chart-evidence" hidden><summary>Saved signal evidence</summary><dl></dl></details>
   <div id="exp-chart-tools"></div><div id="exp-chart" class="tv-chart-host"></div>
+  <section id="exp-chart-entry" aria-labelledby="exp-chart-entry-title" tabindex="-1" hidden>
+    <h3 id="exp-chart-entry-title">Trade entry conditions</h3>
+    <dl id="exp-chart-entry-list"></dl>
+    <p id="exp-chart-entry-missing" class="muted" hidden>Entry conditions are unavailable for this saved trade.</p>
+  </section>
 </dialog>
 {% endblock %}
 {% block scripts %}
 <script>window.TB_PAGE = "experiments";</script>
 <script src="/static/vendor/lightweight-charts.standalone.production.js"></script>
 <script src="/static/tv_chart.js?v=37"></script>
-<script src="/static/experiments.js?v=26"></script>
+<script src="/static/experiments.js?v=33"></script>
 {% endblock %}

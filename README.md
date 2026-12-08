@@ -8,6 +8,13 @@
 No webhooks. No external triggers. The bot polls TradingView on its own schedule,
 volume confirm, optional vision) before placing any order.
 
+## Experiment writeups
+
+Edit Markdown, restore earlier versions, and compare versions under
+**Experiments → Source & plan → Writeup**. Set up the PostgreSQL schema with
+`.venv/bin/python scripts/setup_experiment_writeups_db.py`.
+[Experiment writeup guide](docs/experiments.md)
+
 ## Architecture
 
 ```
