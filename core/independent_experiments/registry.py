@@ -3,7 +3,7 @@ from __future__ import annotations
 
 from core.independent_experiments import (
     exp_048_fvg_retest, exp_056_rolling_z, exp_110_prior_day_box, exp_145_z_trend,
-    exp_353_ema_pullback, exp_406_ema_panels,
+    exp_353_ema_pullback, exp_406_ema_panels, exp_url_fvg,
 )
 from core.independent_experiments.execution import STOP_LOSS_ASSUMPTION
 
@@ -34,6 +34,20 @@ DESCRIPTORS = {
     for module, scope in _DESCRIPTIONS
 }
 
+# URL-generated sources are not in the shipped catalog and must not enlarge PROGRAMS/DESCRIPTORS,
+# whose keys are asserted against the shipped manifest. They use the same native contract.
+_URL_SCOPE = "US-equity 4h/1h fair-value-gap adaptation of the gold lesson: lower-timeframe confirmation, sweep, structure break, first return, 50% limit and 15m rejection. No gold feed; the 4h bucket is a partial US session."
+GENERATED_DESCRIPTORS = {
+    exp_url_fvg.SOURCE_ID: {
+        **exp_url_fvg.SOURCE, "label": "custom code",
+        "requirements": list(exp_url_fvg.REQUIREMENTS), "kind": "trades", "markets": ["us"],
+        "scope": _URL_SCOPE,
+        "assumptions": [*exp_url_fvg.ASSUMPTIONS, STOP_LOSS_ASSUMPTION],
+        "limitations": [row["observed"] for row in exp_url_fvg.EVIDENCE if row["label"] == "Unresolved"],
+    }
+}
+GENERATED_PROGRAMS = {exp_url_fvg.SOURCE_ID: exp_url_fvg.run}
+
 
 def checked_descriptor(source: dict) -> dict | None:
     descriptor = DESCRIPTORS.get(source["id"])
@@ -45,6 +59,8 @@ def checked_descriptor(source: dict) -> dict | None:
 def program(source: dict):
     descriptor = source["native"]
     identity = source["id"]
-    if descriptor != DESCRIPTORS.get(identity):
+    saved = DESCRIPTORS.get(identity) or GENERATED_DESCRIPTORS.get(identity)
+    if descriptor != saved:
         raise ValueError(f"Native evaluator for {identity} differs from its saved descriptor")
-    return PROGRAMS[identity]
+    run = PROGRAMS.get(identity) or GENERATED_PROGRAMS[identity]
+    return run

@@ -73,7 +73,8 @@ def catalog(additional: tuple[dict, ...] = (), *,
                     raise ValueError("Generated rule specification changed; regenerate before running")
             else:
                 implementation = {key:source[key] for key in ("availability", "kind", "scope", "blocker",
-                                  "parameters", "assumptions", "limitations", "adapter_version")}
+                                  "parameters", "assumptions", "limitations", "adapter_version",
+                                  "native", "tested_label") if key in source}
         except ValueError:
             implementation = {"availability":"blocked", "kind":"blocked",
                               "blocker":"Generated documents or rules failed integrity/contract checks; regenerate before running"}

@@ -154,8 +154,12 @@ def workspace_seed(source: dict) -> tuple[RevisionBundle, SourcePins]:
         if source.get("limitations"):
             sections.append("## Source and replay limitations\n\n" + "\n".join(f"- {line}" for line in source["limitations"]))
         if source.get("origin") == "url":
-            spec = rules.RuleSpecification.model_validate(source["rule_spec"])
-            files["rules.json"] = (json.dumps(spec.model_dump(), indent=2, ensure_ascii=False) + "\n").encode()
+            spec = source.get("rule_spec")
+            if spec:
+                validated = rules.RuleSpecification.model_validate(spec)
+                files["rules.json"] = (json.dumps(validated.model_dump(), indent=2, ensure_ascii=False) + "\n").encode()
+            elif not source.get("native"):
+                raise ValueError("Generated source has no executable definition")
         else:
             files["strategy.py"] = reviewed_python(source["number"])
     else:
