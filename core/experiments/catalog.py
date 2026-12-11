@@ -25,7 +25,8 @@ def sources() -> tuple[dict, ...]:
 
 
 def catalog(additional: tuple[dict, ...] = (), *,
-            writeups: dict[str, dict] | None = None, pinned_revision: bool = False) -> list[dict]:
+            writeups: dict[str, dict] | None = None, pinned_revision: bool = False,
+            pending: list[dict] = ()) -> list[dict]:
     """Resolve review pins for the supplied writeups and their runtime mode."""
     from core.experiments.adapters import definition
     from core.independent_experiments.registry import DESCRIPTORS, checked_descriptor
@@ -84,8 +85,26 @@ def catalog(additional: tuple[dict, ...] = (), *,
             pinned = reviewed.get(source["id"], {}).get("versions", {}).get(current["writeup_sha256"], {})
             if any(pinned.get(key) != current[key] for key in ("plan_sha256", "rule_spec_sha256")):
                 implementation.update(availability="blocked", blocker="Writeup edited since review; re-review the generated rules before running")
-        output.append({**{k:v for k,v in current.items() if k not in {"writeup", "plan"}}, **implementation})
+        output.append({**{k:v for k,v in current.items() if k not in {"writeup", "plan"}}, **implementation,
+                       "import_state": "completed", "import_stage": "completed"})
+    for job in pending:
+        if job["state"] == "completed" or job["id"] in ids or job["id"] in hidden:
+            continue
+        ids.add(job["id"])
+        output.append(pending_entry(job))
     return output
+
+
+def pending_entry(job: dict) -> dict:
+    """One import job as a folder row until its source documents are published."""
+    return {
+        "id": job["id"], "number": 0, "origin": "url", "title": job.get("url") or job["id"],
+        "overview": job.get("message") or "Generating an experiment from this video URL.",
+        "availability": "blocked", "kind": "blocked", "scope": "Generated source and integration plan",
+        "blocker": job.get("error") or job.get("message") or "Generation is still in progress",
+        "adapter_version": None, "parameters": {}, "assumptions": [], "limitations": [],
+        "import_state": job["state"], "import_stage": job["stage"],
+    }
 
 
 def _with_writeup_head(source: dict, writeups: dict[str, dict]) -> dict:

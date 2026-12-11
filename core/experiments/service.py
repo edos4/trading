@@ -17,7 +17,7 @@ from pathlib import Path
 from datetime import date, timedelta
 
 from core.experiments.adapters import V5_RESEARCH
-from core.experiments.catalog import catalog, source_by_id, sources
+from core.experiments.catalog import catalog, pending_entry, source_by_id, sources
 from core.experiments.contracts import BatchRequest, ExperimentRevision, ExperimentWorkspace, RevisionReference, SourcePins
 from core.experiments.history import evaluable_session, is_session, raw_symbol, resolve_universe
 from core.experiments.replay import Cancelled
@@ -80,7 +80,10 @@ class ExperimentService:
             return self._coding
 
     def catalog(self) -> list[dict]:
-        return catalog(self.imports.jobs.sources(), writeups=self.writeups.heads() if self.writeups else None)
+        jobs = self.imports.jobs
+        pending = jobs.listing()
+        return catalog(jobs.sources(), writeups=self.writeups.heads() if self.writeups else None,
+                       pending=pending)
 
     def _source_record(self, source_id: str) -> dict:
         return self.checked_source(source_id)
@@ -190,8 +193,20 @@ class ExperimentService:
                 "messages": [item.model_dump() for item in self.store.adjustment_messages(source_id, revision_id, session_id)]}
 
     def source(self, source_id: str) -> dict:
+        job = next((item for item in self.imports.jobs.listing() if item["id"] == source_id), None)
+        published = job is not None and job["state"] == "completed" and job.get("source_id") == source_id
+        if job is not None and not published:
+            return self._import_source(job)
         found = self._source_record(source_id)
         return {**found, "video_url": self.video_url(found)}
+
+    def _import_source(self, job: dict) -> dict:
+        """A generation job is a folder row until its source document is published."""
+        video = next((name for name in self.imports.detail(job["id"])["files"]
+                      if name in {"video.mp4", "video.webm", "video.mkv"}), None)
+        return {**pending_entry(job),
+                "video_url": (f"/api/experiments/imports/{quote(job['id'], safe='')}/files/{video}"
+                              if video else None)}
 
     def locate_video(self, source: dict) -> Path | None:
         """The folder clip is video.mp4 beside that folder's writeup."""

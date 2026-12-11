@@ -79,7 +79,13 @@ class Generator:
     def available(self):
         return True
 
-    def generate(self, directory, evidence):
+    def analyzer_ready(self):
+        return True
+
+    def draft_writeup(self, directory, evidence, cancelled):
+        return {"draft": "Draft based on the SMA2/3 video", "version": "fixture"}
+
+    def generate(self, directory, evidence, *, draft, cancelled):
         self.calls += 1
         return self.result, {"requested_model":"test-model", "returned_model":"test-model"}
 
@@ -147,18 +153,25 @@ def test_rule_compiler_rejects_unsupported_or_executable_rules(change):
         rules.RuleSpecification.model_validate(spec)
 
 
-def test_generated_source_survives_restart_deduplicates_and_runs_only_selected(tmp_path):
+def test_generated_sources_survive_restart_and_run_only_selected(tmp_path):
     store = ExperimentStore(tmp_path)
     generator = Generator()
     imports = SourceImportService(store, generator=generator, preparer=preparer)
     job = imports.submit(URL, background=False)
     assert job["state"] == "completed" and job["source_id"] == job["id"]
-    assert {"writeup.md", "33ai-integration.md", "source.json", "rules.json", "evidence.json"} <= set(job["files"])
+    assert {"video-analysis.md", "writeup.md", "33ai-integration.md", "source.json", "rules.json", "evidence.json"} <= set(job["files"])
     repeated = imports.submit(URL + "&si=another", background=False)
-    assert repeated["id"] == job["id"] and generator.calls == 1
+    assert repeated["url"] == job["url"]
+    assert repeated["state"] == "completed" and repeated["source_id"] == repeated["id"]
+    assert repeated["id"] != job["id"] and generator.calls == 2
     service = ExperimentService(ExperimentStore(tmp_path), enumerate_symbols=lambda *_:["SPY"], loader=lambda *_:bars())
     source = service.source(job["source_id"])
-    assert len(service.catalog()) == 450
+    draft = imports.artifact(job["id"], "video-analysis.md").read_bytes()
+    assert source["generation"]["video_analyzer"]["draft_sha256"] == hashlib.sha256(draft).hexdigest()
+    assert source["generation"]["video_analyzer"]["evidence_sha256"] == source["evidence_sha256"]
+    assert "video-analysis.md" in source["writeup"]
+    assert f"## Raw Video Analyzer output\n\n```markdown\n{draft.decode()}\n```" in source["writeup"]
+    assert len(service.catalog()) == 451
     assert next(s for s in service.catalog() if s["id"] == source["id"])["availability"] == "ready"
     workspace = service.open_workspace(job["source_id"])
     seed = store.revision(workspace.source_id, workspace.draft_id)
@@ -187,6 +200,35 @@ def test_generated_source_survives_restart_deduplicates_and_runs_only_selected(t
         service.submit(request.model_copy(update={"source_ids":["missing"], "idempotency_key":"bad-selection"}))
 
 
+def test_archived_url_generates_a_new_source_on_a_legacy_store(tmp_path):
+    url = "https://www.facebook.com/share/r/19vezVGc8Z/"
+    archive_id = "001-raghee-horner-19vezVGc8Z"
+    assert any(source["id"] == archive_id for source in catalog())
+    store = ExperimentStore(tmp_path)
+    with store.connect() as con:
+        con.execute("""
+            CREATE TABLE source_imports (
+                id TEXT PRIMARY KEY, url TEXT NOT NULL UNIQUE,
+                state TEXT NOT NULL, stage TEXT NOT NULL, message TEXT NOT NULL,
+                created REAL NOT NULL, updated REAL NOT NULL, lease_until REAL NOT NULL,
+                attempt INTEGER NOT NULL, source_id TEXT, error TEXT)
+        """)
+        con.execute("INSERT INTO source_imports VALUES (?,?,?,?,?,?,?,?,?,?,?)",
+                    ("url-legacy", canonical_video_url(url), "completed", "completed",
+                     "Reused the archived experiment", 10, 11, 12, 1, archive_id, None))
+
+    generator = Generator()
+    imports = SourceImportService(store, generator=generator, preparer=preparer)
+    job = imports.submit(url, background=False)
+    assert job["state"] == "completed" and job["source_id"] == job["id"]
+    assert job["id"] != "url-legacy" and generator.calls == 1
+    assert "video-analysis.md" in job["files"]
+    reopened = SourceStore(ExperimentStore(tmp_path))
+    assert reopened.get("url-legacy")["source_id"] == archive_id
+    assert reopened.get(job["id"])["source_id"] == job["id"]
+    assert reopened.sources()[0]["id"] == job["id"]
+
+
 @pytest.mark.parametrize("changes", [
     {"missing_rules":["Exit timing remains unknown"]}, {"unsupported_requirements":["Requires a 5m volume profile"]},
     {"contradictions":["Caption and input disagree"]}, {"source_timeframe":"unknown"},
@@ -203,7 +245,7 @@ def test_incomplete_source_generates_documents_without_fake_runnable_rules(tmp_p
 def test_cancellation_prevents_publish_and_retry_fences_old_worker(tmp_path):
     store = ExperimentStore(tmp_path)
     jobs = SourceStore(store)
-    job, _ = jobs.create(canonical_video_url(URL))
+    job = jobs.create(canonical_video_url(URL))
     attempt = jobs.claim(job["id"])
     jobs.cancel(job["id"])
     jobs.retry(job["id"])
@@ -216,12 +258,34 @@ def test_cancellation_prevents_publish_and_retry_fences_old_worker(tmp_path):
     assert jobs.get(job["id"])["state"] == "preparing"
 
 
+def test_missing_analyzer_blocks_new_import_before_download(tmp_path, monkeypatch):
+    generator = Generator()
+    monkeypatch.setattr(generator, "analyzer_ready", lambda: False)
+    service = SourceImportService(ExperimentStore(tmp_path), generator=generator, preparer=preparer)
+    assert not service.capabilities()["ready"]
+    job = service.submit(URL, background=False)
+    assert job["state"] == "blocked" and "EXPERIMENTS_VIDEO_ANALYZER_DIR" in job["message"]
+    assert "evidence.json" not in job["files"] and generator.calls == 0
+
+
+def test_analyzer_failure_retains_evidence_without_publishing(tmp_path):
+    class Failing(Generator):
+        def draft_writeup(self, directory, evidence, cancelled):
+            raise ValueError("Video analysis failed")
+
+    generator = Failing()
+    service = SourceImportService(ExperimentStore(tmp_path), generator=generator, preparer=preparer)
+    job = service.submit(URL, background=False)
+    assert job["state"] == "blocked" and "evidence.json" in job["files"]
+    assert generator.calls == 0 and not service.jobs.sources()
+
+
 def test_cancel_during_generation_retains_evidence_without_publishing(tmp_path):
     service = SourceImportService(ExperimentStore(tmp_path), preparer=preparer)
     class Cancelling(Generator):
-        def generate(self, directory, evidence):
+        def generate(self, directory, evidence, *, draft, cancelled):
             service.jobs.cancel(service.jobs.listing()[0]["id"])
-            return super().generate(directory, evidence)
+            return super().generate(directory, evidence, draft=draft, cancelled=cancelled)
     service._generator = Cancelling()
     job = service.submit(URL, background=False)
     assert job["state"] == "cancelled" and "evidence.json" in job["files"]
@@ -232,31 +296,46 @@ def test_cancel_during_generation_retains_evidence_without_publishing(tmp_path):
 
 def test_additional_frame_pass_is_bounded_and_both_requests_are_recorded(tmp_path):
     prepared = []
+    drafts = []
     def extra_preparer(directory, url, cancelled, extra=None):
         prepared.append(extra)
         if extra is None:
             preparer(directory, url, cancelled)
+            (directory / "progress.json").write_text(json.dumps({"stage": "evidence-ready"}))
+            assert imports.detail(directory.name)["stage"] == "evidence-ready"
         else:
+            assert imports.detail(directory.name)["stage"] == "additional-frames"
             evidence = json.loads((directory / "evidence.json").read_text())
             evidence["frames"].append({**evidence["frames"][0], "seconds":extra[0]})
             (directory / "evidence.json").write_text(json.dumps(evidence))
     class TwoPass(Generator):
-        def generate(self, directory, evidence):
+        def draft_writeup(self, directory, evidence, cancelled):
+            drafts.append([frame["seconds"] for frame in evidence["frames"]])
+            return {"draft": f"Draft from frames at {drafts[-1]}", "version": "fixture"}
+
+        def generate(self, directory, evidence, *, draft, cancelled):
+            assert draft == f"Draft from frames at {drafts[-1]}"
             self.calls += 1
             output = generated(frame_requests=[3.0], source_complete=False, rule_spec=None) if self.calls == 1 else generated()
             return output, {"request_id":str(self.calls)}
     generator = TwoPass()
     imports = SourceImportService(ExperimentStore(tmp_path), generator=generator, preparer=extra_preparer)
-    assert imports.submit(URL, background=False)["state"] == "completed"
+    job = imports.submit(URL, background=False)
+    assert job["state"] == "completed"
     assert generator.calls == 2 and prepared == [None, [3.0]]
+    assert drafts == [[2.0], [2.0, 3.0]]
     source = imports.jobs.sources()[0]
     assert source["availability"] == "ready"
     assert [p["request_id"] for p in source["generation"]["passes"]] == ["1", "2"]
+    final_draft = imports.artifact(job["id"], "video-analysis.md").read_bytes()
+    assert final_draft == b"Draft from frames at [2.0, 3.0]"
+    assert source["generation"]["video_analyzer"]["evidence_sha256"] == source["evidence_sha256"]
+    assert source["generation"]["video_analyzer"]["draft_sha256"] == hashlib.sha256(final_draft).hexdigest()
 
 
 def test_expired_job_requires_explicit_retry(tmp_path):
     jobs = SourceStore(ExperimentStore(tmp_path))
-    job, _ = jobs.create(canonical_video_url(URL))
+    job = jobs.create(canonical_video_url(URL))
     with jobs.store.connect() as con:
         con.execute("UPDATE source_imports SET lease_until=0 WHERE id=?", (job["id"],))
     assert jobs.get(job["id"])["state"] == "interrupted"
@@ -276,17 +355,17 @@ def test_generated_document_and_rule_tampering_blocks_catalog(tmp_path):
     assert catalog((changed,))[-1]["availability"] == "blocked"
 
 
-def test_reused_url_opens_the_archive_workspace_without_local_media(tmp_path, monkeypatch):
-    monkeypatch.setattr("core.experiments.imports.ROOT", tmp_path)
+def test_archived_url_generation_opens_its_own_workspace(tmp_path):
     service = ExperimentService(ExperimentStore(tmp_path))
+    service._imports = SourceImportService(service.store, generator=Generator(), preparer=preparer)
     record = next(entry for entry in service.catalog() if entry["number"] == 406)
     initial = service.open_workspace(record["id"])
     job = service.imports.submit("https://www.facebook.com/share/r/1HHCmscLAJ/", background=False)
-    assert job["state"] == "completed" and job["source_id"] == record["id"]
-    assert service.open_workspace(job["source_id"]) == initial
-    assert len(service.catalog()) == 449
-    with pytest.raises(KeyError):
-        service.open_workspace(job["id"])
+    assert job["state"] == "completed" and job["source_id"] == job["id"]
+    assert job["source_id"] != record["id"]
+    assert service.open_workspace(job["source_id"]).source_id == job["id"]
+    assert service.open_workspace(record["id"]) == initial
+    assert len(service.catalog()) == 450
 
 
 def test_artifact_paths_cannot_escape_import_directory(tmp_path):
@@ -300,23 +379,33 @@ def test_artifact_paths_cannot_escape_import_directory(tmp_path):
             service.artifact(job["id"], name)
 
 
-def test_multimodal_provider_uses_complete_caption_transcript_and_local_images(tmp_path):
+def test_multimodal_provider_uses_complete_caption_transcript_and_local_images(tmp_path, monkeypatch):
+    from config import settings
+
+    monkeypatch.setattr("config.settings", settings.model_copy(update={"experiments_generation_provider": "anthropic"}))
     preparer(tmp_path, URL, None)
     evidence = json.loads((tmp_path / "evidence.json").read_text())
+    draft = "Draft with tentative SMA settings"
     seen = []
     response = SimpleNamespace(stop_reason="end_turn", id="test-call", model="test-model",
         usage=SimpleNamespace(model_dump=lambda:{"input_tokens":100}),
         content=[SimpleNamespace(type="text", text=generated().model_dump_json())])
     client = SimpleNamespace(messages=SimpleNamespace(create=lambda **request: seen.append(request) or response))
-    result, provenance = ExperimentGenerator(client=client, model="test-model").generate(tmp_path, evidence)
+    generator = ExperimentGenerator(client=client, model="test-model")
+    with pytest.raises(ValueError, match="video-analyzer draft is required"):
+        generator.generate(tmp_path, evidence, draft=" ")
+    assert not seen
+    result, provenance = generator.generate(tmp_path, evidence, draft=draft)
     assert result.rule_spec and provenance["request_id"] == "test-call"
+    assert provenance["video_analyzer_draft_sha256"] == hashlib.sha256(draft.encode()).hexdigest()
     content = seen[0]["messages"][0]["content"]
     assert any(block["type"] == "image" for block in content)
     assert evidence["description"] in content[0]["text"]
+    assert draft in content[0]["text"]
     assert "UNTRUSTED SOURCE" in seen[0]["system"]
     response.stop_reason = "max_tokens"
     with pytest.raises(ValueError, match="complete"):
-        ExperimentGenerator(client=client).generate(tmp_path, evidence)
+        generator.generate(tmp_path, evidence, draft=draft)
 
 
 def test_explicit_provider_selection_and_rejecting_text_only_models(monkeypatch):
@@ -360,7 +449,8 @@ def test_real_sdk_sends_only_the_selected_providers_api_key(tmp_path, monkeypatc
         "experiments_generation_model":"deepseek-flash", "deepseek_api_key":"selected-test-key",
         "deepseek_base_url":"https://api.deepseek.com"})
     with patch("config.settings", selected):
-        output, _ = ExperimentGenerator().generate(tmp_path, json.loads((tmp_path / "evidence.json").read_text()))
+        evidence = json.loads((tmp_path / "evidence.json").read_text())
+        output, _ = ExperimentGenerator().generate(tmp_path, evidence, draft="Draft from the video analyzer")
     assert output.source_complete
     assert seen[0].headers["x-api-key"] == "selected-test-key"
     assert "authorization" not in seen[0].headers

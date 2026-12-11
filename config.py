@@ -44,9 +44,10 @@ class Settings(BaseSettings):
     experiments_retain_batches: int = Field(5, ge=1)
     # URL evidence preparation stays outside the application's Python env.
     experiments_media_python: str = ".venv-experiments/bin/python"
-    experiments_generation_provider: Literal["deepseek", "anthropic"] = "deepseek"
+    experiments_video_analyzer_dir: Path = Path("../video-analyzer")
+    experiments_generation_provider: Literal["command_code", "deepseek", "anthropic"] = "command_code"
     experiments_generation_model: str = ""  # Empty uses the selected provider's model.
-    experiments_generation_timeout_seconds: float = Field(300.0, gt=0, le=900)
+    experiments_generation_timeout_seconds: float = Field(900.0, gt=0, le=900)
     # Separate text-only provider for folder-scoped strategy changes.
     openai_api_key: str = ""
     experiments_coding_timeout_seconds: float = Field(120.0, gt=0, le=300)

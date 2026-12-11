@@ -7,9 +7,8 @@ import fcntl
 import hashlib
 import json
 import os
-from pathlib import Path
 import re
-import shutil
+from pathlib import Path
 import signal
 import subprocess
 import threading
@@ -26,6 +25,7 @@ from utils.logger import log
 
 ROOT = Path(__file__).resolve().parents[2]
 FILES = {".mp4", ".mkv", ".webm", ".jpg", ".json", ".txt", ".md", ".log", ".description"}
+ANALYZER_SETUP = "Install Command Code and video-analyzer with its .venv (EXPERIMENTS_VIDEO_ANALYZER_DIR)"
 STAGES = {"downloading", "verifying", "sampling-frames", "transcribing", "evidence-ready"}
 
 
@@ -64,7 +64,7 @@ def evidence_digest(directory: Path, evidence: dict) -> str:
 
 
 def build_source(identity: str, directory: Path, evidence: dict,
-                 generated: GeneratedExperiment, provenance: dict) -> dict:
+                 generated: GeneratedExperiment, provenance: dict, *, draft: str) -> dict:
     """A complete document is distinct from a runnable, compiler-valid strategy."""
     blockers = [*generated.missing_rules, *generated.unsupported_requirements, *generated.contradictions]
     if not generated.is_trading:
@@ -92,13 +92,17 @@ def build_source(identity: str, directory: Path, evidence: dict,
               f"Verified duration: {evidence['duration']:.2f} seconds.\n\n"
               f"[Video]({evidence['media']['file']}) · [Caption](video.description) · "
               "[Transcript](transcript.txt) · [Frame samples](frames/contact-sheet.jpg) · "
-              "[Evidence](evidence.json) · [Generation record](source.json)\n\n"
-              "AI-generated from the complete saved caption/transcript and sampled original frames. "
+              "[Video Analyzer draft](video-analysis.md) · [Evidence](evidence.json) · [Generation record](source.json)\n\n"
+              "Drafted by Video Analyzer and checked against the complete saved caption, transcript and sampled original frames. "
               "Sampling does not establish inspection of every video frame. This is not an independent "
               "performance verification or a human-reviewed adapter.\n\n"
               f"Video SHA-256: `{evidence['media']['sha256']}`. "
               f"Evidence SHA-256: `{source_evidence_hash}`.\n")
-    writeup = f"# {generated.title.strip()}\n\n{generated.writeup.strip()}{footer}"
+    fence_length = max((len(run) for run in re.findall(r"`+", draft)), default=2) + 1
+    fence = "`" * max(3, fence_length)
+    newline = "" if draft.endswith("\n") else "\n"
+    writeup = (f"# {generated.title.strip()}\n\n{generated.writeup.strip()}{footer}"
+               f"\n## Raw Video Analyzer output\n\n{fence}markdown\n{draft}{newline}{fence}\n")
     plan = f"# Integration plan: {generated.title.strip()}\n\n{generated.plan.strip()}\n\n"
     plan += f"## Generated runtime scope\n\nSource writeup SHA-256: `{hashlib.sha256(writeup.encode()).hexdigest()}`.\n\n"
     if spec:
@@ -163,21 +167,24 @@ class SourceImportService:
                 except (OSError, subprocess.TimeoutExpired):
                     pass
             self._media_probe = (str(python), time.monotonic(), media)
-        ai = self.generator().available()
+        generator = self.generator()
+        ai = generator.available()
+        analyzer = generator.analyzer_ready()
         reasons = []
         if not media:
             reasons.append("Install requirements-experiments.txt into .venv-experiments or configure EXPERIMENTS_MEDIA_PYTHON")
         if not ai:
-            reasons.append(self.generator().unavailable_reason() + " for transcript and frame analysis")
-        return {"media_ready":media, "generation_ready":ai, "ready":media and ai,
+            reasons.append(generator.unavailable_reason() + " for transcript and frame analysis")
+        if not analyzer:
+            reasons.append(ANALYZER_SETUP)
+        return {"media_ready":media, "generation_ready":ai and analyzer, "ready":media and ai and analyzer,
                 "message":"Ready to generate from public video URLs" if not reasons else "; ".join(reasons),
                 "supported_sites":["Facebook", "YouTube", "Vimeo", "Instagram", "TikTok", "X"]}
 
     def submit(self, url: str, *, background: bool = True) -> dict:
         url = canonical_video_url(url.strip() if isinstance(url, str) else url)
-        job, created = self.jobs.create(url)
-        if created:
-            self._start(job["id"], background)
+        job = self.jobs.create(url)
+        self._start(job["id"], background)
         return self.detail(job["id"])
 
     def retry(self, identity: str, *, background: bool = True) -> dict:
@@ -199,10 +206,12 @@ class SourceImportService:
         job = self.jobs.get(identity)
         directory = self.jobs.directory(identity)
         job["files"] = sorted(str(p.relative_to(directory)) for p in directory.rglob("*")
-                              if p.is_file() and p.suffix in FILES and p.resolve().is_relative_to(directory.resolve()))
-        if directory.joinpath("progress.json").is_file() and job["state"] == "preparing":
+                              if p.is_file() and p.suffix in FILES and p.resolve().is_relative_to(directory.resolve())
+                              and ".video-analysis-cache" not in p.relative_to(directory).parts)
+        progress_file = directory / "progress.json"
+        if job["state"] == "preparing" and job["stage"] != "additional-frames" and progress_file.is_file():
             try:
-                stage = json.loads((directory / "progress.json").read_text()).get("stage")
+                stage = json.loads(progress_file.read_text()).get("stage")
                 if stage in STAGES:
                     job["stage"] = stage
             except (OSError, ValueError):
@@ -212,43 +221,10 @@ class SourceImportService:
     def artifact(self, identity: str, name: str) -> Path:
         directory = self.jobs.directory(identity).resolve()
         path = (directory / name).resolve()
-        if not path.is_relative_to(directory) or not path.is_file() or path.suffix not in FILES:
+        if (not path.is_relative_to(directory) or not path.is_file() or path.suffix not in FILES
+                or ".video-analysis-cache" in path.relative_to(directory).parts):
             raise KeyError("Unknown experiment artifact")
         return path
-
-    @staticmethod
-    def _known(url: str) -> dict | None:
-        from core.experiments.catalog import catalog, sources
-        for source in sources():
-            match = re.search(r"\]\((https?://[^)]+)\)", source["writeup"])
-            if match:
-                try:
-                    if canonical_video_url(match[1]) == url:
-                        summary = next(s for s in catalog() if s["id"] == source["id"])
-                        return {**source, **summary}
-                except ValueError:
-                    continue
-        return None
-
-    def _reuse(self, identity: str, source: dict, directory: Path, attempt: int) -> None:
-        save(directory / "writeup.md", source["writeup"])
-        save(directory / "33ai-integration.md", source["plan"])
-        save(directory / "source.json", {"reused_source":source["id"], "writeup_sha256":source["writeup_sha256"],
-                                          "plan_sha256":source["plan_sha256"]})
-        archive = (ROOT / "indicator-vides" / source["id"]).resolve()
-        if archive.is_relative_to((ROOT / "indicator-vides").resolve()) and archive.is_dir():
-            for item in archive.rglob("*"):
-                if not item.is_file() or item.suffix not in FILES or not item.resolve().is_relative_to(archive):
-                    continue
-                target = directory / item.relative_to(archive)
-                if target.exists():
-                    continue
-                target.parent.mkdir(parents=True, exist_ok=True)
-                try:
-                    os.link(item, target)
-                except OSError:
-                    shutil.copyfile(item, target)
-        self.jobs.finish(identity, source, existing=True, attempt=attempt)
 
     @contextmanager
     def _worker_slot(self, cancelled: threading.Event):
@@ -300,6 +276,22 @@ class SourceImportService:
                         os.killpg(process.pid, signal.SIGKILL)
                         process.wait()
 
+    def _draft_writeup(self, identity: str, attempt: int, generator: ExperimentGenerator,
+                       directory: Path, evidence: dict, evidence_hash: str,
+                       cancelled: threading.Event, *, stage: str = "video-analyzer") -> tuple[str, dict]:
+        if cancelled.is_set() or not self.jobs.update(
+            identity, attempt=attempt, state="generating", stage=stage,
+            message="Video Analyzer is drafting the writeup from narration, caption and frames",
+        ):
+            raise ImportCancelled()
+        analysis = generator.draft_writeup(directory, evidence, cancelled)
+        if cancelled.is_set() or not self.jobs.heartbeat(identity, attempt):
+            raise ImportCancelled()
+        draft = analysis.pop("draft")
+        save(directory / "video-analysis.md", draft)
+        analysis.update(evidence_sha256=evidence_hash, draft_sha256=hashlib.sha256(draft.encode()).hexdigest())
+        return draft, analysis
+
     def execute(self, identity: str) -> None:
         attempt = self.jobs.claim(identity)
         if attempt is None:
@@ -323,24 +315,23 @@ class SourceImportService:
         try:
             directory.mkdir(parents=True, exist_ok=True)
             job = self.jobs.get(identity)
-            known = self._known(job["url"])
-            if known:
-                self._reuse(identity, known, directory, attempt)
-                return
             with self._worker_slot(cancelled):
                 if not self.jobs.heartbeat(identity, attempt):
                     raise ImportCancelled()
                 generator = self.generator()
                 if not generator.available():
                     raise ValueError(generator.unavailable_reason())
+                if not generator.analyzer_ready():
+                    raise ValueError(ANALYZER_SETUP)
                 self.jobs.update(identity, attempt=attempt, state="preparing", stage="downloading", message="Preparing video, transcript and original frames")
                 self._prepare(directory, job["url"], cancelled)
                 evidence = json.loads((directory / "evidence.json").read_text())
-                evidence_digest(directory, evidence)
-                if cancelled.is_set() or not self.jobs.heartbeat(identity, attempt):
-                    raise ImportCancelled()
-                self.jobs.update(identity, attempt=attempt, state="generating", stage="analyzing", message="Studying narration, caption and frames; writing experiment")
-                generated, provenance = generator.generate(directory, evidence)
+                evidence_hash = evidence_digest(directory, evidence)
+                draft, analysis = self._draft_writeup(identity, attempt, generator, directory, evidence,
+                                                      evidence_hash, cancelled)
+                self.jobs.update(identity, attempt=attempt, state="generating", stage="analyzing",
+                                 message="Checking the draft against the video and writing the integration plan")
+                generated, provenance = generator.generate(directory, evidence, draft=draft, cancelled=cancelled)
                 if not self.jobs.heartbeat(identity, attempt):
                     raise ImportCancelled()
                 passes = [provenance]
@@ -349,13 +340,18 @@ class SourceImportService:
                     self.jobs.update(identity, attempt=attempt, state="preparing", stage="additional-frames", message="Inspecting additional source moments to resolve settings")
                     self._prepare(directory, job["url"], cancelled, generated.frame_requests)
                     evidence = json.loads((directory / "evidence.json").read_text())
-                    evidence_digest(directory, evidence)
+                    updated_hash = evidence_digest(directory, evidence)
+                    if updated_hash != evidence_hash:
+                        draft, analysis = self._draft_writeup(identity, attempt, generator, directory, evidence,
+                                                              updated_hash, cancelled, stage="analyzing")
+                    if cancelled.is_set() or not self.jobs.heartbeat(identity, attempt):
+                        raise ImportCancelled()
                     self.jobs.update(identity, attempt=attempt, state="generating", stage="analyzing", message="Checking additional frames and finalizing rules")
-                    generated, provenance = generator.generate(directory, evidence)
+                    generated, provenance = generator.generate(directory, evidence, draft=draft, cancelled=cancelled)
                     passes.append(provenance)
                 if cancelled.is_set() or not self.jobs.heartbeat(identity, attempt):
                     raise ImportCancelled()
-                source = build_source(identity, directory, evidence, generated, {**provenance, "passes":passes})
+                source = build_source(identity, directory, evidence, generated, {**provenance, "passes":passes, "video_analyzer":analysis}, draft=draft)
                 self.jobs.finish(identity, source, attempt=attempt)
         except ImportCancelled:
             pass
