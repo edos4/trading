@@ -1,0 +1,8 @@
+- id: agent-default-model
+  name: '@deepseek-ai/dsh-agent-default-model'
+  config:
+    provider: commandcode
+    model: deepseek/deepseek-v4.1-flash
+- insert:
+    - id: trading-experiment-workspace
+      name: ./host.js

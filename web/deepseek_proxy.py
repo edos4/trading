@@ -50,6 +50,9 @@ PREFIX = "/deepseek"
 #: Only the connect leg of an upstream call is bounded: an agent turn can
 #: stream for minutes, and a buffered request body is already in hand.
 _CONNECT_TIMEOUT = 15.0
+# The session mux can send an entire history page in one message. Match
+# Uvicorn's default WebSocket limit instead of the client library's 1 MiB.
+_WS_MAX_MESSAGE_BYTES = 16 * 1024 * 1024
 
 
 class _ListenerClient:
@@ -408,6 +411,7 @@ class DeepSeekHarnessProxy:
                 port=listen_port,
                 additional_headers=headers,
                 subprotocols=scope.get("subprotocols") or None,
+                max_size=_WS_MAX_MESSAGE_BYTES,
             ) as upstream:
                 await send({
                     "type": "websocket.accept",
@@ -458,8 +462,8 @@ class DeepSeekHarnessProxy:
                         await send({"type": "websocket.send", "bytes": message})
                     else:
                         await send({"type": "websocket.send", "text": message})
-            except websockets.exceptions.ConnectionClosed:
-                pass
+            except websockets.exceptions.ConnectionClosedError as exc:
+                log.warning("DeepSeek harness | upstream WebSocket closed: {}", exc)
 
         tasks = [
             asyncio.create_task(client_to_upstream()),

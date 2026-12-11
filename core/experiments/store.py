@@ -386,6 +386,22 @@ class ExperimentStore:
             con.execute("BEGIN IMMEDIATE")
             return self._publish_candidate(con, expected, bundle, model=model, messages=messages)
 
+    def snapshot_harness_strategy(self, source_id: str, parent_id: str, bundle: RevisionBundle) -> ExperimentRevision:
+        """Freeze a Harness working copy for replay without moving saved revision pointers."""
+        with self.connect() as con:
+            con.execute("BEGIN IMMEDIATE")
+            parent = self._revision(con, source_id, parent_id)
+            if parent.bundle_hash == bundle.bundle_hash:
+                return parent
+            row = con.execute(
+                """SELECT revision_id FROM experiment_revisions WHERE source_id=? AND parent_id=?
+                   AND bundle_hash=? AND model='deepseek-harness' LIMIT 1""",
+                (source_id, parent_id, bundle.bundle_hash),
+            ).fetchone()
+            if row:
+                return self._revision(con, source_id, row["revision_id"])
+            return self._insert_revision(con, source_id, parent_id, bundle, parent.pins, model="deepseek-harness")
+
     def _publish_candidate(self, con: sqlite3.Connection, expected: ExpectedParent, bundle: RevisionBundle, *,
                            model: str | None = None, messages: Sequence[RevisionMessageInput] = (),
                            revision_id: str | None = None, session_id: str | None = None) -> tuple[ExperimentRevision, bool]:

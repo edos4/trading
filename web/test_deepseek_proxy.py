@@ -5,12 +5,14 @@ Reached by URL: it has no navbar entry, by request.
 
 from __future__ import annotations
 
+import asyncio
 import tempfile
 import unittest
 from pathlib import Path
 from unittest.mock import patch
 
 import httpx
+import websockets
 from fastapi.testclient import TestClient
 
 from web.deepseek_proxy import (
@@ -141,6 +143,33 @@ class DeepSeekProxyUnitTests(unittest.TestCase):
             assert DeepSeekHarnessProxy._ws_target() == ("127.0.0.1", 3080)
         with patch.object(settings, "deepseek_harness_url", "https://dsh.internal"):
             assert DeepSeekHarnessProxy._ws_target() == ("dsh.internal", 443)
+
+
+class DeepSeekProxyWebSocketTests(unittest.IsolatedAsyncioTestCase):
+    async def test_forwards_history_larger_than_the_default_client_limit(self) -> None:
+        history = '{"history":"' + "x" * (2 * 1024 * 1024) + '"}'
+        events = []
+        inbound = asyncio.Queue()
+
+        async def send(event):
+            events.append(event)
+
+        async def serve_history(connection):
+            await connection.send(history)
+
+        async with websockets.serve(serve_history, "127.0.0.1", 0) as server:
+            host, port = server.sockets[0].getsockname()
+            scope = {"path": "/deepseek/api/remote.mux", "headers": [(b"host", b"localhost")]}
+            with patch.object(DeepSeekHarnessProxy, "_ws_target", return_value=(host, port)):
+                await asyncio.wait_for(
+                    DeepSeekHarnessProxy(None)._forward_ws(scope, inbound.get, send), timeout=5,
+                )
+
+        assert events == [
+            {"type": "websocket.accept", "subprotocol": None},
+            {"type": "websocket.send", "text": history},
+            {"type": "websocket.close", "code": 1000},
+        ]
 
 
 class DeepSeekProxyAppTests(unittest.TestCase):

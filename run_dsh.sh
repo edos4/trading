@@ -12,9 +12,8 @@
 #   * it captures the per-process launch token from the startup line into a
 #     0600 file, so the /deepseek tab can sign a browser in without anyone
 #     handling the tokenized URL;
-#   * it runs in the repo root, which the harness uses as its default workspace
-#     and whose .env supplies DEEPSEEK_API_KEY (the harness reads the invoking
-#     directory's .env as a credential layer, so the key stays in one place).
+#   * it runs from ~/codes and loads the trading app's experiment workspace
+#     plugin. Provider credentials are managed in DSH_HOME.
 #
 # The token file is truncated on start: a token from a previous process is dead
 # the moment this one boots, and replaying it would only produce a 401.
@@ -27,10 +26,10 @@
 #   DEEPSEEK_HARNESS_URL          public/loopback URL recorded for the web app
 #   DEEPSEEK_HARNESS_TOKEN_FILE   where to write the launch token
 #   DSH_HOME                      harness home (profiles, credentials, logs)
-#   DSH_BIN                       dsh executable            (default: PATH, then ~/.local/bin)
+#   DSH_BIN                       dsh executable            (default: ~/codes/deepseek-harness, PATH, ~/.local/bin)
+#   DSH_WORKING_DIRECTORY         launch directory          (default: ~/codes)
 #   DSH_PORT                      listen port               (default 3080)
 #   DSH_PUBLIC_URL                advertised browser root   (default: https://$CLOUDFLARE_TUNNEL_HOSTNAME/deepseek/)
-#   DSH_INSERT_NODE_PATH          extra bin dir for node/npm (default: ~/.nvm, ~/.hermes/tools)
 set -euo pipefail
 
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
@@ -41,7 +40,7 @@ if [[ "${1:-}" == "-h" || "${1:-}" == "--help" ]]; then
   exit 0
 fi
 
-env_val() { { sed -n "s/^$1=//p" .env 2>/dev/null || true; } | tail -1; }
+env_val() { { sed -n "s/^$1=//p" "$ROOT_DIR/.env" 2>/dev/null || true; } | tail -1; }
 
 # node is not on a systemd service's PATH: add a bundled one if the shell has
 # none, so `dsh` (a Node CLI) can start.
@@ -54,6 +53,10 @@ if ! command -v node >/dev/null 2>&1; then
 fi
 
 DSH="${DSH_BIN:-}"
+LOCAL_DSH="${HOME}/codes/deepseek-harness/node_modules/.bin/dsh"
+if [[ -z "$DSH" && -x "$LOCAL_DSH" ]]; then
+  DSH="$LOCAL_DSH"
+fi
 if [[ -z "$DSH" ]]; then
   DSH="$(command -v dsh || true)"
 fi
@@ -62,7 +65,7 @@ if [[ -z "$DSH" && -x "${HOME}/.local/bin/dsh" ]]; then
 fi
 if [[ -z "$DSH" || ! -x "$DSH" ]]; then
   echo "run_dsh.sh: 'dsh' not found. Install it with:" >&2
-  echo "  npm install --global --prefix ~/.local @deepseek-ai/dsh" >&2
+  echo "  npm install --prefix ~/codes/deepseek-harness @deepseek-ai/dsh@0.2.2-rc.5" >&2
   exit 1
 fi
 
@@ -76,7 +79,7 @@ if [[ -z "$PUBLIC_URL" ]]; then
   [[ -n "$PUBLIC_HOST" ]] && PUBLIC_URL="https://${PUBLIC_HOST}/deepseek/"
 fi
 
-args=(web --no-open --host 127.0.0.1 --port "$PORT")
+args=(web --patch "$ROOT_DIR/web/deepseek_experiments/cordis.patch.yml" --no-open --host 127.0.0.1 --port "$PORT")
 trusted=()
 if [[ -n "$PUBLIC_URL" ]]; then
   # Advertise the address browsers actually use; the fence needs it separately.
@@ -98,6 +101,7 @@ echo "==> launch token file   ${TOKEN_FILE}"
 # The startup readiness line carries the launch token; capture it and pass
 # every line through so the journal keeps the harness's own output.
 set -o pipefail
+cd "${DSH_WORKING_DIRECTORY:-${HOME}/codes}"
 "$DSH" "${args[@]}" 2>&1 | while IFS= read -r line; do
   printf '%s\n' "$line" >&2
   case "$line" in
