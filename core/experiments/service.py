@@ -4,6 +4,7 @@ from __future__ import annotations
 import hashlib
 import multiprocessing
 import os
+import shutil
 import threading
 import time
 from concurrent.futures import FIRST_COMPLETED, ProcessPoolExecutor, wait
@@ -83,7 +84,7 @@ class ExperimentService:
         jobs = self.imports.jobs
         pending = jobs.listing()
         return catalog(jobs.sources(), writeups=self.writeups.heads() if self.writeups else None,
-                       pending=pending)
+                       hidden=self.store.hidden_sources(), pending=pending)
 
     def _source_record(self, source_id: str) -> dict:
         return self.checked_source(source_id)
@@ -104,8 +105,11 @@ class ExperimentService:
         else:
             version = self.writeups.current(baseline) if self.writeups else baseline_version(baseline)
         overrides = {source_id: version} if version["version"] > 1 else None
-        entries = catalog(additional, writeups=overrides, pinned_revision=pins is not None)
-        checked = next(entry for entry in entries if entry["id"] == source_id)
+        entries = catalog(additional, writeups=overrides, pinned_revision=pins is not None,
+                          hidden=self.store.hidden_sources())
+        checked = next((entry for entry in entries if entry["id"] == source_id), None)
+        if checked is None:
+            raise KeyError("Unknown experiment folder")
         return {**self._with_writeup(baseline, version), **checked}
 
     def pinned_source(self, revision: ExperimentRevision) -> dict:
@@ -208,6 +212,32 @@ class ExperimentService:
                 "video_url": (f"/api/experiments/imports/{quote(job['id'], safe='')}/files/{video}"
                               if video else None)}
 
+    def delete_source(self, source_id: str) -> dict:
+        """Delete a generated folder outright; hide a committed catalog folder."""
+        jobs = {job["id"]: job for job in self.imports.jobs.listing()}
+        job = jobs.get(source_id)
+        if job:
+            if job["state"] not in {"completed", "failed", "blocked", "interrupted", "cancelled"}:
+                raise Conflict("Cancel this generation before deleting it")
+            self.store.delete_source(source_id)
+            removed = self.imports.jobs.delete(source_id, identity=job["id"])
+            if job.get("source_id") and job["source_id"] != source_id:
+                self.store.delete_source(job["source_id"])
+                self.imports.jobs.delete(job["source_id"])
+                removed["jobs"].append(job["source_id"])
+            for identity in {source_id, job.get("source_id"), *removed["jobs"]} - {None}:
+                self.imports.jobs.remove_directory(identity)
+                shutil.rmtree(self.store.root / "harness" / identity, ignore_errors=True)
+            return {"deleted": True, "hidden": False}
+        source_by_id(source_id, self.imports.jobs.sources())
+        self.store.hide_source(source_id)
+        return {"deleted": False, "hidden": True}
+
+    def restore_source(self, source_id: str) -> dict:
+        source_by_id(source_id, self.imports.jobs.sources())
+        self.store.unhide_source(source_id)
+        return {"deleted": False, "hidden": False}
+
     def locate_video(self, source: dict) -> Path | None:
         """The folder clip is video.mp4 beside that folder's writeup."""
         identity = str(source.get("id") or "")
@@ -309,7 +339,8 @@ class ExperimentService:
         manifest = []
         additional = self.imports.jobs.sources()
         originals = {s["id"]: s for s in (*sources(), *additional)}
-        available = catalog(additional, writeups=self.writeups.heads() if self.writeups else None)
+        available = catalog(additional, writeups=self.writeups.heads() if self.writeups else None,
+                            hidden=self.store.hidden_sources())
         if set(request.source_ids) - {s["id"] for s in available}:
             raise ValueError("Unknown selected experiment source")
         for entry in available:

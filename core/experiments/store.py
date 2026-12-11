@@ -167,6 +167,8 @@ class ExperimentStore:
                     selected INTEGER NOT NULL DEFAULT 0, error TEXT);
                 CREATE INDEX IF NOT EXISTS experiment_coding_jobs_source
                     ON experiment_coding_jobs(source_id, created DESC);
+                CREATE TABLE IF NOT EXISTS experiment_hidden_sources (
+                    source_id TEXT PRIMARY KEY, hidden_at REAL NOT NULL);
                     """)
                     self._initialized = True
             yield con
@@ -972,3 +974,34 @@ class ExperimentStore:
             if row is None:
                 raise KeyError("Saved experiment record not found")
             return {**unpacked(row["payload"]), "record_kind": row["kind"]}
+
+    def hidden_sources(self) -> set[str]:
+        with self.connect() as con:
+            return {row[0] for row in con.execute("SELECT source_id FROM experiment_hidden_sources")}
+
+    def hide_source(self, source_id: str) -> None:
+        """Suppress a folder that ships with the catalog without editing its manifest."""
+        with self.connect() as con:
+            con.execute("INSERT INTO experiment_hidden_sources VALUES(?,?) ON CONFLICT(source_id) DO NOTHING",
+                        (source_id, time.time()))
+
+    def unhide_source(self, source_id: str) -> None:
+        with self.connect() as con:
+            con.execute("DELETE FROM experiment_hidden_sources WHERE source_id=?", (source_id,))
+
+    def delete_source(self, source_id: str) -> dict:
+        """Remove every store record owned by one generated source folder."""
+        tables = ("experiment_workspaces", "experiment_adjustment_sessions", "experiment_revisions",
+                  "experiment_checkpoints", "experiment_revision_messages", "experiment_strategy_validation",
+                  "experiment_coding_inputs", "experiment_coding_usage", "experiment_coding_jobs",
+                  "experiment_revision_runs", "experiment_revision_commits", "experiment_comparisons")
+        with self.connect() as con:
+            con.execute("BEGIN IMMEDIATE")
+            removed = {}
+            for table in tables:
+                removed[table] = max(con.execute(f"DELETE FROM {table} WHERE source_id=?", (source_id,)).rowcount, 0)
+            con.execute("""DELETE FROM experiment_adjustment_session_jobs WHERE job_id NOT IN
+                (SELECT id FROM experiment_coding_jobs)""")
+            con.execute("DELETE FROM experiment_hidden_sources WHERE source_id=?", (source_id,))
+            return removed
+

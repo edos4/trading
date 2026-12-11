@@ -1,6 +1,7 @@
 """Durable URL-generation jobs and their versioned source documents."""
 from __future__ import annotations
 
+import shutil
 import time
 from pathlib import Path
 from uuid import uuid4
@@ -139,3 +140,25 @@ class SourceStore:
     def directory(self, identity: str) -> Path:
         self.get(identity)
         return self.root / identity
+
+    def delete(self, source_id: str, *, identity: str | None = None) -> dict:
+        """Remove a generated source and the import job that produced it."""
+        with self.store.connect() as con:
+            con.execute("BEGIN IMMEDIATE")
+            jobs = {row[0] for row in con.execute(
+                "SELECT id FROM source_imports WHERE source_id=? OR id=?", (source_id, source_id))}
+            if identity:
+                jobs.add(identity)
+            removed = max(con.execute("DELETE FROM generated_sources WHERE id=?", (source_id,)).rowcount, 0)
+            for job_id in jobs:
+                con.execute("DELETE FROM source_imports WHERE id=?", (job_id,))
+            return {"source": removed, "jobs": sorted(jobs)}
+
+    def remove_directory(self, identity: str) -> None:
+        """Delete one source folder after its rows are gone; never follows a link out."""
+        root = self.root.resolve()
+        directory = (root / identity).resolve()
+        if directory.parent != root or not directory.name:
+            raise ValueError("Invalid generated source directory")
+        if directory.is_dir() and not directory.is_symlink():
+            shutil.rmtree(directory)

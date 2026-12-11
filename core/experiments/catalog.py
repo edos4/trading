@@ -26,6 +26,7 @@ def sources() -> tuple[dict, ...]:
 
 def catalog(additional: tuple[dict, ...] = (), *,
             writeups: dict[str, dict] | None = None, pinned_revision: bool = False,
+            hidden: set[str] | frozenset[str] = frozenset(),
             pending: list[dict] = ()) -> list[dict]:
     """Resolve review pins for the supplied writeups and their runtime mode."""
     from core.experiments.adapters import definition
@@ -36,6 +37,8 @@ def catalog(additional: tuple[dict, ...] = (), *,
     output = []
     for baseline in sources():
         source = _with_writeup_head(baseline, writeups)
+        if source["id"] in hidden:
+            continue
         implementation = definition(source["number"])
         if implementation["availability"] == "blocked" and source["number"] not in {331,350,374,412,418,429,432,439}:
             gap = source.get("gaps", "").split("\n\n")[0].strip()
@@ -62,6 +65,8 @@ def catalog(additional: tuple[dict, ...] = (), *,
         if source["id"] in ids:
             raise ValueError("Duplicate generated source identity")
         ids.add(source["id"])
+        if source["id"] in hidden:
+            continue
         try:
             for name in ("writeup", "plan"):
                 if hashlib.sha256(source[name].encode()).hexdigest() != source[name + "_sha256"]:
