@@ -197,6 +197,20 @@ def register_experiment_routes(app, templates, ctx) -> None:
         except Exception as exc:
             return _failure(exc)
 
+    @app.delete("/api/experiments/sources/{source_id}")
+    async def api_delete_source(source_id: str, _user: str = Depends(require_login)):
+        try:
+            return await asyncio.to_thread(get_service().delete_source, source_id)
+        except Exception as exc:
+            return _failure(exc)
+
+    @app.post("/api/experiments/sources/{source_id}/restore")
+    async def api_restore_source(source_id: str, _user: str = Depends(require_login)):
+        try:
+            return await asyncio.to_thread(get_service().restore_source, source_id)
+        except Exception as exc:
+            return _failure(exc)
+
     writeup_version_number = TypeAdapter(VersionNumber)
     writeup_path = "/api/experiments/sources/{source_id}/writeup"
 
