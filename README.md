@@ -15,6 +15,17 @@ Edit Markdown, restore earlier versions, and compare versions under
 `.venv/bin/python scripts/setup_experiment_writeups_db.py`.
 [Experiment writeup guide](docs/experiments.md)
 
+## Experiments from a video URL
+
+On **Experiments** → **Add an experiment from a video**, paste a public video
+link and click **Add folder**. The new folder joins the same sidebar as the
+archived experiments and shows its generation state (queued → analyzing) until
+it completes; cancel or retry a pending folder from its detail pane. Select a
+folder and click **Delete** to remove a generated folder permanently (video,
+documents, workspace and writeup versions) or hide a folder that ships with the
+app. Saved batches keep their frozen results.
+[Experiments guide](docs/experiments.md)
+
 ## Architecture
 
 ```

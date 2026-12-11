@@ -5,6 +5,7 @@ import asyncio
 import json
 import math
 import re
+from bisect import bisect_left
 from datetime import date, timedelta
 from typing import Literal
 
@@ -35,6 +36,61 @@ from utils.logger import log
 KINDS = {"signals", "trades", "positions", "outcomes", "logs"}
 
 
+def _fill_stamp(bars: list[dict], stamp: object) -> int | None:
+    """Snap a fill timestamp to the panel bar that contains it."""
+    if stamp is None or not bars:
+        return None
+    try:
+        target = float(stamp)
+    except (TypeError, ValueError):
+        return None
+    index = bisect_left([bar["time"] for bar in bars], target)
+    if index < len(bars) and bars[index]["time"] == target:
+        return bars[index]["time"]
+    return bars[index - 1]["time"] if index else bars[0]["time"]
+
+
+def _fill_price(value: object) -> str | None:
+    if not isinstance(value, (int, float)) or not math.isfinite(value):
+        return None
+    return f"{value:.4f}".rstrip("0").rstrip(".")
+
+
+def _price_chart_fills(saved: dict) -> dict:
+    """Mark every saved fill on the trade panel so a folder chart shows where."""
+    chart = saved["custom_chart"]
+    holdings = [*saved.get("trades", ()), *saved.get("positions", ())]
+    panels = []
+    for panel in chart["panels"]:
+        variants = set(panel.get("trade_variants", ()))
+        bars = chart.get("candles", {}).get(panel.get("interval")) or []
+        markers = list(panel.get("markers", ()))
+        if variants and bars:
+            seen = {(item.get("time"), item.get("text"), item.get("position")) for item in markers}
+            for holding in holdings:
+                if holding.get("variant") not in variants:
+                    continue
+                action = holding.get("action")
+                fills = [(holding.get("entry_bar_time") or holding.get("entry_time"),
+                          action, holding.get("entry_price"))]
+                if holding.get("exit_price") is not None:
+                    fills.append((holding.get("time") or holding.get("exit_time"),
+                                  "SELL" if action == "BUY" else "BUY", holding.get("exit_price")))
+                for stamp, side, price in fills:
+                    time, label = _fill_stamp(bars, stamp), _fill_price(price)
+                    if time is None or label is None:
+                        continue
+                    marker = {"time": time, "text": f"{'Buy' if side == 'BUY' else 'Sell'} fill {label}",
+                              "color": "#77c9ff" if side == "BUY" else "#ff9da9", "shape": "circle",
+                              "position": "belowBar" if side == "BUY" else "aboveBar"}
+                    key = (marker["time"], marker["text"], marker["position"])
+                    if key not in seen:
+                        markers.append(marker)
+                        seen.add(key)
+        panels.append({**panel, "markers": markers})
+    return {**chart, "panels": panels}
+
+
 def _native_chart(saved: dict, *, show_all_fills: bool, variant: str | None = None) -> dict | None:
     """Annotate the saved chart using decisions and fills from its own sample."""
     chart = saved["custom_chart"]
@@ -46,7 +102,11 @@ def _native_chart(saved: dict, *, show_all_fills: bool, variant: str | None = No
                          "markers": exp_406_ema_panels.decision_markers(saved["signals"], variant)}
             panels.append(panel)
         return {**chart, "panels": panels}
-    if not chart or chart["layout"] != "oscillator":
+    if not chart:
+        return chart
+    if chart["layout"] == "price":
+        return _price_chart_fills(saved) if show_all_fills else chart
+    if chart["layout"] != "oscillator":
         return chart
     purposes = {"entry-queued": "entry", "exit-queued": "exit", "ineligible": "blocked"}
     panels = []
@@ -603,6 +663,7 @@ def register_experiment_routes(app, templates, ctx) -> None:
             evidence = service.store.record(batch_id, source_id, record) if record else {}
             if evidence and evidence.get("symbol") != symbol:
                 raise ValueError("Chart record belongs to a different symbol")
+            saved_record = {**evidence, "cursor": record} if evidence else {}
             source = detail["source"]
             if source.get("native") and not source.get("revision"):
                 saved = service.store.result(batch_id, source_id, symbol)
@@ -635,7 +696,7 @@ def register_experiment_routes(app, templates, ctx) -> None:
                 return {"custom_chart": chart, "coverage": saved["coverage"],
                         "study_label": source["native"]["label"], "replay_id": batch_id,
                         **conditions,
-                        "record": {**evidence, "cursor": record} if evidence else {}}
+                        "record": saved_record}
             rows = service.store.chart(batch_id, symbol)
             if len(rows) < 2:
                 raise ValueError("Not enough frozen bars to chart")
@@ -703,6 +764,8 @@ def register_experiment_routes(app, templates, ctx) -> None:
                 label = f"Historical proxy · {label}"
             payload["study_label"] = label
             payload["replay_id"] = batch_id
+            if saved_record:
+                payload["record"] = saved_record
             return payload
         try:
             return await asyncio.to_thread(build)

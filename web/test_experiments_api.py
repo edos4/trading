@@ -5,10 +5,13 @@ import json
 import threading
 import time
 from datetime import date
+from pathlib import Path
 from unittest.mock import patch
+from urllib.parse import parse_qs, urlsplit
 
 import httpx
 import pytest
+from fastapi import FastAPI
 from fastapi.testclient import TestClient
 
 from ai.providers.experiment_coding import MODEL, CodingProvider, CodingRates
@@ -76,6 +79,7 @@ def test_page_catalog_and_auth(app_client):
     assert f'data-us="{get_market("us").default_n_symbols}"' in page
     assert f'data-ph="{get_market("ph").default_n_symbols}"' in page
     assert 'experiments.js' in response.text
+    assert 'id="exp-chart-copy-link"' in page
     assert 0 < page.find('id="exp-chart-entry-jump"') < page.find('id="exp-chart"') < page.find('id="exp-chart-entry"')
     assert len(client.get("/api/experiments/catalog").json()["sources"]) == 449
     anonymous = TestClient(app)
@@ -90,6 +94,22 @@ def test_page_catalog_and_auth(app_client):
         assert anonymous.get(path).status_code == 401
     assert anonymous.post("/api/experiments/runs",json={}).status_code == 401
     assert anonymous.post("/api/experiments/runs/nope/cancel").status_code == 401
+
+
+def test_trade_link_survives_login(app_client):
+    _, app, _ = app_client
+    anonymous = TestClient(app)
+    link = "/experiments?batch=old-batch&folder=source&tab=trades&sample=holdout&symbol=BRK%2FB&record=202"
+    redirect = anonymous.get(link, headers={"Accept": "text/html"}, follow_redirects=False)
+    assert redirect.status_code == 303
+    login = urlsplit(redirect.headers["location"])
+    assert login.path == "/login"
+    next_url, = parse_qs(login.query)["next"]
+    assert next_url == link
+    response = anonymous.post(login.path, data={"username": "admin", "password": "test-experiment-password",
+                                                 "next": next_url}, follow_redirects=False)
+    assert response.status_code == 303
+    assert response.headers["location"] == link
 
 
 def test_status_endpoint_omits_manifest_summaries_and_request(app_client):
@@ -115,6 +135,67 @@ def test_start_validation_and_unknown_ids(app_client):
     assert client.post("/api/experiments/runs",content="{broken",headers={"content-type":"application/json"}).status_code == 400
     assert client.get("/api/experiments/runs/no-such-run").status_code == 404
     assert client.get("/api/experiments/sources/no-such-source").status_code == 404
+
+
+def test_harness_workspaces_and_backtest_snapshots_are_folder_local(tmp_path, monkeypatch):
+    from web import experiments
+
+    service = ExperimentService(ExperimentStore(tmp_path))
+    monkeypatch.setattr(experiments, "get_service", lambda: service)
+    app = FastAPI()
+    experiments.register_experiment_routes(app, None, None)
+    client = TestClient(app)
+    sources = {item["number"]: item["id"] for item in catalog()}
+    first = sources[406]
+    second = sources[167]
+    route = f"/api/experiments/sources/{first}/harness"
+    documents = route + "/documents"
+    assert client.post(route).status_code == 401
+    assert client.post(route + "/revision").status_code == 401
+    assert client.get(documents).status_code == 401
+    app.dependency_overrides[experiments.require_login] = lambda: "admin"
+    assert client.get(documents).json() == {}
+    with patch("web.experiments.settings.deepseek_harness_url", "http://127.0.0.1:3080"):
+        path = Path(client.post(route).json()["path"])
+        other = Path(client.post(f"/api/experiments/sources/{second}/harness").json()["path"])
+        assert client.post("/api/experiments/sources/missing/harness").status_code == 404
+        assert path.name == first and other.name == second
+        assert (path / "native" / "exp_406_ema_panels.py").is_file()
+        assert (path / "writeup.md").is_file()
+        published_plan = (path / "plan.md").read_text(encoding="utf-8")
+        assert client.get(documents).json() == {}
+        (path / "writeup.md").write_text("Workspace writeup", encoding="utf-8")
+        (path / "plan.md").write_text("Workspace plan", encoding="utf-8")
+        current = client.get(documents)
+        assert current.headers["cache-control"] == "no-store"
+        assert current.json()["writeup"]["content"] == "Workspace writeup"
+        assert current.json()["plan"]["content"] == "Workspace plan"
+        (path / "plan.md").write_text("Second workspace plan", encoding="utf-8")
+        assert client.get(documents).json()["plan"]["content"] == "Second workspace plan"
+        assert client.get(f"/api/experiments/sources/{first}").json()["plan"] == published_plan
+        assert client.get(f"/api/experiments/sources/{second}/harness/documents").json() == {}
+        seed = service.store.workspace(first).draft_id
+        before = (other / "notes.md").read_bytes()
+        (path / "notes.md").write_text("Updated by the harness", encoding="utf-8")
+        assert client.post(route).json()["path"] == str(path)
+        assert (path / "notes.md").read_text(encoding="utf-8") == "Updated by the harness"
+        assert (other / "notes.md").read_bytes() == before
+
+    response = client.post(route + "/revision")
+    assert response.status_code == 200
+    reference = response.json()
+    revision = service.store.revision(first, reference["revision_id"])
+    assert revision.parent_id == seed
+    assert revision.bundle.notes_md == b"Updated by the harness"
+    assert reference["bundle_hash"] == revision.bundle_hash
+    assert client.post(route + "/revision").json() == reference
+    assert service.store.workspace(first).draft_id == seed
+    (path / "notes.md").unlink()
+    (path / "notes.md").symlink_to(other / "notes.md")
+    assert client.post(route + "/revision").status_code == 400
+    (path / "plan.md").unlink()
+    (path / "plan.md").symlink_to(other / "plan.md")
+    assert client.get(documents).status_code == 400
 
 
 def test_workspace_actions_are_authenticated_and_source_scoped(app_client):
@@ -322,6 +403,7 @@ def test_folder_drilldown_pagination_export_and_frozen_chart(app_client):
     trade = client.get(root+"/records?kind=trades&limit=1").json()["rows"][0]
     saved_chart = client.get(root+f"/chart?symbol=SPY&record={trade['cursor']}")
     assert saved_chart.status_code == 200
+    assert saved_chart.json()["record"] == trade | {"record_kind": "trades"}
     assert any(level["title"] == "entry" for level in saved_chart.json()["levels"])
     entry_signal, = [s for s in lines if s["kind"] == "signals" and s["status"] == "entry-queued"
                      and s["variant"] == trade["variant"] and s["date"] == trade["signal_date"]]
@@ -499,8 +581,12 @@ def test_url_generation_auth_validation_files_and_selected_source(app_client, mo
     path = f"/api/experiments/imports/{job['id']}"
     assert client.get(path).json()["source_id"] == job["id"]
     assert client.get("/api/experiments/imports").json()["capabilities"]["ready"]
-    assert len(client.get("/api/experiments/catalog").json()["sources"]) == 450
-    assert client.get(f"/api/experiments/sources/{job['id']}").json()["rule_spec"]
+    entries = client.get("/api/experiments/catalog").json()["sources"]
+    assert len(entries) == 450
+    source = client.get(f"/api/experiments/sources/{job['id']}").json()
+    assert source["rule_spec"]
+    entry = next(entry for entry in entries if entry["id"] == job["id"])
+    assert entry["import_state"] == source["import_state"] == "completed"
     video_url = f"/api/experiments/sources/{job['id']}/video"
     assert client.get(f"/api/experiments/sources/{job['id']}").json()["video_url"] == video_url
     video = client.get(video_url)
@@ -537,6 +623,61 @@ def test_url_generation_auth_validation_files_and_selected_source(app_client, mo
     assert folder.json()["source"]["video_url"] == f"/api/experiments/sources/{job['id']}/video"
 
 
+def test_catalog_folders_are_hidden_not_deleted(app_client):
+    client, _, service = app_client
+    archived = next(s["id"] for s in catalog() if s["number"] == 48)
+    total = len(client.get("/api/experiments/catalog").json()["sources"])
+    assert client.delete(f"/api/experiments/sources/{archived}").json() == {"deleted": False, "hidden": True}
+    remaining = client.get("/api/experiments/catalog").json()["sources"]
+    assert len(remaining) == total - 1 and archived not in {s["id"] for s in remaining}
+    assert client.get(f"/api/experiments/sources/{archived}").status_code == 404
+    assert client.delete("/api/experiments/sources/no-such-source").status_code == 404
+    assert client.post(f"/api/experiments/sources/{archived}/restore").json() == {"deleted": False, "hidden": False}
+    assert len(client.get("/api/experiments/catalog").json()["sources"]) == total
+    anonymous = TestClient(app_client[1])
+    assert anonymous.delete(f"/api/experiments/sources/{archived}").status_code == 401
+
+
+def test_hidden_folder_cannot_be_started(app_client):
+    client, _, service = app_client
+    archived = next(s["id"] for s in catalog() if s["number"] == 48)
+    service.delete_source(archived)
+    response = client.post("/api/experiments/runs", json={"start_date": "2021-06-01", "end_date": "2021-11-30",
+                          "source_ids": [archived], "idempotency_key": "hidden-folder"})
+    assert response.status_code == 400
+    assert "Unknown selected experiment source" in response.json()["detail"]
+
+
+def test_generated_folder_delete_removes_its_records_and_saved_batches_survive(app_client, monkeypatch):
+    import time
+    from core.experiments.imports import SourceImportService
+    from core.test_experiment_imports import Generator, URL, preparer
+
+    client, _, service = app_client
+    imports = SourceImportService(service.store, generator=Generator(), preparer=preparer)
+    service._imports = imports
+    submit = imports.submit
+    monkeypatch.setattr(imports, "submit", lambda url:submit(url, background=False))
+    job = client.post("/api/experiments/imports",json={"url":URL}).json()
+    started = client.post("/api/experiments/runs",json={"start_date":"2021-06-01", "end_date":"2021-11-30",
+                          "source_ids":[job["id"]], "position_notional":1000, "idempotency_key":"delete-generated"})
+    batch = started.json()
+    deadline = time.monotonic() + 5
+    while batch["state"] in {"queued", "loading", "processing"} and time.monotonic() < deadline:
+        time.sleep(.01)
+        batch = client.get(f"/api/experiments/runs/{batch['id']}").json()
+    assert batch["state"] == "completed"
+    assert client.get(f"/api/experiments/sources/{job['id']}").json()["rule_spec"]
+    assert client.delete(f"/api/experiments/sources/{job['id']}").json() == {"deleted": True, "hidden": False}
+    assert client.get(f"/api/experiments/sources/{job['id']}").status_code == 404
+    assert job["id"] not in {s["id"] for s in client.get("/api/experiments/catalog").json()["sources"]}
+    assert client.get(f"/api/experiments/imports/{job['id']}").status_code == 404
+    assert not (service.store.root / "sources" / job["id"]).exists()
+    saved = client.get(f"/api/experiments/runs/{batch['id']}/folders/{job['id']}")
+    assert saved.status_code == 200
+    assert saved.json()["run"]["state"] == "completed"
+
+
 def test_generation_error_is_saved_and_retry_is_explicit(app_client, monkeypatch):
     from core.experiments.imports import SourceImportService
     from core.test_experiment_imports import Generator, URL
@@ -553,7 +694,9 @@ def test_generation_error_is_saved_and_retry_is_explicit(app_client, monkeypatch
     assert job["state"] == "blocked"
     assert "could not be downloaded" in job["error"]
     assert not imports.jobs.sources()
-    assert client.post("/api/experiments/imports",json={"url":URL}).json()["attempt"] == 1
+    new_job = client.post("/api/experiments/imports",json={"url":URL}).json()
+    assert new_job["id"] != job["id"] and new_job["attempt"] == 1
+    assert new_job["state"] == "blocked"
 
 
 def test_trade_dna_chart_preserves_confirmed_levels_and_cover_reason(app_client):

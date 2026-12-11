@@ -2,17 +2,28 @@
 
 ## Create an experiment from one URL
 
-On **Experiments**, paste a public video link into **Create an experiment from a
-video** and click **Generate experiment**. There is no `list.md` step. Supported
+On **Experiments**, paste a public video link into **Add an experiment from a
+video** and click **Add folder**. There is no `list.md` step. Supported
 sites are Facebook, YouTube, Vimeo, Instagram, TikTok and X; site access and
 extractor support still determine whether a particular link can be downloaded.
 
+The new folder appears in the same sidebar as the archived experiments right
+away, showing its generation state (queued, preparing, generating, video
+analyzer, analyzing) and an estimated percentage. Selecting it opens the usual
+detail pane: a pending folder shows its status and offers **Cancel generation**,
+and a failed folder offers **Retry generation** in place. When generation
+completes, the row becomes an ordinary experiment folder with results tabs and
+the same **Source & plan** view as every other folder.
+
 Generation saves the video, fully decodes its audio/video and records a SHA-256,
 then prepares the complete local speech transcript, caption and timestamped
-original frames. The selected vision model reads those inputs and
-writes `writeup.md` and `33ai-integration.md`, matching the archived folder
-structure. It can request one further pass of up to twelve original frames to
-resolve a settings panel between the uniform samples. This is AI interpretation
+original frames. The local `video-analyzer` checkout aligns narration to frames,
+detects chapters and summarizes them into `video-analysis.md`. The experiment
+writer requires that draft and checks it against the original caption, transcript
+and frames to produce `writeup.md` and `33ai-integration.md`. It can request one
+further pass of up to twelve original frames to resolve a settings panel between
+the uniform samples. Video Analyzer refreshes the draft with those frames before
+the writer finalizes the documents. The writeup includes the raw analyzer draft. This is AI interpretation
 of sampled frames, not a claim that every frame was watched or a human review.
 
 The writeup covers what the source does, reproduction steps, settings with
@@ -22,20 +33,34 @@ remaining gaps. Inaccessible, silent, truncated, promotional and non-trading
 sources retain their actual limitations. No missing formula, stop, target,
 timeframe or proprietary output is invented to complete a strategy.
 
-Each URL has a persistent job and its own folder under
-`EXPERIMENTS_STORE_DIR/sources/url-<hash>/`. Progress and files survive a browser
-reload. Cancel retains evidence; Retry is explicit after failure, cancellation
+Each submission starts a fresh generation job and saves its files under
+`EXPERIMENTS_STORE_DIR/sources/url-<job-id>/`, including for videos already
+archived or generated. Progress and files survive a browser reload. Cancel
+retains evidence, and Retry can continue the same job after failure, cancellation
 or interruption. A cross-process lock permits one media/analysis worker at a
-time, with up to eight queued/active jobs. Worker leases and attempt fencing
-prevent an expired or cancelled worker from publishing into a retry. A URL
-already in the archived catalog reuses its reviewed experiment and locally
-available source files. Tracking parameters do not create duplicate jobs.
+time, with up to eight queued or active jobs. Worker leases and attempt fencing
+prevent an expired or cancelled worker from publishing into a retry.
 
-Click **Open experiment**, open **Source & plan** to watch the saved video
+Open **Source & plan** to watch the saved video
 beside the writeup and integration plan, select dates/market and click
 **Start selected experiment**. Generating an experiment does not start a
 historical run. **All folders** remains available for the original batch flow.
 Saved batches retain frozen source lists and documents when new URLs are added.
+
+## Delete or hide a folder
+
+Select a folder and click **Delete** in its header. A URL-generated folder is
+deleted permanently: its catalog entry, saved video, generated documents,
+workspace, revisions and PostgreSQL writeup versions are removed, together with
+the import job that produced it. A folder that ships with the app
+(`core/experiments/sources.json`) cannot be deleted, so **Delete** hides it
+instead; it stays out of the sidebar and catalog until it is restored.
+`POST /api/experiments/sources/<id>/restore` unhides an archived folder.
+
+Saved batches keep their frozen source list and results after a delete, so old
+batch views and exports continue to work. A folder that is still generating must
+be cancelled before it can be deleted. Deletion requires the same web login as
+the rest of the page.
 
 ## Edit a writeup and compare versions
 
@@ -109,6 +134,17 @@ it, while previously saved runs retain their frozen version.
 
 ### Server setup
 
+The analyzer defaults to the sibling checkout `../video-analyzer`. Set
+`EXPERIMENTS_VIDEO_ANALYZER_DIR` to use a different trusted checkout. Install
+its base dependencies in its own `.venv` with Python 3.11–3.13. The web worker
+uses that interpreter and the analyzer's Python library directly. It reuses
+verified local evidence with the Command Code backend. Install `commandcode`
+on the web worker PATH or set `COMMAND_CODE_BIN`, then run `commandcode login`
+as the worker user. Chapter extraction and summarization use Command Code.
+The configured experiment provider still checks the draft and produces the
+final documents and rules. If it fails, the
+import stops and can be retried. Archived matches keep their existing writeups.
+
 The downloader/transcriber is isolated from the main application:
 
 ```bash
@@ -118,7 +154,10 @@ python3 -m venv .venv-experiments
 ```
 
 `EXPERIMENTS_MEDIA_PYTHON` defaults to `.venv-experiments/bin/python`.
-`EXPERIMENTS_GENERATION_PROVIDER` defaults to `deepseek`, reusing the existing
+`EXPERIMENTS_GENERATION_PROVIDER` defaults to `command_code`, using the local
+Command Code CLI in headless plan mode. Its default model is used unless
+`EXPERIMENTS_GENERATION_MODEL` selects a Command Code model. The optional
+`deepseek` provider reuses the existing
 `DEEPSEEK_API_KEY`, `DEEPSEEK_BASE_URL` and vision-capable `DEEPSEEK_MODEL` (Flash).
 [DeepSeek documents native frame/image support](https://api-docs.deepseek.com/guides/vision/)
 through its Anthropic-compatible API; Pro is rejected because it does not read
@@ -126,9 +165,11 @@ images. Selecting `anthropic` instead uses `ANTHROPIC_API_KEY` and the existing
 Claude vision model, independently of `VISION_CONFIRMATION_ENABLED`. There is
 no silent provider fallback after an error. The optional vision-model override is
 `EXPERIMENTS_GENERATION_MODEL` (blank uses the selected provider's model);
-`EXPERIMENTS_GENERATION_TIMEOUT_SECONDS` defaults to 300 seconds per analysis
-call. Model/request identity and usage are retained in each generation record.
-No key is returned to the browser or passed to the media child process. Settings
+`EXPERIMENTS_GENERATION_TIMEOUT_SECONDS` defaults to 900 seconds for each
+final writeup pass. The separate Video Analyzer draft has a one-hour limit.
+Model/request identity and usage are retained in each generation record.
+The analyzer receives no experiment provider key.
+No key is returned to the browser or passed to the download/transcription worker. Settings
 are exposed under **URL experiments**; changing storage requires a restart.
 
 The worker accepts recorded videos up to one hour and 512 MiB. Speech weights
@@ -274,6 +315,13 @@ paginated evidence. SQLite stores experiment artifacts; it does **not** replace
 PostgreSQL as the history provider. Live Paper books, the pattern registry and
 history data are not written by the experiment service.
 
+Hidden folders are recorded in the same SQLite store
+(`experiment_hidden_sources`), so hiding an archived folder does not edit the
+committed manifest. Deleting a generated folder removes its `generated_sources`
+row, its `sources/url-*` and `harness/url-*` directories, and its workspace,
+revision, validation, coding and comparison rows. Saved batches are never
+rewritten by a delete.
+
 One batch runs at a time across processes sharing this store. A dedicated
 heartbeat renews its lease; expired work is marked interrupted, retaining
 partial evidence. Cancellation is checked between symbols/adapters and inside
@@ -299,31 +347,45 @@ plan revisions. Rebuilding a changed source bundle blocks that adapter until
 its implementation, tests and pins are reviewed together; it cannot silently
 reinterpret an existing strategy.
 
-## Strategy coding connection
+## Adjust an experiment
 
-Set `OPENAI_API_KEY` in the server environment or enter it under **Settings → Experiment adjustments**. Use a project key with access to `gpt-6.2-sol`. The **Check OpenAI connection** action checks model access with that key. The existing video analysis settings control URL imports separately.
+Open a folder and choose **Adjustments**. DeepSeek Harness opens that folder's
+workspace and resumes its latest active session. Use the harness sidebar to
+open another session for the same folder or start a new one. Each folder keeps
+its own workspace and conversations across reloads.
 
-The coding provider sends one Responses API request per attempt. `EXPERIMENTS_CODING_TIMEOUT_SECONDS` controls its timeout. Standard short-context rates default to the published input, cached input, 30-minute cache write and output rates. Adjust the four rate fields in Settings if pricing changes. Each request keeps the rates used for its estimate. [GPT-6.2 Sol pricing](https://developers.openai.com/api/docs/models/gpt-6.2-sol)
+The first visit copies the selected experiment revision's strategy and notes,
+along with its pinned writeup and integration plan, into the folder's working
+directory. Later visits reuse those files. A folder with a standalone evaluator
+also gets a copy of its Python and Pine source, when available, under `native/`.
+Those files can be edited in the workspace for review. Production native runs
+continue to use the engine's registered evaluator.
 
-Record a manual USD credit snapshot after checking OpenAI billing. The app deducts subsequent recorded spend for the current credential and shows the snapshot date. A newly configured key needs its own snapshot. Other applications, credit expiration, account adjustments and requests with unknown usage can change the actual prepaid balance. The app displays **Balance unavailable** until a manual snapshot is recorded. [OpenAI billing](https://platform.openai.com/settings/organization/billing/overview)
+Update `writeup.md` and `plan.md` in Adjustments alongside strategy changes.
+**Source & plan** reads the workspace edits when opened. Use **Show published
+documents** to view the original source records and their writeup history. Saved
+batches open with the published view and offer the same workspace toggle.
+Workspace document edits live alongside the strategy while published source
+hashes and saved run manifests retain their existing provenance.
 
-### Adjust an experiment
-
-Open a folder and choose **Adjustments**. With a saved batch open, select **Open current workspace** to load the folder's draft. Describe a change and select **Generate change**. The workspace preserves the selected draft, its parent, and the request after reload. Review the conversation, diff and validation outcome. If another tab advanced the draft, use **Select candidate** to inspect the returned sibling. **Redo** uses the original request inputs. **Fix with AI** sends the diagnostic from the exact selected failed draft. For a timed-out or interrupted job, check the current job state and select **Retry** once if another request is needed. An ambiguous timeout can leave usage unknown.
-
-**Backtest draft** uses the dates, universe and execution settings in the batch form. Each result displays its saved revision and bundle hash. **Replay saved baseline** reuses the candidate run’s normalized inputs and records a separate linked baseline run. A difference is available for a matching variant with comparable data, coverage, accounting and engine versions. Saved-run summaries enter a coding request only when selected explicitly in the prompt controls.
-
-**Save revision** names the current draft and sets the comparison baseline. **Discard draft** returns to the saved baseline. **Restore revision** creates a draft from the chosen checkpoint. Older runs and their links retain their revision IDs.
+**Backtest strategy** snapshots `notes.md` and either `strategy.py` or
+`rules.json`, then validates and replays that exact revision using the dates,
+universe, and execution settings in the batch form. Open the result tabs to
+inspect the run. The backtest action uses the daily strategy contract.
+[DeepSeek Harness setup](deepseek-harness.md)
 
 ### Verify Python isolation
 
-The Python evaluator uses the Bubblewrap, `prlimit`, libseccomp and delegated cgroup v2 setup shared with the pattern editor. Configure `PATTERN_EDIT_CGROUP_ROOT` and `PATTERN_EDIT_WORKER_PYTHON` for the web process. Install the application’s NumPy and pandas dependencies in that worker environment. Verify a reviewed Python seed with **Backtest draft** on the configured host before relying on Python drafts there. The data-only rule compiler remains available when isolation is unavailable. [Pattern editor sandbox setup](pattern-editor-operations.md)
+The Python evaluator uses the Bubblewrap, `prlimit`, libseccomp and delegated cgroup v2 setup shared with the pattern editor. Configure `PATTERN_EDIT_CGROUP_ROOT` and `PATTERN_EDIT_WORKER_PYTHON` for the web process. Install the application’s NumPy and pandas dependencies in that worker environment. Verify a reviewed Python seed with **Backtest strategy** on the configured host before relying on Python drafts there. The data-only rule compiler remains available when isolation is unavailable. [Pattern editor sandbox setup](pattern-editor-operations.md)
 
-### Export a saved revision
+### Legacy revision export API
 
 Run the web process from a writable checkout on a named local branch, with `git`, `user.name` and `user.email` available to its service account. A copied deployment without Git metadata displays the capability error. A saved revision needs passing validation and a completed, uncancelled run under its exact bundle hash. Zero-trade runs qualify when the replay completed.
 
-Select **Preview commit**, inspect the diff, branch, revision, run and coverage, then confirm the message. The export writes the strategy, notes and provenance manifest under `experiment_strategies/<source-id>/`. Resolve any staged Git changes, in-progress Git operation or conflicting edits at those paths before retrying. If the app loses its response after advancing Git, reopen the preview and choose **Resume commit**. The app checks the recorded commit against the branch and completes only the scoped checkout changes. If Git reports a branch or path conflict, inspect `git status` and `git log` in the previewed checkout before retrying. A successful export displays its SHA and records it on that revision.
+The workspace, coding, comparison, and Git export APIs still serve existing
+callers and retain their saved records. The harness keeps its own conversations
+and working files. The revision export API writes the strategy, notes and
+provenance manifest under `experiment_strategies/<source-id>/`.
 
 ## Adding a source adapter
 
