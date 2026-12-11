@@ -12,6 +12,7 @@ import hashlib
 import hmac
 import secrets
 from typing import Optional
+from urllib.parse import urlencode
 
 from fastapi import HTTPException, Request, status
 from fastapi.responses import RedirectResponse
@@ -186,9 +187,12 @@ async def require_login(request: Request) -> str:
     accept = request.headers.get("accept", "")
     is_html = "text/html" in accept and "application/json" not in accept
     if is_html and request.method in ("GET", "HEAD"):
+        next_url = request.url.path
+        if request.url.query:
+            next_url += "?" + request.url.query
         raise HTTPException(
             status_code=status.HTTP_303_SEE_OTHER,
-            headers={"Location": f"/login?next={request.url.path}"},
+            headers={"Location": "/login?" + urlencode({"next": next_url})},
         )
     _unauthorized()
 

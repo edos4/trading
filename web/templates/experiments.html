@@ -1,28 +1,21 @@
 {% extends "base.html" %}
 {% block title %}Experiments — Trading Bot{% endblock %}
 {% block content %}
-<link rel="stylesheet" href="/static/experiments.css?v=31" />
+<link rel="stylesheet" href="/static/experiments.css?v=35" />
 <section class="exp-heading">
   <div><p class="exp-eyebrow">Historical research</p><h1>Experiments</h1>
     <p class="muted">One batch, a separate result for every source folder.</p></div>
   <span id="exp-catalog-count" class="exp-badge">Loading sources…</span>
 </section>
 <section class="panel exp-import-panel" aria-labelledby="exp-import-heading">
-  <h2 id="exp-import-heading">Create an experiment from a video</h2>
-  <p class="muted">Paste a video URL to save its video, study the narration and on-screen details, and generate a thorough writeup and integration plan. Complete, supported daily rules also become runnable experiments.</p>
+  <h2 id="exp-import-heading">Add an experiment from a video</h2>
+  <p class="muted">Paste a video URL. Video Analyzer studies the narration and on-screen details to draft the writeup. The experiment writer checks the draft against the source and creates an integration plan. Complete, supported daily rules also become runnable experiments. The new folder appears in the list below while it generates.</p>
   <form id="exp-import-form" class="exp-import-form">
     <label for="exp-import-url">Video URL<input id="exp-import-url" name="url" type="url" required maxlength="2048" placeholder="https://www.facebook.com/share/r/… or a YouTube video" /></label>
-    <button class="btn primary" id="exp-import-submit" type="submit">Generate experiment</button>
+    <button class="btn primary" id="exp-import-submit" type="submit">Add folder</button>
   </form>
   <p id="exp-import-capabilities" class="muted small" role="status"></p>
   <p id="exp-import-error" class="exp-error" role="alert" hidden></p>
-  <div id="exp-import-list" class="exp-import-list" aria-live="polite"></div>
-  <section id="exp-import-detail" hidden>
-    <div class="exp-status-line"><strong id="exp-import-status"></strong><button id="exp-import-open" class="btn" type="button" hidden>Open experiment</button></div>
-    <p id="exp-import-message" class="muted"></p>
-    <details id="exp-import-preview" hidden><summary>Preview video</summary><video id="exp-import-video" controls preload="none" hidden></video></details>
-    <details><summary>Saved source files</summary><div id="exp-import-files" class="exp-import-files"></div></details>
-  </section>
 </section>
 <form id="exp-form" class="panel exp-controls">
   <label>Market<select id="exp-market"><option value="us" {% if default_market == 'us' %}selected{% endif %}>US · USD</option><option value="ph" {% if default_market == 'ph' %}selected{% endif %}>Philippines · PHP</option></select></label>
@@ -64,8 +57,15 @@
   <section class="panel exp-detail" aria-label="Selected folder">
     <div id="exp-empty" class="exp-empty"><span>↗</span><h2>Open an experiment</h2><p class="muted">Select a folder to edit its strategy.</p></div>
     <div id="exp-selected" hidden>
-      <div class="exp-detail-header"><div><p id="exp-folder-id" class="exp-eyebrow"></p><h2 id="exp-title"></h2></div><div class="exp-detail-actions"><button id="exp-watch" class="btn" type="button" hidden>Watch source</button><span id="exp-implementation" class="exp-custom-label small" hidden></span><span id="exp-folder-state" class="exp-badge"></span></div></div>
+      <div class="exp-detail-header"><div><p id="exp-folder-id" class="exp-eyebrow"></p><h2 id="exp-title"></h2></div><div class="exp-detail-actions"><button id="exp-watch" class="btn" type="button" hidden>Watch source</button><span id="exp-implementation" class="exp-custom-label small" hidden></span><span id="exp-folder-state" class="exp-badge"></span><button id="exp-delete" class="btn exp-danger" type="button">Delete</button></div></div>
       <p id="exp-scope" class="muted"></p><p id="exp-blocker" class="exp-blocker" hidden></p>
+      <section id="exp-import-state" class="exp-import-state" hidden>
+        <p id="exp-import-detail-status" class="muted small" role="status"></p>
+        <div class="exp-detail-actions">
+          <button id="exp-import-cancel" class="btn" type="button">Cancel generation</button>
+          <button id="exp-import-retry" class="btn" type="button">Retry generation</button>
+        </div>
+      </section>
       <details id="exp-rules"><summary>Parameters, scope and assumptions</summary><pre id="exp-parameters"></pre><ul id="exp-assumptions"></ul><ul id="exp-limitations"></ul></details>
       <label id="exp-sample-label" hidden>Evaluation window<select id="exp-sample"><option value="training">Development window</option><option value="holdout">Reserved holdout</option></select></label>
       <div id="exp-stats" class="exp-stat-grid"></div>
@@ -112,6 +112,10 @@
               <label class="exp-doc-find">Find in this document<input id="exp-doc-find" type="search" placeholder="Phrase, setting, timestamp…" /></label>
             </div>
             <p id="exp-doc-count" class="muted small" aria-live="polite"></p>
+            <div id="exp-workspace-documents" class="exp-writeup-actions" hidden>
+              <p id="exp-workspace-documents-status" class="muted small" role="status"></p>
+              <button id="exp-workspace-documents-toggle" class="btn" type="button">Show published documents</button>
+            </div>
             <section id="exp-writeup-tools" aria-label="Writeup versions">
               <div class="exp-writeup-actions">
                 <span id="exp-writeup-status" class="muted small" role="status"></span>
@@ -148,95 +152,12 @@
         <p id="exp-provenance" class="muted small"></p>
       </section>
       <section id="exp-adjustments" role="tabpanel" aria-labelledby="exp-adjustments-tab" hidden>
-        <p id="exp-workspace-status" class="muted small" role="status"></p>
-        <p id="exp-workspace-error" class="exp-error" role="alert" hidden></p>
-        <button id="exp-adjustment-original" type="button" class="btn" hidden>Open original session</button>
-        <div id="exp-workspace-frozen" class="exp-workspace-card" hidden>
-          <strong>Saved run source</strong><p id="exp-workspace-frozen-pins" class="muted small"></p>
-          <button id="exp-workspace-open" class="btn" type="button">Open current workspace</button>
+        <div class="exp-harness-toolbar">
+          <p id="exp-harness-status" class="muted small" role="status"></p>
+          <button class="btn" id="exp-harness-reload" type="button" hidden>Reload harness</button>
+          <button class="btn" id="exp-harness-backtest" type="button" disabled>Backtest strategy</button>
         </div>
-        <div id="exp-workspace-review" class="exp-workspace-review" hidden>
-          <nav class="exp-adjustment-sidebar" aria-label="Adjustment sessions">
-            <div class="exp-session-header">
-              <h3>Sessions</h3>
-              <button id="exp-adjustment-folders" type="button" class="btn" aria-controls="exp-source-sidebar" aria-expanded="false">Folders</button>
-            </div>
-            <button id="exp-adjustment-new-session" type="button" class="btn exp-new-session"><span aria-hidden="true">＋</span> New session</button>
-            <input id="exp-session-search" type="search" aria-label="Search sessions" placeholder="Search sessions" />
-            <div id="exp-adjustment-sessions" class="exp-session-list"></div>
-            <p id="exp-session-no-match" class="small muted" hidden>No matching sessions</p>
-          </nav>
-          <div class="exp-adjustment-main">
-            <div class="exp-adjustments-chat">
-              <header class="exp-chat-header"><h3 id="exp-chat-title"></h3></header>
-              <div id="exp-chat-scroll" class="exp-chat-scroll" tabindex="0" aria-label="Conversation transcript">
-                <div id="exp-chat-empty" class="exp-chat-empty" hidden>
-                  <h3>What would you like to adjust?</h3>
-                  <p>Ask about this strategy or describe a change to test.</p>
-                </div>
-                <div id="exp-workspace-conversation" class="exp-workspace-conversation" aria-label="Revision conversation"></div>
-              </div>
-              <form id="exp-coding-form" class="exp-chat-composer">
-                <div id="exp-coding-reply" class="exp-chat-reply" hidden>
-                  <div><strong>Replying to</strong><p id="exp-coding-question"></p></div>
-                  <button id="exp-coding-clear-reply" type="button" class="btn">Clear reply</button>
-                </div>
-                <textarea id="exp-coding-prompt" rows="3" maxlength="12000" aria-label="Message the strategy assistant" placeholder="Ask about the strategy or describe a change…" disabled></textarea>
-                <div class="toolbar exp-workspace-actions">
-                  <label id="exp-coding-run-label" hidden>Include saved run summary<select id="exp-coding-run"><option value="">No run summary</option></select></label>
-                  <button id="exp-coding-fix" type="button" class="btn" hidden disabled>Fix with AI</button>
-                  <button id="exp-coding-generate" type="submit" class="btn primary" disabled>Send</button>
-                </div>
-                <p id="exp-coding-status" class="muted small" role="status"></p>
-              </form>
-            </div>
-            <details class="exp-workspace-card">
-              <summary>Request history</summary>
-              <div id="exp-coding-jobs" class="exp-workspace-conversation" aria-label="Coding requests" aria-live="polite"></div>
-            </details>
-            <p id="exp-workspace-revision" class="muted small"></p>
-            <details class="exp-workspace-card">
-              <summary>Model connection and usage</summary>
-              <p id="exp-coding-connection" class="muted small" aria-live="polite"></p>
-              <div class="toolbar exp-workspace-actions">
-                <button id="exp-coding-check" type="button" class="btn">Check OpenAI connection</button>
-                <a id="exp-coding-billing" class="btn" href="https://platform.openai.com/settings/organization/billing/overview" target="_blank" rel="noopener">Open billing</a>
-              </div>
-              <p id="exp-coding-spend" class="muted small"></p>
-              <p id="exp-coding-balance" class="muted small">Balance unavailable</p>
-              <details><summary>Record a manual credit snapshot</summary>
-                <div class="toolbar exp-workspace-actions"><label>Prepaid credits (USD)<input id="exp-coding-credit" type="number" min="0" max="100000000" step="0.01" /></label>
-                <button id="exp-coding-snapshot" type="button" class="btn">Save snapshot</button></div>
-              </details>
-            </details>
-            <p id="exp-workspace-validation" class="muted small" aria-live="polite"></p>
-            <details class="exp-workspace-card"><summary>Notes</summary><pre id="exp-workspace-notes"></pre></details>
-            <details class="exp-workspace-card"><summary>Changed files and diff</summary><div id="exp-workspace-diff"></div></details>
-            <div class="toolbar exp-workspace-actions">
-              <button id="exp-workspace-backtest" class="btn primary" type="button" disabled>Backtest draft</button>
-              <label>Revision name<input id="exp-workspace-name" maxlength="120" /></label>
-              <button id="exp-workspace-save" class="btn" type="button" disabled>Save revision</button>
-              <button id="exp-workspace-discard" class="btn" type="button" disabled>Discard draft</button>
-              <label>Saved checkpoint<select id="exp-workspace-checkpoint"></select></label>
-              <button id="exp-workspace-restore" class="btn" type="button" disabled>Restore revision</button>
-              <button id="exp-commit-preview" class="btn" type="button" disabled>Preview commit</button>
-            </div>
-            <p id="exp-commit-status" class="muted small" role="status"></p>
-            <section id="exp-commit-review" class="exp-workspace-card" hidden>
-              <p id="exp-commit-provenance" class="muted small"></p>
-              <div id="exp-commit-diff"></div>
-              <label>Commit message<textarea id="exp-commit-message" rows="3" maxlength="4000"></textarea></label>
-              <button id="exp-commit-confirm" class="btn primary" type="button" disabled>Commit saved revision</button>
-            </section>
-          </div>
-        </div>
-        <section id="exp-comparison" class="exp-workspace-card" hidden>
-          <h3>Revision backtest</h3>
-          <p id="exp-comparison-status" class="muted small" role="status"></p>
-          <div id="exp-comparison-links" class="toolbar exp-workspace-actions"></div>
-          <button id="exp-comparison-start" class="btn" type="button" disabled>Replay saved baseline</button>
-          <div id="exp-comparison-results"></div>
-        </section>
+        <div id="exp-harness-host"></div>
       </section>
     </div>
   </section>
@@ -245,12 +166,16 @@
   <div class="exp-status-line">
     <strong id="exp-chart-title">Frozen history</strong>
     <div class="exp-chart-actions">
+      <button type="button" class="btn" id="exp-chart-copy-link" hidden>Copy trade link</button>
       <button type="button" class="btn" id="exp-chart-entry-jump" aria-controls="exp-chart-entry" hidden>Trade entry conditions <span aria-hidden="true">↓</span></button>
       <button type="button" class="btn" id="exp-chart-close">Close</button>
     </div>
   </div>
+  <span id="exp-chart-link-status" class="muted small" role="status"></span>
+  <input id="exp-chart-link" type="text" aria-label="Trade link" readonly hidden>
   <p id="exp-chart-status" aria-live="polite"></p>
   <details id="exp-chart-evidence" hidden><summary>Saved signal evidence</summary><dl></dl></details>
+  <details id="exp-chart-trade-data" hidden><summary>Saved trade data</summary><pre id="exp-chart-record"></pre></details>
   <div id="exp-chart-tools"></div><div id="exp-chart" class="tv-chart-host"></div>
   <section id="exp-chart-entry" aria-labelledby="exp-chart-entry-title" tabindex="-1" hidden>
     <h3 id="exp-chart-entry-title">Trade entry conditions</h3>
@@ -263,5 +188,5 @@
 <script>window.TB_PAGE = "experiments";</script>
 <script src="/static/vendor/lightweight-charts.standalone.production.js"></script>
 <script src="/static/tv_chart.js?v=37"></script>
-<script src="/static/experiments.js?v=33"></script>
+<script src="/static/experiments.js?v=41"></script>
 {% endblock %}

@@ -7,11 +7,7 @@
     epoch: 0, tableEpoch: 0, pollBusy: false, rows: [], loadedMore: false, submitting: false,
     recordsKey: null, recordsFinal: false,
     pendingSubmission: null, folderSignature: null, doc: "writeup",
-    workspace: null, workspaceEpoch: 0, workspaceBusy: false, workspaceError: null,
-    coding: {jobs: [], account: null, busy: false, check: null}, codingPrompts: new Map(), codingReplies: new Map(), adjustmentSessions: new Map(),
-    comparison: {busy: false, data: null, error: null, pendingKey: null},
-    gitCapability: null, commit: {busy: false, preview: null, error: null},
-    imports: [], importSelected: null, importDetail: null, importEpoch: 0, importBusy: false, importing: false};
+    harness: null, importReady: false, importing: false};
   const label = value => String(value || "").replaceAll("-", " ");
   const clock = () => typeof window.__experimentClock === "function" ? window.__experimentClock() : new Date();
   function zoneParts(timeZone) {
@@ -76,10 +72,28 @@
   }
   const paintedDocs = new Map();
   let writeup = {};
+  let workspaceDocs = {};
   const sourcePath = id => "/api/experiments/sources/" + encodeURIComponent(id);
+  const importPath = id => "/api/experiments/imports/" + encodeURIComponent(id);
+  const importTerminal = value => ["completed", "blocked", "failed", "interrupted", "cancelled"].includes(value);
+  const unpublishedImport = source => Boolean(source?.import_state && source.import_state !== "completed");
+  // Generation providers report milestones without progress within a stage.
+  const importStagePercent = new Map([
+    ["queued", 0], ["preparing", 5], ["downloading", 10], ["verifying", 15],
+    ["sampling-frames", 20], ["transcribing", 30], ["evidence-ready", 40],
+    ["video-analyzer", 40], ["analyzing", 80], ["additional-frames", 80],
+  ]);
+  function importStatus(source) {
+    const stage = source.import_state === source.import_stage ? label(source.import_state)
+      : `${label(source.import_state)} · ${label(source.import_stage)}`;
+    if (source.import_state === "completed") return `${stage} · 100%`;
+    const estimate = importStagePercent.get(source.import_stage);
+    return !importTerminal(source.import_state) && estimate !== undefined ? `${stage} · ${estimate}% estimated` : stage;
+  }
   const writeupPath = () => sourcePath(state.selected) + "/writeup";
-  const visibleWriteup = source => writeup.view?.content ?? writeup.current?.content ?? source.writeup;
-  const visibleWriteupHash = source => writeup.view?.sha256 ?? writeup.current?.sha256 ?? source.writeup_sha256;
+  const workspaceDoc = name => workspaceDocs.show ? workspaceDocs.documents?.[name] : null;
+  const visibleWriteup = source => workspaceDoc("writeup")?.content ?? writeup.view?.content ?? writeup.current?.content ?? source.writeup;
+  const visiblePlan = source => workspaceDoc("plan")?.content ?? source.plan;
   const videoPositions = new Map();
   const number = (value, digits = 2) => value == null || !Number.isFinite(Number(value)) ? "—" :
     Number(value).toLocaleString(undefined, {maximumFractionDigits: digits});
@@ -219,9 +233,12 @@
     visible.forEach(source => {
       const button = node("button", null, "exp-folder"); button.type = "button";
       button.setAttribute("aria-pressed", String(source.id === state.selected));
-      button.append(node("strong", source.title), badge(runFor(source.id)?.state || availability(source)),
+      const status = source.import_state && !importTerminal(source.import_state) ? source.import_state
+        : runFor(source.id)?.state || availability(source);
+      button.append(node("strong", source.title), badge(status),
         node("small", source.id));
       if (source.native) button.append(node("small", source.native.label, "exp-custom-label"));
+      if (source.import_state) button.append(node("small", importStatus(source), "exp-import-status-line"));
       const pnl = pnlText(source.id);
       if (pnl) button.append(node("small", pnl, "exp-pnl"));
       const tested = state.batch ? runFor(source.id)?.summary?.tested_label : source.native?.scope || source.tested_label;
@@ -313,6 +330,17 @@
       "Custom code is unavailable for the selected market" : "Source universe is unsupported in this market.";
     const blocker = run?.error || source.blocker || (availability(source) === "blocked" ? marketBlocker : "");
     $("exp-blocker").textContent = blocker; $("exp-blocker").hidden = !blocker;
+    const pendingImport = Boolean(source.import_state) && !importTerminal(source.import_state);
+    $("exp-import-state").hidden = !source.import_state;
+    $("exp-import-detail-status").textContent = source.import_state ? importStatus(source) : "";
+    $("exp-import-cancel").hidden = !pendingImport;
+    $("exp-import-retry").hidden = !source.import_state ||
+      !["failed", "blocked", "interrupted", "cancelled"].includes(source.import_state);
+    $("exp-import-cancel").disabled = false;
+    $("exp-import-retry").disabled = false;
+    $("exp-delete").hidden = !state.selected || pendingImport;
+    document.querySelectorAll("[data-exp-tab]").forEach(tab => { tab.hidden = pendingImport; });
+    $("exp-rules").hidden = pendingImport; $("exp-stats").hidden = pendingImport;
     const nativeParameters = source.native && {timeframes: source.native.requirements, code_version: source.native.version,
       example_instrument: source.native.example_instrument};
     $("exp-parameters").textContent = JSON.stringify(nativeParameters || source.parameters || {}, null, 2);
@@ -339,7 +367,7 @@
     }));
     chartSymbol.value = symbols.includes(previous) ? previous : (symbols[0] || "");
     renderPerformance(selectedSummary());
-    if (state.tab === "adjustments") renderWorkspace();
+    if (state.tab === "adjustments") renderHarness();
   }
   function formatClock(seconds) {
     const whole = Math.max(0, Math.round(Number(seconds) || 0));
@@ -414,9 +442,13 @@
     return true;
   }
   function renderProvenance(source) {
+    $("exp-provenance").hidden = unpublishedImport(source);
+    if (unpublishedImport(source)) return;
     const implementation = source.native ? `Code ${source.native.code_sha256} · Video ${source.native.video_sha256}` :
       `Adapter ${source.adapter_version || "blocked"}`;
-    $("exp-provenance").textContent = `Writeup ${visibleWriteupHash(source)} · Plan ${source.plan_sha256} · ${implementation}`;
+    const writeupHash = workspaceDoc("writeup")?.sha256 ?? writeup.view?.sha256 ?? writeup.current?.sha256 ?? source.writeup_sha256;
+    const planHash = workspaceDoc("plan")?.sha256 ?? source.plan_sha256;
+    $("exp-provenance").textContent = `Writeup ${writeupHash} · Plan ${planHash} · ${implementation}`;
   }
   function writeupLabel(version) {
     const saved = version.saved_at ? new Date(version.saved_at).toLocaleString() : "Original source";
@@ -426,7 +458,7 @@
     const current = writeup.current || state.detail?.source.writeup_version;
     const view = writeup.view || current;
     const older = view && current && view.version !== current.version;
-    $("exp-writeup-tools").hidden = state.doc !== "writeup";
+    $("exp-writeup-tools").hidden = state.doc !== "writeup" || unpublishedImport(state.detail?.source) || Boolean(workspaceDoc("writeup"));
     $("exp-writeup-status").textContent = view ? `${writeupLabel(view)}${older ? " · Read-only" : " · Current"}` : "";
     $("exp-writeup-edit").hidden = Boolean(writeup.mode || older);
     $("exp-writeup-edit").disabled = !writeup.current || Boolean(writeup.busy);
@@ -436,6 +468,7 @@
     $("exp-writeup-history-toggle").setAttribute("aria-expanded", String(Boolean(writeup.historyOpen)));
     $("exp-writeup-history").hidden = !writeup.historyOpen || Boolean(writeup.mode);
     $("exp-writeup-form").hidden = !writeup.mode;
+    $("exp-workspace-documents-toggle").disabled = Boolean(writeup.mode);
     $("exp-writeup-markdown-label").hidden = writeup.mode !== "edit";
     $("exp-writeup-save").textContent = writeup.mode === "restore" ? "Restore as new version" : "Save";
     $("exp-writeup-save").disabled = Boolean(writeup.busy);
@@ -472,7 +505,7 @@
   }
   async function writeupRequest(action) {
     const active = writeup;
-    if (!state.detail || active.busy) return;
+    if (!state.detail || unpublishedImport(state.detail.source) || active.busy) return;
     active.busy = true;
     active.error = null;
     renderWriteupActions();
@@ -495,7 +528,26 @@
     renderWriteupHistory();
   }
   function ensureWriteup() {
-    if (!writeup.current && state.detail) return writeupRequest(loadWriteup);
+    if (!workspaceDoc("writeup") && !writeup.current && state.detail) return writeupRequest(loadWriteup);
+  }
+  async function loadSourceDocuments() {
+    if (!state.detail || unpublishedImport(state.detail.source)) return;
+    const view = workspaceDocs;
+    const request = ++view.request;
+    try {
+      const documents = await api(sourcePath(state.selected) + "/harness/documents");
+      if (view !== workspaceDocs || request !== view.request) return;
+      view.documents = documents;
+      view.error = null;
+      if (view.show == null && Object.keys(documents).length) view.show = !state.batch;
+    } catch (error) {
+      if (view !== workspaceDocs || request !== view.request) return;
+      view.error = error.message || String(error);
+    }
+    if (state.tab !== "source") return;
+    renderDocuments(state.detail.source);
+    renderProvenance(state.detail.source);
+    if (state.doc === "writeup") return ensureWriteup();
   }
   function readWriteupVersion(version) {
     return writeupRequest(async (active, path) => {
@@ -570,7 +622,7 @@
     const query = ($("exp-doc-find").value || "").trim();
     const el = $("exp-doc-count");
     if (!query || !state.detail) { el.textContent = ""; return; }
-    const text = state.doc === "plan" ? state.detail.source.plan : visibleWriteup(state.detail.source);
+    const text = state.doc === "plan" ? visiblePlan(state.detail.source) : visibleWriteup(state.detail.source);
     const count = matchCount(text, query);
     el.textContent = count === 0 ? "No matches in this document." :
       count >= 1000 ? "1,000+ matches. Use a longer phrase to jump more precisely." :
@@ -589,504 +641,93 @@
     $("exp-doc-writeup").setAttribute("aria-selected", String(showingWriteup));
     $("exp-doc-plan").classList.toggle("active", !showingWriteup);
     $("exp-doc-plan").setAttribute("aria-selected", String(!showingWriteup));
-    $("exp-writeup").hidden = !showingWriteup || writeup.mode === "edit";
+    $("exp-writeup").hidden = !showingWriteup || (!workspaceDoc("writeup") && writeup.mode === "edit");
     $("exp-plan").hidden = showingWriteup;
+    const available = Boolean(Object.keys(workspaceDocs.documents || {}).length);
+    $("exp-workspace-documents").hidden = !available && !workspaceDocs.error;
+    const toggle = $("exp-workspace-documents-toggle");
+    toggle.hidden = !available;
+    toggle.textContent = workspaceDocs.show ? "Show published documents" : "Show workspace documents";
+    $("exp-workspace-documents-status").textContent = workspaceDocs.error ||
+      (workspaceDoc(state.doc) ? "Workspace draft · edit in Adjustments" : "Published source");
     renderDocStatus();
     renderWriteupActions();
   }
   function renderDocuments(source) {
-    const writeChanged = paintDoc($("exp-writeup"), visibleWriteup(source) || "");
-    const planChanged = paintDoc($("exp-plan"), source.plan || "");
+    const waiting = unpublishedImport(source);
+    const unavailable = waiting && importTerminal(source.import_state);
+    const writeChanged = paintDoc($("exp-writeup"), waiting
+      ? (unavailable ? "No writeup was generated." : "The writeup will appear here when generation finishes.")
+      : visibleWriteup(source) || "");
+    const planChanged = paintDoc($("exp-plan"), waiting
+      ? (unavailable ? "No integration plan was generated." : "The integration plan will appear here when generation finishes.")
+      : visiblePlan(source) || "");
     showDoc(state.doc);
     if ((state.doc === "plan" && planChanged) || (state.doc !== "plan" && writeChanged)) revealDocMatch();
   }
-  function workspacePath() {
-    return `/api/experiments/sources/${encodeURIComponent(state.selected)}/workspace`;
+  function renderHarness() {
+    const harness = state.harness;
+    $("exp-harness-status").textContent = harness?.message || (!harness ? "Choose an experiment." : "");
+    $("exp-harness-reload").hidden = !harness?.retry;
+    $("exp-harness-backtest").disabled = !harness?.ready || harness.backtesting ||
+      state.submitting || Boolean(state.batch && !terminal(state.batch.state));
   }
-  const adjustmentSession = () => state.adjustmentSessions.get(state.selected) || "";
-  const conversationKey = () => `${state.selected}/${adjustmentSession()}`;
-  function sessionEndpoint(path) {
-    const session = adjustmentSession();
-    return session ? `${path}?session_id=${encodeURIComponent(session)}` : path;
-  }
-  function writeSessionUrl(url) {
-    const session = adjustmentSession();
-    if (session) url.searchParams.set("session", session);
-    else url.searchParams.delete("session");
-  }
-  function renderSessions(workspace) {
-    const list = $("exp-adjustment-sessions");
-    const sessions = workspace.sessions || [];
-    const rows = sessions.map((session, index) => {
-      const title = (session.title || "").replace(/\s+/g, " ").trim();
-      return {id: session.id, title: title ? Array.from(title).slice(0, 72).join("") : `Session ${index + 2}`};
-    }).reverse();
-    rows.push({id: "", title: "Original session"});
-    const signature = JSON.stringify(rows);
-    if (list.dataset.sessions !== signature) {
-      list.dataset.sessions = signature;
-      list.replaceChildren(...rows.map(({id, title}) => {
-        const button = node("button", title, "exp-session-button");
-        button.type = "button";
-        button.title = title;
-        button.dataset.session = id;
-        button.addEventListener("click", () => switchSession(id));
-        return button;
-      }));
+  function loadHarness(reload = false) {
+    const source = state.sources.some(item => item.id === state.selected) ? state.selected : null;
+    if (!reload && state.harness?.source === source) return;
+    clearTimeout(state.harness?.timer);
+    state.harness = null;
+    $("exp-harness-host").replaceChildren();
+    if (source) {
+      const frame = node("iframe", null, "exp-harness-frame");
+      frame.title = "DeepSeek Harness for " + source;
+      frame.hidden = true;
+      frame.src = "/deepseek/#experiment=" + encodeURIComponent(source);
+      const harness = {source, frame, message: "Loading DeepSeek Harness…", ready: false, retry: false};
+      state.harness = harness;
+      harness.timer = setTimeout(() => {
+        if (state.harness !== harness || harness.ready) return;
+        harness.message = "DeepSeek Harness did not connect. Check the harness service and reload.";
+        harness.retry = true;
+        renderHarness();
+      }, 15000);
+      $("exp-harness-host").append(frame);
     }
-    const activeSession = adjustmentSession();
-    $("exp-chat-title").textContent = rows.find(row => row.id === activeSession)?.title || "Adjustments";
-    for (const button of list.children) {
-      button.setAttribute("aria-current", button.dataset.session === activeSession ? "true" : "false");
-      button.disabled = state.workspaceBusy;
-    }
-    $("exp-adjustment-new-session").disabled = state.workspaceBusy;
-    filterSessions();
+    renderHarness();
   }
-  function filterSessions() {
-    const query = $("exp-session-search").value.trim().toLowerCase();
-    const buttons = Array.from($("exp-adjustment-sessions").children);
-    for (const button of buttons) button.hidden = !button.textContent.toLowerCase().includes(query);
-    $("exp-session-no-match").hidden = buttons.some(button => !button.hidden);
-  }
-  function showAdjustmentFolders(open) {
-    $("exp-layout").dataset.folderRail = open ? "open" : "closed";
-    $("exp-adjustment-folders").setAttribute("aria-expanded", String(open));
-  }
-  async function switchSession(session, create = false) {
-    if (state.workspaceBusy || (create && !state.workspace) ||
-        (!create && state.workspace && session === adjustmentSession())) return;
-    if (create) {
-      const epoch = state.workspaceEpoch;
-      state.workspaceBusy = true;
-      state.workspaceError = null;
-      renderWorkspace();
-      try {
-        const result = await api(sessionEndpoint(workspacePath() + "/sessions"), {method:"POST"});
-        if (state.workspaceEpoch !== epoch) return;
-        session = result.session_id;
-      } catch (error) {
-        if (state.workspaceEpoch === epoch) state.workspaceError = error.message || String(error);
-        return;
-      } finally {
-        if (state.workspaceEpoch === epoch) { state.workspaceBusy = false; renderWorkspace(); }
-      }
-    }
-    if (create) $("exp-session-search").value = "";
-    state.adjustmentSessions.set(state.selected, session);
-    const url = new URL(window.location.href);
-    writeSessionUrl(url);
-    window.history.replaceState(null, "", url);
-    resetWorkspaceView();
-    renderWorkspace();
-    return workspaceRequest();
-  }
-  function canEditWorkspace() {
-    return Boolean(state.workspace?.source_id === state.selected && !state.workspaceBusy);
-  }
-  function renderWorkspace() {
-    const valid = state.sources.some(source => source.id === state.selected);
-    const saved = state.batch && state.detail?.source;
-    const workspace = state.workspace;
-    $("exp-workspace-frozen").hidden = !saved;
-    if (saved) {
-      const revision = saved.revision ? `Revision ${saved.revision.revision_id} · Bundle ${saved.revision.bundle_hash}` : "Source adapter";
-      $("exp-workspace-frozen-pins").textContent = `${revision} · Writeup ${saved.writeup_sha256 || "—"} · Plan ${saved.plan_sha256 || "—"}`;
-    }
-    $("exp-workspace-open").hidden = !saved || Boolean(workspace);
-    $("exp-workspace-open").disabled = state.workspaceBusy;
-    $("exp-workspace-review").hidden = !workspace;
-    $("exp-adjustment-original").hidden = !adjustmentSession() || Boolean(workspace) ||
-      state.workspaceBusy || !state.workspaceError;
-    $("exp-workspace-status").textContent = !valid ? "Select a folder to edit its strategy." :
-      state.workspaceBusy ? "Loading workspace…" : saved && !workspace ?
-      "Open the workspace to edit this folder's strategy." : "";
-    $("exp-workspace-error").hidden = !state.workspaceError;
-    $("exp-workspace-error").textContent = state.workspaceError || "";
-    const editable = canEditWorkspace();
-    $("exp-workspace-name").disabled = !editable;
-    $("exp-workspace-save").disabled = !editable;
-    $("exp-workspace-discard").disabled = !editable || workspace.draft_id === workspace.baseline_id;
-    $("exp-workspace-checkpoint").disabled = !editable;
-    $("exp-workspace-restore").disabled = !editable || !workspace.checkpoints.length;
-    $("exp-workspace-backtest").disabled = !editable || state.submitting || Boolean(state.batch && !terminal(state.batch.state))
-      || workspace.draft.format === "notes-only" || ["invalid", "ineligible"].includes(workspace.draft.validation?.status);
-    renderComparison();
-    renderCommit();
-    if (!workspace) return;
-    renderSessions(workspace);
-    const draft = workspace.draft;
-    const checkpoint = workspace.checkpoints.find(item => item.revision_id === workspace.baseline_id);
-    $("exp-workspace-revision").textContent = `${workspace.source_id} · Draft ${draft.revision_id} · Parent ${draft.parent_id || "Source seed"} · Saved baseline ${checkpoint?.name || "—"}`;
-    const input = $("exp-workspace-name");
-    if (input.dataset.revision !== draft.revision_id) {
-      input.dataset.revision = draft.revision_id;
-      input.value = workspace.checkpoints.find(item => item.revision_id === draft.revision_id)?.name || "";
-    }
-    const select = $("exp-workspace-checkpoint"), selected = select.value;
-    select.replaceChildren(...workspace.checkpoints.map(item => {
-      const option = node("option", item.name); option.value = item.revision_id; return option;
-    }));
-    select.value = workspace.checkpoints.some(item => item.revision_id === selected) ? selected : workspace.baseline_id;
-    $("exp-workspace-notes").textContent = draft.files["notes.md"];
-    renderConversation(draft);
-    const changes = Object.entries(draft.diff).map(([file, patch]) => {
-      const block = node("div"); block.append(node("strong", file), node("pre", patch || "Empty file")); return block;
-    });
-    $("exp-workspace-diff").replaceChildren(...(changes.length ? changes : [node("p", "No changes from the parent.", "muted")]));
-    renderCoding();
-  }
-  function renderConversation(draft) {
-    const conversation = $("exp-workspace-conversation");
-    const signature = `${conversationKey()}/${draft.revision_id}/${draft.messages.at(-1)?.message_id || ""}`;
-    if (conversation.dataset.revision === signature) return;
-    const scroll = $("exp-chat-scroll");
-    const key = conversationKey();
-    const follow = conversation.dataset.session !== key || scroll.scrollHeight - scroll.scrollTop - scroll.clientHeight < 80;
-    conversation.dataset.session = key;
-    conversation.dataset.revision = signature;
-    $("exp-chat-empty").hidden = draft.messages.length > 0;
-    const latest = draft.messages.findLast(item => item.role === "assistant");
-    const questionPrefix = "Open question — ";
-    conversation.replaceChildren(...draft.messages.map(item => {
-      const user = item.role === "user";
-      const block = node("article", null, user ? "exp-chat-message exp-chat-user" : "exp-chat-message");
-      block.append(node("strong", user ? "You" : "Assistant"));
-      for (const paragraph of (user ? [item.content] : item.content.split("\n\n"))) {
-        if (!paragraph.startsWith(questionPrefix) || user) {
-          block.append(node("p", paragraph));
-          continue;
-        }
-        const question = paragraph.slice(questionPrefix.length);
-        const card = node("div", null, "exp-chat-question");
-        card.append(node("strong", item === latest ? "Open question" : "Question"), node("p", question));
-        if (item === latest) {
-          const button = node("button", "Reply", "btn");
-          button.type = "button";
-          button.addEventListener("click", () => {
-            state.codingReplies.set(conversationKey(), {revision: draft.revision_id, question});
-            renderCoding();
-            $("exp-coding-prompt").focus();
-          });
-          card.append(button);
-        }
-        block.append(card);
-      }
-      return block;
-    }));
-    if (follow) window.requestAnimationFrame(() => {
-      if (conversation.dataset.revision === signature) scroll.scrollTop = scroll.scrollHeight;
-    });
-  }
-  function renderReply() {
-    const reply = state.codingReplies.get(conversationKey());
-    $("exp-coding-reply").hidden = !reply;
-    $("exp-coding-question").textContent = reply?.question || "";
-    $("exp-coding-prompt").placeholder = reply ? "Write your answer…" : "Ask about the strategy or describe a change…";
-    return reply;
-  }
-  function renderCommit() {
-    const commit = state.commit, workspace = state.workspace, capability = state.gitCapability;
-    const preview = commit.preview?.revision_id === workspace?.baseline_id ? commit.preview : null;
-    const sha = preview?.sha || workspace?.commit_sha;
-    const ready = canEditWorkspace() && capability?.available && workspace?.commit_available && !commit.busy && !sha;
-    $("exp-commit-preview").disabled = !ready;
-    $("exp-commit-review").hidden = !preview || Boolean(sha);
-    $("exp-commit-confirm").disabled = !ready || !preview;
-    $("exp-commit-confirm").textContent = preview?.state === "recovery" ? "Resume commit" : "Commit saved revision";
-    $("exp-commit-status").textContent = commit.error || (sha ? `Committed ${sha}` : commit.busy ? "Checking the Git export…" :
-      !capability?.available ? capability?.message || "" : !workspace?.commit_available ? "Save a validated revision with a completed backtest to enable commit." : "");
-    if (!preview || sha) return;
-    const coverage = Object.entries(preview.backtest.coverage || {}).map(([key, value]) => `${label(key.replaceAll("_", "-"))} ${value}`).join(" · ");
-    $("exp-commit-provenance").textContent = `Branch ${preview.branch} · Revision ${preview.revision_id} · Run ${preview.backtest.batch_id} · Closed trades ${preview.backtest.closed_trades}${coverage ? ` · ${coverage}` : ""}`;
-    $("exp-commit-diff").replaceChildren(...Object.entries(preview.diff).map(([file, patch]) => {
-      const block = node("div"); block.append(node("strong", file), node("pre", patch)); return block;
-    }));
-    const message = $("exp-commit-message");
-    if (message.dataset.token !== preview.preview_token) {
-      message.dataset.token = preview.preview_token;
-      message.value = preview.message;
-    }
-    message.disabled = preview.state === "recovery" || !ready;
-  }
-  async function loadGitCapability() {
-    if (state.gitCapability) return;
-    try { state.gitCapability = await api("/api/experiments/commit-capability"); }
-    catch (error) { state.gitCapability = {available:false, message:error.message || String(error)}; }
-    renderCommit();
-  }
-  async function commitAction(confirm = false) {
-    if ($(confirm ? "exp-commit-confirm" : "exp-commit-preview").disabled) return;
-    const commit = state.commit, revision = state.workspace.baseline_id;
-    const root = `${workspacePath()}/revisions/${encodeURIComponent(revision)}`;
-    commit.busy = true; commit.error = null; renderCommit();
+  window.addEventListener("message", event => {
+    const harness = state.harness;
+    const data = event.data;
+    if (!harness || event.origin !== window.location.origin || event.source !== harness.frame.contentWindow ||
+        data?.type !== "experiment-harness" || data.source !== harness.source) return;
+    if (data.status !== "ready" && data.status !== "error") return;
+    clearTimeout(harness.timer);
+    harness.ready = data.status === "ready";
+    harness.retry = !harness.ready;
+    harness.message = harness.ready ? "" : data.error || "Could not open the experiment workspace.";
+    harness.frame.hidden = !harness.ready;
+    renderHarness();
+  });
+  async function backtestHarness() {
+    if ($("exp-harness-backtest").disabled) return;
+    const harness = state.harness;
+    harness.backtesting = true;
+    harness.message = "";
+    renderHarness();
     try {
-      if (confirm) {
-        const preview = commit.preview;
-        const body = {preview_token:preview.preview_token, run_id:preview.backtest.batch_id, message:$("exp-commit-message").value};
-        const result = await api(sessionEndpoint(root + "/commit"), {method:"POST",body:JSON.stringify(body)});
-        if (state.commit === commit) commit.preview = {...preview, ...result};
-      } else {
-        const preview = await api(sessionEndpoint(root + "/commit-preview"));
-        if (state.commit === commit) commit.preview = preview;
-      }
+      const revision = await api(sourcePath(harness.source) + "/harness/revision", {method: "POST"});
+      if (state.harness === harness && state.selected === harness.source) await startExperiment(revision);
     } catch (error) {
-      if (state.commit === commit) commit.error = error.message || String(error);
+      if (state.harness === harness) harness.message = error.message || String(error);
     } finally {
-      if (state.commit === commit) { commit.busy = false; renderCommit(); }
+      harness.backtesting = false;
+      if (state.harness === harness) renderHarness();
     }
-  }
-  function comparisonTarget() {
-    return state.detail?.source.revision && state.batch ? state.batch.id : state.workspace?.latest_run?.batch_id;
-  }
-  const compareMetrics = [
-    ["net_pnl", "Net P&L"], ["max_drawdown_cash", "Cash drawdown"], ["trade_count", "Closed trades"],
-    ["win_rate", "Win rate"], ["profit_factor", "Profit factor"], ["fees", "Fees"], ["open_count", "Open positions"],
-    ["max_drawdown_pct", "Drawdown (%)"], ["gross_exposure", "Gross exposure"], ["net_exposure", "Net exposure"],
-    ["peak_committed_basis", "Peak committed capital"],
-  ];
-  function compareNumber(value, key, currency) {
-    if (value == null) return "—";
-    if (["trade_count", "open_count"].includes(key)) return number(value, 0);
-    if (key === "win_rate" || key === "max_drawdown_pct") return number(value * (key === "win_rate" ? 100 : 1), 2) + "%";
-    return number(value, 2) + (key !== "profit_factor" && currency ? " " + currency : "");
-  }
-  function renderComparison() {
-    const compare = state.comparison, data = compare.data, target = comparisonTarget();
-    $("exp-comparison").hidden = !target;
-    $("exp-comparison-start").disabled = !data?.can_start || compare.busy;
-    $("exp-comparison-start").textContent = data?.selected_baseline_name ? `Replay ${data.selected_baseline_name}` : "Replay saved baseline";
-    const earlier = state.workspace && data?.candidate.revision_id !== state.workspace.draft_id;
-    const include = $("exp-coding-run"), previous = include.value;
-    const choices = data && !earlier && data.candidate.state === "completed" ? data.samples.flatMap(sample =>
-      sample.variants.filter(item => item.candidate).map(item => {
-        const option = node("option", `${label(sample.name)} · ${item.name}`);
-        option.value = JSON.stringify({batch_id:data.candidate.run_id, variant:item.name, sample:sample.name});
-        return option;
-      })) : [];
-    include.replaceChildren(node("option", "No run summary"), ...choices);
-    include.children[0].value = "";
-    include.value = choices.some(item => item.value === previous) ? previous : "";
-    $("exp-coding-run-label").hidden = !choices.length;
-    $("exp-comparison-status").textContent = [compare.error || (compare.busy ? "Loading revision results…" : data?.message),
-      data && earlier ? "These results belong to an earlier revision." : "", data?.candidate.error, data?.baseline?.error].filter(Boolean).join(" ");
-    if (!data) { $("exp-comparison-links").replaceChildren(); $("exp-comparison-results").replaceChildren(); return; }
-    const links = [["Candidate", data.candidate], ["Baseline", data.baseline]].flatMap(([name, run]) => {
-      if (!run) return [];
-      const link = node("a", `Open ${name.toLowerCase()} results`, "btn");
-      link.href = `/experiments?batch=${encodeURIComponent(run.run_id)}&folder=${encodeURIComponent(data.source_id)}`;
-      return [link, node("small", `${name} ${run.revision_id} · Run ${run.run_id}`, "muted")];
-    });
-    $("exp-comparison-links").replaceChildren(...links);
-    const pages = data.samples.map(sample => {
-      const section = node("section", null, "exp-metric-group");
-      const coverage = values => Object.entries(values).map(([key, value]) => `${label(key.replaceAll("_", "-"))} ${value}`).join(" · ");
-      section.append(node("h4", sample.name === "holdout" ? "Reserved holdout" : "Development window"));
-      if (sample.partial) section.append(node("p", "Partial symbol coverage", "muted small"));
-      if (Object.keys(sample.candidate_coverage).length) section.append(node("p", `Candidate · ${coverage(sample.candidate_coverage)}`, "muted small"));
-      if (Object.keys(sample.baseline_coverage).length) section.append(node("p", `Baseline · ${coverage(sample.baseline_coverage)}`, "muted small"));
-      for (const variant of sample.variants) {
-        const table = node("table"), heading = node("tr"), thead = node("thead"), body = node("tbody");
-        for (const column of ["Metric", "Baseline", "Candidate", "Difference"]) heading.append(node("th", column));
-        thead.append(heading);
-        const basis = node("tr");
-        basis.append(node("th", "Accounting basis"), node("td", variant.baseline?.account_model || "—"),
-          node("td", variant.candidate?.account_model || "—"), node("td", "—"));
-        body.append(basis);
-        for (const [key, title] of compareMetrics) {
-          if (variant.baseline?.[key] == null && variant.candidate?.[key] == null) continue;
-          const row = node("tr"); row.append(node("th", title));
-          for (const side of ["baseline", "candidate", "delta"]) row.append(node("td", compareNumber(variant[side]?.[key], key, sample.currency)));
-          body.append(row);
-        }
-        table.append(thead, body);
-        const wrap = node("div", null, "table-wrap"); wrap.append(table);
-        section.append(node("h5", variant.name));
-        if (variant.reason) section.append(node("p", variant.reason, "muted small"));
-        section.append(wrap);
-      }
-      return section;
-    });
-    for (const [label_, run] of [["Candidate", data.candidate], ["Baseline", data.baseline]]) {
-      if (!run || !(run.label || run.assumptions.length || run.limitations.length)) continue;
-      const scope = node("details"), collection = node("ul");
-      for (const line of [run.label, ...run.assumptions, ...run.limitations].filter(Boolean)) collection.append(node("li", line));
-      scope.append(node("summary", `${label_} execution assumptions`), collection); pages.push(scope);
-    }
-    $("exp-comparison-results").replaceChildren(...pages);
-  }
-  async function refreshComparison(start = false) {
-    const target = comparisonTarget(), compare = state.comparison;
-    if (!target || compare.busy || state.tab !== "adjustments") { renderComparison(); return; }
-    const path = `/api/experiments/runs/${encodeURIComponent(target)}/folders/${encodeURIComponent(state.selected)}/comparison`;
-    compare.busy = true; compare.error = null; renderComparison();
-    try {
-      let options;
-      if (start) {
-        const baseline = compare.data.selected_baseline_id, signature = `${target}:${baseline}`;
-        if (compare.pendingKey?.signature !== signature) compare.pendingKey = {signature, key:crypto.randomUUID()};
-        options = {method:"POST", body:JSON.stringify({baseline_id:baseline, idempotency_key:compare.pendingKey.key})};
-      }
-      const data = await api(sessionEndpoint(path), options);
-      if (state.comparison === compare && target === comparisonTarget()) {
-        compare.data = data;
-        if (start) compare.pendingKey = null;
-      }
-    } catch (error) {
-      if (state.comparison === compare) compare.error = error.message || String(error);
-    } finally {
-      if (state.comparison === compare) { compare.busy = false; renderComparison(); }
-    }
-  }
-  const jobActive = job => ["queued", "running"].includes(job.state);
-  function spend(value) {
-    return value == null ? "Usage unknown" : `~$${Number(value).toFixed(value > 0 && value < .01 ? 4 : 2)}`;
-  }
-  function renderCoding() {
-    const coding = state.coding, account = coding.account, validation = state.workspace?.draft.validation;
-    const editable = canEditWorkspace() && !coding.busy;
-    const permitted = account?.state === "configured";
-    const active = coding.jobs.some(jobActive);
-    const reply = renderReply();
-    const staleReply = reply && reply.revision !== state.workspace?.draft_id;
-    $("exp-coding-prompt").disabled = !canEditWorkspace();
-    $("exp-coding-generate").disabled = !editable || !permitted || active || Boolean(staleReply);
-    $("exp-coding-status").textContent = staleReply ? "The draft changed. Clear this reply or select a question from the current thread." :
-      active ? "Assistant is working…" :
-      !account ? "Loading model connection…" : !permitted ? "Configure an OpenAI key in Settings to send messages." : "";
-    $("exp-coding-fix").hidden = validation?.status !== "invalid";
-    $("exp-coding-fix").disabled = $("exp-coding-generate").disabled;
-    $("exp-workspace-validation").textContent = validation ? `${label(validation.status)}${validation.diagnostic ? ` · ${validation.diagnostic}` : ""}` : "";
-    $("exp-coding-check").disabled = coding.busy;
-    $("exp-coding-snapshot").disabled = coding.busy || !permitted;
-    if (account) {
-      $("exp-coding-connection").textContent = `${account.model} · ${coding.check?.message ||
-        (permitted ? `Key ${account.masked_key} configured` : "Configure an OpenAI key in Settings")}`;
-      $("exp-coding-spend").textContent = [account.last && `Last request ${spend(account.last.estimated_usd)}`,
-        account.folder && `Folder ${spend(account.folder.estimated_usd)}${account.folder.partial ? " (partial)" : ""}`,
-        account.app && `App ${spend(account.app.estimated_usd)}${account.app.partial ? " (partial)" : ""}`].filter(Boolean).join(" · ");
-      const balance = account.balance;
-      $("exp-coding-balance").textContent = balance?.state === "estimated" ?
-        `Estimated credits ${spend(balance.estimated_usd)}${balance.low ? " · Low credits" : ""}${balance.partial ? " · Partial usage" : ""}. Manual snapshot ${new Date(balance.recorded_at * 1000).toLocaleString()}. Other apps, expiry and account changes can affect actual credits.` : "Balance unavailable";
-    }
-    $("exp-coding-jobs").replaceChildren(...coding.jobs.map(job => {
-      const card = node("div", null, "exp-workspace-card");
-      card.append(node("strong", `${label(job.state)} · Attempt ${job.attempt}`));
-      if (job.error) card.append(node("p", job.error));
-      const tools = node("div", null, "toolbar exp-workspace-actions");
-      const actions = jobActive(job) ? [["cancel", "Cancel"]] : job.state === "completed" ? [["redo", "Redo"]] : [["retry", "Retry"]];
-      if (job.candidate_id && job.candidate_id !== state.workspace.draft_id) actions.push(["select", "Select candidate"]);
-      for (const [action, title] of actions) {
-        const button = node("button", title, "btn"); button.type = "button";
-        button.disabled = !editable;
-        button.addEventListener("click", () => action === "select"
-          ? workspaceRequest("select", {revision_id:state.workspace.draft_id, candidate_id:job.candidate_id})
-          : codingAction(`jobs/${encodeURIComponent(job.id)}/${action}`));
-        tools.append(button);
-      }
-      card.append(tools); return card;
-    }));
-  }
-  async function refreshCoding() {
-    if (state.tab !== "adjustments" || !state.workspace || state.coding.busy) return;
-    const coding = state.coding, old = new Map(coding.jobs.map(job => [job.id, job.state]));
-    coding.busy = true; renderCoding();
-    try {
-      const result = await api(sessionEndpoint(workspacePath() + "/jobs"));
-      if (state.coding !== coding) return;
-      coding.jobs = result.jobs || []; coding.account = result.account;
-      if (coding.jobs.some(job => job.state === "completed" && job.selected && old.get(job.id) !== "completed"
-          && job.candidate_id !== state.workspace?.draft_id)) await workspaceRequest(undefined, undefined, false);
-    } catch (error) {
-      if (state.coding === coding) state.workspaceError = error.message || String(error);
-    } finally {
-      if (state.coding === coding) { coding.busy = false; renderWorkspace(); }
-    }
-  }
-  async function codingAction(action, payload) {
-    const folderBound = !action.startsWith("/");
-    if (!state.workspace || state.coding.busy || (folderBound && !canEditWorkspace())) return;
-    const coding = state.coding;
-    const submittedPrompt = state.codingPrompts.get(conversationKey());
-    const submittedReply = state.codingReplies.get(conversationKey());
-    const endpoint = folderBound ? sessionEndpoint(workspacePath() + "/" + action) : "/api/experiments/coding" + action;
-    coding.busy = true; state.workspaceError = null; renderWorkspace();
-    try {
-      const result = await api(endpoint, {method:"POST", body:payload ? JSON.stringify(payload) : undefined});
-      if (state.coding !== coding) return;
-      if (action === "/check") coding.check = result;
-      else if (action === "/credit-snapshot") $("exp-coding-credit").value = "";
-      else if (action === "jobs") {
-        if (state.codingPrompts.get(conversationKey()) === submittedPrompt) {
-          state.codingPrompts.delete(conversationKey());
-          $("exp-coding-prompt").value = "";
-        }
-        if (state.codingReplies.get(conversationKey()) === submittedReply) state.codingReplies.delete(conversationKey());
-        if (jobActive(result)) coding.jobs = [result, ...coding.jobs];
-      }
-    } catch (error) {
-      if (state.coding === coding) state.workspaceError = error.message || String(error);
-    } finally {
-      if (state.coding === coding) { coding.busy = false; renderWorkspace(); }
-    }
-    if (state.coding === coding) await refreshCoding();
-  }
-  function generateChange(fix) {
-    if ($("exp-coding-generate").disabled) return;
-    const message = $("exp-coding-prompt").value.trim();
-    const question = state.codingReplies.get(conversationKey())?.question;
-    if (!message && (!fix || question)) {
-      state.workspaceError = question ? "Write your answer before sending." : "Write a message before sending.";
-      renderWorkspace();
-      $("exp-coding-prompt").focus();
-      return;
-    }
-    const instruction = question ? `Reply to the open question:\n${question}\n\nMy answer:\n${message}` :
-      message || "Fix the selected draft's validation issue.";
-    if (instruction.length > $("exp-coding-prompt").maxLength) {
-      state.workspaceError = "Shorten your message so it fits with the quoted question.";
-      renderWorkspace();
-      return;
-    }
-    const payload = {revision_id:state.workspace.draft_id, instruction, fix};
-    if ($("exp-coding-run").value) payload.run = JSON.parse($("exp-coding-run").value);
-    return codingAction("jobs", payload);
-  }
-  async function workspaceRequest(action, payload, loadCoding = true) {
-    if (state.workspaceBusy) return;
-    if (!state.sources.some(source => source.id === state.selected)) { renderWorkspace(); return; }
-    const epoch = ++state.workspaceEpoch;
-    const endpoint = sessionEndpoint(workspacePath() + (action ? `/${action}` : ""));
-    state.workspaceBusy = true; state.workspaceError = null; renderWorkspace();
-    try {
-      const workspace = await api(endpoint, action ? {method:"POST", body:JSON.stringify(payload)} : undefined);
-      if (state.workspaceEpoch === epoch) state.workspace = workspace;
-    } catch (error) {
-      if (state.workspaceEpoch === epoch) state.workspaceError = error.message || String(error);
-    } finally {
-      if (state.workspaceEpoch === epoch) { state.workspaceBusy = false; renderWorkspace(); }
-    }
-    if (loadCoding && state.workspaceEpoch === epoch) await refreshCoding();
-    if (state.workspaceEpoch === epoch) await refreshComparison();
-    if (state.workspaceEpoch === epoch) await loadGitCapability();
-  }
-  function workspaceAction(action) {
-    if (!canEditWorkspace()) return;
-    const payload = {revision_id:state.workspace.draft_id};
-    if (action === "save") {
-      payload.name = $("exp-workspace-name").value.trim();
-      if (!payload.name) { state.workspaceError = "Enter a revision name."; renderWorkspace(); return; }
-    } else if (action === "restore") {
-      payload.checkpoint_id = $("exp-workspace-checkpoint").value;
-    }
-    return workspaceRequest(action, payload);
   }
   function showTab(name) {
     state.tab = name;
-    $("exp-layout").dataset.view = name;
-    showAdjustmentFolders(false);
     const url = new URL(window.location.href);
-    if (name === "adjustments" || name === "performance") url.searchParams.set("tab", name);
+    if (["adjustments", "performance", "trades"].includes(name)) url.searchParams.set("tab", name);
     else url.searchParams.delete("tab");
     window.history.replaceState(null, "", url);
     ++state.tableEpoch;
@@ -1100,34 +741,21 @@
     $("exp-source-text").hidden = state.tab !== "source";
     $("exp-adjustments").hidden = state.tab !== "adjustments";
     refreshCashPortfolios();
-    if (state.tab === "source" && state.doc === "writeup") return ensureWriteup();
+    if (state.tab === "source") return loadSourceDocuments();
     if (state.tab === "performance") drawEquity(selectedSummary().equity || {});
-    else if (state.tab === "adjustments") return Promise.all([workspaceRequest(), refreshComparison()]);
+    else if (state.tab === "adjustments") loadHarness();
     else return loadRows(false);
-  }
-  function resetWorkspaceView() {
-    ++state.workspaceEpoch;
-    state.workspace = null; state.workspaceBusy = false; state.workspaceError = null;
-    state.coding = {jobs: [], account: null, busy: false, check: null};
-    state.comparison = {busy:false, data:null, error:null, pendingKey:null};
-    state.commit = {busy:false, preview:null, error:null};
-    $("exp-coding-prompt").value = state.codingPrompts.get(conversationKey()) || "";
-    $("exp-coding-connection").textContent = "";
-    $("exp-coding-spend").textContent = "";
-    $("exp-coding-balance").textContent = "Balance unavailable";
   }
   async function selectSource(id) {
     if (id !== state.selected && $("exp-chart-dialog").open) $("exp-chart-dialog").close();
     writeup = {};
+    workspaceDocs = {request: 0};
     renderWriteupHistory();
-    if (id !== state.selected) $("exp-session-search").value = "";
-    if (state.tab === "adjustments") showAdjustmentFolders(false);
     state.selected = id; state.detail = null; state.loadedMore = false;
     refreshCashPortfolios();
     const epoch = ++state.epoch; ++state.tableEpoch;
-    resetWorkspaceView();
     renderFolders(); message(null);
-    if (state.tab === "adjustments") renderWorkspace();
+    if (state.tab === "adjustments") loadHarness();
     try {
       let detail;
       if (state.batch) detail = await api(path());
@@ -1137,13 +765,13 @@
       }
       if (epoch !== state.epoch) return;
       renderDetail(detail);
-      if (state.tab === "source" && state.doc === "writeup") ensureWriteup();
-      if (state.tab === "adjustments") await Promise.all([workspaceRequest(), refreshComparison()]);
-      else await loadRows(false);
+      if (unpublishedImport(detail.source) && state.tab !== "source") await showTab("source");
+      else if (state.tab === "source") await loadSourceDocuments();
+      if (state.tab !== "adjustments") await loadRows(false);
       if (epoch !== state.epoch) return;
       const url = new URL(window.location.href);
       url.searchParams.set("folder", id);
-      writeSessionUrl(url);
+      url.searchParams.delete("session");
       if (state.batch) url.searchParams.set("batch", state.batch.id);
       else url.searchParams.delete("batch");
       window.history.replaceState(null, "", url);
@@ -1158,6 +786,10 @@
   };
   function renderTable(total) {
     if (!columns[state.tab]) return;
+    const batchId = state.batch?.id, folder = state.selected, tab = state.tab;
+    const tradeSample = tab === "trades"
+      ? (state.batch?.request.holdout_start && $("exp-sample").value === "holdout" ? "holdout" : "training")
+      : null;
     const intraday = state.detail?.source.native?.requirements?.some(interval => interval !== "1d");
     const times = {date:["Known at","timestamp"], entry_date:["Entry time","entry_time"],
       exit_date:["Exit time","exit_time"], mark_date:["Mark time","mark_time"]};
@@ -1171,7 +803,12 @@
         const td = node("td");
         if (key === "symbol") {
           const button = node("button", record.symbol, "exp-row-chart"); button.type = "button";
-          button.addEventListener("click", () => showChart(record)); td.append(button);
+          button.addEventListener("click", () => {
+            if (batchId === state.batch?.id && folder === state.selected && tab === state.tab) {
+              return showChart(record, tradeSample);
+            }
+          });
+          td.append(button);
         } else if (key === "trade_sides") {
           td.textContent = record.action === "BUY" ? "BUY → SELL" : record.action === "SELL" ? "SELL → BUY" : "—";
         } else if (dateKey) td.textContent = record[key] == null ? record[dateKey] : marketTimestamp(record[key]);
@@ -1369,7 +1006,85 @@
     if (payload.coverage?.reason && payload.custom_chart) lines.push(payload.coverage.reason);
     return lines.join("\n");
   }
-  async function showChart(record) {
+  /* Custom chart payloads can carry every setup in a run: months of candles and
+   * hundreds of zones, numbered formation bars and retest rings. A saved trade
+   * link should land on its own setup instead, with the rest one choice away. */
+  const CUSTOM_CHART_WINDOWS = {setup: [-10 * 86400, 2 * 86400], wide: [-30 * 86400, 7 * 86400]};
+  function customChartFocus(record) {
+    const evidence = record?.evidence || {};
+    const time = evidence.formed_at ?? evidence["4h_time"] ?? record?.entry_time ?? record?.time ?? record?.timestamp;
+    return {zoneId: evidence.zone_id || null, time: Number.isFinite(time) ? time : null};
+  }
+  function organizeCustomChart(chart, record, view) {
+    const focus = customChartFocus(record);
+    const filtering = view.scope === "focus" && Boolean(focus.zoneId);
+    const original = chart.panels || [];
+    let panels = original.map(panel => filtering ? {...panel,
+      zones: (panel.zones || []).filter(zone => zone.zone_id === focus.zoneId),
+      markers: (panel.markers || []).filter(marker => marker.zone_id == null || marker.zone_id === focus.zoneId),
+    } : panel);
+    if (view.panel !== "all") {
+      panels = view.panel === "relevant" ?
+        panels.filter(panel => (panel.zones?.length || 0) + (panel.markers?.length || 0) > 0) :
+        panels.filter(panel => panel.interval === view.panel);
+    }
+    let candles = chart.candles;
+    if (view.range !== "run" && focus.time != null) {
+      const [before, after] = CUSTOM_CHART_WINDOWS[view.range] || [0, 0];
+      const end = Number.isFinite(record?.exit_time) ? record.exit_time : focus.time;
+      candles = Object.fromEntries(Object.entries(chart.candles || {}).map(([interval, bars]) =>
+        [interval, (bars || []).filter(bar => bar.time >= focus.time + before && bar.time <= end + after)]));
+    }
+    const overlays = panels.reduce((total, panel) =>
+      total + (panel.zones?.length || 0) + (panel.markers?.length || 0), 0);
+    return {spec: {...chart, panels, ...(candles === chart.candles ? {} : {candles})}, panels: panels.length, overlays};
+  }
+  function mountOrganizedCustomChart(chart, record) {
+    const host = $("exp-chart"), tools = $("exp-chart-tools");
+    const focus = customChartFocus(record);
+    const intervals = [...new Set((chart.panels || []).map(panel => panel.interval).filter(Boolean))];
+    const view = {scope: "focus", panel: "relevant", range: "setup"};
+    host.dataset.custom = "true";
+    function draw() {
+      const organized = organizeCustomChart(chart, record, view);
+      experimentChart.mountCustom(host, organized.spec, record);
+      summary.textContent = `${organized.panels} ${organized.panels === 1 ? "panel" : "panels"} · ` +
+        `${organized.overlays} ${organized.overlays === 1 ? "annotation" : "annotations"} · ` +
+        (view.scope === "focus" ? "this trade setup" : "all setups");
+    }
+    function select(title, choices, value, changed) {
+      const label = node("label", null, "exp-chart-organizer-option");
+      label.append(node("span", title));
+      const control = node("select");
+      control.setAttribute("aria-label", title);
+      for (const [optionValue, optionLabel] of choices) {
+        const option = node("option", optionLabel); option.value = optionValue; control.append(option);
+      }
+      control.value = value;
+      control.addEventListener("change", () => changed(control.value));
+      label.append(control);
+      return label;
+    }
+    const summary = node("span", null, "exp-chart-organizer-summary muted small");
+    function paint() {
+      const scope = [
+        ["focus", "This trade setup"],
+        ...(focus.zoneId ? [["all", "Every setup"]] : []),
+      ];
+      const panels = [["relevant", "Relevant panels"], ["all", "All panels"],
+        ...intervals.map(interval => [interval, interval + " only"])];
+      const ranges = [["setup", "Trade window"], ["wide", "Wider context"], ["run", "Full saved range"]];
+      tools.replaceChildren(select("Show", scope, view.scope, value => {
+        view.scope = value; view.panel = value === "focus" ? "relevant" : "all";
+        view.range = value === "focus" ? "setup" : "run";
+        paint();
+      }), select("Panels", panels, view.panel, value => { view.panel = value; draw(); }),
+      select("Range", ranges, view.range, value => { view.range = value; draw(); }), summary);
+      draw();
+    }
+    paint();
+  }
+  async function showChart(record, tradeSample = null) {
     const request = ++chartRequest;
     const symbol = record.symbol;
     const batch = state.batch.id, folder = state.selected;
@@ -1386,6 +1101,23 @@
     entryJump.hidden = true;
     entryList.replaceChildren();
     entryMissing.hidden = true;
+    const link = $("exp-chart-link");
+    link.value = "";
+    link.hidden = true;
+    $("exp-chart-link-status").textContent = "";
+    if (tradeSample && record.cursor) {
+      const url = new URL(window.location.href);
+      url.search = new URLSearchParams({
+        batch, folder, tab: "trades", sample: tradeSample, symbol, record: record.cursor,
+      });
+      url.hash = "";
+      link.value = url.href;
+    }
+    $("exp-chart-copy-link").hidden = !link.value;
+    const tradeData = $("exp-chart-trade-data");
+    tradeData.hidden = true;
+    tradeData.open = false;
+    $("exp-chart-record").textContent = "";
     $("exp-chart-tools").replaceChildren();
     $("exp-chart-title").textContent = `${symbol} · frozen batch history`;
     $("exp-chart-status").textContent = "Loading saved OHLCV…";
@@ -1400,19 +1132,26 @@
       if (record.sample) query.set("sample", record.sample);
       const payload = await api(path("/chart?" + query));
       if (request !== chartRequest || !dialog.open || batch !== state.batch?.id || folder !== state.selected) return;
+      const savedRecord = payload.record?.symbol ? payload.record : record;
+      if (link.value) {
+        $("exp-chart-record").textContent = JSON.stringify(savedRecord, null, 2);
+        tradeData.hidden = false;
+      }
       experimentChart ??= window.TVChart.create({viewKey:"experiment-chart-view", defaults:{vwap:false, rsi:false, dii:false}});
       if (payload.custom_chart) {
         const chart = payload.custom_chart;
         $("exp-chart-title").textContent = [symbol, chart.timeframes.join(" / "), chart.sample,
-          record.variant, chart.implementation].filter(Boolean).join(" · ");
+          savedRecord.variant, chart.implementation].filter(Boolean).join(" · ");
         host.dataset.custom = "true";
-        experimentChart.mountCustom(host, chart, payload.record || record);
+        const saved = payload.record || record;
+        if (customChartFocus(saved).zoneId) mountOrganizedCustomChart(chart, saved);
+        else experimentChart.mountCustom(host, chart, saved);
       } else if (payload.coverage) {
         throw new Error(payload.coverage.reason || "Saved chart is unavailable for this sample.");
       } else {
         experimentChart.mount(host, payload, {readOnly:true, toolsEl:$("exp-chart-tools")});
       }
-      $("exp-chart-status").textContent = chartStatus(record, payload);
+      $("exp-chart-status").textContent = chartStatus(savedRecord, payload);
       if (payload.entry_conditions) {
         entryList.replaceChildren(...payload.entry_conditions.map(({label, detail}) => {
           const row = node("div");
@@ -1434,24 +1173,38 @@
       }
     } catch(error) { if (request === chartRequest && dialog.open) $("exp-chart-status").textContent = error.message; }
   }
+  function batchOption(batch) {
+    const option = node("option", `${batch.request.market.toUpperCase()} · ${batch.request.start_date} → ${batch.request.end_date} · ${label(batch.state)}`);
+    option.value = batch.id;
+    return option;
+  }
+  function selectHistoryBatch(batch) {
+    const select = $("exp-history");
+    if (![...select.children].some(option => option.value === batch.id)) select.append(batchOption(batch));
+    select.value = batch.id;
+  }
   async function savedBatches() {
     const result = await api("/api/experiments/runs");
     const select = $("exp-history");
     select.replaceChildren(node("option","New batch")); select.firstChild.value = "";
-    result.batches.forEach(batch => { const option = node("option", `${batch.request.market.toUpperCase()} · ${batch.request.start_date} → ${batch.request.end_date} · ${label(batch.state)}`); option.value=batch.id; select.append(option); });
-    if(state.batch) select.value=state.batch.id;
+    select.append(...result.batches.map(batchOption));
+    if (state.batch) selectHistoryBatch(state.batch);
     return result.batches;
   }
-  async function openBatch(id) {
+  async function openBatch(id, linkedFolder = null) {
     const epoch = ++state.epoch; ++state.tableEpoch;
     const batch = await api("/api/experiments/runs/" + encodeURIComponent(id));
     if(epoch !== state.epoch) return;
+    if (linkedFolder) {
+      if (!batch.runs.some(run => run.source === linkedFolder)) throw new Error("The linked folder is unavailable in this batch.");
+      state.selected = linkedFolder;
+    }
     state.batch = batch; renderBatch();
     $("exp-run-scope").value=batch.request.source_ids?.length === 1 ? "selected" : "all";
     renderRunScope();
-    $("exp-history").value = id;
+    selectHistoryBatch(batch);
     try { localStorage.setItem("experiments-last-batch",id); } catch (_) {}
-    if (!state.sources.some(s => s.id === state.selected)) state.selected = state.sources[0]?.id || null;
+    if (!linkedFolder && !state.sources.some(s => s.id === state.selected)) state.selected = state.sources[0]?.id || null;
     if (state.selected) await selectSource(state.selected);
   }
   function mergeStatus(status) {
@@ -1470,8 +1223,7 @@
         const epoch = state.epoch, detail = await api(path());
         if(epoch === state.epoch && state.batch.id === batchId) {
           renderDetail(detail);
-          if (state.tab === "adjustments") await refreshComparison();
-          else if (!state.loadedMore) await loadRows(false, {quiet: true});
+          if (state.tab !== "adjustments" && !state.loadedMore) await loadRows(false, {quiet: true});
         }
       }
       if (terminal(status.state)) {
@@ -1486,7 +1238,7 @@
     message(null);
     if($("exp-start").value > $("exp-end").value) { message("Start date must be on or before end date."); return; }
     state.submitting=true; $("exp-run").disabled=true;
-    if (revision) renderWorkspace();
+    if (revision) renderHarness();
     try {
       const symbols = $("exp-symbols").value.split(/[\s,]+/).filter(Boolean);
       const draft = {market:$("exp-market").value, start_date:$("exp-start").value, end_date:$("exp-end").value,
@@ -1516,7 +1268,7 @@
       renderBatch(); await savedBatches(); if(state.selected) await selectSource(state.selected);
     } catch(error) { message(error); } finally {
       state.submitting=false; renderRunScope();
-      if (state.tab === "adjustments") renderWorkspace();
+      if (state.tab === "adjustments") renderHarness();
     }
   }
   $("exp-form").addEventListener("submit", event => {
@@ -1536,7 +1288,7 @@
     $("exp-run").textContent = scope === "selected" ? "Start selected experiment" :
       scope === "custom" ? unavailable ? "Custom code unavailable" : "Start custom code" : "Start all folders";
     $("exp-run").disabled = unavailable || state.submitting || Boolean(state.batch && !terminal(state.batch.state));
-    if (state.tab === "adjustments") renderWorkspace();
+    if (state.tab === "adjustments") renderHarness();
   }
   $("exp-run-scope").addEventListener("change",renderRunScope);
   $("exp-market").addEventListener("change", () => {
@@ -1562,51 +1314,14 @@
     } catch(error) { message(error); }
   });
   document.querySelectorAll("[data-exp-tab]").forEach(button => button.addEventListener("click", () => showTab(button.dataset.expTab)));
-  $("exp-workspace-open").addEventListener("click", () => workspaceRequest());
-  $("exp-comparison-start").addEventListener("click", () => {
-    if (!$("exp-comparison-start").disabled) return refreshComparison(true);
+  $("exp-harness-reload").addEventListener("click", () => loadHarness(true));
+  $("exp-harness-backtest").addEventListener("click", backtestHarness);
+  $("exp-workspace-documents-toggle").addEventListener("click", () => {
+    workspaceDocs.show = !workspaceDocs.show;
+    renderDocuments(state.detail.source);
+    renderProvenance(state.detail.source);
+    if (state.doc === "writeup") return ensureWriteup();
   });
-  $("exp-commit-preview").addEventListener("click", () => commitAction());
-  $("exp-commit-confirm").addEventListener("click", () => commitAction(true));
-  $("exp-workspace-backtest").addEventListener("click", () => {
-    if (!canEditWorkspace() || $("exp-workspace-backtest").disabled) return;
-    const draft = state.workspace.draft;
-    return startExperiment({source_id:state.selected, revision_id:draft.revision_id, bundle_hash:draft.bundle_hash});
-  });
-  $("exp-adjustment-original").addEventListener("click", () => switchSession(""));
-  $("exp-session-search").addEventListener("input", filterSessions);
-  $("exp-adjustment-folders").addEventListener("click", () => {
-    showAdjustmentFolders($("exp-layout").dataset.folderRail !== "open");
-  });
-  $("exp-adjustment-new-session").addEventListener("click", () => switchSession("", true));
-  $("exp-coding-prompt").addEventListener("input", () => state.codingPrompts.set(conversationKey(), $("exp-coding-prompt").value));
-  $("exp-coding-form").addEventListener("submit", event => {
-    event.preventDefault();
-    return generateChange(false);
-  });
-  $("exp-coding-prompt").addEventListener("keydown", event => {
-    if (event.key === "Enter" && !event.shiftKey && !event.isComposing && !event.repeat) {
-      event.preventDefault();
-      return generateChange(false);
-    }
-  });
-  $("exp-coding-clear-reply").addEventListener("click", () => {
-    state.codingReplies.delete(conversationKey());
-    renderCoding();
-    $("exp-coding-prompt").focus();
-  });
-  $("exp-coding-fix").addEventListener("click", () => generateChange(true));
-  $("exp-coding-check").addEventListener("click", () => codingAction("/check"));
-  $("exp-coding-snapshot").addEventListener("click", () => {
-    const raw = $("exp-coding-credit").value, amount = Number(raw);
-    if (!raw || !Number.isFinite(amount) || amount < 0 || amount > 100000000) {
-      state.workspaceError = "Enter a valid USD credit amount."; renderWorkspace(); return;
-    }
-    return codingAction("/credit-snapshot", {amount_usd:amount});
-  });
-  for (const action of ["save", "discard", "restore"]) {
-    $("exp-workspace-" + action).addEventListener("click", () => workspaceAction(action));
-  }
   $("exp-doc-writeup").addEventListener("click", () => { showDoc("writeup"); revealDocMatch(); return ensureWriteup(); });
   $("exp-doc-plan").addEventListener("click", () => { showDoc("plan"); revealDocMatch(); });
   $("exp-writeup-history-toggle").addEventListener("click", () => {
@@ -1667,90 +1382,66 @@
     entry.scrollIntoView({block:"start"});
   });
   $("exp-chart-close").addEventListener("click",()=>$("exp-chart-dialog").close());
-  $("exp-chart-dialog").addEventListener("close",()=>{ if (!$("exp-chart-dialog").open) { ++chartRequest; experimentChart?.unmount(); } });
+  $("exp-chart-copy-link").addEventListener("click", async () => {
+    const link = $("exp-chart-link");
+    const status = $("exp-chart-link-status");
+    const request = chartRequest;
+    try {
+      await navigator.clipboard.writeText(link.value);
+      if (request !== chartRequest || !$("exp-chart-dialog").open) return;
+      link.hidden = true;
+      status.textContent = "Trade link copied.";
+    } catch (_) {
+      if (request !== chartRequest || !$("exp-chart-dialog").open) return;
+      status.textContent = "Copy the selected trade link.";
+      link.hidden = false;
+      link.focus();
+      link.select();
+    }
+  });
+  $("exp-chart-dialog").addEventListener("close", () => {
+    if ($("exp-chart-dialog").open) return;
+    ++chartRequest;
+    experimentChart?.unmount();
+    const url = new URL(window.location.href);
+    if (url.searchParams.get("tab") === "trades" && url.searchParams.has("record")) {
+      ["record", "symbol", "sample"].forEach(key => url.searchParams.delete(key));
+      window.history.replaceState(null, "", url);
+    }
+  });
   window.addEventListener("resize",()=>drawEquity(selectedSummary().equity || {}));
 
-  const importTerminal = value => ["completed", "blocked", "failed", "interrupted", "cancelled"].includes(value);
-  const importPath = id => "/api/experiments/imports/" + encodeURIComponent(id);
   function importError(error) {
     $("exp-import-error").hidden = !error;
     $("exp-import-error").textContent = error?.message || error || "";
   }
   async function refreshCatalog() {
+    const snapshot = new Map(state.catalogSources.map(source =>
+      [source.id, `${source.import_state}|${source.import_stage}`]));
     const result = await api("/api/experiments/catalog");
-    state.catalogSources = result.sources;
+    state.catalogSources = result.sources.map(source => ({...source}));
     if (!state.batch) state.sources = state.catalogSources;
     state.folderSignature = null;
     renderFolders();
+    return snapshot;
   }
-  function renderImports(capabilities) {
-    if (capabilities) $("exp-import-capabilities").textContent = capabilities.message;
-    const fragment = document.createDocumentFragment();
-    state.imports.forEach(job => {
-      const row = node("div", null, "exp-import-row");
-      const choose = node("button", job.url, "exp-import-url"); choose.type = "button";
-      choose.setAttribute("aria-pressed", String(job.id === state.importSelected));
-      choose.addEventListener("click", () => selectImport(job.id).catch(importError));
-      row.append(choose, badge(job.state));
-      if (["failed", "blocked", "interrupted", "cancelled"].includes(job.state)) {
-        const retry = node("button", "Retry", "btn"); retry.type = "button";
-        retry.addEventListener("click", async () => {
-          retry.disabled = true; importError(null);
-          try { await api(importPath(job.id) + "/retry", {method:"POST"}); await loadImports(); await selectImport(job.id); }
-          catch(error) { importError(error); retry.disabled=false; }
-        }); row.append(retry);
-      } else if (!importTerminal(job.state)) {
-        const cancel = node("button", "Cancel", "btn"); cancel.type = "button";
-        cancel.addEventListener("click", async () => {
-          cancel.disabled=true;
-          try { await api(importPath(job.id) + "/cancel", {method:"POST"}); await loadImports(); await selectImport(job.id); }
-          catch(error) { importError(error); cancel.disabled=false; }
-        }); row.append(cancel);
-      }
-      fragment.append(row);
-    });
-    $("exp-import-list").replaceChildren(fragment);
-  }
-  async function selectImport(id) {
-    state.importSelected=id; const epoch=++state.importEpoch;
-    const job = await api(importPath(id));
-    if (epoch !== state.importEpoch) return;
-    state.importDetail=job;
-    $("exp-import-detail").hidden=false;
-    $("exp-import-status").textContent=job.state === job.stage ? label(job.state) : `${label(job.state)} · ${label(job.stage)}`;
-    $("exp-import-message").textContent=job.error || job.message;
-    $("exp-import-open").hidden=!job.source_id;
-    const files=(job.files || []).filter(name => name !== "progress.json");
-    const links=files.map(name => {
-      const a=node("a",name); a.href=importPath(id)+"/files/"+name.split("/").map(encodeURIComponent).join("/");
-      return a;
-    });
-    $("exp-import-files").replaceChildren(...links);
-    const video=files.find(name=>/^video\.(mp4|webm)$/.test(name));
-    const player=$("exp-import-video");
-    const src=video ? importPath(id)+"/files/"+encodeURIComponent(video) : "";
-    if (player.dataset.source !== src) {
-      player.dataset.source=src;
-      if (src) player.src=src;
-      else { player.pause?.(); player.removeAttribute?.("src"); player.load?.(); }
-    }
-    player.hidden=!video;
-    $("exp-import-preview").hidden=!video;
-    renderImports();
-  }
-  async function loadImports() {
-    const result=await api("/api/experiments/imports");
-    const previous=new Map(state.imports.map(job=>[job.id,job.state]));
-    state.imports=result.imports || [];
-    renderImports(result.capabilities);
-    if (state.imports.some(job=>job.state === "completed" && previous.get(job.id) !== "completed")) await refreshCatalog();
-    return state.imports;
-  }
+  let importPollBusy = false;
   async function pollImports() {
-    if (state.importBusy || !state.imports.some(job=>!importTerminal(job.state))) return;
-    state.importBusy=true;
-    try { await loadImports(); if (state.importSelected) await selectImport(state.importSelected); }
-    catch(error) { importError(error); } finally { state.importBusy=false; }
+    if (importPollBusy) return;
+    importPollBusy = true;
+    try {
+      const before = await refreshCatalog();
+      const current = state.catalogSources.find(source => source.id === state.selected);
+      const pending = current?.import_state && !importTerminal(current.import_state);
+      const changed = current?.import_state && before.get(current.id) !== `${current.import_state}|${current.import_stage}`;
+      const published = current?.import_state === "completed" && unpublishedImport(state.detail?.source);
+      if (!state.batch && (changed || pending || published)) await selectSource(current.id).catch(message);
+      if (!state.importReady) importError(null);
+      state.importReady = true;
+    } catch (error) {
+      state.importReady = false;
+      importError(error);
+    } finally { importPollBusy = false; }
   }
   $("exp-import-form").addEventListener("submit",async event=>{
     event.preventDefault(); if(state.importing) return;
@@ -1759,44 +1450,92 @@
     state.importing=true; $("exp-import-submit").disabled=true; importError(null);
     try {
       const job=await api("/api/experiments/imports",{method:"POST",body:JSON.stringify({url})});
-      await loadImports(); await selectImport(job.id);
-      if(job.state === "completed" && job.source_id && !state.batch) await openImportedSource();
+      await refreshCatalog();
+      $("exp-import-url").value="";
+      if(!state.batch) {
+        $("exp-history").value="";
+        resetDraft();
+        $("exp-search").value=""; $("exp-filter").value="all";
+        state.selected=job.id; $("exp-run-scope").value="selected"; renderRunScope();
+        await selectSource(job.id);
+      }
     } catch(error) { importError(error); }
     finally { state.importing=false; $("exp-import-submit").disabled=false; }
   });
-  async function openImportedSource() {
-    const id=state.importDetail?.source_id;
-    if(!id) return;
+  async function deleteSource(id) {
+    const source = state.catalogSources.find(item => item.id === id);
+    const generated = Boolean(source?.import_state) || Boolean(source?.origin === "url");
+    const name = source?.title || id;
+    const prompt = generated
+      ? `Delete “${name}”? Its saved video, generated documents, workspace and writeup versions are removed permanently. Saved batches keep their frozen results.`
+      : `Hide “${name}” from the folder list? This archived source ships with the app, so it is hidden rather than deleted.`;
+    if (!window.confirm(prompt)) return;
+    const result = await api(sourcePath(id), {method: "DELETE"});
+    state.selected = null; state.detail = null;
     await refreshCatalog();
-    $("exp-history").value="";
-    resetDraft();
-    $("exp-search").value=""; $("exp-filter").value="all";
-    state.selected=id; $("exp-run-scope").value="selected"; renderRunScope();
-    await selectSource(id);
+    $("exp-selected").hidden = true; $("exp-empty").hidden = false;
+    const url = new URL(window.location.href); url.searchParams.delete("folder");
+    window.history.replaceState(null, "", url);
+    const next = state.sources[0]?.id;
+    if (next) await selectSource(next);
+    return result;
   }
-  $("exp-import-open").addEventListener("click",()=>openImportedSource().catch(importError));
+  $("exp-delete").addEventListener("click", () => {
+    if (state.selected) deleteSource(state.selected).catch(message);
+  });
+  async function importAction(path, button) {
+    if (!state.selected) return;
+    button.disabled = true;
+    try { await api(importPath(state.selected) + path, {method:"POST"}); }
+    catch (error) { message(error); button.disabled = false; return; }
+    await refreshCatalog();
+    await selectSource(state.selected).catch(message);
+  }
+  $("exp-import-cancel").addEventListener("click", () => importAction("/cancel", $("exp-import-cancel")));
+  $("exp-import-retry").addEventListener("click", () => importAction("/retry", $("exp-import-retry")));
   async function init() {
+    const params=new URLSearchParams(window.location.search);
+    const tab = params.get("tab");
+    const linkedTrade = tab === "trades" && params.has("record");
+    if (!linkedTrade) state.selected = params.get("folder");
     try {
       if($("exp-market").value === "ph") { $("exp-capital").value="1000000"; $("exp-notional").value="100000"; }
       await refreshCatalog(); $("exp-run").disabled=false;
-      const batches=await savedBatches(), params=new URLSearchParams(window.location.search);
-      state.selected=params.get("folder");
-      if (state.selected && params.get("session")) state.adjustmentSessions.set(state.selected, params.get("session"));
+      const batches=await savedBatches();
       const requested = params.get("batch");
+      if (linkedTrade) {
+        const folder = params.get("folder"), symbol = params.get("symbol"), cursor = params.get("record");
+        if (!requested || !folder || !symbol || !/^[1-9]\d*$/.test(cursor)) {
+          throw new Error("This trade link is incomplete or invalid.");
+        }
+        const sample = params.get("sample") === "holdout" ? "holdout" : "training";
+        $("exp-sample").value = sample;
+        await showTab("trades");
+        await openBatch(requested, folder);
+        if (state.batch?.id === requested && state.selected === folder && state.tab === "trades" && state.detail?.run) {
+          await showChart({symbol, cursor}, sample);
+        }
+        return;
+      }
+      const linkedSource = state.catalogSources.find(source => source.id === state.selected);
+      const folderLink = linkedSource && (tab === "adjustments" || linkedSource.origin === "url");
       let saved=requested;
       if(!saved) { try { saved=localStorage.getItem("experiments-last-batch"); } catch (_) {} }
       const active=batches.find(b=>!terminal(b.state));
       const explicit = requested && batches.some(b => b.id === requested);
-      if(explicit || active || (saved && batches.some(b=>b.id===saved))) await openBatch(explicit ? requested : active?.id || saved);
+      if(explicit || (!folderLink && (active || (saved && batches.some(b=>b.id===saved))))) {
+        await openBatch(explicit ? requested : active?.id || saved);
+      }
       else if(state.selected) await selectSource(state.selected);
       else if(state.sources.length) await selectSource(state.sources.find(s=>availability(s)==="ready")?.id || state.sources[0].id);
-      const tab = params.get("tab");
-      if (tab === "adjustments" || tab === "performance") await showTab(tab);
-      try { await loadImports(); if(state.imports.length) await selectImport(state.imports[0].id); }
-      catch(error) { importError(error); }
+      if (!unpublishedImport(state.detail?.source) && ["adjustments", "performance", "trades"].includes(tab)) await showTab(tab);
     } catch(error) { message(error); }
   }
-  init(); const timer=setInterval(()=>Promise.all([poll(),pollImports(),
-    state.coding.jobs.some(jobActive) ? refreshCoding() : null,
-    state.comparison.data?.state === "waiting" ? refreshComparison() : null]),5000); window.addEventListener("pagehide",()=>clearInterval(timer));
+  init();
+  pollImports();
+  const timer = setInterval(() => Promise.all([poll(), pollImports()]), 5000);
+  window.addEventListener("pagehide", () => {
+    clearInterval(timer);
+    clearTimeout(state.harness?.timer);
+  });
 })();

@@ -7,12 +7,14 @@ class Element {
   constructor(tag = 'div') {
     this.tag = tag; this.children = []; this.events = {}; this.dataset = {};
     this.attributes = {}; this.value = ''; this.hidden = false; this.disabled = false;
+    if (tag === 'iframe') this.contentWindow = {};
     this.textContent = ''; this.style = {}; this.classList = {toggle() {}};
   }
   addEventListener(name, callback) { this.events[name] = callback; }
   append(...children) { this.children.push(...children); }
   replaceChildren(...children) { this.children = children; }
   focus() { this.focused = true; }
+  select() { this.selected = true; }
   scrollIntoView(options) { this.scrollOptions = options; }
   showModal() { this.open = true; }
   close() { this.open = false; this.events.close?.(); }
@@ -45,28 +47,13 @@ const batch = {id:'batch-one',state:'completed-with-blockers',request:{market:'u
     {source:'167-stochastic',state:'completed',summary:summary(40)}]};
 const calls = [];
 const importJobs = [];
-let deferred, pendingWorkspace, poll, failPost = false, keyCounter = 0, frozenRevision = null;
+let deferred, poll, failPost = false, keyCounter = 0, frozenRevision = null;
 const positionRows = [];
 const chartResponses = new Map();
-const codingJobs = [];
-const draftIds = new Map();
-const adjustmentSessions = new Map();
-const question = 'Can the intraday replay and the three formation bars be made available?';
 const writeupVersions = new Map();
-const workspace = id => ({source_id:id,draft_id:draftIds.get(id) || `draft-${id}`,baseline_id:`seed-${id}`,
-  checkpoints:[{revision_id:`seed-${id}`,name:'Source seed'}],draft:{revision_id:draftIds.get(id) || `draft-${id}`,parent_id:`seed-${id}`,bundle_hash:'frozen-hash',
-    files:{'notes.md':`Draft for ${id}`},messages:[{role:'user',content:'<script>strategy</script>'},
-      {role:'assistant',content:'I need more evidence.\n\nOpen question — ' + question}],diff:{'notes.md':'+Draft'}}});
+const workspaceDocuments = new Map();
 async function api(url, options={}) {
   calls.push({url,options});
-  const selectedSession = new URL(url, 'http://localhost').searchParams.get('session_id');
-  if (selectedSession) url = url.split('?')[0];
-  if (url.endsWith('/workspace/sessions') && options.method === 'POST') {
-    const sourceId = url.split('/').at(-3);
-    const session = {id:'a'.repeat(32),title:'Review TER replay'};
-    adjustmentSessions.set(sourceId, [session]);
-    return {session_id:session.id};
-  }
   if(url==='/api/experiments/imports' && !options.method) return {imports:importJobs.map(j=>({...j})),capabilities:{ready:true,message:'Ready'}};
   if(url==='/api/experiments/imports' && options.method==='POST') {
     if(!importJobs.length) importJobs.push({id:'url-new',url:JSON.parse(options.body).url,state:'queued',stage:'queued',message:'Waiting',files:[]});
@@ -90,28 +77,15 @@ async function api(url, options={}) {
     }
     return batch;
   }
-  if(url.endsWith('/workspace')) {
-    const id=url.split('/').at(-2);
-    if(pendingWorkspace?.id===id) return pendingWorkspace.promise;
-    const result = workspace(id);
-    result.sessions = adjustmentSessions.get(id) || [];
-    if (selectedSession) {
-      result.session_id = selectedSession;
-      result.draft.messages = [];
-    }
-    return result;
+  if(url.endsWith('/harness/revision')) {
+    const id = url.split('/').at(-3);
+    return {source_id: id, revision_id: 'draft-' + id, bundle_hash: 'frozen-hash'};
   }
-  if(url.endsWith('/workspace/jobs')) {
-    const id=url.split('/').at(-3);
-    if(options.method==='POST') {
-      const job={id:'coding-one',source_id:id,session_id:selectedSession,state:'queued',attempt:1};
-      codingJobs.push(job); return {...job};
-    }
-    return {jobs:codingJobs.filter(job=>job.source_id===id && (job.session_id || null)===selectedSession).map(job=>({...job})),
-      account:{model:'gpt-6.2-sol',state:'configured',masked_key:'••••1234',balance:{state:'unavailable'}}};
-  }
+  if(url.endsWith('/harness/documents')) return workspaceDocuments.get(url.split('/').at(-3)) || {};
   if(url.includes('/writeup/')) {
     const id=url.split('/')[4];
+    const status = sources.find(source => source.id === id)?.import_state;
+    if (status && status !== 'completed') throw new Error('Unknown experiment folder');
     const versions=writeupVersions.get(id) || [{version:1,content:'source text',sha256:'original',chars:11,lines:1}];
     if(url.includes('/diff?')) return {diff:'--- a/writeup.md\n+++ b/writeup.md\n@@ -1 +1 @@\n-source text\n+Revised\n\\ No newline at end of file\n'};
     const target=Number(url.split('/')[7]);
@@ -138,36 +112,33 @@ async function api(url, options={}) {
     return new Promise((resolve, reject) => chartResponses.set(symbol, {resolve, reject}));
   }
   if(url.includes('/records?kind=trades')) return {rows:[{symbol:'UNH',action:'BUY',cursor:101},{symbol:'NVDA',action:'SELL',cursor:102}],total:2,next:null};
+  if(url.includes('/records?kind=holdout-trades')) return {rows:[{symbol:'NVDA',cursor:201},{symbol:'NVDA',cursor:202}],total:2,next:null};
   if(url.includes('/records?')) {
     if(url.includes('kind=positions')) return {rows: positionRows, next:null, total:positionRows.length};
     return {rows:[{cursor:1,symbol:'SPY',date:'2020-06-01',variant:'ema-10-50',status:'observed',evidence:{}}],next:null,total:1};
   }
   if(url.includes('/048-the-xau-cartel-1E25NS4grY/cash-portfolios?')) return {variants:batch.runs.at(-1).summary.variants};
   if(url.includes('/cash-portfolios?')) return {variants:{book:{ending_equity:86500,net_pnl:-13500,return_pct:-13.5}}};
-  if(url.endsWith('/comparison')) {
-    const source_id=url.split('/').at(-2);
-    const run = (run_id, revision_id) => ({run_id,revision_id,state:'completed',assumptions:[],limitations:[]});
-    return {source_id,state:'ready',can_start:true,selected_baseline_id:'seed-url-new',selected_baseline_name:'Saved proxy',
-      candidate:run('selected-run','draft-url-new'),baseline:run('baseline-run','seed-url-new'),
-      samples:[{name:'training',currency:'USD',candidate_coverage:{evaluated_symbols:1},baseline_coverage:{evaluated_symbols:1},partial:true,
-        variants:[{name:'sma-pair',candidate:{net_pnl:5,account_model:'independent-fixed-notional'},
-          baseline:{net_pnl:2,account_model:'independent-fixed-notional'},delta:{net_pnl:3}}]}]};
-  }
   const id=url.split('/folders/')[1];
   if(id) return {source:{...sources.find(s=>s.id===id),revision:frozenRevision},run:batch.runs.find(s=>s.source===id)};
   return batch;
 }
+const windowEvents = {};
 const context = {
   Date, Intl,
   document:{getElementById:get,createElement:tag=>new Element(tag),createDocumentFragment:()=>new Element('fragment'),querySelectorAll:()=>tabs},
-  window:{location:{href:'http://localhost/experiments',search:''},history:{replaceState(){}},addEventListener(){},requestAnimationFrame(callback){callback()},devicePixelRatio:1},
+  window:{location:{href:'http://localhost/experiments',origin:'http://localhost',search:''},history:{replaceState(){}},addEventListener(name, callback){windowEvents[name] = callback;},requestAnimationFrame(callback){callback()},devicePixelRatio:1},
   localStorage:{getItem(){return null;},setItem(){}},
   URL,URLSearchParams,crypto:{randomUUID:()=> 'browser-request-key-'+(++keyCounter)},api,
-  setInterval(fn){poll=fn; return 1;},clearInterval(){},console,
+  setInterval(fn){poll=fn; return 1;},clearInterval(){},setTimeout(){return 2;},clearTimeout(){},console,
 };
 const flush = async()=>{for(let i=0;i<8;i++) await new Promise(resolve=>setImmediate(resolve));};
 const descendants = el => [el,...el.children.flatMap(descendants)];
 const folder = id => descendants(get('exp-folders')).find(el=>el.tag==='button' && descendants(el).some(c=>c.textContent===id));
+const harnessFrame = () => get('exp-harness-host').firstChild;
+const reportHarness = (frame, source, status = 'ready', error) => windowEvents.message({
+  origin: 'http://localhost', source: frame.contentWindow, data: {type: 'experiment-harness', source, status, error},
+});
 const folderIds = () => descendants(get('exp-folders')).filter(el=>el.tag==='button').map(el=>descendants(el).find(c=>c.tag==='small').textContent);
 vm.runInNewContext(fs.readFileSync(__dirname+'/static/experiments.js','utf8'),context);
 
@@ -202,6 +173,18 @@ vm.runInNewContext(fs.readFileSync(__dirname+'/static/experiments.js','utf8'),co
   assert.equal(get('exp-doc-count').textContent,'');
   await get('exp-doc-writeup').events.click();
   assert.equal(get('exp-writeup').hidden,false);
+  workspaceDocuments.set('442-repaint', {writeup:{content:'Workspace writeup',sha256:'draft-writeup'},
+    plan:{content:'Workspace plan',sha256:'draft-plan'}});
+  const sourceTab = tabs.find(tab => tab.dataset.expTab === 'source');
+  await sourceTab.events.click();
+  assert.ok(descendants(get('exp-writeup')).some(el => el.textContent === 'Workspace writeup'));
+  assert.equal(get('exp-writeup-tools').hidden, true);
+  await get('exp-doc-plan').events.click();
+  assert.ok(descendants(get('exp-plan')).some(el => el.textContent === 'Workspace plan'));
+  assert.match(get('exp-provenance').textContent, /Plan draft-plan/);
+  await get('exp-workspace-documents-toggle').events.click();
+  assert.ok(descendants(get('exp-plan')).some(el => el.textContent === 'plan text'));
+  await get('exp-doc-writeup').events.click();
   get('exp-writeup-edit').events.click();
   assert.equal(get('exp-writeup-markdown').value, 'source text');
   assert.equal(get('exp-writeup').hidden, true);
@@ -240,67 +223,29 @@ vm.runInNewContext(fs.readFileSync(__dirname+'/static/experiments.js','utf8'),co
   resolve(sources[1]); await late; await flush(); deferred=null;
   assert.equal(get('exp-title').textContent,'Source 406');
 
-  pendingWorkspace={id:'406-ema',promise:new Promise(r=>resolve=r)};
-  const lateWorkspace=tabs.find(t=>t.dataset.expTab==='adjustments').events.click();
-  await folder('167-stochastic').events.click(); await flush();
-  resolve(workspace('406-ema')); await lateWorkspace; await flush(); pendingWorkspace=null;
-  assert.equal(get('exp-workspace-notes').textContent,'Draft for 167-stochastic');
-  assert.ok(descendants(get('exp-workspace-conversation')).some(el=>el.textContent==='<script>strategy</script>'));
-  assert.ok(!descendants(get('exp-workspace-conversation')).some(el=>el.tag==='script'));
-  assert.equal(get('exp-workspace-status').textContent,'');
-  assert.equal(get('exp-workspace-save').disabled,false);
-  assert.equal(get('exp-coding-prompt').disabled,false);
-  assert.equal(get('exp-coding-generate').disabled,false);
-  const beforeSave=calls.length;
-  await get('exp-workspace-save').events.click();
-  assert.equal(calls.length,beforeSave);
-  assert.match(get('exp-workspace-error').textContent,/Enter a revision name/);
-  const reply = descendants(get('exp-workspace-conversation')).find(el=>el.tag==='button' && el.textContent==='Reply');
-  reply.events.click();
-  assert.equal(get('exp-coding-reply').hidden,false);
-  assert.equal(get('exp-coding-question').textContent,question);
-  get('exp-coding-clear-reply').events.click();
-  assert.equal(get('exp-coding-reply').hidden,true);
-  reply.events.click();
-  get('exp-coding-prompt').value='The formation bars are available in the replay export.';
-  get('exp-coding-prompt').events.input();
-  await get('exp-coding-form').events.submit({preventDefault(){}});
-  const submitted = calls.find(call=>call.url.endsWith('/workspace/jobs') && call.options.method==='POST');
-  assert.deepEqual(JSON.parse(submitted.options.body),{revision_id:'draft-167-stochastic',instruction:`Reply to the open question:\n${question}\n\nMy answer:\nThe formation bars are available in the replay export.`,fix:false});
-  assert.equal(get('exp-coding-prompt').value,'');
-  assert.equal(get('exp-coding-reply').hidden,true);
-  assert.equal(get('exp-coding-status').textContent,'Assistant is working…');
-  Object.assign(codingJobs[0], {state:'completed', selected:1, candidate_id:'generated-167'});
-  draftIds.set('167-stochastic','generated-167');
-  await poll(); await flush();
-  assert.match(get('exp-workspace-revision').textContent,/generated-167/);
-  assert.ok(descendants(get('exp-coding-jobs')).some(el=>el.textContent==='Redo'));
-  get('exp-coding-prompt').value='Unsent original draft';
-  get('exp-coding-prompt').events.input();
-  await get('exp-adjustment-new-session').events.click();
-  const sessionList = get('exp-adjustment-sessions');
-  assert.deepEqual(sessionList.children.map(button=>button.textContent),['Review TER replay','Original session']);
-  assert.equal(sessionList.children[0].attributes['aria-current'],'true');
-  assert.equal(get('exp-chat-title').textContent,'Review TER replay');
-  assert.equal(get('exp-chat-empty').hidden,false);
-  get('exp-session-search').value='original';
-  get('exp-session-search').events.input();
-  assert.equal(sessionList.children[0].hidden,true);
-  assert.equal(sessionList.children[1].hidden,false);
-  get('exp-session-search').value='';
-  get('exp-session-search').events.input();
-  assert.equal(get('exp-workspace-conversation').children.length,0);
-  assert.equal(get('exp-coding-jobs').children.length,0);
-  assert.equal(get('exp-coding-prompt').value,'');
-  assert.ok(calls.some(call=>call.url.endsWith('/workspace/jobs?session_id=' + 'a'.repeat(32))));
-  await sessionList.children[1].events.click();
-  assert.equal(sessionList.children[1].attributes['aria-current'],'true');
-  assert.equal(sessionList.children[0].attributes['aria-current'],'false');
-  assert.equal(get('exp-coding-prompt').value,'Unsent original draft');
-  assert.ok(descendants(get('exp-workspace-conversation')).some(el=>el.textContent===question));
-  get('exp-run-scope').value='all'; get('exp-run-scope').events.change();
+  await tabs.find(t=>t.dataset.expTab==='adjustments').events.click();
+  const firstFrame = harnessFrame();
+  assert.equal(firstFrame.src, '/deepseek/#experiment=406-ema');
+  assert.equal(firstFrame.hidden, true);
+  await folder('167-stochastic').events.click();
+  const secondFrame = harnessFrame();
+  assert.equal(secondFrame.src, '/deepseek/#experiment=167-stochastic');
+  reportHarness(firstFrame, '167-stochastic');
+  assert.equal(secondFrame.hidden, true);
+  reportHarness(secondFrame, '167-stochastic', 'error', 'Workspace unavailable');
+  assert.equal(get('exp-harness-status').textContent, 'Workspace unavailable');
+  assert.equal(get('exp-harness-reload').hidden, false);
+  get('exp-harness-reload').events.click();
+  const reloadedFrame = harnessFrame();
+  assert.notEqual(reloadedFrame, secondFrame);
+  reportHarness(reloadedFrame, '167-stochastic');
+  assert.equal(reloadedFrame.hidden, false);
+  assert.equal(get('exp-harness-backtest').disabled, false);
+  await tabs.find(t=>t.dataset.expTab==='positions').events.click();
+  await tabs.find(t=>t.dataset.expTab==='adjustments').events.click();
+  assert.equal(harnessFrame(), reloadedFrame);
   await folder('406-ema').events.click();
-  assert.equal(get('exp-workspace-notes').textContent,'Draft for 406-ema');
+  assert.equal(harnessFrame().src, firstFrame.src);
   await tabs.find(t=>t.dataset.expTab==='positions').events.click();
 
   get('exp-start').value='2022-01-01';
@@ -348,6 +293,73 @@ vm.runInNewContext(fs.readFileSync(__dirname+'/static/experiments.js','utf8'),co
     get('exp-chart-close').events.click();
   }
   assert.deepEqual(mounted,['NVDA','NVDA']);
+
+  batch.request.holdout_start = '2020-10-01';
+  get('exp-sample').value = 'holdout';
+  await get('exp-sample').events.change();
+  const holdoutTrades = descendants(get('exp-table').parts.tbody).filter(el => el.tag === 'button');
+  const holdoutChart = holdoutTrades[1].events.click();
+  assert.equal(get('exp-chart-copy-link').hidden, false);
+  let tradeUrl;
+  context.navigator = {clipboard:{async writeText(value) { tradeUrl = value; }}};
+  await get('exp-chart-copy-link').events.click();
+  assert.equal(get('exp-chart-link-status').textContent, 'Trade link copied.');
+  assert.deepEqual(Object.fromEntries(new URL(tradeUrl).searchParams), {
+    batch:'batch-one', folder:'406-ema', tab:'trades', sample:'holdout', symbol:'NVDA', record:'202',
+  });
+  context.navigator.clipboard.writeText = async () => { throw new Error('Clipboard denied'); };
+  await get('exp-chart-copy-link').events.click();
+  assert.equal(get('exp-chart-link').hidden, false);
+  assert.equal(get('exp-chart-link').selected, true);
+  assert.equal(get('exp-chart-link').value, tradeUrl);
+
+  const savedTrade = {symbol:'NVDA', cursor:202, record_kind:'holdout-trades',
+    action:'BUY', entry_date:'2020-11-02', entry_price:125, qty:10};
+  chartResponses.get('NVDA').resolve({symbol:'NVDA', record:savedTrade});
+  await holdoutChart;
+  assert.deepEqual(JSON.parse(get('exp-chart-record').textContent), savedTrade);
+  get('exp-chart-dialog').close();
+  get('exp-sample').value = 'training';
+
+  const linkedElements = new Map();
+  const linked = id => {
+    if (!linkedElements.has(id)) linkedElements.set(id, new Element());
+    return linkedElements.get(id);
+  };
+  linked('exp-table').parts = {thead:new Element('thead'), tbody:new Element('tbody')};
+  linked('exp-data-errors').parts = {pre:new Element('pre')};
+  linked('exp-market').value = 'us';
+  linked('exp-filter').value = 'all';
+  const linkedWindow = {...context.window, location:new URL(tradeUrl), addEventListener(){},
+    history:{replaceState(_state, _title, url) { linkedWindow.location = new URL(url); }}};
+  const linkedCalls = [];
+  vm.runInNewContext(fs.readFileSync(__dirname+'/static/experiments.js','utf8'), {
+    ...context,
+    document:{...context.document, getElementById:linked, querySelectorAll:()=>[]},
+    window:linkedWindow,
+    setInterval(){},
+    api(url, options) {
+      linkedCalls.push(url);
+      if (url.includes('/records?kind=holdout-trades')) {
+        return Promise.resolve({rows:[{symbol:'NVDA', cursor:201}], total:2, next:201});
+      }
+      return api(url, options);
+    },
+  });
+  await flush();
+  assert.equal(linked('exp-chart-dialog').open, true);
+  assert.equal(linked('exp-sample').value, 'holdout');
+  assert.equal(linked('exp-history').children.at(-1).value, 'batch-one');
+  assert.ok(linkedCalls.includes('/api/experiments/runs/batch-one/folders/406-ema/chart?symbol=NVDA&record=202'));
+  assert.equal(linkedCalls.filter(url => url.includes('/records?')).length, 1);
+  chartResponses.get('NVDA').resolve({symbol:'NVDA', record:savedTrade});
+  await flush();
+  assert.match(linked('exp-chart-status').textContent, /BUY 125 on 2020-11-02/);
+  assert.deepEqual(JSON.parse(linked('exp-chart-record').textContent), savedTrade);
+  linked('exp-chart-dialog').close();
+  assert.equal(linkedWindow.location.searchParams.get('tab'), 'trades');
+  assert.equal(linkedWindow.location.searchParams.has('record'), false);
+  delete batch.request.holdout_start;
 
   // Folder runs sort by descending Net P&L; unrun folders follow in catalog order.
   assert.deepEqual(folderIds(),['167-stochastic','406-ema','442-repaint']);
@@ -415,13 +427,8 @@ vm.runInNewContext(fs.readFileSync(__dirname+'/static/experiments.js','utf8'),co
   await folder('167-stochastic').events.click(); await flush();
   assert.match(get('exp-table-note').textContent,/predates trade simulation/);
   assert.equal(get('exp-export').hidden,false);
-  const beforeFrozen=calls.length;
   await tabs.find(t=>t.dataset.expTab==='adjustments').events.click(); await flush();
-  assert.ok(calls.length>beforeFrozen);
-  assert.equal(get('exp-workspace-frozen').hidden,false);
-  assert.match(get('exp-workspace-frozen-pins').textContent,/Source adapter.*Writeup.*Plan/);
-  assert.equal(get('exp-workspace-notes').textContent,'Draft for 167-stochastic');
-  assert.equal(get('exp-coding-prompt').disabled,false);
+  assert.equal(harnessFrame().src, '/deepseek/#experiment=167-stochastic');
   // 2026-11-18 02:30 UTC is 21:30 in New York on 2026-11-17, after the cash close.
   context.window.__experimentClock = () => new Date('2026-11-18T02:30:00Z');
   Object.assign(batch.request, {market:'us', end_date:'2026-11-18', slippage_pct:0.0005, txn_cost_pct:null});
@@ -441,52 +448,55 @@ vm.runInNewContext(fs.readFileSync(__dirname+'/static/experiments.js','utf8'),co
   assert.equal(get('exp-frozen').hidden,true);
   assert.equal(get('exp-run-id').textContent,'');
   assert.equal(get('exp-export').hidden,true);
-  // One URL schedules generation, retains errors/retry, then exposes a selected-source run.
+  // One URL adds a folder that shows generation state, retries in place, then runs.
   const runsBefore=calls.filter(c=>c.url==='/api/experiments/runs' && c.options.method==='POST').length;
+  sources.push({id:'url-new',number:0,title:'https://youtube.com/watch?v=example',origin:'url',availability:'blocked',
+    kind:'blocked',scope:'Generated source and integration plan',blocker:'Waiting',parameters:{},assumptions:[],limitations:[],
+    import_state:'queued',import_stage:'queued',pending:true,retryable:false,video_url:null});
   get('exp-import-url').value='https://youtube.com/watch?v=example';
   await get('exp-import-form').events.submit({preventDefault(){}}); await flush();
   assert.equal(get('exp-import-submit').disabled,false);
-  assert.match(get('exp-import-status').textContent,/queued/);
   assert.deepEqual(JSON.parse(calls.find(c=>c.url==='/api/experiments/imports' && c.options.method==='POST').options.body),{url:'https://youtube.com/watch?v=example'});
   assert.equal(calls.filter(c=>c.url==='/api/experiments/runs' && c.options.method==='POST').length,runsBefore);
-  Object.assign(importJobs[0],{state:'blocked',stage:'failed',error:'Source not accessible'});
-  await poll(); await flush();
-  assert.equal(get('exp-import-message').textContent,'Source not accessible');
-  const retry=descendants(get('exp-import-list')).find(el=>el.tag==='button' && el.textContent==='Retry');
-  assert.ok(retry); await retry.events.click(); await flush();
+  assert.ok(descendants(folder('url-new')).some(el=>el.textContent==='queued · 0% estimated'));
+  assert.equal(get('exp-import-state').hidden,false);
+  assert.equal(get('exp-import-cancel').hidden,false);
+  assert.equal(get('exp-delete').hidden,true);
+  Object.assign(sources.at(-1),{availability:'blocked',blocker:'Source not accessible',import_state:'blocked',import_stage:'failed',
+    import_message:'Source not accessible',pending:false,retryable:true});
+  await folder('406-ema').events.click(); await flush();
+  await folder('url-new').events.click(); await flush();
+  assert.equal(get('exp-blocker').textContent,'Source not accessible');
+  assert.equal(get('exp-import-cancel').hidden,true);
+  assert.equal(get('exp-import-retry').hidden,false);
+  assert.equal(get('exp-writeup-tools').hidden,true);
+  assert.ok(descendants(get('exp-writeup')).some(el=>el.textContent==='No writeup was generated.'));
+  await get('exp-import-retry').events.click(); await flush();
   assert.ok(calls.some(c=>c.url.endsWith('/imports/url-new/retry')));
-  sources.push(source('url-new',0,{title:'<svg onload=alert(1)>',rule_spec:{version:1},
-    video_url:'/api/experiments/sources/url-new/video'}));
-  Object.assign(importJobs[0],{state:'completed',stage:'completed',error:null,source_id:'url-new',
-    files:['writeup.md','33ai-integration.md','video.mp4'],message:'Generated'});
-  await poll(); await flush();
-  assert.equal(get('exp-import-open').hidden,false);
-  assert.equal(get('exp-import-video').hidden,false);
-  assert.equal(get('exp-import-files').children[0].href,'/api/experiments/imports/url-new/files/writeup.md');
-  await get('exp-import-open').events.click(); await flush();
+  Object.assign(sources.at(-1),{availability:'ready',kind:'trades',markets:['us','ph'],blocker:null,
+    rule_spec:{version:1},import_state:'completed',import_stage:'completed',pending:false,retryable:false,
+    title:'<svg onload=alert(1)>',video_url:'/api/experiments/sources/url-new/video',writeup:'generated text',
+    plan:'generated plan',writeup_sha256:'w',plan_sha256:'p',parameters:{},assumptions:[],limitations:[]});
+  await folder('url-new').events.click(); await flush();
   assert.equal(get('exp-title').textContent,'<svg onload=alert(1)>');
   assert.equal(get('exp-source-video').hidden,false);
   assert.equal(get('exp-source-video').src,'/api/experiments/sources/url-new/video');
   assert.equal(get('exp-run-scope').value,'selected');
   assert.equal(get('exp-run').textContent,'Start selected experiment');
+  assert.equal(get('exp-import-state').hidden,false);
   assert.ok(!descendants(get('exp-selected')).some(el=>el.tag==='svg'));
   await get('exp-form').events.submit({preventDefault(){}}); await flush();
   const selectedPost=calls.filter(c=>c.url==='/api/experiments/runs' && c.options.method==='POST').at(-1);
   assert.deepEqual(JSON.parse(selectedPost.options.body).source_ids,['url-new']);
   assert.deepEqual(folderIds(),['url-new']);
   await tabs.find(t=>t.dataset.expTab==='adjustments').events.click(); await flush();
-  assert.equal(get('exp-coding-prompt').disabled,false);
-  assert.equal(get('exp-workspace-backtest').disabled,false);
+  reportHarness(harnessFrame(), 'url-new');
+  assert.equal(get('exp-harness-backtest').disabled,false);
   get('exp-run-scope').value='all'; get('exp-run-scope').events.change();
-  await get('exp-workspace-backtest').events.click(); await flush();
+  await get('exp-harness-backtest').events.click(); await flush();
   const backtest = calls.filter(c=>c.url==='/api/experiments/runs' && c.options.method==='POST').at(-1);
   assert.deepEqual(JSON.parse(backtest.options.body).revision,{source_id:'url-new',revision_id:'draft-url-new',bundle_hash:'frozen-hash'});
   assert.deepEqual(JSON.parse(backtest.options.body).source_ids,['url-new']);
-  assert.ok(descendants(get('exp-comparison-results')).some(el=>el.textContent==='Partial symbol coverage'));
-  assert.ok(descendants(get('exp-comparison-results')).some(el=>el.textContent==='sma-pair'));
-  assert.ok(descendants(get('exp-comparison-links')).some(el=>el.href==='/experiments?batch=baseline-run&folder=url-new'));
-  await get('exp-comparison-start').events.click();
-  assert.equal(JSON.parse(calls.find(c=>c.url.endsWith('/comparison') && c.options.method==='POST').options.body).baseline_id,'seed-url-new');
   const submitCount = () => calls.filter(c=>c.url==='/api/experiments/runs' && c.options.method==='POST');
   const savedNative = {label:'custom code', kind:'trades', scope:'Frozen native fixture',
     code_sha256:'pinned', requirements:['1h']};
@@ -508,6 +518,33 @@ vm.runInNewContext(fs.readFileSync(__dirname+'/static/experiments.js','utf8'),co
   assert.match(get('exp-chart-title').textContent,/SPY · 1h · training · custom code/);
   assert.equal(get('exp-chart-entry').hidden,true);
   assert.equal(get('exp-chart-entry-jump').hidden,true);
+  assert.equal(get('exp-chart-copy-link').hidden,true);
+  assert.equal(get('exp-chart-trade-data').hidden,true);
+  get('exp-chart-dialog').close();
+
+  // A saved trade lands on its own setup: other zones, and the months of
+  // candles around them, are one selector away instead of painted at once.
+  const organizedSpec = {implementation:'custom code', timeframes:['1h','15m'], sample:'training', panels:[
+    {id:'fvg-1h', title:'1h formation', interval:'1h', zones:[{zone_id:'z-1'},{zone_id:'z-2'}],
+      markers:[{zone_id:'z-1'},{zone_id:'z-2'}]},
+    {id:'fvg-retests', title:'15m returns', interval:'15m', zones:[{zone_id:'z-1'}], markers:[{zone_id:'z-1'}]},
+  ], candles:{'1h':[1,9,11,13,20].map(day=>({time:day*86400}))}};
+  const savedTradeChart = get('exp-chart-open').events.click(); await flush();
+  chartResponses.get('SPY').resolve({custom_chart:organizedSpec, record:{symbol:'SPY', entry_time:11*86400, exit_time:12*86400,
+    evidence:{zone_id:'z-1', formed_at:10*86400}}, coverage:{}});
+  await savedTradeChart;
+  const organized = customMounted.at(-1).spec;
+  assert.deepEqual(organized.panels.map(panel=>[panel.zones.length, panel.markers.length]), [[1,1],[1,1]]);
+  assert.deepEqual(organized.candles['1h'].map(bar=>bar.time), [1,9,11,13].map(day=>day*86400));
+  const organizerSummary = descendants(get('exp-chart-tools')).find(el=>String(el.className).includes('exp-chart-organizer-summary'));
+  assert.match(organizerSummary.textContent, /2 panels · 4 annotations · this trade setup/);
+  const [showSelect, panelSelect, rangeSelect] = descendants(get('exp-chart-tools')).filter(el=>el.tag==='select');
+  panelSelect.value='1h'; panelSelect.events.change();
+  assert.deepEqual(customMounted.at(-1).spec.panels.map(panel=>panel.id), ['fvg-1h']);
+  rangeSelect.value='run'; rangeSelect.events.change();
+  assert.equal(customMounted.at(-1).spec.candles['1h'].length, 5);
+  showSelect.value='all'; showSelect.events.change();
+  assert.deepEqual(customMounted.at(-1).spec.panels.map(panel=>panel.zones.length), [2,1]);
   get('exp-chart-dialog').close();
   await tabs.find(t=>t.dataset.expTab==='trades').events.click(); await flush();
   const tradeEntry = descendants(get('exp-table').parts.tbody).filter(el=>el.tag==='button');
@@ -537,11 +574,13 @@ vm.runInNewContext(fs.readFileSync(__dirname+'/static/experiments.js','utf8'),co
   assert.equal(get('exp-chart-entry-missing').hidden,false);
   get('exp-chart-dialog').close();
   delete sources[0].native;
+  await poll(); await flush();
   get('exp-run-scope').value='custom'; get('exp-run-scope').events.change();
   assert.equal(get('exp-run').disabled,true);
   assert.equal(get('exp-run').textContent,'Custom code unavailable');
   const custom = ['048','056','110','145','353','406'].map(id=>source(id+'-custom',Number(id),{native:{label:'custom code'}}));
   sources.push(...custom);
+  await poll(); await flush();
   get('exp-search').value='nonmatching folder'; get('exp-search').events.input();
   get('exp-run-scope').value='all'; get('exp-run-scope').events.change();
   assert.equal(get('exp-run').textContent,'Start all folders');
@@ -577,8 +616,10 @@ vm.runInNewContext(fs.readFileSync(__dirname+'/static/experiments.js','utf8'),co
   }
   sources.push(xau);
   batch.runs.push({source:xau.id,state:'completed',summary:saved});
+  batch.sources = (batch.sources || []).concat(xau);
   get('exp-filter').value='all';
   get('exp-history').value=batch.id; await get('exp-history').events.change(); await flush();
+  await poll(); await flush();
   await folder(xau.id).events.click(); await flush();
   await tabs.find(t=>t.dataset.expTab==='performance').events.click(); await flush();
   const qualifiedNames = Object.keys(saved.variants).filter(n=>n.endsWith('-sweep-bos'));
@@ -590,5 +631,64 @@ vm.runInNewContext(fs.readFileSync(__dirname+'/static/experiments.js','utf8'),co
   assert.equal(statValue('Win rate'),'50%');
   assert.ok(descendants(folder(xau.id)).some(e=>String(e.textContent).includes('best of 4: 1h FVG · 15m rejection')));
   assert.equal(Object.keys(saved.variants).length,8);
-  console.log('Experiments client: archive, URL generation/retry, selected replay, workspace and stale-response checks passed');
+
+  const activeImport = {id:'url-active',number:0,title:'https://youtu.be/active',origin:'url',availability:'blocked',
+    kind:'blocked',scope:'Generated source and integration plan',blocker:'Drafting the writeup',parameters:{},
+    assumptions:[],limitations:[],import_state:'generating',import_stage:'video-analyzer',
+    import_message:'Drafting the writeup',pending:true,retryable:false,video_url:null};
+  sources.push(activeImport);
+  const reloadedElements = new Map();
+  const reloaded = id => {
+    if (!reloadedElements.has(id)) reloadedElements.set(id,new Element());
+    return reloadedElements.get(id);
+  };
+  Object.entries({'exp-market':'us','exp-start':'2020-01-01','exp-end':'2021-01-01','exp-capital':'100000',
+    'exp-notional':'10000','exp-slippage':'0.05','exp-cost':'','exp-symbols':'','exp-end-policy':'keep-open',
+    'exp-filter':'all','exp-run-scope':'all'}).forEach(([k,v])=>reloaded(k).value=v);
+  let reloadPoll, catalogCalls=0;
+  vm.runInNewContext(fs.readFileSync(__dirname+'/static/experiments.js','utf8'),{
+    ...context,
+    document:{...context.document,getElementById:reloaded,querySelectorAll:()=>[]},
+    window:{...context.window, location:{href:'http://localhost/experiments',origin:'http://localhost',
+      search:'?folder=url-active'},history:{replaceState(){}}},
+    localStorage:{getItem:()=> batch.id,setItem(){}},
+    setInterval(fn){reloadPoll=fn; return 2;},
+    api(url,options) {
+      catalogCalls += url === '/api/experiments/catalog' ? 1 : 0;
+      if (url === '/api/experiments/runs' && !options?.method) return Promise.resolve({batches:[batch]});
+      return api(url,options);
+    },
+  });
+  await flush();
+  assert.equal(reloaded('exp-title').textContent,'https://youtu.be/active');
+  assert.equal(reloaded('exp-import-state').hidden,false);
+  assert.match(reloaded('exp-import-detail-status').textContent,/generating · video analyzer · 40% estimated/i);
+  assert.equal(reloaded('exp-import-cancel').hidden,false);
+  assert.equal(reloaded('exp-delete').hidden,true);
+  assert.equal(reloaded('exp-source-text').hidden,false);
+  assert.equal(reloaded('exp-writeup-tools').hidden,true);
+  assert.equal(reloaded('exp-writeup-error').hidden,true);
+  assert.ok(descendants(reloaded('exp-writeup')).some(el => /writeup will appear here/.test(el.textContent)));
+  await reloaded('exp-doc-plan').events.click();
+  assert.ok(descendants(reloaded('exp-plan')).some(el => /integration plan will appear here/.test(el.textContent)));
+  await reloaded('exp-doc-writeup').events.click();
+  assert.ok(!calls.some(c=>c.url.startsWith('/api/experiments/sources/url-active/')));
+  assert.ok(descendants(reloaded('exp-folders')).some(el=>el.textContent==='generating · video analyzer · 40% estimated'));
+  Object.assign(activeImport,{import_state:'preparing',import_stage:'additional-frames'});
+  await reloadPoll(); await flush();
+  assert.match(reloaded('exp-import-detail-status').textContent,/additional frames · 80% estimated/);
+  Object.assign(activeImport,{import_state:'completed',import_stage:'completed',availability:'ready',kind:'trades',
+    markets:['us','ph'],blocker:null,import_message:'Generated',pending:false,retryable:false,
+    writeup:'Published video writeup',plan:'Published integration plan'});
+  writeupVersions.set('url-active',[{version:1,content:activeImport.writeup,sha256:'published',chars:23,lines:1}]);
+  await reloadPoll(); await flush();
+  assert.match(reloaded('exp-import-detail-status').textContent,/completed · 100%$/);
+  assert.equal(reloaded('exp-import-cancel').hidden,true);
+  assert.equal(reloaded('exp-delete').hidden,false);
+  assert.equal(reloaded('exp-writeup-tools').hidden,false);
+  assert.match(reloaded('exp-writeup-status').textContent,/Version 1.*Current/);
+  assert.ok(descendants(reloaded('exp-writeup')).some(el => el.textContent === 'Published video writeup'));
+  await reloaded('exp-doc-plan').events.click();
+  assert.ok(descendants(reloaded('exp-plan')).some(el => el.textContent === 'Published integration plan'));
+  console.log('Experiments client: archive, video folders, delete, reload, selected replay, workspace and stale-response checks passed');
 })().catch(error=>{console.error(error);process.exitCode=1;});
