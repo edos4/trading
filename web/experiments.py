@@ -13,12 +13,14 @@ from fastapi.responses import FileResponse, HTMLResponse, JSONResponse, Streamin
 from pydantic import BaseModel, ConfigDict, Field, TypeAdapter, ValidationError
 
 from analysis.experiment_portfolio import cash_portfolios
+from config import settings
 from core.experiments import adapters
 from core.experiments.coding_context import MAX_INSTRUCTION_CHARS, RunReference
 from core.experiments.coding_usage import CodingUsage
 from core.experiments.comparisons import comparison_detail, start_comparison
-from core.experiments.contracts import BatchRequest, CheckpointName, ExpectedParent, RevisionId, Sha256
+from core.experiments.contracts import BatchRequest, CheckpointName, ExpectedParent, RevisionId, Sha256, SourceId
 from core.experiments.git_export import GitExporter
+from core.experiments.harness import harness_documents, open_harness_workspace, snapshot_harness_strategy
 from core.experiments.service import get_service
 from core.experiments.store import Conflict
 from core.experiments.writeups import MAX_CONTENT, VersionNumber, WriteupEdit, WriteupMetadata, WriteupStorageError
@@ -284,6 +286,30 @@ def register_experiment_routes(app, templates, ctx) -> None:
     def api_workspace(source_id: str, session_id: RevisionId | None = None, _user: str = Depends(require_login)):
         try:
             return get_service().workspace_detail(source_id, session_id)
+        except Exception as exc:
+            return _failure(exc)
+
+    @app.post("/api/experiments/sources/{source_id}/harness")
+    def api_harness_workspace(source_id: SourceId, _user: str = Depends(require_login)):
+        if not settings.deepseek_harness_url.strip():
+            raise HTTPException(status_code=503, detail="Configure DeepSeek Harness to open this workspace")
+        try:
+            return {"path": str(open_harness_workspace(get_service(), source_id))}
+        except Exception as exc:
+            return _failure(exc)
+
+    @app.post("/api/experiments/sources/{source_id}/harness/revision")
+    def api_harness_revision(source_id: SourceId, _user: str = Depends(require_login)):
+        try:
+            revision = snapshot_harness_strategy(get_service(), source_id)
+            return {"source_id": source_id, "revision_id": revision.revision_id, "bundle_hash": revision.bundle_hash}
+        except Exception as exc:
+            return _failure(exc)
+
+    @app.get("/api/experiments/sources/{source_id}/harness/documents")
+    def api_harness_documents(source_id: SourceId, _user: str = Depends(require_login)):
+        try:
+            return JSONResponse(harness_documents(get_service(), source_id), headers={"Cache-Control": "no-store"})
         except Exception as exc:
             return _failure(exc)
 

@@ -1,7 +1,7 @@
 # DeepSeek Harness (`dsh`) — the /deepseek agent UI
 
-Status: implemented and provisioned 2026-11-08. This document is the design
-record and the runbook; behavior changes must update it.
+The harness is available from `/deepseek` and from each folder's **Adjustments**
+tab on `/experiments`. This document covers host setup and operation.
 
 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (`dsh`) is an
 open-source agent harness: it reads and edits a workspace, runs commands, and
@@ -9,7 +9,7 @@ ships its own browser UI. The repo serves that UI same-origin under the existing
 web login, so it is reachable at `https://<tunnel-host>/deepseek` as well as on
 loopback.
 
-**It has no navbar entry, by request: open `/deepseek` by URL.** The proxy does
+**Open the general harness at `/deepseek` by URL.** The proxy does
 not depend on that label, and the page is deliberately absent from the navbar so
 it stays out of the operator's way — the Explorer/Backtest/Paper surface keeps
 its usual shape:
@@ -28,7 +28,7 @@ paper trader, backtester or pattern editor calls it, and an unconfigured
 | Fact | Consequence here |
 | --- | --- |
 | `dsh web` serves a local UI on a loopback port (3080) with **no auth of its own** — it trusts whoever can reach the socket. | Never exposed directly. `/deepseek` proxies it behind this app's login, and the proxy refuses anonymous callers. |
-| It is a full agent: reads/writes files, runs commands in the workspace. | Loopback + login only. It starts in the repo root, so its default workspace is this checkout. |
+| It is a full agent: reads/writes files, runs commands in the workspace. | Loopback + login only. It starts in `~/codes`. The Adjustments tab opens the selected experiment workspace. |
 | It ships its own session model: a per-process **launch token** exchanged for a signed, authority-bound cookie. | The launcher captures the token; the proxy replays it so a browser is signed in without anyone handling the credential. |
 | The upstream project is in **developer preview** and iterates fast. | A daily timer checks npm and updates it; a breaking change shows up as an error on the page (503/timeout), never as a broken trading run. |
 
@@ -37,8 +37,7 @@ paper trader, backtester or pattern editor calls it, and an unconfigured
 ```bash
 # 1. Install the CLI (node >= 20). The Hermes-bundled Node works and is what the
 #    unit picks up when no system node is on PATH.
-npm install --global --prefix ~/.local @deepseek-ai/dsh \
-  --allow-scripts=@deepseek-ai/dsh-subprocess-local,koffi,node-pty,@google/genai,protobufjs
+npm install --prefix ~/codes/deepseek-harness @deepseek-ai/dsh@0.2.2-rc.5
 
 # 2. Point the app at it (.env)
 DEEPSEEK_HARNESS_URL=http://127.0.0.1:3080
@@ -50,11 +49,17 @@ systemctl --user enable --now deepseek-harness.service
 
 `run_dsh.sh` is the supervisor: it launches `dsh web` on loopback with the
 browser authority named as a trusted host, truncates the launch-token file, and
-captures each new token from the startup line. It runs with the repo as the
-working directory on purpose — the harness uses that directory as its default
-workspace *and* reads its `.env` as a credential layer, so `DEEPSEEK_API_KEY`
-(already present for pattern editing) is what the harness authenticates with.
-No secret is copied anywhere else.
+captures each new token from the startup line. It prefers the install in
+`~/codes/deepseek-harness` and runs from `~/codes`. Model credentials come from
+the existing DSH home or service environment.
+
+For Experiments, the launcher also loads `web/deepseek_experiments/cordis.patch.yml`.
+The browser plugin opens the selected catalog source's working directory
+under `EXPERIMENTS_STORE_DIR/harness/` and shows that workspace's sessions.
+DSH stores the conversation history in its own home and uses the session's
+workspace as its default write scope. The browser filter is for navigation.
+The authenticated general harness remains an operator tool with its usual
+workspace picker and permissions.
 
 **Units** (host-local; kept out of `deploy/` deliberately, since this is a
 developer tool rather than a trading service):
@@ -86,7 +91,9 @@ ExecStart=%h/.local/bin/deepseek-harness-update
 ```
 
 The timer runs daily (`RandomizedDelaySec=30m`, `Persistent=true`); the updater
-installs a newer npm release only when one exists, then restarts the harness.
+was originally configured for the global CLI. The launcher now prefers the local
+install pinned above. Verify the browser plugin on a new version before
+updating the local install and restarting the harness.
 Logs: `journalctl --user -u deepseek-harness[-update]`.
 
 ## 3. The proxy contract (`web/deepseek_proxy.py`)
@@ -102,7 +109,7 @@ listener rather than assumed:
 | Strip the mount prefix | `/deepseek/api/x` → `/api/x`; the listener only serves origin-root routes. |
 | Keep redirects inside the mount | Absolute `Location` values are re-prefixed; the launch exchange's `location: ./` already resolves against the mount and is left alone. |
 | Rewrite cookie scope | The listener is plain loopback HTTP: its cookies are host-only `Path=/` with no `Secure`. They are narrowed to `Path=/deepseek/` and marked `Secure` when the browser leg is HTTPS, so the session cannot ride every request this origin serves. |
-| Forward upgrades | `/api/remote.mux` (the session mux) is bridged to the listener; handshake headers are regenerated per connection. |
+| Forward upgrades | `/api/remote.mux` (the session mux) is bridged to the listener; handshake headers are regenerated per connection. The proxy accepts upstream messages up to 16 MiB so history pages can exceed the WebSocket client's 1 MiB default. |
 | Admit the authority | `run_dsh.sh` passes `--trusted-host`, and `--public-url` advertises the address browsers actually use. |
 
 Two behaviours are this app's own, not the harness's:
@@ -140,34 +147,24 @@ not, and never linked from the navbar).
 | Real browser (`dsh` UI) | UI boots: workspace = the repo checkout, model button reads `DeepSeek V4 Flash` (the Command Code route — see §5) |
 | Agent turn (`dsh headless`) | answers (first verified on the DeepSeek route, which resolved `DEEPSEEK_API_KEY` from the repo `.env`; now on the Command Code route, §5) |
 
-## 5. Model provider: Command Code (default since 2026-11-08)
+## 5. Model provider and default
 
-The harness runs on **Command Code** (`https://commandcode.ai`, the `commandcode`
-CLI's own model gateway), not on the DeepSeek API. Everything below lives in the
-harness's own `$DSH_HOME` — the trading repo's `.env` and code are untouched.
+New sessions in the web harness default to **DeepSeek V4.1 Flash** via
+**Command Code** (`deepseek/deepseek-v4.1-flash`). This applies to every
+experiment folder's **Adjustments** tab and the standalone `/deepseek` page
+because both use the same web harness. The web launcher applies the default
+from `web/deepseek_experiments/cordis.patch.yml`. Existing sessions can retain
+their selected model.
+
+The Command Code gateway and its credentials are configured in `$DSH_HOME`.
 
 ```
 $DSH_HOME/cordis.patch.yml   # home-level patch: applies to *every* profile (web, headless, tui)
 $DSH_HOME/.env               # COMMANDCODE_API_KEY=… (0600)
 ```
 
-**Why pi-ai and not the built-in DeepSeek adapter.** The harness ships
-`dsh-llm-deepseek-api-key`, whose transport speaks **Anthropic Messages**
-(`baseURL` default `https://api.deepseek.com/anthropic`, wire path `/messages`).
-Commandcode *does* expose a Messages route at `/provider/v1/messages`, but it
-refuses the OSS/DeepSeek models:
-
-```json
-{"type":"error","error":{"type":"invalid_request_error","message":
- "Model \"deepseek/deepseek-v4-flash\" is not supported on this endpoint.
-  Use /provider/v1/chat/completions for OpenAI and OSS models."}}
-```
-
-Every commandcode model advertises `supported_endpoints: ["/chat/completions",
-"/responses"]`. So `DEEPSEEK_BASE_URL` is a dead end for these models, and the
-route is declared through `dsh-llm-pi-ai` with `api: openai-completions`. The
-built-in DeepSeek route stays mounted and still works against the real DeepSeek
-API, so switching back is a one-line edit.
+The harness uses `dsh-llm-pi-ai` with `api: openai-completions` to send
+requests to Command Code's `/provider/v1/chat/completions` endpoint.
 
 ```yaml
 # $DSH_HOME/cordis.patch.yml
@@ -181,15 +178,21 @@ API, so switching back is a one-line edit.
         baseURL: https://api.commandcode.ai/provider/v1
         apiKeyEnv: COMMANDCODE_API_KEY
         models:
-          - id: deepseek/deepseek-v4-flash
-            name: DeepSeek V4 Flash
+          - id: deepseek/deepseek-v4.1-flash
+            name: DeepSeek V4.1 Flash
             contextWindow: 1000000
-- id: agent-default-model
-  name: '@deepseek-ai/dsh-agent-default-model'
-  config:
-    provider: commandcode
-    model: deepseek/deepseek-v4-flash
+            input: [text, image]
 ```
+
+`input: [text, image]` tells the harness that this Command Code model can receive
+image attachments. Add it to the existing V4.1 Flash entry in the provider's
+model list. Reload the harness after restarting `deepseek-harness.service` to
+apply the host configuration.
+
+In **Experiments → Adjustments**, select **DeepSeek V4.1 Flash** in the model
+picker if the session is using a different model. Paste an image into the chat
+box, drop one onto it, or choose **+ → File**. Add a question about the image and
+send them together.
 
 Notes that save time:
 
@@ -215,8 +218,8 @@ Notes that save time:
 
 ```bash
 export DSH_HOME=~/.local/share/deepseek-harness/home   # plus node on PATH
-dsh web --dump-config | grep -A8 pi-ai        # the route is composed
-dsh web --dump-config | grep -A4 agent-default-model
+dsh web --patch "$PWD/web/deepseek_experiments/cordis.patch.yml" --dump-config \
+  | grep -A4 agent-default-model  # run from the trading checkout
 
 dsh headless "Reply with exactly: CC-OK"      # a real turn -> CC-OK
 ```
@@ -243,9 +246,10 @@ with `TRANSPORT: Connection error`; the live UI's model button reads
 **DeepSeek V4 Flash** (this route's display name, where the DeepSeek API route
 read `DeepSeek-V4.1-Flash`).
 
-**Revert:** delete `$DSH_HOME/cordis.patch.yml` (or just the
-`agent-default-model` entry to keep the route but not the default) and restart
-`deepseek-harness.service`. The DeepSeek route is untouched throughout.
+To change the default for new web sessions, edit `agent-default-model` in
+`web/deepseek_experiments/cordis.patch.yml` and restart
+`deepseek-harness.service`. Declare the chosen model in the provider catalog
+in `$DSH_HOME/cordis.patch.yml`.
 
 ## 6. Operating notes
 
@@ -261,5 +265,4 @@ read `DeepSeek-V4.1-Flash`).
 - **Restarting the web app does not disturb the harness**, and vice versa.
   Restarting the harness invalidates launch tokens only — the proxy picks up the
   new token from the file.
-- **Cost**: an agent turn spends DeepSeek API credit. The page is operator-driven;
-  nothing schedules prompts.
+- **Cost**: an agent turn on the default route uses Command Code credits.
