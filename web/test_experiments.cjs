@@ -56,7 +56,23 @@ async function api(url, options={}) {
   calls.push({url,options});
   if(url==='/api/experiments/imports' && !options.method) return {imports:importJobs.map(j=>({...j})),capabilities:{ready:true,message:'Ready'}};
   if(url==='/api/experiments/imports' && options.method==='POST') {
-    if(!importJobs.length) importJobs.push({id:'url-new',url:JSON.parse(options.body).url,state:'queued',stage:'queued',message:'Waiting',files:[]});
+    const body=JSON.parse(options.body);
+    if(String(body.urls || '').includes('bad')) {
+      const error=new Error('Some links could not be used');
+      error.errors=[{slot:2, value:'bad', reason:'Enter a video or TradingView link'}];
+      throw error;
+    }
+    if(body.batches) {
+      const created=body.batches.split(/\n\s*\n/).map((group,index)=>({id:`url-batch-${index+1}`,url:group.trim(),
+        state:'queued',stage:'queued',message:'Waiting',files:[]}));
+      importJobs.push(...created);
+      created.forEach(job=>sources.push(source(job.id,0,{import_state:'queued',import_stage:'queued',
+        pending:true,availability:'blocked',blocker:'Waiting'})));
+      return {jobs:created.map(job=>({...job})),reused:[]};
+    }
+    if(body.reuse && importJobs.length) return {...importJobs[0],
+      reused:[{identity:'youtube:one',import_id:importJobs[0].id,member_id:'s01',state:'published'}],reused_only:true};
+    if(!importJobs.length) { importJobs.push({id:'url-new',url:body.url ?? body.urls,state:'queued',stage:'queued',message:'Waiting',files:[]}); }
     return {...importJobs[0]};
   }
   if(url.startsWith('/api/experiments/imports/')) {
@@ -124,12 +140,15 @@ async function api(url, options={}) {
   return batch;
 }
 const windowEvents = {};
+const sessionStore = new Map([['exp-video:406-ema|s01', '7']]);
 const context = {
   Date, Intl,
   document:{getElementById:get,createElement:tag=>new Element(tag),createDocumentFragment:()=>new Element('fragment'),querySelectorAll:()=>tabs},
   window:{location:{href:'http://localhost/experiments',origin:'http://localhost',search:''},history:{replaceState(){}},addEventListener(name, callback){windowEvents[name] = callback;},requestAnimationFrame(callback){callback()},devicePixelRatio:1},
   localStorage:{getItem(){return null;},setItem(){}},
   URL,URLSearchParams,crypto:{randomUUID:()=> 'browser-request-key-'+(++keyCounter)},api,
+  fetch:async()=>({ok:true,text:async()=>'line one\nline two'}),
+  sessionStorage:{getItem:key=>sessionStore.get(key) ?? null,setItem:(key,value)=>sessionStore.set(key,String(value))},
   setInterval(fn){poll=fn; return 1;},clearInterval(){},setTimeout(){return 2;},clearTimeout(){},console,
 };
 const flush = async()=>{for(let i=0;i<8;i++) await new Promise(resolve=>setImmediate(resolve));};
@@ -215,6 +234,11 @@ vm.runInNewContext(fs.readFileSync(__dirname+'/static/experiments.js','utf8'),co
   assert.equal(get('exp-title').textContent,'<img src=x onerror=alert(1)>');
   assert.ok(!descendants(get('exp-selected')).some(el=>el.tag==='img'));
 
+  // A per-member video seek switches the shared player and keeps its own position.
+  sources[0].sources = [{member_id:'s01', kind:'video', state:'published', artifact_dir:'evidence/s01',
+    media:{path:'video.mp4'}, locators:{start:4}, url:'https://youtu.be/a'},
+    {member_id:'s02', kind:'pine', state:'published', artifact_dir:'evidence/s02',
+     metadata:{revision:2, visibility:'open', language_version:6}, url:'https://www.tradingview.com/script/x/'}];
   // A late source response must not replace a newer selection.
   let resolve;
   deferred={id:'442-repaint',promise:new Promise(r=>resolve=r)};
@@ -222,6 +246,16 @@ vm.runInNewContext(fs.readFileSync(__dirname+'/static/experiments.js','utf8'),co
   await folder('406-ema').events.click(); await flush();
   resolve(sources[1]); await late; await flush(); deferred=null;
   assert.equal(get('exp-title').textContent,'Source 406');
+  const memberPlay = descendants(get('exp-import-members')).find(el => el.tag === 'button' && el.textContent === 'Play s01');
+  await memberPlay.events.click(); await flush();
+  assert.equal(get('exp-source-video').src, '/api/experiments/imports/406-ema/files/evidence/s01/video.mp4');
+  // A member's saved playback position takes precedence over its start locator.
+  assert.equal(get('exp-source-video').currentTime, 7);
+  assert.equal(sessionStore.get('exp-video:406-ema|s01'), '7');
+  const pineView = descendants(get('exp-import-members')).find(el => el.tag === 'button' && el.textContent === 'View Pine lines');
+  pineView.events.click(); await flush();
+  assert.ok(descendants(get('exp-import-members')).some(el => el.tag === 'pre' && /1: line one/.test(el.textContent)));
+  assert.ok(descendants(get('exp-import-members')).some(el => /revision 2 · visibility open · Pine v6/.test(el.textContent)));
 
   await tabs.find(t=>t.dataset.expTab==='adjustments').events.click();
   const firstFrame = harnessFrame();
@@ -340,6 +374,10 @@ vm.runInNewContext(fs.readFileSync(__dirname+'/static/experiments.js','utf8'),co
     setInterval(){},
     api(url, options) {
       linkedCalls.push(url);
+      if (url.endsWith('/folders/406-ema')) {
+        return Promise.resolve({source:{...sources[0], revision:frozenRevision,
+          video_url:null, media_available:false}, run:batch.runs.find(r=>r.source==='406-ema')});
+      }
       if (url.includes('/records?kind=holdout-trades')) {
         return Promise.resolve({rows:[{symbol:'NVDA', cursor:201}], total:2, next:201});
       }
@@ -352,6 +390,16 @@ vm.runInNewContext(fs.readFileSync(__dirname+'/static/experiments.js','utf8'),co
   assert.equal(linked('exp-history').children.at(-1).value, 'batch-one');
   assert.ok(linkedCalls.includes('/api/experiments/runs/batch-one/folders/406-ema/chart?symbol=NVDA&record=202'));
   assert.equal(linkedCalls.filter(url => url.includes('/records?')).length, 1);
+  // A frozen batch shows the committed document, not the live writeup editor.
+  await linked('exp-doc-writeup').events.click(); await flush();
+  assert.ok(descendants(linked('exp-writeup')).some(el => el.textContent === 'source text'));
+  assert.equal(linked('exp-writeup-tools').hidden, true);
+  assert.match(linked('exp-writeup-status').textContent, /Documents used for this run/);
+  assert.ok(!linkedCalls.some(url => url.includes('/writeup/')));
+  // Missing or tampered frozen media hides the player but keeps the documents.
+  assert.equal(linked('exp-source-video').hidden, true);
+  assert.equal(linked('exp-video-empty').hidden, false);
+  assert.ok(descendants(linked('exp-writeup')).some(el => el.textContent === 'source text'));
   chartResponses.get('NVDA').resolve({symbol:'NVDA', record:savedTrade});
   await flush();
   assert.match(linked('exp-chart-status').textContent, /BUY 125 on 2020-11-02/);
@@ -456,7 +504,7 @@ vm.runInNewContext(fs.readFileSync(__dirname+'/static/experiments.js','utf8'),co
   get('exp-import-url').value='https://youtube.com/watch?v=example';
   await get('exp-import-form').events.submit({preventDefault(){}}); await flush();
   assert.equal(get('exp-import-submit').disabled,false);
-  assert.deepEqual(JSON.parse(calls.find(c=>c.url==='/api/experiments/imports' && c.options.method==='POST').options.body),{url:'https://youtube.com/watch?v=example'});
+  assert.deepEqual(JSON.parse(calls.find(c=>c.url==='/api/experiments/imports' && c.options.method==='POST').options.body),{urls:'https://youtube.com/watch?v=example'});
   assert.equal(calls.filter(c=>c.url==='/api/experiments/runs' && c.options.method==='POST').length,runsBefore);
   assert.ok(descendants(folder('url-new')).some(el=>el.textContent==='queued · 0% estimated'));
   assert.equal(get('exp-import-state').hidden,false);
@@ -690,5 +738,35 @@ vm.runInNewContext(fs.readFileSync(__dirname+'/static/experiments.js','utf8'),co
   assert.ok(descendants(reloaded('exp-writeup')).some(el => el.textContent === 'Published video writeup'));
   await reloaded('exp-doc-plan').events.click();
   assert.ok(descendants(reloaded('exp-plan')).some(el => el.textContent === 'Published integration plan'));
+  Object.assign(activeImport,{import_state:'awaiting_partial_decision',import_stage:'parked',availability:'blocked',
+    blocker:'1 of 2 sources ready',message:'1 of 2 sources ready',attempt:2,progress_revision:7,
+    sources:[{member_id:'s01',kind:'video',state:'ready',url:'https://youtu.be/a'},
+      {member_id:'s02',kind:'pine',state:'failed',url:'https://www.tradingview.com/script/x/',error:'Pine source unavailable'}]});
+  await reloadPoll(); await flush();
+  assert.equal(reloaded('exp-import-publish').hidden,false);
+  assert.equal(reloaded('exp-import-retry').textContent,'Retry incomplete sources');
+  assert.ok(descendants(reloaded('exp-import-members')).some(el=>/s02 · pine · failed/.test(el.textContent)));
+  await reloaded('exp-import-publish').events.click(); await flush();
+  const publishCall=calls.find(c=>c.url.endsWith('/publish-partial'));
+  assert.deepEqual(JSON.parse(publishCall.options.body),{attempt:2,progress_revision:7});
+  // Paste ergonomics: a blank line starts a folder, reuse is an explicit checkbox.
+  const lastImportPost = () => calls.filter(c=>c.url==='/api/experiments/imports' && c.options.method==='POST').at(-1);
+  get('exp-import-reuse').checked=true;
+  get('exp-import-url').value='https://youtu.be/one\n\nhttps://youtu.be/two';
+  await get('exp-import-form').events.submit({preventDefault(){}}); await flush();
+  assert.deepEqual(JSON.parse(lastImportPost().options.body),
+    {batches:'https://youtu.be/one\n\nhttps://youtu.be/two',reuse:true});
+  assert.match(get('exp-import-capabilities').textContent,/2 folders queued/);
+  assert.equal(get('exp-import-capabilities').hidden,false);
+  assert.ok(folderIds().every(id=>!id.startsWith('pending-')),'the queued row is replaced by the catalog');
+  get('exp-import-url').value='https://youtu.be/one';
+  await get('exp-import-form').events.submit({preventDefault(){}}); await flush();
+  assert.deepEqual(JSON.parse(lastImportPost().options.body),{urls:'https://youtu.be/one',reuse:true});
+  assert.match(get('exp-import-capabilities').textContent,/1 link already imported/);
+  get('exp-import-url').value='https://youtu.be/one\n2. bad';
+  await get('exp-import-form').events.submit({preventDefault(){}}); await flush();
+  assert.equal(get('exp-import-error').hidden,false);
+  assert.ok(descendants(get('exp-import-error'))
+    .some(el=>/Slot 2: Enter a video or TradingView link/.test(el.textContent)));
   console.log('Experiments client: archive, video folders, delete, reload, selected replay, workspace and stale-response checks passed');
 })().catch(error=>{console.error(error);process.exitCode=1;});

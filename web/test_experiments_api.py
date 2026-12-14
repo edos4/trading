@@ -623,6 +623,40 @@ def test_url_generation_auth_validation_files_and_selected_source(app_client, mo
     assert folder.json()["source"]["video_url"] == f"/api/experiments/sources/{job['id']}/video"
 
 
+def test_import_batches_and_reuse_flag(app_client, monkeypatch):
+    from core.experiments.imports import SourceImportService
+    from core.test_experiment_imports import Generator, preparer
+    from core.test_experiment_multi_source import URL_A, URL_B, URL_C
+
+    client, _, service = app_client
+    imports = SourceImportService(service.store, generator=Generator(), preparer=preparer)
+    service._imports = imports
+    submit, submit_batches = imports.submit, imports.submit_batches
+    monkeypatch.setattr(imports, "submit", lambda payload:submit(payload, background=False))
+    monkeypatch.setattr(imports, "submit_batches",
+                        lambda payload:submit_batches(payload, background=False))
+    # A blank line starts a folder; bullets and numbering are ignored.
+    response = client.post("/api/experiments/imports",
+                           json={"batches":f"- {URL_A}\n2) {URL_B}\n\n{URL_C}"})
+    assert response.status_code == 202, response.text
+    payload = response.json()
+    jobs = payload["jobs"]
+    assert [job["state"] for job in jobs] == ["completed", "completed"]
+    assert [len(job["sources"]) for job in jobs] == [2, 1]
+    assert payload["reused"] == []
+    assert client.post("/api/experiments/imports", json={"batches":"   "}).status_code == 400
+    too_many = "\n\n".join(f"https://www.youtube.com/watch?v=dddddddddd{i}" for i in range(5))
+    assert client.post("/api/experiments/imports", json={"batches":too_many}).status_code == 400
+    # reuse skips links whose evidence exists and points at the existing folder.
+    again = client.post("/api/experiments/imports", json={"urls":URL_A, "reuse":True})
+    assert again.status_code == 202, again.text
+    assert again.json()["reused_only"] is True
+    assert again.json()["id"] == jobs[0]["id"]
+    assert [item["identity"] for item in again.json()["reused"]] == ["youtube:aaaaaaaaaaa"]
+    # Without the flag the same link still creates a new folder.
+    assert client.post("/api/experiments/imports", json={"urls":URL_A}).json()["id"] != jobs[0]["id"]
+
+
 def test_catalog_folders_are_hidden_not_deleted(app_client):
     client, _, service = app_client
     archived = next(s["id"] for s in catalog() if s["number"] == 48)
@@ -1093,3 +1127,65 @@ def test_writeup_versions_api(app_client, writeup_postgres):
     assert restored.status_code == 201
     assert restored.json()["version"] == 4 and restored.json()["content"] == baseline["content"]
     assert client.get(root + "/versions/2").json() == save.json()
+
+
+def test_multi_source_validation_and_partial_publish_routes(app_client, monkeypatch):
+    from core.experiments.imports import SourceImportService
+    from core.test_experiment_multi_source import (FETCH_B, MultiGenerator, PinePreparer, URL_A,
+                                                   URL_B, URL_PINE, VideoPreparer)
+
+    client, app, service = app_client
+    imports = SourceImportService(service.store, generator=MultiGenerator(),
+                                  preparer=VideoPreparer(), script_preparer=PinePreparer())
+    service._imports = imports
+    submit = imports.submit
+    monkeypatch.setattr(imports, "submit", lambda payload: submit(payload, background=False))
+    anonymous = TestClient(app)
+    assert anonymous.post("/api/experiments/imports", json={"urls": URL_A}).status_code == 401
+    rejected = client.post("/api/experiments/imports",
+                           json={"urls": "https://youtu.be/a, https://www.tradingview.com/chart/x/, nonsense"})
+    assert rejected.status_code == 400
+    assert [error["slot"] for error in rejected.json()["errors"]] == [2, 3]
+    assert client.get("/api/experiments/imports").json()["imports"] == []
+    response = client.post("/api/experiments/imports", json={"urls": [URL_A, URL_PINE]})
+    assert response.status_code == 202, response.text
+    job = response.json()
+    assert job["state"] == "completed" and job["coverage"] == "full"
+    assert [(item["member_id"], item["kind"]) for item in job["sources"]] == [
+        ("s01", "video"), ("s02", "pine")]
+    detail = client.get(f"/api/experiments/imports/{job['id']}").json()
+    assert detail["sources"][1]["state"] in {"ready", "published"} and detail["attempt"] == 1
+    assert client.get(f"/api/experiments/imports/{job['id']}/files/evidence/s02/source.pine").status_code == 200
+    snapshot_path = f"/api/experiments/imports/{job['id']}/sources/s02/snapshot"
+    assert anonymous.post(snapshot_path, json={"pine": "//@version=6"}).status_code == 401
+    assert client.post(snapshot_path, json={"pine": "//@version=6\nindicator(\'x\')",
+                                           "visibility": "open"}).status_code == 200
+    assert client.post(snapshot_path, json={"pine": "x", "extra": 1}).status_code in {400, 422}
+    assert client.post(f"/api/experiments/imports/{job['id']}/sources/s01/snapshot",
+                       json={"pine": "x"}).status_code == 400
+    assert client.post(f"/api/experiments/imports/{job['id']}/sources/nope/snapshot",
+                       json={"pine": "x"}).status_code == 404
+
+    partial_imports = SourceImportService(service.store, generator=MultiGenerator(),
+                                          preparer=VideoPreparer(fail={FETCH_B}),
+                                          script_preparer=PinePreparer())
+    service._imports = partial_imports
+    submit_partial = partial_imports.submit
+    monkeypatch.setattr(partial_imports, "submit", lambda payload: submit_partial(payload, background=False))
+    publish_partial = partial_imports.publish_partial
+    monkeypatch.setattr(partial_imports, "publish_partial",
+                        lambda identity, **kw: publish_partial(identity, **kw, background=False))
+    parked = client.post("/api/experiments/imports", json={"urls": [URL_A, URL_B]}).json()
+    assert parked["state"] == "awaiting_partial_decision" and parked["ready_count"] == 1
+    path = f"/api/experiments/imports/{parked['id']}"
+    assert anonymous.post(path + "/publish-partial",
+                          json={"attempt": parked["attempt"],
+                                "progress_revision": parked["progress_revision"]}).status_code == 401
+    published = client.post(path + "/publish-partial",
+                            json={"attempt": parked["attempt"],
+                                  "progress_revision": parked["progress_revision"]})
+    assert published.status_code == 202, published.text
+    assert published.json()["state"] == "completed" and published.json()["coverage"] == "partial"
+    assert client.post(path + "/publish-partial",
+                       json={"attempt": parked["attempt"],
+                             "progress_revision": parked["progress_revision"]}).status_code == 409

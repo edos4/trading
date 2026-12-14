@@ -294,7 +294,9 @@ def test_cancel_during_generation_retains_evidence_without_publishing(tmp_path):
     assert service.retry(job["id"], background=False)["state"] == "completed"
 
 
-def test_additional_frame_pass_is_bounded_and_both_requests_are_recorded(tmp_path):
+def test_additional_frame_pass_is_bounded_and_both_requests_are_recorded(tmp_path, monkeypatch):
+    from config import settings
+    monkeypatch.setattr(settings, "experiments_extra_frame_redraft", True, raising=False)
     prepared = []
     drafts = []
     def extra_preparer(directory, url, cancelled, extra=None):
@@ -331,6 +333,58 @@ def test_additional_frame_pass_is_bounded_and_both_requests_are_recorded(tmp_pat
     assert final_draft == b"Draft from frames at [2.0, 3.0]"
     assert source["generation"]["video_analyzer"]["evidence_sha256"] == source["evidence_sha256"]
     assert source["generation"]["video_analyzer"]["draft_sha256"] == hashlib.sha256(final_draft).hexdigest()
+
+
+def test_extra_frames_skip_the_analyzer_rerun_by_default(tmp_path):
+    prepared, drafts = [], []
+    def extra_preparer(directory, url, cancelled, extra=None):
+        prepared.append(extra)
+        if extra is None:
+            preparer(directory, url, cancelled)
+        else:
+            evidence = json.loads((directory / "evidence.json").read_text())
+            evidence["frames"].append({**evidence["frames"][0], "seconds":extra[0]})
+            (directory / "evidence.json").write_text(json.dumps(evidence))
+    class TwoPass(Generator):
+        def draft_writeup(self, directory, evidence, cancelled):
+            drafts.append([frame["seconds"] for frame in evidence["frames"]])
+            return {"draft": f"Draft {len(drafts)}", "version": "fixture"}
+
+        def generate(self, directory, evidence, *, draft, cancelled):
+            assert draft == f"Draft {len(drafts)}"
+            self.calls += 1
+            output = generated(frame_requests=[3.0]) if self.calls == 1 else generated()
+            return output, {"request_id": str(self.calls)}
+    generator = TwoPass()
+    imports = SourceImportService(ExperimentStore(tmp_path), generator=generator, preparer=extra_preparer)
+    job = imports.submit(URL, background=False)
+    assert job["state"] == "completed"
+    assert prepared == [None, [3.0]]
+    # The analyzer runs once; the writer still sees the extra frame.
+    assert drafts == [[2.0]]
+    assert generator.calls == 2
+    assert b"Draft 1" == imports.artifact(job["id"], "video-analysis.md").read_bytes()
+
+
+def test_frame_request_already_sampled_skips_the_follow_up_pass(tmp_path):
+    prepared, drafts = [], []
+    def sampled_preparer(directory, url, cancelled, extra=None):
+        prepared.append(extra)
+        preparer(directory, url, cancelled)
+    class SampledGenerator(Generator):
+        def draft_writeup(self, directory, evidence, cancelled):
+            drafts.append(len(evidence["frames"]))
+            return {"draft": "Draft", "version": "fixture"}
+
+        def generate(self, directory, evidence, *, draft, cancelled):
+            self.calls += 1
+            output = generated(frame_requests=[2.4]) if self.calls == 1 else generated()
+            return output, {"request_id": str(self.calls)}
+    generator = SampledGenerator()
+    imports = SourceImportService(ExperimentStore(tmp_path), generator=generator, preparer=sampled_preparer)
+    job = imports.submit(URL, background=False)
+    assert job["state"] == "completed"
+    assert prepared == [None] and drafts == [1] and generator.calls == 1
 
 
 def test_expired_job_requires_explicit_retry(tmp_path):
@@ -470,3 +524,56 @@ def test_source_video_stays_inside_the_archive_or_import_store(tmp_path):
     assert service.video_url({"id": "url-safe"}) == "/api/experiments/sources/url-safe/video"
     with pytest.raises(KeyError):
         service.source_video("no-such-source")
+
+
+def test_provider_json_reads_the_payload_not_the_packaging():
+    from ai.providers.experiment_generation import provider_json
+    assert provider_json(b'\xef\xbb\xbf{"a": 1}') == {"a": 1}
+    assert provider_json("```json\n[1, 2]\n```") == [1, 2]
+    assert provider_json("```JSON\r\n{\"a\": 1}\r\n```") == {"a": 1}
+    assert provider_json('The answer follows.\n{"a": {"b": 2}}\nNo other change.') == {"a": {"b": 2}}
+    with pytest.raises(ValueError, match="did not return a JSON object"):
+        provider_json("I could not analyze this video.")
+    with pytest.raises(ValueError, match="did not return a JSON object"):
+        provider_json('```json\n{"title": "truncated')
+
+
+@pytest.mark.parametrize("wrapper", [
+    "```json\n{payload}\n```",
+    "```\n{payload}\n```",
+    "```JSON\n{payload}\n```",
+    "Here is the experiment you asked for.\n\n```json\n{payload}\n```\n\nNothing else changed.",
+    "Sure, the JSON follows.\n{payload}",
+])
+def test_command_code_writeup_accepts_a_fenced_or_prose_wrapped_answer(tmp_path, monkeypatch, wrapper):
+    generator = ExperimentGenerator()
+    body = generated().model_dump_json()
+    answer = wrapper.format(payload=body).encode()
+    monkeypatch.setattr(generator, "available", lambda: True)
+    monkeypatch.setattr(generator, "_run_command_code", lambda *args, **kwargs: answer)
+    preparer(tmp_path, URL, None)
+    evidence = json.loads((tmp_path / "evidence.json").read_text())
+    result, _ = generator.generate(tmp_path, evidence, draft="Draft from the video analyzer")
+    assert result.writeup == generated().writeup
+    assert (tmp_path / "generation-response.json").read_bytes() == answer
+
+
+def test_command_code_writeup_still_rejects_an_answer_without_json(tmp_path, monkeypatch):
+    generator = ExperimentGenerator()
+    monkeypatch.setattr(generator, "available", lambda: True)
+    monkeypatch.setattr(generator, "_run_command_code", lambda *args, **kwargs: b"No experiment was produced.")
+    preparer(tmp_path, URL, None)
+    evidence = json.loads((tmp_path / "evidence.json").read_text())
+    with pytest.raises(ValueError, match="invalid writeup response"):
+        generator.generate(tmp_path, evidence, draft="Draft from the video analyzer")
+
+
+def test_video_analyzer_draft_accepts_a_fenced_json_answer(tmp_path, monkeypatch):
+    import threading
+    generator = ExperimentGenerator()
+    payload = {"draft": "## Observed crossover frame evidence", "backend": "command_code", "version": "1"}
+    answer = ("```json\n" + json.dumps(payload) + "\n```").encode()
+    monkeypatch.setattr(generator, "_run_command_code", lambda *args, **kwargs: answer)
+    directory = tmp_path / "source"
+    directory.mkdir()
+    assert generator.draft_writeup(directory, {"frames": []}, threading.Event()) == payload
