@@ -177,4 +177,6 @@ def workspace_seed(source: dict) -> tuple[RevisionBundle, SourcePins]:
         execution_policy=source.get("policy_id") if ready else None,
         family_id=source.get("family_id") if ready else None,
         adapter_version=source.get("adapter_version"),
+        evidence_sha256=source.get("evidence_sha256"),
+        findings_sha256=source.get("findings_sha256"),
     )

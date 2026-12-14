@@ -5,6 +5,7 @@ import argparse
 import hashlib
 import json
 import math
+import os
 from pathlib import Path
 import socket
 import subprocess
@@ -78,10 +79,16 @@ def download(directory: Path, url: str, ffmpeg: str) -> tuple[Path, dict]:
         if size > MAX_BYTES:
             raise ValueError("Video exceeds the 512 MiB download limit")
 
+    # One transient provider blip (expired googlevideo URL, 403/5xx mid-download)
+    # must not fail a whole ordered import: an hour of sibling downloads plus an
+    # analyzer pass has already been spent by the time this runs. The per-member
+    # retry in `_execute_ordered` cannot help here, so retry inside yt-dlp.
     options = {"noplaylist": True, "playlist_items": "1", "quiet": True, "no_warnings": True,
-               "socket_timeout": 25, "retries": 1, "fragment_retries": 1, "proxy": "",
+               "socket_timeout": 25, "retries": 5, "fragment_retries": 5, "proxy": "",
                "enable_file_urls": False, "hls_prefer_native": True, "continuedl": True,
-               "format": "bestvideo[height<=1080][protocol=https]+bestaudio[protocol=https]/best[protocol=https]/best[protocol=http]",
+               "format": "bestvideo[height<=720][protocol=https]+bestaudio[protocol=https]/"
+                         "bestvideo[height<=1080][protocol=https]+bestaudio[protocol=https]/"
+                         "best[protocol=https]/best[protocol=http]",
                "merge_output_format": "mp4", "ffmpeg_location": ffmpeg,
                "outtmpl": str(directory / "video.%(ext)s"), "writeinfojson": True,
                "writedescription": True, "max_filesize": MAX_BYTES,
@@ -99,53 +106,102 @@ def download(directory: Path, url: str, ffmpeg: str) -> tuple[Path, dict]:
 
 def frame(directory: Path, video: Path, seconds: float, ffmpeg: str, *, name: str) -> dict:
     from PIL import Image
+    requested = float(seconds)
     target = directory / "frames" / name
     if target.exists():
         target.unlink()
     result = subprocess.run([ffmpeg, "-v", "error", "-protocol_whitelist", "file,pipe", "-ss", str(seconds),
                              "-i", str(video), "-frames:v", "1", "-q:v", "2", "-y", str(target)],
                             capture_output=True, timeout=45)
+    decoded = requested
     if result.returncode or not target.exists():
         # Some source containers overstate their visual duration. Retain the
         # actual last decoded timestamp, never label an EOF frame as a later time.
         import av
         last = None
         with av.open(str(video), options={"protocol_whitelist":"file,pipe"}) as container:
-            for decoded in container.decode(video=0):
-                last = decoded
+            for decoded_frame in container.decode(video=0):
+                last = decoded_frame
         if last is None:
             raise ValueError("A requested video frame could not be decoded")
-        seconds = float(last.time or 0)
-        target = target.with_name(target.stem + f"-actual-{seconds:.2f}s.jpg")
+        decoded = float(last.time or 0)
+        target = target.with_name(target.stem + f"-actual-{decoded:.2f}s.jpg")
         last.to_image().save(target, quality=95)
     with Image.open(target) as original:
         preview = original.convert("RGB")
         preview.thumbnail((1568, 1568))
         preview.save(target.with_name("review-" + target.name), quality=88)
-    return {"file": "frames/" + target.name, "review_file": "frames/review-" + target.name, "seconds": seconds}
+    return {"frame_id": target.stem, "file": "frames/" + target.name,
+            "review_file": "frames/review-" + target.name, "seconds": decoded,
+            "requested_seconds": requested, "decoded_seconds": decoded}
+
+
+def refresh_frames(directory: Path, samples: list[dict]) -> None:
+    """Rebuild the frame index and contact sheet after any added samples."""
+    from PIL import Image, ImageDraw
+
+    for sample in samples:
+        for key in ("file", "review_file"):
+            path = directory / sample[key]
+            if not path.is_file():
+                raise ValueError("A sampled frame is missing from the evidence directory")
+        if not math.isfinite(sample["seconds"]):
+            raise ValueError("A sampled frame has no finite decoded time")
+    save(directory / "frames/index.json", samples)
+    count = len(samples)
+    if not count:
+        return
+    columns = 4
+    sheet = Image.new("RGB", (columns * 320, math.ceil(count / columns) * 360), "#151515")
+    draw = ImageDraw.Draw(sheet)
+    for index, sample in enumerate(samples):
+        with Image.open(directory / sample["review_file"]) as original:
+            picture = original.convert("RGB")
+            picture.thumbnail((312, 330))
+            x, y = index % columns * 320, index // columns * 360
+            sheet.paste(picture, (x + (320 - picture.width) // 2, y + 26))
+            draw.text((x + 5, y + 5), f"{sample['decoded_seconds']:.2f} s", fill="white")
+    sheet.save(directory / "frames/contact-sheet.jpg", quality=90)
+
+
+def derived_complete(directory: Path, saved: dict) -> bool:
+    required = [directory / "transcript.json", directory / "transcript.txt",
+                directory / "video.description"]
+    for sample in saved.get("frames", ()):
+        required.extend([directory / sample[key] for key in ("file", "review_file")])
+    return all(path.is_file() for path in required)
 
 
 def prepare(directory: Path, url: str, model_root: Path) -> None:
     import av
     import imageio_ffmpeg
     import numpy as np
-    from PIL import Image, ImageDraw
 
     ffmpeg = imageio_ffmpeg.get_ffmpeg_exe()
     report = directory / "evidence.json"
+    existing = None
     if report.exists():
         saved = json.loads(report.read_text())
         video = directory / saved["media"]["file"]
         if video.exists() and video.stat().st_size == saved["media"]["bytes"]:
             with video.open("rb") as handle:
                 if hashlib.file_digest(handle, "sha256").hexdigest() == saved["media"]["sha256"]:
-                    return
-    stage(directory, "downloading")
-    video, metadata = download(directory, url, ffmpeg)
+                    if derived_complete(directory, saved):
+                        return
+                    # Reuse intact media and regenerate only the missing derived evidence.
+                    existing = saved
+    if existing is None:
+        stage(directory, "downloading")
+        video, metadata = download(directory, url, ffmpeg)
+    else:
+        video = directory / existing["media"]["file"]
+        metadata = {"title": existing.get("title"), "description": existing.get("description")}
     stage(directory, "verifying")
+    # Bounded decode: enough to prove the container and first GOP decode, without a
+    # second full-file pass over a 200 MB download.
     subprocess.run([ffmpeg, "-v", "error", "-xerror", "-protocol_whitelist", "file,pipe", "-i", str(video),
-                    "-map", "0:v:0", "-map", "0:a:0?", "-f", "null", "-"],
-                   check=True, capture_output=True, timeout=600)
+                    "-t", "20", "-map", "0:v:0", "-map", "0:a:0?", "-f", "null", "-"],
+                   check=True, capture_output=True, timeout=120)
     with av.open(str(video), options={"protocol_whitelist":"file,pipe"}) as container:
         stream = container.streams.video[0]
         duration = float(stream.duration * stream.time_base) if stream.duration else container.duration / 1_000_000
@@ -161,17 +217,7 @@ def prepare(directory: Path, url: str, model_root: Path) -> None:
     for index in range(count):
         seconds = round(max(0, duration - 1) * index / max(1, count - 1), 2)
         samples.append(frame(directory, video, seconds, ffmpeg, name=f"{index:02d}-{seconds:07.2f}s.jpg"))
-    save(directory / "frames/index.json", samples)
-    sheet = Image.new("RGB", (4 * 320, math.ceil(count / 4) * 360), "#151515")
-    draw = ImageDraw.Draw(sheet)
-    for index, sample in enumerate(samples):
-        with Image.open(directory / sample["review_file"]) as original:
-            picture = original.copy()
-            picture.thumbnail((312, 330))
-            x, y = index % 4 * 320, index // 4 * 360
-            sheet.paste(picture, (x + (320 - picture.width) // 2, y + 26))
-            draw.text((x + 5, y + 5), f"{sample['seconds']:.2f} s", fill="white")
-    sheet.save(directory / "frames/contact-sheet.jpg", quality=90)
+    refresh_frames(directory, samples)
     stage(directory, "transcribing")
     segments = []
     language = None
@@ -181,12 +227,17 @@ def prepare(directory: Path, url: str, model_root: Path) -> None:
                                   "-vn", "-ar", "16000", "-ac", "1", "-f", "f32le", "-"],
                                  capture_output=True, check=True, timeout=240)
         audio = np.frombuffer(decoded.stdout, dtype=np.float32).copy()
-        model = WhisperModel("small", device="cpu", compute_type="int8", cpu_threads=4,
+        # A 20-thread host was decoding on 4 threads with a 5-beam search; greedy
+        # decoding is ~2x faster and the transcript is cross-checked against frames.
+        model_name = os.getenv("EXPERIMENT_WHISPER_MODEL", "small")
+        threads = int(os.getenv("EXPERIMENT_WHISPER_THREADS") or min(8, os.cpu_count() or 4))
+        model = WhisperModel(model_name, device="cpu", compute_type="int8", cpu_threads=threads,
                              download_root=str(model_root))
-        stream, info = model.transcribe(audio, beam_size=5, vad_filter=True, condition_on_previous_text=False)
+        stream, info = model.transcribe(audio, beam_size=1, vad_filter=True, condition_on_previous_text=False)
         segments = [{"start":s.start, "end":s.end, "text":s.text.strip()} for s in stream]
         language = info.language
-    transcript = {"method":"faster-whisper small, CPU int8; machine transcription",
+    transcript = {"method":f"faster-whisper {os.getenv('EXPERIMENT_WHISPER_MODEL', 'small')}, "
+                           "CPU int8, greedy beam; machine transcription",
                   "audio_present":audio_present, "language":language, "segments":segments}
     save(directory / "transcript.json", transcript)
     (directory / "transcript.txt").write_text("Machine transcript; verify names and numbers against the source.\n" +
@@ -196,7 +247,7 @@ def prepare(directory: Path, url: str, model_root: Path) -> None:
     save(report, {"url":url, "title":metadata.get("title") or "Video experiment",
                   "creator":metadata.get("uploader"), "duration":duration,
                   "media":{"file":video.name, "bytes":video.stat().st_size, "sha256":digest,
-                           "verification":"full video/audio decode with ffmpeg -xerror"},
+                           "verification":"bounded 20 s video/audio decode with ffmpeg -xerror; whole-file sha256"},
                   "description":description, "transcript":transcript, "frames":samples,
                   "sampling":"Uniform samples; additional requested moments may be added. Not every frame is inspected."})
     stage(directory, "evidence-ready")
@@ -224,6 +275,7 @@ def main() -> None:
         for index, seconds in enumerate(args.frames_at):
             saved["frames"].append(frame(args.directory, args.directory / saved["media"]["file"], seconds,
                                           imageio_ffmpeg.get_ffmpeg_exe(), name=f"detail-{index:02d}-{seconds:07.2f}s.jpg"))
+        refresh_frames(args.directory, saved["frames"])
         save(args.directory / "evidence.json", saved)
     else:
         prepare(args.directory, args.url, args.model_root)

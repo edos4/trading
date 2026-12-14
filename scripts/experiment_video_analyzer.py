@@ -68,15 +68,41 @@ def analyze(directory: Path, evidence: dict, llm: ExperimentVision) -> dict:
         raise ValueError("Missing video frames")
     # Upstream cache keys include prompt text but omit image bytes.
     cache_key = hashlib.sha256(Path(__file__).read_bytes())
+    from video_analyzer.summarizer import map_reduce as map_reduce_module
+    cache_key.update(Path(map_reduce_module.__file__).read_bytes())
     cache_key.update(__version__.encode())
     cache_key.update(json.dumps(evidence, sort_keys=True).encode())
     for frame in frames:
         cache_key.update(hashlib.sha256(frame.image).digest())
     cache_dir = directory / ".video-analysis-cache" / cache_key.hexdigest()
     warnings = []
-    _, draft = map_reduce(chapters, llm, metadata, goal=GOAL + "\nSource caption: " + evidence["description"],
-                          use_vision=True, chunk_size=4, max_workers=2, cache_dir=cache_dir, warnings=warnings)
-    return {"draft": draft, "version": __version__, "backend": "command_code", "warnings": warnings}
+    observed: list[dict] = []
+    summaries, draft = map_reduce(chapters, llm, metadata, goal=GOAL + "\nSource caption: " + evidence["description"],
+                                  use_vision=True, chunk_size=4, max_workers=2, cache_dir=cache_dir,
+                                  warnings=warnings, observation_cb=observed.append)
+
+    def frame_refs(chunk: dict) -> list[dict]:
+        refs = []
+        for item in chunk["frames"]:
+            index = item["frame_idx"]
+            sample = samples[index] if 0 <= index < len(samples) else {}
+            refs.append({"frame_id": sample.get("frame_id") or f"f{index:03d}",
+                         "seconds": item["timestamp"],
+                         "requested_seconds": sample.get("requested_seconds")})
+        return refs
+
+    observations = [
+        {"id": f"o{index:03d}", "chapter": chunk.get("chapter"),
+         "start_time": chunk["start_time"], "end_time": chunk["end_time"],
+         "frames": frame_refs(chunk), "segments": chunk["segments"],
+         "text": chunk["extraction"]}
+        for index, chunk in enumerate(observed, start=1)
+    ]
+    return {"draft": draft, "version": __version__, "backend": "command_code", "warnings": warnings,
+            "observations": observations,
+            "chapters": [{"title": summary.title, "summary": summary.summary,
+                          "start_time": summary.start_time, "end_time": summary.end_time}
+                         for summary in summaries]}
 
 
 if __name__ == "__main__":

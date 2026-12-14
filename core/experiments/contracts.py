@@ -79,6 +79,8 @@ class SourcePins(BaseModel):
     execution_policy: Annotated[str, Field(min_length=1, max_length=160)] | None = None
     family_id: str | None = None
     adapter_version: str | None = None
+    evidence_sha256: Sha256 | None = None
+    findings_sha256: Sha256 | None = None
 
 
 class ExperimentWorkspace(BaseModel):

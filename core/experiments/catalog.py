@@ -102,13 +102,21 @@ def catalog(additional: tuple[dict, ...] = (), *,
 
 def pending_entry(job: dict) -> dict:
     """One import job as a folder row until its source documents are published."""
+    sources = job.get("sources") or ()
+    summaries = [{key: item.get(key) for key in ("member_id", "ordinal", "kind", "state", "stage",
+                                                 "message", "error", "retry_reason", "locators")}
+                 for item in sources]
     return {
         "id": job["id"], "number": 0, "origin": "url", "title": job.get("url") or job["id"],
-        "overview": job.get("message") or "Generating an experiment from this video URL.",
+        "overview": job.get("message") or "Generating an experiment from these sources.",
         "availability": "blocked", "kind": "blocked", "scope": "Generated source and integration plan",
         "blocker": job.get("error") or job.get("message") or "Generation is still in progress",
         "adapter_version": None, "parameters": {}, "assumptions": [], "limitations": [],
         "import_state": job["state"], "import_stage": job["stage"],
+        "attempt": job.get("attempt"),
+        "progress_revision": job.get("progress_revision"), "coverage": job.get("coverage"),
+        "sources": summaries, "source_count": len(summaries),
+        "ready_count": sum(item.get("state") in {"ready", "published"} for item in sources),
     }
 
 

@@ -48,6 +48,24 @@ class Settings(BaseSettings):
     experiments_generation_provider: Literal["command_code", "deepseek", "anthropic"] = "command_code"
     experiments_generation_model: str = ""  # Empty uses the selected provider's model.
     experiments_generation_timeout_seconds: float = Field(900.0, gt=0, le=900)
+    # Character budget for one generation prompt. 0 keeps the provider default:
+    # the Command Code CLI carries a large local context while the API providers
+    # get the API-sized bound. A multi-source merge that exceeds the budget has
+    # its oversized transcripts disclosed and trimmed rather than failing outright.
+    experiments_generation_context_chars: int = Field(0, ge=0)
+    # Reader-first rollout switch: keep ordered multi-source/Pine writes off while
+    # only compatibility readers are deployed. Legacy single-video submission is
+    # unaffected. Enable after the worker and sibling hook are deployed.
+    experiments_multi_source_enabled: bool = True
+    # How many URL folders may run at once. Each job holds one slot lock in the
+    # store directory, so raising this downloads/analyzes several folders together.
+    experiments_import_slots: int = Field(3, ge=1, le=8)
+    # Sources inside one folder are mostly waiting on the analyzer subprocess and
+    # the writer, so a small pool is safe. 1 keeps the old strictly-sequential run.
+    experiments_import_concurrency: int = Field(2, ge=1, le=4)
+    # After the analyzer asks for extra frames, re-run the analyzer pass. Off reuses
+    # the first draft and only re-runs the writer, which removes ~20 min per video.
+    experiments_extra_frame_redraft: bool = False
     # Separate text-only provider for folder-scoped strategy changes.
     openai_api_key: str = ""
     experiments_coding_timeout_seconds: float = Field(120.0, gt=0, le=300)

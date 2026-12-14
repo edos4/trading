@@ -206,9 +206,12 @@ class ExperimentService:
 
     def _import_source(self, job: dict) -> dict:
         """A generation job is a folder row until its source document is published."""
-        video = next((name for name in self.imports.detail(job["id"])["files"]
-                      if name in {"video.mp4", "video.webm", "video.mkv"}), None)
-        return {**pending_entry(job),
+        detail = self.imports.detail(job["id"])
+        video = next((name for name in detail["files"]
+                      if name.rsplit("/", 1)[-1] in {"video.mp4", "video.webm", "video.mkv"}), None)
+        return {**pending_entry(job), "sources": detail["sources"],
+                "source_count": detail["source_count"], "ready_count": detail["ready_count"],
+                "progress_revision": detail.get("progress_revision"),
                 "video_url": (f"/api/experiments/imports/{quote(job['id'], safe='')}/files/{video}"
                               if video else None)}
 
@@ -217,7 +220,8 @@ class ExperimentService:
         jobs = {job["id"]: job for job in self.imports.jobs.listing()}
         job = jobs.get(source_id)
         if job:
-            if job["state"] not in {"completed", "failed", "blocked", "interrupted", "cancelled"}:
+            if job["state"] not in {"completed", "failed", "blocked", "interrupted", "cancelled",
+                                    "awaiting_partial_decision"}:
                 raise Conflict("Cancel this generation before deleting it")
             self.store.delete_source(source_id)
             removed = self.imports.jobs.delete(source_id, identity=job["id"])
@@ -251,10 +255,14 @@ class ExperimentService:
             directory = (root / identity).resolve()
             if not directory.is_dir() or not directory.is_relative_to(root):
                 continue
-            for suffix in (".mp4", ".webm", ".mkv"):
-                path = (directory / f"video{suffix}").resolve()
-                if path.is_file() and path.parent == directory and path.suffix == suffix:
-                    return path
+            candidates = [directory, *sorted(path for path in (directory / "evidence").glob("*")
+                                             if path.is_dir())]
+            for holder in candidates:
+                for suffix in (".mp4", ".webm", ".mkv"):
+                    path = (holder / f"video{suffix}").resolve()
+                    if path.is_file() and path.parent == holder and path.suffix == suffix \
+                            and path.is_relative_to(directory):
+                        return path
         return None
 
     def video_url(self, source: dict) -> str | None:
@@ -457,14 +465,29 @@ class ExperimentService:
         progress.setdefault("stream_digests", {})[symbol] = digests
         return [stream.model_dump(mode="json") for stream in streams]
 
+    def _frozen_media(self, source: dict) -> bool:
+        """Frozen media is available only when its bytes match the recorded hash."""
+        path = self.locate_video(source)
+        if path is None:
+            return False
+        expected = next((member["media"] for member in source.get("sources", ())
+                         if member.get("media")), None)
+        if expected and expected.get("sha256"):
+            with path.open("rb") as handle:
+                if hashlib.file_digest(handle, "sha256").hexdigest() != expected["sha256"]:
+                    return False
+        return True
+
     def detail(self, batch_id: str, source_id: str) -> dict:
         batch = self.store.batch(batch_id, manifest=True)
         entry = next((s for s in batch["manifest"] if s["id"] == source_id), None)
         run = next((r for r in self.store.runs(batch_id) if r["source"] == source_id), None)
         if entry is None or run is None:
             raise KeyError("Experiment folder not found in this batch")
+        media = self._frozen_media(entry)
         return {"batch_id": batch_id, "request": batch["request"],
-                "source": {**entry, "video_url": self.video_url(entry)}, "run": run,
+                "source": {**entry, "media_available": media,
+                           "video_url": self.video_url(entry) if media else None}, "run": run,
                 "provenance": batch["progress"]}
 
     def execute(self, batch_id: str) -> None:
