@@ -68,3 +68,11 @@ logs/.daily-bars-*.tmp
 indicator-vides/**/video.mp4
 indicator-vides/**/download.log
 indicator-vides.zip
+
+# Operator paper-trade exports and review notes (regenerable; never committed)
+/pt.json
+/pt.md
+/trade_histories/
+
+# Rotated runtime log snapshots (logs/*.log covers the live logs)
+/logs/*.bak-*
