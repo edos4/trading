@@ -23,7 +23,10 @@ async function api(url, opts = {}) {
     } else if (typeof data === "string" && data) {
       msg = data;
     }
-    throw new Error(msg);
+    const error = new Error(msg);
+    if (data && typeof data === "object" && Array.isArray(data.errors)) error.errors = data.errors;
+    error.status = res.status;
+    throw error;
   }
   return data;
 }

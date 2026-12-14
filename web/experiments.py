@@ -11,7 +11,7 @@ from typing import Literal
 
 from fastapi import Depends, HTTPException, Query, Request
 from fastapi.responses import FileResponse, HTMLResponse, JSONResponse, StreamingResponse
-from pydantic import BaseModel, ConfigDict, Field, TypeAdapter, ValidationError
+from pydantic import BaseModel, ConfigDict, Field, TypeAdapter, ValidationError, model_validator
 
 from analysis.experiment_portfolio import cash_portfolios
 from config import settings
@@ -167,9 +167,44 @@ def _study_price_lines(source: dict, record: dict, readings: dict | None, frame,
             for j, key in enumerate(keys)]
 
 
-class URLRequest(BaseModel):
+class SubmissionRequest(BaseModel):
+    """One URL, a pasted list, or blank-line-separated groups (one folder each)."""
+
     model_config = ConfigDict(extra="forbid")
-    url: str = Field(min_length=8, max_length=2048)
+    url: str | None = Field(default=None, min_length=1, max_length=64 * 1024)
+    urls: str | list[str] | None = None
+    batches: str | None = Field(default=None, max_length=64 * 1024)
+    # Skip links whose evidence already exists instead of generating a new folder.
+    reuse: bool = False
+
+    @model_validator(mode="after")
+    def one_field(self) -> SubmissionRequest:
+        provided = [value for value in (self.url, self.urls, self.batches) if value is not None]
+        if len(provided) != 1:
+            raise ValueError('Provide exactly one of "url", "urls" or "batches"')
+        return self
+
+
+class PublishPartial(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    attempt: int = Field(ge=1)
+    progress_revision: int = Field(ge=1)
+
+
+class PineSnapshotRequest(BaseModel):
+    """An operator-supplied, authorized TradingView source snapshot."""
+
+    model_config = ConfigDict(extra="forbid")
+    pine: str = Field(default="", max_length=512 * 1024)
+    publication_id: str | None = Field(default=None, max_length=80)
+    url_id: str | None = Field(default=None, max_length=80)
+    revision: str | int | None = None
+    title: str | None = Field(default=None, max_length=200)
+    author: str | None = Field(default=None, max_length=200)
+    description: str | None = Field(default=None, max_length=20000)
+    visibility: Literal["open", "protected", "invite_only", "unknown"] | None = None
+    access: str | None = Field(default=None, max_length=80)
+    verification: str | None = Field(default=None, max_length=80)
 
 
 class WorkspaceAction(BaseModel):
@@ -214,8 +249,12 @@ class CommitRevision(BaseModel):
 
 
 def _failure(exc: Exception) -> JSONResponse:
+    from core.experiments.source_urls import SourceSubmissionError
+
     if isinstance(exc, KeyError):
         return JSONResponse({"detail": str(exc).strip("'")}, status_code=404)
+    if isinstance(exc, SourceSubmissionError):
+        return JSONResponse({"detail": str(exc), "errors": exc.errors}, status_code=400)
     if isinstance(exc, Conflict):
         return JSONResponse({"detail": str(exc)}, status_code=409)
     if isinstance(exc, ValidationError):
@@ -520,8 +559,20 @@ def register_experiment_routes(app, templates, ctx) -> None:
     @app.post("/api/experiments/imports", status_code=202)
     async def api_import_url(request: Request, _user: str = Depends(require_login)):
         try:
-            submitted = URLRequest.model_validate(await request.json())
-            return await asyncio.to_thread(get_service().imports.submit, submitted.url)
+            media = request.headers.get("content-type", "").split(";", 1)[0].strip().lower()
+            if media != "application/json":
+                raise ValueError("Send an application/json request body")
+            body = bytearray()
+            async for chunk in request.stream():
+                if len(body) + len(chunk) > 64 * 1024:
+                    raise ValueError("A source submission may be at most 64 KiB")
+                body.extend(chunk)
+            submitted = SubmissionRequest.model_validate_json(bytes(body))
+            payload = submitted.model_dump(exclude_none=True)
+            service = get_service().imports
+            if "batches" in payload:
+                return await asyncio.to_thread(service.submit_batches, payload)
+            return await asyncio.to_thread(service.submit, payload)
         except Exception as exc:
             return _failure(exc)
 
@@ -536,6 +587,25 @@ def register_experiment_routes(app, templates, ctx) -> None:
     async def api_import_retry(identity: str, _user: str = Depends(require_login)):
         try:
             return await asyncio.to_thread(get_service().imports.retry, identity)
+        except Exception as exc:
+            return _failure(exc)
+
+    @app.post("/api/experiments/imports/{identity}/publish-partial", status_code=202)
+    async def api_import_publish_partial(identity: str, body: PublishPartial,
+                                         _user: str = Depends(require_login)):
+        try:
+            return await asyncio.to_thread(get_service().imports.publish_partial, identity,
+                                           attempt=body.attempt,
+                                           progress_revision=body.progress_revision)
+        except Exception as exc:
+            return _failure(exc)
+
+    @app.post("/api/experiments/imports/{identity}/sources/{member_id}/snapshot")
+    async def api_attach_snapshot(identity: str, member_id: str, body: PineSnapshotRequest,
+                                  _user: str = Depends(require_login)):
+        try:
+            return await asyncio.to_thread(get_service().imports.attach_snapshot, identity, member_id,
+                                           body.model_dump(exclude_none=True))
         except Exception as exc:
             return _failure(exc)
 

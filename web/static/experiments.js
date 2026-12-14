@@ -76,6 +76,8 @@
   const sourcePath = id => "/api/experiments/sources/" + encodeURIComponent(id);
   const importPath = id => "/api/experiments/imports/" + encodeURIComponent(id);
   const importTerminal = value => ["completed", "blocked", "failed", "interrupted", "cancelled"].includes(value);
+  const importParked = value => value === "awaiting_partial_decision";
+  const importActive = value => Boolean(value) && !importTerminal(value) && !importParked(value);
   const unpublishedImport = source => Boolean(source?.import_state && source.import_state !== "completed");
   // Generation providers report milestones without progress within a stage.
   const importStagePercent = new Map([
@@ -92,8 +94,9 @@
   }
   const writeupPath = () => sourcePath(state.selected) + "/writeup";
   const workspaceDoc = name => workspaceDocs.show ? workspaceDocs.documents?.[name] : null;
-  const visibleWriteup = source => workspaceDoc("writeup")?.content ?? writeup.view?.content ?? writeup.current?.content ?? source.writeup;
-  const visiblePlan = source => workspaceDoc("plan")?.content ?? source.plan;
+  const visibleWriteup = source => state.batch ? source.writeup
+    : (workspaceDoc("writeup")?.content ?? writeup.view?.content ?? writeup.current?.content ?? source.writeup);
+  const visiblePlan = source => state.batch ? source.plan : (workspaceDoc("plan")?.content ?? source.plan);
   const videoPositions = new Map();
   const number = (value, digits = 2) => value == null || !Number.isFinite(Number(value)) ? "—" :
     Number(value).toLocaleString(undefined, {maximumFractionDigits: digits});
@@ -330,14 +333,19 @@
       "Custom code is unavailable for the selected market" : "Source universe is unsupported in this market.";
     const blocker = run?.error || source.blocker || (availability(source) === "blocked" ? marketBlocker : "");
     $("exp-blocker").textContent = blocker; $("exp-blocker").hidden = !blocker;
-    const pendingImport = Boolean(source.import_state) && !importTerminal(source.import_state);
+    const parkedImport = importParked(source.import_state);
+    const pendingImport = importActive(source.import_state);
     $("exp-import-state").hidden = !source.import_state;
     $("exp-import-detail-status").textContent = source.import_state ? importStatus(source) : "";
-    $("exp-import-cancel").hidden = !pendingImport;
+    $("exp-import-cancel").hidden = !pendingImport && !parkedImport;
     $("exp-import-retry").hidden = !source.import_state ||
-      !["failed", "blocked", "interrupted", "cancelled"].includes(source.import_state);
+      !(["failed", "blocked", "interrupted", "cancelled"].includes(source.import_state) || parkedImport);
+    $("exp-import-retry").textContent = parkedImport ? "Retry incomplete sources" : "Retry generation";
+    $("exp-import-publish").hidden = !parkedImport;
+    $("exp-import-publish").disabled = false;
     $("exp-import-cancel").disabled = false;
     $("exp-import-retry").disabled = false;
+    renderImportMembers(source);
     $("exp-delete").hidden = !state.selected || pendingImport;
     document.querySelectorAll("[data-exp-tab]").forEach(tab => { tab.hidden = pendingImport; });
     $("exp-rules").hidden = pendingImport; $("exp-stats").hidden = pendingImport;
@@ -448,7 +456,11 @@
       `Adapter ${source.adapter_version || "blocked"}`;
     const writeupHash = workspaceDoc("writeup")?.sha256 ?? writeup.view?.sha256 ?? writeup.current?.sha256 ?? source.writeup_sha256;
     const planHash = workspaceDoc("plan")?.sha256 ?? source.plan_sha256;
-    $("exp-provenance").textContent = `Writeup ${writeupHash} · Plan ${planHash} · ${implementation}`;
+    const hashes = [source.evidence_sha256 ? `Evidence ${source.evidence_sha256}` : null,
+      source.findings_sha256 ? `Findings ${source.findings_sha256}` : null,
+      source.coverage ? `Coverage ${source.coverage}` : null].filter(Boolean).join(" · ");
+    $("exp-provenance").textContent = `Writeup ${writeupHash} · Plan ${planHash} · ${implementation}`
+      + (hashes ? ` · ${hashes}` : "");
   }
   function writeupLabel(version) {
     const saved = version.saved_at ? new Date(version.saved_at).toLocaleString() : "Original source";
@@ -458,8 +470,9 @@
     const current = writeup.current || state.detail?.source.writeup_version;
     const view = writeup.view || current;
     const older = view && current && view.version !== current.version;
-    $("exp-writeup-tools").hidden = state.doc !== "writeup" || unpublishedImport(state.detail?.source) || Boolean(workspaceDoc("writeup"));
-    $("exp-writeup-status").textContent = view ? `${writeupLabel(view)}${older ? " · Read-only" : " · Current"}` : "";
+    $("exp-writeup-tools").hidden = Boolean(state.batch) || state.doc !== "writeup" || unpublishedImport(state.detail?.source) || Boolean(workspaceDoc("writeup"));
+    $("exp-writeup-status").textContent = state.batch ? "Documents used for this run · read-only"
+      : (view ? `${writeupLabel(view)}${older ? " · Read-only" : " · Current"}` : "");
     $("exp-writeup-edit").hidden = Boolean(writeup.mode || older);
     $("exp-writeup-edit").disabled = !writeup.current || Boolean(writeup.busy);
     $("exp-writeup-restore").hidden = !older || Boolean(writeup.mode);
@@ -528,6 +541,7 @@
     renderWriteupHistory();
   }
   function ensureWriteup() {
+    if (state.batch) return;
     if (!workspaceDoc("writeup") && !writeup.current && state.detail) return writeupRequest(loadWriteup);
   }
   async function loadSourceDocuments() {
@@ -1412,12 +1426,93 @@
   window.addEventListener("resize",()=>drawEquity(selectedSummary().equity || {}));
 
   function importError(error) {
-    $("exp-import-error").hidden = !error;
-    $("exp-import-error").textContent = error?.message || error || "";
+    const box = $("exp-import-error");
+    if (!error) { box.hidden = true; box.replaceChildren(); return; }
+    const errors = Array.isArray(error.errors) ? error.errors : [];
+    box.hidden = false;
+    if (!errors.length) { box.textContent = error.message || String(error); return; }
+    box.replaceChildren(
+      node("p", `${errors.length} source link${errors.length === 1 ? "" : "s"} need attention:`),
+      ...errors.map(item => node("p",
+        `Slot ${item.slot}: ${item.reason}${item.value ? ` — ${item.value}` : ""}`)));
+  }
+  const playbackKey = (id, member) => `${id}|${member}`;
+  const storedPosition = key => {
+    try {
+      const value = typeof sessionStorage !== "undefined" ? sessionStorage.getItem(`exp-video:${key}`) : null;
+      return value == null ? null : Number(value);
+    } catch { return null; }
+  };
+  const storePosition = (key, value) => {
+    try { if (typeof sessionStorage !== "undefined") sessionStorage.setItem(`exp-video:${key}`, String(value)); }
+    catch { /* storage is optional */ }
+  };
+  function renderImportMembers(source) {
+    const members = source.sources || [];
+    $("exp-import-members").replaceChildren(...members.map(member => {
+      const line = node("div",
+        `${member.member_id} · ${label(member.kind)} · ${label(member.state)}`
+        + `${member.url ? ` · ${member.url}` : ""}`
+        + `${member.error ? ` — ${member.error}` : member.message ? ` — ${member.message}` : ""}`);
+      if (source.id && member.artifact_dir) {
+        for (const [name, path] of [["draft", `${member.artifact_dir}/video-analysis.md`],
+                                    ["transcript", `${member.artifact_dir}/transcript.txt`],
+                                    ["Pine", `${member.artifact_dir}/source.pine`],
+                                    ["manifest", `${member.artifact_dir}/manifest.json`]]) {
+          const link = node("a", ` · ${name}`);
+          link.href = importPath(source.id) + "/files/" + path;
+          line.append(link);
+        }
+      }
+      if (source.id && member.kind === "video" && member.media?.path) {
+        const folder = member.artifact_dir && member.artifact_dir !== "." ? member.artifact_dir + "/" : "";
+        const key = playbackKey(source.id, member.member_id);
+        const start = storedPosition(key) ?? Number(member.locators?.start ?? 0);
+        const play = node("button", `Play ${member.member_id}`);
+        play.type = "button";
+        play.className = "btn";
+        play.addEventListener("click", () => {
+          const player = $("exp-source-video");
+          videoPositions.set(key, start);
+          storePosition(key, start);
+          player.src = importPath(source.id) + "/files/" + folder + member.media.path;
+          player.hidden = false;
+          player.currentTime = start;
+          player.play?.();
+        });
+        line.append(play);
+        line.append(node("span", ` · seek ${start.toFixed(1)}s`));
+      }
+      if (source.id && member.kind === "pine" && member.artifact_dir) {
+        const view = node("button", "View Pine lines");
+        view.type = "button";
+        view.className = "btn";
+        view.addEventListener("click", async () => {
+          const pre = node("pre", "Loading Pine source…");
+          line.append(pre);
+          const info = [member.metadata?.revision != null ? `revision ${member.metadata.revision}` : null,
+                        member.metadata?.visibility ? `visibility ${member.metadata.visibility}` : null,
+                        member.metadata?.language_version ? `Pine v${member.metadata.language_version}` : null]
+            .filter(Boolean).join(" · ");
+          try {
+            if (typeof fetch !== "function") throw new Error("unavailable");
+            const response = await fetch(importPath(source.id) + "/files/" + member.artifact_dir + "/source.pine");
+            if (!response.ok) throw new Error("unavailable");
+            const text = await response.text();
+            pre.textContent = `${info ? info + "\n" : ""}`
+              + text.split("\n").map((lineText, index) => `${index + 1}: ${lineText}`).join("\n");
+          } catch {
+            pre.textContent = `Pine source unavailable${info ? ` · ${info}` : ""}`;
+          }
+        });
+        line.append(view);
+      }
+      return line;
+    }));
   }
   async function refreshCatalog() {
     const snapshot = new Map(state.catalogSources.map(source =>
-      [source.id, `${source.import_state}|${source.import_stage}`]));
+      [source.id, `${source.import_state}|${source.import_stage}|${source.progress_revision ?? ''}`]));
     const result = await api("/api/experiments/catalog");
     state.catalogSources = result.sources.map(source => ({...source}));
     if (!state.batch) state.sources = state.catalogSources;
@@ -1432,8 +1527,8 @@
     try {
       const before = await refreshCatalog();
       const current = state.catalogSources.find(source => source.id === state.selected);
-      const pending = current?.import_state && !importTerminal(current.import_state);
-      const changed = current?.import_state && before.get(current.id) !== `${current.import_state}|${current.import_stage}`;
+      const pending = current?.import_state && importActive(current.import_state);
+      const changed = current?.import_state && before.get(current.id) !== `${current.import_state}|${current.import_stage}|${current.progress_revision ?? ''}`;
       const published = current?.import_state === "completed" && unpublishedImport(state.detail?.source);
       if (!state.batch && (changed || pending || published)) await selectSource(current.id).catch(message);
       if (!state.importReady) importError(null);
@@ -1443,24 +1538,58 @@
       importError(error);
     } finally { importPollBusy = false; }
   }
+  function importNotice(text) {
+    const box = $("exp-import-capabilities");
+    if (!box) return;
+    box.textContent = text || "";
+    box.hidden = !text;
+  }
+  function importNoticeText(result) {
+    const jobs = result.jobs || [];
+    const reused = result.reused || [];
+    const parts = [];
+    if (jobs.length > 1) parts.push(`${jobs.length} folders queued`);
+    if (reused.length) parts.push(`${reused.length} link${reused.length === 1 ? "" : "s"} already imported`
+      + ` — showing ${reused[0].member_id} of ${reused[0].import_id}`);
+    return parts.join(" · ");
+  }
+  let pendingImport = 0;
+  function pendingFolder(text) {
+    const title = text.split(/\r?\n/).map(line => line.trim()).filter(Boolean)[0] || "New folder";
+    return {id: `pending-${++pendingImport}`, number: 0, title: title.slice(0, 120), origin: "url",
+      availability: "blocked", kind: "blocked", markets: [], parameters: {}, assumptions: [], limitations: [],
+      blocker: "Queued", import_state: "queued", import_stage: "queued", pending: true, retryable: false};
+  }
   $("exp-import-form").addEventListener("submit",async event=>{
     event.preventDefault(); if(state.importing) return;
-    const url=$("exp-import-url").value.trim();
-    if(!url) { importError("Enter a video URL."); return; }
-    state.importing=true; $("exp-import-submit").disabled=true; importError(null);
+    const text=$("exp-import-url").value.trim();
+    if(!text) { importError("Enter at least one source link."); return; }
+    const groups=text.split(/\r?\n\s*\r?\n/).map(group=>group.trim()).filter(Boolean);
+    const body=groups.length > 1 ? {batches:text} : {urls:text};
+    if($("exp-import-reuse")?.checked) body.reuse = true;
+    state.importing=true; $("exp-import-submit").disabled=true; importError(null); importNotice(null);
+    const queued = pendingFolder(text);
+    if(!state.batch) { state.catalogSources.unshift(queued); state.sources = state.catalogSources; renderFolders(); }
     try {
-      const job=await api("/api/experiments/imports",{method:"POST",body:JSON.stringify({url})});
+      const result=await api("/api/experiments/imports",{method:"POST",body:JSON.stringify(body)});
       await refreshCatalog();
       $("exp-import-url").value="";
-      if(!state.batch) {
-        $("exp-history").value="";
-        resetDraft();
-        $("exp-search").value=""; $("exp-filter").value="all";
-        state.selected=job.id; $("exp-run-scope").value="selected"; renderRunScope();
-        await selectSource(job.id);
-      }
+      importNotice(importNoticeText(result));
+      const job=result.jobs ? result.jobs[0] : result;
+      if(state.batch) return;
+      $("exp-history").value="";
+      resetDraft();
+      $("exp-search").value=""; $("exp-filter").value="all";
+      state.selected=job.id; $("exp-run-scope").value="selected"; renderRunScope();
+      await selectSource(job.id);
     } catch(error) { importError(error); }
-    finally { state.importing=false; $("exp-import-submit").disabled=false; }
+    finally {
+      state.importing=false; $("exp-import-submit").disabled=false;
+      if(!state.batch && state.catalogSources.includes(queued)) {
+        state.catalogSources = state.catalogSources.filter(source => source !== queued);
+        if(!state.sources.includes(queued)) state.sources = state.catalogSources;
+      }
+    }
   });
   async function deleteSource(id) {
     const source = state.catalogSources.find(item => item.id === id);
@@ -1493,6 +1622,18 @@
   }
   $("exp-import-cancel").addEventListener("click", () => importAction("/cancel", $("exp-import-cancel")));
   $("exp-import-retry").addEventListener("click", () => importAction("/retry", $("exp-import-retry")));
+  $("exp-import-publish").addEventListener("click", async () => {
+    const source = state.detail?.source;
+    if (!source || !importParked(source.import_state)) return;
+    const button = $("exp-import-publish");
+    button.disabled = true;
+    try {
+      await api(importPath(source.id) + "/publish-partial", {method:"POST",
+        body: JSON.stringify({attempt: source.attempt, progress_revision: source.progress_revision})});
+    } catch (error) { message(error); button.disabled = false; return; }
+    await refreshCatalog();
+    await selectSource(source.id).catch(message);
+  });
   async function init() {
     const params=new URLSearchParams(window.location.search);
     const tab = params.get("tab");

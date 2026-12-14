@@ -8,14 +8,17 @@
   <span id="exp-catalog-count" class="exp-badge">Loading sources…</span>
 </section>
 <section class="panel exp-import-panel" aria-labelledby="exp-import-heading">
-  <h2 id="exp-import-heading">Add an experiment from a video</h2>
-  <p class="muted">Paste a video URL. Video Analyzer studies the narration and on-screen details to draft the writeup. The experiment writer checks the draft against the source and creates an integration plan. Complete, supported daily rules also become runnable experiments. The new folder appears in the list below while it generates.</p>
+  <h2 id="exp-import-heading">Add an experiment from videos or TradingView scripts</h2>
+  <p class="muted">Paste one link or a comma-separated list. Video Analyzer studies narration and on-screen details; the writer merges findings across sources into one writeup and one integration plan. TradingView scripts supply Pine evidence or an explicit gap when the code is not available. The new folder appears in the list below while it generates.</p>
   <form id="exp-import-form" class="exp-import-form">
-    <label for="exp-import-url">Video URL<input id="exp-import-url" name="url" type="url" required maxlength="2048" placeholder="https://www.facebook.com/share/r/… or a YouTube video" /></label>
+    <label for="exp-import-url">Source links<textarea id="exp-import-url" name="urls" rows="4" required maxlength="65536" placeholder="https://www.youtube.com/watch?v=…&#10;https://www.tradingview.com/script/…&#10;&#10;A blank line starts a separate folder."></textarea></label>
+    <p class="muted small">Paste one link per line, or separate them with commas. Bullets and numbering are ignored. A blank line starts a separate folder (up to four per paste, eight links each).</p>
+    <label class="exp-import-reuse"><input id="exp-import-reuse" type="checkbox" checked /> Skip links I already imported</label>
     <button class="btn primary" id="exp-import-submit" type="submit">Add folder</button>
   </form>
   <p id="exp-import-capabilities" class="muted small" role="status"></p>
   <p id="exp-import-error" class="exp-error" role="alert" hidden></p>
+  <div id="exp-import-members" class="exp-import-members" aria-live="polite"></div>
 </section>
 <form id="exp-form" class="panel exp-controls">
   <label>Market<select id="exp-market"><option value="us" {% if default_market == 'us' %}selected{% endif %}>US · USD</option><option value="ph" {% if default_market == 'ph' %}selected{% endif %}>Philippines · PHP</option></select></label>
@@ -64,6 +67,7 @@
         <div class="exp-detail-actions">
           <button id="exp-import-cancel" class="btn" type="button">Cancel generation</button>
           <button id="exp-import-retry" class="btn" type="button">Retry generation</button>
+          <button id="exp-import-publish" class="btn primary" type="button" hidden>Publish available evidence</button>
         </div>
       </section>
       <details id="exp-rules"><summary>Parameters, scope and assumptions</summary><pre id="exp-parameters"></pre><ul id="exp-assumptions"></ul><ul id="exp-limitations"></ul></details>
