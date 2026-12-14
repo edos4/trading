@@ -1,9 +1,10 @@
 # Historical Experiments
 
-## Create an experiment from one URL
+## Create an experiment from videos or TradingView scripts
 
-On **Experiments**, paste a public video link into **Add an experiment from a
-video** and click **Add folder**. There is no `list.md` step. Supported
+On **Experiments**, paste one public video or TradingView `/script/` link, or a
+comma-separated list, into **Add an experiment from videos or TradingView
+scripts** and click **Add folder**. There is no `list.md` step. Supported video
 sites are Facebook, YouTube, Vimeo, Instagram, TikTok and X; site access and
 extractor support still determine whether a particular link can be downloaded.
 
@@ -15,31 +16,173 @@ and a failed folder offers **Retry generation** in place. When generation
 completes, the row becomes an ordinary experiment folder with results tabs and
 the same **Source & plan** view as every other folder.
 
-Generation saves the video, fully decodes its audio/video and records a SHA-256,
-then prepares the complete local speech transcript, caption and timestamped
-original frames. The local `video-analyzer` checkout aligns narration to frames,
-detects chapters and summarizes them into `video-analysis.md`. The experiment
-writer requires that draft and checks it against the original caption, transcript
-and frames to produce `writeup.md` and `33ai-integration.md`. It can request one
-further pass of up to twelve original frames to resolve a settings panel between
-the uniform samples. Video Analyzer refreshes the draft with those frames before
-the writer finalizes the documents. The writeup includes the raw analyzer draft. This is AI interpretation
-of sampled frames, not a claim that every frame was watched or a human review.
+### One submission, ordered sources
 
-The writeup covers what the source does, reproduction steps, settings with
-timestamps, omissions, contradictions and evaluation. The integration plan
-documents inputs, application integration, historical data, validation and
-remaining gaps. Inaccessible, silent, truncated, promotional and non-trading
-sources retain their actual limitations. No missing formula, stop, target,
-timeframe or proprietary output is invented to complete a strategy.
+A submission creates exactly one job, one experiment folder, one `writeup.md`,
+one `33ai-integration.md` and at most one generated catalog entry. Each source
+is an ordered member (`s01`, `s02`, …) with its own state, evidence manifest,
+warnings and retry checkpoint; it never becomes its own folder or replay run.
 
-Each submission starts a fresh generation job and saves its files under
-`EXPERIMENTS_STORE_DIR/sources/url-<job-id>/`, including for videos already
-archived or generated. Progress and files survive a browser reload. Cancel
-retains evidence, and Retry can continue the same job after failure, cancellation
-or interruption. A cross-process lock permits one media/analysis worker at a
-time, with up to eight queued or active jobs. Worker leases and attempt fencing
-prevent an expired or cancelled worker from publishing into a retry.
+- **Form input:** send `{"urls":"…"}` (the form) or `{"urls":["…","…"]}` (API).
+  The legacy `{"url":"…"}` shape still accepts exactly one link, including a
+  link containing a literal comma. In list text, links may be separated by
+  commas, semicolons, tabs or newlines, so a pasted column of links works;
+  bullets and `1.`/`1)` numbering, `<…>`/`[…]` wrappers and zero-width characters
+  are stripped. Wrap a link containing a literal comma in double quotes.
+- **Batches:** send `{"batches":"group\n\ngroup"}` to create one folder per
+  blank-line-separated group from a single paste (at most four groups per
+  request). The response is `{"jobs":[…],"reused":[…]}`; every group is parsed
+  before any row is written, so a bad link in one group creates no folders.
+- **Limits:** 2,048 characters per link, at most eight unique sources per
+  folder after first-seen deduplication, and a 64 KiB request body. Empty
+  entries are ignored and slot numbers count only real entries, so validation
+  errors point at what the operator pasted.
+- **Identity:** links are validated before any row is written. Invalid entries
+  return HTTP 400 with `detail` and one `errors[]` entry per bad slot
+  (`slot`, `value`, `reason`) and create no job. Equivalent YouTube forms and
+  TradingView title-slug changes deduplicate to one member; start-time
+  locators and revision selectors are retained as evidence.
+- **Duplicates and repeats:** the first submitted URL and slot order win within
+  one submission. Submitting the same link in a later experiment creates a new
+  job ID, because re-adding is how a folder is regenerated. Send `"reuse":true`
+  to skip links whose evidence already exists instead: the response then points
+  at the existing folder (`"reused_only":true` and a `reused[]` report). A link
+  whose folder is still working is always reused, so concurrent pastes cannot
+  start the same import twice.
+
+Generation saves each video fully, verifies its SHA-256 and prepares the local
+speech transcript, caption and timestamped original frames. Every sampled frame
+records a stable ID, requested seek time and actual decoded time. The local
+`video-analyzer` checkout aligns narration to frames, detects chapters and
+summarizes them into each member's `video-analysis.md`, retaining chunk and
+chapter observations as linked evidence. The experiment writer checks that draft
+against the original caption, transcript and frames, merges findings across
+members by rule and scope, and produces the two documents.
+
+A member can request one further pass of up to twelve original frames to resolve
+a settings panel between uniform samples. The requested set is persisted; a
+retry cannot spend a second pass. Moments that a sampled frame already covers
+(within half a second) are dropped, and when nothing new is requested no second
+pass runs at all. The writer re-reads the new frames, while the analyzer draft
+is reused unless `EXPERIMENTS_EXTRA_FRAME_REDRAFT` restores the full re-draft,
+which costs roughly twenty more minutes per video.
+
+### TradingView Pine evidence
+
+A TradingView member is resolved only through an authorized provider or an
+operator-supplied authorized snapshot bound to the validated publication. The
+importer records the URL ID, verified publication ID, revision, visibility,
+title, author, description, acquisition method and retrieval time. Verified
+Pine bytes are preserved exactly (including CRLF and a missing final newline),
+then indexed one-based for line citations. Code defaults are labelled
+separately from settings demonstrated in a video.
+
+The Pine source is stored as inert text. An indicator-only publication
+establishes calculations and defaults, not a trade entry or exit. Protected,
+invite-only, challenged, missing or empty-source publications keep any verified
+metadata and record an explicit "Pine source unavailable" gap. With no
+configured provider or snapshot, the member stays limited with a retry hint.
+Live TradingView access is intentionally outside CI.
+
+A Pine-only experiment does not require the media worker or the video analyzer;
+only the configured final writer must be ready. The readiness payload reports
+`media_ready`, `writer_ready` and `video_ready` separately.
+
+Without a configured provider, attach an authorized snapshot to the member and
+then retry the same job:
+
+```bash
+curl -X POST "$BASE/api/experiments/imports/$JOB/sources/s01/snapshot" \
+  -H 'Content-Type: application/json' \
+  --data-binary @snapshot.json   # {"pine":"…","publication_id":"PUB;…","revision":2,
+                                 #  "title":"…","author":"…","visibility":"open"}
+curl -X POST "$BASE/api/experiments/imports/$JOB/retry"
+```
+
+The attachment is bounded to 512 KiB, stored beside the member as
+`snapshot.json`, and recorded with `acquisition="snapshot"`. It does not bypass
+visibility checks: protected/invite-only snapshots keep their metadata and an
+explicit Pine gap unless the operator supplies authorized source text.
+
+### Reader-first rollout
+
+Ship the compatibility readers and migration first with
+`EXPERIMENTS_MULTI_SOURCE_ENABLED=false`, deploy the sibling observation hook,
+drain old workers, then enable ordered writes. Verify a copy of the target store
+without touching live state:
+
+```bash
+.venv/bin/python scripts/verify_experiment_rollout.py --store-dir <store-copy>
+```
+
+The command is read-only and reports reader/migration state, the sibling hook,
+snapshot support, this host's media/analyzer/writer readiness, and any blockers.
+`activation_ready` covers the shared-code contract; `environment_ready` covers
+this host. Production activation and live provider access remain operator
+actions and are not performed by CI.
+
+### Publication, partial evidence and retry
+
+- All members usable: the writer runs once on the ordered set. The documents are
+  published as `completed`, `coverage=full`.
+- Some members usable: the job parks as `awaiting_partial_decision`. The folder
+  shows which member is missing and offers **Retry incomplete sources** and
+  **Publish available evidence**. Partial publication records every omission,
+  produces a document-only experiment, and blocks replay.
+- No usable primary evidence, cancellation or invalid writer output: the folder
+  and diagnostic evidence are retained, but no generated catalog entry or
+  document pair is published.
+
+`Retry` keeps the same parent and member IDs, increments the attempt and reuses
+verified members; only failed or limited members are re-fetched. The displayed
+attempt and progress revision fence partial publication, so a stale or
+concurrent action loses. After either publication path completes, Retry returns
+the existing completed-job conflict. Up to eight jobs may be queued or active;
+parked jobs do not consume that limit or lease recovery.
+
+`EXPERIMENTS_IMPORT_SLOTS` (default 3) sets how many folders may run at once —
+each running job holds one `worker-N.lock` slot in the store directory, so
+raising it analyzes several folders in parallel and lowering it to 1 restores
+strict machine-wide serialization. `EXPERIMENTS_IMPORT_CONCURRENCY` (default 2)
+sets how many sources inside one folder are prepared at once; each source is
+mostly waiting on the analyzer and writer subprocesses, so a small pool is safe.
+
+The database insert is the publication boundary: the writer payload is staged
+and validated first, one generated row is inserted in a fenced transaction, and
+only then are the root exports materialized atomically. Missing or drifted root
+documents are repaired from the committed payload on read.
+
+Synthesis sends the merged finding ledger, every observation and every member's
+title, description, transcript and analyzer draft. The prompt budget follows the
+provider (1.2M characters for the Command Code CLI, 300k for the API providers)
+and `EXPERIMENTS_GENERATION_CONTEXT_CHARS` overrides it. A folder whose merged
+evidence still exceeds the budget has its longest transcripts and drafts cut
+proportionally per member — each cut is marked inside the text and recorded in
+the provenance as `context_trimmed`, so nothing is dropped silently and the full
+text stays in the member artifacts. If the evidence cannot fit even then, the job
+blocks instead of generating from partial input.
+
+Folder layout for a mixed experiment:
+
+```text
+sources/<job-id>/
+  writeup.md
+  33ai-integration.md
+  source.json                  # Published record, document/finding hashes
+  findings.json               # Merged findings, citations, conflicts, gaps
+  rules.json                  # Only when the daily replay contract passes
+  evidence/s01/               # Video
+    manifest.json, evidence.json, video.mp4, video.description,
+    transcript.json, transcript.txt, frames/, video-analysis.md, findings.json
+  evidence/s02/               # TradingView publication
+    manifest.json, metadata.json, source.pine, findings.json
+```
+
+Each member `manifest.json` lists logical relative paths, media types, byte
+lengths and SHA-256 values. The experiment evidence digest is derived from
+member IDs, identities, outcomes and manifest hashes; it is independent of the
+generated documents. A single-video submission keeps its historical flat layout
+and still records an `s01` manifest.
 
 Open **Source & plan** to watch the saved video
 beside the writeup and integration plan, select dates/market and click
@@ -172,8 +315,13 @@ The analyzer receives no experiment provider key.
 No key is returned to the browser or passed to the download/transcription worker. Settings
 are exposed under **URL experiments**; changing storage requires a restart.
 
-The worker accepts recorded videos up to one hour and 512 MiB. Speech weights
-are downloaded into the experiment source cache on first use. Public HTTP(S)
+The worker accepts recorded videos up to one hour and 512 MiB. Downloads prefer
+720p video (1080p and then any media are the fallbacks) because frames are still
+images, and the post-download check decodes the first 20 seconds plus the
+whole-file SHA-256 instead of decoding every frame twice. Speech weights
+are downloaded into the experiment source cache on first use;
+`EXPERIMENTS_WHISPER_MODEL` (default `small`) and `EXPERIMENTS_WHISPER_THREADS`
+(default `min(8, cpus)`) tune transcription, which uses greedy decoding. Public HTTP(S)
 requests, extractor redirects and DNS results are checked; local/private
 addresses, credentials in URLs, custom ports, playlists and live streams are
 rejected. No browser cookies or account credentials are imported. Readable

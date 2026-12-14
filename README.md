@@ -15,11 +15,17 @@ Edit Markdown, restore earlier versions, and compare versions under
 `.venv/bin/python scripts/setup_experiment_writeups_db.py`.
 [Experiment writeup guide](docs/experiments.md)
 
-## Experiments from a video URL
+## Experiments from videos or TradingView scripts
 
-On **Experiments** → **Add an experiment from a video**, paste a public video
-link and click **Add folder**. The new folder joins the same sidebar as the
-archived experiments and shows its generation state (queued → analyzing) until
+On **Experiments** → **Add an experiment from videos or TradingView scripts**,
+paste one public video link or a comma-separated list and click **Add folder**.
+One submission creates one folder with one writeup and one integration plan;
+each source keeps its own progress, evidence and retry state. TradingView
+`/script/` links supply Pine evidence when an authorized provider or snapshot
+is configured, otherwise they record an explicit gap. A partially successful
+folder offers **Retry incomplete sources** and **Publish available evidence**
+(a document-only result that does not run replay). The new folder joins the
+same sidebar as the archived experiments and shows its generation state until
 it completes; cancel or retry a pending folder from its detail pane. Select a
 folder and click **Delete** to remove a generated folder permanently (video,
 documents, workspace and writeup versions) or hide a folder that ships with the
